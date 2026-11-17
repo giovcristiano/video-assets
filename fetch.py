@@ -10,7 +10,10 @@ BUA = ("Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, lik
 S = requests.Session()
 S.headers["User-Agent"] = UA
 JOBS = json.load(open("jobs.json"))
-ONLY = [x.strip() for x in os.environ.get("ONLY", "").split(",") if x.strip()]
+ONLY = [x.strip().split(":")[0] for x in os.environ.get("ONLY", "").split(",") if x.strip()]
+SPLIT = {x.split(":")[0]: int(x.split(":")[1]) for x in os.environ.get("ONLY", "").split(",") if ":" in x}
+def half(sec, rows):
+    return rows[SPLIT[sec]::2] if sec in SPLIT else rows
 CREDITS, LOG = [], []
 for d in ("photos", "logos", "video", "headlines", "screens"):
     os.makedirs(f"{A}/{d}", exist_ok=True)
@@ -252,7 +255,7 @@ def shoot_headlines(rows):
                                 locale="en-US")
             pg = ctx.new_page()
             try:
-                pg.goto(u, wait_until="domcontentloaded", timeout=35000)
+                pg.goto(u, wait_until="domcontentloaded", timeout=25000)
                 pg.wait_for_timeout(3500)
                 pg.evaluate(KILL_OVERLAYS); pg.wait_for_timeout(800); pg.evaluate(KILL_OVERLAYS)
                 title = pg.title()
@@ -273,7 +276,7 @@ def shoot_headlines(rows):
             finally:
                 ctx.close()
         log("headline", code, got)
-    json.dump(index, open(f"{A}/headlines/index.json", "w"), indent=1)
+    json.dump(index, open(f"{A}/headlines/index.json", "w"), indent=1)  # renamed per job
     b.close(); pw.stop()
 
 
@@ -404,9 +407,9 @@ run("people", grab_images, "people", JOBS["people"], "photos")
 run("places", grab_images, "places", JOBS["places"], "photos")
 run("logos", grab_logos, JOBS["logos"])
 run("commons_video", grab_commons_video, JOBS["commons_video"])
-run("headlines", shoot_headlines, JOBS["headlines"])
+run("headlines", shoot_headlines, half("headlines", JOBS["headlines"]))
 run("screens", record_screens, JOBS["screens"])
-run("stock", stock_clips, JOBS["stock"])
+run("stock", stock_clips, half("stock", JOBS["stock"]))
 
 old = []
 if os.path.exists(f"{A}/credits.json"):

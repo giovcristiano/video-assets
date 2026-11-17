@@ -1,45 +1,38 @@
 name: fetch-assets
 on:
   workflow_dispatch:
-    inputs:
-      only:
-        description: "comma list of sections: people,places,commons_video,headlines,stock,screens (blank = all)"
-        required: false
-        default: ""
   push:
-    paths:
-      - "fetch.py"
-      - "jobs.json"
-      - ".github/workflows/fetch.yml"
+    paths: ["fetch.py", "jobs.json", ".github/workflows/fetch.yml"]
 permissions:
   contents: write
-concurrency:
-  group: fetch
-  cancel-in-progress: false
 jobs:
   fetch:
     runs-on: ubuntu-latest
-    timeout-minutes: 75
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["people", "places,logos", "commons_video", "headlines:0", "headlines:1", "screens", "stock:0", "stock:1"]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: "3.11"
+        with: {python-version: "3.11"}
       - name: deps
         run: |
           pip install -q requests playwright
           python -m playwright install --with-deps chromium
           sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
       - name: fetch
-        env:
-          ONLY: ${{ github.event.inputs.only }}
-        run: python fetch.py
+        env: {ONLY: "${{ matrix.part }}"}
+        run: timeout 40m python fetch.py || true
       - name: commit
         run: |
-          git config user.name "asset-bot"
-          git config user.email "asset-bot@users.noreply.github.com"
-          find assets -type f -size +95M -print -delete || true
+          git config user.name "asset-bot"; git config user.email "asset-bot@users.noreply.github.com"
+          find assets -type f -size +95M -delete || true
+          tag=$(echo "${{ matrix.part }}" | tr ':,' '__')
+          mv assets/credits.json "assets/credits_${tag}.json" 2>/dev/null || true
+          mv assets/log.txt "assets/log_${tag}.txt" 2>/dev/null || true
+          mv assets/headlines/index.json "assets/headlines/index_${tag}.json" 2>/dev/null || true
           git add -A assets
-          git commit -m "assets $(date -u +%FT%TZ)" || echo "nothing to commit"
-          git pull --rebase -X theirs || true
-          git push
+          git commit -m "assets ${{ matrix.part }}" || exit 0
+          for i in 1 2 3 4 5 6; do git pull --rebase -q && git push && break; sleep $((RANDOM % 15 + 5)); done
