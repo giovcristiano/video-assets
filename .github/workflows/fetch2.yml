@@ -1,0 +1,37 @@
+name: fetch2
+on:
+  workflow_dispatch:
+  push:
+    paths: ["fetch2.py", ".github/workflows/fetch2.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 50
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["music", "archive", "overlays0", "overlays1", "sil0", "sil1", "sil2", "illus0", "illus1", "illus2", "illus3", "illus4", "illus5"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - name: deps
+        run: |
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg
+          pip install -q requests
+          case "${{ matrix.part }}" in
+            illus*) pip install -q torch --index-url https://download.pytorch.org/whl/cpu && pip install -q diffusers transformers accelerate safetensors peft ;;
+            overlays*|sil*) pip install -q playwright && python -m playwright install --with-deps chromium ;;
+          esac
+      - name: fetch
+        env: {PART: "${{ matrix.part }}"}
+        run: timeout 42m python fetch2.py || true
+      - name: commit
+        run: |
+          git config user.name "asset-bot"; git config user.email "asset-bot@users.noreply.github.com"
+          find assets -type f -size +95M -delete || true
+          git add -A assets
+          git commit -qm "assets2 ${{ matrix.part }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q && git push -q && break; sleep $((RANDOM % 20 + 5)); done
