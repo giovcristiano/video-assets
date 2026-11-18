@@ -8,4 +8,7 @@ mkdir -p "$R/h1/vo"; cp -a "$W"/h1/vo/. "$R/h1/vo/"
 cp -a "$W"/tts/vo.json "$W"/tts/durs.json "$W"/tts/gen.py "$R/tts/"; cp -a "$W"/tts/lines/. "$R/tts/lines/"
 cp -a "$W"/v6/cues.json "$R/v6/"; cp -a "$W"/script30/. "$R/script30/"
 mkdir -p "$R/rm/public/a/shots" "$R/rm/public/a/photos"; cp -a "$W"/rm/public/a/shots/. "$R/rm/public/a/shots/"; cp -a "$W"/rm/public/*.woff2 "$R/rm/public/"; [ -f "$W/rm/public/a/photos/daniela.jpg" ] && cp -a "$W/rm/public/a/photos/daniela.jpg" "$R/rm/public/a/photos/"
+mkdir -p "$R/tts/ev"; cp -a "$W"/tts/ev/takes.json "$R/tts/ev/" 2>/dev/null || true   # voice audition: the measured takes, per-voice timing, and the joined takes once Gio has supplied them
+for d in "$W"/tts/ev/v*/; do v=$(basename "$d"); mkdir -p "$R/tts/ev/$v"; cp -a "$d"*.json "$R/tts/ev/$v/" 2>/dev/null || true; done
+[ -f "$W/tts/ev/ALL_VOICES.mp3" ] && cp -a "$W/tts/ev/ALL_VOICES.mp3" "$R/tts/ev/"
 echo synced to "$R"

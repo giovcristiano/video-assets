@@ -5,6 +5,10 @@ V = {lid: txt for _, lid, txt in json.load(open(f'{ROOT}/tts/vo.json'))}
 D = json.load(open(f'{ROOT}/tts/durs.json'))
 CACHE_F = f'{ROOT}/v6/cues.json'
 CACHE = json.load(open(CACHE_F)) if os.path.exists(CACHE_F) else {}
+VOICE = os.environ.get('H1_VOICE')            # another narrator (tts/ev/<voice>/): its own line files, durations, word times and pauses
+if VOICE:
+    VD = f'{ROOT}/tts/ev/{VOICE}'
+    D = {**D, **json.load(open(f'{VD}/durs.json'))}; VCUE = json.load(open(f'{VD}/cues.json')); VST = json.load(open(f'{VD}/stretch.json'))
 _k = None
 def kokoro():
     global _k
@@ -18,6 +22,7 @@ def lead_sil(lid):
     s, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); idx = np.where(np.abs(s) > .012)[0]; return idx[0] / sr if len(idx) else 0
 def cue(lid, phrase):
     key = f'{lid}|{phrase}'
+    if VOICE: return VCUE[key]                 # word times measured on that narrator's own take
     if key in CACHE: return CACHE[key]
     txt = V[lid]; i = txt.find(phrase)
     if i < 0: i = txt.lower().find(phrase.lower())
@@ -48,8 +53,10 @@ def build(SCENES, name, quiet=False):
     for sc in SCENES:
         start = t; t += sc['pre']; ln = []; stretched = {}
         for i, lid in enumerate(sc['vo']):
-            f, d = f'{ROOT}/tts/lines/{lid}.wav', D[lid]; sh = []
-            if lid in sc['stretch']: f, d, sh = stretch_line(lid, sc['stretch'][lid])
+            f, d = (f'{VD}/lines/{lid}.wav' if VOICE else f'{ROOT}/tts/lines/{lid}.wav'), D[lid]; sh = []
+            if lid in sc['stretch']:
+                if VOICE: sh = [tuple(x) for x in VST.get(lid, [])]; d = D[lid] + sum(e for _, e in sh)   # the pause is already cut into that narrator's line file
+                else: f, d, sh = stretch_line(lid, sc['stretch'][lid])
             stretched[lid] = sh
             ln.append(dict(id=lid, start=round(t, 3), dur=round(d, 3), file=f, text=V[lid]))
             t += d + ((sc['gaps'][i] if sc['gaps'] and i < len(sc['gaps']) else .3) if i < len(sc['vo']) - 1 else 0)
