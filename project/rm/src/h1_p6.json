@@ -1,5 +1,5 @@
 {
- "total": 166.75,
+ "total": 164.45,
  "scenes": [
   {
    "name": "card6",
@@ -7,7 +7,7 @@
    "props": {
     "num": 6,
     "title": "The Bill",
-    "q": "What is Part 6 called?"
+    "q": "What did all of this cost?"
    },
    "start": 0.0,
    "dur": 10.0,
@@ -18,7 +18,7 @@
   },
   {
    "name": "feed",
-   "comp": "feed",
+   "comp": "v6_feed",
    "props": {},
    "start": 10.0,
    "dur": 5.643,
@@ -38,22 +38,14 @@
      10.1
     ],
     [
-     "pop",
-     11.748
-    ],
-    [
-     "hit",
-     13.38
-    ],
-    [
-     "sub",
-     13.38
+     "paper",
+     13.18
     ]
    ]
   },
   {
    "name": "sued",
-   "comp": "sued",
+   "comp": "v6_sued",
    "props": {},
    "start": 15.643,
    "dur": 8.024,
@@ -70,26 +62,22 @@
    ],
    "snd": [
     [
-     "pop",
-     15.687
+     "paper",
+     15.793
     ],
     [
      "thud",
-     18.152
+     17.652
     ],
     [
-     "hit",
-     18.402
-    ],
-    [
-     "boom2",
+     "mark",
      22.143
     ]
    ]
   },
   {
    "name": "split",
-   "comp": "ruling",
+   "comp": "v6_ruling",
    "props": {
     "step": 0
    },
@@ -102,32 +90,24 @@
     "L_p6_03": 0.0,
     "E_p6_03": 5.376
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p6_03"
    ],
    "snd": [
     [
-     "pop",
-     23.69
-    ],
-    [
-     "thud",
-     26.185
+     "paper",
+     24.785
     ],
     [
      "whoosh1",
-     27.76
-    ],
-    [
-     "hit",
-     27.76
+     27.66
     ]
    ]
   },
   {
    "name": "fair",
-   "comp": "ruling",
+   "comp": "v6_ruling",
    "props": {
     "step": 1
    },
@@ -145,12 +125,8 @@
    ],
    "snd": [
     [
-     "stamp",
+     "ui",
      33.255
-    ],
-    [
-     "shimmer",
-     33.355
     ],
     [
      "pop",
@@ -160,7 +136,7 @@
   },
   {
    "name": "trial",
-   "comp": "ruling",
+   "comp": "v6_ruling",
    "props": {
     "step": 2
    },
@@ -178,22 +154,18 @@
    ],
    "snd": [
     [
-     "sub",
+     "pop",
      41.992
     ],
     [
-     "stamp",
+     "thud",
      46.28
-    ],
-    [
-     "boom2",
-     46.33
     ]
    ]
   },
   {
    "name": "scan",
-   "comp": "scan",
+   "comp": "v6_scan",
    "props": {},
    "start": 48.238,
    "dur": 12.492,
@@ -206,7 +178,7 @@
     "L_p6_06": 0.3,
     "E_p6_06": 11.692
    },
-   "enter": "slide",
+   "enter": "fade",
    "lines": [
     "p6_06"
    ],
@@ -216,38 +188,42 @@
      48.574
     ],
     [
-     "hit",
+     "whoosh1",
+     52.567
+    ],
+    [
+     "ui",
      53.167
+    ],
+    [
+     "whoosh1",
+     54.732
     ],
     [
      "snip",
      55.132
     ],
     [
-     "hit",
-     55.132
+     "whoosh1",
+     56.609
     ],
     [
      "camera",
      57.009
     ],
     [
-     "hit",
-     57.009
+     "whoosh1",
+     58.151
     ],
     [
      "paper",
-     58.551
-    ],
-    [
-     "thud",
      58.551
     ]
    ]
   },
   {
    "name": "settle",
-   "comp": "settle",
+   "comp": "v6_settle",
    "props": {},
    "start": 60.73,
    "dur": 14.635,
@@ -259,14 +235,14 @@
     "L_p6_07": 0.0,
     "E_p6_07": 13.635
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p6_07"
    ],
    "snd": [
     [
-     "pop",
-     60.759
+     "paper",
+     60.93
     ],
     [
      "roll",
@@ -274,30 +250,26 @@
      65.71
     ],
     [
-     "riser",
+     "land",
      65.71
     ],
     [
-     "boom",
-     65.71
+     "mark",
+     65.51
     ],
     [
-     "coin",
-     65.76
+     "pop",
+     67.312
     ],
     [
-     "hit",
-     67.412
-    ],
-    [
-     "boom2",
+     "ui",
      70.016
     ]
    ]
   },
   {
    "name": "more",
-   "comp": "more",
+   "comp": "v6_more",
    "props": {},
    "start": 75.365,
    "dur": 7.989,
@@ -308,32 +280,28 @@
     "L_p6_08": 0.0,
     "E_p6_08": 7.189
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p6_08"
    ],
    "snd": [
     [
-     "note",
-     75.407
+     "ui",
+     75.557
     ],
     [
-     "hit",
-     75.407
+     "ui",
+     78.054
     ],
     [
-     "hit",
-     78.154
-    ],
-    [
-     "thud",
+     "pop",
      80.675
     ]
    ]
   },
   {
    "name": "moneyit",
-   "comp": "moneyit",
+   "comp": "v6_moneyit",
    "props": {},
    "start": 83.354,
    "dur": 3.328,
@@ -348,18 +316,18 @@
    ],
    "snd": [
     [
-     "sub",
-     84.878
+     "paper",
+     83.554
     ],
     [
-     "coin",
+     "mark",
      84.878
     ]
    ]
   },
   {
    "name": "memo",
-   "comp": "memo",
+   "comp": "v6_memo",
    "props": {},
    "start": 86.682,
    "dur": 8.572,
@@ -370,36 +338,28 @@
     "L_p6_10": 0.0,
     "E_p6_10": 7.872
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p6_10"
    ],
    "snd": [
     [
      "paper",
-     86.682
+     87.078
     ],
     [
-     "stamp",
-     87.628
-    ],
-    [
-     "hit",
+     "mark",
      92.082
     ],
     [
-     "pop",
+     "mark",
      92.893
-    ],
-    [
-     "snip",
-     93.593
     ]
    ]
   },
   {
    "name": "dictators",
-   "comp": "dictators",
+   "comp": "v6_dictators",
    "props": {},
    "start": 95.254,
    "dur": 9.871,
@@ -416,26 +376,18 @@
    ],
    "snd": [
     [
-     "sub",
-     95.454
+     "mark",
+     98.627
     ],
     [
-     "boom2",
-     96.783
-    ],
-    [
-     "pop",
-     98.227
-    ],
-    [
-     "hit",
-     101.791
+     "mark",
+     101.191
     ]
    ]
   },
   {
    "name": "qatar",
-   "comp": "qatar",
+   "comp": "v6_qatar",
    "props": {},
    "start": 105.124,
    "dur": 5.956,
@@ -445,17 +397,21 @@
     "L_p6_12": -0.0,
     "E_p6_12": 5.056
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p6_12"
    ],
    "snd": [
     [
-     "pop",
-     105.274
+     "paper",
+     105.224
     ],
     [
-     "hit",
+     "paper",
+     105.624
+    ],
+    [
+     "mark",
      106.003
     ],
     [
@@ -464,18 +420,14 @@
      109.253
     ],
     [
-     "boom",
+     "land",
      109.253
-    ],
-    [
-     "coin",
-     109.303
     ]
    ]
   },
   {
    "name": "hack",
-   "comp": "hack",
+   "comp": "v6_hack",
    "props": {},
    "start": 111.08,
    "dur": 17.236,
@@ -494,46 +446,40 @@
    ],
    "snd": [
     [
-     "pop",
-     111.554
+     "paper",
+     111.354
     ],
     [
-     "pop",
+     "paper",
+     113.738
+    ],
+    [
+     "mark",
      115.338
     ],
     [
-     "glitch",
-     119.968
+     "mark",
+     119.368
     ],
     [
-     "boom2",
-     119.968
-    ],
-    [
-     "type",
-     120.268,
-     4.5,
-     40
+     "mark",
+     122.445
     ],
     [
      "ticks",
      122.445,
      15,
-     0.14
+     0.13
     ],
     [
-     "siren",
-     122.745
-    ],
-    [
-     "hit",
+     "mark",
      124.413
     ]
    ]
   },
   {
    "name": "weapon6",
-   "comp": "weapon6",
+   "comp": "v6_weapon",
    "props": {},
    "start": 128.316,
    "dur": 5.491,
@@ -548,18 +494,14 @@
    ],
    "snd": [
     [
-     "sub",
-     128.466
-    ],
-    [
-     "boom2",
+     "thud",
      131.096
     ]
    ]
   },
   {
    "name": "dc",
-   "comp": "dc",
+   "comp": "v6_dc",
    "props": {},
    "start": 133.807,
    "dur": 3.859,
@@ -573,24 +515,11 @@
    "lines": [
     "p6_15"
    ],
-   "snd": [
-    [
-     "swell",
-     133.807
-    ],
-    [
-     "hit",
-     134.965
-    ],
-    [
-     "pop",
-     135.669
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "rules",
-   "comp": "rules",
+   "comp": "v6_rules",
    "props": {},
    "start": 137.666,
    "dur": 14.667,
@@ -602,37 +531,41 @@
     "L_p6_16": -0.0,
     "E_p6_16": 13.867
    },
-   "enter": "push",
+   "enter": "fade",
    "lines": [
     "p6_16"
    ],
    "snd": [
     [
-     "thud",
-     139.207
-    ],
-    [
-     "thud",
-     142.47
+     "whoosh1",
+     139.007
     ],
     [
      "whoosh1",
+     142.27
+    ],
+    [
+     "msg",
      143.48
     ],
     [
-     "pop",
-     143.48
+     "type",
+     146.102,
+     3.4,
+     16
     ],
     [
-     "boom2",
-     148.302
+     "mark",
+     148.502
     ]
    ]
   },
   {
    "name": "lines6",
-   "comp": "lines6",
-   "props": {},
+   "comp": "v6_rules",
+   "props": {
+    "lines": true
+   },
    "start": 152.333,
    "dur": 4.021,
    "cues": {
@@ -641,28 +574,24 @@
     "L_p6_17": -0.0,
     "E_p6_17": 3.221
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p6_17"
    ],
    "snd": [
     [
-     "pop",
+     "paper",
      152.46
     ],
     [
-     "whoosh1",
-     153.985
-    ],
-    [
-     "boom2",
+     "thud",
      154.085
     ]
    ]
   },
   {
    "name": "y2026",
-   "comp": "y2026",
+   "comp": "v6_y2026",
    "props": {},
    "start": 156.354,
    "dur": 6.595,
@@ -683,16 +612,14 @@
      158.721
     ],
     [
-     "riser",
+     "land",
      158.721
     ],
     [
-     "boom",
-     158.721
-    ],
-    [
-     "hit",
-     158.991
+     "ticks",
+     158.991,
+     12,
+     0.1
     ]
    ]
   },
@@ -701,7 +628,7 @@
    "comp": "black",
    "props": {},
    "start": 162.95,
-   "dur": 3.5,
+   "dur": 1.2,
    "cues": {},
    "enter": "fade",
    "lines": [],

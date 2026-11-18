@@ -40,3 +40,8 @@ What was done:
 - Higgsfield connector is connected but read-only (cannot generate); not used.
 Next: send Part 1 v7 (rm/out/h1/Part1.mp4) to Gio for a look; then roll the same rules through Parts 2-9: replace every `Say`/black keyword beat and every former illustration scene with real captures (browser route) + Claude UI; custom CARD prompts; rewrite Part 9 IPO lines in past tense once it has priced (needs new TTS lines).
 - 20:50 Gio: Part 9 = just say what the shares are expected to price at (S-1/A: $70 to $78), no 'this week', nothing that depends on the outcome. No waiting for the IPO.
+
+## V7 ROLL-OUT, FINISHED 18 Nov 2026 23:30
+- All nine parts are rebuilt in v7 (`rm/src/v7p1.jsx` ... `v7p9.jsx`). Details and commands: HANDOVER.md section 8d. Captures: `h1/CAPTURES.md`.
+- Part 9 follows Gio's 20:18 instruction: the IPO is told only as what the filing says the shares are expected to price at ($70 to $78; 825M shares; Nasdaq "ANT"; about $1.4T at the top of the range). Nothing in the narration depends on how the IPO goes.
+- Next: Gio's review of v7, his sound notes, his own voice, then the 1080p/30 fps final.

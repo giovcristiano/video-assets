@@ -1,5 +1,5 @@
 {
- "total": 150.894,
+ "total": 148.594,
  "scenes": [
   {
    "name": "card3",
@@ -7,7 +7,7 @@
    "props": {
     "num": 3,
     "title": "Catch-Up",
-    "q": "What is Part 3 called?"
+    "q": "How do you catch up to ChatGPT?"
    },
    "start": 0.0,
    "dur": 10.0,
@@ -18,7 +18,7 @@
   },
   {
    "name": "launch",
-   "comp": "launch",
+   "comp": "v3_launch",
    "props": {},
    "start": 10.0,
    "dur": 4.014,
@@ -34,31 +34,18 @@
    ],
    "snd": [
     [
-     "pop",
-     10.4
-    ],
-    [
-     "snip",
+     "ui",
      11.155
     ],
     [
-     "hit",
-     11.155
-    ],
-    [
-     "roll",
-     11.26,
-     12.16
-    ],
-    [
-     "hit",
-     12.16
+     "paper",
+     11.055
     ]
    ]
   },
   {
    "name": "const1",
-   "comp": "const1",
+   "comp": "v3_const1",
    "props": {},
    "start": 14.014,
    "dur": 4.76,
@@ -67,24 +54,28 @@
     "L_p3_02": 0.0,
     "E_p3_02": 4.16
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p3_02"
    ],
    "snd": [
     [
-     "swell",
-     16.417
+     "paper",
+     14.064
     ],
     [
-     "hit",
+     "paper",
+     15.117
+    ],
+    [
+     "mark",
      16.417
     ]
    ]
   },
   {
    "name": "const2",
-   "comp": "const2",
+   "comp": "v3_const2",
    "props": {},
    "start": 18.774,
    "dur": 8.907,
@@ -95,36 +86,44 @@
     "L_p3_03": 0.0,
     "E_p3_03": 8.107
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p3_03"
    ],
    "snd": [
     [
      "ticks",
-     19.174,
+     19.274,
      4,
-     0.25
+     0.28
+    ],
+    [
+     "mark",
+     19.974
     ],
     [
      "paper",
-     21.913
+     22.013
+    ],
+    [
+     "mark",
+     23.945
     ],
     [
      "ticks",
      23.945,
-     5,
-     0.18
+     4,
+     0.2
     ],
     [
-     "hit",
+     "pop",
      25.491
     ]
    ]
   },
   {
    "name": "power",
-   "comp": "power",
+   "comp": "v3_power",
    "props": {},
    "start": 27.681,
    "dur": 6.483,
@@ -134,28 +133,20 @@
     "L_p3_04": 0.0,
     "E_p3_04": 5.683
    },
-   "enter": "slide",
+   "enter": "fade",
    "lines": [
     "p3_04"
    ],
    "snd": [
     [
-     "pop",
-     29.252
-    ],
-    [
-     "thud",
-     32.172
-    ],
-    [
-     "hit",
-     32.272
+     "power",
+     31.572
     ]
    ]
   },
   {
    "name": "deck",
-   "comp": "deck",
+   "comp": "v3_deck",
    "props": {},
    "start": 34.164,
    "dur": 4.839,
@@ -171,25 +162,13 @@
    "snd": [
     [
      "paper",
-     34.164
-    ],
-    [
-     "paper",
-     34.364
-    ],
-    [
-     "stamp",
-     35.552
-    ],
-    [
-     "pop",
-     36.052
+     34.214
     ]
    ]
   },
   {
    "name": "five",
-   "comp": "five",
+   "comp": "v3_five",
    "props": {},
    "start": 39.003,
    "dur": 8.216,
@@ -199,41 +178,37 @@
     "L_p3_06": -0.0,
     "E_p3_06": 7.616
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p3_06"
    ],
    "snd": [
     [
      "roll",
-     40.765,
+     40.665,
      41.765
     ],
     [
-     "riser",
+     "land",
      41.765
     ],
     [
-     "boom",
-     41.765
+     "paper",
+     42.291
     ],
     [
-     "coin",
-     41.815
-    ],
-    [
-     "power",
+     "mark",
      43.291
     ],
     [
-     "hit",
+     "whoosh1",
      43.291
     ]
    ]
   },
   {
    "name": "warning",
-   "comp": "warning",
+   "comp": "v3_warning",
    "props": {},
    "start": 47.219,
    "dur": 9.533,
@@ -244,32 +219,32 @@
     "L_p3_07": -0.0,
     "E_p3_07": 8.533
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p3_07"
    ],
    "snd": [
     [
-     "pop",
-     48.32
+     "paper",
+     48.02
     ],
     [
-     "snip",
+     "mark",
      51.308
     ],
     [
-     "whoosh1",
+     "mark",
      53.433
     ],
     [
-     "hit",
-     53.433
+     "whoosh1",
+     53.233
     ]
    ]
   },
   {
    "name": "win",
-   "comp": "win",
+   "comp": "v3_win",
    "props": {},
    "start": 56.752,
    "dur": 6.205,
@@ -285,18 +260,14 @@
    ],
    "snd": [
     [
-     "sub",
-     57.552
-    ],
-    [
-     "boom",
+     "whoosh1",
      59.735
     ]
    ]
   },
   {
    "name": "giants",
-   "comp": "giants",
+   "comp": "v3_giants",
    "props": {},
    "start": 62.957,
    "dur": 5.727,
@@ -312,16 +283,20 @@
    ],
    "snd": [
     [
+     "ui",
+     63.107
+    ],
+    [
+     "ui",
+     63.307
+    ],
+    [
+     "ui",
+     63.507
+    ],
+    [
      "pop",
-     63.157
-    ],
-    [
-     "hit",
      64.321
-    ],
-    [
-     "hit",
-     64.571
     ],
     [
      "pop",
@@ -331,7 +306,7 @@
   },
   {
    "name": "amazon",
-   "comp": "amazon",
+   "comp": "v3_amazon",
    "props": {},
    "start": 68.684,
    "dur": 11.217,
@@ -342,42 +317,58 @@
     "L_p3_10": -0.0,
     "E_p3_10": 10.517
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p3_10"
    ],
    "snd": [
     [
-     "roll",
-     72.851,
-     73.751
+     "paper",
+     68.784
     ],
     [
-     "boom",
-     73.751
-    ],
-    [
-     "pop",
-     74.163
+     "paper",
+     71.251
     ],
     [
      "roll",
-     76.879,
+     72.751,
+     73.751
+    ],
+    [
+     "land",
+     73.751
+    ],
+    [
+     "mark",
+     72.851
+    ],
+    [
+     "paper",
+     73.863
+    ],
+    [
+     "mark",
+     74.763
+    ],
+    [
+     "roll",
+     76.829,
      77.579
     ],
     [
-     "boom",
+     "land",
      77.579
     ],
     [
-     "coin",
-     77.629
+     "mark",
+     76.879
     ]
    ]
   },
   {
    "name": "google",
-   "comp": "google",
+   "comp": "v3_google",
    "props": {},
    "start": 79.901,
    "dur": 4.333,
@@ -387,38 +378,34 @@
     "L_p3_11": -0.0,
     "E_p3_11": 3.733
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p3_11"
    ],
    "snd": [
     [
      "roll",
-     80.925,
+     80.775,
      81.725
     ],
     [
-     "boom",
+     "land",
      81.725
     ],
     [
      "roll",
-     81.892,
+     81.842,
      82.592
     ],
     [
-     "hit",
+     "land",
      82.592
-    ],
-    [
-     "coin",
-     82.642
     ]
    ]
   },
   {
    "name": "strings",
-   "comp": "strings",
+   "comp": "v3_strings",
    "props": {},
    "start": 84.234,
    "dur": 10.904,
@@ -429,7 +416,7 @@
     "L_p3_12": -0.0,
     "E_p3_12": 10.304
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p3_12"
    ],
@@ -439,26 +426,22 @@
      85.244
     ],
     [
-     "whoosh1",
-     84.734
+     "paper",
+     86.489
     ],
     [
-     "pop",
+     "mark",
      87.889
     ],
     [
      "whoosh1",
      91.644
-    ],
-    [
-     "coin",
-     92.244
     ]
    ]
   },
   {
    "name": "rsp",
-   "comp": "rsp",
+   "comp": "v3_rsp",
    "props": {},
    "start": 95.138,
    "dur": 13.047,
@@ -475,24 +458,36 @@
    ],
    "snd": [
     [
-     "hit",
+     "paper",
+     95.438
+    ],
+    [
+     "mark",
      98.688
     ],
     [
-     "steps",
-     103.427,
-     4,
-     0.22
+     "paper",
+     100.688
     ],
     [
-     "lock",
+     "ticks",
+     102.507,
+     4,
+     0.2
+    ],
+    [
+     "mark",
+     103.307
+    ],
+    [
+     "ui",
      105.138
     ]
    ]
   },
   {
    "name": "nov23",
-   "comp": "nov23",
+   "comp": "v3_nov23",
    "props": {},
    "start": 108.185,
    "dur": 6.924,
@@ -507,26 +502,22 @@
    ],
    "snd": [
     [
-     "ticks",
-     108.385,
-     30,
-     0.012
-    ],
-    [
-     "ticks",
-     111.413,
-     5,
-     0.14
-    ],
-    [
-     "hit",
+     "ui",
      111.413
+    ],
+    [
+     "ui",
+     111.663
+    ],
+    [
+     "ui",
+     111.913
     ]
    ]
   },
   {
    "name": "fired",
-   "comp": "fired",
+   "comp": "v3_fired",
    "props": {},
    "start": 115.109,
    "dur": 4.199,
@@ -542,22 +533,26 @@
    ],
    "snd": [
     [
-     "stamp",
+     "paper",
+     115.209
+    ],
+    [
+     "thud",
      116.562
     ],
     [
-     "boom2",
-     116.562
+     "paper",
+     117.056
     ],
     [
-     "pen",
-     117.556
+     "mark",
+     117.856
     ]
    ]
   },
   {
    "name": "turn",
-   "comp": "turn",
+   "comp": "v3_turn",
    "props": {},
    "start": 119.308,
    "dur": 5.528,
@@ -567,28 +562,24 @@
     "L_p3_16": 0.0,
     "E_p3_16": 4.928
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p3_16"
    ],
    "snd": [
     [
-     "pop",
-     119.838
-    ],
-    [
      "whoosh1",
      121.368
     ],
     [
-     "ping",
-     121.968
+     "ui",
+     122.468
     ]
    ]
   },
   {
    "name": "offer",
-   "comp": "offer",
+   "comp": "v3_offer",
    "props": {},
    "start": 124.836,
    "dur": 5.415,
@@ -598,28 +589,24 @@
     "L_p3_17": 0.0,
     "E_p3_17": 4.715
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p3_17"
    ],
    "snd": [
     [
-     "hit",
-     125.895
+     "ui",
+     125.595
     ],
     [
-     "hit",
-     127.247
-    ],
-    [
-     "whoosh1",
-     127.547
+     "ui",
+     126.947
     ]
    ]
   },
   {
    "name": "keys",
-   "comp": "keys",
+   "comp": "v3_keys",
    "props": {},
    "start": 130.251,
    "dur": 5.119,
@@ -635,19 +622,25 @@
    ],
    "snd": [
     [
-     "swell",
-     133.286
+     "paper",
+     130.351
     ],
     [
-     "shimmer",
+     "mark",
+     130.83
+    ],
+    [
+     "pop",
      133.286
     ]
    ]
   },
   {
    "name": "no",
-   "comp": "no",
-   "props": {},
+   "comp": "v3_offer",
+   "props": {
+    "no": true
+   },
    "start": 135.37,
    "dur": 3.752,
    "cues": {
@@ -661,14 +654,14 @@
    ],
    "snd": [
     [
-     "boom2",
+     "thud",
      136.999
     ]
    ]
   },
   {
    "name": "back3",
-   "comp": "back3",
+   "comp": "v3_back",
    "props": {},
    "start": 139.122,
    "dur": 7.972,
@@ -684,20 +677,12 @@
    ],
    "snd": [
     [
-     "stamp",
-     140.84
+     "paper",
+     139.94
     ],
     [
-     "pop",
-     141.14
-    ],
-    [
-     "fire",
-     143.437
-    ],
-    [
-     "hit",
-     143.637
+     "ui",
+     142.737
     ]
    ]
   },
@@ -706,7 +691,7 @@
    "comp": "black",
    "props": {},
    "start": 147.094,
-   "dur": 3.5,
+   "dur": 1.2,
    "cues": {},
    "enter": "fade",
    "lines": [],

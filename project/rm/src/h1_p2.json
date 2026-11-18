@@ -1,5 +1,5 @@
 {
- "total": 137.906,
+ "total": 135.506,
  "scenes": [
   {
    "name": "card2",
@@ -7,7 +7,7 @@
    "props": {
     "num": 2,
     "title": "The Crypto King",
-    "q": "What is Part 2 called?"
+    "q": "Who gave Anthropic $500 million?"
    },
    "start": 0.0,
    "dur": 10.0,
@@ -18,7 +18,7 @@
   },
   {
    "name": "r580",
-   "comp": "r580",
+   "comp": "v2_r580",
    "props": {},
    "start": 10.0,
    "dur": 7.214,
@@ -34,36 +34,31 @@
    ],
    "snd": [
     [
+     "paper",
+     10.05
+    ],
+    [
+     "paper",
+     12.783
+    ],
+    [
      "roll",
-     10.1,
-     11.096
-    ],
-    [
-     "hit",
-     11.096
-    ],
-    [
-     "roll",
-     13.483,
+     13.383,
      15.383
     ],
     [
-     "riser",
+     "land",
      15.383
     ],
     [
-     "boom",
-     15.383
-    ],
-    [
-     "coin",
-     15.433
+     "mark",
+     15.083
     ]
    ]
   },
   {
    "name": "sbf",
-   "comp": "sbf",
+   "comp": "v2_sbf",
    "props": {},
    "start": 17.214,
    "dur": 8.265,
@@ -75,32 +70,37 @@
     "L_p2_02": -0.0,
     "E_p2_02": 7.765
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p2_02"
    ],
    "snd": [
     [
-     "hit",
-     17.278
+     "roll",
+     17.178,
+     18.278
+    ],
+    [
+     "land",
+     18.278
+    ],
+    [
+     "paper",
+     19.058
     ],
     [
      "pop",
-     19.558
+     19.798
     ],
     [
-     "pen",
-     20.198
-    ],
-    [
-     "pop",
-     21.796
+     "mark",
+     20.098
     ]
    ]
   },
   {
    "name": "celebrated",
-   "comp": "celebrated",
+   "comp": "v2_celebrated",
    "props": {},
    "start": 25.479,
    "dur": 4.781,
@@ -110,36 +110,28 @@
     "L_p2_03": -0.0,
     "E_p2_03": 4.181
    },
-   "enter": "fly",
+   "enter": "cut",
    "lines": [
     "p2_03"
    ],
    "snd": [
     [
-     "camera",
-     25.979
+     "paper",
+     25.529
     ],
     [
-     "camera",
-     26.779
+     "mark",
+     27.094
     ],
     [
-     "camera",
-     27.479
-    ],
-    [
-     "camera",
-     28.379
-    ],
-    [
-     "hit",
-     27.344
+     "mark",
+     27.729
     ]
    ]
   },
   {
    "name": "compute",
-   "comp": "compute",
+   "comp": "v2_compute",
    "props": {},
    "start": 30.26,
    "dur": 7.789,
@@ -149,24 +141,28 @@
     "L_p2_04": -0.0,
     "E_p2_04": 7.189
    },
-   "enter": "slide",
+   "enter": "fade",
    "lines": [
     "p2_04"
    ],
    "snd": [
     [
      "power",
-     32.947
+     30.46
     ],
     [
-     "hit",
-     36.252
+     "paper",
+     32.247
+    ],
+    [
+     "mark",
+     35.752
     ]
    ]
   },
   {
    "name": "claude1",
-   "comp": "claude1",
+   "comp": "v2_claude1",
    "props": {},
    "start": 38.049,
    "dur": 8.459,
@@ -177,7 +173,7 @@
     "L_p2_05": -0.0,
     "E_p2_05": 7.659
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p2_05"
    ],
@@ -188,26 +184,28 @@
      40.961
     ],
     [
-     "riser",
-     43.271
-    ],
-    [
-     "boom",
-     43.271
-    ],
-    [
-     "shimmer",
-     43.571
+     "ui",
+     40.961
     ],
     [
      "note",
-     44.633
+     43.271
+    ],
+    [
+     "msg",
+     43.633
+    ],
+    [
+     "type",
+     44.433,
+     1.0,
+     7
     ]
    ]
   },
   {
    "name": "before",
-   "comp": "before",
+   "comp": "v2_before",
    "props": {},
    "start": 46.508,
    "dur": 3.849,
@@ -217,18 +215,14 @@
     "L_p2_06": 0.0,
     "E_p2_06": 3.349
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p2_06"
    ],
    "snd": [
     [
-     "pop",
-     46.808
-    ],
-    [
-     "hit",
-     47.241
+     "whoosh1",
+     46.641
     ],
     [
      "pop",
@@ -238,7 +232,7 @@
   },
   {
    "name": "hold",
-   "comp": "hold",
+   "comp": "v2_hold",
    "props": {},
    "start": 50.357,
    "dur": 5.795,
@@ -247,32 +241,28 @@
     "L_p2_07": 0.0,
     "E_p2_07": 4.595
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p2_07"
    ],
    "snd": [
     [
-     "pop",
-     50.857
+     "ui",
+     50.907
     ],
     [
-     "pop",
-     52.257
+     "ui",
+     51.557
     ],
     [
-     "lock",
-     53.872
-    ],
-    [
-     "sub",
+     "thud",
      53.872
     ]
    ]
   },
   {
    "name": "reason2",
-   "comp": "reason2",
+   "comp": "v2_reason",
    "props": {},
    "start": 56.152,
    "dur": 10.864,
@@ -289,22 +279,26 @@
    ],
    "snd": [
     [
-     "pop",
-     57.248
+     "type",
+     57.048,
+     1.0,
+     6
+    ],
+    [
+     "type",
+     58.538,
+     3.0,
+     14
     ],
     [
      "pop",
-     58.738
-    ],
-    [
-     "hit",
-     64.65
+     59.138
     ]
    ]
   },
   {
    "name": "nov22",
-   "comp": "nov22",
+   "comp": "v2_nov",
    "props": {},
    "start": 67.016,
    "dur": 5.771,
@@ -320,17 +314,11 @@
    ],
    "snd": [
     [
-     "ticks",
-     67.216,
-     30,
-     0.012
-    ],
-    [
-     "hit",
+     "ui",
      69.33
     ],
     [
-     "hit",
+     "ui",
      69.68
     ],
     [
@@ -341,7 +329,7 @@
   },
   {
    "name": "collapse",
-   "comp": "collapse",
+   "comp": "v2_collapse",
    "props": {},
    "start": 72.787,
    "dur": 5.592,
@@ -357,26 +345,30 @@
    ],
    "snd": [
     [
-     "crash",
+     "paper",
+     73.17
+    ],
+    [
+     "thud",
      73.42
     ],
     [
-     "glitch",
-     73.42
+     "mark",
+     73.67
     ],
     [
-     "fire",
-     73.42
+     "paper",
+     74.164
     ],
     [
-     "sub",
-     74.864
+     "mark",
+     74.764
     ]
    ]
   },
   {
    "name": "prison",
-   "comp": "prison",
+   "comp": "v2_prison",
    "props": {},
    "start": 78.379,
    "dur": 5.7,
@@ -392,16 +384,16 @@
    ],
    "snd": [
     [
-     "siren",
-     78.479
+     "paper",
+     78.429
     ],
     [
-     "stamp",
-     79.606
+     "pop",
+     79.506
     ],
     [
-     "door",
-     81.018
+     "paper",
+     80.068
     ],
     [
      "roll",
@@ -409,14 +401,18 @@
      82.268
     ],
     [
-     "boom2",
+     "land",
      82.268
+    ],
+    [
+     "mark",
+     82.018
     ]
    ]
   },
   {
    "name": "shareholder",
-   "comp": "shareholder",
+   "comp": "v2_shareholder",
    "props": {},
    "start": 84.079,
    "dur": 6.227,
@@ -425,28 +421,32 @@
     "L_p2_12": -0.0,
     "E_p2_12": 5.227
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p2_12"
    ],
    "snd": [
     [
-     "pop",
-     84.279
+     "ui",
+     84.329
     ],
     [
-     "pop",
-     84.979
+     "ui",
+     84.579
     ],
     [
-     "stamp",
+     "ui",
+     84.829
+    ],
+    [
+     "thud",
      87.187
     ]
    ]
   },
   {
    "name": "gpt22",
-   "comp": "gpt22",
+   "comp": "v2_gpt",
    "props": {},
    "start": 90.306,
    "dur": 5.431,
@@ -462,31 +462,22 @@
    ],
    "snd": [
     [
-     "roll",
-     90.406,
-     92.418
+     "ui",
+     91.818
     ],
     [
-     "hit",
-     92.418
-    ],
-    [
-     "riser",
-     94.011
-    ],
-    [
-     "boom",
-     94.011
+     "paper",
+     93.661
     ],
     [
      "note",
-     94.411
+     94.211
     ]
    ]
   },
   {
    "name": "million",
-   "comp": "million",
+   "comp": "v2_million",
    "props": {},
    "start": 95.737,
    "dur": 7.1,
@@ -497,41 +488,53 @@
     "L_p2_14": -0.0,
     "E_p2_14": 6.4
    },
-   "enter": "fly",
+   "enter": "cut",
    "lines": [
     "p2_14"
    ],
    "snd": [
     [
+     "msg",
+     95.887
+    ],
+    [
+     "mark",
+     96.484
+    ],
+    [
      "roll",
-     95.984,
+     96.184,
      97.917
     ],
     [
-     "boom",
+     "land",
      97.917
     ],
     [
-     "hit",
+     "pop",
      100.692
     ]
    ]
   },
   {
    "name": "without",
-   "comp": "without",
+   "comp": "v2_without",
    "props": {},
    "start": 102.837,
-   "dur": 6.265,
+   "dur": 11.666,
    "cues": {
     "started": 2.546,
     "without": 4.049,
+    "catch": 9.787,
     "L_p2_15": -0.0,
-    "E_p2_15": 5.165
+    "E_p2_15": 5.165,
+    "L_p2_16": 6.165,
+    "E_p2_16": 10.666
    },
-   "enter": "slide",
+   "enter": "fade",
    "lines": [
-    "p2_15"
+    "p2_15",
+    "p2_16"
    ],
    "snd": [
     [
@@ -539,44 +542,20 @@
      105.383
     ],
     [
-     "hit",
+     "pop",
      106.886
-    ]
-   ]
-  },
-  {
-   "name": "catchup",
-   "comp": "hold",
-   "props": {
-    "late": true
-   },
-   "start": 109.102,
-   "dur": 5.501,
-   "cues": {
-    "catch": 3.622,
-    "L_p2_16": -0.0,
-    "E_p2_16": 4.501
-   },
-   "enter": "fade",
-   "lines": [
-    "p2_16"
-   ],
-   "snd": [
-    [
-     "snip",
-     112.724
     ],
     [
-     "hit",
-     112.724
+     "whoosh1",
+     112.424
     ]
    ]
   },
   {
    "name": "stake",
-   "comp": "stake",
+   "comp": "v2_stake",
    "props": {},
-   "start": 114.603,
+   "start": 114.503,
    "dur": 13.032,
    "cues": {
     "sold": 2.133,
@@ -585,67 +564,67 @@
     "L_p2_17": 0.4,
     "E_p2_17": 12.432
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p2_17"
    ],
    "snd": [
     [
-     "pop",
-     116.436
+     "paper",
+     116.386
+    ],
+    [
+     "mark",
+     117.936
+    ],
+    [
+     "msgs",
+     119.753,
+     2,
+     0.4
     ],
     [
      "roll",
-     120.853,
-     122.353
+     120.653,
+     122.253
     ],
     [
-     "riser",
-     122.353
+     "land",
+     122.253
     ],
     [
-     "boom",
-     122.353
-    ],
-    [
-     "coin",
-     122.403
-    ],
-    [
-     "ticks",
-     124.733,
-     14,
-     0.05
+     "pop",
+     124.433
     ]
    ]
   },
   {
    "name": "tens",
-   "comp": "tens",
+   "comp": "v2_tens",
    "props": {},
-   "start": 127.635,
+   "start": 127.535,
    "dur": 6.471,
    "cues": {
     "tens": 2.867,
     "L_p2_18": -0.0,
     "E_p2_18": 4.971
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p2_18"
    ],
    "snd": [
     [
-     "pop",
-     128.135
+     "paper",
+     127.635
     ],
     [
-     "swell",
+     "mark",
      130.502
     ],
     [
-     "hit",
-     130.502
+     "whoosh1",
+     130.202
     ]
    ]
   },
@@ -653,8 +632,8 @@
    "name": "end2",
    "comp": "black",
    "props": {},
-   "start": 134.106,
-   "dur": 3.5,
+   "start": 134.006,
+   "dur": 1.2,
    "cues": {},
    "enter": "fade",
    "lines": [],
@@ -769,21 +748,21 @@
   },
   {
    "id": "p2_16",
-   "start": 109.102,
+   "start": 109.002,
    "dur": 4.501,
    "file": "/home/claude/anthropic_v2/tts/lines/p2_16.wav",
    "text": "And the company that had held back its own chatbot... Was now playing catch-up."
   },
   {
    "id": "p2_17",
-   "start": 115.003,
+   "start": 114.903,
    "dur": 12.032,
    "file": "/home/claude/anthropic_v2/tts/lines/p2_17.wav",
    "text": "As for that F-T-X stake? In twenty twenty-four, the bankruptcy estate sold it for around one point three billion dollars, money that went toward repaying the people F-T-X burned."
   },
   {
    "id": "p2_18",
-   "start": 127.635,
+   "start": 127.535,
    "dur": 4.971,
    "file": "/home/claude/anthropic_v2/tts/lines/p2_18.wav",
    "text": "Had it held on, that stake would likely be worth tens of billions of dollars today."

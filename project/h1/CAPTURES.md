@@ -110,3 +110,36 @@
 - s1a_pledge 2530x220 — "our co-founders have each pledged to dedicate 80% of their personal equity in Anthropic to" 310,22,2200,60 · "philanthropic causes." 15,82,500,60
 - s1a_revenue 2530x220 — "Our revenue was $33.2 billion" 15,22,690,60 · "up from $2.5 billion" 1790,22,420,60 · "Our operating loss was $1.3 billion" (line 2)
 - FACTS from S-1/A (Nov 17 2026): 825,000,000 shares (801,351,354 by the company + 23,648,646 by selling stockholders); expected price between $70.00 and $78.00 per share; Nasdaq Global Select Market, symbol ANT; Class F share = 50.1% of votes; LTBT elects Class T directors = majority of board; co-founders pledged 80% of their equity to philanthropy; nine-month revenue $33.2B vs $2.5B; nine-month operating loss $1.3B vs $5.2B.
+- ftx_bankrupt2 1340x320 — CoinMarketCap via Yahoo Finance, Nov 11 2022: "FTX CEO Resigns as Exchange Files For Bankruptcy" · "Files For" 950,115,345,88 · "Bankruptcy" 45,205,385,92
+## Added 21:35 (second browser session)
+- wired_memo 1568x251 — WIRED, Jul 21 2025: "Leaked Memo: Anthropic CEO Says the Company Will Pursue Gulf State Investments After All" + dek quoting the memo · "Gulf State Investments" 1043,62,400,58 · "‘No bad person should ever benefit from our success’" 232,186,515,34 · "is a pretty difficult principle to run a business on" 752,186,455,34
+- axios_bloodbath 1568x429 — Axios, May 28 2025: "Behind the Curtain: A white-collar bloodbath" · "white-collar" 1050,205,370,95 · "bloodbath" 32,310,425,95
+- npr_ruling 1568x322 — NPR (via OPB), June 25 2025: "In a first-of-its-kind decision, an AI company wins a copyright infringement lawsuit brought by authors"
+- guardian_iran 1300x200 — The Guardian, Mar 1 2026: "US military reportedly used Claude in Iran strikes despite Trump's ban"
+- oai_dow_agreement 1568x347 (dark) — openai.com, February 28, 2026: "Our agreement with the Department of War"
+- Library screenshots still to crop when needed (rm/public/a/heads): H14_1 Ars "$1.5B copyright settlement approved", H16_1 Washington Examiner "Federal judge rules ... designation ... was illegal", H16_3 "US judge rules Pentagon's blacklisting of Anthropic unlawful", H20_3 Reuters "US appeals court upholds Pentagon's blacklisting of Anthropic" (Sep 25 2026), H20_1 Ars "Court rules Pentagon can blacklist Anthropic...", H18_1 Yahoo "Anthropic's new IPO filing puts its computing bill near $900 billion", H01_3 Business Insider on the 7 cofounders, H15_1 The Information "Pentagon Considers Ending Anthropic Relationship Over Dispute", H04_2 "Anthropic releases IPO filing, plans Nasdaq listing under ANT ticker"
+- ars_settlement 1040x410 (dark) — Ars Technica, Jul 21 2026: "Anthropic's $1.5B copyright settlement approved; only 350 authors opted out" · "$1.5B" 535,22,225,96
+
+## Added 22:20 to 23:10 (third browser session + crops from the stored headline library)
+- axios_maduro 1568x338 — Axios, Feb 13 2026: "Pentagon's use of Claude during Maduro raid sparks Anthropic feud" · "use of Claude during" 530,120,793,76 · "Maduro raid" 80,222,459,76
+- axios_ultimatum 1568x431 — Axios, Feb 24 2026: "Exclusive: Hegseth gives Anthropic until Friday to back down on AI safeguards" · "until Friday" 79,222,419,76
+- cnbc_appstore 1568x426 — CNBC, Feb 28 2026: "Anthropic's Claude hits No. 1 on Apple's top free apps list after Pentagon rejection" · "Claude hits No. 1" 572,84,734,86
+- ti_pentagon 1090x300 — The Information: "Pentagon Considers Ending Anthropic Relationship Over Dispute" (crop of H15_1) · "Dispute" 39,213,258,74
+- reuters_appeals 1635x368 — Reuters via Defense News, Sep 25 2026: "US appeals court upholds Pentagon's blacklisting of Anthropic" (crop of H20_3) · "upholds Pentagon's" 698,118,746,74 · "blacklisting" 30,214,425,74
+- reuters_rehearing 1580x240 — Reuters via Yahoo, Oct 14 2026: "Anthropic seeks rehearing of case over Pentagon's security risk branding" (crop of H02_2) · "seeks rehearing" 330,89,450,62
+- wex_illegal 1390x455 — Washington Examiner via MSN: "Federal judge rules that War Department's designation of Anthropic as a national security risk was illegal" (crop of H16_1; the August 2026 ruling; not used yet)
+- trump_post 1726x1340 (dark) — extra box: "Six Month phase out period" 926,776,468,46
+- ant_series_h_head 1568x199 — "Anthropic raises $65B in Series H funding at $965B post-money valuation", May 28 2026 · "$965B" 561,104,148,58
+- ant_series_h_paras 1568x660, and ant_series_h_47 1568x230 (its second paragraph) — "run-rate revenue crossed $47 billion" 375,180,612,40 (in _47)
+- ant_googlebroadcom_head 1568x256 — full three-line headline (replaces the clipped _cut) · "Google" 351,106,177,56 · "Broadcom" 648,106,255,56
+- claude_cowork_hero 1568x661 (dark) — claude.com/product/cowork: "Claude Cowork / The work behind your best work"
+- tc_cowork 1308x656 (green) — TechCrunch, Jan 12 2026: "Anthropic's new Cowork tool offers Claude Code without the code" · "Claude Code without the" 293,173,906,62 · "code" 59,262,179,60
+- reuters_selloff 1392x332 (dark) — Reuters via Yahoo Finance, Feb 4 2026: "Anthropic's new AI tools deepen selloff in data analytics and software stocks, investors say" · "deepen selloff" 783,110,435,60 · "software stocks," 606,184,499,60
+- oai_ads_head 1568x346 (dark) — openai.com, January 16, 2026: "Our approach to advertising and expanding access to ChatGPT"
+- ant_redeploy_head 1568x165, ant_redeploy_paras 1568x452, ant_redeploy_lifted 1568x90 — "Redeploying Fable 5", anthropic.com, June 30 2026: "As of today, June 30, the export controls on Fable 5 and Mythos 5 have been lifted." (whole line 41,24,1436,42 in _lifted)
+- yahoo_900 1240x290 — Yahoo Finance, Nov 2 2026: "Anthropic's new IPO filing puts its computing bill near $900 billion" (crop of H18_1) · "$900 billion" 845,185,182,64
+- bi_cofounders 1330x205 — Business Insider, Nov 10 2026 (crop of H01_3; not used: the headline assumes the IPO is imminent)
+- news18_ant 1360x370 — News18 via MSN: "Anthropic releases IPO filing, plans Nasdaq listing under ANT ticker" (crop of H04_2) · "IPO filing," 580,202,273,66
+- s1a_risk_c 2530x494, s1a_pledge_c 2530x190, s1a_revenue_c 2530x190 — the three prospectus excerpts cropped to whole lines. Boxes: risk "pose catastrophic or existential" 570,244,720,60 · "risks to humanity," 1300,244,440,60; pledge 310,6,2200,60 and 15,66,500,60; revenue "Our revenue was $33.2 billion" 15,7,690,60 · "up from $2.5 billion" 1790,7,420,60
+- s1_cover extra boxes: "October 26, 2026." 1108,24,298,36 · "FORM S-1" 675,334,221,40
+- ap_965 1280x366 — AP, May 28 2026: "Anthropic vaults to a $965 billion valuation with new funding as Claude demand surges" · "$965 billion valuation" 610,131,586,68 (show with crop=290 to drop the byline row)

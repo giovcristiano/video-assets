@@ -1,5 +1,5 @@
 {
- "total": 193.526,
+ "total": 191.475,
  "scenes": [
   {
    "name": "card9",
@@ -7,7 +7,7 @@
    "props": {
     "num": 9,
     "title": "The IPO",
-    "q": "What is Part 9 called?"
+    "q": "What is Anthropic worth?"
    },
    "start": 0.0,
    "dur": 10.0,
@@ -17,15 +17,15 @@
    "snd": []
   },
   {
-   "name": "thisweek",
-   "comp": "thisweek",
+   "name": "ipo",
+   "comp": "v9_ipo",
    "props": {},
    "start": 10.0,
-   "dur": 3.071,
+   "dur": 3.056,
    "cues": {
-    "week": 1.645,
+    "ipo": 1.645,
     "L_p9_01": 0.4,
-    "E_p9_01": 2.171
+    "E_p9_01": 2.256
    },
    "enter": "cut",
    "lines": [
@@ -33,60 +33,56 @@
    ],
    "snd": [
     [
-     "bell",
-     11.645
-    ],
-    [
-     "boom2",
-     11.645
+     "ui",
+     11.795
     ]
    ]
   },
   {
    "name": "filing",
-   "comp": "filing",
+   "comp": "v9_filing",
    "props": {},
-   "start": 13.071,
+   "start": 13.056,
    "dur": 8.608,
    "cues": {
     "oct": 0.111,
     "files": 3.191,
     "inside": 6.813,
-    "L_p9_02": 0.0,
+    "L_p9_02": -0.0,
     "E_p9_02": 7.808
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p9_02"
    ],
    "snd": [
     [
      "paper",
-     13.071
+     13.156
     ],
     [
-     "pop",
-     13.182
+     "mark",
+     13.767
     ],
     [
-     "stamp",
-     16.562
+     "paper",
+     16.047
+    ],
+    [
+     "mark",
+     16.647
     ],
     [
      "whoosh1",
-     19.584
-    ],
-    [
-     "hit",
-     19.884
+     19.569
     ]
    ]
   },
   {
    "name": "rev9",
-   "comp": "rev9",
+   "comp": "v9_rev",
    "props": {},
-   "start": 21.679,
+   "start": 21.664,
    "dur": 9.52,
    "cues": {
     "rev": 0.032,
@@ -95,43 +91,43 @@
     "L_p9_03": 0.0,
     "E_p9_03": 8.62
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p9_03"
    ],
    "snd": [
     [
-     "pop",
-     21.711
+     "paper",
+     21.764
     ],
     [
      "roll",
-     24.504,
-     26.004
+     24.489,
+     25.989
     ],
     [
-     "riser",
-     26.004
+     "land",
+     25.989
     ],
     [
-     "boom",
-     26.004
+     "mark",
+     25.889
     ],
     [
-     "coin",
-     26.054
+     "mark",
+     27.807
     ],
     [
-     "boom2",
-     28.122
+     "pop",
+     28.207
     ]
    ]
   },
   {
    "name": "customers",
-   "comp": "customers",
+   "comp": "v9_customers",
    "props": {},
-   "start": 31.199,
+   "start": 31.184,
    "dur": 5.685,
    "cues": {
     "n": 0.703,
@@ -139,43 +135,39 @@
     "L_p9_04": 0.0,
     "E_p9_04": 4.885
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p9_04"
    ],
    "snd": [
     [
      "roll",
-     31.702,
-     33.002
+     31.687,
+     32.987
     ],
     [
      "ticks",
-     31.702,
-     16,
-     0.08
+     31.687,
+     14,
+     0.09
     ],
     [
-     "boom2",
-     33.002
+     "land",
+     32.987
     ],
     [
-     "hit",
-     34.041
-    ],
-    [
-     "coin",
-     34.041
+     "pop",
+     34.026
     ]
    ]
   },
   {
    "name": "profit",
-   "comp": "quarter",
+   "comp": "v9_quarter",
    "props": {
     "step": 0
    },
-   "start": 36.884,
+   "start": 36.869,
    "dur": 10.061,
    "cues": {
     "q2": 0.726,
@@ -185,49 +177,41 @@
     "L_p9_05": 0.0,
     "E_p9_05": 9.161
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p9_05"
    ],
    "snd": [
     [
-     "thud",
-     36.01
-    ],
-    [
      "pop",
-     39.771
+     37.395
     ],
     [
      "whoosh1",
-     41.245
+     41.13
     ],
     [
-     "boom",
-     42.045
-    ],
-    [
-     "shimmer",
-     42.045
+     "ui",
+     41.83
     ],
     [
      "roll",
-     42.622,
-     43.822
+     42.607,
+     43.807
     ],
     [
-     "coin",
-     43.822
+     "land",
+     43.807
     ]
    ]
   },
   {
    "name": "nolast",
-   "comp": "quarter",
+   "comp": "v9_quarter",
    "props": {
     "step": 1
    },
-   "start": 46.945,
+   "start": 46.93,
    "dur": 4.243,
    "cues": {
     "last": 0.029,
@@ -242,23 +226,23 @@
    "snd": [
     [
      "thud",
-     46.974
+     47.059
     ],
     [
      "whoosh1",
-     49.384
+     48.769
     ],
     [
-     "boom2",
-     50.184
+     "ui",
+     49.569
     ]
    ]
   },
   {
    "name": "paper9",
-   "comp": "paper9",
+   "comp": "v9_paper",
    "props": {},
-   "start": 51.188,
+   "start": 51.173,
    "dur": 14.998,
    "cues": {
     "paper": 0.386,
@@ -269,148 +253,119 @@
     "L_p9_07": 0.3,
     "E_p9_07": 13.998
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p9_07"
    ],
    "snd": [
     [
-     "pop",
-     51.574
-    ],
-    [
      "roll",
-     54.321,
-     55.721
+     54.306,
+     55.706
     ],
     [
-     "crash",
-     55.721
+     "land",
+     55.706
     ],
     [
-     "boom",
-     55.721
+     "whoosh1",
+     57.694
     ],
     [
-     "whoosh",
-     57.709
-    ],
-    [
-     "hit",
-     60.245
+     "ui",
+     58.494
     ],
     [
      "pop",
-     62.235
+     60.23
     ]
    ]
   },
   {
    "name": "plan",
-   "comp": "plan",
+   "comp": "v9_plan",
    "props": {},
-   "start": 66.186,
-   "dur": 13.133,
+   "start": 66.171,
+   "dur": 18.979,
    "cues": {
     "plan": 0.34,
     "shares": 1.358,
     "ant": 5.722,
-    "tn": 9.837,
+    "price": 9.028,
+    "tn": 15.587,
     "L_p9_08": 0.3,
-    "E_p9_08": 12.033
+    "E_p9_08": 17.879
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p9_08"
    ],
    "snd": [
     [
+     "paper",
+     66.271
+    ],
+    [
+     "mark",
+     67.829
+    ],
+    [
      "pop",
-     66.526
+     68.829
     ],
     [
-     "hit",
-     67.544
+     "whoosh1",
+     70.593
     ],
     [
-     "bell",
-     71.908
+     "mark",
+     71.793
     ],
     [
-     "boom2",
-     71.908
+     "pop",
+     72.393
+    ],
+    [
+     "whoosh1",
+     73.899
+    ],
+    [
+     "mark",
+     75.099
     ],
     [
      "roll",
-     75.823,
-     77.323
+     75.199,
+     76.599
     ],
     [
-     "riser",
-     77.323
+     "land",
+     76.599
     ],
     [
-     "boom",
-     77.323
+     "roll",
+     81.558,
+     82.958
     ],
     [
-     "coin",
-     77.373
-    ]
-   ]
-  },
-  {
-   "name": "debut",
-   "comp": "debut",
-   "props": {},
-   "start": 79.319,
-   "dur": 7.023,
-   "cues": {
-    "second": 1.065,
-    "spacex": 4.758,
-    "L_p9_09": 0.0,
-    "E_p9_09": 6.123
-   },
-   "enter": "push",
-   "lines": [
-    "p9_09"
-   ],
-   "snd": [
-    [
-     "pop",
-     79.519
-    ],
-    [
-     "whoosh1",
-     80.384
-    ],
-    [
-     "boom2",
-     80.384
-    ],
-    [
-     "whoosh1",
-     84.077
-    ],
-    [
-     "hit",
-     84.477
+     "land",
+     82.958
     ]
    ]
   },
   {
    "name": "each",
-   "comp": "founders9",
+   "comp": "v9_founders",
    "props": {
     "step": 0
    },
-   "start": 86.342,
-   "dur": 6.405,
+   "start": 85.15,
+   "dur": 7.301,
    "cues": {
-    "seven": 1.115,
-    "bn": 3.714,
+    "seven": 1.873,
+    "bn": 4.729,
     "L_p9_10": 0.3,
-    "E_p9_10": 5.505
+    "E_p9_10": 6.401
    },
    "enter": "fade",
    "lines": [
@@ -418,33 +373,33 @@
    ],
    "snd": [
     [
-     "steps",
-     86.857,
+     "paper",
+     85.25
+    ],
+    [
+     "msgs",
+     86.523,
      7,
-     0.16
+     0.12
     ],
     [
      "roll",
-     89.856,
-     91.156
+     89.679,
+     90.979
     ],
     [
-     "boom",
-     91.156
-    ],
-    [
-     "coin",
-     91.206
+     "land",
+     90.979
     ]
    ]
   },
   {
    "name": "pledge",
-   "comp": "founders9",
+   "comp": "v9_founders",
    "props": {
     "step": 1
    },
-   "start": 92.747,
+   "start": 92.451,
    "dur": 4.157,
    "cues": {
     "all": 0.135,
@@ -458,29 +413,29 @@
    ],
    "snd": [
     [
-     "pop",
-     92.882
+     "paper",
+     92.486
+    ],
+    [
+     "mark",
+     93.991
     ],
     [
      "roll",
-     94.587,
-     95.787
+     94.291,
+     95.491
     ],
     [
-     "boom2",
-     95.787
-    ],
-    [
-     "shimmer",
-     95.787
+     "land",
+     95.491
     ]
    ]
   },
   {
    "name": "control",
-   "comp": "control",
+   "comp": "v9_control",
    "props": {},
-   "start": 96.904,
+   "start": 96.608,
    "dur": 11.248,
    "cues": {
     "control": 1.28,
@@ -497,40 +452,45 @@
    ],
    "snd": [
     [
-     "hit",
-     98.184
-    ],
-    [
-     "lock",
-     99.523
-    ],
-    [
-     "whoosh1",
-     101.267
-    ],
-    [
-     "hit",
-     102.367
+     "paper",
+     96.708
     ],
     [
      "pop",
-     103.729
+     99.227
+    ],
+    [
+     "mark",
+     100.971
+    ],
+    [
+     "roll",
+     101.071,
+     102.071
+    ],
+    [
+     "land",
+     102.071
     ],
     [
      "whoosh1",
-     105.198
+     102.533
     ],
     [
-     "hit",
-     106.298
+     "mark",
+     104.602
+    ],
+    [
+     "ui",
+     105.502
     ]
    ]
   },
   {
    "name": "passenger",
-   "comp": "passenger",
+   "comp": "v9_passenger",
    "props": {},
-   "start": 108.152,
+   "start": 107.856,
    "dur": 5.542,
    "cues": {
     "buy": 0.589,
@@ -545,24 +505,20 @@
    ],
    "snd": [
     [
-     "sub",
-     108.252
-    ],
-    [
-     "hit",
-     110.225
+     "ui",
+     109.929
     ],
     [
      "thud",
-     111.093
+     111.147
     ]
    ]
   },
   {
    "name": "fineprint9",
-   "comp": "fineprint9",
+   "comp": "v9_fineprint",
    "props": {},
-   "start": 113.694,
+   "start": 113.398,
    "dur": 4.955,
    "cues": {
     "fine": 1.331,
@@ -577,34 +533,37 @@
    "snd": [
     [
      "paper",
-     115.025
-    ],
-    [
-     "paper",
-     115.325
+     114.729
     ],
     [
      "roll",
-     115.459,
-     116.759
+     115.163,
+     116.463
     ],
     [
-     "boom2",
-     116.759
+     "ticks",
+     115.163,
+     16,
+     0.08
+    ],
+    [
+     "land",
+     116.463
     ]
    ]
   },
   {
    "name": "risks",
-   "comp": "risks",
+   "comp": "v9_risks",
    "props": {},
-   "start": 118.649,
+   "start": 118.353,
    "dur": 14.13,
    "cues": {
     "bill": 0.495,
     "pent": 3.906,
     "inv": 7.262,
     "sup": 10.472,
+    "comp": 12.244,
     "L_p9_15": 0.0,
     "E_p9_15": 3.563,
     "L_p9_16": 3.863,
@@ -612,7 +571,7 @@
     "L_p9_17": 6.382,
     "E_p9_17": 13.23
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p9_15",
     "p9_16",
@@ -620,47 +579,43 @@
    ],
    "snd": [
     [
-     "thud",
-     119.144
+     "paper",
+     118.348
     ],
     [
-     "hit",
-     119.144
+     "paper",
+     122.159
     ],
     [
-     "thud",
-     122.555
-    ],
-    [
-     "hit",
-     122.555
-    ],
-    [
-     "thud",
-     125.911
-    ],
-    [
-     "hit",
-     125.911
+     "paper",
+     125.215
     ],
     [
      "pop",
-     129.121
+     125.615
+    ],
+    [
+     "pop",
+     128.825
+    ],
+    [
+     "pop",
+     130.597
     ]
    ]
   },
   {
    "name": "exist",
-   "comp": "exist",
+   "comp": "v9_exist",
    "props": {},
-   "start": 132.779,
-   "dur": 9.437,
+   "start": 132.483,
+   "dur": 9.416,
    "cues": {
     "own": 1.126,
     "cat": 4.872,
     "soc": 7.154,
     "L_p9_18": 0.4,
-    "E_p9_18": 8.037
+    "E_p9_18": 8.016
    },
    "enter": "cut",
    "lines": [
@@ -669,27 +624,23 @@
    "snd": [
     [
      "paper",
-     133.905
+     132.583
     ],
     [
-     "boom",
-     137.651
+     "mark",
+     137.255
     ],
     [
-     "sub",
-     137.651
-    ],
-    [
-     "thud",
-     139.933
+     "mark",
+     139.337
     ]
    ]
   },
   {
    "name": "think",
-   "comp": "think",
+   "comp": "v9_think",
    "props": {},
-   "start": 142.216,
+   "start": 141.899,
    "dur": 13.527,
    "cues": {
     "think": 0.652,
@@ -706,32 +657,32 @@
    ],
    "snd": [
     [
-     "pop",
-     142.868
+     "paper",
+     144.578
     ],
     [
-     "hit",
-     146.095
+     "mark",
+     145.878
     ],
     [
-     "hit",
-     148.514
+     "paper",
+     147.897
     ],
     [
-     "pen",
-     151.646
+     "mark",
+     151.429
     ],
     [
-     "boom2",
-     153.807
+     "thud",
+     153.74
     ]
    ]
   },
   {
    "name": "fiveyears",
-   "comp": "fiveyears",
+   "comp": "v9_five",
    "props": {},
-   "start": 155.743,
+   "start": 155.426,
    "dur": 6.143,
    "cues": {
     "five": 0.561,
@@ -745,73 +696,70 @@
    ],
    "snd": [
     [
-     "rewind",
-     156.304
-    ],
-    [
      "roll",
-     156.304,
-     157.304
+     155.987,
+     156.787
     ],
     [
-     "hit",
-     157.304
+     "land",
+     156.787
     ],
     [
-     "steps",
-     159.223,
-     6,
-     0.3
+     "msgs",
+     158.706,
+     3,
+     0.35
     ]
    ]
   },
   {
    "name": "today",
-   "comp": "today",
+   "comp": "v9_today",
    "props": {},
-   "start": 161.886,
-   "dur": 5.119,
+   "start": 161.569,
+   "dur": 4.991,
    "cues": {
-    "today": 0.342,
-    "val": 1.432,
+    "now": 0.365,
+    "val": 1.417,
     "L_p9_21": 0.3,
-    "E_p9_21": 4.119
+    "E_p9_21": 3.991
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p9_21"
    ],
    "snd": [
     [
-     "swell",
-     161.886
+     "paper",
+     161.669
     ],
     [
-     "pop",
-     162.228
+     "roll",
+     162.134,
+     163.334
     ],
     [
-     "boom",
-     163.318
+     "land",
+     163.334
     ],
     [
-     "shimmer",
-     163.318
+     "mark",
+     163.334
     ]
    ]
   },
   {
    "name": "bet",
-   "comp": "bet",
+   "comp": "v9_bet",
    "props": {},
-   "start": 167.005,
-   "dur": 11.131,
+   "start": 166.56,
+   "dur": 11.024,
    "cues": {
     "bet": 1.398,
     "bubble": 3.651,
-    "find": 7.051,
+    "nobody": 7.051,
     "L_p9_22": 0.5,
-    "E_p9_22": 8.531
+    "E_p9_22": 8.424
    },
    "enter": "fade",
    "lines": [
@@ -819,24 +767,24 @@
    ],
    "snd": [
     [
-     "hit",
-     168.403
+     "type",
+     167.458,
+     1.8,
+     20
     ],
     [
-     "coin",
-     168.403
+     "type",
+     169.711,
+     2.0,
+     22
     ],
     [
-     "hit",
-     170.656
+     "ui",
+     173.161
     ],
     [
-     "sub",
-     170.656
-    ],
-    [
-     "boom",
-     174.056
+     "note",
+     173.911
     ]
    ]
   },
@@ -844,8 +792,8 @@
    "name": "black9",
    "comp": "black",
    "props": {},
-   "start": 178.135,
-   "dur": 2.8,
+   "start": 177.584,
+   "dur": 1.8,
    "cues": {},
    "enter": "fade",
    "lines": [],
@@ -853,9 +801,9 @@
   },
   {
    "name": "outro",
-   "comp": "outro",
+   "comp": "v9_outro",
    "props": {},
-   "start": 180.935,
+   "start": 179.384,
    "dur": 9.491,
    "cues": {
     "sub": 2.339,
@@ -869,22 +817,18 @@
    ],
    "snd": [
     [
-     "bell",
-     183.274
+     "ui",
+     181.723
     ],
     [
-     "hit",
-     183.274
+     "type",
+     184.076,
+     2.0,
+     22
     ],
     [
-     "pop",
-     185.827
-    ],
-    [
-     "ticks",
-     186.127,
-     5,
-     0.12
+     "ui",
+     186.576
     ]
    ]
   },
@@ -892,8 +836,8 @@
    "name": "end9",
    "comp": "black",
    "props": {},
-   "start": 190.426,
-   "dur": 2.8,
+   "start": 188.875,
+   "dur": 2.3,
    "cues": {},
    "enter": "fade",
    "lines": [],
@@ -904,160 +848,153 @@
   {
    "id": "p9_01",
    "start": 10.4,
-   "dur": 1.771,
+   "dur": 1.856,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_01.wav",
-   "text": "Which brings us to this week."
+   "text": "Which brings us to the I-P-O."
   },
   {
    "id": "p9_02",
-   "start": 13.071,
+   "start": 13.056,
    "dur": 7.808,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_02.wav",
    "text": "On October twenty-sixth, Anthropic publishes its I-P-O filing. And for the first time, anyone can look inside."
   },
   {
    "id": "p9_03",
-   "start": 21.679,
+   "start": 21.664,
    "dur": 8.62,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p9_03.wav",
    "text": "Revenue for the first nine months of twenty twenty-six: thirty-three point two billion dollars. About thirteen times the year before."
   },
   {
    "id": "p9_04",
-   "start": 31.199,
+   "start": 31.184,
    "dur": 4.885,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_04.wav",
    "text": "More than nineteen hundred customers, each paying over a million dollars a year."
   },
   {
    "id": "p9_05",
-   "start": 36.884,
+   "start": 36.869,
    "dur": 9.161,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p9_05.wav",
    "text": "And in the second quarter, something Anthropic had never done before: an operating profit. Nine hundred and seventy-four million dollars."
   },
   {
    "id": "p9_06",
-   "start": 46.945,
+   "start": 46.93,
    "dur": 3.243,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_06.wav",
    "text": "It didn't last. The next quarter, it was back to a loss."
   },
   {
    "id": "p9_07",
-   "start": 51.488,
+   "start": 51.473,
    "dur": 13.698,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p9_07.wav",
    "text": "On paper, the losses look terrifying: more than one hundred billion dollars in nine months. But over ninety percent of that is an accounting effect, caused by the company's own value rising so fast."
   },
   {
    "id": "p9_08",
-   "start": 66.486,
-   "dur": 11.733,
+   "start": 66.471,
+   "dur": 17.579,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_08.wav",
-   "text": "The plan: sell eight hundred and twenty-five million shares on the Nasdaq, under the ticker A-N-T, at a price that values the company at around one point four trillion dollars."
-  },
-  {
-   "id": "p9_09",
-   "start": 79.319,
-   "dur": 6.123,
-   "file": "/home/claude/anthropic_v2/tts/lines/p9_09.wav",
-   "text": "It's set to be the second-biggest stock market debut in history, behind only SpaceX in June."
+   "text": "The plan: sell eight hundred and twenty-five million shares on the Nasdaq, under the ticker A-N-T. The shares are expected to price between seventy and seventy-eight dollars each. At the top of that range, the company would be worth around one point four trillion dollars."
   },
   {
    "id": "p9_10",
-   "start": 86.642,
-   "dur": 5.205,
+   "start": 85.45,
+   "dur": 6.101,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_10.wav",
-   "text": "Each of the seven co-founders holds a stake worth around eighteen billion dollars."
+   "text": "At that price, each of the seven co-founders holds a stake worth around eighteen billion dollars."
   },
   {
    "id": "p9_11",
-   "start": 92.747,
+   "start": 92.451,
    "dur": 3.157,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_11.wav",
    "text": "All seven have pledged to give away eighty percent of it."
   },
   {
    "id": "p9_12",
-   "start": 97.204,
+   "start": 96.908,
    "dur": 10.048,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_12.wav",
    "text": "And they're not giving up control. Through a special share, the founders keep just over half the votes. And that outside trust still picks the majority of the board."
   },
   {
    "id": "p9_13",
-   "start": 108.652,
+   "start": 108.356,
    "dur": 3.742,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p9_13.wav",
    "text": "If you buy this stock, you're a passenger. Not a driver."
   },
   {
    "id": "p9_14",
-   "start": 113.994,
+   "start": 113.698,
    "dur": 3.755,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_14.wav",
    "text": "And then there's the fine print. Ninety-four pages of risks."
   },
   {
    "id": "p9_15",
-   "start": 118.649,
+   "start": 118.353,
    "dur": 3.563,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_15.wav",
    "text": "That nine hundred billion dollar bill for computing power."
   },
   {
    "id": "p9_16",
-   "start": 122.512,
+   "start": 122.216,
    "dur": 2.219,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_16.wav",
    "text": "The unresolved fight with the Pentagon."
   },
   {
    "id": "p9_17",
-   "start": 125.031,
+   "start": 124.735,
    "dur": 6.848,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_17.wav",
    "text": "The fact that its biggest investors, Amazon and Google, are also its biggest suppliers, and its competitors."
   },
   {
    "id": "p9_18",
-   "start": 133.179,
-   "dur": 7.637,
+   "start": 132.883,
+   "dur": 7.616,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_18.wav",
-   "text": "And in its own filing, the company warns that advanced AI could pose catastrophic or existential risks to society."
+   "text": "And in its own filing, the company warns that advanced AI could pose catastrophic or existential risks to humanity."
   },
   {
    "id": "p9_19",
-   "start": 142.816,
+   "start": 142.499,
    "dur": 11.627,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_19.wav",
    "text": "Think about that. A company started by people who were scared of what AI could do... Is now asking the public to buy shares in it, and telling them, in writing, why they should be scared too."
   },
   {
    "id": "p9_20",
-   "start": 156.243,
+   "start": 155.926,
    "dur": 4.843,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_20.wav",
    "text": "Five years ago, it was a handful of researchers walking out of OpenAI."
   },
   {
    "id": "p9_21",
-   "start": 162.186,
-   "dur": 3.819,
+   "start": 161.869,
+   "dur": 3.691,
    "file": "/home/claude/anthropic_v2/tts/lines/p9_21.wav",
-   "text": "Today, it might be one of the most valuable companies on the planet."
+   "text": "Now, it's valued alongside the biggest companies on the planet."
   },
   {
    "id": "p9_22",
-   "start": 167.505,
-   "dur": 8.031,
+   "start": 167.06,
+   "dur": 7.924,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p9_22.wav",
-   "text": "Whether that's the greatest bet in business history... Or the top of the biggest bubble we've ever seen... We're about to find out."
+   "text": "Whether that's the greatest bet in business history... Or the top of the biggest bubble we've ever seen... Nobody knows yet."
   },
   {
    "id": "out1",
-   "start": 181.335,
+   "start": 179.784,
    "dur": 6.891,
    "file": "/home/claude/anthropic_v2/tts/lines/out1.wav",
    "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."

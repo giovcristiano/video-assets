@@ -19,9 +19,9 @@ export const Cam3 = ({t, dur, rx = [0, 0], ry = [0, 0], z = [0, 0], x = [0, 0], 
   return <AbsoluteFill style={{perspective: persp, perspectiveOrigin: origin, ...style}}><AbsoluteFill style={{transformStyle: 'preserve-3d', transform: `translate3d(${L(x)}px, ${L(y)}px, ${L(z)}px) rotateX(${L(rx)}deg) rotateY(${L(ry)}deg) scale(${L(s)})`, transformOrigin: origin}}>{children}</AbsoluteFill></AbsoluteFill>; };
 
 // a real capture (page, post, paper) as a card, with marker highlights given in the image's own pixels
-export const Shot = ({src, iw, ih, w, t = 0, hl = [], radius = 14, dark, cap, capAt = 0, style, ext = 'png', crop}) => { const h = w * ih / iw, sc = w / iw; const vh = crop ? crop * sc : h;
+export const Shot = ({src, iw, ih, w, t = 0, hl = [], radius = 14, dark, cap, capAt = 0, style, ext = 'png', crop, bare}) => { const h = w * ih / iw, sc = w / iw; const vh = crop ? crop * sc : h;
   return <div style={{width: w, ...style}}>
-    <div style={{width: w, height: vh, position: 'relative', borderRadius: radius, overflow: 'hidden', boxShadow: '0 50px 120px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.09)'}}>
+    <div style={{width: w, height: vh, position: 'relative', borderRadius: bare ? 0 : radius, overflow: 'hidden', boxShadow: bare ? 'none' : '0 50px 120px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.09)'}}>
       <Img src={staticFile(`a/shots/${src}.${ext}`)} style={{width: w, height: h, display: 'block'}}/>
       {hl.map((q, i) => { const k = eo(seg(t, q.at, q.at + (q.d || .45)));
         return k > 0 ? <div key={i} style={{position: 'absolute', left: q.x * sc - 5, top: q.y * sc - 3, width: (q.w * sc + 10) * k, height: q.h * sc + 6, background: q.c || (dark ? 'rgba(217,119,87,.62)' : 'rgba(255,190,50,.6)'), mixBlendMode: dark ? 'screen' : 'multiply', borderRadius: 5}}/> : null; })}
@@ -86,3 +86,39 @@ export const Thinking = ({t, at = 0, label = 'Thinking', s = 44}) => t < at ? nu
 // memory toast
 export const Toast = ({t, at, children, icon = 'bookmark', s = 34}) => t < at ? null : <div style={{display: 'flex', alignItems: 'center', gap: s * .45, background: C7.panel2, border: `1.5px solid ${C7.line}`, borderRadius: s * .5, padding: `${s * .5}px ${s * .8}px`, boxShadow: '0 30px 80px rgba(0,0,0,.6)', ...fadeUp(t, at, .35, 26)}}>
   <Mask name={icon} size={s * 1.05} c={C7.clay}/><T7 s={s} w={500}>{children}</T7></div>;
+
+// layout helpers shared by the parts
+export const Mid = ({children, style}) => <AbsoluteFill style={{alignItems: 'center', justifyContent: 'center', ...style}}>{children}</AbsoluteFill>;
+// full-frame real photo or clip, slow push, darkened towards the bottom
+export const Full = ({src, vid, t, dur, from = 1.03, to = 1.12, pos = '50% 50%', dim = .25, vfrom = 0}) => <AbsoluteFill style={{background: '#000'}}>
+  <AbsoluteFill style={{transform: `scale(${lerp(from, to, clamp(t / dur))})`}}>{vid ? <Clip src={`a/video/${vid}.mp4`} from={vfrom}/> : <Img src={staticFile(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos}}/>}</AbsoluteFill>
+  <AbsoluteFill style={{background: `linear-gradient(180deg, rgba(0,0,0,${dim * .5}) 0%, rgba(0,0,0,${dim * .3}) 50%, rgba(0,0,0,${Math.min(.85, dim + .45)}) 100%)`}}/></AbsoluteFill>;
+// switch row whose state is given directly (k: 0 off .. 1 on), so it can also be turned off
+export const Row = ({t, at = 0, label, sub, subc, k = 0, s = 40, w = 900, last}) => <div style={{width: w, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: `${s * .66}px 0`, borderBottom: last ? 'none' : `1px solid ${C7.line}`, ...fadeUp(t, at, .35, 14)}}>
+  <div><T7 s={s} w={520}>{label}</T7>{sub && <T7 s={s * .62} c={subc || C7.dim} style={{marginTop: 6}}>{sub}</T7>}</div>
+  <div style={{width: s * 2.1, height: s * 1.16, borderRadius: s, background: k > .5 ? C7.clay : '#55514a', position: 'relative', flexShrink: 0}}><div style={{position: 'absolute', top: s * .11, left: lerp(s * .11, s * 1.05, k), width: s * .94, height: s * .94, borderRadius: '50%', background: '#fff', boxShadow: '0 2px 8px rgba(0,0,0,.4)'}}/></div></div>;
+// month grid with marked days: marks = {11: {at, c, fill}}; first = weekday index of the 1st (0 = Monday)
+export const Cal = ({t, title, days = 30, first = 0, marks = {}, w = 760}) => { const cw = w / 7, ch = cw * .76; const rows = Math.ceil((first + days) / 7);
+  return <div style={{width: w}}>
+    <T7 s={w * .068} f="SSerif" w={500}>{title}</T7>
+    <div style={{display: 'flex', marginTop: w * .03}}>{['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'].map(d => <div key={d} style={{width: cw}}><T7 s={w * .028} c={C7.dim} style={{textAlign: 'center'}}>{d}</T7></div>)}</div>
+    <div style={{display: 'flex', flexWrap: 'wrap', marginTop: w * .012}}>{Array.from({length: rows * 7}, (_, i) => { const day = i - first + 1; const m = marks[day]; const k = m ? eo5(seg(t, m.at, m.at + .3)) : 0; const col = (m && m.c) || C7.clay; const kr = m && m.ring != null ? eo5(seg(t, m.ring, m.ring + .3)) : 0;   // ring: time an outline appears, before (or without) the fill
+      return <div key={i} style={{width: cw, height: ch, display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative'}}>
+        {day >= 1 && day <= days && <>
+          {m && kr > 0 && k < 1 && <div style={{position: 'absolute', width: ch * .84, height: ch * .84, borderRadius: '50%', border: `${Math.max(2, w * .004)}px solid ${hexA(col, kr)}`, transform: `scale(${lerp(1.5, 1, kr)})`}}/>}
+          {m && k > 0 && <div style={{position: 'absolute', width: ch * .84, height: ch * .84, borderRadius: '50%', background: m.fill ? hexA(col, k) : 'transparent', border: `${Math.max(2, w * .004)}px solid ${hexA(col, k)}`, transform: `scale(${lerp(1.5, 1, k)})`}}/>}
+          <T7 s={w * .044} w={m && k > .5 ? 650 : 450} c={m && m.fill && k > .5 ? (m.tc || '#fff') : C7.text} style={{position: 'relative', opacity: m ? 1 : .7}}>{day}</T7></>}
+      </div>; })}</div></div>; };
+
+// ---------------------------------------------------------------- shared by the later parts
+export const Chip = ({children, c = C7.text, bg = '#3a3833', s = 30, style}) => <div style={{background: bg, borderRadius: s * .5, padding: `${s * .3}px ${s * .75}px`, whiteSpace: 'nowrap', display: 'inline-flex', ...style}}><T7 s={s} c={c} w={540}>{children}</T7></div>;
+export const Card = ({w, h, children, style, hot}) => <div style={{width: w, height: h, background: C7.panel, borderRadius: 22, boxShadow: `0 40px 100px rgba(0,0,0,.6), 0 0 0 ${hot ? 3 : 1}px ${hot || 'rgba(255,255,255,.08)'}`, padding: '38px 44px', boxSizing: 'border-box', ...style}}>{children}</div>;
+export const Sw = ({k, s = 40}) => <div style={{width: s * 2.1, height: s * 1.16, borderRadius: s, background: k > .5 ? C7.clay : '#55514a', position: 'relative', flexShrink: 0}}><div style={{position: 'absolute', top: s * .11, left: lerp(s * .11, s * 1.05, k), width: s * .94, height: s * .94, borderRadius: '50%', background: '#fff', boxShadow: '0 2px 8px rgba(0,0,0,.4)'}}/></div>;
+export const AppIcon = ({name, size = 76, bg = '#3a3833', c = C7.text}) => <div style={{width: size, height: size, borderRadius: size * .24, background: bg, display: 'flex', alignItems: 'center', justifyContent: 'center', flexShrink: 0}}><Mask name={name} size={size * .62} c={c}/></div>;
+// icon, name, status line, and a switch (or anything else) on the right
+export const AccessRow = ({t, at = -1, icon, ibg, ic, name, sub, subc, k, s = 44, last, right}) => <div style={{display: 'flex', alignItems: 'center', gap: s * .6, padding: `${s * .55}px 0`, borderBottom: last ? 'none' : `1px solid ${C7.line}`, ...fadeUp(t, at, .35, 14)}}>
+  <AppIcon name={icon} bg={ibg} c={ic} size={s * 1.7}/>
+  <div style={{flex: 1}}><T7 s={s} w={560}>{name}</T7>{sub && <T7 s={s * .6} c={subc || C7.dim} style={{marginTop: 4}}>{sub}</T7>}</div>{right || <Sw k={k} s={s}/>}</div>;
+// big figure in the house style: digits in white, the unit in clay
+export const Big = ({v, s = 220, unit = 'B', pre = '$', c = C7.text, uc = C7.clay, style}) => <div style={{fontFamily: 'Inter', fontWeight: 740, fontSize: s, letterSpacing: -s * .034, lineHeight: 1, color: c, fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap', textShadow: '0 10px 60px rgba(0,0,0,.6)', ...style}}>{pre}{v}<span style={{color: uc}}>{unit}</span></div>;
+export const Clock = ({m, s = 170, c = C7.text}) => <Big v={`${Math.floor(m / 60)}:${String(m % 60).padStart(2, '0')}`} pre="" unit=" PM" s={s} c={c}/>;

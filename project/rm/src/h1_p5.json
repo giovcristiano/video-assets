@@ -1,5 +1,5 @@
 {
- "total": 163.609,
+ "total": 161.309,
  "scenes": [
   {
    "name": "card5",
@@ -7,7 +7,7 @@
    "props": {
     "num": 5,
     "title": "The Weapon",
-    "q": "What is Part 5 called?"
+    "q": "What happens when Claude learns to code?"
    },
    "start": 0.0,
    "dur": 10.0,
@@ -18,7 +18,7 @@
   },
   {
    "name": "cc",
-   "comp": "cc",
+   "comp": "v5_cc",
    "props": {},
    "start": 10.0,
    "dur": 7.662,
@@ -35,33 +35,26 @@
    ],
    "snd": [
     [
-     "roll",
-     10.1,
-     11.095
+     "paper",
+     10.1
     ],
     [
-     "hit",
-     11.095
+     "paper",
+     12.58
     ],
     [
-     "pop",
+     "mark",
      14.18
     ],
     [
-     "type",
-     16.216,
-     0.35,
-     6
-    ],
-    [
-     "hit",
-     16.216
+     "mark",
+     15.716
     ]
    ]
   },
   {
    "name": "term",
-   "comp": "term",
+   "comp": "v5_term",
    "props": {},
    "start": 17.662,
    "dur": 5.272,
@@ -71,26 +64,26 @@
     "L_p5_02": -0.0,
     "E_p5_02": 4.672
    },
-   "enter": "fly",
+   "enter": "cut",
    "lines": [
     "p5_02"
    ],
    "snd": [
     [
-     "hit",
-     19.185
+     "type",
+     19.339,
+     0.6,
+     6
     ],
     [
-     "type",
-     19.639,
-     1.2,
-     14
+     "ui",
+     20.339
     ]
    ]
   },
   {
    "name": "loop",
-   "comp": "loop",
+   "comp": "v5_loop",
    "props": {},
    "start": 22.934,
    "dur": 9.297,
@@ -103,31 +96,31 @@
     "L_p5_03": -0.0,
     "E_p5_03": 8.597
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p5_03"
    ],
    "snd": [
     [
      "type",
-     23.002,
-     1.2,
+     23.202,
+     1.5,
      22
     ],
     [
-     "hit",
+     "ui",
      26.253
     ],
     [
-     "hit",
+     "ui",
      27.976
     ],
     [
-     "hit",
+     "ui",
      28.803
     ],
     [
-     "hit",
+     "ui",
      29.379
     ],
     [
@@ -138,7 +131,7 @@
   },
   {
    "name": "launch5",
-   "comp": "launch5",
+   "comp": "v5_launch",
    "props": {},
    "start": 32.231,
    "dur": 7.441,
@@ -155,30 +148,24 @@
    ],
    "snd": [
     [
+     "whoosh1",
+     34.215
+    ],
+    [
      "pop",
-     33.236
-    ],
-    [
-     "snip",
-     34.515
-    ],
-    [
-     "hit",
      34.715
     ],
     [
-     "shimmer",
-     37.647
-    ],
-    [
-     "hit",
-     37.647
+     "ticks",
+     37.347,
+     18,
+     0.07
     ]
    ]
   },
   {
    "name": "perfect",
-   "comp": "perfect",
+   "comp": "v5_perfect",
    "props": {},
    "start": 39.672,
    "dur": 7.789,
@@ -189,36 +176,28 @@
     "L_p5_05": -0.0,
     "E_p5_05": 7.189
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p5_05"
    ],
    "snd": [
     [
-     "pop",
-     39.972
-    ],
-    [
-     "hit",
+     "ui",
      42.498
     ],
     [
-     "hit",
+     "ui",
      43.784
     ],
     [
-     "hit",
+     "ui",
      46.089
-    ],
-    [
-     "coin",
-     46.189
     ]
    ]
   },
   {
    "name": "bn1",
-   "comp": "bn1",
+   "comp": "v5_bn1",
    "props": {},
    "start": 47.461,
    "dur": 7.584,
@@ -228,37 +207,41 @@
     "L_p5_06": -0.0,
     "E_p5_06": 6.784
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p5_06"
    ],
    "snd": [
     [
-     "pop",
-     47.508
+     "paper",
+     47.561
+    ],
+    [
+     "paper",
+     48.461
+    ],
+    [
+     "mark",
+     49.461
     ],
     [
      "roll",
-     52.399,
+     52.299,
      53.499
     ],
     [
-     "riser",
+     "land",
      53.499
     ],
     [
-     "boom",
-     53.499
-    ],
-    [
-     "coin",
-     53.549
+     "mark",
+     52.399
     ]
    ]
   },
   {
    "name": "vertical",
-   "comp": "vertical",
+   "comp": "v5_vertical",
    "props": {},
    "start": 55.045,
    "dur": 12.903,
@@ -269,40 +252,51 @@
     "L_p5_07": -0.0,
     "E_p5_07": 12.203
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p5_07"
    ],
    "snd": [
     [
-     "whoosh1",
-     56.802
+     "paper",
+     56.102
     ],
     [
-     "hit",
+     "roll",
+     56.702,
      57.702
     ],
     [
-     "whoosh1",
-     59.522
+     "land",
+     57.702
     ],
     [
-     "hit",
+     "paper",
+     58.822
+    ],
+    [
+     "roll",
+     59.422,
      60.422
     ],
     [
-     "riser",
+     "land",
+     60.422
+    ],
+    [
+     "roll",
+     62.972,
      63.972
     ],
     [
-     "boom",
+     "land",
      63.972
     ]
    ]
   },
   {
    "name": "msnv",
-   "comp": "msnv",
+   "comp": "v5_msnv",
    "props": {},
    "start": 67.948,
    "dur": 9.419,
@@ -313,37 +307,45 @@
     "L_p5_08": -0.0,
     "E_p5_08": 8.619
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p5_08"
    ],
    "snd": [
     [
-     "pop",
-     67.992
+     "paper",
+     68.048
     ],
     [
-     "pop",
-     68.492
+     "ui",
+     69.504
+    ],
+    [
+     "ui",
+     69.754
+    ],
+    [
+     "paper",
+     70.704
+    ],
+    [
+     "mark",
+     74.237
     ],
     [
      "roll",
-     74.837,
+     74.737,
      75.837
     ],
     [
-     "boom",
+     "land",
      75.837
-    ],
-    [
-     "coin",
-     75.887
     ]
    ]
   },
   {
    "name": "scifi",
-   "comp": "scifi",
+   "comp": "v5_scifi",
    "props": {},
    "start": 77.367,
    "dur": 8.247,
@@ -359,22 +361,30 @@
    ],
    "snd": [
     [
-     "pop",
-     80.854
+     "ui",
+     80.254
     ],
     [
-     "sub",
-     83.898
+     "ui",
+     80.654
     ],
     [
-     "glitch",
+     "ui",
+     81.254
+    ],
+    [
+     "thud",
+     83.598
+    ],
+    [
+     "paper",
      83.898
     ]
    ]
   },
   {
    "name": "test1",
-   "comp": "test1",
+   "comp": "v5_test1",
    "props": {},
    "start": 85.614,
    "dur": 10.712,
@@ -391,28 +401,34 @@
    ],
    "snd": [
     [
-     "thud",
+     "paper",
+     85.714
+    ],
+    [
+     "mark",
      88.772
     ],
     [
-     "sub",
+     "pop",
      88.772
     ],
     [
-     "ticks",
-     91.051,
-     3,
-     0.15
+     "mark",
+     91.051
     ],
     [
-     "hit",
+     "msg",
+     91.351
+    ],
+    [
+     "mark",
      94.736
     ]
    ]
   },
   {
    "name": "blackmail",
-   "comp": "blackmail",
+   "comp": "v5_blackmail",
    "props": {},
    "start": 96.326,
    "dur": 7.331,
@@ -429,26 +445,26 @@
    "snd": [
     [
      "roll",
-     97.763,
+     97.663,
      98.763
     ],
     [
-     "hit",
+     "land",
      98.763
     ],
     [
-     "boom2",
-     100.39
+     "paper",
+     99.79
     ],
     [
-     "glitch",
+     "mark",
      100.39
     ]
    ]
   },
   {
    "name": "publish",
-   "comp": "publish",
+   "comp": "v5_publish",
    "props": {},
    "start": 103.657,
    "dur": 7.045,
@@ -464,22 +480,22 @@
    ],
    "snd": [
     [
-     "paper",
-     103.657
-    ],
-    [
      "pop",
-     104.405
+     104.105
     ],
     [
-     "stamp",
-     108.24
+     "paper",
+     106.74
+    ],
+    [
+     "ui",
+     107.94
     ]
    ]
   },
   {
    "name": "shop",
-   "comp": "shop",
+   "comp": "v5_shop",
    "props": {},
    "start": 110.702,
    "dur": 8.181,
@@ -489,24 +505,28 @@
     "L_p5_13": 0.3,
     "E_p5_13": 7.681
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p5_13"
    ],
    "snd": [
     [
-     "bell",
-     113.436
+     "paper",
+     110.902
     ],
     [
      "pop",
-     117.129
+     112.936
+    ],
+    [
+     "paper",
+     115.729
     ]
    ]
   },
   {
    "name": "shopfail",
-   "comp": "shop",
+   "comp": "v5_shop",
    "props": {
     "fail": true
    },
@@ -526,26 +546,34 @@
    ],
    "snd": [
     [
-     "boom2",
-     118.925
+     "paper",
+     120.829
     ],
     [
-     "pop",
+     "mark",
      121.329
     ],
     [
-     "pop",
+     "paper",
+     122.419
+    ],
+    [
+     "mark",
      122.919
     ],
     [
-     "thud",
-     124.695
+     "paper",
+     124.095
+    ],
+    [
+     "mark",
+     124.595
     ]
    ]
   },
   {
    "name": "jobs",
-   "comp": "jobs",
+   "comp": "v5_jobs",
    "props": {},
    "start": 129.234,
    "dur": 11.147,
@@ -556,34 +584,43 @@
     "L_p5_15": -0.0,
     "E_p5_15": 10.347
    },
-   "enter": "slide",
+   "enter": "fade",
    "lines": [
     "p5_15"
    ],
    "snd": [
     [
      "pop",
-     130.978
+     130.178
     ],
     [
-     "pop",
-     133.609
+     "paper",
+     130.778
+    ],
+    [
+     "mark",
+     131.578
+    ],
+    [
+     "roll",
+     133.609,
+     135.809
     ],
     [
      "ticks",
      136.902,
-     10,
-     0.09
+     5,
+     0.14
     ],
     [
-     "boom2",
-     136.902
+     "thud",
+     137.602
     ]
    ]
   },
   {
    "name": "irony",
-   "comp": "irony",
+   "comp": "v5_irony",
    "props": {},
    "start": 140.381,
    "dur": 5.853,
@@ -592,24 +629,15 @@
     "L_p5_16": 0.5,
     "E_p5_16": 4.553
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p5_16"
    ],
-   "snd": [
-    [
-     "sub",
-     140.531
-    ],
-    [
-     "hit",
-     143.22
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "rev25",
-   "comp": "rev25",
+   "comp": "v5_rev25",
    "props": {},
    "start": 146.234,
    "dur": 9.384,
@@ -626,33 +654,22 @@
    "snd": [
     [
      "pop",
-     146.534
-    ],
-    [
-     "pop",
-     146.734
-    ],
-    [
-     "hit",
      150.312
     ],
     [
-     "riser",
+     "roll",
+     150.012,
      153.557
     ],
     [
-     "boom",
+     "land",
      153.557
-    ],
-    [
-     "coin",
-     153.607
     ]
    ]
   },
   {
    "name": "bill",
-   "comp": "bill",
+   "comp": "v5_bill",
    "props": {},
    "start": 155.618,
    "dur": 4.191,
@@ -668,11 +685,11 @@
    "snd": [
     [
      "paper",
-     157.268
+     156.968
     ],
     [
-     "boom2",
-     157.868
+     "thud",
+     157.768
     ]
    ]
   },
@@ -681,7 +698,7 @@
    "comp": "black",
    "props": {},
    "start": 159.809,
-   "dur": 3.5,
+   "dur": 1.2,
    "cues": {},
    "enter": "fade",
    "lines": [],

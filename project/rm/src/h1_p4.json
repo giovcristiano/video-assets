@@ -1,5 +1,5 @@
 {
- "total": 149.709,
+ "total": 147.409,
  "scenes": [
   {
    "name": "card4",
@@ -7,7 +7,7 @@
    "props": {
     "num": 4,
     "title": "The Breakthrough",
-    "q": "What is Part 4 called?"
+    "q": "Can anyone see inside an AI's mind?"
    },
    "start": 0.0,
    "dur": 10.0,
@@ -18,7 +18,7 @@
   },
   {
    "name": "claude3",
-   "comp": "claude3",
+   "comp": "v4_claude3",
    "props": {},
    "start": 10.0,
    "dur": 9.838,
@@ -35,43 +35,40 @@
    ],
    "snd": [
     [
-     "roll",
-     10.1,
-     10.895
+     "paper",
+     10.1
     ],
     [
-     "hit",
-     10.895
-    ],
-    [
-     "riser",
-     13.345
-    ],
-    [
-     "boom",
-     13.345
+     "note",
+     13.195
     ],
     [
      "ticks",
-     13.645,
+     13.695,
      3,
      0.15
     ],
     [
-     "ticks",
-     15.449,
-     5,
-     0.14
+     "paper",
+     14.345
     ],
     [
-     "note",
-     16.249
+     "paper",
+     14.549
+    ],
+    [
+     "mark",
+     15.649
+    ],
+    [
+     "mark",
+     16.049
     ]
    ]
   },
   {
    "name": "contender",
-   "comp": "contender",
+   "comp": "v4_contender",
    "props": {},
    "start": 19.838,
    "dur": 7.783,
@@ -81,32 +78,24 @@
     "L_p4_02": 0.0,
     "E_p4_02": 7.083
    },
-   "enter": "push",
+   "enter": "fade",
    "lines": [
     "p4_02"
    ],
    "snd": [
     [
-     "pop",
-     21.778
-    ],
-    [
-     "snip",
-     23.294
-    ],
-    [
      "whoosh1",
-     23.494
+     21.378
     ],
     [
-     "hit",
-     24.294
+     "pop",
+     24.594
     ]
    ]
   },
   {
    "name": "sonnet",
-   "comp": "sonnet",
+   "comp": "v4_sonnet",
    "props": {},
    "start": 27.621,
    "dur": 7.947,
@@ -117,28 +106,38 @@
     "L_p4_03": 0.0,
     "E_p4_03": 7.147
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p4_03"
    ],
    "snd": [
     [
-     "hit",
-     28.985
+     "paper",
+     28.385
     ],
     [
-     "heart",
+     "paper",
+     31.131
+    ],
+    [
+     "mark",
      32.331
     ],
     [
-     "hit",
+     "mark",
      33.51
+    ],
+    [
+     "type",
+     31.931,
+     2.2,
+     16
     ]
    ]
   },
   {
    "name": "remember",
-   "comp": "remember",
+   "comp": "v4_memory",
    "props": {},
    "start": 35.568,
    "dur": 3.833,
@@ -152,14 +151,20 @@
    ],
    "snd": [
     [
-     "pen",
-     35.718
+     "type",
+     35.818,
+     0.95,
+     7
+    ],
+    [
+     "ui",
+     36.468
     ]
    ]
   },
   {
    "name": "experiment",
-   "comp": "experiment",
+   "comp": "v4_experiment",
    "props": {},
    "start": 39.401,
    "dur": 6.923,
@@ -169,32 +174,32 @@
     "L_p4_05": 0.2,
     "E_p4_05": 6.323
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p4_05"
    ],
    "snd": [
     [
-     "pop",
-     43.163
+     "ui",
+     39.801
     ],
     [
-     "snip",
-     43.963
+     "ui",
+     40.051
     ],
     [
-     "power",
-     44.989
+     "ui",
+     44.839
     ],
     [
-     "hit",
-     44.989
+     "paper",
+     45.039
     ]
    ]
   },
   {
    "name": "blackbox",
-   "comp": "blackbox",
+   "comp": "v4_blackbox",
    "props": {},
    "start": 46.324,
    "dur": 8.941,
@@ -205,28 +210,24 @@
     "L_p4_06": -0.0,
     "E_p4_06": 8.341
    },
-   "enter": "push",
+   "enter": "fade",
    "lines": [
     "p4_06"
    ],
    "snd": [
     [
-     "thud",
+     "power",
      46.524
     ],
     [
-     "sub",
-     50.854
-    ],
-    [
      "power",
-     52.639
+     52.539
     ]
    ]
   },
   {
    "name": "features",
-   "comp": "features",
+   "comp": "v4_features",
    "props": {},
    "start": 55.265,
    "dur": 13.485,
@@ -240,40 +241,48 @@
     "L_p4_07": -0.0,
     "E_p4_07": 12.885
    },
-   "enter": "zoom",
+   "enter": "cut",
    "lines": [
     "p4_07"
    ],
    "snd": [
     [
-     "power",
-     55.265
+     "paper",
+     55.365
     ],
     [
-     "hit",
+     "paper",
+     56.516
+    ],
+    [
+     "mark",
      59.644
     ],
     [
-     "ping",
+     "paper",
+     60.044
+    ],
+    [
+     "pop",
      63.069
     ],
     [
-     "ping",
+     "pop",
      63.88
     ],
     [
-     "ping",
-     65.027
+     "paper",
+     64.727
     ],
     [
-     "glitch",
-     66.931
+     "paper",
+     66.631
     ]
    ]
   },
   {
    "name": "ggb",
-   "comp": "ggb",
+   "comp": "v4_ggb",
    "props": {},
    "start": 68.75,
    "dur": 5.244,
@@ -283,36 +292,37 @@
     "L_p4_08": 0.0,
     "E_p4_08": 4.544
    },
-   "enter": "morph",
+   "enter": "cut",
    "lines": [
     "p4_08"
    ],
    "snd": [
     [
-     "ping",
-     69.15
+     "paper",
+     68.85
     ],
     [
-     "swell",
+     "mark",
      70.058
     ],
     [
-     "hit",
-     70.058
+     "ui",
+     71.422
     ],
     [
-     "riser",
-     73.322
+     "roll",
+     72.322,
+     73.422
     ],
     [
-     "boom",
-     73.322
+     "land",
+     73.422
     ]
    ]
   },
   {
    "name": "obsessed",
-   "comp": "obsessed",
+   "comp": "v4_obsessed",
    "props": {},
    "start": 73.994,
    "dur": 9.711,
@@ -324,40 +334,32 @@
     "L_p4_09": 0.0,
     "E_p4_09": 8.811
    },
-   "enter": "push",
+   "enter": "fade",
    "lines": [
     "p4_09"
    ],
    "snd": [
     [
-     "hit",
-     76.308
+     "paper",
+     76.374
     ],
     [
-     "note",
-     76.274
+     "mark",
+     77.174
     ],
     [
-     "pop",
-     76.674
-    ],
-    [
-     "note",
-     79.051
-    ],
-    [
-     "pop",
+     "mark",
      79.851
     ],
     [
-     "boom2",
-     81.687
+     "mark",
+     81.487
     ]
    ]
   },
   {
    "name": "proof",
-   "comp": "proof",
+   "comp": "v4_proof",
    "props": {},
    "start": 83.705,
    "dur": 7.059,
@@ -367,28 +369,28 @@
     "L_p4_10": -0.0,
     "E_p4_10": 6.059
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p4_10"
    ],
    "snd": [
     [
-     "ping",
+     "paper",
+     83.805
+    ],
+    [
+     "ui",
      87.025
     ],
     [
-     "snip",
-     88.988
-    ],
-    [
-     "hit",
+     "whoosh1",
      88.988
     ]
    ]
   },
   {
    "name": "essay",
-   "comp": "essay",
+   "comp": "v4_essay",
    "props": {},
    "start": 90.764,
    "dur": 5.785,
@@ -398,24 +400,24 @@
     "L_p4_11": 0.4,
     "E_p4_11": 5.285
    },
-   "enter": "slide",
+   "enter": "fade",
    "lines": [
     "p4_11"
    ],
    "snd": [
     [
-     "pop",
-     91.21
+     "paper",
+     91.01
     ],
     [
-     "paper",
-     92.844
+     "pop",
+     92.944
     ]
    ]
   },
   {
    "name": "geniuses",
-   "comp": "geniuses",
+   "comp": "v4_geniuses",
    "props": {},
    "start": 96.549,
    "dur": 13.479,
@@ -427,33 +429,48 @@
     "L_p4_12": -0.0,
     "E_p4_12": 12.779
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p4_12"
    ],
    "snd": [
     [
-     "pop",
-     97.384
+     "paper",
+     97.184
     ],
     [
-     "roll",
-     99.488,
+     "mark",
+     97.784
+    ],
+    [
+     "paper",
+     98.988
+    ],
+    [
+     "mark",
+     99.588
+    ],
+    [
+     "paper",
+     102.315
+    ],
+    [
+     "mark",
      103.015
     ],
     [
-     "boom",
-     103.015
+     "paper",
+     106.245
     ],
     [
-     "pop",
+     "mark",
      107.245
     ]
    ]
   },
   {
    "name": "squeeze",
-   "comp": "squeeze",
+   "comp": "v4_squeeze",
    "props": {},
    "start": 110.028,
    "dur": 5.715,
@@ -463,32 +480,32 @@
     "L_p4_13": -0.0,
     "E_p4_13": 4.715
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p4_13"
    ],
    "snd": [
     [
-     "pop",
-     110.228
+     "paper",
+     110.128
     ],
     [
-     "hit",
-     110.138
+     "mark",
+     111.038
     ],
     [
      "whoosh1",
-     113.212
+     113.412
     ],
     [
-     "hit",
-     114.012
+     "mark",
+     113.512
     ]
    ]
   },
   {
    "name": "problem",
-   "comp": "problem",
+   "comp": "v4_problem",
    "props": {},
    "start": 115.743,
    "dur": 5.579,
@@ -503,14 +520,14 @@
    ],
    "snd": [
     [
-     "boom2",
+     "thud",
      118.816
     ]
    ]
   },
   {
    "name": "revenue",
-   "comp": "revenue",
+   "comp": "v4_money",
    "props": {},
    "start": 121.322,
    "dur": 10.827,
@@ -531,7 +548,7 @@
      125.515
     ],
     [
-     "hit",
+     "land",
      125.515
     ],
     [
@@ -540,19 +557,17 @@
      129.351
     ],
     [
-     "hit",
+     "land",
      129.351
-    ],
-    [
-     "coin",
-     129.401
     ]
    ]
   },
   {
    "name": "burn",
-   "comp": "burn",
-   "props": {},
+   "comp": "v4_money",
+   "props": {
+    "burn": true
+   },
    "start": 132.149,
    "dur": 5.352,
    "cues": {
@@ -561,7 +576,7 @@
     "L_p4_16": 0.0,
     "E_p4_16": 4.352
    },
-   "enter": "morph",
+   "enter": "cut",
    "lines": [
     "p4_16"
    ],
@@ -571,19 +586,21 @@
      132.78
     ],
     [
-     "fire",
-     135.688
+     "whoosh1",
+     134.788
     ],
     [
-     "boom",
-     135.688
+     "thud",
+     135.788
     ]
    ]
   },
   {
    "name": "weapon",
-   "comp": "weapon",
-   "props": {},
+   "comp": "v4_memory",
+   "props": {
+    "recall": true
+   },
    "start": 137.501,
    "dur": 8.408,
    "cues": {
@@ -598,18 +615,12 @@
    ],
    "snd": [
     [
-     "sub",
-     137.701
+     "ui",
+     141.619
     ],
     [
-     "hit",
-     139.98
-    ],
-    [
-     "type",
-     141.819,
-     0.5,
-     6
+     "pop",
+     141.619
     ]
    ]
   },
@@ -618,7 +629,7 @@
    "comp": "black",
    "props": {},
    "start": 145.909,
-   "dur": 3.5,
+   "dur": 1.2,
    "cues": {},
    "enter": "fade",
    "lines": [],

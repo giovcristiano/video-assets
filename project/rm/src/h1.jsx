@@ -12,8 +12,16 @@ import {P7} from './h1p7.jsx';
 import {P8} from './h1p8.jsx';
 import {P9} from './h1p9.jsx';
 import {V7P1} from './v7p1.jsx';
+import {V7P2} from './v7p2.jsx';
+import {V7P3} from './v7p3.jsx';
+import {V7P4} from './v7p4.jsx';
+import {V7P5} from './v7p5.jsx';
+import {V7P6} from './v7p6.jsx';
+import {V7P7} from './v7p7.jsx';
+import {V7P8} from './v7p8.jsx';
+import {V7P9} from './v7p9.jsx';
 
-const ALL = {...SCENES, ...P1, ...P2, ...P3, ...P4, ...P5, ...P6, ...P7, ...P8, ...P9, ...V7P1};   // v7 scenes override the old ones of the same name
+const ALL = {...SCENES, ...P1, ...P2, ...P3, ...P4, ...P5, ...P6, ...P7, ...P8, ...P9, ...V7P1, ...V7P2, ...V7P3, ...V7P4, ...V7P5, ...V7P6, ...V7P7, ...V7P8, ...V7P9};   // v7 scenes override the old ones of the same name
 export const register = more => Object.assign(ALL, more);
 const OV = .5;
 const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
