@@ -39,3 +39,4 @@ What was done:
 - PHOTOS OF PEOPLE: I must not fetch them from the web; Gio supplies (Daniela = rm/public/a/photos/daniela.jpg, 359 px, used as a round avatar).
 - Higgsfield connector is connected but read-only (cannot generate); not used.
 Next: send Part 1 v7 (rm/out/h1/Part1.mp4) to Gio for a look; then roll the same rules through Parts 2-9: replace every `Say`/black keyword beat and every former illustration scene with real captures (browser route) + Claude UI; custom CARD prompts; rewrite Part 9 IPO lines in past tense once it has priced (needs new TTS lines).
+- 20:50 Gio: Part 9 = just say what the shares are expected to price at (S-1/A: $70 to $78), no 'this week', nothing that depends on the outcome. No waiting for the IPO.
