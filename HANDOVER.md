@@ -124,7 +124,12 @@ For 30 minutes, split per part: one build file, one scenes file, one mix section
 
 ## 9. Open items
 
-- **Write/approve the 30-minute script**, then build it part by part in the v6 style and send Gio each part as it is done.
+- **30-minute script: draft 1 is written** (201 lines, about 3,300 words, 31-33 min at the sample's pacing). Files: `project/script30/script30.json` (part, id, text, note), `script30.md` (readable), `facts.md` (every fact with its source), `make.py` (regenerates both). Gio's review copy is a Claude doc: https://claude.ai/artifact/PFwedGxYMnPRgQsijBPBsx (if he edits lines there, read the doc and sync the JSON before building). **Waiting on Gio's approval of the script before building.**
+  - The script text is written for reading (digits, "$965 billion", "Amodei"). Before TTS, make a spoken version: spell out numbers and years, and use the phonetic spellings ("Ah-mo-day", "Mythoss", "I-P-O", "A-N-T", "U-S").
+  - Lines `co1-co11` and `c1a-c1g` are the built sample; new Part 1 lines start at `p1_08`.
+  - Lines with an UPDATE note (co9, p9_01, p9_08, p9_09, p9_22) depend on the IPO, which prices 18 Nov 2026 (US) and trades 19 Nov. Re-check and reword before the final render.
+  - The facts listed under "From memory" in `facts.md` were not re-fetched; check them before the final render.
+- Then build it part by part in the v6 style and send Gio each part as it is done.
 - **Daniela Amodei photo:** none free on Commons. A placeholder card is in the sample; ask Gio for a photo he is happy to use.
 - **Real clips with real audio** (Dario interview, SBF news, ChatGPT launch, Claude Code demo, Altman, Pentagon coverage): Gio would need to supply them.
 - **Review `assets/illus/`** and use only what is good enough.
