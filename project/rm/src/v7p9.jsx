@@ -14,7 +14,8 @@ const DOC = {src: 's1a_prospectus', iw: 2093, ih: 1114};
 const DocPan = ({t, W = 2600, stops, hl, cx = 590, cy = 430}) => { const s = W / DOC.iw; let x = stops[0][1], y = stops[0][2];
   for (let j = 1; j < stops.length; j++) { const k = eio(seg(t, stops[j][0] - 1.2, stops[j][0] - .1)); x = lerp(x, stops[j][1], k); y = lerp(y, stops[j][2], k); }
   return <div style={{position: 'absolute', left: cx - x * s, top: cy - y * s}}><Shot {...DOC} w={W} t={t} hl={hl} radius={6}/></div>; };
-const Fade = () => <AbsoluteFill style={{background: `linear-gradient(90deg, transparent 50%, ${C7.bg} 63%)`}}/>;
+// covers the page to the right of the reading area; wider and taller than the frame, so nothing shows past the edges when the camera pulls back
+const Fade = () => <div style={{position: 'absolute', left: 0, top: -500, width: 3600, height: 2100, background: `linear-gradient(90deg, transparent 960px, ${C7.bg} 1210px)`}}/>;
 const Item = ({t, at, label, children, last}) => <div style={{padding: '20px 0', borderBottom: last ? 'none' : `1px solid ${C7.line}`, ...fadeUp(t, at, .4, 16)}}><T7 s={26} c={C7.sub}>{label}</T7><div style={{marginTop: 6}}>{children}</div></div>;
 
 // 1. the one place left: the public
