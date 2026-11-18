@@ -39,6 +39,7 @@ const ST = [['book-copy', 'Bought', 'millions of printed books'], ['scissors', '
 const Scan = ({t, dur, c}) => { const at = [c.bought, c.sliced, c.scanned, c.thrown]; const stops = [[0, -200], [c.bought - .6, -200], [c.bought + .3, 0], [c.sliced - .4, 0], [c.sliced + .4, 760], [c.scanned - .4, 760], [c.scanned + .4, 1520], [c.thrown - .4, 1520], [c.thrown + .4, 2280], [dur, 2330]]; let i = 0; while (i < stops.length - 2 && t > stops[i + 1][0]) i++;
   const px = lerp(stops[i][1], stops[i + 1][1], eio(seg(t, stops[i][0], stops[i + 1][0])));
   return <Stage7 t={t}><div style={{...abs(0, 110), width: 1920, ...fadeIn(t, c.filings, .4)}}><T7 s={30} c={C7.sub} style={{textAlign: 'center'}}>From the court filings</T7></div>
+    {c.pan != null && <div style={{...abs(0, 862), width: 1920, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12, ...fadeUp(t, c.pan - .3, .4, 16)}}><Chip s={38} c="#fff" bg={C7.clay}>Project Panama</Chip><T7 s={25} c={C7.dim}>the internal name, from filings unsealed in January 2026</T7></div>}
     <AbsoluteFill style={{perspective: 2200}}><AbsoluteFill style={{transformStyle: 'preserve-3d', transform: `rotateY(${lerp(7, -4, t / dur)}deg) rotateX(3deg) translateX(${-px}px)`}}>
       {ST.map(([ic, a, b], k) => { const on = clamp(1 - Math.abs(px - k * 760) / 620); const lit = t >= at[k] - .2;
         return <div key={a} style={{position: 'absolute', left: 660 + k * 760, top: 250, width: 600, height: 560, opacity: lerp(.3, 1, on), transform: `translateZ(${lerp(-180, 0, on)}px)`}}>

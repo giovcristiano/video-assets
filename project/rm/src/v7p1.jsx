@@ -48,14 +48,16 @@ const Risk7 = ({t, dur, c}) => { const m0 = c.adv - 1.5; const RED = '#b8483e';
   </AbsoluteFill>; };
 
 // 5. fly to San Francisco, land on real footage
-const SF7 = ({t, dur, c}) => { const land = c.sf + .1, real = land + .7;
+const SF7 = ({t, dur, c}) => { const land = c.sf + .1, real = land + .35;   // v7.1: the city arrives sooner and the line runs straight into the next one
   return <AbsoluteFill style={{background: C7.bg}}>
     <Stage7 t={t}><GlowMap t={t} keys={[[0, RU[0], RU[1], 2.7], [land, SFp[0], SFp[1], 11], [dur, SFp[0], SFp[1], 16]]} states hl={{'156': {c: K.red, at: -9, off: -9}, '643': {c: K.red, at: -9, off: -9}}} pins={[{x: SFp[0], y: SFp[1], at: land, c: C7.clay}]}/></Stage7>
     {t > real - .05 && <AbsoluteFill style={{opacity: seg(t, real, real + .6)}}><Full vid="V01_pexels_1" t={t - real} dur={9} from={1.04} to={1.2} dim={.15}/>
       <div style={{...abs(110, 850)}}><Lower t={t} at={real + .3} name="San Francisco" role="California"/></div></AbsoluteFill>}
   </AbsoluteFill>; };
 // 6. "here's the crazy part": the same shot keeps moving, nothing on screen
-const Crazy7 = ({t, dur, c}) => <AbsoluteFill><Full vid="V01_pexels_1" t={t + 3} dur={9} from={1.04} to={1.2} dim={.15 + .5 * seg(t, dur - .9, dur)} vfrom={3}/></AbsoluteFill>;
+const SFREAL = 1.1;   // how much of the shot the previous scene has already played (scene length minus the moment the city appears)
+const Crazy7 = ({t, dur, c}) => <AbsoluteFill><Full vid="V01_pexels_1" t={t + SFREAL} dur={9} from={1.04} to={1.2} dim={.15 + .5 * seg(t, dur - .9, dur)} vfrom={SFREAL}/>
+  <div style={{...abs(110, 850), opacity: 1 - seg(t, 1.5, 2.0)}}><Lower t={t + SFREAL} at={.3} name="San Francisco" role="California"/></div></AbsoluteFill>;
 
 // 7. $965B, with the real headline under it
 const MONTHS = [['March', 31], ['April', 30], ['May', 31]];

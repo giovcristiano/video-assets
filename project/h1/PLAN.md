@@ -45,3 +45,10 @@ Next: send Part 1 v7 (rm/out/h1/Part1.mp4) to Gio for a look; then roll the same
 - All nine parts are rebuilt in v7 (`rm/src/v7p1.jsx` ... `v7p9.jsx`). Details and commands: HANDOVER.md section 8d. Captures: `h1/CAPTURES.md`.
 - Part 9 follows Gio's 20:18 instruction: the IPO is told only as what the filing says the shares are expected to price at ($70 to $78; 825M shares; Nasdaq "ANT"; about $1.4T at the top of the range). Nothing in the narration depends on how the IPO goes.
 - Next: Gio's review of v7, his sound notes, his own voice, then the 1080p/30 fps final.
+
+## 35-MINUTE CUT + 1080p MASTER (18 Nov 22:15 onwards)
+- Gio (22:13): v7 is "pretty much ready to upload". Asked for 35 min+, voice fixes (Cowork, Pentagon...), the San Francisco pause fixed, then 1080p. NEXT VIDEO: fewer toggle switches.
+- Done: 59 new narration lines (groups x1/x2/x3 in tts/vo.json), new scenes in rm/src/v7x4.jsx, v7x5.jsx, v7x8.jsx, respellings, SF flow, new beds in the mixes. Total 36:20. Details: HANDOVER.md section 8e. Captures: end of h1/CAPTURES.md.
+- 1080p master: `bash rm/render_hd.sh <parts>` -> rm/out/h1f/Part<n>.mp4 (about 4.3 fps here, about 4.2 h for everything).
+- Browser went offline at about 23:18, so Palantir / Claude Gov, the distillation accusation and the 78% figure are diagrams without a page capture.
+- Next: Gio reviews the 36-minute master; he wants to play with the voice.

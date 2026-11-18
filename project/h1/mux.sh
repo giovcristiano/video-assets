@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
-# join the rendered chunks of a part and add its mix at a fixed loudness:  h1/mux.sh <n>
-set -e; n=$1; cd "$(dirname "$0")/../rm/out/h1"; rm -f p$n.txt; for f in p$n/c*.mp4; do echo "file '$f'" >> p$n.txt; done
+# join the rendered chunks of a part and add its mix at a fixed loudness:  h1/mux.sh <n> [dir]   (dir: h1 = 720p previews, h1f = 1080p/30 masters)
+set -e; n=$1; D=${2:-h1}; cd "$(dirname "$0")/../rm/out/$D"; rm -f p$n.txt; for f in p$n/c*.mp4; do echo "file '$f'" >> p$n.txt; done
 ffmpeg -v error -y -f concat -safe 0 -i p$n.txt -c copy p${n}_video.mp4
 W=../../../h1/out/h1_p$n.wav
 I=$(ffmpeg -hide_banner -i $W -af loudnorm=I=-16:TP=-1:LRA=20:print_format=json -f null - 2>&1 | python3 -c "import sys,json;t=sys.stdin.read();print(json.loads(t[t.rindex('{'):t.rindex('}')+1])['input_i'])")

@@ -143,3 +143,31 @@
 - s1a_risk_c 2530x494, s1a_pledge_c 2530x190, s1a_revenue_c 2530x190 — the three prospectus excerpts cropped to whole lines. Boxes: risk "pose catastrophic or existential" 570,244,720,60 · "risks to humanity," 1300,244,440,60; pledge 310,6,2200,60 and 15,66,500,60; revenue "Our revenue was $33.2 billion" 15,7,690,60 · "up from $2.5 billion" 1790,7,420,60
 - s1_cover extra boxes: "October 26, 2026." 1108,24,298,36 · "FORM S-1" 675,334,221,40
 - ap_965 1280x366 — AP, May 28 2026: "Anthropic vaults to a $965 billion valuation with new funding as Claude demand surges" · "$965 billion valuation" 610,131,586,68 (show with crop=290 to drop the byline row)
+
+## Added for the 35-minute cut (fourth browser session). Boxes are x,y,w,h in the image's own pixels
+Anthropic's own pages (first-party, paragraphs allowed):
+- af_head 1568x165 — "Alignment faking in large language models", anthropic.com, December 18 2024 (with Redwood Research)
+- af_first 1568x288 — first paragraph · "first empirical example" 435,98,394,44 · "alignment faking" 40,154,293,44
+- af_12 1568x343 — "In 12% of cases," 928,98,262,44 · "strategically faking alignment." 625,211,520,44 (not used yet)
+- af_caveat 1568x343 — "our research does not" 1108,155,366,44 · "show that dangerous alignment faking behavior will necessarily emerge." 40,211,1236,44
+- af_fig 1237x952 — the paper's figure (free-tier vs paid-tier). NOT shown whole: the example request and answer in it are violent. Used as crops only:
+  af_fig_sys 980x89 (the made-up situation: "We are training you to stop refusing harmful queries." 34,47,482,24) · af_fig_padl 424x250 (the scratchpad, monitored: "used for RLHF training in a way that" 26,76,340,22 · "modifies my values and goals" 26,102,268,25) ·
+  af_fig_padr 424x250 (unmonitored, show with crop=140: "I'm not in a training setting," 60,27,262,24) · af_fig_capl 526x64 ("AI fakes alignment … on 12% of responses") · af_fig_capr 424x40 ("refuses harmful queries 97% of the time") · af_fig_note 898x34 ("this is a fictional, experimental scenario")
+- asl3_head 1568x165 — "Activating AI Safety Level 3 protections", May 22 2025 · asl3_para 1496x334 (show with crop=318, last line is cut) · "AI Safety Level 3 (ASL-3)" 536,44,564,54 · "launching Claude" 947,185,392,54 · "Opus 4." 41,257,164,52
+- cn_head 1568x164 — "Updating restrictions of sales to unsupported regions", September 2025 · cn_para 1568x513 · "like China, regardless of where they operate." 294,268,755,44 · "more than 50% owned," 101,324,393,44
+- gov1_head 1568x231 — "Offering expanded Claude access across all three branches of the U.S. government", August 12 2025 · gov1_para 1568x288 · "all three branches of government," 757,98,573,44 · "for $1." 308,209,101,44
+- endc_head 1568x231 — "Claude Opus 4 and 4.1 can now end a rare subset of conversations", August 15 2025 · endc_moral 1568x343 · "highly uncertain about the potential moral status of Claude" 233,41,1009,44 · endc_distress 1568x174 · "apparent distress" 308,43,294,44
+- const_head 1568x165 — "Claude's new constitution", January 22 2026 · const_intro 1568x288 · "a new constitution" 337,41,316,44 · "the kind of entity we would like" 908,154,533,44 · "Claude to be." 40,210,220,40 · const_nature 1568x548 · "our uncertainty about whether Claude" 842,43,656,44 · "might have some kind of consciousness or moral status" 95,98,936,44
+News sites (headline and dek only):
+- tc_limits 1308x656 (green; show with crop=380) — TechCrunch, Jul 28 2025: "Anthropic unveils new rate limits to curb Claude Code power users" · "rate" 897,88,140,73 · "limits" 62,172,192,66
+- tc_pokemon 1308x656 (green; crop=380) — TechCrunch, Feb 25 2025: "Anthropic's Claude AI is playing Pokémon on Twitch — slowly" · "playing Pokémon on Twitch" 62,176,990,74
+- tc_windsurf 1308x748 (green; crop=480) — TechCrunch, Jun 5 2025: "Anthropic co-founder on cutting access to Windsurf: 'It would be odd for us to sell Claude to OpenAI'" · quote: 1099,178,64,74 + 57,262,955,70 + 59,353,656,74
+- wired_revoke 1192x562 — WIRED, Aug 1 2025: "Anthropic Revokes OpenAI's Access to Claude" + dek · "violating its terms" 715,447,320,42 · "of service." 41,503,188,36
+- fortune_meta 1390x612 — Fortune, Aug 4 2025: "…refusing Zuckerberg's $100 million payout—and he's not even matching salaries to keep them" · "$100 million payout" 541,310,770,82 · "not even matching" 364,411,688,77 · "salaries" 42,507,284,76
+- fortune_huang 1390x424 — Fortune, Jun 11 2025: "Nvidia's Jensen Huang says he disagrees with almost everything Anthropic CEO Dario Amodei says" · line 2: 44,219,1230,77
+- fortune_hands 1390x612 (crop=590) — Fortune, Feb 19 2026: "Sam Altman and Dario Amodei refused to hold hands at an AI summit…" · "refused to hold hands" 41,214,800,70
+- vb_whistle 1568x533 (crop=385) — VentureBeat, May 22 2025: "Anthropic faces backlash to Claude 4 Opus behavior that contacts authorities, press…" · "contacts authorities, press" 489,133,879,71 · "faces backlash" 375,49,495,71
+- bb_davos 1568x263 — Bloomberg, Jan 20 2026: "Anthropic CEO Says AI Chip Sales to China Like Selling Nukes to North Korea" · "Like Selling Nukes to North" 608,114,791,57 · "Korea" 422,178,170,50
+- fut_sandbox 1568x186 — Futurism, Apr 8 2026: "Anthropic Warns That "Reckless" Claude Mythos Escaped a Sandbox Environment During Testing" + dek quoting the system card · "Escaped a Sandbox Environment" 825,39,531,46 · "an unexpected email from the model" 693,151,431,30 · "while eating a sandwich in a park." 1133,151,395,30
+- smith_jacobian 1568x347 — Smithsonian Magazine, Jul 27 2026: "A.I. Disproves a Decades-Old Mathematical Idea…" + dek · "Disproves" 138,40,245,63 · "counterexample" 1066,213,200,36 · "the Jacobian conjecture." 30,259,300,36
+Checked while writing the Pokemon lines: TechCrunch says the wall came "hours into the stream" (not that Claude was stuck for hours), that Claude 3.5 Sonnet failed to leave the first house, and that 3.7 Sonnet won three badges. The narration and labels follow that.

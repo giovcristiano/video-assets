@@ -8,8 +8,8 @@ q = SC['card7']['props'].get('q', 'What happens if you say no to the Pentagon?')
 sil = card('card7', q, 'The Standoff', STC, 40)
 tone(0, 9.3, -24, .4, .25)
 # bed 1: steady, for the contract, the clearance and the first reports
-a, b = st('contract') + .4, st('fineprint') + .4
-bed_auto(STC, a, b, 70 - a, level=-26, auto=[(a, -7), (a + 3, 0), (st('contract', 'm', 1.1), 2), (st('cleared'), 0), (st('maduro', 'used'), 1), (b - .6, 0), (b, -24)], fin=.9, fout=.5)
+a, b = st('road') + .4, st('fineprint') + .4
+bed_auto(STC, a, b, 70 - a, level=-26, auto=[(a, -7), (a + 3, 0), (st('road', 'gov'), 1), (st('contract'), 0), (st('contract', 'm', 1.1), 2), (st('cleared'), 0), (st('maduro', 'used'), 1), (b - .6, 0), (b, -24)], fin=.9, fout=.5)
 # bed 2: low tension for the fine print and the two positions
 a2, b2 = st('fineprint') + .2, st('ultimatum') + .3
 bed_auto(TB, a2, b2, 60 - a2, level=-26.5, auto=[(a2, -5), (a2 + 2, 0), (st('exceptions', 'surv'), 1), (st('reliable'), -1), (st('pentside', 'who'), 1), (b2 - .6, 0), (b2, -24)], fin=.9, fout=.5)

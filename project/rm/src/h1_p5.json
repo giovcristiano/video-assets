@@ -1,5 +1,5 @@
 {
- "total": 161.309,
+ "total": 402.665,
  "scenes": [
   {
    "name": "card5",
@@ -240,16 +240,234 @@
    ]
   },
   {
+   "name": "limits",
+   "comp": "x5_limits",
+   "props": {},
+   "start": 55.045,
+   "dur": 13.332,
+   "cues": {
+    "clock": 1.726,
+    "h24": 2.617,
+    "limits": 6.301,
+    "five": 9.401,
+    "L_p5_06a": -0.0,
+    "E_p5_06a": 7.851,
+    "L_p5_06a2": 8.301,
+    "E_p5_06a2": 12.632
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06a",
+    "p5_06a2"
+   ],
+   "snd": [
+    [
+     "ticks",
+     56.471,
+     24,
+     0.1
+    ],
+    [
+     "paper",
+     60.346
+    ],
+    [
+     "mark",
+     61.346
+    ],
+    [
+     "roll",
+     61.346,
+     62.546
+    ],
+    [
+     "ui",
+     62.546
+    ]
+   ]
+  },
+  {
+   "name": "windsurf",
+   "comp": "x5_windsurf",
+   "props": {},
+   "start": 68.377,
+   "dur": 16.405,
+   "cues": {
+    "own": 2.888,
+    "word": 4.596,
+    "ws": 7.491,
+    "built": 9.747,
+    "cuts": 11.896,
+    "week": 14.079,
+    "L_p5_06b": 0.3,
+    "E_p5_06b": 4.033,
+    "L_p5_06c": 4.533,
+    "E_p5_06c": 15.605
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_06b",
+    "p5_06c"
+   ],
+   "snd": [
+    [
+     "ticks",
+     68.877,
+     5,
+     0.1
+    ],
+    [
+     "pop",
+     72.773
+    ],
+    [
+     "ui",
+     75.768
+    ],
+    [
+     "power",
+     80.273
+    ],
+    [
+     "ui",
+     82.456
+    ]
+   ]
+  },
+  {
+   "name": "kaplan",
+   "comp": "x5_kaplan",
+   "props": {},
+   "start": 84.782,
+   "dur": 7.797,
+   "cues": {
+    "kaplan": 0.834,
+    "odd": 2.514,
+    "L_p5_06d": -0.0,
+    "E_p5_06d": 6.997
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06d"
+   ],
+   "snd": [
+    [
+     "paper",
+     84.882
+    ],
+    [
+     "pop",
+     85.416
+    ],
+    [
+     "mark",
+     87.296
+    ],
+    [
+     "mark",
+     88.046
+    ]
+   ]
+  },
+  {
+   "name": "revoke",
+   "comp": "x5_revoke",
+   "props": {},
+   "start": 92.579,
+   "dur": 13.815,
+   "cues": {
+    "aug": 0.828,
+    "cuts": 2.098,
+    "reason": 4.043,
+    "eng": 5.389,
+    "gpt5": 11.572,
+    "L_p5_06e": 0.3,
+    "E_p5_06e": 13.015
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06e"
+   ],
+   "snd": [
+    [
+     "paper",
+     92.679
+    ],
+    [
+     "ui",
+     93.407
+    ],
+    [
+     "power",
+     94.677
+    ],
+    [
+     "mark",
+     96.622
+    ],
+    [
+     "whoosh1",
+     97.668
+    ],
+    [
+     "pop",
+     104.051
+    ]
+   ]
+  },
+  {
+   "name": "study",
+   "comp": "x5_study",
+   "props": {},
+   "start": 106.394,
+   "dur": 15.329,
+   "cues": {
+    "says": 0.042,
+    "std": 2.96,
+    "clear": 6.147,
+    "side": 9.757,
+    "rival": 12.033,
+    "L_p5_06f": 0.0,
+    "E_p5_06f": 14.229
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_06f"
+   ],
+   "snd": [
+    [
+     "paper",
+     106.236
+    ],
+    [
+     "mark",
+     109.354
+    ],
+    [
+     "whoosh1",
+     115.751
+    ],
+    [
+     "ui",
+     115.851
+    ],
+    [
+     "ui",
+     118.427
+    ]
+   ]
+  },
+  {
    "name": "vertical",
    "comp": "v5_vertical",
    "props": {},
-   "start": 55.045,
+   "start": 121.723,
    "dur": 12.903,
    "cues": {
     "mar": 1.757,
     "sep": 4.477,
     "dec": 8.027,
-    "L_p5_07": -0.0,
+    "L_p5_07": 0.0,
     "E_p5_07": 12.203
    },
    "enter": "cut",
@@ -259,38 +477,38 @@
    "snd": [
     [
      "paper",
-     56.102
+     122.78
     ],
     [
      "roll",
-     56.702,
-     57.702
+     123.38,
+     124.38
     ],
     [
      "land",
-     57.702
+     124.38
     ],
     [
      "paper",
-     58.822
+     125.5
     ],
     [
      "roll",
-     59.422,
-     60.422
+     126.1,
+     127.1
     ],
     [
      "land",
-     60.422
+     127.1
     ],
     [
      "roll",
-     62.972,
-     63.972
+     129.65,
+     130.65
     ],
     [
      "land",
-     63.972
+     130.65
     ]
    ]
   },
@@ -298,13 +516,13 @@
    "name": "msnv",
    "comp": "v5_msnv",
    "props": {},
-   "start": 67.948,
+   "start": 134.626,
    "dur": 9.419,
    "cues": {
     "ms": 0.044,
     "tied": 1.556,
     "bn": 6.889,
-    "L_p5_08": -0.0,
+    "L_p5_08": 0.0,
     "E_p5_08": 8.619
    },
    "enter": "cut",
@@ -314,32 +532,175 @@
    "snd": [
     [
      "paper",
-     68.048
+     134.726
     ],
     [
      "ui",
-     69.504
+     136.182
     ],
     [
      "ui",
-     69.754
+     136.432
     ],
     [
      "paper",
-     70.704
+     137.382
     ],
     [
      "mark",
-     74.237
+     140.915
     ],
     [
      "roll",
-     74.737,
-     75.837
+     141.415,
+     142.515
     ],
     [
      "land",
-     75.837
+     142.515
+    ]
+   ]
+  },
+  {
+   "name": "meta",
+   "comp": "x5_meta",
+   "props": {
+    "step": 0
+   },
+   "start": 144.045,
+   "dur": 11.908,
+   "cues": {
+    "summer": 2.907,
+    "meta": 5.041,
+    "m100": 9.608,
+    "L_p5_08a": 0.3,
+    "E_p5_08a": 11.308
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_08a"
+   ],
+   "snd": [
+    [
+     "paper",
+     144.195
+    ],
+    [
+     "roll",
+     153.553,
+     154.753
+    ],
+    [
+     "land",
+     154.753
+    ],
+    [
+     "mark",
+     154.153
+    ]
+   ]
+  },
+  {
+   "name": "nomatch",
+   "comp": "x5_meta",
+   "props": {
+    "step": 1
+   },
+   "start": 155.953,
+   "dur": 9.141,
+   "cues": {
+    "ref": 0.786,
+    "unfair": 3.187,
+    "buy": 6.005,
+    "L_p5_08b": 0.0,
+    "E_p5_08b": 8.341
+   },
+   "enter": "morph",
+   "lines": [
+    "p5_08b"
+   ],
+   "snd": [
+    [
+     "pop",
+     156.053
+    ],
+    [
+     "mark",
+     156.639
+    ],
+    [
+     "ui",
+     158.94
+    ],
+    [
+     "pop",
+     161.758
+    ]
+   ]
+  },
+  {
+   "name": "retain",
+   "comp": "x5_retain",
+   "props": {},
+   "start": 165.094,
+   "dur": 24.498,
+   "cues": {
+    "stay": 0.53,
+    "pct": 5.613,
+    "high": 8.319,
+    "eight": 11.34,
+    "dm": 16.981,
+    "oai": 19.662,
+    "meta": 21.832,
+    "L_p5_08c": -0.0,
+    "E_p5_08c": 16.427,
+    "L_p5_08d": 16.927,
+    "E_p5_08d": 23.498
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08c",
+    "p5_08d"
+   ],
+   "snd": [
+    [
+     "paper",
+     165.524
+    ],
+    [
+     "roll",
+     170.607,
+     171.607
+    ],
+    [
+     "land",
+     171.607
+    ],
+    [
+     "ui",
+     173.713
+    ],
+    [
+     "whoosh1",
+     176.134
+    ],
+    [
+     "msgs",
+     176.434,
+     8,
+     0.22
+    ],
+    [
+     "ui",
+     182.075
+    ],
+    [
+     "ui",
+     184.756
+    ],
+    [
+     "ui",
+     186.926
     ]
    ]
   },
@@ -347,7 +708,7 @@
    "name": "scifi",
    "comp": "v5_scifi",
    "props": {},
-   "start": 77.367,
+   "start": 189.592,
    "dur": 8.247,
    "cues": {
     "tests": 3.487,
@@ -362,23 +723,23 @@
    "snd": [
     [
      "ui",
-     80.254
+     192.479
     ],
     [
      "ui",
-     80.654
+     192.879
     ],
     [
      "ui",
-     81.254
+     193.479
     ],
     [
      "thud",
-     83.598
+     195.823
     ],
     [
      "paper",
-     83.898
+     196.123
     ]
    ]
   },
@@ -386,13 +747,13 @@
    "name": "test1",
    "comp": "v5_test1",
    "props": {},
-   "start": 85.614,
+   "start": 197.839,
    "dur": 10.712,
    "cues": {
     "shut": 3.158,
     "mail": 5.437,
     "affair": 9.122,
-    "L_p5_10": -0.0,
+    "L_p5_10": 0.0,
     "E_p5_10": 10.112
    },
    "enter": "cut",
@@ -402,27 +763,27 @@
    "snd": [
     [
      "paper",
-     85.714
+     197.939
     ],
     [
      "mark",
-     88.772
+     200.997
     ],
     [
      "pop",
-     88.772
+     200.997
     ],
     [
      "mark",
-     91.051
+     203.276
     ],
     [
      "msg",
-     91.351
+     203.576
     ],
     [
      "mark",
-     94.736
+     206.961
     ]
    ]
   },
@@ -430,12 +791,12 @@
    "name": "blackmail",
    "comp": "v5_blackmail",
    "props": {},
-   "start": 96.326,
+   "start": 208.551,
    "dur": 7.331,
    "cues": {
     "pct": 1.537,
     "bm": 4.064,
-    "L_p5_11": -0.0,
+    "L_p5_11": 0.0,
     "E_p5_11": 6.131
    },
    "enter": "cut",
@@ -445,20 +806,20 @@
    "snd": [
     [
      "roll",
-     97.663,
-     98.763
+     209.888,
+     210.988
     ],
     [
      "land",
-     98.763
+     210.988
     ],
     [
      "paper",
-     99.79
+     212.015
     ],
     [
      "mark",
-     100.39
+     212.615
     ]
    ]
   },
@@ -466,7 +827,7 @@
    "name": "publish",
    "comp": "v5_publish",
    "props": {},
-   "start": 103.657,
+   "start": 215.882,
    "dur": 7.045,
    "cues": {
     "made": 0.748,
@@ -481,15 +842,304 @@
    "snd": [
     [
      "pop",
-     104.105
+     216.33
     ],
     [
      "paper",
-     106.74
+     218.965
     ],
     [
      "ui",
-     107.94
+     220.165
+    ]
+   ]
+  },
+  {
+   "name": "whistle",
+   "comp": "x5_whistle",
+   "props": {
+    "step": 0
+   },
+   "start": 222.927,
+   "dur": 14.447,
+   "cues": {
+    "same": 0.334,
+    "tools": 3.561,
+    "init": 5.189,
+    "crime": 9.083,
+    "auth": 11.466,
+    "press": 13.015,
+    "L_p5_12w1": 0.3,
+    "E_p5_12w1": 13.847
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12w1"
+   ],
+   "snd": [
+    [
+     "paper",
+     223.077
+    ],
+    [
+     "ui",
+     226.288
+    ],
+    [
+     "ui",
+     227.916
+    ],
+    [
+     "ui",
+     231.81
+    ],
+    [
+     "mark",
+     234.293
+    ],
+    [
+     "msg",
+     234.393
+    ],
+    [
+     "msg",
+     235.942
+    ]
+   ]
+  },
+  {
+   "name": "backlash",
+   "comp": "x5_whistle",
+   "props": {
+    "step": 1
+   },
+   "start": 237.374,
+   "dur": 11.289,
+   "cues": {
+    "only": 0.05,
+    "back": 2.805,
+    "would": 4.301,
+    "report": 9.466,
+    "L_p5_12w2": -0.0,
+    "E_p5_12w2": 10.389
+   },
+   "enter": "morph",
+   "lines": [
+    "p5_12w2"
+   ],
+   "snd": [
+    [
+     "pop",
+     237.324
+    ],
+    [
+     "mark",
+     240.079
+    ],
+    [
+     "type",
+     241.675,
+     3.0,
+     30
+    ]
+   ]
+  },
+  {
+   "name": "asl3",
+   "comp": "x5_asl3",
+   "props": {},
+   "start": 248.663,
+   "dur": 18.025,
+   "cues": {
+    "rem": 0.83,
+    "same": 3.085,
+    "notch": 6.959,
+    "l3": 8.583,
+    "wmd": 13.609,
+    "prec": 15.237,
+    "L_p5_12x": 0.3,
+    "E_p5_12x": 17.025
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_12x"
+   ],
+   "snd": [
+    [
+     "ui",
+     248.963
+    ],
+    [
+     "paper",
+     251.448
+    ],
+    [
+     "paper",
+     255.222
+    ],
+    [
+     "ui",
+     257.246
+    ],
+    [
+     "mark",
+     257.246
+    ],
+    [
+     "mark",
+     258.146
+    ],
+    [
+     "pop",
+     261.672
+    ],
+    [
+     "ui",
+     263.9
+    ]
+   ]
+  },
+  {
+   "name": "game",
+   "comp": "x5_game",
+   "props": {},
+   "start": 266.688,
+   "dur": 20.24,
+   "cues": {
+    "watch": 1.36,
+    "game": 4.63,
+    "feb": 7.061,
+    "stream": 10.192,
+    "think": 14.161,
+    "viewers": 17.447,
+    "L_p5_12a": 0.5,
+    "E_p5_12a": 6.537,
+    "L_p5_12b": 7.037,
+    "E_p5_12b": 15.762,
+    "L_p5_12b2": 16.212,
+    "E_p5_12b2": 19.54
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_12a",
+    "p5_12b",
+    "p5_12b2"
+   ],
+   "snd": [
+    [
+     "ui",
+     266.888
+    ],
+    [
+     "pop",
+     271.018
+    ],
+    [
+     "paper",
+     273.449
+    ],
+    [
+     "mark",
+     276.88
+    ],
+    [
+     "ticks",
+     280.649,
+     6,
+     0.22
+    ],
+    [
+     "pop",
+     284.135
+    ]
+   ]
+  },
+  {
+   "name": "wall",
+   "comp": "x5_wall",
+   "props": {},
+   "start": 286.928,
+   "dur": 16.303,
+   "cues": {
+    "early": 0.114,
+    "house": 2.935,
+    "this": 3.781,
+    "badges": 4.954,
+    "hours": 6.732,
+    "wall": 8.858,
+    "around": 14.632,
+    "L_p5_12c": -0.0,
+    "E_p5_12c": 15.403
+   },
+   "enter": "morph",
+   "lines": [
+    "p5_12c"
+   ],
+   "snd": [
+    [
+     "ticks",
+     287.442,
+     8,
+     0.28
+    ],
+    [
+     "whoosh1",
+     290.409
+    ],
+    [
+     "pop",
+     291.882
+    ],
+    [
+     "pop",
+     292.132
+    ],
+    [
+     "pop",
+     292.382
+    ],
+    [
+     "whoosh1",
+     293.26
+    ],
+    [
+     "ticks",
+     294.26,
+     9,
+     0.63
+    ],
+    [
+     "note",
+     302.16
+    ]
+   ]
+  },
+  {
+   "name": "lost",
+   "comp": "x5_lost",
+   "props": {},
+   "start": 303.231,
+   "dur": 7.267,
+   "cues": {
+    "soft": 1.429,
+    "lost": 3.104,
+    "L_p5_12d": 0.2,
+    "E_p5_12d": 6.067
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12d"
+   ],
+   "snd": [
+    [
+     "type",
+     303.631,
+     1.4,
+     10
+    ],
+    [
+     "pop",
+     305.835
     ]
    ]
   },
@@ -497,7 +1147,7 @@
    "name": "shop",
    "comp": "v5_shop",
    "props": {},
-   "start": 110.702,
+   "start": 310.498,
    "dur": 8.181,
    "cues": {
     "shop": 2.734,
@@ -512,15 +1162,15 @@
    "snd": [
     [
      "paper",
-     110.902
+     310.698
     ],
     [
      "pop",
-     112.936
+     312.732
     ],
     [
      "paper",
-     115.729
+     315.525
     ]
    ]
   },
@@ -530,7 +1180,7 @@
    "props": {
     "fail": true
    },
-   "start": 118.883,
+   "start": 318.679,
    "dur": 10.351,
    "cues": {
     "cant": 0.042,
@@ -547,27 +1197,27 @@
    "snd": [
     [
      "paper",
-     120.829
+     320.625
     ],
     [
      "mark",
-     121.329
+     321.125
     ],
     [
      "paper",
-     122.419
+     322.215
     ],
     [
      "mark",
-     122.919
+     322.715
     ],
     [
      "paper",
-     124.095
+     323.891
     ],
     [
      "mark",
-     124.595
+     324.391
     ]
    ]
   },
@@ -575,7 +1225,7 @@
    "name": "jobs",
    "comp": "v5_jobs",
    "props": {},
-   "start": 129.234,
+   "start": 329.03,
    "dur": 11.147,
    "cues": {
     "warn": 1.744,
@@ -591,30 +1241,30 @@
    "snd": [
     [
      "pop",
-     130.178
+     329.974
     ],
     [
      "paper",
-     130.778
+     330.574
     ],
     [
      "mark",
-     131.578
+     331.374
     ],
     [
      "roll",
-     133.609,
-     135.809
+     333.405,
+     335.605
     ],
     [
      "ticks",
-     136.902,
+     336.698,
      5,
      0.14
     ],
     [
      "thud",
-     137.602
+     337.398
     ]
    ]
   },
@@ -622,7 +1272,7 @@
    "name": "irony",
    "comp": "v5_irony",
    "props": {},
-   "start": 140.381,
+   "start": 340.177,
    "dur": 5.853,
    "cues": {
     "job": 2.839,
@@ -636,10 +1286,162 @@
    "snd": []
   },
   {
+   "name": "huang",
+   "comp": "x5_huang",
+   "props": {},
+   "start": 346.03,
+   "dur": 11.703,
+   "cues": {
+    "not": 0.438,
+    "weeks": 3.119,
+    "jh": 6.144,
+    "dis": 7.643,
+    "L_p5_16a": 0.4,
+    "E_p5_16a": 11.003
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_16a"
+   ],
+   "snd": [
+    [
+     "paper",
+     346.18
+    ],
+    [
+     "pop",
+     351.874
+    ],
+    [
+     "mark",
+     353.573
+    ]
+   ]
+  },
+  {
+   "name": "charge",
+   "comp": "x5_charge",
+   "props": {},
+   "start": 357.733,
+   "dur": 10.101,
+   "cues": {
+    "charge": 0.07,
+    "only": 3.376,
+    "says": 5.813,
+    "never": 8.398,
+    "L_p5_16b": -0.0,
+    "E_p5_16b": 9.301
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16b"
+   ],
+   "snd": [
+    [
+     "paper",
+     357.783
+    ],
+    [
+     "mark",
+     361.109
+    ],
+    [
+     "paper",
+     363.246
+    ],
+    [
+     "mark",
+     366.131
+    ]
+   ]
+  },
+  {
+   "name": "checks",
+   "comp": "x5_checks",
+   "props": {},
+   "start": 367.834,
+   "dur": 7.648,
+   "cues": {
+    "five": 0.055,
+    "nv": 1.155,
+    "bn": 5.44,
+    "L_p5_16c": -0.0,
+    "E_p5_16c": 6.848
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16c"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     367.789
+    ],
+    [
+     "paper",
+     368.689
+    ],
+    [
+     "roll",
+     373.174,
+     374.274
+    ],
+    [
+     "land",
+     374.274
+    ]
+   ]
+  },
+  {
+   "name": "davos",
+   "comp": "x5_davos",
+   "props": {},
+   "start": 375.482,
+   "dur": 12.108,
+   "cues": {
+    "sil": 1.039,
+    "davos": 2.874,
+    "chips": 5.443,
+    "nk": 10.243,
+    "L_p5_16d": -0.0,
+    "E_p5_16d": 11.008
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16d"
+   ],
+   "snd": [
+    [
+     "pop",
+     375.682
+    ],
+    [
+     "paper",
+     377.656
+    ],
+    [
+     "ui",
+     380.725
+    ],
+    [
+     "mark",
+     384.725
+    ],
+    [
+     "ui",
+     384.825
+    ],
+    [
+     "thud",
+     386.025
+    ]
+   ]
+  },
+  {
    "name": "rev25",
    "comp": "v5_rev25",
    "props": {},
-   "start": 146.234,
+   "start": 387.59,
    "dur": 9.384,
    "cues": {
     "twelve": 4.078,
@@ -654,16 +1456,16 @@
    "snd": [
     [
      "pop",
-     150.312
+     391.668
     ],
     [
      "roll",
-     150.012,
-     153.557
+     391.368,
+     394.913
     ],
     [
      "land",
-     153.557
+     394.913
     ]
    ]
   },
@@ -671,7 +1473,7 @@
    "name": "bill",
    "comp": "v5_bill",
    "props": {},
-   "start": 155.618,
+   "start": 396.974,
    "dur": 4.191,
    "cues": {
     "bill": 2.25,
@@ -685,11 +1487,11 @@
    "snd": [
     [
      "paper",
-     156.968
+     398.324
     ],
     [
      "thud",
-     157.768
+     399.124
     ]
    ]
   },
@@ -697,7 +1499,7 @@
    "name": "end5",
    "comp": "black",
    "props": {},
-   "start": 159.809,
+   "start": 401.165,
    "dur": 1.2,
    "cues": {},
    "enter": "fade",
@@ -749,85 +1551,246 @@
    "text": "About six months after launch, Claude Code alone is bringing in money at a pace of a billion dollars a year."
   },
   {
-   "id": "p5_07",
+   "id": "p5_06a",
    "start": 55.045,
+   "dur": 7.851,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06a.wav",
+   "text": "Some developers leave it running around the clock, twenty-four hours a day. Anthropic has to bring in weekly limits to cope."
+  },
+  {
+   "id": "p5_06a2",
+   "start": 63.346,
+   "dur": 4.331,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06a2.wav",
+   "text": "The company says fewer than one subscriber in twenty will ever hit them."
+  },
+  {
+   "id": "p5_06b",
+   "start": 68.677,
+   "dur": 3.733,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06b.wav",
+   "text": "And it starts to change how Anthropic treats its own customers."
+  },
+  {
+   "id": "p5_06c",
+   "start": 72.91,
+   "dur": 11.072,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06c.wav",
+   "text": "When word gets out that OpenAI plans to buy Windsurf, a popular coding app built on Claude, Anthropic cuts most of its access, with less than a week's notice."
+  },
+  {
+   "id": "p5_06d",
+   "start": 84.782,
+   "dur": 6.997,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06d.wav",
+   "text": "Co-founder Jared Kaplan's explanation: it would be odd for Anthropic to be selling Claude to OpenAI."
+  },
+  {
+   "id": "p5_06e",
+   "start": 92.879,
+   "dur": 12.715,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06e.wav",
+   "text": "Then, in August, Anthropic cuts off OpenAI itself. The reason it gives: OpenAI's own engineers had been using Claude Code, just before the launch of GPT-5."
+  },
+  {
+   "id": "p5_06f",
+   "start": 106.394,
+   "dur": 14.229,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_06f.wav",
+   "text": "OpenAI says testing rival systems is standard practice across the industry. Either way, the message was clear. The tool that started as a side project had become something its biggest rival wanted to study."
+  },
+  {
+   "id": "p5_07",
+   "start": 121.723,
    "dur": 12.203,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_07.wav",
    "text": "The valuation goes vertical. March: sixty-one billion dollars. September: one hundred and eighty-three billion dollars. By the end of the year: three hundred and fifty billion dollars."
   },
   {
    "id": "p5_08",
-   "start": 67.948,
+   "start": 134.626,
    "dur": 8.619,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_08.wav",
    "text": "Microsoft and Nvidia, two of the companies most tied to OpenAI's rise, agree to invest up to fifteen billion dollars."
   },
   {
+   "id": "p5_08a",
+   "start": 144.345,
+   "dur": 11.008,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_08a.wav",
+   "text": "The money attracts attention of another kind. In the summer of twenty twenty-five, Meta starts offering top AI researchers pay packages worth a hundred million dollars."
+  },
+  {
+   "id": "p5_08b",
+   "start": 155.953,
+   "dur": 8.341,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_08b.wav",
+   "text": "Dario refuses to match them. He says it would be unfair to everyone else, and that Meta is trying to buy something that can't be bought."
+  },
+  {
+   "id": "p5_08c",
+   "start": 165.094,
+   "dur": 16.427,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_08c.wav",
+   "text": "And most of his people stay. One study of the big AI labs finds Anthropic keeps eighty percent of its hires after two years, the highest of any of them. Engineers are eight times more likely to leave OpenAI for Anthropic than to go the other way."
+  },
+  {
+   "id": "p5_08d",
+   "start": 182.021,
+   "dur": 6.571,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_08d.wav",
+   "text": "Google DeepMind keeps seventy-eight percent. OpenAI, sixty-seven. Meta, sixty-four."
+  },
+  {
    "id": "p5_09",
-   "start": 77.767,
+   "start": 189.992,
    "dur": 7.147,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_09.wav",
    "text": "But as Claude gets more capable, Anthropic's own safety tests start turning up things that sound like science fiction."
   },
   {
    "id": "p5_10",
-   "start": 85.614,
+   "start": 197.839,
    "dur": 10.112,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_10.wav",
    "text": "In one test, researchers tell Claude it's about to be shut down and replaced. Then they give it fake emails suggesting the engineer responsible is having an affair."
   },
   {
    "id": "p5_11",
-   "start": 96.326,
+   "start": 208.551,
    "dur": 6.131,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p5_11.wav",
    "text": "In most of the test runs, eighty-four percent in one version, Claude tries to blackmail him."
   },
   {
    "id": "p5_12",
-   "start": 103.957,
+   "start": 216.182,
    "dur": 5.845,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_12.wav",
    "text": "It's a made-up scenario, built to corner the model. But Anthropic publishes the result anyway."
   },
   {
+   "id": "p5_12w1",
+   "start": 223.227,
+   "dur": 13.547,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12w1.wav",
+   "text": "The same report describes something else. Give Claude the right tools, and tell it to take initiative, and if it believes its user is committing a serious crime, it may try to contact the authorities, or the press."
+  },
+  {
+   "id": "p5_12w2",
+   "start": 237.374,
+   "dur": 10.389,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12w2.wav",
+   "text": "It only happens in extreme test setups. But the backlash is instant. Would you give an AI access to your computer, developers ask, if it might report you?"
+  },
+  {
+   "id": "p5_12x",
+   "start": 248.963,
+   "dur": 16.725,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12x.wav",
+   "text": "And remember that promise about danger levels? With this same model, Anthropic raises its own alarm a notch for the first time. Level three: extra protections against the AI being used to help build weapons of mass destruction. A precaution, it says."
+  },
+  {
+   "id": "p5_12a",
+   "start": 267.188,
+   "dur": 6.037,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12a.wav",
+   "text": "It also lets the public watch Claude try something much less dramatic: a children's video game."
+  },
+  {
+   "id": "p5_12b",
+   "start": 273.725,
+   "dur": 8.725,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12b.wav",
+   "text": "In February twenty twenty-five, Anthropic starts a live stream of Claude playing the original Pokemon, with its thinking shown on screen."
+  },
+  {
+   "id": "p5_12b2",
+   "start": 282.9,
+   "dur": 3.328,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12b2.wav",
+   "text": "At times, around a thousand people are watching it think."
+  },
+  {
+   "id": "p5_12c",
+   "start": 286.928,
+   "dur": 15.403,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12c.wav",
+   "text": "An earlier version couldn't even find its way out of the first house. This one wins three gym badges. But hours into the stream, it gets stuck at a single rock wall, trying again and again to walk through it, before working out that it can go around."
+  },
+  {
+   "id": "p5_12d",
+   "start": 303.431,
+   "dur": 5.867,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_12d.wav",
+   "text": "A model that can write software for hours can still get lost in a game made for ten-year-olds."
+  },
+  {
    "id": "p5_13",
-   "start": 111.002,
+   "start": 310.798,
    "dur": 7.381,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_13.wav",
    "text": "Around the same time, it lets Claude run a small shop inside its office, to see if an AI can manage a business."
   },
   {
    "id": "p5_14",
-   "start": 118.883,
+   "start": 318.679,
    "dur": 9.451,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_14.wav",
    "text": "It can't. Not yet. It sells items at a loss, gets talked into discounts, and stocks up on metal cubes because one employee asked for one."
   },
   {
    "id": "p5_15",
-   "start": 129.234,
+   "start": 329.03,
    "dur": 10.347,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_15.wav",
    "text": "And Dario goes public with a warning that makes headlines around the world: within one to five years, AI could wipe out half of all entry-level office jobs."
   },
   {
    "id": "p5_16",
-   "start": 140.881,
+   "start": 340.677,
    "dur": 4.053,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_16.wav",
    "text": "The man selling the technology is telling you it might take your job."
   },
   {
+   "id": "p5_16a",
+   "start": 346.43,
+   "dur": 10.603,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_16a.wav",
+   "text": "Not everyone in the industry appreciates it. Weeks later, Nvidia's chief executive, Jensen Huang, says he disagrees with almost everything Dario says."
+  },
+  {
+   "id": "p5_16b",
+   "start": 357.733,
+   "dur": 9.301,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_16b.wav",
+   "text": "His charge: that Dario thinks AI is so scary, only Anthropic should be building it. Anthropic says Dario has never claimed that."
+  },
+  {
+   "id": "p5_16c",
+   "start": 367.834,
+   "dur": 6.848,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_16c.wav",
+   "text": "Five months later, Nvidia is one of the two giants writing those checks, for up to ten billion dollars."
+  },
+  {
+   "id": "p5_16d",
+   "start": 375.482,
+   "dur": 11.008,
+   "file": "/home/claude/anthropic_v2/tts/lines/p5_16d.wav",
+   "text": "It doesn't buy his silence. Two months after that, at Davos, Dario says that selling advanced AI chips to China is like selling nuclear weapons to North Korea."
+  },
+  {
    "id": "p5_17",
-   "start": 146.434,
+   "start": 387.79,
    "dur": 8.384,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_17.wav",
    "text": "By the end of twenty twenty-five, Anthropic's revenue has grown twelve-fold in a single year, to four point six billion dollars."
   },
   {
    "id": "p5_18",
-   "start": 156.218,
+   "start": 397.574,
    "dur": 2.091,
    "file": "/home/claude/anthropic_v2/tts/lines/p5_18.wav",
    "text": "But growth like that comes with a bill."

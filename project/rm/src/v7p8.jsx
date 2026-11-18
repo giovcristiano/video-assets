@@ -153,6 +153,7 @@ const Y27 = ({t, dur, c}) => { const land = c.y + .8;
   return <Stage7 t={t}><Cam3 t={t} dur={dur} rx={[4, 0]} ry={[-5, 4]} z={[-180, 60]}>
     <div style={{position: 'absolute', left: 110, top: 300, ...fadeUp(t, .1, .5, 40)}}><Shot src="ant_glasswing_27" iw={1162} ih={310} w={1000} t={t} dark hl={[{x: 477, y: 35, w: 433, h: 46, at: land, d: .5}, {x: 46, y: 92, w: 176, h: 46, at: land + .5, d: .3}]} cap="anthropic.com/glasswing" capAt={.5}/></div>
     <div style={{...abs(1230, 280)}}><div style={{height: 320}}><Num t={t} at={c.y - .3} land={land} to={27} pre="" unit="" s={320}/></div><div style={fadeIn(t, land, .4)}><T7 s={50} f="SSerif" c={C7.clay}>years unnoticed</T7></div></div>
+    {c.ff != null && <div style={{...abs(1230, 730), display: 'flex', alignItems: 'baseline', gap: 24, ...fadeUp(t, c.another, .4, 20)}}><Big v={Math.round(16 * eo(seg(t, c.ff - .3, c.ff + .5)))} pre="" unit="" s={150} c={C7.sub}/><T7 s={38} f="SSerif" c={C7.sub}>years, in FFmpeg</T7></div>}
   </Cam3></Stage7>; };
 
 // 14. who gets Mythos: not the public; a small group of defenders (Anthropic's own list)

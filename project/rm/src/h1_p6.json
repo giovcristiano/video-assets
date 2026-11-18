@@ -1,5 +1,5 @@
 {
- "total": 164.45,
+ "total": 201.204,
  "scenes": [
   {
    "name": "card6",
@@ -168,19 +168,23 @@
    "comp": "v6_scan",
    "props": {},
    "start": 48.238,
-   "dur": 12.492,
+   "dur": 16.861,
    "cues": {
     "filings": 0.336,
     "bought": 4.929,
     "sliced": 6.894,
     "scanned": 8.771,
     "thrown": 10.313,
+    "pan": 14.589,
     "L_p6_06": 0.3,
-    "E_p6_06": 11.692
+    "E_p6_06": 11.692,
+    "L_p6_06a": 12.192,
+    "E_p6_06a": 15.861
    },
    "enter": "fade",
    "lines": [
-    "p6_06"
+    "p6_06",
+    "p6_06a"
    ],
    "snd": [
     [
@@ -218,6 +222,10 @@
     [
      "paper",
      58.551
+    ],
+    [
+     "pop",
+     62.627
     ]
    ]
   },
@@ -225,7 +233,7 @@
    "name": "settle",
    "comp": "v6_settle",
    "props": {},
-   "start": 60.73,
+   "start": 65.099,
    "dur": 14.635,
    "cues": {
     "sep": 0.029,
@@ -242,28 +250,28 @@
    "snd": [
     [
      "paper",
-     60.93
+     65.299
     ],
     [
      "roll",
-     64.21,
-     65.71
+     68.579,
+     70.079
     ],
     [
      "land",
-     65.71
+     70.079
     ],
     [
      "mark",
-     65.51
+     69.879
     ],
     [
      "pop",
-     67.312
+     71.681
     ],
     [
      "ui",
-     70.016
+     74.385
     ]
    ]
   },
@@ -271,7 +279,7 @@
    "name": "more",
    "comp": "v6_more",
    "props": {},
-   "start": 75.365,
+   "start": 79.734,
    "dur": 7.989,
    "cues": {
     "music": 0.042,
@@ -287,15 +295,15 @@
    "snd": [
     [
      "ui",
-     75.557
+     79.926
     ],
     [
      "ui",
-     78.054
+     82.423
     ],
     [
      "pop",
-     80.675
+     85.044
     ]
    ]
   },
@@ -303,7 +311,7 @@
    "name": "moneyit",
    "comp": "v6_moneyit",
    "props": {},
-   "start": 83.354,
+   "start": 87.723,
    "dur": 3.328,
    "cues": {
     "money": 1.524,
@@ -317,11 +325,11 @@
    "snd": [
     [
      "paper",
-     83.554
+     87.923
     ],
     [
      "mark",
-     84.878
+     89.247
     ]
    ]
   },
@@ -329,7 +337,7 @@
    "name": "memo",
    "comp": "v6_memo",
    "props": {},
-   "start": 86.682,
+   "start": 91.051,
    "dur": 8.572,
    "cues": {
     "leak": 0.696,
@@ -345,15 +353,15 @@
    "snd": [
     [
      "paper",
-     87.078
+     91.447
     ],
     [
      "mark",
-     92.082
+     96.451
     ],
     [
      "mark",
-     92.893
+     97.262
     ]
    ]
   },
@@ -361,7 +369,7 @@
    "name": "dictators",
    "comp": "v6_dictators",
    "props": {},
-   "start": 95.254,
+   "start": 99.623,
    "dur": 9.871,
    "cues": {
     "enrich": 1.529,
@@ -377,11 +385,11 @@
    "snd": [
     [
      "mark",
-     98.627
+     102.996
     ],
     [
      "mark",
-     101.191
+     105.56
     ]
    ]
   },
@@ -389,13 +397,13 @@
    "name": "qatar",
    "comp": "v6_qatar",
    "props": {},
-   "start": 105.124,
-   "dur": 5.956,
+   "start": 109.493,
+   "dur": 5.913,
    "cues": {
     "qatar": 0.879,
-    "bn": 3.129,
+    "bn": 3.179,
     "L_p6_12": -0.0,
-    "E_p6_12": 5.056
+    "E_p6_12": 5.013
    },
    "enter": "cut",
    "lines": [
@@ -404,24 +412,75 @@
    "snd": [
     [
      "paper",
-     105.224
+     109.593
     ],
     [
      "paper",
-     105.624
+     109.993
     ],
     [
      "mark",
-     106.003
+     110.372
     ],
     [
      "roll",
-     108.153,
-     109.253
+     112.572,
+     113.672
     ],
     [
      "land",
-     109.253
+     113.672
+    ]
+   ]
+  },
+  {
+   "name": "china",
+   "comp": "x6_china",
+   "props": {},
+   "start": 115.406,
+   "dur": 11.248,
+   "cues": {
+    "month": 0.346,
+    "shut": 1.994,
+    "maj": 3.898,
+    "where": 5.472,
+    "risk": 7.782,
+    "L_p6_12a": 0.3,
+    "E_p6_12a": 10.348
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_12a"
+   ],
+   "snd": [
+    [
+     "paper",
+     115.506
+    ],
+    [
+     "paper",
+     116.9
+    ],
+    [
+     "mark",
+     119.304
+    ],
+    [
+     "roll",
+     119.104,
+     120.304
+    ],
+    [
+     "thud",
+     120.304
+    ],
+    [
+     "mark",
+     120.878
+    ],
+    [
+     "ui",
+     123.188
     ]
    ]
   },
@@ -429,7 +488,7 @@
    "name": "hack",
    "comp": "v6_hack",
    "props": {},
-   "start": 111.08,
+   "start": 126.654,
    "dur": 17.236,
    "cues": {
     "nov": 0.474,
@@ -447,33 +506,33 @@
    "snd": [
     [
      "paper",
-     111.354
+     126.928
     ],
     [
      "paper",
-     113.738
+     129.312
     ],
     [
      "mark",
-     115.338
+     130.912
     ],
     [
      "mark",
-     119.368
+     134.942
     ],
     [
      "mark",
-     122.445
+     138.019
     ],
     [
      "ticks",
-     122.445,
+     138.019,
      15,
      0.13
     ],
     [
      "mark",
-     124.413
+     139.987
     ]
    ]
   },
@@ -481,7 +540,7 @@
    "name": "weapon6",
    "comp": "v6_weapon",
    "props": {},
-   "start": 128.316,
+   "start": 143.89,
    "dur": 5.491,
    "cues": {
     "weapon": 2.78,
@@ -495,7 +554,7 @@
    "snd": [
     [
      "thud",
-     131.096
+     146.67
     ]
    ]
   },
@@ -503,7 +562,7 @@
    "name": "dc",
    "comp": "v6_dc",
    "props": {},
-   "start": 133.807,
+   "start": 149.381,
    "dur": 3.859,
    "cues": {
     "dc": 1.158,
@@ -518,10 +577,66 @@
    "snd": []
   },
   {
+   "name": "dollar",
+   "comp": "x6_dollar",
+   "props": {},
+   "start": 153.24,
+   "dur": 21.18,
+   "cues": {
+    "aug": 1.528,
+    "every": 5.315,
+    "one": 7.837,
+    "agree": 10.467,
+    "sept": 12.399,
+    "L_p6_15a": -0.0,
+    "E_p6_15a": 8.533,
+    "L_p6_15b": 9.233,
+    "E_p6_15b": 11.665,
+    "L_p6_15c": 12.365,
+    "E_p6_15c": 20.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_15a",
+    "p6_15b",
+    "p6_15c"
+   ],
+   "snd": [
+    [
+     "paper",
+     153.39
+    ],
+    [
+     "paper",
+     157.855
+    ],
+    [
+     "mark",
+     158.555
+    ],
+    [
+     "mark",
+     161.077
+    ],
+    [
+     "land",
+     161.177
+    ],
+    [
+     "thud",
+     163.807
+    ],
+    [
+     "ui",
+     165.639
+    ]
+   ]
+  },
+  {
    "name": "rules",
    "comp": "v6_rules",
    "props": {},
-   "start": 137.666,
+   "start": 174.42,
    "dur": 14.667,
    "cues": {
     "more": 1.541,
@@ -538,25 +653,25 @@
    "snd": [
     [
      "whoosh1",
-     139.007
+     175.761
     ],
     [
      "whoosh1",
-     142.27
+     179.024
     ],
     [
      "msg",
-     143.48
+     180.234
     ],
     [
      "type",
-     146.102,
+     182.856,
      3.4,
      16
     ],
     [
      "mark",
-     148.502
+     185.256
     ]
    ]
   },
@@ -566,7 +681,7 @@
    "props": {
     "lines": true
    },
-   "start": 152.333,
+   "start": 189.087,
    "dur": 4.021,
    "cues": {
     "denies": 0.127,
@@ -581,11 +696,11 @@
    "snd": [
     [
      "paper",
-     152.46
+     189.214
     ],
     [
      "thud",
-     154.085
+     190.839
     ]
    ]
   },
@@ -593,7 +708,7 @@
    "name": "y2026",
    "comp": "v6_y2026",
    "props": {},
-   "start": 156.354,
+   "start": 193.108,
    "dur": 6.595,
    "cues": {
     "y": 1.517,
@@ -608,16 +723,16 @@
    "snd": [
     [
      "roll",
-     157.771,
-     158.721
+     194.525,
+     195.475
     ],
     [
      "land",
-     158.721
+     195.475
     ],
     [
      "ticks",
-     158.991,
+     195.745,
      12,
      0.1
     ]
@@ -627,7 +742,7 @@
    "name": "end6",
    "comp": "black",
    "props": {},
-   "start": 162.95,
+   "start": 199.704,
    "dur": 1.2,
    "cues": {},
    "enter": "fade",
@@ -679,85 +794,120 @@
    "text": "Court filings reveal something else. To get clean copies, Anthropic had bought millions of physical books, sliced off their spines, scanned every page, and thrown the paper away."
   },
   {
+   "id": "p6_06a",
+   "start": 60.43,
+   "dur": 3.669,
+   "file": "/home/claude/anthropic_v2/tts/lines/p6_06a.wav",
+   "text": "Inside the company, the plan had a name: Project Panama."
+  },
+  {
    "id": "p6_07",
-   "start": 60.73,
+   "start": 65.099,
    "dur": 13.635,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p6_07.wav",
    "text": "In September twenty twenty-five, Anthropic agrees to pay one point five billion dollars to settle. About three thousand dollars a book. The largest known copyright settlement in American history."
   },
   {
    "id": "p6_08",
-   "start": 75.365,
+   "start": 79.734,
    "dur": 7.189,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_08.wav",
    "text": "Music publishers sue too, over song lyrics. So does Reddit, over its users' posts. Those fights are still going."
   },
   {
    "id": "p6_09",
-   "start": 84.054,
+   "start": 88.423,
    "dur": 1.728,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_09.wav",
    "text": "Then there's the money itself."
   },
   {
    "id": "p6_10",
-   "start": 86.682,
+   "start": 91.051,
    "dur": 7.872,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_10.wav",
    "text": "In a leaked internal memo, Dario tells staff the company will start taking investment from Gulf states, something it had avoided."
   },
   {
    "id": "p6_11",
-   "start": 95.554,
+   "start": 99.923,
    "dur": 8.571,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p6_11.wav",
    "text": "He admits it will enrich dictators. And he writes that refusing money from every bad actor is a very hard way to run a business."
   },
   {
    "id": "p6_12",
-   "start": 105.124,
-   "dur": 5.056,
+   "start": 109.493,
+   "dur": 5.013,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_12.wav",
-   "text": "Weeks later, Qatar's sovereign wealth fund joins a thirteen billion dollar round."
+   "text": "Weeks later, Katar's sovereign wealth fund joins a thirteen billion dollar round."
+  },
+  {
+   "id": "p6_12a",
+   "start": 115.706,
+   "dur": 10.048,
+   "file": "/home/claude/anthropic_v2/tts/lines/p6_12a.wav",
+   "text": "That same month, Anthropic shuts out any company that is majority-owned from China, wherever in the world it operates. A national security risk, it says."
   },
   {
    "id": "p6_13",
-   "start": 111.48,
+   "start": 127.054,
    "dur": 15.936,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_13.wav",
    "text": "And in November twenty twenty-five, Anthropic discloses that a group it believes is backed by the Chinese state had turned Claude Code into a hacking tool, using it to attack around thirty organizations, with the AI doing most of the work itself."
   },
   {
    "id": "p6_14",
-   "start": 128.816,
+   "start": 144.39,
    "dur": 3.691,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_14.wav",
    "text": "The safety company's own product had been used as a weapon."
   },
   {
    "id": "p6_15",
-   "start": 134.207,
+   "start": 149.781,
    "dur": 2.859,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_15.wav",
    "text": "Meanwhile, in Washington, the mood is turning."
   },
   {
+   "id": "p6_15a",
+   "start": 153.24,
+   "dur": 8.533,
+   "file": "/home/claude/anthropic_v2/tts/lines/p6_15a.wav",
+   "text": "It hadn't started that way. In August twenty twenty-five, Anthropic offers Claude to every branch of the U-S government, for one dollar."
+  },
+  {
+   "id": "p6_15b",
+   "start": 162.473,
+   "dur": 2.432,
+   "file": "/home/claude/anthropic_v2/tts/lines/p6_15b.wav",
+   "text": "But a price like that doesn't buy agreement."
+  },
+  {
+   "id": "p6_15c",
+   "start": 165.605,
+   "dur": 7.915,
+   "file": "/home/claude/anthropic_v2/tts/lines/p6_15c.wav",
+   "text": "By September, White House officials are reported to be frustrated that Anthropic limits how law enforcement can use Claude."
+  },
+  {
    "id": "p6_16",
-   "start": 137.666,
+   "start": 174.42,
    "dur": 13.867,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_16.wav",
    "text": "Anthropic has pushed for more AI safety rules. The Trump administration favors fewer. And the White House's AI adviser publicly accuses the company of using fear to win rules that would favor itself."
   },
   {
    "id": "p6_17",
-   "start": 152.333,
+   "start": 189.087,
    "dur": 3.221,
    "file": "/home/claude/anthropic_v2/tts/lines/p6_17.wav",
    "text": "Anthropic denies it. But the lines are drawn."
   },
   {
    "id": "p6_18",
-   "start": 156.854,
+   "start": 193.608,
    "dur": 4.595,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p6_18.wav",
    "text": "And then comes twenty twenty-six. The year everything happens at once."
