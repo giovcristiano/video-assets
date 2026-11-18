@@ -48,8 +48,8 @@ for k in ids:
 for k in T['order']:
     v = V[k]
     if 'same_as' in v:
-        s = v['same_as']; r = 2 ** (DEEPER / 12); o = f'{ROOT}/tts/ev/{k}/take.wav'
+        s = v['same_as']; st = v.get('st', DEEPER); r = 2 ** (st / 12); o = f'{ROOT}/tts/ev/{k}/take.wav'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', f'{ROOT}/tts/ev/{s}/take.wav', '-af', f'rubberband=pitch={r:.5f}:pitchq=quality:formant=shifted:window=standard', '-ar', str(SR), o], check=True)
         d, _ = sf.read(o); n0 = int(V[s]['dur'] * SR); d = d[:n0] if len(d) >= n0 else np.r_[d, np.zeros(n0 - len(d))]
-        cut(level(d), k, f'{ROOT}/tts/ev/{k}/lines'); print(k, v['name'], 'made from', s, f'at {DEEPER} semitones')
+        cut(level(d), k, f'{ROOT}/tts/ev/{k}/lines'); print(k, v['name'], 'made from', s, f'at {st} semitones')
 os.remove(tmp)
