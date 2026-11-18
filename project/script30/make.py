@@ -83,7 +83,7 @@ part(3, 'Catch-Up', [
  "That same month, Anthropic publishes a promise it calls the Responsible Scaling Policy: a commitment not to release models past certain danger levels until the safeguards exist.",
  "And then, in November 2023, comes one of the strangest weekends in tech history.",
  "OpenAI's board fires its CEO, Sam Altman.",
- "And according to multiple reports, the board then calls Dario Amodei.",
+ "And according to multiple reports, the board then turns to Dario Amodei.",
  "They ask if he'd take over as CEO, and whether the two companies might merge.",
  "The man who walked out of OpenAI is being offered the keys to it.",
  "He says no.",

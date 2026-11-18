@@ -1,0 +1,85 @@
+"""Timeline builder for the first-half parts: scene specs -> rm/src/<name>.json (scene times, word cues, sound tags)."""
+import json, os, numpy as np, soundfile as sf
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+V = {lid: txt for _, lid, txt in json.load(open(f'{ROOT}/tts/vo.json'))}
+D = json.load(open(f'{ROOT}/tts/durs.json'))
+CACHE_F = f'{ROOT}/v6/cues.json'
+CACHE = json.load(open(CACHE_F)) if os.path.exists(CACHE_F) else {}
+_k = None
+def kokoro():
+    global _k
+    if _k is None:
+        from kokoro_onnx import Kokoro
+        _k = Kokoro(f'{ROOT}/tts/kokoro-v1.0.onnx', f'{ROOT}/tts/voices-v1.0.bin')
+    return _k
+def trimmed_len(s, sr, thr=.012):
+    idx = np.where(np.abs(s) > thr)[0]; return (idx[-1] + 1) / sr if len(idx) else 0.0
+def lead_sil(lid):
+    s, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); idx = np.where(np.abs(s) > .012)[0]; return idx[0] / sr if len(idx) else 0
+def cue(lid, phrase):
+    key = f'{lid}|{phrase}'
+    if key in CACHE: return CACHE[key]
+    txt = V[lid]; i = txt.find(phrase)
+    if i < 0: i = txt.lower().find(phrase.lower())
+    assert i >= 0, (lid, phrase, txt)
+    pre = txt[:i].rstrip()
+    if len(pre) < 2: t = lead_sil(lid)
+    else:
+        s, sr = kokoro().create(pre.rstrip(',;: ') + ',', voice='am_michael', speed=1.06, lang='en-us'); t = max(0, trimmed_len(s, sr) + .06)
+    t = round(min(t, D[lid] - .15), 3); CACHE[key] = t; json.dump(CACHE, open(CACHE_F, 'w'), indent=0); return t
+
+def S(name, vo=(), pre=0.0, post=.45, gaps=None, hold=0.0, cues=None, enter='cut', stretch=None, comp=None, props=None, snd=None):
+    if isinstance(vo, str): vo = [vo]
+    return dict(name=name, vo=list(vo), pre=pre, post=post, gaps=gaps, hold=hold, cues=cues or {}, enter=enter, stretch=stretch or {}, comp=comp, props=props or {}, snd=snd or [])
+
+def stretch_line(lid, items):
+    s, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); shifts = []
+    for phrase, extra in items:
+        t = cue(lid, phrase); a = int(max(0, t - .3) * sr); b = int(min(len(s) / sr, t + .15) * sr)
+        w = int(.04 * sr); e = np.array([np.abs(s[i:i + w]).mean() for i in range(a, b, w // 2)])
+        cut = a + int(np.argmin(e)) * (w // 2) + w // 2
+        f = int(.01 * sr); s[cut - f:cut] *= np.linspace(1, 0, f); s[cut:cut + f] *= np.linspace(0, 1, f)
+        s = np.concatenate([s[:cut], np.zeros(int(extra * sr)), s[cut:]]); shifts.append((cut / sr, extra))
+    os.makedirs(f'{ROOT}/h1/vo', exist_ok=True); out = f'{ROOT}/h1/vo/vo_{lid}.wav'; sf.write(out, s, sr)
+    return out, len(s) / sr, shifts
+
+def build(SCENES, name, quiet=False):
+    t = 0.0; out = []; lines = []
+    for sc in SCENES:
+        start = t; t += sc['pre']; ln = []; stretched = {}
+        for i, lid in enumerate(sc['vo']):
+            f, d = f'{ROOT}/tts/lines/{lid}.wav', D[lid]; sh = []
+            if lid in sc['stretch']: f, d, sh = stretch_line(lid, sc['stretch'][lid])
+            stretched[lid] = sh
+            ln.append(dict(id=lid, start=round(t, 3), dur=round(d, 3), file=f, text=V[lid]))
+            t += d + ((sc['gaps'][i] if sc['gaps'] and i < len(sc['gaps']) else .3) if i < len(sc['vo']) - 1 else 0)
+        t += sc['post'] + sc['hold']
+        cues = {}
+        for k, spec in sc['cues'].items():
+            lid, phrase = spec if isinstance(spec, tuple) else (sc['vo'][0], spec)
+            c = float(cue(lid, phrase))
+            for (pos, e) in stretched.get(lid, []):
+                if abs(c - pos) < .36: c = pos + e
+                elif c > pos: c += e
+            l0 = next(l for l in ln if l['id'] == lid); cues[k] = round(l0['start'] - start + c, 3)
+        for l in ln: cues['L_' + l['id']] = round(l['start'] - start, 3); cues['E_' + l['id']] = round(l['start'] - start + l['dur'], 3)
+        snd = []
+        for ev in sc['snd']:
+            kind, when, *arg = ev
+            off = 0.
+            if isinstance(when, tuple): when, off = when
+            tt = (cues[when] if isinstance(when, str) else float(when)) + off
+            def res(a):
+                if isinstance(a, str) and a.startswith('@'):
+                    nm, _, o = a[1:].partition('+'); return round(start + cues[nm] + (float(o) if o else 0), 3)
+                return a
+            snd.append([kind, round(start + tt, 3)] + [res(a) for a in arg])
+        out.append(dict(name=sc['name'], comp=sc['comp'] or sc['name'], props=sc['props'], start=round(start, 3), dur=round(t - start, 3), cues=cues, enter=sc['enter'], lines=[l['id'] for l in ln], snd=snd))
+        lines += ln
+    total = round(t + .3, 3)
+    json.dump(dict(total=total, scenes=out, lines=lines), open(f'{ROOT}/rm/src/{name}.json', 'w'), indent=1)
+    vo = sum(l['dur'] for l in lines)
+    print(f'{name}: scenes {len(out)} total {total}s ({total/60:.2f} min) narration {vo:.1f}s air {(1 - vo / total) * 100:.0f}%')
+    if not quiet:
+        for s in out: print(f"  {s['name']:10s} {s['start']:7.2f} +{s['dur']:5.2f}  " + ' '.join(f'{k}={v}' for k, v in s['cues'].items() if not k.startswith(('L_', 'E_'))))
+    return out

@@ -7,6 +7,13 @@ import {V6, V6Small} from './v6.jsx';
 import TL6 from './v6.json';
 import CUES from './cues.json';
 import TL from './timeline.json';
+import {mkPart, small} from './h1.jsx';
+import H1 from './h1_p1.json';
+import H2 from './h1_p2.json';
+import H3 from './h1_p3.json';
+import H4 from './h1_p4.json';
+const PARTS = [[1, H1, true], [2, H2, false], [3, H3, false], [4, H4, false]];
+const parts = PARTS.map(([n, tl, fi]) => { const C = mkPart(tl, {fadeIn: fi}); return [n, tl, C, small(C)]; });
 const Small = () => <div style={{position: 'absolute', left: 0, top: 0, overflow: 'hidden', width: 1920, height: 1080, transform: 'scale(0.666667)', transformOrigin: '0 0'}}><Full/></div>;
 
 const Root = () => <>
@@ -16,5 +23,9 @@ const Root = () => <>
   <Composition id="T3D" component={T3D} durationInFrames={150} fps={15} width={1280} height={720}/>
   <Composition id="V6P" component={V6Small} durationInFrames={Math.round(TL6.total * 15)} fps={15} width={1280} height={720}/>
   <Composition id="V6" component={V6} durationInFrames={Math.round(TL6.total * 30)} fps={30} width={1920} height={1080}/>
+  {parts.map(([n, tl, C, Sm]) => <React.Fragment key={n}>
+    <Composition id={`H1P${n}`} component={C} durationInFrames={Math.round(tl.total * 30)} fps={30} width={1920} height={1080}/>
+    <Composition id={`H1P${n}p`} component={Sm} durationInFrames={Math.round(tl.total * 15)} fps={15} width={1280} height={720}/>
+  </React.Fragment>)}
 </>;
 registerRoot(Root);

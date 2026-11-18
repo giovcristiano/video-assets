@@ -134,6 +134,28 @@ For 30 minutes, split per part: one build file, one scenes file, one mix section
 - This repo is private and must stay private unless Gio says otherwise. The Claude GitHub App is installed on this repo only. Gio's email is private.
 - TV/news clips are the likeliest to draw a YouTube copyright claim. Gio decides whether to use any; he would download them himself.
 
+## 8b. The first-half build (18 Nov 2026, afternoon)
+
+Gio approved the script and asked for the build in two halves, built in the cloud session: HALF 1 = cold open + Parts 1-4 (about 11.6 min), then his approval, then HALF 2 = Parts 5-9 + outro.
+
+Half 1 is built with a per-part pipeline in `project/h1/` (read `h1/PLAN.md` for the running log):
+
+```
+h1/spoken.py        script30.json -> spoken text for the voice (numbers, phonetic names) -> h1/spoken.json, appended to tts/vo.json
+h1/tl.py            timeline library: S(name, vo, pre, post, cues, enter, stretch, comp, props, snd) and build()
+h1/build.py         the scene specs for each part + sound tags per cue -> rm/src/h1_p<N>.json      python3 h1/build.py 2
+rm/src/h1kit.jsx    new blocks: Bg, Tag, Chip, Money, DateCard, Paper, SilRow, Track, Node, Line, Balance, Say, Bars, Calendar, Chat, Brain, Typed
+rm/src/h1p<N>.jsx   the scenes of part N (one component per line of script)
+rm/src/h1.jsx       part root (mkPart) - compositions H1P<N> (1080p30) and H1P<N>p (720p15 preview) in index.jsx
+h1/mixlib.py        mixer library (from v6/mix.py): fx, bed_auto, chord, card, part_end, auto (plays the sound tags), master
+h1/mix_p<N>.py      beds and cuts for part N -> h1/out/h1_p<N>.wav
+h1/mux.sh <N>       joins rm/out/h1/p<N>/c*.mp4 and adds the mix at a fixed loudness -> rm/out/h1/Part<N>.mp4
+```
+
+To build a new part: add its lines' cues and sound tags in `h1/build.py`, write `rm/src/h1p<N>.jsx`, register it in `h1.jsx` and `index.jsx`, write `h1/mix_p<N>.py`, check stills (`node stills.mjs H1P<N> <times>`), render (`node render_full.mjs H1P<N>p 1 out/h1/p<N> 300`), then `h1/mux.sh <N>`.
+
+Painterly illustrations (`rm/public/a/ill/*.jpg`, people only from behind or in silhouette) are used as full-frame backgrounds via `Bg`. One script line changed during the build: Part 3 line 16 now says the board "turns to" Dario Amodei (sources say it approached him; "calls" overstated it).
+
 ## 9. Open items
 
 - **30-minute script: draft 1 is written** (201 lines, about 3,300 words, 31-33 min at the sample's pacing). Files: `project/script30/script30.json` (part, id, text, note), `script30.md` (readable), `facts.md` (every fact with its source), `make.py` (regenerates both). Gio's review copy is a Claude doc: https://claude.ai/artifact/PFwedGxYMnPRgQsijBPBsx (if he edits lines there, read the doc and sync the JSON before building). **Waiting on Gio's approval of the script before building.**
