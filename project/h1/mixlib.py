@@ -139,19 +139,23 @@ def chord(name, off, t, g=-11, dec=5.5, d=7.5, bright=2600, shimmer=0., fade=Non
     put(music, ch * db(g), t - .05)
 
 def roll(t0, t1, g=-19):
-    d = min(5.6, max(.3, t1 - t0)); fx(1053, t0, g, align=0, trim=(.2, .2 + d), fin=min(.2, d / 3), fout=.04)
+    d = min(5.6, max(.3, t1 - t0)); fx(1053, t0, g + 4, align=0, trim=(.2, .2 + d), fin=min(.15, d / 3), fout=.04)   # v7: the counter is the sound of a number going up
 KIND = {
  'pop': lambda t: fx(3005, t, -18), 'tick': lambda t: fx(2568, t, -21), 'ping': lambda t: (fx(2573, t, -15), fx(2299, t + .04, -15)),
- 'hit': lambda t: (fx(2299, t, -10), fx(559, t, -14, lowp=500)), 'boom': lambda t: (fx(788, t, -5), fx(2908, t, -10)), 'boom2': lambda t: (fx(565, t, -6), fx(498, t, -10)),
- 'stamp': lambda t: (fx(2182, t, -6, pitch=-4), fx(833, t, -14, pitch=-5), fx(559, t, -8)), 'thud': lambda t: fx(2182, t, -10, pitch=-6),
- 'riser': lambda t: fx(790, t, -12, align=2.5), 'coin': lambda t: fx(1993, t, -18), 'pen': lambda t: fx(2370, t, -19, align=0, trim=(0, 1.05), fout=.15),
- 'paper': lambda t: fx(1530, t + .3, -15), 'snip': lambda t: (fx(2579, t, -12), fx(1487, t, -21)), 'sub': lambda t: fx(559, t, -10, lowp=400),
+ 'hit': lambda t: (fx(2299, t, -13), fx(559, t, -18, lowp=500)), 'boom': lambda t: (fx(2299, t, -11), fx(559, t, -13, lowp=400)), 'boom2': lambda t: (fx(2182, t, -13, pitch=-6), fx(559, t, -15, lowp=400)),   # v7: no cinematic booms
+ 'stamp': lambda t: (fx(2182, t, -11, pitch=-4), fx(833, t, -18, pitch=-5)), 'thud': lambda t: fx(2182, t, -10, pitch=-6),
+ 'riser': lambda t: None, 'coin': lambda t: fx(1993, t, -18), 'pen': lambda t: fx(2370, t, -19, align=0, trim=(0, 1.05), fout=.15),
+ 'paper': lambda t: fx(1530, t + .3, -15), 'snip': lambda t: (fx(2579, t, -12), fx(1487, t, -21)), 'sub': lambda t: fx(559, t, -15, lowp=400),
  'swell': lambda t: fx(786, t, -12), 'shimmer': lambda t: fx(3108, t, -17), 'power': lambda t: fx(3184, t, -21, align=.15), 'heart': lambda t: fx(490, t, -9, align=.04, lowp=1800),
- 'whoosh1': lambda t: fx(1471, t, -17), 'whoosh': lambda t: fx(1492, t, -18), 'glitch': lambda t: (fx(1022, t, -9), fx(2594, t + .02, -19, align=0, trim=(0, .26))),
+ 'whoosh1': lambda t: fx(1471, t, -17), 'whoosh': lambda t: fx(1492, t, -18), 'glitch': lambda t: fx(2594, t + .02, -22, align=0, trim=(0, .26)),
  'camera': lambda t: fx(1133, t, -13), 'bell': lambda t: fx(931, t, -19), 'door': lambda t: fx(201, t, -9), 'lock': lambda t: (fx(196, t, -10), fx(2579, t + .08, -14)),
- 'crash': lambda t: (fx(1686, t, -7, align=0), fx(565, t, -8)), 'fire': lambda t: fx(1346, t, -12, align=1.06), 'ring': lambda t: fx(933, t, -17, align=0),
- 'rewind': lambda t: fx(1088, t, -15, align=0, trim=(.2, 1.9), fin=.12, fout=.1), 'note': lambda t: fx(2354, t, -12), 'siren': lambda t: fx(1643, t, -22, align=0, fout=.4),
+ 'crash': lambda t: fx(2182, t, -12, pitch=-6), 'fire': lambda t: fx(1346, t, -12, align=1.06), 'ring': lambda t: fx(933, t, -17, align=0),
+ 'rewind': lambda t: fx(1088, t, -15, align=0, trim=(.2, 1.9), fin=.12, fout=.1), 'note': lambda t: fx(2354, t, -12), 'siren': lambda t: None,
  'roll': roll,
+ 'land': lambda t: (fx(1993, t, -16), fx(2573, t, -18)),                                  # a number lands: coins + a soft interface tick
+ 'mark': lambda t: fx(2370, t, -20, align=0, trim=(0, .55), fout=.12),                    # highlighter over a real page
+ 'ui': lambda t: fx(2573, t, -18), 'msg': lambda t: fx(2354, t, -16),
+ 'msgs': lambda t, n, step: [fx(2354, t + i * step, -19, pitch=-1 + i * .3) for i in range(int(n))],
  'steps': lambda t, n, step: [fx(2182, t + i * step, -18, pitch=-9 + i * .7) for i in range(int(n))],
  'ticks': lambda t, n, step: [fx(2568, t + i * step, -21, pitch=i * .6) for i in range(int(n))],
  'type': lambda t, d, n: [fx(2541, t + (i + 1) / n * d, -16 + rng.uniform(-3, 1), pitch=rng.uniform(-1.5, 1.5), pan=rng.uniform(-.15, .15)) for i in range(int(n))],
@@ -163,15 +167,20 @@ def auto(first=None, last=None):
         if s['name'] == first: on = True
         if on:
             if s['enter'] in ('push', 'slide', 'fly', 'burn', 'zoom') and s['start'] > .5: fx(1492 if s['enter'] in ('push', 'fly') else 1471, s['start'] + .12, -18)
-            for ev in s.get('snd', []): KIND[ev[0]](ev[1], *ev[2:])
+            evs = s.get('snd', []); ends = [e[2] for e in evs if e[0] == 'roll' and len(e) > 2 and isinstance(e[2], (int, float))]
+            for ev in evs:
+                if ev[0] in ('boom', 'boom2', 'riser', 'crash', 'coin', 'hit') and any(abs(ev[1] - x) < .4 for x in ends): continue   # a landing number gets 'land', never a boom
+                KIND[ev[0]](ev[1], *ev[2:])
+            for x in ends:
+                if not any(e[0] == 'land' and abs(e[1] - x) < .4 for e in evs): KIND['land'](x)
         if s['name'] == last: on = False
 
 def card(name, q, title, track, off, g=-9):
     """chapter card typed into the prompt box: keys, send, riser, hit + held shimmering chord in the key of the part's music"""
-    p = SC[name]['start']; tt0 = p + 3.05 + 1.05
+    p = SC[name]['start']; tt0 = p + 3.05 + 1.05; q = (SC[name].get('props') or {}).get('q', q)   # the card's own question drives the typing
     for k, chh in enumerate(q, 1): fx(2542 if chh == ' ' else 2541, p + .7 + k / len(q) * 1.9, -15 + rng.uniform(-3, 1), pitch=rng.uniform(-1.5, 1.5), pan=rng.uniform(-.15, .15))
     fx(2568, p + 3.05, -9); fx(3124, p + 3.06, -12, align=0); fx(790, tt0, -15, align=2.5, trim=(1.6, 2.58), fin=.2)
-    fx(498, tt0, -5); fx(2782, tt0, -9, align=0, lowp=600); fx(677, tt0, -15)
+    fx(498, tt0, -13); fx(2782, tt0, -14, align=0, lowp=600); fx(677, tt0, -18)
     for k in range(1, len(title) + 1): fx(2541, tt0 + k / len(title) * .75, -23)
     chord(track, off, tt0, g=g, dec=5.0, d=6.2, bright=4200, shimmer=.45, fade=4.6)
     rv = freeze(load(MUS + track + '.mp3', offset=off, duration=.6), dec=2.6, d=3.4, bright=1800)[::-1]; rv = rv[-int(3.3 * SR):]; rv[-int(.02 * SR):] *= np.linspace(1, 0, int(.02 * SR))[:, None]
@@ -180,7 +189,7 @@ def card(name, q, title, track, off, g=-9):
 
 def part_end(t, track, off, g=-11):
     """section end: boom + a chord from the bed dying over black"""
-    fx(788, t, -4); fx(2782, t, -9, align=0, lowp=800); chord(track, off, t, g=g)
+    fx(2299, t, -14); chord(track, off, t, g=g - 3, dec=1.1, d=1.5)   # v7: a short soft close, not a boom over black
 
 def master(silences=(), fade_out=None):
     vo_st = np.stack([vo, vo], 1); t = np.arange(int(1.6 * SR)) / SR
@@ -190,7 +199,7 @@ def master(silences=(), fade_out=None):
     for a, b in silences:
         a_, b_ = int(a * SR), int(b * SR)
         if b_ > a_: mix[a_:b_] *= np.linspace(1, 0, b_ - a_)[:, None] ** 4
-    if fade_out: fo = int(fade_out * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.5
+    fo = int((fade_out or .35) * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.5
     pk = np.abs(mix).max(); mix = np.tanh(mix * 1.15) / np.tanh(1.15) * .97 if pk > .97 else mix
     sf.write(OUT, mix, SR, subtype='PCM_16')
     for nm, x in (('vo', vo_st), ('music', music), ('sfx', sfx_m)): sf.write(OUT.replace('.wav', f'_{nm}.wav'), np.clip(x, -1, 1), SR, subtype='PCM_16')

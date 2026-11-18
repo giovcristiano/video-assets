@@ -11,34 +11,36 @@ const gr = (b, sat, blur) => `brightness(${b}) contrast(1.2) saturate(${sat})${b
 export const Bg = ({t, dur, src, vid, from = 1.06, to = 1.17, x, y, b = .55, sat = .75, blur = 0, wash, washA = .55, vfrom = 0, origin, op = 1, vig = .72}) =>
   <AbsoluteFill style={{opacity: op, background: '#000'}}>
     <Cam t={t} dur={dur} from={from} to={to} x={x} y={y} origin={origin}>
-      {vid ? <Clip src={`a/video/${vid}.mp4`} from={vfrom} filter={gr(b, sat, blur)}/> : <Img src={staticFile(src)} style={{...FILL, objectFit: 'cover', filter: gr(b, sat, blur)}}/>}
+      {vid ? <Clip src={`a/video/${vid}.mp4`} from={vfrom} filter={gr(Math.max(b, .5), Math.max(sat, .9), blur)}/> : /a\/ill\//.test(src || '') ? <AbsoluteFill style={{background: 'radial-gradient(ellipse 70% 60% at 50% 45%, #1b1815 0%, #0b0a09 75%)'}}/>   /* v7: AI illustrations removed */
+        : <Img src={staticFile(src)} style={{...FILL, objectFit: 'cover', filter: gr(Math.max(b, .5), Math.max(sat, .9), blur)}}/>}
     </Cam>
-    {wash && <AbsoluteFill style={{background: `linear-gradient(180deg, ${hexA(wash, washA)}, rgba(4,6,14,.82))`, mixBlendMode: 'multiply'}}/>}
+    {wash && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(0,0,0,.12), rgba(0,0,0,.55))'}}/>}   {/* v7: no colour washes, real colour */}
     <AbsoluteFill style={{background: `radial-gradient(ellipse at 50% 50%, transparent 32%, rgba(0,0,0,${vig}) 100%)`}}/>
   </AbsoluteFill>;
 export const ill = n => `a/ill/${n}.jpg`;
 export const ph = n => `a/photos/${n}.jpg`;
 
 // small tracked label (place, date, source)
-export const Tag = ({t, at = 0, children, c = K.clay, s = 34, style}) => <div style={{...rise(t, at, .4, 18), ...style}}><Tx s={s} w={700} ls={s * .22} c={c} style={{marginRight: -s * .22}}>{children}</Tx></div>;
+export const Tag = ({t, at = 0, children, c = K.clay, s = 34, style}) => <div style={{...rise(t, at, .4, 14), ...style}}><Tx s={s * .86} w={600} ls={s * .1} c={c} style={{marginRight: -s * .1}}>{children}</Tx></div>;
 
 export const Chip = ({children, c = K.ivory, s = 34, strike = 0, fill, icon, style}) =>
-  <div style={{border: `3px solid ${hexA(c, .85)}`, borderRadius: 14, padding: `${s * .42}px ${s * .75}px`, background: fill || 'rgba(12,10,9,.88)', boxShadow: `0 0 28px ${hexA(c, .3)}`, position: 'relative', display: 'flex', alignItems: 'center', gap: s * .45, ...style}}>
-    {icon && <Mask name={icon} size={s * 1.2} c={c}/>}
-    <Tx s={s} w={800} ls={s * .07} c={strike ? hexA(c, .45) : c}>{children}</Tx>
-    {strike > 0 && <div style={{position: 'absolute', left: '5%', top: '50%', height: 5, width: `${90 * strike}%`, background: K.red, boxShadow: `0 0 12px ${K.red}`}}/>}
+  <div style={{border: `1.5px solid ${hexA(c, .55)}`, borderRadius: s * .38, padding: `${s * .4}px ${s * .7}px`, background: fill || 'rgba(22,20,18,.92)', position: 'relative', display: 'flex', alignItems: 'center', gap: s * .42, ...style}}>
+    {icon && <Mask name={icon} size={s * 1.05} c={c}/>}
+    <Tx s={s * .9} w={700} ls={s * .03} c={strike ? hexA(c, .45) : c}>{children}</Tx>
+    {strike > 0 && <div style={{position: 'absolute', left: '5%', top: '50%', height: 3, width: `${90 * strike}%`, background: K.red}}/>}
   </div>;
 
 // rolling money / number that lands with a hit
+const UNIT = {BILLION: 'B', MILLION: 'M', TRILLION: 'T'};
 export const Money = ({t, at, land, from = 0, to, dec = 0, unit, small, s = 300, c = K.clay, g = K.clayD, pre = '$', suf = ''}) => {
   if (t < at) return null;
-  const k = eo(seg(t, at, land)); const v = lerp(from, to, k); const landed = t >= land;
+  const k = eo(seg(t, at, land)); const v = lerp(from, to, k); const landed = t >= land; const u = UNIT[unit];
   const txt = dec ? v.toFixed(dec) : Math.round(v).toLocaleString('en-US');
-  return <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${landed ? lerp(1.12, 1, eo5(seg(t, land, land + .4))) : lerp(.92, 1, k)})`}}>
-    {small && <div style={{opacity: .75 * seg(t, at, at + .3), marginBottom: s * .04}}>{small}</div>}
-    <div style={{display: 'flex', alignItems: 'baseline', gap: s * .13}}>
-      <Roll v={pre + txt + suf} moving={!landed} s={s} style={{textShadow: landed ? glowTS(g, s * .5) : '0 8px 40px rgba(0,0,0,.7)'}}/>
-      {unit && <div style={{opacity: landed ? 1 : 0, transform: `translateX(${(1 - eo5(seg(t, land, land + .3))) * 80}px)`}}><Tx s={s * .44} w={900} c={c} glow={g} ls={2}>{unit}</Tx></div>}
+  return <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${landed ? lerp(1.04, 1, eo5(seg(t, land, land + .35))) : 1})`}}>
+    {small && <div style={{opacity: .8 * seg(t, at, at + .3), marginBottom: s * .05}}>{small}</div>}
+    <div style={{display: 'flex', alignItems: 'baseline', gap: s * .1, fontFamily: 'Inter', fontWeight: 740, fontSize: s * .94, letterSpacing: -s * .032, lineHeight: 1, color: K.ivory, fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap', textShadow: '0 10px 50px rgba(0,0,0,.6)'}}>
+      <span>{pre.replace('−', '−')}{txt}{suf}{u && <span style={{color: K.clayD}}>{u}</span>}</span>
+      {unit && !u && <span style={{fontSize: s * .34, color: K.clayD, letterSpacing: 0, fontWeight: 650}}>{unit.toLowerCase()}</span>}
     </div>
   </div>;
 };

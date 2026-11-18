@@ -3,12 +3,12 @@ import {AbsoluteFill, Img, OffthreadVideo, staticFile, random, useVideoConfig} f
 import {clamp, seg, eo, eo5, eio, lerp, sp, hexA, shake} from './lib.jsx';
 import MAP from './map.json';
 
-export const K = {bg: '#060403', ivory: '#f6f1e7', clay: '#ff8a5c', clayD: '#d97757', teal: '#39e6c4', blue: '#62a8ff', red: '#ff3a2e', green: '#3ddc84', grey: '#8d8378'};
+export const K = {bg: '#0b0a09', ivory: '#f4f2ea', clay: '#e07f5b', clayD: '#d97757', teal: '#3fc7ae', blue: '#74a7ee', red: '#e5594d', green: '#62c88d', grey: '#8f8b82'};   // v7: no neon
 export const FILL = {position: 'absolute', left: 0, top: 0, width: '100%', height: '100%'};
 
 export const Overlay = ({name, from = 0, opacity = .6, blend = 'screen', style, filter}) => {
   const {fps} = useVideoConfig();
-  if (opacity <= .002) return null;
+  if (opacity <= .002 || !process.env.OLD_OVERLAYS) return null;   // v7: no dust, particles, smoke or embers anywhere
   return <AbsoluteFill style={{mixBlendMode: blend, opacity, pointerEvents: 'none', ...style}}>
     <OffthreadVideo src={staticFile(`a/ov/${name}.mp4`)} muted startFrom={Math.round(from * fps)} style={{...FILL, objectFit: 'cover', filter}}/>
   </AbsoluteFill>;
@@ -20,7 +20,7 @@ export const Clip = ({src, from = 0, style, filter}) => {
 
 export const Stage = ({t, tint = K.clayD, k = .2, dust = 'OV_dust_mixkit_1', dustOp = .7, children, cx = 50, cy = 50, bg = K.bg}) =>
   <AbsoluteFill style={{background: bg}}>
-    <AbsoluteFill style={{background: `radial-gradient(ellipse 75% 65% at ${cx + Math.sin(t * .17) * 5}% ${cy + Math.cos(t * .13) * 4}%, ${hexA(tint, k)} 0%, transparent 72%)`}}/>
+    <AbsoluteFill style={{background: `radial-gradient(ellipse 80% 70% at ${cx + Math.sin(t * .17) * 5}% ${cy + Math.cos(t * .13) * 4}%, ${hexA(tint, k * .38)} 0%, transparent 74%)`}}/>
     {children}
     {dust && <Overlay name={dust} opacity={dustOp} from={2}/>}
   </AbsoluteFill>;
@@ -31,10 +31,12 @@ export const Cam = ({t, dur, from = 1, to = 1.08, x = [0, 0], y = [0, 0], rot = 
   return <AbsoluteFill style={{transform: `translate(${lerp(x[0], x[1], k) + s.x}px, ${lerp(y[0], y[1], k) + s.y}px) scale(${lerp(from, to, k)}) rotate(${lerp(rot[0], rot[1], k) + s.r}deg)`, transformOrigin: origin, ...style}}>{children}</AbsoluteFill>;
 };
 
-export const glowTS = (c, s) => `0 0 ${s * .1}px ${hexA(c, .95)}, 0 0 ${s * .35}px ${hexA(c, .55)}, 0 0 ${s * .8}px ${hexA(c, .3)}`;
-export const Tx = ({children, s = 120, w = 900, c = K.ivory, glow, ls, style, font = 'Mont', it}) =>
-  <div style={{fontFamily: font, fontWeight: w, fontSize: s, color: c, letterSpacing: ls ?? -s * .025, lineHeight: 1, whiteSpace: 'nowrap', fontStyle: it ? 'italic' : 'normal',
-    textShadow: glow ? glowTS(glow, s) : '0 6px 30px rgba(0,0,0,.65)', ...style}}>{children}</div>;
+export const glowTS = (c, s) => `0 ${s * .03}px ${s * .22}px rgba(0,0,0,.55)`;   // v7: no coloured glow
+const FONT = {Mont: 'Inter', Marker: 'Inter', Caveat: 'Inter', Fraunces: 'SSerif', 'Plex Mono': 'JBMono'};
+const WGT = w => w >= 900 ? 760 : w >= 800 ? 700 : w >= 700 ? 620 : w >= 600 ? 540 : w;
+export const Tx = ({children, s = 120, w = 900, c = K.ivory, glow, ls, style, font = 'Mont', it}) => { const f = FONT[font] || font; const serif = f === 'SSerif';
+  return <div style={{fontFamily: f, fontWeight: serif ? Math.min(600, Math.max(400, w - 100)) : WGT(w), fontSize: s, color: c, letterSpacing: ls ?? (serif ? -s * .012 : -s * .018), lineHeight: 1.04, whiteSpace: 'nowrap', fontStyle: it ? 'italic' : 'normal',
+    fontFeatureSettings: '"tnum" 1, "cv11" 1, "ss03" 1', textShadow: `0 ${s * .03}px ${s * .2}px rgba(0,0,0,.5)`, ...style}}>{children}</div>; };
 
 export const pop = (t, at, d = .3, from = 1.3) => { const k = eo5(seg(t, at, at + d)); return {opacity: t < at ? 0 : clamp(k * 1.6), transform: `scale(${lerp(from, 1, k)})`, filter: k < .99 ? `blur(${(1 - k) * 10}px)` : 'none'}; };
 export const rise = (t, at, d = .5, dy = 60) => { const k = eo5(seg(t, at, at + d)); return {opacity: t < at ? 0 : clamp(k * 1.6), transform: `translateY(${(1 - k) * dy}px)`}; };
@@ -42,14 +44,14 @@ export const abs = (x, y, extra) => ({position: 'absolute', left: x, top: y, ...
 
 export const Mask = ({name, size = 100, c = '#fff', style}) => <div style={{width: size, height: size, background: c, WebkitMaskImage: `url(${staticFile(`svg/${name}.svg`)})`,
   maskImage: `url(${staticFile(`svg/${name}.svg`)})`, WebkitMaskSize: 'contain', maskSize: 'contain', WebkitMaskRepeat: 'no-repeat', maskRepeat: 'no-repeat', WebkitMaskPosition: 'center', maskPosition: 'center', ...style}}/>;
-export const GIcon = ({name, size = 160, c = K.teal, style, g = 1}) => <div style={{filter: `drop-shadow(0 0 ${size * .06 * g}px ${c}) drop-shadow(0 0 ${size * .28 * g}px ${hexA(c, .6)})`, ...style}}><Mask name={name} size={size} c={c}/></div>;
+export const GIcon = ({name, size = 160, c = K.teal, style, g = 1}) => <div style={style}><Mask name={name} size={size} c={c}/></div>;   // v7: no glow
 
 // dark cutout with rim light
-export const Person = ({src, h = 900, x = '50%', bottom = -40, rim = K.teal, gray = true, bright = .85, style, fade = 72, flip}) =>
+export const Person = ({src, h = 900, x = '50%', bottom = -40, rim = K.teal, gray = false, bright = .85, style, fade = 72, flip}) =>
   <div style={{position: 'absolute', left: x, bottom, height: h, transform: `translateX(-50%)${flip ? ' scaleX(-1)' : ''}`}}>
     <div style={{height: '100%', ...style}}>
-      <div style={{height: '100%', filter: `drop-shadow(0 0 2px ${hexA(rim, .95)}) drop-shadow(0 0 26px ${hexA(rim, .5)}) drop-shadow(0 0 80px ${hexA(rim, .28)})`}}>
-        <Img src={staticFile(src)} style={{height: '100%', filter: `${gray ? 'grayscale(1) ' : ''}contrast(1.18) brightness(${bright})`, WebkitMaskImage: `linear-gradient(180deg,#000 ${fade}%,transparent 100%)`, maskImage: `linear-gradient(180deg,#000 ${fade}%,transparent 100%)`}}/>
+      <div style={{height: '100%', filter: 'drop-shadow(0 30px 60px rgba(0,0,0,.6))'}}>
+        <Img src={staticFile(src)} style={{height: '100%', filter: `${gray ? 'grayscale(1) ' : ''}contrast(1.04) saturate(.96) brightness(${Math.max(bright, .92)})`, WebkitMaskImage: `linear-gradient(180deg,#000 ${fade}%,transparent 100%)`, maskImage: `linear-gradient(180deg,#000 ${fade}%,transparent 100%)`}}/>
       </div>
     </div>
   </div>;

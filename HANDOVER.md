@@ -55,6 +55,28 @@ Quotes are his. Every one of these must hold for anything new.
 - Don't worry about 15 fps previews or the AI voice for now.
 - He wants Claude to just do it ("just do it yourself pls"), long in-depth replies, direct informal tone.
 
+## 3b. Gio's verdict on the full v6 video (18 Nov 2026, evening): "too AI ... slop". These rules now override anything above that conflicts
+
+He said they apply to every future video on the channel, not just this one.
+
+1. **Real source material, not invented graphics.** The actual post, the actual page, the actual paper, the actual headline, with zooms and marker highlights. If a real thing exists, show it.
+2. **No AI silhouette or illustration backgrounds. None.** (`h1kit.Bg` now refuses to draw `a/ill/*`.)
+3. **No big keyword text lifted from the narration** ("scared", "the most powerful", "the crazy part"). Text only where it carries information, in the order it is said, never squished, never near the frame edge or crowding another element.
+4. **Numbers:** `$965B`, the unit letter in clay, same font and size. A counting sound while it runs, a soft landing, no booms.
+5. **Company-specific effects everywhere.** He called the chapter title typed into Claude's prompt box "GENIUS": chat, prompt box, Claude Code, memory, settings and roles. For another company it would be that company's interface. Each chapter card gets its own question, never "What is Part X called?".
+6. **Background:** black is fine; no particles, dust, smoke or embers. End cards about 1 s. Transitions short.
+7. **Photos of people in colour.** Presented as photos (frames, round avatars), not grey cutouts with neon rims.
+8. **3D and continuous motion.** Nothing sits still (`v7kit.Cam3` drifts through every scene).
+9. **Sound:** nothing loud or "weird"; booms, risers, sirens and glitches are gone from `mixlib`.
+10. **No lines that will be stale at upload** ("this week it's going public" is cut; Part 9 must be rewritten in past tense with the real IPO outcome).
+11. Scenes he liked and wants more of: the chapter prompt, the race track with the Claude spark (3:20 in v6), the Golden Gate section (give it more room and better animation).
+
+## 3c. Where real material comes from now
+
+- **Real pages, posts, papers, headlines:** captured through Claude in Chrome (Gio's browser), not through GitHub Actions (a new capture job was blocked by the session on 18 Nov; do not retry that route). Method: `navigate`, then `javascript_tool` to read the bounding boxes of the headline or a phrase and to scroll it into place, `hover` the mouse to a corner, then `computer` action `zoom` with `region` and `save_to_disk: true` at scale 1. The PNG (about 2x) lands in `/tmp/claude-chrome-screenshots-*/` inside the container; copy it to `rm/public/a/shots/`. Highlights are given to `v7kit.Shot` in the image's own pixels.
+- **Photos of real people:** Claude does not fetch these from the web. Gio supplies them (he sent Daniela Amodei's, `rm/public/a/photos/daniela.jpg`). The Commons photos already in the repo stay in use.
+- **Timestamps on captures follow Gio's time zone (Melbourne).** Crop or avoid date rows that would contradict a US date in the narration (the Trump post screenshot shows 28 Feb; the stats row is cropped off).
+
 ## 4. The target style (from studying five full Magnates videos)
 
 Full notes: `project/STUDY_magnates.md`. Frame sheets and spectrograms: `project/study/spec/`. The style to copy is the newer one (his 2025 OpenAI video).
@@ -169,6 +191,13 @@ Gio changed the plan mid-build: no stop at the halfway point. All nine parts and
 - Text width rules of thumb at 1920 wide: bold lowercase is about 0.55 x size per character; a `Tag` (caps, letter-spaced) about 0.87 x size per character; a `Chip` about size x (0.85 x characters + 3.5). Keep every line under about 1700 px or it runs off the frame.
 - Stock clips to avoid: `V02_commons_1/2` (a YouTuber talking to camera), `V02_pexels_1` (a man at trading screens, not a data center). The Nasdaq photos `P12_*` all carry third-party ads, so they are used dimmed and blurred.
 - Things shown as paraphrase, never as quotes: the leaked memo (Part 6), Dario's "cannot in good conscience agree" (Part 7), the judge's "classic First Amendment retaliation" (Part 7), the filing's "catastrophic or existential risks to society" (Part 9, this one is the filing's wording). Documents on screen carry true names and grey bars only.
+
+## 8d. The v7 rebuild (started 18 Nov 2026, 19:30)
+
+- Global restyle that changes all nine parts at once: `rm/src/v6kit.jsx`, `lib.jsx`, `h1kit.jsx` (see `h1/PLAN.md`, "V7 REBUILD"). Backups of the v6 files are `*.v6.bak` next to them.
+- New kit `rm/src/v7kit.jsx` and new scenes `rm/src/v7p1.jsx` (cold open + Part 1). `V7P1` is spread last into `ALL` in `h1.jsx`, so its names override the v6 scenes.
+- Parts 2-9 still run the v6 scenes under the new global style. Each needs its own `v7pN.jsx`: every former illustration background and every `Say`/black keyword beat replaced by a real capture or a Claude-interface scene, plus a custom chapter prompt (`CARD` takes `q`).
+- Fonts: Inter (sans), Source Serif 4 (serif, with Greek), JetBrains Mono, loaded in `lib.jsx` from `rm/public/*.woff2`.
 
 ## 9. Open items
 

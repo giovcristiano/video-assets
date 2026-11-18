@@ -1,5 +1,5 @@
 {
- "total": 259.23,
+ "total": 243.846,
  "scenes": [
   {
    "name": "date",
@@ -15,7 +15,18 @@
    "lines": [
     "co1"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ticks",
+     0.8,
+     6,
+     0.17
+    ],
+    [
+     "ui",
+     1.85
+    ]
+   ]
   },
   {
    "name": "order",
@@ -26,15 +37,29 @@
    "cues": {
     "posts": 2.13,
     "every": 3.417,
+    "imm": 5.223,
     "stop": 5.99,
     "L_co2": 0.0,
     "E_co2": 8.661
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "co2"
    ],
-   "snd": []
+   "snd": [
+    [
+     "msg",
+     6.183
+    ],
+    [
+     "mark",
+     7.47
+    ],
+    [
+     "mark",
+     9.276
+    ]
+   ]
   },
   {
    "name": "pentagon",
@@ -47,11 +72,16 @@
     "L_co3": 0.0,
     "E_co3": 2.624
    },
-   "enter": "fly",
+   "enter": "cut",
    "lines": [
     "co3"
    ],
-   "snd": []
+   "snd": [
+    [
+     "thud",
+     13.514
+    ]
+   ]
   },
   {
    "name": "risk",
@@ -75,7 +105,28 @@
     "co4",
     "co5"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     16.438
+    ],
+    [
+     "mark",
+     18.039
+    ],
+    [
+     "whoosh1",
+     18.939
+    ],
+    [
+     "thud",
+     25.436
+    ],
+    [
+     "thud",
+     26.52
+    ]
+   ]
   },
   {
    "name": "sf",
@@ -93,14 +144,23 @@
    "lines": [
     "co6"
    ],
-   "snd": []
+   "snd": [
+    [
+     "whoosh",
+     27.756
+    ],
+    [
+     "ui",
+     28.935
+    ]
+   ]
   },
   {
    "name": "crazy",
    "comp": "crazy",
    "props": {},
    "start": 31.281,
-   "dur": 2.935,
+   "dur": 2.835,
    "cues": {
     "L_co7": 0.25,
     "E_co7": 1.935
@@ -115,80 +175,102 @@
    "name": "valuation",
    "comp": "valuation",
    "props": {},
-   "start": 34.216,
-   "dur": 7.74,
+   "start": 34.116,
+   "dur": 8.24,
    "cues": {
     "investors": 1.454,
     "nine": 4.02,
     "L_co8": 0.0,
     "E_co8": 7.04
    },
-   "enter": "burn",
+   "enter": "cut",
    "lines": [
     "co8"
    ],
-   "snd": []
-  },
-  {
-   "name": "ipo",
-   "comp": "ipo",
-   "props": {},
-   "start": 41.956,
-   "dur": 8.584,
-   "cues": {
-    "public": 1.162,
-    "one": 4.429,
-    "L_co9": 0.0,
-    "E_co9": 6.784
-   },
-   "enter": "push",
-   "lines": [
-    "co9"
-   ],
-   "snd": []
+   "snd": [
+    [
+     "roll",
+     38.036,
+     39.836
+    ],
+    [
+     "land",
+     39.836
+    ],
+    [
+     "paper",
+     39.936
+    ],
+    [
+     "mark",
+     40.336
+    ]
+   ]
   },
   {
    "name": "title",
    "comp": "title",
    "props": {},
-   "start": 50.54,
-   "dur": 6.869,
+   "start": 42.356,
+   "dur": 5.369,
    "cues": {
-    "anthropic": 2.442,
-    "L_co10": 1.2,
-    "E_co10": 3.269
+    "anthropic": 2.142,
+    "L_co10": 0.9,
+    "E_co10": 2.969
    },
    "enter": "fade",
    "lines": [
     "co10"
    ],
-   "snd": []
+   "snd": [
+    [
+     "swell",
+     44.098
+    ]
+   ]
   },
   {
    "name": "fear",
    "comp": "fear",
    "props": {},
-   "start": 57.409,
+   "start": 47.725,
    "dur": 9.642,
    "cues": {
     "scared": 3.045,
     "then": 4.679,
     "powerful": 6.012,
-    "L_co11": -0.0,
+    "L_co11": 0.0,
     "E_co11": 8.742
    },
-   "enter": "morph",
+   "enter": "cut",
    "lines": [
     "co11"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     47.725
+    ],
+    [
+     "mark",
+     50.57
+    ],
+    [
+     "paper",
+     51.904
+    ],
+    [
+     "mark",
+     53.737
+    ]
+   ]
   },
   {
    "name": "black",
    "comp": "black",
    "props": {},
-   "start": 67.051,
-   "dur": 3.8,
+   "start": 57.367,
+   "dur": 1.0,
    "cues": {},
    "enter": "fade",
    "lines": [],
@@ -197,8 +279,10 @@
   {
    "name": "part1",
    "comp": "part1",
-   "props": {},
-   "start": 70.851,
+   "props": {
+    "q": "Why did they walk out of OpenAI?"
+   },
+   "start": 58.367,
    "dur": 10.0,
    "cues": {},
    "enter": "fade",
@@ -209,7 +293,7 @@
    "name": "y2020",
    "comp": "y2020",
    "props": {},
-   "start": 80.851,
+   "start": 68.367,
    "dur": 6.026,
    "cues": {
     "openai": 3.064,
@@ -221,30 +305,44 @@
    "lines": [
     "c1a"
    ],
-   "snd": []
+   "snd": [
+    [
+     "rewind",
+     69.117
+    ],
+    [
+     "ui",
+     71.231
+    ]
+   ]
   },
   {
    "name": "dario",
    "comp": "dario",
    "props": {},
-   "start": 86.877,
+   "start": 74.393,
    "dur": 4.674,
    "cues": {
     "vp": 2.392,
-    "L_c1b": -0.0,
+    "L_c1b": 0.0,
     "E_c1b": 4.224
    },
-   "enter": "slide",
+   "enter": "push",
    "lines": [
     "c1b"
    ],
-   "snd": []
+   "snd": [
+    [
+     "pop",
+     74.893
+    ]
+   ]
   },
   {
    "name": "gpt",
    "comp": "gpt",
    "props": {},
-   "start": 91.551,
+   "start": 79.067,
    "dur": 12.753,
    "cues": {
     "gpt2": 1.726,
@@ -255,17 +353,39 @@
     "L_c1c": -0.0,
     "E_c1c": 12.053
    },
-   "enter": "morph",
+   "enter": "cut",
    "lines": [
     "c1c"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     79.067
+    ],
+    [
+     "mark",
+     82.42
+    ],
+    [
+     "whoosh1",
+     86.597
+    ],
+    [
+     "roll",
+     86.997,
+     89.872
+    ],
+    [
+     "land",
+     89.872
+    ]
+   ]
   },
   {
    "name": "daniela",
    "comp": "daniela",
    "props": {},
-   "start": 104.304,
+   "start": 91.82,
    "dur": 5.735,
    "cues": {
     "daniela": 0.88,
@@ -277,94 +397,94 @@
    "lines": [
     "c1d"
    ],
-   "snd": []
+   "snd": [
+    [
+     "pop",
+     92.55
+    ]
+   ]
   },
   {
-   "name": "two",
-   "comp": "two",
+   "name": "convinced",
+   "comp": "convinced",
    "props": {},
-   "start": 110.039,
-   "dur": 5.72,
+   "start": 97.555,
+   "dur": 17.448,
    "cues": {
     "two": 4.332,
-    "L_c1e": -0.0,
-    "E_c1e": 5.12
-   },
-   "enter": "morph",
-   "lines": [
-    "c1e"
-   ],
-   "snd": []
-  },
-  {
-   "name": "one",
-   "comp": "one",
-   "props": {},
-   "start": 115.759,
-   "dur": 4.051,
-   "cues": {
-    "change": 2.064,
-    "L_c1f": -0.0,
-    "E_c1f": 3.051
+    "change": 7.784,
+    "care": 11.076,
+    "very1": 12.322,
+    "very2": 13.291,
+    "L_c1e": 0.0,
+    "E_c1e": 5.12,
+    "L_c1f": 5.72,
+    "E_c1f": 8.771,
+    "L_c1g": 10.071,
+    "E_c1g": 14.048
    },
    "enter": "cut",
    "lines": [
-    "c1f"
-   ],
-   "snd": []
-  },
-  {
-   "name": "wrong",
-   "comp": "wrong",
-   "props": {},
-   "start": 119.81,
-   "dur": 7.477,
-   "cues": {
-    "care": 1.305,
-    "very1": 2.551,
-    "very2": 3.52,
-    "L_c1g": 0.3,
-    "E_c1g": 4.277
-   },
-   "enter": "cut",
-   "lines": [
+    "c1e",
+    "c1f",
     "c1g"
    ],
-   "snd": []
+   "snd": [
+    [
+     "type",
+     103.625,
+     2.0,
+     14
+    ],
+    [
+     "type",
+     107.976,
+     2.6,
+     18
+    ],
+    [
+     "thud",
+     111.346
+    ],
+    [
+     "paper",
+     112.146
+    ],
+    [
+     "mark",
+     112.746
+    ]
+   ]
   },
   {
    "name": "bio",
    "comp": "bio",
    "props": {},
-   "start": 127.287,
-   "dur": 14.413,
+   "start": 115.003,
+   "dur": 14.113,
    "cues": {
-    "sf": 4.119,
-    "oly": 5.039,
-    "phd": 10.647,
-    "L_p1_08": 0.9,
-    "E_p1_08": 13.913
+    "sf": 3.819,
+    "oly": 4.739,
+    "phd": 10.347,
+    "L_p1_08": 0.6,
+    "E_p1_08": 13.613
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p1_08"
    ],
    "snd": [
     [
-     "pen",
-     127.787
+     "whoosh1",
+     118.322
     ],
     [
-     "pop",
-     131.406
+     "whoosh1",
+     119.542
     ],
     [
-     "pop",
-     132.326
-    ],
-    [
-     "pop",
-     137.934
+     "whoosh1",
+     125.05
     ]
    ]
   },
@@ -372,7 +492,7 @@
    "name": "join16",
    "comp": "join16",
    "props": {},
-   "start": 141.7,
+   "start": 129.116,
    "dur": 6.409,
    "cues": {
     "y": 1.751,
@@ -387,16 +507,20 @@
    "snd": [
     [
      "roll",
-     141.85,
-     143.451
+     129.266,
+     131.117
     ],
     [
-     "hit",
-     143.451
+     "ui",
+     131.117
     ],
     [
-     "pop",
-     145.48
+     "paper",
+     131.596
+    ],
+    [
+     "mark",
+     133.246
     ]
    ]
   },
@@ -404,7 +528,7 @@
    "name": "change19",
    "comp": "change19",
    "props": {},
-   "start": 148.109,
+   "start": 135.525,
    "dur": 9.389,
    "cues": {
     "y": 0.717,
@@ -413,44 +537,36 @@
     "L_p1_10": -0.0,
     "E_p1_10": 8.789
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p1_10"
    ],
    "snd": [
     [
      "roll",
-     148.209,
-     149.326
+     135.625,
+     136.742
     ],
     [
-     "tick",
-     149.326
+     "paper",
+     136.542
     ],
     [
-     "snip",
-     152.413
+     "mark",
+     139.879
     ],
     [
-     "pop",
-     152.463
+     "whoosh1",
+     140.912
     ],
     [
      "roll",
-     154.396,
-     155.546
+     141.812,
+     143.012
     ],
     [
-     "riser",
-     155.546
-    ],
-    [
-     "boom",
-     155.546
-    ],
-    [
-     "coin",
-     155.596
+     "land",
+     143.012
     ]
    ]
   },
@@ -458,7 +574,7 @@
    "name": "race",
    "comp": "race",
    "props": {},
-   "start": 157.498,
+   "start": 144.914,
    "dur": 3.865,
    "cues": {
     "bigger": 1.079,
@@ -474,19 +590,19 @@
    "snd": [
     [
      "power",
-     157.598
+     145.014
     ],
     [
      "power",
-     158.577
+     145.993
     ],
     [
      "power",
-     159.361
+     146.777
     ],
     [
-     "hit",
-     159.906
+     "pop",
+     147.322
     ]
    ]
   },
@@ -494,7 +610,7 @@
    "name": "walkout",
    "comp": "walkout",
    "props": {},
-   "start": 161.363,
+   "start": 148.779,
    "dur": 7.507,
    "cues": {
     "walk": 2.83,
@@ -502,22 +618,24 @@
     "L_p1_12": 0.3,
     "E_p1_12": 6.807
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p1_12"
    ],
    "snd": [
     [
-     "swell",
-     164.193
+     "paper",
+     148.829
     ],
     [
-     "hit",
-     164.193
+     "mark",
+     151.309
     ],
     [
-     "pen",
-     164.822
+     "msgs",
+     152.188,
+     6,
+     0.32
     ]
    ]
   },
@@ -525,8 +643,8 @@
    "name": "reason",
    "comp": "reason",
    "props": {},
-   "start": 168.87,
-   "dur": 4.509,
+   "start": 156.286,
+   "dur": 4.409,
    "cues": {
     "dd": 1.704,
     "L_p1_13": 0.5,
@@ -536,20 +654,13 @@
    "lines": [
     "p1_13"
    ],
-   "snd": [
-    [
-     "type",
-     170.574,
-     0.9,
-     22
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "founders",
-   "comp": "founders",
+   "comp": "neworg",
    "props": {},
-   "start": 173.379,
+   "start": 160.695,
    "dur": 6.987,
    "cues": {
     "jan": 0.713,
@@ -558,64 +669,51 @@
     "L_p1_14": 0.2,
     "E_p1_14": 6.387
    },
-   "enter": "fade",
+   "enter": "push",
    "lines": [
     "p1_14"
    ],
    "snd": [
     [
-     "roll",
-     173.479,
-     174.992
+     "ui",
+     161.308
     ],
     [
-     "hit",
-     174.992
-    ],
-    [
-     "pop",
-     175.304
-    ],
-    [
-     "steps",
-     177.102,
+     "ticks",
+     164.168,
      7,
      0.16
-    ],
-    [
-     "hit",
-     178.102
     ]
    ]
   },
   {
    "name": "name",
-   "comp": "name",
-   "props": {},
-   "start": 180.366,
-   "dur": 4.815,
-   "cues": {
-    "anth": 1.417,
-    "greek": 1.916,
-    "L_p1_15": 0.6,
-    "E_p1_15": 3.715
+   "comp": "neworg",
+   "props": {
+    "named": true
    },
-   "enter": "fade",
+   "start": 167.682,
+   "dur": 4.715,
+   "cues": {
+    "anth": 1.317,
+    "greek": 1.816,
+    "L_p1_15": 0.5,
+    "E_p1_15": 3.615
+   },
+   "enter": "morph",
    "lines": [
     "p1_15"
    ],
    "snd": [
     [
-     "riser",
-     181.783
+     "type",
+     168.899,
+     0.7,
+     9
     ],
     [
-     "boom",
-     181.783
-    ],
-    [
-     "shimmer",
-     182.282
+     "pop",
+     169.498
     ]
    ]
   },
@@ -623,7 +721,7 @@
    "name": "contra",
    "comp": "contra",
    "props": {},
-   "start": 185.181,
+   "start": 172.397,
    "dur": 8.353,
    "cues": {
     "contra": 1.408,
@@ -632,22 +730,26 @@
     "L_p1_16": -0.0,
     "E_p1_16": 7.653
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p1_16"
    ],
    "snd": [
     [
-     "pop",
-     186.589
+     "paper",
+     172.447
     ],
     [
-     "sub",
-     189.251
+     "mark",
+     176.767
     ],
     [
-     "hit",
-     191.198
+     "paper",
+     177.914
+    ],
+    [
+     "mark",
+     178.714
     ]
    ]
   },
@@ -655,7 +757,7 @@
    "name": "logic",
    "comp": "logic",
    "props": {},
-   "start": 193.535,
+   "start": 180.751,
    "dur": 9.816,
    "cues": {
     "coming": 1.879,
@@ -671,23 +773,25 @@
    "snd": [
     [
      "pop",
-     195.014
+     182.23
     ],
     [
      "whoosh1",
-     200.057
+     187.273
     ],
     [
-     "hit",
-     201.624
+     "pop",
+     188.84
     ]
    ]
   },
   {
    "name": "built",
-   "comp": "built",
-   "props": {},
-   "start": 203.351,
+   "comp": "pbc",
+   "props": {
+    "intro": true
+   },
+   "start": 190.567,
    "dur": 3.367,
    "cues": {
     "fear": 0.974,
@@ -701,16 +805,8 @@
    ],
    "snd": [
     [
-     "sub",
-     203.451
-    ],
-    [
-     "heart",
-     204.325
-    ],
-    [
-     "hit",
-     204.699
+     "paper",
+     190.667
     ]
    ]
   },
@@ -718,7 +814,7 @@
    "name": "pbc",
    "comp": "pbc",
    "props": {},
-   "start": 206.718,
+   "start": 193.934,
    "dur": 9.304,
    "cues": {
     "pbc": 1.793,
@@ -727,30 +823,18 @@
     "L_p1_19": 0.0,
     "E_p1_19": 8.704
    },
-   "enter": "push",
+   "enter": "morph",
    "lines": [
     "p1_19"
    ],
    "snd": [
     [
-     "paper",
-     206.768
+     "mark",
+     195.727
     ],
     [
-     "stamp",
-     208.861
-    ],
-    [
-     "whoosh1",
-     213.04
-    ],
-    [
-     "pop",
-     213.54
-    ],
-    [
-     "pop",
-     215.014
+     "ui",
+     200.756
     ]
    ]
   },
@@ -758,7 +842,7 @@
    "name": "trust",
    "comp": "trust",
    "props": {},
-   "start": 216.022,
+   "start": 203.238,
    "dur": 12.127,
    "cues": {
     "trust": 2.054,
@@ -768,32 +852,26 @@
     "L_p1_20": 0.0,
     "E_p1_20": 11.627
    },
-   "enter": "slide",
+   "enter": "cut",
    "lines": [
     "p1_20"
    ],
    "snd": [
     [
-     "hit",
-     218.076
+     "paper",
+     204.892
     ],
     [
-     "pop",
-     219.947
+     "mark",
+     207.163
     ],
     [
-     "pop",
-     222.126
+     "mark",
+     209.342
     ],
     [
-     "ticks",
-     225.37,
-     5,
-     0.06
-    ],
-    [
-     "hit",
-     225.87
+     "mark",
+     213.086
     ]
    ]
   },
@@ -803,7 +881,7 @@
    "props": {
     "over": true
    },
-   "start": 228.149,
+   "start": 215.365,
    "dur": 7.293,
    "cues": {
     "over": 4.043,
@@ -811,22 +889,18 @@
     "L_p1_21": 0.0,
     "E_p1_21": 6.293
    },
-   "enter": "morph",
+   "enter": "push",
    "lines": [
     "p1_21"
    ],
    "snd": [
     [
-     "pop",
-     228.549
+     "ui",
+     215.665
     ],
     [
-     "snip",
-     232.192
-    ],
-    [
-     "boom2",
-     232.192
+     "thud",
+     219.408
     ]
    ]
   },
@@ -834,7 +908,7 @@
    "name": "seriesA",
    "comp": "seriesA",
    "props": {},
-   "start": 235.442,
+   "start": 222.658,
    "dur": 12.241,
    "cues": {
     "may": 1.705,
@@ -844,39 +918,35 @@
     "L_p1_22": 0.0,
     "E_p1_22": 11.541
    },
-   "enter": "push",
+   "enter": "cut",
    "lines": [
     "p1_22"
    ],
    "snd": [
     [
-     "pop",
-     237.147
+     "paper",
+     224.163
     ],
     [
      "roll",
-     240.02,
-     241.92
+     227.136,
+     228.736
     ],
     [
-     "riser",
-     241.92
+     "land",
+     228.736
     ],
     [
-     "boom",
-     241.92
+     "paper",
+     230.17
     ],
     [
-     "coin",
-     241.97
+     "mark",
+     231.07
     ],
     [
-     "pen",
-     243.654
-    ],
-    [
-     "pop",
-     245.088
+     "mark",
+     232.304
     ]
    ]
   },
@@ -884,8 +954,8 @@
    "name": "hook1",
    "comp": "hook1",
    "props": {},
-   "start": 247.683,
-   "dur": 7.747,
+   "start": 234.899,
+   "dur": 7.447,
    "cues": {
     "some": 3.72,
     "nobody": 4.138,
@@ -896,19 +966,14 @@
    "lines": [
     "p1_23"
    ],
-   "snd": [
-    [
-     "sub",
-     251.403
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "end1",
    "comp": "black",
    "props": {},
-   "start": 255.43,
-   "dur": 3.5,
+   "start": 242.346,
+   "dur": 1.2,
    "cues": {},
    "enter": "fade",
    "lines": [],
@@ -967,189 +1032,182 @@
   },
   {
    "id": "co8",
-   "start": 34.216,
+   "start": 34.116,
    "dur": 7.04,
    "file": "/home/claude/anthropic_v2/tts/lines/co8.wav",
    "text": "Less than three months later, investors valued that same company at nine hundred and sixty-five billion dollars."
   },
   {
-   "id": "co9",
-   "start": 41.956,
-   "dur": 6.784,
-   "file": "/home/claude/anthropic_v2/tts/lines/co9.wav",
-   "text": "And this week, it's going public, at a price that could make it worth around one point four trillion dollars."
-  },
-  {
    "id": "co10",
-   "start": 51.74,
+   "start": 43.256,
    "dur": 2.069,
    "file": "/home/claude/anthropic_v2/tts/lines/co10.wav",
    "text": "This is the story of Anthropic."
   },
   {
    "id": "co11",
-   "start": 57.409,
+   "start": 47.725,
    "dur": 8.742,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_co11.wav",
    "text": "The company that was founded because its creators were scared of AI... and then built one of the most powerful AI companies on Earth."
   },
   {
    "id": "c1a",
-   "start": 81.001,
+   "start": 68.517,
    "dur": 5.376,
    "file": "/home/claude/anthropic_v2/tts/lines/c1a.wav",
    "text": "To understand Anthropic, you have to go back to OpenAI, around twenty twenty."
   },
   {
    "id": "c1b",
-   "start": 86.877,
+   "start": 74.393,
    "dur": 4.224,
    "file": "/home/claude/anthropic_v2/tts/lines/c1b.wav",
    "text": "Dario Ah-mo-day is OpenAI's Vice President of Research."
   },
   {
    "id": "c1c",
-   "start": 91.551,
+   "start": 79.067,
    "dur": 12.053,
    "file": "/home/claude/anthropic_v2/tts/lines/c1c.wav",
    "text": "He's one of the people behind GPT-2 and GPT-3, the models that showed the world that if you make these systems bigger and feed them more data, they just... keep getting smarter."
   },
   {
    "id": "c1d",
-   "start": 104.304,
+   "start": 91.82,
    "dur": 5.035,
    "file": "/home/claude/anthropic_v2/tts/lines/c1d.wav",
    "text": "His sister, Daniela, is there too, as Vice President of Safety and Policy."
   },
   {
    "id": "c1e",
-   "start": 110.039,
+   "start": 97.555,
    "dur": 5.12,
    "file": "/home/claude/anthropic_v2/tts/lines/c1e.wav",
    "text": "And as those models get more powerful, Dario becomes convinced of two things."
   },
   {
    "id": "c1f",
-   "start": 115.759,
+   "start": 103.275,
    "dur": 3.051,
    "file": "/home/claude/anthropic_v2/tts/lines/c1f.wav",
    "text": "One: this technology is going to change everything."
   },
   {
    "id": "c1g",
-   "start": 120.11,
+   "start": 107.626,
    "dur": 3.977,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_c1g.wav",
    "text": "Two: if it's built carelessly, it could go very, very wrong."
   },
   {
    "id": "p1_08",
-   "start": 128.187,
+   "start": 115.603,
    "dur": 13.013,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_08.wav",
    "text": "Dario isn't a typical tech founder. He grew up in San Francisco, made the U-S Physics Olympiad team as a teenager, and trained as a scientist, with a P-H-D in biophysics from Princeton."
   },
   {
    "id": "p1_09",
-   "start": 141.7,
+   "start": 129.116,
    "dur": 5.909,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_09.wav",
    "text": "He joined OpenAI in twenty sixteen, back when it was a small non-profit research lab."
   },
   {
    "id": "p1_10",
-   "start": 148.109,
+   "start": 135.525,
    "dur": 8.789,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_10.wav",
    "text": "But by twenty nineteen, OpenAI was changing. It had created a for-profit arm, and taken a billion dollars from Microsoft."
   },
   {
    "id": "p1_11",
-   "start": 157.498,
+   "start": 144.914,
    "dur": 2.965,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_11.wav",
    "text": "The race to build bigger models, faster, was on."
   },
   {
    "id": "p1_12",
-   "start": 161.663,
+   "start": 149.079,
    "dur": 6.507,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_12.wav",
    "text": "At the end of twenty twenty, the siblings walk out, along with some of OpenAI's best researchers."
   },
   {
    "id": "p1_13",
-   "start": 169.37,
+   "start": 156.786,
    "dur": 2.709,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_13.wav",
    "text": "The official reason? Directional differences."
   },
   {
    "id": "p1_14",
-   "start": 173.579,
+   "start": 160.895,
    "dur": 6.187,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_14.wav",
    "text": "In January twenty twenty-one, in the middle of a pandemic, seven co-founders start a new company."
   },
   {
    "id": "p1_15",
-   "start": 180.966,
+   "start": 168.182,
    "dur": 3.115,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_15.wav",
    "text": "They call it Anthropic, from the Greek word for human."
   },
   {
    "id": "p1_16",
-   "start": 185.181,
+   "start": 172.397,
    "dur": 7.653,
    "file": "/home/claude/anthropic_v2/h1/vo/vo_p1_16.wav",
    "text": "The pitch is almost a contradiction. A company that believes AI could be dangerous... That's going to build it anyway."
   },
   {
    "id": "p1_17",
-   "start": 193.535,
+   "start": 180.751,
    "dur": 9.216,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_17.wav",
    "text": "Their logic: powerful AI is coming whether they like it or not. So the people who actually care about safety had better be at the frontier."
   },
   {
    "id": "p1_18",
-   "start": 203.351,
+   "start": 190.567,
    "dur": 2.667,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_18.wav",
    "text": "And they build that fear into the company itself."
   },
   {
    "id": "p1_19",
-   "start": 206.718,
+   "start": 193.934,
    "dur": 8.704,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_19.wav",
    "text": "Anthropic is set up as a public benefit corporation, which means its directors are legally allowed to weigh the mission, not just the money."
   },
   {
    "id": "p1_20",
-   "start": 216.022,
+   "start": 203.238,
    "dur": 11.627,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_20.wav",
    "text": "Later, they add something stranger. The Long-Term Benefit Trust: a small group of outsiders with no financial stake in the company, and the power to pick the majority of its board."
   },
   {
    "id": "p1_21",
-   "start": 228.149,
+   "start": 215.365,
    "dur": 6.293,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_21.wav",
    "text": "In other words, the founders designed a company that could, in theory, overrule its own shareholders."
   },
   {
    "id": "p1_22",
-   "start": 235.442,
+   "start": 222.658,
    "dur": 11.541,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_22.wav",
    "text": "Investors bought in anyway. In May twenty twenty-one, Anthropic raised one hundred and twenty-four million dollars, in a round led by Yahn Tallinn, the co-founder of Skype."
   },
   {
    "id": "p1_23",
-   "start": 248.283,
+   "start": 235.499,
    "dur": 5.547,
    "file": "/home/claude/anthropic_v2/tts/lines/p1_23.wav",
    "text": "But the money that took Anthropic to the next level came from somewhere nobody would have expected."

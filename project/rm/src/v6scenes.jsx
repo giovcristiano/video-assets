@@ -269,7 +269,7 @@ export const SPart = ({t, dur, num = 1, title = 'The Walkout', q = 'What is Part
       <div style={{display: 'flex', alignItems: 'center', gap: 24, marginBottom: 46}}>
         <Mask name="claude" size={74} c={K.clayD} style={{transform: `rotate(${t * 20}deg)`}}/><Tx s={76} w={400} font="Fraunces" ls={-1} c={K.ivory}>Good evening</Tx></div>
       <div style={{width: 1180, minHeight: 190, background: '#2a2826', border: '1.5px solid #4c4843', borderRadius: 30, padding: '36px 40px', boxShadow: '0 30px 90px rgba(0,0,0,.6)', position: 'relative'}}>
-        <div style={{fontFamily: 'Mont', fontWeight: 500, fontSize: 42, color: n ? K.ivory : '#8a857d', whiteSpace: 'nowrap'}}>{n ? q.slice(0, n) : 'How can I help you today?'}
+        <div style={{fontFamily: 'Inter', fontWeight: 450, fontSize: 42, color: n ? K.ivory : '#8a857d', whiteSpace: 'nowrap'}}>{n ? q.slice(0, n) : 'How can I help you today?'}
           {t < send && <span style={{display: 'inline-block', width: 4, height: 46, background: K.clay, marginLeft: 4, verticalAlign: -8, opacity: Math.floor(t * 2.6) % 2 ? .15 : 1}}/>}</div>
         <div style={{position: 'absolute', right: 30, bottom: 26, width: 66, height: 66, borderRadius: 16, background: n > 3 ? K.clayD : '#5a544d', display: 'flex', alignItems: 'center', justifyContent: 'center',
           transform: `scale(${t > send && t < send + .15 ? .82 : 1})`, boxShadow: t > send - .05 && t < send + .3 ? `0 0 30px ${K.clay}` : 'none'}}><Mask name="arrow-up" size={36} c="#fff"/></div>

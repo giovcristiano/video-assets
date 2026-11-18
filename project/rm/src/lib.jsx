@@ -26,6 +26,12 @@ if (typeof document !== 'undefined' && !window.__fontsStarted) {
     new FontFace('Mont', `url(${staticFile('mont.woff2')})`, {weight: '100 900'}),
     new FontFace('Fraunces', `url(${staticFile('fraunces.woff2')})`, {weight: '100 900'}),
     new FontFace('Serif4', `url(${staticFile('serif.woff2')})`, {weight: '200 900'}),
+    new FontFace('Inter', `url(${staticFile('inter.woff2')})`, {weight: '100 900'}),
+    new FontFace('Inter', `url(${staticFile('inter-i.woff2')})`, {weight: '100 900', style: 'italic'}),
+    new FontFace('SSerif', `url(${staticFile('sserif.woff2')})`, {weight: '200 900'}),
+    new FontFace('SSerif', `url(${staticFile('sserif-i.woff2')})`, {weight: '200 900', style: 'italic'}),
+    new FontFace('SSerif', `url(${staticFile('sserif-gr.woff2')})`, {weight: '200 900', unicodeRange: 'U+0370-03FF, U+1F00-1FFF'}),
+    new FontFace('JBMono', `url(${staticFile('jbmono.woff2')})`, {weight: '100 800'}),
   ];
   Promise.all(faces.map(f => f.load().then(ff => document.fonts.add(ff)))).then(() => continueRender(h))
     .catch(e => { console.error('font load failed', e); continueRender(h); });
@@ -124,7 +130,7 @@ export const LightSweep = ({t, at, dur = .9, color = 'rgba(255,214,150,.35)'}) =
 export const Flash = ({t, at, len = .18, color = '#fff', max = .85}) => {
   const k = seg(t, at, at + len);
   if (t < at || k >= 1) return null;
-  return <AbsoluteFill style={{background: color, opacity: (1 - k) * max, mixBlendMode: 'screen'}}/>;
+  return <AbsoluteFill style={{background: color, opacity: (1 - k) * max * .22, mixBlendMode: 'screen'}}/>;   // v7: flashes are barely there
 };
 
 export const hexA = (hex, a) => {
