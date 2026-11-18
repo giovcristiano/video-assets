@@ -5,7 +5,7 @@ vid = os.environ['H1_TL'].split('_', 1)[1]; os.environ.setdefault('H1_OUT', f"{o
 import mixlib
 from mixlib import *
 REF = float(os.environ.get('VO_REF', '-20.1'))                                 # the speech level of the film's current narrator after the same voice chain
-g = float(np.clip(REF - mixlib.VO_RMS, -8, 8)); mixlib.vo *= db(g)             # every narrator sits at the same level against the music
+g = 0. if os.environ.get('H1_VOICE') else float(np.clip(REF - mixlib.VO_RMS, -8, 8)); mixlib.vo *= db(g)             # every narrator sits at the same level against the music
 st = lambda n, cue=None, off=0.: SC[n]['start'] + (SC[n]['cues'][cue] if cue else 0) + off
 tone(0, 4.5, -24, .3, 1.5)
 a, b = .3, st('title') + .3

@@ -18,8 +18,9 @@ def kokoro():
     return _k
 def trimmed_len(s, sr, thr=.012):
     idx = np.where(np.abs(s) > thr)[0]; return (idx[-1] + 1) / sr if len(idx) else 0.0
+def lpath(lid): return f'{VD}/lines/{lid}.wav' if VOICE else f'{ROOT}/tts/lines/{lid}.wav'
 def lead_sil(lid):
-    s, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); idx = np.where(np.abs(s) > .012)[0]; return idx[0] / sr if len(idx) else 0
+    s, sr = sf.read(lpath(lid)); idx = np.where(np.abs(s) > .012)[0]; return idx[0] / sr if len(idx) else 0
 def cue(lid, phrase):
     key = f'{lid}|{phrase}'
     if VOICE: return VCUE[key]                 # word times measured on that narrator's own take
@@ -38,14 +39,19 @@ def S(name, vo=(), pre=0.0, post=.45, gaps=None, hold=0.0, cues=None, enter='cut
     return dict(name=name, vo=list(vo), pre=pre, post=post, gaps=gaps, hold=hold, cues=cues or {}, enter=enter, stretch=stretch or {}, comp=comp, props=props or {}, snd=snd or [])
 
 def stretch_line(lid, items):
-    s, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); shifts = []
+    s, sr = sf.read(lpath(lid)); shifts = []
     for phrase, extra in items:
         t = cue(lid, phrase); a = int(max(0, t - .3) * sr); b = int(min(len(s) / sr, t + .15) * sr)
         w = int(.04 * sr); e = np.array([np.abs(s[i:i + w]).mean() for i in range(a, b, w // 2)])
         cut = a + int(np.argmin(e)) * (w // 2) + w // 2
         f = int(.01 * sr); s[cut - f:cut] *= np.linspace(1, 0, f); s[cut:cut + f] *= np.linspace(0, 1, f)
+        if VOICE:                                   # this narrator may already pause here: only add what is missing to reach the same held pause
+            q = np.abs(s) > np.percentile(np.abs(s), 95) * .06; lo = cut; hi = cut     # "sound" = louder than about -24 dB under the loud parts of the line
+            while lo > 0 and not q[max(0, lo - int(.01 * sr)):lo].any(): lo -= int(.01 * sr)
+            while hi < len(s) and not q[hi:hi + int(.01 * sr)].any(): hi += int(.01 * sr)
+            extra = round(max(0., min(extra, extra + .25 - (hi - lo) / sr)), 3)
         s = np.concatenate([s[:cut], np.zeros(int(extra * sr)), s[cut:]]); shifts.append((cut / sr, extra))
-    os.makedirs(f'{ROOT}/h1/vo', exist_ok=True); out = f'{ROOT}/h1/vo/vo_{lid}.wav'; sf.write(out, s, sr)
+    vo_dir = f'{ROOT}/h1/vo' + (f'_{VOICE}' if VOICE else ''); os.makedirs(vo_dir, exist_ok=True); out = f'{vo_dir}/vo_{lid}.wav'; sf.write(out, s, sr)
     return out, len(s) / sr, shifts
 
 def build(SCENES, name, quiet=False):
@@ -55,7 +61,7 @@ def build(SCENES, name, quiet=False):
         for i, lid in enumerate(sc['vo']):
             f, d = (f'{VD}/lines/{lid}.wav' if VOICE else f'{ROOT}/tts/lines/{lid}.wav'), D[lid]; sh = []
             if lid in sc['stretch']:
-                if VOICE: sh = [tuple(x) for x in VST.get(lid, [])]; d = D[lid] + sum(e for _, e in sh)   # the pause is already cut into that narrator's line file
+                if VOICE and lid in VST: sh = [tuple(x) for x in VST[lid]]; d = D[lid] + sum(e for _, e in sh)   # the pause is already cut into that narrator's line file
                 else: f, d, sh = stretch_line(lid, sc['stretch'][lid])
             stretched[lid] = sh
             ln.append(dict(id=lid, start=round(t, 3), dur=round(d, 3), file=f, text=V[lid]))
