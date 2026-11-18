@@ -36,7 +36,11 @@ def cut_chunk(y, lines, rep):
     for i in range(1, len(lines)):
         est = sp[i] if sp[i] is not None else dt[i]; c = [(j, x) for j, x in enumerate(sil) if j > used and abs(x[1] - est) < .9]
         if sp[i] is not None and abs(sp[i] - dt[i]) > .6: rep['disagree'].append((lines[i], round(sp[i], 2), round(dt[i], 2)))
-        if not c: rep['nopause'].append((lines[i], round(est, 2))); a.append(est - LEAD); b.append(est - .15); continue
+        if not c:                                # the narrator ran two lines together: cut in the short gap right before the first word, end the previous line after its last word
+            fine = [x for x in silences(y, SR, min_len=.06) if abs(x[1] - est) < .35]; pe = al[idx[i] - 1][2] if al else est - .2; rep['nopause'].append((lines[i], round(est, 2)))
+            if fine: x = min(fine, key=lambda q: abs(q[1] - est)); a.append(max(x[0] + .01, x[1] - LEAD)); b.append(min(pe + .08, a[-1] - .01))
+            else: a.append(est - LEAD); b.append(min(pe + .08, est - LEAD - .01))
+            continue
         j, x = min(c, key=lambda q: abs(q[1][1] - est)); used = j; a.append(max(x[0] + .02, x[1] - LEAD)); b.append(x[0] + min(TRAIL, (x[1] - x[0]) / 2))
     last = np.flatnonzero(np.abs(y) > np.abs(y).max() * .03)[-1] / SR; b.append(min(n, last + TRAIL))
     return {l: (a[i], b[i]) for i, l in enumerate(lines)}, (al is not None), cost

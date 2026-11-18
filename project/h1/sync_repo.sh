@@ -12,4 +12,5 @@ mkdir -p "$R/tts/ev"; cp -a "$W"/tts/ev/takes.json "$R/tts/ev/" 2>/dev/null || t
 for d in "$W"/tts/ev/v*/; do v=$(basename "$d"); mkdir -p "$R/tts/ev/$v"; cp -a "$d"*.json "$R/tts/ev/$v/" 2>/dev/null || true; done
 [ -f "$W/tts/ev/ALL_VOICES.mp3" ] && cp -a "$W/tts/ev/ALL_VOICES.mp3" "$R/tts/ev/"
 cp -a "$W"/tts/ev/el_text.json "$R/tts/ev/" 2>/dev/null || true; mkdir -p "$R/tts/ev/vincent"; cp -a "$W"/tts/ev/vincent/*.json "$R/tts/ev/vincent/" 2>/dev/null || true
+cp -a "$W"/tts/ev/vincent/VINCENT_*.mp3 "$R/tts/ev/vincent/" 2>/dev/null || true; mkdir -p "$R/rm/src/kokoro_tl"; cp -a "$W"/rm/src/kokoro_tl/. "$R/rm/src/kokoro_tl/"
 echo synced to "$R"

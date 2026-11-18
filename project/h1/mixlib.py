@@ -102,7 +102,7 @@ for k, x in enumerate(spk):
 duck = np.interp(np.arange(N), np.arange(len(sm)) * step, sm)
 VO_RMS = 20 * np.log10(np.sqrt(np.mean(vo[env > db(-40)] ** 2)))
 if os.environ.get('H1_VOICE'):                                   # another narrator: bring it to the speech level the mixes were balanced for (the first narrator measured -20.1 dB here)
-    _g = float(np.clip(float(os.environ.get('VO_REF', '-20.1')) - VO_RMS, -8, 8)); vo *= db(_g); print('voice', os.environ['H1_VOICE'], 'speech level', round(VO_RMS, 1), 'dB, corrected by', round(_g, 1), 'dB'); VO_RMS += _g
+    _g = float(np.clip(float(os.environ.get('VO_REF', '-20.1')) - VO_RMS, -8, 8)); vo *= db(_g); print('voice', os.environ['H1_VOICE'], 'speech level', round(VO_RMS, 1), 'dB, corrected by', round(_g, 1), 'dB', file=sys.stderr); VO_RMS += _g
 
 # ------------------------------------------------------------------ music
 music = np.zeros((N, 2))
