@@ -1,6 +1,6 @@
 import numpy as np, soundfile as sf, json, sys, librosa, warnings; warnings.filterwarnings('ignore')
 import matplotlib; matplotlib.use('Agg'); import matplotlib.pyplot as plt
-R='/home/claude/anthropic_v2/'; TL=json.load(open(R+'rm/src/v6.json'))
+import os; R=os.path.dirname(os.path.dirname(os.path.abspath(__file__)))+'/'; TL=json.load(open(R+'rm/src/v6.json'))
 st={k:sf.read(R+f'v6/v6_mix{"" if k=="mix" else "_"+k}.wav')[0].mean(1) for k in ('mix','vo','music','sfx')}; SR=48000
 def d(x,a,b): s=x[int(a*SR):int(b*SR)]; return int(round(20*np.log10(np.sqrt(np.mean(s**2))+1e-7)))
 print('  t   vo  mus  sfx  mix')

@@ -6,9 +6,10 @@ from scipy.signal import butter, sosfilt, fftconvolve, resample_poly
 from scipy.ndimage import uniform_filter1d
 warnings.filterwarnings('ignore')
 
-ROOT = '/home/claude/anthropic_v2'
-MUS = '/home/claude/video-assets/assets/music/'
-SFXD = '/home/claude/video-assets/'
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # the project folder (works on any machine)
+REPO = os.environ.get('VIDEO_ASSETS') or (os.path.dirname(ROOT) if os.path.isdir(os.path.join(os.path.dirname(ROOT), 'assets')) else '/home/claude/video-assets')
+MUS = REPO + '/assets/music/'
+SFXD = REPO + '/'
 SR = 48000
 TL = json.load(open(f'{ROOT}/rm/src/v6.json'))
 IDX = {x['id']: x for x in json.load(open(f'{ROOT}/v6/sfx_index.json'))}
@@ -80,7 +81,9 @@ def freeze(src, dec=5., d=7., bright=3200, shimmer=0., lo=90):
 # ------------------------------------------------------------------ narration
 vo = np.zeros(N)
 for ln in TL['lines']:
-    a, r = sf.read(ln['file'])
+    f = ln['file']
+    if not os.path.exists(f): f = f.replace('/home/claude/anthropic_v2', ROOT)   # timeline written on another machine
+    a, r = sf.read(f)
     if a.ndim > 1: a = a.mean(1)
     if r != SR: a = resample_poly(a, SR, r)
     a = hp(a, 75); i = int(ln['start'] * SR); n = min(len(a), N - i); vo[i:i + n] += a[:n]

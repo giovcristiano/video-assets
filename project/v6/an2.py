@@ -1,5 +1,8 @@
 import librosa, numpy as np, sys, warnings; warnings.filterwarnings('ignore')
-M='/home/claude/video-assets/assets/music/'
+import os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # the project folder (works on any machine)
+REPO = os.environ.get('VIDEO_ASSETS') or (os.path.dirname(ROOT) if os.path.isdir(os.path.join(os.path.dirname(ROOT), 'assets')) else '/home/claude/video-assets')
+M=REPO+'/assets/music/'
 for n in sys.argv[1:]:
     y,sr=librosa.load(M+n+'.mp3',sr=11025,mono=True,duration=240)
     h,p=librosa.effects.hpss(y)

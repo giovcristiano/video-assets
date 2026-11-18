@@ -1,7 +1,10 @@
-import librosa, numpy as np, sys, json, warnings; warnings.filterwarnings('ignore')
-idx={x['id']:x for x in json.load(open('/home/claude/anthropic_v2/v6/sfx_index.json'))}
+import librosa, numpy as np, sys, json, os, warnings;
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))          # the project folder (works on any machine)
+REPO = os.environ.get('VIDEO_ASSETS') or (os.path.dirname(ROOT) if os.path.isdir(os.path.join(os.path.dirname(ROOT), 'assets')) else '/home/claude/video-assets')
+import warnings; warnings.filterwarnings('ignore')
+idx={x['id']:x for x in json.load(open(ROOT+'/v6/sfx_index.json'))}
 for i in sys.argv[1:]:
-    x=idx[i]; y,sr=librosa.load('/home/claude/video-assets/'+x['file'],sr=22050,mono=True)
+    x=idx[i]; y,sr=librosa.load(REPO+'/'+x['file'],sr=22050,mono=True)
     h=220; r=librosa.feature.rms(y=y,frame_length=441,hop_length=h)[0]; db=20*np.log10(r+1e-7); pk=db.max()
     on=np.argmax(db>pk-30)*h/sr; pt=np.argmax(db)*h/sr; end=(len(db)-np.argmax(db[::-1]>pk-30))*h/sr
     d=r[3:]-r[:-3]; at=np.argmax(d)*h/sr

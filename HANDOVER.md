@@ -23,6 +23,18 @@ bash /home/claude/video-assets/project/restore.sh
 cd /home/claude/anthropic_v2/rm && SCALE=0.5 node stills.mjs V6 2 20 53 64 76 123   # -> out/st_<t>.jpeg
 ```
 
+### On Gio's own computer (local Claude Code, for example after `claude --teleport`)
+
+Nothing needs the `/home/claude/...` paths any more: the scripts find the project from their own location, and the assets from the repo folder above it. Work directly inside the clone's `project/` folder.
+
+```bash
+git clone https://github.com/giovcristiano/video-assets      # anywhere
+python video-assets/project/setup_local.py                    # restores shared assets, npm ci, pip, voice model
+cd video-assets/project/rm && node stills.mjs V6 2 20 53      # check: pictures land in rm/out
+```
+
+Needs git, Node 18+, Python 3.10+ and ffmpeg. With no browser at the cloud path, Remotion downloads and uses its own headless browser on first render (or set `CHROME_HS`). Keep `GL=swangle` unless a faster GL backend is confirmed to render the 3D logos correctly. On a normal computer the network is open, so photos and clips can be downloaded directly instead of through GitHub Actions. `rm/src/v6.json` still holds cloud paths for the narration files; `v6/mix.py` remaps them, and `v6/build.py` rewrites them when re-run.
+
 After changing anything in `/home/claude/anthropic_v2`, copy it back into `project/` and push, or it is lost when the container is reclaimed. Do **not** commit `node_modules`, `rm/out`, the voice model, or mix `.wav` stems.
 
 ## 3. Gio's feedback — the rules that came out of five rejected versions

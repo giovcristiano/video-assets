@@ -1,6 +1,7 @@
 import {bundle} from '@remotion/bundler'; import {renderStill, selectComposition, openBrowser} from '@remotion/renderer';
-import path from 'path';
-const HS = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
+import path from 'path'; import fs from 'fs';
+const HS_DEFAULT = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
+const HS = process.env.CHROME_HS || (fs.existsSync(HS_DEFAULT) ? HS_DEFAULT : undefined);   // undefined = Remotion uses its own browser
 const [comp, ...times] = process.argv.slice(2);
 const serveUrl = await bundle({entryPoint: path.resolve('src/index.jsx')});
 const GL = {gl: process.env.GL || 'swangle'};
