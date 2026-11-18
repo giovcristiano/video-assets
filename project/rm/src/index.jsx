@@ -17,7 +17,8 @@ import H6 from './h1_p6.json';
 import H7 from './h1_p7.json';
 import H8 from './h1_p8.json';
 import H9 from './h1_p9.json';
-const PARTS = [[1, H1, true], [2, H2, false], [3, H3, false], [4, H4, false], [5, H5, false], [6, H6, false], [7, H7, false], [8, H8, false], [9, H9, false]];
+import H10 from './h1_p10.json';   // the standalone closing scene ("this video, end to end")
+const PARTS = [[1, H1, true], [2, H2, false], [3, H3, false], [4, H4, false], [5, H5, false], [6, H6, false], [7, H7, false], [8, H8, false], [9, H9, false], [10, H10, true]];
 const parts = PARTS.map(([n, tl, fi]) => { const C = mkPart(tl, {fadeIn: fi}); return [n, tl, C, small(C)]; });
 const Small = () => <div style={{position: 'absolute', left: 0, top: 0, overflow: 'hidden', width: 1920, height: 1080, transform: 'scale(0.666667)', transformOrigin: '0 0'}}><Full/></div>;
 

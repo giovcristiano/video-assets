@@ -330,7 +330,13 @@ P9 = [CARD(9, 'The IPO'),   # v7: built on the SEC filing itself (S-1 and S-1/A)
  S('black9', hold=1.6, enter='fade', comp='black', post=.2),
  S('outro', 'out1', pre=.4, post=2.2, enter='fade', comp='v9_outro', cues={'sub': 'subscribe', 'next': 'which company'}, snd=[('ui', 'sub'), ('type', ('next', -.2), 2.0, 22), ('ui', ('next', 2.3))]),
  S('end9', hold=2.0, enter='fade', comp='black', post=.3)]
-PARTS = {1: ('h1_p1', P1), 2: ('h1_p2', P2), 3: ('h1_p3', P3), 4: ('h1_p4', P4), 5: ('h1_p5', P5), 6: ('h1_p6', P6), 7: ('h1_p7', P7), 8: ('h1_p8', P8), 9: ('h1_p9', P9)}
+# Standalone closing scene: the film's real timeline (rm/src/effort.json, built by h1/effort_data.py) and real counts, then the ask.
+P10 = [S('effort', ['fx1', 'fx2', 'fx3'], pre=.6, gaps=[.5, .7], post=2.4, enter='fade', comp='x_effort',
+         cues={'whole': ('fx1', 'the whole video'), 'scenes': ('fx2', 'Two hundred'), 'shots': ('fx2', 'A hundred and sixty-one'), 'sounds': ('fx2', 'More than two thousand'),
+               'worth': ('fx3', 'If it was worth'), 'like': ('fx3', 'like the video'), 'sub': ('fx3', 'subscribe'), 'next': ('fx3', 'the next one')},
+         snd=[('ticks', ('whole', -.3), 26, .11), ('roll', ('scenes', -.1), '@scenes+0.9'), ('land', ('scenes', .9)), ('whoosh1', ('scenes', .2)), ('roll', ('shots', -.1), '@shots+0.9'), ('land', ('shots', .9)),
+              ('roll', ('sounds', -.1), '@sounds+1.6'), ('land', ('sounds', 1.6)), ('whoosh1', ('worth', -1.3)), ('pop', ('like', -.1)), ('pop', ('sub', -.1)), ('note', ('next', .6))])]
+PARTS = {10: ('h1_p10', P10), 1: ('h1_p1', P1), 2: ('h1_p2', P2), 3: ('h1_p3', P3), 4: ('h1_p4', P4), 5: ('h1_p5', P5), 6: ('h1_p6', P6), 7: ('h1_p7', P7), 8: ('h1_p8', P8), 9: ('h1_p9', P9)}
 if __name__ == '__main__':
     for n in ([int(a) for a in sys.argv[1:]] or sorted(PARTS)):
         nm, sc = PARTS[n]; build(sc, nm, quiet=len(sys.argv) > 2)

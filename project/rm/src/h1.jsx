@@ -23,8 +23,9 @@ import {V7P9} from './v7p9.jsx';
 import {V7X4} from './v7x4.jsx';
 import {V7X5} from './v7x5.jsx';
 import {V7X8} from './v7x8.jsx';
+import {V7FX} from './v7fx.jsx';
 
-const ALL = {...SCENES, ...P1, ...P2, ...P3, ...P4, ...P5, ...P6, ...P7, ...P8, ...P9, ...V7P1, ...V7P2, ...V7P3, ...V7P4, ...V7P5, ...V7P6, ...V7P7, ...V7P8, ...V7P9, ...V7X4, ...V7X5, ...V7X8};   // v7 scenes override the old ones of the same name
+const ALL = {...SCENES, ...P1, ...P2, ...P3, ...P4, ...P5, ...P6, ...P7, ...P8, ...P9, ...V7P1, ...V7P2, ...V7P3, ...V7P4, ...V7P5, ...V7P6, ...V7P7, ...V7P8, ...V7P9, ...V7X4, ...V7X5, ...V7X8, ...V7FX};   // v7 scenes override the old ones of the same name
 export const register = more => Object.assign(ALL, more);
 const OV = .5;
 const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
