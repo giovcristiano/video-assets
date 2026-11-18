@@ -15,7 +15,7 @@ const Cur = ({t}) => <span style={{display: 'inline-block', width: 4, height: '1
 // the post, the made-up situation from the paper's own figure, and the private notepad
 const Af1 = ({t, dur, c}) => <Stage7 t={t}><Cam3 t={t} dur={dur} rx={[4, 0]} ry={[-5, 4]} z={[-230, 40]}>
   <div style={{...abs(210, 120), ...fadeUp(t, .15, .5, 40)}}><Shot src="af_head" iw={1568} ih={165} w={1500} t={t} cap="anthropic.com · December 18, 2024 · with Redwood Research" capAt={c.exp}/></div>
-  <div style={{...abs(210, 400), ...fadeUp(t, c.retrain - .6, .5, 40)}}><Shot src="af_fig_sys" iw={980} ih={89} w={1500} t={t} hl={[{x: 34, y: 47, w: 482, h: 24, at: c.obey, d: .7}]} cap="From the paper's own figure: the made-up situation Claude was told it was in" capAt={c.retrain}/></div>
+  <div style={{...abs(210, 400), ...fadeUp(t, c.retrain - .6, .5, 40)}}><Shot src="af_fig_sys" iw={980} ih={87} w={1500} t={t} hl={[{x: 34, y: 47, w: 482, h: 24, at: c.obey, d: .7}]} cap="From the paper's own figure: the made-up situation Claude was told it was in" capAt={c.retrain}/></div>
   <div style={{...abs(510, 670), ...fadeUp(t, c.pad - .4, .5, 40)}}><Win w={900} h={290} title="Scratchpad · private">
     <div style={{padding: '40px 50px'}}><div style={{fontFamily: 'SSerif', fontSize: 46, color: C7.text}}><Cur t={t}/></div>
       <T7 s={27} c={C7.dim} style={{marginTop: 34}}>Claude was told nobody else would read what it wrote here.</T7></div></Win></div>
