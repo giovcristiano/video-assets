@@ -6,8 +6,13 @@ import {P1} from './h1p1.jsx';
 import {P2} from './h1p2.jsx';
 import {P3} from './h1p3.jsx';
 import {P4} from './h1p4.jsx';
+import {P5} from './h1p5.jsx';
+import {P6} from './h1p6.jsx';
+import {P7} from './h1p7.jsx';
+import {P8} from './h1p8.jsx';
+import {P9} from './h1p9.jsx';
 
-const ALL = {...SCENES, ...P1, ...P2, ...P3, ...P4};
+const ALL = {...SCENES, ...P1, ...P2, ...P3, ...P4, ...P5, ...P6, ...P7, ...P8, ...P9};
 export const register = more => Object.assign(ALL, more);
 const OV = .5;
 const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);

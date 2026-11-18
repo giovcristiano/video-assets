@@ -116,7 +116,7 @@ export const Bars = ({t, items, base = 820, maxH = 520, w = 190, gap = 120, x = 
     return <div key={i} style={{opacity: t < it.at ? 0 : 1}}>
       <div style={{...abs(bx, base - h), width: w, height: h, background: `linear-gradient(180deg, ${it.c}, ${hexA(it.c, .35)})`, borderRadius: '8px 8px 0 0', boxShadow: `0 0 40px ${hexA(it.c, .45)}`}}/>
       <div style={{...abs(bx + w / 2, base + 26), transform: 'translateX(-50%)'}}><Tx s={40} w={800} ls={4} c={K.ivory}>{it.label}</Tx></div>
-      <div style={{...abs(bx + w / 2, base - h - 96), transform: 'translateX(-50%)', opacity: seg(t, it.at + .5, it.at + .9)}}><Tx s={70} w={900} c={it.c} glow={it.c}>{it.text}</Tx></div>
+      <div style={{...abs(bx + w / 2, base - h - 96), transform: 'translateX(-50%)', opacity: seg(t, (it.tat ?? it.at + .5), (it.tat ?? it.at + .5) + .4)}}><Tx s={70} w={900} c={it.c} glow={it.c}>{it.text}</Tx></div>
     </div>; })}
     <div style={{...abs(x - tw / 2 - 60, base), width: tw + 120, height: 3, background: '#4a4038'}}/></>; };
 
@@ -164,3 +164,19 @@ export const Brain = ({t, at = 0, n = 150, seed = 'br', w = 1500, h = 780, c = K
 // typed line (prompt, title) with cursor
 export const Typed = ({t, at, text, dur = 1, s = 60, c = K.ivory, font = 'Mont', w = 700, cursor = K.clay, ls, it, glow}) => { const n = Math.floor(clamp((t - at) / dur) * text.length);
   return <Tx s={s} w={w} c={c} font={font} ls={ls} it={it} glow={glow} style={{minHeight: s}}>{t < at ? '' : text.slice(0, n)}{cursor && t >= at && n < text.length && <span style={{display: 'inline-block', width: s * .06, height: s * .9, background: cursor, marginLeft: 4, verticalAlign: -s * .1}}/>}</Tx>; };
+
+// terminal window (Claude Code's home)
+export const Term = ({t, at = 0, w = 1100, h = 620, title = 'claude', lines = [], c = K.clay, children}) => <div style={{width: w, height: h, background: '#0b0a09', border: '1.5px solid #3a3632', borderRadius: 16, boxShadow: `0 40px 100px rgba(0,0,0,.75), 0 0 70px ${hexA(c, .2)}`, overflow: 'hidden', ...pop(t, at, .4, .92)}}>
+  <div style={{height: 54, background: '#171513', display: 'flex', alignItems: 'center', gap: 10, padding: '0 20px'}}>{['#ff5f57', '#febc2e', '#28c840'].map(x => <div key={x} style={{width: 14, height: 14, borderRadius: '50%', background: x, opacity: .8}}/>)}<Tx s={22} w={500} font="Plex Mono" c={K.grey} ls={0} style={{marginLeft: 14}}>{title}</Tx></div>
+  <div style={{padding: '24px 30px', display: 'flex', flexDirection: 'column', gap: 16}}>
+    {lines.map((l, i) => t < l.at ? null : <div key={i} style={{display: 'flex', alignItems: 'center', gap: 14, opacity: seg(t, l.at, l.at + .15)}}>
+      <Tx s={26} w={600} font="Plex Mono" c={l.c || c} ls={0}>{l.p || '>'}</Tx>
+      {l.text ? <Tx s={26} w={500} font="Plex Mono" c={l.tc || K.ivory} ls={0}>{l.text.slice(0, Math.ceil(clamp((t - l.at) / (l.d || .6)) * l.text.length))}</Tx> : <div style={{height: 14, borderRadius: 7, background: l.bc || '#5a5048', width: `${(l.w || 50) * eo5(seg(t, l.at, l.at + .4))}%`}}/>}</div>)}
+    {children}</div></div>;
+
+// grid of dots or icons, the first `on` lit
+export const Dots = ({n = 100, cols = 20, on = 0, c = K.red, s = 30, gap = 12, icon, off = '#2a2420'}) => <div style={{display: 'grid', gridTemplateColumns: `repeat(${cols}, ${s}px)`, gap}}>{Array.from({length: n}, (_, i) => { const lit = i < on;
+  return icon ? <Mask key={i} name={icon} size={s} c={lit ? c : '#6b6258'}/> : <div key={i} style={{width: s, height: s, borderRadius: '50%', background: lit ? c : off, boxShadow: lit ? `0 0 12px ${c}` : 'none'}}/>; })}</div>;
+
+// stamp box
+export const Stamp = ({children, c = K.red, s = 190, rot = -7}) => <div style={{border: `${Math.max(6, s * .065)}px solid ${c}`, outline: `3px solid ${c}`, outlineOffset: 8, padding: `${s * .05}px ${s * .23}px`, transform: `rotate(${rot}deg)`, background: 'rgba(6,4,3,.55)'}}><Tx s={s} w={900} c={c}>{children}</Tx></div>;

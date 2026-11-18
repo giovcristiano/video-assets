@@ -156,6 +156,20 @@ To build a new part: add its lines' cues and sound tags in `h1/build.py`, write 
 
 Painterly illustrations (`rm/public/a/ill/*.jpg`, people only from behind or in silhouette) are used as full-frame backgrounds via `Bg`. One script line changed during the build: Part 3 line 16 now says the board "turns to" Dario Amodei (sources say it approached him; "calls" overstated it).
 
+## 8c. The full build (18 Nov 2026, evening)
+
+Gio changed the plan mid-build: no stop at the halfway point. All nine parts and the outro were built in the cloud session and joined into ONE low-quality preview (720p, 15 fps, AI voice). He then makes one list of changes; only after that comes HD.
+
+- Parts 5-9 follow the same pipeline as 8b: `rm/src/h1p5.jsx` ... `h1p9.jsx`, specs `P5` ... `P9` in `h1/build.py`, mixes `h1/mix_p5.py` ... `mix_p9.py`, compositions `H1P5p` ... `H1P9p`. Part 9 also holds the outro line (`out1`).
+- Join everything: `bash h1/join.sh 1 2 3 4 5 6 7 8 9` -> `rm/out/h1/FirstHalf.mp4` (the name is historic; it is the full video). Sound is cut to each part's exact picture length before joining, then one static loudness gain.
+- `h1/gapcheck.py 5 6 7` prints narration level, music level under the narration and every stretch without music (the black "dry" beats are meant to be silent; anything else over about 6 s needs a bed or the quiet suspense layer SFX 2510).
+- New kit blocks in `h1kit.jsx`: `Term` (terminal window, real text or grey bars), `Dots` (grid of dots or icons, first N lit), `Stamp`; `Bars` items accept `tat` (when the value label appears).
+- Disk: every Remotion bundle copies `rm/public` (about 680 MB) into `/tmp/remotion-webpack-bundle-*`. `stills.mjs` and `render_full.mjs` now delete their bundle when they finish; after a crashed render, remove the leftovers by hand or the disk fills (this happened once and truncated a voice line).
+- The container has 2 cores: run ONE render at a time, and expect about 5 fps for the 720p15 preview (a 3.5 min part takes about 11 min).
+- Text width rules of thumb at 1920 wide: bold lowercase is about 0.55 x size per character; a `Tag` (caps, letter-spaced) about 0.87 x size per character; a `Chip` about size x (0.85 x characters + 3.5). Keep every line under about 1700 px or it runs off the frame.
+- Stock clips to avoid: `V02_commons_1/2` (a YouTuber talking to camera), `V02_pexels_1` (a man at trading screens, not a data center). The Nasdaq photos `P12_*` all carry third-party ads, so they are used dimmed and blurred.
+- Things shown as paraphrase, never as quotes: the leaked memo (Part 6), Dario's "cannot in good conscience agree" (Part 7), the judge's "classic First Amendment retaliation" (Part 7), the filing's "catastrophic or existential risks to society" (Part 9, this one is the filing's wording). Documents on screen carry true names and grey bars only.
+
 ## 9. Open items
 
 - **30-minute script: draft 1 is written** (201 lines, about 3,300 words, 31-33 min at the sample's pacing). Files: `project/script30/script30.json` (part, id, text, note), `script30.md` (readable), `facts.md` (every fact with its source), `make.py` (regenerates both). Gio's review copy is a Claude doc: https://claude.ai/artifact/PFwedGxYMnPRgQsijBPBsx (if he edits lines there, read the doc and sync the JSON before building). **Waiting on Gio's approval of the script before building.**

@@ -17,4 +17,4 @@ for (let a = 0, i = 0; a < n; a += CH, i++) {
   fs.renameSync(f + '.tmp.mp4', f);
   console.log('chunk', i, a, b, ((b - a + 1) / ((Date.now() - t0) / 1000)).toFixed(2), 'fps', new Date().toISOString());
 }
-await browser.close({silent: true}); console.log('ALLDONE', n);
+await browser.close({silent: true}); try { fs.rmSync(serveUrl, {recursive: true, force: true}); } catch (e) {} console.log('ALLDONE', n);

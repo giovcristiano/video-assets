@@ -12,4 +12,4 @@ for (const t of times) {
     scale: +(process.env.SCALE || 0.5), puppeteerInstance: browser, browserExecutable: HS, chromiumOptions: GL});
   console.log('still', t);
 }
-await browser.close({silent: true});
+await browser.close({silent: true}); try { fs.rmSync(serveUrl, {recursive: true, force: true}); } catch (e) {}
