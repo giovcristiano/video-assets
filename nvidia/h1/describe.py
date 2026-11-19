@@ -40,6 +40,8 @@ for ln in open(f'{R}/script/facts.md'):
         lab = re.split(r'(?<=\d{4})[:.]\s|(?<=\))[:.]\s|: | https?://', body)[0].strip().rstrip('.')
         if re.match(r'(again|addition)', lab) or lab in [x[0] for x in srcs]: continue
         srcs.append((lab, u))
+LG = json.load(open(f'{R}/h1/logos.json')) if os.path.exists(f'{R}/h1/logos.json') else {}
+out += ['', '## Company marks', 'Symbols from the Simple Icons set (CC0). Marks captured from the companies\' own sites on 19 November 2026: ' + '; '.join(sorted(v['url'] for v in LG.values())) + '. All trademarks belong to their owners.']
 out += ['', '## Sources'] + [a + ('  ' + b if b else '') for a, b in srcs]
 open(f'{R}/DESCRIPTION.md', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out[:16])); print('...', len(tracks), 'tracks,', len(urls), 'pages,', len(srcs), 'sources')
 # YouTube copy: the description box takes 5,000 characters, so this one is cut to fit

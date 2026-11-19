@@ -100,6 +100,11 @@ https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm
 https://developer.nvidia.com/cuda
 https://openai.com/index/chatgpt/
 https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/30/china-dismisses-us-report-of-suspected-spy-targeting-nvidia-ceo-jensen-huang-as-groundless
+https://www.megaspeed.ai/
+https://culperresearch.com/
+
+## Company marks
+Symbols from the Simple Icons set (CC0). Marks captured from the companies' own sites on 19 November 2026: https://culperresearch.com/; https://dennys.com/; https://group.softbank/en; https://nebius.com/; https://oregonstate.edu/; https://www.cerebras.ai/; https://www.coreweave.com/; https://www.megaspeed.ai/; https://www.stanford.edu/; https://www.tsmc.com/english; https://www.wsj.com/tech. All trademarks belong to their owners.
 
 ## Sources
 Wikipedia "Nvidia", read through wikiwand.com/en/Nvidia (fetched 19 Nov 2026)
