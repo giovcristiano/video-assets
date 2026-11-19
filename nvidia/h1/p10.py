@@ -34,7 +34,7 @@ P = [
         t('One government limits what he can sell. The other limits what its companies can buy.', 900, at='both', x=170, s=38, c='sub', w=1500)]),
  B('h200', ['p10_17'], cues={'dec': 'December 2025', 'trump': 'President Trump', 'h200': 'H two hundred', 'share': 'twenty-five percent'}, post=.6,
    els=[photo('trump', ['trump', -.3], x=120, y=130, w=520, h=650, cap='Official portrait', capS=24), m('ANOTHER DEAL · DECEMBER 2025', 70, at='dec', x=124, s=26),
-        cap('truth_h200', ['trump', .1], x=830, y=70, w=880, marks=[('h200', 'h200'), ('approved', ['h200', .7]), ('pct', 'share')], cap='Donald Trump on Truth Social, 8 December 2025')]),
+        cap('truth_h200', ['trump', .1], x=880, y=70, w=850, marks=[('h200', 'h200'), ('approved', ['h200', .7]), ('pct', 'share')], cap='Donald Trump on Truth Social, 8 December 2025')]),
  B('council', ['p10_18', 'p10_19', 'p10_20'], gaps=[.45, .5], cues={'mar': ('p10_18', 'March 2026'), 'may': ('p10_19', 'May 2026'), 'summer': ('p10_20', 'By the summer'), 'restr': ('p10_20', 'restricted the H two hundred')}, post=.7,
    els=[cap('wh_pcast_head', .1, x=110, y=70, w=1020, marks=[('council', 'mar')], cap='The White House, 25 March 2026'), cap('wh_pcast_list', ['mar', .5], x=1290, y=70, w=400, marks=[('huang', ['mar', 1.0])]),
         t('May 2026: he travels to [[Beijing]] with the President', 440, at='may', x=120, s=46, w=1100),
