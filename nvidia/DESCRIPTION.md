@@ -1,18 +1,18 @@
 ## Chapters
 0:00 Thirty days
 1:10 1. The Booth
-3:40 2. Thirty Days
-6:31 3. The Bet Nobody Wanted
-8:55 4. The Big Bang
-11:36 5. Boom and Bust
-14:04 6. The Gold Rush
-17:20 7. The Circle
-21:04 8. The Jensen Way
-23:50 9. The Island
-26:38 10. The Chip War
-30:50 11. The Week
+3:41 2. Thirty Days
+6:32 3. The Bet Nobody Wanted
+8:56 4. The Big Bang
+11:37 5. Boom and Bust
+14:06 6. The Gold Rush
+17:22 7. The Circle
+21:06 8. The Jensen Way
+23:52 9. The Island
+26:41 10. The Chip War
+30:53 11. The Week
 
-(total 35:24)
+(total 35:28)
 
 ## Music
 All music by Scott Buckley (www.scottbuckley.com.au), released under CC BY 4.0:
@@ -53,8 +53,6 @@ Taipei skyline at dusk.jpg: Debjyoti Bardhan, CC BY 2.0, via Wikimedia Commons
 Dallas Dennys Diner sign.jpg: Andreas Praefcke, public domain, via Wikimedia Commons
 Nvidia Melanox.jpg: דוד שי (David Shay), CC BY-SA 4.0, via Wikimedia Commons
 Jensen Huang Stanford 2026-04-30 010 (cropped).jpg: Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons
-Jensen Huang Stanford 2026-04-30 010 (cropped).jpg: Anderseidesvik, CC BY-SA 4.0, via Wikimedia Commons
-Jensen huang stanford 2026-04-30 011.jpg: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons
 Jensen huang stanford 2026-04-30 011.jpg: Anders Eidesvik, CC BY 4.0, via Wikimedia Commons
 Official Presidential Portrait of President Donald J. Trump (2025).jpg: Daniel Torok (official portrait), public domain, via Wikimedia Commons
 US Capitol east side.JPG: Martin Falbisoner, CC BY-SA 3.0, via Wikimedia Commons
@@ -102,3 +100,47 @@ https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm
 https://developer.nvidia.com/cuda
 https://openai.com/index/chatgpt/
 https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/30/china-dismisses-us-report-of-suspected-spy-targeting-nvidia-ceo-jensen-huang-as-groundless
+
+## Sources
+Wikipedia "Nvidia", read through wikiwand.com/en/Nvidia (fetched 19 Nov 2026)
+Nvidia newsroom, "NVIDIA Sets Conference Call for Third-Quarter Financial Results", 28 Oct 2026  https://nvidianews.nvidia.com/news/nvidia-sets-conference-call-for-third-quarter-financial-results-6928873
+Nvidia Form 8-K, date of report 11 Nov 2026, Item 5.02  https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvda-20261111.htm
+Nvidia press release (exhibit 99.1), 12 Nov 2026  https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm
+Nvidia Q3 FY2027 results press release, 17 Nov 2026  https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000088/q3fy27pr.htm
+The National, 17 Nov 2026  https://www.thenationalnews.com/business/markets/2026/11/17/nvidia-earnings-q3-jensen-huang/
+Al Jazeera explainer, 12 Nov 2026  https://www.aljazeera.com/news/2026/11/12/why-did-nvidia-ceo-jensen-huang-resign-and-who-is-colette-kress
+The San Francisco Standard, 12 Nov 2026  https://sfstandard.com/2026/11/12/nvidia-ceo-jensen-huang-resigns/
+Bernama (from Anadolu), 12 Nov 2026  https://www.bernama.com/en/world/news.php?id=2633535
+Investing.com via Yahoo Finance UK, GTC, 17 March 2026  https://uk.finance.yahoo.com/news/nvidia-restarts-china-ai-chip-212611787.html
+Nvidia FY2026 results, 25 Feb 2026  https://www.sec.gov/Archives/edgar/data/1045810/000104581026000019/q4fy26pr.htm
+Fortune, 11 Nov 2026 (Megaspeed)  https://fortune.com/2026/11/11/megaspeed-nvidia-chips-china-singapore-malaysia/
+Britannica, "NVIDIA Corporation" (fetched 19 Nov 2026)
+Reuters via Yahoo Finance, 27 Jan 2025 (DeepSeek)  https://finance.yahoo.com/news/chinas-deepseek-sets-off-ai-071458375.html
+Reuters via The Star, 25 May 2023  https://thestar.com.my/tech/tech-news/2023/05/25/nvidia-close-to-becoming-first-trillion-dollar-chip-firm-after-stellar-forecast
+TOP500 news, 15 Aug 2016  https://top500.org/news/nvidia-delivers-dgx-1-supercomputer-in-a-box-to-openai/
+Ars Technica text republished at ccstartup.com, 4 Feb 2026
+Motley Fool, 10 Nov 2026  https://www.fool.com/investing/2026/11/10/nvidia-stock-has-wiped-out-usd1-7-trillion-in-value-since-october-what-could-happen-if-jensen-huang-steps-down/
+The Pricer, updated 16 Nov 2026 (derived figures, use as approximations only)  https://www.thepricer.org/was-nvidias-stock-already-falling-before-the-ceo-scandal/
+Yahoo Finance live blog, 17 Nov 2026 (on the record, earnings call)  https://finance.yahoo.com/technology/live/nvidia-earnings-live-nvidia-posts-q3-beat-board-says-it-will-not-reinstate-jensen-huang-as-ceo-221428433.html
+Fortune, 17 Nov 2026  https://fortune.com/2026/11/17/jensen-huang-nvidia-house-committee-return-ceo-testimony/
+Yahoo Finance (Allie Garfinkle), 13 Oct 2023  https://finance.yahoo.com/news/going-all-in-with-nvidia-how-jensen-huangs-high-stakes-bets-paid-off-113053891.html
+Wikipedia "AlexNet" (pointer; primary = Krizhevsky, Sutskever, Hinton 2012 paper)
+Computer History Museum blog (Hansen Hsu), 20 Mar 2025  https://computerhistory.org/blog/chm-releases-alexnet-source-code/
+Tom's Hardware, 6 Dec 2025
+Fortune, 15 Nov 2018
+The Register, 8 Aug 2022
+Nvidia 10-K fiscal 2023 (sec.gov)
+anthropic.com, 18 Nov 2025
+Yahoo Finance (Laura Bratton), 29 Nov 2025
+Entrepreneur, 30 Mar 2026 (Lex Fridman Podcast)
+Fortune, 12 Nov 2024
+Benzinga (retelling Morris Chang on the Acquired podcast)  https://benzinga.com/z/43517209
+eWeek, 23 Jan 2026
+Arizona Technology Council, 23 Oct 2025
+Yahoo Finance (Taiwan edition), 30 Dec 2022
+CNBC via NBC Chicago, 27 Dec 2023
+Nvidia Q1 FY2024 results (sec.gov), 24 May 2023  https://www.sec.gov/Archives/edgar/data/1045810/000104581023000087/q1fy24pr.htm
+Fortune headline, 1 Nov 2024  https://fortune.com/2024/11/01/nvidia-stock-nvda-intel-intc-dow-jones-industrial-average-ai-chips/
+Fortune, 5 Apr 2024 (citing Forbes)  https://fortune.com/2024/04/05/nvidia-forgotten-co-founder-curtis-priem/
+The Register, 25 Nov 2025  https://www.theregister.com/2025/11/25/nvidia_google_tpu_meta/
+TechPowerUp, 20 Mar 2024  https://techpowerup.com/320612/jensen-huang-discloses-nvidia-blackwell-gpu-pricing-usd-30-000-to-usd-40-000

@@ -6,13 +6,13 @@ import {clamp, seg, eo, eo5, eio, lerp, hexA, rnd} from './lib.jsx';
 import {NV, T, Mono, fadeUp, fadeIn} from './nvkit.jsx';
 
 // a real photograph on a card, slowly pushing in; the credit sits under it
-export const Photo = ({t, at = 0, src, w = 900, h = 600, credit, cap, capS = 30, zoom = [1.09, 1.0], pos = '50% 50%', ext = 'jpg', bg = '#101210', fit = 'cover', radius = 12}) => { if (t < at) return null;
+export const Photo = ({t, at = 0, src, w = 900, h = 600, credit, cap, capS = 30, zoom = [1.09, 1.0], pos = '50% 50%', ext = 'jpg', bg = '#101210', fit = 'cover', radius = 12, credW}) => { if (t < at) return null;
   const k = eo5(seg(t, at, at + .55)); const z = lerp(zoom[0], zoom[1], clamp((t - at) / 9));
   return <div style={{width: w, opacity: clamp(k * 1.6), transform: `translateY(${(1 - k) * 40}px)`}}>
     <div style={{width: w, height: h, borderRadius: radius, overflow: 'hidden', background: bg, boxShadow: '0 50px 120px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.14)'}}>
       <Img src={staticFile(`a/photos/${src}.${ext}`)} style={{width: w, height: h, objectFit: fit, objectPosition: pos, transform: `scale(${z})`, display: 'block'}}/></div>
     {(cap || credit) && <div style={{marginTop: 14, width: w, ...fadeIn(t, at + .35)}}>
-      {cap && <T s={capS} c={NV.sub} w={600}>{cap}</T>}{credit && <Mono s={17} c={'#6f756a'} style={{whiteSpace: 'nowrap', marginTop: cap ? 6 : 0}}>{credit}</Mono>}</div>}
+      {cap && <T s={capS} c={NV.sub} w={600}>{cap}</T>}{credit && <Mono s={17} c={'#6f756a'} style={credW ? {width: credW, whiteSpace: 'normal', lineHeight: 1.45, marginTop: cap ? 6 : 0} : {whiteSpace: 'nowrap', marginTop: cap ? 6 : 0}}>{credit}</Mono>}</div>}
   </div>; };
 
 // GPU status table: one row per card, a load bar that never sits still

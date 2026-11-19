@@ -112,6 +112,7 @@ PHOTOS = json.load(open(f'{ROOT}/h1/photos.json')) if os.path.exists(f'{ROOT}/h1
 def photo(src, at=None, x=None, y=120, w=900, h=600, **kw):
     """a real photograph; the credit comes from h1/photos.json (author and licence logged at capture)"""
     e = dict(k='photo', src=src, y=y, w=w, h=h, x=(1920 - w) // 2 if x is None else x, credit=PHOTOS.get(src, {}).get('credit', ''), **kw)
+    if e['x'] + len(e['credit']) * 10.9 > 1880: e['credW'] = max(w, 1880 - e['x'])   # a credit that would run off the frame wraps instead
     if at is not None: e['at'] = at
     return e
 
