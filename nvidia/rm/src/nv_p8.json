@@ -342,12 +342,20 @@
    "props": {
     "els": [
      {
+      "k": "logo",
+      "y": 190,
+      "name": "arm",
+      "h": 96,
+      "at": "arm",
+      "x": 260
+     },
+     {
       "k": "quote",
       "text": "A boss known for reaching down into different layers of the organization.",
       "who": "Rene Haas, chief executive of Arm, formerly at Nvidia",
       "at": "layers",
       "x": 260,
-      "y": 330,
+      "y": 350,
       "w": 1400,
       "s": 72,
       "para": true
@@ -368,6 +376,10 @@
     "p8_08"
    ],
    "snd": [
+    [
+     "pop",
+     44.322
+    ],
     [
      "msg",
      47.842
@@ -541,10 +553,10 @@
       "y": 240,
       "w": 380,
       "at": "wife",
-      "ini": "L",
       "name": "Lori Huang",
       "role": "his lab partner",
       "size": 220,
+      "ini": "L",
       "x": 560
      },
      {
@@ -557,15 +569,23 @@
       "x": 180
      },
      {
+      "k": "logo",
+      "y": 300,
+      "name": "amd",
+      "h": 110,
+      "at": "amd",
+      "x": 1040
+     },
+     {
       "k": "avatar",
       "y": 240,
       "w": 420,
       "at": "su",
-      "ini": "LS",
       "name": "Lisa Su",
       "role": "chief executive of AMD, Nvidia's rival",
       "size": 220,
       "c": "amber",
+      "ini": "LS",
       "x": 1300
      },
      {
@@ -609,6 +629,10 @@
     ],
     [
      "pop",
+     86.64
+    ],
+    [
+     "pop",
      90.07
     ]
    ]
@@ -621,7 +645,7 @@
      {
       "k": "shot",
       "src": "s1_officers",
-      "y": 100,
+      "y": 90,
       "w": 1300,
       "x": 310,
       "hl": [
@@ -639,31 +663,50 @@
       "at": 0.1
      },
      {
-      "k": "rows",
+      "k": "rail",
+      "y": 440,
+      "w": 1300,
+      "s": 42,
+      "rh": 142,
+      "lw": 96,
+      "mh": 82,
       "title": "CURTIS PRIEM \u00b7 CO-FOUNDER",
-      "rows": [
+      "at": "priem",
+      "items": [
        {
-        "k": "Chief technical officer",
-        "v": "about a decade",
-        "at": "cto"
+        "head": "Chief technical officer",
+        "sub": "for about a decade",
+        "at": "cto",
+        "ini": "CP"
        },
        {
-        "k": "Retired",
-        "v": "2003",
+        "icon": "door-open",
+        "c": "sub",
+        "head": "Retired",
+        "sub": "2003",
         "at": "ret"
        },
        {
-        "k": "Shares still held by 2006",
-        "v": "[[none]]",
-        "at": "sold",
-        "c": "red"
+        "icon": "trending-down",
+        "c": "red",
+        "head": "Shares still held by 2006",
+        "sub": "[[none]]",
+        "ac": "red",
+        "at": "sold"
        }
       ],
-      "at": "priem",
-      "x": 310,
-      "y": 470,
-      "w": 1300,
-      "s": 46
+      "x": 330
+     },
+     {
+      "k": "drain",
+      "y": 770,
+      "w": 620,
+      "h": 60,
+      "label": "HIS NVIDIA SHARES",
+      "at": "ret",
+      "drainAt": "sold",
+      "c": "red",
+      "x": 1080
      }
     ],
     "seed": 121
@@ -693,10 +736,6 @@
      93.154
     ],
     [
-     "ui",
-     95.014
-    ],
-    [
      "tick",
      96.514
     ],
@@ -706,6 +745,14 @@
     ],
     [
      "tick",
+     102.984
+    ],
+    [
+     "ui",
+     99.354
+    ],
+    [
+     "power",
      102.984
     ]
    ]
@@ -1022,26 +1069,76 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "NVIDIA \u00b7 1993 TO 2026",
-      "rows": [
-       {
-        "k": "Chief executives",
-        "v": "[[1]]",
-        "at": "never"
-       },
-       {
-        "k": "Chairmen of the board",
-        "v": "0",
-        "at": "chair",
-        "c": "red"
-       }
-      ],
+      "k": "m",
+      "y": 170,
       "at": 0.1,
-      "x": 360,
-      "y": 360,
+      "text": "NVIDIA \u00b7 1993 TO 2026",
+      "s": 30,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 220,
+      "at": "never",
+      "text": "[[1]]",
+      "s": 440,
+      "wt": 850,
+      "x": 480
+     },
+     {
+      "k": "t",
+      "y": 720,
+      "at": "never",
+      "text": "chief executive",
+      "s": 54,
+      "wt": 700,
+      "x": 400
+     },
+     {
+      "k": "t",
+      "y": 220,
+      "at": "chair",
+      "text": "0",
+      "s": 440,
+      "wt": 850,
+      "c": "red",
+      "x": 1170
+     },
+     {
+      "k": "t",
+      "y": 720,
+      "at": "chair",
+      "text": "chairmen of the board",
+      "s": 54,
+      "wt": 700,
+      "x": 1040
+     },
+     {
+      "k": "bar",
+      "y": 870,
       "w": 1200,
-      "s": 64
+      "h": 8,
+      "at": 0.2,
+      "dur": 4,
+      "x": 360
+     },
+     {
+      "k": "t",
+      "y": 890,
+      "at": 0.2,
+      "text": "1993",
+      "s": 30,
+      "c": "dim",
+      "x": 360
+     },
+     {
+      "k": "t",
+      "y": 890,
+      "at": 0.2,
+      "text": "2026",
+      "s": 30,
+      "c": "dim",
+      "x": 1490
      }
     ],
     "seed": 125
@@ -1058,20 +1155,7 @@
    "lines": [
     "p8_21"
    ],
-   "snd": [
-    [
-     "ui",
-     151.724
-    ],
-    [
-     "tick",
-     153.864
-    ],
-    [
-     "tick",
-     157.074
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "island",

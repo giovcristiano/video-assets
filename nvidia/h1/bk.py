@@ -71,6 +71,21 @@ def auto_snd(els, mp=None):
         elif k == 'chip3d': o += [('tick', _ref(a)) for a in e.get('ats', []) if not _neg(a)]
         elif k == 'racks3d': o.append(('ticks', _ref(at), 10, .22))
         elif k == 'timeline': o += [('tick', _ref(i['at'])) for i in e['items'] if not _neg(i['at'])]
+        # third pass: the scene-specific devices in rm/src/nvy.jsx
+        elif k in ('cards', 'rail', 'path', 'press', 'folders', 'chain', 'badges', 'shapes'): o += [('pop' if k in ('cards', 'badges', 'shapes') else 'tick', _ref(i['at'])) for i in e['items'] if not _neg(i['at'])]
+        elif k in ('logo', 'bubble') and not _neg(at): o.append(('pop' if k == 'logo' else 'msg', _ref(at)))
+        elif k == 'stamp' and not _neg(at): o.append(('thud', _ref(at)))
+        elif k == 'swap': o += [('ui', _ref(at)), ('pop', _ref(e['join']['at'])), ('whoosh1', _ref(e['leave']['at'])), ('land', _shift(e['leave']['at'], .9))]
+        elif k in ('tag', 'pages', 'pile') and not _neg(at): o.append(('paper', _ref(at)))
+        elif k == 'parcel': o += [('paper', _ref(at))] + [('tick', _ref(r['at'])) for r in e['rows'] if not _neg(r['at'])]
+        elif k == 'dies': o.append(('ticks', _ref(at), e['n'], e.get('step', .1)))
+        elif k == 'versus': o += [('whoosh1', _ref(e[q]['at'])) for q in ('a', 'b')]
+        elif k == 'split': o += [('ui', _ref(at)), ('whoosh1', _ref(e['cutAt']))]
+        elif k == 'form': o += [('ui', _ref(at))] + [('tick', _ref(f['at'])) for f in e['fields'] if not _neg(f['at'])]
+        elif k == 'mail': o += [('msg', _ref(at))] + [('tick', _ref(l['at'])) for l in e['lines'] if not _neg(l['at'])]
+        elif k == 'checks': o += [('tick', _ref(i['at'])) for i in e['items'] if not _neg(i['at'])]
+        elif k == 'rank': o += [('ui', _ref(at))] + [('whoosh1', _ref(a)) for a, _ in e['keys']]
+        elif k == 'drain': o += [('ui', _ref(at)), ('power', _ref(e['drainAt']))]
     if mp:
         o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if p.get('label') and not _neg(p['at'])] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not _neg(r['at'])]
     return o
@@ -115,6 +130,10 @@ def photo(src, at=None, x=None, y=120, w=900, h=600, **kw):
     if e['x'] + len(e['credit']) * 10.9 > 1880: e['credW'] = max(w, 1880 - e['x'])   # a credit that would run off the frame wraps instead
     if at is not None: e['at'] = at
     return e
+
+def face(key, ini):
+    """avatar source for a person whose photo comes from Gio: the photo once rm/public/a/photos/p_<key>.jpg exists, initials until then"""
+    return {'photo': f'p_{key}'} if os.path.exists(f'{ROOT}/rm/public/a/photos/p_{key}.jpg') else {'ini': ini}
 
 CAPS = json.load(open(f'{ROOT}/h1/caps.json')) if os.path.exists(f'{ROOT}/h1/caps.json') else {}
 def cap(name, at=None, marks=(), y=90, w=1500, x=None, **kw):

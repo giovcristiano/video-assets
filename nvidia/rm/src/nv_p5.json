@@ -245,36 +245,38 @@
       "x": 140
      },
      {
-      "k": "rows",
+      "k": "versus",
+      "y": 110,
+      "w": 760,
+      "h": 330,
+      "bw": 220,
+      "gap": 150,
       "title": "NVIDIA \u00b7 FORECAST FOR THE NEXT QUARTER",
-      "rows": [
-       {
-        "k": "Wall Street expected",
-        "v": "$3.40B",
-        "at": [
-         "twenty",
-         -0.9
-        ]
-       },
-       {
-        "k": "Nvidia said",
-        "v": "$2.70B",
-        "at": [
-         "twenty",
-         -0.4
-        ],
-        "c": "red"
-       }
-      ],
       "at": "nov",
-      "x": 880,
-      "y": 220,
-      "w": 880,
-      "s": 46
+      "a": {
+       "label": "Wall Street expected",
+       "val": "$3.40B",
+       "v": 3.4,
+       "at": [
+        "twenty",
+        -0.9
+       ]
+      },
+      "b": {
+       "label": "Nvidia said",
+       "val": "$2.70B",
+       "v": 2.7,
+       "c": "red",
+       "at": [
+        "twenty",
+        -0.4
+       ]
+      },
+      "x": 860
      },
      {
       "k": "num",
-      "y": 530,
+      "y": 690,
       "at": "twenty",
       "to": 20,
       "unit": "%",
@@ -308,15 +310,11 @@
    ],
    "snd": [
     [
-     "ui",
-     34.698
-    ],
-    [
-     "tick",
+     "whoosh1",
      39.518
     ],
     [
-     "tick",
+     "whoosh1",
      40.018
     ],
     [
@@ -664,34 +662,44 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "INVESTIGATIONS OPENED",
-      "rows": [
-       {
-        "k": "Britain",
-        "v": "investigation",
-        "at": "regs",
-        "c": "amber"
-       },
-       {
-        "k": "European Union",
-        "v": "investigation",
-        "at": [
-         "regs",
-         0.5
-        ],
-        "c": "amber"
-       }
-      ],
+      "k": "m",
+      "y": 250,
       "at": "regs",
-      "x": 410,
-      "y": 380,
-      "w": 1100,
-      "s": 50,
+      "text": "THE ARM DEAL \u00b7 INVESTIGATIONS OPENED",
+      "s": 30,
       "out": [
        "feb",
        -0.5
-      ]
+      ],
+      "cx": true
+     },
+     {
+      "k": "folders",
+      "y": 320,
+      "fw": 470,
+      "gap": 40,
+      "s": 40,
+      "h": 240,
+      "items": [
+       {
+        "tab": "BRITAIN",
+        "text": "investigation [[opened]]",
+        "at": "regs"
+       },
+       {
+        "tab": "EUROPEAN UNION",
+        "text": "investigation [[opened]]",
+        "at": [
+         "regs",
+         0.5
+        ]
+       }
+      ],
+      "out": [
+       "feb",
+       -0.5
+      ],
+      "x": 470
      },
      {
       "k": "shot",
@@ -787,10 +795,6 @@
    ],
    "snd": [
     [
-     "ui",
-     83.042
-    ],
-    [
      "tick",
      83.042
     ],
@@ -844,37 +848,47 @@
       "at": -1
      },
      {
-      "k": "rows",
-      "title": "NVIDIA \u00b7 AUGUST 2022",
-      "rows": [
-       {
-        "k": "Gaming revenue",
-        "v": "$2.04B",
-        "at": "aug"
-       },
-       {
-        "k": "Change in a year",
-        "v": "down a third",
-        "at": "third",
-        "c": "red"
-       }
-      ],
+      "k": "m",
+      "y": 120,
       "at": "aug",
-      "x": 160,
-      "y": 170,
-      "w": 940,
-      "s": 46
+      "text": "NVIDIA \u00b7 GAMING REVENUE \u00b7 AUGUST 2022",
+      "s": 30,
+      "x": 160
      },
      {
       "k": "num",
-      "y": 540,
+      "y": 160,
+      "at": "aug",
+      "to": 2.04,
+      "unit": "B",
+      "s": 170,
+      "dec": 2,
+      "dur": 0.8,
+      "x": 150
+     },
+     {
+      "k": "drain",
+      "y": 370,
+      "w": 900,
+      "h": 64,
+      "label": "CHANGE IN A YEAR",
+      "at": "aug",
+      "drainAt": "third",
+      "to": 67,
+      "delta": true,
+      "c": "red",
+      "x": 160
+     },
+     {
+      "k": "num",
+      "y": 590,
       "at": [
        "charges",
        -0.3
       ],
       "to": 1.32,
       "unit": "B",
-      "s": 240,
+      "s": 220,
       "dec": 2,
       "dur": 1.0,
       "uc": "red",
@@ -882,7 +896,7 @@
      },
      {
       "k": "t",
-      "y": 790,
+      "y": 820,
       "at": [
        "charges",
        0.6
@@ -917,15 +931,20 @@
    ],
    "snd": [
     [
+     "roll",
+     100.982,
+     101.782
+    ],
+    [
+     "land",
+     101.782
+    ],
+    [
      "ui",
      100.982
     ],
     [
-     "tick",
-     100.982
-    ],
-    [
-     "tick",
+     "power",
      105.042
     ],
     [

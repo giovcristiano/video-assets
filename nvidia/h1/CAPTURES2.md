@@ -70,3 +70,5 @@ Real pages captured through the browser. Boxes are in the image's own pixels.
 | openai_chatgpt_para | 1414x232 | https://openai.com/index/chatgpt/ | model, conv | Same page, first paragraph |
 | star_groundless | 1568x366 | https://www.thestar.com.my/aseanplus/aseanplus-news/2026/10/30/china-dismisses-us-report-of-suspected-spy-targeting-nvidia-ceo-jensen-huang-as-groundless | groundless, date | The Star (SCMP story), 30 Oct 2026: headline only |
 | spdji_para | 1568x84 | https://press.spglobal.com/2024-11-01-NVIDIA-and-Sherwin-Williams-Set-to-Join-Dow-Jones-Industrial-Average-Vistra-to-Join-Dow-Jones-Utility-Average | nvda, replace, djia | Same release: NVIDIA Corp. will replace Intel Corp. in the Dow Jones Industrial Average |
+| megaspeed_stmt | 1316x730 | https://www.megaspeed.ai/ | title, date, seriously, committed, cooperated | Megaspeed's own official statement, released 12 November 2026 (pop-up on its home page): title, date, first two paragraphs |
+| culper_listing | 1568x231 | https://culperresearch.com/ | date, nvda, title | Culper Research's own site: the listing of its 13 May 2026 report on Nvidia (date, ticker, title) |

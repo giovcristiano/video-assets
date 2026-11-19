@@ -130,30 +130,40 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "THEY ALL WANT A CHATGPT OF THEIR OWN",
-      "rows": [
+      "k": "m",
+      "y": 190,
+      "at": "every",
+      "text": "THEY ALL WANT A CHATGPT OF THEIR OWN",
+      "s": 30,
+      "x": 140
+     },
+     {
+      "k": "cards",
+      "y": 250,
+      "w": 1060,
+      "s": 36,
+      "h": 300,
+      "mh": 82,
+      "items": [
        {
-        "k": "Alphabet",
-        "v": "Google's parent",
+        "logo": "alphabet",
+        "title": "Google's parent",
         "at": "alpha"
        },
        {
-        "k": "Meta",
-        "v": "Facebook, Instagram",
+        "logo": "meta",
+        "title": "Facebook, Instagram",
         "at": "meta"
        },
        {
-        "k": "Startups",
-        "v": "a wave, heavily funded",
+        "icon": "rocket",
+        "c": "amber",
+        "title": "Startups",
+        "sub": "a wave, heavily funded",
         "at": "wave"
        }
       ],
-      "at": "every",
-      "x": 140,
-      "y": 250,
-      "w": 900,
-      "s": 46
+      "x": 130
      },
      {
       "k": "ring",
@@ -167,7 +177,7 @@
       "th": 52,
       "label": "Nvidia's share of that market",
       "sub": "about, by 2023",
-      "x": 1220
+      "x": 1280
      }
     ],
     "seed": 83,
@@ -194,19 +204,15 @@
    ],
    "snd": [
     [
-     "ui",
-     22.484
-    ],
-    [
-     "tick",
+     "pop",
      27.534
     ],
     [
-     "tick",
+     "pop",
      28.484
     ],
     [
-     "tick",
+     "pop",
      29.324
     ],
     [
@@ -1011,28 +1017,31 @@
       "x": 1330
      },
      {
-      "k": "rows",
-      "title": "THE NEXT GENERATION \u00b7 BLACKWELL",
-      "rows": [
-       {
-        "k": "Price per chip",
-        "v": "[[$30,000\u201340,000]]",
-        "at": "cost"
-       },
-       {
-        "k": "Spent developing it",
-        "v": "about $10 billion",
-        "at": "ten"
-       }
-      ],
-      "at": [
-       "bw",
-       0.3
-      ],
-      "x": 130,
-      "y": 590,
-      "w": 1200,
-      "s": 46
+      "k": "tag",
+      "y": 610,
+      "w": 900,
+      "s": 84,
+      "at": "cost",
+      "label": "PRICE PER CHIP",
+      "price": "$30,000\u201340,000",
+      "x": 110
+     },
+     {
+      "k": "m",
+      "y": 640,
+      "at": "ten",
+      "text": "SPENT DEVELOPING IT",
+      "s": 30,
+      "x": 1100
+     },
+     {
+      "k": "t",
+      "y": 680,
+      "at": "ten",
+      "text": "about [[$10B]]",
+      "s": 110,
+      "wt": 850,
+      "x": 1094
      }
     ],
     "seed": 90,
@@ -1078,16 +1087,8 @@
      114.024
     ],
     [
-     "ui",
-     117.294
-    ],
-    [
-     "tick",
+     "paper",
      118.694
-    ],
-    [
-     "tick",
-     122.794
     ]
    ]
   },
@@ -1099,7 +1100,7 @@
      {
       "k": "shot",
       "src": "spdji_head",
-      "y": 80,
+      "y": 70,
       "w": 1560,
       "x": 180,
       "hl": [
@@ -1140,7 +1141,7 @@
      {
       "k": "shot",
       "src": "spdji_para",
-      "y": 310,
+      "y": 290,
       "w": 1740,
       "x": 90,
       "hl": [
@@ -1172,26 +1173,25 @@
       ]
      },
      {
-      "k": "rows",
-      "title": "DOW JONES INDUSTRIAL AVERAGE \u00b7 NOVEMBER 2024",
-      "rows": [
-       {
-        "k": "Joins",
-        "v": "[[Nvidia]]",
-        "at": "dow"
-       },
-       {
-        "k": "Leaves",
-        "v": "Intel",
-        "at": "intel",
-        "c": "red"
-       }
-      ],
+      "k": "swap",
+      "y": 450,
+      "w": 1400,
+      "n": 6,
+      "h": 156,
+      "title": "DOW JONES INDUSTRIAL AVERAGE",
+      "tag": "NOVEMBER 2024",
       "at": "nov",
-      "x": 310,
-      "y": 520,
-      "w": 1300,
-      "s": 60
+      "join": {
+       "name": "Nvidia",
+       "logo": "nvidia",
+       "at": "dow"
+      },
+      "leave": {
+       "name": "Intel",
+       "logo": "intel",
+       "at": "intel"
+      },
+      "x": 260
      }
     ],
     "seed": 91
@@ -1244,12 +1244,16 @@
      125.524
     ],
     [
-     "tick",
+     "pop",
      127.034
     ],
     [
-     "tick",
+     "whoosh1",
      131.334
+    ],
+    [
+     "land",
+     132.234
     ]
    ]
   },

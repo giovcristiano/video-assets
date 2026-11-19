@@ -24,7 +24,7 @@
      {
       "k": "shot",
       "src": "reuters_deepseek",
-      "y": 90,
+      "y": 80,
       "w": 1400,
       "x": 260,
       "hl": [],
@@ -35,29 +35,52 @@
       ]
      },
      {
-      "k": "rows",
-      "title": "DEEPSEEK SAYS",
-      "rows": [
-       {
-        "k": "Cost to train its model",
-        "v": "under [[$6 million]]",
-        "at": "six"
-       },
-       {
-        "k": "Trained on",
-        "v": "Nvidia's lower-grade chips",
-        "at": "lower"
-       }
-      ],
+      "k": "logo",
+      "y": 490,
+      "name": "deepseek",
+      "h": 112,
       "at": "ds",
-      "x": 210,
-      "y": 470,
-      "w": 1500,
-      "s": 46
+      "label": "says it trained its model for",
+      "s": 30,
+      "x": 200
      },
      {
       "k": "t",
-      "y": 800,
+      "y": 465,
+      "at": [
+       "six",
+       -0.2
+      ],
+      "text": "under",
+      "s": 44,
+      "c": "sub",
+      "x": 770
+     },
+     {
+      "k": "num",
+      "y": 505,
+      "at": "six",
+      "to": 6,
+      "unit": "M",
+      "s": 230,
+      "dur": 0.9,
+      "x": 755
+     },
+     {
+      "k": "dies",
+      "y": 480,
+      "n": 6,
+      "per": 3,
+      "d": 84,
+      "g": 16,
+      "at": "lower",
+      "label": "on Nvidia's lower-grade chips",
+      "s": 30,
+      "x": 1330
+     },
+     {
+      "k": "t",
+      "y": 840,
       "at": "maybe",
       "text": "If that's true: maybe the world needs far fewer chips",
       "s": 46,
@@ -91,16 +114,23 @@
      13.83
     ],
     [
-     "ui",
+     "pop",
      14.53
     ],
     [
-     "tick",
-     18.0
+     "roll",
+     18.0,
+     18.9
     ],
     [
-     "tick",
-     20.75
+     "land",
+     18.9
+    ],
+    [
+     "ticks",
+     20.75,
+     6,
+     0.1
     ]
    ]
   },
@@ -425,6 +455,7 @@
         "x": 250,
         "y": 600,
         "label": "Nvidia",
+        "logo": "nvidia",
         "at": "sep",
         "c": "green"
        },
@@ -433,6 +464,7 @@
         "x": 1250,
         "y": 600,
         "label": "OpenAI",
+        "logo": "openai",
         "at": "sep"
        }
       ],
@@ -443,7 +475,8 @@
         "at": "hund",
         "bend": -150,
         "label": "up to $100B",
-        "pulse": true
+        "pulse": true,
+        "ly": 44
        },
        {
         "a": "b",
@@ -452,7 +485,8 @@
         "bend": -150,
         "label": "10 gigawatts of Nvidia systems",
         "pulse": true,
-        "s": 26
+        "s": 26,
+        "ly": -52
        }
       ],
       "cx": true
@@ -606,30 +640,42 @@
       ]
      },
      {
-      "k": "rows",
-      "title": "NVIDIA ALSO INVESTS IN",
-      "rows": [
-       {
-        "k": "xAI",
-        "v": "AI lab",
-        "at": "xai"
-       },
-       {
-        "k": "CoreWeave",
-        "v": "cloud built on Nvidia chips",
-        "at": "core"
-       },
-       {
-        "k": "Nebius",
-        "v": "cloud built on Nvidia chips",
-        "at": "neb"
-       }
-      ],
+      "k": "m",
+      "y": 480,
       "at": "xai",
-      "x": 260,
-      "y": 470,
-      "w": 1400,
-      "s": 44
+      "text": "NVIDIA ALSO INVESTS IN",
+      "s": 30,
+      "x": 270
+     },
+     {
+      "k": "logo",
+      "y": 550,
+      "name": "xAI",
+      "h": 124,
+      "at": "xai",
+      "label": "AI lab",
+      "s": 30,
+      "x": 270
+     },
+     {
+      "k": "logo",
+      "y": 550,
+      "name": "coreweave",
+      "h": 124,
+      "at": "core",
+      "label": "cloud built on Nvidia chips",
+      "s": 30,
+      "x": 590
+     },
+     {
+      "k": "logo",
+      "y": 550,
+      "name": "nebius",
+      "h": 124,
+      "at": "neb",
+      "label": "cloud built on Nvidia chips",
+      "s": 30,
+      "x": 1130
      }
     ],
     "seed": 102
@@ -662,19 +708,15 @@
      80.284
     ],
     [
-     "ui",
+     "pop",
      82.924
     ],
     [
-     "tick",
-     82.924
-    ],
-    [
-     "tick",
+     "pop",
      84.014
     ],
     [
-     "tick",
+     "pop",
      85.064
     ]
    ]
@@ -708,6 +750,7 @@
         "x": 260,
         "y": 640,
         "label": "Nvidia",
+        "logo": "nvidia",
         "at": "hands",
         "c": "green"
        },
@@ -726,7 +769,8 @@
         "at": "hands",
         "bend": -150,
         "label": "investment",
-        "pulse": true
+        "pulse": true,
+        "ly": 44
        },
        {
         "a": "b",
@@ -734,19 +778,20 @@
         "at": "back",
         "bend": -150,
         "label": "payment for chips",
-        "pulse": true
+        "pulse": true,
+        "ly": -44
        }
       ],
       "cx": true
      },
      {
       "k": "t",
-      "y": 690,
+      "y": 900,
       "at": "rev",
-      "text": "\u2192 counted as [[revenue]]",
-      "s": 44,
+      "text": "and counted as [[revenue]]",
+      "s": 46,
       "wt": 700,
-      "x": 730
+      "cx": true
      }
     ],
     "seed": 103,
@@ -859,10 +904,10 @@
      {
       "k": "photo",
       "src": "nv_hq",
-      "y": 200,
-      "w": 560,
+      "y": 190,
+      "w": 520,
       "h": 640,
-      "x": 130,
+      "x": 120,
       "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
       "pos": "70% 50%",
       "cap": "Nvidia's answer",
@@ -870,39 +915,55 @@
       "at": 0.1
      },
      {
-      "k": "rows",
-      "title": "NVIDIA'S MEMO TO WALL STREET ANALYSTS \u00b7 7 PAGES",
-      "rows": [
-       {
-        "k": "Growth",
-        "v": "does not rely on lending to customers",
-        "at": "lend"
-       },
-       {
-        "k": "Customers pay within",
-        "v": "[[53 days]]",
-        "at": "days"
-       }
-      ],
+      "k": "pages",
+      "y": 160,
+      "w": 400,
+      "n": 7,
       "at": "memo",
-      "x": 760,
-      "y": 220,
-      "w": 1040,
-      "s": 40
+      "kicker": "NVIDIA \u00b7 TO WALL STREET ANALYSTS",
+      "title": "A memo of seven pages",
+      "x": 720
+     },
+     {
+      "k": "bubble",
+      "y": 180,
+      "w": 580,
+      "s": 36,
+      "logo": "nvidia",
+      "word": false,
+      "mh": 70,
+      "who": "THE MEMO SAYS",
+      "text": "Growth does not rely on lending to customers",
+      "at": "lend",
+      "tag": "paraphrased",
+      "x": 1250
+     },
+     {
+      "k": "bubble",
+      "y": 470,
+      "w": 580,
+      "s": 36,
+      "logo": "nvidia",
+      "word": false,
+      "mh": 70,
+      "text": "Customers pay within [[53 days]]",
+      "at": "days",
+      "tag": "paraphrased",
+      "x": 1250
      },
      {
       "k": "quote",
       "text": "NVIDIA does not resemble historical accounting frauds",
       "who": "Nvidia's memo",
       "at": "fraud",
-      "x": 770,
-      "y": 600,
-      "w": 1000,
-      "s": 50
+      "x": 730,
+      "y": 790,
+      "w": 1080,
+      "s": 44
      }
     ],
     "seed": 105,
-    "src": "Source: Yahoo Finance, 29 November 2025."
+    "src": "Source: Yahoo Finance, 29 November 2025. The stack of pages is an illustration."
    },
    "start": 110.154,
    "dur": 17.076,
@@ -927,15 +988,15 @@
      110.154
     ],
     [
-     "ui",
+     "paper",
      111.344
     ],
     [
-     "tick",
+     "msg",
      115.869
     ],
     [
-     "tick",
+     "msg",
      119.979
     ],
     [
@@ -950,21 +1011,52 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "NOVEMBER 2025",
-      "rows": [
-       {
-        "k": "SoftBank",
-        "v": "sells its entire Nvidia stake",
-        "at": "sells",
-        "c": "amber"
-       }
-      ],
+      "k": "logo",
+      "y": 100,
+      "name": "softbank",
+      "h": 124,
       "at": "soft",
-      "x": 310,
-      "y": 130,
-      "w": 1300,
-      "s": 46
+      "x": 220
+     },
+     {
+      "k": "m",
+      "y": 244,
+      "at": "soft",
+      "text": "NOVEMBER 2025",
+      "s": 26,
+      "x": 226
+     },
+     {
+      "k": "drain",
+      "y": 104,
+      "w": 760,
+      "h": 76,
+      "label": "ITS NVIDIA STAKE",
+      "at": "soft",
+      "drainAt": "sells",
+      "c": "amber",
+      "x": 780
+     },
+     {
+      "k": "stamp",
+      "y": 150,
+      "at": [
+       "sells",
+       1.2
+      ],
+      "text": "SOLD",
+      "c": "red",
+      "s": 56,
+      "r": -8,
+      "x": 1590
+     },
+     {
+      "k": "m",
+      "y": 500,
+      "at": "exit",
+      "text": "CHIP DEALS WITH\nOTHER SUPPLIERS",
+      "s": 26,
+      "x": 226
      },
      {
       "k": "flow",
@@ -975,31 +1067,35 @@
        {
         "id": "o",
         "x": 220,
-        "y": 560,
+        "y": 610,
         "label": "OpenAI",
+        "logo": "openai",
         "at": "exit"
        },
        {
         "id": "a",
         "x": 1260,
-        "y": 380,
+        "y": 430,
         "label": "AMD",
+        "logo": "amd",
         "at": "amd",
         "c": "amber"
        },
        {
         "id": "b",
         "x": 1260,
-        "y": 560,
+        "y": 610,
         "label": "Broadcom",
+        "logo": "broadcom",
         "at": "bro",
         "c": "amber"
        },
        {
         "id": "c",
         "x": 1260,
-        "y": 740,
+        "y": 790,
         "label": "Cerebras",
+        "logo": "cerebras",
         "at": "cer",
         "c": "amber"
        }
@@ -1025,14 +1121,6 @@
        }
       ],
       "cx": true
-     },
-     {
-      "k": "m",
-      "y": 480,
-      "at": "exit",
-      "text": "CHIP DEALS WITH OTHER SUPPLIERS",
-      "s": 26,
-      "x": 700
      }
     ],
     "seed": 106
@@ -1061,12 +1149,20 @@
    ],
    "snd": [
     [
+     "pop",
+     128.3
+    ],
+    [
      "ui",
      128.3
     ],
     [
-     "tick",
+     "power",
      131.94
+    ],
+    [
+     "thud",
+     133.14
     ],
     [
      "pop",
@@ -1242,35 +1338,40 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "EARLY 2026",
-      "rows": [
-       {
-        "k": "The Wall Street Journal reports",
-        "v": "doubts inside Nvidia about the OpenAI deal",
-        "at": "doubts",
-        "c": "amber"
-       },
-       {
-        "k": "Jensen Huang",
-        "v": "\"nonsense\"",
-        "at": "non"
-       }
-      ],
+      "k": "m",
+      "y": 190,
       "at": "wsj",
-      "x": 180,
-      "y": 300,
-      "w": 1560,
-      "s": 44
+      "text": "EARLY 2026",
+      "s": 30,
+      "x": 150
      },
      {
-      "k": "avatar",
-      "y": 600,
-      "w": 400,
-      "at": "non",
+      "k": "press",
+      "y": 250,
+      "w": 920,
+      "s": 42,
+      "lh": 66,
+      "items": [
+       {
+        "logo": "wsj",
+        "text": "people inside Nvidia have [[doubts]] about the OpenAI deal",
+        "at": "wsj"
+       }
+      ],
+      "x": 140
+     },
+     {
+      "k": "bubble",
+      "y": 570,
+      "w": 800,
+      "s": 96,
+      "side": "right",
       "photo": "jensen1_av",
-      "size": 190,
-      "x": 760
+      "mh": 150,
+      "who": "JENSEN HUANG CALLS THE REPORT",
+      "text": "\u201cnonsense\u201d",
+      "at": "non",
+      "x": 1010
      }
     ],
     "seed": 109
@@ -1290,19 +1391,11 @@
    ],
    "snd": [
     [
-     "ui",
+     "tick",
      173.62
     ],
     [
-     "tick",
-     176.77
-    ],
-    [
-     "tick",
-     180.27
-    ],
-    [
-     "pop",
+     "msg",
      180.27
     ]
    ]

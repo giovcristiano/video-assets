@@ -709,26 +709,65 @@
       "at": 0.1
      },
      {
-      "k": "rows",
-      "title": "EVERY NVIDIA GAMING CARD",
-      "rows": [
-       {
-        "k": "CUDA support",
-        "v": "[[built in]]",
-        "at": "builds"
-       },
-       {
-        "k": "Cost to produce",
-        "v": "higher",
-        "at": "exp",
-        "c": "amber"
-       }
+      "k": "stamp",
+      "y": 570,
+      "at": [
+       "builds",
+       0.5
       ],
+      "text": "CUDA BUILT IN",
+      "c": "green",
+      "s": 50,
+      "r": -7,
+      "x": 450
+     },
+     {
+      "k": "m",
+      "y": 250,
       "at": "builds",
-      "x": 980,
-      "y": 330,
-      "w": 800,
-      "s": 50
+      "text": "EVERY NVIDIA GAMING CARD",
+      "s": 30,
+      "x": 990
+     },
+     {
+      "k": "t",
+      "y": 300,
+      "at": "builds",
+      "text": "CUDA [[built in]]",
+      "s": 100,
+      "wt": 850,
+      "x": 980
+     },
+     {
+      "k": "t",
+      "y": 520,
+      "at": "exp",
+      "text": "cost to produce",
+      "s": 46,
+      "c": "sub",
+      "x": 990
+     },
+     {
+      "k": "t",
+      "y": 570,
+      "at": "exp",
+      "text": "higher",
+      "s": 120,
+      "wt": 850,
+      "c": "amber",
+      "x": 984
+     },
+     {
+      "k": "icon",
+      "y": 575,
+      "name": "trending-up",
+      "size": 130,
+      "c": "amber",
+      "at": [
+       "exp",
+       0.2
+      ],
+      "x": 1400
      }
     ],
     "seed": 44
@@ -752,16 +791,8 @@
      62.23
     ],
     [
-     "ui",
-     62.83
-    ],
-    [
-     "tick",
-     62.83
-    ],
-    [
-     "tick",
-     67.33
+     "thud",
+     63.33
     ]
    ]
   },
@@ -841,27 +872,37 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "WALL STREET ON CUDA",
-      "rows": [
+      "k": "m",
+      "y": 240,
+      "at": "ws",
+      "text": "WALL STREET ON CUDA",
+      "s": 30,
+      "cx": true
+     },
+     {
+      "k": "cards",
+      "y": 310,
+      "w": 1100,
+      "s": 60,
+      "h": 340,
+      "mh": 104,
+      "items": [
        {
-        "k": "Shareholders",
-        "v": "complain",
-        "at": "share",
-        "c": "amber"
+        "icon": "users",
+        "c": "amber",
+        "title": "Shareholders",
+        "sub": "complain",
+        "at": "share"
        },
        {
-        "k": "Analysts",
-        "v": "scoff",
-        "at": "ana",
-        "c": "amber"
+        "icon": "chart-candlestick",
+        "c": "amber",
+        "title": "Analysts",
+        "sub": "scoff",
+        "at": "ana"
        }
       ],
-      "at": "ws",
-      "x": 410,
-      "y": 360,
-      "w": 1100,
-      "s": 60
+      "x": 410
      }
     ],
     "seed": 46,
@@ -882,15 +923,11 @@
    ],
    "snd": [
     [
-     "ui",
-     74.017
-    ],
-    [
-     "tick",
+     "pop",
      75.917
     ],
     [
-     "tick",
+     "pop",
      77.467
     ]
    ]
@@ -1056,29 +1093,37 @@
       ]
      },
      {
-      "k": "rows",
-      "title": "LAYOFFS IN NVIDIA'S HISTORY",
-      "rows": [
+      "k": "m",
+      "y": 350,
+      "at": 0.1,
+      "text": "LAYOFFS IN NVIDIA'S HISTORY",
+      "s": 30,
+      "cx": true
+     },
+     {
+      "k": "timeline",
+      "y": 420,
+      "w": 1300,
+      "at": 0.1,
+      "items": [
        {
-        "k": "1996",
-        "v": "more than half the company"
+        "y": "1996",
+        "label": "more than half the company",
+        "at": 0.3
        },
        {
-        "k": "2008",
-        "v": "about 360 jobs, 6.5% of staff",
+        "y": "2008",
+        "label": "about 360 jobs",
+        "sub": "6.5% of staff",
         "at": "lays",
-        "c": "amber"
+        "hi": true
        }
       ],
-      "at": 0.1,
-      "x": 310,
-      "y": 400,
-      "w": 1300,
-      "s": 52
+      "x": 310
      },
      {
       "k": "t",
-      "y": 760,
+      "y": 820,
       "at": "few",
       "text": "one of the very few times",
       "s": 44,
@@ -1118,8 +1163,8 @@
      92.702
     ],
     [
-     "ui",
-     90.792
+     "tick",
+     90.992
     ],
     [
      "tick",

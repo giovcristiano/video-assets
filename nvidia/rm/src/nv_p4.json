@@ -995,25 +995,65 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "TO REPEAT THE RESULT, A LAB NEEDS",
-      "rows": [
+      "k": "m",
+      "y": 170,
+      "at": "lab",
+      "text": "TO REPEAT THE RESULT, A LAB NEEDS",
+      "s": 30,
+      "x": 160
+     },
+     {
+      "k": "t",
+      "y": 270,
+      "at": "cards",
+      "text": "[[1]]",
+      "s": 150,
+      "wt": 850,
+      "x": 160
+     },
+     {
+      "k": "photo",
+      "src": "gtx580_die",
+      "y": 250,
+      "w": 440,
+      "h": 290,
+      "x": 300,
+      "credit": "Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "cap": "Nvidia cards",
+      "capS": 36,
+      "at": "cards"
+     },
+     {
+      "k": "t",
+      "y": 680,
+      "at": "cuda",
+      "text": "[[2]]",
+      "s": 150,
+      "wt": 850,
+      "x": 160
+     },
+     {
+      "k": "shot",
+      "src": "nv_cuda_page",
+      "y": 690,
+      "w": 880,
+      "x": 300,
+      "hl": [
        {
-        "k": "1",
-        "v": "[[Nvidia cards]]",
-        "at": "cards"
-       },
-       {
-        "k": "2",
-        "v": "[[CUDA]]",
-        "at": "cuda"
+        "b": [
+         42,
+         41,
+         555,
+         106
+        ],
+        "at": [
+         "cuda",
+         0.3
+        ]
        }
       ],
-      "at": "lab",
-      "x": 160,
-      "y": 330,
-      "w": 960,
-      "s": 60
+      "cap": "CUDA",
+      "at": "cuda"
      },
      {
       "k": "shot",
@@ -1053,16 +1093,16 @@
    ],
    "snd": [
     [
-     "ui",
-     97.711
+     "paper",
+     101.271
     ],
     [
-     "tick",
-     101.521
+     "paper",
+     102.521
     ],
     [
-     "tick",
-     102.821
+     "mark",
+     103.121
     ],
     [
      "paper",
@@ -1114,7 +1154,7 @@
      },
      {
       "k": "t",
-      "y": 440,
+      "y": 430,
       "at": "dgx",
       "text": "DGX-1",
       "s": 190,
@@ -1123,25 +1163,34 @@
       "x": 180
      },
      {
-      "k": "rows",
-      "title": "SUPERCOMPUTER IN A BOX",
-      "rows": [
-       {
-        "k": "Inside",
-        "v": "8 Nvidia chips",
-        "at": "eight"
-       },
-       {
-        "k": "List price",
-        "v": "[[$129,000]]",
-        "at": "price"
-       }
-      ],
+      "k": "m",
+      "y": 660,
       "at": "box",
-      "x": 1060,
-      "y": 440,
-      "w": 720,
-      "s": 44
+      "text": "A SUPERCOMPUTER IN A BOX",
+      "s": 30,
+      "x": 190
+     },
+     {
+      "k": "dies",
+      "y": 410,
+      "n": 8,
+      "per": 4,
+      "d": 100,
+      "g": 20,
+      "at": "eight",
+      "label": "[[8]] Nvidia chips inside",
+      "s": 40,
+      "x": 1010
+     },
+     {
+      "k": "tag",
+      "y": 740,
+      "w": 650,
+      "s": 100,
+      "at": "price",
+      "label": "LIST PRICE",
+      "price": "$129,000",
+      "x": 990
      }
     ],
     "seed": 66
@@ -1174,15 +1223,13 @@
      116.981
     ],
     [
-     "ui",
-     116.981
+     "ticks",
+     119.101,
+     8,
+     0.1
     ],
     [
-     "tick",
-     119.101
-    ],
-    [
-     "tick",
+     "paper",
      121.841
     ]
    ]
@@ -1193,34 +1240,44 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "THE FIRST DGX-1 \u00b7 HAND-DELIVERED BY HUANG \u00b7 SAN FRANCISCO",
+      "k": "parcel",
+      "y": 130,
+      "w": 1020,
+      "s": 40,
+      "at": 0.1,
+      "head": "DELIVERED BY HAND",
+      "no": "DGX-1 \u00b7 THE FIRST ONE",
       "rows": [
        {
-        "k": "To",
-        "v": "[[OpenAI]]",
+        "k": "FROM",
+        "v": "Jensen Huang",
+        "sub": "Nvidia",
+        "at": 0.3
+       },
+       {
+        "k": "TO",
+        "logo": "openai",
+        "v": "San Francisco",
+        "sub": "a young research lab",
         "at": "openai"
        },
        {
-        "k": "In the photo",
-        "v": "Elon Musk, co-founder",
+        "k": "IN THE PHOTO",
+        "v": "Elon Musk",
+        "sub": "one of its co-founders",
         "at": "musk"
        },
        {
-        "k": "One of its users",
+        "k": "ONE OF ITS USERS",
         "v": "Ilya Sutskever",
         "at": "ilya"
        }
       ],
-      "at": 0.1,
-      "x": 260,
-      "y": 280,
-      "w": 1400,
-      "s": 56
+      "x": 450
      },
      {
       "k": "t",
-      "y": 790,
+      "y": 830,
       "at": "paper",
       "text": "one of the three names on the Toronto paper",
       "s": 44,
@@ -1228,7 +1285,8 @@
       "cx": true
      }
     ],
-    "seed": 67
+    "seed": 67,
+    "src": "The delivery label is an illustration."
    },
    "start": 125.141,
    "dur": 14.39,
@@ -1252,8 +1310,12 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      125.241
+    ],
+    [
+     "tick",
+     125.441
     ],
     [
      "tick",

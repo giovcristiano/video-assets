@@ -218,13 +218,12 @@
       ]
      },
      {
-      "k": "t",
-      "y": 200,
+      "k": "logo",
+      "y": 130,
+      "name": "tsmc",
+      "h": 220,
       "at": "tsmc",
-      "text": "TSMC",
-      "s": 150,
-      "wt": 900,
-      "x": 1260
+      "x": 1262
      },
      {
       "k": "m",
@@ -276,6 +275,10 @@
     [
      "paper",
      32.094
+    ],
+    [
+     "pop",
+     36.814
     ],
     [
      "ui",
@@ -460,10 +463,10 @@
       "y": 220,
       "w": 420,
       "at": "meet",
-      "ini": "MC",
       "name": "Morris Chang",
       "role": "founder of TSMC",
       "size": 220,
+      "ini": "MC",
       "x": 600
      },
      {
@@ -573,30 +576,60 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "NVIDIA AMONG TSMC'S CUSTOMERS",
-      "rows": [
-       {
-        "k": "Within two to three years",
-        "v": "top five",
-        "at": "five"
-       },
-       {
-        "k": "2023, one estimate",
-        "v": "pays TSMC [[$7.7B]]",
-        "at": "pays"
-       }
+      "k": "rank",
+      "y": 70,
+      "w": 760,
+      "rh": 72,
+      "n": 5,
+      "at": 0.1,
+      "title": "TSMC'S CUSTOMERS, RANKED",
+      "logo": "nvidia",
+      "keys": [
+       [
+        "five",
+        5
+       ],
+       [
+        "largest",
+        1
+       ]
       ],
-      "at": "five",
-      "x": 210,
-      "y": 120,
-      "w": 1500,
-      "s": 46
+      "x": 150
+     },
+     {
+      "k": "logo",
+      "y": 90,
+      "name": "tsmc",
+      "h": 136,
+      "at": 0.2,
+      "x": 1010
+     },
+     {
+      "k": "m",
+      "y": 100,
+      "at": [
+       "pays",
+       -0.4
+      ],
+      "text": "2023 \u00b7 BY ONE ANALYST'S ESTIMATE\nNVIDIA PAYS TSMC",
+      "s": 26,
+      "x": 1190
+     },
+     {
+      "k": "num",
+      "y": 190,
+      "at": "pays",
+      "to": 7.7,
+      "unit": "B",
+      "s": 210,
+      "dec": 1,
+      "dur": 0.9,
+      "x": 1180
      },
      {
       "k": "shot",
       "src": "eweek_tsmc",
-      "y": 470,
+      "y": 600,
       "w": 1500,
       "x": 210,
       "hl": [],
@@ -612,9 +645,9 @@
       "who": "Jensen Huang",
       "at": "largest",
       "x": 220,
-      "y": 700,
+      "y": 790,
       "w": 1480,
-      "s": 50,
+      "s": 46,
       "photo": "jensen1_av"
      }
     ],
@@ -643,15 +676,28 @@
    "snd": [
     [
      "ui",
+     83.054
+    ],
+    [
+     "whoosh1",
      86.284
     ],
     [
-     "tick",
-     86.284
+     "whoosh1",
+     104.173
     ],
     [
-     "tick",
-     92.601
+     "pop",
+     83.154
+    ],
+    [
+     "roll",
+     92.601,
+     93.501
+    ],
+    [
+     "land",
+     93.501
     ],
     [
      "paper",

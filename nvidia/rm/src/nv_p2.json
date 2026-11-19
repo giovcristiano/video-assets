@@ -229,7 +229,7 @@
      {
       "k": "shot",
       "src": "s1_nv1",
-      "y": 110,
+      "y": 90,
       "w": 1560,
       "x": 180,
       "hl": [
@@ -256,26 +256,74 @@
       "at": 0.1
      },
      {
-      "k": "rows",
-      "title": "DIRECT3D \u00b7 MICROSOFT'S GRAPHICS STANDARD FOR WINDOWS",
-      "rows": [
+      "k": "logo",
+      "y": 480,
+      "name": "microsoft",
+      "h": 100,
+      "at": "ms",
+      "x": 180
+     },
+     {
+      "k": "m",
+      "y": 620,
+      "at": "d3d",
+      "text": "DIRECT3D\nITS GRAPHICS STANDARD\nFOR WINDOWS",
+      "s": 28,
+      "x": 186
+     },
+     {
+      "k": "shapes",
+      "y": 450,
+      "d": 250,
+      "gap": 260,
+      "s": 38,
+      "items": [
        {
-        "k": "Triangles",
-        "v": "[[supported]]",
+        "pts": [
+         [
+          0.5,
+          0.04
+         ],
+         [
+          0.98,
+          0.96
+         ],
+         [
+          0.02,
+          0.96
+         ]
+        ],
+        "ok": true,
+        "label": "Triangles",
+        "note": "SUPPORTED",
         "at": "tri"
        },
        {
-        "k": "Four-sided surfaces",
-        "v": "not supported",
-        "at": "only",
-        "c": "red"
+        "pts": [
+         [
+          0.1,
+          0.12
+         ],
+         [
+          0.94,
+          0.04
+         ],
+         [
+          0.9,
+          0.94
+         ],
+         [
+          0.04,
+          0.84
+         ]
+        ],
+        "ok": false,
+        "label": "Four-sided surfaces",
+        "note": "NOT SUPPORTED",
+        "at": "only"
        }
       ],
-      "at": "tri",
-      "x": 310,
-      "y": 520,
-      "w": 1300,
-      "s": 52
+      "x": 820
      }
     ],
     "seed": 20
@@ -308,15 +356,15 @@
      31.049
     ],
     [
-     "ui",
+     "pop",
+     27.979
+    ],
+    [
+     "pop",
      32.529
     ],
     [
-     "tick",
-     32.529
-    ],
-    [
-     "tick",
+     "pop",
      34.309
     ]
    ]
@@ -416,30 +464,38 @@
       ]
      },
      {
-      "k": "rows",
-      "title": "SEGA DREAMCAST \u00b7 GRAPHICS CHIP",
-      "rows": [
+      "k": "logo",
+      "y": 90,
+      "name": "sega",
+      "h": 96,
+      "at": "sega",
+      "x": 940
+     },
+     {
+      "k": "chain",
+      "y": 240,
+      "w": 870,
+      "s": 34,
+      "items": [
        {
-        "k": "The contract",
-        "v": "Nvidia",
-        "at": "contract"
+        "k": "THE CONTRACT",
+        "text": "[[Nvidia]] builds the graphics chip",
+        "at": "contract",
+        "c": "green"
        },
        {
-        "k": "About a year later",
-        "v": "[[another supplier]]",
-        "at": "another"
+        "k": "ABOUT A YEAR LATER",
+        "text": "Sega picks another supplier",
+        "at": "another",
+        "c": "red"
        }
       ],
-      "at": "contract",
-      "x": 940,
-      "y": 160,
-      "w": 840,
-      "s": 44
+      "x": 940
      },
      {
       "k": "shot",
       "src": "s1_riva",
-      "y": 760,
+      "y": 715,
       "w": 1400,
       "x": 260,
       "hl": [
@@ -485,8 +541,8 @@
      43.979
     ],
     [
-     "ui",
-     42.839
+     "pop",
+     44.729
     ],
     [
      "tick",
@@ -516,11 +572,19 @@
       "y": 300,
       "w": 620,
       "at": "pres",
-      "ini": "SI",
       "name": "Shoichiro Irimajiri",
       "role": "President of Sega",
       "size": 220,
+      "ini": "SI",
       "x": 170
+     },
+     {
+      "k": "logo",
+      "y": 660,
+      "name": "sega",
+      "h": 80,
+      "at": "pres",
+      "x": 395
      },
      {
       "k": "m",
@@ -597,6 +661,10 @@
     "p2_07"
    ],
    "snd": [
+    [
+     "pop",
+     54.959
+    ],
     [
      "pop",
      54.959
@@ -1354,20 +1422,30 @@
       "at": 0.1
      },
      {
-      "k": "rows",
-      "title": "MICROSOFT'S FIRST CONSOLE",
-      "rows": [
+      "k": "rail",
+      "y": 150,
+      "w": 620,
+      "s": 40,
+      "rh": 190,
+      "lw": 96,
+      "mh": 86,
+      "items": [
        {
-        "k": "Graphics hardware",
-        "v": "[[Nvidia]]",
+        "logo": "microsoft",
+        "word": false,
+        "head": "Microsoft",
+        "sub": "its first console",
+        "at": 0.4
+       },
+       {
+        "logo": "nvidia",
+        "word": false,
+        "head": "picks [[Nvidia]]",
+        "sub": "for the graphics hardware",
         "at": "picks"
        }
       ],
-      "at": "picks",
-      "x": 1200,
-      "y": 200,
-      "w": 600,
-      "s": 40
+      "x": 1200
      },
      {
       "k": "m",
@@ -1415,8 +1493,8 @@
      126.604
     ],
     [
-     "ui",
-     127.294
+     "tick",
+     127.004
     ],
     [
      "tick",
@@ -1497,26 +1575,24 @@
    "props": {
     "els": [
      {
-      "k": "rows",
-      "title": "S&P 500 \u00b7 2001",
-      "rows": [
-       {
-        "k": "Joins the index",
-        "v": "[[Nvidia]]",
-        "at": "joins"
-       },
-       {
-        "k": "Leaves the index",
-        "v": "Enron",
-        "at": "enron",
-        "c": "red"
-       }
-      ],
+      "k": "swap",
+      "y": 260,
+      "w": 1500,
+      "n": 6,
+      "h": 176,
+      "title": "S&P 500",
+      "tag": "2001",
       "at": "y01",
-      "x": 360,
-      "y": 360,
-      "w": 1200,
-      "s": 60
+      "join": {
+       "name": "Nvidia",
+       "logo": "nvidia",
+       "at": "joins"
+      },
+      "leave": {
+       "name": "Enron",
+       "at": "enron"
+      },
+      "x": 210
      }
     ],
     "seed": 33
@@ -1541,12 +1617,16 @@
      141.829
     ],
     [
-     "tick",
+     "pop",
      143.379
     ],
     [
-     "tick",
+     "whoosh1",
      147.279
+    ],
+    [
+     "land",
+     148.179
     ]
    ]
   },
@@ -1570,12 +1650,20 @@
       ]
      },
      {
+      "k": "logo",
+      "y": 786,
+      "name": "sony",
+      "h": 88,
+      "at": "sony",
+      "x": 330
+     },
+     {
       "k": "t",
       "y": 800,
       "at": "ps",
       "text": "[[2004]] \u00b7 Sony brings Nvidia in for the graphics chip",
       "s": 50,
-      "cx": true
+      "x": 490
      }
     ],
     "seed": 34
@@ -1596,6 +1684,10 @@
     [
      "paper",
      150.119
+    ],
+    [
+     "pop",
+     150.669
     ]
    ]
   },
