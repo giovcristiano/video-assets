@@ -1,7 +1,7 @@
 # Nvidia: the script
 
 Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHECK must be re-verified on the day of the final render.
-**282 lines, 4793 words, 27606 characters. About 36 minutes with this narrator.**
+**282 lines, 4787 words, 27577 characters. About 36 minutes with this narrator.**
 
 ## Cold open  (113 words, about 0.8 min)
 
@@ -43,7 +43,7 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p1_21` Of those seventy startups, only two will survive.  _[S1]_
 - `p1_22` And for most of the 1990s, nobody would have bet on this one.
 
-## Part 2: Thirty Days  (382 words, about 2.9 min)
+## Part 2: Thirty Days  (380 words, about 2.8 min)
 
 *Chapter card, typed as a question:* **What do you do with one month of money left?**
 
@@ -61,12 +61,12 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p2_12` The company survives. But Huang never lets it forget how close it came.
 - `p2_13` For the next three decades, he keeps repeating the same line. Our company is thirty days from going out of business.  _[S10 S33]_
 - `p2_14` On January 22nd, 1999, Nvidia goes public.  _[S1]_
-- `p2_15` Later that year it releases the GeForce 256, and sells it with a term it wants the world to learn. The G-P-U. The graphics processing unit.  _[S1]_
+- `p2_15` Later that year it releases the GeForce 256, and sells it with a term it wants the world to learn. The GPU. The graphics processing unit.  _[S1]_
 - `p2_16` Microsoft picks Nvidia to build the graphics hardware for its first console, the Xbox. The deal comes with a two hundred million dollar advance.  _[S1]_
 - `p2_17` In December 2000, it agrees to buy the assets of its old rival, 3dfx.  _[S1]_
-- `p2_18` In 2004, Sony brings Nvidia in to help design the graphics chip for the PlayStation 3.  _[S1]_
-- `p2_19` And in 2001, Nvidia joins the S&P 500. The company it replaces... is Enron.  _[S1]_
-- `p2_20` Of the seventy or so startups that set out to build graphics chips, two are left standing. Nvidia, and a Canadian company called ATI.  _[S1]_
+- `p2_18` In 2001, Nvidia joins the S&P 500. The company it replaces... is Enron.  _[S1]_
+- `p2_19` In 2004, Sony brings Nvidia in to help design the graphics chip for the PlayStation 3.  _[S1]_
+- `p2_20` Of the seventy or so startups that set out to build graphics chips, two are left standing. Nvidia, and a company called ATI.  _[S1]_
 - `p2_21` Nvidia has won the graphics war. So Huang goes looking for a bigger one.
 
 ## Part 3: The Bet Nobody Wanted  (345 words, about 2.6 min)
@@ -110,7 +110,7 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p4_11` That's not a win. That's a different sport.
 - `p4_12` Before that paper, almost no leading research in computer vision used neural networks. Afterwards, almost all of it did.  _[S26]_
 - `p4_13` Google buys the three researchers' company.  _[S26]_
-- `p4_14` Hinton would later joke that Ilya had the idea, Alex made it work... and he got the Nobel Prize.  _[S26]_
+- `p4_14` Hinton would later joke that Ilya had the idea, Alex made it work... and Hinton got the Nobel Prize.  _[S26]_
 - `p4_15` And every lab that wants to copy them needs the same two things. Nvidia cards, and CUDA.
 - `p4_16` So Nvidia starts building machines designed for exactly this.  _[S17]_
 - `p4_17` In August 2016, Huang personally delivers the first one to a small office in San Francisco. It's called the DGX-1. A supercomputer in a box, with eight Nvidia chips inside, and a list price of $129,000.  _[S17]_
@@ -137,7 +137,7 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p5_11` In February 2022, Nvidia walks away, and writes off $1.35 billion.  _[S1 S30]_
 - `p5_12` And then the floor gives way again. Crypto crashes a second time, and gamers stop buying.  _[S24 S29]_
 - `p5_13` In August 2022, Nvidia reports that gaming revenue has dropped by a third in a year, and takes $1.32 billion of charges, mostly for chips it can't sell.  _[S29]_
-- `p5_14` In October, the United States bans it from selling its most advanced AI chips to China. Remember that. It comes back.  _[S18]_
+- `p5_14` In October, the United States blocks it from selling its most advanced AI chips to China. Remember that. It comes back.  _[S18]_
 - `p5_15` By the end of 2022, Nvidia is worth $359 billion. It has lost more than half its value from the peak.  _[S38]_
 - `p5_16` Thirty years in, it looks like a company that keeps catching waves... and keeps getting dumped by them.
 - `p5_17` But a few weeks earlier, in November, a research lab in San Francisco had put a chatbot on the internet.  _[S39]_
@@ -194,19 +194,19 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p7_15` Nvidia's answer is a seven-page memo to Wall Street analysts.  _[S32]_
 - `p7_16` Its position: it doesn't rely on lending to customers to grow. Its customers pay within fifty-three days. And, in its words, Nvidia does not resemble historical accounting frauds.  _[S32]_
 - `p7_17` That same month, SoftBank, one of the biggest technology investors in the world, sells its entire Nvidia stake.  _[S1]_
-- `p7_18` In early 2026, the Wall Street Journal reports that people inside Nvidia have doubts about the OpenAI deal. Huang calls the report nonsense.  _[S19]_
-- `p7_19` And Nvidia's customers have noticed how much they're paying. Some of them start looking for an exit.  _[S19 S43]_
-- `p7_20` OpenAI signs chip deals with AMD, with Broadcom, and with a startup called Cerebras.  _[S19]_
-- `p7_21` In November 2025, The Information reports that Meta is in talks to use Google's own AI chips. Nvidia's shares dip.  _[S43]_
-- `p7_22` Nvidia's response, posted on X: Nvidia is a generation ahead of the industry.  _[S43]_
-- `p7_23` A month later, it agrees to pay twenty billion dollars to license the technology of a chip startup called Groq... and hire its chief executive.  _[S1 S19]_
+- `p7_18` And Nvidia's customers have noticed how much they're paying. Some of them start looking for an exit.  _[S19 S43]_
+- `p7_19` OpenAI signs chip deals with AMD, with Broadcom, and with a startup called Cerebras.  _[S19]_
+- `p7_20` In November 2025, The Information reports that Meta is in talks to use Google's own AI chips. Nvidia's shares dip.  _[S43]_
+- `p7_21` Nvidia's response, posted on X: Nvidia is a generation ahead of the industry.  _[S43]_
+- `p7_22` A month later, it agrees to pay twenty billion dollars to license the technology of a chip startup called Groq... and hire its chief executive.  _[S1 S19]_
+- `p7_23` In early 2026, the Wall Street Journal reports that people inside Nvidia have doubts about the OpenAI deal. Huang calls the report nonsense.  _[S19]_
 - `p7_24` And the numbers keep climbing. In March 2026, Huang says Nvidia expects a trillion dollars of orders for its two newest generations of chips.  _[S11]_
 - `p7_25` On October 6th, 2026, Nvidia closes at the highest price in its history. The company is worth about $5.78 trillion.  _[S20]_
 - `p7_26` Then it starts to slide. Investors are getting nervous about the debt being used to build AI data centres. By early November, the stock has lost about a fifth of its value.  _[S21]_
 - `p7_27` And that's before the news this video opened with.  _[S21]_
 - `p7_28` To understand why that news hit so hard, you need to know two things about how Nvidia is built.
 
-## Part 8: The Jensen Way  (404 words, about 3.0 min)
+## Part 8: The Jensen Way  (399 words, about 3.0 min)
 
 *Chapter card, typed as a question:* **How do you run a five-trillion-dollar company like a startup?**
 
@@ -226,7 +226,7 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p8_14` And the other two men from the Denny's booth? Curtis Priem was Nvidia's chief technical officer for about a decade. He retired in 2003. By 2006, he had sold every share he owned.  _[S42]_
 - `p8_15` At the IPO, Priem held 12.8 percent of the company. In 2023, Forbes worked out that if he'd kept it, it would have been worth about seventy billion dollars.  _[S42]_
 - `p8_16` He has given $275 million to his old university instead.  _[S42]_
-- `p8_17` Huang never left. And he never sold out.  _[S8 S10]_
+- `p8_17` Huang never left.  _[S8 S10]_
 - `p8_18` By 2026, Forbes puts his fortune above two hundred billion dollars. He owns about 3.6 percent of the company, more than any other individual.  _[S10 S8]_
 - `p8_19` But read the fine print. In its own annual report, Nvidia tells investors it is, quote, highly dependent on the services of our long-standing executive team.  _[S20]_
 - `p8_20` And in its list of things that could go wrong, it names one more. Failure to ensure effective succession planning.  _[S20]_
@@ -301,7 +301,7 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p10_33` China's foreign ministry calls the report groundless speculation.  _[S18]_
 - `p10_34` Ten days later, it stops being a story about chips.  _[S8]_
 
-## Part 11: The Week  (612 words, about 4.6 min)
+## Part 11: The Week  (613 words, about 4.6 min)
 
 *Chapter card, typed as a question:* **What is Nvidia without Jensen Huang?**
 
@@ -339,7 +339,7 @@ Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHE
 - `p11_32` And the business? The business just had the best three months in its history.  _[S5]_
 - `p11_33` For thirty-three years, Jensen Huang told his employees that Nvidia was thirty days from the end.  _[S10 S33]_
 - `p11_34` He was wrong about the company. It never did run out of money.
-- `p11_35` But from the first report in the New York Times to his resignation... took thirteen days.  _[S18 S3: 29 Oct -> 11 Nov]_
+- `p11_35` But from the first report in the New York Times to his resignation... it took thirteen days.  _[S18 S3: 29 Oct -> 11 Nov]_
 - `p11_36` Whether Nvidia is the same company without him... nobody knows yet.
 
 ## Outro  (21 words, about 0.2 min)
