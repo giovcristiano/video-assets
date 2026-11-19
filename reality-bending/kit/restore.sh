@@ -1,0 +1,11 @@
+#!/bin/bash
+# Puts the reality-bending kit where its scripts expect it (they use absolute paths under /home/claude).
+set -e
+HERE="$(cd "$(dirname "$0")" && pwd)"
+mkdir -p /home/claude/build /home/claude/fonts /home/claude/br /home/claude/mw
+cp -rn "$HERE/build/." /home/claude/build/
+cp -n "$HERE/fonts/"* /home/claude/fonts/
+cp -rn "$HERE/br/." /home/claude/br/
+cp -rn "$HERE/mw/." /home/claude/mw/
+pip install playwright pocketsphinx soundfile scipy numpy pillow --break-system-packages -q
+echo "restored. Chrome is expected at /usr/bin/google-chrome (the render scripts launch it through Playwright)."
