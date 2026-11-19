@@ -22,13 +22,13 @@ export const Cam3 = ({t, dur, rx = [0, 0], ry = [0, 0], z = [0, 0], x = [0, 0], 
   return <AbsoluteFill style={{perspective: persp, perspectiveOrigin: origin, ...style}}><AbsoluteFill style={{transformStyle: 'preserve-3d', transform: `translate3d(${L(x)}px, ${L(y)}px, ${L(z)}px) rotateX(${L(rx)}deg) rotateY(${L(ry)}deg) scale(${L(s)})`}}>{children}</AbsoluteFill></AbsoluteFill>; };
 
 // a real capture (page, filing, post) as a card; marker highlights are given in the image's own pixels and sweep left to right
-export const Shot = ({src, iw, ih, w, t = 0, hl = [], radius = 12, cap, capAt = 0, style, ext = 'png', crop, top = 0, at = 0}) => { const sc = w / iw; const vh = (crop || ih - top) * sc; const k = eo5(seg(t, at, at + .5));
+export const Shot = ({src, iw, ih, w, t = 0, hl = [], radius = 12, cap, capAt = 0, style, ext = 'png', crop, top = 0, at = 0, dark}) => { const sc = w / iw; const vh = (crop || ih - top) * sc; const k = eo5(seg(t, at, at + .5));
   if (t < at) return null;
   return <div style={{width: w, opacity: clamp(k * 1.6), transform: `translateY(${(1 - k) * 46}px)`, ...style}}>
-    <div style={{width: w, height: vh, position: 'relative', borderRadius: radius, overflow: 'hidden', background: '#fff', boxShadow: '0 50px 120px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.08)'}}>
+    <div style={{width: w, height: vh, position: 'relative', borderRadius: radius, overflow: 'hidden', background: dark ? '#14161b' : '#fff', boxShadow: '0 50px 120px rgba(0,0,0,.75), 0 0 0 1px rgba(255,255,255,.12)'}}>
       <Img src={staticFile(`a/shots/${src}.${ext}`)} style={{width: w, height: ih * sc, display: 'block', marginTop: -top * sc}}/>
       {hl.map((q, i) => { const kk = eo(seg(t, q.at, q.at + (q.d || .45)));
-        return kk > 0 ? <div key={i} style={{position: 'absolute', left: q.x * sc - 5, top: (q.y - top) * sc - 3, width: (q.w * sc + 10) * kk, height: q.h * sc + 6, background: q.c || 'rgba(118,185,0,.46)', mixBlendMode: 'multiply', borderRadius: 3}}/> : null; })}
+        return kk > 0 ? <div key={i} style={{position: 'absolute', left: q.x * sc - 5, top: (q.y - top) * sc - 3, width: (q.w * sc + 10) * kk, height: q.h * sc + 6, background: q.c || (dark ? 'rgba(118,185,0,.42)' : 'rgba(118,185,0,.46)'), mixBlendMode: dark ? 'screen' : 'multiply', borderRadius: 3}}/> : null; })}
     </div>
     {cap && <div style={{marginTop: 18, ...fadeIn(t, Math.max(at + .3, capAt))}}><T s={26} c={'#9ba194'} w={500}>{cap}</T></div>}
   </div>; };

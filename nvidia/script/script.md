@@ -1,20 +1,21 @@
 # Nvidia: the script
 
 Every line is tagged with its sources in `facts.md`. Lines marked RENDER-DAY CHECK must be re-verified on the day of the final render.
-**282 lines, 4787 words, 27577 characters. About 36 minutes with this narrator.**
+**283 lines, 4820 words, 27757 characters. About 36 minutes with this narrator.**
 
-## Cold open  (113 words, about 0.8 min)
+## Cold open  (146 words, about 1.1 min)
 
-- `co1` November 12th, 2026.  _[S4]_
-- `co2` Nvidia, the first company in history to be worth five trillion dollars, puts out a short statement.  _[S1 S4]_
-- `co3` Jensen Huang, the man who started it in a diner booth and ran it for thirty-three years, has resigned.  _[S1 S3 S4]_
-- `co4` Effective immediately.  _[S3]_
-- `co5` The statement doesn't say why.  _[S3 S4]_
-- `co6` When the market opens, the stock is thirteen percent lower than where it closed.  _[S8: 173.73 -> 151.00]_
-- `co7` And here's the strange part.
-- `co8` Five days later, that same company reports the biggest quarter in its history. $115.8 billion of revenue, in three months.  _[S5 S12 S20]_
-- `co9` This is the story of Nvidia.
-- `co10` The company that always believed it was thirty days from going out of business... and became the most valuable company on Earth.  _[S10 S1]_
+- `co1` For thirty-three years, one man told his employees the same thing.  _[S10 S33]_
+- `co2` Our company is thirty days from going out of business.  _[S10 S33]_
+- `co3` It was true in 1997, when Nvidia had one month of payroll left in the bank.  _[S1 S10]_
+- `co4` He was still saying it in December 2025... weeks after Nvidia became the first company in history worth five trillion dollars.  _[S33 S1]_
+- `co5` Then, in November 2026, time did run out.  _[S3]_
+- `co6` Not for Nvidia. For him.  _[S3 S5]_
+- `co7` On November 12th, the company announced that Jensen Huang had resigned. Effective immediately.  _[S3 S4]_
+- `co8` The statement didn't say why. The stock opened thirteen percent lower.  _[S3 S4 S8: 173.73 -> 151.00]_
+- `co9` And here's the strange part. Five days later, that same company reported the biggest quarter in its history. $115.8 billion of revenue, in three months.  _[S5 S12 S20]_
+- `co10` This is the story of Nvidia.
+- `co11` How a dishwasher from Denny's built the most valuable company on Earth... and was out of it in thirteen days.  _[S10 S1 S18: 29 Oct -> 11 Nov]_
 
 ## Part 1: The Booth  (346 words, about 2.6 min)
 

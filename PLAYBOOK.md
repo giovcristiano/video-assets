@@ -38,7 +38,8 @@ Nothing goes into the script unless it sits in a fact file (`facts.md`) with a s
 ### 2. Script
 
 - **Length:** about 135 spoken words per finished minute with this narrator. 35 minutes is roughly 4,700 words.
-- **Shape:** a cold open under a minute (the single most dramatic moment: a date, a number, the question, the title), then 9 to 11 named chapters of 2 to 6 minutes ("The Walkout", "The Crypto King"), then a short outro.
+- **Shape:** a cold open under a minute built on a really strong hook, then the title, then 9 to 11 named chapters of 2 to 6 minutes ("The Walkout", "The Crypto King"), then a short outro.
+- **The hook changes every video.** The first film opened on a date. Gio does not want that as a formula: "don't make every hook just the date, switch the hook up to a REALLY STRONG hook." Find the one contradiction or image only this company has and open on that.
 - **One sentence, one idea, one scene.** Each line becomes a designed scene of 4 to 12 seconds, so write short lines and give each an id (`co1`, `p3_07`). Picture and sound are both keyed to those ids.
 - **Every chapter card is a different question** typed into the company's own interface. Never "What is Part 3 called?".
 - **Drama comes from structure**, not adjectives: a held pause before the punchline, a turn at the end of each chapter that pulls into the next, a concrete picture for every technical idea.
@@ -78,6 +79,8 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 ### 6. Scenes
 
 - 1920x1080, 30 fps. Long designed scenes, always moving: the camera drifts or dollies in gentle 3D through every scene, and nothing sits still.
+- **Lots of animation, and the company's own.** Clean cards, tables and big numbers are the frame, not the film ("I want LOTS of animations like that, animations SPECIFIC to the company"). Build bespoke animated scenes out of what the company actually makes and does. A scene that would work unchanged for another company is too generic.
+- **Lots of real pictures.** Product and place photos from the company's own press pages and openly licensed archives, every credit logged. People's photos still come from Gio.
 - Elements enter on the word that names them (cue-driven timing, not eyeballed).
 - Transitions are short and make sense. Chapter end cards last about a second. No section with "a cut every 2 seconds".
 - **Text on screen only where it carries information**, in the order it is said, never squashed, never near the frame edge. No big keyword lifted from the narration ("scared", "the crazy part"). Keep any line under about 1,700 px wide.

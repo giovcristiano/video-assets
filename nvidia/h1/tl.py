@@ -89,6 +89,7 @@ def build(SCENES, name, quiet=False):
             if isinstance(when, tuple): when, off = when
             tt = (cues[when] if isinstance(when, str) else float(when)) + off
             def res(a):
+                if isinstance(a, str) and a.startswith('+'): return round(start + float(a[1:]), 3)     # '+3.2' = 3.2 s into this scene
                 if isinstance(a, str) and a.startswith('@'):
                     nm, _, o = a[1:].partition('+'); return round(start + cues[nm] + (float(o) if o else 0), 3)
                 return a

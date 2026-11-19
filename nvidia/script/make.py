@@ -12,16 +12,17 @@ def part(n, title, q, lines, prefix=None):
         S.append(dict(part=n, title=title, id=f'{prefix}{i}' if prefix else f'p{n}_{i:02d}', text=t, src=src))
 
 part(0, 'Cold open', '', [
- ("November 12th, 2026.", 'S4'),
- ("Nvidia, the first company in history to be worth five trillion dollars, puts out a short statement.", 'S1 S4'),
- ("Jensen Huang, the man who started it in a diner booth and ran it for thirty-three years, has resigned.", 'S1 S3 S4'),
- ("Effective immediately.", 'S3'),
- ("The statement doesn't say why.", 'S3 S4'),
- ("When the market opens, the stock is thirteen percent lower than where it closed.", 'S8: 173.73 -> 151.00'),
- ("And here's the strange part.", ''),
- ("Five days later, that same company reports the biggest quarter in its history. $115.8 billion of revenue, in three months.", 'S5 S12 S20'),
+ ("For thirty-three years, one man told his employees the same thing.", 'S10 S33'),
+ ("Our company is thirty days from going out of business.", 'S10 S33'),
+ ("It was true in 1997, when Nvidia had one month of payroll left in the bank.", 'S1 S10'),
+ ("He was still saying it in December 2025... weeks after Nvidia became the first company in history worth five trillion dollars.", 'S33 S1'),
+ ("Then, in November 2026, time did run out.", 'S3'),
+ ("Not for Nvidia. For him.", 'S3 S5'),
+ ("On November 12th, the company announced that Jensen Huang had resigned. Effective immediately.", 'S3 S4'),
+ ("The statement didn't say why. The stock opened thirteen percent lower.", 'S3 S4 S8: 173.73 -> 151.00'),
+ ("And here's the strange part. Five days later, that same company reported the biggest quarter in its history. $115.8 billion of revenue, in three months.", 'S5 S12 S20'),
  ("This is the story of Nvidia.", ''),
- ("The company that always believed it was thirty days from going out of business... and became the most valuable company on Earth.", 'S10 S1'),
+ ("How a dishwasher from Denny's built the most valuable company on Earth... and was out of it in thirteen days.", 'S10 S1 S18: 29 Oct -> 11 Nov'),
 ], prefix='co')
 
 part(1, 'The Booth', "Where do you start a chip company with no money?", [
