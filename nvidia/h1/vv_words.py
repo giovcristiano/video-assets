@@ -8,10 +8,12 @@ def _num(s): s = s.replace(',', ''); return float(s) if '.' in s else int(s)
 SPELL = {'ftx': 'f t x', 'ceo': 'c e o', 'ipo': 'i p o', 'ai': 'a i', 'pm': 'p m', 'phd': 'p h d', 'gpt': 'g p t', 'us': 'u s', 'pbc': 'p b c'}
 SPLIT = {'openai': 'open a i', "openai's": "open a i's", 'chatgpt': 'chat g p t', 'deepmind': 'deep mind', 'deepseek': 'deep seek', 'minimax': 'mini max', 'xai': 'x a i', 'pokémon': 'pokemon', 'nicolás': 'nicolas',
          "ai's": "a i's", 'saas': 'sass', 'nasdaq': 'nasdaq'}
+DEC = dict(zip('0123456789', 'hundreds tens twenties thirties forties fifties sixties seventies eighties nineties'.split()))
 def words(t):
     t = t.replace('’', "'").replace('U.S.', 'U S').replace('A-N-T', 'A N T').replace('…', ' ').replace('...', ' ')
     t = re.sub(r'(\d+):(\d\d)', lambda m: _n(int(m.group(1))) + (' oh ' + _n(int(m.group(2))) if m.group(2)[0] == '0' and m.group(2) != '00' else ' ' + _n(int(m.group(2)))), t)
     t = re.sub(r'\$(\d[\d,]*(?:\.\d+)?)\s*(million|billion|trillion)?', lambda m: _n(_num(m.group(1))) + (' ' + m.group(2) if m.group(2) else '') + ' dollars ', t)
+    t = re.sub(r'\b(1[5-9]|20)(\d)0s\b', lambda m: _n(int(m.group(1))) + ' ' + DEC[m.group(2)], t)      # the 1990s -> nineteen nineties
     t = re.sub(r'\b(\d+)(st|nd|rd|th)\b', lambda m: _n(int(m.group(1)), to='ordinal'), t)
     t = re.sub(r'\b(19|20)(\d\d)\b', lambda m: _n(int(m.group(0)), to='year'), t)
     t = re.sub(r'(\d[\d,]*(?:\.\d+)?)\s*%', lambda m: _n(_num(m.group(1))) + ' percent', t)
