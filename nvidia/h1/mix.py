@@ -10,11 +10,11 @@ cfg = CFG[int(PART)]; sil = []
 for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .5, .5)       # room tone, so nothing is ever digital silence
 if PART == '1':
     OBL = 'sb_beautiful_oblivion'
-    a, b = .4, st('title') + .3   # cold open: one sustained bed from the date to the results, thinning for "the strange part"
-    bed_auto(OBL, a, b, 40, level=-25.5, auto=[(a, -8), (st('statement'), -3), (st('statement', 'five'), 0), (st('effective'), -1), (st('nowhy'), -2), (st('open'), 0), (st('open', 'pct', .7), 2), (st('strange'), -6),
-                                              (st('quarter'), -3), (st('quarter', 'num', 1.7), 3), (b - 1.0, 1), (b, -26)], fin=1.5, fout=.6)
+    a, b = .4, st('title') + .3   # cold open: one sustained bed from the first line to the results, cut thin for "time did run out" and "the strange part"
+    bed_auto(OBL, a, b, 40, level=-25.5, auto=[(a, -8), (st('line'), -3), (st('y1997'), -2), (st('five', 'five'), 1), (st('runout'), -3), (st('runout', 'out', .2), -10), (st('him'), -8), (st('resigned'), -2), (st('nowhy', 'pct', .7), 1), (st('quarter'), -6),
+                                              (st('quarter', 'rep'), -3), (st('quarter', 'num', 1.7), 3), (b - 1.0, 1), (b, -26)], fin=1.5, fout=.6)
     hitT = st('title', 'nv'); a2, b2 = hitT - 1.6, st('black') + .6   # the track's own swell (269 s in) lands on the name
-    bed_auto(OBL, a2, b2, 269.2 - hitT, level=-24.5, auto=[(a2, -10), (hitT, 1), (st('thirty'), -2), (st('thirty', 'became') - .7, -6), (st('thirty', 'most'), 2), (b2 - .7, 0), (b2, -30)], fin=1.0, fout=.6)
+    bed_auto(OBL, a2, b2, 269.2 - hitT, level=-24.5, auto=[(a2, -10), (hitT, 1), (st('how'), -2), (st('how', 'out') - .7, -7), (st('how', 'thirteen', .5), 1), (b2 - .7, 0), (b2, -30)], fin=1.0, fout=.6)
 cn = f'part{PART}'
 if cn in SC: sil.append(card(cn, SC[cn]['props']['q'], cfg['title'], cfg['card'][0], cfg['card'][1]))
 for i, (track, s0, s1, off, lvl) in enumerate(cfg['beds']):

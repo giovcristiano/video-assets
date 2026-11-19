@@ -1,10 +1,12 @@
 // The board: one data-driven scene. Everything on screen is an element with a place and a cue (see h1/build.py, B(...)).
 // Times are a number (seconds into the scene), a cue name, or [cue name, offset].
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, hexA, rnd} from './lib.jsx';
 import {NV, T, Mono, abs, fadeUp, fadeIn, Stage, Cam3, Shot, Num, Cal, Avatar, Term, Hud, Ladder, Rule, WorldMap, MP} from './nvkit.jsx';
 import SHOTS from './shots.json';
+import {Mesh3D, Card3D, Chip3D, Racks3D} from './nv3d.jsx';
+import {Photo, Smi, Net, Tiles, Limit, Letter, Booth, Ring, HudNum, Phone} from './nvx.jsx';
 
 const COL = {green: NV.green, red: NV.red, dim: NV.dim, sub: NV.sub, text: NV.text, amber: NV.amber, blue: NV.blue, line: NV.line, panel: NV.panel2};
 const col = (v, d) => v ? (COL[v] || v) : d;
@@ -58,7 +60,9 @@ const Flow = ({t, c, e}) => { const N = Object.fromEntries(e.nodes.map(n => [n.i
     <svg width={1920} height={1080} style={{position: 'absolute'}}><defs>{['green', 'red', 'sub'].map(k => <marker key={k} id={`ah_${k}`} markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M0,0 L12,6 L0,12 z" fill={COL[k]}/></marker>)}</defs>
       {e.arrows.map((a, i) => { const at = A(c, a.at); if (t < at) return null; const k = eo(seg(t, at, at + (a.d || .7))); const p = N[a.a], q = N[a.b]; const x0 = p.x + bw / 2, y0 = p.y + bh / 2, x1 = q.x + bw / 2, y1 = q.y + bh / 2; const dx = x1 - x0, dy = y1 - y0, L = Math.hypot(dx, dy); const ux = dx / L, uy = dy / L;
         const pad = Math.min(Math.abs(bw / 2 / (ux || 1e-6)), Math.abs(bh / 2 / (uy || 1e-6))) + 14; const sx = x0 + ux * pad, sy = y0 + uy * pad, ex = x1 - ux * pad, ey = y1 - uy * pad; const b = a.bend || 0; const mx = (sx + ex) / 2 - uy * b, my = (sy + ey) / 2 + ux * b; const cn = a.c || 'green';
-        return <g key={i}><path d={`M${sx},${sy} Q${mx},${my} ${ex},${ey}`} fill="none" stroke={COL[cn]} strokeWidth={5} pathLength={1} strokeDasharray={`${k} 1`} markerEnd={k > .97 ? `url(#ah_${cn})` : undefined} strokeLinecap="round"/></g>; })}</svg>
+        return <g key={i}><path d={`M${sx},${sy} Q${mx},${my} ${ex},${ey}`} fill="none" stroke={COL[cn]} strokeWidth={5} pathLength={1} strokeDasharray={`${k} 1`} markerEnd={k > .97 ? `url(#ah_${cn})` : undefined} strokeLinecap="round"/>
+          {a.pulse && k >= 1 && [0, 1, 2].map(j => { const u = ((t - at) * (a.pv || .55) + j / 3) % 1; const px = (1 - u) * (1 - u) * sx + 2 * (1 - u) * u * mx + u * u * ex, py = (1 - u) * (1 - u) * sy + 2 * (1 - u) * u * my + u * u * ey;
+            return <g key={j} opacity={Math.sin(u * Math.PI)}><circle cx={px} cy={py} r={17} fill={NV.bg} stroke={COL[cn]} strokeWidth={3}/><text x={px} y={py + 8} textAnchor="middle" fontFamily="Archivo" fontWeight={800} fontSize={22} fill={COL[cn]}>$</text></g>; })}</g>; })}</svg>
     {e.arrows.map((a, i) => { if (!a.label) return null; const at = A(c, a.at); const p = N[a.a], q = N[a.b]; const b = a.bend || 0; const dx = q.x - p.x, dy = q.y - p.y, L = Math.hypot(dx, dy) || 1; const mx = (p.x + q.x) / 2 + bw / 2 + dy / L * b * .62, my = (p.y + q.y) / 2 + bh / 2 - dx / L * b * .62;
       return <div key={i} style={{position: 'absolute', left: mx - 200 + (a.lx || 0), top: my - 22 + (a.ly || 0), width: 400, textAlign: 'center', ...fadeIn(t, at + .35)}}><span style={{background: NV.bg, padding: '4px 12px', fontFamily: 'Archivo', fontWeight: 700, fontSize: a.s || 30, color: col(a.c, NV.green)}}>{a.label}</span></div>; })}
     {e.nodes.map((n, i) => { const at = A(c, n.at); if (t < at) return null; const k = eo5(seg(t, at, at + .4));
@@ -76,13 +80,20 @@ const Grid = ({t, c, e}) => { const cols = e.cols || 20, rows = e.rows || 8, cel
 const Quote = ({t, c, e}) => { const at = A(c, e.at); const s = e.s || 62; if (t < at) return null;
   return <div style={{width: e.w || 1300, display: 'flex', gap: 34, ...fadeUp(t, at, .5)}}><div style={{width: 8, background: e.para ? NV.dim : NV.green, borderRadius: 4, flexShrink: 0}}/>
     <div><T s={s} w={600} lh={1.22} st={100}>{e.para ? rich(e.text) : <>“{rich(e.text)}”</>}</T>
-      <div style={{marginTop: s * .45, display: 'flex', gap: 16, alignItems: 'center', ...fadeIn(t, at + .4)}}><T s={s * .46} c={NV.sub} w={600}>{e.who}</T>{e.where && <T s={s * .42} c={NV.dim}>· {e.where}</T>}{e.para && <Mono s={s * .34} c={NV.dim} style={{border: `1px solid ${NV.line}`, padding: '3px 10px', borderRadius: 6}}>paraphrased</Mono>}</div></div></div>; };
+      <div style={{marginTop: s * .5, display: 'flex', gap: 18, alignItems: 'center', ...fadeIn(t, at + .4)}}>
+        {e.photo && <div style={{width: s * 1.3, height: s * 1.3, borderRadius: '50%', overflow: 'hidden', border: `3px solid ${NV.green}`, flexShrink: 0}}><Img src={staticFile(`a/photos/${e.photo}.jpg`)} style={{width: s * 1.3, height: s * 1.3, objectFit: 'cover', objectPosition: '50% 30%'}}/></div>}
+        <T s={s * .5} c={NV.sub} w={600}>{e.who}</T>{e.where && <T s={s * .42} c={NV.dim}>· {e.where}</T>}{e.para && <Mono s={s * .34} c={NV.dim} style={{border: `1px solid ${NV.line}`, padding: '3px 10px', borderRadius: 6}}>paraphrased</Mono>}</div></div></div>; };
 
-// a line that draws itself. pts: [[x, v], ...] in data units
+// a line that draws itself. pts: [[x, v], ...] in data units. head: {pre, unit, dec} puts the running value at the tip
 const Chart = ({t, c, e}) => { const w = e.w || 1200, h = e.h || 460; const at = A(c, e.at); const k = eo(seg(t, at, at + (e.dur || 1.8))); const xs = e.pts.map(p => p[0]), vs = e.pts.map(p => p[1]); const x0 = Math.min(...xs), x1 = Math.max(...xs), v0 = e.min ?? Math.min(...vs), v1 = e.max ?? Math.max(...vs);
-  const X = x => (x - x0) / (x1 - x0) * w, Y = v => h - (v - v0) / (v1 - v0) * h; const d = e.pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(' ');
+  const X = x => (x - x0) / (x1 - x0) * w, Y = v => h - (v - v0) / (v1 - v0) * h; const d = e.pts.map((p, i) => `${i ? 'L' : 'M'}${X(p[0]).toFixed(1)},${Y(p[1]).toFixed(1)}`).join(' '); const cc = col(e.c, NV.green); const id = `cl${Math.round(w + h + e.pts.length * 7 + (e.x || 0))}`;
+  const hx = x0 + (x1 - x0) * k; let hv = vs[0]; for (let i = 0; i < e.pts.length - 1; i++) if (hx >= e.pts[i][0]) hv = lerp(e.pts[i][1], e.pts[i + 1][1], clamp((hx - e.pts[i][0]) / Math.max(1e-6, e.pts[i + 1][0] - e.pts[i][0])));
   return <div style={{width: w, height: h, position: 'relative', ...fadeIn(t, at - .2, .3)}}>
-    <svg width={w} height={h} style={{overflow: 'visible'}}><line x1={0} y1={h} x2={w} y2={h} stroke={NV.line} strokeWidth={2}/><path d={d} fill="none" stroke={col(e.c, NV.green)} strokeWidth={6} strokeLinejoin="round" strokeLinecap="round" pathLength={1} strokeDasharray={`${k} 1`}/></svg>
+    <svg width={w} height={h} style={{overflow: 'visible'}}><defs><clipPath id={id}><rect x={-10} y={-40} width={w * k + 10} height={h + 80}/></clipPath><linearGradient id={id + 'g'} x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor={cc} stopOpacity=".3"/><stop offset="1" stopColor={cc} stopOpacity="0"/></linearGradient></defs>
+      <line x1={0} y1={h} x2={w} y2={h} stroke={NV.line} strokeWidth={2}/>
+      <g clipPath={`url(#${id})`}>{e.area && <path d={`${d} L${w},${h} L0,${h} Z`} fill={`url(#${id}g)`}/>}<path d={d} fill="none" stroke={cc} strokeWidth={6} strokeLinejoin="round" strokeLinecap="round"/></g>
+      {e.head && t >= at && <circle cx={X(hx)} cy={Y(hv)} r={10} fill={cc}/>}</svg>
+    {e.head && t >= at && <div style={{position: 'absolute', left: X(hx) + (e.head.dx ?? 20), top: Y(hv) + (e.head.dy ?? -70)}}><T s={e.head.s || 50} w={800} style={{fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap', textShadow: '0 2px 20px #000'}}>{e.head.pre ?? '$'}{e.head.dec ? hv.toFixed(e.head.dec) : Math.round(hv)}<span style={{color: cc}}>{e.head.unit ?? 'B'}</span></T></div>}
     {(e.marks || []).map((m, i) => { const p = e.pts[m.i]; const ma = m.at != null ? A(c, m.at) : at + (X(p[0]) / w) * (e.dur || 1.8);
       return <div key={i} style={{position: 'absolute', left: X(p[0]) + (m.dx ?? -150), top: Y(p[1]) + (m.dy ?? -78), width: 300, textAlign: 'center', ...fadeIn(t, ma)}}><T s={m.s || 34} w={750} c={col(m.c, NV.text)}>{rich(m.label)}</T>{m.sub && <T s={22} c={NV.dim}>{m.sub}</T>}</div>; })}
   </div>; };
@@ -116,7 +127,7 @@ const KIND = {
   num: ({t, c, e}) => { const at = A(c, e.at); return <Num t={t} at={at} land={at + (e.dur ?? 1.3)} from={e.from ?? 0} to={e.to} dec={e.dec || 0} pre={e.pre ?? '$'} unit={e.unit ?? 'B'} s={e.s || 300} uc={col(e.uc, NV.green)} c={col(e.c, NV.text)} sep={e.sep !== false}/>; },
   t: ({t, c, e}) => <div style={{width: e.w, textAlign: e.align || (e.cx ? 'center' : 'left'), ...fadeUp(t, A(c, e.at), .45, e.dy ?? 18)}}><T s={e.s || 40} w={e.wt || 600} c={col(e.c, NV.text)} up={e.up} st={e.st || 100} lh={e.lh || 1.2} it={e.it}>{rich(e.text)}</T></div>,
   m: ({t, c, e}) => <div style={{width: e.w, textAlign: e.align || (e.cx ? 'center' : 'left'), ...fadeIn(t, A(c, e.at), .3)}}><Mono s={e.s || 30} w={e.wt || 500} c={col(e.c, NV.dim)} ls={e.ls ?? 1} style={{whiteSpace: 'pre-wrap'}}>{rich(e.text)}</Mono></div>,
-  avatar: ({t, c, e}) => <div style={{width: e.w, display: 'flex', justifyContent: 'center'}}><Avatar t={t} at={A(c, e.at)} ini={e.ini} name={e.name} role={e.role} size={e.size || 200} row={e.row} c={col(e.c, NV.green)}/></div>,
+  avatar: ({t, c, e}) => <div style={{width: e.w, display: 'flex', justifyContent: 'center'}}><Avatar t={t} at={A(c, e.at)} ini={e.ini} name={e.name} role={e.role} size={e.size || 200} row={e.row} c={col(e.c, NV.green)} photo={e.photo} pos={e.pos}/></div>,
   bar: ({t, c, e}) => { const at = A(c, e.at); const k = lerp(e.from ?? 0, e.to ?? 1, eo(seg(t, at, at + (e.dur || 1)))); return <div style={{width: e.w, height: e.h || 12, background: NV.panel2, borderRadius: (e.h || 12) / 2, ...fadeIn(t, at - .2, .2)}}><div style={{width: `${k * 100}%`, height: e.h || 12, background: col(e.c, NV.green), borderRadius: (e.h || 12) / 2}}/></div>; },
   rule: ({t, c, e}) => <Rule t={t} at={A(c, e.at)} w={e.w} h={e.h || 6} c={col(e.c, NV.green)}/>,
   cal: ({t, c, e}) => <Cal t={t} title={e.title} days={e.days} first={e.first} w={e.w || 760} at={A(c, e.at, -1)} hop={(e.hop || []).map(([d, a]) => [d, A(c, a)])} marks={Object.fromEntries(Object.entries(e.marks || {}).map(([d, m]) => [d, typeof m === 'object' && !Array.isArray(m) ? {...m, at: A(c, m.at)} : {at: A(c, m)}]))}/>,
@@ -125,6 +136,21 @@ const KIND = {
   hud: ({t, c, e}) => <Hud t={t} at={A(c, e.at)} label={e.label} value={e.value} unit={e.unit} s={e.s || 150} sub={e.sub} c={col(e.c, NV.green)}/>,
   chip: ({t, c, e}) => <div style={{display: 'inline-block', border: `2px solid ${col(e.c, NV.line)}`, borderRadius: 999, padding: '8px 22px', ...fadeUp(t, A(c, e.at), .35, 10)}}><T s={e.s || 28} w={650} c={col(e.tc || e.c, NV.sub)}>{e.text}</T></div>,
   poly: Poly, people: People, timeline: Timeline,
+  mesh3d: ({t, c, e}) => { const fix = it => ({...it, wire: A(c, it.wire), flat: it.flat != null ? A(c, it.flat) : 1e9, smooth: it.smooth != null ? A(c, it.smooth) : 1e9, out: it.out != null ? A(c, it.out) : 1e9, color: col(it.c, NV.green)});
+    return e.items ? <Mesh3D t={t} items={e.items.map(fix)} cam={e.cam} look={e.look} fov={e.fov}/> : <Mesh3D t={t} {...fix(e)} out={1e9} cam={e.cam} look={e.look} fov={e.fov}/>; },
+  card3d: ({t, c, e}) => <Card3D t={t} n={e.n} layout={e.layout} at={(e.ats || []).map(a => A(c, a))} speed={e.speed} cam={e.cam} look={e.look} fov={e.fov} sway={e.sway} tilt={e.tilt} pos={e.pos} scale={e.scale}/>,
+  chip3d: ({t, c, e}) => <Chip3D t={t} n={e.n} at={(e.ats || []).map(a => A(c, a))} cam={e.cam} look={e.look} fov={e.fov} pos={e.pos} scale={e.scale} dead={e.dead} deadAt={e.deadAt != null ? A(c, e.deadAt) : 1e9} cols={e.cols} box={e.box} boxAt={A(c, e.boxAt)} spin={e.spin}/>,
+  racks3d: ({t, c, e}) => { const a = A(c, e.at), b = e.full != null ? A(c, e.full) : a + 3; return <Racks3D t={t} k={clamp((t - a) / Math.max(.1, b - a))} rows={e.rows} per={e.per} dolly={e.dolly} cam={e.cam}/>; },
+  photo: ({t, c, e}) => <Photo t={t} at={A(c, e.at, -1)} src={e.src} w={e.w} h={e.h} credit={e.credit} cap={e.cap} capS={e.capS} zoom={e.zoom} pos={e.pos} ext={e.ext} fit={e.fit} bg={e.bg}/>,
+  smi: ({t, c, e}) => <Smi t={t} at={A(c, e.at, -1)} w={e.w} s={e.s} title={e.title} tag={e.tag} rows={e.rows.map(r => ({...r, at: A(c, r.at, -1), run: r.run != null ? A(c, r.run) : undefined, off: r.off != null ? A(c, r.off) : undefined, c: col(r.c, undefined)}))}/>,
+  net: ({t, c, e}) => <Net t={t} at={A(c, e.at)} w={e.w} h={e.h} layers={e.layers} learn={e.learn != null ? A(c, e.learn) : undefined} outs={e.outs} hit={e.hit} hitAt={e.hitAt != null ? A(c, e.hitAt) : undefined} ins={e.ins}/>,
+  tiles: ({t, c, e}) => <Tiles t={t} at={A(c, e.at)} n={e.n} per={e.per} d={e.d} g={e.g} bad={e.bad} markAt={e.markAt != null ? A(c, e.markAt) : undefined} seed={e.seed} label={e.label} sub={e.sub}/>,
+  limit: ({t, c, e}) => <Limit t={t} at={A(c, e.at)} w={e.w} h={e.h} keys={e.keys.map(([a, v]) => [A(c, a), v])} chips={e.chips.map(x => ({...x, at: A(c, x.at)}))} lineLabel={e.lineLabel} axis={e.axis}/>,
+  letter: ({t, c, e}) => <Letter t={t} at={A(c, e.at)} open={e.open != null ? A(c, e.open) : undefined} w={e.w} lines={e.lines} stamp={e.stamp}/>,
+  booth: ({t, c, e}) => <Booth t={t} at={A(c, e.at)} w={e.w} seats={(e.seats || []).map(x => ({...x, at: A(c, x.at)}))} cups={(e.cups || []).map(x => ({...x, at: x.at != null ? A(c, x.at) : undefined}))} note={e.note} noteAt={A(c, e.noteAt)}/>,
+  ring: ({t, c, e}) => <Ring t={t} at={A(c, e.at)} pct={e.pct} d={e.d} th={e.th} label={e.label} sub={e.sub} dur={e.dur} dec={e.dec} c={col(e.c, NV.green)} pre={e.pre} unit={e.unit} from={e.from}/>,
+  hudnum: ({t, c, e}) => <HudNum t={t} at={A(c, e.at)} label={e.label} from={e.from} to={e.to} dur={e.dur} unit={e.unit} s={e.s} c={col(e.c, NV.green)} dec={e.dec} sub={e.sub} pre={e.pre} sep={e.sep}/>,
+  phone: ({t, c, e}) => <Phone t={t} at={A(c, e.at)} pick={e.pick != null ? A(c, e.pick) : undefined} from={e.from} to={e.to} s={e.s}/>,
   rows: Rows, tickets: Tickets, wafer: Wafer, org: Org, flow: Flow, grid: Grid, quote: Quote, chart: Chart, bars: Bars,
 };
 const CAMS = [{z: [-40, 60], rx: [2, .5], ry: [-2.5, 1.5]}, {z: [30, 110], rx: [1, 0], ry: [2, -1.5]}, {z: [60, -20], rx: [.5, 2.5], ry: [2, -2]}, {z: [-20, 80], rx: [2.5, 1], ry: [1.5, -2.5]}, {z: [0, 90], rx: [1.5, 0], ry: [-1.5, 2]}, {z: [-50, 30], rx: [1, 2], ry: [-2, 2.5]}];
@@ -138,7 +164,7 @@ export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src}) => 
     {map && <WorldMap t={t} {...mapProps(c, map)}/>}
     <Cam3 t={t} dur={dur} {...cm}>
       {els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} c={c} e={e}/>;
-        if (e.k === 'flow') return <div key={i} style={{opacity: out}}>{body}</div>;
+        if (e.k === 'flow' || e.k.endsWith('3d')) return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>;
         return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>
           : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>; })}
     </Cam3>

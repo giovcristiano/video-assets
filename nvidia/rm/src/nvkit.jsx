@@ -55,11 +55,11 @@ export const Cal = ({t, title, days = 30, first = 0, marks = {}, hop = [], w = 7
       </div>; })}</div></div>; };
 
 // a person without a photo: initials in a ring (photos are supplied by the channel owner, never fetched)
-export const Avatar = ({t = 0, at = 0, ini, name, role, size = 220, c = NV.green, row}) => { const k = eo5(seg(t, at, at + .5)); if (t < at) return null;
+export const Avatar = ({t = 0, at = 0, ini, name, role, size = 220, c = NV.green, row, photo, pos = '50% 30%'}) => { const k = eo5(seg(t, at, at + .5)); if (t < at) return null;
   return <div style={{display: 'flex', flexDirection: row ? 'row' : 'column', alignItems: 'center', gap: row ? size * .2 : size * .14, opacity: clamp(k * 1.5), transform: `scale(${lerp(.92, 1, k)})`}}>
-    <div style={{width: size, height: size, borderRadius: '50%', background: NV.panel2, border: `${Math.max(2, size * .018)}px solid ${c}`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 30px 80px rgba(0,0,0,.6)'}}>
-      <T s={size * .36} w={800} st={112} c={NV.text}>{ini}</T></div>
-    {(name || role) && <div style={{textAlign: row ? 'left' : 'center'}}>{name && <T s={size * .24} w={750} st={106}>{name}</T>}{role && <T s={size * .115} c={NV.dim} w={500} style={{marginTop: size * .05}}>{role}</T>}</div>}
+    <div style={{width: size, height: size, borderRadius: '50%', background: NV.panel2, border: `${Math.max(2, size * .018)}px solid ${c}`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 30px 80px rgba(0,0,0,.6)', overflow: 'hidden', flexShrink: 0}}>
+      {photo ? <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: size, height: size, objectFit: 'cover', objectPosition: pos}}/> : <T s={size * .36} w={800} st={112} c={NV.text}>{ini}</T>}</div>
+    {(name || role) && <div style={{textAlign: row ? 'left' : 'center'}}>{name && <T s={row ? size * .34 : size * .24} w={750} st={106}>{name}</T>}{role && <T s={row ? size * .19 : size * .115} c={NV.dim} w={500} style={{marginTop: size * .05}}>{role}</T>}</div>}
   </div>; };
 
 // terminal window. lines: [{at, text, typed (seconds), c, prompt, s}] ; a typed line shows a block cursor while typing
@@ -116,7 +116,9 @@ export const WorldMap = ({t, keys, pins = [], routes = [], hl = {}, states = fal
           return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || NV.green, .10 + .16 * hk) : '#111411'} stroke={hk > 0 ? (h.c || NV.green) : '#363c35'} strokeWidth={hk > 0 ? 1.6 : .8} vectorEffect="non-scaling-stroke"/>; })}
         {states && MAP.states.map(s => <path key={s.id} d={s.d} fill="none" stroke="#2b312b" strokeWidth={.7} vectorEffect="non-scaling-stroke"/>)}
         {routes.map((r, j) => { if (t < r.at) return null; const k = eo(seg(t, r.at, r.at + (r.d || 1.2))); const [x0, y0] = r.from, [x1, y1] = r.to; const mx = (x0 + x1) / 2, my = (y0 + y1) / 2 - Math.hypot(x1 - x0, y1 - y0) * (r.lift ?? .18);
-          return <path key={j} d={`M${x0},${y0} Q${mx},${my} ${x1},${y1}`} fill="none" stroke={r.c || NV.green} strokeWidth={3.2 / z} strokeLinecap="round" pathLength={1} strokeDasharray={`${k} 1`} opacity={.9}/>; })}
+          return <g key={j}><path d={`M${x0},${y0} Q${mx},${my} ${x1},${y1}`} fill="none" stroke={r.c || NV.green} strokeWidth={3.2 / z} strokeLinecap="round" pathLength={1} strokeDasharray={r.dash ? undefined : `${k} 1`} opacity={r.dash ? .9 * k : .9}/>
+            {r.pulse && k >= 1 && Array.from({length: r.pulse}, (_, q) => { const u = ((t - r.at) * (r.pv || .33) + q / r.pulse) % 1; const px = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * mx + u * u * x1, py = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * my + u * u * y1; const sz = 13 / z;
+              return <rect key={q} x={px - sz / 2} y={py - sz / 2} width={sz} height={sz} fill={r.c || NV.green} stroke="#060706" strokeWidth={2 / z} opacity={Math.min(1, Math.sin(u * Math.PI) * 3)}/>; })}</g>; })}
         {pins.map((p, j) => { if (t < p.at) return null; const r = ((t - p.at) % 1.6) / 1.6; const kk = eo5(seg(t, p.at, p.at + .35));
           return <g key={j}><circle cx={p.x} cy={p.y} r={(6 + r * 30) / z} fill="none" stroke={p.c || NV.green} strokeWidth={2} vectorEffect="non-scaling-stroke" opacity={(1 - r) * .7}/><circle cx={p.x} cy={p.y} r={8 / z * kk} fill={p.c || NV.green}/></g>; })}
       </g></svg>

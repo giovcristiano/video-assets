@@ -1,0 +1,1816 @@
+{
+ "total": 281.818,
+ "scenes": [
+  {
+   "name": "part10",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "Who decides who can buy an Nvidia chip?",
+    "n": 10,
+    "title": "The Chip War"
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "rule",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "bis_head",
+      "y": 80,
+      "w": 1500,
+      "x": 210,
+      "hl": [
+       {
+        "b": [
+         357,
+         17,
+         190,
+         31
+        ],
+        "at": "oct"
+       },
+       {
+        "b": [
+         566,
+         77,
+         482,
+         62
+        ],
+        "at": "restricts"
+       },
+       {
+        "b": [
+         13,
+         200,
+         603,
+         62
+        ],
+        "at": "china"
+       }
+      ],
+      "cap": "U.S. Department of Commerce \u00b7 Bureau of Industry and Security",
+      "at": 0.1
+     },
+     {
+      "k": "shot",
+      "src": "bis_para",
+      "y": 440,
+      "w": 1500,
+      "x": 210,
+      "hl": [
+       {
+        "b": [
+         911,
+         56,
+         193,
+         31
+        ],
+        "at": "sec"
+       },
+       {
+        "b": [
+         1215,
+         95,
+         264,
+         31
+        ],
+        "at": [
+         "sec",
+         0.6
+        ]
+       }
+      ],
+      "at": [
+       "sec",
+       -0.6
+      ]
+     },
+     {
+      "k": "photo",
+      "src": "commerce",
+      "y": 720,
+      "w": 420,
+      "h": 300,
+      "x": 1300,
+      "credit": "Photo: APK \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "at": [
+       "sec",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 138
+   },
+   "start": 10.0,
+   "dur": 12.492,
+   "cues": {
+    "oct": 0.27,
+    "restricts": 3.244,
+    "china": 7.293,
+    "sec": 10.478,
+    "L_p10_01": 0.15,
+    "E_p10_01": 8.299,
+    "L_p10_02": 8.799,
+    "E_p10_02": 11.892
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_01",
+    "p10_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     10.0
+    ],
+    [
+     "mark",
+     10.27
+    ],
+    [
+     "mark",
+     13.244
+    ],
+    [
+     "mark",
+     17.293
+    ],
+    [
+     "paper",
+     19.578
+    ],
+    [
+     "mark",
+     20.478
+    ],
+    [
+     "mark",
+     21.078
+    ],
+    [
+     "paper",
+     20.028
+    ]
+   ]
+  },
+  {
+   "name": "limit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "limit",
+      "y": 230,
+      "w": 1300,
+      "h": 560,
+      "at": 0.1,
+      "keys": [
+       [
+        0.3,
+        0.62
+       ],
+       [
+        "tight",
+        0.44
+       ]
+      ],
+      "chips": [
+       {
+        "name": "Top chips",
+        "v": 0.82,
+        "at": 0.5,
+        "sub": "2022"
+       },
+       {
+        "name": "A800",
+        "v": 0.56,
+        "at": "a800",
+        "sub": "built for China"
+       },
+       {
+        "name": "H20",
+        "v": 0.36,
+        "at": "h20",
+        "sub": "built for China"
+       }
+      ],
+      "x": 310
+     }
+    ],
+    "seed": 139,
+    "src": "Heights are an illustration of the idea, not measured performance."
+   },
+   "start": 22.492,
+   "dur": 17.501,
+   "cues": {
+    "slower": 2.031,
+    "a800": 4.599,
+    "tight": 9.097,
+    "caught": 11.442,
+    "h20": 15.837,
+    "L_p10_03": 0.0,
+    "E_p10_03": 7.168,
+    "L_p10_04": 7.668,
+    "E_p10_04": 12.276,
+    "L_p10_05": 12.776,
+    "E_p10_05": 16.701
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_03",
+    "p10_04",
+    "p10_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     22.992
+    ],
+    [
+     "tick",
+     27.091
+    ],
+    [
+     "tick",
+     38.329
+    ],
+    [
+     "thud",
+     31.239
+    ],
+    [
+     "ui",
+     22.792
+    ]
+   ]
+  },
+  {
+   "name": "worth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 250,
+      "at": 0.2,
+      "text": "CHINA \u00b7 A YEAR OF NVIDIA'S SALES",
+      "s": 30,
+      "x": 200
+     },
+     {
+      "k": "num",
+      "y": 310,
+      "at": [
+       "sev",
+       -0.3
+      ],
+      "to": 17,
+      "unit": "B",
+      "s": 380,
+      "dur": 1.1,
+      "x": 190
+     },
+     {
+      "k": "ring",
+      "y": 250,
+      "at": [
+       "pct",
+       -0.3
+      ],
+      "pct": 13,
+      "d": 420,
+      "th": 48,
+      "label": "of everything it sells",
+      "x": 1240
+     }
+    ],
+    "seed": 140
+   },
+   "start": 39.993,
+   "dur": 8.515,
+   "cues": {
+    "sev": 2.341,
+    "pct": 5.133,
+    "L_p10_06": 0.0,
+    "E_p10_06": 7.915
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_06"
+   ],
+   "snd": [
+    [
+     "roll",
+     42.034,
+     43.134
+    ],
+    [
+     "land",
+     43.134
+    ],
+    [
+     "roll",
+     44.826,
+     46.026
+    ],
+    [
+     "land",
+     46.026
+    ]
+   ]
+  },
+  {
+   "name": "h20lic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "k8_h20",
+      "y": 90,
+      "w": 1500,
+      "x": 210,
+      "hl": [],
+      "cap": "Nvidia filing with the SEC, 15 April 2025: the H20 now needs a licence",
+      "at": 0.1
+     },
+     {
+      "k": "num",
+      "y": 560,
+      "at": [
+       "charge",
+       -0.3
+      ],
+      "to": 4.5,
+      "unit": "B",
+      "s": 300,
+      "dec": 1,
+      "uc": "red",
+      "dur": 1.0,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 880,
+      "at": [
+       "charge",
+       0.6
+      ],
+      "text": "the charge Nvidia takes",
+      "s": 40,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 141,
+    "light": "red"
+   },
+   "start": 48.508,
+   "dur": 12.568,
+   "cues": {
+    "apr": 0.12,
+    "lic": 6.232,
+    "charge": 10.492,
+    "L_p10_07": 0.0,
+    "E_p10_07": 11.968
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.508
+    ],
+    [
+     "roll",
+     58.7,
+     59.7
+    ],
+    [
+     "land",
+     59.7
+    ]
+   ]
+  },
+  {
+   "name": "deal15",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "whitehouse",
+      "y": 150,
+      "w": 760,
+      "h": 570,
+      "x": 130,
+      "credit": "Photo: DJTechYT \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "cap": "The White House",
+      "at": 0.1
+     },
+     {
+      "k": "rows",
+      "title": "THE DEAL \u00b7 AUGUST 2025",
+      "rows": [
+       {
+        "k": "H20 sales to China",
+        "v": "allowed again",
+        "at": "again"
+       },
+       {
+        "k": "The U.S. government's share",
+        "v": "[[15%]] of the revenue",
+        "at": "fifteen"
+       }
+      ],
+      "at": "aug",
+      "x": 960,
+      "y": 200,
+      "w": 840,
+      "s": 42
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": "own",
+      "text": "A company paying its own government a share of its sales, for permission to export",
+      "s": 38,
+      "c": "sub",
+      "w": 800,
+      "x": 970
+     }
+    ],
+    "seed": 142
+   },
+   "start": 61.076,
+   "dur": 16.24,
+   "cues": {
+    "aug": 0.12,
+    "again": 2.007,
+    "fifteen": 6.953,
+    "own": 10.766,
+    "L_p10_08": 0.0,
+    "E_p10_08": 9.216,
+    "L_p10_09": 9.716,
+    "E_p10_09": 15.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_08",
+    "p10_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.076
+    ],
+    [
+     "ui",
+     61.196
+    ],
+    [
+     "tick",
+     63.083
+    ],
+    [
+     "tick",
+     68.029
+    ]
+   ]
+  },
+  {
+   "name": "beijing",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "CHINA'S INTERNET REGULATOR",
+      "rows": [
+       {
+        "k": "Summons Nvidia over",
+        "v": "claims of hidden backdoors in the H20",
+        "at": "summ",
+        "c": "amber"
+       }
+      ],
+      "at": "no",
+      "x": 210,
+      "y": 150,
+      "w": 1500,
+      "s": 44
+     },
+     {
+      "k": "shot",
+      "src": "nv_backdoors",
+      "y": 470,
+      "w": 1560,
+      "x": 180,
+      "hl": [],
+      "crop": 120,
+      "cap": "Nvidia's own blog, 5 August 2025",
+      "at": [
+       "blog",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 143
+   },
+   "start": 77.316,
+   "dur": 16.847,
+   "cues": {
+    "no": 0.577,
+    "summ": 4.787,
+    "back": 8.766,
+    "blog": 11.732,
+    "three": 12.754,
+    "L_p10_10": 0.0,
+    "E_p10_10": 1.728,
+    "L_p10_11": 2.228,
+    "E_p10_11": 9.652,
+    "L_p10_12": 10.152,
+    "E_p10_12": 16.147
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_10",
+    "p10_11",
+    "p10_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     77.893
+    ],
+    [
+     "tick",
+     82.103
+    ],
+    [
+     "paper",
+     88.448
+    ]
+   ]
+  },
+  {
+   "name": "sixty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 180,
+      "at": "help",
+      "text": "WHAT THE H20 DEAL BRINGS IN",
+      "s": 30,
+      "x": 200
+     },
+     {
+      "k": "num",
+      "y": 240,
+      "at": [
+       "sixty",
+       -0.3
+      ],
+      "to": 60,
+      "unit": "M",
+      "s": 330,
+      "dur": 1.0,
+      "x": 190
+     },
+     {
+      "k": "rows",
+      "title": "CHINA'S MARKET REGULATOR",
+      "rows": [
+       {
+        "k": "Preliminary finding",
+        "v": "Nvidia broke competition law",
+        "at": "law",
+        "c": "amber"
+       }
+      ],
+      "at": "reg",
+      "x": 200,
+      "y": 680,
+      "w": 1500,
+      "s": 42
+     }
+    ],
+    "seed": 144
+   },
+   "start": 94.163,
+   "dur": 14.753,
+   "cues": {
+    "help": 0.243,
+    "sixty": 5.214,
+    "reg": 7.907,
+    "law": 12.801,
+    "L_p10_13": -0.0,
+    "E_p10_13": 6.805,
+    "L_p10_14": 7.305,
+    "E_p10_14": 14.153
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_13",
+    "p10_14"
+   ],
+   "snd": [
+    [
+     "roll",
+     99.077,
+     100.077
+    ],
+    [
+     "land",
+     100.077
+    ],
+    [
+     "ui",
+     102.07
+    ],
+    [
+     "tick",
+     106.964
+    ]
+   ]
+  },
+  {
+   "name": "zero",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "quote",
+      "text": "We went from ninety-five percent market share to zero.",
+      "who": "Jensen Huang",
+      "at": "q",
+      "x": 160,
+      "y": 180,
+      "w": 1000,
+      "s": 72,
+      "where": "October 2025",
+      "photo": "jensen1_av"
+     },
+     {
+      "k": "ring",
+      "y": 160,
+      "at": "zero",
+      "pct": 0,
+      "d": 400,
+      "th": 46,
+      "dur": 1.4,
+      "c": "red",
+      "from": 95,
+      "x": 1300
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": "both",
+      "text": "One government limits what he can sell. The other limits what its companies can buy.",
+      "s": 38,
+      "c": "sub",
+      "w": 1500,
+      "x": 170
+     }
+    ],
+    "seed": 145
+   },
+   "start": 108.916,
+   "dur": 17.136,
+   "cues": {
+    "oct": 0.262,
+    "q": 4.528,
+    "zero": 7.799,
+    "both": 10.631,
+    "L_p10_15": -0.0,
+    "E_p10_15": 8.619,
+    "L_p10_16": 9.119,
+    "E_p10_16": 16.436
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_15",
+    "p10_16"
+   ],
+   "snd": [
+    [
+     "msg",
+     113.444
+    ],
+    [
+     "roll",
+     116.715,
+     118.115
+    ],
+    [
+     "land",
+     118.115
+    ]
+   ]
+  },
+  {
+   "name": "h200",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "trump",
+      "y": 130,
+      "w": 520,
+      "h": 650,
+      "x": 140,
+      "credit": "Photo: Daniel Torok (official portrait) \u00b7 public domain \u00b7 Wikimedia Commons",
+      "cap": "Official portrait",
+      "capS": 24,
+      "at": [
+       "trump",
+       -0.3
+      ]
+     },
+     {
+      "k": "rows",
+      "title": "ANOTHER DEAL \u00b7 DECEMBER 2025",
+      "rows": [
+       {
+        "k": "Chip",
+        "v": "the more powerful H200",
+        "at": "h200"
+       },
+       {
+        "k": "Buyers",
+        "v": "approved Chinese customers",
+        "at": [
+         "h200",
+         0.5
+        ]
+       },
+       {
+        "k": "The government's share",
+        "v": "[[25%]]",
+        "at": "share"
+       }
+      ],
+      "at": "dec",
+      "x": 760,
+      "y": 240,
+      "w": 1040,
+      "s": 44
+     }
+    ],
+    "seed": 146
+   },
+   "start": 126.052,
+   "dur": 14.872,
+   "cues": {
+    "dec": 0.12,
+    "trump": 2.137,
+    "h200": 6.674,
+    "share": 12.58,
+    "L_p10_17": 0.0,
+    "E_p10_17": 14.272
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     127.639
+    ],
+    [
+     "ui",
+     126.172
+    ],
+    [
+     "tick",
+     132.726
+    ],
+    [
+     "tick",
+     133.226
+    ],
+    [
+     "tick",
+     138.632
+    ]
+   ]
+  },
+  {
+   "name": "council",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "timeline",
+      "y": 330,
+      "w": 1700,
+      "at": 0,
+      "items": [
+       {
+        "y": "Mar 2026",
+        "label": "Science advisers",
+        "sub": "Huang joins the President's council",
+        "at": "mar"
+       },
+       {
+        "y": "May 2026",
+        "label": "Beijing",
+        "sub": "he travels with the President",
+        "at": "may"
+       },
+       {
+        "y": "Summer",
+        "label": "H200 restricted",
+        "sub": "by Beijing, Nvidia says",
+        "at": "restr",
+        "hi": true
+       }
+      ],
+      "x": 110
+     }
+    ],
+    "seed": 147
+   },
+   "start": 140.924,
+   "dur": 18.909,
+   "cues": {
+    "mar": 0.262,
+    "may": 6.779,
+    "summer": 13.151,
+    "restr": 15.622,
+    "L_p10_18": 0.0,
+    "E_p10_18": 6.059,
+    "L_p10_19": 6.509,
+    "E_p10_19": 11.074,
+    "L_p10_20": 11.574,
+    "E_p10_20": 18.209
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_18",
+    "p10_19",
+    "p10_20"
+   ],
+   "snd": [
+    [
+     "tick",
+     141.186
+    ],
+    [
+     "tick",
+     147.703
+    ],
+    [
+     "tick",
+     156.546
+    ]
+   ]
+  },
+  {
+   "name": "smuggle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "sg_port",
+      "y": 560,
+      "w": 620,
+      "h": 414,
+      "x": 110,
+      "credit": "Photo: Aaaatu \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "cap": "The port of Singapore",
+      "capS": 24,
+      "at": [
+       "else",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 148,
+    "map": {
+     "keys": [
+      [
+       0,
+       760,
+       430,
+       2.2
+      ],
+      [
+       [
+        "else",
+        0.3
+       ],
+       560,
+       560,
+       3.6
+      ],
+      [
+       60,
+       556,
+       556,
+       3.9
+      ]
+     ],
+     "hl": {
+      "China": "smug",
+      "Singapore": "else",
+      "Malaysia": "else"
+     },
+     "pins": [
+      {
+       "p": "singapore",
+       "at": "else",
+       "label": "Singapore"
+      },
+      {
+       "p": "beijing",
+       "at": "smug",
+       "label": "China",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": "singapore",
+       "b": "beijing",
+       "at": "move",
+       "d": 1.4,
+       "lift": 0.18,
+       "pulse": 4,
+       "c": "amber"
+      }
+     ]
+    }
+   },
+   "start": 159.833,
+   "dur": 12.336,
+   "cues": {
+    "second": 0.81,
+    "smug": 4.1,
+    "else": 9.403,
+    "move": 10.772,
+    "L_p10_21": 0.0,
+    "E_p10_21": 4.864,
+    "L_p10_22": 5.364,
+    "E_p10_22": 11.636
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_21",
+    "p10_22"
+   ],
+   "snd": [
+    [
+     "paper",
+     168.786
+    ],
+    [
+     "ui",
+     169.236
+    ],
+    [
+     "ui",
+     163.933
+    ],
+    [
+     "whoosh1",
+     170.605
+    ]
+   ]
+  },
+  {
+   "name": "megaspeed",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "fortune_megaspeed",
+      "y": 60,
+      "w": 1000,
+      "x": 120,
+      "hl": [],
+      "cap": "Fortune, 11 November 2026",
+      "at": 0.1
+     },
+     {
+      "k": "rows",
+      "title": "MEGASPEED",
+      "rows": [
+       {
+        "k": "Based in",
+        "v": "Singapore",
+        "at": "sg"
+       },
+       {
+        "k": "Incorporated",
+        "v": "2015, inside a Chinese gaming company",
+        "at": "inc"
+       },
+       {
+        "k": "New name",
+        "v": "early 2023",
+        "at": "name"
+       },
+       {
+        "k": "Under investigation by",
+        "v": "U.S. Commerce Department (reported)",
+        "at": "nyt",
+        "c": "amber"
+       }
+      ],
+      "at": "mega",
+      "x": 1160,
+      "y": 160,
+      "w": 660,
+      "s": 30
+     }
+    ],
+    "seed": 149
+   },
+   "start": 172.169,
+   "dur": 25.178,
+   "cues": {
+    "nyt": 1.598,
+    "mega": 8.912,
+    "sg": 11.572,
+    "inc": 18.159,
+    "name": 22.433,
+    "L_p10_23": 0.0,
+    "E_p10_23": 12.565,
+    "L_p10_24": 13.065,
+    "E_p10_24": 24.478
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_23",
+    "p10_24"
+   ],
+   "snd": [
+    [
+     "paper",
+     172.169
+    ],
+    [
+     "ui",
+     181.081
+    ],
+    [
+     "tick",
+     183.741
+    ],
+    [
+     "tick",
+     190.328
+    ],
+    [
+     "tick",
+     194.602
+    ],
+    [
+     "tick",
+     173.767
+    ]
+   ]
+  },
+  {
+   "name": "shipments",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "hudnum",
+      "y": 230,
+      "at": [
+       "two",
+       -0.3
+      ],
+      "label": "SHIPMENTS OF RESTRICTED NVIDIA TECHNOLOGY \u00b7 ONE YEAR \u00b7 COUNTED BY THE NEW YORK TIMES",
+      "to": 200,
+      "dur": 1.2,
+      "unit": "+",
+      "s": 200,
+      "x": 180
+     },
+     {
+      "k": "m",
+      "y": 620,
+      "at": [
+       "seven",
+       -0.4
+      ],
+      "text": "NVIDIA CHIPS MOVED THROUGH MEGASPEED AND ITS MALAYSIAN UNIT \u00b7 REPORTED",
+      "s": 24,
+      "x": 186
+     },
+     {
+      "k": "num",
+      "y": 660,
+      "at": [
+       "seven",
+       -0.3
+      ],
+      "to": 7.5,
+      "unit": "B",
+      "s": 260,
+      "dec": 1,
+      "dur": 1.1,
+      "x": 170
+     }
+    ],
+    "seed": 150,
+    "src": "Reported by The New York Times and The Information, cited by Fortune. Not confirmed by Nvidia."
+   },
+   "start": 197.347,
+   "dur": 17.285,
+   "cues": {
+    "two": 1.693,
+    "seven": 10.195,
+    "L_p10_25": 0.0,
+    "E_p10_25": 6.592,
+    "L_p10_26": 7.092,
+    "E_p10_26": 16.585
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_25",
+    "p10_26"
+   ],
+   "snd": [
+    [
+     "roll",
+     198.74,
+     199.94
+    ],
+    [
+     "land",
+     199.94
+    ],
+    [
+     "roll",
+     207.242,
+     208.342
+    ],
+    [
+     "land",
+     208.342
+    ]
+   ]
+  },
+  {
+   "name": "denies",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "WHAT EACH SIDE SAYS",
+      "rows": [
+       {
+        "k": "Megaspeed",
+        "v": "denies doing anything wrong",
+        "at": "mega"
+       },
+       {
+        "k": "Nvidia",
+        "v": "found no evidence that chips were diverted",
+        "at": "nv"
+       },
+       {
+        "k": "Singapore",
+        "v": "investigating under its own laws",
+        "at": "sg"
+       }
+      ],
+      "at": 0.1,
+      "x": 160,
+      "y": 320,
+      "w": 1600,
+      "s": 46
+     }
+    ],
+    "seed": 151
+   },
+   "start": 214.632,
+   "dur": 11.943,
+   "cues": {
+    "mega": 0.12,
+    "nv": 2.656,
+    "sg": 6.592,
+    "L_p10_27": 0.0,
+    "E_p10_27": 11.243
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_27"
+   ],
+   "snd": [
+    [
+     "ui",
+     214.732
+    ],
+    [
+     "tick",
+     214.752
+    ],
+    [
+     "tick",
+     217.288
+    ],
+    [
+     "tick",
+     221.224
+    ]
+   ]
+  },
+  {
+   "name": "culper",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "CULPER RESEARCH \u00b7 A SHORT SELLER \u00b7 MAY 2026",
+      "rows": [
+       {
+        "k": "Claims",
+        "v": "more than a fifth of Nvidia's AI chip revenue is driven by China, through diverted chips",
+        "at": "fifth",
+        "c": "amber"
+       }
+      ],
+      "at": "may",
+      "x": 140,
+      "y": 300,
+      "w": 1640,
+      "s": 36
+     },
+     {
+      "k": "chip",
+      "y": 600,
+      "at": "alleg",
+      "text": "an allegation",
+      "s": 44,
+      "c": "amber",
+      "x": 420
+     }
+    ],
+    "seed": 152
+   },
+   "start": 226.575,
+   "dur": 14.787,
+   "cues": {
+    "may": 0.265,
+    "fifth": 4.604,
+    "alleg": 12.633,
+    "L_p10_28": 0.0,
+    "E_p10_28": 14.187
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_28"
+   ],
+   "snd": [
+    [
+     "ui",
+     226.84
+    ],
+    [
+     "tick",
+     231.179
+    ]
+   ]
+  },
+  {
+   "name": "report",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "y": 220,
+      "w": 560,
+      "at": 0,
+      "marks": {
+       "29": {
+        "at": "oct",
+        "c": "amber"
+       }
+      },
+      "title": "October 2026",
+      "days": 31,
+      "first": 3,
+      "x": 130
+     },
+     {
+      "k": "rows",
+      "title": "THE NEW YORK TIMES REPORTS \u00b7 29 OCTOBER 2026",
+      "rows": [
+       {
+        "k": "U.S. officials believe",
+        "v": "a former Megaspeed executive is an asset of Chinese intelligence",
+        "at": "asset",
+        "c": "amber"
+       },
+       {
+        "k": "And that this person",
+        "v": "had been close to Jensen Huang",
+        "at": "close",
+        "c": "amber"
+       }
+      ],
+      "at": "oct",
+      "x": 780,
+      "y": 230,
+      "w": 1040,
+      "s": 30
+     },
+     {
+      "k": "chip",
+      "y": 620,
+      "at": "alleg",
+      "text": "an allegation",
+      "s": 44,
+      "c": "amber",
+      "x": 780
+     },
+     {
+      "k": "chip",
+      "y": 620,
+      "at": "charges",
+      "text": "no charges announced",
+      "s": 44,
+      "x": 1180
+     }
+    ],
+    "seed": 153
+   },
+   "start": 241.362,
+   "dur": 21.271,
+   "cues": {
+    "oct": 0.824,
+    "asset": 8.855,
+    "close": 14.998,
+    "alleg": 17.749,
+    "charges": 18.56,
+    "L_p10_29": 0.0,
+    "E_p10_29": 5.931,
+    "L_p10_30": 6.431,
+    "E_p10_30": 16.65,
+    "L_p10_31": 17.25,
+    "E_p10_31": 20.471
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_29",
+    "p10_30",
+    "p10_31"
+   ],
+   "snd": [
+    [
+     "ui",
+     242.186
+    ],
+    [
+     "ui",
+     242.186
+    ],
+    [
+     "tick",
+     250.217
+    ],
+    [
+     "tick",
+     256.36
+    ]
+   ]
+  },
+  {
+   "name": "replies",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "THE REPLIES",
+      "rows": [
+       {
+        "k": "Nvidia",
+        "v": "the smuggling claims were investigated and debunked",
+        "at": "nv"
+       },
+       {
+        "k": "Nvidia",
+        "v": "Huang's contact with the executive was nothing unusual",
+        "at": "contact"
+       },
+       {
+        "k": "China's foreign ministry",
+        "v": "\"groundless speculation\"",
+        "at": "ground"
+       }
+      ],
+      "at": 0.1,
+      "x": 120,
+      "y": 300,
+      "w": 1680,
+      "s": 38
+     }
+    ],
+    "seed": 154
+   },
+   "start": 262.633,
+   "dur": 14.106,
+   "cues": {
+    "nv": 0.12,
+    "contact": 7.49,
+    "china": 9.82,
+    "ground": 11.817,
+    "L_p10_32": 0.0,
+    "E_p10_32": 8.789,
+    "L_p10_33": 9.289,
+    "E_p10_33": 13.406
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_32",
+    "p10_33"
+   ],
+   "snd": [
+    [
+     "ui",
+     262.733
+    ],
+    [
+     "tick",
+     262.753
+    ],
+    [
+     "tick",
+     270.123
+    ],
+    [
+     "tick",
+     274.45
+    ]
+   ]
+  },
+  {
+   "name": "ten",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "y": 170,
+      "w": 800,
+      "at": 0,
+      "hop": [
+       [
+        1,
+        [
+         "ten",
+         0.0
+        ]
+       ],
+       [
+        2,
+        [
+         "ten",
+         0.09
+        ]
+       ],
+       [
+        3,
+        [
+         "ten",
+         0.18
+        ]
+       ],
+       [
+        4,
+        [
+         "ten",
+         0.27
+        ]
+       ],
+       [
+        5,
+        [
+         "ten",
+         0.36
+        ]
+       ],
+       [
+        6,
+        [
+         "ten",
+         0.44999999999999996
+        ]
+       ],
+       [
+        7,
+        [
+         "ten",
+         0.54
+        ]
+       ],
+       [
+        8,
+        [
+         "ten",
+         0.63
+        ]
+       ]
+      ],
+      "marks": {
+       "8": [
+        "ten",
+        0.8
+       ]
+      },
+      "title": "November 2026",
+      "days": 30,
+      "first": 6,
+      "x": 560
+     }
+    ],
+    "seed": 155
+   },
+   "start": 276.739,
+   "dur": 4.779,
+   "cues": {
+    "ten": 0.12,
+    "chips": 2.265,
+    "L_p10_34": 0.0,
+    "E_p10_34": 3.179
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_34"
+   ],
+   "snd": [
+    [
+     "ui",
+     277.659
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p10_01",
+   "start": 10.15,
+   "dur": 8.149,
+   "file": "/home/claude/nvidia/tts/lines/p10_01.wav",
+   "text": "October 7th, 2022. The United States restricts the sale of the most advanced AI chips to China."
+  },
+  {
+   "id": "p10_02",
+   "start": 18.799,
+   "dur": 3.093,
+   "file": "/home/claude/nvidia/tts/lines/p10_02.wav",
+   "text": "Washington's argument is national security."
+  },
+  {
+   "id": "p10_03",
+   "start": 22.492,
+   "dur": 7.168,
+   "file": "/home/claude/nvidia/tts/lines/p10_03.wav",
+   "text": "Nvidia's response is to design a slower chip that fits under the limit, the A eight hundred, and sell that instead."
+  },
+  {
+   "id": "p10_04",
+   "start": 30.16,
+   "dur": 4.608,
+   "file": "/home/claude/nvidia/tts/lines/p10_04.wav",
+   "text": "A year later, Washington tightens the limit. The A eight hundred is caught too."
+  },
+  {
+   "id": "p10_05",
+   "start": 35.268,
+   "dur": 3.925,
+   "file": "/home/claude/nvidia/tts/lines/p10_05.wav",
+   "text": "So Nvidia builds another one for China. The H twenty."
+  },
+  {
+   "id": "p10_06",
+   "start": 39.993,
+   "dur": 7.915,
+   "file": "/home/claude/nvidia/tts/lines/p10_06.wav",
+   "text": "At this point, China is worth about seventeen billion dollars a year to Nvidia. Thirteen percent of everything it sells."
+  },
+  {
+   "id": "p10_07",
+   "start": 48.508,
+   "dur": 11.968,
+   "file": "/home/claude/nvidia/tts/lines/p10_07.wav",
+   "text": "April 2025. The Trump administration tells Nvidia the H twenty now needs a licence too. Nvidia takes a charge of $4.5 billion."
+  },
+  {
+   "id": "p10_08",
+   "start": 61.076,
+   "dur": 9.216,
+   "file": "/home/claude/nvidia/tts/lines/p10_08.wav",
+   "text": "In August, a deal. Nvidia can sell the H twenty in China again... if it pays the United States government fifteen percent of the revenue."
+  },
+  {
+   "id": "p10_09",
+   "start": 70.792,
+   "dur": 5.824,
+   "file": "/home/claude/nvidia/tts/lines/p10_09.wav",
+   "text": "A company paying its own government a share of its sales, in exchange for permission to export."
+  },
+  {
+   "id": "p10_10",
+   "start": 77.316,
+   "dur": 1.728,
+   "file": "/home/claude/nvidia/tts/lines/p10_10.wav",
+   "text": "And then Beijing says no."
+  },
+  {
+   "id": "p10_11",
+   "start": 79.544,
+   "dur": 7.424,
+   "file": "/home/claude/nvidia/tts/lines/p10_11.wav",
+   "text": "China's internet regulator had already summoned Nvidia over claims that the H twenty contains hidden backdoors."
+  },
+  {
+   "id": "p10_12",
+   "start": 87.468,
+   "dur": 5.995,
+   "file": "/home/claude/nvidia/tts/lines/p10_12.wav",
+   "text": "Nvidia's reply is on its own blog. No backdoors. No kill switches. No spyware."
+  },
+  {
+   "id": "p10_13",
+   "start": 94.163,
+   "dur": 6.805,
+   "file": "/home/claude/nvidia/tts/lines/p10_13.wav",
+   "text": "It doesn't help. Beijing restricts the sales, and the H twenty deal brings in about sixty million dollars."
+  },
+  {
+   "id": "p10_14",
+   "start": 101.468,
+   "dur": 6.848,
+   "file": "/home/claude/nvidia/tts/lines/p10_14.wav",
+   "text": "China's market regulator announces a preliminary finding that Nvidia broke its competition law."
+  },
+  {
+   "id": "p10_15",
+   "start": 108.916,
+   "dur": 8.619,
+   "file": "/home/claude/nvidia/tts/lines/p10_15.wav",
+   "text": "In October 2025, Huang sums up where that leaves him in China. We went from ninety-five percent market share to zero."
+  },
+  {
+   "id": "p10_16",
+   "start": 118.035,
+   "dur": 7.317,
+   "file": "/home/claude/nvidia/tts/lines/p10_16.wav",
+   "text": "He's being squeezed from both sides. One government limits what he can sell. The other limits what its companies can buy."
+  },
+  {
+   "id": "p10_17",
+   "start": 126.052,
+   "dur": 14.272,
+   "file": "/home/claude/nvidia/tts/lines/p10_17.wav",
+   "text": "December 2025. Another deal. President Trump says Nvidia can sell a more powerful chip, the H two hundred, to approved Chinese customers. This time the government's share is twenty-five percent."
+  },
+  {
+   "id": "p10_18",
+   "start": 140.924,
+   "dur": 6.059,
+   "file": "/home/claude/nvidia/tts/lines/p10_18.wav",
+   "text": "In March 2026, Huang is appointed to the President's council of science advisers."
+  },
+  {
+   "id": "p10_19",
+   "start": 147.433,
+   "dur": 4.565,
+   "file": "/home/claude/nvidia/tts/lines/p10_19.wav",
+   "text": "In May 2026, Huang travels to Beijing with the President."
+  },
+  {
+   "id": "p10_20",
+   "start": 152.498,
+   "dur": 6.635,
+   "file": "/home/claude/nvidia/tts/lines/p10_20.wav",
+   "text": "It doesn't unlock much. By the summer, Nvidia says Beijing has restricted the H two hundred as well."
+  },
+  {
+   "id": "p10_21",
+   "start": 159.833,
+   "dur": 4.864,
+   "file": "/home/claude/nvidia/tts/lines/p10_21.wav",
+   "text": "But there's a second problem. And it's the one that matters for this story. Smuggling."
+  },
+  {
+   "id": "p10_22",
+   "start": 165.197,
+   "dur": 6.272,
+   "file": "/home/claude/nvidia/tts/lines/p10_22.wav",
+   "text": "If you can't buy an Nvidia chip in China, you can try buying it somewhere else... and moving it."
+  },
+  {
+   "id": "p10_23",
+   "start": 172.169,
+   "dur": 12.565,
+   "file": "/home/claude/nvidia/tts/lines/p10_23.wav",
+   "text": "In October 2025, the New York Times reports that the Commerce Department is investigating a customer of Nvidia's called Megaspeed. A cloud company based in Singapore."
+  },
+  {
+   "id": "p10_24",
+   "start": 185.234,
+   "dur": 11.413,
+   "file": "/home/claude/nvidia/tts/lines/p10_24.wav",
+   "text": "Megaspeed hasn't always been called that. It was incorporated in 2015 as part of a Chinese gaming company, and took its new name in early 2023."
+  },
+  {
+   "id": "p10_25",
+   "start": 197.347,
+   "dur": 6.592,
+   "file": "/home/claude/nvidia/tts/lines/p10_25.wav",
+   "text": "The Times counts more than two hundred shipments of restricted Nvidia technology to it in a single year."
+  },
+  {
+   "id": "p10_26",
+   "start": 204.439,
+   "dur": 9.493,
+   "file": "/home/claude/nvidia/tts/lines/p10_26.wav",
+   "text": "According to reporting cited by Fortune, at least seven and a half billion dollars of Nvidia chips have moved through Megaspeed and its Malaysian unit."
+  },
+  {
+   "id": "p10_27",
+   "start": 214.632,
+   "dur": 11.243,
+   "file": "/home/claude/nvidia/tts/lines/p10_27.wav",
+   "text": "Megaspeed denies doing anything wrong. Nvidia says it found no evidence that chips were diverted. Singapore says it is investigating the company under its own laws."
+  },
+  {
+   "id": "p10_28",
+   "start": 226.575,
+   "dur": 14.187,
+   "file": "/home/claude/nvidia/tts/lines/p10_28.wav",
+   "text": "In May 2026, a short seller called Culper Research claims that more than a fifth of Nvidia's AI chip revenue is really being driven by China, through diverted chips. That is an allegation too."
+  },
+  {
+   "id": "p10_29",
+   "start": 241.362,
+   "dur": 5.931,
+   "file": "/home/claude/nvidia/tts/lines/p10_29.wav",
+   "text": "Then, on October 29th, 2026, the Times publishes another report."
+  },
+  {
+   "id": "p10_30",
+   "start": 247.793,
+   "dur": 10.219,
+   "file": "/home/claude/nvidia/tts/lines/p10_30.wav",
+   "text": "It says American officials believe a former Megaspeed executive is an asset of Chinese intelligence... and that this person had been close to Jensen Huang."
+  },
+  {
+   "id": "p10_31",
+   "start": 258.612,
+   "dur": 3.221,
+   "file": "/home/claude/nvidia/tts/lines/p10_31.wav",
+   "text": "That is an allegation. No charges have been announced."
+  },
+  {
+   "id": "p10_32",
+   "start": 262.633,
+   "dur": 8.789,
+   "file": "/home/claude/nvidia/tts/lines/p10_32.wav",
+   "text": "Nvidia says the smuggling claims were investigated and debunked, and that Huang's contact with the executive was nothing unusual."
+  },
+  {
+   "id": "p10_33",
+   "start": 271.922,
+   "dur": 4.117,
+   "file": "/home/claude/nvidia/tts/lines/p10_33.wav",
+   "text": "China's foreign ministry calls the report groundless speculation."
+  },
+  {
+   "id": "p10_34",
+   "start": 276.739,
+   "dur": 3.179,
+   "file": "/home/claude/nvidia/tts/lines/p10_34.wav",
+   "text": "Ten days later, it stops being a story about chips."
+  }
+ ]
+}

@@ -35,6 +35,7 @@ def cue(lid, phrase):
     if i < 0: i = txt.lower().find(phrase.lower())
     assert i >= 0, (lid, phrase, txt)
     pre = txt[:i].rstrip()
+    if os.environ.get('NV_FAST'): return round(min(D[lid] - .15, max(.05, .12 + (D[lid] - .3) * len(pre) / max(1, len(txt)))), 3)
     if len(pre) < 2: t = lead_sil(lid)
     else:
         s, sr = kokoro().create(pre.rstrip(',;: ') + ',', voice='am_michael', speed=1.06, lang='en-us'); t = max(0, trimmed_len(s, sr) + .06)

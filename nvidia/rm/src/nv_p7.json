@@ -1,0 +1,1801 @@
+{
+ "total": 240.799,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "Where does the money come from?",
+    "n": 7,
+    "title": "The Circle"
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "deepseek",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "reuters_deepseek",
+      "y": 90,
+      "w": 1400,
+      "x": 260,
+      "hl": [],
+      "cap": "Reuters, 27 January 2025",
+      "at": [
+       "ds",
+       -0.4
+      ]
+     },
+     {
+      "k": "rows",
+      "title": "DEEPSEEK SAYS",
+      "rows": [
+       {
+        "k": "Cost to train its model",
+        "v": "under [[$6 million]]",
+        "at": "six"
+       },
+       {
+        "k": "Trained on",
+        "v": "Nvidia's lower-grade chips",
+        "at": "lower"
+       }
+      ],
+      "at": "ds",
+      "x": 210,
+      "y": 470,
+      "w": 1500,
+      "s": 46
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": "maybe",
+      "text": "If that's true: maybe the world needs far fewer chips",
+      "s": 46,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 97
+   },
+   "start": 10.0,
+   "dur": 18.956,
+   "cues": {
+    "jan": 0.27,
+    "ds": 3.779,
+    "six": 8.484,
+    "lower": 11.276,
+    "maybe": 14.391,
+    "L_p7_01": 0.15,
+    "E_p7_01": 12.971,
+    "L_p7_02": 13.471,
+    "E_p7_02": 18.356
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     13.079
+    ],
+    [
+     "ui",
+     13.779
+    ],
+    [
+     "tick",
+     18.484
+    ],
+    [
+     "tick",
+     21.276
+    ]
+   ]
+  },
+  {
+   "name": "loss",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "chart",
+      "y": 250,
+      "w": 820,
+      "h": 420,
+      "at": 0.1,
+      "dur": 1.8,
+      "pts": [
+       [
+        0,
+        100
+       ],
+       [
+        1,
+        101
+       ],
+       [
+        2,
+        99.5
+       ],
+       [
+        3,
+        100.5
+       ],
+       [
+        4,
+        83.1
+       ]
+      ],
+      "c": "red",
+      "min": 75,
+      "area": true,
+      "x": 200
+     },
+     {
+      "k": "num",
+      "y": 180,
+      "at": [
+       "fall",
+       -0.3
+      ],
+      "to": 17,
+      "unit": "%",
+      "s": 230,
+      "pre": "\u2212",
+      "uc": "red",
+      "dur": 0.8,
+      "x": 1120
+     },
+     {
+      "k": "num",
+      "y": 470,
+      "at": [
+       "bn",
+       -0.3
+      ],
+      "to": 593,
+      "unit": "B",
+      "s": 230,
+      "dur": 1.1,
+      "uc": "red",
+      "x": 1110
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": "big",
+      "text": "gone in one day: the biggest one-day loss for any company in Wall Street history",
+      "s": 36,
+      "c": "sub",
+      "w": 660,
+      "x": 1120
+     }
+    ],
+    "seed": 98,
+    "src": "The line is an illustration. Figures: Reuters, 27 January 2025.",
+    "light": "red"
+   },
+   "start": 28.956,
+   "dur": 13.168,
+   "cues": {
+    "fall": 2.31,
+    "bn": 3.851,
+    "big": 8.72,
+    "L_p7_03": -0.0,
+    "E_p7_03": 7.68,
+    "L_p7_04": 8.18,
+    "E_p7_04": 12.468
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     29.056
+    ],
+    [
+     "roll",
+     30.966,
+     31.766
+    ],
+    [
+     "land",
+     31.766
+    ],
+    [
+     "roll",
+     32.507,
+     33.607
+    ],
+    [
+     "land",
+     33.607
+    ]
+   ]
+  },
+  {
+   "name": "orders",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "cnbc_5t",
+      "y": 110,
+      "w": 1400,
+      "x": 260,
+      "hl": [
+       {
+        "b": [
+         545,
+         10,
+         829,
+         66
+        ],
+        "at": "five"
+       },
+       {
+        "b": [
+         14,
+         96,
+         208,
+         66
+        ],
+        "at": [
+         "five",
+         0.28
+        ]
+       }
+      ],
+      "cap": "CNBC, 29 October 2025",
+      "at": [
+       "five",
+       -0.6
+      ]
+     },
+     {
+      "k": "ladder",
+      "y": 400,
+      "w": 1080,
+      "h": 420,
+      "max": 5,
+      "items": [
+       {
+        "v": 1,
+        "label": "$1T",
+        "sub": "May 2023",
+        "at": 0.3
+       },
+       {
+        "v": 2,
+        "label": "$2T",
+        "sub": "Mar 2024",
+        "at": 0.5
+       },
+       {
+        "v": 3.3,
+        "label": "$3.3T",
+        "sub": "Jun 2024",
+        "at": 0.7
+       },
+       {
+        "v": 4,
+        "label": "$4T",
+        "sub": "Jul 2025",
+        "at": "four"
+       },
+       {
+        "v": 5,
+        "label": "$5T",
+        "sub": "Oct 2025",
+        "at": "five",
+        "hi": true
+       }
+      ],
+      "x": 420
+     }
+    ],
+    "seed": 99
+   },
+   "start": 42.124,
+   "dur": 13.232,
+   "cues": {
+    "then": 0.12,
+    "keep": 1.192,
+    "four": 8.307,
+    "five": 11.138,
+    "L_p7_05": -0.0,
+    "E_p7_05": 2.347,
+    "L_p7_06": 2.847,
+    "E_p7_06": 12.532
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     52.362
+    ],
+    [
+     "mark",
+     53.262
+    ],
+    [
+     "mark",
+     53.542
+    ],
+    [
+     "tick",
+     42.424
+    ],
+    [
+     "tick",
+     42.624
+    ],
+    [
+     "tick",
+     42.824
+    ],
+    [
+     "tick",
+     50.431
+    ],
+    [
+     "tick",
+     53.262
+    ]
+   ]
+  },
+  {
+   "name": "who",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "pr_openai_head",
+      "y": 80,
+      "w": 1500,
+      "x": 210,
+      "hl": [
+       {
+        "b": [
+         13,
+         76,
+         324,
+         65
+        ],
+        "at": "gw"
+       }
+      ],
+      "cap": "Nvidia newsroom, 22 September 2025",
+      "at": [
+       "sep",
+       -0.3
+      ]
+     },
+     {
+      "k": "shot",
+      "src": "pr_openai_100b",
+      "y": 290,
+      "w": 1500,
+      "x": 210,
+      "hl": [
+       {
+        "b": [
+         621,
+         5,
+         199,
+         30
+        ],
+        "at": "hund"
+       }
+      ],
+      "at": [
+       "hund",
+       -0.5
+      ]
+     },
+     {
+      "k": "flow",
+      "y": 0,
+      "bw": 420,
+      "bh": 150,
+      "nodes": [
+       {
+        "id": "a",
+        "x": 250,
+        "y": 600,
+        "label": "Nvidia",
+        "at": "sep",
+        "c": "green"
+       },
+       {
+        "id": "b",
+        "x": 1250,
+        "y": 600,
+        "label": "OpenAI",
+        "at": "sep"
+       }
+      ],
+      "arrows": [
+       {
+        "a": "a",
+        "b": "b",
+        "at": "hund",
+        "bend": -150,
+        "label": "up to $100B",
+        "pulse": true
+       },
+       {
+        "a": "b",
+        "b": "a",
+        "at": "gw",
+        "bend": -150,
+        "label": "10 gigawatts of Nvidia systems",
+        "pulse": true,
+        "s": 26
+       }
+      ],
+      "cx": true
+     }
+    ],
+    "seed": 100
+   },
+   "start": 55.356,
+   "dur": 18.16,
+   "cues": {
+    "look": 0.605,
+    "sep": 3.521,
+    "hund": 7.383,
+    "gw": 13.337,
+    "L_p7_07": -0.0,
+    "E_p7_07": 2.901,
+    "L_p7_08": 3.401,
+    "E_p7_08": 17.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     58.277
+    ],
+    [
+     "mark",
+     68.693
+    ],
+    [
+     "paper",
+     61.939
+    ],
+    [
+     "mark",
+     62.739
+    ],
+    [
+     "pop",
+     58.877
+    ],
+    [
+     "pop",
+     58.877
+    ],
+    [
+     "whoosh1",
+     62.739
+    ],
+    [
+     "whoosh1",
+     68.693
+    ]
+   ]
+  },
+  {
+   "name": "anth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "anth_ms_nv",
+      "y": 70,
+      "w": 1300,
+      "x": 310,
+      "hl": [],
+      "cap": "anthropic.com, 18 November 2025",
+      "at": 0.1
+     },
+     {
+      "k": "t",
+      "y": 830,
+      "at": "ten",
+      "text": "Nvidia: up to [[$10B]] into Anthropic",
+      "s": 46,
+      "wt": 700,
+      "x": 310
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": "buy",
+      "text": "Anthropic: capacity on Nvidia chips",
+      "s": 42,
+      "c": "sub",
+      "x": 310
+     }
+    ],
+    "seed": 101
+   },
+   "start": 73.516,
+   "dur": 11.587,
+   "cues": {
+    "nov": 0.12,
+    "ten": 2.891,
+    "buy": 6.611,
+    "L_p7_09": -0.0,
+    "E_p7_09": 10.987
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     73.516
+    ]
+   ]
+  },
+  {
+   "name": "more",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "pr_intel_head",
+      "y": 80,
+      "w": 1400,
+      "x": 260,
+      "hl": [],
+      "cap": "Nvidia newsroom, 18 September 2025",
+      "at": 0.1
+     },
+     {
+      "k": "shot",
+      "src": "pr_intel_para",
+      "y": 270,
+      "w": 1400,
+      "x": 260,
+      "hl": [
+       {
+        "b": [
+         140,
+         18,
+         173,
+         30
+        ],
+        "at": "five"
+       }
+      ],
+      "at": [
+       "five",
+       -0.2
+      ]
+     },
+     {
+      "k": "rows",
+      "title": "NVIDIA ALSO INVESTS IN",
+      "rows": [
+       {
+        "k": "xAI",
+        "v": "AI lab",
+        "at": "xai"
+       },
+       {
+        "k": "CoreWeave",
+        "v": "cloud built on Nvidia chips",
+        "at": "core"
+       },
+       {
+        "k": "Nebius",
+        "v": "cloud built on Nvidia chips",
+        "at": "neb"
+       }
+      ],
+      "at": "xai",
+      "x": 260,
+      "y": 470,
+      "w": 1400,
+      "s": 44
+     }
+    ],
+    "seed": 102
+   },
+   "start": 85.103,
+   "dur": 6.211,
+   "cues": {
+    "five": 0.597,
+    "xai": 3.252,
+    "core": 3.933,
+    "neb": 4.886,
+    "L_p7_10": -0.0,
+    "E_p7_10": 5.611
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     85.103
+    ],
+    [
+     "paper",
+     85.2
+    ],
+    [
+     "mark",
+     85.7
+    ],
+    [
+     "ui",
+     88.355
+    ],
+    [
+     "tick",
+     88.355
+    ],
+    [
+     "tick",
+     89.036
+    ],
+    [
+     "tick",
+     89.989
+    ]
+   ]
+  },
+  {
+   "name": "circular",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "yahoo_circular",
+      "y": 60,
+      "w": 1040,
+      "x": 440,
+      "hl": [],
+      "cap": "Yahoo Finance, 29 November 2025",
+      "at": [
+       "name",
+       -0.2
+      ]
+     },
+     {
+      "k": "flow",
+      "y": 0,
+      "bw": 380,
+      "bh": 140,
+      "nodes": [
+       {
+        "id": "a",
+        "x": 260,
+        "y": 640,
+        "label": "Nvidia",
+        "at": "hands",
+        "c": "green"
+       },
+       {
+        "id": "b",
+        "x": 1280,
+        "y": 640,
+        "label": "Customer",
+        "at": "hands"
+       }
+      ],
+      "arrows": [
+       {
+        "a": "a",
+        "b": "b",
+        "at": "hands",
+        "bend": -150,
+        "label": "investment",
+        "pulse": true
+       },
+       {
+        "a": "b",
+        "b": "a",
+        "at": "back",
+        "bend": -150,
+        "label": "payment for chips",
+        "pulse": true
+       }
+      ],
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 690,
+      "at": "rev",
+      "text": "\u2192 counted as [[revenue]]",
+      "s": 44,
+      "wt": 700,
+      "x": 730
+     }
+    ],
+    "seed": 103,
+    "src": "The critics' argument, as they put it. Nvidia disputes it."
+   },
+   "start": 91.314,
+   "dur": 12.798,
+   "cues": {
+    "name": 0.788,
+    "circ": 1.735,
+    "hands": 5.9,
+    "back": 8.28,
+    "rev": 10.403,
+    "L_p7_11": -0.0,
+    "E_p7_11": 3.029,
+    "L_p7_12": 3.529,
+    "E_p7_12": 11.998
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11",
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.602
+    ],
+    [
+     "pop",
+     97.214
+    ],
+    [
+     "pop",
+     97.214
+    ],
+    [
+     "whoosh1",
+     97.214
+    ],
+    [
+     "whoosh1",
+     99.594
+    ]
+   ]
+  },
+  {
+   "name": "critics",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "quote",
+      "text": "suspicious revenue recognition",
+      "who": "Michael Burry, investor",
+      "at": "susp",
+      "x": 200,
+      "y": 220,
+      "w": 1500,
+      "s": 80
+     },
+     {
+      "k": "quote",
+      "text": "Nvidia is putting money into money-losing companies so that they can order its chips.",
+      "who": "Jim Chanos, short seller",
+      "at": "chanos",
+      "x": 200,
+      "y": 560,
+      "w": 1500,
+      "s": 52,
+      "para": true
+     }
+    ],
+    "seed": 104,
+    "src": "Source: Yahoo Finance, 29 November 2025."
+   },
+   "start": 104.112,
+   "dur": 13.126,
+   "cues": {
+    "burry": 0.831,
+    "susp": 2.192,
+    "chanos": 5.885,
+    "losing": 8.691,
+    "L_p7_13": 0.0,
+    "E_p7_13": 4.267,
+    "L_p7_14": 4.767,
+    "E_p7_14": 12.426
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13",
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "msg",
+     106.304
+    ],
+    [
+     "msg",
+     109.997
+    ]
+   ]
+  },
+  {
+   "name": "memo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "nv_hq",
+      "y": 200,
+      "w": 560,
+      "h": 640,
+      "x": 130,
+      "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "pos": "70% 50%",
+      "cap": "Nvidia's answer",
+      "capS": 26,
+      "at": 0.1
+     },
+     {
+      "k": "rows",
+      "title": "NVIDIA'S MEMO TO WALL STREET ANALYSTS \u00b7 7 PAGES",
+      "rows": [
+       {
+        "k": "Growth",
+        "v": "does not rely on lending to customers",
+        "at": "lend"
+       },
+       {
+        "k": "Customers pay within",
+        "v": "[[53 days]]",
+        "at": "days"
+       }
+      ],
+      "at": "memo",
+      "x": 760,
+      "y": 220,
+      "w": 1040,
+      "s": 40
+     },
+     {
+      "k": "quote",
+      "text": "NVIDIA does not resemble historical accounting frauds",
+      "who": "Nvidia's memo",
+      "at": "fraud",
+      "x": 770,
+      "y": 600,
+      "w": 1000,
+      "s": 50
+     }
+    ],
+    "seed": 105,
+    "src": "Source: Yahoo Finance, 29 November 2025."
+   },
+   "start": 117.238,
+   "dur": 17.748,
+   "cues": {
+    "memo": 1.455,
+    "lend": 6.046,
+    "days": 10.716,
+    "fraud": 13.61,
+    "L_p7_15": 0.0,
+    "E_p7_15": 4.373,
+    "L_p7_16": 4.873,
+    "E_p7_16": 16.948
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15",
+    "p7_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     117.238
+    ],
+    [
+     "ui",
+     118.693
+    ],
+    [
+     "tick",
+     123.284
+    ],
+    [
+     "tick",
+     127.954
+    ],
+    [
+     "msg",
+     130.848
+    ]
+   ]
+  },
+  {
+   "name": "exit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "NOVEMBER 2025",
+      "rows": [
+       {
+        "k": "SoftBank",
+        "v": "sells its entire Nvidia stake",
+        "at": "sells",
+        "c": "amber"
+       }
+      ],
+      "at": "soft",
+      "x": 310,
+      "y": 130,
+      "w": 1300,
+      "s": 46
+     },
+     {
+      "k": "flow",
+      "y": 0,
+      "bw": 330,
+      "bh": 120,
+      "nodes": [
+       {
+        "id": "o",
+        "x": 220,
+        "y": 560,
+        "label": "OpenAI",
+        "at": "exit"
+       },
+       {
+        "id": "a",
+        "x": 1260,
+        "y": 380,
+        "label": "AMD",
+        "at": "amd",
+        "c": "amber"
+       },
+       {
+        "id": "b",
+        "x": 1260,
+        "y": 560,
+        "label": "Broadcom",
+        "at": "bro",
+        "c": "amber"
+       },
+       {
+        "id": "c",
+        "x": 1260,
+        "y": 740,
+        "label": "Cerebras",
+        "at": "cer",
+        "c": "amber"
+       }
+      ],
+      "arrows": [
+       {
+        "a": "o",
+        "b": "a",
+        "at": "amd",
+        "c": "sub"
+       },
+       {
+        "a": "o",
+        "b": "b",
+        "at": "bro",
+        "c": "sub"
+       },
+       {
+        "a": "o",
+        "b": "c",
+        "at": "cer",
+        "c": "sub"
+       }
+      ],
+      "cx": true
+     },
+     {
+      "k": "m",
+      "y": 480,
+      "at": "exit",
+      "text": "CHIP DEALS WITH OTHER SUPPLIERS",
+      "s": 26,
+      "x": 700
+     }
+    ],
+    "seed": 106
+   },
+   "start": 134.986,
+   "dur": 21.696,
+   "cues": {
+    "soft": 1.168,
+    "sells": 5.362,
+    "exit": 13.325,
+    "amd": 16.616,
+    "bro": 17.485,
+    "cer": 20.092,
+    "L_p7_17": -0.0,
+    "E_p7_17": 7.573,
+    "L_p7_18": 8.023,
+    "E_p7_18": 14.018,
+    "L_p7_19": 14.468,
+    "E_p7_19": 20.996
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_17",
+    "p7_18",
+    "p7_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     136.154
+    ],
+    [
+     "tick",
+     140.348
+    ],
+    [
+     "pop",
+     148.311
+    ],
+    [
+     "pop",
+     151.602
+    ],
+    [
+     "pop",
+     152.471
+    ],
+    [
+     "pop",
+     155.078
+    ],
+    [
+     "whoosh1",
+     151.602
+    ],
+    [
+     "whoosh1",
+     152.471
+    ],
+    [
+     "whoosh1",
+     155.078
+    ]
+   ]
+  },
+  {
+   "name": "tpu",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "reg_tpu",
+      "y": 90,
+      "w": 1500,
+      "x": 210,
+      "hl": [],
+      "cap": "The Register, 25 November 2025",
+      "at": 0.1
+     },
+     {
+      "k": "quote",
+      "text": "Nvidia is a generation ahead of the industry.",
+      "who": "Nvidia Newsroom, on X",
+      "at": "gen",
+      "x": 220,
+      "y": 500,
+      "w": 1400,
+      "s": 72
+     }
+    ],
+    "seed": 107
+   },
+   "start": 156.682,
+   "dur": 16.41,
+   "cues": {
+    "info": 1.481,
+    "meta": 3.804,
+    "dip": 8.849,
+    "gen": 12.967,
+    "L_p7_20": 0.0,
+    "E_p7_20": 9.429,
+    "L_p7_21": 9.929,
+    "E_p7_21": 15.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_20",
+    "p7_21"
+   ],
+   "snd": [
+    [
+     "paper",
+     156.682
+    ],
+    [
+     "msg",
+     169.649
+    ]
+   ]
+  },
+  {
+   "name": "groq",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "groq_head",
+      "y": 170,
+      "w": 900,
+      "x": 140,
+      "hl": [],
+      "cap": "Groq's own announcement, December 2025",
+      "at": 0.1
+     },
+     {
+      "k": "m",
+      "y": 250,
+      "at": [
+       "twenty",
+       -0.4
+      ],
+      "text": "REPORTED PRICE",
+      "s": 30,
+      "x": 1150
+     },
+     {
+      "k": "num",
+      "y": 300,
+      "at": [
+       "twenty",
+       -0.3
+      ],
+      "to": 20,
+      "unit": "B",
+      "s": 300,
+      "dur": 1.0,
+      "x": 1140
+     },
+     {
+      "k": "t",
+      "y": 660,
+      "at": "hire",
+      "text": "and its chief executive joins Nvidia",
+      "s": 38,
+      "c": "sub",
+      "w": 620,
+      "x": 1150
+     }
+    ],
+    "seed": 108
+   },
+   "start": 173.092,
+   "dur": 9.965,
+   "cues": {
+    "month": 0.12,
+    "twenty": 2.085,
+    "grok": 6.776,
+    "hire": 7.537,
+    "L_p7_22": 0.0,
+    "E_p7_22": 9.365
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_22"
+   ],
+   "snd": [
+    [
+     "paper",
+     173.092
+    ],
+    [
+     "roll",
+     174.877,
+     175.877
+    ],
+    [
+     "land",
+     175.877
+    ]
+   ]
+  },
+  {
+   "name": "doubts",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "EARLY 2026",
+      "rows": [
+       {
+        "k": "The Wall Street Journal reports",
+        "v": "doubts inside Nvidia about the OpenAI deal",
+        "at": "doubts",
+        "c": "amber"
+       },
+       {
+        "k": "Jensen Huang",
+        "v": "\"nonsense\"",
+        "at": "non"
+       }
+      ],
+      "at": "wsj",
+      "x": 180,
+      "y": 300,
+      "w": 1560,
+      "s": 44
+     },
+     {
+      "k": "avatar",
+      "y": 600,
+      "w": 400,
+      "at": "non",
+      "photo": "jensen1_av",
+      "size": 190,
+      "x": 760
+     }
+    ],
+    "seed": 109
+   },
+   "start": 183.057,
+   "dur": 11.8,
+   "cues": {
+    "wsj": 1.521,
+    "doubts": 6.115,
+    "non": 10.241,
+    "L_p7_23": 0.0,
+    "E_p7_23": 11.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     184.578
+    ],
+    [
+     "tick",
+     189.172
+    ],
+    [
+     "tick",
+     193.298
+    ],
+    [
+     "pop",
+     193.298
+    ]
+   ]
+  },
+  {
+   "name": "trillion",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "avatar",
+      "y": 270,
+      "w": 440,
+      "at": "mar",
+      "photo": "jensen2_av",
+      "name": "Jensen Huang",
+      "role": "March 2026",
+      "size": 240,
+      "x": 150
+     },
+     {
+      "k": "m",
+      "y": 270,
+      "at": [
+       "tril",
+       -0.5
+      ],
+      "text": "ORDERS EXPECTED FOR ITS TWO NEWEST GENERATIONS OF CHIPS",
+      "s": 26,
+      "x": 700
+     },
+     {
+      "k": "num",
+      "y": 330,
+      "at": [
+       "tril",
+       -0.3
+      ],
+      "to": 1,
+      "unit": "T",
+      "s": 400,
+      "dur": 1.0,
+      "x": 690
+     }
+    ],
+    "seed": 110,
+    "src": "Source: Investing.com via Yahoo Finance, 17 March 2026."
+   },
+   "start": 194.857,
+   "dur": 10.968,
+   "cues": {
+    "mar": 2.476,
+    "tril": 5.19,
+    "L_p7_24": 0.0,
+    "E_p7_24": 10.368
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_24"
+   ],
+   "snd": [
+    [
+     "pop",
+     197.333
+    ],
+    [
+     "roll",
+     199.747,
+     200.747
+    ],
+    [
+     "land",
+     200.747
+    ]
+   ]
+  },
+  {
+   "name": "peak",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 160,
+      "at": 0.2,
+      "text": "NVIDIA'S MARKET VALUE \u00b7 AUTUMN 2026",
+      "s": 30,
+      "x": 220
+     },
+     {
+      "k": "chart",
+      "y": 260,
+      "w": 1000,
+      "h": 440,
+      "at": "oct",
+      "dur": 4.5,
+      "pts": [
+       [
+        0,
+        5.2
+       ],
+       [
+        1,
+        5.45
+       ],
+       [
+        2,
+        5.78
+       ],
+       [
+        3,
+        5.5
+       ],
+       [
+        4,
+        5.2
+       ],
+       [
+        5,
+        4.9
+       ],
+       [
+        6,
+        4.6
+       ]
+      ],
+      "min": 4,
+      "area": true,
+      "head": {
+       "unit": "T",
+       "dec": 2
+      },
+      "x": 220
+     },
+     {
+      "k": "t",
+      "y": 730,
+      "at": "worth",
+      "text": "6 October: a record",
+      "s": 38,
+      "c": "sub",
+      "x": 230
+     },
+     {
+      "k": "t",
+      "y": 330,
+      "at": "debt",
+      "text": "Investors grow nervous about the debt behind AI data centres",
+      "s": 40,
+      "c": "sub",
+      "w": 460,
+      "x": 1330
+     },
+     {
+      "k": "num",
+      "y": 540,
+      "at": [
+       "fifth",
+       -0.2
+      ],
+      "to": 20,
+      "unit": "%",
+      "s": 190,
+      "pre": "\u2212",
+      "uc": "red",
+      "dur": 0.8,
+      "x": 1320
+     },
+     {
+      "k": "t",
+      "y": 750,
+      "at": [
+       "fifth",
+       0.5
+      ],
+      "text": "by early November",
+      "s": 36,
+      "c": "dim",
+      "x": 1330
+     }
+    ],
+    "seed": 111,
+    "src": "The line between the points is an illustration. Figures: Motley Fool, 10 November 2026."
+   },
+   "start": 205.825,
+   "dur": 23.365,
+   "cues": {
+    "oct": 0.305,
+    "worth": 9.283,
+    "slide": 12.008,
+    "debt": 15.374,
+    "fifth": 21.088,
+    "L_p7_25": 0.0,
+    "E_p7_25": 10.944,
+    "L_p7_26": 11.444,
+    "E_p7_26": 22.665
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_25",
+    "p7_26"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     206.13
+    ],
+    [
+     "roll",
+     226.713,
+     227.513
+    ],
+    [
+     "land",
+     227.513
+    ]
+   ]
+  },
+  {
+   "name": "two",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "pr_ceo",
+      "y": 140,
+      "w": 1400,
+      "x": 260,
+      "hl": [
+       {
+        "b": [
+         109,
+         96,
+         255,
+         24
+        ],
+        "at": "before"
+       }
+      ],
+      "crop": 212,
+      "cap": "Nvidia press release, 12 November 2026",
+      "at": 0.1
+     },
+     {
+      "k": "term",
+      "y": 620,
+      "w": 1300,
+      "s": 40,
+      "minH": 200,
+      "at": "two",
+      "lines": [
+       {
+        "at": "two",
+        "prompt": "nvidia:~$",
+        "text": "two things about how Nvidia is built",
+        "typed": 1.4
+       }
+      ],
+      "x": 310
+     }
+    ],
+    "seed": 112
+   },
+   "start": 229.19,
+   "dur": 11.309,
+   "cues": {
+    "before": 0.28,
+    "two": 7.191,
+    "L_p7_27": 0.0,
+    "E_p7_27": 2.965,
+    "L_p7_28": 3.565,
+    "E_p7_28": 9.709
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_27",
+    "p7_28"
+   ],
+   "snd": [
+    [
+     "paper",
+     229.19
+    ],
+    [
+     "mark",
+     229.47
+    ],
+    [
+     "type",
+     236.381,
+     1.4,
+     19
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 10.15,
+   "dur": 12.821,
+   "file": "/home/claude/nvidia/tts/lines/p7_01.wav",
+   "text": "January 27th, 2025. A Chinese startup called DeepSeek says it has trained a powerful AI model for under six million dollars... on Nvidia's lower-grade chips."
+  },
+  {
+   "id": "p7_02",
+   "start": 23.471,
+   "dur": 4.885,
+   "file": "/home/claude/nvidia/tts/lines/p7_02.wav",
+   "text": "If that's true, maybe the world doesn't need nearly as many chips as everyone thought."
+  },
+  {
+   "id": "p7_03",
+   "start": 28.956,
+   "dur": 7.68,
+   "file": "/home/claude/nvidia/tts/lines/p7_03.wav",
+   "text": "Nvidia's shares fall almost seventeen percent. $593 billion of value disappears in one day."
+  },
+  {
+   "id": "p7_04",
+   "start": 37.136,
+   "dur": 4.288,
+   "file": "/home/claude/nvidia/tts/lines/p7_04.wav",
+   "text": "It's the biggest one-day loss for any company in the history of Wall Street."
+  },
+  {
+   "id": "p7_05",
+   "start": 42.124,
+   "dur": 2.347,
+   "file": "/home/claude/nvidia/tts/lines/p7_05.wav",
+   "text": "And then... the orders keep coming anyway."
+  },
+  {
+   "id": "p7_06",
+   "start": 44.971,
+   "dur": 9.685,
+   "file": "/home/claude/nvidia/tts/lines/p7_06.wav",
+   "text": "In July 2025, Nvidia becomes the first company ever to close above four trillion dollars. In October: five trillion."
+  },
+  {
+   "id": "p7_07",
+   "start": 55.356,
+   "dur": 2.901,
+   "file": "/home/claude/nvidia/tts/lines/p7_07.wav",
+   "text": "But look at who's buying, and where their money comes from."
+  },
+  {
+   "id": "p7_08",
+   "start": 58.757,
+   "dur": 14.059,
+   "file": "/home/claude/nvidia/tts/lines/p7_08.wav",
+   "text": "September 2025. Nvidia says it will invest up to a hundred billion dollars in OpenAI. OpenAI, in turn, will build at least ten gigawatts of data centres on Nvidia systems."
+  },
+  {
+   "id": "p7_09",
+   "start": 73.516,
+   "dur": 10.987,
+   "file": "/home/claude/nvidia/tts/lines/p7_09.wav",
+   "text": "November 2025. Nvidia commits up to ten billion to Anthropic. Anthropic commits to buying computing capacity that runs on Nvidia chips."
+  },
+  {
+   "id": "p7_10",
+   "start": 85.103,
+   "dur": 5.611,
+   "file": "/home/claude/nvidia/tts/lines/p7_10.wav",
+   "text": "It puts five billion into Intel. It invests in x-A-I, in CoreWeave, in Nebius."
+  },
+  {
+   "id": "p7_11",
+   "start": 91.314,
+   "dur": 3.029,
+   "file": "/home/claude/nvidia/tts/lines/p7_11.wav",
+   "text": "Critics have a name for this. Circular financing."
+  },
+  {
+   "id": "p7_12",
+   "start": 94.843,
+   "dur": 8.469,
+   "file": "/home/claude/nvidia/tts/lines/p7_12.wav",
+   "text": "The argument goes like this. Nvidia hands a customer money. The customer hands it back, for chips. Nvidia counts it as revenue."
+  },
+  {
+   "id": "p7_13",
+   "start": 104.112,
+   "dur": 4.267,
+   "file": "/home/claude/nvidia/tts/lines/p7_13.wav",
+   "text": "The investor Michael Burry calls it suspicious revenue recognition."
+  },
+  {
+   "id": "p7_14",
+   "start": 108.879,
+   "dur": 7.659,
+   "file": "/home/claude/nvidia/tts/lines/p7_14.wav",
+   "text": "The short seller Jim Chanos says Nvidia is putting money into money-losing companies so that they can order its chips."
+  },
+  {
+   "id": "p7_15",
+   "start": 117.238,
+   "dur": 4.373,
+   "file": "/home/claude/nvidia/tts/lines/p7_15.wav",
+   "text": "Nvidia's answer is a seven-page memo to Wall Street analysts."
+  },
+  {
+   "id": "p7_16",
+   "start": 122.111,
+   "dur": 12.075,
+   "file": "/home/claude/nvidia/tts/lines/p7_16.wav",
+   "text": "Its position: it doesn't rely on lending to customers to grow. Its customers pay within fifty-three days. And, in its words, Nvidia does not resemble historical accounting frauds."
+  },
+  {
+   "id": "p7_17",
+   "start": 134.986,
+   "dur": 7.573,
+   "file": "/home/claude/nvidia/tts/lines/p7_17.wav",
+   "text": "That same month, SoftBank, one of the biggest technology investors in the world, sells its entire Nvidia stake."
+  },
+  {
+   "id": "p7_18",
+   "start": 143.009,
+   "dur": 5.995,
+   "file": "/home/claude/nvidia/tts/lines/p7_18.wav",
+   "text": "And Nvidia's customers have noticed how much they're paying. Some of them start looking for an exit."
+  },
+  {
+   "id": "p7_19",
+   "start": 149.454,
+   "dur": 6.528,
+   "file": "/home/claude/nvidia/tts/lines/p7_19.wav",
+   "text": "OpenAI signs chip deals with A-M-D, with Broadcom, and with a startup called Cerebras."
+  },
+  {
+   "id": "p7_20",
+   "start": 156.682,
+   "dur": 9.429,
+   "file": "/home/claude/nvidia/tts/lines/p7_20.wav",
+   "text": "In November 2025, The Information reports that Meta is in talks to use Google's own AI chips. Nvidia's shares dip."
+  },
+  {
+   "id": "p7_21",
+   "start": 166.611,
+   "dur": 5.781,
+   "file": "/home/claude/nvidia/tts/lines/p7_21.wav",
+   "text": "Nvidia's response, posted on X: Nvidia is a generation ahead of the industry."
+  },
+  {
+   "id": "p7_22",
+   "start": 173.092,
+   "dur": 9.365,
+   "file": "/home/claude/nvidia/tts/lines/p7_22.wav",
+   "text": "A month later, it agrees to pay twenty billion dollars to license the technology of a chip startup called Grok... and hire its chief executive."
+  },
+  {
+   "id": "p7_23",
+   "start": 183.057,
+   "dur": 11.2,
+   "file": "/home/claude/nvidia/tts/lines/p7_23.wav",
+   "text": "In early 2026, the Wall Street Journal reports that people inside Nvidia have doubts about the OpenAI deal. Huang calls the report nonsense."
+  },
+  {
+   "id": "p7_24",
+   "start": 194.857,
+   "dur": 10.368,
+   "file": "/home/claude/nvidia/tts/lines/p7_24.wav",
+   "text": "And the numbers keep climbing. In March 2026, Huang says Nvidia expects a trillion dollars of orders for its two newest generations of chips."
+  },
+  {
+   "id": "p7_25",
+   "start": 205.825,
+   "dur": 10.944,
+   "file": "/home/claude/nvidia/tts/lines/p7_25.wav",
+   "text": "On October 6th, 2026, Nvidia closes at the highest price in its history. The company is worth about $5.78 trillion."
+  },
+  {
+   "id": "p7_26",
+   "start": 217.269,
+   "dur": 11.221,
+   "file": "/home/claude/nvidia/tts/lines/p7_26.wav",
+   "text": "Then it starts to slide. Investors are getting nervous about the debt being used to build AI data centres. By early November, the stock has lost about a fifth of its value."
+  },
+  {
+   "id": "p7_27",
+   "start": 229.19,
+   "dur": 2.965,
+   "file": "/home/claude/nvidia/tts/lines/p7_27.wav",
+   "text": "And that's before the news this video opened with."
+  },
+  {
+   "id": "p7_28",
+   "start": 232.755,
+   "dur": 6.144,
+   "file": "/home/claude/nvidia/tts/lines/p7_28.wav",
+   "text": "To understand why that news hit so hard, you need to know two things about how Nvidia is built."
+  }
+ ]
+}

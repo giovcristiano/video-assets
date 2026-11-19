@@ -1,0 +1,1269 @@
+{
+ "total": 175.129,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "Who actually makes Nvidia's chips?",
+    "n": 9,
+    "title": "The Island"
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "fabless",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "k10_fabless",
+      "y": 110,
+      "w": 1560,
+      "x": 180,
+      "hl": [
+       {
+        "b": [
+         116,
+         43,
+         448,
+         19
+        ],
+        "at": "make",
+        "d": 0.8
+       }
+      ],
+      "cap": "Nvidia's annual report \u00b7 filed with the SEC",
+      "at": 0.1
+     },
+     {
+      "k": "shot",
+      "src": "k10_foundries",
+      "y": 470,
+      "w": 1560,
+      "x": 180,
+      "hl": [
+       {
+        "b": [
+         1273,
+         40,
+         267,
+         19
+        ],
+        "at": "else"
+       },
+       {
+        "b": [
+         18,
+         64,
+         640,
+         20
+        ],
+        "at": [
+         "else",
+         0.5
+        ],
+        "d": 0.9
+       }
+      ],
+      "at": [
+       "designs",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 127
+   },
+   "start": 10.0,
+   "dur": 9.314,
+   "cues": {
+    "surp": 1.422,
+    "make": 2.793,
+    "designs": 5.032,
+    "else": 7.674,
+    "L_p9_01": 0.15,
+    "E_p9_01": 4.289,
+    "L_p9_02": 4.789,
+    "E_p9_02": 8.714
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     10.0
+    ],
+    [
+     "mark",
+     12.793
+    ],
+    [
+     "paper",
+     14.432
+    ],
+    [
+     "mark",
+     17.674
+    ],
+    [
+     "mark",
+     18.174
+    ]
+   ]
+  },
+  {
+   "name": "y1997",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "riva128",
+      "y": 170,
+      "w": 560,
+      "h": 560,
+      "x": 140,
+      "credit": "Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "cap": "The chip it needs built: RIVA 128",
+      "at": 0.1
+     },
+     {
+      "k": "t",
+      "y": 190,
+      "at": "y97",
+      "text": "1997",
+      "s": 190,
+      "wt": 850,
+      "x": 800
+     },
+     {
+      "k": "people",
+      "y": 470,
+      "n": 55,
+      "keep": 55,
+      "per": 11,
+      "d": 40,
+      "g": 14,
+      "at": "emp",
+      "x": 810
+     },
+     {
+      "k": "t",
+      "y": 780,
+      "at": "factory",
+      "text": "50 to 60 employees, and no factory",
+      "s": 42,
+      "c": "sub",
+      "x": 810
+     }
+    ],
+    "seed": 128
+   },
+   "start": 19.314,
+   "dur": 12.556,
+   "cues": {
+    "story": 0.287,
+    "y97": 4.439,
+    "emp": 5.712,
+    "factory": 8.632,
+    "L_p9_03": -0.0,
+    "E_p9_03": 3.52,
+    "L_p9_04": 4.02,
+    "E_p9_04": 11.956
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03",
+    "p9_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     19.314
+    ],
+    [
+     "ticks",
+     25.026,
+     8,
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "tsmc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "tsmc",
+      "y": 110,
+      "w": 1040,
+      "h": 694,
+      "x": 140,
+      "credit": "Photo: 4300streetcar \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "cap": "A TSMC fab, Taiwan",
+      "at": [
+       "taiwan",
+       -0.3
+      ]
+     },
+     {
+      "k": "t",
+      "y": 200,
+      "at": "tsmc",
+      "text": "TSMC",
+      "s": 150,
+      "wt": 900,
+      "x": 1260
+     },
+     {
+      "k": "m",
+      "y": 380,
+      "at": "tsmc",
+      "text": "TAIWAN SEMICONDUCTOR\nMANUFACTURING COMPANY",
+      "s": 24,
+      "x": 1266
+     },
+     {
+      "k": "phone",
+      "y": 560,
+      "at": "sj",
+      "s": 0.9,
+      "from": "Nvidia",
+      "to": "TSMC's San Jose office",
+      "x": 1260
+     },
+     {
+      "k": "t",
+      "y": 870,
+      "at": "nobody",
+      "text": "no reply",
+      "s": 40,
+      "c": "red",
+      "x": 1270
+     }
+    ],
+    "seed": 129
+   },
+   "start": 31.87,
+   "dur": 11.831,
+   "cues": {
+    "taiwan": 1.713,
+    "tsmc": 5.696,
+    "sj": 8.774,
+    "nobody": 9.425,
+    "L_p9_05": -0.0,
+    "E_p9_05": 6.528,
+    "L_p9_06": 7.028,
+    "E_p9_06": 11.231
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05",
+    "p9_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     33.033
+    ],
+    [
+     "ui",
+     40.644
+    ]
+   ]
+  },
+  {
+   "name": "letter",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "letter",
+      "y": 60,
+      "w": 760,
+      "at": "letter",
+      "open": "mail",
+      "stamp": "1997",
+      "lines": [
+       {
+        "text": "To: Morris Chang",
+        "b": true
+       },
+       {
+        "text": "Founder, TSMC"
+       },
+       {
+        "text": "From: Jensen Huang, Nvidia",
+        "gap": 26
+       }
+      ],
+      "x": 150
+     },
+     {
+      "k": "shot",
+      "src": "acquired_chang",
+      "y": 150,
+      "w": 520,
+      "x": 1080,
+      "hl": [],
+      "cap": "Chang told the story on the Acquired podcast",
+      "at": [
+       "chang",
+       0.2
+      ]
+     },
+     {
+      "k": "t",
+      "y": 790,
+      "at": "curious",
+      "text": "It made him [[curious]]",
+      "s": 46,
+      "wt": 700,
+      "x": 1080
+     },
+     {
+      "k": "t",
+      "y": 860,
+      "at": "irr",
+      "text": "and irritated him a little",
+      "s": 40,
+      "c": "sub",
+      "x": 1080
+     }
+    ],
+    "seed": 130,
+    "src": "Envelope: an illustration. Only who wrote to whom is known."
+   },
+   "start": 43.701,
+   "dur": 10.33,
+   "cues": {
+    "letter": 0.361,
+    "chang": 2.438,
+    "mail": 3.693,
+    "curious": 7.34,
+    "irr": 8.151,
+    "L_p9_07": -0.0,
+    "E_p9_07": 4.501,
+    "L_p9_08": 5.001,
+    "E_p9_08": 9.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07",
+    "p9_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     44.062
+    ],
+    [
+     "paper",
+     47.394
+    ],
+    [
+     "paper",
+     46.039
+    ]
+   ]
+  },
+  {
+   "name": "call",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "phone",
+      "y": 280,
+      "at": "dials",
+      "pick": "ans",
+      "s": 1.25,
+      "from": "Morris Chang",
+      "to": "the number on the letterhead",
+      "x": 160
+     },
+     {
+      "k": "quote",
+      "text": "Quiet! Morris Chang is calling me!",
+      "who": "Jensen Huang, as Chang remembers it",
+      "at": "quiet",
+      "x": 920,
+      "y": 330,
+      "w": 880,
+      "s": 76,
+      "photo": "jensen1_av"
+     }
+    ],
+    "seed": 131
+   },
+   "start": 54.031,
+   "dur": 13.972,
+   "cues": {
+    "due": 1.356,
+    "dials": 3.774,
+    "ans": 6.508,
+    "noise": 7.817,
+    "quiet": 10.91,
+    "L_p9_09": -0.0,
+    "E_p9_09": 5.888,
+    "L_p9_10": 6.388,
+    "E_p9_10": 13.172
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09",
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.805
+    ],
+    [
+     "pop",
+     60.539
+    ],
+    [
+     "msg",
+     64.941
+    ]
+   ]
+  },
+  {
+   "name": "bold",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "avatar",
+      "y": 220,
+      "w": 420,
+      "at": "meet",
+      "photo": "jensen1_av",
+      "name": "Jensen Huang",
+      "size": 220,
+      "x": 160
+     },
+     {
+      "k": "avatar",
+      "y": 220,
+      "w": 420,
+      "at": "meet",
+      "ini": "MC",
+      "name": "Morris Chang",
+      "role": "founder of TSMC",
+      "size": 220,
+      "x": 600
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": "save",
+      "text": "\"This chip will save Nvidia, and make it one of your major customers\"",
+      "s": 38,
+      "c": "sub",
+      "w": 840,
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 240,
+      "at": [
+       "fifty",
+       -0.4
+      ],
+      "text": "A MAJOR TSMC CUSTOMER, THEN",
+      "s": 30,
+      "x": 1150
+     },
+     {
+      "k": "num",
+      "y": 290,
+      "at": [
+       "fifty",
+       -0.3
+      ],
+      "to": 50,
+      "unit": "M",
+      "s": 260,
+      "dur": 1.0,
+      "x": 1140
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": [
+       "fifty",
+       0.5
+      ],
+      "text": "a year",
+      "s": 40,
+      "c": "sub",
+      "x": 1150
+     },
+     {
+      "k": "quote",
+      "text": "quite a bold statement",
+      "who": "Morris Chang",
+      "at": "boldq",
+      "x": 1150,
+      "y": 680,
+      "w": 640,
+      "s": 50
+     }
+    ],
+    "seed": 132
+   },
+   "start": 68.003,
+   "dur": 15.024,
+   "cues": {
+    "meet": 0.12,
+    "save": 3.082,
+    "major": 5.914,
+    "fifty": 10.097,
+    "boldq": 12.736,
+    "L_p9_11": 0.0,
+    "E_p9_11": 7.189,
+    "L_p9_12": 7.689,
+    "E_p9_12": 14.324
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11",
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "pop",
+     68.123
+    ],
+    [
+     "pop",
+     68.123
+    ],
+    [
+     "roll",
+     77.8,
+     78.8
+    ],
+    [
+     "land",
+     78.8
+    ],
+    [
+     "msg",
+     80.739
+    ]
+   ]
+  },
+  {
+   "name": "top",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rows",
+      "title": "NVIDIA AMONG TSMC'S CUSTOMERS",
+      "rows": [
+       {
+        "k": "Within two to three years",
+        "v": "top five",
+        "at": "five"
+       },
+       {
+        "k": "2023, one estimate",
+        "v": "pays TSMC [[$7.7B]]",
+        "at": "pays"
+       }
+      ],
+      "at": "five",
+      "x": 210,
+      "y": 120,
+      "w": 1500,
+      "s": 46
+     },
+     {
+      "k": "shot",
+      "src": "eweek_tsmc",
+      "y": 470,
+      "w": 1500,
+      "x": 210,
+      "hl": [],
+      "cap": "eWeek, 23 January 2026",
+      "at": [
+       "pod",
+       -0.3
+      ]
+     },
+     {
+      "k": "quote",
+      "text": "Morris will be happy to know Nvidia is TSMC's largest customer now.",
+      "who": "Jensen Huang",
+      "at": "largest",
+      "x": 220,
+      "y": 700,
+      "w": 1480,
+      "s": 50,
+      "photo": "jensen1_av"
+     }
+    ],
+    "seed": 133
+   },
+   "start": 83.027,
+   "dur": 25.388,
+   "cues": {
+    "five": 3.379,
+    "pays": 10.711,
+    "pod": 16.466,
+    "largest": 22.643,
+    "L_p9_13": -0.0,
+    "E_p9_13": 4.224,
+    "L_p9_14": 4.674,
+    "E_p9_14": 12.397,
+    "L_p9_15": 12.897,
+    "E_p9_15": 24.588
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_14",
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     86.406
+    ],
+    [
+     "tick",
+     86.406
+    ],
+    [
+     "tick",
+     93.738
+    ],
+    [
+     "paper",
+     98.893
+    ],
+    [
+     "msg",
+     105.67
+    ]
+   ]
+  },
+  {
+   "name": "circle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "taipei",
+      "y": 110,
+      "w": 760,
+      "h": 500,
+      "x": 140,
+      "credit": "Photo: Debjyoti Bardhan \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "cap": "Taiwan: where he was born, where the chips are made",
+      "at": 0.1
+     },
+     {
+      "k": "photo",
+      "src": "jensen2",
+      "y": 110,
+      "w": 380,
+      "h": 500,
+      "x": 980,
+      "credit": "Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "pos": "50% 22%",
+      "at": "boy"
+     },
+     {
+      "k": "shot",
+      "src": "k10_taiwan",
+      "y": 760,
+      "w": 1640,
+      "x": 140,
+      "hl": [
+       {
+        "b": [
+         19,
+         65,
+         662,
+         22
+        ],
+        "at": "geo",
+        "d": 0.9
+       }
+      ],
+      "cap": "Nvidia's annual report \u00b7 risk factors",
+      "at": [
+       "itself",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 134
+   },
+   "start": 108.415,
+   "dur": 17.712,
+   "cues": {
+    "boy": 1.32,
+    "dep": 3.595,
+    "itself": 8.32,
+    "geo": 12.26,
+    "L_p9_16": -0.0,
+    "E_p9_16": 6.997,
+    "L_p9_17": 7.497,
+    "E_p9_17": 17.012
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16",
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     108.415
+    ],
+    [
+     "paper",
+     109.485
+    ],
+    [
+     "paper",
+     116.135
+    ],
+    [
+     "mark",
+     120.675
+    ]
+   ]
+  },
+  {
+   "name": "arizona",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "blog_tsmc_head",
+      "y": 90,
+      "w": 1000,
+      "x": 120,
+      "hl": [
+       {
+        "b": [
+         496,
+         76,
+         665,
+         60
+        ],
+        "at": "soil"
+       }
+      ],
+      "cap": "Nvidia's own blog, 17 October 2025",
+      "at": [
+       "oct",
+       -0.3
+      ]
+     },
+     {
+      "k": "shot",
+      "src": "blog_tsmc_para",
+      "y": 330,
+      "w": 1000,
+      "x": 120,
+      "hl": [
+       {
+        "b": [
+         716,
+         72,
+         390,
+         37
+        ],
+        "at": [
+         "soil",
+         -0.4
+        ]
+       },
+       {
+        "b": [
+         59,
+         122,
+         107,
+         37
+        ],
+        "at": "soil"
+       }
+      ],
+      "at": [
+       "phx",
+       0
+      ]
+     },
+     {
+      "k": "photo",
+      "src": "tsmc_az",
+      "y": 90,
+      "w": 600,
+      "h": 450,
+      "x": 1200,
+      "credit": "Photo: Hunter Trick \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "cap": "TSMC's site in Phoenix, Arizona",
+      "capS": 24,
+      "at": [
+       "phx",
+       -0.2
+      ]
+     },
+     {
+      "k": "quote",
+      "text": "We've ordered in the millions.",
+      "who": "Jensen Huang",
+      "at": "mil",
+      "x": 130,
+      "y": 640,
+      "w": 1000,
+      "s": 64,
+      "photo": "jensen1_av"
+     }
+    ],
+    "seed": 135
+   },
+   "start": 126.127,
+   "dur": 19.61,
+   "cues": {
+    "hedge": 0.505,
+    "oct": 2.044,
+    "phx": 6.276,
+    "soil": 12.895,
+    "mil": 17.73,
+    "L_p9_18": -0.0,
+    "E_p9_18": 14.229,
+    "L_p9_19": 14.729,
+    "E_p9_19": 18.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_18",
+    "p9_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     127.571
+    ],
+    [
+     "mark",
+     139.022
+    ],
+    [
+     "paper",
+     132.103
+    ],
+    [
+     "mark",
+     138.622
+    ],
+    [
+     "mark",
+     139.022
+    ],
+    [
+     "paper",
+     131.953
+    ],
+    [
+     "msg",
+     143.857
+    ]
+   ]
+  },
+  {
+   "name": "pledges",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "tsmc_az",
+      "y": 150,
+      "w": 700,
+      "h": 525,
+      "x": 130,
+      "credit": "Photo: Hunter Trick \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "at": -1
+     },
+     {
+      "k": "m",
+      "y": 170,
+      "at": [
+       "az",
+       -0.4
+      ],
+      "text": "TSMC'S ARIZONA SITE, EVENTUALLY",
+      "s": 30,
+      "x": 930
+     },
+     {
+      "k": "num",
+      "y": 210,
+      "at": [
+       "az",
+       -0.3
+      ],
+      "to": 165,
+      "unit": "B",
+      "s": 230,
+      "dur": 1.0,
+      "x": 920
+     },
+     {
+      "k": "t",
+      "y": 450,
+      "at": "six",
+      "text": "six factories",
+      "s": 40,
+      "c": "sub",
+      "x": 934
+     },
+     {
+      "k": "m",
+      "y": 590,
+      "at": [
+       "nv",
+       -0.4
+      ],
+      "text": "NVIDIA'S PLEDGE FOR U.S. AI INFRASTRUCTURE",
+      "s": 30,
+      "x": 930
+     },
+     {
+      "k": "num",
+      "y": 630,
+      "at": [
+       "nv",
+       -0.3
+      ],
+      "to": 500,
+      "unit": "B",
+      "s": 230,
+      "dur": 1.1,
+      "x": 920
+     }
+    ],
+    "seed": 136,
+    "src": "Source: Arizona Technology Council, 23 October 2025."
+   },
+   "start": 145.737,
+   "dur": 14.647,
+   "cues": {
+    "az": 4.35,
+    "six": 6.295,
+    "nv": 9.26,
+    "L_p9_20": -0.0,
+    "E_p9_20": 7.744,
+    "L_p9_21": 8.244,
+    "E_p9_21": 14.047
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20",
+    "p9_21"
+   ],
+   "snd": [
+    [
+     "roll",
+     149.787,
+     150.787
+    ],
+    [
+     "land",
+     150.787
+    ],
+    [
+     "roll",
+     154.697,
+     155.797
+    ],
+    [
+     "land",
+     155.797
+    ]
+   ]
+  },
+  {
+   "name": "between",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 137,
+    "map": {
+     "keys": [
+      [
+       0,
+       760,
+       430,
+       2.2
+      ],
+      [
+       [
+        "island",
+        0.4
+       ],
+       640,
+       440,
+       3.0
+      ],
+      [
+       60,
+       640,
+       440,
+       3.2
+      ]
+     ],
+     "hl": {
+      "Taiwan": "island",
+      "China": "two",
+      "United States of America": "two"
+     },
+     "pins": [
+      {
+       "p": "taipei",
+       "at": "island",
+       "label": "Taiwan"
+      },
+      {
+       "p": "beijing",
+       "at": "two",
+       "label": "Beijing",
+       "side": "left"
+      },
+      {
+       "p": "dc",
+       "at": [
+        "two",
+        0.3
+       ],
+       "label": "Washington",
+       "side": "left"
+      }
+     ],
+     "routes": []
+    }
+   },
+   "start": 160.384,
+   "dur": 14.445,
+   "cues": {
+    "one": 0.306,
+    "island": 3.661,
+    "two": 5.463,
+    "both": 9.253,
+    "L_p9_22": -0.0,
+    "E_p9_22": 8.128,
+    "L_p9_23": 8.728,
+    "E_p9_23": 12.845
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_22",
+    "p9_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     164.045
+    ],
+    [
+     "ui",
+     165.847
+    ],
+    [
+     "ui",
+     166.147
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 10.15,
+   "dur": 4.139,
+   "file": "/home/claude/nvidia/tts/lines/p9_01.wav",
+   "text": "Here's something that surprises people. Nvidia doesn't make its chips."
+  },
+  {
+   "id": "p9_02",
+   "start": 14.789,
+   "dur": 3.925,
+   "file": "/home/claude/nvidia/tts/lines/p9_02.wav",
+   "text": "It designs them. The manufacturing is done by someone else."
+  },
+  {
+   "id": "p9_03",
+   "start": 19.314,
+   "dur": 3.52,
+   "file": "/home/claude/nvidia/tts/lines/p9_03.wav",
+   "text": "And that story also starts with Huang nearly out of money."
+  },
+  {
+   "id": "p9_04",
+   "start": 23.334,
+   "dur": 7.936,
+   "file": "/home/claude/nvidia/tts/lines/p9_04.wav",
+   "text": "It's 1997. Nvidia has fifty or sixty employees, and it needs a factory willing to build its next chip."
+  },
+  {
+   "id": "p9_05",
+   "start": 31.87,
+   "dur": 6.528,
+   "file": "/home/claude/nvidia/tts/lines/p9_05.wav",
+   "text": "The one Huang wants is in Taiwan. Taiwan Semiconductor Manufacturing Company. T-S-M-C."
+  },
+  {
+   "id": "p9_06",
+   "start": 38.898,
+   "dur": 4.203,
+   "file": "/home/claude/nvidia/tts/lines/p9_06.wav",
+   "text": "He contacts its office in San Jose. Nobody gets back to him."
+  },
+  {
+   "id": "p9_07",
+   "start": 43.701,
+   "dur": 4.501,
+   "file": "/home/claude/nvidia/tts/lines/p9_07.wav",
+   "text": "So he writes a letter, addressed to the founder, Morris Chang, and puts it in the mail."
+  },
+  {
+   "id": "p9_08",
+   "start": 48.702,
+   "dur": 4.629,
+   "file": "/home/claude/nvidia/tts/lines/p9_08.wav",
+   "text": "Chang would later say the letter made him curious... and irritated him a little."
+  },
+  {
+   "id": "p9_09",
+   "start": 54.031,
+   "dur": 5.888,
+   "file": "/home/claude/nvidia/tts/lines/p9_09.wav",
+   "text": "He's due in America the following week. So he picks up the phone and dials the number on the letterhead."
+  },
+  {
+   "id": "p9_10",
+   "start": 60.419,
+   "dur": 6.784,
+   "file": "/home/claude/nvidia/tts/lines/p9_10.wav",
+   "text": "Huang answers. There's noise in the background. And Chang hears him shout: Quiet! Morris Chang is calling me!"
+  },
+  {
+   "id": "p9_11",
+   "start": 68.003,
+   "dur": 7.189,
+   "file": "/home/claude/nvidia/tts/lines/p9_11.wav",
+   "text": "They meet. Huang tells him this next chip will save Nvidia... and make it one of T-S-M-C's major customers."
+  },
+  {
+   "id": "p9_12",
+   "start": 75.692,
+   "dur": 6.635,
+   "file": "/home/claude/nvidia/tts/lines/p9_12.wav",
+   "text": "Back then, a major customer meant about fifty million dollars a year. Chang calls it quite a bold statement."
+  },
+  {
+   "id": "p9_13",
+   "start": 83.027,
+   "dur": 4.224,
+   "file": "/home/claude/nvidia/tts/lines/p9_13.wav",
+   "text": "Within two to three years, Nvidia is in T-S-M-C's top five."
+  },
+  {
+   "id": "p9_14",
+   "start": 87.701,
+   "dur": 7.723,
+   "file": "/home/claude/nvidia/tts/lines/p9_14.wav",
+   "text": "In 2023, by one analyst's estimate, Nvidia pays T-S-M-C $7.7 billion."
+  },
+  {
+   "id": "p9_15",
+   "start": 95.924,
+   "dur": 11.691,
+   "file": "/home/claude/nvidia/tts/lines/p9_15.wav",
+   "text": "And in January 2026, Huang mentions it on a podcast, almost in passing. Morris will be happy to know Nvidia is T-S-M-C's largest customer now."
+  },
+  {
+   "id": "p9_16",
+   "start": 108.415,
+   "dur": 6.997,
+   "file": "/home/claude/nvidia/tts/lines/p9_16.wav",
+   "text": "It's a full circle. The boy who left Taiwan at five now depends on Taiwan for the chips his company sells."
+  },
+  {
+   "id": "p9_17",
+   "start": 115.912,
+   "dur": 9.515,
+   "file": "/home/claude/nvidia/tts/lines/p9_17.wav",
+   "text": "And Nvidia says so itself. Among the risks it lists for investors: geopolitical tensions, such as those involving Taiwan and China."
+  },
+  {
+   "id": "p9_18",
+   "start": 126.127,
+   "dur": 14.229,
+   "file": "/home/claude/nvidia/tts/lines/p9_18.wav",
+   "text": "So it starts to hedge. In October 2025, Huang stands inside a T-S-M-C factory in Phoenix, Arizona, and announces that Nvidia's most advanced chip is now being made on American soil."
+  },
+  {
+   "id": "p9_19",
+   "start": 140.856,
+   "dur": 4.181,
+   "file": "/home/claude/nvidia/tts/lines/p9_19.wav",
+   "text": "How many has Nvidia ordered? Huang: we've ordered in the millions."
+  },
+  {
+   "id": "p9_20",
+   "start": 145.737,
+   "dur": 7.744,
+   "file": "/home/claude/nvidia/tts/lines/p9_20.wav",
+   "text": "T-S-M-C says its Arizona site will eventually cost $165 billion, and hold six factories."
+  },
+  {
+   "id": "p9_21",
+   "start": 153.981,
+   "dur": 5.803,
+   "file": "/home/claude/nvidia/tts/lines/p9_21.wav",
+   "text": "Nvidia pledges five hundred billion dollars of AI infrastructure in the United States."
+  },
+  {
+   "id": "p9_22",
+   "start": 160.384,
+   "dur": 8.128,
+   "file": "/home/claude/nvidia/tts/lines/p9_22.wav",
+   "text": "But one factory in Arizona doesn't replace an island. And that island sits between the two most powerful governments on Earth."
+  },
+  {
+   "id": "p9_23",
+   "start": 169.112,
+   "dur": 4.117,
+   "file": "/home/claude/nvidia/tts/lines/p9_23.wav",
+   "text": "By now, both of them want a say in who gets to buy an Nvidia chip."
+  }
+ ]
+}
