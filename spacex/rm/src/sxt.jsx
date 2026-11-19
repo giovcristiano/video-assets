@@ -1,7 +1,7 @@
 // The board: one data-driven scene. Everything on screen is an element with a place and a cue (see h1/bk.py, B(...)).
 // Times are a number (seconds into the scene), a cue name, or [cue name, offset]; they are resolved here, once, for every element.
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp, hexA} from './lib.jsx';
 import {SX, T, Mono, fadeUp, fadeIn, wipe, Stage, Cam3, Shot, Num, Face, Rule, Dial, Chapter, Brackets} from './sxkit.jsx';
 import {Vehicle, Lineup, Profile, Catch, Tries, Engines} from './sxd1.jsx';
@@ -54,9 +54,20 @@ const mapProps = (c, m) => ({keys: m.keys.map(([a, x, y, z]) => [A(c, a), x, y, 
   zones: (m.zones || []).map(z => { const [x, y] = typeof z.p === 'string' ? MP[z.p] : z.p; return {...z, x, y, at: A(c, z.at), c: col(z.c, undefined)}; }),
   routes: (m.routes || []).map(r => ({...r, from: typeof r.a === 'string' ? MP[r.a] : r.a, to: typeof r.b === 'string' ? MP[r.b] : r.b, at: A(c, r.at), c: col(r.c, undefined)}))});
 
-export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, limb, flat}) => { const cm = cam || CAMS[seed % CAMS.length];
+// A real photograph (or a capture of a page) as the scene's backdrop: full frame or a rectangle, dimmed so the board stays readable, never still. What it shows and whose it is goes in a line at the foot.
+const MASK = {l: 'linear-gradient(90deg, transparent 0%, #000 42%)', r: 'linear-gradient(270deg, transparent 0%, #000 42%)', t: 'linear-gradient(180deg, transparent 0%, #000 42%)', b: 'linear-gradient(0deg, transparent 0%, #000 42%)', tb: 'linear-gradient(180deg, transparent 0%, #000 20%, #000 80%, transparent 100%)', lr: 'linear-gradient(90deg, transparent 0%, #000 18%, #000 82%, transparent 100%)'};
+const Backdrop = ({t, dur, c, bg}) => { const at = A(c, bg.at ?? 0); if (t < at) return null; const fo = bg.out != null ? 1 - seg(t, A(c, bg.out), A(c, bg.out) + .5) : 1; const o = seg(t, at, at + (bg.fade ?? .9)) * fo; if (o <= 0) return null;
+  const [x, y, w, h] = bg.rect || [0, 0, 1920, 1080]; const zm = bg.zoom || [1.1, 1.0]; const z = lerp(zm[0], zm[1], clamp((t - at) / Math.max(1, dur - at))); const mk = MASK[bg.mask]; const dx = bg.pan ? lerp(bg.pan[0], bg.pan[1], clamp(t / Math.max(1, dur))) : 0;
+  return <><div style={{position: 'absolute', left: x, top: y, width: w, height: h, overflow: 'hidden', opacity: o, WebkitMaskImage: mk, maskImage: mk}}>
+      <Img src={staticFile(`a/${bg.dir || 'photos'}/${bg.src}.${bg.ext || 'jpg'}`)} style={{width: w, height: h, objectFit: 'cover', objectPosition: bg.pos || '50% 50%', transform: `translateX(${dx}px) scale(${z})`, filter: `brightness(${bg.b ?? .46}) saturate(${bg.sat ?? .92})`, display: 'block'}}/>
+      {bg.shade !== false && <div style={{position: 'absolute', inset: 0, background: bg.shade || 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(5,8,12,0) 40%, rgba(5,8,12,.62) 100%)'}}/>}</div>
+    {bg.cap && <div style={{position: 'absolute', ...(bg.capX != null ? {left: bg.capX} : bg.capL ? {left: 60} : {right: 60}), bottom: bg.capY ?? 40, opacity: o, ...fadeIn(t, at + .5, .5)}}><Mono s={16} c={'#8793a3'} ls={1.5}>{bg.cap}</Mono></div>}</>; };
+
+export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, limb, flat, bg}) => { const cm = cam || CAMS[seed % CAMS.length];
   return <Stage t={t} light={col(light, SX.blue)} k={map ? .03 : .06} limb={limb}>
+    {bg && (Array.isArray(bg) ? bg : [bg]).filter(g => !g.over).map((g, i) => <Backdrop key={i} t={t} dur={dur} c={c} bg={g}/>)}
     {map && <WorldMap t={t} {...mapProps(c, map)}/>}
+    {bg && (Array.isArray(bg) ? bg : [bg]).filter(g => g.over).map((g, i) => <Backdrop key={'o' + i} t={t} dur={dur} c={c} bg={g}/>)}
     <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>
       {els.map((e0, i) => { const K = KIND[e0.k]; if (!K) return null; const e = walk(c, e0); const out = e0.out != null ? 1 - seg(t, A(c, e0.out), A(c, e0.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} {...e}/>;
         const tf = [e.rot ? `rotate(${e.rot}deg)` : '', e.sc ? `scale(${e.sc})` : ''].join(' ').trim() || undefined;

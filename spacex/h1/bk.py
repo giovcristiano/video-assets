@@ -74,9 +74,9 @@ SND_MORE = {   # kind -> function(e, at, ok, items) -> sounds
  'waterfall': lambda e, at, ok, items: [('whoosh1', _ref(i['at'])) for i in items('items')] + ([('land', _ref(e['total']['at']))] if e.get('total') and e['total'].get('at') is not None else []),
  'sat': _one('pop'), 'split': _its('whoosh1', 'parts'), 'loop': _its('ui'), 'classes': _many(_one('pop'), _one('pop', 'on')), 'dash': _one('ui'), 'stay': _many(_one('ui'), lambda e, at, ok, items: [('roll', _ref(e['goAt']), _end(e['goAt'], e.get('d', 3)))] if e.get('goAt') is not None else []),
 }
-def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, limb=None, flat=None, snd=(), **kw):
+def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, limb=None, flat=None, snd=(), bg=None, **kw):
     global _seed; _seed += 1; props = {'els': list(els), 'seed': _seed}
-    for k, v in (('map', map), ('src', src), ('cam', cam), ('light', light), ('limb', limb), ('flat', flat)):
+    for k, v in (('map', map), ('src', src), ('cam', cam), ('light', light), ('limb', limb), ('flat', flat), ('bg', bg)):
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)
 NAMES = ['The Spreadsheet', 'The Island', 'One Number', 'The Customer', 'The Monopoly', 'The Landing', 'Crew', 'Starlink', 'Starship', 'The Merger', 'The Price']
@@ -102,6 +102,12 @@ def E(k, x=None, y=0, **kw): return _pos(dict(k=k, y=y, **kw), x)
 
 PHOTOS = json.load(open(f'{ROOT}/h1/photos.json')) if os.path.exists(f'{ROOT}/h1/photos.json') else {}
 def have(src): return any(os.path.exists(f'{ROOT}/rm/public/a/photos/{src}.{e}') for e in ('jpg', 'png'))
+def BG(src, what=None, **kw):
+    """a real photograph behind the board (dimmed); `what` says what it shows, the credit comes from h1/photos.json"""
+    P = PHOTOS.get(src, {}); cr = P.get('credit', '').upper(); return dict(src=src, ext=P.get('ext', 'jpg'), cap=' · '.join(x for x in ((what or '').upper(), cr) if x), **kw)
+def BGS(name, what, **kw):
+    """a capture of a page behind the board"""
+    return dict(src=name, dir='shots', ext='png', cap=what.upper(), **kw)
 def photo(src, at=None, x=None, y=120, w=900, h=600, **kw):
     """a real photograph; the credit comes from h1/photos.json (author and licence logged when it was fetched)"""
     P = PHOTOS.get(src, {}); e = dict(k='photo', src=src, y=y, w=w, h=h, x=(1920 - w) // 2 if x is None else x, credit=P.get('credit', ''), ext=P.get('ext', 'jpg'), **kw)

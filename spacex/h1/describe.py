@@ -1,55 +1,45 @@
-"""Description block for YouTube: chapter timestamps, music credits, photo credits, sources.  python3 h1/describe.py  -> DESCRIPTION.md
-Timestamps come from the rendered parts when they exist (rm/out/nvf/Part<n>.mp4), else from the timelines."""
+"""Description block for YouTube: chapter timestamps, music credits, photo credits, pages shown, sources.  python3 h1/describe.py -> DESCRIPTION.md, DESCRIPTION_youtube.txt
+Timestamps come from the rendered parts when they exist (rm/out/sxf/Part<n>.mp4), else from the timelines."""
 import json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, f'{R}/h1')
-from mixcfg import CFG
+from mixcfg import CFG, COLD, PLAN
+from bk import NAMES
 def dur(n):
-    f = f'{R}/rm/out/nvf/Part{n}.mp4'
+    f = f'{R}/rm/out/sxf/Part{n}.mp4'
     if os.path.exists(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
-    TL = json.load(open(f'{R}/rm/src/nv_p{n}.json')); return TL['scenes'][-1]['start'] + TL['scenes'][-1]['dur']
+    return json.load(open(f'{R}/rm/src/sx_p{n}.json'))['total']
 ts = lambda t: f'{int(t // 60)}:{int(t % 60):02d}'
-out = ['## Chapters', '0:00 Thirty days']; t = 0
+TL = {n: json.load(open(f'{R}/rm/src/sx_p{n}.json')) for n in range(1, 12)}; src = ''.join(json.dumps(TL[n]) for n in TL)
+ch = ['0:00 A ship comes home']; t = 0
 for n in range(1, 12):
-    TL = json.load(open(f'{R}/rm/src/nv_p{n}.json')); c = next(s for s in TL['scenes'] if s['name'] == f'part{n}'); out.append(f"{ts(t + c['start'])} {n}. {CFG[n]['title']}"); t += dur(n)
-out += ['', f'(total {ts(t)})', '', '## Music', 'All music by Scott Buckley (www.scottbuckley.com.au), released under CC BY 4.0:']
-tracks = []
+    c = next(s for s in TL[n]['scenes'] if s['name'] == f'part{n}'); ch.append(f"{ts(t + c['start'])} {n}. {NAMES[n - 1]}"); t += dur(n)
+tracks = [COLD[0]]
 for n in range(1, 12):
     for tr in [CFG[n]['card'][0]] + [b[0] for b in CFG[n]['beds']]:
         if tr not in tracks: tracks.append(tr)
-if 'sb_beautiful_oblivion' not in tracks: tracks.append('sb_beautiful_oblivion')
-out += ['"' + x[3:].replace('_', ' ').title().replace(' I', ' I').replace('Anabasis I', 'Anabasis I') + '"' for x in tracks]
-P = json.load(open(f'{R}/h1/photos.json')); used = set(); src = open(f'{R}/rm/src/nvp1.jsx').read() + ''.join(json.dumps(json.load(open(f'{R}/rm/src/nv_p{n}.json'))) for n in range(1, 12))
-out += ['', '## Photos']
-for k, v in P.items():
-    if f'"{k}"' in src or f"'{k}'" in src or f'"{k}_av"' in src:
-        out.append(f"{v.get('desc') or v.get('file', k)}: {v.get('author', '?')}, {v.get('licence', '?')}" + (', via Wikimedia Commons' if 'commons' in str(v.get('url', '')).lower() else ''))
-C = json.load(open(f'{R}/h1/caps.json')); urls = []
-for k, v in C.items():
-    if v.get('url') and v['url'] not in urls and (f'"{k}"' in src or f"'{k}'" in src): urls.append(v['url'])
-out += ['', '## Pages shown on screen (captured 19 Nov 2026)'] + urls
-# de-duplicate photo lines (a portrait and its round crop are the same file)
-seen = []; out = [x for x in out if not (x in seen and ':' in x and 'CC' in x) and not seen.append(x)]
-# Sources: the numbered list in script/facts.md, cut to "outlet, date" plus the link
+M = {os.path.basename(x['file'])[:-4]: x for x in json.load(open('/home/claude/video-assets/assets/credits2_music.json'))}
+def tname(k):
+    u = M.get(k, {}).get('title', ''); slug = u.rstrip('/').split('/')[-1] if u else k[3:].replace('_', '-')
+    return ' '.join(w.upper() if w in ('ii', 'iii') else w.capitalize() for w in slug.split('-'))
+P = json.load(open(f'{R}/h1/photos.json')); photos = [f"{v.get('title', k)}. {v['credit']}." for k, v in P.items() if f'"src": "{k}"' in src or f'"photo": "{k}"' in src]
+L = json.load(open(f'{R}/h1/caps_log.json')); pages = []
+for k, v in L.items():
+    if f'"src": "{k}"' in src and v.get('url') and v['url'] not in [p[1] for p in pages]: pages.append((v.get('note') or k, v['url']))
 srcs = []
 for ln in open(f'{R}/script/facts.md'):
-    if not re.match(r'- S\d+ ', ln): continue
-    for part in re.split(r'\s{2,}(?=S\d+ )', ln[2:].strip()):
-        m = re.match(r'S\d+ (.*)', part)
-        if not m: continue
-        body = m.group(1); u = re.findall(r'https?://[^\s)>"]+', body); u = u[0].rstrip('.,') if u else ''
-        lab = re.split(r'(?<=\d{4})[:.]\s|(?<=\))[:.]\s|: | https?://', body)[0].strip().rstrip('.')
-        if re.match(r'(again|addition)', lab) or lab in [x[0] for x in srcs]: continue
-        srcs.append((lab, u))
-LG = json.load(open(f'{R}/h1/logos.json')) if os.path.exists(f'{R}/h1/logos.json') else {}
-out += ['', '## Company marks', 'Symbols from the Simple Icons set (CC0). Marks captured from the companies\' own sites on 19 November 2026: ' + '; '.join(sorted(v['url'] for v in LG.values())) + '. All trademarks belong to their owners.']
-out += ['', '## Sources'] + [a + ('  ' + b if b else '') for a, b in srcs]
-open(f'{R}/DESCRIPTION.md', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out[:16])); print('...', len(tracks), 'tracks,', len(urls), 'pages,', len(srcs), 'sources')
-# YouTube copy: the description box takes 5,000 characters, so this one is cut to fit
-i = out.index('## Music'); ch = out[1:i - 3]
-ph = [x for x in out[out.index('## Photos') + 1:out.index('## Pages shown on screen (captured 19 Nov 2026)') - 1]]
-short = lambda x: re.sub(r'\.(jpe?g|png|JPG)(?=:)', '', re.sub(r', via Wikimedia Commons$', '', x))
-yt = ['CHAPTERS'] + ch + ['', 'MUSIC', 'Scott Buckley (www.scottbuckley.com.au), CC BY 4.0: ' + ', '.join(x.strip('"') for x in out[i + 2:out.index('## Photos') - 1]) + '.',
-      '', 'PHOTOS (Wikimedia Commons; licence after each name)', '; '.join(short(x) for x in ph) + '.',
-      '', 'SOURCES', "Nvidia's filings with the SEC (sec.gov) and its newsroom (nvidianews.nvidia.com); the White House, the Commerce Department, China's cyberspace and market regulators and foreign ministry, as shown on screen; reporting by Reuters, CNBC, Fortune, Forbes, the BBC, Yahoo Finance, The Register, Tom's Hardware and others, credited on screen where they are used. Full source list with links: see the pinned comment.",
-      '', 'This video is a documentary made from public records and published reporting. Where an event is disputed, each side\'s stated position is given.']
-open(f'{R}/DESCRIPTION_youtube.txt', 'w').write('\n'.join(yt) + '\n'); print('youtube copy:', len('\n'.join(yt)), 'characters')
+    m = re.match(r'- (S\d+)\s+(.*)', ln)
+    if not m: continue
+    body = m.group(2); u = re.findall(r'https?://[^\s)>"]+', body); lab = re.split(r' https?://|: https?://', body)[0].strip().rstrip(':.')
+    if 'POINTER' in body or 'pointer' in body: continue
+    srcs.append(f"{lab}" + (f" {u[0].rstrip('.,')}" if u else ''))
+logos = sorted(set(re.findall(r'"k": "logo", [^}]*?"name": "([^"]+)"', src)) | set(re.findall(r'"logo": "([^"]+)"', src)))
+REG = json.load(open(f'{R}/rm/src/logos.json')); real = [n for n in logos if n in REG]; tiles = [n for n in logos if n not in REG]
+md = ['# The Story of SpaceX', '', f'Length {ts(t)} · 1920x1080, 30 fps · narration: Michael C. Vincent (ElevenLabs, licensed AI voice)', '', '## Chapters'] + ch + ['', '## Music', 'All music by Scott Buckley (www.scottbuckley.com.au), released under CC BY 4.0:'] + ['"' + tname(x) + '"' for x in tracks]
+md += ['', '## Photographs'] + photos + ['', '## Pages shown on screen (captured 19 to 20 November 2026)'] + [f'{a}: {b}' for a, b in pages] + ['', '## Sources'] + srcs
+md += ['', '## Company marks', 'Real marks, shown to identify the companies: ' + ', '.join(real) + '.', 'Plain name tiles (no logo file used): ' + ', '.join(tiles) + '.',
+       '', '## Notes', 'Diagrams are schematic and say so on screen. The webcast-style telemetry is an illustration except for the times, which are as reported.', 'The narrator is a licensed AI voice: tick YouTube\'s "altered or synthetic content" label.',
+       'Suggested disclosure line: "This video was researched, written and produced with Claude, an AI model made by Anthropic. Anthropic appears in this story as a SpaceX customer (per SpaceX\'s prospectus)."']
+open(f'{R}/DESCRIPTION.md', 'w').write('\n'.join(md) + '\n')
+yt = ['The story of SpaceX: from three failed rockets to the biggest stock-market debut on record at the time, and a pay deal that depends on a million people living on Mars.', '', 'CHAPTERS'] + ch + ['', 'MUSIC', 'All music by Scott Buckley (www.scottbuckley.com.au), CC BY 4.0: ' + ', '.join('"' + tname(x) + '"' for x in tracks),
+      '', 'PHOTOS'] + photos + ['', 'MAIN SOURCES'] + srcs[:14] + ['', 'This video was researched, written and produced with Claude, an AI model made by Anthropic. Anthropic appears in this story as a SpaceX customer (per SpaceX\'s prospectus). Narration: a licensed AI voice.']
+open(f'{R}/DESCRIPTION_youtube.txt', 'w').write('\n'.join(yt) + '\n'); print('\n'.join(md[:22])); print('...', len(photos), 'photos,', len(pages), 'pages,', len(srcs), 'sources; yt chars', len('\n'.join(yt))); print('tiles:', tiles); print('real:', real)

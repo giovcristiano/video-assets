@@ -120,6 +120,18 @@
        -0.1
       ],
       "x": 560
+     },
+     {
+      "k": "shot",
+      "src": "nasa_crew",
+      "y": 50,
+      "w": 800,
+      "x": 800,
+      "hl": [],
+      "top": 40,
+      "crop": 450,
+      "cap": "NASA news release, 16 September 2014",
+      "at": 2.2
      }
     ],
     "seed": 112,
@@ -167,6 +179,10 @@
     [
      "stamp",
      20.807
+    ],
+    [
+     "paper",
+     11.5
     ]
    ]
   },
@@ -212,7 +228,13 @@
      }
     ],
     "seed": 113,
-    "src": "Source: Spaceflight Now, 16 September 2014."
+    "src": "Source: Spaceflight Now, 16 September 2014.",
+    "bg": {
+     "src": "soyuz_boosters",
+     "ext": "jpg",
+     "cap": "A RUSSIAN SOYUZ ROCKET, BAIKONUR, 2011 \u00b7 PHOTO: NASA/CARLA CIOFFI",
+     "b": 0.36
+    }
    },
    "start": 22.547,
    "dur": 4.87,
@@ -620,7 +642,14 @@
       "x": 190
      }
     ],
-    "seed": 117
+    "seed": 117,
+    "bg": {
+     "src": "demo2_liftoff",
+     "ext": "jpg",
+     "cap": "DEMO-2 LIFTS OFF, 30 MAY 2020 \u00b7 PHOTO: NASA/TONY GRAY AND TIM POWERS",
+     "b": 0.32,
+     "pos": "50% 38%"
+    }
    },
    "start": 54.007,
    "dur": 8.57,
@@ -851,6 +880,19 @@
       "s": 24,
       "c": "blue",
       "x": 1470
+     },
+     {
+      "k": "photo",
+      "src": "starliner_leaves",
+      "y": 70,
+      "w": 540,
+      "h": 280,
+      "x": 1290,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "cap": "Starliner leaves without them, 6 Sept 2024",
+      "capS": 24,
+      "at": 5.0
      }
     ],
     "seed": 119,
@@ -888,6 +930,10 @@
      "roll",
      79.705,
      82.105
+    ],
+    [
+     "paper",
+     81.335
     ]
    ]
   },
@@ -1094,6 +1140,20 @@
       "w": 700,
       "f": "c",
       "x": 960
+     },
+     {
+      "k": "photo",
+      "src": "endeavour_app",
+      "y": 40,
+      "w": 620,
+      "h": 230,
+      "x": 1220,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "pos": "28% 52%",
+      "cap": "Crew Dragon Endeavour arriving at the Station, April 2021",
+      "capS": 22,
+      "at": 2.0
      }
     ],
     "seed": 122,
@@ -1122,6 +1182,10 @@
      98.186,
      10,
      0.16
+    ],
+    [
+     "paper",
+     97.076
     ]
    ]
   },
@@ -1271,7 +1335,14 @@
      }
     ],
     "seed": 124,
-    "src": "Source: AP via PBS NewsHour, 6 June 2025."
+    "src": "Source: AP via PBS NewsHour, 6 June 2025.",
+    "bg": {
+     "src": "chutes",
+     "ext": "jpg",
+     "cap": "CREW DRAGON UNDER ITS PARACHUTES, 8 MARCH 2019 \u00b7 PHOTO: NASA/CORY HUSTON",
+     "b": 0.36,
+     "pos": "50% 40%"
+    }
    },
    "start": 110.686,
    "dur": 7.01,
@@ -1621,7 +1692,13 @@
      }
     ],
     "seed": 128,
-    "src": "Source: SpaceX Form S-1."
+    "src": "Source: SpaceX Form S-1.",
+    "bg": {
+     "src": "dm2_dock",
+     "ext": "jpg",
+     "cap": "CREW DRAGON AT THE SPACE STATION, 31 MAY 2020 \u00b7 PHOTO: NASA/CHRIS CASSIDY",
+     "b": 0.42
+    }
    },
    "start": 144.816,
    "dur": 5.035,

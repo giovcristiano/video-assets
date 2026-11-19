@@ -101,7 +101,13 @@
       "x": 900
      }
     ],
-    "seed": 92
+    "seed": 92,
+    "bg": {
+     "src": "soyuz",
+     "ext": "jpg",
+     "cap": "THE SOYUZ LAUNCH PAD, BAIKONUR, 2018 \u00b7 PHOTO: NASA/JOEL KOWSKY",
+     "b": 0.36
+    }
    },
    "start": 9.6,
    "dur": 6.499,
@@ -643,6 +649,16 @@
        0.3
       ],
       "x": 150
+     },
+     {
+      "k": "shot",
+      "src": "sp_crs7",
+      "y": 520,
+      "w": 700,
+      "x": 1120,
+      "hl": [],
+      "cap": "Space.com, June 2015",
+      "at": 6.4
      }
     ],
     "seed": 96,
@@ -687,6 +703,10 @@
     [
      "stamp",
      40.329
+    ],
+    [
+     "paper",
+     38.639
     ]
    ]
   },
@@ -841,6 +861,16 @@
        -0.1
       ],
       "x": 156
+     },
+     {
+      "k": "shot",
+      "src": "space_land",
+      "y": 800,
+      "w": 780,
+      "x": 1020,
+      "hl": [],
+      "cap": "Space.com, 21 December 2015",
+      "at": 6.0
      }
     ],
     "seed": 98,
@@ -876,6 +906,10 @@
     [
      "stamp",
      57.009
+    ],
+    [
+     "paper",
+     54.819
     ]
    ]
   },
@@ -1285,6 +1319,16 @@
       "s": 48,
       "c": "sub",
       "x": 156
+     },
+     {
+      "k": "shot",
+      "src": "sp_sea",
+      "y": 780,
+      "w": 800,
+      "x": 140,
+      "hl": [],
+      "cap": "Space.com, April 2016",
+      "at": 3.2
      }
     ],
     "seed": 101,
@@ -1311,6 +1355,10 @@
     [
      "tick",
      77.109
+    ],
+    [
+     "paper",
+     80.179
     ]
    ]
   },
@@ -1406,10 +1454,26 @@
       "s": 44,
       "c": "sub",
       "x": 1420
+     },
+     {
+      "k": "shot",
+      "src": "sp_amos",
+      "y": 770,
+      "w": 720,
+      "x": 1110,
+      "hl": [],
+      "cap": "Space.com, September 2016",
+      "at": 5.0
      }
     ],
     "seed": 102,
-    "src": "Source: JTA, 2 January 2017."
+    "src": "Source: JTA, 2 January 2017.",
+    "bg": {
+     "src": "f9_2012",
+     "ext": "jpg",
+     "cap": "A FALCON 9 ON THE SAME PAD, LAUNCH COMPLEX 40, MAY 2012 \u00b7 PHOTO: NASA",
+     "b": 0.3
+    }
    },
    "start": 85.604,
    "dur": 14.45,
@@ -1451,6 +1515,10 @@
     [
      "pop",
      96.397
+    ],
+    [
+     "paper",
+     90.304
     ]
    ]
   },
@@ -1471,6 +1539,16 @@
       "outer": "OXYGEN TANK",
       "inner": "HELIUM TANK",
       "x": 330
+     },
+     {
+      "k": "shot",
+      "src": "sp_helium",
+      "y": 690,
+      "w": 720,
+      "x": 1100,
+      "hl": [],
+      "cap": "Space.com, September 2016",
+      "at": 1.4
      }
     ],
     "seed": 103,
@@ -1497,6 +1575,10 @@
     [
      "thud",
      101.504
+    ],
+    [
+     "paper",
+     101.154
     ]
    ]
   },
@@ -1574,6 +1656,16 @@
        -0.1
       ],
       "x": 760
+     },
+     {
+      "k": "shot",
+      "src": "sp_reuse",
+      "y": 140,
+      "w": 880,
+      "x": 900,
+      "hl": [],
+      "cap": "Space.com, March 2017",
+      "at": 4.6
      }
     ],
     "seed": 104,
@@ -1614,6 +1706,10 @@
     [
      "stamp",
      111.804
+    ],
+    [
+     "paper",
+     108.974
     ]
    ]
   },
@@ -1781,6 +1877,16 @@
        -0.4
       ],
       "x": 1420
+     },
+     {
+      "k": "shot",
+      "src": "sx_f9_count",
+      "y": 640,
+      "w": 900,
+      "x": 160,
+      "hl": [],
+      "cap": "spacex.com \u00b7 the company's own counter on 20 November 2026",
+      "at": 6.5
      }
     ],
     "seed": 106,
@@ -1817,6 +1923,10 @@
     [
      "ui",
      134.024
+    ],
+    [
+     "paper",
+     131.544
     ]
    ]
   },
@@ -1868,7 +1978,13 @@
      }
     ],
     "seed": 107,
-    "src": "Source: SpaceX Form S-1."
+    "src": "Source: SpaceX Form S-1.",
+    "bg": {
+     "src": "f9_hangar",
+     "ext": "jpg",
+     "cap": "A FALCON 9 FIRST STAGE IN SPACEX'S HANGAR AT CAPE CANAVERAL, 2012 \u00b7 PHOTO: NASA",
+     "b": 0.34
+    }
    },
    "start": 136.374,
    "dur": 5.21,
@@ -1938,7 +2054,21 @@
      }
     ],
     "seed": 108,
-    "src": "Source: SpaceX Form S-1."
+    "src": "Source: SpaceX Form S-1.",
+    "bg": {
+     "src": "demo1_liftoff",
+     "ext": "jpg",
+     "cap": "A FALCON 9 LIFTS OFF, 2 MARCH 2019 \u00b7 PHOTO: NASA/KIM SHIFLETT",
+     "rect": [
+      1100,
+      0,
+      820,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.5,
+     "pos": "50% 60%"
+    }
    },
    "start": 141.584,
    "dur": 6.61,
@@ -2009,7 +2139,14 @@
      }
     ],
     "seed": 109,
-    "src": "Source: SpaceX Form S-1."
+    "src": "Source: SpaceX Form S-1.",
+    "bg": {
+     "src": "f9_tess",
+     "ext": "jpg",
+     "cap": "A FALCON 9 LIFTS OFF, APRIL 2018 \u00b7 PHOTO: NASA/TONY GRAY",
+     "b": 0.32,
+     "pos": "50% 45%"
+    }
    },
    "start": 148.194,
    "dur": 11.685,
@@ -2151,14 +2288,6 @@
    "props": {
     "els": [
      {
-      "k": "veh",
-      "y": 180,
-      "kind": "dragon",
-      "h": 620,
-      "at": 0.2,
-      "cx": true
-     },
-     {
       "k": "m",
       "y": 880,
       "at": [
@@ -2169,6 +2298,18 @@
       "s": 30,
       "c": "blue",
       "cx": true
+     },
+     {
+      "k": "shot",
+      "src": "sx_dr_c",
+      "y": 220,
+      "w": 1200,
+      "x": 360,
+      "hl": [],
+      "top": 445,
+      "crop": 905,
+      "cap": "spacex.com \u00b7 the seats inside Dragon",
+      "at": 0.5
      }
     ],
     "seed": 111
@@ -2185,7 +2326,12 @@
    "lines": [
     "p6_26"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     165.574
+    ]
+   ]
   }
  ],
  "lines": [

@@ -404,7 +404,22 @@
      }
     ],
     "seed": 3,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "sxs_arms",
+     "ext": "jpg",
+     "cap": "BEFORE THE FLIGHT: A STARSHIP IN THE TOWER'S ARMS \u00b7 IMAGE: SPACEX (SPACEX.COM, 7 NOV 2026)",
+     "rect": [
+      0,
+      0,
+      640,
+      1080
+     ],
+     "mask": "r",
+     "b": 0.72,
+     "pos": "62% 50%",
+     "capL": true
+    }
    },
    "start": 14.1,
    "dur": 5.71,
@@ -545,7 +560,14 @@
      }
     ],
     "seed": 5,
-    "src": "Source: SpaceX Form S-1, filed 20 May 2026. Share of all mass launched to orbit in 2025."
+    "src": "Source: SpaceX Form S-1, filed 20 May 2026. Share of all mass launched to orbit in 2025.",
+    "bg": {
+     "src": "limb_sunset",
+     "ext": "jpg",
+     "cap": "SUNSET FROM THE SPACE STATION, 2010 \u00b7 PHOTO: NASA",
+     "b": 0.5,
+     "pos": "50% 42%"
+    }
    },
    "start": 23.7,
    "dur": 6.51,
@@ -1521,7 +1543,13 @@
      }
     ],
     "seed": 14,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
+    "bg": {
+     "src": "mars_clouds",
+     "ext": "jpg",
+     "cap": "MARS AT DUSK, SEEN BY THE CURIOSITY ROVER, 2021 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS",
+     "b": 0.42
+    }
    },
    "start": 93.561,
    "dur": 6.47,
@@ -1749,6 +1777,16 @@
       "text": "says he needs [[Russian rockets]]",
       "s": 64,
       "x": 690
+     },
+     {
+      "k": "shot",
+      "src": "hustle",
+      "y": 806,
+      "w": 1000,
+      "x": 560,
+      "hl": [],
+      "cap": "The Hustle, 1 October 2024",
+      "at": 6.5
      }
     ],
     "seed": 16,
@@ -1793,6 +1831,10 @@
     [
      "tick",
      123.141
+    ],
+    [
+     "paper",
+     115.081
     ]
    ]
   },
@@ -1876,7 +1918,16 @@
      ]
     },
     "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "moscow_night",
+     "ext": "jpg",
+     "cap": "MOSCOW AT NIGHT, FROM THE SPACE STATION, 2021 \u00b7 PHOTO: NASA",
+     "b": 0.95,
+     "over": true,
+     "at": 7.2,
+     "fade": 1.4
+    }
    },
    "start": 122.781,
    "dur": 14.08,
@@ -2401,6 +2452,19 @@
       "text": "OF HIS OWN MONEY",
       "s": 28,
       "x": 1072
+     },
+     {
+      "k": "photo",
+      "src": "la_night",
+      "y": 80,
+      "w": 600,
+      "h": 340,
+      "x": 90,
+      "credit": "Photo: NASA/Reid Wiseman",
+      "ext": "jpg",
+      "cap": "Los Angeles at night, from the Space Station (2014)",
+      "capS": 24,
+      "at": 3.4
      }
     ],
     "seed": 23,
@@ -2475,6 +2539,10 @@
     [
      "ui",
      176.74
+    ],
+    [
+     "paper",
+     174.72
     ]
    ]
   },
@@ -2770,7 +2838,21 @@
      }
     ],
     "seed": 27,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
+    "bg": {
+     "src": "f1_launch",
+     "ext": "jpg",
+     "cap": "FALCON 1 LIFTING OFF, 2008 \u00b7 PHOTO: SPACEX \u00b7 CC0 \u00b7 WIKIMEDIA COMMONS",
+     "rect": [
+      1040,
+      0,
+      880,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.8,
+     "capX": 1040
+    }
    },
    "start": 195.845,
    "dur": 10.09,

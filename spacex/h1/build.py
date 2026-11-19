@@ -58,6 +58,8 @@ PARTS = {}
 for _n in range(1, 12):
     PARTS[_n] = (COLD if _n == 1 else []) + [CH(_n, QS[_n])] + (importlib.import_module(f'p{_n}').P if os.path.exists(f'{ROOT}/h1/p{_n}.py') else [])
 
+import real; real.apply(PARTS)        # the real-material pass: photographs and first-party captures (h1/real.py)
+
 def parts_js():
     have = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('sx_p') and f.endswith('.json')), key=lambda s: (len(s), s)); t0 = 0.
     for n in have:

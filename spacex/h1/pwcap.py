@@ -45,6 +45,10 @@ def run(names=None):
             key = (c['url'], c.get('width', 1500))
             try:
                 if key not in pages:
+                    for _pg, _st in pages.values():
+                        try: _pg.context.close()
+                        except Exception: pass
+                    pages.clear()
                     ctx = br.new_context(viewport={'width': c.get('width', 1500), 'height': 1400}, device_scale_factor=c.get('dpr', 2), locale='en-US'); pg = ctx.new_page()
                     resp = pg.goto(c['url'], wait_until='domcontentloaded', timeout=45000); pg.wait_for_timeout(c.get('wait', 1800)); pages[key] = (pg, resp.status if resp else 0)
                 pg, status = pages[key]
@@ -57,6 +61,7 @@ def run(names=None):
                 pg.evaluate("() => document.querySelectorAll('[data-pwh]').forEach(e => { e.style.removeProperty('visibility'); e.removeAttribute('data-pwh'); })")
                 caps[c['name']] = dict(hl={k: [[round(v * dpr) for v in b] for b in bs] for k, bs in r['hl'].items()}, w=round(clip['width'] * dpr), h=round(clip['height'] * dpr))
                 log[c['name']] = dict(url=c['url'], title=r['title'], captured=datetime.datetime.utcnow().strftime('%Y-%m-%d %H:%M UTC'), note=c.get('note', ''))
+                json.dump(caps, open(f'{ROOT}/h1/caps.json', 'w'), indent=1); json.dump(log, open(f'{ROOT}/h1/caps_log.json', 'w'), indent=1)
                 print(f"OK   {c['name']}: {caps[c['name']]['w']}x{caps[c['name']]['h']} hl={ {k: len(v) for k, v in r['hl'].items()} } missing={r['missing']}", flush=True)
             except Exception as e: print(f"FAIL {c['name']}: {type(e).__name__}: {str(e)[:200]}", flush=True)
         br.close()

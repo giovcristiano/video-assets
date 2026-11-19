@@ -203,7 +203,13 @@
      }
     ],
     "seed": 155,
-    "src": "Source: TIME, 9 February 2026."
+    "src": "Source: TIME, 9 February 2026.",
+    "bg": {
+     "src": "mars_clouds",
+     "ext": "jpg",
+     "cap": "MARS AT DUSK, SEEN BY THE CURIOSITY ROVER, 2021 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS",
+     "b": 0.4
+    }
    },
    "start": 16.908,
    "dur": 5.66,
@@ -319,7 +325,22 @@
      }
     ],
     "seed": 156,
-    "src": "Source: SpaceX Form S-1."
+    "src": "Source: SpaceX Form S-1.",
+    "bg": {
+     "src": "sxs_v3",
+     "ext": "jpg",
+     "cap": "STARSHIP ON THE PAD AT STARBASE \u00b7 IMAGE: SPACEX (SPACEX.COM, MAY 2026)",
+     "rect": [
+      0,
+      0,
+      980,
+      1080
+     ],
+     "mask": "r",
+     "b": 0.5,
+     "capL": true,
+     "capY": 74
+    }
    },
    "start": 22.568,
    "dur": 11.97,
@@ -362,7 +383,17 @@
    "name": "starbase",
    "comp": "t",
    "props": {
-    "els": [],
+    "els": [
+     {
+      "k": "m",
+      "y": 110,
+      "at": 2.0,
+      "text": "STARBASE \u00b7 THE TEXAS COAST, FROM ORBIT",
+      "s": 28,
+      "c": "text",
+      "x": 150
+     }
+    ],
     "seed": 157,
     "map": {
      "keys": [
@@ -397,7 +428,17 @@
      ]
     },
     "src": "Source: SpaceX Form S-1.",
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "starship_plume",
+     "ext": "jpg",
+     "cap": "STARSHIP'S SIXTH LAUNCH FROM STARBASE, SEEN FROM THE SPACE STATION, 19 NOVEMBER 2024 \u00b7 PHOTO: NASA/DON PETTIT",
+     "b": 0.86,
+     "over": true,
+     "at": 1.3,
+     "fade": 1.2,
+     "shade": false
+    }
    },
    "start": 34.538,
    "dur": 4.77,
@@ -500,10 +541,55 @@
       "text": "TO LAND ASTRONAUTS ON THE MOON",
       "s": 24,
       "x": 1160
+     },
+     {
+      "k": "shot",
+      "src": "nasa_hls_head",
+      "y": 50,
+      "w": 640,
+      "x": 760,
+      "hl": [
+       {
+        "b": [
+         40,
+         117,
+         934,
+         118
+        ],
+        "at": 2.9
+       }
+      ],
+      "cap": "NASA news release, 16 April 2021",
+      "at": 2.0
+     },
+     {
+      "k": "shot",
+      "src": "nasa_hls_amt",
+      "y": 770,
+      "w": 780,
+      "x": 1040,
+      "hl": [
+       {
+        "b": [
+         1016,
+         30,
+         186,
+         38
+        ],
+        "at": 5.8
+       }
+      ],
+      "at": 5.0
      }
     ],
     "seed": 158,
-    "src": "Source: US Government Accountability Office, 30 July 2021."
+    "src": "Source: US Government Accountability Office, 30 July 2021.",
+    "bg": {
+     "src": "moon_limb",
+     "ext": "jpg",
+     "cap": "THE MOON'S FAR SIDE, PHOTOGRAPHED BY ARTEMIS II, APRIL 2026 \u00b7 PHOTO: NASA",
+     "b": 0.34
+    }
    },
    "start": 39.308,
    "dur": 8.4,
@@ -540,6 +626,22 @@
     [
      "land",
      45.648
+    ],
+    [
+     "paper",
+     41.008
+    ],
+    [
+     "mark",
+     42.208
+    ],
+    [
+     "paper",
+     44.008
+    ],
+    [
+     "mark",
+     45.108
     ]
    ]
   },
@@ -823,6 +925,16 @@
        }
       ],
       "x": 150
+     },
+     {
+      "k": "shot",
+      "src": "sp_ss1",
+      "y": 420,
+      "w": 700,
+      "x": 1120,
+      "hl": [],
+      "cap": "Space.com, April 2023",
+      "at": 4.2
      }
     ],
     "seed": 161,
@@ -861,6 +973,10 @@
     [
      "thud",
      68.398
+    ],
+    [
+     "paper",
+     66.568
     ]
    ]
   },
@@ -1035,7 +1151,17 @@
      }
     ],
     "seed": 163,
-    "src": "Source: Reuters factbox on Starship test flights, 21 May 2026."
+    "src": "Source: Reuters factbox on Starship test flights, 21 May 2026.",
+    "bg": {
+     "src": "texas_coast",
+     "ext": "jpg",
+     "cap": "THE TEXAS COAST FROM THE SPACE SHUTTLE, 1984 \u00b7 PHOTO: NASA",
+     "b": 0.34,
+     "zoom": [
+      1.2,
+      1.12
+     ]
+    }
    },
    "start": 78.508,
    "dur": 8.82,
@@ -1136,6 +1262,18 @@
       "text": "BACK AT ITS OWN LAUNCH TOWER \u00b7 T+ 7 MINUTES",
       "s": 22,
       "x": 160
+     },
+     {
+      "k": "shot",
+      "src": "sx_ss_c",
+      "y": 700,
+      "w": 640,
+      "x": 150,
+      "hl": [],
+      "top": 575,
+      "crop": 775,
+      "cap": "spacex.com \u00b7 captured 20 November 2026",
+      "at": 8.5
      }
     ],
     "seed": 164,
@@ -1172,6 +1310,10 @@
     [
      "lock",
      98.968
+    ],
+    [
+     "paper",
+     95.528
     ]
    ]
   },
@@ -1324,6 +1466,19 @@
       "text": "MUSK, AFTER FLIGHT 8",
       "s": 22,
       "x": 1184
+     },
+     {
+      "k": "photo",
+      "src": "turks",
+      "y": 70,
+      "w": 400,
+      "h": 400,
+      "x": 1430,
+      "credit": "Photo: NASA/Steve Swanson",
+      "ext": "jpg",
+      "cap": "Turks and Caicos, from the Space Station (2014)",
+      "capS": 22,
+      "at": 3.0
      }
     ],
     "seed": 166,
@@ -1448,6 +1603,10 @@
     [
      "whoosh1",
      109.398
+    ],
+    [
+     "paper",
+     109.828
     ]
    ]
   },
@@ -1501,6 +1660,16 @@
        }
       ],
       "x": 180
+     },
+     {
+      "k": "shot",
+      "src": "sx_starship",
+      "y": 100,
+      "w": 740,
+      "x": 1080,
+      "hl": [],
+      "cap": "spacex.com \u00b7 captured 20 November 2026",
+      "at": 1.6
      }
     ],
     "seed": 167,
@@ -1532,6 +1701,10 @@
     [
      "whoosh1",
      130.54
+    ],
+    [
+     "paper",
+     125.65
     ]
    ]
   },
@@ -1971,7 +2144,20 @@
      }
     ],
     "seed": 172,
-    "src": "Source: TIME, 9 February 2026."
+    "src": "Source: TIME, 9 February 2026.",
+    "bg": {
+     "src": "mars_surface",
+     "ext": "jpg",
+     "cap": "JEZERO CRATER, MARS, SEEN BY THE PERSEVERANCE ROVER \u00b7 PHOTO: NASA/JPL-CALTECH/ASU/MSSS",
+     "rect": [
+      0,
+      542,
+      1920,
+      538
+     ],
+     "mask": "t",
+     "b": 0.62
+    }
    },
    "start": 168.941,
    "dur": 9.37,
@@ -2238,10 +2424,28 @@
       "text": "THE LANDER",
       "s": 22,
       "x": 1520
+     },
+     {
+      "k": "shot",
+      "src": "un_moon",
+      "y": 800,
+      "w": 860,
+      "x": 190,
+      "hl": [],
+      "top": 1235,
+      "crop": 190,
+      "cap": "spacex.com/updates",
+      "at": 2.6
      }
     ],
     "seed": 175,
-    "src": "Source: Space.com, 30 April 2026."
+    "src": "Source: Space.com, 30 April 2026.",
+    "bg": {
+     "src": "earth_over_moon",
+     "ext": "jpg",
+     "cap": "EARTH OVER THE MOON'S FAR SIDE, ARTEMIS II, 6 APRIL 2026 \u00b7 PHOTO: NASA",
+     "b": 0.6
+    }
    },
    "start": 201.686,
    "dur": 6.02,
@@ -2264,6 +2468,10 @@
     [
      "tick",
      205.896
+    ],
+    [
+     "paper",
+     203.986
     ]
    ]
   },
@@ -2400,6 +2608,35 @@
        }
       ],
       "x": 310
+     },
+     {
+      "k": "shot",
+      "src": "nasa_blue",
+      "y": 680,
+      "w": 900,
+      "x": 420,
+      "hl": [
+       {
+        "b": [
+         56,
+         157,
+         356,
+         118
+        ],
+        "at": 3.0
+       },
+       {
+        "b": [
+         725,
+         56,
+         516,
+         118
+        ],
+        "at": 3.3
+       }
+      ],
+      "cap": "NASA news release, 19 May 2023",
+      "at": 2.2
      }
     ],
     "seed": 177,
@@ -2425,6 +2662,18 @@
     [
      "pop",
      219.476
+    ],
+    [
+     "paper",
+     217.856
+    ],
+    [
+     "mark",
+     218.956
+    ],
+    [
+     "mark",
+     219.256
     ]
    ]
   },
@@ -2597,6 +2846,18 @@
        }
       ],
       "x": 220
+     },
+     {
+      "k": "shot",
+      "src": "un_v3",
+      "y": 800,
+      "w": 860,
+      "x": 220,
+      "hl": [],
+      "top": 1490,
+      "crop": 190,
+      "cap": "spacex.com/updates",
+      "at": 3.0
      }
     ],
     "seed": 179,
@@ -2623,6 +2884,10 @@
     [
      "whoosh1",
      234.976
+    ],
+    [
+     "paper",
+     233.776
     ]
    ]
   },

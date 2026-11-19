@@ -293,6 +293,71 @@ Gio, 14:36: "Do Nvidia. Same length, EXACT same style of research, exact same st
 - Status of scene specs when this was written: P1 (old cold open + chapter 1), P2, P3, P4 written as boards and building; P5 to P11 not written. `python3 h1/sheet.py <n>` renders one frame per scene into contact sheets (`rm/out/sheet_<n>_<k>.jpg`); `python3 h1/mix.py <n>` mixes a part from `h1/mixcfg.py`.
 - Captures so far are logged in `h1/CAPTURES.md` (28 files). The real mouse pointer on Gio's screen can land inside a capture (it sat near x 725, y 418 of the 1456-wide frame): scroll the target away from it before zooming. Sites that put a privacy wall over the headline (SF Standard) are skipped; a cookie banner that offers "Reject" gets "Reject".
 
+
+## 11. The third film: SPACEX (started 20 Nov 2026, 06:52). Working tree `/home/claude/spacex`, mirrored in this repo under `spacex/`
+
+Gio's brief: "Make a third one on SpaceX ... dont use the same template over and over" (same length and chapter structure as the first two, deep research, company-specific look, but no layout repeated through the story).
+
+**What exists**
+- `spacex/script/facts.md`: 42 numbered sources, every fact labelled confirmed / on record / reported. Primary documents: SpaceX's Form S-1 (filed 20 May 2026), its Q3 2026 results release (8-K exhibit), two NASA oral histories (Shotwell, Koenigsmann, 2013), the pension funds' letter and the CII letter.
+- `spacex/script/make.py` -> `script.json`, `script.md`: 303 lines, 4,728 words, cold open + 11 chapters + outro. Every line carries its source ids.
+- Narration: Michael C. Vincent, `eleven_v4`, one take, 27,578 credits. Sources in `spacex/tts/ev/vincent/src/` (k01, k02, and k03-k21 joined). Cut into lines with `h1/vv_build.py vincent <file>=k01 ... <joined>=k03,...,k21` (lines are not in the repo; rebuild them from the three files).
+- Look: D-DIN (the family spacex.com is set in, SIL OFL) + B612 Mono; near-black with SpaceX's blue. Chapter card = launch webcast (arc of the 11 chapters, T+ clock showing the film's real running time, two dials, the chapter's question typed).
+- Scenes are data: `h1/build.py` (cold open) + `h1/p1.py ... p11.py` (one file per chapter). `B(name, [line ids], els=[...], cues={name: phrase})`; a cue phrase is looked up in the scene's lines (use the narration's respelling: "Zip Two", "Falcon One", "x-A-I", "U.S.").
+- 58 device kinds in `rm/src/sxd1.jsx ... sxd6.jsx`, registered in `sxt.jsx`. Variety audit: the snippet at the end of this section. 290 scenes; the most used are date clocks (62), real captures (53), company marks (35) and counted numbers (33); 28 devices appear once or twice only.
+
+**Commands** (always `H1_VOICE=vincent`)
+```
+python3 h1/build.py 1 2 ... 11        # timelines -> rm/src/sx_p<n>.json
+python3 h1/sheet.py <n>               # contact sheets, one frame per scene -> rm/out/sheet_<n>_<k>.jpg
+python3 h1/stillset.py <tag> <n>:<scene,scene>   # 2x2 sheets of named scenes
+python3 h1/pickbeds.py; python3 h1/mix.py <n>; python3 h1/gapcheck.py <n>
+bash h1/render_parts.sh 1 2 3 4       # render + mux + verify, one part at a time (each batch under 2 h)
+bash h1/final.sh                      # join -> /home/claude/spacex/SpaceX_full_1080p.mp4
+python3 h1/describe.py                # DESCRIPTION.md and DESCRIPTION_youtube.txt
+```
+
+**Real material: three capture routes**
+1. `h1/pwcap.py` + `h1/caps_spec.py`: headless Chromium, headline only for news sites, headline + paragraph for first-party pages. 17 new headlines taken. Space.com sometimes times out; csmonitor rendered blank (dropped).
+2. **sec.gov refuses the headless browser (403).** The S-1 and the Q3 release were captured through Gio's own Chrome (claude-in-chrome): find the phrase with `window.find`, scroll it to a fixed offset, `computer zoom` on a fixed region with `save_to_disk`, then `h1/creg.py` trims to whole text lines, pads, and converts the measured boxes to image pixels. 22 captures (`s1_*`, `q3_*`). Do not work around the 403 any other way.
+3. `h1/pdfcap.py` + `h1/pdf_spec.py`: real PDFs (the NASA oral histories, the CII letter), word boxes from pdfplumber.
+- Photos: `h1/nasa.py` (NASA's own image library API; NASA-credited images only, never company-credited renders, never a photo whose subject is a person) and `h1/commons.py` / `commons_patient.py` (Wikimedia Commons; this machine's IP is rate-limited there, expect one file every 15+ minutes). Credits in `h1/photos.json`.
+- People: initials unless a photo is supplied. Only Trump's official portrait (already in the pack) is used. **Gio still owes portraits** (see open items).
+
+**Checks done on the script against the documents**
+- The S-1 says "Partial reusability ... has reduced cost per ton to orbit by approximately 85%" (shown on screen) but gives the same 85% elsewhere for the first, expendable Falcon 9 of 2010, citing NASA. The film says "the company says".
+- Starliner crew: NASA's own release gives 286 days (5 Jun 2024 to 18 Mar 2025); added as S42.
+- Flight 15's catch time on screen (T+ 22:33) is liftoff 4:47 p.m. CST 13 Nov to catch 3:20 p.m. CST 14 Nov. The webcast speed and altitude readouts are illustrations and say so.
+- Anthropic is named in the real S-1 capture (the $1.25B-a-month compute deal); the narration says "a rival AI lab". The film does not say who holds the IPO record now ("at the time").
+
+**Variety audit snippet**
+```
+python3 - <<'PY'
+import json, collections
+k = collections.Counter()
+for n in range(1, 12):
+    for s in json.load(open(f'rm/src/sx_p{n}.json'))['scenes']:
+        for x in set(e['k'] for e in s.get('props', {}).get('els', []) if e['k'] not in ('t', 'm', 'rule', 'flag')): k[x] += 1
+print(len(k), k.most_common())
+PY
+```
+
+
+### 11b. The real-material pass (20 Nov 2026, before the first full render): read this before adding scenes
+
+The first full build had a real capture or photo in only 68 scenes. Gio's standing verdict from the Nvidia film ("a LOT of AI ... REAL photos ... real from the website") applies to every film, so the render was stopped and a second layer was added. Result: **146 of 234 scenes (66% of the running time) carry a real photograph or a real capture; 99 capture placements, 57 photo placements, 137 distinct real sources.**
+
+- **`h1/real.py` is the whole pass.** `r(part, scene, bg=..., add=[...], drop=[kinds])` adds a backdrop, cards, or removes a drawn element; `hd(...)` adds a dated headline. `build.py` calls `real.apply(PARTS)` after the part files are loaded. The scene's look stays in `p<N>.py`; what is real in it lives in `real.py`.
+- **New layer: the backdrop.** `bg=BG(photo, 'what it shows', b=brightness, pos=, rect=[x,y,w,h], mask='l|r|t|b|tb|lr', over=True (sits on top of a map), at=, capX/capL/capY=)` in `bk.py`, drawn by `Backdrop` in `rm/src/sxt.jsx`. A real photograph behind the board, dimmed, always moving, with a line at the foot saying what it shows and whose it is. Full frame, a half-frame panel that fades into the black, or a band.
+- **Where the real things came from** (all logged in `h1/caps_log.json` and `h1/photos.json`):
+  - `h1/sitecap.py <name> <url> [scroll]`: viewport captures of the company's own pages with their pictures (spacex.com vehicles, launches, Starshield; starlink.com). `h1/anchcap.py <url> anchor=name ...`: entries on spacex.com/updates (SpaceX's own dated posts: xAI, Terafab, the return-to-launch-site plan, Starship V3). `VW=760 VH=1200 DSF=2 ONE=1` gives a narrow capture whose text is big enough to read on a card.
+  - `h1/nasa.py`: about 40 NASA photographs (orbital photos of the real places: Moscow, Los Angeles, Memphis, Crimea, the Texas coast, Turks and Caicos; launches, landings, Dragon, Starliner, the Moon from Artemis II, Mars from the rovers).
+  - `h1/pwcap.py`: three NASA releases and sixteen dated Space.com headlines. pwcap now closes each page and saves after every capture (Space.com pages take about 90 s each).
+  - Crops of captures are registered as their own names (`sx_f9_count`, `nasa_hls_head`, `nasa_hls_amt`); two images from SpaceX's posts are kept as photos `sxs_v3`, `sxs_arms` with the credit "Image: SpaceX (spacex.com, date)".
+- **Rules held:** no photograph whose subject is a person; a photo from another year or flight is captioned with its own date (the cold-open tower photo says "Before the flight"); news sites headline only; nothing shown that the narration has not sourced. The Starship page's "124 m" spec is deliberately not on screen because the narration's 122 m is the Flight 5 era figure.
+- **Not reachable, do not retry by other routes:** ir.spacex.com and x.ai (403), the Internet Archive's old spacex.com copies (502), Wikimedia Commons (rate-limited all day; only `f1_launch` arrived), starlink.com/map (renders near-black).
+- Placement method that worked: print each scene's element positions from `rm/src/sx_p<n>.json`, place, then `h1/stillset.py` on only the changed scenes (2x2 sheets) and fix overlaps. Three rounds were enough.
+
 ## 9. Open items
 
 - **Gio's reaction to the 36-minute, 1080p version** (section 8e). He approved the 27-minute v7 version as "pretty much ready to upload"; the added sections have not been reviewed by him yet.
