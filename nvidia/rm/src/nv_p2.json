@@ -404,9 +404,9 @@
      {
       "k": "photo",
       "src": "dreamcast",
-      "y": 130,
-      "w": 760,
-      "h": 560,
+      "y": 80,
+      "w": 700,
+      "h": 515,
       "x": 140,
       "credit": "Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
       "cap": "The Sega Dreamcast",
@@ -431,17 +431,17 @@
        }
       ],
       "at": "contract",
-      "x": 980,
+      "x": 940,
       "y": 160,
-      "w": 800,
+      "w": 840,
       "s": 44
      },
      {
       "k": "shot",
       "src": "s1_riva",
-      "y": 500,
-      "w": 800,
-      "x": 980,
+      "y": 760,
+      "w": 1400,
+      "x": 260,
       "hl": [
        {
         "b": [
@@ -456,14 +456,14 @@
         ]
        }
       ],
-      "cap": "The prospectus: the console chip, the NV2, is dropped",
       "at": [
        "another",
        0.3
       ]
      }
     ],
-    "seed": 22
+    "seed": 22,
+    "src": "Document: Nvidia's IPO prospectus, January 1999 (U.S. Securities and Exchange Commission)."
    },
    "start": 41.917,
    "dur": 11.16,
@@ -862,9 +862,9 @@
      {
       "k": "photo",
       "src": "riva_card",
-      "y": 120,
-      "w": 820,
-      "h": 580,
+      "y": 70,
+      "w": 760,
+      "h": 540,
       "x": 120,
       "credit": "Photo: Timothy Borkowski \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
       "cap": "A RIVA 128 card (Diamond Viper V330)",
@@ -872,20 +872,31 @@
      },
      {
       "k": "t",
-      "y": 130,
+      "y": 90,
       "at": "riva",
       "text": "RIVA 128",
       "s": 150,
       "wt": 900,
       "st": 112,
-      "x": 1010
+      "x": 980
+     },
+     {
+      "k": "hud",
+      "y": 330,
+      "at": "month",
+      "label": "PAYROLL LEFT",
+      "value": "1",
+      "unit": "MONTH",
+      "s": 170,
+      "c": "red",
+      "x": 980
      },
      {
       "k": "shot",
       "src": "s1_riva",
-      "y": 340,
-      "w": 790,
-      "x": 1010,
+      "y": 760,
+      "w": 1400,
+      "x": 260,
       "hl": [
        {
         "b": [
@@ -909,25 +920,14 @@
         "at": "aug"
        }
       ],
-      "cap": "IPO prospectus",
       "at": [
        "aug",
        -0.5
       ]
-     },
-     {
-      "k": "hud",
-      "y": 610,
-      "at": "month",
-      "label": "PAYROLL LEFT",
-      "value": "1",
-      "unit": "MONTH",
-      "s": 170,
-      "c": "red",
-      "x": 1010
      }
     ],
-    "seed": 26
+    "seed": 26,
+    "src": "Document: Nvidia's IPO prospectus, January 1999 (U.S. Securities and Exchange Commission)."
    },
    "start": 88.005,
    "dur": 10.584,
@@ -948,6 +948,10 @@
      88.005
     ],
     [
+     "ui",
+     96.403
+    ],
+    [
      "paper",
      90.103
     ],
@@ -958,10 +962,6 @@
     [
      "mark",
      90.903
-    ],
-    [
-     "ui",
-     96.403
     ]
    ]
   },

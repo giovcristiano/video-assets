@@ -40,7 +40,7 @@ P = [
    els=[shot('fortune_megaspeed', at=.1, y=60, w=1000, x=120, cap='Fortune, 11 November 2026'),
         rows('MEGASPEED', [r('Based in', 'Singapore', at='sg'), r('Incorporated', '2015, inside a Chinese gaming company', at='inc'), r('New name', 'early 2023', at='name'), r('Under investigation by', 'U.S. Commerce Department (reported)', at='nyt', c='amber')], at='mega', x=1160, y=160, w=660, s=30)]),
  B('shipments', ['p10_25', 'p10_26'], gaps=[.5], cues={'two': ('p10_25', 'two hundred shipments'), 'seven': ('p10_26', 'seven and a half billion')}, post=.7,
-   els=[E('hudnum', x=180, y=230, at=['two', -.3], label='SHIPMENTS OF RESTRICTED NVIDIA TECHNOLOGY · ONE YEAR · COUNTED BY THE NEW YORK TIMES', to=200, dur=1.2, unit='+', s=200),
+   els=[E('hudnum', x=180, y=230, at=['two', -.3], label='SHIPMENTS OF RESTRICTED NVIDIA TECHNOLOGY IN ONE YEAR', to=200, dur=1.2, unit='+', s=200, sub='counted by The New York Times'),
         m('NVIDIA CHIPS MOVED THROUGH MEGASPEED AND ITS MALAYSIAN UNIT · REPORTED', 620, at=['seven', -.4], x=186, s=24), num(7.5, ['seven', -.3], y=660, s=260, dec=1, x=170, dur=1.1)],
    src='Reported by The New York Times and The Information, cited by Fortune. Not confirmed by Nvidia.'),
  B('denies', ['p10_27'], cues={'mega': 'Megaspeed denies', 'nv': 'Nvidia says', 'sg': 'Singapore says'}, post=.7,

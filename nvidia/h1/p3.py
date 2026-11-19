@@ -21,7 +21,7 @@ P = [
    els=[E('term', x=310, y=300, w=1300, s=38, minH=360, at=0, title='a scientist, before 2006', lines=[dict(at='trouble', prompt='$', text='run my_science --on graphics-card', typed=1.3), dict(at='imp', text='error: this card only speaks graphics', c='red', gap=18)])],
    src='An illustration, not a real program.'),
  B('cuda', ['p3_06'], cues={'y06': '2006', 'soft': 'a piece of software', 'cuda': 'Kooda'}, post=.6, src="Right: Nvidia's own history page.",
-   els=[m('2006 · NVIDIA RELEASES', 300, at='y06', x=170), t('[[CUDA]]', 360, at='cuda', s=300, wt=900, st=118, x=160),
+   els=[m('2006 · NVIDIA RELEASES', 300, at='y06', x=170), t('[[CUDA]]', 380, at='cuda', s=230, wt=900, st=118, x=160),
         cap('nv_tl_2006', ['soft', -.2], x=1230, y=170, w=520, marks=[('cuda', 'cuda')])]),
  B('lets', ['p3_07', 'p3_08'], gaps=[.5], cues={'lets': ('p3_07', 'lets a programmer'), 'gp': ('p3_07', 'general-purpose'), 'bn': ('p3_08', 'a billion')}, post=.6,
    els=[E('term', x=150, y=280, w=980, s=34, minH=330, at=0, title='the same scientist, with CUDA', lines=[dict(at='lets', prompt='$', text='run my_science --on graphics-card', typed=1.2), dict(at='gp', text='ok: running on the GPU', c='green', gap=18)]),
