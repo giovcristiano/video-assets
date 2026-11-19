@@ -2,7 +2,8 @@
   python3 h1/vv_build.py <voice> <file.mp3>=k01,k02,… [<file2.mp3>=…]      (chunks inside a file are separated by 3 s of digital silence)
 Line boundaries: forced alignment of the chunk's words (PocketSphinx) snapped to the take's real pauses, cross-checked by warping the old
 narrator's lines onto the take.  Cue times: the cue word's onset from the forced alignment of each line.
-Writes tts/ev/<voice>/lines/*.wav, durs.json, cues.json, stretch.json, report.json."""
+Writes tts/ev/<voice>/lines/*.wav, durs.json, words.json (word times per line, indexed like words(vo text): what h1/tl.py reads), cues.json, stretch.json, report.json.
+If a file does not split into the expected number of chunks on its 3 s silences, it is cut from the chunk lengths in chunk_durs.json instead."""
 import json, os, sys, subprocess, difflib, numpy as np, soundfile as sf, librosa
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from vv_lib import warp, silences, SR as SR16
@@ -62,23 +63,42 @@ def cue_times(lid, y, rep):
             if g is None: kk, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); g, _ = warp(librosa.resample(kk, orig_sr=sr, target_sr=SR16), y16, .01); rep['dtw_lines'].append(lid)
             out[k] = round(max(.03, g(CACHE[k] + .04) - .04), 3)
     return out
+def word_times(lid, y, rep):
+    """[[word, start, end], ...] for words(vo text) of this line, seconds from the start of the line file (None if nothing could be aligned)"""
+    y16 = librosa.resample(y, orig_sr=SR, target_sr=SR16); ew = words(EL[lid]); kw = words(V[lid]); al = align(y16, ew)
+    if al:
+        sm = difflib.SequenceMatcher(None, kw, ew, autojunk=False); mp = {}
+        for tag, i1, i2, j1, j2 in sm.get_opcodes():
+            for i in range(i1, i2): mp[i] = (j1 + (i - i1 if tag == 'equal' else min(int((i - i1) * (j2 - j1) / max(1, i2 - i1)), max(0, j2 - j1 - 1)))) if j2 > j1 else min(j1, len(ew) - 1)
+        return [[w, round(al[min(mp.get(i, len(ew) - 1), len(ew) - 1)][1], 3), round(al[min(mp.get(i, len(ew) - 1), len(ew) - 1)][2], 3)] for i, w in enumerate(kw)]
+    kk, sr = sf.read(f'{ROOT}/tts/lines/{lid}.wav'); k16 = librosa.resample(kk, orig_sr=sr, target_sr=SR16); ka = align(k16, kw)      # the placeholder's own word times, warped onto this take
+    if not ka: rep['unaligned'].append(lid); return None
+    g, _ = warp(k16, y16, .01); rep['dtw_lines'].append(lid); return [[w, round(max(0., g(a)), 3), round(max(0., g(b)), 3)] for w, a, b in ka]
 if __name__ == '__main__':
     voice = sys.argv[1]; VD = f'{ROOT}/tts/ev/{voice}'; os.makedirs(f'{VD}/lines', exist_ok=True); CH = {c['id']: c for c in json.load(open(f'{VD}/chunks.json'))}
     ld = lambda n: json.load(open(f'{VD}/{n}.json')) if os.path.exists(f'{VD}/{n}.json') else {}
-    durs, cues, rep = ld('durs'), ld('cues'), dict(disagree=[], nopause=[], nophrase=[], dtw_lines=[], chunks={})
+    durs, cues, wt, rep = ld('durs'), ld('cues'), ld('words'), dict(disagree=[], nopause=[], nophrase=[], dtw_lines=[], unaligned=[], chunks={}); CD = ld('chunk_durs')
     for arg in sys.argv[2:]:
         path, ids = arg.split('='); ids = ids.split(','); tmp = f'{VD}/_in.wav'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-ac', '1', '-ar', str(SR), '-c:a', 'pcm_s24le', tmp], check=True); x, _ = sf.read(tmp); os.remove(tmp)
         q = np.abs(x) < 10 ** (-66 / 20); ed = np.flatnonzero(np.diff(np.r_[0, q.astype(np.int8), 0])); gaps = [(s, e) for s, e in zip(ed[::2], ed[1::2]) if e - s > 2.4 * SR]
         cutp = [0] + [int((s + e) / 2) for s, e in gaps if e < len(x) - .1 * SR] + [len(x)]; parts = [x[cutp[i]:cutp[i + 1]] for i in range(len(cutp) - 1)]; parts = [p for p in parts if np.abs(p).max() > .01]
-        assert len(parts) == len(ids), (path, len(parts), 'pieces found for', len(ids), 'chunks')
+        if len(parts) != len(ids):               # no clean 3 s silences: cut from the known chunk lengths, snapped to the quietest point nearby
+            print(path, len(parts), 'pieces found for', len(ids), 'chunks: cutting from chunk_durs.json', flush=True); assert all(i in CD for i in ids), 'chunk_durs.json lacks these chunks'
+            tot = sum(CD[i] for i in ids); gap = max(0., (len(x) / SR - tot) / max(1, len(ids) - 1)); parts = []; t = 0.; env = np.abs(x)
+            for k, i in enumerate(ids):
+                a0 = int(max(0, t - .2) * SR); t += CD[i]; b0 = int(min(len(x) / SR, t + gap / 2) * SR) if k < len(ids) - 1 else len(x); parts.append(x[a0:b0]); t += gap
+            rep.setdefault('cut_by_length', []).append(path)
         for cid, y in zip(ids, parts):
             nz = np.flatnonzero(np.abs(y) > 1e-4); y = level(y[max(0, nz[0] - int(.3 * SR)):nz[-1] + int(.3 * SR)]); lines = CH[cid]['lines']; seg, ok, cost = cut_chunk(y, lines, rep)
             nxt = [seg[l][0] for l in lines[1:]] + [len(y) / SR]; kd = sum(sf.info(f'{ROOT}/tts/lines/{l}.wav').duration for l in lines); nd = 0
             for l, n in zip(lines, nxt):
                 a, b = seg[l]; e = min(b + .12, n - .01, len(y) / SR); z = y[int(a * SR):int(e * SR)].copy(); fi, fo = int(.006 * SR), int(.07 * SR); z[:fi] *= np.linspace(0, 1, fi); z[-fo:] *= np.linspace(1, 0, fo)
                 sf.write(f'{VD}/lines/{l}.wav', z, SR, subtype='PCM_16'); durs[l] = round(b - a, 3); nd += b - a; cues.update(cue_times(l, z, rep))
+                w = word_times(l, z, rep)
+                if w: wt[l] = w
+                else: wt.pop(l, None)
             rep['chunks'][cid] = dict(dur=round(len(y) / SR, 1), lines=len(lines), aligned=ok, dtw_cost=round(cost, 3), speed_vs_old=round(nd / kd, 3)); print(cid, rep['chunks'][cid], flush=True)
-    for n, o in (('durs', durs), ('cues', cues), ('report', rep)): json.dump(o, open(f'{VD}/{n}.json', 'w'), indent=1)
+    for n, o in (('durs', durs), ('cues', cues), ('words', wt), ('report', rep)): json.dump(o, open(f'{VD}/{n}.json', 'w'), indent=1)
     if not os.path.exists(f'{VD}/stretch.json'): json.dump({}, open(f'{VD}/stretch.json', 'w'))
-    print('lines', len(durs), 'cues', len(cues), '| boundary disagreements', rep['disagree'], '| no pause', rep['nopause'], '| phrase not found', rep['nophrase'], '| lines timed by warping', rep['dtw_lines'])
+    print('lines', len(durs), 'cues', len(cues), '| boundary disagreements', rep['disagree'], '| no pause', rep['nopause'], '| phrase not found', rep['nophrase'], '| lines timed by warping', rep['dtw_lines'], '| lines with no word times (cues fall back to position in the text)', rep['unaligned'])

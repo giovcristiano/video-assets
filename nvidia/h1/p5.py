@@ -49,6 +49,7 @@ P = [
    src='An illustration of the pattern, not a price chart.'),
  B('chatgpt', ['p5_17', 'p5_18'], gaps=[.6], cues={'weeks': ('p5_17', 'a few weeks earlier'), 'lab': ('p5_17', 'research lab'), 'chat': ('p5_17', 'chatbot'), 'same': ('p5_18', 'same lab'), 'six': ('p5_18', 'six years')}, post=1.6,
    els=[photo('openai_hq', ['lab', -.3], x=140, y=110, w=800, h=500, cap="OpenAI's headquarters, San Francisco (today)", capS=26),
-        E('term', x=1020, y=150, w=760, s=40, minH=250, at='chat', title='November 2022', lines=[dict(at='chat', prompt='>', text='ChatGPT', typed=.7)]),
+        cap('openai_chatgpt', ['chat', -.2], x=1010, y=140, w=780, marks=[('date', ['chat', .3]), ('chatgpt', 'chat')], cap="OpenAI's own announcement"),
+        cap('openai_chatgpt_para', ['chat', .7], x=1010, y=400, w=780, marks=[('model', ['chat', 1.1])]),
         shot('top500_dgx', at=['same', -.3], y=730, w=1500, crop=170, hl=[hl([454, 103, 820, 57], ['same', .4])], cap='Six years earlier · TOP500 news, 15 August 2016')]),
 ]

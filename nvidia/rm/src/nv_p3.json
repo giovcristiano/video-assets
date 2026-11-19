@@ -22,22 +22,34 @@
    "props": {
     "els": [
      {
+      "k": "photo",
+      "src": "gf256",
+      "y": 230,
+      "w": 600,
+      "h": 357,
+      "x": 110,
+      "credit": "Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "cap": "A graphics card (GeForce 256, 1999)",
+      "capS": 24,
+      "at": 0.1
+     },
+     {
       "k": "m",
       "y": 170,
       "at": "frame",
       "text": "ONE FRAME OF A VIDEO GAME",
       "s": 30,
-      "x": 240
+      "x": 790
      },
      {
       "k": "grid",
       "y": 230,
-      "cols": 48,
+      "cols": 34,
       "rows": 19,
       "cell": 30,
       "mode": "all",
       "at": "millions",
-      "x": 240
+      "x": 790
      },
      {
       "k": "t",
@@ -46,7 +58,7 @@
       "text": "millions of pixels, [[all at the same time]]",
       "s": 46,
       "c": "sub",
-      "x": 240
+      "x": 790
      }
     ],
     "seed": 37
@@ -66,6 +78,10 @@
     "p3_01"
    ],
    "snd": [
+    [
+     "paper",
+     10.0
+    ],
     [
      "ui",
      15.785
@@ -219,6 +235,21 @@
       "x": 210
      },
      {
+      "k": "photo",
+      "src": "gtx580_die",
+      "y": 90,
+      "w": 500,
+      "h": 280,
+      "x": 1240,
+      "credit": "Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "cap": "A real graphics chip, magnified",
+      "capS": 24,
+      "at": [
+       "gpu",
+       0.3
+      ]
+     },
+     {
       "k": "grid",
       "y": 470,
       "cols": 42,
@@ -275,6 +306,10 @@
     "p3_03"
    ],
    "snd": [
+    [
+     "paper",
+     26.517
+    ],
     [
      "ticks",
      28.144,
@@ -373,32 +408,56 @@
    "props": {
     "els": [
      {
-      "k": "term",
-      "y": 300,
-      "w": 1300,
-      "s": 38,
-      "minH": 360,
-      "at": 0,
-      "title": "a scientist, before 2006",
-      "lines": [
-       {
-        "at": "trouble",
-        "prompt": "$",
-        "text": "run my_science --on graphics-card",
-        "typed": 1.3
-       },
-       {
-        "at": "imp",
-        "text": "error: this card only speaks graphics",
-        "c": "red",
-        "gap": 18
-       }
-      ],
-      "x": 310
+      "k": "photo",
+      "src": "riva_card",
+      "y": 170,
+      "w": 860,
+      "h": 560,
+      "x": 120,
+      "credit": "Photo: Timothy Borkowski \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "cap": "A 1990s Nvidia graphics card",
+      "capS": 26,
+      "at": 0.1
+     },
+     {
+      "k": "m",
+      "y": 260,
+      "at": "trouble",
+      "text": "BUILT FOR ONE JOB",
+      "s": 30,
+      "x": 1070
+     },
+     {
+      "k": "t",
+      "y": 310,
+      "at": "trouble",
+      "text": "[[graphics]]",
+      "s": 120,
+      "wt": 850,
+      "x": 1060
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": "any",
+      "text": "anything except graphics:",
+      "s": 46,
+      "c": "sub",
+      "w": 760,
+      "x": 1070
+     },
+     {
+      "k": "t",
+      "y": 630,
+      "at": "imp",
+      "text": "close to [[impossible]]",
+      "s": 64,
+      "wt": 750,
+      "w": 760,
+      "x": 1070
      }
     ],
-    "seed": 41,
-    "src": "An illustration, not a real program."
+    "seed": 41
    },
    "start": 42.994,
    "dur": 6.275,
@@ -415,10 +474,8 @@
    ],
    "snd": [
     [
-     "type",
-     43.025,
-     1.3,
-     18
+     "paper",
+     42.994
     ]
    ]
   },
@@ -501,43 +558,70 @@
    "props": {
     "els": [
      {
-      "k": "term",
-      "y": 280,
-      "w": 980,
-      "s": 34,
-      "minH": 330,
-      "at": 0,
-      "title": "the same scientist, with CUDA",
-      "lines": [
+      "k": "shot",
+      "src": "nv_cuda_page",
+      "y": 270,
+      "w": 1040,
+      "x": 120,
+      "hl": [
        {
-        "at": "lets",
-        "prompt": "$",
-        "text": "run my_science --on graphics-card",
-        "typed": 1.2
+        "b": [
+         42,
+         41,
+         555,
+         106
+        ],
+        "at": "lets"
        },
        {
-        "at": "gp",
-        "text": "ok: running on the GPU",
-        "c": "green",
-        "gap": 18
+        "b": [
+         1101,
+         171,
+         335,
+         48
+        ],
+        "at": "gp"
+       },
+       {
+        "b": [
+         42,
+         239,
+         287,
+         48
+        ],
+        "at": [
+         "gp",
+         0.28
+        ]
        }
       ],
-      "x": 150
+      "cap": "developer.nvidia.com: Nvidia's own CUDA page, as it reads today",
+      "at": 0.1
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": "gp",
+      "text": "a graphics card, used for [[general-purpose]] computing",
+      "s": 44,
+      "c": "sub",
+      "w": 1000,
+      "x": 130
      },
      {
       "k": "m",
-      "y": 300,
+      "y": 340,
       "at": [
        "bn",
        -0.5
       ],
       "text": "SPENT DEVELOPING CUDA",
       "s": 30,
-      "x": 1230
+      "x": 1250
      },
      {
       "k": "t",
-      "y": 350,
+      "y": 390,
       "at": [
        "bn",
        -0.4
@@ -545,11 +629,11 @@
       "text": "more than",
       "s": 40,
       "c": "sub",
-      "x": 1235
+      "x": 1255
      },
      {
       "k": "num",
-      "y": 400,
+      "y": 440,
       "at": [
        "bn",
        -0.3
@@ -558,11 +642,11 @@
       "unit": "B",
       "s": 300,
       "dur": 0.8,
-      "x": 1225
+      "x": 1245
      }
     ],
     "seed": 43,
-    "src": "Terminal: an illustration. Spending: Nvidia company history."
+    "src": "Spending: Nvidia company history."
    },
    "start": 54.584,
    "dur": 10.017,
@@ -582,10 +666,20 @@
    ],
    "snd": [
     [
-     "type",
-     55.168,
-     1.2,
-     18
+     "paper",
+     54.584
+    ],
+    [
+     "mark",
+     55.168
+    ],
+    [
+     "mark",
+     57.528
+    ],
+    [
+     "mark",
+     57.808
     ],
     [
      "roll",
@@ -807,38 +901,66 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 270,
-      "at": "jul",
-      "text": "JULY 2008 \u00b7 CHIPS FAILING AT ABNORMAL RATES",
-      "s": 30,
-      "cx": true
+      "k": "shot",
+      "src": "k8_jul08",
+      "y": 80,
+      "w": 1680,
+      "x": 120,
+      "hl": [
+       {
+        "b": [
+         765,
+         159,
+         421,
+         26
+        ],
+        "at": "fail"
+       },
+       {
+        "b": [
+         683,
+         3,
+         334,
+         26
+        ],
+        "at": [
+         "two",
+         -0.5
+        ]
+       }
+      ],
+      "cap": "Nvidia filing with the SEC, 2 July 2008",
+      "at": [
+       "jul",
+       -0.2
+      ]
      },
      {
       "k": "num",
-      "y": 330,
+      "y": 530,
       "at": [
        "two",
        -0.3
       ],
       "to": 200,
       "unit": "M",
-      "s": 380,
+      "s": 300,
       "dur": 1.2,
       "uc": "red",
-      "cx": true
+      "x": 200
      },
      {
       "k": "t",
-      "y": 780,
+      "y": 880,
       "at": [
        "two",
        0.9
       ],
-      "text": "charge taken by Nvidia, approximately",
-      "s": 44,
+      "text": "the top of the range Nvidia gave that day: $150 million to $200 million",
+      "s": 40,
       "c": "sub",
-      "cx": true
+      "w": 1500,
+      "x": 210
      }
     ],
     "seed": 47,
@@ -859,6 +981,18 @@
    ],
    "snd": [
     [
+     "paper",
+     83.61
+    ],
+    [
+     "mark",
+     88.159
+    ],
+    [
+     "mark",
+     91.276
+    ],
+    [
      "roll",
      91.476,
      92.676
@@ -875,6 +1009,53 @@
    "props": {
     "els": [
      {
+      "k": "shot",
+      "src": "k8_sep08",
+      "y": 80,
+      "w": 1680,
+      "x": 120,
+      "hl": [
+       {
+        "b": [
+         573,
+         5,
+         188,
+         26
+        ],
+        "at": "lays"
+       },
+       {
+        "b": [
+         206,
+         32,
+         368,
+         26
+        ],
+        "at": [
+         "lays",
+         0.5
+        ]
+       },
+       {
+        "b": [
+         668,
+         32,
+         103,
+         26
+        ],
+        "at": [
+         "lays",
+         0.8
+        ]
+       }
+      ],
+      "cap": "Nvidia filing with the SEC, 18 September 2008",
+      "at": [
+       "lays",
+       -0.3
+      ]
+     },
+     {
       "k": "rows",
       "title": "LAYOFFS IN NVIDIA'S HISTORY",
       "rows": [
@@ -884,20 +1065,20 @@
        },
        {
         "k": "2008",
-        "v": "staff cut",
+        "v": "about 360 jobs, 6.5% of staff",
         "at": "lays",
         "c": "amber"
        }
       ],
       "at": 0.1,
       "x": 310,
-      "y": 350,
+      "y": 400,
       "w": 1300,
-      "s": 56
+      "s": 52
      },
      {
       "k": "t",
-      "y": 690,
+      "y": 760,
       "at": "few",
       "text": "one of the very few times",
       "s": 44,
@@ -920,6 +1101,22 @@
     "p3_13"
    ],
    "snd": [
+    [
+     "paper",
+     94.678
+    ],
+    [
+     "mark",
+     95.278
+    ],
+    [
+     "mark",
+     95.778
+    ],
+    [
+     "mark",
+     96.078
+    ],
     [
      "ui",
      94.344
