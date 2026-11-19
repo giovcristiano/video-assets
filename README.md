@@ -23,6 +23,14 @@ Windows (Command Prompt, in that folder):
 
 The joined file's sha256 is 7939b88fa2dcb755014a7ec2e054ee528f4404abc727c63d360e01eae3b84f12.
 
+## Video 3: "You're Hallucinating Reality Right Now (No, Seriously)"
+
+In `video3/`:
+
+- `Youre_Hallucinating_Reality_Right_Now_No_Seriously_1080p.mp4`: 1920x1080, 30 fps, 19:03, H.264 CRF 19, AAC 192k, -14.4 LUFS, 149,457,161 bytes. One file, ready to watch or upload. A 1440p master has not been rendered yet.
+- `Youre_Hallucinating_Reality_Right_Now.srt`: 499 captions.
+- `narration/e0.mp3` to `e13.mp3`: the 14 ElevenLabs takes (Declan Sage, cold open then chapters I to XIII). 15,535 credits; keep them.
+
 ## narration/
 
 The ElevenLabs narration (Declan Sage) as it was dropped into the chat. These cost credits to make; keep them.
