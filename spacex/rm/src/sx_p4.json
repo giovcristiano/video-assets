@@ -1,0 +1,1800 @@
+{
+ "total": 148.002,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "Why would NASA hire a rocket that hasn't flown?",
+    "n": 4,
+    "title": "The Customer",
+    "names": [
+     "The Spreadsheet",
+     "The Island",
+     "One Number",
+     "The Customer",
+     "The Monopoly",
+     "The Landing",
+     "Crew",
+     "Starlink",
+     "Starship",
+     "The Merger",
+     "The Price"
+    ],
+    "era": "2006\u201312"
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "back",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 330,
+      "s": 380,
+      "label": "REWIND",
+      "keys": [
+       [
+        0,
+        "2008"
+       ],
+       [
+        [
+         "back",
+         -0.1
+        ],
+        "2007"
+       ],
+       [
+        [
+         "back",
+         0.45
+        ],
+        "2006"
+       ]
+      ],
+      "at": 0,
+      "cx": true
+     }
+    ],
+    "seed": 61,
+    "flat": true
+   },
+   "start": 9.6,
+   "dur": 3.639,
+   "cues": {
+    "bet": 0.97,
+    "back": 1.98,
+    "L_p4_01": 0.0,
+    "E_p4_01": 3.339
+   },
+   "enter": "fade",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "tick",
+     9.6
+    ],
+    [
+     "tick",
+     11.48
+    ],
+    [
+     "tick",
+     12.03
+    ]
+   ]
+  },
+  {
+   "name": "shuttle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "shuttle",
+      "y": 70,
+      "w": 600,
+      "h": 880,
+      "x": 150,
+      "credit": "Photo: NASA/Smiley N. Pool",
+      "ext": "jpg",
+      "pos": "50% 40%",
+      "cap": "Atlantis, the final Shuttle launch, 8 July 2011",
+      "at": 0
+     },
+     {
+      "k": "t",
+      "y": 170,
+      "at": 0.3,
+      "text": "The Space Shuttle",
+      "s": 96,
+      "w": 700,
+      "f": "x",
+      "x": 860
+     },
+     {
+      "k": "flag",
+      "y": 320,
+      "text": "RETIRING",
+      "c": "amber",
+      "s": 50,
+      "at": [
+       "ret",
+       -0.2
+      ],
+      "x": 866
+     },
+     {
+      "k": "m",
+      "y": 500,
+      "at": [
+       "gone",
+       0
+      ],
+      "text": "AFTER THAT, THE ONLY WAY UP",
+      "s": 24,
+      "x": 866
+     },
+     {
+      "k": "t",
+      "y": 550,
+      "at": [
+       "seats",
+       -0.1
+      ],
+      "text": "a seat, bought from [[Russia]]",
+      "s": 76,
+      "w": 700,
+      "f": "c",
+      "x": 860
+     },
+     {
+      "k": "clock",
+      "y": 730,
+      "s": 120,
+      "label": "LAST SHUTTLE FLIGHT",
+      "keys": [
+       [
+        [
+         "y",
+         -0.3
+        ],
+        "2011"
+       ]
+      ],
+      "at": [
+       "last",
+       -0.2
+      ],
+      "x": 866
+     }
+    ],
+    "seed": 62,
+    "src": "Source: NASA."
+   },
+   "start": 13.239,
+   "dur": 10.61,
+   "cues": {
+    "ret": 1.5,
+    "gone": 2.89,
+    "seats": 5.95,
+    "rus": 6.64,
+    "last": 7.83,
+    "y": 9.27,
+    "L_p4_02": 0.0,
+    "E_p4_02": 7.39,
+    "L_p4_03": 7.69,
+    "E_p4_03": 10.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02",
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     13.239
+    ],
+    [
+     "stamp",
+     14.539
+    ],
+    [
+     "tick",
+     22.209
+    ]
+   ]
+  },
+  {
+   "name": "cots",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 90,
+      "s": 120,
+      "label": "NASA TRIES SOMETHING NEW",
+      "keys": [
+       [
+        [
+         "aug",
+         -0.2
+        ],
+        "AUGUST 2006"
+       ]
+      ],
+      "at": [
+       "aug",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "logo",
+      "y": 400,
+      "name": "nasa",
+      "h": 180,
+      "at": [
+       "new",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "dash",
+      "y": 470,
+      "w": 260,
+      "label": "SIGNS UP",
+      "at": [
+       "signs",
+       -0.3
+      ],
+      "x": 660
+     },
+     {
+      "k": "logo",
+      "y": 400,
+      "name": "spacex",
+      "h": 180,
+      "at": [
+       "signs",
+       0
+      ],
+      "x": 960
+     },
+     {
+      "k": "strikes",
+      "y": 660,
+      "size": 120,
+      "items": [
+       {
+        "label": "LAUNCHES: 1",
+        "at": [
+         "one",
+         0
+        ],
+        "ok": false
+       }
+      ],
+      "x": 960
+     },
+     {
+      "k": "t",
+      "y": 690,
+      "at": [
+       "lost",
+       -0.1
+      ],
+      "text": "lost it",
+      "s": 60,
+      "c": "red",
+      "x": 1120
+     },
+     {
+      "k": "veh",
+      "y": 560,
+      "kind": "dragon",
+      "h": 330,
+      "at": [
+       "ship",
+       -0.3
+      ],
+      "c": "ice",
+      "x": 1520
+     },
+     {
+      "k": "m",
+      "y": 920,
+      "at": [
+       "ship",
+       0
+      ],
+      "text": "TO DEVELOP:\nA CARGO SHIP",
+      "s": 22,
+      "x": 1500
+     }
+    ],
+    "seed": 63,
+    "src": "NASA Johnson Space Center oral history, 15 January 2013; Ashlee Vance."
+   },
+   "start": 23.849,
+   "dur": 11.46,
+   "cues": {
+    "aug": 0.68,
+    "new": 3.0,
+    "signs": 4.29,
+    "one": 6.8,
+    "lost": 8.42,
+    "ship": 9.96,
+    "L_p4_04": 0.0,
+    "E_p4_04": 11.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     24.329
+    ],
+    [
+     "pop",
+     26.649
+    ],
+    [
+     "ui",
+     27.839
+    ],
+    [
+     "pop",
+     28.139
+    ],
+    [
+     "thud",
+     30.649
+    ]
+   ]
+  },
+  {
+   "name": "d278",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "num",
+      "y": 90,
+      "at": [
+       "worth",
+       -0.5
+      ],
+      "to": 278,
+      "unit": "M",
+      "s": 280,
+      "dur": 1.1,
+      "x": 160
+     },
+     {
+      "k": "m",
+      "y": 420,
+      "at": [
+       "worth",
+       0.5
+      ],
+      "text": "COMMERCIAL ORBITAL TRANSPORTATION SERVICES \u00b7 2006",
+      "s": 24,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "sho_278",
+      "y": 530,
+      "w": 1600,
+      "x": 160,
+      "hl": [
+       {
+        "b": [
+         572,
+         105,
+         356,
+         37
+        ],
+        "at": [
+         "many",
+         -0.6
+        ]
+       },
+       {
+        "b": [
+         1108,
+         105,
+         432,
+         37
+        ],
+        "at": [
+         "many",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         110,
+         189,
+         366,
+         37
+        ],
+        "at": [
+         "many",
+         0.18
+        ]
+       }
+      ],
+      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "at": [
+       "many",
+       -1.2
+      ]
+     }
+    ],
+    "seed": 64
+   },
+   "start": 35.309,
+   "dur": 8.94,
+   "cues": {
+    "worth": 0.63,
+    "many": 4.73,
+    "L_p4_05": 0.0,
+    "E_p4_05": 8.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     35.439,
+     36.539
+    ],
+    [
+     "land",
+     36.539
+    ],
+    [
+     "paper",
+     38.539
+    ],
+    [
+     "mark",
+     39.439
+    ],
+    [
+     "mark",
+     39.939
+    ],
+    [
+     "mark",
+     40.219
+    ]
+   ]
+  },
+  {
+   "name": "deal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "deal",
+      "y": 90,
+      "mode": "plus",
+      "w": 640,
+      "h": 430,
+      "at": [
+       "plus",
+       -0.4
+      ],
+      "growAt": [
+       "covers",
+       -0.2
+      ],
+      "d": 4.5,
+      "x": 150
+     },
+     {
+      "k": "deal",
+      "y": 90,
+      "mode": "fixed",
+      "w": 640,
+      "h": 430,
+      "at": [
+       "fixed",
+       -0.6
+      ],
+      "growAt": [
+       "over",
+       -0.6
+      ],
+      "d": 2.6,
+      "x": 1130
+     },
+     {
+      "k": "shot",
+      "src": "sho_cost",
+      "y": 690,
+      "w": 1260,
+      "x": 330,
+      "hl": [
+       {
+        "b": [
+         1453,
+         105,
+         87,
+         37
+        ],
+        "at": [
+         "min",
+         -0.3
+        ]
+       },
+       {
+        "b": [
+         110,
+         189,
+         216,
+         37
+        ],
+        "at": [
+         "min",
+         -0.02
+        ]
+       },
+       {
+        "b": [
+         335,
+         189,
+         338,
+         37
+        ],
+        "at": [
+         "max",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "at": [
+       "sum",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 65
+   },
+   "start": 44.249,
+   "dur": 20.47,
+   "cues": {
+    "diff": 0.37,
+    "plus": 3.26,
+    "covers": 5.11,
+    "profit": 6.47,
+    "sum": 8.29,
+    "min": 11.41,
+    "max": 13.15,
+    "fixed": 15.57,
+    "over": 17.42,
+    "prob": 18.75,
+    "L_p4_06": 0.0,
+    "E_p4_06": 7.96,
+    "L_p4_07": 8.26,
+    "E_p4_07": 14.58,
+    "L_p4_08": 14.88,
+    "E_p4_08": 19.97
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06",
+    "p4_07",
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.109
+    ],
+    [
+     "ui",
+     59.219
+    ],
+    [
+     "paper",
+     52.039
+    ],
+    [
+     "mark",
+     55.359
+    ],
+    [
+     "mark",
+     55.639
+    ],
+    [
+     "mark",
+     57.099
+    ]
+   ]
+  },
+  {
+   "name": "step",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "badge",
+      "ini": "HK",
+      "at": 0,
+      "w": 360,
+      "name": "Hans Koenigsmann",
+      "role": "On the NASA cargo programme",
+      "y": 130,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "koe_step",
+      "y": 360,
+      "w": 1160,
+      "x": 640,
+      "hl": [
+       {
+        "b": [
+         656,
+         21,
+         884,
+         37
+        ],
+        "at": [
+         "step",
+         -0.3
+        ]
+       },
+       {
+        "b": [
+         110,
+         105,
+         186,
+         37
+        ],
+        "at": [
+         "step",
+         -0.02
+        ]
+       }
+      ],
+      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "at": 0.2
+     }
+    ],
+    "seed": 66
+   },
+   "start": 64.719,
+   "dur": 7.49,
+   "cues": {
+    "prog": 1.01,
+    "step": 2.66,
+    "stride": 5.69,
+    "L_p4_09": 0.0,
+    "E_p4_09": 7.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "pop",
+     64.719
+    ],
+    [
+     "paper",
+     64.719
+    ],
+    [
+     "mark",
+     67.079
+    ],
+    [
+     "mark",
+     67.359
+    ]
+   ]
+  },
+  {
+   "name": "f9first",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 120,
+      "s": 150,
+      "label": "FALCON 9 \u00b7 FIRST FLIGHT",
+      "keys": [
+       [
+        [
+         "june",
+         -0.2
+        ],
+        "JUNE 2010"
+       ]
+      ],
+      "at": [
+       "june",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "engines",
+      "y": 170,
+      "n": 9,
+      "size": 640,
+      "at": 0.2,
+      "lit": [
+       "flies",
+       -0.2
+      ],
+      "x": 1050
+     },
+     {
+      "k": "m",
+      "y": 850,
+      "at": [
+       "flies",
+       0.4
+      ],
+      "text": "NINE MERLIN ENGINES",
+      "s": 24,
+      "x": 1190
+     },
+     {
+      "k": "flag",
+      "y": 600,
+      "text": "REACHED ORBIT",
+      "c": "green",
+      "s": 64,
+      "at": [
+       "works",
+       -0.1
+      ],
+      "x": 170
+     }
+    ],
+    "seed": 67,
+    "src": "Source: SpaceX Form S-1; NASA oral history."
+   },
+   "start": 72.209,
+   "dur": 5.62,
+   "cues": {
+    "june": 0.03,
+    "flies": 2.35,
+    "works": 4.24,
+    "L_p4_10": 0.0,
+    "E_p4_10": 5.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "tick",
+     72.039
+    ],
+    [
+     "ticks",
+     74.359,
+     9,
+     0.06
+    ],
+    [
+     "stamp",
+     76.349
+    ]
+   ]
+  },
+  {
+   "name": "heroes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "face",
+      "y": 150,
+      "ini": "NA",
+      "size": 340,
+      "name": "Neil Armstrong",
+      "role": "first man on the Moon",
+      "at": [
+       "neil",
+       -0.2
+      ],
+      "x": 250
+     },
+     {
+      "k": "face",
+      "y": 150,
+      "ini": "GC",
+      "size": 340,
+      "name": "Gene Cernan",
+      "role": "last man on the Moon",
+      "at": [
+       "gene",
+       -0.2
+      ],
+      "x": 960
+     },
+     {
+      "k": "flag",
+      "y": 760,
+      "text": "TESTIFIED AGAINST RELYING ON PRIVATE SPACEFLIGHT",
+      "c": "amber",
+      "s": 36,
+      "at": [
+       "test",
+       -0.2
+      ],
+      "x": 250
+     }
+    ],
+    "seed": 68,
+    "src": "Source: Space.com, March 2012."
+   },
+   "start": 77.829,
+   "dur": 11.383,
+   "cues": {
+    "not": 0.03,
+    "neil": 2.11,
+    "gene": 3.23,
+    "first": 4.4,
+    "last": 5.78,
+    "test": 6.9,
+    "priv": 9.18,
+    "L_p4_11": -0.0,
+    "E_p4_11": 10.983
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "pop",
+     79.739
+    ],
+    [
+     "pop",
+     80.859
+    ],
+    [
+     "stamp",
+     84.529
+    ]
+   ]
+  },
+  {
+   "name": "tv",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "logo",
+      "y": 130,
+      "name": "cbs",
+      "h": 120,
+      "at": 0.2,
+      "x": 190
+     },
+     {
+      "k": "m",
+      "y": 280,
+      "at": 0.4,
+      "text": "60 MINUTES \u00b7 MARCH 2012",
+      "s": 24,
+      "x": 190
+     },
+     {
+      "k": "comm",
+      "y": 400,
+      "w": 1560,
+      "s": 70,
+      "title": "ELON MUSK",
+      "lines": [
+       {
+        "who": "",
+        "text": "Those guys are heroes of mine, so it's really tough.",
+        "at": [
+         "heroes",
+         -0.7
+        ]
+       },
+       {
+        "who": "",
+        "text": "I wish they would come and visit.",
+        "at": [
+         "visit",
+         -1.0
+        ]
+       }
+      ],
+      "x": 190
+     }
+    ],
+    "seed": 69,
+    "src": "Source: Space.com, March 2012."
+   },
+   "start": 89.212,
+   "dur": 9.21,
+   "cues": {
+    "tv": 1.11,
+    "heroes": 3.63,
+    "visit": 7.95,
+    "L_p4_12": -0.0,
+    "E_p4_12": 6.27,
+    "L_p4_13": 6.57,
+    "E_p4_13": 8.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12",
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "pop",
+     89.412
+    ],
+    [
+     "msg",
+     92.142
+    ],
+    [
+     "msg",
+     96.162
+    ]
+   ]
+  },
+  {
+   "name": "dragon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "dragon_app",
+      "y": 110,
+      "w": 1160,
+      "h": 770,
+      "x": 640,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "cap": "Dragon on its way in to the station, 25 May 2012",
+      "at": 0
+     },
+     {
+      "k": "clock",
+      "y": 150,
+      "s": 110,
+      "label": "THE TEST",
+      "keys": [
+       [
+        [
+         "may",
+         -0.2
+        ],
+        "MAY 2012"
+       ]
+      ],
+      "at": [
+       "may",
+       -0.2
+      ],
+      "x": 120
+     },
+     {
+      "k": "veh",
+      "y": 470,
+      "kind": "dragon",
+      "h": 300,
+      "at": [
+       "sends",
+       -0.2
+      ],
+      "x": 220
+     },
+     {
+      "k": "m",
+      "y": 800,
+      "at": [
+       "sends",
+       0
+      ],
+      "text": "DRAGON",
+      "s": 26,
+      "x": 262
+     }
+    ],
+    "seed": 70
+   },
+   "start": 98.422,
+   "dur": 6.78,
+   "cues": {
+    "may": 0.03,
+    "sends": 2.53,
+    "iss": 4.77,
+    "L_p4_14": -0.0,
+    "E_p4_14": 6.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     98.422
+    ],
+    [
+     "tick",
+     98.252
+    ]
+   ]
+  },
+  {
+   "name": "hold",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 120,
+      "s": 150,
+      "label": "DRAGON \u00b7 FINAL APPROACH",
+      "keys": [
+       [
+        0.2,
+        "CLOSING IN"
+       ]
+      ],
+      "at": 0.2,
+      "hold": [
+       "smooth",
+       0
+      ],
+      "x": 170
+     },
+     {
+      "k": "poll",
+      "y": 470,
+      "w": 900,
+      "s": 44,
+      "items": [
+       {
+        "k": "Sensors",
+        "v": "DISAGREE",
+        "at": [
+         "sens",
+         -0.1
+        ],
+        "c": "red"
+       },
+       {
+        "k": "Dragon",
+        "v": "BACKS AWAY",
+        "at": [
+         "back",
+         -0.1
+        ],
+        "c": "amber"
+       },
+       {
+        "k": "Software",
+        "v": "UPDATING",
+        "at": [
+         "soft",
+         -0.1
+        ],
+        "c": "amber"
+       }
+      ],
+      "x": 170
+     },
+     {
+      "k": "veh",
+      "y": 300,
+      "kind": "dragon",
+      "h": 420,
+      "at": 0.2,
+      "c": "amber",
+      "x": 1360
+     }
+    ],
+    "seed": 71,
+    "src": "NASA Johnson Space Center oral history, 15 January 2013."
+   },
+   "start": 105.202,
+   "dur": 8.15,
+   "cues": {
+    "smooth": 0.79,
+    "sens": 2.63,
+    "back": 5.03,
+    "soft": 6.52,
+    "L_p4_15": -0.0,
+    "E_p4_15": 7.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_15"
+   ],
+   "snd": [
+    [
+     "tick",
+     105.402
+    ],
+    [
+     "thud",
+     107.732
+    ],
+    [
+     "ui",
+     110.132
+    ],
+    [
+     "ui",
+     111.622
+    ]
+   ]
+  },
+  {
+   "name": "sure",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "badge",
+      "ini": "GS",
+      "at": 0,
+      "w": 360,
+      "name": "Gwynne Shotwell",
+      "role": "President",
+      "y": 130,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "sho_sure",
+      "y": 360,
+      "w": 1160,
+      "x": 640,
+      "hl": [
+       {
+        "b": [
+         1528,
+         105,
+         12,
+         37
+        ],
+        "at": [
+         "sure",
+         -0.3
+        ]
+       },
+       {
+        "b": [
+         110,
+         189,
+         705,
+         37
+        ],
+        "at": [
+         "sure",
+         -0.02
+        ]
+       }
+      ],
+      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "at": 0.2
+     }
+    ],
+    "seed": 72
+   },
+   "start": 113.352,
+   "dur": 4.15,
+   "cues": {
+    "admit": 0.52,
+    "sure": 1.65,
+    "L_p4_16": -0.0,
+    "E_p4_16": 3.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_16"
+   ],
+   "snd": [
+    [
+     "pop",
+     113.352
+    ],
+    [
+     "paper",
+     113.352
+    ],
+    [
+     "mark",
+     114.702
+    ],
+    [
+     "mark",
+     114.982
+    ]
+   ]
+  },
+  {
+   "name": "grab",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 80,
+      "s": 100,
+      "label": "CAPTURE",
+      "keys": [
+       [
+        [
+         "may",
+         -0.2
+        ],
+        "25 MAY 2012"
+       ]
+      ],
+      "at": [
+       "may",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "arm",
+      "y": 250,
+      "w": 1200,
+      "h": 560,
+      "at": [
+       "don",
+       -0.4
+      ],
+      "dockAt": [
+       "grabs",
+       0.15
+      ],
+      "x": 250
+     },
+     {
+      "k": "comm",
+      "y": 90,
+      "w": 800,
+      "s": 46,
+      "title": "STATION TO HOUSTON",
+      "lines": [
+       {
+        "who": "DON PETTIT",
+        "text": "we've got us a Dragon by the tail",
+        "at": [
+         "tail",
+         -1.6
+        ]
+       }
+      ],
+      "x": 1010
+     }
+    ],
+    "seed": 73,
+    "src": "Source: collectSPACE, 25 May 2012."
+   },
+   "start": 117.502,
+   "dur": 9.6,
+   "cues": {
+    "may": 0.22,
+    "don": 1.8,
+    "arm": 3.82,
+    "grabs": 5.2,
+    "radio": 6.4,
+    "tail": 8.23,
+    "L_p4_17": -0.0,
+    "E_p4_17": 5.94,
+    "L_p4_18": 6.24,
+    "E_p4_18": 9.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_17",
+    "p4_18"
+   ],
+   "snd": [
+    [
+     "tick",
+     117.522
+    ],
+    [
+     "ui",
+     118.902
+    ],
+    [
+     "lock",
+     122.852
+    ],
+    [
+     "msg",
+     124.132
+    ]
+   ]
+  },
+  {
+   "name": "attached",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "dragon_grapple",
+      "y": 60,
+      "w": 620,
+      "h": 900,
+      "x": 170,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "cap": "Dragon on the end of the station's arm",
+      "at": 0
+     },
+     {
+      "k": "t",
+      "y": 300,
+      "at": [
+       "first",
+       -0.2
+      ],
+      "text": "the first [[privately built]]",
+      "s": 80,
+      "w": 700,
+      "x": 900
+     },
+     {
+      "k": "t",
+      "y": 400,
+      "at": [
+       "first",
+       0.6
+      ],
+      "text": "spacecraft",
+      "s": 80,
+      "w": 700,
+      "x": 900
+     },
+     {
+      "k": "t",
+      "y": 500,
+      "at": [
+       "att",
+       -0.3
+      ],
+      "text": "attached to the station",
+      "s": 80,
+      "w": 700,
+      "x": 900
+     }
+    ],
+    "seed": 74
+   },
+   "start": 127.102,
+   "dur": 4.35,
+   "cues": {
+    "first": 0.3,
+    "att": 2.7,
+    "L_p4_19": -0.0,
+    "E_p4_19": 3.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     127.102
+    ]
+   ]
+  },
+  {
+   "name": "right",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "face",
+      "y": 260,
+      "ini": "EM",
+      "size": 320,
+      "name": "Elon Musk",
+      "role": "25 May 2012",
+      "at": 0,
+      "x": 190
+     },
+     {
+      "k": "comm",
+      "y": 280,
+      "w": 1160,
+      "s": 68,
+      "title": "AFTER THE CAPTURE",
+      "lines": [
+       {
+        "who": "",
+        "text": "There's so much that could have gone wrong, and it went right.",
+        "at": [
+         "wrong",
+         -1.6
+        ]
+       }
+      ],
+      "x": 640
+     }
+    ],
+    "seed": 75,
+    "src": "Source: collectSPACE, 25 May 2012."
+   },
+   "start": 131.452,
+   "dur": 5.23,
+   "cues": {
+    "says": 0.34,
+    "wrong": 2.83,
+    "right": 4.0,
+    "L_p4_20": -0.0,
+    "E_p4_20": 4.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_20"
+   ],
+   "snd": [
+    [
+     "pop",
+     131.452
+    ],
+    [
+     "msg",
+     132.682
+    ]
+   ]
+  },
+  {
+   "name": "has3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "veh",
+      "y": 110,
+      "kind": "falcon9",
+      "h": 780,
+      "at": [
+       "rocket",
+       -0.2
+      ],
+      "x": 330
+     },
+     {
+      "k": "m",
+      "y": 920,
+      "at": [
+       "rocket",
+       0
+      ],
+      "text": "A ROCKET",
+      "s": 24,
+      "x": 290
+     },
+     {
+      "k": "veh",
+      "y": 440,
+      "kind": "dragon",
+      "h": 420,
+      "at": [
+       "ship",
+       -0.2
+      ],
+      "x": 760
+     },
+     {
+      "k": "m",
+      "y": 920,
+      "at": [
+       "ship",
+       0
+      ],
+      "text": "A SPACESHIP",
+      "s": 24,
+      "x": 830
+     },
+     {
+      "k": "logo",
+      "y": 540,
+      "name": "nasa",
+      "h": 200,
+      "at": [
+       "cust",
+       -0.2
+      ],
+      "x": 1180
+     },
+     {
+      "k": "m",
+      "y": 920,
+      "at": [
+       "cust",
+       0
+      ],
+      "text": "A CUSTOMER",
+      "s": 24,
+      "x": 1340
+     }
+    ],
+    "seed": 76
+   },
+   "start": 136.682,
+   "dur": 5.73,
+   "cues": {
+    "rocket": 1.1,
+    "ship": 1.87,
+    "cust": 3.02,
+    "L_p4_21": -0.0,
+    "E_p4_21": 5.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_21"
+   ],
+   "snd": [
+    [
+     "pop",
+     139.502
+    ]
+   ]
+  },
+  {
+   "name": "next",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 77,
+    "map": {
+     "keys": [
+      [
+       0,
+       1420,
+       440,
+       2.6
+      ],
+      [
+       5.5,
+       1500,
+       418,
+       6.5
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "United States of America": 0
+     },
+     "pins": [
+      {
+       "p": "dc",
+       "at": [
+        "prot",
+        -0.3
+       ],
+       "label": "The Pentagon",
+       "sub": "military and spy satellites",
+       "side": "left"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 142.412,
+   "dur": 5.29,
+   "cues": {
+    "next": 0.27,
+    "prot": 1.4,
+    "L_p4_22": 0.0,
+    "E_p4_22": 3.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_22"
+   ],
+   "snd": [
+    [
+     "ui",
+     143.512
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 9.6,
+   "dur": 3.339,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_01.wav",
+   "text": "To see why NASA took that bet, go back two years."
+  },
+  {
+   "id": "p4_02",
+   "start": 13.239,
+   "dur": 7.39,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_02.wav",
+   "text": "The Space Shuttle is heading for retirement. Once it's gone, the only way to reach the space station will be to buy seats from Russia."
+  },
+  {
+   "id": "p4_03",
+   "start": 20.929,
+   "dur": 2.52,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The last Shuttle will fly in 2011."
+  },
+  {
+   "id": "p4_04",
+   "start": 23.849,
+   "dur": 11.06,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_04.wav",
+   "text": "So in August 2006, NASA tries something new. It signs up SpaceX... a company that has launched one rocket, and lost it... to develop a cargo ship."
+  },
+  {
+   "id": "p4_05",
+   "start": 35.309,
+   "dur": 8.54,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_05.wav",
+   "text": "The deal is worth 278 million dollars. Shotwell says it was many times larger than any contract SpaceX had ever won."
+  },
+  {
+   "id": "p4_06",
+   "start": 44.249,
+   "dur": 7.96,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_06.wav",
+   "text": "And it works differently. Most government space contracts are cost-plus. The government covers the costs, then adds a profit on top."
+  },
+  {
+   "id": "p4_07",
+   "start": 52.509,
+   "dur": 6.32,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_07.wav",
+   "text": "Shotwell's summary of that system: the incentive isn't to minimise cost. It's to maximise effort."
+  },
+  {
+   "id": "p4_08",
+   "start": 59.129,
+   "dur": 5.09,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_08.wav",
+   "text": "Here, the price is fixed. If the work runs over budget, that's SpaceX's problem."
+  },
+  {
+   "id": "p4_09",
+   "start": 64.719,
+   "dur": 7.09,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_09.wav",
+   "text": "Koenigsmann says that one programme let SpaceX step up to the level of any other aerospace company in a single stride."
+  },
+  {
+   "id": "p4_10",
+   "start": 72.209,
+   "dur": 5.12,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_10.wav",
+   "text": "June 2010. Falcon Nine flies for the first time. It works."
+  },
+  {
+   "id": "p4_11",
+   "start": 77.829,
+   "dur": 10.983,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_11.wav",
+   "text": "Not everyone is impressed. Neil Armstrong and Gene Cernan... the first man on the Moon, and the last... testify to Congress against relying on private companies for spaceflight."
+  },
+  {
+   "id": "p4_12",
+   "start": 89.212,
+   "dur": 6.27,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_12.wav",
+   "text": "Musk is asked about it on television. He says: those guys are heroes of mine, so it's really tough."
+  },
+  {
+   "id": "p4_13",
+   "start": 95.782,
+   "dur": 2.14,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_13.wav",
+   "text": "And then: I wish they would come and visit."
+  },
+  {
+   "id": "p4_14",
+   "start": 98.422,
+   "dur": 6.38,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_14.wav",
+   "text": "May 2012. A Falcon Nine sends a capsule called Dragon towards the International Space Station."
+  },
+  {
+   "id": "p4_15",
+   "start": 105.202,
+   "dur": 7.75,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_15.wav",
+   "text": "The approach doesn't go smoothly. Dragon's sensors disagree with each other. It has to back away while engineers update its software."
+  },
+  {
+   "id": "p4_16",
+   "start": 113.352,
+   "dur": 3.75,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_16.wav",
+   "text": "Shotwell admits later: I wasn't actually sure we were going to make it."
+  },
+  {
+   "id": "p4_17",
+   "start": 117.502,
+   "dur": 5.94,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_17.wav",
+   "text": "On May 25th, astronaut Don Pettit reaches out with the station's robotic arm... and grabs it."
+  },
+  {
+   "id": "p4_18",
+   "start": 123.742,
+   "dur": 2.86,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_18.wav",
+   "text": "He radios down that they've got a Dragon by the tail."
+  },
+  {
+   "id": "p4_19",
+   "start": 127.102,
+   "dur": 3.95,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_19.wav",
+   "text": "It's the first privately built spacecraft ever attached to the station."
+  },
+  {
+   "id": "p4_20",
+   "start": 131.452,
+   "dur": 4.73,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_20.wav",
+   "text": "Musk says afterwards: there's so much that could have gone wrong... and it went right."
+  },
+  {
+   "id": "p4_21",
+   "start": 136.682,
+   "dur": 5.38,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_21.wav",
+   "text": "SpaceX now has a rocket, a spaceship, and the most famous customer in the world."
+  },
+  {
+   "id": "p4_22",
+   "start": 142.412,
+   "dur": 3.99,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p4_22.wav",
+   "text": "What it wants next is the most protected market in American spaceflight."
+  }
+ ],
+ "t0": 488.276
+}

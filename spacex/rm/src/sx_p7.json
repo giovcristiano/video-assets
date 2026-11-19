@@ -1,0 +1,1821 @@
+{
+ "total": 150.151,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "Who do you trust with astronauts?",
+    "n": 7,
+    "title": "Crew",
+    "names": [
+     "The Spreadsheet",
+     "The Island",
+     "One Number",
+     "The Customer",
+     "The Monopoly",
+     "The Landing",
+     "Crew",
+     "Starlink",
+     "Starship",
+     "The Merger",
+     "The Price"
+    ],
+    "era": "2014\u201325"
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "pick",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 80,
+      "s": 110,
+      "label": "NASA PICKS ITS ASTRONAUT TAXIS",
+      "keys": [
+       [
+        [
+         "sep",
+         -0.2
+        ],
+        "SEPTEMBER 2014"
+       ]
+      ],
+      "at": [
+       "sep",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "logo",
+      "y": 380,
+      "name": "boeing",
+      "h": 130,
+      "at": [
+       "boe",
+       -0.3
+      ],
+      "x": 150
+     },
+     {
+      "k": "logo",
+      "y": 620,
+      "name": "spacex",
+      "h": 130,
+      "at": [
+       "sx",
+       -0.3
+      ],
+      "x": 150
+     },
+     {
+      "k": "bars",
+      "y": 350,
+      "w": 1280,
+      "s": 64,
+      "bh": 110,
+      "gap": 96,
+      "max": 4.6,
+      "items": [
+       {
+        "label": "Boeing",
+        "v": 4.2,
+        "text": "$4.2B",
+        "at": [
+         "boe",
+         0
+        ],
+        "c": "dim"
+       },
+       {
+        "label": "SpaceX",
+        "v": 2.6,
+        "text": "$2.6B",
+        "at": [
+         "sx",
+         0
+        ],
+        "c": "blue"
+       }
+      ],
+      "x": 560
+     },
+     {
+      "k": "flag",
+      "y": 860,
+      "text": "THE SAME JOB",
+      "c": "amber",
+      "s": 50,
+      "at": [
+       "same",
+       -0.1
+      ],
+      "x": 560
+     }
+    ],
+    "seed": 112,
+    "src": "Source: Spaceflight Now, 16 September 2014."
+   },
+   "start": 9.6,
+   "dur": 12.947,
+   "cues": {
+    "sep": 0.14,
+    "two": 2.64,
+    "boe": 5.217,
+    "sx": 8.387,
+    "same": 11.307,
+    "L_p7_01": 0.0,
+    "E_p7_01": 4.887,
+    "L_p7_02": 5.187,
+    "E_p7_02": 12.547
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     9.54
+    ],
+    [
+     "pop",
+     14.517
+    ],
+    [
+     "pop",
+     17.687
+    ],
+    [
+     "whoosh1",
+     14.817
+    ],
+    [
+     "whoosh1",
+     17.987
+    ],
+    [
+     "stamp",
+     20.807
+    ]
+   ]
+  },
+  {
+   "name": "seat",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tag",
+      "y": 150,
+      "label": "One seat on a Soyuz",
+      "price": "$80M+",
+      "sub": "what NASA pays Russia",
+      "s": 1.7,
+      "at": [
+       "amt",
+       -0.7
+      ],
+      "x": 250
+     },
+     {
+      "k": "logo",
+      "y": 400,
+      "name": "nasa",
+      "h": 200,
+      "at": [
+       "pay",
+       -0.3
+      ],
+      "x": 1160
+     },
+     {
+      "k": "m",
+      "y": 630,
+      "at": [
+       "pay",
+       0
+      ],
+      "text": "THE BUYER",
+      "s": 22,
+      "x": 1160
+     }
+    ],
+    "seed": 113,
+    "src": "Source: Spaceflight Now, 16 September 2014."
+   },
+   "start": 22.547,
+   "dur": 4.87,
+   "cues": {
+    "pay": 1.43,
+    "amt": 2.5,
+    "L_p7_03": 0.0,
+    "E_p7_03": 4.47
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     24.347
+    ],
+    [
+     "pop",
+     23.677
+    ]
+   ]
+  },
+  {
+   "name": "y2017",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 120,
+      "s": 220,
+      "label": "THE TARGET FOR FIRST CREW",
+      "keys": [
+       [
+        [
+         "y",
+         -0.3
+        ],
+        "2017"
+       ]
+      ],
+      "at": [
+       "y",
+       -0.3
+      ],
+      "x": 170
+     },
+     {
+      "k": "poll",
+      "y": 250,
+      "w": 820,
+      "s": 54,
+      "title": "FLYING ASTRONAUTS IN 2017?",
+      "items": [
+       {
+        "k": "Boeing",
+        "v": "NO",
+        "at": [
+         "no",
+         -0.1
+        ],
+        "c": "red"
+       },
+       {
+        "k": "SpaceX",
+        "v": "NO",
+        "at": [
+         "no",
+         0.25
+        ],
+        "c": "red"
+       }
+      ],
+      "x": 930
+     }
+    ],
+    "seed": 114,
+    "src": "Source: Spaceflight Now, 16 September 2014. NASA."
+   },
+   "start": 27.417,
+   "dur": 4.96,
+   "cues": {
+    "both": 0.03,
+    "y": 2.0,
+    "no": 3.55,
+    "L_p7_04": 0.0,
+    "E_p7_04": 4.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     29.117
+    ],
+    [
+     "thud",
+     30.867
+    ],
+    [
+     "thud",
+     31.217
+    ]
+   ]
+  },
+  {
+   "name": "demo2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "demo2",
+      "y": 50,
+      "w": 620,
+      "h": 930,
+      "x": 1160,
+      "credit": "Photo: NASA/Tony Gray and Tim Powers",
+      "ext": "jpg",
+      "cap": "Liftoff from Kennedy Space Center, 30 May 2020",
+      "at": 0
+     },
+     {
+      "k": "clock",
+      "y": 90,
+      "s": 120,
+      "label": "KENNEDY SPACE CENTER \u00b7 FLORIDA",
+      "keys": [
+       [
+        [
+         "date",
+         -0.2
+        ],
+        "30 MAY 2020"
+       ]
+      ],
+      "at": [
+       "date",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "t",
+      "y": 330,
+      "at": [
+       "time",
+       -0.2
+      ],
+      "text": "3:22 p.m.",
+      "s": 110,
+      "w": 700,
+      "f": "c",
+      "c": "ice",
+      "x": 154
+     },
+     {
+      "k": "face",
+      "y": 540,
+      "ini": "BB",
+      "size": 230,
+      "name": "Bob Behnken",
+      "role": "NASA",
+      "at": [
+       "bob",
+       -0.2
+      ],
+      "x": 154
+     },
+     {
+      "k": "face",
+      "y": 540,
+      "ini": "DH",
+      "size": 230,
+      "name": "Doug Hurley",
+      "role": "NASA",
+      "at": [
+       "doug",
+       -0.2
+      ],
+      "x": 560
+     }
+    ],
+    "seed": 115,
+    "src": "Source: NASA."
+   },
+   "start": 32.377,
+   "dur": 9.24,
+   "cues": {
+    "date": 0.03,
+    "time": 2.03,
+    "bob": 4.26,
+    "doug": 5.28,
+    "lift": 5.92,
+    "L_p7_05": 0.0,
+    "E_p7_05": 3.93,
+    "L_p7_06": 4.23,
+    "E_p7_06": 8.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     32.377
+    ],
+    [
+     "tick",
+     32.207
+    ],
+    [
+     "pop",
+     36.437
+    ],
+    [
+     "pop",
+     37.457
+    ]
+   ]
+  },
+  {
+   "name": "firsts",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "nasa_demo2",
+      "y": 90,
+      "w": 1200,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         921,
+         56,
+         346,
+         118
+        ],
+        "at": [
+         "soil",
+         -0.4
+        ]
+       },
+       {
+        "b": [
+         80,
+         157,
+         637,
+         118
+        ],
+        "at": [
+         "soil",
+         -0.12
+        ]
+       }
+      ],
+      "crop": 410,
+      "cap": "NASA news release, 30 May 2020",
+      "at": 0.2
+     },
+     {
+      "k": "clock",
+      "y": 540,
+      "s": 120,
+      "label": "LAST CREW FROM US SOIL",
+      "keys": [
+       [
+        [
+         "nine",
+         -0.6
+        ],
+        "2011"
+       ]
+      ],
+      "at": [
+       "nine",
+       -0.6
+      ],
+      "c": "dim",
+      "x": 170
+     },
+     {
+      "k": "rule",
+      "y": 640,
+      "w": 420,
+      "at": [
+       "nine",
+       -0.2
+      ],
+      "x": 560
+     },
+     {
+      "k": "clock",
+      "y": 540,
+      "s": 120,
+      "label": "NEXT",
+      "keys": [
+       [
+        [
+         "nine",
+         0.1
+        ],
+        "2020"
+       ]
+      ],
+      "at": [
+       "nine",
+       0.1
+      ],
+      "x": 1040
+     },
+     {
+      "k": "t",
+      "y": 830,
+      "at": [
+       "priv",
+       -1.2
+      ],
+      "text": "built and flown by a [[private company]]",
+      "s": 64,
+      "w": 700,
+      "x": 170
+     }
+    ],
+    "seed": 116
+   },
+   "start": 41.617,
+   "dur": 12.39,
+   "cues": {
+    "first": 0.31,
+    "soil": 2.7,
+    "nine": 5.02,
+    "priv": 10.88,
+    "L_p7_07": 0.0,
+    "E_p7_07": 6.22,
+    "L_p7_08": 6.52,
+    "E_p7_08": 11.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     41.617
+    ],
+    [
+     "mark",
+     43.917
+    ],
+    [
+     "mark",
+     44.197
+    ],
+    [
+     "tick",
+     46.037
+    ],
+    [
+     "tick",
+     46.737
+    ]
+   ]
+  },
+  {
+   "name": "era",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "comm",
+      "y": 120,
+      "w": 1500,
+      "s": 64,
+      "title": "THAT DAY",
+      "lines": [
+       {
+        "who": "ELON MUSK",
+        "text": "a dream come true",
+        "at": [
+         "dream",
+         -0.5
+        ]
+       },
+       {
+        "who": "JIM BRIDENSTINE, NASA ADMINISTRATOR",
+        "text": "Today a new era in human spaceflight begins",
+        "at": [
+         "era",
+         -0.9
+        ]
+       }
+      ],
+      "src": "NASA news release, 30 May 2020",
+      "x": 190
+     }
+    ],
+    "seed": 117
+   },
+   "start": 54.007,
+   "dur": 8.57,
+   "cues": {
+    "dream": 1.08,
+    "admin": 3.25,
+    "era": 5.35,
+    "L_p7_09": 0.0,
+    "E_p7_09": 2.47,
+    "L_p7_10": 2.77,
+    "E_p7_10": 8.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09",
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "msg",
+     54.587
+    ],
+    [
+     "msg",
+     58.457
+    ]
+   ]
+  },
+  {
+   "name": "starliner",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "starliner",
+      "y": 60,
+      "w": 640,
+      "h": 880,
+      "x": 150,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "pos": "50% 40%",
+      "cap": "Starliner at the station, June 2024",
+      "at": 0
+     },
+     {
+      "k": "logo",
+      "y": 90,
+      "name": "boeing",
+      "h": 120,
+      "at": 0.2,
+      "x": 900
+     },
+     {
+      "k": "clock",
+      "y": 280,
+      "s": 130,
+      "label": "STARLINER \u00b7 FIRST CREW",
+      "keys": [
+       [
+        [
+         "y",
+         -0.2
+        ],
+        "2024"
+       ]
+      ],
+      "at": [
+       "y",
+       -0.2
+      ],
+      "x": 900
+     },
+     {
+      "k": "poll",
+      "y": 560,
+      "w": 880,
+      "s": 46,
+      "items": [
+       {
+        "k": "Thrusters",
+        "v": "FAIL IN FLIGHT",
+        "at": [
+         "thr",
+         -0.1
+        ],
+        "c": "red"
+       },
+       {
+        "k": "NASA",
+        "v": "NOT SAFE ENOUGH",
+        "at": [
+         "safe",
+         -0.1
+        ],
+        "c": "amber"
+       },
+       {
+        "k": "Starliner",
+        "v": "LANDS EMPTY",
+        "at": [
+         "empty",
+         -0.1
+        ],
+        "c": "amber"
+       }
+      ],
+      "x": 900
+     }
+    ],
+    "seed": 118,
+    "src": "Source: SpacePolicyOnline, 28 September 2026."
+   },
+   "start": 62.577,
+   "dur": 14.008,
+   "cues": {
+    "cap": 1.11,
+    "y": 3.24,
+    "thr": 6.06,
+    "safe": 9.39,
+    "empty": 12.63,
+    "L_p7_11": 0.0,
+    "E_p7_11": 8.15,
+    "L_p7_12": 8.45,
+    "E_p7_12": 13.508
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11",
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     62.577
+    ],
+    [
+     "pop",
+     62.777
+    ],
+    [
+     "tick",
+     65.617
+    ],
+    [
+     "thud",
+     68.537
+    ],
+    [
+     "ui",
+     71.867
+    ],
+    [
+     "ui",
+     75.107
+    ]
+   ]
+  },
+  {
+   "name": "stay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "face",
+      "y": 110,
+      "ini": "BW",
+      "size": 210,
+      "name": "Butch Wilmore",
+      "role": "NASA",
+      "at": [
+       "butch",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "face",
+      "y": 110,
+      "ini": "SW",
+      "size": 210,
+      "name": "Suni Williams",
+      "role": "NASA",
+      "at": [
+       "suni",
+       -0.2
+      ],
+      "x": 520
+     },
+     {
+      "k": "stay",
+      "y": 500,
+      "w": 1100,
+      "days": 286,
+      "goAt": [
+       "wait",
+       -1.0
+      ],
+      "d": 2.4,
+      "at": [
+       "two",
+       0
+      ],
+      "a": "5 JUNE 2024 \u00b7 UP ON STARLINER",
+      "b": "18 MARCH 2025 \u00b7 HOME",
+      "x": 150
+     },
+     {
+      "k": "veh",
+      "y": 420,
+      "kind": "dragon",
+      "h": 400,
+      "at": [
+       "dragon",
+       -0.3
+      ],
+      "x": 1460
+     },
+     {
+      "k": "m",
+      "y": 850,
+      "at": [
+       "dragon",
+       0
+      ],
+      "text": "THE RIDE HOME",
+      "s": 24,
+      "c": "blue",
+      "x": 1470
+     }
+    ],
+    "seed": 119,
+    "src": "Source: NASA, 18 March 2025."
+   },
+   "start": 76.585,
+   "dur": 8.561,
+   "cues": {
+    "two": 0.22,
+    "butch": 1.32,
+    "suni": 2.36,
+    "wait": 4.12,
+    "dragon": 6.75,
+    "L_p7_13": -0.0,
+    "E_p7_13": 8.061
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "pop",
+     77.705
+    ],
+    [
+     "pop",
+     78.745
+    ],
+    [
+     "ui",
+     76.805
+    ],
+    [
+     "roll",
+     79.705,
+     82.105
+    ]
+   ]
+  },
+  {
+   "name": "overrun",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "logo",
+      "y": 110,
+      "name": "boeing",
+      "h": 140,
+      "at": 0.2,
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 290,
+      "at": 0.4,
+      "text": "A FIXED-PRICE CONTRACT",
+      "s": 24,
+      "x": 170
+     },
+     {
+      "k": "num",
+      "y": 380,
+      "at": [
+       "two",
+       -0.4
+      ],
+      "to": 2,
+      "unit": "B",
+      "s": 320,
+      "dur": 0.9,
+      "uc": "red",
+      "x": 160
+     },
+     {
+      "k": "m",
+      "y": 740,
+      "at": [
+       "two",
+       0.4
+      ],
+      "text": "IN OVERRUNS, BY EARLY 2025",
+      "s": 26,
+      "c": "red",
+      "x": 170
+     },
+     {
+      "k": "deal",
+      "y": 170,
+      "mode": "fixed",
+      "w": 700,
+      "h": 520,
+      "at": 0.3,
+      "growAt": [
+       "over",
+       -0.6
+      ],
+      "d": 2.2,
+      "x": 1080
+     }
+    ],
+    "seed": 120,
+    "src": "Source: SpacePolicyOnline, 28 September 2026."
+   },
+   "start": 85.146,
+   "dur": 6.2,
+   "cues": {
+    "early": 0.22,
+    "over": 2.26,
+    "two": 4.08,
+    "L_p7_14": -0.0,
+    "E_p7_14": 5.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "pop",
+     85.346
+    ],
+    [
+     "roll",
+     88.826,
+     89.726
+    ],
+    [
+     "land",
+     89.726
+    ],
+    [
+     "ui",
+     85.446
+    ]
+   ]
+  },
+  {
+   "name": "y2028",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "shot",
+      "src": "spol_starliner",
+      "y": 360,
+      "w": 1500,
+      "x": 210,
+      "hl": [],
+      "cap": "SpacePolicyOnline, 28 September 2026",
+      "at": 0.2
+     }
+    ],
+    "seed": 121
+   },
+   "start": 91.346,
+   "dur": 3.98,
+   "cues": {
+    "next": 0.22,
+    "y": 2.33,
+    "L_p7_15": -0.0,
+    "E_p7_15": 3.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.346
+    ]
+   ]
+  },
+  {
+   "name": "n19",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "logo",
+      "y": 110,
+      "name": "spacex",
+      "h": 130,
+      "at": 0.2,
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 300,
+      "at": 0.4,
+      "text": "MISSIONS WITH PEOPLE ON BOARD \u00b7 TO THE END OF 2025",
+      "s": 24,
+      "x": 170
+     },
+     {
+      "k": "blocks",
+      "y": 380,
+      "n": 19,
+      "of": 19,
+      "cols": 19,
+      "size": 64,
+      "gap": 20,
+      "at": [
+       "n",
+       -0.6
+      ],
+      "fillAt": [
+       "n",
+       -0.3
+      ],
+      "d": 1.6,
+      "c": "green",
+      "labelA": "",
+      "labelB": "",
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": [
+       "n",
+       0
+      ],
+      "text": "[[19]] flown",
+      "s": 150,
+      "w": 700,
+      "f": "c",
+      "x": 166
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": [
+       "none",
+       -0.1
+      ],
+      "text": "[[0]] lost",
+      "s": 150,
+      "w": 700,
+      "f": "c",
+      "x": 960
+     }
+    ],
+    "seed": 122,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 95.326,
+   "dur": 7.53,
+   "cues": {
+    "end": 1.24,
+    "n": 3.16,
+    "none": 5.57,
+    "L_p7_16": -0.0,
+    "E_p7_16": 7.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_16"
+   ],
+   "snd": [
+    [
+     "pop",
+     95.526
+    ],
+    [
+     "ticks",
+     98.186,
+     10,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "n50",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "iss",
+      "y": 110,
+      "w": 820,
+      "h": 480,
+      "x": 980,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "cap": "The International Space Station",
+      "at": 0
+     },
+     {
+      "k": "num",
+      "y": 110,
+      "at": [
+       "n",
+       -0.6
+      ],
+      "to": 50,
+      "unit": "+",
+      "s": 330,
+      "pre": "",
+      "dur": 1.0,
+      "x": 160
+     },
+     {
+      "k": "m",
+      "y": 470,
+      "at": [
+       "n",
+       0.3
+      ],
+      "text": "DRAGON VISITS TO THE STATION",
+      "s": 26,
+      "x": 170
+     },
+     {
+      "k": "clock",
+      "y": 640,
+      "s": 130,
+      "label": "NASA CREW FLIGHTS ORDERED",
+      "keys": [
+       [
+        [
+         "to",
+         -0.3
+        ],
+        "THROUGH 2028"
+       ]
+      ],
+      "at": [
+       "more",
+       -0.2
+      ],
+      "x": 170
+     }
+    ],
+    "seed": 123,
+    "src": "Source: SpaceX Form S-1; SpacePolicyOnline."
+   },
+   "start": 102.856,
+   "dur": 7.83,
+   "cues": {
+    "n": 2.15,
+    "more": 4.72,
+    "to": 6.19,
+    "L_p7_17": -0.0,
+    "E_p7_17": 7.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     102.856
+    ],
+    [
+     "roll",
+     104.406,
+     105.406
+    ],
+    [
+     "land",
+     105.406
+    ],
+    [
+     "tick",
+     108.746
+    ]
+   ]
+  },
+  {
+   "name": "oneway",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "poll",
+      "y": 180,
+      "w": 980,
+      "s": 54,
+      "title": "US CREW VEHICLES",
+      "items": [
+       {
+        "k": "Dragon",
+        "v": "FLYING",
+        "at": [
+         "one",
+         -0.4
+        ]
+       },
+       {
+        "k": "Starliner",
+        "v": "GROUNDED",
+        "at": [
+         "one",
+         0
+        ],
+        "c": "red"
+       }
+      ],
+      "x": 170
+     },
+     {
+      "k": "face",
+      "y": 200,
+      "ini": "EM",
+      "size": 380,
+      "name": "Elon Musk",
+      "role": "chief executive, SpaceX",
+      "at": [
+       "man",
+       -0.2
+      ],
+      "x": 1320
+     }
+    ],
+    "seed": 124,
+    "src": "Source: AP via PBS NewsHour, 6 June 2025."
+   },
+   "start": 110.686,
+   "dur": 7.01,
+   "cues": {
+    "one": 1.6,
+    "man": 4.87,
+    "L_p7_18": -0.0,
+    "E_p7_18": 6.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     111.886
+    ],
+    [
+     "thud",
+     112.286
+    ],
+    [
+     "pop",
+     115.356
+    ]
+   ]
+  },
+  {
+   "name": "jun5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 350,
+      "s": 260,
+      "keys": [
+       [
+        [
+         "d",
+         -0.25
+        ],
+        "5 JUNE 2025"
+       ]
+      ],
+      "at": [
+       "d",
+       -0.25
+      ],
+      "cx": true
+     }
+    ],
+    "seed": 125,
+    "flat": true
+   },
+   "start": 117.696,
+   "dur": 4.32,
+   "cues": {
+    "d": 0.42,
+    "prob": 3.16,
+    "L_p7_19": 0.2,
+    "E_p7_19": 3.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_19"
+   ],
+   "snd": [
+    [
+     "tick",
+     117.866
+    ]
+   ]
+  },
+  {
+   "name": "feud",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "face",
+      "y": 110,
+      "photo": "p_trump",
+      "size": 230,
+      "name": "Donald Trump",
+      "role": "President",
+      "at": [
+       "trump",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "face",
+      "y": 560,
+      "ini": "EM",
+      "size": 230,
+      "name": "Elon Musk",
+      "role": "SpaceX",
+      "at": [
+       "ans",
+       -0.2
+      ],
+      "x": 150
+     },
+     {
+      "k": "posts",
+      "y": 110,
+      "w": 1240,
+      "s": 44,
+      "note": "MUSK\u2019S WORDS AS POSTED \u00b7 THE REST IS PARAPHRASED",
+      "items": [
+       {
+        "who": "Donald Trump",
+        "role": "paraphrased",
+        "when": "5 JUNE 2025",
+        "text": "Threatens to cut the government's contracts with Musk's companies.",
+        "at": [
+         "cut",
+         -0.3
+        ],
+        "c": "amber",
+        "rows": 2
+       },
+       {
+        "who": "Elon Musk",
+        "when": "THE SAME AFTERNOON",
+        "text": "\u201c\u2026 SpaceX will begin decommissioning its Dragon spacecraft immediately\u201d",
+        "at": [
+         "decom",
+         -0.6
+        ],
+        "c": "red",
+        "reply": true,
+        "rows": 2
+       },
+       {
+        "who": "Elon Musk",
+        "role": "paraphrased",
+        "when": "A FEW HOURS LATER",
+        "text": "Takes it back.",
+        "at": [
+         "back",
+         -0.2
+        ],
+        "reply": true
+       }
+      ],
+      "x": 560
+     }
+    ],
+    "seed": 126,
+    "src": "Source: AP via PBS NewsHour, 6 June 2025."
+   },
+   "start": 122.016,
+   "dur": 15.13,
+   "cues": {
+    "fall": 1.57,
+    "trump": 2.46,
+    "cut": 3.2,
+    "ans": 6.94,
+    "decom": 8.79,
+    "hours": 12.42,
+    "back": 13.66,
+    "L_p7_20": -0.0,
+    "E_p7_20": 6.53,
+    "L_p7_21": 6.83,
+    "E_p7_21": 12.0,
+    "L_p7_22": 12.3,
+    "E_p7_22": 14.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_20",
+    "p7_21",
+    "p7_22"
+   ],
+   "snd": [
+    [
+     "pop",
+     124.276
+    ],
+    [
+     "pop",
+     128.756
+    ],
+    [
+     "msg",
+     124.916
+    ],
+    [
+     "msg",
+     130.206
+    ],
+    [
+     "msg",
+     135.476
+    ]
+   ]
+  },
+  {
+   "name": "afternoon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "veh",
+      "y": 180,
+      "kind": "dragon",
+      "h": 620,
+      "at": 0.1,
+      "c": "amber",
+      "x": 250
+     },
+     {
+      "k": "poll",
+      "y": 250,
+      "w": 960,
+      "s": 50,
+      "title": "AMERICA'S ONLY CREW VEHICLE \u00b7 5 JUNE 2025",
+      "items": [
+       {
+        "k": "Morning",
+        "v": "FLYING",
+        "at": 0.4
+       },
+       {
+        "k": "Afternoon",
+        "v": "TO BE DECOMMISSIONED",
+        "at": [
+         "one",
+         0.2
+        ],
+        "c": "red"
+       },
+       {
+        "k": "That evening",
+        "v": "FLYING",
+        "at": [
+         "line",
+         0.6
+        ]
+       }
+      ],
+      "x": 820
+     },
+     {
+      "k": "shot",
+      "src": "pbs_dragon",
+      "y": 700,
+      "w": 560,
+      "x": 820,
+      "hl": [
+       {
+        "b": [
+         334,
+         58,
+         731,
+         106
+        ],
+        "at": [
+         "line",
+         0.5
+        ]
+       }
+      ],
+      "cap": "AP via PBS NewsHour, 6 June 2025",
+      "at": [
+       "line",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 127,
+    "src": "Source: AP via PBS NewsHour, 6 June 2025."
+   },
+   "start": 137.146,
+   "dur": 7.67,
+   "cues": {
+    "one": 0.28,
+    "ride": 2.06,
+    "line": 4.76,
+    "L_p7_23": -0.0,
+    "E_p7_23": 7.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     137.546
+    ],
+    [
+     "thud",
+     137.626
+    ],
+    [
+     "ui",
+     142.506
+    ],
+    [
+     "paper",
+     141.406
+    ],
+    [
+     "mark",
+     142.406
+    ]
+   ]
+  },
+  {
+   "name": "money",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "split",
+      "y": 330,
+      "w": 1420,
+      "h": 130,
+      "of": 18.7,
+      "title": "SPACEX'S REVENUE, 2025",
+      "at": 0.2,
+      "parts": [
+       {
+        "label": "ROCKETS AND SPACECRAFT",
+        "v": 4.1,
+        "at": [
+         "astro",
+         -0.2
+        ],
+        "c": "ice"
+       },
+       {
+        "label": "EVERYTHING ELSE",
+        "v": 14.6,
+        "at": [
+         "money",
+         -0.3
+        ]
+       }
+      ],
+      "x": 250
+     }
+    ],
+    "seed": 128,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 144.816,
+   "dur": 5.035,
+   "cues": {
+    "astro": 0.5,
+    "money": 2.49,
+    "L_p7_24": -0.0,
+    "E_p7_24": 3.635
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_24"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     145.116
+    ],
+    [
+     "whoosh1",
+     147.006
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.6,
+   "dur": 4.887,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In September 2014, NASA picks two companies to fly its astronauts."
+  },
+  {
+   "id": "p7_02",
+   "start": 14.787,
+   "dur": 7.36,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Boeing gets 4.2 billion dollars. SpaceX gets 2.6 billion. For the same job."
+  },
+  {
+   "id": "p7_03",
+   "start": 22.547,
+   "dur": 4.47,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_03.wav",
+   "text": "At that point, NASA is paying Russia more than eighty million dollars a seat."
+  },
+  {
+   "id": "p7_04",
+   "start": 27.417,
+   "dur": 4.46,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_04.wav",
+   "text": "Both companies are supposed to be flying by 2017. Neither is."
+  },
+  {
+   "id": "p7_05",
+   "start": 32.377,
+   "dur": 3.93,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_05.wav",
+   "text": "May 30th, 2020. Three twenty-two in the afternoon."
+  },
+  {
+   "id": "p7_06",
+   "start": 36.607,
+   "dur": 4.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_06.wav",
+   "text": "Bob Behnken and Doug Hurley lift off from Florida in a SpaceX Dragon."
+  },
+  {
+   "id": "p7_07",
+   "start": 41.617,
+   "dur": 6.22,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_07.wav",
+   "text": "It's the first time astronauts have launched to orbit from American soil since the Shuttle retired, nine years earlier."
+  },
+  {
+   "id": "p7_08",
+   "start": 48.137,
+   "dur": 5.37,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_08.wav",
+   "text": "And the first time anyone has done it in a spacecraft built and operated by a private company."
+  },
+  {
+   "id": "p7_09",
+   "start": 54.007,
+   "dur": 2.47,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Musk calls it a dream come true."
+  },
+  {
+   "id": "p7_10",
+   "start": 56.777,
+   "dur": 5.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_10.wav",
+   "text": "NASA's administrator says: today, a new era in human spaceflight begins."
+  },
+  {
+   "id": "p7_11",
+   "start": 62.577,
+   "dur": 8.15,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_11.wav",
+   "text": "Boeing's capsule, Starliner, doesn't carry astronauts until 2024. And on that flight, its thrusters fail on the way to the station."
+  },
+  {
+   "id": "p7_12",
+   "start": 71.027,
+   "dur": 5.058,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_12.wav",
+   "text": "NASA decides it isn't safe enough to bring the crew home in it. Starliner lands empty."
+  },
+  {
+   "id": "p7_13",
+   "start": 76.585,
+   "dur": 8.061,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_13.wav",
+   "text": "Its two astronauts, Butch Wilmore and Suni Williams, wait more than nine months for a ride back. On a SpaceX Dragon."
+  },
+  {
+   "id": "p7_14",
+   "start": 85.146,
+   "dur": 5.8,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_14.wav",
+   "text": "By early 2025, Boeing's overruns on the programme have reached two billion dollars."
+  },
+  {
+   "id": "p7_15",
+   "start": 91.346,
+   "dur": 3.48,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_15.wav",
+   "text": "Its next crewed flight isn't expected before 2028."
+  },
+  {
+   "id": "p7_16",
+   "start": 95.326,
+   "dur": 7.03,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_16.wav",
+   "text": "SpaceX, by the end of 2025, has flown nineteen missions with people on board... without losing one."
+  },
+  {
+   "id": "p7_17",
+   "start": 102.856,
+   "dur": 7.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_17.wav",
+   "text": "Its Dragon capsules have visited the station more than fifty times. And NASA has ordered more crew flights, through 2028."
+  },
+  {
+   "id": "p7_18",
+   "start": 110.686,
+   "dur": 6.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_18.wav",
+   "text": "Which leaves the United States with one working way to launch its own astronauts. And one man in charge of it."
+  },
+  {
+   "id": "p7_19",
+   "start": 117.896,
+   "dur": 3.62,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_19.wav",
+   "text": "On June 5th, 2025, that becomes a problem."
+  },
+  {
+   "id": "p7_20",
+   "start": 122.016,
+   "dur": 6.53,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_20.wav",
+   "text": "In the middle of a very public falling-out, President Trump threatens to cut the government's contracts with Musk's companies."
+  },
+  {
+   "id": "p7_21",
+   "start": 128.846,
+   "dur": 5.17,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_21.wav",
+   "text": "Musk's answer: SpaceX will begin decommissioning its Dragon spacecraft immediately."
+  },
+  {
+   "id": "p7_22",
+   "start": 134.316,
+   "dur": 2.23,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_22.wav",
+   "text": "A few hours later, he takes it back."
+  },
+  {
+   "id": "p7_23",
+   "start": 137.146,
+   "dur": 7.17,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_23.wav",
+   "text": "But for one afternoon, America's only ride to its own space station... was a line in an argument on social media."
+  },
+  {
+   "id": "p7_24",
+   "start": 144.816,
+   "dur": 3.635,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_24.wav",
+   "text": "And yet flying astronauts was never where the real money was."
+  }
+ ],
+ "t0": 930.796
+}

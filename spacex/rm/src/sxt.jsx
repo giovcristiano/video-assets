@@ -1,0 +1,69 @@
+// The board: one data-driven scene. Everything on screen is an element with a place and a cue (see h1/bk.py, B(...)).
+// Times are a number (seconds into the scene), a cue name, or [cue name, offset]; they are resolved here, once, for every element.
+import React from 'react';
+import {AbsoluteFill} from 'remotion';
+import {clamp, seg, eo, eo5, lerp, hexA} from './lib.jsx';
+import {SX, T, Mono, fadeUp, fadeIn, wipe, Stage, Cam3, Shot, Num, Face, Rule, Dial, Chapter, Brackets} from './sxkit.jsx';
+import {Vehicle, Lineup, Profile, Catch, Tries, Engines} from './sxd1.jsx';
+import {Blocks, Swarm, Tank, Poll, Clock, Bars, Ladder, Tape, Votes, Log, Webcast, WorldMap, MP} from './sxd2.jsx';
+import {Logo, Photo, Comm, Sheet, Tag, Badge, Flag, Ic} from './sxd3.jsx';
+import {KIND4} from './sxd4.jsx';
+import {KIND5} from './sxd5.jsx';
+import {KIND6} from './sxd6.jsx';
+import SHOTS from './shots.json';
+
+const COL = {blue: SX.blue, ice: SX.ice, red: SX.red, dim: SX.dim, sub: SX.sub, text: SX.text, amber: SX.amber, green: SX.green, flame: SX.flame, line: SX.line, white: '#fff'};
+const col = (v, d) => v ? (COL[v] || v) : d;
+export const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? (c[v[0]] ?? 0) + v[1] : (c[v] ?? 0);
+const TK = new Set(['at', 'arms', 'lit', 'hold', 'lockAt', 'fillAt', 'growAt', 'clockAt', 'strike', 'capAt', 'on', 'off', 'until', 'swapAt', 'cutAt', 'hitAt', 'killAt', 'openAt', 'fixAt', 'dockAt', 'tipAt', 'goAt', 'flowAt', 'snapAt', 'hotAt', 'sepAt', 'okAt', 'moveAt', 'joinAt', 'outAt', 'onAt', 'litAt', 'final']);
+const walk = (c, o, key) => {
+  if (Array.isArray(o)) {
+    if (key === 'keys' || key === 'head' || key === 'speed' || key === 'alt' || key === 'flips') return o.map(r => [A(c, r[0]), ...r.slice(1)]);
+    if (key === 'go' || key === 'ats') return o.map(v => A(c, v));
+    if (key === 'rows') return o.map(r => Array.isArray(r) ? [r[0], r[1], A(c, r[2]), r[3]] : walk(c, r));
+    if (key === 'pts' || key === 'b' || key === 'head_' ) return o;
+    return o.map(v => (v && typeof v === 'object') ? walk(c, v) : v);
+  }
+  if (o && typeof o === 'object') { const out = {}; for (const [k, v] of Object.entries(o)) out[k] = TK.has(k) ? (v == null ? v : A(c, v)) : (v && typeof v === 'object') ? walk(c, v, k) : v; return out; }
+  return o;
+};
+// "plain [[accent]] plain" -> the accent in the film's blue
+const rich = (s, ac = SX.blue) => String(s).split(/(\[\[.*?\]\])/).map((p, i) => p.startsWith('[[') ? <span key={i} style={{color: ac}}>{p.slice(2, -2)}</span> : p);
+
+const KIND = {
+  t: ({t, at, text, s = 44, w, c, f, up, ls, lh, wd, wipeIn, align, it}) => <div style={{width: wd, textAlign: align, ...(wipeIn ? wipe(t, at, .7) : fadeUp(t, at))}}><T s={s} w={w} c={col(c, SX.text)} f={f} up={up} ls={ls} lh={lh} it={it} style={{whiteSpace: wd ? 'normal' : 'pre'}}>{rich(text)}</T></div>,
+  m: ({t, at, text, s = 24, w = 700, c, ls = 4}) => <div style={fadeIn(t, at, .35)}><Mono s={s} w={w} c={col(c, SX.dim)} ls={ls}>{text}</Mono></div>,
+  num: ({t, at, to, from, dur = 1.3, s = 300, unit = 'B', pre = '$', dec = 0, c, uc, f, sep}) => <Num t={t} at={at} land={at + dur} to={to} from={from} s={s} unit={unit} pre={pre} dec={dec} c={col(c, SX.text)} uc={col(uc, SX.blue)} f={f} sep={sep}/>,
+  shot: ({t, at = 0, src, w, hl = [], cap, capAt, crop, top, tilt, dark}) => { const [iw, ih, dk] = SHOTS[src] || [1600, 900, 0];
+    return <Shot t={t} at={at} src={src} iw={iw} ih={ih} w={w} dark={dark ?? !!dk} crop={crop} top={top} tilt={tilt} cap={cap} capAt={capAt} hl={hl.map(h => ({x: h.b[0], y: h.b[1], w: h.b[2], h: h.b[3], at: h.at, d: h.d}))}/>; },
+  photo: p => <Photo {...p}/>, face: p => <Face {...p} c={col(p.c, SX.ice)}/>, rule: p => <Rule {...p} c={col(p.c, SX.blue)}/>, flag: p => <Flag {...p} c={col(p.c, SX.red)}/>,
+  logo: ({t, at = 0, name, h = 96, label, word}) => t < at ? null : <div style={{display: 'flex', alignItems: 'center', gap: h * .3, ...fadeUp(t, at, .4, 14)}}><Logo name={name} h={h} word={word}/>{label && <T s={h * .34} c={SX.sub}>{label}</T>}</div>,
+  icon: ({t, at = 0, name, size = 80, c}) => t < at ? null : <div style={fadeUp(t, at, .35, 12)}><Ic name={name} size={size} c={col(c, SX.text)}/></div>,
+  veh: ({t, at = 0, kind, h = 400, c, flame = 0, rot = 0}) => t < at ? null : <div style={{...fadeIn(t, at, .5), transform: `rotate(${rot}deg)`}}><Vehicle kind={kind} h={h} c={col(c, '#fff')} flame={flame} t={t}/></div>,
+  dial: p => <Dial {...p} k={p.frac ?? 0} c={col(p.c, SX.text)}/>,
+  lineup: p => <Lineup {...p}/>, profile: p => <Profile {...p} c={col(p.c, '#fff')}/>, catch: p => <Catch {...p}/>, tries: p => <Tries {...p}/>, engines: p => <Engines {...p}/>,
+  blocks: p => <Blocks {...p} c={col(p.c, SX.blue)}/>, swarm: p => <Swarm {...p} c={col(p.c, SX.blue)}/>, tank: p => <Tank {...p} c={col(p.c, SX.blue)}/>, poll: p => <Poll {...p}/>, clock: p => <Clock {...p} c={col(p.c, '#fff')}/>,
+  bars: p => <Bars {...p}/>, ladder: p => <Ladder {...p}/>, tape: p => <Tape {...p}/>, votes: p => <Votes {...p}/>, log: p => <Log {...p}/>, webcast: p => <Webcast {...p}/>,
+  comm: p => <Comm {...p}/>, sheet: p => <Sheet {...p}/>, tag: p => <Tag {...p}/>, badge: p => <Badge {...p}/>,
+  ...KIND4, ...KIND5, ...KIND6,
+};
+const CAMS = [{z: [-40, 50], rx: [1.6, .4], ry: [-2, 1.2]}, {z: [20, 100], rx: [.8, 0], ry: [1.6, -1.2]}, {z: [50, -20], rx: [.4, 2], ry: [1.6, -1.6]}, {z: [-20, 70], rx: [2, .8], ry: [1.2, -2]}, {z: [0, 80], rx: [1.2, 0], ry: [-1.2, 1.6]}, {z: [-40, 30], rx: [.8, 1.6], ry: [-1.6, 2]}];
+const mapProps = (c, m) => ({keys: m.keys.map(([a, x, y, z]) => [A(c, a), x, y, z]), states: m.states, allAt: m.allAt != null ? A(c, m.allAt) : undefined, allD: m.allD,
+  hl: Object.fromEntries(Object.entries(m.hl || {}).map(([n, v]) => [n, typeof v === 'object' && !Array.isArray(v) ? {...v, at: A(c, v.at), c: col(v.c, undefined)} : {at: A(c, v)}])),
+  pins: (m.pins || []).map(p => { const [x, y] = typeof p.p === 'string' ? MP[p.p] : p.p; return {...p, x, y, at: A(c, p.at), c: col(p.c, undefined)}; }),
+  zones: (m.zones || []).map(z => { const [x, y] = typeof z.p === 'string' ? MP[z.p] : z.p; return {...z, x, y, at: A(c, z.at), c: col(z.c, undefined)}; }),
+  routes: (m.routes || []).map(r => ({...r, from: typeof r.a === 'string' ? MP[r.a] : r.a, to: typeof r.b === 'string' ? MP[r.b] : r.b, at: A(c, r.at), c: col(r.c, undefined)}))});
+
+export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, limb, flat}) => { const cm = cam || CAMS[seed % CAMS.length];
+  return <Stage t={t} light={col(light, SX.blue)} k={map ? .03 : .06} limb={limb}>
+    {map && <WorldMap t={t} {...mapProps(c, map)}/>}
+    <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>
+      {els.map((e0, i) => { const K = KIND[e0.k]; if (!K) return null; const e = walk(c, e0); const out = e0.out != null ? 1 - seg(t, A(c, e0.out), A(c, e0.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} {...e}/>;
+        const tf = [e.rot ? `rotate(${e.rot}deg)` : '', e.sc ? `scale(${e.sc})` : ''].join(' ').trim() || undefined;
+        return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: tf}}>{body}</div>
+          : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: tf, transformOrigin: '0 0'}}>{body}</div>; })}
+    </Cam3>
+    {src && <div style={{position: 'absolute', left: 60, bottom: 40, ...fadeIn(t, .6, .5)}}><Mono s={17} c={'#5d6875'} ls={1}>{src}</Mono></div>}
+  </Stage>; };
+const Black = () => <AbsoluteFill style={{background: '#000'}}/>;
+export const SXT = {t: Board, sx_chapter: Chapter, sx_black: Black};

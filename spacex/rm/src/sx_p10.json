@@ -1,0 +1,2455 @@
+{
+ "total": 209.603,
+ "scenes": [
+  {
+   "name": "part10",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "Why does a rocket company need a chatbot?",
+    "n": 10,
+    "title": "The Merger",
+    "names": [
+     "The Spreadsheet",
+     "The Island",
+     "One Number",
+     "The Customer",
+     "The Monopoly",
+     "The Landing",
+     "Crew",
+     "Starlink",
+     "Starship",
+     "The Merger",
+     "The Price"
+    ],
+    "era": "2025\u201326"
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "xai",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "org",
+      "y": 150,
+      "w": 1300,
+      "at": 0.2,
+      "joinAt": [
+       "own",
+       -0.2
+      ],
+      "note": "ONE COMPANY SINCE 2025",
+      "items": [
+       {
+        "name": "xAI",
+        "sub": "MAKES THE CHATBOT GROK",
+        "at": [
+         "xai",
+         -0.2
+        ]
+       },
+       {
+        "logo": "x",
+        "sub": "FORMERLY TWITTER",
+        "at": [
+         "own",
+         0.1
+        ]
+       }
+      ],
+      "x": 310
+     }
+    ],
+    "seed": 181,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 9.6,
+   "dur": 11.241,
+   "cues": {
+    "another": 0.56,
+    "xai": 2.28,
+    "grok": 4.97,
+    "own": 7.41,
+    "tw": 10.32,
+    "L_p10_01": 0.0,
+    "E_p10_01": 10.841
+   },
+   "enter": "fade",
+   "lines": [
+    "p10_01"
+   ],
+   "snd": [
+    [
+     "pop",
+     11.68
+    ],
+    [
+     "pop",
+     17.11
+    ],
+    [
+     "lock",
+     16.81
+    ]
+   ]
+  },
+  {
+   "name": "loss6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 270,
+      "at": 0.2,
+      "text": "THE AI BUSINESS \u00b7 OPERATING RESULT, 2025",
+      "s": 26,
+      "x": 250
+     },
+     {
+      "k": "num",
+      "y": 330,
+      "at": [
+       "lost",
+       -0.5
+      ],
+      "to": 6.4,
+      "unit": "B",
+      "s": 380,
+      "dec": 1,
+      "pre": "\u2212$",
+      "dur": 1.0,
+      "uc": "red",
+      "x": 240
+     }
+    ],
+    "seed": 182,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 20.841,
+   "dur": 4.89,
+   "cues": {
+    "y": 0.03,
+    "lost": 2.3,
+    "L_p10_02": 0.0,
+    "E_p10_02": 4.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_02"
+   ],
+   "snd": [
+    [
+     "roll",
+     22.641,
+     23.641
+    ],
+    [
+     "land",
+     23.641
+    ]
+   ]
+  },
+  {
+   "name": "colossus",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stay",
+      "y": 520,
+      "w": 720,
+      "days": 122,
+      "goAt": [
+       "days",
+       -1.2
+      ],
+      "d": 1.6,
+      "at": [
+       "col",
+       0
+      ],
+      "a": "FROM NOTHING",
+      "b": "TO SWITCHED ON",
+      "x": 1060
+     }
+    ],
+    "seed": 183,
+    "map": {
+     "keys": [
+      [
+       0,
+       1420,
+       440,
+       3.4
+      ],
+      [
+       6,
+       1438,
+       440,
+       8
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "United States of America": 0
+     },
+     "pins": [
+      {
+       "p": "memphis",
+       "at": [
+        "mem",
+        -0.3
+       ],
+       "label": "Memphis, Tennessee",
+       "sub": "Colossus",
+       "side": "left"
+      }
+     ]
+    },
+    "src": "Source: SpaceX Form S-1.",
+    "flat": true
+   },
+   "start": 25.731,
+   "dur": 6.41,
+   "cues": {
+    "sup": 0.54,
+    "col": 1.36,
+    "mem": 2.39,
+    "days": 4.08,
+    "L_p10_03": 0.0,
+    "E_p10_03": 6.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.091
+    ],
+    [
+     "roll",
+     28.611,
+     30.211
+    ],
+    [
+     "ui",
+     27.821
+    ]
+   ]
+  },
+  {
+   "name": "buys",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 110,
+      "s": 140,
+      "label": "THE ANNOUNCEMENT",
+      "keys": [
+       [
+        [
+         "date",
+         -0.2
+        ],
+        "2 FEBRUARY 2026"
+       ]
+      ],
+      "at": [
+       "date",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "logo",
+      "y": 500,
+      "name": "spacex",
+      "h": 210,
+      "at": [
+       "ann",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "dash",
+      "y": 590,
+      "w": 300,
+      "label": "BUYS",
+      "at": [
+       "buy",
+       -0.4
+      ],
+      "x": 800
+     },
+     {
+      "k": "logo",
+      "y": 500,
+      "name": "xAI",
+      "h": 210,
+      "at": [
+       "buy",
+       -0.1
+      ],
+      "x": 1160
+     }
+    ],
+    "seed": 184,
+    "src": "Source: SpaceX letter, 2 February 2026, as reported by Investing.com."
+   },
+   "start": 32.141,
+   "dur": 5.71,
+   "cues": {
+    "date": 0.18,
+    "ann": 3.1,
+    "buy": 3.99,
+    "L_p10_04": 0.0,
+    "E_p10_04": 5.31
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     32.121
+    ],
+    [
+     "pop",
+     35.041
+    ],
+    [
+     "ui",
+     35.731
+    ],
+    [
+     "pop",
+     36.031
+    ]
+   ]
+  },
+  {
+   "name": "tn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "num",
+      "y": 110,
+      "at": [
+       "amt",
+       -0.6
+      ],
+      "to": 1.25,
+      "unit": "T",
+      "s": 330,
+      "dec": 2,
+      "dur": 1.1,
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 480,
+      "at": [
+       "amt",
+       0.3
+      ],
+      "text": "THE COMBINED COMPANY, AS REPORTED",
+      "s": 26,
+      "x": 180
+     },
+     {
+      "k": "logo",
+      "y": 620,
+      "name": "CNBC",
+      "h": 120,
+      "at": [
+       "cnbc",
+       -0.2
+      ],
+      "x": 180
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": [
+       "big",
+       -0.4
+      ],
+      "text": "\u201cthe [[biggest merger]] of all time\u201d",
+      "s": 70,
+      "w": 700,
+      "x": 520
+     }
+    ],
+    "seed": 185,
+    "src": "Sources: Bloomberg (valuation); CNBC headline, 3 February 2026."
+   },
+   "start": 37.851,
+   "dur": 8.85,
+   "cues": {
+    "worth": 1.17,
+    "amt": 2.15,
+    "cnbc": 5.1,
+    "big": 6.42,
+    "L_p10_05": 0.0,
+    "E_p10_05": 8.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     39.401,
+     40.501
+    ],
+    [
+     "land",
+     40.501
+    ],
+    [
+     "pop",
+     42.751
+    ]
+   ]
+  },
+  {
+   "name": "both",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "org",
+      "y": 170,
+      "w": 1300,
+      "at": 0.1,
+      "joinAt": [
+       "seller",
+       0.5
+      ],
+      "items": [
+       {
+        "logo": "spacex",
+        "sub": "THE BUYER",
+        "at": [
+         "buyer",
+         -0.4
+        ]
+       },
+       {
+        "name": "xAI",
+        "sub": "THE SELLER",
+        "at": [
+         "seller",
+         -0.4
+        ]
+       }
+      ],
+      "x": 310
+     }
+    ],
+    "seed": 186,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 46.701,
+   "dur": 3.87,
+   "cues": {
+    "buyer": 0.97,
+    "seller": 2.75,
+    "L_p10_06": 0.0,
+    "E_p10_06": 3.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_06"
+   ],
+   "snd": [
+    [
+     "pop",
+     47.271
+    ],
+    [
+     "pop",
+     49.051
+    ],
+    [
+     "lock",
+     49.951
+    ]
+   ]
+  },
+  {
+   "name": "books",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 110,
+      "at": 0.2,
+      "text": "THE SAME YEAR, REPORTED AGAIN",
+      "s": 26,
+      "x": 330
+     },
+     {
+      "k": "sheet",
+      "y": 180,
+      "w": 1260,
+      "s": 46,
+      "title": "SpaceX \u00b7 operating income, 2023 \u00b7 $ millions",
+      "hd": [
+       "Segment",
+       "Result"
+      ],
+      "at": 0.3,
+      "rows": [
+       [
+        "Space",
+        "(1)",
+        0.7
+       ],
+       [
+        "Connectivity",
+        "469",
+        1.0
+       ],
+       [
+        "AI: xAI and X, written back in",
+        "(3,973)",
+        [
+         "red",
+         -0.2
+        ],
+        "hi"
+       ],
+       [
+        "SpaceX, 2023, as it now reads",
+        "(3,505)",
+        [
+         "one",
+         -0.4
+        ]
+       ]
+      ],
+      "x": 330
+     }
+    ],
+    "seed": 187,
+    "src": "Source: SpaceX Form S-1. Figures from the filing; brackets are losses."
+   },
+   "start": 50.571,
+   "dur": 6.66,
+   "cues": {
+    "acc": 0.15,
+    "red": 3.07,
+    "one": 4.57,
+    "L_p10_07": 0.0,
+    "E_p10_07": 6.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     50.871
+    ]
+   ]
+  },
+  {
+   "name": "brand",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "num",
+      "y": 100,
+      "at": [
+       "amt",
+       -0.6
+      ],
+      "to": 3.8,
+      "unit": "B",
+      "s": 300,
+      "dec": 1,
+      "dur": 1.0,
+      "uc": "red",
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 440,
+      "at": [
+       "amt",
+       0.3
+      ],
+      "text": "WRITTEN OFF, IN 2023",
+      "s": 26,
+      "x": 180
+     },
+     {
+      "k": "logo",
+      "y": 160,
+      "name": "x",
+      "h": 190,
+      "at": [
+       "tw",
+       -0.4
+      ],
+      "x": 1280
+     },
+     {
+      "k": "shot",
+      "src": "s1_brand",
+      "y": 620,
+      "w": 1500,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         307,
+         82,
+         449,
+         37
+        ],
+        "at": [
+         "tw",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus",
+      "at": [
+       "hist",
+       0.2
+      ]
+     }
+    ],
+    "seed": 188
+   },
+   "start": 57.231,
+   "dur": 7.33,
+   "cues": {
+    "hist": 1.43,
+    "amt": 2.75,
+    "tw": 5.77,
+    "L_p10_08": 0.0,
+    "E_p10_08": 6.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     59.381,
+     60.381
+    ],
+    [
+     "land",
+     60.381
+    ],
+    [
+     "pop",
+     62.601
+    ],
+    [
+     "paper",
+     58.561
+    ],
+    [
+     "mark",
+     62.701
+    ]
+   ]
+  },
+  {
+   "name": "why",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "face",
+      "y": 240,
+      "ini": "EM",
+      "size": 320,
+      "name": "Elon Musk",
+      "role": "2 February 2026",
+      "at": 0,
+      "x": 180
+     },
+     {
+      "k": "comm",
+      "y": 240,
+      "w": 1200,
+      "s": 66,
+      "title": "WHY",
+      "lines": [
+       {
+        "who": "",
+        "text": "In the long term, space-based AI is obviously the only way to scale",
+        "at": [
+         "long",
+         -0.6
+        ]
+       }
+      ],
+      "x": 620
+     }
+    ],
+    "seed": 189,
+    "src": "Source: SpaceX letter, 2 February 2026, as reported by Investing.com."
+   },
+   "start": 64.561,
+   "dur": 7.85,
+   "cues": {
+    "exp": 0.03,
+    "long": 2.85,
+    "scale": 5.99,
+    "L_p10_09": 0.0,
+    "E_p10_09": 7.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_09"
+   ],
+   "snd": [
+    [
+     "pop",
+     64.561
+    ],
+    [
+     "msg",
+     66.811
+    ]
+   ]
+  },
+  {
+   "name": "million",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swarm",
+      "y": 70,
+      "size": 820,
+      "n": 1000,
+      "n0": 40,
+      "share": 1,
+      "at": 0,
+      "growAt": [
+       "idea",
+       0.4
+      ],
+      "d": 4,
+      "x": 100
+     },
+     {
+      "k": "t",
+      "y": 170,
+      "at": [
+       "idea",
+       0.2
+      ],
+      "text": "data centres, [[in orbit]]",
+      "s": 76,
+      "w": 700,
+      "f": "c",
+      "x": 990
+     },
+     {
+      "k": "m",
+      "y": 280,
+      "at": [
+       "sun",
+       -0.2
+      ],
+      "text": "POWERED BY SUNLIGHT",
+      "s": 24,
+      "c": "amber",
+      "x": 996
+     },
+     {
+      "k": "shot",
+      "src": "s1_sats",
+      "y": 480,
+      "w": 860,
+      "x": 980,
+      "hl": [
+       {
+        "b": [
+         520,
+         90,
+         289,
+         37
+        ],
+        "at": [
+         "mil",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus",
+      "at": [
+       "mil",
+       -0.9
+      ]
+     }
+    ],
+    "seed": 190
+   },
+   "start": 72.411,
+   "dur": 8.27,
+   "cues": {
+    "idea": 0.03,
+    "sun": 2.5,
+    "mil": 6.04,
+    "L_p10_10": 0.0,
+    "E_p10_10": 7.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.411
+    ],
+    [
+     "paper",
+     77.251
+    ],
+    [
+     "mark",
+     78.251
+    ]
+   ]
+  },
+  {
+   "name": "est",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 250,
+      "at": [
+       "est",
+       -0.2
+      ],
+      "text": "MUSK'S ESTIMATE",
+      "s": 28,
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 310,
+      "at": [
+       "yrs",
+       -0.3
+      ],
+      "text": "[[2 to 3]] years",
+      "s": 260,
+      "w": 700,
+      "f": "c",
+      "x": 244
+     },
+     {
+      "k": "t",
+      "y": 660,
+      "at": [
+       "cheap",
+       -0.4
+      ],
+      "text": "until orbit is the cheapest place to run AI",
+      "s": 60,
+      "c": "sub",
+      "x": 250
+     }
+    ],
+    "seed": 191,
+    "src": "Source: SpaceX letter, 2 February 2026, as reported by Investing.com."
+   },
+   "start": 80.681,
+   "dur": 5.83,
+   "cues": {
+    "est": 0.43,
+    "yrs": 1.56,
+    "cheap": 3.54,
+    "L_p10_11": 0.0,
+    "E_p10_11": 5.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_11"
+   ],
+   "snd": []
+  },
+  {
+   "name": "careful",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 250,
+      "at": 0.2,
+      "text": "THE SAME PLAN, IN THE RISK FACTORS",
+      "s": 26,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "s1_orbit",
+      "y": 330,
+      "w": 1600,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         901,
+         26,
+         362,
+         37
+        ],
+        "at": [
+         "no",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         29,
+         58,
+         678,
+         37
+        ],
+        "at": [
+         "op",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus",
+      "at": [
+       "care",
+       -0.2
+      ]
+     },
+     {
+      "k": "flag",
+      "y": 680,
+      "text": "NEVER DONE BEFORE, BY ANYONE",
+      "c": "amber",
+      "s": 46,
+      "at": [
+       "inc",
+       -0.2
+      ],
+      "x": 170
+     }
+    ],
+    "seed": 192
+   },
+   "start": 86.511,
+   "dur": 8.66,
+   "cues": {
+    "care": 1.41,
+    "no": 2.47,
+    "op": 4.05,
+    "inc": 6.92,
+    "L_p10_12": 0.0,
+    "E_p10_12": 8.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     87.421
+    ],
+    [
+     "mark",
+     88.881
+    ],
+    [
+     "mark",
+     90.261
+    ],
+    [
+     "stamp",
+     93.231
+    ]
+   ]
+  },
+  {
+   "name": "numbers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 100,
+      "at": [
+       "look",
+       -0.2
+      ],
+      "text": "2025 \u00b7 OPERATING PROFIT AND LOSS",
+      "s": 26,
+      "x": 170
+     },
+     {
+      "k": "waterfall",
+      "y": 170,
+      "w": 1000,
+      "h": 600,
+      "max": 7,
+      "items": [
+       {
+        "label": "STARLINK",
+        "v": 4.4,
+        "at": [
+         "star",
+         0.4
+        ]
+       },
+       {
+        "label": "THE AI BUSINESS",
+        "v": -6.4,
+        "at": [
+         "ai",
+         0.4
+        ]
+       }
+      ],
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 330,
+      "at": [
+       "add",
+       0
+      ],
+      "text": "THE WHOLE COMPANY \u00b7 NET LOSS",
+      "s": 24,
+      "c": "red",
+      "x": 1230
+     },
+     {
+      "k": "num",
+      "y": 380,
+      "at": [
+       "net",
+       -0.5
+      ],
+      "to": 4.9,
+      "unit": "B",
+      "s": 230,
+      "dec": 1,
+      "pre": "\u2212$",
+      "dur": 0.9,
+      "uc": "red",
+      "x": 1220
+     }
+    ],
+    "seed": 193,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 95.171,
+   "dur": 17.567,
+   "cues": {
+    "look": 1.05,
+    "star": 4.67,
+    "ai": 8.91,
+    "add": 12.089,
+    "net": 14.639,
+    "L_p10_13": 0.0,
+    "E_p10_13": 3.06,
+    "L_p10_14": 3.36,
+    "E_p10_14": 11.759,
+    "L_p10_15": 12.059,
+    "E_p10_15": 17.067
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_13",
+    "p10_14",
+    "p10_15"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     100.241
+    ],
+    [
+     "whoosh1",
+     104.481
+    ],
+    [
+     "roll",
+     109.31,
+     110.21
+    ],
+    [
+     "land",
+     110.21
+    ]
+   ]
+  },
+  {
+   "name": "capex",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "split",
+      "y": 250,
+      "w": 1420,
+      "h": 140,
+      "of": 20.7,
+      "title": "SPENT ON EQUIPMENT, 2025 \u00b7 $20.7B",
+      "at": 0.2,
+      "parts": [
+       {
+        "label": "FOR AI",
+        "v": 12.7,
+        "at": [
+         "ai",
+         -0.5
+        ]
+       },
+       {
+        "label": "STARLINK",
+        "v": 4.2,
+        "at": [
+         "ai",
+         0.5
+        ],
+        "c": "ice"
+       },
+       {
+        "label": "ROCKETS",
+        "v": 3.8,
+        "at": [
+         "ai",
+         0.8
+        ],
+        "c": "ice"
+       }
+      ],
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": [
+       "chips",
+       -0.5
+      ],
+      "text": "satellite profit, turned into [[chips]]",
+      "s": 64,
+      "c": "sub",
+      "x": 250
+     }
+    ],
+    "seed": 194,
+    "src": "Source: SpaceX Form S-1."
+   },
+   "start": 112.738,
+   "dur": 9.48,
+   "cues": {
+    "spent": 0.58,
+    "ai": 3.5,
+    "chips": 8.1,
+    "L_p10_16": 0.0,
+    "E_p10_16": 5.86,
+    "L_p10_17": 6.16,
+    "E_p10_17": 8.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_16",
+    "p10_17"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     115.738
+    ],
+    [
+     "whoosh1",
+     116.738
+    ],
+    [
+     "whoosh1",
+     117.038
+    ]
+   ]
+  },
+  {
+   "name": "rent",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "flag",
+      "y": 110,
+      "text": "SPARE COMPUTING: FOR RENT",
+      "c": "green",
+      "s": 46,
+      "at": [
+       "rent",
+       -0.3
+      ],
+      "x": 170
+     },
+     {
+      "k": "num",
+      "y": 250,
+      "at": [
+       "amt",
+       -0.6
+      ],
+      "to": 1.25,
+      "unit": "B",
+      "s": 260,
+      "dec": 2,
+      "dur": 1.0,
+      "x": 160
+     },
+     {
+      "k": "t",
+      "y": 330,
+      "at": [
+       "month",
+       -0.2
+      ],
+      "text": "a [[month]]",
+      "s": 150,
+      "w": 700,
+      "f": "c",
+      "x": 1010
+     },
+     {
+      "k": "shot",
+      "src": "s1_anth",
+      "y": 600,
+      "w": 1500,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         356,
+         122,
+         258,
+         37
+        ],
+        "at": [
+         "amt",
+         0
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus",
+      "at": [
+       "pros",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 195
+   },
+   "start": 122.218,
+   "dur": 13.63,
+   "cues": {
+    "else": 1.44,
+    "rent": 3.84,
+    "pros": 5.435,
+    "amt": 9.225,
+    "month": 12.095,
+    "L_p10_18": 0.0,
+    "E_p10_18": 4.915,
+    "L_p10_19": 5.215,
+    "E_p10_19": 13.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_18",
+    "p10_19"
+   ],
+   "snd": [
+    [
+     "stamp",
+     125.758
+    ],
+    [
+     "roll",
+     130.843,
+     131.843
+    ],
+    [
+     "land",
+     131.843
+    ],
+    [
+     "paper",
+     127.153
+    ],
+    [
+     "mark",
+     131.443
+    ]
+   ]
+  },
+  {
+   "name": "cursor",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 100,
+      "s": 120,
+      "label": "THE NEXT PURCHASE",
+      "keys": [
+       [
+        [
+         "aug",
+         -0.2
+        ],
+        "AUGUST 2026"
+       ]
+      ],
+      "at": [
+       "aug",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "logo",
+      "y": 440,
+      "name": "spacex",
+      "h": 170,
+      "at": 0.4,
+      "x": 170
+     },
+     {
+      "k": "dash",
+      "y": 510,
+      "w": 220,
+      "label": "BUYS",
+      "at": [
+       "cur",
+       -0.4
+      ],
+      "x": 690
+     },
+     {
+      "k": "logo",
+      "y": 440,
+      "name": "cursor",
+      "h": 170,
+      "at": [
+       "cur",
+       -0.2
+      ],
+      "x": 960
+     },
+     {
+      "k": "m",
+      "y": 650,
+      "at": [
+       "tools",
+       -0.2
+      ],
+      "text": "AI TOOLS FOR PROGRAMMERS",
+      "s": 22,
+      "x": 960
+     },
+     {
+      "k": "num",
+      "y": 720,
+      "at": [
+       "amt",
+       -0.5
+      ],
+      "to": 60,
+      "unit": "B",
+      "s": 200,
+      "dur": 0.9,
+      "x": 160
+     },
+     {
+      "k": "m",
+      "y": 780,
+      "at": [
+       "amt",
+       0.3
+      ],
+      "text": "VALUATION",
+      "s": 26,
+      "x": 640
+     }
+    ],
+    "seed": 196,
+    "src": "Source: SpaceX's Q3 2026 results release."
+   },
+   "start": 135.848,
+   "dur": 8.83,
+   "cues": {
+    "aug": 0.18,
+    "cur": 2.16,
+    "tools": 4.15,
+    "amt": 6.61,
+    "L_p10_20": 0.0,
+    "E_p10_20": 8.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_20"
+   ],
+   "snd": [
+    [
+     "tick",
+     135.828
+    ],
+    [
+     "pop",
+     136.248
+    ],
+    [
+     "ui",
+     137.608
+    ],
+    [
+     "pop",
+     137.808
+    ],
+    [
+     "roll",
+     141.958,
+     142.858
+    ],
+    [
+     "land",
+     142.858
+    ]
+   ]
+  },
+  {
+   "name": "q3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 70,
+      "s": 100,
+      "label": "THREE MONTHS TO 30 SEPTEMBER",
+      "keys": [
+       [
+        [
+         "q",
+         -0.2
+        ],
+        "Q3 2026"
+       ]
+      ],
+      "at": [
+       "q",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "q3_seg",
+      "y": 320,
+      "w": 1580,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         655,
+         169,
+         53,
+         30
+        ],
+        "at": [
+         "r",
+         0.6
+        ]
+       },
+       {
+        "b": [
+         653,
+         206,
+         53,
+         30
+        ],
+        "at": [
+         "s",
+         0.5
+        ]
+       },
+       {
+        "b": [
+         653,
+         243,
+         53,
+         30
+        ],
+        "at": [
+         "n",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "SpaceX's Q3 2026 results, filed with the SEC",
+      "at": [
+       "flip",
+       -0.2
+      ]
+     },
+     {
+      "k": "m",
+      "y": 830,
+      "at": [
+       "a",
+       -0.2
+      ],
+      "text": "SI = \"SUPER INTELLIGENCE\", THE RENAMED AI SEGMENT",
+      "s": 22,
+      "c": "blue",
+      "x": 176
+     }
+    ],
+    "seed": 197
+   },
+   "start": 144.678,
+   "dur": 12.88,
+   "cues": {
+    "q": 0.29,
+    "flip": 2.98,
+    "r": 3.94,
+    "s": 6.77,
+    "a": 9.44,
+    "n": 10.61,
+    "L_p10_21": 0.0,
+    "E_p10_21": 3.57,
+    "L_p10_22": 3.87,
+    "E_p10_22": 12.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_21",
+    "p10_22"
+   ],
+   "snd": [
+    [
+     "tick",
+     144.768
+    ],
+    [
+     "paper",
+     147.158
+    ],
+    [
+     "mark",
+     149.218
+    ],
+    [
+     "mark",
+     151.948
+    ],
+    [
+     "mark",
+     154.988
+    ]
+   ]
+  },
+  {
+   "name": "profit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "num",
+      "y": 90,
+      "at": [
+       "amt",
+       -0.6
+      ],
+      "to": 4.4,
+      "unit": "B",
+      "s": 300,
+      "dec": 1,
+      "dur": 1.0,
+      "uc": "green",
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 430,
+      "at": [
+       "amt",
+       0.3
+      ],
+      "text": "NET INCOME, ONE QUARTER",
+      "s": 26,
+      "c": "green",
+      "x": 180
+     },
+     {
+      "k": "shot",
+      "src": "q3_head",
+      "y": 560,
+      "w": 1500,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         370,
+         129,
+         152,
+         38
+        ],
+        "at": [
+         "rep",
+         0.3
+        ]
+       },
+       {
+        "b": [
+         860,
+         221,
+         138,
+         38
+        ],
+        "at": [
+         "amt",
+         -0.2
+        ]
+       }
+      ],
+      "crop": 302,
+      "cap": "SpaceX's Q3 2026 results",
+      "at": [
+       "rep",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 198
+   },
+   "start": 157.558,
+   "dur": 4.72,
+   "cues": {
+    "rep": 0.6,
+    "amt": 1.62,
+    "L_p10_23": 0.0,
+    "E_p10_23": 4.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_23"
+   ],
+   "snd": [
+    [
+     "roll",
+     158.578,
+     159.578
+    ],
+    [
+     "land",
+     159.578
+    ],
+    [
+     "paper",
+     157.558
+    ],
+    [
+     "mark",
+     158.458
+    ],
+    [
+     "mark",
+     158.978
+    ]
+   ]
+  },
+  {
+   "name": "capex3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "split",
+      "y": 280,
+      "w": 1420,
+      "h": 140,
+      "of": 19.6,
+      "title": "SPENT ON EQUIPMENT, IN ONE QUARTER \u00b7 $19.6B",
+      "at": [
+       "spend",
+       -0.6
+      ],
+      "parts": [
+       {
+        "label": "FOR AI",
+        "v": 16.4,
+        "at": [
+         "ai",
+         -0.5
+        ]
+       },
+       {
+        "label": "EVERYTHING ELSE",
+        "v": 3.2,
+        "at": [
+         "ai",
+         0.6
+        ],
+        "c": "ice"
+       }
+      ],
+      "x": 250
+     }
+    ],
+    "seed": 199,
+    "src": "Source: SpaceX's Q3 2026 results release."
+   },
+   "start": 162.278,
+   "dur": 7.145,
+   "cues": {
+    "same": 0.34,
+    "spend": 1.98,
+    "ai": 4.37,
+    "L_p10_24": 0.0,
+    "E_p10_24": 6.745
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_24"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     166.148
+    ],
+    [
+     "whoosh1",
+     167.248
+    ]
+   ]
+  },
+  {
+   "name": "gw",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "dial",
+      "y": 90,
+      "size": 400,
+      "frac": 0.3,
+      "value": "0.6",
+      "unit": "GW",
+      "label": "a year earlier",
+      "at": [
+       "ago",
+       -0.2
+      ],
+      "c": "dim",
+      "x": 190
+     },
+     {
+      "k": "dial",
+      "y": 90,
+      "size": 400,
+      "frac": 0.85,
+      "value": "1.7",
+      "unit": "GW",
+      "label": "September 2026",
+      "at": [
+       "gw",
+       -0.4
+      ],
+      "x": 700
+     },
+     {
+      "k": "shot",
+      "src": "q3_gw",
+      "y": 600,
+      "w": 1540,
+      "x": 190,
+      "hl": [
+       {
+        "b": [
+         37,
+         194,
+         248,
+         30
+        ],
+        "at": [
+         "now",
+         0.6
+        ]
+       },
+       {
+        "b": [
+         635,
+         196,
+         52,
+         30
+        ],
+        "at": [
+         "gw",
+         0
+        ]
+       },
+       {
+        "b": [
+         999,
+         196,
+         52,
+         30
+        ],
+        "at": [
+         "then",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's Q3 2026 results",
+      "at": [
+       "now",
+       0.2
+      ]
+     }
+    ],
+    "seed": 200
+   },
+   "start": 169.423,
+   "dur": 6.65,
+   "cues": {
+    "now": 0.03,
+    "gw": 0.72,
+    "ago": 3.63,
+    "then": 4.83,
+    "L_p10_25": 0.0,
+    "E_p10_25": 6.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_25"
+   ],
+   "snd": [
+    [
+     "ui",
+     172.853
+    ],
+    [
+     "ui",
+     169.743
+    ],
+    [
+     "paper",
+     169.353
+    ],
+    [
+     "mark",
+     170.053
+    ],
+    [
+     "mark",
+     170.143
+    ],
+    [
+     "mark",
+     174.053
+    ]
+   ]
+  },
+  {
+   "name": "tesla",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 80,
+      "s": 110,
+      "label": "AND NEXT?",
+      "keys": [
+       [
+        [
+         "oct",
+         -0.2
+        ],
+        "OCTOBER 2026"
+       ]
+      ],
+      "at": [
+       "oct",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "logo",
+      "y": 370,
+      "name": "spacex",
+      "h": 180,
+      "at": [
+       "com",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "dash",
+      "y": 440,
+      "w": 380,
+      "label": "COMMITTEES IN TALKS",
+      "at": [
+       "deal",
+       -0.4
+      ],
+      "x": 740
+     },
+     {
+      "k": "logo",
+      "y": 370,
+      "name": "tesla",
+      "h": 180,
+      "at": [
+       "tes",
+       -0.2
+      ],
+      "x": 1180
+     },
+     {
+      "k": "comm",
+      "y": 660,
+      "w": 1560,
+      "s": 50,
+      "title": "ELON MUSK, ON THE RESULTS CALL",
+      "lines": [
+       {
+        "who": "",
+        "text": "The special committees have not reached agreement on the terms of any transaction",
+        "at": [
+         "terms",
+         -1.4
+        ]
+       }
+      ],
+      "x": 170
+     }
+    ],
+    "seed": 201,
+    "src": "Source: SpaceX Q3 2026 results call, as reported by SpaceQ, 26 October 2026."
+   },
+   "start": 176.073,
+   "dur": 12.09,
+   "cues": {
+    "oct": 0.38,
+    "com": 3.17,
+    "tes": 5.33,
+    "deal": 6.84,
+    "terms": 10.28,
+    "L_p10_26": 0.0,
+    "E_p10_26": 11.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_26"
+   ],
+   "snd": [
+    [
+     "tick",
+     176.253
+    ],
+    [
+     "pop",
+     179.043
+    ],
+    [
+     "ui",
+     182.513
+    ],
+    [
+     "pop",
+     181.203
+    ],
+    [
+     "msg",
+     184.953
+    ]
+   ]
+  },
+  {
+   "name": "loop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "loop",
+      "y": 120,
+      "size": 820,
+      "at": 0.1,
+      "items": [
+       {
+        "label": "Rockets",
+        "sub": "launch the satellites",
+        "at": [
+         "r",
+         -0.2
+        ]
+       },
+       {
+        "label": "Satellites",
+        "sub": "pay for the chips",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "label": "Chips",
+        "sub": "rented out, for now",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "label": "Orbit",
+        "sub": "one day",
+        "at": [
+         "o",
+         -0.3
+        ],
+        "dash": true
+       }
+      ],
+      "x": 560
+     },
+     {
+      "k": "m",
+      "y": 130,
+      "at": 0.2,
+      "text": "THE CASE FOR",
+      "s": 26,
+      "x": 170
+     }
+    ],
+    "seed": 202
+   },
+   "start": 188.163,
+   "dur": 8.385,
+   "cues": {
+    "one": 1.08,
+    "r": 2.38,
+    "s": 4.08,
+    "c": 4.93,
+    "o": 7.07,
+    "L_p10_27": 0.0,
+    "E_p10_27": 7.885
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_27"
+   ],
+   "snd": [
+    [
+     "ui",
+     190.343
+    ],
+    [
+     "ui",
+     192.043
+    ],
+    [
+     "ui",
+     192.893
+    ],
+    [
+     "ui",
+     194.933
+    ]
+   ]
+  },
+  {
+   "name": "funds",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 120,
+      "at": 0.2,
+      "text": "THE CASE AGAINST",
+      "s": 26,
+      "c": "amber",
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "nyc_letter",
+      "y": 190,
+      "w": 1200,
+      "x": 170,
+      "hl": [],
+      "cap": "Letter to SpaceX, 13 May 2026",
+      "at": [
+       "pen",
+       -0.3
+      ]
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": [
+       "no",
+       -0.3
+      ],
+      "text": "no assurance that deals between",
+      "s": 66,
+      "c": "sub",
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 650,
+      "at": [
+       "no",
+       0.5
+      ],
+      "text": "Musk's own companies will be",
+      "s": 66,
+      "c": "sub",
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 740,
+      "at": [
+       "ind",
+       -0.3
+      ],
+      "text": "[[independently reviewed]]",
+      "s": 66,
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 850,
+      "at": [
+       "ind",
+       0.3
+      ],
+      "text": "THE FUNDS\u2019 WARNING, PARAPHRASED",
+      "s": 20,
+      "x": 174
+     }
+    ],
+    "seed": 203
+   },
+   "start": 196.548,
+   "dur": 9.07,
+   "cues": {
+    "pen": 1.51,
+    "risk": 2.25,
+    "warn": 3.38,
+    "no": 4.17,
+    "ind": 7.21,
+    "L_p10_28": 0.0,
+    "E_p10_28": 8.57
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_28"
+   ],
+   "snd": [
+    [
+     "paper",
+     197.458
+    ]
+   ]
+  },
+  {
+   "name": "offer",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 320,
+      "at": 0.2,
+      "text": "COMING TO THE NASDAQ",
+      "s": 28,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 380,
+      "at": [
+       "offer",
+       -0.5
+      ],
+      "text": "SPCX",
+      "s": 330,
+      "w": 700,
+      "f": "x",
+      "ls": 40,
+      "wipeIn": true,
+      "cx": true
+     }
+    ],
+    "seed": 204,
+    "flat": true
+   },
+   "start": 205.618,
+   "dur": 3.685,
+   "cues": {
+    "offer": 1.23,
+    "L_p10_29": 0.0,
+    "E_p10_29": 2.285
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_29"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p10_01",
+   "start": 9.6,
+   "dur": 10.841,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_01.wav",
+   "text": "Musk has another company. It's called x-A-I. It makes a chatbot called Grok, and since 2025 it has owned X... the social network that used to be Twitter."
+  },
+  {
+   "id": "p10_02",
+   "start": 20.841,
+   "dur": 4.49,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_02.wav",
+   "text": "In 2025, that business lost more than six billion dollars."
+  },
+  {
+   "id": "p10_03",
+   "start": 25.731,
+   "dur": 6.01,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_03.wav",
+   "text": "Its first supercomputer, Colossus, in Memphis, came online in a hundred and twenty-two days."
+  },
+  {
+   "id": "p10_04",
+   "start": 32.141,
+   "dur": 5.31,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_04.wav",
+   "text": "On February 2nd, 2026, SpaceX announces that it has bought x-A-I."
+  },
+  {
+   "id": "p10_05",
+   "start": 37.851,
+   "dur": 8.45,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_05.wav",
+   "text": "The combined company is reported to be worth 1.25 trillion dollars. C-N-B-C calls it the biggest merger of all time."
+  },
+  {
+   "id": "p10_06",
+   "start": 46.701,
+   "dur": 3.37,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_06.wav",
+   "text": "Musk controls the buyer. Musk controls the seller."
+  },
+  {
+   "id": "p10_07",
+   "start": 50.571,
+   "dur": 6.16,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_07.wav",
+   "text": "The accounts treat it that way too. SpaceX's books are redrawn as if the two had always been one company."
+  },
+  {
+   "id": "p10_08",
+   "start": 57.231,
+   "dur": 6.83,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_08.wav",
+   "text": "Which is how a rocket company's history now includes a 3.8 billion dollar write-down... of the Twitter brand."
+  },
+  {
+   "id": "p10_09",
+   "start": 64.561,
+   "dur": 7.35,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_09.wav",
+   "text": "His explanation fits in one sentence: in the long term, space-based AI is obviously the only way to scale."
+  },
+  {
+   "id": "p10_10",
+   "start": 72.411,
+   "dur": 7.87,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_10.wav",
+   "text": "The idea is to put data centres in orbit, running on sunlight. SpaceX has floated a constellation of up to one million satellites."
+  },
+  {
+   "id": "p10_11",
+   "start": 80.681,
+   "dur": 5.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_11.wav",
+   "text": "Musk's estimate is that within two to three years, space will be the cheapest place to run AI."
+  },
+  {
+   "id": "p10_12",
+   "start": 86.511,
+   "dur": 8.16,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_12.wav",
+   "text": "The company's own filing is more careful. Nobody, it says, has ever operated an AI data centre in orbit. SpaceX included."
+  },
+  {
+   "id": "p10_13",
+   "start": 95.171,
+   "dur": 3.06,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_13.wav",
+   "text": "In the meantime, look at what the deal did to the numbers."
+  },
+  {
+   "id": "p10_14",
+   "start": 98.531,
+   "dur": 8.399,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_14.wav",
+   "text": "In 2025, Starlink made 4.4 billion dollars in operating profit. The AI business lost 6.4 billion."
+  },
+  {
+   "id": "p10_15",
+   "start": 107.23,
+   "dur": 5.008,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_15.wav",
+   "text": "Add everything up, and the combined company lost 4.9 billion dollars."
+  },
+  {
+   "id": "p10_16",
+   "start": 112.738,
+   "dur": 5.86,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_16.wav",
+   "text": "It spent more than twenty billion on equipment that year. Nearly thirteen billion of that was for AI."
+  },
+  {
+   "id": "p10_17",
+   "start": 118.898,
+   "dur": 2.82,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_17.wav",
+   "text": "The profit from the satellites was going into chips."
+  },
+  {
+   "id": "p10_18",
+   "start": 122.218,
+   "dur": 4.915,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_18.wav",
+   "text": "Then SpaceX finds something else to do with all those chips. It rents them out."
+  },
+  {
+   "id": "p10_19",
+   "start": 127.433,
+   "dur": 7.915,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_19.wav",
+   "text": "Its prospectus discloses one deal, with a rival AI lab, worth 1.25 billion dollars... a month."
+  },
+  {
+   "id": "p10_20",
+   "start": 135.848,
+   "dur": 8.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_20.wav",
+   "text": "In August 2026, it buys Cursor, a company that makes AI tools for programmers, at a valuation of sixty billion dollars."
+  },
+  {
+   "id": "p10_21",
+   "start": 144.678,
+   "dur": 3.57,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_21.wav",
+   "text": "By the third quarter of 2026, the picture has flipped."
+  },
+  {
+   "id": "p10_22",
+   "start": 148.548,
+   "dur": 8.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_22.wav",
+   "text": "Rockets bring in 1.8 billion dollars. Starlink, 5.2 billion. And the AI division... 7.6 billion."
+  },
+  {
+   "id": "p10_23",
+   "start": 157.558,
+   "dur": 4.32,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_23.wav",
+   "text": "SpaceX reports a profit of 4.4 billion dollars for the quarter."
+  },
+  {
+   "id": "p10_24",
+   "start": 162.278,
+   "dur": 6.745,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_24.wav",
+   "text": "In those same three months, it spends nineteen and a half billion on equipment. Sixteen billion of it for AI."
+  },
+  {
+   "id": "p10_25",
+   "start": 169.423,
+   "dur": 6.25,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_25.wav",
+   "text": "It now runs 1.7 gigawatts of computing. A year earlier, it had zero point six."
+  },
+  {
+   "id": "p10_26",
+   "start": 176.073,
+   "dur": 11.59,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_26.wav",
+   "text": "In October 2026, Musk confirms that committees of directors at SpaceX and at Tesla have been discussing a possible deal between the two. So far, he says, they haven't agreed terms."
+  },
+  {
+   "id": "p10_27",
+   "start": 188.163,
+   "dur": 7.885,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_27.wav",
+   "text": "Supporters see one machine. Rockets launch the satellites. Satellites pay for the chips. And one day, the chips go to orbit."
+  },
+  {
+   "id": "p10_28",
+   "start": 196.548,
+   "dur": 8.57,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_28.wav",
+   "text": "Some of America's biggest pension funds see a risk. They warn there's no assurance that deals between Musk's own companies will be independently reviewed."
+  },
+  {
+   "id": "p10_29",
+   "start": 205.618,
+   "dur": 2.285,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p10_29.wav",
+   "text": "And they're about to be offered the stock."
+  }
+ ],
+ "t0": 1545.572
+}

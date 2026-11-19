@@ -1,0 +1,46 @@
+"""Chapter 5, The Monopoly (2013-2015)."""
+from bk import *
+
+NOH = 'NASA Johnson Space Center oral history, 15 January 2013'; SPOL = 'Source: SpacePolicyOnline, 23 January 2015.'
+P = [
+ B('one', ['p5_01'], post=.4, enter='fade', cues={'mil': 'military', 'one': 'exactly one'},
+   els=[m('LAUNCHING US MILITARY SATELLITES', 190, at=.2, x=250, s=26), E('ring', x=250, y=280, share=1, size=560, value='1', label='SUPPLIER', at=['one', -.6]), t('one buyer', 420, at=.5, x=980, s=90, w=700, f='c', c='sub'), t('one [[seller]]', 540, at=['one', -.1], x=980, s=90, w=700, f='c')], src=SPOL),
+ B('ula', ['p5_02'], post=.4, cues={'ula': 'United Launch Alliance', 'jv': 'joint venture', 'boe': 'Boeing', 'lock': 'Lockheed Martin'},
+   els=[E('org', x=310, y=170, w=1300, top='United Launch Alliance', rel='A JOINT VENTURE OF', at=['ula', -.3], items=[dict(logo='boeing', at=['boe', -.2]), dict(logo='Lockheed Martin', at=['lock', -.2])])], src=SPOL),
+ B('cores', ['p5_03'], post=.4, cues={'y': 'In 2013', 'n': 'thirty-six', 'deal': 'single deal', 'bid': 'Nobody else'},
+   els=[E('clock', x=150, y=90, s=110, label='US AIR FORCE · ONE ORDER', keys=[[['y', -.2], '2013']], at=['y', -.2]), E('cores', x=150, y=360, n=36, lit=36, cols=18, size=52, gap=36, at=['n', -.6], d=1.8, hgt=3.6),
+        t('[[36]] rocket cores', 110, at=['n', 0], x=900, s=120, w=700, f='c'), E('flag', x=906, y=280, text='BIDDERS INVITED: 1', c='red', s=44, at=['bid', -.1])], src=SPOL),
+ B('four', ['p5_04'], post=.4, cues={'says': 'Musk says', 'four': 'four times'},
+   els=[m("MUSK'S CLAIM: PRICE PER LAUNCH", 200, at=.2, x=250, s=26), E('bars', x=250, y=300, w=1500, s=64, bh=100, gap=90, max=4.6, items=[dict(label='United Launch Alliance', v=4, text='4×', at=['four', -.6], c='dim'), dict(label='What SpaceX says it would charge', v=1, text='1×', at=['four', .1], c='blue')])], src=SPOL + " The comparison is Musk's.",),
+ B('inhouse', ['p5_05', 'p5_06'], post=.4, cues={'how': 'How does', 'part': 'Part of the answer', 'makes': 'makes almost everything', 'again': 'Koenigsmann again', 'build': 'build a lot'},
+   els=[E('exploded', x=190, y=80, h=900, at=['how', -.1], items=[dict(label='Fairing', at=['makes', -.5]), dict(label='Second stage', at=['makes', -.25]), dict(label='Interstage', at=['makes', 0]), dict(label='Tanks', at=['makes', .25]), dict(label='Engines', at=['makes', .5])]),
+        m('MADE IN ITS OWN FACTORY', 180, at=['makes', .8], x=900, s=26, c='blue'), cap('koe_parts', ['again', -.2], marks=[('parts', ['build', -.3])], y=520, x=890, w=920, cap=NOH)]),
+ B('cars', ['p5_07'], post=.4, cues={'borrow': 'borrows', 'cheap': 'cheaply', 'cars': 'cars doing', 'cell': 'cell phones'},
+   els=([photo('f9_stages', 0, x=140, y=110, w=800, h=544, cap="Falcon 9 stages on the line at SpaceX's factory")] if have('f9_stages') else [E('veh', x=380, y=110, kind='falcon9', h=800, at=0)]) +
+       [cap('koe_cars', ['cars', -.9], marks=[('cars', ['cars', -.3]), ('cells', ['cell', -.4])], y=250, x=1000, w=800, cap=NOH), t('borrow from [[cars]]', 620, at=['cars', -.2], x=1004, s=72, w=700, f='c'), t('and from [[phones]]', 720, at=['cell', -.2], x=1004, s=72, w=700, f='c')]),
+ B('sues', ['p5_08'], post=.5, cues={'apr': 'April 2014', 'sup': "isn't supposed", 'sues': 'It sues', 'af': 'Air Force'},
+   els=[E('clock', x=170, y=100, s=120, label='US COURT OF FEDERAL CLAIMS', keys=[[['apr', -.2], 'APRIL 2014']], at=['apr', -.2]), E('logo', x=170, y=440, name='spacex', h=210, at=['sues', -.5]), t('v.', 470, at=['sues', -.1], x=830, s=130, w=700, f='c', c='sub'),
+        E('logo', x=1010, y=440, name='US Air Force', h=210, at=['af', -.4]), E('flag', x=170, y=770, text='LAWSUIT FILED', c='amber', s=54, at=['af', .4])], src=SPOL),
+ B('settle', ['p5_09', 'p5_10'], post=.5, cues={'verdict': 'never reaches', 'jan': 'January 2015', 'settle': 'settle', 'drops': 'drops its claims', 'open': 'open more launches', 'cert': 'certifying'},
+   els=([cap('spol_drop', ['jan', -.4], marks=[], y=110, x=170, w=1100, cap='SpacePolicyOnline, 23 January 2015')] if hc('spol_drop') else [E('clock', x=170, y=120, s=130, label='SETTLED', keys=[[['jan', -.2], 'JANUARY 2015']], at=['jan', -.2])]) +
+       [E('poll', x=170, y=470, w=1300, s=48, title='THE TERMS', items=[dict(k='SpaceX', v='DROPS ITS CLAIMS', at=['drops', -.1], c='amber'), dict(k='Air Force', v='MORE OPEN COMPETITION', at=['open', -.1]), dict(k='Falcon 9', v='PATH TO CERTIFICATION', at=['cert', -.3])])], src=SPOL),
+ B('google', ['p5_11'], post=.4, cues={'week': 'same week', 'bn': 'A billion dollars', 'goo': 'Google', 'fid': 'Fidelity', 'ten': 'ten percent'},
+   els=[num(1, ['bn', -.3], y=110, s=300, unit='B', x=170, dur=.8), E('logo', x=170, y=520, name='google', h=150, at=['goo', -.2]), E('logo', x=640, y=520, name='Fidelity', h=150, at=['fid', -.2]), m('THE NEW INVESTORS', 700, at=['goo', .1], x=170, s=22),
+        E('ring', x=1220, y=200, share=.1, size=520, value='<10%', label='OF THE COMPANY', at=['ten', -.6])], src="Source: SpaceX's statement, January 2015."),
+ B('ten', ['p5_12'], post=.5, cues={'six': 'six years earlier', 'worth': 'worth more'},
+   els=[E('clock', x=170, y=130, s=130, label='FIGHTING FOR SURVIVAL', keys=[[.2, '2008']], at=.2, c='dim'), E('clock', x=170, y=470, s=130, label='SIX YEARS LATER', keys=[[['six', .4], '2015']], at=['six', .4]),
+        m('WORTH MORE THAN', 300, at=['worth', -.3], x=930, s=28), num(10, ['worth', -.2], y=350, s=340, unit='B', x=920, dur=1.0)], src="Arithmetic from SpaceX's statement: $1B for just under 10%."),
+ B('eleven', ['p5_13'], post=.4, cues={'on': 'Eleven years on', 'flip': 'flipped', 'y': 'In 2025', 'n': 'eleven of the twelve', 'pent': "Pentagon's main"},
+   els=[E('clock', x=150, y=90, s=110, label="THE PENTAGON'S MAIN LAUNCH PROGRAMME", keys=[[['y', -.2], '2025']], at=['y', -.2]), E('cores', x=160, y=400, n=12, lit=11, cols=12, size=84, gap=44, at=['n', -.8], litAt=['n', -.1], d=1.0, hgt=4.6),
+        t('[[11]] of 12 missions', 140, at=['n', 0], x=1000, s=110, w=700, f='c'), m('FLOWN BY SPACEX', 290, at=['n', .5], x=1006, s=26, c='blue')], src='Source: SpaceX Form S-1.'),
+ B('nssl', ['p5_14'], post=.4, cues={'holds': 'It holds', 'amt': '13.7 billion', 'to': 'through 2032'},
+   els=[num(13.7, ['amt', -.6], y=100, s=280, unit='B', dec=1, x=170, dur=1.1), m('NATIONAL-SECURITY LAUNCH CONTRACTS', 430, at=['amt', .3], x=180, s=26),
+        cap('s1_nssl', ['holds', .4], marks=[('amt', ['amt', 0]), ('to', ['to', -.2])], y=580, x=170, w=1600, cap="SpaceX's own prospectus")]),
+ B('incumbent', ['p5_15'], post=.5, cues={'new': 'newcomer', 'sued': 'sued its way', 'inc': 'incumbent'},
+   els=[E('clock', x=250, y=180, s=110, label='2014', keys=[[.2, 'THE OUTSIDER, SUING']], at=.2, c='dim'), E('rule', x=250, y=480, w=1400, at=['inc', -.6]), E('clock', x=250, y=540, s=170, label='2025', keys=[[['inc', -.3], 'THE INCUMBENT']], at=['inc', -.3])]),
+ B('after', ['p5_16', 'p5_17'], post=1.3, cues={'back': 'back in 2015', 'bold': 'boldest idea', 'happens': 'what happens', 'done': 'done its job'},
+   els=[E('clock', x=150, y=100, s=120, label='MEANWHILE', keys=[[['back', -.2], '2015']], at=['back', -.2]),
+        E('profile', x=620, y=170, w=1150, h=680, pts=[[.05, .0], [.1, .35], [.25, .68], [.5, .88], [.95, .97]], go=[['bold', -.6], ['happens', .2]], veh='falcon9', vh=120,
+          ev=[dict(u=.36, at=['happens', -.4], label='The first stage lets go', side='left'), dict(u=1, at=['happens', .3], label='the payload carries on', side='left', dy=-60)],
+          back=dict(pts=[[.3, .74], [.55, .62], [.62, .06]], at=['happens', .6], d=2.4, c='#ffb648')), t('[[?]]', 690, at=['done', 0], x=1380, s=150, w=700, f='c')]),
+]

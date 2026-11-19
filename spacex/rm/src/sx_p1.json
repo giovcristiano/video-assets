@@ -1,0 +1,3140 @@
+{
+ "total": 216.415,
+ "scenes": [
+  {
+   "name": "fall",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 120,
+      "at": [
+       "nov",
+       -0.1
+      ],
+      "text": "14 NOVEMBER 2026",
+      "s": 30,
+      "c": "text",
+      "x": 150
+     },
+     {
+      "k": "m",
+      "y": 170,
+      "at": [
+       "nov",
+       0.3
+      ],
+      "text": "STARSHIP \u00b7 FLIGHT 15",
+      "s": 20,
+      "x": 150
+     },
+     {
+      "k": "profile",
+      "y": 250,
+      "w": 1180,
+      "h": 470,
+      "pts": [
+       [
+        0.0,
+        0.9
+       ],
+       [
+        0.25,
+        0.84
+       ],
+       [
+        0.5,
+        0.68
+       ],
+       [
+        0.72,
+        0.46
+       ],
+       [
+        0.9,
+        0.24
+       ],
+       [
+        1.0,
+        0.1
+       ]
+      ],
+      "go": [
+       "falls",
+       10.8
+      ],
+      "veh": "ship",
+      "vh": 190,
+      "ground": false,
+      "flame": 0,
+      "at": 0,
+      "ev": [],
+      "x": 170
+     },
+     {
+      "k": "veh",
+      "y": 130,
+      "kind": "ship",
+      "h": 360,
+      "at": [
+       "ship",
+       0
+      ],
+      "c": "ice",
+      "x": 1380
+     },
+     {
+      "k": "t",
+      "y": 250,
+      "at": [
+       "fifty",
+       0
+      ],
+      "text": "50 m",
+      "s": 84,
+      "w": 700,
+      "f": "c",
+      "x": 1570
+     },
+     {
+      "k": "m",
+      "y": 350,
+      "at": [
+       "fifty",
+       0.3
+      ],
+      "text": "TALL \u00b7 STEEL",
+      "s": 20,
+      "x": 1574
+     },
+     {
+      "k": "webcast",
+      "y": 800,
+      "name": "STARSHIP \u00b7 FLIGHT 15",
+      "note": "illustration \u00b7 speed, height and clock approximate",
+      "ev": [
+       {
+        "u": 0,
+        "label": "Orbit"
+       },
+       {
+        "u": 0.3,
+        "label": "Entry"
+       },
+       {
+        "u": 0.62,
+        "label": "Supersonic"
+       },
+       {
+        "u": 1,
+        "label": "Catch"
+       }
+      ],
+      "head": [
+       [
+        "falls",
+        0
+       ],
+       [
+        9,
+        0.3
+       ]
+      ],
+      "speed": [
+       [
+        "falls",
+        27000
+       ],
+       [
+        9,
+        24000
+       ]
+      ],
+      "alt": [
+       [
+        "falls",
+        150
+       ],
+       [
+        9,
+        90
+       ]
+      ],
+      "amax": 160,
+      "c0": 79200,
+      "rate": 280,
+      "x": 80
+     }
+    ],
+    "seed": 1,
+    "limb": {
+     "y": 900
+    },
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 8.82,
+   "cues": {
+    "nov": 1.02,
+    "ship": 3.86,
+    "fifty": 4.61,
+    "falls": 6.0,
+    "pac": 7.46,
+    "L_co1": 0.8,
+    "E_co1": 8.52
+   },
+   "enter": "fade",
+   "lines": [
+    "co1"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     6.0
+    ],
+    [
+     "swell",
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "mexico",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "webcast",
+      "y": 800,
+      "name": "STARSHIP \u00b7 FLIGHT 15",
+      "note": "illustration \u00b7 speed, height and clock approximate",
+      "ev": [
+       {
+        "u": 0,
+        "label": "Orbit"
+       },
+       {
+        "u": 0.3,
+        "label": "Entry"
+       },
+       {
+        "u": 0.62,
+        "label": "Supersonic"
+       },
+       {
+        "u": 1,
+        "label": "Catch"
+       }
+      ],
+      "head": [
+       [
+        0,
+        0.3
+       ],
+       [
+        5.4,
+        0.82
+       ]
+      ],
+      "speed": [
+       [
+        0,
+        24000
+       ],
+       [
+        "sound",
+        6000
+       ],
+       [
+        5.4,
+        1400
+       ]
+      ],
+      "alt": [
+       [
+        0,
+        90
+       ],
+       [
+        5.4,
+        12
+       ]
+      ],
+      "amax": 160,
+      "c0": 80040,
+      "rate": 200,
+      "x": 80
+     },
+     {
+      "k": "flag",
+      "y": 120,
+      "text": "FASTER THAN SOUND",
+      "c": "amber",
+      "s": 30,
+      "at": [
+       "sound",
+       -0.2
+      ],
+      "x": 150
+     }
+    ],
+    "seed": 2,
+    "map": {
+     "keys": [
+      [
+       0,
+       1290,
+       505,
+       3.6
+      ],
+      [
+       5.4,
+       1385,
+       512,
+       7
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "Mexico": "mex"
+     },
+     "pins": [
+      {
+       "p": "starbase",
+       "at": [
+        "tower",
+        -0.4
+       ],
+       "label": "Starbase, Texas",
+       "sub": "the tower it launched from",
+       "side": "left",
+       "dy": -90
+      }
+     ],
+     "routes": [
+      {
+       "a": [
+        1185,
+        548
+       ],
+       "b": "starbase",
+       "at": 0.1,
+       "d": 5.2,
+       "lift": 0.07,
+       "head": true
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 8.82,
+   "dur": 5.28,
+   "cues": {
+    "mex": 0.61,
+    "sound": 1.86,
+    "tower": 3.51,
+    "L_co2": 0.0,
+    "E_co2": 4.98
+   },
+   "enter": "cut",
+   "lines": [
+    "co2"
+   ],
+   "snd": [
+    [
+     "stamp",
+     10.48
+    ],
+    [
+     "ui",
+     11.93
+    ],
+    [
+     "whoosh1",
+     8.92
+    ]
+   ]
+  },
+  {
+   "name": "catch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "catch",
+      "y": 70,
+      "h": 900,
+      "vh": 400,
+      "veh": "ship",
+      "at": 0,
+      "arms": [
+       "close",
+       0.1
+      ],
+      "land": 2.6,
+      "label": "CAPTURED",
+      "x": 560
+     },
+     {
+      "k": "m",
+      "y": 300,
+      "at": 0.4,
+      "text": "STARBASE \u00b7 PAD 2 \u00b7 3:20 P.M.",
+      "s": 24,
+      "x": 1240
+     },
+     {
+      "k": "t",
+      "y": 350,
+      "at": 0.5,
+      "text": "T+ 22:33",
+      "s": 150,
+      "w": 700,
+      "f": "c",
+      "x": 1236
+     },
+     {
+      "k": "m",
+      "y": 530,
+      "at": 0.7,
+      "text": "HOURS AND MINUTES AFTER LIFTOFF",
+      "s": 20,
+      "x": 1240
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 14.1,
+   "dur": 5.71,
+   "cues": {
+    "arms": 0.88,
+    "close": 2.11,
+    "catch": 3.56,
+    "L_co3": -0.0,
+    "E_co3": 5.46
+   },
+   "enter": "cut",
+   "lines": [
+    "co3"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     14.1
+    ],
+    [
+     "lock",
+     16.31
+    ]
+   ]
+  },
+  {
+   "name": "first",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "catch",
+      "y": 70,
+      "h": 900,
+      "vh": 400,
+      "veh": "ship",
+      "at": -9,
+      "arms": -8,
+      "land": 0.1,
+      "x": 160
+     },
+     {
+      "k": "shot",
+      "src": "space_f15",
+      "y": 370,
+      "w": 1010,
+      "x": 780,
+      "hl": [
+       {
+        "b": [
+         737,
+         126,
+         302,
+         62
+        ],
+        "at": [
+         "ever",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Space.com live coverage, 14 November 2026",
+      "at": 0.15
+     }
+    ],
+    "seed": 4,
+    "flat": true
+   },
+   "start": 19.81,
+   "dur": 3.89,
+   "cues": {
+    "ever": 1.82,
+    "L_co4": -0.0,
+    "E_co4": 3.29
+   },
+   "enter": "cut",
+   "lines": [
+    "co4"
+   ],
+   "snd": [
+    [
+     "lock",
+     19.81
+    ],
+    [
+     "paper",
+     19.81
+    ],
+    [
+     "mark",
+     21.43
+    ]
+   ]
+  },
+  {
+   "name": "mass",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 150,
+      "at": 0.3,
+      "text": "EVERYTHING LAUNCHED TO ORBIT \u00b7 2025 \u00b7 BY MASS",
+      "s": 26,
+      "x": 190
+     },
+     {
+      "k": "blocks",
+      "y": 220,
+      "n": 81,
+      "of": 100,
+      "cols": 20,
+      "size": 64,
+      "gap": 13,
+      "at": 0.3,
+      "fillAt": [
+       "eighty",
+       -0.9
+      ],
+      "d": 1.6,
+      "labelA": "SpaceX",
+      "labelB": "everyone else on Earth",
+      "x": 190
+     },
+     {
+      "k": "t",
+      "y": 740,
+      "at": [
+       "eighty",
+       0.2
+      ],
+      "text": "more than [[80%]]",
+      "s": 130,
+      "w": 700,
+      "f": "c",
+      "x": 190
+     }
+    ],
+    "seed": 5,
+    "src": "Source: SpaceX Form S-1, filed 20 May 2026. Share of all mass launched to orbit in 2025."
+   },
+   "start": 23.7,
+   "dur": 6.51,
+   "cues": {
+    "built": 0.66,
+    "eighty": 1.87,
+    "world": 3.51,
+    "L_co5": -0.0,
+    "E_co5": 6.11
+   },
+   "enter": "cut",
+   "lines": [
+    "co5"
+   ],
+   "snd": [
+    [
+     "ticks",
+     24.67,
+     10,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "sats",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swarm",
+      "y": 150,
+      "size": 800,
+      "n": 520,
+      "share": 0.75,
+      "at": 0,
+      "x": 120
+     },
+     {
+      "k": "m",
+      "y": 330,
+      "at": 0.5,
+      "text": "ACTIVE, STEERABLE SATELLITES IN ORBIT",
+      "s": 24,
+      "x": 1010
+     },
+     {
+      "k": "t",
+      "y": 390,
+      "at": [
+       "three",
+       -0.1
+      ],
+      "text": "about [[3 in 4]]",
+      "s": 150,
+      "w": 700,
+      "f": "c",
+      "x": 1005
+     },
+     {
+      "k": "t",
+      "y": 590,
+      "at": [
+       "own",
+       -0.2
+      ],
+      "text": "belong to one company",
+      "s": 52,
+      "c": "sub",
+      "x": 1010
+     }
+    ],
+    "seed": 6,
+    "src": "Source: SpaceX Form S-1 (\"roughly 75% of active maneuverable satellites\"), as of 31 March 2026."
+   },
+   "start": 30.21,
+   "dur": 5.71,
+   "cues": {
+    "three": 1.27,
+    "own": 4.58,
+    "L_co6": 0.0,
+    "E_co6": 5.31
+   },
+   "enter": "cut",
+   "lines": [
+    "co6"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.21
+    ]
+   ]
+  },
+  {
+   "name": "ipo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 150,
+      "s": 150,
+      "label": "NASDAQ \u00b7 FIRST DAY OF TRADING",
+      "keys": [
+       [
+        [
+         "june",
+         -0.3
+        ],
+        "12 JUNE 2026"
+       ]
+      ],
+      "at": [
+       "june",
+       -0.3
+      ],
+      "x": 200
+     },
+     {
+      "k": "logo",
+      "y": 430,
+      "name": "spacex",
+      "h": 120,
+      "at": [
+       "public",
+       -0.2
+      ],
+      "x": 200
+     },
+     {
+      "k": "t",
+      "y": 440,
+      "at": [
+       "public",
+       0.1
+      ],
+      "text": "SPCX",
+      "s": 100,
+      "w": 700,
+      "f": "x",
+      "ls": 14,
+      "x": 820
+     },
+     {
+      "k": "shot",
+      "src": "bl_ipo",
+      "y": 680,
+      "w": 1520,
+      "x": 200,
+      "hl": [
+       {
+        "b": [
+         668,
+         56,
+         327,
+         94
+        ],
+        "at": [
+         "big",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         1088,
+         56,
+         821,
+         94
+        ],
+        "at": [
+         "big",
+         0.25
+        ]
+       }
+      ],
+      "cap": "Bloomberg, 11 June 2026",
+      "at": [
+       "big",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 7
+   },
+   "start": 35.92,
+   "dur": 9.1,
+   "cues": {
+    "june": 0.31,
+    "public": 2.67,
+    "big": 4.86,
+    "L_co7": 0.0,
+    "E_co7": 8.6
+   },
+   "enter": "cut",
+   "lines": [
+    "co7"
+   ],
+   "snd": [
+    [
+     "tick",
+     35.93
+    ],
+    [
+     "pop",
+     38.39
+    ],
+    [
+     "paper",
+     39.98
+    ],
+    [
+     "mark",
+     40.68
+    ],
+    [
+     "mark",
+     41.03
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 130,
+      "s": 150,
+      "label": "EIGHTEEN YEARS EARLIER",
+      "keys": [
+       [
+        0,
+        "2026"
+       ],
+       [
+        [
+         "eighteen",
+         0
+        ],
+        "2008"
+       ]
+      ],
+      "at": 0,
+      "x": 170
+     },
+     {
+      "k": "tries",
+      "y": 290,
+      "w": 1240,
+      "h": 540,
+      "items": [
+       {
+        "label": "Flight 1",
+        "sub": "MARCH 2006",
+        "at": [
+         "three",
+         -0.5
+        ],
+        "d": 1.0,
+        "hgt": 0.42
+       },
+       {
+        "label": "Flight 2",
+        "sub": "MARCH 2007",
+        "at": [
+         "three",
+         0.1
+        ],
+        "d": 1.1,
+        "hgt": 0.8
+       },
+       {
+        "label": "Flight 3",
+        "sub": "AUGUST 2008",
+        "at": [
+         "three",
+         0.8
+        ],
+        "d": 1.1,
+        "hgt": 0.66
+       }
+      ],
+      "x": 540
+     },
+     {
+      "k": "flag",
+      "y": 640,
+      "text": "0 FOR 3",
+      "c": "red",
+      "s": 60,
+      "at": [
+       "lost",
+       0.3
+      ],
+      "x": 170
+     }
+    ],
+    "seed": 8
+   },
+   "start": 45.02,
+   "dur": 7.0,
+   "cues": {
+    "eighteen": 0.17,
+    "three": 3.16,
+    "lost": 4.61,
+    "L_co8": 0.0,
+    "E_co8": 6.55
+   },
+   "enter": "cut",
+   "lines": [
+    "co8"
+   ],
+   "snd": [
+    [
+     "tick",
+     45.02
+    ],
+    [
+     "tick",
+     45.19
+    ],
+    [
+     "whoosh1",
+     47.68
+    ],
+    [
+     "thud",
+     48.68
+    ],
+    [
+     "whoosh1",
+     48.28
+    ],
+    [
+     "thud",
+     49.38
+    ],
+    [
+     "whoosh1",
+     48.98
+    ],
+    [
+     "thud",
+     50.08
+    ],
+    [
+     "stamp",
+     49.93
+    ]
+   ]
+  },
+  {
+   "name": "kaput",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "face",
+      "y": 250,
+      "ini": "EM",
+      "size": 300,
+      "name": "Elon Musk",
+      "role": "founder",
+      "at": 0,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "cbs_head",
+      "y": 210,
+      "w": 980,
+      "x": 620,
+      "hl": [
+       {
+        "b": [
+         1046,
+         56,
+         118,
+         82
+        ],
+        "at": 0.5
+       },
+       {
+        "b": [
+         56,
+         136,
+         600,
+         82
+        ],
+        "at": 0.78
+       }
+      ],
+      "cap": "CBS News, 60 Minutes, March 2014",
+      "at": -1
+     },
+     {
+      "k": "t",
+      "y": 520,
+      "at": [
+       "fourth",
+       -0.25
+      ],
+      "text": "\u201cHaving four strikes is really [[kaput]].\u201d",
+      "s": 62,
+      "w": 700,
+      "f": "d",
+      "x": 624
+     },
+     {
+      "k": "m",
+      "y": 620,
+      "at": [
+       "fourth",
+       0.1
+      ],
+      "text": "ELON MUSK \u00b7 TO CBS, 2014",
+      "s": 22,
+      "x": 626
+     }
+    ],
+    "seed": 9
+   },
+   "start": 52.02,
+   "dur": 3.75,
+   "cues": {
+    "fourth": 1.02,
+    "L_co9": 0.0,
+    "E_co9": 3.05
+   },
+   "enter": "cut",
+   "lines": [
+    "co9"
+   ],
+   "snd": [
+    [
+     "pop",
+     52.02
+    ],
+    [
+     "mark",
+     52.52
+    ],
+    [
+     "mark",
+     52.8
+    ]
+   ]
+  },
+  {
+   "name": "title",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 370,
+      "at": 0.2,
+      "text": "THE STORY OF",
+      "s": 34,
+      "c": "sub",
+      "up": true,
+      "ls": 16,
+      "cx": true
+     },
+     {
+      "k": "title",
+      "y": 450,
+      "w": 1250,
+      "at": [
+       "sx",
+       -0.35
+      ],
+      "cx": true
+     }
+    ],
+    "seed": 10,
+    "flat": true
+   },
+   "start": 55.77,
+   "dur": 4.85,
+   "cues": {
+    "sx": 1.86,
+    "L_co10": 0.5,
+    "E_co10": 2.95
+   },
+   "enter": "fade",
+   "lines": [
+    "co10"
+   ],
+   "snd": [
+    [
+     "swell",
+     56.98
+    ]
+   ]
+  },
+  {
+   "name": "how",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "profile",
+      "y": 230,
+      "w": 1000,
+      "h": 520,
+      "pts": [
+       [
+        0.04,
+        0.0
+       ],
+       [
+        0.1,
+        0.35
+       ],
+       [
+        0.3,
+        0.72
+       ],
+       [
+        0.62,
+        0.9
+       ],
+       [
+        1,
+        0.93
+       ]
+      ],
+      "go": [
+       "last",
+       [
+        "road",
+        1.2
+       ]
+      ],
+      "veh": "falcon1",
+      "vh": 120,
+      "at": 0,
+      "out": [
+       "pay",
+       -0.5
+      ],
+      "ev": [
+       {
+        "u": 0,
+        "at": [
+         "last",
+         0
+        ],
+        "label": "2008",
+        "sub": "one rocket left",
+        "side": "below"
+       },
+       {
+        "u": 1,
+        "at": [
+         "road",
+         0.6
+        ],
+        "label": "2026",
+        "sub": "four fifths of everything to orbit",
+        "side": "left",
+        "dy": -80
+       }
+      ],
+      "x": 420
+     },
+     {
+      "k": "m",
+      "y": 250,
+      "at": [
+       "pay",
+       -0.2
+      ],
+      "text": "ELON MUSK'S SHARE AWARD \u00b7 13 JANUARY 2026",
+      "s": 24,
+      "x": 210
+     },
+     {
+      "k": "shot",
+      "src": "s1_mars",
+      "y": 310,
+      "w": 1500,
+      "x": 210,
+      "hl": [
+       {
+        "b": [
+         600,
+         18,
+         480,
+         30
+        ],
+        "at": [
+         "pay",
+         0.2
+        ]
+       },
+       {
+        "b": [
+         659,
+         82,
+         566,
+         30
+        ],
+        "at": [
+         "million",
+         -0.3
+        ]
+       },
+       {
+        "b": [
+         20,
+         114,
+         381,
+         30
+        ],
+        "at": [
+         "million",
+         -0.02
+        ]
+       }
+      ],
+      "crop": 300,
+      "cap": "SpaceX's own prospectus",
+      "at": [
+       "pay",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 11,
+    "src": "Source: SpaceX Form S-1, filed with the US Securities and Exchange Commission on 20 May 2026."
+   },
+   "start": 60.62,
+   "dur": 10.76,
+   "cues": {
+    "last": 0.85,
+    "road": 2.59,
+    "pay": 5.25,
+    "million": 7.17,
+    "mars": 8.54,
+    "L_co11": 0.0,
+    "E_co11": 9.56
+   },
+   "enter": "cut",
+   "lines": [
+    "co11"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     61.47
+    ],
+    [
+     "ui",
+     61.47
+    ],
+    [
+     "ui",
+     63.81
+    ],
+    [
+     "paper",
+     65.17
+    ],
+    [
+     "mark",
+     66.07
+    ],
+    [
+     "mark",
+     67.49
+    ],
+    [
+     "mark",
+     67.77
+    ]
+   ]
+  },
+  {
+   "name": "black",
+   "comp": "sx_black",
+   "props": {},
+   "start": 71.38,
+   "dur": 0.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "part1",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "How much should a rocket cost?",
+    "n": 1,
+    "title": "The Spreadsheet",
+    "names": [
+     "The Spreadsheet",
+     "The Island",
+     "One Number",
+     "The Customer",
+     "The Monopoly",
+     "The Landing",
+     "Crew",
+     "Starlink",
+     "Starship",
+     "The Merger",
+     "The Price"
+    ],
+    "era": "2001\u201302"
+   },
+   "start": 72.28,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "musk01",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 100,
+      "s": 190,
+      "label": "THE YEAR",
+      "keys": [
+       [
+        0.2,
+        "2001"
+       ]
+      ],
+      "at": 0.2,
+      "x": 170
+     },
+     {
+      "k": "face",
+      "y": 440,
+      "ini": "EM",
+      "size": 340,
+      "name": "Elon Musk",
+      "role": "age 30",
+      "at": 0.5,
+      "x": 170
+     },
+     {
+      "k": "m",
+      "y": 400,
+      "at": [
+       "two",
+       0
+      ],
+      "text": "BUILT AND SOLD",
+      "s": 24,
+      "x": 780
+     },
+     {
+      "k": "logo",
+      "y": 460,
+      "name": "Zip2",
+      "h": 180,
+      "at": [
+       "zip",
+       -0.15
+      ],
+      "x": 780
+     },
+     {
+      "k": "logo",
+      "y": 460,
+      "name": "paypal",
+      "h": 180,
+      "at": [
+       "pay",
+       -0.15
+      ],
+      "x": 1200
+     },
+     {
+      "k": "m",
+      "y": 670,
+      "at": [
+       "zip",
+       0.1
+      ],
+      "text": "COMPANY ONE",
+      "s": 20,
+      "x": 780
+     },
+     {
+      "k": "m",
+      "y": 670,
+      "at": [
+       "pay",
+       0.1
+      ],
+      "text": "COMPANY TWO",
+      "s": 20,
+      "x": 1200
+     },
+     {
+      "k": "rule",
+      "y": 800,
+      "w": 960,
+      "at": [
+       "obs",
+       -0.3
+      ],
+      "c": "flame",
+      "x": 780
+     },
+     {
+      "k": "m",
+      "y": 830,
+      "at": [
+       "obs",
+       -0.1
+      ],
+      "text": "AND THEN",
+      "s": 24,
+      "c": "flame",
+      "x": 780
+     }
+    ],
+    "seed": 12
+   },
+   "start": 81.88,
+   "dur": 8.991,
+   "cues": {
+    "two": 3.06,
+    "zip": 4.75,
+    "pay": 5.74,
+    "obs": 7.61,
+    "L_p1_01": 0.0,
+    "E_p1_01": 8.691
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "tick",
+     82.08
+    ],
+    [
+     "pop",
+     82.38
+    ],
+    [
+     "pop",
+     86.48
+    ],
+    [
+     "pop",
+     87.47
+    ]
+   ]
+  },
+  {
+   "name": "mars",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "photo",
+      "src": "mars",
+      "y": 40,
+      "w": 1000,
+      "h": 1000,
+      "x": 460,
+      "credit": "Photo: NASA/JPL/USGS",
+      "ext": "jpg",
+      "fit": "contain",
+      "zoom": [
+       1.0,
+       1.12
+      ],
+      "brackets": false,
+      "cap": "Mars. Viking orbiter mosaic.",
+      "at": 0
+     }
+    ],
+    "seed": 13,
+    "flat": true
+   },
+   "start": 90.871,
+   "dur": 2.69,
+   "cues": {
+    "L_p1_02": 0.25,
+    "E_p1_02": 1.19
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     90.871
+    ]
+   ]
+  },
+  {
+   "name": "oasis",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 110,
+      "at": 0.2,
+      "text": "THE FIRST PLAN",
+      "s": 26,
+      "x": 170
+     },
+     {
+      "k": "oasis",
+      "y": 170,
+      "w": 940,
+      "at": [
+       "green",
+       -0.5
+      ],
+      "growAt": [
+       "grow",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 360,
+      "at": [
+       "green",
+       0.2
+      ],
+      "text": "one lander",
+      "s": 78,
+      "w": 700,
+      "f": "c",
+      "x": 1260
+     },
+     {
+      "k": "t",
+      "y": 470,
+      "at": [
+       "green",
+       0.7
+      ],
+      "text": "one greenhouse",
+      "s": 78,
+      "w": 700,
+      "f": "c",
+      "x": 1260
+     },
+     {
+      "k": "t",
+      "y": 580,
+      "at": [
+       "grow",
+       0
+      ],
+      "text": "one [[plant]]",
+      "s": 78,
+      "w": 700,
+      "f": "c",
+      "x": 1260
+     }
+    ],
+    "seed": 14,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 93.561,
+   "dur": 6.47,
+   "cues": {
+    "small": 0.87,
+    "green": 2.25,
+    "grow": 4.28,
+    "L_p1_03": 0.0,
+    "E_p1_03": 6.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     95.311
+    ],
+    [
+     "shimmer",
+     97.641
+    ]
+   ]
+  },
+  {
+   "name": "budget",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 190,
+      "at": 0.2,
+      "text": "WHAT HE WANTS TO SPEND",
+      "s": 26,
+      "x": 180
+     },
+     {
+      "k": "t",
+      "y": 240,
+      "at": [
+       "bud",
+       -0.2
+      ],
+      "text": "[[$]]20\u201330[[M]]",
+      "s": 240,
+      "w": 700,
+      "f": "c",
+      "x": 174
+     },
+     {
+      "k": "tank",
+      "y": 150,
+      "w": 270,
+      "h": 660,
+      "label": "THE BUDGET",
+      "keys": [
+       [
+        0,
+        1
+       ],
+       [
+        [
+         "swallow",
+         -0.3
+        ],
+        1
+       ],
+       [
+        [
+         "swallow",
+         1.3
+        ],
+        0.0
+       ]
+      ],
+      "at": [
+       "bud",
+       0
+      ],
+      "x": 1080
+     },
+     {
+      "k": "veh",
+      "y": 250,
+      "kind": "falcon1",
+      "h": 600,
+      "at": [
+       "ride",
+       -0.1
+      ],
+      "c": "dim",
+      "x": 1560
+     },
+     {
+      "k": "m",
+      "y": 880,
+      "at": [
+       "ride",
+       0.2
+      ],
+      "text": "ONE LAUNCH,\nON ANY ROCKET\nFOR SALE",
+      "s": 20,
+      "x": 1500
+     },
+     {
+      "k": "flag",
+      "y": 640,
+      "text": "ALL OF IT",
+      "c": "red",
+      "s": 60,
+      "at": [
+       "swallow",
+       0.9
+      ],
+      "x": 180
+     }
+    ],
+    "seed": 15,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 100.031,
+   "dur": 8.85,
+   "cues": {
+    "bud": 1.48,
+    "ride": 4.78,
+    "swallow": 7.18,
+    "L_p1_04": 0.0,
+    "E_p1_04": 8.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     101.511
+    ],
+    [
+     "stamp",
+     108.111
+    ]
+   ]
+  },
+  {
+   "name": "call",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 120,
+      "at": 0.2,
+      "text": "SUMMER 2001 \u00b7 LOGAN, UTAH",
+      "s": 26,
+      "x": 170
+     },
+     {
+      "k": "face",
+      "y": 220,
+      "ini": "JC",
+      "size": 340,
+      "name": "Jim Cantrell",
+      "role": "aerospace consultant",
+      "at": [
+       "jim",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "call",
+      "y": 210,
+      "w": 800,
+      "s": 1.35,
+      "at": [
+       "call",
+       -0.2
+      ],
+      "flips": [
+       [
+        [
+         "call",
+         0.1
+        ],
+        "A STRANGER"
+       ],
+       [
+        [
+         "ian",
+         -0.15
+        ],
+        "\u201cIAN MUSK\u201d?"
+       ],
+       [
+        [
+         "ian",
+         1.9
+        ],
+        "ELON MUSK"
+       ]
+      ],
+      "x": 680
+     },
+     {
+      "k": "t",
+      "y": 600,
+      "at": [
+       "pp",
+       -0.3
+      ],
+      "text": "says he founded [[PayPal]]",
+      "s": 64,
+      "x": 690
+     },
+     {
+      "k": "t",
+      "y": 700,
+      "at": [
+       "rus",
+       -0.4
+      ],
+      "text": "says he needs [[Russian rockets]]",
+      "s": 64,
+      "x": 690
+     }
+    ],
+    "seed": 16,
+    "src": "Source: Jim Cantrell's own account, as told to The Hustle."
+   },
+   "start": 108.881,
+   "dur": 13.9,
+   "cues": {
+    "sum": 0.21,
+    "jim": 2.56,
+    "call": 3.61,
+    "pp": 7.13,
+    "rus": 9.13,
+    "ian": 12.36,
+    "L_p1_05": 0.0,
+    "E_p1_05": 10.38,
+    "L_p1_06": 10.68,
+    "E_p1_06": 13.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05",
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "pop",
+     111.241
+    ],
+    [
+     "ring",
+     112.291
+    ],
+    [
+     "tick",
+     112.591
+    ],
+    [
+     "tick",
+     121.091
+    ],
+    [
+     "tick",
+     123.141
+    ]
+   ]
+  },
+  {
+   "name": "moscow",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 640,
+      "at": [
+       "icbm",
+       -0.6
+      ],
+      "text": "ON THE SHOPPING LIST",
+      "s": 24,
+      "x": 1080
+     },
+     {
+      "k": "t",
+      "y": 690,
+      "at": [
+       "icbm",
+       -0.4
+      ],
+      "text": "one refurbished [[ICBM]]",
+      "s": 72,
+      "w": 700,
+      "f": "c",
+      "x": 1076
+     },
+     {
+      "k": "flag",
+      "y": 830,
+      "text": "NO DEAL",
+      "c": "red",
+      "s": 58,
+      "at": [
+       "leave",
+       0.3
+      ],
+      "x": 1080
+     }
+    ],
+    "seed": 17,
+    "map": {
+     "keys": [
+      [
+       0,
+       330,
+       300,
+       2.3
+      ],
+      [
+       5.5,
+       250,
+       290,
+       3.4
+      ],
+      [
+       16,
+       215,
+       284,
+       5.2
+      ]
+     ],
+     "hl": {
+      "Russia": "rus"
+     },
+     "pins": [
+      {
+       "p": "moscow",
+       "at": [
+        "oct",
+        -0.2
+       ],
+       "label": "Moscow",
+       "sub": "late October 2001"
+      }
+     ]
+    },
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
+    "flat": true
+   },
+   "start": 122.781,
+   "dur": 14.08,
+   "cues": {
+    "rus": 2.32,
+    "oct": 6.51,
+    "icbm": 9.89,
+    "leave": 12.35,
+    "L_p1_07": 0.0,
+    "E_p1_07": 6.05,
+    "L_p1_08": 6.35,
+    "E_p1_08": 11.89,
+    "L_p1_09": 12.19,
+    "E_p1_09": 13.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07",
+    "p1_08",
+    "p1_09"
+   ],
+   "snd": [
+    [
+     "stamp",
+     135.431
+    ],
+    [
+     "ui",
+     129.091
+    ]
+   ]
+  },
+  {
+   "name": "griffin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 100,
+      "s": 150,
+      "label": "SECOND TRIP TO MOSCOW",
+      "keys": [
+       [
+        [
+         "feb",
+         -0.2
+        ],
+        "FEBRUARY 2002"
+       ]
+      ],
+      "at": [
+       "feb",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "face",
+      "y": 400,
+      "ini": "MG",
+      "size": 360,
+      "name": "Mike Griffin",
+      "role": "travelling with them",
+      "at": [
+       "mike",
+       -0.2
+      ],
+      "x": 250
+     },
+     {
+      "k": "rule",
+      "y": 585,
+      "w": 400,
+      "at": [
+       "three",
+       -0.2
+      ],
+      "x": 690
+     },
+     {
+      "k": "m",
+      "y": 535,
+      "at": [
+       "three",
+       0
+      ],
+      "text": "THREE YEARS LATER",
+      "s": 22,
+      "x": 700
+     },
+     {
+      "k": "logo",
+      "y": 440,
+      "name": "nasa",
+      "h": 290,
+      "at": [
+       "nasa",
+       -0.3
+      ],
+      "x": 1160
+     },
+     {
+      "k": "t",
+      "y": 770,
+      "at": [
+       "nasa",
+       0
+      ],
+      "text": "Administrator, from 2005",
+      "s": 46,
+      "c": "sub",
+      "x": 1160
+     }
+    ],
+    "seed": 18,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 136.861,
+   "dur": 8.399,
+   "cues": {
+    "feb": 0.17,
+    "mike": 4.16,
+    "three": 5.7,
+    "nasa": 7.09,
+    "L_p1_10": 0.0,
+    "E_p1_10": 7.999
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_10"
+   ],
+   "snd": [
+    [
+     "tick",
+     136.831
+    ],
+    [
+     "pop",
+     140.821
+    ],
+    [
+     "pop",
+     143.651
+    ]
+   ]
+  },
+  {
+   "name": "tags",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tag",
+      "y": 170,
+      "label": "The asking price",
+      "price": "$8M",
+      "sub": "for one missile",
+      "s": 1.7,
+      "at": [
+       "quote",
+       -0.5
+      ],
+      "x": 200
+     },
+     {
+      "k": "tag",
+      "y": 170,
+      "label": "Musk's offer",
+      "price": "$8M",
+      "sub": "for two",
+      "s": 1.7,
+      "at": [
+       "offer",
+       -0.2
+      ],
+      "x": 1010
+     },
+     {
+      "k": "m",
+      "y": 100,
+      "at": 0.2,
+      "text": "MOSCOW \u00b7 FEBRUARY 2002",
+      "s": 24,
+      "cx": true
+     }
+    ],
+    "seed": 19,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015). Another account of the trip gives different figures."
+   },
+   "start": 145.26,
+   "dur": 7.44,
+   "cues": {
+    "bio": 0.88,
+    "quote": 3.13,
+    "offer": 5.45,
+    "L_p1_11": 0.0,
+    "E_p1_11": 7.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     147.89
+    ],
+    [
+     "paper",
+     150.51
+    ]
+   ]
+  },
+  {
+   "name": "reply",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "comm",
+      "y": 300,
+      "w": 1320,
+      "s": 104,
+      "title": "THE REPLY, AS HIS BIOGRAPHER TELLS IT",
+      "lines": [
+       {
+        "who": "THE SELLERS",
+        "text": "Young boy. No.",
+        "at": [
+         "young",
+         -0.15
+        ],
+        "c": "red"
+       }
+      ],
+      "x": 300
+     },
+     {
+      "k": "flag",
+      "y": 720,
+      "text": "MUSK WALKS OUT",
+      "c": "amber",
+      "s": 54,
+      "at": [
+       "walks",
+       -0.1
+      ],
+      "x": 300
+     }
+    ],
+    "seed": 20,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 152.7,
+   "dur": 5.5,
+   "cues": {
+    "short": 0.59,
+    "young": 1.68,
+    "walks": 4.01,
+    "L_p1_12": 0.0,
+    "E_p1_12": 3.32,
+    "L_p1_13": 3.62,
+    "E_p1_13": 4.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_12",
+    "p1_13"
+   ],
+   "snd": [
+    [
+     "msg",
+     154.23
+    ],
+    [
+     "stamp",
+     156.61
+    ]
+   ]
+  },
+  {
+   "name": "sheet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 110,
+      "at": 0.2,
+      "text": "ON THE FLIGHT HOME",
+      "s": 26,
+      "x": 140
+     },
+     {
+      "k": "sheet",
+      "y": 180,
+      "w": 900,
+      "s": 46,
+      "title": "rocket costs",
+      "hd": [
+       "What a rocket is made of",
+       "Cost"
+      ],
+      "at": [
+       "sheet",
+       -0.5
+      ],
+      "rows": [
+       [
+        "Materials",
+        "$ ...",
+        [
+         "sheet",
+         0.2
+        ]
+       ],
+       [
+        "Engines",
+        "$ ...",
+        [
+         "sheet",
+         0.6
+        ]
+       ],
+       [
+        "Assembly",
+        "$ ...",
+        [
+         "sheet",
+         1.0
+        ]
+       ],
+       [
+        "Launch",
+        "$ ...",
+        [
+         "sheet",
+         1.4
+        ]
+       ],
+       [
+        "Total",
+        "$ ...",
+        [
+         "says",
+         0
+        ],
+        "hi"
+       ]
+      ],
+      "x": 140
+     },
+     {
+      "k": "comm",
+      "y": 330,
+      "w": 720,
+      "s": 62,
+      "title": "ELON MUSK, ON THE PLANE",
+      "lines": [
+       {
+        "who": "",
+        "text": "I think we can build this rocket ourselves.",
+        "at": [
+         "build",
+         -1.0
+        ]
+       }
+      ],
+      "x": 1110
+     }
+    ],
+    "seed": 21,
+    "src": "Quote: Ashlee Vance, 'Elon Musk' (2015). The spreadsheet shown is an illustration: the real one has never been published."
+   },
+   "start": 158.2,
+   "dur": 6.8,
+   "cues": {
+    "flight": 0.24,
+    "sheet": 1.94,
+    "says": 3.06,
+    "build": 4.59,
+    "L_p1_14": 0.0,
+    "E_p1_14": 6.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     159.64
+    ],
+    [
+     "msg",
+     161.79
+    ]
+   ]
+  },
+  {
+   "name": "inc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "clock",
+      "y": 110,
+      "s": 160,
+      "label": "INCORPORATED",
+      "keys": [
+       [
+        [
+         "date",
+         -0.2
+        ],
+        "14 MARCH 2002"
+       ]
+      ],
+      "at": [
+       "date",
+       -0.2
+      ],
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 410,
+      "at": [
+       "name",
+       -0.2
+      ],
+      "text": "Space Exploration Technologies",
+      "s": 104,
+      "w": 700,
+      "f": "x",
+      "wipeIn": true,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "s1_inc",
+      "y": 650,
+      "w": 1580,
+      "x": 170,
+      "hl": [
+       {
+        "b": [
+         171,
+         58,
+         176,
+         37
+        ],
+        "at": [
+         "name",
+         0.6
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, filed 2026",
+      "at": [
+       "inc",
+       0.3
+      ]
+     }
+    ],
+    "seed": 22
+   },
+   "start": 165.0,
+   "dur": 6.57,
+   "cues": {
+    "date": 0.2,
+    "inc": 2.39,
+    "name": 3.82,
+    "L_p1_15": 0.0,
+    "E_p1_15": 6.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_15"
+   ],
+   "snd": [
+    [
+     "tick",
+     165.0
+    ],
+    [
+     "paper",
+     167.39
+    ],
+    [
+     "mark",
+     169.42
+    ]
+   ]
+  },
+  {
+   "name": "home",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "num",
+      "y": 150,
+      "at": [
+       "hund",
+       -0.5
+      ],
+      "to": 100,
+      "unit": "M",
+      "s": 250,
+      "dur": 1.0,
+      "x": 1060
+     },
+     {
+      "k": "m",
+      "y": 450,
+      "at": [
+       "own",
+       -0.2
+      ],
+      "text": "OF HIS OWN MONEY",
+      "s": 28,
+      "x": 1072
+     }
+    ],
+    "seed": 23,
+    "map": {
+     "keys": [
+      [
+       0,
+       1300,
+       440,
+       4
+      ],
+      [
+       3.4,
+       1296,
+       446,
+       9
+      ],
+      [
+       8,
+       1290,
+       447.5,
+       17
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "United States of America": 0
+     },
+     "pins": [
+      {
+       "p": "elsegundo",
+       "at": [
+        "seg",
+        -0.4
+       ],
+       "label": "El Segundo, California",
+       "sub": "a warehouse on East Grand Avenue",
+       "side": "left"
+      }
+     ]
+    },
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
+    "flat": true
+   },
+   "start": 171.57,
+   "dur": 7.65,
+   "cues": {
+    "hund": 0.55,
+    "own": 1.92,
+    "ware": 4.62,
+    "seg": 5.57,
+    "L_p1_16": 0.0,
+    "E_p1_16": 3.2,
+    "L_p1_17": 3.5,
+    "E_p1_17": 7.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_16",
+    "p1_17"
+   ],
+   "snd": [
+    [
+     "roll",
+     171.62,
+     172.62
+    ],
+    [
+     "land",
+     172.62
+    ],
+    [
+     "ui",
+     176.74
+    ]
+   ]
+  },
+  {
+   "name": "mueller",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "badge",
+      "ini": "TM",
+      "at": [
+       "tom",
+       -0.3
+      ],
+      "w": 440,
+      "name": "Tom Mueller",
+      "role": "Propulsion. Formerly at TRW.",
+      "y": 110,
+      "x": 230
+     },
+     {
+      "k": "engines",
+      "y": 170,
+      "n": 1,
+      "size": 560,
+      "at": [
+       "eng",
+       -0.3
+      ],
+      "lit": [
+       "tom",
+       0.6
+      ],
+      "label": "MERLIN",
+      "x": 950
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "trw",
+       -0.2
+      ],
+      "text": "one engine, designed in-house",
+      "s": 50,
+      "c": "sub",
+      "x": 880
+     }
+    ],
+    "seed": 24,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 179.22,
+   "dur": 6.205,
+   "cues": {
+    "eng": 0.22,
+    "tom": 1.4,
+    "trw": 4.64,
+    "L_p1_18": 0.0,
+    "E_p1_18": 5.855
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_18"
+   ],
+   "snd": [
+    [
+     "pop",
+     180.32
+    ],
+    [
+     "ticks",
+     181.22,
+     1,
+     0.06
+    ]
+   ]
+  },
+  {
+   "name": "seven",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "badge",
+      "ini": "HK",
+      "at": [
+       "hans",
+       -0.3
+      ],
+      "w": 400,
+      "name": "Hans Koenigsmann",
+      "role": "Avionics and launch",
+      "no": "7",
+      "y": 110,
+      "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "koe_seven",
+      "y": 320,
+      "w": 1120,
+      "x": 680,
+      "hl": [
+       {
+        "b": [
+         186,
+         189,
+         214,
+         37
+        ],
+        "at": [
+         "seven",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "at": [
+       "count",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 25
+   },
+   "start": 185.425,
+   "dur": 5.77,
+   "cues": {
+    "hans": 2.07,
+    "count": 3.7,
+    "seven": 4.59,
+    "L_p1_19": 0.0,
+    "E_p1_19": 5.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_19"
+   ],
+   "snd": [
+    [
+     "pop",
+     187.195
+    ],
+    [
+     "paper",
+     188.325
+    ],
+    [
+     "mark",
+     189.815
+    ]
+   ]
+  },
+  {
+   "name": "shotwell",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "veh",
+      "y": 110,
+      "kind": "falcon1",
+      "h": 800,
+      "at": [
+       "sell",
+       -0.3
+      ],
+      "c": "dim",
+      "x": 600
+     },
+     {
+      "k": "m",
+      "y": 940,
+      "at": [
+       "exist",
+       -0.1
+      ],
+      "text": "NOT BUILT YET",
+      "s": 24,
+      "c": "amber",
+      "x": 520
+     },
+     {
+      "k": "badge",
+      "ini": "GS",
+      "at": [
+       "gw",
+       -0.4
+      ],
+      "w": 440,
+      "name": "Gwynne Shotwell",
+      "role": "Vice president, business development",
+      "y": 110,
+      "x": 980
+     }
+    ],
+    "seed": 26,
+    "src": "Source: SpaceX Form S-1; NASA oral history, 2013."
+   },
+   "start": 191.195,
+   "dur": 4.65,
+   "cues": {
+    "sell": 0.63,
+    "exist": 1.64,
+    "gw": 3.22,
+    "L_p1_20": 0.0,
+    "E_p1_20": 4.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_20"
+   ],
+   "snd": [
+    [
+     "pop",
+     194.015
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "veh",
+      "y": 130,
+      "kind": "falcon1",
+      "h": 800,
+      "at": [
+       "f1",
+       -0.3
+      ],
+      "x": 190
+     },
+     {
+      "k": "t",
+      "y": 150,
+      "at": [
+       "f1",
+       0
+      ],
+      "text": "Falcon 1",
+      "s": 130,
+      "w": 700,
+      "f": "x",
+      "x": 440
+     },
+     {
+      "k": "m",
+      "y": 320,
+      "at": [
+       "f1",
+       0.4
+      ],
+      "text": "21 METRES \u00b7 TWO STAGES \u00b7 ONE SMALL SATELLITE",
+      "s": 24,
+      "x": 446
+     },
+     {
+      "k": "bars",
+      "y": 470,
+      "w": 1340,
+      "s": 58,
+      "bh": 84,
+      "gap": 70,
+      "items": [
+       {
+        "label": "Falcon 1, as promised",
+        "v": 6.9,
+        "text": "$6.9M",
+        "at": [
+         "six",
+         -0.4
+        ],
+        "c": "blue"
+       },
+       {
+        "label": "The competition",
+        "v": 30,
+        "text": "about $30M",
+        "at": [
+         "thirty",
+         -0.6
+        ],
+        "c": "dim"
+       }
+      ],
+      "max": 38,
+      "x": 446
+     }
+    ],
+    "seed": 27,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 195.845,
+   "dur": 10.09,
+   "cues": {
+    "f1": 1.06,
+    "prom": 2.45,
+    "six": 5.04,
+    "comp": 7.61,
+    "thirty": 8.73,
+    "L_p1_21": 0.0,
+    "E_p1_21": 9.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_21"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     200.485
+    ],
+    [
+     "whoosh1",
+     203.975
+    ]
+   ]
+  },
+  {
+   "name": "slip",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "m",
+      "y": 250,
+      "at": 0.2,
+      "text": "MUSK'S TARGET FOR THE FIRST LAUNCH",
+      "s": 26,
+      "cx": true
+     },
+     {
+      "k": "slip",
+      "y": 360,
+      "w": 1640,
+      "years": [
+       "2003",
+       "2004",
+       "2005",
+       "2006"
+      ],
+      "label": "FIRST FLIGHT",
+      "at": 0.2,
+      "keys": [
+       [
+        [
+         "nov",
+         -0.3
+        ],
+        0
+       ],
+       [
+        [
+         "no3",
+         0.5
+        ],
+        1
+       ],
+       [
+        [
+         "no4",
+         0.25
+        ],
+        2
+       ],
+       [
+        [
+         "no5",
+         0.3
+        ],
+        3
+       ]
+      ],
+      "cx": true
+     }
+    ],
+    "seed": 28,
+    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+   },
+   "start": 205.935,
+   "dur": 10.18,
+   "cues": {
+    "nov": 1.27,
+    "no3": 3.44,
+    "no4": 5.51,
+    "no5": 7.16,
+    "L_p1_22": 0.0,
+    "E_p1_22": 2.97,
+    "L_p1_23": 3.27,
+    "E_p1_23": 8.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_22",
+    "p1_23"
+   ],
+   "snd": [
+    [
+     "tick",
+     206.905
+    ],
+    [
+     "tick",
+     209.875
+    ],
+    [
+     "tick",
+     211.695
+    ],
+    [
+     "tick",
+     213.395
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "co1",
+   "start": 0.8,
+   "dur": 7.72,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co1.wav",
+   "text": "On the fourteenth of November, 2026, a steel ship fifty metres tall falls out of orbit over the Pacific Ocean."
+  },
+  {
+   "id": "co2",
+   "start": 8.82,
+   "dur": 4.98,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co2.wav",
+   "text": "It crosses Mexico faster than the speed of sound, heading for the tower it launched from."
+  },
+  {
+   "id": "co3",
+   "start": 14.1,
+   "dur": 5.46,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co3.wav",
+   "text": "And then two steel arms close around it... and catch it in mid-air."
+  },
+  {
+   "id": "co4",
+   "start": 19.81,
+   "dur": 3.29,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co4.wav",
+   "text": "Nothing that has been to orbit has ever come home like that."
+  },
+  {
+   "id": "co5",
+   "start": 23.7,
+   "dur": 6.11,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co5.wav",
+   "text": "The company that built it carried more than eighty percent of everything the world put into orbit in 2025."
+  },
+  {
+   "id": "co6",
+   "start": 30.21,
+   "dur": 5.31,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co6.wav",
+   "text": "By its own count, about three quarters of the active, steerable satellites up there are its own."
+  },
+  {
+   "id": "co7",
+   "start": 35.92,
+   "dur": 8.6,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co7.wav",
+   "text": "And in June 2026, it sold shares to the public for the first time... in the biggest stock-market debut the world had ever seen."
+  },
+  {
+   "id": "co8",
+   "start": 45.02,
+   "dur": 6.55,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co8.wav",
+   "text": "But eighteen years earlier, this same company had launched three rockets. And lost all three."
+  },
+  {
+   "id": "co9",
+   "start": 52.02,
+   "dur": 3.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co9.wav",
+   "text": "Its founder says a fourth failure would have been the end."
+  },
+  {
+   "id": "co10",
+   "start": 56.27,
+   "dur": 2.45,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co10.wav",
+   "text": "This is the story of SpaceX."
+  },
+  {
+   "id": "co11",
+   "start": 60.62,
+   "dur": 9.56,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co11.wav",
+   "text": "How it went from one last rocket to owning the road to orbit... and why its founder's biggest payday now depends on a million people living on Mars."
+  },
+  {
+   "id": "p1_01",
+   "start": 81.88,
+   "dur": 8.691,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_01.wav",
+   "text": "In 2001, Elon Musk has made his money from two internet companies, Zip Two and PayPal. And he has a new obsession."
+  },
+  {
+   "id": "p1_02",
+   "start": 91.121,
+   "dur": 0.94,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_02.wav",
+   "text": "Mars."
+  },
+  {
+   "id": "p1_03",
+   "start": 93.561,
+   "dur": 6.07,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_03.wav",
+   "text": "His first plan is small. Land a robotic greenhouse on Mars, and grow a plant in Martian soil."
+  },
+  {
+   "id": "p1_04",
+   "start": 100.031,
+   "dur": 8.4,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_04.wav",
+   "text": "The budget he has in mind is twenty to thirty million dollars. The trouble is the ride. A single rocket launch would swallow all of it."
+  },
+  {
+   "id": "p1_05",
+   "start": 108.881,
+   "dur": 10.38,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_05.wav",
+   "text": "So that summer, an aerospace consultant named Jim Cantrell gets a call in his car from a stranger. The man says he founded PayPal... and he needs Russian rockets."
+  },
+  {
+   "id": "p1_06",
+   "start": 119.561,
+   "dur": 2.72,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_06.wav",
+   "text": "Cantrell thinks he's said his name is Ian Musk."
+  },
+  {
+   "id": "p1_07",
+   "start": 122.781,
+   "dur": 6.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_07.wav",
+   "text": "Cantrell is the right person to call. He worked in Russia through the 1990s, and he knows who sells what."
+  },
+  {
+   "id": "p1_08",
+   "start": 129.131,
+   "dur": 5.54,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_08.wav",
+   "text": "By late October, they're in Moscow, trying to buy a refurbished intercontinental ballistic missile."
+  },
+  {
+   "id": "p1_09",
+   "start": 134.971,
+   "dur": 1.39,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_09.wav",
+   "text": "They leave without one."
+  },
+  {
+   "id": "p1_10",
+   "start": 136.861,
+   "dur": 7.999,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_10.wav",
+   "text": "In February 2002, they try again. With them this time is Mike Griffin... who, three years later, will be running NASA."
+  },
+  {
+   "id": "p1_11",
+   "start": 145.26,
+   "dur": 7.14,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_11.wav",
+   "text": "According to Musk's biographer, the Russians quote eight million dollars a missile. Musk offers eight million for two."
+  },
+  {
+   "id": "p1_12",
+   "start": 152.7,
+   "dur": 3.32,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_12.wav",
+   "text": "The reply is short. Young boy... no."
+  },
+  {
+   "id": "p1_13",
+   "start": 156.32,
+   "dur": 1.18,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_13.wav",
+   "text": "Musk walks out."
+  },
+  {
+   "id": "p1_14",
+   "start": 158.2,
+   "dur": 6.2,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_14.wav",
+   "text": "On the flight home, he shows the others a spreadsheet. And he says: I think we can build this rocket ourselves."
+  },
+  {
+   "id": "p1_15",
+   "start": 165.0,
+   "dur": 6.07,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_15.wav",
+   "text": "On March 14th, 2002, he incorporates a company. Space Exploration Technologies."
+  },
+  {
+   "id": "p1_16",
+   "start": 171.57,
+   "dur": 3.2,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_16.wav",
+   "text": "He commits a hundred million dollars of his own money to it."
+  },
+  {
+   "id": "p1_17",
+   "start": 175.07,
+   "dur": 3.65,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_17.wav",
+   "text": "Its first home is an old warehouse in El Segundo, California."
+  },
+  {
+   "id": "p1_18",
+   "start": 179.22,
+   "dur": 5.855,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_18.wav",
+   "text": "The engines will be designed by Tom Mueller, a former engineer at the aerospace giant T-R-W."
+  },
+  {
+   "id": "p1_19",
+   "start": 185.425,
+   "dur": 5.42,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_19.wav",
+   "text": "One of the first engineers through the door is Hans Koenigsmann. By his own count, he's number seven."
+  },
+  {
+   "id": "p1_20",
+   "start": 191.195,
+   "dur": 4.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_20.wav",
+   "text": "And the job of selling a rocket that doesn't exist yet goes to Gwynne Shotwell."
+  },
+  {
+   "id": "p1_21",
+   "start": 195.845,
+   "dur": 9.64,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_21.wav",
+   "text": "The rocket is called Falcon One. The promise is to put a small satellite in orbit for 6.9 million dollars... when the competition charges around thirty."
+  },
+  {
+   "id": "p1_22",
+   "start": 205.935,
+   "dur": 2.97,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_22.wav",
+   "text": "Musk wants it flying by November 2003."
+  },
+  {
+   "id": "p1_23",
+   "start": 209.205,
+   "dur": 5.61,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_23.wav",
+   "text": "It doesn't fly in 2003. Or 2004. Or 2005."
+  }
+ ],
+ "t0": 0.0
+}
