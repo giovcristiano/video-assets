@@ -57,7 +57,7 @@ SC.e13_4 = (c, t, D) => {
   [tk0, tk1, tk2].forEach((tc, i) => { if (t > tc - .1) { const u = clamp((t - tc + .1) / 1); ring(c, x0 + (i + 1.5) * dx, y, 16 + 50 * u, 1, GOLD, .7 * (1 - u), 1.3); } });
   if (t > tfo + 2) gl(c, [[x0 + n * dx, y], [x0 + n * dx + 110 * ap(t, tfo + 2, 1.5), y]], 1, GOLD, 1.2, .5);
   if (t > tno - .4) G(c, hx, y, 110, WARM, .25 * ap(t, tno - .4, .8));
-  gl(c, lemPts(960, 250, 110), io(t, tim - .5, 1.8), GOLD, 1.5, .85);
+  gl(c, lemPts(960, 250, 110), io(t, tim - 1.6, 1.5), GOLD, 1.5, .85);
 };
 SC.e13_5 = (c, t, D) => {
   const tch = w('chair', 0, 3.4), tev = w('everyone', 0, 4.4), tod = w('odds', 0, 10.4), tal = w('almost', 0, 12.4), tgr = w('grieving', 0, 16.6), tnt = w('nothing', 0, 19.4);

@@ -11,13 +11,16 @@ Gio's faceless long-form channel about ideas that sound like they bend reality (
 - 1440p upload master (2.55 GB, CRF 10): see "Where the big files are".
 - Captions: `kit/br/How_You_Can_Bend_Reality.srt`.
 
-**Video 2, "Every Version of You Already Exists (No, Seriously)": built, waiting on one audio file.**
+**Video 2, "Every Version of You Already Exists (No, Seriously)": 1080p preview delivered, waiting for Gio's review.**
+- Preview: 31:30, 1080p, 219 MB, -14.3 LUFS, sent in the chat on 19 Nov 2026 with `kit/mw/Every_Version_of_You_Already_Exists.srt`. Not yet approved; no 1440p master yet.
 - Script: cold open + 13 chapters, about 4,540 words. Doc with sources: https://claude.ai/artifact/TmLdZNBKDitJDHfBMcSc6H. Machine copy: `kit/mw/mw_script.py` (writes `mw_script.json` and the per-chapter TTS text `p_<id>.txt`).
 - Chapter ids in video order: e0 (cold open), e1, e2, e3, e4, e5, e6, e11, e7, e8, e12, e13, e9, e10. The ids are historical; the order list in `mw_script.py` is what counts.
+- Chapter starts: 1:33 The Experiment, 3:49 The Cat, 5:38 The Idea, 7:38 The Man, 9:56 The Branches, 11:53 The Count, 13:22 The Other Multiverses, 16:23 The Choice, 18:51 The Problems, 21:10 Can We Test It?, 24:06 The Immortal, 27:22 The Chip, 29:12 This Branch.
 - Narration: ElevenLabs flow `F3nGxOhcqvlejldkyooU`, voice `kqVT88a5QfII1HNAEPTJ`, model `eleven_v4`, one take per chapter (generation ids in `kit/mw/gens_mw.json`). 26,197 credits in total.
-- The first 13 sections are one joined file with 2 s gaps (`every_version_of_you_narration_declan.mp3`). They are aligned: `kit/mw/align_mw.json`.
-- **Chapter XI "The Immortal" (id e13) was added later** and is a separate file, `quantum_immortality_chapter_declan.mp3` (191.76 s), sitting on the flow. Gio has to download it and drag it into the chat; the workspace cannot reach ElevenLabs. Until it arrives, `build_tl_mw.py` uses estimated timings for e13 and lists it under `prov` in `layout_mw.json`.
-- All 102 scenes are written (`kit/build/mw/M0.js` shared devices, cards and title; `M1.js`-`M5.js` one function per paragraph). Every scene runs clean and no word cue is missing.
+- The first 13 sections are one joined file with 2 s gaps (`every_version_of_you_narration_declan.mp3`, aligned in `kit/mw/align_mw.json`). Chapter XI "The Immortal" (id e13) was added later and is its own file (`quantum_immortality_chapter_declan.mp3`, generation `VeAPfuvb89f36laIxhT4`, aligned in `kit/mw/align_e13.json`). `build_tl_mw.py` reads both.
+- **Getting audio out of ElevenLabs:** once Gio opened this cloud environment's network access, a direct download worked: `creative_get_generations` returns a signed `full_res_url`, and `curl` fetches it. Try that first. If the host is blocked, join the takes in the ElevenLabs sandbox and ask Gio to drag the file into the chat.
+- All 102 scenes are written (`kit/build/mw/M0.js` shared devices, cards and title; `M1.js`-`M5.js` one function per paragraph). Every scene runs clean and no word cue is missing. Checked on the finished file: all 13 cards, voice starts within 0.13 s of the timeline at every chapter.
+- **Open question for Gio (decides the master's encode setting):** GitHub LFS refuses any file over 2 GiB. A 31:30 master at CRF 10 comes out near 2.5 GB, so it is either two exact halves (like video 1) or one file rendered a little lighter (about CRF 12.5, roughly 1.9 GB). He has said both "no pieces" and "don't compress"; ask, do not guess.
 
 ## How to continue video 2
 
@@ -26,7 +29,7 @@ bash reality-bending/kit/restore.sh            # copies the kit to /home/claude/
 cd /home/claude/mw && mkdir -p vo chunks
 # narration: joined file -> vo/mw48.wav (48 kHz mono) and vo/mw16.wav; chapter e13 -> vo/e13_48.wav and vo/e13_16.wav
 python3 align_mw_run.py                        # only if align_mw.json is missing
-python3 align_e13.py                           # once the e13 audio is here -> align_e13.json
+python3 align_e13.py                           # only if align_e13.json is missing
 python3 build_tl_mw.py                         # -> layout_mw.json + /home/claude/build/mw/mw_tl.js
 python3 test_scenes.py e                       # must print: missing cues: []
 python3 empty_check.py                         # scenes that draw nothing for more than ~1.5 s

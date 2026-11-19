@@ -149,7 +149,7 @@ Keep a machine copy of the script too, for example a `*_script.py` that writes J
   5. Also write and print a JSON of each chapter's start time and duration. You need it to split the file again later.
 
   If an input "has no finished file", the generation is still running. Wait, then run the sandbox again. Do not regenerate.
-- **Getting the audio here.** The workspace shell cannot download from ElevenLabs. Ask Gio to download the joined MP3 from the flow and drag it into the chat.
+- **Getting the audio here.** Try a direct download first: `creative_get_generations` returns a signed `full_res_url` for each take, and `curl` fetches it when the workspace's network access allows that host. If it is blocked, join the takes in the sandbox and ask Gio to download the joined MP3 from the flow and drag it into the chat.
 
 ---
 

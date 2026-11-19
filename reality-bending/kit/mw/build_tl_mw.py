@@ -38,7 +38,7 @@ for ci in range(1, len(S)):
 total = round(end + 2.4, 3)
 for i, it in enumerate(items): it['dur'] = round((items[i + 1]['t0'] if i + 1 < len(items) else total) - it['t0'], 3)
 json.dump({'items': items, 'vo': vo, 'total': total, 'prov': PROV}, open('/home/claude/mw/layout_mw.json', 'w'))
-open('/home/claude/build/mw/mw_tl.js', 'w').write('const LTL = ' + json.dumps({'total': total, 'items': items}) + ';\n')
+open('/home/claude/build/mw/mw_tl.js.new', 'w').write('const LTL = ' + json.dumps({'total': total, 'items': items}) + ';\n'); os.replace('/home/claude/build/mw/mw_tl.js.new', '/home/claude/build/mw/mw_tl.js')
 print('total', total, 's =', round(total / 60, 2), 'min; frames', int(round(total * 30)), '; items', len(items), '; scenes', sum(i['kind'] == 'scene' for i in items), '; estimated chapters:', PROV)
 for it in items:
     if it['kind'] != 'scene': print(f"  {it['id']:10} {it['t0']:8.2f} dur {it['dur']:.2f}")
