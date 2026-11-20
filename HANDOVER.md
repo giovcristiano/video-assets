@@ -358,6 +358,12 @@ The first full build had a real capture or photo in only 68 scenes. Gio's standi
 - **Not reachable, do not retry by other routes:** ir.spacex.com and x.ai (403), the Internet Archive's old spacex.com copies (502), Wikimedia Commons (rate-limited all day; only `f1_launch` arrived), starlink.com/map (renders near-black).
 - Placement method that worked: print each scene's element positions from `rm/src/sx_p<n>.json`, place, then `h1/stillset.py` on only the changed scenes (2x2 sheets) and fix overlaps. Three rounds were enough.
 
+**Delivered 20 Nov 2026, 13:12 AEDT:** `SpaceX_full_1080p.mp4` on branch `hd-master` (commit `dee0fb9`), 33:28 (2008.37 s, 60,251 frames), 1920x1080, 30 fps, H.264 + AAC, 1.11 GB, -15.5 LUFS, true peak -0.9 dBFS, sha256 `1a42f518f2…77d056f4`. One encode, eleven parts joined with `-c copy`; the whole file decoded end to end with 0 errors.
+- Render: about 6 fps on this machine, 11 parts in 600-frame chunks. The container restarted once during part 9 (nothing else was running heavy at the time of the restart; a Chromium crash was logged just before). Finished part files and chunks survive a restart; `render_parts.sh` skips them. Keep everything else light while a render runs.
+- `h1/outcheck.py <n...>`: frames pulled from the RENDERED part files at the scenes that carry real material. It found one defect the stills had missed: in `8:ukraine` the map drift slid the "KYIV" label under the posts card for the last eight seconds. Fixed in `h1/p8.py` (camera keys) and part 8 rendered again. Lesson: check the LAST frame of every scene whose map moves, not only a mid-scene still.
+- The part files were deleted after the join was verified (disk); the timelines, mixes (`h1/out/sx_p<n>.wav`) and scene specs rebuild them.
+- **Open for this film:** nobody has listened to it (pronunciations to ask Gio about: Omelek, Kwajalein, Ratsat, Maersk, Koenigsmann); chapter 2 (Falcon 1 on Omelek) has captures but no photographs; portraits owed by Gio (keys `musk, cantrell, griffin, mueller, koenigsmann, shotwell, nosek, kimbal, armstrong, cernan, behnken, hurley, wilmore, williams` -> `spacex/rm/public/a/photos/p_<key>.jpg`); the SpaceX-Tesla line in chapter 10 is dated October 2026 and should be re-checked on upload day.
+
 ## 9. Open items
 
 - **Gio's reaction to the 36-minute, 1080p version** (section 8e). He approved the 27-minute v7 version as "pretty much ready to upload"; the added sections have not been reviewed by him yet.
