@@ -165,3 +165,14 @@ SpaceX: D-DIN, white on soft near-black, one steel blue, yellow marker, spacex.c
 Kit: `rm/src/ed.jsx` (shared, identical in every film) + `rm/src/edtheme.js` (per film). Show the first TWO minutes with sound before any full render.
 
 Thumbnails: look at Magnates Media's channel first. Saturated full-frame colour, one giant centred subject, the name or two block words behind the head, rays, a tilted label, sticker outlines, two or three words. No repainted faces, no invented cash. Maker: `thumbnails/make2.py`.
+
+### Converting a finished film to the three rules (what worked on 21 Nov)
+
+- Keep the narration, the cue words and the timing. Replace only the picture, scene by scene, in a per-chapter file of overrides (`h1/ed5.py` + `h1/e<N>.py`). Audit at the end that no old kind is left.
+- Every drawn explanation becomes one of: the real page with the highlighter, a real photograph, a number or a date in type, a short sentence in type, a plain list, a plain line with two to five points. An analogy (the chef and the line cooks) is set in type; it is never illustrated.
+- Long sentences become two or three beats that replace each other. Give each beat at least two seconds.
+- Count the stretches of type-only scenes. Break any stretch longer than about 25 seconds with a real picture, even a place photograph used a second time with a different crop and grade.
+- When the photo source is unreachable, look in the repo first (`assets/photos` holds CC place photographs from the first film with their credits). Look at every picture before it goes in. Caption a picture from another year with its year.
+- A plain-text filing captured in a dark-mode browser is shown black on white: a text file has no colours of its own and the film's pages are paper.
+- Measure highlight boxes (`h1/words.py`), do not eyeball them.
+- Render in jobs under two hours, verify each part as it lands (frames = timeline, decode errors), pull frames from the finished file before calling it done.

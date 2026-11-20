@@ -1,18 +1,18 @@
 ## Chapters
 0:00 Thirty days
 1:10 1. The Booth
-3:40 2. Thirty Days
-6:31 3. The Bet Nobody Wanted
-8:55 4. The Big Bang
-11:36 5. Boom and Bust
-14:04 6. The Gold Rush
-17:20 7. The Circle
-21:04 8. The Jensen Way
-23:50 9. The Island
-26:38 10. The Chip War
-30:50 11. The Week
+3:41 2. Thirty Days
+6:32 3. The Bet Nobody Wanted
+8:56 4. The Big Bang
+11:37 5. Boom and Bust
+14:06 6. The Gold Rush
+17:22 7. The Circle
+21:06 8. The Jensen Way
+23:52 9. The Island
+26:41 10. The Chip War
+30:53 11. The Week
 
-(total 35:24)
+(total 35:28)
 
 ## Music
 All music by Scott Buckley (www.scottbuckley.com.au), released under CC BY 4.0:

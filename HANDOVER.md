@@ -564,3 +564,14 @@ Gio at 23:59: "im going to sleep redo both videos like we just established is th
 - `spacex/rm/src/ed.jsx` now carries `typeAt` like the Nvidia copy (`cmp` passes).
 - The Nvidia render started at 03:47:04 (job 1: parts 1 to 5). Then `bash h1/render_parts.sh 6 7 8 9`, then `10 11`, then `bash h1/final5.sh`, the checks, and the master goes to `hd-master` as `Nvidia_full_1080p.mp4`.
 - Not checked, because it needs ears: pronunciation and the feel of the mix (the narration audio itself is unchanged from the version Gio has heard; the music bed is 2 dB lower).
+
+## 21 Nov 2026, 07:16 to 07:30 — NVIDIA: the rebuilt film is on `hd-master`. Both films are delivered.
+
+- Render: three jobs (03:47 to 05:12, 05:12 to 06:25, 06:25 to 07:16). Every part: frame count equal to its timeline, 0 decode errors.
+- `Nvidia_full_1080p.mp4`: **35:28.3** (2,128.25 s = the timelines), 63,847 frames, 1920x1080 at 30 fps, H.264 + AAC, **−15.5 LUFS**, peak −1.0 dBFS, 1.22 GB, full decode 0 errors. Frames pulled from every part and from the joined file (cold open, all of chapter 11, the ending on the headquarters, the outro) show the new look.
+- Pushed to `hd-master` (commit `ac83153`; the remote head was read back and matches), README row rewritten, the superseded file pruned locally after the remote was verified. The local `nvidia/Nvidia_full_1080p.mp4` is now this file (the older cut is still in the branch history on GitHub).
+- `nvidia/DESCRIPTION.md` and `DESCRIPTION_youtube.txt` regenerated from the new parts (the "Company marks" section is gone: no logo is on screen any more).
+- Disk: the SpaceX part files were removed after its master was verified and pushed (they can be re-rendered); the Nvidia fifth-pass parts are kept in `nvidia/rm/out/nvg` so one chapter can be re-rendered and re-joined in about 25 minutes. About 4 GB free.
+- **State of both films:** SpaceX 33:28 and Nvidia 35:28 are both entirely in the three-rules grammar. Nothing drawn is left in either.
+- **Honest gaps:** (1) Nvidia has 41 full-frame photographs against SpaceX's 87, because Wikimedia Commons has refused this machine since the evening of 20 Nov; about a third of Nvidia's running time is type alone (numbers, dates, sentences, lists). More hardware and place photographs would lift it: retry Commons from a fresh session, or Gio supplies them. (2) Pronunciation and the feel of the mix need ears; the narration audio is the same as in the cuts Gio has heard. (3) Rights notes on the supplied portraits are unchanged ("to be filled in by Gio before upload").
+- **Waiting on Gio:** the verdict on both full films; the thumbnail picks from the second set (by number); saving the skill card shown on 20 Nov at 23:36 (it carries the three rules).
