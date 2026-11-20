@@ -22,6 +22,8 @@ The `1080p/` folder holds the 1080p finals of the same three videos.
 
 ## Changes
 
+- 20 Nov 2026, late evening: How to Build Your First App With AI replaced (1440p and 1080p). The source bar at the bottom of the screen is gone; nothing else changed (all 19,240 frames compared with the previous version: the only pixels that differ are in the bar's strip). Sound is the same. Description text is in `YOUTUBE-DESCRIPTIONS.md`.
+
 - 20 Nov 2026, late evening: GPT-6.2 Explained replaced (1440p and 1080p). The source bar at the bottom of the screen is gone; nothing else changed (all 25,001 frames compared with the previous version: the only pixels that differ are in the bar's strip). Sound is the same. The sources the bar used to show are in `YOUTUBE-DESCRIPTIONS.md`, ready to paste into the video description.
 
 - 20 Nov 2026, evening: both Claude Code tutorial files replaced. Three pauses that had been placed inside words were moved into the real silences (4:45 "Chapter three", 9:42 "Second", 14:12 "So"), and one blank frame at 5:31.80 in the 1440p file was re-filmed. Nothing else in the soundtrack or picture changed.
