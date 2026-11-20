@@ -56,6 +56,12 @@ export const Cal = ({t, title, days = 30, first = 0, marks = {}, hop = [], w = 7
 
 // a person without a photo: initials in a ring (photos are supplied by the channel owner, never fetched)
 export const Avatar = ({t = 0, at = 0, ini, name, role, size = 220, c = NV.green, row, photo, pos = '50% 30%'}) => { const k = eo5(seg(t, at, at + .5)); if (t < at) return null;
+  if (!photo) { const words = String(name || ini || '').split(' '); const fs = Math.min(size * .3, size * 1.6 / (Math.max(...words.map(x => x.length)) * .62));   // no photograph supplied: a name plate, never an empty portrait
+    return <div style={{display: 'flex', flexDirection: 'column', alignItems: row ? 'flex-start' : 'center', justifyContent: 'center', minHeight: size * 1.5, opacity: clamp(k * 1.5), transform: `scale(${lerp(.92, 1, k)})`}}>
+      <div style={{width: size * .3, height: 4, background: c, marginBottom: size * .1}}/>
+      {words.map((x, i) => <T key={i} s={fs} w={800} st={106} lh={1.06}>{x}</T>)}
+      {role && <T s={size * .115} c={NV.dim} w={500} style={{marginTop: size * .07, textAlign: row ? 'left' : 'center', maxWidth: size * 2.3}}>{role}</T>}
+    </div>; }
   return <div style={{display: 'flex', flexDirection: row ? 'row' : 'column', alignItems: 'center', gap: row ? size * .2 : size * .14, opacity: clamp(k * 1.5), transform: `scale(${lerp(.92, 1, k)})`}}>
     <div style={{width: size, height: size, borderRadius: '50%', background: NV.panel2, border: `${Math.max(2, size * .018)}px solid ${c}`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 30px 80px rgba(0,0,0,.6)', overflow: 'hidden', flexShrink: 0}}>
       {photo ? <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: size, height: size, objectFit: 'cover', objectPosition: pos}}/> : <T s={size * .36} w={800} st={112} c={NV.text}>{ini}</T>}</div>

@@ -22,26 +22,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "gf256",
-      "y": 230,
-      "w": 600,
-      "h": 357,
-      "x": 110,
-      "credit": "Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
-      "cap": "A graphics card (GeForce 256, 1999)",
-      "capS": 24,
-      "at": 0.1
-     },
-     {
-      "k": "m",
-      "y": 170,
-      "at": "frame",
-      "text": "ONE FRAME OF A VIDEO GAME",
-      "s": 30,
-      "x": 790
-     },
-     {
       "k": "grid",
       "y": 230,
       "cols": 34,
@@ -49,7 +29,7 @@
       "cell": 30,
       "mode": "all",
       "at": "millions",
-      "x": 790
+      "x": 440
      },
      {
       "k": "t",
@@ -58,7 +38,7 @@
       "text": "millions of pixels, [[all at the same time]]",
       "s": 46,
       "c": "sub",
-      "x": 790
+      "x": 440
      }
     ],
     "seed": 37
@@ -79,10 +59,6 @@
    ],
    "snd": [
     [
-     "paper",
-     10.0
-    ],
-    [
      "ui",
      15.48
     ]
@@ -102,15 +78,6 @@
       "wt": 900,
       "st": 115,
       "x": 200
-     },
-     {
-      "k": "m",
-      "y": 470,
-      "at": "chef",
-      "text": "ONE BRILLIANT CHEF",
-      "s": 36,
-      "c": "text",
-      "x": 210
      },
      {
       "k": "tickets",
@@ -226,30 +193,6 @@
       "x": 200
      },
      {
-      "k": "m",
-      "y": 400,
-      "at": "cooks",
-      "text": "A KITCHEN OF THOUSANDS OF LINE COOKS",
-      "s": 34,
-      "c": "text",
-      "x": 210
-     },
-     {
-      "k": "photo",
-      "src": "gtx580_die",
-      "y": 90,
-      "w": 500,
-      "h": 280,
-      "x": 1240,
-      "credit": "Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
-      "cap": "A real graphics chip, magnified",
-      "capS": 24,
-      "at": [
-       "gpu",
-       0.3
-      ]
-     },
-     {
       "k": "grid",
       "y": 470,
       "cols": 42,
@@ -307,10 +250,6 @@
    ],
    "snd": [
     [
-     "paper",
-     26.275
-    ],
-    [
      "ticks",
      27.975,
      8,
@@ -352,7 +291,7 @@
       "w": 700,
       "h": 560,
       "x": 1040,
-      "credit": "Photo: Carlos Jones / ORNL \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "Summit, a supercomputer built on Nvidia chips \u00b7 Oak Ridge",
       "at": "hard"
      },
@@ -408,53 +347,47 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "riva_card",
+      "k": "zlanes",
       "y": 170,
-      "w": 860,
-      "h": 560,
-      "x": 120,
-      "credit": "Photo: Timothy Borkowski \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
-      "cap": "A 1990s Nvidia graphics card",
-      "capS": 26,
-      "at": 0.1
-     },
-     {
-      "k": "m",
-      "y": 260,
+      "w": 740,
       "at": "trouble",
-      "text": "BUILT FOR ONE JOB",
-      "s": 30,
-      "x": 1070
+      "block": "any",
+      "ok": "graphics",
+      "no": "anything else",
+      "sfx": [
+       [
+        "whoosh1",
+        "trouble"
+       ],
+       [
+        "thud",
+        "any"
+       ],
+       [
+        "thud",
+        [
+         "any",
+         0.18
+        ]
+       ],
+       [
+        "thud",
+        [
+         "any",
+         0.36
+        ]
+       ]
+      ],
+      "x": 590
      },
      {
       "k": "t",
-      "y": 310,
-      "at": "trouble",
-      "text": "[[graphics]]",
-      "s": 120,
-      "wt": 850,
-      "x": 1060
-     },
-     {
-      "k": "t",
-      "y": 560,
-      "at": "any",
-      "text": "anything except graphics:",
-      "s": 46,
-      "c": "sub",
-      "w": 760,
-      "x": 1070
-     },
-     {
-      "k": "t",
-      "y": 630,
+      "y": 800,
       "at": "imp",
       "text": "close to [[impossible]]",
-      "s": 64,
+      "s": 68,
       "wt": 750,
-      "w": 760,
-      "x": 1070
+      "x": 590
      }
     ],
     "seed": 41
@@ -474,8 +407,20 @@
    ],
    "snd": [
     [
-     "paper",
-     42.255
+     "whoosh1",
+     42.285
+    ],
+    [
+     "thud",
+     44.585
+    ],
+    [
+     "thud",
+     44.765
+    ],
+    [
+     "thud",
+     44.945
     ]
    ]
   },
@@ -485,29 +430,43 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 300,
+      "k": "t",
+      "y": 200,
       "at": "y06",
-      "text": "2006 \u00b7 NVIDIA RELEASES",
-      "s": 30,
-      "x": 170
+      "text": "[[2006]]",
+      "s": 110,
+      "wt": 800,
+      "x": 150
      },
      {
-      "k": "t",
-      "y": 380,
-      "at": "cuda",
-      "text": "[[CUDA]]",
-      "s": 230,
-      "wt": 900,
-      "st": 118,
-      "x": 160
+      "k": "zdots",
+      "y": 420,
+      "at": [
+       "cuda",
+       -0.3
+      ],
+      "word": "CUDA",
+      "size": 34,
+      "gap": 10,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "cuda",
+         -0.3
+        ],
+        10,
+        0.08
+       ]
+      ],
+      "x": 150
      },
      {
       "k": "shot",
       "src": "nv_tl_2006",
       "y": 170,
-      "w": 520,
-      "x": 1230,
+      "w": 480,
+      "x": 1300,
       "hl": [
        {
         "b": [
@@ -543,6 +502,12 @@
    ],
    "snd": [
     [
+     "ticks",
+     51.865,
+     10,
+     0.08
+    ],
+    [
      "paper",
      50.355
     ],
@@ -560,7 +525,7 @@
      {
       "k": "shot",
       "src": "nv_cuda_page",
-      "y": 270,
+      "y": 250,
       "w": 1040,
       "x": 120,
       "hl": [
@@ -609,19 +574,8 @@
       "x": 130
      },
      {
-      "k": "m",
-      "y": 340,
-      "at": [
-       "bn",
-       -0.5
-      ],
-      "text": "SPENT DEVELOPING CUDA",
-      "s": 30,
-      "x": 1250
-     },
-     {
       "k": "t",
-      "y": 390,
+      "y": 330,
       "at": [
        "bn",
        -0.4
@@ -633,7 +587,7 @@
      },
      {
       "k": "num",
-      "y": 440,
+      "y": 380,
       "at": [
        "bn",
        -0.3
@@ -643,6 +597,18 @@
       "s": 300,
       "dur": 0.8,
       "x": 1245
+     },
+     {
+      "k": "t",
+      "y": 710,
+      "at": [
+       "bn",
+       0.5
+      ],
+      "text": "spent developing it",
+      "s": 40,
+      "c": "sub",
+      "x": 1255
      }
     ],
     "seed": 43,
@@ -698,19 +664,31 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "gtx580_die",
-      "y": 190,
-      "w": 760,
-      "h": 500,
-      "x": 140,
-      "credit": "Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
-      "cap": "Inside a gaming card: the chip",
-      "at": 0.1
+      "k": "card3d",
+      "y": 0,
+      "n": 2,
+      "layout": "row",
+      "ats": [
+       [
+        "builds",
+        -0.3
+       ],
+       [
+        "builds",
+        -0.1
+       ]
+      ],
+      "pos": [
+       -4.7,
+       0.6,
+       0
+      ],
+      "scale": 0.55,
+      "cx": true
      },
      {
       "k": "stamp",
-      "y": 570,
+      "y": 760,
       "at": [
        "builds",
        0.5
@@ -719,24 +697,16 @@
       "c": "green",
       "s": 50,
       "r": -7,
-      "x": 450
-     },
-     {
-      "k": "m",
-      "y": 250,
-      "at": "builds",
-      "text": "EVERY NVIDIA GAMING CARD",
-      "s": 30,
-      "x": 990
+      "x": 330
      },
      {
       "k": "t",
       "y": 300,
       "at": "builds",
       "text": "CUDA [[built in]]",
-      "s": 100,
+      "s": 96,
       "wt": 850,
-      "x": 980
+      "x": 1070
      },
      {
       "k": "t",
@@ -745,7 +715,7 @@
       "text": "cost to produce",
       "s": 46,
       "c": "sub",
-      "x": 990
+      "x": 1080
      },
      {
       "k": "t",
@@ -755,7 +725,7 @@
       "s": 120,
       "wt": 850,
       "c": "amber",
-      "x": 984
+      "x": 1074
      },
      {
       "k": "icon",
@@ -767,10 +737,11 @@
        "exp",
        0.2
       ],
-      "x": 1400
+      "x": 1490
      }
     ],
-    "seed": 44
+    "seed": 44,
+    "src": "The cards are an illustration."
    },
    "start": 62.23,
    "dur": 7.26,
@@ -787,8 +758,12 @@
    ],
    "snd": [
     [
-     "paper",
-     62.23
+     "whoosh1",
+     62.53
+    ],
+    [
+     "whoosh1",
+     62.73
     ],
     [
      "thud",
@@ -801,14 +776,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 250,
-      "at": 0.2,
-      "text": "WHO CARES ABOUT CUDA",
-      "s": 30,
-      "x": 350
-     },
      {
       "k": "people",
       "y": 320,
@@ -872,14 +839,6 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 240,
-      "at": "ws",
-      "text": "WALL STREET ON CUDA",
-      "s": 30,
-      "cx": true
-     },
-     {
       "k": "cards",
       "y": 310,
       "w": 1100,
@@ -940,7 +899,7 @@
      {
       "k": "shot",
       "src": "k8_jul08",
-      "y": 80,
+      "y": 70,
       "w": 1680,
       "x": 120,
       "hl": [
@@ -973,34 +932,65 @@
       ]
      },
      {
+      "k": "zchips",
+      "y": 560,
+      "at": [
+       "jul",
+       0.3
+      ],
+      "fail": "fail",
+      "n": 30,
+      "cols": 10,
+      "bad": [
+       2,
+       7,
+       9,
+       13,
+       16,
+       18,
+       24,
+       27
+      ],
+      "sfx": [
+       [
+        "ticks",
+        "fail",
+        8,
+        0.1
+       ]
+      ],
+      "x": 1090
+     },
+     {
       "k": "num",
-      "y": 530,
+      "y": 540,
       "at": [
        "two",
        -0.3
       ],
       "to": 200,
       "unit": "M",
-      "s": 300,
+      "s": 260,
       "dur": 1.2,
       "uc": "red",
-      "x": 200
+      "x": 170
      },
      {
       "k": "t",
-      "y": 880,
+      "y": 850,
       "at": [
        "two",
        0.9
       ],
       "text": "the top of the range Nvidia gave that day: $150 million to $200 million",
-      "s": 40,
+      "s": 36,
       "c": "sub",
       "w": 1500,
-      "x": 210
+      "x": 180
      }
     ],
     "seed": 47,
+    "src": "The tray of chips is an illustration.",
     "light": "red"
    },
    "start": 79.562,
@@ -1028,6 +1018,12 @@
     [
      "mark",
      87.732
+    ],
+    [
+     "ticks",
+     85.042,
+     8,
+     0.1
     ],
     [
      "roll",
@@ -1279,16 +1275,17 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 220,
+      "k": "t",
+      "y": 130,
       "at": "keeps",
-      "text": "RESEARCH AND DEVELOPMENT \u00b7 2006 TO 2017",
-      "s": 30,
+      "text": "research and development",
+      "s": 46,
+      "c": "sub",
       "cx": true
      },
      {
       "k": "t",
-      "y": 270,
+      "y": 215,
       "at": [
        "twelve",
        -0.5
@@ -1300,20 +1297,44 @@
      },
      {
       "k": "num",
-      "y": 310,
+      "y": 250,
       "at": [
        "twelve",
        -0.3
       ],
       "to": 12,
       "unit": "B",
-      "s": 380,
-      "dur": 1.3,
+      "s": 340,
+      "dur": 1.6,
       "cx": true
      },
      {
+      "k": "zspan",
+      "y": 670,
+      "w": 1520,
+      "at": [
+       "twelve",
+       -0.5
+      ],
+      "d": 2.0,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "twelve",
+         -0.5
+        ],
+        12,
+        0.16
+       ]
+      ],
+      "from": 2006,
+      "to": 2017,
+      "x": 200
+     },
+     {
       "k": "t",
-      "y": 800,
+      "y": 850,
       "at": "single",
       "text": "annual revenue in most of those years: [[under $10B]]",
       "s": 46,
@@ -1344,11 +1365,17 @@
     [
      "roll",
      112.122,
-     113.422
+     113.722
     ],
     [
      "land",
-     113.422
+     113.722
+    ],
+    [
+     "ticks",
+     111.922,
+     12,
+     0.16
     ]
    ]
   },
@@ -1363,11 +1390,35 @@
       "who": "Bryan Catanzaro, Nvidia vice president",
       "at": "exec",
       "x": 260,
-      "y": 340,
+      "y": 230,
       "w": 1400,
       "s": 76,
       "where": "to Yahoo Finance, 2023",
       "para": true
+     },
+     {
+      "k": "zticks",
+      "y": 690,
+      "n": 10,
+      "size": 96,
+      "gap": 22,
+      "at": [
+       "ten",
+       -0.2
+      ],
+      "d": 2.2,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "ten",
+         -0.2
+        ],
+        10,
+        0.22
+       ]
+      ],
+      "x": 294
      }
     ],
     "seed": 51
@@ -1388,6 +1439,12 @@
     [
      "msg",
      121.287
+    ],
+    [
+     "ticks",
+     123.937,
+     10,
+     0.22
     ]
    ]
   },
@@ -1397,22 +1454,15 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 250,
-      "at": "expl",
-      "text": "TO STUDENTS AT OREGON STATE UNIVERSITY \u00b7 2013",
-      "s": 30,
-      "x": 260
-     },
-     {
       "k": "quote",
       "text": "When somebody goes all-in, they can do things that you can't.",
       "who": "Jensen Huang",
       "at": "q",
       "x": 260,
-      "y": 320,
+      "y": 300,
       "w": 1400,
-      "s": 88,
+      "s": 92,
+      "where": "to students at Oregon State University, 2013",
       "photo": "jensen1_av"
      }
     ],

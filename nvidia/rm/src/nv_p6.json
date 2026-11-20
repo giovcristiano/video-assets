@@ -22,11 +22,24 @@
    "props": {
     "els": [
      {
+      "k": "racks3d",
+      "y": 0,
+      "at": [
+       "runs",
+       -0.5
+      ],
+      "full": [
+       "ten",
+       1.0
+      ],
+      "cx": true
+     },
+     {
       "k": "shot",
       "src": "openai_chatgpt",
-      "y": 110,
-      "w": 700,
-      "x": 1100,
+      "y": 90,
+      "w": 660,
+      "x": 1140,
       "hl": [
        {
         "b": [
@@ -39,37 +52,27 @@
        }
       ],
       "cap": "OpenAI's own announcement, 30 November 2022",
+      "out": [
+       "runs",
+       -0.4
+      ],
       "at": 0.1
      },
      {
-      "k": "photo",
-      "src": "summit",
+      "k": "t",
       "y": 110,
-      "w": 900,
-      "h": 720,
-      "x": 140,
-      "credit": "Photo: Carlos Jones / ORNL \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
-      "cap": "Racks of Nvidia chips (Summit supercomputer, Oak Ridge)",
-      "capS": 26,
-      "at": [
-       "runs",
-       -0.4
-      ]
-     },
-     {
-      "k": "m",
-      "y": 430,
       "at": [
        "ten",
        -0.5
       ],
-      "text": "REPORTEDLY BUILT ON ABOUT",
-      "s": 26,
-      "x": 1106
+      "text": "reportedly built on about",
+      "s": 40,
+      "c": "sub",
+      "x": 150
      },
      {
       "k": "hudnum",
-      "y": 480,
+      "y": 160,
       "at": [
        "ten",
        -0.3
@@ -78,11 +81,12 @@
       "to": 10000,
       "dur": 1.2,
       "unit": "",
-      "s": 150,
-      "x": 1100
+      "s": 170,
+      "x": 140
      }
     ],
-    "seed": 82
+    "seed": 82,
+    "src": "The racks are an illustration."
    },
    "start": 10.0,
    "dur": 11.934,
@@ -102,16 +106,18 @@
    ],
    "snd": [
     [
+     "ticks",
+     15.34,
+     10,
+     0.22
+    ],
+    [
      "paper",
      10.0
     ],
     [
      "mark",
      10.18
-    ],
-    [
-     "paper",
-     15.19
     ],
     [
      "roll",
@@ -129,14 +135,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 190,
-      "at": "every",
-      "text": "THEY ALL WANT A CHATGPT OF THEIR OWN",
-      "s": 30,
-      "x": 140
-     },
      {
       "k": "cards",
       "y": 250,
@@ -438,7 +436,7 @@
      {
       "k": "shot",
       "src": "q1fy24",
-      "y": 90,
+      "y": 70,
       "w": 1560,
       "x": 180,
       "hl": [
@@ -460,34 +458,80 @@
       "at": -1
      },
      {
+      "k": "zstep",
+      "y": 0,
+      "base": 910,
+      "h": 380,
+      "at": [
+       "fore",
+       -0.2
+      ],
+      "next": [
+       "eleven",
+       -0.1
+      ],
+      "days": "ninety",
+      "v1": 7.19,
+      "v2": 11,
+      "l1": "$7.19B",
+      "c1": "this quarter",
+      "c2": "the forecast",
+      "sfx": [
+       [
+        "tick",
+        [
+         "fore",
+         -0.2
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "eleven",
+         -0.1
+        ]
+       ],
+       [
+        "ticks",
+        "ninety",
+        9,
+        0.12
+       ]
+      ],
+      "x": 200
+     },
+     {
       "k": "num",
-      "y": 440,
+      "y": 420,
       "at": "eleven",
       "to": 11,
       "unit": "B",
-      "s": 330,
+      "s": 260,
       "dec": 0,
       "dur": 1.0,
       "from": 7.19,
-      "x": 160
+      "x": 820
      },
      {
       "k": "t",
-      "y": 520,
+      "y": 720,
       "at": "half",
       "text": "up by more than [[half]]",
-      "s": 64,
+      "s": 60,
       "wt": 700,
-      "x": 1040
+      "x": 826
      },
      {
       "k": "t",
-      "y": 620,
-      "at": "ninety",
+      "y": 866,
+      "at": [
+       "ninety",
+       0.3
+      ],
       "text": "in ninety days",
-      "s": 46,
+      "s": 40,
       "c": "sub",
-      "x": 1044
+      "x": 1470
      }
     ],
     "seed": 86
@@ -515,6 +559,20 @@
      69.239
     ],
     [
+     "tick",
+     66.879
+    ],
+    [
+     "whoosh1",
+     69.439
+    ],
+    [
+     "ticks",
+     75.579,
+     9,
+     0.12
+    ],
+    [
      "roll",
      69.539,
      70.539
@@ -533,7 +591,7 @@
      {
       "k": "shot",
       "src": "star_1t",
-      "y": 90,
+      "y": 70,
       "w": 800,
       "x": 1010,
       "hl": [
@@ -560,50 +618,67 @@
       "at": 0.1
      },
      {
-      "k": "m",
-      "y": 170,
-      "at": "day",
-      "text": "25 MAY 2023 \u00b7 ONE DAY",
-      "s": 30,
-      "x": 180
-     },
-     {
       "k": "num",
-      "y": 220,
+      "y": 130,
       "at": [
        "pct",
        -0.3
       ],
       "to": 24,
       "unit": "%",
-      "s": 300,
+      "s": 280,
       "pre": "+",
       "dur": 0.9,
       "x": 170
      },
      {
-      "k": "m",
-      "y": 600,
+      "k": "t",
+      "y": 450,
       "at": [
-       "adds",
-       -0.4
+       "pct",
+       0.5
       ],
-      "text": "VALUE ADDED IN A SINGLE SESSION",
-      "s": 30,
+      "text": "in one day",
+      "s": 44,
+      "c": "sub",
       "x": 180
      },
      {
-      "k": "num",
-      "y": 640,
+      "k": "zodo",
+      "y": 720,
+      "w": 1600,
       "at": [
+       "pct",
+       -0.6
+      ],
+      "jump": [
        "adds",
        -0.3
       ],
-      "to": 184,
-      "unit": "B",
-      "s": 240,
-      "dur": 1.0,
-      "x": 170
+      "fin": [
+       "tril",
+       -0.3
+      ],
+      "t0": 767,
+      "j": 184,
+      "jl": "+$184B in a single session",
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "adds",
+         -0.3
+        ]
+       ],
+       [
+        "land",
+        [
+         "tril",
+         0.5
+        ]
+       ]
+      ],
+      "x": 160
      },
      {
       "k": "num",
@@ -614,13 +689,13 @@
       ],
       "to": 1,
       "unit": "T",
-      "s": 340,
+      "s": 240,
       "dur": 0.8,
-      "x": 1100
+      "x": 1420
      },
      {
       "k": "t",
-      "y": 790,
+      "y": 870,
       "at": [
        "tril",
        0.5
@@ -628,10 +703,11 @@
       "text": "before the month is over",
       "s": 40,
       "c": "sub",
-      "x": 1110
+      "x": 1330
      }
     ],
-    "seed": 87
+    "seed": 87,
+    "src": "Where the track starts is worked out from the two reported figures (184 \u00f7 0.24)."
    },
    "start": 77.519,
    "dur": 12.8,
@@ -673,13 +749,12 @@
      79.889
     ],
     [
-     "roll",
-     81.329,
-     82.329
+     "whoosh1",
+     81.329
     ],
     [
      "land",
-     82.329
+     88.619
     ],
     [
      "roll",
@@ -698,72 +773,106 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 200,
-      "at": "stop",
-      "text": "NVIDIA SHARES \u00b7 2023",
-      "s": 30,
-      "x": 180
+      "k": "zmult",
+      "y": 0,
+      "x2": 1090,
+      "at": [
+       "stop",
+       0.1
+      ],
+      "up": [
+       "up",
+       -0.3
+      ],
+      "six": [
+       "six",
+       -0.2
+      ],
+      "pct": 237,
+      "y0": "start of 2023",
+      "y1": "end of 2023",
+      "p0": "2022",
+      "p1": "2023",
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "up",
+         -0.3
+        ]
+       ],
+       [
+        "ticks",
+        [
+         "six",
+         -0.3
+        ],
+        6,
+        0.13
+       ]
+      ],
+      "x": 190
      },
      {
       "k": "num",
-      "y": 270,
+      "y": 170,
       "at": [
        "up",
        -0.3
       ],
       "to": 237,
       "unit": "%",
-      "s": 240,
+      "s": 140,
       "pre": "+",
       "dur": 1.2,
-      "x": 170
-     },
-     {
-      "k": "m",
-      "y": 250,
-      "at": "nine",
-      "text": "PROFIT \u00b7 FIRST NINE MONTHS OF 2023",
-      "s": 24,
-      "x": 1200
+      "x": 590
      },
      {
       "k": "t",
-      "y": 310,
+      "y": 340,
+      "at": [
+       "up",
+       0.6
+      ],
+      "text": "the shares, in one year",
+      "s": 36,
+      "c": "sub",
+      "x": 600
+     },
+     {
+      "k": "t",
+      "y": 320,
+      "at": "nine",
+      "text": "profit, first nine months",
+      "s": 36,
+      "c": "sub",
+      "x": 1090
+     },
+     {
+      "k": "t",
+      "y": 520,
       "at": [
        "six",
        -0.4
       ],
       "text": "more than",
-      "s": 40,
+      "s": 36,
       "c": "sub",
-      "x": 1204
+      "x": 1560
      },
      {
       "k": "num",
-      "y": 350,
+      "y": 560,
       "at": [
        "six",
        -0.3
       ],
       "to": 6,
       "unit": "\u00d7",
-      "s": 300,
+      "s": 200,
       "pre": "",
       "dur": 0.8,
-      "x": 1190
-     },
-     {
-      "k": "t",
-      "y": 690,
-      "at": [
-       "six",
-       0.5
-      ],
-      "text": "the year before",
-      "s": 40,
-      "c": "sub",
-      "x": 1204
+      "x": 1550
      }
     ],
     "seed": 88,
@@ -787,6 +896,16 @@
     "p6_14"
    ],
    "snd": [
+    [
+     "whoosh1",
+     93.449
+    ],
+    [
+     "ticks",
+     99.589,
+     6,
+     0.13
+    ],
     [
      "roll",
      93.449,
@@ -883,21 +1002,6 @@
        "jun",
        0.3
       ]
-     },
-     {
-      "k": "photo",
-      "src": "nv_hq",
-      "y": 440,
-      "w": 560,
-      "h": 380,
-      "x": 1180,
-      "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "Nvidia's headquarters, Santa Clara",
-      "capS": 24,
-      "at": [
-       "most",
-       0.2
-      ]
      }
     ],
     "seed": 89
@@ -939,10 +1043,6 @@
     [
      "mark",
      111.211
-    ],
-    [
-     "paper",
-     110.881
     ]
    ]
   },
@@ -1384,7 +1484,7 @@
      {
       "k": "shot",
       "src": "fy26_table",
-      "y": 80,
+      "y": 60,
       "w": 1500,
       "x": 210,
       "hl": [],
@@ -1392,58 +1492,48 @@
       "at": 0.1
      },
      {
-      "k": "num",
-      "y": 480,
-      "at": [
+      "k": "zfybars",
+      "y": 560,
+      "w": 1250,
+      "max": 215.9,
+      "a1": [
        "r25",
        -0.3
       ],
-      "to": 130.5,
-      "unit": "B",
-      "s": 240,
-      "dec": 1,
-      "dur": 1.0,
-      "out": [
-       "later",
-       0.1
-      ],
-      "x": 150
-     },
-     {
-      "k": "num",
-      "y": 480,
-      "at": [
+      "a2": [
        "r26",
        -0.3
       ],
-      "to": 215.9,
-      "unit": "B",
-      "s": 240,
-      "dec": 1,
-      "dur": 1.1,
-      "from": 130.5,
-      "x": 150
-     },
-     {
-      "k": "t",
-      "y": 740,
-      "at": [
-       "r25",
-       0.5
+      "ap": "profit",
+      "v1": 130.5,
+      "v2": 215.9,
+      "vp": 120,
+      "l1": "revenue, year to January 2025",
+      "l2": "revenue, year to January 2026",
+      "s1": "$130.5B",
+      "s2": "$215.9B",
+      "lp": "profit: $120B",
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "r25",
+         -0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "r26",
+         -0.3
+        ]
+       ],
+       [
+        "land",
+        "profit"
+       ]
       ],
-      "text": "revenue in one year",
-      "s": 40,
-      "c": "sub",
-      "x": 160
-     },
-     {
-      "k": "t",
-      "y": 520,
-      "at": "profit",
-      "text": "profit: [[$120B]]",
-      "s": 80,
-      "wt": 800,
-      "x": 1200
+      "x": 180
      }
     ],
     "seed": 93
@@ -1472,22 +1562,16 @@
      146.444
     ],
     [
-     "roll",
-     150.784,
-     151.784
+     "whoosh1",
+     150.784
+    ],
+    [
+     "whoosh1",
+     155.344
     ],
     [
      "land",
-     151.784
-    ],
-    [
-     "roll",
-     155.344,
-     156.444
-    ],
-    [
-     "land",
-     156.444
+     159.704
     ]
    ]
   },
@@ -1499,7 +1583,7 @@
      {
       "k": "shot",
       "src": "fy26_gaming",
-      "y": 60,
+      "y": 50,
       "w": 1500,
       "x": 210,
       "hl": [
@@ -1546,7 +1630,7 @@
      {
       "k": "shot",
       "src": "fy26_dc",
-      "y": 300,
+      "y": 290,
       "w": 1500,
       "x": 210,
       "hl": [
@@ -1578,39 +1662,63 @@
       ]
      },
      {
-      "k": "m",
-      "y": 510,
-      "at": "where",
-      "text": "NVIDIA'S REVENUE \u00b7 FISCAL 2026",
-      "s": 30,
-      "x": 210
-     },
-     {
-      "k": "bars",
-      "y": 570,
-      "w": 1500,
-      "h": 76,
-      "lw": 420,
-      "gap": 60,
+      "k": "zdiscs",
+      "y": 770,
+      "r": 215,
       "max": 193.7,
-      "vw": 420,
       "items": [
        {
-        "label": "Gaming",
-        "sub": "the business that built it",
+        "x": 560,
         "v": 16,
         "val": "$16.0B",
-        "at": "gaming"
+        "label": "gaming, the business that built it",
+        "at": "gaming",
+        "dim": true,
+        "ly": 84,
+        "s": 56
        },
        {
-        "label": "Data centre",
+        "x": 1240,
         "v": 193.7,
-        "val": "[[$193.7B]]",
+        "val": "$193.7B",
+        "label": "data centre",
         "at": "dc",
-        "c": "green"
+        "ink": true,
+        "ly": -66,
+        "s": 76,
+        "d": 1.2
        }
       ],
-      "x": 210
+      "sfx": [
+       [
+        "pop",
+        "gaming"
+       ],
+       [
+        "whoosh1",
+        "dc"
+       ],
+       [
+        "land",
+        [
+         "dc",
+         1.2
+        ]
+       ]
+      ],
+      "x": 0
+     },
+     {
+      "k": "t",
+      "y": 990,
+      "at": [
+       "dc",
+       1.2
+      ],
+      "text": "drawn to scale, by area",
+      "s": 26,
+      "c": "dim",
+      "x": 1480
      }
     ],
     "seed": 94
@@ -1658,12 +1766,16 @@
      170.484
     ],
     [
-     "tick",
+     "pop",
      166.444
     ],
     [
-     "tick",
+     "whoosh1",
      170.484
+    ],
+    [
+     "land",
+     171.684
     ]
    ]
   },

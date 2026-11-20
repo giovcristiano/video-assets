@@ -28,7 +28,7 @@
       "w": 600,
       "h": 780,
       "x": 660,
-      "credit": "Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "pos": "50% 22%",
       "cap": "Jensen Huang",
       "at": 0.1
@@ -163,14 +163,44 @@
    "props": {
     "els": [
      {
+      "k": "zroom",
+      "y": 0,
+      "cx": 1450,
+      "cy": 560,
+      "r": 310,
+      "n": 60,
+      "at": [
+       "front",
+       -0.5
+      ],
+      "hit": "q2",
+      "mid": "a problem",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "front",
+         -0.5
+        ],
+        12,
+        0.1
+       ],
+       [
+        "whoosh1",
+        "q2"
+       ]
+      ],
+      "x": 0
+     },
+     {
       "k": "quote",
       "text": "I don't have one-on-ones with them because it's impossible.",
       "who": "Jensen Huang",
       "at": "q1",
-      "x": 200,
-      "y": 180,
-      "w": 1500,
-      "s": 68,
+      "x": 130,
+      "y": 170,
+      "w": 900,
+      "s": 60,
       "where": "Lex Fridman Podcast, 2026",
       "photo": "jensen1_av"
      },
@@ -179,10 +209,10 @@
       "text": "We present a problem, and all of us attack it.",
       "who": "Jensen Huang",
       "at": "q2",
-      "x": 200,
-      "y": 620,
-      "w": 1500,
-      "s": 68
+      "x": 130,
+      "y": 650,
+      "w": 900,
+      "s": 60
      }
     ],
     "seed": 115
@@ -206,6 +236,16 @@
    ],
    "snd": [
     [
+     "ticks",
+     30.012,
+     12,
+     0.1
+    ],
+    [
+     "whoosh1",
+     32.002
+    ],
+    [
      "msg",
      25.162
     ],
@@ -221,15 +261,27 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "nv_hq",
+      "k": "zrooms",
       "y": 150,
-      "w": 980,
-      "h": 600,
-      "x": 130,
-      "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "Nvidia's headquarters. He has no fixed office in it.",
-      "at": 0.1
+      "at": 0.2,
+      "sfx": [
+       [
+        "ticks",
+        0.4,
+        6,
+        1.1
+       ]
+      ],
+      "x": 130
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": "office",
+      "text": "no fixed office",
+      "s": 60,
+      "wt": 750,
+      "x": 140
      },
      {
       "k": "cal",
@@ -303,8 +355,10 @@
    ],
    "snd": [
     [
-     "paper",
-     35.302
+     "ticks",
+     35.702,
+     6,
+     1.1
     ],
     [
      "ui",
@@ -342,22 +396,45 @@
    "props": {
     "els": [
      {
+      "k": "zlayers",
+      "y": 250,
+      "w": 580,
+      "at": [
+       "arm",
+       -0.2
+      ],
+      "reach": [
+       "layers",
+       -0.2
+      ],
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "layers",
+         -0.2
+        ]
+       ]
+      ],
+      "x": 140
+     },
+     {
       "k": "logo",
-      "y": 190,
+      "y": 170,
       "name": "arm",
-      "h": 96,
+      "h": 84,
       "at": "arm",
-      "x": 260
+      "x": 830
      },
      {
       "k": "quote",
       "text": "A boss known for reaching down into different layers of the organization.",
       "who": "Rene Haas, chief executive of Arm, formerly at Nvidia",
       "at": "layers",
-      "x": 260,
-      "y": 350,
-      "w": 1400,
-      "s": 72,
+      "x": 820,
+      "y": 320,
+      "w": 980,
+      "s": 62,
       "para": true
      }
     ],
@@ -377,6 +454,10 @@
    ],
    "snd": [
     [
+     "whoosh1",
+     47.642
+    ],
+    [
      "pop",
      44.322
     ],
@@ -392,18 +473,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "riva128",
-      "y": 160,
-      "w": 420,
-      "h": 420,
-      "x": 140,
-      "credit": "Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "RIVA 128, 1997",
-      "capS": 26,
-      "at": 0.1
-     },
-     {
       "k": "hud",
       "y": 180,
       "at": "thirty",
@@ -411,7 +480,7 @@
       "value": "30",
       "unit": "DAYS",
       "s": 190,
-      "x": 660
+      "x": 425
      },
      {
       "k": "t",
@@ -420,14 +489,14 @@
       "text": "the feeling [[doesn't leave]]",
       "s": 52,
       "wt": 700,
-      "x": 670
+      "x": 435
      },
      {
       "k": "quote",
       "text": "Working at Nvidia feels existential every day.",
       "who": "an Nvidia vice president",
       "at": "exist",
-      "x": 660,
+      "x": 425,
       "y": 660,
       "w": 1100,
       "s": 52,
@@ -456,10 +525,6 @@
     "p8_10"
    ],
    "snd": [
-    [
-     "paper",
-     51.542
-    ],
     [
      "ui",
      60.242
@@ -539,63 +604,36 @@
    "props": {
     "els": [
      {
-      "k": "avatar",
-      "y": 240,
-      "w": 380,
-      "at": 0.1,
-      "photo": "jensen1_av",
-      "name": "Jensen Huang",
-      "size": 220,
-      "x": 160
-     },
-     {
-      "k": "avatar",
-      "y": 240,
-      "w": 380,
-      "at": "wife",
-      "name": "Lori Huang",
-      "role": "his lab partner",
-      "size": 220,
-      "ini": "L",
-      "x": 560
-     },
-     {
-      "k": "t",
-      "y": 700,
-      "at": "kids",
-      "text": "Both of their children work at Nvidia",
-      "s": 40,
-      "c": "sub",
-      "x": 180
-     },
-     {
-      "k": "logo",
-      "y": 300,
-      "name": "amd",
-      "h": 110,
-      "at": "amd",
-      "x": 1040
-     },
-     {
-      "k": "avatar",
-      "y": 240,
-      "w": 420,
-      "at": "su",
-      "name": "Lisa Su",
-      "role": "chief executive of AMD, Nvidia's rival",
-      "size": 220,
-      "c": "amber",
-      "ini": "LS",
-      "x": 1300
-     },
-     {
-      "k": "t",
-      "y": 700,
-      "at": "cousin",
-      "text": "his [[cousin]]",
-      "s": 56,
-      "wt": 700,
-      "x": 1380
+      "k": "ztree",
+      "y": 0,
+      "lori": "p_lori2",
+      "su": "p_su",
+      "sfx": [
+       [
+        "pop",
+        "wife"
+       ],
+       [
+        "tick",
+        "kids"
+       ],
+       [
+        "pop",
+        "amd"
+       ],
+       [
+        "pop",
+        "su"
+       ],
+       [
+        "whoosh1",
+        [
+         "cousin",
+         -0.3
+        ]
+       ]
+      ],
+      "x": 0
      }
     ],
     "seed": 120
@@ -621,11 +659,11 @@
    "snd": [
     [
      "pop",
-     78.037
+     80.467
     ],
     [
-     "pop",
-     80.467
+     "tick",
+     83.077
     ],
     [
      "pop",
@@ -634,6 +672,10 @@
     [
      "pop",
      90.07
+    ],
+    [
+     "whoosh1",
+     90.97
     ]
    ]
   },
@@ -677,7 +719,7 @@
         "head": "Chief technical officer",
         "sub": "for about a decade",
         "at": "cto",
-        "ini": "CP"
+        "photo": "p_priem"
        },
        {
         "icon": "door-open",
@@ -885,7 +927,7 @@
       "w": 560,
       "h": 740,
       "x": 140,
-      "credit": "Photo: Anderseidesvik \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "pos": "40% 20%",
       "cap": "Jensen Huang never left",
       "at": 0.1
@@ -1164,24 +1206,50 @@
     "els": [
      {
       "k": "avatar",
-      "y": 280,
+      "y": 250,
       "w": 500,
       "at": "one",
       "photo": "jensen1_av",
       "name": "One man",
-      "size": 300,
-      "x": 260
+      "size": 320,
+      "x": 200
+     },
+     {
+      "k": "zisland",
+      "y": 130,
+      "s": 640,
+      "at": "island",
+      "sfx": [
+       [
+        "land",
+        "island"
+       ]
+      ],
+      "x": 960
      },
      {
       "k": "photo",
       "src": "taipei",
-      "y": 230,
-      "w": 760,
-      "h": 500,
-      "x": 1000,
-      "credit": "Photo: Debjyoti Bardhan \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
-      "cap": "One island",
-      "at": "island"
+      "y": 560,
+      "w": 400,
+      "h": 270,
+      "x": 1420,
+      "credit": "",
+      "cap": "Taipei",
+      "capS": 26,
+      "at": [
+       "island",
+       0.5
+      ]
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": "island",
+      "text": "One island",
+      "s": 70,
+      "wt": 800,
+      "x": 1010
      }
     ],
     "seed": 126
@@ -1208,8 +1276,12 @@
      160.194
     ],
     [
+     "land",
+     163.054
+    ],
+    [
      "paper",
-     162.804
+     163.304
     ]
    ]
   }

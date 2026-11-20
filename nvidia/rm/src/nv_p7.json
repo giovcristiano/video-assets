@@ -402,9 +402,9 @@
      {
       "k": "shot",
       "src": "pr_openai_head",
-      "y": 80,
-      "w": 1500,
-      "x": 210,
+      "y": 60,
+      "w": 1400,
+      "x": 260,
       "hl": [
        {
         "b": [
@@ -425,9 +425,9 @@
      {
       "k": "shot",
       "src": "pr_openai_100b",
-      "y": 290,
-      "w": 1500,
-      "x": 210,
+      "y": 270,
+      "w": 1400,
+      "x": 260,
       "hl": [
        {
         "b": [
@@ -445,51 +445,60 @@
       ]
      },
      {
-      "k": "flow",
+      "k": "zweb",
       "y": 0,
-      "bw": 420,
-      "bh": 150,
       "nodes": [
        {
-        "id": "a",
-        "x": 250,
-        "y": 600,
-        "label": "Nvidia",
+        "id": "nv",
         "logo": "nvidia",
-        "at": "sep",
-        "c": "green"
+        "at": "look",
+        "h": 100
        },
        {
-        "id": "b",
-        "x": 1250,
-        "y": 600,
-        "label": "OpenAI",
+        "id": "openai",
         "logo": "openai",
         "at": "sep"
        }
       ],
-      "arrows": [
+      "links": [
        {
-        "a": "a",
-        "b": "b",
+        "a": "nv",
+        "b": "openai",
         "at": "hund",
-        "bend": -150,
-        "label": "up to $100B",
-        "pulse": true,
-        "ly": 44
+        "bend": -90,
+        "label": "up to $100B"
        },
        {
-        "a": "b",
-        "b": "a",
+        "a": "openai",
+        "b": "nv",
         "at": "gw",
-        "bend": -150,
+        "bend": 90,
+        "back": true,
         "label": "10 gigawatts of Nvidia systems",
-        "pulse": true,
-        "s": 26,
-        "ly": -52
+        "ly": 22,
+        "s": 30,
+        "lx": -70
        }
       ],
-      "cx": true
+      "sfx": [
+       [
+        "pop",
+        "look"
+       ],
+       [
+        "pop",
+        "sep"
+       ],
+       [
+        "whoosh1",
+        "hund"
+       ],
+       [
+        "whoosh1",
+        "gw"
+       ]
+      ],
+      "x": 0
      }
     ],
     "seed": 100
@@ -530,7 +539,7 @@
     ],
     [
      "pop",
-     57.574
+     54.154
     ],
     [
      "pop",
@@ -554,30 +563,90 @@
      {
       "k": "shot",
       "src": "anth_ms_nv",
-      "y": 70,
-      "w": 1300,
-      "x": 310,
+      "y": 50,
+      "w": 1000,
+      "x": 460,
       "hl": [],
       "cap": "anthropic.com, 18 November 2025",
       "at": 0.1
      },
      {
-      "k": "t",
-      "y": 830,
-      "at": "ten",
-      "text": "Nvidia: up to [[$10B]] into Anthropic",
-      "s": 46,
-      "wt": 700,
-      "x": 310
-     },
-     {
-      "k": "t",
-      "y": 900,
-      "at": "buy",
-      "text": "Anthropic: capacity on Nvidia chips",
-      "s": 42,
-      "c": "sub",
-      "x": 310
+      "k": "zweb",
+      "y": 0,
+      "nodes": [
+       {
+        "id": "nv",
+        "logo": "nvidia",
+        "at": -1,
+        "h": 100
+       },
+       {
+        "id": "openai",
+        "logo": "openai",
+        "at": -1
+       },
+       {
+        "id": "anthropic",
+        "logo": "anthropic",
+        "at": [
+         "nov",
+         0.2
+        ]
+       }
+      ],
+      "links": [
+       {
+        "a": "nv",
+        "b": "openai",
+        "at": -1,
+        "bend": -90,
+        "old": true
+       },
+       {
+        "a": "openai",
+        "b": "nv",
+        "at": -1,
+        "bend": 90,
+        "back": true,
+        "old": true
+       },
+       {
+        "a": "nv",
+        "b": "anthropic",
+        "at": "ten",
+        "bend": -90,
+        "label": "up to $10B"
+       },
+       {
+        "a": "anthropic",
+        "b": "nv",
+        "at": "buy",
+        "bend": 90,
+        "back": true,
+        "label": "capacity on Nvidia chips",
+        "ly": 22,
+        "s": 30,
+        "lx": 70
+       }
+      ],
+      "sfx": [
+       [
+        "pop",
+        [
+         "nov",
+         0.2
+        ]
+       ],
+       [
+        "whoosh1",
+        "ten"
+       ],
+       [
+        "whoosh1",
+        "buy"
+       ]
+      ],
+      "x": 0
      }
     ],
     "seed": 101
@@ -599,6 +668,18 @@
     [
      "paper",
      70.064
+    ],
+    [
+     "pop",
+     70.324
+    ],
+    [
+     "whoosh1",
+     73.004
+    ],
+    [
+     "whoosh1",
+     76.274
     ]
    ]
   },
@@ -610,9 +691,9 @@
      {
       "k": "shot",
       "src": "pr_intel_head",
-      "y": 80,
-      "w": 1400,
-      "x": 260,
+      "y": 60,
+      "w": 1300,
+      "x": 310,
       "hl": [],
       "cap": "Nvidia newsroom, 18 September 2025",
       "at": 0.1
@@ -620,9 +701,9 @@
      {
       "k": "shot",
       "src": "pr_intel_para",
-      "y": 270,
-      "w": 1400,
-      "x": 260,
+      "y": 250,
+      "w": 1300,
+      "x": 310,
       "hl": [
        {
         "b": [
@@ -640,42 +721,143 @@
       ]
      },
      {
-      "k": "m",
-      "y": 480,
-      "at": "xai",
-      "text": "NVIDIA ALSO INVESTS IN",
-      "s": 30,
-      "x": 270
-     },
-     {
-      "k": "logo",
-      "y": 550,
-      "name": "xAI",
-      "h": 124,
-      "at": "xai",
-      "label": "AI lab",
-      "s": 30,
-      "x": 270
-     },
-     {
-      "k": "logo",
-      "y": 550,
-      "name": "coreweave",
-      "h": 124,
-      "at": "core",
-      "label": "cloud built on Nvidia chips",
-      "s": 30,
-      "x": 590
-     },
-     {
-      "k": "logo",
-      "y": 550,
-      "name": "nebius",
-      "h": 124,
-      "at": "neb",
-      "label": "cloud built on Nvidia chips",
-      "s": 30,
-      "x": 1130
+      "k": "zweb",
+      "y": 0,
+      "nodes": [
+       {
+        "id": "nv",
+        "logo": "nvidia",
+        "at": -1,
+        "h": 100
+       },
+       {
+        "id": "openai",
+        "logo": "openai",
+        "at": -1
+       },
+       {
+        "id": "anthropic",
+        "logo": "anthropic",
+        "at": -1
+       },
+       {
+        "id": "intel",
+        "logo": "intel",
+        "at": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "id": "xai",
+        "logo": "xAI",
+        "at": "xai"
+       },
+       {
+        "id": "coreweave",
+        "logo": "coreweave",
+        "at": "core"
+       },
+       {
+        "id": "nebius",
+        "logo": "nebius",
+        "at": "neb"
+       }
+      ],
+      "links": [
+       {
+        "a": "nv",
+        "b": "openai",
+        "at": -1,
+        "bend": -90,
+        "old": true
+       },
+       {
+        "a": "openai",
+        "b": "nv",
+        "at": -1,
+        "bend": 90,
+        "back": true,
+        "old": true
+       },
+       {
+        "a": "nv",
+        "b": "anthropic",
+        "at": -1,
+        "bend": -90,
+        "old": true
+       },
+       {
+        "a": "anthropic",
+        "b": "nv",
+        "at": -1,
+        "bend": 90,
+        "back": true,
+        "old": true
+       },
+       {
+        "a": "nv",
+        "b": "intel",
+        "at": "five",
+        "bend": 50,
+        "label": "$5B",
+        "ly": -74,
+        "lx": -40
+       },
+       {
+        "a": "nv",
+        "b": "xai",
+        "at": [
+         "xai",
+         0.15
+        ],
+        "bend": 20
+       },
+       {
+        "a": "nv",
+        "b": "coreweave",
+        "at": [
+         "core",
+         0.15
+        ],
+        "bend": 20
+       },
+       {
+        "a": "nv",
+        "b": "nebius",
+        "at": [
+         "neb",
+         0.15
+        ],
+        "bend": 50
+       }
+      ],
+      "sfx": [
+       [
+        "pop",
+        [
+         "five",
+         -0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        "five"
+       ],
+       [
+        "pop",
+        "xai"
+       ],
+       [
+        "pop",
+        "core"
+       ],
+       [
+        "pop",
+        "neb"
+       ]
+      ],
+      "x": 0
      }
     ],
     "seed": 102
@@ -705,6 +887,14 @@
     ],
     [
      "mark",
+     80.284
+    ],
+    [
+     "pop",
+     79.984
+    ],
+    [
+     "whoosh1",
      80.284
     ],
     [
@@ -902,19 +1092,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "nv_hq",
-      "y": 190,
-      "w": 520,
-      "h": 640,
-      "x": 120,
-      "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "pos": "70% 50%",
-      "cap": "Nvidia's answer",
-      "capS": 26,
-      "at": 0.1
-     },
-     {
       "k": "pages",
       "y": 160,
       "w": 400,
@@ -985,10 +1162,6 @@
    "snd": [
     [
      "paper",
-     110.154
-    ],
-    [
-     "paper",
      111.344
     ],
     [
@@ -1017,14 +1190,6 @@
       "h": 124,
       "at": "soft",
       "x": 220
-     },
-     {
-      "k": "m",
-      "y": 244,
-      "at": "soft",
-      "text": "NOVEMBER 2025",
-      "s": 26,
-      "x": 226
      },
      {
       "k": "drain",
@@ -1258,7 +1423,7 @@
      {
       "k": "shot",
       "src": "groq_head",
-      "y": 170,
+      "y": 150,
       "w": 900,
       "x": 140,
       "hl": [],
@@ -1266,19 +1431,8 @@
       "at": 0.1
      },
      {
-      "k": "m",
-      "y": 250,
-      "at": [
-       "twenty",
-       -0.4
-      ],
-      "text": "REPORTED PRICE",
-      "s": 30,
-      "x": 1150
-     },
-     {
       "k": "num",
-      "y": 300,
+      "y": 180,
       "at": [
        "twenty",
        -0.3
@@ -1291,13 +1445,50 @@
      },
      {
       "k": "t",
-      "y": 660,
-      "at": "hire",
-      "text": "and its chief executive joins Nvidia",
+      "y": 520,
+      "at": [
+       "twenty",
+       0.5
+      ],
+      "text": "the reported price",
       "s": 38,
       "c": "sub",
-      "w": 620,
       "x": 1150
+     },
+     {
+      "k": "zinto",
+      "y": 720,
+      "at": [
+       "grok",
+       -0.3
+      ],
+      "items": [
+       {
+        "label": "a licence to its technology",
+        "at": [
+         "grok",
+         0.2
+        ]
+       },
+       {
+        "label": "and its chief executive",
+        "at": "hire"
+       }
+      ],
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "grok",
+         0.2
+        ]
+       ],
+       [
+        "whoosh1",
+        "hire"
+       ]
+      ],
+      "x": 0
      }
     ],
     "seed": 108
@@ -1329,6 +1520,14 @@
     [
      "land",
      164.905
+    ],
+    [
+     "whoosh1",
+     168.475
+    ],
+    [
+     "whoosh1",
+     169.585
     ]
    ]
   },
@@ -1337,14 +1536,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 190,
-      "at": "wsj",
-      "text": "EARLY 2026",
-      "s": 30,
-      "x": 150
-     },
      {
       "k": "press",
       "y": 250,
@@ -1407,38 +1598,61 @@
     "els": [
      {
       "k": "avatar",
-      "y": 270,
+      "y": 290,
       "w": 440,
       "at": "mar",
       "photo": "jensen2_av",
       "name": "Jensen Huang",
       "role": "March 2026",
       "size": 240,
-      "x": 150
+      "x": 110
      },
      {
-      "k": "m",
-      "y": 270,
+      "k": "zslips",
+      "y": 890,
+      "n": 13,
       "at": [
        "tril",
-       -0.5
+       -0.6
       ],
-      "text": "ORDERS EXPECTED FOR ITS TWO NEWEST GENERATIONS OF CHIPS",
-      "s": 26,
-      "x": 700
+      "sfx": [
+       [
+        "ticks",
+        [
+         "tril",
+         -0.6
+        ],
+        13,
+        0.14
+       ]
+      ],
+      "x": 640
      },
      {
       "k": "num",
-      "y": 330,
+      "y": 110,
       "at": [
        "tril",
        -0.3
       ],
       "to": 1,
       "unit": "T",
-      "s": 400,
+      "s": 300,
       "dur": 1.0,
-      "x": 690
+      "x": 640
+     },
+     {
+      "k": "t",
+      "y": 600,
+      "at": [
+       "tril",
+       0.6
+      ],
+      "text": "of orders expected, for its two newest generations of chips",
+      "s": 38,
+      "c": "sub",
+      "w": 460,
+      "x": 1340
      }
     ],
     "seed": 110,
@@ -1460,6 +1674,12 @@
     [
      "pop",
      183.87
+    ],
+    [
+     "ticks",
+     186.26,
+     13,
+     0.14
     ],
     [
      "roll",

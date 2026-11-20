@@ -42,6 +42,9 @@ for ln in open(f'{R}/script/facts.md'):
         srcs.append((lab, u))
 LG = json.load(open(f'{R}/h1/logos.json')) if os.path.exists(f'{R}/h1/logos.json') else {}
 out += ['', '## Company marks', 'Symbols from the Simple Icons set (CC0). Marks captured from the companies\' own sites on 19 November 2026: ' + '; '.join(sorted(v['url'] for v in LG.values())) + '. All trademarks belong to their owners.']
+SUP = [('p_lori', 'Lori Huang'), ('p_lori2', 'Lori Huang (second photo)'), ('p_priem', 'Curtis Priem'), ('p_malachowsky', 'Chris Malachowsky'), ('p_irimajiri', 'Shoichiro Irimajiri'), ('p_su', 'Lisa Su'), ('p_chang', 'Morris Chang')]
+sup = [nm for k, nm in SUP if f'"{k}"' in src]
+out += ['', '## Portraits supplied by the channel (20 November 2026)', ', '.join(sup) + '.', 'Where each one came from and who to credit: to be filled in by Gio before upload.']
 out += ['', '## Sources'] + [a + ('  ' + b if b else '') for a, b in srcs]
 open(f'{R}/DESCRIPTION.md', 'w').write('\n'.join(out) + '\n'); print('\n'.join(out[:16])); print('...', len(tracks), 'tracks,', len(urls), 'pages,', len(srcs), 'sources')
 # YouTube copy: the description box takes 5,000 characters, so this one is cut to fit
@@ -50,6 +53,7 @@ ph = [x for x in out[out.index('## Photos') + 1:out.index('## Pages shown on scr
 short = lambda x: re.sub(r'\.(jpe?g|png|JPG)(?=:)', '', re.sub(r', via Wikimedia Commons$', '', x))
 yt = ['CHAPTERS'] + ch + ['', 'MUSIC', 'Scott Buckley (www.scottbuckley.com.au), CC BY 4.0: ' + ', '.join(x.strip('"') for x in out[i + 2:out.index('## Photos') - 1]) + '.',
       '', 'PHOTOS (Wikimedia Commons; licence after each name)', '; '.join(short(x) for x in ph) + '.',
+      '', 'PORTRAITS', ', '.join(sup) + ': [credits to add].',
       '', 'SOURCES', "Nvidia's filings with the SEC (sec.gov) and its newsroom (nvidianews.nvidia.com); the White House, the Commerce Department, China's cyberspace and market regulators and foreign ministry, as shown on screen; reporting by Reuters, CNBC, Fortune, Forbes, the BBC, Yahoo Finance, The Register, Tom's Hardware and others, credited on screen where they are used. Full source list with links: see the pinned comment.",
       '', 'This video is a documentary made from public records and published reporting. Where an event is disputed, each side\'s stated position is given.']
 open(f'{R}/DESCRIPTION_youtube.txt', 'w').write('\n'.join(yt) + '\n'); print('youtube copy:', len('\n'.join(yt)), 'characters')

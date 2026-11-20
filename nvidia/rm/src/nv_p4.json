@@ -31,14 +31,6 @@
       "at": 0.1
      },
      {
-      "k": "m",
-      "y": 250,
-      "at": "contest",
-      "text": "THE CONTEST \u00b7 IMAGENET",
-      "s": 30,
-      "x": 900
-     },
-     {
       "k": "t",
       "y": 320,
       "at": "photo",
@@ -108,19 +100,20 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 200,
+      "k": "t",
+      "y": 130,
       "at": "y12",
-      "text": "2012 \u00b7 UNIVERSITY OF TORONTO",
-      "s": 30,
+      "text": "[[2012]]",
+      "s": 110,
+      "wt": 800,
       "cx": true
      },
      {
       "k": "shot",
       "src": "nips_alexnet",
-      "y": 300,
-      "w": 1560,
-      "x": 180,
+      "y": 330,
+      "w": 1640,
+      "x": 140,
       "hl": [
        {
         "b": [
@@ -196,14 +189,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 180,
-      "at": "nn",
-      "text": "A NEURAL NETWORK",
-      "s": 30,
-      "x": 260
-     },
      {
       "k": "net",
       "y": 250,
@@ -320,71 +305,64 @@
    "props": {
     "els": [
      {
-      "k": "photo",
+      "k": "zpair",
+      "y": 110,
+      "w": 740,
+      "h": 470,
       "src": "gtx580_die",
-      "y": 150,
-      "w": 760,
-      "h": 500,
-      "x": 1020,
-      "credit": "Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
-      "cap": "The chip inside a GTX 580",
-      "at": [
-       "gtx",
+      "at": "two",
+      "price": [
+       "five",
        -0.2
-      ]
-     },
-     {
-      "k": "m",
-      "y": 200,
-      "at": "two",
-      "text": "NVIDIA GAMING CARDS",
-      "s": 30,
-      "x": 180
+      ],
+      "tag": "$500",
+      "sfx": [
+       [
+        "paper",
+        "two"
+       ],
+       [
+        "paper",
+        [
+         "two",
+         0.35
+        ]
+       ],
+       [
+        "tick",
+        [
+         "five",
+         -0.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "five",
+         0.05
+        ]
+       ]
+      ],
+      "x": 170
      },
      {
       "k": "t",
-      "y": 260,
-      "at": "two",
-      "text": "2 \u00d7",
-      "s": 170,
-      "wt": 900,
-      "c": "green",
-      "x": 180
-     },
-     {
-      "k": "t",
-      "y": 450,
+      "y": 660,
       "at": "gtx",
       "text": "GTX 580",
-      "s": 160,
+      "s": 150,
       "wt": 900,
       "st": 110,
-      "x": 180
-     },
-     {
-      "k": "num",
-      "y": 680,
-      "at": [
-       "five",
-       -0.3
-      ],
-      "to": 500,
-      "unit": "",
-      "s": 150,
-      "dur": 0.9,
-      "x": 180
+      "cx": true
      },
      {
       "k": "t",
-      "y": 740,
-      "at": [
-       "five",
-       0.4
-      ],
-      "text": "each",
-      "s": 48,
-      "c": "sub",
-      "x": 560
+      "y": 860,
+      "at": "gtx",
+      "text": "the chip inside each card",
+      "s": 36,
+      "c": "dim",
+      "cx": true
      }
     ],
     "seed": 58
@@ -405,16 +383,19 @@
    "snd": [
     [
      "paper",
-     50.156
+     48.536
     ],
     [
-     "roll",
-     52.456,
-     53.356
+     "paper",
+     48.886
     ],
     [
-     "land",
-     53.356
+     "tick",
+     52.556
+    ],
+    [
+     "tick",
+     52.806
     ]
    ]
   },
@@ -995,88 +976,43 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 170,
-      "at": "lab",
-      "text": "TO REPEAT THE RESULT, A LAB NEEDS",
-      "s": 30,
-      "x": 160
-     },
-     {
-      "k": "t",
-      "y": 270,
-      "at": "cards",
-      "text": "[[1]]",
-      "s": 150,
-      "wt": 850,
-      "x": 160
-     },
-     {
-      "k": "photo",
-      "src": "gtx580_die",
-      "y": 250,
-      "w": 440,
-      "h": 290,
-      "x": 300,
-      "credit": "Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
-      "cap": "Nvidia cards",
-      "capS": 36,
-      "at": "cards"
-     },
-     {
-      "k": "t",
-      "y": 680,
-      "at": "cuda",
-      "text": "[[2]]",
-      "s": 150,
-      "wt": 850,
-      "x": 160
-     },
-     {
-      "k": "shot",
-      "src": "nv_cuda_page",
-      "y": 690,
-      "w": 880,
-      "x": 300,
-      "hl": [
-       {
-        "b": [
-         42,
-         41,
-         555,
-         106
-        ],
-        "at": [
-         "cuda",
-         0.3
-        ]
-       }
+      "k": "zhub",
+      "y": 0,
+      "at": [
+       "lab",
+       -0.3
       ],
-      "cap": "CUDA",
-      "at": "cuda"
-     },
-     {
-      "k": "shot",
-      "src": "nv_tl_2012",
-      "y": 180,
-      "w": 500,
-      "x": 1250,
-      "hl": [
-       {
-        "b": [
-         163,
-         482,
-         71,
-         24
+      "one": "cards",
+      "two": "cuda",
+      "l1": "Nvidia cards",
+      "l2": "CUDA",
+      "lab": "every lab that wants to copy them",
+      "tx": 1080,
+      "y1": 330,
+      "y2": 620,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "lab",
+         -0.3
         ],
-        "at": "lab"
-       }
+        9,
+        0.1
+       ],
+       [
+        "whoosh1",
+        "cards"
+       ],
+       [
+        "whoosh1",
+        "cuda"
+       ]
       ],
-      "at": 0.1
+      "x": 0
      }
     ],
-    "seed": 65,
-    "src": "Right: Nvidia's own history page."
+    "seed": 65
    },
    "start": 97.511,
    "dur": 6.6,
@@ -1093,24 +1029,18 @@
    ],
    "snd": [
     [
-     "paper",
-     101.271
+     "ticks",
+     97.411,
+     9,
+     0.1
     ],
     [
-     "paper",
-     102.521
+     "whoosh1",
+     101.521
     ],
     [
-     "mark",
-     103.121
-    ],
-    [
-     "paper",
-     97.511
-    ],
-    [
-     "mark",
-     97.711
+     "whoosh1",
+     102.821
     ]
    ]
   },
@@ -1120,15 +1050,61 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 130,
-      "at": 0.3,
-      "text": "NVIDIA BUILDS A MACHINE FOR EXACTLY THIS",
-      "s": 30,
-      "out": [
-       "aug",
-       -0.2
+      "k": "chip3d",
+      "y": 0,
+      "n": 8,
+      "cols": 4,
+      "ats": [
+       [
+        "eight",
+        0.0
+       ],
+       [
+        "eight",
+        0.09
+       ],
+       [
+        "eight",
+        0.18
+       ],
+       [
+        "eight",
+        0.27
+       ],
+       [
+        "eight",
+        0.36
+       ],
+       [
+        "eight",
+        0.44999999999999996
+       ],
+       [
+        "eight",
+        0.54
+       ],
+       [
+        "eight",
+        0.63
+       ]
       ],
+      "box": true,
+      "boxAt": [
+       "eight",
+       1.3
+      ],
+      "cam": [
+       0,
+       26,
+       30
+      ],
+      "fov": 34,
+      "pos": [
+       8.5,
+       0,
+       4.5
+      ],
+      "scale": 0.5,
       "cx": true
      },
      {
@@ -1163,34 +1139,25 @@
       "x": 180
      },
      {
-      "k": "m",
-      "y": 660,
-      "at": "box",
-      "text": "A SUPERCOMPUTER IN A BOX",
-      "s": 30,
-      "x": 190
-     },
-     {
-      "k": "dies",
-      "y": 410,
-      "n": 8,
-      "per": 4,
-      "d": 100,
-      "g": 20,
-      "at": "eight",
-      "label": "[[8]] Nvidia chips inside",
-      "s": 40,
-      "x": 1010
+      "k": "t",
+      "y": 400,
+      "at": [
+       "eight",
+       0.5
+      ],
+      "text": "[[8]] Nvidia chips inside",
+      "s": 44,
+      "x": 1130
      },
      {
       "k": "tag",
-      "y": 740,
+      "y": 800,
       "w": 650,
-      "s": 100,
+      "s": 90,
       "at": "price",
       "label": "LIST PRICE",
       "price": "$129,000",
-      "x": 990
+      "x": 1040
      }
     ],
     "seed": 66
@@ -1215,18 +1182,44 @@
    ],
    "snd": [
     [
+     "tick",
+     119.101
+    ],
+    [
+     "tick",
+     119.191
+    ],
+    [
+     "tick",
+     119.281
+    ],
+    [
+     "tick",
+     119.371
+    ],
+    [
+     "tick",
+     119.461
+    ],
+    [
+     "tick",
+     119.551
+    ],
+    [
+     "tick",
+     119.641
+    ],
+    [
+     "tick",
+     119.731
+    ],
+    [
      "paper",
      108.441
     ],
     [
      "mark",
      116.981
-    ],
-    [
-     "ticks",
-     119.101,
-     8,
-     0.1
     ],
     [
      "paper",
@@ -1339,7 +1332,7 @@
      {
       "k": "shot",
       "src": "pr_mellanox_head",
-      "y": 90,
+      "y": 70,
       "w": 1500,
       "x": 210,
       "hl": [
@@ -1357,49 +1350,27 @@
       "at": "y19"
      },
      {
-      "k": "shot",
-      "src": "pr_mellanox_para",
-      "y": 270,
-      "w": 1500,
-      "x": 210,
-      "hl": [
-       {
-        "b": [
-         1227,
-         17,
-         314,
-         29
-        ],
-        "at": "mel"
-       }
-      ],
-      "at": [
-       "mel",
-       -0.2
-      ]
-     },
-     {
       "k": "num",
-      "y": 520,
+      "y": 260,
       "at": [
        "bn",
        -0.3
       ],
       "to": 6.9,
       "unit": "B",
-      "s": 250,
+      "s": 230,
       "dec": 1,
       "dur": 1.1,
-      "x": 200
+      "x": 160
      },
      {
       "k": "photo",
       "src": "mellanox",
-      "y": 500,
-      "w": 520,
-      "h": 376,
-      "x": 1230,
-      "credit": "Photo: David Shay \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "y": 300,
+      "w": 540,
+      "h": 390,
+      "x": 1240,
+      "credit": "",
       "cap": "Mellanox's building, now Nvidia's",
       "capS": 24,
       "at": [
@@ -1408,13 +1379,45 @@
       ]
      },
      {
-      "k": "t",
-      "y": 820,
-      "at": "wires",
-      "text": "gear that wires thousands of chips into [[one machine]]",
-      "s": 40,
-      "c": "sub",
-      "x": 210
+      "k": "zwire",
+      "y": 590,
+      "at": [
+       "mel",
+       0.2
+      ],
+      "wire": [
+       "wires",
+       -0.3
+      ],
+      "cols": 12,
+      "rows": 4,
+      "tab": "thousands of chips, wired into one machine",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "mel",
+         0.2
+        ],
+        8,
+        0.06
+       ],
+       [
+        "whoosh1",
+        [
+         "wires",
+         -0.3
+        ]
+       ],
+       [
+        "land",
+        [
+         "wires",
+         1.2
+        ]
+       ]
+      ],
+      "x": 180
      }
     ],
     "seed": 68
@@ -1443,14 +1446,6 @@
      142.041
     ],
     [
-     "paper",
-     143.721
-    ],
-    [
-     "mark",
-     144.221
-    ],
-    [
      "roll",
      141.741,
      142.841
@@ -1462,6 +1457,20 @@
     [
      "paper",
      144.271
+    ],
+    [
+     "ticks",
+     144.421,
+     8,
+     0.06
+    ],
+    [
+     "whoosh1",
+     146.371
+    ],
+    [
+     "land",
+     147.871
     ]
    ]
   },

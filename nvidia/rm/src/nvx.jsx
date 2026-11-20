@@ -95,7 +95,7 @@ export const Booth = ({t, at = 0, w = 1100, seats = [], cups = [], note, noteAt}
       <div style={{fontFamily: 'JBMono', fontWeight: 700, fontSize: w * .024, color: '#1b1a14', textAlign: 'center', lineHeight: 1.25, whiteSpace: 'pre-wrap'}}>{note}</div></div>}
     {seats.map((s, i) => { if (t < s.at) return null; const kk = eo5(seg(t, s.at, s.at + .4)); const [px, py] = SP[s.seat ?? i]; const top = py < .5; const d = w * .1;
       return <div key={i} style={{position: 'absolute', left: w * px - d / 2, top: h * py - d / 2, width: d, height: d, borderRadius: '50%', background: NV.panel2, border: `4px solid ${s.c || NV.green}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${lerp(.4, 1, kk)})`, opacity: kk, boxShadow: '0 10px 30px rgba(0,0,0,.6)'}}>
-        <T s={d * .36} w={800}>{s.ini}</T>
+        {s.photo ? <Img src={staticFile(`a/photos/${s.photo}.jpg`)} style={{width: '100%', height: '100%', borderRadius: '50%', objectFit: 'cover', objectPosition: s.pos || '50% 30%'}}/> : <T s={d * .36} w={800}>{s.ini}</T>}
         <div style={{position: 'absolute', left: -200 + d / 2, width: 400, textAlign: 'center', top: top ? -d * 1.02 : d * 1.12}}><T s={34} w={750}>{s.name}</T>{s.role && <T s={22} c={NV.dim} style={{marginTop: 2}}>{s.role}</T>}</div></div>; })}
   </div>; };
 

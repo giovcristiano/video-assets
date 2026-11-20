@@ -4,12 +4,13 @@ import {AbsoluteFill} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, hexA} from './lib.jsx';
 import {NV, T, Mono, abs, fadeUp, fadeIn, P, Stage, Cam3, Shot, Num, Cal, Avatar, Term, Chapter, Hud, Ladder, Rule, WorldMap, MP as J} from './nvkit.jsx';
 import {Photo, HudNum} from './nvx.jsx';
+import {Logo} from './nvy.jsx';
 import {Card3D} from './nv3d.jsx';
 import PHJ from './photos.json';
 import CAPS from './caps.json';
 
 const NOV = {title: 'November 2026', days: 30, first: 6};   // 1 November 2026 is a Sunday
-const cr = n => (PHJ[n] || {}).credit;
+const cr = n => '';   // fourth pass: photo credits are in the description, not under every picture
 const LAD = [[1, '$1T', 'May 2023'], [2, '$2T', 'Mar 2024'], [3.3, '$3.3T', 'Jun 2024'], [4, '$4T', 'Jul 2025'], [5, '$5T', 'Oct 2025']];
 const tn = {fontFeatureSettings: '"tnum" 1'};
 
@@ -141,7 +142,7 @@ const ChapterS = ({t, q, n, title}) => <Chapter t={t} q={q} n={n} title={title}/
 
 const Who = ({t, dur, c}) => { const mv = eio(seg(t, c.jh - .7, c.jh - .1));
   return <Stage t={t}><Cam3 t={t} dur={dur} z={[-40, 70]} ry={[-3, 2]}>
-    <div style={{...abs(lerp(410, 130, mv), lerp(160, 210, mv)), transform: `scale(${lerp(1, .78, mv)})`, transformOrigin: '0% 0%'}}><Photo t={t} at={.05} src="nv_hq" w={1100} h={670} credit={cr('nv_hq')} cap="Nvidia's headquarters, Santa Clara, California"/></div>
+    <div style={{...abs(lerp(560, 190, mv), lerp(360, 400, mv)), transform: `scale(${lerp(1, .72, mv)})`, transformOrigin: '0% 0%', ...fadeIn(t, .05, .5)}}><Logo name="nvidia" h={300}/></div>
     <div style={{...abs(1090, 250), width: 700, display: 'flex', justifyContent: 'center'}}><Avatar t={t} at={c.jh - .3} photo="jensen1_av" name="Jensen Huang" role="Co-founder · chief executive 1993 to 2026" size={300}/></div></Cam3></Stage>; };
 
 // one map for his whole journey; each line is a step that starts where the last one ended

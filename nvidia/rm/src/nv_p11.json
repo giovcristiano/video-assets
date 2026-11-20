@@ -172,19 +172,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "nv_hq",
-      "y": 170,
-      "w": 600,
-      "h": 640,
-      "x": 130,
-      "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "pos": "70% 50%",
-      "cap": "Nvidia's board, the same day",
-      "capS": 26,
-      "at": 0.1
-     },
-     {
       "k": "rail",
       "y": 160,
       "w": 1010,
@@ -218,7 +205,7 @@
         "at": "sec"
        }
       ],
-      "x": 810
+      "x": 480
      }
     ],
     "seed": 158
@@ -241,10 +228,6 @@
     "p11_06"
    ],
    "snd": [
-    [
-     "paper",
-     31.258
-    ],
     [
      "tick",
      33.198
@@ -281,14 +264,6 @@
       "days": 30,
       "first": 6,
       "x": 150
-     },
-     {
-      "k": "m",
-      "y": 140,
-      "at": "tue",
-      "text": "THE INDEPENDENT DIRECTORS BRING IN",
-      "s": 26,
-      "x": 900
      },
      {
       "k": "badges",
@@ -367,14 +342,6 @@
       "x": 150
      },
      {
-      "k": "m",
-      "y": 160,
-      "at": "wed",
-      "text": "WEDNESDAY 11 NOVEMBER",
-      "s": 26,
-      "x": 890
-     },
-     {
       "k": "press",
       "y": 210,
       "w": 940,
@@ -433,7 +400,7 @@
      {
       "k": "shot",
       "src": "k8_item",
-      "y": 110,
+      "y": 60,
       "w": 1700,
       "x": 110,
       "hl": [
@@ -455,9 +422,9 @@
      {
       "k": "shot",
       "src": "pr_ceo",
-      "y": 470,
-      "w": 1500,
-      "x": 210,
+      "y": 350,
+      "w": 1400,
+      "x": 260,
       "hl": [
        {
         "b": [
@@ -504,6 +471,43 @@
        "accepts",
        -0.2
       ]
+     },
+     {
+      "k": "ztitles",
+      "y": 850,
+      "at": [
+       "pres",
+       -0.6
+      ],
+      "items": [
+       {
+        "label": "President",
+        "at": "pres"
+       },
+       {
+        "label": "Chief Executive Officer",
+        "at": "ceo"
+       },
+       {
+        "label": "Director",
+        "at": "dir"
+       }
+      ],
+      "sfx": [
+       [
+        "thud",
+        "pres"
+       ],
+       [
+        "thud",
+        "ceo"
+       ],
+       [
+        "thud",
+        "dir"
+       ]
+      ],
+      "x": 0
      }
     ],
     "seed": 161
@@ -514,6 +518,8 @@
     "night": 0.03,
     "accepts": 1.19,
     "pres": 2.98,
+    "ceo": 3.81,
+    "dir": 5.05,
     "all": 6.06,
     "L_p11_09": -0.0,
     "E_p11_09": 8.29
@@ -550,6 +556,18 @@
     [
      "mark",
      72.058
+    ],
+    [
+     "thud",
+     68.978
+    ],
+    [
+     "thud",
+     69.808
+    ],
+    [
+     "thud",
+     71.048
     ]
    ]
   },
@@ -561,7 +579,7 @@
      {
       "k": "shot",
       "src": "pr_ceo",
-      "y": 90,
+      "y": 70,
       "w": 1400,
       "x": 260,
       "hl": [],
@@ -570,26 +588,39 @@
       "at": 0.1
      },
      {
-      "k": "avatar",
-      "y": 440,
-      "w": 560,
-      "at": "kress",
-      "name": "Colette Kress",
-      "role": "interim chief executive \u00b7 finance chief since 2013",
-      "size": 220,
-      "ini": "CK",
-      "x": 260
-     },
-     {
-      "k": "avatar",
-      "y": 440,
-      "w": 560,
-      "at": "jones",
-      "name": "Harvey Jones",
-      "role": "first chairman of the board \u00b7 director since 1993",
-      "size": 220,
-      "ini": "HJ",
-      "x": 1080
+      "k": "zseats",
+      "y": 450,
+      "ceo": "kress",
+      "chair": "chair",
+      "name2": "jones",
+      "n0": "Jensen Huang",
+      "n1": "Colette Kress",
+      "s1": "interim \u00b7 finance chief since 2013",
+      "none": "never filled, in thirty-three years",
+      "n2": "Harvey Jones",
+      "s2": "a director since 1993",
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "kress",
+         -0.5
+        ]
+       ],
+       [
+        "pop",
+        "kress"
+       ],
+       [
+        "ui",
+        "chair"
+       ],
+       [
+        "pop",
+        "jones"
+       ]
+      ],
+      "x": 210
      }
     ],
     "seed": 162
@@ -618,8 +649,16 @@
      75.088
     ],
     [
+     "whoosh1",
+     76.048
+    ],
+    [
      "pop",
      76.548
+    ],
+    [
+     "ui",
+     85.328
     ],
     [
      "pop",
@@ -633,59 +672,44 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 200,
-      "at": 0.1,
-      "text": "NVDA \u00b7 SHARE PRICE",
-      "s": 30,
-      "x": 260
+      "k": "zgap",
+      "y": 0,
+      "base": 650,
+      "h": 380,
+      "a": "closed",
+      "b": "opens",
+      "v1": 173,
+      "v2": 151,
+      "lo": 120,
+      "s1": "$173",
+      "s2": "$151",
+      "l1": "the close, Wednesday 11 November",
+      "l2": "the open, Thursday 12 November",
+      "sfx": [
+       [
+        "tick",
+        "closed"
+       ],
+       [
+        "whoosh1",
+        [
+         "opens",
+         -0.3
+        ]
+       ],
+       [
+        "thud",
+        [
+         "opens",
+         0.5
+        ]
+       ]
+      ],
+      "x": 780
      },
      {
       "k": "t",
-      "y": 260,
-      "at": "closed",
-      "text": "$173",
-      "s": 260,
-      "wt": 850,
-      "x": 250
-     },
-     {
-      "k": "t",
-      "y": 340,
-      "at": "opens",
-      "text": "\u2192",
-      "s": 130,
-      "c": "red",
-      "x": 870
-     },
-     {
-      "k": "t",
-      "y": 260,
-      "at": "opens",
-      "text": "[[$151]]",
-      "s": 260,
-      "wt": 850,
-      "x": 1110
-     },
-     {
-      "k": "m",
-      "y": 560,
-      "at": "closed",
-      "text": "CLOSE \u00b7 WED 11 NOV",
-      "s": 26,
-      "x": 260
-     },
-     {
-      "k": "m",
-      "y": 560,
-      "at": "opens",
-      "text": "OPEN \u00b7 THU 12 NOV",
-      "s": 26,
-      "x": 1120
-     },
-     {
-      "k": "t",
-      "y": 760,
+      "y": 890,
       "at": "search",
       "text": "The board hires a search firm to find the next chief executive",
       "s": 42,
@@ -712,7 +736,20 @@
     "p11_12",
     "p11_13"
    ],
-   "snd": []
+   "snd": [
+    [
+     "tick",
+     92.258
+    ],
+    [
+     "whoosh1",
+     94.488
+    ],
+    [
+     "thud",
+     95.288
+    ]
+   ]
   },
   {
    "name": "earnings",
@@ -795,6 +832,31 @@
       ]
      },
      {
+      "k": "zdouble",
+      "y": 760,
+      "at": [
+       "rev",
+       0.3
+      ],
+      "dbl": "double",
+      "l0": "a year earlier",
+      "l1": "revenue: double the same quarter a year earlier",
+      "sfx": [
+       [
+        "pop",
+        [
+         "rev",
+         0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        "double"
+       ]
+      ],
+      "x": 170
+     },
+     {
       "k": "num",
       "y": 770,
       "at": [
@@ -866,6 +928,14 @@
      111.967
     ],
     [
+     "pop",
+     106.267
+    ],
+    [
+     "whoosh1",
+     109.077
+    ],
+    [
      "roll",
      111.767,
      112.667
@@ -881,17 +951,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 150,
-      "at": [
-       "next",
-       -0.4
-      ],
-      "text": "FORECAST FOR THE NEXT QUARTER",
-      "s": 30,
-      "x": 180
-     },
      {
       "k": "num",
       "y": 190,
@@ -1013,14 +1072,6 @@
       "at": 0.1
      },
      {
-      "k": "m",
-      "y": 490,
-      "at": "jones",
-      "text": "HARVEY JONES, CHAIRMAN, TELLS ANALYSTS",
-      "s": 26,
-      "x": 190
-     },
-     {
       "k": "chain",
       "y": 540,
       "w": 1560,
@@ -1098,17 +1149,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "jensen2",
-      "y": 130,
-      "w": 540,
-      "h": 720,
-      "x": 160,
-      "credit": "Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
-      "pos": "50% 22%",
-      "at": 0.1
-     },
-     {
       "k": "bubble",
       "y": 180,
       "w": 1020,
@@ -1157,10 +1197,6 @@
    ],
    "snd": [
     [
-     "paper",
-     147.577
-    ],
-    [
      "msg",
      148.537
     ]
@@ -1183,23 +1219,7 @@
       "dur": 1.3,
       "unit": "",
       "s": 170,
-      "x": 170
-     },
-     {
-      "k": "photo",
-      "src": "trump",
-      "y": 130,
-      "w": 440,
-      "h": 550,
-      "x": 1300,
-      "credit": "Photo: Daniel Torok (official portrait) \u00b7 public domain \u00b7 Wikimedia Commons",
-      "cap": "The President (official portrait)",
-      "capS": 22,
-      "credW": 580,
-      "at": [
-       "pres",
-       -0.3
-      ]
+      "x": 550
      },
      {
       "k": "t",
@@ -1207,7 +1227,7 @@
       "at": "mind",
       "text": "says he certainly [[wouldn't mind]]",
       "s": 46,
-      "x": 180
+      "x": 560
      },
      {
       "k": "t",
@@ -1216,7 +1236,7 @@
       "text": "and, in a separate post, floats a replacement: Tim Cook",
       "s": 40,
       "c": "sub",
-      "x": 180
+      "x": 560
      }
     ],
     "seed": 168
@@ -1245,10 +1265,6 @@
     [
      "land",
      158.037
-    ],
-    [
-     "paper",
-     159.517
     ]
    ]
   },
@@ -1296,7 +1312,7 @@
       "w": 700,
       "h": 372,
       "x": 1100,
-      "credit": "Photo: Martin Falbisoner \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The U.S. Capitol",
       "capS": 22,
       "at": 0.2
@@ -1553,27 +1569,62 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 250,
+      "k": "t",
+      "y": 196,
       "at": 0.2,
-      "text": "NVIDIA'S MARKET VALUE \u00b7 SINCE THE RESIGNATION",
+      "text": "one block: $10 billion",
       "s": 30,
-      "cx": true
+      "c": "dim",
+      "x": 134
+     },
+     {
+      "k": "zcrumble",
+      "y": 260,
+      "n": 41,
+      "at": [
+       "gone",
+       0.3
+      ],
+      "sfx": [
+       [
+        "ticks",
+        [
+         "gone",
+         0.3
+        ],
+        10,
+        0.12
+       ]
+      ],
+      "x": 130
      },
      {
       "k": "num",
-      "y": 310,
+      "y": 290,
       "at": [
        "gone",
        -0.3
       ],
       "to": 410,
       "unit": "B",
-      "s": 380,
+      "s": 230,
       "pre": "\u2212$",
       "uc": "red",
       "dur": 1.2,
-      "cx": true
+      "x": 1030
+     },
+     {
+      "k": "t",
+      "y": 590,
+      "at": [
+       "gone",
+       0.6
+      ],
+      "text": "of market value, since the resignation",
+      "s": 40,
+      "c": "sub",
+      "w": 700,
+      "x": 1040
      }
     ],
     "seed": 171,
@@ -1591,6 +1642,12 @@
     "p11_27"
    ],
    "snd": [
+    [
+     "ticks",
+     209.51,
+     10,
+     0.12
+    ],
     [
      "roll",
      208.91,
@@ -1858,17 +1915,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "jensen1",
-      "y": 120,
-      "w": 540,
-      "h": 720,
-      "x": 150,
-      "credit": "Photo: Anderseidesvik \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "pos": "40% 20%",
-      "at": 0.1
-     },
-     {
       "k": "hud",
       "y": 200,
       "at": "thirty",
@@ -1876,7 +1922,7 @@
       "value": "30",
       "unit": "DAYS",
       "s": 230,
-      "x": 800
+      "x": 530
      },
      {
       "k": "t",
@@ -1885,7 +1931,7 @@
       "text": "He was wrong about the company.",
       "s": 54,
       "wt": 700,
-      "x": 810
+      "x": 540
      },
      {
       "k": "t",
@@ -1894,7 +1940,7 @@
       "text": "It never did run out of money.",
       "s": 46,
       "c": "sub",
-      "x": 810
+      "x": 540
      }
     ],
     "seed": 174
@@ -1917,10 +1963,6 @@
     "p11_34"
    ],
    "snd": [
-    [
-     "paper",
-     243.22
-    ],
     [
      "ui",
      247.44
@@ -1945,19 +1987,7 @@
       "unit": "DAYS",
       "s": 300,
       "c": "red",
-      "x": 260
-     },
-     {
-      "k": "photo",
-      "src": "nv_hq",
-      "y": 310,
-      "w": 560,
-      "h": 374,
-      "x": 1240,
-      "credit": "Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "Nvidia without him",
-      "capS": 26,
-      "at": "same"
+      "x": 500
      },
      {
       "k": "t",
@@ -1966,7 +1996,7 @@
       "text": "Nobody knows yet.",
       "s": 64,
       "wt": 700,
-      "x": 270
+      "x": 510
      }
     ],
     "seed": 175
@@ -1997,10 +2027,6 @@
     [
      "land",
      258.98
-    ],
-    [
-     "paper",
-     260.94
     ]
    ]
   },
@@ -2020,8 +2046,8 @@
        {
         "at": "sub",
         "prompt": "nvidia:~$",
-        "text": "subscribe",
-        "typed": 0.6
+        "text": "subscribe --channel \"Tycoon Media\"",
+        "typed": 1.0
        },
        {
         "at": [
@@ -2055,8 +2081,8 @@
     [
      "type",
      268.6,
-     0.6,
-     4
+     1.0,
+     18
     ],
     [
      "type",

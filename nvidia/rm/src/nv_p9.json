@@ -126,17 +126,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "riva128",
-      "y": 170,
-      "w": 560,
-      "h": 560,
-      "x": 140,
-      "credit": "Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "The chip it needs built: RIVA 128",
-      "at": 0.1
-     },
-     {
       "k": "t",
       "y": 190,
       "at": "y97",
@@ -187,10 +176,6 @@
    ],
    "snd": [
     [
-     "paper",
-     19.264
-    ],
-    [
      "ticks",
      25.654,
      8,
@@ -206,12 +191,16 @@
      {
       "k": "photo",
       "src": "tsmc",
-      "y": 110,
-      "w": 1040,
-      "h": 694,
-      "x": 140,
-      "credit": "Photo: 4300streetcar \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "y": 170,
+      "w": 760,
+      "h": 500,
+      "x": 1040,
+      "credit": "",
       "cap": "A TSMC fab, Taiwan",
+      "out": [
+       "sj",
+       -0.5
+      ],
       "at": [
        "taiwan",
        -0.3
@@ -219,40 +208,92 @@
      },
      {
       "k": "logo",
-      "y": 130,
+      "y": 110,
       "name": "tsmc",
-      "h": 220,
+      "h": 170,
       "at": "tsmc",
-      "x": 1262
-     },
-     {
-      "k": "m",
-      "y": 380,
-      "at": "tsmc",
-      "text": "TAIWAN SEMICONDUCTOR\nMANUFACTURING COMPANY",
-      "s": 24,
-      "x": 1266
-     },
-     {
-      "k": "phone",
-      "y": 560,
-      "at": "sj",
-      "s": 0.9,
-      "from": "Nvidia",
-      "to": "TSMC's San Jose office",
-      "x": 1260
+      "x": 120
      },
      {
       "k": "t",
-      "y": 870,
+      "y": 250,
       "at": "nobody",
       "text": "no reply",
-      "s": 40,
+      "s": 84,
+      "wt": 800,
       "c": "red",
-      "x": 1270
+      "cx": true
      }
     ],
-    "seed": 129
+    "seed": 129,
+    "map": {
+     "keys": [
+      [
+       0,
+       690,
+       500,
+       3.0
+      ],
+      [
+       [
+        "sj",
+        -0.5
+       ],
+       690,
+       500,
+       3.3
+      ],
+      [
+       [
+        "sj",
+        0.9
+       ],
+       960,
+       455,
+       1.32
+      ],
+      [
+       60,
+       960,
+       450,
+       1.4
+      ]
+     ],
+     "hl": {
+      "Taiwan": "taiwan"
+     },
+     "pins": [
+      {
+       "p": "hsinchu",
+       "at": "tsmc",
+       "label": "Hsinchu, Taiwan",
+       "sub": "TSMC",
+       "side": "left"
+      },
+      {
+       "p": "sanjose",
+       "at": [
+        "sj",
+        0.9
+       ],
+       "label": "San Jose",
+       "sub": "TSMC's American office"
+      }
+     ],
+     "routes": [
+      {
+       "a": "sanjose",
+       "b": "hsinchu",
+       "at": [
+        "sj",
+        1.1
+       ],
+       "d": 1.2,
+       "dash": true,
+       "c": "sub"
+      }
+     ]
+    }
    },
    "start": 31.294,
    "dur": 12.18,
@@ -282,7 +323,15 @@
     ],
     [
      "ui",
-     40.464
+     36.814
+    ],
+    [
+     "ui",
+     41.364
+    ],
+    [
+     "whoosh1",
+     41.564
     ]
    ]
   },
@@ -450,49 +499,50 @@
     "els": [
      {
       "k": "avatar",
-      "y": 220,
+      "y": 200,
       "w": 420,
       "at": "meet",
       "photo": "jensen1_av",
       "name": "Jensen Huang",
-      "size": 220,
-      "x": 160
+      "size": 230,
+      "x": 140
      },
      {
       "k": "avatar",
-      "y": 220,
+      "y": 200,
       "w": 420,
       "at": "meet",
       "name": "Morris Chang",
       "role": "founder of TSMC",
-      "size": 220,
-      "ini": "MC",
-      "x": 600
+      "size": 230,
+      "photo": "p_chang",
+      "x": 580
      },
      {
       "k": "t",
-      "y": 640,
+      "y": 650,
       "at": "save",
-      "text": "\"This chip will save Nvidia, and make it one of your major customers\"",
-      "s": 38,
+      "text": "Huang: this chip will save Nvidia, and make it one of TSMC's major customers",
+      "s": 40,
       "c": "sub",
-      "w": 840,
-      "x": 170
+      "w": 860,
+      "x": 150
      },
      {
-      "k": "m",
-      "y": 240,
+      "k": "t",
+      "y": 190,
       "at": [
        "fifty",
        -0.4
       ],
-      "text": "A MAJOR TSMC CUSTOMER, THEN",
-      "s": 30,
+      "text": "a major TSMC customer, back then:",
+      "s": 36,
+      "c": "sub",
       "x": 1150
      },
      {
       "k": "num",
-      "y": 290,
+      "y": 250,
       "at": [
        "fifty",
        -0.3
@@ -505,7 +555,7 @@
      },
      {
       "k": "t",
-      "y": 560,
+      "y": 525,
       "at": [
        "fifty",
        0.5
@@ -715,31 +765,29 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "taipei",
-      "y": 110,
-      "w": 760,
-      "h": 500,
-      "x": 140,
-      "credit": "Photo: Debjyoti Bardhan \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
-      "cap": "Taiwan: where he was born, where the chips are made",
-      "at": 0.1
+      "k": "t",
+      "y": 130,
+      "at": [
+       "boy",
+       0.5
+      ],
+      "text": "the boy who left at [[five]]",
+      "s": 46,
+      "c": "sub",
+      "cx": true
      },
      {
-      "k": "photo",
-      "src": "jensen2",
-      "y": 110,
-      "w": 380,
-      "h": 500,
-      "x": 980,
-      "credit": "Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
-      "pos": "50% 22%",
-      "at": "boy"
+      "k": "t",
+      "y": 690,
+      "at": "dep",
+      "text": "the chips, from [[Taiwan]]",
+      "s": 46,
+      "cx": true
      },
      {
       "k": "shot",
       "src": "k10_taiwan",
-      "y": 760,
+      "y": 810,
       "w": 1640,
       "x": 140,
       "hl": [
@@ -761,7 +809,69 @@
       ]
      }
     ],
-    "seed": 134
+    "seed": 134,
+    "map": {
+     "keys": [
+      [
+       0,
+       960,
+       430,
+       1.32
+      ],
+      [
+       60,
+       960,
+       426,
+       1.42
+      ]
+     ],
+     "hl": {
+      "Taiwan": "boy"
+     },
+     "pins": [
+      {
+       "p": "taipei",
+       "at": "boy",
+       "label": "Taipei",
+       "sub": "born 1963",
+       "side": "left"
+      },
+      {
+       "p": "santaclara",
+       "at": [
+        "boy",
+        1.4
+       ],
+       "label": "Santa Clara",
+       "sub": "Nvidia"
+      }
+     ],
+     "routes": [
+      {
+       "a": "taipei",
+       "b": "santaclara",
+       "at": [
+        "boy",
+        0.2
+       ],
+       "d": 1.4,
+       "lift": 0.2,
+       "c": "sub"
+      },
+      {
+       "a": "hsinchu",
+       "b": "santaclara",
+       "at": [
+        "dep",
+        -0.3
+       ],
+       "d": 1.2,
+       "lift": -0.2,
+       "pulse": 4,
+       "pv": 0.25
+      }
+     ]
+    }
    },
    "start": 106.433,
    "dur": 16.59,
@@ -783,19 +893,27 @@
    "snd": [
     [
      "paper",
-     106.433
-    ],
-    [
-     "paper",
-     107.643
-    ],
-    [
-     "paper",
      113.793
     ],
     [
      "mark",
      118.223
+    ],
+    [
+     "ui",
+     107.893
+    ],
+    [
+     "ui",
+     109.293
+    ],
+    [
+     "whoosh1",
+     108.093
+    ],
+    [
+     "whoosh1",
+     109.883
     ]
    ]
   },
@@ -868,7 +986,7 @@
       "w": 600,
       "h": 450,
       "x": 1200,
-      "credit": "Photo: Hunter Trick \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "TSMC's site in Phoenix, Arizona",
       "capS": 24,
       "at": [
@@ -945,78 +1063,108 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "tsmc_az",
-      "y": 150,
-      "w": 700,
-      "h": 525,
-      "x": 130,
-      "credit": "Photo: Hunter Trick \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "zoom": [
-       1.0,
-       1.08
-      ],
-      "at": -1
-     },
-     {
-      "k": "m",
-      "y": 170,
+      "k": "t",
+      "y": 110,
       "at": [
        "az",
        -0.4
       ],
-      "text": "TSMC'S ARIZONA SITE, EVENTUALLY",
-      "s": 30,
-      "x": 930
+      "text": "TSMC's Arizona site, eventually",
+      "s": 40,
+      "c": "sub",
+      "x": 130
      },
      {
       "k": "num",
-      "y": 210,
+      "y": 160,
       "at": [
        "az",
        -0.3
       ],
       "to": 165,
       "unit": "B",
-      "s": 230,
+      "s": 220,
       "dur": 1.0,
-      "x": 920
+      "x": 120
+     },
+     {
+      "k": "zfabs",
+      "y": 0,
+      "base": 640,
+      "n": 6,
+      "at": [
+       "six",
+       -0.3
+      ],
+      "sfx": [
+       [
+        "ticks",
+        [
+         "six",
+         -0.3
+        ],
+        6,
+        0.2
+       ]
+      ],
+      "x": 140
      },
      {
       "k": "t",
-      "y": 450,
-      "at": "six",
-      "text": "six factories",
-      "s": 40,
-      "c": "sub",
-      "x": 934
-     },
-     {
-      "k": "m",
-      "y": 590,
+      "y": 730,
       "at": [
        "nv",
        -0.4
       ],
-      "text": "NVIDIA'S PLEDGE FOR U.S. AI INFRASTRUCTURE",
-      "s": 30,
-      "x": 930
+      "text": "Nvidia's pledge for AI infrastructure in the United States",
+      "s": 40,
+      "c": "sub",
+      "x": 130
      },
      {
       "k": "num",
-      "y": 630,
+      "y": 780,
       "at": [
        "nv",
        -0.3
       ],
       "to": 500,
       "unit": "B",
-      "s": 230,
+      "s": 190,
       "dur": 1.1,
-      "x": 920
+      "x": 120
      }
     ],
     "seed": 136,
+    "map": {
+     "states": true,
+     "keys": [
+      [
+       0,
+       1225,
+       480,
+       3.0
+      ],
+      [
+       60,
+       1225,
+       480,
+       3.2
+      ]
+     ],
+     "hl": {
+      "United States of America": 0
+     },
+     "pins": [
+      {
+       "p": "phoenix",
+       "at": 0.3,
+       "label": "Phoenix, Arizona",
+       "sub": "TSMC's site"
+      }
+     ],
+     "routes": []
+    },
     "src": "Source: Arizona Technology Council, 23 October 2025."
    },
    "start": 141.083,
@@ -1046,6 +1194,12 @@
      144.973
     ],
     [
+     "ticks",
+     147.143,
+     6,
+     0.2
+    ],
+    [
      "roll",
      149.803,
      150.903
@@ -1053,6 +1207,10 @@
     [
      "land",
      150.903
+    ],
+    [
+     "ui",
+     141.383
     ]
    ]
   },

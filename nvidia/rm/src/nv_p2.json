@@ -28,7 +28,7 @@
       "w": 800,
       "h": 600,
       "x": 140,
-      "credit": "Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The NV1, on a Diamond Edge 3D card",
       "at": 0.1
      },
@@ -193,7 +193,7 @@
       "w": 380,
       "h": 380,
       "x": 770,
-      "credit": "Photo: FritzchensFritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The NV1 chip itself",
       "capS": 24,
       "at": 0.1
@@ -262,14 +262,6 @@
       "h": 100,
       "at": "ms",
       "x": 180
-     },
-     {
-      "k": "m",
-      "y": 620,
-      "at": "d3d",
-      "text": "DIRECT3D\nITS GRAPHICS STANDARD\nFOR WINDOWS",
-      "s": 28,
-      "x": 186
      },
      {
       "k": "shapes",
@@ -395,18 +387,15 @@
       "at": 0.1
      },
      {
-      "k": "photo",
-      "src": "nv1_card",
-      "y": 500,
-      "w": 640,
-      "h": 440,
-      "x": 640,
-      "credit": "Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
-      "zoom": [
-       1.0,
-       1.07
-      ],
-      "at": -1
+      "k": "t",
+      "y": 560,
+      "at": 0.2,
+      "text": "NV1",
+      "s": 270,
+      "wt": 900,
+      "st": 118,
+      "c": "sub",
+      "cx": true
      },
      {
       "k": "bar",
@@ -456,7 +445,7 @@
       "w": 700,
       "h": 515,
       "x": 140,
-      "credit": "Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The Sega Dreamcast",
       "at": [
        "sega",
@@ -568,77 +557,59 @@
    "props": {
     "els": [
      {
+      "k": "zlifeline",
+      "y": 440,
+      "go": [
+       "five",
+       -0.5
+      ],
+      "back": "later",
+      "land": [
+       "fifteen",
+       -0.3
+      ],
+      "x0": 870,
+      "x1": 1330,
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "five",
+         -0.5
+        ]
+       ],
+       [
+        "whoosh1",
+        "later"
+       ],
+       [
+        "land",
+        [
+         "fifteen",
+         0.6
+        ]
+       ]
+      ],
+      "x": 0
+     },
+     {
       "k": "avatar",
-      "y": 300,
-      "w": 620,
+      "y": 230,
+      "w": 560,
       "at": "pres",
       "name": "Shoichiro Irimajiri",
       "role": "President of Sega",
-      "size": 220,
-      "ini": "SI",
-      "x": 170
+      "size": 250,
+      "photo": "p_irimajiri",
+      "x": 110
      },
      {
       "k": "logo",
-      "y": 660,
+      "y": 720,
       "name": "sega",
-      "h": 80,
+      "h": 84,
       "at": "pres",
-      "x": 395
-     },
-     {
-      "k": "m",
-      "y": 300,
-      "at": [
-       "five",
-       -0.4
-      ],
-      "text": "SEGA INVESTS IN NVIDIA",
-      "s": 30,
-      "out": [
-       "later",
-       -0.1
-      ],
-      "x": 1010
-     },
-     {
-      "k": "m",
-      "y": 300,
-      "at": "later",
-      "text": "SEGA LATER SELLS THE STAKE FOR",
-      "s": 30,
-      "x": 1010
-     },
-     {
-      "k": "num",
-      "y": 360,
-      "at": [
-       "five",
-       -0.3
-      ],
-      "to": 5,
-      "unit": "M",
-      "s": 300,
-      "dur": 1.0,
-      "out": [
-       "fifteen",
-       -0.35
-      ],
-      "x": 1000
-     },
-     {
-      "k": "num",
-      "y": 360,
-      "at": [
-       "fifteen",
-       -0.3
-      ],
-      "to": 15,
-      "unit": "M",
-      "s": 300,
-      "dur": 1.0,
-      "from": 5,
-      "x": 1000
+      "x": 330
      }
     ],
     "seed": 23
@@ -662,30 +633,24 @@
    ],
    "snd": [
     [
+     "whoosh1",
+     59.069
+    ],
+    [
+     "whoosh1",
+     63.149
+    ],
+    [
+     "land",
+     65.079
+    ],
+    [
      "pop",
      54.959
     ],
     [
      "pop",
      54.959
-    ],
-    [
-     "roll",
-     59.269,
-     60.269
-    ],
-    [
-     "land",
-     60.269
-    ],
-    [
-     "roll",
-     64.179,
-     65.179
-    ],
-    [
-     "land",
-     65.179
     ]
    ]
   },
@@ -694,14 +659,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 150,
-      "at": 0.2,
-      "text": "NVIDIA \u00b7 1996 \u00b7 HEADCOUNT",
-      "s": 30,
-      "x": 330
-     },
      {
       "k": "people",
       "y": 210,
@@ -884,16 +841,6 @@
       "text": "\u2192 [[one last chip]]",
       "s": 40,
       "x": 590
-     },
-     {
-      "k": "photo",
-      "src": "riva128",
-      "y": 640,
-      "w": 330,
-      "h": 330,
-      "x": 1240,
-      "credit": "Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "at": "last"
      }
     ],
     "seed": 25
@@ -915,10 +862,6 @@
     [
      "ui",
      77.199
-    ],
-    [
-     "paper",
-     81.529
     ]
    ]
   },
@@ -934,7 +877,7 @@
       "w": 760,
       "h": 540,
       "x": 120,
-      "credit": "Photo: Timothy Borkowski \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "A RIVA 128 card (Diamond Viper V330)",
       "at": 0.1
      },
@@ -1039,49 +982,52 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "riva128",
-      "y": 210,
-      "w": 600,
-      "h": 600,
-      "x": 150,
-      "credit": "Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "zoom": [
-       1.0,
-       1.08
+      "k": "zcrates",
+      "y": 200,
+      "at": [
+       "mil",
+       -0.7
       ],
-      "at": -1
-     },
-     {
-      "k": "m",
-      "y": 290,
-      "at": 0.2,
-      "text": "RIVA 128 \u00b7 UNITS SOLD",
-      "s": 30,
-      "x": 860
+      "months": "four",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "mil",
+         -0.7
+        ],
+        10,
+        0.1
+       ],
+       [
+        "paper",
+        "four"
+       ]
+      ],
+      "x": 380
      },
      {
       "k": "num",
-      "y": 340,
+      "y": 230,
       "at": [
        "mil",
        -0.3
       ],
       "to": 1,
       "unit": "M",
-      "s": 380,
+      "s": 300,
       "pre": "",
       "dur": 0.9,
-      "x": 850
+      "x": 1040
      },
      {
       "k": "t",
-      "y": 760,
-      "at": "four",
-      "text": "in [[four months]]",
-      "s": 60,
+      "y": 540,
+      "at": "mil",
+      "text": "units",
+      "s": 50,
       "c": "sub",
-      "x": 860
+      "x": 1052
      }
     ],
     "seed": 27
@@ -1100,6 +1046,16 @@
    ],
    "snd": [
     [
+     "ticks",
+     93.534,
+     10,
+     0.1
+    ],
+    [
+     "paper",
+     95.394
+    ],
+    [
      "roll",
      93.934,
      94.834
@@ -1116,46 +1072,40 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "jensen2",
-      "y": 140,
-      "w": 540,
-      "h": 720,
-      "x": 140,
-      "credit": "Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
-      "pos": "50% 22%",
-      "at": 0.1
-     },
-     {
-      "k": "m",
-      "y": 200,
-      "at": "survives",
-      "text": "1997 \u00b7 THE COMPANY SURVIVES",
-      "s": 30,
-      "out": [
+      "k": "zyears",
+      "y": 600,
+      "at": [
        "decades",
-       -0.2
+       -0.3
       ],
-      "x": 780
-     },
-     {
-      "k": "m",
-      "y": 200,
-      "at": "decades",
-      "text": "FOR THE NEXT THREE DECADES",
-      "s": 30,
-      "x": 780
+      "d": 5.0,
+      "s": 320,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "decades",
+         -0.3
+        ],
+        14,
+        0.3
+       ]
+      ],
+      "from": 1997,
+      "to": 2025,
+      "x": 520
      },
      {
       "k": "quote",
       "text": "Our company is thirty days from going out of business.",
       "who": "Jensen Huang",
       "at": "line",
-      "x": 780,
-      "y": 280,
-      "w": 1000,
-      "s": 84,
-      "where": "Nvidia's unofficial motto"
+      "x": 260,
+      "y": 170,
+      "w": 1400,
+      "s": 96,
+      "where": "Nvidia's unofficial motto",
+      "photo": "jensen2_av"
      }
     ],
     "seed": 28
@@ -1178,8 +1128,10 @@
    ],
    "snd": [
     [
-     "paper",
-     97.094
+     "ticks",
+     102.554,
+     14,
+     0.3
     ],
     [
      "msg",
@@ -1241,7 +1193,7 @@
       "w": 470,
       "h": 730,
       "x": 1280,
-      "credit": "Photo: ajay_suresh \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "Nasdaq, Times Square",
       "capS": 26,
       "at": [
@@ -1295,7 +1247,7 @@
      {
       "k": "shot",
       "src": "pr_gf256",
-      "y": 80,
+      "y": 70,
       "w": 1560,
       "x": 180,
       "hl": [
@@ -1327,11 +1279,11 @@
      {
       "k": "photo",
       "src": "gf256",
-      "y": 450,
-      "w": 840,
+      "y": 440,
+      "w": 860,
       "h": 500,
-      "x": 160,
-      "credit": "Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "x": 140,
+      "credit": "",
       "cap": "A GeForce 256 card",
       "at": [
        "gf",
@@ -1339,26 +1291,27 @@
       ]
      },
      {
-      "k": "shot",
-      "src": "nv_tl_1999",
-      "y": 440,
-      "w": 430,
-      "x": 1200,
-      "hl": [
-       {
-        "b": [
-         60,
-         754,
-         241,
-         40
-        ],
-        "at": [
-         "gpu",
-         0.3
-        ]
-       }
+      "k": "zacronym",
+      "y": 450,
+      "at": "gpu",
+      "open": "unit",
+      "words": [
+       "Graphics",
+       "Processing",
+       "Unit"
       ],
-      "at": "gpu"
+      "s": 150,
+      "sfx": [
+       [
+        "pop",
+        "gpu"
+       ],
+       [
+        "whoosh1",
+        "unit"
+       ]
+      ],
+      "x": 1130
      }
     ],
     "seed": 30
@@ -1395,12 +1348,12 @@
      117.534
     ],
     [
-     "paper",
-     122.084
+     "pop",
+     122.384
     ],
     [
-     "mark",
-     122.684
+     "whoosh1",
+     124.174
     ]
    ]
   },
@@ -1416,7 +1369,7 @@
       "w": 1000,
       "h": 460,
       "x": 130,
-      "credit": "Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The first Xbox",
       "bg": "#ffffff",
       "at": 0.1
@@ -1446,17 +1399,6 @@
        }
       ],
       "x": 1200
-     },
-     {
-      "k": "m",
-      "y": 690,
-      "at": [
-       "two",
-       -0.4
-      ],
-      "text": "ADVANCE PAID TO NVIDIA",
-      "s": 30,
-      "x": 140
      },
      {
       "k": "num",
@@ -1519,28 +1461,43 @@
      {
       "k": "photo",
       "src": "voodoo",
-      "y": 330,
-      "w": 1400,
+      "y": 270,
+      "w": 1260,
       "h": 600,
-      "x": 260,
-      "credit": "Photo: Austriacus \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "x": 330,
+      "credit": "",
       "cap": "A 3dfx Voodoo 5 card",
       "at": 0.1
      },
      {
-      "k": "m",
-      "y": 110,
-      "at": "dec",
-      "text": "DECEMBER 2000 \u00b7 NVIDIA AGREES TO BUY THE ASSETS OF",
-      "s": 30,
-      "cx": true
+      "k": "zframe",
+      "y": 245,
+      "w": 1320,
+      "h": 710,
+      "at": "buy",
+      "d": 1.2,
+      "tab": "Nvidia \u00b7 December 2000",
+      "sfx": [
+       [
+        "whoosh1",
+        "buy"
+       ],
+       [
+        "land",
+        [
+         "buy",
+         1.2
+        ]
+       ]
+      ],
+      "x": 300
      },
      {
       "k": "t",
-      "y": 150,
+      "y": 30,
       "at": "dfx",
       "text": "3dfx",
-      "s": 150,
+      "s": 120,
       "wt": 900,
       "st": 115,
       "c": "sub",
@@ -1566,6 +1523,14 @@
     [
      "paper",
      135.884
+    ],
+    [
+     "whoosh1",
+     137.904
+    ],
+    [
+     "land",
+     139.104
     ]
    ]
   },
@@ -1642,7 +1607,7 @@
       "w": 1200,
       "h": 520,
       "x": 360,
-      "credit": "Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "PlayStation 3",
       "at": [
        "sony",

@@ -24,11 +24,11 @@
      {
       "k": "photo",
       "src": "mining",
-      "y": 120,
-      "w": 940,
-      "h": 700,
-      "x": 140,
-      "credit": "Photo: Jasper Reichardt \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "y": 130,
+      "w": 900,
+      "h": 680,
+      "x": 110,
+      "credit": "",
       "cap": "A home crypto-mining rig, built from gaming cards",
       "at": [
        "mine",
@@ -37,34 +37,34 @@
      },
      {
       "k": "t",
-      "y": 240,
+      "y": 170,
       "at": "mine",
       "text": "Mining [[cryptocurrency]]",
       "s": 62,
       "wt": 750,
-      "w": 640,
-      "x": 1160
+      "w": 700,
+      "x": 1110
      },
      {
-      "k": "m",
-      "y": 420,
+      "k": "zshelf",
+      "y": 330,
       "at": [
-       "mine",
-       0.5
+       "climb",
+       -0.3
       ],
-      "text": "MANY SMALL SUMS, ALL AT ONCE",
-      "s": 26,
-      "x": 1164
-     },
-     {
-      "k": "t",
-      "y": 560,
-      "at": "buy",
-      "text": "Miners start buying up Nvidia gaming cards",
-      "s": 44,
-      "c": "sub",
-      "w": 600,
-      "x": 1160
+      "buy": "buy",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "buy",
+         0.3
+        ],
+        12,
+        0.18
+       ]
+      ],
+      "x": 1124
      }
     ],
     "seed": 70
@@ -90,6 +90,12 @@
     [
      "paper",
      13.84
+    ],
+    [
+     "ticks",
+     19.308,
+     12,
+     0.18
     ]
    ]
   },
@@ -219,18 +225,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "mining",
-      "y": 110,
-      "w": 560,
-      "h": 400,
-      "x": 140,
-      "credit": "Photo: Jasper Reichardt \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "The miners stop buying",
-      "capS": 26,
-      "at": -1
-     },
-     {
       "k": "cal",
       "y": 640,
       "w": 400,
@@ -337,8 +331,8 @@
       "k": "shot",
       "src": "fortune_crypto",
       "y": 70,
-      "w": 1160,
-      "x": 120,
+      "w": 1040,
+      "x": 110,
       "hl": [],
       "cap": "Fortune, 15 November 2018",
       "at": 0.1
@@ -348,15 +342,15 @@
       "text": "The crypto hangover lasted longer than we expected.",
       "who": "Jensen Huang",
       "at": "crypto",
-      "x": 140,
+      "x": 130,
       "y": 640,
-      "w": 1040,
+      "w": 1000,
       "s": 52,
       "photo": "jensen1_av"
      },
      {
       "k": "num",
-      "y": 200,
+      "y": 90,
       "at": [
        "nineteen",
        -0.2
@@ -367,11 +361,11 @@
       "pre": "\u2212",
       "uc": "red",
       "dur": 0.8,
-      "x": 1340
+      "x": 1270
      },
      {
       "k": "t",
-      "y": 380,
+      "y": 270,
       "at": [
        "nineteen",
        0.5
@@ -379,17 +373,42 @@
       "text": "in one day",
       "s": 40,
       "c": "sub",
-      "x": 1350
+      "x": 1280
      },
      {
       "k": "t",
-      "y": 560,
-      "at": "worst",
-      "text": "that quarter: the worst performer in the S&P 500",
-      "s": 36,
+      "y": 372,
+      "at": [
+       "worst",
+       -0.6
+      ],
+      "text": "the S&P 500, that quarter",
+      "s": 32,
       "c": "sub",
-      "w": 440,
-      "x": 1350
+      "x": 1280
+     },
+     {
+      "k": "zlast",
+      "y": 430,
+      "at": [
+       "worst",
+       -0.6
+      ],
+      "drop": "worst",
+      "sfx": [
+       [
+        "whoosh1",
+        "worst"
+       ],
+       [
+        "thud",
+        [
+         "worst",
+         1.4
+        ]
+       ]
+      ],
+      "x": 1280
      }
     ],
     "seed": 73
@@ -428,6 +447,14 @@
     [
      "land",
      51.213
+    ],
+    [
+     "whoosh1",
+     54.243
+    ],
+    [
+     "thud",
+     55.643
     ]
    ]
   },
@@ -439,8 +466,8 @@
      {
       "k": "shot",
       "src": "sec_crypto",
-      "y": 70,
-      "w": 1150,
+      "y": 50,
+      "w": 1100,
       "x": 120,
       "hl": [
        {
@@ -467,6 +494,38 @@
       ],
       "cap": "U.S. Securities and Exchange Commission, 6 May 2022",
       "at": 0.1
+     },
+     {
+      "k": "zhidden",
+      "y": 800,
+      "w": 1000,
+      "at": [
+       "failed",
+       0.6
+      ],
+      "reveal": [
+       "failed",
+       1.8
+      ],
+      "l0": "gaming revenue",
+      "l1": "from crypto miners: how much, investors were not told",
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "failed",
+         0.6
+        ]
+       ],
+       [
+        "ui",
+        [
+         "failed",
+         1.8
+        ]
+       ]
+      ],
+      "x": 130
      },
      {
       "k": "num",
@@ -523,6 +582,14 @@
      62.053
     ],
     [
+     "whoosh1",
+     62.153
+    ],
+    [
+     "ui",
+     63.353
+    ],
+    [
      "roll",
      67.013,
      68.013
@@ -541,7 +608,7 @@
      {
       "k": "shot",
       "src": "pr_arm_head",
-      "y": 90,
+      "y": 70,
       "w": 1500,
       "x": 210,
       "hl": [
@@ -562,51 +629,72 @@
       ]
      },
      {
-      "k": "shot",
-      "src": "pr_arm_para",
-      "y": 330,
-      "w": 1500,
-      "x": 210,
-      "hl": [
+      "k": "ztower",
+      "y": 0,
+      "base": 930,
+      "h": 520,
+      "bw": 210,
+      "max": 40,
+      "items": [
        {
-        "b": [
-         1062,
-         18,
-         352,
-         30
-        ],
+        "v": 6.9,
+        "val": "$6.9B",
+        "label": "Mellanox, 2019",
         "at": [
          "arm",
-         0.3
-        ]
+         -0.3
+        ],
+        "dim": true,
+        "d": 0.6
        },
        {
-        "b": [
-         887,
-         57,
-         114,
-         30
-        ],
+        "v": 40,
+        "val": "$40B",
+        "label": "Arm, 2020",
         "at": [
          "forty",
-         0.3
-        ]
+         -0.3
+        ],
+        "d": 1.2
        }
       ],
-      "at": "arm"
+      "sfx": [
+       [
+        "tick",
+        [
+         "arm",
+         -0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "forty",
+         -0.3
+        ]
+       ],
+       [
+        "land",
+        [
+         "forty",
+         0.9
+        ]
+       ]
+      ],
+      "x": 260
      },
      {
       "k": "num",
-      "y": 560,
+      "y": 430,
       "at": [
        "forty",
        -0.3
       ],
       "to": 40,
       "unit": "B",
-      "s": 330,
+      "s": 290,
       "dur": 1.1,
-      "cx": true
+      "x": 1010
      }
     ],
     "seed": 75
@@ -634,16 +722,16 @@
      80.398
     ],
     [
-     "paper",
+     "tick",
      79.268
     ],
     [
-     "mark",
-     79.868
+     "whoosh1",
+     80.098
     ],
     [
-     "mark",
-     80.698
+     "land",
+     81.298
     ],
     [
      "roll",
@@ -661,18 +749,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 250,
-      "at": "regs",
-      "text": "THE ARM DEAL \u00b7 INVESTIGATIONS OPENED",
-      "s": 30,
-      "out": [
-       "feb",
-       -0.5
-      ],
-      "cx": true
-     },
      {
       "k": "folders",
       "y": 320,
@@ -835,27 +911,6 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "gf256",
-      "y": 150,
-      "w": 600,
-      "h": 357,
-      "x": 1180,
-      "credit": "Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
-      "cap": "Gamers stop buying too",
-      "capS": 24,
-      "q": true,
-      "at": -1
-     },
-     {
-      "k": "m",
-      "y": 120,
-      "at": "aug",
-      "text": "NVIDIA \u00b7 GAMING REVENUE \u00b7 AUGUST 2022",
-      "s": 30,
-      "x": 160
-     },
-     {
       "k": "num",
       "y": 160,
       "at": "aug",
@@ -864,7 +919,7 @@
       "s": 170,
       "dec": 2,
       "dur": 0.8,
-      "x": 150
+      "x": 580
      },
      {
       "k": "drain",
@@ -877,7 +932,7 @@
       "to": 67,
       "delta": true,
       "c": "red",
-      "x": 160
+      "x": 590
      },
      {
       "k": "num",
@@ -892,7 +947,7 @@
       "dec": 2,
       "dur": 1.0,
       "uc": "red",
-      "x": 150
+      "x": 580
      },
      {
       "k": "t",
@@ -904,7 +959,7 @@
       "text": "of charges, mostly for chips it cannot sell",
       "s": 40,
       "c": "sub",
-      "x": 160
+      "x": 590
      }
     ],
     "seed": 77,
@@ -966,9 +1021,9 @@
      {
       "k": "shot",
       "src": "bis_head",
-      "y": 90,
-      "w": 1500,
-      "x": 210,
+      "y": 50,
+      "w": 1100,
+      "x": 410,
       "hl": [
        {
         "b": [
@@ -1008,31 +1063,73 @@
       ]
      },
      {
-      "k": "photo",
-      "src": "commerce",
-      "y": 470,
-      "w": 580,
-      "h": 425,
-      "x": 1180,
-      "credit": "Photo: APK \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "cap": "The Commerce Department, Washington",
-      "capS": 24,
+      "k": "zblock",
+      "y": 436,
       "at": [
        "blocks",
-       0.2
-      ]
+       0.7
+      ],
+      "label": "the most advanced AI chips: blocked",
+      "sfx": [
+       [
+        "thud",
+        [
+         "blocks",
+         0.7
+        ]
+       ]
+      ],
+      "x": 960
      },
      {
       "k": "t",
-      "y": 620,
+      "y": 900,
       "at": "remember",
       "text": "Remember that. [[It comes back.]]",
       "s": 60,
       "wt": 700,
-      "x": 210
+      "cx": true
      }
     ],
-    "seed": 78
+    "seed": 78,
+    "map": {
+     "keys": [
+      [
+       0,
+       945,
+       440,
+       1.3
+      ],
+      [
+       60,
+       945,
+       432,
+       1.4
+      ]
+     ],
+     "hl": {
+      "United States of America": {
+       "at": "oct"
+      },
+      "China": {
+       "at": "blocks",
+       "c": "red"
+      }
+     },
+     "pins": [],
+     "routes": [
+      {
+       "a": "sanjose",
+       "b": "beijing",
+       "at": [
+        "blocks",
+        -0.3
+       ],
+       "c": "red",
+       "d": 1.0
+      }
+     ]
+    }
    },
    "start": 112.302,
    "dur": 7.89,
@@ -1065,8 +1162,12 @@
      114.592
     ],
     [
-     "paper",
-     113.942
+     "thud",
+     114.692
+    ],
+    [
+     "whoosh1",
+     113.692
     ]
    ]
   },
@@ -1076,38 +1177,62 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 250,
+      "k": "zdrop",
+      "y": 0,
+      "base": 930,
+      "h": 640,
+      "w": 260,
       "at": "end",
-      "text": "NVIDIA'S MARKET VALUE \u00b7 END OF 2022",
-      "s": 30,
-      "cx": true
+      "drop": [
+       "half",
+       -0.4
+      ],
+      "to": 0.45,
+      "sfx": [
+       [
+        "power",
+        [
+         "half",
+         -0.4
+        ]
+       ]
+      ],
+      "x": 300
+     },
+     {
+      "k": "t",
+      "y": 240,
+      "at": "end",
+      "text": "the end of 2022",
+      "s": 46,
+      "c": "sub",
+      "x": 800
      },
      {
       "k": "num",
-      "y": 310,
+      "y": 300,
       "at": [
        "worth",
        -0.3
       ],
       "to": 359,
       "unit": "B",
-      "s": 380,
+      "s": 330,
       "dur": 1.2,
-      "cx": true
+      "x": 790
      },
      {
       "k": "t",
-      "y": 770,
+      "y": 720,
       "at": "half",
       "text": "more than [[half]] of its value gone since the peak",
-      "s": 48,
+      "s": 44,
       "c": "sub",
-      "cx": true
+      "x": 800
      }
     ],
     "seed": 79,
-    "src": "Source: Yahoo Finance, 30 December 2022."
+    "src": "Source: Yahoo Finance, 30 December 2022. The column is an illustration, not drawn to scale."
    },
    "start": 120.192,
    "dur": 8.895,
@@ -1123,6 +1248,10 @@
     "p5_15"
    ],
    "snd": [
+    [
+     "power",
+     125.832
+    ],
     [
      "roll",
      122.482,
@@ -1254,7 +1383,7 @@
       "w": 800,
       "h": 500,
       "x": 140,
-      "credit": "Photo: Coolcaesar \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "OpenAI's headquarters, San Francisco (today)",
       "capS": 26,
       "at": [

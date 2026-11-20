@@ -100,7 +100,7 @@
       "w": 420,
       "h": 300,
       "x": 1300,
-      "credit": "Photo: APK \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "at": [
        "sec",
        -0.2
@@ -458,7 +458,7 @@
      {
       "k": "shot",
       "src": "k8_h20",
-      "y": 90,
+      "y": 70,
       "w": 1500,
       "x": 210,
       "hl": [],
@@ -466,23 +466,50 @@
       "at": 0.1
      },
      {
-      "k": "num",
+      "k": "zcrated",
       "y": 560,
+      "at": [
+       "apr",
+       0.8
+      ],
+      "lic": "lic",
+      "label": "H20",
+      "stamp": "licence required",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "apr",
+         0.8
+        ],
+        8,
+        0.05
+       ],
+       [
+        "thud",
+        "lic"
+       ]
+      ],
+      "x": 190
+     },
+     {
+      "k": "num",
+      "y": 530,
       "at": [
        "charge",
        -0.3
       ],
       "to": 4.5,
       "unit": "B",
-      "s": 300,
+      "s": 260,
       "dec": 1,
       "uc": "red",
       "dur": 1.0,
-      "cx": true
+      "x": 1060
      },
      {
       "k": "t",
-      "y": 880,
+      "y": 830,
       "at": [
        "charge",
        0.6
@@ -490,7 +517,7 @@
       "text": "the charge Nvidia takes",
       "s": 40,
       "c": "sub",
-      "cx": true
+      "x": 1070
      }
     ],
     "seed": 141,
@@ -515,6 +542,16 @@
      45.344
     ],
     [
+     "ticks",
+     46.174,
+     8,
+     0.05
+    ],
+    [
+     "thud",
+     50.264
+    ],
+    [
      "roll",
      52.744,
      53.744
@@ -537,7 +574,7 @@
       "w": 720,
       "h": 560,
       "x": 110,
-      "credit": "Photo: DJTechYT \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The White House",
       "at": 0.1
      },
@@ -654,6 +691,23 @@
    "props": {
     "els": [
      {
+      "k": "t",
+      "y": 760,
+      "at": [
+       "no",
+       0.1
+      ],
+      "text": "Beijing says no",
+      "s": 120,
+      "wt": 850,
+      "c": "red",
+      "out": [
+       "summ",
+       -0.7
+      ],
+      "cx": true
+     },
+     {
       "k": "shot",
       "src": "cac_h20",
       "y": 60,
@@ -705,8 +759,8 @@
       ],
       "cap": "Cyberspace Administration of China, 31 July 2025 \u00b7 the title says it summoned Nvidia over 'backdoor' security risks in the H20",
       "at": [
-       "no",
-       0.2
+       "summ",
+       -0.5
       ]
      },
      {
@@ -724,7 +778,47 @@
       ]
      }
     ],
-    "seed": 143
+    "seed": 143,
+    "map": {
+     "keys": [
+      [
+       0,
+       700,
+       430,
+       2.0
+      ],
+      [
+       [
+        "no",
+        1.8
+       ],
+       625,
+       410,
+       4.2
+      ],
+      [
+       60,
+       622,
+       408,
+       4.6
+      ]
+     ],
+     "hl": {
+      "China": {
+       "at": "no",
+       "c": "red"
+      }
+     },
+     "pins": [
+      {
+       "p": "beijing",
+       "at": "no",
+       "label": "Beijing",
+       "c": "red"
+      }
+     ],
+     "routes": []
+    }
    },
    "start": 71.264,
    "dur": 15.72,
@@ -750,7 +844,7 @@
    "snd": [
     [
      "paper",
-     71.694
+     74.934
     ],
     [
      "mark",
@@ -771,6 +865,10 @@
     [
      "paper",
      81.244
+    ],
+    [
+     "ui",
+     71.794
     ]
    ]
   },
@@ -780,36 +878,62 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 180,
-      "at": "help",
-      "text": "WHAT THE H20 DEAL BRINGS IN",
-      "s": 30,
-      "x": 160
-     },
-     {
       "k": "num",
-      "y": 240,
+      "y": 130,
       "at": [
        "sixty",
        -0.3
       ],
       "to": 60,
       "unit": "M",
-      "s": 300,
+      "s": 280,
       "dur": 1.0,
       "x": 150
      },
      {
       "k": "t",
-      "y": 600,
+      "y": 420,
       "at": [
        "sixty",
-       0.6
+       0.5
       ],
-      "text": "Beijing restricts the sales",
+      "text": "what the H20 deal brings in",
       "s": 40,
       "c": "sub",
+      "x": 160
+     },
+     {
+      "k": "zsliver",
+      "y": 640,
+      "w": 760,
+      "at": [
+       "help",
+       0.4
+      ],
+      "b": [
+       "sixty",
+       0.5
+      ],
+      "v1": 17000,
+      "v2": 60,
+      "l1": "China, before: about $17 billion a year",
+      "l2": "the H20 deal: about $60 million",
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "help",
+         0.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "sixty",
+         0.5
+        ]
+       ]
+      ],
       "x": 160
      },
      {
@@ -888,6 +1012,14 @@
     [
      "land",
      92.204
+    ],
+    [
+     "whoosh1",
+     87.544
+    ],
+    [
+     "tick",
+     92.004
     ],
     [
      "paper",
@@ -1040,25 +1172,17 @@
      {
       "k": "photo",
       "src": "trump",
-      "y": 130,
-      "w": 520,
-      "h": 650,
-      "x": 120,
-      "credit": "Photo: Daniel Torok (official portrait) \u00b7 public domain \u00b7 Wikimedia Commons",
+      "y": 80,
+      "w": 420,
+      "h": 520,
+      "x": 110,
+      "credit": "",
       "cap": "Official portrait",
       "capS": 24,
       "at": [
        "trump",
        -0.3
       ]
-     },
-     {
-      "k": "m",
-      "y": 70,
-      "at": "dec",
-      "text": "ANOTHER DEAL \u00b7 DECEMBER 2025",
-      "s": 26,
-      "x": 124
      },
      {
       "k": "shot",
@@ -1127,6 +1251,42 @@
        "trump",
        0.1
       ]
+     },
+     {
+      "k": "zhundred",
+      "y": 720,
+      "size": 30,
+      "at": [
+       "share",
+       -1.6
+      ],
+      "b": [
+       "share",
+       -0.2
+      ],
+      "n1": 15,
+      "n2": 25,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "share",
+         -0.2
+        ],
+        10,
+        0.07
+       ]
+      ],
+      "x": 110
+     },
+     {
+      "k": "t",
+      "y": 930,
+      "at": "share",
+      "text": "the government's share: [[25]] of every 100 dollars",
+      "s": 38,
+      "c": "sub",
+      "x": 110
      }
     ],
     "seed": 146
@@ -1173,6 +1333,12 @@
     [
      "mark",
      126.624
+    ],
+    [
+     "ticks",
+     126.424,
+     10,
+     0.07
     ]
    ]
   },
@@ -1199,6 +1365,10 @@
        }
       ],
       "cap": "The White House, 25 March 2026",
+      "out": [
+       "may",
+       -0.5
+      ],
       "at": 0.1
      },
      {
@@ -1221,6 +1391,10 @@
         ]
        }
       ],
+      "out": [
+       "may",
+       -0.5
+      ],
       "at": [
        "mar",
        0.5
@@ -1228,17 +1402,21 @@
      },
      {
       "k": "t",
-      "y": 440,
+      "y": 200,
       "at": "may",
-      "text": "May 2026: he travels to [[Beijing]] with the President",
-      "s": 46,
-      "w": 1100,
-      "x": 120
+      "text": "May 2026: to [[Beijing]], with the President",
+      "s": 54,
+      "wt": 650,
+      "out": [
+       "summer",
+       -0.5
+      ],
+      "cx": true
      },
      {
       "k": "shot",
       "src": "q10_h200",
-      "y": 640,
+      "y": 660,
       "w": 1700,
       "x": 110,
       "hl": [
@@ -1280,7 +1458,56 @@
       ]
      }
     ],
-    "seed": 147
+    "seed": 147,
+    "map": {
+     "keys": [
+      [
+       0,
+       990,
+       440,
+       1.3
+      ],
+      [
+       60,
+       990,
+       436,
+       1.38
+      ]
+     ],
+     "hl": {
+      "United States of America": "mar",
+      "China": "may"
+     },
+     "pins": [
+      {
+       "p": "dc",
+       "at": "may",
+       "label": "Washington"
+      },
+      {
+       "p": "beijing",
+       "at": [
+        "may",
+        1.4
+       ],
+       "label": "Beijing",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": "dc",
+       "b": "beijing",
+       "at": [
+        "may",
+        0.1
+       ],
+       "d": 1.5,
+       "pulse": 1,
+       "pv": 0.3
+      }
+     ]
+    }
    },
    "start": 128.484,
    "dur": 17.0,
@@ -1334,6 +1561,18 @@
     [
      "mark",
      143.034
+    ],
+    [
+     "ui",
+     134.167
+    ],
+    [
+     "ui",
+     135.567
+    ],
+    [
+     "whoosh1",
+     134.267
     ]
    ]
   },
@@ -1349,7 +1588,7 @@
       "w": 620,
       "h": 414,
       "x": 110,
-      "credit": "Photo: Aaaatu \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "credit": "",
       "cap": "The port of Singapore",
       "capS": 24,
       "at": [

@@ -24,6 +24,7 @@ def auto_snd(els, mp=None):
     for e in els:
         if e.get('q'): continue
         k = e['k']; at = e.get('at')
+        o += [(x[0], _ref(x[1])) + tuple(x[2:]) for x in e.get('sfx', ())]   # fourth pass: a scene's own animation names its own sounds
         if k == 'shot':
             if not _neg(at): o.append(('paper', _shift(at, -.3)))
             o += [('mark', _ref(h['at'])) for h in e.get('hl', []) if not _neg(h['at'])]
@@ -126,8 +127,7 @@ def E(k, x=None, y=0, **kw): return _pos(dict(k=k, y=y, **kw), x)
 PHOTOS = json.load(open(f'{ROOT}/h1/photos.json')) if os.path.exists(f'{ROOT}/h1/photos.json') else {}
 def photo(src, at=None, x=None, y=120, w=900, h=600, **kw):
     """a real photograph; the credit comes from h1/photos.json (author and licence logged at capture)"""
-    e = dict(k='photo', src=src, y=y, w=w, h=h, x=(1920 - w) // 2 if x is None else x, credit=PHOTOS.get(src, {}).get('credit', ''), **kw)
-    if e['x'] + len(e['credit']) * 10.9 > 1880: e['credW'] = max(w, 1880 - e['x'])   # a credit that would run off the frame wraps instead
+    e = dict(k='photo', src=src, y=y, w=w, h=h, x=(1920 - w) // 2 if x is None else x, credit='', **kw)   # fourth pass: photo credits live in the description, not under every picture
     if at is not None: e['at'] = at
     return e
 

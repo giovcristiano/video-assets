@@ -8,6 +8,7 @@ import SHOTS from './shots.json';
 import {Mesh3D, Card3D, Chip3D, Racks3D} from './nv3d.jsx';
 import {Photo, Smi, Net, Tiles, Limit, Letter, Booth, Ring, HudNum, Phone} from './nvx.jsx';
 import {KIND_Y, Logo} from './nvy.jsx';
+import {KIND_Z} from './nvz.jsx';
 
 const COL = {green: NV.green, red: NV.red, dim: NV.dim, sub: NV.sub, text: NV.text, amber: NV.amber, blue: NV.blue, line: NV.line, panel: NV.panel2};
 const col = (v, d) => v ? (COL[v] || v) : d;
@@ -153,7 +154,7 @@ const KIND = {
   hudnum: ({t, c, e}) => <HudNum t={t} at={A(c, e.at)} label={e.label} from={e.from} to={e.to} dur={e.dur} unit={e.unit} s={e.s} c={col(e.c, NV.green)} dec={e.dec} sub={e.sub} pre={e.pre} sep={e.sep}/>,
   phone: ({t, c, e}) => <Phone t={t} at={A(c, e.at)} pick={e.pick != null ? A(c, e.pick) : undefined} from={e.from} to={e.to} s={e.s}/>,
   rows: Rows, tickets: Tickets, wafer: Wafer, org: Org, flow: Flow, grid: Grid, quote: Quote, chart: Chart, bars: Bars,
-  ...KIND_Y,
+  ...KIND_Y, ...KIND_Z,
 };
 const CAMS = [{z: [-40, 60], rx: [2, .5], ry: [-2.5, 1.5]}, {z: [30, 110], rx: [1, 0], ry: [2, -1.5]}, {z: [60, -20], rx: [.5, 2.5], ry: [2, -2]}, {z: [-20, 80], rx: [2.5, 1], ry: [1.5, -2.5]}, {z: [0, 90], rx: [1.5, 0], ry: [-1.5, 2]}, {z: [-50, 30], rx: [1, 2], ry: [-2, 2.5]}];
 const mapProps = (c, m) => ({keys: m.keys.map(([a, x, y, z]) => [A(c, a), x, y, z]), states: m.states,
@@ -166,7 +167,7 @@ export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src}) => 
     {map && <WorldMap t={t} {...mapProps(c, map)}/>}
     <Cam3 t={t} dur={dur} {...cm}>
       {els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} c={c} e={e}/>;
-        if (e.k === 'flow' || e.k.endsWith('3d')) return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>;
+        if (e.k === 'flow' || e.k.endsWith('3d') || e.k[0] === 'z') return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>;
         return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>
           : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>; })}
     </Cam3>
