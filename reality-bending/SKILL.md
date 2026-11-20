@@ -1,11 +1,11 @@
 ---
 name: reality-bending-channel
-description: Use for anything on Gio's faceless reality-bending / quantum YouTube channel: ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render, thumbnails and upload files.
+description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render, thumbnails, profile picture, uploads.
 ---
 
 # The reality-bending channel: how every video is made
 
-This is Gio's faceless long-form YouTube channel about ideas that sound like they bend reality: Reality Transurfing, Many Worlds, the multiverse, simulation theory, the nature of time, and other "wait, is that actually true?" topics. It is not only Transurfing. Quantum physics, cosmology and the philosophy of mind are all fair game.
+This is **The Transurfer**, Gio's faceless long-form YouTube channel about ideas that sound like they bend reality: Reality Transurfing, Many Worlds, the multiverse, simulation theory, the nature of time, and other "wait, is that actually true?" topics. It is not only Transurfing. Quantum physics, cosmology and the philosophy of mind are all fair game.
 
 Three videos exist so far, and all three are the reference standard:
 
@@ -387,6 +387,7 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - When adding length, add whole new chapters (video 1 went from about 20 to 31:40 that way).
 - Thumbnails: he pointed at the Aperture channel and asked for that approach, and he wants 10 options per video to choose from. He said the first 30 "look so good" (section 11 lists them).
 - He wants the whole method portable. Keep the kit and this skill current after every video.
+- Channel branding: he named the channel "The Transurfer" and asked for 15 profile pictures to choose from (section 12).
 
 ---
 
@@ -490,3 +491,59 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 - In a crowd, clear the space around the gold figure and make it bigger, or it disappears.
 - When a filled shape is built from several outlines, wind them all the same way, or the overlaps cancel into holes.
 - Inter Black is bundled in `kit/fonts/Inter-Black.otf`, so the wording renders the same on any machine.
+
+---
+
+## 12. Channel name and profile picture
+
+**Name.** The channel is called **The Transurfer**. Gio chose it on 20 Nov 2026.
+
+- Two cautions were given to him at the time. Don't repeat them unless he raises the name again.
+  - The name points at Reality Transurfing, and two of the first three videos are about other things (Many Worlds, perception).
+  - Vadim Zeland's official site writes the method's name as "Reality Transurfing®". Which countries that registration covers, and whether it matters for a channel name, was not checked.
+
+**Rules for the profile picture.**
+
+- YouTube takes a square file and shows it as a circle, mostly at 24–98 px. It recommends 800×800.
+- One bold mark, centred, inside a circle of radius about 430 on a 1080×1080 square.
+- No words. The channel name always sits beside the picture. A single letter is fine.
+- Same grammar as the thumbnails (black ground, glow lines, gold for "you"), but with lines two to three times heavier: 9–26 px on the design space.
+- Judge every design cropped to a circle at 98, 48 and 24 px, on YouTube's dark page colour (`#0F0F0F`) and on white. The big file flatters everything.
+- Watch for accidental symbols at small sizes. Three were caught in the first set and redrawn:
+  - a standing figure crossed by a straight horizontal line read as a cross (the line became an ellipse);
+  - two triangles in the seal make a six-pointed star (the triangles were dropped);
+  - a T with curved, forked arms read as anatomy (it became a plain serif T).
+
+**How to make them.**
+
+- The designs are specs `TH.av_01` to `TH.av_15` in `kit/build/mw/avatar.js`, drawn on the thumbnail renderer with the mark centred on (960, 540).
+- `thumbs/render_avatars.py <names>` renders each one and keeps the centre 2160×2160 square. It also writes `check_dark.jpg` and `check_light.jpg` with every design as a circle at four sizes.
+- `thumbs/export_avatars.py` writes the 800×800 upload PNGs and the 2160×2160 masters.
+- Show Gio all the options on one Design canvas as circles, with the small sizes under each, on dark and on white.
+
+**The first 15 (20 Nov 2026).** Gio had not picked when this was written, so ask which one won.
+
+- Review canvas: https://claude.ai/artifact/CzPRfkDw9Ya3LGJXdaDqpT
+- Files: `profile-pictures/` in the repo (`upload_800/`, `master_2160/`, and two sheets showing all 15). The kit zip carries `upload_800/` and the sheets.
+- Files are named `TheTransurfer_PFP_01_WaveRider.png` and so on.
+
+| # | Name | What is drawn |
+|---|---|---|
+| 1 | Wave Rider | a gold figure riding a board on a blue wave of light |
+| 2 | The Well | a gold figure standing in a well it presses into a cyan grid (the video 1 image) |
+| 3 | The Door | a dark figure standing inside a disc of gold light |
+| 4 | The Mirror | a gold figure above a ring of light, its cyan reflection below |
+| 5 | Between Worlds | two overlapping rings, cyan and magenta, a figure in the gold overlap |
+| 6 | The Monogram | a gold T in Cinzel (the videos' title font) inside a gold ring |
+| 7 | Wave T | a gold disc with a black T whose top bar is a wave |
+| 8 | Lane Jump | parallel blue lines, one gold line switching up to a higher lane |
+| 9 | Six Around One | six blue spheres around one gold sphere |
+| 10 | The Seal | the seven-ring emblem from the chapter cards, drawn heavy, inside a ticked ring |
+| 11 | The Ring | a black disc with a rim of gold light and one bright flare |
+| 12 | The Tunnel | concentric violet and blue rings around a gold light |
+| 13 | The Pendulum | a magenta pendulum sphere with two faded earlier positions |
+| 14 | The Eye | a cyan eye with a gold spiral galaxy as its iris |
+| 15 | The Head | a cyan head in profile with a gold spiral galaxy inside |
+
+- At 24 px, numbers 3, 6, 7, 11 and 14 stay readable. Numbers 2, 8 and 10 turn into texture.
+- Once he picks, the channel banner and the video watermark should reuse the same mark.

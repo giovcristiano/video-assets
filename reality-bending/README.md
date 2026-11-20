@@ -1,6 +1,6 @@
-# Reality-bending channel (Cosmic Geometry): handover
+# The Transurfer: reality-bending channel (Cosmic Geometry), handover
 
-Gio's faceless long-form channel about ideas that sound like they bend reality (Reality Transurfing, Many Worlds, the multiverse). Everything is drawn in code: gold and ice-blue line geometry on deep space, narrated by ElevenLabs "Declan Sage".
+Gio's faceless long-form YouTube channel, named **The Transurfer** on 20 Nov 2026, about ideas that sound like they bend reality (Reality Transurfing, Many Worlds, the multiverse). Everything is drawn in code: gold and ice-blue line geometry on deep space, narrated by ElevenLabs "Declan Sage".
 
 **Read `SKILL.md` first.** It is the full style guide: script structure, voice settings, palette, fonts, card layout, motion rules, sound levels, render settings, QA checklist and every correction Gio has given.
 
@@ -78,19 +78,31 @@ It needs Chrome and Playwright. The fonts (Cinzel, Cormorant Garamond, Inter Bla
 
 Gio said the 30 "look so good" on 20 Nov 2026 and had not picked winners yet. Review canvas: https://claude.ai/artifact/5vF23snppkGKYR3Z2ne72h. `thumbnails/final/sheets/` shows all ten per video on one image; SKILL.md section 11 has a table of all 30.
 
+## Profile pictures
+
+Fifteen options for the channel's profile picture are in `profile-pictures/` (`upload_800/` to upload, `master_2160/` masters, two sheets showing all 15). Gio had not picked one yet on 20 Nov 2026. Review canvas: https://claude.ai/artifact/CzPRfkDw9Ya3LGJXdaDqpT. Rules and a table of all 15 are in SKILL.md section 12.
+
+```bash
+bash reality-bending/kit/restore.sh
+cd /home/claude/thumbs
+python3 render_avatars.py                       # all 15, plus check_dark.jpg and check_light.jpg (circles at 300, 98, 48, 24 px)
+python3 export_avatars.py                       # avatars/final/800, avatars/final/2160, avatars/final/web
+```
+
 ## Folder map
 
 - `SKILL.md`: the style guide.
 - `kit/build/web/`: video 1 engine (`long_core.js`) and scenes (`L1.js`-`L5.js`), page `long.html`.
-- `kit/build/mw/`: video 2 copy of the engine (extra glyphs) and scenes, page `mw.html`. Also the thumbnail renderer: `thumb.html`, `thumb.js`, `thumb2.js`, `thumb3.js`, `hl_dev.js`.
+- `kit/build/mw/`: video 2 copy of the engine (extra glyphs) and scenes, page `mw.html`. Also the thumbnail renderer (`thumb.html`, `thumb.js`, `thumb2.js`, `thumb3.js`, `hl_dev.js`) and the profile pictures (`avatar.js`).
 - `kit/build/hl/`: video 3 engine and scenes, page `hl.html`.
 - `kit/build/synth.py`: the instruments for the music and sound effects.
 - `kit/br/`: video 1 pipeline (alignment, timeline, audio, render, captions, finalize) and its data.
 - `kit/mw/`: video 2 pipeline and data.
 - `kit/hl/`: video 3 pipeline and data.
-- `kit/thumbs/`: thumbnail scripts.
+- `kit/thumbs/`: thumbnail and profile picture scripts.
 - `kit/fonts/`: Cinzel, Cormorant Garamond and Inter Black (thumbnails).
 - `thumbnails/`: the finished thumbnails.
+- `profile-pictures/`: the 15 profile picture options.
 
 ## Where the big files are
 
