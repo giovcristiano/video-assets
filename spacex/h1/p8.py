@@ -51,7 +51,7 @@ P = [
  B('business', ['p8_23'], post=.6, cues={'rock': 'The rockets', 'sat': 'The satellites', 'bus': 'the business'},
    els=[E('split', x=250, y=300, w=1420, h=130, of=18.7, title="SPACEX'S REVENUE, 2025", at=.2, parts=[dict(label='ROCKETS: THE FAMOUS PART', v=4.1, at=['rock', -.1], c='ice'), dict(label='SATELLITES: THE BUSINESS', v=11.4, at=['sat', -.1])])], src=S1),
  B('ukraine', ['p8_24', 'p8_25', 'p8_26', 'p8_27'], post=.6, flat=True, cues={'power': 'kind of power', 'date': 'February 26th', 'inv': "Russia's invasion", 'min': 'Ukrainian minister', 'mars': 'colonise Mars', 'send': 'Send us Starlink', 'rep': 'Musk replies', 'active': 'now active', 'truck': 'first truckload'},
-   map={'keys': [[0, 330, 380, 2.4], [9, 185, 345, 6.5], [40, 170, 340, 8]], 'hl': {'Ukraine': 'inv'}, 'pins': [{'p': 'kyiv', 'at': ['inv', .2], 'label': 'Kyiv', 'side': 'left'}]},
+   map={'keys': [[0, 330, 380, 2.4], [9, 199, 345, 6.5], [40, 197, 342, 7.1]], 'hl': {'Ukraine': 'inv'}, 'pins': [{'p': 'kyiv', 'at': ['inv', .2], 'label': 'Kyiv', 'side': 'left'}]},
    els=[E('clock', x=120, y=70, s=90, label='DAY 3 OF THE INVASION', keys=[[['date', -.2], '26 FEBRUARY 2022']], at=['date', -.2]),
         E('posts', x=820, y=250, w=1000, s=40, note='TEXT OF PUBLIC POSTS', items=[dict(who='Mykhailo Fedorov', role="Ukraine's digital minister", when='26 FEB 2022', text='“@elonmusk, while you try to colonize Mars — Russia try to occupy Ukraine!”', at=['mars', -.6], c='amber', rows=2),
             dict(who='Elon Musk', when='THE SAME DAY', text='“Starlink service is now active in Ukraine. More terminals en route.”', at=['active', -.5], reply=True, rows=2), dict(who='Mykhailo Fedorov', when='28 FEB 2022', text='“Starlink — here. Thanks, @elonmusk”', at=['truck', -.2])])], src=CBS),
