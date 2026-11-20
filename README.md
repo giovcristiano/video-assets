@@ -19,3 +19,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (redone look) | 13:53 | upscaled from the 1080p final (lanczos) |
 
 The `1080p/` folder holds the 1080p finals of the same three videos.
+
+## Changes
+
+- 20 Nov 2026, evening: both Claude Code tutorial files replaced. Three pauses that had been placed inside words were moved into the real silences (4:45 "Chapter three", 9:42 "Second", 14:12 "So"), and one blank frame at 5:31.80 in the 1440p file was re-filmed. Nothing else in the soundtrack or picture changed.
