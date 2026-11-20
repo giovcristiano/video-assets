@@ -71,29 +71,103 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "cape_orbit",
-      "ext": "jpg",
-      "at": 0,
-      "credit": "Cape Canaveral and the Atlantic, from the Space Station, August 2023 \u00b7 Photo: NASA",
-      "label": "The first stage",
-      "sub": "burns for a few minutes, then falls into the sea",
-      "zoom": [
-       1.1,
-       1.02
+      "k": "profile",
+      "y": 200,
+      "w": 1420,
+      "h": 660,
+      "pts": [
+       [
+        0.06,
+        0.0
+       ],
+       [
+        0.1,
+        0.34
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.42,
+        0.86
+       ],
+       [
+        0.7,
+        0.95
+       ],
+       [
+        0.96,
+        0.98
+       ]
       ],
-      "labAt": [
-       "first",
-       -0.3
+      "go": [
+       [
+        "first",
+        -0.4
+       ],
+       [
+        "burn",
+        1.2
+       ]
       ],
-      "subAt": [
-       "burn",
-       -0.2
-      ]
+      "veh": "falcon9",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0.36,
+        "at": [
+         "burn",
+         0.2
+        ],
+        "label": "First stage: done",
+        "sub": "after about two and a half minutes",
+        "side": "left"
+       },
+       {
+        "u": 1,
+        "at": [
+         "burn",
+         1.2
+        ],
+        "label": "payload carries on",
+        "side": "left",
+        "dy": -60
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.26,
+         0.72
+        ],
+        [
+         0.5,
+         0.6
+        ],
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       "at": [
+        "sea",
+        -0.9
+       ],
+       "d": 1.6,
+       "c": "#ff5b4d"
+      },
+      "x": 250
      }
     ],
     "seed": 93,
-    "flat": true
+    "fit": [
+     1.121,
+     -2.0,
+     33.0,
+     962.0,
+     488.0
+    ]
    },
    "start": 16.099,
    "dur": 5.96,
@@ -109,7 +183,20 @@
    "lines": [
     "p6_02"
    ],
-   "snd": []
+   "snd": [
+    [
+     "whoosh1",
+     17.299
+    ],
+    [
+     "ui",
+     19.389
+    ],
+    [
+     "ui",
+     20.389
+    ]
+   ]
   },
   {
    "name": "airliner",
@@ -204,29 +291,98 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "booster_lz",
-      "ext": "jpg",
-      "at": 0,
-      "credit": "A Falcon 9 booster comes in to land, 28 September 2024 \u00b7 Photo: NASA/Kim Shiflett",
-      "label": "The plan",
-      "sub": "fly the first stage back, and land it standing up",
-      "zoom": [
-       1.03,
-       1.14
+      "k": "profile",
+      "y": 200,
+      "w": 1420,
+      "h": 660,
+      "pts": [
+       [
+        0.06,
+        0.0
+       ],
+       [
+        0.1,
+        0.34
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.42,
+        0.86
+       ],
+       [
+        0.7,
+        0.95
+       ],
+       [
+        0.96,
+        0.98
+       ]
       ],
-      "labAt": [
-       "plan",
-       -0.3
+      "go": [
+       0.2,
+       [
+        "back",
+        0.3
+       ]
       ],
-      "subAt": [
-       "back",
-       -0.2
-      ]
+      "veh": "falcon9",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0.36,
+        "at": [
+         "back",
+         -0.3
+        ],
+        "label": "First stage lets go",
+        "side": "left"
+       },
+       {
+        "u": 0.0,
+        "at": [
+         "land",
+         0.7
+        ],
+        "label": "Lands standing up",
+        "c": "#35d68f",
+        "side": "below"
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.26,
+         0.72
+        ],
+        [
+         0.42,
+         0.9
+        ],
+        [
+         0.07,
+         0.0
+        ]
+       ],
+       "at": [
+        "back",
+        0.2
+       ],
+       "d": 2.6
+      },
+      "x": 250
      }
     ],
     "seed": 95,
-    "flat": true
+    "fit": [
+     1.135,
+     16.0,
+     -3.0,
+     944.0,
+     524.0
+    ]
    },
    "start": 27.459,
    "dur": 5.08,
@@ -237,11 +393,24 @@
     "L_p6_04": 0.0,
     "E_p6_04": 4.68
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p6_04"
    ],
-   "snd": []
+   "snd": [
+    [
+     "whoosh1",
+     27.659
+    ],
+    [
+     "ui",
+     28.549
+    ],
+    [
+     "ui",
+     31.439
+    ]
+   ]
   },
   {
    "name": "crs7",
@@ -257,22 +426,80 @@
       ],
       "out": [
        "cargo",
-       -0.4
+       -1.05
       ]
      },
      {
-      "k": "zshot",
-      "src": "sp_crs7",
-      "w": 1400,
-      "hl": [],
-      "cap": "Space.com, June 2015",
-      "at": [
-       "cargo",
-       -0.25
-      ]
+      "k": "profile",
+      "y": 170,
+      "w": 1000,
+      "h": 700,
+      "pts": [
+       [
+        0.1,
+        0.0
+       ],
+       [
+        0.12,
+        0.3
+       ],
+       [
+        0.2,
+        0.58
+       ],
+       [
+        0.36,
+        0.82
+       ],
+       [
+        0.7,
+        0.96
+       ]
+      ],
+      "go": [
+       [
+        "cargo",
+        -0.8
+       ],
+       [
+        "breaks",
+        0.2
+       ]
+      ],
+      "fail": {
+       "u": 0.62,
+       "at": [
+        "breaks",
+        0.2
+       ]
+      },
+      "veh": "falcon9",
+      "vh": 130,
+      "ev": [
+       {
+        "u": 0.62,
+        "at": [
+         "breaks",
+         0.2
+        ],
+        "label": "Breaks apart",
+        "sub": "less than three minutes in",
+        "c": "#ff5b4d",
+        "side": "left",
+        "dy": -74
+       }
+      ],
+      "x": 420
      }
     ],
-    "seed": 96
+    "seed": 96,
+    "fit": [
+     1.2,
+     0,
+     0,
+     960,
+     540
+    ]
    },
    "start": 32.539,
    "dur": 9.7,
@@ -295,8 +522,16 @@
      33.819
     ],
     [
-     "paper",
-     37.179
+     "whoosh1",
+     36.929
+    ],
+    [
+     "ui",
+     38.989
+    ],
+    [
+     "thud",
+     38.989
     ]
    ]
   },
@@ -306,18 +541,58 @@
    "props": {
     "els": [
      {
+      "k": "t",
+      "y": 152,
+      "at": 0.3,
+      "text": "the likely cause: a single faulty steel strut",
+      "s": 38,
+      "c": "sub",
+      "out": [
+       "six",
+       -0.95
+      ],
+      "cx": true
+     },
+     {
+      "k": "strut",
+      "y": 200,
+      "size": 720,
+      "at": 0.1,
+      "snapAt": [
+       "strut",
+       -0.1
+      ],
+      "outer": "SECOND-STAGE OXYGEN TANK",
+      "inner": "HELIUM BOTTLE",
+      "x": 410,
+      "out": [
+       "six",
+       -0.95
+      ]
+     },
+     {
       "k": "znum",
-      "cap": "the likely cause: one faulty steel strut \u00b7 the next Falcon 9 does not fly for",
+      "cap": "the next Falcon 9 does not fly for",
       "text": "6 [[months]]",
       "s": 240,
-      "capAt": 0.3,
+      "capAt": [
+       "six",
+       -0.75
+      ],
       "at": [
        "six",
        -0.4
       ]
      }
     ],
-    "seed": 97
+    "seed": 97,
+    "fit": [
+     1.2,
+     0,
+     30,
+     960,
+     540
+    ]
    },
    "start": 42.239,
    "dur": 6.88,
@@ -337,6 +612,14 @@
     "p6_07"
    ],
    "snd": [
+    [
+     "ui",
+     42.339
+    ],
+    [
+     "snip",
+     44.279
+    ],
     [
      "ui",
      47.189
@@ -475,29 +758,195 @@
    "props": {
     "els": [
      {
-      "k": "zline",
-      "w": 900,
-      "ls": 66,
-      "ss": 30,
-      "at": 0.2,
-      "items": [
+      "k": "t",
+      "y": 150,
+      "at": [
+       "blue",
+       -0.2
+      ],
+      "text": "New Shepard",
+      "s": 60,
+      "w": 700,
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 232,
+      "at": [
+       "month",
+       -0.2
+      ],
+      "text": "Blue Origin, November 2015 \u00b7 straight up and down",
+      "s": 28,
+      "c": "sub",
+      "x": 252
+     },
+     {
+      "k": "profile",
+      "y": 330,
+      "w": 560,
+      "h": 560,
+      "pts": [
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5,
+        0.9
+       ]
+      ],
+      "go": [
+       [
+        "up",
+        -1.2
+       ],
+       [
+        "up",
+        0.1
+       ]
+      ],
+      "veh": "booster",
+      "vh": 90,
+      "ev": [
        {
-        "label": "New Shepard",
-        "sub": "Blue Origin, November 2015 \u00b7 straight up and down",
+        "u": 1,
         "at": [
-         "blue",
-         -0.2
-        ]
-       },
-       {
-        "label": "Falcon 9",
-        "sub": "SpaceX, December 2015 \u00b7 on its way to orbit",
-        "at": [
-         "this",
-         -0.2
-        ]
+         "up",
+         0.1
+        ],
+        "label": "space, briefly",
+        "side": "left"
        }
-      ]
+      ],
+      "back": {
+       "pts": [
+        [
+         0.56,
+         0.9
+        ],
+        [
+         0.56,
+         0.45
+        ],
+        [
+         0.56,
+         0.0
+        ]
+       ],
+       "at": [
+        "up",
+        0.2
+       ],
+       "d": 1.4
+      },
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 150,
+      "at": [
+       "this",
+       -0.2
+      ],
+      "text": "Falcon 9",
+      "s": 60,
+      "w": 700,
+      "x": 1010
+     },
+     {
+      "k": "t",
+      "y": 232,
+      "at": [
+       "this",
+       0.2
+      ],
+      "text": "SpaceX, December 2015 \u00b7 on its way to orbit",
+      "s": 28,
+      "c": "sub",
+      "x": 1012
+     },
+     {
+      "k": "profile",
+      "y": 330,
+      "w": 760,
+      "h": 560,
+      "pts": [
+       [
+        0.06,
+        0.0
+       ],
+       [
+        0.1,
+        0.34
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.42,
+        0.86
+       ],
+       [
+        0.7,
+        0.95
+       ],
+       [
+        0.96,
+        0.98
+       ]
+      ],
+      "go": [
+       [
+        "this",
+        0
+       ],
+       [
+        "orbit",
+        0.6
+       ]
+      ],
+      "veh": "falcon9",
+      "vh": 90,
+      "ev": [
+       {
+        "u": 1,
+        "at": [
+         "orbit",
+         0.6
+        ],
+        "label": "on to orbit",
+        "side": "left",
+        "dy": -50
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.26,
+         0.72
+        ],
+        [
+         0.42,
+         0.9
+        ],
+        [
+         0.07,
+         0.0
+        ]
+       ],
+       "at": [
+        "orbit",
+        -0.2
+       ],
+       "d": 2
+      },
+      "x": 1010
      }
     ],
     "seed": 100
@@ -520,12 +969,20 @@
    ],
    "snd": [
     [
-     "tick",
-     68.729
+     "whoosh1",
+     71.899
     ],
     [
-     "tick",
-     74.349
+     "ui",
+     73.199
+    ],
+    [
+     "whoosh1",
+     74.549
+    ],
+    [
+     "ui",
+     76.409
     ]
    ]
   },
@@ -707,15 +1164,27 @@
    "props": {
     "els": [
      {
-      "k": "zshot",
-      "src": "sp_helium",
-      "w": 1400,
-      "hl": [],
-      "cap": "Space.com, September 2016",
-      "at": 0.15
+      "k": "strut",
+      "y": 160,
+      "size": 760,
+      "at": 0.1,
+      "hotAt": [
+       "he",
+       0.3
+      ],
+      "outer": "OXYGEN TANK",
+      "inner": "HELIUM TANK",
+      "x": 390
      }
     ],
-    "seed": 103
+    "seed": 103,
+    "fit": [
+     1.185,
+     -141.0,
+     3.0,
+     1116.0,
+     518.0
+    ]
    },
    "start": 100.054,
    "dur": 4.62,
@@ -732,8 +1201,12 @@
    ],
    "snd": [
     [
-     "paper",
-     100.054
+     "ui",
+     100.154
+    ],
+    [
+     "thud",
+     101.504
     ]
    ]
   },

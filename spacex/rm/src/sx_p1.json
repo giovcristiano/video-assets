@@ -317,27 +317,29 @@
    "props": {
     "els": [
      {
+      "k": "swarm",
+      "y": 130,
+      "size": 820,
+      "n": 520,
+      "share": 0.75,
+      "at": 0,
+      "x": 150
+     },
+     {
       "k": "znum",
+      "dx": 440,
       "cap": "about",
       "text": "3 {{in}} 4",
-      "s": 250,
+      "s": 230,
       "at": [
        "three",
        -0.25
       ],
-      "sub": "active, steerable satellites in orbit are its own",
+      "sub": "of the active, steerable satellites\nin orbit are its own",
       "subAt": [
        "own",
        -1.4
-      ],
-      "segs": {
-       "n": 4,
-       "fill": 3,
-       "at": [
-        "three",
-        0.1
-       ]
-      }
+      ]
      }
     ],
     "seed": 6
@@ -357,13 +359,11 @@
    "snd": [
     [
      "ui",
-     31.23
+     30.21
     ],
     [
-     "ticks",
-     31.58,
-     3,
-     0.22
+     "ui",
+     31.23
     ]
    ]
   },
@@ -478,54 +478,66 @@
       ]
      },
      {
-      "k": "zline",
+      "k": "t",
+      "y": 140,
       "at": [
        "three",
        -0.6
       ],
-      "w": 1160,
+      "text": "Falcon 1: three rockets launched",
+      "s": 44,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "tries",
+      "y": 250,
+      "w": 1240,
+      "h": 540,
       "items": [
        {
         "label": "Flight 1",
         "sub": "March 2006",
         "at": [
          "three",
-         -0.45
+         -0.5
         ],
-        "badAt": [
-         "lost",
-         0.1
-        ],
-        "bad": "lost"
+        "d": 1.0,
+        "hgt": 0.42
        },
        {
         "label": "Flight 2",
         "sub": "March 2007",
         "at": [
          "three",
-         -0.1
+         0.1
         ],
-        "badAt": [
-         "lost",
-         0.35
-        ],
-        "bad": "lost"
+        "d": 1.1,
+        "hgt": 0.8
        },
        {
         "label": "Flight 3",
         "sub": "August 2008",
         "at": [
          "three",
-         0.25
+         0.8
         ],
-        "badAt": [
-         "lost",
-         0.6
-        ],
-        "bad": "lost"
+        "d": 1.1,
+        "hgt": 0.66
        }
       ],
-      "cap": "Falcon 1"
+      "x": 340
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "lost",
+       0.1
+      ],
+      "text": "all three lost",
+      "s": 56,
+      "cx": true
      }
     ],
     "seed": 8
@@ -549,20 +561,28 @@
      45.22
     ],
     [
-     "tick",
-     47.73
-    ],
-    [
-     "tick",
-     48.08
-    ],
-    [
-     "tick",
-     48.43
+     "whoosh1",
+     47.68
     ],
     [
      "thud",
-     49.73
+     48.68
+    ],
+    [
+     "whoosh1",
+     48.28
+    ],
+    [
+     "thud",
+     49.38
+    ],
+    [
+     "whoosh1",
+     48.98
+    ],
+    [
+     "thud",
+     50.08
     ]
    ]
   },
@@ -947,7 +967,21 @@
        "green",
        -0.5
       ],
-      "b": 0.9
+      "b": 0.55
+     },
+     {
+      "k": "oasis",
+      "y": 110,
+      "w": 800,
+      "at": [
+       "green",
+       -0.5
+      ],
+      "growAt": [
+       "grow",
+       -0.2
+      ],
+      "x": 560
      }
     ],
     "seed": 14,
@@ -966,7 +1000,16 @@
    "lines": [
     "p1_03"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     95.311
+    ],
+    [
+     "shimmer",
+     97.641
+    ]
+   ]
   },
   {
    "name": "budget",
@@ -1571,8 +1614,25 @@
    "props": {
     "els": [
      {
+      "k": "engines",
+      "y": 250,
+      "n": 1,
+      "size": 580,
+      "at": [
+       "eng",
+       -0.3
+      ],
+      "lit": [
+       "tom",
+       0.6
+      ],
+      "label": null,
+      "x": 250
+     },
+     {
       "k": "zwho",
-      "top": "the engines",
+      "dx": 330,
+      "top": "the engine: Merlin, designed in-house",
       "name": "Tom Mueller",
       "role": "propulsion \u00b7 formerly an engineer at TRW",
       "at": [
@@ -1597,6 +1657,12 @@
     "p1_18"
    ],
    "snd": [
+    [
+     "ticks",
+     181.22,
+     1,
+     0.06
+    ],
     [
      "pop",
      180.22
@@ -1725,27 +1791,54 @@
    "props": {
     "els": [
      {
-      "k": "zdate",
-      "text": "Falcon 1",
-      "sub": "21 metres, two stages, one small satellite",
+      "k": "veh",
+      "y": 130,
+      "kind": "falcon1",
+      "h": 820,
       "at": [
        "f1",
        -0.3
       ],
-      "subAt": [
-       "prom",
-       -0.2
+      "x": 330
+     },
+     {
+      "k": "t",
+      "y": 330,
+      "at": [
+       "f1",
+       -0.1
       ],
+      "text": "Falcon 1",
+      "s": 150,
+      "w": 700,
       "out": [
        "six",
        -0.75
-      ]
+      ],
+      "x": 560
+     },
+     {
+      "k": "t",
+      "y": 530,
+      "at": [
+       "prom",
+       -0.2
+      ],
+      "text": "21 metres, two stages, one small satellite",
+      "s": 38,
+      "c": "sub",
+      "out": [
+       "six",
+       -0.75
+      ],
+      "x": 566
      },
      {
       "k": "znum",
+      "dx": 250,
       "cap": "the promised price of a launch",
       "text": "$6.9[[M]]",
-      "s": 270,
+      "s": 250,
       "at": [
        "six",
        -0.4
@@ -1763,7 +1856,8 @@
        ],
        "d": 1.0,
        "label": "Falcon 1",
-       "rest": "the competition"
+       "rest": "the competition",
+       "w": 760
       }
      }
     ],
@@ -1785,10 +1879,6 @@
     "p1_21"
    ],
    "snd": [
-    [
-     "ui",
-     196.605
-    ],
     [
      "ui",
      200.485

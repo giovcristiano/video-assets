@@ -17,7 +17,7 @@ const plainLen = s => String(s).replace(/\[\[|\]\]/g, '').length;
 const up_ = (t, at, d = .55, dy = 16) => { const k = eo5(seg(t, at, at + d)); return {opacity: t < at ? 0 : clamp(k * 1.4), transform: `translateY(${(1 - k) * dy}px)`}; };
 const fin = (t, at, d = .45) => ({opacity: seg(t, at, at + d)});
 const Dash = ({t, at, w = 56}) => <div style={{width: w * eo5(seg(t, at, at + .45)), height: 4, background: TH.accent, marginBottom: 20, borderRadius: 2}}/>;
-const Col = ({children, dy = 0, style}) => <AbsoluteFill style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translateY(${dy}px)`, ...style}}>{children}</AbsoluteFill>;
+const Col = ({children, dy = 0, dx = 0, style}) => <AbsoluteFill style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translate(${dx}px, ${dy}px)`, ...style}}>{children}</AbsoluteFill>;
 
 // a real photograph filling the frame: a slow push, a soft vignette, a quiet label at the lower left, the credit very small inside the picture
 const ZPhoto = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) return null; const o = seg(t, at, at + (e.fade ?? .7)); const k = clamp((t - at) / Math.max(2.5, (e.len ?? sd - at)));
@@ -37,7 +37,7 @@ const ZPhoto = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) re
 
 // a date alone in type: a small line above (the weekday, the place), the date, a small line under it
 const ZDate = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const s = e.s ?? 128;
-  return <Col dy={e.dy ?? -10}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={TH.dim} ls={2} style={{marginBottom: 20}}>{e.top}</Tx></div>}
+  return <Col dy={e.dy ?? -10} dx={e.dx}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={TH.dim} ls={2} style={{marginBottom: 20}}>{e.top}</Tx></div>}
     <div style={up_(t, at + .08, .6, 14)}><Tx s={s} w={TH.headW} lh={1.05} f={TH.numFont} style={{whiteSpace: 'pre'}}>{rich(e.text)}</Tx></div>
     {e.sub && <div style={fin(t, A(c, e.subAt, at + .55), .5)}><Tx s={34} c={TH.sub} style={{marginTop: 26, whiteSpace: 'pre'}}>{rich(e.sub)}</Tx></div>}</Col>; };
 
@@ -46,7 +46,7 @@ const ZNum = ({t, c, e}) => { const at = A(c, e.at, .3); if (t < Math.min(at, A(
   if (e.to != null) { const v = lerp(e.from || 0, e.to, eo(seg(t, at, land))); const txt = e.dec ? v.toFixed(e.dec) : Math.round(v).toLocaleString('en-US'); body = <>{e.pre ?? ''}{txt}<span style={{color: TH.accent}}>{e.unit ?? ''}</span></>; }
   else body = rich(e.text);
   const bar = e.bar, sg = e.segs; const bw = (bar && bar.w) || (sg && sg.w) || 980; const bk = bar ? eo(seg(t, A(c, bar.at, land), A(c, bar.at, land) + (bar.d || 1.1))) : 0;
-  return <Col dy={e.dy ?? -14}>
+  return <Col dy={e.dy ?? -14} dx={e.dx}>
     {e.cap && <div style={fin(t, A(c, e.capAt, at - .05), .5)}><Tx s={36} c={TH.sub} style={{marginBottom: 6, whiteSpace: 'pre'}}>{rich(e.cap)}</Tx></div>}
     <div style={{opacity: t < at ? 0 : seg(t, at, at + .3), transform: `scale(${t >= land ? lerp(1.025, 1, eo5(seg(t, land, land + .4))) : 1})`}}><Tx s={s} w={TH.numW} f={TH.numFont} lh={1.08} ls={s * (TH.numTrack ?? -.02)} style={{whiteSpace: 'nowrap', textShadow: '0 10px 60px rgba(0,0,0,.55)'}}>{body}</Tx></div>
     {e.sub && <div style={up_(t, A(c, e.subAt, at + .7), .5, 10)}><Tx s={38} c={TH.sub} style={{marginTop: 14, whiteSpace: 'pre', textAlign: 'center'}}>{rich(e.sub)}</Tx></div>}
@@ -99,7 +99,7 @@ const ZLine = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 
 // a sentence in type: a short verified quote with who said it, or a plain statement (a paraphrase says so in its small line)
 const ZWords = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const ta = A(c, e.typeAt, at); const typed = e.type ? Math.floor(clamp((t - ta) / (e.type === true ? 2.2 : e.type)) * plainLen(e.text)) : null;
-  return <AbsoluteFill>{e.veil && <AbsoluteFill style={{background: `rgba(6,6,7,${e.veil * seg(t, at, at + .5)})`}}/>}<Col dy={e.dy ?? -8}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={e.veil ? TH.sub : TH.dim} style={{marginBottom: 30}}>{e.top}</Tx></div>}
+  return <AbsoluteFill>{e.veil && <AbsoluteFill style={{background: `rgba(6,6,7,${e.veil * seg(t, at, at + .5)})`}}/>}<Col dy={e.dy ?? -8} dx={e.dx}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={e.veil ? TH.sub : TH.dim} style={{marginBottom: 30}}>{e.top}</Tx></div>}
     <div style={{maxWidth: e.w ?? 1360, textAlign: 'center', ...(e.type ? {} : up_(t, A(c, e.textAt, at + .05), .6))}}><Tx s={e.s ?? 74} w={e.wt ?? TH.labW} lh={1.22}>{typed != null ? richN(e.text, typed) : rich(e.text)}</Tx></div>
     {e.by && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 40, ...fin(t, A(c, e.byAt, (e.type ? ta + 2.3 : at + .7)), .5)}}><div style={{width: 40, height: 3, background: TH.accent, borderRadius: 2}}/><Tx s={30} c={TH.sub}>{e.by}</Tx></div>}</Col></AbsoluteFill>; };
 

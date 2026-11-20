@@ -55,19 +55,19 @@ export const Tiles = ({t, at = 0, n = 100, per = 10, d = 40, g = 8, bad = 15, ma
   </div>; };
 
 // the export limit: chips ranked by performance, and a line the regulator moves. keys: [[time, level 0..1], ...]
-export const Limit = ({t, at = 0, w = 1300, h = 560, keys = [[0, .6]], chips = [], lineLabel = 'EXPORT LIMIT', axis = 'PERFORMANCE'}) => { if (t < at) return null; let lv = keys[0][1];
+export const Limit = ({t, at = 0, w = 1300, h = 560, keys = [[0, .6]], chips = [], lineLabel = 'export limit', axis = 'performance'}) => { if (t < at) return null; let lv = keys[0][1];
   for (let i = 0; i < keys.length - 1; i++) { if (t >= keys[i + 1][0]) lv = keys[i + 1][1]; else if (t > keys[i + 1][0] - .7) lv = lerp(keys[i][1], keys[i + 1][1], eio(seg(t, keys[i + 1][0] - .7, keys[i + 1][0]))); }
   const lk = eo(seg(t, keys[0][0], keys[0][0] + .6)); const cw = Math.min(210, (w - 140) / chips.length - 26);
   return <div style={{width: w, height: h + 70, position: 'relative', ...fadeIn(t, at, .35)}}>
     <div style={{position: 'absolute', left: 60, top: 0, width: 2, height: h, background: NV.line}}/><div style={{position: 'absolute', left: 60, top: h, width: w - 60, height: 2, background: NV.line}}/>
-    <div style={{position: 'absolute', left: -h / 2 + 10, top: h / 2 - 14, width: h, textAlign: 'center', transform: 'rotate(-90deg)'}}><Mono s={22} c={NV.dim} ls={3}>{axis} →</Mono></div>
+    <div style={{position: 'absolute', left: -h / 2 + 10, top: h / 2 - 14, width: h, textAlign: 'center', transform: 'rotate(-90deg)'}}><T s={26} c={NV.dim}>{axis} →</T></div>
     {chips.map((c, i) => { if (t < c.at) return null; const k = eo5(seg(t, c.at, c.at + .5)); const blocked = c.v > lv + .005; const bh = h * c.v * k; const x = 110 + i * (cw + 26);
       return <div key={i} style={{position: 'absolute', left: x, top: h - bh, width: cw}}>
-        <div style={{position: 'absolute', left: 0, top: -74, width: cw, textAlign: 'center', ...fadeIn(t, c.at + .3)}}><T s={40} w={800} c={blocked ? NV.red : NV.text}>{c.name}</T>{c.sub && <T s={21} c={NV.dim}>{c.sub}</T>}</div>
+        <div style={{position: 'absolute', left: 0, top: -74, width: cw, textAlign: 'center', ...fadeIn(t, c.at + .3)}}><T s={40} w={700} c={blocked ? NV.red : NV.text}>{c.name}</T>{c.sub && <T s={22} c={NV.dim} style={{whiteSpace: 'nowrap'}}>{c.sub}</T>}</div>
         <div style={{width: cw, height: bh, background: blocked ? hexA(NV.red, .8) : (c.dim ? '#3a3f37' : NV.green), borderRadius: '6px 6px 0 0'}}/>
-        <div style={{position: 'absolute', left: 0, top: bh + 14, width: cw, textAlign: 'center', ...fadeIn(t, c.at + .4)}}><Mono s={21} w={700} c={blocked ? NV.red : NV.green}>{blocked ? 'BLOCKED' : 'ALLOWED'}</Mono></div></div>; })}
+        <div style={{position: 'absolute', left: 0, top: bh + 14, width: cw, textAlign: 'center', ...fadeIn(t, c.at + .4)}}><T s={26} w={500} c={blocked ? NV.red : NV.sub}>{blocked ? 'blocked' : 'allowed'}</T></div></div>; })}
     {t >= keys[0][0] && <div style={{position: 'absolute', left: 60, top: h * (1 - lv) - 2, width: (w - 60) * lk, height: 0, borderTop: `4px dashed ${NV.red}`}}/>}
-    {t >= keys[0][0] && <div style={{position: 'absolute', right: 0, top: h * (1 - lv) - 46, ...fadeIn(t, keys[0][0] + .3)}}><Mono s={24} w={700} c={NV.red} ls={2}>{lineLabel}</Mono></div>}
+    {t >= keys[0][0] && <div style={{position: 'absolute', right: 0, top: h * (1 - lv) - 46, ...fadeIn(t, keys[0][0] + .3)}}><T s={28} w={600} c={NV.red}>{lineLabel}</T></div>}
   </div>; };
 
 // an envelope that opens; the sheet inside carries only what is known about the letter (who wrote to whom)

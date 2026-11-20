@@ -138,43 +138,60 @@
     "seed": 153,
     "els": [
      {
-      "k": "zline",
-      "w": 1200,
-      "ls": 84,
-      "ss": 28,
-      "cap": "the chips Nvidia may sell to China",
+      "k": "t",
+      "y": 212,
       "at": 0.25,
-      "items": [
+      "text": "the chips Nvidia may sell to China",
+      "s": 34,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "limit",
+      "y": 330,
+      "w": 900,
+      "h": 470,
+      "at": 0.1,
+      "keys": [
+       [
+        0.3,
+        0.62
+       ],
+       [
+        "tight",
+        0.44
+       ]
+      ],
+      "chips": [
        {
-        "label": "top chips",
-        "sub": "",
+        "name": "top chips",
+        "v": 0.82,
         "at": 0.5,
-        "badAt": 1.0,
-        "bad": "restricted, 2022"
+        "sub": "2022"
        },
        {
-        "label": "A800",
-        "sub": "slower, built to fit under the limit",
-        "at": [
-         "a800",
-         -0.3
-        ],
-        "badAt": [
-         "caught",
-         -0.1
-        ],
-        "bad": "caught by the tighter limit, 2023"
+        "name": "A800",
+        "v": 0.56,
+        "at": "a800",
+        "sub": "slower, built for China"
        },
        {
-        "label": "H20",
-        "sub": "slower again, built for China",
-        "at": [
-         "h20",
-         -0.3
-        ]
+        "name": "H20",
+        "v": 0.27,
+        "at": "h20",
+        "sub": "slower again"
        }
-      ]
+      ],
+      "x": 510
      }
+    ],
+    "src": "Bar heights illustrate the idea; they are not measured performance.",
+    "fit": [
+     1.25,
+     0,
+     -20,
+     960,
+     540
     ]
    },
    "start": 20.524,
@@ -205,15 +222,19 @@
     ],
     [
      "tick",
-     24.474
+     24.774
     ],
     [
      "tick",
-     35.224
+     35.524
     ],
     [
      "thud",
-     21.524
+     28.974
+    ],
+    [
+     "ui",
+     20.824
     ]
    ]
   },

@@ -1761,29 +1761,109 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "gulf_glint",
-      "ext": "jpg",
-      "at": 0,
-      "credit": "The Gulf of Mexico, from the Space Station, January 2019 \u00b7 Photo: NASA",
-      "label": "The booster",
-      "sub": "its computers abort the landing and send it out to sea, where it explodes",
-      "zoom": [
-       1.03,
-       1.12
+      "k": "profile",
+      "y": 220,
+      "w": 1420,
+      "h": 640,
+      "pts": [
+       [
+        0.08,
+        0.0
+       ],
+       [
+        0.1,
+        0.3
+       ],
+       [
+        0.18,
+        0.6
+       ],
+       [
+        0.3,
+        0.82
+       ],
+       [
+        0.42,
+        0.9
+       ]
       ],
-      "labAt": [
-       "not",
-       0.2
+      "go": [
+       0.2,
+       1.6
       ],
-      "subAt": [
+      "veh": "booster",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0,
+        "at": 0.3,
+        "label": "The tower",
+        "side": "below"
+       },
+       {
+        "u": 1,
+        "at": 1.6,
+        "label": "Turns back",
+        "side": "left",
+        "dy": -50
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.42,
+         0.9
+        ],
+        [
+         0.7,
+         0.7
+        ],
+        [
+         0.74,
+         0.12
+        ]
+       ],
+       "at": [
+        "abort",
+        -0.2
+       ],
+       "d": 2.4,
+       "c": "#ff5b4d"
+      },
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": [
        "abort",
        -0.3
-      ]
+      ],
+      "text": "its computers abort the catch",
+      "s": 50,
+      "x": 1130
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": [
+       "sea",
+       -0.2
+      ],
+      "text": "the booster goes out to sea, and explodes",
+      "s": 34,
+      "c": "sub",
+      "x": 1132
      }
     ],
     "seed": 230,
-    "flat": true
+    "fit": [
+     1.127,
+     18.0,
+     15.0,
+     942.0,
+     506.0
+    ]
    },
    "start": 207.773,
    "dur": 7.54,
@@ -1795,11 +1875,24 @@
     "L_p11_31": 0.0,
     "E_p11_31": 7.04
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p11_31"
    ],
-   "snd": []
+   "snd": [
+    [
+     "whoosh1",
+     207.973
+    ],
+    [
+     "ui",
+     208.073
+    ],
+    [
+     "ui",
+     209.373
+    ]
+   ]
   },
   {
    "name": "both11",

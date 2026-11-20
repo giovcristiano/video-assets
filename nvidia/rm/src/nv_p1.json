@@ -1626,22 +1626,40 @@
          37
         ],
         "at": 0.9
-       },
-       {
-        "b": [
-         599,
-         72,
-         615,
-         37
-        ],
-        "at": [
-         "gfx",
-         -0.3
-        ]
        }
       ],
       "cap": "Nvidia's own blog, 26 September 2023",
+      "out": [
+       "bad",
+       -0.6
+      ],
       "at": 0.2
+     },
+     {
+      "k": "grid",
+      "y": 300,
+      "cols": 36,
+      "rows": 11,
+      "cell": 35,
+      "mode": "one",
+      "speed": 9,
+      "at": [
+       "bad",
+       -0.15
+      ],
+      "x": 330
+     },
+     {
+      "k": "t",
+      "y": 770,
+      "at": [
+       "gfx",
+       -0.3
+      ],
+      "text": "an ordinary chip: one pixel at a time",
+      "s": 44,
+      "c": "sub",
+      "cx": true
      }
     ]
    },
@@ -1667,8 +1685,10 @@
      157.842
     ],
     [
-     "mark",
-     161.332
+     "ticks",
+     159.772,
+     8,
+     0.14
     ]
    ]
   },
@@ -1772,10 +1792,22 @@
     "seed": 25,
     "els": [
      {
+      "k": "wafer",
+      "y": 190,
+      "size": 700,
+      "n": 70,
+      "at": [
+       "only",
+       -0.2
+      ],
+      "dur": 2.2,
+      "x": 190
+     },
+     {
       "k": "znum",
       "cap": "startups chasing the same idea: around",
       "to": 70,
-      "s": 320,
+      "s": 300,
       "capAt": [
        "only",
        -0.3
@@ -1784,7 +1816,13 @@
        "seventy",
        -0.5
       ],
-      "dur": 0.9
+      "dur": 0.9,
+      "dx": 430,
+      "sub": "each square: one startup",
+      "subAt": [
+       "seventy",
+       0.6
+      ]
      }
     ]
    },
@@ -1801,6 +1839,12 @@
     "p1_15"
    ],
    "snd": [
+    [
+     "ticks",
+     177.142,
+     8,
+     0.275
+    ],
     [
      "roll",
      178.792,
@@ -1929,6 +1973,18 @@
     "seed": 27,
     "els": [
      {
+      "k": "zbricks",
+      "y": 450,
+      "at": [
+       "forty",
+       -0.5
+      ],
+      "n": 1,
+      "size": 170,
+      "sfx": [],
+      "x": 400
+     },
+     {
       "k": "znum",
       "cap": "in the bank, to start: about",
       "pre": "$",
@@ -1939,7 +1995,8 @@
        "forty",
        -0.45
       ],
-      "dur": 0.6
+      "dur": 0.6,
+      "dx": 260
      }
     ]
    },
@@ -1973,21 +2030,41 @@
     "seed": 28,
     "els": [
      {
-      "k": "zwords",
-      "top": "Priem's first idea for a name",
-      "text": "Primal Graphics",
-      "s": 130,
-      "wt": 700,
+      "k": "t",
+      "y": 170,
       "at": 0.3,
-      "textAt": [
-       "primal",
-       -0.5
+      "text": "Priem's first idea for a name",
+      "s": 36,
+      "c": "dim",
+      "x": 178
+     },
+     {
+      "k": "zprimal",
+      "y": 0,
+      "sfx": [
+       [
+        "tick",
+        "pr"
+       ],
+       [
+        "tick",
+        "mal"
+       ]
       ],
-      "by": "Pri-em + Mal-achowsky \u00b7 and no Huang",
-      "byAt": [
-       "pr",
-       -0.2
-      ]
+      "x": 0,
+      "stamp": false
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": [
+       "no",
+       -0.1
+      ],
+      "text": "and no Huang",
+      "s": 64,
+      "c": "sub",
+      "x": 1240
      }
     ]
    },
@@ -2005,7 +2082,16 @@
    "lines": [
     "p1_18"
    ],
-   "snd": []
+   "snd": [
+    [
+     "tick",
+     197.782
+    ],
+    [
+     "tick",
+     198.532
+    ]
+   ]
   },
   {
    "name": "invidia",
@@ -2014,31 +2100,17 @@
     "seed": 29,
     "els": [
      {
-      "k": "zphoto",
-      "src": "nv_sign",
-      "ext": "jpg",
-      "at": 0,
-      "credit": "The sign at Nvidia's headquarters today, Santa Clara \u00b7 Photo: Will Buckner \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
-      "label": "Nvidia",
-      "sub": "from invidia, the Latin word for envy",
-      "pos": "50% 30%",
-      "zoom": [
-       1.1,
-       1.03
+      "k": "zinvidia",
+      "y": 0,
+      "sfx": [
+       [
+        "whoosh1",
+        "inv"
+       ]
       ],
-      "lx": 1330,
-      "ly": 150,
-      "labAt": [
-       "settle",
-       0.2
-      ],
-      "subAt": [
-       "inv",
-       -0.3
-      ]
+      "x": 560
      }
-    ],
-    "flat": true
+    ]
    },
    "start": 201.502,
    "dur": 5.31,
@@ -2049,11 +2121,16 @@
     "L_p1_19": 0.0,
     "E_p1_19": 4.71
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p1_19"
    ],
-   "snd": []
+   "snd": [
+    [
+     "whoosh1",
+     203.942
+    ]
+   ]
   },
   {
    "name": "twenty",
@@ -2061,6 +2138,44 @@
    "props": {
     "seed": 30,
     "els": [
+     {
+      "k": "t",
+      "y": 196,
+      "at": [
+       "twenty",
+       -0.4
+      ],
+      "text": "one square: the $40,000 they started with",
+      "s": 30,
+      "c": "dim",
+      "x": 152
+     },
+     {
+      "k": "zbricks",
+      "y": 250,
+      "at": [
+       "twenty",
+       -0.7
+      ],
+      "n": 500,
+      "cols": 25,
+      "size": 24,
+      "gap": 6,
+      "d": 1.5,
+      "tag": null,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "twenty",
+         -0.3
+        ],
+        10,
+        0.14
+       ]
+      ],
+      "x": 150
+     },
      {
       "k": "znum",
       "cap": "raised from investors",
@@ -2077,7 +2192,8 @@
       "subAt": [
        "seq",
        -0.3
-      ]
+      ],
+      "dx": 440
      }
     ]
    },
@@ -2094,6 +2210,12 @@
     "p1_20"
    ],
    "snd": [
+    [
+     "ticks",
+     207.422,
+     10,
+     0.14
+    ],
     [
      "roll",
      207.272,
@@ -2112,6 +2234,19 @@
     "seed": 31,
     "els": [
      {
+      "k": "wafer",
+      "y": 190,
+      "size": 700,
+      "n": 70,
+      "at": -3,
+      "killAt": "two",
+      "keep": [
+       0,
+       1
+      ],
+      "x": 190
+     },
+     {
       "k": "znum",
       "cap": "of those seventy startups, only",
       "text": "2",
@@ -2125,7 +2260,22 @@
       "subAt": [
        "two",
        0.6
-      ]
+      ],
+      "dx": 430
+     },
+     {
+      "k": "t",
+      "y": 830,
+      "at": [
+       "this",
+       -0.2
+      ],
+      "text": "the green one is Nvidia",
+      "s": 38,
+      "c": "green",
+      "w": 600,
+      "align": "center",
+      "x": 1090
      }
     ]
    },
@@ -2147,6 +2297,10 @@
     "p1_22"
    ],
    "snd": [
+    [
+     "power",
+     213.482
+    ],
     [
      "ui",
      213.082

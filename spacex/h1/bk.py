@@ -83,7 +83,7 @@ def _znum(e, at, ok, items):
 def _zline(e, at, ok, items):
     o = [('tick', _ref(i['at'])) for i in items('items')]; bad = [i['badAt'] for i in e.get('items', []) if i.get('badAt') is not None]
     return o + ([('thud', _ref(bad[0]))] if bad else [])
-SND_MORE.update({'zshot': _zshot, 'znum': _znum, 'zdate': _one('ui'), 'zwho': _one('pop'), 'zline': _zline, 'zlist': _its('tick'),
+SND_MORE.update({'zpair': _its('pop'), 'zshot': _zshot, 'znum': _znum, 'zdate': _one('ui'), 'zwho': _one('pop'), 'zline': _zline, 'zlist': _its('tick'),
  'zwords': lambda e, at, ok, items: ([('type', _ref(at), e['type'] if e.get('type') not in (None, True) else 2.2, 14)] if e.get('type') and ok else [])})
 import re as _re
 # ---- fourth pass (20 Nov, night). Gio: "too AI-ish... copy/paste lazy templating", "get rid of all the sources that aren't pictures or quotes".

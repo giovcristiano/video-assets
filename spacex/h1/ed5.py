@@ -6,11 +6,13 @@ The entries live in h1/e<N>.py, one file per chapter."""
 import os, importlib
 from bk import *
 ED = {}; KEEP = 'KEEP'
-def e(n, name, els, map=None, cues=None, note=None, flat=True, enter=None, snd=()):
-    ED[(n, name)] = dict(els=list(els), map=map, cues=cues or {}, note=note, flat=flat, enter=enter, snd=list(snd))
+def e(n, name, els, map=None, cues=None, note=None, flat=True, enter=None, snd=(), fit=None):
+    """fit = a scale for the layer of drawn elements (the film's own animations), about the centre of the frame, or [scale, dx, dy]"""
+    ED[(n, name)] = dict(els=list(els), map=map, cues=cues or {}, note=note, flat=flat, enter=enter, snd=list(snd), fit=fit)
 def apply(PARTS):
     for n in PARTS:
         if os.path.exists(f'{ROOT}/h1/e{n}.py'): importlib.import_module(f'e{n}')
+    if os.path.exists(f'{ROOT}/h1/a6.py'): importlib.import_module('a6')   # sixth pass: the company's own animations, back as single beats (these entries replace the chapter files' entries for the same scenes)
     seen = set()
     for n, scs in PARTS.items():
         for sc in scs:
@@ -22,6 +24,7 @@ def apply(PARTS):
             elif x['map'] != KEEP: p['map'] = x['map']
             if x['note']: p['src'] = x['note']
             else: p.pop('src', None)
+            if x.get('fit'): f = x['fit'] if isinstance(x['fit'], (list, tuple)) else [x['fit'], 0, 0]; p['fit'] = [f[0], f[1], f[2], 960, 540]
             if x['flat']: p['flat'] = True
             else: p.pop('flat', None)
             if x['enter']: sc['enter'] = x['enter']
@@ -29,5 +32,5 @@ def apply(PARTS):
     miss = set(ED) - seen; assert not miss, f'e<N>.py names scenes that do not exist: {miss}'
 def todo(PARTS):
     """scenes still in the old look"""
-    EDK = ('zveil', 'zphoto', 'zdate', 'znum', 'zshot', 'zwho', 'zline', 'zwords', 'zlist')
+    EDK = ('zveil', 'zpair', 'zphoto', 'zdate', 'znum', 'zshot', 'zwho', 'zline', 'zwords', 'zlist')
     return {n: [sc['name'] for sc in scs if sc.get('comp') == 't' and (n, sc['name']) not in ED and not any(q['k'] in EDK for q in sc['props'].get('els', [])) and not (sc['props'].get('map') and not sc['props'].get('els'))] for n, scs in PARTS.items()}

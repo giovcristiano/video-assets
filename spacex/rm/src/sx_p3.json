@@ -38,8 +38,8 @@
          70
         ],
         "at": [
-         "push",
-         -0.3
+         "re",
+         -1.2
         ]
        },
        {
@@ -50,13 +50,44 @@
          70
         ],
         "at": [
-         "push",
-         -0.02
+         "re",
+         -0.92
         ]
        }
       ],
       "cap": "Space.com, August 2008",
+      "out": [
+       "re",
+       -0.6
+      ],
       "at": 0.3
+     },
+     {
+      "k": "engines",
+      "y": 170,
+      "n": 1,
+      "size": 580,
+      "at": [
+       "re",
+       -0.4
+      ],
+      "lit": [
+       "push",
+       -0.2
+      ],
+      "x": 670
+     },
+     {
+      "k": "t",
+      "y": 850,
+      "at": [
+       "push",
+       -0.2
+      ],
+      "text": "a new engine: still pushing after shutdown",
+      "s": 46,
+      "c": "sub",
+      "cx": true
      }
     ],
     "seed": 44
@@ -85,11 +116,17 @@
     ],
     [
      "mark",
-     15.519
+     12.259
     ],
     [
      "mark",
-     15.799
+     12.539
+    ],
+    [
+     "ticks",
+     15.619,
+     1,
+     0.06
     ]
    ]
   },
@@ -99,42 +136,54 @@
    "props": {
     "els": [
      {
-      "k": "znum",
-      "cap": "between engine shutdown and stage separation",
-      "text": "1.5 [[seconds]]",
-      "s": 230,
-      "capAt": 0.3,
+      "k": "gap",
+      "y": 210,
+      "w": 1420,
+      "h": 400,
       "at": [
-       "half",
-       -0.6
+       "gap",
+       -0.2
       ],
-      "sub": "not long enough",
-      "subAt": [
-       "long",
-       -0.3
+      "moveAt": [
+       "fix",
+       0.2
       ],
+      "x": 250,
       "out": [
-       "two",
-       -0.9
+       "words",
+       -0.55
       ]
      },
      {
-      "k": "zwords",
-      "text": "\u201ca second or two more\u201d",
-      "s": 110,
+      "k": "t",
+      "y": 800,
       "at": [
        "two",
-       -0.7
+       -0.5
       ],
-      "by": "what would have saved the rocket, Musk tells reporters",
-      "byAt": [
-       "two",
-       0.9
-      ],
+      "text": "\u201ca second or two more\u201d",
+      "s": 64,
       "out": [
        "words",
-       -0.5
-      ]
+       -0.55
+      ],
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 892,
+      "at": [
+       "two",
+       0.6
+      ],
+      "text": "what would have saved the rocket, Musk tells reporters",
+      "s": 32,
+      "c": "sub",
+      "out": [
+       "words",
+       -0.55
+      ],
+      "cx": true
      },
      {
       "k": "zshot",
@@ -161,7 +210,14 @@
       ]
      }
     ],
-    "seed": 45
+    "seed": 45,
+    "fit": [
+     1.14,
+     0,
+     30,
+     960,
+     540
+    ]
    },
    "start": 19.079,
    "dur": 21.16,
@@ -194,7 +250,11 @@
    "snd": [
     [
      "ui",
-     21.649
+     18.909
+    ],
+    [
+     "whoosh1",
+     30.159
     ],
     [
      "paper",
@@ -292,18 +352,43 @@
    "props": {
     "els": [
      {
+      "k": "crumple",
+      "y": 330,
+      "w": 1260,
+      "at": 0.1,
+      "hitAt": [
+       "dam",
+       -0.1
+      ],
+      "x": 330,
+      "out": [
+       "weeks",
+       -0.95
+      ]
+     },
+     {
       "k": "znum",
-      "cap": "damaged on the way by the change in air pressure \u00b7 repaired on the island in about",
+      "cap": "repaired on the island in about",
       "text": "2 [[weeks]]",
       "s": 240,
-      "capAt": 0.3,
+      "capAt": [
+       "weeks",
+       -0.75
+      ],
       "at": [
        "weeks",
        -0.5
       ]
      }
     ],
-    "seed": 47
+    "seed": 47,
+    "fit": [
+     1.3,
+     0,
+     0,
+     960,
+     540
+    ]
    },
    "start": 44.419,
    "dur": 6.89,
@@ -326,6 +411,14 @@
    "snd": [
     [
      "ui",
+     44.519
+    ],
+    [
+     "thud",
+     46.289
+    ],
+    [
+     "ui",
      49.439
     ]
    ]
@@ -336,11 +429,20 @@
    "props": {
     "els": [
      {
+      "k": "veh",
+      "y": 110,
+      "kind": "falcon1",
+      "h": 840,
+      "at": 0,
+      "x": 520
+     },
+     {
       "k": "znum",
+      "dx": 320,
       "cap": "no customer on board this time, just",
       "to": 165,
       "unit": " kg",
-      "s": 270,
+      "s": 240,
       "capAt": 0.3,
       "at": [
        "kg",
@@ -442,7 +544,29 @@
        1.04,
        1.2
       ],
-      "labAt": 0.3
+      "labAt": 0.3,
+      "out": [
+       "burn",
+       -0.6
+      ]
+     },
+     {
+      "k": "staging",
+      "y": 110,
+      "h": 840,
+      "at": [
+       "burn",
+       -0.45
+      ],
+      "sepAt": [
+       "sep",
+       0.2
+      ],
+      "okAt": [
+       "alone",
+       -0.2
+      ],
+      "x": 800
      }
     ],
     "seed": 50,
@@ -460,12 +584,25 @@
     "L_p3_14": 4.52,
     "E_p3_14": 7.499
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p3_13",
     "p3_14"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     66.099
+    ],
+    [
+     "lock",
+     67.859
+    ],
+    [
+     "whoosh1",
+     70.799
+    ]
+   ]
   },
   {
    "name": "orbit",
@@ -473,15 +610,38 @@
    "props": {
     "els": [
      {
-      "k": "zshot",
-      "src": "space_f1",
-      "w": 1400,
-      "hl": [],
-      "cap": "Space.com, 28 September 2008",
-      "at": 0.2
+      "k": "orbit",
+      "y": 70,
+      "size": 800,
+      "at": 0,
+      "goAt": [
+       "first",
+       -0.6
+      ],
+      "label": "FALCON 1 \u00b7 IN ORBIT",
+      "x": 560
+     },
+     {
+      "k": "t",
+      "y": 950,
+      "at": [
+       "first",
+       -0.3
+      ],
+      "text": "the first privately built liquid-fuelled rocket to reach orbit",
+      "s": 40,
+      "c": "sub",
+      "cx": true
      }
     ],
-    "seed": 51
+    "seed": 51,
+    "fit": [
+     1.067,
+     -34.0,
+     -94.0,
+     994.0,
+     622.0
+    ]
    },
    "start": 72.608,
    "dur": 5.518,
@@ -498,8 +658,12 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      72.608
+    ],
+    [
+     "whoosh1",
+     73.188
     ]
    ]
   },
@@ -945,29 +1109,65 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "slc40_2009",
-      "ext": "jpg",
-      "at": 0,
-      "credit": "Its launch pad at Cape Canaveral, 2009 \u00b7 Photo: NASA",
-      "label": "Falcon 9",
-      "sub": "the rocket NASA has just hired has never flown",
-      "zoom": [
-       1.03,
-       1.12
+      "k": "lineup",
+      "y": 90,
+      "px": 11,
+      "base": 830,
+      "gap": 240,
+      "items": [
+       {
+        "kind": "falcon1",
+        "name": "Falcon 1",
+        "at": 0.3,
+        "note": "reached orbit once"
+       },
+       {
+        "kind": "falcon9",
+        "name": "Falcon 9",
+        "at": [
+         "f9",
+         -0.4
+        ],
+        "note": "what NASA hired",
+        "hi": true,
+        "m": 55
+       }
       ],
-      "labAt": [
-       "f9",
+      "x": 440
+     },
+     {
+      "k": "t",
+      "y": 420,
+      "at": [
+       "hired",
        -0.3
       ],
-      "subAt": [
+      "text": "the rocket NASA has just hired",
+      "s": 46,
+      "c": "sub",
+      "x": 1060
+     },
+     {
+      "k": "t",
+      "y": 490,
+      "at": [
        "flown",
        -0.5
-      ]
+      ],
+      "text": "has never flown",
+      "s": 84,
+      "w": 700,
+      "x": 1060
      }
     ],
     "seed": 60,
-    "flat": true
+    "fit": [
+     1.0,
+     -94.0,
+     -24.0,
+     1054.0,
+     566.0
+    ]
    },
    "start": 130.776,
    "dur": 7.792,
@@ -979,11 +1179,20 @@
     "L_p3_26": -0.0,
     "E_p3_26": 6.292
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p3_26"
    ],
-   "snd": []
+   "snd": [
+    [
+     "tick",
+     131.076
+    ],
+    [
+     "tick",
+     134.296
+    ]
+   ]
   }
  ],
  "lines": [

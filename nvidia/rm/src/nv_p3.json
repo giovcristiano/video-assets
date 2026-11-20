@@ -49,24 +49,40 @@
       ]
      },
      {
-      "k": "znum",
-      "cap": "one frame of this video, 1920 \u00d7 1080",
-      "to": 2073600,
-      "s": 230,
-      "capAt": [
-       "frame",
-       0.9
-      ],
+      "k": "grid",
+      "y": 130,
+      "cols": 34,
+      "rows": 19,
+      "cell": 30,
+      "mode": "all",
       "at": [
        "millions",
-       -1.0
+       -0.6
       ],
-      "dur": 1.6,
-      "sub": "pixels \u00b7 a graphics chip works them out [[at the same time]]",
-      "subAt": [
+      "x": 450
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": [
+       "millions",
+       -0.3
+      ],
+      "text": "one frame of this video: [[2,073,600]] pixels",
+      "s": 52,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 846,
+      "at": [
        "same",
-       -0.4
-      ]
+       -0.3
+      ],
+      "text": "a graphics chip works them out at the same time",
+      "s": 38,
+      "c": "sub",
+      "cx": true
      }
     ],
     "flat": true
@@ -87,13 +103,8 @@
    ],
    "snd": [
     [
-     "roll",
-     14.48,
-     16.08
-    ],
-    [
-     "land",
-     16.08
+     "ui",
+     14.88
     ]
    ]
   },
@@ -152,20 +163,79 @@
     "seed": 53,
     "els": [
      {
-      "k": "znum",
-      "text": "[[GPU]]",
-      "s": 280,
-      "cap": "a kitchen with thousands of line cooks",
-      "capAt": [
+      "k": "t",
+      "y": 110,
+      "at": 0.1,
+      "text": "GPU",
+      "s": 160,
+      "wt": 800,
+      "c": "green",
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 306,
+      "at": [
        "cooks",
        -0.3
       ],
-      "at": 0.1,
-      "sub": "each one flips a burger \u00b7 [[all at once]]",
-      "subAt": [
+      "text": "a kitchen with thousands of line cooks",
+      "s": 40,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "grid",
+      "y": 430,
+      "cols": 42,
+      "rows": 9,
+      "cell": 36,
+      "round": true,
+      "mode": "one",
+      "speed": 40,
+      "at": "cooks",
+      "out": [
+       "once",
+       -0.1
+      ],
+      "x": 204
+     },
+     {
+      "k": "grid",
+      "y": 430,
+      "cols": 42,
+      "rows": 9,
+      "cell": 36,
+      "round": true,
+      "mode": "all",
+      "at": [
+       "once",
+       -0.1
+      ],
+      "x": 204
+     },
+     {
+      "k": "t",
+      "y": 810,
+      "at": [
        "flip",
        -0.3
-      ]
+      ],
+      "text": "each one flips a burger",
+      "s": 46,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 880,
+      "at": [
+       "once",
+       -0.2
+      ],
+      "text": "all at once",
+      "s": 46,
+      "c": "green",
+      "cx": true
      }
     ]
    },
@@ -185,8 +255,14 @@
    ],
    "snd": [
     [
+     "ticks",
+     27.975,
+     8,
+     0.14
+    ],
+    [
      "ui",
-     26.265
+     31.805
     ]
    ]
   },
@@ -286,32 +362,33 @@
       ],
       "out": [
        "soft",
-       -0.45
+       -0.2
       ]
      },
      {
-      "k": "zshot",
-      "src": "nv_tl_2006",
-      "w": 640,
-      "hl": [
-       {
-        "b": [
-         60,
-         636,
-         112,
-         50
-        ],
-        "at": [
-         "cuda",
-         -0.1
-        ]
-       }
-      ],
-      "cap": "Nvidia's own history page",
+      "k": "zdots",
+      "y": 290,
       "at": [
-       "soft",
-       -0.3
-      ]
+       "cuda",
+       -0.35
+      ],
+      "word": "CUDA",
+      "size": 44,
+      "gap": 12,
+      "sfx": [],
+      "x": 288
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": [
+       "cuda",
+       0.5
+      ],
+      "text": "a piece of software, released by Nvidia in 2006",
+      "s": 40,
+      "c": "sub",
+      "cx": true
      }
     ]
    },
@@ -332,14 +409,6 @@
     [
      "ui",
      48.555
-    ],
-    [
-     "paper",
-     50.255
-    ],
-    [
-     "mark",
-     52.065
     ]
    ]
   },
@@ -467,23 +536,50 @@
     "seed": 58,
     "els": [
      {
-      "k": "znum",
-      "text": "CUDA [[built in]]",
-      "s": 180,
-      "cap": "in every Nvidia gaming card",
-      "capAt": [
+      "k": "card3d",
+      "y": 0,
+      "n": 2,
+      "layout": "row",
+      "ats": [
+       [
+        "builds",
+        -0.3
+       ],
+       [
+        "builds",
+        -0.1
+       ]
+      ],
+      "pos": [
+       0,
+       0.9,
+       0
+      ],
+      "scale": 0.66,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 770,
+      "at": [
        "gaming",
        -0.3
       ],
+      "text": "CUDA, built into every gaming card",
+      "s": 54,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 852,
       "at": [
-       "builds",
-       -0.2
-      ],
-      "sub": "each one now costs more to produce",
-      "subAt": [
        "exp",
        -0.3
-      ]
+      ],
+      "text": "each one now costs more to produce",
+      "s": 38,
+      "c": "sub",
+      "cx": true
      }
     ]
    },
@@ -502,8 +598,12 @@
    ],
    "snd": [
     [
-     "ui",
-     62.63
+     "whoosh1",
+     62.53
+    ],
+    [
+     "whoosh1",
+     62.73
     ]
    ]
   },
@@ -647,11 +747,38 @@
       ]
      },
      {
+      "k": "zchips",
+      "y": 440,
+      "at": [
+       "two",
+       -0.6
+      ],
+      "fail": [
+       "two",
+       -0.1
+      ],
+      "n": 30,
+      "cols": 10,
+      "bad": [
+       2,
+       7,
+       9,
+       13,
+       16,
+       18,
+       24,
+       27
+      ],
+      "sfx": [],
+      "x": 170
+     },
+     {
       "k": "znum",
       "cap": "a charge of about",
       "pre": "$",
       "to": 200,
       "unit": "M",
+      "s": 240,
       "capAt": [
        "two",
        -0.6
@@ -661,9 +788,11 @@
        -0.35
       ],
       "dur": 1.0,
-      "sub": "the top of the range Nvidia gave that day: $150 million to $200 million"
+      "sub": "from a range of $150 million to $200 million",
+      "dx": 385
      }
-    ]
+    ],
+    "src": "The tray of chips is an illustration, not a count."
    },
    "start": 79.562,
    "dur": 11.13,

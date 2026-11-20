@@ -7,11 +7,13 @@ import os, importlib
 from bk import *
 ED = {}; KEEP = 'KEEP'
 EDK = ('zveil', 'zpair', 'zphoto', 'zdate', 'znum', 'zshot', 'zwho', 'zline', 'zwords', 'zlist')
-def e(n, name, els, map=None, cues=None, note=None, flat=True, enter=None, snd=()):
-    ED[(n, name)] = dict(els=list(els), map=map, cues=cues or {}, note=note, flat=flat, enter=enter, snd=list(snd))
+def e(n, name, els, map=None, cues=None, note=None, flat=True, enter=None, snd=(), fit=None):
+    """fit = a scale for the layer of drawn elements (the film's own animations), about the centre of the frame, or [scale, dx, dy]"""
+    ED[(n, name)] = dict(els=list(els), map=map, cues=cues or {}, note=note, flat=flat, enter=enter, snd=list(snd), fit=fit)
 def apply(PARTS):
     for n in PARTS:
         if os.path.exists(f'{ROOT}/h1/e{n}.py'): importlib.import_module(f'e{n}')
+    if os.path.exists(f'{ROOT}/h1/a6.py'): importlib.import_module('a6')   # sixth pass: the company's own animations, back as single beats (these entries replace the chapter files' entries for the same scenes)
     seen = set()
     for n, scs in PARTS.items():
         for sc in scs:
@@ -22,6 +24,7 @@ def apply(PARTS):
             elif x['map'] != KEEP: p['map'] = x['map']
             if x['note']: p['src'] = x['note']
             if x['flat']: p['flat'] = True
+            if x.get('fit'): f = x['fit'] if isinstance(x['fit'], (list, tuple)) else [x['fit'], 0, 0]; p['fit'] = [f[0], f[1], f[2], 960, 540]
             if x['enter']: sc['enter'] = x['enter']
             sc['cues'].update(x['cues']); sc['snd'] = auto_snd(p['els'], p.get('map')) + x['snd']
     miss = set(ED) - seen; assert not miss, f'e<N>.py names scenes that do not exist: {miss}'

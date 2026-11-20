@@ -24,13 +24,13 @@ const Bricks = ({t, c, e}) => { const at = A(c, e.at), n = e.n || 1, cols = e.co
   </div></F>; };
 
 // Primal Graphics: the name takes its letters from two founders and none from the third
-const Primal = ({t, c}) => { const a = A(c, 'primal'), p = A(c, 'pr'), m = A(c, 'mal'), n = A(c, 'no'); const S = 190;
+const Primal = ({t, c, e = {}}) => { const a = A(c, 'primal'), p = A(c, 'pr'), m = A(c, 'mal'), n = A(c, 'no'); const S = 190;
   const under = (on, x, w) => <div style={P(x, 478, {width: w * eo5(seg(t, on, on + .4)), height: 8, borderRadius: 4, background: NV.green})}/>;
   return <F><div style={P(170, 250, fadeUp(t, a, .5, 40))}><T s={S} w={850} st={108}><span style={{color: t >= p ? NV.green : NV.text}}>Pri</span><span style={{color: t >= m ? NV.green : NV.text}}>mal</span><span style={{color: NV.dim}}> Graphics</span></T></div>
     {under(p, 176, 270)}{under(m, 468, 330)}
     {t >= p && <div style={P(176, 500, fadeUp(t, p, .4, -24))}><div style={{width: 4, height: 60, background: NV.green, marginLeft: 40}}/><T s={76} w={750}><span style={{color: NV.green}}>Pri</span>em</T></div>}
     {t >= m && <div style={P(468, 500, fadeUp(t, m, .4, -24))}><div style={{width: 4, height: 190, background: NV.green, marginLeft: 40}}/><T s={76} w={750}><span style={{color: NV.green}}>Mal</span>achowsky</T></div>}
-    {t >= n && <div style={P(1240, 610, {...fadeUp(t, n, .4, 20), transform: `rotate(-3deg) scale(${lerp(1.25, 1, eo5(seg(t, n, n + .35)))})`})}><div style={{border: `4px dashed ${NV.red}`, borderRadius: 14, padding: '6px 40px 12px'}}><T s={84} w={800} c={NV.red}>Huang ?</T></div></div>}
+    {e.stamp !== false && t >= n && <div style={P(1240, 610, {...fadeUp(t, n, .4, 20), transform: `rotate(-3deg) scale(${lerp(1.25, 1, eo5(seg(t, n, n + .35)))})`})}><div style={{border: `4px dashed ${NV.red}`, borderRadius: 14, padding: '6px 40px 12px'}}><T s={84} w={800} c={NV.red}>Huang ?</T></div></div>}
   </F>; };
 
 // Nvidia, from invidia: the same word with one letter in front
@@ -136,7 +136,7 @@ const Shelf = ({t, c, e}) => { const a = A(c, e.at), b = A(c, e.buy); const cols
   return <F><div style={P(x, y, fadeIn(t, a, .4))}>{[0, 1, 2].map(r => <div key={r} style={P(-16, r * (h + g + 14) + h + 4, {width: cols * (w + g) + 14, height: 8, borderRadius: 4, background: '#30362e'})}/>)}
     {Array.from({length: 15}, (_, i) => { const gone = b + .25 + rnd(i * 3 + 1) * 2.2, k = eo(seg(t, gone, gone + .35));
       return <div key={i} style={P((i % cols) * (w + g), Math.floor(i / cols) * (h + g + 14))}>
-        <div style={{width: w, height: h, borderRadius: 10, border: '2px dashed #3a4138', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: k}}><Mono s={19} c={NV.red} w={700}>SOLD</Mono></div>
+        <div style={{width: w, height: h, borderRadius: 10, border: '2px dashed #3a4138', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: k}}>{e.sold !== false && <Mono s={19} c={NV.red} w={700}>SOLD</Mono>}</div>
         <div style={P(0, 0, {width: w, height: h, borderRadius: 10, background: '#161a15', border: `2px solid ${NV.green}`, boxSizing: 'border-box', opacity: 1 - k, transform: `translateY(${-k * 60}px) scale(${1 - .2 * k})`})}>
           <div style={P(w / 2 - 34, 22, {width: 68, height: 68, borderRadius: 34, border: `3px solid ${NV.green}`, boxSizing: 'border-box'})}><div style={P(24, 24, {width: 14, height: 14, borderRadius: 7, background: NV.green})}/></div>
           <div style={P(18, h - 40, {width: w - 36, height: 6, background: hexA(NV.green, .5)})}/><div style={P(18, h - 26, {width: w - 60, height: 6, background: hexA(NV.green, .3)})}/></div></div>; })}</div></F>; };

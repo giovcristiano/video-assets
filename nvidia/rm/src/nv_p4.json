@@ -210,20 +210,58 @@
     "seed": 70,
     "els": [
      {
-      "k": "znum",
-      "text": "a neural network",
-      "s": 150,
-      "cap": "their approach",
-      "capAt": 0.3,
+      "k": "net",
+      "y": 280,
+      "w": 680,
+      "h": 520,
+      "at": "nn",
+      "learn": "examples",
+      "layers": [
+       4,
+       6,
+       6,
+       3
+      ],
+      "ins": {
+       "w": 200
+      },
+      "x": 500
+     },
+     {
+      "k": "t",
+      "y": 420,
       "at": [
        "nn",
        -0.3
       ],
-      "sub": "software that learns from [[examples]] instead of following rules",
-      "subAt": [
+      "text": "a neural network",
+      "s": 60,
+      "wt": 700,
+      "x": 1290
+     },
+     {
+      "k": "t",
+      "y": 512,
+      "at": [
        "examples",
        -0.3
-      ]
+      ],
+      "text": "learns from examples",
+      "s": 46,
+      "c": "green",
+      "x": 1290
+     },
+     {
+      "k": "t",
+      "y": 578,
+      "at": [
+       "rules",
+       -0.3
+      ],
+      "text": "instead of following rules",
+      "s": 38,
+      "c": "sub",
+      "x": 1290
      }
     ]
    },
@@ -244,7 +282,7 @@
    "snd": [
     [
      "ui",
-     33.196
+     33.496
     ]
    ]
   },
@@ -871,27 +909,113 @@
       ]
      },
      {
-      "k": "znum",
-      "text": "DGX-1",
-      "s": 250,
-      "cap": "a supercomputer in a box",
-      "capAt": [
-       "box",
-       -0.2
-      ],
+      "k": "t",
+      "y": 100,
       "at": [
        "dgx",
        -0.3
       ],
-      "sub": "[[8]] Nvidia chips inside",
-      "subAt": [
-       "eight",
+      "text": "DGX-1",
+      "s": 150,
+      "wt": 800,
+      "out": [
+       "price",
+       -0.65
+      ],
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 280,
+      "at": [
+       "box",
        -0.2
       ],
+      "text": "a supercomputer in a box",
+      "s": 42,
+      "c": "sub",
+      "out": [
+       "price",
+       -0.65
+      ],
+      "cx": true
+     },
+     {
+      "k": "chip3d",
+      "y": 0,
+      "n": 8,
+      "cols": 4,
+      "ats": [
+       [
+        "eight",
+        0.0
+       ],
+       [
+        "eight",
+        0.09
+       ],
+       [
+        "eight",
+        0.18
+       ],
+       [
+        "eight",
+        0.27
+       ],
+       [
+        "eight",
+        0.36
+       ],
+       [
+        "eight",
+        0.44999999999999996
+       ],
+       [
+        "eight",
+        0.54
+       ],
+       [
+        "eight",
+        0.63
+       ]
+      ],
+      "box": true,
+      "boxAt": [
+       "box",
+       -0.3
+      ],
+      "cam": [
+       0,
+       26,
+       30
+      ],
+      "fov": 34,
+      "pos": [
+       0,
+       0,
+       3
+      ],
+      "scale": 0.7,
+      "cx": true,
       "out": [
        "price",
        -0.65
       ]
+     },
+     {
+      "k": "t",
+      "y": 930,
+      "at": [
+       "eight",
+       0.3
+      ],
+      "text": "[[8]] Nvidia chips inside",
+      "s": 44,
+      "out": [
+       "price",
+       -0.65
+      ],
+      "cx": true
      },
      {
       "k": "znum",
@@ -932,8 +1056,36 @@
    ],
    "snd": [
     [
-     "ui",
-     115.061
+     "tick",
+     119.101
+    ],
+    [
+     "tick",
+     119.191
+    ],
+    [
+     "tick",
+     119.281
+    ],
+    [
+     "tick",
+     119.371
+    ],
+    [
+     "tick",
+     119.461
+    ],
+    [
+     "tick",
+     119.551
+    ],
+    [
+     "tick",
+     119.641
+    ],
+    [
+     "tick",
+     119.731
     ],
     [
      "roll",
@@ -1072,23 +1224,50 @@
       "at": 0.15
      },
      {
-      "k": "zphoto",
-      "src": "mellanox",
-      "ext": "jpg",
+      "k": "zwire",
+      "y": 380,
       "at": [
        "wires",
-       -0.6
+       -0.5
       ],
-      "credit": "Mellanox's building, now Nvidia's \u00b7 Photo: David Shay \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
-      "label": "Mellanox",
-      "sub": "its networking gear wires thousands of these chips into a single machine",
-      "zoom": [
-       1.02,
-       1.08
-      ]
+      "wire": [
+       "wires",
+       0.1
+      ],
+      "cols": 12,
+      "rows": 4,
+      "tab": null,
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "wires",
+         0.1
+        ]
+       ]
+      ],
+      "x": 519
+     },
+     {
+      "k": "t",
+      "y": 716,
+      "at": [
+       "wires",
+       1.5
+      ],
+      "text": "thousands of chips, wired into one machine",
+      "s": 28,
+      "c": "sub",
+      "cx": true
      }
     ],
-    "flat": true
+    "fit": [
+     1.5,
+     0,
+     0,
+     960,
+     540
+    ]
    },
    "start": 139.531,
    "dur": 10.85,
@@ -1112,6 +1291,10 @@
     [
      "mark",
      141.841
+    ],
+    [
+     "whoosh1",
+     146.771
     ]
    ]
   },

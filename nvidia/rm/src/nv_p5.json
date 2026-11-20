@@ -30,19 +30,57 @@
       "at": 0,
       "credit": "A home crypto-mining rig \u00b7 Photo: Jasper Reichardt \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
       "label": "Mining cryptocurrency",
-      "sub": "a home mining rig, built from gaming cards \u00b7 as prices climb, miners buy them up",
+      "sub": "a home mining rig, built from gaming cards",
       "zoom": [
        1.03,
-       1.13
+       1.1
       ],
       "labAt": [
        "mine",
        -0.2
       ],
       "subAt": [
+       "mine",
+       0.5
+      ],
+      "out": [
        "climb",
-       -0.3
+       -0.7
       ]
+     },
+     {
+      "k": "zshelf",
+      "y": 180,
+      "at": [
+       "climb",
+       -0.4
+      ],
+      "buy": "buy",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "buy",
+         0.3
+        ],
+        8,
+        0.25
+       ]
+      ],
+      "x": 605,
+      "sold": false
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "buy",
+       -0.2
+      ],
+      "text": "miners buy up Nvidia's gaming cards",
+      "s": 44,
+      "c": "sub",
+      "cx": true
      }
     ],
     "flat": true
@@ -64,7 +102,14 @@
     "p5_01",
     "p5_02"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ticks",
+     19.308,
+     8,
+     0.25
+    ]
+   ]
   },
   {
    "name": "high",

@@ -531,7 +531,38 @@
       "subAt": [
        "flies",
        -0.3
+      ],
+      "out": [
+       "flies",
+       0.5
       ]
+     },
+     {
+      "k": "engines",
+      "y": 150,
+      "n": 9,
+      "size": 640,
+      "at": [
+       "flies",
+       0.7
+      ],
+      "lit": [
+       "works",
+       -0.6
+      ],
+      "x": 640
+     },
+     {
+      "k": "t",
+      "y": 870,
+      "at": [
+       "flies",
+       1.0
+      ],
+      "text": "nine Merlin engines",
+      "s": 44,
+      "c": "sub",
+      "cx": true
      }
     ],
     "seed": 67,
@@ -546,11 +577,18 @@
     "L_p4_10": 0.0,
     "E_p4_10": 5.12
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p4_10"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ticks",
+     75.849,
+     9,
+     0.06
+    ]
+   ]
   },
   {
    "name": "heroes",

@@ -109,7 +109,6 @@
       "at": 0,
       "credit": "Starship on the pad at Starbase \u00b7 Image: SpaceX (spacex.com, May 2026)",
       "label": "Starship",
-      "sub": "122 metres tall \u00b7 the largest rocket ever flown",
       "zoom": [
        1.02,
        1.12
@@ -118,14 +117,70 @@
        "name",
        -0.3
       ],
-      "subAt": [
+      "out": [
        "tall",
-       -0.3
+       -0.6
+      ]
+     },
+     {
+      "k": "lineup",
+      "y": 70,
+      "px": 6.4,
+      "base": 830,
+      "gap": 200,
+      "items": [
+       {
+        "kind": "falcon9",
+        "name": "Falcon 9",
+        "at": 0.2
+       },
+       {
+        "kind": "starship",
+        "name": "Starship",
+        "at": [
+         "name",
+         -0.3
+        ],
+        "hi": true
+       }
       ],
+      "x": 560,
       "out": [
        "both",
-       -0.5
+       -0.55
       ]
+     },
+     {
+      "k": "t",
+      "y": 380,
+      "at": [
+       "tall",
+       -0.2
+      ],
+      "text": "122 metres tall",
+      "s": 70,
+      "w": 700,
+      "out": [
+       "both",
+       -0.55
+      ],
+      "x": 1150
+     },
+     {
+      "k": "t",
+      "y": 480,
+      "at": [
+       "big",
+       -0.3
+      ],
+      "text": "the largest rocket ever flown",
+      "s": 40,
+      "c": "sub",
+      "out": [
+       "both",
+       -0.55
+      ],
+      "x": 1152
      },
      {
       "k": "zphoto",
@@ -134,7 +189,7 @@
       "ext": "png",
       "at": [
        "both",
-       -0.6
+       -0.45
       ],
       "credit": "spacex.com, November 2026",
       "zoom": [
@@ -160,12 +215,21 @@
     "L_p9_04": 3.08,
     "E_p9_04": 11.57
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p9_03",
     "p9_04"
    ],
-   "snd": []
+   "snd": [
+    [
+     "tick",
+     22.768
+    ],
+    [
+     "tick",
+     23.828
+    ]
+   ]
   },
   {
    "name": "starbase",
@@ -317,7 +381,6 @@
       "at": 0,
       "credit": "The far side of the Moon from NASA's Orion capsule, November 2022 \u00b7 Photo: NASA",
       "label": "The catch",
-      "sub": "Starship has to be refuelled in orbit, ship to ship \u00b7 no vehicle has ever demonstrated it",
       "zoom": [
        1.03,
        1.12
@@ -326,13 +389,58 @@
        "catch",
        0.3
       ],
-      "subAt": [
+      "out": [
        "ref",
-       -0.3
+       -0.75
       ]
+     },
+     {
+      "k": "refuel",
+      "y": 150,
+      "h": 620,
+      "at": [
+       "ref",
+       -0.6
+      ],
+      "flowAt": [
+       "ship",
+       -0.3
+      ],
+      "d": 3.2,
+      "x": 560
+     },
+     {
+      "k": "t",
+      "y": 860,
+      "at": [
+       "ref",
+       -0.2
+      ],
+      "text": "Starship has to be refuelled in orbit, ship to ship",
+      "s": 42,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 930,
+      "at": [
+       "never",
+       -0.3
+      ],
+      "text": "no vehicle has ever demonstrated it",
+      "s": 36,
+      "c": "sub",
+      "cx": true
      }
     ],
     "seed": 159,
+    "fit": [
+     1.08,
+     0,
+     -20,
+     960,
+     540
+    ],
     "flat": true
    },
    "start": 47.708,
@@ -345,11 +453,20 @@
     "L_p9_07": 0.0,
     "E_p9_07": 8.28
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p9_07"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     50.238
+    ],
+    [
+     "whoosh1",
+     52.118
+    ]
+   ]
   },
   {
    "name": "protest",
@@ -395,23 +512,74 @@
     "els": [
      {
       "k": "zdate",
+      "top": "Starship, flight one",
       "text": "April [[20]] 2023",
       "at": 0.15,
       "out": [
        "lift",
-       -0.35
+       -0.9
       ]
      },
      {
-      "k": "zshot",
-      "src": "sp_ss1",
-      "w": 1400,
-      "hl": [],
-      "cap": "Space.com, April 2023",
-      "at": [
-       "lift",
-       -0.2
-      ]
+      "k": "profile",
+      "y": 170,
+      "w": 950,
+      "h": 700,
+      "pts": [
+       [
+        0.12,
+        0.0
+       ],
+       [
+        0.14,
+        0.3
+       ],
+       [
+        0.2,
+        0.56
+       ],
+       [
+        0.34,
+        0.8
+       ],
+       [
+        0.7,
+        0.96
+       ]
+      ],
+      "go": [
+       [
+        "lift",
+        -0.3
+       ],
+       [
+        "exp",
+        0.2
+       ]
+      ],
+      "fail": {
+       "u": 0.5,
+       "at": [
+        "exp",
+        0.2
+       ]
+      },
+      "veh": "starship",
+      "vh": 190,
+      "ev": [
+       {
+        "u": 0.5,
+        "at": [
+         "exp",
+         0.2
+        ],
+        "label": "Lost",
+        "sub": "minutes after liftoff",
+        "c": "#ff5b4d",
+        "side": "left"
+       }
+      ],
+      "x": 420
      }
     ],
     "seed": 161
@@ -435,8 +603,16 @@
      62.818
     ],
     [
-     "paper",
-     66.058
+     "whoosh1",
+     66.258
+    ],
+    [
+     "ui",
+     68.098
+    ],
+    [
+     "thud",
+     68.098
     ]
    ]
   },
@@ -609,35 +785,60 @@
       ]
      },
      {
-      "k": "zphoto",
-      "src": "sx_ss_c",
-      "dir": "shots",
-      "ext": "png",
+      "k": "catch",
+      "y": 70,
+      "h": 920,
+      "vh": 470,
+      "veh": "booster",
       "at": [
        "seven",
-       -0.35
-      ],
-      "credit": "spacex.com, November 2026",
-      "zoom": [
-       1.86,
-       1.98
-      ],
-      "org": "50% 100%",
-      "vig": 0.45,
-      "label": "The tower catches the booster",
-      "sub": "70 metres of it, seven minutes after liftoff",
-      "labAt": [
-       "tower",
        -0.2
       ],
-      "subAt": [
+      "arms": [
+       "catch",
+       0.2
+      ],
+      "land": 4.6,
+      "label": null,
+      "x": 780
+     },
+     {
+      "k": "t",
+      "y": 420,
+      "at": [
+       "seven",
+       0.2
+      ],
+      "text": "seven minutes after liftoff",
+      "s": 40,
+      "c": "sub",
+      "x": 1180
+     },
+     {
+      "k": "t",
+      "y": 480,
+      "at": [
        "m",
        -0.3
-      ]
+      ],
+      "text": "70 metres of booster",
+      "s": 64,
+      "w": 700,
+      "x": 1180
+     },
+     {
+      "k": "t",
+      "y": 570,
+      "at": [
+       "catch",
+       0.4
+      ],
+      "text": "caught by the tower",
+      "s": 48,
+      "x": 1180
      }
     ],
-    "seed": 164,
-    "flat": true
+    "seed": 164
    },
    "start": 87.328,
    "dur": 13.35,
@@ -662,6 +863,14 @@
     [
      "ui",
      87.778
+    ],
+    [
+     "whoosh1",
+     92.048
+    ],
+    [
+     "lock",
+     98.968
     ]
    ]
   },
@@ -671,14 +880,31 @@
    "props": {
     "els": [
      {
+      "k": "zphoto",
+      "src": "sx_ss_c",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.86,
+       1.98
+      ],
+      "org": "50% 100%",
+      "vig": 0.45,
+      "out": [
+       "kid",
+       -0.6
+      ]
+     },
+     {
       "k": "zwords",
       "top": "on SpaceX's own broadcast",
       "text": "\u201cAre you kidding me? \u2026 That looked like [[magic]].\u201d",
       "s": 84,
-      "at": 0.3,
-      "textAt": [
+      "at": [
        "kid",
-       -0.3
+       -0.45
       ],
       "by": "Dan Huot, 13 October 2024",
       "byAt": [
@@ -687,7 +913,8 @@
       ]
      }
     ],
-    "seed": 165
+    "seed": 165,
+    "flat": true
    },
    "start": 100.678,
    "dur": 6.4,
@@ -1462,37 +1689,56 @@
    "props": {
     "els": [
      {
-      "k": "zline",
-      "w": 1000,
-      "ls": 58,
-      "ss": 30,
-      "cap": "his reasoning: orbital mechanics",
+      "k": "t",
+      "y": 200,
       "at": [
        "mech",
        -0.3
       ],
-      "items": [
+      "text": "his reasoning: orbital mechanics",
+      "s": 44,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "windows",
+      "y": 340,
+      "w": 1420,
+      "months": 60,
+      "at": 0.2,
+      "rows": [
        {
-        "label": "every 26 months",
-        "sub": "a launch window to Mars",
+        "label": "Mars",
+        "note": "a window every 26 months",
+        "every": 26,
         "at": [
-         "tw",
-         -0.5
-        ]
+         "mars",
+         -0.2
+        ],
+        "c": "flame"
        },
        {
-        "label": "every 10 days",
-        "sub": "to the Moon, he says",
+        "label": "The Moon",
+        "note": "every 10 days, he says",
+        "every": 0.33,
         "at": [
-         "ten",
-         -0.5
+         "moon",
+         -0.2
         ]
        }
-      ]
+      ],
+      "x": 250
      }
     ],
     "seed": 174,
-    "src": "Musk's figures."
+    "src": "Musk's figures.",
+    "fit": [
+     1.206,
+     6.0,
+     74.0,
+     954.0,
+     414.0
+    ]
    },
    "start": 192.126,
    "dur": 9.56,
@@ -1511,12 +1757,12 @@
    ],
    "snd": [
     [
-     "tick",
-     195.996
+     "ui",
+     194.466
     ],
     [
-     "tick",
-     199.426
+     "ui",
+     197.766
     ]
    ]
   },

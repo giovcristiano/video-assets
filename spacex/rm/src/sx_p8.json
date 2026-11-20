@@ -169,21 +169,64 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "sx_starlink",
-      "dir": "shots",
-      "ext": "png",
+      "k": "swarm",
+      "y": 120,
+      "size": 840,
+      "n": 420,
+      "n0": 6,
+      "share": 1,
       "at": 0,
-      "credit": "starlink.com, November 2026",
-      "zoom": [
-       1.0,
-       1.07
+      "growAt": [
+       "thou",
+       -0.3
       ],
-      "vig": 0.4
+      "d": 3,
+      "x": 150
+     },
+     {
+      "k": "t",
+      "y": 400,
+      "at": [
+       "thou",
+       -0.2
+      ],
+      "text": "thousands of small satellites",
+      "s": 50,
+      "x": 1070
+     },
+     {
+      "k": "t",
+      "y": 480,
+      "at": [
+       "low",
+       -0.2
+      ],
+      "text": "in low orbit",
+      "s": 42,
+      "c": "sub",
+      "x": 1070
+     },
+     {
+      "k": "t",
+      "y": 540,
+      "at": [
+       "net",
+       -0.2
+      ],
+      "text": "internet, anywhere on Earth",
+      "s": 42,
+      "c": "sub",
+      "x": 1070
      }
     ],
     "seed": 131,
-    "flat": true
+    "fit": [
+     1.096,
+     64.0,
+     -46.0,
+     896.0,
+     576.0
+    ]
    },
    "start": 32.001,
    "dur": 6.84,
@@ -195,11 +238,16 @@
     "L_p8_04": 0.0,
     "E_p8_04": 6.44
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p8_04"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     32.001
+    ]
+   ]
   },
   {
    "name": "seed",
@@ -252,7 +300,7 @@
      {
       "k": "zdate",
       "text": "February [[2018]]",
-      "sub": "two test satellites: Tintin A and Tintin B",
+      "sub": "two test satellites",
       "at": 0.15,
       "subAt": [
        "two",
@@ -260,19 +308,30 @@
       ],
       "out": [
        "a",
-       -1.3
+       -1.0
       ]
      },
      {
-      "k": "zshot",
-      "src": "sp_tintin",
-      "w": 1400,
-      "hl": [],
-      "cap": "Space.com, February 2018",
+      "k": "sat",
+      "y": 400,
+      "w": 560,
+      "label": "Tintin A",
       "at": [
        "a",
-       -1.15
-      ]
+       -0.3
+      ],
+      "x": 250
+     },
+     {
+      "k": "sat",
+      "y": 400,
+      "w": 560,
+      "label": "Tintin B",
+      "at": [
+       "b",
+       -0.3
+      ],
+      "x": 1110
      }
     ],
     "seed": 133
@@ -297,8 +356,12 @@
      42.921
     ],
     [
-     "paper",
-     45.321
+     "pop",
+     46.471
+    ],
+    [
+     "pop",
+     47.641
     ]
    ]
   },
@@ -543,33 +606,36 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "sl_tech",
-      "dir": "shots",
-      "ext": "png",
-      "at": 0,
-      "credit": "starlink.com, November 2026",
-      "zoom": [
-       1.0,
-       1.06
+      "k": "zdate",
+      "text": "May [[2019]]",
+      "at": [
+       "may",
+       -0.3
       ],
-      "vig": 0.4
+      "out": [
+       "one",
+       -0.6
+      ]
      },
      {
-      "k": "zshot",
-      "src": "sp_60",
-      "w": 1300,
-      "hl": [],
-      "veil": 0.55,
-      "cap": "Space.com, May 2019",
+      "k": "stack",
+      "y": 100,
+      "h": 820,
+      "n": 60,
       "at": [
        "one",
-       0.2
-      ]
+       -0.4
+      ],
+      "fillAt": [
+       "sixty",
+       -1.2
+      ],
+      "d": 1.8,
+      "label": "STARLINK SATELLITES\nON ONE FALCON 9",
+      "x": 760
      }
     ],
-    "seed": 137,
-    "flat": true
+    "seed": 137
    },
    "start": 80.601,
    "dur": 5.85,
@@ -581,14 +647,20 @@
     "L_p8_12": 0.0,
     "E_p8_12": 5.35
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p8_12"
    ],
    "snd": [
     [
-     "paper",
-     82.861
+     "ui",
+     81.371
+    ],
+    [
+     "ticks",
+     83.611,
+     14,
+     0.129
     ]
    ]
   },
@@ -687,23 +759,20 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "night_bosporus",
-      "ext": "jpg",
+      "k": "swarm",
+      "y": 90,
+      "size": 900,
+      "n": 960,
+      "share": 1,
       "at": 0,
-      "credit": "City lights where Europe meets Asia, from the Space Station, March 2020 \u00b7 Photo: NASA",
-      "b": 0.42,
-      "vig": 0.8,
-      "zoom": [
-       1.03,
-       1.1
-      ]
+      "x": 120
      },
      {
       "k": "znum",
+      "dx": 450,
       "cap": "Starlink satellites in orbit: roughly",
       "to": 9600,
-      "s": 290,
+      "s": 230,
       "capAt": 0.2,
       "at": [
        "n",
@@ -712,8 +781,7 @@
       "dur": 1.0
      }
     ],
-    "seed": 140,
-    "flat": true
+    "seed": 140
    },
    "start": 98.231,
    "dur": 3.64,
@@ -727,6 +795,10 @@
     "p8_15"
    ],
    "snd": [
+    [
+     "ui",
+     98.231
+    ],
     [
      "roll",
      98.541,

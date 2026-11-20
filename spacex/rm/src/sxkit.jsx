@@ -4,15 +4,19 @@ import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, hexA, rnd, clock} from './lib.jsx';
 
 // (fourth pass) the stage is SpaceX's own black and white: neutral black, grey panels, no navy cast. Blue stays as the accent for figures only.
-export const SX = {bg: '#000000', panel: '#0c0c0d', panel2: '#151617', line: '#2f3133', text: '#ffffff', sub: '#a7a9ac', dim: '#6d6e71', blue: '#ffffff', ice: '#e6e7e8', deep: '#005288', unit: '#8a8c8f',
+export const SX = {bg: '#000000', panel: '#0c0c0d', panel2: '#151617', line: '#2f3133', text: '#ffffff', sub: '#a7a9ac', dim: '#6d6e71', blue: '#8fbfe8', ice: '#e6e7e8', deep: '#005288', unit: '#8a8c8f',
   green: '#35d68f', red: '#ff4d3d', amber: '#f0b23e', flame: '#ff8b3d', paper: '#ffffff', ink: '#0b0b0c'};
 const FAM = {d: 'DDIN', c: 'DDIN', x: 'DDIN', m: 'DDIN'}; const FS = {c: .8, x: 1.06};
 // T: D-DIN. f = d (text) | c (condensed) | x (expanded); up = SpaceX-style capitals with wide tracking
 export const T = ({children, s: s0 = 40, w = 400, c = SX.text, f = 'd', ls, lh = 1.2, up, it, style}) => { const s = s0 * (FS[f] || 1);
-  return <div style={{fontFamily: FAM[f] || f, fontWeight: w >= 600 ? 700 : 400, fontSize: s, color: c, fontStyle: it ? 'italic' : 'normal', letterSpacing: (ls != null ? ls * (FS[f] || 1) : (up ? s * .1 : s * .01)), lineHeight: f === 'c' ? lh / .8 * .86 : lh, textTransform: up ? 'uppercase' : 'none', ...style}}>{children}</div>; };
+  return <div style={{fontFamily: FAM[f] || f, fontWeight: w >= 600 ? 700 : 400, fontSize: s, color: c, fontStyle: it ? 'italic' : 'normal', letterSpacing: (up ? s * .01 : ls != null ? ls * (FS[f] || 1) : s * .01), lineHeight: f === 'c' ? lh / .8 * .86 : lh, textTransform: 'none', ...style}}>{children}</div>; };   // sixth pass: `up` no longer shouts (no capitals, no wide tracking)
 // (fourth pass) the small labels are no longer monospace: D-DIN with tabular figures and modest tracking, never tiny. `Mono` keeps its name so every caller follows.
-export const Mono = ({children, s = 26, w = 400, c = SX.text, style, ls = 0}) => { const S = Math.max(20, s); const caps = typeof children === 'string' && children === children.toUpperCase() && /[A-Z]/.test(children);   // SpaceX's own small labels: D-DIN capitals, widely tracked
-  return <div style={{fontFamily: 'DDIN', fontWeight: Math.max(500, w), fontSize: S, color: c, letterSpacing: caps ? Math.max(ls, S * .11) : Math.min(ls, S * .05), lineHeight: 1.3, whiteSpace: 'pre', fontFeatureSettings: '"tnum" 1', ...style}}>{children}</div>; };
+const MPN = [['spacex', 'SpaceX'], ['nasa', 'NASA'], ['falcon', 'Falcon'], ['starship', 'Starship'], ['merlin', 'Merlin'], ['dragon', 'Dragon'], ['starlink', 'Starlink'], ['mars', 'Mars'], ['moon', 'Moon'], ['earth', 'Earth'], ['omelek', 'Omelek'], ['tintin a', 'Tintin A'], ['tintin b', 'Tintin B'], ['new shepard', 'New Shepard'], ['blue origin', 'Blue Origin'], ['iss', 'ISS'], ['t+', 'T+'],
+  ['january', 'January'], ['february', 'February'], ['march', 'March'], ['april', 'April'], ['june', 'June'], ['july', 'July'], ['august', 'August'], ['september', 'September'], ['october', 'October'], ['november', 'November'], ['december', 'December']];
+const quiet = v => { let x = v.toLowerCase(); MPN.forEach(([a, b]) => { x = x.split(a).join(b); }); return x.charAt(0).toUpperCase() + x.slice(1); };
+// (sixth pass) the small labels inside the company's own animations are quiet: sentence case, no tracking, regular weight. The widely tracked capitals read as a control room.
+export const Mono = ({children, s = 26, w = 400, c = SX.text, style, ls = 0}) => { const S = Math.max(22, s * 1.12); const caps = typeof children === 'string' && children === children.toUpperCase() && /[A-Z]/.test(children);
+  return <div style={{fontFamily: 'DDIN', fontWeight: 400, fontSize: S, color: c, letterSpacing: S * .01, lineHeight: 1.3, whiteSpace: 'pre', fontFeatureSettings: '"tnum" 1', ...style}}>{caps ? quiet(children) : children}</div>; };
 export const abs = (x = 0, y = 0, o = {}) => ({position: 'absolute', left: x, top: y, ...o});
 export const fadeUp = (t, at, d = .45, dy = 22) => { const k = eo5(seg(t, at, at + d)); return {opacity: t < at ? 0 : clamp(k * 1.5), transform: `translateY(${(1 - k) * dy}px)`}; };
 export const fadeIn = (t, at, d = .4) => ({opacity: seg(t, at, at + d)});

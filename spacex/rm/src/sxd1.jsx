@@ -24,7 +24,7 @@ export const VEH = {
 // a vehicle at pixel height h; w follows from its aspect. flame = length of the exhaust in body widths (0 = off)
 // (fourth pass) solid, shaded bodies instead of wireframes: white for Falcon and Dragon, steel for Starship. A dashed outline is kept only for a rocket that does not exist yet.
 const STEEL = new Set(['starship', 'ship', 'booster']);
-export const Vehicle = ({kind = 'falcon9', h = 400, c = '#fff', fill, sw = 2.2, flame = 0, t = 0, style, dash}) => { const V = VEH[kind]; const w = h / V.a * (100 / (kind === 'heavy' ? 66 : kind === 'dragon' ? 92 : 46)); const H = 100 * h / w;
+export const Vehicle = ({kind = 'falcon9', h = 400, c = '#fff', fill = '#0b0b0c', sw = 2.2, flame = 0, t = 0, style, dash}) => { const V = VEH[kind]; const w = h / V.a * (100 / (kind === 'heavy' ? 66 : kind === 'dragon' ? 92 : 46)); const H = 100 * h / w;
   const plain = c === '#fff' || c === SX.text || c === SX.sub || c === SX.ice || c === SX.dim; const gid = `vg-${kind}-${STEEL.has(kind) ? 's' : 'w'}`; const dimmed = c === SX.sub || c === SX.dim;
   const solid = !dash && !fill;
   return <svg width={w} height={h * (1 + (flame > 0 ? .5 : 0))} viewBox={`0 0 100 ${H * (1 + (flame > 0 ? .5 : 0))}`} style={{display: 'block', overflow: 'visible', ...style}}>

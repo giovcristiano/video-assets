@@ -163,14 +163,16 @@ const mapProps = (c, m) => ({keys: m.keys.map(([a, x, y, z]) => [A(c, a), x, y, 
   pins: (m.pins || []).map(p => { const [x, y] = typeof p.p === 'string' ? MP[p.p] : p.p; return {...p, x, y, at: A(c, p.at), c: col(p.c, undefined)}; }),
   routes: (m.routes || []).map(r => ({...r, from: typeof r.a === 'string' ? MP[r.a] : r.a, to: typeof r.b === 'string' ? MP[r.b] : r.b, at: A(c, r.at), c: col(r.c, undefined)}))});
 
-export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, flat}) => { const cm = flat ? {} : cam || CAMS[seed % CAMS.length];
+export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, flat, fit}) => { const cm = flat ? {} : cam || CAMS[seed % CAMS.length];
+  // fit = [scale, dx, dy, ox, oy]: the drawn elements (the film's own animations) are scaled as one layer about (ox, oy); the editorial kinds are left alone
+  const F6 = (k, i, node) => fit && !ED[k] ? <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transformOrigin: `${fit[3]}px ${fit[4]}px`, transform: `translate(${fit[1]}px, ${fit[2]}px) scale(${fit[0]})`}}>{node}</div> : node;
   return <Stage t={t} light={col(light, NV.green)} k={map ? .03 : .05}>
     {map && <WorldMap t={t} {...mapProps(c, map)}/>}
     <Cam3 t={t} dur={dur} {...cm}>
       {els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} c={c} e={e} sd={dur}/>;
-        if (e.k === 'flow' || e.k.endsWith('3d') || e.k[0] === 'z') return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>;
-        return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>
-          : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>; })}
+        if (e.k === 'flow' || e.k.endsWith('3d') || e.k[0] === 'z') return F6(e.k, i, <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>);
+        return F6(e.k, i, e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>
+          : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>); })}
     </Cam3>
     {src && <div style={{position: 'absolute', left: 60, bottom: 40, ...fadeIn(t, .6, .5)}}><T s={22} c={'#757b70'}>{src}</T></div>}
   </Stage>; };

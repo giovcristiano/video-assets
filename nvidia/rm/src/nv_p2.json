@@ -74,41 +74,108 @@
       "ext": "jpg",
       "at": 0,
       "credit": "The NV1 chip itself \u00b7 Photo: FritzchensFritz \u00b7 CC0 \u00b7 Wikimedia Commons",
-      "b": 0.42,
-      "vig": 0.85,
+      "label": "The NV1",
+      "sub": "one fatal technical choice",
+      "fit": "contain",
       "zoom": [
-       1.05,
-       1.15
-      ]
-     },
-     {
-      "k": "zline",
-      "w": 980,
-      "ls": 44,
-      "ss": 30,
-      "cap": "one fatal technical choice",
-      "at": [
+       1.0,
+       1.08
+      ],
+      "b": 1.2,
+      "sat": 1.15,
+      "vig": 0.3,
+      "labAt": 0.3,
+      "subAt": [
        "fatal",
        -0.4
       ],
+      "out": [
+       "four",
+       -0.75
+      ]
+     },
+     {
+      "k": "mesh3d",
+      "y": 0,
       "items": [
        {
-        "label": "four-sided surfaces",
-        "sub": "the NV1",
-        "at": [
-         "four",
-         -0.3
-        ]
+        "kind": "sphere",
+        "wire": "four",
+        "quads": true,
+        "pos": [
+         -5.2,
+         0.5,
+         0
+        ],
+        "scale": 0.8
        },
        {
-        "label": "triangles",
-        "sub": "everyone else",
-        "at": [
-         "tri",
-         -0.3
-        ]
+        "kind": "sphere",
+        "wire": "tri",
+        "pos": [
+         5.2,
+         0.5,
+         0
+        ],
+        "scale": 0.8,
+        "c": "text"
        }
-      ]
+      ],
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 836,
+      "at": [
+       "four",
+       0.3
+      ],
+      "text": "four-sided surfaces",
+      "s": 48,
+      "w": 560,
+      "align": "center",
+      "x": 270
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "four",
+       0.5
+      ],
+      "text": "the NV1",
+      "s": 34,
+      "c": "sub",
+      "w": 560,
+      "align": "center",
+      "x": 270
+     },
+     {
+      "k": "t",
+      "y": 836,
+      "at": [
+       "tri",
+       0.2
+      ],
+      "text": "triangles",
+      "s": 48,
+      "w": 560,
+      "align": "center",
+      "x": 1090
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "tri",
+       0.4
+      ],
+      "text": "everyone else",
+      "s": 34,
+      "c": "sub",
+      "w": 560,
+      "align": "center",
+      "x": 1090
      }
     ],
     "flat": true
@@ -122,20 +189,11 @@
     "L_p2_02": 0.0,
     "E_p2_02": 8.77
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p2_02"
    ],
-   "snd": [
-    [
-     "tick",
-     22.969
-    ],
-    [
-     "tick",
-     25.909
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "d3d",
@@ -611,6 +669,30 @@
     "seed": 42,
     "els": [
      {
+      "k": "zyears",
+      "y": 540,
+      "at": [
+       "decades",
+       -0.3
+      ],
+      "d": 5.0,
+      "s": 380,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "decades",
+         -0.3
+        ],
+        14,
+        0.3
+       ]
+      ],
+      "from": 1997,
+      "to": 2025,
+      "x": 415
+     },
+     {
       "k": "zwords",
       "top": "the company survives \u00b7 for the next three decades Huang repeats one line",
       "text": "\u201cOur company is [[thirty days]] from going out of business.\u201d",
@@ -628,7 +710,8 @@
       "byAt": [
        "line",
        2.6
-      ]
+      ],
+      "dy": -170
      }
     ]
    },
@@ -648,7 +731,14 @@
     "p2_12",
     "p2_13"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ticks",
+     102.554,
+     14,
+     0.3
+    ]
+   ]
   },
   {
    "name": "ipo",
@@ -1011,30 +1101,62 @@
     "seed": 49,
     "els": [
      {
-      "k": "zline",
-      "w": 820,
-      "ls": 120,
-      "ss": 30,
-      "cap": "of about seventy startups, two are left standing",
-      "at": 0.25,
-      "items": [
-       {
-        "label": "Nvidia",
-        "sub": "",
-        "at": [
-         "nv",
-         -0.25
-        ]
-       },
-       {
-        "label": "ATI",
-        "sub": "",
-        "at": [
-         "ati",
-         -0.25
-        ]
-       }
-      ]
+      "k": "wafer",
+      "y": 190,
+      "size": 700,
+      "n": 70,
+      "at": -3,
+      "killAt": "two",
+      "keep": [
+       0,
+       1
+      ],
+      "x": 190
+     },
+     {
+      "k": "t",
+      "y": 300,
+      "at": 0.3,
+      "text": "of about seventy startups",
+      "s": 38,
+      "c": "sub",
+      "x": 1020
+     },
+     {
+      "k": "t",
+      "y": 356,
+      "at": [
+       "two",
+       -0.3
+      ],
+      "text": "two are left standing",
+      "s": 62,
+      "x": 1020
+     },
+     {
+      "k": "t",
+      "y": 510,
+      "at": [
+       "nv",
+       -0.25
+      ],
+      "text": "Nvidia",
+      "s": 104,
+      "wt": 750,
+      "c": "green",
+      "x": 1020
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": [
+       "ati",
+       -0.25
+      ],
+      "text": "ATI",
+      "s": 104,
+      "wt": 750,
+      "x": 1020
      }
     ]
    },
@@ -1054,12 +1176,8 @@
    ],
    "snd": [
     [
-     "tick",
-     160.799
-    ],
-    [
-     "tick",
-     162.519
+     "power",
+     159.289
     ]
    ]
   },

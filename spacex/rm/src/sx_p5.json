@@ -121,22 +121,55 @@
       "ext": "jpg",
       "at": 0,
       "credit": "A Delta IV rocket core, Cape Canaveral, 2017 \u00b7 Photo: NASA/Leif Heimbold",
-      "label": "36 rocket cores, one deal",
-      "sub": "nobody else is invited to bid",
       "year": "2013",
       "yearAt": 0.3,
       "zoom": [
        1.03,
        1.12
       ],
-      "labAt": [
+      "out": [
        "n",
-       -0.3
-      ],
-      "subAt": [
-       "bid",
-       -0.5
+       -0.8
       ]
+     },
+     {
+      "k": "cores",
+      "y": 300,
+      "n": 36,
+      "lit": 36,
+      "cols": 18,
+      "size": 52,
+      "gap": 36,
+      "at": [
+       "n",
+       -0.6
+      ],
+      "d": 1.8,
+      "hgt": 3.6,
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "n",
+       -0.2
+      ],
+      "text": "36 rocket cores, one deal",
+      "s": 60,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 890,
+      "at": [
+       "bid",
+       -0.4
+      ],
+      "text": "nobody else is invited to bid",
+      "s": 38,
+      "c": "sub",
+      "cx": true
      }
     ],
     "seed": 80,
@@ -156,7 +189,14 @@
    "lines": [
     "p5_03"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ticks",
+     22.278,
+     12,
+     0.15
+    ]
+   ]
   },
   {
    "name": "four",
@@ -204,21 +244,71 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "sx_falcon9",
-      "dir": "shots",
-      "ext": "png",
-      "at": 0,
-      "credit": "spacex.com, November 2026",
-      "zoom": [
-       1.0,
-       1.07
+      "k": "exploded",
+      "y": 80,
+      "h": 900,
+      "at": [
+       "how",
+       -0.1
       ],
-      "vig": 0.4,
+      "items": [
+       {
+        "label": "Fairing",
+        "at": [
+         "makes",
+         -0.5
+        ]
+       },
+       {
+        "label": "Second stage",
+        "at": [
+         "makes",
+         -0.25
+        ]
+       },
+       {
+        "label": "Interstage",
+        "at": [
+         "makes",
+         0
+        ]
+       },
+       {
+        "label": "Tanks",
+        "at": [
+         "makes",
+         0.25
+        ]
+       },
+       {
+        "label": "Engines",
+        "at": [
+         "makes",
+         0.5
+        ]
+       }
+      ],
+      "x": 700,
       "out": [
        "again",
-       -0.3
+       -0.45
       ]
+     },
+     {
+      "k": "t",
+      "y": 480,
+      "at": [
+       "makes",
+       0.9
+      ],
+      "text": "made in its own factory",
+      "s": 46,
+      "c": "sub",
+      "out": [
+       "again",
+       -0.45
+      ],
+      "x": 1130
      },
      {
       "k": "zshot",
@@ -245,8 +335,7 @@
       ]
      }
     ],
-    "seed": 82,
-    "flat": true
+    "seed": 82
    },
    "start": 32.678,
    "dur": 11.72,
@@ -261,12 +350,32 @@
     "L_p5_06": 4.08,
     "E_p5_06": 11.32
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p5_05",
     "p5_06"
    ],
    "snd": [
+    [
+     "ui",
+     37.518
+    ],
+    [
+     "ui",
+     37.768
+    ],
+    [
+     "ui",
+     38.018
+    ],
+    [
+     "ui",
+     38.268
+    ],
+    [
+     "ui",
+     38.518
+    ],
     [
      "paper",
      39.828
@@ -676,8 +785,6 @@
       "ext": "jpg",
       "at": 0,
       "credit": "A Falcon Heavy climbs out on a Defense Department mission, 25 June 2019 \u00b7 Photo: NASA/Joel Kowsky",
-      "label": "11 of 12 missions",
-      "sub": "in the Pentagon's main launch programme",
       "year": "2025",
       "yearAt": [
        "y",
@@ -688,14 +795,53 @@
        1.02,
        1.1
       ],
-      "labAt": [
+      "out": [
        "n",
-       -0.3
+       -1.0
+      ]
+     },
+     {
+      "k": "cores",
+      "y": 300,
+      "n": 12,
+      "lit": 11,
+      "cols": 12,
+      "size": 84,
+      "gap": 44,
+      "at": [
+       "n",
+       -0.8
       ],
-      "subAt": [
+      "litAt": [
+       "n",
+       -0.1
+      ],
+      "d": 1.0,
+      "hgt": 4.6,
+      "x": 192
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "n",
+       -0.1
+      ],
+      "text": "11 of 12 missions",
+      "s": 60,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 890,
+      "at": [
        "pent",
        -0.4
-      ]
+      ],
+      "text": "in the Pentagon's main launch programme",
+      "s": 38,
+      "c": "sub",
+      "cx": true
      }
     ],
     "seed": 88,
@@ -712,11 +858,18 @@
     "L_p5_13": 0.0,
     "E_p5_13": 8.84
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
     "p5_13"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ticks",
+     96.448,
+     12,
+     0.083
+    ]
+   ]
   },
   {
    "name": "nssl",
@@ -860,29 +1013,96 @@
       "s": 240,
       "at": 0.2,
       "out": [
-       "happens",
-       -0.6
+       "bold",
+       -0.95
       ]
      },
      {
-      "k": "zphoto",
-      "src": "sx_f9_d",
-      "dir": "shots",
-      "ext": "png",
-      "at": [
-       "happens",
-       -0.5
+      "k": "profile",
+      "y": 190,
+      "w": 1150,
+      "h": 680,
+      "pts": [
+       [
+        0.05,
+        0.0
+       ],
+       [
+        0.1,
+        0.35
+       ],
+       [
+        0.25,
+        0.68
+       ],
+       [
+        0.5,
+        0.88
+       ],
+       [
+        0.95,
+        0.97
+       ]
       ],
-      "credit": "spacex.com, November 2026: a Falcon 9 in flight",
-      "zoom": [
-       1.0,
-       1.06
+      "go": [
+       [
+        "bold",
+        -0.6
+       ],
+       [
+        "happens",
+        0.2
+       ]
       ],
-      "vig": 0.45
+      "veh": "falcon9",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0.36,
+        "at": [
+         "happens",
+         -0.4
+        ],
+        "label": "The first stage lets go",
+        "side": "left"
+       },
+       {
+        "u": 1,
+        "at": [
+         "happens",
+         0.3
+        ],
+        "label": "the payload carries on",
+        "side": "left",
+        "dy": -60
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.3,
+         0.74
+        ],
+        [
+         0.55,
+         0.62
+        ],
+        [
+         0.62,
+         0.06
+        ]
+       ],
+       "at": [
+        "happens",
+        0.6
+       ],
+       "d": 2.4,
+       "c": "#ffb648"
+      },
+      "x": 385
      }
     ],
-    "seed": 91,
-    "flat": true
+    "seed": 91
    },
    "start": 112.768,
    "dur": 10.374,
@@ -905,6 +1125,18 @@
     [
      "ui",
      112.968
+    ],
+    [
+     "whoosh1",
+     114.508
+    ],
+    [
+     "ui",
+     118.558
+    ],
+    [
+     "ui",
+     119.258
     ]
    ]
   }
