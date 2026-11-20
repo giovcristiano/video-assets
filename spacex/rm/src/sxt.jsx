@@ -13,6 +13,8 @@ import {KIND6} from './sxd6.jsx';
 import {KINDZ} from './sxz.jsx';
 import {KINDZ2} from './sxz2.jsx';
 import SHOTS from './shots.json';
+import {ED, EdChapter} from './ed.jsx';
+const KINDE = Object.fromEntries(Object.entries(ED).map(([k, C]) => [k, p => <C t={p.t} c={p.cues} sd={p.sd} e={p}/>]));   // the editorial kinds resolve their own cue times
 
 const COL = {blue: SX.blue, ice: SX.ice, red: SX.red, dim: SX.dim, sub: SX.sub, text: SX.text, amber: SX.amber, green: SX.green, flame: SX.flame, line: SX.line, white: '#fff'};
 const col = (v, d) => v ? (COL[v] || v) : d;
@@ -49,7 +51,7 @@ const KIND = {
   blocks: p => <Blocks {...p} c={col(p.c, SX.blue)}/>, swarm: p => <Swarm {...p} c={col(p.c, SX.blue)}/>, tank: p => <Tank {...p} c={col(p.c, SX.blue)}/>, poll: p => <Poll {...p}/>, clock: p => <Clock {...p} c={col(p.c, '#fff')}/>,
   bars: p => <Bars {...p}/>, ladder: p => <Ladder {...p}/>, tape: p => <Tape {...p}/>, votes: p => <Votes {...p}/>, log: p => <Log {...p}/>, webcast: p => <Webcast {...p}/>,
   comm: p => <Comm {...p}/>, sheet: p => <Sheet {...p}/>, tag: p => <Tag {...p}/>, badge: p => <Badge {...p}/>,
-  ...KIND4, ...KIND5, ...KIND6, ...KINDZ, ...KINDZ2,
+  ...KIND4, ...KIND5, ...KIND6, ...KINDZ, ...KINDZ2, ...KINDE,
 };
 const CAMS = [{z: [-40, 50], rx: [1.6, .4], ry: [-2, 1.2]}, {z: [20, 100], rx: [.8, 0], ry: [1.6, -1.2]}, {z: [50, -20], rx: [.4, 2], ry: [1.6, -1.6]}, {z: [-20, 70], rx: [2, .8], ry: [1.2, -2]}, {z: [0, 80], rx: [1.2, 0], ry: [-1.2, 1.6]}, {z: [-40, 30], rx: [.8, 1.6], ry: [-1.6, 2]}];
 const mapProps = (c, m) => ({keys: m.keys.map(([a, x, y, z]) => [A(c, a), x, y, z]), states: m.states, allAt: m.allAt != null ? A(c, m.allAt) : undefined, allD: m.allD,
@@ -75,7 +77,7 @@ export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, limb
     {bg && (Array.isArray(bg) ? bg : [bg]).filter(g => g.over).map((g, i) => <Backdrop key={'o' + i} t={t} dur={dur} c={c} bg={g}/>)}
     <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>
       {els.map((e0, i) => { const K = KIND[e0.k]; if (!K || e0.k[0] !== 'z') return null; const e = walk(c, e0); const out = e0.out != null ? 1 - seg(t, A(c, e0.out), A(c, e0.out) + .3) : 1; if (out <= 0) return null;
-        return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}><K t={t} cues={c} {...e}/></div>; })}
+        return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}><K t={t} cues={c} sd={dur} {...e}/></div>; })}
       <div style={fitS}>{els.map((e0, i) => { const K = KIND[e0.k]; if (!K || e0.k[0] === 'z') return null; const e = walk(c, e0); const out = e0.out != null ? 1 - seg(t, A(c, e0.out), A(c, e0.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} cues={c} {...e}/>;
         const tf = [e.rot ? `rotate(${e.rot}deg)` : '', e.sc ? `scale(${e.sc})` : ''].join(' ').trim() || undefined;
         return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: tf}}>{body}</div>
@@ -84,4 +86,5 @@ export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, limb
     {src && <div style={{position: 'absolute', left: 60, bottom: 30, ...fadeIn(t, .6, .5)}}><T s={15} c={'#666b72'}>{src}</T></div>}
   </Stage>; };
 const Black = () => <AbsoluteFill style={{background: '#000'}}/>;
-export const SXT = {t: Board, sx_chapter: Chapter, sx_black: Black};
+const Chap = ({t, ...p}) => <Stage t={t} k={.04}><EdChapter t={t} {...p}/></Stage>;
+export const SXT = {t: Board, sx_chapter: Chap, sx_black: Black};

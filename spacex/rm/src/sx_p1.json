@@ -7,184 +7,57 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 120,
-      "at": [
-       "nov",
-       -0.1
-      ],
-      "text": "14 November 2026",
-      "s": 30,
-      "c": "text",
-      "x": 150
+      "k": "zdate",
+      "top": "Saturday",
+      "text": "November [[14]] 2026",
+      "at": 0.45,
+      "out": [
+       "ship",
+       -0.55
+      ]
      },
      {
-      "k": "m",
-      "y": 170,
-      "at": [
-       "nov",
-       0.3
-      ],
-      "text": "Starship, flight 15",
-      "s": 20,
-      "x": 150
-     },
-     {
-      "k": "profile",
-      "y": 250,
-      "w": 1180,
-      "h": 470,
-      "pts": [
-       [
-        0.0,
-        0.9
-       ],
-       [
-        0.25,
-        0.84
-       ],
-       [
-        0.5,
-        0.68
-       ],
-       [
-        0.72,
-        0.46
-       ],
-       [
-        0.9,
-        0.24
-       ],
-       [
-        1.0,
-        0.1
-       ]
-      ],
-      "go": [
-       "falls",
-       10.8
-      ],
-      "veh": "ship",
-      "vh": 190,
-      "ground": false,
-      "flame": 0,
-      "at": 0,
-      "ev": [],
-      "x": 170
-     },
-     {
-      "k": "veh",
-      "y": 130,
-      "kind": "ship",
-      "h": 360,
+      "k": "zphoto",
+      "src": "sx_f15",
+      "dir": "shots",
+      "ext": "png",
       "at": [
        "ship",
-       0
+       -0.5
       ],
-      "c": "ice",
-      "x": 1380
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "pos": "50% 0%",
+      "org": "52% 36%",
+      "vig": 0.4
      },
      {
-      "k": "t",
-      "y": 250,
+      "k": "zphoto",
+      "src": "pacific_sunset",
+      "ext": "jpg",
       "at": [
-       "fifty",
-       0
+       "falls",
+       -0.15
       ],
-      "text": "50 m",
-      "s": 84,
-      "w": 700,
-      "f": "c",
-      "x": 1570
-     },
-     {
-      "k": "m",
-      "y": 350,
-      "at": [
-       "fifty",
-       0.3
+      "credit": "An orbital sunset over the Pacific, from the Space Station \u00b7 Photo: NASA",
+      "label": "The Pacific Ocean",
+      "sub": "seen from orbit",
+      "pos": "50% 38%",
+      "zoom": [
+       1.12,
+       1.02
       ],
-      "text": "tall \u00b7 steel",
-      "s": 20,
-      "x": 1574
-     },
-     {
-      "k": "webcast",
-      "y": 800,
-      "name": "STARSHIP \u00b7 FLIGHT 15",
-      "note": "illustration \u00b7 speed, height and clock approximate",
-      "ev": [
-       {
-        "u": 0,
-        "label": "Orbit"
-       },
-       {
-        "u": 0.3,
-        "label": "Entry"
-       },
-       {
-        "u": 0.62,
-        "label": "Supersonic"
-       },
-       {
-        "u": 1,
-        "label": "Catch"
-       }
-      ],
-      "head": [
-       [
-        "falls",
-        0
-       ],
-       [
-        9,
-        0.3
-       ]
-      ],
-      "speed": [
-       [
-        "falls",
-        27000
-       ],
-       [
-        9,
-        24000
-       ]
-      ],
-      "alt": [
-       [
-        "falls",
-        150
-       ],
-       [
-        9,
-        90
-       ]
-      ],
-      "amax": 160,
-      "c0": 79200,
-      "rate": 280,
-      "x": 80
+      "labAt": [
+       "pac",
+       -0.5
+      ]
      }
     ],
     "seed": 1,
-    "flat": true,
-    "bg": {
-     "src": "moonset",
-     "ext": "jpg",
-     "cap": "Earth's horizon from the Space Station, December 2022 \u00b7 Photo: NASA",
-     "rect": [
-      0,
-      500,
-      1920,
-      580
-     ],
-     "mask": "t",
-     "b": 0.62,
-     "pos": "50% 78%",
-     "capL": true,
-     "capY": 545
-    }
+    "flat": true
    },
    "start": 0.0,
    "dur": 8.82,
@@ -203,8 +76,8 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     6.0
+     "ui",
+     0.45
     ],
     [
      "swell",
@@ -216,82 +89,7 @@
    "name": "mexico",
    "comp": "t",
    "props": {
-    "els": [
-     {
-      "k": "webcast",
-      "y": 800,
-      "name": "STARSHIP \u00b7 FLIGHT 15",
-      "note": "illustration \u00b7 speed, height and clock approximate",
-      "ev": [
-       {
-        "u": 0,
-        "label": "Orbit"
-       },
-       {
-        "u": 0.3,
-        "label": "Entry"
-       },
-       {
-        "u": 0.62,
-        "label": "Supersonic"
-       },
-       {
-        "u": 1,
-        "label": "Catch"
-       }
-      ],
-      "head": [
-       [
-        0,
-        0.3
-       ],
-       [
-        5.4,
-        0.82
-       ]
-      ],
-      "speed": [
-       [
-        0,
-        24000
-       ],
-       [
-        "sound",
-        6000
-       ],
-       [
-        5.4,
-        1400
-       ]
-      ],
-      "alt": [
-       [
-        0,
-        90
-       ],
-       [
-        5.4,
-        12
-       ]
-      ],
-      "amax": 160,
-      "c0": 80040,
-      "rate": 200,
-      "x": 80
-     },
-     {
-      "k": "flag",
-      "y": 120,
-      "text": "FASTER THAN SOUND",
-      "c": "amber",
-      "s": 30,
-      "at": [
-       "sound",
-       -0.2
-      ],
-      "x": 150
-     }
-    ],
+    "els": [],
     "seed": 2,
     "map": {
      "keys": [
@@ -321,8 +119,7 @@
        ],
        "label": "Starbase, Texas",
        "sub": "the tower it launched from",
-       "side": "left",
-       "dy": -90
+       "dy": -4
       }
      ],
      "routes": [
@@ -357,10 +154,6 @@
    "snd": [
     [
      "ui",
-     10.48
-    ],
-    [
-     "ui",
      11.93
     ],
     [
@@ -375,64 +168,23 @@
    "props": {
     "els": [
      {
-      "k": "catch",
-      "y": 70,
-      "h": 900,
-      "vh": 400,
-      "veh": "ship",
+      "k": "zphoto",
+      "src": "sxs_arms",
+      "ext": "jpg",
       "at": 0,
-      "arms": [
-       "close",
-       0.1
+      "credit": "A Starship held in the launch tower's arms at Starbase \u00b7 Image: SpaceX (spacex.com, 7 Nov 2026)",
+      "pos": "50% 50%",
+      "org": "52% 44%",
+      "zoom": [
+       1.0,
+       1.22
       ],
-      "land": 2.6,
-      "label": "CAPTURED",
-      "x": 560
-     },
-     {
-      "k": "m",
-      "y": 300,
-      "at": 0.4,
-      "text": "Starbase, pad 2 \u00b7 3:20 p.m.",
-      "s": 24,
-      "x": 1240
-     },
-     {
-      "k": "t",
-      "y": 350,
-      "at": 0.5,
-      "text": "T+ 22:33",
-      "s": 150,
-      "w": 700,
-      "f": "c",
-      "x": 1236
-     },
-     {
-      "k": "m",
-      "y": 530,
-      "at": 0.7,
-      "text": "hours and minutes after liftoff",
-      "s": 20,
-      "x": 1240
+      "vig": 0.45,
+      "fade": 0.5
      }
     ],
     "seed": 3,
-    "flat": true,
-    "bg": {
-     "src": "sxs_arms",
-     "ext": "jpg",
-     "cap": "Before the flight: a Starship in the tower's arms \u00b7 Image: SpaceX (spacex.com, 7 Nov 2026)",
-     "rect": [
-      0,
-      0,
-      640,
-      1080
-     ],
-     "mask": "r",
-     "b": 0.72,
-     "pos": "62% 50%",
-     "capL": true
-    }
+    "flat": true
    },
    "start": 14.1,
    "dur": 5.71,
@@ -443,20 +195,11 @@
     "L_co3": -0.0,
     "E_co3": 5.46
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "co3"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     14.1
-    ],
-    [
-     "lock",
-     16.31
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "first",
@@ -464,22 +207,9 @@
    "props": {
     "els": [
      {
-      "k": "catch",
-      "y": 70,
-      "h": 900,
-      "vh": 400,
-      "veh": "ship",
-      "at": -9,
-      "arms": -8,
-      "land": 0.1,
-      "x": 160
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "space_f15",
-      "y": 370,
-      "w": 1010,
-      "x": 780,
+      "w": 1380,
       "hl": [
        {
         "b": [
@@ -490,23 +220,15 @@
         ],
         "at": [
          "ever",
-         -0.2
+         -0.3
         ]
        }
       ],
-      "cap": "Space.com live coverage, 14 November 2026",
-      "at": 0.15
+      "cap": "Space.com, 14 November 2026",
+      "at": 0.1
      }
     ],
-    "seed": 4,
-    "flat": true,
-    "fit": [
-     1.0,
-     -42.0,
-     18.0,
-     1002.0,
-     502.0
-    ]
+    "seed": 4
    },
    "start": 19.81,
    "dur": 3.89,
@@ -521,16 +243,12 @@
    ],
    "snd": [
     [
-     "lock",
-     19.81
-    ],
-    [
      "paper",
      19.81
     ],
     [
      "mark",
-     21.43
+     21.33
     ]
    ]
   },
@@ -540,61 +258,33 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 150,
-      "at": 0.3,
-      "text": "Everything launched to orbit in 2025, by mass",
-      "s": 26,
-      "x": 190
-     },
-     {
-      "k": "blocks",
-      "y": 220,
-      "n": 81,
-      "of": 100,
-      "cols": 20,
-      "size": 64,
-      "gap": 13,
-      "at": 0.3,
-      "fillAt": [
-       "eighty",
-       -0.9
-      ],
-      "d": 1.6,
-      "labelA": "SpaceX",
-      "labelB": "everyone else on Earth",
-      "x": 190
-     },
-     {
-      "k": "t",
-      "y": 740,
+      "k": "znum",
+      "cap": "more than",
+      "to": 80,
+      "unit": "%",
       "at": [
        "eighty",
-       0.2
+       -0.75
       ],
-      "text": "more than [[80%]]",
-      "s": 130,
-      "w": 700,
-      "f": "c",
-      "x": 190
+      "dur": 0.9,
+      "sub": "of everything the world launched to orbit in 2025, by mass",
+      "subAt": [
+       "world",
+       -0.3
+      ],
+      "bar": {
+       "frac": 0.8,
+       "at": [
+        "eighty",
+        -0.6
+       ],
+       "d": 1.2,
+       "label": "SpaceX",
+       "rest": "everyone else"
+      }
      }
     ],
-    "seed": 5,
-    "src": "Share of all mass launched to orbit in 2025.",
-    "bg": {
-     "src": "limb_sunset",
-     "ext": "jpg",
-     "cap": "Sunset from the Space Station, 2010 \u00b7 Photo: NASA",
-     "b": 0.5,
-     "pos": "50% 42%"
-    },
-    "fit": [
-     1.129,
-     16.0,
-     23.0,
-     944.0,
-     498.0
-    ]
+    "seed": 5
    },
    "start": 23.7,
    "dur": 6.51,
@@ -611,10 +301,13 @@
    ],
    "snd": [
     [
-     "ticks",
-     24.67,
-     10,
-     0.16
+     "roll",
+     24.82,
+     25.72
+    ],
+    [
+     "land",
+     25.72
     ]
    ]
   },
@@ -624,56 +317,30 @@
    "props": {
     "els": [
      {
-      "k": "swarm",
-      "y": 150,
-      "size": 800,
-      "n": 520,
-      "share": 0.75,
-      "at": 0,
-      "x": 120
-     },
-     {
-      "k": "m",
-      "y": 330,
-      "at": 0.5,
-      "text": "Active, steerable satellites in orbit",
-      "s": 24,
-      "x": 1010
-     },
-     {
-      "k": "t",
-      "y": 390,
+      "k": "znum",
+      "cap": "about",
+      "text": "3 {{in}} 4",
+      "s": 250,
       "at": [
        "three",
-       -0.1
+       -0.25
       ],
-      "text": "about [[3 in 4]]",
-      "s": 150,
-      "w": 700,
-      "f": "c",
-      "x": 1005
-     },
-     {
-      "k": "t",
-      "y": 590,
-      "at": [
+      "sub": "active, steerable satellites in orbit are its own",
+      "subAt": [
        "own",
-       -0.2
+       -1.4
       ],
-      "text": "belong to one company",
-      "s": 52,
-      "c": "sub",
-      "x": 1010
+      "segs": {
+       "n": 4,
+       "fill": 3,
+       "at": [
+        "three",
+        0.1
+       ]
+      }
      }
     ],
-    "seed": 6,
-    "fit": [
-     1.156,
-     110.0,
-     -26.0,
-     850.0,
-     554.0
-    ]
+    "seed": 6
    },
    "start": 30.21,
    "dur": 5.71,
@@ -690,7 +357,13 @@
    "snd": [
     [
      "ui",
-     30.21
+     31.23
+    ],
+    [
+     "ticks",
+     31.58,
+     3,
+     0.22
     ]
    ]
   },
@@ -700,56 +373,27 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 150,
-      "s": 150,
-      "label": "Nasdaq \u00b7 first day of trading",
-      "keys": [
-       [
-        [
-         "june",
-         -0.3
-        ],
-        "12 JUNE 2026"
-       ]
-      ],
+      "k": "zdate",
+      "top": "Nasdaq",
+      "text": "June [[12]] 2026",
+      "sub": "its first day of trading",
       "at": [
        "june",
-       -0.3
-      ],
-      "x": 200
-     },
-     {
-      "k": "logo",
-      "y": 430,
-      "name": "spacex",
-      "h": 120,
-      "at": [
-       "public",
        -0.2
       ],
-      "x": 200
-     },
-     {
-      "k": "t",
-      "y": 440,
-      "at": [
+      "subAt": [
        "public",
-       0.1
+       -0.5
       ],
-      "text": "SPCX",
-      "s": 100,
-      "w": 700,
-      "f": "x",
-      "ls": 14,
-      "x": 820
+      "out": [
+       "big",
+       -0.75
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "bl_ipo",
-      "y": 680,
-      "w": 1520,
-      "x": 200,
+      "w": 1500,
       "hl": [
        {
         "b": [
@@ -772,25 +416,18 @@
         ],
         "at": [
          "big",
-         0.25
+         0.3
         ]
        }
       ],
       "cap": "Bloomberg, 11 June 2026",
       "at": [
        "big",
-       -0.5
+       -0.6
       ]
      }
     ],
-    "seed": 7,
-    "fit": [
-     1.101,
-     -4.0,
-     0.0,
-     964.0,
-     528.0
-    ]
+    "seed": 7
    },
    "start": 35.92,
    "dur": 9.1,
@@ -807,16 +444,12 @@
    ],
    "snd": [
     [
-     "tick",
-     35.93
-    ],
-    [
-     "pop",
-     38.39
+     "ui",
+     36.03
     ],
     [
      "paper",
-     39.98
+     39.88
     ],
     [
      "mark",
@@ -824,7 +457,7 @@
     ],
     [
      "mark",
-     41.03
+     41.08
     ]
    ]
   },
@@ -834,86 +467,68 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 130,
-      "s": 150,
-      "label": "Eighteen years earlier",
-      "keys": [
-       [
-        0,
-        "2026"
-       ],
-       [
-        [
-         "eighteen",
-         0
-        ],
-        "2008"
-       ]
-      ],
-      "at": 0,
-      "x": 170
+      "k": "zdate",
+      "top": "Eighteen years earlier",
+      "text": "2008",
+      "s": 230,
+      "at": 0.2,
+      "out": [
+       "three",
+       -0.8
+      ]
      },
      {
-      "k": "tries",
-      "y": 290,
-      "w": 1240,
-      "h": 540,
+      "k": "zline",
+      "at": [
+       "three",
+       -0.6
+      ],
+      "w": 1160,
       "items": [
        {
         "label": "Flight 1",
-        "sub": "MARCH 2006",
+        "sub": "March 2006",
         "at": [
          "three",
-         -0.5
+         -0.45
         ],
-        "d": 1.0,
-        "hgt": 0.42
+        "badAt": [
+         "lost",
+         0.1
+        ],
+        "bad": "lost"
        },
        {
         "label": "Flight 2",
-        "sub": "MARCH 2007",
+        "sub": "March 2007",
         "at": [
          "three",
-         0.1
+         -0.1
         ],
-        "d": 1.1,
-        "hgt": 0.8
+        "badAt": [
+         "lost",
+         0.35
+        ],
+        "bad": "lost"
        },
        {
         "label": "Flight 3",
-        "sub": "AUGUST 2008",
+        "sub": "August 2008",
         "at": [
          "three",
-         0.8
+         0.25
         ],
-        "d": 1.1,
-        "hgt": 0.66
+        "badAt": [
+         "lost",
+         0.6
+        ],
+        "bad": "lost"
        }
       ],
-      "x": 540
-     },
-     {
-      "k": "flag",
-      "y": 640,
-      "text": "0 FOR 3",
-      "c": "red",
-      "s": 60,
-      "at": [
-       "lost",
-       0.3
-      ],
-      "x": 170
+      "cap": "Falcon 1"
      }
     ],
-    "seed": 8,
-    "fit": [
-     1.077,
-     -18.0,
-     4.0,
-     978.0,
-     524.0
-    ]
+    "seed": 8
    },
    "start": 45.02,
    "dur": 7.0,
@@ -930,40 +545,24 @@
    ],
    "snd": [
     [
-     "tick",
-     45.02
-    ],
-    [
-     "tick",
-     45.19
-    ],
-    [
-     "whoosh1",
-     47.68
-    ],
-    [
-     "thud",
-     48.68
-    ],
-    [
-     "whoosh1",
-     48.28
-    ],
-    [
-     "thud",
-     49.38
-    ],
-    [
-     "whoosh1",
-     48.98
-    ],
-    [
-     "thud",
-     50.08
-    ],
-    [
      "ui",
-     49.93
+     45.22
+    ],
+    [
+     "tick",
+     47.73
+    ],
+    [
+     "tick",
+     48.08
+    ],
+    [
+     "tick",
+     48.43
+    ],
+    [
+     "thud",
+     49.73
     ]
    ]
   },
@@ -973,79 +572,28 @@
    "props": {
     "els": [
      {
-      "k": "face",
-      "y": 250,
-      "size": 300,
-      "name": "Elon Musk",
-      "role": "founder",
-      "at": 0,
-      "x": 170,
-      "photo": "p_musk_14",
-      "pos": "50% 30%",
-      "note": "photo: 2014"
-     },
-     {
-      "k": "shot",
-      "src": "cbs_head",
-      "y": 210,
-      "w": 980,
-      "x": 620,
+      "k": "zshot",
+      "src": "cbs_kaput",
+      "w": 1400,
       "hl": [
        {
         "b": [
-         1046,
          56,
-         118,
-         82
+         180,
+         602,
+         52
         ],
-        "at": 0.5
-       },
-       {
-        "b": [
-         56,
-         136,
-         600,
-         82
-        ],
-        "at": 0.78
+        "at": [
+         "fourth",
+         -0.2
+        ]
        }
       ],
-      "cap": "CBS News, 60 Minutes, March 2014",
-      "at": -1
-     },
-     {
-      "k": "t",
-      "y": 520,
-      "at": [
-       "fourth",
-       -0.25
-      ],
-      "text": "\u201cHaving four strikes is really [[kaput]].\u201d",
-      "s": 62,
-      "w": 700,
-      "f": "d",
-      "x": 624
-     },
-     {
-      "k": "m",
-      "y": 620,
-      "at": [
-       "fourth",
-       0.1
-      ],
-      "text": "Elon Musk, to CBS, 2014",
-      "s": 22,
-      "x": 626
+      "cap": "CBS News, 60 Minutes, 2014",
+      "at": 0.1
      }
     ],
-    "seed": 9,
-    "fit": [
-     1.187,
-     70.0,
-     50.0,
-     890.0,
-     478.0
-    ]
+    "seed": 9
    },
    "start": 52.02,
    "dur": 3.75,
@@ -1060,16 +608,12 @@
    ],
    "snd": [
     [
-     "pop",
+     "paper",
      52.02
     ],
     [
      "mark",
-     52.52
-    ],
-    [
-     "mark",
-     52.8
+     52.84
     ]
    ]
   },
@@ -1080,19 +624,17 @@
     "els": [
      {
       "k": "t",
-      "y": 370,
+      "y": 372,
       "at": 0.2,
-      "text": "THE STORY OF",
-      "s": 34,
+      "text": "The story of",
+      "s": 40,
       "c": "sub",
-      "up": true,
-      "ls": 16,
       "cx": true
      },
      {
       "k": "title",
-      "y": 450,
-      "w": 1250,
+      "y": 456,
+      "w": 1180,
       "at": [
        "sx",
        -0.35
@@ -1127,88 +669,32 @@
    "props": {
     "els": [
      {
-      "k": "profile",
-      "y": 230,
-      "w": 1000,
-      "h": 520,
-      "pts": [
-       [
-        0.04,
-        0.0
-       ],
-       [
-        0.1,
-        0.35
-       ],
-       [
-        0.3,
-        0.72
-       ],
-       [
-        0.62,
-        0.9
-       ],
-       [
-        1,
-        0.93
-       ]
-      ],
-      "go": [
-       "last",
-       [
-        "road",
-        1.2
-       ]
-      ],
-      "veh": "falcon1",
-      "vh": 120,
+      "k": "zphoto",
+      "src": "f1_launch",
+      "ext": "jpg",
       "at": 0,
+      "credit": "Falcon 1 lifts off from Omelek Island, Kwajalein Atoll \u00b7 Photo: SpaceX \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "Falcon 1",
+      "sub": "the fourth attempt, September 2008",
+      "pos": "50% 30%",
+      "org": "72% 30%",
+      "zoom": [
+       1.02,
+       1.14
+      ],
       "out": [
        "pay",
-       -0.5
+       -0.75
       ],
-      "ev": [
-       {
-        "u": 0,
-        "at": [
-         "last",
-         0
-        ],
-        "label": "2008",
-        "sub": "one rocket left",
-        "side": "below"
-       },
-       {
-        "u": 1,
-        "at": [
-         "road",
-         0.6
-        ],
-        "label": "2026",
-        "sub": "four fifths of everything to orbit",
-        "side": "left",
-        "dy": -80
-       }
-      ],
-      "x": 420
-     },
-     {
-      "k": "m",
-      "y": 250,
-      "at": [
-       "pay",
+      "labAt": [
+       "last",
        -0.2
-      ],
-      "text": "Elon Musk's share award, 13 January 2026",
-      "s": 24,
-      "x": 210
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_mars",
-      "y": 310,
-      "w": 1500,
-      "x": 210,
+      "w": 1620,
       "hl": [
        {
         "b": [
@@ -1247,22 +733,16 @@
         ]
        }
       ],
-      "crop": 300,
-      "cap": "SpaceX's own prospectus",
+      "crop": 182,
+      "cap": "SpaceX's own prospectus, May 2026",
       "at": [
        "pay",
-       -0.4
+       -0.6
       ]
      }
     ],
     "seed": 11,
-    "fit": [
-     1.147,
-     8.0,
-     74.0,
-     952.0,
-     454.0
-    ]
+    "flat": true
    },
    "start": 60.62,
    "dur": 10.76,
@@ -1281,20 +761,8 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     61.47
-    ],
-    [
-     "ui",
-     61.47
-    ],
-    [
-     "ui",
-     63.81
-    ],
-    [
      "paper",
-     65.17
+     64.97
     ],
     [
      "mark",
@@ -1328,24 +796,10 @@
     "q": "How much should a rocket cost?",
     "n": 1,
     "title": "The Spreadsheet",
-    "names": [
-     "The Spreadsheet",
-     "The Island",
-     "One Number",
-     "The Customer",
-     "The Monopoly",
-     "The Landing",
-     "Crew",
-     "Starlink",
-     "Starship",
-     "The Merger",
-     "The Price"
-    ],
-    "era": "2001\u201302",
     "photo": "mars_hubble",
     "cap": "Mars, seen by the Hubble Space Telescope \u00b7 Photo: NASA/JPL",
     "pos": "100% 50%",
-    "b": 0.9,
+    "b": 0.8,
     "pfit": "contain"
    },
    "start": 72.28,
@@ -1361,62 +815,48 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 100,
-      "s": 190,
-      "keys": [
-       [
-        0.2,
-        "2001"
-       ]
-      ],
-      "at": 0.2,
-      "x": 170
-     },
-     {
-      "k": "face",
-      "y": 440,
-      "size": 340,
+      "k": "zwho",
+      "photo": "p_musk_14",
+      "pos": "50% 18%",
+      "top": "2001",
       "name": "Elon Musk",
-      "role": "age 30",
-      "at": 0.5,
-      "x": 170,
-      "photo": "p_musk_14w",
-      "pos": "50% 30%",
-      "note": "photo: 2014"
+      "role": "30 years old",
+      "note": "photographed in 2014",
+      "at": 0.2,
+      "out": [
+       "two",
+       -0.4
+      ]
      },
      {
-      "k": "logo",
-      "y": 460,
-      "name": "Zip2",
-      "h": 180,
+      "k": "zlist",
+      "title": "two internet companies",
+      "w": 860,
+      "s": 66,
       "at": [
-       "zip",
-       -0.15
-      ],
-      "x": 780
-     },
-     {
-      "k": "logo",
-      "y": 460,
-      "name": "paypal",
-      "h": 180,
-      "at": [
-       "pay",
-       -0.15
-      ],
-      "x": 1200
-     },
-     {
-      "k": "rule",
-      "y": 800,
-      "w": 960,
-      "at": [
-       "obs",
+       "two",
        -0.3
       ],
-      "c": "flame",
-      "x": 780
+      "out": [
+       "obs",
+       0.5
+      ],
+      "items": [
+       {
+        "text": "Zip2",
+        "at": [
+         "zip",
+         -0.15
+        ]
+       },
+       {
+        "text": "PayPal",
+        "at": [
+         "pay",
+         -0.15
+        ]
+       }
+      ]
      }
     ],
     "seed": 12
@@ -1437,19 +877,15 @@
    ],
    "snd": [
     [
-     "tick",
+     "pop",
      82.08
     ],
     [
-     "pop",
-     82.38
-    ],
-    [
-     "pop",
+     "tick",
      86.48
     ],
     [
-     "pop",
+     "tick",
      87.47
     ]
    ]
@@ -1460,22 +896,18 @@
    "props": {
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "mars",
-      "y": 40,
-      "w": 1000,
-      "h": 1000,
-      "x": 460,
-      "credit": "Photo: NASA/JPL/USGS",
       "ext": "jpg",
-      "fit": "contain",
+      "at": 0,
+      "credit": "Mars: a mosaic of Viking orbiter images \u00b7 Photo: NASA/JPL/USGS",
       "zoom": [
-       1.0,
-       1.12
+       1.5,
+       1.66
       ],
-      "brackets": false,
-      "cap": "Mars. Viking orbiter mosaic.",
-      "at": 0
+      "pos": "50% 46%",
+      "org": "50% 56%",
+      "vig": 0.5
      }
     ],
     "seed": 13,
@@ -1491,12 +923,7 @@
    "lines": [
     "p1_02"
    ],
-   "snd": [
-    [
-     "paper",
-     90.871
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "oasis",
@@ -1504,73 +931,27 @@
    "props": {
     "els": [
      {
-      "k": "oasis",
-      "y": 170,
-      "w": 940,
-      "at": [
+      "k": "zphoto",
+      "src": "mars_clouds",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Mars, photographed by NASA's Curiosity rover, 2021 \u00b7 Photo: NASA/JPL-Caltech/MSSS",
+      "label": "The first plan",
+      "sub": "one small robotic greenhouse, one plant",
+      "pos": "50% 62%",
+      "zoom": [
+       1.04,
+       1.12
+      ],
+      "labAt": [
        "green",
        -0.5
       ],
-      "growAt": [
-       "grow",
-       -0.2
-      ],
-      "x": 170
-     },
-     {
-      "k": "t",
-      "y": 360,
-      "at": [
-       "green",
-       0.2
-      ],
-      "text": "one lander",
-      "s": 78,
-      "w": 700,
-      "f": "c",
-      "x": 1260
-     },
-     {
-      "k": "t",
-      "y": 470,
-      "at": [
-       "green",
-       0.7
-      ],
-      "text": "one greenhouse",
-      "s": 78,
-      "w": 700,
-      "f": "c",
-      "x": 1260
-     },
-     {
-      "k": "t",
-      "y": 580,
-      "at": [
-       "grow",
-       0
-      ],
-      "text": "one [[plant]]",
-      "s": 78,
-      "w": 700,
-      "f": "c",
-      "x": 1260
+      "b": 0.9
      }
     ],
     "seed": 14,
-    "bg": {
-     "src": "mars_clouds",
-     "ext": "jpg",
-     "cap": "Mars at dusk, seen by the Curiosity rover, 2021 \u00b7 Photo: NASA/JPL-Caltech/MSSS",
-     "b": 0.46
-    },
-    "fit": [
-     1.144,
-     34.0,
-     -147.0,
-     926.0,
-     668.0
-    ]
+    "flat": true
    },
    "start": 93.561,
    "dur": 6.47,
@@ -1581,20 +962,11 @@
     "L_p1_03": 0.0,
     "E_p1_03": 6.07
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p1_03"
    ],
-   "snd": [
-    [
-     "ui",
-     95.311
-    ],
-    [
-     "shimmer",
-     97.641
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "budget",
@@ -1602,83 +974,36 @@
    "props": {
     "els": [
      {
-      "k": "t",
-      "y": 240,
+      "k": "znum",
+      "cap": "the budget he has in mind",
+      "text": "$20\u201330[[M]]",
+      "s": 270,
       "at": [
        "bud",
-       -0.2
+       -0.25
       ],
-      "text": "[[$]]20\u201330[[M]]",
-      "s": 240,
-      "w": 700,
-      "f": "c",
-      "x": 174
-     },
-     {
-      "k": "tank",
-      "y": 150,
-      "w": 270,
-      "h": 660,
-      "label": "THE BUDGET",
-      "keys": [
-       [
-        0,
-        1
-       ],
-       [
-        [
-         "swallow",
-         -0.3
-        ],
-        1
-       ],
-       [
-        [
-         "swallow",
-         1.3
-        ],
-        0.0
-       ]
-      ],
-      "at": [
-       "bud",
-       0
-      ],
-      "x": 1080
-     },
-     {
-      "k": "veh",
-      "y": 250,
-      "kind": "falcon1",
-      "h": 600,
-      "at": [
-       "ride",
-       -0.1
-      ],
-      "c": "dim",
-      "x": 1560
-     },
-     {
-      "k": "flag",
-      "y": 640,
-      "text": "ALL OF IT",
-      "c": "red",
-      "s": 60,
-      "at": [
+      "sub": "one rocket launch would take all of it",
+      "subAt": [
        "swallow",
-       0.9
+       -0.9
       ],
-      "x": 180
+      "bar": {
+       "frac": 1,
+       "at": [
+        "swallow",
+        -0.2
+       ],
+       "d": 1.3,
+       "show": [
+        "ride",
+        -0.2
+       ],
+       "label": "one rocket launch",
+       "c": "#f0604f"
+      }
      }
     ],
-    "seed": 15,
-    "fit": [
-     1.171,
-     48.0,
-     30.0,
-     912.0,
-     498.0
-    ]
+    "seed": 15
    },
    "start": 100.031,
    "dur": 8.85,
@@ -1696,11 +1021,7 @@
    "snd": [
     [
      "ui",
-     101.511
-    ],
-    [
-     "ui",
-     108.111
+     101.261
     ]
    ]
   },
@@ -1710,91 +1031,44 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 120,
-      "at": 0.2,
-      "text": "Summer 2001 \u00b7 Logan, Utah",
-      "s": 26,
-      "x": 170
-     },
-     {
-      "k": "face",
-      "y": 220,
-      "ini": "JC",
-      "size": 340,
+      "k": "zwho",
+      "top": "Summer 2001",
       "name": "Jim Cantrell",
       "role": "aerospace consultant",
       "at": [
        "jim",
-       -0.2
+       -0.5
       ],
-      "x": 170
+      "out": [
+       "pp",
+       -0.8
+      ]
      },
      {
-      "k": "call",
-      "y": 210,
-      "w": 800,
-      "s": 1.35,
-      "at": [
-       "call",
-       -0.2
+      "k": "zshot",
+      "src": "hustle",
+      "w": 1500,
+      "hl": [],
+      "cap": "The Hustle",
+      "out": [
+       "ian",
+       -0.9
       ],
-      "flips": [
-       [
-        [
-         "call",
-         0.1
-        ],
-        "A STRANGER"
-       ],
-       [
-        [
-         "ian",
-         -0.15
-        ],
-        "\u201cIAN MUSK\u201d?"
-       ],
-       [
-        [
-         "ian",
-         1.9
-        ],
-        "ELON MUSK"
-       ]
-      ],
-      "x": 680
-     },
-     {
-      "k": "t",
-      "y": 600,
       "at": [
        "pp",
-       -0.3
-      ],
-      "text": "says he founded [[PayPal]]",
-      "s": 64,
-      "x": 690
+       -0.7
+      ]
      },
      {
-      "k": "t",
-      "y": 700,
+      "k": "zwords",
+      "text": "\u201cIan Musk\u201d",
+      "s": 150,
+      "wt": 700,
       "at": [
-       "rus",
-       -0.4
+       "ian",
+       -0.5
       ],
-      "text": "says he needs [[Russian rockets]]",
-      "s": 64,
-      "x": 690
-     },
-     {
-      "k": "shot",
-      "src": "hustle",
-      "y": 806,
-      "w": 1000,
-      "x": 560,
-      "hl": [],
-      "cap": "The Hustle, 1 October 2024",
-      "at": 6.5
+      "by": "what Cantrell thinks he heard"
      }
     ],
     "seed": 16
@@ -1821,27 +1095,11 @@
    "snd": [
     [
      "pop",
-     111.241
-    ],
-    [
-     "ring",
-     112.291
-    ],
-    [
-     "tick",
-     112.591
-    ],
-    [
-     "tick",
-     121.091
-    ],
-    [
-     "tick",
-     123.141
+     110.941
     ],
     [
      "paper",
-     115.081
+     115.011
     ]
    ]
   },

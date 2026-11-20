@@ -10,6 +10,7 @@ const composition = await selectComposition({serveUrl, id: ID, puppeteerInstance
 const n = composition.durationInFrames;
 for (let a = 0, i = 0; a < n; a += CH, i++) {
   const b = Math.min(n - 1, a + CH - 1), f = `${DIR}/c${String(i).padStart(2, '0')}.mp4`;
+  if (process.env.MAXCH && i >= +process.env.MAXCH) break;     // a sample: only the first MAXCH chunks
   if (fs.existsSync(f)) { console.log('skip', f); continue; }
   const t0 = Date.now();
   await renderMedia({serveUrl, composition, codec: 'h264', crf: 18, frameRange: [a, b], outputLocation: f + '.tmp.mp4', concurrency: +(process.env.CONC || 2), scale: SCALE, chromiumOptions: GL,

@@ -9,6 +9,7 @@ import {Mesh3D, Card3D, Chip3D, Racks3D} from './nv3d.jsx';
 import {Photo, Smi, Net, Tiles, Limit, Letter, Booth, Ring, HudNum, Phone} from './nvx.jsx';
 import {KIND_Y, Logo} from './nvy.jsx';
 import {KIND_Z} from './nvz.jsx';
+import {ED, EdChapter} from './ed.jsx';
 
 const COL = {green: NV.green, red: NV.red, dim: NV.dim, sub: NV.sub, text: NV.text, amber: NV.amber, blue: NV.blue, line: NV.line, panel: NV.panel2};
 const col = (v, d) => v ? (COL[v] || v) : d;
@@ -162,15 +163,17 @@ const mapProps = (c, m) => ({keys: m.keys.map(([a, x, y, z]) => [A(c, a), x, y, 
   pins: (m.pins || []).map(p => { const [x, y] = typeof p.p === 'string' ? MP[p.p] : p.p; return {...p, x, y, at: A(c, p.at), c: col(p.c, undefined)}; }),
   routes: (m.routes || []).map(r => ({...r, from: typeof r.a === 'string' ? MP[r.a] : r.a, to: typeof r.b === 'string' ? MP[r.b] : r.b, at: A(c, r.at), c: col(r.c, undefined)}))});
 
-export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src}) => { const cm = cam || CAMS[seed % CAMS.length];
+export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, flat}) => { const cm = flat ? {} : cam || CAMS[seed % CAMS.length];
   return <Stage t={t} light={col(light, NV.green)} k={map ? .03 : .05}>
     {map && <WorldMap t={t} {...mapProps(c, map)}/>}
     <Cam3 t={t} dur={dur} {...cm}>
-      {els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} c={c} e={e}/>;
+      {els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .3) : 1; if (out <= 0) return null; const body = <K t={t} c={c} e={e} sd={dur}/>;
         if (e.k === 'flow' || e.k.endsWith('3d') || e.k[0] === 'z') return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>;
         return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>
           : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>; })}
     </Cam3>
     {src && <div style={{position: 'absolute', left: 60, bottom: 40, ...fadeIn(t, .6, .5)}}><T s={22} c={'#757b70'}>{src}</T></div>}
   </Stage>; };
-export const NVT = {t: Board};
+Object.assign(KIND, ED);      // the editorial kinds (rm/src/ed.jsx): one real thing per frame
+const Chap = ({t, ...p}) => <Stage t={t} k={.045}><EdChapter t={t} {...p}/></Stage>;
+export const NVT = {t: Board, nv_chapter: Chap};

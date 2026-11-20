@@ -75,6 +75,16 @@ SND_MORE = {   # kind -> function(e, at, ok, items) -> sounds
  'waterfall': lambda e, at, ok, items: [('whoosh1', _ref(i['at'])) for i in items('items')] + ([('land', _ref(e['total']['at']))] if e.get('total') and e['total'].get('at') is not None else []),
  'sat': _one('pop'), 'split': _its('whoosh1', 'parts'), 'loop': _its('ui'), 'classes': _many(_one('pop'), _one('pop', 'on')), 'dash': _one('ui'), 'stay': _many(_one('ui'), lambda e, at, ok, items: [('roll', _ref(e['goAt']), _end(e['goAt'], e.get('d', 3)))] if e.get('goAt') is not None else []),
 }
+def _zshot(e, at, ok, items): return ([('paper', _shift(at, -.3))] if not _neg(at) else []) + [('mark', _ref(h['at'])) for h in e.get('hl', []) if not _neg(h['at'])]
+def _znum(e, at, ok, items):
+    o = [('roll', _ref(at), _end(at, e.get('dur', 1.2))), ('land', _shift(at, e.get('dur', 1.2)))] if ok and e.get('to') is not None else [('ui', _ref(at))] if ok else []
+    if e.get('segs'): o.append(('ticks', _shift(e['segs'].get('at', at), .5 if e['segs'].get('at') is None else 0), e['segs']['fill'], .22))
+    return o
+def _zline(e, at, ok, items):
+    o = [('tick', _ref(i['at'])) for i in items('items')]; bad = [i['badAt'] for i in e.get('items', []) if i.get('badAt') is not None]
+    return o + ([('thud', _ref(bad[0]))] if bad else [])
+SND_MORE.update({'zshot': _zshot, 'znum': _znum, 'zdate': _one('ui'), 'zwho': _one('pop'), 'zline': _zline, 'zlist': _its('tick'),
+ 'zwords': lambda e, at, ok, items: ([('type', _ref(at), e['type'] if e.get('type') not in (None, True) else 2.2, 14)] if e.get('type') and ok else [])})
 import re as _re
 # ---- fourth pass (20 Nov, night). Gio: "too AI-ish... copy/paste lazy templating", "get rid of all the sources that aren't pictures or quotes".
 # The mission-control dressing goes: a small caption survives only if it tells the viewer something the narrator does not (a quote's source, a place,
@@ -135,8 +145,8 @@ CHP = {1: ('mars_hubble', 'Mars, seen by the Hubble Space Telescope', '100% 50%'
  9: ('percy_selfie', "Mars, photographed by NASA's Perseverance rover, April 2021", '50% 50%', .62), 10: ('limb_airglow', 'Airglow over the Earth, from the Space Station, September 2025', '50% 50%', .85),
  11: ('nyc_night', 'New York City at night, from the Space Station, December 2020', '50% 50%', .9)}
 def CH(n, q):
-    ph, what, pos, b, *pf = CHP[n]; cr = PHOTOS.get(ph, {}).get('credit', '')
-    return S(f'part{n}', hold=9.2, enter='fade', post=.4, comp='sx_chapter', props={'q': q, 'n': n, 'title': NAMES[n - 1], 'names': NAMES, 'era': ERAS[n - 1], 'photo': ph, 'cap': f'{what} · {cr}', 'pos': pos, 'b': b, **({'pfit': pf[0]} if pf else {})})
+    ph_, what, pos, b, *pf = CHP[n]; cr = PHOTOS.get(ph_, {}).get('credit', '')
+    return S(f'part{n}', hold=9.2, enter='fade', post=.4, comp='sx_chapter', props={'q': q, 'n': n, 'title': NAMES[n - 1], 'photo': ph_, 'cap': f'{what} · {cr}', 'pos': pos, 'b': min(b, .8), **({'pfit': pf[0]} if pf else {})})
 def shots_json():
     from PIL import Image
     import numpy as np
@@ -188,6 +198,19 @@ def cap(name, at=None, marks=(), y=90, w=1500, x=None, **kw):
     e = dict(k='shot', src=name, y=y, w=w, x=(1920 - w) // 2 if x is None else x, hl=hls, **kw)
     if at is not None: e['at'] = at
     return e
+
+# ---- the editorial grammar (fifth pass, 20 Nov night): one real thing per frame. See rm/src/ed.jsx.
+def ph(src, at=0, label=None, sub=None, what=None, **kw):
+    """a real photograph filling the frame; what it shows and whose it is sit very small inside the picture (credit from h1/photos.json)"""
+    P = PHOTOS.get(src, {}); cr = ' · '.join(x for x in ((what or ''), P.get('credit', '')) if x)
+    return dict(k='zphoto', src=src, ext=P.get('ext', 'jpg'), at=at, credit=cr, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **kw)
+def page(name, at=0, what='', **kw):
+    """a capture of a real page filling the frame (a company's own page with its own picture)"""
+    return dict(k='zphoto', src=name, dir='shots', ext='png', at=at, credit=what, **kw)
+def zc(name, at=None, marks=(), w=1440, **kw):
+    """a real capture on a paper card, centred; marks = [(highlight key, time), ...]"""
+    e = cap(name, at, marks, w=w, **kw); e['k'] = 'zshot'; e.pop('x', None); e.pop('y', None); return e
+def Z(k, **kw): return dict(k=k, **kw)
 
 import math
 def MPT(lon, lat):

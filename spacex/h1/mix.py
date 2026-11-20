@@ -9,9 +9,9 @@ en = lambda s: SC[s]['start'] + SC[s]['dur']
 cfg = CFG[int(PART)]; sil = []
 for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .5, .5)       # room tone, so nothing is ever digital silence
 def card_sx(name, track, off, g=-10):
-    """chapter card, drawn like the launch webcast: the timeline sweeps to this chapter, the title wipes on, the question is typed"""
-    p = SC[name]['start']; q = SC[name]['props']['q']
-    KIND['whoosh1'](p + .5); KIND['ui'](p + 2.0); KIND['land'](p + 1.75); KIND['type'](p + 2.3, 2.0, max(6, int(len(q) * .6)))
+    """chapter card (editorial): the title is typed out, then the chapter's question under it"""
+    p = SC[name]['start']; q = SC[name]['props']['q']; ti = SC[name]['props']['title']; done = .9 + len(ti) * .075
+    KIND['type'](p + .9, len(ti) * .075, max(5, int(len(ti) * .7))); KIND['land'](p + done + .1); KIND['type'](p + done + .7, len(q) * .035, max(6, int(len(q) * .45)))
     chord(track, off, p + 1.2, g=g, dec=5.0, d=6.4, bright=4200, shimmer=.4, fade=4.8)
     return (p + SC[name]['dur'] - .25, p + SC[name]['dur'] + .1)       # a breath of silence before the narration starts
 if PART == '1':

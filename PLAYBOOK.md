@@ -148,3 +148,20 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 **After any complaint about the look:** do not re-render the film. Rebuild the first minute, render it as a real video with sound, send it, and apply the look to the rest (and to the other films where it applies) only once he approves it.
 
 **Thumbnails.** Ten options per film on one numbered sheet; the winner at 1280x720. Magnates Media's style, the channel's model: the founder's face large and cut out, the company's real logo, one number or two to four words, a dark background in the company's colours, each film in its company's type and colours. Faces are only the real photographs Gio supplied, background removed and nothing else changed. Logos are real files. Every word and number is in the fact file and true on upload day. The maker is `thumbnails/make.py` with `thumbnails/cutout.py`.
+
+
+## THE THREE RULES (20 November 2026, 23:34: approved, "you CRACKED it... PERFECT, exactly like that"). These override everything above about the look.
+
+He could tell the second and third films were AI "INSTANTLY" and could not say why. The approved first film differs in three ways, and the first two minutes of SpaceX and Nvidia rebuilt on them were approved.
+
+1. **Nothing is drawn.** No code-drawn illustration of a physical thing (a rocket, a tower, a planet, a chip, a phone, a greenhouse) and no instrument dressing (gauges, dials, clocks, drawn timelines, corner brackets). Every picture is a real photograph or a capture of a real page. If nothing real exists for a sentence, use type.
+2. **One real thing per frame.** Centred, calm, empty space around it. The vocabulary: a photograph full frame with a slow push and a small label at the lower left; a real page on a paper card with the marker; a date alone in type; a number alone with one small line and at most one plain bar; a map with one route or pin; a person's photograph with the name; a short quiet list on one card; a few points on one line. Long sentences are two or three beats that replace each other.
+3. **Editorial, not a control room.** Soft near-black stage with one faint light and a vignette, paper cards with rounded corners and soft shadows, a real marker's colour, sentence case, small quiet labels, credits tiny inside the picture. Never pure black with hard white lines, neon accents or big tracked capitals.
+
+"Made out of the company" means its real pages and photographs, its typeface and its one accent. Not its control room.
+
+SpaceX: D-DIN, white on soft near-black, one steel blue, yellow marker, spacex.com pages and NASA photographs full frame. Nvidia: Archivo, Nvidia green as accent and marker, real chips and pages, the real sign as the title card.
+
+Kit: `rm/src/ed.jsx` (shared, identical in every film) + `rm/src/edtheme.js` (per film). Show the first TWO minutes with sound before any full render.
+
+Thumbnails: look at Magnates Media's channel first. Saturated full-frame colour, one giant centred subject, the name or two block words behind the head, rays, a tilted label, sticker outlines, two or three words. No repainted faces, no invented cash. Maker: `thumbnails/make2.py`.

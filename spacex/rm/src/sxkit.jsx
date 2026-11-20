@@ -19,13 +19,9 @@ export const fadeIn = (t, at, d = .4) => ({opacity: seg(t, at, at + d)});
 export const wipe = (t, at, d = .6) => { const k = eo5(seg(t, at, at + d)); return {clipPath: `inset(0 ${(1 - k) * 100}% 0 0)`, opacity: t < at ? 0 : 1}; };
 
 // black stage with one cold light that drifts; limb = the curve of the Earth along the bottom (a thin lit horizon, no stars, no dust)
-export const Stage = ({t = 0, children, light = '#ffffff', k = .06, cx = 50, cy = 38, bg = SX.bg, limb}) => <AbsoluteFill style={{background: bg}}>
-  <AbsoluteFill style={{background: `radial-gradient(ellipse 70% 60% at ${cx + Math.sin(t * .1) * 4}% ${cy + Math.cos(t * .08) * 3}%, ${hexA(light === SX.blue ? '#ffffff' : light, k * .55)} 0%, transparent 70%)`}}/>
-  {limb && <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}}>
-    <defs><radialGradient id="limbg" cx="50%" cy="50%" r="50%"><stop offset="96.4%" stopColor={SX.blue} stopOpacity="0"/><stop offset="99%" stopColor={SX.ice} stopOpacity=".26"/><stop offset="99.7%" stopColor="#fff" stopOpacity=".55"/><stop offset="100%" stopColor={SX.blue} stopOpacity="0"/></radialGradient>
-      <radialGradient id="limbf" cx="50%" cy="50%" r="50%"><stop offset="90%" stopColor="#060b12"/><stop offset="100%" stopColor="#0b1622"/></radialGradient></defs>
-    <circle cx={960 + (limb.x || 0)} cy={(limb.y ?? 1010) + (limb.r || 4200)} r={limb.r || 4200} fill="url(#limbf)"/>
-    <circle cx={960 + (limb.x || 0)} cy={(limb.y ?? 1010) + (limb.r || 4200)} r={(limb.r || 4200) * 1.012} fill="url(#limbg)"/></svg>}
+export const Stage = ({t = 0, children, light = '#ffffff', k = .06, cx = 50, cy = 40, bg = '#0a0a0b', limb}) => <AbsoluteFill style={{background: bg}}>
+  <AbsoluteFill style={{background: `radial-gradient(ellipse 72% 62% at ${cx + Math.sin(t * .1) * 4}% ${cy + Math.cos(t * .08) * 3}%, rgba(214,222,235,${k * .9}) 0%, transparent 72%)`}}/>
+  <AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 78% at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,.5) 100%)'}}/>
   {children}</AbsoluteFill>;
 
 // camera that never stops: perspective tilt and dolly, linear over the scene

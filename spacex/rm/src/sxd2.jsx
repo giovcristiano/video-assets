@@ -106,8 +106,8 @@ export const WorldMap = ({t, keys, pins = [], routes = [], hl = {}, states = fal
     <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}}>
       <g transform={`translate(${960 - x * z},${540 - y * z}) scale(${z})`}>
         {MAP.countries.map((c, ci) => { const h = hl[c.n] || (allAt != null && c.n !== 'Antarctica' ? {at: allAt + allD * rnd(ci * 7 + 3)} : null); const hk = h ? eo(seg(t, h.at, h.at + .5)) : 0;
-          return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || SX.blue, .12 + .18 * hk) : '#0e0f11'} stroke={hk > 0 ? (h.c || SX.blue) : '#2c3846'} strokeWidth={hk > 0 ? 1.6 : .8} vectorEffect="non-scaling-stroke"/>; })}
-        {states && MAP.states.map(s => <path key={s.id} d={s.d} fill="none" stroke="#222c38" strokeWidth={.7} vectorEffect="non-scaling-stroke"/>)}
+          return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || '#8fbfe8', .1 + .42 * hk) : '#161617'} stroke={hk > 0 ? hexA(h.c || '#8fbfe8', .9) : '#303236'} strokeWidth={hk > 0 ? 1.4 : .8} vectorEffect="non-scaling-stroke"/>; })}
+        {states && MAP.states.map(s => <path key={s.id} d={s.d} fill="none" stroke="#242629" strokeWidth={.6} vectorEffect="non-scaling-stroke"/>)}
         {routes.map((r, j) => { if (t < r.at) return null; const k = eio(seg(t, r.at, r.at + (r.d || 1.2))); const [x0, y0] = r.from, [x1, y1] = r.to; const mx = (x0 + x1) / 2, my = (y0 + y1) / 2 - Math.hypot(x1 - x0, y1 - y0) * (r.lift ?? .18); const [hx, hy] = q2([x0, y0], [mx, my], [x1, y1], k);
           return <g key={j}><path d={`M${x0},${y0} Q${mx},${my} ${x1},${y1}`} fill="none" stroke={r.c || '#fff'} strokeWidth={3 / z} strokeLinecap="round" pathLength={1} strokeDasharray={`${k} 1`} opacity={.95}/>
             {r.head && k < 1 && <circle cx={hx} cy={hy} r={9 / z} fill={r.hc || SX.flame}/>}{r.ghost && <path d={`M${x0},${y0} Q${mx},${my} ${x1},${y1}`} fill="none" stroke={hexA('#ffffff', .25)} strokeWidth={2 / z} strokeDasharray={`${4 / z} ${7 / z}`}/>}</g>; })}
@@ -117,5 +117,5 @@ export const WorldMap = ({t, keys, pins = [], routes = [], hl = {}, states = fal
       </g></svg>
     {pins.map((p, j) => { if (!p.label || t < p.at) return null; const [sx, sy] = S(p.x, p.y); const left = p.side === 'left';
       return <div key={j} style={{position: 'absolute', left: left ? undefined : sx + 26, right: left ? 1920 - sx + 26 : undefined, top: sy - 24 + (p.dy || 0), textAlign: left ? 'right' : 'left', ...fadeIn(t, p.at + .1, .35)}}>
-        <T s={p.s || 34} w={700} up ls={4} style={{textShadow: '0 2px 20px #000, 0 0 6px #000'}}>{p.label}</T>{p.sub && <T s={24} c={SX.sub} style={{marginTop: 4, textShadow: '0 2px 16px #000, 0 0 5px #000'}}>{p.sub}</T>}</div>; })}
+        <T s={p.s || 44} w={400} style={{textShadow: '0 2px 20px #000, 0 0 6px #000'}}>{p.label}</T>{p.sub && <T s={26} c={SX.sub} style={{marginTop: 6, textShadow: '0 2px 16px #000, 0 0 5px #000'}}>{p.sub}</T>}</div>; })}
   </AbsoluteFill>; };

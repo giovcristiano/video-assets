@@ -14,8 +14,9 @@ export const fadeIn = (t, at, d = .4) => ({opacity: seg(t, at, at + d)});
 export const P = ({x = 0, y = 0, w, t, at = 0, d = .45, dy = 22, children, style, plain}) => <div style={{position: 'absolute', left: x, top: y, width: w, ...style}}><div style={plain ? undefined : fadeUp(t, at, d, dy)}>{children}</div></div>;
 
 // clean dark stage with one soft light that drifts
-export const Stage = ({t = 0, children, light = NV.green, k = .05, cx = 50, cy = 40, bg = NV.bg}) => <AbsoluteFill style={{background: bg}}>
-  <AbsoluteFill style={{background: `radial-gradient(ellipse 70% 60% at ${cx + Math.sin(t * .11) * 4}% ${cy + Math.cos(t * .09) * 3}%, ${hexA(light, k)} 0%, transparent 70%)`}}/>{children}</AbsoluteFill>;
+export const Stage = ({t = 0, children, light = NV.green, k = .05, cx = 50, cy = 40, bg = '#0a0b0a'}) => <AbsoluteFill style={{background: bg}}>
+  <AbsoluteFill style={{background: `radial-gradient(ellipse 72% 62% at ${cx + Math.sin(t * .11) * 4}% ${cy + Math.cos(t * .09) * 3}%, rgba(226,232,214,${k * 1.05}) 0%, transparent 72%)`}}/>
+  <AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 78% at 50% 46%, rgba(0,0,0,0) 52%, rgba(0,0,0,.5) 100%)'}}/>{children}</AbsoluteFill>;
 
 // camera that never stops: perspective tilt and dolly, linear over the scene
 export const Cam3 = ({t, dur, rx = [0, 0], ry = [0, 0], z = [0, 0], x = [0, 0], y = [0, 0], s = [1, 1], persp = 2400, origin = '50% 50%', children, style}) => { const k = clamp(t / Math.max(.01, dur)); const L = a => lerp(a[0], a[1], k);
@@ -119,8 +120,8 @@ export const WorldMap = ({t, keys, pins = [], routes = [], hl = {}, states = fal
     <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}}>
       <g transform={`translate(${960 - x * z},${540 - y * z}) scale(${z})`}>
         {MAP.countries.map(c => { const h = hl[c.n]; const hk = h ? eo(seg(t, h.at, h.at + .5)) : 0;
-          return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || NV.green, .10 + .16 * hk) : '#111411'} stroke={hk > 0 ? (h.c || NV.green) : '#363c35'} strokeWidth={hk > 0 ? 1.6 : .8} vectorEffect="non-scaling-stroke"/>; })}
-        {states && MAP.states.map(s => <path key={s.id} d={s.d} fill="none" stroke="#2b312b" strokeWidth={.7} vectorEffect="non-scaling-stroke"/>)}
+          return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || NV.green, (.07 + .2 * hk) * (h.o ?? 1)) : '#161815'} stroke={hk > 0 ? hexA(h.c || NV.green, .9 * (h.o ?? 1)) : '#31342f'} strokeWidth={hk > 0 ? 1.4 : .8} vectorEffect="non-scaling-stroke"/>; })}
+        {states && MAP.states.map(s => <path key={s.id} d={s.d} fill="none" stroke="#262924" strokeWidth={.6} vectorEffect="non-scaling-stroke"/>)}
         {routes.map((r, j) => { if (t < r.at) return null; const k = eo(seg(t, r.at, r.at + (r.d || 1.2))); const [x0, y0] = r.from, [x1, y1] = r.to; const mx = (x0 + x1) / 2, my = (y0 + y1) / 2 - Math.hypot(x1 - x0, y1 - y0) * (r.lift ?? .18);
           return <g key={j}><path d={`M${x0},${y0} Q${mx},${my} ${x1},${y1}`} fill="none" stroke={r.c || NV.green} strokeWidth={3.2 / z} strokeLinecap="round" pathLength={1} strokeDasharray={r.dash ? undefined : `${k} 1`} opacity={r.dash ? .9 * k : .9}/>
             {r.pulse && k >= 1 && Array.from({length: r.pulse}, (_, q) => { const u = ((t - r.at) * (r.pv || .33) + q / r.pulse) % 1; const px = (1 - u) * (1 - u) * x0 + 2 * (1 - u) * u * mx + u * u * x1, py = (1 - u) * (1 - u) * y0 + 2 * (1 - u) * u * my + u * u * y1; const sz = 13 / z;
@@ -130,5 +131,5 @@ export const WorldMap = ({t, keys, pins = [], routes = [], hl = {}, states = fal
       </g></svg>
     {pins.map((p, j) => { if (!p.label || t < p.at) return null; const [sx, sy] = S(p.x, p.y); const left = p.side === 'left';
       return <div key={j} style={{position: 'absolute', left: left ? undefined : sx + 28, right: left ? 1920 - sx + 28 : undefined, top: sy - 30 + (p.dy || 0), textAlign: left ? 'right' : 'left', ...fadeIn(t, p.at + .1, .35)}}>
-        <T s={42} w={750} st={104} style={{textShadow: '0 2px 20px #000, 0 0 6px #000'}}>{p.label}</T>{p.sub && <T s={27} c={NV.sub} w={500} style={{marginTop: 4, textShadow: '0 2px 16px #000, 0 0 5px #000'}}>{p.sub}</T>}</div>; })}
+        <T s={46} w={500} style={{textShadow: '0 2px 20px #000, 0 0 6px #000'}}>{p.label}</T>{p.sub && <T s={27} c={NV.sub} w={500} style={{marginTop: 4, textShadow: '0 2px 16px #000, 0 0 5px #000'}}>{p.sub}</T>}</div>; })}
   </AbsoluteFill>; };

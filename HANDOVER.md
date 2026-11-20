@@ -468,7 +468,7 @@ Gio heard the placeholder voice on the sample, was told it is not Vincent, and a
 
 ---
 
-## 20 Nov 2026, 21:10 to 22:45 — the theme correction. Read this before touching the Nvidia or SpaceX film.
+## 20 Nov 2026, 21:10 to 22:45 — the theme correction (SUPERSEDED by the next section: the webcast/black-and-white direction described here was rejected at 22:53).
 
 **What Gio said (in order):** "spaceX exact same story as Nvidia it's too AI-ish ... way too much copy/paste lazy templating" · "get rid of all the sources that arent pictures or quotes ... all the 'source' in the bottom left look ugly" · "remember we said how each theme should match the company spaceX just looks AI like all the stamps are AI slop" · "same thing for Nvidia it needs to be like Nvidia based/themed THEME not just color, they all look like AI slop, remake it properly even if its slow" · "the sources on the left like remove them they are useless ... keep them really small inside the pic" · "build the first minute of either like claude like PROPER Nvidia through and through or space x through and through with THEIR font their colors NOT AI slops. try it. if i approve apply to both videos".
 
@@ -492,3 +492,28 @@ Gio heard the placeholder voice on the sample, was told it is not Vincent, and a
 **Thumbnails.** `thumbnails/` in this repo (`make.py`, `cutout.py`, assets): 30 drafts, 10 per film, sent as three numbered sheets at 22:40; waiting for his picks. Style assumed from the channel's model, Magnates Media (he said he had given the style before; no record of it was found for this channel): the founder's real photo cut out, the real logo file, one number or two to four words that the film's fact file supports, each film in its company's own type and colours. A claim has to be true on upload day ("Now: $5 trillion" was wrong for Nvidia in November 2026, so it reads "The first $5 trillion company").
 
 **Render lessons from tonight.** One render at a time. Never clear `/tmp/remotion-webpack-bundle-*` while anything renders (`/home/claude/redo_nv2.sh` does it when its list is done). A background job is cut off at 2 hours. Drawing stills during a render roughly halves its speed.
+
+
+## 20 Nov 2026, 22:53 to 23:45 — THE LOOK IS APPROVED: the three rules. Read this first.
+
+**What happened.** The webcast-style SpaceX minute (previous section) got "its still like so much ai slop". Gio then said the useful thing: the Anthropic film "doesn't look like AI at all, it looks like a nice thought out video", and the other two he can tell "INSTANTLY" are AI, without being able to say why. Frames of the three films side by side gave three differences; he confirmed them ("i think it is those 3"), asked for the first two minutes of both films rebuilt on them, and on seeing the SpaceX one (23:34): **"you CRACKED it. you GENUINELY cracked it, PERFECT PERFECT PERFECT, exactly like that."**
+
+**The three rules** (also in the skill and in PLAYBOOK.md):
+1. Nothing is drawn. No code-drawn illustration of a physical thing; every picture is a real photograph or a capture of a real page.
+2. One real thing per frame, centred and calm: a photograph full frame with a slow push and a small label; a real page on a paper card with the marker; a date alone in type; a number alone with one small line and at most one plain bar; a map; a person's photo with the name; a quiet list card; a few points on one line. Long sentences are beats that replace each other.
+3. Editorial, not a control room: soft near-black stage with a vignette, paper cards with rounded corners and soft shadows, a marker's colour for highlights, sentence case, small quiet labels. No gauges, clocks, timelines, brackets, big tracked capitals.
+
+**The kit.** `rm/src/ed.jsx` is the same file in `spacex/` and `nvidia/` (keep them identical: `cmp`), with `rm/src/edtheme.js` per film (typeface, accent, marker colour). Kinds: `zphoto` (full-frame photo or page capture: label, sub, year, credit), `zdate`, `znum` (count-up or text, optional `bar` / `segs`), `zshot` (capture card, highlight boxes, optional `veil` over a map/photo), `zwho` (photo + name, or name alone), `zline`, `zwords` (optionally typed, keeps `[[accent]]`), `zlist`; `EdChapter` (SpaceX: photo + typed title + question; Nvidia: `qFirst`, the question typed alone, then the part and title, matching the existing card sound). Python helpers in each `h1/bk.py`: `ph()`, `page()` (SpaceX), `zc()`, `zs()` (Nvidia, explicit boxes), `Z()`. Scenes with any `z*` element are not auto-fitted; `h1/real.py` (SpaceX) skips scenes that already carry editorial kinds. Stage softened in `sxkit.jsx` / `nvkit.jsx`; maps restyled (neutral land, accent fill for a highlighted country; Nvidia `hl` takes `{'at':, 'o':}` for a faint context highlight).
+
+**What exists now.**
+- `/home/claude/spacex/SpaceX_first_2min_v4.mp4` (122.7 s, -15.5 LUFS): cold open, chapter card, chapter 1 up to scene `call`. APPROVED. Built by `/home/claude/sx_sample.sh` (`MAXCH=7`).
+- `/home/claude/nvidia/Nvidia_first_2min_v5.mp4` (124.5 s, -15.6 LUFS): cold open, chapter card, chapter 1 up to scene `dennys`. Sent 23:43, no verdict yet. Built by `/home/claude/nv_sample.sh`.
+- Only those scenes are converted. SpaceX: `COLD` in `h1/build.py` and the first five scenes of `h1/p1.py`. Nvidia: `COLD` and `P1` up to `dennys` in `h1/build.py`. **Everything after is still the rejected look** and must be rewritten scene by scene in the editorial kinds before any full render: SpaceX `p1.py` from `moscow` on and `p2..p11.py` (the `real.py` and `z4.py` passes become unnecessary for a scene once it is rewritten); Nvidia `P1` from `school` on and `p2..p11.py`.
+- The masters on `hd-master` are still the old renders (SpaceX 20:41, Nvidia third pass).
+- Nvidia has few photographs (38). More real ones are needed for chapters 2 to 11: Nvidia's own pages captured full frame are the best source (as `sx_f15` is for SpaceX). Wikimedia Commons still answers 429 from this machine.
+
+**How to convert a part.** Print each scene's narration, cues and what real material it already uses; write the scene as one to three beats from the real material; build (`H1_VOICE=vincent python3 h1/build.py <n>`), draw stills (`h1/zsheet.py <n> out.jpg <seconds...>`), look, fix; mix (`h1/mix.py <n>`); render one film at a time in two background jobs under two hours each; `h1/final.sh`; check frames, decode errors, loudness; replace the master on `hd-master`.
+
+**Thumbnails.** The dark first set (`thumbnails/make.py`) got "those thumbnails are terrible, look at something like magnet media". Second set: `thumbnails/make2.py` -> `thumbnails/out2/` (30 files and three numbered sheets), made after looking at Magnates Media's channel: saturated full-frame colour, one giant centred subject, the name or two block words behind the head, sunburst rays, tilted label blocks, white sticker outlines. Not copied: repainted faces and invented cash. Sent 23:43, no verdict yet. `musk14.png` had a piece of a car left in by the background removal; it is cleared in the asset (`musk14_raw.png` is the untouched cut-out).
+
+**Skill.** An improvement to `business-doc-channel-playbook` carrying the three rules was proposed at 23:36 (the card needs Gio's save).

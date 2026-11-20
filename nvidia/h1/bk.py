@@ -25,6 +25,24 @@ def auto_snd(els, mp=None):
         if e.get('q'): continue
         k = e['k']; at = e.get('at')
         o += [(x[0], _ref(x[1])) + tuple(x[2:]) for x in e.get('sfx', ())]   # fourth pass: a scene's own animation names its own sounds
+        if k == 'zshot':
+            if not _neg(at): o.append(('paper', _shift(at if at is not None else 0, -.3)))
+            o += [('mark', _ref(h['at'])) for h in e.get('hl', []) if not _neg(h['at'])]; continue
+        if k == 'znum':
+            a0 = at if at is not None else .3
+            o += [('roll', _ref(a0), _end(a0, e.get('dur', 1.2))), ('land', _shift(a0, e.get('dur', 1.2)))] if e.get('to') is not None else [('ui', _ref(a0))]
+            if e.get('segs'): o.append(('ticks', _ref(e['segs'].get('at', a0)), e['segs']['fill'], .22))
+            continue
+        if k == 'zdate': o.append(('ui', _ref(at if at is not None else .25))); continue
+        if k == 'zwho': o.append(('pop', _ref(at if at is not None else .2))); continue
+        if k in ('zline', 'zlist'):
+            o += [('tick', _ref(i['at'])) for i in e.get('items', []) if i.get('at') is not None and not _neg(i['at'])]
+            bad = [i['badAt'] for i in e.get('items', []) if i.get('badAt') is not None]
+            if bad: o.append(('thud', _ref(bad[0])))
+            continue
+        if k == 'zwords':
+            if e.get('type'): o.append(('type', _ref(at if at is not None else .25), e['type'] if e['type'] is not True else 2.2, 14))
+            continue
         if k == 'shot':
             if not _neg(at): o.append(('paper', _shift(at, -.3)))
             o += [('mark', _ref(h['at'])) for h in e.get('hl', []) if not _neg(h['at'])]
@@ -100,13 +118,13 @@ def _note(s):
     out = ' '.join(keep)
     if out == 'Not confirmed by Nvidia.': out = 'Reported, not confirmed by Nvidia.'
     return out or None
-def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, snd=(), **kw):
+def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, snd=(), flat=None, **kw):
     global _seed; _seed += 1; props = {'els': list(els), 'seed': _seed}
     src = _note(src)
-    for k, v in (('map', map), ('src', src), ('cam', cam), ('light', light)):
+    for k, v in (('map', map), ('src', src), ('cam', cam), ('light', light), ('flat', flat)):
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)
-def CH(n, title, q): return S(f'part{n}', hold=9.6, enter='fade', post=.4, comp='nv_chapter', props={'q': q, 'n': n, 'title': title})
+def CH(n, title, q): return S(f'part{n}', hold=9.6, enter='fade', post=.4, comp='nv_chapter', props={'q': q, 'n': n, 'title': title, 'qFirst': True})
 def shots_json():
     from PIL import Image
     import numpy as np
@@ -155,3 +173,17 @@ def cap(name, at=None, marks=(), y=90, w=1500, x=None, **kw):
     e = dict(k='shot', src=name, y=y, w=w, x=(1920 - w) // 2 if x is None else x, hl=hls, **kw)
     if at is not None: e['at'] = at
     return e
+
+
+# ---- the editorial grammar (fifth pass, 20 Nov night): one real thing per frame. See rm/src/ed.jsx.
+def ph(src, at=0, label=None, sub=None, what=None, **kw):
+    """a real photograph filling the frame; what it shows and whose it is sit very small inside the picture (credit from h1/photos.json)"""
+    P = PHOTOS.get(src, {}); cr = ' · '.join(x for x in ((what or ''), P.get('credit', '')) if x)
+    return dict(k='zphoto', src=src, ext=P.get('ext', 'jpg'), at=at, credit=cr, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **kw)
+def zc(name, at=None, marks=(), w=1440, **kw):
+    """a real capture on a paper card, centred; marks = [(highlight key, time), ...]"""
+    e = cap(name, at, marks, w=w, **kw); e['k'] = 'zshot'; e.pop('x', None); e.pop('y', None); return e
+def zs(name, at=0, w=1440, boxes=(), **kw):
+    """a real capture on a paper card with highlight boxes measured in the image's own pixels: boxes = [((x, y, w, h), time), ...]"""
+    return dict(k='zshot', src=name, at=at, w=w, hl=[dict(b=list(b), at=when) for b, when in boxes], **kw)
+def Z(k, **kw): return dict(k=k, **kw)
