@@ -2,7 +2,7 @@
 
 ## What this is
 
-Gio runs a YouTube channel of long business documentaries in the vein of Magnates Media: one company, its whole story, 35 to 45 minutes, told dramatically and built on checked facts. Claude makes the entire film: research, script, narration, designed motion-graphics scenes, music and sound, render, delivery.
+Gio runs a YouTube channel, **Tycoon Media**, of long business documentaries in the vein of Magnates Media: one company, its whole story, 35 to 45 minutes, told dramatically and built on checked facts. Claude makes the entire film: research, script, narration, designed motion-graphics scenes, music and sound, render, delivery.
 
 The first film, "The Story of Anthropic" (34:33, 1080p), is the approved reference. Gio's verdict on it is the standing brief for every video: "everything is perfect, THIS exact style of basically specific to the company is how I want every video done."
 
@@ -18,7 +18,7 @@ The idea behind the style: **the film should look like it was made out of the co
 - He wants it done, not discussed ("just do it yourself pls"). Ask only when a wrong guess would cost hours; otherwise decide, say what you decided, and keep going.
 - Replies to him: long, in depth, direct, informal. Say what was done, what was checked, and what could not be checked.
 - He reviews by watching. Give him one file he can press play on. Pieces are "annoying", and he will not accept a lighter encode ("Don't sacrifice quality").
-- Speed matters from the second video on, but never by rushing research: "go quicker without rushing the research process". The time is saved by doing each expensive thing once: pick the voice before the first render, render the film once.
+- Speed matters from the second video on, but never by rushing research: "go quicker without rushing the research process". The time is saved by doing each expensive thing once: pick the voice before the first render, render the film once. Speed never comes from a scene template. The second and third films were built faster by filling one general layout from a kit of parts, and his verdict was "REALLY lazy compared to the Anthropic one" (see step 6).
 - When the look is new (a new company), show him the first minute as a finished sample before building the rest.
 
 ## The steps, in order
@@ -38,8 +38,7 @@ Nothing goes into the script unless it sits in a fact file (`facts.md`) with a s
 ### 2. Script
 
 - **Length:** about 135 spoken words per finished minute with this narrator. 35 minutes is roughly 4,700 words.
-- **Shape:** a cold open under a minute built on a really strong hook, then the title, then 9 to 11 named chapters of 2 to 6 minutes ("The Walkout", "The Crypto King"), then a short outro.
-- **The hook changes every video.** The first film opened on a date. Gio does not want that as a formula: "don't make every hook just the date, switch the hook up to a REALLY STRONG hook." Find the one contradiction or image only this company has and open on that.
+- **Shape:** a cold open under a minute (the single most dramatic moment: a date, a number, the question, the title), then 9 to 11 named chapters of 2 to 6 minutes ("The Walkout", "The Crypto King"), then a short outro. The outro ends on a call to action that names the channel (subscribe to Tycoon Media, and which company next), on screen in the film's own look and in the narration.
 - **One sentence, one idea, one scene.** Each line becomes a designed scene of 4 to 12 seconds, so write short lines and give each an id (`co1`, `p3_07`). Picture and sound are both keyed to those ids.
 - **Every chapter card is a different question** typed into the company's own interface. Never "What is Part 3 called?".
 - **Drama comes from structure**, not adjectives: a held pause before the punchline, a turn at the end of each chapter that pulls into the next, a concrete picture for every technical idea.
@@ -52,7 +51,7 @@ Do this fresh for every company. For Anthropic it was Claude's interface in clay
 
 - **Palette:** a clean near-black stage with one soft light, and one accent colour, which is the company's own. A few meaning colours used sparingly (green for money, red for danger, blue for government).
 - **Type:** the typeface the company uses if it is open-licensed; otherwise the closest open-licensed family. It must not read as a default AI look. He rejected cream and gold mono labels ("everyone can tell it's your font", "too claudy").
-- **Running devices:** list the company's real interfaces and objects, pick five to seven, and carry them through the film so it has one visual language. For Anthropic: the prompt box (chapter cards, the final question), the chat window, the model list, settings and roles, the rename box, calendars for deadline weeks, the prospectus as a page the camera travels across. **Vary them.** His note after the first film: too many toggle switches.
+- **Running devices:** list the company's real interfaces and objects, pick five to seven, and carry them through the film so it has one visual language. For Anthropic: the prompt box (chapter cards, the final question), the chat window, the model list, settings and roles, the rename box, calendars for deadline weeks, the prospectus as a page the camera travels across. **Vary them.** His note after the first film: too many toggle switches. A device carried through the film is not a layout to refill: every use shows something different happening.
 - Build these panels as original designs in the company's palette and type. Do not clone a screen pixel for pixel and do not redraw the logo. The real logo and the real interface appear inside real captures.
 
 ### 4. Real material
@@ -64,7 +63,8 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 - Log every capture: URL, date captured, and the highlight boxes measured in the image's own pixels.
 - Screenshot timestamps follow the browser's time zone (Gio is in Melbourne). Crop date rows that would contradict a date in the narration.
 - Pages behind consent or ad-block walls are skipped, not dismissed.
-- **Photos of people:** in colour, presented as photos (a frame or a round avatar). Gio supplies them; Claude does not pull photos of public figures from the web. With no photo, use initials.
+- **Photos of people:** in colour, presented as photos (a frame or a round avatar). Gio supplies them and says who is in each one; Claude does not pull photos of public figures from the web, in a browser or any other way, and does not work out who someone is from their face. Ask for them early, with an exact list: who, and how many photos of each. Someone who appears several times gets a different photo each time, matched to the era, with the photo's year printed when it differs from the scene's. With no photo: a typeset name plate. Never initials in a circle or an empty profile picture ("don't make it weird").
+- **Real photographs, and different ones.** He will not review a film without them: "I'm not even checking the video, you NEED real pictures". Hardware, buildings, places and events are shown as real photographs from sources that allow reuse (NASA and other government agencies, Wikimedia Commons under public domain, CC0, CC BY or CC BY-SA), looked at before use and credited in the description. No photograph twice in one film ("also different photos"). A drawing is not a stand-in for something that has a real photograph.
 - TV and news clips are the likeliest to draw a copyright claim. That is Gio's call, and he supplies them.
 
 ### 5. Narration
@@ -79,12 +79,11 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 ### 6. Scenes
 
 - 1920x1080, 30 fps. Long designed scenes, always moving: the camera drifts or dollies in gentle 3D through every scene, and nothing sits still.
-- **Lots of animation, and the company's own.** Clean cards, tables and big numbers are the frame, not the film ("I want LOTS of animations like that, animations SPECIFIC to the company"). Build bespoke animated scenes out of what the company actually makes and does. A scene that would work unchanged for another company is too generic.
-- **Lots of real pictures.** Product and place photos from the company's own press pages and openly licensed archives, every credit logged. People's photos come from Gio or from the photo pack already in his repo (`assets/photos`, with credits); nobody in the film is shown as initials in a circle if a real photo of them is in the pack.
-- **Count the real material before you send anything.** The approved film has 196 real page captures and 69 real photos in 34 minutes: something real on screen in nearly every scene, roughly one every 8 to 10 seconds. A first Nvidia sample with 3 captures in a minute came back as "there's a LOT of AI... REAL photos, REAL images, REAL everything real from the website, basically the SAME style". Build each scene around the real page, filing, headline or photo first; the designed device goes beside it, never instead of it.
-- **3D renders and illustrated props read as AI.** A generic 3D product model, an illustrated envelope or diner booth, an abstract chart: use them only where they explain something a real picture cannot (triangles against four-sided shapes, one chef against a kitchen of cooks), and never as the main picture of a scene.
-- **Official transcripts and wire translations can differ.** When a government's own English transcript words a statement differently from the news reports the narration follows, show the transcript, and say on screen which wording is which. Do not put the wire's wording in quote marks next to the ministry's name.
-- **Foreign-language official pages are fine to show** (a regulator's own notice in Chinese is stronger than an English headline about it), as long as the caption says in plain English what the title says and the narration does not claim more than the page does.
+- **Every scene is its own animation.** This is what he liked in the first film and missed in the second: "the Anthropic one has SO many more unique animations". The first film had 205 different scene designs for 239 scenes. The second had 16 for 226, because one general layout was filled from a kit: a caption label, a screenshot card, a photo card, a big number, a sentence. Design each scene from its own sentence. Ask what happens in that sentence and animate that: something travels, splits, drains, stacks, gets crossed out, fills up, overtakes. A kit layout is the fallback for at most about one scene in four, and never two in a row.
+- **A place gets an animation every time one is named**, not a stock photo with a caption. His example: the first film animated "not Russia, not China"; the second showed places lazily everywhere except the opening. Keep one map language through the film (a route, a border, a distance, a site lighting up) and draw each one to what the sentence says.
+- **Labels are not decoration.** A small caption label appears only when it tells the viewer something the narrator does not: a source, a date, a unit. No label twice in a film ("some labels just appear SO many times"). A source that stays on screen across several scenes is credited once.
+- **People:** a row of round avatars with name and role is a template too. Once per chapter at most; otherwise the person sits inside the scene's idea.
+- **Audit before the full render.** Count the different scene designs, the most repeated layout, and the scenes that carry a label. If one layout appears more than three times, or labels sit in more than about a quarter of the scenes, redesign before rendering. Then look at a contact sheet of each chapter: two neighbouring thumbnails with the same layout means one of them gets redone.
 - Elements enter on the word that names them (cue-driven timing, not eyeballed).
 - Transitions are short and make sense. Chapter end cards last about a second. No section with "a cut every 2 seconds".
 - **Text on screen only where it carries information**, in the order it is said, never squashed, never near the frame edge. No big keyword lifted from the narration ("scared", "the crazy part"). Keep any line under about 1,700 px wide.
@@ -117,6 +116,8 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 - Template chapter cards. The fix he called "GENIUS" was typing the chapter's question into the product's own prompt box.
 - AI silhouettes and illustrated backgrounds, grey cutout people with neon rims, particles and smoke.
 - Loud sound design.
+- A film assembled from one layout kit: "REALLY lazy compared to the Anthropic one", "some labels just appear SO many times".
+- Drawn stand-ins and empty avatars where a real photo belongs: "you NEED real pictures".
 - A fake Premiere Pro timeline to "show the effort". The film was not cut there, so the closing scene shows the film's real timeline data instead.
 
 ## Guardrails that stay in force
@@ -127,3 +128,23 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 - Paid tools (voice credits, image or video generators) are used only within a budget Gio has given.
 - The repo and Gio's contact details stay private.
 - YouTube's label for altered or synthetic content: with a licensed AI narrator, ticking it is the safe choice. Tell him when delivering.
+
+---
+
+## Corrections of 20 November 2026 (night). These override anything above that they contradict.
+
+**The theme is the company's own typeface, colours and screens. It is not a colour.** Gio, after the second and third films: "it needs to be Nvidia based/themed, THEME not just color", "PROPER Nvidia through and through or SpaceX through and through with THEIR font, their colors, NOT AI slop". For SpaceX that means D-DIN in tracked capitals, pure black and white (no accent colour: the unit letter of a number is grey), full-frame photographs, sharp corners, and the launch webcast as the storytelling device: the curved timeline with event dots, the T+ clock, the speed and altitude gauges, mission control's go / no-go poll, the vehicle spec sheet.
+
+**Write the device sheet first.** List the company's real interfaces and objects, and next to each what it carries in the film (comparisons, things that count up, status, decisions, chapter cards, reveals). Every scene is built from that sheet.
+
+**Banned props** (they could sit unchanged in a film about any company): rubber stamps and boxed status tags ("all the stamps are AI slop"), stickers, anything tilted, paper tags and hanging price tags, tick-box tiles, crates, balance scales, hourglasses, envelopes, folders, parcels, rounded cards, a navy stage with a coloured glow. A one-off animation made of generic props is still slop.
+
+**No source lines on screen.** Nothing at the foot or on the left of the frame ("useless and not needed"). A capture or photograph carries its outlet or credit as one tiny line (about 14 px at 1080p) inside its own corner ("keep them really small inside the pic"). The source list goes in the description. Honesty notes (illustration, not to scale, paraphrased, disputed) stay, equally tiny.
+
+**Dates** are shown the way the company shows time, not as a caption in the same corner of every scene and not as a paper calendar page or a tilted date sticker.
+
+**Music** sits about 15 dB under the narration (he asked for it "slightly lower").
+
+**After any complaint about the look:** do not re-render the film. Rebuild the first minute, render it as a real video with sound, send it, and apply the look to the rest (and to the other films where it applies) only once he approves it.
+
+**Thumbnails.** Ten options per film on one numbered sheet; the winner at 1280x720. Magnates Media's style, the channel's model: the founder's face large and cut out, the company's real logo, one number or two to four words, a dark background in the company's colours, each film in its company's type and colours. Faces are only the real photographs Gio supplied, background removed and nothing else changed. Logos are real files. Every word and number is in the fact file and true on upload day. The maker is `thumbnails/make.py` with `thumbnails/cutout.py`.
