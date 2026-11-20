@@ -339,7 +339,7 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - AAC 384 kbps at 48 kHz, `-movflags +faststart`.
 - It renders at about 4.7 fps per worker and averages about 13 Mbps, so a 31-minute video is about 3 GB.
 
-**Gio's rule:** never compress the master to make it smaller. If it is too big to send in the chat, store it and ask Gio for a Drive or other place to put it.
+**Gio's rule:** never compress the master to make it smaller. If it is too big to send in the chat, it goes to GitHub (section 9, "Where big files go").
 
 ---
 
@@ -406,7 +406,7 @@ Gio picks a winner from **10 thumbnails per video**. The style is based on the A
 - **Colour.** Saturated accents: cyan 40,210,255; blue 60,110,255; magenta 255,50,170; violet 160,80,255; gold 255,196,70; orange 255,130,40.
 - **Lines.** Heavy, 5–10 px with a wide glow, unlike the thin lines in the videos. A soft bloom pass goes over the artwork before the text is drawn.
 - **Drawn in code.** No generated images, no photos, no real people, no logos, no copyrighted characters.
-- **Honest.** A thumbnail's claim must be true. In "SAME GREY" the two squares really are the same colour: they are painted after the bloom pass so the pixels match, and a script checks it.
+- **Honest.** A thumbnail's claim must be true. In "SAME GREY" the two squares really are the same colour: they are painted after the bloom pass so the pixels match. Read the pixels back from the rendered file to confirm (both squares were 111,120,150).
 - **Variety across the ten.** A different subject, layout and wording for each. Mix "you" images with physics images. One split comparison at most.
 
 **How to make them.**
@@ -423,7 +423,7 @@ Gio picks a winner from **10 thumbnails per video**. The style is based on the A
   - `export_final.py` writes the upload files.
 - **Look at the phone-size sheet before sending anything.** If the words or the subject don't read there, fix them.
 - **Export** 3840×2160 JPG under 2 MB each (step the quality down from 95 until it fits), plus a text-free copy of each.
-- **Show Gio** all ten per video on one Design canvas, as a numbered grid per video, and give him the files. He picks. YouTube's Test & Compare takes up to three per video, so suggest he tests his top three.
+- **Show Gio** all ten per video on one Design canvas, as a numbered grid per video, and give him the files. He picks. YouTube Studio's A/B test (the feature first called Test & Compare, desktop only) takes up to three thumbnails per video and names the winner by watch time, not clicks, so suggest he tests his top three.
 
 ### The approved reference set (20 Nov 2026)
 
