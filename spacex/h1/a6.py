@@ -27,8 +27,8 @@ e(1, 'price', [old('1:price', 'veh', x=330, y=130, h=820),
 
 # ---- chapter 2
 e(2, 'flight1', [Z('zdate', top='Falcon 1, flight one', text='March [[24]] 2006', at=.15, out=['f1', .5]),
-  old('2:flight1', 'profile', x=420, y=200, out=['falls', 1.5]),
-  zc('sp_f1a', ['falls', 1.7], w=1380, cap='Space.com, March 2006')], flat=False)
+  old('2:flight1', 'profile', x=420, y=200, out=['falls', 1.5], clockAt=None, tfail=None, ev=[dict(u=0., at=['f1', .9], label='Omelek', side='below'), dict(u=.42, at=['fire', .3], label='Fire above the engine', sub='about 25 seconds after liftoff', c='red', side='left', dy=-78)]),
+  zc('sp_f1a', ['falls', 1.7], w=1380, cap='Space.com, March 2006')], flat=False, fit=[1.2, 170, 10])
 e(2, 'flight3', [Z('zdate', top='Falcon 1, flight three', text='August [[2]] 2008', at=.15, out=['job', -.45]),
   old('2:flight3', 'staging', x=800, y=110)], flat=False, fit=1.12)
 
@@ -84,7 +84,7 @@ e(9, 'starship', [ph('sxs_v3', 0, 'Starship', what='Starship on the pad at Starb
   page('sx_ss_d', ['both', -.45], SXC, zoom=[1.0, 1.06], vig=.4)])
 e(9, 'refuel', [ph('orion_moon', 0, 'The catch', what="The far side of the Moon from NASA's Orion capsule, November 2022", zoom=[1.03, 1.12], labAt=['catch', .3], out=['ref', -.75]),
   old('9:refuel', 'refuel', x=560, y=150), t('Starship has to be refuelled in orbit, ship to ship', 860, at=['ref', -.2], s=42), t('no vehicle has ever demonstrated it', 930, at=['never', -.3], s=36, c='sub')], fit=[1.08, 0, -20])
-e(9, 'f1s', [Z('zdate', top='Starship, flight one', text='April [[20]] 2023', at=.15, out=['lift', -.9]), old('9:f1s', 'profile', x=420, y=170)], flat=False)
+e(9, 'f1s', [Z('zdate', top='Starship, flight one', text='April [[20]] 2023', at=.15, out=['lift', -.9]), old('9:f1s', 'profile', x=420, y=170, ev=[dict(u=.5, at=['exp', .2], label='Lost', sub='minutes after liftoff', c='#ff5b4d', side='left', dy=-74)])], flat=False, fit=[1.2, 150, 0])
 e(9, 'catch5', [Z('zdate', top='Starship, flight five', text='October [[13]] 2024', at=['five', -.3], out=['seven', -.45]),
   old('9:catch5', 'catch', x=780, y=70, label=None), t('seven minutes after liftoff', 420, at=['seven', .2], x=1180, s=40, c='sub'), t('70 metres of booster', 480, at=['m', -.3], x=1180, s=64, w=700), t('caught by the tower', 570, at=['catch', .4], x=1180, s=48)], flat=False)
 e(9, 'magic', [page('sx_ss_c', 0, SXC, zoom=[1.86, 1.98], org='50% 100%', vig=.45, out=['kid', -.6]),
@@ -92,4 +92,4 @@ e(9, 'magic', [page('sx_ss_c', 0, SXC, zoom=[1.86, 1.98], org='50% 100%', vig=.4
 e(9, 'windows', [t('his reasoning: orbital mechanics', 200, at=['mech', -.3], s=44, c='sub'), old('9:windows', 'windows', x=250, y=340)], note="Musk's figures.", flat=False)
 
 # ---- chapter 11
-e(11, 'booster', [old('11:booster', 'profile', x=250, y=220), t('its computers abort the catch', 560, at=['abort', -.3], x=1130, s=50), t('the booster goes out to sea, and explodes', 640, at=['sea', -.2], x=1132, s=34, c='sub')], flat=False)
+e(11, 'booster', [old('11:booster', 'profile', x=250, y=220), t('its computers abort the catch', 540, at=['abort', -.3], x=470, wd=780, align='center', s=46), t('the booster goes out to sea, and explodes', 614, at=['sea', -.2], x=470, wd=780, align='center', s=32, c='sub')], flat=False)

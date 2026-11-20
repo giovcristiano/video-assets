@@ -297,11 +297,8 @@
       },
       "veh": "falcon1",
       "vh": 150,
-      "tfail": 25,
-      "clockAt": [
-       "f1",
-       0.9
-      ],
+      "tfail": null,
+      "clockAt": null,
       "ev": [
        {
         "u": 0.0,
@@ -319,9 +316,10 @@
          0.3
         ],
         "label": "Fire above the engine",
-        "sub": "about T+ 25 seconds",
+        "sub": "about 25 seconds after liftoff",
         "c": "red",
-        "side": "left"
+        "side": "left",
+        "dy": -78
        }
       ],
       "back": {
@@ -364,7 +362,14 @@
       ]
      }
     ],
-    "seed": 32
+    "seed": 32,
+    "fit": [
+     1.2,
+     170,
+     10,
+     960,
+     540
+    ]
    },
    "start": 35.84,
    "dur": 13.03,
