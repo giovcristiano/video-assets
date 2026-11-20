@@ -172,11 +172,27 @@
     "seed": 172,
     "els": [
      {
+      "k": "zphoto",
+      "src": "nv_sign",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The sign at Nvidia's headquarters, Santa Clara \u00b7 Photo: Will Buckner \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "pos": "50% 20%",
+      "zoom": [
+       1.05,
+       1.16
+      ],
+      "b": 0.45,
+      "sat": 0.7,
+      "vig": 0.8
+     },
+     {
       "k": "zlist",
       "title": "the board \u00b7 the same day",
       "w": 1320,
       "s": 48,
       "at": 0.3,
+      "veil": 0.35,
       "items": [
        {
         "text": "Says it has confidence in him",
@@ -208,7 +224,8 @@
        }
       ]
      }
-    ]
+    ],
+    "flat": true
    },
    "start": 31.258,
    "dur": 15.11,
@@ -222,7 +239,7 @@
     "L_p11_06": 10.07,
     "E_p11_06": 14.41
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_05",
     "p11_06"
@@ -943,23 +960,44 @@
       ],
       "out": [
        "not",
-       -1.6
+       -1.7
       ]
      },
      {
-      "k": "zwords",
-      "top": "and the board, quote",
-      "text": "\u201cdoes not intend to [[reinstate Jensen]] as CEO\u201d",
-      "s": 84,
-      "w": 1300,
+      "k": "zshot",
+      "src": "yahoo_live",
       "at": [
        "not",
-       -1.4
+       -1.5
       ],
-      "textAt": [
-       "not",
-       -0.3
-      ]
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         28,
+         253,
+         1144,
+         64
+        ],
+        "at": [
+         "not",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         29,
+         327,
+         434,
+         64
+        ],
+        "at": [
+         "not",
+         0.5
+        ]
+       }
+      ],
+      "cap": "Yahoo Finance, 17 November 2026"
      }
     ]
    },
@@ -980,7 +1018,20 @@
     "p11_19",
     "p11_20"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     141.697
+    ],
+    [
+     "mark",
+     143.297
+    ],
+    [
+     "mark",
+     143.997
+    ]
+   ]
   },
   {
    "name": "open",
@@ -1611,22 +1662,26 @@
     "seed": 187,
     "els": [
      {
-      "k": "znum",
-      "cap": "the business: the best three months in its history",
-      "pre": "$",
-      "to": 115.8,
-      "dec": 1,
-      "unit": "B",
-      "capAt": [
-       "biz",
-       -0.2
+      "k": "zshot",
+      "src": "q3_head",
+      "at": 0.15,
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         107,
+         86,
+         565,
+         25
+        ],
+        "at": [
+         "best",
+         -0.1
+        ]
+       }
       ],
-      "at": [
-       "best",
-       -0.3
-      ],
-      "dur": 1.2,
-      "from": 57
+      "crop": 222,
+      "cap": "Nvidia results \u00b7 17 November 2026"
      }
     ]
    },
@@ -1644,13 +1699,12 @@
    ],
    "snd": [
     [
-     "roll",
-     240.34,
-     241.54
+     "paper",
+     238.26
     ],
     [
-     "land",
-     241.54
+     "mark",
+     240.54
     ]
    ]
   },

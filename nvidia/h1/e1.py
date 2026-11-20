@@ -14,6 +14,6 @@ e(1, 'inc', [Z('zdate', text='April [[5]] 1993', sub='Huang signs the incorporat
   zc('nv_tl_1993', ['thirty', -.6], marks=[('date', ['thirty', 0]), ('founders', ['ceo', -.2])], w=700, cap="Nvidia's own history page")], flat=False)
 e(1, 'forty', [Z('znum', cap='in the bank, to start: about', pre='$', to=40, unit='K', capAt=.15, at=['forty', -.45], dur=.6)], flat=False)
 e(1, 'primal', [Z('zwords', top="Priem's first idea for a name", text='Primal Graphics', s=130, wt=700, at=.3, textAt=['primal', -.5], by='Pri-em + Mal-achowsky · and no Huang', byAt=['pr', -.2])], flat=False)
-e(1, 'invidia', [Z('zwords', top='Nvidia, from the Latin', text='[[invidia]]', s=170, wt=700, at=['settle', -.2], textAt=['inv', -.4], by='envy', byAt=['envy', -.3])], flat=False)
+e(1, 'invidia', [ph('nv_sign', 0, 'Nvidia', 'from invidia, the Latin word for envy', what="The sign at Nvidia's headquarters today, Santa Clara", pos='50% 30%', zoom=[1.1, 1.03], lx=1330, ly=150, labAt=['settle', .2], subAt=['inv', -.3])], enter='fade')
 e(1, 'twenty', [Z('znum', cap='raised from investors', pre='$', to=20, unit='M', capAt=.2, at=['twenty', -.45], dur=.8, sub='including [[Sequoia Capital]]', subAt=['seq', -.3])], flat=False)
 e(1, 'two', [Z('znum', cap='of those seventy startups, only', text='2', s=330, capAt=.3, at=['two', -.4], sub='will survive', subAt=['two', .6])], flat=False)

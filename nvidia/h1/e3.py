@@ -1,6 +1,7 @@
 """Chapter 3, in the editorial kinds. The kitchen analogy is set in type: nothing is drawn."""
 from ed5 import *
-e(3, 'frame', [Z('znum', cap='one frame of this video, 1920 × 1080', to=2073600, s=230, capAt=['frame', -.5], at=['frame', -.2], dur=2.4, sub='pixels · a graphics chip works them out [[at the same time]]', subAt=['same', -.4])], flat=False)
+e(3, 'frame', [ph('nv1_die', 0, 'A graphics chip', 'pictured: the NV1, 1995, under the microscope', what='The NV1 chip itself', fit='contain', zoom=[1.0, 1.09], b=1.2, sat=1.15, vig=.3, labAt=['chip', -.3], out=['frame', .7]),
+  Z('znum', cap='one frame of this video, 1920 × 1080', to=2073600, s=230, capAt=['frame', .9], at=['millions', -1.0], dur=1.6, sub='pixels · a graphics chip works them out [[at the same time]]', subAt=['same', -.4])])
 e(3, 'chef', [Z('znum', text='CPU', s=280, cap='one brilliant chef', capAt=['chef', -.2], at=['cpu', -.3], sub='[[one dish]] at a time', subAt=['dish', -.3])], flat=False)
 e(3, 'cooks', [Z('znum', text='[[GPU]]', s=280, cap='a kitchen with thousands of line cooks', capAt=['cooks', -.3], at=.1, sub='each one flips a burger · [[all at once]]', subAt=['flip', -.3])], flat=False)
 e(3, 'science', [ph('summit', 0, 'Many small sums, all at once', 'pictured: Summit, a later supercomputer built on Nvidia chips · Oak Ridge National Laboratory', what='Summit, Oak Ridge National Laboratory', zoom=[1.03, 1.12], labAt=['hard', -.3], subAt=['burgers', -.4])], enter='fade')

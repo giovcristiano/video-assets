@@ -22,8 +22,8 @@ e(7, 'memo', [Z('znum', text='7 [[pages]]', s=230, cap="Nvidia's answer: a memo 
   Z('zlist', title='the memo says · paraphrased', w=1240, s=56, at=['lend', -.6], items=[dict(text='Growth does not rely on lending to customers', at=['lend', -.2]), dict(text='Customers pay within 53 days', at=['days', -.2])], out=['fraud', -.9]),
   Z('zwords', text='“NVIDIA does not resemble historical [[accounting frauds]]”', s=80, w=1300, at=['fraud', -.7], by="Nvidia's memo, in its words", byAt=['fraud', -.3])], flat=False)
 e(7, 'exit', [Z('znum', text='SoftBank', s=200, cap='one of the biggest technology investors in the world', capAt=['soft', .7], at=['soft', -.3], sub='sells its [[entire]] Nvidia stake', subAt=['sells', -.3], out=['exit', -3.7]),
-  Z('zwords', top="Nvidia's customers have noticed how much they are paying", text='some start looking for [[an exit]]', s=96, at=['exit', -3.4], textAt=['exit', -1.8], out=['amd', -1.5]),
-  Z('zlist', title='OpenAI signs chip deals with', w=820, s=62, at=['amd', -1.3], items=[dict(text='AMD', at=['amd', -.2]), dict(text='Broadcom', at=['bro', -.2]), dict(text='Cerebras', note='a startup', at=['cer', -.2])])], flat=False)
+  ph('openai_hq', ['exit', -3.5], "Nvidia's customers look for an exit", "they have noticed how much they are paying · pictured: OpenAI's headquarters, San Francisco", what="OpenAI's headquarters, San Francisco", pos='50% 40%', zoom=[1.12, 1.04], b=.8, labAt=['exit', -1.8], out=['amd', -1.5]),
+  Z('zlist', title='OpenAI signs chip deals with', w=820, s=62, at=['amd', -1.3], items=[dict(text='AMD', at=['amd', -.2]), dict(text='Broadcom', at=['bro', -.2]), dict(text='Cerebras', note='a startup', at=['cer', -.2])])])
 e(7, 'tpu', [zs('reg_tpu', .25, w=1640, crop=205, cap='The Register, 25 November 2025', out=['gen', -2.7]),
   Z('zwords', top="Nvidia's response, posted on X", text='“Nvidia is [[a generation ahead]] of the industry.”', s=88, w=1300, at=['gen', -2.5], textAt=['gen', -.7], by='Nvidia Newsroom', byAt=['gen', .6])], flat=False)
 e(7, 'groq', [Z('znum', cap='a month later, Nvidia agrees to pay', pre='$', to=20, unit='B', capAt=.25, at=['twenty', -.35], dur=1.0, sub='the reported price', out=['grok', -.95]),
@@ -33,8 +33,8 @@ e(7, 'doubts', [Z('zwords', top='The Wall Street Journal reports, early 2026 · 
 e(7, 'trillion', [Z('zwho', photo='jensen2', pos='50% 20%', pw=420, ph=520, name='Jensen Huang', role='March 2026', note='photographed in April 2026', at=.3, roleAt=['mar', -.2], out=['tril', -.9]),
   Z('znum', cap='orders Nvidia expects for its two newest generations of chips', pre='$', to=1, unit='T', capAt=['tril', -.7], at=['tril', -.35], dur=.8)], flat=False)
 e(7, 'peak', [Z('zdate', text='October [[6]] 2026', sub='Nvidia closes at the highest price in its history', at=.15, subAt=2.3, out=['worth', -.75]),
-  Z('znum', cap='the company is worth about', pre='$', to=5.78, dec=2, unit='T', capAt=['worth', -.55], at=['worth', -.35], dur=1.0, out=['slide', -.4]),
-  Z('zwords', top='then it starts to slide', text='investors grow nervous about the [[debt]] behind AI data centres', s=72, w=1300, at=['slide', -.2], textAt=['debt', -.9], out=['fifth', -1.0]),
-  Z('znum', cap='by early November, the stock has lost about', pre='−', to=20, unit='%', capAt=['fifth', -.8], at=['fifth', -.35], dur=.8, sub='of its value')], flat=False)
+  Z('znum', cap='the company is worth about', pre='$', to=5.78, dec=2, unit='T', capAt=['worth', -.4], at=['worth', -.3], dur=1.0, out=['slide', -.45]),
+  ph('dc_racks', ['slide', -.25], 'Then it starts to slide', 'investors grow nervous about the debt behind AI data centres · pictured: a data centre', what='A data centre aisle', pos='50% 30%', zoom=[1.16, 1.06], b=.6, sat=.6, labAt=['slide', -.1], subAt=['debt', -.9], out=['fifth', -1.0]),
+  Z('znum', cap='by early November, the stock has lost about', pre='−', to=20, unit='%', capAt=['fifth', -.8], at=['fifth', -.35], dur=.8, sub='of its value')])
 e(7, 'two', [zs('pr_ceo', .15, w=1500, crop=212, boxes=[((109, 96, 255, 24), .9)], cap='Nvidia press release, 12 November 2026', out=['two', -1.0]),
   Z('zwords', text='Two things about how Nvidia is [[built]]', s=96, w=1300, at=['two', -.8], type=1.5)], flat=False)
