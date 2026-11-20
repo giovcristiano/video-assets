@@ -77,3 +77,10 @@
 - Tools: /home/claude/tools/render1440.py + chunks1440.py (device scale 4/3, same 1920x1080 layout; ~6.5-8 s machine time per video second on 2 cores), tools/upscale.sh (x264 fast crf16, ~15 min per 10 min of video).
 - Known small flaws, told to Gio: first-app v2 ~8:56 one doc crop shows a sliver of the next line; GPT v2 ~7:07 helper terminal empty for ~2 s; Claude Code 1440p terminal rows a few px taller than the 1080p cut.
 - Real 1440p re-film of first-app v2 / GPT v2 was cancelled at his request (would be ~70 / ~95 min each): chunks1440.py <root> <page> 3 per page, then concat + mux with out/mix_full.wav.
+
+## SOURCE BAR REMOVED 20 Nov ~22:05-23:xx (Gio: "too messy ... delete it ... ideally not at all")
+- scripts/gpt.css now ends with `#src{display:none!important}` (backup gpt.css.with_srcpill). scripts/render.py got the first-frame warm-up (backup render.py.bak).
+- Re-filmed 49 jobs (/home/claude/audit/gpt_jobs.txt; sE and sG never had a bar). New 1080p: out/GPT-6.2-Explained-v2-nobar.mp4 (25,001 frames, 833.367 s, same sound out/mix_full.wav). Old kept as out/GPT-6.2-Explained-v2.withbar.mp4.
+- Check: tools/bardiff.py new vs old over all 25,001 frames -> the only pixels that ever differ are rows 164-171 of 180 (the bar's strip); zero difference in the top 78%.
+- The sources and "illustration" notes the bar used to show now belong in the YouTube description (c2 B3/B4 token counts invented, prices real; c2 B6 invented models; c6 H4 not real figures).
+- RESULT 23:25: pushed to GitHub ai-tutorials-masters (commit 9652a93): GPT-6.2-Explained_v2_1440p_upscaled.mp4 516,497,666 bytes; 1080p/GPT-6.2-Explained_v2_1080p.mp4 245,327,303 bytes; both downloaded back, hashes match. YOUTUBE-DESCRIPTIONS.md added there.

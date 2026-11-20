@@ -39,7 +39,8 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 - Finished videos go to GitHub as 1440p, with the direct download link in the reply. Repo `giovcristiano/video-assets`, branch `ai-tutorials-masters` (video files stored with Git LFS). A 1080p copy goes in `1080p/`.
 - Link form: `https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/<file>`.
 - Video 1 is a true 1440p render. Videos 2 and 3 are 1080p upscaled to 1440p (his choice, for speed).
-- After every push, download the file back and compare its hash before saying it is up.
+- After every push, download the file back and compare its hash before saying it is up: `tools/lfs_verify.py <worktree> <branch> <files>`.
+- `YOUTUBE-DESCRIPTIONS.md` on the masters branch holds the sources and the "illustration" note for videos 2 and 3, ready to paste into each description.
 
 ## The kit
 
@@ -98,13 +99,22 @@ Kit folder `thumbs`. Thirty were made on 20 Nov 2026 (ten per video, numbered A1
 - Real logos: `logoprobe.py name=url` finds the logo file on the company's own page; `logo/render_logos.py` renders it large.
 - Routine: make ten options per video, show them on a Design canvas (`make_canvas.py`), let Gio pick by number, then send the 4K files. YouTube's Test & Compare takes up to three per video.
 
-## Channel name and profile picture
+## Channel name, profile picture and banner
 
-The channel is named **TheAIShipper**. Fifteen profile pictures were made on 20 Nov 2026 (P1 to P15, in `thumbs/avatar/`, finished files in `thumbs/deliver/profile-pictures/`). Gio had not picked one when this was written.
+The channel is named **TheAIShipper**.
 
-- Each is one 800x800 drawing in `thumbs/avatar/avatars.js`; `python3 render_avatars.py` writes the files and `check.jpg`.
-- YouTube crops to a circle and shows it as small as 36 px. `check.jpg` shows every option in a circle at 176, 88 and 36 px on light and dark. Judge at 36.
-- They are original drawings. No company logos in the channel's own picture.
+**Profile picture: P8, the pixel boat (picked by Gio on 20 Nov 2026).** White pixel sail, coral hull, blue pixel waves, black background. Files: `thumbs/deliver/profile-pictures/P08_Pixel-boat_800.png` (upload) and `_1600.png` (master). All channel art follows this pixel-boat look.
+
+- The fifteen options are drawings in `thumbs/avatar/avatars.js`; `python3 render_avatars.py` writes the files and `check.jpg`.
+- YouTube crops to a circle and shows it as small as 36 px. Judge any new option at 36 px on `check.jpg`.
+- Original drawings only. No company logos in the channel's own art.
+
+**Banner:** ten options (N1 to N10) were made from the P8 boat on 20 Nov 2026, in `thumbs/banner/`, finished files in `thumbs/deliver/banners/`. Gio had not picked one when this was written.
+
+- Each is a function in `thumbs/banner/banners.js` (pixel boat, pixel waves, pixel letters for the name). `python3 render_banners.py` writes 2560x1440 PNGs and two preview sheets.
+- YouTube shows the whole image on TVs, a wide middle strip on computers, and only the centre of that strip on phones. Keep the name and boat inside the middle 1546x423 (x 507 to 2053, y 509 to 931). File must be 6 MB or smaller.
+- The preview sheets show TV, computer and phone views next to the profile picture. Check all three.
+- No upload schedule on the banner unless Gio gives one.
 
 ## Limits of the workspace
 

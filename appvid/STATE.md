@@ -48,3 +48,9 @@ Started 20 Nov 2026 00:05 after Gio said: "How to build your first app with AI g
 - Tools: /home/claude/tools/render1440.py + chunks1440.py (device scale 4/3, same 1920x1080 layout; ~6.5-8 s machine time per video second on 2 cores), tools/upscale.sh (x264 fast crf16, ~15 min per 10 min of video).
 - Known small flaws, told to Gio: first-app v2 ~8:56 one doc crop shows a sliver of the next line; GPT v2 ~7:07 helper terminal empty for ~2 s; Claude Code 1440p terminal rows a few px taller than the 1080p cut.
 - Real 1440p re-film of first-app v2 / GPT v2 was cancelled at his request (would be ~70 / ~95 min each): chunks1440.py <root> <page> 3 per page, then concat + mux with out/mix_full.wav.
+
+## SOURCE BAR REMOVED 20 Nov ~22:05-23:xx (Gio: "remove them like it looks REALLY bad ... ideally nothing")
+- scripts/app.css now ends with `#src{display:none!important}` (backup app.css.with_srcpill). scripts/render.py got the first-frame warm-up (backup render.py.bak).
+- Re-filmed 35 chunks (/home/claude/audit/app_jobs.txt; 2 c2 chunks never had a bar). Old final kept as out/first-app-with-ai.withbar.mp4.
+- The notes the bar used to show ("illustration · right: the real app, running live" etc.) now belong in the YouTube description.
+- RESULT 23:27: out/first-app-with-ai.nobar.mp4 is the current 1080p final (19,240 frames, 641.33 s). tools/bardiff.py vs the with-bar version: only rows 164-171 of 180 ever differ; zero difference in the top 78%. Upscaled and pushed: GitHub ai-tutorials-masters head 77bb592 (First-App-With-AI_v2_1440p_upscaled.mp4 270,651,496 bytes; 1080p/First-App-With-AI_v2_1080p.mp4 125,814,504 bytes), both downloaded back, hashes match.

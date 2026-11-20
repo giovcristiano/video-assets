@@ -1,0 +1,6 @@
+<!doctype html><html><head><meta charset="utf-8"><title>banner</title><style>
+@font-face{font-family:'JBM';src:url(../fonts/JetBrainsMono-ExtraBold.woff2);font-weight:800}
+html,body{margin:0;width:2560px;height:1440px;overflow:hidden;background:#000}svg{display:block}
+</style></head><body><div id="s"></div><script src="banners.js"></script><script>
+const k=new URLSearchParams(location.search).get('k'); document.getElementById('s').innerHTML='<svg xmlns="http://www.w3.org/2000/svg" width="2560" height="1440" viewBox="0 0 2560 1440" shape-rendering="crispEdges" text-rendering="geometricPrecision">'+BN[k]()+'</svg>'; document.fonts.load("800 100px JBM").then(()=>document.fonts.load("900 100px 'Inter Display'")).then(()=>document.fonts.ready).then(()=>{window.ready=true});
+</script></body></html>

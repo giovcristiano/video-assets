@@ -6,7 +6,7 @@ Everything needed to make this channel's videos and thumbnails in a new chat, ou
 
 1. Give Claude this repository and branch (`giovcristiano/video-assets`, branch `ai-tutorials-kit`), or upload the ZIP of it.
 2. Say: "Read PLAYBOOK.md, run restore.sh, then make the next video for the AI tutorials channel about <topic>."
-3. If the `ai-tutorials-channel` skill is saved in your Claude account, Claude already knows the playbook; the kit supplies the files it names.
+3. If the `theaishipper-channel` skill is saved in your Claude account, Claude already knows the playbook; the kit supplies the files it names.
 
 ## What is here
 
