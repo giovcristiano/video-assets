@@ -1,6 +1,6 @@
 ---
 name: reality-bending-channel
-description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render, thumbnails, profile picture, uploads.
+description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render, thumbnails, profile picture, banner.
 ---
 
 # The reality-bending channel: how every video is made
@@ -387,7 +387,7 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - When adding length, add whole new chapters (video 1 went from about 20 to 31:40 that way).
 - Thumbnails: he pointed at the Aperture channel and asked for that approach, and he wants 10 options per video to choose from. He said the first 30 "look so good" (section 11 lists them).
 - He wants the whole method portable. Keep the kit and this skill current after every video.
-- Channel branding: he named the channel "The Transurfer" and asked for 15 profile pictures to choose from (section 12).
+- Channel branding: he named the channel "The Transurfer" and asked for 15 profile pictures to choose from (section 12). He locked #1, Wave Rider, then asked for 10 banners (section 13).
 
 ---
 
@@ -521,7 +521,7 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 - `thumbs/export_avatars.py` writes the 800×800 upload PNGs and the 2160×2160 masters.
 - Show Gio all the options on one Design canvas as circles, with the small sizes under each, on dark and on white.
 
-**The first 15 (20 Nov 2026).** Gio had not picked when this was written, so ask which one won.
+**The first 15 (20 Nov 2026).** Gio picked **#1 Wave Rider** the same day ("Number 1 is the profile picture locked in"). The other 14 are kept as alternates.
 
 - Review canvas: https://claude.ai/artifact/CzPRfkDw9Ya3LGJXdaDqpT
 - Files: `profile-pictures/` in the repo (`upload_800/`, `master_2160/`, and two sheets showing all 15). The kit zip carries `upload_800/` and the sheets.
@@ -546,4 +546,59 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 | 15 | The Head | a cyan head in profile with a gold spiral galaxy inside |
 
 - At 24 px, numbers 3, 6, 7, 11 and 14 stay readable. Numbers 2, 8 and 10 turn into texture.
-- Once he picks, the channel banner and the video watermark should reuse the same mark.
+- The banners in section 13 are built to sit beside the Wave Rider. The video watermark has not been made yet; it should reuse the same mark.
+
+---
+
+## 13. Channel banner
+
+**YouTube's layout** (checked 20 Nov 2026). One 2560×1440 image, 6 MB at most. Each device shows a different part of it:
+
+| Device | Part shown (on the 2560×1440 file) | On the 1920×1080 design space |
+|---|---|---|
+| TV | all of it | all of it |
+| Desktop | the centre strip, 2560×423 | y 381–699, full width |
+| Tablet | 1855×423 | x 264–1656 of the strip |
+| Phone | 1546×423, the **safe area** | x 380–1540 of the strip |
+
+The "1235×338" safe area quoted everywhere is the same rectangle measured on the minimum 2048×1152 upload.
+
+**Rules.**
+
+- The name, the tagline and the main mark all sit inside x 420–1500, y 400–685 on the design space.
+- Art runs the full width so the desktop strip is never empty at the sides. Leave room between the mark and the right edge of the phone crop.
+- The area above and below the strip only shows on a TV. Fill it quietly; never put anything important there.
+- Words are allowed here, unlike the profile picture.
+  - The name is set like the thumbnails: Inter Black caps, THE in white and TRANSURFER in gold `#FFC433`. One option uses Cinzel gold, like the video title cards.
+  - One optional tagline in Cormorant italic, at least 40 px on the design space, or it disappears on a phone.
+  - The taglines so far were written by Claude, not Gio. He can swap any of them.
+- Never promise an upload schedule or anything else that hasn't been decided.
+- Every banner keeps the parts of the locked profile picture: black ground, blue-cyan light, one gold figure or gold line.
+
+**How to make them.**
+
+- The designs are specs `TH.bn_01` to `TH.bn_10` in `kit/build/mw/banner.js`. The design space at 1.3333× is exactly the upload size.
+- `thumbs/render_banners.py <names>` renders each one at 2560×1440 with and without the words.
+  - It measures where the words landed and prints FAIL if any leave the safe area.
+  - It writes `check_crops.jpg` (every banner as desktop and as a phone show it) and `check_tv.jpg` (the whole image with the strip and safe area outlined).
+- `thumbs/export_banners.py` writes the upload JPGs and the word-free copies.
+- Show Gio the desktop and phone crops, with the profile picture under the desktop one, on a Design canvas.
+
+**The first 10 (20 Nov 2026).** Gio had not picked when this was written, so ask which one won.
+
+- Review canvas: https://claude.ai/artifact/XfpHgd6Ax9hawLmXdwQoKY
+- Files: `banners/` in the repo and the kit zip (`upload_2560x1440/`, `no_words/`, and two sheets showing all 10).
+- Files are named `TheTransurfer_Banner_01_WaveRider.jpg` and so on.
+
+| # | Name | Tagline | What is drawn |
+|---|---|---|---|
+| 1 | Wave Rider | Ideas that bend reality. (No, seriously.) | the profile picture opened out: a wave of light the full width, lifting under the gold surfer; name stacked at left |
+| 2 | Name On A Wave | none | the name on one line, a thin wave of light under it, a small surfer at the end |
+| 3 | Lane Jump | Reality has more than one lane. | blue lanes the full width; one gold line switches from the bottom lane to the top |
+| 4 | The Well | Ideas that bend reality. | the video 1 image: a gold figure in a well in a cyan grid, at the right |
+| 5 | Every Version | none | the name centred over a gold figure, with blue and violet copies fading to both edges |
+| 6 | The Ring | Where reality bends. | a black disc with a rim of gold light and a streak of light through it |
+| 7 | Many, Then One | Many possibilities. One reality. | a tangle of coloured waves on the left settling into one gold line on the right |
+| 8 | The Fork | Every path already exists. Allegedly. | the line under the name forks four times into sixteen paths; one stays gold |
+| 9 | The Title Card | (no, seriously) | the look of the videos: deep space, a thin gold grid bending under a node, the name in Cinzel |
+| 10 | The Mirror | none | the name reflected in cyan below a horizon line, a gold figure and its reflection |

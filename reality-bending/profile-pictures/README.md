@@ -1,6 +1,6 @@
 # Profile pictures for "The Transurfer"
 
-Fifteen options made on 20 Nov 2026. Gio had not picked the winner when this was written.
+Fifteen options made on 20 Nov 2026. **Gio locked #1, Wave Rider** (`TheTransurfer_PFP_01_WaveRider.png`) the same day. The other 14 are kept as alternates.
 
 Review canvas with all 15 as circles, on dark and on white: https://claude.ai/artifact/CzPRfkDw9Ya3LGJXdaDqpT
 
