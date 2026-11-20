@@ -72,10 +72,12 @@ iss056e032828. Photo: NASA.
 The launch of the SpaceX Starship 6 rocket seen from the space station. Photo: NASA/Don Pettit.
 iss060e055395. Photo: NASA.
 SpaceX Demo-2 Liftoff. Photo: NASA/Tony Gray and Tim Powers.
+NASA's SpaceX Crew-9 Liftoff. Photo: NASA/Kim Shiflett.
 SpaceX Demo-1 Splashdown. Photo: NASA/Cory Huston.
 SpaceX Crew-2 approach to ISS. Photo: NASA.
 Over the Moon, Bea. Photo: NASA.
 Crescent Earth Over Lunar Horizon. Photo: NASA.
+KSC-2012-5659. Photo: NASA.
 Earth Observation. Photo: NASA/Reid Wiseman.
 Earth Observations taken by the Expedition 39 Crew. Photo: NASA/Steve Swanson.
 Earth observations taken during STS-41C. Photo: NASA.
@@ -90,6 +92,31 @@ Expedition 28 Soyuz Rollout. Photo: NASA/Carla Cioffi.
 KSC-2009-5793. Photo: NASA.
 Starship V3 on the pad at Starbase. Image: SpaceX (spacex.com, May 2026).
 A Starship in the launch tower's arms. Image: SpaceX (spacex.com, 7 Nov 2026).
+ Image of Sun From NASA's Solar Dynamics Observatory. Photo: NASA/GSFC/Solar Dynamics Observatory.
+A view peering down a pair of the International Space Station's roll-out solar arrays. Photo: NASA.
+Mastcam-Z's First 360-Degree Panorama. Photo: NASA/JPL-Caltech/MSSS/ASU.
+Olympus Mons. Photo: NASA/JPL/USGS.
+ULA Delta IV Heavy Launch Pad. Photo: NASA/Radislav Sinyak.
+Helicopter Photos and Aerials for CPD & SI. Photo: NASA/Ben Smegelsky.
+DART Prelaunch. Photo: NASA/Bill Ingalls.
+Earth observation taken by Expedition 68 crew. Photo: NASA/Samantha Cristoforetti.
+Earth observation taken by the Expedition 42 crew. Photo: NASA/Barry Wilmore.
+KSC-2015-1339. Photo: NASA.
+SpaceX Demo-1 Crew Dragon Capsule Returns to Port Canaveral. Photo: NASA/Isaac Watson.
+iss068e027836. Photo: NASA.
+Curiosity Views First Martian 'Sun Rays'. Photo: NASA/JPL-Caltech/MSSS/SSI.
+ISS from the SpaceX Crew Dragon Endeavor during Flyaround. Photo: NASA/Thomas Pesquet.
+Nasdaq MarketSite tower, 7 June 2019 (crop of NHQ201906070001). Photo: NASA/Bill Ingalls.
+iss061e123823. Photo: NASA.
+iss059e027932. Photo: NASA.
+Elon Musk, 2014 (file: Telsa-CEO-Elon-Musk-2014.webp). Photo supplied by the channel.
+Elon Musk, 2014, wider crop of the same file. Photo supplied by the channel.
+Portrait of Elon Musk, Royal Society Admissions Day, July 2018. Photo: Debbie Rowe/The Royal Society · CC BY-SA 3.0.
+SpaceX CEO Elon Musk visits N&NC and AFSPC (190416-F-ZZ999-006, cropped). Photo: US Air Force.
+Gwynne Shotwell (file: images_10.jpeg). Photo supplied by the channel.
+Gwynne Shotwell, Los Angeles, 21 May 2013 (file name in a stock-agency pattern: 440nw-16015989c). Photo supplied by the channel.
+Hans Koenigsmann (file: images_14.jpeg). Photo supplied by the channel.
+Hans Koenigsmann (file: images_13.jpeg). Photo supplied by the channel.
 
 ## Pages shown on screen (captured 19 to 20 November 2026)
 Reuters via The Star: https://www.thestar.com.my/tech/tech-news/2026/06/12/musk039s-spacex-raises-75-billion-in-largest-ipo-ever
@@ -119,12 +146,16 @@ SpaceQ headline, 26 Oct 2026: https://spaceq.ca/spacex-q3-2026-ai-passes-starlin
 Letter from the NYC and NYS comptrollers and CalPERS, 13 May 2026 (first party): https://comptroller.nyc.gov/reports/letter-to-spacex-re-ipo-from-nyc-comptroller-levine-nys-comptroller-dinapoli-and-calpers-ceo-frost/
 The Hustle headline, 1 Oct 2024: https://thehustle.co/jim-cantrell-rocket-expert-that-elon-musk-called-when-he-wanted-to-go-to-mars
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/starship/
+first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/dragon/
+first-party page, viewport capture with pictures: https://www.spacex.com/humanspaceflight/mars/
 first-party page, viewport capture with pictures: https://www.starlink.com/
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/starship
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/dragon
+first-party page, viewport capture with pictures: https://www.spacex.com/humanspaceflight/mars
 first-party page, viewport capture with pictures: https://www.spacex.com/starshield
 first-party page, viewport capture with pictures: https://www.spacex.com/launches
 first-party page, viewport capture with pictures: https://www.spacex.com/launches/starship-flight-15
+first-party page, viewport capture with pictures: https://www.spacex.com/spacexai/starmind
 first-party page, viewport capture with pictures: https://www.starlink.com/technology
 first-party page, viewport capture with pictures: https://www.starlink.com/business/direct-to-cell
 NASA release, 16 Sep 2014 (first party): https://nasa.gov/press/2014/september/nasa-chooses-american-companies-to-transport-us-astronauts-to-international

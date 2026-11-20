@@ -7,6 +7,7 @@ for n in "$@"; do
   if [ -f rm/out/sxf/Part$n.mp4 ]; then echo "part $n: already muxed, skipping"; continue; fi
   mkdir -p rm/out/sxf
   (cd rm && node render_full.mjs SXP$n 1 out/sxf/p$n 600 > out/sxf/p$n.log 2>&1) || { echo "RENDER FAILED part $n"; tail -5 rm/out/sxf/p$n.log | cut -c1-300; exit 1; }
+  pkill -f chrome-headless-shell 2>/dev/null; sleep 2; echo "   part $n rendered; mem: $(free -m | awk 'NR==2{print $3" MB used, "$7" MB available"}'), browsers left: $(pgrep -fc chrome-headless-shell)"   # both restarts on 20 Nov came in the fifth part of one run: leftovers are cleared after every part now
   bash h1/mux.sh $n sxf || { echo "MUX FAILED part $n"; exit 1; }
   G=$(ffprobe -v error -select_streams v:0 -count_packets -show_entries stream=nb_read_packets -of csv=p=0 rm/out/sxf/Part$n.mp4 | tr -dc '0-9')
   E=$(ffmpeg -v error -i rm/out/sxf/Part$n.mp4 -f null - 2>&1 | wc -l)

@@ -79,5 +79,6 @@ P = [
         t('[[1,000,000]] people', 430, at=['mil', -.2], x=166, s=170, w=700, f='c'), t('on Mars', 640, at=['mars', -.2], x=170, s=120, w=700, f='c', c='flame')]),
  S('black2', hold=.9, enter='fade', post=.2, comp='sx_black'),
  B('outro', ['out1'], pre=.3, post=2.4, enter='fade', flat=True, limb={'y': 930}, cues={'sub': 'subscribe', 'next': 'break down next'},
-   els=[E('title', y=250, w=900, at=.2), m('NEXT LAUNCH', 560, at=['next', -1.4], s=28), t('which company?', 610, at=['next', -1.0], s=96, w=700, f='c')]),
+   els=[E('title', y=250, w=900, at=.2), m('NEXT LAUNCH', 560, at=['next', -1.4], s=28), t('which company?', 610, at=['next', -1.0], s=96, w=700, f='c'),
+        m('TYCOON MEDIA', 120, at=.5, s=34, c='text'), E('flag', y=790, text='SUBSCRIBE TO TYCOON MEDIA', c='blue', s=40, at=['sub', -.1])]),   # the channel's name and the ask, on the word "subscribe" (Gio, 20 Nov)
 ]
