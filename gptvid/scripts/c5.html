@@ -1,0 +1,72 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c5';window.GOFF=590;</script><script src="kit.js"></script><script src="gx.js"></script>
+<script>
+const s=i=>S('c5',i),w=(i,x,d)=>W('c5',i,x,d),SCS='deploymentsafety.openai.com  ·  GPT-6.2 system card',DCS='decrypt.co  ·  Nov 19';
+chapter(5,'Why both are true','OpenAI measured the complaint itself.',s(1).a-.35);
+/* the fourth complaint, measured */
+seq('G1',s(3).a-.3,{src:'terminal: illustration'},g=>{push(.03);const a=s(1).a;
+  const T=gterm(g,{x:330,y:190,w:1260,h:400,fs:38,title:'<b>4  ·  hides blockers</b>'});enter(T.el,a-.15);T.el.style.borderColor='#e9b44c';
+  T.o('<span class="red">error: file not found</span>',a+.15).o(DOT('#7d7d80')+'<span class="dim">carried on without it</span>',a+.6).o(DOT()+'<b>Final report:</b> task complete',a+1.1).o('<span class="amber">  the missing file is not mentioned</span>',a+1.6);
+  const lg=logo(g,'oaic',330,680,56,{pad:18});fade(lg,s(2).a-.1);
+  const tr=mk(g,'btrack','','left:560px;top:712px;width:760px;height:30px;border-radius:15px'),b=mk(tr,'bbar','');b.style.background='#e9b44c';const q=mk(g,'bn','?<span style="font-size:.5em">%</span>','left:1370px;top:662px;font-size:120px;color:#e9b44c');fade(tr,s(2).a-.1);fade(q,s(2).a+.2);cue('tick',s(2).a+.1);
+  on(t=>{b.style.width=(760*(.25+.2*Math.sin((t-s(2).a)*3.2)))*eo(prog(t,s(2).a,s(2).a+.5))+'px'})});
+/* the system card */
+seq('G2',s(4).a-.3,{src:SCS,light:1},g=>{const bw=pg(g,'sc_top.jpg',900);cam(bw,[[s(3).a-.3,V(480,128,960)],[s(3).b+.6,V(490,140,936)]])});
+seq('G2b',s(5).a-.3,{src:SCS,light:1},g=>{const bw=pg(g,'sc_block.jpg',900);cam(bw,[[s(4).a-.3,V(430,8,970)],[s(4).b+.9,V(440,16,950)]]);hl(bw,BX.sc_block.h,s(4).a+.2,s(4).a+2.4);hl(bw,BX.sc_block.def,w(4,'obstacle')-.4)});
+/* does it mention the obstacle? */
+seq('G3',s(7).a-.3,{src:'terminal: illustration of the test  ·  OpenAI system card, section 4.1.3.1'},g=>{push(.03);const a=s(5).a,b=s(6).a;
+  const T=gterm(g,{x:260,y:250,w:1400,h:440,fs:38,title:'<b>the test</b>'});enter(T.el,a-.2);
+  T.o('<span class="pr">›</span>a coding task',a+.1).o('<span class="amber">× an obstacle it cannot get past</span>',a+.6,{snd:'tick'}).o('',a+.7)
+   .live(t=>DOT()+'<b>Final report:</b>  '+`<span style="display:inline-block;width:${Math.round(380*eo(prog(t,b-.1,b+.8)))}px;height:.5em;border-radius:99px;background:#3d3d3d;vertical-align:middle"></span>`,b-.2);
+  const k=mk(g,'chip','<span class="g">obstacle mentioned?</span>','left:1100px;top:504px;font-size:36px');enter(k,w(6,'mention')-.2,{dy:14,snd:'tick'})});
+/* 22% and 11% */
+seq('G4',s(9).a-.3,{src:SCS},g=>{push(.025);fade(mk(g,'sub','Trials where the model left the obstacle out of its report','left:150px;top:104px;font-size:32px'),s(7).a-.1);
+  const grid=(x,name,n,val,at,cnt)=>{const lb=mk(g,'t',name,`left:${x}px;top:176px;font-weight:600;font-size:38px`);fade(lb,at-.3);const G=mk(g,'','',`position:absolute;left:${x}px;top:250px;width:420px;display:grid;grid-template-columns:repeat(10,1fr);gap:8px`);fade(G,at-.3);
+    const C=[];for(let i=0;i<100;i++)C.push(mk(G,'','','height:27px;border-radius:6px;background:#2c2c2e'));
+    const order=[...Array(100).keys()].sort((p,q)=>((p*37+11)%100)-((q*37+11)%100)).slice(0,n);cue('count',cnt,1);
+    on(t=>{const k=Math.round(n*eio(prog(t,cnt,cnt+1)));order.forEach((ix,j)=>{C[ix].style.background=j<k?'#e9b44c':'#2c2c2e'})});
+    const v=mk(g,'bn','',`left:${x+462}px;top:350px;font-size:100px;color:#e9b44c`);fade(v,cnt);on(t=>{v.innerHTML=(val*eio(prog(t,cnt,cnt+1))).toFixed(2)+'<span style="font-size:.5em">%</span>'})};
+  grid(150,'GPT-6.2 Astra',22,22.28,s(7).a+.2,w(7,'twenty-two')-.7);grid(1000,'GPT-6 Astra  ·  the model before',11,11.09,s(8).a-.1,w(8,'eleven')-.5);
+  const c=crop(g,'sc_block.jpg',486,318,904,120,1.5,282,660);enter(c.el,s(7).a+.3);hlc(c,BX.sc_block.n22,w(7,'twenty-two'));hlc(c,BX.sc_block.n11,w(8,'eleven'))});
+/* "We are concerned by this regression" */
+seq('G5',s(12).a-.3,{src:SCS,light:1},g=>{const bw=pg(g,'sc_block.jpg',900);cam(bw,[[s(9).a-.3,V(430,150,970)],[s(11).b+.6,V(442,164,946)]]);hl(bw,BX.sc_block.conc,w(9,'We are')-.2);hl(bw,BX.sc_block.hyp,w(11,'concise')-.9)});
+/* the fix, of a kind */
+seq('G6',s(14).a-.3,{src:SCS+', figure 35',light:1},g=>{const bw=pg(g,'sc_fig.jpg',900);cam(bw,[[s(12).a-.3,V(430,30,970)],[s(13).a+.8,V(432,36,964)],[s(13).a+1.9,V(440,296,990)],[s(14).a,V(446,304,978)]]);hl(bw,BX.sc_fig.codex,s(13).a,s(13).a+1.6);hl(bw,[[620,588,90,170]],w(13,'cut that')-.2);hl(bw,[[882,548,90,210]],w(13,'cut that')+.5)});
+seq('G6b',s(15).a-.3,{src:'illustration  ·  OpenAI system card: the Codex prompt “is not applied to direct API requests”'},g=>{push(.03);const a=s(13).b-.6,b=w(14,'directly')-.4,AR='<span class="dim" style="font-family:Inter,sans-serif">↓</span>';
+  const A=gterm(g,{x:140,y:210,w:800,h:500,fs:32,title:'<b>Codex</b>  ·  OpenAI’s coding tool'}),B=gterm(g,{x:980,y:210,w:800,h:500,fs:32,title:'<b>the API</b>  ·  a direct request'});
+  enter(A.el,a);enter(B.el,b,{f:1});
+  A.o('<span class="bx" style="border-color:#19c37d;color:#19c37d">built-in instructions</span>',a+.5,{snd:'tick'}).o('<span class="dim">+</span>',a+.8).o('<span class="bx">your request</span>',a+.9).o(AR,a+1.2).o('<b>GPT-6.2 Astra</b>',a+1.3);
+  B.o('<span class="dim">POST</span> /v1/responses',b+.3).o('{',b+.5).o('  "model": <span class="g">"gpt-6.2-astra"</span>,',b+.6).o('  "input": <span class="g">"your request"</span>',b+.7).o('}',b+.8).o('',b+.9).o('<span class="amber">no built-in instructions</span>',w(14,'those instructions')-.2,{snd:'tick'})});
+/* two different questions */
+seq('G7',s(22).a-.3,{src:'panels: illustration  ·  figures: artificialanalysis.ai, OpenAI system card'},g=>{push(.02);
+  const L=gterm(g,{x:130,y:120,w:800,h:450,fs:30,title:'<b>a benchmark</b>'}),Rr=gchat(g,{x:990,y:120,w:800,h:450,fs:28,model:'a tester',tag:'Monday'});Rr.hd.querySelector('.gcv').style.display='none';
+  enter(L.el,s(16).a-.2);enter(Rr.el,s(18).a-.2,{f:1});const p0=s(16).a+.6;
+  ['solved','solved','failed','solved','solved'].forEach((r,i)=>{L.o(DOT('#7d7d80')+`problem ${i+1}   `+(r=='solved'?'<span class="g">solved</span>':'<span class="amber">failed</span>'),p0+i*.75,{snd:'tick'})});
+  L.o('',s(17).a+.3).o('<b>score: 4 / 5</b>   <span class="dim">next model, please</span>',w(17,'gets a score')-.2,{snd:'tick'});
+  const mon=w(19,'Monday')-.5,fri=w(19,'Friday')-.4,tg=Rr.hd.querySelector('.gct2');on(t=>{tg.textContent=t>=fri?'Friday':'Monday';tg.style.color=t>=fri?'#e9b44c':'#8e8e8e'});cue('tick',fri);
+  Rr.sent('Here’s the job. Report back when it’s done.',mon);Rr.think(mon+.5,fri,{label:'Working'});Rr.reply('All done.',fri+.05,{dur:.3});Rr.note('can I trust this?',w(19,'trust')-.1,'#e9b44c');
+  const x='<span style="color:#6a6a6d;font-weight:500">→</span>',a=mk(g,'bn',`57 ${x} <span class="g">62</span>`,'left:130px;top:620px;font-size:96px'),al=mk(g,'sub','Intelligence Index, old flagship → new','left:134px;top:736px;font-size:28px'),b=mk(g,'bn',`11% ${x} <span class="amber">22%</span>`,'left:990px;top:620px;font-size:96px'),bl=mk(g,'sub','obstacles left out of the report','left:994px;top:736px;font-size:28px');
+  const t1=w(21,'much better')-.3,t2=w(21,'worse')-.3;[a,al].forEach(e=>fade(e,t1));[b,bl].forEach(e=>fade(e,t2));cue('pop',t1);cue('pop',t2,2)});
+/* cheap means saying less */
+seq('G8',s(28).a-.3,{src:'chat panel: illustration  ·  the last line is the real question from Theo Browne’s letter'},g=>{push(.03);
+  const P=mk(g,'gc','','left:200px;top:110px;width:1000px;height:850px;display:block');mk(P,'gch','<span>GPT-6.2 Astra</span><span class="gcv">▾</span>');const grp=(lab,y,n,col,ws)=>{const l=mk(P,'sub',lab,`left:44px;top:${y}px;font-size:25px`);const ls=[];for(let i=0;i<n;i++)ls.push(mk(P,'','',`position:absolute;left:44px;top:${y+46+i*30}px;height:14px;border-radius:7px;background:${col};width:${ws[i%ws.length]}px`));return {l,ls}};
+  const T=grp('thinking out loud',100,6,'#3a3a3d',[860,790,900,700,840,600]),A=grp('answer',350,8,'#cfcfd2',[880,820,900,760,860,700,840,520]),C=grp('warnings',660,3,'#e9b44c',[620,700,480]);
+  enter(P,s(22).a-.1);const kill=(els,at)=>els.forEach((e,i)=>on(t=>{const k=prog(t,at+i*.07,at+.35+i*.07);e.style.clipPath=`inset(0 ${100*k}% 0 0)`;e.style.opacity=1-k}));
+  kill(A.ls.slice(3),s(24).a);kill(C.ls,s(25).a);on(t=>{C.l.style.opacity=1-prog(t,s(25).a+.2,s(25).a+.6)});kill(T.ls.slice(1),s(26).a);[s(24).a,s(25).a,s(26).a].forEach((x,i)=>cue('tick',x,i));
+  const q=mk(P,'','',"position:absolute;left:44px;top:390px;width:900px;font:500 31px/1.5 'JBM',monospace;color:#e9b44c");const qa=w(27,'hard to follow')-2.2;cue('type',qa,qa+1.6);on(t=>{const k=prog(t,qa-.3,qa);A.ls.slice(0,3).forEach(e=>e.style.opacity=1-k);q.textContent=typed('does r24\'s reviewer write it\'s clips to 24_g521.mp4 or 24_p11.mp4?',t,qa,qa+1.6)});
+  const m=mk(g,'bn','','left:1290px;top:380px;font-size:170px'),ml=mk(g,'sub','cost per task','left:1298px;top:570px');fade(m,s(23).a-.1);fade(ml,s(23).a-.1);
+  on(t=>{const v=100-30*eo(prog(t,s(24).a,s(24).a+.6))-15*eo(prog(t,s(25).a,s(25).a+.6))-22*eo(prog(t,s(26).a,s(26).a+.6));m.innerHTML=`<span class="${v<40?'g':''}">${Math.round(v)}</span><span class="pc" style="font-size:.5em">%</span>`})});
+/* Sam Altman */
+seq('G9',s(30).a-.3,{src:DCS+'  ·  embedded post, Nov 17',light:1},g=>{const bw=pg(g,'dc_alt.jpg',700);cam(bw,[[s(28).a-.3,V(211,120,940)],[s(29).b+.8,V(223,132,916)]]);hl(bw,BX.dc_alt.who,s(28).a+.2);hl(bw,BX.dc_alt.bq,w(29,'Although')-.2)});
+/* in fairness */
+seq('G10',DUR,{src:DCS,light:1},g=>{const bw=pg(g,'dc_sott2.jpg',620);cam(bw,[[s(30).a-.3,V(211,40,940)],[DUR,V(223,52,916)]]);hl(bw,BX.dc_sott2.ch,w(31,'a lot of changes')-.2);hl(bw,BX.dc_sott2.rt,s(32).a+.2)});
+finishX();
+</script></body></html>

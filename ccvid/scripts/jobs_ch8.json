@@ -1,0 +1,101 @@
+[
+ {
+  "name": "bp_sub",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "h3:has-text('Know what subagents cost')",
+  "clip_h": 880,
+  "find": {
+   "h": "h3:has-text('Know what subagents cost')"
+  },
+  "ranges": {
+   "own": "Claude delegates to subagents on its own:",
+   "exp": "Broad codebase searches go to the built-in Explore agent\\.",
+   "bg": "so your main conversation keeps moving\\.",
+   "long": "Keeping long output, like a full test run or a wide search, out of your main conversation",
+   "cost": "every subagent sends its own requests and they count against the same usage as your main conversation\\.",
+   "same": "And by default it.s the same model \\(or a smaller one\\) on the same task\\.",
+   "fresh": "You get parallelism or a fresh pair of eyes out of it, but not a smarter answer\\."
+  },
+  "above": 38
+ },
+ {
+  "name": "sub_intro",
+  "url": "https://code.claude.com/docs/en/sub-agents",
+  "anchor": "text=/Subagents are specialized AI assistants/",
+  "above": 190,
+  "clip_h": 420,
+  "find": {},
+  "ranges": {
+   "own": "the subagent does that work in its own context and returns only the summary\\."
+  }
+ },
+ {
+  "name": "wt_intro",
+  "url": "https://code.claude.com/docs/en/worktrees",
+  "anchor": "text=/A git worktree is a separate working directory/",
+  "above": 250,
+  "clip_h": 480,
+  "find": {},
+  "ranges": {
+   "desc": "Isolate parallel Claude Code sessions in separate git worktrees so changes don.t collide\\.",
+   "def": "is a separate working directory with its own files and branch",
+   "each": "Running each Claude Code session in its own worktree gives it a separate copy of the files to edit",
+   "one": "so one session can build a feature while a second fixes a bug\\."
+  }
+ },
+ {
+  "name": "bp_batch",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "text=/For one big mechanical change across many files/",
+  "above": 120,
+  "clip_h": 300,
+  "find": {},
+  "ranges": {
+   "big": "For one big mechanical change across many files",
+   "cmd": "/batch migrate every handler to the v2 response helpers",
+   "split1": "splits the work into 5 to 30 units",
+   "split2": "shows you the plan\\.",
+   "each": "each unit gets its own worktree"
+  }
+ },
+ {
+  "name": "bp_script",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "css": "pre.shiki, pre.shiki code, pre.shiki .line, .whitespace-pre { white-space: pre-wrap !important; overflow-wrap: anywhere !important; } pre.shiki code { display:block !important; width:auto !important; min-width:0 !important; max-width:100% !important; } pre.shiki { max-width:100% !important; width:auto !important; }",
+  "anchor": "h3:has-text('Run Claude from a script')",
+  "clip_h": 900,
+  "find": {
+   "h": "h3:has-text('Run Claude from a script')",
+   "code": "pre:has-text('claude --bare -p')"
+  },
+  "ranges": {
+   "cmd": "claude -p .prompt.",
+   "once": "runs once and exits",
+   "ci": "which is how Claude Code ends up in CI jobs, git hooks, and shell loops\\."
+  }
+ },
+ {
+  "name": "bp_run",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "h2:has-text('Let Claude run without you')",
+  "clip_h": 870,
+  "find": {
+   "h": "h2:has-text('Let Claude run without you')",
+   "li1": "li:has-text('Does it know what done looks like')",
+   "li2": "li:has-text('Can it check its own work')",
+   "li3": "li:has-text('allowed to touch')",
+   "li4": "li:has-text('What stops it')",
+   "li5": "li:has-text('who signs off')"
+  },
+  "ranges": {
+   "five": "it.s worth going through these five questions",
+   "q1": "Does it know what done looks like\\?",
+   "q2": "Can it check its own work\\?",
+   "q3": "What.s it allowed to touch\\?",
+   "q4": "What stops it\\?",
+   "q5": "who signs off\\?",
+   "stay": "The parts that stay with you are starting it",
+   "done": "deciding what .done. means this time"
+  }
+ }
+]

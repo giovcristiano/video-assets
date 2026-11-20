@@ -1,0 +1,128 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<div class="scene" id="A"><div class="grp" id="Ag"><div class="bw" id="bwA" style="left:239px;top:108px"></div></div></div>
+
+<!-- T : real terminal — the real CLAUDE.md printed in the shell; /init; /memory -->
+<div class="scene" id="T"><div class="grp" id="Tg"><div id="Ti" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="twin" id="rwin" style="left:257px;top:34px;width:1406px;height:1014px"><div class="bar"></div>
+    <div style="position:relative;margin:26px 40px"><div id="rhost"></div><div class="rhl" id="h1"></div><div class="rhl" id="h2"></div><div class="rhl" id="h3"></div></div>
+  </div>
+</div></div></div>
+
+<div class="scene" id="D1"><div class="grp" id="D1g"><div class="bw" id="bwW" style="left:239px;top:108px"></div><div id="whenC" style="left:325px;top:712px"></div></div></div>
+<div class="scene" id="D2"><div class="grp" id="D2g"><div class="bw" id="bwP" style="left:239px;top:108px"></div></div></div>
+<div class="scene" id="V"><div class="grp" id="Vg"><div class="bw" id="bwV" style="left:239px;top:108px"></div><div id="remC" style="left:325px;top:724px"></div></div></div>
+
+<div class="scene" id="H"><div class="grp" id="Hg">
+  <div class="ibox" id="gbox" style="position:absolute;left:390px;top:396px;width:1140px;height:148px;padding:0 46px;font-size:58px;font-weight:500;border-radius:22px;border-width:2px"><span class="gt">&gt;</span><span id="gtxt"></span><span class="caret" id="gcar"></span></div>
+  <div class="chsub" id="gsub" style="top:592px">Four add-ons, and the moment you'll want each one.</div>
+  <div class="rail" id="grail" style="top:676px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=652.9, END=102.2;
+const cam=(id,c)=>{$(id).style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`};
+const drift=(id,t,a,b,r0,r1,extra='')=>{const g=$(id);g.style.transformOrigin='960px 540px';g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(r0,r1,prog(t,a,b))+Math.sin(t*.33)*.45}deg) ${extra}`};
+const box=(bw,r,pad=4)=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad);
+const card=(id,t,a,b)=>{const e=$(id),u=eback(prog(t,a,a+.5)),o=1-prog(t,b,b+.3);e.style.opacity=prog(t,a,a+.2)*o;e.style.transform=`translateZ(70px) translateY(${(1-eo(prog(t,a,a+.5)))*60+(1-o)*30}px) scale(${lerp(.94,1,u)+Math.max(0,t-a)*.004})`};
+/* ---------------- A : two things carry knowledge across sessions (docs) ---------------- */
+const bwA=mkBrowser('bwA','code.claude.com/docs/en/memory','mem_intro.jpg',420);
+const AH={s1:box(bwA,[363.2,154,470.8,20]),b1:box(bwA,[395.2,230,560.8,20]),b2:box(bwA,[395.2,294,631.5,20])};
+function sceneA(t){
+  drift('Ag',t,0,7.6,3,-3,'scale(1.1)');
+  camPage(bwA,kf(t,[[0,{cx:720,cy:200,z:1.5}],[3.6,{cx:716,cy:204,z:1.6}],[4.4,{cx:712,cy:250,z:1.78}],[7.6,{cx:716,cy:254,z:1.85}]]));
+  showHL(AH.s1,t,0.9,4.2);showHL(AH.b1,t,4.5,7.8);showHL(AH.b2,t,5.5,7.8);
+}
+/* ---------------- T : real terminal ---------------- */
+let RT=null;const M=CASTS.ui_mem.marks;
+const W1=[[7.6,M.type_cat-.4],[9.6,M.type_cat],[10.8,M.typed_cat+.03],[11.0,M.enter_cat],[11.3,M.cat_done],[26.4,M.cat_done+2.5]];
+const W2=[[26.4,M.auto+2.0],[28.85,M.type_init-.03],[28.9,M.type_init],[29.6,M.typed_init+.04],[34.3,M.typed_init+2.6]];
+const W3=[[74.2,M.type_memory-1.2],[76.35,M.type_memory-.03],[76.4,M.type_memory],[77.3,M.typed_memory+.04],[77.5,M.enter_memory-.02],[77.7,M.enter_memory+.3],[83.0,M.memory+3.2]];
+const K1=[[7.6,{cx:700,cy:300,z:1.55}],[11.2,{cx:690,cy:330,z:1.7}],[18.9,{cx:700,cy:345,z:1.72}],[19.6,{cx:720,cy:250,z:2.0}],[22.6,{cx:724,cy:256,z:2.04}],[23.1,{cx:720,cy:384,z:2.0}],[23.9,{cx:722,cy:388,z:2.02}],[24.4,{cx:720,cy:500,z:2.0}],[26.4,{cx:724,cy:504,z:2.05}]];
+const K2=[[26.4,{cx:940,cy:810,z:1.36}],[34.3,{cx:960,cy:824,z:1.44}]];
+const K3=[[74.2,{cx:940,cy:810,z:1.36}],[77.5,{cx:944,cy:814,z:1.38}],[78.2,{cx:900,cy:850,z:1.5}],[83.0,{cx:910,cy:856,z:1.56}]];
+async function sceneT(t){
+  const k=t<26.4?0:(t<50?1:2);drift('Tg',t,[7.6,26.4,74.2][k],[26.4,34.3,83.0][k],k===1?2:-2,k===1?-2:2);
+  cam('Ti',kf(t,[K1,K2,K3][k]));
+  await RT.seek(warpT(t,[W1,W2,W3][k]));
+  $('rhost').classList.toggle('coff',k===0&&t>11.0);
+  const cl=RT.cell(),put=(el,row,col,cols,rows=1)=>{el.style.left=(col*cl.w-9)+'px';el.style.top=(row*cl.h-5)+'px';el.style.width=(cols*cl.w+18)+'px';el.style.height=(rows*cl.h+10)+'px'};
+  const H=['h1','h2','h3'].map($);H.forEach(e=>e.style.opacity=0);
+  const at=(el,needle,dc,cols,a,b,rows=1)=>{const f=RT.find(needle);if(f){put(el,f.row,f.col+dc,cols,rows);showHL(el,t,a,b)}};
+  if(k===0&&t>11.3){at(H[0],'## Commands',0,47,19.2,22.9,3);at(H[1],'## Conventions',0,47,22.95,24.1,4);at(H[2],'## Always',0,47,24.15,26.6,2)}
+  if(k===0&&t>11.3&&t<13.4)at(H[0],'~/my-first-app $ cat',0,15,11.7,13.2);
+  if(k===1&&t>29.6)at(H[0],'Initialize a new CLAUDE.md',0,59,30.0,34.5);
+  if(k===2&&t>77.7){at(H[0],'Project instructions',-2,54,77.9,83.2,2);at(H[2],'Auto-memory',-2,19,80.5,83.2)}
+}
+/* ---------------- D1 : keep it sharp (docs) ---------------- */
+const bwW=mkBrowser('bwW','code.claude.com/docs/en/memory','mem_write.jpg',640);
+const WH={ex:box(bwW,[395.2,240,452.1,20]),s1:box(bwW,[433.9,408,321.9,20]),s2a:box(bwW,[759.1,408,263.8,20]),s2b:box(bwW,[395.2,436,172.2,20])};
+const WC=mkCrop('whenC','mem_when.jpg',355,126,705,118,1.8),WCh=WC.hl(395.2,212,348.7,20,3);
+function sceneD1(t){
+  drift('D1g',t,34.3,49.9,3,-3,'');$('bwW').style.transform='scale(1.1)';
+  camPage(bwW,kf(t,[[34.3,{cx:707,cy:230,z:1.45}],[36.6,{cx:700,cy:236,z:1.55}],[37.3,{cx:680,cy:250,z:1.9}],[41.2,{cx:684,cy:256,z:1.94}],[41.8,{cx:720,cy:420,z:1.9}],[49.9,{cx:724,cy:428,z:1.98}]]));
+  showHL(WH.ex,t,37.5,41.5);showHL(WH.s1,t,41.6,50.1);showHL(WH.s2a,t,43.3,50.1);showHL(WH.s2b,t,43.3,50.1);
+  card('whenC',t,45.7,49.6);showHL(WCh,t,46.2,49.8);$('bwW').style.filter=`brightness(${lerp(1,.5,eio(prog(t,45.6,46.1))*(1-eio(prog(t,49.5,49.9))))})`;
+}
+/* ---------------- D2 : the personal file (docs table) ---------------- */
+const bwP=mkBrowser('bwP','code.claude.com/docs/en/memory','mem_where.jpg',720);
+const PH={ui:bwP.hl(359,543,125,26),pa:bwP.hl(525,545,132,44),pp:bwP.hl(667,543,130,66)};
+function sceneD2(t){
+  drift('D2g',t,49.9,57.0,-3,3,'scale(1.1)');
+  camPage(bwP,kf(t,[[49.9,{cx:707,cy:330,z:1.4}],[51.5,{cx:640,cy:580,z:2.0}],[57.0,{cx:648,cy:586,z:2.08}]]));
+  showHL(PH.ui,t,51.9,57.2);showHL(PH.pa,t,52.7,57.2);showHL(PH.pp,t,54.1,57.2);
+}
+/* ---------------- V : CLAUDE.md vs auto memory (docs), two visits ---------------- */
+const bwV=mkBrowser('bwV','code.claude.com/docs/en/memory','mem_vs.jpg',640);
+const VH={who:bwV.hl(359,318,697,34),pref:bwV.hl(735,468,312,70),l1:box(bwV,[848.2,582,190.5,20]),l2:box(bwV,[363.2,610,376.6,20]),ctx:box(bwV,[513.8,172,439.8,20]),k1:box(bwV,[957,172,82.9,20]),k2:box(bwV,[363.2,200,550.2,21]),h:bwV.hl(357,85,330,42)};
+const RC=mkCrop('remC','mem_rem.jpg',355,114,705,94,1.8),RCh=[RC.hl(363.2,124,590.6,20,3),RC.hl(817.8,152,170.2,20,3),RC.hl(363.2,180,64.6,20,3)];
+function sceneV(t){
+  const late=t>80;drift('Vg',t,late?83.0:57.0,late?97.3:74.2,late?-3:3,late?3:-3,'');$('bwV').style.transform='scale(1.1)';
+  camPage(bwV,kf(t,late?[[83.0,{cx:707,cy:200,z:1.5}],[84.5,{cx:700,cy:180,z:1.85}],[97.3,{cx:706,cy:186,z:1.95}]]:[[57.0,{cx:707,cy:330,z:1.4}],[58.6,{cx:707,cy:410,z:1.8}],[64.6,{cx:710,cy:420,z:1.85}],[65.3,{cx:707,cy:520,z:1.8}],[74.2,{cx:710,cy:526,z:1.86}]]));
+  showHL(VH.who,t,58.9,62.2);showHL(VH.pref,t,62.3,67.4);showHL(VH.l1,t,65.2,67.6);showHL(VH.l2,t,65.2,67.6);
+  $('bwV').style.filter=`brightness(${late?1:lerp(1,.5,eio(prog(t,67.5,68.0))*(1-eio(prog(t,73.8,74.2))))})`;
+  if(!late){card('remC',t,67.6,73.9);showHL(RCh[0],t,68.3,74.0);showHL(RCh[1],t,72.8,74.0);showHL(RCh[2],t,72.8,74.0)}else $('remC').style.opacity=0;
+  showHL(VH.h,t,83.4,86.9);showHL(VH.ctx,t,87.4,97.5);showHL(VH.k1,t,91.5,97.5);showHL(VH.k2,t,91.5,97.5);
+}
+/* ---------------- H : chapter 7 card ---------------- */
+const RAIL=mkRail($('grail'),8);
+function sceneH(t){
+  const g=$('Hg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,97.3,END)))}px) rotateX(${2+Math.sin(t*.4)*.4}deg) rotateY(${lerp(4,-3,prog(t,97.3,END))+Math.sin(t*.5)*.4}deg)`;
+  RAIL.forEach((e,i)=>{const u=eo(prog(t,97.35+i*.03,97.6+i*.03));e.style.opacity=u;const d1=eo(prog(t,97.4,97.7)),d2=eo(prog(t,97.6,97.9));
+    e.style.background=i<5?'#8cc084':(i===5?`rgb(${lerp(217,140,d1)},${lerp(119,192,d1)},${lerp(87,132,d1)})`:(i===6?`rgb(${lerp(58,217,d2)},${lerp(56,119,d2)},${lerp(51,87,d2)})`:'#3a3833'))});
+  const bi=eo(prog(t,97.32,97.6));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  $('gtxt').textContent=typed('Chapter 7',t,97.68,98.3)+typed(': The pro toolkit',t,98.5,99.4);
+  $('gcar').style.opacity=blink(t,(t>97.6&&t<98.35)||(t>98.45&&t<99.45));
+  const si=eo(prog(t,99.8,100.2));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+/* ---------------- master ---------------- */
+const SC=[['A',[[0,7.6]],sceneA],['T',[[7.6,26.4],[26.4,34.3],[74.2,83.0]],sceneT],['D1',[[34.3,49.9]],sceneD1],['D2',[[49.9,57.0]],sceneD2],['V',[[57.0,74.2],[83.0,97.3]],sceneV],['H',[[97.3,END+.01]],sceneH]];
+const CUTS=[7.6,26.4,34.3,49.9,57.0,74.2,83.0,97.3];
+window.setTime=async function(t){
+  for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);if(id==='T'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS,.22,.24),prog(t,END-.3,END));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','500 40px Newsreader','400 40px Newsreader'].map(f=>document.fonts.load(f)))).then(()=>preloadAll()).then(()=>{
+  $('T').style.display='block';$('T').style.visibility='hidden';RT=mkRealTerm($('rhost'),CASTS.ui_mem,23);return true});
+</script>
+</body></html>

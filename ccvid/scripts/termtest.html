@@ -1,0 +1,27 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<style>
+@font-face{font-family:JBM;font-weight:400;src:url('../assets/node_modules/jetbrains-mono/fonts/webfonts/JetBrainsMono-Regular.woff2') format('woff2')}
+@font-face{font-family:JBM;font-weight:700;src:url('../assets/node_modules/jetbrains-mono/fonts/webfonts/JetBrainsMono-Bold.woff2') format('woff2')}
+html,body{margin:0;background:#1c1b19;width:1920px;height:1080px;overflow:hidden}
+#win{position:absolute;left:230px;top:110px;width:1460px;border-radius:18px;background:#141413;border:1px solid #3a3835;overflow:hidden}
+#bar{height:54px;background:#201f1d;border-bottom:1px solid #2c2b28}
+#host{padding:22px 36px 26px}
+.xterm .xterm-viewport{background:transparent !important;overflow:hidden !important}
+</style></head><body>
+<div id="win"><div id="bar"></div><div id="host"></div></div>
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script>
+const b64=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+window.ready=(async()=>{
+  await Promise.all(['400 24px JBM','700 24px JBM'].map(f=>document.fonts.load(f)));
+  const c=CASTS[new URLSearchParams(location.search).get('c')||'first2'];
+  const term=new Terminal({cols:c.cols,rows:c.rows,fontFamily:'JBM, monospace',fontSize:23,lineHeight:1,letterSpacing:0,scrollback:0,cursorBlink:false,cursorInactiveStyle:'block',allowProposedApi:true,
+    theme:{background:'#141413',foreground:'#e9e6dc',cursor:'#e9e6dc',cursorAccent:'#141413',black:'#262624',red:'#e06c5f',green:'#8fc27d',yellow:'#e5c07b',blue:'#7aa2d6',magenta:'#c58fd0',cyan:'#6fc1c7',white:'#d9d5c9',brightBlack:'#77736a',brightRed:'#ee8577',brightGreen:'#a5d394',brightYellow:'#f0d493',brightBlue:'#95b8e6',brightMagenta:'#d6a8e0',brightCyan:'#8ed6db',brightWhite:'#faf9f5'}});
+  term.open(document.getElementById('host'));
+  let idx=0;
+  window.seek=t=>new Promise(res=>{let j=idx;const parts=[];while(j<c.events.length&&c.events[j][0]<=t){parts.push(b64(c.events[j][1]));j++}
+    if(j===idx)return res(true);idx=j;let n=0;const tot=parts.reduce((a,p)=>a+p.length,0),buf=new Uint8Array(tot);for(const p of parts){buf.set(p,n);n+=p.length}term.write(buf,()=>res(true))});
+  return true})();
+</script></body></html>

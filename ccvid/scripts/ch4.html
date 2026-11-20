@@ -1,0 +1,169 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+.strip{position:absolute;width:1440px;height:264px;border-radius:16px;overflow:hidden;border:1px solid #4a4741;box-shadow:0 50px 120px rgba(0,0,0,.6);background:#191916}
+.strip img{position:absolute;left:0;top:0;width:1440px;height:264px}
+#ctx{position:absolute;left:660px;top:150px;width:600px;height:690px;border:2px solid #4a4741;border-radius:26px;background:#151413;box-shadow:0 50px 120px rgba(0,0,0,.6);overflow:hidden}
+#ctxl{position:absolute;left:660px;top:98px;width:600px;font:500 24px JBM,monospace;color:#8a857a;display:flex;justify-content:space-between}
+.chip{position:absolute;left:22px;right:22px;border-radius:14px;background:#2b2a27;border:1px solid #4a4741;font:500 26px JBM,monospace;color:#e9e6dc;display:flex;align-items:center;padding:0 24px;box-sizing:border-box}
+.chip i{font-style:normal;color:#8a857a;margin-left:auto;font-size:21px}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<div class="scene" id="A"><div class="grp" id="Ag"><div class="bw" id="bwA" style="left:239px;top:108px"></div></div></div>
+<div class="scene" id="P"><div class="grp" id="Pg"><div class="bw" id="bwP" style="left:239px;top:108px"></div></div></div>
+
+<!-- T : real Claude Code — the @ file picker; later the /plan command -->
+<div class="scene" id="T"><div class="grp" id="Tg"><div id="Ti" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="twin" id="rwin" style="left:257px;top:34px;width:1406px;height:1014px"><div class="bar"></div>
+    <div style="position:relative;margin:26px 40px"><div id="rhost"></div><div class="rhl" id="th1"></div></div>
+  </div>
+</div></div></div>
+
+<div class="scene" id="D"><div class="grp" id="Dg"><div class="bw" id="bwC" style="left:239px;top:108px"></div></div></div>
+
+<!-- S : the mode line going to plan mode (frames from the official docs clip) -->
+<div class="scene" id="S"><div class="grp" id="Sg">
+  <div class="strip" id="stripS" style="left:240px;top:290px"><img id="ss0" src="../real/mode_auto.png"><img id="ss1" src="../real/mode_manual.png"><img id="ss2" src="../real/mode_accept.png"><img id="ss3" src="../real/mode_plan.png"><div class="hl" id="ssHL" style="left:66px;top:164px;width:780px;height:68px"></div></div>
+  <div class="key c" id="sS" style="left:1160px;top:610px;width:270px;height:124px;font-size:40px">shift ⇧</div>
+  <div class="key c" id="sT" style="left:1450px;top:610px;width:230px;height:124px;font-size:40px">tab ⇥</div>
+</div></div>
+
+<!-- F : what plan mode does, and how you approve (real docs) -->
+<div class="scene" id="F"><div class="grp" id="Fg">
+  <div id="pl1" style="left:361px;top:150px"></div><div id="pl2" style="left:361px;top:308px"></div>
+</div></div>
+
+<!-- H1 : everything lands in one place -->
+<div class="scene" id="H1"><div class="grp" id="H1g">
+  <div id="ctxl"><span>the conversation</span><span id="ctxp"></span></div>
+  <div id="ctx"></div>
+</div></div>
+
+<div class="scene" id="H"><div class="grp" id="Hg">
+  <div class="ibox" id="gbox" style="position:absolute;left:390px;top:396px;width:1140px;height:148px;padding:0 46px;font-size:58px;font-weight:500;border-radius:22px;border-width:2px"><span class="gt">&gt;</span><span id="gtxt"></span><span class="caret" id="gcar"></span></div>
+  <div class="chsub" id="gsub" style="top:592px">What it remembers, what it forgets, and when to start fresh.</div>
+  <div class="rail" id="grail" style="top:676px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=425.4, END=116.1;
+const cam=(id,c)=>{$(id).style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`};
+const drift=(id,t,a,b,r0,r1,extra='')=>{const g=$(id);g.style.transformOrigin='960px 540px';g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(r0,r1,prog(t,a,b))+Math.sin(t*.33)*.45}deg) ${extra}`};
+const box=(bw,r,pad=4)=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad);
+/* ---------------- A : what Claude can't see ---------------- */
+const bwA=mkBrowser('bwA','code.claude.com/docs/en/best-practices','bp_see.jpg',640);
+const AH={h:bwA.hl(357,85,338,42),r:box(bwA,[363.2,238,343.4,20]),f:box(bwA,[530,294,315.4,20]),c:box(bwA,[363.2,370,462.5,20]),b1:box(bwA,[395.2,418,296.7,20]),b2:box(bwA,[395.2,454,357.5,20]),b3:box(bwA,[395.2,490,396.7,20])};
+function sceneA(t){
+  drift('Ag',t,0,13.1,3,-3,'scale(1.1)');
+  camPage(bwA,kf(t,[[0,{cx:707,cy:250,z:1.35}],[4.4,{cx:700,cy:262,z:1.42}],[5.2,{cx:690,cy:160,z:1.8}],[7.2,{cx:692,cy:170,z:1.84}],[7.9,{cx:690,cy:285,z:1.85}],[10.0,{cx:692,cy:300,z:1.88}],[10.7,{cx:680,cy:430,z:1.85}],[13.1,{cx:684,cy:440,z:1.92}]]));
+  showHL(AH.h,t,5.3,7.4);showHL(AH.r,t,7.6,10.3);showHL(AH.f,t,8.5,10.3);showHL(AH.c,t,10.5,13.3);showHL(AH.b1,t,11.2,13.3);showHL(AH.b2,t,11.55,13.3);showHL(AH.b3,t,11.9,13.3);
+}
+/* ---------------- P : the "write a specific prompt" part of the page, visited four times ---------------- */
+const bwP=mkBrowser('bwP','code.claude.com/docs/en/best-practices','bp_spec.jpg',1500);
+const PH={h:bwP.hl(357,86,300,38),v:bwP.hl(362,360,116,30),g:bwP.hl(522,360,494,50),n1:box(bwP,[464.9,164,573.8,20]),n2:box(bwP,[363.2,192,38.4,20]),
+  fi:box(bwP,[395.2,559,545.5,21]),im:box(bwP,[395.2,595,551.6,20]),s1:box(bwP,[735.2,839,231.6,20]),s2:box(bwP,[363.2,867,436.1,20]),
+  a1:box(bwP,[728,986,118.8,16],5),a2:box(bwP,[380.2,1010,483.6,16],5),a3:box(bwP,[380.2,1034,263,16],5),i1:box(bwP,[583.8,1426,246,16],5),i2:box(bwP,[380.2,1450,347.8,16],5)};
+const KP=[[13.1,{cx:707,cy:250,z:1.4}],[16.2,{cx:700,cy:262,z:1.46}],[17.0,{cx:690,cy:384,z:1.9}],[28.0,{cx:694,cy:388,z:1.96}],[28.9,{cx:700,cy:292,z:1.75}],[34.75,{cx:702,cy:300,z:1.8}],
+  [34.9,{cx:700,cy:300,z:1.8}],[35.9,{cx:680,cy:568,z:1.9}],[38.3,{cx:682,cy:574,z:1.94}],
+  [43.0,{cx:682,cy:584,z:1.94}],[47.1,{cx:686,cy:592,z:2.02}],
+  [69.3,{cx:700,cy:840,z:1.6}],[72.0,{cx:690,cy:852,z:1.8}],[76.0,{cx:692,cy:860,z:1.84}],[76.9,{cx:690,cy:1000,z:1.9}],[81.3,{cx:694,cy:1008,z:1.97}],
+  [98.3,{cx:700,cy:1300,z:1.6}],[99.7,{cx:690,cy:1400,z:1.85}],[104.1,{cx:694,cy:1404,z:1.92}]];
+function sceneP(t){
+  const r=t<60?[13.1,47.1,-3,3]:(t<90?[69.3,81.3,3,-3]:[98.3,104.1,-3,3]);drift('Pg',t,...r,'scale(1.1)');
+  const K=t<38.4?KP.slice(0,9):(t<60?KP.slice(9,11):(t<90?KP.slice(11,16):KP.slice(16)));camPage(bwP,kf(t,K));
+  showHL(PH.h,t,13.6,16.6);showHL(PH.v,t,17.84,28.3);showHL(PH.g,t,20.08,34.9);showHL(PH.n1,t,29.0,34.9);showHL(PH.n2,t,29.0,34.9);
+  showHL(PH.fi,t,36.5,38.5);showHL(PH.im,t,43.1,47.3);
+  showHL(PH.s1,t,72.5,76.4);showHL(PH.s2,t,72.5,76.4);showHL(PH.a1,t,77.94,81.5);showHL(PH.a2,t,78.3,81.5);showHL(PH.a3,t,78.6,81.5);
+  showHL(PH.i1,t,100.5,104.3);showHL(PH.i2,t,100.5,104.3);
+}
+/* ---------------- T : real terminal ---------------- */
+let RT=null;const MT=CASTS.ui_at.marks;
+const WT1=[[38.3,MT.type_at-.15],[38.5,MT.type_at],[39.3,MT.typed_at+.05],[39.85,MT.type_sty-.1],[39.95,MT.type_sty],[40.4,MT.typed_sty+.05],[40.5,MT.key_tabacc-.02],[40.7,MT.key_tabacc+.35],[41.0,MT.type_rest-.03],[41.05,MT.type_rest],[42.7,MT.typed_rest+.05],[43.0,MT.typed_rest+.6]];
+const WT2=[[86.8,MT.type_plan-.45],[87.75,MT.type_plan],[88.45,MT.typed_plan+.05],[89.3,MT.typed_plan+1.9]];
+async function sceneT(t){
+  const late=t>60;drift('Tg',t,late?86.8:38.3,late?89.3:43.0,-2,2);
+  cam('Ti',kf(t,late?[[86.8,{cx:800,cy:840,z:1.62}],[89.3,{cx:812,cy:850,z:1.7}]]:[[38.3,{cx:800,cy:830,z:1.6}],[43.0,{cx:812,cy:842,z:1.68}]]));
+  await RT.seek(warpT(t,late?WT2:WT1));
+  $('rhost').classList.toggle('coff',false);
+  const cl=RT.cell(),h=$('th1');let f=null;
+  if(!late&&t>40.55){f=RT.find('@style.css');if(f){h.style.left=(f.col*cl.w-8)+'px';h.style.top=(f.row*cl.h-5)+'px';h.style.width=(10*cl.w+16)+'px';h.style.height=(cl.h+10)+'px'}}
+  if(late&&t>88.5){f=RT.find('Turn on plan mode');if(f){h.style.left=(2*cl.w)+'px';h.style.top=(f.row*cl.h-5)+'px';h.style.width=((f.col+34)*cl.w)+'px';h.style.height=(cl.h+10)+'px'}}
+  if(f){if(late)showHL(h,t,88.55,89.5);else showHL(h,t,40.6,41.4)}else h.style.opacity=0;
+}
+/* ---------------- D : give it a check to run ---------------- */
+const bwC=mkBrowser('bwC','code.claude.com/docs/en/best-practices','bp_check.jpg',1460);
+const DH={h:bwC.hl(357,85,330,42),s:box(bwC,[363.2,144,301.5,20]),pf:box(bwC,[412.2,366,405.1,18]),c1:bwC.hl(371,489,104,30),c2:bwC.hl(371,525,166,30),c3:bwC.hl(371,561,86,30),c5:bwC.hl(371,633,350,30),
+  run:box(bwC,[512.4,841,475.1,16],6),e1:box(bwC,[564.5,1302,463.4,20]),e2:box(bwC,[363.2,1330,117.7,20])};
+function sceneD(t){
+  drift('Dg',t,47.1,69.3,3,-3,'scale(1.1)');
+  camPage(bwC,kf(t,[[47.1,{cx:707,cy:240,z:1.4}],[50.6,{cx:700,cy:250,z:1.46}],[51.2,{cx:680,cy:180,z:1.85}],[53.1,{cx:682,cy:190,z:1.88}],[53.8,{cx:690,cy:392,z:1.85}],[55.8,{cx:692,cy:400,z:1.88}],[56.3,{cx:640,cy:570,z:1.9}],[60.5,{cx:644,cy:580,z:1.95}],[61.3,{cx:740,cy:848,z:1.9}],[64.9,{cx:744,cy:852,z:1.95}],[65.6,{cx:707,cy:1316,z:1.85}],[69.3,{cx:710,cy:1322,z:1.92}]]));
+  showHL(DH.h,t,49.44,51.3);showHL(DH.s,t,51.3,53.7);showHL(DH.pf,t,53.9,56.2);showHL(DH.c1,t,56.3,60.9);showHL(DH.c2,t,57.0,60.9);showHL(DH.c3,t,57.72,60.9);showHL(DH.c5,t,58.7,60.9);
+  showHL(DH.run,t,61.7,65.3);showHL(DH.e1,t,65.7,69.5);showHL(DH.e2,t,65.7,69.5);
+}
+/* ---------------- S : to plan mode ---------------- */
+function sceneS(t){
+  drift('Sg',t,81.3,86.8,-3,3,`translateZ(${lerp(-30,50,prog(t,81.3,86.8))}px)`);
+  let m=0;for(const [at,k] of [[84.52,1],[85.12,2],[85.72,3]])if(t>=at)m=k;for(let i=0;i<4;i++)$('ss'+i).style.opacity=i===m?1:0;
+  const ka=eo(prog(t,83.6,84.0));$('sS').style.opacity=ka;$('sT').style.opacity=ka;
+  let ps=null;for(const p of [[84.3,84.5,84.85],[84.95,85.1,85.45],[85.55,85.7,86.1]])if(t>=p[0]-.04&&t<p[2]+.1)ps=p;
+  if(ps){pressKey($('sS'),t,ps[0],ps[2]);pressKey($('sT'),t,ps[1],ps[2])}else{pressKey($('sS'),t,-9,-8);pressKey($('sT'),t,-9,-8)}
+  showHL($('ssHL'),t,85.8,87);
+}
+/* ---------------- F : plan mode in the docs' words ---------------- */
+const P1=mkCrop('pl1','planp.jpg',355,134,705,68,1.7),P2=mkCrop('pl2','plano.jpg',355,126,705,302,1.7);
+const FH={p2a:P1.hl(957,144,53.6,20,3),p2b:P1.hl(363.2,172,687.2,20,3),o1:P2.hl(395.2,212,179.5,20,3),o2:P2.hl(395.2,360,214.3,20,3),o3:P2.hl(395.2,396,137.3,20,3)};
+function sceneF(t){
+  drift('Fg',t,89.3,98.3,3,-3,`translateZ(${lerp(-40,30,eo(prog(t,89.3,98.3)))}px)`);
+  const a=$('pl1'),b=$('pl2'),u=eback(prog(t,92.2,92.7));
+  b.style.opacity=prog(t,92.2,92.4);b.style.transform=`translateZ(20px) translateY(${(1-eo(prog(t,92.2,92.7)))*70}px) scale(${lerp(.95,1,u)})`;
+  a.style.transform=`translateY(${lerp(210,0,eio(prog(t,91.9,92.6)))}px) scale(${lerp(1.12,1,eio(prog(t,91.9,92.6)))})`;
+  showHL(FH.p2a,t,89.5,98.5);showHL(FH.p2b,t,89.5,98.5);showHL(FH.o1,t,92.75,98.5);showHL(FH.o2,t,93.0,98.5);showHL(FH.o3,t,93.55,98.5);
+}
+/* ---------------- H1 : it all lands in the conversation ---------------- */
+const CH=[['your prompt','',60],['@style.css','file',80],['screenshot.png','image',96],['npm test','output',116],['the plan','',80],['your corrections','',60],['more files it read','',96]];
+(function(){const c=$('ctx');CH.forEach(([a,b,h],i)=>{const d=document.createElement('div');d.className='chip';d.id='chip'+i;d.style.height=h+'px';d.innerHTML=`${a}<i>${b}</i>`;c.appendChild(d)})})();
+function sceneH1(t){
+  drift('H1g',t,104.1,109.8,-3,3,`translateZ(${lerp(-40,50,prog(t,104.1,109.8))}px) scale(1.16)`);
+  let y=690-14,used=0;CH.forEach(([a,b,h],i)=>{const at=104.55+i*.52,u=eo(prog(t,at,at+.34)),e=$('chip'+i);y-=h;e.style.top=(y-(1-u)*120)+'px';e.style.opacity=prog(t,at,at+.12);y-=10;used+=(h+10)*prog(t,at,at+.34)});
+  $('ctxp').textContent='';
+  const w=eo(prog(t,107.9,108.3));$('ctx').style.borderColor=`rgb(${lerp(74,217,w)},${lerp(71,119,w)},${lerp(65,87,w)})`;$('ctx').style.boxShadow=`0 50px 120px rgba(0,0,0,.6),0 0 0 ${6*w}px rgba(217,119,87,.18)`;
+}
+/* ---------------- H : chapter 5 card ---------------- */
+const RAIL=mkRail($('grail'),8);
+function sceneH(t){
+  const g=$('Hg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,109.8,END)))}px) rotateX(${2+Math.sin(t*.4)*.4}deg) rotateY(${lerp(4,-3,prog(t,109.8,END))+Math.sin(t*.5)*.4}deg)`;
+  RAIL.forEach((e,i)=>{const u=eo(prog(t,109.85+i*.03,110.1+i*.03));e.style.opacity=u;const d1=eo(prog(t,109.95,110.25)),d2=eo(prog(t,110.2,110.5));
+    e.style.background=i<3?'#8cc084':(i===3?`rgb(${lerp(217,140,d1)},${lerp(119,192,d1)},${lerp(87,132,d1)})`:(i===4?`rgb(${lerp(58,217,d2)},${lerp(56,119,d2)},${lerp(51,87,d2)})`:'#3a3833'))});
+  const bi=eo(prog(t,109.85,110.2));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  $('gtxt').textContent=typed('Chapter 5',t,110.26,110.95)+typed(': Context',t,111.6,112.3);
+  $('gcar').style.opacity=blink(t,(t>110.2&&t<111.0)||(t>111.55&&t<112.35));
+  const si=eo(prog(t,112.7,113.1));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+/* ---------------- master ---------------- */
+const SC=[['A',[[0,13.1]],sceneA],['P',[[13.1,38.3],[43.0,47.1],[69.3,81.3],[98.3,104.1]],sceneP],['T',[[38.3,43.0],[86.8,89.3]],sceneT],['D',[[47.1,69.3]],sceneD],['S',[[81.3,86.8]],sceneS],['F',[[89.3,98.3]],sceneF],['H1',[[104.1,109.8]],sceneH1],['H',[[109.8,END+.01]],sceneH]];
+const CUTS=[13.1,38.3,43.0,47.1,69.3,81.3,86.8,89.3,98.3,104.1,109.8];
+window.setTime=async function(t){
+  for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);if(id==='T'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS,.22,.24),prog(t,END-.3,END));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','500 26px JBM','500 40px Newsreader','400 40px Newsreader','500 44px Inter'].map(f=>document.fonts.load(f)))).then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))).then(()=>preloadAll()).then(()=>{
+  $('T').style.display='block';$('T').style.visibility='hidden';RT=mkRealTerm($('rhost'),CASTS.ui_at,23);return true});
+</script>
+</body></html>

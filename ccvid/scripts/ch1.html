@@ -1,0 +1,218 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+.col{position:absolute;font:500 40px var(--serif);color:var(--mut)}
+.twin{position:absolute;background:#141413;border:1px solid #4a4741;border-radius:16px;overflow:hidden;box-shadow:0 50px 120px rgba(0,0,0,.6)}
+.twin .bar{height:50px;background:#201f1d;border-bottom:1px solid #2c2a27}
+.tbody{padding:26px 40px}
+#note{position:absolute;left:240px;top:430px;width:1440px;height:200px;border-radius:20px;border:1px solid #d9d5c9;box-shadow:0 50px 120px rgba(0,0,0,.65);background-image:url('../real/quick.jpg');background-size:2880px auto;background-position:-694px -2376px;background-repeat:no-repeat;background-color:#faf9f5}
+#timer{position:absolute;right:24px;top:9px;font:500 25px JBM,monospace;color:#8a857a}
+#cterm .tline{font-size:36px;height:50px;line-height:50px}
+#cterm .caret{height:42px !important;width:21px !important}
+#rhl{position:absolute;border:2.5px solid #d97757;border-radius:9px;box-shadow:0 0 0 5px rgba(217,119,87,.17);opacity:0}
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+#rok{position:absolute;width:46px;height:46px;border-radius:50%;background:#8cc084;display:flex;align-items:center;justify-content:center;transform:scale(0)}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<!-- A : what you need (real docs page, real pricing page) -->
+<div class="scene" id="A"><div class="grp" id="Ag">
+  <div class="bw" id="bw1" style="left:239px;top:108px"></div>
+  <div class="bw" id="bw2" style="left:239px;top:108px"></div>
+</div></div>
+
+<!-- B : open a terminal -->
+<div class="scene" id="B"><div class="grp" id="Bg">
+  <div id="Bcols" style="position:absolute;inset:0">
+    <div class="col" id="bl1" style="left:300px;top:196px">On a Mac</div>
+    <div class="key" id="k1" style="left:300px;top:290px;width:156px"><span class="g">⌘</span><span>command</span></div>
+    <div class="key" id="k2" style="left:476px;top:290px;width:380px"></div>
+    <div class="spot" id="spot" style="left:258px;top:482px;width:640px;height:84px"><svg width="30" height="30" viewBox="0 0 24 24" style="margin-right:16px;flex:none"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="#aaa598" stroke-width="2.2"/><path d="M15.5 15.5L21 21" stroke="#aaa598" stroke-width="2.2" stroke-linecap="round"/></svg><span id="spq"></span><span class="caret" id="spc" style="width:2px;height:38px"></span></div>
+    <div class="spot" id="spr" style="left:258px;top:578px;width:640px;height:76px;font-size:28px"><span style="width:44px;height:44px;border-radius:10px;background:#141413;border:1px solid #4f4b45;display:flex;align-items:center;justify-content:center;font:700 17px JBM,monospace;color:#e9e6dc;margin-right:18px">&gt;_</span>Terminal<span style="margin-left:auto;font-size:22px;color:#8a857a">Application</span></div>
+    <div class="col" id="bl2" style="left:1110px;top:196px">On Windows</div>
+    <div class="key" id="k3" style="left:1110px;top:290px;width:156px"><span>Win</span></div>
+    <div class="key c" id="k4" style="left:1286px;top:290px;width:130px">X</div>
+    <div class="menu" id="menu" style="left:1090px;top:476px;width:440px"><div class="mi">Device Manager</div><div class="mi">Disk Management</div><div class="mi" id="mips">Windows PowerShell</div><div class="mi">Task Manager</div><div class="mi">Settings</div></div>
+  </div>
+  <div class="twin" id="bterm" style="left:360px;top:270px;width:1200px;height:520px"><div class="bar"></div><div class="tbody">
+    <div class="tline"><span>~ $ </span><span id="bt1"></span><span class="caret" id="btc1" style="height:26px;width:13px"></span></div>
+    <div class="tline" id="bt2">hello</div>
+    <div class="tline" id="bt3"><span>~ $ </span><span class="caret" id="btc2" style="height:26px;width:13px"></span></div>
+  </div></div>
+</div></div>
+
+<!-- C : install (real docs page, then the terminal, then the real docs note) -->
+<div class="scene" id="C"><div class="grp" id="Cg">
+  <div class="bw" id="bw3" style="left:239px;top:108px"></div>
+  <div class="twin" id="cterm" style="left:257px;top:240px;width:1406px;height:560px"><div class="bar"><span id="timer"></span></div><div class="tbody">
+    <div class="tline"><span>~ $ </span><span id="ct1"></span><span class="caret" id="ctc1" style="height:26px;width:13px"></span></div>
+    <div class="tline" id="ct2"><span class="caret" id="ctc2" style="height:26px;width:13px"></span></div>
+    <div class="tline" id="ct3">Claude Code successfully installed!</div>
+    <div class="tline" id="ct4"><span>~ $ </span><span class="caret" id="ctc4" style="height:26px;width:13px"></span></div>
+  </div></div>
+  <div id="note"><div class="hl" id="nhl" style="left:86px;top:66px;width:1268px;height:68px"></div></div>
+</div></div>
+
+<!-- D : the real thing — recorded session replayed in a terminal emulator -->
+<div class="scene" id="D"><div class="grp" id="Dg"><div id="Di" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="twin" id="rwin" style="left:257px;top:94px;width:1406px;height:894px"><div class="bar"></div>
+    <div style="position:relative;margin:26px 40px"><div id="rhost"></div><div id="rhl"></div><div id="rok"></div></div>
+  </div>
+</div></div></div>
+
+<!-- F : other places it runs (real product page) -->
+<div class="scene" id="F"><div class="grp" id="Fg">
+  <div class="bw" id="bw4" style="left:239px;top:108px"></div>
+</div></div>
+
+<!-- G : chapter 2 card -->
+<div class="scene" id="G"><div class="grp" id="Gg">
+  <div class="ibox" id="gbox" style="position:absolute;left:390px;top:396px;width:1140px;height:148px;padding:0 46px;font-size:58px;font-weight:500;border-radius:22px;border-width:2px"><span class="gt">&gt;</span><span id="gtxt"></span><span class="caret" id="gcar"></span></div>
+  <div class="chsub" id="gsub" style="top:592px">It reads, it acts, it checks its own work.</div>
+  <div class="rail" id="grail" style="top:676px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=58.2;                      // where this chapter starts in the whole video
+/* ---------------- A ---------------- */
+const bw1=mkBrowser('bw1','code.claude.com/docs/en/setup','setup.jpg',760);
+const bw2=mkBrowser('bw2','claude.com/pricing','pricing.jpg',1500);
+const A1={mac:bw1.hl(416,488,122,32),win:bw1.hl(416,524,352,32),lin:bw1.hl(416,560,168,104)};
+const A2={cc:bw2.hl(424,678,268,34),freeDim:bw2.hl(64,26,309,884,'dimr'),pro:bw2.hl(398,26,309,884),desc:bw2.hl(424,270,262,58),p17:bw2.hl(424,231,66,36),
+  max:bw2.hl(732,26,309,884),ultra:bw2.hl(1066,26,309,884),u5:bw2.hl(758,478,262,54),u10:bw2.hl(1092,510,240,32)};
+A2.freeDim.style.borderRadius='26px';A2.pro.style.borderRadius=A2.max.style.borderRadius=A2.ultra.style.borderRadius='26px';
+const KA1=[[0,{cx:720,cy:420,z:1.22}],[3.4,{cx:700,cy:500,z:1.42}],[4.6,{cx:640,cy:560,z:1.9}],[8.6,{cx:640,cy:575,z:2.0}]];
+const KA2=[[8.2,{cx:720,cy:405,z:1.0}],[10.1,{cx:720,cy:420,z:1.04}],[10.9,{cx:560,cy:690,z:1.75}],[12.45,{cx:560,cy:700,z:1.8}],[13.2,{cx:553,cy:250,z:1.9}],[17.85,{cx:553,cy:262,z:1.98}],[18.6,{cx:1054,cy:330,z:1.55}],[22.0,{cx:1054,cy:345,z:1.6}],[23.0,{cx:900,cy:380,z:1.3}]];
+function sceneA(t){
+  const g=$('Ag');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(3.5,-2.5,prog(t,0,23))+Math.sin(t*.33)*.5}deg) scale(1.1)`;
+  const sw=eio(prog(t,8.0,8.65));
+  bw1.root.style.transform=`translateX(${-sw*2000}px)`;bw1.root.style.display=sw<1?'block':'none';
+  bw2.root.style.transform=`translateX(${(1-sw)*2000}px)`;bw2.root.style.display=sw>0?'block':'none';
+  camPage(bw1,kf(t,KA1));camPage(bw2,kf(t,KA2));
+  showHL(A1.mac,t,5.68,8.4);showHL(A1.win,t,6.64,8.4);showHL(A1.lin,t,7.44,8.4);
+  showHL(A2.cc,t,11.0,12.5);A2.freeDim.style.opacity=eo(prog(t,11.55,11.9))*(1-prog(t,12.4,12.7));
+  showHL(A2.pro,t,12.7,14.3);showHL(A2.desc,t,14.55,17.8);showHL(A2.p17,t,15.9,17.8);
+  showHL(A2.max,t,18.24,19.6);showHL(A2.ultra,t,18.8,19.6);showHL(A2.u5,t,19.8,22.3);showHL(A2.u10,t,19.95,22.3);
+}
+/* ---------------- B ---------------- */
+function sceneB(t){
+  const g=$('Bg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${2+Math.sin(t*.4)*.3}deg) rotateY(${lerp(-3,3,prog(t,23,37))+Math.sin(t*.35)*.5}deg) translateZ(${lerp(-60,30,prog(t,23,37))}px)`;
+  const out=eio(prog(t,32.95,33.45));$('Bcols').style.opacity=1-out;$('Bcols').style.transform=`translate(66px,${78-out*40}px) scale(${lerp(1.25,1.1,out)})`;$('Bcols').style.transformOrigin='894px 430px';
+  const a1=eo(prog(t,23.3,23.8)),a2=eo(prog(t,23.5,24.0));
+  const dimMac=lerp(1,.4,eio(prog(t,29.0,29.5))),dimWin=lerp(.4,1,eio(prog(t,29.0,29.5)));
+  for(const id of ['bl1','k1','k2'])$(id).style.opacity=a1*dimMac;
+  for(const id of ['bl2','k3','k4'])$(id).style.opacity=a2*dimWin;
+  pressKey($('k1'),t,25.84,27.2);pressKey($('k2'),t,26.4,27.2);pressKey($('k3'),t,30.48,31.55);pressKey($('k4'),t,31.2,31.55);
+  const sp=eback(prog(t,26.95,27.3));$('spot').style.opacity=prog(t,26.95,27.1)*dimMac;$('spot').style.transform=`scale(${lerp(.92,1,sp)})`;
+  $('spq').textContent=typed('Terminal',t,27.44,28.05);$('spc').style.opacity=blink(t,t>27.4&&t<28.1);
+  const sr=eo(prog(t,28.05,28.3));$('spr').style.opacity=sr*dimMac;$('spr').style.transform=`translateY(${(1-sr)*-14}px)`;
+  const en=prog(t,28.46,28.54)*(1-prog(t,28.54,28.95));$('spr').style.borderColor=`rgba(${lerp(79,217,en)},${lerp(75,119,en)},${lerp(69,87,en)},1)`;$('spr').style.background=en>.02?`rgba(${lerp(43,70,en)},${lerp(42,46,en)},${lerp(39,38,en)},1)`:'#2b2a27';
+  const mn=eback(prog(t,31.4,31.75));$('menu').style.opacity=prog(t,31.4,31.55);$('menu').style.transform=`scale(${lerp(.92,1,mn)})`;$('menu').style.transformOrigin='0 0';
+  const ps=eo(prog(t,32.16,32.4));$('mips').style.background=`rgba(217,119,87,${ps})`;$('mips').style.color=ps>.5?'#191817':'#ddd9cd';
+  const tw=eback(prog(t,33.1,33.6));$('bterm').style.opacity=prog(t,33.1,33.3);$('bterm').style.transform=`translateY(${(1-eo(prog(t,33.1,33.6)))*70}px) scale(${lerp(1.18,1.3,tw)})`;
+  $('bt1').textContent=typed('echo hello',t,34.64,35.4);const ent=t>=35.52;
+  $('btc1').style.display=ent?'none':'inline-block';$('btc1').style.opacity=blink(t,t>34.6&&t<35.45);
+  $('bt2').style.visibility=t>=35.62?'visible':'hidden';$('bt3').style.visibility=t>=35.7?'visible':'hidden';$('btc2').style.opacity=blink(t,false);
+}
+/* ---------------- C ---------------- */
+const bw3=mkBrowser('bw3','code.claude.com/docs/en/quickstart','quick.jpg',1900);
+const C1={sh:bw3.hl(357,330,700,65),ps:bw3.hl(357,540,700,65)};
+const cur=document.createElement('div');cur.className='mcur';cur.innerHTML='<svg width="26" height="26" viewBox="0 0 24 24"><path d="M4 2l15 9.5-6.6 1.4 3.8 7.2-2.7 1.4-3.8-7.3L5 19z" fill="#1a1915" stroke="#faf9f5" stroke-width="1.6" stroke-linejoin="round"/></svg>';bw3.page.appendChild(cur);
+const rip=document.createElement('div');rip.className='rip';rip.style.left='990px';rip.style.top='362px';bw3.page.appendChild(rip);
+const KC=[[37.0,{cx:707,cy:405,z:1.12}],[38.7,{cx:707,cy:380,z:1.22}],[39.5,{cx:707,cy:362,z:1.95}],[41.7,{cx:707,cy:366,z:2.0}],[42.6,{cx:707,cy:545,z:2.0}],[45.3,{cx:707,cy:552,z:2.05}]];
+const CMD='curl -fsSL https://claude.ai/install.sh | bash';
+function sceneC(t){
+  const g=$('Cg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(-3,3,prog(t,37,60.5))+Math.sin(t*.33)*.5}deg)`;
+  const sw=eio(prog(t,45.0,45.6));
+  bw3.root.style.transform=`translateX(${-sw*2000}px) scale(1.1)`;bw3.root.style.display=sw<1?'block':'none';
+  camPage(bw3,kf(t,KC));showHL(C1.sh,t,39.9,42.3);showHL(C1.ps,t,43.9,45.2);
+  const cp=kf(t,[[39.3,{x:880,y:470}],[40.45,{x:984,y:358}],[41.6,{x:984,y:358}],[42.5,{x:1010,y:430}]]);cur.style.left=cp.x+'px';cur.style.top=cp.y+'px';cur.style.opacity=prog(t,39.2,39.5)*(1-prog(t,42.2,42.6));
+  const ck=prog(t,40.6,41.05);rip.style.opacity=ck>0&&ck<1?1-ck:0;rip.style.transform=`scale(${lerp(.4,1.5,eo(ck))})`;cur.style.transform=`scale(${1-.14*prog(t,40.55,40.62)*(1-prog(t,40.62,40.8))})`;
+  // terminal: paste, Enter, wait, done
+  const ct=$('cterm');ct.style.display=sw>0?'block':'none';
+  const nt=eio(prog(t,56.75,57.25));
+  ct.style.transform=`translateX(${(1-sw)*2000}px) translateZ(${-nt*160}px)`;ct.style.filter=nt>0?`brightness(${lerp(1,.45,nt)})`:'none';
+  $('ct1').textContent=t>=45.95?CMD:'';const run=t>=47.42;
+  $('ctc1').style.display=run?'none':'inline-block';$('ctc1').style.opacity=blink(t,t>45.9&&t<46.6);
+  const done=t>=54.3;
+  $('ct2').style.display=(run&&!done)?'block':'none';$('ctc2').style.opacity=blink(t,false);
+  $('ct3').style.display=done?'block':'none';$('ct4').style.display=t>=54.6?'block':'none';$('ctc4').style.opacity=blink(t,false);
+  const el=run?Math.floor(lerp(0,41,prog(t,47.42,54.3))):0;$('timer').textContent=run?('00:'+String(el).padStart(2,'0')):'';$('timer').style.color=done?'#8cc084':'#8a857a';
+  // the real docs note about updates
+  const n=$('note'),nu=eback(prog(t,56.9,57.4));n.style.opacity=prog(t,56.9,57.1);n.style.transform=`translateZ(60px) translateY(${(1-eo(prog(t,56.9,57.4)))*60}px) scale(${lerp(.94,1,nu)+(t-56.9)*.004})`;
+  showHL($('nhl'),t,58.76,60.6);
+}
+/* ---------------- D ---------------- */
+let RT=null,RC=null;
+const KD=[[60.5,{cx:640,cy:236,z:1.85}],[66.8,{cx:650,cy:244,z:1.9}],[67.4,{cx:700,cy:262,z:1.7}],[72.4,{cx:706,cy:270,z:1.72}],[73.1,{cx:900,cy:545,z:1.16}],[75.2,{cx:900,cy:548,z:1.18}],[76.0,{cx:960,cy:360,z:1.33}],[79.9,{cx:960,cy:364,z:1.36}],[80.6,{cx:960,cy:455,z:1.27}],[85.0,{cx:960,cy:462,z:1.32}]];
+const M=CASTS.first2.marks;
+const WARP=[[60.4,M.type_version-.5],[61.8,M.type_version],[63.9,M.typed_version],[64.2,M.typed_version+.41],[64.5,M.typed_version+.9],[67.1,M.type_mkdir],[69.9,M.typed_mkdir],[70.1,M.typed_mkdir+.4],[70.5,M.mkdir_done],
+  [71.6,M.type_claude],[72.35,M.typed_claude],[72.55,M.run_claude+.01],[72.9,M.run_claude+.55],[75.25,M.key_enter1],[75.5,M.key_enter1+.2],[79.9,M.key_enter1+1.6],[80.0,M.key_enter2-.01],[80.25,M.key_enter2+.2],[106,M.key_enter2+6]];
+function warp(t){if(t<=WARP[0][0])return WARP[0][1];for(let i=0;i<WARP.length-1;i++){if(t<=WARP[i+1][0]){const [a,b]=WARP[i],[c,d]=WARP[i+1];return lerp(b,d,(t-a)/(c-a))}}return WARP[WARP.length-1][1]}
+async function sceneD(t){
+  const g=$('Dg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.2+Math.sin(t*.4)*.3}deg) rotateY(${lerp(2.2,-2.2,prog(t,60.5,85))+Math.sin(t*.33)*.4}deg)`;
+  const c=kf(t,KD);$('Di').style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`;
+  await RT.seek(warp(t));
+  $('rhost').classList.toggle('coff',t<72.6&&!blink(t,(t>61.7&&t<64.3)||(t>67&&t<70.2)||(t>71.5&&t<72.6)));
+  const hl=$('rhl'),ok=$('rok');
+  if(t>=76.9&&t<79.98){const f=RT.find('Claude account with subscription');if(f){const c=RT.cell();hl.style.left=((f.col-5.7)*c.w)+'px';hl.style.top=(f.row*c.h-6)+'px';hl.style.width=(c.w*72.6)+'px';hl.style.height=(c.h+12)+'px';
+      ok.style.left=((f.col+68.2)*c.w)+'px';ok.style.top=(f.row*c.h+c.h/2-23)+'px'}}
+  const u=eo(prog(t,77.28,77.6))*(t<79.98?1:0);hl.style.opacity=t>=76.9?u:0;hl.style.transform=`scale(${lerp(1.05,1,u)})`;
+  ok.style.transform='scale(0)';
+}
+/* ---------------- F ---------------- */
+const bw4=mkBrowser('bw4','code.claude.com','home.jpg',900);
+const F={vs:bw4.hl(823,768,94,87),web:bw4.hl(423,768,94,87),ios:bw4.hl(523,768,94,87),and:bw4.hl(623,768,94,87)};
+const KF=[[85.0,{cx:720,cy:405,z:1.0}],[88.0,{cx:720,cy:410,z:1.05}],[89.7,{cx:955,cy:430,z:1.6}],[90.9,{cx:955,cy:432,z:1.64}],[91.5,{cx:720,cy:800,z:2.0}],[94.5,{cx:716,cy:800,z:2.06}],[95.7,{cx:720,cy:405,z:1.0}],[97.8,{cx:720,cy:405,z:1.03}]];
+function sceneF(t){
+  const g=$('Fg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(3,-3,prog(t,85,97.8))+Math.sin(t*.33)*.5}deg) scale(1.1)`;
+  camPage(bw4,kf(t,KF));
+  showHL(F.vs,t,91.55,94.4);showHL(F.web,t,92.52,94.4);showHL(F.ios,t,93.56,94.4);showHL(F.and,t,93.7,94.4);
+}
+/* ---------------- G ---------------- */
+const RAIL=mkRail($('grail'),8);
+function sceneG(t){
+  const g=$('Gg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,97.8,106)))}px) rotateX(${2+Math.sin(t*.4)*.4}deg) rotateY(${lerp(4,-3,prog(t,97.8,106))+Math.sin(t*.5)*.4}deg)`;
+  // the rail first, big: chapter 1 done, chapter 2 lights up; then it settles under the card
+  const mv=eio(prog(t,100.3,101.0));const rail=$('grail');rail.style.transformOrigin='960px 3px';
+  rail.style.transform=`translateY(${lerp(-150,0,mv)}px) scale(${lerp(1.9,1,mv)})`;
+  RAIL.forEach((e,i)=>{const u=eo(prog(t,97.85+i*.04,98.2+i*.04));e.style.opacity=u;
+    const d1=eo(prog(t,98.0,98.4)),d2=eo(prog(t,99.0,99.4));
+    e.style.background=i===0?`rgb(${lerp(58,140,d1)},${lerp(56,192,d1)},${lerp(51,132,d1)})`:(i===1?`rgb(${lerp(58,217,d2)},${lerp(56,119,d2)},${lerp(51,87,d2)})`:'#3a3833')});
+  const bi=eo(prog(t,100.5,101.0));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  $('gtxt').textContent=typed('Chapter 2',t,101.3,102.0)+typed(': The core loop',t,102.5,103.5);
+  $('gcar').style.opacity=blink(t,(t>101.25&&t<102.05)||(t>102.45&&t<103.55));
+  const si=eo(prog(t,103.75,104.15));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+
+/* ---------------- master ---------------- */
+const SC=[['A',0,23.0,sceneA],['B',23.0,37.0,sceneB],['C',37.0,60.5,sceneC],['D',60.5,85.0,sceneD],['F',85.0,97.8,sceneF],['G',97.8,106.01,sceneG]];
+const CUTS=[23.0,37.0,60.5,85.0,97.8];
+window.setTime=async function(t){
+  for(const [id,a,b,fn] of SC){const on=t>=a&&t<b;if(id==='D'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS),prog(t,105.7,106));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','500 40px Newsreader','400 40px Newsreader'].map(f=>document.fonts.load(f)))).then(()=>{
+  $('D').style.display='block';$('D').style.visibility='hidden';RC=CASTS.first2;RT=mkRealTerm($('rhost'),RC,23);return true});
+</script>
+</body></html>

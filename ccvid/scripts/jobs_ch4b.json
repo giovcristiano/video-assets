@@ -1,0 +1,46 @@
+[
+ {
+  "name": "bp_spec",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "h3:has-text('Write a specific prompt')",
+  "clip_h": 1500,
+  "find": {
+   "h": "h3:has-text('Write a specific prompt')",
+   "table": "table",
+   "brain": "h3:has-text('Brainstorm with Claude first')"
+  },
+  "ranges": {
+   "name": "If you name the file, describe the symptom, and say what .fixed. looks like up front",
+   "vague": "fix the login bug",
+   "good": "users report login fails after the session times out\\. look at token refresh in src/auth/, write a failing test that reproduces it, then fix it",
+   "file": "A file: type @ and the path to include the file contents in your message\\.",
+   "img": "An image: paste the screenshot of the design or the error into the prompt\\.",
+   "small": "Claude tends to read a request conservatively and build the smallest thing that satisfies it",
+   "amb": "be ambitious: empty and error states, the save flow wired up, keyboard navigation, not just the layout",
+   "amb0": "build the settings page from the mockup\\.",
+   "interview": "Interview me until you could write the spec, then write it to SPEC\\.md\\.",
+   "rate": "I want to add rate limiting to the public API but haven.t thought it through yet\\."
+  },
+  "css": "pre.shiki, pre.shiki code, pre.shiki .line, .whitespace-pre { white-space: pre-wrap !important; overflow-wrap: anywhere !important; } pre.shiki code { display:block !important; width:auto !important; min-width:0 !important; max-width:100% !important; } pre.shiki { max-width:100% !important; width:auto !important; }"
+ },
+ {
+  "name": "bp_check",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "h2:has-text('Give Claude a check to run')",
+  "clip_h": 1460,
+  "find": {
+   "h": "h2:has-text('Give Claude a check to run')"
+  },
+  "ranges": {
+   "stops": "Claude stops when the work looks done\\.",
+   "pf": "Give Claude something it can run that comes back pass or fail\\.",
+   "c1": "^A test file$",
+   "c2": "^A build.s exit code$",
+   "c3": "^A linter$",
+   "c5": "browser screenshot next to the mockup",
+   "run": "run the auth tests after, and keep going until they pass",
+   "ev": "ask Claude for evidence: the command it ran and its output, or the screenshot\\."
+  },
+  "css": "pre.shiki, pre.shiki code, pre.shiki .line, .whitespace-pre { white-space: pre-wrap !important; overflow-wrap: anywhere !important; } pre.shiki code { display:block !important; width:auto !important; min-width:0 !important; max-width:100% !important; } pre.shiki { max-width:100% !important; width:auto !important; }"
+ }
+]

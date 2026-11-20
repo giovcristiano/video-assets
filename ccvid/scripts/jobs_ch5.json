@@ -1,0 +1,57 @@
+[
+ {
+  "name": "cw_intro",
+  "url": "https://code.claude.com/docs/en/context-window",
+  "anchor": "text=/context window holds everything Claude knows about your session/",
+  "above": 170,
+  "clip_h": 420,
+  "find": {},
+  "ranges": {
+   "holds": "Claude Code.s context window holds everything Claude knows about your session",
+   "what": "your instructions, the files it reads, its own responses, and content that never appears in your terminal\\."
+  }
+ },
+ {
+  "name": "bp_cost",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "h3:has-text('Keep cost and context down')",
+  "clip_h": 680,
+  "find": {
+   "h": "h3:has-text('Keep cost and context down')"
+  },
+  "ranges": {
+   "big": "With a 1M-token window on most current models and compaction near the top of it, you.ll rarely run out of context\\.",
+   "every": "Every request sends the whole conversation, so a session that.s collected three unrelated tasks re-reads all three on every turn of the fourth\\.",
+   "clr": "/clear between unrelated tasks\\. It costs nothing",
+   "cmp": "/compact keep the API changes and the test commands"
+  }
+ },
+ {
+  "name": "bp_steer",
+  "url": "https://code.claude.com/docs/en/best-practices",
+  "anchor": "h2:has-text('Steer the session')",
+  "clip_h": 820,
+  "find": {
+   "h": "h2:has-text('Steer the session')"
+  },
+  "ranges": {
+   "tip": "after two failed corrections run /clear and write a better prompt instead of a third\\.",
+   "third": "a third correction mostly adds to a conversation that already contains two failed attempts",
+   "better": "/clear plus one new prompt that folds in what you learned works better almost every time\\.",
+   "btw": "/btw answers a quick question without adding anything to the history\\.",
+   "cont": "claude --continue resumes the most recent one\\."
+  }
+ },
+ {
+  "name": "indep",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "text=/Each new session starts with a fresh context window/",
+  "above": 130,
+  "clip_h": 320,
+  "find": {},
+  "ranges": {
+   "s0": "Sessions are independent\\.",
+   "s1": "Each new session starts with a fresh context window, without the conversation history from previous sessions\\."
+  }
+ }
+]

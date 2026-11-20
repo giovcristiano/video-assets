@@ -1,0 +1,217 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+.dot{position:absolute;width:26px;height:26px;border-radius:50%;background:#d97757;box-shadow:0 0 0 7px rgba(217,119,87,.25);margin:-13px 0 0 -13px;opacity:0}
+.okb{position:absolute;width:44px;height:44px;border-radius:50%;background:#4f9a5a;display:flex;align-items:center;justify-content:center;transform:scale(0);margin:-22px 0 0 -22px}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<!-- A : real Claude Code — the trust question, the main screen, the first prompt typed -->
+<div class="scene" id="A"><div class="grp" id="Ag"><div id="Ai" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="twin" id="rwin" style="left:257px;top:34px;width:1406px;height:956px"><div class="bar"></div>
+    <div style="position:relative;margin:26px 40px"><div id="rhost"></div><div class="rhl" id="ah1"></div><div class="rhl" id="ah2"></div><div class="rhl" id="ah3"></div><div class="rhl" id="ah4"></div></div>
+  </div>
+</div></div></div>
+
+<!-- B : recreated session — the first job; also the "hold on" beat near the end -->
+<div class="scene" id="B"><div class="grp" id="Bg">
+  <div id="Bi" style="position:absolute;inset:0;transform-origin:0 0">
+    <div id="sesB" style="left:110px;top:118px;width:1160px;height:844px"></div>
+    <div class="tree" id="treeB" style="left:1340px;top:270px;width:470px">
+      <div class="tr"><svg width="34" height="28" viewBox="0 0 34 28"><path d="M2 5a3 3 0 0 1 3-3h8l4 4h12a3 3 0 0 1 3 3v14a3 3 0 0 1-3 3H5a3 3 0 0 1-3-3z" fill="#d97757"/></svg>my-first-app</div>
+      <div class="tr f" id="tf1"><svg width="24" height="30" viewBox="0 0 24 30"><path d="M3 1h12l6 6v20a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="none" stroke="#aaa598" stroke-width="1.8"/><path d="M15 1v6h6" fill="none" stroke="#aaa598" stroke-width="1.8"/></svg>index.html<span class="new">NEW</span></div>
+      <div class="tr f" id="tf2"><svg width="24" height="30" viewBox="0 0 24 30"><path d="M3 1h12l6 6v20a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2z" fill="none" stroke="#aaa598" stroke-width="1.8"/><path d="M15 1v6h6" fill="none" stroke="#aaa598" stroke-width="1.8"/></svg>style.css<span class="new">NEW</span></div>
+      <div class="hl" id="treeHL" style="left:-8px;top:-8px;right:-8px;bottom:-8px;border-radius:20px"></div>
+    </div>
+    <div class="hl" id="stHL" style="left:158px;top:911px;width:512px;height:44px"></div>
+  </div>
+  <div id="noteB" style="left:240px;top:730px"></div>
+  <div id="execB" style="left:150px;top:668px"></div>
+  <div class="bw" id="bwR" style="left:239px;top:108px"></div>
+</div></div>
+
+<!-- C : the real docs page (loop diagram; later the model + tools part) -->
+<div class="scene" id="C"><div class="grp" id="Cg">
+  <div class="bw" id="bwL" style="left:239px;top:108px"></div>
+</div></div>
+
+<!-- D : the docs' own example walked through, on the docs' own diagram -->
+<div class="scene" id="D"><div class="grp" id="Dg">
+  <div id="dcard" style="left:246px;top:52px"><div class="dot" id="ddot"></div><div class="okb" id="dok"></div></div>
+  <div id="scard" style="left:525px;top:537px"></div>
+</div></div>
+
+<!-- F : you're in the loop — stop it, or steer it -->
+<div class="scene" id="F"><div class="grp" id="Fg"><div id="Fi" style="position:absolute;inset:0;transform-origin:960px 540px">
+  <div id="sesL" style="left:70px;top:150px;width:860px;height:690px"></div>
+  <div id="sesR" style="left:990px;top:150px;width:860px;height:690px"></div>
+  <div class="key c" id="kEsc" style="left:420px;top:872px;width:160px;height:104px;font-size:34px">esc</div>
+  <div class="key c" id="kEnt" style="left:1300px;top:872px;width:240px;height:104px;font-size:34px">enter ⏎</div>
+</div></div></div>
+
+<!-- G : real docs — it's a conversation; delegate -->
+<div class="scene" id="G"><div class="grp" id="Gg">
+  <div class="bw" id="bwS" style="left:239px;top:108px"></div>
+</div></div>
+
+<!-- H : chapter 3 card -->
+<div class="scene" id="H"><div class="grp" id="Hg">
+  <div class="ibox" id="gbox" style="position:absolute;left:390px;top:396px;width:1140px;height:148px;padding:0 46px;font-size:58px;font-weight:500;border-radius:22px;border-width:2px"><span class="gt">&gt;</span><span id="gtxt"></span><span class="caret" id="gcar"></span></div>
+  <div class="chsub" id="gsub" style="top:592px">What it can do without asking, and how to undo it.</div>
+  <div class="rail" id="grail" style="top:676px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=164.2, END=127.6;            // where this chapter starts in the whole video, and how long it is
+/* ---------------- A : real terminal ---------------- */
+let RT=null;const M=CASTS.ui_first.marks;
+const WA=[[0,M.trust_draw-.6],[1.2,M.trust_draw-.1],[1.5,M.trust_draw+.5],[12.2,M.key_down-.1],[12.3,M.key_down+.02],[12.9,M.key_down+.4],[13.0,M.key_yes+.02],[13.25,M.key_yes+.4],[13.3,M.main_draw-.4],[13.5,M.main_draw+.3],[21.3,M.type_prompt-.05],[21.4,M.type_prompt],[24.75,M.typed_prompt+.05],[26.5,M.typed_prompt+.5]];
+const KA=[[0,{cx:780,cy:300,z:1.5}],[3.6,{cx:770,cy:345,z:1.56}],[4.3,{cx:872,cy:352,z:1.5}],[7.8,{cx:876,cy:372,z:1.54}],[8.5,{cx:760,cy:440,z:1.82}],[10.9,{cx:764,cy:452,z:1.86}],[11.6,{cx:640,cy:588,z:2.05}],[13.15,{cx:650,cy:596,z:2.1}],[13.95,{cx:820,cy:770,z:1.5}],[15.0,{cx:815,cy:790,z:1.52}],[15.8,{cx:800,cy:850,z:1.75}],[19.6,{cx:806,cy:862,z:1.8}],[21.1,{cx:850,cy:872,z:1.62}],[26.3,{cx:862,cy:880,z:1.7}]];
+async function sceneA(t){
+  const g=$('Ag');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.2+Math.sin(t*.4)*.3}deg) rotateY(${lerp(2.2,-2.2,prog(t,0,26.3))+Math.sin(t*.33)*.4}deg)`;
+  const c=kf(t,KA);$('Ai').style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`;
+  await RT.seek(warpT(t,WA));
+  $('rhost').classList.toggle('coff',t<13.3||!blink(t,t>21.3&&t<24.9));
+  const cl=RT.cell(),put=(el,row,col,cols,rows=1)=>{el.style.left=(col*cl.w-9)+'px';el.style.top=(row*cl.h-6)+'px';el.style.width=(cols*cl.w+18)+'px';el.style.height=(rows*cl.h+12)+'px'};
+  const f1=t<13?RT.find('Quick safety check'):null;if(f1)put($('ah1'),f1.row,f1.col,82,3);showHL($('ah1'),t,4.3,7.9);if(!f1)$('ah1').style.opacity=0;
+  const f2=t<13?RT.find('be able to read'):null;if(f2)put($('ah2'),f2.row,f2.col-15,62);showHL($('ah2'),t,8.4,11.3);if(!f2)$('ah2').style.opacity=0;
+  const f3=t<13.05?RT.find('Yes, I trust this folder'):null;if(f3)put($('ah3'),f3.row,f3.col-2,26);showHL($('ah3'),t,12.32,12.98);if(!f3)$('ah3').style.opacity=0;
+  const f4=t>13.5?RT.find('manual mode on'):null;if(f4)put($('ah4'),f4.row-3+.42,0,96,2.16);showHL($('ah4'),t,15.46,18.6);if(!f4)$('ah4').style.opacity=0;
+}
+/* ---------------- B : first job (recreated) ---------------- */
+const PROMPT='make a simple web page that lists my three favourite recipes';
+const SB=mkSession($('sesB'),[
+  {k:'user',text:PROMPT,at:26.32},{k:'gap',at:26.34},
+  {k:'say',text:"I'll create a simple page with three recipe cards.",at:27.3},{k:'gap',at:27.32},
+  {k:'tool',name:'Write',arg:'index.html',at:28.3,done:30.2,res:'Wrote 34 lines to index.html'},
+  {k:'tool',name:'Write',arg:'style.css',at:30.7,done:32.2,res:'Wrote 11 lines to style.css'},{k:'gap',at:32.86},
+  {k:'say',text:'Done. I created index.html and style.css in this folder.',at:32.9}],{busy:[[26.4,32.9]]});
+const NB=mkCrop('noteB','q4.jpg',345,256,720,90,2),NBh=[NB.hl(859,278,173.7,20,3),NB.hl(363.2,306,255.4,20,3)];
+const XB=mkCrop('execB','hcw.jpg',353,1668,705,50,1.9),XBh=XB.hl(363.2,1674.4,688.8,37,1);
+const bwR=mkBrowser('bwR','my-first-app/index.html','recipes.jpg',810);
+function sceneB(t){
+  const late=t>100,g=$('Bg');g.style.transformOrigin='960px 540px';
+  const p=late?prog(t,112.4,120.9):prog(t,26.3,40.2);
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(late?2.5:-3,late?-2:2.5,p)+Math.sin(t*.33)*.4}deg)`;
+  SB.draw(t);
+  // camera: gentle push; late, it travels to the mode line under the prompt box
+  const c=late?kf(t,[[112.4,{cx:960,cy:540,z:1.0}],[116.3,{cx:975,cy:545,z:1.03}],[117.0,{cx:900,cy:590,z:1.1}],[118.3,{cx:890,cy:600,z:1.12}],[119.6,{cx:640,cy:800,z:1.62}],[120.9,{cx:630,cy:808,z:1.7}]]):kf(t,[[26.3,{cx:870,cy:500,z:1.22}],[29.8,{cx:900,cy:520,z:1.14}],[30.6,{cx:960,cy:540,z:1.0}],[40.2,{cx:960,cy:540,z:1.04}]]);
+  $('Bi').style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`;
+  const tr=$('treeB'),ti=late?1:eback(prog(t,29.7,30.2));tr.style.opacity=late?1:prog(t,29.7,29.9);tr.style.transform=`scale(${lerp(.9,1,ti)})`;
+  const a1=late?1:eo(prog(t,30.25,30.6)),a2=late?1:eo(prog(t,32.25,32.6));
+  $('tf1').style.opacity=a1;$('tf1').style.transform=`translateX(${(1-a1)*-18}px)`;$('tf2').style.opacity=a2;$('tf2').style.transform=`translateX(${(1-a2)*-18}px)`;
+  if(late)showHL($('treeHL'),t,114.4,116.5);else showHL($('treeHL'),t,32.3,33.7);
+  showHL($('stHL'),t,119.9,121.2);
+  // the docs' own sentence about being asked first
+  const n=$('noteB'),nu=eback(prog(t,33.9,34.4)),no=1-prog(t,36.8,37.1);n.style.opacity=late?0:prog(t,33.9,34.1)*no;
+  n.style.transform=`translateZ(70px) translateY(${(1-eo(prog(t,33.9,34.4)))*60+(1-no)*30}px) scale(${lerp(.94,1,nu)+Math.max(0,t-33.9)*.004})`;
+  NBh.forEach(h=>showHL(h,t,35.7,36.9));
+  const x=$('execB'),xu=eback(prog(t,116.7,117.2));x.style.opacity=late?prog(t,116.7,116.9)*(1-prog(t,119.3,119.6)):0;
+  x.style.transform=`translateZ(70px) translateY(${(1-eo(prog(t,116.7,117.2)))*60}px) scale(${lerp(.94,1,xu)+Math.max(0,t-116.7)*.004})`;showHL(XBh,t,117.1,119.4);
+  // the page itself
+  const sw=late?0:eio(prog(t,37.3,38.0));bwR.root.style.display=sw>0?'block':'none';bwR.root.style.transform=`translateX(${(1-sw)*1900}px) translateZ(40px) scale(${1.04+prog(t,38,40.2)*.03})`;
+  $('Bi').style.filter=sw>0?`brightness(${lerp(1,.4,sw)})`:'none';
+}
+/* ---------------- C : docs — the loop; the model and the tools ---------------- */
+const bwL=mkBrowser('bwL','code.claude.com/docs/en/how-claude-code-works','hcw.jpg',2240);
+const CH={h:bwL.hl(356,85,196,42),g:bwL.hl(556,365,112,54),a:bwL.hl(699.5,365,112,54),v:bwL.hl(843,365,112,54),
+  mo:bwL.hl(727,823.5,154,29),ta:bwL.hl(908,823.5,109,29),r1:bwL.hl(359,1601.5,697,35),r2:bwL.hl(359,1638.5,697,35),r3:bwL.hl(359,1675.5,697,35),r4:bwL.hl(359,1712.5,697,35)};
+const KC=[[40.2,{cx:707,cy:330,z:1.3}],[42.4,{cx:690,cy:290,z:1.5}],[44.5,{cx:650,cy:235,z:1.68}],[45.5,{cx:707,cy:404,z:1.95}],[50.9,{cx:707,cy:408,z:2.06}],
+  [73.6,{cx:707,cy:870,z:1.7}],[74.5,{cx:716,cy:842,z:1.78}],[78.9,{cx:722,cy:848,z:1.84}],[80.5,{cx:707,cy:1640,z:1.75}],[81.3,{cx:707,cy:1690,z:1.95}],[87.0,{cx:707,cy:1700,z:2.03}]];
+function sceneC(t){
+  const g=$('Cg'),late=t>60;g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${(late?lerp(-3,3,prog(t,73.6,87)):lerp(3,-3,prog(t,40.2,50.9)))+Math.sin(t*.33)*.5}deg) scale(1.1)`;
+  camPage(bwL,kf(t,late?KC.slice(5):KC.slice(0,5)));
+  showHL(CH.h,t,43.5,45.2);showHL(CH.g,t,46.5,50.9);showHL(CH.a,t,47.9,50.9);showHL(CH.v,t,48.9,50.9);
+  showHL(CH.mo,t,76.1,79.0);showHL(CH.ta,t,77.5,79.0);showHL(CH.r1,t,81.3,87.2);showHL(CH.r2,t,82.6,87.2);showHL(CH.r3,t,83.7,87.2);showHL(CH.r4,t,84.9,87.2);
+}
+/* ---------------- D : the docs' example on the docs' diagram ---------------- */
+const DC=mkCrop('dcard','hcw.jpg',368,306,680,214,2.1),SC2=mkCrop('scard','hcw.jpg',355,1943,470,267,1.85);
+const DN={g:DC.hl(559.2,368,105.5,48,3),a:DC.hl(702.7,368,105.5,48,3),v:DC.hl(846.2,368,105.5,48,3),d:DC.hl(1009.2,368,38,48,3)};
+const SL=[[283,54.0],[163.5,56.5],[262.1,57.8],[299.8,59.2],[208.9,62.8],[210.4,65.9]].map(([w,at],i)=>({el:SC2.hl(371,1997.9+36*i,w+26,20,5),at})),SQ=SC2.hl(477.4,1949.9,139.6,20,4);
+const PATH=[[899.7,418],[899.7,444.5],[611.7,444.5],[611.7,418]].map(([x,y])=>DC.pt(x,y));
+function along(u){const L=[];let tot=0;for(let i=0;i<PATH.length-1;i++){const d=Math.hypot(PATH[i+1][0]-PATH[i][0],PATH[i+1][1]-PATH[i][1]);L.push(d);tot+=d}let s=u*tot;for(let i=0;i<L.length;i++){if(s<=L[i]||i===L.length-1){const k=clamp(s/L[i]);return [lerp(PATH[i][0],PATH[i+1][0],k),lerp(PATH[i][1],PATH[i+1][1],k)]}s-=L[i]}}
+function sceneD(t){
+  const g=$('Dg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${2+Math.sin(t*.4)*.3}deg) rotateY(${lerp(-3.5,3.5,prog(t,50.9,73.6))+Math.sin(t*.33)*.5}deg) translateZ(${lerp(-70,25,eo(prog(t,50.9,73.6)))}px)`;
+  const d=$('dcard'),s=$('scard'),si=eback(prog(t,51.5,52.0));
+  d.style.transform=`translateY(${Math.sin(t*.5)*4}px)`;
+  s.style.opacity=prog(t,51.5,51.7);s.style.transform=`translateZ(40px) translateY(${(1-eo(prog(t,51.5,52.0)))*70}px) scale(${lerp(.94,1,si)})`;
+  showHL(SQ,t,52.1,53.7);
+  SL.forEach(o=>showHL(o.el,t,o.at,73.8));
+  const pulse=(a)=>1+.06*Math.sin(clamp((t-a)/.9)*Math.PI);
+  const gOn=eo(prog(t,54.0,54.3))*(1-prog(t,62.6,62.9))+eo(prog(t,71.55,71.8))*(1-prog(t,71.95,72.2)),aOn=eo(prog(t,62.8,63.1))*(1-prog(t,65.8,66.1)),vOn=eo(prog(t,65.9,66.2))*(1-prog(t,70.4,70.7)),dOn=eo(prog(t,72.3,72.6));
+  DN.g.style.opacity=gOn;DN.g.style.transform=`scale(${pulse(60.7)})`;DN.a.style.opacity=aOn;DN.a.style.transform=`scale(${pulse(64.3)})`;DN.v.style.opacity=vOn;DN.v.style.transform=`scale(${pulse(67.6)})`;DN.d.style.opacity=dOn;
+  const u=eio(prog(t,70.5,71.6)),[dx,dy]=along(u),dot=$('ddot');dot.style.left=dx+'px';dot.style.top=dy+'px';dot.style.opacity=prog(t,70.45,70.6)*(1-prog(t,71.6,71.8));
+  const ok=$('dok');if(!ok.firstChild)ok.innerHTML=CK(26,'#fff');const [ox,oy]=DC.pt(1028,362),k=prog(t,72.7,73.05);ok.style.left=(ox+22)+'px';ok.style.top=(oy-4)+'px';ok.style.transform=`scale(${k<=0?0:eback(k)})`;
+}
+/* ---------------- F : stop it, or steer it ---------------- */
+const pre=[{k:'user',text:'fix the failing tests',at:87.0},{k:'gap',at:87.02},
+  {k:'tool',name:'Bash',arg:'npm test',at:87.25,done:88.4,res:'2 failed, 29 passed',resColor:'#e2726a'},
+  {k:'tool',name:'Read',arg:'src/auth/login.js',at:88.6,done:89.3,res:'Read 84 lines'}];
+const SL1=mkSession($('sesL'),[...pre,{k:'tool',name:'Edit',arg:'src/auth/cookies.js',at:89.6,stop:91.1,res:'Interrupted',resColor:'#e2726a'}],{busy:[[87.1,91.1]]});
+const FIX='the bug is in the session handling';
+const SR1=mkSession($('sesR'),[...pre,{k:'tool',name:'Edit',arg:'src/auth/cookies.js',at:89.6,done:98.6,res:'Added 3 lines, removed 1 line'},
+  {k:'user',text:FIX,at:96.97,queuedUntil:98.75},{k:'say',text:'Got it. Checking the session handling.',at:99.05},{k:'tool',name:'Read',arg:'src/auth/session.js',at:99.7}],
+  {busy:[[87.1,200]],typing:[{text:FIX,t0:95.2,t1:96.6,at:96.95}]});
+function sceneF(t){
+  const g=$('Fg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.8+Math.sin(t*.4)*.3}deg) rotateY(${lerp(2.5,-2.5,prog(t,87,100.5))+Math.sin(t*.33)*.4}deg)`;
+  const c=kf(t,[[87.0,{x:0,s:.95}],[89.0,{x:0,s:.97}],[89.9,{x:350,s:1.2}],[93.1,{x:340,s:1.24}],[94.0,{x:-350,s:1.2}],[100.5,{x:-340,s:1.25}]]);
+  $('Fi').style.transform=`translate(${c.x}px,${(c.s-.95)*-40}px) scale(${c.s})`;
+  SL1.draw(t);SR1.draw(t);
+  const f=eio(prog(t,89.2,89.9))*(1-eio(prog(t,93.2,94.0))),f2=eio(prog(t,93.2,94.0));
+  $('sesL').style.filter=`brightness(${lerp(1,.5,f2)})`;$('sesR').style.filter=`brightness(${lerp(1,.5,f)})`;
+  const ke=$('kEsc'),kn=$('kEnt');ke.style.opacity=eo(prog(t,89.6,90.0))*(1-prog(t,93.2,93.7));kn.style.opacity=eo(prog(t,94.0,94.4));
+  pressKey(ke,t,91.02,91.5);pressKey(kn,t,96.9,97.35);
+}
+/* ---------------- G : docs — a conversation; delegate ---------------- */
+const bwS=mkBrowser('bwS','code.claude.com/docs/en/how-claude-code-works','steer.jpg',1150);
+const GH={p:bwS.hl(593.5,131.5,251,29),f:bwS.hl(363,205,689,60),n:bwS.hl(363,339,689,60),c:bwS.hl(359,896,324.5,29),d1:bwS.hl(376,986.5,492,26),d2:bwS.hl(376,1010.5,331,26),d3:bwS.hl(707,1010.5,271,26)};
+const KG=[[100.5,{cx:707,cy:300,z:1.35}],[101.7,{cx:742,cy:170,z:1.8}],[103.2,{cx:746,cy:178,z:1.85}],[103.8,{cx:707,cy:300,z:1.9}],[105.5,{cx:707,cy:312,z:1.96}],[106.3,{cx:707,cy:950,z:1.9}],[112.4,{cx:707,cy:962,z:2.02}]];
+function sceneG(t){
+  const g=$('Gg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(-3,3,prog(t,100.5,112.4))+Math.sin(t*.33)*.5}deg) scale(1.1)`;
+  camPage(bwS,kf(t,KG));
+  showHL(GH.p,t,102.0,103.4);showHL(GH.f,t,103.6,105.7);showHL(GH.n,t,104.7,105.7);showHL(GH.c,t,106.5,107.7);showHL(GH.d1,t,107.8,112.6);showHL(GH.d2,t,108.9,112.6);showHL(GH.d3,t,110.4,112.6);
+}
+/* ---------------- H : chapter 3 card ---------------- */
+const RAIL=mkRail($('grail'),8);
+function sceneH(t){
+  const g=$('Hg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,120.9,END)))}px) rotateX(${2+Math.sin(t*.4)*.4}deg) rotateY(${lerp(4,-3,prog(t,120.9,END))+Math.sin(t*.5)*.4}deg)`;
+  const mv=eio(prog(t,121.45,122.0)),rail=$('grail');rail.style.transformOrigin='960px 3px';rail.style.transform=`translateY(${lerp(-150,0,mv)}px) scale(${lerp(1.9,1,mv)})`;
+  RAIL.forEach((e,i)=>{const u=eo(prog(t,120.95+i*.03,121.2+i*.03));e.style.opacity=u;const d1=eo(prog(t,121.05,121.35)),d2=eo(prog(t,121.5,121.85));
+    e.style.background=i===0?'#8cc084':(i===1?`rgb(${lerp(217,140,d1)},${lerp(119,192,d1)},${lerp(87,132,d1)})`:(i===2?`rgb(${lerp(58,217,d2)},${lerp(56,119,d2)},${lerp(51,87,d2)})`:'#3a3833'))});
+  const bi=eo(prog(t,121.55,121.95));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  $('gtxt').textContent=typed('Chapter 3',t,122.05,122.7)+typed(': Staying safe',t,123.0,123.9);
+  $('gcar').style.opacity=blink(t,(t>122.0&&t<122.75)||(t>122.95&&t<123.95));
+  const si=eo(prog(t,124.3,124.7));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+/* ---------------- master ---------------- */
+const SC=[['A',[[0,26.3]],sceneA],['B',[[26.3,40.2],[112.4,120.9]],sceneB],['C',[[40.2,50.9],[73.6,87.0]],sceneC],['D',[[50.9,73.6]],sceneD],['F',[[87.0,100.5]],sceneF],['G',[[100.5,112.4]],sceneG],['H',[[120.9,END+.01]],sceneH]];
+const CUTS=[26.3,40.2,50.9,73.6,87.0,100.5,112.4,120.9];
+window.setTime=async function(t){
+  for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);if(id==='A'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS),prog(t,END-.3,END));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','400 26px JBM','700 26px JBM','500 40px Newsreader','400 40px Newsreader','500 27px Inter','600 16px Inter'].map(f=>document.fonts.load(f)))).then(()=>{
+  $('A').style.display='block';$('A').style.visibility='hidden';RT=mkRealTerm($('rhost'),CASTS.ui_first,23);$('rwin').style.height=(76+29*RT.cell().h-3)+'px';return true});
+</script>
+</body></html>

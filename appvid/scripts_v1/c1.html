@@ -1,0 +1,41 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="app.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script><script src="film.js"></script>
+<script>const PAGE='c1';window.GOFF=70;</script><script src="kit.js"></script><script src="lib.js"></script>
+<script>
+const s=i=>S('c1',i),w=(i,x,d)=>W('c1',i,x,d);
+/* same steps in other tools */
+seq('A',s(2).a-.3,{},g=>{push(.03);const names=['Share','Publish','Deploy'],bt=w(1,'button')-.15;
+  [0,1,2].forEach(i=>{const c=mk(g,'card','',`left:${150+i*560}px;top:280px;width:500px;height:480px;overflow:hidden`);
+    [[0,150,0],[70,112,1],[136,150,0],[218,92,1],[282,150,0]].forEach(([y,wd,me])=>mk(c,'','',`position:absolute;left:${me?196-wd:24}px;top:${y+76}px;width:${wd}px;height:${me?36:50}px;border-radius:10px;background:${me?'#3a3936':'#262523'};border:1px solid #45443f`));
+    mini(c,214,76,262,{h:380,on:[0]});const btn=mk(c,'','',`position:absolute;right:24px;top:20px;height:38px;padding:0 16px;border-radius:10px;font:600 20px/38px Inter,sans-serif;color:#fff;background:${CL}`);btn.textContent=names[i];
+    mk(c,'','',`position:absolute;left:24px;top:28px;width:${90+i*26}px;height:16px;border-radius:5px;background:#55534d`);enter(c,.12+i*.3,{f:i});cue('tick',bt+i*.22);
+    on(t=>{const k=Math.sin(Math.PI*prog(t,bt+i*.22,bt+.7+i*.22));btn.style.transform=`scale(${1+.3*k})`;btn.style.boxShadow=`0 0 0 ${9*k}px rgba(217,119,87,.28)`})})});
+/* what "app" means: one web page, three screens */
+seq('B',s(5).a-.3,{src:'the same real app at three screen sizes'},g=>{push(.03);['f_dev_lap.jpg','f_dev_tab.jpg','f_dev_phone.jpg'].forEach(f=>PRELOAD.push('../real/'+f));
+  const lap=mk(g,'dev','','left:110px;top:250px;width:980px;height:551px;background-image:url(../real/f_dev_lap.jpg)'),tab=mk(g,'dev','','left:1150px;top:250px;width:411px;height:551px;background-image:url(../real/f_dev_tab.jpg)'),ph=mk(g,'dev','','left:1620px;top:320px;width:222px;height:481px;border-radius:26px;background-image:url(../real/f_dev_phone.jpg)');
+  const tp=w(4,'a phone')-.3,tt=w(4,'a tablet')-.3,tl=w(4,'a laptop')-.2;enter(lap,s(2).a-.15);on(t=>{lap.style.left=lerp(470,110,eio(prog(t,tp-.75,tp-.05)))+'px'});enter(ph,tp,{f:1});enter(tab,tt,{f:2});
+  const chip=mk(g,'chip',SV(IC.globe,34,CL)+'<span style="margin-left:14px">one web page</span>','left:110px;top:150px;display:flex;align-items:center');enter(chip,w(3,'web page')-.3,{dy:16,f:1});
+  [['laptop',600,tl],['tablet',1355,tt+.2],['phone',1731,tp+.2]].forEach(([n,cx,at])=>{const l=mk(g,'sub',n,`left:${cx-150}px;width:300px;top:832px;text-align:center`);fade(l,at)});
+  on(t=>{const k=Math.sin(Math.PI*prog(t,tl,tl+.8));lap.style.borderColor=k>.05?`rgb(${lerp(42,217,k)},${lerp(47,119,k)},${lerp(58,87,k)})`:'#2a2f3a'});cue('tick',tl);
+  const ni=mk(g,'chip','<span style="position:relative;display:inline-flex">'+SV(IC.down,34,'#9a968c')+'<span style="position:absolute;left:-3px;right:-3px;top:15px;height:3px;background:#e06c5f;transform:rotate(-38deg);border-radius:2px"></span></span><span style="margin-left:14px">nothing to install</span>','left:1418px;top:150px;display:flex;align-items:center');enter(ni,w(4,'without installing')-.25,{dy:16,f:2})});
+/* your role */
+seq('C',DUR,{src:'right: the real app’s code'},g=>{push(.03);
+  const L=mk(g,'card','','left:150px;top:190px;width:780px;height:690px');mk(L,'who','You','left:52px;top:44px;font-size:54px');
+  const r1=mk(L,'role','the programmer','left:54px;top:122px;font-size:32px'),r2=mk(L,'role','the client',`left:54px;top:122px;font-size:32px;color:${CL};font-weight:600`),st=mk(r1,'','','position:absolute;left:-4px;top:19px;height:3px;background:#e06c5f;border-radius:2px;width:0');
+  enter(L,s(5).a-.15);const x1=w(6,'programmer')+.25;cue('tick',x1);cue('pop',s(7).a+.1);
+  on(t=>{r1.style.opacity=prog(t,s(6).a-.1,s(6).a+.2)*(1-prog(t,s(7).a-.1,s(7).a+.2))*lerp(1,.55,prog(t,x1,x1+.3));st.style.width=(prog(t,x1,x1+.3)*104)+'%';const u=eo(prog(t,s(7).a,s(7).a+.35));r2.style.opacity=u;r2.style.transform=`translateY(${(1-u)*10}px)`});
+  [[IC.pen,'describe','what you want','describe'],[IC.search,'test','what comes back','you test'],[IC.megaphone,'complain','clearly','complain']].forEach(([ic,a,b,key],i)=>{const y=232+i*142,row=mk(L,'','',`position:absolute;left:52px;top:${y}px;width:676px;height:116px;border-radius:20px;background:#222223;border:1.5px solid #38383a`);
+    mk(row,'','',`position:absolute;left:26px;top:26px`).innerHTML=SV(ic,64,CL);mk(row,'t',a,'left:124px;top:20px;font-size:40px;font-weight:650;color:#f4f4f4');mk(row,'sub',b,'left:126px;top:68px;font-size:27px');
+    const at=w(8,key)-.25,pre=s(5).a+.45+i*.16;cue('pop',at,i);on(t=>{const u=eo(prog(t,pre,pre+.4)),k=eo(prog(t,at,at+.35));row.style.opacity=u*lerp(.3,1,k);row.style.borderColor=k>.5?'#5a4a42':'#38383a';row.style.transform=`translateY(${(1-u)*20}px) scale(${1+.04*Math.sin(Math.PI*prog(t,at,at+.45))})`})});
+  const R=mk(g,'card','','left:990px;top:190px;width:780px;height:690px;overflow:hidden');mk(R,'who','The AI','left:52px;top:44px;font-size:54px');const rr=mk(R,'role','does the typing',`left:54px;top:122px;font-size:32px;color:${CL};font-weight:600`);
+  const cw=mk(R,'','','position:absolute;left:0;right:0;top:206px;bottom:0;overflow:hidden'),cd=mk(cw,'code','','left:52px;top:0;right:10px;font-size:21px');enter(R,s(5).a+.2,{f:1});fade(rr,s(9).a-.05);const c0=s(5).a+.8;cue('type',s(8).a,DUR-.5);
+  on(t=>{const n=Math.round(CODE.length*prog(t,c0,DUR+3));cd.textContent=CODE.slice(0,n)+(blink(t,t>c0)?'▌':'');const ln=CODE.slice(0,n).split('\n').length;cd.style.transform=`translateY(${-Math.max(0,ln-12)*34}px)`})});
+finish();
+</script></body></html>

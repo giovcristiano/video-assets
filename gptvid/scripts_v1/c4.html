@@ -1,0 +1,99 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c4';window.GOFF=389;</script><script src="kit.js"></script>
+<script>
+const w=W,DCS='decrypt.co  ·  Nov 19',OCS='post as embedded by officechai.com  ·  Nov 17';
+const person=(g,nm,role,x,y,at)=>{const a=mk(g,'who',nm,`left:${x}px;top:${y}px`),b=mk(g,'role',role,`left:${x+2}px;top:${y+64}px`);enter(a,at,{dy:18});fade(b,at+.25)};
+const SV=(d,sz=54,col='#d9d9d9')=>`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="${col}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+chapter(4,'The reviews','From the people who used it first.',S('c4a',1).a-.35);
+/* early access -> launch day */
+seq('D1',S('c4a',4).a-.3,{},g=>{push(.035);const s1=S('c4a',1),s3=S('c4a',3);
+  mk(g,'line','','left:260px;top:620px;width:1400px;height:4px;border-radius:2px');const fl=mk(g,'','','position:absolute;left:260px;top:620px;height:4px;border-radius:2px;background:#19c37d;width:0');
+  const d0=mk(g,'','','position:absolute;left:246px;top:606px;width:32px;height:32px;border-radius:50%;background:#19c37d'),d1=mk(g,'','','position:absolute;left:1644px;top:606px;width:32px;height:32px;border-radius:50%;background:#3a3a3c');
+  fade(mk(g,'sub','early access','left:180px;width:164px;top:660px;text-align:center'),s1.a+.6);fade(mk(g,'sub','launch day  ·  17 Nov','left:1500px;width:320px;top:660px;text-align:center'),s3.a-.1);
+  ['developers','founders','researchers'].forEach((x,i)=>{const c=mk(g,'chip',x,`left:${246+i*262}px;top:486px`);enter(c,w('c4a',2,x.slice(0,6))-.15,{dy:16,f:i})});
+  for(let i=0;i<5;i++){const b=mk(g,'','',`position:absolute;left:${1150+i*112}px;top:${470-((i*37)%60)}px;width:96px;height:62px;border-radius:16px 16px 16px 4px;background:#242425;border:1.5px solid #3b3b3c`);mk(b,'','','position:absolute;left:16px;top:18px;width:54px;height:7px;border-radius:4px;background:#5a5a5d');mk(b,'','','position:absolute;left:16px;top:35px;width:36px;height:7px;border-radius:4px;background:#444446');enter(b,w('c4a',3,'post')-.2+i*.16,{dy:18,f:i})}
+  on(t=>{const u=eio(prog(t,s1.a+1.2,s3.a+.9));fl.style.width=(1400*u)+'px';d1.style.background=u>.98?'#19c37d':'#3a3a3c'})});
+/* the headlines */
+seq('D2',S('c4a',6).a-.3,{src:'decrypt.co  ·  officechai.com  ·  bravenewcoin.com'},g=>{push(.04);const a=S('c4a',5).a;
+  const h1=crop(g,'dc_head.jpg',398,58,650,268,1.2,110,130),h2=crop(g,'oc_head.jpg',178,212,720,180,1.2,950,330),h3=crop(g,'bn_top.jpg',108,146,860,84,1.15,420,650);
+  enter(h1.el,S('c4a',4).a+.5);enter(h2.el,a-.1,{f:1});enter(h3.el,a+.45,{f:2})});
+/* Matt Shumer */
+seq('D3',S('c4a',10).a-.3,{src:OCS},g=>{push(.03);person(g,'Matt Shumer','AI entrepreneur  ·  early tester',130,290,S('c4a',6).a-.1);
+  fade(mk(g,'sub','his usual full review','left:132px;top:470px;font-size:27px'),w('c4a',6,'long review')-.2);
+  for(let i=0;i<5;i++){const e=mk(g,'ico',i<4?CK(34,'#8d8d8d'):XX(32,'#e9b44c'),`left:${132+i*86}px;top:520px;width:70px;height:70px`);if(i<4)enter(e,w('c4a',6,'long review')+i*.12,{dy:12,snd:null});else enter(e,S('c4a',7).a+.5,{dy:12,snd:'tick'})}
+  const c=crop(g,'oc_shumer.jpg',204,252,676,300,1.4,830,300);enter(c.el,w('c4a',6,'normally')-.2);
+  hlc(c,BX.oc_shumer.b12,S('c4a',7).a+.3);hlc(c,BX.oc_shumer.b22,w('c4a',8,'terrible')-.6);hlc(c,BX.oc_shumer.b32,S('c4a',9).a+.2)});
+seq('D3b',S('c4a',11).a-.3,{src:'as described in Matt Shumer’s launch-day post'},g=>{push(.035);const s=S('c4a',10);
+  const A=mk(g,'card','<div class="t" style="left:0;right:0;top:54px;text-align:center;font-weight:600;font-size:40px">supervising models</div><div class="sub" style="left:0;right:0;top:124px;text-align:center">hand out the work, check it</div>','left:220px;top:360px;width:580px;height:230px');
+  const B=mk(g,'card','<div class="t" style="left:0;right:0;top:54px;text-align:center;font-weight:600;font-size:40px">GPT-6.2 Astra</div><div class="sub" style="left:0;right:0;top:124px;text-align:center">the helper</div>','left:1120px;top:360px;width:580px;height:230px');
+  enter(B,s.a-.05);enter(A,w('c4a',10,'other AI')-.3,{f:1});
+  const ar=(y,flip,lab,at)=>{const l=mk(g,'','',`position:absolute;left:820px;top:${y}px;width:280px;height:4px;background:#5a5a5d;border-radius:2px;transform-origin:${flip?'100%':'0'} 50%`),h=mk(g,'','',`position:absolute;left:${flip?812:1084}px;top:${y-9}px;width:0;height:0;border-top:11px solid transparent;border-bottom:11px solid transparent;border-${flip?'right':'left'}:18px solid #5a5a5d`),tx=mk(g,'sub',lab,`left:820px;width:280px;top:${y-46}px;text-align:center;font-size:26px`);
+    on(t=>{const u=eo(prog(t,at,at+.5));l.style.transform=`scaleX(${u})`;h.style.opacity=u>.95?1:0;tx.style.opacity=u})};
+  ar(440,0,'task',s.a+1.6);ar(520,1,'result',w('c4a',10,'and the models')-.3);
+  const k=mk(g,'chip','<span class="amber">redone by the supervisors</span>','left:306px;top:630px;font-size:32px');enter(k,w('c4a',10,'redid')-.4,{dy:16,snd:'tick'})});
+/* Theo Browne */
+seq('D4',S('c4a',14).a-.3,{src:'officechai.com (embedded post)  ·  decrypt.co'},g=>{push(.03);person(g,'Theo Browne','developer  ·  YouTuber  ·  early tester',120,170,S('c4a',11).a-.1);
+  const c=crop(g,'oc_theo.jpg',204,292,676,262,1.15,120,400);enter(c.el,S('c4a',11).a+.5);hlc(c,BX.oc_theo.b12,w('c4a',11,'large')-.2);
+  const d=crop(g,'dc_theo.jpg',398,318,566,198,1.52,960,400);enter(d.el,S('c4a',12).a,{f:1});hlc(d,BX.dc_theo.letter,w('c4a',12,'letter')-.1);hlc(d,BX.dc_theo.like,w('c4a',13,'I do not')-.2)});
+seq('D4c',S('c4a',17).a-.3,{src:DCS},g=>{push(.03);const s15=S('c4a',15),s16=S('c4a',16);
+  fade(mk(g,'sub','the compiler project','left:150px;top:150px'),S('c4a',14).a);
+  for(let i=0;i<7;i++){const e=mk(g,'card',`<div class="sub" style="left:0;right:0;top:20px;text-align:center;font-size:24px">day</div><div class="t" style="left:0;right:0;top:50px;text-align:center;font-size:44px;font-weight:650">${i+1}</div>`,`left:${150+i*134}px;top:216px;width:116px;height:124px;border-radius:20px`);const at=s15.a+.2+i*(s15.b-s15.a-.4)/7;cue('tick',at,i);fade(e,S('c4a',14).a+.3+i*.06);on(t=>{const k=eo(prog(t,at,at+.25));e.style.background=`rgb(${lerp(25,52,k)},${lerp(25,52,k)},${lerp(26,55,k)})`})}
+  const z=mk(g,'bn','0','left:150px;top:390px;font-size:150px'),zl=mk(g,'sub','improvements landed','left:270px;top:468px;font-size:34px');fade(z,w('c4a',16,'no improvements')-.3);fade(zl,w('c4a',16,'no improvements')-.3);
+  const p=mk(g,'bn','','left:1180px;top:216px;font-size:200px;color:#e9b44c'),pl=mk(g,'sub','slower than before','left:1190px;top:436px;font-size:34px');fade(p,w('c4a',16,'fifty-six')-.7);fade(pl,w('c4a',16,'slower')-.2);count(p,w('c4a',16,'fifty-six')-.7,w('c4a',16,'fifty-six')+.3,0,56,v=>Math.round(v)+'<span style="font-size:.5em">%</span>');
+  const c=crop(g,'dc_seven.jpg',398,138,566,192,1.5,150,640);enter(c.el,s15.a+.3);hlc(c,BX.dc_seven.days,s15.a+.7);hlc(c,BX.dc_seven.seven,s16.a+.3)});
+/* Dan Shipper */
+seq('D5',S('c4a',20).a-.3,{src:OCS},g=>{push(.03);const c=crop(g,'oc_ship.jpg',204,452,676,428,1.2,110,270);enter(c.el,S('c4a',17).a+.4);person(g,'Dan Shipper','CEO of Every',1010,280,S('c4a',17).a-.1);
+  hlc(c,BX.oc_ship.bqweeks,w('c4a',17,'tests')-.3);hlc(c,[BX.oc_ship.bqdis[0],[223,693.6,268,25]],w('c4a',18,'disappointing')-.3);
+  const d=crop(g,'oc_ship.jpg',178,228,702,114,1.75,110,500);enter(d.el,S('c4a',19).a-.1,{f:1});on(t=>{const k=prog(t,S('c4a',19).a-.45,S('c4a',19).a-.15);c.el.style.opacity=c.el.style.opacity*(1-k)});hlc(d,BX.oc_ship.stop,w('c4a',19,'stopped')-.1);hlc(d,BX.oc_ship.hard,w('c4a',19,'brief')-.2)});
+/* Ethan Mollick */
+seq('D6',S('c4x',0).a-.35,{src:OCS},g=>{push(.03);const s=S('c4a',20);person(g,'Ethan Mollick','Wharton professor  ·  early tester',318,150,s.a-.1);
+  const c=crop(g,'oc_moll.jpg',204,308,676,262,1.9,318,340);enter(c.el,w('c4a',20,'Wharton')-.1);hlc(c,BX.oc_moll.b12,w('c4a',20,'very uneven')-.2);hlc(c,BX.oc_moll.b22,w('c4a',20,'harder')-.2)});
+/* what it looks like in practice */
+seq('E1',S('c4x',2).a-.3,{src:'examples from Theo Browne’s letter, as reported by Decrypt'},g=>{push(.04);
+  [['<rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4"/><circle cx="15.5" cy="13" r=".7"/><circle cx="18" cy="11" r=".7"/>','a game level'],['<path d="M12 14l4-4"/><path d="M3.3 19a10 10 0 1 1 17.4 0"/>','a slow computer'],['<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>','two original levels']].forEach(([d,l],i)=>{
+    const c=mk(g,'card',`<div style="position:absolute;left:0;right:0;top:70px;text-align:center">${SV(d,110)}</div><div class="sub" style="left:0;right:0;top:230px;text-align:center;font-size:34px;color:#d6d6d6">${l}</div>`,`left:${210+i*520}px;top:360px;width:460px;height:340px`);enter(c,S('c4x',0).a+.2+i*.7,{f:i})})});
+seq('E2',S('c4x',4).a-.3,{src:DCS,light:1},g=>{const bw=pg(g,'dc_tong.jpg',900),s=S('c4x',2);cam(bw,[[s.a-.3,V(211,340,940)],[S('c4x',3).b+.6,V(221,350,920)]]);hl(bw,BX.dc_tong.two,S('c4x',3).a+.2)});
+seq('E2b',S('c4x',6).a-.3,{src:'illustration  ·  the question is quoted from the letter'},g=>{push(.035);const s4=S('c4x',4),s5=S('c4x',5);
+  const u=mk(g,'','Build a new level for the game.','position:absolute;right:330px;top:250px;background:#2f2f2f;color:#f1f1f1;font:500 40px Inter;padding:26px 36px;border-radius:34px 34px 8px 34px;white-space:pre');enter(u,s4.a-.2,{dy:18});
+  const sep=mk(g,'sub','—  2 hours later  —','left:0;right:0;top:400px;text-align:center;font-size:28px');fade(sep,s4.a+.4);
+  const m=mk(g,'card','','left:330px;top:470px;width:1180px;height:270px;border-radius:34px 34px 34px 8px');mk(m,'sub','GPT-6.2 Astra  ·  blocked','left:40px;top:30px;font-size:27px;color:#e9b44c');const q=mk(m,'','',"position:absolute;left:40px;top:92px;width:1100px;font:500 40px/1.4 'JBM',monospace;color:#f1f1f1");
+  enter(m,s4.a+.9,{dy:18,f:1});const Q='does r24\'s reviewer write it\'s clips to 24_g521.mp4 or 24_p11.mp4?',a=s4.a+1.5,b=s4.b-.2;cue('type',a,b);on(t=>{q.textContent=typed(Q,t,a,b)});
+  cue('tick',s5.a+.3);on(t=>{const k=eo(prog(t,s5.a+.2,s5.a+.6));u.style.boxShadow=`0 0 0 ${5*k}px rgba(25,195,125,${.35*k})`;u.style.outline=`2.5px solid rgba(25,195,125,${k})`})});
+seq('E2c',S('c4x',7).a-.3,{src:DCS,light:1},g=>{const bw=pg(g,'dc_tong.jpg',900),s=S('c4x',6);cam(bw,[[s.a-.3,V(211,112,940)],[s.b+.6,V(221,120,920)]]);hl(bw,BX.dc_tong.tong,w('c4x',6,'speaks')-.2);hl(bw,BX.dc_tong.unp,s.b-.6)});
+/* one question, two answers */
+seq('E3',S('c4x',11).a-.3,{src:'illustration of the exchange  ·  quote: decrypt.co'},g=>{push(.03);const s7=S('c4x',7),s8=S('c4x',8),s9=S('c4x',9),s10=S('c4x',10);
+  const qn=mk(g,'','Why are worktrees slow on this computer?','position:absolute;left:0;right:0;top:120px;text-align:center;font:500 44px Inter;color:#f1f1f1');enter(qn,w('c4x',7,'asked why')-.2,{dy:16});
+  const A=mk(g,'card','','left:150px;top:250px;width:780px;height:470px;overflow:hidden'),B=mk(g,'card','','left:990px;top:250px;width:780px;height:470px');mk(A,'sub','GPT-6.2 Astra','left:40px;top:28px;color:#d6d6d6');mk(B,'sub','Claude Opus 5.5','left:40px;top:28px;color:#d6d6d6');
+  enter(A,s8.a-.3);enter(B,s9.a-.1,{f:1});
+  for(let p=0;p<4;p++)for(let l=0;l<3;l++){const e=mk(A,'','',`position:absolute;left:40px;top:${96+p*90+l*24}px;height:12px;border-radius:6px;background:#3a3a3d;width:${[690,640,700,520,680,700,610,430,700,660,690,360][p*3+l]}px`);const at=s8.a+.1+(p*3+l)*(s8.b-s8.a)/13;on(t=>{e.style.clipPath=`inset(0 ${100-100*prog(t,at,at+.3)}% 0 0)`})}
+  cue('count',s8.a+.1,s8.b-s8.a-.4);const one=mk(B,'','',"position:absolute;left:40px;top:200px;font:500 42px 'JBM',monospace;color:#19c37d;white-space:pre");const a=w('c4x',10,'It\'s because')-.3;cue('type',a,a+1.1);on(t=>{one.textContent=typed('it\'s because the ssd is slow',t,a,a+1.1)});
+  const c=crop(g,'dc_ssd.jpg',398,350,566,50,1.6,507,790);enter(c.el,a+.7);hlc(c,BX.dc_ssd.ssd,a+1.2)});
+/* the same level twice */
+seq('E4',S('c4b',0).a-.35,{src:'as reported by decrypt.co'},g=>{push(.03);const s11=S('c4x',11),s12=S('c4x',12),BELL='<path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10.3 21a1.94 1.94 0 0 0 3.4 0"/>';
+  [['Tester 1','Outer Wilds',130],['Tester 2','Majora’s Mask',570]].forEach(([a,b2,x],i)=>{const r=mk(g,'card',`<div class="sub" style="left:32px;top:24px;font-size:26px">${a}  ·  wants a new level for</div><div class="t" style="left:32px;top:70px;font-weight:600">${b2}</div>`,`left:${x}px;top:210px;width:410px;height:150px`);enter(r,w('c4x',11,i?'another tester':'he and')-.2,{f:i});
+    const ar=mk(g,'sub','↓',`left:${x+180}px;top:372px;font-size:56px;color:#6a6a6d`);fade(ar,w('c4x',11,'both got')-.2);
+    const o=mk(g,'card',`<div style="position:absolute;left:32px;top:36px">${SV(BELL,74,'#19c37d')}</div><div class="t" style="left:124px;top:38px;font-weight:650;font-size:44px">Bellwether</div><div class="sub" style="left:126px;top:102px;font-size:27px">water level  ·  bells</div>`,`left:${x}px;top:470px;width:410px;height:180px;border-color:#19c37d`);enter(o,s12.a+.1,{f:2,snd:i?null:'pop'})});
+  const c=crop(g,'dc_ssd.jpg',398,420,566,226,1.3,1060,320);enter(c.el,s11.a+1.2);hlc(c,BX.dc_ssd.bell,w('c4x',12,'Bellwether')-.6)});
+/* the same people, impressed */
+seq('F1',S('c4b',5).a-.3,{src:'officechai.com (embedded post)  ·  decrypt.co'},g=>{push(.025);const s0=S('c4b',0);
+  person(g,'Ethan Mollick','same post, second half',110,150,s0.a);const c=crop(g,'oc_moll.jpg',204,308,676,262,1.25,110,290);enter(c.el,s0.a+.2);hlc(c,[...BX.oc_moll.b42,...BX.oc_moll.b32],w('c4b',2,'playable')-.3);
+  person(g,'Theo Browne','same letter',1010,150,S('c4b',1).a);const d=crop(g,'dc_praise.jpg',398,150,566,256,1.42,1010,290);enter(d.el,S('c4b',1).a+.2,{f:1});
+  hlc(d,BX.dc_praise.rev,w('c4b',3,'code review')-.2);hlc(d,BX.dc_praise.w3d,w('c4b',3,'three D')-.2);hlc(d,BX.dc_praise.save,w('c4b',4,'twenty-five')-.3)});
+seq('F2',S('c4b',7).a-.3,{src:'bravenewcoin.com  ·  Nov 18'},g=>{push(.035);const s=S('c4b',5);person(g,'Derya Unutmaz','researcher  ·  replying to Shumer',272,300,s.a);
+  const c=crop(g,'bn_moll.jpg',108,306,870,94,1.58,272,470);enter(c.el,s.a+.5);hlc(c,BX.bn_moll.opp,w('c4b',5,'exact opposite')-.2);hlc(c,BX.bn_moll.amaz,w('c4b',6,'amazing')-.15)});
+seq('F3',S('c4b',9).a-.3,{},g=>{push(.04);const r=(y,l,ic,col,at)=>{const a=mk(g,'t',l,`left:520px;top:${y}px;font-size:56px;font-weight:600`),b=mk(g,'ico',ic,`left:1290px;top:${y-6}px;width:86px;height:86px;border-radius:50%;border-color:${col}`);enter(a,at,{dy:18});enter(b,at+.5,{dy:10,snd:'tick'})};
+  r(400,'Is it capable?',CK(46,'#19c37d'),'#19c37d',S('c4b',7).a);r(580,'Is it easy to work with?','<span style="font:700 50px Inter;color:#e9b44c">?</span>','#e9b44c',S('c4b',8).a)});
+/* four complaints that repeat */
+seq('F4',DUR,{src:'recurring complaints across the early reviews'},g=>{push(.03);
+  [['■','stops early','before the job is done'],['#','dense shorthand','hard to follow'],['?','asks mid-job','questions you can’t answer'],['!','hides blockers','doesn’t say it hit a wall']].forEach(([ic,a,b],i)=>{
+    const c=mk(g,'card',`<div class="ico" style="left:44px;top:62px;width:106px;height:106px;border-radius:28px;font:700 54px Inter;color:#e9b44c">${ic}</div><div class="t" style="left:186px;top:58px;font-size:46px;font-weight:650">${a}</div><div class="sub" style="left:188px;top:126px">${b}</div>`,`left:${180+(i%2)*800}px;top:${240+Math.floor(i/2)*290}px;width:760px;height:232px`);enter(c,S('c4b',9).a+.15+i*.2,{snd:null});const T=S('c4b',10+i).a;cue('pop',T-.08,i);on(t=>{const k=eo(prog(t,T-.1,T+.3));c.style.opacity=c.style.opacity*lerp(.26,1,k)})})});
+finish();
+</script></body></html>

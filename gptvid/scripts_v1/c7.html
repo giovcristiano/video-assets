@@ -1,0 +1,25 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c7';window.GOFF=798;window.END_FADE=1.5;</script><script src="kit.js"></script>
+<script>
+const s=i=>S('c7',i),w=(i,x,d)=>W('c7',i,x,d);
+seq('K1',s(2).a-.45,{src:'artificialanalysis.ai  ·  Intelligence Index, Nov 19'},g=>{push(.035,1.08);
+  bars(g,{x:170,y:330,w:1000,labW:380,max:70,h:84,gap:44,items:[{n:'Claude Fable 5.2',v:65,at:s(0).a+.1,cls:'or'},{n:'GPT-6.2 Astra',v:62,at:s(0).a+.5,cls:'hi'},{n:'Gemini 4 Neon',v:61,at:s(0).a+.9,cls:'bl'}]})});
+seq('K2',s(8).a-.3,{src:'artificialanalysis.ai  ·  decrypt.co (embedded post)'},g=>{push(.03);
+  const card=(x,q,big,sub,at)=>{const c=mk(g,'card',`<div class="t" style="left:40px;right:30px;top:40px;font-weight:650;font-size:38px;white-space:normal;line-height:1.2">${q}</div><div class="bn" style="left:38px;top:176px;font-size:84px">${big}</div><div class="sub" style="left:40px;top:292px;font-size:25px">${sub}</div>`,`left:${x}px;top:210px;width:540px;height:370px`);enter(c,at);return c};
+  const c1=card(110,'Can it do it?','65 · 62 · 61','Fable · Astra · Neon, Intelligence Index',s(2).a-.3),c2=card(690,'What does it cost?','<span class="u">$</span>27 · <span class="g"><span class="u">$</span>4</span> · <span class="u">$</span>6','per index task, same three models',s(4).a-.2),c3=card(1270,'What is it like to work with?','<span class="amber">?</span>','no benchmark answers this one',s(5).a-.2);
+  cue('tick',s(6).a+.4);cue('tick',s(7).a+.5);on(t=>{const k=eo(prog(t,s(6).a+.3,s(6).a+.8)),j=eo(prog(t,s(7).a+.4,s(7).a+.9)),d=eo(prog(t,s(3).a+.2,s(3).a+.9));c1.style.opacity=c1.style.opacity*(1-.45*d);c2.style.borderColor=`rgba(${lerp(53,25,k)},${lerp(53,195,k)},${lerp(54,125,k)},1)`;c3.style.borderColor=`rgba(${lerp(53,233,j)},${lerp(53,180,j)},${lerp(54,76,j)},1)`});
+  const c=crop(g,'dc_alt.jpg',398,384,566,104,1.56,518,680);enter(c.el,s(7).a+.5);hlc(c,BX.dc_alt.bq,s(7).a+1.1)});
+seq('K3',DUR,{},g=>{push(.05);const R=210,C=[[960,400],[790,660],[1130,660]],L=['smart','cheap','pleasant<br>to work with'],at=[s(8).a-.1,s(9).a-.1,s(10).a-.1];
+  C.forEach(([x,y],i)=>{const e=mk(g,'','',`position:absolute;left:${x-R}px;top:${y-R}px;width:${2*R}px;height:${2*R}px;border-radius:50%;border:3px solid #5a5a5d;background:rgba(255,255,255,.035)`);const l=mk(g,'t',L[i],`left:${x-R+(i===1?-40:i===2?40:0)}px;width:${2*R}px;top:${y+(i?40:-150)}px;text-align:center;font-size:40px;font-weight:600;white-space:normal;line-height:1.15`);cue('pop',at[i],i);
+    on(t=>{const u=eback(prog(t,at[i],at[i]+.45));e.style.transform=`scale(${u})`;e.style.opacity=prog(t,at[i],at[i]+.15);l.style.opacity=eo(prog(t,at[i]+.1,at[i]+.4))})});
+  const mid=mk(g,'','','position:absolute;left:900px;top:520px;width:120px;height:120px;border-radius:50%;background:#19c37d');cue('chime',w(11,'all three')-.1);on(t=>{const k=eo(prog(t,w(11,'all three')-.15,w(11,'all three')+.5));mid.style.opacity=k;mid.style.transform=`scale(${lerp(.3,1,eback(k))})`;mid.style.boxShadow=`0 0 ${70*k}px rgba(25,195,125,${.6*k})`})});
+finish();
+</script></body></html>

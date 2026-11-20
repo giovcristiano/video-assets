@@ -1,0 +1,118 @@
+[
+ {
+  "name": "safe",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h2:has-text('Stay safe with checkpoints and permissions')",
+  "clip_h": 1000,
+  "find": {
+   "h": "h2:has-text('Stay safe with checkpoints and permissions')",
+   "auto": "li:has-text('a classifier reviews most actions')",
+   "manual": "li:has-text('Claude asks before file edits and shell commands')",
+   "accept": "li:has-text('Claude edits files and runs common filesystem commands')",
+   "plan": "li:has-text('Claude explores and proposes a plan')"
+  },
+  "ranges": {
+   "remote": "Actions that affect remote systems \\(databases, APIs, deployments\\) can.t be checkpointed\\.",
+   "esc2": "press Esc twice to rewind to a previous state",
+   "rev": "File edits are reversible\\.",
+   "manualr": "Manual: Claude asks before file edits and shell commands",
+   "acceptr": "Accept edits: Claude edits files and runs common filesystem commands like mkdir and mv without asking, still asks for other commands",
+   "planr": "Plan: Claude explores and proposes a plan without editing your source files",
+   "autor": "Auto: a classifier reviews most actions in the background and blocks the risky ones instead of asking you\\."
+  }
+ },
+ {
+  "name": "blocks",
+  "url": "https://code.claude.com/docs/en/permission-modes",
+  "anchor": "h3:has-text('What the classifier blocks by default')",
+  "clip_h": 720,
+  "find": {
+   "h": "h3:has-text('What the classifier blocks by default')"
+  },
+  "ranges": {
+   "b1": "Downloading and executing code, like curl \\| bash",
+   "b2": "Sending sensitive data to external endpoints",
+   "b3": "Production deploys and migrations",
+   "b4": "Mass deletion on cloud storage",
+   "b7": "Irreversibly destroying files that existed before the session",
+   "b8": "^Force push$",
+   "lbl": "Blocked by default"
+  }
+ },
+ {
+  "name": "warn",
+  "url": "https://code.claude.com/docs/en/permission-modes",
+  "anchor": "text=/Auto mode reduces permission prompts but does not guarantee safety/",
+  "clip_h": 330,
+  "above": 150,
+  "find": {
+   "p": "text=/Auto mode reduces permission prompts but does not guarantee safety/"
+  },
+  "ranges": {
+   "w1": "Auto mode reduces permission prompts but does not guarantee safety\\.",
+   "w2": "not as a replacement for review on sensitive operations\\."
+  }
+ },
+ {
+  "name": "modes",
+  "url": "https://code.claude.com/docs/en/permission-modes",
+  "anchor": "h2:has-text('Available modes')",
+  "clip_h": 640,
+  "find": {
+   "h": "h2:has-text('Available modes')",
+   "table": "table",
+   "bypass": "tr:has-text('Isolated containers and VMs only')",
+   "auto": "tr:has-text('Long tasks, reducing prompt fatigue')",
+   "def": "tr:has-text('Reviewing every action yourself')"
+  },
+  "ranges": {
+   "iso": "Isolated containers and VMs only",
+   "every": "^Everything$"
+  }
+ },
+ {
+  "name": "ckpt",
+  "url": "https://code.claude.com/docs/en/checkpointing",
+  "anchor": "h2:has-text('How checkpoints work')",
+  "clip_h": 1180,
+  "find": {
+   "h": "h2:has-text('How checkpoints work')",
+   "rw": "h3:has-text('Rewind and summarize')"
+  },
+  "ranges": {
+   "before": "captures the state of your code before each prompt you send that starts a turn",
+   "every": "Every prompt you send that starts a turn creates a new checkpoint",
+   "esc2": "press Esc twice when the prompt input is empty, to open the rewind menu",
+   "o1": "Restore code and conversation: revert both code and conversation to that point",
+   "o2": "Restore conversation: rewind to that message while keeping current code",
+   "o3": "Restore code: revert file changes while keeping the conversation"
+  }
+ },
+ {
+  "name": "limits",
+  "url": "https://code.claude.com/docs/en/checkpointing",
+  "anchor": "h2:has-text('Limitations')",
+  "clip_h": 420,
+  "find": {
+   "h": "h2:has-text('Limitations')",
+   "bash": "h3:has-text('Bash command changes not tracked')"
+  },
+  "ranges": {
+   "only": "A file that only Bash commands changed isn.t tracked and stays as it is\\.",
+   "git": "To revert it, use version control, such as Git\\."
+  }
+ },
+ {
+  "name": "notgit",
+  "url": "https://code.claude.com/docs/en/checkpointing",
+  "anchor": "h3:has-text('Not a replacement for version control')",
+  "clip_h": 300,
+  "find": {
+   "h": "h3:has-text('Not a replacement for version control')"
+  },
+  "ranges": {
+   "s1": "Checkpoints are designed for quick, session-level recovery\\.",
+   "s2": "continue using version control, such as Git"
+  }
+ }
+]

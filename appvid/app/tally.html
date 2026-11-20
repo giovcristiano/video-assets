@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tally</title>
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%}
+body{background:#0e1116;color:#eef1f5;font:16px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,Inter,sans-serif;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1120px;margin:0 auto;padding:44px 40px;display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
+.side{position:sticky;top:44px}
+h1{font-size:30px;margin:0;letter-spacing:-.02em}
+.date{color:#8b93a1;margin-top:4px}
+.ring{position:relative;width:220px;height:220px;margin:34px 0 22px}
+.ring svg{transform:rotate(-90deg)}
+.ring .n{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
+.ring .n b{font-size:56px;letter-spacing:-.03em;line-height:1}
+.ring .n span{color:#8b93a1;margin-top:6px}
+.msg{color:#c7ccd6;font-size:17px;max-width:280px}
+.list{display:flex;flex-direction:column;gap:14px}
+.habit{display:flex;align-items:center;gap:18px;background:#161a22;border:1px solid #222834;border-radius:18px;padding:16px 18px;transition:border-color .2s,background .2s}
+.habit.done{border-color:#1f5c4f;background:#141d1f}
+.tick{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid #3a4352;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s}
+.habit.done .tick{background:#34d399;border-color:#34d399}
+.tick svg{opacity:0;transition:opacity .2s}.habit.done .tick svg{opacity:1}
+.mid{flex:1;min-width:0}
+.name{font-size:19px;font-weight:600}
+.dots{display:flex;gap:7px;margin-top:9px}
+.dots i{width:22px;height:8px;border-radius:4px;background:#262d3a}
+.dots i.on{background:#34d399}.dots i.today{outline:1.5px solid #5b6577;outline-offset:2px}
+.streak{text-align:right;min-width:92px}
+.streak b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.1}
+.streak span{color:#8b93a1;font-size:13px}
+.del{background:none;border:0;color:#5b6577;font-size:22px;cursor:pointer;padding:4px 6px;border-radius:8px}
+.del:hover{color:#f87171;background:#1f232c}
+form{display:flex;gap:12px;margin-top:8px}
+input{flex:1;background:#161a22;border:1px solid #222834;border-radius:14px;color:inherit;font:inherit;padding:15px 16px;outline:none}
+input:focus{border-color:#34d399}
+form button{background:#34d399;color:#06281f;border:0;border-radius:14px;font:inherit;font-weight:700;padding:0 22px;cursor:pointer}
+.empty{color:#8b93a1;padding:30px 4px}
+@keyframes rowin{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
+.habit.in{animation:rowin .34s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pop{0%{transform:scale(.72)}55%{transform:scale(1.13)}100%{transform:scale(1)}}
+.habit.pop .tick{animation:pop .36s ease-out both}
+@keyframes draw{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
+.habit.pop.done .tick path{stroke-dasharray:24;animation:draw .3s .08s ease-out both}
+@keyframes bump{from{transform:translateY(9px);opacity:0}to{transform:none;opacity:1}}
+.habit.pop .streak b{animation:bump .32s ease-out both}
+@keyframes dotin{from{transform:scaleX(.15);opacity:.2}to{transform:none;opacity:1}}
+.dots i.fresh{animation:dotin .4s ease-out both}
+.film input{caret-color:transparent}.film input.focus{border-color:#34d399}html.film{overflow:hidden}
+.v1 .ring,.v1 .msg,.v1 .dots,.v1 .del{display:none}.v1 .wrap{grid-template-columns:1fr;max-width:760px;gap:26px}.v1 .side{position:static}
+@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:20px;padding:26px 18px}.side{position:static;display:grid;grid-template-columns:1fr auto;align-items:center}.ring{width:120px;height:120px;margin:0;grid-row:1/3;grid-column:2}.ring svg{width:120px;height:120px}.ring .n b{font-size:30px}.ring .n span{font-size:11px;margin-top:2px}.msg{font-size:15px}.streak{min-width:64px}.streak b{font-size:22px}.dots i{width:16px}}
+</style></head><body>
+<div class="wrap">
+  <div class="side">
+    <div><h1>Tally</h1><div class="date" id="date"></div></div>
+    <div class="ring"><svg width="220" height="220" viewBox="0 0 220 220"><circle cx="110" cy="110" r="96" fill="none" stroke="#1c212b" stroke-width="16"/><circle id="arc" cx="110" cy="110" r="96" fill="none" stroke="#34d399" stroke-width="16" stroke-linecap="round" stroke-dasharray="603.2" stroke-dashoffset="603.2" style="transition:stroke-dashoffset .5s"/></svg>
+      <div class="n"><b id="count"></b><span>done today</span></div></div>
+    <div class="msg" id="msg"></div>
+  </div>
+  <div>
+    <div class="list" id="list"></div>
+    <form id="add"><input id="new" placeholder="Add a habit, e.g. Read 10 pages" maxlength="40" autocomplete="off"><button>Add</button></form>
+  </div>
+</div>
+<script>
+// A day is named by the user's own calendar date, not UTC, so "today" is right in every time zone.
+const key = d => d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+const daysAgo = n => { const d = new Date(); d.setDate(d.getDate() - n); return key(d); };
+const Q = new URLSearchParams(location.search);
+if (Q.get('clock')) { const T = +Q.get('clock'), RD = Date; window.Date = class extends RD { constructor(...a) { if (a.length) super(...a); else super(T); } static now() { return T; } }; }   // filming: a fixed clock
+const STORE = 'tally.' + (Q.get('store') || 'v1');
+const V = +(Q.get('v') || 4);          // which step of the build to show
+document.documentElement.className = 'v' + V + (Q.get('film') ? ' film' : '');
+let fx = {}, seq = 0;                    // what just changed, so it can animate in
+const tickKey = () => V >= 3 ? daysAgo(0) : new Date().toISOString().slice(0, 10);   // before the fix: the tick was filed under the UTC date
+let habits = [];
+if (V >= 4) { try { habits = JSON.parse(localStorage.getItem(STORE)) || []; } catch (e) { habits = []; } }
+const save = () => { if (V >= 4) { try { localStorage.setItem(STORE, JSON.stringify(habits)); } catch (e) {} } };
+
+function streak(h) {                       // days in a row, ending today (or yesterday if today isn't ticked yet)
+  let n = 0, i = h.done[daysAgo(0)] ? 0 : 1;
+  while (h.done[daysAgo(i)]) { n++; i++; }
+  return n;
+}
+function render() {
+  const today = daysAgo(0), doneToday = habits.filter(h => h.done[today]).length;
+  document.getElementById('date').textContent = new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
+  document.getElementById('count').textContent = doneToday + ' / ' + habits.length;
+  document.getElementById('arc').style.strokeDashoffset = 603.2 * (1 - (habits.length ? doneToday / habits.length : 0));
+  document.getElementById('msg').textContent = !habits.length ? 'Add your first habit to get started.' : doneToday === habits.length ? 'All done. See you tomorrow.' : (habits.length - doneToday) + ' to go today.';
+  const list = document.getElementById('list'); list.innerHTML = habits.length ? '' : '<div class="empty">No habits yet.</div>';
+  habits.forEach(h => {
+    const s = streak(h), row = document.createElement('div'); row.className = 'habit' + (h.done[today] ? ' done' : '') + (fx.add === h ? ' in' : '') + (fx.tick === h ? ' pop' : '');
+    let dots = ''; for (let i = 6; i >= 0; i--) dots += '<i class="' + (h.done[daysAgo(i)] ? 'on' : '') + (i === 0 ? ' today' : '') + (fx.tick === h && fx.day === daysAgo(i) && h.done[daysAgo(i)] ? ' fresh' : '') + '"></i>';
+    row.innerHTML = '<button class="tick" aria-label="Mark done"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#06281f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>' +
+      '<div class="mid"><div class="name"></div><div class="dots">' + dots + '</div></div>' +
+      '<div class="streak"><b>' + s + '</b><span>day streak</span></div><button class="del" aria-label="Delete">×</button>';
+    row.querySelector('.name').textContent = h.name;
+    row.querySelector('.tick').onclick = () => { const k = tickKey(); if (h.done[k]) delete h.done[k]; else h.done[k] = true; fx = { tick: h, day: k }; save(); render(); };
+    row.querySelector('.del').onclick = () => { if (confirm('Delete "' + h.name + '"?')) { habits = habits.filter(x => x !== h); fx = {}; save(); render(); } };
+    list.appendChild(row);
+  });
+  fx = {};
+}
+document.getElementById('add').onsubmit = e => {
+  e.preventDefault(); const el = document.getElementById('new'), name = el.value.trim(); if (!name) return;
+  const h = { id: ++seq, name, done: {} }; habits.push(h); el.value = ''; fx = { add: h }; save(); render();
+};
+render();
+</script></body></html>

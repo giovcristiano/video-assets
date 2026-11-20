@@ -1,0 +1,37 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="app.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script><script src="film.js"></script>
+<script>const PAGE='c1';window.GOFF=70;</script><script src="kit.js"></script><script src="lib.js"></script><script src="live.js"></script>
+<script>
+const s=i=>S('c1',i),w=(i,x,d)=>W('c1',i,x,d);
+/* same steps in other tools: only the button names change */
+seq('A',s(2).a-.3,{src:'chat: illustration  ·  right: the real app'},g=>{push(.02);const W=workspace(g,{y:150,h:810,app:{data:DEMO}});W.C.sent('Just me, on my phone and my laptop. I can add a habit…',-9,{fs:21}).reply('Here it is.',-9,{dur:.01,chip:'Habit tracker',quiet:1});
+  const V=[['#d97757','Share'],['#3fae7c','Publish'],['#5b8def','Deploy']],bt=w(1,'button')-.2,T=[bt,bt+.6,bt+1.2],sh=W.P.btn('share');
+  ['one tool','another','a third'].forEach((n,i)=>{const e=mk(g,'chip',n,`left:${70+i*196}px;top:70px;font-size:27px;padding:11px 22px`);const at=i?T[i-1+1]-.0:0;enter(e,.15+i*.12,{dy:-12,snd:null});on(t=>{let k=0;if(t>=T[1]&&i==1)k=1;if(t>=T[2]&&i==2)k=1;if(t<T[1]&&i==0)k=1;if(t>=T[2]&&i!=2)k=0;if(t>=T[1]&&t<T[2]&&i!=1)k=0;e.style.borderColor=k?V[i][0]:'#3b3b3c';e.style.color=k?'#fff':'#8d8a80'})});
+  T.slice(1).forEach(x=>cue('tick',x));on(t=>{const i=t>=T[2]?2:(t>=T[1]?1:0),c=V[i][0];sh.textContent=V[i][1];sh.style.background=c;sh.style.borderColor=c;sh.style.color='#fff';W.C.sd.style.background=c;const k=Math.max(Math.sin(Math.PI*prog(t,T[1]-.05,T[1]+.4)),Math.sin(Math.PI*prog(t,T[2]-.05,T[2]+.4)),Math.sin(Math.PI*prog(t,bt-.4,bt)));sh.style.transform=`scale(${1+.3*k})`;sh.style.boxShadow=`0 0 0 ${10*k}px ${c}55`})});
+/* what "app" means: one web page that reshapes itself */
+seq('B',s(5).a-.3,{src:'the real app, running live  ·  the window is being resized'},g=>{push(.015);const tp=w(4,'a phone')-.55,tt=w(4,'a tablet')-.5,tl=w(4,'a laptop')-.45;
+  const L=liveApp(g,{x:320,y:140,w:1280,h:780,vw:1040,v:4,data:DEMO,center:1});L.wrap.style.boxShadow='0 0 0 5px #2a2f3a,0 40px 110px rgba(0,0,0,.6)';L.width(tp,tp+.8,1040,390).width(tt,tt+.6,390,820).width(tl,tl+.6,820,1040);[tp,tt,tl].forEach(x=>cue('whoosh',x));
+  const chip=mk(g,'chip',SV(IC.globe,34,CL)+'<span style="margin-left:14px">one web page</span>','left:320px;top:52px;display:flex;align-items:center');enter(chip,w(3,'web page')-.3,{dy:16,f:1});
+  const lab=mk(g,'t','','left:660px;width:600px;top:948px;text-align:center;font-size:36px;font-weight:600;color:#f1efe8');on(t=>{lab.textContent=t>=tl+.3?'laptop':(t>=tt+.3?'tablet':(t>=tp+.4?'phone':'laptop'));lab.style.opacity=prog(t,s(2).a,s(2).a+.3)});
+  const ni=mk(g,'chip','<span style="position:relative;display:inline-flex">'+SV(IC.down,34,'#9a968c')+'<span style="position:absolute;left:-3px;right:-3px;top:15px;height:3px;background:#e06c5f;transform:rotate(-38deg);border-radius:2px"></span></span><span style="margin-left:14px">nothing to install</span>','left:1264px;top:52px;display:flex;align-items:center');enter(ni,w(4,'without installing')-.25,{dy:16,f:2})});
+/* your role */
+seq('C',DUR,{src:'chat: illustration  ·  the real app and its real code'},g=>{push(.015);const W=workspace(g,{y:190,h:790,app:{data:DEMO},ph:'Reply…'}),d=w(8,'describe')-.3,ts=w(8,'you test')-.1,cp=w(8,'complain')-.3,ai=s(9).a-.15;
+  const you=mk(g,'who','You','left:84px;top:84px;font-size:50px'),r1=mk(g,'role','the programmer','left:210px;top:104px;font-size:32px'),r2=mk(g,'role','the client',`left:210px;top:104px;font-size:32px;color:${CL};font-weight:600`),st=mk(r1,'','','position:absolute;left:-4px;top:19px;height:3px;background:#e06c5f;border-radius:2px;width:0');fade(you,s(5).a-.1);
+  const x1=w(6,'programmer')+.25;cue('tick',x1);cue('pop',s(7).a+.1);on(t=>{r1.style.opacity=prog(t,s(6).a-.1,s(6).a+.2)*(1-prog(t,s(7).a-.1,s(7).a+.2))*lerp(1,.55,prog(t,x1,x1+.3));st.style.width=(prog(t,x1,x1+.3)*104)+'%';const u=eo(prog(t,s(7).a,s(7).a+.35));r2.style.opacity=u;r2.style.transform=`translateY(${(1-u)*10}px)`});
+  const ait=mk(g,'who','The AI',`left:${W.px+14}px;top:84px;font-size:50px`),ar=mk(g,'role','does the typing',`left:${W.px+190}px;top:104px;font-size:32px;color:${CL};font-weight:600`);fade(ait,s(5).a+.2);fade(ar,ai);
+  /* describe, test, complain */
+  ['describe','test','complain'].forEach((n,i)=>{const at=[d,ts,cp][i],e=mk(g,'chip',n,`left:${420+i*0}px;top:96px;font-size:30px;padding:12px 24px;border-color:#6a4a3e`);e.style.left=(430)+'px';on(t=>{const u=eo(prog(t,at,at+.3))*(1-prog(t,[ts,cp,ai][i]-.25,[ts,cp,ai][i]));e.style.opacity=u;e.style.transform=`translateY(${(1-u)*12}px)`});cue('pop',at,i)});
+  W.C.say('Make the streak number bigger than the habit name.',d,ts-.35,ts-.2).reply('Done.',ts-.05,{dur:.1,quiet:1});W.L.css(ts,'.streak b{font-size:40px!important}').tick(0,ts+.55);
+  W.C.say('Now it’s too big. Smaller.',cp,cp+1.0,ai-.2);
+  /* the AI does the typing */
+  const cv=mk(g,'','',`position:absolute;left:${W.px+1.5}px;top:${W.y+63}px;width:${W.pw-3}px;height:${W.h-64.5}px;background:#12100e;border-radius:0 0 22px 22px;overflow:hidden`),cd=mk(cv,'code','','left:44px;top:26px;right:20px;font-size:23px;line-height:1.62');cue('type',ai,DUR-.3);cue('whoosh',ai-.1);
+  on(t=>{const u=eo(prog(t,ai,ai+.4));cv.style.opacity=u;cv.style.transform=`translateY(${(1-u)*30}px)`;const n=Math.round(CODE.length*.5*prog(t,ai,DUR+.5));cd.textContent=CODE.slice(0,n)+(blink(t,true)?'▌':'');cd.style.transform=`translateY(${-Math.max(0,CODE.slice(0,n).split('\n').length-18)*37}px)`})});
+finishLive();
+</script></body></html>

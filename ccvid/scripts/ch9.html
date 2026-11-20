@@ -1,0 +1,101 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<!-- O : five habits, each one a line from the docs shown earlier -->
+<div class="scene" id="O"><div class="grp" id="Og">
+  <div class="rail" id="orail" style="top:232px"></div>
+  <div id="hb1" style="left:325px;top:292px"></div><div id="hb2" style="left:325px;top:404px"></div><div id="hb3" style="left:325px;top:527px"></div>
+  <div id="hb4" style="left:325px;top:671px"></div><div id="hb5" style="left:325px;top:761px"></div>
+</div></div>
+
+<div class="scene" id="F"><div class="grp" id="Fg"><div class="bw" id="bwF" style="left:239px;top:108px"></div></div></div>
+<div class="scene" id="D"><div class="grp" id="Dg"><div class="bw" id="bwD" style="left:239px;top:108px"></div></div></div>
+<div class="scene" id="C"><div class="grp" id="Cg"><div class="bw" id="bwC" style="left:239px;top:108px"></div></div></div>
+
+<!-- T : real terminal — type claude -->
+<div class="scene" id="T"><div class="grp" id="Tg"><div id="Ti" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="twin" id="rwin" style="left:257px;top:34px;width:1406px;height:1014px"><div class="bar"></div>
+    <div id="rclip" style="position:relative;margin:26px 40px;overflow:hidden"><div id="rin" style="position:relative"><div id="rhost"></div></div></div>
+  </div>
+</div></div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=980.0, END=45.6;
+const cam=(id,c)=>{$(id).style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`};
+const drift=(id,t,a,b,r0,r1,extra='')=>{const g=$(id);g.style.transformOrigin='960px 540px';g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(r0,r1,prog(t,a,b))+Math.sin(t*.33)*.45}deg) ${extra}`};
+const box=(bw,r,pad=4)=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad);
+const ring=(bw,t,a,b)=>{const u=eo(prog(t,a,a+.3))*(1-prog(t,b,b+.25));bw.root.querySelector('.url').style.boxShadow=`0 0 0 3px rgba(217,119,87,${u}), 0 0 0 9px rgba(217,119,87,${.18*u})`};
+/* ---------------- O : five habits ---------------- */
+const ORAIL=mkRail($('orail'),8);
+const HB=[[mkCrop('hb1','bp_spec.jpg',355,78,705,50,1.8),[363.2,92,218,26],3.7],[mkCrop('hb2','bp_check.jpg',355,78,705,56,1.8),[363.2,92,305,30],7.0],[mkCrop('hb3','bp_steer.jpg',355,143,705,68,1.8),[412.2,158,411,18],8.9],
+  [mkCrop('hb4','bp_cost.jpg',355,421,705,38,1.8),[403.2,431,258,20],11.9],[mkCrop('hb5','mem_when.jpg',355,126,705,40,1.8),[363.2,136,594.4,20],14.1]].map(([c,r,a])=>({c,h:c.hl(r[0],r[1],r[2],r[3],3),a}));
+function sceneO(t){
+  const g=$('Og');g.style.transformOrigin='960px 540px';
+  g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(3,-3,prog(t,0,20.3))+Math.sin(t*.33)*.45}deg) scale(${lerp(1,1.05,prog(t,0,20.3))})`;
+  ORAIL.forEach((e,i)=>{e.style.opacity=eo(prog(t,.35+i*.05,.7+i*.05));e.style.background='#8cc084'});
+  HB.forEach(({c,h,a})=>{const u=eo(prog(t,a,a+.5));c.el.style.opacity=prog(t,a,a+.2);c.el.style.transform=`translateY(${(1-u)*44}px) scale(${lerp(.95,1,eback(prog(t,a,a+.5)))})`;showHL(h,t,a+.35,99)});
+}
+/* ---------------- F : the same habits, saved ---------------- */
+const bwF=mkBrowser('bwF','code.claude.com/docs/en/features-overview','feat_build.jpg',760);
+const FH={aS1:box(bwF,[783.2,356,201.8,18]),aS2:box(bwF,[783.2,393,125.2,18]),aH:box(bwF,[783.2,601,83.6,18]),aSub:box(bwF,[783.2,544,188,18]),
+  tS1:bwF.hl(357,350,410,30),tS2:bwF.hl(357,387,410,50),tSub:bwF.hl(357,538,410,50),tH:bwF.hl(357,595,410,30)};
+function sceneF(t){
+  drift('Fg',t,20.3,26.2,-3,3,'scale(1.1)');
+  camPage(bwF,kf(t,[[20.3,{cx:707,cy:480,z:1.45}],[26.2,{cx:707,cy:490,z:1.55}]]));
+  showHL(FH.aS1,t,20.7,26.4);showHL(FH.aS2,t,20.7,26.4);showHL(FH.aH,t,21.4,26.4);showHL(FH.aSub,t,22.1,26.4);
+  showHL(FH.tS1,t,23.5,26.4);showHL(FH.tS2,t,23.5,26.4);showHL(FH.tH,t,23.5,26.4);showHL(FH.tSub,t,23.5,26.4);
+}
+/* ---------------- D : the docs ---------------- */
+const bwD=mkBrowser('bwD','code.claude.com/docs','docs_home.jpg',850);
+function sceneD(t){
+  drift('Dg',t,26.2,30.4,3,-3,'scale(1.1)');
+  camPage(bwD,kf(t,[[26.2,{cx:720,cy:405,z:1.0}],[30.4,{cx:720,cy:412,z:1.04}]]));
+  ring(bwD,t,28.5,30.5);
+}
+/* ---------------- C : the changelog ---------------- */
+const bwC=mkBrowser('bwC','code.claude.com/docs/en/changelog','changelog.jpg',1930);
+const CH={v:bwC.hl(1136,176,62,628)};
+function sceneC(t){
+  drift('Cg',t,30.4,36.8,-3,3,'scale(1.1)');
+  camPage(bwC,kf(t,[[30.4,{cx:720,cy:405,z:1.0}],[32.6,{cx:720,cy:405,z:1.0}],[36.8,{cx:720,cy:860,z:1.0}]]));
+  showHL(CH.v,t,30.8,32.7);
+  ring(bwC,t,35.1,37.0);
+}
+/* ---------------- T : open a terminal, type claude ---------------- */
+let RT=null;const M=CASTS.ui_end.marks;
+async function sceneT(t){
+  drift('Tg',t,36.8,END,2,-2);
+  await RT.seek(warpT(t,[[36.8,M.type_claude-2.5],[39.3,M.type_claude],[40.0,M.typed_claude+.03],[40.3,M.enter],[40.32,M.auto+1.0],[END,M.auto+6.2]]));
+  const cl=RT.cell(),top=t<40.31?0:22,rows=8,wh=50+26+rows*cl.h+4+26;
+  $('rin').style.marginTop=(-top*cl.h)+'px';$('rclip').style.height=(rows*cl.h+4)+'px';$('rwin').style.top=((1080-wh)/2)+'px';$('rwin').style.height=wh+'px';
+  cam('Ti',kf(t,[[36.8,{cx:960,cy:540,z:1.24}],[END,{cx:960,cy:540,z:1.36}]]));
+}
+/* ---------------- master ---------------- */
+const SC=[['O',[[0,20.3]],sceneO],['F',[[20.3,26.2]],sceneF],['D',[[26.2,30.4]],sceneD],['C',[[30.4,36.8]],sceneC],['T',[[36.8,END+.01]],sceneT]];
+const CUTS=[20.3,26.2,30.4,36.8];
+window.setTime=async function(t){
+  for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);if(id==='T'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS,.22,.24),eio(prog(t,END-1.3,END-.05)));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','500 40px Newsreader','400 40px Newsreader'].map(f=>document.fonts.load(f)))).then(()=>preloadAll()).then(()=>{
+  $('T').style.display='block';$('T').style.visibility='hidden';RT=mkRealTerm($('rhost'),CASTS.ui_end,23);return true});
+</script>
+</body></html>

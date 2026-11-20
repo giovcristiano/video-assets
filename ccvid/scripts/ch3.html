@@ -1,0 +1,181 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+.strip{position:absolute;width:1440px;height:264px;border-radius:16px;overflow:hidden;border:1px solid #4a4741;box-shadow:0 50px 120px rgba(0,0,0,.6);background:#191916}
+.strip img{position:absolute;left:0;top:0;width:1440px;height:264px}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<!-- A : the mode line (frames from the official docs clip) + the docs' own list of modes -->
+<div class="scene" id="A"><div class="grp" id="Ag"><div id="Ai" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="strip" id="stripA" style="left:240px;top:96px"><img id="sa0" src="../real/mode_auto.png"><img id="sa1" src="../real/mode_manual.png"><img id="sa2" src="../real/mode_accept.png"><img id="sa3" src="../real/mode_plan.png"><div class="hl" id="saHL" style="left:66px;top:164px;width:800px;height:68px"></div></div>
+  <div class="key c" id="kS" style="left:1250px;top:404px;width:220px;height:104px;font-size:34px">shift ⇧</div>
+  <div class="key c" id="kT" style="left:1490px;top:404px;width:190px;height:104px;font-size:34px">tab ⇥</div>
+  <div id="mlist" style="left:240px;top:548px"></div>
+</div></div></div>
+
+<!-- B : what auto mode blocks (real docs) -->
+<div class="scene" id="B"><div class="grp" id="Bg"><div class="bw" id="bwB" style="left:239px;top:108px"></div></div></div>
+
+<!-- C : real Claude Code — /permissions, Recently blocked; the docs' warning; back to manual -->
+<div class="scene" id="C"><div class="grp" id="Cg">
+  <div id="Ci" style="position:absolute;inset:0;transform-origin:0 0">
+    <div class="twin" id="rwin" style="left:257px;top:34px;width:1406px;height:1014px"><div class="bar"></div>
+      <div style="position:relative;margin:26px 40px"><div id="rhost"></div><div class="rhl" id="ch1"></div><div class="rhl" id="ch2"></div></div>
+    </div>
+  </div>
+  <div id="warnC" style="left:296px;top:430px"></div>
+  <div class="key c" id="kS2" style="left:1290px;top:150px;width:220px;height:104px;font-size:34px">shift ⇧</div>
+  <div class="key c" id="kT2" style="left:1530px;top:150px;width:190px;height:104px;font-size:34px">tab ⇥</div>
+</div></div>
+
+<!-- D : checkpoints (real docs) -->
+<div class="scene" id="D"><div class="grp" id="Dg">
+  <div class="bw" id="bwK" style="left:239px;top:108px"></div>
+  <div class="key c" id="kE1" style="left:1396px;top:800px;width:150px;height:104px;font-size:34px">esc</div>
+  <div class="key c" id="kE2" style="left:1566px;top:800px;width:150px;height:104px;font-size:34px">esc</div>
+</div></div>
+
+<!-- E : the limits, in the docs' words -->
+<div class="scene" id="E"><div class="grp" id="Eg">
+  <div id="lim1" style="left:308px;top:160px"></div><div id="lim2" style="left:308px;top:509px"></div><div id="lim3" style="left:308px;top:658px"></div>
+</div></div>
+
+<!-- F : the mode that skips every check (real docs table) -->
+<div class="scene" id="F"><div class="grp" id="Fg"><div class="bw" id="bwM" style="left:239px;top:108px"></div></div></div>
+
+<!-- G : recap -->
+<div class="scene" id="G"><div class="grp" id="Gg">
+  <div class="strip" id="stripG" style="left:240px;top:250px"><img id="sg0" src="../real/mode_auto.png"><img id="sg1" src="../real/mode_manual.png"><div class="hl" id="sgHL" style="left:66px;top:164px;width:800px;height:68px"></div></div>
+  <div class="key c" id="gS" style="left:300px;top:630px;width:270px;height:124px;font-size:40px">shift ⇧</div>
+  <div class="key c" id="gT" style="left:590px;top:630px;width:230px;height:124px;font-size:40px">tab ⇥</div>
+  <div class="key c" id="gE1" style="left:1160px;top:630px;width:190px;height:124px;font-size:40px">esc</div>
+  <div class="key c" id="gE2" style="left:1370px;top:630px;width:190px;height:124px;font-size:40px">esc</div>
+</div></div>
+
+<!-- H : chapter 4 card -->
+<div class="scene" id="H"><div class="grp" id="Hg">
+  <div class="ibox" id="gbox" style="position:absolute;left:390px;top:396px;width:1140px;height:148px;padding:0 46px;font-size:58px;font-weight:500;border-radius:22px;border-width:2px"><span class="gt">&gt;</span><span id="gtxt"></span><span class="caret" id="gcar"></span></div>
+  <div class="chsub" id="gsub" style="top:592px">Be specific, and give it a way to check its own work.</div>
+  <div class="rail" id="grail" style="top:676px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=291.8, END=133.6;
+const cam=(id,c)=>{$(id).style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`};
+const drift=(id,t,a,b,r0,r1,extra='')=>{const g=$(id);g.style.transformOrigin='960px 540px';g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(r0,r1,prog(t,a,b))+Math.sin(t*.33)*.45}deg) ${extra}`};
+/* ---------------- A ---------------- */
+const ML=mkCrop('mlist','safe.jpg',355,626,705,268,1.7);
+const MH={m:[ML.hl(395.2,760,433.4,20)],a:[ML.hl(395.2,796,632,20),ML.hl(395.2,824,405,20)],p:[ML.hl(395.2,860,561.9,20)],u:[ML.hl(395.2,640,619.7,20),ML.hl(395.2,668,161.4,20)]};
+const MODE_AT=[[9.3,1],[18.72,2],[24.4,3],[29.52,0]];          // which real frame the strip shows from when
+function sceneA(t){
+  drift('Ag',t,0,41.1,-3,3);
+  cam('Ai',kf(t,[[0,{cx:960,cy:236,z:1.24}],[7.6,{cx:968,cy:250,z:1.27}],[8.4,{cx:985,cy:296,z:1.2}],[10.9,{cx:990,cy:300,z:1.22}],[11.9,{cx:960,cy:552,z:1.1}],[32.9,{cx:960,cy:556,z:1.12}],[34.6,{cx:905,cy:468,z:1.27}],[41.1,{cx:895,cy:478,z:1.34}]]));
+  let m=0;for(const [at,k] of MODE_AT)if(t>=at)m=k;for(let i=0;i<4;i++)$('sa'+i).style.opacity=i===m?1:0;
+  const sh=$('saHL');sh.style.opacity=eo(prog(t,2.64,2.95))*(1-prog(t,8.0,8.3));sh.style.transform=`scale(${lerp(1.05,1,eo(prog(t,2.64,2.95)))})`;
+  const ka=eo(prog(t,7.7,8.1));$('kS').style.opacity=ka;$('kT').style.opacity=ka;
+  const P=[[8.64,9.2,9.55],[18.45,18.62,18.95],[24.14,24.3,24.65],[29.26,29.42,29.8]];let ps=null;for(const p of P)if(t>=p[0]-.05&&t<p[2]+.3)ps=p;
+  if(ps){pressKey($('kS'),t,ps[0],ps[2]);pressKey($('kT'),t,ps[1],ps[2])}else{pressKey($('kS'),t,-9,-8);pressKey($('kT'),t,-9,-8)}
+  const li=eback(prog(t,11.3,11.85));$('mlist').style.opacity=prog(t,11.3,11.5);$('mlist').style.transform=`translateY(${(1-eo(prog(t,11.3,11.85)))*70}px) scale(${lerp(.95,1,li)})`;
+  MH.m.forEach(h=>showHL(h,t,13.38,18.5));MH.a.forEach(h=>showHL(h,t,18.72,24.2));MH.p.forEach(h=>showHL(h,t,24.4,29.3));MH.u.forEach(h=>showHL(h,t,29.52,41.3));
+}
+/* ---------------- B ---------------- */
+const bwB=mkBrowser('bwB','code.claude.com/docs/en/permission-modes','blocks.jpg',720);
+const BH=[[316,385.3,41.72],[352,333.6,44.2],[388,260.2,46.7],[568,83.4,48.2],[532,441.3,49.35]].map(([y,w,at])=>({el:bwB.hl(369,y-5,w+32,30),at}));
+function sceneB(t){
+  drift('Bg',t,41.1,53.0,3,-3,'scale(1.1)');
+  camPage(bwB,kf(t,[[41.1,{cx:707,cy:320,z:1.45}],[42.0,{cx:640,cy:380,z:1.85}],[47.6,{cx:644,cy:415,z:1.9}],[48.5,{cx:650,cy:500,z:1.9}],[53.0,{cx:654,cy:507,z:1.96}]]));
+  BH.forEach(o=>showHL(o.el,t,o.at,53.2));
+}
+/* ---------------- C : real terminal ---------------- */
+let RT=null;
+const WC=[[53.0,53.0],[53.5,53.63],[54.5,54.70],[55.05,55.65],[55.2,55.9],[56.15,58.45],[56.3,58.7],[65.65,63.1],[65.9,63.4],[67.62,66.15],[67.8,66.5],[70,68.5]];
+const WN=mkCrop('warnC','warn.jpg',356,128,702,87,1.9),WNh=WN.hl(412.2,151,466,18,3);
+async function sceneC(t){
+  drift('Cg',t,53.0,69.9,-2.2,2.2);
+  cam('Ci',kf(t,[[53.0,{cx:800,cy:790,z:1.5}],[55.0,{cx:800,cy:800,z:1.54}],[56.2,{cx:780,cy:858,z:1.72}],[58.7,{cx:784,cy:862,z:1.76}],[65.5,{cx:790,cy:850,z:1.6}],[66.3,{cx:800,cy:860,z:1.7}],[67.9,{cx:690,cy:930,z:2.0}],[69.9,{cx:694,cy:936,z:2.08}]]));
+  await RT.seek(warpT(t,WC));
+  $('rhost').classList.toggle('coff',!blink(t,(t>53.4&&t<54.7)));
+  const cl=RT.cell(),put=(el,row,col,cols,rows=1)=>{el.style.left=(col*cl.w-9)+'px';el.style.top=(row*cl.h-6)+'px';el.style.width=(cols*cl.w+18)+'px';el.style.height=(rows*cl.h+12)+'px'};
+  const f1=(t>56.3&&t<65.7)?RT.find('No recent blocks'):null;if(f1)put($('ch1'),f1.row,f1.col,61);showHL($('ch1'),t,56.8,58.6);if(!f1)$('ch1').style.opacity=0;
+  const f2=t>67.8?RT.find('manual mode on'):null;if(f2)put($('ch2'),f2.row,f2.col-2,36);showHL($('ch2'),t,68.2,70.2);if(!f2)$('ch2').style.opacity=0;
+  // the docs' warning callout over the terminal
+  const w=$('warnC'),wi=eback(prog(t,58.9,59.4)),wo=1-prog(t,65.45,65.75);w.style.opacity=prog(t,58.9,59.1)*wo;
+  w.style.transform=`translateZ(80px) translateY(${(1-eo(prog(t,58.9,59.4)))*60+(1-wo)*30}px) scale(${lerp(.94,1,wi)+Math.max(0,t-58.9)*.004})`;showHL(WNh,t,61.0,65.5);
+  $('Ci').style.filter=`brightness(${lerp(1,.45,eio(prog(t,58.8,59.3))*(1-eio(prog(t,65.3,65.8))))})`;
+  const ka=eo(prog(t,66.5,66.9));$('kS2').style.opacity=ka;$('kT2').style.opacity=ka;pressKey($('kS2'),t,67.2,68.0);pressKey($('kT2'),t,67.62,68.0);
+}
+/* ---------------- D ---------------- */
+const bwK=mkBrowser('bwK','code.claude.com/docs/en/checkpointing','ckpt.jpg',1180);
+const DH={ev:bwK.hl(391,317.5,508,29),e1:bwK.hl(493.5,723.5,532,29),e2:bwK.hl(359,751.5,50,29),o3:bwK.hl(369,1061.5,516,30),o2:bwK.hl(369,1025.5,585,30),o1:bwK.hl(369,989.5,631,30)};
+function sceneD(t){
+  drift('Dg',t,69.9,84.9,3,-3,'');$('bwK').style.transform='scale(1.1)';
+  camPage(bwK,kf(t,[[69.9,{cx:707,cy:250,z:1.4}],[72.1,{cx:700,cy:292,z:1.8}],[76.5,{cx:704,cy:302,z:1.86}],[77.9,{cx:707,cy:780,z:1.8}],[80.7,{cx:707,cy:822,z:1.85}],[81.4,{cx:700,cy:1010,z:1.9}],[84.9,{cx:704,cy:1020,z:1.96}]]));
+  showHL(DH.ev,t,72.4,76.6);showHL(DH.e1,t,78.1,80.6);showHL(DH.e2,t,78.1,80.6);showHL(DH.o3,t,81.42,85.1);showHL(DH.o2,t,82.66,85.1);showHL(DH.o1,t,83.82,85.1);
+  const ka=eo(prog(t,77.5,77.9))*(1-prog(t,80.4,80.8));$('kE1').style.opacity=ka;$('kE2').style.opacity=ka;pressKey($('kE1'),t,78.3,78.6);pressKey($('kE2'),t,78.72,79.1);
+}
+/* ---------------- E ---------------- */
+const L1=mkCrop('lim1','limits.jpg',355,142,705,170,1.85),L2=mkCrop('lim2','safe.jpg',355,398,705,62,1.85),L3=mkCrop('lim3','notgit.jpg',355,80,705,136,1.85);
+const LH={a:[L1.hl(857,227.9,149.8,20,3),L1.hl(363.2,255.9,375.8,20,3)],b:[L2.hl(975.2,406,57.8,20,3),L2.hl(363.2,434,619.5,20,3)],c:[L3.hl(500.3,164,316.6,20,3)]};
+function sceneE(t){
+  drift('Eg',t,84.9,100.9,-3.5,3.5,`translateZ(${lerp(-60,25,eo(prog(t,84.9,100.9)))}px)`);
+  [['lim1',86.6],['lim2',90.4],['lim3',95.5]].forEach(([id,at],i)=>{const e=$(id),u=eback(prog(t,at,at+.5));e.style.opacity=prog(t,at,at+.2);e.style.transform=`translateZ(${i*18}px) translateY(${(1-eo(prog(t,at,at+.5)))*70}px) scale(${lerp(.94,1,u)})`});
+  LH.a.forEach(h=>showHL(h,t,87.3,101));LH.b.forEach(h=>showHL(h,t,92.3,101));LH.c.forEach(h=>showHL(h,t,96.7,101));
+}
+/* ---------------- F ---------------- */
+const bwM=mkBrowser('bwM','code.claude.com/docs/en/permission-modes','modes.jpg',790);
+const FH={row:bwM.hl(359,615,697,54),iso:bwM.hl(870,619,162,46)};
+function sceneF(t){
+  drift('Fg',t,100.9,114.5,3,-3,'scale(1.1)');
+  camPage(bwM,kf(t,[[100.9,{cx:707,cy:330,z:1.35}],[103.7,{cx:707,cy:560,z:1.68}],[107.5,{cx:712,cy:590,z:1.74}],[108.3,{cx:716,cy:620,z:1.85}],[114.5,{cx:720,cy:626,z:1.93}]]));
+  showHL(FH.row,t,104.1,107.9);showHL(FH.iso,t,108.1,114.7);
+}
+/* ---------------- G ---------------- */
+function sceneG(t){
+  drift('Gg',t,114.5,124.4,-3,3,`translateZ(${lerp(-40,40,prog(t,114.5,124.4))}px)`);
+  const man=t>=121.12;$('sg0').style.opacity=man?0:1;$('sg1').style.opacity=man?1:0;
+  const h=$('sgHL');h.style.opacity=eo(prog(t,116.02,116.3))*(1-prog(t,117.8,118.1))+eo(prog(t,121.2,121.5));
+  const a1=eo(prog(t,115.2,115.6)),a2=eo(prog(t,115.4,115.8));for(const id of ['gS','gT'])$(id).style.opacity=a1*lerp(1,.45,eio(prog(t,117.8,118.1))*(1-eio(prog(t,120.5,120.8))));
+  for(const id of ['gE1','gE2'])$(id).style.opacity=a2*lerp(.45,1,eio(prog(t,117.8,118.1))*(1-eio(prog(t,120.5,120.8))));
+  if(t<118.5){pressKey($('gS'),t,116.1,116.7);pressKey($('gT'),t,116.3,116.7)}else{pressKey($('gS'),t,120.9,121.5);pressKey($('gT'),t,121.08,121.5)}
+  pressKey($('gE1'),t,118.05,118.35);pressKey($('gE2'),t,118.5,118.85);
+}
+/* ---------------- H ---------------- */
+const RAIL=mkRail($('grail'),8);
+function sceneH(t){
+  const g=$('Hg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,124.4,END)))}px) rotateX(${2+Math.sin(t*.4)*.4}deg) rotateY(${lerp(4,-3,prog(t,124.4,END))+Math.sin(t*.5)*.4}deg)`;
+  const mv=eio(prog(t,126.9,127.5)),rail=$('grail');rail.style.transformOrigin='960px 3px';rail.style.transform=`translateY(${lerp(-150,0,mv)}px) scale(${lerp(1.9,1,mv)})`;
+  RAIL.forEach((e,i)=>{const u=eo(prog(t,124.45+i*.03,124.75+i*.03));e.style.opacity=u;const d1=eo(prog(t,124.95,125.3)),d2=eo(prog(t,125.9,126.3));
+    e.style.background=i<2?'#8cc084':(i===2?`rgb(${lerp(217,140,d1)},${lerp(119,192,d1)},${lerp(87,132,d1)})`:(i===3?`rgb(${lerp(58,217,d2)},${lerp(56,119,d2)},${lerp(51,87,d2)})`:'#3a3833'))});
+  const bi=eo(prog(t,127.2,127.65));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  $('gtxt').textContent=typed('Chapter 4',t,128.06,128.75)+typed(': Prompting',t,129.3,130.05);
+  $('gcar').style.opacity=blink(t,(t>128.0&&t<128.8)||(t>129.25&&t<130.1));
+  const si=eo(prog(t,130.5,130.9));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+/* ---------------- master ---------------- */
+const SC=[['A',[[0,41.1]],sceneA],['B',[[41.1,53.0]],sceneB],['C',[[53.0,69.9]],sceneC],['D',[[69.9,84.9]],sceneD],['E',[[84.9,100.9]],sceneE],['F',[[100.9,114.5]],sceneF],['G',[[114.5,124.4]],sceneG],['H',[[124.4,END+.01]],sceneH]];
+const CUTS=[41.1,53.0,69.9,84.9,100.9,114.5,124.4];
+window.setTime=async function(t){
+  for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);if(id==='C'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS),prog(t,END-.3,END));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','500 40px Newsreader','400 40px Newsreader','500 44px Inter'].map(f=>document.fonts.load(f)))).then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))).then(()=>{
+  $('C').style.display='block';$('C').style.visibility='hidden';RT=mkRealTerm($('rhost'),CASTS.ui_auto,23);return true});
+</script>
+</body></html>

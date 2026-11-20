@@ -1,0 +1,70 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c3';window.GOFF=259;</script><script src="kit.js"></script>
+<script>
+const AA19='artificialanalysis.ai  ·  Intelligence Index',AA17='artificialanalysis.ai  ·  Nov 17',w=W;
+chapter(3,'The scoreboard','Nine exams, one number.',S('c3a1',1).a-.35);
+/* nine exams, one score */
+seq('C1',S('c3a1',3).a-.3,{src:'artificialanalysis.ai  ·  Intelligence Index v5.0.1'},g=>{push(.035);const s2=S('c3a1',2);
+  const ROWS=[['coding',['Terminal-Bench 4.0','FrontierCode-AA 2.0'],'coding'],['science',['Terminal-Bench-Science 0.1','CritPt v2'],'science'],['general knowledge',['AA-Omniscience v1.1','HLE-Diamond'],'general knowledge'],['office work',['AA-Briefcase v1.1','AutomationBench-AA','GDP.pdf'],'office work']];let n=0;
+  ROWS.forEach(([lab,items,word],r)=>{const y=236+r*150,at=w('c3a1',2,word)-.15;const l=mk(g,'sub',lab,`left:90px;width:330px;top:${y+16}px;text-align:right;font-size:32px`);fade(l,at);
+    const row=mk(g,'','',`position:absolute;left:460px;top:${y}px;display:flex;gap:18px`);items.forEach(it=>{const c=mk(row,'chip',it,'position:static;font-size:29px');const a0=S('c3a1',1).a+.1+(n++)*.2;cue('tick',a0,n);
+      on(t=>{const u=eback(prog(t,a0,a0+.35)),k=eo(prog(t,at,at+.4));c.style.opacity=prog(t,a0,a0+.12);c.style.transform=`scale(${u})`;c.style.borderColor=`rgba(${lerp(59,25,k)},${lerp(59,195,k)},${lerp(60,125,k)},1)`})})});
+  const ring=mk(g,'','<div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center"><div style="font:700 150px/1 Inter Display,Inter;color:#f5f5f5">1</div><div style="font:500 30px Inter;color:#9a9a9a;margin-top:6px">score</div></div>','position:absolute;left:1390px;top:330px;width:330px;height:330px;border-radius:50%;border:4px solid #19c37d;background:#161617;box-shadow:0 40px 100px rgba(0,0,0,.5)');
+  enter(ring,w('c3a1',2,'one score')-.3)});
+/* the index chart */
+seq('C2',S('c3r',0).a-.35,{src:AA17,light:1},g=>{const bw=pg(g,'aa_p0.jpg',1720),a=S('c3a1',3).a;
+  cam(bw,[[a-.3,V(240,270,960)],[S('c3a1',4).b+.6,V(252,282,930)]]);hl(bw,[[320,425,31,166]],a+.1);hl(bw,[[463,435,31,156]],w('c3a1',4,'five points')+.1)});
+/* the ranking, with the small model */
+seq('C3',S('c3b1',2).a-.3,{src:AA19+', Nov 19'},g=>{push(.03);const r0=S('c3r',0),r1=S('c3r',1),s1=S('c3s',1),s2=S('c3s',2);
+  bars(g,{x:110,y:176,w:1000,labW:400,max:70,h:66,gap:26,items:[{n:'Claude Fable 5.2',v:65,at:w('c3r',0,'sixty-five')-.5,cls:'or'},{n:'GPT-6.2 Astra',v:62,at:r0.a-.25,cls:'hi'},{n:'Gemini 4 Neon',v:61,at:w('c3r',1,'Google')-.2,cls:'bl'}]});
+  bars(g,{x:110,y:486,w:1000,labW:400,max:70,h:66,gap:26,items:[{n:'GPT-6.2 Sol',v:57,at:s1.a-.2,cls:'hi'},{n:'GPT-6 Astra · previous',v:57,at:w('c3s',2,'previous')-.3}]});
+  const c=crop(g,'aa_p0.jpg',280,1102,880,84,1.6,256,716);enter(c.el,w('c3s',2,'fifteen')-.5);hlc(c,BX.aa_p0.ksol,w('c3s',2,'fifteen')-.1);
+  const k=mk(g,'chip','<span class="g">2nd overall</span>','left:1640px;top:270px;font-size:30px');enter(k,S('c3b1',0).a,{dy:14,snd:'tick'})});
+/* where it wins: science */
+seq('C4',w('c3b1',3,'We believe')-.55,{src:AA17},g=>{push(.03);const s=S('c3b1',2);
+  fade(mk(g,'sub','Terminal-Bench-Science 0.1  ·  research work in a terminal','left:110px;top:150px'),s.a);
+  bars(g,{x:110,y:226,w:900,labW:400,max:100,h:66,gap:26,fmt:v=>v.toFixed(1)+'%',items:[{n:'GPT-6.2 Astra',v:78.1,at:w('c3b1',2,'seventy-eight')-.6,cls:'hi'},{n:'Claude Fable 5.2',v:73.3,at:s.a+.5,cls:'or'},{n:'GPT-6.2 Sol',v:67.6,at:s.a+.7},{n:'Gemini 4 Carbon',v:64.8,at:s.a+.9,cls:'bl'},{n:'Claude Opus 5.5',v:59.0,at:s.a+1.1,cls:'or'}]});
+  const c=crop(g,'aa_p0.jpg',280,1276,880,64,1.6,256,740);enter(c.el,w('c3b1',2,'the highest')-.4);hlc(c,BX.aa_p0.ksci,w('c3b1',2,'the highest'))});
+/* OpenAI's boldest line */
+seq('C5',S('c3b1',4).a-.3,{src:'openai.com  ·  Introducing GPT-6.2 Astra and Sol'},g=>{push(.04);const s=S('c3b1',3),a=w('c3b1',3,'We believe')-.25;
+  const q=mk(g,'','“We believe GPT-6.2 Astra is <span class="ul">the best model in the world for scientists</span>.”',"position:absolute;left:260px;width:1400px;top:300px;font:500 80px/1.22 'Newsreader',serif;color:#f4f4f4;letter-spacing:-.01em");
+  const by=mk(g,'sub','OpenAI  ·  launch announcement, 17 November 2026','left:264px;top:660px');const ul=q.querySelector('.ul');ul.style.cssText='background:linear-gradient(#19c37d,#19c37d) no-repeat 0 96%;background-size:0% 5px;padding-bottom:4px;-webkit-box-decoration-break:clone;box-decoration-break:clone';
+  enter(q,a,{dy:26});fade(by,a+.6);cue('tick',w('c3b1',3,'best model'));on(t=>{ul.style.backgroundSize=(100*eio(prog(t,w('c3b1',3,'best model'),w('c3b1',3,'best model')+1.4)))+'% 5px'})});
+/* 3D */
+seq('C6',S('c3b1',6).a-.3,{src:AA17,light:1},g=>{const bw=pg(g,'aa_p1.jpg',1900),s=S('c3b1',4);
+  cam(bw,[[s.a-.3,V(240,1128,960)],[S('c3b1',5).b+.6,V(250,1140,940)]]);hl(bw,BX.aa_p1.hum,w('c3b1',5,'head-to-head'));hl(bw,BX.aa_p1.lead3d,w('c3b1',5,'came out')-.3)});
+/* ARC-AGI-3 */
+seq('C7',S('c3b1',7).a-.3,{src:'arcprize.org  ·  ARC-AGI-3'},g=>{const bw=pg(g,'arc3.jpg',900,'#0c0c0c'),s=S('c3b1',6);cam(bw,[[s.a-.3,V(170,128,1100)],[s.b+.5,V(222,160,996)]])});
+seq('C8',S('c3b1',8).a-.3,{src:'arcprize.org  ·  verified results'},g=>{const bw=pg(g,'arc_res.jpg',900,'#0a0a0a'),s=S('c3b1',7);
+  cam(bw,[[s.a-.3,V(146,90,1150)],[s.b+.8,V(160,100,1122)]]);hl(bw,BX.arc_res.v3,w('c3b1',7,'one hundred')-.2)});
+/* the fine print */
+seq('C9',S('c3b1',11).a-.3,{src:'arcprize.org  ·  verified results'},g=>{push(.035);const s9=S('c3b1',9),s10=S('c3b1',10);
+  const n1=mk(g,'bn','100<span class="pc">%</span>','left:200px;width:700px;top:230px;font-size:210px;text-align:center'),l1=mk(g,'sub','with OpenAI’s own adapter','left:200px;width:700px;top:470px;text-align:center');
+  const n2=mk(g,'bn','','left:1020px;width:700px;top:230px;font-size:210px;text-align:center'),l2=mk(g,'sub','on the standard harness','left:1020px;width:700px;top:470px;text-align:center'),dv=mk(g,'line','','left:959px;top:240px;width:2px;height:280px');
+  enter(n1,S('c3b1',8).a,{dy:26});fade(l1,w('c3b1',9,'custom setup')-.1);fade(dv,s10.a-.2);fade(n2,s10.a);fade(l2,w('c3b1',10,'standard')-.1);count(n2,w('c3b1',10,'seventy')-.9,w('c3b1',10,'seventy')+.2,0,70.3,v=>v.toFixed(1)+'<span class="pc" style="color:#e9b44c">%</span>');
+  const c=crop(g,'arc_res.jpg',176,258,740,80,1.9,257,640);enter(c.el,s9.a+.2);hlc(c,BX.arc_res.v3,w('c3b1',9,'custom setup'),s10.a);hlc(c,BX.arc_res.std,w('c3b1',10,'standard'))});
+/* not every chart is kind: Vals */
+seq('C10',S('c3b2',0).a-.35,{src:'officechai.com, Nov 18  ·  vals.ai, Nov 19'},g=>{push(.03);const v0=S('c3v',0),v1=S('c3v',1);
+  const h=crop(g,'oc_vals.jpg',178,212,740,180,1.4,110,150);enter(h.el,S('c3b1',11).a+.3);
+  const a=mk(g,'bn','7<span style="font-size:.5em">th</span>','left:1250px;top:160px;font-size:200px'),ar=mk(g,'sub','↓','left:1330px;top:372px;font-size:80px;color:#6a6a6d'),b=mk(g,'bn','<span style="color:#e9b44c">8<span style="font-size:.5em">th</span></span>','left:1250px;top:470px;font-size:200px');
+  enter(a,w('c3v',0,'seventh')-.3,{dy:24});fade(ar,v1.a-.1);enter(b,w('c3v',1,'eighth')-.35,{dy:24,f:2});
+  const c=crop(g,'vals.jpg',590,214,670,72,1.9,110,740);enter(c.el,v1.a-.2);hlc(c,BX.vals.rank,w('c3v',1,'eighth')-.1)});
+/* coding agents: flat */
+seq('C11',S('c3b2',1).a-.3,{src:AA17,light:1},g=>{const bw=pg(g,'aa_p1.jpg',1900),s=S('c3b2',0);cam(bw,[[s.a-.3,V(240,246,960)],[s.b+.6,V(250,254,940)]]);hl(bw,BX.aa_p1.flat,w('c3b2',0,'no better')-.3)});
+/* hallucination rate */
+seq('C12',w('c3b2',2,'very smart')-.5,{src:AA17,light:1},g=>{const bw=pg(g,'aa_p2.jpg',1250),s=S('c3b2',1);cam(bw,[[s.a-.3,V(240,690,960)],[s.b+.6,V(250,700,940)]]);hl(bw,BX.aa_p2.hall,w('c3b2',1,'hallucination')-.2);hl(bw,BX.aa_p2.guess,s.b-.3)});
+/* the scoreboard in three numbers */
+seq('C13',DUR,{src:'artificialanalysis.ai  ·  vals.ai'},g=>{push(.04);const s=S('c3b2',2);
+  const card=(x,big,sub,word,at,col)=>{const c=mk(g,'card','',`left:${x}px;top:300px;width:480px;height:440px`);mk(c,'bn',big,'left:0;right:0;top:70px;text-align:center;font-size:150px'+(col?';color:'+col:''));mk(c,'sub',sub,'left:0;right:0;top:250px;text-align:center');mk(c,'t',word,'left:0;right:0;top:340px;text-align:center;font-weight:600'+(col?';color:'+col:''));enter(c,at);return c};
+  card(150,'62','Intelligence Index · 2nd','smart',w('c3b2',2,'very smart')-.2);card(720,'<span class="u">$</span>4','per index task','cheap',w('c3b2',2,'unusually')-.2);
+  const u=card(1290,'8<span style="font-size:.5em">th</span>','on the Vals Index','uneven',w('c3b2',2,'uneven')-.25,'#e9b44c');cue('tick',S('c3b2',3).a+.2);on(t=>{const k=eo(prog(t,S('c3b2',3).a,S('c3b2',3).a+.5));u.style.borderColor=`rgba(233,180,76,${k})`;u.style.boxShadow=`0 40px 90px rgba(0,0,0,.5),0 0 0 ${5*k}px rgba(233,180,76,.25)`})});
+finish();
+</script></body></html>

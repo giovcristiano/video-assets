@@ -1,0 +1,8 @@
+Every Claude Code session starts with a blank slate. Two things carry knowledge from one session to the next.
+The first is a file you write, called CLAUDE.md. It sits in your project folder, and Claude reads it at the start of every conversation. Put in it what you'd otherwise have to explain again: the command that builds the project, the command that runs the tests, your conventions, the rules that always apply.
+You don't have to start from nothing. Type /init, and Claude studies your project and writes a first version for you.
+Then keep it sharp. Be concrete: "use two-space indentation" beats "format code properly." Keep it under two hundred lines, because a longer file gets followed less. And add a line whenever Claude makes the same mistake a second time.
+There's a personal one too. A CLAUDE.md in your home folder applies to every project you open.
+The second kind of memory, Claude writes itself. It's called auto memory. When you correct it, or tell it how you like things done, it can save a note, and load it next time. Say: remember that we always use pnpm, not npm. And it's saved.
+It's all plain text. Type /memory to see every file, open it, edit it, or switch auto memory off.
+One caution. Memory is guidance, not a guarantee. Claude treats these files as context, not as enforced rules. For the things that must never happen, you need something stronger. That's in the pro toolkit. Chapter seven.

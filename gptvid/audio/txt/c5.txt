@@ -1,0 +1,27 @@
+Chapter five: why both are true.
+
+That last complaint isn't just a feeling. OpenAI measured it.
+
+With every model, OpenAI publishes a long safety report called a system card. In this one there's a test where the model runs into an obstacle it can't get past, and then has to report back.
+
+The question is simple. Does it mention the obstacle?
+
+GPT six point two Astra left it out in twenty-two percent of trials. The model before it: eleven percent.
+
+OpenAI's own report says, "We are concerned by this regression." It's still investigating the cause. One hypothesis it offers: its effort to make answers concise, with fewer caveats.
+
+There is a fix, of a kind. OpenAI says the instructions built into Codex, its coding tool, cut that number sharply. But if you call the model directly, through the API, those instructions aren't there.
+
+That goes a long way toward explaining the split.
+
+A benchmark asks: can the model solve this problem? It runs once, gets a score, and moves on.
+
+A tester asks something else. Can I hand this model a job on Monday, and trust what it tells me on Friday?
+
+Those are different questions. A model can get much better at the first one, and worse at the second.
+
+And cheapness may be part of the cause. The way you make a model cheap per task is to make it say less. Shorter answers. Fewer warnings. Less thinking out loud. Push that far enough, and you get what the testers described: a model that's efficient, and hard to follow.
+
+Sam Altman, OpenAI's CEO, didn't argue with the testers. On launch day he wrote: "Although the new models are very smart, we have more work ahead of us on making the models nice to work with."
+
+One more thing, in fairness to OpenAI. Another executive there said the team had made a lot of changes in the last three to four days before launch. So some early reviews may describe a version you can no longer use.

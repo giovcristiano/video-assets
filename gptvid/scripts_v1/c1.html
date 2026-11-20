@@ -1,0 +1,55 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c1';window.GOFF=71.1;</script><script src="kit.js"></script>
+<script>
+const OA='community.openai.com  ·  OpenAI launch post';
+/* big model, small model */
+seq('A1',S('c1b1',2).a-.3,{},g=>{push(.04);
+  [['OpenAI',560],['Anthropic',960],['Google',1360]].forEach(([n,x],i)=>{const at=S('c1b1',0).a+.05+i*.4;
+    const c=mk(g,'','',`position:absolute;left:${x-150}px;top:96px;width:300px;height:150px;transform-origin:150px 60px`);
+    mk(c,'','',`position:absolute;left:70px;top:10px;width:84px;height:84px;border-radius:50%;background:#3a3a3c`);mk(c,'','',`position:absolute;left:176px;top:52px;width:42px;height:42px;border-radius:50%;background:#2c2c2e`);
+    mk(c,'sub',n,'left:0;right:0;top:106px;text-align:center;font-size:26px');enter(c,at,{dy:20,f:i,pre:'scale(1.35) '})});
+  const A=mk(g,'','<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:650 76px Inter Display,Inter;color:#f5f5f5;letter-spacing:-.02em">Astra</div>','position:absolute;left:500px;top:380px;width:400px;height:400px;border-radius:50%;background:#1b1b1c;border:3px solid #19c37d;box-shadow:0 40px 100px rgba(0,0,0,.5)');
+  const So=mk(g,'','<div style="position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:650 46px Inter Display,Inter;color:#f5f5f5">Sol</div>','position:absolute;left:1090px;top:580px;width:200px;height:200px;border-radius:50%;background:#1b1b1c;border:3px solid #6a6a6d;box-shadow:0 30px 80px rgba(0,0,0,.5)');
+  const la=mk(g,'sub','hard problems','left:500px;width:400px;top:812px;text-align:center'),ls=mk(g,'sub','everything else','left:990px;width:400px;top:812px;text-align:center');
+  enter(A,W('c1b1',1,'large')-.15);fade(la,W('c1b1',1,'hard'));enter(So,W('c1b1',1,'small')-.15,{f:2});fade(ls,W('c1b1',1,'everything'))});
+/* where you can use them */
+seq('A2',S('c1b1',4).a-.3,{src:OA,light:1},g=>{const bw=pg(g,'oa_top.jpg',1000),s2=S('c1b1',2),s3=S('c1b1',3);
+  cam(bw,[[s2.a-.3,V(286,52,923)],[s3.a-.8,V(288,60,916)],[s3.a+.1,V(300,470,909)],[s3.b+.6,V(304,478,900)]]);
+  hl(bw,BX.oa_top.avail,W('c1b1',2,'ChatGPT')-.1,s3.a-.6);hl(bw,BX.oa_top.api,s3.a+.25)});
+seq('A3',S('c1s',0).a-.35,{src:'github.blog  ·  changelog, Nov 17'},g=>{const bw=pg(g,'gh_log.jpg',800,'#0d1117'),s=S('c1b1',4);
+  cam(bw,[[s.a-.3,V(240,150,960)],[S('c1s',0).a,V(262,168,916)]]);hl(bw,[[520,512,490,104]],W('c1b1',4,'appeared'))});
+/* the safety label */
+const SCS='deploymentsafety.openai.com  ·  OpenAI system card';
+seq('A4',S('c1s',1).a-.25,{src:SCS,light:1},g=>{const bw=pg(g,'sc_top.jpg',900),s=S('c1s',0);cam(bw,[[s.a-.35,V(480,110,960)],[s.b+.3,V(486,120,930)]])});
+seq('A5',S('c1b2',0).a-.35,{src:SCS,light:1},g=>{const bw=pg(g,'sc_safe.jpg',820),a=S('c1s',1).a;
+  cam(bw,[[a-.25,V(430,12,970)],[S('c1s',3).b+.6,V(436,18,958)]]);
+  hl(bw,BX.sc_safe.cap,W('c1s',1,'most capable')-.1);hl(bw,BX.sc_safe.first,W('c1s',2,'first model')-.1);hl(bw,BX.sc_safe.tight,W('c1s',3,'restrictions')-.2)});
+/* what a token is */
+seq('A6',S('c1b2',3).a-.3,{src:'illustration  ·  real tokenizers split text slightly differently'},g=>{push(.035);
+  const TK=['Astra',' is',' built',' for',' your',' hard','est',' projects','.'],COL=['#1f4d3a','#3a3a3d'];
+  const row=mk(g,'','','position:absolute;left:0;right:0;top:372px;text-align:center;white-space:pre');const s1=S('c1b2',1),s2=S('c1b2',2);
+  const els=TK.map((x,i)=>{const e=mk(row,'tok',x.replace(/^ /,''));e.style.cssText+=';display:inline-block;font-size:70px;font-weight:550;padding:10px 16px;margin:0 5px;border-radius:14px;border:2px solid transparent';return e});
+  fade(row,S('c1b2',0).a-.1);const t0=W('c1b2',1,'token')-.2;els.forEach((e,i)=>{const at=t0+i*.13;cue('tick',at,i);on(t=>{const u=eo(prog(t,at,at+.25));e.style.background=u>0?COL[i%2]:'transparent';e.style.borderColor=`rgba(25,195,125,${.55*u*(i%2?0:1)})`;e.style.transform=`translateY(${-6*Math.sin(Math.PI*prog(t,at,at+.3))}px)`})});
+  const n1=mk(g,'bn','7<span style="font-size:.3em;font-weight:500;color:#9a9a9a;letter-spacing:0">  words</span>','left:430px;top:610px;font-size:130px'),ar=mk(g,'sub','→','left:915px;top:650px;font-size:70px;color:#6a6a6d'),n2=mk(g,'bn','<span class="g">9</span><span style="font-size:.3em;font-weight:500;color:#9a9a9a;letter-spacing:0">  tokens</span>','left:1060px;top:610px;font-size:130px');
+  const tq=W('c1b2',2,'roughly')-.3;enter(n1,tq,{dy:24});fade(ar,tq+.3);enter(n2,tq+.45,{dy:24,f:2})});
+/* the price */
+seq('A7',S('c1b2',4).a-.3,{src:OA,light:1},g=>{const bw=pg(g,'oa_price.jpg',640),s=S('c1b2',3);
+  cam(bw,[[s.a-.3,V(300,112,923)],[s.b+.4,V(318,121,885)]]);hl(bw,BX.oa_price.a8,W('c1b2',3,'eight')-.1);hl(bw,BX.oa_price.a40,W('c1b2',3,'forty')-.1)});
+seq('A8',S('c1b2',7).a-.3,{src:'prices: community.openai.com  ·  artificialanalysis.ai'},g=>{push(.03);
+  const s4=S('c1b2',4),s5=S('c1b2',5),s6=S('c1b2',6);fade(mk(g,'sub','Price per million tokens · bar shows output','left:250px;top:290px'),s4.a-.1);
+  bars(g,{x:250,y:384,w:700,labW:380,max:50,h:70,gap:34,fmt:v=>'$'+Math.round(v),items:[{n:'GPT-6 Astra',v:50,at:s4.a,sub:'$10 in',dimAt:s5.a},{n:'GPT-6.2 Astra',v:40,at:s4.a+.45,cls:'hi',sub:'$8 in'},{n:'GPT-6.2 Sol',v:10,at:W('c1b2',5,'two dollars')-.2,cls:'bl',sub:'$2 in'}]});
+  const c1=mk(g,'chip','<span class="g">−20%</span>','left:1640px;top:426px;font-size:44px'),c2=mk(g,'chip','<span class="g">4×</span>','left:1640px;top:530px;font-size:44px');
+  enter(c1,W('c1b2',4,'twenty')-.1,{dy:18,snd:'tick'});enter(c2,W('c1b2',6,'four times')-.1,{dy:18,snd:'tick'})});
+/* the number that is the real headline */
+seq('A9',DUR,{src:OA,light:1},g=>{const bw=pg(g,'oai_models.jpg',700),s=S('c1b2',7);
+  cam(bw,[[s.a-.3,V(300,60,909)],[DUR,V(308,80,890)]]);hl(bw,BX.oai_models.third,S('c1b2',8).a)});
+finish();
+</script></body></html>

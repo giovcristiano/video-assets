@@ -1,0 +1,9 @@
+So far: one Claude, one task. But the loop doesn't need you watching. So you can run more than one.
+It starts inside a single session. Claude delegates to subagents on its own. A wide search through your code goes to a built-in agent called Explore. It works in its own context, and hands back only a summary. So your main conversation stays clean, and keeps moving.
+They aren't free. Every subagent sends its own requests, against the same usage. And it's the same model on the same task. You get speed, or a fresh pair of eyes. Not a smarter answer.
+Next: whole sessions, side by side. Two Claudes editing the same folder would collide. So give each its own copy. Run claude -w and a name, and it starts in a new worktree: a separate checkout of your project, on its own branch. One builds the feature. One fixes the bug. One reviews.
+For one big mechanical change, there's /batch. It splits the job into pieces, shows you the plan, and each piece gets its own worktree.
+And Claude doesn't need a window at all. claude -p and a prompt runs once and exits. That's how it ends up in scripts and automated checks.
+Before you leave anything running alone, ask five questions. Does it know what done looks like? Can it check its own work? What is it allowed to touch? What stops it? And who signs off at the end?
+Because the more Claudes you run, the more your job changes. You stop typing code. You start deciding what done means.
+That's the whole toolkit. Let's put it together.

@@ -1,0 +1,67 @@
+[
+ {
+  "name": "hcw",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h2:has-text('The agentic loop')",
+  "clip_h": 2240,
+  "find": {
+   "h": "h2:has-text('The agentic loop')",
+   "p1": "text=/When you give Claude a task, it works through three phases/",
+   "img": "img[alt^='Diagram of the agentic loop']",
+   "p3": "text=/part of this loop too/",
+   "p4": "text=/The agentic loop is powered by two components/",
+   "models": "h3:has-text('Models')",
+   "toolsh": "h3:has-text('Tools')",
+   "tp1": "text=/Tools are what make Claude Code agentic/",
+   "table": "table",
+   "r1": "td:has-text('File operations')",
+   "r2": "tr:has-text('Find files by pattern')",
+   "r3": "tr:has-text('Run shell commands')",
+   "r4": "tr:has-text('fetch documentation')",
+   "r5": "tr:has-text('See type errors')",
+   "r1row": "tr:has-text('Read files, edit code')",
+   "might": "text=/Claude might:/",
+   "li1": "li:has-text('Run the test suite')",
+   "li2": "li:has-text('Read the error output')",
+   "li3": "li:has-text('Search for the relevant source files')",
+   "li4": "li:has-text('Read those files to understand')",
+   "li5": "li:has-text('Edit the files to fix')",
+   "li6": "li:has-text('Run the tests again')"
+  },
+  "ranges": {
+   "models": "models that reason",
+   "toolsact": "tools that act",
+   "fixq": "fix the failing tests",
+   "three": "gather context, take action, and verify results"
+  }
+ },
+ {
+  "name": "steer",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h3:has-text('a conversation')",
+  "clip_h": 1150,
+  "find": {
+   "h": "h3:has-text('a conversation')",
+   "fix": "text=Fix the login bug",
+   "notq": "text=/That.s not quite right/",
+   "iter": "text=/you don.t start over. You iterate/",
+   "h2": "h4:has-text('Interrupt and steer')",
+   "esc": "li:has-text('to stop Claude immediately')",
+   "queue": "li:has-text('Type a correction and press')",
+   "deleg": "h3:has-text('Delegate')",
+   "deleg_code": "text=/The checkout flow is broken/"
+  },
+  "ranges": {
+   "perfect": "You don.t need perfect prompts\\.",
+   "startwith": "Start with what you want, then refine",
+   "colleague": "Think of delegating to a capable colleague\\.",
+   "d1": "The checkout flow is broken for users with expired cards\\.",
+   "d2": "The relevant code is in src/payments/\\.",
+   "d3": "Can you investigate and fix it\\?",
+   "fixblk": "Fix the login bug",
+   "notqblk": "That.s not quite right\\. The issue is in the session handling\\.",
+   "escb": "Press Esc to stop Claude immediately\\.",
+   "queueb": "Type a correction and press Enter without stopping Claude\\."
+  }
+ }
+]

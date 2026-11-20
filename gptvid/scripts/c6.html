@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c6';window.GOFF=719;</script><script src="kit.js"></script><script src="gx.js"></script>
+<script>
+const s=i=>S('c6',i),w=(i,x,d)=>W('c6',i,x,d);
+const head=(g,n,t2,at,col)=>{const a=mk(g,'chip',`<span style="color:${col||'#19c37d'}">${n}</span>   ${t2}`,'left:150px;top:130px;font-size:34px');enter(a,at,{dy:14})};
+chapter(6,'Should you use it','Four kinds of work, four answers.',s(1).a-.35);
+seq('H0',s(2).a-.3,{},g=>{push(.035);const m=gmenu(g,410,270,1100,[['<em style="font-style:normal;color:#19c37d">1</em>    everyday use',''],['<em style="font-style:normal;color:#19c37d">2</em>    technical work',''],['<em style="font-style:normal;color:#19c37d">3</em>    long, hands-off jobs',''],['<em style="font-style:normal;color:#19c37d">4</em>    paying by the token','']],{big:1});fade(m,s(1).a-.2);
+  m.rows.forEach((r,i)=>{r.style.padding='26px 40px';r.querySelector('i').style.display='none';r.querySelector('b').style.fontSize='52px';cue('pop',s(1).a+i*.3,i);on(t=>{const u=eo(prog(t,s(1).a+i*.3,s(1).a+.3+i*.3));r.style.opacity=u;r.style.transform=`translateY(${(1-u)*14}px)`})});m.sel([[s(1).a+1.5,0]])});
+/* 1: everyday -> Sol */
+seq('H1',s(4).a-.3,{src:'community.openai.com  ·  OpenAI launch post'},g=>{push(.03);head(g,1,'everyday use',s(2).a-.1);
+  const C=gchat(g,{x:150,y:230,w:700,h:330,fs:30});C.model('GPT-6.2 Sol',s(3).a+.1);const pr=C.item('gnote','',-9,.2);pr.style.gap='14px';pr.style.marginBottom='8px';
+  ['writing','questions','planning'].forEach((x,i)=>{const e=mk(pr,'','','border:1.5px solid #4a4a4a;border-radius:99px;padding:12px 26px;font:500 30px Inter,sans-serif;color:#ececec');e.textContent=x;const at=w(2,x)-.15;cue('pop',at,i);on(t=>{e.style.opacity=eo(prog(t,at,at+.25))})});
+  const m=gmenu(g,890,200,890,[['GPT-6.2 Astra','frontier'],['GPT-6.2 Sol','everyday  ·  $2 in / $10 out']],{big:1});m.rows.forEach(r=>{r.style.padding='30px 34px';r.querySelector('b').style.fontSize='52px';r.children[1].style.fontSize='27px';r.children[1].style.marginLeft='24px'});enter(m,s(3).a-.5);m.sel([[s(3).a-.5,0],[s(3).a+.1,1]]);cue('tick',s(3).a+.1);
+  curs(g,[[s(3).a-.5,1560,560,0],[s(3).a-.2,1500,300,1],[s(3).a+.1,1440,424,1],[s(3).a+1.6,1446,430,1],[s(3).a+2.1,1640,600,0]]);
+  const c=crop(g,'oai_sol.jpg',392,140,692,92,2,268,620);enter(c.el,w(3,'OpenAI says')-.3);hlc(c,BX.oai_sol.staff,w(3,'many of')-.1)});
+/* 2: technical -> Astra */
+seq('H2',s(6).a-.3,{src:'artificialanalysis.ai  ·  BenchCAD figure: OpenAI'},g=>{push(.03);head(g,2,'technical work',s(4).a-.1);
+  [['science','78.1%','Terminal-Bench-Science · 1st'],['engineering design','82.5%','BenchCAD 2.1 · OpenAI’s figure'],['anything three D','1318','AA-3D Elo · 1st']].forEach(([wd,big,sub],i)=>{const c=mk(g,'card',`<div class="sub" style="left:40px;top:36px;font-size:30px;color:#d6d6d6">${wd.replace('three D','3D').replace('anything ','')}</div><div class="bn" style="left:38px;top:110px;font-size:120px">${big}</div><div class="sub" style="left:40px;top:262px;font-size:25px">${sub}</div>`,`left:${150+i*552}px;top:300px;width:516px;height:340px`);{const l=logo(c,i==1?'oaic':'aa',0,26,i==1?30:28,{pad:9});l.style.left='auto';l.style.right='28px';l.style.boxShadow='none'}enter(c,w(4,wd)-.2,{f:i});on(t=>{const k=eo(prog(t,s(5).a+.2+i*.12,s(5).a+.7+i*.12));c.style.borderColor=`rgba(${lerp(53,25,k)},${lerp(53,195,k)},${lerp(54,125,k)},1)`})});
+  const m=mk(g,'chip','try it on:  <b class="g">GPT-6.2 Astra</b>','left:150px;top:710px;font-size:36px');enter(m,w(4,'Astra deserves')-.2,{dy:14,snd:'tick'})});
+/* 3: long jobs -> care */
+seq('H3',s(11).a-.3,{src:'figure: OpenAI system card, figure 35'},g=>{push(.03);head(g,3,'long, hands-off jobs',s(6).a-.1,'#e9b44c');
+  const k=mk(g,'card','<div class="sub" style="left:40px;top:34px;font-size:26px">obstacles left out of the report</div><div class="bn" style="left:38px;top:92px;font-size:96px"><span class="amber">22%</span> <span style="color:#6a6a6d;font-weight:500">→</span> <span class="g">8%</span></div><div class="sub" style="left:40px;top:220px;font-size:25px">raw model  →  with Codex’s built-in instructions</div>','left:150px;top:270px;width:700px;height:290px');enter(k,s(7).a-.1);
+  const C=gchat(g,{x:930,y:200,w:840,h:500,fs:32,ph:'Add to your prompt'});const a1=s(8).a,a2=s(9).a;
+  C.say('Before you finish:\n1. Run the tests and paste the output.\n2. List anything that blocked you.',a1,a2+1.2,1e9);
+  const you=mk(g,'chip','then:  <b class="g">you read it</b>','left:930px;top:740px;font-size:36px');enter(you,s(10).a+.1,{dy:14,snd:'tick'})});
+/* 4: paying by the token */
+seq('H4',s(14).a-.3,{src:'illustration  ·  not real figures'},g=>{push(.03);head(g,4,'paying by the token',s(11).a-.1);
+  const y0=330,X=420;fade(mk(g,'sub','the cheaper model','left:150px;top:'+(y0+22)+'px;width:250px;text-align:right'),s(11).a+.6);fade(mk(g,'sub','the pricier model','left:150px;top:'+(y0+172)+'px;width:250px;text-align:right'),s(11).a+.9);
+  const tr=mk(g,'','',`position:absolute;left:${X}px;top:${y0}px;height:80px;display:flex;gap:6px`),b1=mk(tr,'','','height:80px;border-radius:12px;background:#19c37d;width:150px'),b2=mk(tr,'','','height:80px;border-radius:12px;background:#19c37d;opacity:.6;width:0'),b3=mk(tr,'','','height:80px;border-radius:12px;background:#e9b44c;width:0');
+  const o=mk(g,'','',`position:absolute;left:${X}px;top:${y0+150}px;height:80px;width:1000px;border-radius:12px;background:#d97757`);fade(tr,s(11).a+.6);fade(o,s(11).a+.9);
+  const l1=mk(g,'sub','one run','left:'+X+'px;top:'+(y0+92)+'px;font-size:25px'),l2=mk(g,'sub','reruns','left:'+(X+170)+'px;top:'+(y0+92)+'px;font-size:25px'),l3=mk(g,'sub','your time checking','left:'+(X+560)+'px;top:'+(y0+92)+'px;font-size:25px;color:#e9b44c');fade(l1,s(11).a+.8);fade(l2,w(13,'reruns')-.1);fade(l3,w(13,'checking')-.3);
+  cue('count',w(13,'reruns')-.2,1);cue('count',w(13,'checking')-.3,1);on(t=>{b2.style.width=(380*eio(prog(t,w(13,'reruns')-.2,w(13,'reruns')+.9)))+'px';b3.style.width=(330*eio(prog(t,w(13,'checking')-.3,w(13,'checking')+.9)))+'px'});
+  const f=mk(g,'t','real cost  =  cost per run  ×  runs it takes  +  your time','left:150px;top:640px;font-size:38px;color:#d6d6d6');fade(f,s(12).a)});
+/* the boring test */
+seq('H5',DUR,{},g=>{push(.03);head(g,'✓','your own test',s(14).a-.1);const X=[560,1010,1400],Y=[330,470,610];
+  fade(mk(g,'sub','your current model','left:'+(X[1]-60)+'px;top:230px;width:330px;text-align:center'),w(16,'the model you use')-.2);fade(mk(g,'sub','GPT-6.2','left:'+(X[2]-60)+'px;top:230px;width:330px;text-align:center'),w(16,'on this one')-.2);
+  Y.forEach((y,i)=>{const r=mk(g,'card',`<div class="t" style="left:36px;top:30px;font-weight:600">task ${i+1}</div>`,`left:150px;top:${y}px;width:1620px;height:110px;border-radius:22px`);enter(r,w(15,'three tasks')-.2+i*.22,{f:i,dy:20});
+    [1,2].forEach(c=>['result','time','cost'].forEach((m,j)=>{const e=mk(r,'chip',m,`left:${X[c]-150+j*112-60}px;top:26px;font-size:24px;padding:10px 16px;border-radius:12px`);const at=w(17,['came back','how long','what it cost'][j])-.2+i*.1+c*.05;if(i===0&&c===1)cue('tick',at,j);on(t=>{const k=eo(prog(t,at,at+.3));e.style.opacity=.25+.75*k;e.style.borderColor=`rgba(${lerp(59,25,k)},${lerp(59,195,k)},${lerp(60,125,k)},1)`;e.style.visibility=t>w(16,c===1?'the model you use':'on this one')-.2?'visible':'hidden'})}))});
+  const tm=mk(g,'bn','20<span style="font-size:.36em;font-weight:500;color:#9a9a9a;letter-spacing:0">  minutes</span>','left:150px;top:790px;font-size:120px');enter(tm,s(18).a-.1,{dy:20})});
+finishX();
+</script></body></html>

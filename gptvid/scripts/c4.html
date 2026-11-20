@@ -1,0 +1,104 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c4';window.GOFF=389;</script><script src="kit.js"></script><script src="gx.js"></script>
+<script>
+const w=W,DCS='decrypt.co  ·  Nov 19',OCS='post as embedded by officechai.com  ·  Nov 17';
+const person=(g,nm,role,x,y,at)=>{const a=mk(g,'who',nm,`left:${x}px;top:${y}px`),b=mk(g,'role',role,`left:${x+2}px;top:${y+64}px`);enter(a,at,{dy:18});fade(b,at+.25)};
+const SV=(d,sz=54,col='#d9d9d9')=>`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="${col}" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${d}</svg>`;
+chapter(4,'The reviews','From the people who used it first.',S('c4a',1).a-.35);
+/* early access -> launch day */
+seq('D1',S('c4a',4).a-.3,{src:'logos: each organisation’s own site  ·  posts as embedded by officechai.com'},g=>{push(.025);const s1=S('c4a',1),s3=S('c4a',3);
+  const oa=logo(g,'oaic',150,96,62,{pad:22});enter(oa,s1.a-.1,{dy:16});const k=mk(g,'chip','GPT-6.2 Astra  ·  <span class="g">early access</span>','left:'+(150+oa._w+26)+'px;top:112px;font-size:36px');enter(k,w('c4a',1,'early')-.2,{dy:16,f:1});
+  [['developers','t3',92,6,'oc_theo.jpg',204,292,676,262],['founders','every',74,12,'oc_ship.jpg',204,452,676,262],['researchers','wharton',60,20,'oc_moll.jpg',204,308,676,262]].forEach(([lab,lg,h,pd,img,cx,cy,cw,ch],i)=>{const x=150+i*560,at=w('c4a',2,lab.slice(0,6))-.15;
+    const c=mk(g,'chip',lab,`left:${x}px;top:270px;font-size:32px`);enter(c,at,{dy:16,f:i});const l=logo(g,lg,x,356,h,{pad:pd});l.style.top=(356+(104-l._h)/2)+'px';enter(l,at+.15,{dy:16,snd:null});
+    const p=crop(g,img,cx,cy,cw,ch,.72,x,520);enter(p.el,w('c4a',3,'post')-.2+i*.18,{f:i})});
+  mk(g,'line','','left:150px;top:800px;width:1607px;height:4px;border-radius:2px');const fl=mk(g,'','','position:absolute;left:150px;top:800px;height:4px;border-radius:2px;background:#19c37d;width:0'),d1=mk(g,'','','position:absolute;left:1741px;top:786px;width:32px;height:32px;border-radius:50%;background:#3a3a3c');mk(g,'','','position:absolute;left:136px;top:786px;width:32px;height:32px;border-radius:50%;background:#19c37d');
+  fade(mk(g,'sub','early access','left:136px;top:836px'),s1.a+.6);fade(mk(g,'sub','launch day  ·  17 Nov','left:1457px;width:316px;top:836px;text-align:right'),s3.a-.1);
+  on(t=>{const u=eio(prog(t,s1.a+1.2,s3.a+.9));fl.style.width=(1607*u)+'px';d1.style.background=u>.98?'#19c37d':'#3a3a3c'})});
+/* the headlines */
+seq('D2',S('c4a',6).a-.3,{src:'decrypt.co  ·  officechai.com  ·  bravenewcoin.com'},g=>{push(.04);const a=S('c4a',5).a;
+  const h1=crop(g,'dc_head.jpg',398,58,650,268,1.2,110,130),h2=crop(g,'oc_head.jpg',178,212,720,180,1.2,950,330),h3=crop(g,'bn_top.jpg',108,146,860,84,1.15,420,650);
+  enter(h1.el,S('c4a',4).a+.5);enter(h2.el,a-.1,{f:1});enter(h3.el,a+.45,{f:2})});
+/* Matt Shumer */
+seq('D3',S('c4a',10).a-.3,{src:OCS},g=>{push(.03);person(g,'Matt Shumer','AI entrepreneur  ·  early tester',130,290,S('c4a',6).a-.1);
+  fade(mk(g,'sub','his usual full review','left:132px;top:470px;font-size:27px'),w('c4a',6,'long review')-.2);
+  for(let i=0;i<5;i++){const e=mk(g,'ico',i<4?CK(34,'#8d8d8d'):XX(32,'#e9b44c'),`left:${132+i*86}px;top:520px;width:70px;height:70px`);if(i<4)enter(e,w('c4a',6,'long review')+i*.12,{dy:12,snd:null});else enter(e,S('c4a',7).a+.5,{dy:12,snd:'tick'})}
+  const c=crop(g,'oc_shumer.jpg',204,252,676,300,1.4,830,300);enter(c.el,w('c4a',6,'normally')-.2);
+  hlc(c,BX.oc_shumer.b12,S('c4a',7).a+.3);hlc(c,BX.oc_shumer.b22,w('c4a',8,'terrible')-.6);hlc(c,BX.oc_shumer.b32,S('c4a',9).a+.2)});
+seq('D3b',S('c4a',11).a-.3,{src:'illustration  ·  as described in Matt Shumer’s launch-day post'},g=>{push(.03);const s=S('c4a',10),h=w('c4a',10,'helper')-.5,sup=w('c4a',10,'supervising')-.4,red=w('c4a',10,'redid')-.4;
+  const A=gterm(g,{x:150,y:250,w:790,h:400,fs:32,title:'<b>supervising model</b>'}),B=gterm(g,{x:980,y:250,w:790,h:400,fs:32,title:'<b>GPT-6.2 Astra</b>  ·  the helper'});
+  enter(B.el,s.a-.05);enter(A.el,h,{f:1});
+  A.o('<span class="pr">›</span>hand a task to the helper',h+.5,{snd:'tick'}).spin(h+.9,sup,'waiting for the result');
+  B.o('<span class="dim">task received</span>',h+.8).spin(h+.9,sup-.4,'Working').o(DOT()+'done, result returned',sup-.4,{snd:'tick'});
+  A.o(DOT()+'result received',sup).o(DOT('#7d7d80')+'<span class="dim">checking it</span>',sup+.45).o('<span class="amber">× not usable: redoing the work</span>',red,{snd:'tick'}).spin(red+.35,1e9,'Working');
+  const k=mk(g,'chip','<span class="amber">redone by the supervisors</span>','left:150px;top:700px;font-size:36px');enter(k,red+.35,{dy:16,snd:null})});
+/* Theo Browne */
+seq('D4',S('c4a',14).a-.3,{src:'officechai.com (embedded post)  ·  decrypt.co'},g=>{push(.03);person(g,'Theo Browne','developer  ·  YouTuber  ·  early tester',120,170,S('c4a',11).a-.1);{const l=logo(g,'t3',760,150,92,{pad:6});fade(l,S('c4a',11).a+.3)}
+  const c=crop(g,'oc_theo.jpg',204,292,676,262,1.15,120,400);enter(c.el,S('c4a',11).a+.5);hlc(c,BX.oc_theo.b12,w('c4a',11,'large')-.2);
+  const d=crop(g,'dc_theo.jpg',398,318,566,198,1.52,960,400);enter(d.el,S('c4a',12).a,{f:1});hlc(d,BX.dc_theo.letter,w('c4a',12,'letter')-.1);hlc(d,BX.dc_theo.like,w('c4a',13,'I do not')-.2)});
+seq('D4c',S('c4a',17).a-.3,{src:'terminal: illustration  ·  figures: '+DCS},g=>{push(.025);const s14=S('c4a',14),s15=S('c4a',15),s16=S('c4a',16),d0=s15.a+.15,d1=s15.b-.05;
+  const T=gterm(g,{x:130,y:110,w:1040,h:470,fs:30,title:'<b>the compiler project</b>  ·  GPT-6.2 Astra'});enter(T.el,s14.a-.1);
+  T.p('improve the compiler',w('c4a',14,'compiler')-.9,w('c4a',14,'compiler')+.3);for(let i=0;i<7;i++)cue('tick',lerp(d0,d1,i/7),i);
+  T.o('',d0-.25).live(t=>{const n=Math.max(1,Math.min(7,Math.floor(7*prog(t,d0,d1))+1));return DOT(GR,t<d1?.45+.55*Math.abs(Math.sin(t*5)):1)+`Working      day <b>${n}</b> of 7    `+SQ(GR,n)+SQ('#3a3a3d',7-n)},d0-.25);
+  T.o('',s16.a-.1).o('improvements landed      <b>0</b>',w('c4a',16,'no improvements')-.3,{snd:'tick'}).o('compiler speed           <span class="amber">56% slower</span>',w('c4a',16,'fifty-six')-.3,{snd:'tick'});
+  const p=mk(g,'bn','','left:1260px;top:190px;font-size:210px;color:#e9b44c'),pl=mk(g,'sub','slower than before','left:1270px;top:420px;font-size:34px');fade(p,w('c4a',16,'fifty-six')-.7);fade(pl,w('c4a',16,'slower')-.2);count(p,w('c4a',16,'fifty-six')-.7,w('c4a',16,'fifty-six')+.3,0,56,v=>Math.round(v)+'<span style="font-size:.5em">%</span>');
+  const c=crop(g,'dc_seven.jpg',398,138,566,192,1.5,130,640);enter(c.el,s15.a+.3);hlc(c,BX.dc_seven.days,s15.a+.7);hlc(c,BX.dc_seven.seven,s16.a+.3)});
+/* Dan Shipper */
+seq('D5',S('c4a',20).a-.3,{src:OCS},g=>{push(.03);const c=crop(g,'oc_ship.jpg',204,452,676,428,1.2,110,270);enter(c.el,S('c4a',17).a+.4);person(g,'Dan Shipper','CEO of Every',1010,280,S('c4a',17).a-.1);{const l=logo(g,'every',1010,130,96,{pad:14});fade(l,w('c4a',17,'Every')-.2)}
+  hlc(c,BX.oc_ship.bqweeks,w('c4a',17,'tests')-.3);hlc(c,[BX.oc_ship.bqdis[0],[223,693.6,268,25]],w('c4a',18,'disappointing')-.3);
+  const d=crop(g,'oc_ship.jpg',178,228,702,114,1.75,110,500);enter(d.el,S('c4a',19).a-.1,{f:1});on(t=>{const k=prog(t,S('c4a',19).a-.45,S('c4a',19).a-.15);c.el.style.opacity=c.el.style.opacity*(1-k)});hlc(d,BX.oc_ship.stop,w('c4a',19,'stopped')-.1);hlc(d,BX.oc_ship.hard,w('c4a',19,'brief')-.2)});
+/* Ethan Mollick */
+seq('D6',S('c4x',0).a-.35,{src:OCS},g=>{push(.03);const s=S('c4a',20);person(g,'Ethan Mollick','Wharton professor  ·  early tester',318,150,s.a-.1);{const l=logo(g,'wharton',1310,150,66,{pad:18});fade(l,w('c4a',20,'Wharton')-.2)}
+  const c=crop(g,'oc_moll.jpg',204,308,676,262,1.9,318,340);enter(c.el,w('c4a',20,'Wharton')-.1);hlc(c,BX.oc_moll.b12,w('c4a',20,'very uneven')-.2);hlc(c,BX.oc_moll.b22,w('c4a',20,'harder')-.2)});
+/* what it looks like in practice */
+seq('E1',S('c4x',2).a-.3,{src:'three requests described in Theo Browne’s letter, as reported by Decrypt'},g=>{push(.03);const s0=S('c4x',0),s1=S('c4x',1);
+  const C=gchat(g,{x:400,y:150,w:1120,h:740,fs:38,tag:'three requests'});enter(C.el,s0.a-.1);
+  C.sent('Build a new level for the game.',s0.a+.5).sent('Why are worktrees slow on this computer?',s0.a+1.3).sent('Design an original level.',s1.a+.3);
+  const l=logo(g,'t3',110,150,104,{pad:6});fade(l,s1.a-.1)});
+seq('E2',S('c4x',4).a-.3,{src:DCS,light:1},g=>{const bw=pg(g,'dc_tong.jpg',900),s=S('c4x',2);cam(bw,[[s.a-.3,V(211,340,940)],[S('c4x',3).b+.6,V(221,350,920)]]);hl(bw,BX.dc_tong.two,S('c4x',3).a+.2)});
+seq('E2b',S('c4x',6).a-.3,{src:'terminal: illustration  ·  the question is quoted from the letter'},g=>{push(.03);const s4=S('c4x',4),s5=S('c4x',5),Q='does r24\'s reviewer write it\'s clips to 24_g521.mp4 or 24_p11.mp4?',a=s4.a+.5,b=s4.b-.3;
+  const T=gterm(g,{x:200,y:190,w:1520,h:560,fs:36,title:'<b>the game project</b>  ·  GPT-6.2 Astra'});
+  const ask=T.o('<span class="pr">›</span><span class="ask" style="border-radius:8px;padding:2px 8px;margin-left:-8px">Build a new level for the game.</span>',-9);
+  T.o(DOT('#7d7d80')+'<span class="dim">Worked for 2h 00m</span>',-9).o('<span class="amber">■ Blocked.</span>',-9).o('',-9).p(Q,a,b,{pr:'?'});
+  cue('tick',s5.a+.3);const e=T.bd.querySelector('.ask');on(t=>{const k=eo(prog(t,s5.a+.2,s5.a+.6));e.style.background=`rgba(25,195,125,${.18*k})`;e.style.boxShadow=`0 0 0 ${3*k}px rgba(25,195,125,${k})`});
+  fade(mk(g,'sub','all he asked for','left:230px;top:128px;font-size:32px;color:#19c37d'),s5.a+.3)});
+seq('E2c',S('c4x',7).a-.3,{src:DCS,light:1},g=>{const bw=pg(g,'dc_tong.jpg',900),s=S('c4x',6);cam(bw,[[s.a-.3,V(211,112,940)],[s.b+.6,V(221,120,920)]]);hl(bw,BX.dc_tong.tong,w('c4x',6,'speaks')-.2);hl(bw,BX.dc_tong.unp,s.b-.6)});
+/* one question, two answers */
+seq('E3',S('c4x',11).a-.3,{src:'chat panels: illustration  ·  question and one-line answer quoted via decrypt.co'},g=>{push(.025);const s7=S('c4x',7),s8=S('c4x',8),s9=S('c4x',9),Q='Why are worktrees slow on this computer?',a=w('c4x',10,"It's because")-.3;
+  const A=gchat(g,{x:110,y:156,w:830,h:640,fs:28,model:'GPT-6.2 Astra'}),B=gchat(g,{x:980,y:156,w:830,h:640,fs:28,model:'Claude Opus 5.5'});
+  const la=logo(g,'oaic',110,66,42,{pad:13}),lb=logo(g,'anthropic',980,66,32,{pad:18});
+  enter(A.el,s7.a-.2);fade(la,s7.a);A.say(Q,w('c4x',7,'asked why')-.2,s7.b-.4,s7.b-.15);
+  A.skel([94,88,97,60,'package managers',91,85,96,52,'caches',93,86,70,95,89,40],s8.a,s8.b-s8.a-.2);cue('count',s8.a,s8.b-s8.a-.4);
+  enter(B.el,s9.a-.2,{f:1});fade(lb,s9.a);B.sent(Q,s9.a+.6);B.think(s9.a+1,a-.05);B.reply('It’s because the SSD is slow.',a,{dur:.9,mark:'It’s because the SSD is slow.'});cue('type',a,a+.9);
+  const c=crop(g,'dc_ssd.jpg',398,350,566,50,1.6,507,846);enter(c.el,a+.9);hlc(c,BX.dc_ssd.ssd,a+1.3)});
+/* the same level twice */
+seq('E4',S('c4b',0).a-.35,{src:'chat panels: illustration  ·  as reported by decrypt.co'},g=>{push(.025);const s11=S('c4x',11),s12=S('c4x',12);
+  [['Outer Wilds',100,'he and'],['Majora’s Mask',585,'another tester']].forEach(([gm,x,wd],i)=>{const C=gchat(g,{x,y:190,w:465,h:580,fs:26,model:'GPT-6.2 Astra',tag:'tester '+(i+1)});enter(C.el,w('c4x',11,wd)-.25,{f:i});
+    C.sent('An original level for '+gm+'.',w('c4x',11,'original level')-.1+i*.35);C.think(w('c4x',11,'both got')-.2,s12.a+.1+i*.15);C.reply('Bellwether: a water level, with bells.',s12.a+.1+i*.15,{dur:.9,mark:'Bellwether'})});
+  const c=crop(g,'dc_ssd.jpg',398,420,566,226,1.3,1090,330);enter(c.el,s11.a+1.2);hlc(c,BX.dc_ssd.bell,w('c4x',12,'Bellwether')-.6)});
+/* the same people, impressed */
+seq('F1',S('c4b',5).a-.3,{src:'officechai.com (embedded post)  ·  decrypt.co'},g=>{push(.025);const s0=S('c4b',0);
+  person(g,'Ethan Mollick','same post, second half',110,150,s0.a);const c=crop(g,'oc_moll.jpg',204,308,676,262,1.25,110,290);enter(c.el,s0.a+.2);hlc(c,[...BX.oc_moll.b42,...BX.oc_moll.b32],w('c4b',2,'playable')-.3);
+  person(g,'Theo Browne','same letter',1010,150,S('c4b',1).a);const d=crop(g,'dc_praise.jpg',398,150,566,256,1.42,1010,290);enter(d.el,S('c4b',1).a+.2,{f:1});
+  hlc(d,BX.dc_praise.rev,w('c4b',3,'code review')-.2);hlc(d,BX.dc_praise.w3d,w('c4b',3,'three D')-.2);hlc(d,BX.dc_praise.save,w('c4b',4,'twenty-five')-.3)});
+seq('F2',S('c4b',7).a-.3,{src:'bravenewcoin.com  ·  Nov 18'},g=>{push(.035);const s=S('c4b',5);person(g,'Derya Unutmaz','researcher  ·  replying to Shumer',272,300,s.a);
+  const c=crop(g,'bn_moll.jpg',108,306,870,94,1.58,272,470);enter(c.el,s.a+.5);hlc(c,BX.bn_moll.opp,w('c4b',5,'exact opposite')-.2);hlc(c,BX.bn_moll.amaz,w('c4b',6,'amazing')-.15)});
+seq('F3',S('c4b',9).a-.3,{},g=>{push(.04);const r=(y,l,ic,col,at)=>{const a=mk(g,'t',l,`left:520px;top:${y}px;font-size:56px;font-weight:600`),b=mk(g,'ico',ic,`left:1290px;top:${y-6}px;width:86px;height:86px;border-radius:50%;border-color:${col}`);enter(a,at,{dy:18});enter(b,at+.5,{dy:10,snd:'tick'})};
+  r(400,'Is it capable?',CK(46,'#19c37d'),'#19c37d',S('c4b',7).a);r(580,'Is it easy to work with?','<span style="font:700 50px Inter;color:#e9b44c">?</span>','#e9b44c',S('c4b',8).a)});
+/* four complaints that repeat */
+seq('F4',DUR,{src:'terminals: illustration of the recurring complaints  ·  the question is quoted from Theo Browne’s letter'},g=>{push(.025);const s9=S('c4b',9);
+  const V=[['stops early',T=>(a=>T.o(DOT('#7d7d80')+'<span class="dim">step 1 of 5 done</span>',a).o(DOT('#7d7d80')+'<span class="dim">step 2 of 5 done</span>',a+.25).o(DOT('#7d7d80')+'<span class="dim">step 3 of 5 done</span>',a+.5).o('<span class="amber">■ Stopped.</span> <span class="dim">2 steps never started</span>',a+.9,{snd:'tick'}))],
+    ['dense shorthand',T=>(a=>T.o('<span class="dim">its question, word for word:</span>',a).p('does r24\'s reviewer write it\'s clips to 24_g521.mp4 or 24_p11.mp4?',a+.2,a+1.9,{pr:'?'}))],
+    ['asks mid-job',T=>(a=>T.o(DOT('#7d7d80')+'<span class="dim">Worked for 1h 12m</span>',a).o('<span class="amber">? Which one should I use?</span>',a+.5,{snd:'tick'}).live(t=>'<span class="dim">waiting for you</span> <span class="tcar" style="opacity:'+blink(t,false)+'"></span>',a+.9))],
+    ['hides blockers',T=>(a=>T.o('<span class="red">error: file not found</span>',a).o(DOT('#7d7d80')+'<span class="dim">carried on without it</span>',a+.5).o(DOT()+'<b>Final report:</b> task complete',a+1.1,{snd:'tick'}).o('<span class="amber">  the missing file is not mentioned</span>',a+1.6))]];
+  V.forEach(([nm,f],i)=>{const T=gterm(g,{x:150+(i%2)*840,y:170+Math.floor(i/2)*380,w:780,h:330,fs:30,title:`<b>${i+1}  ·  ${nm}</b>`}),at=S('c4b',10+i).a-.15;enter(T.el,s9.a+.15+i*.2,{snd:null});f(T)(at+.1);cue('pop',at,i);
+    on(t=>{const k=eo(prog(t,at,at+.35));T.el.style.opacity=T.el.style.opacity*lerp(.38,1,k);T.el.style.borderColor=`rgba(${lerp(48,233,k)},${lerp(48,180,k)},${lerp(50,76,k)},1)`})})});
+finishX();
+</script></body></html>

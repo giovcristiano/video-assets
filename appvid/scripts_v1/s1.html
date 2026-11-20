@@ -1,0 +1,58 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="app.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script><script src="film.js"></script>
+<script>const PAGE='s1';window.GOFF=0;</script><script src="kit.js"></script><script src="lib.js"></script>
+<script>
+const s=i=>S('s1',i),w=(i,x,d)=>W('s1',i,x,d);
+/* this is an app */
+seq('S1',s(3).a-.3,{src:'the real app, running in a browser'},g=>{push(.025);
+  const A=pg(g,'app_desk_a.jpg',810,'#0e1116'),B=pg(g,'app_desk_b.jpg',810,'#0e1116'),C=pg(g,'app_desk_c.jpg',810,'#0e1116');[A,B,C].forEach(b=>cam(b,[[0,V(120,0,1200)]]));
+  const c1=w(2,'tick')+.3,c2=w(2,'counts')+.35;on(t=>{B.root.style.opacity=prog(t,c1+.05,c1+.3);C.root.style.opacity=prog(t,c2+.05,c2+.3)});
+  const ph=mk(g,'','','position:absolute;left:1400px;top:108px;width:400px;height:866px;border-radius:46px;overflow:hidden;border:6px solid #2a2f3a;box-shadow:0 50px 120px rgba(0,0,0,.75);background:#0e1116 url(../real/app_phone_a.jpg) center/cover');
+  const pa=w(1,'phone')-.35,pb=s(2).a-.25;cue('pop',pa);on(t=>{const u=eo(prog(t,pa,pa+.6)),o=eio(prog(t,pb,pb+.5));ph.style.transform=`translateX(${(1-u)*580+o*580}px)`;ph.style.opacity=u*(1-o)});
+  cursor(g,[[s(2).a-.2,1180,860],[c1,814,139],[c1+.45,814,139],[c2,814,779],[c2+.7,852,806]],[c1,c2])});
+/* four messages, no hand-written code */
+seq('S2',s(5).a-.3,{src:'built for this video by Claude, from the four messages shown later'},g=>{push(.03);
+  const z=mk(g,'bn','0','left:150px;top:140px;font-size:220px'),zl=mk(g,'sub','lines of code written by hand','left:310px;top:262px;font-size:38px;color:#cfcbc0');enter(z,s(3).a-.1,{dy:24});fade(zl,s(3).a+.35);
+  const c=crop(g,'app_desk_c.jpg',0,0,1440,810,.47,150,470);enter(c.el,s(3).a+.6,{f:1});
+  ['Build me a habit tracker…','Three changes: 1… 2… 3…','It ticks yesterday, not today…','Save my habits…'].forEach((m,i)=>{const b=mk(g,'bubble',`<span style="color:${CL};font-weight:700">${i+1}</span>   ${m}`,`left:${1000+(i%2)*46}px;top:${190+i*178}px`);enter(b,w(4,'four messages')-.35+i*.34,{f:i})})});
+/* what you'll do */
+seq('S3',s(7).a-.3,{},g=>{push(.03);
+  const t15=mk(g,'bn','10<span style="font-size:.34em;font-weight:500;color:#9a968c;letter-spacing:0">  minutes</span>','left:230px;top:210px;font-size:180px');enter(t15,w(5,'ten')-.3,{dy:24});
+  const ln=mk(g,'line','','left:230px;top:660px;width:1460px;height:4px;border-radius:2px;background:#3b3a36'),fl=mk(g,'','',`position:absolute;left:230px;top:660px;height:4px;border-radius:2px;background:${CL};width:0`);fade(ln,s(6).a-.3);
+  const ST=[['an idea','pick an idea'],['the first message','first message'],['fixes','fix what'],['memory','remember'],['a link','put it online']],T=ST.map(x=>w(6,x[1])-.2);
+  ST.forEach(([lab],i)=>{const x=230+i*365,at=T[i],d=mk(g,'','',`position:absolute;left:${x-30}px;top:632px;width:60px;height:60px;border-radius:50%;border:3px solid #4b4a46;display:flex;align-items:center;justify-content:center;font:700 27px Inter;color:#f1efe8`),l=mk(g,'t',lab,`left:${x-170}px;width:340px;top:722px;text-align:center;font-size:35px`);d.textContent=i+1;cue('pop',at,i);
+    on(t=>{const k=eo(prog(t,at,at+.35)),v=prog(t,s(6).a-.3,s(6).a);d.style.background=`rgb(${lerp(42,217,k)},${lerp(41,119,k)},${lerp(39,87,k)})`;d.style.borderColor=k>.5?CL:'#4b4a46';d.style.transform=`scale(${1+.2*Math.sin(Math.PI*prog(t,at,at+.4))})`;d.style.opacity=v;l.style.opacity=v*(.3+.7*k)})});
+  on(t=>{let f=0;for(let i=0;i<4;i++)if(t>=T[i])f=(i+eio(prog(t,T[i],T[i+1])))/4;fl.style.width=(1460*f)+'px'})});
+/* not code: knowing what you want */
+seq('S4',s(10).a-.35,{},g=>{push(.035);
+  const code=mk(g,'card','','left:150px;top:230px;width:740px;height:600px;overflow:hidden'),cd=mk(code,'code','','left:36px;top:30px;right:10px');cd.textContent=CODE;enter(code,s(7).a-.15);
+  const box=mk(g,'cbox','<span class="plus">+</span><span class="ph">What do you want to build?</span><span class="ccar"></span><span class="send"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>');
+  box.style.cssText+=';left:950px;top:455px;width:850px;margin:0;transform-origin:0 50%;font-size:44px';const car=box.querySelector('.ccar');cue('pop',s(8).a-.1);cue('tick',s(9).a+.2);
+  on(t=>{const k=eo(prog(t,s(7).b-.3,s(8).a+.2)),bi=eo(prog(t,s(8).a-.15,s(8).a+.3)),h=eo(prog(t,s(9).a+.1,s(9).a+.6));code.style.opacity=code.style.opacity*(1-.72*k);code.style.filter=`blur(${2.5*k}px)`;
+    box.style.opacity=bi;box.style.transform=`translateY(${(1-bi)*18}px)`;box.style.boxShadow=`0 0 0 ${6*h}px rgba(217,119,87,${.3*h})`;box.style.borderColor=h>.4?CL:'#4b4a46';car.style.opacity=blink(t,t>s(8).a)})});
+chapter(1,'What you need','A browser, an account and an idea.',s(11).a-.35,8);
+/* two things */
+seq('S5',s(13).a-.3,{},g=>{push(.035);[280,1000].forEach((x,i)=>{const sl=mk(g,'','',`position:absolute;left:${x}px;top:330px;width:640px;height:400px;border-radius:26px;border:2.5px dashed #47453f`),n=mk(sl,'','',`position:absolute;left:0;right:0;top:128px;text-align:center;font:700 120px 'Inter Display',Inter,sans-serif;color:#47453f`);n.textContent=i+1;fade(sl,s(11).a-.2+i*.18,{out:[w(12,'web browser')-.35,w(12,'an account')-.3][i]})});const card=(x,ic,a,b,at,f)=>{const c=mk(g,'card',`<div style="position:absolute;left:0;right:0;top:62px;text-align:center">${ic}</div><div class="t" style="left:0;right:0;top:212px;text-align:center;font-weight:650;font-size:44px">${a}</div><div class="sub" style="left:0;right:0;top:284px;text-align:center">${b}</div>`,`left:${x}px;top:330px;width:640px;height:400px`);enter(c,at,{f});return c};
+  card(280,SV('<rect x="2.5" y="4" width="19" height="16" rx="2.5"/><path d="M2.5 9h19"/><circle cx="6" cy="6.5" r=".4"/><circle cx="8.5" cy="6.5" r=".4"/>',124),'a web browser','any one will do',w(12,'web browser')-.35,0);
+  card(1000,SV('<path d="M21 12a8 8 0 0 1-11.6 7.1L4 20.5l1.4-4.6A8 8 0 1 1 21 12z"/>',124),'an AI account','one that shows you what it builds',w(12,'an account')-.3,2)});
+/* code only vs a live app beside the chat */
+seq('S6',s(16).a-.3,{src:'left: this app’s real code  ·  right: the real app'},g=>{push(.03);
+  const L=mk(g,'card','','left:110px;top:190px;width:790px;height:660px;overflow:hidden');mk(L,'sub','code only','left:36px;top:26px;font-size:27px');const cw=mk(L,'','','position:absolute;left:0;right:0;top:84px;bottom:0;overflow:hidden'),cd=mk(cw,'code','','left:36px;top:6px;right:10px');cd.textContent=CODE;enter(L,s(13).a);
+  on(t=>{cd.style.transform=`translateY(${-190*prog(t,s(14).a,s(15).a+1)}px)`;const k=eo(prog(t,s(15).a-.2,s(15).a+.4));L.style.opacity=L.style.opacity*(1-.6*k)});
+  const R=mk(g,'card','','left:980px;top:190px;width:830px;height:660px;overflow:hidden');mk(R,'sub','chat  +  the working app','left:36px;top:26px;font-size:27px');
+  [[70,150,0],[160,120,1],[250,150,0],[350,96,1],[430,150,0]].forEach(([y,wd,me])=>mk(R,'','',`position:absolute;left:${me?196-wd-16:30}px;top:${y+40}px;width:${wd-10}px;height:${me?46:64}px;border-radius:14px;background:${me?'#3a3936':'#262523'};border:1px solid #45443f`));
+  const ap=mk(R,'','','position:absolute;left:206px;top:96px;width:594px;height:520px;border-radius:12px;overflow:hidden;background:#0e1116 url(../real/app_desk_a.jpg) -450px 0/1156px auto no-repeat;border:1px solid #2a2f3a'),ap2=mk(ap,'','','position:absolute;inset:0;background:#0e1116 url(../real/app_desk_b.jpg) -450px 0/1156px auto no-repeat');
+  enter(R,s(15).a-.2,{f:1});const ck=w(15,'click')+.15;on(t=>{ap2.style.opacity=prog(t,ck+.05,ck+.3)});cursor(g,[[ck-1.3,1620,760],[ck,1241,356],[ck+.8,1272,386]],[ck])});
+/* this video uses Claude */
+seq('S7',s(18).a-.3,{src:'support.claude.com  ·  Claude help centre',light:1},g=>{const bw=pg(g,'cl_art.jpg',1700,'#faf9f5');cam(bw,[[s(16).a-.3,V(276,70,900)],[s(18).a-.3,V(282,76,888)]]);hl(bw,BX.cl_art.free,w(16,'free plan')-.25);hl(bw,BX.cl_art.def,s(17).a+.5)});
+/* the two steps that need a paid plan */
+seq('S8',DUR,{src:'rows from two help-centre tables  ·  support.claude.com, 20 Nov 2026'},g=>{push(.03);planCards(g,{y1:300,y2:560,a:s(18).a-.15,b:w(18,'sharing')-.35,store:w(18,'saving')-.05,share:w(18,'sharing')+.1})});
+finish();
+</script></body></html>

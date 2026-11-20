@@ -1,0 +1,121 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="../assets/node_modules/@xterm/xterm/css/xterm.css">
+<link rel="stylesheet" href="common.css">
+<style>
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 62%,rgba(0,0,0,.34) 100%)}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<div class="scene" id="A"><div class="grp" id="Ag"><div class="bw" id="bwW" style="left:239px;top:108px"></div></div></div>
+
+<!-- T : real Claude Code — /context, /clear, /compact, /btw -->
+<div class="scene" id="T"><div class="grp" id="Tg"><div id="Ti" style="position:absolute;inset:0;transform-origin:0 0">
+  <div class="twin" id="rwin" style="left:257px;top:34px;width:1406px;height:1014px"><div class="bar"></div>
+    <div style="position:relative;margin:26px 40px"><div id="rhost"></div><div class="rhl" id="h1"></div><div class="rhl" id="h2"></div><div class="rhl" id="h3"></div><div class="rhl" id="h4"></div></div>
+  </div>
+</div></div></div>
+
+<div class="scene" id="Q"><div class="grp" id="Qg"><div class="bw" id="bwQ" style="left:239px;top:108px"></div></div></div>
+<div class="scene" id="R"><div class="grp" id="Rg"><div class="bw" id="bwR" style="left:239px;top:108px"></div></div></div>
+<div class="scene" id="I"><div class="grp" id="Ig"><div class="bw" id="bwI" style="left:239px;top:108px"></div></div></div>
+
+<div class="scene" id="H"><div class="grp" id="Hg">
+  <div class="ibox" id="gbox" style="position:absolute;left:390px;top:396px;width:1140px;height:148px;padding:0 46px;font-size:58px;font-weight:500;border-radius:22px;border-width:2px"><span class="gt">&gt;</span><span id="gtxt"></span><span class="caret" id="gcar"></span></div>
+  <div class="chsub" id="gsub" style="top:592px">The file it reads before every conversation.</div>
+  <div class="rail" id="grail" style="top:676px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="fade"></div>
+
+<script src="../assets/node_modules/@xterm/xterm/lib/xterm.js"></script>
+<script src="casts.js"></script>
+<script src="common.js"></script>
+<script>
+const T0=541.5, END=111.4;
+const cam=(id,c)=>{$(id).style.transform=`translate(${960-c.z*c.cx}px,${540-c.z*c.cy}px) scale(${c.z})`};
+const drift=(id,t,a,b,r0,r1,extra='')=>{const g=$(id);g.style.transformOrigin='960px 540px';g.style.transform=`rotateX(${1.6+Math.sin(t*.4)*.3}deg) rotateY(${lerp(r0,r1,prog(t,a,b))+Math.sin(t*.33)*.45}deg) ${extra}`};
+const box=(bw,r,pad=4)=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad);
+/* ---------------- A : what the context window is (docs) ---------------- */
+const bwW=mkBrowser('bwW','code.claude.com/docs/en/context-window','cw_intro.jpg',420);
+const AH={a:box(bwW,[363.2,174,614.7,20]),b1:box(bwW,[985,174,160.7,20]),b2:box(bwW,[363.2,202,602.6,20])};
+function sceneA(t){
+  drift('Ag',t,0,10.4,3,-3,'scale(1.1)');
+  camPage(bwW,kf(t,[[0,{cx:740,cy:200,z:1.5}],[4.8,{cx:752,cy:196,z:1.68}],[10.4,{cx:756,cy:194,z:1.75}]]));
+  showHL(AH.a,t,1.0,5.5);showHL(AH.b1,t,5.5,10.6);showHL(AH.b2,t,5.5,10.6);
+}
+/* ---------------- T : real terminal ---------------- */
+let RT=null;const M=CASTS.ui_ctx.marks;
+const W1=[[10.4,M.type_context-.45],[10.9,M.type_context],[11.9,M.typed_context+.05],[12.25,M.enter_context-.03],[12.4,M.enter_context+.25],[12.45,M.done_context-1.0],[12.8,M.done_context-.1],[26,M.done_context+1.1]];
+const W2=[[51.9,M.done_context+1.6],[56.05,M.type_clear-.02],[56.1,M.type_clear],[56.9,M.typed_clear+.03],[63.95,M.enter_clear-.03],[64.0,M.enter_clear+.01],[64.3,M.enter_clear+.8],[64.8,M.done_clear]];
+const W3=[[73.3,M.done_clear+.8],[76.65,M.type_compact-.03],[76.7,M.type_compact],[77.6,M.typed_compact+.04],[79.5,M.type_focus-.03],[79.56,M.type_focus],[82.3,M.typed_focus+.03],[82.9,M.typed_focus+1.2],[84.65,M.type_btw-.02],[84.7,M.type_btw],[85.3,M.typed_btw+.03],[86.45,M.type_q-.03],[86.5,M.type_q],[88.3,M.typed_q+.04],[90.2,M.typed_q+1.8]];
+const K1=[[10.4,{cx:800,cy:830,z:1.6}],[12.7,{cx:810,cy:836,z:1.63}],[13.4,{cx:960,cy:690,z:1.28}],[15.0,{cx:964,cy:694,z:1.3}],[15.8,{cx:1010,cy:676,z:1.36}],[26.0,{cx:1016,cy:680,z:1.41}]];
+const K2=[[51.9,{cx:960,cy:700,z:1.3}],[55.6,{cx:950,cy:720,z:1.34}],[57.0,{cx:960,cy:820,z:1.38}],[64.8,{cx:964,cy:826,z:1.43}]];
+const K3=[[73.3,{cx:940,cy:810,z:1.36}],[90.2,{cx:964,cy:826,z:1.44}]];
+async function sceneT(t){
+  const k=t<30?0:(t<70?1:2);drift('Tg',t,[10.4,51.9,73.3][k],[26.0,64.8,90.2][k],k===1?2:-2,k===1?-2:2);
+  cam('Ti',kf(t,[K1,K2,K3][k]));
+  await RT.seek(warpT(t,[W1,W2,W3][k]));
+  const cl=RT.cell(),put=(el,row,col,cols,rows=1)=>{el.style.left=(col*cl.w-9)+'px';el.style.top=(row*cl.h-5)+'px';el.style.width=(cols*cl.w+18)+'px';el.style.height=(rows*cl.h+10)+'px'};
+  const H=['h1','h2','h3','h4'].map($);H.forEach(e=>e.style.opacity=0);
+  const at=(el,needle,dc,cols,a,b,rows=1,dr=0)=>{const f=RT.find(needle);if(f){put(el,f.row+dr,f.col+dc,cols,rows);showHL(el,t,a,b)}};
+  if(k===0&&t>12.6){at(H[0],'14.4k/1m',0,20,18.1,26.2);at(H[1],'Autocompact buffer',-2,37,20.9,26.2);at(H[2],'Auto-compact window',0,31,21.7,26.2);at(H[3],'Free space',-2,33,24.2,26.2)}
+  if(k===1&&t>56.9&&t<63.98){at(H[0],'Start a new session',0,38,57.5,64.0);at(H[1],'previous session stays',0,22,60.3,64.0);at(H[2],'on disk (resumable',0,32,60.5,64.0)}
+  if(k===2){if(t>77.6&&t<79.5)at(H[0],'Free up context',0,54,77.8,79.4);if(t>85.3&&t<86.5)at(H[1],'Ask a side question',0,46,85.6,86.4)}
+}
+/* ---------------- Q : cost (docs) ---------------- */
+const bwQ=mkBrowser('bwQ','code.claude.com/docs/en/best-practices','bp_cost.jpg',680);
+const QH={h:bwQ.hl(357,86,330,38),e1:box(bwQ,[939.7,164,105.1,20]),e2:box(bwQ,[363.2,192,671.7,20]),e3:box(bwQ,[363.2,220,267.6,20])};
+function sceneQ(t){
+  drift('Qg',t,26.0,40.9,3,-3,'scale(1.1)');
+  camPage(bwQ,kf(t,[[26.0,{cx:707,cy:230,z:1.4}],[29.4,{cx:704,cy:226,z:1.5}],[30.2,{cx:704,cy:196,z:1.85}],[40.9,{cx:708,cy:202,z:1.94}]]));
+  showHL(QH.h,t,28.4,30.2);showHL(QH.e1,t,29.9,41.1);showHL(QH.e2,t,31.4,41.1);showHL(QH.e3,t,36.2,41.1);
+}
+/* ---------------- R : steering (docs), three visits ---------------- */
+const bwR=mkBrowser('bwR','code.claude.com/docs/en/best-practices','bp_steer.jpg',980);
+const RH={t1:box(bwR,[849.2,158,179.3,18]),t2:box(bwR,[412.2,178.4,375.2,19]),th1:box(bwR,[998.5,526.7,48.8,20]),th2:box(bwR,[395.2,554.7,617.8,20]),b1:box(bwR,[605,585.7,445.1,20]),b2:box(bwR,[395.2,610.7,236.8,20]),co:box(bwR,[539.8,859.7,378.5,20])};
+function sceneR(t){
+  const k=t<60?0:(t<80?1:2);drift('Rg',t,[40.9,64.8,90.2][k],[51.9,73.3,98.3][k],k===1?3:-3,k===1?-3:3,'scale(1.1)');
+  camPage(bwR,kf(t,[[[40.9,{cx:707,cy:480,z:1.45}],[45.4,{cx:712,cy:520,z:1.6}],[46.2,{cx:716,cy:545,z:1.85}],[51.9,{cx:720,cy:550,z:1.93}]],
+    [[64.8,{cx:720,cy:190,z:1.7}],[69.8,{cx:724,cy:196,z:1.78}],[70.6,{cx:720,cy:596,z:1.85}],[73.3,{cx:724,cy:600,z:1.9}]],
+    [[90.2,{cx:707,cy:790,z:1.5}],[93.4,{cx:712,cy:800,z:1.56}],[94.2,{cx:728,cy:868,z:1.9}],[98.3,{cx:732,cy:872,z:1.97}]]][k]));
+  showHL(RH.th1,t,46.0,52.1);showHL(RH.th2,t,46.0,52.1);showHL(RH.t1,t,65.7,70.0);showHL(RH.t2,t,65.7,70.0);showHL(RH.b1,t,70.7,73.5);showHL(RH.b2,t,70.7,73.5);showHL(RH.co,t,94.0,98.5);
+}
+/* ---------------- I : sessions are independent (docs) ---------------- */
+const bwI=mkBrowser('bwI','code.claude.com/docs/en/how-claude-code-works','indep.jpg',320);
+const IH={a:box(bwI,[363.2,134,203.5,20]),b1:box(bwI,[570.1,134,461.7,20]),b2:box(bwI,[363.2,162,363.5,20])};
+function sceneI(t){
+  drift('Ig',t,98.3,105.3,-3,3,'scale(1.1)');
+  camPage(bwI,kf(t,[[98.3,{cx:707,cy:150,z:1.6}],[105.3,{cx:704,cy:150,z:1.85}]]));
+  showHL(IH.a,t,98.8,105.5);showHL(IH.b1,t,99.7,105.5);showHL(IH.b2,t,99.7,105.5);
+}
+/* ---------------- H : chapter 6 card ---------------- */
+const RAIL=mkRail($('grail'),8);
+function sceneH(t){
+  const g=$('Hg');g.style.transformOrigin='960px 540px';
+  g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,105.3,END)))}px) rotateX(${2+Math.sin(t*.4)*.4}deg) rotateY(${lerp(4,-3,prog(t,105.3,END))+Math.sin(t*.5)*.4}deg)`;
+  RAIL.forEach((e,i)=>{const u=eo(prog(t,105.35+i*.03,105.6+i*.03));e.style.opacity=u;const d1=eo(prog(t,105.4,105.7)),d2=eo(prog(t,105.6,105.9));
+    e.style.background=i<4?'#8cc084':(i===4?`rgb(${lerp(217,140,d1)},${lerp(119,192,d1)},${lerp(87,132,d1)})`:(i===5?`rgb(${lerp(58,217,d2)},${lerp(56,119,d2)},${lerp(51,87,d2)})`:'#3a3833'))});
+  const bi=eo(prog(t,105.32,105.6));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  $('gtxt').textContent=typed('Chapter 6',t,105.64,106.35)+typed(': Memory',t,107.3,107.9);
+  $('gcar').style.opacity=blink(t,(t>105.6&&t<106.4)||(t>107.25&&t<107.95));
+  const si=eo(prog(t,108.3,108.7));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+/* ---------------- master ---------------- */
+const SC=[['A',[[0,10.4]],sceneA],['T',[[10.4,26.0],[51.9,64.8],[73.3,90.2]],sceneT],['Q',[[26.0,40.9]],sceneQ],['R',[[40.9,51.9],[64.8,73.3],[90.2,98.3]],sceneR],['I',[[98.3,105.3]],sceneI],['H',[[105.3,END+.01]],sceneH]];
+const CUTS=[10.4,26.0,40.9,51.9,64.8,73.3,90.2,98.3,105.3];
+window.setTime=async function(t){
+  for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);if(id==='T'){$(id).style.display='block';$(id).style.visibility=on?'visible':'hidden'}else $(id).style.display=on?'block':'none';if(on)await fn(t);}
+  drawBg(t+T0);
+  $('fade').style.opacity=Math.max(1-prog(t,0,.35),dips(t,CUTS,.22,.24),prog(t,END-.3,END));
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['400 23px JBM','500 20px JBM','700 23px JBM','800 20px JBM','500 40px Newsreader','400 40px Newsreader'].map(f=>document.fonts.load(f)))).then(()=>preloadAll()).then(()=>{
+  $('T').style.display='block';$('T').style.visibility='hidden';RT=mkRealTerm($('rhost'),CASTS.ui_ctx,23);return true});
+</script>
+</body></html>

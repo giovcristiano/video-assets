@@ -1,0 +1,13 @@
+#!/bin/sh
+# restore.sh : run from the kit folder. Copies the projects to /home/claude (the scripts use those paths), reinstalls fonts, re-links shared assets.
+set -e
+HERE="$(cd "$(dirname "$0")" && pwd)"; DEST=/home/claude; mkdir -p "$DEST"
+for d in ccvid gptvid appvid tools thumbs; do mkdir -p "$DEST/$d"; cp -a "$HERE/$d/." "$DEST/$d/"; done
+(cd "$DEST/ccvid/assets" && npm ci --no-audit --no-fund)
+for p in gptvid appvid; do [ -e "$DEST/$p/assets" ] || ln -s ../ccvid/assets "$DEST/$p/assets"; done
+for p in ccvid gptvid appvid; do mkdir -p "$DEST/$p/scenes" "$DEST/$p/out"; done
+chmod +x "$DEST"/tools/*.sh "$DEST"/tools/*.py 2>/dev/null || true
+python3 -c "import playwright, PIL, numpy; print('python parts ok')" || echo "Install first: pip install playwright pillow numpy --break-system-packages"
+[ -x /usr/bin/google-chrome ] && echo "chrome ok" || echo "Google Chrome is missing at /usr/bin/google-chrome"
+fc-list | grep -qi "Inter Display" && echo "Inter font ok" || echo "Install the Inter font (thumbnails use Inter Display Black)"
+echo "Restored to $DEST. Read PLAYBOOK.md, then the STATE.md of the video closest to the one you are making."

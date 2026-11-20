@@ -1,0 +1,154 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+<style>
+:root{--bg:#0e0e0f}
+#fade{background:#0e0e0f}
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 70%,rgba(0,0,0,.16) 100%)}
+.hl{border-color:#19c37d;box-shadow:0 0 0 5px rgba(25,195,125,.2)}
+.bw{left:0!important;top:0!important;width:1440px;height:810px;border:0;border-radius:0;box-shadow:none;background:#fff;transform:scale(1.33334);transform-origin:0 0}.bwbar{display:none}.bwview{background:#fff}
+#grain{display:none}
+#src{position:absolute;right:56px;bottom:50px;font:500 23px 'Inter',sans-serif;color:#f2f2f2;background:rgba(18,18,18,.78);padding:9px 18px;border-radius:11px;letter-spacing:.01em;opacity:0;white-space:pre}
+.crop{border-color:#cfcfcf;background-color:#fff}
+.mini{transform-origin:0 0}
+/* chapter card: a ChatGPT-style prompt box */
+.cbox{position:absolute;left:330px;top:392px;width:1260px;height:150px;border-radius:75px;background:#2f2f2f;display:flex;align-items:center;padding:0 30px 0 46px;font:500 54px 'Inter Display','Inter',sans-serif;color:#f4f4f4;box-shadow:0 30px 80px rgba(0,0,0,.5);white-space:pre}
+.cbox .plus{font-weight:300;font-size:66px;color:#b4b4b4;margin-right:30px;line-height:1;margin-top:-8px}
+.cbox .ph{color:#8a8a8a;font-weight:400}
+.cbox .send{margin-left:auto;width:92px;height:92px;border-radius:50%;background:#f4f4f4;display:flex;align-items:center;justify-content:center}
+.ccar{display:inline-block;width:4px;height:1.05em;background:#f4f4f4;margin-left:5px;vertical-align:middle}
+.rail div{background:#3a3a3a}
+.chsub{color:#a8a8a8}
+.big{position:absolute;font:700 300px/1 'Inter Display','Inter',sans-serif;color:#f5f5f5;letter-spacing:-.03em;white-space:pre;text-align:center}
+.big .pc{color:#19c37d;font-weight:600;margin-left:.04em}
+.lab{position:absolute;font:500 30px 'Inter',sans-serif;color:#9a9a9a;letter-spacing:.02em;white-space:pre;text-align:center}
+.pill{position:absolute;font:600 34px 'Inter',sans-serif;color:#f2f2f2;background:#2a2a2b;border:1px solid #3d3d3e;border-radius:40px;padding:14px 30px;white-space:pre}
+.mcard{position:absolute;background:#19191a;border:1.5px solid #353536;border-radius:28px;box-shadow:0 40px 90px rgba(0,0,0,.5)}
+.mcard .nm{position:absolute;left:44px;top:38px;font:650 64px 'Inter Display','Inter',sans-serif;color:#f5f5f5;letter-spacing:-.02em;white-space:pre}
+.mcard .tg{position:absolute;left:46px;bottom:38px;font:500 30px 'Inter',sans-serif;color:#19c37d;white-space:pre}
+.cap{position:absolute;left:14px;bottom:12px;font:500 19px 'Inter',sans-serif;color:#f2f2f2;background:rgba(18,18,18,.82);padding:6px 12px;border-radius:8px;white-space:pre}
+</style></head>
+<body>
+<div id="bg"></div>
+<div id="stage">
+
+<div class="scene" id="A"><div class="grp" id="Ag"><div class="bw" id="bwA"></div></div></div>
+<div class="scene" id="B"><div class="grp" id="Bg"><div class="bw" id="bwB"></div></div></div>
+<div class="scene" id="N"><div class="grp" id="Ng"><div id="arcC" style="left:170px;top:106px"></div><div class="big" id="num" style="left:740px;width:1010px;top:186px;font-size:290px"></div><div class="lab" id="nlab" style="left:740px;width:1010px;top:516px">ARC-AGI-3  ·  verified by ARC Prize</div><img id="nlogo" src="../logos/c/arc.png" style="position:absolute;left:1140px;top:590px;height:92px;padding:20px 26px;background:#0e0c0c;border:1.5px solid #343434;border-radius:18px"><div id="arcP" style="left:257px;top:820px"></div></div></div>
+<div class="scene" id="C"><div class="grp" id="Cg"><div class="bw" id="bwC"></div></div></div>
+<div class="scene" id="D"><div class="grp" id="Dg"><div class="pill" id="dpill" style="left:50%;top:246px;transform:translateX(-50%)">GPT-6.2 Astra</div><div class="big" id="dnum" style="left:150px;width:740px;top:460px;font-size:230px">100<span class="pc">%</span></div><div class="lab" id="dlab" style="left:150px;width:740px;top:710px">ARC-AGI-3</div><div id="ddiv" style="position:absolute;left:959px;top:430px;width:2px;height:340px;background:#343434"></div><div id="shC" style="left:1010px;top:525px"></div><img id="dl1" src="../logos/c/arc.png" style="position:absolute;left:426px;top:326px;height:84px;padding:18px 24px;background:#0e0c0c;border:1.5px solid #343434;border-radius:16px"><img id="dl2" src="../logos/c/decrypt.png" style="position:absolute;left:1010px;top:394px;height:70px;padding:16px 22px;background:#fff;border-radius:14px"></div></div>
+<div class="scene" id="E"><div class="grp" id="Eg"><div id="t1" style="left:140px;top:70px"></div><div id="t2" style="left:980px;top:70px"></div><div id="t3" style="left:140px;top:560px"></div><div id="t4" style="left:980px;top:560px"></div></div></div>
+<div class="scene" id="G"><div class="grp" id="Gg">
+  <div class="cbox" id="gbox"><span class="plus">+</span><span class="ph" id="gph">Ask anything</span><span id="gtxt"></span><span class="ccar" id="gcar"></span>
+    <span class="send"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#0e0e0f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+  <div class="chsub" id="gsub" style="top:588px">Two models, two prices, one launch day.</div>
+  <div class="rail" id="grail" style="top:672px"></div>
+</div></div>
+<div class="scene" id="M"><div class="grp" id="Mg">
+  <div id="mbtn" style="position:absolute;left:268px;top:112px;font:600 36px Inter,sans-serif;color:#ececec;background:#2f2f2f;border-radius:22px;padding:18px 28px;white-space:pre"><span id="mbt">GPT-6.2 Astra</span>  <span style="color:#8e8e8e">▾</span></div>
+  <div class="gmenu" id="mmenu" style="left:268px;top:214px;width:1384px"><div class="gmi xl" id="miA"><b>GPT-6.2 Astra</b><span>frontier model</span><i>✓</i></div><div class="gmi xl" id="miS"><b>GPT-6.2 Sol</b><span>everyday model</span><i>✓</i></div></div>
+  <div id="mcur" style="position:absolute;left:0;top:0;z-index:40;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6 1.6L10.4 19z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
+  <div id="cA" style="left:268px;top:690px"></div><div id="cS" style="left:268px;top:690px"></div>
+</div></div>
+
+</div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div>
+<div id="src"></div>
+<div id="fade"></div>
+
+<script src="common.js"></script>
+<script>
+const T0=0, END=71.1;
+function drawBg(t){const gx=50+Math.sin(t*.11)*22, gy=38+Math.cos(t*.09)*14;
+  $('bg').style.background=`radial-gradient(ellipse 60% 55% at ${gx}% ${gy}%,rgba(25,195,125,.07),rgba(25,195,125,0) 70%),radial-gradient(ellipse 50% 50% at ${100-gx}% ${95-gy/2}%,rgba(140,150,175,.05),rgba(0,0,0,0) 70%),#0e0e0f`;}
+const box=(bw,r,pad=4)=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad);
+const dark=(bw,c)=>{bw.root.style.background=c;bw.root.querySelector('.bwview').style.background=c};
+const pin=(e,t,a,dy=44)=>{const u=eo(prog(t,a,a+.5));e.style.opacity=prog(t,a,a+.2);return `translateY(${(1-u)*dy}px) scale(${lerp(.95,1,eback(prog(t,a,a+.5)))})`};
+const push=(id,t,a,b,k=.045)=>{const g=$(id);g.style.transformOrigin='960px 540px';g.style.transform=`scale(${lerp(1,1+k,prog(t,a,b))})`};
+const OP='community.openai.com', DC='decrypt.co';
+/* A : OpenAI's launch post, full screen (twice) */
+const bwA=mkBrowser('bwA',OP,'oai_post.jpg',900);
+const AH={date:box(bwA,[1233.5,213.5,46.3,19]),title:bwA.hl(366,76,528,42),both:box(bwA,[514,221,158,19],3)};
+function sceneA(t){
+  const late=t>40;
+  camPage(bwA,kf(t,late?[[53.4,{cx:747.5,cy:311.6,z:1.56}],[57.6,{cx:742,cy:300,z:1.62}]]:[[0,{cx:720,cy:405,z:1.0}],[4.6,{cx:834,cy:363.5,z:1.3}],[5.5,{cx:747.5,cy:311.6,z:1.56}],[10.4,{cx:746,cy:305.1,z:1.6}]]));
+  Object.values(AH).forEach(e=>e.style.opacity=0);
+  if(!late){showHL(AH.date,t,1.0,4.9);showHL(AH.title,t,5.2,10.6)}else showHL(AH.both,t,54.0,57.8);
+}
+/* B : ARC Prize's results page, full screen */
+const bwB=mkBrowser('bwB','arcprize.org','arc_res.jpg',900);dark(bwB,'#0a0a0a');
+const BH={ver:bwB.hl(1100,136,160,48)};
+function sceneB(t){camPage(bwB,kf(t,[[10.4,{cx:723,cy:345,z:1.1}],[14.8,{cx:723,cy:352,z:1.2}]]));showHL(BH.ver,t,12.9,15.0)}
+/* N : the score, counted up; the page's own sentence underneath */
+const ARC3=mkCrop('arcC','arc3.jpg',236,222,310,398,1.62);ARC3.el.style.borderColor='#3a3a3a';ARC3.el.style.backgroundColor='#0e0c0c';
+const ARP=mkCrop('arcP','arc_res.jpg',176,258,740,80,1.9),ARPh=ARP.hl(619.6,292,278.3,17,3);
+function sceneN(t){
+  push('Ng',t,14.8,19.2);
+  const n=Math.round(lerp(0,100,eio(prog(t,15.5,17.5))));$('num').innerHTML=n+'<span class="pc">%</span>';
+  $('num').style.opacity=prog(t,14.95,15.25);$('nlab').style.opacity=eo(prog(t,15.2,15.6));
+  ARP.el.style.transform=pin(ARP.el,t,17.7);showHL(ARPh,t,18.05,99);
+  ARC3.el.style.transform=pin(ARC3.el,t,14.95,30);$('nlogo').style.opacity=eo(prog(t,15.3,15.7));
+}
+/* C : the tester's post as embedded in Decrypt's article, full screen */
+const bwC=mkBrowser('bwC',DC,'dc_shumer2.jpg',700);
+const CHh={who:box(bwC,[410,602.8,284.1,25]),b1:box(bwC,[410,422,462.3,25]),b2:box(bwC,[410,451.8,129.2,25]),w1:box(bwC,[850,527.3,92,25]),w2:box(bwC,[410,557.1,253.4,25])};
+function sceneC(t){
+  camPage(bwC,kf(t,[[19.2,{cx:681,cy:388.5,z:1.3}],[21.2,{cx:681,cy:421.6,z:1.48}],[29.1,{cx:681,cy:418.4,z:1.52}]]));
+  showHL(CHh.who,t,19.9,29.3);showHL(CHh.b1,t,22.5,29.3);showHL(CHh.b2,t,22.5,29.3);showHL(CHh.w1,t,26.0,29.3);showHL(CHh.w2,t,26.0,29.3);
+}
+/* D : both, side by side, one model */
+const SHC=mkCrop('shC','dc_shumer.jpg',398,240,566,100,1.5),SHh=[SHC.hl(850,277.3,92,25,3),SHC.hl(410,307.1,253.4,25,3)];
+function sceneD(t){
+  push('Dg',t,29.1,33.2);
+  $('dnum').style.transform=pin($('dnum'),t,29.3,30);$('dlab').style.opacity=eo(prog(t,29.5,29.9));
+  $('ddiv').style.opacity=eo(prog(t,29.6,30.0));$('ddiv').style.transform=`scaleY(${eo(prog(t,29.6,30.1))})`;
+  SHC.el.style.transform=pin(SHC.el,t,29.85);SHh.forEach(h=>showHL(h,t,30.2,99));
+  $('dl1').style.opacity=eo(prog(t,29.45,29.85));$('dl2').style.opacity=eo(prog(t,29.95,30.35));
+  const pu=eo(prog(t,31.1,31.5));$('dpill').style.opacity=pu;$('dpill').style.transform=`translateX(-50%) translateY(${(1-pu)*-14}px)`;
+}
+/* E : what the video covers — four real pages as tiles */
+const TT=[[mkCrop('t1','oai_post.jpg',400,285,690,388,1.16),33.5,36.6,OP],[mkCrop('t2','aa_art.jpg',280,262,880,495,.909),36.7,39.8,'artificialanalysis.ai'],[mkCrop('t3','dc_head.jpg',380,40,700,394,1.143),39.9,43.2,DC],[mkCrop('t4','aa_model.jpg',0,150,1000,562,.8),43.3,46.1,'artificialanalysis.ai']];
+TT.forEach(x=>{const c=document.createElement('div');c.className='cap';c.textContent=x[3];x[0].el.appendChild(c);x.push(c)});
+function sceneE(t){
+  push('Eg',t,33.2,49.9,.03);
+  TT.forEach(([c,a,b,_,cap])=>{const on=eo(prog(t,a,a+.3))*(1-prog(t,b,b+.4)),pu=eo(prog(t,47.3,47.6))*(1-prog(t,49.4,49.7));
+    c.el.style.transform=pin(c.el,t,a)+` scale(${1+.02*on})`;c.el.style.borderColor=`rgb(${lerp(207,25,on)},${lerp(207,195,on)},${lerp(207,125,on)})`;c.el.style.boxShadow=`0 40px 100px rgba(0,0,0,.6), 0 0 0 ${4*on}px rgba(25,195,125,${.9*on})`;
+    c.el.style.filter=`brightness(${lerp(1,.72,eo(prog(t,b,b+.5))*(1-eo(prog(t,46.2,46.7))))})`;cap.style.boxShadow=`0 0 0 3px rgba(25,195,125,${pu})`});
+}
+/* G : chapter card */
+const RAIL=mkRail($('grail'),6);
+function sceneG(t){
+  const g=$('Gg');g.style.transformOrigin='960px 540px';g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,49.9,53.4)))}px)`;
+  RAIL.forEach((e,i)=>{e.style.opacity=eo(prog(t,49.95+i*.03,50.2+i*.03));const d=eo(prog(t,50.1,50.4));e.style.background=i===0?`rgb(${lerp(58,25,d)},${lerp(58,195,d)},${lerp(58,125,d)})`:'#3a3a3a'});
+  const bi=eo(prog(t,49.92,50.2));$('gbox').style.opacity=bi;$('gbox').style.transform=`translateY(${(1-bi)*16}px)`;
+  const s=typed('Chapter 1',t,50.2,50.8)+typed(': What actually launched',t,51.0,52.3);$('gtxt').textContent=s;$('gph').style.display=s?'none':'inline';
+  $('gcar').style.opacity=blink(t,(t>50.1&&t<50.85)||(t>50.95&&t<52.35));
+  const si=eo(prog(t,52.5,52.9));$('gsub').style.opacity=si;$('gsub').style.transform=`translateY(${(1-si)*12}px)`;
+}
+/* M : the two models — my cards, OpenAI's own sentences under them */
+const CA=mkCrop('cA','oai_models.jpg',392,140,692,92,2),CAh=CA.hl(400.7,152,339.8,19,3);
+const CS=mkCrop('cS','oai_sol.jpg',392,140,692,92,2),CSh=CS.hl(400.7,152,367,19,3);
+function sceneM(t){
+  push('Mg',t,57.6,END,.035);
+  const mi=eo(prog(t,57.75,58.1)),sol=t>=64.85;$('mbtn').style.opacity=mi;$('mmenu').style.opacity=eo(prog(t,57.95,58.3));$('mmenu').style.transform=`translateY(${(1-eo(prog(t,57.95,58.35)))*-16}px)`;
+  $('miA').classList.toggle('sel',t>=58.35&&!sol);$('miS').classList.toggle('sel',sol);$('mbt').textContent=sol?'GPT-6.2 Sol':'GPT-6.2 Astra';
+  const c=kf(t,[[57.9,{x:1500,y:640,o:0}],[58.35,{x:1180,y:330,o:1}],[64.2,{x:1186,y:336,o:1}],[64.85,{x:1100,y:478,o:1}],[66.2,{x:1104,y:484,o:1}],[66.8,{x:1380,y:620,o:0}]]);$('mcur').style.transform=`translate(${c.x}px,${c.y}px)`;$('mcur').style.opacity=c.o;
+  CA.el.style.transform=pin(CA.el,t,59.5);CA.el.style.opacity=prog(t,59.5,59.7)*(1-prog(t,64.3,64.6));showHL(CAh,t,60.0,64.3);
+  CS.el.style.transform=pin(CS.el,t,65.5);showHL(CSh,t,65.95,99);
+}
+/* master */
+const SC=[['A',[[0,10.4],[53.4,57.6]],sceneA],['B',[[10.4,14.8]],sceneB],['N',[[14.8,19.2]],sceneN],['C',[[19.2,29.1]],sceneC],['D',[[29.1,33.2]],sceneD],['E',[[33.2,49.9]],sceneE],['G',[[49.9,53.4]],sceneG],['M',[[57.6,END+.01]],sceneM]];
+const CUTS=[10.4,14.8,19.2,29.1,33.2,49.9,53.4,57.6];
+const SRC={A:'community.openai.com  ·  OpenAI launch post',B:'arcprize.org  ·  verified results',N:'arcprize.org',C:'decrypt.co',D:'arcprize.org  ·  decrypt.co',M:'menu: illustration  ·  sentences: community.openai.com, OpenAI launch post'};
+window.setTime=async function(t){
+  let cur='';for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);$(id).style.display=on?'block':'none';if(on){cur=id;await fn(t);}}
+  drawBg(t+T0);
+  const fd=Math.max(1-prog(t,0,.35),dips(t,CUTS,.22,.24),prog(t,END-.22,END));$('fade').style.opacity=fd;
+  const sr=$('src');sr.textContent=SRC[cur]||'';sr.style.opacity=SRC[cur]?(1-fd)*eo(prog(t,2.6,3.1)):0;
+  $('vig').style.opacity=(cur==='A'||cur==='C')?.3:1;
+  return true;
+};
+window.ready=document.fonts.ready.then(()=>Promise.all(['500 54px Inter','400 54px Inter','700 300px Inter','600 34px Inter','500 30px Inter','500 40px Newsreader'].map(f=>document.fonts.load(f)))).then(()=>preloadAll()).then(()=>Promise.all([...document.images].map(i=>i.decode().catch(()=>0)))).then(()=>true);
+</script>
+</body></html>

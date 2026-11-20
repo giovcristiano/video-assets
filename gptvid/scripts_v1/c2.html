@@ -1,0 +1,72 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c2';window.GOFF=153;</script><script src="kit.js"></script>
+<script>
+const s=i=>S('c2',i),w=(i,x,d)=>W('c2',i,x,d),AAS='artificialanalysis.ai  ·  Nov 17';
+chapter(2,'The one number that matters','Not the price. The bill.',s(1).a-.35);
+/* the rate vs the bill */
+seq('B1',s(3).a-.3,{},g=>{push(.04);
+  const L=mk(g,'card','','left:250px;top:300px;width:620px;height:420px'),R=mk(g,'card','','left:1050px;top:300px;width:620px;height:420px');
+  mk(L,'sub','the rate','left:48px;top:40px');mk(L,'bn','<span class="u">$</span>40','left:44px;top:120px;font-size:170px');mk(L,'sub','per million tokens out','left:48px;top:320px');
+  mk(R,'sub','the bill','left:48px;top:40px');const q=mk(R,'bn','<span class="u">$</span>?','left:44px;top:120px;font-size:170px');mk(R,'sub','for the finished job','left:48px;top:320px');
+  enter(L,s(1).a-.1);enter(R,s(2).a-.1,{f:2});on(t=>{const k=prog(t,s(2).a,s(2).b);R.style.borderColor=`rgba(25,195,125,${.9*eo(prog(t,s(2).a+.6,s(2).a+1))})`;q.innerHTML='<span class="u">$</span>'+(t<s(2).a+.5?'?':['3','11','7','26','4','?'][Math.floor(t*7)%6])})});
+/* two plumbers */
+seq('B2',s(7).a-.3,{src:'illustration'},g=>{push(.035);
+  const WR='<svg viewBox="0 0 24 24" width="46" height="46" fill="none" stroke="#d9d9d9" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>';
+  const row=(y,rate,hrs,tot,at,col,iat)=>{const ic=mk(g,'ico',WR,`left:230px;top:${y+8}px;width:84px;height:84px;border-radius:22px`),r=mk(g,'bn',`<span class="u">$</span>${rate}<span style="font-size:.34em;font-weight:500;color:#9a9a9a;letter-spacing:0"> / hour</span>`,`left:350px;top:${y}px;font-size:96px`);
+    const tr=mk(g,'btrack','',`left:800px;top:${y+14}px;width:600px;height:72px`),b=mk(tr,'bbar',''),hl2=mk(g,'sub','',`left:800px;top:${y+98}px`),to=mk(g,'bn','',`left:1470px;top:${y}px;font-size:96px`);
+    enter(ic,iat,{dy:20});enter(r,at,{dy:20,snd:null});const a=w(6,'three times')-.4,d=hrs*.7;cue('count',a,d);
+    on(t=>{const u=prog(t,a,a+d);tr.style.opacity=eo(prog(t,a-.3,a));b.style.width=(200*hrs*u)+'px';b.style.background=col;hl2.textContent=(hrs*u).toFixed(u<1?1:0)+(hrs===1&&u>=1?' hour':' hours');hl2.style.opacity=tr.style.opacity;
+      to.innerHTML=`<span class="u" style="color:${col}">$</span><span style="color:${col}">${Math.round(rate*hrs*u)}</span>`;to.style.opacity=eo(prog(t,a,a+.3))})};
+  row(300,80,1,80,s(4).a-.1,'#19c37d',s(3).a);row(560,40,3,120,s(5).a-.1,'#e9b44c',s(3).a+.4)});
+/* a model thinking out loud, meter running */
+seq('B3',s(9).a-.3,{src:'illustration'},g=>{push(.035);
+  const P=mk(g,'card','','left:220px;top:170px;width:980px;height:740px;overflow:hidden');mk(P,'sub','thinking…','left:44px;top:34px;font-size:28px');const a=s(8).a-.3,b=s(8).b-.9;
+  const N=13;for(let i=0;i<N;i++){const e=mk(P,'','',`position:absolute;left:44px;top:${100+i*42}px;height:16px;border-radius:8px;background:#353537;width:${[820,760,880,640,860,720,900,560,840,780,870,690,430][i]}px`);const at=a+(b-a)*i/N;on(t=>{e.style.opacity=.9*prog(t,at,at+.15);e.style.clipPath=`inset(0 ${100-100*prog(t,at,at+(b-a)/N)}% 0 0)`})}
+  const ans=mk(P,'','',`position:absolute;left:44px;top:${100+N*42+26}px;height:20px;width:520px;border-radius:10px;background:#19c37d`);on(t=>{ans.style.opacity=prog(t,b+.1,b+.3);ans.style.clipPath=`inset(0 ${100-100*eo(prog(t,b+.1,b+.7))}% 0 0)`});mk(P,'sub','answer','left:44px;top:'+(100+N*42+62)+'px;font-size:26px');
+  const m=mk(g,'bn','','left:1300px;top:400px;font-size:150px'),ml=mk(g,'sub','spent so far','left:1306px;top:580px'),tk=mk(g,'sub','','left:1306px;top:330px;font-size:34px;color:#d0d0d0');
+  fade(m,s(7).a);fade(ml,s(7).a);fade(tk,s(7).a);cue('count',a,b-a);on(t=>{const u=prog(t,a,b+.6);m.innerHTML=`<span class="u">$</span>${(3.2*u).toFixed(2)}`;tk.textContent=Math.round(80000*u).toLocaleString('en-US')+' tokens'})});
+/* cost per task */
+seq('B4',s(10).a-.3,{},g=>{push(.04);
+  const mkc=(x,wd,top,big,sub,gr)=>{const c=mk(g,'card','',`left:${x}px;top:${top}px;width:${wd}px;height:300px`+(gr?';border-color:#19c37d':''));mk(c,'','<div style="font:650 60px Inter Display,Inter;color:'+(gr?'#19c37d':'#f4f4f4')+';letter-spacing:-.02em;white-space:pre">'+big+'</div>','position:absolute;left:0;right:0;top:86px;text-align:center');mk(c,'sub',sub,'left:0;right:0;top:186px;text-align:center');return c};
+  const a=mkc(150,430,390,'tokens used','in + out'),x=mk(g,'sub','×','left:612px;top:486px;font-size:90px;color:#6a6a6d'),b=mkc(700,430,390,'price per token','the rate'),e=mk(g,'sub','=','left:1162px;top:486px;font-size:90px;color:#6a6a6d'),c=mkc(1250,520,390,'cost per task','one finished job',1);
+  enter(a,s(9).a-.1,{f:1});fade(x,s(9).a+.3);enter(b,s(9).a+.5,{f:2});fade(e,w(9,'cost per task')-.4);enter(c,w(9,'cost per task')-.2)});
+/* OpenAI's claim, and what it implies */
+seq('B5',s(14).a-.3,{src:'community.openai.com  ·  the middle bar is what the two claims imply'},g=>{push(.03);
+  const c=crop(g,'oa_top.jpg',392,858,692,86,2,268,120);enter(c.el,s(10).a-.1);hlc(c,BX.oa_top.third,w(11,'less than a third')-.1);
+  fade(mk(g,'sub','GPT-6.2 Astra, as a share of GPT-6 Astra','left:268px;top:372px'),s(11).a+.6);
+  bars(g,{x:140,y:452,w:900,labW:420,max:100,h:74,gap:38,fmt:v=>Math.round(v)+'%',items:[{n:'Price per token',v:80,at:s(12).a-.1},{n:'Tokens per task',v:42,at:s(13).a-.1,cls:'bl',sub:'or fewer (implied)'},{n:'Cost per task',v:33,at:w(11,'less than a third')+.5,cls:'hi',sub:'or less (claimed)'}]})});
+/* the chart everyone uses */
+seq('B6',s(21).a-.3,{src:'illustration  ·  invented models'},g=>{push(.03);
+  const X0=420,X1=1560,Y0=860,Y1=190,px=c=>X0+(X1-X0)*c,py=v=>Y0+(Y1-Y0)*v;
+  const F=[[.07,.22],[.16,.44],[.3,.62],[.52,.76],[.88,.88]],D=[[.3,.3],[.47,.5],[.62,.6],[.8,.7],[.44,.36],[.72,.5],[.93,.74],[.2,.2]];
+  const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','ov');g.appendChild(svg);
+  svg.innerHTML=`<rect id="tl" x="${X0}" y="${Y1}" width="330" height="230" rx="18" fill="rgba(25,195,125,.13)" stroke="rgba(25,195,125,.5)" stroke-width="2"/><path id="ax" d="M${X0} ${Y1-30}V${Y0}H${X1+30}" fill="none" stroke="#5a5a5d" stroke-width="3" stroke-linecap="round"/><path id="pf" d="M${F.map(p=>px(p[0])+' '+py(p[1])).join('L')}" fill="none" stroke="#19c37d" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>`;
+  const ax=svg.querySelector('#ax'),pf=svg.querySelector('#pf'),tl=svg.querySelector('#tl'),LA=ax.getTotalLength(),LP=pf.getTotalLength();ax.style.strokeDasharray=LA;pf.style.strokeDasharray=LP;
+  const yl=mk(g,'sub','score  ↑','left:210px;top:'+(Y1+60)+'px;font-size:34px;color:#d6d6d6'),xl=mk(g,'sub','cost per task  →','left:'+(X1-330)+'px;top:'+(Y0+34)+'px;font-size:34px;color:#d6d6d6'),bl=mk(g,'sub','best','left:'+(X0+34)+'px;top:'+(Y1+26)+'px;font-size:34px;color:#19c37d'),pl=mk(g,'chip','<span class="g">Pareto frontier</span>','left:'+px(.335)+'px;top:'+py(.95)+'px');
+  fade(yl,s(15).a);fade(xl,s(16).a);fade(bl,s(17).a+.5);enter(pl,w(19,'Pareto')-.2,{dy:14,snd:'tick'});
+  const dots=[...F.map(p=>[p,1]),...D.map(p=>[p,0])].map(([p,f],i)=>{const e=mk(g,'','',`position:absolute;left:${px(p[0])-17}px;top:${py(p[1])-17}px;width:34px;height:34px;border-radius:50%;background:#bdbdbf`);const at=s(14).a+.5+((i*5)%13)*.11;cue('tick',at,i);
+    on(t=>{const u=eback(prog(t,at,at+.35)),k=eo(prog(t,s(19).a+.3+(f?p[0]*3.2:0),s(19).a+.8+(f?p[0]*3.2:0)));e.style.transform=`scale(${u*(f?1+.25*k:1-.2*k)})`;e.style.opacity=prog(t,at,at+.1)*(f?1:1-.6*k);e.style.background=f?`rgb(${lerp(189,25,k)},${lerp(189,195,k)},${lerp(191,125,k)})`:'#bdbdbf'});return e});
+  cue('whoosh',s(19).a+.2);on(t=>{ax.style.strokeDashoffset=LA*(1-eo(prog(t,s(14).a-.1,s(14).a+.9)));pf.style.strokeDashoffset=LP*(1-eio(prog(t,s(19).a+.3,s(19).a+3.6)));tl.style.opacity=eo(prog(t,s(17).a+.2,s(17).a+.8))*(1-.6*prog(t,s(19).a,s(19).a+.6))})});
+/* Artificial Analysis: the real chart */
+seq('B7',s(23).a-.3,{src:AAS,light:1},g=>{const bw=pg(g,'aa_p0.jpg',1720),a=s(21).a;
+  cam(bw,[[a-.3,V(240,60,960)],[a+2.3,V(246,70,948)],[a+3.1,V(240,602,960)],[s(22).a-.5,V(246,610,948)],[s(22).a+.2,V(240,1030,960)],[s(23).a,V(246,1040,948)]]);
+  hl(bw,BX.aa_p0.pf,a+.5,a+2.5);hl(bw,BX.aa_p0.kpf,s(22).a+.5)});
+seq('B8',w(24,'Anthropic')-1.1,{src:'artificialanalysis.ai  ·  GPT-6.2 Astra',light:1},g=>{push(.02);const bw=pg(g,'aa_astra2.jpg',830,'#f6f6f7');cam(bw,[[0,V(0,0,1440)]]);hl(bw,BX.aa_astra2.cost,w(23,'four dollars')-.5)});
+seq('B9',w(24,'cost about')-.5,{src:'artificialanalysis.ai  ·  Claude Fable 5.2',light:1},g=>{push(.02);const bw=pg(g,'aa_fable2.jpg',830,'#f6f6f7');cam(bw,[[0,V(0,0,1440)]]);hl(bw,BX.aa_fable2.cost,w(24,'Claude Fable')-.2)});
+/* the pitch */
+seq('B10',DUR,{src:'artificialanalysis.ai  ·  cost per Intelligence Index task'},g=>{push(.03,1.12);
+  const a=w(24,'cost about')-.2;fade(mk(g,'sub','Cost to run one index task','left:150px;top:250px'),a);
+  bars(g,{x:150,y:340,w:820,labW:400,max:26.54,h:92,gap:56,fmt:v=>'$'+v.toFixed(2),items:[{n:'GPT-6.2 Astra',v:4,at:a,cls:'hi'},{n:'Claude Fable 5.2',v:26.54,at:a+.35,cls:'or'}]});
+  const k1=mk(g,'chip','score  <b>62</b>  ·  2nd','left:580px;top:444px;font-size:28px'),k2=mk(g,'chip','score  <b>65</b>  ·  1st','left:580px;top:592px;font-size:28px;display:none'),gap=mk(g,'chip','<span class="g">6.6× cheaper</span>','left:1180px;top:228px;font-size:40px');
+  const k3=mk(g,'sub','Intelligence Index:  Astra <b style="color:#f2f2f2">62</b>   ·   Fable <b style="color:#f2f2f2">65</b>','left:150px;top:700px;font-size:36px;color:#b8b8b8');k1.style.display='none';
+  enter(gap,s(26).a+.9,{dy:16,snd:'tick'});enter(k3,w(26,'Nearly')-.1,{dy:16});const q=mk(g,'bn','<span class="g">3</span><span style="font-size:.36em;font-weight:500;color:#9a9a9a;letter-spacing:0">  points apart</span>','left:150px;top:790px;font-size:110px');enter(q,s(27).a,{dy:20})});
+finish();
+</script></body></html>

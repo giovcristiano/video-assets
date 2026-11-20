@@ -1,0 +1,69 @@
+[
+ {
+  "name": "loop",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h2:has-text('The agentic loop')",
+  "clip_h": 1150,
+  "find": {
+   "h": "h2:has-text('The agentic loop')",
+   "p1": "text=/When you give Claude a task, it works through three phases/",
+   "img": "img[alt^='Diagram of the agentic loop']",
+   "p2": "text=/The loop adapts to what you ask/",
+   "p3": "text=/You.re part of this loop too/",
+   "p4": "text=/The agentic loop is powered by two components/"
+  }
+ },
+ {
+  "name": "tools",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h3:has-text('Tools')",
+  "clip_h": 1000,
+  "find": {
+   "h": "h3:has-text('Tools')",
+   "p1": "text=/Tools are what make Claude Code agentic/",
+   "table": "table",
+   "r1": "td:has-text('File operations')",
+   "r2": "td:text-is('Search')",
+   "r3": "td:has-text('Execution')",
+   "r4": "td:text-is('Web')",
+   "r5": "td:has-text('Code intelligence')",
+   "c1": "td:has-text('Read files, edit code')",
+   "c3": "td:has-text('Run shell commands')",
+   "c4": "td:has-text('Search the web, fetch')",
+   "ol": "text=Run the test suite to see what's failing",
+   "ol6": "text=Run the tests again to verify"
+  }
+ },
+ {
+  "name": "steer",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h3:has-text('a conversation')",
+  "clip_h": 1060,
+  "find": {
+   "h": "h3:has-text('a conversation')",
+   "fix": "text=Fix the login bug",
+   "notq": "text=/That.s not quite right/",
+   "iter": "text=/you don.t start over. You iterate/",
+   "h2": "h4:has-text('Interrupt and steer')",
+   "esc": "li:has-text('to stop Claude immediately')",
+   "queue": "li:has-text('Type a correction and press')",
+   "deleg": "h3:has-text('Delegate')",
+   "deleg_code": "text=/The checkout flow is broken/"
+  }
+ },
+ {
+  "name": "safe",
+  "url": "https://code.claude.com/docs/en/how-claude-code-works",
+  "anchor": "h2:has-text('Stay safe with checkpoints and permissions')",
+  "clip_h": 1000,
+  "find": {
+   "h": "h2:has-text('Stay safe with checkpoints and permissions')",
+   "rev": "text=/File edits are reversible/",
+   "auto": "li:has-text('a classifier reviews most actions')",
+   "manual": "li:has-text('Claude asks before file edits and shell commands')",
+   "accept": "li:has-text('Claude edits files and runs common filesystem commands')",
+   "plan": "li:has-text('Claude explores and proposes a plan')",
+   "shift": "text=/to cycle through the permission modes/"
+  }
+ }
+]

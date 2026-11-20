@@ -1,0 +1,21 @@
+Chapter five: when it breaks.
+
+It will break. That doesn't mean you did something wrong. That's software.
+
+Here's a typical one, left in this app on purpose. Tick a habit at eight in the morning in Melbourne, and it fills in yesterday's dot.
+
+The AI can't see your screen. So a good bug report has three parts.
+
+What you did. "I ticked Walk at eight a.m."
+
+What you expected. "Today's dot fills in."
+
+What happened instead. "Yesterday's dot filled in. I'm in Melbourne."
+
+That last detail is the clue. The app was counting days by a clock on the other side of the world. One message, and it's fixed. Same tap, same time of day. This time, today fills in.
+
+If you get an error message, copy all of it and paste it in. Don't summarise it. The boring-looking line is usually the one that matters.
+
+If the AI fixes one thing and breaks another, fence it in. "Only change the date logic. Leave everything else exactly as it is."
+
+And if three attempts don't fix it, stop asking for fixes. Say: "Explain what's going wrong, in plain words, before you change anything." Half the time, the explanation shows that you and the AI were picturing two different things.

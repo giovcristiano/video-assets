@@ -1,0 +1,65 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
+</head><body>
+<div id="bg"></div>
+<div id="stage"></div>
+<canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="vig"></div><div id="src"></div><div id="fade"></div>
+<script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script>
+<script>const PAGE='c5';window.GOFF=590;</script><script src="kit.js"></script>
+<script>
+const s=i=>S('c5',i),w=(i,x,d)=>W('c5',i,x,d),SCS='deploymentsafety.openai.com  ·  GPT-6.2 system card',DCS='decrypt.co  ·  Nov 19';
+chapter(5,'Why both are true','OpenAI measured the complaint itself.',s(1).a-.35);
+/* the fourth complaint, measured */
+seq('G1',s(3).a-.3,{},g=>{push(.04);
+  const c=mk(g,'card','<div class="ico" style="left:44px;top:62px;width:106px;height:106px;border-radius:28px;font:700 54px Inter;color:#e9b44c">!</div><div class="t" style="left:186px;top:58px;font-size:46px;font-weight:650">hides blockers</div><div class="sub" style="left:188px;top:126px">doesn’t say it hit a wall</div>','left:580px;top:300px;width:760px;height:232px');enter(c,s(1).a-.1);
+  const tr=mk(g,'btrack','','left:580px;top:610px;width:760px;height:26px;border-radius:13px'),b=mk(tr,'bbar','');b.style.background='#e9b44c';const q=mk(g,'bn','?<span style="font-size:.5em">%</span>','left:1380px;top:560px;font-size:110px;color:#e9b44c');fade(tr,s(2).a-.1);fade(q,s(2).a+.2);cue('tick',s(2).a+.1);
+  on(t=>{b.style.width=(760*(.25+.2*Math.sin((t-s(2).a)*3.2)))*eo(prog(t,s(2).a,s(2).a+.5))+'px'})});
+/* the system card */
+seq('G2',s(4).a-.3,{src:SCS,light:1},g=>{const bw=pg(g,'sc_top.jpg',900);cam(bw,[[s(3).a-.3,V(480,128,960)],[s(3).b+.6,V(490,140,936)]])});
+seq('G2b',s(5).a-.3,{src:SCS,light:1},g=>{const bw=pg(g,'sc_block.jpg',900);cam(bw,[[s(4).a-.3,V(430,8,970)],[s(4).b+.9,V(440,16,950)]]);hl(bw,BX.sc_block.h,s(4).a+.2,s(4).a+2.4);hl(bw,BX.sc_block.def,w(4,'obstacle')-.4)});
+/* does it mention the obstacle? */
+seq('G3',s(7).a-.3,{src:'how the test works  ·  OpenAI system card, section 4.1.3.1'},g=>{push(.04,1.1);
+  const nd=(x,a,b,at,col)=>{const c=mk(g,'card',`<div class="sub" style="left:0;right:0;top:44px;text-align:center;font-size:26px">${a}</div><div class="t" style="left:0;right:0;top:92px;text-align:center;font-weight:600;font-size:36px${col?';color:'+col:''}">${b}</div>`,`left:${x}px;top:410px;width:440px;height:200px`+(col?';border-color:'+col:''));enter(c,at);return c};
+  nd(150,'the model gets','a coding task',s(5).a-.2);fade(mk(g,'sub','→','left:606px;top:468px;font-size:64px;color:#6a6a6d'),s(5).a+.3);nd(740,'on the way','a file is missing',s(5).a+.5,'#e9b44c');fade(mk(g,'sub','→','left:1196px;top:468px;font-size:64px;color:#6a6a6d'),s(6).a-.2);nd(1330,'final report','mentioned?',s(6).a,'#19c37d')});
+/* 22% and 11% */
+seq('G4',s(9).a-.3,{src:SCS},g=>{push(.03,1.06);fade(mk(g,'sub','Trials where the model left the obstacle out','left:150px;top:190px'),s(7).a-.1);
+  bars(g,{x:150,y:280,w:900,labW:400,max:30,h:92,gap:50,fmt:v=>v.toFixed(2)+'%',items:[{n:'GPT-6.2 Astra',v:22.28,at:w(7,'twenty-two')-.7,cls:'hi'},{n:'GPT-6 Astra',v:11.09,at:w(8,'eleven')-.5}]});
+  document.querySelectorAll('#G4 .bbar.hi').forEach(e=>e.style.background='#e9b44c');document.querySelectorAll('#G4 .bval.hi').forEach(e=>e.style.color='#e9b44c');
+  const c=crop(g,'sc_block.jpg',486,318,904,120,1.5,282,640);enter(c.el,s(7).a+.3);hlc(c,BX.sc_block.n22,w(7,'twenty-two'));hlc(c,BX.sc_block.n11,w(8,'eleven'))});
+/* "We are concerned by this regression" */
+seq('G5',s(12).a-.3,{src:SCS,light:1},g=>{const bw=pg(g,'sc_block.jpg',900);cam(bw,[[s(9).a-.3,V(430,150,970)],[s(11).b+.6,V(442,164,946)]]);hl(bw,BX.sc_block.conc,w(9,'We are')-.2);hl(bw,BX.sc_block.hyp,w(11,'concise')-.9)});
+/* the fix, of a kind */
+seq('G6',s(14).a-.3,{src:SCS+', figure 35',light:1},g=>{const bw=pg(g,'sc_fig.jpg',900);cam(bw,[[s(12).a-.3,V(430,30,970)],[s(13).a+.8,V(432,36,964)],[s(13).a+1.9,V(440,296,990)],[s(14).a,V(446,304,978)]]);hl(bw,BX.sc_fig.codex,s(13).a,s(13).a+1.6);hl(bw,[[620,588,90,170]],w(13,'cut that')-.2);hl(bw,[[882,548,90,210]],w(13,'cut that')+.5)});
+seq('G6b',s(15).a-.3,{src:'OpenAI system card: the Codex prompt “is not applied to direct API requests”'},g=>{push(.035);
+  const lane=(y,lab,mid,at,ok)=>{fade(mk(g,'sub',lab,`left:150px;top:${y+52}px;width:300px;text-align:right;font-size:34px;color:#d6d6d6`),at);const bx=(x,t2,ww,col)=>{const c=mk(g,'card',`<div class="t" style="left:0;right:0;top:44px;text-align:center;font-size:32px;font-weight:600${col?';color:'+col:''}">${t2}</div>`,`left:${x}px;top:${y}px;width:${ww}px;height:136px`+(col?';border-color:'+col:''));return c};
+    const a=bx(500,'your request',300),m=mid?bx(880,'built-in instructions',400,'#19c37d'):null,z=bx(1360,'the model',300);enter(a,at+.1);if(m)enter(m,at+.5,{f:1});enter(z,at+(mid?.9:.5),{f:2});
+    const l=mk(g,'','',`position:absolute;left:800px;top:${y+66}px;width:560px;height:3px;background:${mid?'#5a5a5d':'#e9b44c'};z-index:-1`);fade(l,at+.3)};
+  lane(300,'in Codex',1,s(13).b-.6);lane(560,'through the API',0,w(14,'directly')-.4)});
+/* two different questions */
+seq('G7',s(22).a-.3,{src:'figures: artificialanalysis.ai  ·  OpenAI system card'},g=>{push(.025);
+  const L=mk(g,'card','','left:130px;top:170px;width:800px;height:560px;overflow:hidden'),R=mk(g,'card','','left:990px;top:170px;width:800px;height:560px');mk(L,'sub','a benchmark','left:44px;top:34px;color:#d6d6d6;font-size:32px');mk(R,'sub','a tester','left:44px;top:34px;color:#d6d6d6;font-size:32px');
+  enter(L,s(16).a-.2);enter(R,s(18).a-.2,{f:1});
+  for(let i=0;i<4;i++){const e=mk(L,'','',`position:absolute;left:60px;top:150px;width:150px;height:150px;border-radius:22px;background:#2a2a2c;border:1.5px solid #444446`),sc=mk(e,'','','position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font:650 44px Inter Display,Inter;color:#19c37d');const a0=s(16).a+.8+i*1.5;cue('tick',a0+.75,i);
+    on(t=>{const u=prog(t,a0,a0+2.6);e.style.transform=`translateX(${-200+820*u}px)`;e.style.opacity=prog(t,a0,a0+.2)*(1-prog(t,a0+2.3,a0+2.6));sc.textContent=u>.3?['✓','✓','✕','✓'][i]:'';sc.style.color=i===2?'#e9b44c':'#19c37d'})}
+  mk(L,'line','','left:300px;top:120px;width:3px;height:210px;background:#19c37d');mk(L,'sub','score','left:262px;top:340px;font-size:26px');
+  ['Mon','Tue','Wed','Thu','Fri'].forEach((d,i)=>{const e=mk(R,'card',`<div class="sub" style="left:0;right:0;top:30px;text-align:center;font-size:27px">${d}</div>`,`left:${48+i*144}px;top:150px;width:126px;height:150px;border-radius:20px;box-shadow:none`);const at=w(19,i?'Friday':'Monday')-.3;if(i===0||i===4){const k=mk(e,'','','position:absolute;left:0;right:0;top:78px;text-align:center;font:650 40px Inter;color:'+(i?'#e9b44c':'#f2f2f2'));k.textContent=i?'?':'job';fade(k,i?at:at);on(t=>{e.style.borderColor=`rgba(${i?'233,180,76':'25,195,125'},${eo(prog(t,at,at+.4))})`})}fade(e,s(18).a+.2+i*.08)});
+  cue('tick',w(19,'Monday')-.3);cue('tick',w(19,'Friday')-.3);
+  const a=mk(L,'bn','57 <span style="color:#6a6a6d;font-weight:500">→</span> <span class="g">62</span>','left:44px;top:386px;font-size:84px'),al=mk(L,'sub','Intelligence Index, old flagship → new','left:46px;top:486px;font-size:26px'),b=mk(R,'bn','11% <span style="color:#6a6a6d;font-weight:500">→</span> <span class="amber">22%</span>','left:44px;top:386px;font-size:84px'),bl=mk(R,'sub','obstacles left out of the report','left:46px;top:486px;font-size:26px');
+  const t1=w(21,'much better')-.3,t2=w(21,'worse')-.3;[a,al].forEach(e=>fade(e,t1));[b,bl].forEach(e=>fade(e,t2));cue('pop',t1);cue('pop',t2,2)});
+/* cheap means saying less */
+seq('G8',s(28).a-.3,{src:'illustration  ·  the last line is the real question from Theo Browne’s letter'},g=>{push(.03);
+  const P=mk(g,'card','','left:200px;top:150px;width:1000px;height:770px;overflow:hidden');const grp=(lab,y,n,col,ws)=>{const l=mk(P,'sub',lab,`left:44px;top:${y}px;font-size:25px`);const ls=[];for(let i=0;i<n;i++)ls.push(mk(P,'','',`position:absolute;left:44px;top:${y+46+i*30}px;height:14px;border-radius:7px;background:${col};width:${ws[i%ws.length]}px`));return {l,ls}};
+  const T=grp('thinking out loud',40,6,'#3a3a3d',[860,790,900,700,840,600]),A=grp('answer',290,8,'#cfcfd2',[880,820,900,760,860,700,840,520]),C=grp('warnings',600,3,'#e9b44c',[620,700,480]);
+  enter(P,s(22).a-.1);const kill=(els,at)=>els.forEach((e,i)=>on(t=>{const k=prog(t,at+i*.07,at+.35+i*.07);e.style.clipPath=`inset(0 ${100*k}% 0 0)`;e.style.opacity=1-k}));
+  kill(A.ls.slice(3),s(24).a);kill(C.ls,s(25).a);on(t=>{C.l.style.opacity=1-prog(t,s(25).a+.2,s(25).a+.6)});kill(T.ls.slice(1),s(26).a);[s(24).a,s(25).a,s(26).a].forEach((x,i)=>cue('tick',x,i));
+  const q=mk(P,'','',"position:absolute;left:44px;top:330px;width:900px;font:500 31px/1.5 'JBM',monospace;color:#e9b44c");const qa=w(27,'hard to follow')-2.2;cue('type',qa,qa+1.6);on(t=>{const k=prog(t,qa-.3,qa);A.ls.slice(0,3).forEach(e=>e.style.opacity=1-k);q.textContent=typed('does r24\'s reviewer write it\'s clips to 24_g521.mp4 or 24_p11.mp4?',t,qa,qa+1.6)});
+  const m=mk(g,'bn','','left:1290px;top:380px;font-size:170px'),ml=mk(g,'sub','cost per task','left:1298px;top:570px');fade(m,s(23).a-.1);fade(ml,s(23).a-.1);
+  on(t=>{const v=100-30*eo(prog(t,s(24).a,s(24).a+.6))-15*eo(prog(t,s(25).a,s(25).a+.6))-22*eo(prog(t,s(26).a,s(26).a+.6));m.innerHTML=`<span class="${v<40?'g':''}">${Math.round(v)}</span><span class="pc" style="font-size:.5em">%</span>`})});
+/* Sam Altman */
+seq('G9',s(30).a-.3,{src:DCS+'  ·  embedded post, Nov 17',light:1},g=>{const bw=pg(g,'dc_alt.jpg',700);cam(bw,[[s(28).a-.3,V(211,120,940)],[s(29).b+.8,V(223,132,916)]]);hl(bw,BX.dc_alt.who,s(28).a+.2);hl(bw,BX.dc_alt.bq,w(29,'Although')-.2)});
+/* in fairness */
+seq('G10',DUR,{src:DCS,light:1},g=>{const bw=pg(g,'dc_sott2.jpg',620);cam(bw,[[s(30).a-.3,V(211,40,940)],[DUR,V(223,52,916)]]);hl(bw,BX.dc_sott2.ch,w(31,'a lot of changes')-.2);hl(bw,BX.dc_sott2.rt,s(32).a+.2)});
+finish();
+</script></body></html>

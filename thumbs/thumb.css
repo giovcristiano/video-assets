@@ -1,0 +1,40 @@
+@font-face{font-family:'JBM';src:url(fonts/JetBrainsMono-Regular.woff2);font-weight:400}
+@font-face{font-family:'JBM';src:url(fonts/JetBrainsMono-Medium.woff2);font-weight:500}
+@font-face{font-family:'JBM';src:url(fonts/JetBrainsMono-Bold.woff2);font-weight:700}
+@font-face{font-family:'JBM';src:url(fonts/JetBrainsMono-ExtraBold.woff2);font-weight:800}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1280px;height:720px;overflow:hidden;background:#000}
+#stage{position:relative;width:1280px;height:720px;overflow:hidden;background:#000;font-family:'Inter Display','Inter',sans-serif;color:#fff;--a:#F28B60;--g:rgba(217,119,87,.5)}
+#stage>*{position:absolute}
+#stage.nt .t,#stage.nt .tx{visibility:hidden}
+.glow{border-radius:50%;filter:blur(70px);background:var(--a)}
+/* the words: heavy white caps, one word in the accent colour */
+.t{font-weight:900;text-transform:uppercase;letter-spacing:-.012em;line-height:.92;white-space:nowrap;text-shadow:0 6px 40px #000,0 0 14px rgba(0,0,0,.9)}
+.t .ln{display:block}.t b{color:var(--a);font-weight:900}.t i{font-style:normal;color:#FF5A4F}.t u{text-decoration:none;color:#FFC233}
+/* Claude Code terminal, same look as the video */
+.term{background:#171614;border:2px solid #45423d;border-radius:22px;font-family:'JBM',monospace;font-weight:500;color:#e9e6dc;overflow:hidden;line-height:1.52;box-shadow:0 40px 90px rgba(0,0,0,.9),0 0 120px -20px var(--g)}
+.term .hd{height:1.75em;background:#211f1d;border-bottom:1.5px solid #33312d;display:flex;align-items:center;gap:.42em;padding:0 .85em}
+.term .hd i{width:.56em;height:.56em;border-radius:50%;background:#55524c}.term .hd span{margin-left:.6em;font-size:.62em;color:#8f8b82}
+.term .bd{padding:.75em 1em}
+.term .pr{background:#2c2a27;border-radius:.28em;padding:.1em .55em;display:inline-block;color:#f6f3ea;white-space:nowrap}
+.term .ch{color:#a8a49a;font-weight:800;margin-right:.5em}
+.term .tl,.term .sb,.term .ln{white-space:nowrap}.term .tl b{font-weight:800;color:#fff}
+.term .d{display:inline-block;width:.56em;height:.56em;border-radius:50%;background:#7fbf7a;margin-right:.6em;vertical-align:.07em}.term .d.w{background:#f3f0e6}.term .d.o{background:#e07a5f}
+.term .sb{color:#8f8b82;padding-left:1.55em}
+.term .r{color:#ee6b5b}.term .g{color:#7fbf7a}.term .y{color:#f0b429}.term .c{color:#e9805f}.term .m{color:#8f8b82}.term .p{color:#b79af2}.term .tq{color:#63b3a8}
+.term .in{border-top:1.5px solid #5a5650;border-bottom:1.5px solid #5a5650;padding:.28em .1em;margin-top:.55em}
+.term .cur{display:inline-block;width:.56em;height:1.08em;background:#f3f0e6;vertical-align:-.2em}
+.term .md{padding:.25em 0 0 .9em;white-space:nowrap}
+.ff{display:inline-block;width:0;height:0;border-left:.42em solid currentColor;border-top:.3em solid transparent;border-bottom:.3em solid transparent;margin-right:.08em}
+.pz{display:inline-block;width:.16em;height:.62em;background:currentColor;margin-right:.14em}
+.sp{height:.55em}
+/* real pictures: rounded, thin light edge, glow */
+.pic{border-radius:22px;overflow:hidden;border:2px solid rgba(255,255,255,.18);box-shadow:0 40px 90px rgba(0,0,0,.9),0 0 130px -20px var(--g);background:#0d1117}
+.pic.bare{border:0;background:none}
+.pic.ph{border:9px solid #23262d;border-radius:58px;outline:2px solid #4a4e58}
+.key{background:linear-gradient(#3a3835,#262422);border:2px solid #5a5650;border-radius:20px;box-shadow:0 10px 0 #0f0e0d,0 30px 70px rgba(0,0,0,.8),0 0 90px -20px var(--g);font-weight:600;color:#f6f3ea;display:flex;align-items:center;justify-content:center;gap:.35em}
+.chip{background:#fff;border-radius:14px;display:flex;align-items:center;justify-content:center;overflow:hidden;box-shadow:0 10px 40px rgba(0,0,0,.6)}
+.chip img{display:block}
+.card{background:#141518;border:2px solid #3a3d44;border-radius:24px;box-shadow:0 40px 90px rgba(0,0,0,.9),0 0 130px -20px var(--g)}
+.bub{background:#34322e;border:2px solid #56524b;border-radius:30px 30px 8px 30px;color:#f6f3ea;font-weight:500;padding:.55em .85em;white-space:nowrap;box-shadow:0 24px 60px rgba(0,0,0,.8)}
+.num{font-weight:900;letter-spacing:-.04em;line-height:.85}

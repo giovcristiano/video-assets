@@ -1,0 +1,90 @@
+[
+ {
+  "name": "mem_intro",
+  "url": "https://code.claude.com/docs/en/memory",
+  "anchor": "text=/Each Claude Code session begins with a fresh context window/",
+  "above": 150,
+  "clip_h": 420,
+  "find": {},
+  "ranges": {
+   "s1": "Each Claude Code session begins with a fresh context window\\.",
+   "s2": "Two mechanisms carry knowledge across sessions:",
+   "b1": "CLAUDE\\.md files: instructions you write to give Claude persistent context\\.",
+   "b2": "Auto memory: notes Claude writes itself based on your corrections and preferences"
+  }
+ },
+ {
+  "name": "mem_vs",
+  "url": "https://code.claude.com/docs/en/memory",
+  "anchor": "h2:has-text('CLAUDE.md vs auto memory')",
+  "clip_h": 640,
+  "find": {
+   "h": "h2:has-text('CLAUDE.md vs auto memory')",
+   "who": "tr:has-text('Who writes it')",
+   "usefor": "tr:has-text('Use for')",
+   "table": "table"
+  },
+  "ranges": {
+   "both": "Both are loaded at the start of every conversation\\.",
+   "ctx": "Claude treats them as context, not enforced configuration\\.",
+   "block": "To block an action regardless of what Claude decides, use a PreToolUse hook instead\\.",
+   "learn": "Auto memory lets Claude learn from your corrections without manual effort\\.",
+   "pref": "Your preferences, corrections you give Claude"
+  }
+ },
+ {
+  "name": "mem_when",
+  "url": "https://code.claude.com/docs/en/memory",
+  "anchor": "h3:has-text('When to add to CLAUDE.md')",
+  "clip_h": 400,
+  "find": {
+   "h": "h3:has-text('When to add to CLAUDE.md')"
+  },
+  "ranges": {
+   "treat": "Treat CLAUDE\\.md as the place you write down what you.d otherwise re-explain\\.",
+   "twice": "Claude makes the same mistake a second time"
+  }
+ },
+ {
+  "name": "mem_where",
+  "url": "https://code.claude.com/docs/en/memory",
+  "anchor": "h3:has-text('Choose where to put CLAUDE.md files')",
+  "clip_h": 720,
+  "find": {
+   "h": "h3:has-text('Choose where to put CLAUDE.md files')",
+   "user": "tr:has-text('Personal preferences for all projects')",
+   "proj": "tr:has-text('Team-shared instructions for the project')"
+  },
+  "ranges": {
+   "path": "~/\\.claude/CLAUDE\\.md",
+   "pp": "Personal preferences for all projects",
+   "ui": "User instructions"
+  }
+ },
+ {
+  "name": "mem_write",
+  "url": "https://code.claude.com/docs/en/memory",
+  "anchor": "h3:has-text('Write effective instructions')",
+  "clip_h": 640,
+  "find": {
+   "h": "h3:has-text('Write effective instructions')"
+  },
+  "ranges": {
+   "ex": ".Use 2-space indentation. instead of .Format code properly.",
+   "size1": "target under 200 lines per CLAUDE\\.md file\\.",
+   "size2": "Longer files consume more context and reduce adherence\\."
+  }
+ },
+ {
+  "name": "mem_rem",
+  "url": "https://code.claude.com/docs/en/memory",
+  "anchor": "text=/When you ask Claude to remember something/",
+  "above": 120,
+  "clip_h": 320,
+  "find": {},
+  "ranges": {
+   "r1": "When you ask Claude to remember something, like .always use pnpm, not npm.",
+   "r2": "Claude saves it to auto memory\\."
+  }
+ }
+]
