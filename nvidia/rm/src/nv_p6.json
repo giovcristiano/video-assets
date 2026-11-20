@@ -7,7 +7,8 @@
    "props": {
     "q": "What happens when the whole world needs one product?",
     "n": 6,
-    "title": "The Gold Rush"
+    "title": "The Gold Rush",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,26 +21,12 @@
    "name": "runs",
    "comp": "t",
    "props": {
+    "seed": 96,
     "els": [
      {
-      "k": "racks3d",
-      "y": 0,
-      "at": [
-       "runs",
-       -0.5
-      ],
-      "full": [
-       "ten",
-       1.0
-      ],
-      "cx": true
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "openai_chatgpt",
-      "y": 90,
-      "w": 660,
-      "x": 1140,
+      "w": 1300,
       "hl": [
        {
         "b": [
@@ -48,45 +35,32 @@
          515,
          154
         ],
-        "at": "chat"
+        "at": 0.7
        }
       ],
       "cap": "OpenAI's own announcement, 30 November 2022",
       "out": [
-       "runs",
-       -0.4
+       "ten",
+       -1.6
       ],
-      "at": 0.1
+      "at": 0.15
      },
      {
-      "k": "t",
-      "y": 110,
-      "at": [
-       "ten",
-       -0.5
-      ],
-      "text": "reportedly built on about",
-      "s": 40,
-      "c": "sub",
-      "x": 150
-     },
-     {
-      "k": "hudnum",
-      "y": 160,
-      "at": [
-       "ten",
-       -0.3
-      ],
-      "label": "NVIDIA CHIPS",
+      "k": "znum",
+      "cap": "reportedly built on about",
       "to": 10000,
+      "capAt": [
+       "ten",
+       -1.35
+      ],
+      "at": [
+       "ten",
+       -0.35
+      ],
       "dur": 1.2,
-      "unit": "",
-      "s": 170,
-      "x": 140
+      "sub": "Nvidia chips"
      }
-    ],
-    "seed": 82,
-    "src": "The racks are an illustration."
+    ]
    },
    "start": 10.0,
    "dur": 11.934,
@@ -106,27 +80,21 @@
    ],
    "snd": [
     [
-     "ticks",
-     15.34,
-     10,
-     0.22
-    ],
-    [
      "paper",
      10.0
     ],
     [
      "mark",
-     10.18
+     10.7
     ],
     [
      "roll",
-     18.889,
-     20.089
+     18.839,
+     20.039
     ],
     [
      "land",
-     20.089
+     20.039
     ]
    ]
   },
@@ -134,52 +102,69 @@
    "name": "want",
    "comp": "t",
    "props": {
+    "seed": 97,
     "els": [
      {
-      "k": "cards",
-      "y": 250,
-      "w": 1060,
-      "s": 36,
-      "h": 300,
-      "mh": 82,
+      "k": "zlist",
+      "title": "everyone wants a ChatGPT of their own",
+      "w": 1100,
+      "s": 60,
+      "at": [
+       "every",
+       -0.2
+      ],
       "items": [
        {
-        "logo": "alphabet",
-        "title": "Google's parent",
-        "at": "alpha"
+        "text": "Alphabet",
+        "note": "Google's parent",
+        "at": [
+         "alpha",
+         -0.2
+        ]
        },
        {
-        "logo": "meta",
-        "title": "Facebook, Instagram",
-        "at": "meta"
+        "text": "Meta",
+        "at": [
+         "meta",
+         -0.2
+        ]
        },
        {
-        "icon": "rocket",
-        "c": "amber",
-        "title": "Startups",
-        "sub": "a wave, heavily funded",
-        "at": "wave"
+        "text": "A wave of startups",
+        "note": "heavily funded",
+        "at": [
+         "wave",
+         -0.2
+        ]
        }
       ],
-      "x": 130
+      "out": [
+       "same",
+       -0.5
+      ]
      },
      {
-      "k": "ring",
-      "y": 200,
-      "at": [
-       "eighty",
+      "k": "znum",
+      "cap": "they all need the same thing \u00b7 one company has about",
+      "to": 80,
+      "unit": "%",
+      "capAt": [
+       "same",
        -0.3
       ],
-      "pct": 80,
-      "d": 460,
-      "th": 52,
-      "label": "Nvidia's share of that market",
-      "sub": "about, by 2023",
-      "x": 1280
+      "at": [
+       "eighty",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "of that market",
+      "bar": {
+       "frac": 0.8,
+       "label": "Nvidia",
+       "rest": "everyone else"
+      }
      }
-    ],
-    "seed": 83,
-    "src": "Source: Britannica, \"NVIDIA Corporation\"."
+    ]
    },
    "start": 21.934,
    "dur": 16.01,
@@ -202,25 +187,25 @@
    ],
    "snd": [
     [
-     "pop",
-     27.534
+     "tick",
+     27.334
     ],
     [
-     "pop",
-     28.484
+     "tick",
+     28.284
     ],
     [
-     "pop",
-     29.324
+     "tick",
+     29.124
     ],
     [
      "roll",
-     35.414,
-     36.614
+     35.364,
+     36.364
     ],
     [
      "land",
-     36.614
+     36.364
     ]
    ]
   },
@@ -228,50 +213,50 @@
    "name": "h100",
    "comp": "t",
    "props": {
+    "seed": 98,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "nv_h100_page",
-      "y": 70,
-      "w": 1240,
-      "x": 120,
+      "at": 0.25,
+      "w": 1300,
       "hl": [],
       "cap": "nvidia.com: Nvidia's own page for the H100",
-      "at": [
-       "buying",
-       0.2
+      "out": [
+       "cost",
+       -1.3
       ]
      },
      {
-      "k": "bars",
-      "y": 640,
-      "w": 1600,
-      "h": 64,
-      "lw": 400,
-      "gap": 40,
-      "max": 30000,
-      "vw": 560,
+      "k": "zline",
+      "w": 900,
+      "ls": 56,
+      "ss": 28,
+      "cap": "the H100",
+      "at": [
+       "cost",
+       -1.1
+      ],
       "items": [
        {
-        "label": "Cost to make",
-        "sub": "estimate, Raymond James",
-        "v": 3320,
-        "val": "$3,320",
-        "at": "cost"
+        "label": "$3,320",
+        "sub": "to make \u00b7 Raymond James estimate",
+        "at": [
+         "cost",
+         -0.3
+        ]
        },
        {
-        "label": "Sells for",
-        "v": 27500,
-        "val": "[[$25,000\u201330,000]]",
-        "at": "sells",
-        "c": "green"
+        "label": "$25,000\u201330,000",
+        "sub": "sells for",
+        "at": [
+         "sells",
+         -0.3
+        ]
        }
-      ],
-      "x": 160
+      ]
      }
-    ],
-    "seed": 84,
-    "src": "Estimate: Raymond James, reported by TechPowerUp, 20 March 2024."
+    ]
    },
    "start": 37.944,
    "dur": 16.17,
@@ -293,15 +278,15 @@
    "snd": [
     [
      "paper",
-     38.414
+     37.944
     ],
     [
      "tick",
-     47.834
+     47.534
     ],
     [
      "tick",
-     51.314
+     51.014
     ]
    ]
   },
@@ -309,80 +294,59 @@
    "name": "may24",
    "comp": "t",
    "props": {
+    "seed": 99,
     "els": [
      {
-      "k": "cal",
-      "y": 420,
-      "w": 520,
-      "at": 0,
-      "marks": {
-       "24": "may"
-      },
-      "title": "May 2023",
-      "days": 31,
-      "first": 0,
-      "x": 150
+      "k": "zdate",
+      "top": "the moment the rest of the world finds out",
+      "text": "May [[24]] 2023",
+      "at": [
+       "may",
+       -0.4
+      ],
+      "out": [
+       "rev",
+       -1.3
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "q1fy24",
-      "y": 90,
-      "w": 1560,
-      "x": 180,
+      "at": [
+       "rev",
+       -1.1
+      ],
+      "w": 1680,
       "hl": [
        {
         "b": [
          290,
-         14,
+         13,
          979,
-         25
+         26
         ],
         "at": [
          "rev",
-         -0.3
+         -0.6
         ]
        },
        {
         "b": [
          332,
-         64,
+         63,
          137,
-         24
+         25
         ],
-        "at": "rev"
+        "at": [
+         "rev",
+         0
+        ]
        }
       ],
-      "cap": "Nvidia results, 24 May 2023 \u00b7 filed with the SEC",
-      "at": [
-       "rev",
-       -0.6
-      ]
-     },
-     {
-      "k": "num",
-      "y": 470,
-      "at": [
-       "rev",
-       -0.1
-      ],
-      "to": 7.19,
-      "unit": "B",
-      "s": 250,
-      "dec": 2,
-      "dur": 0.9,
-      "x": 800
-     },
-     {
-      "k": "t",
-      "y": 760,
-      "at": "fine",
-      "text": "Fine. Nothing special.",
-      "s": 46,
-      "c": "dim",
-      "x": 810
+      "crop": 100,
+      "cap": "Nvidia results, 24 May 2023 \u00b7 filed with the SEC"
      }
-    ],
-    "seed": 85
+    ]
    },
    "start": 54.114,
    "dur": 11.735,
@@ -403,28 +367,19 @@
    "snd": [
     [
      "ui",
-     56.274
+     55.874
     ],
     [
      "paper",
-     59.664
+     59.164
     ],
     [
      "mark",
-     60.264
+     59.964
     ],
     [
      "mark",
      60.564
-    ],
-    [
-     "roll",
-     60.464,
-     61.364
-    ],
-    [
-     "land",
-     61.364
     ]
    ]
   },
@@ -432,109 +387,68 @@
    "name": "eleven",
    "comp": "t",
    "props": {
+    "seed": 100,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "q1fy24",
-      "y": 70,
-      "w": 1560,
-      "x": 180,
+      "at": 0.15,
+      "w": 1680,
       "hl": [
        {
         "b": [
          100,
-         164,
+         163,
          655,
-         24
+         25
         ],
         "at": [
          "eleven",
          -0.3
-        ],
-        "d": 0.7
+        ]
        }
       ],
+      "crop": 200,
       "cap": "The same release: the outlook for the next quarter",
-      "at": -1
+      "out": [
+       "half",
+       -1.2
+      ]
      },
      {
-      "k": "zstep",
-      "y": 0,
-      "base": 910,
-      "h": 380,
+      "k": "zline",
+      "w": 820,
+      "ls": 100,
+      "ss": 30,
       "at": [
-       "fore",
-       -0.2
+       "half",
+       -1.0
       ],
-      "next": [
-       "eleven",
+      "items": [
+       {
+        "label": "$7.19B",
+        "sub": "this quarter",
+        "at": [
+         "half",
+         -0.9
+        ]
+       },
+       {
+        "label": "$11B",
+        "sub": "the forecast",
+        "at": [
+         "half",
+         -0.5
+        ]
+       }
+      ],
+      "foot": "up by more than [[half]] in ninety days",
+      "footAt": [
+       "half",
        -0.1
-      ],
-      "days": "ninety",
-      "v1": 7.19,
-      "v2": 11,
-      "l1": "$7.19B",
-      "c1": "this quarter",
-      "c2": "the forecast",
-      "sfx": [
-       [
-        "tick",
-        [
-         "fore",
-         -0.2
-        ]
-       ],
-       [
-        "whoosh1",
-        [
-         "eleven",
-         -0.1
-        ]
-       ],
-       [
-        "ticks",
-        "ninety",
-        9,
-        0.12
-       ]
-      ],
-      "x": 200
-     },
-     {
-      "k": "num",
-      "y": 420,
-      "at": "eleven",
-      "to": 11,
-      "unit": "B",
-      "s": 260,
-      "dec": 0,
-      "dur": 1.0,
-      "from": 7.19,
-      "x": 820
-     },
-     {
-      "k": "t",
-      "y": 720,
-      "at": "half",
-      "text": "up by more than [[half]]",
-      "s": 60,
-      "wt": 700,
-      "x": 826
-     },
-     {
-      "k": "t",
-      "y": 866,
-      "at": [
-       "ninety",
-       0.3
-      ],
-      "text": "in ninety days",
-      "s": 40,
-      "c": "sub",
-      "x": 1470
+      ]
      }
-    ],
-    "seed": 86
+    ]
    },
    "start": 65.849,
    "dur": 11.67,
@@ -555,31 +469,20 @@
    ],
    "snd": [
     [
+     "paper",
+     65.849
+    ],
+    [
      "mark",
      69.239
     ],
     [
      "tick",
-     66.879
+     73.269
     ],
     [
-     "whoosh1",
-     69.439
-    ],
-    [
-     "ticks",
-     75.579,
-     9,
-     0.12
-    ],
-    [
-     "roll",
-     69.539,
-     70.539
-    ],
-    [
-     "land",
-     70.539
+     "tick",
+     73.669
     ]
    ]
   },
@@ -587,23 +490,35 @@
    "name": "jump",
    "comp": "t",
    "props": {
+    "seed": 101,
     "els": [
      {
-      "k": "shot",
+      "k": "znum",
+      "cap": "the next day, the stock rises",
+      "pre": "+",
+      "to": 24,
+      "unit": "%",
+      "capAt": 0.15,
+      "at": [
+       "pct",
+       -0.35
+      ],
+      "dur": 0.9,
+      "sub": "[[+$184B]] of value in a single session",
+      "subAt": [
+       "adds",
+       -0.3
+      ],
+      "out": [
+       "adds",
+       2.5
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "star_1t",
-      "y": 70,
-      "w": 800,
-      "x": 1010,
+      "w": 1500,
       "hl": [
-       {
-        "b": [
-         138,
-         274,
-         151,
-         32
-        ],
-        "at": "day"
-       },
        {
         "b": [
          761,
@@ -611,103 +526,39 @@
          633,
          80
         ],
-        "at": "tril"
+        "at": [
+         "adds",
+         3.4
+        ]
        }
       ],
-      "cap": "Reuters, as published by The Star",
-      "at": 0.1
-     },
-     {
-      "k": "num",
-      "y": 130,
-      "at": [
-       "pct",
-       -0.3
-      ],
-      "to": 24,
-      "unit": "%",
-      "s": 280,
-      "pre": "+",
-      "dur": 0.9,
-      "x": 170
-     },
-     {
-      "k": "t",
-      "y": 450,
-      "at": [
-       "pct",
-       0.5
-      ],
-      "text": "in one day",
-      "s": 44,
-      "c": "sub",
-      "x": 180
-     },
-     {
-      "k": "zodo",
-      "y": 720,
-      "w": 1600,
-      "at": [
-       "pct",
+      "cap": "Reuters, as published by The Star, 25 May 2023",
+      "out": [
+       "tril",
        -0.6
       ],
-      "jump": [
+      "at": [
        "adds",
-       -0.3
-      ],
-      "fin": [
-       "tril",
-       -0.3
-      ],
-      "t0": 767,
-      "j": 184,
-      "jl": "+$184B in a single session",
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "adds",
-         -0.3
-        ]
-       ],
-       [
-        "land",
-        [
-         "tril",
-         0.5
-        ]
-       ]
-      ],
-      "x": 160
+       2.7
+      ]
      },
      {
-      "k": "num",
-      "y": 400,
-      "at": [
-       "tril",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "before the month is over",
+      "pre": "$",
       "to": 1,
       "unit": "T",
-      "s": 240,
-      "dur": 0.8,
-      "x": 1420
-     },
-     {
-      "k": "t",
-      "y": 870,
+      "capAt": [
+       "tril",
+       -0.45
+      ],
       "at": [
        "tril",
-       0.5
+       -0.35
       ],
-      "text": "before the month is over",
-      "s": 40,
-      "c": "sub",
-      "x": 1330
+      "dur": 0.6
      }
-    ],
-    "seed": 87,
-    "src": "Where the track starts is worked out from the two reported figures (184 \u00f7 0.24)."
+    ]
    },
    "start": 77.519,
    "dur": 12.8,
@@ -728,42 +579,30 @@
    ],
    "snd": [
     [
+     "roll",
+     78.939,
+     79.839
+    ],
+    [
+     "land",
+     79.839
+    ],
+    [
      "paper",
-     77.519
+     84.029
     ],
     [
      "mark",
-     77.549
-    ],
-    [
-     "mark",
-     88.119
+     85.029
     ],
     [
      "roll",
-     78.989,
-     79.889
+     87.769,
+     88.369
     ],
     [
      "land",
-     79.889
-    ],
-    [
-     "whoosh1",
-     81.329
-    ],
-    [
-     "land",
-     88.619
-    ],
-    [
-     "roll",
-     87.819,
-     88.619
-    ],
-    [
-     "land",
-     88.619
+     88.369
     ]
    ]
   },
@@ -771,112 +610,42 @@
    "name": "y2023",
    "comp": "t",
    "props": {
+    "seed": 102,
     "els": [
      {
-      "k": "zmult",
-      "y": 0,
-      "x2": 1090,
-      "at": [
-       "stop",
-       0.1
-      ],
-      "up": [
-       "up",
-       -0.3
-      ],
-      "six": [
-       "six",
-       -0.2
-      ],
-      "pct": 237,
-      "y0": "start of 2023",
-      "y1": "end of 2023",
-      "p0": "2022",
-      "p1": "2023",
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "up",
-         -0.3
-        ]
-       ],
-       [
-        "ticks",
-        [
-         "six",
-         -0.3
-        ],
-        6,
-        0.13
-       ]
-      ],
-      "x": 190
-     },
-     {
-      "k": "num",
-      "y": 170,
-      "at": [
-       "up",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "the stock, in 2023",
+      "pre": "+",
       "to": 237,
       "unit": "%",
-      "s": 140,
-      "pre": "+",
-      "dur": 1.2,
-      "x": 590
-     },
-     {
-      "k": "t",
-      "y": 340,
+      "capAt": 0.3,
       "at": [
        "up",
-       0.6
+       -0.35
       ],
-      "text": "the shares, in one year",
-      "s": 36,
-      "c": "sub",
-      "x": 600
+      "dur": 1.2,
+      "out": [
+       "nine",
+       -0.55
+      ]
      },
      {
-      "k": "t",
-      "y": 320,
-      "at": "nine",
-      "text": "profit, first nine months",
-      "s": 36,
-      "c": "sub",
-      "x": 1090
-     },
-     {
-      "k": "t",
-      "y": 520,
-      "at": [
-       "six",
-       -0.4
-      ],
-      "text": "more than",
-      "s": 36,
-      "c": "sub",
-      "x": 1560
-     },
-     {
-      "k": "num",
-      "y": 560,
-      "at": [
-       "six",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "profit in the first nine months: more than",
       "to": 6,
       "unit": "\u00d7",
-      "s": 200,
-      "pre": "",
+      "capAt": [
+       "nine",
+       -0.3
+      ],
+      "at": [
+       "six",
+       -0.35
+      ],
       "dur": 0.8,
-      "x": 1550
+      "sub": "what it was the year before"
      }
-    ],
-    "seed": 88,
-    "src": "Source: CNBC, 27 December 2023."
+    ]
    },
    "start": 90.319,
    "dur": 12.482,
@@ -897,32 +666,22 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     93.449
-    ],
-    [
-     "ticks",
-     99.589,
-     6,
-     0.13
-    ],
-    [
      "roll",
-     93.449,
-     94.649
+     93.399,
+     94.599
     ],
     [
      "land",
-     94.649
+     94.599
     ],
     [
      "roll",
-     99.589,
-     100.389
+     99.539,
+     100.339
     ],
     [
      "land",
-     100.389
+     100.339
     ]
    ]
   },
@@ -930,50 +689,44 @@
    "name": "ladder",
    "comp": "t",
    "props": {
+    "seed": 103,
     "els": [
      {
-      "k": "m",
-      "y": 150,
-      "at": 0.2,
-      "text": "NVIDIA \u00b7 MARKET VALUE",
-      "s": 30,
-      "x": 160
-     },
-     {
-      "k": "ladder",
-      "y": 210,
-      "w": 860,
-      "h": 520,
-      "max": 3.3,
+      "k": "zline",
+      "w": 1000,
+      "ls": 110,
+      "ss": 30,
+      "cap": "Nvidia's market value",
+      "at": 0.1,
       "items": [
        {
-        "v": 1,
         "label": "$1T",
         "sub": "May 2023",
         "at": 0.2
        },
        {
-        "v": 2,
         "label": "$2T",
-        "sub": "Mar 2024",
-        "at": "mar"
+        "sub": "March 2024",
+        "at": 1.1
        },
        {
-        "v": 3.3,
         "label": "$3.3T",
-        "sub": "Jun 2024",
-        "at": "jun",
-        "hi": true
+        "sub": "June 2024",
+        "at": [
+         "jun",
+         1.1
+        ]
        }
       ],
-      "x": 160
+      "out": [
+       "most",
+       -0.95
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "cnbc_mostval",
-      "y": 150,
-      "w": 720,
-      "x": 1100,
+      "w": 1400,
       "hl": [
        {
         "b": [
@@ -982,7 +735,10 @@
          817,
          128
         ],
-        "at": "most"
+        "at": [
+         "most",
+         -0.1
+        ]
        },
        {
         "b": [
@@ -993,18 +749,17 @@
         ],
         "at": [
          "most",
-         0.28
+         0.18
         ]
        }
       ],
       "cap": "CNBC, 18 June 2024",
       "at": [
-       "jun",
-       0.3
+       "most",
+       -0.8
       ]
      }
-    ],
-    "seed": 89
+    ]
    },
    "start": 102.801,
    "dur": 11.193,
@@ -1026,23 +781,23 @@
     ],
     [
      "tick",
-     102.831
+     103.901
     ],
     [
      "tick",
-     105.981
+     107.081
     ],
     [
      "paper",
-     105.981
+     109.831
     ],
     [
      "mark",
-     110.931
+     110.831
     ],
     [
      "mark",
-     111.211
+     111.111
     ]
    ]
   },
@@ -1050,13 +805,12 @@
    "name": "blackwell",
    "comp": "t",
    "props": {
+    "seed": 104,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "pr_blackwell_head",
-      "y": 90,
-      "w": 1060,
-      "x": 130,
+      "w": 1400,
       "hl": [
        {
         "b": [
@@ -1065,7 +819,7 @@
          217,
          37
         ],
-        "at": "spring"
+        "at": 0.6
        },
        {
         "b": [
@@ -1074,78 +828,54 @@
          269,
          75
         ],
-        "at": "bw"
-       }
-      ],
-      "cap": "Nvidia newsroom",
-      "at": 0.1
-     },
-     {
-      "k": "shot",
-      "src": "pr_blackwell_para",
-      "y": 370,
-      "w": 1060,
-      "x": 130,
-      "hl": [
-       {
-        "b": [
-         993,
-         24,
-         490,
-         34
-        ],
         "at": [
          "bw",
-         0.6
+         -0.2
         ]
        }
       ],
+      "cap": "Nvidia newsroom",
+      "out": [
+       "cost",
+       -0.6
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "znum",
+      "cap": "price per chip, Huang says",
+      "text": "$30,000[[\u2013]]40,000",
+      "s": 170,
+      "capAt": [
+       "cost",
+       -0.4
+      ],
       "at": [
-       "bw",
-       0.2
+       "cost",
+       -0.3
+      ],
+      "out": [
+       "ten",
+       -0.65
       ]
      },
      {
-      "k": "avatar",
-      "y": 150,
-      "w": 440,
-      "at": "spring",
-      "photo": "jensen1_av",
-      "name": "Jensen Huang",
-      "role": "March 2024",
-      "size": 220,
-      "x": 1330
-     },
-     {
-      "k": "tag",
-      "y": 610,
-      "w": 900,
-      "s": 84,
-      "at": "cost",
-      "label": "PRICE PER CHIP",
-      "price": "$30,000\u201340,000",
-      "x": 110
-     },
-     {
-      "k": "m",
-      "y": 640,
-      "at": "ten",
-      "text": "SPENT DEVELOPING IT",
-      "s": 30,
-      "x": 1100
-     },
-     {
-      "k": "t",
-      "y": 680,
-      "at": "ten",
-      "text": "about [[$10B]]",
-      "s": 110,
-      "wt": 850,
-      "x": 1094
+      "k": "znum",
+      "cap": "spent developing it: about",
+      "pre": "$",
+      "to": 10,
+      "unit": "B",
+      "capAt": [
+       "ten",
+       -0.5
+      ],
+      "at": [
+       "ten",
+       -0.35
+      ],
+      "dur": 0.8
      }
-    ],
-    "seed": 90,
-    "src": "Prices and cost: Huang on CNBC, reported by TechPowerUp, 20 March 2024."
+    ]
    },
    "start": 113.994,
    "dur": 11.5,
@@ -1168,27 +898,24 @@
     ],
     [
      "mark",
-     114.024
+     114.594
     ],
     [
      "mark",
-     116.994
+     116.794
     ],
     [
-     "paper",
-     116.894
+     "ui",
+     118.394
     ],
     [
-     "mark",
-     117.594
+     "roll",
+     122.444,
+     123.244
     ],
     [
-     "pop",
-     114.024
-    ],
-    [
-     "paper",
-     118.694
+     "land",
+     123.244
     ]
    ]
   },
@@ -1196,13 +923,12 @@
    "name": "dow",
    "comp": "t",
    "props": {
+    "seed": 105,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "spdji_head",
-      "y": 70,
-      "w": 1560,
-      "x": 180,
+      "w": 1680,
       "hl": [
        {
         "b": [
@@ -1211,7 +937,7 @@
          179,
          67
         ],
-        "at": "nov"
+        "at": 0.5
        },
        {
         "b": [
@@ -1220,7 +946,10 @@
          276,
          67
         ],
-        "at": "dow"
+        "at": [
+         "dow",
+         -0.1
+        ]
        },
        {
         "b": [
@@ -1231,70 +960,46 @@
         ],
         "at": [
          "dow",
-         0.28
+         0.18
         ]
        }
       ],
       "cap": "S&P Dow Jones Indices, press release, 1 November 2024",
-      "at": 0.1
+      "out": [
+       "rep",
+       -0.55
+      ],
+      "at": 0.15
      },
      {
-      "k": "shot",
-      "src": "spdji_para",
-      "y": 290,
-      "w": 1740,
-      "x": 90,
-      "hl": [
+      "k": "zlist",
+      "title": "the Dow Jones Industrial Average, November 2024",
+      "w": 1100,
+      "s": 68,
+      "at": [
+       "rep",
+       -0.4
+      ],
+      "items": [
        {
-        "b": [
-         12,
-         14,
-         98,
-         20
-        ],
+        "text": "Nvidia",
+        "note": "joins",
         "at": [
          "rep",
          -0.2
         ]
        },
        {
-        "b": [
-         222,
-         14,
-         173,
-         20
-        ],
-        "at": "intel"
+        "text": "Intel",
+        "note": "is replaced",
+        "at": [
+         "intel",
+         -0.1
+        ]
        }
-      ],
-      "at": [
-       "rep",
-       -0.5
       ]
-     },
-     {
-      "k": "swap",
-      "y": 450,
-      "w": 1400,
-      "n": 6,
-      "h": 156,
-      "title": "DOW JONES INDUSTRIAL AVERAGE",
-      "tag": "NOVEMBER 2024",
-      "at": "nov",
-      "join": {
-       "name": "Nvidia",
-       "logo": "nvidia",
-       "at": "dow"
-      },
-      "leave": {
-       "name": "Intel",
-       "logo": "intel",
-       "at": "intel"
-      },
-      "x": 260
      }
-    ],
-    "seed": 91
+    ]
    },
    "start": 125.494,
    "dur": 7.65,
@@ -1317,43 +1022,23 @@
     ],
     [
      "mark",
-     125.524
+     125.994
     ],
     [
      "mark",
-     127.034
+     126.934
     ],
     [
      "mark",
-     127.314
+     127.214
     ],
     [
-     "paper",
-     128.894
-    ],
-    [
-     "mark",
+     "tick",
      129.494
     ],
     [
-     "mark",
-     131.334
-    ],
-    [
-     "ui",
-     125.524
-    ],
-    [
-     "pop",
-     127.034
-    ],
-    [
-     "whoosh1",
-     131.334
-    ],
-    [
-     "land",
-     132.234
+     "tick",
+     131.234
     ]
    ]
   },
@@ -1361,13 +1046,12 @@
    "name": "cuda5",
    "comp": "t",
    "props": {
+    "seed": 106,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "nv_tl_2006",
-      "y": 160,
-      "w": 500,
-      "x": 140,
+      "w": 560,
       "hl": [
        {
         "b": [
@@ -1376,62 +1060,37 @@
          112,
          50
         ],
-        "at": "rem"
+        "at": 0.7
        }
       ],
-      "at": 0.1
+      "cap": "Nvidia's own history page",
+      "out": [
+       "five",
+       -1.0
+      ],
+      "at": 0.15
      },
      {
-      "k": "m",
-      "y": 190,
-      "at": [
-       "five",
-       -0.4
-      ],
-      "text": "DEVELOPERS WRITING SOFTWARE FOR CUDA",
-      "s": 30,
-      "x": 760
-     },
-     {
-      "k": "num",
-      "y": 240,
-      "at": [
-       "five",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "developers writing software for CUDA: an estimated",
       "to": 5,
       "unit": "M",
-      "s": 330,
-      "pre": "",
-      "dur": 1.2,
-      "x": 750
-     },
-     {
-      "k": "people",
-      "y": 640,
-      "n": 100,
-      "keep": 100,
-      "per": 25,
-      "d": 28,
-      "g": 12,
+      "capAt": [
+       "five",
+       -0.8
+      ],
       "at": [
        "five",
-       0.2
+       -0.35
       ],
-      "x": 760
-     },
-     {
-      "k": "t",
-      "y": 880,
-      "at": "moving",
-      "text": "A rival can build a chip. It cannot move them.",
-      "s": 40,
-      "c": "sub",
-      "x": 760
+      "dur": 1.0,
+      "sub": "a rival can build a chip \u00b7 moving them is a different problem",
+      "subAt": [
+       "moving",
+       -0.3
+      ]
      }
-    ],
-    "seed": 92,
-    "src": "Left: Nvidia's own history page. Each dot stands for 50,000 developers."
+    ]
    },
    "start": 133.144,
    "dur": 13.3,
@@ -1457,22 +1116,16 @@
     ],
     [
      "mark",
-     133.174
+     133.844
     ],
     [
      "roll",
-     137.754,
-     138.954
+     137.704,
+     138.704
     ],
     [
      "land",
-     138.954
-    ],
-    [
-     "ticks",
-     138.254,
-     8,
-     0.1
+     138.704
     ]
    ]
   },
@@ -1480,63 +1133,67 @@
    "name": "fy",
    "comp": "t",
    "props": {
+    "seed": 107,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "fy26_table",
-      "y": 60,
-      "w": 1500,
-      "x": 210,
-      "hl": [],
+      "at": 0.15,
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         1209,
+         116,
+         101,
+         26
+        ],
+        "at": [
+         "r25",
+         -0.2
+        ]
+       }
+      ],
       "cap": "Nvidia results for fiscal 2026 \u00b7 filed with the SEC, 25 February 2026",
-      "at": 0.1
+      "out": [
+       "later",
+       -0.6
+      ]
      },
      {
-      "k": "zfybars",
-      "y": 560,
-      "w": 1250,
-      "max": 215.9,
-      "a1": [
-       "r25",
-       -0.3
+      "k": "zline",
+      "w": 900,
+      "ls": 96,
+      "ss": 28,
+      "at": [
+       "later",
+       -0.4
       ],
-      "a2": [
-       "r26",
-       -0.3
-      ],
-      "ap": "profit",
-      "v1": 130.5,
-      "v2": 215.9,
-      "vp": 120,
-      "l1": "revenue, year to January 2025",
-      "l2": "revenue, year to January 2026",
-      "s1": "$130.5B",
-      "s2": "$215.9B",
-      "lp": "profit: $120B",
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "r25",
+      "items": [
+       {
+        "label": "$130.5B",
+        "sub": "revenue, year to January 2025",
+        "at": [
+         "later",
          -0.3
         ]
-       ],
-       [
-        "whoosh1",
-        [
+       },
+       {
+        "label": "$215.9B",
+        "sub": "revenue, year to January 2026",
+        "at": [
          "r26",
-         -0.3
+         -0.2
         ]
-       ],
-       [
-        "land",
-        "profit"
-       ]
+       }
       ],
-      "x": 180
+      "foot": "with a profit of [[$120B]]",
+      "footAt": [
+       "profit",
+       -0.3
+      ]
      }
-    ],
-    "seed": 93
+    ]
    },
    "start": 146.444,
    "dur": 16.09,
@@ -1562,16 +1219,16 @@
      146.444
     ],
     [
-     "whoosh1",
-     150.784
+     "mark",
+     150.884
     ],
     [
-     "whoosh1",
-     155.344
+     "tick",
+     154.424
     ],
     [
-     "land",
-     159.704
+     "tick",
+     155.444
     ]
    ]
   },
@@ -1579,13 +1236,12 @@
    "name": "split",
    "comp": "t",
    "props": {
+    "seed": 108,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "fy26_gaming",
-      "y": 50,
-      "w": 1500,
-      "x": 210,
+      "w": 1680,
       "hl": [
        {
         "b": [
@@ -1596,7 +1252,7 @@
         ],
         "at": [
          "gaming",
-         -0.3
+         -1.2
         ]
        },
        {
@@ -1606,7 +1262,10 @@
          250,
          30
         ],
-        "at": "gaming"
+        "at": [
+         "gaming",
+         -0.2
+        ]
        },
        {
         "b": [
@@ -1617,111 +1276,48 @@
         ],
         "at": [
          "gaming",
-         0.28
+         0.08
         ]
        }
       ],
       "cap": "Nvidia results for fiscal 2026 \u00b7 filed with the SEC, 25 February 2026",
+      "out": [
+       "dc",
+       -1.5
+      ],
       "at": [
-       "gaming",
-       -0.6
+       "where",
+       -0.2
       ]
      },
      {
-      "k": "shot",
-      "src": "fy26_dc",
-      "y": 290,
-      "w": 1500,
-      "x": 210,
-      "hl": [
-       {
-        "b": [
-         15,
-         20,
-         140,
-         30
-        ],
-        "at": [
-         "dc",
-         -0.3
-        ]
-       },
-       {
-        "b": [
-         703,
-         100,
-         587,
-         30
-        ],
-        "at": "dc"
-       }
+      "k": "znum",
+      "cap": "the data centre business",
+      "pre": "$",
+      "to": 193.7,
+      "dec": 1,
+      "unit": "B",
+      "s": 250,
+      "capAt": [
+       "dc",
+       -1.3
       ],
       "at": [
        "dc",
-       -0.6
-      ]
-     },
-     {
-      "k": "zdiscs",
-      "y": 770,
-      "r": 215,
-      "max": 193.7,
-      "items": [
-       {
-        "x": 560,
-        "v": 16,
-        "val": "$16.0B",
-        "label": "gaming, the business that built it",
-        "at": "gaming",
-        "dim": true,
-        "ly": 84,
-        "s": 56
-       },
-       {
-        "x": 1240,
-        "v": 193.7,
-        "val": "$193.7B",
-        "label": "data centre",
-        "at": "dc",
-        "ink": true,
-        "ly": -66,
-        "s": 76,
-        "d": 1.2
-       }
+       -0.4
       ],
-      "sfx": [
-       [
-        "pop",
-        "gaming"
-       ],
-       [
-        "whoosh1",
-        "dc"
-       ],
-       [
-        "land",
-        [
-         "dc",
-         1.2
-        ]
+      "dur": 1.1,
+      "bar": {
+       "frac": 0.897,
+       "label": "data centre \u00b7 $193.7B",
+       "rest": "gaming \u00b7 $16.0B",
+       "at": [
+        "dc",
+        0.3
        ]
-      ],
-      "x": 0
-     },
-     {
-      "k": "t",
-      "y": 990,
-      "at": [
-       "dc",
-       1.2
-      ],
-      "text": "drawn to scale, by area",
-      "s": 26,
-      "c": "dim",
-      "x": 1480
+      }
      }
-    ],
-    "seed": 94
+    ]
    },
    "start": 162.534,
    "dur": 11.75,
@@ -1739,43 +1335,28 @@
    "snd": [
     [
      "paper",
-     165.544
+     162.444
     ],
     [
      "mark",
-     166.144
+     165.244
     ],
     [
      "mark",
-     166.444
+     166.244
     ],
     [
      "mark",
-     166.724
+     166.524
     ],
     [
-     "paper",
-     169.584
-    ],
-    [
-     "mark",
-     170.184
-    ],
-    [
-     "mark",
-     170.484
-    ],
-    [
-     "pop",
-     166.444
-    ],
-    [
-     "whoosh1",
-     170.484
+     "roll",
+     170.084,
+     171.184
     ],
     [
      "land",
-     171.684
+     171.184
     ]
    ]
   },
@@ -1783,34 +1364,28 @@
    "name": "margin",
    "comp": "t",
    "props": {
+    "seed": 109,
     "els": [
      {
-      "k": "ring",
-      "y": 220,
+      "k": "znum",
+      "text": "75[[\u00a2]]",
+      "cap": "of every dollar Nvidia takes in, about",
+      "capAt": 0.3,
       "at": [
        "cents",
+       -0.35
+      ],
+      "sub": "is gross profit \u00b7 2026",
+      "subAt": [
+       "gross",
        -0.3
       ],
-      "pct": 75,
-      "d": 520,
-      "th": 60,
-      "unit": "\u00a2",
-      "label": "of every dollar is gross profit",
-      "sub": "about, by 2026",
-      "x": 320
-     },
-     {
-      "k": "shot",
-      "src": "nv_h100_page",
-      "y": 300,
-      "w": 780,
-      "x": 1000,
-      "hl": [],
-      "cap": "What it sells",
-      "at": 0.1
+      "segs": {
+       "n": 4,
+       "fill": 3
+      }
      }
-    ],
-    "seed": 95
+    ]
    },
    "start": 174.284,
    "dur": 6.54,
@@ -1826,17 +1401,14 @@
    ],
    "snd": [
     [
-     "roll",
-     175.584,
-     176.784
+     "ui",
+     175.534
     ],
     [
-     "land",
-     176.784
-    ],
-    [
-     "paper",
-     174.284
+     "ticks",
+     175.534,
+     3,
+     0.22
     ]
    ]
   },
@@ -1844,38 +1416,41 @@
    "name": "money",
    "comp": "t",
    "props": {
+    "seed": 110,
     "els": [
      {
-      "k": "t",
-      "y": 200,
-      "at": "ten",
-      "text": "Not long before: worth less than [[$10B]] in total",
-      "s": 52,
-      "c": "sub",
-      "cx": true
+      "k": "znum",
+      "cap": "not long before, worth less than",
+      "text": "$10[[B]]",
+      "s": 260,
+      "capAt": 0.4,
+      "at": [
+       "ten",
+       -0.35
+      ],
+      "sub": "in total",
+      "out": [
+       "q",
+       -0.5
+      ]
      },
      {
-      "k": "term",
-      "y": 380,
+      "k": "zwords",
+      "top": "the start of 2025 \u00b7 one question follows it everywhere",
+      "text": "Where is all this money actually [[coming from?]]",
+      "s": 88,
       "w": 1300,
-      "s": 40,
-      "minH": 260,
-      "at": "q",
-      "lines": [
-       {
-        "at": [
-         "where",
-         -0.2
-        ],
-        "prompt": "nvidia:~$",
-        "text": "where is all this money coming from?",
-        "typed": 1.6
-       }
+      "at": [
+       "q",
+       -0.2
       ],
-      "x": 310
+      "type": 1.7,
+      "typeAt": [
+       "where",
+       -0.25
+      ]
      }
-    ],
-    "seed": 96
+    ]
    },
    "start": 180.824,
    "dur": 14.731,
@@ -1895,10 +1470,14 @@
    ],
    "snd": [
     [
+     "ui",
+     183.384
+    ],
+    [
      "type",
-     191.424,
-     1.6,
-     19
+     188.574,
+     1.7,
+     14
     ]
    ]
   }

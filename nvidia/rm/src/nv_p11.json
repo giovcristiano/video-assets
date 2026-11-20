@@ -7,7 +7,8 @@
    "props": {
     "q": "What is Nvidia without Jensen Huang?",
     "n": 11,
-    "title": "The Week"
+    "title": "The Week",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,33 +21,23 @@
    "name": "sunday",
    "comp": "t",
    "props": {
+    "seed": 170,
     "els": [
      {
-      "k": "cal",
-      "y": 200,
-      "w": 700,
-      "at": 0,
-      "marks": {
-       "8": "sun"
-      },
-      "title": "November 2026",
-      "days": 30,
-      "first": 6,
-      "x": 150
-     },
-     {
-      "k": "avatar",
-      "y": 240,
-      "w": 600,
-      "at": "email",
-      "photo": "jensen1_av",
-      "name": "Jensen Huang",
-      "role": "an email to Nvidia's employees",
-      "size": 280,
-      "x": 1000
+      "k": "zdate",
+      "top": "Sunday",
+      "text": "November [[8]] 2026",
+      "sub": "Jensen Huang sends an email to Nvidia's employees",
+      "at": [
+       "sun",
+       -0.5
+      ],
+      "subAt": [
+       "email",
+       -0.7
+      ]
      }
-    ],
-    "seed": 156
+    ]
    },
    "start": 10.0,
    "dur": 7.848,
@@ -66,11 +57,7 @@
    "snd": [
     [
      "ui",
-     10.96
-    ],
-    [
-     "pop",
-     14.803
+     10.46
     ]
    ]
   },
@@ -78,53 +65,67 @@
    "name": "email",
    "comp": "t",
    "props": {
+    "seed": 171,
     "els": [
      {
-      "k": "mail",
-      "y": 80,
-      "w": 1500,
-      "s": 38,
-      "at": 0.1,
-      "title": "EMAIL \u00b7 SUNDAY 8 NOVEMBER 2026",
-      "head": [
-       [
-        "From",
-        "Jensen Huang"
-       ],
-       [
-        "To",
-        "Nvidia's employees"
-       ]
-      ],
-      "lines": [
+      "k": "zline",
+      "w": 1320,
+      "ls": 50,
+      "ss": 28,
+      "cap": "his email to Nvidia's employees \u00b7 paraphrased",
+      "at": 0.2,
+      "items": [
        {
-        "text": "He admits he has been [[unfaithful]] to his wife",
-        "at": "admit"
+        "label": "He admits it",
+        "sub": "unfaithful to his wife",
+        "at": [
+         "admit",
+         -0.3
+        ]
        },
        {
-        "text": "He apologises to his family, and to them",
-        "at": "apol"
+        "label": "He apologises",
+        "sub": "to his family, and to them",
+        "at": [
+         "apol",
+         -0.3
+        ]
        },
        {
-        "text": "He says he takes [[full responsibility]]",
-        "at": "resp"
+        "label": "Full responsibility",
+        "sub": "he says he takes it",
+        "at": [
+         "resp",
+         -0.3
+        ]
        }
       ],
-      "x": 210
+      "out": [
+       "q",
+       -1.3
+      ]
      },
      {
-      "k": "quote",
-      "text": "There is no excuse for what I did.",
-      "who": "Jensen Huang",
-      "at": "q",
-      "x": 220,
-      "y": 640,
-      "w": 1400,
-      "s": 76,
-      "photo": "jensen1_av"
+      "k": "zwords",
+      "top": "one line reads",
+      "text": "\u201cThere is no excuse for what I did.\u201d",
+      "s": 92,
+      "w": 1300,
+      "at": [
+       "q",
+       -1.1
+      ],
+      "textAt": [
+       "q",
+       -0.2
+      ],
+      "by": "Jensen Huang, in the email",
+      "byAt": [
+       "q",
+       1.4
+      ]
      }
-    ],
-    "seed": 157
+    ]
    },
    "start": 17.848,
    "dur": 13.41,
@@ -145,24 +146,16 @@
    ],
    "snd": [
     [
-     "msg",
-     17.948
+     "tick",
+     19.158
     ],
     [
      "tick",
-     19.458
+     21.208
     ],
     [
      "tick",
-     21.508
-    ],
-    [
-     "tick",
-     25.118
-    ],
-    [
-     "msg",
-     28.378
+     24.818
     ]
    ]
   },
@@ -170,45 +163,46 @@
    "name": "board",
    "comp": "t",
    "props": {
+    "seed": 172,
     "els": [
      {
-      "k": "rail",
-      "y": 160,
-      "w": 1010,
-      "s": 36,
-      "rh": 160,
-      "lw": 92,
-      "mh": 78,
-      "title": "THE BOARD \u00b7 SUNDAY 8 NOVEMBER",
-      "at": 0.1,
+      "k": "zlist",
+      "title": "the board \u00b7 the same day",
+      "w": 1320,
+      "s": 48,
+      "at": 0.3,
       "items": [
        {
-        "icon": "thumbs-up",
-        "head": "Says it has confidence in him",
-        "at": "conf"
+        "text": "Says it has confidence in him",
+        "at": [
+         "conf",
+         -0.3
+        ]
        },
        {
-        "icon": "search",
-        "c": "amber",
-        "head": "Opens an independent investigation",
-        "sub": "into his conduct, with outside lawyers",
-        "at": "inv"
+        "text": "Opens an independent investigation, with outside lawyers",
+        "at": [
+         "inv",
+         -0.3
+        ]
        },
        {
-        "photo": "jensen1_av",
-        "head": "Huang says he supports it",
-        "at": "supp"
+        "text": "Huang says he supports it",
+        "at": [
+         "supp",
+         -0.3
+        ]
        },
        {
-        "icon": "shield-check",
-        "head": "Adds: [[no reason to believe national security was compromised]]",
-        "at": "sec"
+        "text": "No reason to believe national security was compromised",
+        "at": [
+         "sec",
+         -0.5
+        ]
        }
-      ],
-      "x": 480
+      ]
      }
-    ],
-    "seed": 158
+    ]
    },
    "start": 31.258,
    "dur": 15.11,
@@ -230,19 +224,19 @@
    "snd": [
     [
      "tick",
-     33.198
+     32.898
     ],
     [
      "tick",
-     35.158
+     34.858
     ],
     [
      "tick",
-     40.088
+     39.788
     ],
     [
      "tick",
-     43.568
+     43.068
     ]
    ]
   },
@@ -250,45 +244,47 @@
    "name": "tuesday",
    "comp": "t",
    "props": {
+    "seed": 173,
     "els": [
      {
-      "k": "cal",
-      "y": 200,
-      "w": 640,
-      "at": 0,
-      "marks": {
-       "8": -1,
-       "10": "tue"
-      },
-      "title": "November 2026",
-      "days": 30,
-      "first": 6,
-      "x": 150
+      "k": "zdate",
+      "top": "Tuesday",
+      "text": "November [[10]] 2026",
+      "at": 0.15,
+      "out": [
+       "att",
+       -1.2
+      ]
      },
      {
-      "k": "badges",
-      "y": 190,
-      "bw": 410,
-      "gap": 50,
-      "s": 36,
+      "k": "zlist",
+      "title": "the independent directors bring in",
+      "w": 1100,
+      "s": 54,
+      "at": [
+       "att",
+       -1.0
+      ],
       "items": [
        {
-        "icon": "scale",
-        "title": "A former acting U.S. Attorney",
-        "sub": "from New York",
-        "at": "att"
+        "text": "A former acting U.S. Attorney",
+        "note": "from New York",
+        "at": [
+         "att",
+         -0.3
+        ]
        },
        {
-        "icon": "briefcase",
-        "title": "Wachtell Lipton",
-        "sub": "the law firm",
-        "at": "firm"
+        "text": "Wachtell Lipton",
+        "note": "the law firm",
+        "at": [
+         "firm",
+         -0.3
+        ]
        }
-      ],
-      "x": 900
+      ]
      }
-    ],
-    "seed": 159
+    ]
    },
    "start": 46.368,
    "dur": 8.27,
@@ -306,15 +302,15 @@
    "snd": [
     [
      "ui",
-     46.398
+     46.518
     ],
     [
-     "pop",
-     49.858
+     "tick",
+     49.558
     ],
     [
-     "pop",
-     52.828
+     "tick",
+     52.528
     ]
    ]
   },
@@ -322,47 +318,56 @@
    "name": "wed",
    "comp": "t",
    "props": {
+    "seed": 174,
     "els": [
      {
-      "k": "cal",
-      "y": 200,
-      "w": 640,
-      "at": 0,
-      "marks": {
-       "8": -1,
-       "10": -1,
-       "11": {
-        "at": "wed",
-        "c": "red"
-       }
-      },
-      "title": "November 2026",
-      "days": 30,
-      "first": 6,
-      "x": 150
+      "k": "zdate",
+      "top": "Wednesday",
+      "text": "November [[11]] 2026",
+      "at": [
+       "wed",
+       -0.5
+      ],
+      "out": [
+       "nyt",
+       -0.25
+      ]
      },
      {
-      "k": "press",
-      "y": 210,
-      "w": 940,
-      "s": 32,
-      "lh": 58,
-      "items": [
-       {
-        "logo": "nyt",
-        "text": "a relationship with a [[senior Nvidia executive]] who reported to him",
-        "at": "nyt"
-       },
-       {
-        "logo": "Reuters",
-        "text": "the board is meeting to consider [[removing him]]",
-        "at": "reuters"
-       }
+      "k": "zwords",
+      "top": "The New York Times reports",
+      "text": "a relationship with a [[senior Nvidia executive]] who reported to him",
+      "s": 66,
+      "w": 1300,
+      "at": [
+       "nyt",
+       -0.1
       ],
-      "x": 880
+      "textAt": [
+       "nyt",
+       1.3
+      ],
+      "out": [
+       "reuters",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "Reuters reports",
+      "text": "the board is meeting to consider [[removing him]]",
+      "s": 72,
+      "w": 1300,
+      "at": [
+       "reuters",
+       -0.3
+      ],
+      "textAt": [
+       "reuters",
+       1.0
+      ]
      }
-    ],
-    "seed": 160
+    ]
    },
    "start": 54.638,
    "dur": 11.36,
@@ -380,15 +385,7 @@
    "snd": [
     [
      "ui",
-     55.398
-    ],
-    [
-     "tick",
-     56.878
-    ],
-    [
-     "tick",
-     61.958
+     54.898
     ]
    ]
   },
@@ -396,121 +393,92 @@
    "name": "resigns",
    "comp": "t",
    "props": {
+    "seed": 175,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "k8_item",
-      "y": 60,
-      "w": 1700,
-      "x": 110,
+      "at": 0.15,
+      "w": 1780,
       "hl": [
        {
         "b": [
-         635,
-         129,
-         211,
-         21
+         928,
+         102,
+         479,
+         26
         ],
-        "at": "all",
-        "d": 0.6
+        "at": [
+         "accepts",
+         -0.2
+        ]
        }
       ],
       "crop": 160,
       "cap": "Form 8-K, Item 5.02 \u00b7 filed with the U.S. Securities and Exchange Commission",
-      "at": 0.1
-     },
-     {
-      "k": "shot",
-      "src": "pr_ceo",
-      "y": 350,
-      "w": 1400,
-      "x": 260,
-      "hl": [
-       {
-        "b": [
-         109,
-         96,
-         255,
-         24
-        ],
-        "at": "accepts"
-       },
-       {
-        "b": [
-         26,
-         279,
-         157,
-         24
-        ],
-        "at": "pres"
-       },
-       {
-        "b": [
-         193,
-         279,
-         138,
-         24
-        ],
-        "at": [
-         "pres",
-         0.4
-        ]
-       },
-       {
-        "b": [
-         1069,
-         279,
-         232,
-         24
-        ],
-        "at": "all"
-       }
-      ],
-      "cap": "Nvidia press release, 12 November 2026",
-      "at": [
-       "accepts",
-       -0.2
+      "out": [
+       "pres",
+       -0.6
       ]
      },
      {
-      "k": "ztitles",
-      "y": 850,
+      "k": "zline",
+      "w": 1240,
+      "ls": 56,
+      "ss": 28,
+      "cap": "Jensen Huang \u00b7 that night",
       "at": [
        "pres",
-       -0.6
+       -0.45
       ],
       "items": [
        {
         "label": "President",
-        "at": "pres"
+        "sub": "",
+        "at": [
+         "pres",
+         -0.2
+        ],
+        "badAt": [
+         "all",
+         -0.1
+        ],
+        "bad": "resigned"
        },
        {
-        "label": "Chief Executive Officer",
-        "at": "ceo"
+        "label": "Chief Executive",
+        "sub": "",
+        "at": [
+         "ceo",
+         -0.2
+        ],
+        "badAt": [
+         "all",
+         0
+        ],
+        "bad": "resigned"
        },
        {
         "label": "Director",
-        "at": "dir"
+        "sub": "",
+        "at": [
+         "dir",
+         -0.2
+        ],
+        "badAt": [
+         "all",
+         0.1
+        ],
+        "bad": "resigned"
        }
       ],
-      "sfx": [
-       [
-        "thud",
-        "pres"
-       ],
-       [
-        "thud",
-        "ceo"
-       ],
-       [
-        "thud",
-        "dir"
-       ]
-      ],
-      "x": 0
+      "foot": "all of it, [[effective immediately]]",
+      "footAt": [
+       "all",
+       -0.1
+      ]
      }
-    ],
-    "seed": 161
+    ]
    },
    "start": 65.998,
    "dur": 9.09,
@@ -535,39 +503,23 @@
     ],
     [
      "mark",
-     72.058
+     66.988
     ],
     [
-     "paper",
-     66.688
+     "tick",
+     68.778
     ],
     [
-     "mark",
-     67.188
+     "tick",
+     69.608
     ],
     [
-     "mark",
-     68.978
-    ],
-    [
-     "mark",
-     69.378
-    ],
-    [
-     "mark",
-     72.058
+     "tick",
+     70.848
     ],
     [
      "thud",
-     68.978
-    ],
-    [
-     "thud",
-     69.808
-    ],
-    [
-     "thud",
-     71.048
+     71.958
     ]
    ]
   },
@@ -575,55 +527,64 @@
    "name": "kress",
    "comp": "t",
    "props": {
+    "seed": 176,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "pr_ceo",
-      "y": 70,
-      "w": 1400,
-      "x": 260,
-      "hl": [],
+      "at": 0.15,
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         106,
+         127,
+         1004,
+         28
+        ],
+        "at": [
+         "kress",
+         -0.2
+        ]
+       }
+      ],
       "crop": 212,
-      "cap": "The same release",
-      "at": 0.1
+      "cap": "Nvidia press release, 12 November 2026",
+      "out": [
+       "chair",
+       -1.5
+      ]
      },
      {
-      "k": "zseats",
-      "y": 450,
-      "ceo": "kress",
-      "chair": "chair",
-      "name2": "jones",
-      "n0": "Jensen Huang",
-      "n1": "Colette Kress",
-      "s1": "interim \u00b7 finance chief since 2013",
-      "none": "never filled, in thirty-three years",
-      "n2": "Harvey Jones",
-      "s2": "a director since 1993",
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "kress",
-         -0.5
-        ]
-       ],
-       [
-        "pop",
-        "kress"
-       ],
-       [
-        "ui",
-        "chair"
-       ],
-       [
-        "pop",
-        "jones"
-       ]
+      "k": "zline",
+      "w": 900,
+      "ls": 62,
+      "ss": 28,
+      "cap": "for the first time in its history, Nvidia names a chairman of the board",
+      "at": [
+       "chair",
+       -1.3
       ],
-      "x": 210
+      "items": [
+       {
+        "label": "Colette Kress",
+        "sub": "interim chief executive \u00b7 finance chief since 2013",
+        "at": [
+         "chair",
+         -1.1
+        ]
+       },
+       {
+        "label": "Harvey Jones",
+        "sub": "chairman of the board \u00b7 a director since 1993",
+        "at": [
+         "jones",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 162
+    ]
    },
    "start": 75.088,
    "dur": 15.79,
@@ -649,20 +610,16 @@
      75.088
     ],
     [
-     "whoosh1",
-     76.048
+     "mark",
+     76.348
     ],
     [
-     "pop",
-     76.548
+     "tick",
+     84.228
     ],
     [
-     "ui",
-     85.328
-    ],
-    [
-     "pop",
-     86.868
+     "tick",
+     86.668
     ]
    ]
   },
@@ -670,55 +627,40 @@
    "name": "stock",
    "comp": "t",
    "props": {
+    "seed": 177,
     "els": [
      {
-      "k": "zgap",
-      "y": 0,
-      "base": 650,
-      "h": 380,
-      "a": "closed",
-      "b": "opens",
-      "v1": 173,
-      "v2": 151,
-      "lo": 120,
-      "s1": "$173",
-      "s2": "$151",
-      "l1": "the close, Wednesday 11 November",
-      "l2": "the open, Thursday 12 November",
-      "sfx": [
-       [
-        "tick",
-        "closed"
-       ],
-       [
-        "whoosh1",
-        [
+      "k": "zline",
+      "w": 900,
+      "ls": 120,
+      "ss": 28,
+      "cap": "the stock",
+      "at": 0.3,
+      "items": [
+       {
+        "label": "$173",
+        "sub": "the close, Wednesday 11 November",
+        "at": [
+         "closed",
+         -0.3
+        ]
+       },
+       {
+        "label": "$151",
+        "sub": "the open, Thursday 12 November",
+        "at": [
          "opens",
          -0.3
         ]
-       ],
-       [
-        "thud",
-        [
-         "opens",
-         0.5
-        ]
-       ]
+       }
       ],
-      "x": 780
-     },
-     {
-      "k": "t",
-      "y": 890,
-      "at": "search",
-      "text": "The board hires a search firm to find the next chief executive",
-      "s": 42,
-      "c": "sub",
-      "cx": true
+      "foot": "the board hires a search firm to find the next chief executive",
+      "footAt": [
+       "search",
+       -0.3
+      ]
      }
-    ],
-    "seed": 163,
-    "light": "red"
+    ]
    },
    "start": 90.878,
    "dur": 9.889,
@@ -739,15 +681,11 @@
    "snd": [
     [
      "tick",
-     92.258
+     91.958
     ],
     [
-     "whoosh1",
+     "tick",
      94.488
-    ],
-    [
-     "thud",
-     95.288
     ]
    ]
   },
@@ -755,135 +693,71 @@
    "name": "earnings",
    "comp": "t",
    "props": {
+    "seed": 178,
     "els": [
      {
-      "k": "shot",
-      "src": "q3_head",
-      "y": 70,
-      "w": 1500,
-      "x": 210,
-      "hl": [
-       {
-        "b": [
-         291,
-         16,
-         985,
-         25
-        ],
-        "at": [
-         "tue",
-         0.6
-        ],
-        "d": 0.7
-       },
-       {
-        "b": [
-         107,
-         86,
-         565,
-         25
-        ],
-        "at": "rev",
-        "d": 0.6
-       }
-      ],
-      "crop": 222,
-      "cap": "Nvidia results \u00b7 published 17 November 2026",
+      "k": "zdate",
+      "top": "earnings day",
+      "text": "November [[17]] 2026",
       "at": [
        "tue",
-       0.2
+       -0.5
+      ],
+      "out": [
+       "rev",
+       -1.6
       ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "q3_table",
-      "y": 380,
-      "w": 1500,
-      "x": 210,
+      "at": [
+       "rev",
+       -1.4
+      ],
+      "w": 1560,
       "hl": [
        {
         "b": [
-         29,
-         138,
-         634,
-         20
+         25,
+         136,
+         641,
+         25
         ],
         "at": [
          "rev",
-         0.8
-        ],
-        "d": 0.6
+         -0.1
+        ]
        },
        {
         "b": [
-         29,
-         265,
-         634,
-         21
+         1039,
+         136,
+         62,
+         25
         ],
-        "at": "profit",
-        "d": 0.6
+        "at": [
+         "double",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         25,
+         263,
+         641,
+         25
+        ],
+        "at": [
+         "profit",
+         -0.1
+        ]
        }
       ],
       "crop": 325,
-      "at": [
-       "rev",
-       0.4
-      ]
-     },
-     {
-      "k": "zdouble",
-      "y": 760,
-      "at": [
-       "rev",
-       0.3
-      ],
-      "dbl": "double",
-      "l0": "a year earlier",
-      "l1": "revenue: double the same quarter a year earlier",
-      "sfx": [
-       [
-        "pop",
-        [
-         "rev",
-         0.3
-        ]
-       ],
-       [
-        "whoosh1",
-        "double"
-       ]
-      ],
-      "x": 170
-     },
-     {
-      "k": "num",
-      "y": 770,
-      "at": [
-       "profit",
-       -0.2
-      ],
-      "to": 65.3,
-      "unit": "B",
-      "s": 190,
-      "dec": 1,
-      "dur": 0.9,
-      "x": 1180
-     },
-     {
-      "k": "t",
-      "y": 960,
-      "at": [
-       "profit",
-       0.5
-      ],
-      "text": "profit, in one quarter",
-      "s": 34,
-      "c": "sub",
-      "x": 1190
+      "cap": "Nvidia results \u00b7 published 17 November 2026 (in billions of dollars)"
      }
-    ],
-    "seed": 164
+    ]
    },
    "start": 100.767,
    "dur": 15.95,
@@ -904,45 +778,24 @@
    ],
    "snd": [
     [
-     "paper",
-     102.037
-    ],
-    [
-     "mark",
-     102.737
-    ],
-    [
-     "mark",
-     105.967
+     "ui",
+     101.637
     ],
     [
      "paper",
-     106.067
+     104.267
     ],
     [
      "mark",
-     106.767
+     105.867
     ],
     [
      "mark",
-     111.967
+     108.977
     ],
     [
-     "pop",
-     106.267
-    ],
-    [
-     "whoosh1",
-     109.077
-    ],
-    [
-     "roll",
-     111.767,
-     112.667
-    ],
-    [
-     "land",
-     112.667
+     "mark",
+     111.867
     ]
    ]
   },
@@ -950,35 +803,38 @@
    "name": "forecast",
    "comp": "t",
    "props": {
+    "seed": 179,
     "els": [
      {
-      "k": "num",
-      "y": 190,
-      "at": [
-       "next",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "the forecast for the next quarter",
+      "pre": "$",
       "to": 130,
       "unit": "B",
-      "s": 230,
+      "capAt": 0.3,
+      "at": [
+       "next",
+       -0.35
+      ],
       "dur": 1.0,
-      "x": 170
+      "sub": "assuming no AI chip sales to China's data centres at all",
+      "subAt": [
+       "nochina",
+       -0.3
+      ],
+      "out": [
+       "vera",
+       -0.75
+      ]
      },
      {
-      "k": "t",
-      "y": 440,
-      "at": "nochina",
-      "text": "assuming no AI chip sales to China's data centres",
-      "s": 36,
-      "c": "sub",
-      "x": 180
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "q3_head",
-      "y": 180,
-      "w": 860,
-      "x": 960,
+      "at": [
+       "vera",
+       -0.55
+      ],
+      "w": 1560,
       "hl": [
        {
         "b": [
@@ -987,29 +843,39 @@
          1042,
          25
         ],
-        "at": "vera",
-        "d": 0.8
+        "at": [
+         "vera",
+         -0.1
+        ]
        }
       ],
       "crop": 222,
-      "cap": "The results release: its newest system has shipped",
-      "at": [
-       "vera",
-       -0.5
+      "cap": "The same results release",
+      "out": [
+       "kress",
+       -0.3
       ]
      },
      {
-      "k": "quote",
-      "text": "From a business perspective, it's business as usual.",
-      "who": "Colette Kress, interim chief executive",
-      "at": "usual",
-      "x": 180,
-      "y": 640,
-      "w": 1500,
-      "s": 58
+      "k": "zwords",
+      "text": "\u201cFrom a business perspective, it\u2019s [[business as usual]].\u201d",
+      "s": 78,
+      "w": 1300,
+      "at": [
+       "kress",
+       -0.1
+      ],
+      "textAt": [
+       "usual",
+       -2.0
+      ],
+      "by": "Colette Kress, interim chief executive, to analysts",
+      "byAt": [
+       "kress",
+       0
+      ]
      }
-    ],
-    "seed": 165
+    ]
    },
    "start": 116.717,
    "dur": 16.46,
@@ -1035,24 +901,20 @@
    "snd": [
     [
      "roll",
-     118.257,
-     119.257
+     118.207,
+     119.207
     ],
     [
      "land",
-     119.257
+     119.207
     ],
     [
      "paper",
-     125.247
+     125.197
     ],
     [
      "mark",
-     126.047
-    ],
-    [
-     "msg",
-     131.437
+     125.947
     ]
    ]
   },
@@ -1060,52 +922,40 @@
    "name": "jones",
    "comp": "t",
    "props": {
+    "seed": 180,
     "els": [
      {
-      "k": "shot",
-      "src": "yahoo_live",
-      "y": 60,
-      "w": 1200,
-      "x": 360,
-      "hl": [],
-      "cap": "Yahoo Finance, 17 November 2026",
-      "at": 0.1
-     },
-     {
-      "k": "chain",
-      "y": 540,
-      "w": 1560,
-      "s": 40,
-      "sign": "AFTER",
-      "items": [
-       {
-        "k": "HUANG",
-        "text": "[[resigned voluntarily]]",
-        "at": "vol",
-        "flex": 0.8
-       },
-       {
-        "k": "THE REASON GIVEN",
-        "text": "the disclosure of personal behaviour that broke the code of conduct",
-        "at": "code",
-        "c": "amber",
-        "flex": 1.5
-       }
+      "k": "zwords",
+      "top": "Harvey Jones, the new chairman, tells analysts \u00b7 paraphrased",
+      "text": "Huang [[resigned voluntarily]], after the disclosure of personal behaviour that broke the company\u2019s code of conduct",
+      "s": 60,
+      "w": 1320,
+      "at": 0.2,
+      "textAt": [
+       "vol",
+       -1.0
       ],
-      "x": 180
+      "out": [
+       "not",
+       -1.6
+      ]
      },
      {
-      "k": "quote",
-      "text": "does not intend to reinstate Jensen as CEO",
-      "who": "the board",
-      "at": "not",
-      "x": 220,
-      "y": 800,
-      "w": 1500,
-      "s": 52
+      "k": "zwords",
+      "top": "and the board, quote",
+      "text": "\u201cdoes not intend to [[reinstate Jensen]] as CEO\u201d",
+      "s": 84,
+      "w": 1300,
+      "at": [
+       "not",
+       -1.4
+      ],
+      "textAt": [
+       "not",
+       -0.3
+      ]
      }
-    ],
-    "seed": 166
+    ]
    },
    "start": 133.177,
    "dur": 14.4,
@@ -1124,64 +974,48 @@
     "p11_19",
     "p11_20"
    ],
-   "snd": [
-    [
-     "paper",
-     133.177
-    ],
-    [
-     "tick",
-     136.217
-    ],
-    [
-     "tick",
-     140.517
-    ],
-    [
-     "msg",
-     143.497
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "open",
    "comp": "t",
    "props": {
+    "seed": 181,
     "els": [
      {
-      "k": "bubble",
-      "y": 180,
-      "w": 1020,
-      "s": 44,
-      "who": "JENSEN HUANG SAYS",
-      "text": "he'd be open to coming back if the board decided it was in shareholders' interest",
-      "at": "open",
-      "tag": "paraphrased",
-      "x": 780
-     },
-     {
-      "k": "t",
-      "y": 560,
+      "k": "zwords",
+      "top": "Jensen Huang says \u00b7 paraphrased",
+      "text": "he would be open to coming back, if the board decided it was in shareholders\u2019 interest",
+      "s": 62,
+      "w": 1300,
       "at": [
-       "asked",
+       "open",
        -0.6
       ],
-      "text": "Has anyone asked?",
-      "s": 46,
-      "c": "sub",
-      "x": 810
+      "textAt": [
+       "open",
+       -0.3
+      ],
+      "out": [
+       "asked",
+       -1.0
+      ]
      },
      {
-      "k": "t",
-      "y": 630,
-      "at": "asked",
+      "k": "zwords",
+      "top": "has anyone asked?",
       "text": "[[Nobody]], he says.",
-      "s": 120,
-      "wt": 850,
-      "x": 800
+      "s": 130,
+      "at": [
+       "asked",
+       -0.8
+      ],
+      "textAt": [
+       "asked",
+       -0.2
+      ]
      }
-    ],
-    "seed": 167
+    ]
    },
    "start": 147.577,
    "dur": 7.62,
@@ -1195,51 +1029,62 @@
    "lines": [
     "p11_21"
    ],
-   "snd": [
-    [
-     "msg",
-     148.537
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "petition",
    "comp": "t",
    "props": {
+    "seed": 182,
     "els": [
      {
-      "k": "hudnum",
-      "y": 200,
+      "k": "znum",
+      "cap": "a petition to bring him back \u00b7 signatures",
+      "to": 178000,
+      "capAt": 0.2,
       "at": [
        "sig",
+       -0.35
+      ],
+      "dur": 1.3,
+      "out": [
+       "pres",
+       -0.45
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "the President of the United States says",
+      "text": "he certainly [[wouldn\u2019t mind]]",
+      "s": 104,
+      "at": [
+       "pres",
+       -0.25
+      ],
+      "textAt": [
+       "mind",
        -0.3
       ],
-      "label": "A PETITION TO BRING HIM BACK \u00b7 SIGNATURES",
-      "to": 178000,
-      "dur": 1.3,
-      "unit": "",
-      "s": 170,
-      "x": 550
+      "out": [
+       "cook",
+       -1.7
+      ]
      },
      {
-      "k": "t",
-      "y": 600,
-      "at": "mind",
-      "text": "says he certainly [[wouldn't mind]]",
-      "s": 46,
-      "x": 560
-     },
-     {
-      "k": "t",
-      "y": 690,
-      "at": "cook",
-      "text": "and, in a separate post, floats a replacement: Tim Cook",
-      "s": 40,
-      "c": "sub",
-      "x": 560
+      "k": "zwords",
+      "top": "and, in a separate post, floats a replacement",
+      "text": "Tim Cook",
+      "s": 150,
+      "at": [
+       "cook",
+       -1.5
+      ],
+      "textAt": [
+       "cook",
+       -0.2
+      ]
      }
-    ],
-    "seed": 168
+    ]
    },
    "start": 155.197,
    "dur": 13.05,
@@ -1259,12 +1104,12 @@
    "snd": [
     [
      "roll",
-     156.737,
-     158.037
+     156.687,
+     157.987
     ],
     [
      "land",
-     158.037
+     157.987
     ]
    ]
   },
@@ -1272,13 +1117,37 @@
    "name": "house",
    "comp": "t",
    "props": {
+    "seed": 183,
     "els": [
      {
-      "k": "shot",
+      "k": "zphoto",
+      "src": "capitol",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The U.S. Capitol \u00b7 Photo: Martin Falbisoner \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "label": "Three committees of the House",
+      "sub": "Huang agrees to answer their questions behind closed doors",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "three",
+       -0.3
+      ],
+      "subAt": [
+       "three",
+       2.4
+      ],
+      "out": [
+       "dec",
+       -2.2
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "house_head",
-      "y": 80,
-      "w": 900,
-      "x": 110,
+      "w": 1300,
       "hl": [
        {
         "b": [
@@ -1287,7 +1156,10 @@
          298,
          103
         ],
-        "at": "three"
+        "at": [
+         "dec",
+         -1.5
+        ]
        },
        {
         "b": [
@@ -1297,66 +1169,58 @@
          103
         ],
         "at": [
-         "three",
-         0.28
+         "dec",
+         -1.22
         ]
        }
       ],
       "cap": "House Foreign Affairs Committee, 17 November 2026",
-      "at": 0.1
-     },
-     {
-      "k": "photo",
-      "src": "capitol",
-      "y": 80,
-      "w": 700,
-      "h": 372,
-      "x": 1100,
-      "credit": "",
-      "cap": "The U.S. Capitol",
-      "capS": 22,
-      "at": 0.2
-     },
-     {
-      "k": "shot",
-      "src": "house_para",
-      "y": 360,
-      "w": 900,
-      "x": 110,
-      "hl": [
-       {
-        "b": [
-         16,
-         122,
-         445,
-         54
-        ],
-        "at": [
-         "dec",
-         -0.2
-        ]
-       },
-       {
-        "b": [
-         448,
-         228,
-         342,
-         54
-        ],
-        "at": "dec"
-       }
+      "out": [
+       "dec",
+       -0.35
       ],
       "at": [
        "dec",
-       -0.6
+       -2.0
       ]
      },
      {
-      "k": "shot",
+      "k": "zline",
+      "w": 900,
+      "ls": 68,
+      "ss": 30,
+      "cap": "behind closed doors",
+      "at": [
+       "dec",
+       -0.2
+      ],
+      "items": [
+       {
+        "label": "1 December",
+        "sub": "Jensen Huang",
+        "at": [
+         "dec",
+         -0.1
+        ]
+       },
+       {
+        "label": "2 December",
+        "sub": "Nvidia's top lawyer",
+        "at": [
+         "law",
+         -0.1
+        ]
+       }
+      ],
+      "out": [
+       "q",
+       -2.2
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "house_quote",
-      "y": 650,
-      "w": 1300,
-      "x": 110,
+      "w": 1560,
       "hl": [
        {
         "b": [
@@ -1365,7 +1229,10 @@
          156,
          53
         ],
-        "at": "q"
+        "at": [
+         "q",
+         -0.1
+        ]
        },
        {
         "b": [
@@ -1376,26 +1243,32 @@
         ],
         "at": [
          "q",
-         0.28
+         0.18
         ]
        }
       ],
+      "cap": "The committees' statement, 17 November 2026",
+      "out": [
+       "senate",
+       -0.6
+      ],
       "at": [
        "q",
-       -0.4
+       -2.0
       ]
      },
      {
-      "k": "t",
-      "y": 880,
-      "at": "senate",
-      "text": "The Senate Banking chairman wants him to testify too",
-      "s": 38,
-      "c": "sub",
-      "x": 120
+      "k": "zwords",
+      "text": "The chairman of the Senate Banking Committee wants him to [[testify]] as well",
+      "s": 66,
+      "w": 1300,
+      "at": [
+       "senate",
+       -0.35
+      ]
      }
     ],
-    "seed": 169
+    "flat": true
    },
    "start": 168.247,
    "dur": 23.473,
@@ -1421,43 +1294,35 @@
    "snd": [
     [
      "paper",
-     168.247
+     173.457
     ],
     [
      "mark",
-     169.297
+     174.257
     ],
     [
      "mark",
-     169.577
+     174.537
+    ],
+    [
+     "tick",
+     175.657
+    ],
+    [
+     "tick",
+     177.467
     ],
     [
      "paper",
-     168.247
-    ],
-    [
-     "paper",
-     174.857
+     180.547
     ],
     [
      "mark",
-     175.557
+     182.747
     ],
     [
      "mark",
-     175.757
-    ],
-    [
-     "paper",
-     182.147
-    ],
-    [
-     "mark",
-     182.847
-    ],
-    [
-     "mark",
-     183.127
+     183.027
     ]
    ]
   },
@@ -1465,66 +1330,36 @@
    "name": "probes",
    "comp": "t",
    "props": {
+    "seed": 184,
     "els": [
      {
-      "k": "shot",
-      "src": "fortune_house",
-      "y": 50,
-      "w": 760,
-      "x": 110,
-      "hl": [],
-      "cap": "Fortune, 17 November 2026",
-      "at": 0.1
-     },
-     {
-      "k": "stamp",
-      "y": 170,
-      "at": 0.4,
-      "text": "REPORTED \u00b7 NOT CONFIRMED",
-      "c": "amber",
-      "s": 42,
-      "r": -3,
-      "x": 1040
-     },
-     {
-      "k": "folders",
-      "y": 470,
-      "fw": 545,
-      "gap": 32,
-      "s": 32,
-      "h": 330,
-      "lh": 56,
+      "k": "zlist",
+      "title": "reported \u00b7 not confirmed by the company",
+      "w": 1400,
+      "s": 46,
+      "at": 0.15,
       "items": [
        {
-        "tab": "S.E.C.",
-        "logo": "wsj",
-        "by": "REPORTS",
-        "text": "the Securities and Exchange Commission is [[looking into the company]]",
-        "at": "wsj",
-        "tag": "reported"
+        "text": "The Wall Street Journal: the SEC is looking into the company",
+        "at": 0.3
        },
        {
-        "tab": "JUSTICE DEPARTMENT",
-        "logo": "fortune",
-        "by": "REPORTS",
-        "text": "a Justice Department investigation into [[Megaspeed]]",
-        "at": "fortune",
-        "tag": "reported"
+        "text": "Fortune: a Justice Department investigation into Megaspeed",
+        "at": [
+         "fortune",
+         -0.2
+        ]
        },
        {
-        "tab": "MEGASPEED",
-        "logo": "megaspeed",
-        "by": "SAYS",
-        "text": "it has done nothing wrong, and the executive left in August 2025",
-        "at": "mega",
-        "plain": true,
-        "c": "sub"
+        "text": "Megaspeed: it has done nothing wrong; the executive left in August 2025",
+        "at": [
+         "mega",
+         -0.2
+        ]
        }
-      ],
-      "x": 110
+      ]
      }
-    ],
-    "seed": 170
+    ]
    },
    "start": 191.72,
    "dur": 15.29,
@@ -1542,24 +1377,16 @@
    ],
    "snd": [
     [
-     "paper",
-     191.72
-    ],
-    [
-     "thud",
-     192.12
+     "tick",
+     192.02
     ],
     [
      "tick",
-     191.92
+     196.64
     ],
     [
      "tick",
-     196.84
-    ],
-    [
-     "tick",
-     200.86
+     200.66
     ]
    ]
   },
@@ -1567,68 +1394,22 @@
    "name": "value",
    "comp": "t",
    "props": {
+    "seed": 185,
     "els": [
      {
-      "k": "t",
-      "y": 196,
-      "at": 0.2,
-      "text": "one block: $10 billion",
-      "s": 30,
-      "c": "dim",
-      "x": 134
-     },
-     {
-      "k": "zcrumble",
-      "y": 260,
-      "n": 41,
-      "at": [
-       "gone",
-       0.3
-      ],
-      "sfx": [
-       [
-        "ticks",
-        [
-         "gone",
-         0.3
-        ],
-        10,
-        0.12
-       ]
-      ],
-      "x": 130
-     },
-     {
-      "k": "num",
-      "y": 290,
-      "at": [
-       "gone",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "market value gone since the resignation: about",
+      "pre": "\u2212$",
       "to": 410,
       "unit": "B",
-      "s": 230,
-      "pre": "\u2212$",
-      "uc": "red",
-      "dur": 1.2,
-      "x": 1030
-     },
-     {
-      "k": "t",
-      "y": 590,
+      "capAt": 0.3,
       "at": [
        "gone",
-       0.6
+       -0.35
       ],
-      "text": "of market value, since the resignation",
-      "s": 40,
-      "c": "sub",
-      "w": 700,
-      "x": 1040
+      "dur": 1.2
      }
-    ],
-    "seed": 171,
-    "light": "red"
+    ]
    },
    "start": 207.01,
    "dur": 7.14,
@@ -1643,19 +1424,13 @@
    ],
    "snd": [
     [
-     "ticks",
-     209.51,
-     10,
-     0.12
-    ],
-    [
      "roll",
-     208.91,
-     210.11
+     208.86,
+     210.06
     ],
     [
      "land",
-     210.11
+     210.06
     ]
    ]
   },
@@ -1663,121 +1438,102 @@
    "name": "known",
    "comp": "t",
    "props": {
+    "seed": 186,
     "els": [
      {
-      "k": "checks",
-      "y": 90,
-      "w": 1010,
-      "s": 44,
-      "at": "known",
-      "title": "CONFIRMED",
-      "tag": "as of 17 November 2026",
+      "k": "zlist",
+      "title": "confirmed \u00b7 as of 17 November 2026",
+      "w": 1460,
+      "s": 50,
+      "at": [
+       "known",
+       -0.3
+      ],
       "items": [
        {
         "text": "He admitted an affair",
-        "src": "his own email",
-        "srcIcon": "mail",
-        "at": "aff"
+        "note": "his own email",
+        "at": [
+         "aff",
+         -0.2
+        ]
        },
        {
         "text": "He resigned",
-        "src": "company filing",
-        "at": "res"
+        "note": "company filing",
+        "at": [
+         "res",
+         -0.2
+        ]
        },
        {
         "text": "The board is investigating",
-        "sub": "and says it has no reason to believe national security was compromised",
-        "src": "board statement",
-        "srcIcon": "landmark",
-        "at": "inv"
-       }
-      ],
-      "x": 110
-     },
-     {
-      "k": "shot",
-      "src": "k8_item",
-      "y": 600,
-      "w": 1010,
-      "x": 110,
-      "hl": [
-       {
-        "b": [
-         983,
-         99,
-         494,
-         26
-        ],
+        "note": "board statement",
         "at": [
-         "res",
-         0.9
+         "inv",
+         -0.2
+        ]
+       },
+       {
+        "text": "It says it has no reason to believe national security was compromised",
+        "at": [
+         "inv",
+         1.9
         ]
        }
       ],
-      "crop": 150,
-      "cap": "Nvidia's filing with the SEC, 11 November 2026",
-      "at": [
-       "res",
-       0.4
+      "out": [
+       "rep",
+       -0.7
       ]
      },
      {
-      "k": "m",
-      "y": 100,
-      "at": "rep",
-      "text": "REPORTED \u00b7 NOT CONFIRMED BY THE COMPANY",
-      "s": 22,
-      "c": "amber",
-      "x": 1200
-     },
-     {
-      "k": "pile",
-      "y": 160,
-      "w": 600,
-      "h": 300,
-      "n": 8,
-      "at": "rep",
-      "x": 1200
-     },
-     {
-      "k": "t",
-      "y": 500,
-      "at": "rep",
-      "text": "Almost everything else",
-      "s": 50,
-      "wt": 750,
-      "x": 1200
-     },
-     {
-      "k": "t",
-      "y": 568,
+      "k": "zwords",
+      "top": "reported, but not confirmed by the company",
+      "text": "almost [[everything else]]",
+      "s": 120,
       "at": [
        "rep",
-       0.4
+       -0.45
       ],
-      "text": "newspapers, unnamed officials",
-      "s": 30,
-      "c": "sub",
-      "x": 1202
+      "textAt": [
+       "rep",
+       2.3
+      ],
+      "out": [
+       "noev",
+       -0.6
+      ]
      },
      {
-      "k": "chip",
-      "y": 880,
-      "at": "noev",
-      "text": "No evidence made public that a single secret changed hands",
-      "s": 34,
-      "x": 110
-     },
-     {
-      "k": "chip",
-      "y": 880,
-      "at": "nochg",
-      "text": "No one has been charged",
-      "s": 34,
-      "x": 1240
+      "k": "zline",
+      "w": 960,
+      "ls": 80,
+      "ss": 30,
+      "at": [
+       "noev",
+       -0.4
+      ],
+      "items": [
+       {
+        "label": "No evidence",
+        "sub": "made public that a single secret changed hands",
+        "at": [
+         "noev",
+         -0.2
+        ]
+       },
+       {
+        "label": "No charges",
+        "sub": "no one has been charged",
+        "at": [
+         "nochg",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 172
+    ]
    },
    "start": 214.15,
    "dur": 24.11,
@@ -1808,27 +1564,27 @@
    "snd": [
     [
      "tick",
-     218.4
+     218.2
     ],
     [
      "tick",
-     219.9
+     219.7
     ],
     [
      "tick",
-     221.49
+     221.29
     ],
     [
-     "paper",
-     220.0
+     "tick",
+     223.39
     ],
     [
-     "mark",
-     220.8
+     "tick",
+     231.74
     ],
     [
-     "paper",
-     227.02
+     "tick",
+     235.68
     ]
    ]
   },
@@ -1836,46 +1592,27 @@
    "name": "business",
    "comp": "t",
    "props": {
+    "seed": 187,
     "els": [
      {
-      "k": "shot",
-      "src": "q3_head",
-      "y": 110,
-      "w": 1500,
-      "x": 210,
-      "hl": [
-       {
-        "b": [
-         107,
-         86,
-         565,
-         25
-        ],
-        "at": "best",
-        "d": 0.7
-       }
-      ],
-      "crop": 222,
-      "cap": "Nvidia results \u00b7 17 November 2026",
-      "at": 0.1
-     },
-     {
-      "k": "num",
-      "y": 470,
-      "at": [
-       "best",
+      "k": "znum",
+      "cap": "the business: the best three months in its history",
+      "pre": "$",
+      "to": 115.8,
+      "dec": 1,
+      "unit": "B",
+      "capAt": [
+       "biz",
        -0.2
       ],
-      "to": 115.8,
-      "unit": "B",
-      "s": 330,
-      "dec": 1,
+      "at": [
+       "best",
+       -0.3
+      ],
       "dur": 1.2,
-      "from": 57,
-      "cx": true
+      "from": 57
      }
-    ],
-    "seed": 173
+    ]
    },
    "start": 238.26,
    "dur": 4.96,
@@ -1891,21 +1628,13 @@
    ],
    "snd": [
     [
-     "paper",
-     238.26
-    ],
-    [
-     "mark",
-     240.64
-    ],
-    [
      "roll",
-     240.44,
-     241.64
+     240.34,
+     241.54
     ],
     [
      "land",
-     241.64
+     241.54
     ]
    ]
   },
@@ -1913,37 +1642,25 @@
    "name": "thirty",
    "comp": "t",
    "props": {
+    "seed": 188,
     "els": [
      {
-      "k": "hud",
-      "y": 200,
-      "at": "thirty",
-      "label": "FOR 33 YEARS",
-      "value": "30",
-      "unit": "DAYS",
-      "s": 230,
-      "x": 530
-     },
-     {
-      "k": "t",
-      "y": 620,
-      "at": "wrong",
-      "text": "He was wrong about the company.",
-      "s": 54,
-      "wt": 700,
-      "x": 540
-     },
-     {
-      "k": "t",
-      "y": 710,
-      "at": "never",
-      "text": "It never did run out of money.",
-      "s": 46,
-      "c": "sub",
-      "x": 540
+      "k": "znum",
+      "text": "30 [[days]]",
+      "s": 260,
+      "cap": "for thirty-three years, he told his employees Nvidia was",
+      "capAt": 0.2,
+      "at": [
+       "thirty",
+       -0.35
+      ],
+      "sub": "from the end \u00b7 he was [[wrong]] about the company",
+      "subAt": [
+       "wrong",
+       -0.3
+      ]
      }
-    ],
-    "seed": 174
+    ]
    },
    "start": 243.22,
    "dur": 10.18,
@@ -1965,7 +1682,7 @@
    "snd": [
     [
      "ui",
-     247.44
+     247.09
     ]
    ]
   },
@@ -1973,33 +1690,41 @@
    "name": "thirteen",
    "comp": "t",
    "props": {
+    "seed": 189,
     "els": [
      {
-      "k": "hudnum",
-      "y": 220,
-      "at": [
-       "took",
+      "k": "znum",
+      "cap": "from the first report in The New York Times to his resignation",
+      "text": "13 [[days]]",
+      "s": 280,
+      "capAt": [
+       "first",
        -0.2
       ],
-      "label": "FIRST REPORT TO RESIGNATION",
-      "to": 13,
-      "dur": 1.3,
-      "unit": "DAYS",
-      "s": 300,
-      "c": "red",
-      "x": 500
+      "at": [
+       "took",
+       -0.35
+      ],
+      "out": [
+       "same",
+       -0.55
+      ]
      },
      {
-      "k": "t",
-      "y": 760,
-      "at": "nobody",
+      "k": "zwords",
+      "top": "is Nvidia the same company without him?",
       "text": "Nobody knows yet.",
-      "s": 64,
-      "wt": 700,
-      "x": 510
+      "s": 120,
+      "at": [
+       "same",
+       -0.35
+      ],
+      "textAt": [
+       "nobody",
+       -0.2
+      ]
      }
-    ],
-    "seed": 175
+    ]
    },
    "start": 253.4,
    "dur": 12.84,
@@ -2020,13 +1745,8 @@
    ],
    "snd": [
     [
-     "roll",
-     257.68,
-     258.98
-    ],
-    [
-     "land",
-     258.98
+     "ui",
+     257.53
     ]
    ]
   },
@@ -2034,36 +1754,43 @@
    "name": "outro",
    "comp": "t",
    "props": {
+    "seed": 190,
     "els": [
      {
-      "k": "term",
-      "y": 330,
-      "w": 1300,
-      "s": 40,
-      "minH": 300,
-      "at": 0,
-      "lines": [
-       {
-        "at": "sub",
-        "prompt": "nvidia:~$",
-        "text": "subscribe --channel \"Tycoon Media\"",
-        "typed": 1.0
-       },
-       {
-        "at": [
-         "next",
-         -0.2
-        ],
-        "prompt": "nvidia:~$",
-        "text": "which company next?",
-        "typed": 1.0,
-        "gap": 22
-       }
+      "k": "t",
+      "y": 360,
+      "at": 0.4,
+      "text": "Tycoon Media",
+      "s": 120,
+      "wt": 750,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 560,
+      "at": [
+       "sub",
+       -0.2
       ],
-      "x": 310
+      "text": "subscribe for the next one",
+      "s": 50,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": [
+       "next",
+       -1.0
+      ],
+      "text": "which company should it be?",
+      "s": 50,
+      "c": "sub",
+      "cx": true
      }
     ],
-    "seed": 176
+    "flat": true
    },
    "start": 266.24,
    "dur": 7.942,
@@ -2077,20 +1804,7 @@
    "lines": [
     "out1"
    ],
-   "snd": [
-    [
-     "type",
-     268.6,
-     1.0,
-     18
-    ],
-    [
-     "type",
-     270.36,
-     1.0,
-     10
-    ]
-   ]
+   "snd": []
   }
  ],
  "lines": [

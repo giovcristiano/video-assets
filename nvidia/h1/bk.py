@@ -35,6 +35,7 @@ def auto_snd(els, mp=None):
             continue
         if k == 'zdate': o.append(('ui', _ref(at if at is not None else .25))); continue
         if k == 'zwho': o.append(('pop', _ref(at if at is not None else .2))); continue
+        if k == 'zpair': o += [('pop', _ref(i['at'])) for i in e.get('items', []) if i.get('at') is not None and not _neg(i['at'])]; continue
         if k in ('zline', 'zlist'):
             o += [('tick', _ref(i['at'])) for i in e.get('items', []) if i.get('at') is not None and not _neg(i['at'])]
             bad = [i['badAt'] for i in e.get('items', []) if i.get('badAt') is not None]

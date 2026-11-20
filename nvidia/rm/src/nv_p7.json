@@ -7,7 +7,8 @@
    "props": {
     "q": "Where does the money come from?",
     "n": 7,
-    "title": "The Circle"
+    "title": "The Circle",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,75 +21,57 @@
    "name": "deepseek",
    "comp": "t",
    "props": {
+    "seed": 111,
     "els": [
      {
-      "k": "shot",
-      "src": "reuters_deepseek",
-      "y": 80,
-      "w": 1400,
-      "x": 260,
-      "hl": [],
-      "cap": "Reuters, 27 January 2025",
-      "at": [
+      "k": "zdate",
+      "text": "January [[27]] 2025",
+      "at": 0.15,
+      "out": [
        "ds",
-       -0.4
+       -0.6
       ]
      },
      {
-      "k": "logo",
-      "y": 490,
-      "name": "deepseek",
-      "h": 112,
-      "at": "ds",
-      "label": "says it trained its model for",
-      "s": 30,
-      "x": 200
-     },
-     {
-      "k": "t",
-      "y": 465,
-      "at": [
-       "six",
-       -0.2
-      ],
-      "text": "under",
-      "s": 44,
-      "c": "sub",
-      "x": 770
-     },
-     {
-      "k": "num",
-      "y": 505,
-      "at": "six",
+      "k": "znum",
+      "cap": "DeepSeek, a Chinese startup, says it trained its model for under",
+      "pre": "$",
       "to": 6,
       "unit": "M",
-      "s": 230,
-      "dur": 0.9,
-      "x": 755
+      "capAt": [
+       "ds",
+       -0.35
+      ],
+      "at": [
+       "six",
+       -0.35
+      ],
+      "dur": 0.8,
+      "sub": "on Nvidia's lower-grade chips",
+      "subAt": [
+       "lower",
+       -0.3
+      ],
+      "out": [
+       "maybe",
+       -0.6
+      ]
      },
      {
-      "k": "dies",
-      "y": 480,
-      "n": 6,
-      "per": 3,
-      "d": 84,
-      "g": 16,
-      "at": "lower",
-      "label": "on Nvidia's lower-grade chips",
-      "s": 30,
-      "x": 1330
-     },
-     {
-      "k": "t",
-      "y": 840,
-      "at": "maybe",
-      "text": "If that's true: maybe the world needs far fewer chips",
-      "s": 46,
-      "c": "sub",
-      "cx": true
+      "k": "zwords",
+      "top": "if that's true",
+      "text": "maybe the world needs [[far fewer chips]]",
+      "s": 96,
+      "at": [
+       "maybe",
+       -0.4
+      ],
+      "textAt": [
+       "maybe",
+       -0.1
+      ]
      }
-    ],
-    "seed": 97
+    ]
    },
    "start": 10.0,
    "dur": 17.724,
@@ -110,27 +93,17 @@
    ],
    "snd": [
     [
-     "paper",
-     13.83
-    ],
-    [
-     "pop",
-     14.53
+     "ui",
+     10.15
     ],
     [
      "roll",
-     18.0,
-     18.9
+     17.65,
+     18.45
     ],
     [
      "land",
-     18.9
-    ],
-    [
-     "ticks",
-     20.75,
-     6,
-     0.1
+     18.45
     ]
    ]
   },
@@ -138,84 +111,55 @@
    "name": "loss",
    "comp": "t",
    "props": {
+    "seed": 112,
     "els": [
      {
-      "k": "chart",
-      "y": 250,
-      "w": 820,
-      "h": 420,
-      "at": 0.1,
-      "dur": 1.8,
-      "pts": [
-       [
-        0,
-        100
-       ],
-       [
-        1,
-        101
-       ],
-       [
-        2,
-        99.5
-       ],
-       [
-        3,
-        100.5
-       ],
-       [
-        4,
-        83.1
-       ]
-      ],
-      "c": "red",
-      "min": 75,
-      "area": true,
-      "x": 200
-     },
-     {
-      "k": "num",
-      "y": 180,
-      "at": [
-       "fall",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "Nvidia's shares, in one day: almost",
+      "pre": "\u2212",
       "to": 17,
       "unit": "%",
-      "s": 230,
-      "pre": "\u2212",
-      "uc": "red",
-      "dur": 0.8,
-      "x": 1120
-     },
-     {
-      "k": "num",
-      "y": 470,
+      "capAt": 0.3,
       "at": [
+       "fall",
+       -0.35
+      ],
+      "dur": 0.8,
+      "sub": "[[$593B]] of value disappears",
+      "subAt": [
        "bn",
        -0.3
       ],
-      "to": 593,
-      "unit": "B",
-      "s": 230,
-      "dur": 1.1,
-      "uc": "red",
-      "x": 1110
+      "out": [
+       "big",
+       -1.1
+      ]
      },
      {
-      "k": "t",
-      "y": 760,
-      "at": "big",
-      "text": "gone in one day: the biggest one-day loss for any company in Wall Street history",
-      "s": 36,
-      "c": "sub",
-      "w": 660,
-      "x": 1120
+      "k": "zshot",
+      "src": "reuters_deepseek",
+      "at": [
+       "big",
+       -0.9
+      ],
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         211,
+         184,
+         709,
+         64
+        ],
+        "at": [
+         "big",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Reuters, 27 January 2025"
      }
-    ],
-    "seed": 98,
-    "src": "The line is an illustration. Figures: Reuters, 27 January 2025.",
-    "light": "red"
+    ]
    },
    "start": 27.724,
    "dur": 13.41,
@@ -235,26 +179,21 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     27.824
-    ],
-    [
      "roll",
-     29.114,
-     29.914
+     29.064,
+     29.864
     ],
     [
      "land",
-     29.914
+     29.864
     ],
     [
-     "roll",
-     30.654,
-     31.754
+     "paper",
+     35.364
     ],
     [
-     "land",
-     31.754
+     "mark",
+     36.464
     ]
    ]
   },
@@ -262,85 +201,50 @@
    "name": "orders",
    "comp": "t",
    "props": {
+    "seed": 113,
     "els": [
      {
-      "k": "shot",
-      "src": "cnbc_5t",
-      "y": 110,
-      "w": 1400,
-      "x": 260,
-      "hl": [
-       {
-        "b": [
-         545,
-         10,
-         829,
-         66
-        ],
-        "at": "five"
-       },
-       {
-        "b": [
-         14,
-         96,
-         208,
-         66
-        ],
-        "at": [
-         "five",
-         0.28
-        ]
-       }
-      ],
-      "cap": "CNBC, 29 October 2025",
-      "at": [
-       "five",
-       -0.6
-      ]
-     },
-     {
-      "k": "ladder",
-      "y": 400,
-      "w": 1080,
-      "h": 420,
-      "max": 5,
+      "k": "zline",
+      "w": 1440,
+      "ls": 84,
+      "ss": 27,
+      "cap": "and then the orders keep coming anyway",
+      "at": 0.15,
       "items": [
        {
-        "v": 1,
         "label": "$1T",
         "sub": "May 2023",
-        "at": 0.3
-       },
-       {
-        "v": 2,
-        "label": "$2T",
-        "sub": "Mar 2024",
         "at": 0.5
        },
        {
-        "v": 3.3,
+        "label": "$2T",
+        "sub": "March 2024",
+        "at": 0.8
+       },
+       {
         "label": "$3.3T",
-        "sub": "Jun 2024",
-        "at": 0.7
+        "sub": "June 2024",
+        "at": 1.1
        },
        {
-        "v": 4,
         "label": "$4T",
-        "sub": "Jul 2025",
-        "at": "four"
+        "sub": "July 2025 \u00b7 the first company ever",
+        "at": [
+         "four",
+         -0.3
+        ]
        },
        {
-        "v": 5,
         "label": "$5T",
-        "sub": "Oct 2025",
-        "at": "five",
-        "hi": true
+        "sub": "October 2025",
+        "at": [
+         "five",
+         -0.3
+        ]
        }
-      ],
-      "x": 420
+      ]
      }
-    ],
-    "seed": 99
+    ]
    },
    "start": 41.134,
    "dur": 12.55,
@@ -361,36 +265,24 @@
    ],
    "snd": [
     [
-     "paper",
-     51.034
-    ],
-    [
-     "mark",
-     51.934
-    ],
-    [
-     "mark",
-     52.214
-    ],
-    [
-     "tick",
-     41.434
-    ],
-    [
      "tick",
      41.634
     ],
     [
      "tick",
-     41.834
+     41.934
     ],
     [
      "tick",
-     49.034
+     42.234
     ],
     [
      "tick",
-     51.934
+     48.734
+    ],
+    [
+     "tick",
+     51.634
     ]
    ]
   },
@@ -398,13 +290,38 @@
    "name": "who",
    "comp": "t",
    "props": {
+    "seed": 114,
     "els": [
      {
-      "k": "shot",
+      "k": "zwords",
+      "text": "Look at who is buying, and where [[their money]] comes from",
+      "s": 76,
+      "w": 1200,
+      "at": [
+       "look",
+       -0.2
+      ],
+      "out": [
+       "sep",
+       -0.6
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "September [[22]] 2025",
+      "at": [
+       "sep",
+       -0.3
+      ],
+      "out": [
+       "hund",
+       -1.9
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "pr_openai_head",
-      "y": 60,
-      "w": 1400,
-      "x": 260,
+      "w": 1680,
       "hl": [
        {
         "b": [
@@ -413,21 +330,23 @@
          324,
          65
         ],
-        "at": "gw"
+        "at": [
+         "gw",
+         -0.2
+        ]
        }
       ],
+      "dy": -70,
       "cap": "Nvidia newsroom, 22 September 2025",
       "at": [
-       "sep",
-       -0.3
+       "hund",
+       -1.7
       ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "pr_openai_100b",
-      "y": 270,
-      "w": 1400,
-      "x": 260,
+      "w": 1680,
       "hl": [
        {
         "b": [
@@ -436,72 +355,19 @@
          199,
          30
         ],
-        "at": "hund"
+        "at": [
+         "hund",
+         -0.2
+        ]
        }
       ],
+      "dy": 92,
       "at": [
        "hund",
-       -0.5
+       -1.0
       ]
-     },
-     {
-      "k": "zweb",
-      "y": 0,
-      "nodes": [
-       {
-        "id": "nv",
-        "logo": "nvidia",
-        "at": "look",
-        "h": 100
-       },
-       {
-        "id": "openai",
-        "logo": "openai",
-        "at": "sep"
-       }
-      ],
-      "links": [
-       {
-        "a": "nv",
-        "b": "openai",
-        "at": "hund",
-        "bend": -90,
-        "label": "up to $100B"
-       },
-       {
-        "a": "openai",
-        "b": "nv",
-        "at": "gw",
-        "bend": 90,
-        "back": true,
-        "label": "10 gigawatts of Nvidia systems",
-        "ly": 22,
-        "s": 30,
-        "lx": -70
-       }
-      ],
-      "sfx": [
-       [
-        "pop",
-        "look"
-       ],
-       [
-        "pop",
-        "sep"
-       ],
-       [
-        "whoosh1",
-        "hund"
-       ],
-       [
-        "whoosh1",
-        "gw"
-       ]
-      ],
-      "x": 0
      }
-    ],
-    "seed": 100
+    ]
    },
    "start": 53.684,
    "dur": 16.38,
@@ -522,36 +388,24 @@
    ],
    "snd": [
     [
-     "paper",
-     56.974
-    ],
-    [
-     "mark",
-     66.294
+     "ui",
+     57.274
     ],
     [
      "paper",
-     60.374
+     59.174
     ],
     [
      "mark",
-     61.174
+     66.094
     ],
     [
-     "pop",
-     54.154
+     "paper",
+     59.874
     ],
     [
-     "pop",
-     57.574
-    ],
-    [
-     "whoosh1",
-     61.174
-    ],
-    [
-     "whoosh1",
-     66.294
+     "mark",
+     60.974
     ]
    ]
   },
@@ -559,97 +413,42 @@
    "name": "anth",
    "comp": "t",
    "props": {
+    "seed": 115,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "anth_ms_nv",
-      "y": 50,
-      "w": 1000,
-      "x": 460,
-      "hl": [],
-      "cap": "anthropic.com, 18 November 2025",
-      "at": 0.1
-     },
-     {
-      "k": "zweb",
-      "y": 0,
-      "nodes": [
+      "at": 0.15,
+      "w": 1180,
+      "hl": [
        {
-        "id": "nv",
-        "logo": "nvidia",
-        "at": -1,
-        "h": 100
-       },
-       {
-        "id": "openai",
-        "logo": "openai",
-        "at": -1
-       },
-       {
-        "id": "anthropic",
-        "logo": "anthropic",
+        "b": [
+         70,
+         556,
+         800,
+         44
+        ],
         "at": [
-         "nov",
-         0.2
+         "ten",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         70,
+         452,
+         725,
+         44
+        ],
+        "at": [
+         "buy",
+         -0.2
         ]
        }
       ],
-      "links": [
-       {
-        "a": "nv",
-        "b": "openai",
-        "at": -1,
-        "bend": -90,
-        "old": true
-       },
-       {
-        "a": "openai",
-        "b": "nv",
-        "at": -1,
-        "bend": 90,
-        "back": true,
-        "old": true
-       },
-       {
-        "a": "nv",
-        "b": "anthropic",
-        "at": "ten",
-        "bend": -90,
-        "label": "up to $10B"
-       },
-       {
-        "a": "anthropic",
-        "b": "nv",
-        "at": "buy",
-        "bend": 90,
-        "back": true,
-        "label": "capacity on Nvidia chips",
-        "ly": 22,
-        "s": 30,
-        "lx": 70
-       }
-      ],
-      "sfx": [
-       [
-        "pop",
-        [
-         "nov",
-         0.2
-        ]
-       ],
-       [
-        "whoosh1",
-        "ten"
-       ],
-       [
-        "whoosh1",
-        "buy"
-       ]
-      ],
-      "x": 0
+      "cap": "anthropic.com, 18 November 2025"
      }
-    ],
-    "seed": 101
+    ]
    },
    "start": 70.064,
    "dur": 9.79,
@@ -670,16 +469,12 @@
      70.064
     ],
     [
-     "pop",
-     70.324
+     "mark",
+     72.804
     ],
     [
-     "whoosh1",
-     73.004
-    ],
-    [
-     "whoosh1",
-     76.274
+     "mark",
+     76.074
     ]
    ]
   },
@@ -687,23 +482,12 @@
    "name": "more",
    "comp": "t",
    "props": {
+    "seed": 116,
     "els": [
      {
-      "k": "shot",
-      "src": "pr_intel_head",
-      "y": 60,
-      "w": 1300,
-      "x": 310,
-      "hl": [],
-      "cap": "Nvidia newsroom, 18 September 2025",
-      "at": 0.1
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "pr_intel_para",
-      "y": 250,
-      "w": 1300,
-      "x": 310,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -712,155 +496,53 @@
          173,
          30
         ],
-        "at": "five"
+        "at": [
+         "five",
+         -0.1
+        ]
        }
       ],
-      "at": [
-       "five",
-       -0.2
-      ]
+      "cap": "Nvidia newsroom, 18 September 2025",
+      "out": [
+       "xai",
+       -0.6
+      ],
+      "at": 0.15
      },
      {
-      "k": "zweb",
-      "y": 0,
-      "nodes": [
-       {
-        "id": "nv",
-        "logo": "nvidia",
-        "at": -1,
-        "h": 100
-       },
-       {
-        "id": "openai",
-        "logo": "openai",
-        "at": -1
-       },
-       {
-        "id": "anthropic",
-        "logo": "anthropic",
-        "at": -1
-       },
-       {
-        "id": "intel",
-        "logo": "intel",
-        "at": [
-         "five",
-         -0.3
-        ]
-       },
-       {
-        "id": "xai",
-        "logo": "xAI",
-        "at": "xai"
-       },
-       {
-        "id": "coreweave",
-        "logo": "coreweave",
-        "at": "core"
-       },
-       {
-        "id": "nebius",
-        "logo": "nebius",
-        "at": "neb"
-       }
+      "k": "zlist",
+      "title": "it also invests in",
+      "w": 800,
+      "s": 62,
+      "at": [
+       "xai",
+       -0.45
       ],
-      "links": [
+      "items": [
        {
-        "a": "nv",
-        "b": "openai",
-        "at": -1,
-        "bend": -90,
-        "old": true
-       },
-       {
-        "a": "openai",
-        "b": "nv",
-        "at": -1,
-        "bend": 90,
-        "back": true,
-        "old": true
-       },
-       {
-        "a": "nv",
-        "b": "anthropic",
-        "at": -1,
-        "bend": -90,
-        "old": true
-       },
-       {
-        "a": "anthropic",
-        "b": "nv",
-        "at": -1,
-        "bend": 90,
-        "back": true,
-        "old": true
-       },
-       {
-        "a": "nv",
-        "b": "intel",
-        "at": "five",
-        "bend": 50,
-        "label": "$5B",
-        "ly": -74,
-        "lx": -40
-       },
-       {
-        "a": "nv",
-        "b": "xai",
+        "text": "xAI",
         "at": [
          "xai",
-         0.15
-        ],
-        "bend": 20
+         -0.2
+        ]
        },
        {
-        "a": "nv",
-        "b": "coreweave",
+        "text": "CoreWeave",
         "at": [
          "core",
-         0.15
-        ],
-        "bend": 20
+         -0.2
+        ]
        },
        {
-        "a": "nv",
-        "b": "nebius",
+        "text": "Nebius",
         "at": [
          "neb",
-         0.15
-        ],
-        "bend": 50
-       }
-      ],
-      "sfx": [
-       [
-        "pop",
-        [
-         "five",
-         -0.3
+         -0.2
         ]
-       ],
-       [
-        "whoosh1",
-        "five"
-       ],
-       [
-        "pop",
-        "xai"
-       ],
-       [
-        "pop",
-        "core"
-       ],
-       [
-        "pop",
-        "neb"
-       ]
-      ],
-      "x": 0
+       }
+      ]
      }
-    ],
-    "seed": 102
+    ]
    },
    "start": 79.854,
    "dur": 6.66,
@@ -882,32 +564,20 @@
      79.854
     ],
     [
-     "paper",
-     79.784
-    ],
-    [
      "mark",
-     80.284
+     80.184
     ],
     [
-     "pop",
-     79.984
+     "tick",
+     82.724
     ],
     [
-     "whoosh1",
-     80.284
+     "tick",
+     83.814
     ],
     [
-     "pop",
-     82.924
-    ],
-    [
-     "pop",
-     84.014
-    ],
-    [
-     "pop",
-     85.064
+     "tick",
+     84.864
     ]
    ]
   },
@@ -915,77 +585,79 @@
    "name": "circular",
    "comp": "t",
    "props": {
+    "seed": 117,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "yahoo_circular",
-      "y": 60,
-      "w": 1040,
-      "x": 440,
-      "hl": [],
+      "at": 0.2,
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         779,
+         110,
+         252,
+         64
+        ],
+        "at": [
+         "circ",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         25,
+         184,
+         308,
+         64
+        ],
+        "at": [
+         "circ",
+         0.25
+        ]
+       }
+      ],
       "cap": "Yahoo Finance, 29 November 2025",
-      "at": [
-       "name",
-       -0.2
+      "out": [
+       "hands",
+       -1.3
       ]
      },
      {
-      "k": "flow",
-      "y": 0,
-      "bw": 380,
-      "bh": 140,
-      "nodes": [
+      "k": "zlist",
+      "title": "the critics' argument \u00b7 Nvidia disputes it",
+      "w": 1240,
+      "s": 56,
+      "at": [
+       "hands",
+       -1.1
+      ],
+      "items": [
        {
-        "id": "a",
-        "x": 260,
-        "y": 640,
-        "label": "Nvidia",
-        "logo": "nvidia",
-        "at": "hands",
-        "c": "green"
+        "text": "Nvidia hands a customer money",
+        "at": [
+         "hands",
+         -0.2
+        ]
        },
        {
-        "id": "b",
-        "x": 1280,
-        "y": 640,
-        "label": "Customer",
-        "at": "hands"
-       }
-      ],
-      "arrows": [
-       {
-        "a": "a",
-        "b": "b",
-        "at": "hands",
-        "bend": -150,
-        "label": "investment",
-        "pulse": true,
-        "ly": 44
+        "text": "The customer hands it back, for chips",
+        "at": [
+         "back",
+         -0.2
+        ]
        },
        {
-        "a": "b",
-        "b": "a",
-        "at": "back",
-        "bend": -150,
-        "label": "payment for chips",
-        "pulse": true,
-        "ly": -44
+        "text": "Nvidia counts it as revenue",
+        "at": [
+         "rev",
+         -0.2
+        ]
        }
-      ],
-      "cx": true
-     },
-     {
-      "k": "t",
-      "y": 900,
-      "at": "rev",
-      "text": "and counted as [[revenue]]",
-      "s": 46,
-      "wt": 700,
-      "cx": true
+      ]
      }
-    ],
-    "seed": 103,
-    "src": "The critics' argument, as they put it. Nvidia disputes it."
+    ]
    },
    "start": 86.514,
    "dur": 12.23,
@@ -1008,23 +680,27 @@
    "snd": [
     [
      "paper",
-     86.574
+     86.514
     ],
     [
-     "pop",
-     92.334
+     "mark",
+     88.134
     ],
     [
-     "pop",
-     92.334
+     "mark",
+     88.484
     ],
     [
-     "whoosh1",
-     92.334
+     "tick",
+     92.134
     ],
     [
-     "whoosh1",
-     94.374
+     "tick",
+     94.174
+    ],
+    [
+     "tick",
+     96.624
     ]
    ]
   },
@@ -1032,31 +708,50 @@
    "name": "critics",
    "comp": "t",
    "props": {
+    "seed": 118,
     "els": [
      {
-      "k": "quote",
-      "text": "suspicious revenue recognition",
-      "who": "Michael Burry, investor",
-      "at": "susp",
-      "x": 200,
-      "y": 220,
-      "w": 1500,
-      "s": 80
+      "k": "zwords",
+      "text": "\u201csuspicious revenue recognition\u201d",
+      "s": 92,
+      "at": [
+       "burry",
+       -0.2
+      ],
+      "textAt": [
+       "susp",
+       -0.2
+      ],
+      "by": "Michael Burry, investor",
+      "byAt": [
+       "burry",
+       0
+      ],
+      "out": [
+       "chanos",
+       -0.6
+      ]
      },
      {
-      "k": "quote",
-      "text": "Nvidia is putting money into money-losing companies so that they can order its chips.",
-      "who": "Jim Chanos, short seller",
-      "at": "chanos",
-      "x": 200,
-      "y": 560,
-      "w": 1500,
-      "s": 52,
-      "para": true
+      "k": "zwords",
+      "text": "Nvidia is putting money into [[money-losing companies]] so that they can order its chips.",
+      "s": 66,
+      "w": 1300,
+      "at": [
+       "chanos",
+       -0.3
+      ],
+      "textAt": [
+       "chanos",
+       0.9
+      ],
+      "by": "Jim Chanos, short seller \u00b7 paraphrased",
+      "byAt": [
+       "chanos",
+       -0.1
+      ]
      }
-    ],
-    "seed": 104,
-    "src": "Source: Yahoo Finance, 29 November 2025."
+    ]
    },
    "start": 98.744,
    "dur": 11.41,
@@ -1075,72 +770,75 @@
     "p7_13",
     "p7_14"
    ],
-   "snd": [
-    [
-     "msg",
-     100.534
-    ],
-    [
-     "msg",
-     103.774
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "memo",
    "comp": "t",
    "props": {
+    "seed": 119,
     "els": [
      {
-      "k": "pages",
-      "y": 160,
-      "w": 400,
-      "n": 7,
-      "at": "memo",
-      "kicker": "NVIDIA \u00b7 TO WALL STREET ANALYSTS",
-      "title": "A memo of seven pages",
-      "x": 720
+      "k": "znum",
+      "text": "7 [[pages]]",
+      "s": 230,
+      "cap": "Nvidia's answer: a memo to Wall Street analysts",
+      "capAt": 0.3,
+      "at": [
+       "memo",
+       -0.3
+      ],
+      "out": [
+       "lend",
+       -0.8
+      ]
      },
      {
-      "k": "bubble",
-      "y": 180,
-      "w": 580,
-      "s": 36,
-      "logo": "nvidia",
-      "word": false,
-      "mh": 70,
-      "who": "THE MEMO SAYS",
-      "text": "Growth does not rely on lending to customers",
-      "at": "lend",
-      "tag": "paraphrased",
-      "x": 1250
+      "k": "zlist",
+      "title": "the memo says \u00b7 paraphrased",
+      "w": 1240,
+      "s": 56,
+      "at": [
+       "lend",
+       -0.6
+      ],
+      "items": [
+       {
+        "text": "Growth does not rely on lending to customers",
+        "at": [
+         "lend",
+         -0.2
+        ]
+       },
+       {
+        "text": "Customers pay within 53 days",
+        "at": [
+         "days",
+         -0.2
+        ]
+       }
+      ],
+      "out": [
+       "fraud",
+       -0.9
+      ]
      },
      {
-      "k": "bubble",
-      "y": 470,
-      "w": 580,
-      "s": 36,
-      "logo": "nvidia",
-      "word": false,
-      "mh": 70,
-      "text": "Customers pay within [[53 days]]",
-      "at": "days",
-      "tag": "paraphrased",
-      "x": 1250
-     },
-     {
-      "k": "quote",
-      "text": "NVIDIA does not resemble historical accounting frauds",
-      "who": "Nvidia's memo",
-      "at": "fraud",
-      "x": 730,
-      "y": 790,
-      "w": 1080,
-      "s": 44
+      "k": "zwords",
+      "text": "\u201cNVIDIA does not resemble historical [[accounting frauds]]\u201d",
+      "s": 80,
+      "w": 1300,
+      "at": [
+       "fraud",
+       -0.7
+      ],
+      "by": "Nvidia's memo, in its words",
+      "byAt": [
+       "fraud",
+       -0.3
+      ]
      }
-    ],
-    "seed": 105,
-    "src": "Source: Yahoo Finance, 29 November 2025. The stack of pages is an illustration."
+    ]
    },
    "start": 110.154,
    "dur": 17.076,
@@ -1161,20 +859,16 @@
    ],
    "snd": [
     [
-     "paper",
-     111.344
+     "ui",
+     111.044
     ],
     [
-     "msg",
-     115.869
+     "tick",
+     115.669
     ],
     [
-     "msg",
-     119.979
-    ],
-    [
-     "msg",
-     123.479
+     "tick",
+     119.779
     ]
    ]
   },
@@ -1182,113 +876,84 @@
    "name": "exit",
    "comp": "t",
    "props": {
+    "seed": 120,
     "els": [
      {
-      "k": "logo",
-      "y": 100,
-      "name": "softbank",
-      "h": 124,
-      "at": "soft",
-      "x": 220
-     },
-     {
-      "k": "drain",
-      "y": 104,
-      "w": 760,
-      "h": 76,
-      "label": "ITS NVIDIA STAKE",
-      "at": "soft",
-      "drainAt": "sells",
-      "c": "amber",
-      "x": 780
-     },
-     {
-      "k": "stamp",
-      "y": 150,
+      "k": "znum",
+      "text": "SoftBank",
+      "s": 200,
+      "cap": "one of the biggest technology investors in the world",
+      "capAt": [
+       "soft",
+       0.7
+      ],
       "at": [
+       "soft",
+       -0.3
+      ],
+      "sub": "sells its [[entire]] Nvidia stake",
+      "subAt": [
        "sells",
-       1.2
+       -0.3
       ],
-      "text": "SOLD",
-      "c": "red",
-      "s": 56,
-      "r": -8,
-      "x": 1590
+      "out": [
+       "exit",
+       -3.7
+      ]
      },
      {
-      "k": "m",
-      "y": 500,
-      "at": "exit",
-      "text": "CHIP DEALS WITH\nOTHER SUPPLIERS",
-      "s": 26,
-      "x": 226
+      "k": "zwords",
+      "top": "Nvidia's customers have noticed how much they are paying",
+      "text": "some start looking for [[an exit]]",
+      "s": 96,
+      "at": [
+       "exit",
+       -3.4
+      ],
+      "textAt": [
+       "exit",
+       -1.8
+      ],
+      "out": [
+       "amd",
+       -1.5
+      ]
      },
      {
-      "k": "flow",
-      "y": 0,
-      "bw": 330,
-      "bh": 120,
-      "nodes": [
-       {
-        "id": "o",
-        "x": 220,
-        "y": 610,
-        "label": "OpenAI",
-        "logo": "openai",
-        "at": "exit"
-       },
-       {
-        "id": "a",
-        "x": 1260,
-        "y": 430,
-        "label": "AMD",
-        "logo": "amd",
-        "at": "amd",
-        "c": "amber"
-       },
-       {
-        "id": "b",
-        "x": 1260,
-        "y": 610,
-        "label": "Broadcom",
-        "logo": "broadcom",
-        "at": "bro",
-        "c": "amber"
-       },
-       {
-        "id": "c",
-        "x": 1260,
-        "y": 790,
-        "label": "Cerebras",
-        "logo": "cerebras",
-        "at": "cer",
-        "c": "amber"
-       }
+      "k": "zlist",
+      "title": "OpenAI signs chip deals with",
+      "w": 820,
+      "s": 62,
+      "at": [
+       "amd",
+       -1.3
       ],
-      "arrows": [
+      "items": [
        {
-        "a": "o",
-        "b": "a",
-        "at": "amd",
-        "c": "sub"
+        "text": "AMD",
+        "at": [
+         "amd",
+         -0.2
+        ]
        },
        {
-        "a": "o",
-        "b": "b",
-        "at": "bro",
-        "c": "sub"
+        "text": "Broadcom",
+        "at": [
+         "bro",
+         -0.2
+        ]
        },
        {
-        "a": "o",
-        "b": "c",
-        "at": "cer",
-        "c": "sub"
+        "text": "Cerebras",
+        "note": "a startup",
+        "at": [
+         "cer",
+         -0.2
+        ]
        }
-      ],
-      "cx": true
+      ]
      }
-    ],
-    "seed": 106
+    ]
    },
    "start": 127.23,
    "dur": 19.945,
@@ -1314,48 +979,20 @@
    ],
    "snd": [
     [
-     "pop",
-     128.3
-    ],
-    [
      "ui",
-     128.3
+     128.0
     ],
     [
-     "power",
-     131.94
+     "tick",
+     142.335
     ],
     [
-     "thud",
-     133.14
+     "tick",
+     143.375
     ],
     [
-     "pop",
-     139.37
-    ],
-    [
-     "pop",
-     142.535
-    ],
-    [
-     "pop",
-     143.575
-    ],
-    [
-     "pop",
-     145.525
-    ],
-    [
-     "whoosh1",
-     142.535
-    ],
-    [
-     "whoosh1",
-     143.575
-    ],
-    [
-     "whoosh1",
-     145.525
+     "tick",
+     145.325
     ]
    ]
   },
@@ -1363,29 +1000,42 @@
    "name": "tpu",
    "comp": "t",
    "props": {
+    "seed": 121,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "reg_tpu",
-      "y": 90,
-      "w": 1500,
-      "x": 210,
+      "at": 0.25,
+      "w": 1640,
       "hl": [],
+      "crop": 205,
       "cap": "The Register, 25 November 2025",
-      "at": 0.1
+      "out": [
+       "gen",
+       -2.7
+      ]
      },
      {
-      "k": "quote",
-      "text": "Nvidia is a generation ahead of the industry.",
-      "who": "Nvidia Newsroom, on X",
-      "at": "gen",
-      "x": 220,
-      "y": 500,
-      "w": 1400,
-      "s": 72
+      "k": "zwords",
+      "top": "Nvidia's response, posted on X",
+      "text": "\u201cNvidia is [[a generation ahead]] of the industry.\u201d",
+      "s": 88,
+      "w": 1300,
+      "at": [
+       "gen",
+       -2.5
+      ],
+      "textAt": [
+       "gen",
+       -0.7
+      ],
+      "by": "Nvidia Newsroom",
+      "byAt": [
+       "gen",
+       0.6
+      ]
      }
-    ],
-    "seed": 107
+    ]
    },
    "start": 147.175,
    "dur": 15.09,
@@ -1408,10 +1058,6 @@
     [
      "paper",
      147.175
-    ],
-    [
-     "msg",
-     159.395
     ]
    ]
   },
@@ -1419,79 +1065,38 @@
    "name": "groq",
    "comp": "t",
    "props": {
+    "seed": 122,
     "els": [
      {
-      "k": "shot",
-      "src": "groq_head",
-      "y": 150,
-      "w": 900,
-      "x": 140,
-      "hl": [],
-      "cap": "Groq's own announcement, December 2025",
-      "at": 0.1
-     },
-     {
-      "k": "num",
-      "y": 180,
-      "at": [
-       "twenty",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "a month later, Nvidia agrees to pay",
+      "pre": "$",
       "to": 20,
       "unit": "B",
-      "s": 300,
-      "dur": 1.0,
-      "x": 1140
-     },
-     {
-      "k": "t",
-      "y": 520,
+      "capAt": 0.25,
       "at": [
        "twenty",
-       0.5
+       -0.35
       ],
-      "text": "the reported price",
-      "s": 38,
-      "c": "sub",
-      "x": 1150
+      "dur": 1.0,
+      "sub": "the reported price",
+      "out": [
+       "grok",
+       -0.95
+      ]
      },
      {
-      "k": "zinto",
-      "y": 720,
+      "k": "zshot",
+      "src": "groq_head",
       "at": [
        "grok",
-       -0.3
+       -0.8
       ],
-      "items": [
-       {
-        "label": "a licence to its technology",
-        "at": [
-         "grok",
-         0.2
-        ]
-       },
-       {
-        "label": "and its chief executive",
-        "at": "hire"
-       }
-      ],
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "grok",
-         0.2
-        ]
-       ],
-       [
-        "whoosh1",
-        "hire"
-       ]
-      ],
-      "x": 0
+      "w": 1180,
+      "hl": [],
+      "cap": "Groq's own announcement, December 2025"
      }
-    ],
-    "seed": 108
+    ]
    },
    "start": 162.265,
    "dur": 9.595,
@@ -1509,25 +1114,17 @@
    ],
    "snd": [
     [
-     "paper",
-     162.265
-    ],
-    [
      "roll",
-     163.905,
-     164.905
+     163.855,
+     164.855
     ],
     [
      "land",
-     164.905
+     164.855
     ],
     [
-     "whoosh1",
-     168.475
-    ],
-    [
-     "whoosh1",
-     169.585
+     "paper",
+     167.175
     ]
    ]
   },
@@ -1535,37 +1132,42 @@
    "name": "doubts",
    "comp": "t",
    "props": {
+    "seed": 123,
     "els": [
      {
-      "k": "press",
-      "y": 250,
-      "w": 920,
-      "s": 42,
-      "lh": 66,
-      "items": [
-       {
-        "logo": "wsj",
-        "text": "people inside Nvidia have [[doubts]] about the OpenAI deal",
-        "at": "wsj"
-       }
+      "k": "zwords",
+      "top": "The Wall Street Journal reports, early 2026 \u00b7 paraphrased",
+      "text": "people inside Nvidia have [[doubts]] about the OpenAI deal",
+      "s": 72,
+      "w": 1300,
+      "at": [
+       "wsj",
+       -0.4
       ],
-      "x": 140
+      "textAt": [
+       "wsj",
+       1.5
+      ],
+      "out": [
+       "non",
+       -0.9
+      ]
      },
      {
-      "k": "bubble",
-      "y": 570,
-      "w": 800,
-      "s": 96,
-      "side": "right",
-      "photo": "jensen1_av",
-      "mh": 150,
-      "who": "JENSEN HUANG CALLS THE REPORT",
+      "k": "zwords",
+      "top": "Huang calls the report",
       "text": "\u201cnonsense\u201d",
-      "at": "non",
-      "x": 1010
+      "s": 190,
+      "at": [
+       "non",
+       -0.7
+      ],
+      "textAt": [
+       "non",
+       -0.2
+      ]
      }
-    ],
-    "seed": 109
+    ]
    },
    "start": 171.86,
    "dur": 9.94,
@@ -1580,83 +1182,50 @@
    "lines": [
     "p7_23"
    ],
-   "snd": [
-    [
-     "tick",
-     173.62
-    ],
-    [
-     "msg",
-     180.27
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "trillion",
    "comp": "t",
    "props": {
+    "seed": 124,
     "els": [
      {
-      "k": "avatar",
-      "y": 290,
-      "w": 440,
-      "at": "mar",
-      "photo": "jensen2_av",
+      "k": "zwho",
+      "photo": "jensen2",
+      "pos": "50% 20%",
+      "pw": 420,
+      "ph": 520,
       "name": "Jensen Huang",
       "role": "March 2026",
-      "size": 240,
-      "x": 110
+      "note": "photographed in April 2026",
+      "at": 0.3,
+      "roleAt": [
+       "mar",
+       -0.2
+      ],
+      "out": [
+       "tril",
+       -0.9
+      ]
      },
      {
-      "k": "zslips",
-      "y": 890,
-      "n": 13,
-      "at": [
-       "tril",
-       -0.6
-      ],
-      "sfx": [
-       [
-        "ticks",
-        [
-         "tril",
-         -0.6
-        ],
-        13,
-        0.14
-       ]
-      ],
-      "x": 640
-     },
-     {
-      "k": "num",
-      "y": 110,
-      "at": [
-       "tril",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "orders Nvidia expects for its two newest generations of chips",
+      "pre": "$",
       "to": 1,
       "unit": "T",
-      "s": 300,
-      "dur": 1.0,
-      "x": 640
-     },
-     {
-      "k": "t",
-      "y": 600,
+      "capAt": [
+       "tril",
+       -0.7
+      ],
       "at": [
        "tril",
-       0.6
+       -0.35
       ],
-      "text": "of orders expected, for its two newest generations of chips",
-      "s": 38,
-      "c": "sub",
-      "w": 460,
-      "x": 1340
+      "dur": 0.8
      }
-    ],
-    "seed": 110,
-    "src": "Source: Investing.com via Yahoo Finance, 17 March 2026."
+    ]
    },
    "start": 181.8,
    "dur": 9.74,
@@ -1673,22 +1242,16 @@
    "snd": [
     [
      "pop",
-     183.87
-    ],
-    [
-     "ticks",
-     186.26,
-     13,
-     0.14
+     182.1
     ],
     [
      "roll",
-     186.56,
-     187.56
+     186.51,
+     187.31
     ],
     [
      "land",
-     187.56
+     187.31
     ]
    ]
   },
@@ -1696,109 +1259,77 @@
    "name": "peak",
    "comp": "t",
    "props": {
+    "seed": 125,
     "els": [
      {
-      "k": "m",
-      "y": 160,
-      "at": 0.2,
-      "text": "NVIDIA'S MARKET VALUE \u00b7 AUTUMN 2026",
-      "s": 30,
-      "x": 220
+      "k": "zdate",
+      "text": "October [[6]] 2026",
+      "sub": "Nvidia closes at the highest price in its history",
+      "at": 0.15,
+      "subAt": 2.3,
+      "out": [
+       "worth",
+       -0.75
+      ]
      },
      {
-      "k": "chart",
-      "y": 260,
-      "w": 1000,
-      "h": 440,
-      "at": "oct",
-      "dur": 4.5,
-      "pts": [
-       [
-        0,
-        5.2
-       ],
-       [
-        1,
-        5.45
-       ],
-       [
-        2,
-        5.78
-       ],
-       [
-        3,
-        5.5
-       ],
-       [
-        4,
-        5.2
-       ],
-       [
-        5,
-        4.9
-       ],
-       [
-        6,
-        4.6
-       ]
+      "k": "znum",
+      "cap": "the company is worth about",
+      "pre": "$",
+      "to": 5.78,
+      "dec": 2,
+      "unit": "T",
+      "capAt": [
+       "worth",
+       -0.55
       ],
-      "min": 4,
-      "area": true,
-      "head": {
-       "unit": "T",
-       "dec": 2
-      },
-      "x": 220
-     },
-     {
-      "k": "t",
-      "y": 730,
-      "at": "worth",
-      "text": "6 October: a record",
-      "s": 38,
-      "c": "sub",
-      "x": 230
-     },
-     {
-      "k": "t",
-      "y": 330,
-      "at": "debt",
-      "text": "Investors grow nervous about the debt behind AI data centres",
-      "s": 40,
-      "c": "sub",
-      "w": 460,
-      "x": 1330
-     },
-     {
-      "k": "num",
-      "y": 540,
       "at": [
-       "fifth",
+       "worth",
+       -0.35
+      ],
+      "dur": 1.0,
+      "out": [
+       "slide",
+       -0.4
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "then it starts to slide",
+      "text": "investors grow nervous about the [[debt]] behind AI data centres",
+      "s": 72,
+      "w": 1300,
+      "at": [
+       "slide",
        -0.2
       ],
-      "to": 20,
-      "unit": "%",
-      "s": 190,
-      "pre": "\u2212",
-      "uc": "red",
-      "dur": 0.8,
-      "x": 1320
+      "textAt": [
+       "debt",
+       -0.9
+      ],
+      "out": [
+       "fifth",
+       -1.0
+      ]
      },
      {
-      "k": "t",
-      "y": 750,
+      "k": "znum",
+      "cap": "by early November, the stock has lost about",
+      "pre": "\u2212",
+      "to": 20,
+      "unit": "%",
+      "capAt": [
+       "fifth",
+       -0.8
+      ],
       "at": [
        "fifth",
-       0.5
+       -0.35
       ],
-      "text": "by early November",
-      "s": 36,
-      "c": "dim",
-      "x": 1330
+      "dur": 0.8,
+      "sub": "of its value"
      }
-    ],
-    "seed": 111,
-    "src": "The line between the points is an illustration. Figures: Motley Fool, 10 November 2026."
+    ]
    },
    "start": 191.54,
    "dur": 21.26,
@@ -1820,17 +1351,26 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     191.72
+     "ui",
+     191.69
     ],
     [
      "roll",
-     210.53,
-     211.33
+     198.07,
+     199.07
     ],
     [
      "land",
-     211.33
+     199.07
+    ],
+    [
+     "roll",
+     210.38,
+     211.18
+    ],
+    [
+     "land",
+     211.18
     ]
    ]
   },
@@ -1838,13 +1378,13 @@
    "name": "two",
    "comp": "t",
    "props": {
+    "seed": 126,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "pr_ceo",
-      "y": 140,
-      "w": 1400,
-      "x": 260,
+      "at": 0.15,
+      "w": 1500,
       "hl": [
        {
         "b": [
@@ -1853,32 +1393,28 @@
          255,
          24
         ],
-        "at": "before"
+        "at": 0.9
        }
       ],
       "crop": 212,
       "cap": "Nvidia press release, 12 November 2026",
-      "at": 0.1
+      "out": [
+       "two",
+       -1.0
+      ]
      },
      {
-      "k": "term",
-      "y": 620,
+      "k": "zwords",
+      "text": "Two things about how Nvidia is [[built]]",
+      "s": 96,
       "w": 1300,
-      "s": 40,
-      "minH": 200,
-      "at": "two",
-      "lines": [
-       {
-        "at": "two",
-        "prompt": "nvidia:~$",
-        "text": "two things about how Nvidia is built",
-        "typed": 1.4
-       }
+      "at": [
+       "two",
+       -0.8
       ],
-      "x": 310
+      "type": 1.5
      }
-    ],
-    "seed": 112
+    ]
    },
    "start": 212.8,
    "dur": 10.836,
@@ -1902,13 +1438,13 @@
     ],
     [
      "mark",
-     212.98
+     213.7
     ],
     [
      "type",
-     219.645,
-     1.4,
-     19
+     218.845,
+     1.5,
+     14
     ]
    ]
   }

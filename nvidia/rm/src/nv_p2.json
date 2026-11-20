@@ -7,7 +7,8 @@
    "props": {
     "q": "What do you do with one month of money left?",
     "n": 2,
-    "title": "Thirty Days"
+    "title": "Thirty Days",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,63 +21,31 @@
    "name": "nv1",
    "comp": "t",
    "props": {
+    "seed": 32,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "nv1_card",
-      "y": 90,
-      "w": 800,
-      "h": 600,
-      "x": 140,
-      "credit": "",
-      "cap": "The NV1, on a Diamond Edge 3D card",
-      "at": 0.1
-     },
-     {
-      "k": "t",
-      "y": 150,
-      "at": "nv1",
-      "text": "NV1",
-      "s": 250,
-      "wt": 900,
-      "st": 118,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 460,
-      "at": "y95",
-      "text": "1995",
-      "s": 72,
-      "c": "sub",
-      "wt": 700,
-      "x": 1050
-     },
-     {
-      "k": "shot",
-      "src": "s1_nv1",
-      "y": 790,
-      "w": 1500,
-      "x": 210,
-      "hl": [
-       {
-        "b": [
-         191,
-         0,
-         608,
-         30
-        ],
-        "at": "y95"
-       }
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The NV1, on a Diamond Edge 3D card \u00b7 Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "NV1",
+      "sub": "Nvidia's first chip, 1995 \u00b7 it tries to do everything at once",
+      "zoom": [
+       1.03,
+       1.12
       ],
-      "at": [
-       "y95",
+      "labAt": [
+       "nv1",
        -0.4
+      ],
+      "subAt": [
+       "y95",
+       -0.3
       ]
      }
     ],
-    "seed": 18,
-    "src": "Document: Nvidia's IPO prospectus, January 1999 (U.S. Securities and Exchange Commission)."
+    "flat": true
    },
    "start": 10.0,
    "dur": 8.369,
@@ -87,119 +56,62 @@
     "L_p2_01": 0.15,
     "E_p2_01": 7.869
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_01"
    ],
-   "snd": [
-    [
-     "paper",
-     10.0
-    ],
-    [
-     "paper",
-     13.3
-    ],
-    [
-     "mark",
-     14.0
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "quads",
    "comp": "t",
    "props": {
+    "seed": 33,
     "els": [
      {
-      "k": "mesh3d",
-      "y": 0,
+      "k": "zphoto",
+      "src": "nv1_die",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The NV1 chip itself \u00b7 Photo: FritzchensFritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "b": 0.42,
+      "vig": 0.85,
+      "zoom": [
+       1.05,
+       1.15
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 980,
+      "ls": 44,
+      "ss": 30,
+      "cap": "one fatal technical choice",
+      "at": [
+       "fatal",
+       -0.4
+      ],
       "items": [
        {
-        "kind": "sphere",
-        "wire": "four",
-        "quads": true,
-        "pos": [
-         -6.4,
-         0.8,
-         0
-        ],
-        "scale": 0.7
+        "label": "four-sided surfaces",
+        "sub": "the NV1",
+        "at": [
+         "four",
+         -0.3
+        ]
        },
        {
-        "kind": "sphere",
-        "wire": "tri",
-        "pos": [
-         6.4,
-         0.8,
-         0
-        ],
-        "scale": 0.7,
-        "c": "text"
+        "label": "triangles",
+        "sub": "everyone else",
+        "at": [
+         "tri",
+         -0.3
+        ]
        }
-      ],
-      "cx": true
-     },
-     {
-      "k": "t",
-      "y": 790,
-      "at": "four",
-      "text": "NV1",
-      "s": 48,
-      "w": 460,
-      "align": "center",
-      "x": 230
-     },
-     {
-      "k": "m",
-      "y": 856,
-      "at": [
-       "four",
-       0.2
-      ],
-      "text": "FOUR-SIDED SURFACES",
-      "s": 26,
-      "w": 460,
-      "align": "center",
-      "x": 230
-     },
-     {
-      "k": "t",
-      "y": 790,
-      "at": "tri",
-      "text": "Everyone else",
-      "s": 48,
-      "w": 460,
-      "align": "center",
-      "x": 1230
-     },
-     {
-      "k": "m",
-      "y": 856,
-      "at": [
-       "tri",
-       0.2
-      ],
-      "text": "TRIANGLES",
-      "s": 26,
-      "w": 460,
-      "align": "center",
-      "x": 1230
-     },
-     {
-      "k": "photo",
-      "src": "nv1_die",
-      "y": 300,
-      "w": 380,
-      "h": 380,
-      "x": 770,
-      "credit": "",
-      "cap": "The NV1 chip itself",
-      "capS": 24,
-      "at": 0.1
+      ]
      }
     ],
-    "seed": 19
+    "flat": true
    },
    "start": 18.369,
    "dur": 9.27,
@@ -210,14 +122,18 @@
     "L_p2_02": 0.0,
     "E_p2_02": 8.77
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_02"
    ],
    "snd": [
     [
-     "paper",
-     18.369
+     "tick",
+     22.969
+    ],
+    [
+     "tick",
+     25.909
     ]
    ]
   },
@@ -225,23 +141,13 @@
    "name": "d3d",
    "comp": "t",
    "props": {
+    "seed": 34,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_nv1",
-      "y": 90,
-      "w": 1560,
-      "x": 180,
+      "w": 1640,
       "hl": [
-       {
-        "b": [
-         20,
-         90,
-         717,
-         30
-        ],
-        "at": "ms"
-       },
        {
         "b": [
          909,
@@ -249,76 +155,28 @@
          125,
          30
         ],
-        "at": "d3d"
-       }
-      ],
-      "cap": "Nvidia's IPO prospectus, 1999 \u00b7 SEC",
-      "at": 0.1
-     },
-     {
-      "k": "logo",
-      "y": 480,
-      "name": "microsoft",
-      "h": 100,
-      "at": "ms",
-      "x": 180
-     },
-     {
-      "k": "shapes",
-      "y": 450,
-      "d": 250,
-      "gap": 260,
-      "s": 38,
-      "items": [
-       {
-        "pts": [
-         [
-          0.5,
-          0.04
-         ],
-         [
-          0.98,
-          0.96
-         ],
-         [
-          0.02,
-          0.96
-         ]
-        ],
-        "ok": true,
-        "label": "Triangles",
-        "note": "SUPPORTED",
-        "at": "tri"
+        "at": [
+         "d3d",
+         -0.2
+        ]
        },
        {
-        "pts": [
-         [
-          0.1,
-          0.12
-         ],
-         [
-          0.94,
-          0.04
-         ],
-         [
-          0.9,
-          0.94
-         ],
-         [
-          0.04,
-          0.84
-         ]
+        "b": [
+         20,
+         90,
+         717,
+         30
         ],
-        "ok": false,
-        "label": "Four-sided surfaces",
-        "note": "NOT SUPPORTED",
-        "at": "only"
+        "at": [
+         "only",
+         -0.4
+        ]
        }
       ],
-      "x": 820
+      "cap": "Nvidia's IPO prospectus, 1999",
+      "at": 0.3
      }
-    ],
-    "seed": 20
+    ]
    },
    "start": 27.639,
    "dur": 8.5,
@@ -341,23 +199,11 @@
     ],
     [
      "mark",
-     27.979
+     30.849
     ],
     [
      "mark",
-     31.049
-    ],
-    [
-     "pop",
-     27.979
-    ],
-    [
-     "pop",
-     32.529
-    ],
-    [
-     "pop",
-     34.309
+     33.909
     ]
    ]
   },
@@ -365,13 +211,12 @@
    "name": "world",
    "comp": "t",
    "props": {
+    "seed": 35,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_riva",
-      "y": 120,
-      "w": 1560,
-      "x": 180,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -380,35 +225,16 @@
          360,
          30
         ],
-        "at": "chip"
+        "at": [
+         "chip",
+         0.2
+        ]
        }
       ],
-      "cap": "The same prospectus",
-      "at": 0.1
-     },
-     {
-      "k": "t",
-      "y": 560,
-      "at": 0.2,
-      "text": "NV1",
-      "s": 270,
-      "wt": 900,
-      "st": 118,
-      "c": "sub",
-      "cx": true
-     },
-     {
-      "k": "bar",
-      "y": 716,
-      "w": 800,
-      "h": 10,
-      "at": "isnt",
-      "dur": 0.5,
-      "c": "red",
-      "x": 560
+      "cap": "Nvidia's IPO prospectus, 1999",
+      "at": 0.2
      }
-    ],
-    "seed": 21
+    ]
    },
    "start": 36.139,
    "dur": 4.88,
@@ -429,7 +255,7 @@
     ],
     [
      "mark",
-     37.889
+     38.089
     ]
    ]
   },
@@ -437,78 +263,32 @@
    "name": "sega",
    "comp": "t",
    "props": {
+    "seed": 36,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "dreamcast",
-      "y": 80,
-      "w": 700,
-      "h": 515,
-      "x": 140,
-      "credit": "",
-      "cap": "The Sega Dreamcast",
-      "at": [
-       "sega",
-       -0.5
-      ]
-     },
-     {
-      "k": "logo",
-      "y": 90,
-      "name": "sega",
-      "h": 96,
-      "at": "sega",
-      "x": 940
-     },
-     {
-      "k": "chain",
-      "y": 240,
-      "w": 870,
-      "s": 34,
-      "items": [
-       {
-        "k": "THE CONTRACT",
-        "text": "[[Nvidia]] builds the graphics chip",
-        "at": "contract",
-        "c": "green"
-       },
-       {
-        "k": "ABOUT A YEAR LATER",
-        "text": "Sega picks another supplier",
-        "at": "another",
-        "c": "red"
-       }
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Sega Dreamcast \u00b7 Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "The Sega Dreamcast",
+      "sub": "Nvidia has the contract for its graphics chip \u00b7 after about a year, Sega picks another supplier",
+      "zoom": [
+       1.02,
+       1.1
       ],
-      "x": 940
-     },
-     {
-      "k": "shot",
-      "src": "s1_riva",
-      "y": 715,
-      "w": 1400,
-      "x": 260,
-      "hl": [
-       {
-        "b": [
-         538,
-         66,
-         454,
-         30
-        ],
-        "at": [
-         "another",
-         0.9
-        ]
-       }
+      "b": 0.86,
+      "labAt": [
+       "contract",
+       0.6
       ],
-      "at": [
-       "another",
-       0.3
+      "subAt": [
+       "year",
+       -0.3
       ]
      }
     ],
-    "seed": 22,
-    "src": "Document: Nvidia's IPO prospectus, January 1999 (U.S. Securities and Exchange Commission)."
+    "flat": true
    },
    "start": 41.019,
    "dur": 10.44,
@@ -520,99 +300,53 @@
     "L_p2_05": -0.0,
     "E_p2_05": 9.84
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_05"
    ],
-   "snd": [
-    [
-     "paper",
-     43.979
-    ],
-    [
-     "pop",
-     44.729
-    ],
-    [
-     "tick",
-     42.839
-    ],
-    [
-     "tick",
-     49.789
-    ],
-    [
-     "paper",
-     49.789
-    ],
-    [
-     "mark",
-     50.689
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "irimajiri",
    "comp": "t",
    "props": {
+    "seed": 37,
     "els": [
      {
-      "k": "zlifeline",
-      "y": 440,
-      "go": [
+      "k": "zwho",
+      "photo": "p_irimajiri",
+      "pos": "50% 25%",
+      "pw": 440,
+      "ph": 520,
+      "name": "Shoichiro Irimajiri",
+      "role": "president of Sega",
+      "at": [
+       "pres",
+       -1.0
+      ],
+      "out": [
+       "five",
+       -0.95
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "Sega invests in Nvidia anyway",
+      "pre": "$",
+      "to": 5,
+      "unit": "M",
+      "at": [
        "five",
        -0.5
       ],
-      "back": "later",
-      "land": [
-       "fifteen",
-       -0.3
-      ],
-      "x0": 870,
-      "x1": 1330,
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "five",
-         -0.5
-        ]
-       ],
-       [
-        "whoosh1",
-        "later"
-       ],
-       [
-        "land",
-        [
-         "fifteen",
-         0.6
-        ]
-       ]
-      ],
-      "x": 0
-     },
-     {
-      "k": "avatar",
-      "y": 230,
-      "w": 560,
-      "at": "pres",
-      "name": "Shoichiro Irimajiri",
-      "role": "President of Sega",
-      "size": 250,
-      "photo": "p_irimajiri",
-      "x": 110
-     },
-     {
-      "k": "logo",
-      "y": 720,
-      "name": "sega",
-      "h": 84,
-      "at": "pres",
-      "x": 330
+      "dur": 0.8,
+      "sub": "and would later sell the stake for [[$15M]]",
+      "subAt": [
+       "later",
+       0.5
+      ]
      }
-    ],
-    "seed": 23
+    ]
    },
    "start": 51.459,
    "dur": 14.96,
@@ -633,24 +367,17 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     59.069
+     "pop",
+     53.959
     ],
     [
-     "whoosh1",
-     63.149
+     "roll",
+     59.069,
+     59.869
     ],
     [
      "land",
-     65.079
-    ],
-    [
-     "pop",
-     54.959
-    ],
-    [
-     "pop",
-     54.959
+     59.869
     ]
    ]
   },
@@ -658,83 +385,55 @@
    "name": "layoffs",
    "comp": "t",
    "props": {
+    "seed": 38,
     "els": [
      {
-      "k": "people",
-      "y": 210,
-      "n": 100,
-      "keep": 40,
-      "per": 20,
-      "d": 40,
-      "g": 16,
-      "at": "y96",
-      "killAt": "half",
-      "x": 330
+      "k": "zdate",
+      "text": "1996",
+      "s": 220,
+      "sub": "Huang lays off more than half the company",
+      "at": [
+       "y96",
+       -0.4
+      ],
+      "subAt": [
+       "half",
+       -0.3
+      ],
+      "out": [
+       "hundred",
+       -0.55
+      ]
      },
      {
-      "k": "num",
-      "y": 520,
-      "at": "hundred",
-      "to": 40,
-      "unit": "",
-      "s": 210,
-      "pre": "",
-      "dur": 1.6,
-      "from": 100,
-      "x": 330
-     },
-     {
-      "k": "t",
-      "y": 630,
+      "k": "zline",
+      "w": 760,
+      "ls": 150,
+      "ss": 32,
       "at": [
        "hundred",
-       0.2
+       -0.4
       ],
-      "text": "people",
-      "s": 56,
-      "c": "sub",
-      "x": 640
-     },
-     {
-      "k": "shot",
-      "src": "s1_deficit",
-      "y": 830,
-      "w": 1260,
-      "x": 330,
-      "hl": [
+      "items": [
        {
-        "b": [
-         6,
-         36,
-         298,
-         30
-        ],
+        "label": "100",
+        "sub": "people",
         "at": [
-         "bleed",
-         0.7
+         "hundred",
+         -0.25
         ]
        },
        {
-        "b": [
-         601,
-         36,
-         204,
-         30
-        ],
+        "label": "40",
+        "sub": "people",
         "at": [
-         "bleed",
-         1.2
+         "forty",
+         -0.25
         ]
        }
-      ],
-      "cap": "By 1998 the losses added up to $17.1 million (IPO prospectus)",
-      "at": [
-       "bleed",
-       0.1
       ]
      }
-    ],
-    "seed": 24
+    ]
    },
    "start": 66.419,
    "dur": 8.59,
@@ -753,35 +452,16 @@
    ],
    "snd": [
     [
-     "ticks",
-     68.569,
-     8,
-     0.1
+     "ui",
+     68.169
     ],
     [
-     "power",
-     70.629
+     "tick",
+     72.049
     ],
     [
-     "roll",
-     72.299,
-     73.899
-    ],
-    [
-     "land",
-     73.899
-    ],
-    [
-     "paper",
-     67.419
-    ],
-    [
-     "mark",
-     68.319
-    ],
-    [
-     "mark",
-     68.819
+     "tick",
+     73.449
     ]
    ]
   },
@@ -789,61 +469,25 @@
    "name": "nine",
    "comp": "t",
    "props": {
+    "seed": 39,
     "els": [
      {
-      "k": "hud",
-      "y": 180,
+      "k": "znum",
+      "cap": "Nvidia, 1997: cash left for about",
+      "text": "9 [[months]]",
+      "s": 240,
+      "capAt": 0.3,
       "at": [
        "nine",
-       -0.2
+       -0.4
       ],
-      "label": "NVIDIA \u00b7 1997 \u00b7 CASH LEFT",
-      "value": "9",
-      "unit": "MONTHS",
-      "s": 210,
-      "x": 300
-     },
-     {
-      "k": "bar",
-      "y": 560,
-      "w": 1320,
-      "h": 26,
-      "at": [
-       "nine",
-       -0.2
-      ],
-      "dur": 0.5,
-      "c": "text",
-      "x": 300
-     },
-     {
-      "k": "bar",
-      "y": 560,
-      "w": 440,
-      "h": 26,
-      "at": "third",
-      "dur": 0.6,
-      "x": 300
-     },
-     {
-      "k": "t",
-      "y": 610,
-      "at": "third",
-      "text": "one third of it",
-      "s": 40,
-      "c": "sub",
-      "x": 300
-     },
-     {
-      "k": "t",
-      "y": 610,
-      "at": "last",
-      "text": "\u2192 [[one last chip]]",
-      "s": 40,
-      "x": 590
+      "sub": "Huang puts roughly a third of it into one last chip",
+      "subAt": [
+       "third",
+       -0.3
+      ]
      }
-    ],
-    "seed": 25
+    ]
    },
    "start": 75.009,
    "dur": 8.718,
@@ -861,7 +505,7 @@
    "snd": [
     [
      "ui",
-     77.199
+     76.999
     ]
    ]
   },
@@ -869,76 +513,32 @@
    "name": "riva",
    "comp": "t",
    "props": {
+    "seed": 40,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "riva_card",
-      "y": 70,
-      "w": 760,
-      "h": 540,
-      "x": 120,
-      "credit": "",
-      "cap": "A RIVA 128 card (Diamond Viper V330)",
-      "at": 0.1
-     },
-     {
-      "k": "t",
-      "y": 90,
-      "at": "riva",
-      "text": "RIVA 128",
-      "s": 150,
-      "wt": 900,
-      "st": 112,
-      "x": 980
-     },
-     {
-      "k": "hud",
-      "y": 330,
-      "at": "month",
-      "label": "PAYROLL LEFT",
-      "value": "1",
-      "unit": "MONTH",
-      "s": 170,
-      "c": "red",
-      "x": 980
-     },
-     {
-      "k": "shot",
-      "src": "s1_riva",
-      "y": 760,
-      "w": 1400,
-      "x": 260,
-      "hl": [
-       {
-        "b": [
-         663,
-         96,
-         438,
-         30
-        ],
-        "at": [
-         "aug",
-         -0.2
-        ]
-       },
-       {
-        "b": [
-         726,
-         156,
-         172,
-         30
-        ],
-        "at": "aug"
-       }
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A RIVA 128 card (Diamond Viper V330) \u00b7 Photo: Timothy Borkowski \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "label": "RIVA 128",
+      "sub": "ships in August 1997 \u00b7 by then, one month of payroll is left",
+      "zoom": [
+       1.02,
+       1.1
       ],
-      "at": [
+      "b": 0.86,
+      "labAt": [
+       "riva",
+       -0.3
+      ],
+      "subAt": [
        "aug",
-       -0.5
+       -0.3
       ]
      }
     ],
-    "seed": 26,
-    "src": "Document: Nvidia's IPO prospectus, January 1999 (U.S. Securities and Exchange Commission)."
+    "flat": true
    },
    "start": 83.727,
    "dur": 9.837,
@@ -949,88 +549,36 @@
     "L_p2_10": 0.0,
     "E_p2_10": 9.237
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_10"
    ],
-   "snd": [
-    [
-     "paper",
-     83.727
-    ],
-    [
-     "ui",
-     91.217
-    ],
-    [
-     "paper",
-     85.847
-    ],
-    [
-     "mark",
-     86.447
-    ],
-    [
-     "mark",
-     86.647
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "million",
    "comp": "t",
    "props": {
+    "seed": 41,
     "els": [
      {
-      "k": "zcrates",
-      "y": 200,
-      "at": [
-       "mil",
-       -0.7
-      ],
-      "months": "four",
-      "sfx": [
-       [
-        "ticks",
-        [
-         "mil",
-         -0.7
-        ],
-        10,
-        0.1
-       ],
-       [
-        "paper",
-        "four"
-       ]
-      ],
-      "x": 380
-     },
-     {
-      "k": "num",
-      "y": 230,
-      "at": [
-       "mil",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "units sold: about",
       "to": 1,
       "unit": "M",
-      "s": 300,
-      "pre": "",
-      "dur": 0.9,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 540,
-      "at": "mil",
-      "text": "units",
-      "s": 50,
-      "c": "sub",
-      "x": 1052
+      "capAt": 0.15,
+      "at": [
+       "mil",
+       -0.4
+      ],
+      "dur": 0.5,
+      "sub": "in four months",
+      "subAt": [
+       "four",
+       -0.3
+      ]
      }
-    ],
-    "seed": 27
+    ]
    },
    "start": 93.564,
    "dur": 3.53,
@@ -1046,23 +594,13 @@
    ],
    "snd": [
     [
-     "ticks",
-     93.534,
-     10,
-     0.1
-    ],
-    [
-     "paper",
-     95.394
-    ],
-    [
      "roll",
-     93.934,
-     94.834
+     93.834,
+     94.334
     ],
     [
      "land",
-     94.834
+     94.334
     ]
    ]
   },
@@ -1070,45 +608,29 @@
    "name": "motto",
    "comp": "t",
    "props": {
+    "seed": 42,
     "els": [
      {
-      "k": "zyears",
-      "y": 600,
+      "k": "zwords",
+      "top": "the company survives \u00b7 for the next three decades Huang repeats one line",
+      "text": "\u201cOur company is [[thirty days]] from going out of business.\u201d",
+      "s": 84,
+      "w": 1320,
       "at": [
-       "decades",
+       "survives",
+       -0.2
+      ],
+      "textAt": [
+       "line",
        -0.3
       ],
-      "d": 5.0,
-      "s": 320,
-      "sfx": [
-       [
-        "ticks",
-        [
-         "decades",
-         -0.3
-        ],
-        14,
-        0.3
-       ]
-      ],
-      "from": 1997,
-      "to": 2025,
-      "x": 520
-     },
-     {
-      "k": "quote",
-      "text": "Our company is thirty days from going out of business.",
-      "who": "Jensen Huang",
-      "at": "line",
-      "x": 260,
-      "y": 170,
-      "w": 1400,
-      "s": 96,
-      "where": "Nvidia's unofficial motto",
-      "photo": "jensen2_av"
+      "by": "Jensen Huang",
+      "byAt": [
+       "line",
+       2.6
+      ]
      }
-    ],
-    "seed": 28
+    ]
    },
    "start": 97.094,
    "dur": 13.74,
@@ -1126,83 +648,28 @@
     "p2_12",
     "p2_13"
    ],
-   "snd": [
-    [
-     "ticks",
-     102.554,
-     14,
-     0.3
-    ],
-    [
-     "msg",
-     106.364
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "ipo",
    "comp": "t",
    "props": {
+    "seed": 43,
     "els": [
      {
-      "k": "shot",
-      "src": "s1_cover",
-      "y": 110,
-      "w": 1000,
-      "x": 120,
-      "hl": [
-       {
-        "b": [
-         503,
-         173,
-         250,
-         30
-        ],
-        "at": "public"
-       }
-      ],
-      "cap": "Nvidia's IPO prospectus \u00b7 U.S. Securities and Exchange Commission",
-      "at": 0.1
-     },
-     {
-      "k": "cal",
-      "y": 500,
-      "w": 520,
-      "at": 0,
-      "marks": {
-       "22": "jan"
-      },
-      "title": "January 1999",
-      "days": 31,
-      "first": 4,
-      "x": 120
-     },
-     {
-      "k": "hud",
-      "y": 600,
-      "at": "public",
-      "label": "LISTED ON THE NASDAQ AS",
-      "value": "NVDA",
-      "s": 130,
-      "x": 740
-     },
-     {
-      "k": "photo",
-      "src": "nasdaq",
-      "y": 110,
-      "w": 470,
-      "h": 730,
-      "x": 1280,
-      "credit": "",
-      "cap": "Nasdaq, Times Square",
-      "capS": 26,
+      "k": "zdate",
+      "text": "January [[22]] 1999",
+      "sub": "Nvidia goes public",
       "at": [
+       "jan",
+       -0.2
+      ],
+      "subAt": [
        "public",
-       -0.3
+       -0.4
       ]
      }
-    ],
-    "seed": 29
+    ]
    },
    "start": 110.834,
    "dur": 5.11,
@@ -1218,24 +685,8 @@
    ],
    "snd": [
     [
-     "paper",
-     110.834
-    ],
-    [
-     "mark",
-     114.344
-    ],
-    [
      "ui",
-     111.174
-    ],
-    [
-     "ui",
-     114.344
-    ],
-    [
-     "paper",
-     113.794
+     110.974
     ]
    ]
   },
@@ -1243,23 +694,35 @@
    "name": "gpu",
    "comp": "t",
    "props": {
+    "seed": 44,
     "els": [
      {
-      "k": "shot",
+      "k": "zphoto",
+      "src": "gf256",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A GeForce 256 card \u00b7 Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "GeForce 256",
+      "sub": "1999",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 0.86,
+      "labAt": [
+       "gf",
+       -0.3
+      ],
+      "out": [
+       "term",
+       0.5
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "pr_gf256",
-      "y": 70,
       "w": 1560,
-      "x": 180,
       "hl": [
-       {
-        "b": [
-         375,
-         13,
-         642,
-         45
-        ],
-        "at": "term"
-       },
        {
         "b": [
          156,
@@ -1267,54 +730,32 @@
          436,
          25
         ],
-        "at": "unit"
+        "at": [
+         "gpu",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         375,
+         13,
+         642,
+         45
+        ],
+        "at": [
+         "unit",
+         -0.2
+        ]
        }
       ],
-      "cap": "Nvidia press release, 31 August 1999 (nvidia.com, as archived)",
+      "cap": "Nvidia press release, 31 August 1999",
       "at": [
-       "gf",
-       -0.4
+       "term",
+       0.6
       ]
-     },
-     {
-      "k": "photo",
-      "src": "gf256",
-      "y": 440,
-      "w": 860,
-      "h": 500,
-      "x": 140,
-      "credit": "",
-      "cap": "A GeForce 256 card",
-      "at": [
-       "gf",
-       0.2
-      ]
-     },
-     {
-      "k": "zacronym",
-      "y": 450,
-      "at": "gpu",
-      "open": "unit",
-      "words": [
-       "Graphics",
-       "Processing",
-       "Unit"
-      ],
-      "s": 150,
-      "sfx": [
-       [
-        "pop",
-        "gpu"
-       ],
-       [
-        "whoosh1",
-        "unit"
-       ]
-      ],
-      "x": 1130
      }
     ],
-    "seed": 30
+    "flat": true
    },
    "start": 115.944,
    "dur": 10.66,
@@ -1326,34 +767,22 @@
     "L_p2_15": 0.0,
     "E_p2_15": 9.96
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_15"
    ],
    "snd": [
     [
      "paper",
-     116.884
+     120.454
     ],
     [
      "mark",
-     120.154
+     122.184
     ],
     [
      "mark",
-     124.174
-    ],
-    [
-     "paper",
-     117.534
-    ],
-    [
-     "pop",
-     122.384
-    ],
-    [
-     "whoosh1",
-     124.174
+     123.974
     ]
    ]
   },
@@ -1361,60 +790,47 @@
    "name": "xbox",
    "comp": "t",
    "props": {
+    "seed": 45,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "xbox",
-      "y": 130,
-      "w": 1000,
-      "h": 460,
-      "x": 130,
-      "credit": "",
-      "cap": "The first Xbox",
-      "bg": "#ffffff",
-      "at": 0.1
-     },
-     {
-      "k": "rail",
-      "y": 150,
-      "w": 620,
-      "s": 40,
-      "rh": 190,
-      "lw": 96,
-      "mh": 86,
-      "items": [
-       {
-        "logo": "microsoft",
-        "word": false,
-        "head": "Microsoft",
-        "sub": "its first console",
-        "at": 0.4
-       },
-       {
-        "logo": "nvidia",
-        "word": false,
-        "head": "picks [[Nvidia]]",
-        "sub": "for the graphics hardware",
-        "at": "picks"
-       }
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The first Xbox \u00b7 Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "The first Xbox",
+      "sub": "Microsoft picks Nvidia for its graphics hardware",
+      "zoom": [
+       1.02,
+       1.1
       ],
-      "x": 1200
-     },
-     {
-      "k": "num",
-      "y": 730,
-      "at": [
+      "labAt": [
+       "xbox",
+       -0.5
+      ],
+      "subAt": [
+       "xbox",
+       -0.1
+      ],
+      "out": [
        "two",
-       -0.3
-      ],
+       -0.85
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the deal comes with an advance of",
+      "pre": "$",
       "to": 200,
       "unit": "M",
-      "s": 250,
-      "dur": 1.2,
-      "x": 130
+      "at": [
+       "two",
+       -0.45
+      ],
+      "dur": 0.9
      }
     ],
-    "seed": 31
+    "flat": true
    },
    "start": 126.604,
    "dur": 9.28,
@@ -1425,31 +841,19 @@
     "L_p2_16": 0.0,
     "E_p2_16": 8.68
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_16"
    ],
    "snd": [
     [
-     "paper",
-     126.604
-    ],
-    [
-     "tick",
-     127.004
-    ],
-    [
-     "tick",
-     127.294
-    ],
-    [
      "roll",
-     132.614,
-     133.814
+     132.464,
+     133.364
     ],
     [
      "land",
-     133.814
+     133.364
     ]
    ]
   },
@@ -1457,54 +861,31 @@
    "name": "dfx",
    "comp": "t",
    "props": {
+    "seed": 46,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "voodoo",
-      "y": 270,
-      "w": 1260,
-      "h": 600,
-      "x": 330,
-      "credit": "",
-      "cap": "A 3dfx Voodoo 5 card",
-      "at": 0.1
-     },
-     {
-      "k": "zframe",
-      "y": 245,
-      "w": 1320,
-      "h": 710,
-      "at": "buy",
-      "d": 1.2,
-      "tab": "Nvidia \u00b7 December 2000",
-      "sfx": [
-       [
-        "whoosh1",
-        "buy"
-       ],
-       [
-        "land",
-        [
-         "buy",
-         1.2
-        ]
-       ]
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A 3dfx Voodoo 5 card \u00b7 Photo: Austriacus \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "3dfx",
+      "sub": "December 2000: Nvidia agrees to buy the assets of its old rival",
+      "zoom": [
+       1.02,
+       1.1
       ],
-      "x": 300
-     },
-     {
-      "k": "t",
-      "y": 30,
-      "at": "dfx",
-      "text": "3dfx",
-      "s": 120,
-      "wt": 900,
-      "st": 115,
-      "c": "sub",
-      "cx": true
+      "labAt": [
+       "dfx",
+       -0.7
+      ],
+      "subAt": [
+       "dfx",
+       -0.3
+      ]
      }
     ],
-    "seed": 32
+    "flat": true
    },
    "start": 135.884,
    "dur": 5.645,
@@ -1515,52 +896,44 @@
     "L_p2_17": 0.0,
     "E_p2_17": 5.145
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_17"
    ],
-   "snd": [
-    [
-     "paper",
-     135.884
-    ],
-    [
-     "whoosh1",
-     137.904
-    ],
-    [
-     "land",
-     139.104
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "enron",
    "comp": "t",
    "props": {
+    "seed": 47,
     "els": [
      {
-      "k": "swap",
-      "y": 260,
-      "w": 1500,
-      "n": 6,
-      "h": 176,
-      "title": "S&P 500",
-      "tag": "2001",
-      "at": "y01",
-      "join": {
-       "name": "Nvidia",
-       "logo": "nvidia",
-       "at": "joins"
-      },
-      "leave": {
-       "name": "Enron",
-       "at": "enron"
-      },
-      "x": 210
+      "k": "zlist",
+      "title": "the S&P 500, 2001",
+      "w": 1100,
+      "s": 68,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "Nvidia",
+        "note": "joins",
+        "at": [
+         "joins",
+         -0.2
+        ]
+       },
+       {
+        "text": "Enron",
+        "note": "is replaced",
+        "at": [
+         "enron",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 33
+    ]
    },
    "start": 141.529,
    "dur": 7.84,
@@ -1578,20 +951,12 @@
    ],
    "snd": [
     [
-     "ui",
-     141.829
+     "tick",
+     143.179
     ],
     [
-     "pop",
-     143.379
-    ],
-    [
-     "whoosh1",
-     147.279
-    ],
-    [
-     "land",
-     148.179
+     "tick",
+     147.079
     ]
    ]
   },
@@ -1599,39 +964,31 @@
    "name": "recap",
    "comp": "t",
    "props": {
+    "seed": 48,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "ps3",
-      "y": 110,
-      "w": 1200,
-      "h": 520,
-      "x": 360,
-      "credit": "",
-      "cap": "PlayStation 3",
-      "at": [
-       "sony",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "PlayStation 3 \u00b7 Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "PlayStation 3",
+      "sub": "2004: Sony brings Nvidia in for the graphics chip",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "ps",
+       -0.7
+      ],
+      "subAt": [
+       "ps",
        -0.3
       ]
-     },
-     {
-      "k": "logo",
-      "y": 786,
-      "name": "sony",
-      "h": 88,
-      "at": "sony",
-      "x": 330
-     },
-     {
-      "k": "t",
-      "y": 800,
-      "at": "ps",
-      "text": "[[2004]] \u00b7 Sony brings Nvidia in for the graphics chip",
-      "s": 50,
-      "x": 490
      }
     ],
-    "seed": 34
+    "flat": true
    },
    "start": 149.369,
    "dur": 6.3,
@@ -1641,75 +998,45 @@
     "L_p2_19": 0.0,
     "E_p2_19": 5.6
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p2_19"
    ],
-   "snd": [
-    [
-     "paper",
-     150.119
-    ],
-    [
-     "pop",
-     150.669
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "ati",
    "comp": "t",
    "props": {
+    "seed": 49,
     "els": [
      {
-      "k": "wafer",
-      "y": 190,
-      "size": 700,
-      "n": 70,
-      "at": -3,
-      "killAt": "two",
-      "keep": [
-       0,
-       1
-      ],
-      "x": 200
-     },
-     {
-      "k": "num",
-      "y": 280,
-      "at": [
-       "two",
-       -0.1
-      ],
-      "to": 2,
-      "unit": "",
-      "s": 280,
-      "pre": "",
-      "dur": 1.1,
-      "from": 70,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 620,
-      "at": "nv",
-      "text": "[[Nvidia]]",
-      "s": 90,
-      "wt": 800,
-      "x": 1050
-     },
-     {
-      "k": "t",
-      "y": 740,
-      "at": "ati",
-      "text": "ATI",
-      "s": 90,
-      "wt": 800,
-      "x": 1050
+      "k": "zline",
+      "w": 820,
+      "ls": 120,
+      "ss": 30,
+      "cap": "of about seventy startups, two are left standing",
+      "at": 0.25,
+      "items": [
+       {
+        "label": "Nvidia",
+        "sub": "",
+        "at": [
+         "nv",
+         -0.25
+        ]
+       },
+       {
+        "label": "ATI",
+        "sub": "",
+        "at": [
+         "ati",
+         -0.25
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 35,
-    "src": "Each square is one graphics-chip startup of the 1990s."
+    ]
    },
    "start": 155.669,
    "dur": 8.69,
@@ -1727,17 +1054,12 @@
    ],
    "snd": [
     [
-     "power",
-     159.289
+     "tick",
+     160.799
     ],
     [
-     "roll",
-     159.189,
-     160.289
-    ],
-    [
-     "land",
-     160.289
+     "tick",
+     162.519
     ]
    ]
   },
@@ -1745,36 +1067,23 @@
    "name": "bigger",
    "comp": "t",
    "props": {
+    "seed": 50,
     "els": [
      {
-      "k": "term",
-      "y": 330,
-      "w": 1300,
-      "s": 40,
-      "minH": 330,
-      "at": 0,
-      "lines": [
-       {
-        "at": "won",
-        "prompt": "nvidia:~$",
-        "text": "graphics war: won",
-        "typed": 0.7
-       },
-       {
-        "at": [
-         "bigger",
-         -0.6
-        ],
-        "prompt": "nvidia:~$",
-        "text": "what else can a GPU do?",
-        "typed": 1.2,
-        "gap": 22
-       }
+      "k": "zwords",
+      "top": "the graphics war: won",
+      "text": "What else can a GPU do?",
+      "s": 96,
+      "at": [
+       "won",
+       -0.3
       ],
-      "x": 310
+      "textAt": [
+       "bigger",
+       -0.4
+      ]
      }
-    ],
-    "seed": 36
+    ]
    },
    "start": 164.359,
    "dur": 6.233,
@@ -1788,20 +1097,7 @@
    "lines": [
     "p2_21"
    ],
-   "snd": [
-    [
-     "type",
-     165.269,
-     0.7,
-     9
-    ],
-    [
-     "type",
-     167.699,
-     1.2,
-     12
-    ]
-   ]
+   "snd": []
   }
  ],
  "lines": [

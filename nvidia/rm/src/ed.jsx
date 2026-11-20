@@ -31,7 +31,7 @@ const ZPhoto = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) re
     {e.year && <div style={{position: 'absolute', left: 110, top: 84, ...fin(t, A(c, e.yearAt, at + .4), .6)}}><Tx s={150} w={TH.numW} c={'rgba(255,255,255,.82)'} f={TH.numFont} lh={1} style={{textShadow: '0 6px 50px rgba(0,0,0,.55)'}}>{e.year}</Tx></div>}
     {e.label && <div style={{position: 'absolute', left: e.lx ?? 120, bottom: e.ly ?? 104}}>
       <Dash t={t} at={la}/>{e.over && <div style={fin(t, la, .5)}><Tx s={30} c={'rgba(255,255,255,.8)'} style={{marginBottom: 8, textShadow: '0 2px 16px rgba(0,0,0,.8)'}}>{e.over}</Tx></div>}<div style={up_(t, la + .05)}><Tx s={e.ls ?? 60} w={e.lw ?? TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.7)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
-      {e.sub && <div style={up_(t, la + .2)}><Tx s={28} c={'rgba(255,255,255,.78)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
+      {e.sub && <div style={up_(t, A(c, e.subAt, la + .2))}><Tx s={28} c={'rgba(255,255,255,.78)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
     {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20, ...fin(t, at + .6, .6)}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.credit}</Tx></div>}
   </AbsoluteFill>; };
 
@@ -42,13 +42,13 @@ const ZDate = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return nu
     {e.sub && <div style={fin(t, A(c, e.subAt, at + .55), .5)}><Tx s={34} c={TH.sub} style={{marginTop: 26, whiteSpace: 'pre'}}>{rich(e.sub)}</Tx></div>}</Col>; };
 
 // a number alone: what it is in a small line above, the figure, a small line under it; optionally one plain bar or a row of segments
-const ZNum = ({t, c, e}) => { const at = A(c, e.at, .3); if (t < at) return null; const s = e.s ?? 290; const land = at + (e.dur ?? 1.2); let body;
+const ZNum = ({t, c, e}) => { const at = A(c, e.at, .3); if (t < Math.min(at, A(c, e.capAt, at))) return null; const s = e.s ?? 290; const land = at + (e.dur ?? 1.2); let body;
   if (e.to != null) { const v = lerp(e.from || 0, e.to, eo(seg(t, at, land))); const txt = e.dec ? v.toFixed(e.dec) : Math.round(v).toLocaleString('en-US'); body = <>{e.pre ?? ''}{txt}<span style={{color: TH.accent}}>{e.unit ?? ''}</span></>; }
   else body = rich(e.text);
   const bar = e.bar, sg = e.segs; const bw = (bar && bar.w) || (sg && sg.w) || 980; const bk = bar ? eo(seg(t, A(c, bar.at, land), A(c, bar.at, land) + (bar.d || 1.1))) : 0;
   return <Col dy={e.dy ?? -14}>
-    {e.cap && <div style={fin(t, at - .05, .5)}><Tx s={36} c={TH.sub} style={{marginBottom: 6, whiteSpace: 'pre'}}>{rich(e.cap)}</Tx></div>}
-    <div style={{...fin(t, at, .3), transform: `scale(${t >= land ? lerp(1.025, 1, eo5(seg(t, land, land + .4))) : 1})`}}><Tx s={s} w={TH.numW} f={TH.numFont} lh={1.08} ls={s * (TH.numTrack ?? -.02)} style={{whiteSpace: 'nowrap', textShadow: '0 10px 60px rgba(0,0,0,.55)'}}>{body}</Tx></div>
+    {e.cap && <div style={fin(t, A(c, e.capAt, at - .05), .5)}><Tx s={36} c={TH.sub} style={{marginBottom: 6, whiteSpace: 'pre'}}>{rich(e.cap)}</Tx></div>}
+    <div style={{opacity: t < at ? 0 : seg(t, at, at + .3), transform: `scale(${t >= land ? lerp(1.025, 1, eo5(seg(t, land, land + .4))) : 1})`}}><Tx s={s} w={TH.numW} f={TH.numFont} lh={1.08} ls={s * (TH.numTrack ?? -.02)} style={{whiteSpace: 'nowrap', textShadow: '0 10px 60px rgba(0,0,0,.55)'}}>{body}</Tx></div>
     {e.sub && <div style={up_(t, A(c, e.subAt, at + .7), .5, 10)}><Tx s={38} c={TH.sub} style={{marginTop: 14, whiteSpace: 'pre', textAlign: 'center'}}>{rich(e.sub)}</Tx></div>}
     {bar && <div style={{width: bw, marginTop: 56, ...fin(t, A(c, bar.show, at + .4), .5)}}>
       <div style={{width: bw, height: 18, borderRadius: 9, background: 'rgba(255,255,255,.1)', overflow: 'hidden'}}><div style={{width: bw * (bar.frac ?? 1) * bk, height: 18, borderRadius: 9, background: bar.c || TH.accent}}/></div>
@@ -78,7 +78,7 @@ const ZWho = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null
     <div style={{maxWidth: e.tw ?? 900}}>
       {e.top && <div style={fin(t, na - .1, .5)}><Tx s={30} c={TH.dim} style={{marginBottom: 22}}>{e.top}</Tx></div>}
       <Dash t={t} at={na}/><div style={up_(t, na + .05)}><Tx s={e.s ?? 78} w={TH.labW} lh={1.1} style={{whiteSpace: 'pre'}}>{e.name}</Tx></div>
-      {e.role && <div style={up_(t, na + .2)}><Tx s={32} c={TH.sub} style={{marginTop: 14, whiteSpace: 'pre'}}>{rich(e.role)}</Tx></div>}
+      {e.role && <div style={up_(t, A(c, e.roleAt, na + .2))}><Tx s={32} c={TH.sub} style={{marginTop: 14, whiteSpace: 'pre'}}>{rich(e.role)}</Tx></div>}
       {e.quote && <div style={up_(t, A(c, e.quoteAt, na + .8))}><Tx s={e.qs ?? 50} lh={1.3} style={{marginTop: 44, maxWidth: e.tw ?? 900}}>{rich(e.quote)}</Tx></div>}
     </div></AbsoluteFill>; };
 
@@ -86,22 +86,22 @@ const ZWho = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null
 const ZLine = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const w = e.w || 1240, n = e.items.length; const st = n > 1 ? w / (n - 1) : 0; const x0 = (1920 - w) / 2, y = e.y ?? 560; const last = Math.max(...e.items.map(i => A(c, i.at, at)));
   const kl = eo(seg(t, at, Math.max(at + .8, last + .3)));
   return <AbsoluteFill>
-    {e.cap && <div style={{position: 'absolute', left: 0, top: y - 250, width: 1920, textAlign: 'center', ...fin(t, at, .5)}}><Tx s={36} c={TH.sub}>{rich(e.cap)}</Tx></div>}
+    {e.cap && <div style={{position: 'absolute', left: 0, top: y - 190 - (e.ls ?? 50) * 1.2, width: 1920, textAlign: 'center', ...fin(t, at, .5)}}><Tx s={36} c={TH.sub}>{rich(e.cap)}</Tx></div>}
     <div style={{position: 'absolute', left: x0, top: y - 1.5, width: w * kl, height: 3, background: 'rgba(255,255,255,.22)', borderRadius: 2}}/>
     {e.items.map((it, i) => { const a = A(c, it.at, at + i * .4); const k = eo5(seg(t, a, a + .45)); const bad = it.badAt != null && t >= A(c, it.badAt); const col = bad ? TH.red : TH.text; const x = x0 + i * st;
       return <React.Fragment key={i}>
         <div style={{position: 'absolute', left: x - 11, top: y - 11, width: 22, height: 22, borderRadius: 11, background: col, transform: `scale(${k})`, boxShadow: '0 0 0 7px rgba(10,10,11,1)'}}/>
-        <div style={{position: 'absolute', left: x - 240, top: y - 118, width: 480, textAlign: 'center', ...up_(t, a, .45, 10)}}><Tx s={50} w={TH.headW} c={TH.text} f={TH.numFont}>{it.label}</Tx></div>
-        <div style={{position: 'absolute', left: x - 240, top: y + 40, width: 480, textAlign: 'center', ...fin(t, a + .15, .4)}}><Tx s={27} c={TH.sub}>{it.sub}</Tx>
+        <div style={{position: 'absolute', left: x - 240, top: y - 58 - (e.ls ?? 50) * 1.2, width: 480, textAlign: 'center', ...up_(t, a, .45, 10)}}><Tx s={e.ls ?? 50} w={TH.headW} c={TH.text} f={TH.numFont} lh={1.1}>{it.label}</Tx></div>
+        <div style={{position: 'absolute', left: x - 240, top: y + 40, width: 480, textAlign: 'center', ...fin(t, a + .15, .4)}}><Tx s={e.ss ?? 27} c={TH.sub}>{it.sub}</Tx>
           {it.bad && <div style={fin(t, A(c, it.badAt), .3)}><Tx s={27} w={700} c={TH.red} style={{marginTop: 8}}>{it.bad}</Tx></div>}</div></React.Fragment>; })}
     {e.foot && <div style={{position: 'absolute', left: 0, top: y + 190, width: 1920, textAlign: 'center', ...up_(t, A(c, e.footAt, last + .6))}}><Tx s={46} c={TH.text}>{rich(e.foot)}</Tx></div>}
   </AbsoluteFill>; };
 
 // a sentence in type: a short verified quote with who said it, or a plain statement (a paraphrase says so in its small line)
-const ZWords = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const typed = e.type ? Math.floor(clamp((t - at) / (e.type === true ? 2.2 : e.type)) * plainLen(e.text)) : null;
-  return <Col dy={e.dy ?? -8}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={TH.dim} style={{marginBottom: 30}}>{e.top}</Tx></div>}
-    <div style={{maxWidth: e.w ?? 1360, textAlign: 'center', ...(e.type ? {} : up_(t, at + .05, .6))}}><Tx s={e.s ?? 74} w={e.wt ?? TH.labW} lh={1.22}>{typed != null ? richN(e.text, typed) : rich(e.text)}</Tx></div>
-    {e.by && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 40, ...fin(t, A(c, e.byAt, at + (e.type ? 2.3 : .7)), .5)}}><div style={{width: 40, height: 3, background: TH.accent, borderRadius: 2}}/><Tx s={30} c={TH.sub}>{e.by}</Tx></div>}</Col>; };
+const ZWords = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const ta = A(c, e.typeAt, at); const typed = e.type ? Math.floor(clamp((t - ta) / (e.type === true ? 2.2 : e.type)) * plainLen(e.text)) : null;
+  return <AbsoluteFill>{e.veil && <AbsoluteFill style={{background: `rgba(6,6,7,${e.veil * seg(t, at, at + .5)})`}}/>}<Col dy={e.dy ?? -8}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={e.veil ? TH.sub : TH.dim} style={{marginBottom: 30}}>{e.top}</Tx></div>}
+    <div style={{maxWidth: e.w ?? 1360, textAlign: 'center', ...(e.type ? {} : up_(t, A(c, e.textAt, at + .05), .6))}}><Tx s={e.s ?? 74} w={e.wt ?? TH.labW} lh={1.22}>{typed != null ? richN(e.text, typed) : rich(e.text)}</Tx></div>
+    {e.by && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 40, ...fin(t, A(c, e.byAt, (e.type ? ta + 2.3 : at + .7)), .5)}}><div style={{width: 40, height: 3, background: TH.accent, borderRadius: 2}}/><Tx s={30} c={TH.sub}>{e.by}</Tx></div>}</Col></AbsoluteFill>; };
 
 // a short quiet list on one card (a list in the company's own app, not a diagram): rows arrive on their words; the row being spoken is lit
 const ZList = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const w = e.w ?? 760; const k = eo5(seg(t, at, at + .5)); const rows = e.items;
@@ -115,7 +115,21 @@ const ZList = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
           <Tx s={e.s ?? 44} w={i === cur ? TH.headW : 400} c={on ? TH.text : TH.sub} style={{flex: 1}}>{r.text}</Tx>{r.note && <Tx s={26} c={TH.dim}>{r.note}</Tx>}</div>; })}
     </div></AbsoluteFill></AbsoluteFill>; };
 
-export const ED = {zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+// two or three people side by side: round photographs (supplied by the channel owner), names, one quiet line each; someone without a photograph is a name alone
+const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const sz = e.size ?? 300;
+  return <AbsoluteFill style={{display: 'flex', flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'center', gap: e.gap ?? 150, paddingTop: e.top ?? (540 - sz * .5 - 90)}}>
+    {e.items.map((p, i) => { const a = A(c, p.at, at + i * .5); const k = eo5(seg(t, a, a + .55));
+      return <div key={i} style={{width: sz + 160, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: t < a ? 0 : clamp(k * 1.4), transform: `translateY(${(1 - k) * 18}px)`}}>
+        {p.photo ? <div style={{width: sz, height: sz, borderRadius: '50%', overflow: 'hidden', boxShadow: '0 40px 100px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.1)'}}><Img src={staticFile(`a/photos/${p.photo}.jpg`)} style={{width: sz, height: sz, objectFit: 'cover', objectPosition: p.pos || '50% 25%'}}/></div>
+          : <div style={{width: sz, height: sz, display: 'flex', alignItems: 'flex-end', justifyContent: 'center'}}><div style={{width: 56, height: 4, background: TH.accent, borderRadius: 2, marginBottom: 6}}/></div>}
+        <Tx s={e.s ?? 50} w={TH.labW} style={{marginTop: 34, textAlign: 'center', whiteSpace: 'pre'}}>{p.name}</Tx>
+        {p.role && <Tx s={27} c={TH.sub} style={{marginTop: 10, textAlign: 'center', whiteSpace: 'pre'}}>{rich(p.role)}</Tx>}</div>; })}
+  </AbsoluteFill>; };
+
+// a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
+const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
+
+export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;

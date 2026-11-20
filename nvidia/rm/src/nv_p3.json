@@ -7,7 +7,8 @@
    "props": {
     "q": "Why build a supercomputer nobody asked for?",
     "n": 3,
-    "title": "The Bet Nobody Wanted"
+    "title": "The Bet Nobody Wanted",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,28 +21,29 @@
    "name": "frame",
    "comp": "t",
    "props": {
+    "seed": 51,
     "els": [
      {
-      "k": "grid",
-      "y": 230,
-      "cols": 34,
-      "rows": 19,
-      "cell": 30,
-      "mode": "all",
-      "at": "millions",
-      "x": 440
-     },
-     {
-      "k": "t",
-      "y": 850,
-      "at": "same",
-      "text": "millions of pixels, [[all at the same time]]",
-      "s": 46,
-      "c": "sub",
-      "x": 440
+      "k": "znum",
+      "cap": "one frame of this video, 1920 \u00d7 1080",
+      "to": 2073600,
+      "s": 230,
+      "capAt": [
+       "frame",
+       -0.5
+      ],
+      "at": [
+       "frame",
+       -0.2
+      ],
+      "dur": 2.4,
+      "sub": "pixels \u00b7 a graphics chip works them out [[at the same time]]",
+      "subAt": [
+       "same",
+       -0.4
+      ]
      }
-    ],
-    "seed": 37
+    ]
    },
    "start": 10.0,
    "dur": 8.415,
@@ -59,8 +61,13 @@
    ],
    "snd": [
     [
-     "ui",
-     15.48
+     "roll",
+     12.6,
+     15.0
+    ],
+    [
+     "land",
+     15.0
     ]
    ]
   },
@@ -68,77 +75,28 @@
    "name": "chef",
    "comp": "t",
    "props": {
+    "seed": 52,
     "els": [
      {
-      "k": "t",
-      "y": 200,
-      "at": "cpu",
+      "k": "znum",
       "text": "CPU",
-      "s": 230,
-      "wt": 900,
-      "st": 115,
-      "x": 200
-     },
-     {
-      "k": "tickets",
-      "y": 560,
-      "w": 1520,
-      "at": "chef",
-      "th": 150,
-      "s": 30,
-      "tw": 250,
-      "items": [
-       {
-        "no": "ORDER 01",
-        "t": "done",
-        "at": "any"
-       },
-       {
-        "no": "ORDER 02",
-        "t": "cooking\u2026",
-        "at": [
-         "any",
-         0.5
-        ]
-       },
-       {
-        "no": "ORDER 03",
-        "t": "waiting",
-        "at": [
-         "dish",
-         0
-        ]
-       },
-       {
-        "no": "ORDER 04",
-        "t": "waiting",
-        "at": [
-         "dish",
-         0.25
-        ]
-       },
-       {
-        "no": "ORDER 05",
-        "t": "waiting",
-        "at": [
-         "dish",
-         0.5
-        ]
-       }
+      "s": 280,
+      "cap": "one brilliant chef",
+      "capAt": [
+       "chef",
+       -0.2
       ],
-      "x": 200
-     },
-     {
-      "k": "t",
-      "y": 850,
-      "at": "dish",
-      "text": "one dish at a time",
-      "s": 44,
-      "c": "sub",
-      "x": 210
+      "at": [
+       "cpu",
+       -0.3
+      ],
+      "sub": "[[one dish]] at a time",
+      "subAt": [
+       "dish",
+       -0.3
+      ]
      }
-    ],
-    "seed": 38
+    ]
    },
    "start": 18.415,
    "dur": 7.75,
@@ -156,24 +114,8 @@
    ],
    "snd": [
     [
-     "paper",
-     22.915
-    ],
-    [
-     "paper",
-     23.415
-    ],
-    [
-     "paper",
-     24.005
-    ],
-    [
-     "paper",
-     24.255
-    ],
-    [
-     "paper",
-     24.505
+     "ui",
+     19.475
     ]
    ]
   },
@@ -181,58 +123,25 @@
    "name": "cooks",
    "comp": "t",
    "props": {
+    "seed": 53,
     "els": [
      {
-      "k": "t",
-      "y": 150,
-      "at": "gpu",
+      "k": "znum",
       "text": "[[GPU]]",
-      "s": 200,
-      "wt": 900,
-      "st": 115,
-      "x": 200
-     },
-     {
-      "k": "grid",
-      "y": 470,
-      "cols": 42,
-      "rows": 9,
-      "cell": 36,
-      "round": true,
-      "mode": "one",
-      "speed": 40,
-      "at": "cooks",
-      "out": [
-       "once",
-       -0.1
+      "s": 280,
+      "cap": "a kitchen with thousands of line cooks",
+      "capAt": [
+       "cooks",
+       -0.3
       ],
-      "x": 200
-     },
-     {
-      "k": "grid",
-      "y": 470,
-      "cols": 42,
-      "rows": 9,
-      "cell": 36,
-      "round": true,
-      "mode": "all",
-      "at": [
-       "once",
-       -0.1
-      ],
-      "x": 200
-     },
-     {
-      "k": "t",
-      "y": 850,
-      "at": "once",
-      "text": "each one flips a burger. [[All at once.]]",
-      "s": 44,
-      "c": "sub",
-      "x": 210
+      "at": 0.1,
+      "sub": "each one flips a burger \u00b7 [[all at once]]",
+      "subAt": [
+       "flip",
+       -0.3
+      ]
      }
-    ],
-    "seed": 39
+    ]
    },
    "start": 26.165,
    "dur": 8.44,
@@ -250,14 +159,8 @@
    ],
    "snd": [
     [
-     "ticks",
-     27.975,
-     8,
-     0.14
-    ],
-    [
      "ui",
-     31.805
+     26.265
     ]
    ]
   },
@@ -265,57 +168,31 @@
    "name": "science",
    "comp": "t",
    "props": {
+    "seed": 54,
     "els": [
      {
-      "k": "m",
-      "y": 190,
-      "at": 0.2,
-      "text": "A FRAME OF A VIDEO GAME",
-      "s": 30,
-      "x": 160
-     },
-     {
-      "k": "grid",
-      "y": 250,
-      "cols": 20,
-      "rows": 11,
-      "cell": 34,
-      "mode": "all",
-      "at": 0.2,
-      "x": 160
-     },
-     {
-      "k": "photo",
+      "k": "zphoto",
       "src": "summit",
-      "y": 150,
-      "w": 700,
-      "h": 560,
-      "x": 1040,
-      "credit": "",
-      "cap": "Summit, a supercomputer built on Nvidia chips \u00b7 Oak Ridge",
-      "at": "hard"
-     },
-     {
-      "k": "t",
-      "y": 380,
-      "at": "burgers",
-      "text": "=",
-      "s": 120,
-      "c": "green",
-      "wt": 800,
-      "x": 890
-     },
-     {
-      "k": "t",
-      "y": 860,
-      "at": "burgers",
-      "text": "the same kind of work: many small sums, all at once",
-      "s": 44,
-      "c": "sub",
-      "cx": true
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Summit, Oak Ridge National Laboratory \u00b7 Photo: Carlos Jones / ORNL \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "label": "Many small sums, all at once",
+      "sub": "pictured: Summit, a later supercomputer built on Nvidia chips \u00b7 Oak Ridge National Laboratory",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "hard",
+       -0.3
+      ],
+      "subAt": [
+       "burgers",
+       -0.4
+      ]
      }
     ],
-    "seed": 40
+    "flat": true
    },
    "start": 34.605,
    "dur": 7.65,
@@ -326,71 +203,31 @@
     "L_p3_04": -0.0,
     "E_p3_04": 7.05
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p3_04"
    ],
-   "snd": [
-    [
-     "ui",
-     34.805
-    ],
-    [
-     "paper",
-     37.315
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "impossible",
    "comp": "t",
    "props": {
+    "seed": 55,
     "els": [
      {
-      "k": "zlanes",
-      "y": 170,
-      "w": 740,
-      "at": "trouble",
-      "block": "any",
-      "ok": "graphics",
-      "no": "anything else",
-      "sfx": [
-       [
-        "whoosh1",
-        "trouble"
-       ],
-       [
-        "thud",
-        "any"
-       ],
-       [
-        "thud",
-        [
-         "any",
-         0.18
-        ]
-       ],
-       [
-        "thud",
-        [
-         "any",
-         0.36
-        ]
-       ]
-      ],
-      "x": 590
-     },
-     {
-      "k": "t",
-      "y": 800,
-      "at": "imp",
-      "text": "close to [[impossible]]",
-      "s": 68,
-      "wt": 750,
-      "x": 590
+      "k": "zwords",
+      "top": "the trouble",
+      "text": "Getting a graphics card to do anything except graphics is close to [[impossible]]",
+      "s": 70,
+      "w": 1300,
+      "at": 0.25,
+      "textAt": [
+       "any",
+       -0.9
+      ]
      }
-    ],
-    "seed": 41
+    ]
    },
    "start": 42.255,
    "dur": 6.18,
@@ -405,68 +242,31 @@
    "lines": [
     "p3_05"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     42.285
-    ],
-    [
-     "thud",
-     44.585
-    ],
-    [
-     "thud",
-     44.765
-    ],
-    [
-     "thud",
-     44.945
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "cuda",
    "comp": "t",
    "props": {
+    "seed": 56,
     "els": [
      {
-      "k": "t",
-      "y": 200,
-      "at": "y06",
-      "text": "[[2006]]",
-      "s": 110,
-      "wt": 800,
-      "x": 150
-     },
-     {
-      "k": "zdots",
-      "y": 420,
+      "k": "zdate",
+      "text": "2006",
+      "s": 220,
       "at": [
-       "cuda",
-       -0.3
+       "y06",
+       -0.2
       ],
-      "word": "CUDA",
-      "size": 34,
-      "gap": 10,
-      "sfx": [
-       [
-        "ticks",
-        [
-         "cuda",
-         -0.3
-        ],
-        10,
-        0.08
-       ]
-      ],
-      "x": 150
+      "out": [
+       "soft",
+       -0.45
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "nv_tl_2006",
-      "y": 170,
-      "w": 480,
-      "x": 1300,
+      "w": 640,
       "hl": [
        {
         "b": [
@@ -475,17 +275,19 @@
          112,
          50
         ],
-        "at": "cuda"
+        "at": [
+         "cuda",
+         -0.1
+        ]
        }
       ],
+      "cap": "Nvidia's own history page",
       "at": [
        "soft",
-       -0.2
+       -0.3
       ]
      }
-    ],
-    "seed": 42,
-    "src": "Right: Nvidia's own history page."
+    ]
    },
    "start": 48.435,
    "dur": 5.065,
@@ -502,18 +304,16 @@
    ],
    "snd": [
     [
-     "ticks",
-     51.865,
-     10,
-     0.08
+     "ui",
+     48.555
     ],
     [
      "paper",
-     50.355
+     50.255
     ],
     [
      "mark",
-     52.165
+     52.065
     ]
    ]
   },
@@ -521,13 +321,12 @@
    "name": "lets",
    "comp": "t",
    "props": {
+    "seed": 57,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "nv_cuda_page",
-      "y": 250,
-      "w": 1040,
-      "x": 120,
+      "w": 1500,
       "hl": [
        {
         "b": [
@@ -536,7 +335,10 @@
          555,
          106
         ],
-        "at": "lets"
+        "at": [
+         "lets",
+         0.2
+        ]
        },
        {
         "b": [
@@ -545,7 +347,10 @@
          335,
          48
         ],
-        "at": "gp"
+        "at": [
+         "gp",
+         -0.2
+        ]
        },
        {
         "b": [
@@ -556,63 +361,34 @@
         ],
         "at": [
          "gp",
-         0.28
+         0.08
         ]
        }
       ],
       "cap": "developer.nvidia.com: Nvidia's own CUDA page, as it reads today",
-      "at": 0.1
-     },
-     {
-      "k": "t",
-      "y": 640,
-      "at": "gp",
-      "text": "a graphics card, used for [[general-purpose]] computing",
-      "s": 44,
-      "c": "sub",
-      "w": 1000,
-      "x": 130
-     },
-     {
-      "k": "t",
-      "y": 330,
-      "at": [
+      "out": [
        "bn",
-       -0.4
+       -0.75
       ],
-      "text": "more than",
-      "s": 40,
-      "c": "sub",
-      "x": 1255
+      "at": 0.2
      },
      {
-      "k": "num",
-      "y": 380,
-      "at": [
-       "bn",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "Nvidia will spend, developing it, more than",
+      "pre": "$",
       "to": 1,
       "unit": "B",
-      "s": 300,
-      "dur": 0.8,
-      "x": 1245
-     },
-     {
-      "k": "t",
-      "y": 710,
+      "capAt": [
+       "bn",
+       -0.6
+      ],
       "at": [
        "bn",
-       0.5
+       -0.35
       ],
-      "text": "spent developing it",
-      "s": 40,
-      "c": "sub",
-      "x": 1255
+      "dur": 0.6
      }
-    ],
-    "seed": 43,
-    "src": "Spending: Nvidia company history."
+    ]
    },
    "start": 53.5,
    "dur": 8.73,
@@ -637,24 +413,24 @@
     ],
     [
      "mark",
-     53.85
+     54.05
     ],
     [
      "mark",
-     55.96
+     55.76
     ],
     [
      "mark",
-     56.24
+     56.04
     ],
     [
      "roll",
-     59.42,
-     60.22
+     59.37,
+     59.97
     ],
     [
      "land",
-     60.22
+     59.97
     ]
    ]
   },
@@ -662,86 +438,28 @@
    "name": "cards",
    "comp": "t",
    "props": {
+    "seed": 58,
     "els": [
      {
-      "k": "card3d",
-      "y": 0,
-      "n": 2,
-      "layout": "row",
-      "ats": [
-       [
-        "builds",
-        -0.3
-       ],
-       [
-        "builds",
-        -0.1
-       ]
+      "k": "znum",
+      "text": "CUDA [[built in]]",
+      "s": 180,
+      "cap": "in every Nvidia gaming card",
+      "capAt": [
+       "gaming",
+       -0.3
       ],
-      "pos": [
-       -4.7,
-       0.6,
-       0
-      ],
-      "scale": 0.55,
-      "cx": true
-     },
-     {
-      "k": "stamp",
-      "y": 760,
       "at": [
        "builds",
-       0.5
+       -0.2
       ],
-      "text": "CUDA BUILT IN",
-      "c": "green",
-      "s": 50,
-      "r": -7,
-      "x": 330
-     },
-     {
-      "k": "t",
-      "y": 300,
-      "at": "builds",
-      "text": "CUDA [[built in]]",
-      "s": 96,
-      "wt": 850,
-      "x": 1070
-     },
-     {
-      "k": "t",
-      "y": 520,
-      "at": "exp",
-      "text": "cost to produce",
-      "s": 46,
-      "c": "sub",
-      "x": 1080
-     },
-     {
-      "k": "t",
-      "y": 570,
-      "at": "exp",
-      "text": "higher",
-      "s": 120,
-      "wt": 850,
-      "c": "amber",
-      "x": 1074
-     },
-     {
-      "k": "icon",
-      "y": 575,
-      "name": "trending-up",
-      "size": 130,
-      "c": "amber",
-      "at": [
+      "sub": "each one now costs more to produce",
+      "subAt": [
        "exp",
-       0.2
-      ],
-      "x": 1490
+       -0.3
+      ]
      }
-    ],
-    "seed": 44,
-    "src": "The cards are an illustration."
+    ]
    },
    "start": 62.23,
    "dur": 7.26,
@@ -758,16 +476,8 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     62.53
-    ],
-    [
-     "whoosh1",
-     62.73
-    ],
-    [
-     "thud",
-     63.33
+     "ui",
+     62.63
     ]
    ]
   },
@@ -775,38 +485,23 @@
    "name": "nobody",
    "comp": "t",
    "props": {
+    "seed": 59,
     "els": [
      {
-      "k": "people",
-      "y": 320,
-      "n": 120,
-      "keep": 5,
-      "per": 24,
-      "d": 36,
-      "g": 15,
-      "at": 0.2,
-      "killAt": "nobody",
-      "x": 350
-     },
-     {
-      "k": "t",
-      "y": 720,
-      "at": "few",
-      "text": "a few computer science departments",
-      "s": 44,
-      "x": 350
-     },
-     {
-      "k": "t",
-      "y": 790,
-      "at": "nobody",
-      "text": "almost nobody else",
-      "s": 44,
-      "c": "dim",
-      "x": 350
+      "k": "zwords",
+      "top": "outside a few computer science departments",
+      "text": "almost [[nobody]] cares",
+      "s": 120,
+      "at": [
+       "few",
+       -0.2
+      ],
+      "textAt": [
+       "nobody",
+       -0.3
+      ]
      }
-    ],
-    "seed": 45
+    ]
    },
    "start": 69.49,
    "dur": 4.497,
@@ -820,52 +515,40 @@
    "lines": [
     "p3_10"
    ],
-   "snd": [
-    [
-     "ticks",
-     69.69,
-     8,
-     0.1
-    ],
-    [
-     "power",
-     71.95
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "street",
    "comp": "t",
    "props": {
+    "seed": 60,
     "els": [
      {
-      "k": "cards",
-      "y": 310,
-      "w": 1100,
-      "s": 60,
-      "h": 340,
-      "mh": 104,
+      "k": "zlist",
+      "title": "Wall Street",
+      "w": 1000,
+      "s": 62,
+      "at": 0.15,
       "items": [
        {
-        "icon": "users",
-        "c": "amber",
-        "title": "Shareholders",
-        "sub": "complain",
-        "at": "share"
+        "text": "Shareholders",
+        "note": "complain",
+        "at": [
+         "share",
+         -0.2
+        ]
        },
        {
-        "icon": "chart-candlestick",
-        "c": "amber",
-        "title": "Analysts",
-        "sub": "scoff",
-        "at": "ana"
+        "text": "Analysts",
+        "note": "scoff",
+        "at": [
+         "ana",
+         -0.2
+        ]
        }
-      ],
-      "x": 410
+      ]
      }
-    ],
-    "seed": 46,
-    "src": "Source: Yahoo Finance, 13 October 2023."
+    ]
    },
    "start": 73.987,
    "dur": 5.575,
@@ -882,12 +565,12 @@
    ],
    "snd": [
     [
-     "pop",
-     75.917
+     "tick",
+     75.717
     ],
     [
-     "pop",
-     77.467
+     "tick",
+     77.267
     ]
    ]
   },
@@ -895,13 +578,12 @@
    "name": "charge",
    "comp": "t",
    "props": {
+    "seed": 61,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "k8_jul08",
-      "y": 70,
       "w": 1680,
-      "x": 120,
       "hl": [
        {
         "b": [
@@ -910,7 +592,10 @@
          421,
          26
         ],
-        "at": "fail"
+        "at": [
+         "fail",
+         -0.1
+        ]
        },
        {
         "b": [
@@ -920,78 +605,39 @@
          26
         ],
         "at": [
-         "two",
-         -0.5
+         "fail",
+         1.5
         ]
        }
       ],
       "cap": "Nvidia filing with the SEC, 2 July 2008",
+      "out": [
+       "two",
+       -0.8
+      ],
       "at": [
        "jul",
-       -0.2
+       -0.3
       ]
      },
      {
-      "k": "zchips",
-      "y": 560,
-      "at": [
-       "jul",
-       0.3
-      ],
-      "fail": "fail",
-      "n": 30,
-      "cols": 10,
-      "bad": [
-       2,
-       7,
-       9,
-       13,
-       16,
-       18,
-       24,
-       27
-      ],
-      "sfx": [
-       [
-        "ticks",
-        "fail",
-        8,
-        0.1
-       ]
-      ],
-      "x": 1090
-     },
-     {
-      "k": "num",
-      "y": 540,
-      "at": [
-       "two",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "a charge of about",
+      "pre": "$",
       "to": 200,
       "unit": "M",
-      "s": 260,
-      "dur": 1.2,
-      "uc": "red",
-      "x": 170
-     },
-     {
-      "k": "t",
-      "y": 850,
+      "capAt": [
+       "two",
+       -0.6
+      ],
       "at": [
        "two",
-       0.9
+       -0.35
       ],
-      "text": "the top of the range Nvidia gave that day: $150 million to $200 million",
-      "s": 36,
-      "c": "sub",
-      "w": 1500,
-      "x": 180
+      "dur": 1.0,
+      "sub": "the top of the range Nvidia gave that day: $150 million to $200 million"
      }
-    ],
-    "seed": 47,
-    "src": "The tray of chips is an illustration.",
-    "light": "red"
+    ]
    },
    "start": 79.562,
    "dur": 11.13,
@@ -1009,30 +655,24 @@
    "snd": [
     [
      "paper",
-     81.202
+     81.102
     ],
     [
      "mark",
-     85.042
+     84.942
     ],
     [
      "mark",
-     87.732
-    ],
-    [
-     "ticks",
-     85.042,
-     8,
-     0.1
+     86.542
     ],
     [
      "roll",
-     87.932,
-     89.132
+     87.882,
+     88.882
     ],
     [
      "land",
-     89.132
+     88.882
     ]
    ]
   },
@@ -1040,13 +680,12 @@
    "name": "cuts",
    "comp": "t",
    "props": {
+    "seed": 62,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "k8_sep08",
-      "y": 80,
       "w": 1680,
-      "x": 120,
       "hl": [
        {
         "b": [
@@ -1055,7 +694,10 @@
          188,
          26
         ],
-        "at": "lays"
+        "at": [
+         "lays",
+         0
+        ]
        },
        {
         "b": [
@@ -1066,7 +708,7 @@
         ],
         "at": [
          "lays",
-         0.5
+         0.6
         ]
        },
        {
@@ -1078,56 +720,17 @@
         ],
         "at": [
          "lays",
-         0.8
+         1.0
         ]
        }
       ],
       "cap": "Nvidia filing with the SEC, 18 September 2008",
       "at": [
        "lays",
-       -0.3
+       -0.6
       ]
-     },
-     {
-      "k": "m",
-      "y": 350,
-      "at": 0.1,
-      "text": "LAYOFFS IN NVIDIA'S HISTORY",
-      "s": 30,
-      "cx": true
-     },
-     {
-      "k": "timeline",
-      "y": 420,
-      "w": 1300,
-      "at": 0.1,
-      "items": [
-       {
-        "y": "1996",
-        "label": "more than half the company",
-        "at": 0.3
-       },
-       {
-        "y": "2008",
-        "label": "about 360 jobs",
-        "sub": "6.5% of staff",
-        "at": "lays",
-        "hi": true
-       }
-      ],
-      "x": 310
-     },
-     {
-      "k": "t",
-      "y": 820,
-      "at": "few",
-      "text": "one of the very few times",
-      "s": 44,
-      "c": "sub",
-      "cx": true
      }
-    ],
-    "seed": 48
+    ]
    },
    "start": 90.692,
    "dur": 6.06,
@@ -1144,7 +747,7 @@
    "snd": [
     [
      "paper",
-     91.302
+     91.002
     ],
     [
      "mark",
@@ -1152,19 +755,11 @@
     ],
     [
      "mark",
-     92.402
+     92.502
     ],
     [
      "mark",
-     92.702
-    ],
-    [
-     "tick",
-     90.992
-    ],
-    [
-     "tick",
-     91.902
+     92.902
     ]
    ]
   },
@@ -1172,86 +767,40 @@
    "name": "flat",
    "comp": "t",
    "props": {
+    "seed": 63,
     "els": [
      {
-      "k": "m",
-      "y": 230,
-      "at": 0.2,
-      "text": "NVIDIA'S MARKET VALUE",
-      "s": 30,
-      "x": 260
+      "k": "zdate",
+      "text": "2009 [[\u2013]] 2015",
+      "sub": "Nvidia's market value barely moves",
+      "at": [
+       "from",
+       -0.1
+      ],
+      "subAt": [
+       "barely",
+       -0.4
+      ],
+      "out": [
+       "eight",
+       -0.65
+      ]
      },
      {
-      "k": "bar",
-      "y": 430,
-      "w": 1400,
-      "h": 150,
-      "at": "from",
-      "dur": 2.2,
-      "c": "panel",
-      "x": 260
-     },
-     {
-      "k": "bar",
-      "y": 426,
-      "w": 1400,
-      "h": 4,
-      "at": "ten",
-      "dur": 0.6,
-      "c": "text",
-      "x": 260
-     },
-     {
-      "k": "bar",
-      "y": 580,
-      "w": 1400,
-      "h": 4,
-      "at": "eight",
-      "dur": 0.6,
-      "c": "text",
-      "x": 260
-     },
-     {
-      "k": "t",
-      "y": 350,
-      "at": "ten",
-      "text": "$10[[B]]",
-      "s": 64,
-      "wt": 800,
-      "x": 1500
-     },
-     {
-      "k": "t",
-      "y": 600,
-      "at": "eight",
-      "text": "$8.5[[B]]",
-      "s": 64,
-      "wt": 800,
-      "x": 1470
-     },
-     {
-      "k": "t",
-      "y": 610,
-      "at": "from",
-      "text": "2009",
-      "s": 48,
-      "c": "sub",
-      "wt": 700,
-      "x": 260
-     },
-     {
-      "k": "t",
-      "y": 610,
-      "at": "barely",
-      "text": "2015",
-      "s": 48,
-      "c": "sub",
-      "wt": 700,
-      "x": 1180
+      "k": "znum",
+      "cap": "it sits between about",
+      "text": "$8.5[[B]] {{and}} $10[[B]]",
+      "s": 170,
+      "at": [
+       "eight",
+       -0.4
+      ],
+      "capAt": [
+       "eight",
+       -0.5
+      ]
      }
-    ],
-    "seed": 49,
-    "src": "Source: Yahoo Finance, 13 October 2023."
+    ]
    },
    "start": 96.752,
    "dur": 8.97,
@@ -1267,82 +816,58 @@
    "lines": [
     "p3_14"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     96.902
+    ],
+    [
+     "ui",
+     102.412
+    ]
+   ]
   },
   {
    "name": "rnd",
    "comp": "t",
    "props": {
+    "seed": 64,
     "els": [
      {
-      "k": "t",
-      "y": 130,
-      "at": "keeps",
-      "text": "research and development",
-      "s": 46,
-      "c": "sub",
-      "cx": true
-     },
-     {
-      "k": "t",
-      "y": 215,
+      "k": "zwords",
+      "text": "Huang keeps [[spending]]",
+      "s": 110,
       "at": [
-       "twelve",
-       -0.5
-      ],
-      "text": "nearly",
-      "s": 44,
-      "c": "sub",
-      "cx": true
-     },
-     {
-      "k": "num",
-      "y": 250,
-      "at": [
-       "twelve",
+       "keeps",
        -0.3
       ],
+      "out": [
+       "twelve",
+       -3.0
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "research and development, 2006 to 2017: nearly",
+      "pre": "$",
       "to": 12,
       "unit": "B",
-      "s": 340,
-      "dur": 1.6,
-      "cx": true
-     },
-     {
-      "k": "zspan",
-      "y": 670,
-      "w": 1520,
+      "capAt": [
+       "twelve",
+       -2.6
+      ],
       "at": [
        "twelve",
-       -0.5
+       -0.4
       ],
-      "d": 2.0,
-      "sfx": [
-       [
-        "ticks",
-        [
-         "twelve",
-         -0.5
-        ],
-        12,
-        0.16
-       ]
-      ],
-      "from": 2006,
-      "to": 2017,
-      "x": 200
-     },
-     {
-      "k": "t",
-      "y": 850,
-      "at": "single",
-      "text": "annual revenue in most of those years: [[under $10B]]",
-      "s": 46,
-      "c": "sub",
-      "cx": true
+      "dur": 1.4,
+      "sub": "annual revenue in most of those years: [[under $10B]]",
+      "subAt": [
+       "single",
+       -0.3
+      ]
      }
-    ],
-    "seed": 50
+    ]
    },
    "start": 105.722,
    "dur": 15.175,
@@ -1364,18 +889,12 @@
    "snd": [
     [
      "roll",
-     112.122,
-     113.722
+     112.022,
+     113.422
     ],
     [
      "land",
-     113.722
-    ],
-    [
-     "ticks",
-     111.922,
-     12,
-     0.16
+     113.422
     ]
    ]
   },
@@ -1383,45 +902,24 @@
    "name": "tenyears",
    "comp": "t",
    "props": {
+    "seed": 65,
     "els": [
      {
-      "k": "quote",
+      "k": "zwords",
       "text": "It took Wall Street about [[ten years]] to believe any of it was worth anything.",
-      "who": "Bryan Catanzaro, Nvidia vice president",
-      "at": "exec",
-      "x": 260,
-      "y": 230,
-      "w": 1400,
-      "s": 76,
-      "where": "to Yahoo Finance, 2023",
-      "para": true
-     },
-     {
-      "k": "zticks",
-      "y": 690,
-      "n": 10,
-      "size": 96,
-      "gap": 22,
+      "s": 72,
+      "w": 1300,
       "at": [
-       "ten",
+       "exec",
        -0.2
       ],
-      "d": 2.2,
-      "sfx": [
-       [
-        "ticks",
-        [
-         "ten",
-         -0.2
-        ],
-        10,
-        0.22
-       ]
-      ],
-      "x": 294
+      "by": "Bryan Catanzaro, Nvidia vice president, to Yahoo Finance in 2023 \u00b7 paraphrased",
+      "byAt": [
+       "exec",
+       0.6
+      ]
      }
-    ],
-    "seed": 51
+    ]
    },
    "start": 120.897,
    "dur": 7.33,
@@ -1435,38 +933,36 @@
    "lines": [
     "p3_17"
    ],
-   "snd": [
-    [
-     "msg",
-     121.287
-    ],
-    [
-     "ticks",
-     123.937,
-     10,
-     0.22
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "allin",
    "comp": "t",
    "props": {
+    "seed": 66,
     "els": [
      {
-      "k": "quote",
-      "text": "When somebody goes all-in, they can do things that you can't.",
-      "who": "Jensen Huang",
-      "at": "q",
-      "x": 260,
-      "y": 300,
-      "w": 1400,
-      "s": 92,
-      "where": "to students at Oregon State University, 2013",
-      "photo": "jensen1_av"
+      "k": "zwho",
+      "photo": "jensen1",
+      "pos": "40% 20%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Jensen Huang",
+      "role": "to students at Oregon State University, 2013",
+      "note": "photographed in 2026",
+      "at": [
+       "expl",
+       -0.25
+      ],
+      "quote": "\u201cWhen somebody goes [[all-in]], they can do things that you can\u2019t.\u201d",
+      "quoteAt": [
+       "q",
+       -0.2
+      ],
+      "qs": 52,
+      "tw": 860
      }
-    ],
-    "seed": 52
+    ]
    },
    "start": 128.227,
    "dur": 8.23,
@@ -1482,8 +978,8 @@
    ],
    "snd": [
     [
-     "msg",
-     131.827
+     "pop",
+     128.387
     ]
    ]
   },
@@ -1491,8 +987,7 @@
    "name": "toronto",
    "comp": "t",
    "props": {
-    "els": [],
-    "seed": 53,
+    "seed": 67,
     "map": {
      "states": true,
      "keys": [
@@ -1530,7 +1025,9 @@
       }
      ],
      "routes": []
-    }
+    },
+    "els": [],
+    "flat": true
    },
    "start": 136.457,
    "dur": 7.708,

@@ -124,6 +124,8 @@ import importlib
 for _n in range(2, 12):
     if os.path.exists(f'{ROOT}/h1/p{_n}.py'): PARTS[_n] = importlib.import_module(f'p{_n}').P
 
+import ed5; ed5.apply({k: v for k, v in PARTS.items() if k not in ('s', 't')})      # fifth pass: the approved look, scene by scene (h1/ed5.py, h1/e<N>.py)
+
 def parts_js():
     have = sorted(f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('nv_p') and f.endswith('.json'))
     open(f'{ROOT}/rm/src/parts.js', 'w').write(''.join(f"import p{n} from './nv_p{n}.json';\n" for n in have) + 'export const PARTS = {' + ', '.join(f"'{n}': p{n}" for n in have) + '};\n')

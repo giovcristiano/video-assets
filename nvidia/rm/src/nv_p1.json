@@ -1310,54 +1310,39 @@
    "name": "school",
    "comp": "t",
    "props": {
+    "seed": 19,
     "els": [
      {
-      "k": "avatar",
-      "y": 340,
-      "w": 420,
-      "at": 0.1,
-      "photo": "jensen1_av",
-      "name": "Jensen Huang",
-      "size": 230,
-      "q": true,
-      "x": 130
-     },
-     {
-      "k": "path",
-      "y": 430,
-      "w": 1200,
-      "s": 36,
-      "d": 104,
+      "k": "zlist",
+      "title": "Jensen Huang, as a student",
+      "w": 1100,
+      "s": 48,
+      "at": 0.15,
       "items": [
        {
-        "icon": "chevrons-up",
-        "text": "skips [[two grades]]",
-        "at": "skips"
+        "text": "skips two grades",
+        "at": [
+         "skips",
+         0.3
+        ]
        },
        {
-        "icon": "graduation-cap",
-        "text": "finishes high school at [[16]]",
-        "at": "hs"
+        "text": "finishes high school at 16",
+        "at": [
+         "hs",
+         -0.2
+        ]
        },
        {
-        "icon": "cpu",
-        "who": "OREGON STATE UNIVERSITY",
-        "text": "electrical engineering",
-        "at": "osu"
+        "text": "electrical engineering, Oregon State University",
+        "at": [
+         "osu",
+         -0.2
+        ]
        }
-      ],
-      "x": 620
-     },
-     {
-      "k": "logo",
-      "y": 250,
-      "name": "oregonstate",
-      "h": 112,
-      "at": "osu",
-      "x": 1480
+      ]
      }
-    ],
-    "seed": 19
+    ]
    },
    "start": 124.556,
    "dur": 6.53,
@@ -1375,19 +1360,15 @@
    "snd": [
     [
      "tick",
-     124.716
+     125.016
     ],
     [
      "tick",
-     127.066
+     126.866
     ],
     [
      "tick",
-     128.516
-    ],
-    [
-     "pop",
-     128.516
+     128.316
     ]
    ]
   },
@@ -1395,46 +1376,28 @@
    "name": "lori",
    "comp": "t",
    "props": {
+    "seed": 20,
     "els": [
      {
-      "k": "avatar",
-      "y": 300,
-      "at": 0,
-      "photo": "jensen1_av",
-      "name": "Jensen",
-      "size": 230,
-      "q": true,
-      "x": 560
-     },
-     {
-      "k": "avatar",
-      "y": 300,
-      "at": "lori",
-      "name": "Lori",
-      "size": 230,
+      "k": "zwho",
       "photo": "p_lori",
-      "x": 1130
-     },
-     {
-      "k": "bar",
-      "y": 410,
-      "w": 320,
-      "h": 6,
-      "at": "lab",
-      "dur": 0.6,
-      "x": 800
-     },
-     {
-      "k": "t",
-      "y": 760,
-      "at": "marry",
-      "text": "Lab partners at Oregon State \u00b7 married [[1985]]",
-      "s": 46,
-      "c": "sub",
-      "cx": true
+      "pos": "50% 25%",
+      "pw": 440,
+      "ph": 520,
+      "name": "Lori",
+      "role": "his lab partner at Oregon State",
+      "quote": "they marry in [[1985]]",
+      "qs": 46,
+      "at": [
+       "lori",
+       -0.6
+      ],
+      "quoteAt": [
+       "marry",
+       -0.2
+      ]
      }
-    ],
-    "seed": 20
+    ]
    },
    "start": 131.086,
    "dur": 5.54,
@@ -1452,7 +1415,7 @@
    "snd": [
     [
      "pop",
-     133.116
+     132.516
     ]
    ]
   },
@@ -1460,53 +1423,42 @@
    "name": "resume",
    "comp": "t",
    "props": {
+    "seed": 21,
     "els": [
      {
-      "k": "avatar",
-      "y": 280,
-      "w": 420,
-      "at": 0.1,
-      "photo": "jensen1_av",
-      "name": "Jensen Huang",
-      "size": 230,
-      "q": true,
-      "x": 130
-     },
-     {
-      "k": "rail",
-      "y": 210,
-      "w": 1140,
+      "k": "zlist",
+      "title": "before Nvidia",
+      "w": 1000,
       "s": 50,
-      "rh": 176,
-      "lw": 236,
-      "mh": 86,
-      "title": "BEFORE NVIDIA",
-      "at": 0,
+      "at": 0.3,
       "items": [
        {
-        "logo": "amd",
-        "head": "AMD",
-        "sub": "chip designer",
-        "at": "amd"
+        "text": "AMD",
+        "note": "chip designer",
+        "at": [
+         "amd",
+         -0.2
+        ]
        },
        {
-        "icon": "cpu",
-        "c": "sub",
-        "head": "LSI Logic",
-        "sub": "director",
-        "at": "lsi"
+        "text": "LSI Logic",
+        "note": "director",
+        "at": [
+         "lsi",
+         -0.2
+        ]
        },
        {
-        "logo": "stanford",
-        "head": "A master's degree",
-        "sub": "Stanford, taking [[classes at night]]",
-        "at": "stan"
+        "text": "Stanford: a master's degree",
+        "note": "classes at night",
+        "at": [
+         "stan",
+         -0.2
+        ]
        }
-      ],
-      "x": 660
+      ]
      }
-    ],
-    "seed": 21
+    ]
    },
    "start": 136.626,
    "dur": 9.262,
@@ -1525,15 +1477,15 @@
    "snd": [
     [
      "tick",
-     137.866
+     137.666
     ],
     [
      "tick",
-     140.566
+     140.366
     ],
     [
      "tick",
-     143.226
+     143.026
     ]
    ]
   },
@@ -1541,13 +1493,29 @@
    "name": "booth",
    "comp": "t",
    "props": {
+    "seed": 22,
     "els": [
      {
-      "k": "shot",
+      "k": "zdate",
+      "text": "late [[1992]]",
+      "sub": "a booth at a Denny's in East San Jose",
+      "at": [
+       "late",
+       -0.1
+      ],
+      "subAt": [
+       "booth",
+       -0.3
+      ],
+      "out": [
+       "sun",
+       -1.9
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "blog_dennys_head",
-      "y": 90,
-      "w": 700,
-      "x": 100,
+      "w": 1400,
       "hl": [
        {
         "b": [
@@ -1557,93 +1525,49 @@
          60
         ],
         "at": [
-         "booth",
-         0.2
+         "sun",
+         -1.1
         ]
        }
       ],
       "cap": "Nvidia's own blog, 26 September 2023",
+      "out": [
+       "sun",
+       0.5
+      ],
       "at": [
-       "booth",
-       -0.4
+       "sun",
+       -1.8
       ]
      },
      {
-      "k": "t",
-      "y": 500,
-      "at": "late",
-      "text": "late [[1992]]",
-      "s": 96,
-      "wt": 800,
-      "x": 100
-     },
-     {
-      "k": "t",
-      "y": 630,
-      "at": "late",
-      "text": "Denny's, Berryessa Road",
-      "s": 40,
-      "c": "sub",
-      "x": 104
-     },
-     {
-      "k": "t",
-      "y": 684,
-      "at": "late",
-      "text": "East San Jose",
-      "s": 40,
-      "c": "sub",
-      "x": 104
-     },
-     {
-      "k": "booth",
-      "y": 330,
-      "w": 1120,
-      "at": "late",
-      "seats": [
+      "k": "zpair",
+      "at": [
+       "sun",
+       0.7
+      ],
+      "items": [
        {
-        "name": "Jensen Huang",
-        "at": "booth",
-        "seat": 2,
-        "photo": "jensen1_av"
-       },
-       {
+        "photo": "p_malachowsky",
         "name": "Chris Malachowsky",
-        "at": "cm",
-        "seat": 0,
-        "photo": "p_malachowsky"
+        "role": "engineer, Sun Microsystems",
+        "at": [
+         "cm",
+         -0.4
+        ]
        },
        {
+        "photo": "p_priem",
         "name": "Curtis Priem",
-        "at": "cp",
-        "seat": 1,
-        "photo": "p_priem"
-       }
-      ],
-      "cups": [
-       {
-        "p": [
-         0.3,
-         0.42
-        ]
-       },
-       {
-        "p": [
-         0.7,
-         0.42
-        ]
-       },
-       {
-        "p": [
-         0.5,
-         0.6
+        "role": "engineer, Sun Microsystems",
+        "at": [
+         "cp",
+         -0.4
         ]
        }
-      ],
-      "x": 700
+      ]
      }
-    ],
-    "seed": 22
+    ]
    },
    "start": 145.888,
    "dur": 11.054,
@@ -1662,24 +1586,24 @@
    ],
    "snd": [
     [
+     "ui",
+     146.048
+    ],
+    [
      "paper",
-     147.888
+     150.018
     ],
     [
      "mark",
-     148.788
+     151.018
     ],
     [
      "pop",
-     148.588
+     153.288
     ],
     [
      "pop",
-     153.688
-    ],
-    [
-     "pop",
-     154.998
+     154.598
     ]
    ]
   },
@@ -1687,14 +1611,22 @@
    "name": "bet",
    "comp": "t",
    "props": {
+    "seed": 23,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "blog_dennys_para",
-      "y": 120,
-      "w": 1500,
-      "x": 210,
+      "w": 1560,
       "hl": [
+       {
+        "b": [
+         136,
+         22,
+         183,
+         37
+        ],
+        "at": 0.9
+       },
        {
         "b": [
          599,
@@ -1702,42 +1634,16 @@
          615,
          37
         ],
-        "at": "gfx"
+        "at": [
+         "gfx",
+         -0.3
+        ]
        }
       ],
-      "cap": "Nvidia's blog on the Denny's meeting",
-      "at": 0.1
-     },
-     {
-      "k": "m",
-      "y": 400,
-      "at": "bad",
-      "text": "AN ORDINARY CHIP \u00b7 DRAWING ONE FRAME",
-      "s": 26,
-      "x": 330
-     },
-     {
-      "k": "grid",
-      "y": 450,
-      "cols": 36,
-      "rows": 11,
-      "cell": 35,
-      "mode": "one",
-      "speed": 9,
-      "at": "bad",
-      "x": 330
-     },
-     {
-      "k": "t",
-      "y": 870,
-      "at": "gfx",
-      "text": "One pixel at a time. Far too slow for [[3D]].",
-      "s": 42,
-      "c": "sub",
-      "x": 330
+      "cap": "Nvidia's own blog, 26 September 2023",
+      "at": 0.2
      }
-    ],
-    "seed": 23
+    ]
    },
    "start": 156.942,
    "dur": 6.02,
@@ -1758,13 +1664,11 @@
     ],
     [
      "mark",
-     161.632
+     157.842
     ],
     [
-     "ticks",
-     159.922,
-     8,
-     0.14
+     "mark",
+     161.332
     ]
    ]
   },
@@ -1772,58 +1676,62 @@
    "name": "games",
    "comp": "t",
    "props": {
+    "seed": 24,
     "els": [
      {
-      "k": "shot",
-      "src": "nv_tl_1993",
-      "y": 180,
-      "w": 470,
-      "x": 1290,
-      "hl": [],
-      "at": 0.1
+      "k": "zwords",
+      "top": "the thing that will force chips to change",
+      "text": "Video games",
+      "s": 140,
+      "wt": 700,
+      "at": [
+       "games",
+       -0.9
+      ],
+      "textAt": [
+       "games",
+       -0.3
+      ],
+      "out": [
+       "hard",
+       -0.4
+      ]
      },
      {
-      "k": "cards",
-      "y": 250,
-      "w": 1090,
-      "s": 38,
-      "h": 310,
+      "k": "zlist",
+      "title": "video games",
+      "w": 1000,
+      "s": 50,
+      "at": [
+       "hard",
+       -0.25
+      ],
       "items": [
        {
-        "icon": "gamepad-2",
-        "title": "[[Video games]]",
-        "sub": "what forces chips to change",
-        "at": "games"
+        "text": "brutally hard to compute",
+        "at": [
+         "hard",
+         -0.1
+        ]
        },
        {
-        "icon": "cpu",
-        "c": "amber",
-        "title": "Brutally hard",
-        "sub": "to compute",
-        "at": "hard"
+        "text": "bought by the million",
+        "at": [
+         "million",
+         -0.3
+        ]
        },
        {
-        "icon": "store",
-        "c": "blue",
-        "title": "By the million",
-        "sub": "to sell",
-        "at": "million"
+        "text": "\u201ca killer app\u201d",
+        "note": "the founders",
+        "at": [
+         "killer",
+         -0.5
+        ]
        }
-      ],
-      "x": 130
-     },
-     {
-      "k": "quote",
-      "text": "killer app",
-      "who": "the founders' words",
-      "at": "killer",
-      "x": 160,
-      "y": 670,
-      "w": 900,
-      "s": 76
+      ]
      }
-    ],
-    "seed": 24
+    ]
    },
    "start": 162.962,
    "dur": 12.39,
@@ -1844,24 +1752,16 @@
    ],
    "snd": [
     [
-     "paper",
-     162.962
+     "tick",
+     168.382
     ],
     [
-     "pop",
-     166.412
+     "tick",
+     170.792
     ],
     [
-     "pop",
-     168.482
-    ],
-    [
-     "pop",
-     171.092
-    ],
-    [
-     "msg",
-     173.382
+     "tick",
+     172.882
     ]
    ]
   },
@@ -1869,45 +1769,24 @@
    "name": "seventy",
    "comp": "t",
    "props": {
+    "seed": 25,
     "els": [
      {
-      "k": "wafer",
-      "y": 190,
-      "size": 700,
-      "n": 70,
-      "at": "only",
-      "dur": 2.2,
-      "x": 200
-     },
-     {
-      "k": "num",
-      "y": 250,
+      "k": "znum",
+      "cap": "startups chasing the same idea: around",
+      "to": 70,
+      "s": 320,
+      "capAt": [
+       "only",
+       -0.3
+      ],
       "at": [
        "seventy",
        -0.5
       ],
-      "to": 70,
-      "unit": "",
-      "s": 300,
-      "pre": "~",
-      "dur": 1.0,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 600,
-      "at": [
-       "seventy",
-       0.5
-      ],
-      "text": "startups chasing 3D graphics",
-      "s": 46,
-      "c": "sub",
-      "x": 1050
+      "dur": 0.9
      }
-    ],
-    "seed": 25,
-    "src": "Each square is one startup."
+    ]
    },
    "start": 175.352,
    "dur": 7.21,
@@ -1923,19 +1802,13 @@
    ],
    "snd": [
     [
-     "ticks",
-     177.342,
-     8,
-     0.275
-    ],
-    [
      "roll",
      178.792,
-     179.792
+     179.692
     ],
     [
      "land",
-     179.792
+     179.692
     ]
    ]
   },
@@ -1943,13 +1816,29 @@
    "name": "inc",
    "comp": "t",
    "props": {
+    "seed": 26,
     "els": [
      {
-      "k": "shot",
+      "k": "zdate",
+      "text": "April [[5]] 1993",
+      "sub": "Huang signs the incorporation papers",
+      "at": [
+       "apr",
+       -0.1
+      ],
+      "subAt": [
+       "signs",
+       -0.3
+      ],
+      "out": [
+       "thirty",
+       -0.75
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "nv_tl_1993",
-      "y": 140,
-      "w": 560,
-      "x": 1150,
+      "w": 700,
       "hl": [
        {
         "b": [
@@ -1958,7 +1847,10 @@
          177,
          40
         ],
-        "at": "apr"
+        "at": [
+         "thirty",
+         0
+        ]
        },
        {
         "b": [
@@ -1967,7 +1859,10 @@
          307,
          40
         ],
-        "at": "signs"
+        "at": [
+         "ceo",
+         -0.2
+        ]
        },
        {
         "b": [
@@ -1977,38 +1872,18 @@
          40
         ],
         "at": [
-         "signs",
-         0.28
+         "ceo",
+         0.08
         ]
        }
       ],
       "cap": "Nvidia's own history page",
-      "at": 0.1
-     },
-     {
-      "k": "cal",
-      "y": 200,
-      "w": 700,
-      "at": 0,
-      "title": "April 1993",
-      "days": 30,
-      "first": 3,
-      "marks": {
-       "5": "apr"
-      },
-      "x": 160
-     },
-     {
-      "k": "t",
-      "y": 860,
-      "at": "thirty",
-      "text": "He is [[30]]. Chief executive from day one.",
-      "s": 44,
-      "c": "sub",
-      "x": 160
+      "at": [
+       "thirty",
+       -0.6
+      ]
      }
-    ],
-    "seed": 26
+    ]
    },
    "start": 182.562,
    "dur": 8.53,
@@ -2026,24 +1901,24 @@
    ],
    "snd": [
     [
-     "paper",
-     182.562
-    ],
-    [
-     "mark",
-     182.772
-    ],
-    [
-     "mark",
-     185.182
-    ],
-    [
-     "mark",
-     185.462
-    ],
-    [
      "ui",
-     182.772
+     182.672
+    ],
+    [
+     "paper",
+     186.582
+    ],
+    [
+     "mark",
+     187.482
+    ],
+    [
+     "mark",
+     188.632
+    ],
+    [
+     "mark",
+     188.912
     ]
    ]
   },
@@ -2051,42 +1926,22 @@
    "name": "forty",
    "comp": "t",
    "props": {
+    "seed": 27,
     "els": [
      {
-      "k": "zbricks",
-      "y": 440,
-      "at": [
-       "forty",
-       -0.5
-      ],
-      "n": 1,
-      "size": 150,
-      "sfx": [
-       [
-        "pop",
-        [
-         "forty",
-         -0.5
-        ]
-       ]
-      ],
-      "x": 470
-     },
-     {
-      "k": "num",
-      "y": 330,
-      "at": [
-       "forty",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "in the bank, to start: about",
+      "pre": "$",
       "to": 40,
       "unit": "K",
-      "s": 380,
-      "dur": 1.1,
-      "x": 760
+      "capAt": 0.15,
+      "at": [
+       "forty",
+       -0.45
+      ],
+      "dur": 0.6
      }
-    ],
-    "seed": 27
+    ]
    },
    "start": 191.092,
    "dur": 3.24,
@@ -2101,17 +1956,13 @@
    ],
    "snd": [
     [
-     "pop",
-     191.412
-    ],
-    [
      "roll",
-     191.612,
-     192.712
+     191.462,
+     192.062
     ],
     [
      "land",
-     192.712
+     192.062
     ]
    ]
   },
@@ -2119,32 +1970,26 @@
    "name": "primal",
    "comp": "t",
    "props": {
+    "seed": 28,
     "els": [
      {
-      "k": "zprimal",
-      "y": 0,
-      "sfx": [
-       [
-        "whoosh1",
-        "primal"
-       ],
-       [
-        "tick",
-        "pr"
-       ],
-       [
-        "tick",
-        "mal"
-       ],
-       [
-        "thud",
-        "no"
-       ]
+      "k": "zwords",
+      "top": "Priem's first idea for a name",
+      "text": "Primal Graphics",
+      "s": 130,
+      "wt": 700,
+      "at": 0.3,
+      "textAt": [
+       "primal",
+       -0.5
       ],
-      "x": 0
+      "by": "Pri-em + Mal-achowsky \u00b7 and no Huang",
+      "byAt": [
+       "pr",
+       -0.2
+      ]
      }
-    ],
-    "seed": 28
+    ]
    },
    "start": 194.332,
    "dur": 7.17,
@@ -2160,58 +2005,35 @@
    "lines": [
     "p1_18"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     196.262
-    ],
-    [
-     "tick",
-     197.782
-    ],
-    [
-     "tick",
-     198.532
-    ],
-    [
-     "thud",
-     199.872
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "invidia",
    "comp": "t",
    "props": {
+    "seed": 29,
     "els": [
      {
-      "k": "shot",
-      "src": "nv_tl_1993",
-      "x": 130,
-      "y": 250,
-      "w": 760,
-      "crop": 470,
-      "at": "settle",
-      "hl": [],
-      "cap": "The company's original logo, from its own history page"
-     },
-     {
-      "k": "zinvidia",
-      "y": 0,
-      "sfx": [
-       [
-        "whoosh1",
-        "inv"
-       ],
-       [
-        "land",
-        "envy"
-       ]
+      "k": "zwords",
+      "top": "Nvidia, from the Latin",
+      "text": "[[invidia]]",
+      "s": 170,
+      "wt": 700,
+      "at": [
+       "settle",
+       -0.2
       ],
-      "x": 1000
+      "textAt": [
+       "inv",
+       -0.4
+      ],
+      "by": "envy",
+      "byAt": [
+       "envy",
+       -0.3
+      ]
      }
-    ],
-    "seed": 29
+    ]
    },
    "start": 201.502,
    "dur": 5.31,
@@ -2226,84 +2048,33 @@
    "lines": [
     "p1_19"
    ],
-   "snd": [
-    [
-     "paper",
-     201.882
-    ],
-    [
-     "whoosh1",
-     203.942
-    ],
-    [
-     "land",
-     205.702
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "twenty",
    "comp": "t",
    "props": {
+    "seed": 30,
     "els": [
      {
-      "k": "zbricks",
-      "y": 220,
-      "at": [
-       "twenty",
-       -0.7
-      ],
-      "n": 500,
-      "cols": 25,
-      "size": 24,
-      "gap": 6,
-      "d": 1.5,
-      "tag": "one square = the $40,000 they started with",
-      "sfx": [
-       [
-        "ticks",
-        [
-         "twenty",
-         -0.3
-        ],
-        10,
-        0.14
-       ]
-      ],
-      "x": 140
-     },
-     {
-      "k": "num",
-      "y": 260,
-      "at": [
-       "twenty",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "raised from investors",
+      "pre": "$",
       "to": 20,
       "unit": "M",
-      "s": 320,
-      "dur": 1.3,
-      "x": 1010
-     },
-     {
-      "k": "t",
-      "y": 650,
-      "at": "seq",
-      "text": "from investors including",
-      "s": 46,
-      "c": "sub",
-      "x": 1020
-     },
-     {
-      "k": "t",
-      "y": 708,
-      "at": "seq",
-      "text": "[[Sequoia Capital]]",
-      "s": 46,
-      "x": 1020
+      "capAt": 0.2,
+      "at": [
+       "twenty",
+       -0.45
+      ],
+      "dur": 0.8,
+      "sub": "including [[Sequoia Capital]]",
+      "subAt": [
+       "seq",
+       -0.3
+      ]
      }
-    ],
-    "seed": 30
+    ]
    },
    "start": 206.812,
    "dur": 5.06,
@@ -2319,19 +2090,13 @@
    ],
    "snd": [
     [
-     "ticks",
-     207.422,
-     10,
-     0.14
-    ],
-    [
      "roll",
-     207.422,
-     208.722
+     207.272,
+     208.072
     ],
     [
      "land",
-     208.722
+     208.072
     ]
    ]
   },
@@ -2339,57 +2104,25 @@
    "name": "two",
    "comp": "t",
    "props": {
+    "seed": 31,
     "els": [
      {
-      "k": "wafer",
-      "y": 190,
-      "size": 700,
-      "n": 70,
-      "at": -3,
-      "killAt": "two",
-      "keep": [
-       0,
-       1
-      ],
-      "x": 200
-     },
-     {
-      "k": "num",
-      "y": 330,
+      "k": "znum",
+      "cap": "of those seventy startups, only",
+      "text": "2",
+      "s": 330,
+      "capAt": 0.3,
       "at": [
        "two",
-       -0.1
+       -0.4
       ],
-      "to": 2,
-      "unit": "",
-      "s": 300,
-      "pre": "",
-      "dur": 1.2,
-      "from": 70,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 660,
-      "at": [
+      "sub": "will survive",
+      "subAt": [
        "two",
-       1.0
-      ],
-      "text": "will survive",
-      "s": 46,
-      "c": "sub",
-      "x": 1050
-     },
-     {
-      "k": "t",
-      "y": 760,
-      "at": "this",
-      "text": "The green one is [[Nvidia]].",
-      "s": 46,
-      "x": 1050
+       0.6
+      ]
      }
-    ],
-    "seed": 31
+    ]
    },
    "start": 211.872,
    "dur": 9.022,
@@ -2410,17 +2143,8 @@
    ],
    "snd": [
     [
-     "power",
-     213.482
-    ],
-    [
-     "roll",
-     213.382,
-     214.582
-    ],
-    [
-     "land",
-     214.582
+     "ui",
+     213.082
     ]
    ]
   }

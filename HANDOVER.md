@@ -532,3 +532,15 @@ Gio at 23:59: "im going to sleep redo both videos like we just established is th
 - **Render**: three background jobs, one at a time, each under two hours: `bash h1/render_parts.sh 1 2 3 4` (started 00:50), then `5 6 7 8`, then `9 10 11`, then `bash h1/final.sh` (remove the old local `SpaceX_full_1080p.mp4` first: disk), check, replace the master on `hd-master`.
 - Disk is tight (about 3.4 GB free at 00:50). Removed to make room: the kit zip (already sent), the sample chunk folders, two rejected SpaceX sample files, the Remotion bundle caches. Not touched: the Anthropic masters, the Nvidia master and `nvidia/rm/out/nvf/Part*.mp4`.
 - **Nvidia: still only the first two minutes.** Next: the same per-chapter rewrite (`nvidia/h1/ed5.py`, `e1.py`...), then its render.
+
+
+## 21 Nov 2026, 00:10 to 00:50 — NVIDIA fully converted to the three rules (all 11 chapters), SpaceX render running
+
+- **Nvidia: every scene is now in the editorial kinds.** `h1/e1.py` … `h1/e11.py` hold the picture of every scene after the first eleven of chapter 1 (those and the cold open are rewritten in place in `h1/build.py`). The audit at the end of the build shows no old-look element left: 31 full-frame photographs, 77 captures on paper cards, 12 portraits, 77 numbers, 61 sentences in type, 28 dates, 28 plain lines, 22 lists, 5 veils, 3 plain lines of text in the outro. `ed5.todo` is empty.
+- What replaced what: the kitchen analogy (chef, line cooks), the limit diagram, the web of deals, the org chart, the family tree, the envelope, the phone, the calendar and the terminal are gone. In their place: real pages with the highlighter, the supplied photographs, numbers and sentences set in type, and plain lists. The web of deals in chapter 7 is told with the real announcements (Nvidia newsroom, anthropic.com) and lists.
+- The 1999 prospectus is a plain-text file; its five captures (`s1_*`) were dark because the browser was in dark mode. They are now shown black on white like a page (originals kept in `nvidia/a/shots_dark/`).
+- New tools in `nvidia/h1/`: `capsheet.py` (named captures on one sheet), `words.py` (text lines and word spans of a capture, to place highlight boxes by measurement).
+- `ed.jsx`: `zwords` takes `typeAt` (when the typing starts, separately from when the small line above appears). **The SpaceX copy of `ed.jsx` has not been given this yet, because its render is running; copy it over (`cmp` must pass) once the SpaceX render is finished.**
+- Disk: removed my own regenerable intermediates (chunk folders and video-only joins in `nvidia/rm/out/nvf`, the music and effects stems in both `h1/out` folders). The finished `Part*.mp4` files and all masters are untouched.
+- SpaceX render: job 1 (parts 1 to 4) started 00:09:41; part 1 finished 00:33 (6,492 frames, 0 decode errors). Jobs 2 (`5 6 7 8`) and 3 (`9 10 11`) follow, then `h1/final.sh`.
+- Still to do for Nvidia: mix all parts, render into a new folder (not `nvf`) after SpaceX finishes, join, verify, replace the master on `hd-master`.

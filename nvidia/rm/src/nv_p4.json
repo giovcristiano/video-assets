@@ -7,7 +7,8 @@
    "props": {
     "q": "What can two gaming cards do in a student's bedroom?",
     "n": 4,
-    "title": "The Big Bang"
+    "title": "The Big Bang",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,49 +21,50 @@
    "name": "see",
    "comp": "t",
    "props": {
+    "seed": 68,
     "els": [
      {
-      "k": "shot",
-      "src": "nv_tl_2012",
-      "y": 170,
-      "w": 560,
-      "x": 200,
-      "hl": [],
-      "at": 0.1
+      "k": "zwords",
+      "top": "for decades, computer scientists have been trying to",
+      "text": "teach machines to [[see]]",
+      "s": 120,
+      "at": 0.3,
+      "textAt": [
+       "see",
+       -0.9
+      ],
+      "out": [
+       "contest",
+       -0.6
+      ]
      },
      {
-      "k": "t",
-      "y": 320,
-      "at": "photo",
-      "text": "You give a program [[a photo]]",
+      "k": "zlist",
+      "title": "the contest: ImageNet",
+      "w": 1100,
       "s": 58,
-      "wt": 700,
-      "x": 900
-     },
-     {
-      "k": "t",
-      "y": 420,
-      "at": "say",
-      "text": "It has to say what is in it",
-      "s": 46,
-      "c": "sub",
-      "x": 900
-     },
-     {
-      "k": "tiles",
-      "y": 560,
-      "at": "say",
-      "n": 60,
-      "per": 20,
-      "d": 36,
-      "g": 8,
-      "bad": 0,
-      "seed": 4,
-      "x": 900
+      "at": [
+       "contest",
+       -0.3
+      ],
+      "items": [
+       {
+        "text": "You give a program a photo",
+        "at": [
+         "photo",
+         -0.2
+        ]
+       },
+       {
+        "text": "It has to say what is in it",
+        "at": [
+         "say",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 54,
-    "src": "Left: Nvidia's own history page, the 2012 entry."
+    ]
    },
    "start": 10.0,
    "dur": 11.616,
@@ -83,14 +85,12 @@
    ],
    "snd": [
     [
-     "paper",
-     10.0
+     "tick",
+     18.606
     ],
     [
-     "ticks",
-     20.056,
-     8,
-     0.08
+     "tick",
+     19.856
     ]
    ]
   },
@@ -98,57 +98,72 @@
    "name": "team",
    "comp": "t",
    "props": {
+    "seed": 69,
     "els": [
      {
-      "k": "t",
-      "y": 130,
-      "at": "y12",
-      "text": "[[2012]]",
-      "s": 110,
-      "wt": 800,
-      "cx": true
+      "k": "zdate",
+      "text": "2012",
+      "s": 220,
+      "at": 0.1,
+      "out": [
+       "tor",
+       -0.45
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "nips_alexnet",
-      "y": 330,
-      "w": 1640,
-      "x": 140,
-      "hl": [
-       {
-        "b": [
-         74,
-         140,
-         178,
-         23
-        ],
-        "at": "alex"
-       },
-       {
-        "b": [
-         262,
-         140,
-         156,
-         23
-        ],
-        "at": "ilya"
-       },
-       {
-        "b": [
-         428,
-         140,
-         203,
-         23
-        ],
-        "at": "hinton"
-       }
+      "at": [
+       "tor",
+       -0.3
       ],
+      "w": 1640,
+      "hl": [],
       "crop": 250,
       "cap": "The paper, as published in the NeurIPS proceedings",
-      "at": "tor"
+      "out": [
+       "alex",
+       -0.65
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 1240,
+      "ls": 50,
+      "ss": 28,
+      "at": [
+       "alex",
+       -0.5
+      ],
+      "cap": "a team from the University of Toronto",
+      "items": [
+       {
+        "label": "Alex Krizhevsky",
+        "sub": "graduate student",
+        "at": [
+         "alex",
+         -0.2
+        ]
+       },
+       {
+        "label": "Ilya Sutskever",
+        "sub": "graduate student",
+        "at": [
+         "ilya",
+         -0.2
+        ]
+       },
+       {
+        "label": "Geoffrey Hinton",
+        "sub": "their professor",
+        "at": [
+         "hinton",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 55
+    ]
    },
    "start": 21.616,
    "dur": 10.92,
@@ -167,20 +182,24 @@
    ],
    "snd": [
     [
+     "ui",
+     21.716
+    ],
+    [
      "paper",
-     22.976
+     22.676
     ],
     [
-     "mark",
-     26.496
+     "tick",
+     26.296
     ],
     [
-     "mark",
-     28.536
+     "tick",
+     28.336
     ],
     [
-     "mark",
-     30.966
+     "tick",
+     30.766
     ]
    ]
   },
@@ -188,45 +207,25 @@
    "name": "network",
    "comp": "t",
    "props": {
+    "seed": 70,
     "els": [
      {
-      "k": "net",
-      "y": 250,
-      "w": 760,
-      "h": 520,
-      "at": "nn",
-      "learn": "examples",
-      "layers": [
-       4,
-       6,
-       6,
-       3
+      "k": "znum",
+      "text": "a neural network",
+      "s": 150,
+      "cap": "their approach",
+      "capAt": 0.3,
+      "at": [
+       "nn",
+       -0.3
       ],
-      "ins": {
-       "w": 200
-      },
-      "x": 420
-     },
-     {
-      "k": "t",
-      "y": 380,
-      "at": "examples",
-      "text": "learns from [[examples]]",
-      "s": 58,
-      "wt": 700,
-      "x": 1280
-     },
-     {
-      "k": "t",
-      "y": 470,
-      "at": "rules",
-      "text": "instead of following rules",
-      "s": 40,
-      "c": "dim",
-      "x": 1280
+      "sub": "software that learns from [[examples]] instead of following rules",
+      "subAt": [
+       "examples",
+       -0.3
+      ]
      }
-    ],
-    "seed": 56
+    ]
    },
    "start": 32.536,
    "dur": 8.0,
@@ -245,7 +244,7 @@
    "snd": [
     [
      "ui",
-     33.496
+     33.196
     ]
    ]
   },
@@ -253,37 +252,20 @@
    "name": "slow",
    "comp": "t",
    "props": {
+    "seed": 71,
     "els": [
      {
-      "k": "m",
-      "y": 380,
-      "at": "old",
-      "text": "TRAINING A NEURAL NETWORK ON A NORMAL PROCESSOR",
-      "s": 30,
-      "x": 300
-     },
-     {
-      "k": "bar",
-      "y": 450,
-      "w": 1320,
-      "h": 30,
-      "at": "old",
-      "dur": 6,
-      "to": 0.07,
-      "c": "text",
-      "x": 300
-     },
-     {
-      "k": "t",
-      "y": 520,
-      "at": "speed",
+      "k": "znum",
       "text": "too slow",
-      "s": 48,
-      "c": "dim",
-      "x": 300
+      "s": 200,
+      "cap": "training a neural network on a normal processor",
+      "capAt": 0.3,
+      "at": [
+       "speed",
+       -0.3
+      ]
      }
-    ],
-    "seed": 57
+    ]
    },
    "start": 40.536,
    "dur": 4.69,
@@ -297,75 +279,42 @@
    "lines": [
     "p4_05"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     43.606
+    ]
+   ]
   },
   {
    "name": "gtx",
    "comp": "t",
    "props": {
+    "seed": 72,
     "els": [
      {
-      "k": "zpair",
-      "y": 110,
-      "w": 740,
-      "h": 470,
+      "k": "zphoto",
       "src": "gtx580_die",
-      "at": "two",
-      "price": [
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The chip inside a GeForce GTX 580 \u00b7 Photo: Fritzchens Fritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "GeForce GTX 580",
+      "sub": "the chip inside each card \u00b7 two cards, about $500 each",
+      "zoom": [
+       1.04,
+       1.14
+      ],
+      "labAt": [
+       "gtx",
+       -0.3
+      ],
+      "subAt": [
        "five",
-       -0.2
-      ],
-      "tag": "$500",
-      "sfx": [
-       [
-        "paper",
-        "two"
-       ],
-       [
-        "paper",
-        [
-         "two",
-         0.35
-        ]
-       ],
-       [
-        "tick",
-        [
-         "five",
-         -0.2
-        ]
-       ],
-       [
-        "tick",
-        [
-         "five",
-         0.05
-        ]
-       ]
-      ],
-      "x": 170
-     },
-     {
-      "k": "t",
-      "y": 660,
-      "at": "gtx",
-      "text": "GTX 580",
-      "s": 150,
-      "wt": 900,
-      "st": 110,
-      "cx": true
-     },
-     {
-      "k": "t",
-      "y": 860,
-      "at": "gtx",
-      "text": "the chip inside each card",
-      "s": 36,
-      "c": "dim",
-      "cx": true
+       -0.3
+      ]
      }
     ],
-    "seed": 58
+    "flat": true
    },
    "start": 45.226,
    "dur": 9.77,
@@ -376,40 +325,23 @@
     "L_p4_06": -0.0,
     "E_p4_06": 9.17
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p4_06"
    ],
-   "snd": [
-    [
-     "paper",
-     48.536
-    ],
-    [
-     "paper",
-     48.886
-    ],
-    [
-     "tick",
-     52.556
-    ],
-    [
-     "tick",
-     52.806
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "bedroom",
    "comp": "t",
    "props": {
+    "seed": 73,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "chm_bedroom",
-      "y": 330,
-      "w": 1600,
-      "x": 160,
+      "at": 0.1,
+      "w": 1560,
       "hl": [
        {
         "b": [
@@ -418,7 +350,10 @@
          874,
          41
         ],
-        "at": "computer"
+        "at": [
+         "computer",
+         0.3
+        ]
        },
        {
         "b": [
@@ -427,16 +362,17 @@
          1138,
          41
         ],
-        "at": "bedroom"
+        "at": [
+         "bedroom",
+         -0.1
+        ]
        }
       ],
       "top": 84,
       "crop": 120,
-      "cap": "Computer History Museum, 2025",
-      "at": 0
+      "cap": "Computer History Museum, 2025"
      }
-    ],
-    "seed": 59
+    ]
    },
    "start": 54.996,
    "dur": 3.6,
@@ -457,11 +393,11 @@
     ],
     [
      "mark",
-     55.026
+     55.326
     ],
     [
      "mark",
-     56.106
+     56.006
     ]
    ]
   },
@@ -469,55 +405,44 @@
    "name": "train",
    "comp": "t",
    "props": {
+    "seed": 74,
     "els": [
      {
-      "k": "hud",
-      "y": 250,
-      "at": "img",
-      "label": "IMAGES STUDIED",
-      "value": "1.2",
-      "unit": "MILLION",
-      "s": 190,
-      "x": 220
-     },
-     {
-      "k": "hud",
-      "y": 250,
-      "at": "days",
-      "label": "TRAINING TIME",
-      "value": "5\u20136",
-      "unit": "DAYS",
-      "s": 190,
-      "x": 1080
-     },
-     {
-      "k": "term",
-      "y": 640,
-      "w": 1480,
-      "s": 36,
-      "at": "code",
-      "title": "Krizhevsky's code",
-      "lines": [
-       {
-        "at": "code",
-        "prompt": "$",
-        "text": "cd cuda-convnet",
-        "typed": 0.8
-       }
+      "k": "znum",
+      "cap": "images studied",
+      "to": 1.2,
+      "dec": 1,
+      "unit": "M",
+      "at": [
+       "img",
+       -0.3
       ],
-      "x": 220
+      "dur": 0.8,
+      "sub": "training time: [[5 to 6 days]]",
+      "subAt": [
+       "days",
+       -0.3
+      ],
+      "out": [
+       "code",
+       -0.45
+      ]
      },
      {
-      "k": "t",
-      "y": 660,
-      "at": "cuda",
-      "text": "written in [[CUDA]]",
-      "s": 56,
-      "wt": 700,
-      "x": 1150
+      "k": "znum",
+      "cap": "the code is written in",
+      "text": "[[CUDA]]",
+      "s": 260,
+      "capAt": [
+       "code",
+       -0.2
+      ],
+      "at": [
+       "cuda",
+       -0.2
+      ]
      }
-    ],
-    "seed": 60
+    ]
    },
    "start": 58.596,
    "dur": 8.34,
@@ -538,18 +463,17 @@
    ],
    "snd": [
     [
-     "ui",
-     59.166
+     "roll",
+     58.866,
+     59.666
+    ],
+    [
+     "land",
+     59.666
     ],
     [
      "ui",
-     62.056
-    ],
-    [
-     "type",
-     64.276,
-     0.8,
-     8
+     65.236
     ]
    ]
   },
@@ -557,52 +481,68 @@
    "name": "result",
    "comp": "t",
    "props": {
+    "seed": 75,
     "els": [
      {
-      "k": "m",
-      "y": 250,
-      "at": "results",
-      "text": "IMAGENET 2012 \u00b7 IMAGES GOT WRONG (LOWER IS BETTER)",
-      "s": 30,
-      "x": 260
-     },
-     {
-      "k": "bars",
-      "y": 340,
-      "w": 1400,
-      "h": 90,
-      "lw": 420,
-      "gap": 50,
-      "max": 30,
+      "k": "zline",
+      "w": 900,
+      "ls": 110,
+      "ss": 30,
+      "cap": "ImageNet 2012 \u00b7 images got wrong (lower is better)",
+      "at": 0.2,
       "items": [
        {
-        "label": "Toronto team",
-        "v": 15.3,
-        "val": "15.3%",
-        "at": "fifteen",
-        "c": "green"
+        "label": "15.3%",
+        "sub": "the Toronto team",
+        "at": [
+         "fifteen",
+         -0.2
+        ]
        },
        {
-        "label": "Runner-up",
-        "v": 26.2,
-        "val": "~26%",
-        "at": "runner"
+        "label": "26.2%",
+        "sub": "the runner-up",
+        "at": [
+         "runner",
+         -0.2
+        ]
        }
       ],
-      "x": 260
+      "foot": "nearly [[11 points]] ahead",
+      "footAt": [
+       "eleven",
+       -0.2
+      ],
+      "out": [
+       "sport",
+       -1.0
+      ]
      },
      {
-      "k": "t",
-      "y": 680,
-      "at": "eleven",
-      "text": "nearly [[11 points]] ahead",
-      "s": 56,
-      "wt": 700,
-      "x": 260
+      "k": "zshot",
+      "src": "nv_tl_2012",
+      "w": 520,
+      "hl": [
+       {
+        "b": [
+         163,
+         482,
+         71,
+         24
+        ],
+        "at": [
+         "sport",
+         0.1
+        ]
+       }
+      ],
+      "cap": "Nvidia's own history page",
+      "at": [
+       "sport",
+       -0.85
+      ]
      }
-    ],
-    "seed": 61,
-    "src": "Source: Krizhevsky, Sutskever and Hinton, 2012."
+    ]
    },
    "start": 66.936,
    "dur": 11.66,
@@ -625,11 +565,19 @@
    "snd": [
     [
      "tick",
-     69.566
+     69.366
     ],
     [
      "tick",
-     72.016
+     71.816
+    ],
+    [
+     "paper",
+     75.606
+    ],
+    [
+     "mark",
+     76.856
     ]
    ]
   },
@@ -637,79 +585,34 @@
    "name": "after",
    "comp": "t",
    "props": {
+    "seed": 76,
     "els": [
      {
-      "k": "m",
-      "y": 200,
-      "at": 0.2,
-      "text": "LEADING COMPUTER-VISION RESEARCH USING NEURAL NETWORKS",
-      "s": 30,
-      "cx": true
-     },
-     {
-      "k": "t",
-      "y": 290,
-      "at": "before",
-      "text": "Before the paper",
-      "s": 50,
-      "wt": 700,
-      "x": 260
-     },
-     {
-      "k": "people",
-      "y": 380,
-      "n": 40,
-      "keep": 1,
-      "per": 10,
-      "d": 44,
-      "g": 18,
-      "at": "before",
-      "killAt": "none",
-      "q": true,
-      "x": 260
-     },
-     {
-      "k": "t",
-      "y": 660,
-      "at": "none",
-      "text": "almost none",
-      "s": 44,
-      "c": "dim",
-      "x": 260
-     },
-     {
-      "k": "t",
-      "y": 290,
-      "at": "after",
-      "text": "After",
-      "s": 50,
-      "wt": 700,
-      "x": 1060
-     },
-     {
-      "k": "people",
-      "y": 380,
-      "n": 40,
-      "keep": 38,
-      "per": 10,
-      "d": 44,
-      "g": 18,
-      "at": "after",
-      "killAt": "all",
-      "q": true,
-      "x": 1060
-     },
-     {
-      "k": "t",
-      "y": 660,
-      "at": "all",
-      "text": "[[almost all]]",
-      "s": 44,
-      "x": 1060
+      "k": "zlist",
+      "title": "leading computer-vision research using neural networks",
+      "w": 1100,
+      "s": 60,
+      "at": 0.15,
+      "items": [
+       {
+        "text": "Almost none",
+        "note": "before the paper",
+        "at": [
+         "none",
+         -0.2
+        ]
+       },
+       {
+        "text": "Almost all",
+        "note": "after",
+        "at": [
+         "all",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 62,
-    "src": "Dots are an illustration. Source: Computer History Museum."
+    ]
    },
    "start": 78.596,
    "dur": 8.075,
@@ -727,16 +630,12 @@
    ],
    "snd": [
     [
-     "ticks",
-     78.626,
-     6,
-     0.1
+     "tick",
+     79.576
     ],
     [
-     "ticks",
-     83.756,
-     6,
-     0.1
+     "tick",
+     84.416
     ]
    ]
   },
@@ -744,13 +643,12 @@
    "name": "google",
    "comp": "t",
    "props": {
+    "seed": 77,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "uoft_head",
-      "y": 200,
-      "w": 760,
-      "x": 160,
+      "w": 1200,
       "hl": [
        {
         "b": [
@@ -759,51 +657,16 @@
          568,
          101
         ],
-        "at": "buys"
+        "at": [
+         "buys",
+         -0.1
+        ]
        }
       ],
       "cap": "University of Toronto, 12 March 2013",
       "at": 0.1
-     },
-     {
-      "k": "shot",
-      "src": "uoft_para",
-      "y": 640,
-      "w": 1500,
-      "x": 160,
-      "hl": [
-       {
-        "b": [
-         622,
-         22,
-         412,
-         43
-        ],
-        "at": [
-         "buys",
-         0.6
-        ]
-       },
-       {
-        "b": [
-         591,
-         78,
-         537,
-         43
-        ],
-        "at": [
-         "buys",
-         1.0
-        ]
-       }
-      ],
-      "at": [
-       "buys",
-       0.2
-      ]
      }
-    ],
-    "seed": 63
+    ]
    },
    "start": 86.671,
    "dur": 3.12,
@@ -823,19 +686,7 @@
     ],
     [
      "mark",
-     87.051
-    ],
-    [
-     "paper",
      86.951
-    ],
-    [
-     "mark",
-     87.651
-    ],
-    [
-     "mark",
-     88.051
     ]
    ]
   },
@@ -843,13 +694,13 @@
    "name": "nobel",
    "comp": "t",
    "props": {
+    "seed": 78,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "chm_bedroom",
-      "y": 110,
-      "w": 1500,
-      "x": 210,
+      "at": 0.1,
+      "w": 1560,
       "hl": [
        {
         "b": [
@@ -858,7 +709,10 @@
          637,
          43
         ],
-        "at": "ilya"
+        "at": [
+         "ilya",
+         0
+        ]
        },
        {
         "b": [
@@ -867,7 +721,10 @@
          240,
          41
         ],
-        "at": "alex"
+        "at": [
+         "alex",
+         0
+        ]
        },
        {
         "b": [
@@ -876,54 +733,17 @@
          509,
          41
         ],
-        "at": "nobel"
+        "at": [
+         "nobel",
+         0
+        ]
        }
       ],
       "top": 500,
       "crop": 124,
-      "cap": "Geoffrey Hinton, quoted by the Computer History Museum",
-      "at": 0
-     },
-     {
-      "k": "shot",
-      "src": "nobel_2024",
-      "y": 400,
-      "w": 880,
-      "x": 520,
-      "hl": [
-       {
-        "b": [
-         972,
-         20,
-         398,
-         39
-        ],
-        "at": [
-         "nobel",
-         0.2
-        ]
-       },
-       {
-        "b": [
-         16,
-         342,
-         250,
-         39
-        ],
-        "at": [
-         "nobel",
-         0.5
-        ]
-       }
-      ],
-      "cap": "nobelprize.org, October 2024",
-      "at": [
-       "nobel",
-       -0.3
-      ]
+      "cap": "Geoffrey Hinton, quoted by the Computer History Museum"
      }
-    ],
-    "seed": 64
+    ]
    },
    "start": 89.791,
    "dur": 7.72,
@@ -955,18 +775,6 @@
     [
      "mark",
      95.581
-    ],
-    [
-     "paper",
-     94.981
-    ],
-    [
-     "mark",
-     95.781
-    ],
-    [
-     "mark",
-     96.081
     ]
    ]
   },
@@ -974,45 +782,38 @@
    "name": "needs",
    "comp": "t",
    "props": {
+    "seed": 79,
     "els": [
      {
-      "k": "zhub",
-      "y": 0,
+      "k": "zline",
+      "w": 800,
+      "ls": 64,
+      "ss": 30,
+      "cap": "every lab that wants to copy them needs two things",
       "at": [
        "lab",
-       -0.3
+       -0.1
       ],
-      "one": "cards",
-      "two": "cuda",
-      "l1": "Nvidia cards",
-      "l2": "CUDA",
-      "lab": "every lab that wants to copy them",
-      "tx": 1080,
-      "y1": 330,
-      "y2": 620,
-      "sfx": [
-       [
-        "ticks",
-        [
-         "lab",
-         -0.3
-        ],
-        9,
-        0.1
-       ],
-       [
-        "whoosh1",
-        "cards"
-       ],
-       [
-        "whoosh1",
-        "cuda"
-       ]
-      ],
-      "x": 0
+      "items": [
+       {
+        "label": "Nvidia cards",
+        "sub": "",
+        "at": [
+         "cards",
+         -0.2
+        ]
+       },
+       {
+        "label": "CUDA",
+        "sub": "",
+        "at": [
+         "cuda",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 65
+    ]
    },
    "start": 97.511,
    "dur": 6.6,
@@ -1029,18 +830,12 @@
    ],
    "snd": [
     [
-     "ticks",
-     97.411,
-     9,
-     0.1
+     "tick",
+     101.321
     ],
     [
-     "whoosh1",
-     101.521
-    ],
-    [
-     "whoosh1",
-     102.821
+     "tick",
+     102.621
     ]
    ]
   },
@@ -1048,119 +843,76 @@
    "name": "dgx",
    "comp": "t",
    "props": {
+    "seed": 80,
     "els": [
      {
-      "k": "chip3d",
-      "y": 0,
-      "n": 8,
-      "cols": 4,
-      "ats": [
-       [
-        "eight",
-        0.0
-       ],
-       [
-        "eight",
-        0.09
-       ],
-       [
-        "eight",
-        0.18
-       ],
-       [
-        "eight",
-        0.27
-       ],
-       [
-        "eight",
-        0.36
-       ],
-       [
-        "eight",
-        0.44999999999999996
-       ],
-       [
-        "eight",
-        0.54
-       ],
-       [
-        "eight",
-        0.63
-       ]
-      ],
-      "box": true,
-      "boxAt": [
-       "eight",
-       1.3
-      ],
-      "cam": [
-       0,
-       26,
-       30
-      ],
-      "fov": 34,
-      "pos": [
-       8.5,
-       0,
-       4.5
-      ],
-      "scale": 0.5,
-      "cx": true
+      "k": "zwords",
+      "top": "Nvidia starts building",
+      "text": "machines designed for [[exactly this]]",
+      "s": 84,
+      "at": 0.3,
+      "out": [
+       "aug",
+       -0.65
+      ]
      },
      {
-      "k": "shot",
-      "src": "top500_dgx",
-      "y": 110,
-      "w": 1500,
-      "x": 210,
-      "hl": [
-       {
-        "b": [
-         454,
-         103,
-         820,
-         57
-        ],
-        "at": "box"
-       }
-      ],
-      "crop": 170,
-      "cap": "TOP500 news, 15 August 2016",
-      "at": "aug"
-     },
-     {
-      "k": "t",
-      "y": 430,
-      "at": "dgx",
-      "text": "DGX-1",
-      "s": 190,
-      "wt": 900,
-      "st": 112,
-      "x": 180
-     },
-     {
-      "k": "t",
-      "y": 400,
+      "k": "zdate",
+      "text": "August 2016",
+      "sub": "Huang delivers the first one by hand \u00b7 a small office in San Francisco",
       "at": [
-       "eight",
-       0.5
+       "aug",
+       -0.3
       ],
-      "text": "[[8]] Nvidia chips inside",
-      "s": 44,
-      "x": 1130
+      "subAt": [
+       "aug",
+       1.4
+      ],
+      "out": [
+       "dgx",
+       -0.65
+      ]
      },
      {
-      "k": "tag",
-      "y": 800,
-      "w": 650,
-      "s": 90,
-      "at": "price",
-      "label": "LIST PRICE",
-      "price": "$129,000",
-      "x": 1040
+      "k": "znum",
+      "text": "DGX-1",
+      "s": 250,
+      "cap": "a supercomputer in a box",
+      "capAt": [
+       "box",
+       -0.2
+      ],
+      "at": [
+       "dgx",
+       -0.3
+      ],
+      "sub": "[[8]] Nvidia chips inside",
+      "subAt": [
+       "eight",
+       -0.2
+      ],
+      "out": [
+       "price",
+       -0.65
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "list price",
+      "pre": "$",
+      "to": 129000,
+      "s": 250,
+      "capAt": [
+       "price",
+       -0.4
+      ],
+      "at": [
+       "price",
+       -0.3
+      ],
+      "dur": 1.0
      }
-    ],
-    "seed": 66
+    ]
    },
    "start": 104.111,
    "dur": 21.03,
@@ -1182,48 +934,21 @@
    ],
    "snd": [
     [
-     "tick",
-     119.101
-    ],
-    [
-     "tick",
-     119.191
-    ],
-    [
-     "tick",
-     119.281
-    ],
-    [
-     "tick",
-     119.371
-    ],
-    [
-     "tick",
-     119.461
-    ],
-    [
-     "tick",
-     119.551
-    ],
-    [
-     "tick",
-     119.641
-    ],
-    [
-     "tick",
-     119.731
-    ],
-    [
-     "paper",
+     "ui",
      108.441
     ],
     [
-     "mark",
-     116.981
+     "ui",
+     115.061
     ],
     [
-     "paper",
-     121.841
+     "roll",
+     121.541,
+     122.541
+    ],
+    [
+     "land",
+     122.541
     ]
    ]
   },
@@ -1231,55 +956,63 @@
    "name": "openai",
    "comp": "t",
    "props": {
+    "seed": 81,
     "els": [
      {
-      "k": "parcel",
-      "y": 130,
-      "w": 1020,
-      "s": 40,
-      "at": 0.1,
-      "head": "DELIVERED BY HAND",
-      "no": "DGX-1 \u00b7 THE FIRST ONE",
-      "rows": [
+      "k": "zshot",
+      "src": "top500_dgx",
+      "at": 0.2,
+      "w": 1560,
+      "hl": [
        {
-        "k": "FROM",
-        "v": "Jensen Huang",
-        "sub": "Nvidia",
-        "at": 0.3
-       },
-       {
-        "k": "TO",
-        "logo": "openai",
-        "v": "San Francisco",
-        "sub": "a young research lab",
-        "at": "openai"
-       },
-       {
-        "k": "IN THE PHOTO",
-        "v": "Elon Musk",
-        "sub": "one of its co-founders",
-        "at": "musk"
-       },
-       {
-        "k": "ONE OF ITS USERS",
-        "v": "Ilya Sutskever",
-        "at": "ilya"
+        "b": [
+         1358,
+         104,
+         190,
+         58
+        ],
+        "at": [
+         "openai",
+         -0.1
+        ]
        }
       ],
-      "x": 450
+      "crop": 170,
+      "cap": "TOP500 news, 15 August 2016",
+      "out": [
+       "musk",
+       -0.65
+      ]
      },
      {
-      "k": "t",
-      "y": 830,
-      "at": "paper",
-      "text": "one of the three names on the Toronto paper",
-      "s": 44,
-      "c": "sub",
-      "cx": true
+      "k": "zlist",
+      "title": "there that day",
+      "w": 1200,
+      "s": 58,
+      "at": [
+       "musk",
+       -0.45
+      ],
+      "items": [
+       {
+        "text": "Elon Musk",
+        "note": "co-founder of OpenAI",
+        "at": [
+         "musk",
+         -0.2
+        ]
+       },
+       {
+        "text": "Ilya Sutskever",
+        "note": "one of the three names on the Toronto paper",
+        "at": [
+         "ilya",
+         -0.2
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 67,
-    "src": "The delivery label is an illustration."
+    ]
    },
    "start": 125.141,
    "dur": 14.39,
@@ -1304,23 +1037,19 @@
    "snd": [
     [
      "paper",
-     125.241
+     125.141
+    ],
+    [
+     "mark",
+     127.761
     ],
     [
      "tick",
-     125.441
+     130.321
     ],
     [
      "tick",
-     127.861
-    ],
-    [
-     "tick",
-     130.521
-    ],
-    [
-     "tick",
-     135.021
+     134.821
     ]
    ]
   },
@@ -1328,13 +1057,12 @@
    "name": "mellanox",
    "comp": "t",
    "props": {
+    "seed": 82,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "pr_mellanox_head",
-      "y": 70,
-      "w": 1500,
-      "x": 210,
+      "w": 1560,
       "hl": [
        {
         "b": [
@@ -1343,84 +1071,37 @@
          267,
          64
         ],
-        "at": "bn"
+        "at": [
+         "bn",
+         -0.2
+        ]
        }
       ],
       "cap": "Nvidia newsroom, 11 March 2019",
-      "at": "y19"
-     },
-     {
-      "k": "num",
-      "y": 260,
-      "at": [
-       "bn",
-       -0.3
-      ],
-      "to": 6.9,
-      "unit": "B",
-      "s": 230,
-      "dec": 1,
-      "dur": 1.1,
-      "x": 160
-     },
-     {
-      "k": "photo",
-      "src": "mellanox",
-      "y": 300,
-      "w": 540,
-      "h": 390,
-      "x": 1240,
-      "credit": "",
-      "cap": "Mellanox's building, now Nvidia's",
-      "capS": 24,
-      "at": [
-       "mel",
-       0.3
-      ]
-     },
-     {
-      "k": "zwire",
-      "y": 590,
-      "at": [
-       "mel",
-       0.2
-      ],
-      "wire": [
+      "out": [
        "wires",
-       -0.3
+       -0.75
       ],
-      "cols": 12,
-      "rows": 4,
-      "tab": "thousands of chips, wired into one machine",
-      "sfx": [
-       [
-        "ticks",
-        [
-         "mel",
-         0.2
-        ],
-        8,
-        0.06
-       ],
-       [
-        "whoosh1",
-        [
-         "wires",
-         -0.3
-        ]
-       ],
-       [
-        "land",
-        [
-         "wires",
-         1.2
-        ]
-       ]
+      "at": 0.15
+     },
+     {
+      "k": "zphoto",
+      "src": "mellanox",
+      "ext": "jpg",
+      "at": [
+       "wires",
+       -0.6
       ],
-      "x": 180
+      "credit": "Mellanox's building, now Nvidia's \u00b7 Photo: David Shay \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "Mellanox",
+      "sub": "its networking gear wires thousands of these chips into a single machine",
+      "zoom": [
+       1.02,
+       1.08
+      ]
      }
     ],
-    "seed": 68
+    "flat": true
    },
    "start": 139.531,
    "dur": 10.85,
@@ -1439,38 +1120,11 @@
    "snd": [
     [
      "paper",
-     139.511
+     139.531
     ],
     [
      "mark",
-     142.041
-    ],
-    [
-     "roll",
-     141.741,
-     142.841
-    ],
-    [
-     "land",
-     142.841
-    ],
-    [
-     "paper",
-     144.271
-    ],
-    [
-     "ticks",
-     144.421,
-     8,
-     0.06
-    ],
-    [
-     "whoosh1",
-     146.371
-    ],
-    [
-     "land",
-     147.871
+     141.841
     ]
    ]
   },
@@ -1478,45 +1132,52 @@
    "name": "pieces",
    "comp": "t",
    "props": {
+    "seed": 83,
     "els": [
      {
-      "k": "timeline",
-      "y": 360,
-      "w": 1700,
-      "at": 0,
+      "k": "zline",
+      "w": 1500,
+      "ls": 46,
+      "ss": 26,
+      "cap": "the pieces are in place",
+      "at": 0.15,
       "items": [
        {
-        "y": "2006",
         "label": "CUDA",
-        "at": 0.2
+        "sub": "2006",
+        "at": 0.5
        },
        {
-        "y": "2012",
         "label": "AlexNet",
-        "at": 0.4
-       },
-       {
-        "y": "2016",
-        "label": "DGX-1",
-        "at": 0.6
-       },
-       {
-        "y": "2019",
-        "label": "Mellanox",
+        "sub": "2012",
         "at": 0.8
        },
        {
-        "y": "?",
+        "label": "DGX-1",
+        "sub": "2016",
+        "at": 1.1
+       },
+       {
+        "label": "Mellanox",
+        "sub": "2019",
+        "at": 1.4
+       },
+       {
         "label": "the AI boom",
         "sub": "still years away",
-        "at": "boom",
-        "hi": true
+        "at": [
+         "boom",
+         -0.2
+        ]
        }
       ],
-      "x": 110
+      "foot": "first: a very different kind of [[gold rush]]",
+      "footAt": [
+       "gold",
+       -0.5
+      ]
      }
-    ],
-    "seed": 69
+    ]
    },
    "start": 150.381,
    "dur": 10.215,
@@ -1534,15 +1195,7 @@
    "snd": [
     [
      "tick",
-     150.581
-    ],
-    [
-     "tick",
-     150.781
-    ],
-    [
-     "tick",
-     150.981
+     150.881
     ],
     [
      "tick",
@@ -1550,7 +1203,15 @@
     ],
     [
      "tick",
-     152.771
+     151.481
+    ],
+    [
+     "tick",
+     151.781
+    ],
+    [
+     "tick",
+     152.571
     ]
    ]
   }

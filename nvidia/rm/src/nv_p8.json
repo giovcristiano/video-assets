@@ -7,7 +7,8 @@
    "props": {
     "q": "How do you run a five-trillion-dollar company like a startup?",
     "n": 8,
-    "title": "The Jensen Way"
+    "title": "The Jensen Way",
+    "qFirst": true
    },
    "start": 0.0,
    "dur": 10.0,
@@ -20,21 +21,28 @@
    "name": "man",
    "comp": "t",
    "props": {
+    "seed": 127,
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "jensen2",
-      "y": 110,
-      "w": 600,
-      "h": 780,
-      "x": 660,
-      "credit": "",
-      "pos": "50% 22%",
-      "cap": "Jensen Huang",
-      "at": 0.1
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Jensen Huang at Stanford, 30 April 2026 \u00b7 Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "label": "Jensen Huang",
+      "sub": "chief executive since 1993 \u00b7 photographed in 2026",
+      "pos": "50% 16%",
+      "zoom": [
+       1.02,
+       1.07
+      ],
+      "labAt": [
+       "man",
+       -0.5
+      ]
      }
     ],
-    "seed": 113
+    "flat": true
    },
    "start": 10.0,
    "dur": 2.892,
@@ -43,83 +51,45 @@
     "L_p8_01": 0.15,
     "E_p8_01": 2.392
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p8_01"
    ],
-   "snd": [
-    [
-     "paper",
-     10.0
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "reports",
    "comp": "t",
    "props": {
+    "seed": 128,
     "els": [
      {
-      "k": "m",
-      "y": 150,
-      "at": "most",
-      "text": "A TYPICAL CHIEF EXECUTIVE \u00b7 DIRECT REPORTS",
-      "s": 24,
-      "x": 140
-     },
-     {
-      "k": "org",
-      "y": 210,
-      "w": 560,
-      "n": 6,
-      "per": 6,
-      "lines": 1,
-      "d": 50,
-      "at": "five",
-      "ini": "CEO",
-      "dur": 0.6,
-      "x": 140
-     },
-     {
-      "k": "m",
-      "y": 150,
-      "at": "jh",
-      "text": "JENSEN HUANG \u00b7 DIRECT REPORTS",
-      "s": 24,
-      "x": 860
-     },
-     {
-      "k": "org",
-      "y": 210,
-      "w": 920,
-      "n": 60,
-      "per": 20,
-      "d": 36,
-      "at": [
-       "jh",
-       -0.2
-      ],
-      "ini": "JH",
-      "dur": 1.3,
-      "x": 860
-     },
-     {
-      "k": "shot",
-      "src": "ent_oneonone",
-      "y": 600,
+      "k": "zline",
       "w": 900,
-      "x": 510,
-      "hl": [],
-      "top": 70,
-      "crop": 330,
-      "cap": "Entrepreneur, 30 March 2026",
-      "at": [
-       "jh",
-       0.5
+      "ls": 130,
+      "ss": 32,
+      "cap": "people reporting directly to the chief executive",
+      "at": 0.15,
+      "items": [
+       {
+        "label": "5 to 7",
+        "sub": "most chief executives",
+        "at": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "label": "60",
+        "sub": "Jensen Huang, roughly",
+        "at": [
+         "sixty",
+         -0.4
+        ]
+       }
       ]
      }
-    ],
-    "seed": 114
+    ]
    },
    "start": 12.892,
    "dur": 7.99,
@@ -140,20 +110,12 @@
    ],
    "snd": [
     [
-     "ticks",
-     15.512,
-     8,
-     0.2
+     "tick",
+     14.712
     ],
     [
-     "ticks",
-     18.232,
-     8,
-     0.2
-    ],
-    [
-     "paper",
-     18.132
+     "tick",
+     19.022
     ]
    ]
   },
@@ -161,61 +123,62 @@
    "name": "oneonone",
    "comp": "t",
    "props": {
+    "seed": 129,
     "els": [
      {
-      "k": "zroom",
-      "y": 0,
-      "cx": 1450,
-      "cy": 560,
-      "r": 310,
-      "n": 60,
+      "k": "zshot",
+      "src": "ent_oneonone",
+      "at": 0.15,
+      "w": 1300,
+      "hl": [],
+      "top": 70,
+      "crop": 330,
+      "cap": "Entrepreneur, 30 March 2026",
+      "out": [
+       "q1",
+       -0.7
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cI don\u2019t have one-on-ones with them because it\u2019s [[impossible]].\u201d",
+      "s": 74,
+      "w": 1280,
       "at": [
+       "q1",
+       -0.4
+      ],
+      "by": "Jensen Huang \u00b7 Lex Fridman Podcast, 2026",
+      "byAt": [
+       "q1",
+       0.5
+      ],
+      "out": [
        "front",
        -0.5
-      ],
-      "hit": "q2",
-      "mid": "a problem",
-      "sfx": [
-       [
-        "ticks",
-        [
-         "front",
-         -0.5
-        ],
-        12,
-        0.1
-       ],
-       [
-        "whoosh1",
-        "q2"
-       ]
-      ],
-      "x": 0
+      ]
      },
      {
-      "k": "quote",
-      "text": "I don't have one-on-ones with them because it's impossible.",
-      "who": "Jensen Huang",
-      "at": "q1",
-      "x": 130,
-      "y": 170,
-      "w": 900,
-      "s": 60,
-      "where": "Lex Fridman Podcast, 2026",
-      "photo": "jensen1_av"
-     },
-     {
-      "k": "quote",
-      "text": "We present a problem, and all of us attack it.",
-      "who": "Jensen Huang",
-      "at": "q2",
-      "x": 130,
-      "y": 650,
-      "w": 900,
-      "s": 60
+      "k": "zwords",
+      "top": "problems get solved in front of everyone",
+      "text": "\u201cWe present a problem, and all of us [[attack it]].\u201d",
+      "s": 78,
+      "w": 1280,
+      "at": [
+       "front",
+       -0.3
+      ],
+      "textAt": [
+       "q2",
+       -0.2
+      ],
+      "by": "Jensen Huang",
+      "byAt": [
+       "q2",
+       0.8
+      ]
      }
-    ],
-    "seed": 115
+    ]
    },
    "start": 20.882,
    "dur": 14.42,
@@ -236,22 +199,8 @@
    ],
    "snd": [
     [
-     "ticks",
-     30.012,
-     12,
-     0.1
-    ],
-    [
-     "whoosh1",
-     32.002
-    ],
-    [
-     "msg",
-     25.162
-    ],
-    [
-     "msg",
-     32.002
+     "paper",
+     20.882
     ]
    ]
   },
@@ -259,83 +208,36 @@
    "name": "office",
    "comp": "t",
    "props": {
+    "seed": 130,
     "els": [
      {
-      "k": "zrooms",
-      "y": 150,
-      "at": 0.2,
-      "sfx": [
-       [
-        "ticks",
-        0.4,
-        6,
-        1.1
-       ]
-      ],
-      "x": 130
-     },
-     {
-      "k": "t",
-      "y": 760,
-      "at": "office",
+      "k": "zwords",
       "text": "no fixed office",
-      "s": 60,
-      "wt": 750,
-      "x": 140
+      "s": 130,
+      "at": [
+       "office",
+       -0.2
+      ],
+      "out": [
+       "seven",
+       -0.6
+      ]
      },
      {
-      "k": "cal",
-      "y": 200,
-      "w": 560,
-      "at": "seven",
-      "title": "Every week",
-      "days": 7,
-      "first": 0,
-      "marks": {
-       "1": [
-        "seven",
-        0.0
-       ],
-       "2": [
-        "seven",
-        0.12
-       ],
-       "3": [
-        "seven",
-        0.24
-       ],
-       "4": [
-        "seven",
-        0.36
-       ],
-       "5": [
-        "seven",
-        0.48
-       ],
-       "6": [
-        "seven",
-        0.6
-       ],
-       "7": [
-        "seven",
-        0.72
-       ]
-      },
-      "x": 1220
-     },
-     {
-      "k": "t",
-      "y": 560,
-      "at": "awake",
-      "text": "working, or thinking about work, every waking moment",
-      "s": 38,
-      "c": "sub",
-      "w": 560,
-      "x": 1220
+      "k": "znum",
+      "text": "7 [[days a week]]",
+      "s": 190,
+      "at": [
+       "seven",
+       -0.35
+      ],
+      "sub": "working, or thinking about work, every waking moment",
+      "subAt": [
+       "awake",
+       -0.3
+      ]
      }
-    ],
-    "seed": 116,
-    "src": "Source: Fortune, 12 November 2024."
+    ]
    },
    "start": 35.302,
    "dur": 8.88,
@@ -355,38 +257,8 @@
    ],
    "snd": [
     [
-     "ticks",
-     35.702,
-     6,
-     1.1
-    ],
-    [
      "ui",
-     38.452
-    ],
-    [
-     "ui",
-     38.572
-    ],
-    [
-     "ui",
-     38.692
-    ],
-    [
-     "ui",
-     38.812
-    ],
-    [
-     "ui",
-     38.932
-    ],
-    [
-     "ui",
-     39.052
-    ],
-    [
-     "ui",
-     39.172
+     38.102
     ]
    ]
   },
@@ -394,51 +266,22 @@
    "name": "haas",
    "comp": "t",
    "props": {
+    "seed": 131,
     "els": [
      {
-      "k": "zlayers",
-      "y": 250,
-      "w": 580,
-      "at": [
-       "arm",
-       -0.2
-      ],
-      "reach": [
+      "k": "zwords",
+      "text": "A boss known for reaching down into [[different layers]] of the organization.",
+      "s": 70,
+      "w": 1300,
+      "at": 0.3,
+      "textAt": [
        "layers",
-       -0.2
+       -1.2
       ],
-      "sfx": [
-       [
-        "whoosh1",
-        [
-         "layers",
-         -0.2
-        ]
-       ]
-      ],
-      "x": 140
-     },
-     {
-      "k": "logo",
-      "y": 170,
-      "name": "arm",
-      "h": 84,
-      "at": "arm",
-      "x": 830
-     },
-     {
-      "k": "quote",
-      "text": "A boss known for reaching down into different layers of the organization.",
-      "who": "Rene Haas, chief executive of Arm, formerly at Nvidia",
-      "at": "layers",
-      "x": 820,
-      "y": 320,
-      "w": 980,
-      "s": 62,
-      "para": true
+      "by": "Rene Haas, chief executive of Arm, formerly at Nvidia \u00b7 paraphrased",
+      "byAt": 0.4
      }
-    ],
-    "seed": 117
+    ]
    },
    "start": 44.182,
    "dur": 7.36,
@@ -452,58 +295,79 @@
    "lines": [
     "p8_08"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     47.642
-    ],
-    [
-     "pop",
-     44.322
-    ],
-    [
-     "msg",
-     47.842
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "still",
    "comp": "t",
    "props": {
+    "seed": 132,
     "els": [
      {
-      "k": "hud",
-      "y": 180,
-      "at": "thirty",
-      "label": "DECEMBER 2025 \u00b7 STILL",
-      "value": "30",
-      "unit": "DAYS",
-      "s": 190,
-      "x": 425
+      "k": "zphoto",
+      "src": "riva128",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A RIVA 128 chip \u00b7 Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "Three decades after the RIVA 128",
+      "zoom": [
+       1.1,
+       1.03
+      ],
+      "b": 0.8,
+      "labAt": [
+       "three",
+       0.2
+      ],
+      "out": [
+       "dec",
+       -0.55
+      ]
      },
      {
-      "k": "t",
-      "y": 500,
-      "at": "leave",
-      "text": "the feeling [[doesn't leave]]",
-      "s": 52,
-      "wt": 700,
-      "x": 435
+      "k": "znum",
+      "text": "30 [[days]]",
+      "s": 250,
+      "cap": "December 2025 \u00b7 the feeling of being",
+      "capAt": [
+       "dec",
+       -0.3
+      ],
+      "at": [
+       "thirty",
+       -0.35
+      ],
+      "sub": "from going out of business: it [[doesn\u2019t leave]]",
+      "subAt": [
+       "leave",
+       -0.3
+      ],
+      "out": [
+       "vp",
+       -0.5
+      ]
      },
      {
-      "k": "quote",
-      "text": "Working at Nvidia feels existential every day.",
-      "who": "an Nvidia vice president",
-      "at": "exist",
-      "x": 425,
-      "y": 660,
-      "w": 1100,
-      "s": 52,
-      "para": true
+      "k": "zwords",
+      "text": "Working at Nvidia feels [[existential]] every day.",
+      "s": 80,
+      "w": 1300,
+      "at": [
+       "vp",
+       -0.2
+      ],
+      "textAt": [
+       "exist",
+       -0.8
+      ],
+      "by": "an Nvidia vice president \u00b7 paraphrased",
+      "byAt": [
+       "vp",
+       -0.1
+      ]
      }
     ],
-    "seed": 118
+    "flat": true
    },
    "start": 51.542,
    "dur": 18.925,
@@ -527,11 +391,7 @@
    "snd": [
     [
      "ui",
-     60.242
-    ],
-    [
-     "msg",
-     67.662
+     59.892
     ]
    ]
   },
@@ -539,38 +399,29 @@
    "name": "stay",
    "comp": "t",
    "props": {
+    "seed": 133,
     "els": [
      {
-      "k": "m",
-      "y": 220,
-      "at": 0.2,
-      "text": "JENSEN HUANG'S DIRECT REPORTS \u00b7 2023",
-      "s": 30,
-      "x": 330
-     },
-     {
-      "k": "people",
-      "y": 300,
-      "n": 60,
-      "keep": 7,
-      "per": 20,
-      "d": 46,
-      "g": 18,
-      "at": "stay",
-      "killAt": "seven",
-      "x": 330
-     },
-     {
-      "k": "t",
-      "y": 560,
-      "at": "twenty",
-      "text": "[[7]] had been at Nvidia for more than 20 years",
-      "s": 48,
-      "x": 330
+      "k": "znum",
+      "to": 7,
+      "s": 300,
+      "cap": "and yet people stay \u00b7 by 2023, of his direct reports",
+      "capAt": [
+       "stay",
+       -0.2
+      ],
+      "at": [
+       "seven",
+       -0.35
+      ],
+      "dur": 0.6,
+      "sub": "had been at Nvidia for more than [[20 years]]",
+      "subAt": [
+       "twenty",
+       -0.3
+      ]
      }
-    ],
-    "seed": 119,
-    "src": "Source: Yahoo Finance, 13 October 2023."
+    ]
    },
    "start": 70.467,
    "dur": 7.47,
@@ -587,14 +438,13 @@
    ],
    "snd": [
     [
-     "ticks",
-     71.087,
-     8,
-     0.1
+     "roll",
+     73.227,
+     73.827
     ],
     [
-     "power",
-     73.577
+     "land",
+     73.827
     ]
    ]
   },
@@ -602,41 +452,67 @@
    "name": "family",
    "comp": "t",
    "props": {
+    "seed": 134,
     "els": [
      {
-      "k": "ztree",
-      "y": 0,
-      "lori": "p_lori2",
-      "su": "p_su",
-      "sfx": [
-       [
-        "pop",
-        "wife"
-       ],
-       [
-        "tick",
-        "kids"
-       ],
-       [
-        "pop",
-        "amd"
-       ],
-       [
-        "pop",
-        "su"
-       ],
-       [
-        "whoosh1",
-        [
-         "cousin",
-         -0.3
-        ]
-       ]
+      "k": "zwho",
+      "photo": "p_lori2",
+      "pos": "50% 24%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Lori Huang",
+      "role": "his wife \u00b7 once his lab partner",
+      "at": [
+       "wife",
+       -0.4
       ],
-      "x": 0
+      "quote": "Both of their children work at Nvidia.",
+      "quoteAt": [
+       "kids",
+       -0.2
+      ],
+      "qs": 40,
+      "tw": 760,
+      "out": [
+       "amd",
+       -0.6
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "the chief executive of AMD, Nvidia\u2019s main rival in graphics chips?",
+      "s": 62,
+      "w": 1200,
+      "at": [
+       "amd",
+       -0.3
+      ],
+      "out": [
+       "su",
+       -0.55
+      ]
+     },
+     {
+      "k": "zwho",
+      "photo": "p_su",
+      "pos": "50% 26%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Lisa Su",
+      "role": "chief executive of AMD",
+      "at": [
+       "su",
+       -0.4
+      ],
+      "quote": "His [[cousin]].",
+      "quoteAt": [
+       "cousin",
+       -0.15
+      ],
+      "qs": 64,
+      "tw": 700
      }
-    ],
-    "seed": 120
+    ]
    },
    "start": 77.937,
    "dur": 14.937,
@@ -659,23 +535,11 @@
    "snd": [
     [
      "pop",
-     80.467
-    ],
-    [
-     "tick",
-     83.077
+     80.067
     ],
     [
      "pop",
-     86.64
-    ],
-    [
-     "pop",
-     90.07
-    ],
-    [
-     "whoosh1",
-     90.97
+     89.67
     ]
    ]
   },
@@ -683,75 +547,58 @@
    "name": "priem",
    "comp": "t",
    "props": {
+    "seed": 135,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_officers",
-      "y": 90,
-      "w": 1300,
-      "x": 310,
+      "at": 0.2,
+      "w": 1500,
       "hl": [
        {
         "b": [
-         535,
-         0,
-         733,
-         30
+         13,
+         212,
+         882,
+         27
         ],
-        "at": "other"
+        "at": [
+         "priem",
+         -0.1
+        ]
        }
       ],
       "cap": "Nvidia's IPO prospectus, 1999: the officers",
-      "at": 0.1
+      "out": [
+       "ret",
+       -1.0
+      ]
      },
      {
-      "k": "rail",
-      "y": 440,
-      "w": 1300,
-      "s": 42,
-      "rh": 142,
-      "lw": 96,
-      "mh": 82,
-      "title": "CURTIS PRIEM \u00b7 CO-FOUNDER",
-      "at": "priem",
-      "items": [
-       {
-        "head": "Chief technical officer",
-        "sub": "for about a decade",
-        "at": "cto",
-        "photo": "p_priem"
-       },
-       {
-        "icon": "door-open",
-        "c": "sub",
-        "head": "Retired",
-        "sub": "2003",
-        "at": "ret"
-       },
-       {
-        "icon": "trending-down",
-        "c": "red",
-        "head": "Shares still held by 2006",
-        "sub": "[[none]]",
-        "ac": "red",
-        "at": "sold"
-       }
+      "k": "zwho",
+      "photo": "p_priem",
+      "pos": "50% 22%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Curtis Priem",
+      "role": "co-founder \u00b7 retired in 2003",
+      "at": [
+       "ret",
+       -0.65
       ],
-      "x": 330
-     },
-     {
-      "k": "drain",
-      "y": 770,
-      "w": 620,
-      "h": 60,
-      "label": "HIS NVIDIA SHARES",
-      "at": "ret",
-      "drainAt": "sold",
-      "c": "red",
-      "x": 1080
+      "roleAt": [
+       "ret",
+       -0.2
+      ],
+      "quote": "By 2006 he had sold [[every share]] he owned.",
+      "quoteAt": [
+       "sold",
+       -0.3
+      ],
+      "qs": 44,
+      "tw": 780
      }
-    ],
-    "seed": 121
+    ]
    },
    "start": 92.874,
    "dur": 12.7,
@@ -775,27 +622,11 @@
     ],
     [
      "mark",
-     93.154
+     94.914
     ],
     [
-     "tick",
-     96.514
-    ],
-    [
-     "tick",
-     99.354
-    ],
-    [
-     "tick",
-     102.984
-    ],
-    [
-     "ui",
-     99.354
-    ],
-    [
-     "power",
-     102.984
+     "pop",
+     98.704
     ]
    ]
   },
@@ -803,13 +634,29 @@
    "name": "seventy",
    "comp": "t",
    "props": {
+    "seed": 136,
     "els": [
      {
-      "k": "shot",
+      "k": "znum",
+      "cap": "Priem's share of Nvidia at the IPO",
+      "to": 12.8,
+      "dec": 1,
+      "unit": "%",
+      "capAt": 0.3,
+      "at": [
+       "ipo",
+       -0.35
+      ],
+      "dur": 0.9,
+      "out": [
+       "forbes",
+       -0.6
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "forbes_priem",
-      "y": 110,
-      "w": 1000,
-      "x": 120,
+      "w": 1300,
       "hl": [
        {
         "b": [
@@ -818,56 +665,39 @@
          497,
          122
         ],
-        "at": "seventy"
+        "at": [
+         "seventy",
+         -0.2
+        ]
        }
       ],
       "cap": "Forbes, 26 November 2023",
+      "out": [
+       "gave",
+       -0.75
+      ],
       "at": [
        "forbes",
-       -0.5
+       -0.4
       ]
      },
      {
-      "k": "ring",
-      "y": 130,
-      "at": [
-       "ipo",
-       -0.3
-      ],
-      "pct": 12.8,
-      "d": 340,
-      "th": 40,
-      "dec": 1,
-      "label": "his share at the IPO",
-      "x": 1260
-     },
-     {
-      "k": "num",
-      "y": 660,
-      "at": [
-       "gave",
-       -0.3
-      ],
+      "k": "znum",
+      "cap": "given to his old university instead",
+      "pre": "$",
       "to": 275,
       "unit": "M",
-      "s": 190,
-      "dur": 1.0,
-      "x": 1160
-     },
-     {
-      "k": "t",
-      "y": 880,
+      "capAt": [
+       "gave",
+       -0.55
+      ],
       "at": [
        "gave",
-       0.6
+       -0.35
       ],
-      "text": "given to his old university instead",
-      "s": 34,
-      "c": "sub",
-      "x": 1170
+      "dur": 1.0
      }
-    ],
-    "seed": 122
+    ]
    },
    "start": 105.574,
    "dur": 16.19,
@@ -888,30 +718,30 @@
    ],
    "snd": [
     [
+     "roll",
+     106.954,
+     107.854
+    ],
+    [
+     "land",
+     107.854
+    ],
+    [
      "paper",
-     110.124
+     110.224
     ],
     [
      "mark",
-     113.944
+     113.744
     ],
     [
      "roll",
-     107.004,
-     108.204
+     116.674,
+     117.674
     ],
     [
      "land",
-     108.204
-    ],
-    [
-     "roll",
-     116.724,
-     117.724
-    ],
-    [
-     "land",
-     117.724
+     117.674
     ]
    ]
   },
@@ -919,78 +749,49 @@
    "name": "never",
    "comp": "t",
    "props": {
+    "seed": 137,
     "els": [
      {
-      "k": "photo",
-      "src": "jensen1",
-      "y": 120,
-      "w": 560,
-      "h": 740,
-      "x": 140,
-      "credit": "",
+      "k": "zwho",
+      "photo": "jensen1",
       "pos": "40% 20%",
-      "cap": "Jensen Huang never left",
-      "at": 0.1
-     },
-     {
-      "k": "m",
-      "y": 200,
-      "at": "forbes",
-      "text": "HIS FORTUNE \u00b7 FORBES \u00b7 2026",
-      "s": 30,
-      "x": 820
-     },
-     {
-      "k": "t",
-      "y": 250,
-      "at": [
-       "two",
-       -0.4
+      "pw": 420,
+      "ph": 520,
+      "name": "Jensen Huang",
+      "role": "never left",
+      "note": "photographed in 2026",
+      "at": 0.15,
+      "roleAt": [
+       "never",
+       -0.1
       ],
-      "text": "above",
-      "s": 40,
-      "c": "sub",
-      "x": 824
-     },
-     {
-      "k": "num",
-      "y": 290,
-      "at": [
-       "two",
+      "out": [
+       "forbes",
        -0.3
-      ],
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "his fortune \u00b7 Forbes, 2026 \u00b7 above",
+      "pre": "$",
       "to": 200,
       "unit": "B",
-      "s": 300,
-      "dur": 1.1,
-      "x": 810
-     },
-     {
-      "k": "ring",
-      "y": 560,
+      "capAt": [
+       "forbes",
+       -0.1
+      ],
       "at": [
+       "two",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "he owns about [[3.6%]] of Nvidia \u00b7 more than any other individual",
+      "subAt": [
        "own",
        -0.3
-      ],
-      "pct": 3.6,
-      "d": 300,
-      "th": 36,
-      "dec": 1,
-      "label": "of Nvidia",
-      "x": 1420
-     },
-     {
-      "k": "t",
-      "y": 660,
-      "at": "own",
-      "text": "more than any other individual",
-      "s": 40,
-      "c": "sub",
-      "w": 520,
-      "x": 824
+      ]
      }
-    ],
-    "seed": 123
+    ]
    },
    "start": 121.764,
    "dur": 12.45,
@@ -1011,26 +812,17 @@
    ],
    "snd": [
     [
-     "paper",
-     121.764
+     "pop",
+     121.914
     ],
     [
      "roll",
-     126.394,
-     127.494
+     126.344,
+     127.344
     ],
     [
      "land",
-     127.494
-    ],
-    [
-     "roll",
-     129.304,
-     130.504
-    ],
-    [
-     "land",
-     130.504
+     127.344
     ]
    ]
   },
@@ -1038,13 +830,13 @@
    "name": "fine",
    "comp": "t",
    "props": {
+    "seed": 138,
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "k10_succession",
-      "y": 280,
-      "w": 1700,
-      "x": 110,
+      "at": 0.3,
+      "w": 1780,
       "hl": [
        {
         "b": [
@@ -1053,8 +845,10 @@
          637,
          19
         ],
-        "at": "dep",
-        "d": 0.9
+        "at": [
+         "dep",
+         -0.1
+        ]
        },
        {
         "b": [
@@ -1063,15 +857,54 @@
          433,
          19
         ],
-        "at": "succ",
-        "d": 0.8
+        "at": [
+         "succ",
+         -0.1
+        ]
        }
       ],
       "cap": "Nvidia's annual report for fiscal 2026 \u00b7 risk factors \u00b7 filed with the SEC",
-      "at": 0.1
+      "out": [
+       "dep",
+       1.9
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201chighly dependent on the services of our [[longstanding executive team]]\u201d",
+      "s": 72,
+      "w": 1300,
+      "at": [
+       "dep",
+       2.1
+      ],
+      "by": "Nvidia's annual report, fiscal 2026",
+      "out": [
+       "list",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "and in its list of things that could go wrong",
+      "text": "\u201cFailure to ensure effective [[succession planning]]\u201d",
+      "s": 78,
+      "w": 1300,
+      "at": [
+       "list",
+       -0.3
+      ],
+      "textAt": [
+       "succ",
+       -0.3
+      ],
+      "by": "Nvidia's annual report, fiscal 2026",
+      "byAt": [
+       "succ",
+       0.9
+      ]
      }
-    ],
-    "seed": 124
+    ]
    },
    "start": 134.214,
    "dur": 17.41,
@@ -1097,11 +930,11 @@
     ],
     [
      "mark",
-     139.794
+     139.694
     ],
     [
      "mark",
-     147.934
+     147.834
     ]
    ]
   },
@@ -1109,81 +942,36 @@
    "name": "nochair",
    "comp": "t",
    "props": {
+    "seed": 139,
     "els": [
      {
-      "k": "m",
-      "y": 170,
-      "at": 0.1,
-      "text": "NVIDIA \u00b7 1993 TO 2026",
-      "s": 30,
-      "cx": true
-     },
-     {
-      "k": "t",
-      "y": 220,
-      "at": "never",
-      "text": "[[1]]",
-      "s": 440,
-      "wt": 850,
-      "x": 480
-     },
-     {
-      "k": "t",
-      "y": 720,
-      "at": "never",
-      "text": "chief executive",
-      "s": 54,
-      "wt": 700,
-      "x": 400
-     },
-     {
-      "k": "t",
-      "y": 220,
-      "at": "chair",
-      "text": "0",
-      "s": 440,
-      "wt": 850,
-      "c": "red",
-      "x": 1170
-     },
-     {
-      "k": "t",
-      "y": 720,
-      "at": "chair",
-      "text": "chairmen of the board",
-      "s": 54,
-      "wt": 700,
-      "x": 1040
-     },
-     {
-      "k": "bar",
-      "y": 870,
-      "w": 1200,
-      "h": 8,
+      "k": "zline",
+      "w": 860,
+      "ls": 210,
+      "ss": 34,
+      "y": 600,
+      "cap": "Nvidia, 1993 to 2026",
       "at": 0.2,
-      "dur": 4,
-      "x": 360
-     },
-     {
-      "k": "t",
-      "y": 890,
-      "at": 0.2,
-      "text": "1993",
-      "s": 30,
-      "c": "dim",
-      "x": 360
-     },
-     {
-      "k": "t",
-      "y": 890,
-      "at": 0.2,
-      "text": "2026",
-      "s": 30,
-      "c": "dim",
-      "x": 1490
+      "items": [
+       {
+        "label": "1",
+        "sub": "chief executive",
+        "at": [
+         "never",
+         -0.3
+        ]
+       },
+       {
+        "label": "0",
+        "sub": "chairmen of the board",
+        "at": [
+         "chair",
+         -0.3
+        ]
+       }
+      ]
      }
-    ],
-    "seed": 125
+    ]
    },
    "start": 151.624,
    "dur": 7.2,
@@ -1197,62 +985,58 @@
    "lines": [
     "p8_21"
    ],
-   "snd": []
+   "snd": [
+    [
+     "tick",
+     153.564
+    ],
+    [
+     "tick",
+     156.774
+    ]
+   ]
   },
   {
    "name": "island",
    "comp": "t",
    "props": {
+    "seed": 140,
     "els": [
      {
-      "k": "avatar",
-      "y": 250,
-      "w": 500,
-      "at": "one",
-      "photo": "jensen1_av",
-      "name": "One man",
-      "size": 320,
-      "x": 200
-     },
-     {
-      "k": "zisland",
-      "y": 130,
-      "s": 640,
-      "at": "island",
-      "sfx": [
-       [
-        "land",
-        "island"
-       ]
-      ],
-      "x": 960
-     },
-     {
-      "k": "photo",
-      "src": "taipei",
-      "y": 560,
-      "w": 400,
-      "h": 270,
-      "x": 1420,
-      "credit": "",
-      "cap": "Taipei",
-      "capS": 26,
+      "k": "zwords",
+      "top": "the first thing",
+      "text": "One man.",
+      "s": 150,
       "at": [
+       "one",
+       -0.35
+      ],
+      "out": [
        "island",
-       0.5
+       -0.75
       ]
      },
      {
-      "k": "t",
-      "y": 800,
-      "at": "island",
-      "text": "One island",
-      "s": 70,
-      "wt": 800,
-      "x": 1010
+      "k": "zphoto",
+      "src": "taipei",
+      "ext": "jpg",
+      "at": [
+       "island",
+       -0.6
+      ],
+      "credit": "Taipei, Taiwan \u00b7 Photo: Debjyoti Bardhan \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "label": "One island",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "island",
+       -0.15
+      ]
      }
     ],
-    "seed": 126
+    "flat": true
    },
    "start": 158.824,
    "dur": 7.235,
@@ -1270,20 +1054,7 @@
     "p8_22",
     "p8_23"
    ],
-   "snd": [
-    [
-     "pop",
-     160.194
-    ],
-    [
-     "land",
-     163.054
-    ],
-    [
-     "paper",
-     163.304
-    ]
-   ]
+   "snd": []
   }
  ],
  "lines": [
