@@ -544,3 +544,12 @@ Gio at 23:59: "im going to sleep redo both videos like we just established is th
 - Disk: removed my own regenerable intermediates (chunk folders and video-only joins in `nvidia/rm/out/nvf`, the music and effects stems in both `h1/out` folders). The finished `Part*.mp4` files and all masters are untouched.
 - SpaceX render: job 1 (parts 1 to 4) started 00:09:41; part 1 finished 00:33 (6,492 frames, 0 decode errors). Jobs 2 (`5 6 7 8`) and 3 (`9 10 11`) follow, then `h1/final.sh`.
 - Still to do for Nvidia: mix all parts, render into a new folder (not `nvf`) after SpaceX finishes, join, verify, replace the master on `hd-master`.
+
+### 00:50 to 01:00 — Nvidia: more real pictures, the mix, the render scripts
+
+- Wikimedia Commons still answers 429 to this machine (one request at 00:47, not repeated). So the extra pictures came from what the repo already holds: ten place photographs from the first film's pack (`assets/photos/P*.jpg`, all CC, credits carried into `nvidia/h1/photos.json`): the Pioneer Building (OpenAI's early home), the San Francisco skyline at night (2017), a data-centre aisle, a data centre in China, Google's campus, the Capitol at dusk, and four more not yet used (`sf_view`, `sf_gate`, `sf_ferry`, `capitol_dusk2`). Plus the Royal Society portrait of Elon Musk from the SpaceX pack (chapter 4, captioned with its year). Each was looked at before use.
+- Where they went: chapter 4 `dgx` and `openai`, chapter 6 `runs` and `want`, chapter 8 `office`, chapter 10 `sixty`, chapter 11 `house` and the last scene (`thirteen` now ends on the headquarters). Two quotes became portraits with the quote (chapter 9 `top`, chapter 11 `email`).
+- Count after this: 41 full-frame photographs, 76 captures, 16 portraits, against about 210 beats of type.
+- **Music is 2 dB lower in Nvidia too** (`MUSIC_TRIM` in `nvidia/h1/mixlib.py`, same as SpaceX). Gio said it of SpaceX; the two films share their beds and levels. All eleven parts are mixed: 35:30.
+- Render scripts: `nvidia/h1/render_parts.sh <parts>` renders into `rm/out/nvg` (the old parts stay in `rm/out/nvf`), `nvidia/h1/final5.sh` joins them into `Nvidia_full_1080p_v5.mp4`. `h1/describe.py` reads its chapter times from `nvg`.
+- `nvidia/h1/zpick.py <out.jpg> <part>:<scene>:<fraction> …` draws chosen moments from any parts on one sheet.

@@ -3,7 +3,7 @@ from ed5 import *
 PR = 'Nvidia press release, 12 November 2026'
 e(11, 'sunday', [Z('zdate', top='Sunday', text='November [[8]] 2026', sub="Jensen Huang sends an email to Nvidia's employees", at=['sun', -.5], subAt=['email', -.7])], flat=False)
 e(11, 'email', [Z('zline', w=1320, ls=50, ss=28, cap="his email to Nvidia's employees · paraphrased", at=.2, items=[dict(label='He admits it', sub='unfaithful to his wife', at=['admit', -.3]), dict(label='He apologises', sub='to his family, and to them', at=['apol', -.3]), dict(label='Full responsibility', sub='he says he takes it', at=['resp', -.3])], out=['q', -1.3]),
-  Z('zwords', top='one line reads', text='“There is no excuse for what I did.”', s=92, w=1300, at=['q', -1.1], textAt=['q', -.2], by='Jensen Huang, in the email', byAt=['q', 1.4])], flat=False)
+  Z('zwho', photo='jensen2', pos='50% 18%', pw=420, ph=520, top='one line reads', name='Jensen Huang', role='in the email', note='photographed in April 2026', at=['q', -1.1], quote='“There is no excuse for what I did.”', quoteAt=['q', -.2], qs=58, tw=820)], flat=False)
 e(11, 'board', [Z('zlist', title='the board · the same day', w=1320, s=48, at=.3, items=[dict(text='Says it has confidence in him', at=['conf', -.3]), dict(text='Opens an independent investigation, with outside lawyers', at=['inv', -.3]), dict(text='Huang says he supports it', at=['supp', -.3]),
   dict(text='No reason to believe national security was compromised', at=['sec', -.5])])], flat=False)
 e(11, 'tuesday', [Z('zdate', top='Tuesday', text='November [[10]] 2026', at=.15, out=['att', -1.2]),
@@ -29,11 +29,11 @@ e(11, 'open', [Z('zwords', top='Jensen Huang says · paraphrased', text='he woul
 e(11, 'petition', [Z('znum', cap='a petition to bring him back · signatures', to=178000, capAt=.2, at=['sig', -.35], dur=1.3, out=['pres', -.45]),
   Z('zwords', top='the President of the United States says', text='he certainly [[wouldn’t mind]]', s=104, at=['pres', -.25], textAt=['mind', -.3], out=['cook', -1.7]),
   Z('zwords', top='and, in a separate post, floats a replacement', text='Tim Cook', s=150, at=['cook', -1.5], textAt=['cook', -.2])], flat=False)
-e(11, 'house', [ph('capitol', 0, 'Three committees of the House', 'Huang agrees to answer their questions behind closed doors', what='The U.S. Capitol', zoom=[1.03, 1.1], labAt=['three', -.3], subAt=['three', 2.4], out=['dec', -2.2]),
+e(11, 'house', [ph('capitol_dusk', 0, 'Three committees of the House', 'Huang agrees to answer their questions behind closed doors', what='The U.S. Capitol', zoom=[1.03, 1.1], labAt=['three', -.3], subAt=['three', 2.4], out=['dec', -2.2]),
   zc('house_head', ['dec', -2.0], marks=[('agree', ['dec', -1.5])], w=1300, cap='House Foreign Affairs Committee, 17 November 2026', out=['dec', -.35]),
   Z('zline', w=900, ls=68, ss=30, cap='behind closed doors', at=['dec', -.2], items=[dict(label='1 December', sub='Jensen Huang', at=['dec', -.1]), dict(label='2 December', sub="Nvidia's top lawyer", at=['law', -.1])], out=['q', -2.2]),
   zc('house_quote', ['q', -2.0], marks=[('breach', ['q', -.1])], w=1560, cap="The committees' statement, 17 November 2026", out=['senate', -.6]),
-  Z('zwords', text='The chairman of the Senate Banking Committee wants him to [[testify]] as well', s=66, w=1300, at=['senate', -.35])])
+  ph('capitol', ['senate', -.45], 'The Senate Banking Committee', 'its chairman wants Huang to testify as well', what='The U.S. Capitol', zoom=[1.08, 1.02], labAt=['senate', -.1])])
 e(11, 'probes', [Z('zlist', title='reported · not confirmed by the company', w=1400, s=46, at=.15, items=[dict(text='The Wall Street Journal: the SEC is looking into the company', at=.3), dict(text='Fortune: a Justice Department investigation into Megaspeed', at=['fortune', -.2]),
   dict(text='Megaspeed: it has done nothing wrong; the executive left in August 2025', at=['mega', -.2])])], flat=False)
 e(11, 'value', [Z('znum', cap='market value gone since the resignation: about', pre='−$', to=410, unit='B', capAt=.3, at=['gone', -.35], dur=1.2)], flat=False)
@@ -43,6 +43,6 @@ e(11, 'known', [Z('zlist', title='confirmed · as of 17 November 2026', w=1460, 
   Z('zline', w=960, ls=80, ss=30, at=['noev', -.4], items=[dict(label='No evidence', sub='made public that a single secret changed hands', at=['noev', -.2]), dict(label='No charges', sub='no one has been charged', at=['nochg', -.2])])], flat=False)
 e(11, 'business', [Z('znum', cap='the business: the best three months in its history', pre='$', to=115.8, dec=1, unit='B', capAt=['biz', -.2], at=['best', -.3], dur=1.2, **{'from': 57})], flat=False)
 e(11, 'thirty', [Z('znum', text='30 [[days]]', s=260, cap='for thirty-three years, he told his employees Nvidia was', capAt=.2, at=['thirty', -.35], sub='from the end · he was [[wrong]] about the company', subAt=['wrong', -.3])], flat=False)
-e(11, 'thirteen', [Z('znum', cap='from the first report in The New York Times to his resignation', text='13 [[days]]', s=280, capAt=['first', -.2], at=['took', -.35], out=['same', -.55]),
-  Z('zwords', top='is Nvidia the same company without him?', text='Nobody knows yet.', s=120, at=['same', -.35], textAt=['nobody', -.2])], flat=False)
+e(11, 'thirteen', [Z('znum', cap='from the first report in The New York Times to his resignation', text='13 [[days]]', s=280, capAt=['first', -.2], at=['took', -.35], out=['same', -.6]),
+  ph('nv_hq', ['same', -.45], 'Nobody knows yet.', what="Nvidia's headquarters, Santa Clara", b=.72, zoom=[1.02, 1.1], labAt=['nobody', -.2])])
 e(11, 'outro', [t('Tycoon Media', 360, at=.4, s=120, wt=750), t('subscribe for the next one', 560, at=['sub', -.2], s=50, c='sub'), t('which company should it be?', 640, at=['next', -1.0], s=50, c='sub')], flat=True)

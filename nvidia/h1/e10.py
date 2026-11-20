@@ -15,8 +15,9 @@ e(10, 'deal15', [ph('whitehouse', 0, 'August 2025: a deal', 'Nvidia can sell the
 e(10, 'beijing', [Z('zveil', at=['summ', -.7], o=.95),
   zc('cac_h20', ['summ', -.5], marks=[('summon', ['summ', -.1]), ('date', ['summ', .6]), ('backdoor', ['back', -.2])], w=1500, cap="Cyberspace Administration of China, 31 July 2025 · the title says it summoned Nvidia over 'backdoor' security risks in the H20", out=['blog', -.6]),
   zs('nv_backdoors', ['blog', -.4], w=1640, crop=95, cap="Nvidia's own blog, 5 August 2025")], map=KEEP)
-e(10, 'sixty', [Z('znum', cap='Beijing restricts the sales · the H20 deal brings in about', pre='$', to=60, unit='M', capAt=['help', 1.3], at=['sixty', -.35], dur=1.0, sub='China, before: about [[$17B]] a year', subAt=['sixty', .9], out=['reg', -.65]),
-  zc('samr_law', ['reg', -.45], marks=[('viol', ['law', -.6]), ('further', ['law', .3]), ('law', ['law', .9])], w=1100, cap="China's market regulator, 15 September 2025 · the title says Nvidia violated the Anti-Monopoly Law and faces further investigation")], flat=False)
+e(10, 'sixty', [ph('dc_china', 0, 'Beijing restricts the sales', 'pictured: a data centre in China', what='A data centre in China (CNPC)', zoom=[1.03, 1.1], b=.85, labAt=['help', 1.3], out=['sixty', -.85]),
+  Z('znum', cap='the H20 deal brings in about', pre='$', to=60, unit='M', capAt=['sixty', -.65], at=['sixty', -.35], dur=1.0, sub='China, before: about [[$17B]] a year', subAt=['sixty', .9], out=['reg', -.65]),
+  zc('samr_law', ['reg', -.45], marks=[('viol', ['law', -.6]), ('further', ['law', .3]), ('law', ['law', .9])], w=1100, cap="China's market regulator, 15 September 2025 · the title says Nvidia violated the Anti-Monopoly Law and faces further investigation")])
 e(10, 'zero', [zc('toms_95', .3, marks=[('95', ['q', .9]), ('zero', ['zero', -.1])], w=1300, cap="Tom's Hardware, 19 October 2025", out=['both', -.6]),
   Z('zline', w=900, ls=76, ss=30, cap='squeezed from both sides', at=['both', -.35], items=[dict(label='Washington', sub='limits what he can sell', at=['both', 1.7]), dict(label='Beijing', sub='limits what its companies can buy', at=['both', 3.8])])], flat=False)
 e(10, 'h200', [Z('zdate', text='December 2025', sub='another deal', at=.15, subAt=1.2, out=['trump', -.65]),

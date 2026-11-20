@@ -4,7 +4,7 @@ import json, os, re, subprocess, sys
 R = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); sys.path.insert(0, f'{R}/h1')
 from mixcfg import CFG
 def dur(n):
-    f = f'{R}/rm/out/nvf/Part{n}.mp4'
+    f = next((x for x in (f'{R}/rm/out/nvg/Part{n}.mp4',) if os.path.exists(x)), '')   # the fifth-pass parts; the older ones in nvf are a different cut of the picture
     if os.path.exists(f): return float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
     TL = json.load(open(f'{R}/rm/src/nv_p{n}.json')); return TL['scenes'][-1]['start'] + TL['scenes'][-1]['dur']
 ts = lambda t: f'{int(t // 60)}:{int(t % 60):02d}'
@@ -41,7 +41,7 @@ for ln in open(f'{R}/script/facts.md'):
         if re.match(r'(again|addition)', lab) or lab in [x[0] for x in srcs]: continue
         srcs.append((lab, u))
 LG = json.load(open(f'{R}/h1/logos.json')) if os.path.exists(f'{R}/h1/logos.json') else {}
-out += ['', '## Company marks', 'Symbols from the Simple Icons set (CC0). Marks captured from the companies\' own sites on 19 November 2026: ' + '; '.join(sorted(v['url'] for v in LG.values())) + '. All trademarks belong to their owners.']
+if '"k": "logo"' in src: out += ['', '## Company marks', 'Symbols from the Simple Icons set (CC0). Marks captured from the companies\' own sites on 19 November 2026: ' + '; '.join(sorted(v['url'] for v in LG.values())) + '. All trademarks belong to their owners.']
 SUP = [('p_lori', 'Lori Huang'), ('p_lori2', 'Lori Huang (second photo)'), ('p_priem', 'Curtis Priem'), ('p_malachowsky', 'Chris Malachowsky'), ('p_irimajiri', 'Shoichiro Irimajiri'), ('p_su', 'Lisa Su'), ('p_chang', 'Morris Chang')]
 sup = [nm for k, nm in SUP if f'"{k}"' in src]
 out += ['', '## Portraits supplied by the channel (20 November 2026)', ', '.join(sup) + '.', 'Where each one came from and who to credit: to be filled in by Gio before upload.']

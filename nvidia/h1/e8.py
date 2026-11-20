@@ -5,8 +5,8 @@ e(8, 'reports', [Z('zline', w=900, ls=130, ss=32, cap='people reporting directly
 e(8, 'oneonone', [zs('ent_oneonone', .15, w=1300, top=70, crop=330, cap='Entrepreneur, 30 March 2026', out=['q1', -.7]),
   Z('zwords', text='“I don’t have one-on-ones with them because it’s [[impossible]].”', s=74, w=1280, at=['q1', -.4], by='Jensen Huang · Lex Fridman Podcast, 2026', byAt=['q1', .5], out=['front', -.5]),
   Z('zwords', top='problems get solved in front of everyone', text='“We present a problem, and all of us [[attack it]].”', s=78, w=1280, at=['front', -.3], textAt=['q2', -.2], by='Jensen Huang', byAt=['q2', .8])], flat=False)
-e(8, 'office', [Z('zwords', text='no fixed office', s=130, at=['office', -.2], out=['seven', -.6]),
-  Z('znum', text='7 [[days a week]]', s=190, at=['seven', -.35], sub='working, or thinking about work, every waking moment', subAt=['awake', -.3])], flat=False)
+e(8, 'office', [ph('nv_hq', 0, 'No fixed office', "pictured: Nvidia's headquarters, Santa Clara", what="Nvidia's headquarters, Santa Clara", pos='30% 60%', zoom=[1.14, 1.05], labAt=['office', -.2], out=['seven', -.65]),
+  Z('znum', text='7 [[days a week]]', s=190, at=['seven', -.35], sub='working, or thinking about work, every waking moment', subAt=['awake', -.3])])
 e(8, 'haas', [Z('zwords', text='A boss known for reaching down into [[different layers]] of the organization.', s=70, w=1300, at=.3, textAt=['layers', -1.2], by='Rene Haas, chief executive of Arm, formerly at Nvidia · paraphrased', byAt=.4)], flat=False)
 e(8, 'still', [ph('riva128', 0, 'Three decades after the RIVA 128', what='A RIVA 128 chip', zoom=[1.1, 1.03], b=.8, labAt=['three', .2], out=['dec', -.55]),
   Z('znum', text='30 [[days]]', s=250, cap='December 2025 · the feeling of being', capAt=['dec', -.3], at=['thirty', -.35], sub='from going out of business: it [[doesn’t leave]]', subAt=['leave', -.3], out=['vp', -.5]),

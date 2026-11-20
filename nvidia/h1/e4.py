@@ -17,12 +17,12 @@ e(4, 'after', [Z('zlist', title='leading computer-vision research using neural n
 e(4, 'google', [zc('uoft_head', .1, marks=[('google', ['buys', -.1])], w=1200, cap='University of Toronto, 12 March 2013')], flat=False)
 e(4, 'nobel', [zs('chm_bedroom', .1, w=1560, top=500, crop=124, boxes=[((468, 510, 637, 43), ['ilya', 0]), ((37, 572, 240, 41), ['alex', 0]), ((290, 572, 509, 41), ['nobel', 0])], cap='Geoffrey Hinton, quoted by the Computer History Museum')], flat=False)
 e(4, 'needs', [Z('zline', w=800, ls=64, ss=30, cap='every lab that wants to copy them needs two things', at=['lab', -.1], items=[dict(label='Nvidia cards', sub='', at=['cards', -.2]), dict(label='CUDA', sub='', at=['cuda', -.2])])], flat=False)
-e(4, 'dgx', [Z('zwords', top='Nvidia starts building', text='machines designed for [[exactly this]]', s=84, at=.3, out=['aug', -.65]),
-  Z('zdate', text='August 2016', sub='Huang delivers the first one by hand · a small office in San Francisco', at=['aug', -.3], subAt=['aug', 1.4], out=['dgx', -.65]),
+e(4, 'dgx', [ph('sf_night', 0, 'San Francisco, August 2016', 'Huang delivers the first one by hand, to a small office · the skyline, photographed in 2017', what='San Francisco from Treasure Island, April 2017', zoom=[1.03, 1.1], labAt=['aug', -.3], subAt=['aug', 1.6], out=['dgx', -.7]),
   Z('znum', text='DGX-1', s=250, cap='a supercomputer in a box', capAt=['box', -.2], at=['dgx', -.3], sub='[[8]] Nvidia chips inside', subAt=['eight', -.2], out=['price', -.65]),
-  Z('znum', cap='list price', pre='$', to=129000, s=250, capAt=['price', -.4], at=['price', -.3], dur=1.0)], flat=False)
-e(4, 'openai', [zs('top500_dgx', .2, w=1560, crop=170, boxes=[((1358, 104, 190, 58), ['openai', -.1])], cap='TOP500 news, 15 August 2016', out=['musk', -.65]),
-  Z('zlist', title='there that day', w=1200, s=58, at=['musk', -.45], items=[dict(text='Elon Musk', note='co-founder of OpenAI', at=['musk', -.2]), dict(text='Ilya Sutskever', note='one of the three names on the Toronto paper', at=['ilya', -.2])])], flat=False)
+  Z('znum', cap='list price', pre='$', to=129000, s=250, capAt=['price', -.4], at=['price', -.3], dur=1.0)])
+e(4, 'openai', [ph('pioneer', 0, 'OpenAI', 'a young research lab · pictured: the Pioneer Building, its home in its early years (2019)', what='The Pioneer Building, San Francisco, 2019', zoom=[1.02, 1.08], labAt=['openai', -.3], out=['musk', -.85]),
+  Z('zwho', photo='p_musk_18', pos='50% 20%', pw=420, ph=520, name='Elon Musk', role='one of its co-founders · there for the photo', note='photographed in 2018', at=['musk', -.65], out=['ilya', -.75]),
+  Z('zwho', name='Ilya Sutskever', role='one of the people who will be using it', at=['ilya', -.55], quote='One of the three names on the [[Toronto paper]].', quoteAt=['paper', -.3], qs=52)])
 e(4, 'mellanox', [zc('pr_mellanox_head', .15, marks=[('amt', ['bn', -.2])], w=1560, cap='Nvidia newsroom, 11 March 2019', out=['wires', -.75]),
   ph('mellanox', ['wires', -.6], 'Mellanox', 'its networking gear wires thousands of these chips into a single machine', what="Mellanox's building, now Nvidia's", zoom=[1.02, 1.08])])
 e(4, 'pieces', [Z('zline', w=1500, ls=46, ss=26, cap='the pieces are in place', at=.15, items=[dict(label='CUDA', sub='2006', at=.5), dict(label='AlexNet', sub='2012', at=.8), dict(label='DGX-1', sub='2016', at=1.1), dict(label='Mellanox', sub='2019', at=1.4), dict(label='the AI boom', sub='still years away', at=['boom', -.2])], foot='first: a very different kind of [[gold rush]]', footAt=['gold', -.5])], flat=False)

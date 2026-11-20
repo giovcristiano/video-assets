@@ -15,7 +15,7 @@ e(9, 'bold', [Z('zwords', top='they meet · Huang tells him', text='This chip wi
 e(9, 'top', [Z('znum', cap="within two to three years, Nvidia is in TSMC's", text='top [[5]]', s=260, capAt=.3, at=['five', -.35], out=['pays', -3.0]),
   Z('znum', cap="2023 · by one analyst's estimate, Nvidia pays TSMC", pre='$', to=7.7, dec=1, unit='B', capAt=['pays', -2.7], at=['pays', -.35], dur=.9, out=['pod', -1.5]),
   zs('eweek_tsmc', ['pod', -1.3], w=1700, boxes=[((997, 36, 547, 57), ['pod', .5])], cap='eWeek, 23 January 2026', out=['largest', -3.8]),
-  Z('zwords', text='“Morris will be happy to know Nvidia is TSMC’s [[largest customer]] now.”', s=72, w=1300, at=['largest', -3.6], by='Jensen Huang, on a podcast, January 2026', byAt=['largest', -2.6])], flat=False)
+  Z('zwho', photo='jensen1', pos='40% 20%', pw=420, ph=520, name='Jensen Huang', role='on a podcast, January 2026', note='photographed in April 2026', at=['largest', -3.7], quote='“Morris will be happy to know Nvidia is TSMC’s [[largest customer]] now.”', quoteAt=['largest', -3.3], qs=48, tw=840)], flat=False)
 e(9, 'circle', [Z('zveil', at=['itself', -.5], o=.96),
   zs('k10_taiwan', ['itself', -.3], w=1780, boxes=[((19, 65, 662, 22), ['geo', -.1])], cap="Nvidia's annual report · risk factors", out=['geo', 1.5]),
   Z('zwords', top='among the risks Nvidia lists for investors', text='“geopolitical tensions, such as those involving [[Taiwan and China]]”', s=70, w=1300, at=['geo', 1.7])], map=KEEP)

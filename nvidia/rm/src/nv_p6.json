@@ -40,10 +40,34 @@
       ],
       "cap": "OpenAI's own announcement, 30 November 2022",
       "out": [
-       "ten",
-       -1.6
+       "runs",
+       -1.2
       ],
       "at": 0.15
+     },
+     {
+      "k": "zphoto",
+      "src": "dc_racks",
+      "ext": "jpg",
+      "at": [
+       "runs",
+       -1.0
+      ],
+      "credit": "A data centre aisle \u00b7 Photo: PiDatacenters \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "What it runs on",
+      "sub": "pictured: an aisle of server racks in a data centre",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "runs",
+       -0.3
+      ],
+      "out": [
+       "ten",
+       -1.55
+      ]
      },
      {
       "k": "znum",
@@ -60,7 +84,8 @@
       "dur": 1.2,
       "sub": "Nvidia chips"
      }
-    ]
+    ],
+    "flat": true
    },
    "start": 10.0,
    "dur": 11.934,
@@ -105,13 +130,34 @@
     "seed": 97,
     "els": [
      {
+      "k": "zphoto",
+      "src": "google_campus",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Google's campus, Mountain View \u00b7 Photo: Austin McKinley \u00b7 CC BY 3.0 \u00b7 Wikimedia Commons",
+      "label": "Every big technology company wants one",
+      "sub": "a ChatGPT of its own \u00b7 pictured: Google's campus in Mountain View",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "every",
+       -0.1
+      ],
+      "out": [
+       "alpha",
+       -0.85
+      ]
+     },
+     {
       "k": "zlist",
       "title": "everyone wants a ChatGPT of their own",
       "w": 1100,
       "s": 60,
       "at": [
-       "every",
-       -0.2
+       "alpha",
+       -0.65
       ],
       "items": [
        {
@@ -164,7 +210,8 @@
        "rest": "everyone else"
       }
      }
-    ]
+    ],
+    "flat": true
    },
    "start": 21.934,
    "dur": 16.01,
@@ -1309,8 +1356,8 @@
       "dur": 1.1,
       "bar": {
        "frac": 0.897,
-       "label": "data centre \u00b7 $193.7B",
-       "rest": "gaming \u00b7 $16.0B",
+       "label": "data centre",
+       "rest": "everything else",
        "at": [
         "dc",
         0.3

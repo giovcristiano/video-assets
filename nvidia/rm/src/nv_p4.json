@@ -846,31 +846,28 @@
     "seed": 80,
     "els": [
      {
-      "k": "zwords",
-      "top": "Nvidia starts building",
-      "text": "machines designed for [[exactly this]]",
-      "s": 84,
-      "at": 0.3,
-      "out": [
-       "aug",
-       -0.65
-      ]
-     },
-     {
-      "k": "zdate",
-      "text": "August 2016",
-      "sub": "Huang delivers the first one by hand \u00b7 a small office in San Francisco",
-      "at": [
+      "k": "zphoto",
+      "src": "sf_night",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "San Francisco from Treasure Island, April 2017 \u00b7 Photo: Dllu \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "San Francisco, August 2016",
+      "sub": "Huang delivers the first one by hand, to a small office \u00b7 the skyline, photographed in 2017",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
        "aug",
        -0.3
       ],
       "subAt": [
        "aug",
-       1.4
+       1.6
       ],
       "out": [
        "dgx",
-       -0.65
+       -0.7
       ]
      },
      {
@@ -912,7 +909,8 @@
       ],
       "dur": 1.0
      }
-    ]
+    ],
+    "flat": true
    },
    "start": 104.111,
    "dur": 21.03,
@@ -935,10 +933,6 @@
    "snd": [
     [
      "ui",
-     108.441
-    ],
-    [
-     "ui",
      115.061
     ],
     [
@@ -959,60 +953,61 @@
     "seed": 81,
     "els": [
      {
-      "k": "zshot",
-      "src": "top500_dgx",
-      "at": 0.2,
-      "w": 1560,
-      "hl": [
-       {
-        "b": [
-         1358,
-         104,
-         190,
-         58
-        ],
-        "at": [
-         "openai",
-         -0.1
-        ]
-       }
+      "k": "zphoto",
+      "src": "pioneer",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Pioneer Building, San Francisco, 2019 \u00b7 Photo: HaeB \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "OpenAI",
+      "sub": "a young research lab \u00b7 pictured: the Pioneer Building, its home in its early years (2019)",
+      "zoom": [
+       1.02,
+       1.08
       ],
-      "crop": 170,
-      "cap": "TOP500 news, 15 August 2016",
+      "labAt": [
+       "openai",
+       -0.3
+      ],
       "out": [
        "musk",
-       -0.65
+       -0.85
       ]
      },
      {
-      "k": "zlist",
-      "title": "there that day",
-      "w": 1200,
-      "s": 58,
+      "k": "zwho",
+      "photo": "p_musk_18",
+      "pos": "50% 20%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Elon Musk",
+      "role": "one of its co-founders \u00b7 there for the photo",
+      "note": "photographed in 2018",
       "at": [
        "musk",
-       -0.45
+       -0.65
       ],
-      "items": [
-       {
-        "text": "Elon Musk",
-        "note": "co-founder of OpenAI",
-        "at": [
-         "musk",
-         -0.2
-        ]
-       },
-       {
-        "text": "Ilya Sutskever",
-        "note": "one of the three names on the Toronto paper",
-        "at": [
-         "ilya",
-         -0.2
-        ]
-       }
+      "out": [
+       "ilya",
+       -0.75
       ]
+     },
+     {
+      "k": "zwho",
+      "name": "Ilya Sutskever",
+      "role": "one of the people who will be using it",
+      "at": [
+       "ilya",
+       -0.55
+      ],
+      "quote": "One of the three names on the [[Toronto paper]].",
+      "quoteAt": [
+       "paper",
+       -0.3
+      ],
+      "qs": 52
      }
-    ]
+    ],
+    "flat": true
    },
    "start": 125.141,
    "dur": 14.39,
@@ -1036,20 +1031,12 @@
    ],
    "snd": [
     [
-     "paper",
-     125.141
+     "pop",
+     129.871
     ],
     [
-     "mark",
-     127.761
-    ],
-    [
-     "tick",
-     130.321
-    ],
-    [
-     "tick",
-     134.821
+     "pop",
+     134.471
     ]
    ]
   },
