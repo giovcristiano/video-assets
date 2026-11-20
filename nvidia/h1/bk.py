@@ -90,8 +90,19 @@ def auto_snd(els, mp=None):
     if mp:
         o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if p.get('label') and not _neg(p['at'])] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not _neg(r['at'])]
     return o
+import re as _re
+_SRC = _re.compile(r"(Source|Sources|Right|Left|Document|Spending|Figure|Figures|Estimate|Prices and cost|Reported by|Where the track)\b")
+def _note(s):
+    """Gio, 20 Nov: no source lines at the foot of the frame (sources live in the description). What survives is only a note the picture needs:
+    that something is an illustration, a legend, or that a claim is disputed or unconfirmed."""
+    if not s: return None
+    keep = [x for x in _re.split(r"(?<=[a-z0-9)'\"]\.)\s+(?=[A-Z])", s.strip()) if not _SRC.match(x)]
+    out = ' '.join(keep)
+    if out == 'Not confirmed by Nvidia.': out = 'Reported, not confirmed by Nvidia.'
+    return out or None
 def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, snd=(), **kw):
     global _seed; _seed += 1; props = {'els': list(els), 'seed': _seed}
+    src = _note(src)
     for k, v in (('map', map), ('src', src), ('cam', cam), ('light', light)):
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)

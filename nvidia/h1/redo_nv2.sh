@@ -13,7 +13,8 @@ ren() { n=$1; shift; F=$(python3 -c "import json;print(round(json.load(open('rm/
   chk rm/out/nvf/Part$n.mp4 $F || { echo "NVIDIA CHECK part $n"; return 1; }; }
 T=0
 LIST=${1:-/home/claude/nv_chunks.txt}
-while read -r n cs; do [ -z "$n" ] && continue; echo "== part $n: chunks $cs  ($(date +%H:%M))"; ren $n $cs || exit 1; done < $LIST
+# the list is read on its own file descriptor: ffmpeg and node read standard input and would swallow the rest of it
+while read -r n cs <&3; do [ -z "$n" ] && continue; echo "== part $n: chunks $cs  ($(date +%H:%M))"; ren $n $cs < /dev/null || exit 1; done 3< $LIST
 rm -rf /tmp/remotion-webpack-bundle-* 2>/dev/null
 [ "$2" = "join" ] || { echo "NVIDIA parts of $LIST done"; date; exit 0; }
 bash h1/final.sh /home/claude/nvidia/Nvidia_full_1080p.new.mp4 || { echo "NVIDIA JOIN FAILED"; exit 1; }

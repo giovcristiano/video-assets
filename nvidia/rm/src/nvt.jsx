@@ -171,6 +171,6 @@ export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src}) => 
         return e.cx ? <div key={i} style={{position: 'absolute', left: 0, top: e.y || 0, width: 1920, display: 'flex', justifyContent: 'center', opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>
           : <div key={i} style={{position: 'absolute', left: e.x || 0, top: e.y || 0, opacity: out, transform: e.rot ? `rotate(${e.rot}deg)` : undefined}}>{body}</div>; })}
     </Cam3>
-    {src && <div style={{position: 'absolute', left: 60, bottom: 44, ...fadeIn(t, .6, .5)}}><Mono s={21} c={'#6f756a'}>{src}</Mono></div>}
+    {src && <div style={{position: 'absolute', left: 60, bottom: 40, ...fadeIn(t, .6, .5)}}><T s={22} c={'#757b70'}>{src}</T></div>}
   </Stage>; };
 export const NVT = {t: Board};
