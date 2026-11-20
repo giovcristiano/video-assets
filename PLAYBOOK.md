@@ -98,6 +98,14 @@ Kit folder `thumbs`. Thirty were made on 20 Nov 2026 (ten per video, numbered A1
 - Real logos: `logoprobe.py name=url` finds the logo file on the company's own page; `logo/render_logos.py` renders it large.
 - Routine: make ten options per video, show them on a Design canvas (`make_canvas.py`), let Gio pick by number, then send the 4K files. YouTube's Test & Compare takes up to three per video.
 
+## Channel name and profile picture
+
+The channel is named **TheAIShipper**. Fifteen profile pictures were made on 20 Nov 2026 (P1 to P15, in `thumbs/avatar/`, finished files in `thumbs/deliver/profile-pictures/`). Gio had not picked one when this was written.
+
+- Each is one 800x800 drawing in `thumbs/avatar/avatars.js`; `python3 render_avatars.py` writes the files and `check.jpg`.
+- YouTube crops to a circle and shows it as small as 36 px. `check.jpg` shows every option in a circle at 176, 88 and 36 px on light and dark. Judge at 36.
+- They are original drawings. No company logos in the channel's own picture.
+
 ## Limits of the workspace
 
 - Do not turn off certificate checks or route around the network proxy. If a site refuses, leave it and say so. X/Twitter is refused. openai.com sits behind a bot check; `community.openai.com` and `deploymentsafety.openai.com` work.
