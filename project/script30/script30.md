@@ -215,9 +215,9 @@
 - `p9_05` And in the second quarter, something Anthropic had never done before: an operating profit. $974 million.
 - `p9_06` It didn't last. The next quarter, it was back to a loss.
 - `p9_07` On paper, the losses look terrifying: more than $100 billion in nine months. But over 90% of that is an accounting effect, caused by the company's own value rising so fast.
-- `p9_08` The plan: sell 825 million shares on the Nasdaq, under the ticker ANT, at a price that values the company at around $1.4 trillion.  **[UPDATE after the IPO: final price and valuation]**
-- `p9_09` It's set to be the second-biggest stock market debut in history, behind only SpaceX in June.  **[UPDATE after the IPO]**
-- `p9_10` Each of the seven co-founders holds a stake worth around $18 billion.
+- `p9_08` The plan was to sell 825 million shares on the Nasdaq, under the ticker ANT, at $70 to $78 each. On November 18th, 980 million were sold. At $83.  _[S6 S15] rewritten 20 Nov after the listing_
+- `p9_09` That's $81 billion in a single night. On its own pricing night, in June, SpaceX raised $75 billion. And by the end of its first day of trading, Anthropic's shares were at $97.  _[S15 S16] rewritten 20 Nov after the listing_
+- `p9_10` When trading opened, all seven co-founders were at the Nasdaq for the opening bell. Before the sale, each of their stakes was valued at around $18 billion.  _[S16, CNBC 14 Nov] rewritten 20 Nov after the listing_
 - `p9_11` All seven have pledged to give away 80% of it.
 - `p9_12` And they're not giving up control. Through a special share, the founders keep just over half the votes. And that outside trust still picks the majority of the board.
 - `p9_13` If you buy this stock, you're a passenger. Not a driver.

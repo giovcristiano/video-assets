@@ -13,7 +13,7 @@ bed_auto(CAT, a, b, 150 - a, level=-26, auto=[(a, -7), (a + 3, 0), (st('rev9', '
 tone(b, st('paper9') + 1, -22, .2, .8)
 # bed 2: darker for the paper losses, then steadier for the plan
 a2, b2 = st('paper9') + .1, st('each') + .3
-bed_auto(AFF, a2, b2, 60 - a2, level=-26, auto=[(a2, -4), (a2 + 2, 0), (st('paper9', 'bn', 1.2), 1), (st('paper9', 'pct'), -2), (st('plan'), 0), (st('plan', 'price', 1.4), 1), (st('plan', 'tn', 1.2), 2), (b2 - .6, 0), (b2, -24)], fin=.8, fout=.5)
+bed_auto(AFF, a2, b2, 60 - a2, level=-26, auto=[(a2, -4), (a2 + 2, 0), (st('paper9', 'bn', 1.2), 1), (st('paper9', 'pct'), -2), (st('plan'), 0), (st('plan', 'at', .2), 1), (st('sale', 'bn', 1.0), 2), (st('sale', 'day'), 0), (b2 - .6, 0), (b2, -24)], fin=.8, fout=.5)
 # bed 3: warm, for the founders and their pledge; cools for control; out for "passenger"
 a3, b3 = st('each') + .2, st('passenger') + .3
 bed_auto(AUR, a3, b3, 200 - a3, level=-26, auto=[(a3, -5), (a3 + 2, 0), (st('each', 'bn', 1.1), 1), (st('pledge', 'pct', 1.0), 2), (st('control'), -1), (b3 - .5, -1), (b3, -28)], fin=.9, fout=.3)

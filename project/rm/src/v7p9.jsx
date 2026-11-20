@@ -1,5 +1,5 @@
 // v7: Part 9 (The IPO), built on the SEC filing itself (S-1, and Amendment No. 3 of November 17, 2026), plus AP, CNBC and
-// Anthropic's own words. The IPO is told only as what the filing says the shares are expected to price at. Scene keys are prefixed v9_.
+// Anthropic's own words. The IPO: the plan as the prospectus stated it, then the pricing from Anthropic's release of 18 Nov 2026 and the first-day close from the AP (rewritten 20 Nov). Scene keys are prefixed v9_.
 import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, hexA} from './lib.jsx';
@@ -80,29 +80,47 @@ const Paper = ({t, dur, c}) => { const land = c.bn + 1.2; const W = 1620, A = 94
     <div style={{...abs(150 + W * A + 6, 620), width: W * (1 - A), ...fadeIn(t, c.acct + .4, .4)}}><T7 s={30} c={C7.clay} w={620}>the rest</T7></div>
   </Cam3></Stage7>; };
 
-// 8. the plan, read off the prospectus: how many shares, where, and the expected price. Nothing else
-const Plan = ({t, dur, c}) => { const lp = c.price + 1.4, lt = c.tn + 1.2; const hi = Math.round(lerp(70, 78, eo(seg(t, c.price + .5, lp))));
+// 8. the plan, read off the prospectus; then what was actually sold, read off Anthropic's own release of November 18, 2026
+const Plan = ({t, dur, c}) => { const sw = eo(seg(t, c.nov - .6, c.nov + .2)), sold = t >= c.sold - .1, D = sold ? C7.dim : C7.text;
   return <Stage7 t={t}><Cam3 t={t} dur={dur} rx={[3, 0]} ry={[3, -2]} z={[-80, 20]}>
-    <div style={fadeIn(t, .1, .5)}><DocPan t={t} stops={[[0, 1100, 260], [c.ant - .1, 1640, 337], [c.price - .1, 420, 337]]} hl={[{x: 830, y: 97, w: 540, h: 70, at: c.shares + .3, d: .6}, {x: 1750, y: 320, w: 95, h: 34, at: c.ant - .1, d: .3}, {x: 1093, y: 293, w: 970, h: 32, at: c.price - 2.4, d: .8}, {x: 15, y: 320, w: 385, h: 34, at: c.price - .1, d: .5}]}/></div>
+    <div style={{opacity: (1 - sw) * clamp((t - .1) / .5)}}><DocPan t={t} stops={[[0, 1100, 260], [c.ant - .1, 1640, 337], [c.price - .1, 420, 337]]} hl={[{x: 830, y: 97, w: 540, h: 70, at: c.shares + .3, d: .6}, {x: 1750, y: 320, w: 95, h: 34, at: c.ant - .1, d: .3}, {x: 1093, y: 293, w: 970, h: 32, at: c.price - .9, d: .7}, {x: 15, y: 320, w: 385, h: 34, at: c.price - .1, d: .5}]}/></div>
     <Fade/>
+    {t >= c.nov - .6 && <div style={{...abs(120, 140), ...fadeUp(t, c.nov - .5, .5, 40)}}><Shot src="an_ipo_release" iw={1720} ih={1150} w={1030} t={t} hl={[{x: 984, y: 637, w: 195, h: 40, at: c.sold, d: .5}, {x: 351, y: 637, w: 104, h: 40, at: c.at, d: .4}]} cap="anthropic.com · November 18, 2026" capAt={c.nov}/></div>}
     <div style={{...abs(1230, 130)}}><Card w={600} h={810} style={{padding: '18px 44px'}}>
-      <Item t={t} at={c.shares + 1.3} label="Shares on offer"><Big v="825" pre="" unit="M" s={96}/></Item>
+      <Item t={t} at={c.shares + 1.3} label="The plan · shares on offer"><Big v="825" pre="" unit="M" s={96} c={D} uc={sold ? C7.dim : C7.clay}/></Item>
       <Item t={t} at={c.ant + .5} label="Nasdaq ticker"><Big v="" pre="" unit="ANT" s={96}/></Item>
-      <Item t={t} at={c.price} label="Expected price per share"><div style={{display: 'flex', alignItems: 'baseline', gap: 16}}><Big v="70" unit="" s={96}/><T7 s={52} c={C7.dim}>to</T7><Big v={hi} unit="" s={96} c={t >= lp ? C7.clay : C7.text}/></div></Item>
-      <Item t={t} at={c.tn - .5} label="Valuation at the top of that range" last><div style={{height: 130}}><Num t={t} at={c.tn - .2} land={lt} to={1.4} dec={1} unit="T" s={130}/></div></Item>
+      <Item t={t} at={c.price} label="The plan · price per share"><div style={{display: 'flex', alignItems: 'baseline', gap: 16}}><Big v="70" unit="" s={96} c={D}/><T7 s={52} c={C7.dim}>to</T7><Big v="78" unit="" s={96} c={D}/></div></Item>
+      <Item t={t} at={c.sold - .1} label="Sold · November 18, 2026" last><div style={{display: 'flex', alignItems: 'baseline', gap: 14, height: 118, whiteSpace: 'nowrap'}}><Big v="980" pre="" unit="M" s={88}/>{t >= c.at - .1 && <div style={{display: 'flex', alignItems: 'baseline', gap: 14, ...fadeIn(t, c.at - .1, .3)}}><T7 s={40} c={C7.dim}>at</T7><Big v="83" unit="" s={88} c={C7.clay}/></div>}</div></Item>
     </Card></div>
-    <div style={{...abs(1230, 958), ...fadeIn(t, .6, .4)}}><T7 s={22} c={C7.dim}>{FILING}</T7></div>
+    <div style={{...abs(1230, 958), ...fadeIn(t, .6, .4)}}><T7 s={22} c={C7.dim}>{t >= c.nov ? "The prospectus, and Anthropic's release of November 18, 2026" : FILING}</T7></div>
+  </Cam3></Stage7>; };
+
+// 9. the sale in one number, next to SpaceX's own pricing night, and where the shares ended their first day. Figures: Anthropic's release
+// (980,000,000 x $83.00), the Associated Press of November 19, 2026 (SpaceX about $75 billion in June; the close at $97.17)
+const Sale = ({t, dur, c}) => { const lb = c.bn + 1.0, lc = c.close + .6; const bar = (v, at) => 560 * v / 81.34 * eo(seg(t, at, at + .7)); const px = lerp(83, 97.17, eo(seg(t, c.day + .2, lc)));
+  return <Stage7 t={t}><Cam3 t={t} dur={dur} rx={[3, 0]} ry={[-3, 2]} z={[-90, 10]}>
+    <div style={{...abs(150, 110)}}><Label t={t} at={.15}>The sale · pricing night, November 18, 2026</Label><div style={{height: 300, marginTop: 6}}><Num t={t} at={c.bn - .2} land={lb} to={81} unit="B" s={300}/></div></div>
+    <div style={{...abs(150, 560), ...fadeUp(t, lb + .3, .5, 30)}}><Shot src="ap_ipo_head" iw={1344} ih={212} w={800} t={t} cap="The Associated Press, via Yahoo Finance · November 19, 2026" capAt={lb + .6}/></div>
+    <div style={{...abs(1080, 150), width: 760}}>
+      <div style={fadeUp(t, c.sx - .5, .4, 16)}><T7 s={26} c={C7.sub}>Raised on pricing night</T7></div>
+      <div style={{marginTop: 26, ...fadeUp(t, c.sx - .4, .4, 16)}}><T7 s={30} w={560}>Anthropic · November 2026</T7><div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 8}}><div style={{width: bar(81.34, c.sx - .3), flexShrink: 0, height: 34, borderRadius: 8, background: C7.clay}}/><T7 s={40} w={700}>$81.3B</T7></div></div>
+      <div style={{marginTop: 30, ...fadeUp(t, c.sx, .4, 16)}}><T7 s={30} w={560} c={C7.sub}>SpaceX · June 2026</T7><div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 8}}><div style={{width: bar(75, c.sxbn - .2), flexShrink: 0, height: 34, borderRadius: 8, background: '#6a665e'}}/>{t >= c.sxbn - .1 && <T7 s={40} w={700} c={C7.sub}>$75B</T7>}</div></div>
+    </div>
+    <div style={{...abs(1080, 600), width: 760, ...fadeUp(t, c.day - .3, .5, 24)}}><Card w={700} h={270} style={{padding: '26px 40px'}}><T7 s={26} c={C7.sub}>First day of trading · November 19, 2026</T7>
+      <div style={{display: 'flex', alignItems: 'baseline', gap: 22, marginTop: 14}}><Big v="83" unit="" s={84} c={C7.dim}/><T7 s={44} c={C7.dim}>to</T7><Big v={px.toFixed(2)} unit="" s={120} c={t >= lc ? C7.text : C7.sub}/></div>
+      <T7 s={24} c={C7.dim} style={{marginTop: 10}}>the offer price, and the close</T7></Card></div>
   </Cam3></Stage7>; };
 
 // 10-11. the seven co-founders. step 0: what each stake is worth; 1: the pledge
 const F7 = [['Dario Amodei', 'a/photos/P01_1.jpg', '50% 25%'], ['Daniela Amodei', 'a/photos/daniela.jpg', '50% 25%'], ['Tom Brown'], ['Chris Olah'], ['Jared Kaplan'], ['Jack Clark'], ['Sam McCandlish']];
 const Founders = ({t, dur, c, step}) => { const C = k => c[k] ?? 99; const lb = C('bn') + 1.1, lp = C('pct') + 1.0; const pk = step === 1 ? eo(seg(t, C('pct') - .2, lp)) : 0;
   return <Stage7 t={t}><Cam3 t={t} dur={dur} rx={[4, 0]} ry={step ? [1, -3] : [5, 1]} z={step ? [-110, -50] : [-190, -110]}>
-    {step === 0 ? <div style={{position: 'absolute', left: 510, top: 60, ...fadeUp(t, .1, .5, 40)}}><Shot src="cnbc_seven" iw={1570} ih={350} w={900} t={t} cap="CNBC · November 14, 2026" capAt={.5}/></div>
+    {step === 0 && <div style={{position: 'absolute', left: 95, top: 18, ...fadeUp(t, .1, .5, 40)}}><Photo src="a/photos/listing_day.jpg" w={580} h={326} t={t} dur={dur} pos="50% 9%" from={1.0} to={1.04}/><T7 s={18} c={C7.dim} style={{marginTop: 6, width: 580, whiteSpace: 'nowrap'}}>Opening bell ceremony, Nasdaq · November 19, 2026 · photo supplied</T7></div>}
+    {step === 0 ? <div style={{position: 'absolute', left: 735, top: 84, ...fadeUp(t, C('before') - .5, .5, 40)}}><Shot src="cnbc_seven" iw={1570} ih={350} w={860} t={t} cap="CNBC · November 14, 2026" capAt={C('before') - .1}/></div>
       : <div style={{position: 'absolute', left: 210, top: 100, ...fadeUp(t, C('all') - .1, .5, 40)}}><Shot src="s1a_pledge_c" iw={2530} ih={190} w={1500} t={t} hl={[{x: 310, y: 6, w: 2200, h: 60, at: C('pct') - .5, d: .9}, {x: 15, y: 66, w: 500, h: 60, at: C('pct') + .4, d: .4}]} cap={FILING} capAt={C('all') + .3}/></div>}
     <div style={{...abs(95, 380), display: 'flex', gap: 20}}>{F7.map(([n, src, pos], i) => <div key={n} style={{width: 230, height: 290, background: C7.panel, borderRadius: 20, boxShadow: '0 30px 80px rgba(0,0,0,.5), 0 0 0 1px rgba(255,255,255,.08)', display: 'flex', flexDirection: 'column', alignItems: 'center', paddingTop: 24, boxSizing: 'border-box', ...(step === 0 ? fadeUp(t, C('seven') - .5 + i * .12, .35, 20) : {})}}>
-      {src ? <Avatar src={src} size={92} pos={pos}/> : <div style={{width: 92, height: 92, borderRadius: '50%', background: '#3a3833', boxShadow: `0 0 0 3px ${C7.line}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><T7 s={32} w={600} c={C7.sub}>{n.split(' ').map(x => x[0]).join('')}</T7></div>}
-      <T7 s={25} w={540} style={{marginTop: 14, textAlign: 'center'}}>{n}</T7>
+      {src ? <Avatar src={src} size={92} pos={pos}/> : <div style={{height: 78, display: 'flex', alignItems: 'flex-end'}}><div style={{width: 44, height: 3, borderRadius: 2, background: C7.clay, marginBottom: 16}}/></div>}
+      {src ? <T7 s={25} w={540} style={{marginTop: 14, textAlign: 'center'}}>{n}</T7> : <div style={{textAlign: 'center'}}>{n.split(' ').map((x, j) => <T7 key={j} s={31} w={540} f="SSerif" lh={1.14}>{x}</T7>)}</div>}
       <div style={{marginTop: 10, ...(step === 0 ? fadeIn(t, lb - .1 + i * .04, .3) : {})}}><Big v={18} s={44}/></div>
       {step === 1 && <div style={{width: 170, height: 12, borderRadius: 6, background: '#3a3833', marginTop: 12, overflow: 'hidden'}}><div style={{width: 170 * .8 * pk, height: 12, background: C7.clay}}/></div>}</div>)}</div>
     <div style={{...abs(0, 730), width: 1920, display: 'flex', alignItems: 'baseline', justifyContent: 'center', gap: 30}}>
@@ -184,10 +202,11 @@ const Bet = ({t, dur, c}) => { const q1 = 'The greatest bet in business history?
 
 // outro
 const Outro = ({t, dur, c}) => <Stage7 t={t}><Mid><div style={{display: 'flex', flexDirection: 'column', alignItems: 'center'}}>
+  <div style={{marginBottom: 40, ...fadeIn(t, .1, .6)}}><T7 s={30} w={600} c={C7.dim} style={{letterSpacing: 8}}>TYCOON MEDIA</T7></div>
   <div style={{display: 'flex', alignItems: 'center', gap: 24, ...fadeIn(t, .2, .6)}}><Spark size={68}/><T7 s={78} f="SSerif">Thanks for watching</T7></div>
   <div style={{marginTop: 54, ...fadeUp(t, .6, .5, 20)}}><Prompt t={t} w={1180} text="Which company should I break down next?" a={c.next - .2} b={c.next + 1.8} send={c.next + 2.3} ph="Tell me in the comments" s={40}/></div>
-  <div style={{marginTop: 44, ...fadeUp(t, 1.0, .5, 16)}}><Chip s={40} c="#fff" bg={t >= c.sub ? C7.clay : '#3a3833'} style={{transform: `scale(${t >= c.sub && t < c.sub + .15 ? .93 : 1})`}}>Subscribe</Chip></div>
+  <div style={{marginTop: 44, ...fadeUp(t, 1.0, .5, 16)}}><Chip s={40} c="#fff" bg={t >= c.sub ? C7.clay : '#3a3833'} style={{transform: `scale(${t >= c.sub && t < c.sub + .15 ? .93 : 1})`}}>Subscribe to Tycoon Media</Chip></div>
 </div></Mid></Stage7>;
 
-export const V7P9 = {v9_ipo: Ipo, v9_filing: Filing, v9_rev: Rev9, v9_customers: Customers, v9_quarter: Quarter, v9_paper: Paper, v9_plan: Plan, v9_founders: Founders, v9_control: Control, v9_passenger: Passenger, v9_fineprint: Fineprint,
+export const V7P9 = {v9_ipo: Ipo, v9_filing: Filing, v9_rev: Rev9, v9_customers: Customers, v9_quarter: Quarter, v9_paper: Paper, v9_plan: Plan, v9_sale: Sale, v9_founders: Founders, v9_control: Control, v9_passenger: Passenger, v9_fineprint: Fineprint,
   v9_risks: Risks, v9_exist: Exist, v9_think: Think, v9_five: Five, v9_today: Today, v9_bet: Bet, v9_outro: Outro};

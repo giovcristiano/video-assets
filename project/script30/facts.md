@@ -66,6 +66,16 @@ Sources (S#):
 - S12 NPR 26 Feb 2026 https://www.npr.org/2026/02/26/nx-s1-5727847/anthropic-defense-hegseth-ai-weapons-surveillance
 - S13 Fortune 2 Mar 2026 https://fortune.com/2026/03/02/anthropic-claude-dario-amodei-number-one-app-store-openai-chatgpt-sam-altman-department-war/
 - S14 Breaking Defense 27 Feb 2026 https://breakingdefense.com/2026/02/trump-orders-government-dod-to-immediately-cease-use-of-anthropics-tech-amid-ai-fight/
+- S15 Anthropic's own release, 18 Nov 2026, "Anthropic prices initial public offering" https://www.anthropic.com/news/anthropic-prices-initial-public-offering (fetched 20 Nov 2026)
+- S16 The Associated Press via Yahoo Finance, 19 Nov 2026, "Anthropic pulled off the biggest IPO ever. What that means, by the numbers" https://ca.finance.yahoo.com/news/anthropic-pulled-off-biggest-ipo-212850934.html (fetched 20 Nov 2026)
+
+## IPO outcome (checked 20 Nov 2026) (S15, S16)
+- **confirmed (S15):** priced 18 Nov 2026: 980,000,000 Class A shares at $83.00 (956,351,354 sold by the company, 23,648,646 by selling stockholders). Trading from 19 Nov on Nasdaq Global Select as "ANT"; closing 20 Nov; underwriters hold a 30-day option on 147,000,000 more shares.
+- 980,000,000 x $83.00 = $81.34B on pricing night, before any option shares. **reported (S16, AP):** "raised $81 billion", "biggest IPO ever"; SpaceX "set a previous record with its IPO proceeds of about $75 billion in June"; Anthropic's first day closed at $97.17.
+- Like for like: SpaceX's $75B is also its pricing-night figure (its total rose to $85.7B once the over-allotment was exercised; see the SpaceX fact file). The film compares pricing night with pricing night and says so on screen ("Raised on pricing night"). The film's own narration does not call it the biggest ever; that phrase appears only inside the AP headline capture.
+- **reported (S16, AP photo caption):** all seven co-founders "and other colleagues" at the opening bell ceremony, Nasdaq MarketSite, 19 Nov 2026 (AP Photo/Seth Wenig). The photo in the film was supplied by Gio; it looks like that agency photo, so the rights to use it are his call.
+- The plan before pricing (S6, S-1/A of 17 Nov): 825,000,000 shares at $70 to $78. The $18B per co-founder is CNBC's figure of 14 Nov at the expected price, so the narration says "before the sale".
+- Seen in search results only, not used in the film: an opening trade of $111.50.
 
 ## S-1 numbers (S6)
 - Revenue: 2024 $386M; 2025 $4.6B; 9M 2025 $2.5B; 9M 2026 $33.2B (~13x). Quarters: Q1'25 376M, Q2'25 787M, Q3'25 1,382M, Q4'25 2,040M, Q1'26 4,731M, Q2'26 11,555M, Q3'26 16,956M.
