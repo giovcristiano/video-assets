@@ -106,7 +106,7 @@
      "src": "soyuz",
      "ext": "jpg",
      "cap": "THE SOYUZ LAUNCH PAD, BAIKONUR, 2018 \u00b7 PHOTO: NASA/JOEL KOWSKY",
-     "b": 0.36
+     "b": 0.4
     }
    },
    "start": 9.6,
@@ -921,12 +921,14 @@
      {
       "k": "face",
       "y": 240,
-      "ini": "EM",
       "size": 320,
       "name": "Elon Musk",
       "role": "21 December 2015",
       "at": 0,
-      "x": 180
+      "x": 180,
+      "photo": "p_musk_14",
+      "pos": "50% 30%",
+      "note": "photo: 2014"
      },
      {
       "k": "comm",
@@ -1388,15 +1390,6 @@
       "x": 150
      },
      {
-      "k": "veh",
-      "y": 330,
-      "kind": "falcon9",
-      "h": 600,
-      "at": 0.2,
-      "c": "red",
-      "x": 380
-     },
-     {
       "k": "flag",
       "y": 840,
       "text": "LOST BEFORE LAUNCH",
@@ -1472,7 +1465,7 @@
      "src": "f9_2012",
      "ext": "jpg",
      "cap": "A FALCON 9 ON THE SAME PAD, LAUNCH COMPLEX 40, MAY 2012 \u00b7 PHOTO: NASA",
-     "b": 0.3
+     "b": 0.4
     }
    },
    "start": 85.604,
@@ -1854,19 +1847,8 @@
       "x": 160
      },
      {
-      "k": "veh",
-      "y": 180,
-      "kind": "booster",
-      "h": 700,
-      "at": [
-       "one",
-       -0.3
-      ],
-      "x": 1270
-     },
-     {
       "k": "dial",
-      "y": 330,
+      "y": 590,
       "size": 380,
       "frac": 0.85,
       "value": "34",
@@ -1876,7 +1858,8 @@
        "m",
        -0.4
       ],
-      "x": 1420
+      "x": 1090,
+      "s": 360
      },
      {
       "k": "shot",
@@ -1890,7 +1873,21 @@
      }
     ],
     "seed": 106,
-    "src": "Source: SpaceX Form S-1."
+    "src": "Source: SpaceX Form S-1.",
+    "bg": {
+     "src": "booster_lz",
+     "ext": "jpg",
+     "cap": "A FALCON 9 BOOSTER COMES IN TO LAND, 28 SEPTEMBER 2024 \u00b7 PHOTO: NASA/KIM SHIFLETT",
+     "rect": [
+      1240,
+      0,
+      680,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.8,
+     "pos": "58% 50%"
+    }
    },
    "start": 125.344,
    "dur": 11.03,
@@ -1980,10 +1977,10 @@
     "seed": 107,
     "src": "Source: SpaceX Form S-1.",
     "bg": {
-     "src": "f9_hangar",
+     "src": "pad39a_air",
      "ext": "jpg",
-     "cap": "A FALCON 9 FIRST STAGE IN SPACEX'S HANGAR AT CAPE CANAVERAL, 2012 \u00b7 PHOTO: NASA",
-     "b": 0.34
+     "cap": "SPACEX'S PAD 39A AT KENNEDY SPACE CENTER, JANUARY 2021 \u00b7 PHOTO: NASA/BEN SMEGELSKY",
+     "b": 0.46
     }
    },
    "start": 136.374,
@@ -2144,7 +2141,7 @@
      "src": "f9_tess",
      "ext": "jpg",
      "cap": "A FALCON 9 LIFTS OFF, APRIL 2018 \u00b7 PHOTO: NASA/TONY GRAY",
-     "b": 0.32,
+     "b": 0.42,
      "pos": "50% 45%"
     }
    },

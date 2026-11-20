@@ -144,7 +144,13 @@
      }
     ],
     "seed": 79,
-    "src": "Source: SpacePolicyOnline, 23 January 2015."
+    "src": "Source: SpacePolicyOnline, 23 January 2015.",
+    "bg": {
+     "src": "d4h_pad",
+     "ext": "jpg",
+     "cap": "A DELTA IV HEAVY, THE ALLIANCE'S BIGGEST ROCKET, 2014 \u00b7 PHOTO: NASA/RADISLAV SINYAK",
+     "b": 0.46
+    }
    },
    "start": 14.848,
    "dur": 5.62,
@@ -244,7 +250,7 @@
      "src": "delta_core",
      "ext": "jpg",
      "cap": "A DELTA IV ROCKET CORE, CAPE CANAVERAL, 2017 \u00b7 PHOTO: NASA/LEIF HEIMBOLD",
-     "b": 0.36
+     "b": 0.46
     }
    },
    "start": 20.468,
@@ -498,14 +504,6 @@
    "props": {
     "els": [
      {
-      "k": "veh",
-      "y": 110,
-      "kind": "falcon9",
-      "h": 800,
-      "at": 0,
-      "x": 380
-     },
-     {
       "k": "shot",
       "src": "koe_cars",
       "y": 250,
@@ -568,6 +566,18 @@
       "w": 700,
       "f": "c",
       "x": 1004
+     },
+     {
+      "k": "photo",
+      "src": "crs1_liftoff",
+      "y": 210,
+      "w": 800,
+      "h": 533,
+      "x": 110,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "cap": "A Falcon 9 rolls out at Cape Canaveral, October 2012",
+      "at": 0
      }
     ],
     "seed": 83
@@ -598,6 +608,10 @@
     [
      "mark",
      51.258
+    ],
+    [
+     "paper",
+     44.398
     ]
    ]
   },
@@ -886,7 +900,13 @@
      }
     ],
     "seed": 86,
-    "src": "Source: SpaceX's statement, January 2015."
+    "src": "Source: SpaceX's statement, January 2015.",
+    "bg": {
+     "src": "dscovr",
+     "ext": "jpg",
+     "cap": "A FALCON 9 CLIMBS OUT OF CAPE CANAVERAL, 11 FEBRUARY 2015 \u00b7 PHOTO: NASA",
+     "b": 0.62
+    }
    },
    "start": 76.198,
    "dur": 9.13,
@@ -1214,7 +1234,14 @@
       ]
      }
     ],
-    "seed": 89
+    "seed": 89,
+    "bg": {
+     "src": "f9_vandy",
+     "ext": "jpg",
+     "cap": "A FALCON 9 AT VANDENBERG, CALIFORNIA, NOVEMBER 2021 \u00b7 PHOTO: NASA/BILL INGALLS",
+     "b": 0.5,
+     "pos": "50% 30%"
+    }
    },
    "start": 101.318,
    "dur": 7.5,
@@ -1309,7 +1336,7 @@
      "src": "fh_psyche",
      "ext": "jpg",
      "cap": "FALCON HEAVY, OCTOBER 2023 \u00b7 PHOTO: NASA/KEVIN O'CONNELL",
-     "b": 0.34
+     "b": 0.44
     }
    },
    "start": 108.818,

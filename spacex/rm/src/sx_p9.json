@@ -89,22 +89,6 @@
       "x": 1000
      },
      {
-      "k": "photo",
-      "src": "mars",
-      "y": 330,
-      "w": 520,
-      "h": 520,
-      "x": 1280,
-      "credit": "Photo: NASA/JPL/USGS",
-      "ext": "jpg",
-      "fit": "contain",
-      "brackets": false,
-      "at": [
-       "end",
-       -0.3
-      ]
-     },
-     {
       "k": "m",
       "y": 880,
       "at": [
@@ -115,6 +99,16 @@
       "s": 26,
       "c": "flame",
       "x": 1290
+     },
+     {
+      "k": "shot",
+      "src": "sx_mars",
+      "y": 420,
+      "w": 580,
+      "x": 1250,
+      "hl": [],
+      "cap": "spacex.com \u00b7 the Mars page",
+      "at": 5.4
      }
     ],
     "seed": 154
@@ -145,6 +139,10 @@
     [
      "paper",
      14.78
+    ],
+    [
+     "paper",
+     14.7
     ]
    ]
   },
@@ -205,10 +203,17 @@
     "seed": 155,
     "src": "Source: TIME, 9 February 2026.",
     "bg": {
-     "src": "mars_clouds",
+     "src": "mars_rays",
      "ext": "jpg",
-     "cap": "MARS AT DUSK, SEEN BY THE CURIOSITY ROVER, 2021 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS",
-     "b": 0.4
+     "cap": "SUNSET RAYS OVER MARS, SEEN BY THE CURIOSITY ROVER, 2 FEBRUARY 2023 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS/SSI",
+     "rect": [
+      0,
+      565,
+      1920,
+      515
+     ],
+     "mask": "t",
+     "b": 0.82
     }
    },
    "start": 16.908,
@@ -588,7 +593,7 @@
      "src": "moon_limb",
      "ext": "jpg",
      "cap": "THE MOON'S FAR SIDE, PHOTOGRAPHED BY ARTEMIS II, APRIL 2026 \u00b7 PHOTO: NASA",
-     "b": 0.34
+     "b": 0.44
     }
    },
    "start": 39.308,
@@ -1156,7 +1161,7 @@
      "src": "texas_coast",
      "ext": "jpg",
      "cap": "THE TEXAS COAST FROM THE SPACE SHUTTLE, 1984 \u00b7 PHOTO: NASA",
-     "b": 0.34,
+     "b": 0.44,
      "zoom": [
       1.2,
       1.12

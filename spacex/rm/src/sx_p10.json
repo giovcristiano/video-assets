@@ -719,12 +719,14 @@
      {
       "k": "face",
       "y": 240,
-      "ini": "EM",
       "size": 320,
       "name": "Elon Musk",
       "role": "2 February 2026",
       "at": 0,
-      "x": 180
+      "x": 180,
+      "photo": "p_musk_19",
+      "pos": "50% 30%",
+      "note": "photo: 2019"
      },
      {
       "k": "comm",
@@ -794,21 +796,6 @@
    "props": {
     "els": [
      {
-      "k": "swarm",
-      "y": 70,
-      "size": 820,
-      "n": 1000,
-      "n0": 40,
-      "share": 1,
-      "at": 0,
-      "growAt": [
-       "idea",
-       0.4
-      ],
-      "d": 4,
-      "x": 100
-     },
-     {
       "k": "t",
       "y": 170,
       "at": [
@@ -858,6 +845,16 @@
        "mil",
        -0.9
       ]
+     },
+     {
+      "k": "shot",
+      "src": "sx_starmind",
+      "y": 170,
+      "w": 840,
+      "x": 90,
+      "hl": [],
+      "cap": "spacex.com/spacexai/starmind \u00b7 the company's own animation of the plan",
+      "at": 0
      }
     ],
     "seed": 190
@@ -887,6 +884,10 @@
     [
      "mark",
      78.251
+    ],
+    [
+     "paper",
+     72.411
     ]
    ]
   },
@@ -935,11 +936,22 @@
     "seed": 191,
     "src": "Source: SpaceX letter, 2 February 2026, as reported by Investing.com.",
     "bg": {
-     "src": "limb_sunset",
+     "src": "sun",
      "ext": "jpg",
-     "cap": "SUNSET FROM THE SPACE STATION, 2010 \u00b7 PHOTO: NASA",
-     "b": 0.5,
-     "pos": "50% 42%"
+     "cap": "THE SUN, 10 SEPTEMBER 2025 \u00b7 PHOTO: NASA/GSFC/SOLAR DYNAMICS OBSERVATORY",
+     "rect": [
+      900,
+      0,
+      1020,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.6,
+     "zoom": [
+      1.2,
+      1.12
+     ],
+     "capY": 74
     }
    },
    "start": 80.681,

@@ -113,6 +113,79 @@ hd(8, 'sixty', 'sp_60', 3.4, 170, 720, 780, 'May 2019')
 hd(8, 'tintin', 'sp_tintin', 2.6, 960, 90, 860, 'February 2018')
 hd(9, 'f1s', 'sp_ss1', 4.2, 1120, 420, 700, 'April 2023')
 
+# ---- 20 Nov, afternoon: "you NEED real pictures ... different photos" (Gio). Three rules for this pass:
+#   1. no photograph is used twice in the film;  2. a drawn rocket or drawn swarm gives way to a real picture wherever one exists;
+#   3. the black data scenes of the thin chapters (2, 5, 10, 11) get a real photograph or a first-party page behind or beside them.
+def ra(n, name, bg=0, add=(), drop=(), rm=(), swap=None, move=None, unset=(), faces=None):
+    """amend an entry (or make one). bg=0 leaves the backdrop alone, bg=None takes away one set above; rm = srcs of earlier adds to take out;
+    swap = {photo set in p<N>.py: (new photo, new caption)}"""
+    x = R.setdefault((n, name), dict(bg=None, add=[], drop=()))
+    if bg != 0: x['bg'] = bg
+    x['add'] = [e for e in x['add'] if e.get('src') not in rm] + list(add); x['drop'] = tuple(x['drop']) + tuple(drop)
+    if swap: x['swap'] = dict(x.get('swap') or {}, **swap)
+    if move: x['move'] = dict(x.get('move') or {}, **move)     # {element kind: {x, y, ...}} re-places elements set in p<N>.py
+    if faces: x['faces'] = dict(x.get('faces') or {}, **faces)  # {person: (photo supplied by Gio, note)}: which of that person's photographs this scene shows
+    if unset: x['unset'] = tuple(unset)                        # scene props to take away (a drawn limb, when a photograph of the real one goes in)
+SXD = '20 November 2026'
+# cold open: the first thing on screen is the real horizon, not a drawn one
+ra(1, 'fall', unset=['limb'], bg=BG('moonset', "Earth's horizon from the Space Station, December 2022", rect=[0, 500, 1920, 580], mask='t', b=.62, pos='50% 78%', capL=True, capY=545))
+# chapter 1
+if have('f1_om09b'): ra(1, 'price', bg=BG('f1_om09b', 'Falcon 1 lifting off from Omelek, July 2009', rect=[1040, 0, 880, 1080], mask='l', b=.8, capX=1040))
+# chapter 2: the island had no photographs at all
+ra(2, 'omelek', add=[photo('taongi', at=9.6, x=90, y=90, w=480, h=320, cap='A Marshall Islands atoll from the Space Station (Taongi, 2022)', capS=22)])
+ra(2, 'flight2', unset=['limb'], bg=BG('limb_sunrise', 'An orbital sunrise from the Space Station, January 2020', rect=[0, 560, 1920, 520], mask='t', b=1.0, pos='50% 67%', zoom=[1.0, 1.0], capY=1010))
+if have('f1_pre05'): ra(2, 'late', add=[photo('f1_pre05', at=.6, x=1490, y=70, w=220, h=330, cap='Falcon 1 on Omelek, 2005', capS=20)])
+if have('f1_om09'):
+    ra(2, 'three', bg=BG('f1_om09', 'The same pad on Omelek, at a later launch, July 2009', b=.42))
+# chapter 3
+if have('f1_f4b'): ra(3, 'sep4', swap={'f1_launch': ('f1_f4b', 'Falcon 1, flight four, off the pad, 28 September 2008')})
+# chapter 5
+ra(5, 'ula', bg=BG('d4h_pad', "A Delta IV Heavy, the Alliance's biggest rocket, 2014", b=.42))
+ra(5, 'cars', drop=['veh'], add=[photo('crs1_liftoff', at=0, x=110, y=210, w=800, h=533, cap='A Falcon 9 rolls out at Cape Canaveral, October 2012')])
+ra(5, 'google', bg=BG('dscovr', 'A Falcon 9 climbs out of Cape Canaveral, 11 February 2015', b=.62))
+ra(5, 'nssl', bg=BG('f9_vandy', 'A Falcon 9 at Vandenberg, California, November 2021', b=.5, pos='50% 30%'))
+# chapter 6
+if have('crs8_ship'): ra(6, 'ocisly', drop=['veh'], add=[photo('crs8_ship', at=2.0, x=1090, y=290, w=600, h=400, cap='The booster on the drone ship, 8 April 2016', capS=22)])
+if have('lz1_two'): ra(6, 'dec21', swap={'lz1': ('lz1_two', 'The booster on its landing pad, Cape Canaveral, December 2015')})
+ra(6, 'amos', drop=['veh'])
+ra(6, 'n530', drop=['veh'], move={'dial': dict(x=1090, y=590, s=360)}, bg=BG('booster_lz', 'A Falcon 9 booster comes in to land, 28 September 2024', rect=[1240, 0, 680, 1080], mask='l', b=.8, pos='58% 50%'))
+ra(6, 'fleet', bg=BG('pad39a_air', "SpaceX's pad 39A at Kennedy Space Center, January 2021", b=.46))
+if have('crs9_streak'): ra(6, 'rev', bg=BG('crs9_streak', 'Launch and landing in one long exposure, July 2016', rect=[1100, 0, 820, 1080], mask='l', b=.6))
+# chapter 7
+ra(7, 'n50', swap={'iss': ('iss_fly', 'The Space Station, photographed from a Crew Dragon, November 2021')})
+ra(7, 'stay', drop=['veh'], add=[photo('go_searcher', at=6.5, x=1310, y=450, w=500, h=300, cap='A Dragon recovery ship (2019 photo)', capS=22)])
+ra(7, 'afternoon', drop=['veh'], add=[cap('sx_dragon', at=.1, x=110, y=250, w=640, cap=f'spacex.com/vehicles/dragon · {SXD}')])
+# chapter 8
+ra(8, 'idea', swap={'mars': ('olympus', 'Olympus Mons, the biggest volcano on Mars')})
+ra(8, 'subs', bg=BG('texas_night', 'Texas at night, from the Space Station, 2015', b=.46))
+# chapter 9
+ra(9, 'means', drop=['photo'], add=[cap('sx_mars', at=5.4, x=1250, y=420, w=580, cap='spacex.com · the Mars page')])
+ra(9, 'promise', bg=BG('mars_rays', 'Sunset rays over Mars, seen by the Curiosity rover, 2 February 2023', rect=[0, 565, 1920, 515], mask='t', b=.82))
+# chapter 10
+ra(10, 'million', drop=['swarm'], add=[cap('sx_starmind', at=0, x=90, y=170, w=840, cap="spacex.com/spacexai/starmind · the company's own animation of the plan")])
+ra(10, 'est', bg=BG('sun', "The Sun, 10 September 2025", rect=[900, 0, 1020, 1080], mask='l', b=.6, zoom=[1.2, 1.12]))
+# chapter 11
+ra(11, 'ticker', bg=BG('nasdaq_tower', 'The Nasdaq tower, Times Square (photographed 7 June 2019)', rect=[1380, 0, 540, 1080], mask='l', b=.9, pos='50% 40%'))
+ra(11, 'marsclause', bg=BG('mars_pano', 'Jezero crater, Mars, seen by the Perseverance rover, February 2021', rect=[0, 571, 1920, 509], mask='t', b=.8, capL=True))
+ra(11, 'home', unset=['limb'], bg=BG('limb_rays', "Sunrise on the Earth's limb, from the Space Station, April 2019", rect=[0, 560, 1920, 520], mask='t', b=1.0, pos='50% 52%', zoom=[1.0, 1.0], capL=True, capY=1010))
+ra(11, 'tw', drop=['swarm'], add=[photo('rosa', at=0, x=70, y=250, w=660, h=440, cap="Solar arrays in orbit: the Space Station's, March 2026", capS=22)])
+ra(11, 'bet', drop=['photo'], add=[cap('sx_mars_b', at=4.5, x=1200, y=250, w=660, cap='spacex.com · the Mars page')])
+ra(11, 'sentence', drop=['veh'], bg=BGS('sx_ss_a', f'spacex.com/vehicles/starship · {SXD}', rect=[1500, 0, 420, 1080], mask='l', b=.92, pos='62% 50%'))
+if hc('sx_ss_b_stack'): ra(11, 'both11', bg=None, add=[cap('sx_ss_b_stack', at=.3, x=1370, y=230, w=480, cap=f'spacex.com/vehicles/starship · {SXD}')])
+# ---- people: the photographs Gio supplied on 20 Nov (provenance in h1/photos.json). Each scene gets the one nearest its own year; a photo from another year says so.
+EM, GS, HK = 'Elon Musk', 'Gwynne Shotwell', 'Hans Koenigsmann'
+for _n, _s, _ph, _note in [(1, 'kaput', 'p_musk_14', 'photo: 2014'), (1, 'musk01', 'p_musk_14w', 'photo: 2014'), (2, 'worst', 'p_musk_14', None), (4, 'right', 'p_musk_14w', 'photo: 2014'), (6, 'rev', 'p_musk_14', 'photo: 2014'),
+                           (7, 'oneway', 'p_musk_19', 'photo: 2019'), (7, 'feud', 'p_musk_18', 'photo: 2018'), (10, 'why', 'p_musk_19', 'photo: 2019'), (11, 'trillion', 'p_musk_18', 'photo: 2018'), (11, 'remove', 'p_musk_19', 'photo: 2019')]: ra(_n, _s, faces={EM: (_ph, _note)})
+for _n, _s, _ph, _note in [(1, 'shotwell', 'p_shotwell_13', 'photo: 2013'), (3, 'pres', 'p_shotwell_a', None), (4, 'sure', 'p_shotwell_13', 'photo: 2013'), (8, 'carrier', 'p_shotwell_a', None)]: ra(_n, _s, faces={GS: (_ph, _note)})
+for _n, _s, _ph in [(1, 'seven', 'p_koenigsmann_a'), (2, 'heart', 'p_koenigsmann_b'), (4, 'step', 'p_koenigsmann_a')]: ra(_n, _s, faces={HK: (_ph, None)})
+# the darkest full-frame backdrops come up a little, so each reads as a photograph and not as a tint
+for _x in R.values():
+    _b = _x.get('bg')
+    if isinstance(_b, dict) and not _b.get('rect') and not _b.get('over') and (_b.get('b') or .46) < .44: _b['b'] = round(min(.46, _b.get('b', .46) + .1), 2)
+
+R[(6, 'once')]['bg']['b'] = .4      # the label top left sits on the pad's steelwork: this one stays a touch darker
+R[(7, 'oneway')]['bg']['b'] = .36   # a bright sky: at .46 it turned the whole frame to haze
+
 def apply(PARTS):
     seen = set()
     for n, scs in PARTS.items():
@@ -121,6 +194,21 @@ def apply(PARTS):
             if k not in R or k in seen: continue
             seen.add(k); x = R[k]; p = sc['props']
             if x['drop']: p['els'] = [e for e in p['els'] if e['k'] not in x['drop']]
-            if x['bg'] is not None: p['bg'] = x['bg']
+            for i, e in enumerate(p['els']):
+                if e['k'] == 'photo' and e['src'] in (x.get('swap') or {}):
+                    new, what = x['swap'][e['src']]; keep = {q: e[q] for q in ('at', 'capS', 'pos', 'fit', 'brackets', 'zoom') if q in e}
+                    p['els'][i] = photo(new, x=e['x'], y=e['y'], w=e['w'], h=e['h'], cap=what, **keep)
+            for e in p['els']:
+                if e['k'] in (x.get('move') or {}): e.update(x['move'][e['k']])
+            for q in x.get('unset') or (): p.pop(q, None)
+            for e in p['els']:
+                if e['k'] in ('face', 'badge') and e.get('name') in (x.get('faces') or {}):
+                    ph, note = x['faces'][e['name']]
+                    if have(ph): e.pop('ini', None); e.update(photo=ph, pos='50% 30%', **({'note': note} if note else {}))
+            if x['bg'] is not None:
+                p['bg'] = g = dict(x['bg'])
+                if g.get('cap') and p.get('src') and not g.get('capY'):      # a photo caption that would run into the source line sits one line higher
+                    capw, srcw = len(g['cap']) * 13.2, len(p['src']) * 11.9
+                    if (g.get('capX', 60) < 90 + srcw) if (g.get('capX') is not None or g.get('capL')) else (90 + srcw > 1860 - capw): g['capY'] = 74
             p['els'] = list(p['els']) + x['add']; sc['snd'] = list(sc['snd']) + auto_snd(x['add'])
     miss = set(R) - seen; assert not miss, f'real.py names scenes that do not exist: {miss}'

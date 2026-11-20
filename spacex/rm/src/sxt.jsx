@@ -61,7 +61,7 @@ const Backdrop = ({t, dur, c, bg}) => { const at = A(c, bg.at ?? 0); if (t < at)
   return <><div style={{position: 'absolute', left: x, top: y, width: w, height: h, overflow: 'hidden', opacity: o, WebkitMaskImage: mk, maskImage: mk}}>
       <Img src={staticFile(`a/${bg.dir || 'photos'}/${bg.src}.${bg.ext || 'jpg'}`)} style={{width: w, height: h, objectFit: 'cover', objectPosition: bg.pos || '50% 50%', transform: `translateX(${dx}px) scale(${z})`, filter: `brightness(${bg.b ?? .46}) saturate(${bg.sat ?? .92})`, display: 'block'}}/>
       {bg.shade !== false && <div style={{position: 'absolute', inset: 0, background: bg.shade || 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(5,8,12,0) 40%, rgba(5,8,12,.62) 100%)'}}/>}</div>
-    {bg.cap && <div style={{position: 'absolute', ...(bg.capX != null ? {left: bg.capX} : bg.capL ? {left: 60} : {right: 60}), bottom: bg.capY ?? 40, opacity: o, ...fadeIn(t, at + .5, .5)}}><Mono s={16} c={'#8793a3'} ls={1.5}>{bg.cap}</Mono></div>}</>; };
+    {bg.cap && <div style={{position: 'absolute', ...(bg.capX != null ? {left: bg.capX} : bg.capL ? {left: 60} : {right: 60}), bottom: bg.capY ?? 40, opacity: o, ...fadeIn(t, at + .5, .5)}}><Mono s={18} c={'#a3aebd'} ls={1.4}>{bg.cap}</Mono></div>}</>; };
 
 export const Board = ({t, dur, c, els = [], cam, seed = 0, light, map, src, limb, flat, bg}) => { const cm = cam || CAMS[seed % CAMS.length];
   return <Stage t={t} light={col(light, SX.blue)} k={map ? .03 : .06} limb={limb}>

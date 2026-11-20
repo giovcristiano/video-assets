@@ -331,7 +331,21 @@
     ],
     "seed": 207,
     "src": "Source: SpaceX Form S-1.",
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "nasdaq_tower",
+     "ext": "jpg",
+     "cap": "THE NASDAQ TOWER, TIMES SQUARE (PHOTOGRAPHED 7 JUNE 2019) \u00b7 PHOTO: NASA/BILL INGALLS",
+     "rect": [
+      1380,
+      0,
+      540,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.9,
+     "pos": "50% 40%"
+    }
    },
    "start": 26.816,
    "dur": 5.6,
@@ -647,7 +661,6 @@
      {
       "k": "face",
       "y": 110,
-      "ini": "EM",
       "size": 260,
       "name": "Elon Musk",
       "role": "on paper",
@@ -655,7 +668,10 @@
        "musk",
        -0.2
       ],
-      "x": 900
+      "x": 900,
+      "photo": "p_musk_18",
+      "pos": "50% 30%",
+      "note": "photo: 2018"
      },
      {
       "k": "num",
@@ -1218,12 +1234,14 @@
      {
       "k": "face",
       "y": 220,
-      "ini": "EM",
       "size": 320,
       "name": "Elon Musk",
       "role": "chief executive, chairman",
       "at": 0,
-      "x": 170
+      "x": 170,
+      "photo": "p_musk_19",
+      "pos": "50% 30%",
+      "note": "photo: 2019"
      },
      {
       "k": "m",
@@ -1776,7 +1794,21 @@
       ]
      }
     ],
-    "seed": 223
+    "seed": 223,
+    "bg": {
+     "src": "mars_pano",
+     "ext": "jpg",
+     "cap": "JEZERO CRATER, MARS, SEEN BY THE PERSEVERANCE ROVER, FEBRUARY 2021 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS/ASU",
+     "rect": [
+      0,
+      571,
+      1920,
+      509
+     ],
+     "mask": "t",
+     "b": 0.8,
+     "capL": true
+    }
    },
    "start": 145.593,
    "dur": 11.36,
@@ -1819,21 +1851,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "swarm",
-      "y": 130,
-      "size": 700,
-      "n": 520,
-      "n0": 30,
-      "share": 1,
-      "at": 0,
-      "growAt": [
-       "dc",
-       -0.4
-      ],
-      "d": 3,
-      "x": 60
-     },
      {
       "k": "m",
       "y": 250,
@@ -1892,6 +1909,19 @@
       "w": 700,
       "f": "c",
       "x": 786
+     },
+     {
+      "k": "photo",
+      "src": "rosa",
+      "y": 250,
+      "w": 660,
+      "h": 440,
+      "x": 70,
+      "credit": "Photo: NASA",
+      "ext": "jpg",
+      "cap": "Solar arrays in orbit: the Space Station's, March 2026",
+      "capS": 22,
+      "at": 0
      }
     ],
     "seed": 224
@@ -1926,6 +1956,10 @@
     [
      "mark",
      161.383
+    ],
+    [
+     "paper",
+     156.953
     ]
    ]
   },
@@ -2132,15 +2166,6 @@
    "props": {
     "els": [
      {
-      "k": "veh",
-      "y": 90,
-      "kind": "starship",
-      "h": 880,
-      "at": 0.2,
-      "c": "ice",
-      "x": 1570
-     },
-     {
       "k": "m",
       "y": 250,
       "at": 0.2,
@@ -2199,7 +2224,22 @@
       "x": 170
      }
     ],
-    "seed": 227
+    "seed": 227,
+    "bg": {
+     "src": "sx_ss_a",
+     "dir": "shots",
+     "ext": "png",
+     "cap": "SPACEX.COM/VEHICLES/STARSHIP \u00b7 20 NOVEMBER 2026",
+     "rect": [
+      1500,
+      0,
+      420,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.92,
+     "pos": "62% 50%"
+    }
    },
    "start": 181.203,
    "dur": 10.14,
@@ -2513,10 +2553,27 @@
     ],
     "seed": 229,
     "src": "Source: Spaceflight Now, 13\u201314 November 2026.",
-    "limb": {
-     "y": 940
-    },
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "limb_rays",
+     "ext": "jpg",
+     "cap": "SUNRISE ON THE EARTH'S LIMB, FROM THE SPACE STATION, APRIL 2019 \u00b7 PHOTO: NASA",
+     "rect": [
+      0,
+      560,
+      1920,
+      520
+     ],
+     "mask": "t",
+     "b": 1.0,
+     "pos": "50% 52%",
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "capL": true,
+     "capY": 1010
+    }
    },
    "start": 199.853,
    "dur": 7.92,
@@ -2725,22 +2782,19 @@
        }
       ],
       "x": 250
+     },
+     {
+      "k": "shot",
+      "src": "sx_ss_b_stack",
+      "y": 230,
+      "w": 480,
+      "x": 1370,
+      "hl": [],
+      "cap": "spacex.com/vehicles/starship \u00b7 20 November 2026",
+      "at": 0.3
      }
     ],
-    "seed": 231,
-    "bg": {
-     "src": "sxs_arms",
-     "ext": "jpg",
-     "cap": "A STARSHIP IN THE TOWER'S ARMS \u00b7 IMAGE: SPACEX (SPACEX.COM, 7 NOV 2026)",
-     "rect": [
-      1240,
-      0,
-      680,
-      1080
-     ],
-     "mask": "l",
-     "b": 0.75
-    }
+    "seed": 231
    },
    "start": 215.313,
    "dur": 5.23,
@@ -2766,6 +2820,10 @@
     [
      "tick",
      218.413
+    ],
+    [
+     "paper",
+     215.313
     ]
    ]
   },
@@ -2996,22 +3054,6 @@
       ]
      },
      {
-      "k": "photo",
-      "src": "mars",
-      "y": 240,
-      "w": 480,
-      "h": 480,
-      "x": 1330,
-      "credit": "Photo: NASA/JPL/USGS",
-      "ext": "jpg",
-      "fit": "contain",
-      "brackets": false,
-      "at": [
-       "mil",
-       -0.4
-      ]
-     },
-     {
       "k": "t",
       "y": 430,
       "at": [
@@ -3037,6 +3079,16 @@
       "f": "c",
       "c": "flame",
       "x": 170
+     },
+     {
+      "k": "shot",
+      "src": "sx_mars_b",
+      "y": 250,
+      "w": 660,
+      "x": 1200,
+      "hl": [],
+      "cap": "spacex.com \u00b7 the Mars page",
+      "at": 4.5
      }
     ],
     "seed": 233
@@ -3075,6 +3127,10 @@
     [
      "paper",
      237.943
+    ],
+    [
+     "paper",
+     237.873
     ]
    ]
   },

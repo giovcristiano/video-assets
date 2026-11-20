@@ -168,10 +168,23 @@
      }
     ],
     "seed": 1,
-    "limb": {
-     "y": 900
-    },
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "moonset",
+     "ext": "jpg",
+     "cap": "EARTH'S HORIZON FROM THE SPACE STATION, DECEMBER 2022 \u00b7 PHOTO: NASA",
+     "rect": [
+      0,
+      500,
+      1920,
+      580
+     ],
+     "mask": "t",
+     "b": 0.62,
+     "pos": "50% 78%",
+     "capL": true,
+     "capY": 545
+    }
    },
    "start": 0.0,
    "dur": 8.82,
@@ -928,12 +941,14 @@
      {
       "k": "face",
       "y": 250,
-      "ini": "EM",
       "size": 300,
       "name": "Elon Musk",
       "role": "founder",
       "at": 0,
-      "x": 170
+      "x": 170,
+      "photo": "p_musk_14",
+      "pos": "50% 30%",
+      "note": "photo: 2014"
      },
      {
       "k": "shot",
@@ -1310,12 +1325,14 @@
      {
       "k": "face",
       "y": 440,
-      "ini": "EM",
       "size": 340,
       "name": "Elon Musk",
       "role": "age 30",
       "at": 0.5,
-      "x": 170
+      "x": 170,
+      "photo": "p_musk_14w",
+      "pos": "50% 30%",
+      "note": "photo: 2014"
      },
      {
       "k": "m",
@@ -1548,7 +1565,8 @@
      "src": "mars_clouds",
      "ext": "jpg",
      "cap": "MARS AT DUSK, SEEN BY THE CURIOSITY ROVER, 2021 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS",
-     "b": 0.42
+     "b": 0.46,
+     "capY": 74
     }
    },
    "start": 93.561,
@@ -2629,7 +2647,6 @@
     "els": [
      {
       "k": "badge",
-      "ini": "HK",
       "at": [
        "hans",
        -0.3
@@ -2639,7 +2656,9 @@
       "role": "Avionics and launch",
       "no": "7",
       "y": 110,
-      "x": 170
+      "x": 170,
+      "photo": "p_koenigsmann_a",
+      "pos": "50% 30%"
      },
      {
       "k": "shot",
@@ -2729,7 +2748,6 @@
      },
      {
       "k": "badge",
-      "ini": "GS",
       "at": [
        "gw",
        -0.4
@@ -2738,7 +2756,10 @@
       "name": "Gwynne Shotwell",
       "role": "Vice president, business development",
       "y": 110,
-      "x": 980
+      "x": 980,
+      "photo": "p_shotwell_13",
+      "pos": "50% 30%",
+      "note": "photo: 2013"
      }
     ],
     "seed": 26,

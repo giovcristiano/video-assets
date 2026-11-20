@@ -59,13 +59,15 @@ export const Tag = ({t, at = 0, label, price, sub, w = 420, s = 1, c = SX.ink, s
       {label && <T s={22 * s} up ls={3} w={700} c="#5c6470">{label}</T>}<T s={92 * s} w={700} f="c" c={c} lh={1.05} style={{textDecoration: strike && t >= strike ? 'line-through' : 'none', textDecorationColor: SX.red}}>{price}</T>{sub && <T s={24 * s} c="#5c6470" style={{marginTop: 4 * s}}>{sub}</T>}</div></div>; };
 
 // employee badge on a lanyard clip: a real photograph (supplied) or initials
-export const Badge = ({t, at = 0, name, role, no, ini, photo, w = 330, pos}) => { if (t < at) return null; const k = eo5(seg(t, at, at + .5)); const sw = Math.sin((t - at) * 2.5) * Math.exp(-(t - at) * 1.1) * 5;
+export const Badge = ({t, at = 0, name, role, no, ini, photo, w = 330, pos, note}) => { if (t < at) return null; const k = eo5(seg(t, at, at + .5)); const sw = Math.sin((t - at) * 2.5) * Math.exp(-(t - at) * 1.1) * 5;
   return <div style={{width: w, transformOrigin: '50% -30px', transform: `rotate(${sw}deg) translateY(${(1 - k) * -40}px)`, opacity: clamp(k * 2)}}>
     <div style={{width: 46, height: 30, border: `3px solid ${SX.sub}`, borderBottom: 'none', borderRadius: '10px 10px 0 0', margin: '0 auto'}}/>
     <div style={{background: '#f4f6f8', padding: 20, boxShadow: '0 30px 70px rgba(0,0,0,.6)'}}>
-      <div style={{width: w - 40, height: (w - 40) * 1.0, background: '#cfd6de', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
-        {photo ? <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: w - 40, height: w - 40, objectFit: 'cover', objectPosition: pos || '50% 25%'}}/> : <T s={w * .3} w={700} f="x" c="#8a95a2">{ini}</T>}</div>
-      <T s={w * .1} w={700} up ls={2} c={SX.ink} style={{marginTop: 16}}>{name}</T><T s={w * .066} c="#5c6470" style={{marginTop: 4, minHeight: w * .16}}>{role}</T>
+      {photo && <div style={{width: w - 40, height: (w - 40) * 1.0, background: '#cfd6de', overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+        <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: w - 40, height: w - 40, objectFit: 'cover', objectPosition: pos || '50% 25%'}}/></div>}
+      {photo ? <T s={w * .1} w={700} up ls={2} c={SX.ink} style={{marginTop: 16}}>{name}</T> : <div style={{borderLeft: `5px solid ${SX.blue}`, paddingLeft: 16, margin: '14px 0 6px'}}>{String(name || '').split(' ').map((x, i) => <T key={i} s={Math.min(w * .17, (w - 80) / (x.length * .62))} w={700} up ls={2} lh={1.06} c={SX.ink}>{x}</T>)}</div>}
+      <T s={w * (photo ? .066 : .072)} c="#5c6470" style={{marginTop: photo ? 4 : 12, minHeight: w * (photo ? .16 : .1)}}>{role}</T>
+      {note && <div style={{fontFamily: 'B612', fontSize: 12, letterSpacing: 1.2, color: '#8a95a2', textTransform: 'uppercase', marginTop: -2}}>{note}</div>}
       {no && <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'baseline', borderTop: '2px solid #cfd6de', marginTop: 10, paddingTop: 10}}><T s={w * .05} up ls={3} c="#5c6470" w={700}>Employee</T><T s={w * .12} w={700} f="m" c={SX.ink}>{no}</T></div>}</div></div>; };
 
 // a stamped flag: GO / NO-GO / HOLD / DENIED, set square like a console light

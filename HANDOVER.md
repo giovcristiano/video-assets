@@ -364,6 +364,30 @@ The first full build had a real capture or photo in only 68 scenes. Gio's standi
 - The part files were deleted after the join was verified (disk); the timelines, mixes (`h1/out/sx_p<n>.wav`) and scene specs rebuild them.
 - **Open for this film:** nobody has listened to it (pronunciations to ask Gio about: Omelek, Kwajalein, Ratsat, Maersk, Koenigsmann); chapter 2 (Falcon 1 on Omelek) has captures but no photographs; portraits owed by Gio (keys `musk, cantrell, griffin, mueller, koenigsmann, shotwell, nosek, kimbal, armstrong, cernan, behnken, hurley, wilmore, williams` -> `spacex/rm/public/a/photos/p_<key>.jpg`); the SpaceX-Tesla line in chapter 10 is dated October 2026 and should be re-checked on upload day.
 
+### 11b. The "real pictures" pass, all three films (20 Nov 2026, from 15:55). IN PROGRESS: read this first if the session restarted
+
+Gio, 15:55: "I'm not even checking the video, you NEED real pictures ... apply this to ALL 3 videos". 16:15: "also different photos". 16:39: he attached 11 people photos and one Nasdaq group photo, and said: for the people who appear once "obviously don't make it weird like just have an empty profile picture".
+
+**Rule that did not move:** Claude does not fetch photos of real people from the web by any route (Chrome included). People photos come from Gio: chat attachments, or the Drive folder made for it, "Doc channel - people photos (SpaceX, Nvidia, Anthropic)" (id `1xP0l5C4xy6-a7m4ado7X8Zk_zINhB2U1`, has a read-me listing who is wanted and which years).
+
+**No placeholder portraits anywhere now.** A person with no supplied photo is a typeset name plate, never initials in a box:
+- SpaceX: `Face` (`rm/src/sxkit.jsx`) and `Badge` (`rm/src/sxd3.jsx`) fall back to a name plate / name tag. `note` prop prints "PHOTO: 2014" under a tile when the photo's year is not the scene's.
+- Nvidia: `Avatar` (`rm/src/nvkit.jsx`) does the same.
+- Anthropic: co-founder cards without a photo show the name set in the serif (`rm/src/v7p9.jsx`, `Founders`).
+
+**Photos Gio supplied (20 Nov), cropped by `prep()` into the projects:**
+- SpaceX `rm/public/a/photos/`: `p_musk_14`, `p_musk_14w` (same 2014 file, two crops), `p_musk_18` (Royal Society portrait, Debbie Rowe/The Royal Society, CC BY-SA 3.0, July 2018), `p_musk_19` (US Air Force, VIRIN 190416-F-ZZ999-006), `p_shotwell_a` (undated), `p_shotwell_13` (file name in a Shutterstock editorial pattern: flagged to Gio), `p_koenigsmann_a`, `p_koenigsmann_b`. Which scene shows which is the table "people" near the end of `h1/real.py` (`ra(n, scene, faces={name: (photo, note)})`). Provenance in `h1/photos.json` (`supplied: true`).
+- Nvidia `rm/public/a/photos/`: `p_lori` (1:lori), `p_lori2` (8:family), `p_priem` (1:booth and the rail in 8:priem). Labels are Gio's; Claude cannot tell who is in a photo.
+- Anthropic `rm/public/a/photos/listing_day.jpg`: the Nasdaq "ANT" bell-ceremony photo. NOT USED YET, on purpose: see the Anthropic note below.
+- Several originals were only about 250 px wide (two Musk, one Shotwell): fine on small tiles, soft on the largest. Bigger originals would fix it.
+
+**SpaceX photograph pass (`h1/real.py`, section "20 Nov, afternoon"):** `ra()` amends a scene (new backdrop, `drop` kinds, `swap` a photo set in p<N>.py, `move` an element, `unset` a prop such as the drawn limb, `faces`). Done: no photograph used twice (one Falcon 1 shot still is, waiting on Commons); drawn rockets and drawn swarms replaced by NASA photographs or spacex.com captures where one exists; the opening scene and two other telemetry scenes sit on real photographs of the Earth's horizon; the Nasdaq tower (NASA photo, 2019) behind the ticker; the Sun, Olympus Mons, Jezero, a Delta IV Heavy pad, pad 39A from the air, a Dragon recovery ship; dim backdrops raised by 0.1; a photo caption that would run into the source line moves one line up automatically. Count after the pass: 153 of 234 designed scenes carry real material (70% of running time), 68 photo placements from 66 photographs, 104 capture placements. New tools: `h1/msheet.py <n>` (contact sheets cut from the finished master, no rendering), `h1/els.py <n> [scene]` (element positions).
+- Commons is still rate-limiting: `h1/photo_get2.txt` and `h1/photo_get3.txt` list eight Falcon 1 / landing photographs; scenes that want them are guarded with `have()` in real.py and pick them up on the next build. LOOK at each file before using it (no photograph whose subject is a person).
+
+**Render state:** SpaceX is being re-rendered in full (all parts changed). Disk was the constraint: Anthropic mix stems and pip/uv caches were removed, and the old SpaceX master is now one inode shared with its Git LFS object. Nvidia: chunks are still on disk under `rm/out/nvf/p<n>/`; only these need rendering again, then `h1/mux.sh <n>` and `h1/final.sh`: p1 c06 c07, p2 c02 c03, p8 c03 c04 c05, p9 c03 c04, p11 c03 c04. Anthropic: `rm/out/h1f/p9/` was rebuilt from `Part9.mp4` with `-f segment -segment_frames 600,1200,...` (keyframes sit on the 600-frame marks); only c04 (both co-founder scenes) needs rendering, then mux and join.
+
+**Anthropic film is now out of date (found 20 Nov):** its chapter 9 still says the shares "are expected to price between seventy and seventy-eight dollars", 825 million shares, "set to be the second-biggest stock market debut in history". Anthropic's own release of 18 Nov 2026 (anthropic.com/news/anthropic-prices-initial-public-offering): 980,000,000 Class A shares at $83.00, 956,351,354 sold by the company, trading from 19 Nov on Nasdaq as ANT, closing expected 20 Nov, a 30-day option on 147,000,000 more. Lines p9_08, p9_09, p9_10 and probably p9_21/p9_22 need rewriting and re-voicing (ElevenLabs credits: ask Gio first) before upload; the listing-day photo belongs in that rewrite, not next to narration that says the listing has not happened.
+
 ## 9. Open items
 
 - **Gio's reaction to the 36-minute, 1080p version** (section 8e). He approved the 27-minute v7 version as "pretty much ready to upload"; the added sections have not been reviewed by him yet.

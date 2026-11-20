@@ -233,7 +233,7 @@
      "src": "soyuz_boosters",
      "ext": "jpg",
      "cap": "A RUSSIAN SOYUZ ROCKET, BAIKONUR, 2011 \u00b7 PHOTO: NASA/CARLA CIOFFI",
-     "b": 0.36
+     "b": 0.46
     }
    },
    "start": 22.547,
@@ -647,7 +647,7 @@
      "src": "demo2_liftoff",
      "ext": "jpg",
      "cap": "DEMO-2 LIFTS OFF, 30 MAY 2020 \u00b7 PHOTO: NASA/TONY GRAY AND TIM POWERS",
-     "b": 0.32,
+     "b": 0.42,
      "pos": "50% 38%"
     }
    },
@@ -859,17 +859,6 @@
       "x": 150
      },
      {
-      "k": "veh",
-      "y": 420,
-      "kind": "dragon",
-      "h": 400,
-      "at": [
-       "dragon",
-       -0.3
-      ],
-      "x": 1460
-     },
-     {
       "k": "m",
       "y": 850,
       "at": [
@@ -893,6 +882,19 @@
       "cap": "Starliner leaves without them, 6 Sept 2024",
       "capS": 24,
       "at": 5.0
+     },
+     {
+      "k": "photo",
+      "src": "go_searcher",
+      "y": 450,
+      "w": 500,
+      "h": 300,
+      "x": 1310,
+      "credit": "Photo: NASA/Isaac Watson",
+      "ext": "jpg",
+      "cap": "A Dragon recovery ship (2019 photo)",
+      "capS": 22,
+      "at": 6.5
      }
     ],
     "seed": 119,
@@ -934,6 +936,10 @@
     [
      "paper",
      81.335
+    ],
+    [
+     "paper",
+     82.835
     ]
    ]
   },
@@ -1196,14 +1202,14 @@
     "els": [
      {
       "k": "photo",
-      "src": "iss",
+      "src": "iss_fly",
       "y": 110,
       "w": 820,
       "h": 480,
       "x": 980,
-      "credit": "Photo: NASA",
+      "credit": "Photo: NASA/Thomas Pesquet",
       "ext": "jpg",
-      "cap": "The International Space Station",
+      "cap": "The Space Station, photographed from a Crew Dragon, November 2021",
       "at": 0
      },
      {
@@ -1323,7 +1329,6 @@
      {
       "k": "face",
       "y": 200,
-      "ini": "EM",
       "size": 380,
       "name": "Elon Musk",
       "role": "chief executive, SpaceX",
@@ -1331,7 +1336,10 @@
        "man",
        -0.2
       ],
-      "x": 1320
+      "x": 1320,
+      "photo": "p_musk_19",
+      "pos": "50% 30%",
+      "note": "photo: 2019"
      }
     ],
     "seed": 124,
@@ -1439,7 +1447,6 @@
      {
       "k": "face",
       "y": 560,
-      "ini": "EM",
       "size": 230,
       "name": "Elon Musk",
       "role": "SpaceX",
@@ -1447,7 +1454,10 @@
        "ans",
        -0.2
       ],
-      "x": 150
+      "x": 150,
+      "photo": "p_musk_18",
+      "pos": "50% 30%",
+      "note": "photo: 2018"
      },
      {
       "k": "posts",
@@ -1550,15 +1560,6 @@
    "props": {
     "els": [
      {
-      "k": "veh",
-      "y": 180,
-      "kind": "dragon",
-      "h": 620,
-      "at": 0.1,
-      "c": "amber",
-      "x": 250
-     },
-     {
       "k": "poll",
       "y": 250,
       "w": 960,
@@ -1615,6 +1616,16 @@
        "line",
        -0.2
       ]
+     },
+     {
+      "k": "shot",
+      "src": "sx_dragon",
+      "y": 250,
+      "w": 640,
+      "x": 110,
+      "hl": [],
+      "cap": "spacex.com/vehicles/dragon \u00b7 20 November 2026",
+      "at": 0.1
      }
     ],
     "seed": 127,
@@ -1653,6 +1664,10 @@
     [
      "mark",
      142.406
+    ],
+    [
+     "paper",
+     137.146
     ]
    ]
   },
@@ -1697,7 +1712,7 @@
      "src": "dm2_dock",
      "ext": "jpg",
      "cap": "CREW DRAGON AT THE SPACE STATION, 31 MAY 2020 \u00b7 PHOTO: NASA/CHRIS CASSIDY",
-     "b": 0.42
+     "b": 0.46
     }
    },
    "start": 144.816,

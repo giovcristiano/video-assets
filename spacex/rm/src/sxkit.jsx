@@ -54,13 +54,16 @@ export const Num = ({t, at, land, from = 0, to, dec = 0, pre = '$', unit = 'B', 
     transform: `scale(${done ? lerp(1.03, 1, eo5(seg(t, land, land + .35))) : 1})`, transformOrigin: '0 60%', opacity: seg(t, at, at + .2), ...style}}>{pre}{txt}<span style={{color: uc}}>{unit}</span></div>; };
 
 // a person: a real photograph supplied by the channel owner (never fetched), or initials until it arrives. Square frame with tracking brackets.
-export const Face = ({t = 0, at = 0, ini, name, role, size = 240, c = SX.ice, row, photo, pos = '50% 25%', ext = 'jpg'}) => { const k = eo5(seg(t, at, at + .5)); if (t < at) return null;
+export const Face = ({t = 0, at = 0, ini, name, role, size = 240, c = SX.ice, row, photo, pos = '50% 25%', ext = 'jpg', note}) => { const k = eo5(seg(t, at, at + .5)); if (t < at) return null;
+  if (!photo) { const words = String(name || ini || '').split(' '); const fs = Math.min(size * .3, size / (Math.max(...words.map(x => x.length)) * .6));   // no photograph supplied: a name plate, never a placeholder portrait
+    return <div style={{width: size, height: size * 1.12 + size * .4, display: 'flex', flexDirection: 'column', justifyContent: 'center', opacity: clamp(k * 1.5), transform: `translateY(${(1 - k) * 18}px)`}}>
+      <div style={{borderLeft: `4px solid ${c}`, paddingLeft: size * .08}}>{words.map((x, i) => <T key={i} s={fs} w={700} up ls={fs * .04} lh={1.04}>{x}</T>)}{role && <T s={Math.max(20, size * .1)} c={SX.sub} style={{marginTop: size * .05, maxWidth: size * 1.2}}>{role}</T>}</div></div>; }
   return <div style={{display: 'flex', flexDirection: row ? 'row' : 'column', alignItems: row ? 'center' : 'flex-start', gap: row ? size * .16 : size * .1, opacity: clamp(k * 1.5), transform: `translateY(${(1 - k) * 18}px)`}}>
     <div style={{width: size, height: size * 1.12, position: 'relative', flexShrink: 0}}>
       <div style={{width: size, height: size * 1.12, background: SX.panel2, overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 30px 80px rgba(0,0,0,.6)'}}>
         {photo ? <Img src={staticFile(`a/photos/${photo}.${ext}`)} style={{width: size, height: size * 1.12, objectFit: 'cover', objectPosition: pos}}/> : <T s={size * .34} w={700} f="x" c={SX.sub}>{ini}</T>}</div>
       <Brackets w={size} h={size * 1.12} c={c} n={size * .1} o={seg(t, at + .2, at + .5)}/></div>
-    {(name || role) && <div>{name && <T s={size * .19} w={700} up ls={size * .014}>{name}</T>}{role && <T s={size * .105} c={SX.sub} style={{marginTop: size * .035, maxWidth: row ? 9999 : size * 1.5}}>{role}</T>}</div>}
+    {(name || role) && <div>{name && <T s={size * .19} w={700} up ls={size * .014}>{name}</T>}{role && <T s={size * .105} c={SX.sub} style={{marginTop: size * .035, maxWidth: row ? 9999 : size * 1.5}}>{role}</T>}{note && <div style={{marginTop: 8, fontFamily: 'B612', fontSize: 13, letterSpacing: 1.3, color: SX.dim, textTransform: 'uppercase'}}>{note}</div>}</div>}
   </div>; };
 
 export const Rule = ({t, at, w, c = SX.blue, h = 3, d = .6}) => <div style={{width: w * eo5(seg(t, at, at + d)), height: h, background: c}}/>;

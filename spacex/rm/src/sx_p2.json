@@ -47,6 +47,19 @@
       "w": 700,
       "f": "c",
       "x": 900
+     },
+     {
+      "k": "photo",
+      "src": "taongi",
+      "y": 90,
+      "w": 480,
+      "h": 320,
+      "x": 90,
+      "credit": "Photo: NASA/Samantha Cristoforetti",
+      "ext": "jpg",
+      "cap": "A Marshall Islands atoll from the Space Station (Taongi, 2022)",
+      "capS": 22,
+      "at": 9.6
      }
     ],
     "seed": 29,
@@ -159,6 +172,10 @@
     [
      "whoosh1",
      14.27
+    ],
+    [
+     "paper",
+     18.95
     ]
    ]
   },
@@ -613,13 +630,14 @@
     "els": [
      {
       "k": "badge",
-      "ini": "HK",
       "at": 0,
       "w": 340,
       "name": "Hans Koenigsmann",
       "role": "Launch chief engineer",
       "y": 150,
-      "x": 170
+      "x": 170,
+      "photo": "p_koenigsmann_b",
+      "pos": "50% 30%"
      },
      {
       "k": "shot",
@@ -834,10 +852,26 @@
     ],
     "seed": 34,
     "src": "Source: Space.com.",
-    "limb": {
-     "y": 930
-    },
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "limb_sunrise",
+     "ext": "jpg",
+     "cap": "AN ORBITAL SUNRISE FROM THE SPACE STATION, JANUARY 2020 \u00b7 PHOTO: NASA",
+     "rect": [
+      0,
+      560,
+      1920,
+      520
+     ],
+     "mask": "t",
+     "b": 1.0,
+     "pos": "50% 67%",
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "capY": 1010
+    }
    },
    "start": 52.8,
    "dur": 9.615,
@@ -1088,12 +1122,13 @@
      {
       "k": "face",
       "y": 260,
-      "ini": "EM",
       "size": 340,
       "name": "Elon Musk",
       "role": "looking back, 2014",
       "at": 0,
-      "x": 190
+      "x": 190,
+      "photo": "p_musk_14",
+      "pos": "50% 30%"
      },
      {
       "k": "t",
