@@ -8,20 +8,6 @@
     "q": "How do you break into a market with one seller?",
     "n": 5,
     "title": "The Monopoly",
-    "names": [
-     "The Spreadsheet",
-     "The Island",
-     "One Number",
-     "The Customer",
-     "The Monopoly",
-     "The Landing",
-     "Crew",
-     "Starlink",
-     "Starship",
-     "The Merger",
-     "The Price"
-    ],
-    "era": "2013\u201315",
     "photo": "slc37_air",
     "cap": "Launch Complex 37, the Delta IV pad at Cape Canaveral, 2009 \u00b7 Photo: NASA",
     "pos": "60% 50%",
@@ -40,57 +26,29 @@
    "props": {
     "els": [
      {
-      "k": "ring",
-      "y": 280,
-      "share": 1,
-      "size": 560,
-      "value": "1",
-      "label": "SUPPLIER",
-      "at": [
-       "one",
+      "k": "zphoto",
+      "src": "atlas5",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "An Atlas V, United Launch Alliance's workhorse, Cape Canaveral, 2014 \u00b7 Photo: NASA",
+      "label": "Military launches",
+      "sub": "a business with exactly one supplier",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "mil",
        -0.6
       ],
-      "x": 250
-     },
-     {
-      "k": "t",
-      "y": 420,
-      "at": 0.5,
-      "text": "one buyer",
-      "s": 90,
-      "w": 700,
-      "f": "c",
-      "c": "sub",
-      "x": 980
-     },
-     {
-      "k": "t",
-      "y": 540,
-      "at": [
+      "subAt": [
        "one",
-       -0.1
-      ],
-      "text": "one [[seller]]",
-      "s": 90,
-      "w": 700,
-      "f": "c",
-      "x": 980
+       -0.4
+      ]
      }
     ],
     "seed": 78,
-    "bg": {
-     "src": "atlas5",
-     "ext": "jpg",
-     "cap": "An Atlas V, United Launch Alliance's workhorse, Cape Canaveral, 2014 \u00b7 Photo: NASA",
-     "b": 0.5
-    },
-    "fit": [
-     1.5,
-     184.0,
-     -39.0,
-     776.0,
-     560.0
-    ]
+    "flat": true
    },
    "start": 9.6,
    "dur": 5.248,
@@ -104,12 +62,7 @@
    "lines": [
     "p5_01"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     12.13
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "ula",
@@ -117,48 +70,29 @@
    "props": {
     "els": [
      {
-      "k": "org",
-      "y": 170,
-      "w": 1300,
-      "top": "United Launch Alliance",
-      "rel": "A JOINT VENTURE OF",
-      "at": [
+      "k": "zphoto",
+      "src": "d4h_pad",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Delta IV Heavy, the Alliance's biggest rocket, 2014 \u00b7 Photo: NASA/Radislav Sinyak",
+      "label": "United Launch Alliance",
+      "sub": "a joint venture of Boeing and Lockheed Martin",
+      "zoom": [
+       1.1,
+       1.02
+      ],
+      "labAt": [
        "ula",
        -0.3
       ],
-      "items": [
-       {
-        "logo": "boeing",
-        "at": [
-         "boe",
-         -0.2
-        ]
-       },
-       {
-        "logo": "Lockheed Martin",
-        "at": [
-         "lock",
-         -0.2
-        ]
-       }
-      ],
-      "x": 310
+      "subAt": [
+       "jv",
+       -0.2
+      ]
      }
     ],
     "seed": 79,
-    "bg": {
-     "src": "d4h_pad",
-     "ext": "jpg",
-     "cap": "A Delta IV Heavy, the Alliance's biggest rocket, 2014 \u00b7 Photo: NASA/Radislav Sinyak",
-     "b": 0.46
-    },
-    "fit": [
-     1.282,
-     -2.0,
-     131.0,
-     962.0,
-     390.0
-    ]
+    "flat": true
    },
    "start": 14.848,
    "dur": 5.62,
@@ -174,16 +108,7 @@
    "lines": [
     "p5_02"
    ],
-   "snd": [
-    [
-     "pop",
-     18.228
-    ],
-    [
-     "pop",
-     18.868
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "cores",
@@ -191,80 +116,31 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 90,
-      "s": 110,
-      "keys": [
-       [
-        [
-         "y",
-         -0.2
-        ],
-        "2013"
-       ]
+      "k": "zphoto",
+      "src": "delta_core",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Delta IV rocket core, Cape Canaveral, 2017 \u00b7 Photo: NASA/Leif Heimbold",
+      "label": "36 rocket cores, one deal",
+      "sub": "nobody else is invited to bid",
+      "year": "2013",
+      "yearAt": 0.3,
+      "zoom": [
+       1.03,
+       1.12
       ],
-      "at": [
-       "y",
-       -0.2
-      ],
-      "x": 150
-     },
-     {
-      "k": "cores",
-      "y": 360,
-      "n": 36,
-      "lit": 36,
-      "cols": 18,
-      "size": 52,
-      "gap": 36,
-      "at": [
+      "labAt": [
        "n",
-       -0.6
+       -0.3
       ],
-      "d": 1.8,
-      "hgt": 3.6,
-      "x": 150
-     },
-     {
-      "k": "t",
-      "y": 110,
-      "at": [
-       "n",
-       0
-      ],
-      "text": "[[36]] rocket cores",
-      "s": 120,
-      "w": 700,
-      "f": "c",
-      "x": 900
-     },
-     {
-      "k": "flag",
-      "y": 280,
-      "text": "BIDDERS INVITED: 1",
-      "c": "red",
-      "s": 44,
-      "at": [
+      "subAt": [
        "bid",
-       -0.1
-      ],
-      "x": 906
+       -0.5
+      ]
      }
     ],
     "seed": 80,
-    "bg": {
-     "src": "delta_core",
-     "ext": "jpg",
-     "cap": "A Delta IV rocket core, Cape Canaveral, 2017 \u00b7 Photo: NASA/Leif Heimbold",
-     "b": 0.46
-    },
-    "fit": [
-     1.129,
-     36.0,
-     79.0,
-     924.0,
-     442.0
-    ]
+    "flat": true
    },
    "start": 20.468,
    "dur": 7.7,
@@ -280,22 +156,7 @@
    "lines": [
     "p5_03"
    ],
-   "snd": [
-    [
-     "tick",
-     20.298
-    ],
-    [
-     "ticks",
-     22.278,
-     12,
-     0.15
-    ],
-    [
-     "ui",
-     25.888
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "four",
@@ -303,55 +164,20 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 200,
-      "at": 0.2,
-      "text": "Musk's claim: price per launch",
-      "s": 26,
-      "x": 250
-     },
-     {
-      "k": "bars",
-      "y": 300,
-      "w": 1500,
-      "s": 64,
-      "bh": 100,
-      "gap": 90,
-      "max": 4.6,
-      "items": [
-       {
-        "label": "United Launch Alliance",
-        "v": 4,
-        "text": "4\u00d7",
-        "at": [
-         "four",
-         -0.6
-        ],
-        "c": "dim"
-       },
-       {
-        "label": "What SpaceX says it would charge",
-        "v": 1,
-        "text": "1\u00d7",
-        "at": [
-         "four",
-         0.1
-        ],
-        "c": "blue"
-       }
+      "k": "znum",
+      "cap": "what those launches cost, by Musk's count",
+      "text": "4[[\u00d7]]",
+      "s": 300,
+      "capAt": 0.3,
+      "at": [
+       "four",
+       -0.35
       ],
-      "x": 250
+      "sub": "what SpaceX says it would charge"
      }
     ],
     "seed": 81,
-    "src": "The comparison is Musk's.",
-    "fit": [
-     1.5,
-     158.0,
-     67.0,
-     802.0,
-     454.0
-    ]
+    "src": "The comparison is Musk's."
    },
    "start": 28.168,
    "dur": 4.51,
@@ -367,12 +193,8 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     29.278
-    ],
-    [
-     "whoosh1",
-     29.978
+     "ui",
+     29.528
     ]
    ]
   },
@@ -382,58 +204,26 @@
    "props": {
     "els": [
      {
-      "k": "exploded",
-      "y": 80,
-      "h": 900,
-      "at": [
-       "how",
-       -0.1
+      "k": "zphoto",
+      "src": "sx_falcon9",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.07
       ],
-      "items": [
-       {
-        "label": "Fairing",
-        "at": [
-         "makes",
-         -0.5
-        ]
-       },
-       {
-        "label": "Second stage",
-        "at": [
-         "makes",
-         -0.25
-        ]
-       },
-       {
-        "label": "Interstage",
-        "at": [
-         "makes",
-         0
-        ]
-       },
-       {
-        "label": "Tanks",
-        "at": [
-         "makes",
-         0.25
-        ]
-       },
-       {
-        "label": "Engines",
-        "at": [
-         "makes",
-         0.5
-        ]
-       }
-      ],
-      "x": 190
+      "vig": 0.4,
+      "out": [
+       "again",
+       -0.3
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "koe_parts",
-      "y": 520,
-      "w": 920,
-      "x": 890,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -444,11 +234,11 @@
         ],
         "at": [
          "build",
-         -0.3
+         -0.2
         ]
        }
       ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
       "at": [
        "again",
        -0.2
@@ -456,13 +246,7 @@
      }
     ],
     "seed": 82,
-    "fit": [
-     1.0,
-     -54.0,
-     0.0,
-     1014.0,
-     530.0
-    ]
+    "flat": true
    },
    "start": 32.678,
    "dur": 11.72,
@@ -477,39 +261,19 @@
     "L_p5_06": 4.08,
     "E_p5_06": 11.32
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p5_05",
     "p5_06"
    ],
    "snd": [
     [
-     "ui",
-     37.518
-    ],
-    [
-     "ui",
-     37.768
-    ],
-    [
-     "ui",
-     38.018
-    ],
-    [
-     "ui",
-     38.268
-    ],
-    [
-     "ui",
-     38.518
-    ],
-    [
      "paper",
      39.828
     ],
     [
      "mark",
-     41.328
+     41.428
     ]
    ]
   },
@@ -519,11 +283,30 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zphoto",
+      "src": "crs1_liftoff",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 rolls out at Cape Canaveral, October 2012 \u00b7 Photo: NASA",
+      "label": "Borrowed methods",
+      "sub": "from industries that already build things cheaply",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "borrow",
+       -0.3
+      ],
+      "subAt": [
+       "cheap",
+       -0.6
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "koe_cars",
-      "y": 250,
-      "w": 800,
-      "x": 1000,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -534,7 +317,7 @@
         ],
         "at": [
          "cars",
-         -0.3
+         -0.2
         ]
        },
        {
@@ -546,56 +329,20 @@
         ],
         "at": [
          "cell",
-         -0.4
+         -0.2
         ]
        }
       ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "veil": 0.66,
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
       "at": [
        "cars",
        -0.9
       ]
-     },
-     {
-      "k": "t",
-      "y": 620,
-      "at": [
-       "cars",
-       -0.2
-      ],
-      "text": "borrow from [[cars]]",
-      "s": 72,
-      "w": 700,
-      "f": "c",
-      "x": 1004
-     },
-     {
-      "k": "t",
-      "y": 720,
-      "at": [
-       "cell",
-       -0.2
-      ],
-      "text": "and from [[phones]]",
-      "s": 72,
-      "w": 700,
-      "f": "c",
-      "x": 1004
-     },
-     {
-      "k": "photo",
-      "src": "crs1_liftoff",
-      "y": 210,
-      "w": 800,
-      "h": 533,
-      "x": 110,
-      "credit": "Photo: NASA",
-      "ext": "jpg",
-      "cap": "A Falcon 9 rolls out at Cape Canaveral, October 2012",
-      "at": 0
      }
     ],
-    "seed": 83
+    "seed": 83,
+    "flat": true
    },
    "start": 44.398,
    "dur": 8.59,
@@ -618,15 +365,11 @@
     ],
     [
      "mark",
-     49.758
+     49.858
     ],
     [
      "mark",
-     51.258
-    ],
-    [
-     "paper",
-     44.398
+     51.458
     ]
    ]
   },
@@ -636,72 +379,30 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 440,
-      "name": "spacex",
-      "h": 210,
+      "k": "zdate",
+      "text": "April [[2014]]",
       "at": [
+       "apr",
+       -0.3
+      ],
+      "out": [
        "sues",
-       -0.5
-      ],
-      "x": 170
+       -0.6
+      ]
      },
      {
-      "k": "t",
-      "y": 470,
-      "at": [
-       "sues",
-       -0.1
-      ],
-      "text": "v.",
-      "s": 130,
-      "w": 700,
-      "f": "c",
-      "c": "sub",
-      "x": 830
-     },
-     {
-      "k": "logo",
-      "y": 440,
-      "name": "US Air Force",
-      "h": 210,
-      "at": [
-       "af",
-       -0.4
-      ],
-      "x": 1010
-     },
-     {
-      "k": "flag",
-      "y": 770,
-      "text": "LAWSUIT FILED",
-      "c": "amber",
-      "s": 54,
-      "at": [
-       "af",
-       0.4
-      ],
-      "x": 170
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "sp_suit",
-      "y": 130,
-      "w": 900,
-      "x": 860,
+      "w": 1400,
       "hl": [],
       "cap": "Space.com, April 2014",
-      "at": 3.4
+      "at": [
+       "sues",
+       -0.45
+      ]
      }
     ],
-    "seed": 84,
-    "fit": [
-     1.075,
-     0.0,
-     56.0,
-     960.0,
-     472.0
-    ]
+    "seed": 84
    },
    "start": 52.988,
    "dur": 8.79,
@@ -719,20 +420,12 @@
    ],
    "snd": [
     [
-     "pop",
-     58.378
-    ],
-    [
-     "pop",
-     60.008
-    ],
-    [
      "ui",
-     60.808
+     53.298
     ],
     [
      "paper",
-     56.088
+     58.128
     ]
    ]
   },
@@ -742,62 +435,77 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "spol_drop",
-      "y": 110,
-      "w": 1100,
-      "x": 170,
-      "hl": [],
-      "cap": "SpacePolicyOnline, 23 January 2015",
-      "at": [
-       "jan",
-       -0.4
-      ]
-     },
-     {
-      "k": "poll",
-      "y": 470,
-      "w": 1300,
-      "s": 48,
-      "title": "THE TERMS",
-      "items": [
+      "w": 1500,
+      "hl": [
        {
-        "k": "SpaceX",
-        "v": "DROPS ITS CLAIMS",
+        "b": [
+         54,
+         62,
+         111,
+         32
+        ],
         "at": [
          "drops",
-         -0.1
-        ],
-        "c": "amber"
-       },
-       {
-        "k": "Air Force",
-        "v": "MORE OPEN COMPETITION",
-        "at": [
-         "open",
-         -0.1
+         -0.2
         ]
        },
        {
-        "k": "Falcon 9",
-        "v": "PATH TO CERTIFICATION",
+        "b": [
+         54,
+         102,
+         155,
+         32
+        ],
         "at": [
-         "cert",
-         -0.3
+         "drops",
+         0.08
         ]
        }
       ],
-      "x": 170
+      "cap": "SpacePolicyOnline, 23 January 2015",
+      "out": [
+       "open",
+       -0.75
+      ],
+      "at": 0.3
+     },
+     {
+      "k": "zlist",
+      "title": "the settlement, January 2015",
+      "w": 1180,
+      "s": 44,
+      "at": [
+       "open",
+       -0.6
+      ],
+      "items": [
+       {
+        "text": "SpaceX drops its claims",
+        "at": [
+         "open",
+         -0.5
+        ]
+       },
+       {
+        "text": "more launches are opened to competition",
+        "at": [
+         "open",
+         0
+        ]
+       },
+       {
+        "text": "the Air Force works with SpaceX on certifying its rocket",
+        "at": [
+         "cert",
+         -1.6
+        ]
+       }
+      ]
      }
     ],
-    "seed": 85,
-    "fit": [
-     1.282,
-     142.0,
-     88.0,
-     818.0,
-     440.0
-    ]
+    "seed": 85
    },
    "start": 61.778,
    "dur": 14.42,
@@ -821,19 +529,27 @@
    "snd": [
     [
      "paper",
-     63.268
+     61.778
     ],
     [
-     "ui",
-     67.698
+     "mark",
+     67.598
     ],
     [
-     "ui",
-     70.178
+     "mark",
+     67.878
     ],
     [
-     "ui",
-     74.088
+     "tick",
+     69.778
+    ],
+    [
+     "tick",
+     70.278
+    ],
+    [
+     "tick",
+     72.788
     ]
    ]
   },
@@ -843,68 +559,39 @@
    "props": {
     "els": [
      {
-      "k": "num",
-      "y": 110,
+      "k": "zphoto",
+      "src": "dscovr",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 climbs out of Cape Canaveral, 11 February 2015 \u00b7 Photo: NASA",
+      "b": 0.4,
+      "vig": 0.8,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "that same week, a new investment",
+      "pre": "$",
+      "to": 1,
+      "unit": "B",
+      "capAt": 0.3,
       "at": [
        "bn",
        -0.3
       ],
-      "to": 1,
-      "unit": "B",
-      "s": 300,
       "dur": 0.8,
-      "x": 170
-     },
-     {
-      "k": "logo",
-      "y": 520,
-      "name": "google",
-      "h": 150,
-      "at": [
+      "sub": "from Google and Fidelity, for just under 10% of the company",
+      "subAt": [
        "goo",
-       -0.2
-      ],
-      "x": 170
-     },
-     {
-      "k": "logo",
-      "y": 520,
-      "name": "Fidelity",
-      "h": 150,
-      "at": [
-       "fid",
-       -0.2
-      ],
-      "x": 640
-     },
-     {
-      "k": "ring",
-      "y": 200,
-      "share": 0.1,
-      "size": 520,
-      "value": "<10%",
-      "label": "OF THE COMPANY",
-      "at": [
-       "ten",
-       -0.6
-      ],
-      "x": 1220
+       -0.3
+      ]
      }
     ],
     "seed": 86,
-    "bg": {
-     "src": "dscovr",
-     "ext": "jpg",
-     "cap": "A Falcon 9 climbs out of Cape Canaveral, 11 February 2015 \u00b7 Photo: NASA",
-     "b": 0.62
-    },
-    "fit": [
-     1.129,
-     16.0,
-     107.0,
-     944.0,
-     414.0
-    ]
+    "flat": true
    },
    "start": 76.198,
    "dur": 9.13,
@@ -930,18 +617,6 @@
     [
      "land",
      80.208
-    ],
-    [
-     "pop",
-     81.058
-    ],
-    [
-     "pop",
-     81.708
-    ],
-    [
-     "whoosh1",
-     82.808
     ]
    ]
   },
@@ -951,60 +626,20 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 130,
-      "s": 130,
-      "keys": [
-       [
-        0.2,
-        "2008"
-       ]
-      ],
-      "at": 0.2,
-      "c": "dim",
-      "x": 170
-     },
-     {
-      "k": "clock",
-      "y": 470,
-      "s": 130,
-      "keys": [
-       [
-        [
-         "six",
-         0.4
-        ],
-        "2015"
-       ]
-      ],
-      "at": [
-       "six",
-       0.4
-      ],
-      "x": 170
-     },
-     {
-      "k": "num",
-      "y": 350,
-      "at": [
-       "worth",
-       -0.2
-      ],
+      "k": "znum",
+      "cap": "six years after fighting for survival, worth more than",
+      "pre": "$",
       "to": 10,
       "unit": "B",
-      "s": 340,
-      "dur": 1.0,
-      "x": 920
+      "capAt": 0.3,
+      "at": [
+       "worth",
+       0.5
+      ],
+      "dur": 0.9
      }
     ],
-    "seed": 87,
-    "fit": [
-     1.328,
-     146.0,
-     126.0,
-     814.0,
-     402.0
-    ]
+    "seed": 87
    },
    "start": 85.328,
    "dur": 6.75,
@@ -1020,21 +655,13 @@
    ],
    "snd": [
     [
-     "tick",
-     85.528
-    ],
-    [
-     "tick",
-     88.088
-    ],
-    [
      "roll",
-     88.998,
-     89.998
+     89.698,
+     90.598
     ],
     [
      "land",
-     89.998
+     90.598
     ]
    ]
   },
@@ -1044,89 +671,35 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 90,
-      "s": 110,
-      "keys": [
-       [
-        [
-         "y",
-         -0.2
-        ],
-        "2025"
-       ]
-      ],
-      "at": [
+      "k": "zphoto",
+      "src": "fh_stp2",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon Heavy climbs out on a Defense Department mission, 25 June 2019 \u00b7 Photo: NASA/Joel Kowsky",
+      "label": "11 of 12 missions",
+      "sub": "in the Pentagon's main launch programme",
+      "year": "2025",
+      "yearAt": [
        "y",
-       -0.2
+       -0.3
       ],
-      "x": 150
-     },
-     {
-      "k": "cores",
-      "y": 400,
-      "n": 12,
-      "lit": 11,
-      "cols": 12,
-      "size": 84,
-      "gap": 44,
-      "at": [
+      "pos": "96% 50%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
        "n",
-       -0.8
+       -0.3
       ],
-      "litAt": [
-       "n",
-       -0.1
-      ],
-      "d": 1.0,
-      "hgt": 4.6,
-      "x": 160
-     },
-     {
-      "k": "t",
-      "y": 140,
-      "at": [
-       "n",
-       0
-      ],
-      "text": "[[11]] of 12 missions",
-      "s": 110,
-      "w": 700,
-      "f": "c",
-      "x": 1000
-     },
-     {
-      "k": "shot",
-      "src": "sx_launches",
-      "y": 806,
-      "w": 700,
-      "x": 1060,
-      "hl": [],
-      "top": 600,
-      "crop": 560,
-      "cap": "spacex.com/launches \u00b7 20 November 2026",
-      "at": 3.2
+      "subAt": [
+       "pent",
+       -0.4
+      ]
      }
     ],
     "seed": 88,
-    "bg": {
-     "src": "fh_stp2",
-     "ext": "jpg",
-     "cap": "A Falcon Heavy climbs out on a Defense Department mission, 25 June 2019 \u00b7 Photo: NASA/Joel Kowsky",
-     "rect": [
-      1020,
-      0,
-      900,
-      1080
-     ],
-     "mask": "l",
-     "b": 1.0,
-     "pos": "96% 50%",
-     "zoom": [
-      1.3,
-      1.2
-     ]
-    }
+    "flat": true
    },
    "start": 92.078,
    "dur": 9.24,
@@ -1139,26 +712,11 @@
     "L_p5_13": 0.0,
     "E_p5_13": 8.84
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p5_13"
    ],
-   "snd": [
-    [
-     "tick",
-     94.708
-    ],
-    [
-     "ticks",
-     96.448,
-     12,
-     0.083
-    ],
-    [
-     "paper",
-     94.978
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "nssl",
@@ -1166,11 +724,23 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zphoto",
+      "src": "f9_vandy",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 at Vandenberg, California, November 2021 \u00b7 Photo: NASA/Bill Ingalls",
+      "label": "National-security launches",
+      "pos": "50% 35%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": 0.3
+     },
+     {
+      "k": "zshot",
       "src": "s1_nssl",
-      "y": 580,
-      "w": 1600,
-      "x": 170,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -1181,7 +751,7 @@
         ],
         "at": [
          "amt",
-         0
+         -0.2
         ]
        },
        {
@@ -1197,60 +767,16 @@
         ]
        }
       ],
-      "cap": "SpaceX's own prospectus",
+      "veil": 0.66,
+      "cap": "SpaceX's own prospectus, May 2026",
       "at": [
-       "holds",
-       0.4
-      ]
-     },
-     {
-      "k": "zthrough",
-      "y": 0,
-      "amt": [
        "amt",
-       0
-      ],
-      "to": [
-       "to",
-       0
-      ],
-      "sfx": [
-       [
-        "roll",
-        [
-         "amt",
-         -0.6
-        ],
-        "@amt+0.5"
-       ],
-       [
-        "land",
-        [
-         "amt",
-         0.5
-        ]
-       ],
-       [
-        "ticks",
-        [
-         "to",
-         -0.5
-        ],
-        8,
-        0.15
-       ]
-      ],
-      "cx": true
+       -0.8
+      ]
      }
     ],
     "seed": 89,
-    "bg": {
-     "src": "f9_vandy",
-     "ext": "jpg",
-     "cap": "A Falcon 9 at Vandenberg, California, November 2021 \u00b7 Photo: NASA/Bill Ingalls",
-     "b": 0.5,
-     "pos": "50% 30%"
-    }
+    "flat": true
    },
    "start": 101.318,
    "dur": 7.5,
@@ -1268,30 +794,15 @@
    "snd": [
     [
      "paper",
-     101.448
+     103.098
     ],
     [
      "mark",
-     104.198
+     103.998
     ],
     [
      "mark",
      106.908
-    ],
-    [
-     "roll",
-     103.598,
-     104.698
-    ],
-    [
-     "land",
-     104.698
-    ],
-    [
-     "ticks",
-     106.608,
-     8,
-     0.15
     ]
    ]
   },
@@ -1301,65 +812,26 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 180,
-      "s": 110,
-      "label": "2014",
-      "keys": [
-       [
-        0.2,
-        "THE OUTSIDER, SUING"
-       ]
+      "k": "zphoto",
+      "src": "fh_psyche",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon Heavy, October 2023 \u00b7 Photo: NASA/Kevin O'Connell",
+      "label": "2014 \u2192 2025",
+      "sub": "the newcomer that sued its way in is now the incumbent",
+      "zoom": [
+       1.03,
+       1.1
       ],
-      "at": 0.2,
-      "c": "dim",
-      "x": 250
-     },
-     {
-      "k": "rule",
-      "y": 480,
-      "w": 1400,
-      "at": [
+      "labAt": 0.3,
+      "subAt": [
        "inc",
        -0.6
-      ],
-      "x": 250
-     },
-     {
-      "k": "clock",
-      "y": 540,
-      "s": 170,
-      "label": "2025",
-      "keys": [
-       [
-        [
-         "inc",
-         -0.3
-        ],
-        "THE INCUMBENT"
-       ]
-      ],
-      "at": [
-       "inc",
-       -0.3
-      ],
-      "x": 250
+      ]
      }
     ],
     "seed": 90,
-    "bg": {
-     "src": "fh_psyche",
-     "ext": "jpg",
-     "cap": "Falcon Heavy, October 2023 \u00b7 Photo: NASA/Kevin O'Connell",
-     "b": 0.44
-    },
-    "fit": [
-     1.219,
-     14.0,
-     61.0,
-     946.0,
-     460.0
-    ]
+    "flat": true
    },
    "start": 108.818,
    "dur": 3.95,
@@ -1370,20 +842,11 @@
     "L_p5_15": -0.0,
     "E_p5_15": 3.45
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p5_15"
    ],
-   "snd": [
-    [
-     "tick",
-     109.018
-    ],
-    [
-     "tick",
-     111.158
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "after",
@@ -1391,130 +854,35 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 100,
-      "s": 120,
-      "keys": [
-       [
-        [
-         "back",
-         -0.2
-        ],
-        "2015"
-       ]
-      ],
-      "at": [
-       "back",
-       -0.2
-      ],
-      "x": 150
+      "k": "zdate",
+      "top": "back in",
+      "text": "2015",
+      "s": 240,
+      "at": 0.2,
+      "out": [
+       "happens",
+       -0.6
+      ]
      },
      {
-      "k": "profile",
-      "y": 170,
-      "w": 1150,
-      "h": 680,
-      "pts": [
-       [
-        0.05,
-        0.0
-       ],
-       [
-        0.1,
-        0.35
-       ],
-       [
-        0.25,
-        0.68
-       ],
-       [
-        0.5,
-        0.88
-       ],
-       [
-        0.95,
-        0.97
-       ]
-      ],
-      "go": [
-       [
-        "bold",
-        -0.6
-       ],
-       [
-        "happens",
-        0.2
-       ]
-      ],
-      "veh": "falcon9",
-      "vh": 120,
-      "ev": [
-       {
-        "u": 0.36,
-        "at": [
-         "happens",
-         -0.4
-        ],
-        "label": "The first stage lets go",
-        "side": "left"
-       },
-       {
-        "u": 1,
-        "at": [
-         "happens",
-         0.3
-        ],
-        "label": "the payload carries on",
-        "side": "left",
-        "dy": -60
-       }
-      ],
-      "back": {
-       "pts": [
-        [
-         0.3,
-         0.74
-        ],
-        [
-         0.55,
-         0.62
-        ],
-        [
-         0.62,
-         0.06
-        ]
-       ],
-       "at": [
-        "happens",
-        0.6
-       ],
-       "d": 2.4,
-       "c": "#ffb648"
-      },
-      "x": 620
-     },
-     {
-      "k": "t",
-      "y": 690,
+      "k": "zphoto",
+      "src": "sx_f9_d",
+      "dir": "shots",
+      "ext": "png",
       "at": [
-       "done",
-       0
+       "happens",
+       -0.5
       ],
-      "text": "[[?]]",
-      "s": 150,
-      "w": 700,
-      "f": "c",
-      "x": 1380
+      "credit": "spacex.com, November 2026: a Falcon 9 in flight",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "vig": 0.45
      }
     ],
     "seed": 91,
-    "fit": [
-     1.0,
-     -19.0,
-     48.0,
-     988.0,
-     480.0
-    ]
+    "flat": true
    },
    "start": 112.768,
    "dur": 10.374,
@@ -1535,20 +903,8 @@
    ],
    "snd": [
     [
-     "tick",
-     112.728
-    ],
-    [
-     "whoosh1",
-     114.508
-    ],
-    [
      "ui",
-     118.558
-    ],
-    [
-     "ui",
-     119.258
+     112.968
     ]
    ]
   }

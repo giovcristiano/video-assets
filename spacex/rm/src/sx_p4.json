@@ -8,24 +8,10 @@
     "q": "Why would NASA hire a rocket that hasn't flown?",
     "n": 4,
     "title": "The Customer",
-    "names": [
-     "The Spreadsheet",
-     "The Island",
-     "One Number",
-     "The Customer",
-     "The Monopoly",
-     "The Landing",
-     "Crew",
-     "Starlink",
-     "Starship",
-     "The Merger",
-     "The Price"
-    ],
-    "era": "2006\u201312",
     "photo": "cargo_app23",
     "cap": "A cargo Dragon approaches the Space Station, June 2023 \u00b7 Photo: NASA",
     "pos": "30% 50%",
-    "b": 0.85
+    "b": 0.8
    },
    "start": 0.0,
    "dur": 9.6,
@@ -40,33 +26,17 @@
    "props": {
     "els": [
      {
-      "k": "zrewind",
-      "y": 0,
-      "back": [
+      "k": "zdate",
+      "top": "two years earlier",
+      "text": "2006",
+      "s": 240,
+      "at": [
        "back",
-       0
-      ],
-      "sfx": [
-       [
-        "rewind",
-        [
-         "back",
-         -0.15
-        ]
-       ],
-       [
-        "land",
-        [
-         "back",
-         1.35
-        ]
-       ]
-      ],
-      "cx": true
+       -0.5
+      ]
      }
     ],
-    "seed": 61,
-    "flat": true
+    "seed": 61
    },
    "start": 9.6,
    "dur": 3.639,
@@ -82,12 +52,8 @@
    ],
    "snd": [
     [
-     "rewind",
-     11.43
-    ],
-    [
-     "land",
-     12.93
+     "ui",
+     11.08
     ]
    ]
   },
@@ -97,81 +63,30 @@
    "props": {
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "shuttle",
-      "y": 70,
-      "w": 600,
-      "h": 880,
-      "x": 150,
-      "credit": "Photo: NASA/Smiley N. Pool",
       "ext": "jpg",
-      "pos": "50% 40%",
-      "cap": "Atlantis, the final Shuttle launch, 8 July 2011",
-      "at": 0
-     },
-     {
-      "k": "t",
-      "y": 170,
-      "at": 0.3,
-      "text": "The Space Shuttle",
-      "s": 96,
-      "w": 700,
-      "f": "x",
-      "x": 860
-     },
-     {
-      "k": "flag",
-      "y": 320,
-      "text": "RETIRING",
-      "c": "amber",
-      "s": 50,
-      "at": [
+      "at": 0,
+      "credit": "Atlantis, the final Shuttle launch, 8 July 2011 \u00b7 Photo: NASA/Smiley N. Pool",
+      "label": "The Space Shuttle",
+      "sub": "heading for retirement \u00b7 the last one will fly in 2011",
+      "pos": "50% 38%",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
        "ret",
-       -0.2
+       -0.7
       ],
-      "x": 866
-     },
-     {
-      "k": "t",
-      "y": 550,
-      "at": [
-       "seats",
-       -0.1
-      ],
-      "text": "a seat, bought from [[Russia]]",
-      "s": 76,
-      "w": 700,
-      "f": "c",
-      "x": 860
-     },
-     {
-      "k": "clock",
-      "y": 730,
-      "s": 120,
-      "keys": [
-       [
-        [
-         "y",
-         -0.3
-        ],
-        "2011"
-       ]
-      ],
-      "at": [
+      "subAt": [
        "last",
        -0.2
-      ],
-      "x": 866
+      ]
      }
     ],
     "seed": 62,
-    "fit": [
-     1.0,
-     52.0,
-     16.0,
-     908.0,
-     510.0
-    ]
+    "flat": true
    },
    "start": 13.239,
    "dur": 10.61,
@@ -187,25 +102,12 @@
     "L_p4_03": 7.69,
     "E_p4_03": 10.21
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p4_02",
     "p4_03"
    ],
-   "snd": [
-    [
-     "paper",
-     13.239
-    ],
-    [
-     "ui",
-     14.539
-    ],
-    [
-     "tick",
-     22.209
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "cots",
@@ -213,87 +115,27 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 400,
-      "name": "nasa",
-      "h": 180,
+      "k": "zdate",
+      "text": "August [[2006]]",
       "at": [
-       "new",
-       -0.2
+       "aug",
+       -0.4
       ],
-      "x": 150
-     },
-     {
-      "k": "dash",
-      "y": 470,
-      "w": 260,
-      "label": "SIGNS UP",
-      "at": [
+      "out": [
        "signs",
-       -0.3
-      ],
-      "x": 660
+       -0.5
+      ]
      },
      {
-      "k": "logo",
-      "y": 400,
-      "name": "spacex",
-      "h": 180,
-      "at": [
-       "signs",
-       0
-      ],
-      "x": 960
-     },
-     {
-      "k": "strikes",
-      "y": 660,
-      "size": 120,
-      "items": [
-       {
-        "label": "LAUNCHES: 1",
-        "at": [
-         "one",
-         0
-        ],
-        "ok": false
-       }
-      ],
-      "x": 960
-     },
-     {
-      "k": "t",
-      "y": 690,
-      "at": [
-       "lost",
-       -0.1
-      ],
-      "text": "lost it",
-      "s": 60,
-      "c": "red",
-      "x": 1120
-     },
-     {
-      "k": "veh",
-      "y": 560,
-      "kind": "dragon",
-      "h": 330,
-      "at": [
-       "ship",
-       -0.3
-      ],
-      "c": "ice",
-      "x": 1520
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "sp_cots",
-      "y": 110,
-      "w": 800,
-      "x": 1020,
+      "w": 1400,
       "hl": [],
       "cap": "Space.com, August 2006",
-      "at": 3.0
+      "at": [
+       "signs",
+       -0.35
+      ]
      }
     ],
     "seed": 63
@@ -316,24 +158,12 @@
    ],
    "snd": [
     [
-     "pop",
-     26.649
-    ],
-    [
      "ui",
-     27.839
-    ],
-    [
-     "pop",
-     28.139
-    ],
-    [
-     "thud",
-     30.649
+     24.129
     ],
     [
      "paper",
-     26.549
+     27.489
     ]
    ]
   },
@@ -343,48 +173,27 @@
    "props": {
     "els": [
      {
-      "k": "num",
-      "y": 90,
-      "at": [
-       "worth",
-       -0.5
-      ],
+      "k": "znum",
+      "cap": "the deal",
+      "pre": "$",
       "to": 278,
       "unit": "M",
-      "s": 280,
-      "dur": 1.1,
-      "x": 160
-     },
-     {
-      "k": "m",
-      "y": 420,
       "at": [
        "worth",
-       0.5
+       -0.2
       ],
-      "text": "Commercial Orbital Transportation Services, 2006",
-      "s": 24,
-      "x": 170
+      "dur": 1.1,
+      "sub": "Commercial Orbital Transportation Services, 2006",
+      "out": [
+       "many",
+       -0.8
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "sho_278",
-      "y": 530,
-      "w": 1600,
-      "x": 160,
+      "w": 1700,
       "hl": [
-       {
-        "b": [
-         572,
-         105,
-         356,
-         37
-        ],
-        "at": [
-         "many",
-         -0.6
-        ]
-       },
        {
         "b": [
          1108,
@@ -394,7 +203,7 @@
         ],
         "at": [
          "many",
-         -0.1
+         0.1
         ]
        },
        {
@@ -406,25 +215,18 @@
         ],
         "at": [
          "many",
-         0.18
+         0.38
         ]
        }
       ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "cap": "Gwynne Shotwell, NASA oral history, 15 January 2013",
       "at": [
        "many",
-       -1.2
+       -0.65
       ]
      }
     ],
-    "seed": 64,
-    "fit": [
-     1.0,
-     8.0,
-     50.0,
-     952.0,
-     478.0
-    ]
+    "seed": 64
    },
    "start": 35.309,
    "dur": 8.94,
@@ -441,28 +243,24 @@
    "snd": [
     [
      "roll",
-     35.439,
-     36.539
+     35.739,
+     36.839
     ],
     [
      "land",
-     36.539
+     36.839
     ],
     [
      "paper",
-     38.539
+     39.089
     ],
     [
      "mark",
-     39.439
+     40.139
     ],
     [
      "mark",
-     39.939
-    ],
-    [
-     "mark",
-     40.219
+     40.419
     ]
    ]
   },
@@ -472,45 +270,39 @@
    "props": {
     "els": [
      {
-      "k": "deal",
-      "y": 90,
-      "mode": "plus",
-      "w": 640,
-      "h": 430,
+      "k": "zlist",
+      "title": "cost-plus: how most government space contracts work",
+      "w": 1000,
+      "s": 46,
       "at": [
        "plus",
        -0.4
       ],
-      "growAt": [
-       "covers",
-       -0.2
+      "items": [
+       {
+        "text": "the government covers the costs",
+        "at": [
+         "covers",
+         -0.2
+        ]
+       },
+       {
+        "text": "then adds a profit on top",
+        "at": [
+         "profit",
+         -0.2
+        ]
+       }
       ],
-      "d": 4.5,
-      "x": 150
+      "out": [
+       "sum",
+       -0.35
+      ]
      },
      {
-      "k": "deal",
-      "y": 90,
-      "mode": "fixed",
-      "w": 640,
-      "h": 430,
-      "at": [
-       "fixed",
-       -0.6
-      ],
-      "growAt": [
-       "over",
-       -0.6
-      ],
-      "d": 2.6,
-      "x": 1130
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "sho_cost",
-      "y": 690,
-      "w": 1260,
-      "x": 330,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -549,21 +341,44 @@
         ]
        }
       ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "cap": "Gwynne Shotwell, NASA oral history, 15 January 2013",
+      "out": [
+       "fixed",
+       -0.6
+      ],
       "at": [
        "sum",
        -0.2
       ]
+     },
+     {
+      "k": "zlist",
+      "title": "this deal",
+      "w": 1000,
+      "s": 46,
+      "at": [
+       "fixed",
+       -0.45
+      ],
+      "items": [
+       {
+        "text": "the price is fixed",
+        "at": [
+         "fixed",
+         -0.2
+        ]
+       },
+       {
+        "text": "over budget is SpaceX's problem",
+        "at": [
+         "over",
+         -0.2
+        ]
+       }
+      ]
      }
     ],
-    "seed": 65,
-    "fit": [
-     1.093,
-     -2.0,
-     -18.0,
-     962.0,
-     546.0
-    ]
+    "seed": 65
    },
    "start": 44.249,
    "dur": 20.47,
@@ -593,12 +408,12 @@
    ],
    "snd": [
     [
-     "ui",
-     47.109
+     "tick",
+     49.159
     ],
     [
-     "ui",
-     59.219
+     "tick",
+     50.519
     ],
     [
      "paper",
@@ -615,6 +430,14 @@
     [
      "mark",
      57.099
+    ],
+    [
+     "tick",
+     59.619
+    ],
+    [
+     "tick",
+     61.469
     ]
    ]
   },
@@ -624,22 +447,9 @@
    "props": {
     "els": [
      {
-      "k": "badge",
-      "at": 0,
-      "w": 360,
-      "name": "Hans Koenigsmann",
-      "role": "On the NASA cargo programme",
-      "y": 130,
-      "x": 170,
-      "photo": "p_koenigsmann_a",
-      "pos": "50% 30%"
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "koe_step",
-      "y": 360,
-      "w": 1160,
-      "x": 640,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -650,7 +460,7 @@
         ],
         "at": [
          "step",
-         -0.3
+         -0.2
         ]
        },
        {
@@ -662,22 +472,15 @@
         ],
         "at": [
          "step",
-         -0.02
+         0.08
         ]
        }
       ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
       "at": 0.2
      }
     ],
-    "seed": 66,
-    "fit": [
-     1.0,
-     -20.0,
-     124.0,
-     980.0,
-     404.0
-    ]
+    "seed": 66
    },
    "start": 64.719,
    "dur": 7.49,
@@ -694,20 +497,16 @@
    ],
    "snd": [
     [
-     "pop",
-     64.719
-    ],
-    [
      "paper",
      64.719
     ],
     [
      "mark",
-     67.079
+     67.179
     ],
     [
      "mark",
-     67.359
+     67.459
     ]
    ]
   },
@@ -717,74 +516,26 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 120,
-      "s": 150,
-      "keys": [
-       [
-        [
-         "june",
-         -0.2
-        ],
-        "JUNE 2010"
-       ]
+      "k": "zphoto",
+      "src": "f9_hangar",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 first stage in SpaceX's hangar at Cape Canaveral, 2012 \u00b7 Photo: NASA",
+      "label": "June 2010",
+      "sub": "Falcon 9 flies for the first time",
+      "zoom": [
+       1.03,
+       1.12
       ],
-      "at": [
-       "june",
-       -0.2
-      ],
-      "x": 170
-     },
-     {
-      "k": "engines",
-      "y": 170,
-      "n": 9,
-      "size": 640,
-      "at": 0.2,
-      "lit": [
+      "labAt": 0.25,
+      "subAt": [
        "flies",
-       -0.2
-      ],
-      "x": 1050
-     },
-     {
-      "k": "m",
-      "y": 850,
-      "at": [
-       "flies",
-       0.4
-      ],
-      "text": "nine Merlin engines",
-      "s": 24,
-      "x": 1190
-     },
-     {
-      "k": "flag",
-      "y": 600,
-      "text": "REACHED ORBIT",
-      "c": "green",
-      "s": 64,
-      "at": [
-       "works",
-       -0.1
-      ],
-      "x": 170
+       -0.3
+      ]
      }
     ],
     "seed": 67,
-    "bg": {
-     "src": "f9_hangar",
-     "ext": "jpg",
-     "cap": "A Falcon 9 first stage in SpaceX's hangar at Cape Canaveral, 2012 \u00b7 Photo: NASA",
-     "b": 0.46
-    },
-    "fit": [
-     1.104,
-     26.0,
-     5.0,
-     934.0,
-     516.0
-    ]
+    "flat": true
    },
    "start": 72.209,
    "dur": 5.62,
@@ -795,26 +546,11 @@
     "L_p4_10": 0.0,
     "E_p4_10": 5.12
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p4_10"
    ],
-   "snd": [
-    [
-     "tick",
-     72.039
-    ],
-    [
-     "ticks",
-     74.359,
-     9,
-     0.06
-    ],
-    [
-     "ui",
-     76.349
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "heroes",
@@ -822,59 +558,55 @@
    "props": {
     "els": [
      {
-      "k": "face",
-      "y": 150,
-      "ini": "NA",
-      "size": 340,
-      "name": "Neil Armstrong",
-      "role": "first man on the Moon",
+      "k": "zphoto",
+      "src": "full_moon",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Moon, from the Space Station, 2006 \u00b7 Photo: NASA",
+      "b": 0.55,
+      "vig": 0.75,
+      "pos": "50% 40%",
+      "zoom": [
+       1.08,
+       1.0
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 820,
+      "ls": 60,
+      "ss": 30,
       "at": [
        "neil",
-       -0.2
+       -0.4
       ],
-      "x": 250
-     },
-     {
-      "k": "face",
-      "y": 150,
-      "ini": "GC",
-      "size": 340,
-      "name": "Gene Cernan",
-      "role": "last man on the Moon",
-      "at": [
-       "gene",
-       -0.2
+      "items": [
+       {
+        "label": "Neil Armstrong",
+        "sub": "the first man on the Moon",
+        "at": [
+         "neil",
+         -0.2
+        ]
+       },
+       {
+        "label": "Gene Cernan",
+        "sub": "the last",
+        "at": [
+         "gene",
+         -0.2
+        ]
+       }
       ],
-      "x": 960
-     },
-     {
-      "k": "flag",
-      "y": 760,
-      "text": "TESTIFIED AGAINST RELYING ON PRIVATE SPACEFLIGHT",
-      "c": "amber",
-      "s": 36,
-      "at": [
+      "foot": "testify to Congress against relying on private companies",
+      "footAt": [
        "test",
        -0.2
-      ],
-      "x": 250
+      ]
      }
     ],
     "seed": 68,
-    "bg": {
-     "src": "full_moon",
-     "ext": "jpg",
-     "cap": "The Moon, from the Space Station, 2006 \u00b7 Photo: NASA",
-     "b": 0.62,
-     "pos": "50% 40%"
-    },
-    "fit": [
-     1.5,
-     166.0,
-     -15.0,
-     794.0,
-     536.0
-    ]
+    "flat": true
    },
    "start": 77.829,
    "dur": 11.383,
@@ -895,16 +627,12 @@
    ],
    "snd": [
     [
-     "pop",
+     "tick",
      79.739
     ],
     [
-     "pop",
+     "tick",
      80.859
-    ],
-    [
-     "ui",
-     84.529
     ]
    ]
   },
@@ -914,66 +642,51 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 130,
-      "name": "cbs",
-      "h": 120,
-      "at": 0.2,
-      "x": 190
-     },
-     {
-      "k": "m",
-      "y": 280,
-      "at": 0.4,
-      "text": "60 Minutes, March 2012",
-      "s": 24,
-      "x": 190
-     },
-     {
-      "k": "comm",
-      "y": 400,
-      "w": 1560,
-      "s": 70,
-      "title": "ELON MUSK",
-      "lines": [
-       {
-        "who": "",
-        "text": "Those guys are heroes of mine, so it's really tough.",
-        "at": [
-         "heroes",
-         -0.7
-        ]
-       },
-       {
-        "who": "",
-        "text": "I wish they would come and visit.",
-        "at": [
-         "visit",
-         -1.0
-        ]
-       }
-      ],
-      "x": 190
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "space_60",
-      "y": 110,
-      "w": 920,
-      "x": 840,
+      "w": 1400,
       "hl": [],
       "cap": "Space.com, March 2012",
-      "at": 1.0
+      "out": [
+       "heroes",
+       -0.75
+      ],
+      "at": 0.2
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cThose guys are [[heroes]] of mine, so it\u2019s really tough.\u201d",
+      "s": 82,
+      "at": [
+       "heroes",
+       -0.6
+      ],
+      "by": "Elon Musk, to CBS 60 Minutes, March 2012",
+      "byAt": [
+       "heroes",
+       0.9
+      ],
+      "out": [
+       "visit",
+       -0.75
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cI wish they would come and visit.\u201d",
+      "s": 88,
+      "at": [
+       "visit",
+       -0.6
+      ],
+      "by": "Elon Musk, to CBS 60 Minutes, March 2012",
+      "byAt": [
+       "visit",
+       0.2
+      ]
      }
     ],
-    "seed": 69,
-    "fit": [
-     1.08,
-     -24.0,
-     96.0,
-     984.0,
-     432.0
-    ]
+    "seed": 69
    },
    "start": 89.212,
    "dur": 9.21,
@@ -993,20 +706,8 @@
    ],
    "snd": [
     [
-     "pop",
-     89.412
-    ],
-    [
-     "msg",
-     92.142
-    ],
-    [
-     "msg",
-     96.162
-    ],
-    [
      "paper",
-     89.912
+     89.212
     ]
    ]
   },
@@ -1016,49 +717,26 @@
    "props": {
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "dragon_app",
-      "y": 110,
-      "w": 1160,
-      "h": 770,
-      "x": 640,
-      "credit": "Photo: NASA",
       "ext": "jpg",
-      "cap": "Dragon on its way in to the station, 25 May 2012",
-      "at": 0
-     },
-     {
-      "k": "clock",
-      "y": 150,
-      "s": 110,
-      "keys": [
-       [
-        [
-         "may",
-         -0.2
-        ],
-        "MAY 2012"
-       ]
+      "at": 0,
+      "credit": "Dragon on its way in to the station, 25 May 2012 \u00b7 Photo: NASA",
+      "label": "May 2012",
+      "sub": "Dragon, on its way to the International Space Station",
+      "zoom": [
+       1.03,
+       1.12
       ],
-      "at": [
-       "may",
-       -0.2
-      ],
-      "x": 120
-     },
-     {
-      "k": "veh",
-      "y": 470,
-      "kind": "dragon",
-      "h": 300,
-      "at": [
+      "labAt": 0.25,
+      "subAt": [
        "sends",
        -0.2
-      ],
-      "x": 220
+      ]
      }
     ],
-    "seed": 70
+    "seed": 70,
+    "flat": true
    },
    "start": 98.422,
    "dur": 6.78,
@@ -1069,20 +747,11 @@
     "L_p4_14": -0.0,
     "E_p4_14": 6.38
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p4_14"
    ],
-   "snd": [
-    [
-     "paper",
-     98.422
-    ],
-    [
-     "tick",
-     98.252
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "hold",
@@ -1090,80 +759,29 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 120,
-      "s": 150,
-      "keys": [
-       [
-        0.2,
-        "CLOSING IN"
-       ]
-      ],
-      "at": 0.2,
-      "hold": [
-       "smooth",
-       0
-      ],
-      "x": 170
-     },
-     {
-      "k": "poll",
-      "y": 470,
-      "w": 900,
-      "s": 44,
-      "items": [
-       {
-        "k": "Sensors",
-        "v": "DISAGREE",
-        "at": [
-         "sens",
-         -0.1
-        ],
-        "c": "red"
-       },
-       {
-        "k": "Dragon",
-        "v": "BACKS AWAY",
-        "at": [
-         "back",
-         -0.1
-        ],
-        "c": "amber"
-       },
-       {
-        "k": "Software",
-        "v": "UPDATING",
-        "at": [
-         "soft",
-         -0.1
-        ],
-        "c": "amber"
-       }
-      ],
-      "x": 170
-     },
-     {
-      "k": "photo",
+      "k": "zphoto",
       "src": "dragon_release",
-      "y": 190,
-      "w": 620,
-      "h": 420,
-      "x": 1180,
-      "credit": "Photo: NASA",
       "ext": "jpg",
-      "cap": "The same Dragon at the Station, 31 May 2012",
-      "capS": 24,
-      "at": 1.2
+      "at": 0,
+      "credit": "The same Dragon at the Station, 31 May 2012 \u00b7 Photo: NASA",
+      "label": "The approach",
+      "sub": "Dragon's sensors disagree \u00b7 it backs away for a software update",
+      "zoom": [
+       1.12,
+       1.02
+      ],
+      "labAt": [
+       "smooth",
+       -0.4
+      ],
+      "subAt": [
+       "sens",
+       -0.3
+      ]
      }
     ],
     "seed": 71,
-    "fit": [
-     1.0,
-     -16.0,
-     102.0,
-     976.0,
-     426.0
-    ]
+    "flat": true
    },
    "start": 105.202,
    "dur": 8.15,
@@ -1179,28 +797,7 @@
    "lines": [
     "p4_15"
    ],
-   "snd": [
-    [
-     "tick",
-     105.402
-    ],
-    [
-     "thud",
-     107.732
-    ],
-    [
-     "ui",
-     110.132
-    ],
-    [
-     "ui",
-     111.622
-    ],
-    [
-     "paper",
-     106.152
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "sure",
@@ -1208,23 +805,9 @@
    "props": {
     "els": [
      {
-      "k": "badge",
-      "at": 0,
-      "w": 360,
-      "name": "Gwynne Shotwell",
-      "role": "President",
-      "y": 130,
-      "x": 170,
-      "photo": "p_shotwell_13",
-      "pos": "50% 30%",
-      "note": "photo: 2013"
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "sho_sure",
-      "y": 360,
-      "w": 1160,
-      "x": 640,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -1251,18 +834,11 @@
         ]
        }
       ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
-      "at": 0.2
+      "cap": "Gwynne Shotwell, NASA oral history, 15 January 2013",
+      "at": 0.15
      }
     ],
-    "seed": 72,
-    "fit": [
-     1.0,
-     -20.0,
-     118.0,
-     980.0,
-     410.0
-    ]
+    "seed": 72
    },
    "start": 113.352,
    "dur": 4.15,
@@ -1277,10 +853,6 @@
     "p4_16"
    ],
    "snd": [
-    [
-     "pop",
-     113.352
-    ],
     [
      "paper",
      113.352
@@ -1301,65 +873,42 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 80,
-      "s": 100,
-      "keys": [
-       [
-        [
-         "may",
-         -0.2
-        ],
-        "25 MAY 2012"
-       ]
+      "k": "zphoto",
+      "src": "dragon_grapple",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Dragon on the end of the station's arm, 25 May 2012 \u00b7 Photo: NASA",
+      "label": "May 25, 2012",
+      "sub": "astronaut Don Pettit reaches out with the station's arm",
+      "pos": "50% 45%",
+      "zoom": [
+       1.02,
+       1.12
       ],
-      "at": [
-       "may",
+      "labAt": 0.3,
+      "subAt": [
+       "don",
        -0.2
-      ],
-      "x": 150
+      ]
      },
      {
-      "k": "comm",
-      "y": 360,
-      "w": 830,
-      "s": 62,
-      "title": "STATION TO HOUSTON",
-      "lines": [
-       {
-        "who": "DON PETTIT",
-        "text": "we've got us a Dragon by the tail",
-        "at": [
-         "tail",
-         -1.6
-        ]
-       }
+      "k": "zwords",
+      "veil": 0.62,
+      "text": "\u201cWe\u2019ve got us a Dragon by the [[tail]].\u201d",
+      "s": 88,
+      "at": [
+       "radio",
+       -0.2
       ],
-      "x": 1030
+      "by": "Don Pettit, station to Houston",
+      "byAt": [
+       "tail",
+       0.3
+      ]
      }
     ],
     "seed": 73,
-    "bg": {
-     "src": "dragon_namib",
-     "ext": "jpg",
-     "cap": "Dragon closes on the station over the Namib Desert, 25 May 2012 \u00b7 Photo: NASA",
-     "rect": [
-      0,
-      0,
-      1080,
-      1080
-     ],
-     "mask": "r",
-     "b": 0.9,
-     "capL": true
-    },
-    "fit": [
-     1.0,
-     -12.0,
-     177.0,
-     1006.0,
-     344.0
-    ]
+    "flat": true
    },
    "start": 117.502,
    "dur": 9.6,
@@ -1380,24 +929,7 @@
     "p4_17",
     "p4_18"
    ],
-   "snd": [
-    [
-     "tick",
-     117.522
-    ],
-    [
-     "ui",
-     118.902
-    ],
-    [
-     "lock",
-     122.852
-    ],
-    [
-     "msg",
-     124.132
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "attached",
@@ -1405,62 +937,12 @@
    "props": {
     "els": [
      {
-      "k": "photo",
-      "src": "dragon_grapple",
-      "y": 60,
-      "w": 620,
-      "h": 900,
-      "x": 170,
-      "credit": "Photo: NASA",
-      "ext": "jpg",
-      "cap": "Dragon on the end of the station's arm",
-      "at": 0
-     },
-     {
-      "k": "t",
-      "y": 300,
-      "at": [
-       "first",
-       -0.2
-      ],
-      "text": "the first [[privately built]]",
-      "s": 80,
-      "w": 700,
-      "x": 900
-     },
-     {
-      "k": "t",
-      "y": 400,
-      "at": [
-       "first",
-       0.6
-      ],
-      "text": "spacecraft",
-      "s": 80,
-      "w": 700,
-      "x": 900
-     },
-     {
-      "k": "t",
-      "y": 500,
-      "at": [
-       "att",
-       -0.3
-      ],
-      "text": "attached to the station",
-      "s": 80,
-      "w": 700,
-      "x": 900
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "sp_dragon",
-      "y": 680,
-      "w": 820,
-      "x": 900,
+      "w": 1400,
       "hl": [],
       "cap": "Space.com, May 2012",
-      "at": 1.6
+      "at": 0.15
      }
     ],
     "seed": 74
@@ -1481,10 +963,6 @@
     [
      "paper",
      127.102
-    ],
-    [
-     "paper",
-     128.402
     ]
    ]
   },
@@ -1494,44 +972,23 @@
    "props": {
     "els": [
      {
-      "k": "face",
-      "y": 260,
-      "size": 320,
+      "k": "zwho",
+      "photo": "p_musk_14w",
+      "pos": "50% 16%",
       "name": "Elon Musk",
       "role": "25 May 2012",
-      "at": 0,
-      "x": 190,
-      "photo": "p_musk_14w",
-      "pos": "50% 30%",
-      "note": "photo: 2014"
-     },
-     {
-      "k": "comm",
-      "y": 280,
-      "w": 1160,
-      "s": 68,
-      "title": "AFTER THE CAPTURE",
-      "lines": [
-       {
-        "who": "",
-        "text": "There's so much that could have gone wrong, and it went right.",
-        "at": [
-         "wrong",
-         -1.6
-        ]
-       }
-      ],
-      "x": 640
+      "note": "photographed in 2014",
+      "quote": "\u201cThere\u2019s so much that could have gone wrong, and it went [[right]].\u201d",
+      "qs": 46,
+      "tw": 820,
+      "at": 0.15,
+      "quoteAt": [
+       "says",
+       0.7
+      ]
      }
     ],
-    "seed": 75,
-    "fit": [
-     1.165,
-     36.0,
-     -2.0,
-     924.0,
-     530.0
-    ]
+    "seed": 75
    },
    "start": 131.452,
    "dur": 5.23,
@@ -1549,11 +1006,7 @@
    "snd": [
     [
      "pop",
-     131.452
-    ],
-    [
-     "msg",
-     132.682
+     131.602
     ]
    ]
   },
@@ -1563,53 +1016,29 @@
    "props": {
     "els": [
      {
-      "k": "veh",
-      "y": 110,
-      "kind": "falcon9",
-      "h": 780,
-      "at": [
+      "k": "zphoto",
+      "src": "f9_pad",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon 9 and Dragon at Cape Canaveral, October 2012 \u00b7 Photo: NASA",
+      "label": "October 2012",
+      "sub": "a rocket, a spaceship, and NASA as a customer",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "rocket",
+       -0.6
+      ],
+      "subAt": [
        "rocket",
        -0.2
-      ],
-      "x": 330
-     },
-     {
-      "k": "veh",
-      "y": 440,
-      "kind": "dragon",
-      "h": 420,
-      "at": [
-       "ship",
-       -0.2
-      ],
-      "x": 760
-     },
-     {
-      "k": "logo",
-      "y": 540,
-      "name": "nasa",
-      "h": 200,
-      "at": [
-       "cust",
-       -0.2
-      ],
-      "x": 1180
+      ]
      }
     ],
     "seed": 76,
-    "bg": {
-     "src": "f9_pad",
-     "ext": "jpg",
-     "cap": "Falcon 9 and Dragon at Cape Canaveral, October 2012 \u00b7 Photo: NASA",
-     "b": 0.38
-    },
-    "fit": [
-     1.102,
-     -72.0,
-     23.0,
-     1032.0,
-     498.0
-    ]
+    "flat": true
    },
    "start": 136.682,
    "dur": 5.73,
@@ -1620,16 +1049,11 @@
     "L_p4_21": -0.0,
     "E_p4_21": 5.38
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p4_21"
    ],
-   "snd": [
-    [
-     "pop",
-     139.502
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "next",

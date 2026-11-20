@@ -517,3 +517,18 @@ Gio heard the placeholder voice on the sample, was told it is not Vincent, and a
 **Thumbnails.** The dark first set (`thumbnails/make.py`) got "those thumbnails are terrible, look at something like magnet media". Second set: `thumbnails/make2.py` -> `thumbnails/out2/` (30 files and three numbered sheets), made after looking at Magnates Media's channel: saturated full-frame colour, one giant centred subject, the name or two block words behind the head, sunburst rays, tilted label blocks, white sticker outlines. Not copied: repainted faces and invented cash. Sent 23:43, no verdict yet. `musk14.png` had a piece of a car left in by the background removal; it is cleared in the asset (`musk14_raw.png` is the untouched cut-out).
 
 **Skill.** An improvement to `business-doc-channel-playbook` carrying the three rules was proposed at 23:36 (the card needs Gio's save).
+
+
+### 21 Nov 2026, 00:00 to 00:50 — SpaceX fully converted; render started
+
+Gio at 23:59: "im going to sleep redo both videos like we just established is the right way".
+
+- **SpaceX: all 247 scenes are in the editorial grammar.** The rewrite lives in `spacex/h1/ed5.py` (the mechanism) and `spacex/h1/e1.py` to `e11.py` (one file per chapter): each `e(part, scene, [elements], map=..., note=...)` REPLACES the picture of the scene of that name from `p<N>.py`, keeping its voice lines, cue words and timing. `h1/build.py` applies it last (after `real.py` and `z4.py`, which no longer matter for a replaced scene). `python3 -c "import build, ed5; print(ed5.todo(build.PARTS))"` lists scenes still in the old look (only the title card, which is the real wordmark).
+- Counts after the rewrite: 87 full-frame photographs or company pages, 77 captures on paper cards, 53 numbers, 38 dates, 30 quote or statement cards, 18 quiet list cards, 17 points-on-a-line, 15 people. No drawn object anywhere.
+- Deliberate repeats: the Falcon 1 flight-four photo, the tower-arms photo, the Flight 15 page, the prospectus Mars clause, the Bloomberg IPO headline and the CBS "kaput" paragraph each appear in the cold open and again where the story reaches them.
+- Tools added: `h1/digest.py <part>` (what every scene says and shows), `h1/zed.py <part> out.jpg` (two stills of every scene, six across).
+- Chapter 2's card now uses the atoll photograph (`taongi`), because the Pacific sunset opens the film.
+- Sound: every part re-mixed at 00:48 (music 2 dB lower than the first mixes, chapter-card sounds retimed to the typed title).
+- **Render**: three background jobs, one at a time, each under two hours: `bash h1/render_parts.sh 1 2 3 4` (started 00:50), then `5 6 7 8`, then `9 10 11`, then `bash h1/final.sh` (remove the old local `SpaceX_full_1080p.mp4` first: disk), check, replace the master on `hd-master`.
+- Disk is tight (about 3.4 GB free at 00:50). Removed to make room: the kit zip (already sent), the sample chunk folders, two rejected SpaceX sample files, the Remotion bundle caches. Not touched: the Anthropic masters, the Nvidia master and `nvidia/rm/out/nvf/Part*.mp4`.
+- **Nvidia: still only the first two minutes.** Next: the same per-chapter rewrite (`nvidia/h1/ed5.py`, `e1.py`...), then its render.

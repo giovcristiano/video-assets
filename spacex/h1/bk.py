@@ -138,7 +138,7 @@ def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, lim
 NAMES = ['The Spreadsheet', 'The Island', 'One Number', 'The Customer', 'The Monopoly', 'The Landing', 'Crew', 'Starlink', 'Starship', 'The Merger', 'The Price']
 ERAS = ['2001–02', '2003–08', '2008', '2006–12', '2013–15', '2015–18', '2014–25', '2015–26', '2016–26', '2025–26', '2026']
 # fourth pass: every chapter card sits on its own real photograph (none of them used anywhere else in the film)
-CHP = {1: ('mars_hubble', 'Mars, seen by the Hubble Space Telescope', '100% 50%', .9, 'contain'), 2: ('pacific_sunset', 'An orbital sunset over the Pacific, from the Space Station', '50% 40%', .8),
+CHP = {1: ('mars_hubble', 'Mars, seen by the Hubble Space Telescope', '100% 50%', .9, 'contain'), 2: ('taongi', 'A Marshall Islands atoll from the Space Station (Taongi, 2022)', '50% 50%', .7),
  3: ('crescent_earth', 'A crescent Earth, photographed by the Artemis II crew, April 2026', '30% 50%', 1.0), 4: ('cargo_app23', 'A cargo Dragon approaches the Space Station, June 2023', '30% 50%', .85),
  5: ('slc37_air', 'Launch Complex 37, the Delta IV pad at Cape Canaveral, 2009', '60% 50%', .6), 6: ('ng20_landing', 'A Falcon 9 booster lands at Cape Canaveral, 30 January 2024', '50% 38%', .62),
  7: ('crew9_fire', 'A Falcon 9 and Crew Dragon on the pad, September 2024', '50% 50%', .9), 8: ('starlink_liftoff', "A Falcon 9 lifts off with Starlink satellites, behind NASA's Moon rocket on its pad, April 2022", '50% 30%', .6),

@@ -8,24 +8,10 @@
     "q": "What do you change after three failures?",
     "n": 3,
     "title": "One Number",
-    "names": [
-     "The Spreadsheet",
-     "The Island",
-     "One Number",
-     "The Customer",
-     "The Monopoly",
-     "The Landing",
-     "Crew",
-     "Starlink",
-     "Starship",
-     "The Merger",
-     "The Price"
-    ],
-    "era": "2008",
     "photo": "crescent_earth",
     "cap": "A crescent Earth, photographed by the Artemis II crew, April 2026 \u00b7 Photo: NASA",
     "pos": "30% 50%",
-    "b": 1.0
+    "b": 0.8
    },
    "start": 0.0,
    "dur": 9.6,
@@ -40,63 +26,9 @@
    "props": {
     "els": [
      {
-      "k": "engines",
-      "y": 230,
-      "n": 1,
-      "size": 560,
-      "at": [
-       "re",
-       -0.4
-      ],
-      "lit": [
-       "push",
-       -0.2
-      ],
-      "x": 190
-     },
-     {
-      "k": "t",
-      "y": 300,
-      "at": [
-       "re",
-       0
-      ],
-      "text": "a [[new]] engine",
-      "s": 110,
-      "w": 700,
-      "f": "c",
-      "x": 930
-     },
-     {
-      "k": "t",
-      "y": 470,
-      "at": [
-       "push",
-       -0.1
-      ],
-      "text": "still pushing",
-      "s": 64,
-      "c": "flame",
-      "x": 936
-     },
-     {
-      "k": "t",
-      "y": 560,
-      "at": [
-       "shut",
-       -0.2
-      ],
-      "text": "for a moment after shutdown",
-      "s": 50,
-      "c": "sub",
-      "x": 936
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "space_timing",
-      "y": 700,
-      "w": 860,
-      "x": 930,
+      "w": 1380,
       "hl": [
        {
         "b": [
@@ -105,7 +37,10 @@
          178,
          70
         ],
-        "at": 6.0
+        "at": [
+         "push",
+         -0.3
+        ]
        },
        {
         "b": [
@@ -114,21 +49,17 @@
          131,
          70
         ],
-        "at": 6.28
+        "at": [
+         "push",
+         -0.02
+        ]
        }
       ],
       "cap": "Space.com, August 2008",
-      "at": 5.2
+      "at": 0.3
      }
     ],
-    "seed": 44,
-    "fit": [
-     1.083,
-     -30.0,
-     -18.0,
-     990.0,
-     546.0
-    ]
+    "seed": 44
    },
    "start": 9.6,
    "dur": 9.479,
@@ -149,22 +80,16 @@
    ],
    "snd": [
     [
-     "ticks",
-     15.619,
-     1,
-     0.06
-    ],
-    [
      "paper",
-     14.5
+     9.6
     ],
     [
      "mark",
-     15.6
+     15.519
     ],
     [
      "mark",
-     15.88
+     15.799
     ]
    ]
   },
@@ -174,74 +99,47 @@
    "props": {
     "els": [
      {
-      "k": "gap",
-      "y": 120,
-      "w": 1420,
-      "h": 400,
+      "k": "znum",
+      "cap": "between engine shutdown and stage separation",
+      "text": "1.5 [[seconds]]",
+      "s": 230,
+      "capAt": 0.3,
       "at": [
-       "gap",
-       -0.2
+       "half",
+       -0.6
       ],
-      "moveAt": [
-       "num",
-       -0.2
+      "sub": "not long enough",
+      "subAt": [
+       "long",
+       -0.3
       ],
-      "x": 250
+      "out": [
+       "two",
+       -0.9
+      ]
      },
      {
-      "k": "t",
-      "y": 690,
+      "k": "zwords",
+      "text": "\u201ca second or two more\u201d",
+      "s": 110,
       "at": [
        "two",
-       -0.3
+       -0.7
       ],
-      "text": "\u201ca second or two more\u201d",
-      "s": 58,
-      "c": "sub",
-      "out": [
-       "fix",
-       -0.2
+      "by": "what would have saved the rocket, Musk tells reporters",
+      "byAt": [
+       "two",
+       0.9
       ],
-      "x": 250
-     },
-     {
-      "k": "t",
-      "y": 690,
-      "at": [
-       "fix",
-       0.5
-      ],
-      "text": "not a new engine",
-      "s": 58,
-      "c": "sub",
       "out": [
        "words",
-       -0.2
-      ],
-      "x": 250
+       -0.5
+      ]
      },
      {
-      "k": "t",
-      "y": 770,
-      "at": [
-       "part",
-       -0.3
-      ],
-      "text": "not a new part",
-      "s": 58,
-      "c": "sub",
-      "out": [
-       "words",
-       -0.2
-      ],
-      "x": 250
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "koe_number",
-      "y": 640,
-      "w": 1420,
-      "x": 250,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -252,27 +150,18 @@
         ],
         "at": [
          "num",
-         -0.2
+         -0.3
         ]
        }
       ],
-      "crop": 250,
-      "top": 96,
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
       "at": [
        "words",
-       -0.1
+       -0.35
       ]
      }
     ],
-    "seed": 45,
-    "fit": [
-     1.186,
-     -8.0,
-     42.0,
-     968.0,
-     486.0
-    ]
+    "seed": 45
    },
    "start": 19.079,
    "dur": 21.16,
@@ -305,19 +194,15 @@
    "snd": [
     [
      "ui",
-     18.909
-    ],
-    [
-     "whoosh1",
-     37.179
+     21.649
     ],
     [
      "paper",
-     33.269
+     33.019
     ],
     [
      "mark",
-     37.179
+     37.079
     ]
    ]
   },
@@ -325,19 +210,7 @@
    "name": "c17",
    "comp": "t",
    "props": {
-    "els": [
-     {
-      "k": "t",
-      "y": 170,
-      "at": [
-       "plane",
-       -0.4
-      ],
-      "text": "rocket no. 4, in the hold of a [[C-17]]",
-      "s": 54,
-      "x": 980
-     }
-    ],
+    "els": [],
     "seed": 46,
     "map": {
      "keys": [
@@ -419,38 +292,18 @@
    "props": {
     "els": [
      {
-      "k": "crumple",
-      "y": 200,
-      "w": 1260,
-      "at": 0.1,
-      "hitAt": [
-       "dam",
-       -0.1
-      ],
-      "x": 330
-     },
-     {
-      "k": "flag",
-      "y": 740,
-      "text": "REPAIRED ON THE ISLAND \u00b7 ABOUT 2 WEEKS",
-      "c": "green",
-      "s": 44,
+      "k": "znum",
+      "cap": "damaged on the way by the change in air pressure \u00b7 repaired on the island in about",
+      "text": "2 [[weeks]]",
+      "s": 240,
+      "capAt": 0.3,
       "at": [
-       "rep",
-       0.2
-      ],
-      "x": 330
+       "weeks",
+       -0.5
+      ]
      }
     ],
-    "seed": 47,
-    "src": "Diagram, not to scale.",
-    "fit": [
-     1.386,
-     18.0,
-     11.0,
-     942.0,
-     510.0
-    ]
+    "seed": 47
    },
    "start": 44.419,
    "dur": 6.89,
@@ -473,15 +326,7 @@
    "snd": [
     [
      "ui",
-     44.519
-    ],
-    [
-     "thud",
-     46.289
-    ],
-    [
-     "ui",
-     48.669
+     49.439
     ]
    ]
   },
@@ -491,45 +336,22 @@
    "props": {
     "els": [
      {
-      "k": "zratsat",
-      "y": 0,
-      "cust": [
-       "cust",
-       0
-      ],
-      "kg": [
+      "k": "znum",
+      "cap": "no customer on board this time, just",
+      "to": 165,
+      "unit": " kg",
+      "s": 270,
+      "capAt": 0.3,
+      "at": [
        "kg",
-       0
+       -0.5
       ],
-      "rat": [
-       "rat",
-       0
-      ],
-      "sfx": [
-       [
-        "lock",
-        [
-         "cust",
-         -0.3
-        ]
-       ],
-       [
-        "roll",
-        [
-         "kg",
-         -0.4
-        ],
-        "@kg+0.5"
-       ],
-       [
-        "land",
-        [
-         "kg",
-         0.5
-        ]
-       ]
-      ],
-      "cx": true
+      "dur": 0.9,
+      "sub": "of dead weight \u00b7 the team calls it [[Ratsat]]",
+      "subAt": [
+       "dead",
+       -0.2
+      ]
      }
     ],
     "seed": 48
@@ -550,17 +372,13 @@
    ],
    "snd": [
     [
-     "lock",
-     51.299
-    ],
-    [
      "roll",
-     53.299,
-     54.199
+     53.199,
+     54.099
     ],
     [
      "land",
-     54.199
+     54.099
     ]
    ]
   },
@@ -570,116 +388,18 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 130,
-      "s": 130,
-      "keys": [
-       [
-        [
-         "date",
-         -0.2
-        ],
-        "28 SEPTEMBER 2008"
-       ]
-      ],
-      "at": [
-       "date",
-       -0.2
-      ],
-      "x": 190
-     },
-     {
-      "k": "clock",
-      "y": 450,
-      "s": 330,
-      "c": "ice",
-      "at": [
+      "k": "zdate",
+      "top": "Falcon 1, flight four",
+      "text": "September [[28]] 2008",
+      "at": 0.15,
+      "sub": "the smoothest countdown of them all, Musk will say",
+      "subAt": [
        "smooth",
-       -1.2
-      ],
-      "keys": [
-       [
-        [
-         "smooth",
-         -1.2
-        ],
-        "T\u2212 00:09"
-       ],
-       [
-        [
-         "smooth",
-         -0.78
-        ],
-        "T\u2212 00:08"
-       ],
-       [
-        [
-         "smooth",
-         -0.36
-        ],
-        "T\u2212 00:07"
-       ],
-       [
-        [
-         "smooth",
-         0.06000000000000005
-        ],
-        "T\u2212 00:06"
-       ],
-       [
-        [
-         "smooth",
-         0.48
-        ],
-        "T\u2212 00:05"
-       ],
-       [
-        [
-         "smooth",
-         0.9000000000000001
-        ],
-        "T\u2212 00:04"
-       ],
-       [
-        [
-         "smooth",
-         1.32
-        ],
-        "T\u2212 00:03"
-       ],
-       [
-        [
-         "smooth",
-         1.74
-        ],
-        "T\u2212 00:02"
-       ],
-       [
-        [
-         "smooth",
-         2.16
-        ],
-        "T\u2212 00:01"
-       ],
-       [
-        [
-         "smooth",
-         2.58
-        ],
-        "T\u2212 00:00"
-       ]
-      ],
-      "x": 190
+       -0.3
+      ]
      }
     ],
-    "seed": 49,
-    "fit": [
-     1.422,
-     292.0,
-     68.0,
-     668.0,
-     460.0
-    ]
+    "seed": 49
    },
    "start": 58.349,
    "dur": 6.26,
@@ -698,48 +418,8 @@
    ],
    "snd": [
     [
-     "tick",
-     58.179
-    ],
-    [
-     "tick",
-     61.149
-    ],
-    [
-     "tick",
-     61.569
-    ],
-    [
-     "tick",
-     61.989
-    ],
-    [
-     "tick",
-     62.409
-    ],
-    [
-     "tick",
-     62.829
-    ],
-    [
-     "tick",
-     63.249
-    ],
-    [
-     "tick",
-     63.669
-    ],
-    [
-     "tick",
-     64.089
-    ],
-    [
-     "tick",
-     64.509
-    ],
-    [
-     "tick",
-     64.929
+     "ui",
+     58.499
     ]
    ]
   },
@@ -749,56 +429,24 @@
    "props": {
     "els": [
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "f1_launch",
-      "y": 130,
-      "w": 820,
-      "h": 547,
-      "x": 150,
-      "credit": "Photo: SpaceX \u00b7 CC0 \u00b7 Wikimedia Commons",
       "ext": "jpg",
-      "cap": "Falcon 1, flight 4, lifting off from Omelek",
-      "at": 0
-     },
-     {
-      "k": "staging",
-      "y": 110,
-      "h": 840,
-      "at": [
-       "burn",
-       -0.5
+      "at": 0,
+      "credit": "Falcon 1 lifts off from Omelek Island \u00b7 Photo: SpaceX \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "Falcon 1, flight four",
+      "sub": "Omelek Island, 28 September 2008",
+      "pos": "50% 30%",
+      "org": "72% 30%",
+      "zoom": [
+       1.04,
+       1.2
       ],
-      "sepAt": [
-       "sep",
-       0.2
-      ],
-      "okAt": [
-       "alone",
-       -0.2
-      ],
-      "x": 1130
-     },
-     {
-      "k": "flag",
-      "y": 790,
-      "text": "CLEAN SEPARATION",
-      "c": "green",
-      "s": 50,
-      "at": [
-       "alone",
-       0.6
-      ],
-      "x": 170
+      "labAt": 0.3
      }
     ],
     "seed": 50,
-    "fit": [
-     1.0,
-     76.0,
-     -17.0,
-     884.0,
-     554.0
-    ]
+    "flat": true
    },
    "start": 64.609,
    "dur": 7.999,
@@ -812,33 +460,12 @@
     "L_p3_14": 4.52,
     "E_p3_14": 7.499
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p3_13",
     "p3_14"
    ],
-   "snd": [
-    [
-     "paper",
-     64.609
-    ],
-    [
-     "ui",
-     66.049
-    ],
-    [
-     "lock",
-     67.859
-    ],
-    [
-     "whoosh1",
-     70.799
-    ],
-    [
-     "ui",
-     71.599
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "orbit",
@@ -846,73 +473,15 @@
    "props": {
     "els": [
      {
-      "k": "orbit",
-      "y": 110,
-      "size": 860,
-      "at": 0,
-      "goAt": [
-       "first",
-       -0.6
-      ],
-      "label": "FALCON 1 \u00b7 IN ORBIT",
-      "x": 130
-     },
-     {
-      "k": "t",
-      "y": 330,
-      "at": [
-       "first",
-       -0.1
-      ],
-      "text": "the first [[privately built]]",
-      "s": 72,
-      "w": 700,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 430,
-      "at": [
-       "liquid",
-       -0.2
-      ],
-      "text": "liquid-fuelled rocket",
-      "s": 72,
-      "w": 700,
-      "x": 1040
-     },
-     {
-      "k": "t",
-      "y": 530,
-      "at": [
-       "orbit",
-       -0.2
-      ],
-      "text": "to reach orbit",
-      "s": 72,
-      "w": 700,
-      "x": 1040
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "space_f1",
-      "y": 700,
-      "w": 800,
-      "x": 1010,
+      "w": 1400,
       "hl": [],
       "cap": "Space.com, 28 September 2008",
-      "at": 1.8
+      "at": 0.2
      }
     ],
-    "seed": 51,
-    "flat": true,
-    "fit": [
-     1.067,
-     -34.0,
-     -94.0,
-     994.0,
-     622.0
-    ]
+    "seed": 51
    },
    "start": 72.608,
    "dur": 5.518,
@@ -929,16 +498,8 @@
    ],
    "snd": [
     [
-     "ui",
-     72.608
-    ],
-    [
-     "whoosh1",
-     73.188
-    ],
-    [
      "paper",
-     74.108
+     72.608
     ]
    ]
   },
@@ -948,72 +509,35 @@
    "props": {
     "els": [
      {
-      "k": "strikes",
-      "y": 150,
-      "size": 190,
-      "gap": 44,
-      "items": [
-       {
-        "label": "1",
-        "at": 0.2,
-        "ok": false
-       },
-       {
-        "label": "2",
-        "at": 0.35,
-        "ok": false
-       },
-       {
-        "label": "3",
-        "at": 0.5,
-        "ok": false
-       },
-       {
-        "label": "4",
-        "at": [
-         "charm",
-         -0.2
-        ],
-        "ok": true
-       }
+      "k": "zwords",
+      "text": "\u201cAs the saying goes, the fourth time\u2019s the [[charm]].\u201d",
+      "s": 80,
+      "at": [
+       "tells",
+       0.5
       ],
-      "x": 190
+      "by": "Elon Musk, to his employees",
+      "byAt": [
+       "charm",
+       0.5
+      ],
+      "out": [
+       "best",
+       -0.9
+      ]
      },
      {
-      "k": "comm",
-      "y": 520,
-      "w": 1560,
-      "s": 64,
-      "title": "ELON MUSK, TO HIS EMPLOYEES",
-      "lines": [
-       {
-        "who": "",
-        "text": "As the saying goes, the fourth time's the charm.",
-        "at": [
-         "charm",
-         -0.9
-        ]
-       },
-       {
-        "who": "",
-        "text": "This is one of the best days of my life.",
-        "at": [
-         "best",
-         -1.4
-        ]
-       }
+      "k": "zwords",
+      "text": "\u201cThis is one of the [[best days]] of my life.\u201d",
+      "s": 88,
+      "at": [
+       "best",
+       -0.7
       ],
-      "x": 190
+      "by": "Elon Musk, to his employees"
      }
     ],
-    "seed": 52,
-    "fit": [
-     1.19,
-     72.0,
-     58.0,
-     888.0,
-     470.0
-    ]
+    "seed": 52
    },
    "start": 78.126,
    "dur": 8.54,
@@ -1031,32 +555,7 @@
     "p3_16",
     "p3_17"
    ],
-   "snd": [
-    [
-     "thud",
-     78.326
-    ],
-    [
-     "thud",
-     78.476
-    ],
-    [
-     "thud",
-     78.626
-    ],
-    [
-     "land",
-     81.076
-    ],
-    [
-     "msg",
-     80.376
-    ],
-    [
-     "msg",
-     83.146
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "kimbal",
@@ -1064,50 +563,19 @@
    "props": {
     "els": [
      {
-      "k": "face",
-      "y": 260,
-      "ini": "KM",
-      "size": 340,
+      "k": "zwho",
+      "top": "mission control, 28 September 2008",
       "name": "Kimbal Musk",
       "role": "Elon's brother",
-      "at": [
-       "bro",
-       -0.2
-      ],
-      "x": 220
-     },
-     {
-      "k": "t",
-      "y": 370,
-      "at": [
+      "quote": "\u201cEveryone burst into [[tears]].\u201d",
+      "at": 0.15,
+      "quoteAt": [
        "tears",
-       -0.6
-      ],
-      "text": "\u201cEveryone burst into [[tears]].\u201d",
-      "s": 92,
-      "w": 700,
-      "x": 700
-     },
-     {
-      "k": "m",
-      "y": 520,
-      "at": [
-       "room",
-       -0.2
-      ],
-      "text": "Mission control, 28 September 2008",
-      "s": 24,
-      "x": 706
+       -0.5
+      ]
      }
     ],
-    "seed": 53,
-    "fit": [
-     1.115,
-     -26.0,
-     12.0,
-     986.0,
-     516.0
-    ]
+    "seed": 53
    },
    "start": 86.666,
    "dur": 4.9,
@@ -1125,7 +593,7 @@
    "snd": [
     [
      "pop",
-     86.496
+     86.816
     ]
    ]
   },
@@ -1135,60 +603,29 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 160,
-      "name": "spacex",
-      "h": 170,
-      "at": 0.1,
-      "x": 190
-     },
-     {
-      "k": "flag",
-      "y": 450,
-      "text": "ORBIT: REACHED",
-      "c": "green",
-      "s": 58,
-      "at": [
-       "orbit",
-       -0.1
-      ],
-      "x": 190
-     },
-     {
-      "k": "flag",
-      "y": 640,
-      "text": "A CUSTOMER BIG ENOUGH: NONE YET",
-      "c": "amber",
+      "k": "zlist",
+      "title": "SpaceX, autumn 2008",
+      "w": 900,
       "s": 50,
-      "at": [
-       "cust",
-       -0.2
-      ],
-      "x": 190
-     },
-     {
-      "k": "dial",
-      "y": 110,
-      "size": 380,
-      "frac": 0.07,
-      "value": "LOW",
-      "label": "money left",
-      "at": [
-       "pay",
-       -0.2
-      ],
-      "c": "red",
-      "x": 1380
+      "at": 0.25,
+      "items": [
+       {
+        "text": "Orbit",
+        "note": "reached",
+        "at": 0.4
+       },
+       {
+        "text": "A customer big enough",
+        "note": "none yet",
+        "at": [
+         "cust",
+         -0.2
+        ]
+       }
+      ]
      }
     ],
-    "seed": 54,
-    "fit": [
-     1.107,
-     4.0,
-     118.0,
-     956.0,
-     410.0
-    ]
+    "seed": 54
    },
    "start": 91.566,
    "dur": 6.69,
@@ -1206,20 +643,12 @@
    ],
    "snd": [
     [
-     "pop",
-     91.666
+     "tick",
+     91.966
     ],
     [
-     "ui",
-     91.616
-    ],
-    [
-     "ui",
+     "tick",
      95.276
-    ],
-    [
-     "ui",
-     92.316
     ]
    ]
   },
@@ -1229,98 +658,58 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 90,
-      "s": 110,
-      "keys": [
-       [
-        [
-         "date",
-         -0.2
-        ],
-        "23 DECEMBER 2008"
-       ]
-      ],
+      "k": "zdate",
+      "text": "December [[23]] 2008",
       "at": [
        "date",
-       -0.2
+       -0.1
       ],
-      "x": 150
+      "out": [
+       "nasa",
+       -0.5
+      ]
      },
      {
-      "k": "photo",
+      "k": "zphoto",
       "src": "iss",
-      "y": 90,
-      "w": 720,
-      "h": 430,
-      "x": 1080,
-      "credit": "Photo: NASA",
       "ext": "jpg",
-      "cap": "The International Space Station",
       "at": [
-       "iss",
+       "nasa",
+       -0.4
+      ],
+      "credit": "The International Space Station, 2021 \u00b7 Photo: NASA",
+      "label": "The International Space Station",
+      "sub": "twelve cargo flights, awarded by NASA",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "twelve",
+       -0.3
+      ],
+      "out": [
+       "worth",
        -0.6
       ]
      },
      {
-      "k": "logo",
-      "y": 360,
-      "name": "nasa",
-      "h": 150,
+      "k": "znum",
+      "cap": "a contract worth up to",
+      "pre": "$",
+      "to": 1.6,
+      "dec": 1,
+      "unit": "B",
       "at": [
-       "nasa",
-       -0.2
-      ],
-      "x": 150
-     },
-     {
-      "k": "blocks",
-      "y": 396,
-      "n": 12,
-      "of": 12,
-      "cols": 12,
-      "size": 24,
-      "gap": 8,
-      "at": [
-       "twelve",
+       "worth",
        -0.3
       ],
-      "fillAt": [
-       "twelve",
-       0
-      ],
-      "d": 1.2,
-      "labelA": "12 cargo flights",
-      "labelB": "",
-      "x": 640
-     },
-     {
-      "k": "num",
-      "y": 600,
-      "at": [
-       "worth",
-       -0.2
-      ],
-      "to": 1.6,
-      "unit": "B",
-      "s": 280,
-      "dec": 1,
       "dur": 1.1,
-      "x": 150
-     },
-     {
-      "k": "m",
-      "y": 920,
-      "at": [
-       "worth",
-       0.5
-      ],
-      "text": "up to \u00b7 Commercial Resupply Services",
-      "s": 24,
-      "x": 160
+      "sub": "Commercial Resupply Services"
      }
     ],
-    "seed": 55
+    "seed": 55,
+    "flat": true
    },
    "start": 98.256,
    "dur": 12.56,
@@ -1342,31 +731,17 @@
    ],
    "snd": [
     [
-     "tick",
-     98.246
-    ],
-    [
-     "paper",
-     104.056
-    ],
-    [
-     "pop",
-     101.726
-    ],
-    [
-     "ticks",
-     103.396,
-     10,
-     0.12
+     "ui",
+     98.346
     ],
     [
      "roll",
-     107.196,
-     108.296
+     107.096,
+     108.196
     ],
     [
      "land",
-     108.296
+     108.196
     ]
    ]
   },
@@ -1376,69 +751,45 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 300,
-      "name": "boeing",
-      "h": 200,
-      "at": [
-       "boe",
-       -0.2
+      "k": "zlist",
+      "title": "the rival bid: the PlanetSpace team",
+      "w": 900,
+      "s": 54,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "Boeing",
+        "at": [
+         "boe",
+         -0.15
+        ]
+       },
+       {
+        "text": "Lockheed Martin",
+        "at": [
+         "lock",
+         -0.1
+        ]
+       }
       ],
-      "x": 300
-     },
-     {
-      "k": "logo",
-      "y": 300,
-      "name": "Lockheed Martin",
-      "h": 200,
-      "at": [
-       "lock",
-       -0.2
-      ],
-      "x": 930
-     },
-     {
-      "k": "m",
-      "y": 540,
-      "at": [
-       "lock",
-       0.3
-      ],
-      "text": "part of the PlanetSpace team",
-      "s": 22,
-      "x": 300
-     },
-     {
-      "k": "flag",
-      "y": 660,
-      "text": "LOST",
-      "c": "red",
-      "s": 90,
-      "at": [
+      "out": [
        "lost",
-       -0.1
-      ],
-      "x": 300
+       -0.45
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "sp_crs",
-      "y": 640,
-      "w": 800,
-      "x": 930,
+      "w": 1400,
       "hl": [],
       "cap": "Space.com, December 2008",
-      "at": 2.6
+      "at": [
+       "lost",
+       -0.35
+      ]
      }
     ],
-    "seed": 56,
-    "fit": [
-     1.209,
-     -56.0,
-     -20.0,
-     1016.0,
-     548.0
-    ]
+    "seed": 56
    },
    "start": 110.816,
    "dur": 5.81,
@@ -1456,20 +807,16 @@
    ],
    "snd": [
     [
-     "pop",
-     112.076
+     "tick",
+     112.126
     ],
     [
-     "pop",
-     112.626
-    ],
-    [
-     "ui",
-     115.356
+     "tick",
+     112.726
     ],
     [
      "paper",
-     113.116
+     114.806
     ]
    ]
   },
@@ -1479,58 +826,24 @@
    "props": {
     "els": [
      {
-      "k": "call",
-      "y": 180,
-      "w": 800,
-      "s": 1.4,
-      "sub": "HOUSTON",
-      "at": [
-       "called",
+      "k": "zwords",
+      "top": "when NASA called",
+      "text": "\u201cI [[love]] you guys.\u201d",
+      "s": 128,
+      "wt": 700,
+      "at": 0.3,
+      "textAt": [
+       "love",
        -0.5
       ],
-      "flips": [
-       [
-        [
-         "called",
-         -0.3
-        ],
-        "NASA"
-       ]
-      ],
-      "x": 330
-     },
-     {
-      "k": "t",
-      "y": 600,
-      "at": [
+      "by": "Elon Musk, as he told CBS in 2014",
+      "byAt": [
        "love",
-       -0.2
-      ],
-      "text": "\u201cI [[love]] you guys.\u201d",
-      "s": 120,
-      "w": 700,
-      "x": 340
-     },
-     {
-      "k": "m",
-      "y": 780,
-      "at": [
-       "love",
-       0.3
-      ],
-      "text": "Musk, as he told CBS in 2014",
-      "s": 24,
-      "x": 346
+       0.6
+      ]
      }
     ],
-    "seed": 57,
-    "fit": [
-     1.396,
-     66.0,
-     38.0,
-     894.0,
-     490.0
-    ]
+    "seed": 57
    },
    "start": 116.626,
    "dur": 5.08,
@@ -1545,16 +858,7 @@
    "lines": [
     "p3_23"
    ],
-   "snd": [
-    [
-     "ring",
-     117.096
-    ],
-    [
-     "tick",
-     117.296
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "xmas",
@@ -1562,70 +866,18 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 130,
-      "s": 150,
-      "keys": [
-       [
-        [
-         "eve",
-         -0.3
-        ],
-        "24 DECEMBER 2008"
-       ]
-      ],
-      "at": [
-       "eve",
-       -0.3
-      ],
-      "x": 170
-     },
-     {
-      "k": "logo",
-      "y": 480,
-      "name": "tesla",
-      "h": 190,
-      "at": [
-       "tesla",
-       -0.4
-      ],
-      "x": 170
-     },
-     {
-      "k": "flag",
-      "y": 760,
-      "text": "FUNDING ROUND: CLOSED",
-      "c": "green",
-      "s": 50,
-      "at": [
-       "hours",
-       -0.4
-      ],
-      "x": 170
-     },
-     {
-      "k": "dial",
-      "y": 300,
-      "size": 460,
-      "frac": 0.06,
-      "value": "HOURS",
-      "label": "to spare",
-      "at": [
-       "hours",
+      "k": "zdate",
+      "top": "the next day",
+      "text": "December [[24]] 2008",
+      "at": 0.15,
+      "sub": "Tesla's funding round closes, with hours to spare",
+      "subAt": [
+       "round",
        -0.2
-      ],
-      "c": "amber",
-      "x": 1280
+      ]
      }
     ],
-    "seed": 58,
-    "fit": [
-     1.099,
-     30.0,
-     46.0,
-     930.0,
-     482.0
-    ]
+    "seed": 58
    },
    "start": 121.706,
    "dur": 6.4,
@@ -1644,20 +896,8 @@
    ],
    "snd": [
     [
-     "tick",
-     122.276
-    ],
-    [
-     "pop",
-     124.446
-    ],
-    [
      "ui",
-     126.256
-    ],
-    [
-     "ui",
-     126.456
+     121.856
     ]
    ]
   },
@@ -1667,60 +907,19 @@
    "props": {
     "els": [
      {
-      "k": "badge",
-      "at": 0,
-      "w": 400,
-      "name": "Gwynne Shotwell",
-      "role": "President",
-      "y": 110,
-      "x": 190,
+      "k": "zwho",
       "photo": "p_shotwell_a",
-      "pos": "50% 30%"
-     },
-     {
-      "k": "shot",
-      "src": "sho_pres",
-      "y": 330,
-      "w": 1100,
-      "x": 700,
-      "hl": [
-       {
-        "b": [
-         1471,
-         21,
-         69,
-         37
-        ],
-        "at": [
-         "pres",
-         -0.2
-        ]
-       },
-       {
-        "b": [
-         110,
-         105,
-         375,
-         37
-        ],
-        "at": [
-         "pres",
-         0.08
-        ]
-       }
-      ],
-      "cap": "NASA Johnson Space Center oral history, 15 January 2013",
-      "at": 0.2
+      "pos": "50% 20%",
+      "name": "Gwynne Shotwell",
+      "role": "president of SpaceX",
+      "at": 0.1,
+      "nameAt": [
+       "pres",
+       -0.5
+      ]
      }
     ],
-    "seed": 59,
-    "fit": [
-     1.07,
-     -24.0,
-     114.0,
-     984.0,
-     414.0
-    ]
+    "seed": 59
    },
    "start": 128.106,
    "dur": 2.67,
@@ -1736,19 +935,7 @@
    "snd": [
     [
      "pop",
-     128.106
-    ],
-    [
-     "paper",
-     128.106
-    ],
-    [
-     "mark",
-     128.886
-    ],
-    [
-     "mark",
-     129.166
+     128.206
     ]
    ]
   },
@@ -1758,65 +945,29 @@
    "props": {
     "els": [
      {
-      "k": "lineup",
-      "y": 70,
-      "px": 11,
-      "base": 830,
-      "gap": 240,
-      "items": [
-       {
-        "kind": "falcon1",
-        "name": "Falcon 1",
-        "at": 0.3,
-        "note": "reached orbit once"
-       },
-       {
-        "kind": "falcon9",
-        "name": "Falcon 9",
-        "at": [
-         "f9",
-         -0.4
-        ],
-        "note": "what NASA hired",
-        "hi": true,
-        "m": 55
-       }
-      ],
-      "x": 380
-     },
-     {
-      "k": "flag",
-      "y": 360,
-      "text": "NEVER FLOWN",
-      "c": "amber",
-      "s": 64,
-      "at": [
-       "flown",
-       -0.2
-      ],
-      "x": 1120
-     },
-     {
-      "k": "photo",
+      "k": "zphoto",
       "src": "slc40_2009",
-      "y": 520,
-      "w": 660,
-      "h": 400,
-      "x": 1110,
-      "credit": "Photo: NASA",
       "ext": "jpg",
-      "cap": "Its launch pad at Cape Canaveral, 2009",
-      "at": 3.0
+      "at": 0,
+      "credit": "Its launch pad at Cape Canaveral, 2009 \u00b7 Photo: NASA",
+      "label": "Falcon 9",
+      "sub": "the rocket NASA has just hired has never flown",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "f9",
+       -0.3
+      ],
+      "subAt": [
+       "flown",
+       -0.5
+      ]
      }
     ],
     "seed": 60,
-    "fit": [
-     1.0,
-     -94.0,
-     -24.0,
-     1054.0,
-     566.0
-    ]
+    "flat": true
    },
    "start": 130.776,
    "dur": 7.792,
@@ -1828,28 +979,11 @@
     "L_p3_26": -0.0,
     "E_p3_26": 6.292
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p3_26"
    ],
-   "snd": [
-    [
-     "tick",
-     131.076
-    ],
-    [
-     "tick",
-     134.296
-    ],
-    [
-     "ui",
-     135.886
-    ],
-    [
-     "paper",
-     133.526
-    ]
-   ]
+   "snd": []
   }
  ],
  "lines": [

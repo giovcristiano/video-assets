@@ -49,6 +49,7 @@ for _n in range(1, 12):
 
 import real; real.apply(PARTS)        # the real-material pass: photographs and first-party captures (h1/real.py)
 import z4; z4.apply(PARTS)            # fourth pass: one-off animations in place of kit scenes, fewer date stamps (h1/z4.py)
+import ed5; ed5.apply(PARTS)        # fifth pass: the approved look, scene by scene (h1/ed5.py, h1/e<N>.py)
 # content fitted to the frame: h1/fit.py measures where each scene's elements sit (stills of a build made with H1_MEASURE=1: no backdrops, no foot notes)
 # and writes h1/fit.json = {"part:scene": [scale, dx, dy, origin x, origin y]}; a normal build applies it.
 _MEAS = bool(os.environ.get('H1_MEASURE')); _FIT = json.load(open(f'{ROOT}/h1/fit.json')) if os.path.exists(f'{ROOT}/h1/fit.json') and not _MEAS and not os.environ.get('H1_NOFIT') else {}

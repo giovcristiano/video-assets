@@ -207,7 +207,7 @@ for _x in R.values():
 R[(6, 'once')]['bg']['b'] = .4      # the label top left sits on the pad's steelwork: this one stays a touch darker
 R[(7, 'oneway')]['bg']['b'] = .36   # a bright sky: at .46 it turned the whole frame to haze
 
-EDK = ('zphoto', 'zdate', 'znum', 'zshot', 'zwho', 'zline', 'zwords', 'zlist')
+EDK = ('zveil', 'zphoto', 'zdate', 'znum', 'zshot', 'zwho', 'zline', 'zwords', 'zlist')
 def apply(PARTS):
     seen = set()
     for n, scs in PARTS.items():

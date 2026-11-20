@@ -8,24 +8,10 @@
     "q": "Who controls the road to space?",
     "n": 11,
     "title": "The Price",
-    "names": [
-     "The Spreadsheet",
-     "The Island",
-     "One Number",
-     "The Customer",
-     "The Monopoly",
-     "The Landing",
-     "Crew",
-     "Starlink",
-     "Starship",
-     "The Merger",
-     "The Price"
-    ],
-    "era": "2026",
     "photo": "nyc_night",
     "cap": "New York City at night, from the Space Station, December 2020 \u00b7 Photo: NASA",
     "pos": "50% 50%",
-    "b": 0.9
+    "b": 0.8
    },
    "start": 0.0,
    "dur": 9.6,
@@ -40,24 +26,22 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zdate",
+      "text": "May [[20]] 2026",
+      "at": [
+       "date",
+       -0.1
+      ],
+      "out": [
+       "pub",
+       -0.45
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "s1_cover",
-      "y": 70,
-      "w": 1100,
-      "x": 170,
+      "w": 1500,
       "hl": [
-       {
-        "b": [
-         434,
-         42,
-         700,
-         30
-        ],
-        "at": [
-         "date",
-         -0.2
-        ]
-       },
        {
         "b": [
          681,
@@ -67,7 +51,7 @@
         ],
         "at": [
          "pub",
-         -0.1
+         0.5
         ]
        },
        {
@@ -78,56 +62,19 @@
          54
         ],
         "at": [
-         "pub",
-         0.7
+         "first",
+         -0.2
         ]
        }
       ],
       "cap": "SEC EDGAR, 20 May 2026",
-      "at": 0.2
-     },
-     {
-      "k": "clock",
-      "y": 220,
-      "s": 110,
-      "keys": [
-       [
-        [
-         "yrs",
-         -0.6
-        ],
-        "2002"
-       ]
-      ],
       "at": [
-       "first",
-       -0.2
-      ],
-      "c": "dim",
-      "x": 1360
-     },
-     {
-      "k": "t",
-      "y": 470,
-      "at": [
-       "yrs",
-       -0.5
-      ],
-      "text": "[[24]] years",
-      "s": 150,
-      "w": 700,
-      "f": "c",
-      "x": 1354
+       "pub",
+       -0.3
+      ]
      }
     ],
-    "seed": 205,
-    "fit": [
-     1.0,
-     -26.0,
-     176.0,
-     986.0,
-     344.0
-    ]
+    "seed": 205
    },
    "start": 9.6,
    "dur": 9.936,
@@ -146,24 +93,20 @@
    ],
    "snd": [
     [
+     "ui",
+     9.71
+    ],
+    [
      "paper",
-     9.6
+     12.08
     ],
     [
      "mark",
-     9.61
+     13.18
     ],
     [
      "mark",
-     12.58
-    ],
-    [
-     "mark",
-     13.38
-    ],
-    [
-     "tick",
-     15.13
+     14.66
     ]
    ]
   },
@@ -173,73 +116,36 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 90,
-      "s": 120,
-      "keys": [
-       [
-        [
-         "date",
-         -0.2
-        ],
-        "11 JUNE 2026"
-       ]
-      ],
+      "k": "zdate",
+      "text": "June [[11]] 2026",
       "at": [
        "date",
-       -0.2
+       -0.1
       ],
-      "x": 170
+      "out": [
+       "n",
+       -0.65
+      ]
      },
      {
-      "k": "num",
-      "y": 360,
+      "k": "znum",
+      "cap": "shares sold: more than",
+      "to": 555.6,
+      "dec": 1,
+      "unit": "M",
       "at": [
        "n",
-       -0.7
-      ],
-      "to": 555.6,
-      "unit": "M",
-      "s": 230,
-      "dec": 1,
-      "pre": "",
-      "dur": 1.1,
-      "x": 160
-     },
-     {
-      "k": "t",
-      "y": 400,
-      "at": [
-       "p",
        -0.5
       ],
-      "text": "\u00d7",
-      "s": 150,
-      "c": "sub",
-      "x": 990
-     },
-     {
-      "k": "num",
-      "y": 360,
-      "at": [
+      "dur": 1.2,
+      "sub": "at [[$135]] each",
+      "subAt": [
        "p",
        -0.4
-      ],
-      "to": 135,
-      "unit": "",
-      "s": 230,
-      "dur": 0.8,
-      "x": 1140
+      ]
      }
     ],
-    "seed": 206,
-    "fit": [
-     1.313,
-     134.0,
-     190.0,
-     826.0,
-     338.0
-    ]
+    "seed": 206
    },
    "start": 19.536,
    "dur": 7.28,
@@ -256,26 +162,17 @@
    ],
    "snd": [
     [
-     "tick",
-     19.566
+     "ui",
+     19.666
     ],
     [
      "roll",
-     20.726,
-     21.826
+     20.926,
+     22.126
     ],
     [
      "land",
-     21.826
-    ],
-    [
-     "roll",
-     23.896,
-     24.696
-    ],
-    [
-     "land",
-     24.696
+     22.126
     ]
    ]
   },
@@ -285,55 +182,32 @@
    "props": {
     "els": [
      {
-      "k": "t",
-      "y": 250,
-      "at": [
+      "k": "zphoto",
+      "src": "nasdaq_tower",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Nasdaq tower, Times Square (photographed 7 June 2019) \u00b7 Photo: NASA/Bill Ingalls",
+      "label": "SPCX",
+      "sub": "the ticker \u00b7 the exchange is Nasdaq",
+      "pos": "50% 97%",
+      "zoom": [
+       1.02,
+       1.08
+      ],
+      "ls": 110,
+      "lw": 700,
+      "labAt": [
        "s",
-       -0.2
+       -0.3
       ],
-      "text": "SPCX",
-      "s": 340,
-      "w": 700,
-      "f": "x",
-      "ls": 40,
-      "wipeIn": true,
-      "cx": true
-     },
-     {
-      "k": "logo",
-      "y": 700,
-      "name": "Nasdaq",
-      "h": 130,
-      "at": [
-       "nas",
-       -0.2
-      ],
-      "cx": true
+      "subAt": [
+       "ex",
+       -0.3
+      ]
      }
     ],
     "seed": 207,
-    "flat": true,
-    "bg": {
-     "src": "nasdaq_tower",
-     "ext": "jpg",
-     "cap": "The Nasdaq tower, Times Square (photographed 7 June 2019) \u00b7 Photo: NASA/Bill Ingalls",
-     "rect": [
-      1380,
-      0,
-      540,
-      1080
-     ],
-     "mask": "l",
-     "b": 0.9,
-     "pos": "50% 40%"
-    },
-    "fit": [
-     1.449,
-     -138.0,
-     -63.0,
-     944.0,
-     584.0
-    ]
+    "flat": true
    },
    "start": 26.816,
    "dur": 5.6,
@@ -345,16 +219,11 @@
     "L_p11_03": 0.0,
     "E_p11_03": 5.2
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_03"
    ],
-   "snd": [
-    [
-     "pop",
-     31.056
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "raise",
@@ -362,56 +231,42 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "star_ipo",
-      "y": 90,
-      "w": 1240,
-      "x": 170,
-      "hl": [],
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         750,
+         56,
+         358,
+         88
+        ],
+        "at": [
+         "amt",
+         0.3
+        ]
+       }
+      ],
       "cap": "Reuters, 12 June 2026",
+      "out": [
+       "more",
+       -0.95
+      ],
       "at": 0.2
      },
      {
-      "k": "split",
-      "y": 540,
-      "w": 1560,
-      "h": 130,
-      "of": 85.7,
+      "k": "znum",
+      "cap": "raised on the night: $75B \u00b7 the over-allotment, days later",
+      "text": "+$10.7[[B]]",
+      "s": 250,
       "at": [
-       "amt",
-       -0.4
-      ],
-      "parts": [
-       {
-        "label": "RAISED ON THE NIGHT",
-        "v": 75,
-        "at": [
-         "amt",
-         -0.2
-        ],
-        "dec": 0
-       },
-       {
-        "label": "THE OVER-ALLOTMENT, DAYS LATER",
-        "v": 10.7,
-        "at": [
-         "more",
-         -0.4
-        ],
-        "c": "green"
-       }
-      ],
-      "x": 170
+       "more",
+       -0.5
+      ]
      }
     ],
-    "seed": 208,
-    "fit": [
-     1.08,
-     16.0,
-     92.0,
-     944.0,
-     436.0
-    ]
+    "seed": 208
    },
    "start": 32.416,
    "dur": 6.58,
@@ -432,12 +287,12 @@
      32.416
     ],
     [
-     "whoosh1",
-     32.776
+     "mark",
+     33.276
     ],
     [
-     "whoosh1",
-     36.666
+     "ui",
+     36.566
     ]
    ]
   },
@@ -447,11 +302,9 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "bl_ipo",
-      "y": 230,
       "w": 1500,
-      "x": 170,
       "hl": [
        {
         "b": [
@@ -462,50 +315,32 @@
         ],
         "at": [
          "big",
-         0
+         -0.1
         ]
        }
       ],
       "cap": "Bloomberg, 11 June 2026",
-      "at": [
-       "big",
-       -0.5
-      ]
+      "out": [
+       "val",
+       -0.95
+      ],
+      "at": 0.2
      },
      {
-      "k": "num",
-      "y": 560,
-      "at": [
-       "val",
-       -0.6
-      ],
+      "k": "znum",
+      "cap": "the company is valued at about",
+      "pre": "$",
       "to": 1.75,
-      "unit": "T",
-      "s": 270,
       "dec": 2,
-      "dur": 1.1,
-      "x": 160
-     },
-     {
-      "k": "m",
-      "y": 870,
+      "unit": "T",
       "at": [
        "val",
-       0.3
+       -0.5
       ],
-      "text": "what the company was valued at, roughly",
-      "s": 24,
-      "x": 170
+      "dur": 1.1
      }
     ],
-    "seed": 209,
-    "fit": [
-     1.141,
-     52.0,
-     -36.0,
-     908.0,
-     564.0
-    ]
+    "seed": 209
    },
    "start": 38.996,
    "dur": 8.33,
@@ -523,20 +358,20 @@
    "snd": [
     [
      "paper",
-     39.316
+     38.996
     ],
     [
      "mark",
-     40.116
+     40.016
     ],
     [
      "roll",
-     43.746,
-     44.846
+     43.846,
+     44.946
     ],
     [
      "land",
-     44.846
+     44.946
     ]
    ]
   },
@@ -546,53 +381,20 @@
    "props": {
     "els": [
      {
-      "k": "ring",
-      "y": 240,
-      "share": 0.04,
-      "size": 600,
-      "value": "4%",
-      "label": "SOLD TO THE PUBLIC",
+      "k": "znum",
+      "cap": "all that money buys about",
+      "text": "4[[%]]",
+      "s": 300,
+      "capAt": 0.2,
       "at": [
        "four",
-       -0.8
+       -0.35
       ],
-      "x": 250
-     },
-     {
-      "k": "t",
-      "y": 400,
-      "at": [
-       "buys",
-       -0.3
-      ],
-      "text": "[[$75B]] bought",
-      "s": 110,
-      "w": 700,
-      "f": "c",
-      "x": 1000
-     },
-     {
-      "k": "t",
-      "y": 540,
-      "at": [
-       "four",
-       -0.2
-      ],
-      "text": "about [[4%]] of the company",
-      "s": 60,
-      "c": "sub",
-      "x": 1004
+      "sub": "of the company"
      }
     ],
     "seed": 210,
-    "src": "Arithmetic: $75B of about $1.75T.",
-    "fit": [
-     1.25,
-     4.0,
-     -17.0,
-     956.0,
-     538.0
-    ]
+    "src": "Arithmetic: $75B of about $1.75T."
    },
    "start": 47.326,
    "dur": 2.93,
@@ -608,8 +410,8 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     47.906
+     "ui",
+     48.356
     ]
    ]
   },
@@ -619,88 +421,46 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 80,
-      "s": 100,
-      "keys": [
-       [
-        [
-         "first",
-         -0.2
-        ],
-        "12 JUNE 2026"
-       ]
-      ],
-      "at": [
-       "first",
-       -0.2
-      ],
-      "x": 170
-     },
-     {
-      "k": "num",
-      "y": 300,
-      "at": [
-       "up",
-       -0.5
-      ],
+      "k": "znum",
+      "cap": "first day of trading, 12 June 2026",
+      "pre": "+",
       "to": 19,
       "unit": "%",
-      "s": 260,
-      "pre": "+",
+      "capAt": 0.2,
+      "at": [
+       "up",
+       -0.45
+      ],
       "dur": 0.8,
-      "uc": "green",
-      "x": 160
+      "out": [
+       "musk",
+       -0.5
+      ]
      },
      {
-      "k": "face",
-      "y": 110,
-      "size": 260,
+      "k": "zwho",
+      "photo": "p_musk_18",
+      "pos": "50% 20%",
       "name": "Elon Musk",
-      "role": "on paper",
+      "role": "on paper, the first person ever worth [[$1 trillion]]",
+      "note": "photographed in 2018",
+      "quote": "within two weeks, he isn\u2019t",
+      "qs": 44,
       "at": [
        "musk",
-       -0.2
+       -0.35
       ],
-      "x": 900,
-      "photo": "p_musk_18",
-      "pos": "50% 30%",
-      "note": "photo: 2018"
-     },
-     {
-      "k": "num",
-      "y": 120,
-      "at": [
+      "roleAt": [
        "tn",
-       -0.5
+       -0.6
       ],
-      "to": 1,
-      "unit": "T",
-      "s": 300,
-      "dur": 0.8,
-      "x": 1260
-     },
-     {
-      "k": "flag",
-      "y": 660,
-      "text": "24 JUNE: NO LONGER",
-      "c": "red",
-      "s": 50,
-      "at": [
+      "quoteAt": [
        "isnt",
-       -0.3
-      ],
-      "x": 900
+       -0.4
+      ]
      }
     ],
-    "seed": 211,
-    "fit": [
-     1.177,
-     80.0,
-     132.0,
-     880.0,
-     396.0
-    ]
+    "seed": 211
    },
    "start": 50.256,
    "dur": 11.27,
@@ -723,34 +483,17 @@
    ],
    "snd": [
     [
-     "tick",
-     50.286
-    ],
-    [
      "roll",
-     52.236,
-     53.036
+     52.286,
+     53.086
     ],
     [
      "land",
-     53.036
+     53.086
     ],
     [
      "pop",
-     54.306
-    ],
-    [
-     "roll",
-     56.826,
-     57.626
-    ],
-    [
-     "land",
-     57.626
-    ],
-    [
-     "ui",
-     59.976
+     54.156
     ]
    ]
   },
@@ -760,58 +503,49 @@
    "props": {
     "els": [
      {
-      "k": "tape",
-      "y": 230,
-      "w": 1380,
-      "h": 560,
-      "sym": "SPCX",
-      "lo": 100,
-      "hi": 230,
-      "base": 135,
-      "d": 5.4,
+      "k": "zline",
+      "w": 1260,
+      "ls": 76,
+      "ss": 29,
+      "cap": "SPCX share price",
       "at": 0.2,
-      "pts": [
-       [
-        0.0,
-        135,
-        "$135",
-        0,
-        "below"
-       ],
-       [
-        0.08,
-        160.6,
-        "day one: +19%",
-        0,
-        "above"
-       ],
-       [
-        0.55,
-        208,
-        "above $200",
-        0,
-        "above"
-       ],
-       [
-        0.9,
-        124,
-        "below $135",
-        0,
-        "below"
-       ]
-      ],
-      "x": 250
+      "items": [
+       {
+        "label": "$135",
+        "sub": "the offer price",
+        "at": 0.35
+       },
+       {
+        "label": "$160.60",
+        "sub": "day one: +19%",
+        "at": 0.8
+       },
+       {
+        "label": "above $200",
+        "sub": "over the summer",
+        "at": [
+         "two",
+         -0.3
+        ]
+       },
+       {
+        "label": "below $135",
+        "sub": "",
+        "at": [
+         "below",
+         -0.3
+        ],
+        "badAt": [
+         "below",
+         -0.3
+        ],
+        "bad": "by the autumn"
+       }
+      ]
      }
     ],
     "seed": 212,
-    "src": "The path between the marked points is schematic. Levels as reported, summer to autumn 2026.",
-    "fit": [
-     1.243,
-     24.0,
-     67.0,
-     936.0,
-     454.0
-    ]
+    "src": "Levels as reported, summer to autumn 2026."
    },
    "start": 61.526,
    "dur": 7.185,
@@ -829,8 +563,24 @@
    ],
    "snd": [
     [
-     "ui",
-     61.726
+     "tick",
+     61.876
+    ],
+    [
+     "tick",
+     62.326
+    ],
+    [
+     "tick",
+     63.306
+    ],
+    [
+     "tick",
+     65.806
+    ],
+    [
+     "thud",
+     65.806
     ]
    ]
   },
@@ -840,24 +590,22 @@
    "props": {
     "els": [
      {
-      "k": "classes",
-      "y": 220,
+      "k": "zwords",
+      "text": "What did the buyers actually buy?",
+      "s": 84,
       "at": [
+       "int",
+       -0.3
+      ],
+      "out": [
        "a",
-       -0.3
-      ],
-      "on": [
-       "b",
-       -0.3
-      ],
-      "x": 310
+       -0.75
+      ]
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_votes",
-      "y": 790,
-      "w": 1560,
-      "x": 180,
+      "w": 1700,
       "hl": [
        {
         "b": [
@@ -866,7 +614,10 @@
          253,
          31
         ],
-        "at": 7.2
+        "at": [
+         "one",
+         -0.2
+        ]
        },
        {
         "b": [
@@ -875,21 +626,20 @@
          257,
          31
         ],
-        "at": 8.6
+        "at": [
+         "ten",
+         -0.2
+        ]
        }
       ],
-      "cap": "SpaceX's prospectus (Form S-1)",
-      "at": 6.5
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "a",
+       -0.6
+      ]
      }
     ],
-    "seed": 213,
-    "fit": [
-     1.085,
-     -8.0,
-     -42.0,
-     968.0,
-     570.0
-    ]
+    "seed": 213
    },
    "start": 68.711,
    "dur": 12.84,
@@ -912,24 +662,16 @@
    ],
    "snd": [
     [
-     "pop",
-     74.931
-    ],
-    [
-     "pop",
-     78.531
-    ],
-    [
      "paper",
-     74.911
+     74.331
     ],
     [
      "mark",
-     75.911
+     76.571
     ],
     [
      "mark",
-     77.311
+     79.761
     ]
    ]
   },
@@ -939,42 +681,21 @@
    "props": {
     "els": [
      {
-      "k": "t",
-      "y": 240,
+      "k": "znum",
+      "cap": "before the offering, Musk controlled",
+      "to": 85.1,
+      "dec": 1,
+      "unit": "%",
+      "capAt": 0.2,
       "at": [
        "pct",
-       -0.4
+       -0.5
       ],
-      "text": "[[85.1%]] of the votes",
-      "s": 150,
-      "w": 700,
-      "f": "c",
-      "x": 300
-     },
-     {
-      "k": "votes",
-      "y": 520,
-      "w": 1300,
-      "h": 120,
-      "share": 0.851,
-      "labelA": "Elon Musk",
-      "labelB": "everyone else",
-      "at": [
-       "before",
-       0
-      ],
-      "x": 310
+      "dur": 0.9,
+      "sub": "of the votes"
      }
     ],
-    "seed": 214,
-    "src": "Voting power before the offering.",
-    "fit": [
-     1.29,
-     6.0,
-     45.0,
-     954.0,
-     476.0
-    ]
+    "seed": 214
    },
    "start": 81.551,
    "dur": 4.13,
@@ -990,8 +711,13 @@
    ],
    "snd": [
     [
-     "whoosh1",
-     81.881
+     "roll",
+     82.871,
+     83.771
+    ],
+    [
+     "land",
+     83.771
     ]
    ]
   },
@@ -1001,22 +727,9 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 110,
-      "name": "Nasdaq",
-      "h": 110,
-      "at": [
-       "lang",
-       -0.2
-      ],
-      "x": 170
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_control",
-      "y": 340,
-      "w": 1600,
-      "x": 170,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -1027,34 +740,15 @@
         ],
         "at": [
          "cc",
-         -0.3
+         -0.2
         ]
        }
       ],
-      "cap": "SpaceX's own prospectus",
+      "cap": "SpaceX's own prospectus, May 2026",
       "at": 0.2
-     },
-     {
-      "k": "flag",
-      "y": 780,
-      "text": "A CONTROLLED COMPANY",
-      "c": "amber",
-      "s": 50,
-      "at": [
-       "cc",
-       0.1
-      ],
-      "x": 170
      }
     ],
-    "seed": 215,
-    "fit": [
-     1.077,
-     -2.0,
-     64.0,
-     962.0,
-     464.0
-    ]
+    "seed": 215
    },
    "start": 85.681,
    "dur": 4.55,
@@ -1070,20 +764,12 @@
    ],
    "snd": [
     [
-     "pop",
-     85.711
-    ],
-    [
      "paper",
      85.681
     ],
     [
      "mark",
-     88.151
-    ],
-    [
-     "ui",
-     88.551
+     88.251
     ]
    ]
   },
@@ -1091,28 +777,7 @@
    "name": "texas",
    "comp": "t",
    "props": {
-    "els": [
-     {
-      "k": "shot",
-      "src": "s1_inc",
-      "y": 780,
-      "w": 1400,
-      "x": 260,
-      "hl": [
-       {
-        "b": [
-         1042,
-         58,
-         156,
-         37
-        ],
-        "at": 2.8
-       }
-      ],
-      "cap": "SpaceX's prospectus (Form S-1)",
-      "at": 1.8
-     }
-    ],
+    "els": [],
     "seed": 216,
     "map": {
      "keys": [
@@ -1208,14 +873,6 @@
     [
      "whoosh1",
      92.211
-    ],
-    [
-     "paper",
-     91.731
-    ],
-    [
-     "mark",
-     93.031
     ]
    ]
   },
@@ -1225,23 +882,9 @@
    "props": {
     "els": [
      {
-      "k": "face",
-      "y": 220,
-      "size": 320,
-      "name": "Elon Musk",
-      "role": "chief executive, chairman",
-      "at": 0,
-      "x": 170,
-      "photo": "p_musk_19",
-      "pos": "50% 30%",
-      "note": "photo: 2019"
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_remove",
-      "y": 300,
-      "w": 1200,
-      "x": 620,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -1252,7 +895,7 @@
         ],
         "at": [
          "rem",
-         -0.6
+         -0.2
         ]
        },
        {
@@ -1264,25 +907,15 @@
         ],
         "at": [
          "b",
-         -0.6
+         -0.2
         ]
        }
       ],
-      "cap": "SpaceX's own prospectus",
-      "at": [
-       "rules",
-       -0.3
-      ]
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.3
      }
     ],
-    "seed": 217,
-    "fit": [
-     1.0,
-     -27.0,
-     42.0,
-     1002.0,
-     486.0
-    ]
+    "seed": 217
    },
    "start": 95.661,
    "dur": 6.915,
@@ -1300,20 +933,16 @@
    ],
    "snd": [
     [
-     "pop",
+     "paper",
      95.661
     ],
     [
-     "paper",
-     95.401
+     "mark",
+     98.331
     ],
     [
      "mark",
-     97.931
-    ],
-    [
-     "mark",
-     99.971
+     100.371
     ]
    ]
   },
@@ -1323,45 +952,22 @@
    "props": {
     "els": [
      {
-      "k": "shot",
-      "src": "nyc_letter",
-      "y": 90,
-      "w": 1100,
-      "x": 170,
-      "hl": [],
-      "cap": "Letter to SpaceX from the New York State and City comptrollers and CalPERS, 13 May 2026",
+      "k": "zwords",
+      "top": "pension funds managing more than $1 trillion, in a letter to SpaceX, 13 May 2026",
+      "text": "\u201cessentially making him [[unfireable]] without his own consent.\u201d",
+      "s": 78,
+      "w": 1300,
       "at": [
-       "wrote",
-       -0.6
-      ]
-     },
-     {
-      "k": "comm",
-      "y": 470,
-      "w": 1600,
-      "s": 64,
-      "title": "FROM THE LETTER",
-      "lines": [
-       {
-        "who": "",
-        "text": "essentially making him unfireable without his own consent.",
-        "at": [
-         "unf",
-         -1.0
-        ]
-       }
+       "pen",
+       -0.2
       ],
-      "x": 170
+      "textAt": [
+       "unf",
+       -1.3
+      ]
      }
     ],
-    "seed": 218,
-    "fit": [
-     1.177,
-     56.0,
-     144.0,
-     904.0,
-     384.0
-    ]
+    "seed": 218
    },
    "start": 102.576,
    "dur": 10.9,
@@ -1379,16 +985,7 @@
    "lines": [
     "p11_16"
    ],
-   "snd": [
-    [
-     "paper",
-     105.146
-    ],
-    [
-     "msg",
-     109.746
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "osov",
@@ -1396,40 +993,17 @@
    "props": {
     "els": [
      {
-      "k": "zosov",
-      "y": 0,
-      "ask": [
-       "ask",
-       0
-      ],
-      "no": [
+      "k": "zwords",
+      "top": "what they asked for",
+      "text": "One share, one vote",
+      "s": 110,
+      "wt": 700,
+      "at": 0.2,
+      "by": "they did not get it",
+      "byAt": [
        "no",
-       0
-      ],
-      "sfx": [
-       [
-        "ui",
-        [
-         "ask",
-         0
-        ]
-       ],
-       [
-        "mark",
-        [
-         "no",
-         -0.25
-        ]
-       ],
-       [
-        "thud",
-        [
-         "no",
-         0.2
-        ]
-       ]
-      ],
-      "cx": true
+       -0.2
+      ]
      }
     ],
     "seed": 219
@@ -1446,20 +1020,7 @@
    "lines": [
     "p11_17"
    ],
-   "snd": [
-    [
-     "ui",
-     113.476
-    ],
-    [
-     "mark",
-     115.921
-    ],
-    [
-     "thud",
-     116.371
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "cii",
@@ -1467,27 +1028,9 @@
    "props": {
     "els": [
      {
-      "k": "logo",
-      "y": 120,
-      "name": "Council of Institutional Investors",
-      "h": 100,
-      "at": 0.2,
-      "x": 170
-     },
-     {
-      "k": "m",
-      "y": 260,
-      "at": 0.4,
-      "text": "a second letter, 9 June 2026",
-      "s": 24,
-      "x": 170
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "cii_single",
-      "y": 360,
-      "w": 1600,
-      "x": 170,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -1498,25 +1041,15 @@
         ],
         "at": [
          "single",
-         -0.8
+         -0.3
         ]
        }
       ],
-      "cap": "Council of Institutional Investors, letter to SpaceX",
-      "at": [
-       "council",
-       0.4
-      ]
+      "cap": "Council of Institutional Investors, letter to SpaceX, 9 June 2026",
+      "at": 0.3
      }
     ],
-    "seed": 220,
-    "fit": [
-     1.0,
-     -2.0,
-     162.0,
-     962.0,
-     366.0
-    ]
+    "seed": 220
    },
    "start": 117.591,
    "dur": 7.883,
@@ -1533,16 +1066,12 @@
    ],
    "snd": [
     [
-     "pop",
-     117.791
-    ],
-    [
      "paper",
-     118.061
+     117.591
     ],
     [
      "mark",
-     122.311
+     122.811
     ]
    ]
   },
@@ -1552,53 +1081,23 @@
    "props": {
     "els": [
      {
-      "k": "num",
-      "y": 100,
+      "k": "znum",
+      "cap": "his salary, a year",
+      "pre": "$",
+      "to": 54080,
+      "s": 270,
+      "capAt": [
+       "pay",
+       -0.2
+      ],
       "at": [
        "sal",
-       -0.7
+       -0.4
       ],
-      "to": 54080,
-      "unit": "",
-      "s": 260,
-      "dur": 1.1,
-      "x": 170
-     },
-     {
-      "k": "shot",
-      "src": "s1_salary",
-      "y": 580,
-      "w": 1600,
-      "x": 170,
-      "hl": [
-       {
-        "b": [
-         333,
-         26,
-         246,
-         37
-        ],
-        "at": [
-         "sal",
-         0
-        ]
-       }
-      ],
-      "cap": "SpaceX's own prospectus",
-      "at": [
-       "pay",
-       0.3
-      ]
+      "dur": 1.1
      }
     ],
-    "seed": 221,
-    "fit": [
-     1.075,
-     0.0,
-     102.0,
-     960.0,
-     426.0
-    ]
+    "seed": 221
    },
    "start": 125.474,
    "dur": 5.819,
@@ -1615,20 +1114,12 @@
    "snd": [
     [
      "roll",
-     127.374,
-     128.474
+     127.674,
+     128.774
     ],
     [
      "land",
-     128.474
-    ],
-    [
-     "paper",
-     126.224
-    ],
-    [
-     "mark",
-     128.074
+     128.774
     ]
    ]
   },
@@ -1638,67 +1129,53 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 70,
-      "s": 90,
-      "keys": [
-       [
-        [
-         "jan",
-         -0.2
-        ],
-        "JANUARY 2026"
-       ]
-      ],
+      "k": "zdate",
+      "text": "January [[2026]]",
+      "sub": "the board grants him one billion shares, to be earned in stages",
       "at": [
        "jan",
-       -0.2
+       -0.1
       ],
-      "x": 170
-     },
-     {
-      "k": "t",
-      "y": 70,
-      "at": [
+      "subAt": [
        "bn",
-       -0.3
-      ],
-      "text": "[[1 billion]] shares",
-      "s": 130,
-      "w": 700,
-      "f": "c",
-      "x": 900
-     },
-     {
-      "k": "ladder",
-      "y": 330,
-      "w": 1420,
-      "h": 480,
-      "n": 15,
-      "first": "$500B",
-      "last": "$7.5T",
-      "at": [
-       "stages",
        -0.4
       ],
-      "d": 6.5,
-      "lock": "AND ONE MORE CONDITION",
-      "lockAt": [
-       "seven",
-       1.2
+      "out": [
+       "first",
+       -0.5
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 900,
+      "ls": 120,
+      "ss": 30,
+      "cap": "what SpaceX has to be worth",
+      "at": [
+       "first",
+       -0.35
       ],
-      "x": 250
+      "items": [
+       {
+        "label": "$500B",
+        "sub": "for the first stage",
+        "at": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "label": "$7.5T",
+        "sub": "for the last of fifteen",
+        "at": [
+         "seven",
+         -0.3
+        ]
+       }
+      ]
      }
     ],
-    "seed": 222,
-    "src": "Market-value milestones for the award.",
-    "fit": [
-     1.086,
-     34.0,
-     29.0,
-     926.0,
-     492.0
-    ]
+    "seed": 222
    },
    "start": 131.293,
    "dur": 14.3,
@@ -1722,18 +1199,16 @@
    ],
    "snd": [
     [
+     "ui",
+     131.463
+    ],
+    [
      "tick",
-     131.363
+     139.503
     ],
     [
-     "ticks",
-     136.393,
-     15,
-     0.433
-    ],
-    [
-     "lock",
-     144.403
+     "tick",
+     142.903
     ]
    ]
   },
@@ -1743,32 +1218,10 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 150,
-      "at": 0.2,
-      "text": "Form S-1, executive compensation",
-      "s": 26,
-      "x": 170
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_mars",
-      "y": 230,
-      "w": 1600,
-      "x": 170,
+      "w": 1620,
       "hl": [
-       {
-        "b": [
-         600,
-         18,
-         480,
-         30
-        ],
-        "at": [
-         "sec",
-         -0.2
-        ]
-       },
        {
         "b": [
          659,
@@ -1778,7 +1231,7 @@
         ],
         "at": [
          "col",
-         -0.3
+         -0.2
         ]
        },
        {
@@ -1790,40 +1243,16 @@
         ],
         "at": [
          "col",
-         -0.02
+         0.08
         ]
        }
       ],
-      "crop": 300,
-      "cap": "SpaceX's own prospectus",
-      "at": [
-       "second",
-       0.3
-      ]
+      "crop": 182,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.4
      }
     ],
-    "seed": 223,
-    "bg": {
-     "src": "mars_pano",
-     "ext": "jpg",
-     "cap": "Jezero crater, Mars, seen by the Perseverance rover, February 2021 \u00b7 Photo: NASA/JPL-Caltech/MSSS/ASU",
-     "rect": [
-      0,
-      571,
-      1920,
-      509
-     ],
-     "mask": "t",
-     "b": 0.8,
-     "capL": true
-    },
-    "fit": [
-     1.0,
-     -16.0,
-     68.8,
-     976.0,
-     372.0
-    ]
+    "seed": 223
    },
    "start": 145.593,
    "dur": 11.36,
@@ -1845,19 +1274,15 @@
    "snd": [
     [
      "paper",
-     146.263
+     145.693
     ],
     [
      "mark",
-     149.013
+     151.183
     ],
     [
      "mark",
-     151.083
-    ],
-    [
-     "mark",
-     151.363
+     151.463
     ]
    ]
   },
@@ -1867,11 +1292,22 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zphoto",
+      "src": "rosa",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Solar arrays in orbit: the Space Station's, March 2026 \u00b7 Photo: NASA",
+      "b": 0.62,
+      "vig": 0.7,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     },
+     {
+      "k": "zshot",
       "src": "s1_tw",
-      "y": 320,
-      "w": 1060,
-      "x": 780,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -1894,44 +1330,17 @@
         ],
         "at": [
          "tw",
-         -0.5
+         -0.2
         ]
        }
       ],
-      "cap": "SpaceX's own prospectus",
-      "at": [
-       "second",
-       0.3
-      ]
-     },
-     {
-      "k": "t",
-      "y": 640,
-      "at": [
-       "tw",
-       -0.2
-      ],
-      "text": "[[100 terawatts]] a year",
-      "s": 84,
-      "w": 700,
-      "f": "c",
-      "x": 786
-     },
-     {
-      "k": "photo",
-      "src": "rosa",
-      "y": 250,
-      "w": 660,
-      "h": 440,
-      "x": 70,
-      "credit": "Photo: NASA",
-      "ext": "jpg",
-      "cap": "Solar arrays in orbit: the Space Station's, March 2026",
-      "capS": 22,
-      "at": 0
+      "veil": 0.5,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.5
      }
     ],
-    "seed": 224
+    "seed": 224,
+    "flat": true
    },
    "start": 156.953,
    "dur": 7.94,
@@ -1943,18 +1352,14 @@
     "L_p11_24": 0.0,
     "E_p11_24": 7.44
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_24"
    ],
    "snd": [
     [
-     "ui",
-     156.953
-    ],
-    [
      "paper",
-     157.073
+     157.153
     ],
     [
      "mark",
@@ -1962,11 +1367,7 @@
     ],
     [
      "mark",
-     161.383
-    ],
-    [
-     "paper",
-     156.953
+     161.683
     ]
    ]
   },
@@ -1976,35 +1377,22 @@
    "props": {
     "els": [
      {
-      "k": "num",
-      "y": 90,
-      "at": 0.2,
+      "k": "znum",
+      "cap": "what is it for?",
+      "pre": "$",
       "to": 75,
       "unit": "B",
-      "s": 240,
+      "at": 0.3,
       "dur": 0.8,
-      "x": 170
+      "out": [
+       "says",
+       -0.45
+      ]
      },
      {
-      "k": "t",
-      "y": 150,
-      "at": [
-       "what",
-       0.6
-      ],
-      "text": "for [[what]]?",
-      "s": 130,
-      "w": 700,
-      "f": "c",
-      "c": "sub",
-      "x": 900
-     },
-     {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_use",
-      "y": 540,
-      "w": 1600,
-      "x": 170,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -2015,7 +1403,7 @@
         ],
         "at": [
          "grow",
-         -0.3
+         -0.2
         ]
        },
        {
@@ -2027,7 +1415,7 @@
         ],
         "at": [
          "ai",
-         -0.6
+         -0.2
         ]
        },
        {
@@ -2039,25 +1427,18 @@
         ],
         "at": [
          "ai",
-         -0.1
+         0.2
         ]
        }
       ],
-      "cap": "SpaceX's own prospectus",
+      "cap": "SpaceX's own prospectus, May 2026",
       "at": [
        "says",
        -0.3
       ]
      }
     ],
-    "seed": 225,
-    "fit": [
-     1.0,
-     -20.0,
-     104.0,
-     980.0,
-     424.0
-    ]
+    "seed": 225
    },
    "start": 164.893,
    "dur": 9.06,
@@ -2076,12 +1457,12 @@
    "snd": [
     [
      "roll",
-     165.093,
-     165.893
+     165.193,
+     165.993
     ],
     [
      "land",
-     165.893
+     165.993
     ],
     [
      "paper",
@@ -2089,15 +1470,15 @@
     ],
     [
      "mark",
-     168.983
+     169.083
     ],
     [
      "mark",
-     171.133
+     171.533
     ],
     [
      "mark",
-     171.633
+     171.933
     ]
    ]
   },
@@ -2107,37 +1488,30 @@
    "props": {
     "els": [
      {
-      "k": "zpiles",
-      "y": 0,
-      "cash": [
-       "cash",
-       0
-      ],
-      "debt": [
-       "debt",
-       0
-      ],
-      "sfx": [
-       [
-        "ticks",
-        [
+      "k": "zline",
+      "w": 860,
+      "ls": 130,
+      "ss": 32,
+      "cap": "SpaceX, September 2026",
+      "at": 0.2,
+      "items": [
+       {
+        "label": "$51B",
+        "sub": "in cash",
+        "at": [
          "cash",
-         -0.6
-        ],
-        14,
-        0.085
-       ],
-       [
-        "ticks",
-        [
+         -0.3
+        ]
+       },
+       {
+        "label": "$39B",
+        "sub": "in debt",
+        "at": [
          "debt",
-         -0.6
-        ],
-        12,
-        0.1
-       ]
-      ],
-      "cx": true
+         -0.3
+        ]
+       }
+      ]
      }
     ],
     "seed": 226
@@ -2157,16 +1531,12 @@
    ],
    "snd": [
     [
-     "ticks",
-     175.363,
-     14,
-     0.085
+     "tick",
+     175.663
     ],
     [
-     "ticks",
-     178.203,
-     12,
-     0.1
+     "tick",
+     178.503
     ]
    ]
   },
@@ -2176,19 +1546,22 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 250,
-      "at": 0.2,
-      "text": "one sentence in the risk factors",
-      "s": 26,
-      "x": 170
+      "k": "zphoto",
+      "src": "sx_ss_a",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "vig": 0.4
      },
      {
-      "k": "shot",
+      "k": "zshot",
       "src": "s1_reuse",
-      "y": 330,
-      "w": 1320,
-      "x": 170,
+      "w": 1640,
       "hl": [
        {
         "b": [
@@ -2199,7 +1572,7 @@
         ],
         "at": [
          "ai",
-         -0.2
+         -0.1
         ]
        },
        {
@@ -2211,52 +1584,20 @@
         ],
         "at": [
          "need",
-         -0.3
+         -0.2
         ]
        }
       ],
-      "cap": "SpaceX's own prospectus",
+      "veil": 0.62,
+      "cap": "SpaceX's own prospectus, May 2026",
       "at": [
-       "leans",
-       -0.2
+       "ai",
+       -0.8
       ]
-     },
-     {
-      "k": "flag",
-      "y": 640,
-      "text": "BOTH HALVES MUST COME BACK",
-      "c": "amber",
-      "s": 44,
-      "at": [
-       "need",
-       0.6
-      ],
-      "x": 170
      }
     ],
     "seed": 227,
-    "bg": {
-     "src": "sx_ss_a",
-     "dir": "shots",
-     "ext": "png",
-     "cap": "spacex.com/vehicles/starship \u00b7 20 November 2026",
-     "rect": [
-      1500,
-      0,
-      420,
-      1080
-     ],
-     "mask": "l",
-     "b": 0.92,
-     "pos": "62% 50%"
-    },
-    "fit": [
-     1.134,
-     26.0,
-     55.0,
-     822.0,
-     466.0
-    ]
+    "flat": true
    },
    "start": 181.203,
    "dur": 10.14,
@@ -2268,26 +1609,22 @@
     "L_p11_27": 0.0,
     "E_p11_27": 9.54
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_27"
    ],
    "snd": [
     [
      "paper",
-     181.403
+     183.833
     ],
     [
      "mark",
-     184.733
+     184.833
     ],
     [
      "mark",
-     186.873
-    ],
-    [
-     "ui",
-     187.773
+     186.973
     ]
    ]
   },
@@ -2297,69 +1634,39 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 90,
-      "s": 130,
-      "label": "Starship, flight 15",
-      "keys": [
-       [
-        [
-         "nov",
-         -0.3
-        ],
-        "13 NOVEMBER 2026"
-       ]
+      "k": "zphoto",
+      "src": "sx_f15",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
       ],
+      "pos": "50% 0%",
+      "org": "52% 36%",
+      "vig": 0.4
+     },
+     {
+      "k": "zwords",
+      "veil": 0.88,
+      "top": "Elon Musk, public post",
+      "text": "\u201cThe epic day has arrived, thanks to the incredibly talented team at SpaceX.\u201d",
+      "s": 66,
+      "w": 1300,
       "at": [
-       "nov",
+       "post",
        -0.3
       ],
-      "x": 170
-     },
-     {
-      "k": "posts",
-      "y": 470,
-      "w": 1160,
-      "s": 48,
-      "note": "TEXT OF A PUBLIC POST",
-      "items": [
-       {
-        "who": "Elon Musk",
-        "when": "LAUNCH DAY",
-        "text": "\u201cThe epic day has arrived, thanks to the incredibly talented team at SpaceX.\u201d",
-        "at": [
-         "epic",
-         -0.6
-        ],
-        "rows": 2
-       }
-      ],
-      "x": 170
-     },
-     {
-      "k": "shot",
-      "src": "sx_f15",
-      "y": 40,
-      "w": 660,
-      "x": 1160,
-      "hl": [],
-      "cap": "spacex.com \u00b7 20 November 2026",
-      "at": 1.0
-     },
-     {
-      "k": "shot",
-      "src": "un_catch",
-      "y": 745,
-      "w": 700,
-      "x": 170,
-      "hl": [],
-      "top": 1235,
-      "crop": 400,
-      "cap": "spacex.com/updates, 7 November 2026",
-      "at": 3.6
+      "textAt": [
+       "epic",
+       -0.6
+      ]
      }
     ],
-    "seed": 228
+    "seed": 228,
+    "flat": true
    },
    "start": 191.343,
    "dur": 8.51,
@@ -2374,29 +1681,12 @@
     "L_p11_29": 3.04,
     "E_p11_29": 8.01
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_28",
     "p11_29"
    ],
-   "snd": [
-    [
-     "tick",
-     191.983
-    ],
-    [
-     "msg",
-     197.063
-    ],
-    [
-     "paper",
-     192.043
-    ],
-    [
-     "paper",
-     194.643
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "home",
@@ -2404,180 +1694,50 @@
    "props": {
     "els": [
      {
-      "k": "webcast",
-      "y": 640,
-      "name": "STARSHIP \u00b7 FLIGHT 15",
-      "note": "illustration \u00b7 speed and height approximate",
-      "c0": 0,
-      "cend": 81180,
-      "smax": 28000,
-      "amax": 200,
-      "ev": [
-       {
-        "u": 0,
-        "label": "Liftoff"
-       },
-       {
-        "u": 0.2,
-        "label": "Orbit"
-       },
-       {
-        "u": 0.42,
-        "label": "26 satellites out"
-       },
-       {
-        "u": 0.72,
-        "label": "14 orbits"
-       },
-       {
-        "u": 1,
-        "label": "Catch"
-       }
+      "k": "zphoto",
+      "src": "limb_rays",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Sunrise on the Earth's limb, from the Space Station, April 2019 \u00b7 Photo: NASA",
+      "label": "Flight 15",
+      "sub": "orbit \u00b7 26 satellites released \u00b7 about 14 laps of the Earth",
+      "zoom": [
+       1.03,
+       1.1
       ],
-      "head": [
-       [
-        0.3,
-        0
-       ],
-       [
-        [
-         "orbit",
-         0.2
-        ],
-        0.2
-       ],
-       [
-        [
-         "sats",
-         0.3
-        ],
-        0.42
-       ],
-       [
-        [
-         "laps",
-         0.6
-        ],
-        0.72
-       ],
-       [
-        [
-         "home",
-         0.8
-        ],
-        1
-       ]
+      "labAt": 0.3,
+      "subAt": [
+       "orbit",
+       0.2
       ],
-      "speed": [
-       [
-        0.3,
-        0
-       ],
-       [
-        [
-         "orbit",
-         0.2
-        ],
-        27000
-       ],
-       [
-        [
-         "laps",
-         0.6
-        ],
-        27000
-       ],
-       [
-        [
-         "home",
-         0.8
-        ],
-        0
-       ]
-      ],
-      "alt": [
-       [
-        0.3,
-        0
-       ],
-       [
-        [
-         "orbit",
-         0.2
-        ],
-        150
-       ],
-       [
-        [
-         "laps",
-         0.6
-        ],
-        150
-       ],
-       [
-        [
-         "home",
-         0.8
-        ],
-        0
-       ]
-      ],
-      "x": 80
+      "out": [
+       "home",
+       -0.3
+      ]
      },
      {
-      "k": "catch",
-      "y": 40,
-      "h": 560,
-      "vh": 250,
-      "veh": "ship",
+      "k": "zphoto",
+      "src": "sxs_arms",
+      "ext": "jpg",
       "at": [
        "home",
-       -0.6
+       -0.5
       ],
-      "arms": [
+      "credit": "A Starship held in the launch tower's arms at Starbase \u00b7 Image: SpaceX (spacex.com, 7 Nov 2026)",
+      "label": "Home to the tower",
+      "org": "52% 44%",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "labAt": [
        "home",
-       0.9
-      ],
-      "land": 1.4,
-      "label": "CAUGHT",
-      "x": 1240
-     },
-     {
-      "k": "t",
-      "y": 170,
-      "at": [
-       "laps",
-       -0.2
-      ],
-      "text": "up for [[22 hours]]",
-      "s": 110,
-      "w": 700,
-      "f": "c",
-      "x": 170
+       0
+      ]
      }
     ],
     "seed": 229,
-    "flat": true,
-    "bg": {
-     "src": "limb_rays",
-     "ext": "jpg",
-     "cap": "Sunrise on the Earth's limb, from the Space Station, April 2019 \u00b7 Photo: NASA",
-     "rect": [
-      0,
-      560,
-      1920,
-      520
-     ],
-     "mask": "t",
-     "b": 1.0,
-     "pos": "50% 52%",
-     "zoom": [
-      1.0,
-      1.0
-     ],
-     "capL": true,
-     "capY": 1010
-    }
+    "flat": true
    },
    "start": 199.853,
    "dur": 7.92,
@@ -2593,16 +1753,7 @@
    "lines": [
     "p11_30"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     205.173
-    ],
-    [
-     "lock",
-     206.673
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "booster",
@@ -2610,125 +1761,29 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 120,
-      "at": 0.2,
-      "text": "the booster, same flight",
-      "s": 26,
-      "x": 170
-     },
-     {
-      "k": "profile",
-      "y": 200,
-      "w": 1420,
-      "h": 640,
-      "pts": [
-       [
-        0.08,
-        0.0
-       ],
-       [
-        0.1,
-        0.3
-       ],
-       [
-        0.18,
-        0.6
-       ],
-       [
-        0.3,
-        0.82
-       ],
-       [
-        0.42,
-        0.9
-       ]
+      "k": "zphoto",
+      "src": "gulf_glint",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Gulf of Mexico, from the Space Station, January 2019 \u00b7 Photo: NASA",
+      "label": "The booster",
+      "sub": "its computers abort the landing and send it out to sea, where it explodes",
+      "zoom": [
+       1.03,
+       1.12
       ],
-      "go": [
-       0.2,
-       1.6
+      "labAt": [
+       "not",
+       0.2
       ],
-      "veh": "booster",
-      "vh": 120,
-      "ev": [
-       {
-        "u": 0,
-        "at": 0.3,
-        "label": "The tower",
-        "side": "below"
-       },
-       {
-        "u": 1,
-        "at": 1.6,
-        "label": "Turns back",
-        "side": "left",
-        "dy": -50
-       }
-      ],
-      "back": {
-       "pts": [
-        [
-         0.42,
-         0.9
-        ],
-        [
-         0.7,
-         0.7
-        ],
-        [
-         0.74,
-         0.12
-        ]
-       ],
-       "at": [
-        "abort",
-        -0.2
-       ],
-       "d": 2.4,
-       "c": "#ff5b4d"
-      },
-      "x": 250
-     },
-     {
-      "k": "flag",
-      "y": 620,
-      "text": "LOST OFFSHORE",
-      "c": "red",
-      "s": 50,
-      "at": [
-       "exp",
-       -0.1
-      ],
-      "x": 1290
-     },
-     {
-      "k": "t",
-      "y": 210,
-      "at": [
+      "subAt": [
        "abort",
-       -0.2
-      ],
-      "text": "the computers [[abort]] the catch",
-      "s": 58,
-      "c": "sub",
-      "x": 900
+       -0.3
+      ]
      }
     ],
     "seed": 230,
-    "src": "Diagram, not to scale.",
-    "bg": {
-     "src": "gulf_glint",
-     "ext": "jpg",
-     "cap": "The Gulf of Mexico, from the Space Station, January 2019 \u00b7 Photo: NASA",
-     "b": 0.46
-    },
-    "fit": [
-     1.127,
-     18.0,
-     15.0,
-     942.0,
-     506.0
-    ]
+    "flat": true
    },
    "start": 207.773,
    "dur": 7.54,
@@ -2740,28 +1795,11 @@
     "L_p11_31": 0.0,
     "E_p11_31": 7.04
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_31"
    ],
-   "snd": [
-    [
-     "whoosh1",
-     207.973
-    ],
-    [
-     "ui",
-     208.073
-    ],
-    [
-     "ui",
-     209.373
-    ],
-    [
-     "ui",
-     213.693
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "both11",
@@ -2769,56 +1807,34 @@
    "props": {
     "els": [
      {
-      "k": "strikes",
-      "y": 260,
-      "size": 250,
-      "gap": 150,
+      "k": "zlist",
+      "title": "Starship: caught by the tower",
+      "w": 1000,
+      "s": 50,
+      "at": 0.2,
       "items": [
        {
-        "label": "BOOSTER",
-        "sub": "FLIGHT 5 \u00b7 2024",
-        "at": 0.3,
-        "ok": true
+        "text": "The booster",
+        "note": "flight 5, 2024",
+        "at": 0.4
        },
        {
-        "label": "SHIP",
-        "sub": "FLIGHT 15 \u00b7 2026",
-        "at": [
-         "both",
-         0.4
-        ],
-        "ok": true
+        "text": "The ship",
+        "note": "flight 15, 2026",
+        "at": 0.8
        },
        {
-        "label": "BOTH AT ONCE",
-        "sub": "NOT YET",
+        "text": "Both on the same flight",
+        "note": "not yet",
         "at": [
          "never",
-         -0.2
+         -0.3
         ]
        }
-      ],
-      "x": 250
-     },
-     {
-      "k": "shot",
-      "src": "sx_ss_b_stack",
-      "y": 230,
-      "w": 480,
-      "x": 1370,
-      "hl": [],
-      "cap": "spacex.com/vehicles/starship \u00b7 20 November 2026",
-      "at": 0.3
+      ]
      }
     ],
-    "seed": 231,
-    "fit": [
-     1.083,
-     -93.0,
-     98.0,
-     1068.0,
-     430.0
-    ]
+    "seed": 231
    },
    "start": 215.313,
    "dur": 5.23,
@@ -2834,20 +1850,16 @@
    ],
    "snd": [
     [
-     "land",
-     215.613
-    ],
-    [
-     "land",
-     215.953
+     "tick",
+     215.713
     ],
     [
      "tick",
-     218.413
+     216.113
     ],
     [
-     "paper",
-     215.313
+     "tick",
+     218.313
     ]
    ]
   },
@@ -2857,128 +1869,36 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 100,
-      "s": 150,
-      "keys": [
-       [
-        [
-         "y8",
-         -0.2
-        ],
-        "2008"
-       ]
+      "k": "zdate",
+      "text": "2008",
+      "s": 220,
+      "sub": "the question: can SpaceX survive one more launch?",
+      "at": 0.15,
+      "subAt": [
+       "one",
+       -1.6
       ],
-      "at": [
-       "y8",
-       -0.2
-      ],
-      "c": "dim",
-      "x": 170
+      "out": [
+       "y26",
+       -0.45
+      ]
      },
      {
-      "k": "strikes",
-      "y": 380,
-      "size": 120,
-      "gap": 28,
-      "items": [
-       {
-        "label": "1",
-        "at": [
-         "y8",
-         0.3
-        ],
-        "ok": false
-       },
-       {
-        "label": "2",
-        "at": [
-         "y8",
-         0.45
-        ],
-        "ok": false
-       },
-       {
-        "label": "3",
-        "at": [
-         "y8",
-         0.6
-        ],
-        "ok": false
-       },
-       {
-        "label": "4",
-        "at": [
-         "one",
-         -0.2
-        ]
-       }
-      ],
-      "x": 176
-     },
-     {
-      "k": "clock",
-      "y": 100,
-      "s": 150,
-      "keys": [
-       [
-        [
-         "y26",
-         -0.2
-        ],
-        "2026"
-       ]
-      ],
+      "k": "zdate",
+      "text": "2026",
+      "s": 220,
+      "sub": "should one company, and one man, control this much of the way off the planet?",
       "at": [
        "y26",
-       -0.2
-      ],
-      "x": 980
-     },
-     {
-      "k": "blocks",
-      "y": 380,
-      "n": 81,
-      "of": 100,
-      "cols": 20,
-      "size": 30,
-      "gap": 8,
-      "at": [
-       "co",
        -0.3
       ],
-      "fillAt": [
+      "subAt": [
        "co",
-       0
-      ],
-      "d": 1.2,
-      "labelA": "SpaceX: share of mass to orbit",
-      "labelB": "",
-      "x": 986
-     },
-     {
-      "k": "votes",
-      "y": 720,
-      "w": 760,
-      "h": 60,
-      "share": 0.851,
-      "labelA": "one man: share of the votes before the IPO",
-      "labelB": "",
-      "at": [
-       "man",
-       -0.2
-      ],
-      "x": 986
+       -0.4
+      ]
      }
     ],
-    "seed": 232,
-    "fit": [
-     1.075,
-     8.0,
-     54.0,
-     952.0,
-     474.0
-    ]
+    "seed": 232
    },
    "start": 220.543,
    "dur": 13.13,
@@ -3001,38 +1921,12 @@
    ],
    "snd": [
     [
-     "tick",
-     220.373
+     "ui",
+     220.693
     ],
     [
-     "thud",
-     220.873
-    ],
-    [
-     "thud",
-     221.023
-    ],
-    [
-     "thud",
-     221.173
-    ],
-    [
-     "tick",
-     224.103
-    ],
-    [
-     "tick",
-     225.723
-    ],
-    [
-     "ticks",
-     228.163,
-     10,
-     0.12
-    ],
-    [
-     "whoosh1",
-     229.563
+     "ui",
+     225.623
     ]
    ]
   },
@@ -3042,11 +1936,22 @@
    "props": {
     "els": [
      {
-      "k": "shot",
+      "k": "zphoto",
+      "src": "sx_mars_b",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "vig": 0.4
+     },
+     {
+      "k": "zshot",
       "src": "s1_mars",
-      "y": 90,
-      "w": 1080,
-      "x": 170,
+      "w": 1620,
       "hl": [
        {
         "b": [
@@ -3056,7 +1961,7 @@
          30
         ],
         "at": [
-         "fil",
+         "mil",
          -0.2
         ]
        },
@@ -3068,65 +1973,22 @@
          30
         ],
         "at": [
-         "fil",
+         "mil",
          0.08
         ]
        }
       ],
-      "top": 52,
-      "crop": 96,
-      "cap": "SpaceX's own prospectus",
+      "crop": 182,
+      "veil": 0.6,
+      "cap": "SpaceX's own prospectus, May 2026",
       "at": [
-       "his",
-       -0.2
+       "fil",
+       -0.4
       ]
-     },
-     {
-      "k": "t",
-      "y": 430,
-      "at": [
-       "mil",
-       -0.2
-      ],
-      "text": "[[1,000,000]] people",
-      "s": 170,
-      "w": 700,
-      "f": "c",
-      "x": 166
-     },
-     {
-      "k": "t",
-      "y": 640,
-      "at": [
-       "mars",
-       -0.2
-      ],
-      "text": "on Mars",
-      "s": 120,
-      "w": 700,
-      "f": "c",
-      "c": "flame",
-      "x": 170
-     },
-     {
-      "k": "shot",
-      "src": "sx_mars_b",
-      "y": 250,
-      "w": 660,
-      "x": 1200,
-      "hl": [],
-      "cap": "spacex.com \u00b7 the Mars page",
-      "at": 4.5
      }
     ],
     "seed": 233,
-    "fit": [
-     1.0,
-     -33.0,
-     110.0,
-     1002.0,
-     418.0
-    ]
+    "flat": true
    },
    "start": 233.673,
    "dur": 9.8,
@@ -3141,7 +2003,7 @@
     "L_p11_36": 4.89,
     "E_p11_36": 7.6
    },
-   "enter": "cut",
+   "enter": "fade",
    "lines": [
     "p11_35",
     "p11_36"
@@ -3149,23 +2011,15 @@
    "snd": [
     [
      "paper",
-     235.113
+     236.783
     ],
     [
      "mark",
-     237.283
+     238.393
     ],
     [
      "mark",
-     237.563
-    ],
-    [
-     "paper",
-     237.943
-    ],
-    [
-     "paper",
-     237.873
+     238.673
     ]
    ]
   },
@@ -3186,51 +2040,40 @@
    "props": {
     "els": [
      {
-      "k": "title",
-      "y": 250,
-      "w": 900,
-      "at": 0.2,
+      "k": "t",
+      "y": 360,
+      "at": 0.4,
+      "text": "Tycoon Media",
+      "s": 120,
+      "w": 700,
       "cx": true
      },
      {
       "k": "t",
-      "y": 610,
+      "y": 540,
+      "at": [
+       "sub",
+       -0.2
+      ],
+      "text": "subscribe for the next one",
+      "s": 50,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 620,
       "at": [
        "next",
        -1.0
       ],
-      "text": "which company?",
-      "s": 96,
-      "w": 700,
-      "f": "c",
-      "cx": true
-     },
-     {
-      "k": "m",
-      "y": 120,
-      "at": 0.5,
-      "text": "TYCOON MEDIA",
-      "s": 34,
-      "c": "text",
-      "cx": true
-     },
-     {
-      "k": "flag",
-      "y": 790,
-      "text": "SUBSCRIBE TO TYCOON MEDIA",
-      "c": "blue",
-      "s": 40,
-      "at": [
-       "sub",
-       -0.1
-      ],
+      "text": "which company should it be?",
+      "s": 50,
+      "c": "sub",
       "cx": true
      }
     ],
     "seed": 234,
-    "limb": {
-     "y": 930
-    },
     "flat": true
    },
    "start": 244.573,
@@ -3245,16 +2088,7 @@
    "lines": [
     "out1"
    ],
-   "snd": [
-    [
-     "swell",
-     244.573
-    ],
-    [
-     "ui",
-     246.473
-    ]
-   ]
+   "snd": []
   }
  ],
  "lines": [
