@@ -7,7 +7,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | File | Video | Length |
 |---|---|---|
 | `1080p/Claude-Code-Tutorial_1080p.mp4` | The Ultimate Claude Code Tutorial | 17:05 |
-| `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (redone look) | 10:41 |
+| `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 |
 | `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (redone look) | 13:53 |
 
 ## 1440p (upload these)
@@ -15,12 +15,19 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | File | Video | Length | How it was made |
 |---|---|---|---|
 | `Claude-Code-Tutorial_MASTER_1440p.mp4` | The Ultimate Claude Code Tutorial | 17:05 | re-filmed from the source pages at 2560x1440 |
-| `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (redone look) | 10:41 | upscaled from the 1080p final (lanczos) |
+| `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 | upscaled from the 1080p final (lanczos) |
 | `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (redone look) | 13:53 | upscaled from the 1080p final (lanczos) |
 
 The `1080p/` folder holds the 1080p finals of the same three videos.
 
 ## Changes
+
+- 21 Nov 2026, morning: How to Build Your First App With AI replaced (1440p and 1080p), same file names. New look throughout, and the habit app itself was redesigned. Narration, music and timing are unchanged (still 19,240 frames, 10:41).
+  - Claude's window is now an animation of the real app (light window, real logo, artifact panel beside the chat), modelled on Anthropic's own tutorial pictures. Help pages sit on lit cards with their address. Warm background, film grain, and every shot drifts slowly.
+  - The habit app ("Tally") has its own look now: deep green and gold, round dots, a ring split into one piece per habit, and it animates when a habit is ticked. It is still the real app, running live.
+  - A layout bug that cut off the right edge of the app on the phone is fixed.
+  - Checked: every frame scanned for flashes, black frames and jumps at the joins (none); the upload was downloaded back and its hash compared.
+  - `YOUTUBE-DESCRIPTIONS.md` is updated: the note about the visuals now says the Claude screens are animated recreations.
 
 - 20 Nov 2026, late evening: How to Build Your First App With AI replaced (1440p and 1080p). The source bar at the bottom of the screen is gone; nothing else changed (all 19,240 frames compared with the previous version: the only pixels that differ are in the bar's strip). Sound is the same. Description text is in `YOUTUBE-DESCRIPTIONS.md`.
 

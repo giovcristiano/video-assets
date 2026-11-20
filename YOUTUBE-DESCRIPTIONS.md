@@ -1,6 +1,6 @@
 # Paste into the YouTube description
 
-The on-screen source bar was removed from these two videos on 20 Nov 2026. The sources and the "illustration" notes it used to show go in the description instead. Copy the block for each video.
+These two videos have no on-screen source bar. The sources and the note about the visuals go in the description instead. Copy the block for each video. (Updated 21 Nov 2026 for the redone look.)
 
 ## GPT-6.2 Explained
 
@@ -21,7 +21,7 @@ Launch backlash (Brave New Coin): https://bravenewcoin.com/insights/gpt-6-2-astr
 GitHub availability: https://github.blog/changelog/2026-11-17-openais-gpt-6-2-astra-and-gpt-6-2-sol-now-available/
 
 ABOUT THE VISUALS
-Web pages, charts from the sources and logos are real. The chat windows, terminals and menus are illustrations made for this video, not recordings of the products. Quotes, prices and scores come from the sources above. Three examples about paying by the token use made-up token counts and made-up model names to explain the idea; the prices in them are real.
+Web pages, charts from the sources and logos are real. The chat windows, terminals and menus are animations made for this video in the channel's own style. They are not recordings of ChatGPT or of GPT-6.2 answering. Quotes, prices and scores come from the sources above. Three examples about paying by the token use made-up token counts and made-up model names to explain the idea; the prices in them are real.
 ```
 
 ## How to Build Your First App With AI
@@ -33,5 +33,5 @@ Claude Help, what artifacts are: https://support.claude.com/en/articles/17153992
 Claude Help, sharing artifacts: https://support.claude.com/en/articles/9547008-share-artifacts
 
 ABOUT THE VISUALS
-The habit tracker is a real app, running live in the video. The help pages are real. The chat conversation, the phone browser menu and the share window are illustrations made for this video, not recordings of Claude. In a few scenes the real app is restyled or given an extra button to show an idea.
+The habit tracker is a real app, running live in the video. The help pages are real. The Claude window, the conversation in it, the phone browser menu and the share window are animated recreations made for this video, modelled on how Anthropic shows the app in its own tutorial. They are not screen recordings of Claude. In a few scenes the real app is restyled or given an extra button to show an idea.
 ```
