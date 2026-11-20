@@ -178,6 +178,27 @@ for _n, _s, _ph, _note in [(1, 'kaput', 'p_musk_14', 'photo: 2014'), (1, 'musk01
                            (7, 'oneway', 'p_musk_19', 'photo: 2019'), (7, 'feud', 'p_musk_18', 'photo: 2018'), (10, 'why', 'p_musk_19', 'photo: 2019'), (11, 'trillion', 'p_musk_18', 'photo: 2018'), (11, 'remove', 'p_musk_19', 'photo: 2019')]: ra(_n, _s, faces={EM: (_ph, _note)})
 for _n, _s, _ph, _note in [(1, 'shotwell', 'p_shotwell_13', 'photo: 2013'), (3, 'pres', 'p_shotwell_a', None), (4, 'sure', 'p_shotwell_13', 'photo: 2013'), (8, 'carrier', 'p_shotwell_a', None)]: ra(_n, _s, faces={GS: (_ph, _note)})
 for _n, _s, _ph in [(1, 'seven', 'p_koenigsmann_a'), (2, 'heart', 'p_koenigsmann_b'), (4, 'step', 'p_koenigsmann_a')]: ra(_n, _s, faces={HK: (_ph, None)})
+# ---- fourth pass (20 Nov, night): "more real pictures", and bigger. Each of these is a photograph not used anywhere else in the film; a drawn diagram gives way where the real thing was photographed.
+ra(4, 'grab', drop=['arm'], move={'comm': dict(x=1030, y=360, w=830, s=62)}, bg=BG('dragon_namib', 'Dragon closes on the station over the Namib Desert, 25 May 2012', rect=[0, 0, 1080, 1080], mask='r', b=.9, capL=True))
+ra(5, 'eleven', bg=BG('fh_stp2', 'A Falcon Heavy climbs out on a Defense Department mission, 25 June 2019', rect=[1020, 0, 900, 1080], mask='l', b=1.0, pos='96% 50%', zoom=[1.3, 1.2]))
+ra(6, 'people', move={'shot': dict(x=930, y=270, w=900)}, bg=BG('demo1_approach', 'A Crew Dragon, without a crew, approaches the Space Station, 3 March 2019', rect=[0, 0, 1040, 1080], mask='r', b=.95, capL=True))
+ra(7, 'firsts', bg=BG('demo2_launch', 'Liftoff from pad 39A, 30 May 2020', rect=[1200, 0, 720, 1080], mask='l', b=.9))
+ra(7, 'jun5', move={'clock': dict(cx=False, x=130, y=400, s=200)}, bg=BG('dragon_milky', 'A Crew Dragon docked to the Space Station, June 2024', b=.8, pos='0% 50%', zoom=[1.0, 1.06]))
+ra(7, 'overrun', drop=['deal'], bg=BG('starliner_iss', "Boeing's Starliner docked to the Space Station, July 2024", rect=[960, 0, 960, 1080], mask='l', b=.9, pos='50% 30%'))
+ra(7, 'n19', rm=['endeavour_app'], drop=['photo'], add=[photo('two_dragons', at=2.0, x=1330, y=30, w=440, h=320, pos='50% 40%', cap='Two Dragons docked to the station at once, June 2023', capS=22)])
+ra(7, 'n50', move={'photo': dict(y=60, h=400)}, add=[photo('crew1_splash', at=['more', -.2], x=1180, y=600, w=620, h=300, cap='The recovery ship at a night splashdown, 2 May 2021', capS=22)])
+ra(7, 'afternoon', rm=['sx_dragon'], add=[photo('demo2_pad', at=.1, x=170, y=110, w=520, h=760, pos='50% 40%', cap='Falcon 9 and Crew Dragon on pad 39A, May 2020', capS=22)])
+ra(8, 'n9600', bg=BG('night_bosporus', 'City lights where Europe meets Asia, from the Space Station, March 2020', rect=[860, 0, 1060, 1080], mask='l', b=.85))
+ra(8, 'seventy', bg=BG('seattle', 'Seattle, from the Space Station, June 2026', b=.42))
+ra(8, 'phone', bg=BG('airglow_lights', 'City lights of the eastern United States, from the Space Station, October 2025', b=.45))
+ra(8, 'deadline', bg=BG('f9_night14', 'A Falcon 9 climbs out of Cape Canaveral at night, September 2014', b=.7, pos='50% 100%', zoom=[1.0, 1.0]))
+ra(9, 'refuel', move={'t': dict(x=1000, y=70), 'flag': dict(x=1010, y=880)}, bg=BG('orion_moon', "The far side of the Moon from NASA's Orion capsule, November 2022", rect=[900, 0, 1020, 1080], mask='l', b=.8, pos='100% 50%'))
+ra(9, 'windows', bg=BG('jezero_delta', 'Jezero crater, Mars, seen by the Perseverance rover', rect=[0, 760, 1920, 320], mask='t', b=.85, pos='50% 0%', zoom=[1.0, 1.0], capL=True, capY=20))
+ra(6, 'sea', bg=BG('cape_orbit', 'Cape Canaveral and the Atlantic, from the Space Station, August 2023', b=.36))
+# one Falcon 1 liftoff photograph exists in the pack: it is shown once, at the liftoff it shows (3:sep4), and nowhere else
+ra(1, 'price', bg=None)
+ra(3, 'count', bg=None)
+ra(11, 'booster', bg=BG('gulf_glint', 'The Gulf of Mexico, from the Space Station, January 2019', b=.42))
 # the darkest full-frame backdrops come up a little, so each reads as a photograph and not as a tint
 for _x in R.values():
     _b = _x.get('bg')

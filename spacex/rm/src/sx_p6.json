@@ -21,7 +21,11 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2015\u201318"
+    "era": "2015\u201318",
+    "photo": "ng20_landing",
+    "cap": "A Falcon 9 booster lands at Cape Canaveral, 30 January 2024 \u00b7 Photo: NASA/Kim Shiflett",
+    "pos": "50% 38%",
+    "b": 0.62
    },
    "start": 0.0,
    "dur": 9.6,
@@ -39,7 +43,6 @@
       "k": "clock",
       "y": 120,
       "s": 170,
-      "label": "EVERY ORBITAL ROCKET SINCE",
       "keys": [
        [
         0.2,
@@ -56,7 +59,7 @@
        "once",
        -0.5
       ],
-      "text": "FLIGHTS PER ROCKET",
+      "text": "flights per rocket",
       "s": 28,
       "x": 176
      },
@@ -88,26 +91,22 @@
       "d": 2.2,
       "hgt": 4,
       "x": 900
-     },
-     {
-      "k": "m",
-      "y": 950,
-      "at": [
-       "once",
-       0.2
-      ],
-      "text": "USED ONCE \u00b7 THROWN AWAY",
-      "s": 24,
-      "x": 900
      }
     ],
     "seed": 92,
     "bg": {
      "src": "soyuz",
      "ext": "jpg",
-     "cap": "THE SOYUZ LAUNCH PAD, BAIKONUR, 2018 \u00b7 PHOTO: NASA/JOEL KOWSKY",
+     "cap": "The Soyuz launch pad, Baikonur, 2018 \u00b7 Photo: NASA/Joel Kowsky",
      "b": 0.4
-    }
+    },
+    "fit": [
+     1.088,
+     -14.0,
+     -13.0,
+     974.0,
+     534.0
+    ]
    },
    "start": 9.6,
    "dur": 6.499,
@@ -240,21 +239,23 @@
        0.5
       ],
       "x": 1130
-     },
-     {
-      "k": "m",
-      "y": 130,
-      "at": [
-       "exp",
-       -0.2
-      ],
-      "text": "THE MOST EXPENSIVE PART OF THE ROCKET",
-      "s": 24,
-      "x": 250
      }
     ],
     "seed": 93,
-    "src": "Diagram, not to scale."
+    "src": "Diagram, not to scale.",
+    "bg": {
+     "src": "cape_orbit",
+     "ext": "jpg",
+     "cap": "Cape Canaveral and the Atlantic, from the Space Station, August 2023 \u00b7 Photo: NASA",
+     "b": 0.46
+    },
+    "fit": [
+     1.121,
+     -2.0,
+     33.0,
+     962.0,
+     488.0
+    ]
    },
    "start": 16.099,
    "dur": 5.96,
@@ -284,7 +285,7 @@
      20.389
     ],
     [
-     "stamp",
+     "ui",
      21.419
     ]
    ]
@@ -298,7 +299,7 @@
       "k": "m",
       "y": 150,
       "at": 0.2,
-      "text": "ONE BRAND-NEW AIRLINER \u00b7 ONE FLIGHT",
+      "text": "one brand-new airliner, one flight",
       "s": 26,
       "x": 190
      },
@@ -384,7 +385,7 @@
    ],
    "snd": [
     [
-     "stamp",
+     "ui",
      25.489
     ],
     [
@@ -406,14 +407,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 130,
-      "at": 0.2,
-      "text": "SPACEX'S PLAN",
-      "s": 26,
-      "x": 250
-     },
      {
       "k": "profile",
       "y": 190,
@@ -500,7 +493,14 @@
      }
     ],
     "seed": 95,
-    "src": "Diagram, not to scale."
+    "src": "Diagram, not to scale.",
+    "fit": [
+     1.135,
+     16.0,
+     -3.0,
+     944.0,
+     524.0
+    ]
    },
    "start": 27.459,
    "dur": 5.08,
@@ -539,7 +539,6 @@
       "k": "clock",
       "y": 100,
       "s": 120,
-      "label": "IT STARTS BADLY",
       "keys": [
        [
         [
@@ -628,17 +627,6 @@
       "x": 150
      },
      {
-      "k": "m",
-      "y": 620,
-      "at": [
-       "cargo",
-       0
-      ],
-      "text": "CARGO ON BOARD",
-      "s": 22,
-      "x": 150
-     },
-     {
       "k": "flag",
       "y": 740,
       "text": "VEHICLE LOST",
@@ -661,8 +649,7 @@
       "at": 6.4
      }
     ],
-    "seed": 96,
-    "src": "Source: Space.com, 21 December 2015."
+    "seed": 96
    },
    "start": 32.539,
    "dur": 9.7,
@@ -701,7 +688,7 @@
      37.429
     ],
     [
-     "stamp",
+     "ui",
      40.329
     ],
     [
@@ -716,42 +703,46 @@
    "props": {
     "els": [
      {
-      "k": "strut",
-      "y": 150,
-      "size": 720,
-      "at": 0.1,
-      "snapAt": [
+      "k": "zstrut",
+      "y": 0,
+      "strut": [
        "strut",
-       -0.1
+       0
       ],
-      "outer": "SECOND-STAGE OXYGEN TANK",
-      "inner": "HELIUM BOTTLE",
-      "x": 170
-     },
-     {
-      "k": "clock",
-      "y": 640,
-      "s": 150,
-      "label": "GROUNDED FOR",
-      "keys": [
+      "six": [
+       "six",
+       0
+      ],
+      "sfx": [
        [
+        "snip",
+        [
+         "strut",
+         -0.1
+        ]
+       ],
+       [
+        "thud",
+        [
+         "strut",
+         0.05
+        ]
+       ],
+       [
+        "ticks",
         [
          "six",
-         -0.2
+         -0.3
         ],
-        "6 MONTHS"
+        6,
+        0.13
        ]
       ],
-      "at": [
-       "six",
-       -0.2
-      ],
-      "c": "amber",
-      "x": 1250
+      "cx": true
      }
     ],
     "seed": 97,
-    "src": "Source: Space.com, 21 December 2015. Diagram, not to scale."
+    "src": "Diagram, not to scale."
    },
    "start": 42.239,
    "dur": 6.88,
@@ -772,16 +763,18 @@
    ],
    "snd": [
     [
-     "ui",
-     42.339
-    ],
-    [
      "snip",
      44.279
     ],
     [
-     "tick",
-     47.389
+     "thud",
+     44.429
+    ],
+    [
+     "ticks",
+     47.289,
+     6,
+     0.13
     ]
    ]
   },
@@ -794,7 +787,6 @@
       "k": "clock",
       "y": 90,
       "s": 110,
-      "label": "THE NEXT FLIGHT",
       "keys": [
        [
         [
@@ -873,8 +865,7 @@
       "at": 6.0
      }
     ],
-    "seed": 98,
-    "src": "Source: Space.com, 21 December 2015."
+    "seed": 98
    },
    "start": 49.119,
    "dur": 10.47,
@@ -904,7 +895,7 @@
      51.779
     ],
     [
-     "stamp",
+     "ui",
      57.009
     ],
     [
@@ -958,7 +949,13 @@
      }
     ],
     "seed": 99,
-    "src": "Source: Space.com, 21 December 2015."
+    "fit": [
+     1.07,
+     -24.0,
+     26.0,
+     984.0,
+     502.0
+    ]
    },
    "start": 59.589,
    "dur": 7.96,
@@ -1011,7 +1008,7 @@
        "month",
        -0.2
       ],
-      "text": "NEW SHEPARD \u00b7 NOVEMBER 2015",
+      "text": "New Shepard, November 2015",
       "s": 22,
       "x": 170
      },
@@ -1098,7 +1095,7 @@
        "this",
        -0.1
       ],
-      "text": "FALCON 9 \u00b7 DECEMBER 2015",
+      "text": "Falcon 9, December 2015",
       "s": 22,
       "x": 1010
      },
@@ -1182,7 +1179,7 @@
      }
     ],
     "seed": 100,
-    "src": "Source: Space.com, 21 December 2015. Diagrams, not to scale."
+    "src": "Diagrams, not to scale."
    },
    "start": 67.549,
    "dur": 9.73,
@@ -1233,26 +1230,6 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 90,
-      "s": 120,
-      "label": "NEXT: A MOVING TARGET",
-      "keys": [
-       [
-        [
-         "apr",
-         -0.2
-        ],
-        "APRIL 2016"
-       ]
-      ],
-      "at": [
-       "apr",
-       -0.2
-      ],
-      "x": 150
-     },
-     {
       "k": "veh",
       "y": 110,
       "kind": "booster",
@@ -1281,20 +1258,9 @@
        "ship",
        -0.2
       ],
-      "text": "DRONE SHIP \u00b7 ATLANTIC OCEAN",
+      "text": "drone ship, Atlantic Ocean",
       "s": 22,
       "x": 1160
-     },
-     {
-      "k": "m",
-      "y": 520,
-      "at": [
-       "barge",
-       -0.2
-      ],
-      "text": "THE SHIP",
-      "s": 24,
-      "x": 156
      },
      {
       "k": "t",
@@ -1334,7 +1300,13 @@
      }
     ],
     "seed": 101,
-    "src": "Source: SpaceX Form S-1; NASASpaceFlight."
+    "fit": [
+     1.093,
+     56.0,
+     0.0,
+     904.0,
+     528.0
+    ]
    },
    "start": 77.279,
    "dur": 8.325,
@@ -1355,10 +1327,6 @@
    ],
    "snd": [
     [
-     "tick",
-     77.109
-    ],
-    [
      "paper",
      80.179
     ]
@@ -1369,26 +1337,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "clock",
-      "y": 90,
-      "s": 120,
-      "label": "ON THE PAD",
-      "keys": [
-       [
-        [
-         "sep",
-         -0.2
-        ],
-        "SEPTEMBER 2016"
-       ]
-      ],
-      "at": [
-       "sep",
-       -0.2
-      ],
-      "x": 150
-     },
      {
       "k": "flag",
       "y": 840,
@@ -1413,17 +1361,6 @@
       "s": 240,
       "dur": 1.0,
       "x": 1040
-     },
-     {
-      "k": "m",
-      "y": 510,
-      "at": [
-       "sat",
-       0.3
-      ],
-      "text": "THE SATELLITE ON TOP",
-      "s": 24,
-      "x": 1050
      },
      {
       "k": "logo",
@@ -1460,13 +1397,19 @@
      }
     ],
     "seed": 102,
-    "src": "Source: JTA, 2 January 2017.",
     "bg": {
      "src": "f9_2012",
      "ext": "jpg",
-     "cap": "A FALCON 9 ON THE SAME PAD, LAUNCH COMPLEX 40, MAY 2012 \u00b7 PHOTO: NASA",
+     "cap": "A Falcon 9 on the same pad, Launch Complex 40, May 2012 \u00b7 Photo: NASA",
      "b": 0.4
-    }
+    },
+    "fit": [
+     1.312,
+     -213.0,
+     -57.0,
+     1178.0,
+     578.0
+    ]
    },
    "start": 85.604,
    "dur": 14.45,
@@ -1489,11 +1432,7 @@
    ],
    "snd": [
     [
-     "tick",
-     86.094
-    ],
-    [
-     "stamp",
+     "ui",
      88.924
     ],
     [
@@ -1545,7 +1484,14 @@
      }
     ],
     "seed": 103,
-    "src": "Source: JTA, 2 January 2017. Diagram, not to scale."
+    "src": "Diagram, not to scale.",
+    "fit": [
+     1.185,
+     -141.0,
+     3.0,
+     1116.0,
+     518.0
+    ]
    },
    "start": 100.054,
    "dur": 4.62,
@@ -1584,7 +1530,6 @@
       "k": "clock",
       "y": 90,
       "s": 120,
-      "label": "THE SAME BOOSTER",
       "keys": [
        [
         [
@@ -1662,7 +1607,13 @@
      }
     ],
     "seed": 104,
-    "src": "Source: NASASpaceFlight; SpaceX Form S-1."
+    "fit": [
+     1.07,
+     -8.0,
+     -6.0,
+     968.0,
+     534.0
+    ]
    },
    "start": 104.674,
    "dur": 10.72,
@@ -1697,7 +1648,7 @@
      110.814
     ],
     [
-     "stamp",
+     "ui",
      111.804
     ],
     [
@@ -1758,7 +1709,7 @@
        "fh",
        0.3
       ],
-      "text": "27 ENGINES \u00b7 3 BOOSTERS",
+      "text": "27 engines, 3 boosters",
       "s": 24,
       "x": 136
      },
@@ -1785,8 +1736,7 @@
       "x": 136
      }
     ],
-    "seed": 105,
-    "src": "Source: SpaceX Form S-1."
+    "seed": 105
    },
    "start": 115.394,
    "dur": 9.95,
@@ -1821,17 +1771,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 150,
-      "at": [
-       "mar",
-       -0.2
-      ],
-      "text": "BOOSTER LANDINGS \u00b7 TO MARCH 2026",
-      "s": 26,
-      "x": 170
-     },
      {
       "k": "num",
       "y": 200,
@@ -1873,11 +1812,10 @@
      }
     ],
     "seed": 106,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "booster_lz",
      "ext": "jpg",
-     "cap": "A FALCON 9 BOOSTER COMES IN TO LAND, 28 SEPTEMBER 2024 \u00b7 PHOTO: NASA/KIM SHIFLETT",
+     "cap": "A Falcon 9 booster comes in to land, 28 September 2024 \u00b7 Photo: NASA/Kim Shiflett",
      "rect": [
       1240,
       0,
@@ -1887,7 +1825,14 @@
      "mask": "l",
      "b": 0.8,
      "pos": "58% 50%"
-    }
+    },
+    "fit": [
+     1.0,
+     -27.0,
+     -79.0,
+     798.0,
+     600.0
+    ]
    },
    "start": 125.344,
    "dur": 11.03,
@@ -1975,13 +1920,19 @@
      }
     ],
     "seed": 107,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "pad39a_air",
      "ext": "jpg",
-     "cap": "SPACEX'S PAD 39A AT KENNEDY SPACE CENTER, JANUARY 2021 \u00b7 PHOTO: NASA/BEN SMEGELSKY",
+     "cap": "SpaceX's pad 39A at Kennedy Space Center, January 2021 \u00b7 Photo: NASA/Ben Smegelsky",
      "b": 0.46
-    }
+    },
+    "fit": [
+     1.187,
+     74.0,
+     -21.0,
+     886.0,
+     542.0
+    ]
    },
    "start": 136.374,
    "dur": 5.21,
@@ -2051,11 +2002,10 @@
      }
     ],
     "seed": 108,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "demo1_liftoff",
      "ext": "jpg",
-     "cap": "A FALCON 9 LIFTS OFF, 2 MARCH 2019 \u00b7 PHOTO: NASA/KIM SHIFLETT",
+     "cap": "A Falcon 9 lifts off, 2 March 2019 \u00b7 Photo: NASA/Kim Shiflett",
      "rect": [
       1100,
       0,
@@ -2065,7 +2015,14 @@
      "mask": "l",
      "b": 0.5,
      "pos": "50% 60%"
-    }
+    },
+    "fit": [
+     1.0,
+     -31.0,
+     79.0,
+     860.0,
+     442.0
+    ]
    },
    "start": 141.584,
    "dur": 6.61,
@@ -2094,14 +2051,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 170,
-      "at": 0.2,
-      "text": "ORBITAL LAUNCHES IN A YEAR",
-      "s": 26,
-      "x": 220
-     },
      {
       "k": "bars",
       "y": 280,
@@ -2136,14 +2085,20 @@
      }
     ],
     "seed": 109,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "f9_tess",
      "ext": "jpg",
-     "cap": "A FALCON 9 LIFTS OFF, APRIL 2018 \u00b7 PHOTO: NASA/TONY GRAY",
+     "cap": "A Falcon 9 lifts off, April 2018 \u00b7 Photo: NASA/Tony Gray",
      "b": 0.42,
      "pos": "50% 45%"
-    }
+    },
+    "fit": [
+     1.209,
+     48.0,
+     23.0,
+     912.0,
+     498.0
+    ]
    },
    "start": 148.194,
    "dur": 11.685,
@@ -2176,31 +2131,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "num",
-      "y": 110,
-      "at": [
-       "pct",
-       -0.7
-      ],
-      "to": 85,
-      "unit": "%",
-      "s": 330,
-      "pre": "\u2212",
-      "dur": 1.0,
-      "x": 170
-     },
-     {
-      "k": "m",
-      "y": 470,
-      "at": [
-       "pct",
-       0.2
-      ],
-      "text": "COST TO ORBIT, BY THE COMPANY\u2019S OWN ACCOUNT",
-      "s": 24,
-      "x": 180
-     },
      {
       "k": "shot",
       "src": "s1_85",
@@ -2238,6 +2168,43 @@
        "cut",
        -0.3
       ]
+     },
+     {
+      "k": "zcost",
+      "y": 0,
+      "cut": [
+       "cut",
+       0
+      ],
+      "pct": [
+       "pct",
+       0
+      ],
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "cut",
+         -0.3
+        ]
+       ],
+       [
+        "roll",
+        [
+         "pct",
+         -0.7
+        ],
+        "@pct+0.4"
+       ],
+       [
+        "land",
+        [
+         "pct",
+         0.4
+        ]
+       ]
+      ],
+      "cx": true
      }
     ],
     "seed": 110
@@ -2257,15 +2224,6 @@
    ],
    "snd": [
     [
-     "roll",
-     162.849,
-     163.849
-    ],
-    [
-     "land",
-     163.849
-    ],
-    [
      "paper",
      160.899
     ],
@@ -2276,6 +2234,19 @@
     [
      "mark",
      163.349
+    ],
+    [
+     "whoosh1",
+     161.199
+    ],
+    [
+     "roll",
+     162.849,
+     163.949
+    ],
+    [
+     "land",
+     163.949
     ]
    ]
   },
@@ -2284,18 +2255,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 880,
-      "at": [
-       "val",
-       -0.2
-      ],
-      "text": "NEXT PAYLOAD: PEOPLE",
-      "s": 30,
-      "c": "blue",
-      "cx": true
-     },
      {
       "k": "shot",
       "src": "sx_dr_c",
@@ -2309,7 +2268,28 @@
       "at": 0.5
      }
     ],
-    "seed": 111
+    "seed": 111,
+    "bg": {
+     "src": "demo1_approach",
+     "ext": "jpg",
+     "cap": "A Crew Dragon, without a crew, approaches the Space Station, 3 March 2019 \u00b7 Photo: NASA/NASA",
+     "rect": [
+      0,
+      0,
+      1040,
+      1080
+     ],
+     "mask": "r",
+     "b": 0.95,
+     "capL": true
+    },
+    "fit": [
+     1.197,
+     125.0,
+     79.0,
+     966.0,
+     442.0
+    ]
    },
    "start": 165.374,
    "dur": 5.402,

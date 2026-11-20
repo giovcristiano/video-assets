@@ -21,7 +21,11 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2016\u201326"
+    "era": "2016\u201326",
+    "photo": "percy_selfie",
+    "cap": "Mars, photographed by NASA's Perseverance rover, April 2021 \u00b7 Photo: NASA/JPL-Caltech/MSSS",
+    "pos": "50% 50%",
+    "b": 0.62
    },
    "start": 0.0,
    "dur": 9.6,
@@ -68,17 +72,6 @@
       "x": 600
      },
      {
-      "k": "m",
-      "y": 880,
-      "at": [
-       "s",
-       0.3
-      ],
-      "text": "THE MEANS",
-      "s": 26,
-      "x": 170
-     },
-     {
       "k": "dash",
       "y": 600,
       "w": 240,
@@ -87,18 +80,6 @@
        -0.5
       ],
       "x": 1000
-     },
-     {
-      "k": "m",
-      "y": 880,
-      "at": [
-       "end",
-       0
-      ],
-      "text": "THE END",
-      "s": 26,
-      "c": "flame",
-      "x": 1290
      },
      {
       "k": "shot",
@@ -155,7 +136,7 @@
       "k": "clock",
       "y": 100,
       "s": 120,
-      "label": "MUSK, SPEAKING IN",
+      "label": "Musk, speaking in",
       "keys": [
        [
         [
@@ -201,11 +182,10 @@
      }
     ],
     "seed": 155,
-    "src": "Source: TIME, 9 February 2026.",
     "bg": {
      "src": "mars_rays",
      "ext": "jpg",
-     "cap": "SUNSET RAYS OVER MARS, SEEN BY THE CURIOSITY ROVER, 2 FEBRUARY 2023 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS/SSI",
+     "cap": "Sunset rays over Mars, seen by the Curiosity rover, 2 February 2023 \u00b7 Photo: NASA/JPL-Caltech/MSSS/SSI",
      "rect": [
       0,
       565,
@@ -214,7 +194,14 @@
      ],
      "mask": "t",
      "b": 0.82
-    }
+    },
+    "fit": [
+     1.077,
+     14.0,
+     43.2,
+     946.0,
+     396.0
+    ]
    },
    "start": 16.908,
    "dur": 5.66,
@@ -283,17 +270,6 @@
       "x": 1000
      },
      {
-      "k": "m",
-      "y": 340,
-      "at": [
-       "big",
-       -0.2
-      ],
-      "text": "THE LARGEST ROCKET EVER FLOWN",
-      "s": 26,
-      "x": 1008
-     },
-     {
       "k": "flag",
       "y": 480,
       "text": "BOOSTER: REUSABLE",
@@ -316,25 +292,13 @@
        0.5
       ],
       "x": 1006
-     },
-     {
-      "k": "m",
-      "y": 720,
-      "at": [
-       "again",
-       -0.2
-      ],
-      "text": "THAT IS THE DESIGN",
-      "s": 22,
-      "x": 1008
      }
     ],
     "seed": 156,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "sxs_v3",
      "ext": "jpg",
-     "cap": "STARSHIP ON THE PAD AT STARBASE \u00b7 IMAGE: SPACEX (SPACEX.COM, MAY 2026)",
+     "cap": "Starship on the pad at Starbase \u00b7 Image: SpaceX (spacex.com, May 2026)",
      "rect": [
       0,
       0,
@@ -345,7 +309,14 @@
      "b": 0.5,
      "capL": true,
      "capY": 74
-    }
+    },
+    "fit": [
+     1.0,
+     125.0,
+     -11.0,
+     864.0,
+     532.0
+    ]
    },
    "start": 22.568,
    "dur": 11.97,
@@ -375,11 +346,11 @@
      23.828
     ],
     [
-     "stamp",
+     "ui",
      30.968
     ],
     [
-     "stamp",
+     "ui",
      31.568
     ]
    ]
@@ -432,12 +403,11 @@
       }
      ]
     },
-    "src": "Source: SpaceX Form S-1.",
     "flat": true,
     "bg": {
      "src": "starship_plume",
      "ext": "jpg",
-     "cap": "STARSHIP'S SIXTH LAUNCH FROM STARBASE, SEEN FROM THE SPACE STATION, 19 NOVEMBER 2024 \u00b7 PHOTO: NASA/DON PETTIT",
+     "cap": "Starship's sixth launch from Starbase, seen from the Space Station, 19 November 2024 \u00b7 Photo: NASA/Don Pettit",
      "b": 0.86,
      "over": true,
      "at": 1.3,
@@ -469,26 +439,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "clock",
-      "y": 90,
-      "s": 120,
-      "label": "NASA NEEDS A MOON LANDER",
-      "keys": [
-       [
-        [
-         "y",
-         -0.2
-        ],
-        "2021"
-       ]
-      ],
-      "at": [
-       "y",
-       -0.2
-      ],
-      "x": 150
-     },
      {
       "k": "logo",
       "y": 380,
@@ -537,17 +487,6 @@
       "x": 1150
      },
      {
-      "k": "m",
-      "y": 630,
-      "at": [
-       "amt",
-       0.3
-      ],
-      "text": "TO LAND ASTRONAUTS ON THE MOON",
-      "s": 24,
-      "x": 1160
-     },
-     {
       "k": "shot",
       "src": "nasa_hls_head",
       "y": 50,
@@ -588,13 +527,19 @@
      }
     ],
     "seed": 158,
-    "src": "Source: US Government Accountability Office, 30 July 2021.",
     "bg": {
      "src": "moon_limb",
      "ext": "jpg",
-     "cap": "THE MOON'S FAR SIDE, PHOTOGRAPHED BY ARTEMIS II, APRIL 2026 \u00b7 PHOTO: NASA",
+     "cap": "The Moon's far side, photographed by Artemis II, April 2026 \u00b7 Photo: NASA",
      "b": 0.44
-    }
+    },
+    "fit": [
+     1.0,
+     -26.0,
+     73.0,
+     986.0,
+     440.0
+    ]
    },
    "start": 39.308,
    "dur": 8.4,
@@ -611,10 +556,6 @@
     "p9_06"
    ],
    "snd": [
-    [
-     "tick",
-     39.138
-    ],
     [
      "pop",
      40.618
@@ -671,19 +612,8 @@
       "x": 250
      },
      {
-      "k": "m",
-      "y": 150,
-      "at": [
-       "catch",
-       0.2
-      ],
-      "text": "BEFORE IT CAN LEAVE FOR THE MOON",
-      "s": 24,
-      "x": 1080
-     },
-     {
       "k": "t",
-      "y": 220,
+      "y": 70,
       "at": [
        "ref",
        -0.2
@@ -692,11 +622,11 @@
       "s": 88,
       "w": 700,
       "f": "c",
-      "x": 1076
+      "x": 1000
      },
      {
       "k": "flag",
-      "y": 520,
+      "y": 880,
       "text": "NEVER DEMONSTRATED",
       "c": "amber",
       "s": 48,
@@ -704,11 +634,31 @@
        "never",
        -0.2
       ],
-      "x": 1080
+      "x": 1010
      }
     ],
     "seed": 159,
-    "src": "Sources: Space.com, 30 April 2026; SpaceX Form S-1."
+    "bg": {
+     "src": "orion_moon",
+     "ext": "jpg",
+     "cap": "The far side of the Moon from NASA's Orion capsule, November 2022 \u00b7 Photo: NASA",
+     "rect": [
+      900,
+      0,
+      1020,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.8,
+     "pos": "100% 50%"
+    },
+    "fit": [
+     1.0,
+     -77.0,
+     17.0,
+     890.0,
+     504.0
+    ]
    },
    "start": 47.708,
    "dur": 8.78,
@@ -734,7 +684,7 @@
      52.118
     ],
     [
-     "stamp",
+     "ui",
      54.628
     ]
    ]
@@ -793,7 +743,14 @@
       "x": 190
      }
     ],
-    "seed": 160
+    "seed": 160,
+    "fit": [
+     1.269,
+     180.0,
+     60.0,
+     780.0,
+     468.0
+    ]
    },
    "start": 56.488,
    "dur": 6.18,
@@ -815,7 +772,7 @@
      57.158
     ],
     [
-     "stamp",
+     "ui",
      58.048
     ],
     [
@@ -823,7 +780,7 @@
      59.578
     ],
     [
-     "stamp",
+     "ui",
      60.838
     ]
    ]
@@ -837,7 +794,6 @@
       "k": "clock",
       "y": 100,
       "s": 120,
-      "label": "STARSHIP \u00b7 FLIGHT 1",
       "keys": [
        [
         [
@@ -942,8 +898,7 @@
       "at": 4.2
      }
     ],
-    "seed": 161,
-    "src": "Source: Reuters factbox on Starship test flights, 21 May 2026."
+    "seed": 161
    },
    "start": 62.668,
    "dur": 7.4,
@@ -994,7 +949,7 @@
       "k": "m",
       "y": 250,
       "at": 0.2,
-      "text": "THE METHOD, IN THE PROSPECTUS",
+      "text": "the method, in the prospectus",
       "s": 26,
       "x": 170
      },
@@ -1037,7 +992,14 @@
       ]
      }
     ],
-    "seed": 162
+    "seed": 162,
+    "fit": [
+     1.07,
+     -4.0,
+     160.0,
+     964.0,
+     368.0
+    ]
    },
    "start": 70.068,
    "dur": 8.44,
@@ -1078,7 +1040,7 @@
       "k": "m",
       "y": 190,
       "at": 0.2,
-      "text": "STARSHIP TEST FLIGHTS",
+      "text": "Starship test flights",
       "s": 26,
       "x": 120
      },
@@ -1156,17 +1118,23 @@
      }
     ],
     "seed": 163,
-    "src": "Source: Reuters factbox on Starship test flights, 21 May 2026.",
     "bg": {
      "src": "texas_coast",
      "ext": "jpg",
-     "cap": "THE TEXAS COAST FROM THE SPACE SHUTTLE, 1984 \u00b7 PHOTO: NASA",
+     "cap": "The Texas coast from the Space Shuttle, 1984 \u00b7 Photo: NASA",
      "b": 0.44,
      "zoom": [
       1.2,
       1.12
      ]
-    }
+    },
+    "fit": [
+     1.0,
+     0.0,
+     135.0,
+     960.0,
+     386.0
+    ]
    },
    "start": 78.508,
    "dur": 8.82,
@@ -1210,7 +1178,6 @@
       "k": "clock",
       "y": 100,
       "s": 120,
-      "label": "STARSHIP \u00b7 FLIGHT 5",
       "keys": [
        [
         [
@@ -1258,17 +1225,6 @@
       "x": 156
      },
      {
-      "k": "m",
-      "y": 610,
-      "at": [
-       "tower",
-       -0.2
-      ],
-      "text": "BACK AT ITS OWN LAUNCH TOWER \u00b7 T+ 7 MINUTES",
-      "s": 22,
-      "x": 160
-     },
-     {
       "k": "shot",
       "src": "sx_ss_c",
       "y": 700,
@@ -1282,7 +1238,13 @@
      }
     ],
     "seed": 164,
-    "src": "Source: Space.com, 13 October 2024."
+    "fit": [
+     1.0,
+     122.0,
+     28.0,
+     838.0,
+     498.0
+    ]
    },
    "start": 87.328,
    "dur": 13.35,
@@ -1366,7 +1328,13 @@
      }
     ],
     "seed": 165,
-    "src": "Source: Space.com, 13 October 2024."
+    "fit": [
+     1.0,
+     137.0,
+     20.0,
+     808.0,
+     504.0
+    ]
    },
    "start": 100.678,
    "dur": 6.4,
@@ -1462,17 +1430,6 @@
       "x": 1180
      },
      {
-      "k": "m",
-      "y": 890,
-      "at": [
-       "minor",
-       0
-      ],
-      "text": "MUSK, AFTER FLIGHT 8",
-      "s": 22,
-      "x": 1184
-     },
-     {
       "k": "photo",
       "src": "turks",
       "y": 70,
@@ -1550,7 +1507,6 @@
       }
      ]
     },
-    "src": "Source: Reuters factbox on Starship test flights, 21 May 2026.",
     "flat": true
    },
    "start": 107.078,
@@ -1634,17 +1590,6 @@
       "x": 170
      },
      {
-      "k": "m",
-      "y": 470,
-      "at": [
-       "amt",
-       0.3
-      ],
-      "text": "PUT INTO STARSHIP SO FAR",
-      "s": 26,
-      "x": 180
-     },
-     {
       "k": "split",
       "y": 600,
       "w": 1560,
@@ -1678,7 +1623,13 @@
      }
     ],
     "seed": 167,
-    "src": "Source: SpaceX Form S-1."
+    "fit": [
+     1.0,
+     -24.0,
+     66.0,
+     984.0,
+     462.0
+    ]
    },
    "start": 124.35,
    "dur": 9.591,
@@ -1745,17 +1696,6 @@
       "x": 166
      },
      {
-      "k": "m",
-      "y": 520,
-      "at": [
-       "n",
-       0.3
-      ],
-      "text": "TO SPACEX WORKERS \u00b7 2014 TO 2023",
-      "s": 24,
-      "x": 174
-     },
-     {
       "k": "t",
       "y": 640,
       "at": [
@@ -1793,7 +1733,13 @@
      }
     ],
     "seed": 168,
-    "src": "Source: Reuters investigation, November 2023."
+    "fit": [
+     1.186,
+     178.0,
+     46.0,
+     782.0,
+     482.0
+    ]
    },
    "start": 133.941,
    "dur": 15.75,
@@ -1827,48 +1773,38 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 180,
-      "at": 0.2,
-      "text": "INJURIES PER 100 WORKERS \u00b7 2022",
-      "s": 26,
-      "x": 220
-     },
-     {
-      "k": "bars",
-      "y": 290,
-      "w": 1560,
-      "s": 62,
-      "bh": 110,
-      "gap": 100,
-      "max": 5.6,
-      "items": [
-       {
-        "label": "The space industry average",
-        "v": 0.8,
-        "text": "0.8",
-        "at": [
+      "k": "zper100",
+      "y": 0,
+      "rate": [
+       "rate",
+       0
+      ],
+      "six": [
+       "six",
+       0
+      ],
+      "sfx": [
+       [
+        "ui",
+        [
          "rate",
          -0.3
-        ],
-        "c": "dim"
-       },
-       {
-        "label": "SpaceX's Starship site, Brownsville",
-        "v": 4.8,
-        "text": "4.8",
-        "at": [
+        ]
+       ],
+       [
+        "ticks",
+        [
          "six",
-         -0.4
+         -0.3
         ],
-        "c": "red"
-       }
+        5,
+        0.2
+       ]
       ],
-      "x": 220
+      "cx": true
      }
     ],
-    "seed": 169,
-    "src": "Source: Reuters investigation, November 2023."
+    "seed": 169
    },
    "start": 149.691,
    "dur": 5.91,
@@ -1885,12 +1821,14 @@
    ],
    "snd": [
     [
-     "whoosh1",
+     "ui",
      151.731
     ],
     [
-     "whoosh1",
-     152.581
+     "ticks",
+     152.681,
+     5,
+     0.2
     ]
    ]
   },
@@ -1936,7 +1874,13 @@
      }
     ],
     "seed": 170,
-    "src": "Source: Reuters investigation, November 2023."
+    "fit": [
+     1.124,
+     0.0,
+     126.0,
+     960.0,
+     402.0
+    ]
    },
    "start": 155.601,
    "dur": 6.76,
@@ -1984,17 +1928,6 @@
       "pre": "",
       "dur": 1.1,
       "x": 170
-     },
-     {
-      "k": "m",
-      "y": 420,
-      "at": [
-       "n",
-       0.3
-      ],
-      "text": "PEOPLE WORK AT SPACEX",
-      "s": 26,
-      "x": 180
      },
      {
       "k": "shot",
@@ -2047,7 +1980,14 @@
       ]
      }
     ],
-    "seed": 171
+    "seed": 171,
+    "fit": [
+     1.0,
+     -20.0,
+     78.0,
+     980.0,
+     450.0
+    ]
    },
    "start": 162.361,
    "dur": 6.58,
@@ -2096,14 +2036,6 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 250,
-      "at": 0.2,
-      "text": "THE DATE FOR PEOPLE ON MARS",
-      "s": 26,
-      "cx": true
-     },
-     {
       "k": "slip",
       "y": 360,
       "w": 1640,
@@ -2149,11 +2081,10 @@
      }
     ],
     "seed": 172,
-    "src": "Source: TIME, 9 February 2026.",
     "bg": {
      "src": "mars_surface",
      "ext": "jpg",
-     "cap": "JEZERO CRATER, MARS, SEEN BY THE PERSEVERANCE ROVER \u00b7 PHOTO: NASA/JPL-CALTECH/ASU/MSSS",
+     "cap": "Jezero crater, Mars, seen by the Perseverance rover \u00b7 Photo: NASA/JPL-Caltech/ASU/MSSS",
      "rect": [
       0,
       542,
@@ -2162,7 +2093,14 @@
      ],
      "mask": "t",
      "b": 0.62
-    }
+    },
+    "fit": [
+     1.0,
+     14.0,
+     -62.5,
+     946.0,
+     496.0
+    ]
    },
    "start": 168.941,
    "dur": 9.37,
@@ -2263,7 +2201,13 @@
      }
     ],
     "seed": 173,
-    "src": "Source: TIME, 9 February 2026."
+    "fit": [
+     1.083,
+     2.0,
+     32.0,
+     958.0,
+     496.0
+    ]
    },
    "start": 178.311,
    "dur": 13.815,
@@ -2308,14 +2252,6 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 150,
-      "at": 0.2,
-      "text": "WHEN CAN YOU LEAVE?",
-      "s": 26,
-      "x": 250
-     },
-     {
       "k": "windows",
       "y": 230,
       "w": 1420,
@@ -2346,7 +2282,34 @@
      }
     ],
     "seed": 174,
-    "src": "Source: TIME, 9 February 2026. Musk's figures."
+    "src": "Musk's figures.",
+    "bg": {
+     "src": "jezero_delta",
+     "ext": "jpg",
+     "cap": "Jezero crater, Mars, seen by the Perseverance rover \u00b7 Photo: NASA/JPL-Caltech/ASU/MSSS",
+     "rect": [
+      0,
+      760,
+      1920,
+      320
+     ],
+     "mask": "t",
+     "b": 0.85,
+     "pos": "50% 0%",
+     "zoom": [
+      1.0,
+      1.0
+     ],
+     "capL": true,
+     "capY": 20
+    },
+    "fit": [
+     1.206,
+     6.0,
+     74.0,
+     954.0,
+     414.0
+    ]
    },
    "start": 192.126,
    "dur": 9.56,
@@ -2391,7 +2354,6 @@
       "k": "clock",
       "y": 420,
       "s": 300,
-      "label": "THE LANDING \u00b7 NOW PLANNED FOR",
       "keys": [
        [
         [
@@ -2420,17 +2382,6 @@
       "x": 1500
      },
      {
-      "k": "m",
-      "y": 870,
-      "at": [
-       "hired",
-       0
-      ],
-      "text": "THE LANDER",
-      "s": 22,
-      "x": 1520
-     },
-     {
       "k": "shot",
       "src": "un_moon",
       "y": 800,
@@ -2444,13 +2395,19 @@
      }
     ],
     "seed": 175,
-    "src": "Source: Space.com, 30 April 2026.",
     "bg": {
      "src": "earth_over_moon",
      "ext": "jpg",
-     "cap": "EARTH OVER THE MOON'S FAR SIDE, ARTEMIS II, 6 APRIL 2026 \u00b7 PHOTO: NASA",
+     "cap": "Earth over the Moon's far side, Artemis II, 6 April 2026 \u00b7 Photo: NASA",
      "b": 0.6
-    }
+    },
+    "fit": [
+     1.093,
+     2.0,
+     -3.0,
+     958.0,
+     524.0
+    ]
    },
    "start": 201.686,
    "dur": 6.02,
@@ -2498,26 +2455,6 @@
       "at": 0
      },
      {
-      "k": "clock",
-      "y": 110,
-      "s": 84,
-      "label": "ARTEMIS II",
-      "keys": [
-       [
-        [
-         "apr",
-         -0.2
-        ],
-        "APRIL 2026"
-       ]
-      ],
-      "at": [
-       "apr",
-       -0.2
-      ],
-      "x": 1360
-     },
-     {
       "k": "t",
       "y": 330,
       "at": [
@@ -2556,7 +2493,13 @@
      }
     ],
     "seed": 176,
-    "src": "Source: Space.com, 30 April 2026."
+    "fit": [
+     1.127,
+     42.0,
+     -64.0,
+     918.0,
+     592.0
+    ]
    },
    "start": 207.706,
    "dur": 8.25,
@@ -2578,11 +2521,7 @@
      207.706
     ],
     [
-     "tick",
-     207.676
-    ],
-    [
-     "stamp",
+     "ui",
      213.906
     ]
    ]
@@ -2645,7 +2584,13 @@
      }
     ],
     "seed": 177,
-    "src": "Source: Space.com, 30 April 2026."
+    "fit": [
+     1.18,
+     -6.0,
+     -36.0,
+     966.0,
+     564.0
+    ]
    },
    "start": 215.956,
    "dur": 5.77,
@@ -2691,7 +2636,6 @@
       "k": "clock",
       "y": 80,
       "s": 110,
-      "label": "STARSHIP VERSION 3",
       "keys": [
        [
         [
@@ -2763,7 +2707,14 @@
       ]
      }
     ],
-    "seed": 178
+    "seed": 178,
+    "fit": [
+     1.067,
+     6.0,
+     174.0,
+     954.0,
+     354.0
+    ]
    },
    "start": 221.726,
    "dur": 9.35,
@@ -2816,7 +2767,7 @@
       "k": "m",
       "y": 180,
       "at": 0.2,
-      "text": "NETWORK CAPACITY PUT UP IN ONE LAUNCH",
+      "text": "network capacity put up in one launch",
       "s": 26,
       "x": 220
      },
@@ -2866,7 +2817,13 @@
      }
     ],
     "seed": 179,
-    "src": "Source: SpaceX Form S-1."
+    "fit": [
+     1.242,
+     60.0,
+     -16.0,
+     900.0,
+     544.0
+    ]
    },
    "start": 231.076,
    "dur": 7.45,
@@ -2902,31 +2859,33 @@
    "props": {
     "els": [
      {
-      "k": "strikes",
-      "y": 240,
-      "size": 280,
-      "gap": 240,
-      "items": [
-       {
-        "label": "BOOSTER",
-        "sub": "CAUGHT, 2024",
-        "at": 0.3,
-        "ok": true
-       },
-       {
-        "label": "SHIP",
-        "sub": "NOT YET",
-        "at": [
-         "ship",
-         -0.2
-        ]
-       }
+      "k": "zhalves",
+      "y": 0,
+      "ship": [
+       "ship",
+       0
       ],
-      "x": 420
+      "diff": [
+       "diff",
+       0
+      ],
+      "sfx": [
+       [
+        "land",
+        0.7
+       ],
+       [
+        "ui",
+        [
+         "ship",
+         -0.3
+        ]
+       ]
+      ],
+      "cx": true
      }
     ],
-    "seed": 180,
-    "src": ""
+    "seed": 180
    },
    "start": 238.526,
    "dur": 8.993,
@@ -2947,11 +2906,11 @@
    "snd": [
     [
      "land",
-     238.826
+     239.226
     ],
     [
-     "tick",
-     240.466
+     "ui",
+     240.366
     ]
    ]
   }

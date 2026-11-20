@@ -23,6 +23,7 @@ def auto_snd(els, mp=None):
     o = []
     for e in els:
         if e.get('q'): continue
+        for sf in e.get('sfx', ()): o.append((sf[0], _ref(sf[1])) + tuple(sf[2:]))      # an element may name its own sounds: [('pop', at), ('ticks', at, n, step)]
         k = e['k']; at = e.get('at'); ok = at is not None and not _neg(at)
         items = lambda key: [i for i in e.get(key, []) if isinstance(i, dict) and i.get('at') is not None and not _neg(i['at'])]
         if k == 'shot':
@@ -31,7 +32,7 @@ def auto_snd(els, mp=None):
         elif k == 'num' and ok: d = e.get('dur', 1.3); o += [('roll', _ref(at), _end(at, d)), ('land', _shift(at, d))]
         elif k == 'photo' and ok: o.append(('paper', _shift(at, -.25)))
         elif k in ('face', 'badge', 'logo') and ok: o.append(('pop', _ref(at)))
-        elif k == 'flag' and ok: o.append(('stamp', _ref(at)))
+        elif k == 'flag' and ok: o.append(('ui', _ref(at)))
         elif k == 'lineup': o += [('tick', _ref(i['at'])) for i in items('items')]
         elif k == 'profile':
             if e.get('go'): o.append(('whoosh1', _ref(e['go'][0])))
@@ -74,14 +75,68 @@ SND_MORE = {   # kind -> function(e, at, ok, items) -> sounds
  'waterfall': lambda e, at, ok, items: [('whoosh1', _ref(i['at'])) for i in items('items')] + ([('land', _ref(e['total']['at']))] if e.get('total') and e['total'].get('at') is not None else []),
  'sat': _one('pop'), 'split': _its('whoosh1', 'parts'), 'loop': _its('ui'), 'classes': _many(_one('pop'), _one('pop', 'on')), 'dash': _one('ui'), 'stay': _many(_one('ui'), lambda e, at, ok, items: [('roll', _ref(e['goAt']), _end(e['goAt'], e.get('d', 3)))] if e.get('goAt') is not None else []),
 }
+import re as _re
+# ---- fourth pass (20 Nov, night). Gio: "too AI-ish... copy/paste lazy templating", "get rid of all the sources that aren't pictures or quotes".
+# The mission-control dressing goes: a small caption survives only if it tells the viewer something the narrator does not (a quote's source, a place,
+# a unit, what a number is), and then it is written as ordinary text, not as letter-spaced capitals. Everything else is dropped here, in one place.
+KEEP = [('14 NOVEMBER 2026', '14 November 2026'), ('EVERYTHING LAUNCHED TO ORBIT', 'Everything launched to orbit in 2025, by mass'), ('ACTIVE, STEERABLE SATELLITES', 'Active, steerable satellites in orbit'), ('NASDAQ · FIRST DAY', 'Nasdaq · first day of trading'), ('EIGHTEEN YEARS EARLIER', 'Eighteen years earlier'), ('TALL · STEEL', 'tall · steel'), ('STARSHIP · FLIGHT 15', 'Starship, flight 15'), ('STARBASE · PAD 2', 'Starbase, pad 2 · 3:20 p.m.'), ('HOURS AND MINUTES AFTER LIFTOFF', 'hours and minutes after liftoff'),
+ ('ELON MUSK · TO CBS, 2014', 'Elon Musk, to CBS, 2014'), ('SHARE AWARD', "Elon Musk's share award, 13 January 2026"), ('LOGAN, UTAH', 'Summer 2001 · Logan, Utah'), ('MOSCOW · FEBRUARY 2002', 'Moscow, February 2002'),
+ ('21 METRES', '21 metres · two stages · one small satellite'), ("MUSK'S TARGET FOR THE FIRST LAUNCH", "Musk's target for the first launch"), ('REAGAN TEST SITE', 'Reagan Test Site, US Army'),
+ ('290 KM', '290 km up, short of orbit'), ('KOENIGSMANN, ON FLIGHT 2', 'Koenigsmann, on flight 2'), ('TO CBS, 60 MINUTES', 'to CBS, 60 Minutes'), ('MISSION CONTROL · 28 SEPTEMBER 2008', 'Mission control, 28 September 2008'),
+ ('COMMERCIAL RESUPPLY SERVICES', 'up to · Commercial Resupply Services'), ('PLANETSPACE', 'part of the PlanetSpace team'), ('AS HE TOLD CBS', 'Musk, as he told CBS in 2014'),
+ ('COMMERCIAL ORBITAL TRANSPORTATION', 'Commercial Orbital Transportation Services, 2006'), ('NINE MERLIN ENGINES', 'nine Merlin engines'), ('60 MINUTES · MARCH 2012', '60 Minutes, March 2012'),
+ ("MUSK'S CLAIM", "Musk's claim: price per launch"), ('US COURT OF FEDERAL CLAIMS', 'US Court of Federal Claims'), ('FLIGHTS PER ROCKET', 'flights per rocket'), ('BRAND-NEW AIRLINER', 'one brand-new airliner, one flight'),
+ ('NEW SHEPARD', 'New Shepard, November 2015'), ('FALCON 9 · DECEMBER 2015', 'Falcon 9, December 2015'), ('DRONE SHIP', 'drone ship, Atlantic Ocean'), ('27 ENGINES', '27 engines, 3 boosters'),
+ ('COST TO ORBIT', "cost to orbit, by the company's own account"), ('KENNEDY SPACE CENTER', 'Kennedy Space Center, Florida'), ('FIXED-PRICE CONTRACT', 'a fixed-price contract'), ("SPACEX'S ACCOUNT", "SpaceX's account"),
+ ('EACH DOT IS TEN', 'roughly, in orbit · each dot is ten'), ('STARLINK SUBSCRIBERS', 'Starlink subscribers'), ('SHE TOLD INVESTORS', 'what Starlink could become, she told investors'), ('SEPTEMBER 2022', 'September 2022'),
+ ('ILLUSTRATIVE', 'Starlink coverage (illustrative)'), ('MUSK, SPEAKING IN', 'Musk, speaking in'), ('THE METHOD, IN THE PROSPECTUS', 'the method, in the prospectus'), ('STARSHIP TEST FLIGHTS', 'Starship test flights'),
+ ('INJURIES PER 100 WORKERS', 'injuries per 100 workers, 2022'), ('NETWORK CAPACITY', 'network capacity put up in one launch'), ('OPERATING RESULT', 'the AI business · operating result, 2025'),
+ ('REPORTED AGAIN', 'the same year, reported again'), ('WRITTEN OFF', 'written off, in 2023'), ('THE SAME PLAN, IN THE RISK FACTORS', 'the same plan, in the risk factors'), ('NET LOSS', 'the whole company · net loss'),
+ ('THREE MONTHS TO 30 SEPTEMBER', 'three months to 30 September'), ('SUPER INTELLIGENCE', 'SI = "Super Intelligence", the renamed AI segment'), ('NET INCOME', 'net income, one quarter'),
+ ('PARAPHRASED', "the funds' warning, paraphrased"), ('VALUED AT, ROUGHLY', 'what the company was valued at, roughly'), ('A SECOND LETTER', 'a second letter, 9 June 2026'), ('FORM S-1', 'Form S-1, executive compensation'),
+ ('30 SEPTEMBER 2026', '30 September 2026'), ('ONE SENTENCE IN THE RISK FACTORS', 'one sentence in the risk factors'), ('SAME FLIGHT', 'the booster, same flight'), ('TYCOON MEDIA', 'TYCOON MEDIA')]
+def _keep(txt):
+    if txt in ('2014', '2025'): return txt
+    for frag, new in KEEP:
+        if frag in txt: return new
+    return None
+def _labels(els):
+    out = []
+    for e in els:
+        if e.get('k') == 'm':
+            new = _keep(str(e.get('text', '')))
+            if new is None: continue
+            e = dict(e, text=new)
+        elif e.get('k') == 'clock' and e.get('label'):
+            new = _keep(str(e['label'])); e = dict(e)
+            if new is None: e.pop('label')
+            else: e['label'] = new
+        out.append(e)
+    return out
+_SRC = _re.compile(r"(Source|Sources|Document|Figure|Figures|Estimate|Arithmetic from|Reported by|Left|Right|Quote|Walter Isaacson|Q3 2026 results|NASA Johnson|NASA[.]$)")
+def _note(s):
+    """No source lines at the foot of the frame (sources are in the description). Only a note the picture needs survives: an illustration, a scale, a disputed or unconfirmed claim."""
+    if not s: return None
+    keep = [x for x in _re.split(r"(?<=[a-z0-9)'\"]\.)\s+(?=[A-Z])", s.strip()) if not _SRC.match(x)]
+    return ' '.join(keep) or None
 def B(name, vo, els=(), cues=None, map=None, src=None, cam=None, light=None, limb=None, flat=None, snd=(), bg=None, **kw):
     global _seed; _seed += 1; props = {'els': list(els), 'seed': _seed}
+    els = _labels(els); src = _note(src); props['els'] = list(els)
     for k, v in (('map', map), ('src', src), ('cam', cam), ('light', light), ('limb', limb), ('flat', flat), ('bg', bg)):
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)
 NAMES = ['The Spreadsheet', 'The Island', 'One Number', 'The Customer', 'The Monopoly', 'The Landing', 'Crew', 'Starlink', 'Starship', 'The Merger', 'The Price']
 ERAS = ['2001–02', '2003–08', '2008', '2006–12', '2013–15', '2015–18', '2014–25', '2015–26', '2016–26', '2025–26', '2026']
-def CH(n, q): return S(f'part{n}', hold=9.2, enter='fade', post=.4, comp='sx_chapter', props={'q': q, 'n': n, 'title': NAMES[n - 1], 'names': NAMES, 'era': ERAS[n - 1]})
+# fourth pass: every chapter card sits on its own real photograph (none of them used anywhere else in the film)
+CHP = {1: ('mars_hubble', 'Mars, seen by the Hubble Space Telescope', '100% 50%', .9, 'contain'), 2: ('pacific_sunset', 'An orbital sunset over the Pacific, from the Space Station', '50% 40%', .8),
+ 3: ('crescent_earth', 'A crescent Earth, photographed by the Artemis II crew, April 2026', '30% 50%', 1.0), 4: ('cargo_app23', 'A cargo Dragon approaches the Space Station, June 2023', '30% 50%', .85),
+ 5: ('slc37_air', 'Launch Complex 37, the Delta IV pad at Cape Canaveral, 2009', '60% 50%', .6), 6: ('ng20_landing', 'A Falcon 9 booster lands at Cape Canaveral, 30 January 2024', '50% 38%', .62),
+ 7: ('crew9_fire', 'A Falcon 9 and Crew Dragon on the pad, September 2024', '50% 50%', .9), 8: ('starlink_liftoff', "A Falcon 9 lifts off with Starlink satellites, behind NASA's Moon rocket on its pad, April 2022", '50% 30%', .6),
+ 9: ('percy_selfie', "Mars, photographed by NASA's Perseverance rover, April 2021", '50% 50%', .62), 10: ('limb_airglow', 'Airglow over the Earth, from the Space Station, September 2025', '50% 50%', .85),
+ 11: ('nyc_night', 'New York City at night, from the Space Station, December 2020', '50% 50%', .9)}
+def CH(n, q):
+    ph, what, pos, b, *pf = CHP[n]; cr = PHOTOS.get(ph, {}).get('credit', '')
+    return S(f'part{n}', hold=9.2, enter='fade', post=.4, comp='sx_chapter', props={'q': q, 'n': n, 'title': NAMES[n - 1], 'names': NAMES, 'era': ERAS[n - 1], 'photo': ph, 'cap': f'{what} · {cr}', 'pos': pos, 'b': b, **({'pfit': pf[0]} if pf else {})})
 def shots_json():
     from PIL import Image
     import numpy as np
@@ -104,10 +159,10 @@ PHOTOS = json.load(open(f'{ROOT}/h1/photos.json')) if os.path.exists(f'{ROOT}/h1
 def have(src): return any(os.path.exists(f'{ROOT}/rm/public/a/photos/{src}.{e}') for e in ('jpg', 'png'))
 def BG(src, what=None, **kw):
     """a real photograph behind the board (dimmed); `what` says what it shows, the credit comes from h1/photos.json"""
-    P = PHOTOS.get(src, {}); cr = P.get('credit', '').upper(); return dict(src=src, ext=P.get('ext', 'jpg'), cap=' · '.join(x for x in ((what or '').upper(), cr) if x), **kw)
+    P = PHOTOS.get(src, {}); cr = P.get('credit', ''); return dict(src=src, ext=P.get('ext', 'jpg'), cap=' · '.join(x for x in ((what or ''), cr) if x), **kw)
 def BGS(name, what, **kw):
     """a capture of a page behind the board"""
-    return dict(src=name, dir='shots', ext='png', cap=what.upper(), **kw)
+    return dict(src=name, dir='shots', ext='png', cap=what, **kw)
 def photo(src, at=None, x=None, y=120, w=900, h=600, **kw):
     """a real photograph; the credit comes from h1/photos.json (author and licence logged when it was fetched)"""
     P = PHOTOS.get(src, {}); e = dict(k='photo', src=src, y=y, w=w, h=h, x=(1920 - w) // 2 if x is None else x, credit=P.get('credit', ''), ext=P.get('ext', 'jpg'), **kw)

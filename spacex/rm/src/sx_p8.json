@@ -21,7 +21,11 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2015\u201326"
+    "era": "2015\u201326",
+    "photo": "starlink_liftoff",
+    "cap": "A Falcon 9 lifts off with Starlink satellites, behind NASA's Moon rocket on its pad, April 2022 \u00b7 Photo: NASA/Kim Shiflett",
+    "pos": "50% 30%",
+    "b": 0.6
    },
    "start": 0.0,
    "dur": 9.6,
@@ -70,13 +74,19 @@
      }
     ],
     "seed": 129,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "fh_liftoff",
      "ext": "jpg",
-     "cap": "FALCON HEAVY'S FIRST LAUNCH, 6 FEBRUARY 2018 \u00b7 PHOTO: NASA/KIM SHIFLETT",
+     "cap": "Falcon Heavy's first launch, 6 February 2018 \u00b7 Photo: NASA/Kim Shiflett",
      "b": 0.46
-    }
+    },
+    "fit": [
+     1.19,
+     -8.0,
+     49.0,
+     968.0,
+     472.0
+    ]
    },
    "start": 9.6,
    "dur": 13.041,
@@ -101,7 +111,7 @@
      18.391
     ],
     [
-     "stamp",
+     "ui",
      21.051
     ]
    ]
@@ -145,7 +155,13 @@
      }
     ],
     "seed": 130,
-    "src": "Source: Reuters, 31 October 2018."
+    "fit": [
+     1.0,
+     -4.0,
+     108.0,
+     964.0,
+     420.0
+    ]
    },
    "start": 22.641,
    "dur": 9.36,
@@ -241,7 +257,13 @@
      }
     ],
     "seed": 131,
-    "src": "Source: Reuters, 31 October 2018."
+    "fit": [
+     1.096,
+     64.0,
+     -46.0,
+     896.0,
+     576.0
+    ]
    },
    "start": 32.001,
    "dur": 6.84,
@@ -307,21 +329,16 @@
        -0.2
       ],
       "x": 1050
-     },
-     {
-      "k": "m",
-      "y": 720,
-      "at": [
-       "fid",
-       0.2
-      ],
-      "text": "THE 2015 INVESTMENT",
-      "s": 22,
-      "x": 1050
      }
     ],
     "seed": 132,
-    "src": "Source: SpaceX's statement, January 2015."
+    "fit": [
+     1.404,
+     154.0,
+     108.0,
+     806.0,
+     420.0
+    ]
    },
    "start": 38.841,
    "dur": 3.93,
@@ -365,7 +382,6 @@
       "k": "clock",
       "y": 100,
       "s": 130,
-      "label": "THE FIRST TEST",
       "keys": [
        [
         [
@@ -415,7 +431,13 @@
      }
     ],
     "seed": 133,
-    "src": "Source: Reuters, 31 October 2018."
+    "fit": [
+     1.0,
+     -31.0,
+     138.0,
+     1006.0,
+     388.0
+    ]
    },
    "start": 42.771,
    "dur": 6.48,
@@ -482,17 +504,6 @@
        -0.1
       ],
       "x": 1010
-     },
-     {
-      "k": "m",
-      "y": 600,
-      "at": [
-       "reut",
-       0
-      ],
-      "text": "JUNE 2018 \u00b7 AT LEAST SEVEN SENIOR MANAGERS",
-      "s": 22,
-      "x": 1010
      }
     ],
     "seed": 134,
@@ -534,7 +545,6 @@
       }
      ]
     },
-    "src": "Source: Reuters, 31 October 2018.",
     "flat": true
    },
    "start": 49.251,
@@ -559,7 +569,7 @@
    ],
    "snd": [
     [
-     "stamp",
+     "ui",
      51.101
     ],
     [
@@ -584,26 +594,6 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 130,
-      "at": 0.2,
-      "text": "THE ARGUMENT, AS ONE SOURCE TOLD REUTERS",
-      "s": 24,
-      "x": 190
-     },
-     {
-      "k": "m",
-      "y": 250,
-      "at": [
-       "team",
-       -0.2
-      ],
-      "text": "THE TEAM",
-      "s": 26,
-      "c": "ice",
-      "x": 190
-     },
-     {
       "k": "t",
       "y": 300,
       "at": [
@@ -615,18 +605,6 @@
       "w": 700,
       "f": "c",
       "x": 186
-     },
-     {
-      "k": "m",
-      "y": 250,
-      "at": [
-       "musk",
-       -0.2
-      ],
-      "text": "MUSK",
-      "s": 26,
-      "c": "blue",
-      "x": 1010
      },
      {
       "k": "t",
@@ -659,7 +637,7 @@
        "sx",
        -0.2
       ],
-      "text": "SPACEX'S ACCOUNT",
+      "text": "SpaceX's account",
       "s": 26,
       "c": "sub",
       "x": 190
@@ -678,7 +656,14 @@
      }
     ],
     "seed": 135,
-    "src": "Source: Reuters, 31 October 2018. Both positions paraphrased."
+    "src": "Both positions paraphrased.",
+    "fit": [
+     1.099,
+     -6.0,
+     1.0,
+     966.0,
+     520.0
+    ]
    },
    "start": 62.771,
    "dur": 12.8,
@@ -707,39 +692,49 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 250,
-      "at": [
+      "k": "zdeadline",
+      "y": 0,
+      "one": [
        "one",
-       -0.2
+       0
       ],
-      "text": "ONE INSTRUCTION",
-      "s": 28,
-      "cx": true
-     },
-     {
-      "k": "clock",
-      "y": 330,
-      "s": 260,
-      "keys": [
+      "mid": [
+       "mid",
+       0
+      ],
+      "sfx": [
        [
+        "ticks",
         [
          "mid",
-         -0.4
+         -0.5
         ],
-        "LAUNCH BY MID-2019"
+        12,
+        0.1
+       ],
+       [
+        "land",
+        [
+         "mid",
+         0.8
+        ]
        ]
       ],
-      "at": [
-       "mid",
-       -0.4
-      ],
-      "c": "amber",
       "cx": true
      }
     ],
     "seed": 136,
-    "src": "Source: Reuters, 31 October 2018."
+    "bg": {
+     "src": "f9_night14",
+     "ext": "jpg",
+     "cap": "A Falcon 9 climbs out of Cape Canaveral at night, September 2014 \u00b7 Photo: NASA",
+     "b": 0.7,
+     "pos": "50% 100%",
+     "zoom": [
+      1.0,
+      1.0
+     ]
+    }
    },
    "start": 75.571,
    "dur": 5.03,
@@ -756,8 +751,14 @@
    ],
    "snd": [
     [
-     "tick",
-     78.211
+     "ticks",
+     78.111,
+     12,
+     0.1
+    ],
+    [
+     "land",
+     79.411
     ]
    ]
   },
@@ -770,7 +771,6 @@
       "k": "clock",
       "y": 110,
       "s": 130,
-      "label": "ON TIME",
       "keys": [
        [
         [
@@ -836,8 +836,7 @@
       "at": 3.4
      }
     ],
-    "seed": 137,
-    "src": "Source: SpaceX Form S-1."
+    "seed": 137
    },
    "start": 80.601,
    "dur": 5.85,
@@ -865,7 +864,7 @@
      0.129
     ],
     [
-     "stamp",
+     "ui",
      80.831
     ],
     [
@@ -892,14 +891,6 @@
       "x": 190
      },
      {
-      "k": "m",
-      "y": 620,
-      "at": 0.4,
-      "text": "THE LAUNCH COMPANY",
-      "s": 24,
-      "x": 190
-     },
-     {
       "k": "dash",
       "y": 460,
       "w": 360,
@@ -920,29 +911,23 @@
        -0.3
       ],
       "x": 1180
-     },
-     {
-      "k": "m",
-      "y": 620,
-      "at": [
-       "own",
-       0
-      ],
-      "text": "ITS OWN BIGGEST CUSTOMER",
-      "s": 24,
-      "c": "blue",
-      "x": 1180
      }
     ],
     "seed": 138,
-    "src": "Source: SpaceX results release, Q3 2026.",
     "bg": {
      "src": "three_pads",
      "ext": "jpg",
-     "cap": "A FALCON 9 CARRIES STARLINK SATELLITES UP, 21 APRIL 2022 \u00b7 PHOTO: NASA/KIM SHIFLETT",
+     "cap": "A Falcon 9 carries Starlink satellites up, 21 April 2022 \u00b7 Photo: NASA/Kim Shiflett",
      "b": 0.46,
      "pos": "50% 10%"
-    }
+    },
+    "fit": [
+     1.112,
+     -40.0,
+     75.0,
+     1000.0,
+     446.0
+    ]
    },
    "start": 86.451,
    "dur": 6.05,
@@ -1012,7 +997,19 @@
      }
     ],
     "seed": 139,
-    "src": "Source: SpaceX Form S-1."
+    "bg": {
+     "src": "seattle",
+     "ext": "jpg",
+     "cap": "Seattle, from the Space Station, June 2026 \u00b7 Photo: NASA",
+     "b": 0.46
+    },
+    "fit": [
+     1.211,
+     132.0,
+     1.0,
+     828.0,
+     520.0
+    ]
    },
    "start": 92.501,
    "dur": 5.73,
@@ -1070,13 +1067,25 @@
        "n",
        0.5
       ],
-      "text": "ROUGHLY \u00b7 IN ORBIT \u00b7 EACH DOT IS TEN",
+      "text": "roughly, in orbit \u00b7 each dot is ten",
       "s": 22,
       "x": 1050
      }
     ],
     "seed": 140,
-    "src": "Source: SpaceX Form S-1."
+    "bg": {
+     "src": "night_bosporus",
+     "ext": "jpg",
+     "cap": "City lights where Europe meets Asia, from the Space Station, March 2020 \u00b7 Photo: NASA",
+     "rect": [
+      860,
+      0,
+      1060,
+      1080
+     ],
+     "mask": "l",
+     "b": 0.85
+    }
    },
    "start": 98.231,
    "dur": 3.64,
@@ -1114,7 +1123,7 @@
       "k": "m",
       "y": 120,
       "at": 0.2,
-      "text": "STARLINK SUBSCRIBERS",
+      "text": "Starlink subscribers",
       "s": 26,
       "x": 250
      },
@@ -1159,13 +1168,19 @@
      }
     ],
     "seed": 141,
-    "src": "Source: SpaceX Form S-1. Q3 2026 results release.",
     "bg": {
      "src": "texas_night",
      "ext": "jpg",
-     "cap": "TEXAS AT NIGHT, FROM THE SPACE STATION, 2015 \u00b7 PHOTO: NASA/BARRY WILMORE",
+     "cap": "Texas at night, from the Space Station, 2015 \u00b7 Photo: NASA/Barry Wilmore",
      "b": 0.46
-    }
+    },
+    "fit": [
+     1.236,
+     16.0,
+     163.0,
+     944.0,
+     358.0
+    ]
    },
    "start": 101.871,
    "dur": 10.929,
@@ -1226,7 +1241,7 @@
      "allAt": 0.2,
      "allD": 2.2
     },
-    "src": "Source: SpaceX Form S-1. The map lights every country as an illustration; it is not a coverage map.",
+    "src": "The map lights every country as an illustration; it is not a coverage map.",
     "flat": true
    },
    "start": 112.8,
@@ -1258,29 +1273,6 @@
       "x": 256
      },
      {
-      "k": "m",
-      "y": 620,
-      "at": [
-       "gov",
-       -0.1
-      ],
-      "text": "BUILT FOR THE US GOVERNMENT",
-      "s": 30,
-      "x": 256
-     },
-     {
-      "k": "m",
-      "y": 680,
-      "at": [
-       "sec",
-       -0.2
-      ],
-      "text": "AND ITS NATIONAL-SECURITY AGENCIES",
-      "s": 30,
-      "c": "blue",
-      "x": 256
-     },
-     {
       "k": "shot",
       "src": "sx_starshield",
       "y": 110,
@@ -1292,7 +1284,13 @@
      }
     ],
     "seed": 143,
-    "src": "Source: SpaceX Form S-1."
+    "fit": [
+     1.313,
+     62.0,
+     184.0,
+     898.0,
+     344.0
+    ]
    },
    "start": 116.621,
    "dur": 6.43,
@@ -1320,58 +1318,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "num",
-      "y": 90,
-      "at": [
-       "rev",
-       -0.6
-      ],
-      "to": 11.4,
-      "unit": "B",
-      "s": 250,
-      "dec": 1,
-      "dur": 1.0,
-      "x": 170
-     },
-     {
-      "k": "m",
-      "y": 380,
-      "at": [
-       "rev",
-       0.3
-      ],
-      "text": "STARLINK REVENUE, 2025",
-      "s": 24,
-      "x": 180
-     },
-     {
-      "k": "num",
-      "y": 90,
-      "at": [
-       "prof",
-       -0.6
-      ],
-      "to": 4.4,
-      "unit": "B",
-      "s": 250,
-      "dec": 1,
-      "dur": 1.0,
-      "uc": "green",
-      "x": 1040
-     },
-     {
-      "k": "m",
-      "y": 380,
-      "at": [
-       "prof",
-       0.3
-      ],
-      "text": "OPERATING PROFIT",
-      "s": 24,
-      "c": "green",
-      "x": 1050
-     },
      {
       "k": "shot",
       "src": "s1_seg",
@@ -1409,6 +1355,51 @@
        "rev",
        0.2
       ]
+     },
+     {
+      "k": "zseg",
+      "y": 0,
+      "rev": [
+       "rev",
+       0
+      ],
+      "prof": [
+       "prof",
+       0
+      ],
+      "sfx": [
+       [
+        "roll",
+        [
+         "rev",
+         -0.6
+        ],
+        "@rev+0.4"
+       ],
+       [
+        "land",
+        [
+         "rev",
+         0.4
+        ]
+       ],
+       [
+        "roll",
+        [
+         "prof",
+         -0.6
+        ],
+        "@prof+0.4"
+       ],
+       [
+        "land",
+        [
+         "prof",
+         0.4
+        ]
+       ]
+      ],
+      "cx": true
      }
     ],
     "seed": 144
@@ -1428,6 +1419,18 @@
    ],
    "snd": [
     [
+     "paper",
+     125.331
+    ],
+    [
+     "mark",
+     126.031
+    ],
+    [
+     "mark",
+     128.281
+    ],
+    [
      "roll",
      124.831,
      125.831
@@ -1444,18 +1447,6 @@
     [
      "land",
      128.681
-    ],
-    [
-     "paper",
-     125.331
-    ],
-    [
-     "mark",
-     126.031
-    ],
-    [
-     "mark",
-     128.281
     ]
    ]
   },
@@ -1464,39 +1455,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 300,
-      "at": [
-       "air",
-       -0.1
-      ],
-      "text": "AIRLINES",
-      "s": 26,
-      "x": 190
-     },
-     {
-      "k": "m",
-      "y": 300,
-      "at": [
-       "cru",
-       -0.1
-      ],
-      "text": "CRUISE LINES",
-      "s": 26,
-      "x": 760
-     },
-     {
-      "k": "m",
-      "y": 300,
-      "at": [
-       "ship",
-       -0.1
-      ],
-      "text": "SHIPPING",
-      "s": 26,
-      "x": 1310
-     },
      {
       "k": "logo",
       "y": 370,
@@ -1532,7 +1490,13 @@
      }
     ],
     "seed": 145,
-    "src": "Source: SpaceX Form S-1."
+    "fit": [
+     1.129,
+     28.0,
+     68.0,
+     932.0,
+     460.0
+    ]
    },
    "start": 131.221,
    "dur": 6.58,
@@ -1596,17 +1560,6 @@
       "x": 1060
      },
      {
-      "k": "m",
-      "y": 640,
-      "at": [
-       "n",
-       0.4
-      ],
-      "text": "PEOPLE A MONTH \u00b7 SEPTEMBER 2026",
-      "s": 24,
-      "x": 1070
-     },
-     {
       "k": "shot",
       "src": "sl_d2c",
       "y": 706,
@@ -1618,7 +1571,19 @@
      }
     ],
     "seed": 146,
-    "src": "Source: SpaceX Q3 2026 results; SpaceX Form S-1."
+    "bg": {
+     "src": "airglow_lights",
+     "ext": "jpg",
+     "cap": "City lights of the eastern United States, from the Space Station, October 2025 \u00b7 Photo: NASA",
+     "b": 0.45
+    },
+    "fit": [
+     1.0,
+     74.0,
+     -20.0,
+     886.0,
+     544.0
+    ]
    },
    "start": 137.801,
    "dur": 9.19,
@@ -1693,13 +1658,19 @@
        "car",
        0
       ],
-      "text": "WHAT STARLINK COULD BECOME, SHE TOLD INVESTORS",
+      "text": "what Starlink could become, she told investors",
       "s": 22,
       "x": 686
      }
     ],
     "seed": 147,
-    "src": "Source: SpaceX Q3 2026 results call, as reported by SpaceQ."
+    "fit": [
+     1.083,
+     -22.0,
+     108.0,
+     982.0,
+     420.0
+    ]
    },
    "start": 146.991,
    "dur": 4.88,
@@ -1756,14 +1727,20 @@
      }
     ],
     "seed": 148,
-    "src": "Source: SpaceX Form S-1.",
     "bg": {
      "src": "europe_night",
      "ext": "jpg",
-     "cap": "ITALY AT NIGHT, FROM THE SPACE STATION, 2010 \u00b7 PHOTO: NASA",
+     "cap": "Italy at night, from the Space Station, 2010 \u00b7 Photo: NASA",
      "b": 0.46,
      "pos": "50% 40%"
-    }
+    },
+    "fit": [
+     1.187,
+     6.0,
+     73.0,
+     954.0,
+     448.0
+    ]
    },
    "start": 151.871,
    "dur": 4.98,
@@ -1798,7 +1775,6 @@
       "k": "clock",
       "y": 70,
       "s": 90,
-      "label": "DAY 3 OF THE INVASION",
       "keys": [
        [
         [
@@ -1904,7 +1880,6 @@
       }
      ]
     },
-    "src": "Source: CBS News.",
     "flat": true
    },
    "start": 156.851,
@@ -1974,7 +1949,7 @@
        "sep",
        -0.2
       ],
-      "text": "SEPTEMBER 2022",
+      "text": "September 2022",
       "s": 28,
       "x": 150
      },
@@ -1982,7 +1957,7 @@
       "k": "m",
       "y": 250,
       "at": 0.6,
-      "text": "STARLINK COVERAGE (ILLUSTRATIVE)",
+      "text": "Starlink coverage (illustrative)",
       "s": 22,
       "c": "blue",
       "x": 150
@@ -2066,7 +2041,7 @@
       }
      ]
     },
-    "src": "Source: CBS News. The coverage area drawn is schematic.",
+    "src": "The coverage area drawn is schematic.",
     "flat": true
    },
    "start": 184.721,
@@ -2086,7 +2061,7 @@
    ],
    "snd": [
     [
-     "stamp",
+     "ui",
      191.301
     ],
     [
@@ -2134,7 +2109,13 @@
      }
     ],
     "seed": 151,
-    "src": "Source: CBS News."
+    "fit": [
+     1.096,
+     0.0,
+     128.0,
+     960.0,
+     400.0
+    ]
    },
    "start": 193.351,
    "dur": 6.67,
@@ -2204,7 +2185,13 @@
      }
     ],
     "seed": 152,
-    "src": "Source: CBS News. Walter Isaacson's 'Elon Musk' (2023)."
+    "fit": [
+     1.216,
+     0.0,
+     120.0,
+     960.0,
+     408.0
+    ]
    },
    "start": 200.021,
    "dur": 8.9,
@@ -2241,17 +2228,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 190,
-      "at": [
-       "who",
-       -0.3
-      ],
-      "text": "WHO DECIDED",
-      "s": 28,
-      "x": 250
-     },
      {
       "k": "t",
       "y": 280,
@@ -2292,7 +2268,14 @@
       "x": 246
      }
     ],
-    "seed": 153
+    "seed": 153,
+    "fit": [
+     1.5,
+     222.0,
+     42.0,
+     738.0,
+     486.0
+    ]
    },
    "start": 208.921,
    "dur": 7.585,

@@ -3,21 +3,24 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, hexA, rnd, clock} from './lib.jsx';
 
-export const SX = {bg: '#030508', panel: '#0b1017', panel2: '#121922', line: '#27323f', text: '#f3f6f9', sub: '#aeb8c4', dim: '#6c7785', blue: '#45a2f5', ice: '#a9d6ff', deep: '#005288',
-  green: '#35d68f', red: '#ff5b4d', amber: '#ffb648', flame: '#ff8b3d', paper: '#ffffff', ink: '#10151c'};
-const FAM = {d: 'DDIN', c: 'DDINC', x: 'DDINX', m: 'B612'};
+// (fourth pass) the stage is SpaceX's own black and white: neutral black, grey panels, no navy cast. Blue stays as the accent for figures only.
+export const SX = {bg: '#000000', panel: '#0c0c0d', panel2: '#151617', line: '#2f3133', text: '#ffffff', sub: '#a7a9ac', dim: '#6d6e71', blue: '#ffffff', ice: '#e6e7e8', deep: '#005288', unit: '#8a8c8f',
+  green: '#35d68f', red: '#ff4d3d', amber: '#f0b23e', flame: '#ff8b3d', paper: '#ffffff', ink: '#0b0b0c'};
+const FAM = {d: 'DDIN', c: 'DDIN', x: 'DDIN', m: 'DDIN'}; const FS = {c: .8, x: 1.06};
 // T: D-DIN. f = d (text) | c (condensed) | x (expanded); up = SpaceX-style capitals with wide tracking
-export const T = ({children, s = 40, w = 400, c = SX.text, f = 'd', ls, lh = 1.2, up, it, style}) =>
-  <div style={{fontFamily: FAM[f] || f, fontWeight: w, fontSize: s, color: c, fontStyle: it ? 'italic' : 'normal', letterSpacing: ls ?? (up ? s * .14 : s * .005), lineHeight: lh, textTransform: up ? 'uppercase' : 'none', ...style}}>{children}</div>;
-export const Mono = ({children, s = 26, w = 400, c = SX.text, style, ls = 0}) => <div style={{fontFamily: 'B612', fontWeight: w, fontSize: s, color: c, letterSpacing: ls, lineHeight: 1.35, whiteSpace: 'pre', ...style}}>{children}</div>;
+export const T = ({children, s: s0 = 40, w = 400, c = SX.text, f = 'd', ls, lh = 1.2, up, it, style}) => { const s = s0 * (FS[f] || 1);
+  return <div style={{fontFamily: FAM[f] || f, fontWeight: w >= 600 ? 700 : 400, fontSize: s, color: c, fontStyle: it ? 'italic' : 'normal', letterSpacing: (ls != null ? ls * (FS[f] || 1) : (up ? s * .1 : s * .01)), lineHeight: f === 'c' ? lh / .8 * .86 : lh, textTransform: up ? 'uppercase' : 'none', ...style}}>{children}</div>; };
+// (fourth pass) the small labels are no longer monospace: D-DIN with tabular figures and modest tracking, never tiny. `Mono` keeps its name so every caller follows.
+export const Mono = ({children, s = 26, w = 400, c = SX.text, style, ls = 0}) => { const S = Math.max(20, s); const caps = typeof children === 'string' && children === children.toUpperCase() && /[A-Z]/.test(children);   // SpaceX's own small labels: D-DIN capitals, widely tracked
+  return <div style={{fontFamily: 'DDIN', fontWeight: Math.max(500, w), fontSize: S, color: c, letterSpacing: caps ? Math.max(ls, S * .11) : Math.min(ls, S * .05), lineHeight: 1.3, whiteSpace: 'pre', fontFeatureSettings: '"tnum" 1', ...style}}>{children}</div>; };
 export const abs = (x = 0, y = 0, o = {}) => ({position: 'absolute', left: x, top: y, ...o});
 export const fadeUp = (t, at, d = .45, dy = 22) => { const k = eo5(seg(t, at, at + d)); return {opacity: t < at ? 0 : clamp(k * 1.5), transform: `translateY(${(1 - k) * dy}px)`}; };
 export const fadeIn = (t, at, d = .4) => ({opacity: seg(t, at, at + d)});
 export const wipe = (t, at, d = .6) => { const k = eo5(seg(t, at, at + d)); return {clipPath: `inset(0 ${(1 - k) * 100}% 0 0)`, opacity: t < at ? 0 : 1}; };
 
 // black stage with one cold light that drifts; limb = the curve of the Earth along the bottom (a thin lit horizon, no stars, no dust)
-export const Stage = ({t = 0, children, light = SX.blue, k = .06, cx = 50, cy = 38, bg = SX.bg, limb}) => <AbsoluteFill style={{background: bg}}>
-  <AbsoluteFill style={{background: `radial-gradient(ellipse 70% 60% at ${cx + Math.sin(t * .1) * 4}% ${cy + Math.cos(t * .08) * 3}%, ${hexA(light, k)} 0%, transparent 70%)`}}/>
+export const Stage = ({t = 0, children, light = '#ffffff', k = .06, cx = 50, cy = 38, bg = SX.bg, limb}) => <AbsoluteFill style={{background: bg}}>
+  <AbsoluteFill style={{background: `radial-gradient(ellipse 70% 60% at ${cx + Math.sin(t * .1) * 4}% ${cy + Math.cos(t * .08) * 3}%, ${hexA(light === SX.blue ? '#ffffff' : light, k * .55)} 0%, transparent 70%)`}}/>
   {limb && <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}}>
     <defs><radialGradient id="limbg" cx="50%" cy="50%" r="50%"><stop offset="96.4%" stopColor={SX.blue} stopOpacity="0"/><stop offset="99%" stopColor={SX.ice} stopOpacity=".26"/><stop offset="99.7%" stopColor="#fff" stopOpacity=".55"/><stop offset="100%" stopColor={SX.blue} stopOpacity="0"/></radialGradient>
       <radialGradient id="limbf" cx="50%" cy="50%" r="50%"><stop offset="90%" stopColor="#060b12"/><stop offset="100%" stopColor="#0b1622"/></radialGradient></defs>
@@ -35,22 +38,23 @@ export const Brackets = ({w, h, c = SX.ice, n = 22, th = 2, o = .8, inset = -8})
     borderLeft: a ? 'none' : `${th}px solid ${c}`, borderRight: a ? `${th}px solid ${c}` : 'none', borderTop: b ? 'none' : `${th}px solid ${c}`, borderBottom: b ? `${th}px solid ${c}` : 'none'}}/>)}</>;
 
 // a real capture (page, filing, post) as a card; marker highlights are given in the image's own pixels and sweep left to right
-export const Shot = ({src, iw, ih, w, t = 0, hl = [], radius = 8, cap, capAt = 0, style, ext = 'png', crop, top = 0, at = 0, dark, tilt = 0}) => { const sc = w / iw; const vh = (crop || ih - top) * sc; const k = eo5(seg(t, at, at + .5));
+export const Shot = ({src, iw, ih, w, t = 0, hl = [], radius = 2, cap, capAt = 0, style, ext = 'png', crop, top = 0, at = 0, dark, tilt = 0}) => { const sc = w / iw; const vh = (crop || ih - top) * sc; const k = eo5(seg(t, at, at + .5));
   if (t < at) return null;
   return <div style={{width: w, opacity: clamp(k * 1.6), transform: `translateY(${(1 - k) * 46}px) rotate(${tilt}deg)`, ...style}}>
     <div style={{width: w, height: vh, position: 'relative', borderRadius: radius, overflow: 'hidden', background: dark ? '#10141a' : '#fff', boxShadow: '0 50px 120px rgba(0,0,0,.8), 0 0 0 1px rgba(255,255,255,.14)'}}>
       <Img src={staticFile(`a/shots/${src}.${ext}`)} style={{width: w, height: ih * sc, display: 'block', marginTop: -top * sc}}/>
       {hl.map((q, i) => { const kk = eo(seg(t, q.at, q.at + (q.d || .45)));
-        return kk > 0 ? <div key={i} style={{position: 'absolute', left: q.x * sc - 5, top: (q.y - top) * sc - 3, width: (q.w * sc + 10) * kk, height: q.h * sc + 6, background: q.c || (dark ? 'rgba(69,162,245,.45)' : 'rgba(56,160,255,.36)'), mixBlendMode: dark ? 'screen' : 'multiply', borderRadius: 3}}/> : null; })}
+        return kk > 0 ? <div key={i} style={{position: 'absolute', left: q.x * sc - 5, top: (q.y - top) * sc - 3, width: (q.w * sc + 10) * kk, height: q.h * sc + 6, background: q.c || (dark ? 'rgba(255,255,255,.3)' : 'rgba(20,30,45,.2)'), mixBlendMode: dark ? 'screen' : 'multiply', borderRadius: 3}}/> : null; })}
+      {cap && <div style={{position: 'absolute', right: 0, bottom: 0, padding: '3px 9px 4px 12px', background: dark ? 'rgba(16,20,26,.86)' : 'rgba(255,255,255,.9)', ...fadeIn(t, Math.max(at + .3, capAt))}}><T s={14} c={dark ? '#8f959d' : '#6a7078'} lh={1.2} style={{whiteSpace: 'nowrap'}}>{cap}</T></div>}
     </div>
-    {cap && <div style={{marginTop: 16, display: 'flex', gap: 14, alignItems: 'baseline', ...fadeIn(t, Math.max(at + .3, capAt))}}><Mono s={17} c={SX.blue} w={700} ls={2}>SOURCE</Mono><T s={24} c={SX.dim}>{cap}</T></div>}
+
   </div>; };
 
 // number: $115.8B, the unit letter in the accent, same font and size. Counts from `from` to `to` between `at` and `land`
-export const Num = ({t, at, land, from = 0, to, dec = 0, pre = '$', unit = 'B', s = 300, c = SX.text, uc = SX.blue, style, sep = true, f = 'c'}) => {
+export const Num = ({t, at, land, from = 0, to, dec = 0, pre = '$', unit = 'B', s: s0 = 300, c = SX.text, uc = SX.unit, style, sep = true, f = 'c'}) => { const s = s0 * (FS[f] || 1);
   if (t < at) return null; const k = eo(seg(t, at, land)); const v = lerp(from, to, k); const done = t >= land;
   const txt = dec ? v.toFixed(dec) : sep ? Math.round(v).toLocaleString('en-US') : String(Math.round(v));
-  return <div style={{fontFamily: FAM[f], fontWeight: 700, fontSize: s, letterSpacing: s * .005, lineHeight: 1, color: c, fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap', textShadow: '0 10px 60px rgba(0,0,0,.6)',
+  return <div style={{fontFamily: FAM[f], fontWeight: 700, fontSize: s, letterSpacing: s * .01, lineHeight: 1.16, color: c, fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap', textShadow: '0 10px 60px rgba(0,0,0,.6)',
     transform: `scale(${done ? lerp(1.03, 1, eo5(seg(t, land, land + .35))) : 1})`, transformOrigin: '0 60%', opacity: seg(t, at, at + .2), ...style}}>{pre}{txt}<span style={{color: uc}}>{unit}</span></div>; };
 
 // a person: a real photograph supplied by the channel owner (never fetched), or initials until it arrives. Square frame with tracking brackets.
@@ -62,8 +66,8 @@ export const Face = ({t = 0, at = 0, ini, name, role, size = 240, c = SX.ice, ro
     <div style={{width: size, height: size * 1.12, position: 'relative', flexShrink: 0}}>
       <div style={{width: size, height: size * 1.12, background: SX.panel2, overflow: 'hidden', display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 30px 80px rgba(0,0,0,.6)'}}>
         {photo ? <Img src={staticFile(`a/photos/${photo}.${ext}`)} style={{width: size, height: size * 1.12, objectFit: 'cover', objectPosition: pos}}/> : <T s={size * .34} w={700} f="x" c={SX.sub}>{ini}</T>}</div>
-      <Brackets w={size} h={size * 1.12} c={c} n={size * .1} o={seg(t, at + .2, at + .5)}/></div>
-    {(name || role) && <div>{name && <T s={size * .19} w={700} up ls={size * .014}>{name}</T>}{role && <T s={size * .105} c={SX.sub} style={{marginTop: size * .035, maxWidth: row ? 9999 : size * 1.5}}>{role}</T>}{note && <div style={{marginTop: 8, fontFamily: 'B612', fontSize: 13, letterSpacing: 1.3, color: SX.dim, textTransform: 'uppercase'}}>{note}</div>}</div>}
+      </div>
+    {(name || role) && <div>{name && <T s={size * .19} w={700} up ls={size * .014}>{name}</T>}{role && <T s={size * .105} c={SX.sub} style={{marginTop: size * .035, maxWidth: row ? 9999 : size * 1.5}}>{role}</T>}{note && <T s={17} c={SX.dim} style={{marginTop: 6}}>{note}</T>}</div>}
   </div>; };
 
 export const Rule = ({t, at, w, c = SX.blue, h = 3, d = .6}) => <div style={{width: w * eo5(seg(t, at, at + d)), height: h, background: c}}/>;
@@ -76,26 +80,26 @@ export const Dial = ({t, at = 0, k = 0, value, label, unit, size = 230, c = SX.t
     <div style={{position: 'absolute', left: 0, top: size * .28, width: size, textAlign: 'center'}}><T s={size * (String(value).length > 5 ? .125 : .2)} w={700} f="c" lh={1} style={{fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap'}}>{value}</T>{unit && <T s={size * .075} c={SX.sub} up style={{marginTop: size * .03}}>{unit}</T>}</div>
     <div style={{position: 'absolute', left: 0, bottom: size * .04, width: size, textAlign: 'center'}}><T s={size * .078} c={SX.dim} up w={700}>{label}</T></div></div>; };
 
-// chapter card, drawn like the launch webcast: the film's eleven chapters are the events along the mission timeline, and the clock is the film's real running time
-export const Chapter = ({t, q, n, title, total = 11, names = [], T0 = 0, era = ''}) => { const R = 5200, cy = 930 + R; const span = 17; const ang = i => (-90 - span / 2 + span * (i + .5) / total) * Math.PI / 180;
+// chapter card (fourth pass): SpaceX's webcast timeline laid over a real photograph, one per chapter. The clock is the film's real running time.
+export const Chapter = ({t, q, n, title, total = 11, names = [], T0 = 0, era = '', photo, cap, pos = '50% 50%', b = .62, pfit = 'cover'}) => { const R = 5200, cy = 950 + R; const span = 17; const ang = i => (-90 - span / 2 + span * (i + .5) / total) * Math.PI / 180;
   const P = i => [960 + R * Math.cos(ang(i)), cy + R * Math.sin(ang(i))]; const a0 = (-90 - span / 2) * Math.PI / 180, a1 = (-90 + span / 2) * Math.PI / 180;
   const A0 = [960 + R * Math.cos(a0), cy + R * Math.sin(a0)], A1 = [960 + R * Math.cos(a1), cy + R * Math.sin(a1)]; const prog = eo(seg(t, .5, 2.0)); const [px, py] = P(n - 1);
-  const head = lerp(A0[0], px, prog); const typed = Math.floor(clamp((t - 2.3) / 2.0) * q.length); const cur = t > 2.1 && (typed < q.length || Math.floor(t * 2.2) % 2 === 0);
-  return <Stage t={t} k={.05} cy={30}><Cam3 t={t} dur={10} z={[-30, 50]} rx={[1.2, 0]}>
-    <div style={{...abs(0, 150), width: 1920, textAlign: 'center', ...fadeIn(t, .3, .5)}}><Mono s={24} c={SX.blue} w={700} ls={8}>CHAPTER {String(n).padStart(2, '0')}  /  {total}</Mono></div>
-    <div style={{...abs(0, 215), width: 1920, display: 'flex', justifyContent: 'center'}}><div style={wipe(t, .9, .9)}><T s={title.length > 13 ? 128 : 156} w={700} f="x" up ls={title.length > 13 ? 10 : 16} lh={1.05}>{title}</T></div></div>
-    <div style={{...abs(0, 440), width: 1920, display: 'flex', justifyContent: 'center'}}><div style={{opacity: seg(t, 2.1, 2.3), display: 'flex', alignItems: 'center', gap: 6}}>
-      <T s={54} c={SX.sub} style={{whiteSpace: 'pre'}}>{q.slice(0, typed)}</T><div style={{width: 20, height: 52, background: cur ? SX.blue : 'transparent'}}/></div></div>
+  const head = lerp(A0[0], px, prog); const typed = Math.floor(clamp((t - 2.3) / 2.0) * q.length); const cur = t > 2.1 && (typed < q.length || Math.floor(t * 2.2) % 2 === 0); const ts = title.length > 13 ? 150 : title.length > 9 ? 176 : 210;
+  return <Stage t={t} k={.05} cy={30}>
+    {photo && <AbsoluteFill style={{opacity: seg(t, 0, .9)}}><Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: 1920, height: 1080, objectFit: pfit, objectPosition: pos, transform: `scale(${lerp(pfit === 'cover' ? 1.12 : 1.06, pfit === 'cover' ? 1.02 : 1.0, clamp(t / 10))}) translateX(${lerp(14, -10, clamp(t / 10))}px)`, filter: `brightness(${b}) saturate(.95)`}}/>
+      <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(3,5,8,.9) 0%, rgba(3,5,8,.62) 38%, rgba(3,5,8,.12) 72%, rgba(3,5,8,.2) 100%)'}}/><AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(3,5,8,.94) 0%, rgba(3,5,8,.7) 16%, rgba(3,5,8,0) 42%)'}}/></AbsoluteFill>}
+    <div style={{...abs(124, 176), ...fadeIn(t, .3, .5)}}><T s={30} c={SX.blue} w={700} up ls={7}>Chapter {String(n).padStart(2, '0')} <span style={{color: SX.dim}}>/ {total}</span><span style={{color: SX.sub, marginLeft: 34}}>{era}</span></T></div>
+    <div style={{...abs(118, 236), filter: 'drop-shadow(0 10px 40px rgba(0,0,0,.75))'}}><div style={wipe(t, .9, .9)}><T s={ts} w={700} f="c" up ls={ts * .02} lh={1.0} style={{whiteSpace: 'pre'}}>{title}</T></div></div>
+    <div style={{...abs(124, 236 + ts * 1.0 + 44)}}><div style={{opacity: seg(t, 2.1, 2.3), display: 'flex', alignItems: 'center', gap: 6}}>
+      <T s={58} c={'#dfe6ee'} style={{whiteSpace: 'pre', textShadow: '0 4px 30px rgba(0,0,0,.8)'}}>{q.slice(0, typed)}</T><div style={{width: 22, height: 56, background: cur ? SX.blue : 'transparent'}}/></div></div>
     <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0, ...fadeIn(t, .2, .5)}}>
-      <path d={`M${A0[0]},${A0[1]} A${R},${R} 0 0 1 ${A1[0]},${A1[1]}`} fill="none" stroke={hexA('#ffffff', .2)} strokeWidth={3}/>
-      <path d={`M${A0[0]},${A0[1]} A${R},${R} 0 0 1 ${head},${cy - Math.sqrt(R * R - (head - 960) * (head - 960))}`} fill="none" stroke="#fff" strokeWidth={4}/>
+      <path d={`M${A0[0]},${A0[1]} A${R},${R} 0 0 1 ${A1[0]},${A1[1]}`} fill="none" stroke={hexA('#ffffff', .28)} strokeWidth={4}/>
+      <path d={`M${A0[0]},${A0[1]} A${R},${R} 0 0 1 ${head},${cy - Math.sqrt(R * R - (head - 960) * (head - 960))}`} fill="none" stroke="#fff" strokeWidth={6}/>
       {Array.from({length: total}, (_, i) => { const [x, y] = P(i); const done = i < n - 1 || (i === n - 1 && prog >= 1); const me = i === n - 1; const pulse = me && prog >= 1 ? ((t - 2) % 1.6) / 1.6 : 0;
-        return <g key={i}>{me && prog >= 1 && <circle cx={x} cy={y} r={11 + pulse * 26} fill="none" stroke="#fff" strokeWidth={2} opacity={(1 - pulse) * .7}/>}
-          <circle cx={x} cy={y} r={me ? 11 : 7} fill={done ? '#fff' : SX.bg} stroke={done ? '#fff' : hexA('#ffffff', .45)} strokeWidth={2.5}/>
-          <line x1={x} y1={y - 14} x2={x} y2={y - (i % 2 ? 62 : 32)} stroke={hexA('#ffffff', me ? .7 : .22)} strokeWidth={1.5}/></g>; })}</svg>
-    {Array.from({length: total}, (_, i) => { const [x, y] = P(i); const me = i === n - 1;
-      return <div key={i} style={{position: 'absolute', left: x - 130, top: y - (i % 2 ? 92 : 62), width: 260, textAlign: 'center', ...fadeIn(t, .4 + i * .05, .4)}}><T s={18} w={me ? 700 : 400} c={me ? '#fff' : i < n - 1 ? SX.sub : SX.dim} up ls={2.5}>{names[i] || ''}</T></div>; })}
-    <div style={{...abs(0, 990), width: 1920, textAlign: 'center', ...fadeIn(t, .5, .5)}}><Mono s={38} w={700} style={{fontFeatureSettings: '"tnum" 1'}}>T+ {clock(T0 + t)}</Mono></div>
-    <div style={{...abs(110, 600), ...fadeIn(t, .6, .5)}}><Dial t={t} at={.6} k={n / total} value={String(n).padStart(2, '0')} unit={`of ${total}`} label="chapter" size={190}/></div>
-    <div style={{...abs(1620, 600), ...fadeIn(t, .6, .5)}}><Dial t={t} at={.6} k={n / total} value={era} label="years" size={190}/></div>
-  </Cam3></Stage>; };
+        return <g key={i}>{me && prog >= 1 && <circle cx={x} cy={y} r={13 + pulse * 28} fill="none" stroke="#fff" strokeWidth={2.5} opacity={(1 - pulse) * .7}/>}
+          <circle cx={x} cy={y} r={me ? 14 : 9} fill={done ? '#fff' : '#0a0f15'} stroke={done ? '#fff' : hexA('#ffffff', .6)} strokeWidth={3}/></g>; })}</svg>
+    {Array.from({length: total}, (_, i) => { const [x, y] = P(i); const me = i === n - 1; if (!me) return null;
+      return <div key={i} style={{position: 'absolute', left: x - 200, top: y - 66, width: 400, textAlign: 'center', ...fadeIn(t, 1.9, .4)}}><T s={24} w={700} c={'#fff'} up ls={3}>{names[i] || ''}</T></div>; })}
+    <div style={{...abs(0, 1000), width: 1920, textAlign: 'center', ...fadeIn(t, .5, .5)}}><T s={40} w={700} f="c" style={{fontFeatureSettings: '"tnum" 1', letterSpacing: 2}}>T+ {clock(T0 + t)}</T></div>
+    {cap && <div style={{position: 'absolute', right: 40, top: 30, ...fadeIn(t, 1.2, .6)}}><T s={15} c={'rgba(255,255,255,.72)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)'}}>{cap}</T></div>}
+  </Stage>; };

@@ -17,11 +17,11 @@ export const Swarm = ({t, at = 0, n = 400, n0, share = .75, size = 620, d = 2, c
     const x = Math.cos(ph) * r, y0 = Math.sin(ph) * r; const y = y0 * Math.sin(inc), z = y0 * Math.cos(inc); const xx = x * Math.cos(inc * .6) - y * Math.sin(inc * .6), yy = x * Math.sin(inc * .6) + y * Math.cos(inc * .6);
     return {x: xx, y: yy * .9, z, own: rnd(i * 11 + 5) < share}; }).filter(p => !(p.z < 0 && Math.hypot(p.x, p.y) < R));
   return <div style={{width: size, height: size, position: 'relative', ...fadeIn(t, at, .5)}}><svg width={size} height={size} viewBox={`${-size / 2} ${-size / 2} ${size} ${size}`}>
-    <defs><radialGradient id="eg" cx="38%" cy="32%" r="75%"><stop offset="0%" stopColor="#1b3350"/><stop offset="70%" stopColor="#0a1420"/><stop offset="100%" stopColor="#05090f"/></radialGradient></defs>
-    {pts.filter(p => p.z < 0).map((p, i) => <circle key={'b' + i} cx={p.x} cy={p.y} r={2.2} fill={p.own ? c : '#8b96a4'} opacity={.45}/>)}
-    <circle r={R} fill="url(#eg)" stroke={hexA('#a9d6ff', .5)} strokeWidth={1.5}/>
-    {[-.5, 0, .5].map(k => <ellipse key={k} cx={0} cy={R * k} rx={R * Math.sqrt(1 - k * k)} ry={R * .08 * Math.sqrt(1 - k * k)} fill="none" stroke={hexA('#a9d6ff', .12)}/>)}
-    {pts.filter(p => p.z >= 0).map((p, i) => <circle key={'f' + i} cx={p.x} cy={p.y} r={p.own ? 3.4 : 2.8} fill={p.own ? c : '#aab4c0'}/>)}</svg></div>; };
+    <defs><radialGradient id="eg" cx="38%" cy="32%" r="75%"><stop offset="0%" stopColor="#3a3c3f"/><stop offset="70%" stopColor="#141516"/><stop offset="100%" stopColor="#060606"/></radialGradient></defs>
+    {pts.filter(p => p.z < 0).map((p, i) => <circle key={'b' + i} cx={p.x} cy={p.y} r={2.2} fill={p.own ? c : '#55585c'} opacity={.5}/>)}
+    <circle r={R} fill="url(#eg)" stroke={hexA('#ffffff', .45)} strokeWidth={1.5}/>
+    {[-.5, 0, .5].map(k => <ellipse key={k} cx={0} cy={R * k} rx={R * Math.sqrt(1 - k * k)} ry={R * .08 * Math.sqrt(1 - k * k)} fill="none" stroke={hexA('#ffffff', .1)}/>)}
+    {pts.filter(p => p.z >= 0).map((p, i) => <circle key={'f' + i} cx={p.x} cy={p.y} r={p.own ? 3.8 : 2.6} fill={p.own ? c : '#5f6266'}/>)}</svg></div>; };
 
 // ---- propellant-tank gauge: a level that fills or drains. keys: [[time, level 0..1], ...]
 export const Tank = ({t, at = 0, keys, w = 150, h = 460, label, c = SX.blue, value, unit, marks = []}) => { if (t < at) return null; let lv = keys[0][1]; for (let i = 0; i < keys.length - 1; i++) { const [ta, va] = keys[i], [tb, vb] = keys[i + 1]; if (t >= ta) lv = lerp(va, vb, eio(seg(t, ta, tb))); }
@@ -34,15 +34,16 @@ export const Tank = ({t, at = 0, keys, w = 150, h = 460, label, c = SX.blue, val
 
 // ---- go / no-go poll: stations answer one by one. items: [{k, v, at, c}]
 export const Poll = ({t, at = 0, title, items, w = 620, s = 34}) => { if (t < at) return null;
-  return <div style={{width: w, ...fadeIn(t, at, .4)}}>{title && <Mono s={s * .62} c={SX.dim} w={700} ls={4} style={{marginBottom: s * .5}}>{title}</Mono>}
+  return <div style={{width: w, ...fadeIn(t, at, .4)}}>{title && <T s={Math.max(28, s * .62)} c={SX.sub} w={500} style={{marginBottom: s * .5}}>{scT(title)}</T>}
     {items.map((it, i) => { const on = t >= it.at; const col = it.c === 'red' ? SX.red : it.c === 'amber' ? SX.amber : SX.green; const k = eo5(seg(t, it.at, it.at + .25));
       return <div key={i} style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: `${s * .3}px 0`, borderTop: `1px solid ${SX.line}`}}>
         <T s={s} up ls={3} w={on ? 700 : 400} c={on ? '#fff' : SX.dim}>{it.k}</T>
         <div style={{minWidth: s * 4.2, textAlign: 'center', padding: `${s * .12}px ${s * .4}px`, border: `2px solid ${on ? col : SX.line}`, background: on ? hexA(col, .16 * k) : 'transparent', transform: `scale(${on ? lerp(1.15, 1, k) : 1})`}}><Mono s={s * .7} w={700} c={on ? col : SX.line} ls={3}>{on ? it.v : '· · ·'}</Mono></div></div>; })}</div>; };
 
 // ---- mission clock: a date or a count shown the way a countdown shows it. keys: [[time, text]] flips between values; hold = amber HOLD flag time
+const scT = v => { let x = String(v || ''); if (x !== x.toUpperCase()) return x; x = x.toLowerCase(); [['spacex', 'SpaceX'], ['america', 'America'], ['june', 'June'], ['us crew', 'US crew']].forEach(([a, b]) => { x = x.split(a).join(b); }); return x.charAt(0).toUpperCase() + x.slice(1); };
 export const Clock = ({t, at = 0, keys, label, s = 150, hold, c = '#fff', sub}) => { if (t < at) return null; let i = 0; keys.forEach(([a], j) => { if (t >= a) i = j; }); const [ka, txt] = keys[i]; const k = eo5(seg(t, ka, ka + .28)); const held = hold != null && t >= hold;
-  return <div style={fadeIn(t, at, .35)}>{label && <Mono s={s * .17} c={SX.dim} w={700} ls={5}>{label}</Mono>}
+  return <div style={fadeIn(t, at, .35)}>{label && <T s={Math.max(22, s * .16)} c={SX.sub} w={700} up ls={Math.max(22, s * .16) * .16}>{label}</T>}
     <div style={{display: 'flex', alignItems: 'center', gap: s * .22, marginTop: s * .06}}><div style={{overflow: 'hidden', height: s * 1.08}}><div style={{transform: `translateY(${(1 - k) * s * .5}px)`, opacity: clamp(k * 2)}}><T s={s} w={700} f="c" lh={1.08} c={held ? SX.amber : c} style={{fontFeatureSettings: '"tnum" 1', whiteSpace: 'nowrap'}}>{txt}</T></div></div>
       {held && <div style={{border: `3px solid ${SX.amber}`, padding: `${s * .04}px ${s * .14}px`, opacity: .55 + .45 * (Math.floor(t * 2.4) % 2)}}><Mono s={s * .24} w={700} c={SX.amber} ls={6}>HOLD</Mono></div>}</div>
     {sub && <T s={s * .2} c={SX.sub} style={{marginTop: s * .08}}>{sub}</T>}</div>; };
@@ -89,10 +90,11 @@ export const Webcast = ({t, at = 0, ev = [], head = [], speed, alt, smax = 28000
   const val = (keys, tt) => { if (!keys) return null; let v = keys[0][1]; for (let i = 0; i < keys.length - 1; i++) if (tt >= keys[i][0]) v = lerp(keys[i][1], keys[i + 1][1], seg(tt, keys[i][0], keys[i + 1][0])); if (tt >= keys[keys.length - 1][0]) v = keys[keys.length - 1][1]; return v; };
   const sp = val(speed, t), al = val(alt, t);
   return <div style={{width: w, height: 250, position: 'relative', ...fadeIn(t, at, .5)}}>
-    <svg width={w} height={250} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}><path d={`M${x0},${y0} A${R},${R} 0 0 1 ${x1},${y1}`} fill="none" stroke={hexA('#ffffff', .22)} strokeWidth={3}/><path d={`M${x0},${y0} A${R},${R} 0 0 1 ${xh},${yh}`} fill="none" stroke="#fff" strokeWidth={4}/>
-      {ev.map((e, i) => { const [x, y] = P(.06 + .88 * e.u); const done = u >= e.u - .002; return <circle key={i} cx={x} cy={y} r={done ? 8 : 6} fill={done ? (e.c === 'red' ? SX.red : '#fff') : SX.bg} stroke={done ? (e.c === 'red' ? SX.red : '#fff') : hexA('#ffffff', .5)} strokeWidth={2.5}/>; })}</svg>
-    {ev.map((e, i) => { const [x, y] = P(.06 + .88 * e.u); const done = u >= e.u - .002; return <div key={i} style={{position: 'absolute', left: x - 110, top: y - 44, width: 220, textAlign: 'center'}}><T s={17} up ls={2.5} w={done ? 700 : 400} c={done ? (e.c === 'red' ? SX.red : '#fff') : SX.dim}>{e.label}</T></div>; })}
-    <div style={{position: 'absolute', left: 0, top: 138, width: w, textAlign: 'center'}}><Mono s={44} w={700} style={{fontFeatureSettings: '"tnum" 1'}}>T+ {clock(c0 + Math.max(0, (cend != null && head.length ? Math.min(t, head[head.length - 1][0]) : t) - (head.length ? head[0][0] : at)) * (cend != null && head.length > 1 ? (cend - c0) / Math.max(.1, head[head.length - 1][0] - head[0][0]) : rate))}</Mono>{name && <T s={19} c={SX.sub} up ls={5} style={{marginTop: 4}}>{name}</T>}{note && <T s={15} c={SX.dim} up ls={3.5} style={{marginTop: 7}}>{note}</T>}</div>
+    <div style={{position: 'absolute', left: -200, top: -120, width: w + 400, height: 520, background: 'linear-gradient(0deg, rgba(0,0,0,.92) 0%, rgba(0,0,0,.78) 45%, rgba(0,0,0,0) 100%)'}}/>
+    <svg width={w} height={250} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}><path d={`M${x0},${y0} A${R},${R} 0 0 1 ${x1},${y1}`} fill="none" stroke={hexA('#ffffff', .3)} strokeWidth={4}/><path d={`M${x0},${y0} A${R},${R} 0 0 1 ${xh},${yh}`} fill="none" stroke="#fff" strokeWidth={6}/>
+      {ev.map((e, i) => { const [x, y] = P(.06 + .88 * e.u); const done = u >= e.u - .002; return <circle key={i} cx={x} cy={y} r={done ? 11 : 8} fill={done ? (e.c === 'red' ? SX.red : '#fff') : SX.bg} stroke={done ? (e.c === 'red' ? SX.red : '#fff') : hexA('#ffffff', .5)} strokeWidth={2.5}/>; })}</svg>
+    {ev.map((e, i) => { const [x, y] = P(.06 + .88 * e.u); const done = u >= e.u - .002; return <div key={i} style={{position: 'absolute', left: x - 120, top: y - 50, width: 240, textAlign: 'center'}}><T s={20} up ls={3} w={700} c={done ? (e.c === 'red' ? SX.red : '#fff') : '#8a8c8f'}>{e.label}</T></div>; })}
+    <div style={{position: 'absolute', left: 0, top: 118, width: w, textAlign: 'center'}}><Mono s={62} w={700} style={{fontFeatureSettings: '"tnum" 1', lineHeight: 1.1}}>T+ {clock(c0 + Math.max(0, (cend != null && head.length ? Math.min(t, head[head.length - 1][0]) : t) - (head.length ? head[0][0] : at)) * (cend != null && head.length > 1 ? (cend - c0) / Math.max(.1, head[head.length - 1][0] - head[0][0]) : rate))}</Mono>{name && <T s={22} c={'#fff'} w={700} up ls={6} style={{marginTop: 2}}>{name}</T>}{note && <T s={13} c={SX.dim} up ls={3} style={{marginTop: 6}}>{note}</T>}</div>
     {sp != null && <div style={{position: 'absolute', left: 40, top: 30}}><Dial t={t} at={at} k={clamp(sp / smax)} value={Math.round(sp).toLocaleString('en-US')} unit="km/h" label="speed" size={200}/></div>}
     {al != null && <div style={{position: 'absolute', right: 40, top: 30}}><Dial t={t} at={at} k={clamp(al / amax)} value={al < 10 ? al.toFixed(1) : Math.round(al)} unit="km" label="altitude" size={200}/></div>}</div>; };
 
@@ -104,7 +106,7 @@ export const WorldMap = ({t, keys, pins = [], routes = [], hl = {}, states = fal
     <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}}>
       <g transform={`translate(${960 - x * z},${540 - y * z}) scale(${z})`}>
         {MAP.countries.map((c, ci) => { const h = hl[c.n] || (allAt != null && c.n !== 'Antarctica' ? {at: allAt + allD * rnd(ci * 7 + 3)} : null); const hk = h ? eo(seg(t, h.at, h.at + .5)) : 0;
-          return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || SX.blue, .12 + .18 * hk) : '#0c1219'} stroke={hk > 0 ? (h.c || SX.blue) : '#2c3846'} strokeWidth={hk > 0 ? 1.6 : .8} vectorEffect="non-scaling-stroke"/>; })}
+          return <path key={c.id + c.n} d={c.d} fill={hk > 0 ? hexA(h.c || SX.blue, .12 + .18 * hk) : '#0e0f11'} stroke={hk > 0 ? (h.c || SX.blue) : '#2c3846'} strokeWidth={hk > 0 ? 1.6 : .8} vectorEffect="non-scaling-stroke"/>; })}
         {states && MAP.states.map(s => <path key={s.id} d={s.d} fill="none" stroke="#222c38" strokeWidth={.7} vectorEffect="non-scaling-stroke"/>)}
         {routes.map((r, j) => { if (t < r.at) return null; const k = eio(seg(t, r.at, r.at + (r.d || 1.2))); const [x0, y0] = r.from, [x1, y1] = r.to; const mx = (x0 + x1) / 2, my = (y0 + y1) / 2 - Math.hypot(x1 - x0, y1 - y0) * (r.lift ?? .18); const [hx, hy] = q2([x0, y0], [mx, my], [x1, y1], k);
           return <g key={j}><path d={`M${x0},${y0} Q${mx},${my} ${x1},${y1}`} fill="none" stroke={r.c || '#fff'} strokeWidth={3 / z} strokeLinecap="round" pathLength={1} strokeDasharray={`${k} 1`} opacity={.95}/>

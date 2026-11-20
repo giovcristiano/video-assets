@@ -106,6 +106,7 @@ if os.environ.get('H1_VOICE'):                                   # another narra
 
 # ------------------------------------------------------------------ music
 music = np.zeros((N, 2))
+MUSIC_TRIM = float(os.environ.get('MUSIC_TRIM', '-2.0'))   # 20 Nov, Gio: "turn the music volume slightly lower". Every bed and every card chord comes down by this much.
 def bed(name, t0, t1, off, g, auto, duck_db=-11., fin=.4, fout=.4, lowp=None):
     """track `name`: absolute [t0,t1] plays track time [t0+off, t1+off]; `auto` = [(abs_t, dB)] breakpoints on top of gain g"""
     y = load(MUS + name + '.mp3', offset=t0 + off, duration=t1 - t0).copy()
@@ -113,7 +114,7 @@ def bed(name, t0, t1, off, g, auto, duck_db=-11., fin=.4, fout=.4, lowp=None):
     a = np.interp(t, [p[0] for p in auto], [p[1] for p in auto]) if auto else 0.
     i0 = int(t0 * SR); d = duck[i0:i0 + n]; n = min(n, len(d)); y, t, d = y[:n], t[:n], d[:n]
     a = a[:n] if hasattr(a, '__len__') else a
-    gain = db(g + a + duck_db * d)
+    gain = db(g + a + duck_db * d + MUSIC_TRIM)
     if lowp: y = lp(y, lowp)
     y = y * gain[:, None]
     fi, fo = int(fin * SR), int(fout * SR); y[:fi] *= np.linspace(0, 1, fi)[:, None] ** 2; y[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 2
@@ -138,7 +139,7 @@ def bed_auto(name, t0, t1, off, level=-25., auto=None, **kw):
 def chord(name, off, t, g=-11, dec=5.5, d=7.5, bright=2600, shimmer=0., fade=None):
     ch = freeze(load(MUS + name + '.mp3', offset=off, duration=.55), dec=dec, d=d, bright=bright, shimmer=shimmer)
     if fade: e = np.clip((np.arange(len(ch)) / SR) / fade, 0, 1); ch = ch * (1 - e ** 2.2)[:, None]
-    put(music, ch * db(g), t - .05)
+    put(music, ch * db(g + MUSIC_TRIM), t - .05)
 
 def roll(t0, t1, g=-19):
     d = min(5.6, max(.3, t1 - t0)); fx(1053, t0, g + 4, align=0, trim=(.2, .2 + d), fin=min(.15, d / 3), fout=.04)   # v7: the counter is the sound of a number going up

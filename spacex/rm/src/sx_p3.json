@@ -21,7 +21,11 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2008"
+    "era": "2008",
+    "photo": "crescent_earth",
+    "cap": "A crescent Earth, photographed by the Artemis II crew, April 2026 \u00b7 Photo: NASA",
+    "pos": "30% 50%",
+    "b": 1.0
    },
    "start": 0.0,
    "dur": 9.6,
@@ -35,14 +39,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 120,
-      "at": 0.2,
-      "text": "FLIGHT 3 \u00b7 WHAT HAPPENED",
-      "s": 26,
-      "x": 190
-     },
      {
       "k": "engines",
       "y": 230,
@@ -126,7 +122,13 @@
      }
     ],
     "seed": 44,
-    "src": "Source: Spaceflight Now, 6 August 2008."
+    "fit": [
+     1.083,
+     -30.0,
+     -18.0,
+     990.0,
+     546.0
+    ]
    },
    "start": 9.6,
    "dur": 9.479,
@@ -203,21 +205,6 @@
       "x": 250
      },
      {
-      "k": "m",
-      "y": 770,
-      "at": [
-       "two",
-       0
-      ],
-      "text": "MUSK, TO REPORTERS",
-      "s": 22,
-      "out": [
-       "fix",
-       -0.2
-      ],
-      "x": 254
-     },
-     {
       "k": "t",
       "y": 690,
       "at": [
@@ -278,7 +265,14 @@
       ]
      }
     ],
-    "seed": 45
+    "seed": 45,
+    "fit": [
+     1.186,
+     -8.0,
+     42.0,
+     968.0,
+     486.0
+    ]
    },
    "start": 19.079,
    "dur": 21.16,
@@ -390,7 +384,6 @@
       }
      ]
     },
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
     "flat": true
    },
    "start": 40.239,
@@ -450,7 +443,14 @@
      }
     ],
     "seed": 47,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg. Diagram, not to scale."
+    "src": "Diagram, not to scale.",
+    "fit": [
+     1.386,
+     18.0,
+     11.0,
+     942.0,
+     510.0
+    ]
    },
    "start": 44.419,
    "dur": 6.89,
@@ -480,7 +480,7 @@
      46.289
     ],
     [
-     "stamp",
+     "ui",
      48.669
     ]
    ]
@@ -491,66 +491,48 @@
    "props": {
     "els": [
      {
-      "k": "veh",
-      "y": 110,
-      "kind": "falcon1",
-      "h": 820,
-      "at": 0,
-      "x": 330
-     },
-     {
-      "k": "m",
-      "y": 250,
-      "at": [
-       "cust",
-       -0.2
-      ],
-      "text": "PAYLOAD",
-      "s": 26,
-      "x": 760
-     },
-     {
-      "k": "t",
-      "y": 300,
-      "at": [
+      "k": "zratsat",
+      "y": 0,
+      "cust": [
        "cust",
        0
       ],
-      "text": "customers on board: [[0]]",
-      "s": 70,
-      "w": 700,
-      "f": "c",
-      "x": 756
-     },
-     {
-      "k": "num",
-      "y": 450,
-      "at": [
+      "kg": [
        "kg",
-       -0.4
+       0
       ],
-      "to": 165,
-      "unit": " kg",
-      "s": 250,
-      "pre": "",
-      "dur": 0.9,
-      "x": 750
-     },
-     {
-      "k": "t",
-      "y": 750,
-      "at": [
+      "rat": [
        "rat",
-       -0.5
+       0
       ],
-      "text": "of dead weight, nicknamed [[Ratsat]]",
-      "s": 56,
-      "c": "sub",
-      "x": 760
+      "sfx": [
+       [
+        "lock",
+        [
+         "cust",
+         -0.3
+        ]
+       ],
+       [
+        "roll",
+        [
+         "kg",
+         -0.4
+        ],
+        "@kg+0.5"
+       ],
+       [
+        "land",
+        [
+         "kg",
+         0.5
+        ]
+       ]
+      ],
+      "cx": true
      }
     ],
-    "seed": 48,
-    "src": "Source: Space.com."
+    "seed": 48
    },
    "start": 51.309,
    "dur": 7.04,
@@ -567,6 +549,10 @@
     "p3_10"
    ],
    "snd": [
+    [
+     "lock",
+     51.299
+    ],
     [
      "roll",
      53.299,
@@ -587,7 +573,6 @@
       "k": "clock",
       "y": 130,
       "s": 130,
-      "label": "FLIGHT 4",
       "keys": [
        [
         [
@@ -607,7 +592,6 @@
       "k": "clock",
       "y": 450,
       "s": 330,
-      "label": "COUNTDOWN",
       "c": "ice",
       "at": [
        "smooth",
@@ -689,13 +673,13 @@
      }
     ],
     "seed": 49,
-    "src": "Source: Space.com.",
-    "bg": {
-     "src": "f1_launch",
-     "ext": "jpg",
-     "cap": "FALCON 1, FLIGHT FOUR, 28 SEPTEMBER 2008 \u00b7 PHOTO: SPACEX \u00b7 CC0 \u00b7 WIKIMEDIA COMMONS",
-     "b": 0.46
-    }
+    "fit": [
+     1.422,
+     292.0,
+     68.0,
+     668.0,
+     460.0
+    ]
    },
    "start": 58.349,
    "dur": 6.26,
@@ -807,7 +791,14 @@
       "x": 170
      }
     ],
-    "seed": 50
+    "seed": 50,
+    "fit": [
+     1.0,
+     76.0,
+     -17.0,
+     884.0,
+     554.0
+    ]
    },
    "start": 64.609,
    "dur": 7.999,
@@ -844,7 +835,7 @@
      70.799
     ],
     [
-     "stamp",
+     "ui",
      71.599
     ]
    ]
@@ -914,8 +905,14 @@
      }
     ],
     "seed": 51,
-    "src": "Source: Space.com, 28 September 2008.",
-    "flat": true
+    "flat": true,
+    "fit": [
+     1.067,
+     -34.0,
+     -94.0,
+     994.0,
+     622.0
+    ]
    },
    "start": 72.608,
    "dur": 5.518,
@@ -1010,7 +1007,13 @@
      }
     ],
     "seed": 52,
-    "src": "Source: Space.com."
+    "fit": [
+     1.19,
+     72.0,
+     58.0,
+     888.0,
+     470.0
+    ]
    },
    "start": 78.126,
    "dur": 8.54,
@@ -1092,13 +1095,19 @@
        "room",
        -0.2
       ],
-      "text": "MISSION CONTROL \u00b7 28 SEPTEMBER 2008",
+      "text": "Mission control, 28 September 2008",
       "s": 24,
       "x": 706
      }
     ],
     "seed": 53,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "fit": [
+     1.115,
+     -26.0,
+     12.0,
+     986.0,
+     516.0
+    ]
    },
    "start": 86.666,
    "dur": 4.9,
@@ -1172,7 +1181,14 @@
       "x": 1380
      }
     ],
-    "seed": 54
+    "seed": 54,
+    "fit": [
+     1.107,
+     4.0,
+     118.0,
+     956.0,
+     410.0
+    ]
    },
    "start": 91.566,
    "dur": 6.69,
@@ -1194,11 +1210,11 @@
      91.666
     ],
     [
-     "stamp",
+     "ui",
      91.616
     ],
     [
-     "stamp",
+     "ui",
      95.276
     ],
     [
@@ -1216,7 +1232,6 @@
       "k": "clock",
       "y": 90,
       "s": 110,
-      "label": "TWO DAYS BEFORE CHRISTMAS",
       "keys": [
        [
         [
@@ -1300,13 +1315,12 @@
        "worth",
        0.5
       ],
-      "text": "UP TO \u00b7 COMMERCIAL RESUPPLY SERVICES",
+      "text": "up to \u00b7 Commercial Resupply Services",
       "s": 24,
       "x": 160
      }
     ],
-    "seed": 55,
-    "src": "Source: NASA contract announcement, 23 December 2008, as reported by SpaceNews."
+    "seed": 55
    },
    "start": 98.256,
    "dur": 12.56,
@@ -1362,17 +1376,6 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 230,
-      "at": [
-       "rival",
-       -0.2
-      ],
-      "text": "ALSO BIDDING",
-      "s": 26,
-      "x": 300
-     },
-     {
       "k": "logo",
       "y": 300,
       "name": "boeing",
@@ -1401,7 +1404,7 @@
        "lock",
        0.3
       ],
-      "text": "PART OF THE PLANETSPACE TEAM",
+      "text": "part of the PlanetSpace team",
       "s": 22,
       "x": 300
      },
@@ -1429,7 +1432,13 @@
      }
     ],
     "seed": 56,
-    "src": "Source: SpaceNews, 23 December 2008."
+    "fit": [
+     1.209,
+     -56.0,
+     -20.0,
+     1016.0,
+     548.0
+    ]
    },
    "start": 110.816,
    "dur": 5.81,
@@ -1455,7 +1464,7 @@
      112.626
     ],
     [
-     "stamp",
+     "ui",
      115.356
     ],
     [
@@ -1509,12 +1518,19 @@
        "love",
        0.3
       ],
-      "text": "MUSK, AS HE TOLD CBS IN 2014",
+      "text": "Musk, as he told CBS in 2014",
       "s": 24,
       "x": 346
      }
     ],
-    "seed": 57
+    "seed": 57,
+    "fit": [
+     1.396,
+     66.0,
+     38.0,
+     894.0,
+     490.0
+    ]
    },
    "start": 116.626,
    "dur": 5.08,
@@ -1549,7 +1565,6 @@
       "k": "clock",
       "y": 130,
       "s": 150,
-      "label": "THE NEXT DAY",
       "keys": [
        [
         [
@@ -1604,7 +1619,13 @@
      }
     ],
     "seed": 58,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "fit": [
+     1.099,
+     30.0,
+     46.0,
+     930.0,
+     482.0
+    ]
    },
    "start": 121.706,
    "dur": 6.4,
@@ -1631,7 +1652,7 @@
      124.446
     ],
     [
-     "stamp",
+     "ui",
      126.256
     ],
     [
@@ -1692,7 +1713,14 @@
       "at": 0.2
      }
     ],
-    "seed": 59
+    "seed": 59,
+    "fit": [
+     1.07,
+     -24.0,
+     114.0,
+     984.0,
+     414.0
+    ]
    },
    "start": 128.106,
    "dur": 2.67,
@@ -1782,7 +1810,13 @@
      }
     ],
     "seed": 60,
-    "src": "Source: SpaceX Form S-1 (Falcon 9 first flew in June 2010)."
+    "fit": [
+     1.0,
+     -94.0,
+     -24.0,
+     1054.0,
+     566.0
+    ]
    },
    "start": 130.776,
    "dur": 7.792,
@@ -1808,7 +1842,7 @@
      134.296
     ],
     [
-     "stamp",
+     "ui",
      135.886
     ],
     [

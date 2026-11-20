@@ -21,7 +21,11 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2013\u201315"
+    "era": "2013\u201315",
+    "photo": "slc37_air",
+    "cap": "Launch Complex 37, the Delta IV pad at Cape Canaveral, 2009 \u00b7 Photo: NASA",
+    "pos": "60% 50%",
+    "b": 0.6
    },
    "start": 0.0,
    "dur": 9.6,
@@ -35,14 +39,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 190,
-      "at": 0.2,
-      "text": "LAUNCHING US MILITARY SATELLITES",
-      "s": 26,
-      "x": 250
-     },
      {
       "k": "ring",
       "y": 280,
@@ -82,13 +78,19 @@
      }
     ],
     "seed": 78,
-    "src": "Source: SpacePolicyOnline, 23 January 2015.",
     "bg": {
      "src": "atlas5",
      "ext": "jpg",
-     "cap": "AN ATLAS V, UNITED LAUNCH ALLIANCE'S WORKHORSE, CAPE CANAVERAL, 2014 \u00b7 PHOTO: NASA",
+     "cap": "An Atlas V, United Launch Alliance's workhorse, Cape Canaveral, 2014 \u00b7 Photo: NASA",
      "b": 0.5
-    }
+    },
+    "fit": [
+     1.5,
+     184.0,
+     -39.0,
+     776.0,
+     560.0
+    ]
    },
    "start": 9.6,
    "dur": 5.248,
@@ -144,13 +146,19 @@
      }
     ],
     "seed": 79,
-    "src": "Source: SpacePolicyOnline, 23 January 2015.",
     "bg": {
      "src": "d4h_pad",
      "ext": "jpg",
-     "cap": "A DELTA IV HEAVY, THE ALLIANCE'S BIGGEST ROCKET, 2014 \u00b7 PHOTO: NASA/RADISLAV SINYAK",
+     "cap": "A Delta IV Heavy, the Alliance's biggest rocket, 2014 \u00b7 Photo: NASA/Radislav Sinyak",
      "b": 0.46
-    }
+    },
+    "fit": [
+     1.282,
+     -2.0,
+     131.0,
+     962.0,
+     390.0
+    ]
    },
    "start": 14.848,
    "dur": 5.62,
@@ -186,7 +194,6 @@
       "k": "clock",
       "y": 90,
       "s": 110,
-      "label": "US AIR FORCE \u00b7 ONE ORDER",
       "keys": [
        [
         [
@@ -245,13 +252,19 @@
      }
     ],
     "seed": 80,
-    "src": "Source: SpacePolicyOnline, 23 January 2015.",
     "bg": {
      "src": "delta_core",
      "ext": "jpg",
-     "cap": "A DELTA IV ROCKET CORE, CAPE CANAVERAL, 2017 \u00b7 PHOTO: NASA/LEIF HEIMBOLD",
+     "cap": "A Delta IV rocket core, Cape Canaveral, 2017 \u00b7 Photo: NASA/Leif Heimbold",
      "b": 0.46
-    }
+    },
+    "fit": [
+     1.129,
+     36.0,
+     79.0,
+     924.0,
+     442.0
+    ]
    },
    "start": 20.468,
    "dur": 7.7,
@@ -279,7 +292,7 @@
      0.15
     ],
     [
-     "stamp",
+     "ui",
      25.888
     ]
    ]
@@ -293,7 +306,7 @@
       "k": "m",
       "y": 200,
       "at": 0.2,
-      "text": "MUSK'S CLAIM: PRICE PER LAUNCH",
+      "text": "Musk's claim: price per launch",
       "s": 26,
       "x": 250
      },
@@ -331,7 +344,14 @@
      }
     ],
     "seed": 81,
-    "src": "Source: SpacePolicyOnline, 23 January 2015. The comparison is Musk's."
+    "src": "The comparison is Musk's.",
+    "fit": [
+     1.5,
+     158.0,
+     67.0,
+     802.0,
+     454.0
+    ]
    },
    "start": 28.168,
    "dur": 4.51,
@@ -409,18 +429,6 @@
       "x": 190
      },
      {
-      "k": "m",
-      "y": 180,
-      "at": [
-       "makes",
-       0.8
-      ],
-      "text": "MADE IN ITS OWN FACTORY",
-      "s": 26,
-      "c": "blue",
-      "x": 900
-     },
-     {
       "k": "shot",
       "src": "koe_parts",
       "y": 520,
@@ -447,7 +455,14 @@
       ]
      }
     ],
-    "seed": 82
+    "seed": 82,
+    "fit": [
+     1.0,
+     -54.0,
+     0.0,
+     1014.0,
+     530.0
+    ]
    },
    "start": 32.678,
    "dur": 11.72,
@@ -621,26 +636,6 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 100,
-      "s": 120,
-      "label": "US COURT OF FEDERAL CLAIMS",
-      "keys": [
-       [
-        [
-         "apr",
-         -0.2
-        ],
-        "APRIL 2014"
-       ]
-      ],
-      "at": [
-       "apr",
-       -0.2
-      ],
-      "x": 170
-     },
-     {
       "k": "logo",
       "y": 440,
       "name": "spacex",
@@ -700,7 +695,13 @@
      }
     ],
     "seed": 84,
-    "src": "Source: SpacePolicyOnline, 23 January 2015."
+    "fit": [
+     1.075,
+     0.0,
+     56.0,
+     960.0,
+     472.0
+    ]
    },
    "start": 52.988,
    "dur": 8.79,
@@ -718,10 +719,6 @@
    ],
    "snd": [
     [
-     "tick",
-     53.398
-    ],
-    [
      "pop",
      58.378
     ],
@@ -730,7 +727,7 @@
      60.008
     ],
     [
-     "stamp",
+     "ui",
      60.808
     ],
     [
@@ -794,7 +791,13 @@
      }
     ],
     "seed": 85,
-    "src": "Source: SpacePolicyOnline, 23 January 2015."
+    "fit": [
+     1.282,
+     142.0,
+     88.0,
+     818.0,
+     440.0
+    ]
    },
    "start": 61.778,
    "dur": 14.42,
@@ -875,17 +878,6 @@
       "x": 640
      },
      {
-      "k": "m",
-      "y": 700,
-      "at": [
-       "goo",
-       0.1
-      ],
-      "text": "THE NEW INVESTORS",
-      "s": 22,
-      "x": 170
-     },
-     {
       "k": "ring",
       "y": 200,
       "share": 0.1,
@@ -900,13 +892,19 @@
      }
     ],
     "seed": 86,
-    "src": "Source: SpaceX's statement, January 2015.",
     "bg": {
      "src": "dscovr",
      "ext": "jpg",
-     "cap": "A FALCON 9 CLIMBS OUT OF CAPE CANAVERAL, 11 FEBRUARY 2015 \u00b7 PHOTO: NASA",
+     "cap": "A Falcon 9 climbs out of Cape Canaveral, 11 February 2015 \u00b7 Photo: NASA",
      "b": 0.62
-    }
+    },
+    "fit": [
+     1.129,
+     16.0,
+     107.0,
+     944.0,
+     414.0
+    ]
    },
    "start": 76.198,
    "dur": 9.13,
@@ -956,7 +954,6 @@
       "k": "clock",
       "y": 130,
       "s": 130,
-      "label": "FIGHTING FOR SURVIVAL",
       "keys": [
        [
         0.2,
@@ -971,7 +968,6 @@
       "k": "clock",
       "y": 470,
       "s": 130,
-      "label": "SIX YEARS LATER",
       "keys": [
        [
         [
@@ -988,17 +984,6 @@
       "x": 170
      },
      {
-      "k": "m",
-      "y": 300,
-      "at": [
-       "worth",
-       -0.3
-      ],
-      "text": "WORTH MORE THAN",
-      "s": 28,
-      "x": 930
-     },
-     {
       "k": "num",
       "y": 350,
       "at": [
@@ -1013,7 +998,13 @@
      }
     ],
     "seed": 87,
-    "src": "Arithmetic from SpaceX's statement: $1B for just under 10%."
+    "fit": [
+     1.328,
+     146.0,
+     126.0,
+     814.0,
+     402.0
+    ]
    },
    "start": 85.328,
    "dur": 6.75,
@@ -1056,7 +1047,6 @@
       "k": "clock",
       "y": 90,
       "s": 110,
-      "label": "THE PENTAGON'S MAIN LAUNCH PROGRAMME",
       "keys": [
        [
         [
@@ -1106,18 +1096,6 @@
       "x": 1000
      },
      {
-      "k": "m",
-      "y": 290,
-      "at": [
-       "n",
-       0.5
-      ],
-      "text": "FLOWN BY SPACEX",
-      "s": 26,
-      "c": "blue",
-      "x": 1006
-     },
-     {
       "k": "shot",
       "src": "sx_launches",
       "y": 806,
@@ -1131,7 +1109,24 @@
      }
     ],
     "seed": 88,
-    "src": "Source: SpaceX Form S-1."
+    "bg": {
+     "src": "fh_stp2",
+     "ext": "jpg",
+     "cap": "A Falcon Heavy climbs out on a Defense Department mission, 25 June 2019 \u00b7 Photo: NASA/Joel Kowsky",
+     "rect": [
+      1020,
+      0,
+      900,
+      1080
+     ],
+     "mask": "l",
+     "b": 1.0,
+     "pos": "96% 50%",
+     "zoom": [
+      1.3,
+      1.2
+     ]
+    }
    },
    "start": 92.078,
    "dur": 9.24,
@@ -1171,31 +1166,6 @@
    "props": {
     "els": [
      {
-      "k": "num",
-      "y": 100,
-      "at": [
-       "amt",
-       -0.6
-      ],
-      "to": 13.7,
-      "unit": "B",
-      "s": 280,
-      "dec": 1,
-      "dur": 1.1,
-      "x": 170
-     },
-     {
-      "k": "m",
-      "y": 430,
-      "at": [
-       "amt",
-       0.3
-      ],
-      "text": "NATIONAL-SECURITY LAUNCH CONTRACTS",
-      "s": 26,
-      "x": 180
-     },
-     {
       "k": "shot",
       "src": "s1_nssl",
       "y": 580,
@@ -1232,13 +1202,52 @@
        "holds",
        0.4
       ]
+     },
+     {
+      "k": "zthrough",
+      "y": 0,
+      "amt": [
+       "amt",
+       0
+      ],
+      "to": [
+       "to",
+       0
+      ],
+      "sfx": [
+       [
+        "roll",
+        [
+         "amt",
+         -0.6
+        ],
+        "@amt+0.5"
+       ],
+       [
+        "land",
+        [
+         "amt",
+         0.5
+        ]
+       ],
+       [
+        "ticks",
+        [
+         "to",
+         -0.5
+        ],
+        8,
+        0.15
+       ]
+      ],
+      "cx": true
      }
     ],
     "seed": 89,
     "bg": {
      "src": "f9_vandy",
      "ext": "jpg",
-     "cap": "A FALCON 9 AT VANDENBERG, CALIFORNIA, NOVEMBER 2021 \u00b7 PHOTO: NASA/BILL INGALLS",
+     "cap": "A Falcon 9 at Vandenberg, California, November 2021 \u00b7 Photo: NASA/Bill Ingalls",
      "b": 0.5,
      "pos": "50% 30%"
     }
@@ -1258,15 +1267,6 @@
    ],
    "snd": [
     [
-     "roll",
-     103.598,
-     104.698
-    ],
-    [
-     "land",
-     104.698
-    ],
-    [
      "paper",
      101.448
     ],
@@ -1277,6 +1277,21 @@
     [
      "mark",
      106.908
+    ],
+    [
+     "roll",
+     103.598,
+     104.698
+    ],
+    [
+     "land",
+     104.698
+    ],
+    [
+     "ticks",
+     106.608,
+     8,
+     0.15
     ]
    ]
   },
@@ -1335,9 +1350,16 @@
     "bg": {
      "src": "fh_psyche",
      "ext": "jpg",
-     "cap": "FALCON HEAVY, OCTOBER 2023 \u00b7 PHOTO: NASA/KEVIN O'CONNELL",
+     "cap": "Falcon Heavy, October 2023 \u00b7 Photo: NASA/Kevin O'Connell",
      "b": 0.44
-    }
+    },
+    "fit": [
+     1.219,
+     14.0,
+     61.0,
+     946.0,
+     460.0
+    ]
    },
    "start": 108.818,
    "dur": 3.95,
@@ -1372,7 +1394,6 @@
       "k": "clock",
       "y": 100,
       "s": 120,
-      "label": "MEANWHILE",
       "keys": [
        [
         [
@@ -1486,7 +1507,14 @@
       "x": 1380
      }
     ],
-    "seed": 91
+    "seed": 91,
+    "fit": [
+     1.0,
+     -19.0,
+     48.0,
+     988.0,
+     480.0
+    ]
    },
    "start": 112.768,
    "dur": 10.374,

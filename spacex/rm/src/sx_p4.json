@@ -21,7 +21,11 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2006\u201312"
+    "era": "2006\u201312",
+    "photo": "cargo_app23",
+    "cap": "A cargo Dragon approaches the Space Station, June 2023 \u00b7 Photo: NASA",
+    "pos": "30% 50%",
+    "b": 0.85
    },
    "start": 0.0,
    "dur": 9.6,
@@ -36,31 +40,28 @@
    "props": {
     "els": [
      {
-      "k": "clock",
-      "y": 330,
-      "s": 380,
-      "label": "REWIND",
-      "keys": [
+      "k": "zrewind",
+      "y": 0,
+      "back": [
+       "back",
+       0
+      ],
+      "sfx": [
        [
-        0,
-        "2008"
-       ],
-       [
+        "rewind",
         [
          "back",
-         -0.1
-        ],
-        "2007"
+         -0.15
+        ]
        ],
        [
+        "land",
         [
          "back",
-         0.45
-        ],
-        "2006"
+         1.35
+        ]
        ]
       ],
-      "at": 0,
       "cx": true
      }
     ],
@@ -81,16 +82,12 @@
    ],
    "snd": [
     [
-     "tick",
-     9.6
+     "rewind",
+     11.43
     ],
     [
-     "tick",
-     11.48
-    ],
-    [
-     "tick",
-     12.03
+     "land",
+     12.93
     ]
    ]
   },
@@ -135,17 +132,6 @@
       "x": 866
      },
      {
-      "k": "m",
-      "y": 500,
-      "at": [
-       "gone",
-       0
-      ],
-      "text": "AFTER THAT, THE ONLY WAY UP",
-      "s": 24,
-      "x": 866
-     },
-     {
       "k": "t",
       "y": 550,
       "at": [
@@ -162,7 +148,6 @@
       "k": "clock",
       "y": 730,
       "s": 120,
-      "label": "LAST SHUTTLE FLIGHT",
       "keys": [
        [
         [
@@ -180,7 +165,13 @@
      }
     ],
     "seed": 62,
-    "src": "Source: NASA."
+    "fit": [
+     1.0,
+     52.0,
+     16.0,
+     908.0,
+     510.0
+    ]
    },
    "start": 13.239,
    "dur": 10.61,
@@ -207,7 +198,7 @@
      13.239
     ],
     [
-     "stamp",
+     "ui",
      14.539
     ],
     [
@@ -221,26 +212,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "clock",
-      "y": 90,
-      "s": 120,
-      "label": "NASA TRIES SOMETHING NEW",
-      "keys": [
-       [
-        [
-         "aug",
-         -0.2
-        ],
-        "AUGUST 2006"
-       ]
-      ],
-      "at": [
-       "aug",
-       -0.2
-      ],
-      "x": 150
-     },
      {
       "k": "logo",
       "y": 400,
@@ -315,17 +286,6 @@
       "x": 1520
      },
      {
-      "k": "m",
-      "y": 920,
-      "at": [
-       "ship",
-       0
-      ],
-      "text": "TO DEVELOP:\nA CARGO SHIP",
-      "s": 22,
-      "x": 1500
-     },
-     {
       "k": "shot",
       "src": "sp_cots",
       "y": 110,
@@ -336,8 +296,7 @@
       "at": 3.0
      }
     ],
-    "seed": 63,
-    "src": "NASA Johnson Space Center oral history, 15 January 2013; Ashlee Vance."
+    "seed": 63
    },
    "start": 23.849,
    "dur": 11.46,
@@ -356,10 +315,6 @@
     "p4_04"
    ],
    "snd": [
-    [
-     "tick",
-     24.329
-    ],
     [
      "pop",
      26.649
@@ -407,7 +362,7 @@
        "worth",
        0.5
       ],
-      "text": "COMMERCIAL ORBITAL TRANSPORTATION SERVICES \u00b7 2006",
+      "text": "Commercial Orbital Transportation Services, 2006",
       "s": 24,
       "x": 170
      },
@@ -462,7 +417,14 @@
       ]
      }
     ],
-    "seed": 64
+    "seed": 64,
+    "fit": [
+     1.0,
+     8.0,
+     50.0,
+     952.0,
+     478.0
+    ]
    },
    "start": 35.309,
    "dur": 8.94,
@@ -594,7 +556,14 @@
       ]
      }
     ],
-    "seed": 65
+    "seed": 65,
+    "fit": [
+     1.093,
+     -2.0,
+     -18.0,
+     962.0,
+     546.0
+    ]
    },
    "start": 44.249,
    "dur": 20.47,
@@ -701,7 +670,14 @@
       "at": 0.2
      }
     ],
-    "seed": 66
+    "seed": 66,
+    "fit": [
+     1.0,
+     -20.0,
+     124.0,
+     980.0,
+     404.0
+    ]
    },
    "start": 64.719,
    "dur": 7.49,
@@ -744,7 +720,6 @@
       "k": "clock",
       "y": 120,
       "s": 150,
-      "label": "FALCON 9 \u00b7 FIRST FLIGHT",
       "keys": [
        [
         [
@@ -779,7 +754,7 @@
        "flies",
        0.4
       ],
-      "text": "NINE MERLIN ENGINES",
+      "text": "nine Merlin engines",
       "s": 24,
       "x": 1190
      },
@@ -797,13 +772,19 @@
      }
     ],
     "seed": 67,
-    "src": "Source: SpaceX Form S-1; NASA oral history.",
     "bg": {
      "src": "f9_hangar",
      "ext": "jpg",
-     "cap": "A FALCON 9 FIRST STAGE IN SPACEX'S HANGAR AT CAPE CANAVERAL, 2012 \u00b7 PHOTO: NASA",
+     "cap": "A Falcon 9 first stage in SpaceX's hangar at Cape Canaveral, 2012 \u00b7 Photo: NASA",
      "b": 0.46
-    }
+    },
+    "fit": [
+     1.104,
+     26.0,
+     5.0,
+     934.0,
+     516.0
+    ]
    },
    "start": 72.209,
    "dur": 5.62,
@@ -830,7 +811,7 @@
      0.06
     ],
     [
-     "stamp",
+     "ui",
      76.349
     ]
    ]
@@ -880,14 +861,20 @@
      }
     ],
     "seed": 68,
-    "src": "Source: Space.com, March 2012.",
     "bg": {
      "src": "full_moon",
      "ext": "jpg",
-     "cap": "THE MOON, FROM THE SPACE STATION, 2006 \u00b7 PHOTO: NASA",
+     "cap": "The Moon, from the Space Station, 2006 \u00b7 Photo: NASA",
      "b": 0.62,
      "pos": "50% 40%"
-    }
+    },
+    "fit": [
+     1.5,
+     166.0,
+     -15.0,
+     794.0,
+     536.0
+    ]
    },
    "start": 77.829,
    "dur": 11.383,
@@ -916,7 +903,7 @@
      80.859
     ],
     [
-     "stamp",
+     "ui",
      84.529
     ]
    ]
@@ -938,7 +925,7 @@
       "k": "m",
       "y": 280,
       "at": 0.4,
-      "text": "60 MINUTES \u00b7 MARCH 2012",
+      "text": "60 Minutes, March 2012",
       "s": 24,
       "x": 190
      },
@@ -980,7 +967,13 @@
      }
     ],
     "seed": 69,
-    "src": "Source: Space.com, March 2012."
+    "fit": [
+     1.08,
+     -24.0,
+     96.0,
+     984.0,
+     432.0
+    ]
    },
    "start": 89.212,
    "dur": 9.21,
@@ -1038,7 +1031,6 @@
       "k": "clock",
       "y": 150,
       "s": 110,
-      "label": "THE TEST",
       "keys": [
        [
         [
@@ -1064,17 +1056,6 @@
        -0.2
       ],
       "x": 220
-     },
-     {
-      "k": "m",
-      "y": 800,
-      "at": [
-       "sends",
-       0
-      ],
-      "text": "DRAGON",
-      "s": 26,
-      "x": 262
      }
     ],
     "seed": 70
@@ -1112,7 +1093,6 @@
       "k": "clock",
       "y": 120,
       "s": 150,
-      "label": "DRAGON \u00b7 FINAL APPROACH",
       "keys": [
        [
         0.2,
@@ -1177,7 +1157,13 @@
      }
     ],
     "seed": 71,
-    "src": "NASA Johnson Space Center oral history, 15 January 2013."
+    "fit": [
+     1.0,
+     -16.0,
+     102.0,
+     976.0,
+     426.0
+    ]
    },
    "start": 105.202,
    "dur": 8.15,
@@ -1269,7 +1255,14 @@
       "at": 0.2
      }
     ],
-    "seed": 72
+    "seed": 72,
+    "fit": [
+     1.0,
+     -20.0,
+     118.0,
+     980.0,
+     410.0
+    ]
    },
    "start": 113.352,
    "dur": 4.15,
@@ -1311,7 +1304,6 @@
       "k": "clock",
       "y": 80,
       "s": 100,
-      "label": "CAPTURE",
       "keys": [
        [
         [
@@ -1328,25 +1320,10 @@
       "x": 150
      },
      {
-      "k": "arm",
-      "y": 250,
-      "w": 1200,
-      "h": 560,
-      "at": [
-       "don",
-       -0.4
-      ],
-      "dockAt": [
-       "grabs",
-       0.15
-      ],
-      "x": 250
-     },
-     {
       "k": "comm",
-      "y": 90,
-      "w": 800,
-      "s": 46,
+      "y": 360,
+      "w": 830,
+      "s": 62,
       "title": "STATION TO HOUSTON",
       "lines": [
        {
@@ -1358,11 +1335,31 @@
         ]
        }
       ],
-      "x": 1010
+      "x": 1030
      }
     ],
     "seed": 73,
-    "src": "Source: collectSPACE, 25 May 2012."
+    "bg": {
+     "src": "dragon_namib",
+     "ext": "jpg",
+     "cap": "Dragon closes on the station over the Namib Desert, 25 May 2012 \u00b7 Photo: NASA",
+     "rect": [
+      0,
+      0,
+      1080,
+      1080
+     ],
+     "mask": "r",
+     "b": 0.9,
+     "capL": true
+    },
+    "fit": [
+     1.0,
+     -12.0,
+     177.0,
+     1006.0,
+     344.0
+    ]
    },
    "start": 117.502,
    "dur": 9.6,
@@ -1528,7 +1525,13 @@
      }
     ],
     "seed": 75,
-    "src": "Source: collectSPACE, 25 May 2012."
+    "fit": [
+     1.165,
+     36.0,
+     -2.0,
+     924.0,
+     530.0
+    ]
    },
    "start": 131.452,
    "dur": 5.23,
@@ -1571,17 +1574,6 @@
       "x": 330
      },
      {
-      "k": "m",
-      "y": 920,
-      "at": [
-       "rocket",
-       0
-      ],
-      "text": "A ROCKET",
-      "s": 24,
-      "x": 290
-     },
-     {
       "k": "veh",
       "y": 440,
       "kind": "dragon",
@@ -1593,17 +1585,6 @@
       "x": 760
      },
      {
-      "k": "m",
-      "y": 920,
-      "at": [
-       "ship",
-       0
-      ],
-      "text": "A SPACESHIP",
-      "s": 24,
-      "x": 830
-     },
-     {
       "k": "logo",
       "y": 540,
       "name": "nasa",
@@ -1613,26 +1594,22 @@
        -0.2
       ],
       "x": 1180
-     },
-     {
-      "k": "m",
-      "y": 920,
-      "at": [
-       "cust",
-       0
-      ],
-      "text": "A CUSTOMER",
-      "s": 24,
-      "x": 1340
      }
     ],
     "seed": 76,
     "bg": {
      "src": "f9_pad",
      "ext": "jpg",
-     "cap": "FALCON 9 AND DRAGON AT CAPE CANAVERAL, OCTOBER 2012 \u00b7 PHOTO: NASA",
+     "cap": "Falcon 9 and Dragon at Cape Canaveral, October 2012 \u00b7 Photo: NASA",
      "b": 0.38
-    }
+    },
+    "fit": [
+     1.102,
+     -72.0,
+     23.0,
+     1032.0,
+     498.0
+    ]
    },
    "start": 136.682,
    "dur": 5.73,

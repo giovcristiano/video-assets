@@ -22,11 +22,19 @@ export const VEH = {
   dragon: {m: 8.1, a: 2.2, d: (H, p) => <g {...p}><path d={`M40,0 L60,0 L82,${H * .52} L18,${H * .52} Z`}/><rect x={20} y={H * .52} width={60} height={H * .48}/><path d={`M20,${H * .6} L4,${H * .66} L4,${H * .94} L20,${H * .9} M80,${H * .6} L96,${H * .66} L96,${H * .94} L80,${H * .9}`}/></g>},
 };
 // a vehicle at pixel height h; w follows from its aspect. flame = length of the exhaust in body widths (0 = off)
-export const Vehicle = ({kind = 'falcon9', h = 400, c = '#fff', fill = '#0a0f16', sw = 2.2, flame = 0, t = 0, style, dash}) => { const V = VEH[kind]; const w = h / V.a * (100 / (kind === 'heavy' ? 66 : kind === 'dragon' ? 92 : 46)); const H = 100 * h / w;
+// (fourth pass) solid, shaded bodies instead of wireframes: white for Falcon and Dragon, steel for Starship. A dashed outline is kept only for a rocket that does not exist yet.
+const STEEL = new Set(['starship', 'ship', 'booster']);
+export const Vehicle = ({kind = 'falcon9', h = 400, c = '#fff', fill, sw = 2.2, flame = 0, t = 0, style, dash}) => { const V = VEH[kind]; const w = h / V.a * (100 / (kind === 'heavy' ? 66 : kind === 'dragon' ? 92 : 46)); const H = 100 * h / w;
+  const plain = c === '#fff' || c === SX.text || c === SX.sub || c === SX.ice || c === SX.dim; const gid = `vg-${kind}-${STEEL.has(kind) ? 's' : 'w'}`; const dimmed = c === SX.sub || c === SX.dim;
+  const solid = !dash && !fill;
   return <svg width={w} height={h * (1 + (flame > 0 ? .5 : 0))} viewBox={`0 0 100 ${H * (1 + (flame > 0 ? .5 : 0))}`} style={{display: 'block', overflow: 'visible', ...style}}>
+    <defs><linearGradient id={gid} x1="0" y1="0" x2="1" y2="0">{STEEL.has(kind)
+      ? <><stop offset="0%" stopColor="#4c5661"/><stop offset="30%" stopColor="#dfe5eb"/><stop offset="55%" stopColor="#aab4be"/><stop offset="100%" stopColor="#4a535d"/></>
+      : <><stop offset="0%" stopColor="#8e98a3"/><stop offset="32%" stopColor="#ffffff"/><stop offset="62%" stopColor="#e3e8ed"/><stop offset="100%" stopColor="#7c8691"/></>}</linearGradient></defs>
     {flame > 0 && <path d={`M${kind === 'heavy' ? 20 : 34},${H} Q50,${H + H * .34 * flame * (1 + .08 * Math.sin(t * 31))} ${kind === 'heavy' ? 80 : 66},${H} Z`} fill={SX.flame} opacity={.92}/>}
     {flame > 0 && <path d={`M42,${H} Q50,${H + H * .17 * flame * (1 + .1 * Math.sin(t * 43 + 1))} 58,${H} Z`} fill="#fff" opacity={.9}/>}
-    {V.d(H, {fill, stroke: c, strokeWidth: sw * 100 / w, strokeLinejoin: 'round', strokeLinecap: 'round', strokeDasharray: dash})}</svg>; };
+    <g opacity={solid && dimmed ? .62 : 1}>{V.d(H, solid ? {fill: `url(#${gid})`, stroke: plain ? '#0b1016' : c, strokeWidth: (plain ? 1.5 : 3) * 100 / w, strokeLinejoin: 'round', strokeLinecap: 'round'}
+      : {fill: fill || 'none', stroke: c, strokeWidth: sw * 100 / w, strokeLinejoin: 'round', strokeLinecap: 'round', strokeDasharray: dash})}</g></svg>; };
 export const vw = (kind, h) => h / VEH[kind].a * (100 / (kind === 'heavy' ? 66 : kind === 'dragon' ? 92 : 46));
 
 // ---- line-up to scale with dimension lines, the way a general-arrangement drawing shows it. items: [{kind, name, at, note, hi}] ; px = pixels per metre
@@ -48,13 +56,13 @@ export const Profile = ({t, w = 1200, h = 520, pts, ev = [], go, fail, back, veh
   const seen = path.filter((_, i) => i / N <= u + .0001); const [vx, vy] = at(u); const [ax, ay] = at(Math.min(1, u + .01)); const rot = Math.atan2(ax - vx, -(ay - vy)) * 180 / Math.PI; const dead = fail && t >= fail.at;
   return <div style={{width: w, height: h + 60, position: 'relative'}}>
     <svg width={w} height={h + 60} style={{overflow: 'visible'}}>
-      {ground && <line x1={-40} y1={h} x2={w + 40} y2={h} stroke={hexA('#ffffff', .3)} strokeWidth={2}/>}
-      <polyline points={path.map(p => p.join(',')).join(' ')} fill="none" stroke={hexA('#ffffff', .14)} strokeWidth={2} strokeDasharray="3 9"/>
-      {seen.length > 1 && <polyline points={seen.map(p => p.join(',')).join(' ')} fill="none" stroke={dead ? SX.red : c} strokeWidth={3.5} strokeLinecap="round"/>}
+      {ground && <line x1={-40} y1={h} x2={w + 40} y2={h} stroke={hexA('#ffffff', .45)} strokeWidth={4}/>}
+      <polyline points={path.map(p => p.join(',')).join(' ')} fill="none" stroke={hexA('#ffffff', .22)} strokeWidth={3} strokeDasharray="4 12" strokeLinecap="round"/>
+      {seen.length > 1 && <polyline points={seen.map(p => p.join(',')).join(' ')} fill="none" stroke={dead ? SX.red : c} strokeWidth={7} strokeLinecap="round"/>}
       {back && (() => { const B = back.pts.map(([x, y]) => [x * w, h - y * h]); const kb = eio(seg(t, back.at, back.at + (back.d || 2))); if (t < back.at) return null; const n = 50; const pp = Array.from({length: n + 1}, (_, i) => q2(B[0], B[1], B[2], i / n * kb));
-        return <polyline points={pp.map(p => p.join(',')).join(' ')} fill="none" stroke={back.c || SX.green} strokeWidth={3.5} strokeLinecap="round"/>; })()}
+        return <polyline points={pp.map(p => p.join(',')).join(' ')} fill="none" stroke={back.c || SX.green} strokeWidth={7} strokeLinecap="round"/>; })()}
       {ev.map((e, i) => { const [x, y] = at(e.u); const k = eo5(seg(t, e.at, e.at + .35)); if (t < e.at) return null; const col = e.c || '#fff';
-        return <g key={i}><circle cx={x} cy={y} r={9 * k} fill={SX.bg} stroke={col} strokeWidth={3}/>{e.x && <path d={`M${x - 15},${y - 15} L${x + 15},${y + 15} M${x + 15},${y - 15} L${x - 15},${y + 15}`} stroke={SX.red} strokeWidth={5} strokeLinecap="round" opacity={k}/>}</g>; })}
+        return <g key={i}><circle cx={x} cy={y} r={13 * k} fill={SX.bg} stroke={col} strokeWidth={5}/>{e.x && <path d={`M${x - 15},${y - 15} L${x + 15},${y + 15} M${x + 15},${y - 15} L${x - 15},${y + 15}`} stroke={SX.red} strokeWidth={5} strokeLinecap="round" opacity={k}/>}</g>; })}
     </svg>
     {!dead && go && t >= go[0] && <div style={{position: 'absolute', left: vx, top: vy, transform: `translate(-50%, -50%) rotate(${rot}deg)`}}><Vehicle kind={veh} h={vh} flame={u < umax - .002 ? flame : 0} t={t} sw={2.4}/></div>}
     {dead && <div style={{position: 'absolute', left: vx - 32, top: vy - 32, width: 64, height: 64, opacity: seg(t, fail.at, fail.at + .2)}}><svg width={64} height={64}><path d="M8,8 L56,56 M56,8 L8,56" stroke={SX.red} strokeWidth={7} strokeLinecap="round"/></svg></div>}
@@ -71,12 +79,12 @@ export const Catch = ({t, at = 0, arms, veh = 'ship', h = 760, vh = 300, land = 
   return <div style={{width: 560, height: h, position: 'relative', opacity: clamp(k * 1.5)}}>
     <svg width={560} height={h} style={{overflow: 'visible'}}>
       <line x1={-80} y1={h} x2={600} y2={h} stroke={hexA('#ffffff', .3)} strokeWidth={2}/>
-      {Array.from({length: 11}, (_, i) => { const y0 = h - (i + 1) * (h - 20) / 11, y1 = h - i * (h - 20) / 11; return <g key={i} stroke={SX.sub} strokeWidth={2} fill="none"><rect x={tx} y={y0} width={tw} height={y1 - y0}/><path d={`M${tx},${y0} L${tx + tw},${y1} M${tx + tw},${y0} L${tx},${y1}`} opacity={.5}/></g>; })}
+      {Array.from({length: 11}, (_, i) => { const y0 = h - (i + 1) * (h - 20) / 11, y1 = h - i * (h - 20) / 11; return <g key={i} stroke="#d0d2d4" strokeWidth={3.5} fill="none"><rect x={tx} y={y0} width={tw} height={y1 - y0}/><path d={`M${tx},${y0} L${tx + tw},${y1} M${tx + tw},${y0} L${tx},${y1}`} opacity={.5}/></g>; })}
       <rect x={tx - 8} y={12} width={tw + 16} height={14} fill={SX.sub}/><path d={`M${tx + tw / 2},12 L${tx + tw / 2},-40`} stroke={SX.sub} strokeWidth={3}/>
-      {[-1, 1].map(s => { const open = (1 - ka) * 30 * s; const y = armY + (s < 0 ? -6 : 6); return <g key={s} transform={`rotate(${open} ${tx + tw} ${armY})`}><rect x={tx + tw} y={y - 7} width={270} height={14} fill={ka > .9 ? SX.green : '#fff'}/><rect x={tx + tw} y={y - 7 + s * 14} width={90} height={8} fill={hexA('#ffffff', .4)}/></g>; })}
+      {[-1, 1].map(s => { const open = (1 - ka) * 30 * s; const y = armY + (s < 0 ? -6 : 6); return <g key={s} transform={`rotate(${open} ${tx + tw} ${armY})`}><rect x={tx + tw} y={y - 8} width={270} height={16} fill="#fff"/><rect x={tx + tw} y={y - 7 + s * 14} width={90} height={8} fill={hexA('#ffffff', .4)}/></g>; })}
     </svg>
     <div style={{position: 'absolute', left: cxv - w / 2 + sway, top: vy}}><Vehicle kind={veh} h={vh} flame={ka < 1 ? .55 : 0} t={t} sw={2.6}/></div>
-    {label && ka > 0 && <div style={{position: 'absolute', left: cxv + w / 2 + 60, top: armY - 26, ...fadeIn(t, arms + .3, .3)}}><div style={{border: `2px solid ${SX.green}`, padding: '8px 18px'}}><Mono s={26} c={SX.green} w={700} ls={4}>{label}</Mono></div></div>}
+    {label && ka > 0 && <div style={{position: 'absolute', left: cxv + w / 2 + 40, top: armY + 60, display: 'flex', alignItems: 'center', gap: 16, ...fadeIn(t, arms + .3, .3)}}><div style={{width: 30, height: 30, borderRadius: 15, border: '4px solid #fff', boxSizing: 'border-box', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><div style={{width: 12, height: 12, borderRadius: 6, background: '#fff'}}/></div><T s={32} w={700} up ls={4}>{label}</T></div>}
   </div>; };
 
 // ---- small flights that end in a cross (or a tick): the record at a glance. items: [{label, sub, at, ok, hgt}]
@@ -86,7 +94,7 @@ export const Tries = ({t, items, w = 1500, h = 420, veh = 'falcon1'}) => { const
     {items.map((it, i) => { if (t < it.at) return null; const k = eio(seg(t, it.at, it.at + (it.d || 1.1))); const top = (it.hgt ?? .7) * h; const x0 = i * cw + cw * .22, x1 = i * cw + cw * .66; const n = 40; const u = k;
       const pts = Array.from({length: n + 1}, (_, j) => q2([x0, h], [x0 + (x1 - x0) * .25, h - top * 1.25], [x1, h - top], j / n * u)); const [ex, ey] = pts[pts.length - 1]; const done = k >= 1;
       return <div key={i}>
-        <svg width={w} height={h + 110} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}><polyline points={pts.map(p => p.join(',')).join(' ')} fill="none" stroke={done ? (it.ok ? SX.green : SX.red) : '#fff'} strokeWidth={3.5} strokeLinecap="round"/>
+        <svg width={w} height={h + 110} style={{position: 'absolute', left: 0, top: 0, overflow: 'visible'}}><polyline points={pts.map(p => p.join(',')).join(' ')} fill="none" stroke={done ? (it.ok ? SX.green : SX.red) : '#fff'} strokeWidth={7} strokeLinecap="round"/>
           {done && !it.ok && <path d={`M${ex - 20},${ey - 20} L${ex + 20},${ey + 20} M${ex + 20},${ey - 20} L${ex - 20},${ey + 20}`} stroke={SX.red} strokeWidth={7} strokeLinecap="round" opacity={seg(t, it.at + (it.d || 1.1), it.at + (it.d || 1.1) + .15)}/>}
           {done && it.ok && <circle cx={ex} cy={ey} r={18} fill="none" stroke={SX.green} strokeWidth={5}/>}</svg>
         {!done && <div style={{position: 'absolute', left: ex, top: ey, transform: 'translate(-50%,-60%) rotate(18deg)'}}><Vehicle kind={veh} h={74} flame={.7} t={t}/></div>}

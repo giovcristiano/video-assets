@@ -13,7 +13,7 @@
        "nov",
        -0.1
       ],
-      "text": "14 NOVEMBER 2026",
+      "text": "14 November 2026",
       "s": 30,
       "c": "text",
       "x": 150
@@ -25,7 +25,7 @@
        "nov",
        0.3
       ],
-      "text": "STARSHIP \u00b7 FLIGHT 15",
+      "text": "Starship, flight 15",
       "s": 20,
       "x": 150
      },
@@ -104,7 +104,7 @@
        "fifty",
        0.3
       ],
-      "text": "TALL \u00b7 STEEL",
+      "text": "tall \u00b7 steel",
       "s": 20,
       "x": 1574
      },
@@ -172,7 +172,7 @@
     "bg": {
      "src": "moonset",
      "ext": "jpg",
-     "cap": "EARTH'S HORIZON FROM THE SPACE STATION, DECEMBER 2022 \u00b7 PHOTO: NASA",
+     "cap": "Earth's horizon from the Space Station, December 2022 \u00b7 Photo: NASA",
      "rect": [
       0,
       500,
@@ -356,7 +356,7 @@
    ],
    "snd": [
     [
-     "stamp",
+     "ui",
      10.48
     ],
     [
@@ -393,7 +393,7 @@
       "k": "m",
       "y": 300,
       "at": 0.4,
-      "text": "STARBASE \u00b7 PAD 2 \u00b7 3:20 P.M.",
+      "text": "Starbase, pad 2 \u00b7 3:20 p.m.",
       "s": 24,
       "x": 1240
      },
@@ -411,7 +411,7 @@
       "k": "m",
       "y": 530,
       "at": 0.7,
-      "text": "HOURS AND MINUTES AFTER LIFTOFF",
+      "text": "hours and minutes after liftoff",
       "s": 20,
       "x": 1240
      }
@@ -421,7 +421,7 @@
     "bg": {
      "src": "sxs_arms",
      "ext": "jpg",
-     "cap": "BEFORE THE FLIGHT: A STARSHIP IN THE TOWER'S ARMS \u00b7 IMAGE: SPACEX (SPACEX.COM, 7 NOV 2026)",
+     "cap": "Before the flight: a Starship in the tower's arms \u00b7 Image: SpaceX (spacex.com, 7 Nov 2026)",
      "rect": [
       0,
       0,
@@ -499,7 +499,14 @@
      }
     ],
     "seed": 4,
-    "flat": true
+    "flat": true,
+    "fit": [
+     1.0,
+     -42.0,
+     18.0,
+     1002.0,
+     502.0
+    ]
    },
    "start": 19.81,
    "dur": 3.89,
@@ -536,7 +543,7 @@
       "k": "m",
       "y": 150,
       "at": 0.3,
-      "text": "EVERYTHING LAUNCHED TO ORBIT \u00b7 2025 \u00b7 BY MASS",
+      "text": "Everything launched to orbit in 2025, by mass",
       "s": 26,
       "x": 190
      },
@@ -573,14 +580,21 @@
      }
     ],
     "seed": 5,
-    "src": "Source: SpaceX Form S-1, filed 20 May 2026. Share of all mass launched to orbit in 2025.",
+    "src": "Share of all mass launched to orbit in 2025.",
     "bg": {
      "src": "limb_sunset",
      "ext": "jpg",
-     "cap": "SUNSET FROM THE SPACE STATION, 2010 \u00b7 PHOTO: NASA",
+     "cap": "Sunset from the Space Station, 2010 \u00b7 Photo: NASA",
      "b": 0.5,
      "pos": "50% 42%"
-    }
+    },
+    "fit": [
+     1.129,
+     16.0,
+     23.0,
+     944.0,
+     498.0
+    ]
    },
    "start": 23.7,
    "dur": 6.51,
@@ -622,7 +636,7 @@
       "k": "m",
       "y": 330,
       "at": 0.5,
-      "text": "ACTIVE, STEERABLE SATELLITES IN ORBIT",
+      "text": "Active, steerable satellites in orbit",
       "s": 24,
       "x": 1010
      },
@@ -653,7 +667,13 @@
      }
     ],
     "seed": 6,
-    "src": "Source: SpaceX Form S-1 (\"roughly 75% of active maneuverable satellites\"), as of 31 March 2026."
+    "fit": [
+     1.156,
+     110.0,
+     -26.0,
+     850.0,
+     554.0
+    ]
    },
    "start": 30.21,
    "dur": 5.71,
@@ -683,7 +703,7 @@
       "k": "clock",
       "y": 150,
       "s": 150,
-      "label": "NASDAQ \u00b7 FIRST DAY OF TRADING",
+      "label": "Nasdaq \u00b7 first day of trading",
       "keys": [
        [
         [
@@ -763,7 +783,14 @@
       ]
      }
     ],
-    "seed": 7
+    "seed": 7,
+    "fit": [
+     1.101,
+     -4.0,
+     0.0,
+     964.0,
+     528.0
+    ]
    },
    "start": 35.92,
    "dur": 9.1,
@@ -810,7 +837,7 @@
       "k": "clock",
       "y": 130,
       "s": 150,
-      "label": "EIGHTEEN YEARS EARLIER",
+      "label": "Eighteen years earlier",
       "keys": [
        [
         0,
@@ -879,7 +906,14 @@
       "x": 170
      }
     ],
-    "seed": 8
+    "seed": 8,
+    "fit": [
+     1.077,
+     -18.0,
+     4.0,
+     978.0,
+     524.0
+    ]
    },
    "start": 45.02,
    "dur": 7.0,
@@ -928,7 +962,7 @@
      50.08
     ],
     [
-     "stamp",
+     "ui",
      49.93
     ]
    ]
@@ -999,12 +1033,19 @@
        "fourth",
        0.1
       ],
-      "text": "ELON MUSK \u00b7 TO CBS, 2014",
+      "text": "Elon Musk, to CBS, 2014",
       "s": 22,
       "x": 626
      }
     ],
-    "seed": 9
+    "seed": 9,
+    "fit": [
+     1.187,
+     70.0,
+     50.0,
+     890.0,
+     478.0
+    ]
    },
    "start": 52.02,
    "dur": 3.75,
@@ -1158,7 +1199,7 @@
        "pay",
        -0.2
       ],
-      "text": "ELON MUSK'S SHARE AWARD \u00b7 13 JANUARY 2026",
+      "text": "Elon Musk's share award, 13 January 2026",
       "s": 24,
       "x": 210
      },
@@ -1215,7 +1256,13 @@
      }
     ],
     "seed": 11,
-    "src": "Source: SpaceX Form S-1, filed with the US Securities and Exchange Commission on 20 May 2026."
+    "fit": [
+     1.147,
+     8.0,
+     74.0,
+     952.0,
+     454.0
+    ]
    },
    "start": 60.62,
    "dur": 10.76,
@@ -1294,7 +1341,12 @@
      "The Merger",
      "The Price"
     ],
-    "era": "2001\u201302"
+    "era": "2001\u201302",
+    "photo": "mars_hubble",
+    "cap": "Mars, seen by the Hubble Space Telescope \u00b7 Photo: NASA/JPL",
+    "pos": "100% 50%",
+    "b": 0.9,
+    "pfit": "contain"
    },
    "start": 72.28,
    "dur": 9.6,
@@ -1312,7 +1364,6 @@
       "k": "clock",
       "y": 100,
       "s": 190,
-      "label": "THE YEAR",
       "keys": [
        [
         0.2,
@@ -1333,17 +1384,6 @@
       "photo": "p_musk_14w",
       "pos": "50% 30%",
       "note": "photo: 2014"
-     },
-     {
-      "k": "m",
-      "y": 400,
-      "at": [
-       "two",
-       0
-      ],
-      "text": "BUILT AND SOLD",
-      "s": 24,
-      "x": 780
      },
      {
       "k": "logo",
@@ -1368,28 +1408,6 @@
       "x": 1200
      },
      {
-      "k": "m",
-      "y": 670,
-      "at": [
-       "zip",
-       0.1
-      ],
-      "text": "COMPANY ONE",
-      "s": 20,
-      "x": 780
-     },
-     {
-      "k": "m",
-      "y": 670,
-      "at": [
-       "pay",
-       0.1
-      ],
-      "text": "COMPANY TWO",
-      "s": 20,
-      "x": 1200
-     },
-     {
       "k": "rule",
       "y": 800,
       "w": 960,
@@ -1397,18 +1415,6 @@
        "obs",
        -0.3
       ],
-      "c": "flame",
-      "x": 780
-     },
-     {
-      "k": "m",
-      "y": 830,
-      "at": [
-       "obs",
-       -0.1
-      ],
-      "text": "AND THEN",
-      "s": 24,
       "c": "flame",
       "x": 780
      }
@@ -1498,14 +1504,6 @@
    "props": {
     "els": [
      {
-      "k": "m",
-      "y": 110,
-      "at": 0.2,
-      "text": "THE FIRST PLAN",
-      "s": 26,
-      "x": 170
-     },
-     {
       "k": "oasis",
       "y": 170,
       "w": 940,
@@ -1560,14 +1558,19 @@
      }
     ],
     "seed": 14,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
     "bg": {
      "src": "mars_clouds",
      "ext": "jpg",
-     "cap": "MARS AT DUSK, SEEN BY THE CURIOSITY ROVER, 2021 \u00b7 PHOTO: NASA/JPL-CALTECH/MSSS",
-     "b": 0.46,
-     "capY": 74
-    }
+     "cap": "Mars at dusk, seen by the Curiosity rover, 2021 \u00b7 Photo: NASA/JPL-Caltech/MSSS",
+     "b": 0.46
+    },
+    "fit": [
+     1.144,
+     34.0,
+     -147.0,
+     926.0,
+     668.0
+    ]
    },
    "start": 93.561,
    "dur": 6.47,
@@ -1598,14 +1601,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 190,
-      "at": 0.2,
-      "text": "WHAT HE WANTS TO SPEND",
-      "s": 26,
-      "x": 180
-     },
      {
       "k": "t",
       "y": 240,
@@ -1664,17 +1659,6 @@
       "x": 1560
      },
      {
-      "k": "m",
-      "y": 880,
-      "at": [
-       "ride",
-       0.2
-      ],
-      "text": "ONE LAUNCH,\nON ANY ROCKET\nFOR SALE",
-      "s": 20,
-      "x": 1500
-     },
-     {
       "k": "flag",
       "y": 640,
       "text": "ALL OF IT",
@@ -1688,7 +1672,13 @@
      }
     ],
     "seed": 15,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "fit": [
+     1.171,
+     48.0,
+     30.0,
+     912.0,
+     498.0
+    ]
    },
    "start": 100.031,
    "dur": 8.85,
@@ -1709,7 +1699,7 @@
      101.511
     ],
     [
-     "stamp",
+     "ui",
      108.111
     ]
    ]
@@ -1723,7 +1713,7 @@
       "k": "m",
       "y": 120,
       "at": 0.2,
-      "text": "SUMMER 2001 \u00b7 LOGAN, UTAH",
+      "text": "Summer 2001 \u00b7 Logan, Utah",
       "s": 26,
       "x": 170
      },
@@ -1807,8 +1797,7 @@
       "at": 6.5
      }
     ],
-    "seed": 16,
-    "src": "Source: Jim Cantrell's own account, as told to The Hustle."
+    "seed": 16
    },
    "start": 108.881,
    "dur": 13.9,
@@ -1861,17 +1850,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 640,
-      "at": [
-       "icbm",
-       -0.6
-      ],
-      "text": "ON THE SHOPPING LIST",
-      "s": 24,
-      "x": 1080
-     },
      {
       "k": "t",
       "y": 690,
@@ -1935,12 +1913,11 @@
       }
      ]
     },
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
     "flat": true,
     "bg": {
      "src": "moscow_night",
      "ext": "jpg",
-     "cap": "MOSCOW AT NIGHT, FROM THE SPACE STATION, 2021 \u00b7 PHOTO: NASA",
+     "cap": "Moscow at night, from the Space Station, 2021 \u00b7 Photo: NASA",
      "b": 0.95,
      "over": true,
      "at": 7.2,
@@ -1969,7 +1946,7 @@
    ],
    "snd": [
     [
-     "stamp",
+     "ui",
      135.431
     ],
     [
@@ -1987,7 +1964,6 @@
       "k": "clock",
       "y": 100,
       "s": 150,
-      "label": "SECOND TRIP TO MOSCOW",
       "keys": [
        [
         [
@@ -2027,17 +2003,6 @@
       "x": 690
      },
      {
-      "k": "m",
-      "y": 535,
-      "at": [
-       "three",
-       0
-      ],
-      "text": "THREE YEARS LATER",
-      "s": 22,
-      "x": 700
-     },
-     {
       "k": "logo",
       "y": 440,
       "name": "nasa",
@@ -2062,7 +2027,13 @@
      }
     ],
     "seed": 18,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "fit": [
+     1.0,
+     -63.0,
+     54.0,
+     1038.0,
+     474.0
+    ]
    },
    "start": 136.861,
    "dur": 8.399,
@@ -2128,13 +2099,20 @@
       "k": "m",
       "y": 100,
       "at": 0.2,
-      "text": "MOSCOW \u00b7 FEBRUARY 2002",
+      "text": "Moscow, February 2002",
       "s": 24,
       "cx": true
      }
     ],
     "seed": 19,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015). Another account of the trip gives different figures."
+    "src": "Another account of the trip gives different figures.",
+    "fit": [
+     1.099,
+     -6.0,
+     223.0,
+     966.0,
+     298.0
+    ]
    },
    "start": 145.26,
    "dur": 7.44,
@@ -2166,39 +2144,40 @@
    "props": {
     "els": [
      {
-      "k": "comm",
-      "y": 300,
-      "w": 1320,
-      "s": 104,
-      "title": "THE REPLY, AS HIS BIOGRAPHER TELLS IT",
-      "lines": [
-       {
-        "who": "THE SELLERS",
-        "text": "Young boy. No.",
-        "at": [
-         "young",
-         -0.15
-        ],
-        "c": "red"
-       }
+      "k": "zreply",
+      "y": 0,
+      "young": [
+       "young",
+       -0.15
       ],
-      "x": 300
-     },
-     {
-      "k": "flag",
-      "y": 720,
-      "text": "MUSK WALKS OUT",
-      "c": "amber",
-      "s": 54,
-      "at": [
+      "no": [
+       "young",
+       0.8
+      ],
+      "walks": [
        "walks",
        -0.1
       ],
-      "x": 300
+      "sfx": [
+       [
+        "thud",
+        [
+         "young",
+         -0.15
+        ]
+       ],
+       [
+        "thud",
+        [
+         "young",
+         0.8
+        ]
+       ]
+      ],
+      "cx": true
      }
     ],
-    "seed": 20,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "seed": 20
    },
    "start": 152.7,
    "dur": 5.5,
@@ -2218,12 +2197,12 @@
    ],
    "snd": [
     [
-     "msg",
+     "thud",
      154.23
     ],
     [
-     "stamp",
-     156.61
+     "thud",
+     155.18
     ]
    ]
   },
@@ -2232,14 +2211,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "m",
-      "y": 110,
-      "at": 0.2,
-      "text": "ON THE FLIGHT HOME",
-      "s": 26,
-      "x": 140
-     },
      {
       "k": "sheet",
       "y": 180,
@@ -2319,7 +2290,14 @@
      }
     ],
     "seed": 21,
-    "src": "Quote: Ashlee Vance, 'Elon Musk' (2015). The spreadsheet shown is an illustration: the real one has never been published."
+    "src": "The spreadsheet shown is an illustration: the real one has never been published.",
+    "fit": [
+     1.0,
+     -19.0,
+     89.0,
+     980.0,
+     432.0
+    ]
    },
    "start": 158.2,
    "dur": 6.8,
@@ -2355,7 +2333,6 @@
       "k": "clock",
       "y": 110,
       "s": 160,
-      "label": "INCORPORATED",
       "keys": [
        [
         [
@@ -2412,7 +2389,14 @@
       ]
      }
     ],
-    "seed": 22
+    "seed": 22,
+    "fit": [
+     1.07,
+     8.0,
+     30.0,
+     952.0,
+     498.0
+    ]
    },
    "start": 165.0,
    "dur": 6.57,
@@ -2459,17 +2443,6 @@
       "s": 250,
       "dur": 1.0,
       "x": 1060
-     },
-     {
-      "k": "m",
-      "y": 450,
-      "at": [
-       "own",
-       -0.2
-      ],
-      "text": "OF HIS OWN MONEY",
-      "s": 28,
-      "x": 1072
      },
      {
       "k": "photo",
@@ -2524,7 +2497,6 @@
       }
      ]
     },
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
     "flat": true
    },
    "start": 171.57,
@@ -2612,7 +2584,13 @@
      }
     ],
     "seed": 24,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "fit": [
+     1.075,
+     -63.0,
+     48.0,
+     1038.0,
+     480.0
+    ]
    },
    "start": 179.22,
    "dur": 6.205,
@@ -2687,7 +2665,14 @@
       ]
      }
     ],
-    "seed": 25
+    "seed": 25,
+    "fit": [
+     1.0,
+     -27.0,
+     76.0,
+     992.0,
+     452.0
+    ]
    },
    "start": 185.425,
    "dur": 5.77,
@@ -2735,18 +2720,6 @@
       "x": 600
      },
      {
-      "k": "m",
-      "y": 940,
-      "at": [
-       "exist",
-       -0.1
-      ],
-      "text": "NOT BUILT YET",
-      "s": 24,
-      "c": "amber",
-      "x": 520
-     },
-     {
       "k": "badge",
       "at": [
        "gw",
@@ -2763,7 +2736,13 @@
      }
     ],
     "seed": 26,
-    "src": "Source: SpaceX Form S-1; NASA oral history, 2013."
+    "fit": [
+     1.129,
+     -76.0,
+     18.0,
+     1036.0,
+     510.0
+    ]
    },
    "start": 191.195,
    "dur": 4.65,
@@ -2821,7 +2800,7 @@
        "f1",
        0.4
       ],
-      "text": "21 METRES \u00b7 TWO STAGES \u00b7 ONE SMALL SATELLITE",
+      "text": "21 metres \u00b7 two stages \u00b7 one small satellite",
       "s": 24,
       "x": 446
      },
@@ -2859,21 +2838,13 @@
      }
     ],
     "seed": 27,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg.",
-    "bg": {
-     "src": "f1_launch",
-     "ext": "jpg",
-     "cap": "FALCON 1 LIFTING OFF, 2008 \u00b7 PHOTO: SPACEX \u00b7 CC0 \u00b7 WIKIMEDIA COMMONS",
-     "rect": [
-      1040,
-      0,
-      880,
-      1080
-     ],
-     "mask": "l",
-     "b": 0.8,
-     "capX": 1040
-    }
+    "fit": [
+     1.113,
+     62.0,
+     -4.0,
+     898.0,
+     532.0
+    ]
    },
    "start": 195.845,
    "dur": 10.09,
@@ -2910,7 +2881,7 @@
       "k": "m",
       "y": 250,
       "at": 0.2,
-      "text": "MUSK'S TARGET FOR THE FIRST LAUNCH",
+      "text": "Musk's target for the first launch",
       "s": 26,
       "cx": true
      },
@@ -2960,7 +2931,13 @@
      }
     ],
     "seed": 28,
-    "src": "Source: Ashlee Vance, 'Elon Musk' (2015), as excerpted by Bloomberg."
+    "fit": [
+     1.0,
+     12.0,
+     92.0,
+     948.0,
+     436.0
+    ]
    },
    "start": 205.935,
    "dur": 10.18,

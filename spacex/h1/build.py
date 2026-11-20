@@ -59,6 +59,16 @@ for _n in range(1, 12):
     PARTS[_n] = (COLD if _n == 1 else []) + [CH(_n, QS[_n])] + (importlib.import_module(f'p{_n}').P if os.path.exists(f'{ROOT}/h1/p{_n}.py') else [])
 
 import real; real.apply(PARTS)        # the real-material pass: photographs and first-party captures (h1/real.py)
+import z4; z4.apply(PARTS)            # fourth pass: one-off animations in place of kit scenes, fewer date stamps (h1/z4.py)
+# content fitted to the frame: h1/fit.py measures where each scene's elements sit (stills of a build made with H1_MEASURE=1: no backdrops, no foot notes)
+# and writes h1/fit.json = {"part:scene": [scale, dx, dy, origin x, origin y]}; a normal build applies it.
+_MEAS = bool(os.environ.get('H1_MEASURE')); _FIT = json.load(open(f'{ROOT}/h1/fit.json')) if os.path.exists(f'{ROOT}/h1/fit.json') and not _MEAS and not os.environ.get('H1_NOFIT') else {}
+for _n, _scs in PARTS.items():
+    for _sc in _scs:
+        if _sc.get('comp') != 't': continue
+        _p = _sc['props']
+        if _MEAS: _p['_bg'] = _p.pop('bg', None); _p['_src'] = _p.pop('src', None)
+        elif f"{_n}:{_sc['name']}" in _FIT and not any(_e['k'][0] == 'z' for _e in _p['els']): _p['fit'] = _FIT[f"{_n}:{_sc['name']}"]      # the one-off scenes are drawn against the whole frame
 
 def parts_js():
     have = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('sx_p') and f.endswith('.json')), key=lambda s: (len(s), s)); t0 = 0.
