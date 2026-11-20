@@ -554,3 +554,13 @@ Gio at 23:59: "im going to sleep redo both videos like we just established is th
 - Render scripts: `nvidia/h1/render_parts.sh <parts>` renders into `rm/out/nvg` (the old parts stay in `rm/out/nvf`), `nvidia/h1/final5.sh` joins them into `Nvidia_full_1080p_v5.mp4`. `h1/describe.py` reads its chapter times from `nvg`.
 - `nvidia/h1/zpick.py <out.jpg> <part>:<scene>:<fraction> …` draws chosen moments from any parts on one sheet.
 - 01:20 to 01:45: SpaceX job 1 finished (parts 1 to 4, frame counts equal to the timelines, 0 decode errors; frames pulled from the files are in the approved look and the Mars shot has no black corner). Job 2 (`5 6 7 8`) started 01:19:51. Nvidia: four long type-only stretches broken with real photographs (the sign at `invidia` in chapter 1, the NV1 die shown whole at the start of chapter 3, OpenAI's headquarters in chapter 7 `exit`, the sign dimmed behind the board's list in chapter 11), two type beats swapped for real pages (chapter 11 `jones`: the Yahoo Finance headline; `business`: the results release). Scenes with a real picture now cover about two thirds of the running time.
+
+## 21 Nov 2026, 03:47 to 04:00 — SpaceX: the rebuilt film is on `hd-master`
+
+- Render: three jobs (00:09 to 01:19, 01:19 to 02:32, 02:32 to 03:46), about six times real time. Every part: frame count equal to its timeline, 0 decode errors.
+- `SpaceX_full_1080p.mp4`: **33:28.4** (2,008.39 s = the timelines), 60,251 frames, 1920x1080 at 30 fps, H.264 + AAC, **−15.5 LUFS**, peak −1.5 dBFS, 1.47 GB, full decode 0 errors. Frames pulled from the joined file at fourteen moments (cold open, chapter starts and ends, the outro) show the approved look; the dark ones are the breaths before a sentence, as designed.
+- Pushed to `hd-master` (commit `3ce3ca8`), README row rewritten, the superseded file pruned from local LFS storage after the remote was verified.
+- `spacex/DESCRIPTION.md` and `DESCRIPTION_youtube.txt` regenerated from the new parts (chapter times unchanged in substance: narration timing was not touched).
+- `spacex/rm/src/ed.jsx` now carries `typeAt` like the Nvidia copy (`cmp` passes).
+- The Nvidia render started at 03:47:04 (job 1: parts 1 to 5). Then `bash h1/render_parts.sh 6 7 8 9`, then `10 11`, then `bash h1/final5.sh`, the checks, and the master goes to `hd-master` as `Nvidia_full_1080p.mp4`.
+- Not checked, because it needs ears: pronunciation and the feel of the mix (the narration audio itself is unchanged from the version Gio has heard; the music bed is 2 dB lower).

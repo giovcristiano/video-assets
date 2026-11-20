@@ -98,10 +98,10 @@ const ZLine = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
   </AbsoluteFill>; };
 
 // a sentence in type: a short verified quote with who said it, or a plain statement (a paraphrase says so in its small line)
-const ZWords = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const typed = e.type ? Math.floor(clamp((t - at) / (e.type === true ? 2.2 : e.type)) * plainLen(e.text)) : null;
+const ZWords = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const ta = A(c, e.typeAt, at); const typed = e.type ? Math.floor(clamp((t - ta) / (e.type === true ? 2.2 : e.type)) * plainLen(e.text)) : null;
   return <AbsoluteFill>{e.veil && <AbsoluteFill style={{background: `rgba(6,6,7,${e.veil * seg(t, at, at + .5)})`}}/>}<Col dy={e.dy ?? -8}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={e.veil ? TH.sub : TH.dim} style={{marginBottom: 30}}>{e.top}</Tx></div>}
     <div style={{maxWidth: e.w ?? 1360, textAlign: 'center', ...(e.type ? {} : up_(t, A(c, e.textAt, at + .05), .6))}}><Tx s={e.s ?? 74} w={e.wt ?? TH.labW} lh={1.22}>{typed != null ? richN(e.text, typed) : rich(e.text)}</Tx></div>
-    {e.by && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 40, ...fin(t, A(c, e.byAt, at + (e.type ? 2.3 : .7)), .5)}}><div style={{width: 40, height: 3, background: TH.accent, borderRadius: 2}}/><Tx s={30} c={TH.sub}>{e.by}</Tx></div>}</Col></AbsoluteFill>; };
+    {e.by && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 40, ...fin(t, A(c, e.byAt, (e.type ? ta + 2.3 : at + .7)), .5)}}><div style={{width: 40, height: 3, background: TH.accent, borderRadius: 2}}/><Tx s={30} c={TH.sub}>{e.by}</Tx></div>}</Col></AbsoluteFill>; };
 
 // a short quiet list on one card (a list in the company's own app, not a diagram): rows arrive on their words; the row being spoken is lit
 const ZList = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const w = e.w ?? 760; const k = eo5(seg(t, at, at + .5)); const rows = e.items;
@@ -115,10 +115,21 @@ const ZList = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
           <Tx s={e.s ?? 44} w={i === cur ? TH.headW : 400} c={on ? TH.text : TH.sub} style={{flex: 1}}>{r.text}</Tx>{r.note && <Tx s={26} c={TH.dim}>{r.note}</Tx>}</div>; })}
     </div></AbsoluteFill></AbsoluteFill>; };
 
+// two or three people side by side: round photographs (supplied by the channel owner), names, one quiet line each; someone without a photograph is a name alone
+const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const sz = e.size ?? 300;
+  return <AbsoluteFill style={{display: 'flex', flexDirection: 'row', alignItems: 'flex-start', justifyContent: 'center', gap: e.gap ?? 150, paddingTop: e.top ?? (540 - sz * .5 - 90)}}>
+    {e.items.map((p, i) => { const a = A(c, p.at, at + i * .5); const k = eo5(seg(t, a, a + .55));
+      return <div key={i} style={{width: sz + 160, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: t < a ? 0 : clamp(k * 1.4), transform: `translateY(${(1 - k) * 18}px)`}}>
+        {p.photo ? <div style={{width: sz, height: sz, borderRadius: '50%', overflow: 'hidden', boxShadow: '0 40px 100px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.1)'}}><Img src={staticFile(`a/photos/${p.photo}.jpg`)} style={{width: sz, height: sz, objectFit: 'cover', objectPosition: p.pos || '50% 25%'}}/></div>
+          : <div style={{width: sz, height: sz, display: 'flex', alignItems: 'flex-end', justifyContent: 'center'}}><div style={{width: 56, height: 4, background: TH.accent, borderRadius: 2, marginBottom: 6}}/></div>}
+        <Tx s={e.s ?? 50} w={TH.labW} style={{marginTop: 34, textAlign: 'center', whiteSpace: 'pre'}}>{p.name}</Tx>
+        {p.role && <Tx s={27} c={TH.sub} style={{marginTop: 10, textAlign: 'center', whiteSpace: 'pre'}}>{rich(p.role)}</Tx>}</div>; })}
+  </AbsoluteFill>; };
+
 // a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
 const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
 
-export const ED = {zveil: ZVeil, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;
