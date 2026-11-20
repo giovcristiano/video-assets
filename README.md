@@ -10,4 +10,12 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (redone look) | 10:41 |
 | `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (redone look) | 13:53 |
 
-The 1440p masters are added at the top level as each one finishes filming.
+## 1440p (upload these)
+
+| File | Video | Length | How it was made |
+|---|---|---|---|
+| `Claude-Code-Tutorial_MASTER_1440p.mp4` | The Ultimate Claude Code Tutorial | 17:05 | re-filmed from the source pages at 2560x1440 |
+| `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (redone look) | 10:41 | upscaled from the 1080p final (lanczos) |
+| `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (redone look) | 13:53 | upscaled from the 1080p final (lanczos), added when finished |
+
+The `1080p/` folder holds the 1080p finals of the same three videos.
