@@ -4,7 +4,7 @@ Gio's faceless long-form channel about ideas that sound like they bend reality (
 
 **Read `SKILL.md` first.** It is the full style guide: script structure, voice settings, palette, fonts, card layout, motion rules, sound levels, render settings, QA checklist and every correction Gio has given.
 
-## Status (19 Nov 2026)
+## Status (20 Nov 2026)
 
 **Video 1, "How You Can Bend Reality (No, Seriously)": finished.**
 - 31:40, 15 chapters. Gio approved it ("everything is PERFECT") after the bell and two animation fixes.
@@ -44,15 +44,53 @@ Chunks that end before the e13 chapter card do not change when the e13 audio arr
 
 1440p master: `LR_SCALE=1.3333333333 LR_Q=1.0 LR_CRF=10 LR_PRESET=medium LR_DIR=<dir> python3 render_mw.py ...` (about 5 fps per worker here).
 
+## Video 3: "You're Hallucinating Reality Right Now (No, Seriously)"
+
+- Finished at 1080p: 19:03, 13 chapters, 56 scenes, 2,801 words, -14.4 LUFS. The file, captions and the 14 narration takes are on the `reality-bending-masters` branch in `video3/`. No 1440p master yet; at CRF 10 it should come out near 1.9 GB, so it can be one file.
+- Script doc with sources: https://claude.ai/artifact/7KdSrpWKY4EwvGCvsAp8CM. Machine copy: `kit/hl/hl_script.py`.
+- Narration: one ElevenLabs take per chapter, downloaded straight from the signed links (`kit/hl/gens_hl.json`), aligned one file per chapter (`alignlib_hl.py --run`). 15,535 credits.
+- This is the cleanest pipeline to copy for a new video: `kit/hl/` plus `kit/build/hl/` (`H0.js` devices and title, `H1.js`-`H4.js` scenes).
+
+```bash
+bash reality-bending/kit/restore.sh
+cd /home/claude/hl && mkdir -p vo chunks        # put e0.mp3 ... e13.mp3 in vo/, then make eN_48.wav and eN_16.wav with ffmpeg -nostdin
+python3 hl_script.py && python3 alignlib_hl.py --run && python3 build_tl_hl.py
+python3 test_scenes_hl.py                       # must print: missing cues: []
+python3 audio_hl.py
+python3 render_hl.py 0 2 4 ... & python3 render_hl.py 1 3 5 ...
+bash finalize_hl.sh && python3 captions_hl.py
+```
+
+## Thumbnails
+
+Ten per video, 30 in all, in `thumbnails/final/` (`4K/` to upload, `noText/` for other wording). Rules are in SKILL.md section 11.
+
+```bash
+bash reality-bending/kit/restore.sh
+cd /home/claude/thumbs
+python3 test_thumbs.py                          # draws every thumbnail, prints any error
+python3 render_thumbs.py ap_hl_1 ap_hl_2        # named ones, or no names for all
+python3 sheets.py                               # sheet_bend.jpg, sheet_mw.jpg, sheet_hl.jpg at phone size
+python3 export_final.py                         # final/4K, final/noText, final/web
+```
+
+It needs Chrome and Playwright. The fonts (Cinzel, Cormorant Garamond, Inter Black) are bundled in `kit/fonts/`.
+
+Gio said the 30 "look so good" on 20 Nov 2026 and had not picked winners yet. Review canvas: https://claude.ai/artifact/5vF23snppkGKYR3Z2ne72h. `thumbnails/final/sheets/` shows all ten per video on one image; SKILL.md section 11 has a table of all 30.
+
 ## Folder map
 
 - `SKILL.md`: the style guide.
 - `kit/build/web/`: video 1 engine (`long_core.js`) and scenes (`L1.js`-`L5.js`), page `long.html`.
-- `kit/build/mw/`: video 2 copy of the engine (extra glyphs) and scenes, page `mw.html`.
+- `kit/build/mw/`: video 2 copy of the engine (extra glyphs) and scenes, page `mw.html`. Also the thumbnail renderer: `thumb.html`, `thumb.js`, `thumb2.js`, `thumb3.js`, `hl_dev.js`.
+- `kit/build/hl/`: video 3 engine and scenes, page `hl.html`.
 - `kit/build/synth.py`: the instruments for the music and sound effects.
 - `kit/br/`: video 1 pipeline (alignment, timeline, audio, render, captions, finalize) and its data.
 - `kit/mw/`: video 2 pipeline and data.
-- `kit/fonts/`: Cinzel and Cormorant Garamond.
+- `kit/hl/`: video 3 pipeline and data.
+- `kit/thumbs/`: thumbnail scripts.
+- `kit/fonts/`: Cinzel, Cormorant Garamond and Inter Black (thumbnails).
+- `thumbnails/`: the finished thumbnails.
 
 ## Where the big files are
 

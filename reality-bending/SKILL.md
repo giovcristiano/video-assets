@@ -1,20 +1,26 @@
 ---
 name: reality-bending-channel
-description: Use for anything on Gio's faceless reality-bending / quantum YouTube channel: ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render and upload files.
+description: Use for anything on Gio's faceless reality-bending / quantum YouTube channel: ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render, thumbnails and upload files.
 ---
 
 # The reality-bending channel: how every video is made
 
 This is Gio's faceless long-form YouTube channel about ideas that sound like they bend reality: Reality Transurfing, Many Worlds, the multiverse, simulation theory, the nature of time, and other "wait, is that actually true?" topics. It is not only Transurfing. Quantum physics, cosmology and the philosophy of mind are all fair game.
 
-Two videos exist so far, and both are the reference standard:
+Three videos exist so far, and all three are the reference standard:
 
 1. **How You Can Bend Reality (No, Seriously).** About Reality Transurfing. 31:40, 15 chapters.
-2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. About 31 min, 13 chapters.
+2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. 31:30, 13 chapters.
+3. **You're Hallucinating Reality Right Now (No, Seriously).** About how the brain predicts what you see. 19:03, 13 chapters.
 
 Gio approved video 1 with "everything is PERFECT" after the fixes listed under "Feedback already given" below. Match it. Do not reinvent it.
 
-If Gio attaches **cosmic_longform_kit.zip**, that is the working engine (the code for the animation, sound and render). Use it as-is and follow its README. If he doesn't, rebuild it from the spec in this file.
+The working engine (the code for the animation, sound, render and thumbnails) travels two ways:
+
+- **reality_bending_kit.zip**, which Gio can attach to any chat;
+- the GitHub repo `giovcristiano/video-assets`, branch `reality-bending-channel`, folder `reality-bending/`.
+
+Use it as-is and read its README first. If neither is available, rebuild it from the spec in this file. After every new video or thumbnail set, update the kit and this skill so they stay portable.
 
 ---
 
@@ -82,6 +88,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 **Length targets.** The script needs about **4,000–4,600 words for a 29–32 minute video**.
 
 - Measured on video 1, the finished video (cards and title included) runs at about **142 words per minute**, or **13.3 characters per second**.
+- For a 15–20 minute video, write about 2,300–2,900 words. Video 3 was 2,801 words and came out at 19:03.
 - Say the real estimate to Gio. Don't pitch a length the word count can't reach.
 
 **Structure.**
@@ -120,6 +127,8 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 - Vadim Zeland's `/vɑˈdim zɛˈlɑndz/`
 - Diósi `/ˈdiːoʊʃi/`
 - ETH `/ˌiː tiː ˈeɪtʃ/`
+- Mariotte `/ˌmæriˈɒt/`
+- Bonnet `/bɒˈneɪ/`
 
 **Deliver the script as a Doc artifact** with these sections, and paste its URL:
 
@@ -141,21 +150,24 @@ Keep a machine copy of the script too, for example a `*_script.py` that writes J
 - **Flow.** Call `creative_create_flow` first, then make **one `creative_generate_speech` call per chapter** on that flow. The calls can be fired in parallel.
 - **Never repeat a generation call to retry**, because each call charges again.
 - **Cost.** About **1 credit per character** (23,455 characters cost 23,455 credits). Check `account_get_usage` first and tell Gio the cost.
-- **Joining the chapters.** Join them in `creative_execute_sandbox`:
+- **Getting the audio (normal route).** `creative_get_generations` takes up to 4 generation ids per call and returns a signed `full_res_url` for each take. Download each chapter with `curl` and keep **one file per chapter**; nothing needs joining.
+  - Inside a shell loop, call `ffmpeg -nostdin`, or ffmpeg swallows the loop's input and chapters get skipped.
+  - Convert each chapter to 48 kHz mono for the mix and 16 kHz mono for alignment.
+- **Match the levels.** Separate takes differ by up to about 1 dB. Scale every chapter to the same speech loudness before mixing.
+- **If the shell cannot reach ElevenLabs.** Join the chapters in `creative_execute_sandbox`:
   1. Pass each generation as an input.
   2. Decode it to 48 kHz mono.
   3. Concatenate the chapters in video order with **2.0 s of silence** between them.
   4. Export an MP3 at 320 kbps.
   5. Also write and print a JSON of each chapter's start time and duration. You need it to split the file again later.
 
-  If an input "has no finished file", the generation is still running. Wait, then run the sandbox again. Do not regenerate.
-- **Getting the audio here.** Try a direct download first: `creative_get_generations` returns a signed `full_res_url` for each take, and `curl` fetches it when the workspace's network access allows that host. If it is blocked, join the takes in the sandbox and ask Gio to download the joined MP3 from the flow and drag it into the chat.
+  If an input "has no finished file", the generation is still running. Wait, then run the sandbox again. Do not regenerate. Then ask Gio to download the joined MP3 from the flow and drag it into the chat.
 
 ---
 
 ## 4. Alignment and timeline
 
-- **Prepare the audio.** Resample the narration to 48 kHz. Split it into chapters by looking for the 2 s silences near the expected starts from the sandbox JSON.
+- **Prepare the audio.** With one file per chapter, align each file on its own. With one joined file, resample it to 48 kHz and split it into chapters by looking for the 2 s silences near the expected starts from the sandbox JSON.
 - **Align the words.** Use pocketsphinx forced alignment per chapter, which gives the start and end of every word.
   - Keep a pronunciation dictionary (`PRON`) for words the aligner doesn't know: names, coinages and the IPA'd names.
   - Map awkward tokens like "2am" or "2000s" in a `SUB` table.
@@ -348,6 +360,11 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 
 - **The MP4**, sent with SendUserFile. Name it after the title, for example `Every_Version_of_You_Already_Exists_No_Seriously.mp4`.
 - **The 1440p upload master**, if asked: uncompressed per the rule above.
+- **Where big files go.** A chat attachment is capped at 500 MB. Anything bigger goes to the GitHub repo, branch `reality-bending-masters` (Git LFS).
+  - GitHub refuses a single file over 2 GB. A bigger master is stored as two byte-exact halves made with `split`.
+  - Give Gio the join line with the folder step included, because he runs it on a Mac: `cd ~/Desktop/<folder>` and then `cat *part1of2* *part2of2* > Name.mp4`. Tell him the exact byte size to expect.
+  - A master under 2 GB goes up as one file. Prefer that when the length allows.
+- **Ten thumbnails** per video (section 11).
 - **An `.srt` caption file** built from the word alignment: no more than about 42 characters per line and 2 lines per caption, with captions breaking at sentence edges.
 - **The script doc** with sources. Paste its URL.
 - **A short note** with the runtime, the credits used and anything that changed.
@@ -368,3 +385,108 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - Woo topics get the honest "a model, not physics" framing.
 - Upload files must not be compressed.
 - When adding length, add whole new chapters (video 1 went from about 20 to 31:40 that way).
+- Thumbnails: he pointed at the Aperture channel and asked for that approach, and he wants 10 options per video to choose from. He said the first 30 "look so good" (section 11 lists them).
+- He wants the whole method portable. Keep the kit and this skill current after every video.
+
+---
+
+## 11. Thumbnails
+
+Gio picks a winner from **10 thumbnails per video**. The style is based on the Aperture channel's approach. Take the approach only: never copy one of their thumbnails, their logo or a face. Thumbnails are deliberately louder than the videos themselves.
+
+**The grammar.**
+
+- **Ground.** Pure black with a faint starfield. No nebula and no vignette.
+- **Subject.** One big, saturated, glowing subject that still reads on a 168 px wide tile. If two things compete, cut one.
+- **Scale figure.** Often a small human silhouette, filled and glowing, gold for "you". A dark silhouette against a bright glow also works.
+- **Text.** 2–4 words in Inter Black (weight 900), all caps, white, with exactly one word or phrase in gold `#FFC433`.
+  - About 150–200 px tall on a 1920×1080 design, usually centred at the top with the baseline near y 235.
+  - Use a left-stacked or split layout now and then for variety.
+  - The words must add something the title doesn't say. Never repeat the title.
+- **Colour.** Saturated accents: cyan 40,210,255; blue 60,110,255; magenta 255,50,170; violet 160,80,255; gold 255,196,70; orange 255,130,40.
+- **Lines.** Heavy, 5–10 px with a wide glow, unlike the thin lines in the videos. A soft bloom pass goes over the artwork before the text is drawn.
+- **Drawn in code.** No generated images, no photos, no real people, no logos, no copyrighted characters.
+- **Honest.** A thumbnail's claim must be true. In "SAME GREY" the two squares really are the same colour: they are painted after the bloom pass so the pixels match, and a script checks it.
+- **Variety across the ten.** A different subject, layout and wording for each. Mix "you" images with physics images. One split comparison at most.
+
+**How to make them.**
+
+- The code is in the kit:
+  - `build/mw/thumb.html` and `thumb.js`: the renderer and an earlier gold-serif set;
+  - `thumb2.js` and `thumb3.js`: the black-ground sets;
+  - `hl_dev.js`: shared outlines (hand, head, brain, dress).
+- Each thumbnail is a spec `TH.<name> = { black: true, glows, art(c), post(c), text(c) }` on a 1920×1080 design space, rendered at 2× (3840×2160). `post` is optional and runs after the bloom.
+- Scripts in `thumbs/`:
+  - `test_thumbs.py` draws every spec and prints any error;
+  - `render_thumbs.py <names>` renders each one with and without text;
+  - `sheets.py` builds a 10-up sheet per video at phone size;
+  - `export_final.py` writes the upload files.
+- **Look at the phone-size sheet before sending anything.** If the words or the subject don't read there, fix them.
+- **Export** 3840×2160 JPG under 2 MB each (step the quality down from 95 until it fits), plus a text-free copy of each.
+- **Show Gio** all ten per video on one Design canvas, as a numbered grid per video, and give him the files. He picks. YouTube's Test & Compare takes up to three per video, so suggest he tests his top three.
+
+### The approved reference set (20 Nov 2026)
+
+Gio's reaction to the first 30 was "those look so good". **This set is the standard. Look at it before designing a new thumbnail.** He had not picked winners yet when this was written, so ask him which ones won before assuming.
+
+Where to look:
+
+- **Check sheets** (all ten per video on one image): `thumbnails/final/sheets/` in the repo and in the kit zip.
+- **Upload files:** `thumbnails/final/4K/` in the repo, with text-free copies in `thumbnails/final/noText/`. The kit zip carries 1920×1080 copies in `thumbnails/final/web/`.
+- **Review canvas:** https://claude.ai/artifact/5vF23snppkGKYR3Z2ne72h
+- **The code for each one:** the spec named in the tables below, in `kit/build/mw/thumb2.js` (the first three of videos 1 and 2) and `thumb3.js` (the rest).
+
+Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_ThroughBoth.jpg`, `V3_Hallucinating_10_ItsAllInHere.jpg` and so on. In the tables, the gold word is in bold.
+
+**Video 1, How You Can Bend Reality** (specs `ap_bend_1` to `ap_bend_10`)
+
+| # | Text | What is drawn |
+|---|---|---|
+| 1 | REALITY **BENDS** | a gold figure standing in a well it presses into a cyan grid |
+| 2 | CHOOSE YOUR **REALITY** | a dark figure at the base of nine coloured paths, one lit gold |
+| 3 | IT FEEDS ON **YOU** (left, two lines) | a magenta pendulum sphere pulling light out of a small figure |
+| 4 | WANT IT **LESS** | a balance scale tipped by a heavy orange sphere, a small figure on the other pan |
+| 5 | JUMP **TIMELINES** | a figure leaping from a blue line to a gold one among parallel tracks |
+| 6 | REALITY IS A **MIRROR** | a gold figure facing a tall mirror with a lagging magenta reflection |
+| 7 | STOP **CHASING** | a dark figure looking down a tunnel of rings at a distant gold light |
+| 8 | IT ALREADY **EXISTS** | a field of blue spheres with one gold sphere lit, a small figure in front |
+| 9 | NO, **SERIOUSLY** (right, two lines) | a glowing spoon bent at a right angle, a small figure beside it |
+| 10 | WANTING / **CHOOSING** (split frame) | left: a red figure straining toward a far light; right: a gold figure with the light above it |
+
+**Video 2, Every Version of You Already Exists** (specs `ap_mw_1` to `ap_mw_10`)
+
+| # | Text | What is drawn |
+|---|---|---|
+| 1 | YOU JUST **SPLIT** | one gold figure whose path forks into sixteen coloured copies |
+| 2 | WHICH ONE ARE **YOU?** | a gold figure in front of a receding row of blue and magenta copies |
+| 3 | ALIVE **AND** DEAD | a glass box holding a solid gold cat and a fading cyan cat |
+| 4 | THROUGH **BOTH** | a particle fired at a wall with two slits, waves spreading to a banded screen |
+| 5 | THE ONE THAT **SURVIVES** | a gold line with a figure on it, side branches ending in red crosses |
+| 6 | BOTH **HAPPENED** | a spinning coin splitting into a gold heads coin and a blue tails coin |
+| 7 | HOW MANY OF **YOU?** | a crowd of coloured figures with one large gold figure in front |
+| 8 | DID A CHIP **PROVE IT?** | a gold computer chip with fainter copies fanning out to both sides |
+| 9 | THE OTHER **YOU** | a gold figure and a cyan figure facing each other across a line of light |
+| 10 | WORLDS **NEXT DOOR** | six stacked planes of light, a figure standing on each |
+
+**Video 3, You're Hallucinating Reality Right Now** (specs `ap_hl_1` to `ap_hl_10`)
+
+| # | Text | What is drawn |
+|---|---|---|
+| 1 | YOU'RE NOT **SEEING** THIS | an eye projecting a cone of gold light that paints a landscape in a frame |
+| 2 | LOCKED IN THE **DARK** | a gold brain sealed inside a cube, rays of light stopping at its wall |
+| 3 | SAME **DRESS** | a white-and-gold striped dress and a blue-and-black one with an equals sign between them |
+| 4 | SAME **GREY** | two identical grey squares, one on a light panel and one on a dark panel |
+| 5 | YOU **MISSED** IT | a large violet gorilla silhouette among players passing a ball |
+| 6 | NOT YOUR **HAND** | a cyan hand and a glowing gold hand on either side of a divider |
+| 7 | YOU RUN ON **10 BITS** | a funnel crowded with dots narrowing to a thin pipe that feeds three dots to a small figure |
+| 8 | A **HOLE** IN YOUR EYE | a large eye with a black hole ringed in red beside the iris |
+| 9 | YOU LIVE IN THE **PAST** | a gold figure trailed by fading blue copies, in front of a clock face |
+| 10 | IT'S ALL IN **HERE** (left, two lines) | a head in profile with a gold spiral galaxy inside the skull |
+
+**Lessons from making this set.**
+
+- Outlines of complicated shapes turn to mush at phone size. Fill them as a solid silhouette. The gorilla only worked once it was filled, and it is still the weakest of the 30.
+- The bloom pass shifts colours. Anything that has to be an exact colour is painted in `post`, after the bloom.
+- In a crowd, clear the space around the gold figure and make it bigger, or it disappears.
+- When a filled shape is built from several outlines, wind them all the same way, or the overlaps cancel into holes.
+- Inter Black is bundled in `kit/fonts/Inter-Black.otf`, so the wording renders the same on any machine.

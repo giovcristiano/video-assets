@@ -86,6 +86,7 @@ window.thumb = (name, txt = true) => {
   c.save(); c.globalCompositeOperation = 'lighter'; c.lineCap = 'round'; c.lineJoin = 'round'; sp.art(c); c.restore();
   resetCtx(c); if (!sp.black) { c.globalAlpha = .75; c.drawImage(VIG, 0, 0); c.globalAlpha = 1; }
   if (sp.black) { const o = document.createElement('canvas'); o.width = cv.width / 4; o.height = cv.height / 4; const oc = o.getContext('2d'); oc.filter = 'blur(16px)'; oc.drawImage(cv, 0, 0, o.width, o.height); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalCompositeOperation = 'lighter'; c.globalAlpha = .34; c.drawImage(o, 0, 0, cv.width, cv.height); c.restore(); }
+  if (sp.post) { resetCtx(c); sp.post(c); }
   if (txt) { resetCtx(c); sp.text(c); }
   return cv.toDataURL('image/png');
 };
