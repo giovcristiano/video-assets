@@ -202,3 +202,26 @@ Thumbnails: look at Magnates Media's channel first. Saturated full-frame colour,
 - No faces and no company logos in the channel's own art.
 - Watch for marks that turn into symbols when small: "TM" reads as the trademark sign.
 - A very high-contrast Didone (Bodoni Moda at opsz 96) loses its hairlines on a phone: set display serifs at a low optical size (opsz 18-28) for banners.
+
+
+## Real photographs: two to three times more, from the fourth film on (21 Nov 2026, 14:16)
+
+His words, after the SpaceX and Nvidia finals: "from now on i want WAY more real photos like 2 to 3 x what you've been doing from next video onwards". The two finished films stay as they are.
+
+- Baseline, measured with `tools/photostats.py` (run it on any project: `python3 tools/photostats.py /home/claude/<film> <prefix>`):
+  - SpaceX: 78 full-frame photo beats in 33.5 min (one every 26 s), 75 different photographs, a photograph on screen 24% of the runtime, 8 different portraits.
+  - Nvidia: 42 beats in 35.5 min (one every 51 s), 30 photographs, 11%, 10 portraits.
+- **Standard for a 35-minute film:**
+  - at least 165 full-frame photo beats, aiming for 200 to 245 (a new photograph every 9 to 13 s; about 15 to 22 per chapter);
+  - at least 150 different photographs;
+  - a photograph on screen for at least half the runtime.
+  - `photostats.py` prints NOT ENOUGH PHOTOS below that.
+- **Where they go:**
+  - a long sentence becomes two or three different photographs of what it names, each full frame for 3 to 5 s, one at a time;
+  - a beat that was only type becomes a photo beat, with the date or number as the photo's small label or as one short beat before it;
+  - every named person, product, building, city and event gets its photograph.
+  - Page captures and the film's own animations stay. The photographs replace bare type, not real pages.
+- **Only photographs of the actual subject, never generic stock.**
+- **People:** Gio supplies them. Ask early for two to three times as many: three to five of each main person across the years, one or two of everyone else named.
+- **Things and places:** the company's press and media images, NASA and other government agencies, Commons (PD, CC0, CC BY, CC BY-SA).
+- **If a route is blocked** (Commons answered 429 for a whole session in November): send Gio a numbered photo list early instead of lowering the count.
