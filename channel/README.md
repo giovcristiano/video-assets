@@ -53,3 +53,21 @@ His words: "I dont like any of them give me 15 more and idk like premium looking
 | 30 | Navy silver | silver Gilda T on navy with hairline rings |
 
 Taglines on the banners: "The stories behind the companies that run the world.", "Business documentaries", "Business documentaries · Est. 2026". All the largest file is 0.35 MB.
+
+
+## Dark and gold set (21 Nov 2026, 14:37 to 15:00): P31-P40 and B31-B40
+
+At 14:37 he started to pick "both gold foil" (P16 and B16), then stopped and asked instead: "give me 10 more like actually GOOD looking, luxury/rich/premium looking and dark/gold". So gold foil on black is the closest he has come to a pick. This set is all black and gold, with the gold rendered as a material: a brushed-foil filter (`goldfx`), a hammered-leaf filter (`hammer`), a 3D extrusion, an inlay with a groove; black as matte card, velvet, pinstripe cloth, black marble (generated in a canvas: `NOISE_JS` / `marble()` in `source/pfp3.py`), sunburst watch-dial brushing, glossy lacquer. Sources: `source/pfp3.py`, `source/banner3.py`.
+
+| # | Name | What it is |
+|---|---|---|
+| 31 | Gold foil II | the gold foil he nearly picked, refined: brushed-foil T, fine ring with four gold dots |
+| 32 | 3D gold | an extruded gold T on a spotlit black stage (banner: the name in 3D gold with its reflection) |
+| 33 | Laurel | a gold laurel wreath round the T |
+| 34 | Watch dial | a black sunburst dial with applied gold batons and a minute track |
+| 35 | Pinstripe | the T on black pinstripe suit cloth |
+| 36 | Monogram canvas | a black medallion on a repeating dark T monogram pattern |
+| 37 | Black marble | black marble with gold veins |
+| 38 | Gatsby | an Art Deco arch with a fan of gold rays |
+| 39 | Gold leaf | hammered gold leaf on black velvet |
+| 40 | Black lacquer | gloss black with the T inlaid in gold |

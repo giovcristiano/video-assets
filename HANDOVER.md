@@ -629,3 +629,7 @@ Gio at 23:59: "im going to sleep redo both videos like we just established is th
 ## 21 Nov 2026, 14:28 to 14:55 — channel art, second round: premium
 
 - 14:28 Gio: "I dont like any of them give me 15 more and idk like premium looking". Read as both sets (he had asked for the profile picture and the banner together). Made P16-P30 (profile pictures) and B16-B30 (banners, N goes with P N) in real-looking materials: gold and silver foil, blind emboss, engraving, wax seal, spun titanium, a proof coin, porcelain, cream paper, emerald, oxblood, navy. Sent: the profile-picture sheet and zip, then the banner sheets and zip. All in `channel/premium/`; sources `channel/source/pfp2.py`, `banner2.py`. Fixed before sending: the emboss was too faint small, the wax seal's T did not read, the antique gold on cream was too pale, two banner names ran past the phone area.
+
+## 21 Nov 2026, 14:37 to 15:00 — channel art, third round: dark and gold
+
+- 14:37 he began to pick "both gold foil" (P16/B16), interrupted himself, and asked for "10 more like actually GOOD looking, luxury/rich/premium looking and dark/gold". Made P31-P40 and B31-B40 (see `channel/README.md`), checked as circles at 98/48/24 px and in the computer/phone crops; fixed before sending: the 3D T's depth and floor shadow, pinstripes too faint, a grey medallion, a box behind the deco T, velvet that came out grey (SVG filters work in linear light: set `color-interpolation-filters="sRGB"` when a filter makes a colour), one banner name past the phone area. In `channel/dark-gold/`. Waiting on his pick.
