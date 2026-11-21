@@ -39,10 +39,22 @@ p{margin:0 0 10px}
 .meta b{color:var(--ink);font-weight:600}
 .bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0 24px}
 .bar div{height:100%;background:var(--gold);transition:width .3s}
-.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:30px}
-.pick{position:relative}
-.pick img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
-.pick figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-weight:600;font-size:15px}
+.tbar{display:flex;flex-wrap:wrap;align-items:center;gap:8px 10px;margin:0 0 12px}
+.tbar h2{margin-right:auto}
+.grid{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:14px;margin-bottom:30px}
+.grid figure{margin:0}
+.grid label{display:block;position:relative;cursor:pointer;border-radius:10px}
+.grid label img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%;outline:3px solid transparent;outline-offset:2px}
+.grid label input{position:absolute;bottom:8px;left:8px;appearance:none;width:26px;height:26px;margin:0;border:2px solid #fff;border-radius:7px;background:rgba(0,0,0,.55);cursor:pointer;display:grid;place-items:center}
+.grid label input:checked{background:var(--gold);border-color:var(--gold)}
+.grid label input:checked::after{content:"";width:7px;height:13px;border:solid #07080d;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.grid label input:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.grid label:has(input:checked) img{outline-color:var(--gold)}
+.grid .tag{position:absolute;bottom:10px;right:8px;margin:0}
+.grid figcaption{display:flex;justify-content:space-between;align-items:center;gap:6px;margin-top:6px;font-size:14px;font-weight:600}
+.grid figcaption button{min-height:36px;min-width:0;font-size:13px;padding:0 10px}
+.vh{font-weight:800;font-size:18px;margin:26px 0 10px}
+button:disabled{opacity:.4;cursor:default}
 .tag{display:inline-block;font-size:13px;font-weight:700;color:#06121a;background:var(--cy);border-radius:6px;padding:1px 7px;margin-right:6px}
 .tag.g{background:var(--gold)}
 .step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 12px;margin-bottom:14px}
@@ -91,7 +103,8 @@ th{color:var(--mut);font-weight:600;font-size:14px;border-top:0}
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
 .toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;max-width:min(92vw,560px);display:none;z-index:9}
 .toast textarea{width:100%;height:120px;margin-top:8px;background:#0a0c13;color:var(--ink);border:1px solid var(--line);border-radius:8px;font:14px/1.5 Inter,sans-serif;padding:8px}
-@media(max-width:700px){.picks{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.pick{scroll-snap-align:start}.two{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:8px}.step{grid-template-columns:36px minmax(0,1fr);padding:14px 14px 14px 6px}.chk{width:36px}.row{flex-wrap:wrap}.row .txt{flex-basis:100%}}
+@media(max-width:900px){.grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:700px){.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.grid figcaption button{padding:0 8px}.two{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:8px}.step{grid-template-columns:36px minmax(0,1fr);padding:14px 14px 14px 6px}.chk{width:36px}.row{flex-wrap:wrap}.row .txt{flex-basis:100%}}
 @media(prefers-reduced-motion:reduce){.bar div{transition:none}}
 </style>
 </head>
@@ -102,6 +115,7 @@ th{color:var(--mut);font-weight:600;font-size:14px;border-top:0}
 </div></header>
 <main><div class="wrap" id="app"></div></main>
 <div class="toast" id="toast" role="status"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
 {
 const DATA = __DATA__;
@@ -127,9 +141,7 @@ function steps(v) {
       <details><summary>Two spare titles</summary>${v.spares.map(s => `<div class="row"><span class="txt">${esc(s)}</span><span class="n">${s.length}/100</span>${cbtn(s)}</div>`).join('')}</details>`],
     ['desc', 'Description', 'Details · Description', `<pre>${esc(v.description)}</pre><div class="btns">${cbtn(v.description, 'Copy description', 'solid')}${cbtn(v.chapters, 'Copy chapters only')}<span class="n">${v.description.length}/5000 characters · ${v.chapters.split('\n').length} chapters</span></div>
       <p class="note" style="margin-top:10px">Chapters start at 00:00 and each runs well over YouTube's 10-second minimum, so they'll show on the progress bar.</p>`],
-    ['thumb', 'Thumbnail test', 'Details · Thumbnail · A/B testing', `<p>Choose <b>Thumbnail only</b> and add the three outlined in blue: ${pk}. Keep title A while it runs.</p>
-      <p class="note nodl">Saving isn't available in this view. Right-click (or long-press) a picture to save a preview; the full 4K files are on GitHub in <code>reality-bending/thumbnails/final/4K</code>.</p>
-      <div class="all">${v.thumb_names.map((nm, i) => { const n = i + 1, f = thumbFile(v, n); return `<figure class="${v.picks.includes(n) ? 'p' : ''}"><img src="t/${f}" alt="Thumbnail ${n}: ${esc(nm)}" loading="lazy"><figcaption><span>${n} · ${esc(nm)}</span></figcaption>${saveBtn('k/' + f, f)}</figure>`; }).join('')}</div>`],
+    ['thumb', 'Thumbnail test', 'Details · Thumbnail · A/B testing', `<p>Choose <b>Thumbnail only</b> and add the three marked <span class="tag">Test</span> in the grid at the top: ${pk}. Keep title A while it runs. Any of the other seven can go in instead; all ten are up there.</p>`],
     ['playlist', 'Playlist', 'Details · Playlists', `<div class="row"><span class="txt">Reality, Explained (No, Seriously)<small>${v.id === 'v1' ? 'Create it here on the first upload.' : 'Created with Video 1; tick it.'}</small></span>${cbtn('Reality, Explained (No, Seriously)')}</div>`],
     ['aud', 'Audience', 'Details · Audience', `<dl class="kv"><dt>Made for kids</dt><dd>No, it's not made for kids<small>A/B tests can't run on made-for-kids videos.</small></dd><dt>Age restriction</dt><dd>No</dd></dl>`],
     ['ai', 'Altered content', 'Details · Show more · Altered content', `<dl class="kv"><dt>Altered content</dt><dd>No<small>YouTube asks for this when something looks real and could be mistaken for it, such as a cloned real person's voice or realistic footage. These videos are drawn animation, and the narration is a stock AI voice that doesn't imitate a real person. The description says it's an AI voice anyway, and YouTube says its label doesn't limit reach or earnings if it ever adds one.</small></dd><dt>Paid promotion</dt><dd>No</dd></dl>`],
@@ -151,8 +163,40 @@ function videoView(v) {
   return `<h1>${esc(v.titles[0][1])}</h1>
   <div class="meta"><span><b>${esc(v.length)}</b> long</span><span>Publish <b>${esc(v.slot)}</b></span><span><b id="cnt">${d} of ${st.length}</b> fields done</span></div>
   <div class="bar"><div id="bar" style="width:${100 * d / st.length}%"></div></div>
-  <div class="picks">${v.picks.map((n, i) => { const f = thumbFile(v, n); return `<figure class="pick" style="margin:0"><img src="t/${f}" alt="Thumbnail ${n}: ${esc(v.thumb_names[n - 1])}"><figcaption><span><span class="tag">Test ${i + 1}</span>#${n} ${esc(v.thumb_names[n - 1])}</span>${saveBtn('k/' + f, f)}</figcaption></figure>`; }).join('')}</div>
+  ${toolbar('All 10 thumbnails', [v], 'TheTransurfer_V' + v.id.slice(1) + '_all_10_thumbnails_4K.zip')}
+  ${grid(v)}
   ${st.map(([k, title, where, body]) => { const on = !!store[v.id + ':' + k]; return `<article class="step${on ? ' done' : ''}" id="${v.id}-${k}"><label class="chk"><input type="checkbox" data-k="${v.id}:${k}" aria-label="Done: ${esc(title)}"${on ? ' checked' : ''}></label><div class="head"><h2>${esc(title)}</h2><span class="where">${esc(where)}</span></div><div class="body">${body}</div></article>`; }).join('')}`;
+}
+
+const files = v => v.thumb_names.map((_, i) => thumbFile(v, i + 1));
+const SEL = new Set();
+function grid(v) {
+  return `<div class="grid">${v.thumb_names.map((nm, i) => { const n = i + 1, f = thumbFile(v, n), p = v.picks.indexOf(n); return `<figure><label><input type="checkbox" data-f="${esc(f)}" aria-label="Select thumbnail ${n}: ${esc(nm)}"${SEL.has(f) ? ' checked' : ''}><img src="t/${f}" alt="Thumbnail ${n}: ${esc(nm)}" loading="lazy">${p >= 0 ? `<span class="tag">Test ${p + 1}</span>` : ''}</label><figcaption><span>${n} · ${esc(nm)}</span>${saveBtn('k/' + f, f, '4K')}</figcaption></figure>`; }).join('')}</div>`;
+}
+function toolbar(title, vids, zipName) {
+  const all = vids.flatMap(files);
+  return `<div class="tbar"><h2>${esc(title)}</h2>
+  <button data-selall="${t(all.join('|'))}">Select all</button><button data-clear="1">Clear</button>
+  <button class="save solid" data-zipsel="1">Save selected (<span class="nsel">${SEL.size}</span>)</button>
+  <button class="save" data-zip="${t(all.join('|'))}" data-zipname="${esc(zipName)}">Save all ${all.length} as zip</button></div>
+  <p class="note nodl">Saving isn't available in this view. All 30 are in <code>Thumbnails_30_4K.zip</code> in the chat, and on GitHub in <code>reality-bending/thumbnails/final/4K</code>.</p>
+  <p class="note save" style="margin-top:-4px">Tick any thumbnails, here or on other tabs, then Save selected: they come as one zip of 4K files. Each 4K button saves just that one.</p>`;
+}
+function thumbsView() {
+  return `<h1>All thumbnails</h1>
+  <p class="meta">All 30 in 4K. The three marked Test on each video are my picks for its first A/B test.</p>
+  ${toolbar('Every video', V, 'TheTransurfer_all_30_thumbnails_4K.zip')}
+  ${V.map(v => `<h3 class="vh">Video ${v.id.slice(1)} · ${esc(v.name)}</h3>${grid(v)}`).join('')}`;
+}
+function selUI() { document.querySelectorAll('.nsel').forEach(e => e.textContent = SEL.size); document.querySelectorAll('[data-zipsel]').forEach(b => b.disabled = !SEL.size); document.querySelectorAll('input[data-f]').forEach(i => i.checked = SEL.has(i.dataset.f)); }
+async function saveZip(list, name) {
+  if (!DL) { say('Saving isn\'t available in this view. The zip of all 30 is in the chat and on GitHub.'); return; }
+  if (!window.JSZip) { say('The zip tool didn\'t load. Use the single 4K buttons, or the zip in the chat.'); return; }
+  const z = new window.JSZip();
+  for (let i = 0; i < list.length; i++) { say(`Packing ${i + 1} of ${list.length}…`, 0); const b = await (await fetch('k/' + list[i])).blob(); z.file(list[i], b, { compression: 'STORE' }); }
+  const blob = await z.generateAsync({ type: 'blob', compression: 'STORE' });
+  toast.style.display = 'none';
+  try { await DL.save({ filename: name, data: blob }); } catch (err) { if (err && err.code !== 'declined') say('That zip couldn\'t be saved here. The zip of all 30 is in the chat and on GitHub.'); }
 }
 
 function planView() {
@@ -187,15 +231,16 @@ function channelView() {
   <article class="step" style="display:block;padding:18px 20px"><h2>Channel keywords</h2><p class="where">Settings → Channel → Basic info → Keywords</p><pre>${esc(c.keywords)}</pre><div class="btns">${cbtn(c.keywords, 'Copy keywords', 'solid')}<span class="n">${c.keywords.length}/500 characters</span></div></article>`;
 }
 
-const TABS = [...V.map(v => ({ id: v.id, label: 'Video ' + v.id.slice(1) + ' · ' + v.short })), { id: 'plan', label: 'Launch plan' }, { id: 'channel', label: 'Channel page' }];
+const TABS = [...V.map(v => ({ id: v.id, label: 'Video ' + v.id.slice(1) + ' · ' + v.short })), { id: 'thumbs', label: 'All thumbnails' }, { id: 'plan', label: 'Launch plan' }, { id: 'channel', label: 'Channel page' }];
 function nav(cur) {
   document.getElementById('tabs').innerHTML = TABS.map(x => { const v = V.find(y => y.id === x.id); const d = v ? doneCount(v) : 0; return `<a href="#${x.id}" class="${x.id === cur ? 'on' : ''}"${x.id === cur ? ' aria-current="page"' : ''}>${esc(x.label)}${v ? ` <i class="${d === nSteps ? 'done' : ''}">${d}/${nSteps}</i>` : ''}</a>`; }).join('');
 }
 function render() {
   const h = location.hash.slice(1), cur = TABS.some(x => x.id === h) ? h : 'v1';
   const v = V.find(y => y.id === cur);
-  document.getElementById('app').innerHTML = v ? videoView(v) : cur === 'plan' ? planView() : channelView();
+  document.getElementById('app').innerHTML = v ? videoView(v) : cur === 'thumbs' ? thumbsView() : cur === 'plan' ? planView() : channelView();
   nav(cur);
+  selUI();
 }
 const toast = document.getElementById('toast');
 let tt;
@@ -211,12 +256,18 @@ let DL = null;
 document.addEventListener('click', async e => {
   const b = e.target.closest('button'); if (!b) { if (!e.target.closest('.toast')) toast.style.display = 'none'; return; }
   if (b.dataset.copy) { copy(TEXT[b.dataset.copy], b); return; }
+  if (b.dataset.selall) { TEXT[b.dataset.selall].split('|').forEach(f => SEL.add(f)); selUI(); return; }
+  if (b.dataset.clear) { SEL.clear(); selUI(); return; }
+  if (b.dataset.zipsel) { if (SEL.size) saveZip([...SEL], SEL.size === 1 ? [...SEL][0].replace('.jpg', '.zip') : `TheTransurfer_${SEL.size}_thumbnails_4K.zip`); return; }
+  if (b.dataset.zip) { saveZip(TEXT[b.dataset.zip].split('|'), b.dataset.zipname); return; }
   if (b.dataset.save && DL) {
     try { const blob = await (await fetch(b.dataset.save)).blob(); await DL.save({ filename: b.dataset.name, data: blob }); }
     catch (err) { if (err && err.code !== 'declined') say('That file couldn\'t be saved here. It\'s also on GitHub and in the chat.'); }
   }
 });
 document.addEventListener('change', e => {
+  const f = e.target.dataset && e.target.dataset.f;
+  if (f) { if (e.target.checked) SEL.add(f); else SEL.delete(f); selUI(); return; }
   const k = e.target.dataset && e.target.dataset.k; if (!k) return;
   if (e.target.checked) store[k] = 1; else delete store[k];
   persist();
