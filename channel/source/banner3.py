@@ -39,7 +39,7 @@ BN[32] = ('3D gold', f'''{DEFS}<defs><radialGradient id="spot" cx="50%" cy="46%"
 {TAG('Business documentaries', 872, '#bfb391', 42)}''')
 BN[33] = ('Laurel', f'''{DEFS}{stage('#1b1913', '#050504')}{grain(.05)}{hair(556, .45)}{hair(886, .45)}
 {laurel(760, 724, 168, .3)}<g filter="url(#goldfx)">{T('T', 760, 720, "font:700 200px Cinzel;fill:url(#gold)")}</g>
-{L('TYCOON MEDIA', 960, 742, CAPS(98, 'url(#gold)', 10)).replace('<text', '<text filter="url(#goldfx)"')}{L('Business documentaries · Est. MMXXVI', 966, 822, "font:italic 500 42px CormI;fill:#cbbf9f")}''')
+{L('TYCOON MEDIA', 996, 742, CAPS(98, 'url(#gold)', 10)).replace('<text', '<text filter="url(#goldfx)"')}{L('Business documentaries · Est. MMXXVI', 1002, 822, "font:italic 500 42px CormI;fill:#cbbf9f")}''')
 bat = lambda x, h: f'<rect x="{x - 9}" y="{720 - h / 2}" width="18" height="{h}" rx="3" fill="url(#goldw)"/>'
 BN[34] = ('Watch dial', f'''{DEFS}<foreignObject x="0" y="0" width="{W}" height="{H}"><div xmlns="http://www.w3.org/1999/xhtml" style="width:{W}px;height:{H}px;
 background:radial-gradient(ellipse at 50% 50%, rgba(0,0,0,0) 0 40%, rgba(0,0,0,.55) 100%), conic-gradient(from 300deg at 50% 50%, rgba(255,255,255,.11), rgba(255,255,255,0) 55deg, rgba(255,255,255,.08) 180deg, rgba(255,255,255,0) 235deg, rgba(255,255,255,.11) 360deg),

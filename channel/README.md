@@ -71,3 +71,5 @@ At 14:37 he started to pick "both gold foil" (P16 and B16), then stopped and ask
 | 38 | Gatsby | an Art Deco arch with a fan of gold rays |
 | 39 | Gold leaf | hammered gold leaf on black velvet |
 | 40 | Black lacquer | gloss black with the T inlaid in gold |
+
+**Picked 21 Nov 2026, 14:46: banner B33 Laurel** ("Send me Lorel B33 together with a channel description"). Sent with the matching P33 profile picture (not yet confirmed as his pick) and the channel description in `description.txt`. The laurel banner's name was moved 36 px right for room before sending.
