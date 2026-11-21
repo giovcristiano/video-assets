@@ -25,6 +25,8 @@ ABOUT = ('ABOUT TYCOON MEDIA\n'
          'One company, start to finish: the bets, the fights, the near misses, and the call that changed everything. '
          'Built from filings, the companies\' own words and published reporting. If something is only reported, the film says so.\n'
          'Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic. {disc}\n'
+         'DISCLAIMER: Tycoon Media is an independent channel. We are not affiliated with, sponsored or endorsed by {co} or any other company in this film. '
+         'Company names and logos belong to their owners and are used only to identify the companies the film is about. This video is for information and entertainment, not financial advice.\n'
          'Subscribe for the next one, and tell me in the comments which company I should break down next.')
 
 SETTINGS = [
@@ -216,7 +218,7 @@ def find_line(f, pat):
 for k, f in FILMS.items():
     f['chapter_rows'] = chapters(f)
     ch = 'CHAPTERS\n' + '\n'.join(f'{t} {nm}' for t, nm in f['chapter_rows'])
-    f['description'] = '\n\n'.join([f['hook'], ch, f['sources'], music_block(f), f['photos'], ABOUT.format(disc=f['disc']), f['hashtags']])
+    f['description'] = '\n\n'.join([f['hook'], ch, f['sources'], music_block(f), f['photos'], ABOUT.format(disc=f['disc'], co=f['name']), f['hashtags']])
     assert len(f['description']) <= 5000, (k, len(f['description']))
     assert tag_len(f['tags']) <= 500, (k, tag_len(f['tags']))
     for _, t, _ in f['titles']: assert len(t) <= 100

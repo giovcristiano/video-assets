@@ -9,6 +9,7 @@ d = json.load(open(f'{HERE}/kit_data.json'))
 kit = d['kit']
 about_generic = open(f'{HERE}/text/nvidia_description.txt').read().split('ABOUT TYCOON MEDIA', 1)[1].rsplit('\n\n', 1)[0]
 about_generic = about_generic.replace(' Nvidia is an investor in Anthropic (chapter 7).', '')
+about_generic = about_generic.replace('by Nvidia or any other company in this film', 'by any company in this film')
 kit['channelpage'] = dict(
     descA=open(f'{CH}/description_v2_A.txt').read().strip(),
     descB=open(f'{CH}/description_v2_B.txt').read().strip(),
