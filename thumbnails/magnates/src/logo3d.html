@@ -1,0 +1,94 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:transparent;overflow:hidden}canvas{display:block}</style>
+<script src="/thumbs3d/node_modules/polygon-clipping/dist/polygon-clipping.umd.min.js"></script>
+<script type="importmap">{"imports":{"three":"/thumbs3d/node_modules/three/build/three.module.js","three/addons/":"/thumbs3d/node_modules/three/examples/jsm/"}}</script>
+</head><body>
+<script type="module">
+// A real logo (official vector file) extruded and rendered like a studio product shot: glossy material, softbox
+// reflections from a custom studio environment, transparent background. No fire, no procedural effects.
+import * as THREE from 'three';
+import { SVGLoader } from 'three/addons/loaders/SVGLoader.js';
+const C = window.CFG, W = C.w || 2400, H = C.h || 1600;
+const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(1); renderer.setSize(W, H); renderer.setClearColor(0x000000, 0);
+renderer.toneMapping = THREE[C.tone || 'ACESFilmicToneMapping']; renderer.toneMappingExposure = C.exposure ?? 1.0;
+renderer.outputColorSpace = THREE.SRGBColorSpace; renderer.shadowMap.enabled = true; renderer.shadowMap.type = THREE.PCFSoftShadowMap;
+document.body.appendChild(renderer.domElement);
+const scene = new THREE.Scene();
+
+// ---- studio environment: dark room, big softboxes (HDR emissive panels), coloured rim panels
+function studio(cfg) {
+  const s = new THREE.Scene();
+  s.add(new THREE.Mesh(new THREE.SphereGeometry(50, 32, 16), new THREE.MeshBasicMaterial({ color: new THREE.Color(cfg.room || '#0b0b0d'), side: THREE.BackSide })));
+  const panel = (w, h, pos, look, col, k) => { const m = new THREE.Mesh(new THREE.PlaneGeometry(w, h), new THREE.MeshBasicMaterial({ color: new THREE.Color(col).multiplyScalar(k), side: THREE.DoubleSide })); m.position.set(...pos); m.lookAt(...look); s.add(m); };
+  for (const p of cfg.panels) panel(p.w, p.h, p.pos, [0, 0, 0], p.c || '#ffffff', p.k ?? 4);
+  return s;
+}
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(studio(C.env), 0.02).texture;
+scene.environmentIntensity = C.envI ?? 1.0;
+
+const cam = new THREE.PerspectiveCamera(C.fov || 22, W / H, 1, 5000); cam.position.set(...(C.cam || [0, 0, 400])); cam.lookAt(0, 0, 0);
+const loadText = u => fetch(u).then(r => { if (!r.ok) throw new Error(u); return r.text(); });
+
+function phys(m) {
+  return new THREE.MeshPhysicalMaterial({ color: new THREE.Color(m.color || '#ffffff'), metalness: m.metal ?? 0, roughness: m.rough ?? 0.2,
+    clearcoat: m.cc ?? 1, clearcoatRoughness: m.ccr ?? 0.04, envMapIntensity: m.env ?? 1, sheen: m.sheen ?? 0, iridescence: m.irid ?? 0,
+    specularIntensity: m.spec ?? 1, ior: m.ior ?? 1.5 });
+}
+async function shapesFrom(svgUrl, div = 48) {
+  const data = new SVGLoader().parse(await loadText(svgUrl)); const out = [];
+  for (const p of data.paths) for (const s of SVGLoader.createShapes(p)) {
+    const ep = s.extractPoints(div); const f = v => new THREE.Vector2(v.x, -v.y);
+    const sh = new THREE.Shape(ep.shape.map(f)); sh.holes = ep.holes.map(h => new THREE.Path(h.map(f))); out.push(sh);
+  }
+  return out;
+}
+function unionShapes(shapes) {   // merge touching pieces into one outline (no seams where parts of a logo meet)
+  const rings = sh => { const ep = sh.extractPoints(1); const r = a => { const q = a.map(v => [v.x, v.y]); q.push(q[0]); return q; }; return [r(ep.shape), ...ep.holes.map(r)]; };
+  const polys = shapes.map(rings); const u = window.polygonClipping.union(...polys); const out = [];
+  for (const poly of u) { const sh = new THREE.Shape(poly[0].slice(0, -1).map(([x, y]) => new THREE.Vector2(x, y))); sh.holes = poly.slice(1).map(h => new THREE.Path(h.slice(0, -1).map(([x, y]) => new THREE.Vector2(x, y)))); out.push(sh); }
+  return out;
+}
+function bbox(shapes) { const b = new THREE.Box2(); shapes.forEach(s => s.getPoints().forEach(p => b.expandByPoint(p))); return b; }
+function roundedRect(x0, y0, w, h, r) { const s = new THREE.Shape(); s.moveTo(x0 + r, y0); s.lineTo(x0 + w - r, y0); s.quadraticCurveTo(x0 + w, y0, x0 + w, y0 + r); s.lineTo(x0 + w, y0 + h - r); s.quadraticCurveTo(x0 + w, y0 + h, x0 + w - r, y0 + h); s.lineTo(x0 + r, y0 + h); s.quadraticCurveTo(x0, y0 + h, x0, y0 + h - r); s.lineTo(x0, y0 + r); s.quadraticCurveTo(x0, y0, x0 + r, y0); return s; }
+function squircle(cx, cy, size, n = 4.6, steps = 256) {   // superellipse tile (app-icon shape)
+  const s = new THREE.Shape(), a = size / 2;
+  for (let i = 0; i <= steps; i++) { const t = i / steps * Math.PI * 2, c = Math.cos(t), si = Math.sin(t);
+    const x = cx + a * Math.sign(c) * Math.pow(Math.abs(c), 2 / n), y = cy + a * Math.sign(si) * Math.pow(Math.abs(si), 2 / n);
+    i ? s.lineTo(x, y) : s.moveTo(x, y); }
+  return s;
+}
+function extrude(shapes, depth, bt, bs, seg) { return new THREE.ExtrudeGeometry(shapes, { depth, bevelEnabled: true, bevelThickness: bt, bevelSize: bs, bevelSegments: seg || 12, curveSegments: 48, steps: 1 }); }
+
+(async () => {
+  try {
+    const g = new THREE.Group(); scene.add(g);
+    if (C.kind === 'svg') {          // a single-colour logo from its official vector
+      let sh = await shapesFrom(C.svg); if (C.union) sh = unionShapes(sh); const b = bbox(sh); const w = b.max.x - b.min.x;
+      const geo = extrude(sh, w * (C.depth ?? 0.16), w * (C.bt ?? 0.03), w * (C.bs ?? 0.014), C.seg);
+      geo.computeBoundingBox(); const bb = geo.boundingBox; geo.translate(-(bb.max.x + bb.min.x) / 2, -(bb.max.y + bb.min.y) / 2, -(bb.max.z + bb.min.z) / 2);
+      const k = (C.size || 200) / w; geo.scale(k, k, k); geo.computeVertexNormals();
+      const mesh = new THREE.Mesh(geo, phys(C.mat)); mesh.castShadow = mesh.receiveShadow = true; g.add(mesh);
+    } else if (C.kind === 'tile') {  // app-icon tile + raised symbol (the Claude icon)
+      const sym = await shapesFrom(C.svg); const b = bbox(sym); const w = b.max.x - b.min.x, h = b.max.y - b.min.y;
+      const cx = (b.max.x + b.min.x) / 2, cy = (b.max.y + b.min.y) / 2; const T = Math.max(w, h) / (C.symFrac || 0.73);
+      const tile = extrude([squircle(cx, cy, T)], T * (C.tdepth ?? 0.16), T * 0.03, T * 0.03, 14);
+      const symGeo = extrude(sym, T * (C.sdepth ?? 0.05), T * 0.012, T * 0.006, 8);
+      symGeo.translate(0, 0, T * (C.tdepth ?? 0.16) + T * 0.03 - T * 0.012);
+      for (const ge of [tile, symGeo]) { ge.translate(-cx, -cy, 0); const kk = (C.size || 200) / T; ge.scale(kk, kk, kk); ge.computeVertexNormals(); }
+      tile.computeBoundingBox(); const zc = (tile.boundingBox.max.z + tile.boundingBox.min.z) / 2; tile.translate(0, 0, -zc); symGeo.translate(0, 0, -zc);
+      const m1 = new THREE.Mesh(tile, phys(C.mat)), m2 = new THREE.Mesh(symGeo, phys(C.mat2));
+      m1.castShadow = m1.receiveShadow = m2.castShadow = m2.receiveShadow = true; g.add(m1, m2);
+    }
+    g.rotation.set(...(C.rot || [0, 0, 0]).map(d => d * Math.PI / 180));
+    for (const L of C.lights || []) {
+      const l = L.kind === 'point' ? new THREE.PointLight(L.c || '#fff', L.i ?? 1e5, 0, 2) : new THREE.DirectionalLight(L.c || '#fff', L.i ?? 2);
+      l.position.set(...L.pos); if (L.shadow) { l.castShadow = true; l.shadow.mapSize.set(4096, 4096); const sc = l.shadow.camera; sc.left = sc.bottom = -300; sc.right = sc.top = 300; sc.near = 1; sc.far = 2000; l.shadow.bias = -0.0004; l.shadow.radius = 6; }
+      scene.add(l);
+    }
+    renderer.render(scene, cam);
+    window.DONE = true;
+  } catch (e) { window.ERR = String(e && e.stack || e); }
+})();
+</script></body></html>
