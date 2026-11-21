@@ -69,7 +69,6 @@ iss064e024687. Photo: NASA.
 The launch of the SpaceX Starship 6 rocket seen from the space station. Photo: NASA/Don Pettit.
 iss060e055395. Photo: NASA.
 SpaceX Demo-2 Liftoff. Photo: NASA/Tony Gray and Tim Powers.
-NASA's SpaceX Crew-9 Liftoff. Photo: NASA/Kim Shiflett.
 SpaceX Demo-1 Splashdown. Photo: NASA/Cory Huston.
 Crescent Earth. Photo: NASA.
 Over the Moon, Bea. Photo: NASA.
@@ -85,7 +84,6 @@ Full Moon as seen from ISS. Photo: NASA.
 Curiosity Spots Clouds Over Mont Mercou. Photo: NASA/JPL-Caltech/MSSS.
 Night Earth Observation taken by the Expedition 25 crew. Photo: NASA.
 Expedition 28 Soyuz Rollout. Photo: NASA/Carla Cioffi.
-KSC-2009-5793. Photo: NASA.
 Starship V3 on the pad at Starbase. Image: SpaceX (spacex.com, May 2026).
 A Starship in the launch tower's arms. Image: SpaceX (spacex.com, 7 Nov 2026).
  Image of Sun From NASA's Solar Dynamics Observatory. Photo: NASA/GSFC/Solar Dynamics Observatory.
@@ -112,7 +110,6 @@ SpaceX Falcon Heavy DoD STP-2 Launch. Photo: NASA/Joel Kowsky.
 SpaceX Demo-2 Launch. Photo: NASA/Joel Kowsky.
 iss071e297541. Photo: NASA.
 KSC-2014-4043. Photo: NASA.
-iss062e103874. Photo: NASA.
 The Milky Way appears behind the SpaceX Dragon Endeavour. Photo: NASA.
 SpaceX Demo-2 Preflight. Photo: NASA/Bill Ingalls.
 Orion Approaches Moon for Outbound Powered Flyby. Photo: NASA.
@@ -123,11 +120,9 @@ KSC-2009-5792. Photo: NASA.
 NASA’s SpaceX Crew-9 Final Prelaunch Engine Firing Test. Photo: NASA/Keegan Barber.
 iss069e018596. Photo: NASA.
 Artemis I, Crew-4, & Starlink Rockets on the Pad. Photo: NASA/Kim Shiflett.
-The Sun's glint reflects off the Gulf of Mexico. Photo: NASA.
 iss064e016772. Photo: NASA.
 An orbital sunset silhouettes the cloud tops above the Pacific Ocean. Photo: NASA.
 iss069e018147. Photo: NASA.
-iss069e054120. Photo: NASA.
 
 ## Pages shown on screen (captured 19 to 20 November 2026)
 Reuters via The Star: https://www.thestar.com.my/tech/tech-news/2026/06/12/musk039s-spacex-raises-75-billion-in-largest-ipo-ever
@@ -146,7 +141,6 @@ Space.com headline, Mar 2012: https://www.space.com/14936-spacex-ceo-elon-musk-6
 PBS NewsHour (AP) headline, 6 Jun 2025: https://www.pbs.org/newshour/politics/musk-backs-off-threat-to-decommission-dragon-space-capsule-amid-feud-with-trump
 NASA release, 30 May 2020 (first party): https://www.nasa.gov/news-release/nasa-astronauts-launch-from-america-in-historic-test-flight-of-spacex-crew-dragon
 SpacePolicyOnline headline, 28 Sep 2026: https://spacepolicyonline.com/news/next-crewed-boeing-starliner-flight-not-until-2028/
-Space.com headline, 28 Sep 2008: https://www.space.com/5905-spacex-successfully-launches-falcon-1-rocket-orbit.html
 Space.com headline, Aug 2008: https://www.space.com/5707-spacex-traces-rocket-failure-timing-error.html
 TIME headline, 9 Feb 2026: https://time.com/7373155/elon-musk-mars-moon-city/
 GAO statement, 30 Jul 2021 (first party): https://gao.gov/press-release/statement-blue-origin-dynetics-decision
@@ -155,18 +149,14 @@ Reuters investigation as carried by Insurance Journal, 13 Nov 2023: https://www.
 Letter from the NYC and NYS comptrollers and CalPERS, 13 May 2026 (first party): https://comptroller.nyc.gov/reports/letter-to-spacex-re-ipo-from-nyc-comptroller-levine-nys-comptroller-dinapoli-and-calpers-ceo-frost/
 The Hustle headline, 1 Oct 2024: https://thehustle.co/jim-cantrell-rocket-expert-that-elon-musk-called-when-he-wanted-to-go-to-mars
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/starship/
-first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/falcon-9/
 first-party page, viewport capture with pictures: https://www.spacex.com/humanspaceflight/mars/
-first-party page, viewport capture with pictures: https://www.starlink.com/
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/falcon-heavy
-first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/falcon-9
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/starship
 first-party page, viewport capture with pictures: https://www.spacex.com/vehicles/dragon
 first-party page, viewport capture with pictures: https://www.spacex.com/humanspaceflight/mars
 first-party page, viewport capture with pictures: https://www.spacex.com/starshield
 first-party page, viewport capture with pictures: https://www.spacex.com/launches/starship-flight-15
 first-party page, viewport capture with pictures: https://www.spacex.com/spacexai/starmind
-first-party page, viewport capture with pictures: https://www.starlink.com/technology
 first-party page, viewport capture with pictures: https://www.starlink.com/business/direct-to-cell
 first-party page, viewport capture with pictures: https://www.spacex.com/updates#xai-joins-spacex
 first-party page, viewport capture with pictures: https://www.spacex.com/updates#starship-v3
@@ -174,21 +164,15 @@ NASA release, 16 Sep 2014 (first party): https://nasa.gov/press/2014/september/n
 NASA release, 19 May 2023 (first party): https://www.nasa.gov/news-release/nasa-selects-blue-origin-as-second-artemis-lunar-lander-provider/
 crop of nasa_hls: headline: https://www.nasa.gov/news-release/as-artemis-moves-forward-nasa-picks-spacex-to-land-next-americans-on-moon/
 Space.com headline, March 2006: https://www.space.com/2196-spacex-inaugural-falcon-1-rocket-lost-launch.html
-Space.com headline, March 2006: https://www.space.com/2200-fuel-leak-fire-led-falcon-1-rocket-failure-spacex.html
 Space.com headline, March 2007: https://www.space.com/3590-spacex-falcon-1-rocket-fails-reach-orbit.html
-Space.com headline, June 2015: https://www.space.com/29789-spacex-rocket-failure-cargo-launch.html
 Space.com headline, September 2016: https://www.space.com/33929-spacex-falcon-9-rocket-explodes-on-launch-pad.html
-Space.com headline, September 2016: https://www.space.com/34187-spacex-falcon-rocket-accident-investigation-helium-system.html
 Space.com headline, August 2008: https://www.space.com/5693-spacex-falcon-1-falters-time.html
 Space.com headline, April 2016: https://www.space.com/32517-spacex-sticks-rocket-landing-sea-dragon-launch.html
 Space.com headline, March 2017: https://www.space.com/36283-spacex-first-reused-falcon-9-rocket-launch-photos.html
-Space.com headline, May 2019: https://www.space.com/spacex-launches-60-starlink-internet-satellites.html
-Space.com headline, April 2023: https://www.space.com/spacex-starship-first-space-launch
 Space.com headline, May 2012: https://www.space.com/15874-private-dragon-capsule-space-station-arrival.html
 Space.com headline, December 2008: https://www.space.com/6257-nasa-taps-spacex-orbital-sciences-haul-cargo-space-station.html
 Space.com headline, August 2006: https://www.space.com/2767-nasa-taps-spacex-rocketplane-kistler-space-cargo-demonstration.html
 Space.com headline, April 2014: https://www.space.com/25637-spacex-protest-air-force-military-launches.html
-Space.com headline, February 2018: https://www.space.com/39755-spacex-used-rocket-launches-internet-satellites.html
 
 ## Sources
 SpaceX Form S-1, filed 20 May 2026, SEC EDGAR https://www.sec.gov/Archives/edgar/data/0001181412/000162828026036936/spaceexplorationtechnologi.htm
