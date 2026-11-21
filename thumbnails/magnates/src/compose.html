@@ -1,0 +1,49 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+@font-face { font-family: 'Anton'; src: url('/thumbs3d/node_modules/@fontsource/anton/files/anton-latin-400-normal.woff2') format('woff2'); }
+@font-face { font-family: 'MontBlack'; font-weight: 900; src: url('/thumbs3d/node_modules/@fontsource/montserrat/files/montserrat-latin-900-normal.woff2') format('woff2'); }
+@font-face { font-family: 'MontBlack'; font-weight: 800; src: url('/thumbs3d/node_modules/@fontsource/montserrat/files/montserrat-latin-800-normal.woff2') format('woff2'); }
+html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+#c { position: relative; width: 1920px; height: 1080px; overflow: hidden; }
+.l { position: absolute; }
+.t { position: absolute; white-space: nowrap; line-height: .86; text-transform: uppercase; }
+</style></head><body><div id="c"></div>
+<script>
+const J = window.JOB, c = document.getElementById('c');
+function el(tag, cls, css) { const e = document.createElement(tag); if (cls) e.className = cls; Object.assign(e.style, css || {}); c.appendChild(e); return e; }
+(async () => {
+  try {
+    for (const L of J.layers) {
+      if (L.kind === 'img') {
+        const im = el('img', 'l', { left: (L.x ?? 0) + 'px', top: (L.y ?? 0) + 'px', zIndex: L.z ?? 1 });
+        if (L.h) im.style.height = L.h + 'px'; if (L.w) im.style.width = L.w + 'px';
+        let f = L.filter || '';
+        if (L.rim) f += ` drop-shadow(0 0 ${L.rim.b ?? 3}px ${L.rim.c}) drop-shadow(0 0 ${L.rim.b2 ?? 26}px ${L.rim.c2 || L.rim.c})`;
+        if (L.shadow) f += ` drop-shadow(${L.shadow})`;
+        im.style.filter = f; if (L.flip) im.style.transform = 'scaleX(-1)'; if (L.op !== undefined) im.style.opacity = L.op;
+        if (L.blend) im.style.mixBlendMode = L.blend; if (L.rot) im.style.transform = (im.style.transform || '') + ` rotate(${L.rot}deg)`;
+        if (L.mask) { im.style.webkitMaskImage = L.mask; im.style.maskImage = L.mask; }
+        im.src = L.src; await im.decode();
+      } else if (L.kind === 'text') {
+        const t = el('div', 't', { left: (L.x ?? 0) + 'px', top: (L.y ?? 0) + 'px', zIndex: L.z ?? 10, fontFamily: L.font || 'Anton', fontWeight: L.weight || 400, fontSize: (L.size || 160) + 'px', letterSpacing: (L.ls ?? 0) + 'px', transform: `rotate(${L.rot || 0}deg)`, transformOrigin: 'left top', textAlign: L.align || 'left' });
+        if (L.right !== undefined) { t.style.left = 'auto'; t.style.right = L.right + 'px'; t.style.transformOrigin = 'right top'; }
+        t.innerHTML = L.html;
+        const sh = L.shadow ?? '0 10px 0 rgba(0,0,0,.55), 0 18px 40px rgba(0,0,0,.75)';
+        t.style.textShadow = sh; if (L.stroke) { t.style.webkitTextStroke = L.stroke; t.style.paintOrder = 'stroke fill'; }
+        t.style.color = L.color || '#fff';
+      } else if (L.kind === 'svg') {
+        const d = el('div', 'l', { left: 0, top: 0, width: '1920px', height: '1080px', zIndex: L.z ?? 5 }); d.innerHTML = `<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">${L.markup}</svg>`;
+      } else if (L.kind === 'box') {
+        el('div', 'l', Object.assign({ zIndex: L.z ?? 4 }, L.css));
+      }
+    }
+    // vignette and a fine grain on top
+    el('div', 'l', { left: 0, top: 0, width: '1920px', height: '1080px', zIndex: 50, background: `radial-gradient(ellipse at ${J.vx ?? 50}% ${J.vy ?? 45}%, rgba(0,0,0,0) ${J.vin ?? 55}%, rgba(0,0,0,${J.vig ?? .55}) 100%)` });
+    const g = document.createElement('canvas'); g.width = 960; g.height = 540; const x = g.getContext('2d'); const id = x.createImageData(960, 540);
+    for (let i = 0; i < id.data.length; i += 4) { const v = 128 + (Math.random() - .5) * 60; id.data[i] = id.data[i + 1] = id.data[i + 2] = v; id.data[i + 3] = 255; }
+    x.putImageData(id, 0, 0); el('img', 'l', { left: 0, top: 0, width: '1920px', height: '1080px', zIndex: 51, opacity: J.grain ?? .05, mixBlendMode: 'overlay' }).src = g.toDataURL();
+    await document.fonts.ready; window.DONE = true;
+  } catch (e) { window.ERR = String(e && e.stack || e); }
+})();
+</script></body></html>
