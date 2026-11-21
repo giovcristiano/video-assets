@@ -31,11 +31,15 @@ function el(tag, cls, css) { const e = document.createElement(tag); if (cls) e.c
         t.innerHTML = L.html;
         const sh = L.shadow ?? '0 10px 0 rgba(0,0,0,.55), 0 18px 40px rgba(0,0,0,.75)';
         t.style.textShadow = sh; if (L.stroke) { t.style.webkitTextStroke = L.stroke; t.style.paintOrder = 'stroke fill'; }
-        t.style.color = L.color || '#fff';
+        t.style.color = L.color || '#fff'; if (L.filter) t.style.filter = L.filter;
       } else if (L.kind === 'svg') {
         const d = el('div', 'l', { left: 0, top: 0, width: '1920px', height: '1080px', zIndex: L.z ?? 5 }); d.innerHTML = `<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">${L.markup}</svg>`;
       } else if (L.kind === 'box') {
         el('div', 'l', Object.assign({ zIndex: L.z ?? 4 }, L.css));
+      } else if (L.kind === 'html') {
+        const d = el('div', 'l', { left: 0, top: 0, width: '1920px', height: '1080px', zIndex: L.z ?? 5 }); d.innerHTML = L.html;
+        if (L.blend) d.style.mixBlendMode = L.blend; if (L.filter) d.style.filter = L.filter;
+        await Promise.all([...d.querySelectorAll('img')].map(i => i.decode().catch(() => {})));
       }
     }
     // vignette and a fine grain on top

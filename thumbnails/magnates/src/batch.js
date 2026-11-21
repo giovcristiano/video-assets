@@ -10,6 +10,7 @@ const ROOTS = {
   '/nvphotos/': '/home/claude/nvidia/rm/public/a/photos/',
   '/anphotos/': '/home/claude/anthropic_v2/rm/public/a/photos/',
   '/work/': '/home/claude/thumbs3d/work/',
+  '/ancaps/': '/home/claude/anthropic_v2/rm/public/a/shots/',
 };
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.webp': 'image/webp', '.json': 'application/json', '.woff2': 'font/woff2' };
 function resolve(urlPath) {

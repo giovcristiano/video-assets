@@ -16,3 +16,24 @@ background, light behind the head) built only from real material.
 - Text on them, checked against the films: $5 TRILLION (first company at $5T, 29 Oct 2025); HE'S OUT (resigned,
   12 Nov 2026); ONE LAST ROCKET (Flight 4); 1,000,000 ON MARS (the S-1 award condition); BLACKLISTED (supply chain
   risk designation); $81 BILLION IN ONE NIGHT (980M shares at $83 on 18 Nov 2026).
+
+
+## Round 5 (21 Nov 2026, 23:22 to 23:55)
+
+Gio: "number 3 is good" (read as Nvidia_02, the third picture in that message): bigger logo, no NVIDIA writing,
+Jensen looking straight. Done as `round5/TycoonMedia_Nvidia_02_v2.jpg` with the jensen2 photo, which already looks
+into the lens (no eye edits, ever). SpaceX in the same style is laid out (`..._SpaceX_04_layout_OLD-PHOTO.jpg`) but
+waits for a newer HD Musk photo from Gio: photos of people only come from him or the repo pack, and his Drive
+folder has no images. Anthropic: 15 thumbnails in different styles (`round5/TycoonMedia_Anthropic_A01..A15.jpg`,
+overview `..._all15.jpg`), including A01, the logo-only one modelled on the YouTube-logo thumbnail without the flames.
+
+- The glossy Claude tile is Gio's icon file stacked in layers (a darker copy for the sides, the real icon on the
+  front, its own starburst slightly raised, a gloss coat), rendered alone on a transparent page by `src/icons.js`
+  from `src/icon_specs.json` so the heavy 3D layers stay out of the main composite (rendering them inside the
+  composite made Chromium drop whole layers).
+- `src/fx2.py`: sparks (embers, no flames), crack lines masked to the tile, warm smoke.
+- Headline thumbnails use the film's own headline-only captures (`anthropic_v2/rm/public/a/shots`).
+- Text checked against the film: BLACKLISTED, $965 BILLION, $81 BILLION IN ONE NIGHT, THEY QUIT (OPENAI),
+  BANNED FROM WASHINGTON (every federal agency ordered to stop using it), BLACKLISTED. THEN #1. (No. 1 on Apple's
+  top free apps, CNBC 28 Feb 2026), HIS $500M BET (FTX), 12x IN ONE YEAR (Q3 2025 $1.38B -> Q3 2026 $16.96B),
+  SCARED OF AI, THE STANDOFF.
