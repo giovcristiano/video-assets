@@ -8,7 +8,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 |---|---|---|
 | `1080p/Claude-Code-Tutorial_1080p.mp4` | The Ultimate Claude Code Tutorial | 17:05 |
 | `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 |
-| `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (redone look) | 13:53 |
+| `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 |
 
 ## 1440p (upload these)
 
@@ -16,11 +16,17 @@ To download: open a file on this branch while logged in to GitHub and use the do
 |---|---|---|---|
 | `Claude-Code-Tutorial_MASTER_1440p.mp4` | The Ultimate Claude Code Tutorial | 17:05 | re-filmed from the source pages at 2560x1440 |
 | `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 | upscaled from the 1080p final (lanczos) |
-| `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (redone look) | 13:53 | upscaled from the 1080p final (lanczos) |
+| `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 | upscaled from the 1080p final (lanczos) |
 
 The `1080p/` folder holds the 1080p finals of the same three videos.
 
 ## Changes
+
+- 21 Nov 2026, late morning: GPT-6.2 Explained replaced (1440p and 1080p), same file names. New look throughout; narration, music and timing are unchanged (still 25,001 frames, 13:53).
+  - Source pages sit on lit cards with their address. Warm background, film grain, and every shot drifts slowly. Chat scenes, stat cards, tables and menus are light with dark text; terminals stay dark. The chat scenes are in the channel's own style, not a copy of the ChatGPT app.
+  - The two faces in the launch post's video thumbnail (and the poster's small avatar) are softened: the channel shows no photos of real people.
+  - Solid grey "filler" bars standing in for text are gone.
+  - Checked the same way as the First App video.
 
 - 21 Nov 2026, morning: How to Build Your First App With AI replaced (1440p and 1080p), same file names. New look throughout, and the habit app itself was redesigned. Narration, music and timing are unchanged (still 19,240 frames, 10:41).
   - Claude's window is now an animation of the real app (light window, real logo, artifact panel beside the chat), modelled on Anthropic's own tutorial pictures. Help pages sit on lit cards with their address. Warm background, film grain, and every shot drifts slowly.
