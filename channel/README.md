@@ -1,6 +1,6 @@
 # Tycoon Media: channel art and channel text (21 Nov 2026)
 
-Made for Gio while he set the channel up. **He has not picked yet**: ask which profile picture (P1-P15) and banner (B1-B15) won, then record it here and in PLAYBOOK.md.
+Made for Gio while he set the channel up. **He rejected all of P1-P15 and B1-B15 at 14:28 ("I dont like any of them give me 15 more and idk like premium looking"); the premium set P16-P30 / B16-B30 is in `premium/`. He has not picked yet**: ask which profile picture (P1-P15) and banner (B1-B15) won, then record it here and in PLAYBOOK.md.
 
 - `profile-pictures/upload_800/`: the 15 profile pictures, 800x800 PNG, ready to upload. `TycoonMedia_profile_pictures_P1-P15.jpg`: each as a circle on dark and on white at 98, 48 and 24 px.
 - `banners/upload_2560x1440/`: the 15 banners, 2560x1440 JPG (largest 1.5 MB; YouTube allows 6 MB). Sheets: computer and phone crops with the matching profile picture; the TV view (whole image).
@@ -28,3 +28,28 @@ Rules followed: original marks only; no faces and no company logos in the channe
 | 15 | Horizon | white T over the night side of the Earth from the ISS (NASA, public domain) | Business documentaries. One company at a time. |
 
 Facts used on the banners: Nvidia founded 5 April 1993, SpaceX incorporated 14 March 2002, Anthropic incorporated 26 January 2021 (each film's fact file). The description's claims (Denny's booth, three failed Falcon 1 launches, the founders leaving OpenAI) are in the films.
+
+
+## Premium set (21 Nov 2026, 14:28 to 14:50): P16-P30 and B16-B30
+
+His words: "I dont like any of them give me 15 more and idk like premium looking". One mark per profile picture (a single T, once a TM monogram) in a real-looking material, lots of air; banners in the same material with the name in classic capitals (Cinzel) or a refined serif (Prata, Gilda Display, Cormorant italic for the tagline). `source/pfp2.py` and `source/banner2.py` make them (fonts from npm: Cinzel, Gilda Display, Prata, Marcellus plus the first set's). Lighting is SVG: `bevel` (metal catching the light), `emboss` (raised, black on black), `deboss` (pressed in), a displaced circle for the wax.
+
+| # | Name | What it is |
+|---|---|---|
+| 16 | Gold foil | gold Cinzel T on matte black, two hairline gold rings |
+| 17 | Blind emboss | a T raised out of black card, only light and shadow |
+| 18 | Monogram | interlocked TM in gold on navy |
+| 19 | Engraved | the T filled with fine engraved lines, gold on black, a dotted ring |
+| 20 | Wax seal | an oxblood wax seal with a T, on cream paper (banner: a letterhead) |
+| 21 | Titanium | spun titanium disc, the T engraved (banner: brushed metal, engraved name) |
+| 22 | Emerald club | gold T on emerald with a gold ring and four small diamonds |
+| 23 | Oxblood | cream Prata T in a book-spine frame on oxblood cloth |
+| 24 | Porcelain | black Gilda T on ivory porcelain, nothing else |
+| 25 | Foil on cream | antique-gold T pressed into cream paper |
+| 26 | Black couture | a white Prata T on pure black, nothing else |
+| 27 | Proof coin | a gold proof coin with a milled edge and a T in relief |
+| 28 | Hallmark | gold T inside a jeweller's octagon |
+| 29 | Two-tone | half black, half gold, the T crossing the split |
+| 30 | Navy silver | silver Gilda T on navy with hairline rings |
+
+Taglines on the banners: "The stories behind the companies that run the world.", "Business documentaries", "Business documentaries · Est. 2026". All the largest file is 0.35 MB.
