@@ -1,0 +1,342 @@
+"""Tycoon Media upload kit: every field for the three films, captions, and the data the kit page reads.
+Run: python3 content.py   ->  kit_data.json, captions/*.srt, text/*.txt (plain copies of every field)
+Chapter times come from the final timelines (frame-rounded part lengths), so they match the masters on hd-master.
+"""
+import json, os, re, glob
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+os.makedirs(f'{HERE}/captions', exist_ok=True); os.makedirs(f'{HERE}/text', exist_ok=True)
+RAW = 'https://github.com/giovcristiano/video-assets/raw/hd-master/'
+
+def mmss(t):
+    t = int(t); return f'{t // 60}:{t % 60:02d}'
+
+def parts(pat, rng):
+    """[(part, timeline, offset_seconds)] with each part's length rounded to whole frames, as rendered."""
+    out, off = [], 0.0
+    for n in rng:
+        tl = json.load(open(pat % n)); out.append((n, tl, off)); off += round(tl['total'] * 30) / 30
+    return out, off
+
+# ---------------------------------------------------------------- shared text
+BUCKLEY = 'Music by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au'
+MACLEOD = 'Music by Kevin MacLeod (incompetech.com). Licensed under Creative Commons: By Attribution 4.0 License, http://creativecommons.org/licenses/by/4.0/'
+ABOUT = ('ABOUT TYCOON MEDIA\n'
+         'One company, start to finish: the bets, the fights, the near misses, and the call that changed everything. '
+         'Built from filings, the companies\' own words and published reporting. If something is only reported, the film says so.\n'
+         'Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic. {disc}\n'
+         'Subscribe for the next one, and tell me in the comments which company I should break down next.')
+
+SETTINGS = [
+    ('Audience', 'No, it\'s not made for kids'),
+    ('Age restriction', 'No, don\'t restrict my video to viewers over 18'),
+    ('Paid promotion', 'Leave unticked (nobody paid for this video)'),
+    ('Altered content', 'Yes. The narrator is a realistic AI voice (a licensed voice-actor clone). YouTube asks creators to disclose realistic synthetic content, and ticking it is the safe choice. It adds an "altered or synthetic content" label to the video. No faces or footage were generated.'),
+    ('Automatic chapters', 'Leave on. The chapters in the description are used.'),
+    ('Featured places / automatic concepts', 'Leave as they are'),
+    ('Language and captions certification', 'Video language: English. Caption certification: "This content has never aired on television in the U.S."'),
+    ('Title and description language', 'English'),
+    ('Recording date and location', 'Leave empty'),
+    ('Licence', 'Standard YouTube Licence. Allow embedding: on. Publish to subscriptions feed and notify subscribers: on.'),
+    ('Shorts remixing', 'Allow video and audio remixing (lets people make Shorts that link back to the film)'),
+    ('Category', 'Education'),
+    ('Comments and ratings', 'Comments on, "Hold potentially inappropriate comments for review". Sort by: Top. Show how many viewers like this video: on.'),
+]
+
+# ---------------------------------------------------------------- the three films
+FILMS = {}
+
+# ---- Nvidia
+nv_parts, nv_len = parts('/home/claude/nvidia/rm/src/nv_p%d.json', range(1, 12))
+nv_chap_names = ['1. The Booth', '2. Thirty Days', '3. The Bet Nobody Wanted', '4. The Big Bang', '5. Boom and Bust', '6. The Gold Rush',
+                 '7. The Circle', '8. The Jensen Way', '9. The Island', '10. The Chip War', '11. The Week']
+nv_src = open('/home/claude/nvidia/DESCRIPTION.md').read().split('## Sources', 1)[1].strip()
+FILMS['nvidia'] = dict(
+    name='Nvidia', file='Nvidia_full_1080p.mp4', bytes=1223758453, length=nv_len,
+    timelines=nv_parts, cold='Thirty days', chapters=nv_chap_names, ch1_card=70.48,
+    titles=[('A', 'How a Denny\'s Dishwasher Built the First $5 Trillion Company',
+             'Jensen Huang washed dishes at Denny\'s from 15; Nvidia was the first company to reach $5T (29 Oct 2025). Pairs with N06.'),
+            ('B', 'Nvidia: 30 Days From Death to $5 Trillion',
+             'The motto "thirty days from going out of business"; in 1997 it had one month of payroll left. Pairs with N01.'),
+            ('C', 'Jensen Huang Built Nvidia for 33 Years. It Ended in 13 Days.',
+             'Founded 1993; from the first New York Times report to his resignation took 13 days (the film\'s last chapter).')],
+    spares=['The Story of Nvidia', 'How Nvidia Became the Most Valuable Company on Earth'],
+    hook=('For 33 years, Jensen Huang told his employees that Nvidia was thirty days from going out of business. In 1997 it was true: '
+          'the company had one month of payroll left. It went on to become the first company in history worth $5 trillion. '
+          'Then, in November 2026, he resigned. Effective immediately.\n\n'
+          'This is the story of Nvidia: a dishwasher from Denny\'s, a chip bet nobody wanted, the AI boom, the fight over China, '
+          'and the thirteen days that ended it for him.'),
+    music=('Scott Buckley', ['Borealis', 'Cirrus', 'Filaments', 'Incantation', 'In Search Of Solitude', 'Horizons', 'Goliath',
+                             'Call To Adventure', 'Golden Hour', 'Anabasis I', 'Hymn To The Dawn', 'Beautiful Oblivion']),
+    macleod=[],
+    disc='Nvidia is an investor in Anthropic (chapter 7).',
+    hashtags='#Nvidia #JensenHuang #BusinessDocumentary',
+    tags=['nvidia', 'nvidia documentary', 'jensen huang', 'jensen huang resigns', 'nvidia history', 'nvidia story', 'how nvidia started',
+          'nvidia ceo', 'gpu', 'ai chips', 'cuda', 'nvidia stock', '5 trillion dollar company', 'dennys', 'business documentary',
+          'company documentary', 'tech history', 'semiconductors', 'tsmc', 'chip war', 'ai boom', 'tycoon media'],
+    pinned='Is Nvidia the same company without Jensen Huang? Yes or no, and why?\n\nAnd tell me which company I should break down next.',
+    reply='Sources (full list with links):\n' + nv_src,
+    voice_names='Huang, Priem, Malachowsky, CUDA, RIVA 128, GeForce, Irimajiri, Wachtell, Groq',
+)
+# description body for Nvidia: reuse the checked credits from the film's own description file
+nv_desc_old = open('/home/claude/nvidia/DESCRIPTION_youtube.txt').read()
+nv_photos = re.search(r'PHOTOS \(Wikimedia Commons; licence after each name\)\n(.+?)\n\nPORTRAITS', nv_desc_old, re.S).group(1).strip()
+nv_photos = nv_photos.replace(' (as stated on the Royal Society picture library page for this portrait; the supplied file was matched to it by its file name)', '')
+FILMS['nvidia']['photos'] = ('PHOTOS (Wikimedia Commons; licence after each name)\n' + nv_photos + '\n'
+                             'Lori Huang (two photos), Curtis Priem, Chris Malachowsky, Shoichiro Irimajiri, Lisa Su, Morris Chang: photos supplied by the channel.')
+FILMS['nvidia']['sources'] = ('SOURCES\nNvidia\'s filings with the SEC (sec.gov) and its newsroom (nvidianews.nvidia.com); the White House, the Commerce Department, '
+                              'China\'s cyberspace and market regulators and foreign ministry, as shown on screen; reporting by Reuters, CNBC, Fortune, Forbes, the BBC, '
+                              'Yahoo Finance, The Register, Tom\'s Hardware and others, credited on screen where they are used. '
+                              'Full source list with links: in the pinned comment thread.')
+
+# ---- SpaceX
+sx_parts, sx_len = parts('/home/claude/spacex/rm/src/sx_p%d.json', range(1, 12))
+sx_desc_old = open('/home/claude/spacex/DESCRIPTION_youtube.txt').read()
+sx_main = re.search(r'MAIN SOURCES\n(.+?)\n\nThis video', sx_desc_old, re.S).group(1).strip()
+sx_music = re.search(r'CC BY 4\.0: (.+)\n', sx_desc_old.split('MUSIC', 1)[1]).group(1)
+sx_tracks = [t.strip().strip('"') for t in sx_music.split(',')]
+sx_photo_tail = re.search(r'Also: (.+?) Full list with image IDs', sx_desc_old, re.S).group(1).strip()
+sx_nasa_people = re.search(r'photographers and teams: (.+?)\)\. Also:', sx_desc_old, re.S).group(1).strip()
+FILMS['spacex'] = dict(
+    name='SpaceX', file='SpaceX_full_1080p.mp4', bytes=1371767593, length=sx_len,
+    timelines=sx_parts, cold='A ship comes home',
+    chapters=['1. The Spreadsheet', '2. The Island', '3. One Number', '4. The Customer', '5. The Monopoly', '6. The Landing', '7. Crew',
+              '8. Starlink', '9. Starship', '10. The Merger', '11. The Price'], ch1_card=72.28,
+    titles=[('A', 'SpaceX: From 3 Failed Rockets to a Trillion-Dollar IPO',
+             'Falcon 1 failed in 2006, 2007 and 2008; the June 2026 IPO valued SpaceX at about $1.75 trillion. Pairs with S10 / S08.'),
+            ('B', 'Musk\'s Biggest Payday Depends on a Million People on Mars',
+             'His January 2026 award vests only with "a permanent human colony on Mars with at least one million inhabitants" (S-1). Pairs with S06.'),
+            ('C', 'SpaceX Had One Rocket Left. Now It Owns the Road to Orbit.',
+             'A fourth failure would have ended it (Musk); in 2025 it launched over 80% of everything sent to orbit. Pairs with S02.')],
+    spares=['The Story of SpaceX', 'How SpaceX Went From 0 for 3 to the Biggest IPO of Its Time'],
+    hook=('The story of SpaceX: from three failed rockets to the biggest stock-market debut on record at the time, '
+          'and a pay deal that depends on a million people living on Mars.\n\n'
+          'In November 2026, a steel ship fell out of orbit and was caught in mid-air by the tower it launched from. '
+          'Eighteen years earlier, the same company had launched three rockets and lost all three.'),
+    music=('Scott Buckley', sx_tracks), macleod=[],
+    disc='Anthropic is a SpaceX customer, per SpaceX\'s prospectus.',
+    hashtags='#SpaceX #ElonMusk #BusinessDocumentary',
+    tags=['spacex', 'spacex documentary', 'elon musk', 'spacex ipo', 'spacex story', 'how spacex started', 'starship', 'starship catch',
+          'falcon 9', 'falcon 1', 'starlink', 'rocket landing', 'gwynne shotwell', 'musk mars', 'business documentary', 'company documentary',
+          'space industry', 'tech history', 'tycoon media'],
+    pinned='In 2026 the question is whether one company, and one man, should control this much of the way off the planet. Should they? Yes or no?\n\nAnd tell me which company I should break down next.',
+    reply='NASA photographers and teams credited in this film: ' + sx_nasa_people + '.',
+    voice_names='Omelek, Kwajalein, Ratsat, Koenigsmann, Shotwell, Cantrell, Maersk',
+)
+FILMS['spacex']['photos'] = (
+    'PHOTOS\n69 photographs from NASA\'s image library (credit: NASA; photographers listed in the pinned comment thread). '
+    'Falcon 1 Flight 4 launch: SpaceX, CC0 (Wikimedia Commons). Official Presidential Portrait of President Donald J. Trump (2025): Daniel Torok, public domain (Wikimedia Commons). '
+    'Starship V3 on the pad at Starbase, and a Starship in the launch tower\'s arms: SpaceX (spacex.com). '
+    'Portrait of Elon Musk, Royal Society Admissions Day, July 2018: Debbie Rowe/The Royal Society, CC BY-SA 3.0. '
+    'Elon Musk visits N&NC and AFSPC, April 2019: US Air Force. '
+    'Elon Musk (2014, two crops), Gwynne Shotwell (two photos) and Hans Koenigsmann: photos supplied by the channel.')
+FILMS['spacex']['sources'] = 'MAIN SOURCES\n' + sx_main
+
+# ---- Anthropic (parts 1-9 are the master; part 10, the closing timeline scene, is a separate file)
+an_parts, an_len = parts('/home/claude/anthropic_v2/rm/src/h1_p%d.json', range(1, 10))
+FILMS['anthropic'] = dict(
+    name='Anthropic', file='Anthropic_Vincent_full_1080p.mp4', bytes=1476256954, length=an_len,
+    timelines=an_parts, cold='Blacklisted',
+    chapters=['1. The Walkout', '2. The Crypto King', '3. Catch-Up', '4. The Breakthrough', '5. The Weapon', '6. The Bill', '7. The Standoff',
+              '8. The Explosion', '9. The IPO'], ch1_card=55.22,
+    titles=[('A', 'How Anthropic Went From Blacklisted to an $81 Billion IPO',
+             'Ordered out of every federal agency and labelled a supply chain risk (Feb-Mar 2026); the IPO sold 980M shares at $83 on 18 Nov 2026. Pairs with A06 / A05.'),
+            ('B', 'They Quit OpenAI. Then Raised $81 Billion in One Night.',
+             'Its co-founders left OpenAI to start it in 2021; $81B is the pricing-night total (AP: "raised $81 billion"). Pairs with A01.'),
+            ('C', 'Blacklisted by the Pentagon. Then Worth $965 Billion.',
+             'The designation came in March 2026; the Series H valued it at $965B on 28 May 2026. Pairs with A04 / A10.')],
+    spares=['The Story of Anthropic', 'The AI Company Founded Out of Fear of AI'],
+    hook=('In February 2026, the President ordered every federal agency to stop using one AI company\'s technology, and the Pentagon labelled it '
+          'a supply chain risk, a tag usually kept for firms tied to America\'s adversaries. Less than three months later, investors valued '
+          'that same company at $965 billion. In November, it raised $81 billion in a single night.\n\n'
+          'This is the story of Anthropic: the people who walked out of OpenAI because they were scared of what AI could do, the crypto king '
+          'who bet $500 million on them, Claude, the standoff with the Pentagon, and the IPO.'),
+    music=('Scott Buckley', ['Adrift Among Infinite Stars', 'Affirmations', 'Age of Wonder', 'Aurora', 'Catalyst', 'Celestial', 'Discovery',
+                             'Electric Dreams', 'Emergent', 'Escape Velocity', 'I Walk With Ghosts', 'Inbound']),
+    macleod=['Anxiety', 'Black Vortex', 'Deep Noise', 'Echoes of Time v2', 'Floating Cities', 'Spacial Harvest', 'Stay the Course',
+             'Tempting Secrets', 'Thunderbird'],
+    disc='Anthropic is the company this film is about.',
+    hashtags='#Anthropic #Claude #BusinessDocumentary',
+    tags=['anthropic', 'anthropic documentary', 'claude ai', 'claude', 'dario amodei', 'anthropic ipo', 'anthropic pentagon', 'supply chain risk',
+          'openai', 'ai documentary', 'ai company', 'sam bankman fried', 'business documentary', 'company documentary', 'tech documentary',
+          'silicon valley', 'biggest ipo', 'tycoon media'],
+    pinned='The greatest bet in business history, or the top of the biggest bubble we\'ve ever seen? Pick one and tell me why.\n\nAnd tell me which company I should break down next.',
+    reply='',
+    voice_names='Amodei, Bankman-Fried, Hegseth, Jaan Tallinn, Cowork, SaaSpocalypse, Glasswing, Mythos',
+)
+FILMS['anthropic']['photos'] = (
+    'PHOTOS (Wikimedia Commons; licence after each name)\n'
+    'Dario Amodei at TechCrunch Disrupt 2023, two photos: TechCrunch, CC BY 2.0; Dario Amodei in 2023: UK Prime Minister, CC BY 2.0; '
+    'Sam Bankman-Fried: Cointelegraph, CC BY 3.0; MIT Bitcoin Expo 2022, Sam Bankman-Fried: MIT Bitcoin Club, CC BY 3.0; '
+    'Sam Altman: TechCrunch, CC BY 2.0; Pete Hegseth official portrait: U.S. Department of Defense, public domain; '
+    'The Pentagon, Headquarters of the US Department of Defense: Touch Of Light, CC BY-SA 4.0; The White House June 2024: DJTechYT, CC BY-SA 4.0; '
+    'Nasdaq MarketSite: ajay_suresh, CC BY 2.0; Pioneer Building, San Francisco (2019): HaeB, CC BY-SA 4.0; '
+    'Golden Gate Bridge and San Francisco skyline from Hawk Hill: Daniel L. Lu, CC BY-SA 4.0; Capitol at Dusk 2: Martin Falbisoner, CC BY-SA 3.0; '
+    'Racks, Amravati Data Center: PiDatacenters, CC BY-SA 4.0.\n'
+    'Daniela Amodei, and the opening bell at the Nasdaq on 19 Nov 2026: photos supplied by the channel.')
+FILMS['anthropic']['sources'] = (
+    'SOURCES\n'
+    'Anthropic, "Anthropic prices initial public offering", 18 Nov 2026 https://www.anthropic.com/news/anthropic-prices-initial-public-offering\n'
+    'Anthropic\'s amended S-1, summarised by Kadoa, 10 Nov 2026 https://www.kadoa.com/companies/ipos/anthropic\n'
+    'The Associated Press via Yahoo Finance, 19 Nov 2026 https://ca.finance.yahoo.com/news/anthropic-pulled-off-biggest-ipo-212850934.html\n'
+    'Reuters via Yahoo Finance UK, 17 Nov 2026 https://uk.finance.yahoo.com/news/anthropic-set-price-ipo-key-030309156.html\n'
+    'ABC News, 25 Sep 2026 https://abcnews.com/Business/anthropic-appeals-court-declines-block-pentagon-blacklisting/story?id=136755690\n'
+    'Breaking Defense, 27 Feb 2026 https://breakingdefense.com/2026/02/trump-orders-government-dod-to-immediately-cease-use-of-anthropics-tech-amid-ai-fight/\n'
+    'Fortune, 2 Mar 2026 https://fortune.com/2026/03/02/anthropic-claude-dario-amodei-number-one-app-store-openai-chatgpt-sam-altman-department-war/\n'
+    'NPR, 26 Feb 2026 https://www.npr.org/2026/02/26/nx-s1-5727847/anthropic-defense-hegseth-ai-weapons-surveillance\n'
+    'CNBC headlines, 2 Nov and 17 Nov 2026\n'
+    'Simon Willison, 29 May 2026 https://simonwillison.net/2026/may/29/anthropic/\n'
+    'The Batch (DeepLearning.AI) on Cowork plugins and the SaaS sell-off https://www.deeplearning.ai/the-batch/claude-cowork-plugins-trigger-a-saas-stock-selloff-but-partnerships-lead-to-slight-rebound\n'
+    'Anthropic, Project Glasswing https://www.anthropic.com/glasswing and statement of 12 Jun 2026 https://www.anthropic.com/news/fable-mythos-access\n'
+    'Background: Wikipedia, "Anthropic" and "Dario Amodei".')
+
+# ---------------------------------------------------------------- derived fields
+def chapters(f):
+    rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
+    for (n, tl, off), nm in zip(f['timelines'][1:], f['chapters'][1:]):
+        rows.append((mmss(off), nm))
+    return rows
+
+def music_block(f):
+    who, tr = f['music']
+    s = 'MUSIC\n' + BUCKLEY + ': ' + ', '.join(tr) + '.'
+    if f['macleod']:
+        s += '\n' + MACLEOD + ': ' + ', '.join(f'"{t}"' for t in f['macleod']) + '.'
+    return s
+
+def tag_len(tags):
+    return sum(len(t) + (2 if ' ' in t else 0) for t in tags) + len(tags) - 1
+
+def find_line(f, pat):
+    for n, tl, off in f['timelines']:
+        for ln in tl['lines']:
+            if re.search(pat, ln['text'], re.I): return off + ln['start']
+    raise SystemExit(f'line not found: {pat}')
+
+for k, f in FILMS.items():
+    f['chapter_rows'] = chapters(f)
+    ch = 'CHAPTERS\n' + '\n'.join(f'{t} {nm}' for t, nm in f['chapter_rows'])
+    f['description'] = '\n\n'.join([f['hook'], ch, f['sources'], music_block(f), f['photos'], ABOUT.format(disc=f['disc']), f['hashtags']])
+    assert len(f['description']) <= 5000, (k, len(f['description']))
+    assert tag_len(f['tags']) <= 500, (k, tag_len(f['tags']))
+    for _, t, _ in f['titles']: assert len(t) <= 100
+    # outro: where the end screen goes
+    out = [(off + ln['start']) for n, tl, off in f['timelines'] for ln in tl['lines'] if ln['id'] == 'out1'][0]
+    f['endscreen'] = dict(start=mmss(out), seconds=int(f['length'] - out), at=out)
+
+# cards: only where the narration names another film's company
+FILMS['anthropic']['cards'] = [(mmss(find_line(FILMS['anthropic'], r'^Microsoft and Nvidia')), 'Nvidia film', 'Microsoft and Nvidia agree to invest up to $15 billion'),
+                               (mmss(find_line(FILMS['anthropic'], r'SpaceX raised')), 'SpaceX film', 'SpaceX\'s own pricing night, $75 billion')]
+FILMS['nvidia']['cards'] = [(mmss(find_line(FILMS['nvidia'], r'Elon Musk, is there for the photo')), 'SpaceX film', 'Elon Musk at the first DGX-1 delivery'),
+                            (mmss(find_line(FILMS['nvidia'], r'commits up to ten billion to Anthropic')), 'Anthropic film', 'Nvidia commits up to $10 billion to Anthropic')]
+FILMS['spacex']['cards'] = [(mmss(find_line(FILMS['spacex'], r'^Musk has another company')), 'Nvidia film', 'xAI enters the story: the race for AI computing'),
+                            (mmss(find_line(FILMS['spacex'], r'largest stock-market debut in history')), 'Anthropic film', '"At the time" the largest debut: Anthropic\'s IPO raised more in November')]
+
+# ---------------------------------------------------------------- captions (.srt) from the timelines
+RESPELL = {'anthropic': [('Amoday', 'Amodei'), ('Bankman-Freed', 'Bankman-Fried'), ('Yahn', 'Jaan'), ('Co-work', 'Cowork'),
+                         ('sass-pocalypse', 'SaaSpocalypse'), ('A-N-T', 'ANT')]}
+an_el = json.load(open('/home/claude/anthropic_v2/tts/ev/el_text.json'))
+an_k20 = {}
+for ch in json.load(open('/home/claude/anthropic_v2/tts/ev/vincent/chunks.json')):
+    if ch['id'] == 'k20':
+        for lid, para in zip(ch['lines'], [p for p in ch['text'].split('\n\n') if p.strip()]): an_k20[lid] = para.strip()
+script = {p: {ln['id']: ln['text'] for ln in json.load(open(f'/home/claude/{p}/script/script.json'))} for p in ('nvidia', 'spacex')}
+
+def display_text(k, ln):
+    if k == 'anthropic':
+        t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
+        for a, b in RESPELL['anthropic']: t = t.replace(a, b)
+        return t
+    return script[k].get(ln['id'], ln['text'])
+
+def srt_time(t):
+    ms = int(round(t * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000)
+    return f'{h:02d}:{m:02d}:{s:02d},{ms:03d}'
+
+def split_cue(text, maxc=84):
+    """Split one narration line into caption cues of at most maxc characters, as even as possible, preferring breaks after punctuation."""
+    if len(text) <= maxc: return [text]
+    words = text.split(); n = len(words)
+    import math
+    best = None
+    for k in range(math.ceil(len(text) / maxc), math.ceil(len(text) / maxc) + 2):
+        if best is not None: break
+        target = len(text) / k
+        # dp[i][j]: best cost splitting words[:i] into j cues
+        INF = float('inf'); dp = [[(INF, None)] * (k + 1) for _ in range(n + 1)]; dp[0][0] = (0, None)
+        for i in range(1, n + 1):
+            for j in range(1, k + 1):
+                for s0 in range(i - 1, -1, -1):
+                    seg = ' '.join(words[s0:i])
+                    if len(seg) > maxc: break
+                    if dp[s0][j - 1][0] == INF: continue
+                    c = dp[s0][j - 1][0] + (len(seg) - target) ** 2 - (200 if seg[-1] in ',.;:?!' and i < n else 0)
+                    if c < dp[i][j][0]: dp[i][j] = (c, s0)
+        if dp[n][k][0] < INF and (best is None or dp[n][k][0] < best[0]):
+            cuts, i, j = [], n, k
+            while j > 0:
+                s0 = dp[i][j][1]; cuts.append(' '.join(words[s0:i])); i, j = s0, j - 1
+            best = (dp[n][k][0], cuts[::-1])
+    return best[1]
+
+def two_lines(c, maxl=42):
+    if len(c) <= maxl: return c
+    best = None
+    for i, ch in enumerate(c):
+        if ch == ' ':
+            a, b = c[:i], c[i + 1:]
+            score = max(len(a), len(b)) - (6 if a[-1:] in ',.;:?!' else 0)
+            if best is None or score < best[0]: best = (score, a, b)
+    return best[1] + '\n' + best[2]
+
+for k, f in FILMS.items():
+    rows, n = [], 0
+    for _, tl, off in f['timelines']:
+        for ln in tl['lines']:
+            txt = re.sub(r'\s+', ' ', display_text(k, ln)).strip()
+            cues = split_cue(txt); tot = sum(len(c) for c in cues)
+            t0 = off + ln['start']; dur = ln['dur']; t = t0
+            for c in cues:
+                d = dur * len(c) / tot
+                n += 1; rows.append(f'{n}\n{srt_time(t)} --> {srt_time(t + d - 0.04)}\n{two_lines(c)}\n')
+                t += d
+    open(f'{HERE}/captions/TycoonMedia_{f["name"]}_EN.srt', 'w').write('\n'.join(rows))
+    f['srt'] = f'captions/TycoonMedia_{f["name"]}_EN.srt'; f['srt_cues'] = n
+
+# ---------------------------------------------------------------- thumbnails (every one made so far)
+WORDS = {}
+for fn, setn in (('make.py', 1), ('make2.py', 2)):
+    src = open(f'/home/claude/video-assets/thumbnails/{fn}').read()
+    for m in re.finditer(r"^(?:S|N|AN)\['([ANS]\d\d)'\] = (.*?)(?=^\w+\[|^def |^for |^if |\Z)", src, re.S | re.M):
+        body = m.group(2)
+        ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
+        WORDS[(setn, m.group(1))] = ' / '.join(ws)
+thumbs = []
+for setn, folder in ((1, 'out'), (2, 'out2')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANS][0-9][0-9].jpg')):
+        tid = os.path.basename(p)[:-4]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex'}[tid[0]]
+        thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
+                           words=WORDS.get((setn, tid), '')))
+assert len(thumbs) == 60, len(thumbs)
+
+# ---------------------------------------------------------------- write
+kit = dict(channel='Tycoon Media', built='21 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
+           settings=SETTINGS)
+for k in ('nvidia', 'anthropic', 'spacex'):
+    f = FILMS[k]
+    kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
+                           titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),
+                           tag_chars=tag_len(f['tags']), chapters=f['chapter_rows'], pinned=f['pinned'], reply=f['reply'],
+                           endscreen=f['endscreen'], cards=f['cards'], srt=f['srt'], srt_cues=f['srt_cues'], voice_names=f['voice_names'],
+                           music=dict(buckley=f['music'][1], macleod=f['macleod']))
+    open(f'{HERE}/text/{k}_description.txt', 'w').write(f['description'])
+    open(f'{HERE}/text/{k}_tags.txt', 'w').write(', '.join(f['tags']))
+    open(f'{HERE}/text/{k}_titles.txt', 'w').write('\n'.join(f'{a}: {t}' for a, t, _ in f['titles']) + '\nSpares: ' + ' | '.join(f['spares']))
+    open(f'{HERE}/text/{k}_pinned_comment.txt', 'w').write(f['pinned'] + ('\n\n--- reply under it ---\n' + f['reply'] if f['reply'] else ''))
+json.dump(dict(kit=kit, thumb_paths={t['src']: t['path'] for t in thumbs}), open(f'{HERE}/kit_data.json', 'w'), indent=1, ensure_ascii=False)
+for k, f in kit['films'].items():
+    print(f"{k:10s} {f['length']}  desc {len(f['description'])}  tags {f['tag_chars']}  srt cues {f['srt_cues']}  end screen {f['endscreen']}")
+    print('   chapters', f['chapters'])
+    print('   cards', f['cards'])
+    for a, t, _ in f['titles']: print(f'   {a} {len(t):3d} {t}')

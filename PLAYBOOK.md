@@ -100,6 +100,7 @@ His biggest rule by far: "Real source material, not invented graphics." If the r
 - Leave air. About 12 to 16% of the runtime has no narration: breaths of 0.3 to 0.6 s, pauses of 0.6 to 1.2 s, 2.5 to 6 s at chapter changes. The music may cut dead before the biggest line.
 - Master to about -15.5 LUFS with a fixed gain and a limiter. Never dynamic loudness normalisation; it flattens the pauses.
 - Music in the kit is CC BY 4.0. Every track used must be credited in the video description.
+- CC BY means free to use WITH credit, not copyright-free. Scott Buckley runs "Smart Content ID": any video whose description does not credit him ("Music by Scott Buckley – released under CC-BY 4.0. www.scottbuckley.com.au" plus the tracks) is claimed automatically; Kevin MacLeod's tracks are pre-registered in Content ID too. So the description goes in during the upload, before the copyright check finishes, and the channel's Upload defaults carry the credit. Existing claims: Buckley's release form (claims-form.glide.page/dl/scottbuckley, about 1 business day; Sentric claims also need a dispute); MacLeod: credit, then dispute (about 72 hours). Gio wants the music to never cause claims (21 Nov 2026).
 
 ### 8. Check, render once, deliver
 
