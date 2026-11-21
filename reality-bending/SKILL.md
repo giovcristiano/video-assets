@@ -626,3 +626,45 @@ Everything the channel page uses, in one folder: `brand/` in the repo and in the
 
 **Still to make:** the video watermark (from the Wave Rider mark).
 
+---
+
+## 15. Upload packs
+
+Gio wanted the upload metadata as something "easy to click", so it lives in a click-to-copy page, not a doc: the **Transurfer Upload Kit**, https://claude.ai/artifact/SyzmGf51Etqkz4HZXF1KEN (made 21 Nov 2026 for videos 1–3).
+
+- One tab per video, with every YouTube Studio field in the order Studio asks for it, a Copy button on each piece of text and a tick box per field. There are also tabs for the launch plan and the channel page.
+- The source is `kit/uploadkit/content.py`: one Python file holding every title, description, tag list, chapter list and pinned comment. Running it checks every field against YouTube's limits; `build_kit.py` then rebuilds the page from `template.html`. Plain-text copies are in `uploads/` in the repo, with the .srt files in `uploads/captions/`.
+- To add a video: add its block to `content.py`, rebuild, republish, and keep the `downloads` capability declared.
+
+**Rules for each pack** (checked 21 Nov 2026):
+
+- **Titles.** Write three test titles, all honest and meaningfully different:
+  - A: the channel's "(No, Seriously)" title, which goes in the Title box;
+  - B: the search title, using the words people type;
+  - C: a curiosity or story title.
+
+  Add two spares. Keep every title under 100 characters, and ideally under about 60 so it isn't cut off.
+- **A/B tests.** YouTube Studio tests up to 3 titles, 3 thumbnails or 3 pairs, on desktop only, with Advanced features turned on. A test runs up to two weeks and the winner is picked on watch time. Editing the title or thumbnail mid-test stops it. Plan: thumbnails first with title A, then titles with the winning thumbnail.
+- **Chapters.** Use each chapter card's start time from the final timeline, rounded down, as `Title: card line`. The list must start at 00:00 (named "Intro"), have at least three entries, and have no chapter shorter than 10 seconds.
+- **Description**, in this order. The first ~150 characters carry the hook and the main keyword.
+  1. The hook.
+  2. A paragraph listing what the video covers.
+  3. BEFORE YOU WATCH: the honest-framing disclaimer.
+  4. CHAPTERS.
+  5. SOURCES: links from the script doc that viewers can open.
+  6. ABOUT THE CHANNEL, ending "Narrated with an AI voice."
+  7. For a Transurfing video, the line "Independent channel. Not affiliated with Vadim Zeland or the official Reality Transurfing project."
+  8. Three hashtags; YouTube shows up to three by the title.
+- **Disclaimers.**
+  - Woo topics say "a self-help model, not physics" and "not medical, psychological or financial advice".
+  - Physics topics give the real level of acceptance with a number.
+  - Anything touching death or quantum suicide says "a thought experiment, never something to test" and links https://findahelpline.com.
+  - Anything touching hallucinations or mental health says "for education, not diagnosis" and "talk to a doctor".
+- **Tags:** under 500 characters. **Pinned comment:** a question the viewer can actually answer.
+- **Studio fields:**
+  - Not made for kids; no age restriction; no paid promotion.
+  - Category Education; language English; caption certification "never aired on US television".
+  - Altered content: No. YouTube asks for it only when something looks real and could be mistaken for it, such as a cloned real person's voice or realistic footage. Drawn animation and a stock AI voice don't meet that bar, and the description discloses the AI voice anyway.
+  - Upload the .srt with timing; add an end screen and one card that links another video.
+- **Monetisation.** YouTube won't pay on mass-produced, template-looking AI videos, or on AI personas posing as experts. Keep every video's research, script and visuals distinct, and never present the narrator as a real person.
+

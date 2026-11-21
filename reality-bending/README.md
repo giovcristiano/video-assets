@@ -120,6 +120,8 @@ python3 export_banners.py                       # banners/final/upload, banners/
 - `profile-pictures/`: the 15 profile picture options (#1 is the one in use).
 - `banners/`: the 10 banner options (#2 is the one in use).
 - `brand/`: the locked profile picture, banner, description and keywords.
+- `uploads/`: the upload pack for each video (titles, chapters, description, tags, pinned comment) and the .srt captions. Click-to-copy version: https://claude.ai/artifact/SyzmGf51Etqkz4HZXF1KEN
+- `kit/uploadkit/`: the source of that page (`content.py`, `template.html`, `build_kit.py`).
 
 ## Where the big files are
 

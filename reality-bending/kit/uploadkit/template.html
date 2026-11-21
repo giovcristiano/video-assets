@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Transurfer Upload Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800;900&display=swap">
+<style>
+/* VOICE work tool, in the channel's own night palette
+   IDEA a YouTube Studio upload sheet: every field in the order Studio asks for it, each one ticked off
+   PICTURE the video's three test thumbnails, large, at the top of its tab
+   COLOUR near-black ground, pale ink, gold for actions and "you", cyan for the A/B test
+   TYPE Inter 900 for display, Inter for text
+   LAYOUT laptop: brand bar and tabs, picks row, then one column of steps; phone: the same stacked, tabs scroll */
+:root{color-scheme:dark;--bg:#07080d;--panel:#10121a;--line:#252a3b;--ink:#eef0f6;--mut:#a7adbf;--gold:#ffc433;--cy:#46d6ff;--ok:#5fe0a0}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;display:block}
+.wrap{max-width:1120px;margin:0 auto;padding:0 max(4vw,16px)}
+header{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:14px;padding:14px 0 10px}
+.brand img{width:44px;height:44px;border-radius:50%}
+.brand b{font-weight:900;font-size:20px;letter-spacing:-.01em}
+.brand span{color:var(--mut);font-size:15px}
+nav{display:flex;gap:6px;overflow-x:auto;padding-bottom:10px;scrollbar-width:none}
+nav a{flex:none;color:var(--mut);text-decoration:none;padding:10px 14px;border-radius:10px;font-weight:600;font-size:15px;border:1px solid transparent;min-height:44px;display:flex;align-items:center;gap:8px}
+nav a:hover{color:var(--ink);background:var(--panel)}
+nav a.on{color:var(--ink);background:var(--panel);border-color:var(--line)}
+nav a i{font-style:normal;font-size:13px;color:var(--mut);font-variant-numeric:tabular-nums}
+nav a i.done{color:var(--ok)}
+main{padding:28px 0 80px}
+h1{font-weight:900;font-size:clamp(30px,4.4vw,46px);line-height:1.05;letter-spacing:-.02em;margin:0 0 8px;text-wrap:balance}
+h2{font-weight:800;font-size:22px;line-height:1.2;margin:0}
+h3{font-weight:800;font-size:17px;margin:18px 0 8px}
+p{margin:0 0 10px}
+.meta{color:var(--mut);display:flex;flex-wrap:wrap;gap:6px 18px;margin-bottom:16px}
+.meta b{color:var(--ink);font-weight:600}
+.bar{height:6px;background:var(--line);border-radius:3px;overflow:hidden;margin:4px 0 24px}
+.bar div{height:100%;background:var(--gold);transition:width .3s}
+.picks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-bottom:30px}
+.pick{position:relative}
+.pick img{border-radius:10px;aspect-ratio:16/9;object-fit:cover;width:100%}
+.pick figcaption{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-top:8px;font-weight:600;font-size:15px}
+.tag{display:inline-block;font-size:13px;font-weight:700;color:#06121a;background:var(--cy);border-radius:6px;padding:1px 7px;margin-right:6px}
+.tag.g{background:var(--gold)}
+.step{display:grid;grid-template-columns:44px minmax(0,1fr);gap:4px 14px;background:var(--panel);border:1px solid var(--line);border-radius:14px;padding:18px 20px 18px 12px;margin-bottom:14px}
+.step.done{opacity:.62}
+.step.done h2{text-decoration:line-through;text-decoration-color:var(--mut)}
+.chk{width:44px;height:44px;display:grid;place-items:center;cursor:pointer}
+.chk input{appearance:none;width:26px;height:26px;border:2px solid var(--mut);border-radius:7px;margin:0;cursor:pointer;display:grid;place-items:center}
+.chk input:checked{background:var(--ok);border-color:var(--ok)}
+.chk input:checked::after{content:"";width:7px;height:13px;border:solid #07080d;border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.chk input:focus-visible,button:focus-visible,nav a:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+.head{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;min-height:44px}
+.where{color:var(--mut);font-size:14px}
+.body{grid-column:2}
+.row{display:flex;align-items:center;gap:12px;padding:10px 0;border-top:1px solid var(--line)}
+.row:first-child{border-top:0}
+.row .txt{flex:1;font-weight:600}
+.row .txt small{display:block;color:var(--mut);font-weight:400;font-size:14px}
+.n{color:var(--mut);font-size:13px;white-space:nowrap;font-variant-numeric:tabular-nums}
+button{font:inherit;font-weight:700;font-size:14px;color:var(--gold);background:transparent;border:1.5px solid var(--gold);border-radius:10px;padding:0 14px;min-height:44px;min-width:84px;cursor:pointer;white-space:nowrap}
+button:hover{background:color-mix(in srgb,var(--gold) 14%,transparent)}
+button.ok{color:var(--ok);border-color:var(--ok)}
+button.solid{background:var(--gold);color:#07080d}
+button.solid.ok{background:var(--ok);color:#07080d}
+.save{display:none}
+body.dl .save{display:inline-block}
+body.dl .nodl{display:none}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.55 Inter,system-ui,sans-serif;background:#0a0c13;border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:10px 0;max-height:340px;overflow:auto}
+.btns{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+code{background:#0a0c13;border:1px solid var(--line);border-radius:6px;padding:1px 6px;font-size:14px;overflow-wrap:anywhere}
+.kv{display:grid;grid-template-columns:minmax(0,13em) minmax(0,1fr);gap:8px 18px;margin:6px 0 0}
+.kv dt{color:var(--mut)}
+.kv dd{margin:0;font-weight:600}
+.kv dd small{display:block;font-weight:400;color:var(--mut);font-size:14px;line-height:1.5}
+.all{display:grid;grid-template-columns:repeat(auto-fill,minmax(160px,1fr));gap:14px;margin-top:12px}
+.all figure{margin:0}
+.all img{border-radius:8px;aspect-ratio:16/9;object-fit:cover;width:100%;outline:2px solid transparent}
+.all figure.p img{outline-color:var(--cy)}
+.all figcaption{font-size:14px;margin:6px 0 4px;display:flex;justify-content:space-between;gap:6px}
+.all button{min-height:38px;font-size:13px;min-width:0;width:100%}
+.note{color:var(--mut);font-size:14px}
+details{margin-top:8px}
+summary{cursor:pointer;color:var(--mut);min-height:36px;display:flex;align-items:center}
+table{border-collapse:collapse;width:100%;margin:8px 0}
+th,td{text-align:left;padding:10px 8px;border-top:1px solid var(--line);vertical-align:top}
+th{color:var(--mut);font-weight:600;font-size:14px;border-top:0}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.toast{position:fixed;left:50%;bottom:24px;transform:translateX(-50%);background:var(--panel);border:1px solid var(--line);border-radius:12px;padding:12px 16px;max-width:min(92vw,560px);display:none;z-index:9}
+.toast textarea{width:100%;height:120px;margin-top:8px;background:#0a0c13;color:var(--ink);border:1px solid var(--line);border-radius:8px;font:14px/1.5 Inter,sans-serif;padding:8px}
+@media(max-width:700px){.picks{grid-template-columns:repeat(3,72%);overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.pick{scroll-snap-align:start}.two{grid-template-columns:minmax(0,1fr)}.kv{grid-template-columns:minmax(0,1fr)}.kv dt{margin-top:8px}.step{grid-template-columns:36px minmax(0,1fr);padding:14px 14px 14px 6px}.chk{width:36px}.row{flex-wrap:wrap}.row .txt{flex-basis:100%}}
+@media(prefers-reduced-motion:reduce){.bar div{transition:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><img src="brand/pfp_160.png" alt="The Transurfer profile picture"><div><b>The Transurfer</b> <span>· upload kit</span></div></div>
+<nav id="tabs" aria-label="Kit sections"></nav>
+</div></header>
+<main><div class="wrap" id="app"></div></main>
+<div class="toast" id="toast" role="status"></div>
+<script>
+{
+const DATA = __DATA__;
+const V = DATA.videos;
+const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+let store = {};
+try { store = JSON.parse(localStorage.getItem('transurfer-kit') || '{}'); } catch (e) { store = {}; }
+const persist = () => { try { localStorage.setItem('transurfer-kit', JSON.stringify(store)); } catch (e) {} };
+const TEXT = {};
+let tid = 0;
+const t = s => { const k = 'x' + (tid++); TEXT[k] = s; return k; };
+const cbtn = (s, label = 'Copy', cls = '') => `<button class="${cls}" data-copy="${t(s)}">${label}</button>`;
+
+const thumbFile = (v, n) => v.thumb_prefix + String(n).padStart(2, '0') + '_' + v.thumb_names[n - 1].replace(/[^A-Za-z0-9]/g, '') + '.jpg';
+const saveBtn = (path, name, label = 'Save 4K') => `<button class="save" data-save="${esc(path)}" data-name="${esc(name)}">${label}</button>`;
+
+function steps(v) {
+  const pk = v.picks.map(n => `#${n} ${esc(v.thumb_names[n - 1])}`).join(', ');
+  return [
+    ['file', 'Upload the file', 'Studio · Create · Upload videos', `<p><code>${esc(v.file)}</code></p><p class="note">${esc(v.file_note)}</p>`],
+    ['title', 'Title', 'Details · Title', `<div>${v.titles.map(([k, s, why]) => `<div class="row"><span class="tag${k === 'A' ? ' g' : ''}">${k}</span><span class="txt">${esc(s)}<small>${esc(why)}</small></span><span class="n">${s.length}/100</span>${cbtn(s)}</div>`).join('')}</div>
+      <p class="note">A goes in the Title box now. B and C are for the title test in the last step, once the thumbnail test has finished.</p>
+      <details><summary>Two spare titles</summary>${v.spares.map(s => `<div class="row"><span class="txt">${esc(s)}</span><span class="n">${s.length}/100</span>${cbtn(s)}</div>`).join('')}</details>`],
+    ['desc', 'Description', 'Details · Description', `<pre>${esc(v.description)}</pre><div class="btns">${cbtn(v.description, 'Copy description', 'solid')}${cbtn(v.chapters, 'Copy chapters only')}<span class="n">${v.description.length}/5000 characters · ${v.chapters.split('\n').length} chapters</span></div>
+      <p class="note" style="margin-top:10px">Chapters start at 00:00 and each runs well over YouTube's 10-second minimum, so they'll show on the progress bar.</p>`],
+    ['thumb', 'Thumbnail test', 'Details · Thumbnail · A/B testing', `<p>Choose <b>Thumbnail only</b> and add the three outlined in blue: ${pk}. Keep title A while it runs.</p>
+      <p class="note nodl">Saving isn't available in this view. Right-click (or long-press) a picture to save a preview; the full 4K files are on GitHub in <code>reality-bending/thumbnails/final/4K</code>.</p>
+      <div class="all">${v.thumb_names.map((nm, i) => { const n = i + 1, f = thumbFile(v, n); return `<figure class="${v.picks.includes(n) ? 'p' : ''}"><img src="t/${f}" alt="Thumbnail ${n}: ${esc(nm)}" loading="lazy"><figcaption><span>${n} · ${esc(nm)}</span></figcaption>${saveBtn('k/' + f, f)}</figure>`; }).join('')}</div>`],
+    ['playlist', 'Playlist', 'Details · Playlists', `<div class="row"><span class="txt">Reality, Explained (No, Seriously)<small>${v.id === 'v1' ? 'Create it here on the first upload.' : 'Created with Video 1; tick it.'}</small></span>${cbtn('Reality, Explained (No, Seriously)')}</div>`],
+    ['aud', 'Audience', 'Details · Audience', `<dl class="kv"><dt>Made for kids</dt><dd>No, it's not made for kids<small>A/B tests can't run on made-for-kids videos.</small></dd><dt>Age restriction</dt><dd>No</dd></dl>`],
+    ['ai', 'Altered content', 'Details · Show more · Altered content', `<dl class="kv"><dt>Altered content</dt><dd>No<small>YouTube asks for this when something looks real and could be mistaken for it, such as a cloned real person's voice or realistic footage. These videos are drawn animation, and the narration is a stock AI voice that doesn't imitate a real person. The description says it's an AI voice anyway, and YouTube says its label doesn't limit reach or earnings if it ever adds one.</small></dd><dt>Paid promotion</dt><dd>No</dd></dl>`],
+    ['tags', 'Tags', 'Details · Show more · Tags', `<pre>${esc(v.tags)}</pre><div class="btns">${cbtn(v.tags, 'Copy tags', 'solid')}<span class="n">${v.tags.length}/500 characters</span></div>`],
+    ['more', 'The rest of "Show more"', 'Details · Show more', `<dl class="kv"><dt>Language</dt><dd>English</dd><dt>Caption certification</dt><dd>This content has never aired on television in the US</dd><dt>Category</dt><dd>Education</dd><dt>Licence</dt><dd>Standard YouTube Licence</dd><dt>Allow embedding</dt><dd>On</dd><dt>Publish to subscriptions feed</dt><dd>On</dd><dt>Comments</dt><dd>On · Hold potentially inappropriate comments for review</dd></dl>`],
+    ['subs', 'Subtitles', 'Video elements · Add subtitles', `<p>Add language <b>English</b> → Upload file → <b>With timing</b> → <code>${esc(v.srt)}</code></p><p class="note">The three .srt files are in the chat and on GitHub. They match the final cut word for word.</p>`],
+    ['end', 'End screen', 'Video elements · Add an end screen', `<p>${esc(v.endscreen)}</p><p class="note">End screens sit in the last 5–20 seconds. The narration runs until about 2 seconds before the end, so the end screen covers the closing lines. That's normal; if you'd rather have a clean 20-second outro, ask and I'll add one to the master.</p>`],
+    ['card', 'Card', 'Video elements · Cards', `<dl class="kv"><dt>At</dt><dd>${esc(v.card[0])}</dd><dt>Link to</dt><dd>${esc(v.card[1])}</dd><dt>Teaser</dt><dd>${esc(v.card[2])} ${cbtn(v.card[2])}</dd></dl><p class="note" style="margin-top:8px">${esc(v.card[3])}</p>`],
+    ['vis', 'Visibility', 'Visibility · Schedule', `<p><b>${esc(v.slot)}</b> of the launch, same weekday and time as the others. See the Launch plan tab.</p>`],
+    ['pin', 'Pin a comment', 'On the live video · Comments', `<pre>${esc(v.pinned)}</pre><div class="btns">${cbtn(v.pinned, 'Copy comment', 'solid')}<span class="n">Post it from the channel, then ⋮ → Pin</span></div>`],
+    ['ttest', 'Title test', 'Content · the video · Title · A/B testing', `<p>When the thumbnail test ends (up to two weeks), keep the winning thumbnail and choose <b>Title only</b> with A, B and C:</p>${v.titles.map(([k, s]) => `<div class="row"><span class="tag${k === 'A' ? ' g' : ''}">${k}</span><span class="txt">${esc(s)}</span>${cbtn(s)}</div>`).join('')}<p class="note">Editing the title or thumbnail during a test stops it. YouTube picks the winner by watch time, not clicks.</p>`],
+  ];
+}
+const nSteps = steps(V[0]).length;
+const doneCount = v => steps(v).filter(s => store[v.id + ':' + s[0]]).length;
+
+function videoView(v) {
+  const st = steps(v), d = doneCount(v);
+  return `<h1>${esc(v.titles[0][1])}</h1>
+  <div class="meta"><span><b>${esc(v.length)}</b> long</span><span>Publish <b>${esc(v.slot)}</b></span><span><b id="cnt">${d} of ${st.length}</b> fields done</span></div>
+  <div class="bar"><div id="bar" style="width:${100 * d / st.length}%"></div></div>
+  <div class="picks">${v.picks.map((n, i) => { const f = thumbFile(v, n); return `<figure class="pick" style="margin:0"><img src="t/${f}" alt="Thumbnail ${n}: ${esc(v.thumb_names[n - 1])}"><figcaption><span><span class="tag">Test ${i + 1}</span>#${n} ${esc(v.thumb_names[n - 1])}</span>${saveBtn('k/' + f, f)}</figcaption></figure>`; }).join('')}</div>
+  ${st.map(([k, title, where, body]) => { const on = !!store[v.id + ':' + k]; return `<article class="step${on ? ' done' : ''}" id="${v.id}-${k}"><label class="chk"><input type="checkbox" data-k="${v.id}:${k}" aria-label="Done: ${esc(title)}"${on ? ' checked' : ''}></label><div class="head"><h2>${esc(title)}</h2><span class="where">${esc(where)}</span></div><div class="body">${body}</div></article>`; }).join('')}`;
+}
+
+function planView() {
+  return `<h1>Launch plan</h1>
+  <p class="meta">One video a week, Video 1 first. Do these once, before the first upload.</p>
+  <article class="step" style="display:block;padding:18px 20px"><h2>Order</h2>
+  <div style="overflow-x:auto"><table><thead><tr><th>Week</th><th>Video</th><th>Why there</th></tr></thead><tbody>
+  <tr><td>1</td><td>${esc(V[0].name)}</td><td>It's the video the channel is named after, so the name, banner and description make sense from day one.</td></tr>
+  <tr><td>2</td><td>${esc(V[1].name)}</td><td>The physics counterpart to Video 1's "space of variants", and Video 1's card points here.</td></tr>
+  <tr><td>3</td><td>${esc(V[2].name)}</td><td>The broadest topic, landing once the channel has two videos to send viewers on to.</td></tr>
+  </tbody></table></div>
+  <p class="note">The catch: whatever goes first teaches YouTube who the channel is for. Video 1 pulls the manifestation crowd. If you'd rather be known as a science channel, swap Video 3 into week 1.</p></article>
+  <article class="step" style="display:block;padding:18px 20px"><h2>Before the first upload</h2>
+  <dl class="kv"><dt>Advanced features</dt><dd>Turn them on<small>Studio → Settings → Channel → Feature eligibility. A/B tests need them, and YouTube says to apply there if chapters don't show. Custom thumbnails need the phone-verification step.</small></dd>
+  <dt>A/B testing</dt><dd>Desktop Studio only<small>Up to 3 titles, 3 thumbnails, or 3 title-and-thumbnail pairs per video. Each test runs up to two weeks and the winner is chosen on watch time. Run thumbnails first, then titles.</small></dd>
+  <dt>Same slot every week</dt><dd>Pick one weekday and time and keep it<small>Once there's data, check Analytics → Audience → "When your viewers are on YouTube" and move the slot there.</small></dd>
+  <dt>Monetisation</dt><dd>Keep every video distinct<small>YouTube won't pay on mass-produced, template-looking AI videos, or on AI personas posing as experts. Original research, scripts and animation per video is what keeps this channel clear of that. Don't present the narrator as a real person.</small></dd></dl></article>
+  <article class="step" style="display:block;padding:18px 20px"><h2>Still open</h2>
+  ${[['m1', 'Video 1 master: confirm the joined file is exactly 2,547,272,187 bytes'], ['m2', 'Video 2 master: pick exact quality in two halves, or one ~1.9 GB file'], ['m3', 'Video 3 master: render the 1440p version (about an hour)'], ['th', 'Thumbnails: confirm or change my three test picks per video'], ['pr', 'Listen through Videos 2 and 3 for any misread names'], ['fc', 'Video 3: 11 claim groups in the script doc were not re-checked by search']].map(([k, s]) => { const on = !!store['plan:' + k]; return `<div class="row"><label class="chk"><input type="checkbox" data-k="plan:${k}" aria-label="Done: ${esc(s)}"${on ? ' checked' : ''}></label><span class="txt">${esc(s)}</span></div>`; }).join('')}</article>`;
+}
+
+function channelView() {
+  const c = DATA.channel;
+  return `<h1>Channel page</h1>
+  <p class="meta">The locked profile picture and banner, and the text for Customisation → Profile.</p>
+  <div class="two">
+  <article class="step" style="display:block;padding:18px 20px"><h2>Profile picture</h2><p class="where">Customisation → Profile → Picture</p><img src="brand/pfp_160.png" alt="Wave Rider profile picture" style="width:120px;height:120px;border-radius:50%;margin:12px 0"><div class="btns">${saveBtn('brand/TheTransurfer_ProfilePicture_800.png', 'TheTransurfer_ProfilePicture_800.png', 'Save 800 × 800 PNG')}</div></article>
+  <article class="step" style="display:block;padding:18px 20px"><h2>Banner</h2><p class="where">Customisation → Profile → Banner image</p><img src="brand/banner_1280.jpg" alt="Name On A Wave banner" style="border-radius:8px;margin:12px 0"><div class="btns">${saveBtn('brand/TheTransurfer_Banner_2560x1440.jpg', 'TheTransurfer_Banner_2560x1440.jpg', 'Save 2560 × 1440 JPG')}</div></article>
+  </div>
+  <p class="note nodl">Saving isn't available in this view. Both files are on GitHub in <code>reality-bending/brand</code> and were sent in the chat.</p>
+  <article class="step" style="display:block;padding:18px 20px"><h2>Description</h2><p class="where">Customisation → Profile → Description</p><pre>${esc(c.description)}</pre><div class="btns">${cbtn(c.description, 'Copy description', 'solid')}<span class="n">${c.description.length}/1000 characters</span></div><p class="note" style="margin-top:8px">"Start here" lists all three videos; trim it to the ones that are live.</p></article>
+  <article class="step" style="display:block;padding:18px 20px"><h2>Channel keywords</h2><p class="where">Settings → Channel → Basic info → Keywords</p><pre>${esc(c.keywords)}</pre><div class="btns">${cbtn(c.keywords, 'Copy keywords', 'solid')}<span class="n">${c.keywords.length}/500 characters</span></div></article>`;
+}
+
+const TABS = [...V.map(v => ({ id: v.id, label: 'Video ' + v.id.slice(1) + ' · ' + v.short })), { id: 'plan', label: 'Launch plan' }, { id: 'channel', label: 'Channel page' }];
+function nav(cur) {
+  document.getElementById('tabs').innerHTML = TABS.map(x => { const v = V.find(y => y.id === x.id); const d = v ? doneCount(v) : 0; return `<a href="#${x.id}" class="${x.id === cur ? 'on' : ''}"${x.id === cur ? ' aria-current="page"' : ''}>${esc(x.label)}${v ? ` <i class="${d === nSteps ? 'done' : ''}">${d}/${nSteps}</i>` : ''}</a>`; }).join('');
+}
+function render() {
+  const h = location.hash.slice(1), cur = TABS.some(x => x.id === h) ? h : 'v1';
+  const v = V.find(y => y.id === cur);
+  document.getElementById('app').innerHTML = v ? videoView(v) : cur === 'plan' ? planView() : channelView();
+  nav(cur);
+}
+const toast = document.getElementById('toast');
+let tt;
+function say(html, ms = 2200) { toast.innerHTML = html; toast.style.display = 'block'; clearTimeout(tt); if (ms) tt = setTimeout(() => toast.style.display = 'none', ms); }
+function flash(btn, ok) { const was = btn.dataset.l || btn.textContent; btn.dataset.l = was; btn.textContent = ok ? 'Copied' : was; btn.classList.toggle('ok', ok); setTimeout(() => { btn.textContent = was; btn.classList.remove('ok'); }, 1600); }
+async function copy(s, btn) {
+  try { await navigator.clipboard.writeText(s); flash(btn, true); return; } catch (e) {}
+  try { const ta = document.createElement('textarea'); ta.value = s; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); const ok = document.execCommand('copy'); ta.remove(); if (ok) { flash(btn, true); return; } } catch (e) {}
+  say('Copying is blocked here. The text is selected below: press Ctrl+C or ⌘C.<textarea readonly></textarea>', 0);
+  const ta = toast.querySelector('textarea'); ta.value = s; ta.focus(); ta.select();
+}
+let DL = null;
+document.addEventListener('click', async e => {
+  const b = e.target.closest('button'); if (!b) { if (!e.target.closest('.toast')) toast.style.display = 'none'; return; }
+  if (b.dataset.copy) { copy(TEXT[b.dataset.copy], b); return; }
+  if (b.dataset.save && DL) {
+    try { const blob = await (await fetch(b.dataset.save)).blob(); await DL.save({ filename: b.dataset.name, data: blob }); }
+    catch (err) { if (err && err.code !== 'declined') say('That file couldn\'t be saved here. It\'s also on GitHub and in the chat.'); }
+  }
+});
+document.addEventListener('change', e => {
+  const k = e.target.dataset && e.target.dataset.k; if (!k) return;
+  if (e.target.checked) store[k] = 1; else delete store[k];
+  persist();
+  const art = e.target.closest('.step'); if (art && art.id) art.classList.toggle('done', e.target.checked);
+  const v = V.find(y => k.startsWith(y.id + ':'));
+  if (v) { const d = doneCount(v); const c = document.getElementById('cnt'), br = document.getElementById('bar'); if (c) c.textContent = d + ' of ' + nSteps; if (br) br.style.width = (100 * d / nSteps) + '%'; nav(v.id); }
+});
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+render();
+const use = window.claude && window.claude.use ? window.claude.use('downloads') : Promise.resolve(null);
+Promise.resolve(use).then(d => { DL = d || null; document.body.classList.toggle('dl', !!DL); }).catch(() => {});
+}
+</script>
+</body>
+</html>
