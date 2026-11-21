@@ -193,3 +193,12 @@ Thumbnails: look at Magnates Media's channel first. Saturated full-frame colour,
 - A plain-text filing captured in a dark-mode browser is shown black on white: a text file has no colours of its own and the film's pages are paper.
 - Measure highlight boxes (`h1/words.py`), do not eyeball them.
 - Render in jobs under two hours, verify each part as it lands (frames = timeline, decode errors), pull frames from the finished file before calling it done.
+
+
+## Channel art (21 Nov 2026)
+
+- 15 profile pictures and 15 banners were made in one go while Gio set the channel up (`channel/` in this repo; the review sheets went to him in chat). He has not picked yet. When he does, the other channel art (watermark, end screens) follows the winner.
+- What carried over from his other channels: one bold mark per profile picture, one or two letters at most, judged as a circle at 98, 48 and 24 px on YouTube's dark (#0F0F0F) and on white; banners at 2560x1440 under 6 MB, every word inside the phone area, art across the full desktop strip, never an upload schedule. And from The Rewrite: the profile picture should look like the channel's videos, so most options come from the films' own grammar (the marker, the paper card, the typed question, the stage, real NASA photographs, a line with points).
+- No faces and no company logos in the channel's own art.
+- Watch for marks that turn into symbols when small: "TM" reads as the trademark sign.
+- A very high-contrast Didone (Bodoni Moda at opsz 96) loses its hairlines on a phone: set display serifs at a low optical size (opsz 18-28) for banners.
