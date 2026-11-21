@@ -78,6 +78,10 @@ It needs Chrome and Playwright. The fonts (Cinzel, Cormorant Garamond, Inter Bla
 
 Gio said the 30 "look so good" on 20 Nov 2026 and had not picked winners yet. Review canvas: https://claude.ai/artifact/5vF23snppkGKYR3Z2ne72h. `thumbnails/final/sheets/` shows all ten per video on one image; SKILL.md section 11 has a table of all 30.
 
+## The locked brand
+
+`brand/` holds everything the channel page uses: the profile picture (#1 Wave Rider, 800 px to upload plus a 2160 px master), the banner (#2 Name On A Wave, 2560×1440), `description.txt` (898 of 1,000 characters) and `keywords.txt` (366 of 500). SKILL.md section 14 has the rules the description follows.
+
 ## Profile pictures
 
 Fifteen options for the channel's profile picture are in `profile-pictures/` (`upload_800/` to upload, `master_2160/` masters, two sheets showing all 15). **Gio locked #1, Wave Rider, on 20 Nov 2026.** Review canvas: https://claude.ai/artifact/CzPRfkDw9Ya3LGJXdaDqpT. Rules and a table of all 15 are in SKILL.md section 12.
@@ -91,7 +95,7 @@ python3 export_avatars.py                       # avatars/final/800, avatars/fin
 
 ## Banners
 
-Ten options for the channel banner are in `banners/` (`upload_2560x1440/` to upload, `no_words/`, two sheets showing all 10). Gio had not picked one yet on 20 Nov 2026. Review canvas: https://claude.ai/artifact/XfpHgd6Ax9hawLmXdwQoKY. YouTube's layout, the rules and a table of all 10 are in SKILL.md section 13.
+Ten options for the channel banner are in `banners/` (`upload_2560x1440/` to upload, `no_words/`, two sheets showing all 10). **Gio locked #2, Name On A Wave, on 21 Nov 2026.** Review canvas: https://claude.ai/artifact/XfpHgd6Ax9hawLmXdwQoKY. YouTube's layout, the rules and a table of all 10 are in SKILL.md section 13.
 
 ```bash
 bash reality-bending/kit/restore.sh
@@ -114,7 +118,8 @@ python3 export_banners.py                       # banners/final/upload, banners/
 - `kit/fonts/`: Cinzel, Cormorant Garamond and Inter Black (thumbnails).
 - `thumbnails/`: the finished thumbnails.
 - `profile-pictures/`: the 15 profile picture options (#1 is the one in use).
-- `banners/`: the 10 banner options.
+- `banners/`: the 10 banner options (#2 is the one in use).
+- `brand/`: the locked profile picture, banner, description and keywords.
 
 ## Where the big files are
 

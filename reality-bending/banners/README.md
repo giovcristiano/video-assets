@@ -1,6 +1,6 @@
 # Channel banners for "The Transurfer"
 
-Ten options made on 20 Nov 2026, built to sit beside the locked profile picture (#1, Wave Rider). Gio had not picked the winner when this was written.
+Ten options made on 20 Nov 2026, built to sit beside the locked profile picture (#1, Wave Rider). **Gio locked #2, Name On A Wave**, on 21 Nov 2026. The other 9 are kept as alternates.
 
 Review canvas, with every banner as a desktop and a phone show it: https://claude.ai/artifact/XfpHgd6Ax9hawLmXdwQoKY
 

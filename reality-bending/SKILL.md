@@ -387,7 +387,7 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - When adding length, add whole new chapters (video 1 went from about 20 to 31:40 that way).
 - Thumbnails: he pointed at the Aperture channel and asked for that approach, and he wants 10 options per video to choose from. He said the first 30 "look so good" (section 11 lists them).
 - He wants the whole method portable. Keep the kit and this skill current after every video.
-- Channel branding: he named the channel "The Transurfer" and asked for 15 profile pictures to choose from (section 12). He locked #1, Wave Rider, then asked for 10 banners (section 13).
+- Channel branding: he named the channel "The Transurfer" and asked for 15 profile pictures to choose from (section 12). He locked profile picture #1 (Wave Rider) and banner #2 (Name On A Wave), and has a channel description (section 14).
 
 ---
 
@@ -584,7 +584,7 @@ The "1235×338" safe area quoted everywhere is the same rectangle measured on th
 - `thumbs/export_banners.py` writes the upload JPGs and the word-free copies.
 - Show Gio the desktop and phone crops, with the profile picture under the desktop one, on a Design canvas.
 
-**The first 10 (20 Nov 2026).** Gio had not picked when this was written, so ask which one won.
+**The first 10 (20 Nov 2026).** Gio picked **#2 Name On A Wave** on 21 Nov 2026 ("lock in number 2 for banner"). The other 9 are kept as alternates.
 
 - Review canvas: https://claude.ai/artifact/XfpHgd6Ax9hawLmXdwQoKY
 - Files: `banners/` in the repo and the kit zip (`upload_2560x1440/`, `no_words/`, and two sheets showing all 10).
@@ -602,3 +602,27 @@ The "1235×338" safe area quoted everywhere is the same rectangle measured on th
 | 8 | The Fork | Every path already exists. Allegedly. | the line under the name forks four times into sixteen paths; one stays gold |
 | 9 | The Title Card | (no, seriously) | the look of the videos: deep space, a thin gold grid bending under a node, the name in Cinzel |
 | 10 | The Mirror | none | the name reflected in cyan below a horizon line, a gold figure and its reflection |
+
+---
+
+## 14. The locked brand (21 Nov 2026)
+
+Everything the channel page uses, in one folder: `brand/` in the repo and in the kit zip.
+
+| Piece | File | Notes |
+|---|---|---|
+| Profile picture | `TheTransurfer_ProfilePicture_800.png` (upload) and `_master_2160.png` | #1 Wave Rider, spec `av_01` |
+| Banner | `TheTransurfer_Banner_2560x1440.jpg` | #2 Name On A Wave, spec `bn_02`, no tagline |
+| Description | `description.txt` | 898 of 1,000 characters |
+| Keywords | `keywords.txt` | 366 of 500 characters; a separate field in YouTube Studio |
+
+**The description** was written by Claude and sent to Gio on 21 Nov 2026. Rules it follows, which any rewrite should keep:
+
+- The first 86 characters are what the channel header shows on desktop, so they say what the channel is.
+- It states the honest-framing rule (which parts are physics, which are argued over, which are a model) because that is what sets the channel apart.
+- "Start here" lists the three videos by exact title. Update it when a better entry video exists, and drop any title that isn't uploaded.
+- It ends with "Independent channel. Not affiliated with Vadim Zeland or the official Reality Transurfing project." Keep that line while the name leans on his trademark.
+- No upload schedule, because none has been set.
+
+**Still to make:** the video watermark (from the Wave Rider mark).
+
