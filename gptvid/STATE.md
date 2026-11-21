@@ -84,3 +84,12 @@
 - Check: tools/bardiff.py new vs old over all 25,001 frames -> the only pixels that ever differ are rows 164-171 of 180 (the bar's strip); zero difference in the top 78%.
 - The sources and "illustration" notes the bar used to show now belong in the YouTube description (c2 B3/B4 token counts invented, prices real; c2 B6 invented models; c6 H4 not real figures).
 - RESULT 23:25: pushed to GitHub ai-tutorials-masters (commit 9652a93): GPT-6.2-Explained_v2_1440p_upscaled.mp4 516,497,666 bytes; 1080p/GPT-6.2-Explained_v2_1080p.mp4 245,327,303 bytes; both downloaded back, hashes match. YOUTUBE-DESCRIPTIONS.md added there.
+
+
+## 21 Nov 2026 (morning): v3 look
+Gio: videos 2 and 3 "look like unprofessional AI slop" next to the Claude Code video; then "make ANIMATIONS of it"; then (after seeing the First App draft) "finish both perfect".
+- Stage: `#191817`, grain on, vignette, every scene drifts slowly in 3D (`kit.js` `setTime`; `s1.html` has its own copy). Real pages are lit cards with an address pill (`URLS` in `kit.js`, `.bw` in `gpt.css`).
+- Chat scenes: a clean light chat in the channel's own style with the real OpenAI logo and real model names. NOT a copy of the ChatGPT app, and no realistic screen of GPT-6.2 answering. Light stat cards, tables and menus; terminals stay dark (`#1c1b19`). All in the "v3" blocks at the end of `gpt.css`, plus small inline fixes in `c2`, `c3`, `c5`, `c6`.
+- No solid grey filler bars: `.gsk i` uses text-like dashes; `c5` G8 uses `WORDS(col,k)` for the same reason.
+- Faces: the launch post's embedded video thumbnail shows two people. `real/oai_post.jpg` and `real/oa_top.jpg` now have those two faces and the poster's avatar softened (channel rule: no photos of real people). Originals: `/home/claude/backup_v2/gpt_real_before_blur/`.
+- Narration and sound unchanged. Previous final kept: `out/GPT-6.2-Explained-v2-nobar.mp4`.

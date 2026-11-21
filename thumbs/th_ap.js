@@ -1,5 +1,5 @@
 /* Video 3: How to Build Your First App With AI (10:41). Accent = the app's own green. Subject = the real app built in the video. */
-const AP = '#34D399', AG = 'rgba(52,211,153,.45)';
+const AP = '#F7D354', AG = 'rgba(247,211,84,.42)';
 const phone = (x, y, w, h, r, src) => pic(src || 'img/app_phone.png', { cls: 'ph', x, y, w, h, rot: r });
 TH.ap1 = () => { A(AP, AG); glow(930, 380, 340, .17);
   pic('img/app_desk.png', { x: 566, y: 96, w: 760, rot: 2, r: 24 }); phone(1000, 250, 238, 440, -4);

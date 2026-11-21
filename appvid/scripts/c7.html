@@ -7,7 +7,7 @@
 <canvas id="grain" width="480" height="270" style="width:1920px;height:1080px"></canvas>
 <div id="vig"></div><div id="src"></div><div id="fade"></div>
 <script src="common.js"></script><script src="tl.js"></script><script src="boxes.js"></script><script src="film.js"></script>
-<script>const PAGE='c7';window.GOFF=520.6;</script><script src="kit.js"></script><script src="lib.js"></script><script src="live.js"></script>
+<script>const PAGE='c7';window.GOFF=520.6333;</script><script src="kit.js"></script><script src="lib.js"></script><script src="live.js"></script>
 <script>
 const s=i=>S('c7',i),w=(i,x,d)=>W('c7',i,x,d);
 const LINK=(t='a link')=>SV(IC.link,40,CL,2)+`<span style="margin-left:14px">${t}</span>`;
@@ -29,8 +29,8 @@ seq('C',s(9).a-.3,{src:'support.claude.com  ·  Share artifacts (updated 20 Nov 
   const R=rows(g,'cl_share.jpg',290,250,1.72,[[394,92.5]]);badge(1,292,s(6).a-.2);enter(R.el,s(7).a-.15,{f:1});R.col(521,102,s(7).a+.3);R.ring(572,61.5,32,w(7,'paid plan')-.1);
   badge(2,600,s(6).a+.05);const n=crop(g,'cl_share2.jpg',316,356,828,78,1.685,290,570);enter(n.el,s(8).a-.15,{f:1});hlc(n,BX.cl_share2.mobile,w(8,'change sharing')-.45)});
 /* your own phone first */
-seq('D',s(10).a-.3,{src:'the real app at laptop and phone width, running live'},g=>{push(.02);const A=frame(liveApp(g,{x:150,y:300,w:820,h:500,vw:930,v:4})),P=liveApp(g,{x:1290,y:110,w:400,h:860,vw:390,v:4,r:'44px'});P.wrap.style.boxShadow='0 0 0 6px #2a2f3a,0 50px 120px rgba(0,0,0,.75)';A.seed(W3T);P.seed(W3T);enter(A.wrap,s(9).a-.2);
-  const dk=mk(g,'','','position:absolute;left:1290px;top:110px;width:400px;height:860px;border-radius:44px;background:#0b0d11;z-index:3;box-shadow:0 0 0 6px #2a2f3a'),lk=mk(g,'chip',LINK('https://…'),'left:0;top:480px;display:flex;align-items:center;font-size:36px;padding:17px 28px;border-color:#6a4a3e;z-index:5'),t1=w(9,'your own phone')-.5,op=w(9,'open it')-.15;cue('whoosh',t1);cue('pop',op);
+seq('D',s(10).a-.3,{src:'the real app at laptop and phone width, running live'},g=>{push(.02);const A=frame(liveApp(g,{x:150,y:300,w:820,h:500,vw:930,v:4})),P=liveApp(g,{x:1290,y:110,w:400,h:860,vw:390,v:4,r:'44px'});P.wrap.style.boxShadow='0 0 0 9px #fbfaf8,0 0 0 10.5px #d9d6cc,0 50px 120px rgba(0,0,0,.7)';A.seed(W3T);P.seed(W3T);enter(A.wrap,s(9).a-.2);
+  const dk=mk(g,'','','position:absolute;left:1290px;top:110px;width:400px;height:860px;border-radius:44px;background:#0b0d11;z-index:3;box-shadow:0 0 0 7px #fbfaf8,0 0 0 8.5px #d9d6cc,0 50px 120px rgba(0,0,0,.6)'),lk=mk(g,'chip',LINK('https://…'),'left:0;top:480px;display:flex;align-items:center;font-size:36px;padding:17px 28px;border-color:#6a4a3e;z-index:5'),t1=w(9,'your own phone')-.5,op=w(9,'open it')-.15;cue('whoosh',t1);cue('pop',op);
   on(t=>{const v=eio(prog(t,t1,t1+.9)),u=eo(prog(t,s(9).a+.1,s(9).a+.5));lk.style.opacity=prog(t,s(9).a+.2,s(9).a+.45)*(1-prog(t,op,op+.25));lk.style.left=lerp(430,1000,v)+'px';dk.style.opacity=u*(1-eo(prog(t,op,op+.45)));P.wrap.style.opacity=u});P.tick(2,op+.9)});
 /* who can open it */
 seq('E1',s(12).a-.3,{src:'support.claude.com  ·  Share artifacts (updated 20 Nov 2026)'},g=>{push(.025);

@@ -16,10 +16,11 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 - It must not look AI-made or generic. His word for the first versions of videos 2 and 3 was "slop". Video 1 is the model.
 - Every animation is made for the product in that video: its real screen, its real terminal, its real page. No generic cards.
 - More real pictures and real logos. Logos are fine to use. Take each logo from the company's own page; never redraw one.
-- Real pages fill the screen. No floating browser window.
+- Real pages are shown the way video 1 shows them: a lit page card with a thin address strip, on the warm dark stage. (Gio once asked for full-screen pages with no window; on 20 Nov he said video 1 is the look he likes, and video 1 uses the cards. If he says otherwise, his latest word wins.)
+- **Product screens are animated, not sketched.** On 21 Nov he asked for "animations of the Claude screens" and "the same for ChatGPT". What that means in practice is in the section "The look (v3)" below.
 - No big on-screen words lifted from the narration.
 - Keep text away from the edges. Vary the layouts. Animations keep moving; nothing sits still for long.
-- No source bar or caption pill on screen in videos 2 and 3 ("ideally nothing"). Sources and the note "chat and terminal scenes are illustrations" go in the YouTube description instead.
+- No source bar or caption pill on screen in videos 2 and 3 ("ideally nothing"). Sources and the note that the chat screens are animated recreations go in the YouTube description instead.
 - No photos of real people. A person is shown by name, or by their organisation's logo.
 
 **Sound**
@@ -40,7 +41,20 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 - Link form: `https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/<file>`.
 - Video 1 is a true 1440p render. Videos 2 and 3 are 1080p upscaled to 1440p (his choice, for speed).
 - After every push, download the file back and compare its hash before saying it is up: `tools/lfs_verify.py <worktree> <branch> <files>`.
-- `YOUTUBE-DESCRIPTIONS.md` on the masters branch holds the sources and the "illustration" note for videos 2 and 3, ready to paste into each description.
+- `YOUTUBE-DESCRIPTIONS.md` on the masters branch holds the sources and the note about the visuals for videos 2 and 3, ready to paste into each description.
+
+## The look (v3, 21 Nov 2026)
+
+Gio's verdict on the second versions of videos 2 and 3 was "unprofessional AI slop", while he likes video 1. Measured over every frame: video 1 is 27% real terminal recordings and 57% real documentation pages; the other two had 0% real product on screen, were darker (15% and 29% average brightness against 39%), and a third to a half of their frames were drawn-only. The cure is not more detail on a drawing. It is this:
+
+- **One stage for all three videos.** Background `#191817`, film grain on, soft vignette, and every scene drifts slowly in 3D (about 1.5 degrees, never still). In `kit.js` the drift lives in `setTime`; `nodrift` on a scene turns it off.
+- **Real pages are lit cards** with dots and an address pill showing the real address (`URLS` map in each `kit.js`).
+- **Claude screens are an animation of the real Claude app**, built from Anthropic's own pictures of it (academy.claude.com/tutorials/build-custom-artifacts-with-claude, saved in `appvid/real/ac_*.jpg`): light window, your messages in grey bubbles on the right, Claude's replies in serif with the coral spark under the newest one, white "Write a message…" box with the coral send button, the artifact panel on the right with its title, comment button and black Share button. The spark is the real logo file (`real/claude_spark.png`), never redrawn. Text is big: nothing under 22 px at 1080p.
+- **Other companies' apps are not cloned.** For GPT-6.2 the chat scenes are a clean light chat in the channel's own style with the real OpenAI logo and the real model names. No pixel copy of the ChatGPT app, and no realistic screen of GPT-6.2 "typing" an answer it never gave. Tester stories stay tied to their real quotes and sources.
+- **Light surfaces, dark ink.** Chat windows, stat cards, tables and menus are white or near-white with dark text. Terminals stay dark (warm `#1c1b19`). Phones and laptops showing the real app get a white mount, not a dark bezel.
+- **No grey filler bars** standing in for text. If text is not readable, use text-like dashes of mixed lengths, or better, real words.
+- **One accent per video** (coral for Claude, green for GPT), plus amber only for a warning.
+- The YouTube description must say the screens are animated recreations, not recordings.
 
 ## The kit
 
@@ -75,6 +89,8 @@ Each of these was a real bug once.
 - **Blank first frame of a piece.** The first screenshot was taken before an image had painted. `render.py` and `tools/render1440.py` now draw the first frame once and wait before filming. Keep that warm-up.
 - **Flashes, bad joins, freezes, black frames.** `tools/vscan.py <video> <out.npz>` scans every frame.
 - **After a change, prove nothing else moved.** `tools/bardiff.py <new> <old> <out.npz>` shows where and when two versions differ. For sound, compare the uncompressed mixes, not the compressed files.
+- **A frame filmed by jumping to it must match the same frame reached by playing.** Pages are filmed in parallel pieces, so every piece starts cold. In the First App video, replayed clicks ran without moving the app's animations forward and the cursor landed 18 px off. `appvid/scripts/live.js` now advances animations before every replayed action (`adv`). Test any page with `tools/dettest.py <outdir> page:t:pre1,pre2,...`.
+- **The real app must fit a phone.** The habit app's input box had a minimum width that pushed the page wider than a 390 px phone, cutting off the ring and the Add button in every phone shot for two versions. Look at phone shots at full size.
 - **Style-name clashes.** A new class named `.big` collided with an old one and collapsed a menu. Give new classes unique names.
 - **Facts go stale mid-build.** A help page changed on the day of the build and three clips had to be re-recorded. Re-check sources on the day.
 
@@ -84,7 +100,7 @@ Tools: `tools/render1440.py`, `chunks1440.py` (true 1440p), `upscale.sh`, `runch
 
 Kit folder `thumbs`. Thirty were made on 20 Nov 2026 (ten per video, numbered A1 to C10). Gio had not picked winners when this was written, and had not confirmed the style, so ask before assuming.
 
-**Style used:** black background; one oversized subject that is the real thing (the terminal, the app, a logo, a real headline); 2 to 4 heavy white capital words (Inter Display Black) with one word in the video's colour (Claude coral `#F28B60`, green `#22E3A0` for OpenAI, the app's green `#34D399`; red or amber only for bad news); a small real logo top-left.
+**Style used:** black background; one oversized subject that is the real thing (the terminal, the app, a logo, a real headline); 2 to 4 heavy white capital words (Inter Display Black) with one word in the video's colour (Claude coral `#F28B60`, green `#22E3A0` for OpenAI, gold `#F7D354` for the First App video (its habit app's colour); red or amber only for bad news); a small real logo top-left.
 
 **Rules**
 - Words must read at 168 px wide. `render_thumbs.py` writes `phone_*.jpg` for exactly that check.
@@ -109,7 +125,7 @@ The channel is named **TheAIShipper**.
 - YouTube crops to a circle and shows it as small as 36 px. Judge any new option at 36 px on `check.jpg`.
 - Original drawings only. No company logos in the channel's own art.
 
-**Banner:** ten options (N1 to N10) were made from the P8 boat on 20 Nov 2026, in `thumbs/banner/`, finished files in `thumbs/deliver/banners/`. Gio had not picked one when this was written.
+**Banner: N1 "Night sea" (picked by Gio on 21 Nov 2026).** File: `thumbs/deliver/banners/N01_Night-sea_2560x1440.png`. The ten options (N1 to N10) were made from the P8 boat on 20 Nov 2026 and live in `thumbs/banner/`.
 
 - Each is a function in `thumbs/banner/banners.js` (pixel boat, pixel waves, pixel letters for the name). `python3 render_banners.py` writes 2560x1440 PNGs and two preview sheets.
 - YouTube shows the whole image on TVs, a wide middle strip on computers, and only the centre of that strip on phones. Keep the name and boat inside the middle 1546x423 (x 507 to 2053, y 509 to 931). File must be 6 MB or smaller.

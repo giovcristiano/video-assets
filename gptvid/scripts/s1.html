@@ -2,21 +2,21 @@
 <html><head><meta charset="utf-8">
 <link rel="stylesheet" href="common.css"><link rel="stylesheet" href="gpt.css">
 <style>
-:root{--bg:#0e0e0f}
-#fade{background:#0e0e0f}
-#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 70%,rgba(0,0,0,.16) 100%)}
+:root{--bg:#191817}
+#fade{background:#191817}
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 70%,rgba(0,0,0,.32) 100%)}
 .hl{border-color:#19c37d;box-shadow:0 0 0 5px rgba(25,195,125,.2)}
-.bw{left:0!important;top:0!important;width:1440px;height:810px;border:0;border-radius:0;box-shadow:none;background:#fff;transform:scale(1.33334);transform-origin:0 0}.bwbar{display:none}.bwview{background:#fff}
-#grain{display:none}
+.bw{left:139px!important;top:46px!important;transform:scale(1.14);transform-origin:0 0}
+#grain{opacity:.05;mix-blend-mode:overlay}
 #src{position:absolute;right:56px;bottom:50px;font:500 23px 'Inter',sans-serif;color:#f2f2f2;background:rgba(18,18,18,.78);padding:9px 18px;border-radius:11px;letter-spacing:.01em;opacity:0;white-space:pre}
 .crop{border-color:#cfcfcf;background-color:#fff}
 .mini{transform-origin:0 0}
 /* chapter card: a ChatGPT-style prompt box */
-.cbox{position:absolute;left:330px;top:392px;width:1260px;height:150px;border-radius:75px;background:#2f2f2f;display:flex;align-items:center;padding:0 30px 0 46px;font:500 54px 'Inter Display','Inter',sans-serif;color:#f4f4f4;box-shadow:0 30px 80px rgba(0,0,0,.5);white-space:pre}
-.cbox .plus{font-weight:300;font-size:66px;color:#b4b4b4;margin-right:30px;line-height:1;margin-top:-8px}
+.cbox{position:absolute;left:330px;top:392px;width:1260px;height:150px;border-radius:75px;background:#fff;border:1.5px solid #dcdcdc;display:flex;align-items:center;padding:0 30px 0 46px;font:500 54px 'Inter Display','Inter',sans-serif;color:#0d0d0d;box-shadow:0 30px 80px rgba(0,0,0,.5);white-space:pre}
+.cbox .plus{font-weight:300;font-size:66px;color:#5d5d5d;margin-right:30px;line-height:1;margin-top:-8px}
 .cbox .ph{color:#8a8a8a;font-weight:400}
-.cbox .send{margin-left:auto;width:92px;height:92px;border-radius:50%;background:#f4f4f4;display:flex;align-items:center;justify-content:center}
-.ccar{display:inline-block;width:4px;height:1.05em;background:#f4f4f4;margin-left:5px;vertical-align:middle}
+.cbox .send{margin-left:auto;width:92px;height:92px;border-radius:50%;background:#0d0d0d;display:flex;align-items:center;justify-content:center}
+.ccar{display:inline-block;width:4px;height:1.05em;background:#0d0d0d;margin-left:5px;vertical-align:middle}
 .rail div{background:#3a3a3a}
 .chsub{color:#a8a8a8}
 .big{position:absolute;font:700 300px/1 'Inter Display','Inter',sans-serif;color:#f5f5f5;letter-spacing:-.03em;white-space:pre;text-align:center}
@@ -40,12 +40,12 @@
 <div class="scene" id="E"><div class="grp" id="Eg"><div id="t1" style="left:140px;top:70px"></div><div id="t2" style="left:980px;top:70px"></div><div id="t3" style="left:140px;top:560px"></div><div id="t4" style="left:980px;top:560px"></div></div></div>
 <div class="scene" id="G"><div class="grp" id="Gg">
   <div class="cbox" id="gbox"><span class="plus">+</span><span class="ph" id="gph">Ask anything</span><span id="gtxt"></span><span class="ccar" id="gcar"></span>
-    <span class="send"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#0e0e0f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
+    <span class="send"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span></div>
   <div class="chsub" id="gsub" style="top:588px">Two models, two prices, one launch day.</div>
   <div class="rail" id="grail" style="top:672px"></div>
 </div></div>
 <div class="scene" id="M"><div class="grp" id="Mg">
-  <div id="mbtn" style="position:absolute;left:268px;top:112px;font:600 36px Inter,sans-serif;color:#ececec;background:#2f2f2f;border-radius:22px;padding:18px 28px;white-space:pre"><span id="mbt">GPT-6.2 Astra</span>  <span style="color:#8e8e8e">▾</span></div>
+  <div id="mbtn" style="position:absolute;left:268px;top:112px;font:600 36px Inter,sans-serif;color:#0d0d0d;background:#fff;border:1.5px solid #dcdcdc;border-radius:22px;padding:18px 28px;white-space:pre;box-shadow:0 20px 60px rgba(0,0,0,.45)"><span id="mbt">GPT-6.2 Astra</span>  <span style="color:#8e8e8e">▾</span></div>
   <div class="gmenu" id="mmenu" style="left:268px;top:214px;width:1384px"><div class="gmi xl" id="miA"><b>GPT-6.2 Astra</b><span>frontier model</span><i>✓</i></div><div class="gmi xl" id="miS"><b>GPT-6.2 Sol</b><span>everyday model</span><i>✓</i></div></div>
   <div id="mcur" style="position:absolute;left:0;top:0;z-index:40;filter:drop-shadow(0 4px 8px rgba(0,0,0,.5))"><svg viewBox="0 0 24 24" width="46" height="46"><path d="M5 3l14 8-6 1.6L10.4 19z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg></div>
   <div id="cA" style="left:268px;top:690px"></div><div id="cS" style="left:268px;top:690px"></div>
@@ -61,7 +61,7 @@
 <script>
 const T0=0, END=71.1;
 function drawBg(t){const gx=50+Math.sin(t*.11)*22, gy=38+Math.cos(t*.09)*14;
-  $('bg').style.background=`radial-gradient(ellipse 60% 55% at ${gx}% ${gy}%,rgba(25,195,125,.07),rgba(25,195,125,0) 70%),radial-gradient(ellipse 50% 50% at ${100-gx}% ${95-gy/2}%,rgba(140,150,175,.05),rgba(0,0,0,0) 70%),#0e0e0f`;}
+  $('bg').style.background=`radial-gradient(ellipse 60% 55% at ${gx}% ${gy}%,rgba(25,195,125,.05),rgba(25,195,125,0) 70%),radial-gradient(ellipse 50% 50% at ${100-gx}% ${95-gy/2}%,rgba(190,170,140,.05),rgba(0,0,0,0) 70%),#191817`;}
 const box=(bw,r,pad=4)=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad);
 const dark=(bw,c)=>{bw.root.style.background=c;bw.root.querySelector('.bwview').style.background=c};
 const pin=(e,t,a,dy=44)=>{const u=eo(prog(t,a,a+.5));e.style.opacity=prog(t,a,a+.2);return `translateY(${(1-u)*dy}px) scale(${lerp(.95,1,eback(prog(t,a,a+.5)))})`};
@@ -144,6 +144,7 @@ const SRC={A:'community.openai.com  ·  OpenAI launch post',B:'arcprize.org  · 
 window.setTime=async function(t){
   let cur='';for(const [id,rs,fn] of SC){const on=rs.some(([a,b])=>t>=a&&t<b);$(id).style.display=on?'block':'none';if(on){cur=id;await fn(t);}}
   drawBg(t+T0);
+  {const el=$(cur);if(el){const i=SC.findIndex(x=>x[0]===cur),r=SC[i][1].find(([a,b])=>t>=a&&t<b),k=i%2?-1:1,ry=k*lerp(1.6,-1.2,prog(t,r[0],r[1]))+Math.sin((t+T0)*.33)*.3,rx=1.1+Math.sin((t+T0)*.4)*.22;el.style.transformOrigin='960px 540px';el.style.transform=`scale(.955) rotateX(${rx.toFixed(3)}deg) rotateY(${ry.toFixed(3)}deg)`}}
   const fd=Math.max(1-prog(t,0,.35),dips(t,CUTS,.22,.24),prog(t,END-.22,END));$('fade').style.opacity=fd;
   const sr=$('src');sr.textContent=SRC[cur]||'';sr.style.opacity=SRC[cur]?(1-fd)*eo(prog(t,2.6,3.1)):0;
   $('vig').style.opacity=(cur==='A'||cur==='C')?.3:1;

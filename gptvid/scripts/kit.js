@@ -9,7 +9,7 @@ const cue=(k,t,p)=>CUES.push([k,+(+t).toFixed(3),p===undefined?0:p]);
 const on=f=>CUR.fx.push(f);
 const mk=(par,cls,html,css)=>{const e=document.createElement('div');if(cls)e.className=cls;if(html!=null)e.innerHTML=html;if(css)e.style.cssText=css;par.appendChild(e);return e};
 function drawBg(t){const gx=50+Math.sin(t*.11)*22, gy=38+Math.cos(t*.09)*14;
-  $('bg').style.background=`radial-gradient(ellipse 60% 55% at ${gx}% ${gy}%,rgba(25,195,125,.07),rgba(25,195,125,0) 70%),radial-gradient(ellipse 50% 50% at ${100-gx}% ${95-gy/2}%,rgba(140,150,175,.05),rgba(0,0,0,0) 70%),#0e0e0f`;}
+  $('bg').style.background=`radial-gradient(ellipse 60% 55% at ${gx}% ${gy}%,rgba(25,195,125,.05),rgba(25,195,125,0) 70%),radial-gradient(ellipse 50% 50% at ${100-gx}% ${95-gy/2}%,rgba(190,170,140,.05),rgba(0,0,0,0) 70%),#191817`;}
 /* a scene runs from the end of the previous one to `end` */
 function seq(id,end,o,build){const el=mk($('stage'),'scene');el.id=id;const g=mk(el,'grp');g.id=id+'g';
   const sc={id,a:fr(_last),b:fr(end),o:o||{},el,g,fx:[]};_last=sc.b;CUR=sc;build(g,sc);CUR=null;SCN.push(sc);if(sc.a>0.01&&!sc.o.nocut)cue('whoosh',sc.a-.25);return sc}
@@ -19,7 +19,9 @@ function enter(e,at,o={}){if(o.snd!==null)cue(o.snd||'pop',at+.02,o.f||0);const 
 function fade(e,at,o={}){on(t=>{e.style.opacity=eo(prog(t,at,at+(o.d||.4)))*(o.out!==undefined?1-prog(t,o.out,o.out+.3):1)*(o.to===undefined?1:o.to)})}
 function push(k=.04,base=1){const sc=CUR;on(t=>{sc.g.style.transformOrigin='960px 540px';sc.g.style.transform=`scale(${base*lerp(1,1+k,prog(t,sc.a,sc.b))})`})}
 /* full-screen real page */
-function pg(g,img,H,bgc){const d=mk(g,'bw');d.id='bw'+(++_n);const bw=mkBrowser(d.id,'',img,H);if(bgc){bw.root.style.background=bgc;bw.root.querySelector('.bwview').style.background=bgc}return bw}
+const URLS={aa_:'artificialanalysis.ai',arc:'arcprize.org',bn_:'bravenewcoin.com',dc_:'decrypt.co',gh_:'github.blog',oa_:'community.openai.com',oai_:'community.openai.com',oc_:'officechai.com',sc_:'deploymentsafety.openai.com',va_:'vals.ai'};
+const urlOf=img=>{let b='';for(const k in URLS)if(img.startsWith(k)&&k.length>b.length)b=k;return URLS[b]||''};
+function pg(g,img,H,bgc){const d=mk(g,'bw');d.id='bw'+(++_n);const bw=mkBrowser(d.id,urlOf(img),img,H);if(bgc){bw.root.style.background=bgc;bw.root.querySelector('.bwview').style.background=bgc}return bw}
 function cam(bw,K){on(t=>camPage(bw,kf(t,K)))}
 function hl(bw,rects,t0,t1,pad=4){if(!rects)throw new Error('missing box');const els=rects.map(r=>bw.hl(r[0]-pad,r[1]-pad,r[2]+2*pad,r[3]+2*pad));cue('tick',t0);const end=t1===undefined?1e9:t1;on(t=>els.forEach(e=>showHL(e,t,t0,end)));return els}
 /* a piece of a real page as a card */
@@ -36,7 +38,7 @@ function bars(g,o){const h=o.h||62,gap=o.gap||24,labW=o.labW||420,fmt=o.fmt||(v=
       const wv=o.w*it.v/o.max*u;bar.style.width=wv+'px';val.style.left=(o.x+labW+26+wv+18)+'px';val.innerHTML=fmt(it.v*u)+(it.sub?`<span class="dim" style="font-size:.68em;font-weight:500">   ${it.sub}</span>`:'')})})}
 /* chapter title typed into a ChatGPT-style prompt box */
 function chapter(n,title,sub,end){return seq('CH',end,{},g=>{
-  const box=mk(g,'cbox','<span class="plus">+</span><span class="ph">Ask anything</span><span class="tx"></span><span class="ccar"></span><span class="send"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#0e0e0f" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>');
+  const box=mk(g,'cbox','<span class="plus">+</span><span class="ph">Ask anything</span><span class="tx"></span><span class="ccar"></span><span class="send"><svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span>');
   const sb=mk(g,'chsub',sub,'top:588px'),rail=mk(g,'rail','','top:672px'),R=mkRail(rail,6),tx=box.querySelector('.tx'),ph=box.querySelector('.ph'),car=box.querySelector('.ccar');
   const a=.3,b=.9,c=1.1,d=1.1+Math.min(1.5,title.length*.06);cue('chime',.2);cue('type',a,b);cue('type',c,d);
   on(t=>{g.style.transformOrigin='960px 540px';g.style.transform=`translateZ(${lerp(-160,60,eo(prog(t,0,end)))}px)`;
@@ -47,6 +49,8 @@ function chapter(n,title,sub,end){return seq('CH',end,{},g=>{
 /* master clock */
 window.setTime=async function(t){let cur=null;for(const sc of SCN){const act=t>=sc.a&&t<sc.b;sc.el.style.display=act?'block':'none';if(act){cur=sc;for(const f of sc.fx)f(t)}}
   drawBg(t+(window.GOFF||0));
+  /* the whole scene drifts slowly in 3D, like the Claude Code video, so nothing ever sits flat and still */
+  if(cur&&!cur.o.nodrift){const k=SCN.indexOf(cur)%2?-1:1,ry=k*lerp(1.6,-1.2,prog(t,cur.a,cur.b))+Math.sin((t+(window.GOFF||0))*.33)*.3,rx=1.1+Math.sin((t+(window.GOFF||0))*.4)*.22;cur.el.style.transformOrigin='960px 540px';cur.el.style.transform=`scale(.955) rotateX(${rx.toFixed(3)}deg) rotateY(${ry.toFixed(3)}deg)`}
   const cuts=SCN.filter(s=>s.a>0.01&&!s.o.nocut).map(s=>s.a),ef=window.END_FADE||.22;
   const fd=Math.max(dips(t,cuts,.22,.24),1-prog(t,0,.24),eio(prog(t,DUR-ef,DUR-.02)));$('fade').style.opacity=fd;
   const sr=$('src'),tx=cur&&cur.o.src;sr.textContent=tx||'';sr.style.opacity=tx?(1-fd)*eo(prog(t,cur.a+.5,cur.a+.9)):0;

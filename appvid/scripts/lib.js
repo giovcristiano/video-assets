@@ -1,5 +1,5 @@
 /* Shared pieces for the chapter pages. Needs kit.js (+ film.js for FM). */
-const CL='#d97757',GRN='#34d399';
+const CL='#d97757',GRN='#f7d354';
 const ARROW='<svg viewBox="0 0 24 24" width="44" height="44"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 const SV=(d,sz=54,col='#e6e2d8',sw=1.5)=>`<svg viewBox="0 0 24 24" width="${sz}" height="${sz}" fill="none" stroke="${col}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" style="flex:none">${d}</svg>`;
 const IC={phone:'<rect x="7" y="2.5" width="10" height="19" rx="2.2"/><path d="M11 18.5h2"/>',laptop:'<rect x="4" y="5" width="16" height="10.5" rx="1.5"/><path d="M2 19h20"/>',tablet:'<rect x="5" y="3" width="14" height="18" rx="2"/><path d="M11 18h2"/>',
@@ -17,8 +17,8 @@ function cursor(g,K,clicks=[]){const c=mk(g,'cur','<svg viewBox="0 0 24 24" widt
     const T0=K[0][0],T1=K[K.length-1][0];c.style.left=(x-5)+'px';c.style.top=(y-3)+'px';c.style.opacity=prog(t,T0,T0+.2)*(1-prog(t,T1+.3,T1+.6));
     let ro=0,rs=.3;clicks.forEach(ct=>{const u=prog(t,ct,ct+.45);if(u>0&&u<1){ro=1-u;rs=.3+u}});r.style.opacity=ro;r.style.left=(x-35)+'px';r.style.top=(y-35)+'px';r.style.transform=`scale(${rs})`})}
 /* the real app, full screen: frames=[[name,t],...] (real/f_<name>.jpg) cross-cut at each t; K = camera keys */
-function appv(g,frames,K,o={}){const dy=o.dy||0;mk(g,'','','position:absolute;inset:0;background:#0e1116');
-  const B=frames.map(f=>pg(g,'f_'+f[0]+'.jpg',810,'#0e1116')),ov=pg(g,'f_'+frames[0][0]+'.jpg',810,'transparent');ov.page.style.backgroundImage='none';
+function appv(g,frames,K,o={}){const dy=o.dy||0;mk(g,'','','position:absolute;inset:0;background:#0f231d');
+  const B=frames.map(f=>pg(g,'f_'+f[0]+'.jpg',810,'#0f231d')),ov=pg(g,'f_'+frames[0][0]+'.jpg',810,'transparent');ov.page.style.backgroundImage='none';
   [...B,ov].forEach(b=>{b.root.style.marginTop=dy+'px';cam(b,K)});on(t=>B.forEach((b,i)=>{if(i)b.root.style.opacity=prog(t,frames[i][1],frames[i][1]+.18)}));
   const xy=(px,py,t)=>{const c=kf(t===undefined?K[0][0]:t,K),z=c.z,sx=clamp(c.cx-720/z,0,1440-1440/z),sy=clamp(c.cy-405/z,0,Math.max(0,810-810/z));return [(px-sx)*z*1.33334,(py-sy)*z*1.33334+dy]};
   return {B,ov,xy,mid:(r,t)=>xy(r[0]+r[2]/2,r[1]+r[3]/2,t),hl:(r,t0,t1,pad)=>hl(ov,Array.isArray(r[0])?r:[r],t0,t1,pad)}}

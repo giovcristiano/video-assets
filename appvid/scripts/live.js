@@ -3,28 +3,30 @@ const LIVE=[],AT=new WeakMap(),T3PM=Date.UTC(2026,10,20,4),T8AM=Date.UTC(2026,10
 const CURSVG='<svg viewBox="0 0 24 24" width="34" height="34"><path d="M4 2l15 9-6.5 1.5L10 19z" fill="#fff" stroke="#111" stroke-width="1.4" stroke-linejoin="round"/></svg>';
 function liveApp(g,o){const sc=CUR,S=o.s||o.w/o.vw,vh=Math.round(o.h/S);
   const wrap=mk(g,'lv','',`left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px;border-radius:${o.r===undefined?'20px':o.r}`),ifr=document.createElement('iframe');
-  ifr.setAttribute('scrolling','no');const ox=o.ox||0,oy=o.oy||0;ifr.style.cssText=`position:absolute;left:${-ox*S}px;top:${-oy*S}px;border:0;width:${o.vw}px;height:${Math.round(vh+oy)}px;transform:scale(${S});transform-origin:0 0;background:#0e1116`;wrap.appendChild(ifr);const fl=mk(wrap,'lvflash','');
+  ifr.setAttribute('scrolling','no');const ox=o.ox||0,oy=o.oy||0;ifr.style.cssText=`position:absolute;left:${-ox*S}px;top:${-oy*S}px;border:0;width:${o.vw}px;height:${Math.round(vh+oy)}px;transform:scale(${S});transform-origin:0 0;background:#0f231d`;wrap.appendChild(ifr);const fl=mk(wrap,'lvflash','');
   const L={wrap,ifr,o,S,ops:[],types:[],sizes:[],hls:[],marks:[],i:0,last:-1,loaded:false,a:sc.a,b:sc.b,store:PAGE+'_'+sc.id+'_'+LIVE.length,v:o.v||4};LIVE.push(L);
   const q=(sel,n=0)=>{if(typeof sel==='function')return sel(L.doc);const e=L.doc.querySelectorAll(sel);return e[n<0?e.length+n:n]};L.q=q;
-  L.load=()=>new Promise(res=>{ifr.onload=()=>{L.doc=ifr.contentDocument;ifr.contentWindow.confirm=()=>true;L.loaded=true;res()};ifr.src=`../app/tally.html?v=${L.v}&film=1&clock=${o.clock||T3PM}&store=${L.store}&n=${L.n=(L.n||0)+1}`});
+  L.load=()=>new Promise(res=>{ifr.onload=async()=>{L.doc=ifr.contentDocument;ifr.contentWindow.confirm=()=>true;try{await L.doc.fonts.load('600 19px "Bricolage Grotesque"');await L.doc.fonts.load('700 56px "Bricolage Grotesque"');await L.doc.fonts.ready}catch(e){}L.loaded=true;res()};ifr.src=`../app/tally.html?v=${L.v}&film=1&clock=${o.clock||T3PM}&store=${L.store}&n=${L.n=(L.n||0)+1}`});
   const tag=t0=>{L.doc.documentElement.offsetHeight;L.doc.getAnimations().forEach(a=>{if(!AT.has(a))AT.set(a,t0)})};
+  /* bring every animation inside the app to clock time t (also done before each replayed action, so a jump straight to a frame matches playing up to it) */
+  const adv=t=>{L.doc.documentElement.offsetHeight;L.doc.getAnimations().forEach(a=>{if(!AT.has(a))AT.set(a,L.tagT===undefined?L.a:L.tagT);try{a.pause();a.currentTime=Math.max(0,(t-AT.get(a))*1000)}catch(e){}})};
   const seed=list=>list.forEach(([name,on])=>{q('#new').value=name;q('form button').click();if(on)q('.tick',-1).click()});
   L.exec=async p=>{
     if(p.k==='seed')seed(p.list);
     else if(p.k==='click'){const el=q(p.sel,p.nth);if(el){const r=el.getBoundingClientRect();p.pos=[r.left+r.width/2,r.top+r.height/2];el.click()}}
-    else if(p.k==='reload')await L.load();
-    else if(p.k==='ver'){L.v=p.v;await L.load();if(p.list)seed(p.list)}
+    else if(p.k==='reload'){await L.load();L.doc.documentElement.classList.add('intro')}
+    else if(p.k==='ver'){L.v=p.v;await L.load();if(p.list)seed(p.list);L.doc.documentElement.classList.add('intro')}
     else if(p.k==='css'){const st=L.doc.createElement('style');st.textContent=p.css;st.dataset.k=p.id||'';L.doc.head.appendChild(st)}
     else if(p.k==='uncss')L.doc.querySelectorAll('style[data-k="'+p.id+'"]').forEach(e=>e.remove());
     else if(p.k==='fn')p.fn(L.doc,ifr.contentWindow);
-    tag(p.t)};
+    L.tagT=p.t;tag(p.t)};
   L.sync=async t=>{if(!L.sorted){L.ops.sort((x,y)=>x.t-y.t);L.sorted=1}
-    if(!L.loaded||t<L.last-1e-6){try{localStorage.removeItem('tally.'+L.store);if(o.data)localStorage.setItem('tally.'+L.store,JSON.stringify(o.data))}catch(e){}L.v=o.v||4;await L.load();L.i=0}
-    while(L.i<L.ops.length&&L.ops[L.i].t<=t+1e-6){const p=L.ops[L.i];for(const y of L.types){const el=q(y.sel);if(el&&p.t>=y.a&&p.t<=y.until+1e-6)el.value=typed(y.text,p.t,y.a,y.b)}await L.exec(p);L.i++}
+    if(!L.loaded||t<L.last-1e-6){try{localStorage.removeItem('tally.'+L.store);if(o.data)localStorage.setItem('tally.'+L.store,JSON.stringify(o.data))}catch(e){}L.v=o.v||4;await L.load();L.i=0;L.tagT=undefined}
+    while(L.i<L.ops.length&&L.ops[L.i].t<=t+1e-6){const p=L.ops[L.i];for(const y of L.types){const el=q(y.sel);if(el&&p.t>=y.a&&p.t<=y.until+1e-6)el.value=typed(y.text,p.t,y.a,y.b)}adv(p.t);await L.exec(p);L.i++}
     L.doc.querySelectorAll('input.focus').forEach(e=>e.classList.remove('focus'));
     for(const y of L.types){const el=q(y.sel);if(el&&t>=y.a-.25&&t<y.until){const s=typed(y.text,t,y.a,y.b);if(el.value!==s)el.value=s;el.classList.add('focus')}}
     let vw=o.vw;for(const z of L.sizes)if(t>=z.a)vw=lerp(z.w0,z.w1,eio(prog(t,z.a,z.b)));if(vw!==L.vw){L.vw=vw;ifr.style.width=vw+'px';wrap.style.width=(vw*S)+'px';wrap.style.left=(o.x+(o.center?(o.w-vw*S)/2:0))+'px'}
-    L.doc.documentElement.offsetHeight;L.doc.getAnimations().forEach(a=>{if(!AT.has(a))AT.set(a,t);try{a.pause();a.currentTime=Math.max(0,(t-AT.get(a))*1000)}catch(e){}});
+    adv(t);
     let f=0;for(const p of L.ops)if(p.k==='reload'||p.k==='ver'){const u=t-p.t;if(u>=0&&u<.42)f=Math.max(f,u<.16?1:1-(u-.16)/.26)}fl.style.opacity=f;L.last=t};
   const cur=mk(g,'cur',CURSVG),rp=mk(g,'ringp','');cur.style.zIndex=rp.style.zIndex=30;cur.style.opacity=0;
   const X=px=>parseFloat(wrap.style.left)+(px-ox)*S,Y=py=>o.y+(py-oy)*S;L.X=X;L.Y=Y;
@@ -53,23 +55,24 @@ function liveApp(g,o){const sc=CUR,S=o.s||o.w/o.vw,vh=Math.round(o.h/S);
   return L}
 function finishLive(){finish();const st=window.setTime;window.setTime=async t=>{await st(t);for(const L of LIVE)if(t>=L.a-1e-6&&t<L.b-1e-6){await L.sync(t);L.post(t)}}}
 /* the conversation: what gets typed, sent and answered */
-function chat(g,o){const el=mk(g,'chatc','',`left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px`),th=mk(el,'cthread',''),cp=mk(el,'ccomp',`<div class="ctx"><span class="cph"></span><span class="ctt"></span><span class="mcar"></span></div><div class="cft"><span class="plus">+</span><span class="msend">${ARROW}</span></div>`);
-  const ph=cp.querySelector('.cph'),tt=cp.querySelector('.ctt'),car=cp.querySelector('.mcar'),sd=cp.querySelector('.msend'),T=[];ph.textContent=o.ph||'Reply…';if(o.fs)cp.querySelector('.ctx').style.fontSize=o.fs+'px';
+function chat(g,o){const el=mk(g,'chatc'+(o.inwin?' inwin':''),'',`left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px`),th=mk(el,'cthread',''),cp=mk(el,'ccomp',`<div class="ctx"><span class="cph"></span><span class="ctt"></span><span class="mcar"></span></div><div class="cft"><span class="plus">+</span><span class="msend">${ARROW}</span></div>`);
+  const ph=cp.querySelector('.cph'),tt=cp.querySelector('.ctt'),car=cp.querySelector('.mcar'),sd=cp.querySelector('.msend'),T=[];ph.textContent='Write a message…';const RP=[],TH=[];PRELOAD.push('../real/claude_spark.png');if(o.fs)cp.querySelector('.ctx').style.fontSize=o.fs+'px';
   const item=(cls,html,at,dur=.3,out)=>{const w=mk(th,'citem',''),inn=mk(w,'cinn',''),b=mk(inn,cls,html);on(t=>{const u=eo(prog(t,at,at+dur))*(out===undefined?1:1-eo(prog(t,out,out+.2)));w.style.gridTemplateRows=u+'fr';w.style.opacity=u;w.style.marginTop=(u*16)+'px'});return b};
   const C={el,th,cp,sd,item,
-    say(text,a,b,send,p={}){T.push([text,a,b,send]);if(!p.quiet){cue('type',a,b);cue('pop',send)}const e=item('cuser','',send,.28);e.textContent=p.shown||text;if(p.fs)e.style.fontSize=p.fs+'px';return C},
-    sent(text,at=-9,p={}){const e=item('cuser','',at,.28);e.textContent=text;if(p.fs)e.style.fontSize=p.fs+'px';if(at>0&&!p.quiet)cue('pop',at);return C},
-    think(t0,t1,label='Working…'){const e=item('cthink','<i></i><i></i><i></i><span>'+label+'</span>',t0,.2,t1);on(t=>[...e.querySelectorAll('i')].forEach((d,i)=>{d.style.opacity=.3+.7*Math.max(0,Math.sin(t*7-i*.9))}));return C},
-    reply(text,at,p={}){const e=item('cai','',at,.25),W=text.split(' '),d=p.dur||Math.min(1.6,W.length*.07);on(t=>{e.textContent=W.slice(0,Math.ceil(W.length*prog(t,at+.05,at+.05+d))).join(' ')||' '});if(p.chip){const c=item('cchip',SV(IC.box,26,CL,1.8)+p.chip+'<small>artifact</small>',at+d+.1,.25);if(!p.quiet)cue('pop',at+d+.1)}return C},
+    say(text,a,b,send,p={}){T.push([text,a,b,send]);if(!p.quiet){cue('type',a,b);cue('pop',send)}const e=item('cuser','',send,.28);e.textContent=p.shown||text;if(p.fs)e.style.fontSize=Math.max(22,p.fs)+'px';return C},
+    sent(text,at=-9,p={}){const e=item('cuser','',at,.28);e.textContent=text;if(p.fs)e.style.fontSize=Math.max(22,p.fs)+'px';if(at>0&&!p.quiet)cue('pop',at);return C},
+    think(t0,t1,label='Working…'){TH.push(t0);const e=item('cthink','<b class="spk"></b><span>'+label+'</span>',t0,.2,t1),sp=e.querySelector('.spk');on(t=>{sp.style.transform=`rotate(${(t*70)%360}deg) scale(${1+.1*Math.sin(t*6)})`});return C},
+    reply(text,at,p={}){const e=item('cai','<span></span><b class="spk"></b>',at,.25),tx=e.firstChild,sp=e.lastChild,W=text.split(' '),d=p.dur||Math.min(1.6,W.length*.07);RP.push(at);on(t=>{tx.textContent=W.slice(0,Math.ceil(W.length*prog(t,at+.05,at+.05+d))).join(' ')||' ';const later=RP.some(x=>x>at&&t>=x)||TH.some(x=>x>at&&t>=x)||T.some(q=>q[3]>at&&t>=q[3]);sp.style.display=(t>=at+d&&!later)?'block':'none'});if(p.chip){const c=item('cchip',SV(IC.box,26,CL,1.8)+p.chip+'<small>artifact</small>',at+d+.1,.25);if(!p.quiet)cue('pop',at+d+.1)}return C},
     bad(text,at){const e=item('cbad',SV(IC.x,24,'#e0796c',2.6)+text,at,.22);return C}};
-  on(t=>{let s='',ty=false;for(const [text,a,b,send] of T)if(t>=a-.05&&t<send){s=typed(text,t,a,b);ty=t<b+.1}tt.textContent=s;ph.style.display=s?'none':'inline';car.style.opacity=(s||ty)?blink(t,ty):0;
+  on(t=>{th.scrollTop=th.scrollHeight;let s='',ty=false;for(const [text,a,b,send] of T)if(t>=a-.05&&t<send){s=typed(text,t,a,b);ty=t<b+.1}tt.textContent=s;ph.style.display=s?'none':'inline';car.style.opacity=(s||ty)?blink(t,ty):0;
     let pr=0;for(const [,,,send] of T)pr=Math.max(pr,Math.sin(Math.PI*prog(t,send-.12,send+.2)));sd.style.transform=`scale(${1-.16*pr})`;sd.style.filter=`brightness(${1+.35*pr})`});return C}
 /* the panel the app opens in (a plain header: title, Comment, Share) */
-function panel(g,o){const el=mk(g,'apanel','',`left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px`),hd=mk(el,'ahead',`<span class="atitle">${o.title||'Habit tracker'}</span><span class="acar">▾</span><span class="asp"></span><span class="abtn" data-k="comment">${SV(IC.chat,20,'#e9e5db',2)}Comment</span><span class="abtn pri" data-k="share">Share</span>`);
+function panel(g,o){const el=mk(g,'apanel','',`left:${o.x}px;top:${o.y}px;width:${o.w}px;height:${o.h}px`),hd=mk(el,'ahead',`<span class="atitle">${o.title||'Habit tracker'}</span><span class="acar"><svg width="18" height="18" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6" fill="none" stroke="#8d8a80" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="asp"></span><span class="abtn" data-k="comment">${SV(IC.chat,22,'#3d3c38',1.9)}<svg width="14" height="14" viewBox="0 0 24 24"><path d="M6 9.5l6 6 6-6" fill="none" stroke="#6b6860" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></span><span class="abtn pri" data-k="share">${SV(IC.lock,20,'#ffffff',2)}Share</span><span class="aexp"><svg width="22" height="22" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-7 7M10 20H4v-6M4 20l7-7" fill="none" stroke="#3d3c38" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>`);
   return {el,hd,btn:k=>hd.querySelector(`[data-k="${k}"]`),title:hd.querySelector('.atitle'),o}}
 /* chat on the left, the live app on the right */
 function workspace(g,o={}){const cw=o.cw||600,x0=o.x===undefined?70:o.x,y=o.y===undefined?96:o.y,h=o.h||888,px=x0+cw+24,pw=1920-x0-px;
-  const C=o.nochat?null:chat(g,{x:x0,y,w:cw,h,ph:o.ph,fs:o.fs}),P=panel(g,{x:px,y,w:pw,h,title:o.title}),L=liveApp(g,Object.assign({x:px+1.5,y:y+63,w:pw-3,h:h-64.5,vw:o.vw||930,v:o.v,clock:o.clock,r:'0 0 22px 22px'},o.app||{}));L.wrap.style.boxShadow='none';return {C,P,L,px,pw,y,h}}
+  const win=mk(g,'cwin','',`left:${(o.nochat?px:x0)-20}px;top:${y-20}px;width:${1920-x0-(o.nochat?px:x0)+40}px;height:${h+40}px`);
+  const C=o.nochat?null:chat(g,{x:x0,y,w:cw,h,ph:o.ph,fs:o.fs,inwin:1}),P=panel(g,{x:px,y,w:pw,h,title:o.title}),L=liveApp(g,Object.assign({x:px+1.5,y:y+63,w:pw-3,h:h-64.5,vw:o.vw||930,v:o.v,clock:o.clock,r:'0 0 22px 22px'},o.app||{}));L.wrap.style.boxShadow='none';return {C,P,L,px,pw,y,h,win}}
 function keys(g,labels,x,y,t,o={}){let xx=x;return labels.map((l,i)=>{const k=mk(g,'kcp',l,`left:${xx}px;top:${y}px`);xx+=(o.w||(l.length>2?150:84))+14;if(l.length>2)k.style.minWidth=(o.w||136)+'px';const at=o.at===undefined?t-.9:o.at;
   on(tt=>{const u=eo(prog(tt,at+i*.08,at+.3+i*.08))*(o.out===undefined?1:1-prog(tt,o.out,o.out+.3)),p=Math.sin(Math.PI*prog(tt,t-.04,t+.3));k.style.opacity=u;k.style.transform=`translateY(${(1-u)*14+p*5}px)`;k.style.borderBottomWidth=(6-4*p)+'px';k.style.background=p>.2?'#3a3733':'#2b2a27'});if(!i)cue('tick',t);return k})}
 /* a sticky note with a pen sketch drawn stroke by stroke: paths=[[d,from,to],...] with from/to as fractions of t0..t1 */
@@ -102,10 +105,10 @@ function note(g,x,y,sz,rot,paths,cap,t0,t1,o={}){const n=sticky(g,x,y,sz,rot,pat
 const pinDot=(g,n,sz=46)=>{const e=mk(g,'','',`position:absolute;width:${sz}px;height:${sz}px;margin:${-sz/2}px 0 0 ${-sz/2}px;border-radius:50%;background:${CL};color:#fff;font:700 ${Math.round(sz*.54)}px/${sz}px Inter,sans-serif;text-align:center;box-shadow:0 0 0 6px rgba(217,119,87,.25)`);e.textContent=n;return e};
 const MSG2='One: show the last seven days as dots under each habit.\nTwo: put a line at the top with how many I’ve done today.\nThree: let me delete a habit.';
 const SEED3=[['Walk 20 minutes',1],['Read 10 pages',0],['Become a morning person, somehow',0]];
-const WORSE='.habit{border-radius:2px!important;padding:6px 10px!important;transform:rotate(-1.2deg)}.habit:nth-child(2){transform:rotate(2deg) translateX(18px)}.name{font-size:13px!important;color:#f472b6}.streak b{font-size:54px!important;color:#fbbf24}.dots i{height:16px!important;border-radius:0!important}.tick{border-radius:6px!important}h1{font-size:54px!important;color:#fbbf24}.ring{transform:scale(.7) rotate(8deg)}';
+const WORSE='.habit{border-radius:2px!important;padding:6px 10px!important;transform:rotate(-1.2deg)}.habit:nth-child(2){transform:rotate(2deg) translateX(18px)}.name{font-size:13px!important;color:#f472b6}.streak b{font-size:54px!important;color:#5ef2ff}.dots i{height:16px!important;border-radius:0!important}.tick{border-radius:6px!important}h1{font-size:54px!important;color:#5ef2ff}.ring{transform:scale(.7) rotate(8deg)}';
 /* the title menu, as the tutorial describes it (Duplicate / Export) */
 function titlePop(g,x,y,t0,sel,t1){const p=mk(g,'pop','<div class="pi">Rename</div><div class="pi">Duplicate</div><div class="pi">Export</div>',`left:${x}px;top:${y}px;width:260px`);cue('pop',t0);if(sel!==undefined)cue('tick',sel);
   on(t=>{const u=eo(prog(t,t0,t0+.25))*(t1===undefined?1:1-prog(t,t1,t1+.25));p.style.opacity=u;p.style.transform=`translateY(${(1-u)*-12}px)`;p.children[1].classList.toggle('on',sel!==undefined&&t>=sel-.25)});return p}
 const clockChip=(g,x,y,at)=>{const k=mk(g,'kcap',SV(IC.clock,30,'#e9b44c',2)+'8:00 am   ·   Friday 20 Nov   ·   Melbourne',`left:${x}px;top:${y}px`);enter(k,at,{dy:-14});return k};
 const W3=[['Walk 20 minutes',0],['Read 10 pages',0],['Stretch',0]],W3T=[['Walk 20 minutes',1],['Read 10 pages',1],['Stretch',0]];
-const frame=L=>{L.wrap.style.boxShadow='0 0 0 5px #2a2f3a,0 40px 110px rgba(0,0,0,.6)';return L};
+const frame=L=>{L.wrap.style.boxShadow='0 0 0 10px #fbfaf8,0 0 0 11.5px #d9d6cc,0 50px 120px rgba(0,0,0,.6)';return L};

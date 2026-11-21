@@ -1,15 +1,16 @@
 
-:root{--bg:#0e0e0f}
-#fade{background:#0e0e0f}
-#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 70%,rgba(0,0,0,.16) 100%)}
+:root{--bg:#191817}
+#fade{background:#191817}
+#vig{background:radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 70%,rgba(0,0,0,.32) 100%)}
 .hl{border-color:#19c37d;box-shadow:0 0 0 5px rgba(25,195,125,.2)}
-.bw{left:0!important;top:0!important;width:1440px;height:810px;border:0;border-radius:0;box-shadow:none;background:#fff;transform:scale(1.33334);transform-origin:0 0}.bwbar{display:none}.bwview{background:#fff}
-#grain{display:none}
+/* real pages: a lit window with its address, like the Claude Code video (was full-bleed white) */
+.bw{left:139px!important;top:46px!important;transform:scale(1.14);transform-origin:0 0}
+#grain{opacity:.05;mix-blend-mode:overlay}
 #src{position:absolute;right:56px;bottom:50px;font:500 23px 'Inter',sans-serif;color:#f2f2f2;background:rgba(18,18,18,.93);padding:9px 18px;border-radius:11px;letter-spacing:.01em;opacity:0;white-space:pre}
 .crop{border-color:#cfcfcf;background-color:#fff}
 .mini{transform-origin:0 0}
 /* chapter card: a ChatGPT-style prompt box */
-.cbox{position:absolute;left:330px;top:392px;width:1260px;height:150px;border-radius:75px;background:#2f2f2f;display:flex;align-items:center;padding:0 30px 0 46px;font:500 54px 'Inter Display','Inter',sans-serif;color:#f4f4f4;box-shadow:0 30px 80px rgba(0,0,0,.5);white-space:pre}
+.cbox{position:absolute;left:330px;top:392px;width:1260px;height:150px;border-radius:75px;background:#fff;display:flex;align-items:center;padding:0 30px 0 46px;font:500 54px 'Inter Display','Inter',sans-serif;color:#f4f4f4;box-shadow:0 30px 80px rgba(0,0,0,.5);white-space:pre}
 .cbox .plus{font-weight:300;font-size:66px;color:#b4b4b4;margin-right:30px;line-height:1;margin-top:-8px}
 .cbox .ph{color:#8a8a8a;font-weight:400}
 .cbox .send{margin-left:auto;width:92px;height:92px;border-radius:50%;background:#f4f4f4;display:flex;align-items:center;justify-content:center}
@@ -100,3 +101,38 @@ svg.ov{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visibl
 
 /* 20 Nov: Gio wants no source bar on screen at all */
 #src{display:none!important}
+
+/* ================= v3 look (21 Nov) =================
+   Same stage as the Claude Code video: warm black, grain, real pages as lit windows, every scene drifting slowly.
+   The chat, the model menu and the price cards are clean light cards (an animated chat in the channel's own style, with the real OpenAI logo; not a copy of the ChatGPT app). Terminals stay dark, in the Claude Code video's warm tones. */
+#stage div[style*="inset:0"]{inset:-260px!important}
+.gc{background:#fff;border:1.5px solid #dcdcdc;box-shadow:0 50px 120px rgba(0,0,0,.6)}
+.gch{color:#0d0d0d}.gch .gcv{color:#8e8e8e}.gch .gct2{color:#6e6e6e}
+.gcth{justify-content:flex-start}
+.guser{background:#f4f4f4;color:#0d0d0d}
+.gai{color:#0d0d0d}.gai b{color:#0d0d0d}
+.gthink{color:#6e6e6e}
+.gcc{background:#fff;border:1.5px solid #dcdcdc;box-shadow:0 6px 24px rgba(0,0,0,.08);color:#0d0d0d}
+.gcc .plus{color:#5d5d5d}.gcc .gph{color:#8e8e8e}.gcc .ccar{background:#0d0d0d}
+.gsend{background:#0d0d0d}
+.gsk em{color:#0d0d0d}
+.gsk i{height:calc(var(--fs)*.5);border-radius:3px;margin:calc(var(--fs)*.44) 0;background:linear-gradient(90deg,#c2c2c2 0% 9%,transparent 9% 10.6%,#c2c2c2 10.6% 23.6%,transparent 23.6% 25.200000000000003%,#c2c2c2 25.2% 30.2%,transparent 30.2% 31.8%,#c2c2c2 31.799999999999997% 47.8%,transparent 47.8% 49.4%,#c2c2c2 49.4% 56.4%,transparent 56.4% 58.0%,#c2c2c2 58.0% 71.0%,transparent 71.0% 72.6%,#c2c2c2 72.6% 77.6%,transparent 77.6% 79.19999999999999%,#c2c2c2 79.19999999999999% 100%)}
+.gsk i:nth-child(3n){background:linear-gradient(90deg,#c2c2c2 0% 14%,transparent 14% 15.6%,#c2c2c2 15.6% 21.6%,transparent 21.6% 23.200000000000003%,#c2c2c2 23.2% 34.2%,transparent 34.2% 35.800000000000004%,#c2c2c2 35.8% 39.8%,transparent 39.8% 41.4%,#c2c2c2 41.4% 58.4%,transparent 58.4% 60.0%,#c2c2c2 60.0% 69.0%,transparent 69.0% 70.6%,#c2c2c2 70.6% 82.6%,transparent 82.6% 84.19999999999999%,#c2c2c2 84.19999999999999% 100%)}
+.gsk i:nth-child(3n+1){background:linear-gradient(90deg,#c2c2c2 0% 6%,transparent 6% 7.6%,#c2c2c2 7.6% 24.6%,transparent 24.6% 26.200000000000003%,#c2c2c2 26.200000000000003% 34.2%,transparent 34.2% 35.800000000000004%,#c2c2c2 35.800000000000004% 47.800000000000004%,transparent 47.800000000000004% 49.400000000000006%,#c2c2c2 49.400000000000006% 53.400000000000006%,transparent 53.400000000000006% 55.00000000000001%,#c2c2c2 55.00000000000001% 70.0%,transparent 70.0% 71.6%,#c2c2c2 71.60000000000001% 81.60000000000001%,transparent 81.60000000000001% 83.2%,#c2c2c2 83.2% 100%)}
+.gmenu{background:#fff;border:1.5px solid #dcdcdc;box-shadow:0 30px 80px rgba(0,0,0,.45)}
+.gmi b{color:#0d0d0d}.gmi span{color:#6e6e6e}.gmi.sel{background:#f1f1f1}.gmi.xl i{color:#0b8f58}
+.pt{background:#fff;border:1.5px solid #dcdcdc;box-shadow:0 50px 120px rgba(0,0,0,.6)}
+.ptr{border-top:1.5px solid #ececec}.ptr.hd{background:#f6f6f4;color:#6e6e6e}
+.ptr .m{color:#0d0d0d}.ptr .m small{color:#6e6e6e}.ptr .c{color:#0d0d0d}.ptr.hd .c{color:#6e6e6e}.ptr .c .u{color:#0b8f58}.ptr .st{background:#6e6e6e}
+.us{background:#fff;border:1.5px solid #dcdcdc;box-shadow:0 50px 120px rgba(0,0,0,.6)}.us .ut{color:#6e6e6e}.us .uv{color:#0d0d0d}.us .uv .u{color:#0b8f58}.us .ur{color:#3d3d3d;border-top:1.5px solid #ececec}.us .ur span:last-child{color:#0d0d0d}
+.tm{background:#1c1b19;border:1.5px solid #3a3833;box-shadow:0 50px 120px rgba(0,0,0,.6)}.tmh{border-bottom:1.5px solid #2c2a27;color:#8a857a}.tml{color:#e9e6dc}
+.cbox{background:#fff;color:#0d0d0d;border:1.5px solid #dcdcdc;box-shadow:0 40px 100px rgba(0,0,0,.55)}.cbox .plus{color:#5d5d5d}.cbox .ph{color:#8e8e8e}.cbox .send{background:#0d0d0d}.cbox .ccar,.gcc .ccar{background:#0d0d0d}
+
+/* anything written inside a light card uses dark ink */
+.pt .bn,.us .bn,.pt .h,.us .h,.pt .t,.us .t{color:#0d0d0d}.pt .sub,.us .sub,.pt .lab,.us .lab{color:#6e6e6e}.pt .g,.us .g,.pt .bn .u,.us .bn .u,.pt .bn .pc,.us .bn .pc{color:#0b8f58}.pt .dim,.us .dim{color:#8e8e8e}
+
+.gc .sub{color:#6e6e6e}.gc .bn,.gc .t,.gc .h{color:#0d0d0d}
+
+/* stat tiles and rows: light paper cards too, so every drawn object on the stage is a lit card or a dark terminal */
+.card{background:#fff;border:1.5px solid #dcdcdc;box-shadow:0 50px 120px rgba(0,0,0,.6)}
+.card .bn,.card .t{color:#0d0d0d}.card .sub{color:#6e6e6e!important}.card .g,.card .bn .u,.card .bn .pc{color:#0b8f58}.card .amber{color:#b07400}.card .dim{color:#8e8e8e}

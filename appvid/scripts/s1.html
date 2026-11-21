@@ -12,9 +12,9 @@
 const s=i=>S('s1',i),w=(i,x,d)=>W('s1',i,x,d);
 /* this is an app */
 seq('S1',s(3).a-.3,{src:'the real app, running live'},g=>{push(.02);
-  const L=liveApp(g,{x:110,y:100,w:1280,h:880,vw:1040,v:4,data:DEMO});L.wrap.style.boxShadow='0 0 0 5px #2a2f3a,0 40px 110px rgba(0,0,0,.6)';
+  const L=liveApp(g,{x:110,y:100,w:1280,h:880,vw:1040,v:4,data:DEMO});L.wrap.style.boxShadow='0 0 0 10px #fbfaf8,0 0 0 11.5px #d9d6cc,0 50px 120px rgba(0,0,0,.6)';
   L.tick(0,w(2,'tick')+.3).tick(4,w(2,'counts')+.4).hl('.habit:first-child .streak',w(2,'counts')+.1,s(2).b+.3,{pad:8});
-  const P=liveApp(g,{x:1470,y:128,w:380,h:824,vw:390,v:4,data:DEMO,r:'42px'});P.wrap.style.boxShadow='0 0 0 6px #2a2f3a,0 50px 120px rgba(0,0,0,.75)';
+  const P=liveApp(g,{x:1470,y:128,w:380,h:824,vw:390,v:4,data:DEMO,r:'42px'});P.wrap.style.boxShadow='0 0 0 9px #fbfaf8,0 0 0 10.5px #d9d6cc,0 50px 120px rgba(0,0,0,.7)';
   const pa=w(1,'phone')-.4;cue('whoosh',pa);on(t=>{const u=eo(prog(t,pa,pa+.6));P.wrap.style.transform=`translateX(${(1-u)*520}px)`;P.wrap.style.opacity=u;const k=eio(prog(t,pa,pa+.6));L.wrap.style.transform=`translateX(${(1-k)*210}px)`})});
 /* four messages, no hand-written code */
 seq('S2',s(5).a-.3,{src:'the real app and its real code  ·  the four messages appear in full later'},g=>{push(.02);const W=workspace(g,{app:{data:DEMO},ph:'Reply…'});
@@ -60,10 +60,10 @@ seq('S5',s(13).a-.3,{src:'chat: illustration  ·  right: the real app'},g=>{push
   on(t=>{f1.style.opacity=f1.style.opacity*(1-.75*prog(t,a2-.1,a2+.2))})});
 /* code only vs a live app beside the chat */
 seq('S6',s(16).a-.3,{src:'this app’s real code  ·  right: the real app, running live'},g=>{push(.02);const W=workspace(g,{y:110,h:860,app:{data:DEMO},ph:'Reply…'}),pin=s(15).a-.25;
-  W.C.sent('Build me a habit tracker.',-9);const e=W.C.item('cai','',s(13).a-.1,.2);e.style.cssText+=';font:500 19px/1.55 JBM,monospace;color:#bdb8ac;white-space:pre;max-width:100%';cue('type',s(14).a-.2,s(14).b);
+  W.C.sent('Build me a habit tracker.',-9);const e=W.C.item('cai','',s(13).a-.1,.2);e.style.cssText+=';font:500 20px/1.6 JBM,monospace;color:#3d3c38;white-space:pre;max-width:100%;overflow:hidden;background:#f3f1ea;border:1.5px solid #e3e0d6;border-radius:14px;padding:16px 20px';cue('type',s(14).a-.2,s(14).b);
   on(t=>{e.textContent=CODE.slice(0,Math.round(CODE.length*.72*prog(t,s(13).a,s(14).b+.3)))||' '});
-  const stuck=mk(g,'kcap',SV(IC.x,28,'#e0796c',2.6)+'a wall of text  ·  nothing to click',`left:1300px;top:500px;font-size:30px`);enter(stuck,w(14,'stuck')-.3,{dy:14,out:pin-.25});
-  [W.P.el,W.L.wrap].forEach(el=>on(t=>{const u=eo(prog(t,pin,pin+.6));el.style.opacity=u;el.style.transform=`translateX(${(1-u)*240}px)`}));cue('whoosh',pin);on(t=>{W.C.el.style.left=lerp(660,70,eio(prog(t,pin-.15,pin+.5)))+'px'});
+  const stuck=mk(g,'kcap',SV(IC.x,28,'#e0796c',2.6)+'a wall of text  ·  nothing to click',`left:1280px;top:500px;font-size:30px`);enter(stuck,w(14,'stuck')-.3,{dy:14,out:pin-.25});
+  [W.P.el,W.L.wrap].forEach(el=>on(t=>{const u=eo(prog(t,pin,pin+.6));el.style.opacity=u;el.style.transform=`translateX(${(1-u)*240}px)`}));cue('whoosh',pin);on(t=>{const u=eio(prog(t,pin-.15,pin+.5));W.C.el.style.left=lerp(470,70,u)+'px';W.win.style.left=lerp(330,50,u)+'px';W.win.style.width=lerp(880,1820,u)+'px'});
   W.L.tick(0,w(15,'click')+.2).tick(4,s(15).b+.25)});
 /* this video uses Claude */
 seq('S7',s(18).a-.3,{src:'support.claude.com  ·  Claude help centre',light:1},g=>{const bw=pg(g,'cl_art.jpg',1700,'#faf9f5');cam(bw,[[s(16).a-.3,V(276,70,900)],[s(18).a-.3,V(282,76,888)]]);hl(bw,BX.cl_art.free,w(16,'free plan')-.25);hl(bw,BX.cl_art.def,s(17).a+.5)});

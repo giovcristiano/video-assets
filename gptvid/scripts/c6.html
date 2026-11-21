@@ -17,7 +17,7 @@ seq('H0',s(2).a-.3,{},g=>{push(.035);const m=gmenu(g,410,270,1100,[['<em style="
 /* 1: everyday -> Sol */
 seq('H1',s(4).a-.3,{src:'community.openai.com  ·  OpenAI launch post'},g=>{push(.03);head(g,1,'everyday use',s(2).a-.1);
   const C=gchat(g,{x:150,y:230,w:700,h:330,fs:30});C.model('GPT-6.2 Sol',s(3).a+.1);const pr=C.item('gnote','',-9,.2);pr.style.gap='14px';pr.style.marginBottom='8px';
-  ['writing','questions','planning'].forEach((x,i)=>{const e=mk(pr,'','','border:1.5px solid #4a4a4a;border-radius:99px;padding:12px 26px;font:500 30px Inter,sans-serif;color:#ececec');e.textContent=x;const at=w(2,x)-.15;cue('pop',at,i);on(t=>{e.style.opacity=eo(prog(t,at,at+.25))})});
+  ['writing','questions','planning'].forEach((x,i)=>{const e=mk(pr,'','','border:1.5px solid #d0d0d0;background:#f7f7f7;border-radius:99px;padding:12px 26px;font:500 30px Inter,sans-serif;color:#0d0d0d');e.textContent=x;const at=w(2,x)-.15;cue('pop',at,i);on(t=>{e.style.opacity=eo(prog(t,at,at+.25))})});
   const m=gmenu(g,890,200,890,[['GPT-6.2 Astra','frontier'],['GPT-6.2 Sol','everyday  ·  $2 in / $10 out']],{big:1});m.rows.forEach(r=>{r.style.padding='30px 34px';r.querySelector('b').style.fontSize='52px';r.children[1].style.fontSize='27px';r.children[1].style.marginLeft='24px'});enter(m,s(3).a-.5);m.sel([[s(3).a-.5,0],[s(3).a+.1,1]]);cue('tick',s(3).a+.1);
   curs(g,[[s(3).a-.5,1560,560,0],[s(3).a-.2,1500,300,1],[s(3).a+.1,1440,424,1],[s(3).a+1.6,1446,430,1],[s(3).a+2.1,1640,600,0]]);
   const c=crop(g,'oai_sol.jpg',392,140,692,92,2,268,620);enter(c.el,w(3,'OpenAI says')-.3);hlc(c,BX.oai_sol.staff,w(3,'many of')-.1)});

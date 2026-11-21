@@ -54,3 +54,24 @@ Started 20 Nov 2026 00:05 after Gio said: "How to build your first app with AI g
 - Re-filmed 35 chunks (/home/claude/audit/app_jobs.txt; 2 c2 chunks never had a bar). Old final kept as out/first-app-with-ai.withbar.mp4.
 - The notes the bar used to show ("illustration · right: the real app, running live" etc.) now belong in the YouTube description.
 - RESULT 23:27: out/first-app-with-ai.nobar.mp4 is the current 1080p final (19,240 frames, 641.33 s). tools/bardiff.py vs the with-bar version: only rows 164-171 of 180 ever differ; zero difference in the top 78%. Upscaled and pushed: GitHub ai-tutorials-masters head 77bb592 (First-App-With-AI_v2_1440p_upscaled.mp4 270,651,496 bytes; 1080p/First-App-With-AI_v2_1080p.mp4 125,814,504 bytes), both downloaded back, hashes match.
+
+
+## 21 Nov 2026 (morning): v3 look + new habit app
+
+Gio's verdict on v2: "unprofessional AI slop" next to the Claude Code video. Two rounds this morning.
+
+**Round 1, the stage (he called the draft "good enough").** Light Claude window modelled on Anthropic's own pictures of the app (academy.claude.com tutorial, `real/ac_*.jpg`): grey user bubbles, serif replies with the real spark (`real/claude_spark.png`), white "Write a message…" box, artifact panel with title, comment and black Share. Real help pages are lit cards with an address strip (`URLS` in `kit.js`). Warm stage `#191817`, grain on, every scene drifts slowly in 3D (`setTime` in `kit.js`; `nodrift` turns it off). White mounts around the app instead of dark bezels. All in `app.css` ("v3 look" block), `live.js`, `kit.js`.
+
+**Round 2, the app ("the actual to do app... looks so slop").** `app/tally.html` reskinned, same structure and same behaviour:
+- Deep pine ground `#0f231d`, capsule rows `#18342b` (done `#21493b`), butter gold `#f7d354` for everything that means "done", chalk text `#f3eee2`. Font: Bricolage Grotesque (`app/fonts/bricolage.woff2`, OFL). Wordmark with a tally-marks glyph.
+- Seven round dots per habit (narration says "dots"; they used to be dashes). Ring cut into one segment per habit. Narration still fits: "Dark", "seven dots", "a ring that fills", "delete button".
+- Motion on every action (all CSS, so the film clock can drive it): tick pops and the check draws, the row floods from the button outward, today's dot lands, streak number and count roll, ring segment fills, a short burst of rays when everything is done, rows rise in after a reload or a new version (`intro` class, added by `live.js` after `reload`/`ver`). Undone ticks breathe slowly.
+- Phone layout bug fixed: the input's minimum width pushed the page 33 px wider than a 390 px phone, so the ring and Add button were cut off in every phone shot. Now `min-width:0` on the input and `minmax(0,1fr)` on the grid.
+- Geometry is otherwise unchanged on purpose (checked against the old `real/film.json`: no vertical shift anywhere), so cursor targets, crops and highlights in every scene still line up. `scripts/film.py` was re-run for the static frames and `film.js`.
+- Stage files updated to the new colours: `lib.js` (`GRN` is now the gold), `app.css` (`.lv`, `.apanel`, `.phone`, `.dev`, `.mck`), `c2` week row, `c4` streak colour and glow, `c5` drawn dots (now round), `c6` download button, `c7` phone frame, `WORSE` joke theme (cyan instead of amber so it still clashes).
+
+**Filming bug found and fixed (keep this).** A frame filmed by jumping straight to it did not match the same frame reached by playing: replayed actions ran back to back without moving the app's animations forward, so a click right after a reload measured its target mid-animation and the cursor landed 18 px low. `live.js` now has `adv(t)`, called before every replayed action and once per frame; animations first seen outside an action are dated from the last action (or the scene start), never from "now". Test with `tools/dettest.py <outdir> page:t:pre1,pre2,...`.
+
+**0:50 (s1 S6).** The window now starts as narrow as the chat and widens when the app panel slides in, instead of a huge empty window.
+
+Old app and stage files: `/home/claude/backup_v2/app_before_reskin/`. Tools added: `tools/appshot.py` (quick looks at the app), `tools/scenemix.py` (how long the Claude window / real app / real pages are on screen: 31% / 24% / 4%, drawn scenes 41%), `tools/dettest.py`.

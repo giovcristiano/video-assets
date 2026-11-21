@@ -1,6 +1,6 @@
 /* GPT-6.2 video, v2 look: product-specific pieces (ChatGPT-style chat, coding-agent terminal, pricing table, real logos). Needs kit.js. */
 const GR='#19c37d',esc=s=>String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;');
-const UPA='<svg viewBox="0 0 24 24"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#0e0e0f" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+const UPA='<svg viewBox="0 0 24 24"><path d="M12 19V6M12 6l-5.5 5.5M12 6l5.5 5.5" fill="none" stroke="#ffffff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>';
 /* real logos, cropped from each company's own page header (scripts/logos.py) */
 const LOGO={anthropic:[642,180,'#faf9f5'],gemini:[336,144,'#fff'],deepmind:[492,144,'#9bc0e8'],github:[132,132,'#000'],aa:[564,156,'#fff'],arc:[216,126,'#0e0c0c'],vals:[246,132,'#fff'],wharton:[414,138,'#fff'],decrypt:[672,204,'#fff'],oaic:[324,132,'#f5f5f5'],every:[1200,384,'#000'],t3:[450,222,'#050505']};
 const LOGW=(n,h)=>h*LOGO[n][0]/LOGO[n][1];
@@ -17,12 +17,12 @@ function gchat(g,o){const el=mk(g,'gc','',`left:${o.x}px;top:${o.y}px;width:${o.
   const C={el,th,cp,sd,hd,item,
     say(text,a,b,send,p={}){T.push([text,a,b,send]);if(!p.quiet){cue('type',a,b);cue('pop',send)}const e=item('guser','',send,.28);e.textContent=p.shown||text;return C},
     sent(text,at=-9,p={}){const e=item('guser','',at,.28);e.textContent=text;if(at>0&&!p.quiet)cue('pop',at);return C},
-    think(t0,t1,p={}){const e=item('gthink','',t0,.2,p.after?undefined:t1);on(t=>{if(t<t1){const k=(t*1.1)%1;e.innerHTML=[...(p.label||'Thinking')].map((c,i,A)=>`<span style="color:rgba(236,236,236,${.42+.5*Math.max(0,1-Math.abs(i/A.length-k)*3.2)})">${c}</span>`).join('')+(p.clock?`<span style="margin-left:.8em">${p.clock(t)}</span>`:'')}else e.textContent=p.after||''});return C},
-    reply(text,at,p={}){const e=item('gai','',at,.25),Wd=text.split(' '),d=p.dur||Math.min(1.8,Wd.length*.07);on(t=>{let s=esc(Wd.slice(0,Math.ceil(Wd.length*prog(t,at+.05,at+.05+d))).join(' '))||' ';if(p.mark&&s.includes(esc(p.mark)))s=s.replace(esc(p.mark),`<b style="color:${p.col||GR}">${esc(p.mark)}</b>`);e.innerHTML=s});return C},
+    think(t0,t1,p={}){const e=item('gthink','',t0,.2,p.after?undefined:t1);on(t=>{if(t<t1){const k=(t*1.1)%1;e.innerHTML=[...(p.label||'Thinking')].map((c,i,A)=>`<span style="color:rgba(30,30,30,${.38+.55*Math.max(0,1-Math.abs(i/A.length-k)*3.2)})">${c}</span>`).join('')+(p.clock?`<span style="margin-left:.8em">${p.clock(t)}</span>`:'')}else e.textContent=p.after||''});return C},
+    reply(text,at,p={}){const e=item('gai','',at,.25),Wd=text.split(' '),d=p.dur||Math.min(1.8,Wd.length*.07);on(t=>{let s=esc(Wd.slice(0,Math.ceil(Wd.length*prog(t,at+.05,at+.05+d))).join(' '))||' ';if(p.mark&&s.includes(esc(p.mark)))s=s.replace(esc(p.mark),`<b style="color:${p.col||'#0b8f58'}">${esc(p.mark)}</b>`);e.innerHTML=s});return C},
     skel(ws,at,d,p={}){const e=item('gsk',ws.map(w=>typeof w=='string'?`<em>${w}</em>`:`<i style="width:${w}%"></i>`).join(''),at,.15,p.out),K=[...e.children];on(t=>K.forEach((k,i)=>{const a=at+d*i/K.length;k.style.display=t>=a?'block':'none';k.style.clipPath=`inset(0 ${100-100*prog(t,a,a+d/K.length)}% 0 0)`}));return C},
-    note(html,at,col='#f0796b',out){const e=item('gnote',html,at,.22,out);e.style.color=col;return C},
+    note(html,at,col='#c93b30',out){const e=item('gnote',html,at,.22,out);e.style.color=col;return C},
     model(name,at){const m=hd.querySelector('.gcm'),n0=m.textContent;on(t=>{m.textContent=t>=at?name:n0});return C}};
-  on(t=>{let s='',ty=false;for(const [text,a,b,send] of T)if(t>=a-.05&&t<send){s=typed(text,t,a,b);ty=t<b+.1}tt.textContent=s;ph.style.display=s?'none':'inline';car.style.opacity=(s||ty)?blink(t,ty):0;
+  on(t=>{th.scrollTop=th.scrollHeight;let s='',ty=false;for(const [text,a,b,send] of T)if(t>=a-.05&&t<send){s=typed(text,t,a,b);ty=t<b+.1}tt.textContent=s;ph.style.display=s?'none':'inline';car.style.opacity=(s||ty)?blink(t,ty):0;
     let pr=0;for(const [,,,send] of T)pr=Math.max(pr,Math.sin(Math.PI*prog(t,send-.12,send+.2)));sd.style.transform=`scale(${1-.16*pr})`});return C}
 /* model picker menu */
 function gmenu(g,x,y,w,items,o={}){const m=mk(g,'gmenu','',`left:${x}px;top:${y}px;width:${w}px`),R=items.map(([n,d])=>mk(m,'gmi'+(o.big?' xl':''),`<b>${n}</b><span>${d}</span><i>✓</i>`));

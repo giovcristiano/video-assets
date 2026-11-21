@@ -2,59 +2,86 @@
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Tally</title>
 <style>
+@font-face{font-family:'Bricolage Grotesque';src:url(fonts/bricolage.woff2) format('woff2');font-weight:200 800;font-stretch:75% 100%;font-display:block}
+:root{--ground:#0f231d;--band:#18342b;--band-on:#21493b;--line:#2f5246;--edge:#47705f;--ink:#f3eee2;--mute:#8fa89d;--gold:#f7d354;--gold-ink:#1d2a0f}
 *{box-sizing:border-box}
 html,body{margin:0;height:100%}
-body{background:#0e1116;color:#eef1f5;font:16px/1.4 system-ui,-apple-system,'Segoe UI',Roboto,Inter,sans-serif;-webkit-font-smoothing:antialiased}
+body{background:var(--ground);color:var(--ink);font:16px/1.4 'Bricolage Grotesque',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;font-optical-sizing:auto;-webkit-font-smoothing:antialiased}
 .wrap{max-width:1120px;margin:0 auto;padding:44px 40px;display:grid;grid-template-columns:340px 1fr;gap:44px;align-items:start}
 .side{position:sticky;top:44px}
-h1{font-size:30px;margin:0;letter-spacing:-.02em}
-.date{color:#8b93a1;margin-top:4px}
+h1{font-size:30px;margin:0;letter-spacing:-.01em;font-weight:700;display:flex;align-items:center;gap:11px}
+h1 svg{flex:none;display:block}
+.date{color:var(--mute);margin-top:4px}
 .ring{position:relative;width:220px;height:220px;margin:34px 0 22px}
-.ring svg{transform:rotate(-90deg)}
+.ring svg{display:block;overflow:visible}
 .ring .n{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center}
-.ring .n b{font-size:56px;letter-spacing:-.03em;line-height:1}
-.ring .n span{color:#8b93a1;margin-top:6px}
-.msg{color:#c7ccd6;font-size:17px;max-width:280px}
+.ring .n b{font-size:56px;letter-spacing:-.03em;line-height:1;font-weight:700;display:flex;align-items:baseline}
+.ring .n b .ct{color:var(--mute);font-weight:500}
+.ring .n b .cn{display:inline-block}
+.ring .n span.lab{color:var(--mute);margin-top:6px}
+.msg{color:#d5ddd3;font-size:17px;max-width:280px}
 .list{display:flex;flex-direction:column;gap:14px}
-.habit{display:flex;align-items:center;gap:18px;background:#161a22;border:1px solid #222834;border-radius:18px;padding:16px 18px;transition:border-color .2s,background .2s}
-.habit.done{border-color:#1f5c4f;background:#141d1f}
-.tick{flex:none;width:52px;height:52px;border-radius:50%;border:2px solid #3a4352;background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;transition:all .2s}
-.habit.done .tick{background:#34d399;border-color:#34d399}
-.tick svg{opacity:0;transition:opacity .2s}.habit.done .tick svg{opacity:1}
+.habit{position:relative;isolation:isolate;display:flex;align-items:center;gap:18px;background:var(--band);border:1px solid transparent;border-radius:43px;padding:16px 18px}
+.habit::before{content:'';position:absolute;inset:-1px;border-radius:inherit;background:var(--band-on);clip-path:circle(0px at 44px 50%);z-index:-1}
+.habit.done::before{clip-path:circle(160% at 44px 50%)}
+.tick{flex:none;width:52px;height:52px;border-radius:50%;border:2.5px solid var(--edge);background:none;cursor:pointer;display:flex;align-items:center;justify-content:center;padding:0}
+.habit.done .tick{background:var(--gold);border-color:var(--gold)}
+.tick svg{opacity:0}.habit.done .tick svg{opacity:1}
 .mid{flex:1;min-width:0}
-.name{font-size:19px;font-weight:600}
-.dots{display:flex;gap:7px;margin-top:9px}
-.dots i{width:22px;height:8px;border-radius:4px;background:#262d3a}
-.dots i.on{background:#34d399}.dots i.today{outline:1.5px solid #5b6577;outline-offset:2px}
+.name{font-size:19px;font-weight:600;color:#cfd8cd}
+.habit.done .name{color:var(--ink)}
+.dots{display:flex;gap:17px;margin-top:5px;height:12px}
+.dots i{flex:none;width:12px;height:12px;border-radius:50%;background:#365b4e}.habit.done .dots i{background:#447363}
+.dots i.on,.habit.done .dots i.on{background:var(--gold)}.dots i.today{outline:1.5px solid var(--mute);outline-offset:3px}
 .streak{text-align:right;min-width:92px}
-.streak b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.1}
-.streak span{color:#8b93a1;font-size:13px}
-.del{background:none;border:0;color:#5b6577;font-size:22px;cursor:pointer;padding:4px 6px;border-radius:8px}
-.del:hover{color:#f87171;background:#1f232c}
+.streak b{display:block;font-size:26px;letter-spacing:-.02em;line-height:1.1;font-weight:700}
+.streak span{color:var(--mute);font-size:13px}
+.del{background:none;border:0;color:#6f9282;font-size:22px;cursor:pointer;padding:4px 6px;border-radius:8px;font-family:inherit}
+.del:hover{color:#ff8a7a;background:#143027}
 form{display:flex;gap:12px;margin-top:8px}
-input{flex:1;background:#161a22;border:1px solid #222834;border-radius:14px;color:inherit;font:inherit;padding:15px 16px;outline:none}
-input:focus{border-color:#34d399}
-form button{background:#34d399;color:#06281f;border:0;border-radius:14px;font:inherit;font-weight:700;padding:0 22px;cursor:pointer}
-.empty{color:#8b93a1;padding:30px 4px}
-@keyframes rowin{from{opacity:0;transform:translateY(16px) scale(.98)}to{opacity:1;transform:none}}
-.habit.in{animation:rowin .34s cubic-bezier(.2,.8,.2,1) both}
-@keyframes pop{0%{transform:scale(.72)}55%{transform:scale(1.13)}100%{transform:scale(1)}}
-.habit.pop .tick{animation:pop .36s ease-out both}
+input{flex:1;min-width:0;background:var(--band);border:1px solid transparent;border-radius:28px;color:inherit;font:inherit;padding:15px 22px 15px 24px;outline:none}
+input::placeholder{color:#7f9a8e}
+input:focus{border-color:var(--gold)}
+form button{background:var(--gold);color:var(--gold-ink);border:0;border-radius:28px;font:inherit;font-weight:700;padding:0 22px;cursor:pointer}
+.empty{color:var(--mute);padding:30px 4px}
+/* motion: everything below answers something the person just did */
+@keyframes rowin{from{opacity:0;transform:translateY(20px) scale(.95)}to{opacity:1;transform:none}}
+.habit.in{animation:rowin .46s cubic-bezier(.25,1.35,.45,1) both}
+@keyframes flood{from{clip-path:circle(26px at 44px 50%)}to{clip-path:circle(160% at 44px 50%)}}
+.habit.pop.done::before{animation:flood .6s cubic-bezier(.3,.7,.2,1) both}
+@keyframes tpop{0%{transform:scale(.55)}55%{transform:scale(1.14)}100%{transform:scale(1)}}
+.habit.pop .tick{animation:tpop .42s ease-out both}
 @keyframes draw{from{stroke-dashoffset:24}to{stroke-dashoffset:0}}
-.habit.pop.done .tick path{stroke-dasharray:24;animation:draw .3s .08s ease-out both}
-@keyframes bump{from{transform:translateY(9px);opacity:0}to{transform:none;opacity:1}}
-.habit.pop .streak b{animation:bump .32s ease-out both}
-@keyframes dotin{from{transform:scaleX(.15);opacity:.2}to{transform:none;opacity:1}}
-.dots i.fresh{animation:dotin .4s ease-out both}
-.film input{caret-color:transparent}.film input.focus{border-color:#34d399}html.film{overflow:hidden}
+.habit.pop.done .tick path{stroke-dasharray:24;animation:draw .3s .12s ease-out both}
+@keyframes roll{from{transform:translateY(16px);opacity:0}60%{transform:translateY(-3px);opacity:1}to{transform:none;opacity:1}}
+.habit.pop .streak b{animation:roll .44s .1s ease-out both}
+@keyframes dotin{from{transform:scale(0)}60%{transform:scale(1.5)}to{transform:scale(1)}}
+.dots i.fresh{animation:dotin .46s .16s ease-out both}
+.cn.roll{animation:roll .44s .16s ease-out both}
+@keyframes breathe{0%,100%{border-color:var(--edge)}50%{border-color:#7fb39b}}
+.habit:not(.done):not(.pop) .tick{animation:breathe 3.2s ease-in-out infinite;animation-delay:calc(var(--i,0)*.3s)}
+@keyframes cheer{0%{transform:scale(1)}35%{transform:scale(1.07)}100%{transform:scale(1)}}
+.ring.cheer svg,.ring.cheer .n{animation:cheer .7s .3s ease-out both}
+#burst{opacity:0;transform-box:view-box;transform-origin:110px 110px}
+@keyframes burst{0%{opacity:0;transform:scale(.84)}25%{opacity:1}100%{opacity:0;transform:scale(1.13)}}
+.ring.cheer #burst{animation:burst .9s .38s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+.intro .side>*,.intro .list>*,.intro form{animation:rise .5s cubic-bezier(.2,.8,.2,1) both}
+.intro .side>*:nth-child(2){animation-delay:.07s}.intro .side>*:nth-child(3){animation-delay:.14s}
+.intro .list>*:nth-child(1){animation-delay:.12s}.intro .list>*:nth-child(2){animation-delay:.19s}.intro .list>*:nth-child(3){animation-delay:.26s}.intro .list>*:nth-child(4){animation-delay:.33s}.intro .list>*:nth-child(5){animation-delay:.4s}.intro .list>*:nth-child(n+6){animation-delay:.47s}
+.intro form{animation-delay:.5s}
+.film input{caret-color:transparent}.film input.focus{border-color:var(--gold)}html.film{overflow:hidden}
 .v1 .ring,.v1 .msg,.v1 .dots,.v1 .del{display:none}.v1 .wrap{grid-template-columns:1fr;max-width:760px;gap:26px}.v1 .side{position:static}
-@media (max-width:760px){.wrap{grid-template-columns:1fr;gap:20px;padding:26px 18px}.side{position:static;display:grid;grid-template-columns:1fr auto;align-items:center}.ring{width:120px;height:120px;margin:0;grid-row:1/3;grid-column:2}.ring svg{width:120px;height:120px}.ring .n b{font-size:30px}.ring .n span{font-size:11px;margin-top:2px}.msg{font-size:15px}.streak{min-width:64px}.streak b{font-size:22px}.dots i{width:16px}}
+@media (max-width:760px){.wrap{grid-template-columns:minmax(0,1fr);gap:20px;padding:26px 18px}.habit{gap:14px;padding:16px}.name{font-stretch:84%}input{font-stretch:86%;padding:15px 16px 15px 20px}.habit::before{clip-path:circle(0px at 42px 50%)}.side{position:static;display:grid;grid-template-columns:1fr auto;align-items:center}.ring{width:120px;height:120px;margin:0;grid-row:1/3;grid-column:2}.ring svg{width:120px;height:120px}.ring .n b{font-size:30px}.ring .n span.lab{font-size:11px;margin-top:2px}.msg{font-size:15px}.streak{min-width:64px}.streak b{font-size:22px}.dots{gap:10px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style></head><body>
 <div class="wrap">
   <div class="side">
-    <div><h1>Tally</h1><div class="date" id="date"></div></div>
-    <div class="ring"><svg width="220" height="220" viewBox="0 0 220 220"><circle cx="110" cy="110" r="96" fill="none" stroke="#1c212b" stroke-width="16"/><circle id="arc" cx="110" cy="110" r="96" fill="none" stroke="#34d399" stroke-width="16" stroke-linecap="round" stroke-dasharray="603.2" stroke-dashoffset="603.2" style="transition:stroke-dashoffset .5s"/></svg>
-      <div class="n"><b id="count"></b><span>done today</span></div></div>
+    <div><h1><svg width="30" height="26" viewBox="0 0 30 26" fill="none" stroke="#f7d354" stroke-width="3.2" stroke-linecap="round" aria-hidden="true"><path d="M5 4v18M11.5 4v18M18 4v18M24.5 4v18M2 19.5L28 6.5"/></svg>Tally</h1><div class="date" id="date"></div></div>
+    <div class="ring" id="ring"><svg width="220" height="220" viewBox="0 0 220 220"><defs><mask id="segs" maskUnits="userSpaceOnUse" x="0" y="0" width="220" height="220"><circle id="segm" cx="110" cy="110" r="94" fill="none" stroke="#fff" stroke-width="22" transform="rotate(-90 110 110)"/></mask></defs>
+      <g mask="url(#segs)"><circle cx="110" cy="110" r="94" fill="none" stroke="#1b3a30" stroke-width="20"/><circle id="arc" cx="110" cy="110" r="94" fill="none" stroke="#f7d354" stroke-width="20" stroke-dasharray="590.62" stroke-dashoffset="590.62" transform="rotate(-90 110 110)" style="transition:stroke-dashoffset .6s cubic-bezier(.3,.7,.2,1) .12s"/></g>
+      <g id="burst" stroke="#f7d354" stroke-width="4" stroke-linecap="round"></g></svg>
+      <div class="n"><b id="count"></b><span class="lab">done today</span></div></div>
     <div class="msg" id="msg"></div>
   </div>
   <div>
@@ -85,14 +112,18 @@ function streak(h) {                       // days in a row, ending today (or ye
 function render() {
   const today = daysAgo(0), doneToday = habits.filter(h => h.done[today]).length;
   document.getElementById('date').textContent = new Date().toLocaleDateString(undefined, { weekday: 'long', day: 'numeric', month: 'long' });
-  document.getElementById('count').textContent = doneToday + ' / ' + habits.length;
-  document.getElementById('arc').style.strokeDashoffset = 603.2 * (1 - (habits.length ? doneToday / habits.length : 0));
+  document.documentElement.classList.remove('intro');
+  const C = 590.62, N = habits.length, gap = N > 1 ? 10 : 0, segm = document.getElementById('segm');   // the ring is cut into one piece per habit
+  segm.setAttribute('stroke-dasharray', N ? (C / N - gap) + ' ' + gap : C + ' 0'); segm.setAttribute('stroke-dashoffset', -gap / 2);
+  document.getElementById('count').innerHTML = '<span class="cn' + (fx.tick ? ' roll' : '') + '">' + doneToday + '</span><span class="ct">/' + N + '</span>';
+  document.getElementById('arc').style.strokeDashoffset = C * (1 - (N ? doneToday / N : 0));
+  document.getElementById('ring').className = 'ring' + (fx.tick && N && doneToday === N && fx.tick.done[today] ? ' cheer' : '');
   document.getElementById('msg').textContent = !habits.length ? 'Add your first habit to get started.' : doneToday === habits.length ? 'All done. See you tomorrow.' : (habits.length - doneToday) + ' to go today.';
   const list = document.getElementById('list'); list.innerHTML = habits.length ? '' : '<div class="empty">No habits yet.</div>';
-  habits.forEach(h => {
-    const s = streak(h), row = document.createElement('div'); row.className = 'habit' + (h.done[today] ? ' done' : '') + (fx.add === h ? ' in' : '') + (fx.tick === h ? ' pop' : '');
+  habits.forEach((h, idx) => {
+    const s = streak(h), row = document.createElement('div'); row.style.setProperty('--i', idx); row.className = 'habit' + (h.done[today] ? ' done' : '') + (fx.add === h ? ' in' : '') + (fx.tick === h ? ' pop' : '');
     let dots = ''; for (let i = 6; i >= 0; i--) dots += '<i class="' + (h.done[daysAgo(i)] ? 'on' : '') + (i === 0 ? ' today' : '') + (fx.tick === h && fx.day === daysAgo(i) && h.done[daysAgo(i)] ? ' fresh' : '') + '"></i>';
-    row.innerHTML = '<button class="tick" aria-label="Mark done"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#06281f" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>' +
+    row.innerHTML = '<button class="tick" aria-label="Mark done"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#1d2a0f" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></button>' +
       '<div class="mid"><div class="name"></div><div class="dots">' + dots + '</div></div>' +
       '<div class="streak"><b>' + s + '</b><span>day streak</span></div><button class="del" aria-label="Delete">×</button>';
     row.querySelector('.name').textContent = h.name;
@@ -106,5 +137,7 @@ document.getElementById('add').onsubmit = e => {
   e.preventDefault(); const el = document.getElementById('new'), name = el.value.trim(); if (!name) return;
   const h = { id: ++seq, name, done: {} }; habits.push(h); el.value = ''; fx = { add: h }; save(); render();
 };
+{ let b = ''; for (let i = 0; i < 14; i++) { const a = i * Math.PI / 7, c = Math.cos(a), d = Math.sin(a), r0 = i % 2 ? 116 : 114, r1 = i % 2 ? 122 : 127; b += '<path d="M' + (110 + c * r0).toFixed(1) + ' ' + (110 + d * r0).toFixed(1) + 'L' + (110 + c * r1).toFixed(1) + ' ' + (110 + d * r1).toFixed(1) + '"/>'; } document.getElementById('burst').innerHTML = b; }
 render();
+if (!Q.get('film')) document.documentElement.classList.add('intro');   // the page settles in once, when it opens
 </script></body></html>

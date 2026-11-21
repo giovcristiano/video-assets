@@ -41,7 +41,7 @@ seq('F',s(42).a-.3,{src:'chat: illustration  ·  right: the real app after messa
   const pl=mk(g,'kcap',SV(IC.phone,30,CL,2)+'phone width',`left:${W.px+W.pw/2+260}px;top:${W.y+400}px;font-size:28px`);enter(pl,pn+1.0,{dy:12})});
 /* two lists */
 seq('I',DUR,{src:'left: the real app after message 1, running live'},g=>{push(.02);
-  const L=liveApp(g,{x:100,y:250,w:800,h:580,vw:780,v:1});L.wrap.style.boxShadow='0 0 0 5px #2a2f3a,0 40px 110px rgba(0,0,0,.6)';L.seed([['Walk 20 minutes',1],['Read 10 pages',0],['Become a morning person, somehow',0]]).hl('.habit:last-child',w(45,'ridiculous')-.3,undefined,{pad:5});enter(L.wrap,s(42).a-.2);
+  const L=liveApp(g,{x:100,y:250,w:800,h:580,vw:780,v:1});L.wrap.style.boxShadow='0 0 0 10px #fbfaf8,0 0 0 11.5px #d9d6cc,0 50px 120px rgba(0,0,0,.6)';L.seed([['Walk 20 minutes',1],['Read 10 pages',0],['Become a morning person, somehow',0]]).hl('.habit:last-child',w(45,'ridiculous')-.3,undefined,{pad:5});enter(L.wrap,s(42).a-.2);
   const mkL=(x,title,at)=>{const k=mk(g,'card','',`left:${x}px;top:230px;width:400px;height:600px`);mk(k,'who',title,'left:38px;top:34px;font-size:40px');enter(k,at,{f:x>1200?1:0});return k};
   const Wr=mkL(960,'What’s wrong',w(43,'wrong')-.3),Ms=mkL(1400,'What’s missing',w(43,'missing')-.3);
   [0,1].forEach(i=>mk(Wr,'','',`position:absolute;left:38px;right:38px;top:${128+i*96}px;height:72px;border-radius:16px;border:2.5px dashed #47453f`));
