@@ -9,6 +9,8 @@ mixlib.MUS = '/home/claude/rockstar/music/'          # the film's own score inst
 st = lambda s, cue=None, off=0.: SC[s]['start'] + (SC[s]['cues'][cue] if cue else 0) + off
 en = lambda s: SC[s]['start'] + SC[s]['dur']
 COLD, CH1 = 'rs_cold', 'rs_ch1'
+if os.environ.get('H1_NOMUSIC'):                      # a voice-and-sounds-only mix while the score is still on its way
+    bed_auto = chord = part_end = lambda *a, **k: None
 for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .5, .5)       # room tone, so nothing is ever digital silence
 
 # ---- cold open: one bed under the record; cut dead before "Four years earlier"; back for the hack; cut dead before the name

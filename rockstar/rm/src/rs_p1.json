@@ -465,7 +465,7 @@
        "phone",
        -0.25
       ],
-      "credit": "ubahnverleih \u00b7 CC0",
+      "credit": "Amazon Fire TV Stick \u00b7 ubahnverleih \u00b7 CC0",
       "label": "Amazon Fire TV Stick",
       "labAt": [
        "phone",
@@ -740,12 +740,12 @@
      },
      {
       "k": "zphoto",
-      "src": "dundee_law",
+      "src": "dundee_va1",
       "at": [
        "sc",
        -0.35
       ],
-      "credit": "Dundee \u00b7 Laerol \u00b7 CC BY-SA 4.0",
+      "credit": "Dundee \u00b7 Richard Szwejkowski \u00b7 CC BY-SA 2.0",
       "out": [
        "cars",
        -0.45
@@ -822,10 +822,10 @@
     "n": 1,
     "title": "Dundee",
     "q": "How does a game about [[lemmings]] turn into a game about [[stealing cars]]?",
-    "photo": "dundee_bridge",
+    "photo": "dundee_va3",
     "pos": "50% 50%",
     "b": 0.6,
-    "cap": "Dundee and the Tay Road Bridge \u00b7 Lucas Kendall \u00b7 CC BY-SA 4.0"
+    "cap": "The V&A Dundee and the Tay Road Bridge, 2019 \u00b7 Richard Szwejkowski \u00b7 CC BY-SA 2.0"
    },
    "start": 65.146,
    "dur": 9.0,
@@ -902,22 +902,12 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "dundee_law",
-      "at": 0,
-      "credit": "Laerol \u00b7 CC BY-SA 4.0",
-      "label": "Dundee",
-      "sub": "the city today",
-      "labAt": 0.3,
-      "zoom": [
-       1.08,
-       1.0
-      ],
-      "pos": "50% 60%",
-      "out": [
+      "k": "zveil",
+      "at": [
        "dj",
-       -0.45
-      ]
+       -0.75
+      ],
+      "o": 0.95
      },
      {
       "k": "zwho",
@@ -925,22 +915,54 @@
       "role": "electronics engineer, Timex factory, Dundee",
       "at": [
        "dj",
-       -0.35
+       -0.45
+      ],
+      "nameAt": [
+       "dj",
+       -0.2
       ],
       "roleAt": [
-       "tx",
-       -0.4
+       "el",
+       -0.3
       ],
       "photo": null
      }
     ],
-    "seed": 14
+    "seed": 14,
+    "map": {
+     "keys": [
+      [
+       0,
+       975,
+       340,
+       2.4
+      ],
+      [
+       [
+        "dj",
+        -0.3
+       ],
+       880,
+       410,
+       3.0
+      ]
+     ],
+     "pins": [
+      {
+       "p": "dundee",
+       "at": -3,
+       "label": "Dundee",
+       "quiet": true
+      }
+     ]
+    }
    },
    "start": 77.293,
    "dur": 6.87,
    "cues": {
     "s80": 0.22,
     "dj": 2.22,
+    "el": 3.89,
     "tx": 5.38,
     "L_p1_02": 0.0,
     "E_p1_02": 6.47
@@ -951,12 +973,8 @@
    ],
    "snd": [
     [
-     "paper",
-     77.293
-    ],
-    [
      "ui",
-     79.163
+     79.063
     ]
    ]
   },
@@ -970,10 +988,10 @@
       "cur": "\u00a3",
       "to": 3000,
       "at": [
-       "k",
-       -0.45
+       "money",
+       -0.1
       ],
-      "dur": 1.0,
+      "dur": 1.35,
       "deltas": 3,
       "s": 230,
       "cap": "voluntary redundancy, about",
@@ -1001,12 +1019,12 @@
    "snd": [
     [
      "roll",
-     87.483,
-     88.483
+     86.633,
+     87.983
     ],
     [
      "land",
-     88.483
+     87.983
     ]
    ]
   },
@@ -1019,7 +1037,7 @@
       "k": "zphoto",
       "src": "amiga1000",
       "at": 0,
-      "credit": "Rama & Mus\u00e9e Bolo \u00b7 CC BY-SA 2.0 fr",
+      "credit": "Commodore Amiga 1000 \u00b7 Rama & Mus\u00e9e Bolo \u00b7 CC BY-SA 2.0 fr",
       "label": "Commodore Amiga 1000",
       "labAt": [
        "am",
@@ -1126,8 +1144,8 @@
      {
       "k": "zwho",
       "photo": "lemmings_dundee",
-      "pw": 420,
-      "ph": 560,
+      "pw": 480,
+      "ph": 640,
       "pos": "50% 50%",
       "name": "Lemmings",
       "role": "DMA Design, February 1991",
@@ -1219,8 +1237,8 @@
       "hl": [],
       "cap": "Game Developer, 21 December 2006",
       "out": [
-       "est",
-       -0.3
+       "n",
+       -0.55
       ]
      },
      {
@@ -1230,7 +1248,7 @@
       "unit": "M",
       "at": [
        "n",
-       -0.25
+       -0.3
       ],
       "dur": 1.0,
       "s": 300,
@@ -1263,12 +1281,12 @@
     ],
     [
      "roll",
-     112.383,
-     113.383
+     112.333,
+     113.333
     ],
     [
      "land",
-     113.383
+     113.333
     ]
    ]
   },
@@ -1277,6 +1295,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zphoto",
+      "src": "gta1_busted",
+      "at": 0,
+      "credit": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "b": 0.9,
+      "vig": 0.5
+     },
      {
       "k": "zwords",
       "top": "the working title",
@@ -1291,7 +1321,8 @@
        -0.1
       ],
       "s": 124,
-      "wt": 600
+      "wt": 600,
+      "veil": 0.74
      }
     ],
     "seed": 21
@@ -1311,6 +1342,10 @@
    ],
    "snd": [
     [
+     "paper",
+     114.443
+    ],
+    [
      "type",
      119.143,
      0.9,
@@ -1327,7 +1362,7 @@
       "k": "zphoto",
       "src": "dundee_bridge",
       "at": 0,
-      "credit": "Lucas Kendall \u00b7 CC BY-SA 4.0",
+      "credit": "The Tay Road Bridge, Dundee, 2026 \u00b7 Lucas Kendall \u00b7 CC BY-SA 4.0",
       "label": "Dundee",
       "sub": "the Tay Road Bridge, 2026",
       "labAt": [
@@ -1425,6 +1460,18 @@
    "props": {
     "els": [
      {
+      "k": "zphoto",
+      "src": "gta1_chase",
+      "at": 0,
+      "credit": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "b": 0.9,
+      "vig": 0.5
+     },
+     {
       "k": "zwords",
       "text": "Grand Theft Auto",
       "type": 0.9,
@@ -1437,7 +1484,8 @@
        -0.05
       ],
       "s": 136,
-      "wt": 600
+      "wt": 600,
+      "veil": 0.74
      }
     ],
     "seed": 24
@@ -1454,6 +1502,10 @@
     "p1_14"
    ],
    "snd": [
+    [
+     "paper",
+     138.543
+    ],
     [
      "type",
      140.363,
@@ -1555,69 +1607,114 @@
    "props": {
     "els": [
      {
-      "k": "zwho",
-      "name": "Sam Houser",
-      "role": "producer, BMG Interactive, London",
+      "k": "zveil",
+      "at": [
+       "sam",
+       -0.8
+      ],
+      "o": 0.92
+     },
+     {
+      "k": "zpair",
       "at": [
        "sam",
        -0.45
       ],
-      "photo": null
-     }
-    ],
-    "seed": 26
-   },
-   "start": 147.463,
-   "dur": 4.91,
-   "cues": {
-    "sam": 3.42,
-    "L_p1_16": -0.0,
-    "E_p1_16": 4.46
-   },
-   "enter": "cut",
-   "lines": [
-    "p1_16"
-   ],
-   "snd": [
-    [
-     "ui",
-     150.433
-    ]
-   ]
-  },
-  {
-   "name": "pub",
-   "comp": "t",
-   "props": {
-    "els": [
-     {
-      "k": "zwho",
-      "name": "Max Clifford",
-      "role": "publicist, hired by BMG for the launch",
-      "at": [
-       "pub",
-       -0.45
+      "size": 300,
+      "items": [
+       {
+        "name": "Sam Houser",
+        "role": "producer, BMG Interactive, London",
+        "at": [
+         "sam",
+         -0.45
+        ],
+        "photo": null
+       },
+       {
+        "name": "Max Clifford",
+        "role": "publicist, hired by BMG for the launch",
+        "at": [
+         "hired",
+         -0.2
+        ]
+       }
       ]
      }
     ],
-    "seed": 27
+    "seed": 26,
+    "map": {
+     "keys": [
+      [
+       0,
+       1060,
+       600,
+       0.82
+      ],
+      [
+       [
+        "sam",
+        -0.6
+       ],
+       1169,
+       690,
+       1.45
+      ]
+     ],
+     "pins": [
+      {
+       "p": "dundee",
+       "at": -3,
+       "label": "DMA Design",
+       "side": "left",
+       "quiet": true
+      },
+      {
+       "p": "london",
+       "at": -3,
+       "label": "BMG Interactive",
+       "sub": "London",
+       "labAt": -3,
+       "quiet": true
+      }
+     ],
+     "routes": [
+      {
+       "a": "london",
+       "b": "dundee",
+       "at": -3,
+       "d": 0.01,
+       "bend": -0.12,
+       "quiet": true
+      }
+     ]
+    },
+    "flat": true
    },
-   "start": 152.373,
-   "dur": 4.61,
+   "start": 147.463,
+   "dur": 9.52,
    "cues": {
-    "hired": 1.62,
-    "pub": 3.31,
-    "L_p1_17": -0.0,
-    "E_p1_17": 4.26
+    "sam": 3.42,
+    "hired": 6.53,
+    "pub": 8.22,
+    "L_p1_16": -0.0,
+    "E_p1_16": 4.46,
+    "L_p1_17": 4.91,
+    "E_p1_17": 9.17
    },
    "enter": "cut",
    "lines": [
+    "p1_16",
     "p1_17"
    ],
    "snd": [
     [
-     "ui",
-     155.233
+     "pop",
+     150.433
+    ],
+    [
+     "pop",
+     153.793
     ]
    ]
   },
@@ -1653,7 +1750,7 @@
       ]
      }
     ],
-    "seed": 28,
+    "seed": 27,
     "flat": true
    },
    "start": 156.983,

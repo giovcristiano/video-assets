@@ -40,7 +40,7 @@ def auto_snd(els, mp=None):
         elif k == 'chase': o += [('whoosh1', _ref(at))] + ([('thud', _ref(e['hitAt']))] if e.get('hitAt') is not None else []) + ([('whoosh1', _ref(e['flipAt']))] if e.get('flipAt') is not None else [])
         elif k == 'rlogo': o.append(('swell', _shift(at, -.3)))
     if mp:
-        o += [('ui', _ref(p['at'])) for p in mp.get('pins', [])] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', [])]
+        o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if not p.get('quiet')] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not r.get('quiet')]   # quiet: already on screen from the scene before
     return o
 def B(name, vo, els=(), cues=None, map=None, cam=None, flat=None, snd=(), bg=None, **kw):
     global _seed; _seed += 1; props = {'els': list(els), 'seed': _seed}
