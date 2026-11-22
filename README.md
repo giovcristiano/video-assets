@@ -11,11 +11,13 @@ To download: click a link below while logged in to GitHub, or open the file on t
 | 3 | Every Startup That Got Caught Faking It | 29:16 | [Every-Startup-That-Got-Caught-Faking-It_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Startup-That-Got-Caught-Faking-It_1440p.mp4) |
 | 4 | Every Company That Got Caught Making It Impossible to Cancel | 13:09 | [Every-Company-That-Got-Caught-Making-It-Impossible-to-Cancel_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Company-That-Got-Caught-Making-It-Impossible-to-Cancel_1440p_v2.mp4) |
 | 5 | Every Gaming Company That Got Caught Ripping Off Gamers | 13:32 | [Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p.mp4) |
+| 6 | Every Car Company That Got Caught Cheating | 13:12 | [Every-Car-Company-That-Got-Caught-Cheating_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Car-Company-That-Got-Caught-Cheating_1440p.mp4) |
 
 Titles, descriptions, chapters, tags, thumbnails and captions for each video are in the BrandBusters upload kit.
 
 ## Changes
 
+- 23 Nov 2026: video 6 added, 15 chapters (Toyota, Mercedes-Benz, Tesla, BMW, GM, Ford, Nissan, Honda, Hyundai, Takata, Jeep, Harley-Davidson, Mitsubishi, Daihatsu, Hino).
 - 22 Nov 2026: video 5 added, 16 chapters (Epic, Sony, Valve, Nvidia, Niantic, Apple, HoYoverse, CD Projekt, Warner Bros, Nexon, Playrix, AMD, Razer, Machinima).
 - 22 Nov 2026: video 4 added as v2, 14 chapters. Cleo AI and Cerebral were cut (no findable logo for either, and both are small companies). The eDreams chapter card now shows the real eDreams logo. The narration of the 14 remaining chapters is unchanged from v1; the music bed was remixed to the new length.
 - 22 Nov 2026: videos 1 to 3 added, the same 1440p files that were sent in chat on 20 Nov.
