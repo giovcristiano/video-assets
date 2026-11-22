@@ -25,6 +25,12 @@ The joined file's sha256 is 7939b88fa2dcb755014a7ec2e054ee528f4404abc727c63d360e
 
 ## Video 4: "You Might Be Living in a Simulation (No, Seriously)" (upload first)
 
+**Download** (sign in to GitHub first; the repo is private, so signed-out visitors get a 404 page). Open the link, then press the download button at the top right of the file:
+
+- [You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video4/You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4) (upload this one)
+- [You_Might_Be_Living_in_a_Simulation_No_Seriously_1080p.mp4](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video4/You_Might_Be_Living_in_a_Simulation_No_Seriously_1080p.mp4)
+- [You_Might_Be_Living_in_a_Simulation.srt](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video4/You_Might_Be_Living_in_a_Simulation.srt)
+
 In `video4/`:
 
 - `You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4`: **the file to upload.** 2560x1440, 30 fps, 19:54, H.264 CRF 10, AAC 384k, -14.4 LUFS, 1,378,883,918 bytes (under GitHub's 2 GB limit, so it's one file with nothing to join). sha256 38c2f590363a059465dd83f1c43ac13501b0097ce035b4c0b4828aa23e8cdd3b.
