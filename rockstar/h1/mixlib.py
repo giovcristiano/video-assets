@@ -106,7 +106,8 @@ if os.environ.get('H1_VOICE'):                                   # another narra
 
 # ------------------------------------------------------------------ music
 music = np.zeros((N, 2))
-MUSIC_TRIM = float(os.environ.get('MUSIC_TRIM', '-2.0'))   # 20 Nov, Gio: "turn the music volume slightly lower". Every bed and every card chord comes down by this much.
+MUSIC_TRIM = float(os.environ.get('MUSIC_TRIM', '1.0'))    # 20 Nov, Gio: "turn the music volume slightly lower" (-2, Nvidia). 22 Nov, Rockstar: at -2 these darker
+                                                            # ElevenLabs beds sat about 19 dB under the voice, Nvidia's (approved) 15.5: +3 dB puts the film at that balance.
 def bed(name, t0, t1, off, g, auto, duck_db=-11., fin=.4, fout=.4, lowp=None):
     """track `name`: absolute [t0,t1] plays track time [t0+off, t1+off]; `auto` = [(abs_t, dB)] breakpoints on top of gain g"""
     y = load(MUS + name + '.mp3', offset=t0 + off, duration=t1 - t0).copy()
@@ -198,7 +199,8 @@ def master(silences=(), fade_out=None):
     vo_st = np.stack([vo, vo], 1); t = np.arange(int(1.6 * SR)) / SR
     irr = np.stack([lp(rng.normal(0, 1, len(t)), 3500) * np.exp(-t * 6.9 / 1.3) for _ in range(2)], 1) / 60   # 22 Nov: 5000 -> 3500 Hz, wet .5 -> .4: no hissy tails
     wet = np.stack([fftconvolve(sfx[:, c_], irr[:, c_])[:N] for c_ in range(2)], 1); sfx_m = sfx + wet * .4
-    mix = hp(vo_st + music + sfx_m, 28)
+    mus = music
+    mix = hp(vo_st + mus + sfx_m, 28)
     for a, b in silences:
         a_, b_ = int(a * SR), int(b * SR)
         if b_ > a_: mix[a_:b_] *= np.linspace(1, 0, b_ - a_)[:, None] ** 4
@@ -206,5 +208,5 @@ def master(silences=(), fade_out=None):
     pk = np.abs(mix).max(); mix = np.tanh(mix * 1.15) / np.tanh(1.15) * .97 if pk > .97 else mix
     sf.write(OUT, mix, SR, subtype='PCM_16')
     if not os.environ.get('H1_NOSTEMS'):     # the full film skips the stems (disk)
-        for nm, x in (('vo', vo_st), ('music', music), ('sfx', sfx_m)): sf.write(OUT.replace('.wav', f'_{nm}.wav'), np.clip(x, -1, 1), SR, subtype='PCM_16')
+        for nm, x in (('vo', vo_st), ('music', mus), ('sfx', sfx_m)): sf.write(OUT.replace('.wav', f'_{nm}.wav'), np.clip(x, -1, 1), SR, subtype='PCM_16')
     print('wrote', OUT, 'len', round(N / SR, 1), 's peak', round(float(pk), 2), 'sfx events', len(LOG))

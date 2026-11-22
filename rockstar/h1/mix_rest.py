@@ -65,12 +65,13 @@ elif PART == 5:   # Hot Coffee
     run('rs_D', st('mod') + .2, st('ao', 'adults') - .2, 0)                                                                  # "Adults Only" lands in silence
     run('rs_A', st('shelves') + .2, endl('cost') + .3, 0, level=-26.5)                                                       # chapter 2's outrage bed comes back for the bill
     run('rs_D', st('thompson') - .2, endl('disbar') + .3, 68, level=-26.5)
-    run('rs_cold', st('censors') - .2, endl('mh18') + .3, 2, level=-26.5)                                                    # no passage repeats inside the chapter
+    run('rs_F', st('censors') - .2, endl('mh18') + .3, 30, level=-27)                                                       # 22 Nov: was rs_cold (sub-bass, inaudible on a phone); rs_F's middle is steady and carries
     close('rs_D', 100.0)
 elif PART == 6:   # The Takeover
     sil.append(card_rs('part6', 'rs_G', 15.0))
     run('rs_G', st('brant') + .2, st('someone') - .1, 0)                                                                     # "someone tried to buy the whole company", alone
     run('rs_G', st('ea') - .1, st('gaveup', 'sep') - .2, 42, swell=[(st('day1iv', 'd1'), 1.5), (st('wk1iv', 'w1'), 2)])
+    run('rs_G', st('gaveup', 'stat') - .2, endl('stayed') + .6, 90.3, level=-26.5)                                            # 22 Nov: back after "EA gave up" (was 12.6 s with no music)
     close('rs_G', 100.0)
 elif PART == 7:   # A Billion Dollars
     sil.append(card_rs('part7', 'rs_H', 15.0))
@@ -79,17 +80,21 @@ elif PART == 7:   # A Billion Dollars
     close('rs_E', 5.0)
 elif PART == 8:   # 100-Hour Weeks
     sil.append(card_rs('part8', 'rs_E', 15.0))
-    run('rs_E', st('vulture') + .2, st('onlysam') - .1, 0, level=-26.5, swell=[(st('stats', 'own'), 1.5), (st('sued', 'n'), 1.5)])   # one bed; "only Sam was left", alone
-    close('rs_I', 3.0)
+    run('rs_E', st('vulture') + .2, st('benzies') - .1, 0, level=-26.5, swell=[(st('stats', 'own'), 1.5)])
+    run('rs_G', st('benzies') + .2, st('onlysam') - .1, 0, level=-26.5, swell=[(st('sued', 'n'), 1.5)])                     # 22 Nov: the lawsuit gets the takeover bed (rs_E ran out at 1:58: 35 s had no music); "only Sam was left", alone
+    close('rs_G', 33.0)
 elif PART == 9:   # Room M15
-    sil.append(card_rs('part9', 'rs_I', 12.0))
-    run('rs_I', st('lapsus') + .2, st('arrest') - .1, 0, swell=[(st('posted', 'n'), 1.5)])                                   # police waiting outside M15: silence, then busted
-    run('rs_cold', st('spoil') - .1, endl('hospital') + .3, 30, level=-27)
-    close('rs_I', 96.0)
+    # 22 Nov: rs_I is sub-bass like rs_cold (4% of it in the band a phone or laptop plays): the hack chapter gets the thriller bed
+    # instead, the same one that tells the hack in the cold open
+    sil.append(card_rs('part9', 'rs_D', 33.25))
+    run('rs_D', st('lapsus') + .2, st('arrest') - .1, 0, swell=[(st('posted', 'n'), 1.5)])                                   # police waiting outside M15: silence, then busted
+    run('rs_E', st('spoil') - .1, endl('hospital') + .3, 70, level=-30)                                                     # 22 Nov: was rs_cold (sub-bass, inaudible on a phone); this passage is loud, so -30
+    close('rs_D', 93.25)
 elif PART == 10:  # Slipping
     sil.append(card_rs('part10', 'rs_J', 15.0))
     run('rs_J', st('set') + .2, endl('trailer2') + .6, 0, swell=[(st('views', 'n'), 2), (st('trailer2', 'n'), 2)])
-    run('rs_J', st('slip2') - .1, st('yearlater') - .1, 61, level=-26.5)                                                     # "A year later, the game came out.", alone
+    run('rs_J', st('slip2') - .1, st('protest'), 61, level=-26.5)
+    run('rs_C', st('protest') + .1, st('yearlater') - .1, 16, level=-26.5)                                                   # 22 Nov: rs_J ran out at 1:59 (15 s had no music); "A year later, the game came out.", alone
     close('rs_F', 5.0)
 elif PART == 11:  # Day One
     sil.append(card_rs('part11', 'rs_F', 10.0))
