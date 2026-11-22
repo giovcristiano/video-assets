@@ -350,7 +350,11 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - **CRF 10**, preset medium, `-profile:v high -bf 2 -g 15 -flags +cgop`.
 - Colour conversion: `scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709`, with the output tagged bt709.
 - AAC 384 kbps at 48 kHz, `-movflags +faststart`.
-- It renders at about 4.7 fps per worker and averages about 13 Mbps, so a 31-minute video is about 3 GB.
+- It renders at about 4.2–4.9 fps per worker when nothing else runs. On video 4 (22 Nov 2026) it fell to 3.2 fps while the audio synth ran beside it, so build the audio before or after the render, never during it. A 20-minute video took about 80 minutes on 2 workers.
+- Bitrate depends on how busy the scenes are: video 1 averaged about 13 Mbps (31 min ≈ 2.5 GB, split in two for GitHub). Video 4 averaged 9.2 Mbps (19:54 = 1.38 GB, one file).
+- **Disk.** Free space must be at least 3× the master's size: the chunks, the joined video and the muxed file. Git LFS keeps another copy on commit. Check `df` first. Old audio intermediates (`music*.npy`, `mix*.wav`, 0.4–0.7 GB each) and finished chunk folders are safe to delete once their video is final.
+- **The 1080p copy comes from the master,** not from a second render: `finalize_master_sim.sh` scales it to 1920×1080 (lanczos, CRF 19 veryfast) in about 11 minutes. Video 4's came out at 103 MB.
+- **Fixing a scene after the render:** change it, delete only the chunk files that the scene's time range touches, and render those indexes again. Then re-run the finalize script.
 
 **Gio's rule:** never compress the master to make it smaller. If it is too big to send in the chat, it goes to GitHub (section 9, "Where big files go").
 
@@ -366,6 +370,9 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 6. **Cues.** Is the `MISS` cue set empty?
 7. **Audio.** Does the duration match the narration? Is the voice about 13 dB over the bed? Is the mix at −14 LUFS? Are the bells inaudible unless you listen for them?
 8. **Files.** ffprobe the output: frame count, duration, colour tags.
+9. **Empty and text-only openings.** Run `empty_check_*.py`, then a text-hidden pass that no-ops `label`, `gold` and `serif` before measuring the first 6 s of each scene (`notext_check_sim.py`). On video 4 five scenes opened on just a year or a name for up to 6 s; the fix is to draw the scene's main object from about 0.3 s.
+10. **Sync.** Cross-correlate each chapter's voice take with the final mix at the timeline's position. Video 4 measured 0 ms off in all 15 chapters.
+11. **Names.** Check the aligned length of every IPA'd name. 0.3–1.2 s is normal; several seconds means the voice spelled the IPA out.
 
 ---
 

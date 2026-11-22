@@ -61,7 +61,7 @@ SC.s1_1 = (c, t, D) => {
 SC.s1_2 = (c, t, D) => {
   const tpl = w('plato', 0, .2), tcv = w('cave', 0, 3), tsh = w('shadows', 0, 4.2), t16 = w('1641', 0, 8), tdm = w('demon', 0, 11.5), tsk = w('sky', 0, 14), tco = w('colours', 0, 15), tbo = w('body', 0, 16.5), tno = w('none', 0, 17.3), tte = w('tell', 0, 20);
   const A = 1 - ap(t, t16 - .5, 1.1), B = ap(t, t16 - .3, 1.1);
-  if (A > 0) { const q = ap(t, tcv - 1.4, 1.6); gl(c, bez([240, 880], [300, 160], [1500, 120], [1700, 880], 60), q, DIM, 1.6, .7 * A);
+  if (A > 0) { const q = ap(t, .2, 1.6); gl(c, bez([240, 880], [300, 160], [1500, 120], [1700, 880], 60), q, DIM, 1.6, .7 * A);
     gl(c, wobble(linePts([420, 280], [420, 860], 30), 10, 1, 4), q, ICE, 1.6, .8 * A);
     const fl = .75 + .25 * Math.sin(t * 9) * Math.sin(t * 5.3); G(c, 1440, 740, 170, GOLD, .32 * A * q * fl); G(c, 1440, 750, 50, '255,235,190', .55 * A * q * fl);
     for (let k = 0; k < 3; k++) { const x = 860 + k * 130, y = 760; ring(c, x, y - 92, 20, q, ICE, .8 * A, 1.4); gl(c, [[x + 4, y - 70], [x + 24, y], [x - 30, y + 4]], q, ICE, 1.5, .8 * A); }

@@ -14,9 +14,9 @@ SC.s4_1 = (c, t, D) => {
 };
 SC.s4_2 = (c, t, D) => {
   const t80 = w('1980', 0, .4), tse = w('searle', 0, 2), tro = w('room', 0, 4.4), tno = w('notes', 0, 6.6), tru = w('rules', 0, 9.8), tse2 = w('sends', 0, 10.4), tun = w('understands', 0, 12.6), tco = w('computer', 0, 19.5);
-  const q = ap(t, tro - .8, 1.3); gl(c, [[610, 690], [610, 330], [1310, 330], [1310, 750], [610, 750], [610, 730]], q, ICE, 1.7, .85); gl(c, [[1310, 690], [1310, 750]], 0, ICE, 1, 0);
+  const q = ap(t, .2, 1.3); gl(c, [[610, 690], [610, 330], [1310, 330], [1310, 750], [610, 750], [610, 730]], q, ICE, 1.7, .85); gl(c, [[1310, 690], [1310, 750]], 0, ICE, 1, 0);
   label(c, '1980', 960, 230, ap(t, t80 - .2, .6) * .7); label(c, 'SEARLE', 960, 270, ap(t, tse - .2, .6) * .85, 20);
-  const man = 1 - ap(t, tco - .3, 1); stick(c, 960, 600, .95, ap(t, tro - .2, 1.2), ICE, .85 * man, {});
+  const man = 1 - ap(t, tco - .3, 1); stick(c, 960, 600, .95, ap(t, .6, 1.2), ICE, .85 * man, {});
   glyph(c, 'book', 1120, 620, .55, ap(t, tru - .6, .7), GOLD, 1.5, .9); glyph(c, 'chip', 960, 560, 1, ap(t, tco - .1, 1), GOLD, 1.5, .9);
   for (let k = 0; k < 4; k++) { const ph = (t - tno) * .22 - k * .25; if (ph < 0 || ph > 1) continue; const x = lerp(380, 820, sm(clamp(ph * 1.4))), al = Math.sin(Math.PI * clamp(ph * 1.1)); glyph(c, 'page', x, 722, .32, 1, DIM, 1.2, .85 * al); }
   for (let k = 0; k < 4; k++) { const ph = (t - tse2) * .22 - k * .25; if (ph < 0 || ph > 1) continue; const x = lerp(1180, 1560, sm(clamp(ph * 1.4))), al = Math.sin(Math.PI * clamp(ph * 1.1)); glyph(c, 'page', x, 722, .32, 1, GOLD, 1.2, .85 * al); }

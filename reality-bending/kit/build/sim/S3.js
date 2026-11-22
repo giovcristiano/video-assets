@@ -9,9 +9,9 @@ function galaxy(c, x, y, r, p, a = 1, t = 0) { for (let arm = 0; arm < 2; arm++)
 SC.s8_1 = (c, t, D) => {
   const t12 = w('2012', 0, .4), tse = w('seattle', 0, 2.6), tte = w('test', 0, 5.4), tbe = w('beane', 0, 6.6), tda = w('davoudi', 0, 7.6), tsa = w('savage', 0, 8.6), tpr = w('protons', 0, 12.6), tch = w('chopping', 0, 15.4), tgr = w('grid', 0, 18), tus = w('us', 0, 20.4), taw = w('away', 0, 24.4);
   label(c, '2012', 960, 196, ap(t, t12 - .2, .6) * .7); label(c, 'SEATTLE', 960, 234, ap(t, tse - .2, .6) * .7, 18);
-  [[600, 'BEANE', tbe], [960, 'DAVOUDI', tda], [1320, 'SAVAGE', tsa]].forEach(([x, n, t0]) => { const q = ap(t, t0 - .3, .6); G(c, x, 320, 26, ICE, .7 * q); G(c, x, 320, 6, WHITE, q); label(c, n, x, 375, q * .75, 18); });
-  const C0 = [960, 640], pq = ap(t, tpr - .5, 1), lev = lerp(0, 3, io(t, tch - .3, Math.max(1.5, tgr - tch + 1)));
-  rect(c, C0[0], C0[1], 400, 400, ap(t, tch - .6, .8), ICE, .55, 1.2); gridLevels(c, C0[0], C0[1], 400, 400, lev, [400, 200, 100, 50], DIM, .55 * ap(t, tch - .3, .8));
+  [[600, 'BEANE', tbe], [960, 'DAVOUDI', tda], [1320, 'SAVAGE', tsa]].forEach(([x, n, t0], k) => { const q = ap(t, t0 - .3, .6), d = ap(t, .4 + k * .25, .7); G(c, x, 320, 26, ICE, (.35 + .35 * q) * d); G(c, x, 320, 6, WHITE, (.5 + .5 * q) * d); label(c, n, x, 375, q * .75, 18); });
+  const C0 = [960, 640], pq = ap(t, .6, 1.2), lev = lerp(0, 3, io(t, tch - .3, Math.max(1.5, tgr - tch + 1)));
+  rect(c, C0[0], C0[1], 400, 400, ap(t, .3, 1.2), ICE, .55, 1.2); gridLevels(c, C0[0], C0[1], 400, 400, lev, [400, 200, 100, 50], DIM, .55 * ap(t, tch - .3, .8));
   proton(c, C0[0], C0[1], 70, pq, 1, t);
   const ga = ap(t, tus - .3, 1); for (let k = 0; k < 2; k++) { const R = 90 + 25 * k; gl(c, circlePts(C0[0], C0[1] - 6, R, 4, Math.PI / 4, Math.PI / 4 + TAU), ga, GOLD, 1, .25 * ga); }
   glyph(c, 'q', 1330, 640, .5, ap(t, taw - .4, .7), GOLD, 1.6, .9);
@@ -44,8 +44,8 @@ SC.s8_3 = (c, t, D) => {
 SC.s9_1 = (c, t, D) => {
   const t25 = w('2025', 0, .4), tva = w('vazza', 0, 2.8), tco = w('cost', 0, 6.6), tin = w('information', 0, 10.4), tpro = w('processing', 0, 13.2), ten = w('energy', 0, 14.6), tmi = w('minimum', 0, 16.6), tte = w('technology', 0, 18.8);
   label(c, '2025', 960, 200, ap(t, t25 - .2, .6) * .7); label(c, 'VAZZA', 960, 240, ap(t, tva - .2, .6) * .8, 20);
-  const bq = ap(t, tco - .4, .8) * (1 - ap(t, tin - .8, .8)); glyph(c, 'battery', 960, 520, 1.1, bq, GOLD, 1.5, .9 * bq);
-  const B = ap(t, tin - .5, 1); for (let k = 0; k < 8; k++) { const x = 680 + k * 80, y = 470, fl = (k * 37 % 5) / 5, on = .5 + .5 * Math.sin((t - tpro) * 2.2 + k * 1.7), act = ap(t, tpro - .3, .8), v = lerp(k % 3 ? 1 : 0, on > .5 ? 1 : 0, act);
+  const bq = ap(t, tco - .4, .8); glyph(c, 'battery', 1470, 300, .6, bq, GOLD, 1.5, .9); G(c, 1470, 300, 60, GOLD, .2 * bq);
+  const B = ap(t, .2, 1.2); for (let k = 0; k < 8; k++) { const x = 680 + k * 80, y = 470, fl = (k * 37 % 5) / 5, on = .5 + .5 * Math.sin((t - tpro) * 2.2 + k * 1.7), act = ap(t, tpro - .3, .8), v = lerp(k % 3 ? 1 : 0, on > .5 ? 1 : 0, act);
     sq(c, x, y, 54, B, ICE, .8, 1.3); pix(c, x, y, 40, GOLD, .5 * v * B);
     const hq = ap(t, ten - .4, 1); if (hq > 0) { const P = []; for (let i = 0; i <= 10; i++) { const u = i / 10, uu = ((t * .5 + fl) % 1); P.push([x + 8 * Math.sin(u * 8 + t * 3 + k), y - 40 - u * 110 - uu * 30]); } gl(c, P, 1, WARM, 1.2, .45 * hq * B); } }
   const mq = ap(t, tmi - .4, 1); gl(c, [[600, 800], [1340, 800]], mq, GOLD, 2.2, .9); G(c, 970, 800, 80, GOLD, .2 * mq); label(c, 'MINIMUM', 1440, 808, mq * .75, 18);
@@ -86,7 +86,7 @@ SC.s10_1 = (c, t, D) => {
   const toc = w('october', 0, .8), tfa = w('faizal', 0, 4.6), tkr = w('krauss', 0, 7.6), tpr = w('proven', 0, 9.4), tim = w('impossible', 0, 13.8), tev = w('everywhere', 0, 17), tru = w('ruled', 0, 20);
   label(c, 'OCTOBER 2025', 960, 200, ap(t, toc - .2, .6) * .7, 20);
   const fade = 1 - .6 * ap(t, tev - .5, 1); label(c, 'FAIZAL', 560, 400, ap(t, tfa - .2, .6) * .8 * fade); label(c, 'KRAUSS', 1360, 400, ap(t, tkr - .2, .6) * .8 * fade);
-  glyph(c, 'page', 960, 500, 1.6, ap(t, tpr - .7, 1), ICE, 1.5, .9 * fade); glyph(c, 'check', 1040, 560, .4, ap(t, tpr, .6), GOLD, 2, .85 * fade);
+  glyph(c, 'page', 960, 500, 1.6, ap(t, .3, 1.2), ICE, 1.5, .9 * fade); glyph(c, 'check', 1040, 560, .4, ap(t, tpr, .6), GOLD, 2, .85 * fade);
   const iq = ap(t, tim - .4, .7); bubble(c, 960, 770, 70, iq, ICE, .8 * fade, t, 4, { stars: false }); glyph(c, 'cross', 960, 770, .6, ap(t, tim, .5), RED, 2.2, .9 * fade);
   for (let k = 0; k < 14; k++) { const R = rng(200 + k), x = 330 + (k % 7) * 210 + (Math.floor(k / 7) ? 105 : 0), y = k < 7 ? 290 : 800, hq = ap(t, tev - .4 + k * .1, .7);
     if (hq <= 0) continue; rect(c, x, y, 150, 70, hq, DIM, .6 * hq, 1); gl(c, [[x - 56, y - 12], [x + 56, y - 12]], hq, WHITE, 3.4, .55 * hq); gl(c, [[x - 56, y + 12], [x + 20 * R(), y + 12]], hq, DIM, 1.4, .5 * hq); }

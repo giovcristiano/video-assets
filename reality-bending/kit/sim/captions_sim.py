@@ -18,7 +18,7 @@ for k in range(len(caps)):  # keep each caption up a little longer, never overla
     nxt = caps[k + 1][0] if k + 1 < len(caps) else caps[k][1] + 2
     caps[k][1] = min(max(caps[k][1] + .25, caps[k][0] + 1.0), nxt - .04)
 with open('/home/claude/sim/You_Might_Be_Living_in_a_Simulation.srt', 'w') as f:
-    for k, (a, b, t) in enumerate(caps): f.write(f"{k+1}\n{ts(a)} --> {ts(b)}\n{t}\n\n")
+    for k, (a, b, t) in enumerate(caps): f.write(f"{k+1}\n{ts(a)} --> {ts(b)}\n{t.replace('Godel', 'Gödel')}\n\n")
 print(len(caps), 'captions; longest', max(len(c[2]) for c in caps), 'chars')
 print(open('/home/claude/sim/You_Might_Be_Living_in_a_Simulation.srt').read()[:500])
 # YouTube chapter stamps

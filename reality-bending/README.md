@@ -20,7 +20,7 @@ python3 sim_script.py && python3 alignlib_sim.py --run && python3 build_tl_sim.p
 python3 test_scenes_sim.py && python3 empty_check_sim.py
 python3 audio_sim.py                            # don't run this while rendering: it halves the render speed
 LR_SCALE=1.3333 LR_Q=1.0 LR_CRF=10 LR_PRESET=medium LR_DIR=/home/claude/sim/chunks_master python3 render_sim.py 0 2 4 ... & (same) python3 render_sim.py 1 3 5 ...
-bash finalize_sim.sh && python3 captions_sim.py  # then fix "Godel" to "Gödel" in the .srt
+bash finalize_master_sim.sh && python3 captions_sim.py   # master + 1080p copy; captions write "Gödel" with its umlaut
 ```
 
 ## Status of videos 1–3 (20 Nov 2026)
