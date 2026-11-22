@@ -37,3 +37,10 @@ s1 node ErU6VUHZ2B5gsvVDHeiG session YCum0FI8c9BQVME9B6d6 821 | c1 8UXCQ9RMbTGkX
 c3 tjBxbm5WEzM3PMTIIhSh SSWUKVPEldbyQfLegu55 2160 | c4 3pGli1SzCOQNM5VyyGtA oPrzT9AYYR8HIbXCu5E3 1264 | c5 SXnZsIsNlmCMUBkl606n R4fubLjU8tvSF15c06tQ 1734
 c6 rWcm4fF8W6KbaPpESmD0 qbw0ZGlPpzd4vyzQTUJ0 1715 | c7 hCLGJlTIi7OO5gznw23w L4o3zpiAhEWjtEdxFwQl 1954 | c8 UgWLqzSEPomyRfzO8ykk SlNsyCtmo8IOWlhKqTrj 2021 | c9 zNDKFF6hfdKMRv3sFJ37 iBBbHdDEXn1AdBuCO0pK 1328
 Total 16,244 credits.
+
+## RESULT 22 Nov ~22:50
+- Final: 18:34 (1114.63 s, 33,439 frames). vscan: no black frames, no one-frame flashes (30 candidates = designed dips at scene cuts). Mix -15.0 LUFS, -0.9 dBTP.
+- Fixes on real timing before filming: s1 roadmap tiles visible (dim) from the start; c1 sign-up chip position:relative; c3 B greeting measured after typed text; c6 rounds start at "keep going"; c7 personalisation page view widened; c9 make-things cards sooner. align.py: no pause added inside silences under 150 ms (5 spots).
+- GitHub ai-tutorials-masters commit 40ed620: How-to-Use-Claude-Beginners-Guide_1440p_upscaled.mp4 (569,945,839 bytes) + 1080p/How-to-Use-Claude-Beginners-Guide_1080p.mp4 (237,089,190); both downloaded back, hashes match. README + YOUTUBE-DESCRIPTIONS updated.
+- Upload kit republished: version 1795347821-2a32 (video 4 tab, 46 thumbnails, launch plan Day 11). Zip out/TheAIShipper_Thumbnails_46_4K.zip.
+- Kit branch commit 5ccf4f3 (clvid + aiskit source).

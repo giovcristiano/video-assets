@@ -246,6 +246,81 @@ V.append(dict(
     endscreen="Video 3 (First App) + Video 1 (Claude Code) + Subscribe.",
 ))
 
+# ---------------------------------------------------------------- VIDEO 5: How to Use Google Gemini (beginner's guide, Gemini 4)
+_P5 = json.load(open('/home/claude/gmvid/audio/pages.json'))
+_N5 = {"s1": "Intro", "c1": "Chapter 1: Where to get it", "c2": "Chapter 2: Your first chat, and every button", "c3": "Chapter 3: Models, plans and limits",
+       "c4": "Chapter 4: Files and Canvas", "c5": "Chapter 5: Deep Research", "c6": "Chapter 6: Images, video and music",
+       "c7": "Chapter 7: Make Gemini yours (apps, memory, switching, skills)", "c8": "Chapter 8: Tasks", "c9": "Chapter 9: Gemini Live and your privacy"}
+c5 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N5[p["page"]]) for p in _P5]
+_L5 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P5))
+_G = "https://support.google.com/gemini/answer/"
+d5 = f"""The complete beginner's guide to Google Gemini, updated for Gemini 4 (Hydrogen, Neon and Carbon): where to get it, what every button does, which model and plan you need, files and Canvas, Deep Research, images and video, making Gemini remember you, importing your memory and chats from ChatGPT or Claude, Tasks, Gemini Live, and the privacy settings worth checking.
+
+No coding and no jargon. Prices are in US dollars, as shown on Google's US subscriptions page.
+
+CHAPTERS
+{chapters(c5)}
+
+SOURCES (all Google's own pages, checked 22 and 23 November 2026)
+1 billion monthly users: https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/
+Gemini 4 Hydrogen: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+Gemini 4 Neon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+More than 40 connected apps: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/
+Plans and prices: https://gemini.google/subscriptions/
+Models and thinking levels: {_G}18648722
+Limits and features by plan: {_G}16275805
+Where the web app works: {_G}13575153
+Use Gemini, temporary chats, files it makes: {_G}13275745
+Mobile app: {_G}14554984
+Mac app: {_G}17011627
+Windows app: {_G}18263854
+Chrome shortcut: {_G}14886647
+Attach files: {_G}14903178
+Sources: {_G}14143489
+Share chats: {_G}13743730
+Canvas: {_G}16047321
+Deep Research: {_G}15719111
+Images: {_G}14286560
+Video: {_G}16126339
+Connected Apps: {_G}13695044
+Personal Intelligence: {_G}16598406
+Memory and instructions: {_G}16598625
+Memory summary: {_G}18617127
+Import from other AI apps: {_G}16868299
+Skills: {_G}17094296
+Gems to skills: {_G}18560919
+Tasks: {_G}17094507
+Schedules for tasks: {_G}17094710
+Gemini Live: {_G}15274899
+History, auto-delete and training: {_G}13278892
+
+DISCLAIMER
+Independent channel. Not affiliated with, endorsed by or sponsored by Google. Plans, prices, limits, models and features change often and depend on your country, age and account; check Google's pages above for the latest. Gemini can be wrong, so check anything that matters. Don't put passwords, card details or anything confidential into chats or tasks. Nothing here is professional advice.
+
+ABOUT THE VISUALS
+Google's blog posts, subscriptions page and help pages are real. The Gemini windows, phones, browsers and every chat, task, document and picture in them are animated recreations made for this video, modelled on the real gemini.google.com. They are not screen recordings of Gemini, and the pictures were drawn for this video, not generated. All names, prices, listings and examples inside them are made up.
+
+{ABOUT}
+
+#Gemini #GoogleGemini #AI"""
+V.append(dict(
+    id="v5", short="Gemini guide", name="How to Use Google Gemini: The Complete Beginner's Guide", length=_L5, slot="Day 14",
+    file="How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4", size="602 MB",
+    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4",
+    file_note="1080p upscaled to 1440p, like videos 2, 3 and 4.",
+    titles=[("A", "How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4)", "Your title. Put this in the Title box."),
+            ("B", "Google Gemini Tutorial for Beginners: Everything You Need to Know", 'The search title: “Gemini tutorial” and “for beginners” are what people type.'),
+            ("C", "Switching from ChatGPT to Gemini? Watch This First", "The switcher title, same line as thumbnail E8.")],
+    spares=["How to Use Gemini AI (Complete Guide for Beginners)", "Gemini 4 for Beginners: Every Button, Plan and Feature Explained"],
+    thumbs=thumbs("E"), picks=[1, 8, 6],
+    thumb_names=["Gemini for beginners", "How to use Gemini", "You're using it wrong", "Which model?", "Over 1 billion use it", "Do you need to pay?", "It does the work", "Switch from ChatGPT", "New to Gemini? Start here", "The only Gemini guide"],
+    description=d5, chapters=chapters(c5),
+    tags="how to use gemini, google gemini tutorial, gemini for beginners, gemini ai, gemini 4, gemini hydrogen, gemini neon, google gemini, gemini app, gemini deep research, gemini canvas, gemini tasks, gemini live, chatgpt to gemini, ai for beginners, theaishipper",
+    pinned="Which Gemini feature are you trying first: Deep Research, Canvas or Tasks? Tell me below and I'll reply with one tip for it.",
+    card=(_t([p["off"] for p in _P5 if p["page"] == "c7"][0] + json.load(open("/home/claude/gmvid/audio/tl_c7.json"))["sent"][30]["a"]), "Video 4, How to Use Claude", "The complete Claude beginner's guide", "Video 4 is live first, so add it at upload."),
+    endscreen="Video 4 (Claude guide) + Video 1 (Claude Code) + Subscribe.",
+))
+
 CHANNEL = dict(
     description="""TheAIShipper is for people who want to finish things with AI, not just read about it.
 

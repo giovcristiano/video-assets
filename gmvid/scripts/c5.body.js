@@ -1,0 +1,46 @@
+const s=i=>S('c5',i),w=(i,x,d)=>W('c5',i,x,d);
+chapter(5,'Deep Research','A full report instead of a quick answer',s(2).a-.25);
+const RC=['Family EV comparison','Dog walking plan','Weekend in Lisbon'];
+const Q='Compare the best family electric cars under $40,000';
+/* B: one answer vs. a report from many sources */
+seq('B',s(4).a-.25,{},g=>{const t0=s(2).a-.2,k3=s(3).a;
+  const fr=mk(g,'gmcard',`${GS('research',34,'#a8c7fa',1.8)}<span style="font:500 28px GSF">Deep Research</span><span class="gmlock" style="font-size:17px">Free plan</span>`,'left:660px;top:200px;padding:24px 32px;display:flex;align-items:center;gap:16px');enter(fr,t0+.2);
+  const rep=mk(g,'gmcard','<div style="font:500 26px GSF;margin-bottom:18px">Report</div>'+[90,76,84,60,88,70,80].map(v=>`<i style="display:block;height:12px;border-radius:6px;background:#3c4043;width:${v}%;margin:12px 0"></i>`).join(''),'left:800px;top:420px;width:340px;height:420px;padding:28px');
+  const N=16;for(let i=0;i<N;i++){const a=i/N*Math.PI*2,R=380,x=970+Math.cos(a)*R*1.25-90,y=630+Math.sin(a)*R*.62-24,e=mk(g,'gmsrc',`<i style="background:hsl(${(i*53)%360},55%,62%)"></i>source ${i+1}`,`position:absolute;left:${x}px;top:${y}px;font-size:18px`);
+    const at=k3+.2+i*.06;on(t=>{const u=eo(prog(t,at,at+.3)),f=eio(prog(t,s(3).b-.6,s(3).b+.3));e.style.opacity=u*(1-f);e.style.transform=`translate(${(970-90-x)*f}px,${(630-24-y)*f}px) scale(${1-.5*f})`})}
+  cue('pop',k3+.2);on(t=>{const u=eo(prog(t,k3,k3+.4));rep.style.opacity=u;rep.style.transform=`scale(${lerp(.9,1,u)+.05*Math.sin(Math.PI*prog(t,s(3).b-.3,s(3).b+.5))})`})});
+/* C: start one: question, sources, plan */
+seq('C',s(11).a-.25,{},g=>{const t0=s(4).a-.2,k4=s(4).a,k6=s(6).a,k7=s(7).a,k8=s(8).a,k9=s(9).a,k10=s(10).a;
+  const A=gapp(g,{recents:RC});ggreet(A,'Where should we start?',t0,k8-.3);
+  gmenu(A,[['upload','Upload files'],['drive','Add from Drive'],'-',['canvas','Canvas'],['research','Deep Research'],['img','Images']],k4+.2,w(4,'type')-.2,{w:400,left:4,sel:[[4,w(4,'Deep')]]});
+  const chip=mk(A.cp.querySelector('.gmft'),'',`${GS('research',20,'#c2e7ff',1.9)}Deep Research`,'display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:20px;background:#004a77;color:#c2e7ff;font:500 18px GSF');A.btn('tools').after(chip);fade(chip,w(4,'type')-.2);
+  const srcb=mk(A.cp.querySelector('.gmft'),'',`${GS('globe',20,'#e3e3e3',1.9)}Sources`,'display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 16px;border-radius:20px;border:1.5px solid #3c4043;font:500 18px GSF');chip.after(srcb);fade(srcb,w(4,'type')-.2);
+  A.typeIn(Q,w(4,'type'),s(5).b,k8-.4);
+  on(t=>{const u=Math.sin(Math.PI*prog(t,k6-.1,k7+1.6));srcb.style.boxShadow=u>0?`0 0 0 ${5*u}px rgba(138,180,248,${.8*u})`:'none'});
+  const M=gmenu(A,[['#','Sources'],['globe','Google Search','','<span class="gmck1"></span>'],['','<img src="../assets/logos/gmail.svg" style="width:26px;height:26px;vertical-align:middle;margin-right:14px">Gmail','','<span class="gmck2"></span>'],['','<img src="../assets/logos/gdrive.svg" style="width:26px;height:26px;vertical-align:middle;margin-right:14px">Drive','','<span class="gmck3"></span>']],k6,k8-.4,{w:420,left:150,sel:[[2,w(7,'Gmail')],[3,w(7,'Drive')],[1,w(7,'untick')]]});
+  const BOX=(on_)=>`<span style="display:inline-flex;width:26px;height:26px;border-radius:6px;align-items:center;justify-content:center;${on_?'background:#a8c7fa':'border:2px solid #8e918f'}">${on_?GS('check',18,'#062e6f',3):''}</span>`;
+  const c1=M.el.querySelector('.gmck1'),c2=M.el.querySelector('.gmck2'),c3=M.el.querySelector('.gmck3');on(t=>{c1.innerHTML=BOX(t<w(7,'untick')+.2);c2.innerHTML=BOX(t>=w(7,'Gmail'));c3.innerHTML=BOX(t>=w(7,'Drive'))});
+  /* the plan */
+  A.sent(Q,k8-.3);const pl=A.item('gmai',`<span class="gmavs"></span><div class="gmcard" style="position:relative;padding:26px 30px"><div style="font:500 26px GSF;margin-bottom:14px">Research plan</div>${['Find family EVs under $40,000 sold this year','Compare range, boot space and safety ratings','Check real-world charging times and running costs','Summarise the best picks for a family of four'].map((x,i)=>`<div style="font:400 22px/1.5 GSF;color:#c4c7c5;margin:8px 0">${i+1}. ${x}</div>`).join('')}<div style="display:flex;gap:12px;margin-top:20px"><span class="gmpbtn gmedit">${GS('edit',20,'#e3e3e3',1.9)}Edit plan</span><span class="gmpbtn blue gmstart">Start research</span></div></div>`,k8+.2,.4);
+  const eb=pl.querySelector('.gmedit'),sb=pl.querySelector('.gmstart');cue('tick',k9);cue('tick',k10);
+  on(t=>{const a=Math.sin(Math.PI*prog(t,k9-.1,k9+1)),b=Math.sin(Math.PI*prog(t,k10-.1,k10+1));eb.style.boxShadow=a>0?`0 0 0 ${5*a}px rgba(138,180,248,.8)`:'none';sb.style.boxShadow=b>0?`0 0 0 ${5*b}px rgba(138,180,248,.8)`:'none';sb.style.transform=`scale(${1-.06*Math.sin(Math.PI*prog(t,k10+.3,k10+.5))})`})});
+/* D: five to ten minutes; you can leave */
+seq('D',s(13).a-.25,{light:1},g=>{const t0=s(11).a-.2,k12=s(12).a,b=BX.gm_deep,bw=pg(g,'gm_deep.jpg',b._h);
+  cam(bw,[[t0,V(170,1180,820)],[k12,V(190,1200,760)]]);hl(bw,b.mins,t0+.4);
+  const nt=mk(g,'gmcard',`<div style="font:500 18px GSF;color:#e3e3e3;margin:0 0 10px 6px">Recent</div>`+['Family EV comparison','Dog walking plan','Weekend in Lisbon'].map((r,i)=>`<div style="display:flex;align-items:center;height:48px;padding:0 14px;border-radius:24px;font:400 21px GSF;color:#c4c7c5;${i?'':'background:#33373d;color:#e3e3e3'}">${r}${i?'':'<i class="gmdot" style="margin-left:auto;width:12px;height:12px;border-radius:50%;background:#8ab4f8;display:block"></i>'}</div>`).join(''),'left:1380px;top:110px;width:420px;padding:20px 16px;z-index:6;background:#1f1f1f;box-shadow:0 30px 70px rgba(0,0,0,.6)');
+  const dot=nt.querySelector('.gmdot');on(t=>{const u=eo(prog(t,w(12,'tells')-.3,w(12,'tells')+.1));nt.style.opacity=u;nt.style.transform=`translateX(${(1-u)*40}px)`;dot.style.transform=`scale(${1+.5*Math.sin(Math.PI*prog(t,w(12,'tells'),w(12,'tells')+.6))})`});cue('chime',w(12,'tells')-.2)});
+/* E: the report: export, listen; limits */
+seq('E',DUR,{},g=>{const t0=s(13).a-.2,k13=s(13).a,k14=s(14).a,k15=s(15).a;
+  const A=gapp(g,{recents:RC,title:'Family EV comparison'});A.sent(Q);A.reply('Your report is ready.',-1,{dur:.1,quiet:1,acts:false});
+  const P=A.panel({at:t0+.1,title:'Family electric cars under $40,000',w:960});
+  mk(P.body,'','<h1 style="font:500 32px GSF;margin:0 0 18px">Family electric cars under $40,000</h1><div style="font:400 21px/1.6 GSF;color:#c4c7c5">This report compares range, boot space, safety ratings and running costs for family-sized electric cars, with a short list for a family of four.</div>'+[86,92,74,88,64].map(v=>`<i style="display:block;height:11px;border-radius:6px;background:#3c4043;width:${v}%;margin:16px 0"></i>`).join(''),'position:absolute;left:44px;right:44px;top:34px');
+  gmenu(A,[['share','Share Canvas'],['doc','Export to Docs'],['copy','Copy contents']],k13+.2,k14-.2,{pos:[A.w-340,90],w:330,sel:[[1,w(13,'Docs')-.2]]});
+  const dc=mk(g,'gmcard',`<img src="../assets/logos/g_docs.svg" style="width:54px;height:54px"><div><div style="font:500 23px GSF">Family electric cars under $40,000</div><div style="font:400 18px GSF;color:#a8abb0;margin-top:4px">Google Docs</div></div>`,'left:420px;top:640px;padding:22px 26px;display:flex;align-items:center;gap:18px;z-index:6');PRELOAD.push('../assets/logos/g_docs.svg');
+  on(t=>{const u=eo(prog(t,w(13,'Docs'),w(13,'Docs')+.3))*(1-prog(t,k14-.1,k14+.2));dc.style.opacity=u;dc.style.display=u>0?'flex':'none'});
+  gmenu(A,[['mic','Audio Overview'],['check','Quiz'],['img','Infographic'],['globe','Web page']],k14+.1,k15-.2,{pos:[A.w-560,90],w:360,sel:[[0,w(14,'Audio')-.2]]});
+  const au=mk(g,'gmcard',`<div style="display:flex;align-items:center;gap:14px">${GS('mic',30,'#a8c7fa',1.8)}<span style="font:500 24px GSF">Audio Overview</span></div><div style="display:flex;align-items:center;gap:5px;height:70px;margin-top:14px">`+Array.from({length:40},(_,i)=>`<i class="gmwv" style="width:7px;border-radius:4px;background:#8ab4f8;height:20px;display:block"></i>`).join('')+'</div>','left:400px;top:600px;width:460px;padding:24px 26px;z-index:6');
+  on(t=>{const u=eo(prog(t,w(14,'Audio'),w(14,'Audio')+.3))*(1-prog(t,k15-.1,k15+.2));au.style.opacity=u;au.style.display=u>0?'block':'none';au.querySelectorAll('.gmwv').forEach((e,i)=>{e.style.height=(10+40*Math.abs(Math.sin(t*5+i*.7)))+'px'})});
+  /* 18+ and daily limits */
+  const L=mk(g,'gmcard',`<div style="display:flex;align-items:center;gap:14px;font:500 26px GSF">${GS('person',30,'#a8c7fa',1.8)}18 and over</div><div style="display:flex;align-items:center;gap:14px;font:500 26px GSF;margin-top:18px">${GS('sched',30,'#a8c7fa',1.8)}A daily limit on reports</div><div style="display:flex;align-items:center;gap:14px;font:500 26px GSF;margin-top:18px;color:#c2e7ff">${GS('bolt',30,'#c2e7ff',1.8)}Higher on Pro and Ultra</div>`,'left:420px;top:560px;padding:30px 34px;z-index:6;background:#1e1f20;box-shadow:0 30px 70px rgba(0,0,0,.6)');
+  const r=L.children;on(t=>{L.style.opacity=eo(prog(t,k15-.1,k15+.3));r[0].style.opacity=eo(prog(t,k15,k15+.3));r[1].style.opacity=eo(prog(t,w(15,'daily')-.2,w(15,'daily')+.1));r[2].style.opacity=eo(prog(t,s(16).a-.1,s(16).a+.2))})});
+finish();
