@@ -8,13 +8,13 @@ ARGS = ["--hide-scrollbars", "--disable-lcd-text", "--font-render-hinting=none",
 with sync_playwright() as p:
     http = os.path.exists(f"{root}/scripts/pgopen.py")
     if http:
-        spec = importlib.util.spec_from_file_location("pgopen", f"{root}/scripts/pgopen.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); m.ensure()
+        spec = importlib.util.spec_from_file_location("pgopen", f"{root}/scripts/pgopen.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); m.ensure(); PORT_ = getattr(m, "PORT", 8777)
     b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=ARGS + (["--no-proxy-server"] if http else ["--allow-file-access-from-files"]))
     ctx = b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=1, timezone_id="Australia/Melbourne", locale="en-AU"); cur = None; pg = None
     for page, t in specs:
         if page != cur:
             if pg: pg.close()
-            pg = ctx.new_page(); pg.goto((f"http://127.0.0.1:8777/scripts/{page}.html" if http else f"file://{root}/scripts/{page}.html")); pg.evaluate("window.ready"); cur = page
+            pg = ctx.new_page(); pg.goto((f"http://127.0.0.1:{PORT_}/scripts/{page}.html" if http else f"file://{root}/scripts/{page}.html")); pg.evaluate("window.ready"); cur = page
         pg.evaluate(f"setTime({t})"); pg.wait_for_timeout(350); pg.evaluate(f"setTime({t})"); pg.wait_for_timeout(80)
         shots.append((f"{page} {t}s", Image.open(io.BytesIO(pg.screenshot(type="jpeg", quality=88))).resize((1200, 675), Image.LANCZOS)))
     b.close()

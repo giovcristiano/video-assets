@@ -9,6 +9,7 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 | 1 | The Ultimate Claude Code Tutorial (Beginner to Pro) | 17:05 | `ccvid` |
 | 2 | GPT-6.2 Explained | 13:53 | `gptvid` |
 | 3 | How to Build Your First App With AI | 10:41 | `appvid` |
+| 4 | How to Use Claude: The Complete Beginner's Guide | 18:34 | `clvid` (Claude app recreation engine: `scripts/capp.js`) |
 
 ## Gio's rules (all stated by him; follow them without being asked)
 

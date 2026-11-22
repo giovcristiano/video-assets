@@ -10,7 +10,7 @@ with sync_playwright() as p:
     ctx = b.new_context(viewport={"width": 1920, "height": 1080}, timezone_id="Australia/Melbourne", locale="en-AU")
     for page in pages:
         pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e)[:160])); pg.on("console", lambda m: errs.append("console: " + m.text[:160]) if m.type == "error" else None)
-        pg.goto((f"http://127.0.0.1:8777/scripts/{page}.html" if http else f"file://{root}/scripts/{page}.html")); pg.evaluate("window.ready"); sc = pg.evaluate("window.SCENES || (typeof SC!=='undefined' ? SC.flatMap(([id,rs])=>rs.map(([a,b])=>[id,a,Math.min(b,END)])).sort((x,y)=>x[1]-y[1]) : null)"); dur = sc[-1][2]
+        pg.goto((f"http://127.0.0.1:{getattr(m,'PORT',8777)}/scripts/{page}.html" if http else f"file://{root}/scripts/{page}.html")); pg.evaluate("window.ready"); sc = pg.evaluate("window.SCENES || (typeof SC!=='undefined' ? SC.flatMap(([id,rs])=>rs.map(([a,b])=>[id,a,Math.min(b,END)])).sort((x,y)=>x[1]-y[1]) : null)"); dur = sc[-1][2]
         for i in range(12): pg.evaluate(f"setTime({dur * (i + .5) / 12})"); pg.wait_for_timeout(40)
         print(page, f"{dur:.2f}s", len(sc), "scenes", "OK" if not errs else ("ERRORS " + " | ".join(errs[:3]))); pg.close()
     b.close()

@@ -8,8 +8,8 @@ ARGS = ["--hide-scrollbars", "--disable-lcd-text", "--font-render-hinting=none",
 F = ImageFont.truetype("/usr/share/fonts/opentype/inter/Inter-Bold.otf", 17)
 with sync_playwright() as p:
     if os.path.exists(f"{root}/scripts/pgopen.py"):
-        spec = importlib.util.spec_from_file_location("pgopen", f"{root}/scripts/pgopen.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); m.ensure()
-        b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=ARGS + ["--no-proxy-server"]); ctx = b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=1, timezone_id="Australia/Melbourne", locale="en-AU"); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(f"http://127.0.0.1:8777/scripts/{page}.html")
+        spec = importlib.util.spec_from_file_location("pgopen", f"{root}/scripts/pgopen.py"); m = importlib.util.module_from_spec(spec); spec.loader.exec_module(m); m.ensure(); PORT_ = getattr(m, "PORT", 8777)
+        b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=ARGS + ["--no-proxy-server"]); ctx = b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=1, timezone_id="Australia/Melbourne", locale="en-AU"); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(f"http://127.0.0.1:{PORT_}/scripts/{page}.html")
     else:
         b = p.chromium.launch(executable_path="/usr/bin/google-chrome", args=ARGS + ["--allow-file-access-from-files"]); ctx = b.new_context(viewport={"width": 1920, "height": 1080}, device_scale_factor=1); pg = ctx.new_page(); errs = []; pg.on("pageerror", lambda e: errs.append(str(e))); pg.goto(f"file://{root}/scripts/{page}.html")
     pg.evaluate("window.ready"); sc = pg.evaluate("window.SCENES || (typeof SC!=='undefined' ? SC.flatMap(([id,rs])=>rs.map(([a,b])=>[id,a,Math.min(b,END)])).sort((x,y)=>x[1]-y[1]) : null)"); shots = []

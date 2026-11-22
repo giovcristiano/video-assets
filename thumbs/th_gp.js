@@ -46,3 +46,19 @@ TH.gp10 = () => { A(GP, 'rgba(255,90,79,.4)'); glow(940, 360, 340, .13, '#FF5A4F
   m(600, 76, -2, '1', 'stops<br>early'); m(940, 96, 2, '2', 'dense<br>shorthand'); m(610, 372, 2, '3', 'asks<br>mid-job'); m(948, 392, -2, '4', 'hides<br>blockers');
   logo('openai_white', 60, 60, 46);
   T([['4', 1.7], '~RED~', '~FLAGS~'], { x: 54, y: 176, s: 130, w: 500, lh: .95 }); };
+
+/* B11, added 22 Nov 2026 at Gio's request ("OpenAI shattering", 3D like Magnates Media): the real OpenAI symbol (path from deploymentsafety.openai.com/favicon.svg),
+   extruded in 3D and broken into Voronoi shards with three.js; source in /home/claude/aiskit/3d/shatter.html. */
+TH.gp11 = () => { A(GP, 'rgba(255,90,79,.4)');
+  pic('img/oai_shatter.jpg', { x: 0, y: 0, w: 1280, h: 720, cls: 'bare', img: 'width:1280px;height:720px;display:block' });
+  logo('openai_white', 60, 60, 46);
+  T(['WHAT', 'WENT', '~WRONG?~'], { x: 54, y: 196, s: 150, w: 520, lh: .95 }); };
+
+/* B12-B16, 22 Nov 2026: Gio liked B11 ("CLEAN") and asked for the logo bigger, same shatter, on white. Same 3D source, white backdrop with a soft shadow. */
+const WT = (lines, o) => { const d = T(lines, o); d.style.color = '#0b0b0c'; d.style.textShadow = 'none'; d.querySelectorAll('i').forEach(i => i.style.color = '#E5372B'); return d; };
+const WBG = n => { ST.style.background = '#fff'; pic(`img/oai_white_${n}.jpg`, { x: 0, y: 0, w: 1280, h: 720, cls: 'bare', img: 'width:1280px;height:720px;display:block' }); };
+TH.gp12 = () => { A(GP); WBG(1); logo('openai_black', 60, 60, 46); WT(['WHAT', 'WENT', '~WRONG?~'], { x: 54, y: 196, s: 150, w: 405, lh: .95 }); };
+TH.gp13 = () => { A(GP); WBG(2); logo('openai_black', 60, 60, 46); WT(['WHAT', 'WENT', '~WRONG?~'], { x: 54, y: 196, s: 150, w: 405, lh: .95 }); };
+TH.gp14 = () => { A(GP); WBG(3); WT(['WHAT', 'WENT', '~WRONG?~'], { x: 54, y: 330, s: 112, w: 330, lh: .95 }); };
+TH.gp15 = () => { A(GP); WBG(4); logo('openai_black', 60, 60, 46); WT([['WHY TESTERS', .5], '~HATE IT~'], { x: 54, y: 250, s: 150, w: 400, lh: 1 }); };
+TH.gp16 = () => { A(GP); WBG(3); };
