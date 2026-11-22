@@ -88,12 +88,14 @@ P1 = [
         'routes': [{'a': 'london', 'b': 'dundee', 'at': -3, 'd': .01, 'bend': -.12, 'quiet': True}]},
    els=[Z('zveil', at=['sam', -.8], o=.92),
         Z('zpair', at=['sam', -.45], size=300, items=[dict(name='Sam Houser', role='producer, BMG Interactive, London', at=['sam', -.45], photo=P('sam_young') or P('sam')),
-                                                      dict(name='Max Clifford', role='publicist, hired by BMG for the launch', at=['hired', -.2])])]),
+                                                      dict(name='Max Clifford', role='publicist, hired by BMG for the launch', at=['hired', -.2], photo=P('clifford'))])]),
  B('angry', ['p1_18'], post=2.4, flat=True, cues={'job': 'His job', 'make': 'make people', 'angry': 'angry'},
    els=[Z('stars', at=0, ats=[['job', -.1], ['job', .3], ['make', 0], ['make', .35], ['angry', .05]])]),
  S('end', hold=1.0, enter='fade', comp='rs_black'),
 ]
 PARTS = {1: COLD + P1}
+from build_rest import PARTS_REST     # chapters 2 to 11 and the outro, one composition each
+PARTS.update(PARTS_REST)
 
 def parts_js():
     have_ = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('rs_p') and f.endswith('.json')), key=lambda s: (len(s), s)); t0 = 0.
@@ -103,5 +105,9 @@ def parts_js():
 
 if __name__ == '__main__':
     shots_json()
-    for a in sys.argv[1:]: build(PARTS[int(a)], f'rs_p{a}', quiet='-q' in os.environ.get('SXQ', ''))
+    from build_rest import polish
+    for a in sys.argv[1:]:
+        build(PARTS[int(a)], f'rs_p{a}', quiet=True if int(a) > 1 else '-q' in os.environ.get('SXQ', ''))
+        if int(a) > 1:       # chapters 2 on: a second pass with the real cue times (see build_rest.polish)
+            polish(PARTS[int(a)], json.load(open(f'{ROOT}/rm/src/rs_p{a}.json'))); build(PARTS[int(a)], f'rs_p{a}', quiet='-q' in os.environ.get('SXQ', ''))
     parts_js()

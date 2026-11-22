@@ -1,0 +1,1060 @@
+{
+ "total": 114.182,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 3,
+    "title": "New York",
+    "q": "How much is the studio that made [[Grand Theft Auto]] worth?",
+    "photo": "nyc_skyline",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "New York \u00b7 Billie Grace Ward from New York, USA \u00b7 CC BY 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t2",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 45,
+    "map": {
+     "world": true,
+     "keys": [
+      [
+       0,
+       1394,
+       425,
+       1.6
+      ],
+      [
+       [
+        "ny",
+        -0.6
+       ],
+       1110,
+       470,
+       0.95
+      ]
+     ],
+     "pins": [
+      {
+       "p": "london",
+       "at": 0,
+       "label": "BMG Interactive",
+       "sub": "London",
+       "side": "left"
+      },
+      {
+       "p": "newyork",
+       "at": [
+        "ny",
+        -0.2
+       ],
+       "label": "Take-Two Interactive",
+       "sub": "New York",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": "london",
+       "b": "newyork",
+       "at": [
+        "mar",
+        -0.2
+       ],
+       "d": 1.8,
+       "bend": 0.16
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 9.0,
+   "dur": 9.732,
+   "cues": {
+    "buyer": 0.826,
+    "ny": 3.715,
+    "mar": 4.757,
+    "bmg": 7.784,
+    "L_p3_01": 0.0,
+    "E_p3_01": 4.246,
+    "L_p3_02": 4.546,
+    "E_p3_02": 9.332
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "ui",
+     12.515
+    ],
+    [
+     "whoosh1",
+     13.557
+    ]
+   ]
+  },
+  {
+   "name": "shares",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "cur": "",
+      "to": 1850000,
+      "at": 0.25,
+      "dur": 3.94,
+      "s": 190,
+      "cap": "not cash: shares",
+      "capAt": [
+       "cash",
+       -0.2
+      ],
+      "sub": "Series A preferred shares, for BMG Interactive",
+      "deltas": 3,
+      "out": 6.677
+     },
+     {
+      "k": "zphoto",
+      "src": "gta1_busted",
+      "at": 7.127,
+      "credit": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)",
+      "label": "Grand Theft Auto",
+      "sub": "the rights came with the deal",
+      "b": 0.85,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "labAt": [
+       "rights",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 46
+   },
+   "start": 18.732,
+   "dur": 9.732,
+   "cues": {
+    "cash": 1.306,
+    "sh": 2.891,
+    "rights": 7.477,
+    "L_p3_03": 0.0,
+    "E_p3_03": 5.596,
+    "L_p3_04": 5.896,
+    "E_p3_04": 9.332
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03",
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "roll",
+     18.982,
+     22.922
+    ],
+    [
+     "land",
+     22.922
+    ],
+    [
+     "paper",
+     25.659
+    ]
+   ]
+  },
+  {
+   "name": "sold98",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 630000,
+      "at": 0.25,
+      "dur": 4.0,
+      "s": 280,
+      "sub": "copies sold for Take-Two, year to October 1998",
+      "subAt": [
+       "n",
+       0.5
+      ]
+     }
+    ],
+    "seed": 47
+   },
+   "start": 28.464,
+   "dur": 6.806,
+   "cues": {
+    "n": 4.014,
+    "L_p3_05": 0.0,
+    "E_p3_05": 6.406
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     28.714,
+     32.714
+    ],
+    [
+     "land",
+     32.714
+    ]
+   ]
+  },
+  {
+   "name": "move",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zveil",
+      "at": 1.986,
+      "o": 0.88
+     },
+     {
+      "k": "zpair",
+      "at": 2.186,
+      "size": 300,
+      "items": [
+       {
+        "name": "Sam Houser",
+        "at": [
+         "sam",
+         -0.1
+        ],
+        "photo": "p_sam_young"
+       },
+       {
+        "name": "Dan Houser",
+        "at": [
+         "sam",
+         0.7
+        ],
+        "photo": "p_dan"
+       }
+      ]
+     }
+    ],
+    "seed": 48,
+    "map": {
+     "world": true,
+     "keys": [
+      [
+       0,
+       1120,
+       480,
+       1.0
+      ],
+      [
+       [
+        "people",
+        0.5
+       ],
+       1090,
+       480,
+       1.08
+      ]
+     ],
+     "pins": [
+      {
+       "p": "london",
+       "at": 0.1,
+       "label": "London"
+      },
+      {
+       "p": "newyork",
+       "at": [
+        "people",
+        0.9
+       ],
+       "label": "New York",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": "london",
+       "b": "newyork",
+       "at": [
+        "people",
+        -0.3
+       ],
+       "d": 1.5,
+       "bend": 0.18
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 35.27,
+   "dur": 6.962,
+   "cues": {
+    "people": 0.695,
+    "sam": 2.386,
+    "ldn": 5.124,
+    "ny": 5.775,
+    "L_p3_06": 0.0,
+    "E_p3_06": 2.086,
+    "L_p3_07": 2.386,
+    "E_p3_07": 6.362
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06",
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "pop",
+     37.556
+    ],
+    [
+     "pop",
+     38.356
+    ],
+    [
+     "ui",
+     35.37
+    ],
+    [
+     "ui",
+     36.865
+    ],
+    [
+     "whoosh1",
+     35.665
+    ]
+   ]
+  },
+  {
+   "name": "founders",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zpair",
+      "at": 0.1,
+      "size": 190,
+      "gap": 26,
+      "s": 36,
+      "items": [
+       {
+        "name": "Sam Houser",
+        "at": 0.1,
+        "photo": "p_sam_young"
+       },
+       {
+        "name": "Dan Houser",
+        "at": 0.25,
+        "photo": "p_dan"
+       },
+       {
+        "name": "Terry Donovan",
+        "at": [
+         "td",
+         -0.2
+        ],
+        "photo": "p_donovan"
+       },
+       {
+        "name": "Jamie King",
+        "at": [
+         "jk",
+         -0.2
+        ]
+       },
+       {
+        "name": "Gary Foreman",
+        "at": [
+         "gf",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 49,
+    "flat": true
+   },
+   "start": 42.232,
+   "dur": 6.266,
+   "cues": {
+    "three": 0.279,
+    "td": 2.067,
+    "jk": 2.905,
+    "gf": 3.743,
+    "label": 5.307,
+    "L_p3_08": 0.0,
+    "E_p3_08": 5.866
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "pop",
+     42.332
+    ],
+    [
+     "pop",
+     42.482
+    ],
+    [
+     "pop",
+     44.099
+    ],
+    [
+     "pop",
+     44.937
+    ],
+    [
+     "pop",
+     45.775
+    ]
+   ]
+  },
+  {
+   "name": "label",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "rstar_art",
+      "at": 0.0,
+      "credit": "Rockstar Games \u00b7 Image: Rockstar Games (rockstargames.com/games/grandtheftauto3)",
+      "label": "Rockstar Games",
+      "sub": "a new label inside Take-Two, New York, 1998",
+      "b": 0.9,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "labAt": [
+       "rs",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 48.498,
+   "dur": 2.986,
+   "cues": {
+    "rs": 1.043,
+    "L_p3_09": 0.0,
+    "E_p3_09": 2.086
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.498
+    ]
+   ]
+  },
+  {
+   "name": "youth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "Take-Two's annual report, 1999",
+      "text": "Rockstar Games: its \"console publishing label\",\naimed at \"the [[youth market]]\"",
+      "at": 0.467,
+      "s": 60,
+      "wt": 400,
+      "out": 5.424
+     },
+     {
+      "k": "zlist",
+      "title": "marketed alongside, to the same young audience",
+      "at": 5.874,
+      "items": [
+       {
+        "text": "music",
+        "at": [
+         "mus",
+         -0.1
+        ]
+       },
+       {
+        "text": "magazines",
+        "at": [
+         "mus",
+         0.35
+        ]
+       },
+       {
+        "text": "sport",
+        "at": [
+         "mus",
+         0.8
+        ]
+       }
+      ],
+      "w": 820
+     }
+    ],
+    "seed": 51
+   },
+   "start": 51.484,
+   "dur": 9.512,
+   "cues": {
+    "ar": 0.667,
+    "yo": 3.457,
+    "mus": 6.174,
+    "L_p3_10": 0.0,
+    "E_p3_10": 4.246,
+    "L_p3_11": 4.546,
+    "E_p3_11": 9.062
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10",
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     57.558
+    ],
+    [
+     "tick",
+     58.008
+    ],
+    [
+     "tick",
+     58.458
+    ]
+   ]
+  },
+  {
+   "name": "dmaown",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 52,
+    "map": {
+     "keys": [
+      [
+       0,
+       1050,
+       560,
+       0.62
+      ],
+      [
+       [
+        "sc",
+        0.2
+       ],
+       975,
+       330,
+       2.0
+      ]
+     ],
+     "pins": [
+      {
+       "p": "dundee",
+       "at": [
+        "sc",
+        0.1
+       ],
+       "label": "DMA Design",
+       "sub": "owned by Infogrames (France), 1999",
+       "subAt": [
+        "inf",
+        -0.1
+       ]
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 60.996,
+   "dur": 10.002,
+   "cues": {
+    "sc": 1.213,
+    "inf": 8.825,
+    "L_p3_12": 0.0,
+    "E_p3_12": 3.436,
+    "L_p3_13": 3.736,
+    "E_p3_13": 9.602
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12",
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     62.309
+    ]
+   ]
+  },
+  {
+   "name": "bought",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "September [[1999]]",
+      "at": 0.05,
+      "s": 128,
+      "sub": "Take-Two buys DMA Design",
+      "subAt": [
+       "sep",
+       0.5
+      ]
+     }
+    ],
+    "seed": 53
+   },
+   "start": 70.998,
+   "dur": 3.516,
+   "cues": {
+    "sep": 0.25,
+    "L_p3_14": 0.0,
+    "E_p3_14": 3.166
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     71.048
+    ]
+   ]
+  },
+  {
+   "name": "pound",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...for (pound)1.00 and assumed approximately $12,300,000 of indebtedness.\"",
+      "by": "Take-Two's annual report, 1999",
+      "at": 0.2,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 54
+   },
+   "start": 74.514,
+   "dur": 10.948,
+   "cues": {
+    "ar": 0.962,
+    "one": 4.576,
+    "debt": 10.023,
+    "L_p3_15": 0.0,
+    "E_p3_15": 3.976,
+    "L_p3_16": 4.576,
+    "E_p3_16": 5.852,
+    "L_p3_17": 6.202,
+    "E_p3_17": 10.448
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15",
+    "p3_16",
+    "p3_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "pound2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "cur": "\u00a3",
+      "to": 1,
+      "dec": 2,
+      "at": 0.25,
+      "dur": 2.51,
+      "s": 220,
+      "cap": "the studio behind Grand Theft Auto",
+      "capAt": 0.1,
+      "sub": "plus about $12.3 million of DMA's debt",
+      "deltas": 1,
+      "from": 0
+     }
+    ],
+    "seed": 55
+   },
+   "start": 85.462,
+   "dur": 4.776,
+   "cues": {
+    "gta": 1.154,
+    "pd": 2.565,
+    "L_p3_18": 0.0,
+    "E_p3_18": 3.976
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_18"
+   ],
+   "snd": [
+    [
+     "roll",
+     85.712,
+     88.222
+    ],
+    [
+     "land",
+     88.222
+    ]
+   ]
+  },
+  {
+   "name": "gta2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "gta2_cover",
+      "pw": 430,
+      "ph": 531,
+      "pos": "50% 50%",
+      "name": "Grand Theft Auto 2",
+      "role": "more than 1 million shipped\nby the end of October 1999",
+      "at": 0.25,
+      "note": "Rockstar Games (rockstargames.com/games/gta2)",
+      "s": 66,
+      "roleAt": [
+       "mil",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 56
+   },
+   "start": 90.238,
+   "dur": 6.806,
+   "cues": {
+    "gta2": 2.588,
+    "mil": 5.306,
+    "L_p3_19": 0.0,
+    "E_p3_19": 6.406
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     90.488
+    ]
+   ]
+  },
+  {
+   "name": "topdown",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gta2_shot",
+      "at": 0.0,
+      "credit": "Grand Theft Auto 2, 1999 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta2)",
+      "label": "Grand Theft Auto 2",
+      "sub": "still seen from above",
+      "b": 0.95,
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "labAt": [
+       "above",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 57,
+    "flat": true
+   },
+   "start": 97.044,
+   "dur": 5.406,
+   "cues": {
+    "above": 3.145,
+    "L_p3_20": 0.0,
+    "E_p3_20": 5.056
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_20"
+   ],
+   "snd": [
+    [
+     "paper",
+     97.044
+    ]
+   ]
+  },
+  {
+   "name": "to3d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Sam Houser \"was always keen to see the Grand Theft Auto series move to [[3D]]\"",
+      "by": "Aaron Garbut, Rockstar North, to GamesRadar+",
+      "at": 0.25,
+      "s": 60,
+      "wt": 400,
+      "out": 7.6
+     },
+     {
+      "k": "zphoto",
+      "src": "gta3_shot4",
+      "at": 8.05,
+      "credit": "Grand Theft Auto III, 2001 \u00b7 Image: Rockstar Games (rockstargames.com/games/grandtheftauto3)",
+      "label": "PlayStation 2",
+      "b": 0.85,
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "labAt": [
+       "ps2",
+       0
+      ]
+     }
+    ],
+    "seed": 58
+   },
+   "start": 102.45,
+   "dur": 9.982,
+   "cues": {
+    "ag": 1.713,
+    "sam": 2.512,
+    "ps2": 8.4,
+    "L_p3_21": 0.0,
+    "E_p3_21": 5.596,
+    "L_p3_22": 5.946,
+    "E_p3_22": 9.382
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_21",
+    "p3_22"
+   ],
+   "snd": [
+    [
+     "paper",
+     110.3
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 112.432,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 9.0,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_01.wav",
+   "text": "The buyer was Take-Two Interactive, a games publisher based in New York."
+  },
+  {
+   "id": "p3_02",
+   "start": 13.546,
+   "dur": 4.786,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_02.wav",
+   "text": "In March 1998, it took over almost everything BMG Interactive owned."
+  },
+  {
+   "id": "p3_03",
+   "start": 18.732,
+   "dur": 5.596,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_03.wav",
+   "text": "It didn't pay in cash. It paid in shares: 1,850,000 of them."
+  },
+  {
+   "id": "p3_04",
+   "start": 24.628,
+   "dur": 3.436,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_04.wav",
+   "text": "And with them came the rights to Grand Theft Auto."
+  },
+  {
+   "id": "p3_05",
+   "start": 28.464,
+   "dur": 6.406,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_05.wav",
+   "text": "In the year to October 1998, it sold more than 630,000 copies for Take-Two."
+  },
+  {
+   "id": "p3_06",
+   "start": 35.27,
+   "dur": 2.086,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_06.wav",
+   "text": "And the people came too."
+  },
+  {
+   "id": "p3_07",
+   "start": 37.656,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_07.wav",
+   "text": "Sam Houser and his brother Dan moved from London to New York."
+  },
+  {
+   "id": "p3_08",
+   "start": 42.232,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_08.wav",
+   "text": "With three other Take-Two employees, Terry Donovan, Jamie King and Gary Foreman, they set up a new label."
+  },
+  {
+   "id": "p3_09",
+   "start": 48.498,
+   "dur": 2.086,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_09.wav",
+   "text": "They called it Rockstar Games."
+  },
+  {
+   "id": "p3_10",
+   "start": 51.484,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_10.wav",
+   "text": "Take-Two's annual report spelled out who it was for: the youth market."
+  },
+  {
+   "id": "p3_11",
+   "start": 56.03,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_11.wav",
+   "text": "It would be marketed alongside music, magazines and sport, to the same young audience."
+  },
+  {
+   "id": "p3_12",
+   "start": 60.996,
+   "dur": 3.436,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_12.wav",
+   "text": "But the studio in Scotland wasn't part of the deal."
+  },
+  {
+   "id": "p3_13",
+   "start": 64.732,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_13.wav",
+   "text": "DMA had its own owners, and by 1999 it belonged to the French publisher Infogrames."
+  },
+  {
+   "id": "p3_14",
+   "start": 70.998,
+   "dur": 3.166,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_14.wav",
+   "text": "In September 1999, Take-Two bought it."
+  },
+  {
+   "id": "p3_15",
+   "start": 74.514,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_15.wav",
+   "text": "Take-Two's own annual report says what it paid for the shares."
+  },
+  {
+   "id": "p3_16",
+   "start": 79.09,
+   "dur": 1.276,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_16.wav",
+   "text": "One pound."
+  },
+  {
+   "id": "p3_17",
+   "start": 80.716,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_17.wav",
+   "text": "It also took on about $12.3 million of DMA's debt."
+  },
+  {
+   "id": "p3_18",
+   "start": 85.462,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_18.wav",
+   "text": "The studio behind Grand Theft Auto, for a pound and its debts."
+  },
+  {
+   "id": "p3_19",
+   "start": 90.238,
+   "dur": 6.406,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_19.wav",
+   "text": "By the end of October 1999, the sequel, Grand Theft Auto 2, had shipped more than a million copies."
+  },
+  {
+   "id": "p3_20",
+   "start": 97.044,
+   "dur": 5.056,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_20.wav",
+   "text": "But it still looked down on the city from directly above, just like the first one."
+  },
+  {
+   "id": "p3_21",
+   "start": 102.45,
+   "dur": 5.596,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_21.wav",
+   "text": "According to Rockstar North's Aaron Garbut, Sam Houser was always keen to take the series into 3D."
+  },
+  {
+   "id": "p3_22",
+   "start": 108.396,
+   "dur": 3.436,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p3_22.wav",
+   "text": "The next one would be made for the PlayStation 2."
+  }
+ ],
+ "t0": 330.263
+}

@@ -1,4 +1,4 @@
-# The Story of Rockstar Games: script (first part)
+# The Story of Rockstar Games: script
 
 - `co01` In one day, a single video game sold $3.79 billion.  _[S1]_
 - `co02` Its publisher says no film, no album and no game had ever sold that much on its first day.  _[S1]_
@@ -30,3 +30,258 @@
 - `p1_16` One of the people checking DMA's work there was a young producer called Sam Houser.  _[S10 S12]_
 - `p1_17` To launch the game, BMG hired one of Britain's most famous publicists.  _[S10]_
 - `p1_18` His job was to make people angry.  _[S10]_
+- `p2_01` His name was Max Clifford.  _[S10]_
+- `p2_02` Years later, one of DMA's programmers said Clifford "designed all the outcry".  _[S10b]_
+- `p2_03` And that it "pretty much guaranteed MPs would get involved".  _[S10b]_
+- `p2_04` David Jones remembers Clifford at their first meeting: "I understand exactly what you're facing. Here's how we'll basically just leverage it."  _[S10b]_
+- `p2_05` And, Jones says, every word he said came true.  _[S10b]_
+- `p2_06` It started with small stories, planted in the papers.  _[S10b]_
+- `p2_07` One turned a developer's minor car scrape into a driving ban.  _[S10b]_
+- `p2_08` Another claimed thousands of copies had been stolen from a warehouse.  _[S10b]_
+- `p2_09` Jones later called that one "a nice little plant story".  _[S10b]_
+- `p2_10` Then came the big headlines.  _[S10b]_
+- `p2_11` The Daily Mail: "Criminal computer game that glorifies hit and run thugs."  _[S10b]_
+- `p2_12` The News of the World: "Ban criminal video game."  _[S10b]_
+- `p2_13` And months before anyone could buy it, the game reached Parliament.  _[S10b S13]_
+- `p2_14` On the 20th of May 1997, it came up in the House of Lords.  _[S13]_
+- `p2_15` Lord Campbell of Croy asked whether it was true that it included thefts of cars, joyriding and hit-and-run accidents.  _[S13 S10b]_
+- `p2_16` And whether there would be nothing to stop children from buying it.  _[S10b]_
+- `p2_17` The government's answer: the game hadn't even been sent to the British Board of Film Classification yet.  _[S13]_
+- `p2_18` If the board refused it a certificate, the minister said, selling it would be against the law.  _[S13]_
+- `p2_19` The board said its subject matter was unprecedented.  _[S10b]_
+- `p2_20` But the game was never really in danger. It got an 18.  _[S10b]_
+- `p2_21` Brazil went further. There, it was banned.  _[S10 S10b]_
+- `p2_23` In Britain, it went on sale that November, days after the first big headlines.  _[S10b]_
+- `p2_24` That Christmas, it sold half a million copies in Britain alone.  _[S10b]_
+- `p2_25` Around the world, a million more.  _[S10b]_
+- `p2_22` In America, BMG's own US arm had pushed to cancel it. It came out there anyway, a few months after that push.  _[S10b]_
+- `p2_26` In January 1998, it was back in the House of Lords.  _[S10b S13]_
+- `p2_27` Lord Avebury said his twelve-year-old son had played the demo.  _[S10b]_
+- `p2_29` At DMA, nobody had expected any of this.  _[S10b]_
+- `p2_30` "We never believed that it would actually cause that much trouble," Keith Hamilton said.  _[S10b]_
+- `p2_31` Mike Dailly, who built the game's engine, was blunter: "We tended to think of the politicians as idiots."  _[S10 S10b]_
+- `p2_31b` And: "Calling it a murder simulator just showed how ignorant they were, and we knew it."  _[S10b]_
+- `p2_32` And David Jones says the team never set out to cause controversy. It was BMG that made it part of the marketing.  _[S10b]_
+- `p2_33` It worked. And four months after the launch, BMG sold its games business.  _[S14 S10b]_
+- `p3_01` The buyer was Take-Two Interactive, a games publisher based in New York.  _[S14 S16]_
+- `p3_02` In March 1998, it took over almost everything BMG Interactive owned.  _[S14]_
+- `p3_03` It didn't pay in cash. It paid in shares: 1,850,000 of them.  _[S14]_
+- `p3_04` And with them came the rights to Grand Theft Auto.  _[S14]_
+- `p3_05` In the year to October 1998, it sold more than 630,000 copies for Take-Two.  _[S14]_
+- `p3_06` And the people came too.  _[S12]_
+- `p3_07` Sam Houser and his brother Dan moved from London to New York.  _[S12]_
+- `p3_08` With three other Take-Two employees, Terry Donovan, Jamie King and Gary Foreman, they set up a new label.  _[S50]_
+- `p3_09` They called it Rockstar Games.  _[S50 S12]_
+- `p3_10` Take-Two's annual report spelled out who it was for: the youth market.  _[S16]_
+- `p3_11` It would be marketed alongside music, magazines and sport, to the same young audience.  _[S16]_
+- `p3_12` But the studio in Scotland wasn't part of the deal.  _[S14 S17]_
+- `p3_13` DMA had its own owners, and by 1999 it belonged to the French publisher Infogrames.  _[S17]_
+- `p3_14` In September 1999, Take-Two bought it.  _[S16 S17]_
+- `p3_15` Take-Two's own annual report says what it paid for the shares.  _[S16]_
+- `p3_16` One pound.  _[S16]_
+- `p3_17` It also took on about $12.3 million of DMA's debt.  _[S16]_
+- `p3_18` The studio behind Grand Theft Auto, for a pound and its debts.  _[S16]_
+- `p3_19` By the end of October 1999, the sequel, Grand Theft Auto 2, had shipped more than a million copies.  _[S16]_
+- `p3_20` But it still looked down on the city from directly above, just like the first one.  _[S16]_
+- `p3_21` According to Rockstar North's Aaron Garbut, Sam Houser was always keen to take the series into 3D.  _[S43]_
+- `p3_22` The next one would be made for the PlayStation 2.  _[S15]_
+- `p4_01` It would be a whole city that streamed in around you as you moved through it.  _[S43]_
+- `p4_02` Rockstar called it Liberty City.  _[S52]_
+- `p4_02b` Rockstar's own page still calls it the place where it all began.  _[S52]_
+- `p4_03` Grand Theft Auto III was due on the PlayStation 2 in September 2001.  _[S18]_
+- `p4_04` Then came the 11th of September.  _[S18]_
+- `p4_05` Take-Two's New York office didn't reopen until the following Monday, the 17th.  _[S18]_
+- `p4_06` The game was pushed back to the second half of October.  _[S18]_
+- `p4_07` Take-Two said it contained content it now deemed inappropriate, given recent events.  _[S18]_
+- `p4_08` Rockstar later said the finished game was about one percent different.  _[S38]_
+- `p4_09` One mission that referenced terrorists was removed. A few cars, a few lines from pedestrians and some radio were changed.  _[S38]_
+- `p4_10` And the box changed. The European cover, Rockstar said, was too raw for America after 9/11.  _[S38]_
+- `p4_11` So it was redesigned, in what became Rockstar's signature style.  _[S38]_
+- `p4_12` Grand Theft Auto III came out on the 22nd of October 2001.  _[S43]_
+- `p4_13` In just over a year, it sold about eight million copies.  _[S15]_
+- `p4_14` In Take-Two's 2002 financial year, that one game was 30 percent of everything the company sold.  _[S15]_
+- `p4_15` Take-Two's sales jumped 77 percent, to $794 million.  _[S15]_
+- `p4_16` And DMA got a new name to match: Rockstar North.  _[S15]_
+- `p4_17` Rockstar didn't slow down.
+- `p4_18` A year later, it released Vice City.  _[S15]_
+- `p4_19` Rockstar's own description: "Welcome to the 1980s. From the decade of big hair, excess, and pastel suits."  _[S51]_
+- `p4_20` It came out two days before the end of Take-Two's financial year, and still made up 7.6 percent of that year's sales.  _[S15]_
+- `p4_21` Two years later came San Andreas.  _[S41]_
+- `p4_22` Carl Johnson, coming home to a city tearing itself apart with gang trouble, drugs and corruption.  _[S52]_
+- `p4_23` In North America alone, it sold more than seven million copies by the end of 2005.  _[S41]_
+- `p4_24` Grand Theft Auto was now 38 percent of everything Take-Two sold.  _[S41]_
+- `p4_25` And then, in the summer of 2005, players found something hidden on the disc.  _[S20]_
+- `p5_01` It was a small program for the PC version of San Andreas, posted online by players. They called it Hot Coffee.  _[S20]_
+- `p5_02` It unlocked a sex mini-game that you couldn't normally reach.  _[S20]_
+- `p5_03` On the PlayStation 2 and the Xbox, it took a modified console or an add-on, special software and cheat codes. But it could be done there too.  _[S20]_
+- `p5_04` So who had made those scenes?
+- `p5_05` On the 13th of July 2005, Rockstar gave its answer.  _[S21]_
+- `p5_06` It said the modification was "the work of a determined group of hackers".  _[S21]_
+- `p5_07` Hackers who had taken the game apart, then recombined, recompiled and altered its source code.  _[S21]_
+- `p5_08` One week later, America's ratings board, the ESRB, finished its own investigation.  _[S19]_
+- `p5_09` It found the sexual material on the final discs, fully rendered and unmodified.  _[S19]_
+- `p5_10` In other words, the patch hadn't created the scenes. It had unlocked them.  _[S19]_
+- `p5_11` The ESRB's president said the credibility of the game's original rating had been seriously undermined.  _[S19]_
+- `p5_12` Its M for Mature rating was revoked, with immediate effect. San Andreas was now rated Adults Only.  _[S19]_
+- `p5_13` Many of America's biggest retailers pulled it from their shelves.  _[S20]_
+- `p5_14` Shops were told to stop selling it. A new version went out without the hidden content, and PC players got a patch.  _[S19]_
+- `p5_15` Take-Two said the returns cost it $24.5 million.  _[S20]_
+- `p5_16` Then came the lawyers.  _[S41]_
+- `p5_17` Buyers filed class actions. The Los Angeles City Attorney sued. And the Federal Trade Commission opened an inquiry.  _[S41]_
+- `p5_18` The FTC said the companies had advertised the Mature rating without disclosing what was hidden on the disc.  _[S20]_
+- `p5_19` In June 2006, Take-Two and Rockstar settled with it. There was no fine.  _[S20]_
+- `p5_20` But from then on, everything in a game had to be reviewed before it went to the ratings board.  _[S20]_
+- `p5_21` The FTC's Lydia Parnes: "Parents have the right to rely on the accuracy of the entertainment rating system."  _[S20]_
+- `p5_22` The class actions were settled the next year.  _[S45]_
+- `p5_23` Buyers who swore they had been "offended and upset" could claim $35, with proof of purchase.  _[S45]_
+- `p5_24` The kind of outrage that once sold the first game had finally cost Rockstar real money.  _[S10b S20]_
+- `p5_24k` In America, Rockstar had a long-running opponent: a Florida lawyer called Jack Thompson, known for campaigning against violent video games.  _[S58]_
+- `p5_24l` He tried to stop another Rockstar game, Bully, in a Florida court, and failed.  _[S57]_
+- `p5_24m` When he threatened to go after Manhunt 2 and Grand Theft Auto IV as well, Take-Two sued him.  _[S57]_
+- `p5_24n` In April 2007, they settled. He agreed not to sue, or threaten to sue, over the games. He kept the right to criticise them.  _[S57]_
+- `p5_24o` In September 2008, the Florida Supreme Court permanently disbarred him. A referee had found "utter disregard to the administration of justice".  _[S58]_
+- `p5_24b` And in Britain, the censors weren't finished with Rockstar.  _[S56]_
+- `p5_24c` In June 2007, the British Board of Film Classification refused to classify another Rockstar game, Manhunt 2.  _[S56]_
+- `p5_24d` Without a certificate, it couldn't legally be sold in Britain.  _[S56 S13]_
+- `p5_24e` The board called that "a very serious and rare action", and pointed to the game's "unremitting bleakness and callousness of tone".  _[S56]_
+- `p5_24f` Rockstar cut the game and sent it back. Rejected again.  _[S56]_
+- `p5_24g` So it appealed, and won, by four votes to three.  _[S56]_
+- `p5_24h` The board went to the High Court, which threw that decision out.  _[S56]_
+- `p5_24i` The appeal was heard again. Rockstar won again, four votes to three.  _[S56]_
+- `p5_24j` In March 2008, Manhunt 2 got its 18.  _[S56]_
+- `p5_25` And the company that owned Rockstar had a scandal of its own.  _[S44]_
+- `p6_01` In February 2007, Take-Two's former chairman and chief executive, Ryan Brant, pleaded guilty to a felony.  _[S44]_
+- `p6_02` Falsifying business records.  _[S44]_
+- `p6_03` The SEC said that for years he had looked back and picked the dates of stock option grants, choosing days when the share price had been low.  _[S44]_
+- `p6_04` He agreed to pay $6.3 million, and was barred for life from being an officer or director of a public company.  _[S44]_
+- `p6_05` Take-Two had to restate years of its results.  _[S47]_
+- `p6_06` In March 2007, its shareholders revolted, and voted in a whole new board.  _[S47]_
+- `p6_07` The new chairman was Strauss Zelnick.  _[S47]_
+- `p6_08` Less than a year later, someone tried to buy the whole company.  _[S22]_
+- `p6_09` In February 2008, Electronic Arts offered $26 a share. About $2 billion.  _[S22]_
+- `p6_10` Take-Two said no.  _[S22]_
+- `p6_11` So EA went hostile, and took its offer straight to Take-Two's shareholders.  _[S22]_
+- `p6_12` Zelnick kept calling it inadequate.  _[S22]_
+- `p6_13` After Take-Two's board approved a new pay package for its managers, the offer was worth $25.74 a share.  _[S22]_
+- `p6_14` And Take-Two had something big coming: Grand Theft Auto IV.  _[S39]_
+- `p6_15` It came out on the 29th of April 2008.  _[S39]_
+- `p6_16` Day one: 3.6 million copies, and $310 million.  _[S23]_
+- `p6_17` Week one: about six million copies, and more than $500 million.  _[S39]_
+- `p6_18` Zelnick called it "the largest launch in the history of interactive entertainment".  _[S23]_
+- `p6_19` In September 2008, EA gave up.  _[S22]_
+- `p6_20` Its statement: "EA has decided not to make a proposal to acquire Take-Two and has terminated discussions with Take-Two."  _[S22]_
+- `p6_21` Rockstar stayed where it was.
+- `p7_01` In November 2012, Rockstar revealed how its next game would work.  _[S48]_
+- `p7_02` Grand Theft Auto V would have three main characters instead of one: Michael, Franklin and Trevor.  _[S48]_
+- `p7_03` And you could switch between them at almost any time.  _[S48]_
+- `p7_04` Their city: Los Santos.  _[S48]_
+- `p7_05` It came out in September 2013.  _[S40]_
+- `p7_06` On its first day, it sold more than $800 million worth, worldwide.  _[S40]_
+- `p7_07` Take-Two said it was the biggest first day in the history of the company, and of the series.  _[S40]_
+- `p7_08` Three days in, it passed a billion dollars.  _[S24]_
+- `p7_09` Take-Two said it believed no entertainment property, no game and no film, had ever got there faster.  _[S24]_
+- `p7_10` Strauss Zelnick called Grand Theft Auto "a cultural phenomenon".  _[S24]_
+- `p7_11` And it kept going.
+- `p7_12` In 2025, more than eleven years later, Grand Theft Auto V and its online world were still among the biggest contributors to Take-Two's bookings.  _[S55]_
+- `p7_13` By November 2026, Grand Theft Auto V had sold nearly 235 million copies.  _[S1]_
+- `p7_14` In 2018, Rockstar released a western, Red Dead Redemption 2.  _[S35 S25]_
+- `p7_15` Its first three days: more than $725 million.  _[S35]_
+- `p7_16` Take-Two called it "the single-biggest opening weekend in the history of entertainment".  _[S35]_
+- `p7_17` But just before it came out, one interview changed how people saw Rockstar.  _[S25 S32]_
+- `p8_01` In October 2018, shortly before Red Dead Redemption 2's release, Dan Houser spoke to Vulture.  _[S25]_
+- `p8_02` He suggested the team had worked 100-hour weeks, several times that year.  _[S25]_
+- `p8_03` Within days, he clarified it.  _[S25]_
+- `p8_04` The 100-hour weeks, he said, were the senior writing team: four people, including himself.  _[S25]_
+- `p8_05` "Three weeks, not years."  _[S25]_
+- `p8_06` And: "We don't ask or expect anyone to work anything like this."  _[S25]_
+- `p8_07` Then Kotaku spoke to 77 people who worked, or had worked, at Rockstar.  _[S32]_
+- `p8_08` None of them said they'd worked 100-hour weeks.  _[S32]_
+- `p8_09` But many described weeks of 55 to 60 hours, for months, sometimes years.  _[S32]_
+- `p8_10` Several said the overtime was mandatory. Others said it was voluntary, but expected.  _[S32]_
+- `p8_11` One tester at Rockstar Lincoln wrote that the department had been on mandatory overtime since August 2017.  _[S32]_
+- `p8_12` Rockstar answered with its own numbers: average weeks of between 42 and 46 hours in 2018.  _[S32]_
+- `p8_13` It said some of the stories were exaggerated.  _[S32]_
+- `p8_14` Some staff did say things had improved. A few called this the easiest crunch they had been through.  _[S32]_
+- `p8_15` Rockstar Lincoln told its testers overtime would no longer be mandatory. And people who left before release were now credited on Rockstar's website.  _[S32]_
+- `p8_16` By then, one of the most important people at Rockstar was long gone.  _[S29]_
+- `p8_17` Leslie Benzies had been the president of Rockstar North, the studio that made Grand Theft Auto.  _[S29]_
+- `p8_18` In April 2016, he sued, for $150 million in unpaid royalties.  _[S29]_
+- `p8_19` His complaint said he'd been talked into a sabbatical in 2014.  _[S29]_
+- `p8_20` And that while he was away, the Housers redirected royalty payments to themselves.  _[S29]_
+- `p8_21` When he asked why he'd been paid nothing, he says he was told: "Sam thinks you've had enough."  _[S29]_
+- `p8_22` Rockstar said his claims were "entirely without merit", and that his exit stemmed from "significant performance and conduct issues".  _[S29]_
+- `p8_23` Take-Two sued him back.  _[S29]_
+- `p8_24` In 2018, a New York court threw out part of his claim, and let the rest of it go on.  _[S33]_
+- `p8_25` Then, in February 2020, Take-Two told investors that Dan Houser was leaving, after an extended break.  _[S36]_
+- `p8_26` His last day was the 11th of March, 2020.  _[S36]_
+- `p8_27` Of the two brothers from London, only Sam was left.  _[S36 S1]_
+- `p8_28` And two years later, the next Grand Theft Auto was stolen.  _[S3]_
+- `p9_01` By 2022, a hacking group called Lapsus$ had broken into some of the biggest names in tech.  _[S46]_
+- `p9_02` Uber listed some of them: Microsoft, Cisco, Samsung, Nvidia and Okta.  _[S46]_
+- `p9_03` Uber knew, because in September 2022, it had just been hit itself.  _[S46 S3b]_
+- `p9_04` It said it believed the attacker was linked to Lapsus$, and that there were reports the same attacker had breached Rockstar Games.  _[S46]_
+- `p9_04b` Uber later put its loss at about $2.8 million.  _[S3b]_
+- `p9_05` The attacker was a British teenager.  _[S3 S42]_
+- `p9_06` He was already on bail, over a hack on Nvidia.  _[S3]_
+- `p9_07` In February 2022, a terabyte of Nvidia's data had been stolen, followed by a ransom demand.  _[S3b]_
+- `p9_08` Other hackers had exposed him online. So the police moved him into a budget hotel, for his own safety.  _[S3]_
+- `p9_09` Room M15, at the Travelodge in Bicester.  _[S3]_
+- `p9_10` On the 16th of September, he got into Rockstar.  _[S3]_
+- `p9_11` Not with some brilliant exploit. By pretending to be a worker who had lost their password.  _[S3b]_
+- `p9_12` He ended up inside a contractor's account.  _[S3b]_
+- `p9_13` The next day, he downloaded videos, design documents and source code.  _[S3b]_
+- `p9_14` On the 18th, around 90 videos of an early Grand Theft Auto VI were on a fan forum, posted under a name that referred to the Uber hack.  _[S6 S3b]_
+- `p9_15` Then he went onto Rockstar's own Slack, and threatened to release the source code unless the company contacted him.  _[S3b S30]_
+- `p9_16` By the 19th, Rockstar had cut him off, and reported it to the FBI.  _[S3b]_
+- `p9_17` It confirmed a network intrusion, and that early footage of the next Grand Theft Auto had been taken.  _[S7]_
+- `p9_18` At 9 p.m. on the 22nd, police were waiting outside room M15.  _[S3b S42]_
+- `p9_19` They arrested a 17-year-old on suspicion of hacking. His iPhone was under the bed covers.  _[S42 S3b]_
+- `p9_20` At the trial, Take-Two's chief legal officer said the leak would "spoil our marketing".  _[S3b]_
+- `p9_21` The company had spent more than $1.5 million on legal and communications firms, and more than $2 million on outside vendors.  _[S3]_
+- `p9_22` He was found unfit to stand trial. So the jury decided only one thing: whether he had done it.  _[S4]_
+- `p9_23` In August 2023, after seven weeks, it found that he had.  _[S4 S3b]_
+- `p9_24` In December, he was ordered to be held in hospital indefinitely, until a mental health tribunal says he can leave.  _[S30]_
+- `p9_25` A mental health assessment said he still intended to return to cybercrime as soon as possible.  _[S30]_
+- `p9_26` Fifteen months after the leak, Rockstar was ready to show the game properly.  _[S49]_
+- `p10_01` The first trailer for Grand Theft Auto VI was set for 9 a.m. in New York, on the 5th of December 2023.  _[S49]_
+- `p10_02` It leaked the night before.  _[S49 S31]_
+- `p10_03` So Rockstar put it out early, with a post: "Our trailer has leaked so please watch the real thing on YouTube."  _[S31]_
+- `p10_04` It showed the state of Leonida, home to the white beaches and neon streets of Vice City.  _[S49 S54]_
+- `p10_05` And a year: 2025.  _[S49]_
+- `p10_06` In 24 hours, it was watched more than 90 million times on YouTube.  _[S28]_
+- `p10_07` Guinness World Records said no non-music video had ever been watched that much on YouTube in a single day.  _[S28]_
+- `p10_08` Then 2025 slipped.  _[S34]_
+- `p10_09` On the 2nd of May 2025, Rockstar moved the game to the 26th of May 2026.  _[S34]_
+- `p10_10` "We are very sorry that this is later than you expected," it said.  _[S34]_
+- `p10_11` Four days later came the second trailer.  _[S37]_
+- `p10_12` Rockstar said it passed 475 million views across every platform, and called it the biggest video launch of all time.  _[S37]_
+- `p10_13` Then, in November 2025, it slipped again. To the 19th of November 2026.  _[S27]_
+- `p10_14` "These extra months," Rockstar said, "will allow us to finish the game with the level of polish you have come to expect and deserve."  _[S27]_
+- `p10_15` And that same week, a different kind of story was coming out of Rockstar.  _[S26 S53]_
+- `p10_16` At the end of October, it had fired a group of its own staff.  _[S26]_
+- `p10_17` The IWGB union says more than 30 people were fired, in the UK and Canada, and that they were in a private union chat.  _[S26 S53]_
+- `p10_18` It called it "a brazen act of illegal union busting".  _[S26]_
+- `p10_19` Rockstar says they were "distributing and discussing confidential information in a public forum".  _[S26]_
+- `p10_20` And that it was "in no way related to people's right to join a union".  _[S26]_
+- `p10_21` Take-Two said they were fired for gross misconduct, and no other reason.  _[S26]_
+- `p10_22` On the 6th of November, the union protested outside Take-Two's offices in London.  _[S53]_
+- `p10_23` A source told The Register the chat had been backed up and handed to the union's barrister, and that nothing game-related was revealed in it.  _[S53]_
+- `p10_24` A year later, the game came out.  _[S1]_
+- `p11_01` On Thursday the 19th of November 2026, Grand Theft Auto VI went on sale.  _[S2]_
+- `p11_02` It started at midnight in New Zealand.  _[S2]_
+- `p11_03` Before it was even out, 32.5 million copies had been sold.  _[S1]_
+- `p11_04` On day one, Take-Two estimates, retail sales reached $3.79 billion.  _[S1]_
+- `p11_05` A new record, it says, for entertainment across any medium.  _[S1]_
+- `p11_06` Critics gave it 99 on Metacritic.  _[S1]_
+- `p11_07` Sam Houser: "It is with immense gratitude that we enter a new chapter of Rockstar Games."  _[S1]_
+- `p11_08` Grand Theft Auto, as a series, has now sold nearly 480 million copies.  _[S1]_
+- `p11_09` Red Dead Redemption, nearly 118 million.  _[S1]_
+- `p11_10` It started in Dundee, as a cops and robbers game where you played the policeman.  _[S9]_
+- `p11_11` The team turned it around.  _[S9]_
+- `p11_12` A publicist made it notorious.  _[S10b]_
+- `p11_13` A label in New York made it huge.  _[S12 S15]_
+- `p11_14` And along the way: hidden scenes on a disc, a hostile takeover, 100-hour weeks, a lawsuit, a stolen game, two delays, and a fight with a union.
+- `p11_15` And at the end of it, by its publisher's count, the biggest launch in the history of entertainment.  _[S1]_
+- `p11_16` Almost thirty years on, one thing hasn't changed. You play the criminal.  _[S9]_
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

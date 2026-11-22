@@ -37,13 +37,28 @@ L = [
  (1, 'p1_17', "To launch the game, BMG hired one of Britain's most famous publicists.", None, 'S10'),
  (1, 'p1_18', 'His job was to make people angry.', None, 'S10'),
 ]
+import sys; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from script_rest import L2, PARTS, EDITS
+L = L + L2
 CHUNKS = [('k01', [l[1] for l in L if l[0] == 0]), ('k02', [l[1] for l in L if l[0] == 1])]
+# chapters 2 to 12: one ElevenLabs chunk per chapter, split at a line boundary when a chapter is over 1,750 characters
+_n = 3
+for ch in sorted({l[0] for l in L2}):
+    cur, size = [], 0
+    for c, i, d, e, s_ in [l for l in L2 if l[0] == ch]:
+        t = len(e or d) + 1
+        if cur and size + t > 1750: CHUNKS.append((f'k{_n:02d}', cur)); _n += 1; cur, size = [], 0
+        cur.append(i); size += t
+    CHUNKS.append((f'k{_n:02d}', cur)); _n += 1
 if __name__ == '__main__':
     os.makedirs(f'{ROOT}/tts/ev/vincent', exist_ok=True)
-    json.dump([[c, i, d] for c, i, d, e, s in L], open(f'{ROOT}/tts/vo.json', 'w'), indent=0)
+    json.dump([[c, i, EDITS.get(i, {}).get('text', d)] for c, i, d, e, s in L], open(f'{ROOT}/tts/vo.json', 'w'), indent=0)   # display text after take edits
+    json.dump(EDITS, open(f'{ROOT}/tts/ev/vincent/edits.json', 'w'), indent=1)
     json.dump({i: (e or d) for c, i, d, e, s in L}, open(f'{ROOT}/tts/ev/el_text.json', 'w'), indent=0)
     json.dump([{'id': k, 'lines': ls} for k, ls in CHUNKS], open(f'{ROOT}/tts/ev/vincent/chunks.json', 'w'), indent=1)
     with open(f'{ROOT}/script/script.md', 'w') as f:
-        f.write('# The Story of Rockstar Games: script (first part)\n\n')
-        for c, i, d, e, s in L: f.write(f'- `{i}` {d}' + (f'  _[{s}]_' if s else '') + '\n')
+        f.write('# The Story of Rockstar Games: script\n\n')
+        for c, i, d, e, s in L:
+            if EDITS.get(i, {}).get('drop'): continue
+            f.write(f'- `{i}` {EDITS.get(i, {}).get("text", d)}' + (f'  _[{s}]_' if s else '') + '\n')
     print(len(L), 'lines,', sum(len(d.split()) for c, i, d, e, s in L), 'words')

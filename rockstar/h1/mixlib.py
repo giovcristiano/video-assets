@@ -205,5 +205,6 @@ def master(silences=(), fade_out=None):
     fo = int((fade_out or .35) * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.5
     pk = np.abs(mix).max(); mix = np.tanh(mix * 1.15) / np.tanh(1.15) * .97 if pk > .97 else mix
     sf.write(OUT, mix, SR, subtype='PCM_16')
-    for nm, x in (('vo', vo_st), ('music', music), ('sfx', sfx_m)): sf.write(OUT.replace('.wav', f'_{nm}.wav'), np.clip(x, -1, 1), SR, subtype='PCM_16')
+    if not os.environ.get('H1_NOSTEMS'):     # the full film skips the stems (disk)
+        for nm, x in (('vo', vo_st), ('music', music), ('sfx', sfx_m)): sf.write(OUT.replace('.wav', f'_{nm}.wav'), np.clip(x, -1, 1), SR, subtype='PCM_16')
     print('wrote', OUT, 'len', round(N / SR, 1), 's peak', round(float(pk), 2), 'sfx events', len(LOG))

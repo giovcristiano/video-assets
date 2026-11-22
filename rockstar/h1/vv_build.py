@@ -48,6 +48,17 @@ def cut_chunk(y, lines, rep):
         j, x = min(c, key=lambda q: abs(q[1][1] - est)); used = j; a.append(max(x[0] + .02, x[1] - LEAD)); b.append(x[0] + min(TRAIL, (x[1] - x[0]) / 2))
     last = np.flatnonzero(np.abs(y) > np.abs(y).max() * .03)[-1] / SR; b.append(min(n, last + TRAIL))
     return {l: (a[i], b[i]) for i, l in enumerate(lines)}, (al is not None), cost
+def cut_words(z, lid, cut, rep):
+    """take edit: remove the run of words `cut` (as words() gives them) from a line's audio, from just after the word before it to just
+    before the word after it, with a 15 ms crossfade -> (audio, seconds removed).  Unchanged if the words cannot be found."""
+    y16 = librosa.resample(z, orig_sr=SR, target_sr=SR16); ew = words(EL[lid]); al = align(y16, ew)
+    hit = [k for k in range(1, len(ew) - len(cut)) if ew[k:k + len(cut)] == cut]
+    if not al or not hit: rep.setdefault('edit_failed', []).append(lid); return z, 0.
+    i = hit[0]; t0 = al[i - 1][2] + .04; t1 = al[i + len(cut)][1] - .03
+    if t1 - t0 < .1: rep.setdefault('edit_failed', []).append(lid); return z, 0.
+    x = int(.015 * SR); A = z[:int(t0 * SR)]; B = z[int(t1 * SR):]; f = np.linspace(1, 0, x)
+    out = np.concatenate([A[:-x], A[-x:] * f + B[:x] * f[::-1], B[x:]])
+    rep.setdefault('edits', []).append((lid, ' '.join(cut), round(t0, 3), round(t1, 3))); return out, (len(z) - len(out)) / SR
 def cue_times(lid, y, rep):
     """every cue phrase of this line -> seconds from the start of the line file"""
     keys = [k for k in CACHE if k.split('|', 1)[0] == lid]
@@ -81,7 +92,7 @@ def word_times(lid, y, rep):
 if __name__ == '__main__':
     voice = sys.argv[1]; VD = f'{ROOT}/tts/ev/{voice}'; os.makedirs(f'{VD}/lines', exist_ok=True); CH = {c['id']: c for c in json.load(open(f'{VD}/chunks.json'))}
     ld = lambda n: json.load(open(f'{VD}/{n}.json')) if os.path.exists(f'{VD}/{n}.json') else {}
-    durs, cues, wt, rep = ld('durs'), ld('cues'), ld('words'), dict(disagree=[], nopause=[], nophrase=[], dtw_lines=[], unaligned=[], chunks={}); CD = ld('chunk_durs')
+    durs, cues, wt, rep = ld('durs'), ld('cues'), ld('words'), dict(disagree=[], nopause=[], nophrase=[], dtw_lines=[], unaligned=[], chunks={}); CD = ld('chunk_durs'); ED = ld('edits')
     for arg in sys.argv[2:]:
         path, ids = arg.split('='); ids = ids.split(','); tmp = f'{VD}/_in.wav'
         subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', path, '-ac', '1', '-ar', str(SR), '-c:a', 'pcm_s24le', tmp], check=True); x, _ = sf.read(tmp); os.remove(tmp)
@@ -98,11 +109,14 @@ if __name__ == '__main__':
             nxt = [seg[l][0] for l in lines[1:]] + [len(y) / SR]; kd = sum(sf.info(f'{ROOT}/tts/lines/{l}.wav').duration if os.path.exists(f'{ROOT}/tts/lines/{l}.wav') else 0 for l in lines) or 1; nd = 0
             for l, n in zip(lines, nxt):
                 a, b = seg[l]; e = min(b + .12, n - .01, len(y) / SR); z = y[int(a * SR):int(e * SR)].copy(); fi, fo = int(.006 * SR), int(.07 * SR); z[:fi] *= np.linspace(0, 1, fi); z[-fo:] *= np.linspace(1, 0, fo)
-                sf.write(f'{VD}/lines/{l}.wav', z, SR, subtype='PCM_16'); durs[l] = round(b - a, 3); nd += b - a; cues.update(cue_times(l, z, rep))
+                cl = 0.
+                if ED.get(l, {}).get('cut'): z, cl = cut_words(z, l, ED[l]['cut'], rep); EL[l] = ED[l].get('el', ED[l]['text']) if cl else EL[l]; V[l] = EL[l] if cl else V[l]   # the line now says the edited text
+                sf.write(f'{VD}/lines/{l}.wav', z, SR, subtype='PCM_16'); durs[l] = round(b - a - cl, 3); nd += b - a; cues.update(cue_times(l, z, rep))
                 w = word_times(l, z, rep)
                 if w: wt[l] = w
                 else: wt.pop(l, None)
             rep['chunks'][cid] = dict(dur=round(len(y) / SR, 1), lines=len(lines), aligned=ok, dtw_cost=round(cost, 3), speed_vs_old=round(nd / kd, 3)); print(cid, rep['chunks'][cid], flush=True)
     for n, o in (('durs', durs), ('cues', cues), ('words', wt), ('report', rep)): json.dump(o, open(f'{VD}/{n}.json', 'w'), indent=1)
     if not os.path.exists(f'{VD}/stretch.json'): json.dump({}, open(f'{VD}/stretch.json', 'w'))
+    print('take edits', rep.get('edits'), 'failed', rep.get('edit_failed'))
     print('lines', len(durs), 'cues', len(cues), '| boundary disagreements', rep['disagree'], '| no pause', rep['nopause'], '| phrase not found', rep['nophrase'], '| lines timed by warping', rep['dtw_lines'], '| lines with no word times (cues fall back to position in the text)', rep['unaligned'])

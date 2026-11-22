@@ -1,0 +1,868 @@
+{
+ "total": 141.394,
+ "scenes": [
+  {
+   "name": "part10",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 10,
+    "title": "Slipping",
+    "q": "Why does the most watched trailer in history [[keep slipping]]?",
+    "photo": "vi_leonida",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "set",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "set for 9 a.m., New York",
+      "text": "5 December [[2023]]",
+      "at": 0.25,
+      "s": 120,
+      "sub": "it leaked the night before",
+      "subAt": [
+       "leak",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 158
+   },
+   "start": 9.0,
+   "dur": 10.322,
+   "cues": {
+    "dec": 5.945,
+    "leak": 8.018,
+    "L_p10_01": 0.0,
+    "E_p10_01": 7.486,
+    "L_p10_02": 7.786,
+    "E_p10_02": 9.872
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_01",
+    "p10_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ]
+   ]
+  },
+  {
+   "name": "post",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "phone",
+      "at": 0.25,
+      "text": "Our trailer has leaked so please watch the real thing on YouTube:",
+      "typeAt": [
+       "post",
+       0.1
+      ],
+      "date": "4 December 2023",
+      "src": "Rockstar Games on X, 4 December 2023",
+      "logo": "M5.971 6.816h3.241c1.469 0 2.741-.448 2.741-2.084 0-1.3-1.117-1.576-2.19-1.576H6.748l-.777 3.66Zm12.834 8.753h5.168l-4.664 3.228.755 5.087-4.041-3.07L10.599 24l2.536-5.392s-2.95-3.075-2.947-3.075c-.198-.262-.265-.936-.265-1.226 0-.367.024-.739.049-1.134.028-.451.058-.933.058-1.476 0-1.338-.59-2.038-2.036-2.038H5.283l-1.18 5.525H.026L3.269 0h7.672c2.852 0 5.027.702 5.027 3.936 0 2.276-1.12 3.894-3.592 4.233v.045c1.162.276 1.598 1.062 1.598 2.527 0 .585-.018 1.098-.034 1.581-.015.428-.03.834-.03 1.243 0 .525.137 1.382.48 1.968h.567l3.028-5.06.82 5.096Zm-1.233-2.948-2.187 3.654h-3.457l2.103 2.189-1.73 3.672 3.777-2.218 2.976 2.263-.553-3.731 3.093-2.139h-3.43l-.592-3.69Z"
+     }
+    ],
+    "seed": 159,
+    "flat": true
+   },
+   "start": 19.322,
+   "dur": 7.006,
+   "cues": {
+    "early": 1.339,
+    "post": 2.155,
+    "L_p10_03": 0.0,
+    "E_p10_03": 6.406
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_03"
+   ],
+   "snd": [
+    [
+     "msg",
+     19.572
+    ],
+    [
+     "type",
+     21.577,
+     2.2,
+     16
+    ]
+   ]
+  },
+  {
+   "name": "leonida",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_leonida",
+      "at": 0.0,
+      "credit": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "label": "Leonida",
+      "sub": "\"Vice City, USA.\"",
+      "b": 0.9,
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "labAt": [
+       "leo",
+       -0.2
+      ],
+      "out": 6.539
+     },
+     {
+      "k": "zshot",
+      "src": "gd_2025",
+      "at": 6.989,
+      "w": 1500,
+      "hl": [],
+      "cap": "Game Developer, 5 December 2023"
+     }
+    ],
+    "seed": 160,
+    "flat": true
+   },
+   "start": 26.328,
+   "dur": 8.432,
+   "cues": {
+    "leo": 1.392,
+    "vc": 4.721,
+    "year": 7.289,
+    "L_p10_04": 0.0,
+    "E_p10_04": 5.326,
+    "L_p10_05": 5.626,
+    "E_p10_05": 7.982
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_04",
+    "p10_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     26.328
+    ],
+    [
+     "paper",
+     33.017
+    ]
+   ]
+  },
+  {
+   "name": "views",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "cur": "",
+      "to": 90421491,
+      "at": 0.25,
+      "dur": 3.55,
+      "s": 180,
+      "cap": "YouTube views in 24 hours",
+      "capAt": 0.1,
+      "deltas": 4,
+      "out": 4.216
+     },
+     {
+      "k": "zshot",
+      "src": "gwr_trailer",
+      "at": 4.666,
+      "w": 1500,
+      "hl": [],
+      "cap": "Guinness World Records, 6 December 2023"
+     }
+    ],
+    "seed": 161
+   },
+   "start": 34.76,
+   "dur": 11.502,
+   "cues": {
+    "n": 2.6,
+    "gwr": 4.866,
+    "L_p10_06": -0.0,
+    "E_p10_06": 4.516,
+    "L_p10_07": 4.866,
+    "E_p10_07": 11.002
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_06",
+    "p10_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     35.01,
+     38.56
+    ],
+    [
+     "land",
+     38.56
+    ],
+    [
+     "paper",
+     39.126
+    ]
+   ]
+  },
+  {
+   "name": "slip1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_leonida",
+      "at": 0.0,
+      "credit": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "b": 0.5,
+      "zoom": [
+       1.04,
+       1.0
+      ],
+      "out": 2.659
+     },
+     {
+      "k": "mission",
+      "fail": true,
+      "at": 1.009,
+      "sub": "Grand Theft Auto VI, in 2025",
+      "out": 6.579
+     },
+     {
+      "k": "zdate",
+      "top": "2 May 2025: the new date",
+      "text": "26 May [[2026]]",
+      "at": 7.029,
+      "s": 120,
+      "out": 8.957
+     },
+     {
+      "k": "zwords",
+      "text": "\"We are very sorry that this is later than you expected.\"",
+      "by": "Rockstar Games, 2 May 2025",
+      "at": 9.407,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 162
+   },
+   "start": 46.262,
+   "dur": 13.888,
+   "cues": {
+    "slip": 1.159,
+    "may2": 3.059,
+    "may26": 7.329,
+    "sorry": 9.707,
+    "L_p10_08": -0.0,
+    "E_p10_08": 2.086,
+    "L_p10_09": 2.436,
+    "E_p10_09": 8.842,
+    "L_p10_10": 9.192,
+    "E_p10_10": 13.438
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_08",
+    "p10_09",
+    "p10_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     46.262
+    ],
+    [
+     "sub",
+     47.271
+    ],
+    [
+     "ui",
+     53.291
+    ]
+   ]
+  },
+  {
+   "name": "trailer2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_trailer2",
+      "at": 0.0,
+      "credit": "Grand Theft Auto VI artwork \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "b": 0.55,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 3.369
+     },
+     {
+      "k": "cash",
+      "cur": "",
+      "to": 475000000,
+      "at": 3.819,
+      "dur": 1.6,
+      "s": 170,
+      "cap": "views across every platform (Rockstar's figure)",
+      "capAt": [
+       "n",
+       -0.6
+      ],
+      "sub": "\"the biggest video launch of all time\"",
+      "subAt": [
+       "big",
+       -0.2
+      ],
+      "deltas": 3,
+      "out": 9.892
+     },
+     {
+      "k": "zshot",
+      "src": "pcg_475",
+      "at": 10.342,
+      "w": 1300,
+      "hl": [],
+      "cap": "PC Gamer, 9 May 2025"
+     }
+    ],
+    "seed": 163
+   },
+   "start": 60.15,
+   "dur": 12.342,
+   "cues": {
+    "four": -0.0,
+    "n": 4.419,
+    "big": 8.089,
+    "L_p10_11": -0.0,
+    "E_p10_11": 2.626,
+    "L_p10_12": 2.926,
+    "E_p10_12": 10.142
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_11",
+    "p10_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     60.15
+    ],
+    [
+     "roll",
+     63.969,
+     65.569
+    ],
+    [
+     "land",
+     65.569
+    ],
+    [
+     "paper",
+     70.192
+    ]
+   ]
+  },
+  {
+   "name": "slip2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "engadget_nov",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "Engadget, November 2025",
+      "out": 2.926
+     },
+     {
+      "k": "zdate",
+      "top": "the new date",
+      "text": "19 November [[2026]]",
+      "at": 3.376,
+      "s": 120,
+      "out": 5.32
+     },
+     {
+      "k": "zwords",
+      "text": "\"These extra months will allow us to finish the game with the level of polish you have come to expect and deserve.\"",
+      "by": "Rockstar Games, November 2025",
+      "at": 5.77,
+      "s": 52,
+      "wt": 400
+     }
+    ],
+    "seed": 164
+   },
+   "start": 72.492,
+   "dur": 13.662,
+   "cues": {
+    "nov": 0.675,
+    "n19": 3.676,
+    "extra": 6.07,
+    "L_p10_13": -0.0,
+    "E_p10_13": 5.326,
+    "L_p10_14": 5.676,
+    "E_p10_14": 13.162
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_13",
+    "p10_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     72.492
+    ],
+    [
+     "ui",
+     75.868
+    ]
+   ]
+  },
+  {
+   "name": "fired",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "late October [[2025]]",
+      "at": 0.25,
+      "s": 110,
+      "sub": "Rockstar fires a group of its staff",
+      "subAt": [
+       "fired",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 165
+   },
+   "start": 86.154,
+   "dur": 9.782,
+   "cues": {
+    "week": 0.557,
+    "oct": 5.384,
+    "fired": 7.087,
+    "L_p10_15": -0.0,
+    "E_p10_15": 4.516,
+    "L_p10_16": 4.866,
+    "E_p10_16": 9.382
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_15",
+    "p10_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     86.404
+    ]
+   ]
+  },
+  {
+   "name": "union",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "vgc_fired",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "VGC, 6 November 2025",
+      "out": 8.933
+     },
+     {
+      "k": "zwords",
+      "text": "\"...a brazen act of illegal union busting\"",
+      "by": "the IWGB union",
+      "at": 9.383,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 166
+   },
+   "start": 95.936,
+   "dur": 12.532,
+   "cues": {
+    "iwgb": 0.284,
+    "n": 2.127,
+    "chat": 7.516,
+    "braz": 9.683,
+    "L_p10_17": -0.0,
+    "E_p10_17": 8.296,
+    "L_p10_18": 8.646,
+    "E_p10_18": 12.082
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_17",
+    "p10_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     95.936
+    ]
+   ]
+  },
+  {
+   "name": "rsside",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...distributing and discussing confidential information in a public forum\"",
+      "by": "Rockstar Games",
+      "at": 0.25,
+      "s": 56,
+      "wt": 400,
+      "out": 5.008
+     },
+     {
+      "k": "zwords",
+      "text": "\"This was in no way related to people's right to join a union...\"",
+      "by": "Rockstar Games",
+      "at": 5.458,
+      "s": 56,
+      "wt": 400,
+      "out": 10.987
+     },
+     {
+      "k": "zwords",
+      "text": "\"...for gross misconduct, and no other reason.\"",
+      "by": "a Take-Two spokesperson",
+      "at": 11.437,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 167
+   },
+   "start": 108.468,
+   "dur": 14.428,
+   "cues": {
+    "conf": 2.32,
+    "noway": 5.758,
+    "gross": 11.737,
+    "L_p10_19": -0.0,
+    "E_p10_19": 4.246,
+    "L_p10_20": 4.596,
+    "E_p10_20": 9.382,
+    "L_p10_21": 9.732,
+    "E_p10_21": 13.978
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_19",
+    "p10_20",
+    "p10_21"
+   ],
+   "snd": []
+  },
+  {
+   "name": "protest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "reg_protest",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "The Register, 6 November 2025",
+      "out": 4.986
+     },
+     {
+      "k": "zwords",
+      "top": "the union's side, from a source",
+      "text": "the chat backed up and given to the union's barrister:\nnothing game-related in it",
+      "at": 5.436,
+      "s": 50
+     }
+    ],
+    "seed": 168
+   },
+   "start": 122.896,
+   "dur": 13.122,
+   "cues": {
+    "nov": 0.39,
+    "reg": 5.636,
+    "game": 10.862,
+    "L_p10_22": -0.0,
+    "E_p10_22": 4.516,
+    "L_p10_23": 4.866,
+    "E_p10_23": 12.622
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_22",
+    "p10_23"
+   ],
+   "snd": [
+    [
+     "paper",
+     122.896
+    ]
+   ]
+  },
+  {
+   "name": "yearlater",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_launch",
+      "at": 0.0,
+      "credit": "Grand Theft Auto VI artwork \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "b": 0.6,
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     }
+    ],
+    "seed": 169,
+    "flat": true
+   },
+   "start": 136.018,
+   "dur": 3.626,
+   "cues": {
+    "came": 1.887,
+    "L_p10_24": -0.0,
+    "E_p10_24": 2.626
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_24"
+   ],
+   "snd": [
+    [
+     "paper",
+     136.018
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 139.644,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p10_01",
+   "start": 9.0,
+   "dur": 7.486,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_01.wav",
+   "text": "The first trailer for Grand Theft Auto VI was set for 9 a.m. in New York, on the 5th of December 2023."
+  },
+  {
+   "id": "p10_02",
+   "start": 16.786,
+   "dur": 2.086,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_02.wav",
+   "text": "It leaked the night before."
+  },
+  {
+   "id": "p10_03",
+   "start": 19.322,
+   "dur": 6.406,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_03.wav",
+   "text": "So Rockstar put it out early, with a post: \"Our trailer has leaked so please watch the real thing on YouTube.\""
+  },
+  {
+   "id": "p10_04",
+   "start": 26.328,
+   "dur": 5.326,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_04.wav",
+   "text": "It showed the state of Leonida, home to the white beaches and neon streets of Vice City."
+  },
+  {
+   "id": "p10_05",
+   "start": 31.954,
+   "dur": 2.356,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_05.wav",
+   "text": "And a year: 2025."
+  },
+  {
+   "id": "p10_06",
+   "start": 34.76,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_06.wav",
+   "text": "In 24 hours, it was watched more than 90 million times on YouTube."
+  },
+  {
+   "id": "p10_07",
+   "start": 39.626,
+   "dur": 6.136,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_07.wav",
+   "text": "Guinness World Records said no non-music video had ever been watched that much on YouTube in a single day."
+  },
+  {
+   "id": "p10_08",
+   "start": 46.262,
+   "dur": 2.086,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_08.wav",
+   "text": "Then 2025 slipped."
+  },
+  {
+   "id": "p10_09",
+   "start": 48.698,
+   "dur": 6.406,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_09.wav",
+   "text": "On the 2nd of May 2025, Rockstar moved the game to the 26th of May 2026."
+  },
+  {
+   "id": "p10_10",
+   "start": 55.454,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_10.wav",
+   "text": "\"We are very sorry that this is later than you expected,\" it said."
+  },
+  {
+   "id": "p10_11",
+   "start": 60.15,
+   "dur": 2.626,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_11.wav",
+   "text": "Four days later came the second trailer."
+  },
+  {
+   "id": "p10_12",
+   "start": 63.076,
+   "dur": 7.216,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_12.wav",
+   "text": "Rockstar said it passed 475 million views across every platform, and called it the biggest video launch of all time."
+  },
+  {
+   "id": "p10_13",
+   "start": 72.492,
+   "dur": 5.326,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_13.wav",
+   "text": "Then, in November 2025, it slipped again. To the 19th of November 2026."
+  },
+  {
+   "id": "p10_14",
+   "start": 78.168,
+   "dur": 7.486,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_14.wav",
+   "text": "\"These extra months,\" Rockstar said, \"will allow us to finish the game with the level of polish you have come to expect and deserve.\""
+  },
+  {
+   "id": "p10_15",
+   "start": 86.154,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_15.wav",
+   "text": "And that same week, a different kind of story was coming out of Rockstar."
+  },
+  {
+   "id": "p10_16",
+   "start": 91.02,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_16.wav",
+   "text": "At the end of October, it had fired a group of its own staff."
+  },
+  {
+   "id": "p10_17",
+   "start": 95.936,
+   "dur": 8.296,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_17.wav",
+   "text": "The IWGB union says more than 30 people were fired, in the UK and Canada, and that they were in a private union chat."
+  },
+  {
+   "id": "p10_18",
+   "start": 104.582,
+   "dur": 3.436,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_18.wav",
+   "text": "It called it \"a brazen act of illegal union busting\"."
+  },
+  {
+   "id": "p10_19",
+   "start": 108.468,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_19.wav",
+   "text": "Rockstar says they were \"distributing and discussing confidential information in a public forum\"."
+  },
+  {
+   "id": "p10_20",
+   "start": 113.064,
+   "dur": 4.786,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_20.wav",
+   "text": "And that it was \"in no way related to people's right to join a union\"."
+  },
+  {
+   "id": "p10_21",
+   "start": 118.2,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_21.wav",
+   "text": "Take-Two said they were fired for gross misconduct, and no other reason."
+  },
+  {
+   "id": "p10_22",
+   "start": 122.896,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_22.wav",
+   "text": "On the 6th of November, the union protested outside Take-Two's offices in London."
+  },
+  {
+   "id": "p10_23",
+   "start": 127.762,
+   "dur": 7.756,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_23.wav",
+   "text": "A source told The Register the chat had been backed up and handed to the union's barrister, and that nothing game-related was revealed in it."
+  },
+  {
+   "id": "p10_24",
+   "start": 136.018,
+   "dur": 2.626,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p10_24.wav",
+   "text": "A year later, the game came out."
+  }
+ ],
+ "t0": 1297.873
+}

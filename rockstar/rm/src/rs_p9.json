@@ -1,0 +1,1079 @@
+{
+ "total": 154.662,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 9,
+    "title": "Room M15",
+    "q": "How does a [[teenager]] steal the [[biggest game]] in the world?",
+    "photo": "vi_trailer2",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "lapsus",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "uber_para",
+      "at": 0.05,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         995,
+         172,
+         498,
+         38
+        ],
+        "at": [
+         "ms",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         80,
+         220,
+         133,
+         38
+        ],
+        "at": [
+         "ms",
+         0.08
+        ]
+       },
+       {
+        "b": [
+         1341,
+         220,
+         139,
+         38
+        ],
+        "at": [
+         "rs",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         80,
+         268,
+         516,
+         38
+        ],
+        "at": [
+         "rs",
+         0.18
+        ]
+       }
+      ],
+      "cap": "Uber, security update, September 2022",
+      "out": 23.156
+     },
+     {
+      "k": "cash",
+      "to": 2800000,
+      "at": 23.606,
+      "dur": 1.2,
+      "s": 190,
+      "neg": true,
+      "cap": "Uber's estimate of its loss",
+      "capAt": [
+       "loss",
+       -0.2
+      ],
+      "deltas": 2
+     }
+    ],
+    "seed": 145
+   },
+   "start": 9.0,
+   "dur": 26.49,
+   "cues": {
+    "lap": 2.086,
+    "uber": 6.216,
+    "ms": 7.612,
+    "hit": 13.985,
+    "linked": 16.938,
+    "rs": 20.944,
+    "loss": 23.706,
+    "L_p9_01": 0.0,
+    "E_p9_01": 5.866,
+    "L_p9_02": 6.216,
+    "E_p9_02": 9.922,
+    "L_p9_03": 10.222,
+    "E_p9_03": 14.738,
+    "L_p9_04": 15.038,
+    "E_p9_04": 21.714,
+    "L_p9_04b": 22.064,
+    "E_p9_04b": 26.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02",
+    "p9_03",
+    "p9_04",
+    "p9_04b"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ],
+    [
+     "mark",
+     16.412
+    ],
+    [
+     "mark",
+     16.692
+    ],
+    [
+     "mark",
+     29.844
+    ],
+    [
+     "mark",
+     30.124
+    ],
+    [
+     "roll",
+     32.606,
+     33.806
+    ],
+    [
+     "land",
+     33.806
+    ]
+   ]
+  },
+  {
+   "name": "teen",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ij_bloomberg",
+      "at": 0.05,
+      "w": 1420,
+      "hl": [
+       {
+        "b": [
+         140,
+         82,
+         239,
+         68
+        ],
+        "at": [
+         "bail",
+         0.2
+        ]
+       }
+      ],
+      "cap": "Bloomberg, via Insurance Journal, 25 August 2023",
+      "out": 5.876
+     },
+     {
+      "k": "zdate",
+      "text": "February [[2022]]",
+      "at": 6.326,
+      "s": 110,
+      "sub": "Nvidia: a terabyte stolen, then a ransom demand",
+      "subAt": [
+       "tb",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 146
+   },
+   "start": 35.49,
+   "dur": 12.488,
+   "cues": {
+    "brit": 1.243,
+    "bail": 4.001,
+    "feb": 6.626,
+    "tb": 7.672,
+    "L_p9_05": 0.0,
+    "E_p9_05": 2.356,
+    "L_p9_06": 2.656,
+    "E_p9_06": 6.092,
+    "L_p9_07": 6.442,
+    "E_p9_07": 12.038
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05",
+    "p9_06",
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     35.49
+    ],
+    [
+     "mark",
+     39.691
+    ],
+    [
+     "ui",
+     41.816
+    ]
+   ]
+  },
+  {
+   "name": "hotel",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 147,
+    "map": {
+     "keys": [
+      [
+       0,
+       1000,
+       640,
+       0.62
+      ],
+      [
+       [
+        "hotel",
+        0
+       ],
+       1099,
+       847,
+       2.2
+      ],
+      [
+       [
+        "m15",
+        0
+       ],
+       1099,
+       847,
+       3.4
+      ]
+     ],
+     "pins": [
+      {
+       "p": "bicester",
+       "at": [
+        "hotel",
+        0.1
+       ],
+       "label": "Travelodge, Bicester",
+       "sub": "room M15",
+       "subAt": [
+        "m15",
+        -0.1
+       ]
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 47.978,
+   "dur": 9.562,
+   "cues": {
+    "exp": 1.035,
+    "hotel": 3.968,
+    "m15": 6.578,
+    "bic": 8.46,
+    "L_p9_08": -0.0,
+    "E_p9_08": 5.866,
+    "L_p9_09": 6.216,
+    "E_p9_09": 9.112
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08",
+    "p9_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.046
+    ]
+   ]
+  },
+  {
+   "name": "in",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Friday",
+      "text": "16 September [[2022]]",
+      "at": 0.272,
+      "s": 120,
+      "out": 4.738
+     },
+     {
+      "k": "zlist",
+      "title": "how he got in, as reported from the trial",
+      "at": 5.188,
+      "items": [
+       {
+        "text": "posing as a worker who had \"lost\" a password",
+        "at": [
+         "lost",
+         -0.3
+        ]
+       },
+       {
+        "text": "a contractor's account",
+        "at": [
+         "cont",
+         -0.2
+        ]
+       }
+      ],
+      "w": 1150,
+      "s": 42
+     }
+    ],
+    "seed": 148
+   },
+   "start": 57.54,
+   "dur": 11.948,
+   "cues": {
+    "sep": 0.472,
+    "pret": 5.488,
+    "lost": 7.398,
+    "cont": 10.185,
+    "L_p9_10": -0.0,
+    "E_p9_10": 3.166,
+    "L_p9_11": 3.466,
+    "E_p9_11": 8.522,
+    "L_p9_12": 8.872,
+    "E_p9_12": 11.498
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_10",
+    "p9_11",
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.812
+    ],
+    [
+     "tick",
+     64.638
+    ],
+    [
+     "tick",
+     67.525
+    ]
+   ]
+  },
+  {
+   "name": "took",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "Saturday 17 September: downloaded",
+      "at": 0.25,
+      "items": [
+       {
+        "text": "videos",
+        "at": [
+         "vid",
+         -0.1
+        ]
+       },
+       {
+        "text": "design documents",
+        "at": [
+         "des",
+         -0.1
+        ]
+       },
+       {
+        "text": "source code",
+        "at": [
+         "src",
+         -0.1
+        ]
+       }
+      ],
+      "w": 800,
+      "s": 46
+     }
+    ],
+    "seed": 149
+   },
+   "start": 69.488,
+   "dur": 4.106,
+   "cues": {
+    "vid": 1.504,
+    "des": 1.934,
+    "src": 3.061,
+    "L_p9_13": -0.0,
+    "E_p9_13": 3.706
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13"
+   ],
+   "snd": [
+    [
+     "tick",
+     70.892
+    ],
+    [
+     "tick",
+     71.322
+    ],
+    [
+     "tick",
+     72.449
+    ]
+   ]
+  },
+  {
+   "name": "posted",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ts_90",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         997,
+         74,
+         541,
+         100
+        ],
+        "at": [
+         "n",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "TechSpot, 18 September 2022"
+     }
+    ],
+    "seed": 150
+   },
+   "start": 73.594,
+   "dur": 8.746,
+   "cues": {
+    "n": 1.238,
+    "forum": 4.458,
+    "L_p9_14": -0.0,
+    "E_p9_14": 8.296
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     73.594
+    ],
+    [
+     "mark",
+     74.732
+    ]
+   ]
+  },
+  {
+   "name": "slack",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "on Rockstar's own Slack, as reported from the trial",
+      "text": "release the source code,\nunless Rockstar got in touch",
+      "at": 0.25,
+      "s": 64,
+      "by": "paraphrased, not his words"
+     }
+    ],
+    "seed": 151
+   },
+   "start": 82.34,
+   "dur": 6.316,
+   "cues": {
+    "slack": 1.683,
+    "src": 3.571,
+    "cont": 5.152,
+    "L_p9_15": -0.0,
+    "E_p9_15": 5.866
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15"
+   ],
+   "snd": []
+  },
+  {
+   "name": "cutoff",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Monday",
+      "text": "19 September [[2022]]",
+      "at": 0.236,
+      "s": 110,
+      "sub": "his access cut off; the FBI told",
+      "subAt": [
+       "fbi",
+       -0.2
+      ],
+      "out": 4.822
+     },
+     {
+      "k": "zwords",
+      "text": "\"...a network intrusion...\" \u00b7 \"...early development footage for the next Grand Theft Auto...\"",
+      "by": "Rockstar Games, statement, 19 September 2022",
+      "at": 5.272,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 152,
+    "flat": true
+   },
+   "start": 88.656,
+   "dur": 11.452,
+   "cues": {
+    "nine": 0.536,
+    "fbi": 4.75,
+    "conf": 5.572,
+    "L_p9_16": -0.0,
+    "E_p9_16": 5.056,
+    "L_p9_17": 5.406,
+    "E_p9_17": 11.002
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16",
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     88.892
+    ]
+   ]
+  },
+  {
+   "name": "arrest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "busted",
+      "at": 5.335,
+      "sub": "22 September 2022, 9 p.m. \u00b7 his iPhone was under the bed covers",
+      "subAt": [
+       "bed",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 153,
+    "map": {
+     "keys": [
+      [
+       0,
+       1099,
+       847,
+       3.4
+      ],
+      [
+       6,
+       1099,
+       847,
+       3.9
+      ]
+     ],
+     "pins": [
+      {
+       "p": "bicester",
+       "at": -2,
+       "label": "Travelodge, Bicester",
+       "sub": "room M15",
+       "labAt": -2
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 100.108,
+   "dur": 11.162,
+   "cues": {
+    "pm": 0.239,
+    "wait": 2.792,
+    "arr": 5.435,
+    "bed": 9.804,
+    "L_p9_18": -0.0,
+    "E_p9_18": 4.786,
+    "L_p9_19": 5.136,
+    "E_p9_19": 10.462
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_18",
+    "p9_19"
+   ],
+   "snd": [
+    [
+     "stamp",
+     105.493
+    ],
+    [
+     "ui",
+     100.108
+    ]
+   ]
+  },
+  {
+   "name": "spoil",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Daniel Emerson",
+      "role": "Take-Two's chief legal officer, giving evidence",
+      "at": 0.285,
+      "quote": "\"...would spoil our marketing\"",
+      "quoteAt": [
+       "spoil",
+       -0.3
+      ],
+      "qs": 60,
+      "out": 6.45
+     },
+     {
+      "k": "zlist",
+      "title": "what the leak cost Take-Two, by its own evidence",
+      "at": 6.9,
+      "items": [
+       {
+        "text": "legal and communications firms: over $1.5 million",
+        "at": [
+         "n15",
+         -0.1
+        ]
+       },
+       {
+        "text": "outside vendors: over $2 million",
+        "at": [
+         "n2",
+         -0.2
+        ]
+       }
+      ],
+      "w": 1150,
+      "s": 44
+     }
+    ],
+    "seed": 154
+   },
+   "start": 111.27,
+   "dur": 13.342,
+   "cues": {
+    "trial": 0.385,
+    "spoil": 3.631,
+    "n15": 7.2,
+    "n2": 11.078,
+    "L_p9_20": -0.0,
+    "E_p9_20": 4.786,
+    "L_p9_21": 5.136,
+    "E_p9_21": 12.892
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20",
+    "p9_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     111.555
+    ],
+    [
+     "tick",
+     118.37
+    ],
+    [
+     "tick",
+     122.148
+    ]
+   ]
+  },
+  {
+   "name": "jury",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "unfit to stand trial",
+      "at": 0.511,
+      "s": 70,
+      "out": 5.793
+     },
+     {
+      "k": "zdate",
+      "top": "after a seven-week trial",
+      "text": "August [[2023]]",
+      "at": 6.243,
+      "s": 120,
+      "sub": "the jury found that he had done it",
+      "subAt": [
+       "had",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 155
+   },
+   "start": 124.612,
+   "dur": 10.912,
+   "cues": {
+    "unfit": 0.811,
+    "aug": 6.443,
+    "had": 4.93,
+    "L_p9_22": -0.0,
+    "E_p9_22": 5.866,
+    "L_p9_23": 6.216,
+    "E_p9_23": 10.462
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_22",
+    "p9_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     130.855
+    ]
+   ]
+  },
+  {
+   "name": "hospital",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "reg_sentence",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "The Register, 21 December 2023",
+      "out": 6.597
+     },
+     {
+      "k": "zwords",
+      "text": "\"...continued to express the intent to return to cybercrime as soon as possible.\"",
+      "by": "a mental health assessment, quoted at his sentencing",
+      "at": 7.047,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 156
+   },
+   "start": 135.524,
+   "dur": 12.142,
+   "cues": {
+    "dec": 0.161,
+    "tri": 4.683,
+    "assess": 7.347,
+    "L_p9_24": -0.0,
+    "E_p9_24": 6.136,
+    "L_p9_25": 6.486,
+    "E_p9_25": 11.542
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_24",
+    "p9_25"
+   ],
+   "snd": [
+    [
+     "paper",
+     135.524
+    ]
+   ]
+  },
+  {
+   "name": "fifteen",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_trailer1",
+      "at": 0.0,
+      "credit": "Grand Theft Auto VI artwork \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "b": 0.6,
+      "zoom": [
+       1.02,
+       1.12
+      ]
+     }
+    ],
+    "seed": 157,
+    "flat": true
+   },
+   "start": 147.666,
+   "dur": 5.246,
+   "cues": {
+    "fif": -0.0,
+    "show": 2.961,
+    "L_p9_26": -0.0,
+    "E_p9_26": 4.246
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_26"
+   ],
+   "snd": [
+    [
+     "paper",
+     147.666
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 152.912,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.0,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_01.wav",
+   "text": "By 2022, a hacking group called Lapsus$ had broken into some of the biggest names in tech."
+  },
+  {
+   "id": "p9_02",
+   "start": 15.216,
+   "dur": 3.706,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_02.wav",
+   "text": "Uber listed some of them: Microsoft, Cisco, Samsung, Nvidia and Okta."
+  },
+  {
+   "id": "p9_03",
+   "start": 19.222,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_03.wav",
+   "text": "Uber knew, because in September 2022, it had just been hit itself."
+  },
+  {
+   "id": "p9_04",
+   "start": 24.038,
+   "dur": 6.676,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_04.wav",
+   "text": "It said it believed the attacker was linked to Lapsus$, and that there were reports the same attacker had breached Rockstar Games."
+  },
+  {
+   "id": "p9_04b",
+   "start": 31.064,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_04b.wav",
+   "text": "Uber later put its loss at about $2.8 million."
+  },
+  {
+   "id": "p9_05",
+   "start": 35.49,
+   "dur": 2.356,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_05.wav",
+   "text": "The attacker was a British teenager."
+  },
+  {
+   "id": "p9_06",
+   "start": 38.146,
+   "dur": 3.436,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_06.wav",
+   "text": "He was already on bail, over a hack on Nvidia."
+  },
+  {
+   "id": "p9_07",
+   "start": 41.932,
+   "dur": 5.596,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_07.wav",
+   "text": "In February 2022, a terabyte of Nvidia's data had been stolen, followed by a ransom demand."
+  },
+  {
+   "id": "p9_08",
+   "start": 47.978,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_08.wav",
+   "text": "Other hackers had exposed him online. So the police moved him into a budget hotel, for his own safety."
+  },
+  {
+   "id": "p9_09",
+   "start": 54.194,
+   "dur": 2.896,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_09.wav",
+   "text": "Room M15, at the Travelodge in Bicester."
+  },
+  {
+   "id": "p9_10",
+   "start": 57.54,
+   "dur": 3.166,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_10.wav",
+   "text": "On the 16th of September, he got into Rockstar."
+  },
+  {
+   "id": "p9_11",
+   "start": 61.006,
+   "dur": 5.056,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_11.wav",
+   "text": "Not with some brilliant exploit. By pretending to be a worker who had lost their password."
+  },
+  {
+   "id": "p9_12",
+   "start": 66.412,
+   "dur": 2.626,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_12.wav",
+   "text": "He ended up inside a contractor's account."
+  },
+  {
+   "id": "p9_13",
+   "start": 69.488,
+   "dur": 3.706,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_13.wav",
+   "text": "The next day, he downloaded videos, design documents and source code."
+  },
+  {
+   "id": "p9_14",
+   "start": 73.594,
+   "dur": 8.296,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_14.wav",
+   "text": "On the 18th, around 90 videos of an early Grand Theft Auto VI were on a fan forum, posted under a name that referred to the Uber hack."
+  },
+  {
+   "id": "p9_15",
+   "start": 82.34,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_15.wav",
+   "text": "Then he went onto Rockstar's own Slack, and threatened to release the source code unless the company contacted him."
+  },
+  {
+   "id": "p9_16",
+   "start": 88.656,
+   "dur": 5.056,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_16.wav",
+   "text": "By the 19th, Rockstar had cut him off, and reported it to the FBI."
+  },
+  {
+   "id": "p9_17",
+   "start": 94.062,
+   "dur": 5.596,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_17.wav",
+   "text": "It confirmed a network intrusion, and that early footage of the next Grand Theft Auto had been taken."
+  },
+  {
+   "id": "p9_18",
+   "start": 100.108,
+   "dur": 4.786,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_18.wav",
+   "text": "At 9 p.m. on the 22nd, police were waiting outside room M15."
+  },
+  {
+   "id": "p9_19",
+   "start": 105.244,
+   "dur": 5.326,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_19.wav",
+   "text": "They arrested a 17-year-old on suspicion of hacking. His iPhone was under the bed covers."
+  },
+  {
+   "id": "p9_20",
+   "start": 111.27,
+   "dur": 4.786,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_20.wav",
+   "text": "At the trial, Take-Two's chief legal officer said the leak would \"spoil our marketing\"."
+  },
+  {
+   "id": "p9_21",
+   "start": 116.406,
+   "dur": 7.756,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_21.wav",
+   "text": "The company had spent more than $1.5 million on legal and communications firms, and more than $2 million on outside vendors."
+  },
+  {
+   "id": "p9_22",
+   "start": 124.612,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_22.wav",
+   "text": "He was found unfit to stand trial. So the jury decided only one thing: whether he had done it."
+  },
+  {
+   "id": "p9_23",
+   "start": 130.828,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_23.wav",
+   "text": "In August 2023, after seven weeks, it found that he had."
+  },
+  {
+   "id": "p9_24",
+   "start": 135.524,
+   "dur": 6.136,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_24.wav",
+   "text": "In December, he was ordered to be held in hospital indefinitely, until a mental health tribunal says he can leave."
+  },
+  {
+   "id": "p9_25",
+   "start": 142.01,
+   "dur": 5.056,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_25.wav",
+   "text": "A mental health assessment said he still intended to return to cybercrime as soon as possible."
+  },
+  {
+   "id": "p9_26",
+   "start": 147.666,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p9_26.wav",
+   "text": "Fifteen months after the leak, Rockstar was ready to show the game properly."
+  }
+ ],
+ "t0": 1143.211
+}

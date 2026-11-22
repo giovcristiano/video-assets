@@ -16,6 +16,13 @@ const OUT = '/home/claude/rockstar/rm/public/a/shots', LOG = '/home/claude/rocks
       // remove cookie banners, sticky headers, ads and overlays so the page reads cleanly (nothing is accepted or clicked)
       await p.evaluate(() => { for (const el of [...document.querySelectorAll('body *')]) { const cs = getComputedStyle(el); if ((cs.position === 'fixed' || cs.position === 'sticky') && el.offsetHeight < innerHeight * .95) el.remove(); }
         for (const sel of ['[class*=banner]', '[id*=banner]', '[class*=Banner]', '[class*=leaderboard]', '[class*=advert]', '[id*=google_ads]', '#onetrust-consent-sdk', '[id*=cookie]', '[class*=cookie]', '[id*=consent]', '[class*=consent]', 'iframe', '[class*=ad-]', '[id*=ad-]']) document.querySelectorAll(sel).forEach(e => { if (e.offsetHeight < innerHeight * .9) e.remove(); }); document.body.style.overflow = 'auto'; });
+      // a promotional pop-up (spec.unveil = texts inside it): remove its fixed container and any see-through full-screen dimmer; nothing is clicked
+      if (s.unveil) { await p.waitForTimeout(3000); await p.evaluate((texts) => {
+        for (const txt of texts) { const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n;
+          while ((n = w.nextNode())) if (n.textContent.includes(txt)) { let e = n.parentElement, top = null; while (e && e !== document.body) { const cs = getComputedStyle(e); if (cs.position === 'fixed' || cs.position === 'absolute' && +cs.zIndex > 100) top = e; e = e.parentElement; } if (top) top.remove(); break; } }
+        for (const el of [...document.querySelectorAll('body *')]) { const cs = getComputedStyle(el); const r = el.getBoundingClientRect();
+          const m = cs.backgroundColor.match(/rgba\(\d+, \d+, \d+, ([\d.]+)\)/); if (cs.position === 'fixed' && r.width >= innerWidth * .9 && r.height >= innerHeight * .9 && m && +m[1] > 0 && +m[1] < 1) el.remove(); }
+        for (const el of [document.documentElement, document.body]) { el.style.overflow = 'auto'; el.style.filter = 'none'; } }, s.unveil); }
       // the region: from the element holding `from` (default: the h1) to the element holding `to`
       const box = await p.evaluate(({from, to, mode}) => {
         const find = txt => { if (!txt) return null; const w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT); let n; while ((n = w.nextNode())) { const i = n.textContent.indexOf(txt); if (i >= 0) { const r = document.createRange(); r.setStart(n, i); r.setEnd(n, i + txt.length); const rr = r.getBoundingClientRect(); if (rr.width > 0) return n.parentElement; } } return null; };

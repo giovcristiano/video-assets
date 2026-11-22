@@ -1,0 +1,947 @@
+{
+ "total": 110.316,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Takeover",
+    "q": "Who wants to [[buy]] the company that owns [[Rockstar]]?",
+    "photo": "iv_shot1",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Grand Theft Auto IV \u00b7 Image: Rockstar Games (rockstargames.com/games/IV)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "brant",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Ryan Brant",
+      "role": "Take-Two's former chairman and chief executive",
+      "at": 0.25,
+      "out": 5.466
+     },
+     {
+      "k": "zwords",
+      "top": "February 2007, guilty plea",
+      "text": "falsifying business records",
+      "at": 5.916,
+      "s": 70
+     }
+    ],
+    "seed": 104
+   },
+   "start": 9.0,
+   "dur": 8.212,
+   "cues": {
+    "rb": 3.687,
+    "fel": 5.475,
+    "fals": 6.216,
+    "L_p6_01": 0.0,
+    "E_p6_01": 5.866,
+    "L_p6_02": 6.216,
+    "E_p6_02": 7.762
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ]
+   ]
+  },
+  {
+   "name": "backdate",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...looked back and picked grant dates\"",
+      "by": "the SEC, 2007",
+      "at": 0.2,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 105
+   },
+   "start": 17.212,
+   "dur": 9.016,
+   "cues": {
+    "sec": 0.245,
+    "picked": 3.12,
+    "low": 8.321,
+    "L_p6_03": 0.0,
+    "E_p6_03": 8.566
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "pay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 6261606,
+      "at": 0.761,
+      "dur": 1.6,
+      "s": 180,
+      "neg": true,
+      "cap": "paid to settle with the SEC",
+      "capAt": 0.1,
+      "sub": "and barred for life from running a public company",
+      "subAt": [
+       "barred",
+       -0.2
+      ],
+      "deltas": 3
+     }
+    ],
+    "seed": 106
+   },
+   "start": 26.228,
+   "dur": 7.616,
+   "cues": {
+    "pay": 0.861,
+    "barred": 2.582,
+    "L_p6_04": 0.0,
+    "E_p6_04": 7.216
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "roll",
+     26.989,
+     28.589
+    ],
+    [
+     "land",
+     28.589
+    ]
+   ]
+  },
+  {
+   "name": "restate",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 42.1,
+      "dec": 1,
+      "pre": "$",
+      "unit": "M",
+      "at": 0.25,
+      "dur": 1.68,
+      "s": 260,
+      "sub": "of extra expenses, restated (1997 to April 2005)",
+      "subAt": [
+       "rest",
+       0.6
+      ]
+     }
+    ],
+    "seed": 107
+   },
+   "start": 33.844,
+   "dur": 3.566,
+   "cues": {
+    "rest": 1.126,
+    "L_p6_05": 0.0,
+    "E_p6_05": 3.166
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     34.094,
+     35.774
+    ],
+    [
+     "land",
+     35.774
+    ]
+   ]
+  },
+  {
+   "name": "board",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "March [[2007]]",
+      "at": 0.0,
+      "sub": "shareholders vote in a new board",
+      "out": 5.573
+     },
+     {
+      "k": "zwho",
+      "name": "Strauss Zelnick",
+      "role": "chairman of Take-Two, from March 2007",
+      "photo": "p_zelnick",
+      "at": 6.023,
+      "pw": 420,
+      "ph": 470
+     }
+    ],
+    "seed": 108
+   },
+   "start": 37.41,
+   "dur": 7.892,
+   "cues": {
+    "mar": 0.197,
+    "rev": 2.098,
+    "sz": 6.423,
+    "L_p6_06": 0.0,
+    "E_p6_06": 4.786,
+    "L_p6_07": 5.086,
+    "E_p6_07": 7.442
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06",
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.41
+    ],
+    [
+     "ui",
+     43.433
+    ]
+   ]
+  },
+  {
+   "name": "someone",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stars",
+      "at": 0.2,
+      "ats": [
+       [
+        "buy",
+        -0.2
+       ],
+       [
+        "buy",
+        0.1
+       ],
+       [
+        "buy",
+        0.4
+       ]
+      ],
+      "n": 3,
+      "size": 140
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 45.302,
+   "dur": 4.376,
+   "cues": {
+    "buy": 2.588,
+    "L_p6_08": 0.0,
+    "E_p6_08": 3.976
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "tick",
+     47.69
+    ],
+    [
+     "tick",
+     47.99
+    ],
+    [
+     "tick",
+     48.29
+    ]
+   ]
+  },
+  {
+   "name": "ea",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 2000000000,
+      "at": 1.431,
+      "dur": 2.0,
+      "s": 170,
+      "cap": "Electronic Arts' offer, February 2008",
+      "capAt": 0.1,
+      "sub": "$26 a share",
+      "deltas": 4
+     }
+    ],
+    "seed": 110,
+    "bg": {
+     "src": "ea_hq",
+     "cap": "Electronic Arts, Redwood City \u00b7 King of Hearts \u00b7 CC BY-SA 3.0",
+     "b": 0.32
+    }
+   },
+   "start": 49.678,
+   "dur": 5.726,
+   "cues": {
+    "ea": 1.331,
+    "bn": 4.512,
+    "L_p6_09": 0.0,
+    "E_p6_09": 5.326
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "roll",
+     51.109,
+     53.109
+    ],
+    [
+     "land",
+     53.109
+    ]
+   ]
+  },
+  {
+   "name": "hostile",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 111,
+    "map": {
+     "world": true,
+     "keys": [
+      [
+       0,
+       660,
+       560,
+       1.2
+      ],
+      [
+       [
+        "hos",
+        0.2
+       ],
+       660,
+       560,
+       1.35
+      ]
+     ],
+     "pins": [
+      {
+       "p": "redwood",
+       "at": 0.1,
+       "label": "Electronic Arts",
+       "sub": "Redwood City, California",
+       "side": "left"
+      },
+      {
+       "p": "newyork",
+       "at": 0.4,
+       "label": "Take-Two",
+       "sub": "New York"
+      }
+     ],
+     "routes": [
+      {
+       "a": "redwood",
+       "b": "newyork",
+       "at": [
+        "hos",
+        -0.1
+       ],
+       "d": 1.6,
+       "bend": -0.2
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 55.404,
+   "dur": 7.082,
+   "cues": {
+    "no": 0.961,
+    "hos": 2.778,
+    "share": 5.849,
+    "L_p6_10": 0.0,
+    "E_p6_10": 1.816,
+    "L_p6_11": 2.116,
+    "E_p6_11": 6.632
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10",
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     55.504
+    ],
+    [
+     "ui",
+     55.804
+    ],
+    [
+     "whoosh1",
+     58.082
+    ]
+   ]
+  },
+  {
+   "name": "inadequate",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Strauss Zelnick",
+      "role": "Take-Two",
+      "photo": "p_zelnick",
+      "at": 0.0,
+      "quote": "\"inadequate\"",
+      "quoteAt": [
+       "inad",
+       -0.3
+      ],
+      "pw": 380,
+      "ph": 430,
+      "out": 7.088
+     },
+     {
+      "k": "cash",
+      "to": 25.74,
+      "dec": 2,
+      "at": 7.538,
+      "dur": 1.0,
+      "s": 210,
+      "cap": "EA's offer per share, after Take-Two's new pay package",
+      "capAt": [
+       "pay",
+       -0.2
+      ],
+      "deltas": 1,
+      "from": 26
+     }
+    ],
+    "seed": 112
+   },
+   "start": 62.486,
+   "dur": 9.832,
+   "cues": {
+    "zel": 0.0,
+    "inad": 1.43,
+    "pay": 4.999,
+    "n": 8.438,
+    "L_p6_12": 0.0,
+    "E_p6_12": 2.086,
+    "L_p6_13": 2.436,
+    "E_p6_13": 9.382
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_12",
+    "p6_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     62.486
+    ],
+    [
+     "roll",
+     70.024,
+     71.024
+    ],
+    [
+     "land",
+     71.024
+    ]
+   ]
+  },
+  {
+   "name": "iv",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "iv_cover",
+      "pw": 430,
+      "ph": 531,
+      "pos": "50% 50%",
+      "name": "Grand Theft Auto IV",
+      "role": "29 April 2008",
+      "at": 0.25,
+      "note": "Rockstar Games (rockstargames.com/games/IV)",
+      "s": 66,
+      "roleAt": [
+       "apr",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 113
+   },
+   "start": 72.318,
+   "dur": 8.382,
+   "cues": {
+    "iv": 2.45,
+    "apr": 5.994,
+    "L_p6_14": 0.0,
+    "E_p6_14": 3.706,
+    "L_p6_15": 4.006,
+    "E_p6_15": 7.982
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_14",
+    "p6_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.568
+    ]
+   ]
+  },
+  {
+   "name": "day1iv",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 310000000,
+      "at": 0.1,
+      "dur": 1.6,
+      "s": 180,
+      "cap": "day one",
+      "capAt": 0.1,
+      "sub": "3.6 million copies",
+      "subAt": [
+       "n",
+       0.2
+      ],
+      "deltas": 3
+     }
+    ],
+    "seed": 114
+   },
+   "start": 80.7,
+   "dur": 4.866,
+   "cues": {
+    "d1": 0.0,
+    "n": 3.338,
+    "L_p6_16": 0.0,
+    "E_p6_16": 4.516
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_16"
+   ],
+   "snd": [
+    [
+     "roll",
+     80.8,
+     82.4
+    ],
+    [
+     "land",
+     82.4
+    ]
+   ]
+  },
+  {
+   "name": "wk1iv",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 500000000,
+      "at": 0.1,
+      "dur": 1.6,
+      "s": 180,
+      "cap": "week one",
+      "capAt": 0.1,
+      "sub": "about 6 million copies",
+      "subAt": [
+       "n",
+       0.2
+      ],
+      "deltas": 3,
+      "from": 310000000
+     }
+    ],
+    "seed": 115
+   },
+   "start": 85.566,
+   "dur": 4.596,
+   "cues": {
+    "w1": 0.0,
+    "n": 3.437,
+    "L_p6_17": 0.0,
+    "E_p6_17": 4.246
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_17"
+   ],
+   "snd": [
+    [
+     "roll",
+     85.666,
+     87.266
+    ],
+    [
+     "land",
+     87.266
+    ]
+   ]
+  },
+  {
+   "name": "largest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Strauss Zelnick",
+      "role": "Take-Two, May 2008",
+      "photo": "p_zelnick",
+      "at": 0.0,
+      "quote": "\"...the largest launch in the history of interactive entertainment\"",
+      "quoteAt": [
+       "larg",
+       -0.3
+      ],
+      "pw": 380,
+      "ph": 430
+     }
+    ],
+    "seed": 116
+   },
+   "start": 90.162,
+   "dur": 4.426,
+   "cues": {
+    "zel": 0.0,
+    "larg": 1.102,
+    "L_p6_18": 0.0,
+    "E_p6_18": 3.976
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     90.162
+    ]
+   ]
+  },
+  {
+   "name": "gaveup",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "iv_shot1",
+      "at": 0.0,
+      "credit": "Grand Theft Auto IV, 2008 \u00b7 Image: Rockstar Games (rockstargames.com/games/IV)",
+      "b": 0.6,
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     },
+     {
+      "k": "mission",
+      "fail": true,
+      "at": 0.217,
+      "sub": "Electronic Arts' bid for Take-Two, September 2008",
+      "out": 3.089
+     },
+     {
+      "k": "zshot",
+      "src": "gd_ea",
+      "at": 3.539,
+      "w": 1500,
+      "hl": [],
+      "cap": "Game Developer, 15 September 2008"
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 94.588,
+   "dur": 10.892,
+   "cues": {
+    "sep": 0.317,
+    "stat": 3.739,
+    "term": 8.078,
+    "L_p6_19": 0.0,
+    "E_p6_19": 3.166,
+    "L_p6_20": 3.516,
+    "E_p6_20": 10.192
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_19",
+    "p6_20"
+   ],
+   "snd": [
+    [
+     "paper",
+     94.588
+    ],
+    [
+     "sub",
+     94.805
+    ],
+    [
+     "paper",
+     97.827
+    ]
+   ]
+  },
+  {
+   "name": "stayed",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rlogo",
+      "at": 0.0,
+      "path": "M5.971 6.816h3.241c1.469 0 2.741-.448 2.741-2.084 0-1.3-1.117-1.576-2.19-1.576H6.748l-.777 3.66Zm12.834 8.753h5.168l-4.664 3.228.755 5.087-4.041-3.07L10.599 24l2.536-5.392s-2.95-3.075-2.947-3.075c-.198-.262-.265-.936-.265-1.226 0-.367.024-.739.049-1.134.028-.451.058-.933.058-1.476 0-1.338-.59-2.038-2.036-2.038H5.283l-1.18 5.525H.026L3.269 0h7.672c2.852 0 5.027.702 5.027 3.936 0 2.276-1.12 3.894-3.592 4.233v.045c1.162.276 1.598 1.062 1.598 2.527 0 .585-.018 1.098-.034 1.581-.015.428-.03.834-.03 1.243 0 .525.137 1.382.48 1.968h.567l3.028-5.06.82 5.096Zm-1.233-2.948-2.187 3.654h-3.457l2.103 2.189-1.73 3.672 3.777-2.218 2.976 2.263-.553-3.731 3.093-2.139h-3.43l-.592-3.69Z",
+      "size": 300
+     }
+    ],
+    "seed": 118,
+    "flat": true
+   },
+   "start": 105.48,
+   "dur": 3.086,
+   "cues": {
+    "rs": 0.0,
+    "L_p6_21": 0.0,
+    "E_p6_21": 2.086
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_21"
+   ],
+   "snd": [
+    [
+     "swell",
+     105.48
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 108.566,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 5.866,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_01.wav",
+   "text": "In February 2007, Take-Two's former chairman and chief executive, Ryan Brant, pleaded guilty to a felony."
+  },
+  {
+   "id": "p6_02",
+   "start": 15.216,
+   "dur": 1.546,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_02.wav",
+   "text": "Falsifying business records."
+  },
+  {
+   "id": "p6_03",
+   "start": 17.212,
+   "dur": 8.566,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_03.wav",
+   "text": "The SEC said that for years he had looked back and picked the dates of stock option grants, choosing days when the share price had been low."
+  },
+  {
+   "id": "p6_04",
+   "start": 26.228,
+   "dur": 7.216,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_04.wav",
+   "text": "He agreed to pay $6.3 million, and was barred for life from being an officer or director of a public company."
+  },
+  {
+   "id": "p6_05",
+   "start": 33.844,
+   "dur": 3.166,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_05.wav",
+   "text": "Take-Two had to restate years of its results."
+  },
+  {
+   "id": "p6_06",
+   "start": 37.41,
+   "dur": 4.786,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_06.wav",
+   "text": "In March 2007, its shareholders revolted, and voted in a whole new board."
+  },
+  {
+   "id": "p6_07",
+   "start": 42.496,
+   "dur": 2.356,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_07.wav",
+   "text": "The new chairman was Strauss Zelnick."
+  },
+  {
+   "id": "p6_08",
+   "start": 45.302,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_08.wav",
+   "text": "Less than a year later, someone tried to buy the whole company."
+  },
+  {
+   "id": "p6_09",
+   "start": 49.678,
+   "dur": 5.326,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_09.wav",
+   "text": "In February 2008, Electronic Arts offered $26 a share. About $2 billion."
+  },
+  {
+   "id": "p6_10",
+   "start": 55.404,
+   "dur": 1.816,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_10.wav",
+   "text": "Take-Two said no."
+  },
+  {
+   "id": "p6_11",
+   "start": 57.52,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_11.wav",
+   "text": "So EA went hostile, and took its offer straight to Take-Two's shareholders."
+  },
+  {
+   "id": "p6_12",
+   "start": 62.486,
+   "dur": 2.086,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_12.wav",
+   "text": "Zelnick kept calling it inadequate."
+  },
+  {
+   "id": "p6_13",
+   "start": 64.922,
+   "dur": 6.946,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_13.wav",
+   "text": "After Take-Two's board approved a new pay package for its managers, the offer was worth $25.74 a share."
+  },
+  {
+   "id": "p6_14",
+   "start": 72.318,
+   "dur": 3.706,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_14.wav",
+   "text": "And Take-Two had something big coming: Grand Theft Auto IV."
+  },
+  {
+   "id": "p6_15",
+   "start": 76.324,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_15.wav",
+   "text": "It came out on the 29th of April 2008."
+  },
+  {
+   "id": "p6_16",
+   "start": 80.7,
+   "dur": 4.516,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_16.wav",
+   "text": "Day one: 3.6 million copies, and $310 million."
+  },
+  {
+   "id": "p6_17",
+   "start": 85.566,
+   "dur": 4.246,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_17.wav",
+   "text": "Week one: about six million copies, and more than $500 million."
+  },
+  {
+   "id": "p6_18",
+   "start": 90.162,
+   "dur": 3.976,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_18.wav",
+   "text": "Zelnick called it \"the largest launch in the history of interactive entertainment\"."
+  },
+  {
+   "id": "p6_19",
+   "start": 94.588,
+   "dur": 3.166,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_19.wav",
+   "text": "In September 2008, EA gave up."
+  },
+  {
+   "id": "p6_20",
+   "start": 98.104,
+   "dur": 6.676,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_20.wav",
+   "text": "Its statement: \"EA has decided not to make a proposal to acquire Take-Two and has terminated discussions with Take-Two.\""
+  },
+  {
+   "id": "p6_21",
+   "start": 105.48,
+   "dur": 2.086,
+   "file": "/home/claude/rockstar/tts/ev/est/lines/p6_21.wav",
+   "text": "Rockstar stayed where it was."
+  }
+ ],
+ "t0": 796.505
+}

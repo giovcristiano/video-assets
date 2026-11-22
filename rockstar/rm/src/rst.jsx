@@ -5,9 +5,10 @@ import {clamp, seg, eo5, lerp} from './lib.jsx';
 import {RS, T, fadeUp, fadeIn, Stage, Cam3} from './rskit.jsx';
 import {ED} from './ed.jsx';
 import {RSK, Radar, A} from './rsd.jsx';
+import {RSK2} from './rsd2.jsx';
 import {TH} from './edtheme.js';
 const KINDE = Object.fromEntries(Object.entries(ED).map(([k, C]) => [k, p => <C t={p.t} c={p.cues} sd={p.sd} e={p}/>]));
-const KIND = {...KINDE, ...Object.fromEntries(Object.entries(RSK).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>])),
+const KIND = {...KINDE, ...Object.fromEntries(Object.entries({...RSK, ...RSK2}).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>])),
   t: ({t, cues, at, text, s = 44, w = 400, c, ls = 0}) => <div style={fadeUp(t, A(cues, at))}><T s={s} w={w} c={c || RS.text} ls={ls} style={{whiteSpace: 'pre', textAlign: 'center'}}>{text}</T></div>};
 const CAMS = [{z: [-40, 50], rx: [1.4, .3], ry: [-1.8, 1.1]}, {z: [20, 90], rx: [.7, 0], ry: [1.4, -1.1]}, {z: [40, -20], rx: [.3, 1.6], ry: [1.4, -1.4]}, {z: [-20, 60], rx: [1.6, .6], ry: [1.1, -1.8]}];
 const MASK = {l: 'linear-gradient(90deg, transparent 0%, #000 42%)', r: 'linear-gradient(270deg, transparent 0%, #000 42%)'};
@@ -17,16 +18,21 @@ const Backdrop = ({t, dur, c, bg}) => { const at = A(c, bg.at ?? 0); if (t < at)
       <Img src={staticFile(`a/${bg.dir || 'photos'}/${bg.src}.${bg.ext || 'jpg'}`)} style={{width: 1920, height: 1080, objectFit: 'cover', objectPosition: bg.pos || '50% 50%', transform: `scale(${z})`, filter: `brightness(${bg.b ?? .4}) saturate(${bg.sat ?? .9})`, display: 'block'}}/>
       <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(6,6,7,0) 40%, rgba(6,6,7,.62) 100%)'}}/></div>
     {bg.cap && <div style={{position: 'absolute', right: 30, bottom: 20, opacity: o, ...fadeIn(t, at + .5, .5)}}><T s={15} c={'rgba(255,255,255,.66)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{bg.cap}</T></div>}</>; };
+const FULL = new Set(['mission', 'busted', 'phone', 'wheel', 'stats']);
 export const Board = ({t, dur, c, els = [], cam, seed = 0, map, flat, bg}) => { const cm = cam || CAMS[seed % CAMS.length];
-  return <Stage t={t} k={map ? .0 : .05}>
-    {bg && (Array.isArray(bg) ? bg : [bg]).map((g, i) => <Backdrop key={i} t={t} dur={dur} c={c} bg={g}/>)}
-    {map && <Cam3 t={t} dur={dur} z={[0, 40]}><Radar t={t} c={c} {...map}/></Cam3>}
-    <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>
-      {els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .35) : 1; if (out <= 0) return null;
+  const bz = els.find(e => e.k === 'busted'); const gray = bz ? seg(t, A(c, bz.at) - .2, A(c, bz.at) + .3) : 0;   // BUSTED turns everything behind it grey
+  const under = els.filter(e => e.k !== 'busted'), over = els.filter(e => e.k === 'busted');
+  const draw = list => list.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .35) : 1; if (out <= 0) return null;
         const body = <K {...e} t={t} cues={c} sd={dur}/>;
-        return e.k[0] === 'z' || e.full ? <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>
-          : <div key={i} style={{position: 'absolute', left: 0, top: e.y ?? 0, width: 1920, height: e.y != null ? undefined : 1080, display: 'flex', justifyContent: 'center', alignItems: e.y != null ? 'flex-start' : 'center', opacity: out}}>{body}</div>; })}
-    </Cam3>
+        return e.k[0] === 'z' || e.full || FULL.has(e.k) ? <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}>{body}</div>
+          : <div key={i} style={{position: 'absolute', left: 0, top: e.y ?? 0, width: 1920, height: e.y != null ? undefined : 1080, display: 'flex', justifyContent: 'center', alignItems: e.y != null ? 'flex-start' : 'center', opacity: out}}>{body}</div>; });
+  return <Stage t={t} k={map ? .0 : .05}>
+    <AbsoluteFill style={{filter: gray > 0 ? `grayscale(${gray}) brightness(${1 - .32 * gray})` : 'none'}}>
+      {bg && (Array.isArray(bg) ? bg : [bg]).map((g, i) => <Backdrop key={i} t={t} dur={dur} c={c} bg={g}/>)}
+      {map && <Cam3 t={t} dur={dur} z={[0, 40]}><Radar t={t} c={c} {...map}/></Cam3>}
+      <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>{draw(under)}</Cam3>
+    </AbsoluteFill>
+    {over.length > 0 && <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>{draw(over)}</Cam3>}
   </Stage>; };
 // GTA's mission objective line: white text on the picture, the key words in yellow
 const rich = s => String(s).split(/(\[\[.*?\]\])/).map((p, i) => p.startsWith('[[') ? <span key={i} style={{color: RS.yellow}}>{p.slice(2, -2)}</span> : p);

@@ -6,35 +6,37 @@ import {AbsoluteFill} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp} from './lib.jsx';
 import {RS, T, fadeIn, fadeUp} from './rskit.jsx';
 import MAP from './rsmap.json';
+import ATL from './rsmap_atl.json';
 export const MP = MAP.P;
 export const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
 const Col = ({children, dy = 0}) => <AbsoluteFill style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translateY(${dy}px)`}}>{children}</AbsoluteFill>;
 const OUTLINE = (w, c = 'rgba(0,0,0,.92)') => [[-1, -1], [1, -1], [-1, 1], [1, 1], [0, -1.3], [0, 1.3], [-1.3, 0], [1.3, 0]].map(([x, y]) => `${x * w}px ${y * w}px 0 ${c}`).join(', ');
 
 // GTA's own way of showing money: the total ticks up, and each gain flashes as a green "+$" line that rises and fades.
-export const Cash = ({t, c, at: at0 = .3, to, from = 0, dur = 2.2, s = 196, cap, capAt, sub, subAt, deltas = 4, dy = -18, cur = '$'}) => { const at = A(c, at0); if (t < Math.min(at, A(c, capAt, at)) - .05) return null;
-  const land = at + dur; const k = eo(seg(t, at, land)); const v = Math.round(lerp(from, to, k)); const pulse = t >= land ? lerp(1.03, 1, eo5(seg(t, land, land + .45))) : 1;
+export const Cash = ({t, c, at: at0 = .3, to, from = 0, dur = 2.2, s = 196, cap, capAt, sub, subAt, deltas = 4, dy = -18, cur = '$', dec, neg}) => { const at = A(c, at0); if (t < Math.min(at, A(c, capAt, at)) - .05) return null;
+  const land = at + dur; const k = eo(seg(t, at, land)); const vv = lerp(from, to, k); const v = dec ? vv.toFixed(dec) : Math.round(vv).toLocaleString('en-US'); const sym = neg ? RS.red : RS.green; const pulse = t >= land ? lerp(1.03, 1, eo5(seg(t, land, land + .45))) : 1;
   const step = (to - from) / deltas;
   return <Col dy={dy}>
     {cap && <div style={fadeIn(t, A(c, capAt, at - .1), .5)}><T s={36} c={RS.sub} style={{marginBottom: 6}}>{cap}</T></div>}
     <div style={{position: 'relative', transform: `scale(${pulse})`, opacity: seg(t, at - .05, at + .2)}}>
-      <T s={s} w={600} ls={-1} style={{whiteSpace: 'nowrap', textShadow: OUTLINE(4) + ', 0 14px 60px rgba(0,0,0,.6)'}}><span style={{color: RS.green}}>{cur}</span>{v.toLocaleString('en-US')}</T>
+      <T s={s} w={600} ls={-1} style={{whiteSpace: 'nowrap', textShadow: OUTLINE(4) + ', 0 14px 60px rgba(0,0,0,.6)'}}><span style={{color: sym}}>{cur}</span>{v}</T>
       {Array.from({length: deltas}, (_, i) => { const a = at + (i + .25) * dur / (deltas + .2); const kk = seg(t, a, a + 1.15); if (kk <= 0 || kk >= 1) return null;
         return <div key={i} style={{position: 'absolute', right: 10, top: s * 1.22, opacity: (1 - eo(kk)) * clamp((land - t) / .3), transform: `translateY(${-kk * 46}px)`}}>
-          <T s={s * .24} w={600} c={RS.green} style={{whiteSpace: 'nowrap', textShadow: OUTLINE(2.5)}}>+{cur}{Math.round(step).toLocaleString('en-US')}</T></div>; })}
+          <T s={s * .24} w={600} c={sym} style={{whiteSpace: 'nowrap', textShadow: OUTLINE(2.5)}}>{step < 0 || neg ? '−' : '+'}{cur}{dec ? Math.abs(step).toFixed(dec) : Math.round(Math.abs(step)).toLocaleString('en-US')}</T></div>; })}
     </div>
     {sub && <div style={fadeUp(t, A(c, subAt, land + .2), .5, 10)}><T s={38} c={RS.sub} style={{marginTop: 18, whiteSpace: 'pre', textAlign: 'center'}}>{sub}</T></div>}
   </Col>; };
 
 // a place on a GTA-style map: dark land, deep water, the GPS route drawn in GTA's purple, a yellow mission blip; the camera eases between keys [t, x, y, zoom]
 const camAt = (keys, t) => { if (!keys || !keys.length) return [960, 540, 1]; if (t <= keys[0][0]) return keys[0].slice(1); for (let i = 1; i < keys.length; i++) if (t < keys[i][0]) { const [a, ...p] = keys[i - 1], [b, ...q] = keys[i]; const k = eio((t - a) / (b - a)); return [lerp(p[0], q[0], k), lerp(p[1], q[1], k), Math.exp(lerp(Math.log(p[2]), Math.log(q[2]), k))]; } return keys[keys.length - 1].slice(1); };
-const pt = p => typeof p === 'string' ? MP[p] : p;
-export const Radar = ({t, c, keys = [[0, 960, 540, 1]], pins = [], routes = [], hl = {}, dim}) => { const K = keys.map(([a, ...r]) => [A(c, a), ...r]); const [x, y, z] = camAt(K, t);
+// world: the North Atlantic map (rsmap_atl.json: the US, Canada, Western Europe) instead of the UK one
+export const Radar = ({t, c, keys = [[0, 960, 540, 1]], pins = [], routes = [], hl = {}, dim, world}) => { const K = keys.map(([a, ...r]) => [A(c, a), ...r]); const [x, y, z] = camAt(K, t);
+  const M = world ? ATL : MAP; const pt = p => typeof p === 'string' ? M.P[p] : p;
   const S = ([px, py]) => [960 + (px - x) * z, 540 + (py - y) * z];
   return <AbsoluteFill style={{background: `radial-gradient(ellipse 90% 85% at 50% 45%, #10222f 0%, ${RS.water} 70%)`}}>
     <svg width={1920} height={1080} viewBox="0 0 1920 1080" style={{position: 'absolute'}}>
       <g transform={`translate(960 540) scale(${z}) translate(${-x} ${-y})`}>
-        {MAP.countries.map((k, i) => { const h = hl[k.n]; const ho = h ? seg(t, A(c, h.at ?? h), A(c, h.at ?? h) + .8) : 0;
+        {M.countries.map((k, i) => { const h = hl[k.n]; const ho = h ? seg(t, A(c, h.at ?? h), A(c, h.at ?? h) + .8) : 0;
           return <path key={i} d={k.d} fill={ho ? `rgb(${lerp(36, 52, ho)},${lerp(39, 56, ho)},${lerp(44, 62, ho)})` : RS.land} stroke={RS.coast} strokeWidth={1.3 / z} strokeLinejoin="round"/>; })}
         {routes.map((r, i) => { const a = pt(r.a), b = pt(r.b); const at = A(c, r.at); const k = eio(seg(t, at, at + (r.d ?? 2.2))); if (k <= 0) return null;
           const mx = (a[0] + b[0]) / 2 + (b[1] - a[1]) * (r.bend ?? .12), my = (a[1] + b[1]) / 2 - (b[0] - a[0]) * (r.bend ?? .12); const d = `M${a[0]},${a[1]} Q${mx},${my} ${b[0]},${b[1]}`;
