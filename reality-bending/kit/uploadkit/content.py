@@ -1,4 +1,4 @@
-# Upload packs for The Transurfer, videos 1-4. One source for the click-to-copy kit page and the markdown copies in the repo.
+# Upload packs for The Transurfer, videos 1-5. One source for the click-to-copy kit page and the markdown copies in the repo.
 # Chapter times are the chapter-card start times from each video's final timeline (layout*.json), rounded down to the second.
 import json, os
 
@@ -179,8 +179,8 @@ V.append(dict(
 
 V.append(dict(
     id="v4", short="Simulation", name="You Might Be Living in a Simulation (No, Seriously)", length="19:54", slot="Week 1",
-    file="You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4",
-    file_note="Upload the 1440p master (on GitHub, masters branch, folder video4/). The 1080p copy in the chat is for watching.",
+    file="You_Might_Be_Living_in_a_Simulation_No_Seriously_NEON_MASTER_1440p.mp4",
+    file_note="Upload the Neon 2 1440p master. It's on GitHub (masters branch, folder video4/) in two parts: download both and join them with the one line in that folder's README. The 1080p copy in the chat is for watching.",
     srt="You_Might_Be_Living_in_a_Simulation.srt",
     titles=[("A", "You Might Be Living in a Simulation (No, Seriously)", "The channel's own format. Put this in the Title box."),
             ("B", "Are We Living in a Simulation? What the Physics Actually Says", "The search title, in the words people type."),
@@ -231,6 +231,59 @@ V.append(dict(
     pinned="Say it turned out tomorrow that this is a simulation. Chalmers says a simulated table is still a table, and Bostrom says live normally. Would you change anything about how you live? What's the first thing?",
     card=("09:17", "Video 3, You're Hallucinating Reality Right Now", "The simulation running in your own skull", "Add this once Video 3 is live (week 2)."),
     endscreen="\"Best for viewer\" + Subscribe until Video 3 is live, then Video 3 + Subscribe.",
+))
+
+# ---------------------------------------------------------------- VIDEO 5
+c5 = [("00:00", "Intro"), ("01:01", "The Feeling: the thing everyone knows"), ("01:57", "Newton's River: one clock for everything"),
+      ("02:55", "Clocks That Disagree: tested on a passenger jet"), ("04:31", "No Universal Now: the problem with right now"),
+      ("05:42", "The Block: the whole film at once"), ("07:05", "The Letter: Einstein, March 1955"),
+      ("08:14", "Gödel's Gift: a birthday present with a loop in it"), ("09:28", "The Arrow: why you remember yesterday"),
+      ("10:45", "Your Now Is Late: the present is a replay"), ("11:49", "The Missing T: the equation with no time"),
+      ("13:13", "Time From Two Photons: a tiny universe in Turin"), ("14:17", "What Most Videos Miss: measured, not missing"),
+      ("15:32", "The Pushback: the case for a real now"), ("16:35", "Living in the Block: what that means for you")]
+V.append(dict(
+    id="v5", short="Time", name="Time Doesn't Actually Exist (No, Seriously)", length="17:40", slot="Week 5",
+    file="Time_Doesnt_Actually_Exist_No_Seriously_NEON_MASTER_1440p.mp4",
+    file_note="Upload the 1440p master (on GitHub, masters branch, folder video5/). The 1080p copy in the chat is for watching.",
+    srt="Time_Doesnt_Actually_Exist.srt",
+    titles=[("A", "Time Doesn't Actually Exist (No, Seriously)", "The channel's own format. Put this in the Title box."),
+            ("B", "Does Time Really Exist? What Physics Actually Says", "The search title, in the words people type."),
+            ("C", "Einstein Called Time an Illusion. Here's What He Actually Meant.", "The story title: the 1955 letter and what it was really for.")],
+    spares=["Why Physics Has No 'Now'", "The Block Universe, Explained Properly"],
+    thumb_prefix="V5_TimeDoesntExist_", picks=[1, 2, 6],
+    thumb_names=["The Past Never Left?", "Clocks Disagree", "No Shared Now", "A Stubborn Illusion", "Where Did Time Go?", "Your Life, All At Once", "Meet Your Past Self?", "Your Now Is Late", "Why Only Forward?", "A Frozen Universe"],
+    description=(
+        "Does time actually exist? Einstein called the line between past, present and future an illusion. Here's what physics really says, and what it doesn't.\n\n"
+        "In 18 minutes: Augustine's question, Newton's one clock for everything, the 1971 flights that carried atomic clocks around the world, the GPS correction your phone relies on, "
+        "clocks a millimetre apart ticking at different rates, why relativity has no shared \"now\", Minkowski's block universe, Einstein's 1955 letter to his friend's family, "
+        "Gödel's birthday present with a loop in it, entropy and the arrow of time, why your brain's \"now\" is a replay, the equation with no time in it, "
+        "the 2013 experiment that got time out of two photons, the part most videos get wrong, and the physicists who think time is the most real thing there is.\n\n"
+        "BEFORE YOU WATCH\n"
+        "Clocks running at different rates is measured physics: it has been tested on planes, satellites and atomic clocks. "
+        "The block universe, where the future already exists, is an interpretation, not an experimental result. "
+        "In the 2020 PhilPapers Survey of professional philosophers, 39.9% favoured eternalism (the block view) and 18.4% presentism (only the present exists); the rest chose the growing block or another answer. "
+        "There is no accepted theory of quantum gravity, so the question is still open.\n\n"
+        "CHAPTERS\n" + chapters(c5) + "\n\n"
+        "SOURCES\n"
+        "Einstein's March 1955 letter to the Besso family: https://quoteinvestigator.com/2024/03/18/stubborn-illusion/\n"
+        "Hafele-Keating, around-the-world atomic clocks (Science, 1972): https://hyperphysics.gsu.edu/hbase/Relativ/airtim.html\n"
+        "GPS relativity corrections: https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps\n"
+        "JILA 2022, time dilation across a millimetre of atoms (Nature 602, 420): https://jila.colorado.edu/bibcite/reference/12594\n"
+        "The Andromeda paradox (Rietdijk, Putnam, Penrose): https://en.wikipedia.org/wiki/Rietdijk%E2%80%93Putnam_argument\n"
+        "Gödel's rotating universe (Ellis, GRG): https://users.camk.edu.pl/akr/godeledibio.grg.pdf\n"
+        "Einstein and Gödel's walks: https://www.discovermagazine.com/the-sciences/einstein-and-goedel\n"
+        "The past hypothesis: https://en.wikipedia.org/wiki/Past_hypothesis\n"
+        "Eagleman and Sejnowski on postdiction (Salk Institute): https://www.salk.edu/news-release/we-live-in-the-past-salk-scientists-discover/\n"
+        "Moreva et al., time from entanglement (Turin, 2013): https://arxiv.org/abs/1310.4691\n"
+        "Connes and Rovelli, the thermal time hypothesis (1994): https://arxiv.org/abs/gr-qc/9406019\n"
+        "Ellis, the evolving block universe: https://arxiv.org/abs/1208.2611v4\n"
+        "2020 PhilPapers Survey: https://survey2020.philpeople.org/survey/design/questions\n\n"
+        + ABOUT + "\n\n#Time #Physics #Einstein"),
+    chapters=chapters(c5),
+    tags="does time exist, is time an illusion, block universe, eternalism, einstein time illusion, theory of relativity, time dilation, arrow of time, entropy, wheeler dewitt equation, problem of time, carlo rovelli, julian barbour, kurt godel, hafele keating, gps relativity, physics explained, philosophy of time, the transurfer",
+    pinned="If the block picture is right, every moment you've lived is still there. Which one day of your life would you most want to be permanent?",
+    card=("10:45", "Video 3, You're Hallucinating Reality Right Now", "Your brain builds the present from predictions", "Add this once Video 3 is live."),
+    endscreen="Video 2 (Every Version of You) + Subscribe.",
 ))
 
 CHANNEL = dict(

@@ -2,7 +2,7 @@
 # finalize2.sh CHUNKDIR AUDIO OUTBASE  (disk-lean)
 # One pass: concat chunks + mux audio -> OUTBASE_MASTER_1440p.mp4, verify, make OUTBASE_1080p.mp4,
 # print sha256, and if > 2 GB split into ~1.9 GB .partNofM pieces and drop the joined file (parts rejoin with cat).
-# Chunks are NOT deleted here; delete them by name once the master checks out.
+# Chunks are deleted (by the names in files.txt) once the joined master's duration checks out; KEEP_CHUNKS=1 keeps them.
 set -e
 D=$1; A=$2; O=$3
 ls $D/chunk_*.mp4 | grep -v tmp | sort > $D/files.txt
@@ -21,6 +21,8 @@ ffmpeg -nostdin -hide_banner -loglevel error -y -f concat -safe 0 -i $D/list.txt
 MD=$(ffprobe -v error -show_entries format=duration -of csv=p=0 ${O}_MASTER_1440p.mp4)
 python3 -c "import sys; d=abs($MD-$DUR); print('master duration', $MD, 'diff', round(d,3)); sys.exit(1 if d > .2 else 0)"
 ffprobe -v error -select_streams v:0 -show_entries stream=width,height,codec_name,pix_fmt,r_frame_rate -of csv=p=0 ${O}_MASTER_1440p.mp4
+# master verified: its chunks are no longer needed (Gio approved deleting render chunks once the master is joined)
+if [ "${KEEP_CHUNKS:-0}" != "1" ]; then xargs -a $D/files.txt rm -f; echo "chunks removed"; fi
 ffmpeg -nostdin -hide_banner -loglevel error -y -i ${O}_MASTER_1440p.mp4 -vf scale=1920:1080:flags=lanczos -c:v libx264 -preset veryfast -crf 18 -pix_fmt yuv420p -c:a aac -b:a 192k -movflags +faststart ${O}_1080p.mp4
 ls -la ${O}_MASTER_1440p.mp4 ${O}_1080p.mp4
 sha256sum ${O}_MASTER_1440p.mp4 | tee ${O}_MASTER_1440p.sha256

@@ -13,7 +13,7 @@ Five videos exist. Videos 1–4 were first made in the retired Cosmic Geometry s
 2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. 31:30, 13 chapters, 281 shots.
 3. **You're Hallucinating Reality Right Now (No, Seriously).** About how the brain predicts what you see. 19:03, 13 chapters, 224 shots.
 4. **You Might Be Living in a Simulation (No, Seriously).** About the simulation hypothesis. 19:54, 14 chapters. Made end to end without a script review because Gio said "make it good, just optimise for views and watch time… I trust you" (22 Nov 2026). Script doc: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC.
-5. **Time Doesn't Actually Exist (No, Seriously).** About the block universe and the problem of time. About 17 minutes, 14 chapters, 2,406 words. Gio said "you genuinely choose everything and dont ask me to do anything" (23 Nov 2026), so the topic, script, voice and animation were all done without review. Script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, 13,914 credits.
+5. **Time Doesn't Actually Exist (No, Seriously).** About the block universe and the problem of time. 17:40, 14 chapters, 2,406 words, 192 Neon 2 shots. Gio said "you genuinely choose everything and dont ask me to do anything" (23 Nov 2026), so the topic, script, voice and animation were all done without review. Script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, 13,914 credits.
 
 **The look is Neon 2** (section 5). Gio picked it from ten test styles and then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". Match the Neon 2 videos. Don't reinvent them.
 
@@ -264,7 +264,7 @@ seq('c5_2', [
 | V2 Every Version | branching world-lines (`wtGen`/`wtDraw`), bubble universes (`bubWorld`), a 3D double slit (`slit3`), a double pendulum | `cardV2`: a world-line splitting at a node | one "you" branching into many |
 | V3 Hallucinating | the eye and nerves (`eyeN`, `nerve`, `pulseTrain`), a skull-sealed brain (`brainN`), street scenes | `cardV3`: an eye that opens, then blinks | an eye that paints the room it is looking at |
 | V4 Simulation | a voxel render engine: pixels, voxel text, screens inside screens, a render HUD | `cardV4`: voxel numeral | a world being rendered under the words |
-| V5 Time | spacetime: light cones, the block with "now" slices, clocks, film reels | built with V5 | — |
+| V5 Time | spacetime: light cones, the 3D block with "now" slices and a gold worldline (`tmBlock`), clocks that disagree (`tmClock`), the Andromeda now-lines (`tmAndro`), film reels, a Gödel universe of tipping light cones (`tmGodel`), entropy particles (`tmParts`) | `cardV5`: a light cone with the numeral above it and "now" slices sweeping through | the block orbiting under the words, a gold life threading it |
 
 - **Every chapter gets its own motif** inside that world (V1: a mistakes counter for "Where People Get It Wrong", a seven-tool ribbon for "One Problem", a day strip for "Seven Days").
 - **Never open on a blank screen.** Draw a shot's main structure within about 0.3 s, even if its highlights wait for a later word.
@@ -286,8 +286,8 @@ seq('c5_2', [
 - `ndev.js`, `ndev2.js`, `ndev3.js`: about 150 drawn devices (doors, pages, gears, atoms, clouds, film strips, locks, flasks, crowds, galaxies, eyes, beds, windows, trees, 3D hallways and more).
 - `ndev4.js`: devices shared across videos 1–4 (eye, skull, nerve, brain, thought bubble, phone, coin, book, world-line tree, bubble world, desk scene, crown, hourglass, magnet, battery, bump grid, `barR` and more).
 - `n2.js`: Neon 2 engine (easing, keyframes, draw-on, morph, particles, 3D camera, rig and poses, `seq`, crossfades, device lint hooks, `MISSN`/`NEGK`).
-- Per video: `v1x_0–3.js` (V1), `v2x_0–3.js` (V2), `v3x_0–3.js` (V3), `v4x_0–4.js` (V4). Each `_0` file holds that video's own devices, card and title.
-- Pages: `v1x.html`, `mw2.html` (V2), `hl2.html` (V3), `sim2.html` (V4). Each loads the shared helpers from `../mw/`, its timeline (`../web/long_tl.js`, `../mw/mw_tl.js`, `../hl/hl_tl.js`, `../sim/sim_tl.js`), then the engine, then its own files.
+- Per video: `v1x_0–3.js` (V1), `v2x_0–3.js` (V2), `v3x_0–3.js` (V3), `v4x_0–4.js` (V4), `v5x_0–3.js` (V5). Each `_0` file holds that video's own devices, card and title (V5's `_1` to `_3` add a few more devices at their tops).
+- Pages: `v1x.html`, `mw2.html` (V2), `hl2.html` (V3), `sim2.html` (V4), `v5x.html` (V5). Each loads the shared helpers from `../mw/`, its timeline (`../web/long_tl.js`, `../mw/mw_tl.js`, `../hl/hl_tl.js`, `../sim/sim_tl.js`, `../v5/v5_tl.js`), then the engine, then its own files.
 - Tools in `kit/neon/`: `sheet_neon.py` (contact sheets), `still.py` (full-size stills), `lint_neon.py` (devices per shot, repeats, errors), `negk.py` (cue checks), `render_neon.py`, `run_master.sh` and `finalize2.sh` (section 7).
 
 ---
@@ -333,7 +333,7 @@ seq('c5_2', [
 **Pipeline.** Headless Chrome via Playwright opens the video's page. `frameNeon(f, q)` draws frame `f` and returns a JPEG, whose bytes are piped into `ffmpeg -f image2pipe` → libx264.
 
 - **Chunks.** `kit/neon/render_neon.py <chunk indexes>` renders 1,800 frames (60 s) per chunk into `LR_DIR/chunk_XXX.tmp.mp4`, renamed to `chunk_XXX.mp4` only when ffmpeg exits 0. It restarts the browser every 600 frames and allows 8 restarts. Settings come from the environment: `LR_PAGE` (page path relative to `build/neon/`), `LR_LAYOUT` (the video's `layout_*.json`, for the total length), `LR_DIR`, `LR_SCALE`, `LR_Q`, `LR_CRF`, `LR_PRESET`.
-- **`kit/neon/run_master.sh PAGE LAYOUT DIR N`** starts two workers (even chunks and odd chunks) with the 1440p master settings. It is resumable: finished chunks are skipped, so relaunching it after a crash just carries on. The chunk count is `ceil(total × 30 / 1800)`: video 3 (19:03) and video 4 (19:54) are 20 chunks; videos 1 and 2 (31:40, 31:30) are 32.
+- **`kit/neon/run_master.sh PAGE LAYOUT DIR N`** starts two workers (even chunks and odd chunks) with the 1440p master settings. It is resumable: finished chunks are skipped, so relaunching it after a crash just carries on. The chunk count is `ceil(total × 30 / 1800)`: video 3 (19:03) and video 4 (19:54) are 20 chunks; videos 1 and 2 (31:40, 31:30) are 32; video 5 (17:40) is 18.
 - **Launch it detached:** `setsid nohup ./run_master.sh … > /dev/null 2>&1 < /dev/null &`. On 23 Nov 2026 a plain `nohup` render died when Gio's message interrupted the turn.
 - **Freeze the page before a long render.** Copy the page and every script it loads into its own folder (V4 rendered from `build/neon_v4r/`), so edits to shared files for the next video can't change frames halfway through this one.
 - **The container can reboot** (it did at about 00:26 and again at about 01:10 on 23 Nov 2026, killing the V4 render twice). After any gap, check `uptime`, the chunk files' times and `ps aux | grep render_neon`. If nothing is running, delete only the stale `chunk_XXX.tmp.mp4` files, by name, and relaunch `run_master.sh`.
@@ -343,7 +343,9 @@ seq('c5_2', [
 
 - `LR_SCALE=1.3333` (2560×1440), `LR_Q=1.0`, **`LR_CRF=10`**, `LR_PRESET=medium`, `-profile:v high -bf 2 -g 15 -flags +cgop`, converted to bt709 with `scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709`.
 - **Speed.** About 4.0–4.6 fps per worker with nothing else running, so 2 workers manage about 8–9 fps. A 20-minute video takes about 70–80 minutes, a 31-minute one about 2 hours. Speed drops to about 3.4 fps per worker while contact sheets, alignment or the audio synth run beside it. Keep heavy work for between renders.
-- **Size.** Neon frames are busier than Cosmic ones, so masters are bigger: video 4's 20 chunks came to about 2.3 GB.
+- **Size.** Neon frames are busier than Cosmic ones, so masters are bigger: video 4's 20 chunks came to 2.40 GB, so it went to GitHub in two parts.
+- **Disk.** The workspace has about 43 GB. A finalize needs the chunks, the joined master and its split parts at once, so `finalize2.sh` now deletes the chunks (by the names in `files.txt`) as soon as the joined master's length checks out; set `KEEP_CHUNKS=1` to keep them. After a master is pushed, its copies in `.git/lfs/objects` can go too (Gio approved deleting local copies of anything already safe on GitHub). Never `rm` with a glob; name the files.
+- **Queue.** `kit/neon/queue.sh` renders and finalizes the remaining masters one after another (V3, V2, V1, then V5 once `build/neon_v5r/READY` exists). Anything left running is stopped a few minutes after a turn ends, so keep the turn alive (or relaunch the queue: every stage is resumable).
 
 **`kit/neon/finalize2.sh CHUNKDIR AUDIO OUTBASE`** (disk-lean, one pass):
 
@@ -459,7 +461,7 @@ Where to look:
 - **Check sheets** (all ten per video on one image): `thumbnails/final/sheets/` in the repo and in the kit zip.
 - **Upload files:** `thumbnails/final/4K/` in the repo, with text-free copies in `thumbnails/final/noText/`. The kit zip carries 1920×1080 copies in `thumbnails/final/web/`.
 - **Review canvas:** https://claude.ai/artifact/5vF23snppkGKYR3Z2ne72h
-- **The code for each one:** the spec named in the tables below, in `kit/build/mw/thumb2.js` (the first three of videos 1 and 2), `thumb3.js` (the rest of videos 1–3) and `thumb4.js` (video 4). `thumb4.js` adds `pixFig` (any figure rebuilt from pixel squares, via `isPointInPath`), `pixT`, `rectT` and `bubbleT`.
+- **The code for each one:** the spec named in the tables below, in `kit/build/mw/thumb2.js` (the first three of videos 1 and 2), `thumb3.js` (the rest of videos 1–3), `thumb4.js` (video 4) and `thumb5.js` (video 5). `thumb4.js` adds `pixFig` (any figure rebuilt from pixel squares, via `isPointInPath`), `pixT`, `rectT` and `bubbleT`.
 
 Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_ThroughBoth.jpg`, `V3_Hallucinating_10_ItsAllInHere.jpg` and so on. In the tables, the gold word is in bold.
 
@@ -522,6 +524,21 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 | 8 | IT NEVER **ENDS** | a tunnel of nested cyan, magenta and gold frames with a tiny figure at the centre |
 | 9 | BASE **REALITY?** | a gold figure on the top layer of four stacked planes, a violet question mark at the bottom |
 | 10 | **1 IN 4** CHANCE | three gold figures and a fourth built from magenta pixel squares |
+
+**Video 5, Time Doesn't Actually Exist** (specs `ap_time_1` to `ap_time_10` in `kit/build/mw/thumb5.js`; made 23 Nov 2026; test picks 1, 2, 6). `thumb5.js` adds `clockT` (a clock face at any time), `blockT` (an oblique box with slices) and `wline` (a worldline).
+
+| # | Text | What is drawn |
+|---|---|---|
+| 1 | THE PAST **NEVER LEFT?** | the sliced spacetime block with a gold worldline, glowing moments on it, a gold figure at its top |
+| 2 | CLOCKS **DISAGREE** | a cyan clock and a magenta clock showing different times, a red "not equal" between them |
+| 3 | NO SHARED **NOW** | two walkers, a gold and a magenta now-line fanning from them to a distant violet galaxy |
+| 4 | A STUBBORN **ILLUSION** | a gold handwritten letter beside a violet clock dissolving into dots |
+| 5 | WHERE DID **TIME** GO? | "ĤΨ = 0" in big glowing type, a gold t crossed out in red |
+| 6 | YOUR LIFE, **ALL AT ONCE** | a film strip of one life, child to adult, the middle frame gold |
+| 7 | MEET YOUR **PAST SELF?** | a violet loop ringed with tipping light cones, a gold figure meeting a pale younger copy |
+| 8 | YOUR NOW IS **LATE** | an eye, a trail of light dots, a magenta brain, a bracket marking the delay |
+| 9 | WHY ONLY **FORWARD?** | a broken egg with its yolk, a cyan arrow pointing right |
+| 10 | A FROZEN **UNIVERSE** | a still bubble universe holding a clock and an entangled partner |
 
 **Lessons from making this set.**
 
@@ -684,6 +701,7 @@ Gio wanted the upload metadata as something "easy to click", so it lives in a cl
 | 2 | Video 3, Hallucinating | the same crowd one step further; video 4's "Render" chapter points to it |
 | 3 | Video 2, Every Version | the physics deep dive for viewers the first two have hooked |
 | 4 | Video 1, Bend Reality | the namesake, once the channel's honest framing is established |
+| 5 | Video 5, Time | added 23 Nov 2026; strong evergreen search ("does time exist", "block universe") and a natural follow-on for the physics viewers. Its "Your Now Is Late" chapter (10:45) links to V3; its end screen uses V2 |
 
 Cards follow that order. V4 links to V3 at 09:17 (add once V3 is live). V3 links to V4 at 17:42. V2 links to V1 at 16:23 (add once V1 is live). V1 links to V2 at 01:11. End screens: V4 uses "Best for viewer" until V3 is live, V3 uses V4, V2 uses V3, V1 uses V2. If Gio has already uploaded a video, keep it and slot the rest in this order. A new video is placed by the same test: the bigger its search audience, the earlier it goes.
 

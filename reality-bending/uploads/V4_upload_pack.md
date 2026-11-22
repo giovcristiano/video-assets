@@ -1,8 +1,8 @@
 # Upload pack: You Might Be Living in a Simulation (No, Seriously)
 
-Length 19:54 · publish Week 1 · file `You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4`
+Length 19:54 · publish Week 1 · file `You_Might_Be_Living_in_a_Simulation_No_Seriously_NEON_MASTER_1440p.mp4`
 
-Upload the 1440p master (on GitHub, masters branch, folder video4/). The 1080p copy in the chat is for watching.
+Upload the Neon 2 1440p master. It's on GitHub (masters branch, folder video4/) in two parts: download both and join them with the one line in that folder's README. The 1080p copy in the chat is for watching.
 
 ## Titles (A goes in the Title box; B and C are for the title A/B test)
 

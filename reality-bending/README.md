@@ -8,13 +8,15 @@ Gio's faceless long-form YouTube channel, named **The Transurfer** on 20 Nov 202
 
 | Video | Length | Neon 2 code | Neon 2 master |
 |---|---|---|---|
-| V4 You Might Be Living in a Simulation | 19:54 | `kit/build/neon/v4x_0–4.js`, page `sim2.html` | rendered 23 Nov; `video4/` on `reality-bending-masters` |
-| V3 You're Hallucinating Reality Right Now | 19:03 | `v3x_0–3.js`, page `hl2.html` (224 shots, lint clean) | render queued |
-| V2 Every Version of You Already Exists | 31:30 | `v2x_0–3.js`, page `mw2.html` (281 shots, lint clean) | render queued |
-| V1 How You Can Bend Reality | 31:40 | `v1x_0–3.js`, page `v1x.html` (about 245 shots) | render queued |
-| V5 Time Doesn't Actually Exist | about 17 min | in progress (`kit/v5/`, `kit/build/v5/`) | not yet |
+| V4 You Might Be Living in a Simulation | 19:54 | `kit/build/neon/v4x_0–4.js`, page `sim2.html` | done 23 Nov: `video4/` on `reality-bending-masters` (1440p in two parts + 1080p) |
+| V3 You're Hallucinating Reality Right Now | 19:03 | `v3x_0–3.js`, page `hl2.html` (224 shots, lint clean) | rendering (`queue.sh`), goes to `video3/` |
+| V2 Every Version of You Already Exists | 31:30 | `v2x_0–3.js`, page `mw2.html` (281 shots, lint clean) | queued after V3, goes to `video2/` |
+| V1 How You Can Bend Reality | 31:40 | `v1x_0–3.js`, page `v1x.html` (about 245 shots) | queued after V2, goes to `video1/` (replaces the Cosmic `Bend_Reality` parts) |
+| V5 Time Doesn't Actually Exist | 17:40 | `v5x_0–3.js`, page `v5x.html` (192 shots, lint clean, NEGK/MISSN empty); script, alignment, audio and captions in `kit/v5/`, timeline `kit/build/v5/v5_tl.js` | queued after V1, goes to `video5/` |
 
-V5's script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, voice `kqVT88a5QfII1HNAEPTJ`, `eleven_v4`, one take per chapter, 13,914 credits.
+V5's script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, voice `kqVT88a5QfII1HNAEPTJ`, `eleven_v4`, one take per chapter, 13,914 credits. Final mix `v5/final_v5.wav` (two-pass loudnorm, −14.3 LUFS integrated; voice 12.7 dB over the bed). Captions: `kit/v5/Time_Doesnt_Actually_Exist.srt` (409 captions, at most 42 characters a line). Ten thumbnails: `thumbnails/final/4K/V5_*`, specs in `kit/build/mw/thumb5.js`. Upload pack: `uploads/V5_upload_pack.md` and the V5 tab of the upload kit page.
+
+The narration takes and `final_v5.wav` are not in the repo (size). To rebuild the audio, download the takes from the ElevenLabs flow into `v5/vo/` as `t0.mp3`…`t14.mp3`, then run `alignlib_v5.py`/`build_tl_v5.py`, `audio_v5.py` and `loudnorm_v5.sh`.
 
 ### Rebuild and render a Neon 2 video
 
@@ -29,7 +31,7 @@ setsid nohup ./run_master.sh hl2.html /home/claude/hl/layout_hl.json /home/claud
 mkdir -p /home/claude/out && ./finalize2.sh /home/claude/neon/chunks_v3 /home/claude/hl/final_hl.wav /home/claude/out/Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON
 ```
 
-Layouts and final audio: V1 `br/layout.json` + `br/final_long.wav` (page timeline `build/web/long_tl.js`), V2 `mw/layout_mw.json` + `mw/final_mw.wav`, V3 `hl/layout_hl.json` + `hl/final_hl.wav`, V4 `sim/layout_sim.json` + `sim/final_sim.wav`. Chunk counts: 20 for V3 and V4, 32 for V1 and V2.
+Layouts and final audio: V1 `br/layout.json` + `br/final_long.wav` (page timeline `build/web/long_tl.js`), V2 `mw/layout_mw.json` + `mw/final_mw.wav`, V3 `hl/layout_hl.json` + `hl/final_hl.wav`, V4 `sim/layout_sim.json` + `sim/final_sim.wav`, V5 `v5/layout_v5.json` + `v5/final_v5.wav`. Chunk counts: 18 for V5, 20 for V3 and V4, 32 for V1 and V2. `kit/neon/queue.sh` runs every remaining render and finalize in order (freeze each page into `build/neon_v<N>r/` first; V5 waits for `build/neon_v5r/READY`). `finalize2.sh` deletes the chunks once the joined master checks out (`KEEP_CHUNKS=1` keeps them).
 
 ---
 
