@@ -1,6 +1,6 @@
 # Upload pack: You're Hallucinating Reality Right Now (No, Seriously)
 
-Length 19:02 · publish Week 3 · file `Youre_Hallucinating_Reality_Right_Now_No_Seriously.mp4`
+Length 19:02 · publish Week 2 · file `Youre_Hallucinating_Reality_Right_Now_No_Seriously.mp4`
 
 Only the 1080p file exists (149 MB). The 1440p master isn't rendered yet; at this length it fits in one file.
 
@@ -70,8 +70,8 @@ predictive processing, controlled hallucination, how the brain sees, perception,
 - Altered content: No (drawn animation; stock AI voice that doesn't imitate a real person; the description says it's an AI voice)
 - Language: English · Caption certification: never aired on US television · Category: Education · Standard licence · embedding on
 - Subtitles: English, upload `Youre_Hallucinating_Reality_Right_Now.srt` with timing
-- End screen: Video 1 + Subscribe.
-- Card at 15:07 to Video 1, How You Can Bend Reality, teaser "What the self-help version claims". Video 1 is live first, so add it at upload.
+- End screen: Video 4 + Subscribe.
+- Card at 17:42 to Video 4, You Might Be Living in a Simulation, teaser "What if the model runs on someone else's computer?". Video 4 is live first, so add it at upload.
 
 ## Pinned comment
 

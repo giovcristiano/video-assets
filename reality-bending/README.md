@@ -4,7 +4,26 @@ Gio's faceless long-form YouTube channel, named **The Transurfer** on 20 Nov 202
 
 **Read `SKILL.md` first.** It is the full style guide: script structure, voice settings, palette, fonts, card layout, motion rules, sound levels, render settings, QA checklist and every correction Gio has given.
 
-## Status (20 Nov 2026)
+## Status (22 Nov 2026)
+
+**Video 4, "You Might Be Living in a Simulation (No, Seriously)": finished; upload this one first (see the launch order in SKILL.md section 15).**
+- 19:54, cold open + 14 chapters, 53 scenes, 2,840 words. Gio asked for it optimised for views and watch time and said "I trust you", so it was made end to end without a script review.
+- Script doc with sources: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC. Machine copy: `kit/sim/sim_script.py`.
+- Narration: ElevenLabs flow `OfHBP8zgSr4EdLLBL3ka`, voice `kqVT88a5QfII1HNAEPTJ`, `eleven_v4`, one take per chapter (`kit/sim/gen_ids.json`), 16,262 credits. Downloaded straight from the signed links, aligned one file per chapter.
+- 1440p upload master and 1080p copy: `reality-bending-masters` branch, folder `video4/`. Captions: `uploads/captions/You_Might_Be_Living_in_a_Simulation.srt`.
+- Thumbnails: `thumbnails/final/4K/V4_Simulation_*` (test picks 1, 2, 7). Upload pack: `uploads/V4_upload_pack.md` and the kit page.
+
+```bash
+bash reality-bending/kit/restore.sh
+cd /home/claude/sim && mkdir -p vo chunks        # vo/sN.mp3 -> sN_48.wav and sN_16.wav with ffmpeg -nostdin
+python3 sim_script.py && python3 alignlib_sim.py --run && python3 build_tl_sim.py
+python3 test_scenes_sim.py && python3 empty_check_sim.py
+python3 audio_sim.py                            # don't run this while rendering: it halves the render speed
+LR_SCALE=1.3333 LR_Q=1.0 LR_CRF=10 LR_PRESET=medium LR_DIR=/home/claude/sim/chunks_master python3 render_sim.py 0 2 4 ... & (same) python3 render_sim.py 1 3 5 ...
+bash finalize_sim.sh && python3 captions_sim.py  # then fix "Godel" to "Gödel" in the .srt
+```
+
+## Status of videos 1–3 (20 Nov 2026)
 
 **Video 1, "How You Can Bend Reality (No, Seriously)": finished.**
 - 31:40, 15 chapters. Gio approved it ("everything is PERFECT") after the bell and two animation fixes.
@@ -63,14 +82,14 @@ bash finalize_hl.sh && python3 captions_hl.py
 
 ## Thumbnails
 
-Ten per video, 30 in all, in `thumbnails/final/` (`4K/` to upload, `noText/` for other wording). Rules are in SKILL.md section 11.
+Ten per video, 40 in all, in `thumbnails/final/` (`4K/` to upload, `noText/` for other wording). Rules are in SKILL.md section 11.
 
 ```bash
 bash reality-bending/kit/restore.sh
 cd /home/claude/thumbs
 python3 test_thumbs.py                          # draws every thumbnail, prints any error
 python3 render_thumbs.py ap_hl_1 ap_hl_2        # named ones, or no names for all
-python3 sheets.py                               # sheet_bend.jpg, sheet_mw.jpg, sheet_hl.jpg at phone size
+python3 sheets.py                               # sheet_bend.jpg, sheet_mw.jpg, sheet_hl.jpg, sheet_sim.jpg at phone size
 python3 export_final.py                         # final/4K, final/noText, final/web
 ```
 
@@ -108,12 +127,14 @@ python3 export_banners.py                       # banners/final/upload, banners/
 
 - `SKILL.md`: the style guide.
 - `kit/build/web/`: video 1 engine (`long_core.js`) and scenes (`L1.js`-`L5.js`), page `long.html`.
-- `kit/build/mw/`: video 2 copy of the engine (extra glyphs) and scenes, page `mw.html`. Also the thumbnail renderer (`thumb.html`, `thumb.js`, `thumb2.js`, `thumb3.js`, `hl_dev.js`) the profile pictures (`avatar.js`) and the banners (`banner.js`).
+- `kit/build/mw/`: video 2 copy of the engine (extra glyphs) and scenes, page `mw.html`. Also the thumbnail renderer (`thumb.html`, `thumb.js`, `thumb2.js`, `thumb3.js`, `thumb4.js`, `hl_dev.js`) the profile pictures (`avatar.js`) and the banners (`banner.js`).
 - `kit/build/hl/`: video 3 engine and scenes, page `hl.html`.
+- `kit/build/sim/`: video 4 engine copy, devices (`S0.js`) and scenes (`S1.js`-`S4.js`), page `sim.html`.
 - `kit/build/synth.py`: the instruments for the music and sound effects.
 - `kit/br/`: video 1 pipeline (alignment, timeline, audio, render, captions, finalize) and its data.
 - `kit/mw/`: video 2 pipeline and data.
 - `kit/hl/`: video 3 pipeline and data.
+- `kit/sim/`: video 4 pipeline and data (the newest; copy this one for a new video).
 - `kit/thumbs/`: thumbnail, profile picture and banner scripts.
 - `kit/fonts/`: Cinzel, Cormorant Garamond and Inter Black (thumbnails).
 - `thumbnails/`: the finished thumbnails.
@@ -121,7 +142,7 @@ python3 export_banners.py                       # banners/final/upload, banners/
 - `banners/`: the 10 banner options (#2 is the one in use).
 - `brand/`: the locked profile picture, banner, description and keywords.
 - `uploads/`: the upload pack for each video (titles, chapters, description, tags, pinned comment) and the .srt captions. Click-to-copy version: https://claude.ai/artifact/SyzmGf51Etqkz4HZXF1KEN
-- `kit/uploadkit/`: the source of that page (`content.py`, `template.html`, `build_kit.py`).
+- `kit/uploadkit/`: the source of that page (`content.py`, `template.html`, `build_kit.py`, `write_packs.py`).
 
 ## Where the big files are
 

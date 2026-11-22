@@ -1,4 +1,4 @@
-# export_final.py : writes the 30 chosen-from thumbnails as upload-ready files
+# export_final.py : writes the 40 chosen-from thumbnails as upload-ready files
 #   final/4K/<name>.jpg      3840x2160, under 2 MB (what you upload to YouTube)
 #   final/noText/<name>.jpg  the artwork alone, for trying other wording
 #   final/web/<name>.jpg     1920x1080 copies for the review canvas
@@ -6,7 +6,8 @@ import os
 from PIL import Image
 SL = {'bend': ('V1_BendReality', ['RealityBends', 'ChooseYourReality', 'ItFeedsOnYou', 'WantItLess', 'JumpTimelines', 'RealityIsAMirror', 'StopChasing', 'ItAlreadyExists', 'NoSeriously', 'WantingChoosing']),
       'mw': ('V2_EveryVersion', ['YouJustSplit', 'WhichOneAreYou', 'AliveAndDead', 'ThroughBoth', 'TheOneThatSurvives', 'BothHappened', 'HowManyOfYou', 'DidAChipProveIt', 'TheOtherYou', 'WorldsNextDoor']),
-      'hl': ('V3_Hallucinating', ['YoureNotSeeingThis', 'LockedInTheDark', 'SameDress', 'SameGrey', 'YouMissedIt', 'NotYourHand', 'YouRunOn10Bits', 'AHoleInYourEye', 'YouLiveInThePast', 'ItsAllInHere'])}
+      'hl': ('V3_Hallucinating', ['YoureNotSeeingThis', 'LockedInTheDark', 'SameDress', 'SameGrey', 'YouMissedIt', 'NotYourHand', 'YouRunOn10Bits', 'AHoleInYourEye', 'YouLiveInThePast', 'ItsAllInHere']),
+      'sim': ('V4_Simulation', ['ThisIsntReal', '1InBillions', 'PickADoor', 'RealityHasPixels', 'CopiesOfYou', 'ProvenImpossible', 'WhosRunningThis', 'ItNeverEnds', 'BaseReality', '1In4Chance'])}
 B = '/home/claude/thumbs'
 for d in ('4K', 'noText', 'web'): os.makedirs(f'{B}/final/{d}', exist_ok=True)
 tot = 0; big = 0
@@ -19,4 +20,4 @@ for v, (pre, names) in SL.items():
         tot += os.path.getsize(p); big = max(big, os.path.getsize(p))
         im.resize((1920, 1080), Image.LANCZOS).save(f'{B}/final/web/{fn}', quality=90, optimize=True)
         Image.open(f'{B}/ap_{v}_{k + 1}_art.png').convert('RGB').save(f'{B}/final/noText/{fn}', quality=86, optimize=True)
-print('30 thumbnails; 4K total', round(tot / 1e6, 1), 'MB; largest', round(big / 1e6, 2), 'MB')
+print('40 thumbnails; 4K total', round(tot / 1e6, 1), 'MB; largest', round(big / 1e6, 2), 'MB')

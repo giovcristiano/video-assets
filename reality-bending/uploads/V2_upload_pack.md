@@ -1,6 +1,6 @@
 # Upload pack: Every Version of You Already Exists (No, Seriously)
 
-Length 31:30 · publish Week 2 · file `Every_Version_of_You_Already_Exists_No_Seriously.mp4`
+Length 31:30 · publish Week 3 · file `Every_Version_of_You_Already_Exists_No_Seriously.mp4`
 
 Only the 1080p preview exists (219 MB). It uploads fine, but a 1440p master gets YouTube's better encode. Still your call: exact quality in two halves, or one file of about 1.9 GB.
 
@@ -72,8 +72,8 @@ many worlds interpretation, many worlds theory, multiverse, parallel universes, 
 - Altered content: No (drawn animation; stock AI voice that doesn't imitate a real person; the description says it's an AI voice)
 - Language: English · Caption certification: never aired on US television · Category: Education · Standard licence · embedding on
 - Subtitles: English, upload `Every_Version_of_You_Already_Exists.srt` with timing
-- End screen: Video 3 (or "Best for viewer" until it's live) + Subscribe.
-- Card at 16:23 to Video 1, How You Can Bend Reality, teaser "The self-help model built on parallel lives". Video 1 is live first, so add it at upload.
+- End screen: Video 3 + Subscribe.
+- Card at 16:23 to Video 1, How You Can Bend Reality, teaser "The self-help model built on parallel lives". Add this once Video 1 is live (week 4).
 
 ## Pinned comment
 

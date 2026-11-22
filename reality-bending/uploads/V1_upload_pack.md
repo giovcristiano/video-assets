@@ -1,6 +1,6 @@
 # Upload pack: How You Can Bend Reality (No, Seriously)
 
-Length 31:40 · publish Week 1 · file `How_You_Can_Bend_Reality_No_Seriously_MASTER_1440p.mp4`
+Length 31:40 · publish Week 4 · file `How_You_Can_Bend_Reality_No_Seriously_MASTER_1440p.mp4`
 
 The 1440p master you joined from the two GitHub halves. It should be exactly 2,547,272,187 bytes; if it isn't, the join went wrong.
 
@@ -68,8 +68,8 @@ reality transurfing, vadim zeland, transurfing explained, reality transurfing ex
 - Altered content: No (drawn animation; stock AI voice that doesn't imitate a real person; the description says it's an AI voice)
 - Language: English · Caption certification: never aired on US television · Category: Education · Standard licence · embedding on
 - Subtitles: English, upload `How_You_Can_Bend_Reality.srt` with timing
-- End screen: Video 2 (or "Best for viewer" until it's live) + Subscribe.
-- Card at 01:11 to Video 2, Every Version of You Already Exists, teaser "The real physics behind parallel versions of you". Add this once Video 2 is live.
+- End screen: Video 2 + Subscribe.
+- Card at 01:11 to Video 2, Every Version of You Already Exists, teaser "The real physics behind parallel versions of you". Video 2 is live first, so add it at upload.
 
 ## Pinned comment
 

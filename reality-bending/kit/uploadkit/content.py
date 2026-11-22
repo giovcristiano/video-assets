@@ -1,4 +1,4 @@
-# Upload packs for The Transurfer, videos 1-3. One source for the click-to-copy kit page and the markdown copies in the repo.
+# Upload packs for The Transurfer, videos 1-4. One source for the click-to-copy kit page and the markdown copies in the repo.
 # Chapter times are the chapter-card start times from each video's final timeline (layout*.json), rounded down to the second.
 import json, os
 
@@ -48,7 +48,7 @@ Independent channel. Not affiliated with Vadim Zeland or the official Reality Tr
 
 #RealityTransurfing #VadimZeland #Manifestation"""
 V.append(dict(
-    id="v1", short="Bend Reality", name="How You Can Bend Reality (No, Seriously)", length="31:40", slot="Week 1",
+    id="v1", short="Bend Reality", name="How You Can Bend Reality (No, Seriously)", length="31:40", slot="Week 4",
     file="How_You_Can_Bend_Reality_No_Seriously_MASTER_1440p.mp4",
     file_note="The 1440p master you joined from the two GitHub halves. It should be exactly 2,547,272,187 bytes; if it isn't, the join went wrong.",
     srt="How_You_Can_Bend_Reality.srt",
@@ -61,8 +61,8 @@ V.append(dict(
     description=d1, chapters=chapters(c1),
     tags="reality transurfing, vadim zeland, transurfing explained, reality transurfing explained, space of variants, pendulums, importance, outer intention, inner intention, slides, frailing, manifestation, law of attraction, how to manifest, mindset, self improvement, bend reality, choose your reality, the transurfer",
     pinned="Which one would you actually try first: lowering importance, dropping a pendulum, or the seven-day experiment from the last chapter? If you run the seven days, come back and tell us what happened.",
-    card=("01:11", "Video 2, Every Version of You Already Exists", "The real physics behind parallel versions of you", "Add this once Video 2 is live."),
-    endscreen="Video 2 (or \"Best for viewer\" until it's live) + Subscribe.",
+    card=("01:11", "Video 2, Every Version of You Already Exists", "The real physics behind parallel versions of you", "Video 2 is live first, so add it at upload."),
+    endscreen="Video 2 + Subscribe.",
 ))
 
 # ---------------------------------------------------------------- VIDEO 2
@@ -105,7 +105,7 @@ Quantum suicide and immortality (Wikipedia): https://en.wikipedia.org/wiki/Quant
 
 #ManyWorlds #QuantumPhysics #Multiverse"""
 V.append(dict(
-    id="v2", short="Every Version", name="Every Version of You Already Exists (No, Seriously)", length="31:30", slot="Week 2",
+    id="v2", short="Every Version", name="Every Version of You Already Exists (No, Seriously)", length="31:30", slot="Week 3",
     file="Every_Version_of_You_Already_Exists_No_Seriously.mp4",
     file_note="Only the 1080p preview exists (219 MB). It uploads fine, but a 1440p master gets YouTube's better encode. Still your call: exact quality in two halves, or one file of about 1.9 GB.",
     srt="Every_Version_of_You_Already_Exists.srt",
@@ -118,8 +118,8 @@ V.append(dict(
     description=d2, chapters=chapters(c2),
     tags="many worlds interpretation, many worlds theory, multiverse, parallel universes, hugh everett, quantum mechanics explained, quantum physics, schrodinger's cat, double slit experiment, wave function collapse, decoherence, quantum immortality, max tegmark, google willow, is there another me, physics explained, the transurfer",
     pinned="Quick question: if every version of you really exists, would it change how you live this one? Tell us in the replies.",
-    card=("16:23", "Video 1, How You Can Bend Reality", "The self-help model built on parallel lives", "Video 1 is live first, so add it at upload."),
-    endscreen="Video 3 (or \"Best for viewer\" until it's live) + Subscribe.",
+    card=("16:23", "Video 1, How You Can Bend Reality", "The self-help model built on parallel lives", "Add this once Video 1 is live (week 4)."),
+    endscreen="Video 3 + Subscribe.",
 ))
 
 # ---------------------------------------------------------------- VIDEO 3
@@ -160,7 +160,7 @@ The hollow-mask illusion and schizophrenia (UCL, 2009): https://www.ucl.ac.uk/ne
 
 #Neuroscience #Perception #OpticalIllusion"""
 V.append(dict(
-    id="v3", short="Hallucinating", name="You're Hallucinating Reality Right Now (No, Seriously)", length="19:02", slot="Week 3",
+    id="v3", short="Hallucinating", name="You're Hallucinating Reality Right Now (No, Seriously)", length="19:02", slot="Week 2",
     file="Youre_Hallucinating_Reality_Right_Now_No_Seriously.mp4",
     file_note="Only the 1080p file exists (149 MB). The 1440p master isn't rendered yet; at this length it fits in one file.",
     srt="Youre_Hallucinating_Reality_Right_Now.srt",
@@ -173,8 +173,64 @@ V.append(dict(
     description=d3, chapters=chapters(c3),
     tags="predictive processing, controlled hallucination, how the brain sees, perception, neuroscience explained, anil seth, blind spot, the dress, optical illusions, rubber hand illusion, hollow mask illusion, charles bonnet syndrome, how vision works, brain prediction, consciousness, is reality real, the transurfer",
     pinned="Try this: close your left eye, stare at one point, and slowly slide your thumb out to the right. About 15 degrees out, part of it disappears. That's the hole in your eye your brain has been painting over your whole life. Found yours?",
-    card=("15:07", "Video 1, How You Can Bend Reality", "What the self-help version claims", "Video 1 is live first, so add it at upload."),
-    endscreen="Video 1 + Subscribe.",
+    card=("17:42", "Video 4, You Might Be Living in a Simulation", "What if the model runs on someone else's computer?", "Video 4 is live first, so add it at upload."),
+    endscreen="Video 4 + Subscribe.",
+))
+
+V.append(dict(
+    id="v4", short="Simulation", name="You Might Be Living in a Simulation (No, Seriously)", length="19:54", slot="Week 1",
+    file="You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4",
+    file_note="Upload the 1440p master (on GitHub, masters branch, folder video4/). The 1080p copy in the chat is for watching.",
+    srt="You_Might_Be_Living_in_a_Simulation.srt",
+    titles=[("A", "You Might Be Living in a Simulation (No, Seriously)", "The channel's own format. Put this in the Title box."),
+            ("B", "Are We Living in a Simulation? What the Physics Actually Says", "The search title, in the words people type."),
+            ("C", "Physicists Tried to Prove We're Not in a Simulation. It Didn't Work.", "The story title: the October 2025 'proof' and why it doesn't hold.")],
+    spares=["Musk Says It's 1 in Billions. Philosophers Say 1 in 4.", "The Simulation Argument, Explained Properly"],
+    thumb_prefix="V4_Simulation_", picks=[1, 2, 7],
+    thumb_names=["This Isn't Real", "1 In Billions", "Pick A Door", "Reality Has Pixels?", "Copies Of You", "Proven Impossible?", "Who's Running This?", "It Never Ends", "Base Reality?", "1 In 4 Chance"],
+    description=(
+        "Are we living in a computer simulation? Elon Musk put the odds that we're not at one in billions. Here's what the argument really says, and what physics has found.\n\n"
+        "In 20 minutes: the idea's 2,300-year history, Nick Bostrom's three doors, why the counting step makes the odds lean one way, whether a computer can feel anything, "
+        "how close we are to running one ourselves, the \"glitches\" people point to (and the observer-effect myth), the simulation running in your own skull, "
+        "the 2012 test that looked for the universe's pixels, what it would cost to run you, the 2025 \"proof\" that went around the world, "
+        "the physicist hunting for the code, universes simulating each other in loops, and the question science can't close.\n\n"
+        "BEFORE YOU WATCH\n"
+        "The simulation hypothesis is a philosophical argument, not established physics. No experiment has found evidence for it or against it. "
+        "The philosophers who take it most seriously put it at roughly 20% (Bostrom) to 25% (Chalmers), not Musk's near-certainty. "
+        "The October 2025 paper claiming to prove we can't be simulated is disputed; \"The Proof\" chapter explains why.\n\n"
+        "CHAPTERS\n" + chapters([
+            ("00:00", "Intro"), ("01:11", "The Dream: older than computers"), ("02:21", "The Argument: three doors, no way around them"),
+            ("03:54", "The Numbers: why the odds lean one way"), ("05:21", "The Mind: can a computer feel anything?"),
+            ("06:39", "How Close We Are: what we can already fake"), ("07:46", "The Glitches: the clues people point to"),
+            ("09:17", "The Render: the simulation in your skull"), ("10:18", "The Grid: looking for the pixels"),
+            ("11:34", "The Bill: what it would cost to run you"), ("12:59", "The Proof: the headline that went around the world"),
+            ("14:44", "The Believer: the physicist hunting for the code"), ("15:53", "The Loop: universes all the way down"),
+            ("17:19", "The Limit: the question science can't close"), ("18:42", "This Level: the only one you get to play")]) + "\n\n"
+        "SOURCES\n"
+        "Bostrom, \"Are You Living in a Computer Simulation?\" (Philosophical Quarterly, 2003): https://simulation-argument.com/simulation.pdf\n"
+        "Musk at Code Conference 2016: https://m.washingtontimes.com/news/2016/jun/2/elon-musk-spacex-ceo-one-in-billions-chance-humans/\n"
+        "Bostrom ~20% and Chalmers ~25%: https://simulation-argument.com/pdf/harris-the-simulation-argument-reconsidered.pdf\n"
+        "Beane, Davoudi and Savage, \"Constraints on the Universe as a Numerical Simulation\" (2012): https://arxiv.org/abs/1210.1847\n"
+        "Vazza, astrophysical constraints on the simulation hypothesis (Frontiers in Physics, 2025): https://www.frontiersin.org/journals/physics/articles/10.3389/fphy.2025.1561873/full\n"
+        "Faizal, Krauss, Shabir and Marino on undecidability (2025): https://arxiv.org/abs/2507.22950\n"
+        "Redden, \"Provability vs. Execution\" (the Game of Life critique): https://arxiv.org/abs/2512.11807\n"
+        "Vopson, the second law of infodynamics (AIP Advances, 2023): https://phys.org/news/2023-10-law-physics-idea-simulation.html\n"
+        "Wolpert's framework for universes simulating universes (Santa Fe Institute, 2025): https://santafe.edu/news-center/news/new-mathematical-framework-reshapes-debate-over-simulation-hypothesis\n"
+        "Hossenfelder, \"The Simulation Hypothesis is Pseudoscience\": https://bigthink.com/thinking/why-the-simulation-hypothesis-is-pseudoscience/\n"
+        "Chalmers, \"Taking the simulation hypothesis seriously\": https://consc.net/papers/simserious.pdf\n\n"
+        + ABOUT + "\n\n#SimulationTheory #Physics #Philosophy"),
+    chapters=chapters([
+        ("00:00", "Intro"), ("01:11", "The Dream: older than computers"), ("02:21", "The Argument: three doors, no way around them"),
+        ("03:54", "The Numbers: why the odds lean one way"), ("05:21", "The Mind: can a computer feel anything?"),
+        ("06:39", "How Close We Are: what we can already fake"), ("07:46", "The Glitches: the clues people point to"),
+        ("09:17", "The Render: the simulation in your skull"), ("10:18", "The Grid: looking for the pixels"),
+        ("11:34", "The Bill: what it would cost to run you"), ("12:59", "The Proof: the headline that went around the world"),
+        ("14:44", "The Believer: the physicist hunting for the code"), ("15:53", "The Loop: universes all the way down"),
+        ("17:19", "The Limit: the question science can't close"), ("18:42", "This Level: the only one you get to play")]),
+    tags="simulation hypothesis, simulation theory, are we living in a simulation, simulation argument, nick bostrom, elon musk simulation, base reality, are we in the matrix, physics explained, philosophy explained, consciousness, david chalmers, observer effect, planck length, godel incompleteness, game of life, sabine hossenfelder, is reality real, the transurfer",
+    pinned="Say it turned out tomorrow that this is a simulation. Chalmers says a simulated table is still a table, and Bostrom says live normally. Would you change anything about how you live? What's the first thing?",
+    card=("09:17", "Video 3, You're Hallucinating Reality Right Now", "The simulation running in your own skull", "Add this once Video 3 is live (week 2)."),
+    endscreen="\"Best for viewer\" + Subscribe until Video 3 is live, then Video 3 + Subscribe.",
 ))
 
 CHANNEL = dict(
@@ -193,4 +249,4 @@ if __name__ == '__main__':
         print(v['id'], 'description', len(v['description']), '/5000 | first 150:', repr(v['description'][:150]))
         print('   tags', len(v['tags']), '/500 | titles', [len(t) for _, t, _ in v['titles']], '| spares', [len(s) for s in v['spares']], '| chapters', len(ts), 'shortest', min(b - a for a, b in zip(ts, ts[1:])), 's')
     print('channel description', len(CHANNEL['description']), 'keywords', len(CHANNEL['keywords']))
-    json.dump(dict(videos=V, channel=CHANNEL), open('/home/claude/uploadkit/data.json', 'w'), ensure_ascii=False)
+    json.dump(dict(videos=sorted(V, key=lambda v: int(v['slot'].split()[1])), channel=CHANNEL), open('/home/claude/uploadkit/data.json', 'w'), ensure_ascii=False)

@@ -200,22 +200,24 @@ async function saveZip(list, name) {
 }
 
 function planView() {
+  const by = id => V.find(v => v.id === id);
   return `<h1>Launch plan</h1>
-  <p class="meta">One video a week, Video 1 first. Do these once, before the first upload.</p>
+  <p class="meta">One video a week, Video 4 first. Do these once, before the first upload.</p>
   <article class="step" style="display:block;padding:18px 20px"><h2>Order</h2>
   <div style="overflow-x:auto"><table><thead><tr><th>Week</th><th>Video</th><th>Why there</th></tr></thead><tbody>
-  <tr><td>1</td><td>${esc(V[0].name)}</td><td>It's the video the channel is named after, so the name, banner and description make sense from day one.</td></tr>
-  <tr><td>2</td><td>${esc(V[1].name)}</td><td>The physics counterpart to Video 1's "space of variants", and Video 1's card points here.</td></tr>
-  <tr><td>3</td><td>${esc(V[2].name)}</td><td>The broadest topic, landing once the channel has two videos to send viewers on to.</td></tr>
+  <tr><td>1</td><td>${esc(by('v4').name)}</td><td>The biggest audience of the four: simulation theory is searched every day, and the strongest videos on it have tens of millions of views. A broad first video teaches YouTube to show the channel to a broad audience.</td></tr>
+  <tr><td>2</td><td>${esc(by('v3').name)}</td><td>The same crowd, one step further: Video 4's "simulation in your skull" chapter points here, and it's the other 20-minute video.</td></tr>
+  <tr><td>3</td><td>${esc(by('v2').name)}</td><td>The physics deep dive for viewers the first two have hooked, linked from both of them.</td></tr>
+  <tr><td>4</td><td>${esc(by('v1').name)}</td><td>The channel's namesake, once there's an audience that trusts the "honest framing" rule, so the self-help topic reads as part of the channel rather than its whole identity.</td></tr>
   </tbody></table></div>
-  <p class="note">The catch: whatever goes first teaches YouTube who the channel is for. Video 1 pulls the manifestation crowd. If you'd rather be known as a science channel, swap Video 3 into week 1.</p></article>
+  <p class="note">This replaces the earlier Video 1-first order, because views are the goal. If a video is already live, keep it and slot the rest in this order. Cards and end screens follow this order; each one says when to add it.</p></article>
   <article class="step" style="display:block;padding:18px 20px"><h2>Before the first upload</h2>
   <dl class="kv"><dt>Advanced features</dt><dd>Turn them on<small>Studio → Settings → Channel → Feature eligibility. A/B tests need them, and YouTube says to apply there if chapters don't show. Custom thumbnails need the phone-verification step.</small></dd>
   <dt>A/B testing</dt><dd>Desktop Studio only<small>Up to 3 titles, 3 thumbnails, or 3 title-and-thumbnail pairs per video. Each test runs up to two weeks and the winner is chosen on watch time. Run thumbnails first, then titles.</small></dd>
   <dt>Same slot every week</dt><dd>Pick one weekday and time and keep it<small>Once there's data, check Analytics → Audience → "When your viewers are on YouTube" and move the slot there.</small></dd>
   <dt>Monetisation</dt><dd>Keep every video distinct<small>YouTube won't pay on mass-produced, template-looking AI videos, or on AI personas posing as experts. Original research, scripts and animation per video is what keeps this channel clear of that. Don't present the narrator as a real person.</small></dd></dl></article>
   <article class="step" style="display:block;padding:18px 20px"><h2>Still open</h2>
-  ${[['m1', 'Video 1 master: confirm the joined file is exactly 2,547,272,187 bytes'], ['m2', 'Video 2 master: pick exact quality in two halves, or one ~1.9 GB file'], ['m3', 'Video 3 master: render the 1440p version (about an hour)'], ['th', 'Thumbnails: confirm or change my three test picks per video'], ['pr', 'Listen through Videos 2 and 3 for any misread names'], ['fc', 'Video 3: 11 claim groups in the script doc were not re-checked by search']].map(([k, s]) => { const on = !!store['plan:' + k]; return `<div class="row"><label class="chk"><input type="checkbox" data-k="plan:${k}" aria-label="Done: ${esc(s)}"${on ? ' checked' : ''}></label><span class="txt">${esc(s)}</span></div>`; }).join('')}</article>`;
+  ${[['m2', 'Video 2 master: pick exact quality in two halves, or one ~1.9 GB file'], ['m3', 'Video 3 master: render the 1440p version (about an hour)'], ['th', 'Thumbnails: confirm or change my three test picks per video'], ['pr', 'Listen through Videos 2, 3 and 4 for any misread names'], ['fc', 'Video 3: 11 claim groups in the script doc were not re-checked by search']].map(([k, s]) => { const on = !!store['plan:' + k]; return `<div class="row"><label class="chk"><input type="checkbox" data-k="plan:${k}" aria-label="Done: ${esc(s)}"${on ? ' checked' : ''}></label><span class="txt">${esc(s)}</span></div>`; }).join('')}</article>`;
 }
 
 function channelView() {

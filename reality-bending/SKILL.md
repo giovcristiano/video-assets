@@ -7,11 +7,12 @@ description: Use for anything on Gio's reality-bending / quantum YouTube channel
 
 This is **The Transurfer**, Gio's faceless long-form YouTube channel about ideas that sound like they bend reality: Reality Transurfing, Many Worlds, the multiverse, simulation theory, the nature of time, and other "wait, is that actually true?" topics. It is not only Transurfing. Quantum physics, cosmology and the philosophy of mind are all fair game.
 
-Three videos exist so far, and all three are the reference standard:
+Four videos exist so far, and all four are the reference standard:
 
 1. **How You Can Bend Reality (No, Seriously).** About Reality Transurfing. 31:40, 15 chapters.
 2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. 31:30, 13 chapters.
 3. **You're Hallucinating Reality Right Now (No, Seriously).** About how the brain predicts what you see. 19:03, 13 chapters.
+4. **You Might Be Living in a Simulation (No, Seriously).** About the simulation hypothesis. 19:54, 14 chapters, 53 scenes. Made end to end without a script review because Gio said "make it good, just optimise for views and watch time… I trust you" (22 Nov 2026). Script doc: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC. Pipeline: `kit/sim/` + `kit/build/sim/` (the newest and cleanest to copy).
 
 Gio approved video 1 with "everything is PERFECT" after the fixes listed under "Feedback already given" below. Match it. Do not reinvent it.
 
@@ -69,15 +70,16 @@ Use it as-is and read its README first. If neither is available, rebuild it from
 4. **The problems.** Say why serious people aren't convinced, with real figures such as surveys, and the open questions.
 5. **Close in "this branch".** Bring it back to the viewer's own life, with a grounded takeaway and no mysticism. End on a short line that lands.
 
-**Candidate topics in this lane** (not commitments):
+**Picking for views.** Gio's stated goal (22 Nov 2026) is views and watch time, nothing else. So pick topics with proven, evergreen search demand, where the biggest videos on the topic have millions of views (for example Kurzgesagt's simulation video, about 21.6M), and where a 20-minute honest deep dive can still beat what's out there. Lead with a famous person's claim and a number in the cold open (Musk's "one in billions" in video 4), and promise a payoff that only the end delivers ("the one answer nobody on either side can give you").
 
-- the simulation hypothesis
-- the block universe ("time doesn't flow")
+**Candidate topics in this lane** (not commitments; the simulation hypothesis is done as video 4):
+
+- the block universe ("time doesn't flow"); Kurzgesagt's version has about 14.3M views
+- Boltzmann brains (pairs well with video 4)
 - quantum immortality
 - the delayed-choice and quantum eraser experiments
 - the holographic principle
-- Boltzmann brains
-- what the "observer effect" really is
+- what the "observer effect" really is (video 4 corrects it in one chapter; a whole video could go deeper)
 
 Before scripting, check that a topic has a real-physics spine. If it doesn't, frame it explicitly as a model.
 
@@ -271,8 +273,19 @@ Keep a machine copy of the script too, for example a `*_script.py` that writes J
   - an atom in a box;
   - a Bloch-style sphere;
   - nested universe bubbles.
+- **Video 4 devices** (`kit/build/sim/S0.js`, scenes in `S1.js`–`S4.js`; they run on the video 3 engine plus `H0.js` for head, brain, eye, hand and stick figures):
+  - `resCurve` / `stairPts`: a line that goes from pixel staircase to smooth, crossfading between resolution levels so nothing pops;
+  - `pixRing`, `pix`, `sq`: shapes drawn in pixels;
+  - `doorway`: a door seen from the front that swings open with light behind it (the trilemma's three doors);
+  - `butterfly`, `planet` (latitude and turning longitude lines), `galaxy`, `proton` (three orbiting quarks), `telescope`, `table`, `cup` (with steam), `virus`;
+  - `bubble`: a universe bubble with drifting stars; `nestFrames`: screens inside screens receding forever, continuous with no popping;
+  - `lifeGrid`: a real, deterministic Conway's Game of Life (R-pentomino plus two gliders on a torus), with each cell fading between generations;
+  - `gridLevels`: a grid that gets finer by crossfading densities (the "grid spacing must be unimaginably fine" beat);
+  - `hbar` (labelled bars), `scorecard` (glyph rows with a check, cross, dash or question mark), `lemPts` (a figure-eight loop), `xfade` (crossfaded number labels such as 1 → 1,000 → 1,000,000).
 
 Pick devices so that consecutive scenes look different, and give each chapter its own motif.
+
+**Never open a scene on a blank screen.** Draw the scene's main structure from about 0.2 s, even when its highlights wait for a later word. On video 4, 17 scenes first waited 1.3–5 s for a cue and showed nothing. `empty_check_*.py` caught them; after the fix, no scene was empty for more than 0.8 s, which the crossfade hides.
 
 ---
 
@@ -435,7 +448,7 @@ Where to look:
 - **Check sheets** (all ten per video on one image): `thumbnails/final/sheets/` in the repo and in the kit zip.
 - **Upload files:** `thumbnails/final/4K/` in the repo, with text-free copies in `thumbnails/final/noText/`. The kit zip carries 1920×1080 copies in `thumbnails/final/web/`.
 - **Review canvas:** https://claude.ai/artifact/5vF23snppkGKYR3Z2ne72h
-- **The code for each one:** the spec named in the tables below, in `kit/build/mw/thumb2.js` (the first three of videos 1 and 2) and `thumb3.js` (the rest).
+- **The code for each one:** the spec named in the tables below, in `kit/build/mw/thumb2.js` (the first three of videos 1 and 2), `thumb3.js` (the rest of videos 1–3) and `thumb4.js` (video 4). `thumb4.js` adds `pixFig` (any figure rebuilt from pixel squares, via `isPointInPath`), `pixT`, `rectT` and `bubbleT`.
 
 Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_ThroughBoth.jpg`, `V3_Hallucinating_10_ItsAllInHere.jpg` and so on. In the tables, the gold word is in bold.
 
@@ -483,6 +496,21 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 | 8 | A **HOLE** IN YOUR EYE | a large eye with a black hole ringed in red beside the iris |
 | 9 | YOU LIVE IN THE **PAST** | a gold figure trailed by fading blue copies, in front of a clock face |
 | 10 | IT'S ALL IN **HERE** (left, two lines) | a head in profile with a gold spiral galaxy inside the skull |
+
+**Video 4, You Might Be Living in a Simulation** (specs `ap_sim_1` to `ap_sim_10` in `kit/build/mw/thumb4.js`; made 22 Nov 2026; test picks 1, 2, 7)
+
+| # | Text | What is drawn |
+|---|---|---|
+| 1 | THIS ISN'T **REAL** | a gold figure on a smooth cyan horizon that turns into magenta pixel blocks on the right, with a pixelated moon |
+| 2 | 1 IN **BILLIONS** | one gold-framed world with a figure inside, set in a wall of tiny cyan screens |
+| 3 | PICK A **DOOR** | three doors: two cold cyan, the third open and blazing gold, a dark figure in its light |
+| 4 | REALITY HAS **PIXELS?** | an eye shining a cone of light into a magnifier full of coloured pixels |
+| 5 | COPIES OF **YOU** | a gold figure inside a ring of six universe bubbles, each holding a coloured copy |
+| 6 | PROVEN **IMPOSSIBLE?** | a cyan universe sphere with a huge red X over it |
+| 7 | WHO'S RUNNING **THIS?** (left, three lines) | a violet hand above, strings running down to a gold figure like a puppet |
+| 8 | IT NEVER **ENDS** | a tunnel of nested cyan, magenta and gold frames with a tiny figure at the centre |
+| 9 | BASE **REALITY?** | a gold figure on the top layer of four stacked planes, a violet question mark at the bottom |
+| 10 | **1 IN 4** CHANCE | three gold figures and a fourth built from magenta pixel squares |
 
 **Lessons from making this set.**
 
@@ -634,7 +662,19 @@ Gio wanted the upload metadata as something "easy to click", so it lives in a cl
 
 - One tab per video, with every YouTube Studio field in the order Studio asks for it, a Copy button on each piece of text and a tick box per field. There are also tabs for the launch plan and the channel page.
 - The source is `kit/uploadkit/content.py`: one Python file holding every title, description, tag list, chapter list and pinned comment. Running it checks every field against YouTube's limits; `build_kit.py` then rebuilds the page from `template.html`. Plain-text copies are in `uploads/` in the repo, with the .srt files in `uploads/captions/`.
-- To add a video: add its block to `content.py`, rebuild, republish, and keep the `downloads` capability declared.
+- To add a video: add its block to `content.py`, run `python3 content.py`, `python3 build_kit.py` and `python3 write_packs.py` (which rewrites every `uploads/V<n>_upload_pack.md`), copy the thumbnails into the page's `t/` (640×360) and `k/` (4K) folders as real copies, not hard links, then republish with `publish_files` in patch mode. The `downloads` capability carries over. The page's slug is `d269b72b-2e01-42e2-ac65-5da21620882f`.
+- Tabs appear in launch order: the data is sorted by each video's `slot` week.
+
+**Launch order (changed 22 Nov 2026, because Gio wants views above all):**
+
+| Week | Video | Why |
+|---|---|---|
+| 1 | Video 4, Simulation | the broadest search demand of the four; a broad first video teaches YouTube to show the channel to a broad audience |
+| 2 | Video 3, Hallucinating | the same crowd one step further; video 4's "Render" chapter points to it |
+| 3 | Video 2, Every Version | the physics deep dive for viewers the first two have hooked |
+| 4 | Video 1, Bend Reality | the namesake, once the channel's honest framing is established |
+
+Cards follow that order. V4 links to V3 at 09:17 (add once V3 is live). V3 links to V4 at 17:42. V2 links to V1 at 16:23 (add once V1 is live). V1 links to V2 at 01:11. End screens: V4 uses "Best for viewer" until V3 is live, V3 uses V4, V2 uses V3, V1 uses V2. If Gio has already uploaded a video, keep it and slot the rest in this order. A new video is placed by the same test: the bigger its search audience, the earlier it goes.
 
 **Rules for each pack** (checked 21 Nov 2026):
 
