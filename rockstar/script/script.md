@@ -1,0 +1,32 @@
+# The Story of Rockstar Games: script (first part)
+
+- `co01` In one day, a single video game sold $3.79 billion.  _[S1]_
+- `co02` Its publisher says no film, no album and no game had ever sold that much on its first day.  _[S1]_
+- `co03` 32.5 million copies were sold before it even came out.  _[S1]_
+- `co04` Four years earlier, the same game had been stolen.  _[S3 S6]_
+- `co05` In September 2022, a 17-year-old broke into Rockstar Games' computer network.  _[S3 S7]_
+- `co06` He did it from room M15 of a budget hotel in Oxfordshire, where the police had put him for his own safety.  _[S3]_
+- `co07` He was already on bail, for hacking Nvidia.  _[S3]_
+- `co08` He used an Amazon Fire TV Stick, a phone, a keyboard and a mouse.  _[S4]_
+- `co09` Two days later, ninety videos of the next Grand Theft Auto were all over the internet.  _[S3 S6]_
+- `co10` Rockstar said it expected no long-term effect on the game.  _[S7]_
+- `co11` This is the story of Rockstar Games.
+- `co12` Two brothers from London, a studio in Scotland, and a game about stealing cars.  _[S12 S9]_
+- `p1_01` Dundee, on the east coast of Scotland.
+- `p1_02` In the 1980s, a young man called David Jones worked there as an electronics engineer, at the Timex factory.  _[S9]_
+- `p1_03` When the factory offered voluntary redundancy, he took the money: about £3,000.  _[S9]_
+- `p1_04` He spent it on a computer, an Amiga.  _[S9]_
+- `p1_05` In 1987, while he was still studying, he started a games company as a hobby. He called it DMA Design.  _[S8]_
+- `p1_06` In February 1991, DMA released Lemmings.  _[S8]_
+- `p1_07` It sold 55,000 copies on its first day.  _[S8]_
+- `p1_08` By 2006, its sales across every machine were estimated at around 15 million.  _[S8]_
+- `p1_09` Then DMA started on something very different: a cops and robbers game called Race 'n' Chase.  _[S8 S10]_
+- `p1_10` To pitch it, the team filmed staged car chases around Dundee.  _[S10]_
+- `p1_11` In the first version, you played the policeman.  _[S9]_
+- `p1_12` But, as one of the team remembers it, a policeman who knocks people down has to be punished for it.  _[S9]_
+- `p1_13` After months of arguing, they turned it around. You would play the criminal.  _[S9]_
+- `p1_14` And the game got a new name: Grand Theft Auto.  _[S9]_
+- `p1_15` The money behind it came from London, from the games arm of the music company BMG.  _[S10 S12]_
+- `p1_16` One of the people checking DMA's work there was a young producer called Sam Houser.  _[S10 S12]_
+- `p1_17` To launch the game, BMG hired one of Britain's most famous publicists.  _[S10]_
+- `p1_18` His job was to make people angry.  _[S10]_

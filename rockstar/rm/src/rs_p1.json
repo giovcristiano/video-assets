@@ -1,0 +1,1920 @@
+{
+ "total": 163.415,
+ "scenes": [
+  {
+   "name": "day",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "at": [
+       "sold",
+       -0.15
+      ],
+      "to": 3790000000,
+      "dur": 2.6,
+      "s": 172,
+      "cap": "Day one \u00b7 19 November 2026",
+      "capAt": 0.35,
+      "sub": "worldwide retail sales, company estimate",
+      "subAt": [
+       "bn",
+       0.45
+      ]
+     }
+    ],
+    "seed": 1,
+    "flat": true,
+    "bg": {
+     "src": "vi_desk2",
+     "cap": "Vice City, Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+     "b": 0.32,
+     "zoom": [
+      1.12,
+      1.0
+     ]
+    }
+   },
+   "start": 0.0,
+   "dur": 6.966,
+   "cues": {
+    "sold": 3.3,
+    "bn": 5.68,
+    "L_co01": 0.9,
+    "E_co01": 6.466
+   },
+   "enter": "fade",
+   "lines": [
+    "co01"
+   ],
+   "snd": [
+    [
+     "roll",
+     3.15,
+     5.75
+    ],
+    [
+     "land",
+     5.75
+    ]
+   ]
+  },
+  {
+   "name": "record",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "t2_record",
+      "at": 0.1,
+      "w": 1760,
+      "hl": [
+       {
+        "b": [
+         1370,
+         444,
+         204,
+         38
+        ],
+        "at": [
+         "pub",
+         0.1
+        ]
+       },
+       {
+        "b": [
+         1720,
+         444,
+         525,
+         38
+        ],
+        "at": [
+         "film",
+         -0.05
+        ]
+       },
+       {
+        "b": [
+         80,
+         492,
+         324,
+         38
+        ],
+        "at": [
+         "film",
+         0.23
+        ]
+       }
+      ],
+      "cap": "Take-Two Interactive, 20 November 2026",
+      "push": 1.06
+     }
+    ],
+    "seed": 2
+   },
+   "start": 6.966,
+   "dur": 6.53,
+   "cues": {
+    "pub": 0.2,
+    "film": 1.02,
+    "game": 3.06,
+    "day": 5.37,
+    "L_co02": 0.0,
+    "E_co02": 6.08
+   },
+   "enter": "cut",
+   "lines": [
+    "co02"
+   ],
+   "snd": [
+    [
+     "paper",
+     6.966
+    ],
+    [
+     "mark",
+     7.266
+    ],
+    [
+     "mark",
+     7.936
+    ],
+    [
+     "mark",
+     8.216
+    ]
+   ]
+  },
+  {
+   "name": "units",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 32.5,
+      "dec": 1,
+      "unit": "M",
+      "at": [
+       "n",
+       -0.1
+      ],
+      "dur": 1.1,
+      "s": 300,
+      "sub": "copies sold before it came out",
+      "subAt": [
+       "before",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 3,
+    "bg": {
+     "src": "vi_poster",
+     "cap": "Grand Theft Auto VI cover art \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+     "b": 0.26,
+     "zoom": [
+      1.1,
+      1.0
+     ]
+    }
+   },
+   "start": 13.496,
+   "dur": 4.64,
+   "cues": {
+    "n": 0.08,
+    "before": 2.63,
+    "L_co03": 0.0,
+    "E_co03": 4.09
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "roll",
+     13.476,
+     14.576
+    ],
+    [
+     "land",
+     14.576
+    ]
+   ]
+  },
+  {
+   "name": "stolen",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_media",
+      "at": 0,
+      "credit": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "b": 0.6,
+      "zoom": [
+       1.03,
+       1.15
+      ],
+      "org": "60% 40%"
+     }
+    ],
+    "seed": 4,
+    "flat": true
+   },
+   "start": 18.136,
+   "dur": 4.23,
+   "cues": {
+    "st": 2.8,
+    "L_co04": 0.45,
+    "E_co04": 3.48
+   },
+   "enter": "fade",
+   "lines": [
+    "co04"
+   ],
+   "snd": [
+    [
+     "paper",
+     18.136
+    ]
+   ]
+  },
+  {
+   "name": "hack",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Friday",
+      "text": "16 September [[2022]]",
+      "at": [
+       "sep",
+       -0.25
+      ],
+      "s": 140
+     }
+    ],
+    "seed": 5
+   },
+   "start": 22.366,
+   "dur": 5.69,
+   "cues": {
+    "sep": 0.15,
+    "net": 4.24,
+    "L_co05": 0.0,
+    "E_co05": 5.34
+   },
+   "enter": "cut",
+   "lines": [
+    "co05"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.266
+    ]
+   ]
+  },
+  {
+   "name": "room",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 6,
+    "map": {
+     "keys": [
+      [
+       0,
+       990,
+       600,
+       0.6
+      ],
+      [
+       [
+        "m15",
+        -0.4
+       ],
+       990,
+       600,
+       0.6
+      ],
+      [
+       [
+        "ox",
+        0.2
+       ],
+       1099,
+       847,
+       2.7
+      ]
+     ],
+     "pins": [
+      {
+       "p": "bicester",
+       "at": [
+        "ox",
+        -0.1
+       ],
+       "label": "Bicester, Oxfordshire",
+       "sub": "a one-star Travelodge, room M15",
+       "subAt": [
+        "police",
+        -0.6
+       ]
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 28.056,
+   "dur": 6.68,
+   "cues": {
+    "m15": 0.95,
+    "ox": 3.12,
+    "police": 4.28,
+    "L_co06": 0.0,
+    "E_co06": 6.28
+   },
+   "enter": "cut",
+   "lines": [
+    "co06"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.076
+    ]
+   ]
+  },
+  {
+   "name": "bail",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ij_bloomberg",
+      "at": 0.05,
+      "w": 1420,
+      "hl": [
+       {
+        "b": [
+         140,
+         82,
+         239,
+         68
+        ],
+        "at": [
+         "nv",
+         -0.05
+        ]
+       }
+      ],
+      "cap": "Bloomberg, via Insurance Journal, 25 August 2023"
+     }
+    ],
+    "seed": 7
+   },
+   "start": 34.736,
+   "dur": 3.2,
+   "cues": {
+    "bail": 0.91,
+    "nv": 2.14,
+    "L_co07": 0.0,
+    "E_co07": 2.8
+   },
+   "enter": "cut",
+   "lines": [
+    "co07"
+   ],
+   "snd": [
+    [
+     "paper",
+     34.736
+    ],
+    [
+     "mark",
+     36.826
+    ]
+   ]
+  },
+  {
+   "name": "tools",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "eng_firestick",
+      "at": 0,
+      "w": 1380,
+      "hl": [
+       {
+        "b": [
+         380,
+         195,
+         549,
+         96
+        ],
+        "at": [
+         "fire",
+         0
+        ]
+       },
+       {
+        "b": [
+         1125,
+         195,
+         469,
+         96
+        ],
+        "at": [
+         "fire",
+         0.45
+        ]
+       },
+       {
+        "b": [
+         48,
+         310,
+         487,
+         96
+        ],
+        "at": [
+         "fire",
+         0.73
+        ]
+       }
+      ],
+      "cap": "Engadget, 25 August 2023",
+      "out": [
+       "phone",
+       -0.35
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "firestick",
+      "at": [
+       "phone",
+       -0.25
+      ],
+      "credit": "ubahnverleih \u00b7 CC0",
+      "label": "Amazon Fire TV Stick",
+      "labAt": [
+       "phone",
+       0
+      ],
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     }
+    ],
+    "seed": 8
+   },
+   "start": 37.936,
+   "dur": 5.42,
+   "cues": {
+    "fire": 1.07,
+    "phone": 2.52,
+    "kb": 3.42,
+    "mouse": 4.26,
+    "L_co08": 0.0,
+    "E_co08": 4.97
+   },
+   "enter": "cut",
+   "lines": [
+    "co08"
+   ],
+   "snd": [
+    [
+     "paper",
+     37.936
+    ],
+    [
+     "mark",
+     39.006
+    ],
+    [
+     "mark",
+     39.456
+    ],
+    [
+     "mark",
+     39.736
+    ],
+    [
+     "paper",
+     40.006
+    ]
+   ]
+  },
+  {
+   "name": "leak",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Sunday",
+      "text": "18 September 2022",
+      "at": 0.1,
+      "s": 128,
+      "out": [
+       "ninety",
+       -0.85
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "ts_90",
+      "at": [
+       "ninety",
+       -0.4
+      ],
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         997,
+         74,
+         541,
+         100
+        ],
+        "at": [
+         "ninety",
+         0.05
+        ]
+       }
+      ],
+      "cap": "TechSpot, 18 September 2022"
+     }
+    ],
+    "seed": 9
+   },
+   "start": 43.356,
+   "dur": 5.37,
+   "cues": {
+    "two": 0.06,
+    "ninety": 1.18,
+    "net": 4.36,
+    "L_co09": 0.0,
+    "E_co09": 4.92
+   },
+   "enter": "cut",
+   "lines": [
+    "co09"
+   ],
+   "snd": [
+    [
+     "ui",
+     43.456
+    ],
+    [
+     "paper",
+     43.836
+    ],
+    [
+     "mark",
+     44.586
+    ]
+   ]
+  },
+  {
+   "name": "statement",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "nme_delay",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         1110,
+         72,
+         787,
+         118
+        ],
+        "at": [
+         "said",
+         0.1
+        ]
+       },
+       {
+        "b": [
+         349,
+         192,
+         616,
+         118
+        ],
+        "at": [
+         "no",
+         0.05
+        ]
+       }
+      ],
+      "cap": "NME, 19 September 2022"
+     }
+    ],
+    "seed": 10
+   },
+   "start": 48.726,
+   "dur": 4.11,
+   "cues": {
+    "said": 0.54,
+    "no": 1.37,
+    "game": 2.64,
+    "L_co10": 0.0,
+    "E_co10": 3.21
+   },
+   "enter": "cut",
+   "lines": [
+    "co10"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.726
+    ],
+    [
+     "mark",
+     49.366
+    ],
+    [
+     "mark",
+     50.146
+    ]
+   ]
+  },
+  {
+   "name": "title",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "text": "The story of",
+      "y": 300,
+      "at": 0.25,
+      "s": 40,
+      "c": "#bdb6ae"
+     },
+     {
+      "k": "rlogo",
+      "y": 392,
+      "at": [
+       "rs",
+       -0.35
+      ],
+      "path": "M5.971 6.816h3.241c1.469 0 2.741-.448 2.741-2.084 0-1.3-1.117-1.576-2.19-1.576H6.748l-.777 3.66Zm12.834 8.753h5.168l-4.664 3.228.755 5.087-4.041-3.07L10.599 24l2.536-5.392s-2.95-3.075-2.947-3.075c-.198-.262-.265-.936-.265-1.226 0-.367.024-.739.049-1.134.028-.451.058-.933.058-1.476 0-1.338-.59-2.038-2.036-2.038H5.283l-1.18 5.525H.026L3.269 0h7.672c2.852 0 5.027.702 5.027 3.936 0 2.276-1.12 3.894-3.592 4.233v.045c1.162.276 1.598 1.062 1.598 2.527 0 .585-.018 1.098-.034 1.581-.015.428-.03.834-.03 1.243 0 .525.137 1.382.48 1.968h.567l3.028-5.06.82 5.096Zm-1.233-2.948-2.187 3.654h-3.457l2.103 2.189-1.73 3.672 3.777-2.218 2.976 2.263-.553-3.731 3.093-2.139h-3.43l-.592-3.69Z",
+      "size": 340
+     }
+    ],
+    "seed": 11,
+    "flat": true
+   },
+   "start": 52.836,
+   "dur": 5.05,
+   "cues": {
+    "rs": 2.04,
+    "L_co11": 0.6,
+    "E_co11": 3.35
+   },
+   "enter": "fade",
+   "lines": [
+    "co11"
+   ],
+   "snd": [
+    [
+     "swell",
+     54.226
+    ]
+   ]
+  },
+  {
+   "name": "two",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zpair",
+      "at": [
+       "bro",
+       -0.15
+      ],
+      "size": 300,
+      "items": [
+       {
+        "name": "Sam Houser",
+        "role": "co-founder, Rockstar Games",
+        "at": [
+         "bro",
+         -0.1
+        ],
+        "photo": null
+       },
+       {
+        "name": "Dan Houser",
+        "role": "co-founder, Rockstar Games",
+        "at": [
+         "bro",
+         0.25
+        ],
+        "photo": null
+       }
+      ],
+      "out": [
+       "sc",
+       -0.45
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "dundee_law",
+      "at": [
+       "sc",
+       -0.35
+      ],
+      "credit": "Dundee \u00b7 Laerol \u00b7 CC BY-SA 4.0",
+      "out": [
+       "cars",
+       -0.45
+      ],
+      "zoom": [
+       1.02,
+       1.08
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "vi_desk1",
+      "at": [
+       "cars",
+       -0.35
+      ],
+      "credit": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 12,
+    "flat": true
+   },
+   "start": 57.886,
+   "dur": 6.46,
+   "cues": {
+    "bro": 0.1,
+    "sc": 1.55,
+    "cars": 3.99,
+    "L_co12": 0.0,
+    "E_co12": 5.16
+   },
+   "enter": "cut",
+   "lines": [
+    "co12"
+   ],
+   "snd": [
+    [
+     "pop",
+     57.886
+    ],
+    [
+     "pop",
+     58.236
+    ],
+    [
+     "paper",
+     58.886
+    ],
+    [
+     "paper",
+     61.326
+    ]
+   ]
+  },
+  {
+   "name": "black",
+   "comp": "rs_black",
+   "props": {},
+   "start": 64.346,
+   "dur": 0.8,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "part1",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 1,
+    "title": "Dundee",
+    "q": "How does a game about [[lemmings]] turn into a game about [[stealing cars]]?",
+    "photo": "dundee_bridge",
+    "pos": "50% 50%",
+    "b": 0.6,
+    "cap": "Dundee and the Tay Road Bridge \u00b7 Lucas Kendall \u00b7 CC BY-SA 4.0"
+   },
+   "start": 65.146,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "dundee",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 13,
+    "map": {
+     "keys": [
+      [
+       0,
+       990,
+       560,
+       0.6
+      ],
+      [
+       0.5,
+       990,
+       560,
+       0.6
+      ],
+      [
+       [
+        "sc",
+        0.2
+       ],
+       975,
+       340,
+       2.4
+      ]
+     ],
+     "pins": [
+      {
+       "p": "dundee",
+       "at": [
+        "dd",
+        0.05
+       ],
+       "label": "Dundee"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 74.146,
+   "dur": 3.147,
+   "cues": {
+    "dd": 0.27,
+    "sc": 1.99,
+    "L_p1_01": 0.2,
+    "E_p1_01": 2.747
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     74.466
+    ]
+   ]
+  },
+  {
+   "name": "timex",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "dundee_law",
+      "at": 0,
+      "credit": "Laerol \u00b7 CC BY-SA 4.0",
+      "label": "Dundee",
+      "sub": "the city today",
+      "labAt": 0.3,
+      "zoom": [
+       1.08,
+       1.0
+      ],
+      "pos": "50% 60%",
+      "out": [
+       "dj",
+       -0.45
+      ]
+     },
+     {
+      "k": "zwho",
+      "name": "David Jones",
+      "role": "electronics engineer, Timex factory, Dundee",
+      "at": [
+       "dj",
+       -0.35
+      ],
+      "roleAt": [
+       "tx",
+       -0.4
+      ],
+      "photo": null
+     }
+    ],
+    "seed": 14
+   },
+   "start": 77.293,
+   "dur": 6.87,
+   "cues": {
+    "s80": 0.22,
+    "dj": 2.22,
+    "tx": 5.38,
+    "L_p1_02": 0.0,
+    "E_p1_02": 6.47
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     77.293
+    ],
+    [
+     "ui",
+     79.163
+    ]
+   ]
+  },
+  {
+   "name": "redund",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "cur": "\u00a3",
+      "to": 3000,
+      "at": [
+       "k",
+       -0.45
+      ],
+      "dur": 1.0,
+      "deltas": 3,
+      "s": 230,
+      "cap": "voluntary redundancy, about",
+      "capAt": [
+       "vr",
+       0
+      ]
+     }
+    ],
+    "seed": 15
+   },
+   "start": 84.163,
+   "dur": 5.65,
+   "cues": {
+    "vr": 0.95,
+    "money": 2.57,
+    "k": 3.77,
+    "L_p1_03": -0.0,
+    "E_p1_03": 5.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03"
+   ],
+   "snd": [
+    [
+     "roll",
+     87.483,
+     88.483
+    ],
+    [
+     "land",
+     88.483
+    ]
+   ]
+  },
+  {
+   "name": "amiga",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "amiga1000",
+      "at": 0,
+      "credit": "Rama & Mus\u00e9e Bolo \u00b7 CC BY-SA 2.0 fr",
+      "label": "Commodore Amiga 1000",
+      "labAt": [
+       "am",
+       -0.25
+      ],
+      "zoom": [
+       1.02,
+       1.12
+      ]
+     }
+    ],
+    "seed": 16
+   },
+   "start": 89.813,
+   "dur": 2.75,
+   "cues": {
+    "am": 1.74,
+    "L_p1_04": -0.0,
+    "E_p1_04": 2.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     89.813
+    ]
+   ]
+  },
+  {
+   "name": "dma",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "1987",
+      "s": 210,
+      "at": [
+       "y",
+       -0.3
+      ],
+      "sub": "a hobby, while he was still a student",
+      "subAt": [
+       "hobby",
+       -0.25
+      ],
+      "out": [
+       "called",
+       -0.45
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "DMA Design",
+      "type": 0.8,
+      "at": [
+       "called",
+       -0.35
+      ],
+      "typeAt": [
+       "called",
+       0.35
+      ],
+      "s": 120,
+      "wt": 600
+     }
+    ],
+    "seed": 17
+   },
+   "start": 92.563,
+   "dur": 7.68,
+   "cues": {
+    "y": 0.16,
+    "hobby": 4.4,
+    "called": 5.16,
+    "L_p1_05": -0.0,
+    "E_p1_05": 7.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     92.423
+    ],
+    [
+     "type",
+     98.073,
+     0.8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "lemm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "lemmings_dundee",
+      "pw": 420,
+      "ph": 560,
+      "pos": "50% 50%",
+      "name": "Lemmings",
+      "role": "DMA Design, February 1991",
+      "at": 0.05,
+      "nameAt": [
+       "lem",
+       -0.2
+      ],
+      "note": "Lemmings sculpture, Dundee \u00b7 Graham Hogg, CC BY-SA 2.0"
+     }
+    ],
+    "seed": 18
+   },
+   "start": 100.243,
+   "dur": 4.38,
+   "cues": {
+    "feb": 0.16,
+    "lem": 3.19,
+    "L_p1_06": -0.0,
+    "E_p1_06": 4.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     100.293
+    ]
+   ]
+  },
+  {
+   "name": "day1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 55000,
+      "at": [
+       "n",
+       -0.35
+      ],
+      "dur": 1.1,
+      "s": 300,
+      "sub": "copies on its first day, on the Amiga",
+      "subAt": [
+       "n",
+       1.0
+      ]
+     }
+    ],
+    "seed": 19
+   },
+   "start": 104.623,
+   "dur": 3.8,
+   "cues": {
+    "n": 0.46,
+    "L_p1_07": -0.0,
+    "E_p1_07": 3.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     104.733,
+     105.833
+    ],
+    [
+     "land",
+     105.833
+    ]
+   ]
+  },
+  {
+   "name": "total",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "gd_jones",
+      "at": 0,
+      "w": 1640,
+      "hl": [],
+      "cap": "Game Developer, 21 December 2006",
+      "out": [
+       "est",
+       -0.3
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "around",
+      "to": 15,
+      "unit": "M",
+      "at": [
+       "n",
+       -0.25
+      ],
+      "dur": 1.0,
+      "s": 300,
+      "sub": "copies on every machine, by 2006",
+      "subAt": [
+       "n",
+       0.9
+      ]
+     }
+    ],
+    "seed": 20
+   },
+   "start": 108.423,
+   "dur": 6.02,
+   "cues": {
+    "y": 0.16,
+    "est": 3.22,
+    "n": 4.21,
+    "L_p1_08": -0.0,
+    "E_p1_08": 5.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     108.423
+    ],
+    [
+     "roll",
+     112.383,
+     113.383
+    ],
+    [
+     "land",
+     113.383
+    ]
+   ]
+  },
+  {
+   "name": "race",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "the working title",
+      "text": "Race 'n' Chase",
+      "type": 0.9,
+      "at": [
+       "rc",
+       -0.6
+      ],
+      "typeAt": [
+       "rc",
+       -0.1
+      ],
+      "s": 124,
+      "wt": 600
+     }
+    ],
+    "seed": 21
+   },
+   "start": 114.443,
+   "dur": 6.35,
+   "cues": {
+    "diff": 1.99,
+    "cops": 3.34,
+    "rc": 4.8,
+    "L_p1_09": -0.0,
+    "E_p1_09": 5.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_09"
+   ],
+   "snd": [
+    [
+     "type",
+     119.143,
+     0.9,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "pitch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "dundee_bridge",
+      "at": 0,
+      "credit": "Lucas Kendall \u00b7 CC BY-SA 4.0",
+      "label": "Dundee",
+      "sub": "the Tay Road Bridge, 2026",
+      "labAt": [
+       "dd",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ],
+    "seed": 22
+   },
+   "start": 120.793,
+   "dur": 4.19,
+   "cues": {
+    "chase": 1.54,
+    "dd": 3.17,
+    "L_p1_10": -0.0,
+    "E_p1_10": 3.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     120.793
+    ]
+   ]
+  },
+  {
+   "name": "cop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "chase",
+      "at": 0.05,
+      "hitAt": [
+       "knock",
+       0.15
+      ],
+      "flipAt": [
+       "crim",
+       -0.75
+      ],
+      "full": true
+     }
+    ],
+    "seed": 23,
+    "flat": true
+   },
+   "start": 124.983,
+   "dur": 13.56,
+   "cues": {
+    "pol": 1.66,
+    "knock": 5.722,
+    "pun": 7.312,
+    "turn": 10.3,
+    "crim": 12.3,
+    "L_p1_11": -0.0,
+    "E_p1_11": 2.36,
+    "L_p1_12": 2.76,
+    "E_p1_12": 8.19,
+    "L_p1_13": 8.69,
+    "E_p1_13": 13.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_11",
+    "p1_12",
+    "p1_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     125.033
+    ],
+    [
+     "thud",
+     130.855
+    ],
+    [
+     "whoosh1",
+     136.533
+    ]
+   ]
+  },
+  {
+   "name": "gta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Grand Theft Auto",
+      "type": 0.9,
+      "at": [
+       "gta",
+       -0.5
+      ],
+      "typeAt": [
+       "gta",
+       -0.05
+      ],
+      "s": 136,
+      "wt": 600
+     }
+    ],
+    "seed": 24
+   },
+   "start": 138.543,
+   "dur": 3.84,
+   "cues": {
+    "gta": 1.87,
+    "L_p1_14": -0.0,
+    "E_p1_14": 3.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_14"
+   ],
+   "snd": [
+    [
+     "type",
+     140.363,
+     0.9,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "bmg",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 25,
+    "map": {
+     "keys": [
+      [
+       0,
+       975,
+       345,
+       2.2
+      ],
+      [
+       [
+        "ldn",
+        -0.4
+       ],
+       1060,
+       600,
+       0.82
+      ]
+     ],
+     "pins": [
+      {
+       "p": "dundee",
+       "at": 0,
+       "label": "DMA Design",
+       "side": "left"
+      },
+      {
+       "p": "london",
+       "at": [
+        "ldn",
+        0.25
+       ],
+       "label": "BMG Interactive",
+       "sub": "London",
+       "labAt": [
+        "bmg",
+        -0.35
+       ]
+      }
+     ],
+     "routes": [
+      {
+       "a": "london",
+       "b": "dundee",
+       "at": [
+        "ldn",
+        -0.2
+       ],
+       "d": 1.8,
+       "bend": -0.12
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 142.383,
+   "dur": 5.08,
+   "cues": {
+    "ldn": 1.26,
+    "bmg": 3.81,
+    "L_p1_15": -0.0,
+    "E_p1_15": 4.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     142.383
+    ],
+    [
+     "ui",
+     143.893
+    ],
+    [
+     "whoosh1",
+     143.443
+    ]
+   ]
+  },
+  {
+   "name": "sam",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Sam Houser",
+      "role": "producer, BMG Interactive, London",
+      "at": [
+       "sam",
+       -0.45
+      ],
+      "photo": null
+     }
+    ],
+    "seed": 26
+   },
+   "start": 147.463,
+   "dur": 4.91,
+   "cues": {
+    "sam": 3.42,
+    "L_p1_16": -0.0,
+    "E_p1_16": 4.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     150.433
+    ]
+   ]
+  },
+  {
+   "name": "pub",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Max Clifford",
+      "role": "publicist, hired by BMG for the launch",
+      "at": [
+       "pub",
+       -0.45
+      ]
+     }
+    ],
+    "seed": 27
+   },
+   "start": 152.373,
+   "dur": 4.61,
+   "cues": {
+    "hired": 1.62,
+    "pub": 3.31,
+    "L_p1_17": -0.0,
+    "E_p1_17": 4.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     155.233
+    ]
+   ]
+  },
+  {
+   "name": "angry",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stars",
+      "at": 0,
+      "ats": [
+       [
+        "job",
+        -0.1
+       ],
+       [
+        "job",
+        0.3
+       ],
+       [
+        "make",
+        0
+       ],
+       [
+        "make",
+        0.35
+       ],
+       [
+        "angry",
+        0.05
+       ]
+      ]
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 156.983,
+   "dur": 4.682,
+   "cues": {
+    "job": 0.06,
+    "make": 0.94,
+    "angry": 1.75,
+    "L_p1_18": -0.0,
+    "E_p1_18": 2.282
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_18"
+   ],
+   "snd": [
+    [
+     "tick",
+     156.943
+    ],
+    [
+     "tick",
+     157.343
+    ],
+    [
+     "tick",
+     157.923
+    ],
+    [
+     "tick",
+     158.273
+    ],
+    [
+     "tick",
+     158.783
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 161.665,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.9,
+   "dur": 5.566,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co01.wav",
+   "text": "In one day, a single video game sold $3.79 billion."
+  },
+  {
+   "id": "co02",
+   "start": 6.966,
+   "dur": 6.08,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co02.wav",
+   "text": "Its publisher says no film, no album and no game had ever sold that much on its first day."
+  },
+  {
+   "id": "co03",
+   "start": 13.496,
+   "dur": 4.09,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co03.wav",
+   "text": "32.5 million copies were sold before it even came out."
+  },
+  {
+   "id": "co04",
+   "start": 18.586,
+   "dur": 3.03,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co04.wav",
+   "text": "Four years earlier, the same game had been stolen."
+  },
+  {
+   "id": "co05",
+   "start": 22.366,
+   "dur": 5.34,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co05.wav",
+   "text": "In September 2022, a 17-year-old broke into Rockstar Games' computer network."
+  },
+  {
+   "id": "co06",
+   "start": 28.056,
+   "dur": 6.28,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co06.wav",
+   "text": "He did it from room M15 of a budget hotel in Oxfordshire, where the police had put him for his own safety."
+  },
+  {
+   "id": "co07",
+   "start": 34.736,
+   "dur": 2.8,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co07.wav",
+   "text": "He was already on bail, for hacking Nvidia."
+  },
+  {
+   "id": "co08",
+   "start": 37.936,
+   "dur": 4.97,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co08.wav",
+   "text": "He used an Amazon Fire TV Stick, a phone, a keyboard and a mouse."
+  },
+  {
+   "id": "co09",
+   "start": 43.356,
+   "dur": 4.92,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co09.wav",
+   "text": "Two days later, ninety videos of the next Grand Theft Auto were all over the internet."
+  },
+  {
+   "id": "co10",
+   "start": 48.726,
+   "dur": 3.21,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co10.wav",
+   "text": "Rockstar said it expected no long-term effect on the game."
+  },
+  {
+   "id": "co11",
+   "start": 53.436,
+   "dur": 2.75,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co11.wav",
+   "text": "This is the story of Rockstar Games."
+  },
+  {
+   "id": "co12",
+   "start": 57.886,
+   "dur": 5.16,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/co12.wav",
+   "text": "Two brothers from London, a studio in Scotland, and a game about stealing cars."
+  },
+  {
+   "id": "p1_01",
+   "start": 74.346,
+   "dur": 2.547,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_01.wav",
+   "text": "Dundee, on the east coast of Scotland."
+  },
+  {
+   "id": "p1_02",
+   "start": 77.293,
+   "dur": 6.47,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_02.wav",
+   "text": "In the 1980s, a young man called David Jones worked there as an electronics engineer, at the Timex factory."
+  },
+  {
+   "id": "p1_03",
+   "start": 84.163,
+   "dur": 5.25,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_03.wav",
+   "text": "When the factory offered voluntary redundancy, he took the money: about \u00a33,000."
+  },
+  {
+   "id": "p1_04",
+   "start": 89.813,
+   "dur": 2.35,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_04.wav",
+   "text": "He spent it on a computer, an Amiga."
+  },
+  {
+   "id": "p1_05",
+   "start": 92.563,
+   "dur": 7.18,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_05.wav",
+   "text": "In 1987, while he was still studying, he started a games company as a hobby. He called it DMA Design."
+  },
+  {
+   "id": "p1_06",
+   "start": 100.243,
+   "dur": 4.03,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_06.wav",
+   "text": "In February 1991, DMA released Lemmings."
+  },
+  {
+   "id": "p1_07",
+   "start": 104.623,
+   "dur": 3.35,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_07.wav",
+   "text": "It sold 55,000 copies on its first day."
+  },
+  {
+   "id": "p1_08",
+   "start": 108.423,
+   "dur": 5.52,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_08.wav",
+   "text": "By 2006, its sales across every machine were estimated at around 15 million."
+  },
+  {
+   "id": "p1_09",
+   "start": 114.443,
+   "dur": 5.9,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_09.wav",
+   "text": "Then DMA started on something very different: a cops and robbers game called Race 'n' Chase."
+  },
+  {
+   "id": "p1_10",
+   "start": 120.793,
+   "dur": 3.79,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_10.wav",
+   "text": "To pitch it, the team filmed staged car chases around Dundee."
+  },
+  {
+   "id": "p1_11",
+   "start": 124.983,
+   "dur": 2.36,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_11.wav",
+   "text": "In the first version, you played the policeman."
+  },
+  {
+   "id": "p1_12",
+   "start": 127.743,
+   "dur": 5.43,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_12.wav",
+   "text": "But, as one of the team remembers it, a policeman who knocks people down has to be punished for it."
+  },
+  {
+   "id": "p1_13",
+   "start": 133.673,
+   "dur": 4.32,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_13.wav",
+   "text": "After months of arguing, they turned it around. You would play the criminal."
+  },
+  {
+   "id": "p1_14",
+   "start": 138.543,
+   "dur": 3.19,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_14.wav",
+   "text": "And the game got a new name: Grand Theft Auto."
+  },
+  {
+   "id": "p1_15",
+   "start": 142.383,
+   "dur": 4.68,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_15.wav",
+   "text": "The money behind it came from London, from the games arm of the music company BMG."
+  },
+  {
+   "id": "p1_16",
+   "start": 147.463,
+   "dur": 4.46,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_16.wav",
+   "text": "One of the people checking DMA's work there was a young producer called Sam Houser."
+  },
+  {
+   "id": "p1_17",
+   "start": 152.373,
+   "dur": 4.26,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_17.wav",
+   "text": "To launch the game, BMG hired one of Britain's most famous publicists."
+  },
+  {
+   "id": "p1_18",
+   "start": 156.983,
+   "dur": 2.282,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p1_18.wav",
+   "text": "His job was to make people angry."
+  }
+ ],
+ "t0": 0.0
+}
