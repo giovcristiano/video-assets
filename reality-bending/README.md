@@ -1,8 +1,39 @@
-# The Transurfer: reality-bending channel (Cosmic Geometry), handover
+# The Transurfer: reality-bending channel (Neon 2), handover
 
-Gio's faceless long-form YouTube channel, named **The Transurfer** on 20 Nov 2026, about ideas that sound like they bend reality (Reality Transurfing, Many Worlds, the multiverse). Everything is drawn in code: gold and ice-blue line geometry on deep space, narrated by ElevenLabs "Declan Sage".
+Gio's faceless long-form YouTube channel, named **The Transurfer** on 20 Nov 2026, about ideas that sound like they bend reality (Reality Transurfing, Many Worlds, the simulation hypothesis, the nature of time). Everything is drawn in code in the **Neon 2** style: glowing neon line art on black, a rigged stick-figure cast acting out every sentence, one visual world per video. It is narrated by ElevenLabs "Declan Sage".
 
-**Read `SKILL.md` first.** It is the full style guide: script structure, voice settings, palette, fonts, card layout, motion rules, sound levels, render settings, QA checklist and every correction Gio has given.
+**Read `SKILL.md` first.** It is the full playbook: topic and script rules, voice settings, the Neon 2 look and engine, the effort bar, sound levels, render settings, the QA checklist and every correction Gio has given. Cosmic Geometry, the first style, is retired; the notes about it further down are history.
+
+## Status (23 Nov 2026)
+
+| Video | Length | Neon 2 code | Neon 2 master |
+|---|---|---|---|
+| V4 You Might Be Living in a Simulation | 19:54 | `kit/build/neon/v4x_0–4.js`, page `sim2.html` | rendered 23 Nov; `video4/` on `reality-bending-masters` |
+| V3 You're Hallucinating Reality Right Now | 19:03 | `v3x_0–3.js`, page `hl2.html` (224 shots, lint clean) | render queued |
+| V2 Every Version of You Already Exists | 31:30 | `v2x_0–3.js`, page `mw2.html` (281 shots, lint clean) | render queued |
+| V1 How You Can Bend Reality | 31:40 | `v1x_0–3.js`, page `v1x.html` (about 245 shots) | render queued |
+| V5 Time Doesn't Actually Exist | about 17 min | in progress (`kit/v5/`, `kit/build/v5/`) | not yet |
+
+V5's script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, voice `kqVT88a5QfII1HNAEPTJ`, `eleven_v4`, one take per chapter, 13,914 credits.
+
+### Rebuild and render a Neon 2 video
+
+```bash
+bash reality-bending/kit/restore.sh                       # puts build/, neon/, fonts/ and the per-video folders under /home/claude
+cd /home/claude/build/neon
+python3 /home/claude/neon/negk.py hl2.html                # must print NEGK [] and MISSN []
+PAGE=hl2.html TAG=v3 python3 /home/claude/neon/sheet_neon.py 0 1143 .55   # contact sheets in /home/claude/neon/sheets/
+python3 /home/claude/neon/lint_neon.py hl2.html           # 0 errors, 0 identical consecutive device sets
+cd /home/claude/neon
+setsid nohup ./run_master.sh hl2.html /home/claude/hl/layout_hl.json /home/claude/neon/chunks_v3 20 > /dev/null 2>&1 < /dev/null &
+mkdir -p /home/claude/out && ./finalize2.sh /home/claude/neon/chunks_v3 /home/claude/hl/final_hl.wav /home/claude/out/Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON
+```
+
+Layouts and final audio: V1 `br/layout.json` + `br/final_long.wav` (page timeline `build/web/long_tl.js`), V2 `mw/layout_mw.json` + `mw/final_mw.wav`, V3 `hl/layout_hl.json` + `hl/final_hl.wav`, V4 `sim/layout_sim.json` + `sim/final_sim.wav`. Chunk counts: 20 for V3 and V4, 32 for V1 and V2.
+
+---
+
+# History (Cosmic Geometry era, 19–22 Nov 2026)
 
 ## Status (22 Nov 2026)
 

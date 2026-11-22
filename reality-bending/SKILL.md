@@ -1,20 +1,21 @@
 ---
 name: reality-bending-channel
-description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Cosmic Geometry animation, music, render, thumbnails, profile picture, banner.
+description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Neon 2 animation, music, render, thumbnails, profile picture, banner, uploads.
 ---
 
 # The reality-bending channel: how every video is made
 
 This is **The Transurfer**, Gio's faceless long-form YouTube channel about ideas that sound like they bend reality: Reality Transurfing, Many Worlds, the multiverse, simulation theory, the nature of time, and other "wait, is that actually true?" topics. It is not only Transurfing. Quantum physics, cosmology and the philosophy of mind are all fair game.
 
-Four videos exist so far, and all four are the reference standard:
+Five videos exist. Videos 1–4 were first made in the retired Cosmic Geometry style, then rebuilt shot by shot in **Neon 2** (23 Nov 2026), reusing their narration, music, timing and titles. Video 5 was made in Neon 2 from the start.
 
-1. **How You Can Bend Reality (No, Seriously).** About Reality Transurfing. 31:40, 15 chapters.
-2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. 31:30, 13 chapters.
-3. **You're Hallucinating Reality Right Now (No, Seriously).** About how the brain predicts what you see. 19:03, 13 chapters.
-4. **You Might Be Living in a Simulation (No, Seriously).** About the simulation hypothesis. 19:54, 14 chapters, 53 scenes. Made end to end without a script review because Gio said "make it good, just optimise for views and watch time… I trust you" (22 Nov 2026). Script doc: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC. Pipeline: `kit/sim/` + `kit/build/sim/` (the newest and cleanest to copy).
+1. **How You Can Bend Reality (No, Seriously).** About Reality Transurfing. 31:40, 15 chapters, about 245 Neon 2 shots.
+2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. 31:30, 13 chapters, 281 shots.
+3. **You're Hallucinating Reality Right Now (No, Seriously).** About how the brain predicts what you see. 19:03, 13 chapters, 224 shots.
+4. **You Might Be Living in a Simulation (No, Seriously).** About the simulation hypothesis. 19:54, 14 chapters. Made end to end without a script review because Gio said "make it good, just optimise for views and watch time… I trust you" (22 Nov 2026). Script doc: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC.
+5. **Time Doesn't Actually Exist (No, Seriously).** About the block universe and the problem of time. About 17 minutes, 14 chapters, 2,406 words. Gio said "you genuinely choose everything and dont ask me to do anything" (23 Nov 2026), so the topic, script, voice and animation were all done without review. Script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, 13,914 credits.
 
-Gio approved video 1 with "everything is PERFECT" after the fixes listed under "Feedback already given" below. Match it. Do not reinvent it.
+**The look is Neon 2** (section 5). Gio picked it from ten test styles and then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". Match the Neon 2 videos. Don't reinvent them.
 
 The working engine (the code for the animation, sound, render and thumbnails) travels two ways:
 
@@ -27,16 +28,16 @@ Use it as-is and read its README first. If neither is available, rebuild it from
 
 ## 0. Non-negotiables (read these first)
 
-- **Style.** Cosmic Geometry: glowing gold and ice-blue line geometry on a deep-space background. Gio keeps two other styles for other channels: #2 Old Engraving and #9 Ink Wash. Never use those two here.
+- **Style.** Neon 2: glowing neon line art (cyan, magenta, gold, violet) on pure black, with a rigged stick-figure cast acting out every sentence, one visual world per video, and real 3D camera moves (section 5). Cosmic Geometry is retired. Gio keeps #2 Old Engraving and #9 Ink Wash for other channels; never use them here.
 - **Voice.** ElevenLabs "Declan Sage – Wise, Deliberate, Captivating" on model `eleven_v4`.
-- **Must not look like AI slop.** No stock-AI imagery, no generated photos or video clips, no clip-art. Everything is drawn in code as clean animated line geometry.
+- **Must not look like AI slop or a template.** No stock-AI imagery, no generated photos or video clips, no clip-art. Everything is drawn in code. Every shot is composed for its sentence, and no two videos share a visual world (YouTube won't pay on mass-produced, template-looking videos).
 - **No big on-screen words copied from the narration.** No burned-in subtitles and no kinetic typography. On-screen text is limited to:
   - chapter cards;
   - the title card;
   - tiny labels of one to three words, numbers, names or years.
 - **Keep text away from the edges.** All text sits inside x 260–1660 and y 180–900 on a 1920×1080 canvas.
 - **Every chapter card gets its own line.** That is a short italic subtitle under the chapter title, and no two are the same.
-- **Vary the visual devices.** Never show the same device in two scenes in a row. Every chapter gets its own visual motif.
+- **Vary the visual devices.** About one new shot every 5–8 s. Never the same device set in two shots in a row (`lint_neon.py` checks it). Every chapter gets its own motif.
 - **Animations always move and stay clean.**
   - Something is always slowly alive: drift, rotation, a breathing glow.
   - Nothing ever jumps, snaps, teleports or flickers.
@@ -72,9 +73,8 @@ Use it as-is and read its README first. If neither is available, rebuild it from
 
 **Picking for views.** Gio's stated goal (22 Nov 2026) is views and watch time, nothing else. So pick topics with proven, evergreen search demand, where the biggest videos on the topic have millions of views (for example Kurzgesagt's simulation video, about 21.6M), and where a 20-minute honest deep dive can still beat what's out there. Lead with a famous person's claim and a number in the cold open (Musk's "one in billions" in video 4), and promise a payoff that only the end delivers ("the one answer nobody on either side can give you").
 
-**Candidate topics in this lane** (not commitments; the simulation hypothesis is done as video 4):
+**Candidate topics in this lane** (not commitments; the simulation hypothesis is video 4 and the block universe is video 5):
 
-- the block universe ("time doesn't flow"); Kurzgesagt's version has about 14.3M views
 - Boltzmann brains (pairs well with video 4)
 - quantum immortality
 - the delayed-choice and quantum eraser experiments
@@ -181,112 +181,114 @@ Keep a machine copy of the script too, for example a `*_script.py` that writes J
   - Each **scene starts 0.3 s before its paragraph's first word.**
   - Transitions alternate zoom and drift. Each is a 0.7 s crossfade.
   - The video ends 2.4 s after the last word.
-- **Word cues.** Scenes key their animation to words through `w('word', n)`, which returns the time of the nth occurrence of that word in the scene.
-  - Log any cue that is missing (the `MISS` set).
-  - That set must be empty before rendering.
+- **Word cues.** Neon 2 scenes key every action to the narration through `seq` cue words (section 5, "The sequencer"). `MISSN` (cue words not found) and `NEGK` (cue words that resolve before their shot starts) must both be empty before rendering; `kit/neon/negk.py` prints them.
 
 ---
 
-## 5. Visual style: Cosmic Geometry
+## 5. Visual style: Neon 2
 
-**Canvas.**
+**Neon 2 replaced Cosmic Geometry on 22–23 Nov 2026.** Gio tested ten styles, picked the neon look ("make all 4 videos like #1"), then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". Cosmic Geometry (thin gold and ice-blue lines on a nebula) is retired. Never make a new video in it, and treat old Cosmic files as history only.
 
-- The logical canvas is 1920×1080 at 30 fps. Draw everything in those coordinates. The master render scales it up (see section 7).
-- Every frame is a pure function of time, so chunks can render in parallel.
+The code is in the kit at `kit/build/neon/` (see "Engine files" below). Copy it. Don't rebuild it from this description unless the kit is gone.
 
-**Background.**
+### The look
 
-- Fill with `#03050c`.
-- Add a soft blue-violet nebula image and a parallax starfield with twinkle.
-- Slow camera drift: scale 1.05 ± 0.03 and an offset of ±70 px over minutes.
-- A vignette sits on top.
-- Around card cuts, stars stretch into warp streaks for about ±0.3 s.
-
-**Palette.** All colours are RGB, drawn with additive (`lighter`) compositing.
+- **Canvas.** The logical canvas is 1920×1080 at 30 fps; draw everything in those coordinates. The master render scales it 1.3333× to 2560×1440. Every frame is a pure function of time, so chunks render in parallel.
+- **Ground.** Pure black (`#000`) with a sparse starfield: 260 stars, slow sideways drift, gentle twinkle. No nebula, no grid backgrounds.
+- **Lines.** Neon tubes, not hairlines. `nl(c, pts, colour, w, a)` draws a glowing line through the thumbnail engine's `glT`. Typical widths are 3–6 on the 1920 canvas: 5–6 for heroes, 3–4 for structure, 2 for faint detail. Everything draws with additive (`lighter`) blending and round caps and joins.
+- **Post.** A bloom pass (a quarter-resolution copy blurred 16 px, added at 0.36), then a vignette darkening the edges to 55%. The first 0.5 s fades in from black; the last 0.6 s fades out.
+- **Palette** (`NP` in `neon.js`; RGB strings):
 
 | Name | RGB | Use |
 |---|---|---|
-| GOLD | 255,196,120 | main lines, cards, highlights |
-| ICE | 185,210,255 | default line colour |
-| WARM | 255,215,160 | the "you" node, warm accents |
-| DIM | 150,180,255 | background tracks, ghost paths |
-| VIO | 190,140,255 | orbs, otherworldly accents |
-| RED | 255,105,125 | danger, wrong, error (rarely) |
-| WHITE | 240,245,255 | sparks, cores |
+| `NP.a` cyan | 40,210,255 | main structure, the world |
+| `NP.b` magenta | 255,50,170 | pendulums, emotion, the "other" |
+| `NP.c` gold | 255,196,70 | highlights, the right answer, chosen paths |
+| `NP.d` violet | 160,80,255 | dreams, the unknown, alternate versions |
+| `NP.e` blue | 60,110,255 | dim structure, floors, ghost paths |
+| `NP.you` | 255,196,70 | the viewer's figure (always this colour) |
+| `NRED` | 255,55,70 | wrong, danger, error; use sparingly |
+| `WHT` | 255,255,255 | sparks, cores |
 
-**Line grammar.**
+- **Glow dots.** `G(c, x, y, r, col(colour), a)` is a sprite-based radial glow, cheap enough for thousands a frame.
+- **Text.** Inter only (bundled in `kit/fonts/Inter-Black.otf`).
+  - `call(c, [[TEXT, WT]], x, y, size, a)` draws white Inter Black caps; `[[TEXT, ...AC]]` draws gold `#FFC433` with a warm glow. Use it for titles and chapter cards.
+  - `note(c, 'LABEL', x, y, {size, k, u})` types a small label letter by letter (`k`: `'s'` pale, `'g'` gold, `'r'` red, `'w'` white, `'c'` cyan, `'p'` pink). It can draw a leader line from a point. `lab(c, text, x, y, size, a, k)` is the static version.
+  - Labels stay 1–3 words: a name, year, number or term the narration just said. Never a sentence. Never burned-in subtitles.
 
-- Every line is drawn three times for a soft glow: width ×5 at 6% opacity, ×2 at 16%, ×1 at 80%.
-- Base widths are thin, 1.0–2.2 px.
-- Lines "draw on" with a 0→1 progress value and never pop in.
-- Glow dots are radial gradients.
-- **"You"** is always the same warm node: a 90 px glow at 55% opacity plus a 20 px bright core.
+### Characters: the rig
 
-**Fonts.**
+Neon 2's biggest change: scenes are acted out by a rigged stick figure, not just icons.
 
-- **Cinzel 600**, all caps with wide letter-spacing, for titles and tiny labels:
-  - titles get a gold fill with a warm glow;
-  - labels are 22 px in pale blue with letter-spacing 7.
-- **Cormorant Garamond Italic** for card lines and the "(no, seriously)" subtitle.
+- `rig(c, x, footY, height, pose, colour, {a, glow, wire, hide})` draws a jointed figure with a glowing body. `wire: 1` draws an outline-only "ghost". `hide: ['aR']` drops a limb (a phantom limb, an arm behind a mirror).
+- **Poses** live in `PZ`: `stand`, `standS`, `cheer`, `shock`, `point`, `think`, `sitS`, `pushS`, `reachS`/`reach`, `crouchS`, `lookUpS`, `kneelS`, `writeS`, `slump`, `shrug`, `wave`. Override any joint inline: `{ ...PZ.standS, fac: -1, sr: 2.6, er: .3, tor: .2, hd: .1 }`. `fac` is facing (±1), `sr/er/sl/el` are the right and left shoulder and elbow angles, `tor` is torso lean, `hd` is head tilt.
+- **Motion.** `walkP(phase)` and `runP(phase)` give gait cycles (phase is about `t * 3.4` for a walk and `t * 7` for a run). Blend poses with `mixV(poseA, poseB, u)` or keyframe them with `kf(t, [[t0, poseA], [t1, poseB, EZ.back]])`. Never cut from one pose to another.
+- "You" is always `NP.you` gold. Other people get magenta, violet or cyan.
+- `headT(c, cx, cy, s, col, w, a)` is a profile head outline. Its neck runs downward, so place it so the neck leaves the bottom edge on purpose, or keep the whole head inside 180–900.
 
-**Chapter card.** This layout is exact:
+### Motion toolkit (`n2.js`)
 
-- A sacred-geometry mandala at (960, 390), with radius 62. It is built from six rings around a central ring, an outer ring, two triangles, outer ticks and a slow rotation that alternates direction per chapter.
-- The Roman numeral is 64 px gold at y 412.
-- The chapter title is 58 px Cinzel caps at y 760, letter-spacing 14.
-- The card line is 40 px Cormorant italic at y 835.
-- The pieces fade in in that order: mandala at 0.05 s, numeral at 0.45 s, title at 0.7 s, line at 1.2 s.
+- Easing `EZ.o / io / i / lin / s / back / el`; `uu(t, t0, d, ease)` gives eased 0→1 progress; `bump(t, t0, d)` gives a 0→1→0 pulse; `kf(t, keys)` gives keyframes for numbers, points or poses.
+- **Draw-on.** `don(c, path, u, colour, w, a)` draws a path progressively, with a spark at the head. `comet(c, path, u, len, colour)` draws a moving streak. `morphP(A, B, u)` morphs one outline into another. `ptAt(path, u)` returns `[x, y, angle]`; use `.slice(0, 2)` before spreading it into a position.
+- **Particles.** `flowP(c, path, T, n, colour, speed, r)` sends particles along a path (energy flows, rivers). `emit(c, T, {…})` is an emitter with gravity, spread and bursts. `shock(c, t, t0, x, y, colour, r)` is an expanding ring at a beat. `G` dots twinkle with `Math.sin(T * k)`.
+- **3D.** `cam3(pos, target, F)` and `orbit(target, yaw, pitch, dist, F)` set up a camera, with fog. Draw with `nl3`, `box3`, `grid3`, `fill3`, `circ3` and `sphere3`. `bb3(C, [x, y, z])` projects a point to the screen with a scale, for billboarding 2D devices into 3D. `sph2(c, x, y, r, T, colour)` is a ready-made rotating wire globe. Use at least one real camera move (orbit, dolly, fly-through) per chapter.
 
-**Title card.**
+### The sequencer: one paragraph, several shots
 
-- The video title is 72 px gold caps at y 300.
-- "(no, seriously)" is 46 px italic at y 372.
-- Behind them, a perspective "fabric" grid bends under the glowing "you" node.
+Every paragraph (one timeline scene) is a `seq`:
 
-**Scene rules.**
+```js
+seq('c5_2', [
+  [null, (c, t, T, K) => { … }, ['directly', 'push', 'grind'], .03],          // starts with the paragraph
+  [['it', 1], (c, t, T, K) => { … }, ['front', 'exhausting', 'back'], .03, { fade: .5 }],  // starts at the 2nd "it"
+]);
+```
 
-- Show 1–3 focal elements and keep the layout centred.
-- Everything stays inside x 200–1720 and y 150–930. Text stays inside x 260–1660 and y 180–900.
-- Each scene slowly pushes in by 3.5% over its length.
-- Appear with ease-out (`ap`). Move with ease-in-out (`io`).
-- **Positions are always interpolated.** If something moves between paths or tracks, blend the two positions smoothly. Never switch it from one to the other in a single frame. That was the glitch Gio flagged at 1:00 in video 1.
-- Draw glyphs centred on their own centroid. The play triangle sat off-centre in its circle until it was fixed.
-- Labels are optional: a year, a number or a name of one to three words, at about 22 px. Never a sentence.
+- Each entry is `[cue, fn, cueWords, push, opts]`. `cue` is `null` (the paragraph start), `'word'` (its first occurrence in the paragraph), `['word', n]` (the n-th, from 0) or a number of seconds.
+- `fn(c, t, T, K)`: `t` is local time since the shot began, `T` is global time, and `K[i]` is the local time of `cueWords[i]`. Key every action to the words: `uu(t, K[1] - .4, .5)` starts a move 0.4 s before the word lands.
+- `push` is the slow push-in over the shot (0.03–0.06). Every cut gets a 5% punch-in that settles within about 0.3 s; `{ fade: s }` replaces it with a crossfade.
+- **Word tokens** are lowercased, accents removed, apostrophes kept, hyphens and quotes removed ("cut-off" → `cutoff`, "doom-scroll" → `doomscroll`, "seven-day" → `sevenday`, "else's" stays `else's`).
+- `MISSN` collects cue words that weren't found; `NEGK` collects cue words that resolve **before** their shot starts (the word also occurs earlier in the paragraph, so use `['word', 1]`). Both must be empty before any render: run `python3 neon/negk.py PAGE`.
+- Chapter cards and the title are pushed straight onto `SH`: `for (const it of LTL.items) if (it.kind === 'card') SH.push({ t0: it.t0, fn: cardVx(it), push: .04, id: it.id })`.
 
-**Device library.** These already exist in the engine. Build new ones in the same line grammar.
+### The effort bar (this is what Gio asked for)
 
-- **Glyphs** (polyline icons that draw on): hex, tri, diamond, square, circle, crystal, book, play, envelope, page, call, door, hourglass, crown, heart, hook, eye, flag, bolt, swirl, check, cross, q, dollar, flask, gauge, scales, atom, train, battery, lens, sun, person, moon, ankh, pyramid, phone, briefcase, mask.
-- **Devices:**
-  - tracks fanning out from a node (the "space of variants");
-  - branching trees;
-  - a lattice;
-  - a perspective fabric grid with a height function;
-  - a pendulum;
-  - glowing orbs;
-  - mandalas and rings;
-  - sine waves;
-  - framed rectangles;
-  - star clusters.
-- **Physics devices for quantum topics:**
-  - a double slit with dots building into interference stripes;
-  - wave-function curves;
-  - a branching river delta for decoherence;
-  - an atom in a box;
-  - a Bloch-style sphere;
-  - nested universe bubbles.
-- **Video 4 devices** (`kit/build/sim/S0.js`, scenes in `S1.js`–`S4.js`; they run on the video 3 engine plus `H0.js` for head, brain, eye, hand and stick figures):
-  - `resCurve` / `stairPts`: a line that goes from pixel staircase to smooth, crossfading between resolution levels so nothing pops;
-  - `pixRing`, `pix`, `sq`: shapes drawn in pixels;
-  - `doorway`: a door seen from the front that swings open with light behind it (the trilemma's three doors);
-  - `butterfly`, `planet` (latitude and turning longitude lines), `galaxy`, `proton` (three orbiting quarks), `telescope`, `table`, `cup` (with steam), `virus`;
-  - `bubble`: a universe bubble with drifting stars; `nestFrames`: screens inside screens receding forever, continuous with no popping;
-  - `lifeGrid`: a real, deterministic Conway's Game of Life (R-pentomino plus two gliders on a torus), with each cell fading between generations;
-  - `gridLevels`: a grid that gets finer by crossfading densities (the "grid spacing must be unimaginably fine" beat);
-  - `hbar` (labelled bars), `scorecard` (glyph rows with a check, cross, dash or question mark), `lemPts` (a figure-eight loop), `xfade` (crossfaded number labels such as 1 → 1,000 → 1,000,000).
+- **Density.** About one new shot every 5–8 seconds. Video 3 has 224 shots in 19 minutes, video 2 has 281 in 31.5 and video 1 has about 245 in 31.7. Split every paragraph into 2–4 shots keyed to its words.
+- **Act out the sentence.** Each shot shows what the narrator is saying right then, with a rigged figure or a purpose-built device doing it: pushing the world, sitting on a couch waiting, catching a speech bubble, a train leaving without them. An icon with a label is not a shot.
+- **No templates.** Never reuse a composition. The same device may come back in a chapter, but never in two shots in a row, and never with the same layout. `lint_neon.py` must report zero consecutive shots with identical device sets.
+- **One world per video.** Each video gets its own visual universe, chapter card and title image, so no two videos look like a template:
 
-Pick devices so that consecutive scenes look different, and give each chapter its own motif.
+| Video | World | Card | Title image |
+|---|---|---|---|
+| V1 Bend Reality | perspective tracks of the space of variants, a library aisle (`aisle3`), arched mirrors, pendulums, a river of variants | `cardV1`: an arched mirror holding a faint figure and the numeral | tracks bending while "you" crosses to a lit one |
+| V2 Every Version | branching world-lines (`wtGen`/`wtDraw`), bubble universes (`bubWorld`), a 3D double slit (`slit3`), a double pendulum | `cardV2`: a world-line splitting at a node | one "you" branching into many |
+| V3 Hallucinating | the eye and nerves (`eyeN`, `nerve`, `pulseTrain`), a skull-sealed brain (`brainN`), street scenes | `cardV3`: an eye that opens, then blinks | an eye that paints the room it is looking at |
+| V4 Simulation | a voxel render engine: pixels, voxel text, screens inside screens, a render HUD | `cardV4`: voxel numeral | a world being rendered under the words |
+| V5 Time | spacetime: light cones, the block with "now" slices, clocks, film reels | built with V5 | — |
 
-**Never open a scene on a blank screen.** Draw the scene's main structure from about 0.2 s, even when its highlights wait for a later word. On video 4, 17 scenes first waited 1.3–5 s for a cue and showed nothing. `empty_check_*.py` caught them; after the fix, no scene was empty for more than 0.8 s, which the crossfade hides.
+- **Every chapter gets its own motif** inside that world (V1: a mistakes counter for "Where People Get It Wrong", a seven-tool ribbon for "One Problem", a day strip for "Seven Days").
+- **Never open on a blank screen.** Draw a shot's main structure within about 0.3 s, even if its highlights wait for a later word.
+- **Always alive.** Something drifts, breathes or orbits in every frame. Nothing pops, snaps or teleports: positions and poses are interpolated, and things draw on or fade in.
+
+### Layout rules learned the hard way
+
+- Text stays inside x 260–1660, y 180–900. Labels never sit on top of a figure or device; move the label, not the art.
+- Perspective tracks are **straight lines** to a vanishing point (`trackField`, `trackX`). The first version bowed into domes and looked broken.
+- Wide glowing bars look cheap. Use `barR` (a filled bar with a thin outline) for meters and bars.
+- Keep figures well inside thought bubbles and frames; a clipped head or hand reads as a mistake.
+- Function names are global across script files, and a later file silently replaces an earlier one (`rockN` in a video file broke a shared device). Give new devices names that are unique in the whole page; `grep -l "function NAME("` before adding one.
+- To share a device between videos, copy the **whole** multi-line function into `ndev4.js` (never a `const`). Copying only its first line broke the file once.
+- `ptAt` returns an angle as a third value. Spreading it into `G(c, ...p, r)` made giant glows; use `.slice(0, 2)`.
+
+### Engine files (`kit/build/neon/`)
+
+- `neon.js`: style table (Neon is `STYLES.neon`), palette, `nl`, `box`, `call`, word lookup (`wg`), background, bloom and vignette post, frame entry `frameNeon(f, q)`.
+- `ndev.js`, `ndev2.js`, `ndev3.js`: about 150 drawn devices (doors, pages, gears, atoms, clouds, film strips, locks, flasks, crowds, galaxies, eyes, beds, windows, trees, 3D hallways and more).
+- `ndev4.js`: devices shared across videos 1–4 (eye, skull, nerve, brain, thought bubble, phone, coin, book, world-line tree, bubble world, desk scene, crown, hourglass, magnet, battery, bump grid, `barR` and more).
+- `n2.js`: Neon 2 engine (easing, keyframes, draw-on, morph, particles, 3D camera, rig and poses, `seq`, crossfades, device lint hooks, `MISSN`/`NEGK`).
+- Per video: `v1x_0–3.js` (V1), `v2x_0–3.js` (V2), `v3x_0–3.js` (V3), `v4x_0–4.js` (V4). Each `_0` file holds that video's own devices, card and title.
+- Pages: `v1x.html`, `mw2.html` (V2), `hl2.html` (V3), `sim2.html` (V4). Each loads the shared helpers from `../mw/`, its timeline (`../web/long_tl.js`, `../mw/mw_tl.js`, `../hl/hl_tl.js`, `../sim/sim_tl.js`), then the engine, then its own files.
+- Tools in `kit/neon/`: `sheet_neon.py` (contact sheets), `still.py` (full-size stills), `lint_neon.py` (devices per shot, repeats, errors), `negk.py` (cue checks), `render_neon.py`, `run_master.sh` and `finalize2.sh` (section 7).
 
 ---
 
@@ -328,52 +330,49 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 
 ## 7. Rendering
 
-**Pipeline.**
+**Pipeline.** Headless Chrome via Playwright opens the video's page. `frameNeon(f, q)` draws frame `f` and returns a JPEG, whose bytes are piped into `ffmpeg -f image2pipe` → libx264.
 
-- Run headless Chrome through Playwright.
-- The page draws one frame on request. `canvas.toDataURL('image/jpeg', q)` produces the frame, and its bytes are piped into `ffmpeg -f image2pipe` → libx264.
-- **Chunks.** Render 1,800 frames (60 s) per chunk.
-  - Write each chunk to `chunk_XXX.tmp.mp4` and rename it only when ffmpeg exits 0.
-  - Restart the browser every 600 frames.
-  - Give each frame a 60 s timeout and allow up to 8 restarts.
-  - Run 2 workers on 2 vCPUs.
-- **Join** the chunks with the concat demuxer and `-c copy`. Then mux the audio.
-
-**Preview (1080p).**
-
-- Scale 1, JPEG quality 0.92.
-- CRF 19 with preset veryfast.
-- AAC audio. A 31-minute video comes out at about 270 MB.
+- **Chunks.** `kit/neon/render_neon.py <chunk indexes>` renders 1,800 frames (60 s) per chunk into `LR_DIR/chunk_XXX.tmp.mp4`, renamed to `chunk_XXX.mp4` only when ffmpeg exits 0. It restarts the browser every 600 frames and allows 8 restarts. Settings come from the environment: `LR_PAGE` (page path relative to `build/neon/`), `LR_LAYOUT` (the video's `layout_*.json`, for the total length), `LR_DIR`, `LR_SCALE`, `LR_Q`, `LR_CRF`, `LR_PRESET`.
+- **`kit/neon/run_master.sh PAGE LAYOUT DIR N`** starts two workers (even chunks and odd chunks) with the 1440p master settings. It is resumable: finished chunks are skipped, so relaunching it after a crash just carries on. The chunk count is `ceil(total × 30 / 1800)`: video 3 (19:03) and video 4 (19:54) are 20 chunks; videos 1 and 2 (31:40, 31:30) are 32.
+- **Launch it detached:** `setsid nohup ./run_master.sh … > /dev/null 2>&1 < /dev/null &`. On 23 Nov 2026 a plain `nohup` render died when Gio's message interrupted the turn.
+- **Freeze the page before a long render.** Copy the page and every script it loads into its own folder (V4 rendered from `build/neon_v4r/`), so edits to shared files for the next video can't change frames halfway through this one.
+- **The container can reboot** (it did at about 00:26 and again at about 01:10 on 23 Nov 2026, killing the V4 render twice). After any gap, check `uptime`, the chunk files' times and `ps aux | grep render_neon`. If nothing is running, delete only the stale `chunk_XXX.tmp.mp4` files, by name, and relaunch `run_master.sh`.
+- **Keep the session working while a render runs.** Background processes are stopped a few minutes after a reply ends, so finish other work (the next video's code, research, the skill) in the same turn and check on the render between steps.
 
 **Upload master (1440p).** At this size, YouTube serves the better VP9 encode.
 
-- `SCALE=1.3333` (2560×1440), JPEG quality 1.0.
-- **CRF 10**, preset medium, `-profile:v high -bf 2 -g 15 -flags +cgop`.
-- Colour conversion: `scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709`, with the output tagged bt709.
-- AAC 384 kbps at 48 kHz, `-movflags +faststart`.
-- It renders at about 4.2–4.9 fps per worker when nothing else runs. On video 4 (22 Nov 2026) it fell to 3.2 fps while the audio synth ran beside it, so build the audio before or after the render, never during it. A 20-minute video took about 80 minutes on 2 workers.
-- Bitrate depends on how busy the scenes are: video 1 averaged about 13 Mbps (31 min ≈ 2.5 GB, split in two for GitHub). Video 4 averaged 9.2 Mbps (19:54 = 1.38 GB, one file).
-- **Disk.** Free space must be at least 3× the master's size: the chunks, the joined video and the muxed file. Git LFS keeps another copy on commit. Check `df` first. Old audio intermediates (`music*.npy`, `mix*.wav`, 0.4–0.7 GB each) and finished chunk folders are safe to delete once their video is final.
-- **The 1080p copy comes from the master,** not from a second render: `finalize_master_sim.sh` scales it to 1920×1080 (lanczos, CRF 19 veryfast) in about 11 minutes. Video 4's came out at 103 MB.
-- **Fixing a scene after the render:** change it, delete only the chunk files that the scene's time range touches, and render those indexes again. Then re-run the finalize script.
+- `LR_SCALE=1.3333` (2560×1440), `LR_Q=1.0`, **`LR_CRF=10`**, `LR_PRESET=medium`, `-profile:v high -bf 2 -g 15 -flags +cgop`, converted to bt709 with `scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709`.
+- **Speed.** About 4.0–4.6 fps per worker with nothing else running, so 2 workers manage about 8–9 fps. A 20-minute video takes about 70–80 minutes, a 31-minute one about 2 hours. Speed drops to about 3.4 fps per worker while contact sheets, alignment or the audio synth run beside it. Keep heavy work for between renders.
+- **Size.** Neon frames are busier than Cosmic ones, so masters are bigger: video 4's 20 chunks came to about 2.3 GB.
 
-**Gio's rule:** never compress the master to make it smaller. If it is too big to send in the chat, it goes to GitHub (section 9, "Where big files go").
+**`kit/neon/finalize2.sh CHUNKDIR AUDIO OUTBASE`** (disk-lean, one pass):
+
+1. Concatenates the chunks (`-c copy`) and muxes the final `-14 LUFS` WAV as AAC 384k at 48 kHz, with a 1.5 s audio fade-out, `+faststart` and bt709 tags, straight into `OUTBASE_MASTER_1440p.mp4`.
+2. Checks that the master's duration matches the chunks within 0.2 s, and prints its resolution and codec.
+3. Makes the 1080p copy from the master (lanczos, CRF 18 veryfast, AAC 192k).
+4. Prints and saves the master's sha256.
+5. If the master is over 2 GB (GitHub's limit), splits it into ~1.9 GB `.partNofM` pieces, checks that the joined parts hash the same, and removes the joined file.
+
+Delete a video's chunks (by name, after asking Gio once per session) only after its master checks out.
+
+**Disk.** The work disk has a quota of about 43 GB, even though `df` shows a much bigger device; look at the "Avail" column. A master needs about 3× its size free while it's built (chunks, master, parts), plus one more copy for Git LFS on commit. On 23 Nov 2026 it ran down to 2.6 GB. Deleting anything that isn't obviously temporary is blocked by the safety check until Gio approves, so list exactly what you want to delete (already-pushed copies, finished chunks, `music*.npy`, `mix*.wav`) and ask him once.
+
+**Gio's rule:** never compress the master to make it smaller. If it's too big for the chat, it goes to GitHub as parts (section 9).
 
 ---
 
 ## 8. QA before every delivery
 
-1. **Look at frames.** Render full-size frames at the busiest moments of each chapter and look at them before any full render. Check every card.
-2. **Text.** Is all text inside the safe area? Is there no narration sentence on screen?
-3. **Card lines.** Is every card line unique?
-4. **Motion.** Is anything teleporting, flickering or snapping? Pay most attention to moves between tracks or branches. Do glyphs look centred?
-5. **Variety.** Do consecutive scenes use different devices? Is any scene static for more than about 2 s?
-6. **Cues.** Is the `MISS` cue set empty?
-7. **Audio.** Does the duration match the narration? Is the voice about 13 dB over the bed? Is the mix at −14 LUFS? Are the bells inaudible unless you listen for them?
-8. **Files.** ffprobe the output: frame count, duration, colour tags.
-9. **Empty and text-only openings.** Run `empty_check_*.py`, then a text-hidden pass that no-ops `label`, `gold` and `serif` before measuring the first 6 s of each scene (`notext_check_sim.py`). On video 4 five scenes opened on just a year or a name for up to 6 s; the fix is to draw the scene's main object from about 0.3 s.
-10. **Sync.** Cross-correlate each chapter's voice take with the final mix at the timeline's position. Video 4 measured 0 ms off in all 15 chapters.
-11. **Names.** Check the aligned length of every IPA'd name. 0.3–1.2 s is normal; several seconds means the voice spelled the IPA out.
+1. **Cues.** `python3 kit/neon/negk.py PAGE` must print `NEGK []` and `MISSN []`.
+2. **Contact sheets for every chapter.** `PAGE=v1x.html TAG=v1c python3 kit/neon/sheet_neon.py T0 T1 .55` renders every shot in a time range at a point partway through it (0.55 = 55%), 16 to a sheet, labelled with shot number, time and length. Look at every sheet. Fix overlaps, clipped figures, labels sitting on art, sparse or empty shots, two shots in a row that look alike, and anything that reads as a template. Run the sheet again at another fraction (0.3, 0.8) for shots whose action is late.
+3. **Full-size stills** of anything you fixed: `python3 kit/neon/still.py PAGE OUT.jpg t1 t2 …` (the output name must end in `.jpg`).
+4. **Variety lint.** `python3 kit/neon/lint_neon.py PAGE` renders each shot once and prints errors, the most-used devices, consecutive shots with identical device sets (must be 0), and shots drawn only from primitives. Every video so far passed with 0 errors and 0 repeats (V3: 224 shots; V2: 281).
+5. **Cards and title.** Check every chapter card: unique card line, title fits (titles over 22 characters drop from 118 to 92 px), nothing overlaps the card device.
+6. **Text.** Inside x 260–1660, y 180–900. No narration sentence on screen. Every label is a word the narrator says, and every fact on screen is checked against the script's sources.
+7. **Audio.** The duration matches the narration. The voice sits about 13 dB over the bed while he speaks. The mix is at −14 LUFS. The bells are inaudible unless you listen for them.
+8. **Files.** ffprobe the master: 2560×1440, 30 fps, duration, bt709 tags. The sha256 of the joined parts matches the one printed by `finalize2.sh`.
+9. **Sync.** Cross-correlate each chapter's voice take with the final mix at its timeline position (video 4 measured 0 ms off in all 15 chapters).
+10. **Names.** Check the aligned length of every IPA'd name. 0.3–1.2 s is normal; several seconds means the voice spelled out the IPA.
 
 ---
 
@@ -381,7 +380,7 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 
 - **The MP4**, sent with SendUserFile. Name it after the title, for example `Every_Version_of_You_Already_Exists_No_Seriously.mp4`.
 - **The 1440p upload master**, if asked: uncompressed per the rule above.
-- **Every finished video goes on GitHub with a direct download URL** (Gio's standing rule): the 1440p master and the 1080p copy go in `video<N>/` on the `reality-bending-masters` branch, even when the file is small enough for the chat. Give him the direct link, `https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/video<N>/<file>`, and also send the 1080p copy in the chat.
+- **Every finished video goes on GitHub with a direct download URL** (Gio's standing rule): the 1440p master and the 1080p copy go in `video<N>/` on the `reality-bending-masters` branch, even when the file is small enough for the chat. Neon 2 files are named `<Title>_NEON_MASTER_1440p.mp4` (or `.mp4.part1of2` …) and `<Title>_NEON_1080p.mp4`, and replace the Cosmic files in that folder. The repo is private, so the links work only while Gio is signed in to GitHub; GitHub Releases are blocked (403) from this environment. Give him the direct link, `https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/video<N>/<file>`, and also send the 1080p copy in the chat.
 - **Where big files go.** A chat attachment is capped at 500 MB. Anything bigger goes to the GitHub repo, branch `reality-bending-masters` (Git LFS).
   - GitHub refuses a single file over 2 GB. A bigger master is stored as two byte-exact halves made with `split`.
   - Give Gio the join line with the folder step included, because he runs it on a Mac: `cd ~/Desktop/<folder>` and then `cat *part1of2* *part2of2* > Name.mp4`. Tell him the exact byte size to expect.
@@ -409,13 +408,16 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 - When adding length, add whole new chapters (video 1 went from about 20 to 31:40 that way).
 - Thumbnails: he pointed at the Aperture channel and asked for that approach, and he wants 10 options per video to choose from. He said the first 30 "look so good" (section 11 lists them).
 - He wants the whole method portable. Keep the kit and this skill current after every video.
+- 22 Nov 2026: Cosmic Geometry's style was "ehh". From ten test styles he chose neon (#1) for all four videos.
+- 22 Nov 2026: "pure MORE effort like WAY more effort in the animations… it can't just be repetitiveness or mass templates". That set the Neon 2 effort bar in section 5.
+- 23 Nov 2026: he wants the skill and the kits to describe Neon 2 only, because he is moving the skill elsewhere.
 - Channel branding: he named the channel "The Transurfer" and asked for 15 profile pictures to choose from (section 12). He locked profile picture #1 (Wave Rider) and banner #2 (Name On A Wave), and has a channel description (section 14).
 
 ---
 
 ## 11. Thumbnails
 
-Gio picks a winner from **10 thumbnails per video**. The style is based on the Aperture channel's approach. Take the approach only: never copy one of their thumbnails, their logo or a face. Thumbnails are deliberately louder than the videos themselves.
+Gio picks a winner from **10 thumbnails per video**. The thumbnail grammar (black ground, heavy glow lines, gold for "you") already matches Neon 2, so it is unchanged. The style is based on the Aperture channel's approach. Take the approach only: never copy one of their thumbnails, their logo or a face. Thumbnails are deliberately louder than the videos themselves.
 
 **The grammar.**
 
@@ -575,7 +577,7 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 | 7 | Wave T | a gold disc with a black T whose top bar is a wave |
 | 8 | Lane Jump | parallel blue lines, one gold line switching up to a higher lane |
 | 9 | Six Around One | six blue spheres around one gold sphere |
-| 10 | The Seal | the seven-ring emblem from the chapter cards, drawn heavy, inside a ticked ring |
+| 10 | The Seal | the seven-ring emblem from the old Cosmic chapter cards, drawn heavy, inside a ticked ring |
 | 11 | The Ring | a black disc with a rim of gold light and one bright flare |
 | 12 | The Tunnel | concentric violet and blue rings around a gold light |
 | 13 | The Pendulum | a magenta pendulum sphere with two faded earlier positions |
@@ -637,7 +639,7 @@ The "1235×338" safe area quoted everywhere is the same rectangle measured on th
 | 6 | The Ring | Where reality bends. | a black disc with a rim of gold light and a streak of light through it |
 | 7 | Many, Then One | Many possibilities. One reality. | a tangle of coloured waves on the left settling into one gold line on the right |
 | 8 | The Fork | Every path already exists. Allegedly. | the line under the name forks four times into sixteen paths; one stays gold |
-| 9 | The Title Card | (no, seriously) | the look of the videos: deep space, a thin gold grid bending under a node, the name in Cinzel |
+| 9 | The Title Card | (no, seriously) | the old Cosmic video look: deep space, a thin gold grid bending under a node, the name in Cinzel |
 | 10 | The Mirror | none | the name reflected in cyan below a horizon line, a gold figure and its reflection |
 
 ---
