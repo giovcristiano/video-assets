@@ -1,6 +1,6 @@
 ---
-name: the-transurfer-yt-channel-skill
-description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Neon 2 animation, music, render, thumbnails, profile picture, banner, uploads.
+name: "the-transurfer-yt-channel-skill"
+description: "Use for anything on Gio's reality-bending / quantum YouTube channel \"The Transurfer\": ideas, scripts, Declan Sage voiceover, Neon 2 animation, music, render, thumbnails, profile picture, banner, uploads."
 ---
 
 # The reality-bending channel: how every video is made
@@ -101,7 +101,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
   - a **2–3 word title** ("The Cat", "The Branches", "Can We Test It?");
   - a **card line**: a 3–7 word lowercase hook ("the question physics dodged").
 - Chapters run about 250–420 words each.
-- **One paragraph is one animated scene.**
+- **One paragraph is one timeline scene**, which the animation splits into 2–4 shots.
   - Each paragraph is 2–6 sentences, roughly 25–70 words.
   - Never write a paragraph longer than about 80 words, because the scene would sit too long.
 
@@ -117,7 +117,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 **Facts.**
 
 - Search the web for every claim and keep a Sources list. Never invent a quote.
-- **Gio's rule: every fact and quote must be "1000% accurate".** Before generating the voice, re-check each line that presents itself as someone's words ("as he put it", "he said", a quoted phrase, an on-screen quote) against the source's exact text. Either match it word for word or drop the attribution and paraphrase plainly. Video 4 missed one: "literally astronomical, as he put it" stands for Vazza's "(literally) astronomically large". That's close, but it isn't his wording.
+- **Gio's rule: every fact and quote must be "1000% accurate".** Before generating the voice, re-check each line that presents itself as someone's words ("as he put it", "he said", a quoted phrase, an on-screen quote) against the source's exact text. Either match it word for word or drop the attribution and paraphrase plainly. Video 4 missed one: "literally astronomical, as he put it" stands for Vazza's "(literally) astronomically large". That's close, but it isn't his wording. For a quote in another language, translate it directly from the original (video 5 translated Einstein's 1955 Besso letter from the German).
 - If a famous line is a misquote, say so in the script. That has worked well ("That exact line doesn't appear in Google's post.").
 - Paraphrase sources. Never paste their sentences in.
 - Cut anything that dates the video (see Non-negotiables).
@@ -132,6 +132,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 - ETH `/ˌiː tiː ˈeɪtʃ/`
 - Mariotte `/ˌmæriˈɒt/`
 - Bonnet `/bɒˈneɪ/`
+- Gödel `/ˈɡɜːrdəl/`, Besso `/ˈbɛsoʊ/`, Minkowski `/mɪŋˈkɒfski/`, Connes `/kɒn/`, Wootters `/ˈwʊtərz/`, Sejnowski `/seɪˈnaʊski/`, JILA `/ˈdʒaɪlə/` (video 5)
 
 **Deliver the script as a Doc artifact** with these sections, and paste its URL:
 
@@ -140,7 +141,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 - **Script:** the cold open, then `### I. Title` headings, each followed by an italic `Card: …` line and its paragraphs.
 - **Sources:** one bullet per claim group, each with a link.
 
-Gio reads and approves the doc before any narration is generated. When he asks for more length, add whole chapters. Don't pad the existing ones.
+Gio reads and approves the doc before any narration is generated, unless he has said to go ahead without him (videos 4 and 5). When he asks for more length, add whole chapters. Don't pad the existing ones.
 
 Keep a machine copy of the script too, for example a `*_script.py` that writes JSON shaped like `{chapters:[{id,title,card,paras:[…]}]}` and one `p_<id>.txt` per chapter, which is the exact TTS text with the IPA.
 
@@ -179,7 +180,6 @@ Keep a machine copy of the script too, for example a `*_script.py` that writes J
   - The **title card** follows 0.6 s after the cold open ends and lasts **4.4 s**.
   - Each chapter starts with a **card**: **3.6 s** (the first card is 3.2 s), placed 0.7 s after the previous chapter's last word. The narration starts 0.2 s after the card ends.
   - Each **scene starts 0.3 s before its paragraph's first word.**
-  - Transitions alternate zoom and drift. Each is a 0.7 s crossfade.
   - The video ends 2.4 s after the last word.
 - **Word cues.** Neon 2 scenes key every action to the narration through `seq` cue words (section 5, "The sequencer"). `MISSN` (cue words not found) and `NEGK` (cue words that resolve before their shot starts) must both be empty before rendering; `kit/neon/negk.py` prints them.
 
@@ -215,6 +215,8 @@ The code is in the kit at `kit/build/neon/` (see "Engine files" below). Copy it.
   - `call(c, [[TEXT, WT]], x, y, size, a)` draws white Inter Black caps; `[[TEXT, ...AC]]` draws gold `#FFC433` with a warm glow. Use it for titles and chapter cards.
   - `note(c, 'LABEL', x, y, {size, k, u})` types a small label letter by letter (`k`: `'s'` pale, `'g'` gold, `'r'` red, `'w'` white, `'c'` cyan, `'p'` pink). It can draw a leader line from a point. `lab(c, text, x, y, size, a, k)` is the static version.
   - Labels stay 1–3 words: a name, year, number or term the narration just said. Never a sentence. Never burned-in subtitles.
+- **Chapter card layout** (shared by every video; the device behind it changes per video): the card device and the gold Roman numeral (84 px) around y 430–440; the chapter title in white Inter Black caps at y 770 (118 px, or 92 px if the title is over 22 characters), fading in at 0.55 s; the card line typed on at y 862 (52 px) from 1.0 s; faint guide lines sweep out to both sides.
+- **Title card:** the video title in white and gold Inter Black (about 110 / 180 px) with "(NO, SERIOUSLY)" at 60 px under it, over that video's own title image (section 5 table).
 
 ### Characters: the rig
 
@@ -335,7 +337,7 @@ seq('c5_2', [
 - **Chunks.** `kit/neon/render_neon.py <chunk indexes>` renders 1,800 frames (60 s) per chunk into `LR_DIR/chunk_XXX.tmp.mp4`, renamed to `chunk_XXX.mp4` only when ffmpeg exits 0. It restarts the browser every 600 frames and allows 8 restarts. Settings come from the environment: `LR_PAGE` (page path relative to `build/neon/`), `LR_LAYOUT` (the video's `layout_*.json`, for the total length), `LR_DIR`, `LR_SCALE`, `LR_Q`, `LR_CRF`, `LR_PRESET`.
 - **`kit/neon/run_master.sh PAGE LAYOUT DIR N`** starts two workers (even chunks and odd chunks) with the 1440p master settings. It is resumable: finished chunks are skipped, so relaunching it after a crash just carries on. The chunk count is `ceil(total × 30 / 1800)`: video 3 (19:03) and video 4 (19:54) are 20 chunks; videos 1 and 2 (31:40, 31:30) are 32; video 5 (17:40) is 18.
 - **Launch it detached:** `setsid nohup ./run_master.sh … > /dev/null 2>&1 < /dev/null &`. On 23 Nov 2026 a plain `nohup` render died when Gio's message interrupted the turn.
-- **Freeze the page before a long render.** Copy the page and every script it loads into its own folder (V4 rendered from `build/neon_v4r/`), so edits to shared files for the next video can't change frames halfway through this one.
+- **Freeze the page before a long render.** Copy the page and every script it loads into its own folder (V4 rendered from `build/neon_v4r/`, V3 from `build/neon_v3r/`), so edits to shared files for the next video can't change frames halfway through this one.
 - **The container can reboot** (it did at about 00:26 and again at about 01:10 on 23 Nov 2026, killing the V4 render twice). After any gap, check `uptime`, the chunk files' times and `ps aux | grep render_neon`. If nothing is running, delete only the stale `chunk_XXX.tmp.mp4` files, by name, and relaunch `run_master.sh`.
 - **Keep the session working while a render runs.** Background processes are stopped a few minutes after a reply ends, so finish other work (the next video's code, research, the skill) in the same turn and check on the render between steps.
 
@@ -343,7 +345,7 @@ seq('c5_2', [
 
 - `LR_SCALE=1.3333` (2560×1440), `LR_Q=1.0`, **`LR_CRF=10`**, `LR_PRESET=medium`, `-profile:v high -bf 2 -g 15 -flags +cgop`, converted to bt709 with `scale=in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709`.
 - **Speed.** About 4.0–4.6 fps per worker with nothing else running, so 2 workers manage about 8–9 fps. A 20-minute video takes about 70–80 minutes, a 31-minute one about 2 hours. Speed drops to about 3.4 fps per worker while contact sheets, alignment or the audio synth run beside it. Keep heavy work for between renders.
-- **Size.** Neon frames are busier than Cosmic ones, so masters are bigger: video 4's 20 chunks came to 2.40 GB, so it went to GitHub in two parts.
+- **Size.** Neon frames are busier than Cosmic ones, so masters are bigger: video 4's master came to 2.40 GB (2,395,488,431 bytes), so it went to GitHub in two parts.
 - **Disk.** The workspace has about 43 GB. A finalize needs the chunks, the joined master and its split parts at once, so `finalize2.sh` now deletes the chunks (by the names in `files.txt`) as soon as the joined master's length checks out; set `KEEP_CHUNKS=1` to keep them. After a master is pushed, its copies in `.git/lfs/objects` can go too (Gio approved deleting local copies of anything already safe on GitHub). Never `rm` with a glob; name the files.
 - **Queue.** `kit/neon/queue.sh` renders and finalizes the remaining masters one after another (V3, V2, V1, then V5 once `build/neon_v5r/READY` exists). Anything left running is stopped a few minutes after a turn ends, so keep the turn alive (or relaunch the queue: every stage is resumable).
 
@@ -384,7 +386,7 @@ Delete a video's chunks (by name, after asking Gio once per session) only after 
 - **The 1440p upload master**, if asked: uncompressed per the rule above.
 - **Every finished video goes on GitHub with a direct download URL** (Gio's standing rule): the 1440p master and the 1080p copy go in `video<N>/` on the `reality-bending-masters` branch, even when the file is small enough for the chat. Neon 2 files are named `<Title>_NEON_MASTER_1440p.mp4` (or `.mp4.part1of2` …) and `<Title>_NEON_1080p.mp4`, and replace the Cosmic files in that folder. The repo is private, so the links work only while Gio is signed in to GitHub; GitHub Releases are blocked (403) from this environment. Give him the direct link, `https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/video<N>/<file>`, and also send the 1080p copy in the chat.
 - **Where big files go.** A chat attachment is capped at 500 MB. Anything bigger goes to the GitHub repo, branch `reality-bending-masters` (Git LFS).
-  - GitHub refuses a single file over 2 GB. A bigger master is stored as two byte-exact halves made with `split`.
+  - GitHub refuses a single file over 2 GB. A bigger master is stored as byte-exact parts made with `split`.
   - Give Gio the join line with the folder step included, because he runs it on a Mac: `cd ~/Desktop/<folder>` and then `cat *part1of2* *part2of2* > Name.mp4`. Tell him the exact byte size to expect.
   - A master under 2 GB goes up as one file. Prefer that when the length allows.
 - **Ten thumbnails** per video (section 11).
@@ -736,4 +738,3 @@ Cards follow that order. V4 links to V3 at 09:17 (add once V3 is live). V3 links
   - Altered content: No. YouTube asks for it only when something looks real and could be mistaken for it, such as a cloned real person's voice or realistic footage. Drawn animation and a stock AI voice don't meet that bar, and the description discloses the AI voice anyway.
   - Upload the .srt with timing; add an end screen and one card that links another video.
 - **Monetisation.** YouTube won't pay on mass-produced, template-looking AI videos, or on AI personas posing as experts. Keep every video's research, script and visuals distinct, and never present the narrator as a real person.
-
