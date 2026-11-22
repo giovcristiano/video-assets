@@ -23,6 +23,15 @@ Windows (Command Prompt, in that folder):
 
 The joined file's sha256 is 7939b88fa2dcb755014a7ec2e054ee528f4404abc727c63d360e01eae3b84f12.
 
+## Video 4: "You Might Be Living in a Simulation (No, Seriously)" (upload first)
+
+In `video4/`:
+
+- `You_Might_Be_Living_in_a_Simulation_No_Seriously_MASTER_1440p.mp4`: **the file to upload.** 2560x1440, 30 fps, 19:54, H.264 CRF 10, AAC 384k, -14.4 LUFS, 1,378,883,918 bytes (under GitHub's 2 GB limit, so it's one file with nothing to join). sha256 38c2f590363a059465dd83f1c43ac13501b0097ce035b4c0b4828aa23e8cdd3b.
+- `You_Might_Be_Living_in_a_Simulation_No_Seriously_1080p.mp4`: a 1080p copy made from the master, for watching (the same file went into the chat).
+- `You_Might_Be_Living_in_a_Simulation.srt`: 489 captions; upload it in Subtitles with timing.
+- `narration/s0.mp3` to `s14.mp3`: the 15 ElevenLabs takes (Declan Sage, cold open then chapters I to XIV). 16,262 credits; keep them.
+
 ## Video 3: "You're Hallucinating Reality Right Now (No, Seriously)"
 
 In `video3/`:
