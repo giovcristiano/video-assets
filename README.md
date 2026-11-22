@@ -12,8 +12,7 @@ Thumbnails: `Thumbnail_1_Panther.jpg` ... `Thumbnail_5_Iguana_WhichIsReal.jpg` (
 ```
 GTA 6 has more than 170 animal species. How close did Rockstar get to the real thing? 26 animals, side by side: GTA 6 on the left, real life on the right.
 
-0:00 Intro
-0:08 Pit Bull
+0:00 Pit Bull
 0:33 Florida Panther
 0:59 White-Tailed Deer
 1:32 American Alligator
