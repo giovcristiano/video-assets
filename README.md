@@ -10,6 +10,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 |
 | `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 |
 | `1080p/How-to-Use-Claude-Beginners-Guide_1080p.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 |
+| `1080p/How-to-Use-Google-Gemini-Beginners-Guide_1080p.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 |
 
 ## 1440p (upload these)
 
@@ -19,10 +20,16 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 | upscaled from the 1080p final (lanczos) |
 | `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 | upscaled from the 1080p final (lanczos) |
 | `How-to-Use-Claude-Beginners-Guide_1440p_upscaled.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 | upscaled from the 1080p final (lanczos) |
+| `How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | upscaled from the 1080p final (lanczos) |
 
-The `1080p/` folder holds the 1080p finals of the same four videos.
+The `1080p/` folder holds the 1080p finals of the same five videos.
 
 ## Changes
+
+- 23 Nov 2026, morning: new video, How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) (16:54, 30,424 frames). Covers the Gemini app after the Gemini 4 Hydrogen (12 Nov) and Neon (18 Nov) launches: getting it, every button, models and US prices, files and Canvas, Deep Research, images, apps and memory (including importing from ChatGPT or Claude), Tasks, Gemini Live and privacy settings. Dark Gemini look, clearly apart from the light Claude videos.
+  - Every fact was checked against Google's own help pages, blog and subscriptions page (US prices); prices, models, limits and the Tasks countries were checked again on the morning of recording.
+  - The Gemini window, phone, browser and everything in them are animated recreations modelled on the real gemini.google.com; Google's pages are real. Pictures inside the app were drawn for the video, not generated. Fonts are Google Sans Flex and Google Sans Code (open licence); logos (Gemini sparkle, Gmail, Calendar, Drive, Docs, Keep) come from Google's own servers.
+  - Checked: every frame scanned (no black frames, no one-frame flashes, no bad joins at the 55 piece boundaries); mix at -15 LUFS, true peak -0.9 dB; the upload was downloaded back and its hash compared.
 
 - 22 Nov 2026, evening: new video, How to Use Claude: The Complete Beginner's Guide (18:34, 33,439 frames). About the Claude app (web, desktop, phone), kept clearly apart from the Claude Code video: light Claude window throughout instead of terminals.
   - Every price, limit and plan fact was checked against claude.com/pricing and Claude's help pages on the day (pricing re-checked at 21:10, just before recording).

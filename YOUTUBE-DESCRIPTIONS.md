@@ -65,3 +65,49 @@ Independent channel. Not affiliated with, endorsed by or sponsored by Anthropic.
 ABOUT THE VISUALS
 The pricing page and help pages are real. The Claude window, phone, browser and every conversation, document, poster and tool in them are animated recreations made for this video, modelled on how Anthropic shows the app in its own pictures. They are not screen recordings of Claude. All names, prices, listings and examples inside them are made up.
 ```
+
+
+## How to Use Google Gemini: The Complete Beginner's Guide (23 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, disclaimer and visuals part.
+
+```
+SOURCES (all Google's own pages, checked 22 and 23 November 2026)
+1 billion monthly users: https://blog.google/innovation-and-ai/products/gemini-app/one-billion-monthly-users/
+Gemini 4 Hydrogen: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/
+Gemini 4 Neon: https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/
+More than 40 connected apps: https://blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/
+Plans and prices: https://gemini.google/subscriptions/
+Models and thinking levels: https://support.google.com/gemini/answer/18648722
+Limits and features by plan: https://support.google.com/gemini/answer/16275805
+Where the web app works: https://support.google.com/gemini/answer/13575153
+Use Gemini, temporary chats, files it makes: https://support.google.com/gemini/answer/13275745
+Mobile app: https://support.google.com/gemini/answer/14554984
+Mac app: https://support.google.com/gemini/answer/17011627
+Windows app: https://support.google.com/gemini/answer/18263854
+Chrome shortcut: https://support.google.com/gemini/answer/14886647
+Attach files: https://support.google.com/gemini/answer/14903178
+Sources: https://support.google.com/gemini/answer/14143489
+Share chats: https://support.google.com/gemini/answer/13743730
+Canvas: https://support.google.com/gemini/answer/16047321
+Deep Research: https://support.google.com/gemini/answer/15719111
+Images: https://support.google.com/gemini/answer/14286560
+Video: https://support.google.com/gemini/answer/16126339
+Connected Apps: https://support.google.com/gemini/answer/13695044
+Personal Intelligence: https://support.google.com/gemini/answer/16598406
+Memory and instructions: https://support.google.com/gemini/answer/16598625
+Memory summary: https://support.google.com/gemini/answer/18617127
+Import from other AI apps: https://support.google.com/gemini/answer/16868299
+Skills: https://support.google.com/gemini/answer/17094296
+Gems to skills: https://support.google.com/gemini/answer/18560919
+Tasks: https://support.google.com/gemini/answer/17094507
+Schedules for tasks: https://support.google.com/gemini/answer/17094710
+Gemini Live: https://support.google.com/gemini/answer/15274899
+History, auto-delete and training: https://support.google.com/gemini/answer/13278892
+
+DISCLAIMER
+Independent channel. Not affiliated with, endorsed by or sponsored by Google. Plans, prices, limits, models and features change often and depend on your country, age and account; check Google's pages above for the latest. Gemini can be wrong, so check anything that matters. Don't put passwords, card details or anything confidential into chats or tasks. Nothing here is professional advice.
+
+ABOUT THE VISUALS
+Google's blog posts, subscriptions page and help pages are real. The Gemini windows, phones, browsers and every chat, task, document and picture in them are animated recreations made for this video, modelled on the real gemini.google.com. They are not screen recordings of Gemini, and the pictures were drawn for this video, not generated. All names, prices, listings and examples inside them are made up.
+```
