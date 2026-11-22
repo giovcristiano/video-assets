@@ -184,13 +184,14 @@ ul.plain li { margin: 3px 0; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
 const KIT = /*KIT_JSON*/null;
-const ORDER = ['nvidia', 'anthropic', 'spacex'];
+const ORDER = ['nvidia', 'anthropic', 'spacex', 'rockstar'];
 const SCHED = {
   nvidia: { no: 1, ny: 'Sun 22 Nov, 10:00 New York', mel: 'Mon 23 Nov, 2:00 am Melbourne', why: 'Huang resigned on 12 Nov and people are still searching it. The film ends on that week, and its dated lines (as of 17 Nov) are freshest now.' },
   anthropic: { no: 2, ny: 'Wed 25 Nov, 10:00 New York', mel: 'Thu 26 Nov, 2:00 am Melbourne', why: 'The IPO priced on 18 Nov and listed on 19 Nov. Still news, and the film is the approved reference.' },
-  spacex: { no: 3, ny: 'Sat 28 Nov, 10:00 New York', mel: 'Sun 29 Nov, 2:00 am Melbourne', why: 'The least time-sensitive of the three. By then it can link to both other films with cards.' }
+  spacex: { no: 3, ny: 'Sat 28 Nov, 10:00 New York', mel: 'Sun 29 Nov, 2:00 am Melbourne', why: 'The least time-sensitive of the three. By then it can link to both other films with cards.' },
+  rockstar: { no: 4, ny: 'Tue 24 Nov, 10:00 New York', mel: 'Wed 25 Nov, 2:00 am Melbourne', why: 'GTA VI came out on 19 Nov and people are searching for it this week, so this one loses the most by waiting. My pick: slot it in here, between Nvidia and Anthropic, or even first.' }
 };
-const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
+const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
 
 /* ---------- small helpers ---------- */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -271,7 +272,7 @@ function filmView(k) {
      <p><a class="btn gold" href="${esc(f.url)}" target="_blank" rel="noopener">Master: ${esc(f.file)}</a> <span class="count">sign in to GitHub first (private repo)</span></p>`);
   h += S('title', 'Title', 'Details → Title (max 100). Start with A; B and C go into the title test after publishing.',
     `<div class="titles">${titles}</div><div class="spares">Spares: ${spares}</div>`);
-  h += S('desc', 'Description', 'Details → Description. Paste this BEFORE the copyright check finishes: it carries the music credit Scott Buckley\'s system looks for.',
+  h += S('desc', 'Description', f.music.original ? 'Details → Description.' : 'Details → Description. Paste this BEFORE the copyright check finishes: it carries the music credit Scott Buckley\'s system looks for.',
     field('Description', f.description, 5000));
   h += S('thumb', 'Thumbnail', 'Details → Thumbnail → Test & compare (up to 3)',
     `<div class="note warn"><p><b>Not picked yet.</b> We pick these together. Below are all ${thumbs.length} made for this film; everything is on the Thumbnails tab.</p></div>
@@ -292,12 +293,17 @@ function filmView(k) {
      <li>Place them in the lower third. The outro text sits in the upper middle of the frame, and the lower third is empty.</li></ul>`);
   h += S('cards', 'Cards', 'Video elements → Cards. Add them once the film they point to is public.',
     `<div class="scroll"><table class="tbl"><thead><tr><th>At</th><th>Card to</th><th>Why there</th></tr></thead><tbody>${cards}</tbody></table></div>`);
+  h += f.music.original ? S('checks', 'Checks: music claims', 'Checks step, and later Content → the video → Copyright',
+    `<p>All the music in this film was made for it with ElevenLabs Music on your account: no library tracks, so there is nothing for Content ID to match and no claim is expected. There are no film or TV clips either.</p>` +
+    field('Only if a claim appears anyway: dispute text', 'The music in this video is original, made for this video with ElevenLabs Music on our own account. It contains no third-party recordings.', 0, { short: true })) : '';
+  if (!f.music.original) {
   h += S('checks', 'Checks: music claims', 'Checks step, and later Content → the video → Copyright',
     `<p>The music is free to use <b>with credit</b> (CC BY 4.0), not copyright-free. Scott Buckley's "Smart Content ID" claims any video whose description doesn't credit him. With the description above pasted, new uploads shouldn't be claimed.</p>
      <p><b>If a claim is already there:</b> 1) make sure the description is saved; 2) send his release form (one per video): <a href="https://claims-form.glide.page/dl/scottbuckley" target="_blank" rel="noopener">claims-form.glide.page/dl/scottbuckley</a>, and he says it comes off within 1 business day; 3) if the claimant is <b>Sentric Music Publishing</b>, pick Sentric in the form and also dispute it in Studio (reason: licence). Still there after 2 business days: <a href="https://www.scottbuckley.com.au/about/contact/" target="_blank" rel="noopener">contact him</a>.</p>` +
     field('Dispute text (Scott Buckley tracks)', dispute, 0, { short: true }) +
     (mac ? `<p style="margin-top:12px"><b>Kevin MacLeod tracks (${mac} in this film):</b> pre-registered in Content ID. Credit first (it's in the description), then dispute. He says claims are usually released within 72 hours. Many videos at once: his bulk form on <a href="https://incompetech.com/music/royalty-free/youtube-contentid.html" target="_blank" rel="noopener">incompetech's Content ID page</a>.</p>` + field('Dispute text (Kevin MacLeod tracks)', disputeKm, 0, { short: true }) : '') +
     `<p style="margin-top:10px" class="where">Only dispute with the credit in place: YouTube warns that a dispute without a valid reason can lead to a removal request and a strike.</p>`);
+  }
   h += S('vis', 'Visibility', 'Visibility → Schedule',
     `<p><b>${esc(s.ny)}</b> <span class="count">(${esc(s.mel)})</span></p><p class="where">${esc(s.why)}</p>`);
   h += S('after', 'After it goes live', 'Watch page and Studio, the same day',
@@ -313,10 +319,10 @@ function filmView(k) {
 function thumbsView() {
   const st = window.__th || (window.__th = { film: 'all', set: 'all', sel: new Set() });
   const list = KIT.thumbs.filter(t => (st.film === 'all' || t.film === st.film) && (st.set === 'all' || String(t.set) === st.set));
-  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
+  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
   const segS = [['all', 'Both sets'], ['1', 'Set 1 · dark'], ['2', 'Set 2 · bright']].map(([v, l]) => `<button data-set="${v}" aria-pressed="${st.set === v}">${l}</button>`).join('');
-  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 per film. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs. Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
-  <div class="note warn"><p>Before any of these goes live, I re-check the numbers printed on it against the film's sources (for example $1.75T, 530 landings, 12×, $965B) and fix any that drifted. These are 1280×720. YouTube now recommends 3840×2160, so I'll export the final picks at that size.</p></div>
+  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 each for Nvidia, Anthropic and SpaceX and 10 for Rockstar. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs (Rockstar's are all in that style). Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
+  <div class="note warn"><p>Before any of these goes live, I re-check the numbers printed on it against the film's sources (for example $1.75T, 530 landings, 12×, $965B) and fix any that drifted. Rockstar's are already checked: £1 (1999, plus the debt Take-Two took on), $3.79B (Take-Two's day-one estimate), $1B in 3 days (GTA V), 90M views in 24 hours (Guinness), room M15 (from the trial). These are 1280×720. YouTube now recommends 3840×2160, so I'll export the final picks at that size.</p></div>
   <div class="toolbar"><div class="seg" role="group" aria-label="Film">${segF}</div><div class="seg" role="group" aria-label="Set">${segS}</div>
   <span class="count" id="selcount">${st.sel.size} selected</span>
   <button class="btn" id="selall">Select shown</button><button class="btn" id="selnone">Clear</button>
@@ -357,14 +363,16 @@ function planView() {
     ['bad', 'music', 'Clear the music claims on the drafts', 'The drafts went up with no description, so Scott Buckley\'s system claimed every track. Paste each film\'s description, then send his release form. Each film tab has the steps under "Checks".'],
     ['bad', 'bell', 'Anthropic, chapter 9: the Nasdaq opening-bell photo', 'You supplied it. It looks like an Associated Press photo (Seth Wenig). Without a licence, it is the likeliest thing in all three films to get a copyright claim. Options: keep it and accept the risk, or I swap it for the CC BY Nasdaq MarketSite photo and re-render only the chunks of chapter 9 it sits in (about 30 to 40 minutes), before Anthropic goes up on the 25th.'],
     ['warn', 'faces', 'Photos you supplied: add their real credits if you know them', 'Nvidia: Lori Huang (2), Curtis Priem, Chris Malachowsky, Shoichiro Irimajiri, Lisa Su, Morris Chang. SpaceX: Elon Musk 2014 (2 crops), Gwynne Shotwell (2; one file name looks like a stock-agency file), Hans Koenigsmann. Anthropic: Daniela Amodei. The descriptions say "supplied by the channel". Swap in the photographer or agency if you know it. Agency and stock photos can be claimed.'],
-    ['warn', 'facts', 'Re-check the dated lines on each upload day', 'Nvidia, chapter 11, as of 17 Nov: the board won\'t reinstate Huang, a search firm is retained, the SEC is looking. Anthropic, chapter 9: the IPO numbers before the underwriters\' option. SpaceX, chapter 10: the SpaceX-Tesla talks line (Oct 2026), and the cold open (the 14 Nov catch). Tell me what changed and I\'ll check it and fix only that line.'],
+    ['warn', 'facts', 'Re-check the dated lines on each upload day', 'Nvidia, chapter 11, as of 17 Nov: the board won\'t reinstate Huang, a search firm is retained, the SEC is looking. Anthropic, chapter 9: the IPO numbers before the underwriters\' option. SpaceX, chapter 10: the SpaceX-Tesla talks line (Oct 2026), and the cold open (the 14 Nov catch). Rockstar, chapter 11: the launch numbers are Take-Two\'s of 20 Nov. Tell me what changed and I\'ll check it and fix only that line.'],
     ['warn', 'ears', 'Listen for names', 'I can\'t hear, and nobody has listened through all three for pronunciation yet. The names to listen for are listed in each film\'s last step. Send timestamps and I\'ll re-voice only those lines (Vincent, one take each).'],
-    ['ok', 'voice', 'One narrator on all three films', 'Michael C. Vincent (ElevenLabs, eleven_v4) on every line of every film. The old placeholder-voice Anthropic file (Anthropic_full_1080p.mp4) must never be uploaded. The kit links only the Vincent master.'],
+    ['warn', 'rs-cut', 'Rockstar, chapter 2: listen at 2:57', 'Re-checking every quote against the sources showed two narration lines were wrong as recorded: the "designed all the outcry" quote is Mike Dailly\'s, not Keith Hamilton\'s, and Lord Avebury\'s line had his joke backwards. Fixed in the edit: the wrong name is cut out of the take (the card names Dailly) and the Avebury line is dropped (his real words are on screen). Listen at 2:57 that the cut sounds natural.'],
+    ['warn', 'rs-ap', 'Rockstar, chapter 5 (12:07): the Jack Thompson photo', 'You supplied it and it carries an Associated Press credit (Jason Getz). Content ID does not match still photos, but AP can file a manual claim. Keep it, or I swap in his name alone and re-render that one chunk.'],
+    ['ok', 'voice', 'One narrator on all four films', 'Michael C. Vincent (ElevenLabs, eleven_v4) on every line of every film, Rockstar included. The old placeholder-voice Anthropic file (Anthropic_full_1080p.mp4) must never be uploaded. The kit links only the Vincent master.'],
     ['ok', 'verify', 'Account verification', 'Already done: YouTube only lets verified accounts upload videos over 15 minutes, and your drafts went up. Verified accounts can also upload custom thumbnails.']
   ];
   const cards = ORDER.map(k => { const s = SCHED[k], f = KIT.films[k]; return `<div class="card"><div class="no">UPLOAD ${s.no}</div><div class="film">${f.name}</div><div class="when">${esc(s.ny)}<span>${esc(s.mel)}</span></div><p class="where" style="margin-top:8px">${esc(s.why)}</p><p style="margin:8px 0 0"><a href="#${k}">Open the ${f.name} steps →</a></p></div>`; }).join('');
-  return `<h1>Launch plan</h1><p class="lede">Three films, one narrator, one look. Everything below is ready apart from the thumbnails, which we pick together. Schedule all three in Studio so they go out at the same hour for the US audience.</p>
-  <div class="chips"><span class="chip ok"><b>3</b> films finished</span><span class="chip ok">Vincent on all 3</span><span class="chip ok">Titles, descriptions, tags, captions ready</span><span class="chip warn">Music claims on the drafts: fixable</span><span class="chip warn"><b>60</b> thumbnails, none picked</span></div>
+  return `<h1>Launch plan</h1><p class="lede">Four films, one narrator, one look. Everything below is ready apart from the thumbnails, which we pick together. Schedule them in Studio so they go out at the same hour for the US audience.</p>
+  <div class="chips"><span class="chip ok"><b>4</b> films finished</span><span class="chip ok">Vincent on all 4</span><span class="chip ok">Titles, descriptions, tags, captions ready</span><span class="chip warn">Music claims on the drafts: fixable</span><span class="chip warn"><b>60</b> thumbnails, none picked</span></div>
   <h2>Order and schedule</h2><div class="order">${cards}</div>
   <p class="where" style="margin-top:10px">One every three days gives each film its own first 48 hours, and new visitors find a backlog to binge by the end of the week. My recommendation; change the dates if you like. 10:00 New York is 2:00 am Melbourne, so use Schedule.</p>
   <h2>Before the first one goes out</h2>
@@ -372,7 +380,7 @@ function planView() {
   <h2>Once, for the channel</h2>
   <ul class="plain"><li>Channel page: descriptions, keywords, watermark, upload defaults. See the <a href="#channel">Channel page</a> tab.</li><li>Create the playlist "Company Documentaries" with the first upload, and add each film as it goes live.</li></ul>
   <h2>After each upload</h2>
-  <ul class="plain"><li>Pin the comment. For Nvidia and SpaceX, reply under it with the sources.</li><li>End screen on the outro. Cards once the films they point to are public.</li><li>Test & compare with three thumbnails once we've picked them. Title test with B and C.</li><li>Upload the captions file.</li></ul>
+  <ul class="plain"><li>Pin the comment. For Nvidia, SpaceX and Rockstar, reply under it with the sources.</li><li>End screen on the outro. Cards once the films they point to are public.</li><li>Test & compare with three thumbnails once we've picked them. Title test with B and C.</li><li>Upload the captions file.</li></ul>
   <div class="foot">Built ${esc(KIT.built)}. Films: GitHub, private repo, branch hd-master. Source of this kit: channel/upload-kit in the same repo.</div>`;
 }
 

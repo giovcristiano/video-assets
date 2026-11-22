@@ -192,6 +192,67 @@ FILMS['anthropic']['sources'] = (
     'Anthropic, Project Glasswing https://www.anthropic.com/glasswing and statement of 12 Jun 2026 https://www.anthropic.com/news/fable-mythos-access\n'
     'Background: Wikipedia, "Anthropic" and "Dario Amodei".')
 
+
+# ---- Rockstar (parts 1-12: cold open + chapter 1, chapters 2-11, the outro)
+import re as _re
+rs_parts, rs_len = parts('/home/claude/rockstar/rm/src/rs_p%d.json', range(1, 13))
+rs_card1 = [x for x in rs_parts[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
+_rsf = open('/home/claude/rockstar/script/facts.md').read(); rs_src = []
+for _m in _re.finditer(r'^- \*\*(S\d+b?)\*\* (.+)$', _rsf, _re.M):
+    _u = _re.search(r'https?://\S+', _m.group(2))
+    if not _u or _m.group(1).endswith('b'): continue
+    _t = _re.split(r':\s|;\s', _m.group(2)[:_u.start()].strip().rstrip('.:;,'))[0] if not _re.search(r'"[^"]+"', _m.group(2)[:_u.start()]) else _m.group(2)[:_u.start()].strip().rstrip('.:;,')
+    _t = _re.sub(r'\s+', ' ', _t)
+    _t = _re.sub(r':\s.*$', '', _t) if len(_t) > 150 else _t
+    _t = _re.sub(r'\s*\((?:with|quoted|before|EA)[^)]*\)', '', _re.sub(r',?:?\s*"[^"]*"', '', _t)).strip().rstrip(',:;')   # outlet and date; the link carries the rest (a YouTube comment holds 10,000 characters)
+    rs_src.append(f'{_t} {_u.group(0).rstrip(".,);}")}')
+FILMS['rockstar'] = dict(
+    name='Rockstar', co='Rockstar Games, Take-Two Interactive', file='Rockstar_full_1080p.mp4', bytes=os.path.getsize('/home/claude/rockstar/Rockstar_full_1080p.mp4') if os.path.exists('/home/claude/rockstar/Rockstar_full_1080p.mp4') else 0, length=rs_len,
+    timelines=rs_parts, cold='$3.79 billion in a day',
+    chapters=['1. Dundee', '2. Outrage', '3. New York', '4. Liberty City', '5. Hot Coffee', '6. The Takeover', '7. A Billion Dollars',
+              '8. 100-Hour Weeks', '9. Room M15', '10. Slipping', '11. Day One'], ch1_card=rs_card1,
+    titles=[('A', 'How GTA Went From a £1 Studio to $3.79 Billion in One Day',
+             'Take-Two bought DMA Design, the studio that made Grand Theft Auto, for £1 plus about $12.3M of its debt in Sept 1999 (its 10-K); GTA VI\'s day-one retail sales were $3.79B (Take-Two\'s estimate, 20 Nov 2026).'),
+            ('B', 'They Hired a Publicist to Make People Angry. It Made GTA Famous.',
+             'BMG hired Max Clifford for the 1997 launch; "He designed all the outcry" (Mike Dailly, DMA programmer, in Grand Thieves & Tomb Raiders).'),
+            ('C', 'The Teenager Who Leaked GTA 6 From a Hotel Room',
+             'Room M15 of a Travelodge in Bicester, September 2022, while on bail (Bloomberg, from the trial). He was found unfit to stand trial; a jury found that he did it. He is not named in the film.')],
+    spares=['The Story of Rockstar Games', 'Rockstar Games: From Dundee to GTA VI'],
+    hook=('On 19 November 2026, Grand Theft Auto VI went on sale. By the end of the day, Take-Two estimates, it had sold $3.79 billion worth, '
+          'which it calls a record for entertainment across any medium. Twenty-seven years earlier, Take-Two had bought the studio that made '
+          'Grand Theft Auto for one pound, plus its debts.\n\n'
+          'This is the story of Rockstar Games: a studio in Scotland that went from lemmings to stealing cars, a publicist who designed the outcry, '
+          'two brothers from London, hidden scenes on a disc, a shareholder revolt and a hostile bid, 100-hour weeks, a leak from a hotel room, '
+          'and a launch Take-Two calls the biggest in entertainment history.'),
+    music=('original', []), macleod=[],
+    disc='',
+    hashtags='#RockstarGames #GTA6 #BusinessDocumentary',
+    tags=['rockstar games', 'rockstar games documentary', 'gta 6', 'gta vi', 'grand theft auto', 'grand theft auto 6', 'gta history',
+          'sam houser', 'dan houser', 'take-two', 'gta 6 leak', 'hot coffee', 'gta san andreas', 'gta 5', 'red dead redemption 2',
+          'dma design', 'business documentary', 'company documentary', 'gaming documentary', 'tycoon media'],
+    pinned='GTA V came out in 2013. GTA VI came out in 2026. Was it worth the 13-year wait? Yes or no, and why?\n\nAnd tell me which company I should break down next.',
+    reply='Sources (full list with links):\n' + '\n'.join(rs_src),
+    voice_names='Houser, Dailly, Bicester, Avebury, Croy, Benzies, Zelnick, Leonida, Lapsus$, Garbut, Parnes, Infogrames',
+)
+FILMS['rockstar']['photos'] = (
+    'IMAGES\nGrand Theft Auto, Grand Theft Auto 2, Grand Theft Auto III, Vice City, San Andreas, Grand Theft Auto IV, Grand Theft Auto V and GTA Online, '
+    'Grand Theft Auto VI, Bully, Manhunt 2 and Red Dead Redemption 2 art and screenshots: Rockstar Games (rockstargames.com). Rockstar Games logo: the official vector (Simple Icons).\n'
+    'Wikimedia Commons (licence after each name): Commodore Amiga 1000: Rama & Musée Bolo, CC BY-SA 2.0 FR; Amazon Fire TV Stick: ubahnverleih, CC0; '
+    'Lemmings sculpture, Dundee: Graham Hogg, CC BY-SA 2.0; Tay Road Bridge, Dundee: Lucas Kendall, CC BY-SA 4.0; RRS Discovery and the V&A Dundee, and the '
+    'V&A Dundee and the Tay Road Bridge: Richard Szwejkowski, CC BY-SA 2.0; New York skyline: Billie Grace Ward, CC BY 2.0; The Apex Building (Federal Trade '
+    'Commission), Washington: Carol M. Highsmith, public domain; Florida Supreme Court: Bruin79, CC0; Electronic Arts, Redwood City: King of Hearts, CC BY-SA 3.0; '
+    'Rockstar North, Edinburgh: Discott, CC0.\n'
+    'Sam Houser, Dan Houser, David Jones, Max Clifford, Leslie Benzies, Strauss Zelnick, Terry Donovan: photos supplied by the channel. '
+    'Jack Thompson: photo supplied by the channel (AP / Jason Getz).\n'
+    'Pages shown: Hansard (UK Parliament, Open Parliament Licence), the ESRB, Uber, Take-Two Interactive, and headlines from Game Developer, Kotaku, '
+    'Engadget, Game Informer, Gematsu, Guinness World Records, PC Gamer, VGC, The Register, JURIST, TechSpot, NME and Bloomberg (via Insurance Journal). '
+    'Map data: Natural Earth (public domain).')
+FILMS['rockstar']['sources'] = (
+    'SOURCES\nTake-Two Interactive\'s filings with the SEC and its press releases; Rockstar Games\' own pages; Hansard (UK Parliament); the ESRB; the '
+    'Federal Trade Commission; the SEC; the BBFC; Uber; Grand Thieves & Tomb Raiders by Magnus Anderson and Rebecca Levene (via Time Extension); reporting by '
+    'Bloomberg, Kotaku, Game Developer, Game Informer, GameSpot, GamesRadar+, Engadget, The Register, PC Gamer, VGC, TechCrunch, CNBC, Guinness World Records, '
+    'JURIST and the ABA Journal, credited on screen where used. Full source list with links: in the pinned comment thread.')
+
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
     rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
@@ -201,6 +262,7 @@ def chapters(f):
 
 def music_block(f):
     who, tr = f['music']
+    if who == 'original': return 'MUSIC\nOriginal music, made for this film with ElevenLabs Music (instrumental). No library tracks.'
     s = 'MUSIC\n' + BUCKLEY + ': ' + ', '.join(tr) + '.'
     if f['macleod']:
         s += '\n' + MACLEOD + ': ' + ', '.join(f'"{t}"' for t in f['macleod']) + '.'
@@ -218,12 +280,12 @@ def find_line(f, pat):
 for k, f in FILMS.items():
     f['chapter_rows'] = chapters(f)
     ch = 'CHAPTERS\n' + '\n'.join(f'{t} {nm}' for t, nm in f['chapter_rows'])
-    f['description'] = '\n\n'.join([f['hook'], ch, f['sources'], music_block(f), f['photos'], ABOUT.format(disc=f['disc'], co=f['name']), f['hashtags']])
+    f['description'] = '\n\n'.join([f['hook'], ch, f['sources'], music_block(f), f['photos'], ABOUT.format(disc=f['disc'], co=f.get('co', f['name'])).replace('Anthropic. \n', 'Anthropic.\n'), f['hashtags']])
     assert len(f['description']) <= 5000, (k, len(f['description']))
     assert tag_len(f['tags']) <= 500, (k, tag_len(f['tags']))
     for _, t, _ in f['titles']: assert len(t) <= 100
     # outro: where the end screen goes
-    out = [(off + ln['start']) for n, tl, off in f['timelines'] for ln in tl['lines'] if ln['id'] == 'out1'][0]
+    out = [(off + ln['start']) for n, tl, off in f['timelines'] for ln in tl['lines'] if ln['id'] in ('out1', 'out01')][0]
     f['endscreen'] = dict(start=mmss(out), seconds=int(f['length'] - out), at=out)
 
 # cards: only where the narration names another film's company
@@ -233,6 +295,7 @@ FILMS['nvidia']['cards'] = [(mmss(find_line(FILMS['nvidia'], r'Elon Musk, is the
                             (mmss(find_line(FILMS['nvidia'], r'commits up to ten billion to Anthropic')), 'Anthropic film', 'Nvidia commits up to $10 billion to Anthropic')]
 FILMS['spacex']['cards'] = [(mmss(find_line(FILMS['spacex'], r'^Musk has another company')), 'Nvidia film', 'xAI enters the story: the race for AI computing'),
                             (mmss(find_line(FILMS['spacex'], r'largest stock-market debut in history')), 'Anthropic film', '"At the time" the largest debut: Anthropic\'s IPO raised more in November')]
+FILMS['rockstar']['cards'] = [(mmss(find_line(FILMS['rockstar'], r'already on bail, over a hack on Nvidia')), 'Nvidia film', 'Nvidia comes up: he was already on bail over a hack on Nvidia (the line says exactly that)')]
 
 # ---------------------------------------------------------------- captions (.srt) from the timelines
 RESPELL = {'anthropic': [('Amoday', 'Amodei'), ('Bankman-Freed', 'Bankman-Fried'), ('Yahn', 'Jaan'), ('Co-work', 'Cowork'),
@@ -249,6 +312,7 @@ def display_text(k, ln):
         t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
         for a, b in RESPELL['anthropic']: t = t.replace(a, b)
         return t
+    if k == 'rockstar': return ln['text']        # tts/vo.json display text (take edits applied)
     return script[k].get(ln['id'], ln['text'])
 
 def srt_time(t):
@@ -307,31 +371,31 @@ for k, f in FILMS.items():
 
 # ---------------------------------------------------------------- thumbnails (every one made so far)
 WORDS = {}
-for fn, setn in (('make.py', 1), ('make2.py', 2)):
+for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2)):
     src = open(f'/home/claude/video-assets/thumbnails/{fn}').read()
-    for m in re.finditer(r"^(?:S|N|AN)\['([ANS]\d\d)'\] = (.*?)(?=^\w+\[|^def |^for |^if |\Z)", src, re.S | re.M):
+    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSR]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
         body = m.group(2)
         ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
         WORDS[(setn, m.group(1))] = ' / '.join(ws)
 thumbs = []
-for setn, folder in ((1, 'out'), (2, 'out2')):
-    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANS][0-9][0-9].jpg')):
+for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSR][0-9][0-9].jpg')):
         tid = os.path.basename(p)[:-4]
-        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex'}[tid[0]]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar'}[tid[0]]
         thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
                            words=WORDS.get((setn, tid), '')))
-assert len(thumbs) == 60, len(thumbs)
+assert len(thumbs) == 70, len(thumbs)
 
 # ---------------------------------------------------------------- write
-kit = dict(channel='Tycoon Media', built='21 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
+kit = dict(channel='Tycoon Media', built='22 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
            settings=SETTINGS)
-for k in ('nvidia', 'anthropic', 'spacex'):
+for k in ('nvidia', 'anthropic', 'spacex', 'rockstar'):
     f = FILMS[k]
     kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
                            titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),
                            tag_chars=tag_len(f['tags']), chapters=f['chapter_rows'], pinned=f['pinned'], reply=f['reply'],
                            endscreen=f['endscreen'], cards=f['cards'], srt=f['srt'], srt_cues=f['srt_cues'], voice_names=f['voice_names'],
-                           music=dict(buckley=f['music'][1], macleod=f['macleod']))
+                           music=dict(buckley=f['music'][1], macleod=f['macleod'], original=f['music'][0] == 'original'))
     open(f'{HERE}/text/{k}_description.txt', 'w').write(f['description'])
     open(f'{HERE}/text/{k}_tags.txt', 'w').write(', '.join(f['tags']))
     open(f'{HERE}/text/{k}_titles.txt', 'w').write('\n'.join(f'{a}: {t}' for a, t, _ in f['titles']) + '\nSpares: ' + ' | '.join(f['spares']))
