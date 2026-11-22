@@ -1,5 +1,5 @@
 ---
-name: reality-bending-channel
+name: the-transurfer-yt-channel-skill
 description: Use for anything on Gio's reality-bending / quantum YouTube channel "The Transurfer": ideas, scripts, Declan Sage voiceover, Neon 2 animation, music, render, thumbnails, profile picture, banner, uploads.
 ---
 
@@ -36,7 +36,7 @@ Use it as-is and read its README first. If neither is available, rebuild it from
   - the title card;
   - tiny labels of one to three words, numbers, names or years.
 - **Keep text away from the edges.** All text sits inside x 260–1660 and y 180–900 on a 1920×1080 canvas.
-- **Every chapter card gets its own line.** That is a short italic subtitle under the chapter title, and no two are the same.
+- **Every chapter card gets its own line.** That is a short lowercase subtitle, typed on under the chapter title, and no two are the same.
 - **Vary the visual devices.** About one new shot every 5–8 s. Never the same device set in two shots in a row (`lint_neon.py` checks it). Every chapter gets its own motif.
 - **Animations always move and stay clean.**
   - Something is always slowly alive: drift, rotation, a breathing glow.
@@ -99,7 +99,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 - Every chapter has three parts:
   - a **Roman numeral**;
   - a **2–3 word title** ("The Cat", "The Branches", "Can We Test It?");
-  - a **card line**: a 3–7 word lowercase italic hook ("the question physics dodged").
+  - a **card line**: a 3–7 word lowercase hook ("the question physics dodged").
 - Chapters run about 250–420 words each.
 - **One paragraph is one animated scene.**
   - Each paragraph is 2–6 sentences, roughly 25–70 words.
@@ -394,7 +394,7 @@ Delete a video's chunks (by name, after asking Gio once per session) only after 
 
 ## 10. Feedback Gio has already given (don't repeat these mistakes)
 
-- "Not AI/slop-looking": line-art geometry only.
+- "Not AI/slop-looking": everything drawn in code, no generated imagery.
 - No big words on screen taken from the narration. No text near the edges.
 - Give every chapter card its own line.
 - Keep animations moving, clean and varied. Don't reuse the same device again and again.
@@ -429,7 +429,7 @@ Gio picks a winner from **10 thumbnails per video**. The thumbnail grammar (blac
   - Use a left-stacked or split layout now and then for variety.
   - The words must add something the title doesn't say. Never repeat the title.
 - **Colour.** Saturated accents: cyan 40,210,255; blue 60,110,255; magenta 255,50,170; violet 160,80,255; gold 255,196,70; orange 255,130,40.
-- **Lines.** Heavy, 5–10 px with a wide glow, unlike the thin lines in the videos. A soft bloom pass goes over the artwork before the text is drawn.
+- **Lines.** Heavy, 5–10 px with a wide glow, heavier than the lines in the videos. A soft bloom pass goes over the artwork before the text is drawn.
 - **Drawn in code.** No generated images, no photos, no real people, no logos, no copyrighted characters.
 - **Honest.** A thumbnail's claim must be true. In "SAME GREY" the two squares really are the same colour: they are painted after the bloom pass so the pixels match. Read the pixels back from the rendered file to confirm (both squares were 111,120,150).
 - **Variety across the ten.** A different subject, layout and wording for each. Mix "you" images with physics images. One split comparison at most.
@@ -573,7 +573,7 @@ Files are named `V1_BendReality_01_RealityBends.jpg`, `V2_EveryVersion_04_Throug
 | 3 | The Door | a dark figure standing inside a disc of gold light |
 | 4 | The Mirror | a gold figure above a ring of light, its cyan reflection below |
 | 5 | Between Worlds | two overlapping rings, cyan and magenta, a figure in the gold overlap |
-| 6 | The Monogram | a gold T in Cinzel (the videos' title font) inside a gold ring |
+| 6 | The Monogram | a gold T in Cinzel (the old Cosmic title font) inside a gold ring |
 | 7 | Wave T | a gold disc with a black T whose top bar is a wave |
 | 8 | Lane Jump | parallel blue lines, one gold line switching up to a higher lane |
 | 9 | Six Around One | six blue spheres around one gold sphere |
@@ -608,7 +608,7 @@ The "1235×338" safe area quoted everywhere is the same rectangle measured on th
 - Art runs the full width so the desktop strip is never empty at the sides. Leave room between the mark and the right edge of the phone crop.
 - The area above and below the strip only shows on a TV. Fill it quietly; never put anything important there.
 - Words are allowed here, unlike the profile picture.
-  - The name is set like the thumbnails: Inter Black caps, THE in white and TRANSURFER in gold `#FFC433`. One option uses Cinzel gold, like the video title cards.
+  - The name is set like the thumbnails: Inter Black caps, THE in white and TRANSURFER in gold `#FFC433`. One option uses Cinzel gold, like the old Cosmic title cards.
   - One optional tagline in Cormorant italic, at least 40 px on the design space, or it disappears on a phone.
   - The taglines so far were written by Claude, not Gio. He can swap any of them.
 - Never promise an upload schedule or anything else that hasn't been decided.
