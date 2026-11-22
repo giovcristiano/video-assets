@@ -117,6 +117,7 @@ Before scripting, check that a topic has a real-physics spine. If it doesn't, fr
 **Facts.**
 
 - Search the web for every claim and keep a Sources list. Never invent a quote.
+- **Gio's rule: every fact and quote must be "1000% accurate".** Before generating the voice, re-check each line that presents itself as someone's words ("as he put it", "he said", a quoted phrase, an on-screen quote) against the source's exact text. Either match it word for word or drop the attribution and paraphrase plainly. Video 4 missed one: "literally astronomical, as he put it" stands for Vazza's "(literally) astronomically large". That's close, but it isn't his wording.
 - If a famous line is a misquote, say so in the script. That has worked well ("That exact line doesn't appear in Google's post.").
 - Paraphrase sources. Never paste their sentences in.
 - Cut anything that dates the video (see Non-negotiables).
@@ -380,6 +381,7 @@ Pick devices so that consecutive scenes look different, and give each chapter it
 
 - **The MP4**, sent with SendUserFile. Name it after the title, for example `Every_Version_of_You_Already_Exists_No_Seriously.mp4`.
 - **The 1440p upload master**, if asked: uncompressed per the rule above.
+- **Every finished video goes on GitHub with a direct download URL** (Gio's standing rule): the 1440p master and the 1080p copy go in `video<N>/` on the `reality-bending-masters` branch, even when the file is small enough for the chat. Give him the direct link, `https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/video<N>/<file>`, and also send the 1080p copy in the chat.
 - **Where big files go.** A chat attachment is capped at 500 MB. Anything bigger goes to the GitHub repo, branch `reality-bending-masters` (Git LFS).
   - GitHub refuses a single file over 2 GB. A bigger master is stored as two byte-exact halves made with `split`.
   - Give Gio the join line with the folder step included, because he runs it on a Mac: `cd ~/Desktop/<folder>` and then `cat *part1of2* *part2of2* > Name.mp4`. Tell him the exact byte size to expect.
