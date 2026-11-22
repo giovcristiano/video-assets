@@ -9,6 +9,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/Claude-Code-Tutorial_1080p.mp4` | The Ultimate Claude Code Tutorial | 17:05 |
 | `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 |
 | `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 |
+| `1080p/How-to-Use-Claude-Beginners-Guide_1080p.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 |
 
 ## 1440p (upload these)
 
@@ -17,10 +18,16 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `Claude-Code-Tutorial_MASTER_1440p.mp4` | The Ultimate Claude Code Tutorial | 17:05 | re-filmed from the source pages at 2560x1440 |
 | `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 | upscaled from the 1080p final (lanczos) |
 | `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 | upscaled from the 1080p final (lanczos) |
+| `How-to-Use-Claude-Beginners-Guide_1440p_upscaled.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 | upscaled from the 1080p final (lanczos) |
 
-The `1080p/` folder holds the 1080p finals of the same three videos.
+The `1080p/` folder holds the 1080p finals of the same four videos.
 
 ## Changes
+
+- 22 Nov 2026, evening: new video, How to Use Claude: The Complete Beginner's Guide (18:34, 33,439 frames). About the Claude app (web, desktop, phone), kept clearly apart from the Claude Code video: light Claude window throughout instead of terminals.
+  - Every price, limit and plan fact was checked against claude.com/pricing and Claude's help pages on the day (pricing re-checked at 21:10, just before recording).
+  - The Claude window, phone, browser and everything in them are animated recreations; the pricing and help pages are real. All examples inside the chats are made up. Logos (Claude, Anthropic, Gmail, Google Calendar, Google Drive, Slack) were taken from each company's own site.
+  - Checked: every frame scanned (no black frames, no one-frame flashes; the only dark dips are the designed scene changes); mix at -15 LUFS, true peak -0.9 dB; the upload was downloaded back and its hash compared.
 
 - 21 Nov 2026, late morning: GPT-6.2 Explained replaced (1440p and 1080p), same file names. New look throughout; narration, music and timing are unchanged (still 25,001 frames, 13:53).
   - Source pages sit on lit cards with their address. Warm background, film grain, and every shot drifts slowly. Chat scenes, stat cards, tables and menus are light with dark text; terminals stay dark. The chat scenes are in the channel's own style, not a copy of the ChatGPT app.

@@ -1,6 +1,6 @@
 # Paste into the YouTube description
 
-These two videos have no on-screen source bar. The sources and the note about the visuals go in the description instead. Copy the block for each video. (Updated 21 Nov 2026 for the redone look.)
+These videos have no on-screen source bar. The sources and the note about the visuals go in the description instead. Copy the block for each video. (Updated 21 Nov 2026 for the redone look.)
 
 ## GPT-6.2 Explained
 
@@ -34,4 +34,34 @@ Claude Help, sharing artifacts: https://support.claude.com/en/articles/9547008-s
 
 ABOUT THE VISUALS
 The habit tracker is a real app, running live in the video. The help pages are real. The Claude window, the conversation in it, the phone browser menu and the share window are animated recreations made for this video, modelled on how Anthropic shows the app in its own tutorial. They are not screen recordings of Claude. In a few scenes the real app is restyled or given an extra button to show an idea.
+```
+
+
+## How to Use Claude: The Complete Beginner's Guide (22 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, disclaimer and visuals part.
+
+```
+SOURCES (all checked 22 November 2026)
+Plans and prices: https://claude.com/pricing
+Pro plan: https://support.claude.com/en/articles/8325606-what-is-the-pro-plan
+Max plan: https://support.claude.com/en/articles/11049741-what-is-the-max-plan
+Projects: https://support.claude.com/en/articles/9517075-what-are-projects
+Personalisation and project instructions: https://support.claude.com/en/articles/10185728-understanding-claude-s-personalization-features
+Memory and past chats: https://support.claude.com/en/articles/11817273-use-claude-s-chat-search-and-memory-to-build-on-previous-context
+Artifacts: https://support.claude.com/en/articles/17153992-what-are-artifacts-and-how-do-i-use-them
+Sharing artifacts: https://support.claude.com/en/articles/9547008-share-artifacts
+Web search: https://support.claude.com/en/articles/10684626-enable-and-use-web-search
+Whole tasks: https://support.claude.com/en/articles/16761823-claude-cowork-and-chat-are-one-claude
+Scheduled tasks: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork
+Using tasks safely: https://support.claude.com/en/articles/13364135-use-claude-cowork-safely
+Claude in Chrome: https://support.claude.com/en/articles/12012173-get-started-with-claude-in-chrome
+Voice mode: https://support.claude.com/en/articles/11101966-use-voice-mode
+Number one on the US App Store (28 February 2026): https://9to5mac.com/2026/03/01/claude-hits-1-on-the-app-store-as-users-rally-behind-anthropics-government-standoff/
+
+DISCLAIMER
+Independent channel. Not affiliated with, endorsed by or sponsored by Anthropic. Plans, prices, limits and features change often; check Claude's pricing and help pages above for the latest. Claude can be wrong, so check anything that matters. Don't upload passwords, bank details or other people's private information. Nothing here is professional advice.
+
+ABOUT THE VISUALS
+The pricing page and help pages are real. The Claude window, phone, browser and every conversation, document, poster and tool in them are animated recreations made for this video, modelled on how Anthropic shows the app in its own pictures. They are not screen recordings of Claude. All names, prices, listings and examples inside them are made up.
 ```
