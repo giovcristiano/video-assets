@@ -10,7 +10,8 @@ from mixlib import *
 mixlib.MUS = '/home/claude/rockstar/music/'
 st = lambda s, cue=None, off=0.: SC[s]['start'] + (SC[s]['cues'][cue] if cue else 0) + off
 en = lambda s: SC[s]['start'] + SC[s]['dur']
-endl = lambda s: max(l['start'] + l['dur'] for l in SC[s]['lines']) if SC[s]['lines'] else en(s)   # end of the scene's last line (line times are part times)
+LN = {l['id']: l for l in TL['lines']}
+endl = lambda s: max(LN[i]['start'] + LN[i]['dur'] for i in SC[s]['lines']) if SC[s]['lines'] else en(s)   # end of the scene's last line (part time)
 _LEN = {}
 def tlen(track):
     if track not in _LEN:
@@ -51,7 +52,7 @@ if PART == 2:     # Outrage
 elif PART == 3:   # New York
     sil.append(card_rs('part3', 'rs_B', 15.0))
     run('rs_B', st('t2') + .2, st('pound', 'one') - .15, 0, swell=[(st('label', 'rs'), 1.5)])                               # "One pound." lands in silence
-    run('rs_B', st('pound2') + .8, endl('to3d') + .2, 60)
+    run('rs_B', st('pound2') + .8, endl('to3d') + .2, 70)
     close('rs_B', 100.0)
 elif PART == 4:   # Liberty City
     sil.append(card_rs('part4', 'rs_C', 18.0))
@@ -62,9 +63,9 @@ elif PART == 4:   # Liberty City
 elif PART == 5:   # Hot Coffee
     sil.append(card_rs('part5', 'rs_D', 12.0))
     run('rs_D', st('mod') + .2, st('ao', 'adults') - .2, 0)                                                                  # "Adults Only" lands in silence
-    run('rs_cold', st('shelves') + .2, endl('cost') + .3, 2, level=-26.5)
-    run('rs_D', st('thompson') - .2, endl('disbar') + .3, 62, level=-26.5)
-    run('rs_cold', st('censors') - .2, endl('mh18') + .3, 40, level=-26.5)
+    run('rs_A', st('shelves') + .2, endl('cost') + .3, 0, level=-26.5)                                                       # chapter 2's outrage bed comes back for the bill
+    run('rs_D', st('thompson') - .2, endl('disbar') + .3, 68, level=-26.5)
+    run('rs_cold', st('censors') - .2, endl('mh18') + .3, 2, level=-26.5)                                                    # no passage repeats inside the chapter
     close('rs_D', 100.0)
 elif PART == 6:   # The Takeover
     sil.append(card_rs('part6', 'rs_G', 15.0))
@@ -78,8 +79,7 @@ elif PART == 7:   # A Billion Dollars
     close('rs_E', 5.0)
 elif PART == 8:   # 100-Hour Weeks
     sil.append(card_rs('part8', 'rs_E', 15.0))
-    run('rs_E', st('vulture') + .2, endl('stats') + .3, 0, level=-26.5)
-    run('rs_E', st('reply') - .1, st('onlysam') - .1, 50, level=-26.5)                                                       # "only Sam was left", alone
+    run('rs_E', st('vulture') + .2, st('onlysam') - .1, 0, level=-26.5, swell=[(st('stats', 'own'), 1.5), (st('sued', 'n'), 1.5)])   # one bed; "only Sam was left", alone
     close('rs_I', 3.0)
 elif PART == 9:   # Room M15
     sil.append(card_rs('part9', 'rs_I', 12.0))
@@ -89,7 +89,7 @@ elif PART == 9:   # Room M15
 elif PART == 10:  # Slipping
     sil.append(card_rs('part10', 'rs_J', 15.0))
     run('rs_J', st('set') + .2, endl('trailer2') + .6, 0, swell=[(st('views', 'n'), 2), (st('trailer2', 'n'), 2)])
-    run('rs_J', st('slip2') - .1, st('yearlater') - .1, 58, level=-26.5)                                                     # "A year later, the game came out.", alone
+    run('rs_J', st('slip2') - .1, st('yearlater') - .1, 61, level=-26.5)                                                     # "A year later, the game came out.", alone
     close('rs_F', 5.0)
 elif PART == 11:  # Day One
     sil.append(card_rs('part11', 'rs_F', 10.0))

@@ -3,7 +3,7 @@
 Numbers are spelled out in the ElevenLabs text; Houser is sent as Howzer, Bicester as Bister."""
 PARTS = [  # (chapter, title, the question set as a GTA mission objective)
  (1, 'Dundee', 'How does a game about [[lemmings]] turn into a game about [[stealing cars]]?'),
- (2, 'Outrage', 'What happens when a game hires a [[publicist]] to make people [[angry]]?'),
+ (2, 'Outrage', 'What happens when a [[publicist]] is hired to make people [[angry]]?'),
  (3, 'New York', 'How much is the studio that made [[Grand Theft Auto]] worth?'),
  (4, 'Liberty City', 'What does a [[crime game]] do after [[9/11]]?'),
  (5, 'Hot Coffee', 'Who put the [[hidden scenes]] on the [[disc]]?'),
@@ -11,7 +11,7 @@ PARTS = [  # (chapter, title, the question set as a GTA mission objective)
  (7, 'A Billion Dollars', 'How fast can a game make [[a billion dollars]]?'),
  (8, '100-Hour Weeks', 'What does it [[cost]] to make the [[biggest games]] in the world?'),
  (9, 'Room M15', 'How does a [[teenager]] steal the [[biggest game]] in the world?'),
- (10, 'Slipping', 'Why does the most watched trailer in history [[keep slipping]]?'),
+ (10, 'Slipping', 'Why does [[Grand Theft Auto VI]] keep [[slipping]]?'),
  (11, 'Day One', 'How big is the [[biggest launch]] in history?'),
 ]
 L2 = [
