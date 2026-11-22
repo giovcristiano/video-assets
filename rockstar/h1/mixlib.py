@@ -142,21 +142,21 @@ def chord(name, off, t, g=-11, dec=5.5, d=7.5, bright=2600, shimmer=0., fade=Non
     put(music, ch * db(g + MUSIC_TRIM), t - .05)
 
 def roll(t0, t1, g=-19):
-    d = min(5.6, max(.3, t1 - t0)); fx(1053, t0, g + 4, align=0, trim=(.2, .2 + d), fin=min(.15, d / 3), fout=.04)   # v7: the counter is the sound of a number going up
-KIND = {
+    d = min(5.6, max(.3, t1 - t0)); fx(1053, t0, g - 1, align=0, trim=(.2, .2 + d), fin=min(.15, d / 3), fout=.04, lowp=6000)   # v7: the counter is the sound of a number going up (22 Nov: -5 dB, nothing above 6 kHz, so it ticks softly and does not crackle)
+KIND = {   # 22 Nov (static): 'paper' -15 -> -18 dB and nothing above 7 kHz; 'mark' 7 kHz; 'roll' -5 dB, 6 kHz; coins 10 kHz
  'pop': lambda t: fx(3005, t, -18), 'tick': lambda t: fx(2568, t, -21), 'ping': lambda t: (fx(2573, t, -15), fx(2299, t + .04, -15)),
  'hit': lambda t: (fx(2299, t, -13), fx(559, t, -18, lowp=500)), 'boom': lambda t: (fx(2299, t, -11), fx(559, t, -13, lowp=400)), 'boom2': lambda t: (fx(2182, t, -13, pitch=-6), fx(559, t, -15, lowp=400)),   # v7: no cinematic booms
  'stamp': lambda t: (fx(2182, t, -11, pitch=-4), fx(833, t, -18, pitch=-5)), 'thud': lambda t: fx(2182, t, -10, pitch=-6),
  'riser': lambda t: None, 'coin': lambda t: fx(1993, t, -18), 'pen': lambda t: fx(2370, t, -19, align=0, trim=(0, 1.05), fout=.15),
- 'paper': lambda t: fx(1530, t + .3, -15), 'snip': lambda t: (fx(2579, t, -12), fx(1487, t, -21)), 'sub': lambda t: fx(559, t, -15, lowp=400),
+ 'paper': lambda t: fx(1530, t + .3, -18, lowp=7000), 'snip': lambda t: (fx(2579, t, -12), fx(1487, t, -21)), 'sub': lambda t: fx(559, t, -15, lowp=400),
  'swell': lambda t: fx(786, t, -12), 'shimmer': lambda t: fx(3108, t, -17), 'power': lambda t: fx(3184, t, -21, align=.15), 'heart': lambda t: fx(490, t, -9, align=.04, lowp=1800),
  'whoosh1': lambda t: fx(1471, t, -17), 'whoosh': lambda t: fx(1492, t, -18), 'glitch': lambda t: fx(2594, t + .02, -22, align=0, trim=(0, .26)),
  'camera': lambda t: fx(1133, t, -13), 'bell': lambda t: fx(931, t, -19), 'door': lambda t: fx(201, t, -9), 'lock': lambda t: (fx(196, t, -10), fx(2579, t + .08, -14)),
  'crash': lambda t: fx(2182, t, -12, pitch=-6), 'fire': lambda t: fx(1346, t, -12, align=1.06), 'ring': lambda t: fx(933, t, -17, align=0),
  'rewind': lambda t: fx(1088, t, -15, align=0, trim=(.2, 1.9), fin=.12, fout=.1), 'note': lambda t: fx(2354, t, -12), 'siren': lambda t: None,
  'roll': roll,
- 'land': lambda t: (fx(1993, t, -16), fx(2573, t, -18)),                                  # a number lands: coins + a soft interface tick
- 'mark': lambda t: fx(2370, t, -20, align=0, trim=(0, .55), fout=.12),                    # highlighter over a real page
+ 'land': lambda t: (fx(1993, t, -17, lowp=10000), fx(2573, t, -18)),                      # a number lands: coins + a soft interface tick
+ 'mark': lambda t: fx(2370, t, -21, align=0, trim=(0, .55), fout=.12, lowp=7000),         # highlighter over a real page
  'ui': lambda t: fx(2573, t, -18), 'msg': lambda t: fx(2354, t, -16),
  'msgs': lambda t, n, step: [fx(2354, t + i * step, -19, pitch=-1 + i * .3) for i in range(int(n))],
  'steps': lambda t, n, step: [fx(2182, t + i * step, -18, pitch=-9 + i * .7) for i in range(int(n))],
@@ -196,8 +196,8 @@ def part_end(t, track, off, g=-11):
 
 def master(silences=(), fade_out=None):
     vo_st = np.stack([vo, vo], 1); t = np.arange(int(1.6 * SR)) / SR
-    irr = np.stack([lp(rng.normal(0, 1, len(t)), 5000) * np.exp(-t * 6.9 / 1.3) for _ in range(2)], 1) / 60
-    wet = np.stack([fftconvolve(sfx[:, c_], irr[:, c_])[:N] for c_ in range(2)], 1); sfx_m = sfx + wet * .5
+    irr = np.stack([lp(rng.normal(0, 1, len(t)), 3500) * np.exp(-t * 6.9 / 1.3) for _ in range(2)], 1) / 60   # 22 Nov: 5000 -> 3500 Hz, wet .5 -> .4: no hissy tails
+    wet = np.stack([fftconvolve(sfx[:, c_], irr[:, c_])[:N] for c_ in range(2)], 1); sfx_m = sfx + wet * .4
     mix = hp(vo_st + music + sfx_m, 28)
     for a, b in silences:
         a_, b_ = int(a * SR), int(b * SR)
