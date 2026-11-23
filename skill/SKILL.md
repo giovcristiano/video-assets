@@ -1,0 +1,148 @@
+---
+name: economics-of-x-videos
+description: Playbook for Gio's Economics of X YouTube channel (cinematic real-photo business explainers in the Tycoon Media look, Trevor's Australian voice; first film "The Economics of Owning a McDonald's"). Use for any new episode, extension, re-edit, voice change, thumbnail or upload kit for this channel.
+---
+
+# Economics of X: how the films are made
+
+One business per film, one question: where does the money actually go? The first film is "The Economics of Owning a McDonald's". Gio approved its look and voice with "perfect like that, change nothing". Everything below is that approved recipe. Do not restyle it; extend it.
+
+## 0. Where everything lives
+
+- **Kit and engine (code, fonts, scripts, timing files, upload-kit source):** `github.com/giovcristiano/video-assets`, branch `economics-of-x-kit`. Clone that branch only (`git clone --depth 1 -b economics-of-x-kit`), put it at `/home/claude/eco` (the engine has `ROOT = '/home/claude/eco'`), read its `README.md` and `NOTES.md` first.
+- **Finished masters:** same repo, branch `economics-of-x-masters`, stored with Git LFS (`*.mp4`). This session type cannot create repos or GitHub releases; a branch with LFS is the way.
+- **Voice:** ElevenLabs "Trevor - English Australian", voice_id `wtwH9W069irH5kpBmdwx`, model `eleven_v4`, `generations_count: 1`. All McDonald's takes sit on flow `DAtHtsLVnHHS9s6UCTSY`.
+- **Look reference:** Gio's Tycoon Media playbook (three rules, section 2). This channel is that look applied to "the economics of X".
+
+## 1. What Gio asked for, in his words (do not relitigate)
+
+- "This is an ECONOMICS VIDEO so more than animation it needs to be CINEMATIC with REAL photos and REAL quotes or real examples." Five motion-graphics styles and a "Bold Split" style were all rejected. Do not go back to them.
+- "The audio/script is perfect": Trevor, short spoken lines, plain words.
+- No photo credits on screen: "we can just have a 'photo credits upon request' line". Place names as small labels are fine.
+- Length: "over 10 minutes minimum", and for the McDonald's film "like 20 minutes, go in depth on everything".
+- Once a cut is approved: "CHANGE NOTHING". New material is added after or between; approved minutes stay frame-for-frame (re-encode at most).
+- Full quality only: "no need to make a smaller copy, just upload on git, otherwise we lose quality".
+- Visuals are made by hand in code. Never use AI image or video generation for footage. ElevenLabs is for the narration voice only.
+- He wants the finished thing, one file he can press play on, plus a plain account of what was and was not checked. Ask at most one question, and only when a wrong guess is expensive.
+
+## 2. The three rules of the look
+
+1. **Nothing generic is drawn.** Real photographs full frame, or real figures and real words in type, carry the film. The only drawings are things that belong to this business: its product or its building as a clean line drawing, showing the physical mechanics of the story. Test: could this drawing appear in a film about a different company? If yes, cut it. One such drawing every 20 to 40 seconds at most.
+2. **One real thing per frame.** Centred and calm. Never several pictures at once, never a dashboard.
+3. **Editorial, not a control room.** Soft warm near-black stage, one faint light, vignette, paper cards with rounded corners and soft shadows, a real marker colour, sentence case, small quiet labels.
+
+Never: pure black with hard white lines, gauges, dials, clocks, timelines, corner brackets, neon, big tracked capitals, stamps, stickers, tilted things, pills, logo cards, a big keyword lifted from the narration ("RICH?"), source lines on screen, generic stock (cash, handshakes, skylines, trading screens).
+
+## 3. Exact look (1920x1080, 30 fps)
+
+- **Stage:** vertical gradient `#15120F` to `#0D0B09`, radial light at (960, 330) radius 1100 from `#3A2F22` at 0.55, vignette 0.55. Film grain overlay 0.07 on every frame.
+- **Colours:** cream `#F4EFE6` (type), ink `#1B1713`, paper `#F3EEE4`, accent = the company's own colour (McDonald's gold `#FFBC0D`). The accent is also the marker colour. One accent per film.
+- **Type:** Figtree (open licence, the nearest open face to McDonald's Speedee) weights 300 to 800, from `npm pack @fontsource/figtree`, woff2 converted to ttf with fontTools. Pick the nearest open face to each new company's typeface.
+- **Photo:** cover-fit full frame, grade (contrast 1.06, saturation 0.92, slightly warm), slow push from zoom 1.02 to about 1.10 over the shot, vignette, bottom shade. Place label lower-left at x=84, baseline H-74, Figtree 500 at 30 px, cream. No credit line. Old slide scans with dark mounts: zoom 1.17 to 1.24 to stay inside the mount.
+- **Number alone:** Figtree 700, 280 to 340 px, digits in fixed-width slots, counts up with ease-out and lands with a 1.8% settle; the unit letter or sign (`M`, `B`, `K`, `%`, `¢`, `×`) in the accent. One small line under it at y=722: Figtree 400, 40 px, cream at 68%. The small line may swap once.
+- **Date alone:** same type as a number, no accent ("1948", "January 2019").
+- **Name alone:** Figtree 700 at 140 to 150 px with one small line (used when a person is named; we do not pull photos of people).
+- **Quote:** cream Figtree 600 at 80 to 92 px, two or three centred lines, opening ellipsis when it starts mid-sentence, marker sweeps the key phrase (the words under the marker turn ink), then who and where in two small lines. Only real, verified words. Never end a partial quote with an invented full stop.
+- **Paper card:** paper rounded 26 px, soft shadow, small grey title, rows at 46 px, marker sweeps one row, optional rule and total. Used for a short table of real figures (revenue split, an example profit and loss).
+- **Caption under a drawing:** one line at baseline y=1036, 40 px, key words in the accent.
+- **Transitions:** 0.3 to 0.4 s dissolves, or hard cuts between two photos; fade from black 0.7 s at the start, fade out over the last 1.5 s. Elements enter on the word that names them.
+- **Ending:** a strong real photo, slow push, the film title small at the bottom with a short accent rule.
+
+## 4. Scene vocabulary (builders in `engine/t3.py`)
+
+| Beat | Builder | Use for |
+| --- | --- | --- |
+| Real photo | `P3(name, t0, t1, z0, z1, f0, f1, place)` | 3 to 9 s; one new photo every 9 to 13 s on average; about 45% of runtime |
+| Number | `numscene(t_in, phases, lines, size)` | every figure the narrator says; phases let it roll to a second value |
+| Date | `date_scene('1955', t)` | a year or month as a chapter turn |
+| Name | `name_scene(name, sub, ...)` | a person or company introduced |
+| Quote | `quote_scene(lines, key_line, key, who, role, ...)` | real words, short |
+| Card | `card_scene(title, rows, mark, ...)` | a small table of real figures |
+| Company drawing | `sc_carton`, `sc_keep`, `lot()`, `sc_grid45`, `sc_inside`, `sc_grow` | the film's own mechanics |
+
+McDonald's drawings, as the model for future films: a fries carton of 20 fries where each fry is 5 cents of a dollar (fries leave for costs, two are left for the owner); the plot of land with the restaurant on it (ground turns gold when McDonald's owns it); 45 small restaurants where two are company-run; the building cut open showing the fryer, table and sign the franchisee owns; one restaurant becoming nine. Each new film needs its own two to four drawings of this kind, reused as callbacks.
+
+## 5. Script
+
+- **Voice on the page:** second person, present tense, short lines. One thought per line; each line is its own paragraph in the text sent to ElevenLabs (the line breaks become the pauses). Questions and one-word turns are welcome ("Right?", "Well.", "It can be."). End chapters on a line that lands ("The burgers made McDonald's famous." / "The leases made it rich.").
+- **Structure that worked:** cold open on one concrete number; the promise ("Let's open the books."); follow one dollar through the business; the twist (who really gets paid); history of how it got that way; the machine today from the company's side; what it takes to get in; how the rules change; the top of the ladder; a plain verdict that ends on one short line.
+- **Pace:** Trevor reads about 2.7 words a second; with air the film runs about 135 words a minute. 10 minutes is about 1,350 words; 20 minutes about 2,700.
+- **Numbers for speech:** write "4 million dollars", "1.9 percent", "8 and a half billion dollars", "2,520 restaurants". Avoid names he may mispronounce ("near Chicago", not "Des Plaines"); put the exact name on screen instead.
+- **Facts:** search before writing; never from memory. Prefer primary sources (annual report, franchise disclosure document, the company's own pages, court or regulator pages), then trade press. Every number on screen needs a source in the notes. Say "about" when rounding. If a figure is only reported, the line says so. Keep a list of anything that came from a secondary summary and tell Gio.
+- **Quotes on screen:** exact words, short, attributed with who and when.
+- **People:** no photos of real people pulled from the web. Use a name in type, or a place.
+- **Logos:** never redraw a logo. Real signage appears only inside real photographs.
+- **No invented documents:** typeset cards of real figures are fine; fake receipts, fake screenshots and fake pages are not.
+
+## 6. Narration and timing
+
+1. Split the script into takes of at most about 1,500 characters at chapter turns. Generate each once (`creative_generate_speech`, the ids above, `generations_count: 1`). Never repeat a call to retry; it charges again. About 1 credit per character.
+2. Get each take's URL with `creative_get_generations` (small result; `creative_get_flow_run_status` returns a very large one).
+3. The cloud workspace cannot reach `elevenlabsusercontent.com`. Download on Gio's computer instead: `device_bash` with `curl` into a connected folder, then `device_stage_files`. If no computer is linked, ask Gio to attach the files.
+4. Timing without a transcript: `engine/align3.py` predicts each sentence's length with a local voice (kokoro-onnx), finds the pauses in Trevor's take, and picks the pauses that best match, first per line, then per sentence inside a line. Check its report: line pauses should all be above about 0.3 s and no line should be more than about 35% off its prediction.
+5. `engine/marks3.py` lays lines on the film timeline: natural pause times a scale (about 1.1 to 1.7), minimum 0.55 s, a 2.6 to 3.4 s breath before each chapter, and it solves the scale to hit a target length. Scenes read cue times from the marks file, so retiming never needs scene edits.
+6. Voice is cut per line at the quiet points and placed so its first sound is on the cue.
+
+## 7. Photos
+
+- Only photos of the actual subject. Sources: Wikimedia Commons (public domain, CC0, CC BY, CC BY-SA), Library of Congress (the John Margolies roadside archive is public domain and superb for American chains), Unsplash only when the place is clearly the real one.
+- Search with the Commons API from Gio's computer (`engine/tools/cs.py`), `filetype:bitmap`, `intitle:` or `incategory:"... restaurants in <state>"`. Keep landscape images at least 2,000 px wide.
+- Download thumbnails only at Wikimedia's standard sizes (1920 or 3840 px wide) with a descriptive User-Agent and 4 s between requests (`engine/tools/dl3.py`). Originals and odd sizes get HTTP 429.
+- No photo twice. Label a place only when the file's own description gives it. Avoid shots where strangers' faces are prominent.
+- Keep a credits file in order of appearance (title, author, licence). CC BY and BY-SA ask for credit: the description carries Gio's "Photo credits upon request" line and the full list goes in the reply under the pinned comment.
+- If the computer is not linked: the cloud browser can capture an image through `i0.wp.com/upload.wikimedia.org/...?crop=x,y,w,h&w=882` with the viewport at 884x992 (captures are 1:1 at that size); two halves make a 1764 px frame. The SEC and mcdonalds.com refuse that browser; do not work around it, typeset the real figures instead (WebFetch can read SEC filings).
+
+## 8. Sound
+
+- Built in code (`engine/audio_t3.py`, numpy, 48 kHz): a slow felt-piano figure over a soft pad at 66 bpm, four-chord loops that change by chapter, one high note added in later chapters.
+- Levels: voice normalised to -21 dBFS RMS per take; music about 15 dB under (-36); music ducks 25% under speech.
+- Soft sounds tied to the screen only: a quiet roll and a low landing for a counting number, a marker hiss for the highlighter, paper for a card, a small pluck when part of a drawing moves. Nothing loud: no risers, booms, whooshes.
+- The music cuts dead about 0.4 s before the biggest line of a chapter and a soft chord answers it. Quotes are read over silence. A soft chord fills every chapter turn so there is never more than about 1.5 s of true silence.
+- Nobody here can hear the mix. Check by measurement (`silencedetect`, RMS per section) and say so.
+
+## 9. Render and assembly
+
+- Drawing is Python + skia-python; frames are piped raw to ffmpeg (`libx264 -crf 17 -preset veryfast`, yuv420p). About 3.6 frames a second per process; run two halves in parallel with `setsid nohup` and poll. Ten minutes of film is about 45 minutes of rendering.
+- Before any render: draw stills at the busiest moments (`python3 engine/t3.py stills <times> <tag> <cols>`) and look at the sheets.
+- Join with the concat demuxer and `-c copy`; add sound with `-c:v copy`. Segment boundaries must fall on whole frames (t x 30 an integer).
+- To change one scene later: render just that range, re-encode the neighbours of the old file with `-ss/-t` at crf 16, check frame counts add up, concat.
+- To extend an approved film: keep the old segments, render only from the first changed second, rebuild the soundtrack with the old part made by the same code in the same order (the mix of the approved minutes must not move).
+- Memory: the audio build at 48 kHz for 10+ minutes uses several GB; do not run it while two renders are going.
+
+## 10. Checks before it goes out
+
+- Frames pulled from the finished file at every splice and every scene type.
+- Length, frame count, audio length; silences; voice level per section; the first approved minutes compared with the previous mix.
+- Every on-screen number and quote against its source one more time.
+- Tell Gio: what was checked, what could not be (listening), which figures are from secondary sources, which place labels are inferred.
+
+## 11. Delivery
+
+- Chat uploads fail above roughly 400 MB. Push the master to `economics-of-x-masters` with Git LFS (fresh `git init`, add the remote, orphan branch or fetch the branch shallow with `GIT_LFS_SKIP_SMUDGE=1`), then verify by pulling it back and comparing sha256.
+- To put a big file on Gio's computer: `split -b 88M`, send the pieces, `device_commit_files` them into a connected folder, `cat` them together with `device_bash`, compare sha256.
+- Always alongside the film: the upload kit (section 12).
+
+## 12. Upload kit (one page per channel, `upload-kit/index.html`, built by `upload-kit/source/build.py` from `content.py`)
+
+Per film, in the order YouTube Studio asks:
+
+- **File:** name, length, size, the GitHub link.
+- **Titles:** A, B, C with one line on why each is true to the film, plus two spares. No dashes in titles. Under 70 characters.
+- **Thumbnails:** six per film at 1920x1080, made in code (`engine/kit_art.py`): four on real photos with at most five words in Figtree 800 (cream plus one accent word or number), two on the film's own drawings. Words must not sit on the subject of the photo.
+- **Description:** two short paragraphs of hook; `CHAPTERS` (from the marks file); `SOURCES` in prose; `PHOTOS` line ("Photo credits upon request."); `ABOUT ECONOMICS OF X`; the AI line ("Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic."); `DISCLAIMER` (independent channel, not affiliated with or endorsed by the company, names and logos belong to their owners, figures are the latest published at the time of release, information and entertainment, not financial advice); three hashtags.
+- **Tags:** comma separated, at most 500 characters.
+- **Pinned comment:** one yes-or-no question about the film plus "tell me which business I should break down next". **Reply under it:** the full source list with links, then the full photo credits.
+- **Captions:** `.srt` from the script and marks, two lines of at most 42 characters, numbers as digits.
+- **Studio settings:** not made for kids; no age restriction; no paid promotion; altered content: yes (realistic AI voice); category Education; language English; caption certification "never aired on television in the U.S."; comments on with review hold; standard licence; allow remixing.
+- **End screen:** on the closing photo (the last 6 to 8 seconds).
+- **Channel page:** name, description, keywords, banner 2560x1440 (text inside the centre 1546x423), profile picture 800x800, watermark 300x300, all drawn in code. The channel mark is an ink X on a block of marker yellow `#FFD23F`.
+
+## 13. Traps already hit
+
+- The workspace shell reaches only package registries and GitHub. Fonts come from npm (`@fontsource/...`). Photos and narration come through Gio's computer or the cloud browser.
+- Heredocs can turn `’` escapes into real characters; match real characters when patching files.
+- `pkill -f` patterns can match your own shell; use `setsid nohup bash -c` for renders.
+- Sort browser captures by the number in the file name, not by time.
+- A first scene in a list never gets its dissolve: keep the previous scene in the list when rendering from a mid-point.
+- Do not put a full stop inside a partial quote; do not label a place you have not confirmed.
+- When Gio says a cut is perfect, the next request is always "more of exactly that".
