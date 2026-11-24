@@ -140,7 +140,7 @@ SETTINGS = [
     ("Audience", "No, it's not made for kids"),
     ("Age restriction", "No, don't restrict my video to viewers over 18"),
     ("Paid promotion", "Leave unticked (nobody paid for this video)"),
-    ("Altered content", "Yes. The narrator is a realistic AI voice (Trevor, an ElevenLabs voice). YouTube asks creators to disclose realistic synthetic content, and ticking it is the safe choice. It adds an \"altered or synthetic content\" label. No faces, footage or photos were generated: every photograph is real."),
+    ("Altered content", "No. Nothing real was altered: no real person is shown saying or doing something they did not, and every photograph is real. An AI narrator reading an original script is new content, not altered content."),
     ("Automatic chapters", "Leave on. The chapters in the description are used."),
     ("Featured places / automatic concepts", "Leave as they are"),
     ("Language and captions certification", "Video language: English. Caption certification: \"This content has never aired on television in the U.S.\""),
