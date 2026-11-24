@@ -4,7 +4,7 @@ Finished videos for the earnd channel (study timers with the chef). Video files 
 
 ## Upload these (current versions)
 
-These are the headphone mix, approved from samples on 24 Nov 2026: clean music, rain and fire soft and in the background. Log in to GitHub, then open the link.
+All have the headphone mix: clean music, rain and fire soft and in the background. Log in to GitHub, then open the link.
 
 | # | Video | File | Length | Size | Download |
 | --- | --- | --- | --- | --- | --- |
@@ -14,6 +14,7 @@ These are the headphone mix, approved from samples on 24 Nov 2026: clean music, 
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v4.mp4` | 1:00:33 | 382 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v4.mp4) |
 | 5 | Pizza from the oven | `earnd-5-pizza-from-the-oven-v4.mp4` | 1:00:36 | 283 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v4.mp4) |
 | 6 | Three-course dinner (3 x 50 min work + 10 min break) | `earnd-three-course-dinner-v3.mp4` | 3:00:39 | 1159 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner-v3.mp4) |
+| 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill.mp4` | 1:00:34 | 152 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill.mp4) |
 
 ## Earlier versions (old sound, do not upload)
 
@@ -38,5 +39,6 @@ These are the headphone mix, approved from samples on 24 Nov 2026: clean music, 
 - `earnd-4-ramen-in-the-alley-v4.mp4`: `c3e87b80787f9c399c15be8cf0df931da502049f049ee366934475d8c0e5f683` (382,276,132 bytes)
 - `earnd-5-pizza-from-the-oven-v4.mp4`: `d004684cf03eebb697b9a330197c70d29ff2cc42658a670d3414014dcbc35a88` (283,085,641 bytes)
 - `earnd-three-course-dinner-v3.mp4`: `d1b223b767bdce0ad4d070bccbb7a6786e0253127b659381a6301880b0601f83` (1,159,491,312 bytes)
+- `earnd-7-apple-pie-on-the-windowsill.mp4`: `84039fbf8da052bdf62879c5b6d627c19177385db1fbf61d8d798821be73495b` (152,115,616 bytes)
 
 The engine, stills, prompts, skill and upload kit are on the branch `earnd-kit`. The upload kit page: https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
