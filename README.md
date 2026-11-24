@@ -25,35 +25,6 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 15 | Pancakes at sunrise (3 hours, 50/10 breaks) | `earnd-15-pancakes-at-sunrise-3-hours.mp4` | 3:00:36 | 397 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-15-pancakes-at-sunrise-3-hours.mp4) |
 | 16 | The tea house in spring (4 hours, 50/10 breaks) | `earnd-16-the-tea-house-in-spring-4-hours.mp4` | 4:00:47 | 629 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-16-the-tea-house-in-spring-4-hours.mp4) |
 
-## Earlier versions (old sound, do not upload)
-
-- `earnd-1-burger-by-the-window-v2.mp4`
-- `earnd-1-burger-by-the-window-v3.mp4`
-- `earnd-1-burger-by-the-window-v4.mp4`
-- `earnd-10-campfire-under-the-stars-5-hours-v2.mp4`
-- `earnd-10-campfire-under-the-stars-5-hours.mp4`
-- `earnd-11-the-library-at-night-7-hours.mp4`
-- `earnd-12-cinnamon-donuts-at-the-cider-farm.mp4`
-- `earnd-13-christmas-eve-by-the-tree.mp4`
-- `earnd-2-the-chef-at-his-cart-v2.mp4`
-- `earnd-2-the-chef-at-his-cart-v3.mp4`
-- `earnd-2-the-chef-at-his-cart-v4.mp4`
-- `earnd-3-hot-chocolate-in-the-cabin-v2.mp4`
-- `earnd-3-hot-chocolate-in-the-cabin-v3.mp4`
-- `earnd-3-hot-chocolate-in-the-cabin-v4.mp4`
-- `earnd-4-ramen-in-the-alley-v2.mp4`
-- `earnd-4-ramen-in-the-alley-v3.mp4`
-- `earnd-4-ramen-in-the-alley-v4.mp4`
-- `earnd-5-pizza-from-the-oven-v2.mp4`
-- `earnd-5-pizza-from-the-oven-v3.mp4`
-- `earnd-5-pizza-from-the-oven-v4.mp4`
-- `earnd-7-apple-pie-on-the-windowsill.mp4`
-- `earnd-8-fish-and-chips-on-the-pier.mp4`
-- `earnd-9-the-night-train-3-hours.mp4`
-- `earnd-three-course-dinner-v2.mp4`
-- `earnd-three-course-dinner-v3.mp4`
-- `earnd-three-course-dinner.mp4`
-
 ## sha256
 
 - `earnd-1-burger-by-the-window-v5.mp4`: `6a8c9711ae66cca50a45ac7aee0bdf6fefbd8a278a610b9009918814f19d639a` (379,202,014 bytes)
