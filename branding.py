@@ -29,7 +29,7 @@ BANNERS = [   # name, scene, tagline (keep under ~30 characters so it fits the s
     ('02_dinner', 'c2', 'Three hours. Three courses.'),   # not the cart: that painting already has the chef in it
     ('03_cabin', 'cocoa', 'Finish your work. Then rest.'),
     ('04_ramen', 'ramen', 'Long day? Work. Then eat.'),
-    ('05_pizza', 'pizza', 'Work first. Pizza after.'),
+    ('05_pizza', 'pizza', 'Finish your work,\nthen enjoy your meal.'),   # Gio's line; two rows so it stays big
     ('06_pie', 'pie', 'Work while the pie cools.'),
     ('07_harbour', 'harbour', 'One hour. Then supper.'),
     ('08_train', 'train', 'Study timers, 1 to 7 hours.'),

@@ -96,11 +96,12 @@ def banner(name, img, tagline, dark=.62):
     last = nat.crop((0, nat.height - 1, nat.width, nat.height))
     for r in range(ext): body.alpha_composite(last, (0, nat.height + r))
     body = body.resize((body.width * K, body.height * K), NEAR)
-    word = v7.tsprite('earnd', 300, WHITE, 'shadow'); fs = 84
+    word = v7.tsprite('earnd', 300, WHITE, 'shadow'); fs = fs2 = 84
     while True:
-        tag = v7.tsprite(tagline, fs, AMBER, 'shadow'); tw = body.width + 44 + max(word.width, tag.width)
+        tag = v7.tsprite(max(tagline.split('\n'), key=len), fs, AMBER, 'shadow'); tw = body.width + 44 + max(word.width, tag.width)
         if tw <= 1500: break
         fs -= 2
+    fs2 = fs
     x = (BW - tw) // 2
     g = Image.new('L', (BW, BH), 0); ImageDraw.Draw(g).ellipse([x - 90, top - 40, x + body.width + 90, top + 520], fill=150); g = g.filter(ImageFilter.GaussianBlur(60))
     base.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), c) for c in (255, 170, 90)] + [g]))
@@ -108,7 +109,14 @@ def banner(name, img, tagline, dark=.62):
     f = Image.new('L', (1, BH), 0)                   # fade below the strip: only a TV ever shows it
     for yy in range(BH): f.putpixel((0, yy), int(248 * min(1, max(0, (yy - 936) / 230)) ** 1.15))
     base.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), 6)] * 3 + [f.resize((BW, BH))]))
-    base.alpha_composite(word, (x + body.width + 44, cy - 215)); base.alpha_composite(tag, (x + body.width + 50, cy + 78))
+    if '\n' in tagline:                              # two-line tagline: crop every sprite to its ink and stack them, centred in the strip
+        word = word.crop(word.getchannel('A').getbbox())
+        ls = [v7.tsprite(l, fs2, AMBER, 'shadow') for l in tagline.split('\n')]; ls = [l.crop(l.getchannel('A').getbbox()) for l in ls]
+        hs = [word.height] + [l.height for l in ls]; tot = sum(hs) + 44 + 16 * (len(ls) - 1); y = 508 + (423 - tot) // 2
+        tx = x + body.width + 50; base.alpha_composite(word, (tx - 6, y)); y += word.height + 44
+        for l in ls: base.alpha_composite(l, (tx, y)); y += l.height + 16
+    else:
+        base.alpha_composite(word, (x + body.width + 44, cy - 215)); base.alpha_composite(tag, (x + body.width + 50, cy + 78))
     os.makedirs(OUT, exist_ok=True); im = base.convert('RGB'); im.save(f'{OUT}/banner_{name}.jpg', quality=90); im.resize((1280, 720), Image.LANCZOS).save(f'{OUT}/banner_s_{name}.jpg', quality=84); print('banner', name, fs, os.path.getsize(f'{OUT}/banner_{name}.jpg') // 1024, 'KB')
 
 
