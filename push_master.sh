@@ -10,7 +10,7 @@ if [ ! -d "$MASTERS/.git" ]; then
 fi
 cd "$MASTERS"; git config user.name >/dev/null || git config user.name "Claude"; git config user.email >/dev/null || git config user.email "noreply@anthropic.com"
 [ "$(stat -c %s "$HERE/out_full/$f")" -lt 2000000000 ] || { echo "$f is over 2 GB: GitHub LFS will refuse it. Re-encode with a higher EARND_CRF."; exit 1; }
-mv -f "$HERE/out_full/$f" "./$f" && ln -f "./$f" "$HERE/out_full/$f"
+if [ -e "./$f" ] && [ "$HERE/out_full/$f" -ef "./$f" ]; then :; else mv -f "$HERE/out_full/$f" "./$f" && ln -f "./$f" "$HERE/out_full/$f"; fi   # already the same file (re-push of a rebuilt file): nothing to move
 python3 "$HERE/masters_readme.py" | grep -F "$f"
 git add README.md "$f"; git commit -q -m "earnd masters: $f
 

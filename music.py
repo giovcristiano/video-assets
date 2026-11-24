@@ -117,6 +117,7 @@ def reverb(x, t60=2.5, mix=0.3, width=0.45, pre=0.018):
             ir *= np.sqrt(np.sum(lp(old, DAMP) ** 2) / np.sum(lp(ir, DAMP) ** 2))   # the warm part of the room stays exactly as loud as before
         else: ir = nz * np.exp(-6.9 * t / t60); ir[:k] *= np.linspace(0, 1, k); ir = lp(ir, 4500); ir /= np.sqrt(np.sum(ir ** 2))
         return np.concatenate([np.zeros(d), fftconvolve(send, ir)[: len(x) - d]])
+    if DARK_ROOM: width *= .5   # without the old hiss filling both ears equally, the same width read 2-3.6 dB between ears; half the width reads 1-1.9
     c, sd = tail(1), tail(2); g = 1 / np.sqrt(1 + width ** 2)
     if DARK_ROOM: sd = hp(sd, 300, 4)   # the part that differs between the ears has no lows: bass stays identical left and right
     return np.stack([(1 - m) * x + m * g * (c + width * sd), (1 - m) * x + m * g * (c - width * sd)], 1)

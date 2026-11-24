@@ -36,11 +36,8 @@ d['plan'] = [  # n, video, publish (Melbourne), why
 ]
 # where each finished file is (shown on the Upload step)
 GIT = "https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/"
-NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026 (v4 = the headphone mix)." for k in d['order']}
-NOTE['dinner'] = ("1.16 GB, too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos']['dinner']['file'] + " .")
-for k in ('pie', 'harbour'): NOTE[k] = "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026."
-for k in ('cider', 'xmas'): NOTE[k] = "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 25 Nov 2026."
-for k in ('train', 'campfire', 'library', 'rooftop', 'pancakes', 'teahouse'): NOTE[k] = "Too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos'][k]['file'] + " ."
+NOTE = {k: "Download from GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . This is the clean-sound version (25 Nov 2026: the music's echo no longer leaves a hiss). Any copy sent in the chat before 25 Nov 7 am has the old sound: don't upload it." for k in d['order']}
+for k in ('rooftop', 'pancakes', 'teahouse'): NOTE[k] = "Download from GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Made with the clean sound from the start."
 NOTE.update(json.load(open('upload_kit/file_notes.json')) if os.path.exists('upload_kit/file_notes.json') else {})
 for k in d['order']: d['videos'][k]['file_note'] = NOTE[k]
 assert len(d['channel_desc']) <= 1000 and len(d['keywords']) <= 500, (len(d['channel_desc']), len(d['keywords']))

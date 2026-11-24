@@ -40,7 +40,7 @@ V = {}
 
 V['burger'] = dict(
     kind='hour', key='burger', n='1', tab='Burger', name='Burger by the window',
-    file='earnd-1-burger-by-the-window-v4.mp4', thumb_pick='chef',
+    file='earnd-1-burger-by-the-window-v5.mp4', thumb_pick='chef',
     titles=[('A', 'Finish your work. This burger is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner', 'Search title: the words people type.'),
             ('C', "The chef won't serve this burger until you finish your work", 'Curiosity title.')],
@@ -57,7 +57,7 @@ V['burger'] = dict(
 
 V['cart'] = dict(
     kind='hour', key='cart', n='2', tab='Chef at his cart', name='The chef at his cart',
-    file='earnd-2-the-chef-at-his-cart-v4.mp4', thumb_pick='timer',
+    file='earnd-2-the-chef-at-his-cart-v5.mp4', thumb_pick='timer',
     titles=[('A', "Get it done. I'll fire up the grill. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart', 'Search title: the words people type.'),
             ('C', 'He starts cooking when you start working', 'Curiosity title.')],
@@ -74,7 +74,7 @@ V['cart'] = dict(
 
 V['cocoa'] = dict(
     kind='hour', key='cocoa', n='3', tab='Hot chocolate', name='Hot chocolate in the cabin',
-    file='earnd-3-hot-chocolate-in-the-cabin-v4.mp4', thumb_pick='chef',
+    file='earnd-3-hot-chocolate-in-the-cabin-v5.mp4', thumb_pick='chef',
     titles=[('A', 'Do your work. This cocoa will be waiting. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin', 'Search title: the words people type.'),
             ('C', "It's cold out there. Stay and finish your work.", 'Curiosity title.')],
@@ -91,7 +91,7 @@ V['cocoa'] = dict(
 
 V['ramen'] = dict(
     kind='hour', key='ramen', n='4', tab='Ramen', name='Ramen in the alley',
-    file='earnd-4-ramen-in-the-alley-v4.mp4', thumb_pick='chef',
+    file='earnd-4-ramen-in-the-alley-v5.mp4', thumb_pick='chef',
     titles=[('A', 'Long day? Finish your work. This ramen is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall', 'Search title: the words people type.'),
             ('C', 'Sit down. The bowl is ready when your work is.', 'Curiosity title.')],
@@ -108,7 +108,7 @@ V['ramen'] = dict(
 
 V['pizza'] = dict(
     kind='hour', key='pizza', n='5', tab='Pizza', name='Pizza from the oven',
-    file='earnd-5-pizza-from-the-oven-v4.mp4', thumb_pick='chef',
+    file='earnd-5-pizza-from-the-oven-v5.mp4', thumb_pick='chef',
     titles=[('A', "It's nearly done, friend. Are you? | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven', 'Search title: the words people type.'),
             ('C', 'This pizza comes out of the oven when you finish your work', 'Curiosity title.')],
@@ -125,7 +125,7 @@ V['pizza'] = dict(
 
 V['dinner'] = dict(
     kind='dinner', key='dinner', n='6', tab='Three-course dinner', name='Three-course dinner',
-    file='earnd-three-course-dinner-v3.mp4', thumb_pick='courses',
+    file='earnd-three-course-dinner-v4.mp4', thumb_pick='courses',
     titles=[('A', 'Three hours. Three courses. Earn your dinner. | 3 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '3 Hour Study Timer with Breaks (50/10 Pomodoro) | Rainy Restaurant, Cosy Music', 'Search title: the words people type.'),
             ('C', 'Work 50 minutes, get a course. Three times.', 'Curiosity title.')],
@@ -143,7 +143,7 @@ V['dinner'] = dict(
 
 V['pie'] = dict(
     kind='hour', key='pie', n='7', tab='Apple pie', name='Apple pie on the windowsill',
-    file='earnd-7-apple-pie-on-the-windowsill.mp4', thumb_pick='chef',
+    file='earnd-7-apple-pie-on-the-windowsill-v2.mp4', thumb_pick='chef',
     titles=[('A', "The pie's still hot. Do your work while it cools. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Cosy Guitar Music | Summer Evening Farmhouse Pixel Art', 'Search title: the words people type.'),
             ('C', 'This apple pie is cooling for exactly one hour. So are you.', 'Curiosity title.')],
@@ -160,7 +160,7 @@ V['pie'] = dict(
 
 V['harbour'] = dict(
     kind='hour', key='harbour', n='8', tab='Fish and chips', name='Fish and chips on the pier',
-    file='earnd-8-fish-and-chips-on-the-pier.mp4', thumb_pick='chef',
+    file='earnd-8-fish-and-chips-on-the-pier-v2.mp4', thumb_pick='chef',
     titles=[('A', 'Finish your work. The fish and chips wait. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Soft Rain and Late Night Keys | Pixel Art Harbour', 'Search title: the words people type.'),
             ('C', 'A quiet pier, a light drizzle, and one hour to earn your supper', 'Curiosity title.')],
@@ -177,7 +177,7 @@ V['harbour'] = dict(
 
 V['train'] = dict(
     kind='session', key='train', n='9', tab='Night train (3h)', name='The night train (3 hours)',
-    file='earnd-9-the-night-train-3-hours.mp4', thumb_pick='chef',
+    file='earnd-9-the-night-train-3-hours-v2.mp4', thumb_pick='chef',
     titles=[('A', 'All aboard, friend. Three hours tonight. | 3 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '3 Hour Study Timer with Breaks (50/10) | Night Train in the Snow, Cosy Music', 'Search title: the words people type.'),
             ('C', 'Three stops, three hours. Tea at every stop.', 'Curiosity title.')],
@@ -194,7 +194,7 @@ V['train'] = dict(
 
 V['campfire'] = dict(
     kind='session', key='campfire', n='10', tab='Campfire (5h)', name='Campfire under the stars (5 hours)',
-    file='earnd-10-campfire-under-the-stars-5-hours-v2.mp4', thumb_pick='chef',
+    file='earnd-10-campfire-under-the-stars-5-hours-v3.mp4', thumb_pick='chef',
     titles=[('A', 'Five hours under the stars, friend. | 5 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '5 Hour Study Timer with Breaks (50/10) | Campfire Under the Stars, Crackling Fire', 'Search title: the words people type.'),
             ('C', "Work by the fire for five hours. The s'mores are waiting.", 'Curiosity title.')],
@@ -211,7 +211,7 @@ V['campfire'] = dict(
 
 V['library'] = dict(
     kind='session', key='library', n='11', tab='Library (7h)', name='The library at night (7 hours)',
-    file='earnd-11-the-library-at-night-7-hours.mp4', thumb_pick='chef',
+    file='earnd-11-the-library-at-night-7-hours-v2.mp4', thumb_pick='chef',
     titles=[('A', "Seven hours, friend. Tea's on me. | 7 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '7 Hour Study Timer with Breaks (50/10) | Rainy Library at Night, Calm Music', 'Search title: the words people type.'),
             ('C', 'Seven hours in an old library while it rains. Can you finish?', 'Curiosity title.')],
@@ -228,7 +228,7 @@ V['library'] = dict(
 
 V['cider'] = dict(
     kind='hour', key='cider', n='12', tab='Cider farm', name='Cinnamon donuts at the cider farm',
-    file='earnd-12-cinnamon-donuts-at-the-cider-farm.mp4', thumb_pick='chef',
+    file='earnd-12-cinnamon-donuts-at-the-cider-farm-v2.mp4', thumb_pick='chef',
     titles=[('A', "The cider's hot. Finish your work, and the donuts are yours. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Cosy Autumn Folk Music | Harvest Moon Orchard Pixel Art', 'Search title: the words people type.'),
             ('C', 'Six cinnamon donuts, one hot cider, and one hour of work first', 'Curiosity title.')],
@@ -245,7 +245,7 @@ V['cider'] = dict(
 
 V['xmas'] = dict(
     kind='hour', key='xmas', n='13', tab='Christmas Eve', name='Christmas Eve by the tree',
-    file='earnd-13-christmas-eve-by-the-tree.mp4', thumb_pick='chef',
+    file='earnd-13-christmas-eve-by-the-tree-v2.mp4', thumb_pick='chef',
     titles=[('A', "Christmas Eve, friend. Snow's falling. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Christmas Study Timer with Music Box Music | Snowy Christmas Eve Pixel Art', 'Search title: the words people type.'),
             ('C', 'The gingerbread is ready. You have one hour of work first.', 'Curiosity title.')],
