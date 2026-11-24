@@ -13,7 +13,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 3 | Hot chocolate in the cabin | `earnd-3-hot-chocolate-in-the-cabin-v5.mp4` | 1:00:35 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v5.mp4) |
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v5.mp4` | 1:00:33 | 383 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v5.mp4) |
 | 5 | Pizza from the oven | `earnd-5-pizza-from-the-oven-v4.mp4` | 1:00:36 | 283 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v4.mp4) |
-| 6 | Three-course dinner (3 x 50 min work + 10 min break) | `earnd-three-course-dinner-v3.mp4` | 3:00:39 | 1159 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner-v3.mp4) |
+| 6 | Three-course dinner (3 x 50 min work + 10 min break) | `earnd-three-course-dinner-v4.mp4` | 3:00:39 | 1160 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner-v4.mp4) |
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill.mp4` | 1:00:34 | 152 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier.mp4` | 1:00:36 | 265 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier.mp4) |
 | 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours.mp4` | 3:00:36 | 810 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours.mp4) |
@@ -42,6 +42,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-5-pizza-from-the-oven-v2.mp4`
 - `earnd-5-pizza-from-the-oven-v3.mp4`
 - `earnd-three-course-dinner-v2.mp4`
+- `earnd-three-course-dinner-v3.mp4`
 - `earnd-three-course-dinner.mp4`
 
 ## sha256
@@ -51,7 +52,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-3-hot-chocolate-in-the-cabin-v5.mp4`: `cbea4b043db5054130507f796b72d053a49ff873be0cc0edef9fff74ab65848f` (281,192,512 bytes)
 - `earnd-4-ramen-in-the-alley-v5.mp4`: `2c9e86190b7634c22e2424b56c6ac476a206d65f837ee5e50095bea9587eae62` (383,071,849 bytes)
 - `earnd-5-pizza-from-the-oven-v4.mp4`: `d004684cf03eebb697b9a330197c70d29ff2cc42658a670d3414014dcbc35a88` (283,085,641 bytes)
-- `earnd-three-course-dinner-v3.mp4`: `d1b223b767bdce0ad4d070bccbb7a6786e0253127b659381a6301880b0601f83` (1,159,491,312 bytes)
+- `earnd-three-course-dinner-v4.mp4`: `43c8c5f419cb46ebc8faca20ac88bb7f215ed82d29a9115a518a3fb7d6c3b524` (1,159,782,019 bytes)
 - `earnd-7-apple-pie-on-the-windowsill.mp4`: `84039fbf8da052bdf62879c5b6d627c19177385db1fbf61d8d798821be73495b` (152,115,616 bytes)
 - `earnd-8-fish-and-chips-on-the-pier.mp4`: `7758cbe387ef2ba79e2770eac38be2ac54f0b6705a71bf1d2aebae95b7857fdf` (265,226,035 bytes)
 - `earnd-9-the-night-train-3-hours.mp4`: `2d308c4f55671f1e3c5eae65455cf8bac38cea142aeb3286030c76c62df393cd` (810,491,463 bytes)
