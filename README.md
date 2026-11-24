@@ -16,6 +16,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 6 | Three-course dinner (3 x 50 min work + 10 min break) | `earnd-three-course-dinner-v3.mp4` | 3:00:39 | 1159 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner-v3.mp4) |
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill.mp4` | 1:00:34 | 152 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier.mp4` | 1:00:36 | 265 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier.mp4) |
+| 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours.mp4` | 3:00:36 | 810 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours.mp4) |
 
 ## Earlier versions (old sound, do not upload)
 
@@ -42,5 +43,6 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-three-course-dinner-v3.mp4`: `d1b223b767bdce0ad4d070bccbb7a6786e0253127b659381a6301880b0601f83` (1,159,491,312 bytes)
 - `earnd-7-apple-pie-on-the-windowsill.mp4`: `84039fbf8da052bdf62879c5b6d627c19177385db1fbf61d8d798821be73495b` (152,115,616 bytes)
 - `earnd-8-fish-and-chips-on-the-pier.mp4`: `7758cbe387ef2ba79e2770eac38be2ac54f0b6705a71bf1d2aebae95b7857fdf` (265,226,035 bytes)
+- `earnd-9-the-night-train-3-hours.mp4`: `2d308c4f55671f1e3c5eae65455cf8bac38cea142aeb3286030c76c62df393cd` (810,491,463 bytes)
 
 The engine, stills, prompts, skill and upload kit are on the branch `earnd-kit`. The upload kit page: https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
