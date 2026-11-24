@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Economics of X Upload Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
+<style>
+/* Layout: the film's dark stage as a working checklist. A sticky bar with the channel mark and three tabs; one column of
+   numbered Studio steps, each with copy boxes; a contact sheet for thumbnails. One visual world, so one theme. */
+:root {
+  color-scheme: dark;
+  --stage: #15120F;
+  --panel: #1D1915;
+  --panel-2: #25201A;
+  --line: #3A2F22;
+  --cream: #F4EFE6;
+  --muted: #B5AA98;
+  --dim: #857B6B;
+  --marker: #FFD23F;
+  --ink: #1B1713;
+  --bad: #F08A6B;
+  --face: 'Figtree', 'Avenir Next', 'Segoe UI', system-ui, sans-serif;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--stage); color: var(--cream); font: 16px/1.55 var(--face); }
+a { color: var(--marker); text-underline-offset: 3px; }
+button { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--marker); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+
+.top { position: sticky; top: 0; z-index: 10; background: color-mix(in srgb, var(--stage) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 12px; padding: 14px 0 6px; flex-wrap: wrap; }
+.x { width: 30px; height: 30px; border-radius: 6px; background: var(--marker); color: var(--ink); display: grid; place-items: center; font-weight: 800; font-size: 20px; line-height: 1; }
+.brand b { font-weight: 800; font-size: 19px; letter-spacing: -0.01em; }
+.brand span { color: var(--dim); font-size: 13.5px; }
+.tabs { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { background: none; border: 0; border-bottom: 3px solid transparent; padding: 9px 14px 10px; color: var(--muted); cursor: pointer; white-space: nowrap; font-weight: 600; font-size: 15px; }
+.tab:hover { color: var(--cream); }
+.tab[aria-selected="true"] { color: var(--cream); border-bottom-color: var(--marker); }
+
+main { padding: 30px 0 90px; }
+h1 { font-weight: 800; font-size: clamp(27px, 4.4vw, 40px); line-height: 1.12; letter-spacing: -0.02em; margin: 0 0 10px; text-wrap: balance; }
+h2 { font-weight: 800; font-size: 21px; letter-spacing: -0.01em; margin: 38px 0 12px; text-wrap: balance; }
+h3 { font-size: 17px; font-weight: 600; margin: 0; }
+p { margin: 0 0 10px; max-width: 68ch; }
+.lede { color: var(--muted); }
+.facts { display: flex; flex-wrap: wrap; gap: 8px; margin: 14px 0 0; }
+.fact { font-size: 13.5px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 11px; color: var(--muted); background: var(--panel); font-variant-numeric: tabular-nums; }
+.fact b { color: var(--cream); font-weight: 600; }
+.note { border-left: 3px solid var(--marker); background: var(--panel); padding: 12px 14px; border-radius: 0 6px 6px 0; margin: 14px 0; color: var(--muted); }
+.note p:last-child { margin: 0; }
+
+.steps { display: grid; gap: 12px; }
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 16px 18px 18px; min-width: 0; }
+.step.done { opacity: .55; }
+.step-head { display: grid; grid-template-columns: 34px 1fr auto; gap: 12px; align-items: start; }
+.num { font-weight: 800; font-size: 14px; color: var(--ink); background: var(--marker); border-radius: 50%; width: 28px; height: 28px; display: grid; place-items: center; font-variant-numeric: tabular-nums; }
+.where { color: var(--dim); font-size: 13.5px; margin-top: 2px; }
+.tick { display: flex; align-items: center; gap: 7px; font-size: 13.5px; color: var(--muted); cursor: pointer; user-select: none; white-space: nowrap; }
+.tick input { width: 17px; height: 17px; accent-color: var(--marker); }
+.step-body { margin: 14px 0 0 46px; min-width: 0; }
+@media (max-width: 560px) { .step-body { margin-left: 0; } }
+
+.field { border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); margin: 10px 0; min-width: 0; }
+.field-top { display: flex; align-items: center; gap: 10px; padding: 7px 8px 7px 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.lab { font-size: 12.5px; color: var(--muted); letter-spacing: .05em; text-transform: uppercase; font-weight: 600; }
+.sp { flex: 1; }
+.count { font-size: 12.5px; color: var(--dim); font-variant-numeric: tabular-nums; }
+.count.over { color: var(--bad); }
+.text { margin: 0; padding: 11px 13px; white-space: pre-wrap; overflow-wrap: anywhere; font: 14.5px/1.55 var(--face); max-height: 340px; overflow: auto; }
+.text.short { max-height: none; }
+.btn { background: var(--panel); border: 1px solid var(--line); color: var(--cream); border-radius: 6px; padding: 5px 12px; font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; }
+.btn:hover { border-color: var(--marker); }
+.btn.did { background: var(--marker); border-color: var(--marker); color: var(--ink); }
+
+.titles { display: grid; gap: 8px; }
+.title-row { display: grid; grid-template-columns: 30px 1fr auto; gap: 12px; align-items: start; border: 1px solid var(--line); border-radius: 8px; background: var(--panel-2); padding: 12px; }
+.ab { font-weight: 800; font-size: 19px; color: var(--marker); line-height: 1.2; }
+.title-row .t { font-weight: 600; font-size: 17px; line-height: 1.3; }
+.why { color: var(--muted); font-size: 14px; margin-top: 4px; }
+.side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.spares { color: var(--muted); font-size: 14.5px; margin-top: 10px; }
+
+.kv { display: grid; grid-template-columns: minmax(150px, 240px) 1fr; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.kv > div { padding: 9px 13px; border-top: 1px solid var(--line); min-width: 0; font-size: 15px; }
+.kv > div:nth-child(-n+2) { border-top: 0; }
+.kv .k { color: var(--muted); background: var(--panel-2); }
+@media (max-width: 560px) { .kv { grid-template-columns: 1fr; } .kv .v { border-top: 0; padding-top: 0; } }
+.chap { columns: 2 260px; column-gap: 28px; margin: 6px 0 0; padding: 0; list-style: none; font-size: 15px; }
+.chap li { break-inside: avoid; padding: 2px 0; }
+.chap b { color: var(--marker); font-weight: 600; font-variant-numeric: tabular-nums; display: inline-block; min-width: 3.4em; }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(270px, 1fr)); gap: 16px; }
+.thumb { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; overflow: hidden; }
+.thumb img, .art img { display: block; width: 100%; height: auto; max-width: 100%; }
+.thumb .cap { padding: 11px 13px 13px; }
+.thumb .id { font-weight: 800; color: var(--marker); font-size: 14px; }
+.thumb .words { font-weight: 600; margin: 2px 0 4px; }
+.thumb .file { color: var(--dim); font-size: 12.5px; overflow-wrap: anywhere; margin-top: 6px; }
+.art { display: grid; grid-template-columns: 150px 1fr; gap: 16px; align-items: start; margin: 12px 0; }
+.art .sq { display: grid; gap: 10px; }
+.art img { border-radius: 8px; border: 1px solid var(--line); }
+@media (max-width: 560px) { .art { grid-template-columns: 1fr; } .art .sq { grid-template-columns: 1fr 1fr; } }
+[hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<div class="top"><div class="wrap">
+  <div class="brand"><div class="x" aria-hidden="true">X</div><b>Economics of X</b><span id="built"></span></div>
+  <div class="tabs" role="tablist" id="tabs"></div>
+</div></div>
+<main class="wrap" id="main"></main>
+<script>
+const KIT = /*KIT*/;
+const TABS = [['film', "McDonald's film"], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
+const $ = (h) => { const t = document.createElement('template'); t.innerHTML = h.trim(); return t.content.firstChild; };
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const store = { get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }, set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} } };
+
+function copyText(text, btn) {
+  const done = () => { const o = btn.textContent; btn.textContent = 'Copied'; btn.classList.add('did'); setTimeout(() => { btn.textContent = o; btn.classList.remove('did'); }, 1400); };
+  const fallback = () => { const ta = document.createElement('textarea'); ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0'; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); done(); } catch (e) { btn.textContent = 'Select and copy by hand'; } ta.remove(); };
+  try { navigator.clipboard.writeText(text).then(done, fallback); } catch (e) { fallback(); }
+}
+function field(label, text, limit, short) {
+  const n = text.length;
+  const el = $(`<div class="field"><div class="field-top"><span class="lab">${esc(label)}</span><span class="sp"></span><span class="count ${limit && n > limit ? 'over' : ''}">${n.toLocaleString()}${limit ? ' / ' + limit.toLocaleString() : ''} characters</span><button class="btn" type="button">Copy</button></div><pre class="text ${short ? 'short' : ''}"></pre></div>`);
+  el.querySelector('pre').textContent = text;
+  el.querySelector('button').addEventListener('click', (e) => copyText(text, e.currentTarget));
+  return el;
+}
+function step(n, title, where, build) {
+  const id = 'eox-step-' + n;
+  const el = $(`<section class="step"><div class="step-head"><div class="num">${n}</div><div><h3>${esc(title)}</h3><div class="where">${esc(where)}</div></div><label class="tick"><input type="checkbox" id="${id}"> Done</label></div><div class="step-body"></div></section>`);
+  const cb = el.querySelector('input');
+  cb.checked = store.get(id) === '1'; el.classList.toggle('done', cb.checked);
+  cb.addEventListener('change', () => { store.set(id, cb.checked ? '1' : '0'); el.classList.toggle('done', cb.checked); });
+  build(el.querySelector('.step-body'));
+  return el;
+}
+function kv(rows) { const el = $('<div class="kv"></div>'); rows.forEach(([k, v]) => { el.appendChild($(`<div class="k">${esc(k)}</div>`)); el.appendChild($(`<div class="v">${esc(v)}</div>`)); }); return el; }
+const p = (t) => $(`<p>${t}</p>`);
+
+function film() {
+  const m = document.createDocumentFragment();
+  const f = KIT.film;
+  m.appendChild($(`<h1>The Economics of Owning a McDonald's</h1>`));
+  m.appendChild($(`<p class="lede">Everything YouTube Studio asks for, in the order it asks. Copy each box, tick the step, move on.</p>`));
+  const facts = $('<div class="facts"></div>');
+  const add = (k, v) => facts.appendChild($(`<span class="fact">${esc(k)} <b>${esc(v)}</b></span>`));
+  if (f.ready) { add('Length', f.length); add('Size', (f.bytes / 1048576).toFixed(0) + ' MB'); }
+  add('Picture', '1920 × 1080, 30 fps'); add('Chapters', KIT.chapters.length); add('Caption cues', KIT.srt_cues); add('Photos credited', KIT.n_credits);
+  m.appendChild(facts);
+  const s = $('<div class="steps" style="margin-top:22px"></div>');
+  let n = 0;
+  s.appendChild(step(++n, 'Upload the film', 'Studio › Create › Upload videos', (b) => {
+    b.appendChild(kv([['File', KIT.master_name], ['Where it is', 'The video-assets repository on GitHub, branch economics-of-x-masters (stored with Git LFS). Open the file there and press Download.'],
+      ['Length and size', f.ready ? `${f.length} · ${f.bytes.toLocaleString()} bytes` : 'Filled in when the film is rendered'], ['SHA-256', f.ready ? f.sha256 : 'Filled in when the film is rendered']]));
+    b.appendChild(p(`<a href="${esc(KIT.git_master)}">Open the masters branch on GitHub</a>. Upload the full-size file: do not re-export or shrink it.`));
+  }));
+  s.appendChild(step(++n, 'Title', 'Details › Title (100 characters at most)', (b) => {
+    const t = $('<div class="titles"></div>');
+    KIT.titles.forEach(([ab, title, why]) => {
+      const r = $(`<div class="title-row"><div class="ab">${esc(ab)}</div><div><div class="t">${esc(title)}</div><div class="why">${esc(why)}</div></div><div class="side"><button class="btn" type="button">Copy</button><span class="count">${title.length} / 100</span></div></div>`);
+      r.querySelector('button').addEventListener('click', (e) => copyText(title, e.currentTarget));
+      t.appendChild(r);
+    });
+    b.appendChild(t);
+    b.appendChild($(`<div class="spares">Spares: ${KIT.spares.map(esc).join(' &nbsp;|&nbsp; ')}</div>`));
+  }));
+  s.appendChild(step(++n, 'Description', 'Details › Description (5,000 characters at most)', (b) => {
+    b.appendChild(field('Description', KIT.description, 5000));
+    b.appendChild(p('It carries the chapters, the sources, the "Photo credits upon request" line, the AI-voice note and the disclaimer. The chapters, for reference:'));
+    const ul = $('<ul class="chap"></ul>');
+    KIT.chapters.forEach(([a, c]) => ul.appendChild($(`<li><b>${esc(a)}</b>${esc(c)}</li>`)));
+    b.appendChild(ul);
+  }));
+  s.appendChild(step(++n, 'Thumbnail', 'Details › Thumbnail › Upload file', (b) => {
+    b.appendChild(p(esc(KIT.thumb_note)));
+    b.appendChild(p('All six are on the <a href="#thumbnails">Thumbnails</a> tab, and in the kit folder under img/.'));
+  }));
+  s.appendChild(step(++n, 'Audience and the other settings', 'Details › Audience, then Show more', (b) => { b.appendChild(kv(KIT.settings)); }));
+  s.appendChild(step(++n, 'Tags', 'Details › Show more › Tags (500 characters at most)', (b) => { b.appendChild(field('Tags', KIT.tags, 500, true)); }));
+  s.appendChild(step(++n, 'Captions', 'Subtitles › Add language › English › Add › Upload file › With timing', (b) => {
+    b.appendChild(p(`Upload <b>captions/EconomicsOfX_McDonalds_EN.srt</b> from the kit folder: ${KIT.srt_cues} cues, two lines at most, 42 characters a line. The same text is here if you would rather paste it into a new .srt file.`));
+    b.appendChild(field('Captions (.srt)', KIT.srt));
+  }));
+  s.appendChild(step(++n, 'End screen and cards', 'Video elements › Add an end screen · Add cards', (b) => { b.appendChild(kv([['End screen', KIT.end_screen], ['Cards', KIT.cards]])); }));
+  s.appendChild(step(++n, 'Publish', 'Visibility', (b) => {
+    b.appendChild(p('Wait until the Checks step shows no issues and HD processing has finished, then set Public (or schedule it). Watch the first minute on your phone once before sharing the link.'));
+  }));
+  s.appendChild(step(++n, 'Pin the first comment', 'On the watch page, right after publishing', (b) => {
+    b.appendChild(p('Post the comment, pin it, then post the two replies under it. The second reply is where the photographers are credited, so the description can keep its single "upon request" line.'));
+    b.appendChild(field('Pinned comment', KIT.pinned, 10000, true));
+    b.appendChild(field('Reply 1: sources with links', KIT.sources, 10000));
+    b.appendChild(field('Reply 2: photo credits', KIT.credits, 10000));
+  }));
+  m.appendChild(s);
+  return m;
+}
+function thumbnails() {
+  const m = document.createDocumentFragment();
+  m.appendChild($('<h1>Thumbnails</h1>'));
+  m.appendChild($(`<p class="lede">${esc(KIT.thumb_note)}</p>`));
+  m.appendChild($('<div class="note"><p>Each file is 1920 × 1080 (under 2 MB) and sits in the kit folder under img/. To save one from this page, press and hold it or right-click it.</p></div>'));
+  const g = $('<div class="grid"></div>');
+  KIT.thumbs.forEach((t) => g.appendChild($(`<figure class="thumb" style="margin:0"><img src="${esc(t.file)}" alt="Thumbnail ${esc(t.id)}: ${esc(t.words)}" loading="lazy"><figcaption class="cap"><div class="id">${esc(t.id)}</div><div class="words">${esc(t.words)}</div><div class="why">${esc(t.why)}</div><div class="file">${esc(t.file)}</div></figcaption></figure>`)));
+  m.appendChild(g);
+  return m;
+}
+function channel() {
+  const m = document.createDocumentFragment();
+  const c = KIT.page;
+  m.appendChild($('<h1>Channel page</h1>'));
+  m.appendChild($('<p class="lede">Set once, in Studio › Customisation and Settings › Upload defaults.</p>'));
+  m.appendChild(kv([['Name', c.name], ['Handle', c.handle]].concat(c.setup)));
+  m.appendChild($('<h2>Artwork</h2>'));
+  m.appendChild($(`<div class="art"><div class="sq"><img src="img/EconomicsOfX_profile_picture_800.png" alt="Profile picture: an ink X on marker yellow"><img src="img/EconomicsOfX_watermark_300.png" alt="Video watermark"></div><img src="img/EconomicsOfX_banner_2560x1440.jpg" alt="Channel banner"></div>`));
+  m.appendChild($('<h2>Words</h2>'));
+  m.appendChild(field('Channel description, version A', c.descA, 1000));
+  m.appendChild(field('Channel description, version B', c.descB, 1000));
+  m.appendChild(field('Channel keywords', c.keywords, 500, true));
+  m.appendChild(field('Upload default: description block', c.defaults, 5000));
+  m.appendChild($('<h2>What comes next</h2>'));
+  m.appendChild($(`<div class="note"><p>${esc(c.plan)}</p></div>`));
+  m.appendChild(p(`The engine, the playbook and every source file are on the <a href="${esc(KIT.git_kit)}">economics-of-x-kit branch</a>.`));
+  return m;
+}
+const VIEWS = { film, thumbnails, channel };
+function show() {
+  const h = (location.hash || '').replace('#', '');
+  const v = VIEWS[h] ? h : 'film';
+  document.querySelectorAll('.tab').forEach((t) => t.setAttribute('aria-selected', t.dataset.v === v ? 'true' : 'false'));
+  const main = document.getElementById('main');
+  main.replaceChildren(VIEWS[v]());
+  window.scrollTo(0, 0);
+}
+document.getElementById('built').textContent = 'Upload kit · built ' + KIT.built;
+TABS.forEach(([v, label]) => {
+  const b = $(`<button class="tab" role="tab" type="button" data-v="${v}">${esc(label)}</button>`);
+  b.addEventListener('click', () => { if (location.hash === '#' + v) show(); else location.hash = v; });
+  document.getElementById('tabs').appendChild(b);
+});
+window.addEventListener('hashchange', show);
+show();
+</script>
+</body>
+</html>

@@ -5,7 +5,8 @@ sys.path.insert(0, '/home/claude/eco/engine')
 from t2 import *
 import t2 as T2
 
-M3 = json.load(open(f'{ROOT}/vo3/marks3.json'))
+import os
+M3 = json.load(open(os.environ.get('ECO_MARKS', f'{ROOT}/vo3/marks3.json')))      # the 20-minute cut sets ECO_MARKS to vo4/marks4.json
 DUR3 = M3['END']['cue']
 
 

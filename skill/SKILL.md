@@ -66,7 +66,9 @@ McDonald's drawings, as the model for future films: a fries carton of 20 fries w
 
 - **Voice on the page:** second person, present tense, short lines. One thought per line; each line is its own paragraph in the text sent to ElevenLabs (the line breaks become the pauses). Questions and one-word turns are welcome ("Right?", "Well.", "It can be."). End chapters on a line that lands ("The burgers made McDonald's famous." / "The leases made it rich.").
 - **Structure that worked:** cold open on one concrete number; the promise ("Let's open the books."); follow one dollar through the business; the twist (who really gets paid); history of how it got that way; the machine today from the company's side; what it takes to get in; how the rules change; the top of the ladder; a plain verdict that ends on one short line.
-- **Pace:** Trevor reads about 2.7 words a second; with air the film runs about 135 words a minute. 10 minutes is about 1,350 words; 20 minutes about 2,700.
+- **Pace:** Trevor reads about 2.8 words a second; with air the film runs about 140 to 145 words a minute. 10 minutes is about 1,450 words; 20 minutes about 2,900. The 19:18 McDonald's film is 2,798 words, 266 lines, 16 takes.
+- **Going deeper (how the 10:40 film became 19:18):** do not stretch what is there. Add chapters, each answering one question the short film left open, each with its own hard number and its own source: the spread behind the average (busiest, slowest, median); the small print behind the headline figure (what it leaves out); the loan (a worked example, marked as our assumption); wages and one law that moved them; what the owner cannot control (fees, national deals, with one dispute told start to finish); a rival that does the opposite deal; what investors wanted; a bad year and who carried it; the whole thing added up over the life of the contract. One of them should be fair to the company (here: McDonald's deferred a billion dollars of rent in 2020 and US owners' cash flow hit a record).
+- **Our own arithmetic** (a daily figure from a yearly one, a loan repayment, a 20-year total) is allowed when every input is sourced: say it is an example in the line, and mark it on screen ("our assumption", "our estimate", "at today's numbers"). List it under "our own arithmetic" in the sources.
 - **Numbers for speech:** write "4 million dollars", "1.9 percent", "8 and a half billion dollars", "2,520 restaurants". Avoid names he may mispronounce ("near Chicago", not "Des Plaines"); put the exact name on screen instead.
 - **Facts:** search before writing; never from memory. Prefer primary sources (annual report, franchise disclosure document, the company's own pages, court or regulator pages), then trade press. Every number on screen needs a source in the notes. Say "about" when rounding. If a figure is only reported, the line says so. Keep a list of anything that came from a secondary summary and tell Gio.
 - **Quotes on screen:** exact words, short, attributed with who and when.
@@ -79,7 +81,7 @@ McDonald's drawings, as the model for future films: a fries carton of 20 fries w
 1. Split the script into takes of at most about 1,500 characters at chapter turns. Generate each once (`creative_generate_speech`, the ids above, `generations_count: 1`). Never repeat a call to retry; it charges again. About 1 credit per character.
 2. Get each take's URL with `creative_get_generations` (small result; `creative_get_flow_run_status` returns a very large one).
 3. The cloud workspace cannot reach `elevenlabsusercontent.com`. Download on Gio's computer instead: `device_bash` with `curl` into a connected folder, then `device_stage_files`. If no computer is linked, ask Gio to attach the files.
-4. Timing without a transcript: `engine/align3.py` predicts each sentence's length with a local voice (kokoro-onnx), finds the pauses in Trevor's take, and picks the pauses that best match, first per line, then per sentence inside a line. Check its report: line pauses should all be above about 0.3 s and no line should be more than about 35% off its prediction.
+4. Timing without a transcript (`engine/align4.py` runs the same method on a second script file): `engine/align3.py` predicts each sentence's length with a local voice (kokoro-onnx), finds the pauses in Trevor's take, and picks the pauses that best match, first per line, then per sentence inside a line. Check its report: line pauses should all be above about 0.3 s and no line should be more than about 35% off its prediction.
 5. `engine/marks3.py` lays lines on the film timeline: natural pause times a scale (about 1.1 to 1.7), minimum 0.55 s, a 2.6 to 3.4 s breath before each chapter, and it solves the scale to hit a target length. Scenes read cue times from the marks file, so retiming never needs scene edits.
 6. Voice is cut per line at the quiet points and placed so its first sound is on the cue.
 
@@ -88,7 +90,9 @@ McDonald's drawings, as the model for future films: a fries carton of 20 fries w
 - Only photos of the actual subject. Sources: Wikimedia Commons (public domain, CC0, CC BY, CC BY-SA), Library of Congress (the John Margolies roadside archive is public domain and superb for American chains), Unsplash only when the place is clearly the real one.
 - Search with the Commons API from Gio's computer (`engine/tools/cs.py`), `filetype:bitmap`, `intitle:` or `incategory:"... restaurants in <state>"`. Keep landscape images at least 2,000 px wide.
 - Download thumbnails only at Wikimedia's standard sizes (1920 or 3840 px wide) with a descriptive User-Agent and 4 s between requests (`engine/tools/dl3.py`). Originals and odd sizes get HTTP 429.
-- No photo twice. Label a place only when the file's own description gives it. Avoid shots where strangers' faces are prominent.
+- No photo twice. Label a place only when the file's own description gives it, and check the label against the Commons file title before rendering (a file saved as `msantafe` was Santa Fe, New Mexico, not Santa Fe Springs, California: caught only by re-reading the download list). Avoid shots where strangers' faces are prominent.
+- A photo of one restaurant beside a claim about a different one misleads. For "the busiest restaurant", "a restaurant that closed" and the like, use a drawing or a number unless the photo really is that place. Dated photos are gold when the date matters (a restaurant on 25 March 2020 for the pandemic line).
+- Budget about one new photo every 10 seconds of film: the 19:18 cut uses 109. Search by state category to get variety, download 60 or so, look at contact sheets, keep about 50.
 - Keep a credits file in order of appearance (title, author, licence). CC BY and BY-SA ask for credit: the description carries Gio's "Photo credits upon request" line and the full list goes in the reply under the pinned comment.
 - If the computer is not linked: the cloud browser can capture an image through `i0.wp.com/upload.wikimedia.org/...?crop=x,y,w,h&w=882` with the viewport at 884x992 (captures are 1:1 at that size); two halves make a 1764 px frame. The SEC and mcdonalds.com refuse that browser; do not work around it, typeset the real figures instead (WebFetch can read SEC filings).
 
@@ -106,8 +110,14 @@ McDonald's drawings, as the model for future films: a fries carton of 20 fries w
 - Before any render: draw stills at the busiest moments (`python3 engine/t3.py stills <times> <tag> <cols>`) and look at the sheets.
 - Join with the concat demuxer and `-c copy`; add sound with `-c:v copy`. Segment boundaries must fall on whole frames (t x 30 an integer).
 - To change one scene later: render just that range, re-encode the neighbours of the old file with `-ss/-t` at crf 16, check frame counts add up, concat.
-- To extend an approved film: keep the old segments, render only from the first changed second, rebuild the soundtrack with the old part made by the same code in the same order (the mix of the approved minutes must not move).
-- Memory: the audio build at 48 kHz for 10+ minutes uses several GB; do not run it while two renders are going.
+- To extend an approved film (done for the 19:18 cut, see `engine/marks4.py`, `engine/t4.py`, `engine/audio_t4.py`):
+  1. New lines go in their own script file with new id letters. `marks4.py` keeps every approved cue, lays the new chapters after the insertion point with the same gap scale as the approved cut (recovered from its marks), and moves the closing chapter by one fixed shift.
+  2. Scenes read cues from the marks file named in `ECO_MARKS`, so the old scene list follows the new timeline by itself. Pin any old scene whose end time was the start of a moved chapter to its old end time, or its camera move changes.
+  3. Picture: find a keyframe just after the last approved word (`ffprobe -show_entries packet=pts_time,flags`), keep the old segment up to it with `-frames:v N -c copy` (no re-encode; `-t` with copy can leave two extra frames), and render only from that frame on. Compare one frame each side of the join with the old file.
+  4. Sound: do not rebuild the approved mix. Keep its samples up to the join, build only the new chapters in a window of their own, and paste the approved ending back, moved by the same shift. Make both joins 0.3 s crossfades inside the chord that ends a chapter, where old and new audio are the same notes. Check with `np.array_equal` that the kept parts are identical.
+- A number scene's small line must change at the moment its number changes, not after the count: otherwise a new figure sits over the old label for a second.
+- Memory: the audio build at 48 kHz for 10+ minutes uses several GB; do not run it while two renders are going. Building only the new window (above) keeps a 20-minute film inside the same memory as a 10-minute one.
+- A program left running after a reply ends is stopped within minutes. Stay in the turn while a render runs (write the kit, the notes, the captions), and poll.
 
 ## 10. Checks before it goes out
 
@@ -122,7 +132,9 @@ McDonald's drawings, as the model for future films: a fries carton of 20 fries w
 - To put a big file on Gio's computer: `split -b 88M`, send the pieces, `device_commit_files` them into a connected folder, `cat` them together with `device_bash`, compare sha256.
 - Always alongside the film: the upload kit (section 12).
 
-## 12. Upload kit (one page per channel, `upload-kit/index.html`, built by `upload-kit/source/build.py` from `content.py`)
+## 12. Upload kit (`kit/upload-kit/`, built by `engine/kit4.py` from `engine/kit4_content.py` and `engine/kit4_template.html`)
+
+The kit is a folder (`index.html`, `img/`, `captions/`, `text/`) published as an artifact from files, so Gio gets one link; the same folder goes on the kit branch and on his computer. The page has three tabs: the film (ten numbered Studio steps with Copy buttons, character counts and a Done tick each), Thumbnails, Channel page. Build it last, from the final marks, so chapters and captions match the film; run `kit4.py` again after the film file exists so length, size and SHA-256 are filled in.
 
 Per film, in the order YouTube Studio asks:
 
@@ -131,10 +143,10 @@ Per film, in the order YouTube Studio asks:
 - **Thumbnails:** six per film at 1920x1080, made in code (`engine/kit_art.py`): four on real photos with at most five words in Figtree 800 (cream plus one accent word or number), two on the film's own drawings. Words must not sit on the subject of the photo.
 - **Description:** two short paragraphs of hook; `CHAPTERS` (from the marks file); `SOURCES` in prose; `PHOTOS` line ("Photo credits upon request."); `ABOUT ECONOMICS OF X`; the AI line ("Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic."); `DISCLAIMER` (independent channel, not affiliated with or endorsed by the company, names and logos belong to their owners, figures are the latest published at the time of release, information and entertainment, not financial advice); three hashtags.
 - **Tags:** comma separated, at most 500 characters.
-- **Pinned comment:** one yes-or-no question about the film plus "tell me which business I should break down next". **Reply under it:** the full source list with links, then the full photo credits.
-- **Captions:** `.srt` from the script and marks, two lines of at most 42 characters, numbers as digits.
+- **Pinned comment:** one yes-or-no question about the film plus "tell me which business I should break down next". **Replies under it:** first the full source list with links (including a short "our own arithmetic" list), then the full photo credits. Two replies, because one comment holds 10,000 characters.
+- **Captions:** `.srt` from the script and marks, two lines of at most 42 characters, numbers as digits. A sentence that cannot fit two lines is cut near its middle, after a comma when one is close, with the time shared by length. Check: no line over 42, no overlap, no cue under half a second.
 - **Studio settings:** not made for kids; no age restriction; no paid promotion; altered content: yes (realistic AI voice); category Education; language English; caption certification "never aired on television in the U.S."; comments on with review hold; standard licence; allow remixing.
-- **End screen:** on the closing photo (the last 6 to 8 seconds).
+- **End screen:** on the closing photo (the last 10 seconds: one "Best for viewer" video and Subscribe, kept clear of the sign and the title).
 - **Channel page:** name, description, keywords, banner 2560x1440 (text inside the centre 1546x423), profile picture 800x800, watermark 300x300, all drawn in code. The channel mark is an ink X on a block of marker yellow `#FFD23F`.
 
 ## 13. Traps already hit
@@ -146,3 +158,8 @@ Per film, in the order YouTube Studio asks:
 - A first scene in a list never gets its dissolve: keep the previous scene in the list when rendering from a mid-point.
 - Do not put a full stop inside a partial quote; do not label a place you have not confirmed.
 - When Gio says a cut is perfect, the next request is always "more of exactly that".
+- The scripts on Gio's computer (`$HOME/work/dl3.py`) may be older copies with a fixed output folder: check where files landed before staging them.
+- Search results age. Anything with a running count (a dividend streak, a store count, a wage) gets searched again on the day: the dividend streak had gone from 49 to 50 years between two sources a year apart.
+- The cloud machine can restart in the middle of a long render, and everything running stops. Render in pieces of a few minutes so a restart costs one piece. If it happens anyway, an unfinished mp4 still holds its frames: `engine/tools/recover.py` pulls them out (cut at the last keyframe), `engine/tools/remux.py` gives them their display order and writes an mp4 without re-encoding. Then check four things before trusting it: every frame matches a raw decode in order (`-f framemd5`), a hard cut lands on the expected frame, the joined film has a parameter set at every keyframe (seek to ten places and count decoder errors), and timestamps run 0, 1, 2 ... with no gaps.
+- When pulling one frame out of a film to compare, seek to just before its time (`-ss n/30 - 0.004`), not just after, or you get the next frame.
+- Keep the parameter sets of all segments identical or in-band: segments encoded in different sessions can differ by one byte, and a joined file then plays from the start but breaks on seeking.

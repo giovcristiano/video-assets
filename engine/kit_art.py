@@ -71,7 +71,7 @@ def draw_thumb(kind):
 
 def thumbs():
     T = {
-        'M01': photo_thumb('arch_hq', 0.8, 0.3, 1.3, [[('$4M', GOLD), (' in sales.', CREAM)], [('11¢', GOLD), (' is yours.', CREAM)]], 176, 'l'),
+        'M01': photo_thumb('arch_hq', 0.8, 0.3, 1.3, [[('$4M', GOLD), (' in sales.', CREAM)], [('11¢', GOLD), (' is yours.', CREAM)]], 158, 'l'),
         'M02': photo_thumb('n_pylon', 0.22, 0.5, 1.45, [[('You don’t own', CREAM)], [('the ', CREAM), ('building.', GOLD)]], 150, 'l'),
         'M03': photo_thumb('fries_hq', 0.25, 0.4, 1.05, [[('The ', CREAM), ('landlord', GOLD)], [('always wins.', CREAM)]], 190, 'l'),
         'M04': photo_thumb('n_downey2', 0.15, 0.45, 1.0, [[('$4,000,000 in sales.', CREAM)], [('You keep ', CREAM), ('$450,000.', GOLD)]], 122, 'r'),
