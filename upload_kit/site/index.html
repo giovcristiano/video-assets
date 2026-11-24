@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>earnd Upload Kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=VT323&family=Atkinson+Hyperlegible:wght@400;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: the chef's counter at night. You work down the list, he ticks it off.
+   IDEA: everything you copy sits in his parchment dialogue box with a tab naming the field; progress is the corner timer from the videos.
+   PICTURE: the thumbnails and banners themselves, large, with Save buttons.
+   LAYOUT: night header with tabs, then one column of numbered Studio steps. One visual world, on purpose: night only. */
+:root{color-scheme:dark;
+  --night:#12172b; --deep:#0c1020; --panel:#1b2240; --line:#2e3761; --text:#eef0fa; --mute:#aab1cf;
+  --parch:#f1e3bd; --parch-edge:#c9b27c; --ink:#34241c; --rust:#964a28; --amber:#ffd682; --ok:#7fd49a;
+  --display:"VT323",ui-monospace,Menlo,monospace; --body:"Atkinson Hyperlegible",system-ui,sans-serif}
+*{box-sizing:border-box;min-width:0}
+html{background:var(--night)}
+body{margin:0;background:var(--night);color:var(--text);font:17px/1.55 var(--body);overflow-x:clip}
+h1,h2,h3{font-family:var(--display);font-weight:400;line-height:1;text-wrap:balance;margin:0;letter-spacing:.5px}
+a{color:var(--amber)}
+header{background:var(--deep);border-bottom:4px solid var(--line);padding:22px max(5vw,16px) 0}
+.brand{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+.brand img{width:72px;height:72px;border-radius:50%;border:3px solid var(--amber);flex:none;image-rendering:pixelated}
+.brand h1{font-size:clamp(40px,6vw,64px);text-shadow:4px 4px 0 #1e120e}
+.brand p{margin:2px 0 0;color:var(--mute);max-width:60ch}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-top:18px}
+nav button{font:24px var(--display);border:0;border-radius:8px 8px 0 0;padding:10px 14px;min-height:44px;cursor:pointer;background:var(--panel);color:var(--mute)}
+nav button[aria-selected=true]{background:var(--night);color:var(--text);box-shadow:inset 0 4px 0 var(--amber)}
+nav button .n{color:var(--amber);margin-right:8px}
+nav button .c{margin-left:8px;font-size:20px;color:var(--mute)}
+main{counter-reset:s;max-width:1120px;margin:0 auto;padding:28px max(5vw,16px) 90px}
+.intro{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:end;margin-bottom:20px}
+.intro h2{font-size:clamp(38px,5vw,56px)}
+.intro p{margin:8px 0 0;color:var(--mute);max-width:68ch}
+.prog{text-align:right;font-family:var(--display);line-height:1}
+.prog small{display:block;color:var(--amber);font-size:24px;letter-spacing:1px}
+.prog b{font-weight:400;font-size:64px;text-shadow:4px 4px 0 #1e120e;font-variant-numeric:tabular-nums}
+.step{counter-increment:s;border-top:2px solid var(--line);padding:22px 0;display:grid;grid-template-columns:56px minmax(0,1fr);gap:14px}
+.num{font:40px var(--display);color:var(--amber);line-height:1;text-shadow:3px 3px 0 #1e120e}
+.num::before{content:counter(s,decimal-leading-zero)}
+.step.done .num{color:var(--ok)}
+.step h3{font-size:32px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.step h3 label{margin-left:auto;font:400 15px var(--body);display:flex;gap:8px;align-items:center;cursor:pointer;color:var(--mute)}
+.step h3 input{width:22px;height:22px;accent-color:var(--ok)}
+.where{color:var(--mute);margin:4px 0 12px;font-size:15.5px;max-width:75ch}
+/* the chef's dialogue box */
+.say{position:relative;background:var(--parch);color:var(--ink);border:4px solid var(--parch-edge);box-shadow:0 0 0 3px #1e120e,6px 6px 0 3px rgba(0,0,0,.35);margin:30px 3px 16px;padding:16px 16px 14px}
+.say>.tab{position:absolute;left:14px;top:-27px;background:var(--parch);color:var(--rust);border:4px solid var(--parch-edge);border-bottom:0;box-shadow:0 -3px 0 0 #1e120e,-3px 0 0 0 #1e120e,3px 0 0 0 #1e120e;font:22px var(--display);letter-spacing:2px;padding:1px 10px 0}
+.say .t{font:26px/1.15 var(--display);overflow-wrap:anywhere}
+.say small{display:block;font:14px var(--body);color:#6b5646;margin-top:4px}
+.say pre{white-space:pre-wrap;font:14px/1.5 ui-monospace,Menlo,monospace;margin:0;max-height:340px;overflow:auto;color:var(--ink)}
+.say .btns{margin-top:12px}
+.row{display:flex;gap:12px;align-items:flex-start}
+.row .t{flex:1}
+.btns{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+button.cp,button.sv{font:22px var(--display);border:3px solid #1e120e;background:var(--rust);color:#fff6e6;border-radius:4px;padding:6px 14px;min-height:44px;cursor:pointer;flex:none;white-space:nowrap;box-shadow:3px 3px 0 rgba(0,0,0,.35)}
+button.sv{background:var(--ink)}
+button.cp.ok{background:#2f7d4b}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--amber);outline-offset:2px}
+.meta{color:var(--mute);font-size:14px}.say .meta{color:#6b5646}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,320px),1fr));gap:16px;margin-top:10px}
+figure{margin:0;background:var(--panel);border:3px solid var(--line);overflow:hidden}
+figure.pick{border-color:var(--amber)}
+figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+figcaption{padding:10px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+figcaption b{flex:1;font-weight:700}
+.pill{font:20px var(--display);background:var(--amber);color:#1e120e;padding:0 8px;letter-spacing:1px}
+.pill.alt{background:var(--line);color:var(--text)}
+table{border-collapse:collapse;width:100%;font-size:15.5px}
+td,th{text-align:left;padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13px;color:var(--mute);font-weight:700}
+td:first-child{font-weight:700;width:32%}
+.warn{border-left:5px solid var(--amber);background:var(--panel);padding:12px 14px;margin:10px 0;max-width:80ch}
+.note{font-size:14.5px;color:var(--mute);max-width:80ch}
+ul,ol{padding-left:22px;margin:6px 0;max-width:80ch}li{margin:5px 0}
+.pp{display:flex;gap:18px;align-items:center;flex-wrap:wrap}
+.pp img{width:160px;height:160px;border-radius:50%;border:3px solid var(--line)}
+code{font:14px ui-monospace,Menlo,monospace;background:var(--panel);padding:1px 5px;border-radius:3px;overflow-wrap:anywhere}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--parch);color:var(--ink);padding:10px 16px;font:22px var(--display);border:3px solid #1e120e;opacity:0;pointer-events:none;transition:opacity .2s}
+.toast.on{opacity:1}
+@media(max-width:640px){.intro{grid-template-columns:1fr}.prog{text-align:left}.step{grid-template-columns:1fr}.num{display:none}
+  .row{flex-wrap:wrap}.row .cp{width:100%}td:first-child{width:auto}
+  .stack tr{display:grid;padding-block:8px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:2px 0}}
+@media(prefers-reduced-motion:reduce){.toast{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand">
+    <img src="img/profile_s.jpg" alt="earnd profile picture: the pixel art chef in front of a warm lamp">
+    <div><h1>earnd upload kit</h1><p>Six videos, every YouTube Studio field in the order Studio asks for it. Copy, paste, tick.</p></div>
+  </div>
+  <nav id="tabs" role="tablist"></nav>
+</header>
+<main id="view"></main>
+<div class="toast" id="toast" role="status"></div>
+<script type="application/json" id="data">{"videos": {"burger": {"n": "1", "tab": "Burger", "name": "Burger by the window", "kind": "hour", "file": "earnd-1-burger-by-the-window-v2.mp4", "length": "1:00:35", "titles": [["A", "Finish your work. This burger is yours. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."], ["B", "1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner", "Search title: the words people type."], ["C", "The chef won't serve this burger until you finish your work", "Curiosity title."]], "spares": ["60 minutes of work for one burger. Deal?", "Study with me at a rainy diner (1 hour timer, original music)"], "desc": "Sit down, friend. You've got work to do.\nFinish it, and this burger is yours.\n\nOne hour, one scene: rain running down the diner window, a cheeseburger and fries under the lamp, and soft original music that stays out of your way. The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours.\n\nHOW IT WORKS\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself a burger and fries.\n4. Like and subscribe to earnd :)\n\nCHAPTERS\n0:00 The chef sets the timer\n0:16 60 minutes of focus\n30:16 Halfway there\n1:00:16 Time's up. It's yours.\n\nGOOD FOR\nStudying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.\n\nABOUT EARND\nFinish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.\n\nCREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.\n\n#studywithme #studytimer #pixelart", "desc_bytes": 1464, "chapters": "0:00 The chef sets the timer\n0:16 60 minutes of focus\n30:16 Halfway there\n1:00:16 Time's up. It's yours.", "nch": 4, "tags": "1 hour study timer, 1 hour timer, rain sounds for studying, rainy diner ambience, burger, chill music, study timer, study with me, focus timer, countdown timer, deep work, study music, pixel art, cosy ambience, work with me, homework timer, earnd", "tags_len": 246, "thumbs": [["burger_chef", "Chef and his line", true], ["burger_timer", "Big timer", false]], "pin": "What are you working on this hour, friend? Tell me below, then come back and tell me you finished. I'll save you a seat.", "srt": "captions/earnd_Burger_by_the_window.srt", "srt_text": "1\n00:00:04,400 --> 00:00:08,005\n[Chef] Sit down, friend. You've got work to do.\n\n2\n00:00:08,055 --> 00:00:11,473\n[Chef] Finish it, and this burger is yours.\n\n3\n00:00:11,523 --> 00:00:15,191\n[Chef] Ready in 60 minutes.\n\n4\n00:30:16,800 --> 00:30:19,937\n[Chef] Halfway there, friend. Keep going.\n\n5\n00:30:19,987 --> 00:30:24,572\n[Chef] 30 minutes, and it's yours.\n\n6\n01:00:18,400 --> 01:00:21,513\n[Chef] Time's up, friend. You earnd it.\n\n7\n01:00:21,563 --> 01:00:24,275\n[Chef] Go on. This burger is yours.\n\n8\n01:00:24,325 --> 01:00:32,084\n[Chef] Like and subscribe. I'll save you a seat.\n", "ncues": 8, "card": {"at": "1:00:19", "teaser": "Another hour, friend? →", "to": "Long day? Finish your work. This ramen is yours. | 1 Hour Study Timer", "to_key": "ramen"}, "end_from": "1:00:20", "timesup": "1:00:16", "file_note": "On GitHub (log in first): https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-1-burger-by-the-window-v2.mp4 . Also sent in the chat on 24 Nov 2026."}, "cart": {"n": "2", "tab": "Chef at his cart", "name": "The chef at his cart", "kind": "hour", "file": "earnd-2-the-chef-at-his-cart-v2.mp4", "length": "1:00:36", "titles": [["A", "Get it done. I'll fire up the grill. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."], ["B", "1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart", "Search title: the words people type."], ["C", "He starts cooking when you start working", "Curiosity title."]], "spares": ["Work for an hour. The chef cooks you a burger.", "Rainy night burger cart: 1 hour focus timer with original music"], "desc": "Evening, friend. Got work to do?\nGet it done. I'll fire up the grill.\n\nOne hour at the chef's cart on a rainy street corner: rain on the awning, the grill crackling under the lantern, and soft original music. He sets a 60 minute timer, checks in at halfway, and has your burger ready when the time is up.\n\nHOW IT WORKS\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself a burger off the grill.\n4. Like and subscribe to earnd :)\n\nCHAPTERS\n0:00 The chef sets the timer\n0:17 60 minutes of focus\n30:17 Halfway there\n1:00:17 Time's up. It's yours.\n\nGOOD FOR\nStudying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.\n\nABOUT EARND\nFinish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.\n\nCREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.\n\n#studywithme #studytimer #pixelart", "desc_bytes": 1458, "chapters": "0:00 The chef sets the timer\n0:17 60 minutes of focus\n30:17 Halfway there\n1:00:17 Time's up. It's yours.", "nch": 4, "tags": "1 hour study timer, 1 hour timer, rain sounds for studying, rain on awning, street food ambience, burger, chill music, study timer, study with me, focus timer, countdown timer, deep work, study music, pixel art, cosy ambience, work with me, homework timer, earnd", "tags_len": 262, "thumbs": [["cart_chef", "Chef and his line", false], ["cart_timer", "Big timer", true]], "pin": "What's on your list tonight, friend? Write it below. I'll have the grill hot when you're done.", "srt": "captions/earnd_The_chef_at_his_cart.srt", "srt_text": "1\n00:00:04,400 --> 00:00:07,434\n[Chef] Evening, friend. Got work to do?\n\n2\n00:00:07,484 --> 00:00:10,936\n[Chef] Get it done. I'll fire up the grill.\n\n3\n00:00:10,986 --> 00:00:15,634\n[Chef] Your burger's ready in 60 minutes.\n\n4\n00:30:17,800 --> 00:30:20,937\n[Chef] Halfway there, friend. Keep going.\n\n5\n00:30:20,987 --> 00:30:25,572\n[Chef] 30 minutes, and it's yours.\n\n6\n01:00:19,400 --> 01:00:22,513\n[Chef] Time's up, friend. You earnd it.\n\n7\n01:00:22,563 --> 01:00:25,275\n[Chef] Go on. This burger is yours.\n\n8\n01:00:25,325 --> 01:00:33,084\n[Chef] Like and subscribe. I'll save you a seat.\n", "ncues": 8, "card": {"at": "1:00:20", "teaser": "Too cold out? Come inside →", "to": "Do your work. This cocoa will be waiting. | 1 Hour Study Timer", "to_key": "cocoa"}, "end_from": "1:00:21", "timesup": "1:00:17", "file_note": "On GitHub (log in first): https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-2-the-chef-at-his-cart-v2.mp4 . Also sent in the chat on 24 Nov 2026."}, "cocoa": {"n": "3", "tab": "Hot chocolate", "name": "Hot chocolate in the cabin", "kind": "hour", "file": "earnd-3-hot-chocolate-in-the-cabin-v2.mp4", "length": "1:00:35", "titles": [["A", "Do your work. This cocoa will be waiting. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."], ["B", "1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin", "Search title: the words people type."], ["C", "It's cold out there. Stay and finish your work.", "Curiosity title."]], "spares": ["One hour of work for one hot chocolate", "Snowy cabin study session: 1 hour timer, fireplace, original music"], "desc": "Cold out there. Stay a while.\nDo your work. This cocoa will be waiting.\n\nOne hour in a log cabin: snow falling past the window, a fire in the stone hearth, a candle, and a mug of hot chocolate with marshmallows. No rain in this one, just the fire and soft original music. The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours.\n\nHOW IT WORKS\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself a hot chocolate.\n4. Like and subscribe to earnd :)\n\nCHAPTERS\n0:00 The chef sets the timer\n0:16 60 minutes of focus\n30:16 Halfway there\n1:00:16 Time's up. It's yours.\n\nGOOD FOR\nStudying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.\n\nABOUT EARND\nFinish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.\n\nCREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.\n\n#studywithme #studytimer #cosy", "desc_bytes": 1500, "chapters": "0:00 The chef sets the timer\n0:16 60 minutes of focus\n30:16 Halfway there\n1:00:16 Time's up. It's yours.", "nch": 4, "tags": "1 hour study timer, 1 hour timer, fireplace sounds for studying, cosy cabin ambience, snow ambience, hot chocolate, winter study, chill music, study timer, study with me, focus timer, countdown timer, deep work, study music, pixel art, cosy ambience, work with me, homework timer, earnd", "tags_len": 286, "thumbs": [["cocoa_chef", "Chef and his line", true], ["cocoa_timer", "Big timer", false]], "pin": "What are you finishing by the fire today, friend? Tell me below. The cocoa stays warm until you're done.", "srt": "captions/earnd_Hot_chocolate_in_the_cabin.srt", "srt_text": "1\n00:00:04,400 --> 00:00:07,184\n[Chef] Cold out there. Stay a while.\n\n2\n00:00:07,234 --> 00:00:11,076\n[Chef] Do your work. This cocoa will be waiting.\n\n3\n00:00:11,126 --> 00:00:14,801\n[Chef] Ready in 60 minutes.\n\n4\n00:30:16,800 --> 00:30:19,937\n[Chef] Halfway there, friend. Keep going.\n\n5\n00:30:19,987 --> 00:30:24,572\n[Chef] 30 minutes, and it's yours.\n\n6\n01:00:18,400 --> 01:00:21,513\n[Chef] Time's up, friend. You earnd it.\n\n7\n01:00:21,563 --> 01:00:24,750\n[Chef] Go on. This hot chocolate is yours.\n\n8\n01:00:24,800 --> 01:00:32,601\n[Chef] Like and subscribe. I'll save you a seat.\n", "ncues": 8, "card": {"at": "1:00:19", "teaser": "Hungry now? Pizza is next →", "to": "It's nearly done, friend. Are you? | 1 Hour Study Timer", "to_key": "pizza"}, "end_from": "1:00:20", "timesup": "1:00:16", "file_note": "On GitHub (log in first): https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v2.mp4 . Also sent in the chat on 24 Nov 2026."}, "ramen": {"n": "4", "tab": "Ramen", "name": "Ramen in the alley", "kind": "hour", "file": "earnd-4-ramen-in-the-alley-v2.mp4", "length": "1:00:33", "titles": [["A", "Long day? Finish your work. This ramen is yours. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."], ["B", "1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall", "Search title: the words people type."], ["C", "Sit down. The bowl is ready when your work is.", "Curiosity title."]], "spares": ["One hour of work for one bowl of ramen", "Rainy alley ramen stall: 1 hour focus timer with original music"], "desc": "Long day? Sit. Do your work.\nFinish it, and this bowl is yours.\n\nOne hour at a tiny ramen stall: rain in the alley, red lanterns overhead, and a steaming bowl on the counter. Soft original music, nothing else. The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours.\n\nHOW IT WORKS\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself a bowl of ramen.\n4. Like and subscribe to earnd :)\n\nCHAPTERS\n0:00 The chef sets the timer\n0:15 60 minutes of focus\n30:15 Halfway there\n1:00:15 Time's up. It's yours.\n\nGOOD FOR\nStudying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.\n\nABOUT EARND\nFinish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.\n\nCREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.\n\n#studywithme #studytimer #pixelart", "desc_bytes": 1442, "chapters": "0:00 The chef sets the timer\n0:15 60 minutes of focus\n30:15 Halfway there\n1:00:15 Time's up. It's yours.", "nch": 4, "tags": "1 hour study timer, 1 hour timer, rain sounds for studying, ramen, rainy alley ambience, night study, chill music, study timer, study with me, focus timer, countdown timer, deep work, study music, pixel art, cosy ambience, work with me, homework timer, earnd", "tags_len": 258, "thumbs": [["ramen_chef", "Chef and his line", true], ["ramen_timer", "Big timer", false]], "pin": "Long day, friend? What's the one thing you're finishing this hour? Tell me below.", "srt": "captions/earnd_Ramen_in_the_alley.srt", "srt_text": "1\n00:00:04,400 --> 00:00:07,093\n[Chef] Long day? Sit. Do your work.\n\n2\n00:00:07,143 --> 00:00:10,464\n[Chef] Finish it, and this bowl is yours.\n\n3\n00:00:10,514 --> 00:00:14,230\n[Chef] Ready in 60 minutes.\n\n4\n00:30:15,800 --> 00:30:18,937\n[Chef] Halfway there, friend. Keep going.\n\n5\n00:30:18,987 --> 00:30:23,572\n[Chef] 30 minutes, and it's yours.\n\n6\n01:00:17,400 --> 01:00:20,513\n[Chef] Time's up, friend. You earnd it.\n\n7\n01:00:20,563 --> 01:00:23,138\n[Chef] Go on. This bowl is yours.\n\n8\n01:00:23,188 --> 01:00:31,000\n[Chef] Like and subscribe. I'll save you a seat.\n", "ncues": 8, "card": {"at": "1:00:18", "teaser": "Still working? Three courses →", "to": "Three hours. Three courses. Earn your dinner. | 3 Hour Study Timer", "to_key": "dinner"}, "end_from": "1:00:18", "timesup": "1:00:15", "file_note": "On GitHub (log in first): https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v2.mp4 . Also sent in the chat on 24 Nov 2026."}, "pizza": {"n": "5", "tab": "Pizza", "name": "Pizza from the oven", "kind": "hour", "file": "earnd-5-pizza-from-the-oven-v2.mp4", "length": "1:00:36", "titles": [["A", "It's nearly done, friend. Are you? | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."], ["B", "1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven", "Search title: the words people type."], ["C", "This pizza comes out of the oven when you finish your work", "Curiosity title."]], "spares": ["One hour of work for one whole pizza", "Wood-fired oven study session: 1 hour timer, crackling fire, original music"], "desc": "It's nearly done, friend. Are you?\nFinish your work, and it's all yours.\n\nOne hour in front of a wood-fired oven: the fire roaring low, embers drifting, and a margherita on the peel. No rain in this one, just the fire and soft original music. The chef sets a 60 minute timer, checks in at halfway, and pulls the pizza when the time is up.\n\nHOW IT WORKS\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself a whole pizza.\n4. Like and subscribe to earnd :)\n\nCHAPTERS\n0:00 The chef sets the timer\n0:17 60 minutes of focus\n30:17 Halfway there\n1:00:17 Time's up. It's yours.\n\nGOOD FOR\nStudying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.\n\nABOUT EARND\nFinish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.\n\nCREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.\n\n#studywithme #studytimer #pixelart", "desc_bytes": 1483, "chapters": "0:00 The chef sets the timer\n0:17 60 minutes of focus\n30:17 Halfway there\n1:00:17 Time's up. It's yours.", "nch": 4, "tags": "1 hour study timer, 1 hour timer, fireplace sounds for studying, crackling fire, pizza oven, pizza, chill music, study timer, study with me, focus timer, countdown timer, deep work, study music, pixel art, cosy ambience, work with me, homework timer, earnd", "tags_len": 256, "thumbs": [["pizza_chef", "Chef and his line", true], ["pizza_timer", "Big timer", false]], "pin": "What will you have finished when this pizza comes out, friend? Tell me below.", "srt": "captions/earnd_Pizza_from_the_oven.srt", "srt_text": "1\n00:00:04,400 --> 00:00:07,581\n[Chef] It's nearly done, friend. Are you?\n\n2\n00:00:07,631 --> 00:00:11,125\n[Chef] Finish your work, and it's all yours.\n\n3\n00:00:11,175 --> 00:00:15,551\n[Chef] Out of the oven in 60 minutes.\n\n4\n00:30:17,800 --> 00:30:20,937\n[Chef] Halfway there, friend. Keep going.\n\n5\n00:30:20,987 --> 00:30:25,572\n[Chef] 30 minutes, and it's yours.\n\n6\n01:00:19,400 --> 01:00:22,513\n[Chef] Time's up, friend. You earnd it.\n\n7\n01:00:22,563 --> 01:00:25,256\n[Chef] Go on. This pizza is yours.\n\n8\n01:00:25,306 --> 01:00:33,081\n[Chef] Like and subscribe. I'll save you a seat.\n", "ncues": 8, "card": {"at": "1:00:20", "teaser": "Another hour, friend? →", "to": "Finish your work. This burger is yours. | 1 Hour Study Timer", "to_key": "burger"}, "end_from": "1:00:21", "timesup": "1:00:17", "file_note": "On GitHub (log in first): https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v2.mp4 . Also sent in the chat on 24 Nov 2026."}, "dinner": {"n": "6", "tab": "Three-course dinner", "name": "Three-course dinner", "kind": "dinner", "file": "earnd-three-course-dinner.mp4", "length": "3:00:39", "titles": [["A", "Three hours. Three courses. Earn your dinner. | 3 Hour Study Timer", "The chef's own line. Goes in the Title box."], ["B", "3 Hour Study Timer with Breaks (50/10 Pomodoro) | Rainy Restaurant, Cosy Music", "Search title: the words people type."], ["C", "Work 50 minutes, get a course. Three times.", "Curiosity title."]], "spares": ["A three-course dinner you have to work for (3 hour study with me)", "3 x 50 minute focus sessions with 10 minute breaks: starter, main, dessert"], "desc": "Three hours, friend. Three courses.\nFinish each hour, and the next plate is yours.\n\nThree hours at one table by a rainy window. Each hour is 50 minutes of work and a 10 minute break, and each break brings a course: tomato soup, then steak and fries, then blueberry cheesecake and coffee. The music changes with every course: a quiet felt piano for the starter, a soft trio for the main, a music box for dessert.\n\nHOW IT WORKS\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself soup, steak and fries, then blueberry cheesecake.\n4. Like and subscribe to earnd :)\n\nCHAPTERS\n0:00 Three hours, three courses\n0:17 Starter: 50 minutes of focus\n50:17 Break: the soup is yours (10 minutes)\n1:00:28 Main: 50 minutes of focus\n1:50:28 Break: steak and fries (10 minutes)\n2:00:39 Dessert: 50 minutes of focus\n2:50:39 Enjoy: blueberry cheesecake and coffee (10 minutes)\n\nGOOD FOR\nStudying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.\n\nABOUT EARND\nFinish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.\n\nCREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.\n\n#studywithme #pomodoro #pixelart", "desc_bytes": 1769, "chapters": "0:00 Three hours, three courses\n0:17 Starter: 50 minutes of focus\n50:17 Break: the soup is yours (10 minutes)\n1:00:28 Main: 50 minutes of focus\n1:50:28 Break: steak and fries (10 minutes)\n2:00:39 Dessert: 50 minutes of focus\n2:50:39 Enjoy: blueberry cheesecake and coffee (10 minutes)", "nch": 7, "tags": "3 hour study timer, 3 hour timer, pomodoro timer, 50 10 pomodoro, study with breaks, long study session, rain sounds for studying, rainy restaurant ambience, piano study music, study timer, study with me, focus timer, countdown timer, deep work, study music, pixel art, cosy ambience, work with me, homework timer, earnd", "tags_len": 320, "thumbs": [["dinner_chef", "Chef and his line", false], ["dinner_timer", "Big timer", false], ["dinner_courses", "Three plates", true]], "pin": "Three hours is a long sitting, friend. What are the three things you're finishing, one per course? Tell me below.", "srt": "captions/earnd_Three_course_dinner.srt", "srt_text": "1\n00:00:04,400 --> 00:00:07,568\n[Chef] Three hours, friend. Three courses.\n\n2\n00:00:07,618 --> 00:00:11,395\n[Chef] Finish the first hour, and the soup is yours.\n\n3\n00:00:11,445 --> 00:00:15,648\n[Chef] Starter's ready in 50 minutes.\n\n4\n00:50:18,600 --> 00:50:21,159\n[Chef] Starter's up. You earnd it.\n\n5\n00:50:21,209 --> 00:50:25,206\n[Chef] Take ten. The main is next.\n\n6\n01:00:19,500 --> 01:00:22,258\n[Chef] One down, friend. Two to go.\n\n7\n01:00:22,308 --> 01:00:26,502\n[Chef] The main's ready in 50 minutes.\n\n8\n01:50:29,600 --> 01:50:31,740\n[Chef] Main's up. Enjoy it.\n\n9\n01:50:31,790 --> 01:50:35,715\n[Chef] Take ten. Dessert is last.\n\n10\n02:00:30,500 --> 02:00:33,590\n[Chef] Last one, friend. Finish strong.\n\n11\n02:00:33,640 --> 02:00:37,853\n[Chef] Dessert's ready in 50 minutes.\n\n12\n02:50:40,600 --> 02:50:44,061\n[Chef] Time's up, friend. You earnd all three.\n\n13\n02:50:44,111 --> 02:50:47,192\n[Chef] Enjoy it. Stay as long as you like.\n\n14\n02:50:47,242 --> 02:50:54,396\n[Chef] Like and subscribe. I'll save you a seat.\n", "ncues": 14, "card": {"at": "2:50:42", "teaser": "Just one hour today? →", "to": "Finish your work. This burger is yours. | 1 Hour Study Timer", "to_key": "burger"}, "end_from": "3:00:24", "timesup": "2:50:39", "file_note": "1.16 GB. Download the single file from GitHub (log in first): https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner.mp4 . It should be exactly 1,161,907,570 bytes. The chat also has it as three parts, which you only need if GitHub is unavailable."}}, "order": ["burger", "cart", "cocoa", "ramen", "pizza", "dinner"], "as_of": "November 2026", "credits": "CREDITS AND DISCLAIMER\nMusic: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\nRain, fire and typing sounds: synthesised for earnd.\nArtwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\nThe chef is a fictional character, and the food is pixels. The real reward is up to you.\nearnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.", "channel_desc": "Finish your work. Then it's yours.\n\nearnd is a study and deep work channel with one rule: the reward comes after the work. Every video is a timer. The chef sets it, a burger, a bowl of ramen or a hot chocolate waits under the lamp, and when the time is up, it's yours.\n\nEach video is one pixel art scene with rain, snow or a fire, animated by hand, with original music made for the channel. No talking, no jump cuts, nothing that pulls you out of your work.\n\n1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself the reward.\n4. Like and subscribe to earnd :)\n\nSubscribe and the chef will save you a seat.", "channel_desc_short": "Finish your work. Then it's yours.\n\nStudy and deep work timers with a reward at the end, set by the chef. Pixel art, rain, original music, no talking.", "keywords": "earnd, study timer, study with me, focus timer, pomodoro timer, 1 hour timer, deep work, study music, rain sounds for studying, pixel art, cosy ambience, work with me", "banners": [["01_diner.jpg", "Diner window"], ["02_cart.jpg", "The chef's cart"], ["03_cabin.jpg", "Cabin"]], "plan": [["1", "Burger by the window", "Wed 25 Nov, 8:00 am", "The whole idea in one picture: work, then the burger. Strongest thumbnail."], ["2", "Ramen in the alley", "Fri 27 Nov, 8:00 am", "Rain again, different food and place. Its card points to the dinner once that is live."], ["3", "Hot chocolate in the cabin", "Sun 29 Nov, 8:00 am", "First one without rain: fire and snow. It is winter for most of the audience."], ["4", "Three-course dinner", "Tue 1 Dec, 8:00 am", "The 3 hour one. By now three shorter videos can sit next to it in suggestions."], ["5", "Pizza from the oven", "Thu 3 Dec, 8:00 am", "Fire only, no rain. Its card points back to the burger."], ["6", "The chef at his cart", "Sat 5 Dec, 8:00 am", "The only one where you see the chef cooking. Good one to end the first run on."]]}</script>
+<script>
+{
+const D = JSON.parse(document.getElementById('data').textContent);
+const V = D.videos, ORDER = D.order;
+const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const store = {get(k){try{return JSON.parse(localStorage.getItem('earndkit:'+k))}catch(e){return null}},set(k,v){try{localStorage.setItem('earndkit:'+k,JSON.stringify(v))}catch(e){}}};
+const TXT = {}; let tid = 0;
+const t = s => { const id = 'x' + (tid++); TXT[id] = s; return id; };
+const cp = (s, label='Copy') => `<button class="cp" data-copy="${t(s)}">${label}</button>`;
+const sv = (path, name, label='Save') => `<button class="sv" data-save="${esc(path)}" data-name="${esc(name)}" hidden>${label}</button>`;
+const svt = (text, name, label='Save file') => `<button class="sv" data-savetext="${t(text)}" data-name="${esc(name)}" hidden>${label}</button>`;
+const say = (tab, inner) => `<div class="say"><span class="tab">${esc(tab)}</span>${inner}</div>`;
+const line = (tab, text, note, copy=true) => say(tab, `<div class="row"><span class="t">${esc(text)}${note?`<small>${note}</small>`:''}</span>${copy?cp(text):''}</div>`);
+let downloads = null;
+
+function step(vid, key, title, where, body){
+  const done = (store.get('done:'+vid) || {})[key];
+  return `<section class="step${done?' done':''}" data-v="${vid}" data-k="${key}">
+    <div class="num" aria-hidden="true"></div>
+    <div><h3>${title}<label><input type="checkbox" id="c-${vid}-${key}" ${done?'checked':''}> Done</label></h3>
+    ${where?`<p class="where">${where}</p>`:''}${body}</div></section>`;
+}
+
+function videoView(k){
+  const v = V[k], idx = ORDER.indexOf(k), long = v.kind === 'dinner';
+  const titles = v.titles.map(([l, s, why]) => line('TITLE ' + l, s, `${esc(why)} ${s.length} of 100 characters.`)).join('')
+    + v.spares.map(s => line('SPARE', s, `${s.length} of 100 characters.`)).join('');
+  const thumbs = v.thumbs.map(([n, lab, pick]) => `<figure class="${pick?'pick':''}"><img src="img/${n}_s.jpg" alt="Thumbnail: ${esc(lab)}" loading="lazy">
+     <figcaption><b>${esc(lab)}</b>${pick?'<span class="pill">UPLOAD THIS ONE</span>':'<span class="pill alt">TEST IT</span>'}${sv('img/'+n+'.jpg', 'earnd_'+n+'_1920.jpg')}</figcaption></figure>`).join('');
+  const S = [
+    step(k,'file','Upload the video','YouTube Studio → Create → Upload videos.',
+      line('FILE', v.file, `${v.length} · 1920×1080, 30 fps. ${v.file_note}`, false)),
+    step(k,'title','Title','Details → Title. Paste A. B and C are for the title test after the thumbnail test.', titles),
+    step(k,'desc','Description','Details → Description. Chapters start at 0:00 so YouTube shows them on the progress bar. The credits and disclaimer block is the same on every video.',
+      say('DESCRIPTION', `<pre>${esc(v.desc)}</pre><div class="btns">${cp(v.desc,'Copy description')}${cp(v.chapters,'Copy chapters only')}<span class="meta">${v.desc_bytes.toLocaleString()} of 5,000 characters · ${v.nch} chapters</span></div>`)),
+    step(k,'thumb','Thumbnail','Details → Thumbnail → Upload file. Upload the outlined one now. The others go into Test &amp; compare after publishing.',
+      `<div class="grid">${thumbs}</div><p class="note">1920×1080 JPG, each under 2 MB. Built in code from the video's own still, the chef and his box, so the thumbnail matches the first frame the viewer sees.</p>`),
+    step(k,'playlist','Playlist','Details → Playlists.',
+      line('PLAYLIST', long ? 'Long sessions with the chef (2 hours+)' : '1 hour study timers with the chef', 'Create it on the first upload. Also add every video to “All earnd timers”.')),
+    step(k,'audience','Audience','Details → Audience.',
+      `<table><tr><td>Made for kids</td><td>No, it's not made for kids. It's a cartoon chef, so YouTube may suggest otherwise: the audience is students and people working, and “made for kids” turns off comments and the mini player.</td></tr><tr><td>Age restriction</td><td>No, don't restrict my video to viewers over 18</td></tr></table>`),
+    step(k,'more','Show more','Details → Show more. Everything below lives in that section.',
+      `<table class="stack"><tr><td>Paid promotion</td><td>Off</td></tr>
+       <tr><td>Altered content</td><td><b>Yes.</b> The pictures alone wouldn't need it (clearly unrealistic pixel art is exempt). The music is why: YouTube asks for disclosure when AI-generated music is the main focus of a video, and here the hour is music that was composed and synthesised by code Claude wrote. Ticking Yes only adds a small note in the description. It doesn't limit reach or monetisation, and the channel you sent as the reference carries the same label. Your call: if you'd rather answer No, the argument is that the music is synthesised by a program, not by a music-generating AI model.</td></tr>
+       <tr><td>Automatic chapters</td><td>Off (your own chapters are in the description)</td></tr>
+       <tr><td>Featured places / concepts</td><td>Off</td></tr>
+       <tr><td>Tags</td><td><div class="btns">${cp(v.tags,'Copy tags')}<span class="meta">${v.tags_len} of 500 characters</span></div></td></tr>
+       <tr><td>Language</td><td>English</td></tr>
+       <tr><td>Caption certification</td><td>This content has never aired on television in the U.S.</td></tr>
+       <tr><td>Recording date and location</td><td>Leave empty</td></tr>
+       <tr><td>License</td><td>Standard YouTube License · Allow embedding · Publish to subscriptions feed</td></tr>
+       <tr><td>Shorts remixing</td><td>Allow video and audio remixing</td></tr>
+       <tr><td>Category</td><td>Education</td></tr>
+       <tr><td>Comments</td><td>On · Hold potentially inappropriate comments for review · Sort by Top</td></tr></table>`),
+    step(k,'subs','Subtitles','Video elements → Add subtitles → Upload file → With timing.',
+      say('CAPTIONS .SRT', `<pre>${esc(v.srt_text)}</pre><div class="btns">${svt(v.srt_text, v.srt.split('/').pop(), 'Save .srt')}${cp(v.srt_text,'Copy captions')}<span class="meta">${esc(v.srt.split('/').pop())} · ${v.ncues} captions</span></div>`)
+      + `<p class="note">Nobody speaks in the video. These are the chef's typed lines, timed to the frame, so screen readers and auto-translate can read them. The .srt is also in the kit zip under <code>upload_kit/site/captions</code>. If Save doesn't appear, copy the text into a file with that name.</p>`),
+    step(k,'end','End screen','Video elements → Add an end screen.',
+      `<ul><li>Start it at <b>${esc(v.end_from)}</b> (the last 15 seconds). ${long ? 'That is the end of the last 10 minute “ENJOY” stretch, just before the fade.' : 'The chef is typing “Like and subscribe. I\'ll save you a seat.” at that point.'}</li><li>Elements: Subscribe, plus one video set to “Best for viewer”. Put both on the <b>right half</b>: the chef and his box own the left.</li></ul>`),
+    step(k,'card','Card','Video elements → Add cards → Video. One card only, after the timer hits zero, so nothing interrupts the work.',
+      `<table><tr><td>Time</td><td>${esc(v.card.at)} (three seconds after time's up at ${esc(v.timesup)})</td></tr><tr><td>Links to</td><td>${esc(v.card.to)}</td></tr><tr><td>Teaser text</td><td><div class="btns">${cp(v.card.teaser)}<span>${esc(v.card.teaser)}</span></div></td></tr></table><p class="note">If that video isn't live yet, come back and add the card when it is.</p>`),
+    step(k,'vis','Visibility','Visibility → Schedule. See the Launch plan tab for the date.',
+      `<p>Schedule it rather than publishing straight away, so the thumbnail, captions, end screen and card are all in place first.</p>`),
+    step(k,'pin','Pinned comment','After it goes live: post this as the channel, then ⋮ → Pin.',
+      say('CHEF', `<pre>${esc(v.pin)}</pre><div class="btns">${cp(v.pin,'Copy pinned comment')}</div>`) + `<p class="note">Reply to the first people who say what they finished, in the chef's voice: short, warm, always “friend”. For example: “Good work, friend. It's yours.”</p>`),
+    step(k,'test','Thumbnail test, then title test','Content → this video → Test &amp; compare (desktop only, needs Advanced features turned on).',
+      `<ul><li><b>First:</b> test the thumbnails with title A. It runs up to two weeks and picks the winner by watch time, not clicks.</li><li><b>Then:</b> keep the winning thumbnail and test titles A, B and C.</li><li>Don't edit the title or thumbnail while a test is running. That stops it.</li></ul>`),
+  ];
+  return `<div class="intro"><div><h2>${esc(v.name)}</h2><p>Video ${idx+1} of ${ORDER.length} · ${v.length} · ${long ? 'three 50 minute sessions with 10 minute breaks' : 'one 60 minute session'}</p></div><div class="prog" id="prog"></div></div>${S.join('')}`;
+}
+
+function planView(){
+  const rows = D.plan.map(([n, name, when, why]) => `<tr><td>${esc(n)} · ${esc(name)}</td><td>${esc(when)}</td><td>${esc(why)}</td></tr>`).join('');
+  return `<div class="intro"><div><h2>Launch plan</h2><p>What to set up once, when each video goes out, and what to watch for.</p></div></div>
+  ${step('plan','setup','Set up the channel first','Do this once before the first upload.',`<ul>
+   <li>Channel page tab: profile picture, banner, description, keywords.</li>
+   <li>Studio → Settings → Channel → Feature eligibility: verify your phone number to turn on Advanced features. Uploads over 15 minutes, custom thumbnails and Test &amp; compare all need it, and every earnd video is over an hour.</li>
+   <li>Studio → Settings → Upload defaults: Category Education, Language English, Comments on, Not made for kids, and paste the credits and disclaimer block into the default description.</li></ul>`
+   + say('DEFAULT DESCRIPTION BLOCK', `<pre>${esc(D.credits)}</pre><div class="btns">${cp(D.credits,'Copy block')}</div>`))}
+  ${step('plan','order','Posting order','Times are Melbourne. 8:00 am here is 4:00 pm in New York the day before and 9:00 pm in London: after school in the US, evening study in Europe.',`<table class="stack">
+   <tr><th>Video</th><th>Publish</th><th>Why</th></tr>${rows}</table>
+   <p class="note">There's no data yet to say which goes first. This is my call: lead with the burger because it is the channel's idea in one picture, and put the 3 hour one fourth, once there are shorter ones to recommend next to it.</p>`)}
+  ${step('plan','ads','When the channel is monetised','Studio → Content → a video → Monetisation. Not available until the channel is in the Partner Programme.',`<ul>
+   <li><b>Mid-roll ads: off</b> on every earnd video. Someone using a focus timer who gets an ad at minute 23 closes the tab and doesn't come back. Pre-roll and post-roll only.</li>
+   <li>That costs money per view on a one-hour video. It's my recommendation, not a rule: if you test mid-rolls, place them by hand at the halfway check-in and at the breaks of the 3 hour one, never automatically.</li></ul>`)}
+  ${step('plan','watch','Watch these after publishing','',`<div class="warn"><b>Don't let the channel look mass-produced.</b> YouTube doesn't pay on “inauthentic content”: videos that look templated and repetitive across a channel. AI tools are allowed; sameness is the problem. Every earnd video must have its own scene, its own lines from the chef and its own music. The skill has a ledger so no two videos share songs. Never re-upload the same hour under a new title, and don't publish more than one a day.</div>
+   <ul><li><b>Copyright claims on the music:</b> there shouldn't be any. Every note is synthesised by the engine in the production kit, with no samples. If a claim ever appears, dispute it as “original content” and keep the kit zip as proof of how it was made.</li>
+   <li><b>The first five share one music pool.</b> You approved them, so they stay. From the dinner onward every video has its own palette.</li>
+   <li><b>I can't hear.</b> The sound was shaped by measuring it (levels, spectrum, how spiky the rain is), not by ear. Listen to the first minute, the halfway chime and the last minute of each file before it goes public.</li>
+   <li><b>Comments are the product.</b> People post what they finished. Reply as the chef for the first weeks. It is the cheapest thing that makes the channel feel alive.</li></ul>`)}`;
+}
+
+function channelView(){
+  const B = D.banners.map(([f, lab], i) => `<figure class="${i===0?'pick':''}"><img src="img/banner_s_${f}" alt="Banner ${i+1}: ${esc(lab)}" loading="lazy"><figcaption><b>${i+1} · ${esc(lab)}</b>${i===0?'<span class="pill">MY PICK</span>':''}${sv('img/banner_'+f,'earnd_banner_'+f)}</figcaption></figure>`).join('');
+  return `<div class="intro"><div><h2>Channel page</h2><p>Customisation in Studio. Profile picture and banner under Branding, the rest under Profile.</p></div></div>
+  ${step('chan','pp','Profile picture','Customisation → Branding → Picture.',`<div class="pp"><img src="img/profile_s.jpg" alt="Profile picture: the chef in front of a warm lamp glow on night blue">${sv('img/profile_picture_800.png','earnd_profile_picture.png','Save 800×800 PNG')}<span class="meta">The chef, because he is the only face the channel has. It still reads at comment size.</span></div>`)}
+  ${step('chan','banner','Banner','Customisation → Branding → Banner image. 2560×1440; the chef, the name and the line sit in the centre strip every device shows.',`<div class="grid">${B}</div>`)}
+  ${step('chan','name','Name and handle','Customisation → Profile.', line('NAME', 'earnd', 'All lower case, as on the title card.') + line('HANDLE', '@earnd', "I haven't checked whether it's free. If it's taken, try @earndtimers or @earndchef."))}
+  ${step('chan','desc','Channel description','Customisation → Profile → Description.', say('DESCRIPTION', `<pre>${esc(D.channel_desc)}</pre><div class="btns">${cp(D.channel_desc,'Copy description')}<span class="meta">${D.channel_desc.length} of 1,000 characters</span></div>`) + say('SHORT VERSION', `<pre>${esc(D.channel_desc_short)}</pre><div class="btns">${cp(D.channel_desc_short,'Copy short version')}</div>`))}
+  ${step('chan','kw','Channel keywords','Settings → Channel → Basic info → Keywords.', say('KEYWORDS', `<pre>${esc(D.keywords)}</pre><div class="btns">${cp(D.keywords,'Copy keywords')}</div>`))}
+  ${step('chan','wm','Video watermark','Customisation → Branding → Video watermark.', `<p>Use the profile picture, display time “End of video”. On a focus timer a permanent corner logo is one more thing on screen, and the bottom right is the only quiet corner.</p>`)}`;
+}
+
+const TABS = [...ORDER.map((k,i) => ({id:k, label:V[k].tab, n:i+1})), {id:'plan', label:'Launch plan'}, {id:'channel', label:'Channel page'}];
+const STEPS = {plan:4, chan:6}; ORDER.forEach(k => STEPS[k] = 13);
+function count(id){
+  const done = store.get('done:'+id) || {};
+  const all = document.querySelectorAll(`.step[data-v="${id}"]`).length || STEPS[id] || 0;
+  return [Object.values(done).filter(Boolean).length, all];
+}
+function renderTabs(cur){
+  document.getElementById('tabs').innerHTML = TABS.map(x => {
+    const [d, a] = count(x.id === 'channel' ? 'chan' : x.id);
+    return `<button role="tab" aria-selected="${x.id===cur}" data-tab="${x.id}">${x.n?`<span class="n">${x.n}</span>`:''}${esc(x.label)}${a?`<span class="c">${d}/${a}</span>`:''}</button>`;
+  }).join('');
+}
+function updateProg(){
+  const p = document.getElementById('prog'); if (!p) return;
+  const id = document.querySelector('.step')?.dataset.v; if (!id) return;
+  const [d, a] = count(id);
+  p.innerHTML = `<small>${d === a ? 'ALL YOURS' : 'DONE'}</small><b>${d}/${a}</b>`;
+}
+function show(id){
+  if (!TABS.some(x => x.id === id)) id = ORDER[0];
+  document.getElementById('view').innerHTML = id === 'plan' ? planView() : id === 'channel' ? channelView() : videoView(id);
+  const key = id === 'channel' ? 'chan' : id;
+  STEPS[key] = document.querySelectorAll('.step').length;
+  if (id === 'plan' || id === 'channel') document.querySelector('.intro').insertAdjacentHTML('beforeend','<div class="prog" id="prog"></div>');
+  renderTabs(id); updateProg();
+  document.querySelectorAll('button.sv').forEach(b => b.hidden = !downloads);
+  if (location.hash.slice(1) !== id) { try { history.replaceState(null, '', '#' + id); } catch (e) {} }
+  store.set('tab', id);
+}
+const toast = m => { const e = document.getElementById('toast'); e.textContent = m; e.classList.add('on'); clearTimeout(e._t); e._t = setTimeout(() => e.classList.remove('on'), 1800); };
+
+document.addEventListener('click', async e => {
+  const tab = e.target.closest('[data-tab]');
+  if (tab) { show(tab.dataset.tab); window.scrollTo({top:0}); return; }
+  const c = e.target.closest('[data-copy]');
+  if (c) {
+    try { await navigator.clipboard.writeText(TXT[c.dataset.copy]); c.classList.add('ok'); const o = c.textContent; c.textContent = 'Copied'; setTimeout(() => { c.classList.remove('ok'); c.textContent = o; }, 1400); }
+    catch (err) { toast('Copy was blocked. Select the text and copy it by hand.'); }
+    return;
+  }
+  const s = e.target.closest('[data-save],[data-savetext]');
+  if (s && downloads) {
+    try { const blob = s.dataset.savetext ? new Blob([TXT[s.dataset.savetext]], {type:'text/plain'}) : await (await fetch(s.dataset.save)).blob(); await downloads.save({filename: s.dataset.name, data: blob}); toast('Saved'); }
+    catch (err) { if (!err || err.code !== 'declined') toast('Save did not work here. Use the file in the kit zip.'); }
+  }
+});
+document.addEventListener('change', e => {
+  const box = e.target.closest('.step input[type=checkbox]'); if (!box) return;
+  const st = box.closest('.step'), id = st.dataset.v, k = st.dataset.k;
+  const done = store.get('done:'+id) || {}; done[k] = box.checked; store.set('done:'+id, done);
+  st.classList.toggle('done', box.checked);
+  renderTabs(document.querySelector('nav [aria-selected=true]')?.dataset.tab); updateProg();
+});
+window.addEventListener('hashchange', () => show(location.hash.slice(1)));
+show(location.hash.slice(1) || store.get('tab') || ORDER[0]);
+if (window.claude && claude.use) claude.use('downloads').then(d => { downloads = d; document.querySelectorAll('button.sv').forEach(b => b.hidden = !d); }).catch(() => {});
+}
+</script>
+</body>
+</html>

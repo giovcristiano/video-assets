@@ -1,0 +1,36 @@
+"""data.json (from content.py) + template.html -> upload_kit/site/index.html. Run from the engine folder after content.py.
+Channel-level text (description, keywords, banners, posting order, where each file is) lives here."""
+import json, os, sys
+sys.path.insert(0, 'upload_kit/source')
+import content as C
+
+d = json.load(open('upload_kit/data.json'))
+d['credits'] = C.CREDITS
+d['channel_desc'] = ("Finish your work. Then it's yours.\n\n"
+ "earnd is a study and deep work channel with one rule: the reward comes after the work. Every video is a timer. The chef sets it, a burger, a bowl of ramen or a hot chocolate waits under the lamp, and when the time is up, it's yours.\n\n"
+ "Each video is one pixel art scene with rain, snow or a fire, animated by hand, with original music made for the channel. No talking, no jump cuts, nothing that pulls you out of your work.\n\n"
+ "1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself the reward.\n4. Like and subscribe to earnd :)\n\n"
+ "Subscribe and the chef will save you a seat.")
+d['channel_desc_short'] = ("Finish your work. Then it's yours.\n\nStudy and deep work timers with a reward at the end, set by the chef. Pixel art, rain, original music, no talking.")
+d['keywords'] = "earnd, study timer, study with me, focus timer, pomodoro timer, 1 hour timer, deep work, study music, rain sounds for studying, pixel art, cosy ambience, work with me"
+d['banners'] = [["01_diner.jpg", "Diner window"], ["02_cart.jpg", "The chef's cart"], ["03_cabin.jpg", "Cabin"]]
+d['plan'] = [  # n, video, publish (Melbourne), why
+ ["1", "Burger by the window", "Wed 25 Nov, 8:00 am", "The whole idea in one picture: work, then the burger. Strongest thumbnail."],
+ ["2", "Ramen in the alley", "Fri 27 Nov, 8:00 am", "Rain again, different food and place. Its card points to the dinner once that is live."],
+ ["3", "Hot chocolate in the cabin", "Sun 29 Nov, 8:00 am", "First one without rain: fire and snow. It is winter for most of the audience."],
+ ["4", "Three-course dinner", "Tue 1 Dec, 8:00 am", "The 3 hour one. By now three shorter videos can sit next to it in suggestions."],
+ ["5", "Pizza from the oven", "Thu 3 Dec, 8:00 am", "Fire only, no rain. Its card points back to the burger."],
+ ["6", "The chef at his cart", "Sat 5 Dec, 8:00 am", "The only one where you see the chef cooking. Good one to end the first run on."],
+]
+# where each finished file is (shown on the Upload step)
+GIT = "https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/"
+NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026." for k in d['order']}
+NOTE['dinner'] = ("1.16 GB. Download the single file from GitHub (log in first): " + GIT + "earnd-three-course-dinner.mp4 . It should be exactly 1,161,907,570 bytes. "
+                  "The chat also has it as three parts, which you only need if GitHub is unavailable.")
+NOTE.update(json.load(open('upload_kit/file_notes.json')) if os.path.exists('upload_kit/file_notes.json') else {})
+for k in d['order']: d['videos'][k]['file_note'] = NOTE[k]
+assert len(d['channel_desc']) <= 1000 and len(d['keywords']) <= 500, (len(d['channel_desc']), len(d['keywords']))
+js = json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
+html = open('upload_kit/source/template.html').read().replace('__DATA__', js)
+open('upload_kit/site/index.html', 'w').write(html)
+print('index.html', len(html), 'bytes; channel description', len(d['channel_desc']), 'chars')

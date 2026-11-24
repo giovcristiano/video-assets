@@ -1,0 +1,212 @@
+"""earnd upload kit: every YouTube Studio field for every video.
+Run from the engine folder:   python3 upload_kit/source/content.py   (then build.py)
+It reads the real timelines and the chef's lines from the engine, so chapters and captions always match the files.
+Writes upload_kit/data.json, upload_kit/site/captions/*.srt and upload_kit/text/*.txt, and stops on any rule it breaks.
+
+TO ADD A VIDEO: add its entry to V and ORDER below. Nothing else in this file changes.
+"""
+import json, os, re, sys
+sys.path.insert(0, os.getcwd())
+import hourly as HH
+import courses3h as C3
+
+OUT = 'upload_kit'
+AS_OF = 'November 2026'
+
+# ---------------------------------------------------------------- shared text (same on every video)
+HOW = lambda reward: ("HOW IT WORKS\n"
+                      "1. Start the timer.\n"
+                      "2. Finish your work or study.\n"
+                      f"3. Grab yourself {reward}.\n"
+                      "4. Like and subscribe to earnd :)")
+
+USE = ("GOOD FOR\n"
+       "Studying, homework, revision, reading, writing, coding, deep work, or one more hour before you eat.")
+
+ABOUT = ("ABOUT EARND\n"
+         "Finish your work. Then it's yours. Every earnd video is a timer with a reward at the end, set by the chef. "
+         "No talking, no jump cuts, nothing that pulls you out of your work. Subscribe and he'll save you a seat.")
+
+CREDITS = ("CREDITS AND DISCLAIMER\n"
+           "Music: original, composed and synthesised in code for earnd. No music library, no samples, no third-party recordings.\n"
+           "Rain, fire and typing sounds: synthesised for earnd.\n"
+           "Artwork: pixel art scenes painted with AI image tools, then animated by hand in code (rain, steam, light, the timer and the chef).\n"
+           "The chef is a fictional character, and the food is pixels. The real reward is up to you.\n"
+           "earnd is an independent channel. It is not affiliated with, sponsored or endorsed by any restaurant or food brand.")
+
+BASE_TAGS = ["study timer", "study with me", "focus timer", "countdown timer", "deep work", "study music", "pixel art", "cosy ambience", "work with me", "homework timer", "earnd"]
+
+V = {}
+
+V['burger'] = dict(
+    kind='hour', key='burger', n='1', tab='Burger', name='Burger by the window',
+    file='earnd-1-burger-by-the-window-v2.mp4', thumb_pick='chef',
+    titles=[('A', 'Finish your work. This burger is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner', 'Search title: the words people type.'),
+            ('C', "The chef won't serve this burger until you finish your work", 'Curiosity title.')],
+    spares=['60 minutes of work for one burger. Deal?', 'Study with me at a rainy diner (1 hour timer, original music)'],
+    hook="Sit down, friend. You've got work to do.\nFinish it, and this burger is yours.",
+    covers=("One hour, one scene: rain running down the diner window, a cheeseburger and fries under the lamp, and soft original music that stays out of your way. "
+            "The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours."),
+    reward='a burger and fries', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #studytimer #pixelart',
+    tags=["1 hour study timer", "1 hour timer", "rain sounds for studying", "rainy diner ambience", "burger", "chill music"],
+    question="What are you working on this hour, friend? Tell me below, then come back and tell me you finished. I'll save you a seat.",
+    card=('Another hour, friend? →', 'ramen'),
+)
+
+V['cart'] = dict(
+    kind='hour', key='cart', n='2', tab='Chef at his cart', name='The chef at his cart',
+    file='earnd-2-the-chef-at-his-cart-v2.mp4', thumb_pick='timer',
+    titles=[('A', "Get it done. I'll fire up the grill. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart', 'Search title: the words people type.'),
+            ('C', 'He starts cooking when you start working', 'Curiosity title.')],
+    spares=['Work for an hour. The chef cooks you a burger.', 'Rainy night burger cart: 1 hour focus timer with original music'],
+    hook="Evening, friend. Got work to do?\nGet it done. I'll fire up the grill.",
+    covers=("One hour at the chef's cart on a rainy street corner: rain on the awning, the grill crackling under the lantern, and soft original music. "
+            "He sets a 60 minute timer, checks in at halfway, and has your burger ready when the time is up."),
+    reward='a burger off the grill', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #studytimer #pixelart',
+    tags=["1 hour study timer", "1 hour timer", "rain sounds for studying", "rain on awning", "street food ambience", "burger", "chill music"],
+    question="What's on your list tonight, friend? Write it below. I'll have the grill hot when you're done.",
+    card=('Too cold out? Come inside →', 'cocoa'),
+)
+
+V['cocoa'] = dict(
+    kind='hour', key='cocoa', n='3', tab='Hot chocolate', name='Hot chocolate in the cabin',
+    file='earnd-3-hot-chocolate-in-the-cabin-v2.mp4', thumb_pick='chef',
+    titles=[('A', 'Do your work. This cocoa will be waiting. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin', 'Search title: the words people type.'),
+            ('C', "It's cold out there. Stay and finish your work.", 'Curiosity title.')],
+    spares=['One hour of work for one hot chocolate', 'Snowy cabin study session: 1 hour timer, fireplace, original music'],
+    hook="Cold out there. Stay a while.\nDo your work. This cocoa will be waiting.",
+    covers=("One hour in a log cabin: snow falling past the window, a fire in the stone hearth, a candle, and a mug of hot chocolate with marshmallows. No rain in this one, just the fire and soft original music. "
+            "The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours."),
+    reward='a hot chocolate', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #studytimer #cosy',
+    tags=["1 hour study timer", "1 hour timer", "fireplace sounds for studying", "cosy cabin ambience", "snow ambience", "hot chocolate", "winter study", "chill music"],
+    question="What are you finishing by the fire today, friend? Tell me below. The cocoa stays warm until you're done.",
+    card=('Hungry now? Pizza is next →', 'pizza'),
+)
+
+V['ramen'] = dict(
+    kind='hour', key='ramen', n='4', tab='Ramen', name='Ramen in the alley',
+    file='earnd-4-ramen-in-the-alley-v2.mp4', thumb_pick='chef',
+    titles=[('A', 'Long day? Finish your work. This ramen is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall', 'Search title: the words people type.'),
+            ('C', 'Sit down. The bowl is ready when your work is.', 'Curiosity title.')],
+    spares=['One hour of work for one bowl of ramen', 'Rainy alley ramen stall: 1 hour focus timer with original music'],
+    hook="Long day? Sit. Do your work.\nFinish it, and this bowl is yours.",
+    covers=("One hour at a tiny ramen stall: rain in the alley, red lanterns overhead, and a steaming bowl on the counter. Soft original music, nothing else. "
+            "The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours."),
+    reward='a bowl of ramen', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #studytimer #pixelart',
+    tags=["1 hour study timer", "1 hour timer", "rain sounds for studying", "ramen", "rainy alley ambience", "night study", "chill music"],
+    question="Long day, friend? What's the one thing you're finishing this hour? Tell me below.",
+    card=('Still working? Three courses →', 'dinner'),
+)
+
+V['pizza'] = dict(
+    kind='hour', key='pizza', n='5', tab='Pizza', name='Pizza from the oven',
+    file='earnd-5-pizza-from-the-oven-v2.mp4', thumb_pick='chef',
+    titles=[('A', "It's nearly done, friend. Are you? | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven', 'Search title: the words people type.'),
+            ('C', 'This pizza comes out of the oven when you finish your work', 'Curiosity title.')],
+    spares=['One hour of work for one whole pizza', 'Wood-fired oven study session: 1 hour timer, crackling fire, original music'],
+    hook="It's nearly done, friend. Are you?\nFinish your work, and it's all yours.",
+    covers=("One hour in front of a wood-fired oven: the fire roaring low, embers drifting, and a margherita on the peel. No rain in this one, just the fire and soft original music. "
+            "The chef sets a 60 minute timer, checks in at halfway, and pulls the pizza when the time is up."),
+    reward='a whole pizza', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #studytimer #pixelart',
+    tags=["1 hour study timer", "1 hour timer", "fireplace sounds for studying", "crackling fire", "pizza oven", "pizza", "chill music"],
+    question="What will you have finished when this pizza comes out, friend? Tell me below.",
+    card=('Another hour, friend? →', 'burger'),
+)
+
+V['dinner'] = dict(
+    kind='dinner', key='dinner', n='6', tab='Three-course dinner', name='Three-course dinner',
+    file='earnd-three-course-dinner.mp4', thumb_pick='courses',
+    titles=[('A', 'Three hours. Three courses. Earn your dinner. | 3 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '3 Hour Study Timer with Breaks (50/10 Pomodoro) | Rainy Restaurant, Cosy Music', 'Search title: the words people type.'),
+            ('C', 'Work 50 minutes, get a course. Three times.', 'Curiosity title.')],
+    spares=['A three-course dinner you have to work for (3 hour study with me)', '3 x 50 minute focus sessions with 10 minute breaks: starter, main, dessert'],
+    hook="Three hours, friend. Three courses.\nFinish each hour, and the next plate is yours.",
+    covers=("Three hours at one table by a rainy window. Each hour is 50 minutes of work and a 10 minute break, and each break brings a course: tomato soup, then steak and fries, then blueberry cheesecake and coffee. "
+            "The music changes with every course: a quiet felt piano for the starter, a soft trio for the main, a music box for dessert."),
+    reward='soup, steak and fries, then blueberry cheesecake', chapters=None,
+    hashtags='#studywithme #pomodoro #pixelart',
+    tags=["3 hour study timer", "3 hour timer", "pomodoro timer", "50 10 pomodoro", "study with breaks", "long study session", "rain sounds for studying", "rainy restaurant ambience", "piano study music"],
+    question="Three hours is a long sitting, friend. What are the three things you're finishing, one per course? Tell me below.",
+    card=('Just one hour today? →', 'burger'),
+)
+
+ORDER = ['burger', 'cart', 'cocoa', 'ramen', 'pizza', 'dinner']
+
+
+# ---------------------------------------------------------------- timelines from the engine
+def ts(s):
+    s = int(s); h, m, sec = s // 3600, (s % 3600) // 60, s % 60
+    return f"{h}:{m:02d}:{sec:02d}" if h else f"{m}:{sec:02d}"
+
+
+def timeline(v):
+    """-> duration in seconds, chapters [(second, label)], dialogues [(lines, per-line typing times, t_in, t_out)], time's-up second."""
+    if v['kind'] == 'hour':
+        h = HH.Hour(v['key']); c = v['chapters']
+        return h.DUR, [(0, c[0]), (h.TS, c[1]), (h.TH, c[2]), (h.TE, c[3])], h.dlg, h.TE
+    d = C3.Dinner(); t = d.tim   # (start, end, label, fadein) x 6
+    ch = [(0, 'Three hours, three courses'), (t[0][0], 'Starter: 50 minutes of focus'), (t[1][0], 'Break: the soup is yours (10 minutes)'), (t[2][0], 'Main: 50 minutes of focus'),
+          (t[3][0], 'Break: steak and fries (10 minutes)'), (t[4][0], 'Dessert: 50 minutes of focus'), (t[5][0], 'Enjoy: blueberry cheesecake and coffee (10 minutes)')]
+    return d.DUR, ch, d.dlg, t[5][0]
+
+
+def srt(dlg):
+    """One caption per line the chef types: on when he starts typing it, off when the next line starts or the box leaves."""
+    cues = []
+    for lines, times, t_in, t_out in dlg:
+        for i, (line, tt) in enumerate(zip(lines, times)):
+            cues.append((tt[0], times[i + 1][0] - .05 if i + 1 < len(lines) else t_out, line))
+    def fmt(x):
+        ms = int(round(x * 1000)); h, ms = divmod(ms, 3600000); m, ms = divmod(ms, 60000); s, ms = divmod(ms, 1000); return f"{h:02d}:{m:02d}:{s:02d},{ms:03d}"
+    return "\n".join(f"{i}\n{fmt(a)} --> {fmt(b)}\n[Chef] {txt}\n" for i, (a, b, txt) in enumerate(cues, 1)), len(cues)
+
+
+def build_desc(v, ch):
+    return "\n\n".join([v['hook'], v['covers'], HOW(v['reward']), "CHAPTERS\n" + "\n".join(f"{ts(s)} {lab}" for s, lab in ch), USE, ABOUT, CREDITS, v['hashtags']])
+
+
+if __name__ == '__main__':
+    for d in ('site/captions', 'text', 'site/img'): os.makedirs(f'{OUT}/{d}', exist_ok=True)
+    errors = []; data = {'videos': {}, 'order': ORDER, 'as_of': AS_OF}
+    for k in ORDER:
+        v = V[k]; dur, ch, dlg, te = timeline(v); st = [s for s, _ in ch]
+        if st[0] != 0 or len(st) < 3: errors.append(f'{k}: chapters must start at 0:00 and number at least 3')
+        for a, b in zip(st, st[1:] + [dur]):
+            if b - a < 10: errors.append(f'{k}: chapter shorter than 10 s at {a}')
+        desc = build_desc(v, ch); nb = len(desc.encode())
+        if nb > 5000 or '<' in desc or '>' in desc: errors.append(f'{k}: description {nb} bytes or angle bracket')
+        for t in [t for _, t, _ in v['titles']] + v['spares']:
+            if len(t) > 100: errors.append(f'{k}: title over 100: {t}')
+        tags = ', '.join(v['tags'] + BASE_TAGS)
+        if len(tags) > 500: errors.append(f'{k}: tags {len(tags)}')
+        if len(v['card'][0]) > 30: errors.append(f"{k}: card teaser {len(v['card'][0])}")
+        thumbs = [(f'{k}_chef', 'Chef and his line'), (f'{k}_timer', 'Big timer')] + ([(f'{k}_courses', 'Three plates')] if k == 'dinner' else [])
+        thumbs = [(n, lab, n.endswith('_' + v['thumb_pick'])) for n, lab in thumbs]
+        for n, _, _ in thumbs:
+            if not os.path.exists(f'{OUT}/site/img/{n}.jpg'): errors.append(f'{k}: thumbnail {n}.jpg missing (run thumbs.py)')
+        s_txt, ncues = srt(dlg); fn = 'earnd_' + re.sub(r'[^A-Za-z0-9]+', '_', v['name']).strip('_')
+        open(f'{OUT}/site/captions/{fn}.srt', 'w').write(s_txt)
+        open(f'{OUT}/text/{k}_description.txt', 'w').write(desc)
+        open(f'{OUT}/text/{k}_titles.txt', 'w').write('\n'.join(f'{l}: {t}' for l, t, _ in v['titles']) + '\nSpares: ' + ' | '.join(v['spares']))
+        open(f'{OUT}/text/{k}_tags.txt', 'w').write(tags)
+        open(f'{OUT}/text/{k}_pinned_comment.txt', 'w').write(v['question'])
+        data['videos'][k] = dict(n=v['n'], tab=v['tab'], name=v['name'], kind=v['kind'], file=v['file'], length=ts(dur), titles=v['titles'], spares=v['spares'], desc=desc, desc_bytes=nb,
+                                 chapters='\n'.join(f'{ts(s)} {lab}' for s, lab in ch), nch=len(ch), tags=tags, tags_len=len(tags), thumbs=thumbs, pin=v['question'], srt=f'captions/{fn}.srt', srt_text=s_txt, ncues=ncues,
+                                 card=dict(at=ts(te + 3), teaser=v['card'][0], to=V[v['card'][1]]['titles'][0][1], to_key=v['card'][1]), end_from=ts(dur - 15), timesup=ts(te))
+        print(f"{k}: {ts(dur)}  desc {nb} B  {len(ch)} chapters  tags {len(tags)}  srt cues {ncues}")
+    for k, d in data['videos'].items():   # no em or en dashes anywhere Gio copies from
+        for f in ('desc', 'chapters', 'pin', 'tags', 'srt_text'):
+            if re.search('[—–]', d[f]): errors.append(f'{k}: dash in {f}')
+        if re.search('[—–]', json.dumps(d['titles'] + d['spares'], ensure_ascii=False)): errors.append(f'{k}: dash in titles')
+    json.dump(data, open(f'{OUT}/data.json', 'w'), ensure_ascii=False, indent=1)
+    print('ERRORS:', errors or 'none'); sys.exit(1 if errors else 0)

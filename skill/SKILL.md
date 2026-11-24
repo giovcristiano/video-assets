@@ -1,0 +1,295 @@
+---
+name: "earnd-videos"
+description: "Playbook for Gio's earnd YouTube channel (study and deep-work timers: one pixel art scene, a reward under the lamp, a chef who types to the viewer, a corner countdown, original synthesised music). Use for any new earnd video, re-render, music or sound change, thumbnail, channel art or upload kit."
+---
+
+# earnd: channel playbook
+
+earnd is Gio's study / deep-work channel. One rule runs through everything: **the reward comes after the work.** Every video is a timer. A chef sets it, the reward (a burger, a bowl of ramen, a hot chocolate) sits in the picture the whole time, and when the timer hits zero the chef tells the viewer it's theirs. The name is "earnd", always lower case, and the chef says "You earnd it."
+
+Videos made so far (all 1920×1080, 30 fps):
+
+| # | File | Length | Scene | Sound bed | Music |
+|---|------|--------|-------|-----------|-------|
+| 1 | earnd-1-burger-by-the-window-v2.mp4 | 1:00:35 | diner counter, rainy window, burger and fries | rain on glass | chip pool |
+| 2 | earnd-2-the-chef-at-his-cart-v2.mp4 | 1:00:36 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool |
+| 3 | earnd-3-hot-chocolate-in-the-cabin-v2.mp4 | 1:00:35 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool |
+| 4 | earnd-4-ramen-in-the-alley-v2.mp4 | 1:00:33 | ramen stall counter, lanterns, wet alley | street rain | chip pool |
+| 5 | earnd-5-pizza-from-the-oven-v2.mp4 | 1:00:36 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool |
+| 6 | earnd-three-course-dinner.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
+
+**The production kit** (`earnd_channel_kit.zip`, sent to Gio on 24 Nov 2026; he keeps his channel kits as folders on his Desktop, like `BrandBusters_channel_kit`) holds the engine, the stills, the chef portrait, the fonts, the exact image prompts (`PROMPTS.md`), the upload kit and a copy of this skill. A new session's files are empty: **ask Gio to attach the zip or connect that folder before doing anything**, unzip it, and work inside it. Everything below matches the code in that kit. If the kit can't be had, section 13 gives enough to rebuild it.
+
+Follow every rule here unless Gio says otherwise in the chat. He got to this format through a long run of rejected versions (section 12). Don't "improve" it on your own; when he asks for one fix, change only that.
+
+---
+
+## 1. What a finished video is
+
+- **One painted pixel art still for the whole video.** The reward is big and warm-lit in the right half; the left third is dark and quiet. Light code animation on top: rain or snow in the window, steam off the food, lamp and fire glow flicker, embers, a candle flame.
+- **The chef** slides up in the bottom-left corner and types 2 or 3 short lines to the viewer in a parchment dialogue box at the top-left. He appears at the start, at the halfway point and when time is up, then leaves. Nobody speaks. There is no voice-over on this channel.
+- **A small countdown timer** in the top-right corner, with a one- or two-word label above it.
+- **Original music and ambience**, all synthesised in code in the kit. No library music, no samples, no AI music generator, no ElevenLabs audio.
+- **Lengths so far:** a one-hour video (60:00 on the timer, about 1:00:35 in total) and a three-hour, three-course video (3 × 50 minutes of work + 10 minute break). Gio asked for 60 on the timer, not 50 ("Change them all to 60").
+- **Nothing else.** No intro sequence beyond the 3.6 s title, no "how it works" card, no receipt, no progress bar, no cooking animation, no scene changes inside an hour. He rejected all of those.
+
+One-hour timeline (burger; the others differ by a second or two because the chef's lines differ in length):
+
+| Time | What happens |
+|------|--------------|
+| 0:00–0:03.6 | still blurred, "earnd" title in the centre, music fades in |
+| 0:03.4 | chef slides in; from 0:04.4 he types the 3 intro lines; box leaves about 2.4 s after the last character |
+| 0:16 (TS) | timer fades in at 60:00 with the label READY IN; a three-note chime plays |
+| 30:16 (TH) | chef returns: "Halfway there, friend. Keep going." / "30 minutes, and it's yours." Softer chime. |
+| 1:00:16 (TE) | timer reads 00:00, label becomes ALL YOURS, a bell rings; 1.4 s later the chef types the 3 closing lines |
+| 1:00:33–1:00:35 | fade to black, audio fades over the last 4 s |
+
+Three-hour timeline (exact): DUR 10,839 s (3:00:39), picture cuts (1.3 s cross-fade to the next plate) at 3,617 s and 7,228 s.
+
+| Timer label | From | To |
+|-------------|------|----|
+| STARTER IN (50:00) | 0:17 | 50:17 |
+| BREAK (10:00) | 50:17 | 1:00:17 |
+| MAIN IN (50:00) | 1:00:28 | 1:50:28 |
+| BREAK (10:00) | 1:50:28 | 2:00:28 |
+| DESSERT IN (50:00) | 2:00:39 | 2:50:39 |
+| ENJOY (10:00) | 2:50:39 | 3:00:39 |
+
+The plate on the table during a work block is that block's reward. The chef speaks at the start of each block and when each block ends.
+
+## 2. The look (fixed)
+
+- **Canvas:** the still is 1280×720 from the image model. `simple.load()` regrids it to **640×360 with a BOX filter and no colour quantisation** (quantising killed the lettuce greens). Effects are drawn on a transparent 640×360 layer. The result is scaled ×3 with NEAREST to 1920×1080, so every pixel is a clean 3×3 block. The chef, his box and the timer are drawn at 1080p on top.
+- **Palette logic:** warm amber light (lamp, fire, lantern, candle) against a cool blue night. Every scene so far is at night. The reward is the brightest thing in the frame.
+- **Font:** VT323 (`fonts/VT323.ttf`) for everything on screen.
+- **Title:** "earnd", VT323 180 px, white, with a black copy offset +8/+8 at 80% for a shadow, dead centre, fading in 0.2–0.8 s and out 3.0–3.6 s, over the still blurred with a 3 px Gaussian (at 640×360) that clears over 0.6 s.
+- **Chef portrait:** `ai/chef.jpg`, a green-screen pixel bust made once and reused in every video (never regenerate him: he is the channel's face). `simple.chef_bust()` regrids it to 160×90, keys the green (`g - max(r, b) > 70` → transparent, 25–70 → dark outline colour (40, 26, 32)), crops to the bounding box and scales ×6 with NEAREST: 618×540 px. He stands at x = 56, his bottom edge on the bottom of the frame, slides up over 0.6 s (ease-out) and bobs 6 px, stepping every 0.77 s (no smooth motion: it is a pixel character). Eyes closed, moustache, red neckerchief, tall white hat.
+- **Dialogue box:** parchment panel `v3.panel(w, h)`: fill (236, 222, 188), 4 px dark edge (54, 36, 28), an inner 4 px line (196, 172, 128), square dark corner blocks. Top-left at (44, 36). Width = widest line + 120 px, height = 96 + 68 × lines. A small tab on its top-left reads **CHEF** (VT323 44, colour (150, 74, 40), tracking 4). Text is VT323 56, ink (52, 36, 28), left margin 56, line pitch 68. A block cursor follows the text and blinks (on a third of a second, off a third) once the line is done.
+- **Typing:** `v7.schedule(lines, t0, seed, cps=14.5, gap=.75)`: about 14.5 characters a second with ±38% jitter per key, 1.5× pause after `. , : &`, 0.75 s between lines. Each key has a soft "thock" sound and each finished line a small bell note.
+- **Timer:** drawn by ffmpeg `drawtext`, not Python. Digits VT323 88 px, white, 3 px border and 6/6 shadow in 0x1E120E, right edge 56 px from the right, y = 80. Label VT323 34 px, amber 0xFFD682, 2 px border, 4/4 shadow, right edge 58 px from the right, y = 46. Format MM:SS, counting down with `ceil`, so it shows 60:00 for the first second and 00:00 exactly at time's up. It fades in over 0.8 s.
+- **Keep clear:** the top-right corner (timer) and the whole left third (chef and box). That's why every still is composed with the reward on the right.
+
+## 3. The chef: his voice and his lines
+
+He is a warm, slightly gruff diner chef. He is on the viewer's side, he doesn't nag, and he keeps his word: do the work, get the food.
+
+Rules for writing his lines:
+- **2 or 3 lines per appearance, each under about 44 characters** (the box must stay inside the left 60% of the frame). Plain words, short sentences, full stops. No exclamation marks, no emoji, no hashtags, no questions except a short opener ("Got work to do?", "Are you?").
+- **He says "friend"** about once per appearance, never "guys", "everyone", "students" or the viewer's task.
+- **He always names the deal:** work first, then this specific reward is yours. He names the reward by its everyday word (burger, bowl, cocoa, pizza, soup, the main, dessert).
+- **The last intro line states the time**, matching the timer: "Ready in 60 minutes."
+- **The closing lines are fixed in shape:** time's up + "You earnd it." (spelled that way, always), then the reward is yours, then "Like and subscribe. I'll save you a seat."
+- He never talks about productivity, motivation, grades or hustle. He talks about food, the weather outside and the seat.
+
+Every line used so far (reuse the fixed ones; write new openers per scene):
+
+| Moment | Lines |
+|--------|-------|
+| Burger intro | "Sit down, friend. You've got work to do." / "Finish it, and this burger is yours." / "Ready in 60 minutes." |
+| Cart intro | "Evening, friend. Got work to do?" / "Get it done. I'll fire up the grill." / "Your burger's ready in 60 minutes." |
+| Cocoa intro | "Cold out there. Stay a while." / "Do your work. This cocoa will be waiting." / "Ready in 60 minutes." |
+| Ramen intro | "Long day? Sit. Do your work." / "Finish it, and this bowl is yours." / "Ready in 60 minutes." |
+| Pizza intro | "It's nearly done, friend. Are you?" / "Finish your work, and it's all yours." / "Out of the oven in 60 minutes." |
+| Halfway (fixed) | "Halfway there, friend. Keep going." / "30 minutes, and it's yours." |
+| Time's up (fixed) | "Time's up, friend. You earnd it." / "Go on. This {reward} is yours." / "Like and subscribe. I'll save you a seat." |
+| Dinner, start | "Three hours, friend. Three courses." / "Finish the first hour, and the soup is yours." / "Starter's ready in 50 minutes." |
+| Dinner, starter done | "Starter's up. You earnd it." / "Take ten. The main is next." |
+| Dinner, hour 2 | "One down, friend. Two to go." / "The main's ready in 50 minutes." |
+| Dinner, main done | "Main's up. Enjoy it." / "Take ten. Dessert is last." |
+| Dinner, hour 3 | "Last one, friend. Finish strong." / "Dessert's ready in 50 minutes." |
+| Dinner, end | "Time's up, friend. You earnd all three." / "Enjoy it. Stay as long as you like." / "Like and subscribe. I'll save you a seat." |
+
+The same voice writes the titles, the description hook, the pinned comment and replies to comments ("Good work, friend. It's yours.").
+
+Gio's original four steps, used in every description and the channel description:
+1. Start the timer. 2. Finish your work/study. 3. Grab yourself a burger & fries. 4. Like and subscribe to earnd :)
+
+## 4. The still: prompts and rules
+
+Gio's standing rule is **no AI-generated video footage**. For earnd he approved **AI-painted stills** ("Okay go give it a try", then "these 5 are good"), because many rounds of hand-coded pixel art all looked wrong to him. So: the still is AI-painted, everything that moves is hand-coded. Never generate video clips, and never use an image model for the timer, the box or text.
+
+- **Tool:** ElevenLabs `creative_generate_image`, model `gpt-image-2.5-sunburst`, quality high, 16:9, 1K (1280×720), one image per call (about 190 credits; a reference edit about 433). Don't re-run a call to retry: it charges again. Tell Gio the credits spent.
+- **Every prompt = STYLE + scene + COMPOSITION + LIGHT + NEGATIVE.** Use these word for word:
+  - STYLE: `Detailed 16-bit pixel art illustration, visible chunky pixels, painterly shading with a limited palette, like a scene from a retro adventure game.`
+  - COMPOSITION: the reward `sits in the right half of the frame`; `The left third of the frame is the dark rainy window [or alley, wall, snowy window], quiet and uncluttered.`
+  - LIGHT: `Dramatic warm light against cool blue night, cosy and still. Wide 16:9 composition.`
+  - NEGATIVE: `No text, no letters, no logos, no watermark, no people.` Add `no characters or kanji` for Asian settings and `no signs with writing` for streets. Say lanterns are `plain ... with no writing`.
+- **Scene sentence recipe:** place (small empty diner, log cabin, ramen stall, rustic kitchen) + close view of a counter or table + what is outside (rain on glass with blurred blue and teal city lights, snow on pines, wet alley) + the reward described in 3 or 4 concrete parts (`one big cheeseburger with lettuce, tomato and melted cheese on a white plate, next to a red paper carton of fries, softly steaming`) + its warm light source (`a single warm amber pendant lamp`, a candle, a lantern, the oven fire).
+- **Full example (burger):** `Detailed 16-bit pixel art illustration, visible chunky pixels, painterly shading with a limited palette, like a scene from a retro adventure game. Night-time interior of a small empty diner. Close view of a wooden counter beside a large window; rain runs down the glass and blurred city lights glow blue and teal outside. On the right half of the frame, on the counter, sits one big cheeseburger with lettuce, tomato and melted cheese on a white plate, next to a red paper carton of fries, softly steaming, lit from directly above by a single warm amber pendant lamp. The left third of the frame is the dark rainy window, quiet and uncluttered. Dramatic warm light against cool blue night, cosy and still. Wide 16:9 composition. No text, no letters, no logos, no watermark, no people.`
+- **The chef portrait prompt** (already made; only if `ai/chef.jpg` is lost): `Pixel art character portrait bust for a retro RPG dialogue box, large chunky pixels, clean dark outline, limited palette. A friendly stout diner chef: tall white chef hat (toque), brown moustache, rosy cheeks, eyes closed in a warm contented smile, white double-breasted chef jacket with a red neckerchief. Head and shoulders only, centred, facing the viewer, filling most of the frame height. Background: one flat solid pure green colour (#00FF00) with no gradient, no shadow and nothing else in it. No text, no letters, no frame, no watermark.`
+- All six scene prompts, the three dinner edits and the chef prompt are in `PROMPTS.md` in the kit. Read it before writing a new one.
+- **Several plates on one table (the dinner):** generate the first plate normally. Make the others as **reference edits** of it so the table, window and lamp don't move: `creative_add_flow_asset_node(generation_id=<first image>)`, then `creative_generate_image(flow_id, connect_from=[that node], prompt="Change: ... Preserve exactly: ... Constraints: ...")`. List everything to keep under "Preserve exactly" (table, window and city view, lamp, candle, chair, background, framing, lighting, the 16-bit pixel art style with chunky pixels). Give sizes in relative terms ("about half the height of the old cake, clearly smaller than the coffee cup").
+- **Look at every still before using it.** Reject: any lettering or pseudo-writing, a person other than the chef at his cart, a reward that is small or off to the left, a bright or busy left third, a busy top-right corner, mushy non-pixel rendering.
+- **Variety is a rule, not a nicety** (section 11): each new video is a different place, a different reward and a different weather or light source. Not every scene needs rain ("you CAN do some without rain at all eg. the pizza one").
+
+### Getting the image into the workspace
+
+The shell can't reach `elevenlabsusercontent.com` (the proxy answers 403). Don't route around it in the shell. What works:
+1. `creative_get_flow_run_status` once, to get the image's `content_url`.
+2. In the built-in browser (`browser_repl`): open the URL in a tab, `page.setViewportSize({width:1280,height:720})`, replace the body with one `<img>` at 1280×720 with `image-rendering:pixelated` and no margin, then `tab.screenshot()`.
+3. The screenshot is saved as a JPG whose path the tool prints as "[Image source: …]". `cp` it to `ai/<key>.jpg`.
+4. `setViewportSize(null)` and close the tab. Each `browser_repl` call may start a fresh sandbox, so redeclare variables with `var`.
+
+If Gio has allowed that domain in his network settings, a plain download is fine too.
+
+## 5. Animating a scene
+
+Effects live in `simple.py` and draw on the 640×360 layer. Coordinates are in those native pixels. Run `python3 grid.py <key>` to get the still with a labelled 40 px grid, look at it, read the coordinates off, then `python3 grid.py <key> fx` to check placement.
+
+| Effect | Call | Use |
+|--------|------|-----|
+| Rain | `Rain((x0,y0,x1,y1), n=60, seed=1, col=(150,178,226,150))` | 1 px streaks inside a window or open-air rectangle. 60–90 drops for a big window, 20–26 for a small one. Lower the alpha (105) for open street rain. |
+| Snow | `Snow((x0,y0,x1,y1), n=46)` | drifting 2–4 px flakes in a window |
+| Steam | `Puffs(x, y, height=80, n=7, spread=10, speed=.16, size=7, a=64, col=(236,236,244))` | soft ellipses rising from (x, y) just above the food. One or two per dish; the second smaller and fainter (a=44–50). |
+| Lamp or fire glow | `Glow(cx, cy, rx, ry, col=(255,190,110), peak=70, speed=7, seed=0)` | additive flicker over a light source. Lamps: peak 50–64, speed 5–9. Table bounce light: a wide, weak glow (peak 26–30, speed 4–5) under the lamp. Lanterns red-orange (255,110,70), slow (speed 2–2.6). Fires (255,150,60), peak 70–80. |
+| Candle | `Flame(x, y)` | a 9 px two-tone flame on a painted candle |
+| Embers | `Embers((x0,y0,x1,y1), n=16)` | single orange pixels rising and fading near a fire |
+| Grill flames | `Fire(x0, x1, y, hmax=36, n=5)` | only for small, open flames (the cart's grill) |
+
+Rules learned the hard way:
+- **Never draw `Fire` over a painted fire.** It looked like "a row of yellow teeth". Painted fires (cabin hearth, pizza oven) get `Glow` + `Embers` only.
+- Keep motion slow and small. The picture should feel still. Nothing moves in the left third except rain or snow.
+- Each scene is one entry in `simple.SCENES` (`title`, `fx=lambda: [...]`, `glows=lambda: [...]`) plus one in `hourly.EXTRA` (`reward`, `intro` lines, `amb` list, `music=(palette, base)`). The six existing entries are the worked examples.
+- **Everything must loop in 24 seconds.** `hourly.py` swaps in periodic versions of every effect: angular speeds are rounded to whole cycles per 24 s (`om(w)`), and fall speeds to a whole number of rectangle heights per 24 s. `python3 hourly.py check <key>` must print `loop diff 0`. A new effect needs a periodic version there too.
+
+## 6. Sound
+
+**Claude can't hear.** Everything here was shaped by measurement, and Gio then judged it by ear. Say so every time you deliver audio, and tell him which moments to listen to (first minute, the halfway chime, the last minute).
+
+### Music: different in every video
+
+Gio, after the first five: *"from now on, the music needs to be different, like they are all the same."* The first five share a 24-song pool (`music_long.py`, the "chip" palette: soft pulse chords, bell arpeggio, triangle or sine lead, light drums, vinyl crackle). He approved them, so they stay as they are. **Every video after them gets its own sound.**
+
+`earnd_music.py` holds the system:
+- A **palette** is a set of instruments. A song is fully decided by (palette, song number): key, tempo, chord progression and a generated pentatonic tune all come from that seed. Form: intro, A, A, B, A, B, A, outro; 155–250 s per song; each normalised to −21 dB RMS; 2 s of air between songs.
+- Palettes: `felt` (felt piano alone, slow waltz or ballad), `trio` (rhodes, upright bass, brushes, with a nylon guitar, rhodes or vibes lead), `musicbox` (music box over warm pads), `guitar` (one fingerpicked nylon guitar), `night` (rhodes chords and vibes over a pad, no drums), `chip` (the old pool).
+- **`LEDGER`** at the top of that file records which (palette, base) each video used. A new video takes a pair nobody has used: pick a palette the last two uploads didn't use, set `base` to the next free hundred, write it in `hourly.EXTRA[key]['music']`, and add the line to the ledger. The dinner used `felt`, `trio` and `musicbox` from base 0, one per course. `guitar` and `night` are unused so far and have only been measured, never heard: tell Gio that when one is first used.
+- A multi-part video uses a different palette for each part.
+- A new palette is welcome when Gio wants a new mood. Build it from the instruments in `course_music.py` (`felt`, `bass`, `nylon`, `mbox`, `brush`) and `music.py` (`rhodes`, `pad`, `piano`, `kick`), reuse `course_long.plan / phrase / tune / finish`, then run `python3 earnd_music.py <palette>` and compare its band energies with the existing ones (most energy between 150 Hz and 2 kHz, almost nothing above 6 kHz).
+
+### Ambience: events, never hiss
+
+The first rain and fire beds were filtered noise, and Gio heard them as static ("the rain and the pizza sounds like static"). `amb2.py` builds them from **sparse events** instead:
+- `rain(n, seed, kind, level)`: thousands of separate drops. Poisson-timed impulses with clipped log-normal sizes, each convolved with a short band-limited decaying kernel, plus occasional sine-blip drips. `kind='window'` (taps on glass), `'awning'` (duller thuds on canvas), `'street'` (open rain on stone).
+- `fire(n, seed, level, roar, crackle, pops)`: a low fluttering roar plus sharp crackles and rare pops.
+- The test: `python3 hourly.py ambtest <key>` prints the bed's RMS and **kurtosis**. Gaussian hiss has kurtosis 0. The approved rain beds measure about 1.3–1.7 and RMS about −37 dB; fire 11–27. If a new bed comes out near 0, it is static again.
+- Levels in use: rain `level=.016`; fire `.006` under rain (the cart), `.012` (cabin), `.015` with `roar=.85` (pizza oven). The bed is 183 s long, made loopable with a 3 s cross-fade, and repeated.
+- **Match the bed to the picture**: rain only where rain is visible, fire only where there is a fire, and it is fine to have no rain at all.
+
+### The rest of the mix (`hourly.Hour.audio`)
+
+- Music ducks to 60% while the chef's box is on screen (0.5 s ramps).
+- Typing "thocks" follow the exact character times; a small bell note ends each line (`v7.typing_bus`).
+- Three-note chime (E5, A5, E6) when the timer starts and, at 80%, at halfway; a bell (two glass clinks + the chime, `hour.bell(.4)`) at time's up.
+- 1.5 s fade in, 4 s fade out. AAC 160 kb/s stereo, 44.1 kHz.
+- Measured loudness of what Gio approved: the five one-hour videos about **−21 LUFS integrated, true peak about −4.6 dBFS**; the dinner (new palettes, each song at −21 dB RMS) about **−19 LUFS, peaks −5.6 to −6.9 dBFS**, the same in all three courses. That is quiet on purpose (background music under someone's work). Keep new videos between −21 and −19 LUFS and don't make them louder without asking.
+- No sudden sounds, ever. Nothing in the hour may be louder than the bell at the end.
+
+## 7. Building
+
+Workspace needs Python 3 with PIL, numpy, scipy, and ffmpeg. Two slow cores are enough.
+
+```
+EARND_MIN=1 ./make_hour.sh <key>     # 90-second test of the whole structure -> out_full/test-<key>.mp4
+./make_hour.sh <key>                 # the real hour -> out_full/earnd-<title>.mp4   (about 20 min)
+EARND_TEST=1 ./make_dinner.sh        # short test of the three-course video
+./make_dinner.sh                     # the real three hours (about 50 min, about 1 GB)
+python3 hourly.py info <key>         # TS / TH / TE / DUR and the segment list
+python3 grid.py <key> [fx]           # the still with a coordinate grid, for placing effects
+```
+
+How an hour is built without rendering 108,000 frames in Python (`hourly.py`):
+1. **Loop:** 24 s of the animated scene at 15 effect-fps (360 frames) → a **lossless** clip (`libx264 -preset ultrafast -qp 0 -g 15`). It must be lossless: a lossy loop makes every "identical" frame slightly different and the hour comes out 300 MB bigger.
+2. **Bodies:** ffmpeg repeats that loop and draws the timer: `loop=loop=-1:size=360:start=0,setpts=N/15/TB,<drawtext timer>,fps=30`, cut to the body's length. A body must **start on a multiple of 24 s** so it lines up with the Python-rendered parts.
+3. **Chef moments** (intro, halfway, end): rendered frame by frame in Python at 30 fps (effects still sampled at 15 fps so they match the loop), piped into ffmpeg through the **same** drawtext filter with a time offset, so the timer never jumps at a join.
+4. All segments are MPEG-TS with identical settings: `-c:v libx264 -preset veryfast -crf 26 -pix_fmt yuv420p -g 600 -bf 2`. The long GOP matters: the picture barely changes, and keyframes every 2 s were costing 45% of the file.
+5. Join with the concat demuxer and `-c:v copy`, add the audio as AAC 160k, `-movflags +faststart`.
+
+Segments of an hour: `intro` (py, 0 → B0), `body1` (loop, B0 → TH−1.5), `half` (py), `body2` (loop → TE−2), `end` (py → DUR). The dinner (`courses3h.py`) is the same idea with three loops, seven Python parts and six bodies; `python3 courses3h.py info` lists them.
+
+Speed and size on the 2-core box: x264 at 1080p30 runs about 4–4.6× real time, so an hour takes about 15 minutes of encoding. Sizes at crf 26: 280–380 MB per hour (rain scenes are the big ones).
+
+Env switches: `EARND_MIN` (timer minutes for an hour video; anything but 60 writes `test-<key>.mp4`), `EARND_CRF` (default 26 for hours, 27 for the dinner), `EARND_TEST` (short dinner), `EARND_MUSIC=palette:base` (overrides a video's music, e.g. `EARND_MIN=1 EARND_MUSIC=guitar:0 ./make_hour.sh pizza`, for sending Gio the same minute in two palettes).
+
+**Changing only the sound:** `python3 hourly.py remux <key>` rebuilds the audio and copies the video stream untouched into a `-v2` file. **Changing only the picture:** re-render the segments and take the audio from the previous final with `-map 0:v -map 1:a -c copy`.
+
+## 8. Before delivering
+
+- `hourly.py check` printed `loop diff 0`.
+- Pull frames with ffmpeg and **look at them**: 0:02 (title), 0:09 (chef typing), 0:20 (timer just started at 59:5x), 30:00 or the halfway second + 3, a random mid-body frame, time's up + 4 s, and the last second (black). For the dinner also both picture cuts ± 2 s and each BREAK start.
+- The timer on a mid-body frame equals `TE − t` to the second.
+- No effect draws over the chef, the box or the timer; steam rises from the food, not beside it.
+- `ffprobe`: video and audio durations match within 0.1 s; 1920×1080, 30 fps, yuv420p.
+- Wait for the mux to finish before probing ("moov atom not found" just means it is still writing).
+- Loudness: `ffmpeg -t 600 -i file -af ebur128=peak=true -f null -` should land between −21 and −19 LUFS, peak under −3 dBFS.
+- Say plainly what you couldn't check: you can't hear it.
+
+## 9. Delivery
+
+- **The chat's file tool takes at most 400 MiB per file.** An hour at crf 26 usually fits (280–380 MB). If one doesn't (cart and ramen came out at 419 and 425 MiB), rebuild its segments with `EARND_CRF=28` (351 and 362 MiB) instead of starving the audio.
+- **The three-hour file is 1.16 GB** (1,161,907,570 bytes; sent on 24 Nov 2026 as three parts of 380, 380 and 348 MiB). Either write it to a folder on Gio's Mac through the device bridge if one is connected (parts under 400 MB each, then join them there), or run `./split_for_chat.sh <file>` and send the parts with the one-line `cat` command from `JOIN.txt`. Always give the expected byte size so he can check the join.
+- **Masters go on GitHub** (Gio, 24 Nov 2026: "you can just upload to Git"): repo `giovcristiano/video-assets`, branch `earnd-masters`, Git LFS for `*.mp4`, one file per video in the branch root, listed in that branch's README with size, sha256 and a raw download link (`https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/<file>`). The kit (engine, stills, prompts, skill, upload kit) is the branch `earnd-kit`. Attach the repo with push access, work in a fresh folder (`git init`, add the remote, `git fetch --depth 1 origin <branch>`), add only the named files (never `git add .`), push, then confirm each LFS object with the batch API (`POST …/video-assets.git/info/lfs/objects/batch`, operation download, expect a download action). A 1.2 GB file uploads in under a minute, so this replaces splitting for the chat. Give Gio the link in the reply and on the kit page's Upload step.
+- File names: `earnd-<n>-<kebab-title>.mp4`; a re-delivery gets `-v2`, `-v3`. Keep the previous version until he approves the new one.
+- Background renders stop a few minutes after a reply ends, so stay on the task until the file is sent. Give an honest ETA.
+
+## 10. Upload kit
+
+Same house format as Gio's other channel kits: a page with one tab per video, every Studio field in the order Studio asks, Copy buttons, tick boxes; plus a Launch plan tab and a Channel page tab. Source in `upload_kit/source/`:
+- `content.py`: every word per video, in a dict `V[key]`. It imports the engine and reads the real timeline and the chef's typed lines, so chapters and captions can't drift from the file. It validates (titles ≤ 100 characters, description ≤ 5,000 bytes and no angle brackets, tags ≤ 500, chapters start at 0:00 and are ≥ 10 s apart, card teaser ≤ 30, no em or en dashes anywhere he copies from) and writes `data.json`, `site/captions/*.srt` and `text/*_description|_titles|_tags|_pinned_comment.txt`.
+- `build.py`: channel description, keywords, banners, posting order, where each file is → `site/index.html` from `template.html`.
+- `thumbs.py` (in the engine folder): thumbnails, profile picture and banners, all built in code from the stills, the chef and the parchment box.
+- Run: `python3 thumbs.py && python3 upload_kit/source/content.py && python3 upload_kit/source/build.py`. Publish `site/` as an artifact (index.html plus `img/`), declare the `downloads` capability, and put the same files in the kit zip. To add a video, add one entry to `V` and `ORDER`, one row to `plan` in build.py, one line to `THUMBS` in thumbs.py.
+
+Per video:
+- **File** and length.
+- **Titles:** A = the chef's own line + ` | 1 Hour Study Timer` ("Finish your work. This burger is yours. | 1 Hour Study Timer"). B = search title in Title Case ("1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner"). C = curiosity, sentence case ("The chef won't serve this burger until you finish your work"). Two spares.
+- **Description:** two-line hook in the chef's voice; one paragraph on what the hour is (place, weather, reward, that he sets the timer, checks in at halfway and tells you when it's yours); HOW IT WORKS (the four steps); CHAPTERS; GOOD FOR; ABOUT EARND; CREDITS AND DISCLAIMER; three hashtags.
+- **Chapters:** hour = `0:00 The chef sets the timer`, `TS 60 minutes of focus`, `TH Halfway there`, `TE Time's up. It's yours.` Dinner = seven (start, three work blocks, two breaks, enjoy).
+- **Credits and disclaimer (same on every video):** music original, composed and synthesised in code for earnd, no library, no samples; rain, fire and typing synthesised; artwork painted with AI image tools and animated by hand in code; the chef is fictional and the food is pixels; independent channel, not affiliated with any restaurant or food brand.
+- **Thumbnails:** `chef` (the still, the chef at 1.25×, one two-line box in VT323 104, timer at 230 px) and `timer` (the still with WORK FOR / 60:00 / THEN EAT over the dark third). The dinner also has `courses` (three plates side by side, "3 HOURS. 3 COURSES."). First pick is `chef`, except where the chef is already in the painting (the cart → `timer`) and the dinner (`courses`). 1920×1080 JPG under 2 MB.
+- **Tags** under 500 characters: specific ones first ("1 hour study timer", the weather, the food), then the shared base list.
+- **Captions (.srt):** one cue per line the chef types, prefixed `[Chef]`, on when he starts typing it.
+- **Pinned comment:** the chef asks what they're working on this hour.
+- **Card:** one only, 3 s after time's up, to another earnd video. Nothing may pop up during the work.
+- **End screen:** last 15 s, elements on the right half (the chef owns the left).
+- **Studio answers:** not made for kids (a cartoon chef can make YouTube suggest otherwise); category Education; **altered content: Yes** (see section 11); mid-roll ads off once monetised.
+
+Channel page: name `earnd`, handle `@earnd` (unchecked), profile picture = the chef on a lamp glow, banner = chef portrait + "earnd" + "Finish your work. Then eat." inside the centre 1546×423 strip.
+
+## 11. YouTube rules that shape the format (checked November 2026; re-check before relying on them)
+
+- **Altered or synthetic content:** YouTube requires disclosure for realistic altered or synthetic content. Clearly unrealistic or animated pictures are exempt, and so is AI help with scripts, titles and thumbnails. But its list of things that do need disclosure includes **AI-generated music that is the main focus of a video**. earnd's music is synthesised by code Claude wrote and it is most of what an hour consists of, so the kit recommends answering **Yes**. The label is a small note in the description and doesn't limit reach or monetisation, and Gio's reference channel carries it. It is his call; if he prefers No, the argument is that a synthesiser program is not a music-generating model.
+- **Inauthentic content (monetisation):** YouTube doesn't pay on mass-produced, templated, repetitive content. Using AI is allowed; sameness is the risk, and a timer channel is exactly the kind that can look templated. So every video must differ in scene, reward, weather, the chef's opening lines and music (the ledger). Never re-upload the same hour under another title, never bulk-upload.
+- **Music claims:** every note is synthesised in the kit. If a Content ID claim appears, dispute it as original and keep the kit as proof.
+- Don't put a real brand, logo or readable sign in a still.
+
+## 12. What Gio rejected on the way here (don't bring these back)
+
+- Hand-coded pixel art scenes, many rounds ("they all look eghhh"). The chef drawn in code looked like he was "floating".
+- ElevenLabs-generated video footage: never. ("who told you to use eleven labs, never do that again")
+- A "how it works" receipt card typed out at the start, a burger being assembled or grilled as the hour goes, a chef cooking animation, detailed busy booths. His own verdict: "im overcomplicating this".
+- The reference that fixed it: Chill Cartoon Vibes (one beautiful still, tiny motion, hours of music). earnd = that, plus the earning idea.
+- 50:00 on a one-hour video. He wants 60.
+- Rain or fire that sounds like static; rain on a scene that doesn't need it.
+- The same music across videos.
+- A chocolate cake for dessert, and a slice bigger than the cup: he wanted a smaller slice of blueberry cheesecake.
+
+## 13. If the kit is lost
+
+Rebuild in this order; sections 2, 5, 6 and 7 hold the numbers.
+1. `load()`: 1280×720 still → 640×360 BOX. Effects on an RGBA layer. ×3 NEAREST.
+2. Chef: regenerate only if `ai/chef.jpg` is truly gone, with the portrait prompt in section 4 (pixel bust on flat #00FF00), key and scale as in section 2.
+3. Box and typing as in section 2; the schedule function is 8 lines: for each character add `(1/cps) × uniform(.62, 1.38) × (1.5 after punctuation)`; add `gap` between lines.
+4. Timer filter (T0 = segment start, TE = time's up, TS = timer start):
+   `drawtext=fontfile=fonts/VT323.ttf:bordercolor=0x1E120E:shadowcolor=0x1E120E:text='%{eif\:floor(R/60)\:d\:2}\:%{eif\:mod(R\,60)\:d\:2}':fontsize=88:fontcolor=white:borderw=3:shadowx=6:shadowy=6:x=w-56-tw:y=80:enable='gte(t+T0\,TS)'` with `R = max(0\,ceil(TE-(t+T0)))`, and a second drawtext for the label (size 34, colour 0xFFD682, x=w-58-tw, y=46).
+5. Loop + bodies + Python parts + concat as in section 7.
+6. Music and ambience from the descriptions in section 6. Measure, then ask Gio to listen.
+
+## 14. Working with Gio
+
+- He runs about twenty faceless channels and answers in a line, often with typos. Read for intent. Start work in the first reply; ask only when a choice is truly his and expensive to redo.
+- He judges by looking and listening. Show, don't describe: for a new idea send 2–5 short previews (30–100 s, the `EARND_MIN=1` test is ideal) and let him pick. He approved the format from five 30-second previews and the dinner from a 101-second one.
+- He is blunt, and too many options stall the work (his words: "im overcomplicating this"). When he says something is off, simplify; don't add.
+- When he approves ("these 5 are good"), that version is frozen. Fix only what he names.
+- Be straight about what you can't verify (the sound) and about credits spent.
+- Keep this skill, `PROMPTS.md`, the music ledger and the kit zip up to date after every change, and re-send the zip. A new session starts with nothing.
