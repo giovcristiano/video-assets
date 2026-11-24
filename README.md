@@ -1,6 +1,6 @@
 # Sleep Sci-Fi: masters
 
-Finished videos for the Sleep Sci-Fi channel (science to fall asleep to: painted pixel-art scenes, Theo Silk's voice). Video files are stored with Git LFS. All are 2560x1440, 30 fps, H.264 with AAC 192k stereo.
+Finished videos for the Sleep Sci-Fi channel (science to fall asleep to: painted pixel-art scenes, Theo Silk's voice). Video files are stored with Git LFS. All are 2560x1440, 30 fps, H.264 with AAC 192k stereo, about -18 LUFS with true peaks under -2 dBTP.
 
 ## Upload these (current versions)
 
@@ -8,10 +8,17 @@ Log in to GitHub, then open the link.
 
 | # | Video | File | Length | Size | Download |
 | --- | --- | --- | --- | --- | --- |
-| 1 | A Journey Through the Solar System (narration to 2:49:15, then quiet music) | `sleep-scifi-1-journey-through-the-solar-system-3-hours.mp4` | 3:00:00 | 2064 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-1-journey-through-the-solar-system-3-hours.mp4) |
+| 1 | A Journey Through the Solar System, v2 (narration to 2:48:43, then quiet music) | `sleep-scifi-1-journey-through-the-solar-system-3-hours-v2.mp4` | 3:00:00 | 2062 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-1-journey-through-the-solar-system-3-hours-v2.mp4) |
+| 2 | A Journey to the Black Holes (narration to 1:49:28, then quiet music) | `sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4` | 2:00:00 | 1753 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4) |
 
-Titles, description, tags, chapters, captions, the pinned comment and both thumbnails are in the channel kit (`upload_kit/journey-through-the-solar-system/`) and on the upload kit page.
+Titles, description, tags, chapters, captions, the pinned comment and both thumbnails for each video are in the channel kit (`upload_kit/journey-through-the-solar-system/` and `upload_kit/a-journey-to-the-black-holes/`) and on the upload kit page. The Solar System captions and chapters changed with v2: use the new ones.
+
+## Replaced: do not upload
+
+- `sleep-scifi-1-journey-through-the-solar-system-3-hours.mp4` (v1). In 244 of its 1,204 sentences the cut between sentences landed on a comma instead of the full stop, so a clause sat on the wrong side of the pause: in places the long 3.4 and 5.5 second pauses fell mid-sentence, and the captions there were a clause out. v2 re-cuts every sentence at its real end (found from a speech recogniser's word timings) and was re-checked sentence by sentence. Same voice, words, pictures and music. Its captions and chapters are new (the v1 ones are up to half a minute off on v2).
 
 ## sha256
 
-- `sleep-scifi-1-journey-through-the-solar-system-3-hours.mp4`: `6007b090fdfe0ecadf14476ba9335fcf42dbdf711104b01f42c5523bb1427973` (2,064,063,811 bytes)
+- `sleep-scifi-1-journey-through-the-solar-system-3-hours-v2.mp4`: `ac095c6ce47764c2441040a2d5d09af8f8f62896bcb81f9fbc5f1840bc557a27` (2,062,430,133 bytes)
+- `sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4`: `89257498ad74c29f068458e0f9723833730647af49df4c2d7efb6b56a6ba9666` (1,752,798,649 bytes)
+- `sleep-scifi-1-journey-through-the-solar-system-3-hours.mp4` (v1, replaced): `6007b090fdfe0ecadf14476ba9335fcf42dbdf711104b01f42c5523bb1427973` (2,064,063,811 bytes)
