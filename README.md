@@ -4,10 +4,10 @@ Finished films for the Economics of X channel. Video files are stored with Git L
 
 | Film | File | Length | Format |
 | --- | --- | --- | --- |
-| The Economics of Owning a McDonald's | `The-Economics-of-Owning-a-McDonalds_1080p.mp4` | 19:19 | 1920x1080, 30 fps, narration by Trevor (ElevenLabs) |
+| The Economics of Owning a McDonald's | `The-Economics-of-Owning-a-McDonalds_1080p.mp4` | 19:18 | 1920x1080, 30 fps, narration by Trevor (ElevenLabs) |
 
 `upload-kit/` is the kit for the film: open `upload-kit/index.html` (titles, description with chapters, tags, captions, pinned comment with sources and photo credits, Studio settings, thumbnails, channel page). The same words are in `upload-kit/text/`, the captions in `upload-kit/captions/`, the images in `upload-kit/img/`.
 
-sha256 of the McDonald's film (19:19, 992,708,888 bytes): `d88a1034369984c5133b1e83bb1c970a5b7d908735f7e8f3b9f5c6f4077182e8`
+sha256 of the McDonald's film (19:18, 992,708,888 bytes): `d88a1034369984c5133b1e83bb1c970a5b7d908735f7e8f3b9f5c6f4077182e8`
 
 The earlier 10:40 cut (sha256 `399c29bb7d0846cb8cc6a73c6ccb2a934884f81c2114ec002513ed2b406e1daf`) is the previous commit on this branch.
