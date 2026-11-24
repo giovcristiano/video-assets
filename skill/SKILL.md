@@ -13,6 +13,7 @@ One business per film, one question: where does the money actually go? The first
 - **Finished masters:** same repo, branch `economics-of-x-masters`, stored with Git LFS (`*.mp4`). This session type cannot create repos or GitHub releases; a branch with LFS is the way.
 - **Voice:** ElevenLabs "Trevor - English Australian", voice_id `wtwH9W069irH5kpBmdwx`, model `eleven_v4`, `generations_count: 1`. All McDonald's takes sit on flow `DAtHtsLVnHHS9s6UCTSY`.
 - **Look reference:** Gio's Tycoon Media playbook (three rules, section 2). This channel is that look applied to "the economics of X".
+- **State on 24 Nov 2026:** "The Economics of Owning a McDonald's" is delivered at 19:18 (34,768 frames, 993 MB) on the masters branch, with its upload kit in `upload-kit/` there, in `kit/upload-kit/` on the kit branch, and as the artifact "Economics of X Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x; republish it with `publish_files` when the kit changes; `.srt` files cannot be served there, the captions are inside the page). Gio has not yet reacted to the 19:18 cut, the six thumbnails or the channel art.
 
 ## 1. What Gio asked for, in his words (do not relitigate)
 
