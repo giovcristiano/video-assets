@@ -2,7 +2,7 @@
 # Run once after cloning this branch to /home/claude/eco
 set -e
 cd /home/claude/eco
-mkdir -p frames seg out models photos
+mkdir -p frames seg out models photos cfa/seg cfa/out cfa/frames
 pip install --break-system-packages skia-python numpy scipy soundfile pillow kokoro-onnx fonttools brotli >/dev/null
 python3 engine/tools/photos_to_png.py
 # the 10:40 cut's captions and credits: the 19:18 kit (engine/kit4.py) builds on them

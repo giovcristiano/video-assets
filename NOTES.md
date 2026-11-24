@@ -1,4 +1,65 @@
-# State of "The Economics of Owning a McDonald's" (24 Nov 2026)
+# NomicsTube: state of the films (24 Nov 2026)
+
+Two films, both delivered: **McDonald's** (19:18, notes further down) and **Chick-fil-A** (19:44, made the same day from Gio's one-word brief "Chick-A-Fil-A"). Masters on `economics-of-x-masters` (Git LFS); one kit for both in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
+
+# The Economics of Owning a Chick-fil-A
+
+Made as a new film on a clean library, not as another layer on the McDonald's modules. Start any third film from this one.
+
+## Delivered
+- Master `The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4` on `economics-of-x-masters`: 19:44, 1920x1080, 30 fps, 35,529 frames, AAC 320k 48 kHz, 786,268,903 bytes, sha256 `faee6f94af6ec44e7302c414daae416fbe554a8975c7947005f6beb5f443850d`. Checked after the push by streaming the LFS object back from GitHub and hashing it.
+- Every frame of the master compared with the frame it should come from (`python3 engine/cfa_fullcheck.py film <master>`): 35,529 of 35,529 identical, no decoder messages. Splice and piece-boundary frames compared with fresh drawings (`engine/cfa_verify.py`): each matches its own frame. Sound: voice -21.6 dBFS in every chapter, mean -22.4 dB, peak -2.4 dB, the only silence over 1.5 s is the last 4.2 s.
+- Kit: first tab of the kit page (titles, six thumbnails C01 to C06, description 2,805 characters, tags 379, 355 caption cues, pinned comment, sources reply 6,756 characters, photo credits reply 62 photos).
+
+## Files
+- Script: `engine/cfa_script.py` (224 lines, 2,807 words, 14 chapters a to m and v, 13 takes). Sources: `docs/sources_chickfila.md`. Photo titles on Commons: `docs/photo_titles_chickfila.txt`.
+- Library: `engine/house.py` (the approved look as builders: `PH`, `numscene`, `pair_scene`, `date_scene`, `name_scene`, `words_scene`, `quote_scene`, `ledger_scene`, `photo_cap`, `product`, `title_scene`, `final_scene`, `bld`, `lot`, `cap`, `note`, the scene list and `cli`). `Hs.setup(marks, accent, accent_text, on_accent, photo_prefix)` sets the film's colour: Chick-fil-A red `#E51636`, lighter `#FF5468` for small text on the dark stage, cream text on the marker.
+- Film: `engine/cfa.py` (171 scenes, helper `P_` for photographs between two line ids) and `engine/cfa_draw.py` (its own drawings: `dots_scene` 1 in 500, `lot_parts`, `two_lots`, `near_scene`, `split_scene` the worked example, `term_scene` the one-year agreement against 20 years, `week_scene`, `chains_scene`, `range_scene`, `three_scene`, `capture_scene`, `growth_scene`, `twenty_scene`).
+- Timing: `engine/cfa_align.py` (pause matching, `cfa/vo/align.json`), `engine/cfa_marks.py` (`cfa/vo/marks.json`; gap scale 1.679 as approved, first word at 1.0 s, 7.2 s for the title after the cold open, 3.0 to 3.6 s before each chapter, 9 s tail).
+- Sound: `engine/cfa_events.py` wraps the builders so every count, card row, marker and drawing step reports its time (235 cues); `engine/cfa_audio.py` builds chapter by chapter (the whole film at once ran out of memory) and writes `cfa/out/cfa_mix.wav`. Voice -21.6 dBFS in every chapter, bed -36, music cut before "You will never own the restaurant" and "You can't", silent under the one quotation.
+- Render: `engine/cfa_render.sh 0` and `engine/cfa_render.sh 1` together (ten pieces of 120 s in `cfa/seg/`, a finished piece is skipped, so after a restart just run both again). About 15 to 20 minutes a piece per core.
+- Kit: `engine/kit5.py` (both films, template `engine/kit5_template.html`), words in `engine/kit_cfa_content.py`, thumbnails `engine/kit_art_cfa.py` (C01 to C06).
+- Changing a finished piece: `engine/cfa_patch.sh` (renders keyframe-to-keyframe patches), `engine/cfa_assemble.py` (cuts the pieces around them with `-c copy`, checks every frame of every cut, writes `cfa/seg/concat.txt`), `engine/cfa_fullcheck.py` (per-frame md5 of every source, cached in `cfa/seg/md5/`, then the whole film against its plan), `engine/cfa_verify.py <film> <frames>` (frames against fresh drawings of n-1, n, n+1; packets, timestamps, decode errors). Mux: `ffmpeg -i cfa/out/cfa_full_video.mp4 -i cfa/out/cfa_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -movflags +faststart <master>`. Do not add `-shortest`: it dropped the last 2 frames.
+
+## Trevor takes (flow DAtHtsLVnHHS9s6UCTSY, voice wtwH9W069irH5kpBmdwx, eleven_v4, one take each, 15,577 credits)
+1 a 43.9 s, 2 b 53.9, 3 c 131.1, 4 d 83.6, 5 e 116.8, 6 f 61.7, 7 g 112.6, 8 h 63.5, 9 i 67.9, 10 j 87.2, 11 k 62.2, 12 l 83.9, 13 m+v 86.9 (ids in `cfa/vo/generations.txt`, files in `cfa/trevor/`).
+`creative_transcribe_audio` (eleven_scribe_v1) costs nothing and returns word times, but `creative_get_flow_run_status` then prints every word (about 100 characters each): fine for one take, too much for thirteen. Take 1 was read that way: word for word as scripted, and every line start within 0.09 s of the pause alignment.
+
+## Timeline (first words)
+a 0:01 cold open, title 0:50, b 0:57 the money going in, c 1:58 the split (worked example 2:58 to 3:40), d 4:24 the agreement, e 5:56 1946, f 8:04 growth, g 9:13 the machine today, h 11:16 the range, i 12:26 Sunday, j 13:42 the company, k 15:17 who gets picked, l 16:26 what can go wrong, m 17:59 two deals, v 18:58 the answer. Last word ends 1175.3 s; film 1184.29 s (35,529 frames).
+
+## Decisions worth keeping
+- Red means "kept by the company" in every drawing (land, building, kitchen); cream is the operator's or McDonald's owner's.
+- Photos with people as the subject were dropped after the first stills (a counter crew, a food-court queue, a framed portrait); incidental distant people stay.
+- A figure's caption must change with the figure: when a `numscene` moves to a new phase, give the new line the same time as the count, or the old words sit under the new number for a second.
+- Place labels come only from Commons file titles. "Entrance area, original Chick-fil-A, Atlanta" could be Hapeville or Greenbriar, so it was not used for Greenbriar Mall.
+
+## Corrections after the first render (24 Nov 2026)
+Every figure was searched again while the pieces rendered. Five things on screen were changed; the narration was not re-voiced.
+- c06: the rent range $2,725 to $96,285 is from the 2025 disclosure document (the 2026 one says $3,500 to $100,655). The note now reads "2025", which also matches the narration.
+- e07b: "Truett carries on alone" now reads "Truett carries on without him" (he ran the diner with his wife, Jeannette).
+- f05: "Truett Cathy and his 8 executives" now reads "the 8-person executive committee, Truett Cathy included" (the 1982 committee was Cathy and seven others).
+- g08: "closed on Sundays and at Christmas" now reads "closed on Sundays, Thanksgiving and Christmas" (Chick-fil-A's support pages; 365 less 54 days is 311, "about 310").
+- j12: the revenue card showed $4.7B and $1.7B under a $10.3B total. It now has a third row, "Everything else $4.0B" ($10.343B less $4.676B less $1.683B), and its note says that row is our arithmetic. The card is one row taller, so the whole scene was redone. New sound cue for the row (236 cues), soundtrack rebuilt.
+- Kept: i04's $12.2B for 2019 is Chick-fil-A's own figure from its disclosure document (QSR, 2023); the $11.3B quoted in May 2020 was Technomic's earlier estimate. $23.9B is 1.96 times $12.2B, so "nearly doubled" holds.
+- Confirmed: Andrew Cathy chief executive since 1 Nov 2021 (press room, 16 Sep 2021); the operator employs the crew (chick-fil-a.com/dei).
+
+How the patches were made, so the next film can do the same:
+1. For each change, the first frame that can differ (when the changed element appears) and the last (the end of the dissolve into the next scene; `python3 engine/cfa.py list` prints scene starts).
+2. The finished piece's keyframe at or before the first frame and at or after the last (`ffprobe -select_streams v -show_entries packet=pts_time,flags`). Render exactly that range: `python3 engine/cfa.py render <a> <b> <out>`.
+3. Cut the piece around it with `-c copy`: the head with `-frames:v N`; the tail with `-ss <keyframe time rounded UP to the microsecond> -i piece -frames:v M`. Even 0.001 s past the keyframe makes ffmpeg mark that keyframe discarded in the edit list, and the cut starts one frame late: `cfa_assemble.py` caught it by comparing every frame.
+4. Parameter sets must match: PyAV `codec_context.extradata` md5 `44c606670cd8` for every piece and patch. Then concat, mux, `cfa_fullcheck.py film`.
+Patches (film seconds): c06 147.1 to 157.2 (in p1), e07b 397.5 to 410.0 (p3), f05 503.033 to 510.5 (p4), g08 586.333 to 597.633 (p4), j12 889.0 to 907.0 (p7). Earlier the same day: the title shade (p0, 46.733 to 59.1) and the c24 caption timing (p1, 230.833 to 237.767).
+
+## Not checked, or resting on one source (told to Gio)
+- Nobody has listened to the mix. Twelve of the thirteen takes were timed by pause matching only.
+- Contract terms are from the 2024 disclosure document, read directly; 2025 sales are from reviews of the 2026 document.
+- What operators earn is not disclosed: the film says so, shows the $200,000 to $300,000 range franchise guides give, and marks its own 20% assumption on screen.
+- "$4.7B fees and profit share, $1.7B rent" is one site's reading of the filing; net income $1.05B is from summaries.
+- Applicant numbers are one operator's (100,000 and 200, Fox, Sept 2026). Andrew Cathy has told Fortune about 150,000 apply a year. a08 says whose count it is; k03 ("Chick-fil-A takes 1 in 500") and thumbnail C06 do not repeat that.
+- Narration nuances that stay unless Gio wants a line re-voiced: "his 8 executives" (f05; Cathy was one of the 8), "carries on alone" (e07b), k03 above. The McDonald's average is $4.06M at the open (disclosure document) and $4.09M at i12 (QSR 50, named on that card).
+
+# The Economics of Owning a McDonald's (state on 24 Nov 2026)
 
 Channel name: **NomicsTube** (set by Gio on 24 Nov 2026; before that the working name was "Economics of X").
 

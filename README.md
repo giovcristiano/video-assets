@@ -2,7 +2,7 @@
 
 The channel is named NomicsTube. "Economics of X" was its working name and survives in the branch names and the skill name.
 
-Everything needed to make another film for the NomicsTube channel, or to extend "The Economics of Owning a McDonald's".
+Everything needed to make another film for the NomicsTube channel, or to change one of the two that exist: "The Economics of Owning a McDonald's" and "The Economics of Owning a Chick-fil-A".
 
 Start with `skill/SKILL.md` (the playbook) and `NOTES.md` (the state of the current film).
 
@@ -28,6 +28,28 @@ Start with `skill/SKILL.md` (the playbook) and `NOTES.md` (the state of the curr
 - `vo/`, `vo3/`: timing files (`marks.json`, `marks3.json`, `align3.json`) and Trevor's takes (`vo3/trevor/trevor_part1..7.mp3`).
 - `photos/`: every photo used, as JPEG.
 - `kit/`: thumbnails and channel art; the upload-kit page and its source.
+
+## The second film: Chick-fil-A (start here for a new film)
+
+- `engine/house.py`: the approved look as a library. A film is one module of scenes on top of it.
+- `engine/cfa_script.py`, `cfa_align.py`, `cfa_marks.py`: script, alignment, timeline (`cfa/vo/`). `engine/cfa.py`, `cfa_draw.py`: scenes and drawings. `engine/cfa_events.py`, `cfa_audio.py`: sound. `engine/cfa_render.sh`: render in restart-safe pieces.
+- `engine/kit5.py`, `kit5_template.html`, `kit_cfa_content.py`, `kit_art_cfa.py`: the upload kit for both films and the Chick-fil-A thumbnails.
+- `cfa/vo/`, `cfa/trevor/`: timing files, take texts, generation ids and Trevor's 13 takes. `photos/c_*.jpg`: its photographs.
+- `docs/sources_chickfila.md`, `docs/photo_titles_chickfila.txt`.
+- The delivered master was joined from the ten pieces plus five keyframe-aligned patches made after a last fact check (`engine/cfa_patch.sh`, `cfa_assemble.py`, `cfa_fullcheck.py`; method and times in `NOTES.md`). Rendering all ten pieces again with today's code gives the corrected pictures directly.
+
+```
+cd /home/claude/eco && mkdir -p cfa/seg cfa/out cfa/frames
+python3 engine/cfa_marks.py                                    # timeline from cfa/vo/align.json
+python3 engine/cfa.py mid                                      # one still per scene, sheets in cfa/frames/
+bash engine/cfa_render.sh 0 & bash engine/cfa_render.sh 1 &    # ten pieces, about 90 minutes on two cores
+python3 engine/cfa_audio.py                                    # cfa/out/cfa_mix.wav
+for i in 0 1 2 3 4 5 6 7 8 9; do echo "file 'p$i.mp4'"; done > cfa/seg/list.txt
+ffmpeg -f concat -safe 0 -i cfa/seg/list.txt -c copy cfa/seg/full.mp4
+ffmpeg -i cfa/seg/full.mp4 -i cfa/out/cfa_mix.wav -map 0:v -map 1:a -c:v copy -c:a aac -b:a 320k -movflags +faststart cfa/out/The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4   # no -shortest: it drops the last 2 frames
+python3 engine/cfa_verify.py cfa/out/The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4 3599,3600,7199,7200,35528   # frames against fresh drawings, packets, timestamps, decode errors
+python3 engine/kit_art_cfa.py && python3 engine/kit5.py        # thumbnails, then the kit for both films
+```
 
 ## Set up
 

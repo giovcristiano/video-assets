@@ -202,5 +202,5 @@ Subscribe for the next one, and tell me in the comments which business I should 
         ("Upload defaults", "Category: Education. Language: English. Comments: hold potentially inappropriate. Description: the default block below."),
         ("Country of residence", "Australia"),
     ],
-    plan="Publish the McDonald's film alone and give it a week. The next films should keep the same title format, so the channel reads as a series: \"The Economics of ...\" a Costco, an airline seat, a cinema, a petrol station, a vending machine. Pick the one with the best single number first.",
+    plan="Two films are finished: McDonald's and Chick-fil-A. Publish the McDonald's film first and the Chick-fil-A film about a week later: each points to the other with a card and an end screen. Keep the title format so the channel reads as a series: \"The Economics of ...\" a Costco, an airline seat, a cinema, a petrol station, a vending machine. Pick the one with the best single number first.",
 )
