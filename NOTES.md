@@ -32,6 +32,7 @@ a 0:01 cold open, title 0:50, b 0:57 the money going in, c 1:58 the split (worke
 - Red means "kept by the company" in every drawing (land, building, kitchen); cream is the operator's or McDonald's owner's.
 - Photos with people as the subject were dropped after the first stills (a counter crew, a food-court queue, a framed portrait); incidental distant people stay.
 - A figure's caption must change with the figure: when a `numscene` moves to a new phase, give the new line the same time as the count, or the old words sit under the new number for a second.
+- Copies written to Gio's Mac with `device_commit_files` (the kit in `Downloads/skill/nomicstube-upload-kit/`) get a C2PA content-credentials block (APP11, 5,771 bytes) added to every JPEG. The picture is untouched: with that segment removed the file is byte-identical. Compare image hashes only after stripping it.
 - Place labels come only from Commons file titles. "Entrance area, original Chick-fil-A, Atlanta" could be Hapeville or Greenbriar, so it was not used for Greenbriar Mall.
 
 ## Corrections after the first render (24 Nov 2026)
