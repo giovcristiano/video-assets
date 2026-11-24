@@ -24,9 +24,8 @@ d['plan'] = [  # n, video, publish (Melbourne), why
 ]
 # where each finished file is (shown on the Upload step)
 GIT = "https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/"
-NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026." for k in d['order']}
-NOTE['dinner'] = ("1.16 GB. Download the single file from GitHub (log in first): " + GIT + "earnd-three-course-dinner.mp4 . It should be exactly 1,161,907,570 bytes. "
-                  "The chat also has it as three parts, which you only need if GitHub is unavailable.")
+NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026 (v3 = quieter rain and fire)." for k in d['order']}
+NOTE['dinner'] = ("1.16 GB, too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos']['dinner']['file'] + " .")
 NOTE.update(json.load(open('upload_kit/file_notes.json')) if os.path.exists('upload_kit/file_notes.json') else {})
 for k in d['order']: d['videos'][k]['file_note'] = NOTE[k]
 assert len(d['channel_desc']) <= 1000 and len(d['keywords']) <= 500, (len(d['channel_desc']), len(d['keywords']))

@@ -100,7 +100,7 @@ class Dinner:
         for k, kind in enumerate(KINDS): info = CL.fill(mm, kind, edges[k] + (int(1.0 * SR) if k else 0), edges[k + 1] - int(1.0 * SR)); print(kind, len(info), 'songs', flush=True)
         for lines, times, t_in, t_out in s.dlg:
             a, e = int((t_in - .5) * SR), min(N, int((t_out + .5) * SR)); env = np.full(e - a, .6, np.float32); r = int(.5 * SR); env[:r] = np.linspace(1, .6, r); env[-r:] = np.linspace(.6, 1, r); mm[a:e] *= env[:, None]
-        bed = amb2.loopable(amb2.rain(int(183 * SR), 21, 'window', .016), 3.0); bl = len(bed)
+        bed = amb2.loopable(amb2.rain(int(183 * SR), 21, 'window', .016), 3.0) * HH.AMB_GAIN; bl = len(bed)
         for c in range(0, N, bl): e = min(N, c + bl); mm[c:e] += bed[:e - c]
         for lines, times, t_in, t_out in s.dlg:
             t0 = times[0][0] - .5; loc = [[x - t0 for x in ts] for ts in times]; hour.add(mm, t0, v7.typing_bus(int((times[-1][-1] - t0 + 3) * SR), lines, loc).astype(np.float32))
@@ -125,4 +125,6 @@ if __name__ == '__main__':
             if kind == 'loop' and (len(sys.argv) < 3 or nm in sys.argv[2:]): d.render_body(nm, a, b, k); print('body', nm, round(time.time() - t0), 's', flush=True)
     elif cmd == 'audio': d.audio()
     elif cmd == 'mux': d.mux(out); print(out)
+    elif cmd == 'remux':   # new sound on an existing picture: remux <source mp4> <output mp4>
+        d.audio(); subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', sys.argv[2], '-i', 'work/dinner.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', sys.argv[3]], check=True); os.remove('work/dinner.wav'); print(sys.argv[3])
     print(cmd, round(time.time() - t0, 1), 's', flush=True)

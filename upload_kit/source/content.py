@@ -40,7 +40,7 @@ V = {}
 
 V['burger'] = dict(
     kind='hour', key='burger', n='1', tab='Burger', name='Burger by the window',
-    file='earnd-1-burger-by-the-window-v2.mp4', thumb_pick='chef',
+    file='earnd-1-burger-by-the-window-v3.mp4', thumb_pick='chef',
     titles=[('A', 'Finish your work. This burger is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner', 'Search title: the words people type.'),
             ('C', "The chef won't serve this burger until you finish your work", 'Curiosity title.')],
@@ -57,7 +57,7 @@ V['burger'] = dict(
 
 V['cart'] = dict(
     kind='hour', key='cart', n='2', tab='Chef at his cart', name='The chef at his cart',
-    file='earnd-2-the-chef-at-his-cart-v2.mp4', thumb_pick='timer',
+    file='earnd-2-the-chef-at-his-cart-v3.mp4', thumb_pick='timer',
     titles=[('A', "Get it done. I'll fire up the grill. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart', 'Search title: the words people type.'),
             ('C', 'He starts cooking when you start working', 'Curiosity title.')],
@@ -74,7 +74,7 @@ V['cart'] = dict(
 
 V['cocoa'] = dict(
     kind='hour', key='cocoa', n='3', tab='Hot chocolate', name='Hot chocolate in the cabin',
-    file='earnd-3-hot-chocolate-in-the-cabin-v2.mp4', thumb_pick='chef',
+    file='earnd-3-hot-chocolate-in-the-cabin-v3.mp4', thumb_pick='chef',
     titles=[('A', 'Do your work. This cocoa will be waiting. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin', 'Search title: the words people type.'),
             ('C', "It's cold out there. Stay and finish your work.", 'Curiosity title.')],
@@ -91,7 +91,7 @@ V['cocoa'] = dict(
 
 V['ramen'] = dict(
     kind='hour', key='ramen', n='4', tab='Ramen', name='Ramen in the alley',
-    file='earnd-4-ramen-in-the-alley-v2.mp4', thumb_pick='chef',
+    file='earnd-4-ramen-in-the-alley-v3.mp4', thumb_pick='chef',
     titles=[('A', 'Long day? Finish your work. This ramen is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall', 'Search title: the words people type.'),
             ('C', 'Sit down. The bowl is ready when your work is.', 'Curiosity title.')],
@@ -108,7 +108,7 @@ V['ramen'] = dict(
 
 V['pizza'] = dict(
     kind='hour', key='pizza', n='5', tab='Pizza', name='Pizza from the oven',
-    file='earnd-5-pizza-from-the-oven-v2.mp4', thumb_pick='chef',
+    file='earnd-5-pizza-from-the-oven-v3.mp4', thumb_pick='chef',
     titles=[('A', "It's nearly done, friend. Are you? | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven', 'Search title: the words people type.'),
             ('C', 'This pizza comes out of the oven when you finish your work', 'Curiosity title.')],
@@ -125,7 +125,7 @@ V['pizza'] = dict(
 
 V['dinner'] = dict(
     kind='dinner', key='dinner', n='6', tab='Three-course dinner', name='Three-course dinner',
-    file='earnd-three-course-dinner.mp4', thumb_pick='courses',
+    file='earnd-three-course-dinner-v2.mp4', thumb_pick='courses',
     titles=[('A', 'Three hours. Three courses. Earn your dinner. | 3 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '3 Hour Study Timer with Breaks (50/10 Pomodoro) | Rainy Restaurant, Cosy Music', 'Search title: the words people type.'),
             ('C', 'Work 50 minutes, get a course. Three times.', 'Curiosity title.')],

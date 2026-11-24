@@ -11,12 +11,12 @@ Videos made so far (all 1920×1080, 30 fps):
 
 | # | File | Length | Scene | Sound bed | Music |
 |---|------|--------|-------|-----------|-------|
-| 1 | earnd-1-burger-by-the-window-v2.mp4 | 1:00:35 | diner counter, rainy window, burger and fries | rain on glass | chip pool |
-| 2 | earnd-2-the-chef-at-his-cart-v2.mp4 | 1:00:36 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool |
-| 3 | earnd-3-hot-chocolate-in-the-cabin-v2.mp4 | 1:00:35 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool |
-| 4 | earnd-4-ramen-in-the-alley-v2.mp4 | 1:00:33 | ramen stall counter, lanterns, wet alley | street rain | chip pool |
-| 5 | earnd-5-pizza-from-the-oven-v2.mp4 | 1:00:36 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool |
-| 6 | earnd-three-course-dinner.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
+| 1 | earnd-1-burger-by-the-window-v3.mp4 | 1:00:35 | diner counter, rainy window, burger and fries | rain on glass | chip pool |
+| 2 | earnd-2-the-chef-at-his-cart-v3.mp4 | 1:00:36 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool |
+| 3 | earnd-3-hot-chocolate-in-the-cabin-v3.mp4 | 1:00:35 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool |
+| 4 | earnd-4-ramen-in-the-alley-v3.mp4 | 1:00:33 | ramen stall counter, lanterns, wet alley | street rain | chip pool |
+| 5 | earnd-5-pizza-from-the-oven-v3.mp4 | 1:00:36 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool |
+| 6 | earnd-three-course-dinner-v2.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
 
 **The production kit** (`earnd_channel_kit.zip`, sent to Gio on 24 Nov 2026; he keeps his channel kits as folders on his Desktop, like `BrandBusters_channel_kit`) holds the engine, the stills, the chef portrait, the fonts, the exact image prompts (`PROMPTS.md`), the upload kit and a copy of this skill. It is also on GitHub: `giovcristiano/video-assets`, branch `earnd-kit` (the finished videos are on `earnd-masters`). A new session's files are empty: **get the kit before doing anything**, by cloning that branch (`git clone --depth 1 -b earnd-kit https://github.com/giovcristiano/video-assets`) once the repo is attached, or by asking Gio to attach the zip, and work inside it. Everything below matches the code in that kit. If the kit can't be had, section 13 gives enough to rebuild it.
 
@@ -174,6 +174,7 @@ The first rain and fire beds were filtered noise, and Gio heard them as static (
 - `fire(n, seed, level, roar, crackle, pops)`: a low fluttering roar plus sharp crackles and rare pops.
 - The test: `python3 hourly.py ambtest <key>` prints the bed's RMS and **kurtosis**. Gaussian hiss has kurtosis 0. The approved rain beds measure about 1.3–1.7 and RMS about −37 dB; fire 11–27. If a new bed comes out near 0, it is static again.
 - Levels in use: rain `level=.016`; fire `.006` under rain (the cart), `.012` (cabin), `.015` with `roar=.85` (pizza oven). The bed is 183 s long, made loopable with a 3 s cross-fade, and repeated.
+- **The bed sits well under the music.** Gio on the first full mixes: "make the rain slightly quieter, more emphasis on the music, that should be the main focus. still keep it just quieter." So every bed is multiplied by `hourly.AMB_GAIN = 0.6` (4.4 dB down) after it is built. Measured on the burger: rain bed −34 dB RMS before, about −38.6 dB now, with the music about 17.6 dB above it (13 dB before). The `level=` numbers above are the pre-gain values. The current files are the hours' `-v3` and the dinner's `-v2`. If he asks for more or less rain, change `AMB_GAIN` (or `EARND_AMB=0.5 …` for a test) and rebuild only the sound with `remux`; never touch the picture for a sound change.
 - **Match the bed to the picture**: rain only where rain is visible, fire only where there is a fire, and it is fine to have no rain at all.
 
 ### The rest of the mix (`hourly.Hour.audio`)
@@ -211,7 +212,7 @@ Speed and size on the 2-core box: x264 at 1080p30 runs about 4–4.6× real time
 
 Env switches: `EARND_MIN` (timer minutes for an hour video; anything but 60 writes `test-<key>.mp4`), `EARND_CRF` (default 26 for hours, 27 for the dinner), `EARND_TEST` (short dinner), `EARND_MUSIC=palette:base` (overrides a video's music, e.g. `EARND_MIN=1 EARND_MUSIC=guitar:0 ./make_hour.sh pizza`, for sending Gio the same minute in two palettes).
 
-**Changing only the sound:** `python3 hourly.py remux <key>` rebuilds the audio and copies the video stream untouched into a `-v2` file. **Changing only the picture:** re-render the segments and take the audio from the previous final with `-map 0:v -map 1:a -c copy`.
+**Changing only the sound:** `python3 hourly.py remux <key> <current mp4> <tag>` rebuilds the audio and copies the video stream of the current file untouched into `earnd-<title>-<tag>.mp4` (about 2 minutes per hour); for the dinner, `python3 courses3h.py remux <current mp4> <new mp4>` (about 10 minutes). **Changing only the picture:** re-render the segments and take the audio from the previous final with `-map 0:v -map 1:a -c copy`.
 
 ## 8. Before delivering
 

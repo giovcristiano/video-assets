@@ -9,6 +9,9 @@ import amb2
 import earnd_music as EM
 
 P = 24.0; TAU = 2 * math.pi; FX_FPS = 15; MIN = float(os.environ.get('EARND_MIN', '60'))
+# Rain and fire sit UNDER the music. Gio, 24 Nov 2026: "make the rain slightly quieter, more emphasis on the music, that should be the main focus. still keep it just quieter."
+# 0.6 = 4.4 dB below the first approved mix. Applies to every ambience bed, in every video.
+AMB_GAIN = float(os.environ.get('EARND_AMB', '0.6'))
 om = lambda w: TAU * max(1, round(w * P / TAU)) / P   # nearest angular frequency that loops in P seconds
 
 
@@ -164,7 +167,7 @@ class Hour:
             trk = np.load(f'audio_h/pool_{(v * 5 + j * 7) % NSONGS}.npy', mmap_mode='r'); e = min(N, pos + len(trk)); mm[pos:e] += np.asarray(trk[:e - pos], np.float32) * .62; pos += len(trk) - int(3.5 * SR); j += 1
         for lines, times, t_in, t_out in s.dlg:   # duck under the chef, then typing sounds
             a, e = int((t_in - .5) * SR), min(N, int((t_out + .5) * SR)); env = np.full(e - a, .6, np.float32); r = int(.5 * SR); env[:r] = np.linspace(1, .6, r); env[-r:] = np.linspace(.6, 1, r); mm[a:e] *= env[:, None]
-        bed = amb2.loopable(s.ambience(int(183 * SR)), 3.0); bl = len(bed)
+        bed = amb2.loopable(s.ambience(int(183 * SR)), 3.0) * AMB_GAIN; bl = len(bed)
         for c in range(0, N, bl): e = min(N, c + bl); mm[c:e] += bed[:e - c]
         for lines, times, t_in, t_out in s.dlg:
             t0 = times[0][0] - .5; loc = [[x - t0 for x in ts] for ts in times]; hour.add(mm, t0, v7.typing_bus(int((times[-1][-1] - t0 + 3) * SR), lines, loc).astype(np.float32))
@@ -204,7 +207,8 @@ if __name__ == '__main__':
     elif cmd == 'test': h.render_body('body1', h.B0, h.C0, limit=float(sys.argv[3]))
     elif cmd == 'audio': h.audio()
     elif cmd == 'mux': print(h.mux())
-    elif cmd == 'remux': h.audio(); print(h.remux(f'out_full/earnd-{h.name}.mp4'))
+    elif cmd == 'remux':   # new sound on an existing picture: remux <key> [source mp4] [tag]
+        src = sys.argv[3] if len(sys.argv) > 3 else f'out_full/earnd-{h.name}.mp4'; h.audio(); print(h.remux(src, sys.argv[4] if len(sys.argv) > 4 else 'v2'))
     elif cmd == 'ambtest':
         bed = amb2.loopable(h.ambience(int(33 * SR)), 3.0); amb2.stats(h.key, bed); print('seam ok', bed.shape)
     print(cmd, sys.argv[2], round(time.time() - t0, 1), 's', flush=True)
