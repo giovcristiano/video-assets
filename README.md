@@ -1,6 +1,6 @@
-# Economics of X: masters
+# NomicsTube: masters
 
-Finished films for the Economics of X channel. Video files are stored with Git LFS.
+Finished films for the NomicsTube channel (working name: Economics of X, which is why the branch is called `economics-of-x-masters`). Video files are stored with Git LFS.
 
 | Film | File | Length | Format |
 | --- | --- | --- | --- |
