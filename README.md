@@ -56,7 +56,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-4-ramen-in-the-alley-v5.mp4`: `11caa867f9723bc12de3328e903613f8eb94f2ded902648e6e10ef2acc2f24c6` (383,141,329 bytes)
 - `earnd-5-pizza-from-the-oven-v5.mp4`: `93875ed1885d020dfb465fe918b9e5e5fcb07b27c45cea9b4991af9b822de4e0` (284,064,976 bytes)
 - `earnd-three-course-dinner-v4.mp4`: `9c1c55bce1a218b3ab05bff5403b4db596edb7b43bb4d560b0d5f4e423153329` (1,159,797,948 bytes)
-- `earnd-7-apple-pie-on-the-windowsill-v2.mp4`: `285d2a47f9b09531ed62b3e30b0610bab88eaade0e6d7e4b9b66b7cca9659204` (151,914,679 bytes)
+- `earnd-7-apple-pie-on-the-windowsill-v2.mp4`: `8eafe9bea8d4914287c007435f5a634be60afb6751e20f1e083146cc9e140a1b` (151,617,149 bytes)
 - `earnd-8-fish-and-chips-on-the-pier.mp4`: `7758cbe387ef2ba79e2770eac38be2ac54f0b6705a71bf1d2aebae95b7857fdf` (265,226,035 bytes)
 - `earnd-9-the-night-train-3-hours.mp4`: `2d308c4f55671f1e3c5eae65455cf8bac38cea142aeb3286030c76c62df393cd` (810,491,463 bytes)
 - `earnd-10-campfire-under-the-stars-5-hours-v2.mp4`: `11b2a080e0494d96ab291a8505d6662438a2ba57f1bf3321711c69ee5a4c6787` (829,733,757 bytes)
