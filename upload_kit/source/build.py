@@ -25,16 +25,22 @@ d['plan'] = [  # n, video, publish (Melbourne), why
  ["6", "The chef at his cart", "Sat 5 Dec, 8:00 am", "The only one where you see the chef cooking. Good one to end the first run on."],
  ["7", "Apple pie on the windowsill", "Mon 7 Dec, 8:00 am", "First summer scene and first one with guitar. A change of season after a run of winter nights."],
  ["8", "The night train (3 hours)", "Wed 9 Dec, 8:00 am", "Second long session, two weeks after the dinner. Tea breaks every hour."],
- ["9", "Fish and chips on the pier", "Fri 11 Dec, 8:00 am", "A short one between two long ones. Soft rain and late-night keys."],
+ ["9", "Christmas Eve by the tree", "Fri 11 Dec, 8:00 am", "Two weeks before Christmas, when people search for Christmas study music. Snow and tree lights, music box."],
  ["10", "Campfire under the stars (5 hours)", "Sun 13 Dec, 8:00 am", "Weekend upload for the longest sitters. Fire, no rain."],
  ["11", "The library at night (7 hours)", "Tue 15 Dec, 8:00 am", "The longest one. Exam season in many countries, when a 7 hour session is most useful."],
+ ["12", "Fish and chips on the pier", "Thu 17 Dec, 8:00 am", "A short one after two long ones. Soft rain and late-night keys."],
+ ["13", "Dumplings on the rooftop (2 hours)", "Sat 19 Dec, 8:00 am", "The first 2 hour session: the length between the hours and the long ones. City at night, lo-fi."],
+ ["14", "Pancakes at sunrise (3 hours)", "Mon 21 Dec, 8:00 am", "The first morning scene, posted at breakfast time. Holiday-week study."],
+ ["15", "Cinnamon donuts at the cider farm", "Wed 23 Dec, 8:00 am", "A cosy short one for the holidays, and the first video with the new flute and guitar music."],
+ ["16", "The tea house in spring (4 hours)", "Sun 27 Dec, 8:00 am", "A fresh season for the new year push. Weekend upload for a long sit."],
 ]
 # where each finished file is (shown on the Upload step)
 GIT = "https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/"
 NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026 (v4 = the headphone mix)." for k in d['order']}
 NOTE['dinner'] = ("1.16 GB, too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos']['dinner']['file'] + " .")
 for k in ('pie', 'harbour'): NOTE[k] = "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026."
-for k in ('train', 'campfire', 'library'): NOTE[k] = "Too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos'][k]['file'] + " ."
+for k in ('cider', 'xmas'): NOTE[k] = "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 25 Nov 2026."
+for k in ('train', 'campfire', 'library', 'rooftop', 'pancakes', 'teahouse'): NOTE[k] = "Too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos'][k]['file'] + " ."
 NOTE.update(json.load(open('upload_kit/file_notes.json')) if os.path.exists('upload_kit/file_notes.json') else {})
 for k in d['order']: d['videos'][k]['file_note'] = NOTE[k]
 assert len(d['channel_desc']) <= 1000 and len(d['keywords']) <= 500, (len(d['channel_desc']), len(d['keywords']))

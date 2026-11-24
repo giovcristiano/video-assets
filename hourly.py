@@ -87,6 +87,8 @@ EXTRA = {
 NSONGS = 24
 import scenes2   # scenes 7-11: adds their pictures and effects to simple.SCENES
 EXTRA.update(scenes2.EXTRA)
+import scenes3   # scenes 12-16: same idea; their long sessions join scenes2.SESSIONS so session.py finds them
+EXTRA.update(scenes3.EXTRA); scenes2.SESSIONS.update(scenes3.SESSIONS)
 
 
 class Hour:

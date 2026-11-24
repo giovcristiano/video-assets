@@ -1,7 +1,7 @@
 #!/bin/bash
 # One-hour video, start to finish:   ./make_hour.sh <key>      (about 20 minutes on 2 cores)
 # Quick 90-second test of the whole structure first:   EARND_MIN=1 ./make_hour.sh <key>   -> out_full/test-<key>.mp4
-cd "$(dirname "$0")"; k=$1; set -e
+cd "$(dirname "$0")"; k=$1; set -eo pipefail
 echo "START $k $(date +%H:%M:%S)"
 python3 hourly.py check $k | tail -2      # loop diff must be 0: the 24 s effect loop closes exactly
 python3 hourly.py loop $k | tail -1

@@ -1,5 +1,5 @@
 """earnd long sessions: N hours of (50 min work + 10 min break) on ONE painting, the chef at the start of every hour and at every break.
-Used for the 3, 5 and 7 hour videos (train, campfire, library). Settings per video live in scenes2.SESSIONS.
+Used for the 3, 5 and 7 hour videos (train, campfire, library). Settings per video live in scenes2.SESSIONS and scenes3.SESSIONS (2, 3 and 4 hours).
   python3 session.py info <key>            timeline, segments, timers
   python3 session.py test <key> <seconds>  encode a slice of a body, to measure the bitrate before the full render
   python3 session.py loop|py|body|audio|mux <key>    the build steps, in that order (make_session.sh runs them all)

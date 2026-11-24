@@ -97,6 +97,10 @@ def hat(gain=0.15):
     return gain*hp(rng.standard_normal(n), 7000)*np.exp(-t/0.015)
 
 
+DARK_ROOM = True   # False rebuilds the reverb every video before 25 Nov 2026 used (bright tail; see reverb)
+DAMP = 1800
+
+
 def reverb(x, t60=2.5, mix=0.3, width=0.45, pre=0.018):
     """Headphone-safe room. The old version gave each ear its own unrelated noise tail, so every note landed at a different
     level in each ear (up to 9 dB apart) and the bass went out of step between the ears. Now: the bass stays dry and centred
@@ -105,9 +109,16 @@ def reverb(x, t60=2.5, mix=0.3, width=0.45, pre=0.018):
     n = int(t60 * SR); t = np.arange(n) / SR; send = hp(x, 180); d = int(pre * SR); k = int(.004 * SR); m = mix * .7
 
     def tail(seed):
-        r = np.random.default_rng(seed); ir = r.standard_normal(n) * np.exp(-6.9 * t / t60); ir[:k] *= np.linspace(0, 1, k); ir = lp(ir, 4500); ir /= np.sqrt(np.sum(ir ** 2))
+        r = np.random.default_rng(seed); nz = r.standard_normal(n)
+        if DARK_ROOM:   # 25 Nov 2026: highs die ~7x faster than lows, like a real room. The old tail kept everything up to 4.5 kHz for
+            # the full t60, so every bright note attack became a 2-3 s hiss: Gio heard it as "static the whole time" on headphones.
+            old = nz * np.exp(-6.9 * t / t60); old[:k] *= np.linspace(0, 1, k); old = lp(old, 4500); old /= np.sqrt(np.sum(old ** 2))
+            ir = lp(nz, DAMP, 4) * np.exp(-6.9 * t / t60) + .4 * hp(lp(nz, 4000, 4), DAMP) * np.exp(-6.9 * t / (t60 * .14)); ir[:k] *= np.linspace(0, 1, k)
+            ir *= np.sqrt(np.sum(lp(old, DAMP) ** 2) / np.sum(lp(ir, DAMP) ** 2))   # the warm part of the room stays exactly as loud as before
+        else: ir = nz * np.exp(-6.9 * t / t60); ir[:k] *= np.linspace(0, 1, k); ir = lp(ir, 4500); ir /= np.sqrt(np.sum(ir ** 2))
         return np.concatenate([np.zeros(d), fftconvolve(send, ir)[: len(x) - d]])
     c, sd = tail(1), tail(2); g = 1 / np.sqrt(1 + width ** 2)
+    if DARK_ROOM: sd = hp(sd, 300, 4)   # the part that differs between the ears has no lows: bass stays identical left and right
     return np.stack([(1 - m) * x + m * g * (c + width * sd), (1 - m) * x + m * g * (c - width * sd)], 1)
 
 

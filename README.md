@@ -64,3 +64,8 @@ python3 branding.py                                  # the 10 profile pictures a
 3. Finished videos are on the branch `earnd-masters`; its README lists every current file with a download link.
 4. If a long render was cut off: run its `make_session.sh` line again (bodies already done are skipped by their `.done` markers only if the `work/` folder survived; otherwise it renders from the start), then `./push_master.sh <file>`.
 5. To add a video: see "A new one-hour video, in order" above; long ones get an entry in `scenes2.SESSIONS` instead of `hourly.EXTRA`.
+
+## Videos 12-16 and the clean echo (25 Nov 2026)
+- Scenes, chef lines and music for 12-16 live in `scenes3.py` (new effects: falling leaves/petals, fairy lights, city windows). `./run_batch3.sh` renders all five, shortest first; `./checkframes.sh <file> <out.jpg> t1 t2 ...` makes a contact sheet for the checks.
+- New palette `folk` (wooden flute, nylon guitar, upright bass) in `earnd_music.py`.
+- The "static" Gio heard in every video was the reverb's bright tail. `music.DARK_ROOM = True` (now the default) fixes it; videos 14-16 were made with it. `./run_static_fix.sh` rebuilds the sound of videos 1-13 (picture untouched), checks each and pushes it as a new version: run it only after Gio says go.

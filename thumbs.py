@@ -128,18 +128,23 @@ THUMBS = [
     ('pizza', 'pizza', ["It's nearly done.", 'Are you?'], ('WORK FOR', '60:00', 'THEN EAT')),
     ('pie', 'pie', ["The pie's still hot.", 'Do your work.'], ('WORK FOR', '60:00', 'THEN EAT')),
     ('harbour', 'harbour', ['Pull up a stool.', 'Finish your work.'], ('WORK FOR', '60:00', 'THEN EAT')),
+    ('cider', 'cider', ["The cider's hot.", 'Finish your work.'], ('WORK FOR', '60:00', 'THEN EAT')),
+    ('xmas', 'xmas', ['Christmas Eve, friend.', 'Finish your work.'], ('WORK FOR', '60:00', 'THEN EAT')),
 ]
 LONG = [   # key, chef lines, digits, label over the digits, timer-thumb top and bottom words
     ('train', ['All aboard, friend.', 'Three hours tonight.'], '3:00:00', 'ARRIVING IN', 'WORK FOR', 'TEA EVERY HOUR'),
     ('campfire', ['Five hours, friend.', "S'mores at the end."], '5:00:00', 'READY IN', 'WORK FOR', 'WITH BREAKS'),
     ('library', ['Seven hours, friend.', "Tea's on me."], '7:00:00', 'READY IN', 'WORK FOR', 'WITH BREAKS'),
+    ('rooftop', ['Two hours up here.', 'Dumplings after.'], '2:00:00', 'READY IN', 'WORK FOR', 'WITH BREAKS'),
+    ('pancakes', ['Morning, friend.', 'Pancakes after.'], '3:00:00', 'READY IN', 'WORK FOR', 'WITH BREAKS'),
+    ('teahouse', ['Four hours, friend.', 'Tea at every break.'], '4:00:00', 'READY IN', 'WORK FOR', 'WITH BREAKS'),
 ]
 
 if __name__ == '__main__':
     for key, img, lines, (a, dg, c) in THUMBS: thumb_chef(key, img, lines); thumb_timer(key, img, a, dg, c)
     thumb_chef('dinner', 'c2', ['Three hours.', 'Three courses.'], '3:00:00', 'DINNER IN'); thumb_courses(); thumb_timer('dinner', 'c1', 'WORK FOR', '3:00:00', 'EAT 3 TIMES', cx=470)
     for key, lines, dg, lab, top, bot in LONG: thumb_chef(key, key, lines, dg, lab); thumb_timer(key, key, top, dg, bot, cx=470)
-    profile(); banner('01_diner', 'burger', 'Finish your work. Then eat.'); banner('02_cart', 'cart', 'Finish your work. Then eat.'); banner('03_cabin', 'cocoa', 'Finish your work. Then rest.')
+    # profile pictures and banners: python3 branding.py
 
 
 def banner_centre(name, img, lines, shift=450, dark=.8, fs=76):

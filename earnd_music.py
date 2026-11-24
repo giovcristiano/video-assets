@@ -41,7 +41,12 @@ LEDGER = {
     '9-the-night-train-3h': [('kalimba', 0), ('harp', 0), ('lofi', 0)],                                   # one per hour
     '10-campfire-under-the-stars-5h': [('guitar', 100), ('kalimba', 100), ('harp', 100), ('felt', 100), ('musicbox', 100)],
     '11-the-library-at-night-7h': [('felt', 200), ('night', 100), ('harp', 200), ('lofi', 100), ('musicbox', 200), ('trio', 100), ('felt', 300)],
-    # next free bases: felt 400, trio 200, musicbox 300, guitar 200, night 200, kalimba 200, harp 300, lofi 200   (step by 100 per video)
+    '12-cinnamon-donuts-at-the-cider-farm': [('folk', 0)],
+    '13-christmas-eve-by-the-tree': [('musicbox', 300)],
+    '14-dumplings-on-the-rooftop-2h': [('lofi', 200), ('night', 200)],
+    '15-pancakes-at-sunrise-3h': [('felt', 400), ('harp', 300), ('guitar', 200)],
+    '16-the-tea-house-in-spring-4h': [('kalimba', 200), ('folk', 100), ('trio', 200), ('musicbox', 400)],
+    # next free bases: felt 500, trio 300, musicbox 500, guitar 300, night 300, kalimba 300, harp 400, lofi 300, folk 200   (step by 100 per video)
 }
 
 
@@ -164,7 +169,7 @@ def harp_song(i):
                 if sec == 'A' and seen > 1 and r.random() < .12: continue
                 A(out, .3 * r.uniform(.8, 1) * harp(f(note), 3.0, r), t0 + bt * beat + hz())
         t0 += nbars * beats * beat
-    return CL.finish(M.reverb(out[:n], 3.0, .3) + M.reverb(padb[:n], 2.8, .26) * .85, n)
+    return CL.finish(M.reverb(out[:n], 3.0, .3, width=.25) + M.reverb(padb[:n], 2.8, .26, width=.25) * .85, n)   # width .25: at .45 the plucks read up to 2.75 dB between ears, at .25 under 1.7
 
 
 def rhodes_w(freq, dur, r):
@@ -230,10 +235,10 @@ def folk_song(i):
     for k, (sec, d) in enumerate(bars):
         t = k * 4 * beat; tones = CL.voice(CL.chord(key, d), 55, 67); b = CL.low(CL.deg(key, d), 36)
         if sec == 'end': A(out, .4 * CM.bass(f(b), 4), t); [A(out, .26 * CM.nylon(f(x), 5, r), t + .04 * (q + 1)) for q, x in enumerate(tones)]; break
-        if sec != 'intro': A(out, .3 * CM.bass(f(b), beat * 1.8), t + hz()); A(out, .2 * CM.bass(f(b + 7 if b + 7 < 48 else b - 5), beat * 1.4), t + 2 * beat + hz())
+        if sec != 'intro': A(out, .17 * CM.bass(f(b), beat * 1.8), t + hz()); A(out, .11 * CM.bass(f(b + 7 if b + 7 < 48 else b - 5), beat * 1.4), t + 2 * beat + hz())
         for q, p in enumerate(pat):
             if sec in ('A', 'B') and r.random() < .15: continue
-            A(out, (.2 if q else .24) * r.uniform(.75, 1) * CM.nylon(f(tones[p]), beat * 1.6, r), t + q * beat / 2 + hz())
+            A(out, (.46 if q else .54) * r.uniform(.75, 1) * CM.nylon(f(tones[p]), beat * 1.6, r), t + q * beat / 2 + hz())
     t0 = 0.0; seen = 0
     for sec in CL.FORM:
         nb = 4 if sec in ('intro', 'outro') else 8
@@ -241,7 +246,7 @@ def folk_song(i):
             seen += sec == 'A'
             for bt, note, ln in (tA if sec == 'A' else tB):
                 if sec == 'A' and seen > 1 and r.random() < .12: continue
-                A(fl, .3 * r.uniform(.85, 1) * flute(f(note), max(.5, ln * beat * 1.05), r), t0 + bt * beat + hz())
+                A(fl, .13 * r.uniform(.85, 1) * flute(f(note), max(.5, ln * beat * 1.05), r), t0 + bt * beat + hz())
         t0 += nb * 4 * beat
     return CL.finish(M.reverb(M.lp(out[:n], 2800, 2), r.uniform(1.8, 2.3), .22, width=.25) + M.reverb(fl[:n], 2.4, .26, width=.15), n)   # narrow rooms: headphone rule
 

@@ -10,7 +10,7 @@
 | `banners/` | 10 channel banners, 2560×1440 JPG | Everything important sits in the centre 1546×423 strip that every device shows. `banner_05_pizza.jpg` is Gio's pick: no chef, "Finish your work, then enjoy your meal." dead centre, the oven fire inside the strip |
 | `chef/` | the chef: original green-screen portrait, transparent sprite at native size (103×90) and at ×6 and ×10 | Scale only by whole numbers with nearest-neighbour, never smooth: he is pixel art |
 | `fonts/VT323.ttf` | the only font on screen (titles, dialogue, timer, thumbnails) | VT323 is free under the SIL Open Font License |
-| `scene_paintings/` | the 13 painted scenes used so far (1280×720) | burger, cart, cocoa, ramen, pizza, c1-c3 (the dinner courses), pie, harbour, train, campfire, library |
+| `scene_paintings/` | the 18 painted scenes used so far (1280×720) | burger, cart, cocoa, ramen, pizza, c1-c3 (the dinner courses), pie, harbour, train, campfire, library, cider, xmas, rooftop, pancakes, teahouse |
 
 ## Name and channel text
 
@@ -39,7 +39,7 @@ Subscribe and the chef will save you a seat.
 ## Look
 
 - **Style:** detailed 16-bit pixel art, visible chunky pixels, painterly shading, limited palette, like a retro adventure game. One painting per video; only small things move (rain, snow, steam, lamp and fire flicker, embers, fireflies, stars).
-- **Light:** warm amber light (lamp, fire, lantern, candle) against a cool blue night. The reward is the brightest thing in the frame.
+- **Light:** warm amber light (lamp, fire, lantern, candle) against a cool blue night (one sunrise scene keeps the same rule: warm sun and lamp against cool blue mist). The reward is the brightest thing in the frame.
 - **Layout of every video:** reward big in the right half; left third dark and quiet (that is where the chef and his box appear); top-right corner clear for the timer.
 - **Pixels:** paintings are regridded to 640×360 and scaled ×3 with nearest-neighbour to 1920×1080, so every pixel is a clean 3×3 block.
 
@@ -78,7 +78,7 @@ Title "earnd" VT323 180 px white with a black shadow offset 8/8. Dialogue VT323 
 
 ## Sound
 
-Original music synthesised in code for each video (no library, no samples, no AI music service), different songs in every video. Rain and fire are soft and far in the background; music is the main focus. No vinyl crackle or hiss. Mixed for headphones first.
+Original music synthesised in code for each video (no library, no samples, no AI music service), different songs in every video: felt piano, music box, jazz trio, guitar, late-night keys, kalimba, harp, lo-fi, and folk (wooden flute and guitar). Rain and fire are soft and far in the background; music is the main focus. No vinyl crackle or hiss, and a dark, clean echo (the highs of the room die fast, so plucked notes never leave a hiss behind). Mixed for headphones first.
 
 ## Never
 

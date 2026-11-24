@@ -226,7 +226,92 @@ V['library'] = dict(
     card=('Short one next? Pie →', 'pie'),
 )
 
-ORDER = ['burger', 'cart', 'cocoa', 'ramen', 'pizza', 'dinner', 'pie', 'harbour', 'train', 'campfire', 'library']
+V['cider'] = dict(
+    kind='hour', key='cider', n='12', tab='Cider farm', name='Cinnamon donuts at the cider farm',
+    file='earnd-12-cinnamon-donuts-at-the-cider-farm.mp4', thumb_pick='chef',
+    titles=[('A', "The cider's hot. Finish your work, and the donuts are yours. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Study Timer with Cosy Autumn Folk Music | Harvest Moon Orchard Pixel Art', 'Search title: the words people type.'),
+            ('C', 'Six cinnamon donuts, one hot cider, and one hour of work first', 'Curiosity title.')],
+    spares=['Autumn study with me: 1 hour timer, falling leaves and a harvest moon', 'Work for an hour, then the cinnamon donuts are yours'],
+    hook="Evening, friend. The cider's hot.\nFinish your work, and the donuts are yours.",
+    covers=("One hour at an orchard farm stand on an autumn evening: leaves drifting down, a big harvest moon over the apple trees, and a tray of cinnamon donuts with a mug of hot cider under the lantern. "
+            "The music is new for the channel: a wooden flute and fingerpicked guitar, original and calm. The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours."),
+    reward='cinnamon donuts and hot cider', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #studytimer #pixelart',
+    tags=["1 hour study timer", "1 hour timer", "autumn study music", "fall ambience", "harvest moon", "cinnamon donuts", "apple cider", "folk guitar", "flute music", "cozy autumn"],
+    question="What are you finishing before the cider cools, friend? Tell me below.",
+    card=("It's Christmas Eve next →", 'xmas'),
+)
+
+V['xmas'] = dict(
+    kind='hour', key='xmas', n='13', tab='Christmas Eve', name='Christmas Eve by the tree',
+    file='earnd-13-christmas-eve-by-the-tree.mp4', thumb_pick='chef',
+    titles=[('A', "Christmas Eve, friend. Snow's falling. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
+            ('B', '1 Hour Christmas Study Timer with Music Box Music | Snowy Christmas Eve Pixel Art', 'Search title: the words people type.'),
+            ('C', 'The gingerbread is ready. You have one hour of work first.', 'Curiosity title.')],
+    spares=['Christmas study with me: 1 hour timer, snow and twinkling tree lights', 'Study on Christmas Eve, then the gingerbread is yours'],
+    hook="Christmas Eve, friend. Snow's falling.\nFinish your work. The cookies will wait.",
+    covers=("One hour in a cosy living room on Christmas Eve: snow falling over the village outside, the tree lights twinkling, and a plate of gingerbread with a mug of hot milk under the lamp. "
+            "The music is a gentle original music box. The chef sets a 60 minute timer, checks in at halfway, and tells you when it's yours."),
+    reward='the gingerbread', chapters=['The chef sets the timer', '60 minutes of focus', 'Halfway there', "Time's up. It's yours."],
+    hashtags='#studywithme #christmas #pixelart',
+    tags=["1 hour study timer", "christmas study with me", "christmas music", "music box", "snow falling", "christmas eve ambience", "gingerbread", "cozy christmas", "winter study"],
+    question="What are you finishing before Christmas, friend? Tell me below.",
+    card=('Two hours on the rooftop →', 'rooftop'),
+)
+
+V['rooftop'] = dict(
+    kind='session', key='rooftop', n='14', tab='Rooftop (2h)', name='Dumplings on the rooftop (2 hours)',
+    file='earnd-14-dumplings-on-the-rooftop-2-hours.mp4', thumb_pick='chef',
+    titles=[('A', 'Two hours up here, friend. Dumplings after. | 2 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '2 Hour Study Timer with Breaks (50/10) | City Rooftop at Night, Lofi Music', 'Search title: the words people type.'),
+            ('C', 'Two hours on a rooftop above the city. The dumplings are steaming.', 'Curiosity title.')],
+    spares=['City night study with me: 2 x 50 minutes, lofi and late night keys', '2 hour pomodoro on a rooftop, dumplings at the end'],
+    hook="Evening, friend. Two hours up here.\nWork an hour, rest ten. Dumplings after.",
+    covers=("Two hours on a rooftop terrace above a city at night: windows going dark and lighting up across the skyline, the river glinting under the bridge, and a steamer of dumplings with a pot of tea under a paper lantern. "
+            "Each hour is 50 minutes of work and a 10 minute break. New original music: lo-fi keys in the first hour, late night rhodes and vibraphone in the second."),
+    reward='dumplings and tea', ch_start='The chef sets the timer', ch_work='Hour {k} of {n}: 50 minutes of focus', ch_break='Break (10 minutes)', ch_last="Time's up. It's yours. (10 minutes)",
+    hashtags='#studywithme #pomodoro #pixelart',
+    tags=["2 hour study timer", "2 hour timer", "pomodoro timer", "50 10 pomodoro", "study with breaks", "lofi study music", "city night ambience", "rooftop", "dumplings", "city lights"],
+    question="Two hours, friend. What are you getting done above the city? Tell me below.",
+    card=('Morning one? Pancakes →', 'pancakes'),
+)
+
+V['pancakes'] = dict(
+    kind='session', key='pancakes', n='15', tab='Pancakes (3h)', name='Pancakes at sunrise (3 hours)',
+    file='earnd-15-pancakes-at-sunrise-3-hours.mp4', thumb_pick='chef',
+    titles=[('A', 'Morning, friend. Three hours, then pancakes. | 3 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '3 Hour Morning Study Timer with Breaks (50/10) | Sunrise Lake Cabin, Calm Music', 'Search title: the words people type.'),
+            ('C', 'Sunrise over the lake, a stack of pancakes, and three hours of work first', 'Curiosity title.')],
+    spares=['Early morning study with me: 3 x 50 minutes, piano, harp and guitar', '3 hour pomodoro in a lake cabin at sunrise'],
+    hook="Morning, friend. Sun's just up.\nThree hours of work, then pancakes.",
+    covers=("Three hours in a lakeside cabin at sunrise: mist on the water, the sun glinting off the lake, and a stack of pancakes with blueberries and maple syrup next to a hot coffee. "
+            "Each hour is 50 minutes of work and a 10 minute break, with the chef at every break. New original music every hour: felt piano, harp, then guitar."),
+    reward='pancakes and coffee', ch_start='The chef sets the timer', ch_work='Hour {k} of {n}: 50 minutes of focus', ch_break='Break (10 minutes)', ch_last="Time's up. It's yours. (10 minutes)",
+    hashtags='#studywithme #pomodoro #pixelart',
+    tags=["3 hour study timer", "3 hour timer", "morning study with me", "pomodoro timer", "50 10 pomodoro", "study with breaks", "sunrise", "lake cabin", "piano study music", "pancakes"],
+    question="Early start, friend? What are you finishing this morning? Tell me below.",
+    card=('Four hours in spring →', 'teahouse'),
+)
+
+V['teahouse'] = dict(
+    kind='session', key='teahouse', n='16', tab='Tea house (4h)', name='The tea house in spring (4 hours)',
+    file='earnd-16-the-tea-house-in-spring-4-hours.mp4', thumb_pick='chef',
+    titles=[('A', 'The blossoms are out, friend. Four hours. | 4 Hour Study Timer', "The chef's own line. Goes in the Title box."),
+            ('B', '4 Hour Study Timer with Breaks (50/10) | Cherry Blossom Tea House, Calm Music', 'Search title: the words people type.'),
+            ('C', 'Cherry petals falling on the pond. Four hours, then matcha and sweets.', 'Curiosity title.')],
+    spares=['Spring study with me: 4 x 50 minutes in a cherry blossom tea house', '4 hour pomodoro with falling petals and original music'],
+    hook="Evening, friend. The blossoms are out.\nFour hours. Tea at every break.",
+    covers=("Four hours in a little wooden tea house in spring: cherry petals drifting past the window, lanterns glowing by the pond, and a bowl of matcha with three skewers of rice dumplings on the table. "
+            "Each hour is 50 minutes of work and a 10 minute break. New original music every hour: kalimba, flute and guitar, a jazz trio, then music box."),
+    reward='matcha and sweets', ch_start='The chef sets the timer', ch_work='Hour {k} of {n}: 50 minutes of focus', ch_break='Break (10 minutes)', ch_last="Time's up. It's yours. (10 minutes)",
+    hashtags='#studywithme #pomodoro #pixelart',
+    tags=["4 hour study timer", "4 hour timer", "pomodoro timer", "50 10 pomodoro", "study with breaks", "cherry blossom", "spring ambience", "tea house", "matcha", "calm study music"],
+    question="Four hours, friend. What are you finishing in the tea house? Tell me below.",
+    card=('Short one next? Cider →', 'cider'),
+)
+
+ORDER = ['burger', 'cart', 'cocoa', 'ramen', 'pizza', 'dinner', 'pie', 'harbour', 'train', 'campfire', 'library', 'cider', 'xmas', 'rooftop', 'pancakes', 'teahouse']
 
 
 # ---------------------------------------------------------------- timelines from the engine
