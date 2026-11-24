@@ -17,12 +17,13 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill.mp4` | 1:00:34 | 152 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier.mp4` | 1:00:36 | 265 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier.mp4) |
 | 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours.mp4` | 3:00:36 | 810 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours.mp4) |
-| 10 | Campfire under the stars (5 hours, 50/10 breaks) | `earnd-10-campfire-under-the-stars-5-hours.mp4` | 5:00:57 | 830 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-10-campfire-under-the-stars-5-hours.mp4) |
+| 11 | The library at night (7 hours, 50/10 breaks) | `earnd-11-the-library-at-night-7-hours.mp4` | 7:01:17 | 1679 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-11-the-library-at-night-7-hours.mp4) |
 
 ## Earlier versions (old sound, do not upload)
 
 - `earnd-1-burger-by-the-window-v2.mp4`
 - `earnd-1-burger-by-the-window-v3.mp4`
+- `earnd-10-campfire-under-the-stars-5-hours.mp4`
 - `earnd-2-the-chef-at-his-cart-v2.mp4`
 - `earnd-2-the-chef-at-his-cart-v3.mp4`
 - `earnd-3-hot-chocolate-in-the-cabin-v2.mp4`
@@ -45,6 +46,6 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-7-apple-pie-on-the-windowsill.mp4`: `84039fbf8da052bdf62879c5b6d627c19177385db1fbf61d8d798821be73495b` (152,115,616 bytes)
 - `earnd-8-fish-and-chips-on-the-pier.mp4`: `7758cbe387ef2ba79e2770eac38be2ac54f0b6705a71bf1d2aebae95b7857fdf` (265,226,035 bytes)
 - `earnd-9-the-night-train-3-hours.mp4`: `2d308c4f55671f1e3c5eae65455cf8bac38cea142aeb3286030c76c62df393cd` (810,491,463 bytes)
-- `earnd-10-campfire-under-the-stars-5-hours.mp4`: `0b1fcd16ea39964c079607f538229b84fb6e0c0fedddc54daf9273257776ea88` (829,503,942 bytes)
+- `earnd-11-the-library-at-night-7-hours.mp4`: `4deb78acaf6a5b5dc35da8fe6fb2ca6c65ad634a8791fd91a680c073a72072ce` (1,678,711,245 bytes)
 
 The engine, stills, prompts, skill and upload kit are on the branch `earnd-kit`. The upload kit page: https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
