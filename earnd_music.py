@@ -18,6 +18,7 @@ Palettes
   kalimba   kalimba ostinato and tune over a soft pad and sine bass, no drums   (here)
   harp      flowing harp arpeggios over a slow string pad and a low cello note (here)
   lofi      rhodes 7th chords with a slow wobble, soft kick, rim and brushed hats, round bass (here)
+  folk      fingerpicked nylon guitar, a wooden flute on the tune, round upright bass, no drums, 70-84 bpm (here)
   chip      the first five videos' soft pulse / bell tracks   (music_long.song, 24 songs, kept for rebuilding them only)
 """
 import numpy as np
@@ -210,8 +211,43 @@ def chip_song(i):
     return ML.song(i % 24).astype(np.float32) * .62
 
 
+def flute(freq, dur, r):
+    """Wooden flute: a soft-edged sine with a little 2nd and 3rd harmonic, a slow breathy swell (no noise, so no hiss), and a gentle vibrato
+    that only comes in once the note has settled. Every partial under 6 kHz."""
+    n = int(dur * SR); t = np.arange(n) / SR; vib = 1 + .0055 * np.sin(2 * np.pi * r.uniform(4.8, 5.4) * t + r.uniform(0, 6.3)) * np.clip((t - .22) / .45, 0, 1)
+    ph = 2 * np.pi * freq * np.cumsum(vib) / SR; x = np.sin(ph) + .2 * np.sin(2 * ph) * np.exp(-t / 1.2) + .07 * np.sin(3 * ph) * np.exp(-t / .6)
+    if freq * 4 < 6000: x += .025 * np.sin(4 * ph) * np.exp(-t / .3)
+    sw = 1 + .12 * np.clip(t / max(.3, dur * .5), 0, 1)        # a slight swell through the note
+    return x * sw * M.env(n, .07, .22) * .8
+
+
+def folk_song(i):
+    """Autumn folk: fingerpicked nylon guitar, a wooden flute singing the tune, a round upright bass on the downbeats. No drums. 70-84 bpm."""
+    r = np.random.default_rng(9000 + i); key = int(r.choice([55, 57, 50, 52, 59, 53, 62, 60])); bpm = r.uniform(70, 84); beat = 60 / bpm; bars, pa, pb = CL.plan(r)
+    n = int(len(bars) * 4 * beat * SR) + SR * 3; out = np.zeros(n + SR * 5); fl = np.zeros(n + SR * 5)
+    pats = [[0, 1, 2, 1, 0, 2, 1, 2], [0, 2, 1, 2, 0, 1, 2, 1], [0, 1, 2, 0, 1, 2, 1, 0], [0, 2, 1, 0, 2, 1, 2, 1]]; pat = pats[i % 4]; hz = lambda: r.uniform(-.007, .007)
+    rh = [[0, 2], [0, 3], [0, 1.5, 3], [1, 2.5], [0], [2, 3]]; tA = CL.tune(r, key + 12, pa, CL.phrase(r, rh, rest=.3), 4, 72, 88); tB = CL.tune(r, key + 12, pb, CL.phrase(r, rh, rest=.35), 4, 74, 89)
+    for k, (sec, d) in enumerate(bars):
+        t = k * 4 * beat; tones = CL.voice(CL.chord(key, d), 55, 67); b = CL.low(CL.deg(key, d), 36)
+        if sec == 'end': A(out, .4 * CM.bass(f(b), 4), t); [A(out, .26 * CM.nylon(f(x), 5, r), t + .04 * (q + 1)) for q, x in enumerate(tones)]; break
+        if sec != 'intro': A(out, .3 * CM.bass(f(b), beat * 1.8), t + hz()); A(out, .2 * CM.bass(f(b + 7 if b + 7 < 48 else b - 5), beat * 1.4), t + 2 * beat + hz())
+        for q, p in enumerate(pat):
+            if sec in ('A', 'B') and r.random() < .15: continue
+            A(out, (.2 if q else .24) * r.uniform(.75, 1) * CM.nylon(f(tones[p]), beat * 1.6, r), t + q * beat / 2 + hz())
+    t0 = 0.0; seen = 0
+    for sec in CL.FORM:
+        nb = 4 if sec in ('intro', 'outro') else 8
+        if sec in ('A', 'B'):
+            seen += sec == 'A'
+            for bt, note, ln in (tA if sec == 'A' else tB):
+                if sec == 'A' and seen > 1 and r.random() < .12: continue
+                A(fl, .3 * r.uniform(.85, 1) * flute(f(note), max(.5, ln * beat * 1.05), r), t0 + bt * beat + hz())
+        t0 += nb * 4 * beat
+    return CL.finish(M.reverb(M.lp(out[:n], 2800, 2), r.uniform(1.8, 2.3), .22, width=.25) + M.reverb(fl[:n], 2.4, .26, width=.15), n)   # narrow rooms: headphone rule
+
+
 PALETTES = {'felt': CL.starter_song, 'trio': CL.main_song, 'musicbox': CL.dessert_song, 'guitar': guitar_song, 'night': night_song, 'chip': chip_song,
-            'kalimba': kalimba_song, 'harp': harp_song, 'lofi': lofi_song}
+            'kalimba': kalimba_song, 'harp': harp_song, 'lofi': lofi_song, 'folk': folk_song}
 
 
 def fill(mm, palette, a, b, base=0, gap=2.0, gain=1.0):
