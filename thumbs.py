@@ -140,3 +140,29 @@ if __name__ == '__main__':
     thumb_chef('dinner', 'c2', ['Three hours.', 'Three courses.'], '3:00:00', 'DINNER IN'); thumb_courses(); thumb_timer('dinner', 'c1', 'WORK FOR', '3:00:00', 'EAT 3 TIMES', cx=470)
     for key, lines, dg, lab, top, bot in LONG: thumb_chef(key, key, lines, dg, lab); thumb_timer(key, key, top, dg, bot, cx=470)
     profile(); banner('01_diner', 'burger', 'Finish your work. Then eat.'); banner('02_cart', 'cart', 'Finish your work. Then eat.'); banner('03_cabin', 'cocoa', 'Finish your work. Then rest.')
+
+
+def banner_centre(name, img, lines, shift=450, dark=.8, fs=76):
+    """2560x1440, no chef: 'earnd' and the line(s) dead centre, the painting shifted `shift` px left so something at its right edge
+    (the pizza oven's fire) lands inside the centre 1546x423 strip that every device shows. The uncovered right edge (desktop and TV
+    only) is the painting's last column stretched, under a fade to dark; a lighter fade on the left keeps it balanced."""
+    BW, BH = 2560, 1440; big = S.load(img).convert('RGB').resize((BW, BH), NEAR)
+    cv = Image.new('RGB', (BW, BH)); cv.paste(big, (-shift, 0)); cv.paste(big.crop((BW - 1, 0, BW, BH)).resize((shift, BH)), (BW - shift, 0))
+    cv = ImageEnhance.Brightness(cv).enhance(dark).convert('RGBA')
+    ramp = Image.new('L', (BW, 1), 0)
+    for xx in range(BW):
+        a = 252 * min(1, max(0, (xx - 2060) / 230)) ** 1.1 + 190 * min(1, max(0, (480 - xx) / 380)) ** 1.2
+        ramp.putpixel((xx, 0), int(min(a, 252)))
+    cv.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), 6)] * 3 + [ramp.resize((BW, BH))]))
+    word = v7.tsprite('earnd', 300, WHITE, 'shadow'); word = word.crop(word.getchannel('A').getbbox())
+    ls = [v7.tsprite(l, fs, AMBER, 'shadow') for l in lines]; ls = [l.crop(l.getchannel('A').getbbox()) for l in ls]
+    w = max([word.width] + [l.width for l in ls]); tot = word.height + 40 + sum(l.height for l in ls) + 16 * (len(ls) - 1)
+    sc = Image.new('L', (BW, BH), 0); ImageDraw.Draw(sc).ellipse([BW // 2 - w // 2 - 170, 720 - tot // 2 - 90, BW // 2 + w // 2 + 170, 720 + tot // 2 + 90], fill=165)
+    cv.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), c) for c in (14, 8, 6)] + [sc.filter(ImageFilter.GaussianBlur(70))]))
+    f = Image.new('L', (1, BH), 0)                   # fade below the strip: only a TV ever shows it
+    for yy in range(BH): f.putpixel((0, yy), int(248 * min(1, max(0, (yy - 936) / 230)) ** 1.15))
+    cv.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), 6)] * 3 + [f.resize((BW, BH))]))
+    y = 508 + (423 - tot) // 2; cv.alpha_composite(word, (BW // 2 - word.width // 2, y)); y += word.height + 40
+    for l in ls: cv.alpha_composite(l, (BW // 2 - l.width // 2, y)); y += l.height + 16
+    os.makedirs(OUT, exist_ok=True); im = cv.convert('RGB'); im.save(f'{OUT}/banner_{name}.jpg', quality=90); im.resize((1280, 720), Image.LANCZOS).save(f'{OUT}/banner_s_{name}.jpg', quality=84)
+    print('banner', name, 'text', w, 'x', tot, os.path.getsize(f'{OUT}/banner_{name}.jpg') // 1024, 'KB')

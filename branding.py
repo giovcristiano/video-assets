@@ -24,6 +24,7 @@ PROFILES = [   # name, scene or None, 200x200 native crop, glow colour
     ('10_library', 'library', (440, 40, 640, 240), (200, 255, 170)),
 ]
 
+CENTRE = {'05_pizza': 450}   # no chef, text dead centre, painting shifted left this many px so the oven fire is inside the strip every device shows (Gio, 24 Nov 2026)
 BANNERS = [   # name, scene, tagline (keep under ~30 characters so it fits the safe strip)
     ('01_diner', 'burger', 'Finish your work. Then eat.'),
     ('02_dinner', 'c2', 'Three hours. Three courses.'),   # not the cart: that painting already has the chef in it
@@ -60,7 +61,9 @@ def profile(name, scene, box, glow):
 
 if __name__ == '__main__':
     for p in PROFILES: profile(*p)
-    for name, scene, tag in BANNERS: T.banner(name, scene, tag)
+    for name, scene, tag in BANNERS:
+        if name in CENTRE: T.banner_centre(name, scene, tag.split('\n'), shift=CENTRE[name])
+        else: T.banner(name, scene, tag)
     sh = Image.new('RGB', (5 * 244, 2 * 244), (0, 0, 0))
     for i, p in enumerate(PROFILES):
         im = Image.open(f'{OUT}/profile_s_{p[0]}.jpg'); m = Image.new('L', (240, 240), 0); ImageDraw.Draw(m).ellipse([0, 0, 239, 239], fill=255); sh.paste(im, ((i % 5) * 244, (i // 5) * 244), m)
