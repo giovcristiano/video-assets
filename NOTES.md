@@ -94,3 +94,10 @@ In `photos/` but unused: n_mazusasign, n_msantafe (Santa Fe, NEW MEXICO), n_wint
 - Nobody has listened to the mix: timing of every line comes from pause matching, levels from measurement.
 - Gio has not yet reacted to thumbnails M01 to M06 or to the NomicsTube channel art (ink N on marker yellow, drawn after he gave the name).
 - Altered content in Studio: No (his rule).
+
+## 24 Nov 2026 (evening): transfer pack, 7-Eleven film paused half made
+- Gio asked for a break from the 7-Eleven film and a pack to move the channel to a new chat: ten profile pictures, ten banners, the full upload kit, the full skill, anything else.
+- `kit/channel-art/`: ten profile pictures and ten banners by `engine/kit_art_channel.py`. Checked on a contact sheet and on a strip of what desktop shows (the centre 2560 x 423). He has not picked yet.
+- `HANDOVER.md` written. Skill gained sections 15 and 16 and the one-go narration rule.
+- 7-Eleven work committed as it stands: script, 16 takes, timing, drawings, scene list, 101 photos. Nothing rendered. No still has been drawn. See HANDOVER.md for the order of what is left.
+

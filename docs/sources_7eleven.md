@@ -1,0 +1,48 @@
+# Sources for "The Economics of Owning a 7-Eleven" (NomicsTube, film 3, Nov 2026)
+
+Script: `engine/sev_script.py` (line ids in brackets). Read on 24 Nov 2026.
+
+## Primary
+- 7-Eleven franchise FAQ (company page): "7-Eleven pays for the water, sewer, gas and electric utilities"; pays building rent and real estate taxes; bears land, building and equipment (a new site "as much as $1 million to $2 million"); shares gross profit (sales less cost of merchandise); financing up to 65% of the fee; finances store operating expenses; bookkeeping, bill paying and payroll services; short-term income support if gross income falls below certain levels; gasoline model "deals with the in-store sales and gross profits, not fuel sales": https://sites.7-eleven.com/franchise/faq [b06, b10 to b13, d10, e10, r02 to r05]
+- Seven & i Holdings, Brief Summary for FY2025 (9 Apr 2026): 7-Eleven, Inc. (year to Dec 2025): stores 12,712 (franchised 7,280, directly operated 5,432), 122 opened, 373 closed, FY2026 plan 205 / 645 (closures include conversion to wholesale fuel); total store sales US$65,005M (merchandise 26,703, fuel 38,302); average daily merchandise sales per store $5,717; merchandise margin 33.4%; 12,257M gallons at 40.65 cents; operating income US$2,221M; US same-store merchandise sales -0.4%, customers -4.3%, spend +4.0%. Seven-Eleven Japan (year to Feb 2026): 21,722 stores (158 directly operated), ¥699K a day, franchise commission from franchised stores ¥829,128M. World: 86,939 stores: https://www2.infomart.co.jp/web/jp/images/upload/3657/140120260408500483_22694156.pdf [a03, a04, h01 to h16, l02 to l05]
+- Seven & i Corporate Outline FY2024: category sales (7-Eleven, Inc.: processed food 1,923,604, fast food 551,086, daily food 162,592, nonfood 1,476,574; Seven-Eleven Japan: 1,460,763 / 1,525,446 / 668,393 / 1,735,667, ¥ million); Japan charge Type A 45% of gross profit, Type C sliding scale; minimum guarantee ¥22M/¥19M and ¥20M/¥17M (24-hour / other); 2024 customers -5.6%: https://www.7andi.com/en/ir/file/library/co/pdf/2025_all_b_en.pdf [h17, q06, l02]
+- Seven & i results presentation, 9 Apr 2026: about 30 million customers a day in Japan and North America [h03b].
+- SEC filings of The Southland Corporation / 7-Eleven, Inc. (10-K 1995 to 2000): LBO 1987; Chapter 11 petition October 1990; plan confirmed 21 Feb 1991; Ito-Yokado and Seven-Eleven Japan acquired about 70% for $430M: https://www.sec.gov/Archives/edgar/data/92344/000009234498000008/0000092344-98-000008.txt [g05 to g09]
+- Virginia Department of Labor and Industry: minimum wage $12.77 from 1 Jan 2026: https://doli.virginia.gov/?p=23824501 [d03]
+- Fair Work Ombudsman (Australia): inquiry report April 2016; statement 1 Sep 2015 ("our Inquiry has raised concerns about the 7-Eleven model"); more than $170M repaid: https://www.fairwork.gov.au/sites/default/files/migration/763/7-eleven-inquiry-report.pdf [j05, j06]
+- 7-Eleven Australia franchising page: minimum guaranteed gross income $365,300 (fuel) and $399,000 (non-fuel): https://www.7eleven.com.au/franchising/franchise-benefits.html [j08b]
+- 7-Eleven press release, 14 May 2021 (Speedway, about 3,800 stores); FTC statement the same day ($21 billion) [h05].
+- US District Court, D.N.J., 7-Eleven v. Maia Investment (2015): the charge "usually between 50 and 52 percent"; weekly draw; Open Account: https://law.justia.com/cases/federal/district-courts/new-jersey/njdce/1:2014cv08006/313131/36/ [c15, e10]
+
+## 2026 franchise disclosure document (issued 1 Apr 2026), through summaries: NOT read directly
+The Wisconsin registry copy (file 641227) needed an approval nobody was there to give. Figures are from Franchise Evidence's page-cited summary and Franchise Direct's summary.
+- Franchise Evidence: Item 5 fee $0 to $800,000 in 2025; Item 6 charge 45% of gross profit when trailing 12-month gross profit is $200,000 or less, then ten brackets with marginal rates 49, 54, 55, 56, 57, 58, 59, 58, 57, 56%; advertising 1% of gross profit; 85% recommended-vendor rule (+2 points after three months); reduced hours +0.1% of gross profit per weekly closed hour, unauthorised +4% or +6%; maintenance $1,100 to $2,500 a month; Open Account interest 8.75%; renewal fee $50,000; 15-year term, one renewal on then-current terms; no territory; full-time supervision; minimum net worth $10,000, breach notices to 833 stores in 2025 (818 in 2024); Item 19 (2025, Exhibit H) by state and third, e.g. Virginia bottom $1,784,119 sales / $610,755 gross profit (166 stores), middle $2,406,843 / $833,840 (166), top $3,226,030 / $1,110,959 (165); lowest Massachusetts bottom $1,376,812, highest West Virginia top $3,708,259; Item 20 franchised 7,274 at end 2025; 2023 to 2025: transfers 219, 190, 223; reacquired 167, 240, 160; terminations and non-renewals 0: https://franchiseevidence.com/franchise/7-eleven/ [b03, c06 to c14, d07, d09, e02 to e16, p02 to p14]
+- Franchise Direct (2026 document): down payment on opening inventory $20,000; training about 300 hours; total $162,900 to $1,656,800: https://www.franchisedirect.com/retailfranchises/7-eleven-franchise-07012/ufoc [b07, b08]
+
+## Reporting
+- NACS State of the Industry, 15 Apr 2026: foodservice 28.5% of in-store sales and 38.9% of in-store gross profit in 2025; 11.9% of in-store sales in 2005: https://www.convenience.org/stay-current/news/2026/april/15/u-s-convenience-in-store-sales-top-%24340-billion [q02, q03]
+- C-Store Dive, April 2026: 645 closures, fifth year running of more closures than openings; IPO pushed to at least fiscal 2027; food-focused large format: https://www.cstoredive.com/news/7-eleven-plans-to-close-645-c-stores-in-fiscal-2026/817294/ [l05, l06, l11, l12, q07]. Fox 32 Chicago: 390 company stores to become franchises in the fiscal year [h05b].
+- Couche-Tard: first offer $38.6B (Aug 2024), revised about $47B, withdrawn 16 July 2025; letter: "a calculated campaign of obfuscation and delay" (BNN Bloomberg, Retail Insight Network, NACS); "could have been the largest foreign takeover of a Japanese company" (Reuters via The Nation) [l08 to l10]. Stephen Dacus chief executive from May 2025, the first non-Japanese (the-shashi.com; Fortune) [l10b].
+- The New York Times (as carried by the Honolulu Star-Advertiser, 2018): split equal in the early 2000s, owners say; new contract with $50,000 renewal fee and Christmas opening; 7-Eleven: 1.7% of stores closed for Christmas the year before: https://staradvertiser.com/?p=754149 [k02 to k04b]
+- NCASEF statement (Business Wire, 19 Jul 2018): graduated split up to a marginal 59% [k04]. Franchise Times: 7-Eleven's reply, "average franchisee gross income is at an all-time high", 4,700 signed [k05].
+- Japan: The Japan Times (28 Feb 2019 editorial: closed 1 to 6 am, "reportedly" told ¥17M penalty; 12 Feb 2020 suit; 24 Jun 2022 ruling); China Daily, 1 Mar 2019, quoting the Asahi Shimbun: "If I had continued running the store for 24 hours, I would have collapsed."; The New York Times (Dec 2019 to Sep 2020: 14-hour days, contract ended 31 Dec 2019, company cites customer complaints, Fair Trade Commission report) [i02 to i08]
+- Australia: ABC / Fairfax 2015 (57/43 split, via Inquirer/AFP); Guardian, $173M repaid; Inside Retail and SmartCompany (new split: 50-50 under $500,000 gross profit); completion of A$1.71B purchase 1 Apr 2024 (PR Newswire) [j02 to j09]
+- History: Oak Cliff Advocate and Dallas Morning News (John Jefferson Green, ice dock at Edgefield and Twelfth, 1927); Britannica (Tote'm, 1946 name, 24 hours from 1963, Depression bankruptcy, Big Gulp 1976, 5,000 outlets by 1974, Belzberg, 2005); Mental Floss (Tracy-Locke); Food Republic (football game, Austin); Smithsonian and Gizmodo (Slurpee, 1965 licence, Bob Stanford); FDD (franchising since 1964); nippon.com (first Japanese store 15 May 1974, Toyosu); Roanoke Times 1990 (3,940 Japanese stores; $4.9B buyout); Chief Executive ($3B debt, up to 18%, "largest and most profitable licensee"); Deseret News 1991 (family left with 5%); Tokyo Weekender (Toshifumi Suzuki led the restructuring) [f01 to g13]
+- McDonald's and Chick-fil-A figures are those of the first two films [c02, m02, m03, r06, r07].
+
+## Our own arithmetic (marked on screen)
+- 24 x 365 = 8,760 hours [a02]. $5,717 x 365 = $2.09M [a04].
+- Example store (Virginia, middle third, 2025): sales $2,406,843, goods $1,573,003, gross profit $833,840 (34.6%). Charge at 52% is OUR ASSUMPTION = $433,597; advertising $8,338; left $391,905. Per dollar: 65.4 cents goods, 18.4 cents 7-Eleven, 16.3 cents owner [c12 to d17].
+- 8,760 x $12.77 = $111,865; two people $223,730 [d04, d06, p08].
+- Bottom third: $610,755 x 50% (OUR ASSUMPTION) less 1% = $299,270; less $223,730 = $75,540 [p06 to p09].
+- 833 / 7,274 = 11.5%, about 1 in 9 [e12].
+- Fuel gross profit 12,257M x $0.4065 = $5.0B; merchandise 26,703 x 33.4% = $8.9B [h10].
+- ¥829,128M at about ¥150 = $5.5B [h15].
+- Fresh and fast food share: Japan (1,525,446 + 668,393) / 5,390,269 = 40.7%; 7-Eleven, Inc. (551,086 + 162,592) / 4,113,856 = 17.3% (FY2024 categories) [q06].
+- The coffee in c04b is an illustration, not a 7-Eleven figure.
+
+## Secondary or inferred: tell Gio
+- The 2026 disclosure document was not read directly (see above). The bracket dollar bands are unknown, so the example's 52% and 50% are assumptions, marked on screen.
+- What a franchisee pays for out of their share (wages, maintenance, insurance, supplies, shrink) is from summaries and court descriptions; staffing of two at minimum wage is our illustration.
+- The Japanese owner's quote is an English rendering by China Daily of an Asahi Shimbun interview.
+- "Reports later put the offer at 47 billion": Couche-Tard never published the figure.
