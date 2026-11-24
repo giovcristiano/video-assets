@@ -65,6 +65,7 @@ button:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid
 figure{margin:0;background:var(--panel);border:3px solid var(--line);overflow:hidden}
 figure.pick{border-color:var(--amber)}
 figure img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover}
+.grid.sq{grid-template-columns:repeat(auto-fill,minmax(min(100%,170px),1fr))}.grid.sq figure img{aspect-ratio:1/1;border-radius:50%;padding:10px;background:var(--deep)}
 figcaption{padding:10px 12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
 figcaption b{flex:1;font-weight:700}
 .pill{font:20px var(--display);background:var(--amber);color:#1e120e;padding:0 8px;letter-spacing:1px}
@@ -91,7 +92,7 @@ code{font:14px ui-monospace,Menlo,monospace;background:var(--panel);padding:1px 
 <header>
   <div class="brand">
     <img src="img/profile_s.jpg" alt="earnd profile picture: the pixel art chef in front of a warm lamp">
-    <div><h1>earnd upload kit</h1><p>Six videos, every YouTube Studio field in the order Studio asks for it. Copy, paste, tick.</p></div>
+    <div><h1>earnd upload kit</h1><p>Every video, every YouTube Studio field in the order Studio asks for it. Copy, paste, tick.</p></div>
   </div>
   <nav id="tabs" role="tablist"></nav>
 </header>
@@ -193,8 +194,8 @@ function planView(){
 function channelView(){
   const B = D.banners.map(([f, lab], i) => `<figure class="${i===0?'pick':''}"><img src="img/banner_s_${f}" alt="Banner ${i+1}: ${esc(lab)}" loading="lazy"><figcaption><b>${i+1} · ${esc(lab)}</b>${i===0?'<span class="pill">MY PICK</span>':''}${sv('img/banner_'+f,'earnd_banner_'+f)}</figcaption></figure>`).join('');
   return `<div class="intro"><div><h2>Channel page</h2><p>Customisation in Studio. Profile picture and banner under Branding, the rest under Profile.</p></div></div>
-  ${step('chan','pp','Profile picture','Customisation → Branding → Picture.',`<div class="pp"><img src="img/profile_s.jpg" alt="Profile picture: the chef in front of a warm lamp glow on night blue">${sv('img/profile_picture_800.png','earnd_profile_picture.png','Save 800×800 PNG')}<span class="meta">The chef, because he is the only face the channel has. It still reads at comment size.</span></div>`)}
-  ${step('chan','banner','Banner','Customisation → Branding → Banner image. 2560×1440; the chef, the name and the line sit in the centre strip every device shows.',`<div class="grid">${B}</div>`)}
+  ${step('chan','pp','Profile picture','Customisation → Branding → Picture. Ten to choose from, all 800×800 PNG. YouTube shows it as a circle, down to 32 px in comments.',`<div class="grid sq">${D.profiles.map(([f, lab], i) => `<figure class="${i===0?'pick':''}"><img src="img/profile_s_${f}.jpg" alt="Profile picture ${i+1}: the chef, ${esc(lab)} background" loading="lazy"><figcaption><b>${i+1} · ${esc(lab)}</b>${i===0?'<span class="pill">MY PICK</span>':''}${sv('img/profile_'+f+'.png','earnd_profile_'+f+'.png')}</figcaption></figure>`).join('')}</div><p class="note">My pick is the plain lamp glow: it reads best at comment size and doesn't tie the channel to one scene. Swap it for a seasonal one whenever you like.</p>`)}
+  ${step('chan','banner','Banner','Customisation → Branding → Banner image. Ten to choose from, 2560×1440; the chef, the name and the line sit in the centre strip every device shows.',`<div class="grid">${B}</div>`)}
   ${step('chan','name','Name and handle','Customisation → Profile.', line('NAME', 'earnd', 'All lower case, as on the title card.') + line('HANDLE', '@earnd', "I haven't checked whether it's free. If it's taken, try @earndtimers or @earndchef."))}
   ${step('chan','desc','Channel description','Customisation → Profile → Description.', say('DESCRIPTION', `<pre>${esc(D.channel_desc)}</pre><div class="btns">${cp(D.channel_desc,'Copy description')}<span class="meta">${D.channel_desc.length} of 1,000 characters</span></div>`) + say('SHORT VERSION', `<pre>${esc(D.channel_desc_short)}</pre><div class="btns">${cp(D.channel_desc_short,'Copy short version')}</div>`))}
   ${step('chan','kw','Channel keywords','Settings → Channel → Basic info → Keywords.', say('KEYWORDS', `<pre>${esc(D.keywords)}</pre><div class="btns">${cp(D.keywords,'Copy keywords')}</div>`))}

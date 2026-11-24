@@ -160,4 +160,8 @@ if __name__ == '__main__':
         print(f'test {sys.argv[3]}s: {sz / 1e6:.1f} MB = {sz * 8 / float(sys.argv[3]) / 1000:.0f} kbps video; full length estimate {sz / float(sys.argv[3]) * s.DUR / 1e9:.2f} GB video')
     elif cmd == 'audio': print(s.audio())
     elif cmd == 'mux': print(s.mux())
+    elif cmd == 'remux':   # new sound on the finished picture: remux <key> (rewrites out_full/earnd-<title>.mp4 in place)
+        out = f'out_full/earnd-{s.name}.mp4'; tmp = out + '.tmp.mp4'; print(s.audio())
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-i', f'work/{s.key}.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', s.ABR, '-shortest', '-movflags', '+faststart', tmp], check=True)
+        os.replace(tmp, out); os.remove(f'work/{s.key}.wav'); print(out)
     print(cmd, key, round(time.time() - t0, 1), 's', flush=True)

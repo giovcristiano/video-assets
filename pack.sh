@@ -4,7 +4,7 @@ cd "$(dirname "$0")"
 MODS=$(python3 - <<'P'
 import modulefinder, os
 seen = set()
-for top in ('hourly.py', 'session.py', 'courses3h.py', 'courses.py', 'thumbs.py', 'grid.py', 'earnd_music.py', 'upload_kit/source/content.py'):
+for top in ('hourly.py', 'session.py', 'branding.py', 'courses3h.py', 'courses.py', 'thumbs.py', 'grid.py', 'earnd_music.py', 'upload_kit/source/content.py'):
     mf = modulefinder.ModuleFinder(path=['.']); mf.run_script(top)
     for m in mf.modules.values():
         f = getattr(m, '__file__', None)

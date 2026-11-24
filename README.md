@@ -1,7 +1,7 @@
 # earnd channel kit
 
 Everything needed to make and upload earnd videos (study timers: one pixel art scene, the chef, a countdown, original music).
-Made 24 Nov 2026. Videos so far: five 1-hour timers and the 3-hour three-course dinner.
+Made 24 Nov 2026. Eleven videos so far: seven 1-hour timers, the 3-hour three-course dinner, and long sessions of 3, 5 and 7 hours (night train, campfire, library).
 
 ## What's here
 - `skill/SKILL.md`: the channel playbook. Read this first. It is also saved as the Claude skill "earnd-videos".
@@ -45,3 +45,22 @@ EARND_MIN=1 EARND_MUSIC=guitar:0 ./make_hour.sh pizza    # audition a palette on
 4. `EARND_MIN=1 ./make_hour.sh <key>`, look at frames, send Gio the test.
 5. `./make_hour.sh <key>`, check it (skill section 8), send it.
 6. Add the video to `thumbs.py`, `upload_kit/source/content.py` and `build.py`, rebuild and republish the kit page, update the skill's table, re-zip this folder and send it.
+
+## Long sessions (3, 5, 7 hours)
+```
+python3 session.py info library                      # timeline
+python3 session.py loop library && python3 session.py test library 120   # size estimate: keep the final file under 2 GB
+./make_session.sh train                              # 3 h, about 50 min on 2 cores
+./make_session.sh campfire                           # 5 h, about 85 min
+EARND_CRF=29 EARND_ABR=128k ./make_session.sh library   # 7 h, about 2 h; these settings keep it under 2 GB
+python3 session.py remux train                       # new sound on the finished picture
+./push_master.sh earnd-10-campfire-under-the-stars-5-hours.mp4     # to GitHub (earnd-masters), confirmed stored
+python3 branding.py                                  # the 10 profile pictures and 10 banners
+```
+
+## Handover: picking this up in a new chat
+1. Attach the repo `giovcristiano/video-assets` with push access, then `git clone --depth 1 -b earnd-kit https://github.com/giovcristiano/video-assets earn && cd earn` (or unzip `earnd_channel_kit.zip`).
+2. Load the skill "earnd-videos" (or read `skill/SKILL.md`). It has the format, the chef's voice, prompts, sound rules, build and delivery steps.
+3. Finished videos are on the branch `earnd-masters`; its README lists every current file with a download link.
+4. If a long render was cut off: run its `make_session.sh` line again (bodies already done are skipped by their `.done` markers only if the `work/` folder survived; otherwise it renders from the start), then `./push_master.sh <file>`.
+5. To add a video: see "A new one-hour video, in order" above; long ones get an entry in `scenes2.SESSIONS` instead of `hourly.EXTRA`.

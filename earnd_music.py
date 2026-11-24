@@ -122,7 +122,7 @@ def kalimba_song(i):
                 if sec == 'A' and seen > 1 and r.random() < .12: continue
                 A(out, .3 * r.uniform(.8, 1) * kalimba(f(note), 2.0), t0 + bt * beat)
         t0 += nbars * 4 * beat
-    return CL.finish(M.reverb(out[:n], 2.2, .26) + M.reverb(padb[:n], 2.6, .22), n)
+    return CL.finish(M.reverb(out[:n], 2.0, .22, width=.2) + M.reverb(padb[:n], 2.6, .2, width=.25), n)   # sparse plucks: a narrower room keeps both ears level
 
 
 def harp(freq, dur, r):

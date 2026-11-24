@@ -282,7 +282,7 @@ Per video:
 - **End screen:** last 15 s, elements on the right half (the chef owns the left).
 - **Studio answers:** not made for kids (a cartoon chef can make YouTube suggest otherwise); category Education; **altered content: Yes** (see section 11); mid-roll ads off once monetised.
 
-Channel page: name `earnd`, handle `@earnd` (unchecked), profile picture = the chef on a lamp glow, banner = chef portrait + "earnd" + "Finish your work. Then eat." inside the centre 1546×423 strip.
+Channel page: name `earnd`, handle `@earnd` (unchecked). `python3 branding.py` makes **10 profile pictures** (800×800 PNG: the chef at 7× on a lamp glow, or on a darkened 200×200 crop of a scene ×4 with a warm glow behind his head; pick = 01 lamp glow) and **10 banners** (2560×1440: a scene darkened, the chef in a parchment frame, "earnd" and a short line, all inside the centre 1546×423 strip; lines under about 30 characters). Both sets are on the Channel page tab of the kit page with Save buttons.
 
 ## 11. YouTube rules that shape the format (checked November 2026; re-check before relying on them)
 
