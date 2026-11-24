@@ -159,7 +159,7 @@ function film() {
   const s = $('<div class="steps" style="margin-top:22px"></div>');
   let n = 0;
   s.appendChild(step(++n, 'Upload the film', 'Studio › Create › Upload videos', (b) => {
-    b.appendChild(kv([['File', KIT.master_name], ['Where it is', 'The video-assets repository on GitHub, branch economics-of-x-masters (Git LFS), and Downloads/skill on your Mac'],
+    b.appendChild(kv([['File', KIT.master_name], ['Where it is', 'The video-assets repository on GitHub, branch economics-of-x-masters (stored with Git LFS). Open the file there and press Download.'],
       ['Length and size', f.ready ? `${f.length} · ${f.bytes.toLocaleString()} bytes` : 'Filled in when the film is rendered'], ['SHA-256', f.ready ? f.sha256 : 'Filled in when the film is rendered']]));
     b.appendChild(p(`<a href="${esc(KIT.git_master)}">Open the masters branch on GitHub</a>. Upload the full-size file: do not re-export or shrink it.`));
   }));
