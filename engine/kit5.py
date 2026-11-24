@@ -9,6 +9,8 @@ import kit4_content as K
 import kit_cfa_content as C
 import align3 as A3
 from cfa_script import S as CFA_S
+import kit_sev_content as S7
+from sev_script import S as SEV_S
 
 ROOT = '/home/claude/eco'
 OUT = f'{ROOT}/kit/upload-kit'
@@ -65,9 +67,9 @@ def mcdonalds():
                 end_screen=K.END_SCREEN, cards="One card, pointing to the Chick-fil-A film, at 14:50 (the chapter \"The opposite deal: Chick-fil-A\")."), worst
 
 
-def chickfila():
-    M = json.load(open(f'{ROOT}/cfa/vo/marks.json'))
-    srt, n, worst = captions(CFA_S, M)
+def film(C, SCRIPT, tag, img):
+    M = json.load(open(f'{ROOT}/{tag}/vo/marks.json'))
+    srt, n, worst = captions(SCRIPT, M)
     rows = []
     for k, title in C.CHAPTERS:
         t = k if isinstance(k, (int, float)) else math.floor(M[k]['cue'] - 0.3)
@@ -80,18 +82,18 @@ def chickfila():
         '\n\nPhotos from Wikimedia Commons are used under the licences shown (creativecommons.org/licenses); some are cropped and colour-graded.'
     tags = ', '.join(C.TAGS)
     open(f'{OUT}/captions/{C.SRT_NAME}', 'w').write(srt)
-    open(f'{OUT}/text/chickfila_titles.txt', 'w').write('\n'.join(f'{a}: {t}' for a, t, _ in C.TITLES) + '\nSpares: ' + ' | '.join(C.SPARES) + '\n')
-    open(f'{OUT}/text/chickfila_description.txt', 'w').write(desc)
-    open(f'{OUT}/text/chickfila_tags.txt', 'w').write(tags + '\n')
-    open(f'{OUT}/text/chickfila_pinned_comment.txt', 'w').write(f"{C.PINNED}\n\n--- reply 1 under it ---\n{C.SOURCES_FULL}\n\n--- reply 2 under it ---\n{cred}\n")
-    open(f'{OUT}/text/chickfila_photo_credits.txt', 'w').write(cred + '\n')
+    open(f'{OUT}/text/{C.KEY}_titles.txt', 'w').write('\n'.join(f'{a}: {t}' for a, t, _ in C.TITLES) + '\nSpares: ' + ' | '.join(C.SPARES) + '\n')
+    open(f'{OUT}/text/{C.KEY}_description.txt', 'w').write(desc)
+    open(f'{OUT}/text/{C.KEY}_tags.txt', 'w').write(tags + '\n')
+    open(f'{OUT}/text/{C.KEY}_pinned_comment.txt', 'w').write(f"{C.PINNED}\n\n--- reply 1 under it ---\n{C.SOURCES_FULL}\n\n--- reply 2 under it ---\n{cred}\n")
+    open(f'{OUT}/text/{C.KEY}_photo_credits.txt', 'w').write(cred + '\n')
     assert len(desc) <= 5000 and len(tags) <= 500 and len(C.SOURCES_FULL) < 10000 and len(cred) < 10000, (len(desc), len(tags), len(C.SOURCES_FULL), len(cred))
     for _, t, _ in C.TITLES:
         assert len(t) <= 100
-    return dict(key=C.KEY, name=C.NAME, tab=C.TAB, film=facts(f'{ROOT}/cfa/out/{C.MASTER_NAME}'), master_name=C.MASTER_NAME,
+    return dict(key=C.KEY, name=C.NAME, tab=C.TAB, film=facts(f'{ROOT}/{tag}/out/{C.MASTER_NAME}'), master_name=C.MASTER_NAME,
                 titles=[list(t) for t in C.TITLES], spares=C.SPARES, description=desc, tags=tags, chapters=rows, pinned=C.PINNED, sources=C.SOURCES_FULL,
                 credits=cred, n_credits=len(C.CREDITS), srt=srt, srt_cues=n, srt_file=f'captions/{C.SRT_NAME}', settings=K.SETTINGS,
-                thumbs=[dict(id=a, file=f'img/NomicsTube_ChickfilA_{a}.jpg', words=w, why=y) for a, w, y in C.THUMBS], thumb_note=C.THUMB_NOTE,
+                thumbs=[dict(id=a, file=f'img/NomicsTube_{img}_{a}.jpg', words=w, why=y) for a, w, y in C.THUMBS], thumb_note=C.THUMB_NOTE,
                 end_screen=C.END_SCREEN, cards=C.CARDS), worst
 
 
@@ -101,23 +103,24 @@ def build():
     for sub in ('thumbs', 'art'):
         for f in sorted(os.listdir(f'{ROOT}/kit/{sub}')):
             shutil.copy(f'{ROOT}/kit/{sub}/{f}', f'{OUT}/img/{f}')
-    cf, w1 = chickfila()
+    sv, w0 = film(S7, SEV_S, 'sev', 'SevenEleven')
+    cf, w1 = film(C, CFA_S, 'cfa', 'ChickfilA')
     mc, w2 = mcdonalds()
     page_words = dict(K.CHANNEL_PAGE)
     P = K.CHANNEL_PAGE
     open(f'{OUT}/text/channel_page.txt', 'w').write(
         f"NAME\n{P['name']}\n\nHANDLE\n{P['handle']}\n\nDESCRIPTION A\n{P['descA']}\n\nDESCRIPTION B\n{P['descB']}\n\n"
         f"KEYWORDS\n{P['keywords']}\n\nDEFAULT DESCRIPTION BLOCK\n{P['defaults']}\n\nWHAT COMES NEXT\n{P['plan']}\n")
-    kit = dict(channel=K.CHANNEL, built='24 November 2026', git_master=K.GIT_MASTER, git_kit=K.GIT_KIT, films=[cf, mc], page=page_words)
+    kit = dict(channel=K.CHANNEL, built='24 November 2026', git_master=K.GIT_MASTER, git_kit=K.GIT_KIT, films=[sv, cf, mc], page=page_words)
     page = open(f'{ROOT}/engine/kit5_template.html').read().replace('/*KIT*/', json.dumps(kit, ensure_ascii=False).replace('</', '<\\/'))
     open(f'{OUT}/index.html', 'w').write(page)
-    for f in (cf, mc):
+    for f in (sv, cf, mc):
         print(f['key'], '| captions', f['srt_cues'], 'cues | description', len(f['description']), '| tags', len(f['tags']), '| credits', f['n_credits'],
               '| sources', len(f['sources']), '| credits reply', len(f['credits']), '| film', f['film'])
-    print('longest caption line', w1, w2)
+    print('longest caption line', w0, w1, w2)
     for a, b in cf['chapters']:
         print(' ', a, b)
-    assert max(w1, w2) <= 42
+    assert max(w0, w1, w2) <= 42
 
 
 if __name__ == '__main__':

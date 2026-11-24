@@ -101,3 +101,13 @@ In `photos/` but unused: n_mazusasign, n_msantafe (Santa Fe, NEW MEXICO), n_wint
 - `HANDOVER.md` written. Skill gained sections 15 and 16 and the one-go narration rule.
 - 7-Eleven work committed as it stands: script, 16 takes, timing, drawings, scene list, 101 photos. Nothing rendered. No still has been drawn. See HANDOVER.md for the order of what is left.
 
+## 24 Nov 2026 (night): 7-Eleven film delivered
+- Gio: "then you can just get back to work as per usual". Channel description sent (version A; the line that said sources are "on screen" now says "listed under the film", fixed in `kit4_content.py` too).
+- Contact sheets of the 101 photos, then 15 photo changes in `sev.py` (list in the skill, section 16). Two more swapped later because their authors could not be confirmed with the Mac folder gone (`fl_canopy`, `jp_osaka`).
+- A still of every scene read at full size (12 sheets). Fixes: a cup label ran into its value; empty stage before late figures (new `sev_blank.py`; scenes now start about a second before the figure); a macron letter with no glyph.
+- Render: 11 pieces, 85 minutes on two cores. Sound: 209 cues, voice -21.6 dBFS, music -36, only silence is the 4 s tail. Joined with no re-encode: 36,590 frames, 1219.67 s, 929,306,155 bytes, sha256 `8d48cb4c0702b2d1399b060883084bfda7f04dc1dd492d830122a1e6fb80736a`.
+- `sev_verify.py` on 11 frames (piece joins, changed photos, last frame): right frame in every case but one, and 0 decode errors, regular timestamps. Frame 3599 (last frame of the first piece, a slow photo push) is 0.3 closer to its neighbour than to itself; the frames either side are right and the count is exact, so it is encoder loss, not a slipped frame.
+- Master pushed with LFS (commit 2619b6c on the masters branch) and pulled back: checksum matches.
+- Kit: 7-Eleven tab (385 caption cues, description 2,887 characters, tags 363, sources reply 8,391, 58 credits), three thumbnails S01 to S03. Artifact republished (version 1795512447-3929).
+- Not done: nobody listened to the film; the kit page with three tabs was not opened in a browser after the rebuild; three thumbnails, not six.
+

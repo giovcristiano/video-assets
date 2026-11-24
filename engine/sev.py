@@ -42,11 +42,11 @@ def P_(name, k0, k1, place=None, z=(1.03, 1.09), f0=(0.5, 0.5), f1=None, d0=-0.3
 def N(k, tc, v, fmt, line, size=300, foot=None, v0=0, dur=0.9, i=0):
     """one counting figure on line k: starts counting tc seconds into sentence i"""
     t = S_(k, i, tc)
-    add(C(k, -0.25), numscene(t - 0.1, [(t, t + dur, v0, v, fmt)], [(t + 0.25, line)], size, foot), 0.3)
+    add(max(C(k, -0.25), t - 1.0), numscene(t - 0.1, [(t, t + dur, v0, v, fmt)], [(t + 0.25, line)], size, foot), 0.3)
 
 
 # ================= a: cold open =================
-P_('fl_miami', 0.0, 'a02', None, (1.10, 1.03), (0.5, 0.5), xf=0)
+P_('va_snow', 0.0, 'a02', None, (1.10, 1.03), (0.5, 0.5), xf=0)
 add(C('a02', -0.25), hours_scene(C('a02', -0.1), num=(S_('a02', 2, 0.5), S_('a02', 2, 1.7), 0, 8760, fI, 'hours in a year'),
                                  caps=[(C('a02', 0.2), S_('a02', 1, -0.1), '', '24 hours', ' a day'), (S_('a02', 1), S_('a02', 2, -0.1), '', '365 days', ' a year')]), 0.3)
 P_('ny_inside', 'a03', 'a04', None, (1.03, 1.09), caps=[(C('a03', 1.8), C('a04', -0.3), 'the average store sells ', '$5,717', ' a day, before fuel (2025)')])
@@ -55,11 +55,11 @@ P_('va_coolers', 'a05', 'a06', None, (1.04, 1.10),
    caps=[(S_('a05', 0, 1.6), S_('a05', 1, -0.1), 'not ', 'the building', ''), (S_('a05', 1), S_('a05', 2, -0.1), 'not ', 'the land', ''),
          (S_('a05', 2), C('a06', -0.3), 'not even ', 'the coffee machine', '')])
 add(C('a06', -0.25), words_scene([('The stock on the shelves.', C('a06', 0.3)), ('And a contract.', S_('a06', 1, 0.1), True)], 104), 0.3)
-P_('front', 'a07', 'a08', None, (1.03, 1.08))
+P_('ma_webster', 'a07', 'a08', None, (1.03, 1.08))
 add(C('a08', -0.25), words_scene([('Not a slice of your sales.', C('a08', 0.6)), ('About half of your gross profit.', S_('a08', 1, 0.5), True)], 96,
                                  sub=(C('a09', 0.2), 'before you pay a single wage')), 0.3)
 P_('md_gas', 'a10', E_('a11', 0.9), None, (1.04, 1.10), (0.5, 0.5), (0.5, 0.46))
-add(E_('a11', 0.9), title_scene('ca_la', [['The', 'economics', 'of'], ['owning', 'a', '7-Eleven']], E_('a11', 0.9), C('b01', -0.3),
+add(E_('a11', 0.9), title_scene('va_fairfax', [['The', 'economics', 'of'], ['owning', 'a', '7-Eleven']], E_('a11', 0.9), C('b01', -0.3),
                                 1.02, 1.07, (0.5, 0.45), (0.5, 0.42), 0.8), 0.5)
 
 # ================= b: the price of the door =================
@@ -120,8 +120,8 @@ add(C('d07', -0.25), pair_scene(C('d07', -0.2), (S_('d07', 1, 0.6), S_('d07', 1,
                                 190, line=(C('d07', 0.4), 'a month: the maintenance fee'), foot=(C('d07', 1.0), FDD)), 0.3)
 add(C('d08', -0.25), words_scene([('Insurance.', S_('d08', 0)), ('Supplies.', S_('d08', 1)), ('Whatever gets stolen.', S_('d08', 2), True)], 100), 0.3)
 add(C('d09', -0.25), numscene(S_('d09', 1, 0.5), [(S_('d09', 1, 0.6), S_('d09', 1, 1.5), 0, 8.75, lambda v: f'{v:.2f}%')],
-                              [(S_('d09', 1, 0.8), 'a year: interest on what 7-Eleven finances for you')], 300, foot=(S_('d09', 1, 1.4), FDD)), 0.3)
-P_('fl_canopy', 'd10', 'd11', 'St. Petersburg, Florida', (1.03, 1.08),
+                              [(C('d09', 0.4), 'if you borrow from 7-Eleven to fill the shelves'), (S_('d09', 1, 0.8), 'a year: interest on what 7-Eleven finances for you')], 300, foot=(S_('d09', 1, 1.4), FDD)), 0.3)
+P_('ca_sangabriel', 'd10', 'd11', 'South San Gabriel, California', (1.03, 1.08),
    caps=[(S_('d10', 1, 0.2), S_('d10', 2, -0.1), 'the deal is about ', 'what sells inside', ''), (S_('d10', 2, 0.2), C('d11', -0.3), 'on 7-Eleven’s fuel, the owner earns ', 'a commission', '')])
 P_('ut_jordan', 'd11', 'd13', None, (1.03, 1.08), caps=[(C('d12', 0.2), C('d13', -0.3), 'what is left for the owner? ', 'the document doesn’t say', '')])
 add(C('d13', -0.25), words_scene([('Sales: published', S_('d13', 0, 0.2)), ('Gross profit: published', S_('d13', 1, 0.2)),
@@ -140,21 +140,21 @@ add(C('p04', -0.25), pair_scene(C('p04', -0.2), (S_('p04', 1, 0.2), S_('p04', 1,
                                 190, dash=False, line=(C('p04', 0.2), 'the bottom third'), foot=(C('p04', 0.8), FDD)), 0.3)
 add(C('p05', -0.25), cup_scene(C('p05', -0.2), ('Gross profit of the bottom-third store: $610,755', C('p05', 0.4)),
                                [(0.50, '7-Eleven Charge at 50%', '$305,378', S_('p06', 0, 1.2), 'acc'), (0.01, 'Advertising, 1%', '$6,108', C('p07', 0.2), 'acc'),
-                                (0.366, '2 people, every hour, at minimum wage', '$223,730', S_('p08', 3, 0.6), 'dim'),
+                                (0.366, '2 people, every hour', '$223,730', S_('p08', 3, 0.6), 'dim'),
                                 (0.124, 'Left, before every other cost', '$75,540', C('p09', 0.7), 'you')],
                                foot=(S_('p06', 1, 0.2), 'the 50% and the staffing are our assumptions'),
                                caps=[(S_('p09', 1, 0.1), C('p10', -0.3), 'before maintenance, insurance, payroll tax ', 'and theft', '')]), 0.3)
-P_('va_snow', 'p10', 'p14', None, (1.03, 1.10), caps=[(C('p11', 0.1), C('p12', -0.3), 'sales can halve. ', 'the hours can’t', ''),
+P_('md_city', 'p10', 'p14', None, (1.03, 1.10), caps=[(C('p11', 0.1), C('p12', -0.3), 'sales can halve. ', 'the hours can’t', ''),
                                                       (C('p12', 0.2), C('p13', -0.3), 'a quiet store costs almost as much ', 'to staff', ''),
                                                       (C('p13', 0.3), C('p14', -0.3), 'the cheapest employee is ', 'the owner', '')])
 add(C('p14', -0.25), pair_scene(C('p14', -0.2), (C('p14', 2.6), C('p14', 3.4), 1.38, fM2, 'the lowest third: Massachusetts'), (C('p14', 4.6), C('p14', 5.4), 3.71, fM2, 'the highest: West Virginia'),
                                 190, line=(C('p14', 0.4), 'average sales by state and third, 2025'), foot=(C('p14', 1.0), FDD)), 0.3)
-P_('calgary', 'p15', 'e01', 'Calgary, Alberta', (1.03, 1.09), caps=[(C('p15', 0.2), C('e01', -0.4), 'and those are the stores that are ', 'still open', '')])
+P_('calgary', 'p15', 'e01', 'A closed 7-Eleven in Calgary, Alberta', (1.03, 1.09), caps=[(C('p15', 0.2), C('e01', -0.4), 'and those are the stores that are ', 'still open', '')])
 
 # ================= e: the contract =================
-P_('contract_hq', 'e01', 'e02', None, (1.04, 1.12), (0.45, 0.55), xf=0.5)
+P_('pa_middletown', 'e01', 'e02', None, (1.04, 1.12), xf=0.5)
 N('e02', 0.5, 15, fI, 'years: the term of the agreement')
-add(C('e03', -0.25), numscene(S_('e03', 1, 1.0), [(S_('e03', 1, 1.1), S_('e03', 1, 2.0), 0, 50000, usd)],
+add(S_('e03', 1, -0.1), numscene(S_('e03', 1, 1.0), [(S_('e03', 1, 1.1), S_('e03', 1, 2.0), 0, 50000, usd)],
                               [(S_('e03', 1, 1.3), 'to renew, once'), (C('e03b', 0.3), 'on whatever agreement 7-Eleven is offering that day')], 300, foot=(S_('e03', 1, 1.9), FDD)), 0.3)
 add(C('e04', -0.25), near_scene(C('e04', -0.2), S_('e04', 1, 1.0), [(C('e04', 0.2), S_('e04', 1, -0.1), 'you get ', 'no territory', ''),
                                                                     (S_('e04', 1, 0.2), C('e04b', -0.3), 'another store can open ', 'down the street', '')]), 0.3)
@@ -182,20 +182,20 @@ add(C('e17', -0.25), words_scene([('You sell the contract.', C('e17', 0.2)), ('N
 # ================= f: Dallas, 1927 =================
 P_('dal_dusk', 'f01', S_('f01', 1, -0.3), 'Dallas, Texas', (1.03, 1.08))
 add(S_('f01', 1, -0.3), date_scene('1927', S_('f01', 1, -0.1), 'Dallas, Texas', S_('f01', 1, 0.7)), 0.3)
-P_('ice_galv', 'f02', 'f03', 'An ice house in Galveston, Texas', (1.03, 1.08), caps=[(S_('f02', 1, 0.2), C('f03', -0.3), 'ice, sold in blocks from ', 'docks around the city', '')])
+P_('ice_bryan', 'f02', 'f03', 'An old ice house in Bryan, Texas', (1.03, 1.08), caps=[(S_('f02', 1, 0.2), C('f03', -0.3), 'ice, sold in blocks from ', 'docks around the city', '')])
 P_('postcard', 'f03', C('f03', 2.6), 'Oak Cliff, Dallas: a postcard', (1.05, 1.12))
 add(C('f03', 2.6), name_scene('John Jefferson Green', 'ran a Southland ice dock in Oak Cliff', C('f03', 3.0), C('f03', 4.0), 130), 0.3)
 add(C('f04', -0.25), words_scene([('The grocers: shut in the evening, and on Sundays', C('f04', 0.2)), ('The ice dock: open', S_('f04', 1, 0.1), True)], 72,
                                  sub=(C('f05', 1.0), 'so he sells milk, eggs and bread')), 0.3)
 add(C('f06', -0.25), name_scene('Joe C. Thompson', 'a director of the Southland Ice Company', C('f06', 1.4), C('f06', 2.4), 140), 0.3)
 add(C('f07', -0.25), words_scene([('Tote’m Stores', C('f07', 0.8), True)], 150, sub=(S_('f07', 1, 0.2), 'you tote your shopping away')), 0.3)
-P_('ice_bryan', 'f06b', 'f08', 'An ice house in Bryan, Texas', (1.03, 1.08), caps=[(C('f06b', 0.6), S_('f06b', 1, -0.1), 'the Depression: the ice company goes ', 'bankrupt', ''),
+P_('postcard', 'f06b', 'f08', 'Oak Cliff, Dallas: an old postcard', (1.36, 1.44), (0.30, 0.5), caps=[(C('f06b', 0.6), S_('f06b', 1, -0.1), 'the Depression: the ice company goes ', 'bankrupt', ''),
                                                                                (S_('f06b', 1, 0.1), C('f08', -0.3), 'Thompson ', 'keeps it alive', '')])
 add(C('f08', -0.25), date_scene('1946', C('f08', 0.1), '7 in the morning until 11 at night', C('f08', 2.4)), 0.3)
 add(C('f09', -0.2), name_scene('7-Eleven', 'named for its hours', C('f09', -0.05), C('f09', 0.7), 190), 0.25)
 add(C('f10', -0.25), date_scene('1963', C('f10', 0.1), 'Austin, Texas: after a football game, one store stays open all night', C('f10', 2.2)), 0.3)
 add(C('f11', -0.25), date_scene('1964', C('f11', 0.2), 'the company starts to franchise', C('f11', 1.2)), 0.3)
-P_('slurpee_machine', 'f12', 'f14', None, (1.04, 1.10), caps=[(C('f12', 0.3), C('f13', -0.3), '1965: a machine that turns ', 'soda into slush', ''),
+P_('slurpee_machine', 'f12', 'f14', 'A Slurpee machine in Taipei', (1.38, 1.46), (0.78, 0.62), caps=[(C('f12', 0.3), C('f13', -0.3), '1965: a machine that turns ', 'soda into slush', ''),
                                                               (C('f13', 0.2), C('f14', -0.3), 'licensed: on condition it gets ', 'a name of its own', '')])
 P_('slurpees', 'f14', 'f15', None, (1.03, 1.09))
 add(C('f15', -0.2), name_scene('Slurpee', 'named in 1966, for the sound it makes', C('f15', -0.05), C('f15', 0.7), 190), 0.25)
@@ -204,7 +204,7 @@ N('f16', 1.0, 5000, fI, 'stores by 1974')
 # ================= g: the student buys the school =================
 P_('jp_toyosu', 'g01', 'g03', 'Toyosu, Tokyo', (1.03, 1.09), caps=[(C('g02', 0.3), C('g03', -0.3), 'Japan’s first 7-Eleven opens in Toyosu: ', 'May 1974', '')])
 P_('jp_riceballs', 'g03', 'g03b', None, (1.04, 1.10), caps=[(C('g03', 0.2), C('g03b', -0.3), 'the Japanese stores lean on ', 'fresh food', '')])
-add(C('g03b', -0.25), numscene(C('g03b', 1.8), [(C('g03b', 1.9), C('g03b', 2.8), 0, 3940, fI)],
+add(C('g03b', 0.8), numscene(C('g03b', 1.8), [(C('g03b', 1.9), C('g03b', 2.8), 0, 3940, fI)],
                                [(C('g03b', 3.0), 'stores in Japan by 1990'), (S_('g03b', 1, 0.2), 'Southland’s largest licensee, and its most profitable')]), 0.3)
 P_('dal_reunion', 'g04', 'g05', 'Dallas, Texas', (1.03, 1.08))
 add(C('g05', -0.25), numscene(S_('g05', 1, 0.5), [(S_('g05', 1, 0.6), S_('g05', 1, 1.5), 0, 4.9, fB1)],
@@ -218,31 +218,31 @@ add(C('g09', -0.25), pair_scene(C('g09', -0.2), (C('g09', 0.6), C('g09', 1.5), 4
                                 line=(C('g09', 0.2), 'March 1991'), foot=(C('g10', 0.5), 'the founding family is left with 5%')), 0.3)
 add(C('g11b', -0.25), name_scene('Toshifumi Suzuki', 'brought 7-Eleven to Japan in 1974 · led the rescue of Southland in 1991', C('g11b', 0.5), C('g11b', 1.8), 140), 0.3)
 add(C('g11', -0.25), date_scene('2005', C('g11', 0.1), 'the Japanese parent buys the rest', C('g11', 1.0)), 0.3)
-P_('jp_akasaka', 'g12', 'h01', 'Akasaka, Tokyo', (1.03, 1.10), caps=[(C('g12', 0.2), C('g13', -0.3), 'the student now ', 'owns the school', ''),
+P_('jp_niigata', 'g12', 'h01', 'Niigata, Japan', (1.03, 1.10), caps=[(C('g12', 0.2), C('g13', -0.3), 'the student now ', 'owns the school', ''),
                                                                       (C('g13', 0.3), C('h01', -0.4), 'the most American shop there is ', 'answers to Tokyo', '')])
 
 # ================= h: the machine today =================
-add(C('h01', -0.25), numscene(C('h01', 1.4), [(C('h01', 1.5), C('h01', 2.6), 0, 86939, fI)],
+add(C('h01', 0.5), numscene(C('h01', 1.4), [(C('h01', 1.5), C('h01', 2.6), 0, 86939, fI)],
                               [(C('h01', 2.8), '7-Elevens in the world, end of 2025'), (S_('h01', 1, 0.2), 'the largest convenience chain there is')]), 0.3)
 P_('jp_c', 'h02', 'h03b', None, (1.03, 1.09), caps=[(C('h02', 0.2), S_('h02', 1, -0.1), 'most are in ', 'Asia', ''), (S_('h02', 1, 0.1), C('h03b', -0.3), 'Japan alone: ', '21,722', '')])
 P_('jp_bike', 'h03b', 'h03', 'Tokyo', (1.03, 1.09), caps=[(C('h03b', 0.6), C('h03', -0.3), 'Japan and North America: ', '30 million customers', ' a day')])
 N('h03', 1.6, 12712, fI, 'stores in the United States and Canada')
 add(C('h04', -0.25), pair_scene(C('h04', -0.2), (S_('h04', 1, 0.6), S_('h04', 1, 1.5), 7280, fI, 'run by franchisees'), (S_('h04', 2, 0.6), S_('h04', 2, 1.5), 5432, fI, 'run by 7-Eleven itself'),
                                 190, dash=False, line=(C('h04', 0.4), 'the 12,712, at the end of 2025')), 0.3)
-P_('sw_evening', 'h05', 'h05b', None, (1.03, 1.09), caps=[(C('h05', 1.6), C('h05b', -0.3), '2021: ', '$21 billion', ' for Speedway and about 3,800 stores')])
+P_('sw_night', 'h05', 'h05b', None, (1.03, 1.09), caps=[(C('h05', 1.6), C('h05b', -0.3), '2021: ', '$21 billion', ' for Speedway and about 3,800 stores')])
 N('h05b', 1.4, 390, fI, 'of its own stores to become franchises this fiscal year', i=1)
 add(C('h06', -0.25), numscene(C('h06', 2.2), [(C('h06', 2.3), C('h06', 3.2), 0, 65.0, fB1)], [(C('h06', 0.3), 'sales of the North American stores, 2025')]), 0.3)
 add(C('h07', -0.25), pair_scene(C('h07', -0.2), (C('h07', 0.2), C('h07', 1.0), 38.3, fB1, 'fuel'), (S_('h07', 1, 0.2), S_('h07', 1, 1.0), 26.7, fB1, 'everything inside'), 190, dash=False), 0.3)
 P_('exxon', 'h08', 'h09', None, (1.03, 1.08), caps=[(S_('h08', 1, 0.1), C('h09', -0.3), 'fuel: about ', '41 cents', ' of gross profit a gallon')])
-P_('va_penny', 'h09', 'h10', None, (1.04, 1.10), caps=[(C('h09', 0.6), C('h10', -0.3), 'inside, the shop keeps ', '33 cents', ' of every dollar')])
+P_('va_penny', 'h09', 'h10', None, (1.3, 1.38), (0.6, 0.62), caps=[(C('h09', 0.6), C('h10', -0.3), 'inside, the shop keeps ', '33 cents', ' of every dollar')])
 add(C('h10', -0.25), pair_scene(C('h10', -0.2), (C('h10', 0.4), C('h10', 1.2), 5.0, fB1, 'gross profit on fuel'), (C('h10', 1.6), C('h10', 2.4), 8.9, fB1, 'gross profit inside the shops'),
                                 190, dash=False, line=(C('h11', 0.3), 'which is why the contract is written about the inside of the shop'), foot=(C('h10', 0.8), 'our arithmetic, North America, 2025')), 0.3)
 N('h12', 2.6, 2.2, fB1, 'operating profit of 7-Eleven in North America, 2025')
-P_('jp_b', 'h13', 'h15', None, (1.03, 1.09), caps=[(C('h14', 0.1), S_('h14', 1, -0.1), 'Japan: ', '21,722', ' stores'), (S_('h14', 1, 0.1), C('h15', -0.3), 'run by the company: ', '158', '')])
-add(C('h15', -0.25), numscene(C('h15', 2.4), [(C('h15', 2.5), C('h15', 3.4), 0, 829, lambda v: f'¥{v:.0f}B')],
+P_('jp_gifu', 'h13', 'h15', None, (1.03, 1.09), caps=[(C('h14', 0.1), S_('h14', 1, -0.1), 'Japan: ', '21,722', ' stores'), (S_('h14', 1, 0.1), C('h15', -0.3), 'run by the company: ', '158', '')])
+add(C('h15', 1.4), numscene(C('h15', 2.4), [(C('h15', 2.5), C('h15', 3.4), 0, 829, lambda v: f'¥{v:.0f}B')],
                               [(C('h15', 3.6), 'charges collected from Japanese franchisees, year to February 2026'), (S_('h15', 1, 0.2), 'roughly $5.5 billion')],
                               300, foot=(S_('h15', 1, 0.8), 'converted at about ¥150 to the dollar')), 0.3)
-add(C('h16', -0.25), words_scene([('A share of gross profit.', S_('h16', 1, 0.1)), ('Not of sales.', S_('h16', 2, 0.1), True)], 104), 0.3)
+add(S_('h16', 1, -0.7), words_scene([('A share of gross profit.', S_('h16', 1, 0.1)), ('Not of sales.', S_('h16', 2, 0.1), True)], 104), 0.3)
 add(C('h17', -0.25), numscene(S_('h17', 2, 2.0), [(S_('h17', 2, 2.1), S_('h17', 2, 2.9), 0, 20, lambda v: f'¥{v:.0f}M')],
                               [(S_('h17', 1, 0.2), 'in Japan, the contract guarantees the owner a minimum'), (S_('h17', 2, 2.3), 'of gross profit a year, about: for a store open all night')],
                               300, foot=(S_('h17', 2, 3.0), '¥22 million or ¥20 million, by contract type')), 0.3)
@@ -262,7 +262,7 @@ P_('md_beltsville', 'q07', 'q08', 'Beltsville, Maryland', (1.03, 1.09), caps=[(S
 P_('jp_onigiri', 'q08', 'i01', None, (1.04, 1.10), caps=[(S_('q08', 1, 0.1), S_('q08', 2, -0.1), 'fresh food ', 'earns more', ''), (S_('q08', 2, 0.1), C('i01', -0.4), 'it also ', 'goes off', '')])
 
 # ================= i: Japan and the 24 hours =================
-P_('jp_otsu', 'i01', 'i02', 'Ōtsu, Japan: 5:20 in the morning', (1.03, 1.09))
+P_('jp_otsu', 'i01', 'i02', 'Otsu, Japan', (1.03, 1.09))
 add(C('i02', -0.25), date_scene('February 2019', C('i02', 0.0), 'near Osaka, an owner can’t find staff for the night shift', S_('i02', 1, 0.3), 200), 0.3)
 add(C('i03', -0.25), hours_scene(C('i03', -0.1), dark=(S_('i03', 1, 0.5), 1, 6),
                                  caps=[(S_('i03', 1, 0.3), C('i03b', -0.3), 'he shuts from ', '1 until 6', ' in the morning'),
@@ -273,8 +273,8 @@ add(C('i05', -0.25), quote_scene(['“If I had continued running', 'the store fo
                                  role2='to the Asahi Shimbun, as reported in English by China Daily, 1 March 2019'), 0.3)
 add(C('i06', -0.25), words_scene([('31 December 2019: 7-Eleven ends his contract', C('i06', 0.5)), ('Its reason: complaints from customers', S_('i06', 1, 0.3))], 70), 0.3)
 add(C('i07', -0.25), date_scene('2022', S_('i07', 1, 0.1), 'a court in Osaka rules for 7-Eleven: he must hand over the store', S_('i07', 1, 1.4)), 0.3)
-P_('jp_osaka', 'i08', 'i09', 'Osaka', (1.03, 1.09), caps=[(S_('i08', 1, 0.3), C('i09', -0.3), '2020: the competition regulator tells the chains to give owners ', 'more freedom over hours', '')])
-P_('jp_d', 'i09', 'j01', None, (1.03, 1.10), caps=[(S_('i09', 1, 0.1), C('j01', -0.4), 'the lights are ', 'a term of the deal', '')])
+P_('jp_a', 'i08', 'i09', None, (1.03, 1.09), caps=[(S_('i08', 1, 0.3), C('i09', -0.3), '2020: the competition regulator tells the chains to give owners ', 'more freedom over hours', '')])
+P_('jp_sa', 'i09', 'j01', None, (1.03, 1.10), caps=[(S_('i09', 1, 0.1), C('j01', -0.4), 'the lights are ', 'a term of the deal', '')])
 
 # ================= j: Australia =================
 P_('au_anzac', 'j01', 'j02', 'Anzac station, Melbourne', (1.03, 1.09))
@@ -317,13 +317,13 @@ P_('ck_knox', 'l07', S_('l08', 1, -0.2), 'A Circle K in Knoxville, Tennessee', (
    caps=[(C('l08', 0.3), S_('l08', 1, -0.3), 'August 2024: the owner of Circle K offers to buy ', 'the whole parent company', '')])
 add(S_('l08', 1, -0.2), numscene(S_('l08', 1, 1.2), [(S_('l08', 1, 1.3), S_('l08', 1, 2.2), 0, 47, lambda v: f'${v:.0f}B')],
                                  [(S_('l08', 1, 0.1), 'the offer, as later reported'), (C('l09', 0.3), 'it could have been the largest foreign takeover of a Japanese company')]), 0.3)
-add(C('l10', -0.25), quote_scene(['“a calculated campaign of', 'obfuscation and delay”'], 1, 'obfuscation and delay', 'Alimentation Couche-Tard',
+add(S_('l10', 1, 0.0), quote_scene(['“a calculated campaign of', 'obfuscation and delay”'], 1, 'obfuscation and delay', 'Alimentation Couche-Tard',
                                  'in a letter to the board of Seven & i Holdings', S_('l10', 1, 0.8), S_('l10', 1, 3.0), S_('l10', 1, 1.4), 88,
                                  role2='16 July 2025, withdrawing its offer'), 0.3)
 add(C('l10b', -0.25), name_scene('Stephen Dacus', 'chief executive of Seven & i Holdings since May 2025 · the first who isn’t Japanese', C('l10b', 0.8), C('l10b', 2.4), 140), 0.3)
-add(C('l11', -0.25), words_scene([('Fix the American stores', S_('l11', 1, 0.0)), ('Sell more fresh food', S_('l11', 1, 1.5)), ('List them on the stock market', S_('l11', 1, 2.7), True)], 84,
+add(S_('l11', 1, -0.7), words_scene([('Fix the American stores', S_('l11', 1, 0.0)), ('Sell more fresh food', S_('l11', 1, 1.5)), ('List them on the stock market', S_('l11', 1, 2.7), True)], 84,
                                  sub=(C('l12', 0.8), 'the listing: pushed back to fiscal 2027 at the earliest')), 0.3)
-P_('ca_brentwood', 'l13', 'r01', 'Brentwood, California', (1.03, 1.09), caps=[(C('l13', 1.4), C('r01', -0.4), 'the owner of your store is ', 'still not you', '')])
+P_('ut_park', 'l13', 'r01', 'Park City, Utah', (1.03, 1.09), caps=[(C('l13', 1.4), C('r01', -0.4), 'the owner of your store is ', 'still not you', '')])
 
 # ================= r: the other side of the table =================
 P_('md_georgia', 'r01', 'r02', None, (1.03, 1.09))
@@ -360,7 +360,7 @@ add(C('v03', -0.25), words_scene([('15 years of a shop that can’t close.', C('
 P_('ca_martinez', 'v04', 'v05', 'Martinez, California', (1.03, 1.09), caps=[(S_('v04', 1, 0.2), C('v05', -0.3), 'franchised stores in the US and Canada: ', '7,280', '')])
 add(C('v05', -0.25), words_scene([('1   The supplier', C('v06', 0.2)), ('2   7-Eleven', C('v07', 0.1)), ('3   The staff', C('v08', 0.1)), ('4   You', C('v09', 0.6), True)], 96,
                                  sub=(C('v05', 0.3), 'the order in which everyone is paid')), 0.3)
-_final = final_scene('sw_night', TITLE, C('v10', -0.3), E_('v10', 2.4), 1.0, 1.1, (0.5, 0.5), (0.5, 0.48), 0.75)
+_final = final_scene('front', TITLE, C('v10', -0.3), E_('v10', 2.4), 1.0, 1.1, (0.5, 0.5), (0.5, 0.48), 0.75)
 add(C('v10', -0.3), with_caps(_final, [(C('v10', 0.2), E_('v10', 1.6), 'with whatever ', 'the night', ' leaves behind')], 930), 0.5)
 
 Hs.SC.sort(key=lambda s: s[0])

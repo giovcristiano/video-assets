@@ -175,7 +175,7 @@ A McDonald's sells about $4 million a year, and the owner keeps around 11 cents 
 
 That is what NomicsTube does. One business per film. I follow the money from the customer's hand to whoever ends up keeping it: the costs, the fees, the rent, the loan, and what is left.
 
-No guesswork. The figures come from annual reports, franchise documents and named reporting, and they are on screen with their source. If a number is my own arithmetic, I say so.
+No guesswork. The figures come from annual reports, franchise documents and named reporting, and every source is listed under the film. If a number is my own arithmetic, I say so.
 
 Subscribe, and tell me in the comments which business you want opened up next.""",
     descB="""One business per film. Where the money comes from, where it goes, and who keeps it.
@@ -202,5 +202,5 @@ Subscribe for the next one, and tell me in the comments which business I should 
         ("Upload defaults", "Category: Education. Language: English. Comments: hold potentially inappropriate. Description: the default block below."),
         ("Country of residence", "Australia"),
     ],
-    plan="Two films are finished: McDonald's and Chick-fil-A. Publish the McDonald's film first and the Chick-fil-A film about a week later: each points to the other with a card and an end screen. Keep the title format so the channel reads as a series: \"The Economics of ...\" a Costco, an airline seat, a cinema, a petrol station, a vending machine. Pick the one with the best single number first.",
+    plan="Three films are finished: McDonald's, Chick-fil-A and 7-Eleven. Publish them in that order, about a week apart: each points to the others with cards and an end screen. Keep the title format so the channel reads as a series: \"The Economics of ...\" a Costco, an airline seat, a cinema, a petrol station, a vending machine. Pick the one with the best single number first.",
 )
