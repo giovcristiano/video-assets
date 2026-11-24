@@ -8,7 +8,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 
 | # | Video | File | Length | Size | Download |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Burger by the window | `earnd-1-burger-by-the-window-v5.mp4` | 1:00:35 | 378 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-1-burger-by-the-window-v5.mp4) |
+| 1 | Burger by the window | `earnd-1-burger-by-the-window-v5.mp4` | 1:00:35 | 379 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-1-burger-by-the-window-v5.mp4) |
 | 2 | The chef at his cart | `earnd-2-the-chef-at-his-cart-v4.mp4` | 1:00:36 | 371 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-2-the-chef-at-his-cart-v4.mp4) |
 | 3 | Hot chocolate in the cabin | `earnd-3-hot-chocolate-in-the-cabin-v4.mp4` | 1:00:35 | 280 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v4.mp4) |
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v4.mp4` | 1:00:33 | 382 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v4.mp4) |
@@ -44,7 +44,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 
 ## sha256
 
-- `earnd-1-burger-by-the-window-v5.mp4`: `56713d58da25d338d9aaa0a3f25347e0c20a4a9430988b1559e25d19f1d637e4` (378,306,605 bytes)
+- `earnd-1-burger-by-the-window-v5.mp4`: `6a8c9711ae66cca50a45ac7aee0bdf6fefbd8a278a610b9009918814f19d639a` (379,202,014 bytes)
 - `earnd-2-the-chef-at-his-cart-v4.mp4`: `5922599a86ead48b35f05f657a24142d6e2095c4f915f869ca6a65e31d9103ab` (371,260,242 bytes)
 - `earnd-3-hot-chocolate-in-the-cabin-v4.mp4`: `63d39ecdac6d91719f2d68f471e71742364643e00f5f1161bf06c01258cbfbdd` (280,192,867 bytes)
 - `earnd-4-ramen-in-the-alley-v4.mp4`: `c3e87b80787f9c399c15be8cf0df931da502049f049ee366934475d8c0e5f683` (382,276,132 bytes)
