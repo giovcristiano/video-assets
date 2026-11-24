@@ -3,7 +3,7 @@ Used for the 3, 5 and 7 hour videos (train, campfire, library). Settings per vid
   python3 session.py info <key>            timeline, segments, timers
   python3 session.py test <key> <seconds>  encode a slice of a body, to measure the bitrate before the full render
   python3 session.py loop|py|body|audio|mux <key>    the build steps, in that order (make_session.sh runs them all)
-Audio is written hour by hour straight into the wav, so a 7 hour mix never needs more than one hour of samples in memory."""
+Audio is written hour by hour straight into a raw PCM file (work/<key>.pcm; a WAV breaks past 4 GB), so a 7 hour mix never needs more than one hour of samples in memory."""
 import sys, os, math, subprocess, time, wave
 import numpy as np
 from PIL import Image, ImageDraw
@@ -111,10 +111,15 @@ class Session:
             out += y
         return amb2.loopable(out, 3.0)
 
-    def audio(s):
-        N = int(s.DUR * SR); bed = s.bed(); bl = len(bed) if bed is not None else 1; info = []
-        w = wave.open(f'work/{s.key}.wav', 'wb'); w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
-        for k in range(s.n):
+    def audio(s, first=0):
+        """Raw 16-bit stereo PCM in work/<key>.pcm, not WAV: a WAV can't pass 4 GB (6.76 hours at 44.1 kHz), and the 7 hour library broke on it.
+        Every hour is built on its own, so first=k keeps the hours before k already in the file and rebuilds from hour k (0-based)."""
+        N = int(s.DUR * SR); bed = s.bed(); bl = len(bed) if bed is not None else 1; info = []; path = f'work/{s.key}.pcm'
+        if first:
+            keep = int(s.starts[first] * SR) * 4; assert os.path.getsize(path) >= keep, (os.path.getsize(path), keep)
+            w = open(path, 'r+b'); w.truncate(keep); w.seek(keep)
+        else: w = open(path, 'wb')
+        for k in range(first, s.n):
             A, B = int(s.starts[k] * SR), int(s.starts[k + 1] * SR) if k + 1 < s.n else N; buf = np.zeros((B - A, 2), np.float32); pal, base = s.x['music'][k]
             got = EM.fill(buf, pal, int(1.0 * SR) if k else 0, len(buf) - int(1.0 * SR), base=base); info.append((pal, base, len(got))); print('hour', k + 1, pal, base, len(got), 'songs', flush=True)
             for lines, times, t_in, t_out in s.dlg:   # duck the music under the chef
@@ -133,14 +138,14 @@ class Session:
                 if A <= t * SR < B - 3 * SR: hour.add(buf, t - s.starts[k], hour.bell(.4))
             if k == 0: fi = int(1.5 * SR); buf[:fi] *= np.linspace(0, 1, fi, dtype=np.float32)[:, None]
             if k == s.n - 1: fo = int(4 * SR); buf[-fo:] *= np.linspace(1, 0, fo, dtype=np.float32)[:, None]
-            for i in range(0, len(buf), SR * 30): w.writeframes((M.soft_limit(buf[i:i + SR * 30].astype(np.float64) * .97, .8) * 32767).astype(np.int16).tobytes())
+            for i in range(0, len(buf), SR * 30): w.write((M.soft_limit(buf[i:i + SR * 30].astype(np.float64) * .97, .8) * 32767).astype('<i2').tobytes())
             del buf
         w.close(); return info
 
     def mux(s):
         out = f'out_full/earnd-{s.name}.mp4' if not os.environ.get('EARND_TEST') else f'out_full/test-{s.key}.mp4'
         open(f'work/{s.key}_list.txt', 'w').write(''.join(f"file '{s.key}_{nm}.ts'\n" for nm, *_ in s.segs))
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'work/{s.key}_list.txt', '-i', f'work/{s.key}.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', s.ABR, '-shortest', '-movflags', '+faststart', out], check=True); return out
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'work/{s.key}_list.txt', '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', f'work/{s.key}.pcm', '-c:v', 'copy', '-c:a', 'aac', '-b:a', s.ABR, '-shortest', '-movflags', '+faststart', out], check=True); return out
 
 
 if __name__ == '__main__':
@@ -158,10 +163,10 @@ if __name__ == '__main__':
     elif cmd == 'test':
         nm, kind, a, b = next(x for x in s.segs if x[1] == 'loop'); s.render_body(nm, a, a + float(sys.argv[3]), out=f'work/{key}_test.ts'); sz = os.path.getsize(f'work/{key}_test.ts')
         print(f'test {sys.argv[3]}s: {sz / 1e6:.1f} MB = {sz * 8 / float(sys.argv[3]) / 1000:.0f} kbps video; full length estimate {sz / float(sys.argv[3]) * s.DUR / 1e9:.2f} GB video')
-    elif cmd == 'audio': print(s.audio())
+    elif cmd == 'audio': print(s.audio(int(sys.argv[3]) - 1 if len(sys.argv) > 3 else 0))   # audio <key> [first hour to rebuild, 1-based]
     elif cmd == 'mux': print(s.mux())
     elif cmd == 'remux':   # new sound on the finished picture: remux <key> (rewrites out_full/earnd-<title>.mp4 in place)
         out = f'out_full/earnd-{s.name}.mp4'; tmp = out + '.tmp.mp4'; print(s.audio())
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-i', f'work/{s.key}.wav', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', s.ABR, '-shortest', '-movflags', '+faststart', tmp], check=True)
-        os.replace(tmp, out); os.remove(f'work/{s.key}.wav'); print(out)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', out, '-f', 's16le', '-ar', str(SR), '-ac', '2', '-i', f'work/{s.key}.pcm', '-map', '0:v', '-map', '1:a', '-c:v', 'copy', '-c:a', 'aac', '-b:a', s.ABR, '-shortest', '-movflags', '+faststart', tmp], check=True)
+        os.replace(tmp, out); os.remove(f'work/{s.key}.pcm'); print(out)
     print(cmd, key, round(time.time() - t0, 1), 's', flush=True)

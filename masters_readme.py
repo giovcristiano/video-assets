@@ -6,7 +6,7 @@ CUR = [('1', 'Burger by the window', 'earnd-1-burger-by-the-window-v4.mp4', '1:0
        ('3', 'Hot chocolate in the cabin', 'earnd-3-hot-chocolate-in-the-cabin-v4.mp4', '1:00:35'), ('4', 'Ramen in the alley', 'earnd-4-ramen-in-the-alley-v4.mp4', '1:00:33'),
        ('5', 'Pizza from the oven', 'earnd-5-pizza-from-the-oven-v4.mp4', '1:00:36'), ('6', 'Three-course dinner (3 x 50 min work + 10 min break)', 'earnd-three-course-dinner-v3.mp4', '3:00:39'),
        ('7', 'Apple pie on the windowsill', 'earnd-7-apple-pie-on-the-windowsill.mp4', '1:00:34'), ('8', 'Fish and chips on the pier', 'earnd-8-fish-and-chips-on-the-pier.mp4', '1:00:36'),
-       ('9', 'The night train (3 hours, 50/10 breaks)', 'earnd-9-the-night-train-3-hours.mp4', '3:00:36'), ('10', 'Campfire under the stars (5 hours, 50/10 breaks)', 'earnd-10-campfire-under-the-stars-5-hours.mp4', '5:00:57'),
+       ('9', 'The night train (3 hours, 50/10 breaks)', 'earnd-9-the-night-train-3-hours.mp4', '3:00:36'), ('10', 'Campfire under the stars (5 hours, 50/10 breaks)', 'earnd-10-campfire-under-the-stars-5-hours-v2.mp4', '5:00:57'),
        ('11', 'The library at night (7 hours, 50/10 breaks)', 'earnd-11-the-library-at-night-7-hours.mp4', '7:01:17')]
 RAW = 'https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/'
 

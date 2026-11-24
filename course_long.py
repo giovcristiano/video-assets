@@ -95,7 +95,7 @@ def starter_song(i):
                 if sec == 'A' and seen > 1 and r.random() < .12: continue
                 A(out, .4 * r.uniform(.8, 1) * CM.felt(f(note), ln * beat * 1.5, br), t0 + bt * beat + hz())
         t0 += nb * beats * beat
-    return finish(M.reverb(out[:n], r.uniform(2.8, 3.6), .34), n)
+    return finish(M.reverb(out[:n], r.uniform(2.8, 3.6), .34, width=.1), n)   # width .1: solo piano is sparse, and at the default .45 its tail sat up to 5 dB louder in one ear (library hour 1)
 
 
 # ------------------------------------------------------------------ main: rhodes, bass, brushes, a lead
@@ -153,7 +153,7 @@ def dessert_song(i):
                 if sec == 'A' and seen > 1 and r.random() < .12: continue
                 A(out, .34 * r.uniform(.8, 1) * CM.mbox(f(note), 2.4), t0 + bt * beat)
         t0 += nb * 4 * beat
-    return finish(M.reverb(out[:n], 3.6, .4) + M.reverb(padb[:n], 2.5, .25) * .9, n)
+    return finish(M.reverb(out[:n], 3.6, .4, width=.2) + M.reverb(padb[:n], 2.5, .25, width=.2) * .9, n)   # width .2: at .45 the bells read about 2.6 dB between ears, at .2 about 1.3
 
 
 SONG = {'starter': starter_song, 'main': main_song, 'dessert': dessert_song}

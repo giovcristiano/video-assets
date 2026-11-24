@@ -7,7 +7,7 @@ import content as C
 d = json.load(open('upload_kit/data.json'))
 d['credits'] = C.CREDITS
 d['channel_desc'] = ("Finish your work. Then it's yours.\n\n"
- "earnd is a study and deep work channel with one rule: the reward comes after the work. Every video is a timer. The chef sets it, a burger, a bowl of ramen or a hot chocolate waits under the lamp, and when the time is up, it's yours.\n\n"
+ "earnd is a study and deep work channel with one rule: the reward comes after the work. Every video is a timer, from one hour to seven. The chef sets it, a burger, a bowl of ramen or a hot chocolate waits under the lamp, and when the time is up, it's yours.\n\n"
  "Each video is one pixel art scene with rain, snow or a fire, animated by hand, with original music made for the channel. No talking, no jump cuts, nothing that pulls you out of your work.\n\n"
  "1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself the reward.\n4. Like and subscribe to earnd :)\n\n"
  "Subscribe and the chef will save you a seat.")

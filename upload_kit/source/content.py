@@ -194,7 +194,7 @@ V['train'] = dict(
 
 V['campfire'] = dict(
     kind='session', key='campfire', n='10', tab='Campfire (5h)', name='Campfire under the stars (5 hours)',
-    file='earnd-10-campfire-under-the-stars-5-hours.mp4', thumb_pick='chef',
+    file='earnd-10-campfire-under-the-stars-5-hours-v2.mp4', thumb_pick='chef',
     titles=[('A', 'Five hours under the stars, friend. | 5 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '5 Hour Study Timer with Breaks (50/10) | Campfire Under the Stars, Crackling Fire', 'Search title: the words people type.'),
             ('C', "Work by the fire for five hours. The s'mores are waiting.", 'Curiosity title.')],
