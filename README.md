@@ -13,6 +13,7 @@ These are the headphone mix, approved from samples on 24 Nov 2026: clean music, 
 | 3 | Hot chocolate in the cabin | `earnd-3-hot-chocolate-in-the-cabin-v4.mp4` | 1:00:35 | 280 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v4.mp4) |
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v4.mp4` | 1:00:33 | 382 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v4.mp4) |
 | 5 | Pizza from the oven | `earnd-5-pizza-from-the-oven-v4.mp4` | 1:00:36 | 283 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v4.mp4) |
+| 6 | Three-course dinner (3 x 50 min work + 10 min break) | `earnd-three-course-dinner-v3.mp4` | 3:00:39 | 1159 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner-v3.mp4) |
 
 ## Earlier versions (old sound, do not upload)
 
@@ -36,5 +37,6 @@ These are the headphone mix, approved from samples on 24 Nov 2026: clean music, 
 - `earnd-3-hot-chocolate-in-the-cabin-v4.mp4`: `63d39ecdac6d91719f2d68f471e71742364643e00f5f1161bf06c01258cbfbdd` (280,192,867 bytes)
 - `earnd-4-ramen-in-the-alley-v4.mp4`: `c3e87b80787f9c399c15be8cf0df931da502049f049ee366934475d8c0e5f683` (382,276,132 bytes)
 - `earnd-5-pizza-from-the-oven-v4.mp4`: `d004684cf03eebb697b9a330197c70d29ff2cc42658a670d3414014dcbc35a88` (283,085,641 bytes)
+- `earnd-three-course-dinner-v3.mp4`: `d1b223b767bdce0ad4d070bccbb7a6786e0253127b659381a6301880b0601f83` (1,159,491,312 bytes)
 
 The engine, stills, prompts, skill and upload kit are on the branch `earnd-kit`. The upload kit page: https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
