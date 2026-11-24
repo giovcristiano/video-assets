@@ -8,7 +8,7 @@ Gio's brief: "Fully independently create the next in depth video change nothing 
 
 ## Delivered
 - Master `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` on `economics-of-x-masters`: 19:01, 1920x1080, 30 fps, 34,242 frames, AAC 320k 48 kHz, 689,299,098 bytes, sha256 `1708b9aaa1a755933b26e1a941c5100e3826c4ae89d18fe2b72dba77cf19aec7`. Pushed with Git LFS (commit b9f3a44 on the masters branch) and streamed back from GitHub: the checksum matches.
-- Kit: first tab of the kit page (354 caption cues, description 3,033 characters, tags 364, sources reply 9,763 characters, 55 photo credits, three thumbnails H01 to H03). The three older tabs were compared with the published copy: unchanged, except the channel page's release plan, which now names four films.
+- Kit: first tab of the kit page (artifact republished, version 1795562749-2064; 354 caption cues, description 3,033 characters, tags 364, sources reply 9,763 characters, 55 photo credits, three thumbnails H01 to H03). The three older tabs were compared with the published copy: unchanged, except the channel page's release plan, which now names four films.
 
 ## Files
 - Script `engine/htl_script.py` (216 lines, about 2,780 words, 18 chapters a b c d q e f g h i j k l m n o p v). Sources `docs/sources_hampton.md` (with our own arithmetic at the end). Photo titles `docs/photo_titles_hampton.tsv`, credits `docs/photo_credits_hampton.tsv` (author and licence from the Commons API).
