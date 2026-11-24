@@ -177,6 +177,7 @@ Gio listens on headphones, and the first mixes were "TERRIBLE on headphones" whi
 - **Band-limited oscillators.** Naive pulse, triangle and saw waves alias (gritty) and the pulse carried a DC offset. `audio3.soft_tone` and `music.saw` are sums of sines.
 - **No vinyl crackle or hiss** in the music. Clean reads better on headphones, and he hears hiss as static.
 - **Beds sit far away.** With everything centred, crackles and taps read as glitches in the music ("the fire and the music are too close"). `amb2.far()` makes a bed duller, wider and roomy; `hourly.FIRE_GAIN = RAIN_GAIN = 0.42`. Fire: `far(x)` with fewer crackles and pops (pizza `crackle=.55, pops=.12`). Rain ("rain A, soft and distant", his pick over a steady shower and slow drips): `far(x, 3000, .5, .9)`.
+- **Sparse plucked palettes need a narrower room.** The kalimba first measured 3.3 dB between ears (95%) on the night train; `reverb(..., width=.2)` brought it to about 1 dB and the train's sound was rebuilt with `python3 session.py remux train`. Measure every hour of a long video, not just the first.
 - **Measure before sending:** `python3 hpcheck.py <file> <start> <seconds>`. Targets: 30 to 150 Hz correlation at least 0.97; level difference between ears within about 2 dB for 95% of the time (the bad mixes read 0.27 to 0.73 and 5 to 7.5 dB).
 
 ### Music: different in every video
