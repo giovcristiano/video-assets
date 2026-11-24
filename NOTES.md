@@ -1,6 +1,42 @@
-# NomicsTube: state of the films (24 Nov 2026)
+# NomicsTube: state of the films (25 Nov 2026)
 
-Two films, both delivered: **McDonald's** (19:18, notes further down) and **Chick-fil-A** (19:44, made the same day from Gio's one-word brief "Chick-A-Fil-A"). Masters on `economics-of-x-masters` (Git LFS); one kit for both in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
+Four films, all delivered: **Hampton Inn** (19:01, 25 Nov, below), **7-Eleven** (20:19, notes at the end), **Chick-fil-A** (19:44) and **McDonald's** (19:18). Masters on `economics-of-x-masters` (Git LFS); one kit with a tab per film in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
+
+# The Economics of Owning a Hampton Inn (film 4, key `htl`, photo prefix `h_`, delivered 25 Nov 2026)
+
+Gio's brief: "Fully independently create the next in depth video change nothing else." Subject chosen from the ideas he had been given (hotel): a Hampton Inn, because Hilton owned or leased 46 of its 9,158 hotels at the end of 2025.
+
+## Delivered
+- Master `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` on `economics-of-x-masters`: 19:01, 1920x1080, 30 fps, 34,242 frames, AAC 320k 48 kHz, 689,299,098 bytes, sha256 `1708b9aaa1a755933b26e1a941c5100e3826c4ae89d18fe2b72dba77cf19aec7`. Pushed with Git LFS (commit b9f3a44 on the masters branch) and streamed back from GitHub: the checksum matches.
+- Kit: first tab of the kit page (354 caption cues, description 3,033 characters, tags 364, sources reply 9,763 characters, 55 photo credits, three thumbnails H01 to H03). The three older tabs were compared with the published copy: unchanged, except the channel page's release plan, which now names four films.
+
+## Files
+- Script `engine/htl_script.py` (216 lines, about 2,780 words, 18 chapters a b c d q e f g h i j k l m n o p v). Sources `docs/sources_hampton.md` (with our own arithmetic at the end). Photo titles `docs/photo_titles_hampton.tsv`, credits `docs/photo_credits_hampton.tsv` (author and licence from the Commons API).
+- Timing `engine/htl_align.py` then `engine/htl_marks.py` (no hand fixes were needed: the only outliers were short emphatic lines read slowly). Film 1141.39 s.
+- Drawings `engine/htl_draw.py`: `rooms_scene` (a hotel front of 100 windows, lit = sold tonight; figures in the windows for rooms rented in shifts), `key_scene` (a key card split into who gets each cent of a room dollar), `squares_scene` (Hilton's system as 199 squares of 46 hotels), `years_scene` (the 25-year loan against the 22-year franchise), `roles_scene` (one hotel, three parties: brand, owner, manager).
+- Scenes `engine/htl.py` (163 scenes, 55 photos). It has a `Wd(line, phrase)` helper that estimates when a phrase is spoken inside a line, so figures land on their words, and `NW()` for one counting figure with an optional lead-in line.
+- Sound `engine/htl_events.py` (200 cues), `engine/htl_audio.py` (voice -21.6 dBFS, bed -36, music cut before "Let's open the books", under both quotations and before the last line).
+- Render `engine/htl_render.sh 0` and `1` (ten pieces), join `engine/htl_join.sh`, checks `engine/htl_verify.py`, `engine/htl_blank.py`.
+- Kit `engine/kit_htl_content.py`, thumbnails `engine/kit_art_htl.py`; `kit5.py` builds four tabs.
+
+## Voice
+The rule is one generation for the whole film. The single 15,279-character take failed on eleven_v4, so the film was voiced in six takes of under 2,900 characters (15,317 credits for the six, plus 15,279 for the failed one). Ids in `htl/vo/generations.txt`. The workspace can now download a take straight from its `full_res_url` (no Mac needed).
+
+## Photos without the Mac
+Wikimedia still answers the workspace with HTTP 429, but a file the cloud browser has just loaded is served from the cache: open `https://commons.wikimedia.org/wiki/Special:ExpandTemplates?wpInput=<p>[[File:NAME|1920px]]</p>...` in the cloud browser (keep the address under 4,096 characters, about 20 files), then `curl` `upload.wikimedia.org/wikipedia/commons/thumb/{h0}/{h0h1}/{name}/1920px-{name}` from the workspace (`.tif` files: `lossy-page1-1920px-{name}.jpg`). Credits come from the Commons API read in the cloud browser (`prop=imageinfo&iiprop=extmetadata&iiextmetadatafilter=Artist|LicenseShortName`, 28 titles a call). Tools in `htl_dl/` were copied to `docs/tools_cloud/`.
+
+## Checked before it went out
+- Facts searched again while scenes were built: the CBRE "almost three times" commissions line (CoStar, Andrea Grigg), Gray's motto (Bloomberg, May 2018, word for word), the free-breakfast first (Wikipedia, Promus), the Mobley today (Roadside America, Austin Chronicle), the 1925 Dallas Hilton being today's Hotel Indigo (Texas Historical Commission, Wikipedia).
+- A still of every scene read at full size (12 sheets). Changes: an opening crop that cut the sign; a caption and a note that sat on top of each other under the hotel drawings; a figure whose words changed before the figure did (two places); a "First National Bank" clock dropped, because nothing says that was the bank Hilton tried to buy; a photo with a statue of Conrad Hilton and two with small figures of people swapped out; one ledger label shortened so it no longer touched its value.
+- `htl_blank.py` over the whole film: one 2-second empty stretch (the 1989 founding of the owners' association), fixed with a lead-in line.
+- Master: 34,242 frames (exactly the plan), 0 decode errors, regular timestamps, every piece with the same encoder settings (extradata md5 `44c606670cd8`). Frames at every piece join and seven others match fresh drawings (worst mean difference 3.03, x264 loss). Twelve frames pulled from the master and looked at. Sound: mean -22.3 dB, peak -3.1 dB, voice -21.6 dBFS in every chapter; the only silence over 1.5 s is the last 4.0 s. Render: ten pieces, 85 minutes on two cores.
+
+## Not checked, or resting on one source (told to Gio)
+- Nobody has listened to the mix. Timing is by pause matching.
+- The 2026 franchise disclosure document was not read directly: the fees come from Franchise Direct, Entrepreneur and FranchiseOverview summaries.
+- Hilton's 67% Honors share, its 95% of EBITDA from fees and its 15% premium are Hilton's own claims, read through a Quartr summary of its investor presentation.
+- The 100-room hotel, its $18 million cost, the 60% loan at 7% and the 30% margin are assumptions, and Hilton's 13% share is our estimate; the film says so each time.
+- The Time quote is shown without a date (the article is from Time's archive and its date was not confirmed).
 
 # The Economics of Owning a Chick-fil-A
 

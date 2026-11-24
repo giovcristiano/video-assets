@@ -2,7 +2,7 @@
 
 The channel is named NomicsTube. "Economics of X" was its working name and survives in the branch names and the skill name.
 
-Everything needed to make another film for the NomicsTube channel, or to change one of the two that exist: "The Economics of Owning a McDonald's" and "The Economics of Owning a Chick-fil-A".
+Everything needed to make another film for the NomicsTube channel, or to change one of the four that exist: "The Economics of Owning a McDonald's", "... a Chick-fil-A", "... a 7-Eleven" and "... a Hampton Inn" (masters on the `economics-of-x-masters` branch).
 
 Start with `skill/SKILL.md` (the playbook) and `NOTES.md` (the state of the current film).
 
@@ -72,3 +72,18 @@ python3 engine/kit4.py                                         # the upload kit
 ```
 
 `python3 engine/t3.py render 173 640 seg/b.mp4` still renders the 10:40 cut (it reads `vo3/marks3.json` unless `ECO_MARKS` is set).
+
+## The fourth film: Hampton Inn (key `htl`, photo prefix `h_`, made without Gio's Mac)
+
+- `engine/htl_script.py` (six takes), `htl_align.py`, `htl_marks.py`, `htl_draw.py` (hotel front, key card, squares, years, roles), `htl.py` (scenes; `Wd()` lands a figure on its words), `htl_events.py`, `htl_audio.py`, `htl_render.sh`, `htl_join.sh`, `htl_verify.py`, `htl_blank.py`; kit words `kit_htl_content.py`, thumbnails `kit_art_htl.py`.
+- `htl/vo/` (timing, take texts, generation ids), `htl/trevor/` (six takes), `photos/h_*.jpg` (55), `docs/sources_hampton.md`, `docs/photo_titles_hampton.tsv`, `docs/photo_credits_hampton.tsv`.
+- `docs/tools_cloud/`: getting Commons photos into the cloud workspace with no Mac (`warm.py` builds addresses for the cloud browser, `dl.py` downloads).
+- `docs/master_facts/`: length, size and sha256 of masters that are not on this disk, so `kit5.py` still shows their tabs as ready.
+
+```
+cd /home/claude/eco && mkdir -p htl/seg htl/out htl/frames
+python3 engine/htl_marks.py && python3 engine/htl.py mid && python3 engine/htl_blank.py 0 1142
+setsid nohup bash engine/htl_render.sh 0 & setsid nohup bash engine/htl_render.sh 1 &   # ten pieces, about 85 minutes on two cores
+python3 engine/htl_audio.py && bash engine/htl_join.sh
+python3 engine/htl_verify.py htl/out/The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4 3599,3600,7199,7200,34241
+```

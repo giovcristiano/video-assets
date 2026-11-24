@@ -202,5 +202,5 @@ Subscribe for the next one, and tell me in the comments which business I should 
         ("Upload defaults", "Category: Education. Language: English. Comments: hold potentially inappropriate. Description: the default block below."),
         ("Country of residence", "Australia"),
     ],
-    plan="Three films are finished: McDonald's, Chick-fil-A and 7-Eleven. Publish them in that order, about a week apart: each points to the others with cards and an end screen. Keep the title format so the channel reads as a series: \"The Economics of ...\" a Costco, an airline seat, a cinema, a petrol station, a vending machine. Pick the one with the best single number first.",
+    plan="Four films are finished: McDonald's, Chick-fil-A, 7-Eleven and Hampton Inn. Publish them in that order, about a week apart: each points to the others with cards and an end screen. Keep the title format so the channel reads as a series: \"The Economics of ...\" a Costco, an airline seat, a cinema, a petrol station, a vending machine. Pick the one with the best single number first.",
 )
