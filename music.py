@@ -53,13 +53,18 @@ def piano(f, dur):
     return s * env(n, 0.003, 0.3)
 
 
+def saw(f, n, ph=0.0, top=4000.0):
+    """Band-limited sawtooth (a sum of sines up to `top` Hz): no aliasing grit, no DC."""
+    t = np.arange(n) / SR; s = np.zeros(n); k = 1
+    while k * f < min(top, SR * .45):
+        s += np.sin(2 * np.pi * k * (f * t + ph)) / k * (1 if k % 2 else -1); k += 1
+    return s * 2 / np.pi
+
+
 def pad(freqs, dur, bright=1200):
-    n = int(dur * SR); t = np.arange(n) / SR
-    s = np.zeros(n)
+    n = int(dur * SR); s = np.zeros(n)
     for f in freqs:
-        for det in (-0.12, 0.0, 0.11):
-            ph = rng.random()
-            s += ((2*((f*(1+det/100)*t + ph) % 1) - 1))
+        for det in (-0.12, 0.0, 0.11): s += saw(f * (1 + det / 100), n, rng.random(), 3 * bright)
     s = lp(s / (3*len(freqs)), bright, 2)
     return s * env(n, 1.5, 1.5)
 
@@ -91,17 +96,18 @@ def hat(gain=0.15):
     return gain*hp(rng.standard_normal(n), 7000)*np.exp(-t/0.015)
 
 
-def reverb(x, t60=2.5, mix=0.3):
-    n = int(t60*SR); t = np.arange(n)/SR
-    out = []
-    for seed in (1, 2):
-        r = np.random.default_rng(seed)
-        ir = r.standard_normal(n) * np.exp(-6.9*t/t60)
-        ir = lp(ir, 5000)
-        ir /= np.sqrt(np.sum(ir**2))
-        wet = fftconvolve(x, ir)[: len(x)]
-        out.append((1-mix)*x + mix*wet)
-    return np.stack(out, 1)
+def reverb(x, t60=2.5, mix=0.3, width=0.45, pre=0.018):
+    """Headphone-safe room. The old version gave each ear its own unrelated noise tail, so every note landed at a different
+    level in each ear (up to 9 dB apart) and the bass went out of step between the ears. Now: the bass stays dry and centred
+    (the send is high-passed at 180 Hz), both ears share one tail, and only a smaller second tail (`width`) differs between them.
+    The wet share is 0.7 x mix, after an 18 ms pre-delay so the note itself stays clear."""
+    n = int(t60 * SR); t = np.arange(n) / SR; send = hp(x, 180); d = int(pre * SR); k = int(.004 * SR); m = mix * .7
+
+    def tail(seed):
+        r = np.random.default_rng(seed); ir = r.standard_normal(n) * np.exp(-6.9 * t / t60); ir[:k] *= np.linspace(0, 1, k); ir = lp(ir, 4500); ir /= np.sqrt(np.sum(ir ** 2))
+        return np.concatenate([np.zeros(d), fftconvolve(send, ir)[: len(x) - d]])
+    c, sd = tail(1), tail(2); g = 1 / np.sqrt(1 + width ** 2)
+    return np.stack([(1 - m) * x + m * g * (c + width * sd), (1 - m) * x + m * g * (c - width * sd)], 1)
 
 
 def crackle(n, density=6, gain=0.04):
@@ -120,7 +126,13 @@ def brown(n):
     return b / np.max(np.abs(b))
 
 
-def master(st, fade_in=1.5, fade_out=1.0, level=0.7):
+def soft_limit(x, knee=0.8):
+    """Leaves everything under the knee untouched and rounds off only the rare peak above it (the old tanh bent the whole mix)."""
+    a = np.abs(x); return np.where(a <= knee, x, np.sign(x) * (knee + (1 - knee) * np.tanh((a - knee) / (1 - knee))))
+
+
+def master(st, fade_in=1.5, fade_out=1.0, level=0.7, rms_db=None):
+    """Fades and level only. No saturation: the old tanh on the whole mix added grit to every chord."""
     if st.ndim == 1:
         st = np.stack([st, st], 1)
     n = len(st)
@@ -128,8 +140,8 @@ def master(st, fade_in=1.5, fade_out=1.0, level=0.7):
     fi = int(fade_in*SR); fo = int(fade_out*SR)
     e[:fi] = np.linspace(0, 1, fi)
     e[-fo:] = np.linspace(1, 0, fo)
-    st = st * e[:, None]
-    st = np.tanh(st / (np.max(np.abs(st)) + 1e-9) * 1.2)
+    st = st * e[:, None]; st = st - st.mean(0)
+    if rms_db is not None: return soft_limit(st / (np.sqrt((st ** 2).mean()) + 1e-12) * 10 ** (rms_db / 20), .85)
     return st / np.max(np.abs(st)) * level
 
 

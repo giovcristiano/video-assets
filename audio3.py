@@ -10,13 +10,18 @@ rng = np.random.default_rng(21)
 
 
 def soft_tone(f, dur, kind='tri'):
-    n = int(dur * SR); t = np.arange(n) / SR
+    """Oscillators as sums of sines (band-limited). The old naive pulse and triangle aliased, and the pulse carried a DC offset."""
+    n = int(dur * SR); t = np.arange(n) / SR; top = min(6000.0, SR * .45)
     if kind == 'tri':
-        s = 2 * np.abs(2 * ((f * t) % 1) - 1) - 1
+        s = np.zeros(n); k = 1
+        while k * f < top: s += np.cos(2 * np.pi * k * f * t) / (k * k); k += 2
+        s *= 8 / np.pi ** 2
     elif kind == 'bell':
         s = np.sin(2 * np.pi * f * t) + 0.3 * np.sin(2 * np.pi * 2.76 * f * t) * np.exp(-t / 0.3)
     elif kind == 'pulse':
-        s = np.where((f * t) % 1 < 0.18, 1.0, -1.0) * 0.6
+        s = np.zeros(n); k = 1; d = 0.18
+        while k * f < top: s += np.sin(np.pi * k * d) / k * np.cos(2 * np.pi * k * f * t); k += 1
+        s *= 4 / np.pi * 0.6
     else:
         s = np.sin(2 * np.pi * f * t)
     return s

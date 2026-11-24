@@ -302,7 +302,7 @@ def add(mm, t, buf, g=1.0):
 def write_wav(path, mm):
     with wave.open(path, 'wb') as w:
         w.setnchannels(2); w.setsampwidth(2); w.setframerate(SR)
-        for i in range(0, len(mm), SR * 30): w.writeframes((np.tanh(np.asarray(mm[i:i + SR * 30]) * 1.1) * .88 * 32767).astype(np.int16).tobytes())
+        for i in range(0, len(mm), SR * 30): w.writeframes((M.soft_limit(np.asarray(mm[i:i + SR * 30], np.float64) * .97, .8) * 32767).astype(np.int16).tobytes())
 
 
 def ambience(n, t0):

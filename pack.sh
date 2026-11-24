@@ -14,7 +14,7 @@ P
 )
 echo "modules: $MODS"
 rm -rf /tmp/earnd_channel_kit /tmp/earnd_channel_kit.zip; mkdir -p /tmp/earnd_channel_kit
-cp $MODS README.md PROMPTS.md make_hour.sh make_dinner.sh split_for_chat.sh pack.sh masters_readme.py /tmp/earnd_channel_kit/
+cp $MODS README.md PROMPTS.md make_hour.sh make_dinner.sh split_for_chat.sh pack.sh masters_readme.py sample.py stems.py rain_samples.py hpcheck.py /tmp/earnd_channel_kit/
 cp -r ai fonts skill /tmp/earnd_channel_kit/
 mkdir -p /tmp/earnd_channel_kit/upload_kit; cp -r upload_kit/source upload_kit/site upload_kit/text upload_kit/data.json /tmp/earnd_channel_kit/upload_kit/
 [ -f upload_kit/file_notes.json ] && cp upload_kit/file_notes.json /tmp/earnd_channel_kit/upload_kit/

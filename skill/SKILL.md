@@ -11,12 +11,12 @@ Videos made so far (all 1920×1080, 30 fps):
 
 | # | File | Length | Scene | Sound bed | Music |
 |---|------|--------|-------|-----------|-------|
-| 1 | earnd-1-burger-by-the-window-v3.mp4 | 1:00:35 | diner counter, rainy window, burger and fries | rain on glass | chip pool |
-| 2 | earnd-2-the-chef-at-his-cart-v3.mp4 | 1:00:36 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool |
-| 3 | earnd-3-hot-chocolate-in-the-cabin-v3.mp4 | 1:00:35 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool |
-| 4 | earnd-4-ramen-in-the-alley-v3.mp4 | 1:00:33 | ramen stall counter, lanterns, wet alley | street rain | chip pool |
-| 5 | earnd-5-pizza-from-the-oven-v3.mp4 | 1:00:36 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool |
-| 6 | earnd-three-course-dinner-v2.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
+| 1 | earnd-1-burger-by-the-window-v4.mp4 | 1:00:35 | diner counter, rainy window, burger and fries | rain on glass | chip pool |
+| 2 | earnd-2-the-chef-at-his-cart-v4.mp4 | 1:00:36 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool |
+| 3 | earnd-3-hot-chocolate-in-the-cabin-v4.mp4 | 1:00:35 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool |
+| 4 | earnd-4-ramen-in-the-alley-v4.mp4 | 1:00:33 | ramen stall counter, lanterns, wet alley | street rain | chip pool |
+| 5 | earnd-5-pizza-from-the-oven-v4.mp4 | 1:00:36 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool |
+| 6 | earnd-three-course-dinner-v3.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
 
 **The production kit** (`earnd_channel_kit.zip`, sent to Gio on 24 Nov 2026; he keeps his channel kits as folders on his Desktop, like `BrandBusters_channel_kit`) holds the engine, the stills, the chef portrait, the fonts, the exact image prompts (`PROMPTS.md`), the upload kit and a copy of this skill. It is also on GitHub: `giovcristiano/video-assets`, branch `earnd-kit` (the finished videos are on `earnd-masters`). A new session's files are empty: **get the kit before doing anything**, by cloning that branch (`git clone --depth 1 -b earnd-kit https://github.com/giovcristiano/video-assets`) once the repo is attached, or by asking Gio to attach the zip, and work inside it. Everything below matches the code in that kit. If the kit can't be had, section 13 gives enough to rebuild it.
 
@@ -156,9 +156,23 @@ Rules learned the hard way:
 
 **Claude can't hear.** Everything here was shaped by measurement, and Gio then judged it by ear. Say so every time you deliver audio, and tell him which moments to listen to (first minute, the halfway chime, the last minute).
 
+**Never rebuild a full video to try a sound idea.** Send a 60 to 90 second mp3 first (`python3 sample.py <key>` builds the real opening of a video: music, bed, typing, chime), get a yes, then rebuild. When he says it sounds bad and can't say why, send the parts separately (`stems.py`: music alone, fire alone, rain alone) and ask which numbers are bad. That is how the rain was found. Two full rebuilds were wasted before this rule ("we are wasting credits").
+
+### Headphones first
+
+Gio listens on headphones, and the first mixes were "TERRIBLE on headphones" while passing on speakers. What was wrong, and the rules that fixed it (all in the kit's code now):
+- **One room for both ears.** The old reverb gave each ear its own unrelated noise tail, so every note sat at a different level in each ear (up to 9.5 dB apart) and hopped around the head. `music.reverb` now keeps the bass dry (send high-passed at 180 Hz), uses one shared tail plus a smaller differing one (`width=.45`), an 18 ms pre-delay, and 0.7 of the old wet level.
+- **Bass identical in both ears.** Unrelated low end in the two ears feels like pressure on one side. Beds go through `amb2._centre_lows` (everything under 150 Hz is the same left and right) and the rumble or roar is generated once.
+- **Nothing hard in one ear.** Every drop and crackle is placed between the ears (`amb2.PANS`, at most about 6 to 10 dB louder on one side), never in one ear only.
+- **No saturation on the mix.** The old `tanh` on every song and on the final file added grit to chords. `music.master` only sets level and fades; `music.soft_limit` touches peaks above 0.8 only.
+- **Band-limited oscillators.** Naive pulse, triangle and saw waves alias (gritty) and the pulse carried a DC offset. `audio3.soft_tone` and `music.saw` are sums of sines.
+- **No vinyl crackle or hiss** in the music. Clean reads better on headphones, and he hears hiss as static.
+- **Beds sit far away.** With everything centred, crackles and taps read as glitches in the music ("the fire and the music are too close"). `amb2.far()` makes a bed duller, wider and roomy; `hourly.FIRE_GAIN = RAIN_GAIN = 0.42`. Fire: `far(x)` with fewer crackles and pops (pizza `crackle=.55, pops=.12`). Rain ("rain A, soft and distant", his pick over a steady shower and slow drips): `far(x, 3000, .5, .9)`.
+- **Measure before sending:** `python3 hpcheck.py <file> <start> <seconds>`. Targets: 30 to 150 Hz correlation at least 0.97; level difference between ears within about 2 dB for 95% of the time (the bad mixes read 0.27 to 0.73 and 5 to 7.5 dB).
+
 ### Music: different in every video
 
-Gio, after the first five: *"from now on, the music needs to be different, like they are all the same."* The first five share a 24-song pool (`music_long.py`, the "chip" palette: soft pulse chords, bell arpeggio, triangle or sine lead, light drums, vinyl crackle). He approved them, so they stay as they are. **Every video after them gets its own sound.**
+Gio, after the first five: *"from now on, the music needs to be different, like they are all the same."* The first five share a 24-song pool (`music_long.py`, the "chip" palette: soft pulse chords, bell arpeggio, triangle or sine lead, light drums; the vinyl crackle was removed). He approved them, so they stay as they are. **Every video after them gets its own sound.**
 
 `earnd_music.py` holds the system:
 - A **palette** is a set of instruments. A song is fully decided by (palette, song number): key, tempo, chord progression and a generated pentatonic tune all come from that seed. Form: intro, A, A, B, A, B, A, outro; 155–250 s per song; each normalised to −21 dB RMS; 2 s of air between songs.
@@ -174,7 +188,7 @@ The first rain and fire beds were filtered noise, and Gio heard them as static (
 - `fire(n, seed, level, roar, crackle, pops)`: a low fluttering roar plus sharp crackles and rare pops.
 - The test: `python3 hourly.py ambtest <key>` prints the bed's RMS and **kurtosis**. Gaussian hiss has kurtosis 0. The approved rain beds measure about 1.3–1.7 and RMS about −37 dB; fire 11–27. If a new bed comes out near 0, it is static again.
 - Levels in use: rain `level=.016`; fire `.006` under rain (the cart), `.012` (cabin), `.015` with `roar=.85` (pizza oven). The bed is 183 s long, made loopable with a 3 s cross-fade, and repeated.
-- **The bed sits well under the music.** Gio on the first full mixes: "make the rain slightly quieter, more emphasis on the music, that should be the main focus. still keep it just quieter." So every bed is multiplied by `hourly.AMB_GAIN = 0.6` (4.4 dB down) after it is built. Measured on the burger: rain bed −34 dB RMS before, about −38.6 dB now, with the music about 17.6 dB above it (13 dB before). The `level=` numbers above are the pre-gain values. The current files are the hours' `-v3` and the dinner's `-v2`. If he asks for more or less rain, change `AMB_GAIN` (or `EARND_AMB=0.5 …` for a test) and rebuild only the sound with `remux`; never touch the picture for a sound change.
+- **The bed sits well under the music.** Gio: "make the rain slightly quieter, more emphasis on the music, that should be the main focus." After `far()`, beds are scaled by `hourly.RAIN_GAIN` / `FIRE_GAIN` (0.42, about 7.5 dB under the first mixes). The `level=` numbers above are the pre-gain values. The current files are the hours' `-v4` and the dinner's `-v3`. If he asks for more or less rain, change the gain, send a sample, then rebuild only the sound with `remux`; never touch the picture for a sound change.
 - **Match the bed to the picture**: rain only where rain is visible, fire only where there is a fire, and it is fine to have no rain at all.
 
 ### The rest of the mix (`hourly.Hour.audio`)
@@ -183,7 +197,7 @@ The first rain and fire beds were filtered noise, and Gio heard them as static (
 - Typing "thocks" follow the exact character times; a small bell note ends each line (`v7.typing_bus`).
 - Three-note chime (E5, A5, E6) when the timer starts and, at 80%, at halfway; a bell (two glass clinks + the chime, `hour.bell(.4)`) at time's up.
 - 1.5 s fade in, 4 s fade out. AAC 160 kb/s stereo, 44.1 kHz.
-- Measured loudness of what Gio approved: the five one-hour videos about **−21 LUFS integrated, true peak about −4.6 dBFS**; the dinner (new palettes, each song at −21 dB RMS) about **−19 LUFS, peaks −5.6 to −6.9 dBFS**, the same in all three courses. That is quiet on purpose (background music under someone's work). Keep new videos between −21 and −19 LUFS and don't make them louder without asking.
+- Measured loudness of the approved `-v4` hours: about **−18.3 LUFS integrated, true peak about −4 dBFS** (the first mixes were −21; the clean mix reads louder at the same RMS and he approved it from samples). Keep new videos within a dB of that and don't make them louder without asking.
 - No sudden sounds, ever. Nothing in the hour may be louder than the bell at the end.
 
 ## 7. Building
@@ -222,7 +236,7 @@ Env switches: `EARND_MIN` (timer minutes for an hour video; anything but 60 writ
 - No effect draws over the chef, the box or the timer; steam rises from the food, not beside it.
 - `ffprobe`: video and audio durations match within 0.1 s; 1920×1080, 30 fps, yuv420p.
 - Wait for the mux to finish before probing ("moov atom not found" just means it is still writing).
-- Loudness: `ffmpeg -t 600 -i file -af ebur128=peak=true -f null -` should land between −21 and −19 LUFS, peak under −3 dBFS.
+- Loudness: `ffmpeg -t 600 -i file -af ebur128=peak=true -f null -` should land near −18 LUFS, peak under −3 dBFS. Then run `hpcheck.py` on a minute from the middle (section 6, Headphones first).
 - Say plainly what you couldn't check: you can't hear it.
 
 ## 9. Delivery
@@ -272,6 +286,7 @@ Channel page: name `earnd`, handle `@earnd` (unchecked), profile picture = the c
 - The reference that fixed it: Chill Cartoon Vibes (one beautiful still, tiny motion, hours of music). earnd = that, plus the earning idea.
 - 50:00 on a one-hour video. He wants 60.
 - Rain or fire that sounds like static; rain on a scene that doesn't need it.
+- Any mix that hasn't been checked for headphones: different sound in each ear, drops in one ear only, crackles sitting on top of the music, saturation. And a rain that is close and sharp: he picked the soft, distant one.
 - The same music across videos.
 - A chocolate cake for dessert, and a slice bigger than the cup: he wanted a smaller slice of blueberry cheesecake.
 

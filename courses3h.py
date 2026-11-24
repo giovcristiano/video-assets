@@ -100,7 +100,7 @@ class Dinner:
         for k, kind in enumerate(KINDS): info = CL.fill(mm, kind, edges[k] + (int(1.0 * SR) if k else 0), edges[k + 1] - int(1.0 * SR)); print(kind, len(info), 'songs', flush=True)
         for lines, times, t_in, t_out in s.dlg:
             a, e = int((t_in - .5) * SR), min(N, int((t_out + .5) * SR)); env = np.full(e - a, .6, np.float32); r = int(.5 * SR); env[:r] = np.linspace(1, .6, r); env[-r:] = np.linspace(.6, 1, r); mm[a:e] *= env[:, None]
-        bed = amb2.loopable(amb2.rain(int(183 * SR), 21, 'window', .016), 3.0) * HH.AMB_GAIN; bl = len(bed)
+        bed = amb2.loopable(amb2.far(amb2.rain(int(183 * SR), 21, 'window', .016), 3000, .5, .9), 3.0) * HH.RAIN_GAIN; bl = len(bed)
         for c in range(0, N, bl): e = min(N, c + bl); mm[c:e] += bed[:e - c]
         for lines, times, t_in, t_out in s.dlg:
             t0 = times[0][0] - .5; loc = [[x - t0 for x in ts] for ts in times]; hour.add(mm, t0, v7.typing_bus(int((times[-1][-1] - t0 + 3) * SR), lines, loc).astype(np.float32))

@@ -45,5 +45,4 @@ def song(i, bars=64):
         elif sec == 'break':
             nn = int(beat * 3 * SR); M.add(out, .06 * soft_tone(M.mtof(key + 12 + ch[2 if b % 2 else 1]), beat * 3, 'bell') * env(nn, .01, .9), t + beat * (b % 2))
     out = M.lp(out, 3600); mix = M.reverb(out, 2.2, .3) + np.stack([M.lp(dr, 4000)] * 2, 1) * .55
-    mix += np.stack([M.crackle(n, density=4, gain=.022)] * 2, 1)
-    return M.master(mix, 2.5, 4.0, level=.62).astype(np.float32)
+    return M.master(mix, 2.5, 4.0, rms_db=-15.7).astype(np.float32)   # no vinyl crackle or hiss: clean reads better on headphones; same loudness as the first mixes

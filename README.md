@@ -31,6 +31,10 @@ EARND_TEST=1 ./make_dinner.sh          # short test of the three-course video
 python3 grid.py burger fx              # the still with a coordinate grid and its effects
 python3 thumbs.py && python3 upload_kit/source/content.py && python3 upload_kit/source/build.py     # rebuild the whole upload kit
 python3 earnd_music.py guitar night    # measure palettes (Claude can't hear: numbers only)
+python3 sample.py burger pizza dinner  # 75 s mp3 of a video's real opening sound: send this BEFORE rebuilding anything
+python3 stems.py                       # music alone, fire alone, rain alone, to find which part sounds bad
+python3 hpcheck.py out_full/x.mp4 1800 60   # headphone check: bass alike in both ears, no ear-to-ear jumps
+python3 hourly.py remux burger out_full/<current>.mp4 v5   # new sound on the same picture (2 min)
 EARND_MIN=1 EARND_MUSIC=guitar:0 ./make_hour.sh pizza    # audition a palette on any scene
 ```
 

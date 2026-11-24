@@ -46,32 +46,49 @@ def events(n, rng, specs, inten=None):
 
 
 def drips(n, rng, rate=1.4, lo=500, hi=1500, g=1.0):
-    """Single water drips: a short rising sine blip, panned somewhere."""
+    """Single water drips: a short rising sine blip, placed a little left or right (never hard in one ear)."""
     out = np.zeros((n, 2)); k = rng.poisson(rate * n / SR)
     for _ in range(k):
         f0 = rng.uniform(lo, hi); d = rng.uniform(.018, .045); m = int(d * 6 * SR); t = np.arange(m) / SR; ph = 2 * np.pi * (f0 * t + f0 * .6 * np.minimum(t, .03) ** 2 / .06)
-        s = np.sin(ph) * np.exp(-t / d) * np.minimum(1, t / .0015) * min(1.6, rng.lognormal(-.3, .4)) * g; i = rng.integers(0, n - m - 1); p = rng.uniform(.15, .85); out[i:i + m, 0] += s * (1 - p); out[i:i + m, 1] += s * p
+        s = np.sin(ph) * np.exp(-t / d) * np.minimum(1, t / .0015) * min(1.6, rng.lognormal(-.3, .4)) * g; i = rng.integers(0, n - m - 1); p = rng.uniform(.32, .68); out[i:i + m, 0] += s * (1 - p); out[i:i + m, 1] += s * p
     return out
+
+
+# HEADPHONES. The first beds were built as two unrelated channels: every drop sat in one ear only and the low rumble was
+# different in each ear, which feels like pressure on one side. Now each bed is a handful of streams, each placed at a
+# position between the ears (both ears hear every drop, one a little louder), and everything below ~150 Hz is identical
+# in both ears. Wider for open street rain, narrower for rain heard through a window.
+PANS = {'window': (-.35, -.17, 0, .17, .35), 'awning': (-.45, -.22, 0, .22, .45), 'street': (-.6, -.3, 0, .3, .6), 'fire': (-.4, -.2, 0, .2, .4)}
+
+
+def _place(out, x, th):
+    ph = (th + 1) * np.pi / 4; out[:, 0] += np.cos(ph) * x; out[:, 1] += np.sin(ph) * x
+
+
+def _centre_lows(out, fc=150):
+    """Make everything under fc the same in both ears."""
+    lo = lp(out, fc, 2) if out.ndim == 1 else np.stack([lp(out[:, 0], fc, 2), lp(out[:, 1], fc, 2)], 1); m = lo.mean(1, keepdims=True); return out - lo + m
 
 
 def rain(n, seed=1, kind='street', level=.02):
     """kind: 'street' (open air, puddles), 'awning' (drops thudding on canvas), 'window' (heard from indoors through glass)."""
-    rng = np.random.default_rng(seed); out = np.zeros((n, 2)); gust = 1 + slow(n, .12, rng, .28)
-    for ch in range(2):
+    rng = np.random.default_rng(seed); out = np.zeros((n, 2)); gust = 1 + slow(n, .12, rng, .28); pans = PANS[kind]; q = 1.0 / len(pans); r0 = None
+    for th in pans:   # q thins each stream so one ear hears about as many drops a second as before (denser would drift back to hiss)
         w = rng.standard_normal(n); wash = nrm(bp(w, 700, 6500, 1) + .6 * bp(w, 1800, 4200, 2))
-        far = nrm(events(n, rng, [(1500, 2.6, 150, .6, 1.0), (2600, 1.6, 240, .6, .8), (4200, 1.0, 300, .6, .4)]))        # dense fine patter
-        near = nrm(events(n, rng, [(650, 6, 14, .5, 1.0), (1000, 4.5, 22, .5, .9), (1600, 3, 26, .5, .7)]))              # separate nearer drops
-        rum = nrm(lp(rng.standard_normal(n), 150, 2))
+        far = nrm(events(n, rng, [(1500, 2.6, 150 * q, .6, 1.0), (2600, 1.6, 240 * q, .6, .8), (4200, 1.0, 300 * q, .6, .4)]))        # fine patter
+        near = nrm(events(n, rng, [(650, 6, 14 * q, .5, 1.0), (1000, 4.5, 22 * q, .5, .9), (1600, 3, 26 * q, .5, .7)]))              # separate nearer drops
         if kind == 'window':
-            tap = nrm(events(n, rng, [(2300, 2.5, 7, .5, 1.0), (3100, 1.8, 9, .5, .8)]))                                  # ticks on the glass
-            x = lp(.1 * wash + .8 * far + .55 * near, 2600, 2) * 1.5 + .4 * tap + .45 * rum
+            tap = nrm(events(n, rng, [(2300, 2.5, 7 * q, .5, 1.0), (3100, 1.8, 9 * q, .5, .8)]))                                      # ticks on the glass
+            x = lp(.1 * wash + .8 * far + .55 * near, 2600, 2) * 1.5 + .4 * tap
         elif kind == 'awning':
-            thud = nrm(events(n, rng, [(330, 9, 22, .5, 1.0), (520, 7, 28, .5, .8)]))                                     # drops on canvas
-            x = .1 * wash + .8 * far + .5 * near + .7 * thud + .3 * rum
+            thud = nrm(events(n, rng, [(330, 9, 22 * q, .5, 1.0), (520, 7, 28 * q, .5, .8)]))                                         # drops on canvas
+            x = .1 * wash + .8 * far + .5 * near + .7 * thud
         else:
-            x = .1 * wash + .9 * far + .65 * near + .3 * rum
-        out[:, ch] = x * gust
-    out = out * .85 + out[:, ::-1] * .15; out = out / np.sqrt((out ** 2).mean()) * level
+            x = .1 * wash + .9 * far + .65 * near
+        if r0 is None: r0 = np.sqrt((x ** 2).mean())
+        _place(out, x, th)
+    out *= r0 / np.sqrt((out ** 2).mean()); rum = nrm(bp(rng.standard_normal(n), 45, 150, 2)) * {'window': .45, 'awning': .3}.get(kind, .3)   # one rumble, the same in both ears
+    out = _centre_lows((out + rum[:, None]) * gust[:, None]); out = out / np.sqrt((out ** 2).mean()) * level
     if kind != 'window': out += drips(n, rng, 1.6, 600, 1700, level * 1.7)
     else: out += drips(n, rng, .5, 500, 1100, level * 1.2)
     thr = level * 11; return (thr * np.tanh(out / thr)).astype(np.float32)
@@ -79,15 +96,16 @@ def rain(n, seed=1, kind='street', level=.02):
 
 def fire(n, seed=2, level=.02, roar=.5, crackle=1.0, pops=.22):
     """Wood fire: clustered crackles of many sizes, a few bigger pops, and a low fluttering roar. Almost no hiss."""
-    rng = np.random.default_rng(seed); out = np.zeros((n, 2)); breath = 1 + slow(n, .1, rng, .3)
-    for ch in range(2):
+    rng = np.random.default_rng(seed); out = np.zeros((n, 2)); breath = 1 + slow(n, .1, rng, .3); pans = PANS['fire']; q = 1.0 / len(pans)
+    for th in pans:
         inten = np.clip(np.exp(1.5 * slow(n, .5, rng)) / np.e ** 1.5 * 1.6, 0, 1)                                           # crackles arrive in bursts
-        cr = events(n, rng, [(1400, 1.6, 26 * crackle, .75, 1.0), (2500, 1.0, 34 * crackle, .75, .9), (4200, .6, 26 * crackle, .8, .7), (850, 3.2, 9 * crackle, .7, 1.0)], inten)
-        k1, k2 = kern(2800, 2.2, rng), kern(360, 20, rng, 1.0); kk = 3.2 * k2; kk[:len(k1)] += 2.6 * k1; big = fftconvolve(sparse(n, pops, rng, .4), kk, 'same')       # a pop: snap plus a woody thump
-        b = np.cumsum(rng.standard_normal(n)); b = bp(b - lp(b, 20, 1), 45, 330, 2); flut = 1 + .55 * nrm(lp(rng.standard_normal(n), 8, 2)) * .5 + .3 * slow(n, 1.2, rng)
-        ro = nrm(b * np.clip(flut, .2, 2.2)); hiss = nrm(hp(rng.standard_normal(n), 5200, 2)) * (1 + slow(n, .8, rng, .5))
-        out[:, ch] = (nrm(cr + big) * 1.0 + ro * roar + hiss * .035) * breath
-    out = out * .8 + out[:, ::-1] * .2; out = out / np.sqrt((out ** 2).mean()) * level; thr = level * 16; return (thr * np.tanh(out / thr)).astype(np.float32)
+        cr = events(n, rng, [(1400, 1.6, 26 * crackle * q, .75, 1.0), (2500, 1.0, 34 * crackle * q, .75, .9), (4200, .6, 26 * crackle * q, .8, .7), (850, 3.2, 9 * crackle * q, .7, 1.0)], inten)
+        k1, k2 = kern(2800, 2.2, rng), kern(360, 20, rng, 1.0); kk = 3.2 * k2; kk[:len(k1)] += 2.6 * k1; big = fftconvolve(sparse(n, pops * q, rng, .4), kk, 'same')   # a pop: snap plus a woody thump
+        _place(out, cr + big, th)
+    out /= np.sqrt((out ** 2).mean())
+    b = np.cumsum(rng.standard_normal(n)); b = bp(b - lp(b, 20, 1), 45, 330, 2); flut = 1 + .55 * nrm(lp(rng.standard_normal(n), 8, 2)) * .5 + .3 * slow(n, 1.2, rng)
+    ro = nrm(b * np.clip(flut, .2, 2.2)); hiss = nrm(hp(rng.standard_normal(n), 5200, 2)) * (1 + slow(n, .8, rng, .5))                 # one roar, the same in both ears
+    out = _centre_lows((out + (ro * roar + hiss * .035)[:, None]) * breath[:, None]); out = out / np.sqrt((out ** 2).mean()) * level; thr = level * 16; return (thr * np.tanh(out / thr)).astype(np.float32)
 
 
 def loopable(x, xf=3.0):
@@ -109,3 +127,27 @@ if __name__ == '__main__':
     for a, (nm, x) in zip(ax, beds.items()):
         stats(nm, x); a.specgram(x[:SR * 6].mean(axis=1), NFFT=512, Fs=SR, noverlap=384, cmap='magma', vmin=-150, vmax=-70); a.set_ylim(0, 9000); a.set_title(nm, fontsize=9); a.set_xticks([])
     plt.tight_layout(); plt.savefig('/tmp/spec.png', dpi=70)
+
+
+def far(bed, lpf=3600, wet=.55, t60=.8, seed=5):
+    """Push a bed away from the listener so it stops reading as clicks inside the music: duller, with a short diffuse room
+    whose tail differs between the ears above 250 Hz (wide), lows kept identical. Same RMS out as in."""
+    x = np.stack([lp(bed[:, 0], lpf, 2), lp(bed[:, 1], lpf, 2)], 1).astype(np.float64); n = int(t60 * SR); t = np.arange(n) / SR; k = int(.006 * SR); out = (1 - wet) * x
+    for ch in range(2):
+        r = np.random.default_rng(seed + ch); ir = r.standard_normal(n) * np.exp(-6.9 * t / t60); ir[:k] *= np.linspace(0, 1, k); ir = bp(ir, 250, 4000); ir /= np.sqrt((ir ** 2).sum())
+        out[:, ch] += wet * fftconvolve(.5 * x.mean(1) + .5 * x[:, ch], ir)[:len(x)]
+    out = _centre_lows(out); return (out * np.sqrt((bed.astype(np.float64) ** 2).mean() / (out ** 2).mean())).astype(np.float32)
+
+
+def shower(n, seed=1, level=.02):
+    """Rain variant B: a steady soft shower. One smooth wash, dull and wide, breathing slowly, with only a rare drip. No taps."""
+    rng = np.random.default_rng(seed); mid = lp(bp(rng.standard_normal(n), 300, 5000, 1), 2200, 1); out = np.zeros((n, 2))
+    for ch, sg in ((0, 1), (1, -1)): out[:, ch] = nrm(mid) + sg * .55 * nrm(lp(bp(rng.standard_normal(n), 400, 5000, 1), 2400, 1))
+    out = _centre_lows(out * (1 + slow(n, .1, rng, .22))[:, None]); out = out / np.sqrt((out ** 2).mean()) * level; return (out + drips(n, rng, .25, 450, 900, level * .9)).astype(np.float32)
+
+
+def dripping(n, seed=1, level=.02):
+    """Rain variant C: after the rain. Slow separate drips from a gutter in a small room, over a barely-there far patter. No wash."""
+    rng = np.random.default_rng(seed); d = drips(n, rng, 1.1, 380, 1000, 1.0); pat = np.zeros((n, 2))
+    for th in (-.3, 0, .3): _place(pat, lp(nrm(events(n, rng, [(1500, 2.6, 30, .6, 1.0), (2600, 1.6, 40, .6, .6)])), 2400, 2), th)
+    out = d / np.sqrt((d ** 2).mean()) + .5 * pat / np.sqrt((pat ** 2).mean()); out = out / np.sqrt((out ** 2).mean()) * level; return far(out, 3200, .5, 1.1, seed + 3)

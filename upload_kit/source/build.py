@@ -24,7 +24,7 @@ d['plan'] = [  # n, video, publish (Melbourne), why
 ]
 # where each finished file is (shown on the Upload step)
 GIT = "https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/"
-NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026 (v3 = quieter rain and fire)." for k in d['order']}
+NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026 (v4 = the headphone mix)." for k in d['order']}
 NOTE['dinner'] = ("1.16 GB, too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos']['dinner']['file'] + " .")
 NOTE.update(json.load(open('upload_kit/file_notes.json')) if os.path.exists('upload_kit/file_notes.json') else {})
 for k in d['order']: d['videos'][k]['file_note'] = NOTE[k]

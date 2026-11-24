@@ -12,6 +12,10 @@ P = 24.0; TAU = 2 * math.pi; FX_FPS = 15; MIN = float(os.environ.get('EARND_MIN'
 # Rain and fire sit UNDER the music. Gio, 24 Nov 2026: "make the rain slightly quieter, more emphasis on the music, that should be the main focus. still keep it just quieter."
 # 0.6 = 4.4 dB below the first approved mix. Applies to every ambience bed, in every video.
 AMB_GAIN = float(os.environ.get('EARND_AMB', '0.6'))
+# Fire is pushed into the background (amb2.far: duller, wider, a short room) and sits lower still. Gio approved this on the pizza sample, 24 Nov 2026.
+FIRE_GAIN = 0.42
+# Rain gets the same treatment ("rain A, soft and distant": amb2.far(x, 3000, .5, .9)). Gio approved it on the burger sample, 24 Nov 2026.
+RAIN_GAIN = 0.42
 om = lambda w: TAU * max(1, round(w * P / TAU)) / P   # nearest angular frequency that loops in P seconds
 
 
@@ -74,10 +78,10 @@ for _c in (Rain, Snow, Puffs, Fire, Embers, Glow, Flame): setattr(S, _c.__name__
 
 EXTRA = {
     'burger': dict(reward='burger', intro=["Sit down, friend. You've got work to do.", 'Finish it, and this burger is yours.', 'Ready in 60 minutes.'], amb=[('rain', dict(kind='window', level=.016, seed=11))], vid=0),
-    'cart': dict(reward='burger', intro=['Evening, friend. Got work to do?', "Get it done. I'll fire up the grill.", "Your burger's ready in 60 minutes."], amb=[('rain', dict(kind='awning', level=.016, seed=12)), ('fire', dict(level=.006, roar=.3, crackle=.7, pops=.1, seed=13))], vid=1),
-    'cocoa': dict(reward='hot chocolate', intro=['Cold out there. Stay a while.', 'Do your work. This cocoa will be waiting.', 'Ready in 60 minutes.'], amb=[('fire', dict(level=.012, roar=.45, seed=14))], vid=2),
+    'cart': dict(reward='burger', intro=['Evening, friend. Got work to do?', "Get it done. I'll fire up the grill.", "Your burger's ready in 60 minutes."], amb=[('rain', dict(kind='awning', level=.016, seed=12)), ('fire', dict(level=.006, roar=.3, crackle=.48, pops=.04, seed=13))], vid=1),
+    'cocoa': dict(reward='hot chocolate', intro=['Cold out there. Stay a while.', 'Do your work. This cocoa will be waiting.', 'Ready in 60 minutes.'], amb=[('fire', dict(level=.012, roar=.45, crackle=.69, pops=.09, seed=14))], vid=2),
     'ramen': dict(reward='bowl', intro=['Long day? Sit. Do your work.', 'Finish it, and this bowl is yours.', 'Ready in 60 minutes.'], amb=[('rain', dict(kind='street', level=.016, seed=15))], vid=3),
-    'pizza': dict(reward='pizza', intro=["It's nearly done, friend. Are you?", "Finish your work, and it's all yours.", 'Out of the oven in 60 minutes.'], amb=[('fire', dict(level=.015, roar=.85, crackle=.8, pops=.3, seed=16))], vid=4),
+    'pizza': dict(reward='pizza', intro=["It's nearly done, friend. Are you?", "Finish your work, and it's all yours.", 'Out of the oven in 60 minutes.'], amb=[('fire', dict(level=.015, roar=.85, crackle=.55, pops=.12, seed=16))], vid=4),
 }
 NSONGS = 24
 
@@ -154,7 +158,11 @@ class Hour:
     # -------------------------------------------------------------- audio
     def ambience(s, n):
         out = np.zeros((n, 2), np.float32)
-        for kind, kw in s.x['amb']: out += getattr(amb2, kind)(n, **kw)
+        for kind, kw in s.x['amb']:
+            x = getattr(amb2, kind)(n, **kw)
+            if kind == 'fire': x = amb2.far(x) * (FIRE_GAIN / AMB_GAIN)
+            if kind == 'rain': x = amb2.far(x, 3000, .5, .9) * (RAIN_GAIN / AMB_GAIN)
+            out += x
         return out
 
     def audio(s):
@@ -184,15 +192,15 @@ class Hour:
         subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-f', 'concat', '-safe', '0', '-i', f'work/{s.key}_list.txt', '-i', f'work/{s.key}.wav', '-c:v', 'copy', '-c:a', 'aac', '-b:a', '160k', '-shortest', '-movflags', '+faststart', out], check=True); return out
 
 
-def songs():
-    for i in range(NSONGS):
+def songs(which=None):
+    for i in (which or range(NSONGS)):
         f = f'audio_h/pool_{i}.npy'
         if not os.path.exists(f): np.save(f, ML.song(i).astype(np.float32)); print('song', i, flush=True)
 
 
 if __name__ == '__main__':
     os.makedirs('work', exist_ok=True); os.makedirs('out_full', exist_ok=True); cmd = sys.argv[1]
-    if cmd == 'songs': songs(); sys.exit()
+    if cmd == 'songs': songs([int(v) for v in sys.argv[2:]] or None); sys.exit()   # songs [numbers]: run two halves side by side on 2 cores
     h = Hour(sys.argv[2]); t0 = time.time()
     if cmd == 'info': print(h.name, 'TS', h.TS, 'TH', h.TH, 'TE', h.TE, 'DUR', h.DUR); [print(' ', x) for x in h.segs]
     elif cmd == 'check':
