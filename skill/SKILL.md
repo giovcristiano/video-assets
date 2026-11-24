@@ -248,7 +248,7 @@ Long sessions: `./make_session.sh <key>` (loop, audio hour by hour straight into
 
 Env switches: `EARND_MIN` (timer minutes for an hour video; anything but 60 writes `test-<key>.mp4`), `EARND_CRF` (default 26 for hours, 27 for the dinner), `EARND_TEST` (short dinner), `EARND_MUSIC=palette:base` (overrides a video's music, e.g. `EARND_MIN=1 EARND_MUSIC=guitar:0 ./make_hour.sh pizza`, for sending Gio the same minute in two palettes).
 
-**Changing only the sound:** `python3 hourly.py remux <key> <current mp4> <tag>` rebuilds the audio and copies the video stream of the current file untouched into `earnd-<title>-<tag>.mp4` (about 2 minutes per hour); for the dinner, `python3 courses3h.py remux <current mp4> <new mp4>` (about 10 minutes). **Changing only the picture:** re-render the segments and take the audio from the previous final with `-map 0:v -map 1:a -c copy`.
+**Changing only the sound:** `python3 hourly.py remux <key> <current mp4> <tag>` rebuilds the audio and copies the video stream of the current file untouched into `earnd-<title>-<tag>.mp4` (about 2 minutes per hour); for the dinner, `python3 courses3h.py remux <current mp4> <new mp4>` (about 10 minutes); for a long session, `python3 session.py remux <key>` (rewrites `out_full/earnd-<title>.mp4` in place; about 4 minutes per hour). **Changing only the picture:** re-render the segments and take the audio from the previous final with `-map 0:v -map 1:a -c copy`.
 
 ## 8. Before delivering
 
