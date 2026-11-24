@@ -15,6 +15,9 @@ Palettes
   musicbox  music box over warm pads, very slow               (course_long.dessert_song)
   guitar    one nylon guitar, fingerpicked, with a tune       (here)
   night     rhodes chords and vibes over a pad, no drums      (here)
+  kalimba   kalimba ostinato and tune over a soft pad and sine bass, no drums   (here)
+  harp      flowing harp arpeggios over a slow string pad and a low cello note (here)
+  lofi      rhodes 7th chords with a slow wobble, soft kick, rim and brushed hats, round bass (here)
   chip      the first five videos' soft pulse / bell tracks   (music_long.song, 24 songs, kept for rebuilding them only)
 """
 import numpy as np
@@ -32,7 +35,12 @@ LEDGER = {
     '4-ramen-in-the-alley': [('chip', 'pool order 3')],
     '5-pizza-from-the-oven': [('chip', 'pool order 4')],
     'three-course-dinner': [('felt', 0), ('trio', 0), ('musicbox', 0)],
-    # next free bases: felt 100, trio 100, musicbox 100, guitar 0, night 0   (step by 100 per video)
+    '7-apple-pie-on-the-windowsill': [('guitar', 0)],
+    '8-fish-and-chips-on-the-pier': [('night', 0)],
+    '9-the-night-train-3h': [('kalimba', 0), ('harp', 0), ('lofi', 0)],                                   # one per hour
+    '10-campfire-under-the-stars-5h': [('guitar', 100), ('kalimba', 100), ('harp', 100), ('felt', 100), ('musicbox', 100)],
+    '11-the-library-at-night-7h': [('felt', 200), ('night', 100), ('harp', 200), ('lofi', 100), ('musicbox', 200), ('trio', 100), ('felt', 300)],
+    # next free bases: felt 400, trio 200, musicbox 300, guitar 200, night 200, kalimba 200, harp 300, lofi 200   (step by 100 per video)
 }
 
 
@@ -83,12 +91,127 @@ def night_song(i):
     return CL.finish(M.reverb(out[:n], 3.0, .32) + M.reverb(padb[:n], 2.5, .25) * .9, n)
 
 
+def kalimba(freq, dur):
+    """Kalimba tine: a round fundamental, a quick metallic overtone, a soft thumb click. Every partial under 6 kHz."""
+    n = int(dur * SR); t = np.arange(n) / SR; x = np.sin(2 * np.pi * freq * t) * np.exp(-t / .95) + .1 * np.sin(2 * np.pi * 2 * freq * t) * np.exp(-t / .3)
+    if freq * 5.9 < 6000: x += .16 * np.sin(2 * np.pi * 5.9 * freq * t) * np.exp(-t / .06)
+    return x * M.env(n, .002, .25)
+
+
+def kalimba_song(i):
+    """Kalimba ostinato on the chord, a kalimba tune above it, a warm pad and a sine bass. No drums. 84-98 bpm."""
+    r = np.random.default_rng(6000 + i); key = int(r.choice([60, 62, 57, 64, 59, 55, 65, 61])); bpm = r.uniform(84, 98); beat = 60 / bpm; bars, pa, pb = CL.plan(r, True)
+    n = int(len(bars) * 4 * beat * SR) + SR * 3; out = np.zeros(n + SR * 5); padb = np.zeros(n + SR * 5)
+    OST = [[0, 2, 1, 3, 2, 1, 3, 2], [0, None, 2, 1, None, 3, 2, 1], [0, 1, 2, None, 3, 2, 1, None], [2, 0, None, 1, 3, None, 2, 1]]; ost = OST[i % 4]
+    rh = [[0, 1.5, 3], [.5, 2, 2.5], [0, 1, 2, 3], [1.5, 3], [0, 2.5], [1, 2, 3.5]]; tA = CL.tune(r, key + 12, pa, CL.phrase(r, rh, rest=.3), 4, 72, 88); tB = CL.tune(r, key + 12, pb, CL.phrase(r, rh, rest=.35), 4, 74, 90)
+    for k, (sec, d) in enumerate(bars):
+        t = k * 4 * beat; tones = CL.voice(CL.chord(key, d, True), 60, 72); pd = CL.voice(CL.chord(key, d), 52, 64); b = CL.low(CL.deg(key, d), 38)
+        if sec == 'end': [A(out, .2 * kalimba(f(x), 3), t + .04 * q) for q, x in enumerate(tones[:3])]; A(padb, .3 * M.pad([f(x) for x in pd], 5, 700), t); break
+        A(padb, .3 * M.pad([f(x) for x in pd], 4 * beat * 1.15, 700), t - .2)
+        nb = int(beat * 3.2 * SR); tt = np.arange(nb) / SR; bs = np.sin(2 * np.pi * f(b) * tt) * M.env(nb, .02, .5, d=1.4)
+        if sec != 'intro': A(out, .2 * bs, t); A(out, .14 * bs, t + 2.5 * beat)
+        for q, p in enumerate(ost):
+            if p is None or (sec in ('A', 'B') and r.random() < .15): continue
+            A(out, (.15 if sec in ('A', 'B') else .2) * r.uniform(.7, 1) * kalimba(f(tones[p % len(tones)]), 1.6), t + q * beat / 2 + r.uniform(-.008, .008))
+    t0 = 0.0; seen = 0
+    for sec in CL.FORM:
+        nbars = 4 if sec in ('intro', 'outro') else 8
+        if sec in ('A', 'B'):
+            seen += sec == 'A'
+            for bt, note, ln in (tA if sec == 'A' else tB):
+                if sec == 'A' and seen > 1 and r.random() < .12: continue
+                A(out, .3 * r.uniform(.8, 1) * kalimba(f(note), 2.0), t0 + bt * beat)
+        t0 += nbars * 4 * beat
+    return CL.finish(M.reverb(out[:n], 2.2, .26) + M.reverb(padb[:n], 2.6, .22), n)
+
+
+def harp(freq, dur, r):
+    """Concert harp: a plucked string built from its partials (each dies faster than the one below), slightly stretched like a real
+    string, with a short bright attack. Additive, so it is cheap; nothing above 5.5 kHz."""
+    n = int(dur * SR); t = np.arange(n) / SR; x = np.zeros(n)
+    for k in range(1, 9):
+        fk = freq * k * (1 + .0003 * k * k)
+        if fk > 5500: break
+        x += (1 / k ** 1.3) * np.sin(2 * np.pi * fk * t + r.uniform(0, .3)) * np.exp(-t * (.55 + .42 * k ** 1.1))
+    return x * M.env(n, .003, .3) * .8
+
+
+def cello(freq, dur):
+    n = int(dur * SR); t = np.arange(n) / SR; v = 1 + .004 * np.sin(2 * np.pi * 5 * t) * np.minimum(1, t / .8)
+    ph = 2 * np.pi * freq * np.cumsum(v) / SR; x = np.sin(ph) + .45 * np.sin(2 * ph) + .2 * np.sin(3 * ph) + .08 * np.sin(4 * ph); return M.lp(x, 1400, 2) * M.env(n, .5, .9)
+
+
+def harp_song(i):
+    """Harp arpeggios rising through each chord, a harp tune above, a slow string pad and a cello root. 58-70 bpm."""
+    r = np.random.default_rng(7000 + i); key = int(r.choice([62, 57, 64, 60, 55, 65, 59, 63])); waltz = i % 2 == 1; beats = 3 if waltz else 4; bpm = r.uniform(60, 70) if waltz else r.uniform(58, 66); beat = 60 / bpm
+    bars, pa, pb = CL.plan(r, True); n = int(len(bars) * beats * beat * SR) + SR * 4; out = np.zeros(n + SR * 6); padb = np.zeros(n + SR * 6); step = beat / 2; hz = lambda: r.uniform(-.007, .007)
+    rh = [[0, 2], [0, 1.5], [0, 1, 2], [1, 2], [0], [.5, 2]] if waltz else [[0, 2], [0, 1.5, 3], [0, 2, 3], [1, 3], [0], [.5, 2.5]]
+    tA = CL.tune(r, key + 12, pa, CL.phrase(r, rh, rest=.3), beats, 74, 91); tB = CL.tune(r, key + 12, pb, CL.phrase(r, rh, rest=.35), beats, 76, 93)
+    for k, (sec, d) in enumerate(bars):
+        t = k * beats * beat; ch = CL.chord(key, d, True); b = CL.low(CL.deg(key, d), 36); pd = CL.voice(CL.chord(key, d), 55, 67)
+        arp = sorted(CL.voice(ch, 48, 60)) + sorted(CL.voice(ch, 60, 72)); arp = arp[:beats * 2]
+        if sec == 'end': [A(out, .22 * harp(f(x), 5, r), t + .06 * q) for q, x in enumerate(arp[:6])]; A(padb, .25 * cello(f(b), 5), t); break
+        A(padb, .24 * M.pad([f(x) for x in pd], beats * beat * 1.2, 900), t - .3); A(padb, .16 * cello(f(b), beats * beat * 1.05), t)
+        for q, x in enumerate(arp if sec in ('intro', 'outro') or k % 2 == 0 else arp[::-1]):
+            A(out, (.13 if sec in ('A', 'B') else .17) * r.uniform(.75, 1) * harp(f(x), 2.6, r), t + q * step + hz())
+    t0 = 0.0; seen = 0
+    for sec in CL.FORM:
+        nbars = 4 if sec in ('intro', 'outro') else 8
+        if sec in ('A', 'B'):
+            seen += sec == 'A'
+            for bt, note, ln in (tA if sec == 'A' else tB):
+                if sec == 'A' and seen > 1 and r.random() < .12: continue
+                A(out, .3 * r.uniform(.8, 1) * harp(f(note), 3.0, r), t0 + bt * beat + hz())
+        t0 += nbars * beats * beat
+    return CL.finish(M.reverb(out[:n], 3.0, .3) + M.reverb(padb[:n], 2.8, .26) * .85, n)
+
+
+def rhodes_w(freq, dur, r):
+    """Rhodes with a slow tape wobble (a few cents), for the lo-fi palette."""
+    n = int(dur * SR); t = np.arange(n) / SR; v = 1 + .0016 * np.sin(2 * np.pi * .55 * t + r.uniform(0, 6.3)); ph = 2 * np.pi * freq * np.cumsum(v) / SR
+    x = (np.sin(ph) + .3 * np.sin(2 * ph) * np.exp(-t / .4) + .1 * np.sin(3.01 * ph) * np.exp(-t / .15)) * (1 + .12 * np.sin(2 * np.pi * 4.2 * t)); return x * M.env(n, .006, .3, d=1.8)
+
+
+def lofi_song(i):
+    """Lo-fi: wobbly rhodes 7ths, a round bass, a soft kick, a rim on 2 and 4, very soft swung hats. 68-80 bpm. Drums stay in the centre."""
+    r = np.random.default_rng(8000 + i); key = int(r.choice([58, 60, 63, 65, 56, 61, 62, 55])); bpm = r.uniform(68, 80); beat = 60 / bpm; swv = r.uniform(.6, .66); sw = lambda bb: (int(bb) + (swv if bb % 1 else 0)) * beat
+    bars, pa, pb = CL.plan(r, True); n = int(len(bars) * 4 * beat * SR) + SR * 3; out = np.zeros(n + SR * 5); dr = np.zeros(n + SR * 5)
+    hits = [[(0, 2.2), (2.5, 1.4)], [(0, 1.6), (1.5, 1.2), (3, .9)], [(.5, 1.8), (2.5, 1.6)]][i % 3]; leadk = i % 2
+    lead = (lambda fr, ln: .32 * CM.nylon(fr, ln, r)) if leadk == 0 else (lambda fr, ln: .18 * CL.vibes(fr, ln))
+    rh = [[1, 1.5, 2.5], [.5, 2, 3], [0, 1.5], [2, 3, 3.5], [.5, 2.5], [1, 2]]; tA = CL.tune(r, key, pa, CL.phrase(r, rh, rest=.35), 4, 64, 82); tB = CL.tune(r, key, pb, CL.phrase(r, rh, rest=.4), 4, 66, 84)
+    kk = M.lp(M.kick(1.0), 2500, 2)
+    for k, (sec, d) in enumerate(bars):
+        t = k * 4 * beat; tones = CL.voice(CL.chord(key, d, True), 52, 64); b = CL.low(CL.deg(key, d), 36)
+        if sec == 'end': [A(out, .15 * rhodes_w(f(x), 5, r), t + .02 * q) for q, x in enumerate(tones)]; A(out, .2 * CM.bass(f(b), 3), t); break
+        for hit, ln in hits:
+            for q, x in enumerate(tones): A(out, .14 * rhodes_w(f(x), ln * beat, r), t + sw(hit) + q * .008)
+        A(out, .22 * CM.bass(f(b), beat * 1.8), t); A(out, .16 * CM.bass(f(b + 7 if b + 7 < 48 else b), beat * 1.2), t + sw(2.5))
+        if sec != 'intro':
+            A(dr, .2 * kk, t); A(dr, .14 * kk, t + sw(2.5)) if r.random() < .7 else None
+            for bt in (1, 3):
+                m = int(.12 * SR); tt = np.arange(m) / SR; rim = (np.sin(2 * np.pi * 410 * tt) * np.exp(-tt / .02) + .5 * M.lp(M.hp(r.standard_normal(m), 1200, 2), 4500, 2) * np.exp(-tt / .035)); A(dr, .07 * rim, t + bt * beat)
+            for bt in (0, .5, 1, 1.5, 2, 2.5, 3, 3.5):
+                A(dr, .012 * (1.3 if bt % 1 == 0 else .8) * CM.brush(.06, r), t + sw(bt))
+    t0 = 0.0; seen = 0
+    for sec in CL.FORM:
+        nbars = 4 if sec in ('intro', 'outro') else 8
+        if sec in ('A', 'B'):
+            seen += sec == 'A'
+            for bt, note, ln in (tA if sec == 'A' else tB):
+                if sec == 'A' and seen > 1 and r.random() < .15: continue
+                A(out, r.uniform(.8, 1) * lead(f(note), ln * beat * 1.3), t0 + sw(bt))
+        t0 += nbars * 4 * beat
+    mix = M.reverb(M.lp(out[:n], 4200, 2), 1.6, .2) + M.reverb(M.lp(dr[:n], 6000, 2), .6, .08)
+    return CL.finish(mix, n)
+
+
 def chip_song(i):
     import music_long as ML
     return ML.song(i % 24).astype(np.float32) * .62
 
 
-PALETTES = {'felt': CL.starter_song, 'trio': CL.main_song, 'musicbox': CL.dessert_song, 'guitar': guitar_song, 'night': night_song, 'chip': chip_song}
+PALETTES = {'felt': CL.starter_song, 'trio': CL.main_song, 'musicbox': CL.dessert_song, 'guitar': guitar_song, 'night': night_song, 'chip': chip_song,
+            'kalimba': kalimba_song, 'harp': harp_song, 'lofi': lofi_song}
 
 
 def fill(mm, palette, a, b, base=0, gap=2.0, gain=1.0):

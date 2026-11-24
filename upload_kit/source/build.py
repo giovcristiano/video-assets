@@ -21,11 +21,18 @@ d['plan'] = [  # n, video, publish (Melbourne), why
  ["4", "Three-course dinner", "Tue 1 Dec, 8:00 am", "The 3 hour one. By now three shorter videos can sit next to it in suggestions."],
  ["5", "Pizza from the oven", "Thu 3 Dec, 8:00 am", "Fire only, no rain. Its card points back to the burger."],
  ["6", "The chef at his cart", "Sat 5 Dec, 8:00 am", "The only one where you see the chef cooking. Good one to end the first run on."],
+ ["7", "Apple pie on the windowsill", "Mon 7 Dec, 8:00 am", "First summer scene and first one with guitar. A change of season after a run of winter nights."],
+ ["8", "The night train (3 hours)", "Wed 9 Dec, 8:00 am", "Second long session, two weeks after the dinner. Tea breaks every hour."],
+ ["9", "Fish and chips on the pier", "Fri 11 Dec, 8:00 am", "A short one between two long ones. Soft rain and late-night keys."],
+ ["10", "Campfire under the stars (5 hours)", "Sun 13 Dec, 8:00 am", "Weekend upload for the longest sitters. Fire, no rain."],
+ ["11", "The library at night (7 hours)", "Tue 15 Dec, 8:00 am", "The longest one. Exam season in many countries, when a 7 hour session is most useful."],
 ]
 # where each finished file is (shown on the Upload step)
 GIT = "https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/"
 NOTE = {k: "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026 (v4 = the headphone mix)." for k in d['order']}
 NOTE['dinner'] = ("1.16 GB, too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos']['dinner']['file'] + " .")
+for k in ('pie', 'harbour'): NOTE[k] = "On GitHub (log in first): " + GIT + d['videos'][k]['file'] + " . Also sent in the chat on 24 Nov 2026."
+for k in ('train', 'campfire', 'library'): NOTE[k] = "Too big for the chat. Download the single file from GitHub (log in first): " + GIT + d['videos'][k]['file'] + " ."
 NOTE.update(json.load(open('upload_kit/file_notes.json')) if os.path.exists('upload_kit/file_notes.json') else {})
 for k in d['order']: d['videos'][k]['file_note'] = NOTE[k]
 assert len(d['channel_desc']) <= 1000 and len(d['keywords']) <= 500, (len(d['channel_desc']), len(d['keywords']))

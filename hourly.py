@@ -38,6 +38,7 @@ class Snow(S.Snow):
 
 class Puffs(S.Puffs):
     def draw(s, d, t):
+        t = t % P   # exact seam: at t = P the float sum t*speed can land a hair either side of a whole number
         x, y, height, n, spread, speed, size, a, col = s.p; speed = max(1, round(speed * P)) / P
         for i in range(n):
             ph = (t * speed + i / n) % 1; yy = y - ph * height; xx = x + math.sin(ph * 5 + i * 1.7 + TAU * t / P) * spread * (.3 + ph); r = 2 + size * ph; al = int(a * (1 - ph) * min(1, ph * 6))
@@ -84,6 +85,8 @@ EXTRA = {
     'pizza': dict(reward='pizza', intro=["It's nearly done, friend. Are you?", "Finish your work, and it's all yours.", 'Out of the oven in 60 minutes.'], amb=[('fire', dict(level=.015, roar=.85, crackle=.55, pops=.12, seed=16))], vid=4),
 }
 NSONGS = 24
+import scenes2   # scenes 7-11: adds their pictures and effects to simple.SCENES
+EXTRA.update(scenes2.EXTRA)
 
 
 class Hour:
@@ -91,7 +94,7 @@ class Hour:
         s.key = key; c = S.SCENES[key]; x = EXTRA[key]; s.x = x; s.name = c['title']; s.base = S.load(key); s.fx = c['fx'](); s.gl = c['glows'](); s.bust = S.BUST
         L1 = x['intro']; t1 = v7.schedule(L1, t0=4.4, seed=3, cps=14.5, gap=.75); o1 = t1[-1][-1] + 2.4; s.TS = float(math.ceil(o1 + .6)); s.TH = s.TS + MIN * 30; s.TE = s.TS + MIN * 60
         L2 = ['Halfway there, friend. Keep going.', "30 minutes, and it's yours."]; t2 = v7.schedule(L2, t0=s.TH + .8, seed=4, cps=14.5, gap=.75); o2 = t2[-1][-1] + 2.8
-        L3 = ["Time's up, friend. You earnd it.", f"Go on. This {x['reward']} is yours.", "Like and subscribe. I'll save you a seat."]; t3 = v7.schedule(L3, t0=s.TE + 2.4, seed=5, cps=14.5, gap=.8); o3 = t3[-1][-1] + 5.0
+        L3 = ["Time's up, friend. You earnd it.", x.get('end2', f"Go on. This {x['reward']} is yours."), "Like and subscribe. I'll save you a seat."]; t3 = v7.schedule(L3, t0=s.TE + 2.4, seed=5, cps=14.5, gap=.8); o3 = t3[-1][-1] + 5.0
         s.dlg = [(L1, t1, 3.4, o1), (L2, t2, s.TH - .4, o2), (L3, t3, s.TE + 1.4, o3)]; s.DUR = float(math.ceil(o3 + 2.0)); s.FO = s.DUR - 2.6
         s.B0 = P * math.ceil((s.TS + 1.5) / P); s.C0 = float(math.floor(s.TH - 1.5)); s.C1 = P * math.ceil((o2 + 1.0) / P); s.E0 = float(math.floor(s.TE - 2.0))
         s.segs = [('intro', 'py', 0.0, s.B0), ('body1', 'loop', s.B0, s.C0), ('half', 'py', s.C0, s.C1), ('body2', 'loop', s.C1, s.E0), ('end', 'py', s.E0, s.DUR)]

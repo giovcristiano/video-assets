@@ -54,11 +54,12 @@ def piano(f, dur):
 
 
 def saw(f, n, ph=0.0, top=4000.0):
-    """Band-limited sawtooth (a sum of sines up to `top` Hz): no aliasing grit, no DC."""
-    t = np.arange(n) / SR; s = np.zeros(n); k = 1
-    while k * f < min(top, SR * .45):
-        s += np.sin(2 * np.pi * k * (f * t + ph)) / k * (1 if k % 2 else -1); k += 1
-    return s * 2 / np.pi
+    """Band-limited sawtooth (sum of sines up to `top` Hz): no aliasing grit, no DC. One cycle is built as a table and read with a
+    phase counter, so the cost no longer grows with the number of harmonics (same sound as summing them directly)."""
+    K = max(1, int(min(top, SR * .45) // f)); L = 4096; c = np.arange(L) / L; tab = np.zeros(L + 1)
+    for k in range(1, K + 1): tab[:L] += np.sin(2 * np.pi * k * c) / k * (1 if k % 2 else -1)
+    tab[L] = tab[0]; p = ((f * np.arange(n) / SR + ph) % 1.0) * L; i0 = p.astype(np.int64); fr = p - i0
+    return (tab[i0] * (1 - fr) + tab[i0 + 1] * fr) * 2 / np.pi
 
 
 def pad(freqs, dur, bright=1200):
