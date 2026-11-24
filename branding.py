@@ -26,7 +26,7 @@ PROFILES = [   # name, scene or None, 200x200 native crop, glow colour
 
 BANNERS = [   # name, scene, tagline (keep under ~30 characters so it fits the safe strip)
     ('01_diner', 'burger', 'Finish your work. Then eat.'),
-    ('02_cart', 'cart', 'Get it done. Then eat.'),
+    ('02_dinner', 'c2', 'Three hours. Three courses.'),   # not the cart: that painting already has the chef in it
     ('03_cabin', 'cocoa', 'Finish your work. Then rest.'),
     ('04_ramen', 'ramen', 'Long day? Work. Then eat.'),
     ('05_pizza', 'pizza', 'Work first. Pizza after.'),

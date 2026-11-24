@@ -83,14 +83,33 @@ def profile():
 
 
 def banner(name, img, tagline, dark=.62):
-    """2560x1440. Everything that matters sits in the centre 1546x423 strip, the only part every device shows."""
+    """2560x1440. Everything that matters sits in the centre 1546x423 strip (y 508-931), the only part every device shows.
+    The chef stands straight in the scene like in the videos (no frame): native sprite x5, his lower jacket runs past the
+    strip's bottom edge, so phones and desktops cut him there the way the video frame does; on a TV (full 1440) his jacket
+    continues down and the lower part of the banner fades to dark."""
     BW, BH = 2560, 1440; base = S.load(img).resize((2560, 1440), NEAR).convert('RGB'); base = ImageEnhance.Brightness(base).enhance(dark).convert('RGBA')
     lay = Image.new('L', (BW, BH), 0); ImageDraw.Draw(lay).rectangle([420, 470, 2140, 970], fill=190); lay = lay.filter(ImageFilter.GaussianBlur(70)); base.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), 10)] * 2 + [Image.new('L', (BW, BH), 20), lay]))
-    b = S.BUST; k = 400 / b.height; b = b.resize((int(b.width * k), 400), NEAR); word = v7.tsprite('earnd', 300, WHITE, 'shadow'); tag = v7.tsprite(tagline, 84, AMBER, 'shadow')
-    tw = b.width + 50 + max(word.width, tag.width); x = (BW - tw) // 2; cy = BH // 2
-    fr = v3.panel(b.width + 36, 436); cut = b.crop((0, 0, b.width, 400)); fr.alpha_composite(Image.new('RGBA', (b.width, 400), (44, 52, 96, 255)), (18, 18)); fr.alpha_composite(cut, (18, 18)); base.alpha_composite(fr, (x - 18, cy - 218)); base.alpha_composite(word, (x + b.width + 50, cy - 215)); base.alpha_composite(tag, (x + b.width + 56, cy + 78))
-    assert tw <= 1546, tw
-    os.makedirs(OUT, exist_ok=True); im = base.convert('RGB'); im.save(f'{OUT}/banner_{name}.jpg', quality=90); im.resize((1280, 720), Image.LANCZOS).save(f'{OUT}/banner_s_{name}.jpg', quality=84); print('banner', name, os.path.getsize(f'{OUT}/banner_{name}.jpg') // 1024, 'KB')
+    nat = S.BUST.resize((S.BUST.width // 6, S.BUST.height // 6), NEAR); K = 5
+    top = 516; cy = BH // 2
+    ext = (BH - top) // K + 1 - nat.height          # native rows to add under the bust so the jacket reaches the bottom
+    body = Image.new('RGBA', (nat.width, nat.height + ext), (0, 0, 0, 0)); body.alpha_composite(nat, (0, 0))
+    last = nat.crop((0, nat.height - 1, nat.width, nat.height))
+    for r in range(ext): body.alpha_composite(last, (0, nat.height + r))
+    body = body.resize((body.width * K, body.height * K), NEAR)
+    word = v7.tsprite('earnd', 300, WHITE, 'shadow'); fs = 84
+    while True:
+        tag = v7.tsprite(tagline, fs, AMBER, 'shadow'); tw = body.width + 44 + max(word.width, tag.width)
+        if tw <= 1500: break
+        fs -= 2
+    x = (BW - tw) // 2
+    g = Image.new('L', (BW, BH), 0); ImageDraw.Draw(g).ellipse([x - 90, top - 40, x + body.width + 90, top + 520], fill=150); g = g.filter(ImageFilter.GaussianBlur(60))
+    base.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), c) for c in (255, 170, 90)] + [g]))
+    base.alpha_composite(body, (x, top))
+    f = Image.new('L', (1, BH), 0)                   # fade below the strip: only a TV ever shows it
+    for yy in range(BH): f.putpixel((0, yy), int(248 * min(1, max(0, (yy - 936) / 230)) ** 1.15))
+    base.alpha_composite(Image.merge('RGBA', [Image.new('L', (BW, BH), 6)] * 3 + [f.resize((BW, BH))]))
+    base.alpha_composite(word, (x + body.width + 44, cy - 215)); base.alpha_composite(tag, (x + body.width + 50, cy + 78))
+    os.makedirs(OUT, exist_ok=True); im = base.convert('RGB'); im.save(f'{OUT}/banner_{name}.jpg', quality=90); im.resize((1280, 720), Image.LANCZOS).save(f'{OUT}/banner_s_{name}.jpg', quality=84); print('banner', name, fs, os.path.getsize(f'{OUT}/banner_{name}.jpg') // 1024, 'KB')
 
 
 THUMBS = [

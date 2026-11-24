@@ -14,7 +14,7 @@ d['channel_desc'] = ("Finish your work. Then it's yours.\n\n"
 d['channel_desc_short'] = ("Finish your work. Then it's yours.\n\nStudy and deep work timers with a reward at the end, set by the chef. Pixel art, rain, original music, no talking.")
 d['keywords'] = "earnd, study timer, study with me, focus timer, pomodoro timer, 1 hour timer, deep work, study music, rain sounds for studying, pixel art, cosy ambience, work with me"
 import branding as BR
-d['banners'] = [[f"{n}.jpg", f"{scene.title()}: {tag}"] for n, scene, tag in BR.BANNERS]
+d["banners"] = [[f"{n}.jpg", f"{n.split('_', 1)[1].title()}: {tag}"] for n, scene, tag in BR.BANNERS]
 d['profiles'] = [[n, (scene or 'lamp glow').title()] for n, scene, box, glow in BR.PROFILES]
 d['plan'] = [  # n, video, publish (Melbourne), why
  ["1", "Burger by the window", "Wed 25 Nov, 8:00 am", "The whole idea in one picture: work, then the burger. Strongest thumbnail."],
