@@ -3,7 +3,9 @@ name: economics-of-x-videos
 description: Playbook for Gio's Economics of X YouTube channel (cinematic real-photo business explainers in the Tycoon Media look, Trevor's Australian voice; first film "The Economics of Owning a McDonald's"). Use for any new episode, extension, re-edit, voice change, thumbnail or upload kit for this channel.
 ---
 
-# Economics of X: how the films are made
+# NomicsTube (the "Economics of X" channel): how the films are made
+
+The channel is named **NomicsTube** (Gio's name, 24 Nov 2026). "Economics of X" was the working name: the skill, the git branches (`economics-of-x-kit`, `economics-of-x-masters`) and the engine folder keep it, everything a viewer sees says NomicsTube. Films keep the title format "The Economics of ...".
 
 One business per film, one question: where does the money actually go? The first film is "The Economics of Owning a McDonald's". Gio approved its look and voice with "perfect like that, change nothing". Everything below is that approved recipe. Do not restyle it; extend it.
 
@@ -13,7 +15,7 @@ One business per film, one question: where does the money actually go? The first
 - **Finished masters:** same repo, branch `economics-of-x-masters`, stored with Git LFS (`*.mp4`). This session type cannot create repos or GitHub releases; a branch with LFS is the way.
 - **Voice:** ElevenLabs "Trevor - English Australian", voice_id `wtwH9W069irH5kpBmdwx`, model `eleven_v4`, `generations_count: 1`. All McDonald's takes sit on flow `DAtHtsLVnHHS9s6UCTSY`.
 - **Look reference:** Gio's Tycoon Media playbook (three rules, section 2). This channel is that look applied to "the economics of X".
-- **State on 24 Nov 2026:** "The Economics of Owning a McDonald's" is delivered at 19:18 (34,768 frames, 993 MB) on the masters branch, with its upload kit in `upload-kit/` there, in `kit/upload-kit/` on the kit branch, and as the artifact "Economics of X Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x; republish it with `publish_files` when the kit changes; `.srt` files cannot be served there, the captions are inside the page). Gio has not yet reacted to the 19:18 cut, the six thumbnails or the channel art.
+- **State on 24 Nov 2026:** "The Economics of Owning a McDonald's" is delivered at 19:18 (34,768 frames, 993 MB) on the masters branch, with its upload kit in `upload-kit/` there, in `kit/upload-kit/` on the kit branch, and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x; republish it with `publish_files` when the kit changes; `.srt` files cannot be served there, the captions are inside the page). Gio has not yet reacted to the 19:18 cut, the six thumbnails or the channel art.
 
 ## 1. What Gio asked for, in his words (do not relitigate)
 
@@ -142,13 +144,13 @@ Per film, in the order YouTube Studio asks:
 - **File:** name, length, size, the GitHub link.
 - **Titles:** A, B, C with one line on why each is true to the film, plus two spares. No dashes in titles. Under 70 characters.
 - **Thumbnails:** six per film at 1920x1080, made in code (`engine/kit_art.py`): four on real photos with at most five words in Figtree 800 (cream plus one accent word or number), two on the film's own drawings. Words must not sit on the subject of the photo.
-- **Description:** two short paragraphs of hook; `CHAPTERS` (from the marks file); `SOURCES` in prose; `PHOTOS` line ("Photo credits upon request."); `ABOUT ECONOMICS OF X`; the AI line ("Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic."); `DISCLAIMER` (independent channel, not affiliated with or endorsed by the company, names and logos belong to their owners, figures are the latest published at the time of release, information and entertainment, not financial advice); three hashtags.
+- **Description:** two short paragraphs of hook; `CHAPTERS` (from the marks file); `SOURCES` in prose; `PHOTOS` line ("Photo credits upon request."); `ABOUT NOMICSTUBE`; the AI line ("Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic."); `DISCLAIMER` (independent channel, not affiliated with or endorsed by the company, names and logos belong to their owners, figures are the latest published at the time of release, information and entertainment, not financial advice); three hashtags.
 - **Tags:** comma separated, at most 500 characters.
 - **Pinned comment:** one yes-or-no question about the film plus "tell me which business I should break down next". **Replies under it:** first the full source list with links (including a short "our own arithmetic" list), then the full photo credits. Two replies, because one comment holds 10,000 characters.
 - **Captions:** `.srt` from the script and marks, two lines of at most 42 characters, numbers as digits. A sentence that cannot fit two lines is cut near its middle, after a comma when one is close, with the time shared by length. Check: no line over 42, no overlap, no cue under half a second.
 - **Studio settings:** not made for kids; no age restriction; no paid promotion; altered content: no (Gio's rule for every channel: that box is for making real people or real events appear to do something they did not; an AI narrator reading an original script is new content, not altered content); category Education; language English; caption certification "never aired on television in the U.S."; comments on with review hold; standard licence; allow remixing.
 - **End screen:** on the closing photo (the last 10 seconds: one "Best for viewer" video and Subscribe, kept clear of the sign and the title).
-- **Channel page:** name, description, keywords, banner 2560x1440 (text inside the centre 1546x423), profile picture 800x800, watermark 300x300, all drawn in code. The channel mark is an ink X on a block of marker yellow `#FFD23F`.
+- **Channel page:** name, description, keywords, banner 2560x1440 (text inside the centre 1546x423), profile picture 800x800, watermark 300x300, all drawn in code. The channel mark is an ink N on a rounded block of marker yellow `#FFD23F`; the banner is that mark beside "NomicsTube" in plain cream type (never the second word inside a coloured block). Files are named `NomicsTube_...`.
 
 ## 13. Traps already hit
 

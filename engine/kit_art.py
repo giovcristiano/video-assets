@@ -79,7 +79,7 @@ def thumbs():
         'M06': draw_thumb('fries'),
     }
     for k, s in T.items():
-        save(s, f'{OUT}/thumbs/EconomicsOfX_McDonalds_{k}.jpg', 93)
+        save(s, f'{OUT}/thumbs/NomicsTube_McDonalds_{k}.jpg', 93)
     return T
 
 
@@ -88,34 +88,34 @@ def stage_any(c, w, h):
     c.drawRect(skia.Rect.MakeWH(w, h), rad(w / 2, h * 0.4, max(w, h) * 0.6, [(0, '#3A2F22', 0.6), (0.6, '#241D16', 0.2), (1, '#000000', 0.0)]))
 
 
-def xmark(c, cx, cy, s, a=1.0):
-    """the channel mark: an X sitting on a stroke of marker"""
+def xmark(c, cx, cy, s, a=1.0, ch='N'):
+    """the channel mark: the N of NomicsTube in ink, sitting on a block of marker yellow"""
     r = skia.Rect.MakeXYWH(cx - s * 0.5, cy - s * 0.5, s, s)
     c.drawRoundRect(r, s * 0.12, s * 0.12, P(MARK, a))
-    text(c, 'X', cx, cy + cap_h(F8, s * 0.78) / 2, F8, s * 0.78, INK, 'c', a)
+    text(c, ch, cx, cy + cap_h(F8, s * 0.78) / 2, F8, s * 0.78, INK, 'c', a)
 
 
 def branding():
-    # profile picture 800
+    # profile picture 800: the mark alone, large enough to read at 32 px
     s = skia.Surface(800, 800); c = s.getCanvas(); stage_any(c, 800, 800)
-    text(c, 'economics of', 400, 250, 'figtree-600', 74, CREAM, 'c')
-    xmark(c, 400, 480, 330)
-    save(s, f'{OUT}/art/EconomicsOfX_profile_picture_800.png')
+    xmark(c, 400, 400, 440)
+    save(s, f'{OUT}/art/NomicsTube_profile_picture_800.png')
     # watermark 300 (transparent)
     s = skia.Surface(300, 300); c = s.getCanvas(); c.clear(skia.ColorTRANSPARENT)
     xmark(c, 150, 150, 250)
-    save(s, f'{OUT}/art/EconomicsOfX_watermark_300.png')
-    # banner 2560 x 1440, safe area 1546 x 423 in the centre
+    save(s, f'{OUT}/art/NomicsTube_watermark_300.png')
+    # banner 2560 x 1440, safe area 1546 x 423 in the centre: the mark, then the name in plain type
     s = skia.Surface(2560, 1440); c = s.getCanvas(); stage_any(c, 2560, 1440)
-    size = 150
-    label = 'The economics of '
-    wl = tw(label, F7, size)
-    tot = wl + size * 1.05
-    x = 1280 - tot / 2
-    text(c, label, x, 700 + cap_h(F7, size) / 2, F7, size, CREAM, 'l')
-    xmark(c, x + wl + size * 0.52, 700, size * 1.05)
-    text(c, 'Real businesses. Real numbers. Where the money actually goes.', 1280, 850, 'figtree-400', 48, CREAM, 'c', 0.75)
-    save(s, f'{OUT}/art/EconomicsOfX_banner_2560x1440.jpg', 93)
+    size = 170
+    name = 'NomicsTube'
+    wn = tw(name, F8, size)
+    blk = size * 1.0
+    gap = size * 0.30
+    x = 1280 - (blk + gap + wn) / 2
+    xmark(c, x + blk / 2, 690, blk)
+    text(c, name, x + blk + gap, 690 + cap_h(F8, size) / 2, F8, size, CREAM, 'l')
+    text(c, 'The economics of the businesses you already know.', 1280, 850, 'figtree-400', 50, CREAM, 'c', 0.75)
+    save(s, f'{OUT}/art/NomicsTube_banner_2560x1440.jpg', 93)
 
 
 if __name__ == '__main__':
@@ -123,8 +123,8 @@ if __name__ == '__main__':
     from PIL import Image
     S = Image.new('RGB', (1920, 1080 + 360), (25, 25, 25))
     for i, k in enumerate(T):
-        im = Image.open(f'{OUT}/thumbs/EconomicsOfX_McDonalds_{k}.jpg').resize((640, 360)); S.paste(im, ((i % 3) * 640, (i // 3) * 360))
-    b = Image.open(f'{OUT}/art/EconomicsOfX_banner_2560x1440.jpg').resize((640, 360)); S.paste(b, (0, 720))
-    p = Image.open(f'{OUT}/art/EconomicsOfX_profile_picture_800.png').convert('RGB').resize((360, 360)); S.paste(p, (660, 720))
-    w = Image.open(f'{OUT}/art/EconomicsOfX_watermark_300.png').convert('RGBA'); bg = Image.new('RGBA', (300, 300), (90, 90, 90, 255)); bg.alpha_composite(w); S.paste(bg.convert('RGB'), (1060, 740))
+        im = Image.open(f'{OUT}/thumbs/NomicsTube_McDonalds_{k}.jpg').resize((640, 360)); S.paste(im, ((i % 3) * 640, (i // 3) * 360))
+    b = Image.open(f'{OUT}/art/NomicsTube_banner_2560x1440.jpg').resize((640, 360)); S.paste(b, (0, 720))
+    p = Image.open(f'{OUT}/art/NomicsTube_profile_picture_800.png').convert('RGB').resize((360, 360)); S.paste(p, (660, 720))
+    w = Image.open(f'{OUT}/art/NomicsTube_watermark_300.png').convert('RGBA'); bg = Image.new('RGBA', (300, 300), (90, 90, 90, 255)); bg.alpha_composite(w); S.paste(bg.convert('RGB'), (1060, 740))
     S.save(f'{ROOT}/frames/kit_sheet.jpg', quality=82)

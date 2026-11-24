@@ -1,6 +1,8 @@
-# Economics of X: channel kit
+# NomicsTube: channel kit
 
-Everything needed to make another film for the Economics of X channel, or to extend "The Economics of Owning a McDonald's".
+The channel is named NomicsTube. "Economics of X" was its working name and survives in the branch names and the skill name.
+
+Everything needed to make another film for the NomicsTube channel, or to extend "The Economics of Owning a McDonald's".
 
 Start with `skill/SKILL.md` (the playbook) and `NOTES.md` (the state of the current film).
 

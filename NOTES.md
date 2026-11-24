@@ -1,5 +1,7 @@
 # State of "The Economics of Owning a McDonald's" (24 Nov 2026)
 
+Channel name: **NomicsTube** (set by Gio on 24 Nov 2026; before that the working name was "Economics of X").
+
 ## Delivered
 - 10:40 cut (640 s), approved by Gio as "good", then: "make it like 20 minutes like go in depth on everything, otherwise it's good".
 - 19:18 cut (34,768 frames, 1158.93 s, 1080p30): the 10:40 film with nine new chapters placed before the verdict. Master on branch `economics-of-x-masters` (`The-Economics-of-Owning-a-McDonalds_1080p.mp4`; the 10:40 file is in that branch's history). Sha256 and size are in that branch's README and on the kit page.
@@ -28,4 +30,5 @@ In `photos/` but unused: n_mazusasign, n_msantafe (Santa Fe, NEW MEXICO), n_wint
 
 ## Still open
 - Nobody has listened to the mix: timing of every line comes from pause matching, levels from measurement.
-- Gio has not yet seen thumbnails M01 to M06 or the channel art.
+- Gio has not yet reacted to thumbnails M01 to M06 or to the NomicsTube channel art (ink N on marker yellow, drawn after he gave the name).
+- Altered content in Studio: No (his rule).

@@ -1,7 +1,8 @@
-"""Words for the upload kit of "The Economics of Owning a McDonald's" (20-minute cut) and for the channel page.
+"""NomicsTube (working name: Economics of X; the git branches and the skill keep that name).
+Words for the upload kit of "The Economics of Owning a McDonald's" (20-minute cut) and for the channel page.
 Edit here, then run engine/kit4.py."""
 
-CHANNEL = 'Economics of X'
+CHANNEL = 'NomicsTube'
 GIT_MASTER = 'https://github.com/giovcristiano/video-assets/tree/economics-of-x-masters'
 GIT_KIT = 'https://github.com/giovcristiano/video-assets/tree/economics-of-x-kit'
 MASTER_NAME = 'The-Economics-of-Owning-a-McDonalds_1080p.mp4'
@@ -55,14 +56,14 @@ SOURCES_PROSE = """McDonald's Corporation annual report (Form 10-K) for 2025, an
 ABOUT = """One business per film. Where the money comes from, where it goes, and who keeps it.
 Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic."""
 
-DISCLAIMER = """DISCLAIMER: Economics of X is an independent channel. It is not affiliated with, sponsored or endorsed by McDonald's Corporation, Chick-fil-A or any other company named. Names and logos belong to their owners. The loan example and the 20-year totals are simple illustrations at today's averages, not forecasts. This video is for information and entertainment, not financial advice."""
+DISCLAIMER = """DISCLAIMER: NomicsTube is an independent channel. It is not affiliated with, sponsored or endorsed by McDonald's Corporation, Chick-fil-A or any other company named. Names and logos belong to their owners. The loan example and the 20-year totals are simple illustrations at today's averages, not forecasts. This video is for information and entertainment, not financial advice."""
 
 CTA = "Subscribe for the next one, and tell me in the comments which business I should break down next."
 HASHTAGS = '#mcdonalds #franchise #economics'
 
 TAGS = ["mcdonalds franchise", "owning a mcdonalds", "mcdonalds franchise cost", "mcdonalds franchise profit", "how much do mcdonalds owners make",
         "mcdonalds business model", "mcdonalds real estate", "mcdonalds rent", "mcdonalds royalties", "franchise economics", "ray kroc", "harry sonneborn",
-        "chick-fil-a franchise", "franchise disclosure document", "fast food business", "business explained", "economics explained", "economics of x"]
+        "chick-fil-a franchise", "franchise disclosure document", "fast food business", "business explained", "economics explained", "nomicstube"]
 
 PINNED = """After seeing the numbers, would you still buy a McDonald's franchise? Yes or no, and why?
 
@@ -166,36 +167,36 @@ END_SCREEN = "The last shot (the sign at dusk, with the film's title under it) h
 CARDS = "None for the first film. When a second film is out, add one card to it near 15:40 (the Wall Street chapter)."
 
 CHANNEL_PAGE = dict(
-    name='Economics of X',
-    handle='@EconomicsOfX (or the nearest free handle, such as @TheEconomicsOfX)',
+    name='NomicsTube',
+    handle='@NomicsTube (or the nearest free handle, such as @NomicsTubeTV)',
     descA="""Every business has a number that explains it.
 
 A McDonald's sells about $4 million a year, and the owner keeps around 11 cents of each dollar. That one number tells you who is really making the money.
 
-That is what this channel does. One business per film. I follow the money from the customer's hand to whoever ends up keeping it: the costs, the fees, the rent, the loan, and what is left.
+That is what NomicsTube does. One business per film. I follow the money from the customer's hand to whoever ends up keeping it: the costs, the fees, the rent, the loan, and what is left.
 
 No guesswork. The figures come from annual reports, franchise documents and named reporting, and they are on screen with their source. If a number is my own arithmetic, I say so.
 
 Subscribe, and tell me in the comments which business you want opened up next.""",
     descB="""One business per film. Where the money comes from, where it goes, and who keeps it.
 
-Economics of X follows a single dollar through a business you already know: the costs, the fees, the rent, and what is left for the owner. Every figure comes from filings, franchise documents or named reporting, shown on screen.
+NomicsTube follows a single dollar through a business you already know: the costs, the fees, the rent, and what is left for the owner. Every figure comes from filings, franchise documents or named reporting, shown on screen.
 
 New films as they are finished. Subscribe, and tell us which business to break down next.""",
     keywords='economics explained, business explained, franchise economics, how businesses make money, business model, unit economics, McDonald\'s franchise, company breakdown, "economics of"',
     defaults="""Photo credits upon request.
 
-ABOUT ECONOMICS OF X
+ABOUT NOMICSTUBE
 One business per film. Where the money comes from, where it goes, and who keeps it.
 Narrated with an AI voice. Researched, written and produced with Claude, an AI model made by Anthropic.
 
-DISCLAIMER: Economics of X is an independent channel, not affiliated with, sponsored or endorsed by any company named. Names and logos belong to their owners. This video is for information and entertainment, not financial advice.
+DISCLAIMER: NomicsTube is an independent channel, not affiliated with, sponsored or endorsed by any company named. Names and logos belong to their owners. This video is for information and entertainment, not financial advice.
 
 Subscribe for the next one, and tell me in the comments which business I should break down next.""",
     setup=[
-        ("Profile picture", "EconomicsOfX_profile_picture_800.png (the ink X on marker yellow)"),
-        ("Banner", "EconomicsOfX_banner_2560x1440.jpg. The words sit inside the safe area for phones."),
-        ("Video watermark", "EconomicsOfX_watermark_300.png. Display time: entire video."),
+        ("Profile picture", "NomicsTube_profile_picture_800.png (the ink N on marker yellow)"),
+        ("Banner", "NomicsTube_banner_2560x1440.jpg. The words sit inside the safe area for phones."),
+        ("Video watermark", "NomicsTube_watermark_300.png. Display time: entire video."),
         ("Channel description", "Version A (first person) or version B (shorter), below."),
         ("Channel keywords", "Below. Paste as one line."),
         ("Upload defaults", "Category: Education. Language: English. Comments: hold potentially inappropriate. Description: the default block below."),

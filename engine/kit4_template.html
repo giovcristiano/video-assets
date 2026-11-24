@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Economics of X Upload Kit</title>
+<title>NomicsTube Upload Kit</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;800&display=swap">
@@ -111,7 +111,7 @@ p { margin: 0 0 10px; max-width: 68ch; }
 </head>
 <body>
 <div class="top"><div class="wrap">
-  <div class="brand"><div class="x" aria-hidden="true">X</div><b>Economics of X</b><span id="built"></span></div>
+  <div class="brand"><div class="x" aria-hidden="true">N</div><b>NomicsTube</b><span id="built"></span></div>
   <div class="tabs" role="tablist" id="tabs"></div>
 </div></div>
 <main class="wrap" id="main"></main>
@@ -187,7 +187,7 @@ function film() {
   s.appendChild(step(++n, 'Audience and the other settings', 'Details › Audience, then Show more', (b) => { b.appendChild(kv(KIT.settings)); }));
   s.appendChild(step(++n, 'Tags', 'Details › Show more › Tags (500 characters at most)', (b) => { b.appendChild(field('Tags', KIT.tags, 500, true)); }));
   s.appendChild(step(++n, 'Captions', 'Subtitles › Add language › English › Add › Upload file › With timing', (b) => {
-    b.appendChild(p(`Upload <b>captions/EconomicsOfX_McDonalds_EN.srt</b> from the kit folder: ${KIT.srt_cues} cues, two lines at most, 42 characters a line. The same text is here if you would rather paste it into a new .srt file.`));
+    b.appendChild(p(`Upload <b>captions/NomicsTube_McDonalds_EN.srt</b> from the kit folder: ${KIT.srt_cues} cues, two lines at most, 42 characters a line. The same text is here if you would rather paste it into a new .srt file.`));
     b.appendChild(field('Captions (.srt)', KIT.srt));
   }));
   s.appendChild(step(++n, 'End screen and cards', 'Video elements › Add an end screen · Add cards', (b) => { b.appendChild(kv([['End screen', KIT.end_screen], ['Cards', KIT.cards]])); }));
@@ -220,7 +220,7 @@ function channel() {
   m.appendChild($('<p class="lede">Set once, in Studio › Customisation and Settings › Upload defaults.</p>'));
   m.appendChild(kv([['Name', c.name], ['Handle', c.handle]].concat(c.setup)));
   m.appendChild($('<h2>Artwork</h2>'));
-  m.appendChild($(`<div class="art"><div class="sq"><img src="img/EconomicsOfX_profile_picture_800.png" alt="Profile picture: an ink X on marker yellow"><img src="img/EconomicsOfX_watermark_300.png" alt="Video watermark"></div><img src="img/EconomicsOfX_banner_2560x1440.jpg" alt="Channel banner"></div>`));
+  m.appendChild($(`<div class="art"><div class="sq"><img src="img/NomicsTube_profile_picture_800.png" alt="Profile picture: an ink N on marker yellow"><img src="img/NomicsTube_watermark_300.png" alt="Video watermark"></div><img src="img/NomicsTube_banner_2560x1440.jpg" alt="Channel banner"></div>`));
   m.appendChild($('<h2>Words</h2>'));
   m.appendChild(field('Channel description, version A', c.descA, 1000));
   m.appendChild(field('Channel description, version B', c.descB, 1000));

@@ -110,7 +110,7 @@ def chapters():
 def description():
     ch = '\n'.join(f'{a} {b}' for a, b in chapters())
     return (f"{K.HOOK}\n\nCHAPTERS\n{ch}\n\nSOURCES\n{K.SOURCES_PROSE}\n\nMUSIC\nOriginal music made for this film.\n\nPHOTOS\nPhoto credits upon request.\n\n"
-            f"ABOUT ECONOMICS OF X\n{K.ABOUT}\n\n{K.DISCLAIMER}\n\n{K.CTA}\n\n{K.HASHTAGS}\n")
+            f"ABOUT {K.CHANNEL.upper()}\n{K.ABOUT}\n\n{K.DISCLAIMER}\n\n{K.CTA}\n\n{K.HASHTAGS}\n")
 
 
 def credits():
@@ -135,7 +135,7 @@ def build():
     for d in ('captions', 'text', 'img'):
         os.makedirs(f'{OUT}/{d}', exist_ok=True)
     srt, n_cues, worst = captions()
-    open(f'{OUT}/captions/EconomicsOfX_McDonalds_EN.srt', 'w').write(srt)
+    open(f'{OUT}/captions/NomicsTube_McDonalds_EN.srt', 'w').write(srt)
     desc = description()
     tags = ', '.join(K.TAGS)
     cred, n_cred = credits()
@@ -157,7 +157,7 @@ def build():
     kit = dict(channel=K.CHANNEL, built='24 November 2026', git_master=K.GIT_MASTER, git_kit=K.GIT_KIT, master_name=K.MASTER_NAME, film=facts,
                titles=[list(t) for t in K.TITLES], spares=K.SPARES, description=desc, tags=tags, chapters=chapters(),
                pinned=K.PINNED, sources=K.SOURCES_FULL, credits=cred, n_credits=n_cred, srt=srt, srt_cues=n_cues,
-               settings=K.SETTINGS, thumbs=[dict(id=a, file=f'img/EconomicsOfX_McDonalds_{a}.jpg', words=w, why=y) for a, w, y in K.THUMBS], thumb_note=K.THUMB_NOTE,
+               settings=K.SETTINGS, thumbs=[dict(id=a, file=f'img/NomicsTube_McDonalds_{a}.jpg', words=w, why=y) for a, w, y in K.THUMBS], thumb_note=K.THUMB_NOTE,
                end_screen=K.END_SCREEN, cards=K.CARDS, page=K.CHANNEL_PAGE)
     page = open(f'{ROOT}/engine/kit4_template.html').read().replace('/*KIT*/', json.dumps(kit, ensure_ascii=False).replace('</', '<\\/'))
     open(f'{OUT}/index.html', 'w').write(page)
