@@ -2,6 +2,14 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Cosmic Flat with real photos: first minute of Video 1 (26 Nov 2026)
+
+The Cosmic Flat look (chibi astronaut, galaxy sky), unchanged, with the seven real photos worked in as taped or pinned prints: the dream beach house at the end of the daydream trail and again above the relaxed version, real fridge magnets pinned on the fridge, St Basil's with a RUSSIA tag, a real Foucault pendulum under PENDULUMS, a real surfer beside the surfing astronaut, a real railway switch inside THE MOVES card, and real amethyst under the ban sign. 0:00 to 1:11, same narration and music. 2560x1440, 30 fps, CRF 10, 411 MB.
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/How_You_Can_Bend_Reality_First1Min_CosmicFlat_RealPhotos_MASTER_1440p.mp4) · [sha256](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/How_You_Can_Bend_Reality_First1Min_CosmicFlat_RealPhotos_MASTER_1440p.sha256)
+- [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/How_You_Can_Bend_Reality_First1Min_CosmicFlat_RealPhotos_1080p.mp4) (23 MB)
+- [Source photos and credits](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/source-photos/CREDITS.md)
+
 ## Neon 2 with real photos: first minute of Video 1 (26 Nov 2026)
 
 The approved Neon 2 look, unchanged, with seven real photos worked into the drawing (the Bookatory idea): the dream life inside the thought bubble, real fridge magnets on the drawn fridge, St Basil's for "a Russian author", a real Foucault pendulum, a real surfer for "Transurfing", a real railway switch for "a different track", and real amethyst crossed out for "no crystals". Photos sit in neon frames, develop in with a soft flash, and drift slowly; they are drawn after the bloom pass so they stay sharp and true to colour. 0:00 to 1:11 (cold open plus title card), same narration and music. 2560x1440, 30 fps, CRF 10, -14.4 LUFS, 133 MB.
