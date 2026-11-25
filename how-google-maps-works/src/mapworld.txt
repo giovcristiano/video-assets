@@ -1,0 +1,318 @@
+
+Google Maps 101: how we map the world
+ Skip to main content
+Google Maps 101: how we map the world
+ Innovation & AI
+ Products & platforms
+ Company news
+Feed
+Newsletter
+ Back
+Innovation & AI
+ See all in Innovation & AI
+ Models & Research
+ Google DeepMind
+ Google Research
+ Google Labs
+ Gemini models
+ Quantum computing
+ See all
+ Products
+ Developer tools
+ Gemini app
+ Gemini Notebook
+ See all
+ Infrastructure & cloud
+ Global network
+ Google Cloud
+ See all
+ Technology
+ Safety & Security
+ Health
+ See all
+Learn more:
+ Google DeepMind blog
+ Google Research blog
+ Google Developers blog
+ Google Cloud blog
+ Back
+Products & platforms
+ See all in Products & platforms
+ Products
+ Search
+ Maps
+ Chrome
+ Google Health
+ Google Workspace
+ Learning & Education
+ Shopping
+ See all
+ Platforms
+ Android
+ Google Play
+ Wear OS
+ See all
+ Devices
+ Pixel
+ Google Nest
+ Fitbit
+ Chromebook
+ Googlebook
+ See all
+Learn more:
+ Google Ads & Commerce blog
+ Waze blog
+ Back
+Company news
+ See all in Company news
+ Outreach & initiatives
+ Creating opportunity
+ Safety & security
+ Google.org
+ Public policy
+ Sustainability
+ Health
+ See all
+ Leadership
+ Sundar Pichai, CEO
+ More authors
+ See all
+ Inside Google
+ Around the globe
+ Life at Google
+ See all
+Learn more:
+ Google Security blog
+ Innovation & AI
+Innovation & AI
+ See all in Innovation & AI
+Models & Research
+ Google DeepMind 
+ Google Research 
+ Google Labs 
+ Gemini models 
+ Quantum computing 
+See all 
+Products
+ Developer tools 
+ Gemini app 
+ Gemini Notebook 
+See all 
+Infrastructure & cloud
+ Global network 
+ Google Cloud 
+See all 
+Technology
+ Safety & Security 
+ Health 
+See all 
+ Learn more:
+Google DeepMind blog
+Google Research blog
+Google Developers blog
+Google Cloud blog
+ Products & platforms
+Products & platforms
+ See all in Products & platforms
+Products
+ Search 
+ Maps 
+ Chrome 
+ Google Health 
+ Google Workspace 
+ Learning & Education 
+ Shopping 
+See all 
+Platforms
+ Android 
+ Google Play 
+ Wear OS 
+See all 
+Devices
+ Pixel 
+ Google Nest 
+ Fitbit 
+ Chromebook 
+ Googlebook 
+See all 
+ Learn more:
+Google Ads & Commerce blog
+Waze blog
+ Company news
+Company news
+ See all in Company news
+Outreach & initiatives
+ Creating opportunity 
+ Safety & security 
+ Google.org 
+ Public policy 
+ Sustainability 
+ Health 
+See all 
+Leadership
+ Sundar Pichai, CEO 
+ More authors 
+See all 
+Inside Google
+ Around the globe 
+ Life at Google 
+See all 
+ Learn more:
+Google Security blog
+ Feed
+Google Maps 101: how we map the world
+Share
+x.com
+Facebook
+LinkedIn
+Mail
+Copy link
+ []
+Preferences
+ Global (English)
+ Africa (English)
+ Australia (English)
+ Brasil (Português)
+ Canada (English)
+ Canada (Français)
+ Česko (Čeština)
+ Deutschland (Deutsch)
+ España (Español)
+ France (Français)
+ Greece (Ελληνικά)
+ India (English)
+ Indonesia (Bahasa Indonesia)
+ Ireland (English)
+ Italia (Italiano)
+ 日本 (日本語)
+ 대한민국 (한국어)
+ Latinoamérica (Español)
+ Malaysia (English)
+ الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+ MENA (English)
+ Nederlands (Nederland)
+ New Zealand (English)
+ Polska (Polski)
+ Portugal (Português)
+ România (Română)
+ Sverige (Svenska)
+ ประเทศไทย (ไทย)
+ Türkiye (Türkçe)
+ 台灣 (中文)
+Links
+Images
+RSS feed
+x.com
+Facebook
+LinkedIn
+Mail
+Copy link
+Newsletter
+Breadcrumb
+ Home
+ Products & Platforms
+ Products
+ Maps
+Google Maps 101: how we map the world
+Jul 22, 2019
+|
+x.com
+Facebook
+LinkedIn
+Mail
+Copy link
+Andrew Lookingbill
+Director of Engineering, Google Maps
+Ethan Russell
+Director of Product, Google Maps
+ Share
+x.com
+Facebook
+LinkedIn
+Mail
+Copy link
+The world is a beautiful, messy, constantly changing place—roads are added, buildings are built, and new businesses are opened all the time. Our role on the Google Maps team is to accurately model and reflect this ever-evolving world, and we’re often asked how we make a map that does that. The answer is, it takes a number of different steps, and the right mix of people, techniques and technology.
+In a series of posts over the coming months, we’ll give you a closer look at how we build our map—diving deep into each of the elements we use to help more than one billion people navigate, explore and get things done. Today, we’ll start with an overview of the basics.
+It all starts with imagery 
+Street View and satellite imagery have long been an important part of how we’re able to identify where places are in the world—it shows us where roadways, buildings, addresses and businesses are located in a region, in addition to other important details—such as the town’s speed limits or business names. In 2007, Street View launched to help people virtually explore the entire world, from the depths of Antarctica to the top of Mount Kilimanjaro. In the 12 years since then, our Street View car and trekker operations have collected more than 170 billion images from 87 countries. Thanks to our 
+newest trekker
+ that is equipped with higher-resolution sensors and increased aperture, we’ve significantly improved the quality of imagery we capture. 
+A Street View trekker
+Then you add data
+Authoritative data brings the map to life. Our data comes from more than 1,000 third-party sources from all over the world. Some, like the United States Geological Survey (USGS) and the National Institute of Statistics and Geography (INEGI) in Mexico, provide information about an entire country. Others are specific to smaller regions, like data from a local municipality, an NGO or a housing developer. Our teams carefully vet every authoritative data source to ensure that we have the most accurate and up-to-date data available. And recently, we introduced 
+a new tool to make it easier for local governments to upload data 
+about new roads and addresses in their area, right to Google Maps. 
+Road outlines from one of our data partners, the National Institute of Statistics and Geography.
+A human touch 
+Data and imagery are key components of mapmaking, but they’re static and can’t always keep up with the pace of how quickly the world changes. This brings us to the third piece: the people that help us tie everything together. We have a data operations team staffed all over the world that plays a role in just about every aspect of mapmaking, from gathering Street View images and vetting authoritative data sources to correcting the map for inaccuracies and training machine learning models (more on that in a second). 
+We also have our community of 
+Local Guides
+ and Google Maps users, whom we empower to correct the map via the Send Feedback button in 
+Google Maps
+. Our team reviews the information and publishes it if we have a high degree of confidence that it matches the roads, businesses and addresses in the real world.
+Our data operations team at work
+Speeding things up with machine learning 
+Imagery, authoritative data and human input have gotten us to where we are, but we want to make our maps more useful to more people even faster. To increase the speed of our mapping, we turn to machine learning. Machine learning allows our team to automate our mapping processes, while maintaining high levels of accuracy. 
+Let’s look at how we map building outlines as an example. Previously, an algorithm that tried to guess whether part of an image was a building or not resulted in what we dubbed “fuzzy buildings”—amorphous blobs that didn’t look like real buildings when you draw them on a map. And this was an issue—buildings are more than just buildings—they’re landmarks and a key part of how someone knows where they are when looking at a map. To fix this, we worked with our data operations team to trace common building outlines manually, and then used this information to teach our machine learning algorithms which images correspond with building edges and shapes. This technique proved effective, enabling us to map as many buildings in one year as we mapped in the previous 10. 
+Fuzzy building outlines on Google Maps.
+Clear building polygons outlined on the map.
+We’re in it for the long haul 
+Maps are critical to helping communities thrive. They connect people with each other, help grow economies as people discover new businesses and restaurants, and help people get things done. Although we’ve come a long way, with maps in more than 220 countries and territories to date, we know that our work is far from over. Different regions have different needs, and their own mapping challenges. In our next post, we’ll take a closer look at how one component—imagery—helps us overcome these challenges.
+Posted in:
+ Maps
+ Maps 101
+ Related stories
+ Maps
+ Navigate holiday traffic and crowds with Google Maps trends
+ By
+ Holly N. Jolly
+ Maps
+ New Ask Maps features to help with holiday travel and prep
+ By
+ Maz Khorasani
+ Maps
+ Ask Maps is coming to Europe.
+ Developer tools
+ Developers can now build with Google Maps Platform in AI Studio.
+ Maps
+ 3 ways Google Maps can help you navigate your next culinary adventure.
+ Maps
+ Google Maps reveals the top food trends and popular restaurants across 10 cities
+ By
+ Andrew Duchi
+ Privacy
+ Terms
+ Help
+ More of Google
+ Google Products
+ About the Blog
+ Global (English)
+ Africa (English)
+ Australia (English)
+ Brasil (Português)
+ Canada (English)
+ Canada (Français)
+ Česko (Čeština)
+ Deutschland (Deutsch)
+ España (Español)
+ France (Français)
+ Greece (Ελληνικά)
+ India (English)
+ Indonesia (Bahasa Indonesia)
+ Ireland (English)
+ Italia (Italiano)
+ 日本 (日本語)
+ 대한민국 (한국어)
+ Latinoamérica (Español)
+ Malaysia (English)
+ الشرق الأوسط وشمال أفريقيا (اللغة العربية)
+ MENA (English)
+ Nederlands (Nederland)
+ New Zealand (English)
+ Polska (Polski)
+ Portugal (Português)
+ România (Română)
+ Sverige (Svenska)
+ ประเทศไทย (ไทย)
+ Türkiye (Türkçe)
+ 台灣 (中文)
