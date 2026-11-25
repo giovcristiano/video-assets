@@ -2,6 +2,14 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Neon 2 with real photos: first minute of Video 1 (26 Nov 2026)
+
+The approved Neon 2 look, unchanged, with seven real photos worked into the drawing (the Bookatory idea): the dream life inside the thought bubble, real fridge magnets on the drawn fridge, St Basil's for "a Russian author", a real Foucault pendulum, a real surfer for "Transurfing", a real railway switch for "a different track", and real amethyst crossed out for "no crystals". Photos sit in neon frames, develop in with a soft flash, and drift slowly; they are drawn after the bloom pass so they stay sharp and true to colour. 0:00 to 1:11 (cold open plus title card), same narration and music. 2560x1440, 30 fps, CRF 10, -14.4 LUFS, 133 MB.
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/How_You_Can_Bend_Reality_First1Min_Neon_RealPhotos_MASTER_1440p.mp4) · [sha256](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/How_You_Can_Bend_Reality_First1Min_Neon_RealPhotos_MASTER_1440p.sha256)
+- [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/How_You_Can_Bend_Reality_First1Min_Neon_RealPhotos_1080p.mp4) (13 MB)
+- [Source photos and credits](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/bookatory-sample/source-photos/CREDITS.md): all Unsplash License (checked on each page), free for YouTube, no attribution needed.
+
 ## Video 1 in the Quantum Light look: first 3 minutes (26 Nov 2026)
 
 Same 0:00 to 2:58, same narration and music, rebuilt as fields of glowing particles (look C from style round 4). 2560x1440, 30 fps, CRF 10, -14.4 LUFS. The master is 2.27 GB, over the 2 GB GitHub file limit, so it is stored in two parts: download both, then join them with `cat How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4.part1of2 How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4.part2of2 > How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4` (Mac/Linux) or `copy /b part1of2+part2of2 How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4` (Windows). The sha256 file checks the joined file.
