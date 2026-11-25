@@ -1,0 +1,20 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"></head>
+<body><canvas id="out"></canvas><script type="module">
+// V1 "How You Can Bend Reality" — first 3 minutes in the Cosmic Flat look
+import { W, H, cl, lerp, EZ, uu, stage, fonts, expose } from '/common.js';
+import { makeSky } from '/v1props.js';
+import { S as SA } from '/v1sA.js';
+import { S as SB } from '/v1sB.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Nunito']);
+const S = { ...SA, ...SB }, LAY = await (await fetch('/v1lay.json')).json(), IT = LAY.items, END = LAY.end, sky = makeSky(sc);
+window.MISS = new Set(); const cue = it => (word, n = 0) => { let k = 0; for (const x of it.words || []) if (x.w === word) { if (k === n) return x.t0; k++; } window.MISS.add(it.id + ':' + word + ':' + n); return 0; };
+IT.forEach(it => it.w = cue(it));
+const mk = () => { const k = document.createElement('canvas'); k.width = st.cv.width; k.height = st.cv.height; return [k, k.getContext('2d')]; }, [A, ag] = mk(), [B, bg] = mk(), X = .4;
+function drawItem(g, it, t) { g.setTransform(sc, 0, 0, sc, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.filter = 'none'; g.fillStyle = '#080a2b'; g.fillRect(0, 0, W, H); const lt = t - it.t0, z = 1 + .035 * cl(lt / it.dur); g.save(); g.translate(960, 540); g.scale(z, z); g.translate(-960, -540); (S[it.id] || (() => { }))(g, lt, t, it.w, sky); g.restore(); }
+const c = st.c;
+expose(st, t => { let i = IT.findIndex(it => t >= it.t0 && t < it.t0 + it.dur); if (i < 0) i = IT.length - 1; const it = IT[i];
+  drawItem(ag, it, t); c.drawImage(A, 0, 0, W, H);
+  if (i > 0 && t - it.t0 < X) { const u = EZ.io(cl((t - it.t0) / X)), pv = IT[i - 1]; drawItem(bg, pv, t); c.save(); c.globalAlpha = 1 - u; c.translate(960, 540); const zs = 1 + .06 * u; c.scale(zs, zs); c.translate(-960, -540); c.drawImage(B, 0, 0, W, H); c.restore(); }
+  const v = c.createRadialGradient(960, 540, 560, 960, 540, 1250); v.addColorStop(0, 'rgba(0,0,10,0)'); v.addColorStop(1, 'rgba(0,0,10,.5)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
+  const fo = uu(t, END - .6, .6); if (fo > 0) { c.fillStyle = `rgba(0,0,0,${fo})`; c.fillRect(0, 0, W, H); } });
+</script></body></html>

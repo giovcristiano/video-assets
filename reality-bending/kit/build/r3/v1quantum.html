@@ -1,0 +1,35 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"></head>
+<body><canvas id="out"></canvas><script type="module">
+// V1 first 3 minutes in the Quantum Light look: the same shots, every shape rebuilt as a field of glowing particles; text kept sharp
+import { W, H, TAU, cl, lerp, EZ, uu, rng, stage, fonts, expose } from '/common.js';
+import { S as SA } from '/v1sA.js';
+import { S as SB } from '/v1sB.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Nunito']);
+window.TXTSC = sc; const S = { ...SA, ...SB }, LAY = await (await fetch('/v1lay.json')).json(), IT = LAY.items, END = LAY.end;
+window.MISS = new Set(); const cue = it => (word, n = 0) => { let k = 0; for (const x of it.words || []) if (x.w === word) { if (k === n) return x.t0; k++; } window.MISS.add(it.id + ':' + word + ':' + n); return 0; }; IT.forEach(it => it.w = cue(it));
+const can = (w, h) => { const k = document.createElement('canvas'); k.width = w; k.height = h; return [k, k.getContext('2d', { willReadFrequently: true })]; };
+const [F, fg] = can(W, H), [B, bg] = can(W, H), OW = st.cv.width, OH = st.cv.height, [LC, lg] = can(OW, OH), [TC, tg] = can(OW, OH), OD = lg.createImageData(OW, OH), O32 = new Uint32Array(OD.data.buffer);
+let CAM = [0, 0]; const skyRec = (c, camX, camY) => { CAM = [camX, camY]; };
+// fixed jittered sample grid
+const SP = 3, R = rng(77), PX = [], PY = [], PH = [], DX = [], DY = []; for (let y = 0; y < H; y += SP) for (let x = 0; x < W; x += SP) { PX.push(x + R() * SP); PY.push(y + R() * SP); PH.push(R() * TAU); const a = R() * TAU, r = Math.pow(R(), .5); DX.push(Math.cos(a) * r); DY.push(Math.sin(a) * r); }
+const NP = PX.length; const STARS = []; for (let i = 0; i < 1500; i++) STARS.push([R() * 3600 - 400, R() * 1300 - 110, R(), R() * TAU, R() < .15 ? 2 : 1]); const DUST = []; for (let i = 0; i < 9000; i++) { const arm = i % 3, t = R(); DUST.push([-200 + t * 3600, 560 + 300 * Math.sin(t * 5 + arm * 2.1) * .5 + (R() + R() + R() - 1.5) * 170, R(), arm]); }
+function drawItem(g, it, t) { g.setTransform(1, 0, 0, 1, 0, 0); g.globalAlpha = 1; g.globalCompositeOperation = 'source-over'; g.filter = 'none'; g.clearRect(0, 0, W, H); const lt = t - it.t0, z = 1 + .035 * cl(lt / it.dur); g.save(); g.translate(960, 540); g.scale(z, z); g.translate(-960, -540); (S[it.id] || (() => { }))(g, lt, t, it.w, skyRec); g.restore(); }
+const c = st.c, X = .4;
+expose(st, t => { let i = IT.findIndex(it => t >= it.t0 && t < it.t0 + it.dur); if (i < 0) i = IT.length - 1; const it = IT[i];
+  tg.setTransform(1, 0, 0, 1, 0, 0); tg.clearRect(0, 0, OW, OH); window.TXTC = tg; tg.setTransform(sc, 0, 0, sc, 0, 0);
+  drawItem(fg, it, t); if (i > 0 && t - it.t0 < X) { const u = EZ.io(cl((t - it.t0) / X)), pv = IT[i - 1]; const TA = window.TXTC; window.TXTC = { save() { }, restore() { }, setTransform() { } } && null; window.TXTC = tg; drawItem(bg, pv, t); fg.save(); fg.globalAlpha = 1 - u; fg.globalCompositeOperation = 'destination-over'; fg.drawImage(B, 0, 0); fg.restore(); }
+  window.TXTC = null;
+  // particle-ise the frame
+  const d = fg.getImageData(0, 0, W, H).data; O32.fill(0xff000000); const since = t - it.t0, scat = (t < .9 ? 1 - uu(t, 0, 1.6, EZ.o) : 0) * 260 + (i > 0 ? (1 - uu(since, 0, .7, EZ.o)) * 46 : 0);
+  for (let k = 0; k < NP; k++) { const x = PX[k], y = PY[k], idx = ((y | 0) * W + (x | 0)) * 4, a = d[idx + 3]; if (a < 6) continue; const r0 = d[idx], g0 = d[idx + 1], b0 = d[idx + 2], lum = (r0 * .3 + g0 * .55 + b0 * .15) / 255; if (lum < .03) continue; const soft = cl((lum - .03) / .12) * cl(a / 60);
+    const mx = Math.max(r0, g0, b0), mn = Math.min(r0, g0, b0), sat = mx ? (mx - mn) / mx : 0, white = (mn / 255) * (1 - sat), sh = .78 + .22 * Math.sin(t * 3 + PH[k]), al = soft * (a / 255) * Math.min(1, lum * 1.5 + .2) * sh * (1.15 - .55 * white) * ((PH[k] * 7 % 1) < .5 + .5 * sat + .2 ? 1 : 0); const ox = ((x + DX[k] * scat + .7 * Math.sin(t * 2 + PH[k])) * sc) | 0, oy = ((y + DY[k] * scat + .7 * Math.cos(t * 1.7 + PH[k])) * sc) | 0; if (ox < 0 || oy < 0 || ox >= OW - 2 || oy >= OH - 2) continue;
+    const rr = Math.min(255, r0 * al * 1.1) | 0, gg = Math.min(255, g0 * al * 1.1) | 0, bb = Math.min(255, b0 * al * 1.1) | 0, v = 0xff000000 | (bb << 16) | (gg << 8) | rr, o = oy * OW + ox; O32[o] = v; O32[o + 1] = v; O32[o + OW] = v; O32[o + OW + 1] = v; }
+  lg.putImageData(OD, 0, 0); lg.setTransform(sc, 0, 0, sc, 0, 0); lg.globalCompositeOperation = 'lighter';
+  const [camX, camY] = CAM; for (const s of STARS) { const px = .2 + s[2] * .5, x = ((s[0] - camX * px) % 3600 + 3600) % 3600 - 400, y = s[1] - camY * px; if (x < -5 || x > W + 5 || y < -5 || y > H + 5) continue; const tw = .45 + .55 * Math.sin(t * (1 + s[2] * 2) + s[3]), z = s[4] * (1 + s[2]); lg.fillStyle = `rgba(${s[2] > .8 ? '255,226,180' : '200,214,255'},${tw})`; lg.fillRect(x - z / 2, y - z / 2, z, z); }
+  for (const p of DUST) { const x = ((p[0] - camX * .15) % 3600 + 3600) % 3600 - 400, y = p[1] - camY * .1; if (x < -5 || x > W + 5) continue; lg.fillStyle = `rgba(${['140,90,255', '60,140,255', '210,80,200'][p[3]]},${.3 * (.5 + p[2])})`; lg.fillRect(x, y, 2, 2); } lg.setTransform(1, 0, 0, 1, 0, 0); lg.globalCompositeOperation = 'source-over';
+  // composite: deep space, wide bloom, tight bloom, particles, glowing text
+  c.fillStyle = '#01020a'; c.fillRect(0, 0, W, H); const ng = c.createRadialGradient(760, 620, 0, 760, 620, 1200); ng.addColorStop(0, 'rgba(46,22,100,.55)'); ng.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = ng; c.fillRect(0, 0, W, H);
+  c.globalCompositeOperation = 'lighter'; c.filter = 'blur(20px)'; c.globalAlpha = .7; c.drawImage(LC, 0, 0, W, H); c.filter = 'blur(5px)'; c.globalAlpha = .75; c.drawImage(LC, 0, 0, W, H); c.filter = 'none'; c.globalAlpha = 1; c.drawImage(LC, 0, 0, W, H);
+  c.filter = 'blur(8px)'; c.globalAlpha = .8; c.drawImage(TC, 0, 0, W, H); c.filter = 'none'; c.globalCompositeOperation = 'source-over'; c.globalAlpha = 1; c.drawImage(TC, 0, 0, W, H);
+  const fo = uu(t, END - .6, .6); if (fo > 0) { c.fillStyle = `rgba(0,0,0,${fo})`; c.fillRect(0, 0, W, H); } });
+</script></body></html>
