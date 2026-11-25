@@ -30,6 +30,21 @@ The outline-neon samples above were rejected. These are ten 15.5-second tests of
 - [9. Bold Cartoon](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_09_Bold_Cartoon_1440p.mp4)
 - [10. Pixel Art](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_10_Pixel_Art_1440p.mp4)
 
+### Style round 3: nine separate render engines (25 Nov 2026)
+
+Round 2 was rejected too. These nine share no drawing code: each is its own renderer with its own shot design, on the same 7.4-second line (the -89.2 °C record at Vostok, 21 July 1983). 2560x1440, 30 fps. Coastlines are Natural Earth (public domain).
+
+- [All nine back to back (1:07)](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/All_9_Engines_Reel_1440p.mp4) · [comparison sheet](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/All_9_Engines_Sheet.jpg)
+- [1. 3D Diorama](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_1_3D_Diorama_1440p.mp4)
+- [2. Shader Cinematic](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_2_Shader_Cinematic_1440p.mp4)
+- [3. Hologram Globe](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_3_Hologram_Globe_1440p.mp4)
+- [4. Particle Swarm](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_4_Particle_Swarm_1440p.mp4)
+- [5. Voxel World](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_5_Voxel_World_1440p.mp4)
+- [6. Multiplane Silhouette](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_6_Multiplane_Silhouette_1440p.mp4)
+- [7. Kinetic Type](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_7_Kinetic_Type_1440p.mp4)
+- [8. Living Map](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_8_Living_Map_1440p.mp4)
+- [9. Clay StopMotion](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_9_Clay_StopMotion_1440p.mp4)
+
 ## Video 2: "Every Version of You Already Exists (No, Seriously)", Neon 2 version
 
 Rebuilt shot by shot in the Neon 2 style on 23 Nov 2026.
