@@ -1,6 +1,6 @@
 """Upload kit for the whole channel: one tab per film (newest first), thumbnails, channel page.
 usage: python3 engine/kit5.py  -> kit/upload-kit/ (index.html, captions/, text/, img/)
-The McDonald's film is built by kit4's functions, unchanged; the Chick-fil-A, 7-Eleven and Hampton Inn films from their kit_*_content.py and <tag>/vo/marks.json.
+The McDonald's film is built by kit4's functions, unchanged; the Chick-fil-A, 7-Eleven, Hampton Inn and Subway films from their kit_*_content.py and <tag>/vo/marks.json.
 To add a film: write its content file, add a block like chickfila() below, and append it to FILMS."""
 import sys, os, re, json, math, shutil, subprocess
 sys.path.insert(0, '/home/claude/eco/engine')
@@ -13,6 +13,8 @@ import kit_sev_content as S7
 from sev_script import S as SEV_S
 import kit_htl_content as HT
 from htl_script import S as HTL_S
+import kit_sub_content as SB
+from sub_script import S as SUB_S
 
 ROOT = '/home/claude/eco'
 OUT = f'{ROOT}/kit/upload-kit'
@@ -109,6 +111,7 @@ def build():
     for sub in ('thumbs', 'art'):
         for f in sorted(os.listdir(f'{ROOT}/kit/{sub}')):
             shutil.copy(f'{ROOT}/kit/{sub}/{f}', f'{OUT}/img/{f}')
+    sb, w4 = film(SB, [x for x in SUB_S if x[0] != 'd10a'], 'sub', 'Subway')     # d10a was voiced but is not in the film
     ht, w3 = film(HT, HTL_S, 'htl', 'HamptonInn')
     sv, w0 = film(S7, SEV_S, 'sev', 'SevenEleven')
     cf, w1 = film(C, CFA_S, 'cfa', 'ChickfilA')
@@ -118,16 +121,16 @@ def build():
     open(f'{OUT}/text/channel_page.txt', 'w').write(
         f"NAME\n{P['name']}\n\nHANDLE\n{P['handle']}\n\nDESCRIPTION A\n{P['descA']}\n\nDESCRIPTION B\n{P['descB']}\n\n"
         f"KEYWORDS\n{P['keywords']}\n\nDEFAULT DESCRIPTION BLOCK\n{P['defaults']}\n\nWHAT COMES NEXT\n{P['plan']}\n")
-    kit = dict(channel=K.CHANNEL, built='25 November 2026', git_master=K.GIT_MASTER, git_kit=K.GIT_KIT, films=[ht, sv, cf, mc], page=page_words)
+    kit = dict(channel=K.CHANNEL, built='25 November 2026', git_master=K.GIT_MASTER, git_kit=K.GIT_KIT, films=[sb, ht, sv, cf, mc], page=page_words)
     page = open(f'{ROOT}/engine/kit5_template.html').read().replace('/*KIT*/', json.dumps(kit, ensure_ascii=False).replace('</', '<\\/'))
     open(f'{OUT}/index.html', 'w').write(page)
-    for f in (ht, sv, cf, mc):
+    for f in (sb, ht, sv, cf, mc):
         print(f['key'], '| captions', f['srt_cues'], 'cues | description', len(f['description']), '| tags', len(f['tags']), '| credits', f['n_credits'],
               '| sources', len(f['sources']), '| credits reply', len(f['credits']), '| film', f['film'])
-    print('longest caption line', w3, w0, w1, w2)
-    for a, b in ht['chapters']:
+    print('longest caption line', w4, w3, w0, w1, w2)
+    for a, b in sb['chapters']:
         print(' ', a, b)
-    assert max(w0, w1, w2, w3) <= 42
+    assert max(w0, w1, w2, w3, w4) <= 42
 
 
 if __name__ == '__main__':

@@ -1,4 +1,4 @@
-# NomicsTube: handover (written 24 Nov 2026, updated 25 Nov 2026, new sound)
+# NomicsTube: handover (written 24 Nov 2026, updated 25 Nov 2026, film five: Subway)
 
 For a new chat taking over this channel. Read the skill first (`skill/SKILL.md`, saved on Gio's account as `economics-of-x-videos`), then this page, then `NOTES.md`.
 
@@ -27,6 +27,7 @@ Set up: `git clone --depth 1 -b economics-of-x-kit <repo> /home/claude/eco`, run
 | The Economics of Owning a Chick-fil-A | delivered, new sound 25 Nov | 19:44 | `The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4` | `d9f09d2b5c1227ec9d87095626332472cf1fb96de1ef8632ef263231123e6774` |
 | The Economics of Owning a 7-Eleven | delivered, new sound 25 Nov | 20:19 | `The-Economics-of-Owning-a-7-Eleven_1080p.mp4` | `e337a98b4a6a4b091913e4cb631bfb67807135b40f91eb865ed6f1ccb4127f49` |
 | The Economics of Owning a Hampton Inn | delivered, new sound 25 Nov | 19:01 | `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` | `8da7a3bfb0fcee67ad5b3b6b24c4ecfd3d70e4436ee4a88b4eb78fac9e1469a6` |
+| The Economics of Owning a Subway | delivered 25 Nov (music 15% louder) | 18:15 | `The-Economics-of-Owning-a-Subway_1080p.mp4` | `80d473581ff7ba03bb6d9a5dc07359933233ab70b7e739b80cda6f9b011064e2` |
 
 ## The 7-Eleven film: delivered on 24 Nov 2026
 Finished the same evening it was paused: 20:19, 36,590 frames, on the masters branch, checked by pulling it back and comparing the checksum. Its tab is in the upload kit. Told to Gio: the 2026 franchise disclosure document was not read directly; the 52% and 50% charge rates in the worked examples are assumptions; nobody has listened to the takes end to end.
@@ -36,12 +37,16 @@ Gio has not yet reacted to any of the films. For the channel page he asked for p
 ## The Hampton Inn film: delivered on 25 Nov 2026
 Gio's brief: "Fully independently create the next in depth video change nothing else." Subject picked from the ideas list (hotel). 19:01, 34,242 frames, on the masters branch, checked by streaming it back from GitHub and comparing the checksum. Its tab is first in the upload kit. Made with no Mac connected: photos through the cloud browser (`docs/tools_cloud/`), voice downloaded straight from ElevenLabs. Told to Gio: the one-go narration failed, so it is six takes; the franchise document was read through summaries; Hilton's own claims (67% of nights from Honors, 95% of EBITDA from fees, a 15% premium) came through a summary of its investor presentation; the worked hotel is our assumption and Hilton's 13% our estimate, both marked on screen; nobody listened to the mix.
 
+## The Subway film: delivered on 25 Nov 2026 (evening)
+Gio's brief: "Alright go fully independently create the next video you choose, exactly the same style as always but even more pics animations etc given copyright free obv". 18:15, 32,866 frames, on the masters branch, checked by downloading it back from GitHub and comparing the checksum. Its tab is first in the upload kit. 81 photos (the most so far), nine new drawings in `engine/sub_draw.py`, nine typeset headline cards, its own seven music tracks at the new level (BED_LU 21). Told to Gio: six takes, not one; one voiced line (d10a) left out because it read wrongly; the franchise document was read through summaries; the worked shop is our assumption, marked on screen; the headlines are typeset quotations, not screenshots; two press-looking photos ("for Getty Images") and two photos with prominent people were replaced; nobody listened to the mix. Notes: first section of `NOTES.md`.
+
 ## New sound (25 Nov 2026)
 Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING". All four films now have original ElevenLabs music (seven tracks per film, all in the Tycoon Media prompt pattern), soft real-sound effects, the bed 23 LU under the voice ("50% quieter ... almost like a background", after he heard the first new mix and said it sounds good), master -16 LUFS. The picture did not change (video md5 checked). How it works, levels, ids: the first section of `NOTES.md`, code `engine/nt_remix.py` and `engine/film_remix.py`, tracks `music/`.
 
 ## What comes next
-1. Wait for Gio's reaction or his next subject. From film five the music is about 15% louder than in the four delivered films (`BED_LU` 21, was 23); the four stay as they are.
-2. The reference for sound and picture is his own Tycoon Media channel (studied 25 Nov: skill section 19, `refcheck/`). Next films: "add even more real photos and even more animations specific to [the business] and less just numbers numbers", with captured pages and the marker as a core device. Check each new film on its own; he does not want the earlier films compared every time.
+1. Wait for Gio's reaction or his next subject. Music stays at BED_LU 21 (about 15% louder than the four first films, which stay as they are). He has not answered whether the other channels' shared level should go up 15% too.
+2. The reference for sound and picture is his own Tycoon Media channel (skill section 19, `refcheck/`): even more real photos and drawings specific to the business, fewer number-only cards, headlines and pages with the marker. Check each new film on its own; he does not want the earlier films compared every time.
+3. Before rendering a new film: run the free Scribe transcript on every take (it caught a misplaced sentence on the Subway film), read the photo credits before choosing photos (drop anything credited to Getty or a company), and keep the turn alive while the render runs (a background job stops a few minutes after a reply ends).
 Ideas already given to him are at the bottom of this page.
 
 ## Gio's standing rules (his words where quoted)
@@ -68,4 +73,4 @@ Ideas already given to him are at the bottom of this page.
 - `Downloads/skill/` held an earlier copy of the upload kit and voice files; it was gone on 24 Nov. Everything in it is on git.
 
 ## Ideas Gio has already been given for later films
-Casino, airline, hotel (made: the Hampton Inn film), cargo ship, private jet, NFL team, Costco, gas station, movie theater.
+Casino, airline, hotel (made: the Hampton Inn film), sandwich chain (made: the Subway film), cargo ship, private jet, NFL team, Costco, gas station, movie theater.

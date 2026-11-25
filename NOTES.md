@@ -1,6 +1,46 @@
 # NomicsTube: state of the films (25 Nov 2026)
 
-Four films, all delivered: **Hampton Inn** (19:01, 25 Nov, below), **7-Eleven** (20:19, notes at the end), **Chick-fil-A** (19:44) and **McDonald's** (19:18). Masters on `economics-of-x-masters` (Git LFS); one kit with a tab per film in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
+Five films, all delivered: **Subway** (18:15, 25 Nov, below), **Hampton Inn** (19:01, 25 Nov), **7-Eleven** (20:19, notes at the end), **Chick-fil-A** (19:44) and **McDonald's** (19:18). Masters on `economics-of-x-masters` (Git LFS); one kit with a tab per film in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
+
+# The Economics of Owning a Subway (film 5, key `sub`, photo prefix `w_`, delivered 25 Nov 2026)
+
+Gio's brief: "Alright go fully independently create the next video you choose, exactly the same style as always but even more pics animations etc given copyright free obv". Subject chosen: Subway, because it has more US restaurants than any other brand (18,773 at the end of 2025) yet a net 729 closed in 2025 while the company's profit went from $15 million (2023) to about $690 million (2025).
+
+## Delivered
+- Master `The-Economics-of-Owning-a-Subway_1080p.mp4` on `economics-of-x-masters`: 18:15, 1920x1080, 30 fps, 32,866 frames, AAC 320k 48 kHz, 637,363,462 bytes, sha256 `80d473581ff7ba03bb6d9a5dc07359933233ab70b7e739b80cda6f9b011064e2`. Pushed with Git LFS (commit 3d12378 on the masters branch) and downloaded back from GitHub: the checksum matches.
+- Kit: first tab of the kit page (artifact republished as version 1795603863-68f3; 325 caption cues, description 3,249 characters, tags 323, sources reply 9,872 characters (one line per fact, at most two links; the full list stays in `docs/sources_subway.md`), 81 photo credits, three thumbnails S01 to S03. The channel page's release plan now names five films).
+
+## Files
+- Script `engine/sub_script.py` (180 lines, 2,692 words, 17 chapters a b c d q e f g h i j k l m n o v; `TAKES` says which chapters went into which of the six takes; "Roark" is written /rɔːrk/ in the take text only). Sources `docs/sources_subway.md` (our own arithmetic at the end). Photo list `sub/ph/list.tsv` (142 candidates, keys u/i/p/x), credits `docs/photo_credits_subway.tsv` (author and licence from the Commons API).
+- Timing `engine/sub_align.py` (with one hand fix, below) then `engine/sub_marks.py` (`DROP = {'d10a'}`). Film 1095.53 s.
+- Drawings `engine/sub_draw.py` (all new, all reusable): `footlong_scene` (a sub roll split along its length into who gets each cent of a dollar, with a ruler; also in dollars for a $5 footlong, with a 'loss' segment that runs past the end of the bun), `hour_scene` (a row of sandwiches made in an hour; also the Sub Club's 3 + 1 free), `grid_scene` (squares of 100 shops that light, close, get planned or turn green; centred on screen), `territory_scene` (one agent's territory filling with shops, the royalty bar split a third to the agent, a counter of shops paying him, two circled shops "down the road" from each other), `coop_scene` (owners, their co-op, the suppliers, then the rebates arrow up to Subway), `sugar_scene` (100 parts of flour, the 2-part limit, Subway's 10 parts), `remodel_scene` (a shopfront repainted, with bars), `bars_scene`, `headline_scene` (a real headline typeset on paper with outlet and date and the marker on the key words: the "captured headline" look without screenshots or logos).
+- Scenes `engine/sub.py` (163 scenes, 81 photos, 9 headline cards, 5 quotation cards). `P_()` refuses a photo used twice; `Wd(line, phrase)` lands a figure on its words; `NW()` one counting figure.
+- Sound `engine/sub_events.py` (187 cues), `engine/sub_audio.py`, mix `engine/film_remix.py sub` (BED_LU 21, tracks W1 to W7 in `music/sub/`).
+- Render `engine/sub_render.sh 0` and `1` (ten pieces), join `engine/sub_join.sh`, checks `engine/sub_verify.py`, `engine/sub_blank.py`.
+- Kit `engine/kit_sub_content.py`, thumbnails `engine/kit_art_sub.py` (S01 a drive-thru at night with the question, S02 the footlong with the owner's inch in yellow, S03 a closed Miami Subway with "Fewer shops. Far more profit."); `kit5.py` builds five tabs.
+
+## Voice
+Six takes again (the script is about 15,000 characters; one generation fails on eleven_v4). 14,815 credits. Ids in `sub/vo/generations.txt`. One line, d10a ("That's about 1,370 dollars a day"), was voiced but is left out of the timeline: after d10 it read as Subway's take, while 1,370 is the shop's daily sales.
+
+A free ElevenLabs Scribe transcript of take 3 (`sub/stt/t3.json`, 0 credits) confirmed the take word for word and showed that pause matching had put "And they were paid out of the royalty." into f03 instead of f04. Fixed by hand in `sub_align.py` (`FIX`). Every other line of take 3 matched the transcript within 0.15 s. Transcripts cost nothing: worth running on every take.
+
+## Music
+Seven new tracks (W1 to W7, 20,250 credits), the Tycoon pattern, bed at BED_LU 21 (15% louder than the four earlier films, as Gio asked). Measured: voice -22.0 LUFS, bed 21.0 LU under while talking, 17.3 in pauses, phone check 21.2 under; master gain +3.1 dB, limiter peak -1.2 dB.
+
+## Photos
+All from Wikimedia Commons through the cloud browser (`docs/tools_cloud/`), 1920 px thumbs. Taken out after reading the credits: two photos credited "Gerardo Moya for Getty Images" (a Beast footlong and a new-style Crystal River interior), which look like company press pictures; replaced with a Spicy Italian sub (Arkke) and a new-style drinks station (Ser Amantio di Nicolao). Taken out for people: a crowded Shanghai street (replaced by Subway food in China) and the soldiers at the Fort Hood food court (the photo is kept, cropped to the Subway sign and counter, with no people). One new photo found for "Then you build the shop": a Subway being fitted out in Mishicot, Wisconsin.
+
+## Checked before it went out
+- A still of every drawn scene at its busiest moment and one still per scene (12 sheets) read before rendering. Changes: label overlaps in the co-op diagram (boxes moved apart); grid squares bigger and centred; no divider sticking out of the end of the bun; the two shops "down the road" no longer drawn on top of each other, and no third shop between them; the "20 years" counter landing before the cut; a $6,000 and a $490K figure added where a line sat alone for 3 s; the territory scene (40 s) split around two photos; a too-quick Arby's / Jimmy John's / Dunkin' montage slowed; the Salida crop moved up to show the sign; a food sign on Interstate 55 added for "America's 100 biggest restaurant franchises".
+- `sub_blank.py` over the whole film: six empty stretches of 1.5 to 4.5 s (a scene starting before its first words), all fixed by holding the previous picture longer.
+- Master: 32,866 frames (exactly the plan), 0 decode errors, regular timestamps, every piece with the same encoder settings (extradata md5 `44c606670cd8`). Fifteen frames, including every piece join, match fresh drawings (worst mean difference 2.52). Twelve frames pulled from the master and looked at. Sound: -16.0 LUFS integrated, LRA 4.8 LU; no silence over 1.5 s. Render: eleven pieces (the last 120 s split in two to use both cores), about 95 minutes on two cores, restarted once after the workspace was stopped.
+- Left as they are: five figure scenes where the figure's own label line shows 2 to 4 s before the figure, while the narrator says those same words ("Subway's revenue...", "the ingredients alone...").
+
+## Not checked, or resting on one source (told to Gio)
+- Nobody has listened to the mix. Timing is by pause matching, checked against a transcript for take 3 only.
+- The 2026 franchise disclosure document was not read directly: the investment range came through VettedBiz and L'Express Franchise, the 20-year term through IFPG, the weekly bank drafts through a StartupNation quotation of the FDD.
+- The worked shop (sales $500,000; food 30%, wages 27%, rent 10%, other 10%) is our assumption inside reported ranges, and says so on screen.
+- The headlines are typeset quotations of real headlines (outlet and date on each card), not screenshots.
 
 # New sound for all four films (25 Nov 2026)
 

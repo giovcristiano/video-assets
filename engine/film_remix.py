@@ -1,6 +1,6 @@
 """New soundtracks (Nov 2026) for the four NomicsTube films. The voice stems and the screen events are exactly those of the
 approved mixes; only the music and the effects are new (nt_remix). The picture is never touched.
-usage: python3 film_remix.py <htl|cfa|sev|mcd> [t1]   -> <tag>/out/<tag>_mix2.wav (or a test window 0..t1)"""
+usage: python3 film_remix.py <htl|cfa|sev|mcd|sub> [t1]   -> <tag>/out/<tag>_mix2.wav (or a test window 0..t1)"""
 import sys, json, importlib, math
 import numpy as np
 sys.path.insert(0, '/home/claude/eco/engine')
@@ -15,6 +15,8 @@ TRACKS = dict(
     cfa=dict(a='C1', b='C1', c='C2', d='C4', e='C3', f='C3', g='C5', h='C6', i='C2', j='C6', k='C4', l='C4', m='C6', v='C7'),
     sev=dict(a='S1', b='S1', c='S2', d='S2', p='S5', e='S4', f='S3', g='S6', h='S6', q='S5', i='S6', j='S4', k='S4', l='S5',
              r='S2', m='S5', v='S7'),
+    sub=dict(a='W1', b='W1', c='W1', d='W2', q='W2', e='W3', f='W3', g='W4', h='W5', i='W5', j='W5', k='W2', l='W6', m='W6',
+             n='W4', o='W4', v='W7'),
     mcd=dict(A='M1', T='M1', y='M2', z='M3', r='M5', w='M2', a='M4', b='M4', c='M6', e='M5', f='M5', g='M5', h='M2', i='M6',
              j='M3', k='M4', l='M4', m='M5', d='M7'),
 )
@@ -39,6 +41,10 @@ def house(tag):
     if tag == 'htl':
         quiet = [(C('a10', -0.42), title), (M['g10']['sent'][1] - 0.45, E_('g10', 0.25)),
                  (M['j05b']['sent'][1] - 0.45, E_('j05b', 0.25)), (C('v09', -0.42), C('v09', 0.0))]
+        t_up = E_('v09', 0.4)
+    elif tag == 'sub':
+        quiet = [(C('a12', -0.42), max(title, C('a12', 0.0))), (M['g05']['sent'][2] - 0.45, E_('g05', 0.25)),
+                 (C('j05', -0.45), E_('j05', 0.25)), (C('v09', -0.42), C('v09', 0.0))]
         t_up = E_('v09', 0.4)
     elif tag == 'cfa':
         quiet = [(C('a12', -0.42), C('a12', 0.0)), (C('d11', -0.45), E_('d11', 0.25)), (C('v02', -0.42), C('v02', 0.0))]
