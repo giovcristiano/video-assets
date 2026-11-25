@@ -1,0 +1,73 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"></head>
+<body><canvas id="out"></canvas><script type="module">
+// LOOK A: "Cosmic Flat" — polished flat-vector illustration in a deep-space palette (On The Brink craft, Transurfer world)
+import { W, H, TAU, cl, lerp, EZ, uu, rng, stage, fonts, expose, txt } from '/common.js';
+import { Q, photonPaths, along, SHADOW } from '/bhcommon.js';
+import { P, astro, ship, bhFlat, lensArcs, swallow, label, glow, circ, rr, poly } from '/flatlib.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Nunito']);
+const mk = (w, h) => { const k = document.createElement('canvas'); k.width = Math.round(w * sc); k.height = Math.round(h * sc); const g = k.getContext('2d'); g.scale(sc, sc); return [k, g]; };
+// ---------- pre-rendered sky: nebula (wide, for panning) and a distant spiral galaxy
+const NW = W + 700, [neb, ng] = mk(NW, H); { const R = rng(7); const bg = ng.createLinearGradient(0, 0, 0, H); bg.addColorStop(0, '#080a2b'); bg.addColorStop(.55, '#140f40'); bg.addColorStop(1, '#22114a'); ng.fillStyle = bg; ng.fillRect(0, 0, NW, H);
+  ng.filter = 'blur(40px)'; for (const [x, y, r, col, a] of [[300, 820, 520, '86,40,150', .55], [900, 140, 460, '40,70,170', .45], [1500, 700, 600, '120,40,140', .4], [2100, 260, 520, '30,110,160', .35], [1800, 980, 420, '160,60,150', .3], [600, 400, 300, '70,60,190', .3]]) { const g = ng.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, `rgba(${col},${a})`); g.addColorStop(1, `rgba(${col},0)`); ng.fillStyle = g; ng.fillRect(x - r, y - r, 2 * r, 2 * r); }
+  ng.filter = 'blur(14px)'; for (let i = 0; i < 70; i++) { const x = R() * NW, y = R() * H, r = 40 + R() * 140; ng.fillStyle = `rgba(${R() < .5 ? '150,90,230' : '70,130,230'},${.04 + R() * .06})`; ng.beginPath(); ng.ellipse(x, y, r * 1.8, r * .7, R() * 3, 0, TAU); ng.fill(); }
+  ng.filter = 'blur(22px)'; for (let i = 0; i < 26; i++) { ng.fillStyle = 'rgba(4,4,20,.35)'; ng.beginPath(); ng.ellipse(R() * NW, R() * H, 120 + R() * 200, 30 + R() * 50, R() * 3, 0, TAU); ng.fill(); } ng.filter = 'none'; }
+const [gal, gg] = mk(500, 500); { const R = rng(12); gg.translate(250, 250); gg.globalCompositeOperation = 'lighter'; glow(gg, 0, 0, 120, '255,220,170', .9); for (let i = 0; i < 4200; i++) { const arm = i % 2, t = Math.pow(R(), .7) * 3.2, an = t * 1.9 + arm * Math.PI + (R() - .5) * .55, r = 14 + t * 68 + (R() - .5) * 20, b = 1 - t / 3.4; gg.fillStyle = `rgba(${200 + 55 * b | 0},${190 + 40 * b | 0},${255},${.22 + .5 * R() * b})`; gg.beginPath(); gg.arc(Math.cos(an) * r, Math.sin(an) * r, .6 + R() * 1.4, 0, TAU); gg.fill(); } }
+const STARS = [[], [], []]; { const R = rng(31); for (let L = 0; L < 3; L++) for (let i = 0; i < [260, 140, 60][L]; i++) STARS[L].push({ x: R() * 3600, y: R() * 1400 - 160, r: [1, 1.6, 2.4][L] * (.6 + R() * .8), c: R() < .2 ? '255,226,170' : R() < .5 ? '190,210,255' : '255,255,255', tw: R() * 9, sp: .6 + R() * 2 }); }
+function sky(c, camX, camY, T, zoom = 1, galA = .75) { c.drawImage(neb, -camX * .12 - 120, -camY * .05, NW, H);
+  c.save(); c.globalCompositeOperation = 'lighter'; c.translate(1520 - camX * .18, 230 - camY * .08); c.rotate(-.5); c.scale(1, .42); c.rotate(T * .02); c.globalAlpha = galA; if (galA > 0) c.drawImage(gal, -150, -150, 300, 300); c.restore();
+  c.save(); c.globalCompositeOperation = 'lighter'; STARS.forEach((S, L) => { const px = [.22, .4, .65][L]; for (const s of S) { const x = ((s.x - camX * px) % 3600 + 3600) % 3600 - 300, y = s.y - camY * px; if (x < -10 || x > W + 10 || y < -10 || y > H + 10) continue; const a = .55 + .45 * Math.sin(T * s.sp + s.tw); c.fillStyle = `rgba(${s.c},${a})`; c.beginPath(); c.arc(x, y, s.r, 0, TAU); c.fill(); if (L === 2 && s.r > 2.4) { c.strokeStyle = `rgba(${s.c},${a * .6})`; c.lineWidth = 1.2; c.beginPath(); c.moveTo(x - 9 * a, y); c.lineTo(x + 9 * a, y); c.moveTo(x, y - 9 * a); c.lineTo(x, y + 9 * a); c.stroke(); glow(c, x, y, 14, s.c, .3 * a); } } }); c.restore(); }
+function planet(c, x, y, r, T) { const L = { lit: [-.7, -.7], rd: [1, 0], rim: 0, k: r * .28 }; c.save(); c.translate(x, y); c.rotate(-.35); c.strokeStyle = 'rgba(255,200,150,.55)'; c.lineWidth = r * .1; c.beginPath(); c.ellipse(0, 0, r * 1.9, r * .42, 0, Math.PI, TAU); c.stroke(); const p = circ(0, 0, r); c.fillStyle = '#3a2a7a'; c.fill(p); c.save(); c.clip(p); c.fillStyle = '#7a4fc4'; c.fill(circ(-r * .25, -r * .25, r)); c.fillStyle = 'rgba(255,170,220,.25)'; for (let i = -2; i <= 2; i++) c.fillRect(-r, i * r * .3 - r * .05, 2 * r, r * .12); c.restore(); c.strokeStyle = 'rgba(255,200,150,.75)'; c.beginPath(); c.ellipse(0, 0, r * 1.9, r * .42, 0, 0, Math.PI); c.stroke(); c.restore(); }
+// ---------- light paths for the horizon diagram (computed, not drawn by hand)
+const BS = [-4.4, -3.5, -2.2, -1.1, 1.1, 2.2, 3.5, 4.4]; const PATHS = photonPaths(BS, 13, 13);
+const [A, ag] = mk(W, H), [B, bg2] = mk(W, H);
+// ---------- shots
+function shot1(c, t) { // wake up, the ship drifts away, pan to the black hole, the disk ignites
+  const T = t, pan = uu(t, 5.45, 1.7, EZ.io), camX = pan * 1000, camY = -40 + 90 * uu(t, Q.nothing, 2.6, EZ.io) + 14 * Math.sin(t * .4);
+  sky(c, camX, camY, T);
+  planet(c, 330 - camX * .35, 880 - camY * .3, 70, T);
+  // black hole (far, big): enters with the pan
+  const bx = 2330 - camX * .98, by = 500 - camY * .2, R = 160, ig = uu(t, Q.ring - .12, 1.1), pr = Math.exp(-Math.pow((t - Q.edge - .1) / .35, 2)), zx = 1 + .05 * uu(t, 7, 5.2, EZ.io);
+  if (bx < W + 700) { c.save(); c.translate(bx, by); c.scale(zx, zx); c.translate(-bx, -by); lensArcs(c, bx, by, R, T, uu(t, Q.black - .3, 1)); swallow(c, bx, by, R, t, uu(t, Q.swallowing - .3, .9)); bhFlat(c, bx, by, R, T, { ig, pr }); c.restore();
+    if (ig > 0) { c.save(); c.globalCompositeOperation = 'lighter'; glow(c, bx, by, 900, '255,150,80', .5 * Math.exp(-Math.pow((t - Q.ring - .25) / .3, 2))); c.restore(); } }
+  // ship drifting away, with a snapped tether
+  const su = uu(t, .2, 6.2, EZ.lin), sx = lerp(1430, 1720, su) - camX * .7, sy = lerp(430, 270, su), ss = lerp(.62, .3, su); if (sx > -300) { c.save(); c.translate(sx, sy); c.rotate(-.18 + .1 * su); c.scale(ss, ss); ship(c, T, { flame: 0 }); c.strokeStyle = '#c3c9ea'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(-190, 30); c.bezierCurveTo(-260, 90 + 20 * Math.sin(T * 2), -300, 60, -350, 120 + 16 * Math.sin(T * 1.6)); c.stroke(); c.restore(); }
+  // the explorer
+  const ax = lerp(900, 430, pan), ay = lerp(590, 650, pan) + 10 * Math.sin(t * 1.3), as = lerp(1.32, 1.05, pan), rot = .06 * Math.sin(t * .7) - .05 * pan;
+  const eyes = t < Q.eyes - .05 ? 0 : uu(t, Q.eyes - .05, .18), blink = (t > 3.2 && t < 3.34) || (t > 8.6 && t < 8.74) ? .1 : 1, look = pan > .3 ? [lerp(0, 1, uu(t, 5.9, .6)), -.1] : [0, lerp(0, .9, uu(t, Q.nothing, .5)) * (1 - uu(t, Q.ship - .3, .5))], lookShip = uu(t, Q.ship - .3, .5) * (1 - pan);
+  c.save(); c.translate(ax, ay); c.scale(as, as); c.rotate(rot);
+  // tether stub
+  c.strokeStyle = '#c3c9ea'; c.lineWidth = 7; c.lineCap = 'round'; c.beginPath(); c.moveTo(90, -10); c.bezierCurveTo(170, -40 + 18 * Math.sin(t * 1.7), 220, 40, 270, 10 + 22 * Math.sin(t * 1.3)); c.stroke(); c.fillStyle = '#9aa2d2'; c.fill(circ(270, 10 + 22 * Math.sin(t * 1.3), 8));
+  astro(c, { T, eyes: eyes * blink, look: [look[0] + lookShip * .9, look[1] - lookShip * .5], mood: t < Q.nothing ? 'calm' : pan > .5 ? 'o' : 'worry', armL: .35 + .12 * Math.sin(t * 1.1) + .5 * uu(t, Q.no1, .6) * (1 - pan), armR: .35 + .12 * Math.sin(t * 1.3 + 1) + .5 * uu(t, Q.no1, .6) * (1 - pan) + .9 * pan, legL: .12 * Math.sin(t * 1.4), legR: -.08 * Math.sin(t * 1.2), rim: ig * .9, rd: [1, -.2] });
+  c.restore(); }
+function shot2(c, t) { // falling in
+  const T = t, u = uu(t, Q.B2 - .3, 2.6, EZ.io); sky(c, 600, -200 + 260 * u, T); const bx = 960, by = 1010, R = 250;
+  c.save(); c.globalCompositeOperation = 'lighter'; c.lineCap = 'round'; const Rs = rng(9); for (let i = 0; i < 70; i++) { const an = -Math.PI + Rs() * Math.PI, ph = (t * (.6 + Rs() * .7) + Rs()) % 1, r0 = lerp(1300, 300, ph); c.strokeStyle = `rgba(220,226,255,${.45 * Math.sin(Math.PI * ph)})`; c.lineWidth = 2; c.beginPath(); c.moveTo(bx + Math.cos(an) * r0, by + Math.sin(an) * r0); c.lineTo(bx + Math.cos(an) * (r0 - 140), by + Math.sin(an) * (r0 - 140)); c.stroke(); } c.restore();
+  lensArcs(c, bx, by, R, T, 1, 90, 8); bhFlat(c, bx, by, R, T, { ig: .8, tilt: .32 });
+  const f = uu(t, Q.B2 - .25, 2.5, EZ.i), x = 960 + 60 * Math.sin(t * 2), y = lerp(250, 700, f), s = lerp(.95, .32, f);
+  c.save(); c.translate(x, y); c.rotate(.6 + t * 1.6); c.scale(s, s); astro(c, { T, eyes: 1, mood: 'o', armL: 1.9 + .5 * Math.sin(t * 7), armR: 2.1 + .5 * Math.sin(t * 6 + 1), legL: .5 * Math.sin(t * 5), legR: -.4 * Math.sin(t * 5.5), rim: 1, rd: [0, 1] }); c.restore(); }
+function shot3(c, t) { // the event horizon, seen from above; light bending; light that cannot get out
+  const T = t, z = 1 + .04 * uu(t, Q.B3, 7, EZ.io); sky(c, 900, 100, T, 1, 0); const X = 960, Y = 600, R = 92, px = R;
+  c.save(); c.translate(X, Y); c.scale(z, z); c.translate(-X, -Y);
+  lensArcs(c, X, Y, R, T, .7, 70, 22); bhFlat(c, X, Y, R, T, { ig: .62, face: 1, pr: .4 * Math.exp(-Math.pow((t - Q.out - .1) / .3, 2)) });
+  // the horizon line
+  const hu = uu(t, Q.horizon - .45, .8); if (hu > 0) { c.save(); c.setLineDash([16, 12]); c.lineDashOffset = -t * 30; c.strokeStyle = `rgba(150,235,255,${hu})`; c.lineWidth = 4; c.beginPath(); c.arc(X, Y, R * 1.0, -Math.PI / 2, -Math.PI / 2 + TAU * hu); c.stroke(); c.restore(); }
+  const cr = Math.exp(-Math.pow((t - Q.cross - .55) / .35, 2)); if (cr > .01) { c.save(); c.globalCompositeOperation = 'lighter'; c.strokeStyle = `rgba(150,235,255,${cr})`; c.lineWidth = 10; c.beginPath(); c.arc(X, Y, R, 0, TAU); c.stroke(); c.restore(); }
+  // a tiny explorer drifts across the edge and is gone
+  const cu = uu(t, Q.cross - .7, 1.7, EZ.io); if (cu > 0 && cu < 1) { const an = -.9, d = lerp(R * 4.2, R * .4, cu), s = .26 * (1 - cl((R * 1.0 - d) / (R * .6))); if (s > .01) { c.save(); c.translate(X + Math.cos(an) * d, Y + Math.sin(an) * d); c.rotate(cu * 2); c.scale(s, s); astro(c, { T, eyes: 1, mood: 'o', armL: 1.6, armR: 1.6, rim: 1, rd: [-.6, .8] }); c.restore(); } }
+  // light rays, integrated around a real Schwarzschild black hole
+  const lu = t - (Q.light - .55); if (lu > 0) { c.save(); c.globalCompositeOperation = 'lighter'; c.lineCap = 'round'; c.lineJoin = 'round'; const speed = 15;
+    for (const p of PATHS) { const end = p.L[p.L.length - 1], head = Math.min(lu * speed, end), col = p.cap ? '255,170,90' : '255,244,214'; const fg = c.createLinearGradient(X + 1.5 * px, 0, X + 5.5 * px, 0); fg.addColorStop(0, `rgba(${col},.85)`); fg.addColorStop(1, `rgba(${col},0)`); c.strokeStyle = fg; c.lineWidth = 3.5; c.beginPath(); let first = true; for (let s2 = 0; s2 <= head; s2 += .12) { const q = along(p, s2); first ? c.moveTo(X + q[0] * px, Y + q[1] * px) : c.lineTo(X + q[0] * px, Y + q[1] * px); first = false; } c.stroke();
+      const hf = p.cap ? 1 - cl((lu * speed - end) / 1.2) : 1; if (hf > 0) { const q = along(p, head); if (q[0] < 5.5) glow(c, X + q[0] * px, Y + q[1] * px, 30, col, hf); } } c.restore(); }
+  c.restore();
+  label(c, txt, 'EVENT HORIZON', X + R * .707 * z, Y - R * .707 * z, X + 330, Y - 330, uu(t, Q.horizon - .2, 1.1), { sub: 'THE POINT OF NO RETURN', subCol: '#9fe9ff' });
+  label(c, txt, 'LIGHT', X - 6.5 * px, Y - 4.4 * px, X - 5.6 * px, Y - 4.4 * px - 70, uu(t, Q.light + .1, 1.0), { left: 1, size: 30 }); }
+const SHOTS = [[0, Q.B2, shot1], [Q.B2, Q.B3, shot2], [Q.B3, 99, shot3]];
+const c = st.c;
+expose(st, t => { let cur = SHOTS.findIndex(s => t >= s[0] && t < s[1]); const [t0, t1, f] = SHOTS[cur], nb = SHOTS[cur + 1], X = .22;
+  ag.setTransform(sc, 0, 0, sc, 0, 0); ag.globalCompositeOperation = 'source-over'; ag.globalAlpha = 1; f(ag, t); c.drawImage(A, 0, 0, W, H);
+  // whip transition: next shot slides in over the last 0.22 s
+  if (nb && t > nb[0] - X) { const u = EZ.io(cl((t - (nb[0] - X)) / X)); bg2.setTransform(sc, 0, 0, sc, 0, 0); bg2.globalCompositeOperation = 'source-over'; bg2.globalAlpha = 1; nb[2](bg2, t); c.save(); c.globalAlpha = u; c.drawImage(B, 0, 0, W, H); c.restore(); }
+  if (t0 > 0 && t < t0 + X) { c.save(); c.globalCompositeOperation = 'lighter'; c.fillStyle = `rgba(255,220,200,${.25 * (1 - (t - t0) / X)})`; c.fillRect(0, 0, W, H); c.restore(); }
+  const v = c.createRadialGradient(960, 540, 560, 960, 540, 1250); v.addColorStop(0, 'rgba(0,0,10,0)'); v.addColorStop(1, 'rgba(0,0,10,.55)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
+  const fo = uu(t, Q.END - .5, .5); if (fo > 0) { c.fillStyle = `rgba(0,0,0,${fo})`; c.fillRect(0, 0, W, H); } });
+</script></body></html>

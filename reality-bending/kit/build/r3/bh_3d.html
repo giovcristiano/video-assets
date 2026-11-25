@@ -1,0 +1,98 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="out"></canvas><script type="module">
+// LOOK B: "Ray-traced" — every pixel of the black hole is a light ray bent by Schwarzschild gravity; 3D chibi astronaut lit by the disk
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { RoundedBoxGeometry } from 'three/addons/geometries/RoundedBoxGeometry.js';
+import { W, H, TAU, cl, lerp, EZ, uu, rng, stage, fonts, expose, txt } from '/common.js';
+import { Q, photonPaths, along } from '/bhcommon.js';
+const qs = new URLSearchParams(location.search), sc = +qs.get('sc') || 1, IR = +qs.get('ir') || 1, st = stage(sc); await fonts(['Inter', 'InterL']);
+const RW = Math.round(1920 * IR), RH = Math.round(1080 * IR), gl = new THREE.WebGLRenderer({ antialias: true, preserveDrawingBuffer: true }); gl.setSize(RW, RH, false); gl.toneMapping = THREE.ACESFilmicToneMapping; gl.toneMappingExposure = 1.0; gl.outputColorSpace = THREE.SRGBColorSpace;
+const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(36, 16 / 9, .05, 400);
+// ---------- sky texture (equirectangular): nebula clouds + milky band, used by the ray tracer and for reflections
+const SKW = 2048, SKH = 1024, skc = document.createElement('canvas'); skc.width = SKW; skc.height = SKH; { const g = skc.getContext('2d'), R = rng(7); g.fillStyle = '#04051a'; g.fillRect(0, 0, SKW, SKH);
+  g.filter = 'blur(36px)'; for (const [x, y, r, col, a] of [[300, 560, 380, '86,40,160', .55], [800, 380, 300, '40,70,180', .5], [1250, 620, 420, '130,40,150', .45], [1700, 470, 360, '30,110,170', .4], [1950, 580, 300, '120,60,170', .4], [560, 700, 260, '170,60,140', .3], [1450, 300, 240, '60,60,200', .35]]) { const gr = g.createRadialGradient(x, y, 0, x, y, r); gr.addColorStop(0, `rgba(${col},${a})`); gr.addColorStop(1, `rgba(${col},0)`); g.fillStyle = gr; g.fillRect(x - r, y - r, 2 * r, 2 * r); }
+  g.filter = 'blur(10px)'; for (let i = 0; i < 2200; i++) { const x = R() * SKW, y = 512 + (R() + R() + R() - 1.5) * 90 + 60 * Math.sin(x / SKW * TAU), r = 2 + R() * 9; g.fillStyle = `rgba(${R() < .5 ? '210,200,255' : '255,220,200'},${.03 + R() * .05})`; g.beginPath(); g.arc(x, y, r, 0, TAU); g.fill(); }
+  g.filter = 'blur(16px)'; for (let i = 0; i < 40; i++) { g.fillStyle = 'rgba(2,2,12,.4)'; g.beginPath(); g.ellipse(R() * SKW, 512 + (R() - .5) * 160, 60 + R() * 140, 10 + R() * 20, (R() - .5) * .4, 0, TAU); g.fill(); } g.filter = 'none'; }
+const skyTex = new THREE.CanvasTexture(skc); skyTex.colorSpace = THREE.SRGBColorSpace; skyTex.wrapS = THREE.RepeatWrapping; skyTex.minFilter = THREE.LinearFilter; skyTex.mapping = THREE.EquirectangularReflectionMapping;
+const pm = new THREE.PMREMGenerator(gl); scene.environment = pm.fromEquirectangular(skyTex).texture;
+const nzc = document.createElement('canvas'); nzc.width = nzc.height = 256; { const g = nzc.getContext('2d'), d = g.createImageData(256, 256), R = rng(9); for (let i = 0; i < 65536; i++) { const v = R() * 255; d.data[i * 4] = d.data[i * 4 + 1] = d.data[i * 4 + 2] = v; d.data[i * 4 + 3] = 255; } g.putImageData(d, 0, 0); } const nzTex = new THREE.CanvasTexture(nzc); nzTex.wrapS = nzTex.wrapT = THREE.RepeatWrapping;
+// ---------- the ray tracer, drawn as a full-screen background quad
+const U = { uCam: { value: new THREE.Vector3() }, uR: { value: new THREE.Vector3() }, uU: { value: new THREE.Vector3() }, uF: { value: new THREE.Vector3() }, uTan: { value: Math.tan(18 * Math.PI / 180) }, uAsp: { value: 16 / 9 }, uM: { value: new THREE.Matrix3() }, uDisk: { value: 0 }, uT: { value: 0 }, uSky: { value: skyTex }, uNz: { value: nzTex }, uRout: { value: 10 } };
+const bhMat = new THREE.ShaderMaterial({ uniforms: U, depthTest: false, depthWrite: false, vertexShader: 'varying vec2 vU;void main(){vU=position.xy;gl_Position=vec4(position.xy,1.,1.);}',
+  fragmentShader: `precision highp float; varying vec2 vU; uniform vec3 uCam,uR,uU,uF; uniform float uTan,uAsp,uDisk,uT,uRout; uniform mat3 uM; uniform sampler2D uSky,uNz;
+  float h31(vec3 p){p=fract(p*vec3(.1031,.1030,.0973));p+=dot(p,p.yxz+33.33);return fract((p.x+p.y)*p.z);}
+  vec3 stars(vec3 d){ vec3 c=vec3(0.); for(int L=0;L<2;L++){ float s=L==0?160.:420.; vec3 p=d*s; vec3 id=floor(p); vec3 f=fract(p)-.5; float h=h31(id); float th=L==0?.94:.975; if(h>th){ vec3 o=(vec3(h31(id+1.),h31(id+2.),h31(id+3.))-.5)*.6; float r=length(f-o); float b=smoothstep(.16,.0,r)*(.5+.5*h31(id+7.)); vec3 tint=mix(vec3(.75,.82,1.),vec3(1.,.86,.7),h31(id+9.)); c+=tint*b*(L==0?1.6:.9);} } return c; }
+  vec3 sky(vec3 d){ float u=atan(d.z,d.x)/6.2831853+.5, v=acos(clamp(d.y,-1.,1.))/3.1415927; vec3 n=pow(texture2D(uSky,vec2(u,v)).rgb,vec3(1.5))*2.6; return n+stars(d); }
+  vec3 bb(float t){ t=clamp(t,0.,1.); vec3 c=mix(vec3(1.,.2,.03),vec3(1.,.6,.22),t); return mix(c,vec3(1.,.93,.82),smoothstep(.72,1.,t)); }
+  void main(){ vec3 rd=normalize(uF+vU.x*uAsp*uTan*uR+vU.y*uTan*uU); vec3 p=uM*uCam, v=uM*rd; vec3 col=vec3(0.); float al=0.; float h2=dot(cross(p,v),cross(p,v)); bool cap=false;
+    for(int i=0;i<230;i++){ float r=length(p); if(r<1.){cap=true;break;} float dt=clamp(.045*r*r/(r+3.),.012,2.2); vec3 a=-1.5*h2*p/pow(r,5.); vec3 v2=v+a*dt; vec3 p2=p+v2*dt;
+      if(p.y*p2.y<0.){ float f=p.y/(p.y-p2.y); vec3 q=mix(p,p2,f); float rq=length(q.xz); if(rq>3.&&rq<uRout){ float w=sqrt(.5/rq); float an=-uT*w*1.5; vec2 qq=mat2(cos(an),-sin(an),sin(an),cos(an))*q.xz;
+        float n1=texture2D(uNz,qq*.011+.5).r, n2=texture2D(uNz,qq*.03+.2).r; float bands=.5+.5*sin(rq*4.4+n1*5.+n2*2.); float tex=mix(.45,1.2,bands)*(.8+.4*n2);
+        float x=3./rq; float tmp=pow(x,.75)*pow(max(1.-sqrt(x),0.),.25)*2.6; vec3 vel=normalize(vec3(-q.z,0.,q.x))*w; vec3 nd=-normalize(v2); float g=sqrt(1.-w*w)/(1.-dot(vel,nd)); float I=pow(g,3.)*tmp*tex;
+        float edge=smoothstep(3.,3.25,rq)*(1.-smoothstep(uRout*.5,uRout,rq)); col+=(1.-al)*bb(tmp*g*.8)*min(I,3.)*edge*uDisk*.6; al+=(1.-al)*clamp(I*.6,0.,.94)*edge*uDisk; } }
+      p=p2; v=v2; if(r>70.&&dot(p,v)>0.) break; }
+    if(!cap){ vec3 d=normalize(transpose(uM)*v); col+=(1.-al)*sky(d); }
+    gl_FragColor=vec4(col,1.); }` });
+const quad = new THREE.Mesh(new THREE.PlaneGeometry(2, 2), bhMat); quad.frustumCulled = false; quad.renderOrder = -10; scene.add(quad);
+// ---------- lights
+const hemi = new THREE.HemisphereLight(0xffffff, 0x3a3050, .8); scene.add(hemi); const key = new THREE.DirectionalLight(0xffffff, 1.7); scene.add(key); scene.add(key.target); const diskL = new THREE.PointLight(0xffa060, 0, 0, 0); scene.add(diskL); const rimL = new THREE.DirectionalLight(0x9f7bff, 1.2); scene.add(rimL); scene.add(rimL.target);
+// ---------- astronaut (chibi), 1 unit = helmet radius
+const S = (c, o = {}) => new THREE.MeshStandardMaterial({ color: c, roughness: .42, metalness: 0, ...o }), add = (g, m, x, y, z, p) => { const o = new THREE.Mesh(g, m); o.position.set(x, y, z); p.add(o); return o; };
+const SUIT = S(0xf2f4ff, { roughness: .5 }), GOLD = S(0xffc95a, { roughness: .3, metalness: .6 }), NAVY = S(0x4a4f9e, { roughness: .55 }), SKIN = S(0xffcfae, { roughness: .65, emissive: 0x2a1208 }), DARK = S(0x1b1840, { roughness: .2 });
+const astro = new THREE.Group(), head = new THREE.Group(); astro.add(head); head.position.set(0, .55, 0);
+{ const g = new THREE.SphereGeometry(1, 64, 48), pos = g.attributes.position, idx = g.index.array, keep = [], cap = []; for (let i = 0; i < idx.length; i += 3) { let z = 0, y = 0; for (let k = 0; k < 3; k++) { z += pos.getZ(idx[i + k]); y += pos.getY(idx[i + k]); } z /= 3; y /= 3; const inV = (z > .6 && y > -.6); (inV ? cap : keep).push(idx[i], idx[i + 1], idx[i + 2]); }
+  const shell = g.clone(); shell.setIndex(keep); add(shell, SUIT, 0, 0, 0, head); const vis = g.clone(); vis.setIndex(cap); add(vis, new THREE.MeshPhysicalMaterial({ color: 0xcfe0ff, roughness: .04, metalness: 0, transparent: true, opacity: .1, clearcoat: 1, envMapIntensity: .9, depthWrite: false }), 0, 0, 0, head).scale.setScalar(1.004);
+  const rim = add(new THREE.TorusGeometry(.8, .055, 16, 64), GOLD, 0, .05, .6, head); }
+const face = new THREE.Group(); head.add(face); face.position.set(0, .0, .05); add(new THREE.SphereGeometry(.74, 48, 32), SKIN, 0, 0, 0, face); { const hair = add(new THREE.SphereGeometry(.76, 48, 24, 0, TAU, 0, 1.05), S(0x3a2550, { roughness: .8 }), 0, .05, 0, face); hair.rotation.x = -.42; }
+const eyes = []; for (const x of [-.25, .25]) { const e = add(new THREE.SphereGeometry(.085, 20, 14), DARK, x, -.02, .7, face); e.scale.set(1, 1.25, .5); eyes.push(e); add(new THREE.SphereGeometry(.024, 10, 8), new THREE.MeshBasicMaterial({ color: 0xffffff }), x - .025, .03, .745, face); const ck = add(new THREE.SphereGeometry(.11, 16, 10), S(0xff8fa3, { roughness: .9 }), x * 1.55, -.24, .62, face); ck.scale.set(1, .7, .35); }
+const mouth = add(new THREE.SphereGeometry(.07, 16, 10), S(0x6b2a3e, { roughness: .6 }), 0, -.34, .67, face); mouth.scale.set(1, .75, .4);
+add(new THREE.CylinderGeometry(.025, .025, .5, 8), S(0xaab2df), .55, .95, -.1, head).rotation.z = -.35; const ant = add(new THREE.SphereGeometry(.09, 16, 12), new THREE.MeshStandardMaterial({ color: 0xffc95a, emissive: 0xffb040, emissiveIntensity: 2.2 }), .64, 1.2, -.1, head);
+add(new THREE.TorusGeometry(.62, .12, 16, 40), S(0xdfe3f7), 0, -.42, 0, astro).rotation.x = Math.PI / 2;
+const torso = add(new THREE.CapsuleGeometry(.56, .5, 12, 32), SUIT, 0, -1.05, 0, astro); torso.scale.set(1, 1, .82);
+add(new RoundedBoxGeometry(.62, .34, .12, 4, .05), S(0x3a4185, { roughness: .35 }), 0, -.92, .46, astro); const leds = []; for (const [i, c] of [[0, 0x62f2ff], [1, 0xffc95a], [2, 0xff6fb5]]) leds.push(add(new THREE.SphereGeometry(.045, 12, 8), new THREE.MeshStandardMaterial({ color: c, emissive: c, emissiveIntensity: 3 }), -.17 + i * .17, -.92, .53, astro));
+add(new THREE.CylinderGeometry(.6, .6, .12, 32), S(0xdde1f6), 0, -1.48, 0, astro); add(new RoundedBoxGeometry(1.2, 1.05, .5, 5, .18), S(0xc9cfee), 0, -.95, -.55, astro); for (const x of [-.6, .6]) add(new THREE.CapsuleGeometry(.12, .6, 8, 16), GOLD, x, -.95, -.55, astro);
+const limb = (x, y, len, r, mat, endMat, endR) => { const g = new THREE.Group(); g.position.set(x, y, 0); astro.add(g); add(new THREE.CapsuleGeometry(r, len, 8, 20), mat, 0, -len / 2 - r * .4, 0, g); add(new THREE.SphereGeometry(endR, 20, 14), endMat, 0, -len - r * .9, 0, g); return g; };
+const armL = limb(-.6, -.78, .5, .16, SUIT, NAVY, .2), armR = limb(.6, -.78, .5, .16, SUIT, NAVY, .2), legL = limb(-.26, -1.55, .42, .2, SUIT, NAVY, .25), legR = limb(.26, -1.55, .42, .2, SUIT, NAVY, .25); for (const l of [legL, legR]) l.children[1].scale.set(1.05, .75, 1.35);
+scene.add(astro);
+scene.traverse(o => { if (o.material && o.material.isMeshStandardMaterial && !o.material.isMeshPhysicalMaterial) o.material.envMapIntensity = .3; });
+// ---------- ship
+const shipG = new THREE.Group(); { add(new THREE.CapsuleGeometry(.6, 2.4, 10, 24), S(0xeef1ff), 0, 0, 0, shipG).rotation.z = Math.PI / 2; add(new THREE.ConeGeometry(.6, 1.1, 24), S(0xd6dbf4), 2.25, 0, 0, shipG).rotation.z = -Math.PI / 2; for (const s of [-1, 1]) { const w = add(new RoundedBoxGeometry(1.4, .1, 1.1, 3, .04), NAVY, -.9, 0, s * .9, shipG); w.rotation.y = s * .3; } for (let i = 0; i < 3; i++) add(new THREE.SphereGeometry(.15, 12, 8), new THREE.MeshStandardMaterial({ color: 0xffd98a, emissive: 0xffc860, emissiveIntensity: 2 }), -.4 + i * .5, .15, .5, shipG); add(new THREE.CylinderGeometry(.45, .55, .6, 20), S(0x8f96c8), -1.8, 0, 0, shipG).rotation.z = Math.PI / 2; } scene.add(shipG);
+shipG.traverse(o => { if (o.material && o.material.isMeshStandardMaterial) o.material.envMapIntensity = .3; });
+// ---------- post
+const comp = new EffectComposer(gl); comp.setSize(RW, RH); comp.addPass(new RenderPass(scene, cam)); const bloom = new UnrealBloomPass(new THREE.Vector2(RW, RH), .5, .5, .9); comp.addPass(bloom); comp.addPass(new OutputPass());
+const tilt = new THREE.Matrix4().makeRotationX(-.12), M3 = new THREE.Matrix3().setFromMatrix4(tilt); U.uM.value.copy(M3); // world -> black-hole frame
+const BS = [-6.4, -4.8, -3.6, -2.2, 2.2, 3.6, 4.8, 6.4], PATHS = photonPaths(BS, 16, 16);
+const c = st.c, V3 = (x, y, z) => new THREE.Vector3(x, y, z), lerpV = (a, b, u) => a.clone().lerp(b, u);
+function pose(o) { astro.position.copy(o.pos); astro.rotation.set(o.rx || 0, o.ry || 0, o.rz || 0); astro.scale.setScalar(o.s || 1); head.rotation.set(o.hx || 0, o.hy || 0, o.hz || 0); face.position.x = (o.lx || 0) * .05; face.rotation.y = (o.lx || 0) * .42; armL.rotation.z = -(o.aL ?? .3); armR.rotation.z = o.aR ?? .3; legL.rotation.z = -(o.lL || 0); legR.rotation.z = o.lR || 0; eyes.forEach(e => e.scale.y = 1.25 * Math.max(.12, o.eyes ?? 1)); mouth.scale.set(o.mo ? .9 : 1.3, o.mo ? 1.2 : .35, .4); }
+function setCam(p, look) { cam.position.copy(p); cam.lookAt(look); cam.updateMatrixWorld(); const e = cam.matrixWorld.elements; U.uR.value.set(e[0], e[1], e[2]); U.uU.value.set(e[4], e[5], e[6]); U.uF.value.set(-e[8], -e[9], -e[10]); U.uCam.value.copy(p); U.uTan.value = Math.tan(cam.fov / 2 * Math.PI / 180); }
+const proj = v => { const q = v.clone().project(cam); return [(q.x * .5 + .5) * W, (-q.y * .5 + .5) * H, q.z]; };
+function label(s, ax, ay, lx, ly, a, sub, left) { if (a <= 0) return; const u = cl(a * 1.6); c.save(); c.globalAlpha = cl(a * 2); c.strokeStyle = 'rgba(255,255,255,.85)'; c.lineWidth = 2; c.fillStyle = '#fff'; c.beginPath(); c.arc(ax, ay, 5, 0, TAU); c.fill(); c.beginPath(); c.moveTo(ax, ay); c.lineTo(lerp(ax, lx, u), lerp(ay, ly, u)); if (u >= 1) c.lineTo(lx + (left ? -1 : 1) * 40 * cl(a * 1.6 - 1), ly); c.stroke(); c.restore();
+  txt(c, s, lx + (left ? -52 : 52), ly + 10, { font: 'Inter', w: 600, size: 30, sp: 8, align: left ? 'right' : 'left', a: cl(a * 1.6 - .8), sh: [0, 2, 'rgba(0,0,0,.6)', 12] }); if (sub) txt(c, sub, lx + (left ? -52 : 52), ly + 44, { font: 'InterL', w: 300, size: 20, sp: 5, align: left ? 'right' : 'left', a: cl(a * 1.6 - 1), col: '#ffc98a' }); }
+expose(st, t => {
+  U.uT.value = t; let disk = .1, shot = t < Q.B2 ? 1 : t < Q.B3 ? 2 : 3; for (const l of leds) l.material.emissiveIntensity = 2.2 + Math.sin(t * 3 + l.position.x * 9); ant.material.emissiveIntensity = 1.8 + .8 * Math.sin(t * 4);
+  if (shot === 1) { disk = lerp(.12, 1, uu(t, Q.ring - .15, 1.2)); const A = V3(-.6, .4, 24), pan = uu(t, 5.45, 1.9, EZ.io);
+    pose({ pos: V3(A.x, A.y + .08 * Math.sin(t * 1.3), A.z), ry: lerp(Math.PI, 1.15, pan) + .06 * Math.sin(t * .6), rz: .05 * Math.sin(t * .7), hy: lerp(0, -.45, pan), lx: -pan, hx: lerp(.0, .25, uu(t, Q.nothing, .6)) * (1 - pan) - .05 * pan, eyes: t < Q.eyes - .05 ? 0 : uu(t, Q.eyes - .05, .18) * ((t > 3.2 && t < 3.34) || (t > 8.6 && t < 8.74) ? .1 : 1), mo: t > Q.nothing, aL: .35 + .12 * Math.sin(t * 1.1) + .5 * uu(t, Q.no1, .6), aR: .35 + .12 * Math.sin(t * 1.3 + 1) + .5 * uu(t, Q.no1, .6), lL: .1 * Math.sin(t * 1.4), lR: -.08 * Math.sin(t * 1.2) });
+    const c0 = V3(A.x + .2, A.y + .9, A.z - 7.2), c1 = V3(A.x + 6.1, A.y + 1.5, A.z + 6.6), cp = lerpV(c0, c1, pan); cp.x += .35 * Math.sin(t * .5) * (1 - pan); const l0 = V3(A.x + .4, A.y - .2, A.z + 3), l1 = V3(A.x - 4.2, A.y - .6, A.z - 9); setCam(cp, lerpV(l0, l1, pan));
+    const su = uu(t, 0, 7, EZ.lin); shipG.visible = true; shipG.position.set(A.x - 7.5 - 3 * su, A.y + 3.2 + 1.4 * su, A.z + 13 + 16 * su); shipG.rotation.set(.2, .5 + .2 * su, .15);
+    key.position.copy(A).add(V3(-4, 6, 3)); key.target.position.copy(A); rimL.position.copy(A).add(V3(5, 2, -4)); rimL.target.position.copy(A); diskL.position.set(0, 1, 0); diskL.intensity = 90 * disk * disk; diskL.distance = 0; diskL.decay = 2; }
+  if (shot === 2) { disk = 1; const f = uu(t, Q.B2 - .2, 2.4, EZ.i), P0 = V3(-1, 3.8, 15), P1 = V3(-.3, 1.5, 9.5), pos = lerpV(P0, P1, f); shipG.visible = false;
+    pose({ pos, rx: .5 + t * 1.4, rz: .3 + t * .9, ry: 0, eyes: 1, mo: 1, aL: 1.9 + .5 * Math.sin(t * 7), aR: 2.1 + .5 * Math.sin(t * 6 + 1), lL: .5 * Math.sin(t * 5), lR: -.4 * Math.sin(t * 5.5), s: .9 });
+    setCam(lerpV(V3(-1.4, 7.6, 21), V3(-.8, 5.6, 15.5), f), lerpV(V3(-.5, 1.2, 8), V3(0, 0, 0), f)); key.position.copy(pos).add(V3(-3, 5, 4)); key.target.position.copy(pos); diskL.position.set(0, 1, 0); diskL.intensity = 70; }
+  if (shot === 3) { disk = 1; shipG.visible = false; const z = uu(t, Q.B3, 7, EZ.io); astro.visible = false; setCam(V3(0, 31 - 2 * z, 9 - 1 * z), V3(0, 0, .3)); }
+  astro.visible = shot !== 3; U.uDisk.value = disk;
+  comp.render(); c.imageSmoothingQuality = 'high'; c.drawImage(gl.domElement, 0, 0, W, H);
+  if (shot === 3) { // labels + light paths projected onto the disk plane
+    const hp = proj(new THREE.Vector3(2.6 * .707, 0, -2.6 * .707).applyMatrix4(tilt.clone().invert())); label('EVENT HORIZON', hp[0], hp[1], hp[0] + 260, hp[1] - 230, uu(t, Q.horizon - .2, 1.1), 'THE POINT OF NO RETURN');
+    const lu = t - (Q.light - .55); if (lu > 0) { c.save(); c.globalCompositeOperation = 'lighter'; c.lineCap = 'round'; const inv = tilt.clone().invert();
+      for (const p of PATHS) { const end = p.L[p.L.length - 1], head = Math.min(lu * 15, end); let first = true; c.beginPath(); for (let s2 = 0; s2 <= head; s2 += .15) { const q = along(p, s2); if (Math.hypot(q[0], q[1]) < 2.7) break; const sp = proj(new THREE.Vector3(q[0], 0, q[1]).applyMatrix4(inv)); first ? c.moveTo(sp[0], sp[1]) : c.lineTo(sp[0], sp[1]); first = false; } const fg = c.createLinearGradient(1080, 0, 1500, 0); fg.addColorStop(0, p.cap ? 'rgba(255,180,100,.9)' : 'rgba(255,244,220,.9)'); fg.addColorStop(1, 'rgba(255,244,220,0)'); c.strokeStyle = fg; c.lineWidth = 3; c.stroke();
+        const q = along(p, head); if (Math.hypot(q[0], q[1]) >= 2.7 && q[0] < 4) { const sp = proj(new THREE.Vector3(q[0], 0, q[1]).applyMatrix4(inv)), gr = c.createRadialGradient(sp[0], sp[1], 0, sp[0], sp[1], 26); gr.addColorStop(0, 'rgba(255,240,210,.95)'); gr.addColorStop(1, 'rgba(255,240,210,0)'); c.fillStyle = gr; c.fillRect(sp[0] - 26, sp[1] - 26, 52, 52); } } c.restore();
+      const lp = proj(new THREE.Vector3(-11, 0, -6.4).applyMatrix4(inv)); label('LIGHT', lp[0], lp[1], lp[0] + 40, lp[1] - 90, uu(t, Q.light + .1, 1.0)); } }
+  const v = c.createRadialGradient(960, 540, 600, 960, 540, 1250); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.5)'); c.fillStyle = v; c.fillRect(0, 0, W, H);
+  if (t > Q.B2 - .12 && t < Q.B2 + .18 || t > Q.B3 - .12 && t < Q.B3 + .18) { const b = t < Q.B3 - 1 ? Q.B2 : Q.B3, a = 1 - Math.abs(t - b - .03) / .15; c.fillStyle = `rgba(255,235,215,${.5 * cl(a)})`; c.fillRect(0, 0, W, H); }
+  const fo = uu(t, Q.END - .5, .5); if (fo > 0) { c.fillStyle = `rgba(0,0,0,${fo})`; c.fillRect(0, 0, W, H); } });
+</script></body></html>

@@ -21,9 +21,10 @@ async def main():
                 cols=min(len(ts),2); rows=-(-len(ts)//cols)
                 subprocess.run(['ffmpeg','-nostdin','-loglevel','error','-y','-i','/tmp/sh_%03d.jpg','-vf',f'scale=960:540,tile={cols}x{rows}','-frames:v','1',out],check=True)
             else:
-                final=sys.argv[3]; tmp=final.replace('.mp4','.tmp.mp4'); N=222
-                ff=subprocess.Popen(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','image2pipe','-vcodec','mjpeg','-framerate','30','-i','-','-vf','scale=2560:1440:flags=lanczos:in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709','-c:v','libx264','-preset','medium','-crf','12','-g','15','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-r','30',tmp],stdin=subprocess.PIPE)
-                for f in range(N):
+                final=sys.argv[3]; tmp=final.replace('.mp4','.tmp.mp4'); N=int(os.environ.get('NF','222'))
+                ff=subprocess.Popen(['ffmpeg','-hide_banner','-loglevel','error','-y','-f','image2pipe','-vcodec','mjpeg','-framerate','30','-i','-','-vf','scale=2560:1440:flags=lanczos:in_range=pc:out_range=tv:in_color_matrix=bt601:out_color_matrix=bt709','-c:v','libx264','-preset','medium','-crf',os.environ.get('CRF','12'),'-g','15','-pix_fmt','yuv420p','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-r','30',tmp],stdin=subprocess.PIPE)
+                F0=int(os.environ.get('F0','0'))
+                for f in range(F0,F0+N):
                     d=await asyncio.wait_for(pg.evaluate(f'frame({f},.97)'),timeout=240); ff.stdin.write(base64.b64decode(d.split(',',1)[1]))
                 ff.stdin.close()
                 if ff.wait()==0: os.rename(tmp,final); print('done',page,flush=True)
