@@ -4,7 +4,7 @@ Finished videos for the earnd channel (study timers with the chef). Video files 
 
 ## Upload these (current versions)
 
-All have the headphone mix: clean music, rain and fire soft and in the background, and (from 25 Nov 2026) the clean echo without the hiss. Log in to GitHub, then open the link.
+All have the headphone mix: clean music, rain and fire soft and in the background, the clean echo without the hiss, and (videos 1-5, from 25 Nov 2026 evening) soft chords and a gentle centred bass. Log in to GitHub, then open the link.
 
 | # | Video | File | Length | Size | Download |
 | --- | --- | --- | --- | --- | --- |
@@ -43,5 +43,9 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-14-dumplings-on-the-rooftop-2-hours.mp4`: `7cb34abb7b04756aaed37fc9d5a66d7615fec54b0a519bbaee1c00a0b0f06c96` (302,152,465 bytes)
 - `earnd-15-pancakes-at-sunrise-3-hours.mp4`: `f53876cd4c44609c53657a9e5807aa097c999e7e7c9b61505f0ac0814858dae8` (396,321,826 bytes)
 - `earnd-16-the-tea-house-in-spring-4-hours.mp4`: `dff4d44e1974257959ac2ca400da352fd82331b65926b997732133e281267b9f` (627,500,009 bytes)
+
+## Thumbnails
+
+Folder `thumbnails/`: 1 to 3 per video, 1920x1080, no text and no timer, just frames from the video (`-1-scene`, `-2-close` on the food, `-3-chef`). `contact.jpg` shows them all.
 
 The engine, stills, prompts, skill and upload kit are on the branch `earnd-kit`. The upload kit page: https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
