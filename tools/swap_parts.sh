@@ -4,12 +4,13 @@
 # Renders the given parts, cuts the master's video stream back into its ten parts at the part boundaries (stream copy: every part starts
 # on a keyframe because the parts were encoded separately), swaps the new ones in, joins with -c copy and puts the master's own audio back
 # (stream copy), with the picture starting where it did before. Writes <Master>.new.mp4; the caller checks it and moves it into place.
-set -e; R=$1; M=$R/$2; shift 2; cd $R; W=$R/rm/out/swap; rm -rf $W; mkdir -p $W $R/rm/out/rsf
+set -e; R=$1; M=$R/$2; shift 2; cd $R; W=$R/rm/out/swap; mkdir -p $W $R/rm/out/rsf; rm -f $W/seg_*.mp4 $W/video.mp4 $W/all.txt   # a new_<n>.mp4 left by an interrupted run is reused
 while pgrep -f "node render_full.mjs" > /dev/null; do sleep 5; done
 for n in "$@"; do
+  [ -f $W/new_$n.mp4 ] && { echo "part $n: already rendered, reusing"; continue; }
   rm -rf rm/out/rsf/p$n; (cd rm && H1_VOICE=vincent node render_full.mjs RSP$n 1 out/rsf/p$n 600 > out/rsf/p$n.log 2>&1) || { echo "RENDER FAILED part $n"; tail -5 rm/out/rsf/p$n.log | cut -c1-300; exit 1; }
   pkill -f chrome-headless-shell 2>/dev/null || true; sleep 2
-  (cd rm/out/rsf && rm -f p$n.txt && for f in p$n/c*.mp4; do echo "file '$f'" >> p$n.txt; done && ffmpeg -v error -y -f concat -safe 0 -i p$n.txt -c copy $W/new_$n.mp4 && rm -rf p$n p$n.txt)
+  (cd rm/out/rsf && rm -f p$n.txt && for f in p$n/c*.mp4; do echo "file '$f'" >> p$n.txt; done && ffmpeg -v error -y -f concat -safe 0 -i p$n.txt -c copy $W/new_$n.tmp.mp4 && mv $W/new_$n.tmp.mp4 $W/new_$n.mp4 && rm -rf p$n p$n.txt)
   echo "part $n rendered $(date +%H:%M)"
 done
 FR=$(python3 -c "
