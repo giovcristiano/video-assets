@@ -45,6 +45,15 @@ Round 2 was rejected too. These nine share no drawing code: each is its own rend
 - [8. Living Map](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_8_Living_Map_1440p.mp4)
 - [9. Clay StopMotion](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round3/Engine_9_Clay_StopMotion_1440p.mp4)
 
+### Style round 4: three space/quantum looks on the black hole sample (25 Nov 2026)
+
+The first 21.4 seconds of "How Long Could You Survive in a Black Hole?" (wake up, the black hole appears, falling in, the event horizon) with the existing Trevor narration, made three ways. 2560x1440, 30 fps, CRF 10. The light paths in the horizon shot are computed from the Schwarzschild photon-orbit equation, not drawn by hand.
+
+- [All three back to back (1:04)](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round4/All_3_Looks_Reel_1440p.mp4) · [comparison sheet](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round4/All_3_Looks_Sheet.jpg)
+- [A. Cosmic Flat](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round4/Look_A_Cosmic_Flat_1440p.mp4): polished flat-vector illustration in a deep-space palette
+- [B. Ray-traced 3D](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round4/Look_B_Raytraced_3D_1440p.mp4): ray-traced black hole (real gravitational lensing) and a 3D chibi astronaut
+- [C. Quantum Light](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round4/Look_C_Quantum_Light_1440p.mp4): everything made of glowing particles
+
 ## Video 2: "Every Version of You Already Exists (No, Seriously)", Neon 2 version
 
 Rebuilt shot by shot in the Neon 2 style on 23 Nov 2026.
