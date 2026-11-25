@@ -14,7 +14,8 @@ if [ -e "./$f" ] && [ "$HERE/out_full/$f" -ef "./$f" ]; then :; else mv -f "$HER
 python3 "$HERE/masters_readme.py" | grep -F "$f"
 git add README.md "$f"; git commit -q -m "earnd masters: $f
 
-Co-Authored-By: Claude <noreply@anthropic.com>"
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01AvzhmtgYdjZLm8u8BHHkn1"
 git -c push.negotiate=true push origin earnd-masters 2>&1 | tr '\r' '\n' | grep -v "^$" | tail -2
 python3 - "$f" <<'P'
 import json, subprocess, sys, os

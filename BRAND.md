@@ -9,7 +9,7 @@
 | `profile_pictures/` | 10 profile pictures, 800×800 PNG | **Pick: `profile_01_lamp.png`** (the chef on a warm lamp glow; reads clearly even at 48 px) |
 | `banners/` | 10 channel banners, 2560×1440 JPG | Everything important sits in the centre 1546×423 strip that every device shows. `banner_05_pizza.jpg` is Gio's pick: no chef, "Finish your work, then enjoy your meal." dead centre, the oven fire inside the strip |
 | `chef/` | the chef: original green-screen portrait, transparent sprite at native size (103×90) and at ×6 and ×10 | Scale only by whole numbers with nearest-neighbour, never smooth: he is pixel art |
-| `fonts/VT323.ttf` | the only font on screen (titles, dialogue, timer, thumbnails) | VT323 is free under the SIL Open Font License |
+| `fonts/VT323.ttf` | the only font on screen (titles, dialogue, timer) | VT323 is free under the SIL Open Font License |
 | `scene_paintings/` | the 18 painted scenes used so far (1280×720) | burger, cart, cocoa, ramen, pizza, c1-c3 (the dinner courses), pie, harbour, train, campfire, library, cider, xmas, rooftop, pancakes, teahouse |
 
 ## Name and channel text
@@ -67,6 +67,7 @@ Title "earnd" VT323 180 px white with a black shadow offset 8/8. Dialogue VT323 
 - He is the channel's face: **never redraw or regenerate him.** Use the files in `chef/`.
 - In videos he slides up in the bottom-left, bobs 6 px in steps (no smooth motion) and types 2 or 3 short lines in the parchment box at the top-left.
 - On banners he stands in the scene himself; never inside a frame or "photo".
+- On thumbnails he appears only as he does in the video (bottom-left, without his box), and not at all on the cart, where he is already in the painting.
 
 ### His voice (titles, descriptions, pinned comments and replies use it too)
 
@@ -78,12 +79,12 @@ Title "earnd" VT323 180 px white with a black shadow offset 8/8. Dialogue VT323 
 
 ## Sound
 
-Original music synthesised in code for each video (no library, no samples, no AI music service), different songs in every video: felt piano, music box, jazz trio, guitar, late-night keys, kalimba, harp, lo-fi, and folk (wooden flute and guitar). Rain and fire are soft and far in the background; music is the main focus. No vinyl crackle or hiss, and a dark, clean echo (the highs of the room die fast, so plucked notes never leave a hiss behind). Mixed for headphones first.
+Original music synthesised in code for each video (no library, no samples, no AI music service), different songs in every video: felt piano, music box, jazz trio, guitar, late-night keys, kalimba, harp, lo-fi, and folk (wooden flute and guitar); the first five videos have a soft pad and a gentle centred bass under bells and a light beat. Rain and fire are soft and far in the background; music is the main focus. No vinyl crackle or hiss, no buzzy held chords, no loud or deep bass, and a dark, clean echo (the highs of the room die fast, so plucked notes never leave a hiss behind). Mixed for headphones first.
 
 ## Never
 
 - AI-generated video footage. (Paintings are AI-painted stills; everything that moves is drawn in code.)
-- Text, letters, logos or readable signs inside a painting.
+- Text, letters, logos or readable signs inside a painting, and text or a timer on a thumbnail.
 - Busy left third, anything in the top-right corner, a reward that isn't the brightest thing.
 - Exclamation marks in the chef's lines; "earnd" with a capital E.
 
@@ -91,5 +92,6 @@ Original music synthesised in code for each video (no library, no samples, no AI
 
 - Full production kit (engine, prompts, upload kit, playbook): `earnd_channel_kit.zip`, and GitHub `giovcristiano/video-assets`, branch `earnd-kit`.
 - Finished videos: GitHub `giovcristiano/video-assets`, branch `earnd-masters`.
+- Thumbnails: the upload kit's `thumbnails/` folder (and `thumbnails/` on `earnd-masters`): 47 JPGs, 1920×1080, 1 to 3 per video, real frames from each video with **no text and no timer**: `-2-close` (close-up on the food, first pick), `-1-scene` (the whole frame), `-3-chef` (the chef where he stands in the video).
 - Upload kit page (every Studio field per video, Copy buttons): https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
 - The playbook for Claude: `SKILL.md` (save it as the `earnd-videos` skill).

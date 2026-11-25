@@ -85,6 +85,7 @@ EXTRA = {
     'pizza': dict(reward='pizza', intro=["It's nearly done, friend. Are you?", "Finish your work, and it's all yours.", 'Out of the oven in 60 minutes.'], amb=[('fire', dict(level=.015, roar=.85, crackle=.55, pops=.12, seed=16))], vid=4),
 }
 NSONGS = 24
+POOL = 'audio_h/soft_pool_' if ML.SOFT_CB else 'audio_h/pool_'   # the cache of the first five videos' songs follows the chords/bass switch
 import scenes2   # scenes 7-11: adds their pictures and effects to simple.SCENES
 EXTRA.update(scenes2.EXTRA)
 import scenes3   # scenes 12-16: same idea; their long sessions join scenes2.SESSIONS so session.py finds them
@@ -177,7 +178,7 @@ class Hour:
         # (palette, base): every video after the first five has its own, see earnd_music.LEDGER
         if mus: print('music', mus, len(EM.fill(mm, mus[0], 0, N - SR, base=mus[1])), 'songs', flush=True)
         while not mus and pos < N - 6 * SR:   # the first five videos: the shared 24-song pool (kept so they can be rebuilt as approved)
-            trk = np.load(f'audio_h/pool_{(v * 5 + j * 7) % NSONGS}.npy', mmap_mode='r'); e = min(N, pos + len(trk)); mm[pos:e] += np.asarray(trk[:e - pos], np.float32) * .62; pos += len(trk) - int(3.5 * SR); j += 1
+            trk = np.load(f'{POOL}{(v * 5 + j * 7) % NSONGS}.npy', mmap_mode='r'); e = min(N, pos + len(trk)); mm[pos:e] += np.asarray(trk[:e - pos], np.float32) * .62; pos += len(trk) - int(3.5 * SR); j += 1
         for lines, times, t_in, t_out in s.dlg:   # duck under the chef, then typing sounds
             a, e = int((t_in - .5) * SR), min(N, int((t_out + .5) * SR)); env = np.full(e - a, .6, np.float32); r = int(.5 * SR); env[:r] = np.linspace(1, .6, r); env[-r:] = np.linspace(.6, 1, r); mm[a:e] *= env[:, None]
         bed = amb2.loopable(s.ambience(int(183 * SR)), 3.0) * AMB_GAIN; bl = len(bed)
@@ -199,7 +200,7 @@ class Hour:
 
 def songs(which=None):
     for i in (which or range(NSONGS)):
-        f = f'audio_h/pool_{i}.npy'
+        f = f'{POOL}{i}.npy'
         if not os.path.exists(f): np.save(f, ML.song(i).astype(np.float32)); print('song', i, flush=True)
 
 

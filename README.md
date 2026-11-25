@@ -13,7 +13,8 @@ Made 24 Nov 2026. Eleven videos so far: seven 1-hour timers, the 3-hour three-co
   - `courses.py`, `courses3h.py`: the three-course dinner (preview and full three hours).
   - `earnd_music.py`: music palettes and the ledger of which video used which songs. `course_long.py`, `course_music.py`, `music_long.py`, `music.py`: the instruments and song writers.
   - `amb2.py`: rain and fire made of separate drops and crackles (not hiss).
-  - `thumbs.py`: thumbnails, profile picture, banners. `grid.py`: coordinate grid for placing effects.
+  - `cleanthumbs.py`: the thumbnails (clean frames from each video: close-up, scene, with the chef; no text, no timer) -> `upload_kit/thumbnails/` and `upload_kit/site/img/`. `thumbs.py`: profile picture, banners (and the retired text thumbnails). `grid.py`: coordinate grid for placing effects.
+  - `layers.py`: the layer ladder (silence, then one more part per clip) for finding a bad sound by ear. `softcb.py`: the soft chords and bass test clips (17, 18).
   - `v2.py v3.py v4.py v7.py common.py art.py styles.py scenes7.py hour.py audio2.py audio3.py`: older modules the engine still imports (parchment panel, typing sounds, text sprites).
 - `upload_kit/`: `source/content.py` + `build.py` + `template.html` build `site/index.html`; `site/captions/*.srt`; `site/img/` thumbnails, banners, profile picture; `text/` every field as plain text.
   Live page: https://claude.ai/artifact/LeXxnpNF6RWgBwtjtFVMtc
@@ -29,7 +30,7 @@ EARND_TEST=1 ./make_dinner.sh          # short test of the three-course video
 ./make_dinner.sh                       # the real three hours (about 50 min, about 1 GB)
 ./split_for_chat.sh out_full/earnd-three-course-dinner.mp4     # parts under 400 MiB + JOIN.txt
 python3 grid.py burger fx              # the still with a coordinate grid and its effects
-python3 thumbs.py && python3 upload_kit/source/content.py && python3 upload_kit/source/build.py     # rebuild the whole upload kit
+python3 cleanthumbs.py && python3 upload_kit/source/content.py && python3 upload_kit/source/build.py     # rebuild the whole upload kit
 python3 earnd_music.py guitar night    # measure palettes (Claude can't hear: numbers only)
 python3 sample.py burger pizza dinner  # 75 s mp3 of a video's real opening sound: send this BEFORE rebuilding anything
 python3 stems.py                       # music alone, fire alone, rain alone, to find which part sounds bad
@@ -44,7 +45,7 @@ EARND_MIN=1 EARND_MUSIC=guitar:0 ./make_hour.sh pizza    # audition a palette on
 3. Add `EXTRA['<key>']` in `hourly.py`: reward word, the chef's three intro lines, the ambience list, `music=(palette, base)`. Add that pair to `LEDGER` in `earnd_music.py`.
 4. `EARND_MIN=1 ./make_hour.sh <key>`, look at frames, send Gio the test.
 5. `./make_hour.sh <key>`, check it (skill section 8), send it.
-6. Add the video to `thumbs.py`, `upload_kit/source/content.py` and `build.py`, rebuild and republish the kit page, update the skill's table, re-zip this folder and send it.
+6. Add the video to `cleanthumbs.py` (VIDEOS), `upload_kit/source/content.py` and `build.py`, rebuild and republish the kit page, update the skill's table, re-zip this folder and send it.
 
 ## Long sessions (3, 5, 7 hours)
 ```

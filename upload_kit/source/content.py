@@ -40,7 +40,7 @@ V = {}
 
 V['burger'] = dict(
     kind='hour', key='burger', n='1', tab='Burger', name='Burger by the window',
-    file='earnd-1-burger-by-the-window-v5.mp4', thumb_pick='chef',
+    file='earnd-1-burger-by-the-window-v6.mp4', thumb_pick='chef',
     titles=[('A', 'Finish your work. This burger is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner', 'Search title: the words people type.'),
             ('C', "The chef won't serve this burger until you finish your work", 'Curiosity title.')],
@@ -57,7 +57,7 @@ V['burger'] = dict(
 
 V['cart'] = dict(
     kind='hour', key='cart', n='2', tab='Chef at his cart', name='The chef at his cart',
-    file='earnd-2-the-chef-at-his-cart-v5.mp4', thumb_pick='timer',
+    file='earnd-2-the-chef-at-his-cart-v6.mp4', thumb_pick='timer',
     titles=[('A', "Get it done. I'll fire up the grill. | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart', 'Search title: the words people type.'),
             ('C', 'He starts cooking when you start working', 'Curiosity title.')],
@@ -74,7 +74,7 @@ V['cart'] = dict(
 
 V['cocoa'] = dict(
     kind='hour', key='cocoa', n='3', tab='Hot chocolate', name='Hot chocolate in the cabin',
-    file='earnd-3-hot-chocolate-in-the-cabin-v5.mp4', thumb_pick='chef',
+    file='earnd-3-hot-chocolate-in-the-cabin-v6.mp4', thumb_pick='chef',
     titles=[('A', 'Do your work. This cocoa will be waiting. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin', 'Search title: the words people type.'),
             ('C', "It's cold out there. Stay and finish your work.", 'Curiosity title.')],
@@ -91,7 +91,7 @@ V['cocoa'] = dict(
 
 V['ramen'] = dict(
     kind='hour', key='ramen', n='4', tab='Ramen', name='Ramen in the alley',
-    file='earnd-4-ramen-in-the-alley-v5.mp4', thumb_pick='chef',
+    file='earnd-4-ramen-in-the-alley-v6.mp4', thumb_pick='chef',
     titles=[('A', 'Long day? Finish your work. This ramen is yours. | 1 Hour Study Timer', "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall', 'Search title: the words people type.'),
             ('C', 'Sit down. The bowl is ready when your work is.', 'Curiosity title.')],
@@ -108,7 +108,7 @@ V['ramen'] = dict(
 
 V['pizza'] = dict(
     kind='hour', key='pizza', n='5', tab='Pizza', name='Pizza from the oven',
-    file='earnd-5-pizza-from-the-oven-v5.mp4', thumb_pick='chef',
+    file='earnd-5-pizza-from-the-oven-v6.mp4', thumb_pick='chef',
     titles=[('A', "It's nearly done, friend. Are you? | 1 Hour Study Timer", "The chef's own line. Goes in the Title box."),
             ('B', '1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven', 'Search title: the words people type.'),
             ('C', 'This pizza comes out of the oven when you finish your work', 'Curiosity title.')],
@@ -367,10 +367,11 @@ if __name__ == '__main__':
         tags = ', '.join(v['tags'] + BASE_TAGS)
         if len(tags) > 500: errors.append(f'{k}: tags {len(tags)}')
         if len(v['card'][0]) > 30: errors.append(f"{k}: card teaser {len(v['card'][0])}")
-        thumbs = [(f'{k}_chef', 'Chef and his line'), (f'{k}_timer', 'Big timer')] + ([(f'{k}_courses', 'Three plates')] if k == 'dinner' else [])
-        thumbs = [(n, lab, n.endswith('_' + v['thumb_pick'])) for n, lab in thumbs]
+        # Gio, 25 Nov 2026: thumbnails with no text and no timer, just frames from the video (cleanthumbs.py). The close-up on the food is the first pick.
+        thumbs = [(f'{k}_close', 'Close-up on the food'), (f'{k}_scene', 'The whole scene')] + ([] if k == 'cart' else [(f'{k}_withchef', 'With the chef')])
+        thumbs = [(n, lab, n.endswith('_close')) for n, lab in thumbs]
         for n, _, _ in thumbs:
-            if not os.path.exists(f'{OUT}/site/img/{n}.jpg'): errors.append(f'{k}: thumbnail {n}.jpg missing (run thumbs.py)')
+            if not os.path.exists(f'{OUT}/site/img/{n}.jpg'): errors.append(f'{k}: thumbnail {n}.jpg missing (run cleanthumbs.py)')
         s_txt, ncues = srt(dlg); fn = 'earnd_' + re.sub(r'[^A-Za-z0-9]+', '_', v['name']).strip('_')
         open(f'{OUT}/site/captions/{fn}.srt', 'w').write(s_txt)
         open(f'{OUT}/text/{k}_description.txt', 'w').write(desc)

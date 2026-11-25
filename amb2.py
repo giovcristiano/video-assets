@@ -129,10 +129,23 @@ if __name__ == '__main__':
     plt.tight_layout(); plt.savefig('/tmp/spec.png', dpi=70)
 
 
+FAR_DARK = False   # False = the bed room every video used before 25 Nov 2026 (bright, wide, very wet)
+
+
 def far(bed, lpf=3600, wet=.55, t60=.8, seed=5):
     """Push a bed away from the listener so it stops reading as clicks inside the music: duller, with a short diffuse room
     whose tail differs between the ears above 250 Hz (wide), lows kept identical. Same RMS out as in."""
     x = np.stack([lp(bed[:, 0], lpf, 2), lp(bed[:, 1], lpf, 2)], 1).astype(np.float64); n = int(t60 * SR); t = np.arange(n) / SR; k = int(.006 * SR); out = (1 - wet) * x
+    if FAR_DARK:   # 25 Nov 2026: the old room below gave every crackle and drop a 0.8 s hiss tail up to 4 kHz, different in each ear and 55% wet.
+        # Gio: "the pizza one still clearly has the echo from before". Now: dark tail (highs die 5x faster), one shared tail for both ears
+        # plus a small differing part above 300 Hz, and less of it.
+        def tail(sd):
+            nz = np.random.default_rng(sd).standard_normal(n)
+            ir = lp(nz, 1400, 4) * np.exp(-6.9 * t / t60) + .35 * hp(lp(nz, 3200, 4), 1400) * np.exp(-6.9 * t / (t60 * .2)); ir[:k] *= np.linspace(0, 1, k)
+            return ir / np.sqrt((ir ** 2).sum())
+        m = x.mean(1); c = fftconvolve(m, tail(seed))[:len(x)]; d = hp(fftconvolve(m, tail(seed + 7))[:len(x)], 300, 4)
+        w = .35 * wet; out[:, 0] += w * (c + .25 * d); out[:, 1] += w * (c - .25 * d)
+        out = _centre_lows(out); return (out * np.sqrt((bed.astype(np.float64) ** 2).mean() / (out ** 2).mean())).astype(np.float32)
     for ch in range(2):
         r = np.random.default_rng(seed + ch); ir = r.standard_normal(n) * np.exp(-6.9 * t / t60); ir[:k] *= np.linspace(0, 1, k); ir = bp(ir, 250, 4000); ir /= np.sqrt((ir ** 2).sum())
         out[:, ch] += wet * fftconvolve(.5 * x.mean(1) + .5 * x[:, ch], ir)[:len(x)]

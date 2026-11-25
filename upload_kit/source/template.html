@@ -135,7 +135,7 @@ function videoView(k){
     step(k,'desc','Description','Details → Description. Chapters start at 0:00 so YouTube shows them on the progress bar. The credits and disclaimer block is the same on every video.',
       say('DESCRIPTION', `<pre>${esc(v.desc)}</pre><div class="btns">${cp(v.desc,'Copy description')}${cp(v.chapters,'Copy chapters only')}<span class="meta">${v.desc_bytes.toLocaleString()} of 5,000 characters · ${v.nch} chapters</span></div>`)),
     step(k,'thumb','Thumbnail','Details → Thumbnail → Upload file. Upload the outlined one now. The others go into Test &amp; compare after publishing.',
-      `<div class="grid">${thumbs}</div><p class="note">1920×1080 JPG, each under 2 MB. Built in code from the video's own still, the chef and his box, so the thumbnail matches the first frame the viewer sees.</p>`),
+      `<div class="grid">${thumbs}</div><p class="note">1920×1080 JPG, each under 2 MB. Frames straight from the video, with no words and no timer: a close-up on the food, the whole scene, and the scene with the chef.</p>`),
     step(k,'playlist','Playlist','Details → Playlists.',
       line('PLAYLIST', long ? 'Long sessions with the chef (2 hours+)' : '1 hour study timers with the chef', 'Create it on the first upload. Also add every video to “All earnd timers”.')),
     step(k,'audience','Audience','Details → Audience.',
