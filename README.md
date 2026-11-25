@@ -15,11 +15,13 @@ To download: click a link below while logged in to GitHub, or open the file on t
 | 7 | Every Bank That Got Caught Ripping You Off | 10:44 | [Every-Bank-That-Got-Caught-Ripping-You-Off_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Bank-That-Got-Caught-Ripping-You-Off_1440p.mp4) |
 | 8 | Every Airline That Got Caught Ripping Off Passengers | 9:19 | [Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p.mp4) |
 | 9 | Every Phone Company That Got Caught Ripping You Off | 8:18 | [Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p.mp4) |
+| 10 | Every Supermarket That Got Caught Ripping You Off | 6:38 | [Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p.mp4) |
 
 Titles, descriptions, chapters, tags, thumbnails and captions for each video are in the BrandBusters upload kit.
 
 ## Changes
 
+- 25 Nov 2026: video 10 added, 12 chapters (Walmart, Target, Tesco, Coles x2, Loblaw, Whole Foods, UK dairy price-fixing, Safeway/Albertsons, Instacart, Dollar General, Family Dollar).
 - 25 Nov 2026: video 9 added, 14 chapters (AT&T, Verizon, T-Mobile, Comcast, Spectrum, Sprint, Vodafone, Telstra, Optus, EE, Bell, TracFone, CenturyLink, Frontier).
 - 25 Nov 2026: video 8 added, 15 chapters (Southwest, American, Delta, United, Qantas, British Airways, Ryanair, Lufthansa, KLM, Air Canada, Frontier, JetBlue, Air India, Wizz Air, Jetstar).
 - 25 Nov 2026: video 7 added, 15 chapters (Wells Fargo, Bank of America, Chase, Citi, Apple Card, Capital One, Morgan Stanley, HSBC, TD Bank, Lloyds, U.S. Bank, Regions, Santander, Westpac, ANZ).
