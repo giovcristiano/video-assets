@@ -385,6 +385,10 @@ for _n, _tl, _o in fx_parts:
         _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
         for _b in _bgs: _fxused.add(_b.get('src'))
         if _pr.get('photo'): _fxused.add(_pr['photo'])
+        for _e in _pr.get('els', []) or []:
+            if _e.get('k') == 'zphoto': _fxused.add(_e.get('src'))
+            for _q in [_e] + list(_e.get('nodes', [])) + list(_e.get('items', [])):
+                if isinstance(_q, dict) and _q.get('photo'): _fxused.add(_q['photo'])
 fx_photo_list = '; '.join(f"{_fxp[k].get('what', k)}: {_fxp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_fxused) if k in _fxp)
 FILMS['ftx'] = dict(
     name='FTX', co='FTX', file='FTX_full_1080p.mp4', bytes=os.path.getsize('/home/claude/ftx/FTX_full_1080p.mp4') if os.path.exists('/home/claude/ftx/FTX_full_1080p.mp4') else 0, length=fx_len,
@@ -414,9 +418,9 @@ FILMS['ftx'] = dict(
     voice_names=('Bankman-Fried (throughout), Jane Street (1:03), Gary Wang (1:13), Alameda Research (1:20), BlockFi, said Block-Fye (4:00), Voyager (4:07), Caroline Ellison (5:29), CoinDesk (6:18), Changpeng Zhao, said Chang-pung Jow (6:44), Binance (6:56), Judge Lewis Kaplan (10:52), Adam Yedidia, said Yeh-DID-ee-ah (11:02), Danielle Sassoon (11:21), Damian Williams (11:40), Merrick Garland (11:46), John Dorsey (14:21), Second Circuit (14:58), Cynthia Lummis (15:39)'),
 )
 FILMS['ftx']['photos'] = (
-    'IMAGES\nWikimedia Commons (licence after each name): ' + fx_photo_list + '.\n'
+    'IMAGES\nPhotographs (licence after each name): ' + fx_photo_list + '.\n'
     'Interface elements are original designs in the style of a trading screen; no FTX screens are copied and no FTX logo is used. Posts are set in an original card, with the text as the cited sources give it. '
-    'The chat in chapter 6 and the withdrawal queue in chapter 5 are illustrations and are labelled as such. No photographs of people.\n'
+    'The chat in chapter 6 and the withdrawal queue in chapter 5 are illustrations and are labelled as such.\n'
     'Pages shown: justice.gov (the U.S. Attorney\'s Office, Southern District of New York).')
 FILMS['ftx']['sources'] = (
     'SOURCES\nThe U.S. Attorney\'s Office for the Southern District of New York; the Securities and Exchange Commission; John J. Ray III\'s declaration to the bankruptcy court '
@@ -435,8 +439,10 @@ for _n, _tl, _o in ww_parts:
     for _sc in _tl['scenes']:
         _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
         for _b in _bgs: _wwused.add(_b.get('src'))
-        for _e in _pr.get('els', []):
+        for _e in _pr.get('els', []) or []:
             if _e.get('k') == 'zphoto': _wwused.add(_e.get('src'))
+            for _q in [_e] + list(_e.get('nodes', [])) + list(_e.get('items', [])):
+                if isinstance(_q, dict) and _q.get('photo'): _wwused.add(_q['photo'])
         if _pr.get('photo'): _wwused.add(_pr['photo'])
 ww_photo_list = '; '.join(f"{_wwp[k].get('what', k)}: {_wwp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_wwused) if k in _wwp)
 def _wwt(pat):
