@@ -13,11 +13,13 @@ To download: click a link below while logged in to GitHub, or open the file on t
 | 5 | Every Gaming Company That Got Caught Ripping Off Gamers | 13:32 | [Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p.mp4) |
 | 6 | Every Car Company That Got Caught Cheating | 13:12 | [Every-Car-Company-That-Got-Caught-Cheating_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Car-Company-That-Got-Caught-Cheating_1440p.mp4) |
 | 7 | Every Bank That Got Caught Ripping You Off | 10:44 | [Every-Bank-That-Got-Caught-Ripping-You-Off_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Bank-That-Got-Caught-Ripping-You-Off_1440p.mp4) |
+| 8 | Every Airline That Got Caught Ripping Off Passengers | 9:19 | [Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p.mp4) |
 
 Titles, descriptions, chapters, tags, thumbnails and captions for each video are in the BrandBusters upload kit.
 
 ## Changes
 
+- 25 Nov 2026: video 8 added, 15 chapters (Southwest, American, Delta, United, Qantas, British Airways, Ryanair, Lufthansa, KLM, Air Canada, Frontier, JetBlue, Air India, Wizz Air, Jetstar).
 - 25 Nov 2026: video 7 added, 15 chapters (Wells Fargo, Bank of America, Chase, Citi, Apple Card, Capital One, Morgan Stanley, HSBC, TD Bank, Lloyds, U.S. Bank, Regions, Santander, Westpac, ANZ).
 - 23 Nov 2026: video 6 added, 15 chapters (Toyota, Mercedes-Benz, Tesla, BMW, GM, Ford, Nissan, Honda, Hyundai, Takata, Jeep, Harley-Davidson, Mitsubishi, Daihatsu, Hino).
 - 22 Nov 2026: video 5 added, 16 chapters (Epic, Sony, Valve, Nvidia, Niantic, Apple, HoYoverse, CD Projekt, Warner Bros, Nexon, Playrix, AMD, Razer, Machinima).
