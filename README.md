@@ -2,6 +2,18 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## On The Brink: three 1-minute Neon samples (25 Nov 2026)
+
+Cold-open samples in the On The Brink format (chibi explorer, one impossible survival question, "This is On The Brink. Let's find out."), drawn in the Neon 2 style. Narrator: ElevenLabs "Trevor - English Australian" on eleven_v4. Music and sound effects are synthesised in code, so nothing can draw a copyright claim. Audio is -14 LUFS.
+
+Sign in to GitHub first (private repo). Open a link, then press the download button at the top right.
+
+- **A. "How Long Could You Survive in Antarctica?" (the original On The Brink format, redone in Neon)**, 0:56.9: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/OnTheBrink_Neon_Antarctica_MASTER_1440p.mp4) (138 MB, CRF 10, untouched) · [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/OnTheBrink_Neon_Antarctica_1080p.mp4)
+- **B. "How Long Could You Survive in a Black Hole?" (spinoff)**, 0:55.9: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/OnTheBrink_Neon_BlackHole_MASTER_1440p.mp4) (110 MB, CRF 10, untouched) · [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/OnTheBrink_Neon_BlackHole_1080p.mp4)
+- **C. "How Long Could You Survive If Time Stopped?" (spinoff)**, 0:57.1: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/OnTheBrink_Neon_TimeStopped_MASTER_1440p.mp4) (78 MB, CRF 10, untouched) · [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/OnTheBrink_Neon_TimeStopped_1080p.mp4)
+
+Facts on screen: -89.2 °C (Vostok Station, 21 July 1983); 327 km/h gust (Dumont d'Urville, July 1972); exposed skin freezing in under 2 minutes at very low wind chill; hypothermia below 35 °C core; Sagittarius A* at about 4 million solar masses.
+
 ## Video 2: "Every Version of You Already Exists (No, Seriously)", Neon 2 version
 
 Rebuilt shot by shot in the Neon 2 style on 23 Nov 2026.
