@@ -2,6 +2,22 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Video 2: "Every Version of You Already Exists (No, Seriously)", Neon 2 version
+
+Rebuilt shot by shot in the Neon 2 style on 23 Nov 2026.
+
+**Download** (sign in to GitHub first; the repo is private, so signed-out visitors get a 404 page). Open each link, then press the download button at the top right of the file:
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video2/Every_Version_of_You_Already_Exists_No_Seriously_NEON_MASTER_1440p.mp4) (upload this one)
+- [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video2/Every_Version_of_You_Already_Exists_No_Seriously_NEON_1080p.mp4) (one file, plays straight away)
+- [Captions (.srt)](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video2/Every_Version_of_You_Already_Exists.srt)
+
+In `video2/`:
+
+- `Every_Version_of_You_Already_Exists_No_Seriously_NEON_MASTER_1440p.mp4`: **the file to upload.** 2560x1440, 30 fps, 31:30.1, H.264 CRF 10, AAC 384k, -14 LUFS, 1,799,983,102 bytes (under 2 GB, so one file). sha256 96c4d19e59fdfeec750f0eed45f5abbc1cec0d8463c63c946385c8f49afd8cbc.
+- `Every_Version_of_You_Already_Exists_No_Seriously_NEON_1080p.mp4`: a 1080p copy made from the master, 200,746,304 bytes, for watching or a quick upload.
+- `Every_Version_of_You_Already_Exists.srt`: the captions; upload it in Subtitles with timing.
+
 ## Video 1 master: "How You Can Bend Reality (No, Seriously)"
 
 2560x1440, 30 fps, 31:40, H.264 CRF 10, AAC 384k, -14 LUFS, 2,547,272,187 bytes.
