@@ -345,3 +345,8 @@ Rebuild in this order; sections 2, 5, 6 and 7 hold the numbers.
 - Be straight about what you can't verify (the sound) and about credits spent.
 - When he hands over a batch and leaves ("while I am gone... I trust you"): pick scenes that differ from everything before (season, place, weather, reward, light), keep the approved format, send a short music preview at the start, render shortest first, and deliver each video the moment it passes its checks (chat for one-hour files, GitHub for all). Free disk space first by deleting your own superseded local renders that are already on GitHub.
 - Keep this skill, `PROMPTS.md`, the music ledger and the kit zip up to date after every change, and re-send the zip. A new session starts with nothing.
+
+## Music level (shared from NomicsTube, 25 Nov 2026)
+
+- Gio, 25 Nov 2026, for every channel: music "like 50% quieter than what it is now, almost like a background not nearly as loud", and only music with no copyright involved. On the narrated channels that means music about 23 LU under the voice while it speaks (about 24 dB under in the pauses), measured in LUFS.
+- **earnd is the exception:** its music is the video itself, with no narration over it, so that level does not change earnd's mix. If a voice is ever laid over earnd's music, use it there. Gio also said not to make every channel's music the same; earnd keeps its own synthesised music, a different soundtrack per video, and its no-AI-music rule.
