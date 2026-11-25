@@ -51,12 +51,21 @@ In `video4/`:
 - `You_Might_Be_Living_in_a_Simulation.srt`: 489 captions; upload it in Subtitles with timing.
 - `narration/s0.mp3` to `s14.mp3`: the 15 ElevenLabs takes (Declan Sage, cold open then chapters I to XIV). 16,262 credits; keep them.
 
-## Video 3: "You're Hallucinating Reality Right Now (No, Seriously)"
+## Video 3: "You're Hallucinating Reality Right Now (No, Seriously)", Neon 2 version
+
+Rebuilt shot by shot in the Neon 2 style on 23 Nov 2026.
+
+**Download** (sign in to GitHub first; the repo is private, so signed-out visitors get a 404 page). Open each link, then press the download button at the top right of the file:
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video3/Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON_MASTER_1440p.mp4) (upload this one)
+- [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video3/Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON_1080p.mp4) (one file, plays straight away)
+- [Captions (.srt)](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video3/Youre_Hallucinating_Reality_Right_Now.srt)
 
 In `video3/`:
 
-- `Youre_Hallucinating_Reality_Right_Now_No_Seriously_1080p.mp4`: 1920x1080, 30 fps, 19:03, H.264 CRF 19, AAC 192k, -14.4 LUFS, 149,457,161 bytes. One file, ready to watch or upload. A 1440p master has not been rendered yet.
-- `Youre_Hallucinating_Reality_Right_Now.srt`: 499 captions.
+- `Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON_MASTER_1440p.mp4`: **the file to upload.** 2560x1440, 30 fps, 19:02.8, H.264 CRF 10, AAC 384k, -14 LUFS, 1,557,086,566 bytes (under 2 GB, so one file). sha256 a353f67bf82b51fbf2dfe5e27844e103f3fa8f1972929ce996abacc7f2be4e49.
+- `Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON_1080p.mp4`: a 1080p copy made from the master, 169,636,512 bytes, for watching or a quick upload.
+- `Youre_Hallucinating_Reality_Right_Now.srt`: the captions; upload it in Subtitles with timing.
 - `narration/e0.mp3` to `e13.mp3`: the 14 ElevenLabs takes (Declan Sage, cold open then chapters I to XIII). 15,535 credits; keep them.
 
 ## narration/
