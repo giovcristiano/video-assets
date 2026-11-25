@@ -7,7 +7,7 @@ seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;
 seq('B',s(4).a-.3,{},g=>{const t3=s(3).a;const bw=vpage(g,'ab_mod',[[t3-.3,V(160,150,1120)],[s(4).a,V(190,170,1060)]]);hl(bw,BX.ab_mod.adv,W(PAGE,3,'advanced',-.2))});
 RP('C',W(PAGE,4,'this May',-.35),'bm_intro',[330,60,780],[['io',s(4).a+.2]]);
 RP('D',s(5).a-.3,'bm_head',[180,40,1120],[['date',W(PAGE,4,'this May',-.1)]],{fn:(g,bw)=>{const L=[['spark','agent'],['video','Gemini Omni'],['apps','tools'],['phone','phone apps']];
-  L.forEach((q,i)=>{const n=note(g,`${I(q[0],26,'#ffe2b0',2)}<span style="margin-left:12px">${q[1]==='agent'?'Agent':q[1]==='tools'?'Tools':q[1]==='phone apps'?'Mobile apps':q[1]}</span>`,1240,300+i*96,W(PAGE,4,q[1],-.2));n.style.display='flex';n.style.alignItems='center'})}});
+  L.forEach((q,i)=>{const n=note(g,`${I(q[0],26,'#ffe2b0',2)}<span style="margin-left:12px">${q[1]==='agent'?'Agent':q[1]==='tools'?'Tools':q[1]==='phone apps'?'Mobile apps':q[1]}</span>`,1290,700+i*78,W(PAGE,4,q[1],-.2));n.style.display='flex';n.style.alignItems='center'})}});
 seq('E',s(7).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a;
   const A=fapp(g,{x:150,y:70,w:1620,h:940,cols:4,model:'Omni Flash 1.2',tiles:[{k:'cliff',dur:'8s'},{k:'pip',img:1},{k:'lamp',gen:[t5+2.2,t5+4.4],dur:'8s'},{k:'window',gen:[t5+2.3,t5+4.6],dur:'8s'}],pbo:{model:'Video · Omni Flash 1.2'}});
   A.pb.type('Pip polishes the giant lamp lens, warm light, storybook style',t5+.1,t5+1.8);A.pb.press(t5+2.05);

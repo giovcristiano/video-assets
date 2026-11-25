@@ -553,6 +553,68 @@ V.append(dict(
     endscreen="Video 1 (Claude Code beginner course) + Video 8 (run AI on your own computer) + Subscribe.",
 ))
 
+
+# ---------------------------------------------------------------- VIDEO 10: Google Flow complete course (25 Nov 2026)
+_P10 = json.load(open('/home/claude/flvid/audio/pages.json'))
+_N10 = {"s1": "Intro", "c1": "Chapter 1: What Google Flow is", "c2": "Chapter 2: Credits and the free plan", "c3": "Chapter 3: The models", "c4": "Chapter 4: A tour of the app",
+        "c5": "Chapter 5: Plan your film with the agent", "c6": "Chapter 6: Design your character", "c7": "Chapter 7: Your first clip", "c8": "Chapter 8: Frames and ingredients",
+        "c9": "Chapter 9: Fix any shot", "c10": "Chapter 10: Build the scene", "c11": "Chapter 11: The free-plan budget", "c12": "Chapter 12: Before you post", "c13": "Tools and recap"}
+c10 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N10[p["page"]]) for p in _P10]
+_L10 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P10))
+_H10 = "https://support.google.com/flow/answer/"
+d10 = f"""The complete Google Flow course: learn Flow from zero and make a short film on the free plan. We plan it with the Flow Agent, design a character that stays the same in every shot, test cheap 360p drafts before spending on 720p, lock shots with frames, keep the character consistent with ingredients and voices, fix clips with video-to-video edits, chain shots with saved frames, and put it all together in Scenebuilder. Every number was checked against Google's own pages on 25 November 2026.
+
+What's covered: who can use Flow, the 50 free daily credits and how they refresh, Google AI Plus, Pro and Ultra credits and prices, peak hours, refunds, credits per generation, free daily image limits, Gemini Omni Flash 1.2 vs Veo 3.1 Lite vs Nano Banana (and what retires on 5 December 2026), the app tour, search, project settings, shortcuts, the Agent, Agent Instructions and Confirm before generating, Characters and custom voices, text to video, frames to video, ingredients, @mentions and @Voice, avatars, video-to-video editing, History, Save frame, Extend, Scenebuilder, downloads, Publish to YouTube, sharing, Takeout, watermarks, ownership, privacy and Tools.
+
+CHAPTERS
+{chapters(c10)}
+
+SOURCES (Google's own pages, checked 25 November 2026)
+Get started with Google Flow: {_H10}16353333
+Where you can use Google Flow: {_H10}16353544
+Manage your Google Flow credits: {_H10}16526234
+Google Flow models and supported features: {_H10}16352836
+Create videos: {_H10}16353334
+Create and edit images: {_H10}16729550
+Edit videos and build scenes: {_H10}16935718
+Projects, assets and collections: {_H10}16935308
+Use the Google Flow Agent: {_H10}17093911
+Create and use your avatar: {_H10}17102997
+Manage your data: {_H10}17025472
+Download your Google Flow data: {_H10}17571126
+Tools: {_H10}17104535
+Keyboard shortcuts: {_H10}17069754
+Google Flow plans and pricing: https://flow.google.com/about
+Google blog, new agents, mobile apps and Gemini Omni for Google Flow (19 May 2026): https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/
+Google blog, Introducing Gemini Omni: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/
+
+IMPORTANT
+Prices are in US dollars and vary by country. Google says model costs change fast: check the costs in your prompt box settings before you generate. The peak-hours window is Google's "roughly 2 PM to 5 PM UTC"; New York and London times in the video are standard time (an hour later during daylight saving). Some features, including avatars and some Omni features, are not available in every region. The 7-day plan is an example budget built from Google's credit table, not a guarantee.
+
+ABOUT THE VISUALS
+The Google Flow app scenes are animated recreations made for this video from Google's help center and flow.google.com. They are not screen recordings, and the real app may look different. The film "The Keeper" and its robot Pip are original drawings made for this video, not Flow output. The help center, blog and pricing pages shown are the real pages. The narration is an AI voice made with ElevenLabs. The Google Flow logo comes from Google's own site.
+
+{ABOUT}
+
+#GoogleFlow #AIVideo #AIFilm"""
+V.append(dict(
+    id="v10", short="Google Flow course", name="Google Flow Full Course: Make an AI Short Film", length=_L10, slot="Day 7",
+    file="Google-Flow-Full-Course_1440p_upscaled.mp4", size="1.06 GB",
+    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Google-Flow-Full-Course_1440p_upscaled.mp4",
+    file_note="1080p upscaled to 1440p, like videos 2 to 9.",
+    titles=[("A", "Google Flow Full Course: Make an AI Short Film for Free (2026)", "Your title. Put this in the Title box."),
+            ("B", "Google Flow Tutorial for Beginners: Credits, Agent, Frames and Scenebuilder", "The search title: people search for the feature names."),
+            ("C", "How to Make an AI Short Film in Google Flow on the Free Plan", "The how-to title, same idea as thumbnail J01.")],
+    spares=["Google Flow for Free: The Complete Course", "Same Character in Every Shot: Google Flow Course"],
+    thumbs=thumbs("J"), picks=[1, 2, 6],
+    thumb_names=["AI short film for free", "Google Flow full course", "Make a film with AI", "50 free credits a day", "Google Flow tutorial", "Same character every shot", "Zero to filmmaker", "Frames + ingredients", "Google Flow for free", "Stop wasting credits"],
+    description=d10, chapters=chapters(c10),
+    tags="google flow, google flow tutorial, google flow course, google flow free, ai short film, ai video, ai film, gemini omni, veo 3.1, nano banana, google flow agent, google flow credits, scenebuilder, ai filmmaking, text to video, theaishipper",
+    pinned="What's your short film going to be about? Post the link here when it's done.",
+    card=(_t([p["off"] for p in _P10 if p["page"] == "c3"][0]), "Video 7, Every AI Model Explained", "Every model, in one place", "Video 7 is live first, so add it at upload."),
+    endscreen="Video 7 (Every AI model explained) + Video 3 (Build your first app with AI) + Subscribe.",
+))
+
 CHANNEL = dict(
     description="""TheAIShipper is for people who want to finish things with AI, not just read about it.
 

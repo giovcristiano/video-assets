@@ -1,13 +1,11 @@
 # Video 10: Google Flow complete course, make an AI short film (started 25 Nov 2026)
 
-Status (25 Nov 2026): research, script, all 14 pages (s1, c1..c13), real-page captures and thumbnails J01-J10 are DONE.
-NARRATION NOT RECORDED: the shared ElevenLabs account ran out (1,834,425 of 1,834,425 characters used; reset 22 Dec 2026 06:34 UTC).
-The script needs ~20,350 characters. Waiting on Gio: top up / usage billing, wait for the reset, or another voice (not recommended).
-Until then the pages run on an estimated timeline: scripts/faketl.py writes audio/tl_<clip>.json from the text (15.2 letters/s).
-When the narration exists: record 14 clips (Michael C. Vincent uju3wxzG5OhpWcoi3SMy, eleven_v4, generations_count 1) from audio/txt/*.txt into a new flow,
-download to audio/vo_<clip>.mp3 (/tmp/dl.py), run scripts/align.py <clip> for each, mktl.py, then rebuild every page with build.py <page> <offset> (offsets from mktl output),
-check stills (sheet.py), cues.py, chunks.py <page> 3 (one run at a time), audio_full.py, join, audits, upscale, LFS.
-Every scene is timed with S()/W() on sentences and words, so it re-times itself to the real narration; cursor paths and some 'gen' windows are relative to sentence starts.
+Status (25 Nov 2026, late night): FINISHED. Narration recorded after Gio topped up ElevenLabs (14 clips, one take each, Michael C. Vincent uju3wxzG5OhpWcoi3SMy, eleven_v4).
+Final: 23:29.4, 42,282 frames at 30 fps, 1080p out/Google-Flow-Full-Course_1080p.mp4 (420,609,719 bytes), 1440p upscaled with tools/upscale.sh. Both on the masters branch.
+Audits: cutaudit2 342 pause points, one flagged (c6 raw 10.36 s, 55 ms) = inside a 340 ms gap (-55 dB from 10.05 to 10.38 s), pause lands 30 ms before the next word, fine;
+vscan/vreport: no black, no freezes; 18 of 20 one-frame flags are designed scene cuts (dist 0.0); the two at 1123.1 and 1125.4 s (c10 t 28.97 / 31.27) are the lightning flashes in the Scenebuilder preview art (checked by eye); join flag 957.53 = 0.07 s before the c8 H1 cut (designed). Mix -15.0 LUFS, -0.8 dBTP.
+Rebuild a piece: build.py <page> <offset> (offsets in audio/pages.json), chunks.py <page> 3, concat_all.txt (78 pieces in page order), mux with -map 0:v -map 1:a -c copy.
+The timeline workflow that saved the night: scripts/faketl.py estimated timings (15.2 letters/s) let every page be built, checked and laid out before any narration existed; when the real clips arrived only align.py + mktl.py + rebuild were needed, plus three layout fixes on real timing (c1 labels, c2 meter, c8 pictures).
 
 ## Facts (checked 25 Nov 2026 against support.google.com/flow, flow.google.com/about, blog.google; saved in research/)
 - 18+, age verified, supported country (list incl. Australia, US, UK, India, Japan); VPNs won't enable access; Chromium browser on a computer recommended; web has all features (May 19 2026 blog).
