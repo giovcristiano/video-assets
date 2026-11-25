@@ -2,6 +2,31 @@
 
 Four films, all delivered: **Hampton Inn** (19:01, 25 Nov, below), **7-Eleven** (20:19, notes at the end), **Chick-fil-A** (19:44) and **McDonald's** (19:18). Masters on `economics-of-x-masters` (Git LFS); one kit with a tab per film in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
 
+# New sound for all four films (25 Nov 2026)
+
+Gio, after watching all four: "All 4 videos are good except ONE thing - the audio - the audio is SHOCKING ... this one is just some weird annoying piano. i understand about copyright that's why just do copyright free or even better you can make your own just make them good." Then: "make sure it's not TOO loud. the music should be way quieter than the voice but obviously hearable." And: "The actual video animations are FINE, don't change anything else for now." He will send real Tycoon Media videos as the reference for sound and animation (the channel link did not come through).
+
+## What replaced the piano
+- **Music:** original tracks made with ElevenLabs Music (`eleven_music_v2_5`, instrumental, one generation each), on flow `fSOTasVPcDeEc7GpybM2` ("NomicsTube music"). Each film has its own set of seven: an opening bed, a business groove, a history bed, a tension bed, an analytic bed, a growth or second groove, and a finale that ends on a held chord. Chapters that sit together share a bed and play on; a bed that comes back carries on where it stopped. Every prompt, node and generation id is in `music/tracks.json`; the files are `music/<film>/<name>.mp3`. No piano in any prompt. Owned and generated for us, so no Content ID claims (CC BY music such as Scott Buckley or Kevin MacLeod can be claimed; do not use it).
+- **Effects:** six soft real-sound one-shots from ElevenLabs Sound Effects (`music/sfx/`: tap, roll, thud, paper, marker, a low hit for the title card). Each screen event kind maps to one: count roll -> roll (lands on the number), landing -> thud, card row or drawing step -> tap, word appearing -> quieter tap, burst of steps -> roll, highlighter -> marker, card -> paper, title -> hit. Taps are kept 0.3 s apart, varied +-6% in pitch and +-1.5 dB, panned a little.
+- **Code:** `engine/nt_remix.py` (beds, loop finder, ducking, effects, BS.1770 loudness in pieces, look-ahead limiter) and `engine/film_remix.py` (`python3 engine/film_remix.py <htl|cfa|sev|mcd> [seconds]`: the chapter-to-bed map for each film, the music cuts, and the McDonald's voice and events rebuilt from its three stage builders). The voice stems are rebuilt exactly as in the approved mixes (McDonald's checked against `out/t4_mix_trevor.wav`: lag 0 at ten points, the residual is the old music).
+
+## Levels (measured, nobody listened)
+- Voice as before (-21 dBFS RMS per take, soft-clipped). Bed **16 LU under the voice while he talks**, rising 6 dB in pauses (300 ms hold, 0.8 s release, so breaths between sentences barely move it) and 4 dB more in clear stretches over about 1.6 s (title card, chapter breaths, the end); it comes down 0.8 s before he speaks again. Phone check (above 300 Hz): bed about 17 dB under the voice, so it stays audible on a phone.
+- Bed EQ: high-pass 35 Hz, -4 dB shelf under 120 Hz, -3 dB at 2.5 kHz. Each track levelled to -14 LUFS before the bed gain.
+- Effects 17 to 24 LU under the voice (loudest 400 ms), hit 13 under.
+- Master: one fixed gain to **-16 LUFS integrated**, then a look-ahead limiter (ceiling -2 dBFS); true peak about -2 dBFS after AAC. The old mixes were -19 LUFS.
+- The music still cuts dead before each film's biggest lines (the same places as before) and comes back over 0.35 s.
+
+## State
+- **Hampton Inn:** done. 692,203,068 bytes, sha256 `473506674d666901a70eb5255367cc3d8bd323c6ae6bc1d4e41a519f87490caa`, same 34,242 frames (video stream md5 identical to the old master).
+- **McDonald's:** done. 993,836,680 bytes, sha256 `95a6a24a53aa480984d8254a6bc96a9503d7fe049fd6400b710ff3434178a462`, same 34,768 frames (video md5 identical).
+- Both pushed to the masters branch (commit c6a1c56) and pulled back: checksums match.
+- **Chick-fil-A and 7-Eleven:** 8 of their 14 tracks failed on ElevenLabs' side when 21 were started at once (C2 C3 C5 C7 S1 S2 S4 S5; no credits taken). Re-running a generation needs Gio's OK; asked him. Their maps and cuts are ready in `film_remix.py`; once the tracks exist, download them to `music/cfa|sev/`, run `film_remix.py cfa` and `sev`, mux with `-c:v copy`, check the video md5, push.
+- Credits for the new sound so far: 55,875 for 20 music tracks and 102 for the six effects (the account had about 486,000 left after them).
+- Gio asked that each new film be checked on its own: do not re-check or compare the earlier films every time.
+- For the next films (his words): "add even more real photos and even more animations specific to [the business] and less just numbers numbers".
+
 # The Economics of Owning a Hampton Inn (film 4, key `htl`, photo prefix `h_`, delivered 25 Nov 2026)
 
 Gio's brief: "Fully independently create the next in depth video change nothing else." Subject chosen from the ideas he had been given (hotel): a Hampton Inn, because Hilton owned or leased 46 of its 9,158 hotels at the end of 2025.
