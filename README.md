@@ -29,3 +29,6 @@ Photos used in look 9 (all U.S. Farm Security Administration / Office of War Inf
 - https://www.loc.gov/pictures/item/2017850414/ (Man reading newspaper on street corner, Los Angeles)
 - https://www.loc.gov/pictures/item/2017717959/ (Crossroads community near Oakland, Maryland)
 - https://www.loc.gov/pictures/item/2017835326/ (Stage Door canteen, New York)
+
+## `style-tests/marker-whiteboard/`
+`The_Rewrite_Marker_Whiteboard_Mind_Traps_First_3min_1440p.mp4`: the first 3:03 of "8 Mind Traps That Keep You Stuck" (hook, trap 8 the spotlight effect, trap 7 the planning fallacy) in the Marker Whiteboard look. 2560x1440, 30 fps, Declan narration + The Rewrite bed.
