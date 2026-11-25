@@ -14,6 +14,22 @@ Sign in to GitHub first (private repo). Open a link, then press the download but
 
 Facts on screen: -89.2 °C (Vostok Station, 21 July 1983); 327 km/h gust (Dumont d'Urville, July 1972); exposed skin freezing in under 2 minutes at very low wind chill; hypothermia below 35 °C core; Sagittarius A* at about 4 million solar masses.
 
+### Style round 2: ten solid-shape styles (25 Nov 2026)
+
+The outline-neon samples above were rejected. These are ten 15.5-second tests of the same two shots (record low, then the wind) with solid, filled shapes. 2560x1440, 30 fps.
+
+- [All ten back to back (2:35)](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/All_10_Styles_Reel_1440p.mp4) · [comparison sheet](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/All_10_Styles_Sheet.jpg)
+- [1. Neon Solid](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_01_Neon_Solid_1440p.mp4)
+- [2. Cosmic Gold](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_02_Cosmic_Gold_1440p.mp4)
+- [3. Synthwave](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_03_Synthwave_1440p.mp4)
+- [4. Frosted Glass](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_04_Frosted_Glass_1440p.mp4)
+- [5. Paper Cutout](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_05_Paper_Cutout_1440p.mp4)
+- [6. Soft Clay](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_06_Soft_Clay_1440p.mp4)
+- [7. Riso Print](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_07_Riso_Print_1440p.mp4)
+- [8. Gouache Storybook](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_08_Gouache_Storybook_1440p.mp4)
+- [9. Bold Cartoon](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_09_Bold_Cartoon_1440p.mp4)
+- [10. Pixel Art](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/on-the-brink-samples/styles-round2/Style_10_Pixel_Art_1440p.mp4)
+
 ## Video 2: "Every Version of You Already Exists (No, Seriously)", Neon 2 version
 
 Rebuilt shot by shot in the Neon 2 style on 23 Nov 2026.
