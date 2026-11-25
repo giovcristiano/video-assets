@@ -2,6 +2,12 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Video 1 in the new Cosmic Flat look: first 3 minutes (26 Nov 2026)
+
+0:00 to 2:58 of "How You Can Bend Reality (No, Seriously)" (cold open, title, chapter I The Space of Variants, chapter II card) redrawn in look A from style round 4, on the existing Declan Sage narration and music. 2560x1440, 30 fps, CRF 10, -14.4 LUFS.
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video1/cosmic-flat-sample/How_You_Can_Bend_Reality_First3Min_CosmicFlat_MASTER_1440p.mp4) (1.03 GB, untouched) · [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video1/cosmic-flat-sample/How_You_Can_Bend_Reality_First3Min_CosmicFlat_1080p.mp4) (57 MB)
+
 ## On The Brink: three 1-minute Neon samples (25 Nov 2026)
 
 Cold-open samples in the On The Brink format (chibi explorer, one impossible survival question, "This is On The Brink. Let's find out."), drawn in the Neon 2 style. Narrator: ElevenLabs "Trevor - English Australian" on eleven_v4. Music and sound effects are synthesised in code, so nothing can draw a copyright claim. Audio is -14 LUFS.
