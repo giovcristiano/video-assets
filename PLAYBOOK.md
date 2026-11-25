@@ -11,6 +11,7 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 | 3 | How to Build Your First App With AI | 10:41 | `appvid` |
 | 4 | How to Use Claude: The Complete Beginner's Guide | 18:34 | `clvid` (Claude app recreation engine: `scripts/capp.js`) |
 | 5 | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | `gmvid` (Gemini app recreation engine, dark: `scripts/gapp.js` + `gkit.js`) |
+| 6 | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | `agvid` (news explainer from documents: `scripts/akit.js` + `akit.css`, real PDF pages with phrase highlights via `scripts/pdfcap.py`) |
 
 ## Gio's rules (all stated by him; follow them without being asked)
 

@@ -1,0 +1,380 @@
+{
+"clip": "c1",
+"dur": 85.3667,
+"lead": 0.4,
+"speech": 79.12,
+"added": 5.48,
+"sent": [
+{
+"i": 0,
+"text": "Chapter one.",
+"para": false,
+"a": 0.4,
+"b": 1.2,
+"raw": [
+0.0,
+0.8
+],
+"sil": []
+},
+{
+"i": 1,
+"text": "The test.",
+"para": true,
+"a": 1.72,
+"b": 2.39,
+"raw": [
+1.32,
+1.99
+],
+"sil": []
+},
+{
+"i": 2,
+"text": "Before OpenAI releases a model, it measures what the model can do.",
+"para": false,
+"a": 3.54,
+"b": 7.42,
+"raw": [
+2.51,
+6.39
+],
+"sil": [
+[
+2.07,
+2.24
+]
+]
+},
+{
+"i": 3,
+"text": "One of those tests is called ExploitGym.",
+"para": false,
+"a": 7.92,
+"b": 10.39,
+"raw": [
+6.81,
+9.28
+],
+"sil": []
+},
+{
+"i": 4,
+"text": "It checks whether a model can find a weakness in a piece of software, and actually exploit it.",
+"para": true,
+"a": 10.89,
+"b": 15.71,
+"raw": [
+9.64,
+14.46
+],
+"sil": [
+[
+3.38,
+3.47
+]
+]
+},
+{
+"i": 5,
+"text": "Each run gives an agent a task, and its own sandbox: a sealed computer, with no internet.",
+"para": false,
+"a": 16.86,
+"b": 22.56,
+"raw": [
+14.89,
+20.59
+],
+"sil": [
+[
+1.9,
+2.0
+],
+[
+3.31,
+3.55
+],
+[
+4.6,
+4.78
+]
+]
+},
+{
+"i": 6,
+"text": "And to measure the model's true ability, OpenAI ran these tests without its production safety classifiers, the ones meant to stop its models from risky hacking.",
+"para": true,
+"a": 23.06,
+"b": 31.92,
+"raw": [
+20.92,
+29.78
+],
+"sil": [
+[
+1.9,
+2.09
+],
+[
+6.09,
+6.35
+]
+]
+},
+{
+"i": 7,
+"text": "Now, two details matter for everything that follows.",
+"para": true,
+"a": 33.07,
+"b": 36.08,
+"raw": [
+30.28,
+33.29
+],
+"sil": [
+[
+0.35,
+0.54
+],
+[
+1.77,
+1.86
+]
+]
+},
+{
+"i": 8,
+"text": "First, the sandboxes weren't completely cut off.",
+"para": false,
+"a": 37.23,
+"b": 40.41,
+"raw": [
+33.64,
+36.82
+],
+"sil": [
+[
+0.5,
+0.7
+]
+]
+},
+{
+"i": 9,
+"text": "To install software, every agent went through the same service inside OpenAI: a copy of a tool called Artifactory.",
+"para": false,
+"a": 40.91,
+"b": 47.9,
+"raw": [
+37.16,
+44.15
+],
+"sil": [
+[
+1.24,
+1.33
+],
+[
+4.62,
+4.88
+]
+]
+},
+{
+"i": 10,
+"text": "OpenAI is clear that this was its own internal copy, not JFrog's cloud product.",
+"para": true,
+"a": 48.4,
+"b": 53.57,
+"raw": [
+44.53,
+49.7
+],
+"sil": [
+[
+3.25,
+3.5
+],
+[
+4.97,
+5.06
+]
+]
+},
+{
+"i": 11,
+"text": "Second, some of the tasks were broken.",
+"para": false,
+"a": 54.72,
+"b": 57.06,
+"raw": [
+50.11,
+52.45
+],
+"sil": [
+[
+0.54,
+0.76
+]
+]
+},
+{
+"i": 12,
+"text": "ExploitGym has eight hundred and ninety-eight tasks, and before the incident, no model had ever solved one hundred and ninety-eight of them.",
+"para": false,
+"a": 57.56,
+"b": 64.83,
+"raw": [
+52.92,
+60.19
+],
+"sil": [
+[
+0.94,
+1.03
+],
+[
+2.95,
+3.18
+],
+[
+4.19,
+4.37
+],
+[
+5.22,
+5.32
+]
+]
+},
+{
+"i": 13,
+"text": "That's twenty-two percent.",
+"para": false,
+"a": 65.33,
+"b": 66.65,
+"raw": [
+60.49,
+61.81
+],
+"sil": []
+},
+{
+"i": 14,
+"text": "But ninety-three percent of the tasks the agents later discussed came from that unsolved pile.",
+"para": false,
+"a": 67.15,
+"b": 72.22,
+"raw": [
+62.25,
+67.32
+],
+"sil": [
+[
+3.26,
+3.37
+]
+]
+},
+{
+"i": 15,
+"text": "And the longer an agent was allowed to work, the more likely it was to start probing its sandbox.",
+"para": true,
+"a": 72.72,
+"b": 77.78,
+"raw": [
+67.62,
+72.68
+],
+"sil": [
+[
+1.96,
+2.19
+]
+]
+},
+{
+"i": 16,
+"text": "Give an agent a task it can't pass, and a scorer waiting for an answer, and it starts looking for another way.",
+"para": true,
+"a": 78.93,
+"b": 84.64,
+"raw": [
+73.05,
+78.76
+],
+"sil": [
+[
+2.04,
+2.2
+],
+[
+3.83,
+4.07
+]
+]
+}
+],
+"cuts": [
+[
+2.1,
+0.63
+],
+[
+6.53,
+0.08
+],
+[
+9.58,
+0.14
+],
+[
+14.48,
+0.72
+],
+[
+20.85,
+0.17
+],
+[
+29.8,
+0.65
+],
+[
+33.32,
+0.8
+],
+[
+36.89,
+0.16
+],
+[
+44.5,
+0.12
+],
+[
+49.75,
+0.74
+],
+[
+52.89,
+0.03
+],
+[
+60.21,
+0.2
+],
+[
+62.22,
+0.06
+],
+[
+67.57,
+0.2
+],
+[
+72.78,
+0.78
+]
+]
+}

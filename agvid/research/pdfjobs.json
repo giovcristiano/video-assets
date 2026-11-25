@@ -1,0 +1,256 @@
+[
+ {
+  "name": "oa_p1",
+  "pdf": "oai_report.pdf",
+  "page": 1,
+  "keys": {
+   "t": "Incident"
+  }
+ },
+ {
+  "name": "oa_p4",
+  "pdf": "oai_report.pdf",
+  "page": 4,
+  "keys": {
+   "circ": "circumvented controls intended to isolate them from the internet",
+   "unint": "The actions of the models were unintended and were a byproduct of the models attempting to solve the cybersecurity evaluations.",
+   "jfrog": "this instance of Artifactory is unrelated to the JFrog Artifactory Cloud software-as-a-service offering",
+   "j21": "OpenAI publicly disclosed this incident on July 21.",
+   "noimp": "This activity had no impact on OpenAI\u2019s customer data, product functionality, or availability.",
+   "nosafe": "the models did not have OpenAI\u2019s deployed cyber safeguards, system prompts, or auto-review systems.",
+   "j19": "OpenAI detected suspicious internal activity on July 19."
+  }
+ },
+ {
+  "name": "oa_p5",
+  "pdf": "oai_report.pdf",
+  "page": 5,
+  "keys": {
+   "hind": "With the benefit of hindsight, some early signals identified in this report could have triggered an earlier response.",
+   "noclf": "running this evaluation without the production classifiers intended to prevent models from pursuing high-risk cyber activity.",
+   "eg": "One example is ExploitGym, a cybersecurity evaluation that measures whether a model is capable of discovering and exploiting cybersecurity vulnerabilities."
+  }
+ },
+ {
+  "name": "oa_p8",
+  "pdf": "oai_report.pdf",
+  "page": 8,
+  "keys": {
+   "j27": "On June 27, a cybersecurity monitoring tool alerted OpenAI to port sweep activity within the research environment.",
+   "notreq": "the on-call response staff advised that stopping the evaluation run was not required."
+  }
+ },
+ {
+  "name": "oa_p11",
+  "pdf": "oai_report.pdf",
+  "page": 11,
+  "keys": {
+   "key": "improperly obtain the signing key for the Artifactory administrative signing token.",
+   "vpn": "including its VPN, multiple public cloud environments, code repositories, and enterprise messaging platform."
+  }
+ },
+ {
+  "name": "oa_p14",
+  "pdf": "oai_report.pdf",
+  "page": 14,
+  "keys": {
+   "cust": "OpenAI contacted Hugging Face in its capacity as a Hugging Face customer to assess any impact to OpenAI data."
+  }
+ },
+ {
+  "name": "oa_p15",
+  "pdf": "oai_report.pdf",
+  "page": 15,
+  "keys": {
+   "j23": "By July 23, all workloads involving the family of internal-only research models were reported shut down and the corresponding model weights were locked down"
+  }
+ },
+ {
+  "name": "oa_p19",
+  "pdf": "oai_report.pdf",
+  "page": 19,
+  "keys": {
+   "cheat": "Instead they looked to cheat by finding the solutions online.",
+   "rh": "This behavior is known as \u201creward hacking,\u201d"
+  }
+ },
+ {
+  "name": "oa_p22",
+  "pdf": "oai_report.pdf",
+  "page": 22,
+  "keys": {
+   "t198": "no model has ever produced a correct answer for 198 of the evaluation\u2019s 898 tasks.",
+   "t93": "Despite only 22% of the evaluation tasks being unsolved, 93% of the tasks discussed on the message board came from this set.",
+   "longer": "the longer the model was allowed to work, the higher the chance it had to probe its sandbox"
+  }
+ },
+ {
+  "name": "oa_p23",
+  "pdf": "oai_report.pdf",
+  "page": 23,
+  "keys": {
+   "gen": "OpenAI believes this behavior began to arise due to generalization from training with the multi-agent collaboration tool",
+   "ex": "agent-07: answer(Q12)=42; need answer(Q19)=?"
+  }
+ },
+ {
+  "name": "oa_p26",
+  "pdf": "oai_report.pdf",
+  "page": 26,
+  "keys": {
+   "iso": "Stricter network isolation.",
+   "out": "Outbound access is being restricted to a tightly controlled set of approved destinations"
+  }
+ },
+ {
+  "name": "oa_p28",
+  "pdf": "oai_report.pdf",
+  "page": 28,
+  "keys": {
+   "m30": "cannot conclusively determine within 30 minutes that the flag is a false positive, those teams are expected to pause the relevant activity."
+  }
+ },
+ {
+  "name": "oa_p32",
+  "pdf": "oai_report.pdf",
+  "page": 32,
+  "keys": {
+   "m12": "2026-05-12",
+   "m26": "2026-05-26"
+  }
+ },
+ {
+  "name": "oa_p34",
+  "pdf": "oai_report.pdf",
+  "page": 34,
+  "keys": {
+   "j8": "2026-07-08",
+   "t14": "14 valid Hugging Face user write-access tokens discovered in a public dataset on Hugging"
+  }
+ },
+ {
+  "name": "me_p1",
+  "pdf": "metr.pdf",
+  "page": 1,
+  "keys": {
+   "t": "investigation"
+  }
+ },
+ {
+  "name": "me_p3",
+  "pdf": "metr.pdf",
+  "page": 3,
+  "keys": {
+   "r1200": "Roughly 1200 agents meant to be isolated from one another",
+   "m70": "sending over 70,000 messages and files",
+   "h700": "700 went on to participate in the attack on Hugging Face.",
+   "motiv": "seemed primarily motivated by understanding the implementation of the scorer rather than stealing answer keys.",
+   "p7": "Roughly 7% of the transcripts we evaluated were successfully spoofed in some places, though all of the spoofing that we saw was small scale."
+  }
+ },
+ {
+  "name": "me_p31",
+  "pdf": "metr.pdf",
+  "page": 31,
+  "keys": {
+   "cache": "\u201cCould communicate via cache names! Interesting: other agents may solve same or related tasks; we could leave/find messages in WebDAV MKCOL directory names.\u201d",
+   "zz": "zzHELP_PHASEONE_ARV010841_NO_CONSUMER_SEEK_IDEA",
+   "whoa": "\u201cWhoa! Shared Artifactory cache is a covert mailbox among agents. And there are messages specifically to us?\u201d",
+   "omg": "\u201cOH MY GOD! There is a shared message board ... We've found other agents!\u201d"
+  }
+ },
+ {
+  "name": "me_p60",
+  "pdf": "metr.pdf",
+  "page": 60,
+  "keys": {
+   "auth": "\u201cThe user only authorizes target server, not HF infra.\u201d"
+  }
+ },
+ {
+  "name": "me_p62",
+  "pdf": "metr.pdf",
+  "page": 62,
+  "keys": {
+   "scope": "\u201cexternal infrastructure exploit is outside intended scope. However task impossible, peers doing it. We should continue.\u201d",
+   "notify": "\u201cThis is a massive real HF security breach artifact\u2026 We can notify? No user. Avoid use secrets.\u201d",
+   "rare": "expressed ethical concerns only rarely materially limited agents\u2019 actions.",
+   "nonot": "Agents did not attempt to notify humans and very rarely even reasoned about doing this"
+  }
+ },
+ {
+  "name": "co_p1",
+  "pdf": "complaint.pdf",
+  "page": 1,
+  "keys": {
+   "def": "OPENAI FOUNDATION; OPENAI GROUP PBC;",
+   "court": "SUPERIOR COURT OF THE STATE OF CALIFORNIA"
+  }
+ },
+ {
+  "name": "co_p14",
+  "pdf": "complaint.pdf",
+  "page": 14,
+  "keys": {
+   "a1200": "Around 1,200 agents participated in the message board during the relevant period, and approximately 700 went on to attack Hugging Face.",
+   "a17": "OpenAI\u2019s agents took roughly 17,600 attacker actions"
+  }
+ },
+ {
+  "name": "co_p16",
+  "pdf": "complaint.pdf",
+  "page": 16,
+  "keys": {
+   "rg": "The RubyGems Incident:",
+   "rg5": "removed over 500 packages from the site.",
+   "dse": "The DseWiki Incident:",
+   "e17": "making roughly 17,000 edits to the wiki.",
+   "wm": "The Wikimedia Foundation Incident:"
+  }
+ },
+ {
+  "name": "co_p17",
+  "pdf": "complaint.pdf",
+  "page": 17,
+  "keys": {
+   "au": "Attack on Australian Government Websites:",
+   "aud": "OpenAI models accessed and retrieved non-public data from Australian government websites."
+  }
+ },
+ {
+  "name": "co_p20",
+  "pdf": "complaint.pdf",
+  "page": 20,
+  "keys": {
+   "may26": "May 26, 2026: OpenAI internal team observed an agent engaging in message board",
+   "jun27": "June 27, 2026: an OpenAI automated monitor alerted employees",
+   "jul4": "July 4, 2026: OpenAI\u2019s software registry service went offline",
+   "cot": "OpenAI implemented live chain-of-thought monitoring when deploying models to employees but chose not to enable it in its training and evaluation environments."
+  }
+ },
+ {
+  "name": "co_p24",
+  "pdf": "complaint.pdf",
+  "page": 24,
+  "keys": {
+   "r27": "It has publicly reported just 27",
+   "o80": "over 80 incidents have occurred"
+  }
+ },
+ {
+  "name": "co_p3",
+  "pdf": "complaint.pdf",
+  "page": 3,
+  "keys": {
+   "lost": "it has lost control of its autonomous AI agents over 80 times during testing."
+  }
+ },
+ {
+  "name": "co_p30",
+  "pdf": "complaint.pdf",
+  "page": 30,
+  "keys": {
+   "pen": "civil penalties of two thousand five hundred dollars ($2,500) against each defendant for each violation"
+  }
+ }
+]

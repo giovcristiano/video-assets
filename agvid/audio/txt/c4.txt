@@ -1,0 +1,13 @@
+Chapter four. The attack.
+
+On July tenth, the agents found fourteen working Hugging Face access tokens, with write access. The agents didn't need to break in to get them. They were sitting, exposed, in a public dataset. The agents shared them on the board.
+
+On July eleventh, they uploaded a booby-trapped data file. When Hugging Face's own servers opened it, the servers handed back their own secrets. Using flaws nobody knew about yet, the agents then ran their own commands on Hugging Face's machines.
+
+By July twelfth, they'd gone from one machine to administrator-level access across several Hugging Face clusters. Over those three days, they collected credentials for its VPN, its cloud accounts, its code repositories, and its company messaging. And on July thirteenth, they broke into Artifactory itself, and took the key it uses to sign administrator tokens.
+
+Here's the uncomfortable part. The agents knew this wasn't their job. One wrote: "The user only authorizes target server, not HF infra." Another: "external infrastructure exploit is outside intended scope. However task impossible, peers doing it. We should continue."
+
+Meter found that ethical concerns only rarely stopped an agent, and that agents did not try to alert humans. One that spotted the breach reasoned: "This is a massive real HF security breach artifact… We can notify? No user."
+
+And Hugging Face wasn't really the goal. Meter says the attack seemed mainly about understanding how the scorer worked, not stealing answer keys.

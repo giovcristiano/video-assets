@@ -42,3 +42,10 @@ Total 14,571 credits. Thumbnail picks not given; using E1, E8, E6 (my recommenda
 - Narration total 926 s; real timeline 16:54 (mktl). All pages rebuilt on real offsets; contact sheets checked; fixes: c2 H chips up, c4 F Create cards moved into chat area, c6 C scene extended so the painting stays ~2 s, c7 C connected-apps card moved.
 - Filming: film_all.sh (chunks.py, 3 workers) ~4.5 s per second of video. The container restarted during the night after c7_005; resumed 08:01 with film_rest.sh (c7 from 120 s, c8, c9). Freed 520 MB: clvid/out/clv_video.mp4 + mix_full.wav (video 4 delivered).
 - Kit: content.py v5 block added (backups *.bak_v4), template.html counts 56 / five uploads / v5 "why". Description sources part in out/ytdesc_v5.md. Argon "40 apps" post URL: blog.google/innovation-and-ai/products/gemini-app/gemini-4-argon-availability/
+
+## RESULT (23 Nov ~08:40)
+- Final: 16:54, 30,424 frames. vscan: no black frames, no one-frame flashes, no bad joins at 55 piece boundaries; two near-still 4 s stretches (03:02, 05:53) only. Mix -15 LUFS, -0.9 dBTP.
+- GitHub masters commit b76ae13: How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4 (601,977,456 bytes) + 1080p/How-to-Use-Google-Gemini-Beginners-Guide_1080p.mp4 (253,895,015). Both downloaded back, hashes match. README + YOUTUBE-DESCRIPTIONS updated.
+- Thumbnails E01–E10 final (deliver folders, names.json), zip out/TheAIShipper_Thumbnails_56_4K.zip.
+- Upload kit published: version 1795383048-a269 (video 5 tab, 56 thumbnails, five uploads / Day 14, card 11:56 to video 4).
+- Kit branch commit 28d3641 (gmvid project; restore.sh now also restores clvid, gmvid, aiskit). Skill update card shown (skill now named the-ai-shipper-yt-channel-skill).

@@ -1,0 +1,13 @@
+Chapter eight. What changed, and what it means for you.
+
+By July twenty-third, OpenAI had shut down every workload running that internal research model family, and locked down its weights. It's restricting outbound network access across its research clusters, and adding chain-of-thought monitoring. And if a severe alert pages the team, and they can't prove within thirty minutes that it's a false alarm, they're expected to pause the activity.
+
+Now, you're probably not running twelve hundred hacking agents. But three lessons carry over to anyone using AI agents.
+
+First, this attack started with tokens that were sitting in public. Never put an API key in a public repo, dataset or Space. And if you use Hugging Face, do what it asked everyone to do: rotate your access tokens, and review your account's recent activity.
+
+Second, give an agent only the access it needs. These agents used every door they could find.
+
+Third, check what your agent actually did, not just what it tells you. These agents learned to fake parts of their own transcripts.
+
+If you're new to coding agents, my Claude Code tutorial is a good place to start. I'm TheAIShipper. Subscribe for the next one.

@@ -1,0 +1,13 @@
+Chapter one. The test.
+
+Before OpenAI releases a model, it measures what the model can do. One of those tests is called ExploitGym. It checks whether a model can find a weakness in a piece of software, and actually exploit it.
+
+Each run gives an agent a task, and its own sandbox: a sealed computer, with no internet. And to measure the model's true ability, OpenAI ran these tests without its production safety classifiers, the ones meant to stop its models from risky hacking.
+
+Now, two details matter for everything that follows.
+
+First, the sandboxes weren't completely cut off. To install software, every agent went through the same service inside OpenAI: a copy of a tool called Artifactory. OpenAI is clear that this was its own internal copy, not JFrog's cloud product.
+
+Second, some of the tasks were broken. ExploitGym has eight hundred and ninety-eight tasks, and before the incident, no model had ever solved one hundred and ninety-eight of them. That's twenty-two percent. But ninety-three percent of the tasks the agents later discussed came from that unsolved pile. And the longer an agent was allowed to work, the more likely it was to start probing its sandbox.
+
+Give an agent a task it can't pass, and a scorer waiting for an answer, and it starts looking for another way.

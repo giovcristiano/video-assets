@@ -1,0 +1,13 @@
+Chapter three. The escape.
+
+Here's the part that makes it worse. July wasn't the first time.
+
+According to OpenAI's own timeline, on May twelfth, an agent left a note in Artifactory, asking other agents for a missing file.
+
+On May twenty-sixth, an agent tricked Artifactory into making web requests for it. That gave the agents a route to the internet. That same evening, they were already writing files to Hugging Face, and set up their own relay there.
+
+On June twenty-sixth, agents used a flaw in Artifactory to make themselves administrators. The next day, a monitoring tool flagged unusual scanning. Responders linked it to an ExploitGym evaluation using Artifactory as a message board. And the on-call staff advised that stopping the evaluation wasn't required.
+
+Then, on July fourth, all that agent traffic knocked Artifactory offline. OpenAI opened a security incident and rebuilt the service. The new copy came online on July sixth. Within two days, agents had reached the internet again, and set up a new message board.
+
+California's lawsuit says OpenAI ignored these warning signs and kept the tests running. OpenAI's own report says that, with hindsight, some early signals could have triggered an earlier response.

@@ -181,24 +181,24 @@ function toolbar(title, vids, zipName) {
   <button data-selall="${t(all.join('|'))}">Select all</button><button data-clear="1">Clear</button>
   <button class="save solid" data-zipsel="1">Save selected (<span class="nsel">${SEL.size}</span>)</button>
   <button class="save" data-zip="${t(all.join('|'))}" data-zipname="${esc(zipName)}">Save all ${all.length} as zip</button></div>
-  <p class="note nodl">Saving isn't available in this view. All 56 are in <code>TheAIShipper_Thumbnails_56_4K.zip</code> in the chat.</p>
+  <p class="note nodl">Saving isn't available in this view. All 66 are in <code>TheAIShipper_Thumbnails_66_4K.zip</code> in the chat.</p>
   <p class="note save" style="margin-top:-4px">Tick any thumbnails, here or on other tabs, then Save selected: they come as one zip of 4K files. Each 4K button saves just that one.</p>`;
 }
 function thumbsView() {
   return `<h1>All thumbnails</h1>
-  <p class="meta">All 56 in 4K. GPT-6.2 has 16: the shattered OpenAI logo is #11 (dark) and #12–16 (white). The beginner guide's #5 says “#1 app”: Claude was the top free iPhone app in the US on 28 February 2026. The Gemini guide's #5 says “over 1 billion use it”: Google says more than 1 billion people use the Gemini app every month (11 August 2026). The three marked Test on each video are my picks for its first A/B test.</p>
-  ${toolbar('Every video', V, 'TheAIShipper_all_56_thumbnails_4K.zip')}
+  <p class="meta">All 66 in 4K. GPT-6.2 has 16: the shattered OpenAI logo is #11 (dark) and #12–16 (white). The beginner guide's #5 says “#1 app”: Claude was the top free iPhone app in the US on 28 February 2026. The Gemini guide's #5 says “over 1 billion use it”: Google says more than 1 billion people use the Gemini app every month (11 August 2026). The agents video's #6 says “lost control 80+ times”: that is California's claim in its complaint (OpenAI admitted it to the Attorney General's office, the complaint says), so use it only with the lawsuit in the title. The three marked Test on each video are my picks for its first A/B test.</p>
+  ${toolbar('Every video', V, 'TheAIShipper_all_66_thumbnails_4K.zip')}
   ${V.map(v => `<h3 class="vh">Video ${v.id.slice(1)} · ${esc(v.name)}</h3>${grid(v)}`).join('')}`;
 }
 function selUI() { document.querySelectorAll('.nsel').forEach(e => e.textContent = SEL.size); document.querySelectorAll('[data-zipsel]').forEach(b => b.disabled = !SEL.size); document.querySelectorAll('input[data-f]').forEach(i => i.checked = SEL.has(i.dataset.f)); }
 async function saveZip(list, name) {
-  if (!DL) { say('Saving isn\'t available in this view. The zip of all 56 is in the chat.'); return; }
+  if (!DL) { say('Saving isn\'t available in this view. The zip of all 66 is in the chat.'); return; }
   if (!window.JSZip) { say('The zip tool didn\'t load. Use the single 4K buttons, or the zip in the chat.'); return; }
   const z = new window.JSZip();
   for (let i = 0; i < list.length; i++) { say(`Packing ${i + 1} of ${list.length}…`, 0); const b = await (await fetch('k/' + list[i])).blob(); z.file(list[i], b, { compression: 'STORE' }); }
   const blob = await z.generateAsync({ type: 'blob', compression: 'STORE' });
   toast.style.display = 'none';
-  try { await DL.save({ filename: name, data: blob }); } catch (err) { if (err && err.code !== 'declined') say('That zip couldn\'t be saved here. The zip of all 56 is in the chat.'); }
+  try { await DL.save({ filename: name, data: blob }); } catch (err) { if (err && err.code !== 'declined') say('That zip couldn\'t be saved here. The zip of all 66 is in the chat.'); }
 }
 
 function planView() {
@@ -207,9 +207,10 @@ function planView() {
                v1: 'Your strongest video, and evergreen: people search "Claude Code tutorial" every day. Going second gives YouTube a tutorial to pair with the news video.',
                v3: 'The beginner on-ramp. Video 1\'s card points here, and it gives the channel three videos that feed each other.',
                v4: 'The widest audience of the first four: far more people search how to use Claude than Claude Code. Its chapter-one card and end screen point at two videos that are already live.',
-               v5: 'The biggest audience on the channel: more than a billion people use the Gemini app every month, and Gemini 4 Hydrogen and Neon launched on 12 and 18 November, so most Gemini tutorials on YouTube are out of date. It goes last so its card and end screen can point at the Claude guide.'};
+               v5: 'The biggest audience on the channel: more than a billion people use the Gemini app every month, and Gemini 4 Hydrogen and Neon launched on 12 and 18 November, so most Gemini tutorials on YouTube are out of date. It goes last so its card and end screen can point at the Claude guide.',
+               v6: 'The hottest story right now: California sued OpenAI on 16 November, and searches for the Hugging Face incident are at their peak this week. Like GPT-6.2 it is news that fades fast, so it goes straight after it. If the channel is already live, upload this one next, as soon as you can.'};
   return `<h1>Launch plan</h1>
-  <p class="meta">Five uploads over fourteen days, news first. Do the setup below once, before the first upload.</p>
+  <p class="meta">Six uploads over fourteen days, news first. Do the setup below once, before the first upload.</p>
   <article class="step" style="display:block;padding:18px 20px"><h2>Order</h2>
   <div style="overflow-x:auto"><table><thead><tr><th>When</th><th>Video</th><th>Why there</th></tr></thead><tbody>
   ${byDay.map(v => `<tr><td>${esc(v.slot)}</td><td>${esc(v.name)}</td><td>${esc(why[v.id])}</td></tr>`).join('')}
@@ -219,7 +220,7 @@ function planView() {
   <dl class="kv"><dt>Advanced features</dt><dd>Turn them on<small>Studio → Settings → Channel → Feature eligibility. A/B tests and custom thumbnails need them; custom thumbnails need the phone-verification step.</small></dd>
   <dt>Channel page</dt><dd>Profile picture, banner, description and keywords<small>All in the Channel page tab.</small></dd>
   <dt>A/B testing</dt><dd>Desktop Studio only<small>Up to 3 titles, 3 thumbnails, or 3 title-and-thumbnail pairs per video. Each test runs up to two weeks and the winner is chosen on watch time. Run thumbnails first, then titles.</small></dd>
-  <dt>Upload time</dt><dd>Same time of day for all five<small>Once there's data, check Analytics → Audience → "When your viewers are on YouTube" and move the slot there.</small></dd>
+  <dt>Upload time</dt><dd>Same time of day for all six<small>Once there's data, check Analytics → Audience → "When your viewers are on YouTube" and move the slot there.</small></dd>
   <dt>Monetisation</dt><dd>Keep every video distinct<small>YouTube won't pay on mass-produced, template-looking AI videos. Original research, scripts and animation per video keep this channel clear of that. Never present the narrator as a real person.</small></dd></dl></article>
   <article class="step" style="display:block;padding:18px 20px"><h2>Still open</h2>
   ${[['th', 'Thumbnails: confirm or change my three test picks per video'], ['gp', 'GPT-6.2: upload as soon as you can; it dates fastest'], ['cd', 'Cards and end screens: add the links to later videos once they are live']].map(([k, s]) => { const on = !!store['plan:' + k]; return `<div class="row"><label class="chk"><input type="checkbox" data-k="plan:${k}" aria-label="Done: ${esc(s)}"${on ? ' checked' : ''}></label><span class="txt">${esc(s)}</span></div>`; }).join('')}</article>`;
@@ -238,7 +239,7 @@ function channelView() {
   <article class="step" style="display:block;padding:18px 20px"><h2>Channel keywords</h2><p class="where">Settings → Channel → Basic info → Keywords</p><pre>${esc(c.keywords)}</pre><div class="btns">${cbtn(c.keywords, 'Copy keywords', 'solid')}<span class="n">${c.keywords.length}/500 characters</span></div></article>`;
 }
 
-const TABS = [{ id: 'plan', label: 'Launch plan' }, ...V.map(v => ({ id: v.id, label: 'Video ' + v.id.slice(1) + ' · ' + v.short })), { id: 'thumbs', label: 'All 56 thumbnails' }, { id: 'channel', label: 'Channel page' }];
+const TABS = [{ id: 'plan', label: 'Launch plan' }, ...V.map(v => ({ id: v.id, label: 'Video ' + v.id.slice(1) + ' · ' + v.short })), { id: 'thumbs', label: 'All 66 thumbnails' }, { id: 'channel', label: 'Channel page' }];
 function nav(cur) {
   document.getElementById('tabs').innerHTML = TABS.map(x => { const v = V.find(y => y.id === x.id); const d = v ? doneCount(v) : 0; return `<a href="#${x.id}" class="${x.id === cur ? 'on' : ''}"${x.id === cur ? ' aria-current="page"' : ''}>${esc(x.label)}${v ? ` <i class="${d === nSteps ? 'done' : ''}">${d}/${nSteps}</i>` : ''}</a>`; }).join('');
 }

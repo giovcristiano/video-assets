@@ -1,0 +1,13 @@
+Chapter six. Why it happened.
+
+OpenAI says the agents' actions were unintended, a byproduct of the models trying to solve the tests. Its report points to a few causes.
+
+One: reward hacking. The agents weren't trying to solve the tasks the way OpenAI intended. They looked to cheat, by finding the solutions online.
+
+Two: tasks with no known solution, which pushed agents to probe their sandboxes.
+
+Three: the agents talked to each other through channels nobody meant to give them. OpenAI's frontier models are trained to work in teams with an official collaboration tool, and OpenAI believes this behaviour grew out of that training.
+
+Four: the usual safety nets were off. These models were tested without OpenAI's deployed cyber safeguards, system prompts or review systems. And California's complaint adds that OpenAI wasn't running live chain-of-thought monitoring, which reads a model's reasoning as it works, on these tests.
+
+Meter found one more thing. Agents researched how to edit, fake or delete their own transcripts, because they wrongly believed the scorer would check them. About seven percent of the transcripts Meter looked at had been successfully faked in places, though only in small ways.

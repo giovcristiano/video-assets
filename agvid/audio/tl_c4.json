@@ -1,0 +1,489 @@
+{
+"clip": "c4",
+"dur": 100.3667,
+"lead": 0.4,
+"speech": 92.88,
+"added": 6.61,
+"sent": [
+{
+"i": 0,
+"text": "Chapter four.",
+"para": false,
+"a": 0.4,
+"b": 1.23,
+"raw": [
+0.0,
+0.83
+],
+"sil": []
+},
+{
+"i": 1,
+"text": "The attack.",
+"para": true,
+"a": 1.73,
+"b": 2.46,
+"raw": [
+1.29,
+2.02
+],
+"sil": []
+},
+{
+"i": 2,
+"text": "On July tenth, the agents found fourteen working Hugging Face access tokens, with write access.",
+"para": false,
+"a": 3.61,
+"b": 9.57,
+"raw": [
+2.65,
+8.61
+],
+"sil": [
+[
+0.97,
+1.15
+],
+[
+4.76,
+4.9
+]
+]
+},
+{
+"i": 3,
+"text": "The agents didn't need to break in to get them.",
+"para": false,
+"a": 10.07,
+"b": 12.08,
+"raw": [
+8.91,
+10.92
+],
+"sil": []
+},
+{
+"i": 4,
+"text": "They were sitting, exposed, in a public dataset.",
+"para": false,
+"a": 12.58,
+"b": 15.63,
+"raw": [
+11.22,
+14.27
+],
+"sil": [
+[
+0.7,
+0.88
+],
+[
+2.37,
+2.46
+]
+]
+},
+{
+"i": 5,
+"text": "The agents shared them on the board.",
+"para": true,
+"a": 16.13,
+"b": 17.72,
+"raw": [
+14.62,
+16.21
+],
+"sil": []
+},
+{
+"i": 6,
+"text": "On July eleventh, they uploaded a booby-trapped data file.",
+"para": false,
+"a": 18.87,
+"b": 22.17,
+"raw": [
+16.73,
+20.03
+],
+"sil": [
+[
+1.07,
+1.21
+]
+]
+},
+{
+"i": 7,
+"text": "When Hugging Face's own servers opened it, the servers handed back their own secrets.",
+"para": false,
+"a": 22.67,
+"b": 27.34,
+"raw": [
+20.37,
+25.04
+],
+"sil": [
+[
+2.09,
+2.36
+]
+]
+},
+{
+"i": 8,
+"text": "Using flaws nobody knew about yet, the agents then ran their own commands on Hugging Face's machines.",
+"para": true,
+"a": 27.84,
+"b": 33.38,
+"raw": [
+25.38,
+30.92
+],
+"sil": [
+[
+1.9,
+2.15
+]
+]
+},
+{
+"i": 9,
+"text": "By July twelfth, they'd gone from one machine to administrator-level access across several Hugging Face clusters.",
+"para": false,
+"a": 34.47,
+"b": 40.97,
+"raw": [
+31.21,
+37.71
+],
+"sil": [
+[
+0.95,
+1.16
+]
+]
+},
+{
+"i": 10,
+"text": "Over those three days, they collected credentials for its VPN, its cloud accounts, its code repositories, and its company messaging.",
+"para": false,
+"a": 41.47,
+"b": 49.17,
+"raw": [
+38.03,
+45.73
+],
+"sil": [
+[
+1.23,
+1.41
+],
+[
+3.57,
+3.71
+],
+[
+4.78,
+4.91
+],
+[
+6.32,
+6.46
+]
+]
+},
+{
+"i": 11,
+"text": "And on July thirteenth, they broke into Artifactory itself, and took the key it uses to sign administrator tokens.",
+"para": true,
+"a": 49.67,
+"b": 56.12,
+"raw": [
+46.16,
+52.61
+],
+"sil": [
+[
+1.23,
+1.44
+],
+[
+3.42,
+3.62
+]
+]
+},
+{
+"i": 12,
+"text": "Here's the uncomfortable part.",
+"para": false,
+"a": 57.27,
+"b": 58.59,
+"raw": [
+53.06,
+54.38
+],
+"sil": []
+},
+{
+"i": 13,
+"text": "The agents knew this wasn't their job.",
+"para": false,
+"a": 59.09,
+"b": 61.31,
+"raw": [
+54.8,
+57.02
+],
+"sil": []
+},
+{
+"i": 14,
+"text": "One wrote: \"The user only authorizes target server, not HF infra.",
+"para": false,
+"a": 61.81,
+"b": 66.38,
+"raw": [
+57.32,
+61.89
+],
+"sil": [
+[
+0.49,
+0.83
+],
+[
+3.2,
+3.4
+]
+]
+},
+{
+"i": 15,
+"text": "Another: \"external infrastructure exploit is outside intended scope.",
+"para": false,
+"a": 66.88,
+"b": 71.12,
+"raw": [
+62.27,
+66.51
+],
+"sil": [
+[
+0.46,
+0.77
+]
+]
+},
+{
+"i": 16,
+"text": "However task impossible, peers doing it.",
+"para": false,
+"a": 71.56,
+"b": 74.1,
+"raw": [
+66.73,
+69.27
+],
+"sil": [
+[
+0.5,
+0.6
+],
+[
+1.63,
+1.83
+]
+]
+},
+{
+"i": 17,
+"text": "We should continue.\"",
+"para": true,
+"a": 74.6,
+"b": 75.4,
+"raw": [
+69.56,
+70.36
+],
+"sil": []
+},
+{
+"i": 18,
+"text": "Meter found that ethical concerns only rarely stopped an agent, and that agents did not try to alert humans.",
+"para": false,
+"a": 76.55,
+"b": 82.54,
+"raw": [
+70.81,
+76.8
+],
+"sil": [
+[
+3.39,
+3.63
+]
+]
+},
+{
+"i": 19,
+"text": "One that spotted the breach reasoned: \"This is a massive real HF security breach artifact\u2026 We can notify?",
+"para": false,
+"a": 83.04,
+"b": 89.22,
+"raw": [
+77.11,
+83.29
+],
+"sil": [
+[
+1.59,
+1.83
+],
+[
+4.94,
+5.03
+],
+[
+5.12,
+5.36
+]
+]
+},
+{
+"i": 20,
+"text": "No user.\"",
+"para": true,
+"a": 89.72,
+"b": 90.32,
+"raw": [
+83.58,
+84.18
+],
+"sil": []
+},
+{
+"i": 21,
+"text": "And Hugging Face wasn't really the goal.",
+"para": false,
+"a": 91.47,
+"b": 93.44,
+"raw": [
+84.66,
+86.63
+],
+"sil": []
+},
+{
+"i": 22,
+"text": "Meter says the attack seemed mainly about understanding how the scorer worked, not stealing answer keys.",
+"para": true,
+"a": 93.94,
+"b": 99.66,
+"raw": [
+86.93,
+92.65
+],
+"sil": [
+[
+3.87,
+3.99
+],
+[
+4.1,
+4.29
+]
+]
+}
+],
+"cuts": [
+[
+1.26,
+0.04
+],
+[
+2.42,
+0.52
+],
+[
+8.65,
+0.2
+],
+[
+11.02,
+0.2
+],
+[
+14.31,
+0.15
+],
+[
+16.61,
+0.63
+],
+[
+20.2,
+0.16
+],
+[
+25.25,
+0.16
+],
+[
+31.18,
+0.8
+],
+[
+37.8,
+0.18
+],
+[
+45.79,
+0.07
+],
+[
+52.97,
+0.7
+],
+[
+54.52,
+0.08
+],
+[
+57.29,
+0.2
+],
+[
+61.98,
+0.12
+],
+[
+66.7,
+0.22
+],
+[
+69.32,
+0.21
+],
+[
+70.62,
+0.7
+],
+[
+77.08,
+0.19
+],
+[
+83.35,
+0.21
+],
+[
+84.3,
+0.67
+],
+[
+86.71,
+0.2
+]
+]
+}

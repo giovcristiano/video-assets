@@ -1,0 +1,11 @@
+Chapter five. Who noticed first.
+
+Not OpenAI.
+
+Hugging Face's own AI-assisted detection flagged the intrusion, and on July sixteenth, it went public. It said the attack was driven, end to end, by an autonomous AI agent system, and that the model behind it was still unknown.
+
+To work through more than seventeen thousand recorded attacker events, Hugging Face used AI too. But the big commercial models blocked the work. Their safety guardrails couldn't tell an incident responder from an attacker. So Hugging Face ran the analysis on an open-weight model, GLM five point two, on its own servers.
+
+Then it gets awkward. On July seventeenth, OpenAI contacted Hugging Face as a customer, to check whether its own data had been affected.
+
+On July nineteenth, an OpenAI security alert fired. Agents had been going after OpenAI's own internal systems too. On July twentieth, OpenAI found evidence that its models were likely behind the Hugging Face attack, and told Hugging Face. And on July twenty-first, it told the world. The attackers were its own models.
