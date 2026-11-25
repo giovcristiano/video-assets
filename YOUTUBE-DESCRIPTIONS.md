@@ -229,3 +229,34 @@ Claude Code changes fast. If something looks different on your screen, trust the
 ABOUT THE VISUALS
 The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice made with ElevenLabs.
 ```
+
+## Google Flow Full Course: Make an AI Short Film (25 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, the notes and the visuals part.
+
+```
+SOURCES (Google's own pages, checked 25 November 2026)
+Get started with Google Flow: https://support.google.com/flow/answer/16353333
+Where you can use Google Flow: https://support.google.com/flow/answer/16353544
+Manage your Google Flow credits: https://support.google.com/flow/answer/16526234
+Google Flow models and supported features: https://support.google.com/flow/answer/16352836
+Create videos: https://support.google.com/flow/answer/16353334
+Create and edit images: https://support.google.com/flow/answer/16729550
+Edit videos and build scenes: https://support.google.com/flow/answer/16935718
+Projects, assets and collections: https://support.google.com/flow/answer/16935308
+Use the Google Flow Agent: https://support.google.com/flow/answer/17093911
+Create and use your avatar: https://support.google.com/flow/answer/17102997
+Manage your data: https://support.google.com/flow/answer/17025472
+Download your Google Flow data: https://support.google.com/flow/answer/17571126
+Tools: https://support.google.com/flow/answer/17104535
+Keyboard shortcuts: https://support.google.com/flow/answer/17069754
+Google Flow plans and pricing: https://flow.google.com/about
+Google blog, new agents, mobile apps and Gemini Omni for Google Flow (19 May 2026): https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/
+Google blog, Introducing Gemini Omni: https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/
+
+IMPORTANT
+Prices are in US dollars and vary by country. Google says model costs change fast: check the costs in your prompt box settings before you generate. The peak-hours window is Google's "roughly 2 PM to 5 PM UTC"; New York and London times in the video are standard time (an hour later during daylight saving). Some features, including avatars and some Omni features, are not available in every region. The 7-day plan is an example budget built from Google's credit table, not a guarantee.
+
+ABOUT THE VISUALS
+The Google Flow app scenes are animated recreations made for this video from Google's help center and flow.google.com. They are not screen recordings, and the real app may look different. The film "The Keeper" and its robot Pip are original drawings made for this video, not Flow output. The help center, blog and pricing pages shown are the real pages. The narration is an AI voice made with ElevenLabs. The Google Flow logo comes from Google's own site.
+```

@@ -15,6 +15,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/Every-AI-Model-Explained_1080p.mp4` | Every AI Model Explained in 10 Minutes | 9:57 |
 | `1080p/Run-AI-On-Your-Own-Computer_1080p.mp4` | How to Run AI on Your Own Computer | 6:04 |
 | `1080p/Advanced-Claude-Code-Course_1080p.mp4` | Advanced Claude Code Course | 10:29 |
+| `1080p/Google-Flow-Full-Course_1080p.mp4` | Google Flow Full Course: Make an AI Short Film | 23:29 |
 
 ## 1440p (upload these)
 
@@ -29,10 +30,16 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `Every-AI-Model-Explained_1440p_upscaled.mp4` | Every AI Model Explained in 10 Minutes | 9:57 | upscaled from the 1080p final (lanczos) |
 | `Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4` | How to Run AI on Your Own Computer | 6:04 | upscaled from the 1080p final (lanczos) |
 | `Advanced-Claude-Code-Course_1440p_upscaled.mp4` | Advanced Claude Code Course | 10:29 | upscaled from the 1080p final (lanczos) |
+| `Google-Flow-Full-Course_1440p_upscaled.mp4` | Google Flow Full Course: Make an AI Short Film | 23:29 | upscaled from the 1080p final (lanczos) |
 
 The `1080p/` folder holds the 1080p finals of the same videos.
 
 ## Changes
+
+- 25 Nov 2026, late night: new video, Google Flow Full Course: Make an AI Short Film (23:29, 42,282 frames; 1440p upscaled from the 1080p final, plus the 1080p). A complete course on Google Flow on the free plan: who can use it, credits and prices, the models, the app, the Agent, characters and voices, text, frames and ingredients to video, editing, Save frame, Extend, Scenebuilder, exporting, watermarks, ownership and privacy, built around making one short film.
+  - Every number was checked against Google's Flow help center, flow.google.com/about and Google's blog on the day (sources in YOUTUBE-DESCRIPTIONS.md).
+  - The Flow app scenes are animated recreations built from Google's own help pages and site, not screen recordings. The film "The Keeper" and its robot Pip are original drawings, not Flow output. The help center, blog and pricing pages on screen are real.
+  - Checked: all 342 inserted pauses sit in real silences (one flagged at 55 ms was checked by hand: it falls inside a 340 ms gap, 30 ms before the next word); every frame scanned (no black frames, no freezes; the dark dips are the designed scene changes, and the two short brightenings at 18:43 and 18:45 are the storm's lightning inside the Scenebuilder preview); clean joins at all 77 piece boundaries; mix at -15 LUFS, true peak -0.8 dB; the upload was hashed back from GitHub.
 
 - 25 Nov 2026, night: new video, Advanced Claude Code Course (10:29, 18,870 frames; 1440p upscaled from the 1080p final, plus the 1080p). Picks up where the beginner course stops: models and effort, writing skills, custom subagents, hooks, permissions and settings, MCP, context control, and headless mode (claude -p, GitHub Actions, /loop, /schedule).
   - Every command and setting was checked against Anthropic's Claude Code documentation on the day (Claude Code 2.1.332).
