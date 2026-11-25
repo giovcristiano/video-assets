@@ -12,25 +12,31 @@ Gio, after watching all four: "All 4 videos are good except ONE thing - the audi
 - **Code:** `engine/nt_remix.py` (beds, loop finder, ducking, effects, BS.1770 loudness in pieces, look-ahead limiter) and `engine/film_remix.py` (`python3 engine/film_remix.py <htl|cfa|sev|mcd> [seconds]`: the chapter-to-bed map for each film, the music cuts, and the McDonald's voice and events rebuilt from its three stage builders). The voice stems are rebuilt exactly as in the approved mixes (McDonald's checked against `out/t4_mix_trevor.wav`: lag 0 at ten points, the residual is the old music).
 
 ## Levels (measured, nobody listened)
-- Voice as before (-21 dBFS RMS per take, soft-clipped). Bed **16 LU under the voice while he talks**, rising 6 dB in pauses (300 ms hold, 0.8 s release, so breaths between sentences barely move it) and 4 dB more in clear stretches over about 1.6 s (title card, chapter breaths, the end); it comes down 0.8 s before he speaks again. Phone check (above 300 Hz): bed about 17 dB under the voice, so it stays audible on a phone.
+- Gio heard the first test and said it "sounds good", then: "the music needs to be like 50% quieter than what it is now, almost like a background not nearly as loud". So the final mixes have the bed **23 LU under the voice while he talks** (was 16), +4 dB in pauses (was +6) and +3 dB more in clear stretches (was +4). Measured on the finished files, the music in Trevor's pauses is about 24 dB under the speech (was 17.5; Tycoon's Anthropic film is 17.6). Above 300 Hz (a phone) the bed is about 24 dB under the voice while he talks.
+- Voice as before (-21 dBFS RMS per take, soft-clipped). Hold 300 ms and release 0.8 s on the pause rise, so breaths between sentences barely move it; it comes down 0.8 s before he speaks again.
 - Bed EQ: high-pass 35 Hz, -4 dB shelf under 120 Hz, -3 dB at 2.5 kHz. Each track levelled to -14 LUFS before the bed gain.
-- Effects 17 to 24 LU under the voice (loudest 400 ms), hit 13 under.
-- Master: one fixed gain to **-16 LUFS integrated**, then a look-ahead limiter (ceiling -2 dBFS); true peak about -2 dBFS after AAC. The old mixes were -19 LUFS.
+- Effects 17 to 24 LU under the voice (loudest 400 ms), hit 13 under (unchanged).
+- Master: one fixed gain to **-16 LUFS integrated**, then a look-ahead limiter (ceiling -2 dBFS). Finished files: -16.0 to -16.1 LUFS, true peak -0.9 to -1.9 dBFS, no silence over 1.5 s.
 - The music still cuts dead before each film's biggest lines (the same places as before) and comes back over 0.35 s.
 
-## State
-- **Hampton Inn:** done. 692,203,068 bytes, sha256 `473506674d666901a70eb5255367cc3d8bd323c6ae6bc1d4e41a519f87490caa`, same 34,242 frames (video stream md5 identical to the old master).
-- **McDonald's:** done. 993,836,680 bytes, sha256 `95a6a24a53aa480984d8254a6bc96a9503d7fe049fd6400b710ff3434178a462`, same 34,768 frames (video md5 identical).
-- Both pushed to the masters branch (commit c6a1c56) and pulled back: checksums match.
-- **Chick-fil-A and 7-Eleven:** 8 of their 14 tracks failed on ElevenLabs' side when 21 were started at once (C2 C3 C5 C7 S1 S2 S4 S5; no credits taken). Re-running a generation needs Gio's OK; asked him. Their maps and cuts are ready in `film_remix.py`; once the tracks exist, download them to `music/cfa|sev/`, run `film_remix.py cfa` and `sev`, mux with `-c:v copy`, check the video md5, push.
-- Credits for the new sound so far: 55,875 for 20 music tracks and 102 for the six effects (the account had about 486,000 left after them).
+## State (final, 25 Nov 2026 afternoon)
+All four films have the new sound; the picture of each is bit-for-bit the old one (video stream md5 checked). Pushed to the masters branch (commit bdade6c) and every file downloaded back from GitHub: checksums match. Old local LFS copies pruned (GitHub keeps them in the history).
+| Film | Bytes | sha256 |
+|---|---|---|
+| McDonald's (19:18, 34,768 frames) | 992,610,779 | `618513714069d60fceec654096434c477137e663a85d2151ccc14b8bbdc746c2` |
+| Chick-fil-A (19:44, 35,529 frames) | 788,432,722 | `fa99bcced2dc9fd16393a7cbde383ef9c7a7c7ce3d994a17f31a44cb9b7c028c` |
+| 7-Eleven (20:19, 36,590 frames) | 931,300,827 | `fdcc2fca5a268e1aa957966b23592fcdd9c116d85517dd375f0c1db3c7b2ec19` |
+| Hampton Inn (19:01, 34,242 frames) | 691,030,397 | `e8a1b64f3e783a37326a5a3800cbbfd3d75384d3f57d32546c4fe66d1498b6ef` |
+- Kit artifact republished (version 1795579149-4b94) with these facts; `docs/master_facts/` updated.
+- The eight tracks that failed at first (C2 C3 C5 C7 S1 S2 S4 S5) were rewritten in the Tycoon Media prompt pattern and made with Gio's OK, four at a time: no failures.
+- Credits for the new sound: 79,650 for 28 music tracks and 102 for the six effects.
 - Gio asked that each new film be checked on its own: do not re-check or compare the earlier films every time.
 - For the next films (his words): "add even more real photos and even more animations specific to [the business] and less just numbers numbers".
 
 ## The Tycoon Media reference (25 Nov 2026, afternoon)
 Gio sent his Tycoon Media channel (https://www.youtube.com/@TycoonMediaOfficial) and its playbook (Mac `~/Downloads/skill/`). Studied: vidIQ watch analyses of both uploads (Anthropic 34:54, Nvidia 35:29), the Anthropic master from `hd-master` measured directly, the Palantir film's ElevenLabs music prompts (flow `HkFbZYNoKrkEXfoh6Hmo`), contact sheets of the Anthropic and Hampton films (`refcheck/`).
-- Level: Tycoon's bed sits 17.6 dB under the speech in the narrator's pauses; ours 17.4 (Hampton) and 17.7 (McDonald's). Above 300 Hz (a phone) Tycoon's bed is 22 dB under, ours about 20. The new mixes are at the reference's level.
-- Style: Tycoon's music is cinematic underscore (library beds in the uploaded films, ElevenLabs cues with mid-range instruments and light bass in Palantir and Rockstar). The eight NomicsTube tracks still to run (C2 C3 C5 C7 S1 S2 S4 S5) were rewritten in that pattern; Hampton's and McDonald's tracks were written before the reference and include some genre flavour (funk, lo-fi, Americana, city-pop). Offered to redo them in the Tycoon pattern if Gio prefers.
+- Level: Tycoon's bed sits 17.6 dB under the speech in the narrator's pauses; ours 17.4 (Hampton) and 17.7 (McDonald's). Above 300 Hz (a phone) Tycoon's bed is 22 dB under, ours was about 20. Gio then asked for the music about half as loud, so the final mixes sit about 24 dB under in pauses: quieter than Tycoon, on purpose.
+- Style: Tycoon's music is cinematic underscore (library beds in the uploaded films, ElevenLabs cues with mid-range instruments and light bass in Palantir and Rockstar). The eight NomicsTube tracks still to run (C2 C3 C5 C7 S1 S2 S4 S5) were rewritten in that pattern; Hampton's and McDonald's tracks were written before the reference and include some genre flavour (funk, lo-fi, Americana, city-pop). Gio heard the first two and kept them ("it sounds good", as long as no copyright is involved: the music is generated for us, so none is).
 - Picture: Tycoon frames are mostly real material (captured headlines, press releases, filings and product pages with the marker, photographs, the company's own interface); NomicsTube's Hampton has many type-only frames and almost no captured pages. That is the direction for film five (skill section 19).
 
 # The Economics of Owning a Hampton Inn (film 4, key `htl`, photo prefix `h_`, delivered 25 Nov 2026)

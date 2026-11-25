@@ -16,9 +16,9 @@ from scipy import signal, ndimage
 
 SR = 48000
 MUSIC = '/home/claude/eco/music'
-BED_LU = 16.0         # bed under the voice while he talks
-SWELL_DB = 6.0        # extra in pauses (with hold and a slow release, so the breaths between sentences barely move it)
-LONG_DB = 4.0         # and more again in long clear stretches (title card, chapter breaths, the end): from 0.8 s clear of speech
+BED_LU = 23.0         # bed under the voice while he talks (16 until Gio asked for the music about half as loud, 25 Nov)
+SWELL_DB = 4.0        # extra in pauses (with hold and a slow release, so the breaths between sentences barely move it)
+LONG_DB = 3.0         # and more again in long clear stretches (title card, chapter breaths, the end): from 0.8 s clear of speech
 TARGET_LUFS = -16.0
 CEIL = 10 ** (-2.0 / 20)   # sample ceiling; true peak lands about -1.5 dBTP after AAC
 # effects, LU under the voice (measured as the loudest 400 ms of the one-shot)

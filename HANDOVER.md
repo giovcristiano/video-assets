@@ -23,10 +23,10 @@ Set up: `git clone --depth 1 -b economics-of-x-kit <repo> /home/claude/eco`, run
 ## Films
 | Film | State | Length | File on the masters branch | sha256 |
 |---|---|---|---|---|
-| The Economics of Owning a McDonald's | delivered, new sound 25 Nov | 19:18 | `The-Economics-of-Owning-a-McDonalds_1080p.mp4` | `95a6a24a53aa480984d8254a6bc96a9503d7fe049fd6400b710ff3434178a462` |
-| The Economics of Owning a Chick-fil-A | delivered, old sound (new sound waiting on 4 tracks) | 19:44 | `The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4` | `faee6f94af6ec44e7302c414daae416fbe554a8975c7947005f6beb5f443850d` |
-| The Economics of Owning a 7-Eleven | delivered, old sound (new sound waiting on 4 tracks) | 20:19 | `The-Economics-of-Owning-a-7-Eleven_1080p.mp4` | `8d48cb4c0702b2d1399b060883084bfda7f04dc1dd492d830122a1e6fb80736a` |
-| The Economics of Owning a Hampton Inn | delivered, new sound 25 Nov | 19:01 | `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` | `473506674d666901a70eb5255367cc3d8bd323c6ae6bc1d4e41a519f87490caa` |
+| The Economics of Owning a McDonald's | delivered, new sound 25 Nov | 19:18 | `The-Economics-of-Owning-a-McDonalds_1080p.mp4` | `618513714069d60fceec654096434c477137e663a85d2151ccc14b8bbdc746c2` |
+| The Economics of Owning a Chick-fil-A | delivered, new sound 25 Nov | 19:44 | `The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4` | `fa99bcced2dc9fd16393a7cbde383ef9c7a7c7ce3d994a17f31a44cb9b7c028c` |
+| The Economics of Owning a 7-Eleven | delivered, new sound 25 Nov | 20:19 | `The-Economics-of-Owning-a-7-Eleven_1080p.mp4` | `fdcc2fca5a268e1aa957966b23592fcdd9c116d85517dd375f0c1db3c7b2ec19` |
+| The Economics of Owning a Hampton Inn | delivered, new sound 25 Nov | 19:01 | `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` | `e8a1b64f3e783a37326a5a3800cbbfd3d75384d3f57d32546c4fe66d1498b6ef` |
 
 ## The 7-Eleven film: delivered on 24 Nov 2026
 Finished the same evening it was paused: 20:19, 36,590 frames, on the masters branch, checked by pulling it back and comparing the checksum. Its tab is in the upload kit. Told to Gio: the 2026 franchise disclosure document was not read directly; the 52% and 50% charge rates in the worked examples are assumptions; nobody has listened to the takes end to end.
@@ -37,12 +37,11 @@ Gio has not yet reacted to any of the films. For the channel page he asked for p
 Gio's brief: "Fully independently create the next in depth video change nothing else." Subject picked from the ideas list (hotel). 19:01, 34,242 frames, on the masters branch, checked by streaming it back from GitHub and comparing the checksum. Its tab is first in the upload kit. Made with no Mac connected: photos through the cloud browser (`docs/tools_cloud/`), voice downloaded straight from ElevenLabs. Told to Gio: the one-go narration failed, so it is six takes; the franchise document was read through summaries; Hilton's own claims (67% of nights from Honors, 95% of EBITDA from fees, a 15% premium) came through a summary of its investor presentation; the worked hotel is our assumption and Hilton's 13% our estimate, both marked on screen; nobody listened to the mix.
 
 ## New sound (25 Nov 2026)
-Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING". All four films get original ElevenLabs music (seven tracks per film), soft real-sound effects, the bed 16 LU under the voice, master -16 LUFS. The picture does not change: the new mix goes on with `-c:v copy` and the video stream's md5 must match the old master. How it works, levels, ids and state: the first section of `NOTES.md`, code `engine/nt_remix.py` and `engine/film_remix.py`, tracks `music/`.
+Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING". All four films now have original ElevenLabs music (seven tracks per film), soft real-sound effects, the bed 23 LU under the voice ("50% quieter ... almost like a background", after he heard the first new mix and said it sounds good), master -16 LUFS. The picture did not change (video md5 checked). How it works, levels, ids: the first section of `NOTES.md`, code `engine/nt_remix.py` and `engine/film_remix.py`, tracks `music/`.
 
 ## What comes next
-1. Chick-fil-A and 7-Eleven: 8 of their tracks failed at ElevenLabs (C2 C3 C5 C7 S1 S2 S4 S5, flow `fSOTasVPcDeEc7GpybM2`). Re-run them only with Gio's OK, four at a time, `generations_count: 1`. Then `film_remix.py cfa` and `sev`, mux, check, push, update `docs/master_facts/`, rebuild the kit (`kit5.py`), republish the artifact.
-2. Gio will send real Tycoon Media videos as the reference for sound and animation. Watch both when they arrive.
-3. Next films: "add even more real photos and even more animations specific to [the business] and less just numbers numbers". Check each new film on its own; he does not want the earlier films compared every time.
+1. Wait for Gio's reaction or his next subject.
+2. The reference for sound and picture is his own Tycoon Media channel (studied 25 Nov: skill section 19, `refcheck/`). Next films: "add even more real photos and even more animations specific to [the business] and less just numbers numbers", with captured pages and the marker as a core device. Check each new film on its own; he does not want the earlier films compared every time.
 Ideas already given to him are at the bottom of this page.
 
 ## Gio's standing rules (his words where quoted)
