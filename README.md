@@ -11,14 +11,14 @@ Finished films for the NomicsTube channel (working name: Economics of X, which i
 
 `upload-kit/` is the kit for all four films (one tab each): open `upload-kit/index.html` (titles, description with chapters, tags, captions, pinned comment with sources and photo credits, Studio settings, thumbnails, channel page). The same words are in `upload-kit/text/`, the captions in `upload-kit/captions/`, the images in `upload-kit/img/`.
 
-sha256 of the McDonald's film (19:18, 34,768 frames, 992,610,779 bytes): `618513714069d60fceec654096434c477137e663a85d2151ccc14b8bbdc746c2`
+sha256 of the McDonald's film (19:18, 34,768 frames, 992,754,342 bytes): `b7a9dff514f8cb3f5aff372ff85c0230482098020ae87fb55a5894f9bd46a500`
 
-sha256 of the Chick-fil-A film (19:44, 35,529 frames, 788,432,722 bytes): `fa99bcced2dc9fd16393a7cbde383ef9c7a7c7ce3d994a17f31a44cb9b7c028c`
+sha256 of the Chick-fil-A film (19:44, 35,529 frames, 788,189,129 bytes): `d9f09d2b5c1227ec9d87095626332472cf1fb96de1ef8632ef263231123e6774`
 
-sha256 of the 7-Eleven film (20:19, 36,590 frames, 931,300,827 bytes): `fdcc2fca5a268e1aa957966b23592fcdd9c116d85517dd375f0c1db3c7b2ec19`
+sha256 of the 7-Eleven film (20:19, 36,590 frames, 931,608,213 bytes): `e337a98b4a6a4b091913e4cb631bfb67807135b40f91eb865ed6f1ccb4127f49`
 
-sha256 of the Hampton Inn film (19:01, 34,242 frames, 691,030,397 bytes): `e8a1b64f3e783a37326a5a3800cbbfd3d75384d3f57d32546c4fe66d1498b6ef`
+sha256 of the Hampton Inn film (19:01, 34,242 frames, 691,518,339 bytes): `8da7a3bfb0fcee67ad5b3b6b24c4ecfd3d70e4436ee4a88b4eb78fac9e1469a6`
 
-Sound (25 Nov 2026): all four films have a new soundtrack: original music made for each film (ElevenLabs Music, its own set of seven tracks that change with the chapters) and soft real-sound effects in place of the old piano notes. After Gio's review the music sits about 23 dB under the narration while it talks and a little higher in pauses (about half as loud as the first new mix), mastered to -16 LUFS. The picture is bit-for-bit unchanged (video stream md5 identical to the earlier masters). The versions with the old sound are the earlier commits on this branch.
+Sound (25 Nov 2026): all four films have a new soundtrack: original music made for each film (ElevenLabs Music, seven tracks per film that change with the chapters, all written in the pattern of Tycoon Media's own scores: strings, plucked synth, guitar and soft drums in the mid range, light bass) and soft real-sound effects in place of the old piano notes. The music sits about 23 dB under the narration while it talks and about 24 dB under in the pauses, a quiet background, mastered to -16 LUFS. The picture is bit-for-bit unchanged (video stream md5 identical to the earlier masters). Earlier versions are the earlier commits on this branch.
 
 The earlier 10:40 cut (sha256 `399c29bb7d0846cb8cc6a73c6ccb2a934884f81c2114ec002513ed2b406e1daf`) is the previous commit on this branch.
