@@ -155,47 +155,24 @@
    "props": {
     "els": [
      {
-      "k": "graph",
-      "nodes": [
-       {
-        "id": "a",
-        "label": "Artie Minson",
-        "x": 440,
-        "y": 620,
-        "at": [
-         "t",
-         -0.3
-        ],
-        "init": "AM",
-        "sub": "co-chief executive"
-       },
-       {
-        "id": "s",
-        "label": "Sebastian Gunningham",
-        "x": 960,
-        "y": 620,
-        "at": [
-         "t",
-         0.4
-        ],
-        "init": "SG",
-        "sub": "co-chief executive"
-       },
-       {
-        "id": "n",
-        "label": "Adam Neumann",
-        "x": 1480,
-        "y": 620,
-        "at": [
-         "n",
-         -0.3
-        ],
-        "init": "AN",
-        "sub": "now non-executive chairman"
-       }
-      ],
-      "edges": [],
-      "at": 0.0
+      "k": "zwords",
+      "text": "two executives took over as\n[[co-chief executives]]",
+      "at": 0.0,
+      "s": 84,
+      "out": 2.34
+     },
+     {
+      "k": "zwho",
+      "name": "Adam Neumann",
+      "top": "24 September 2019",
+      "role": "stayed on as [[non-executive chairman]]",
+      "photo": "ww_neumann2",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 30%",
+      "note": "Prime Minister's Office, India \u00b7 GODL-India",
+      "at": 2.79,
+      "s": 76
      }
     ],
     "seed": 42
@@ -215,15 +192,7 @@
    "snd": [
     [
      "ui",
-     33.323
-    ],
-    [
-     "ui",
-     34.023
-    ],
-    [
-     "ui",
-     36.483
+     36.383
     ]
    ]
   },

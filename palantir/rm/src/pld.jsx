@@ -10,6 +10,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import {TH} from './edtheme.js';
+import BRAND from './brandlogos.json';
 import ICONS from './bpicons.json';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
 export const BP = {bg: '#111418', p1: '#1c2127', p2: '#252a31', p3: '#2f343c', line: '#383e47', line2: '#404854', text: '#f6f7f9', sub: '#c5cbd3', dim: '#8f99a8', blue: '#4c90f0', blue2: '#2d72d2',
@@ -34,7 +35,7 @@ const Graph = ({t, c, nodes = [], edges = [], focus}) => { const N = Object.from
       const dim = focus && !(focus.ids || []).includes(n.id) ? 1 - .7 * fk : 1; const lift = focus && (focus.ids || []).includes(n.id) ? 1 + .06 * fk : 1;
       return <div key={i} style={{position: 'absolute', left: n.x - 210, top: n.y - r, width: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: clamp(k * 1.4) * dim, transform: `scale(${(.7 + .3 * k) * lift})`}}>
         <div style={{width: r * 2, height: r * 2, borderRadius: '50%', background: BP.p2, border: `3px solid ${col || BP.line2}`, boxShadow: col ? `0 0 0 6px ${col}22, 0 10px 30px rgba(0,0,0,.5)` : '0 10px 30px rgba(0,0,0,.5)',
-          display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>{n.photo ? <Img src={staticFile(`a/photos/${n.photo}.jpg`)} style={{width: r * 2, height: r * 2, objectFit: 'cover', objectPosition: n.pos || '50% 20%'}}/> : <Icon n={n.icon || 'cube'} s={r * .9} c={col || BP.sub}/>}</div>
+          display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>{n.photo ? <Img src={staticFile(`a/photos/${n.photo}.jpg`)} style={{width: r * 2, height: r * 2, objectFit: 'cover', objectPosition: n.pos || '50% 20%'}}/> : n.logo && BRAND[n.logo] ? <svg width={r * 1.06} height={r * 1.06} viewBox="0 0 24 24"><path d={BRAND[n.logo]} fill="#fff"/></svg> : <Icon n={n.icon || 'cube'} s={r * .9} c={col || BP.sub}/>}</div>
         <div style={{marginTop: 16, fontFamily: F, fontWeight: 600, fontSize: n.big ? 42 : 34, color: BP.text, textAlign: 'center', lineHeight: 1.15, textShadow: '0 2px 10px rgba(0,0,0,.9)'}}>{n.label}</div>
         {n.sub && <div style={{marginTop: 6, fontFamily: BP.mono, fontSize: 24, color: BP.dim, textAlign: 'center'}}>{n.sub}</div>}
       </div>; })}

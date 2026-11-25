@@ -106,30 +106,21 @@
       "out": 5.63
      },
      {
-      "k": "obj",
-      "type": "Founder",
-      "title": "Sam Bankman-Fried",
-      "icon": "person",
+      "k": "zwho",
+      "name": "Sam Bankman-Fried",
+      "top": "Founder, aged 29",
+      "role": "fortune, according to Forbes: [[more than $22 billion]]",
+      "roleAt": [
+       "f",
+       -0.3
+      ],
+      "photo": "fx_sbf",
+      "pw": 420,
+      "ph": 440,
+      "pos": "45% 30%",
+      "note": "2021 \u00b7 Cointelegraph, CC BY 3.0",
       "at": 6.08,
-      "rows": [
-       {
-        "k": "Age",
-        "v": "29",
-        "at": [
-         "a",
-         -0.1
-        ]
-       },
-       {
-        "k": "Fortune, according to Forbes",
-        "v": "more than $22 billion",
-        "at": [
-         "f",
-         -0.3
-        ],
-        "tone": "green"
-       }
-      ]
+      "s": 76
      }
     ],
     "seed": 2
@@ -163,14 +154,6 @@
     [
      "ui",
      14.78
-    ],
-    [
-     "tick",
-     15.38
-    ],
-    [
-     "tick",
-     18.51
     ]
    ]
   },
@@ -184,6 +167,8 @@
       "who": "Sam Bankman-Fried",
       "role": "chief executive, FTX",
       "init": "SB",
+      "photo": "fx_sbf",
+      "pos": "45% 30%",
       "date": "7 November 2022",
       "at": 0.25,
       "lines": [
@@ -244,21 +229,21 @@
    "props": {
     "els": [
      {
-      "k": "obj",
-      "type": "New chief executive",
-      "title": "John J. Ray III",
-      "icon": "person",
-      "at": 0.25,
-      "rows": [
-       {
-        "k": "Before FTX",
-        "v": "helped guide Enron through its bankruptcy",
-        "at": [
-         "e",
-         -0.2
-        ]
-       }
+      "k": "zwho",
+      "name": "John J. Ray III",
+      "top": "New chief executive",
+      "role": "helped guide Enron through its bankruptcy",
+      "roleAt": [
+       "e",
+       -0.2
       ],
+      "photo": "fx_ray",
+      "pw": 440,
+      "ph": 500,
+      "pos": "45% 25%",
+      "note": "House hearing, December 2022 \u00b7 U.S. House of Representatives",
+      "at": 0.25,
+      "s": 80,
       "out": 5.25
      },
      {
@@ -292,10 +277,6 @@
     [
      "ui",
      30.1
-    ],
-    [
-     "tick",
-     33.06
     ]
    ]
   },
@@ -538,25 +519,16 @@
        {
         "id": "s",
         "label": "Sam Bankman-Fried",
-        "x": 560,
-        "y": 400,
+        "x": 960,
+        "y": 340,
         "at": [
          "y",
          -0.4
         ],
-        "init": "SB"
-       },
-       {
-        "id": "g",
-        "label": "Gary Wang",
-        "x": 1360,
-        "y": 400,
-        "at": [
-         "g",
-         -0.2
-        ],
-        "init": "GW",
-        "sub": "software engineer, Google"
+        "init": "SB",
+        "photo": "fx_sbf",
+        "pos": "45% 30%",
+        "sub": "with Gary Wang, a software engineer from Google"
        },
        {
         "id": "a",
@@ -567,7 +539,6 @@
          "a",
          -0.3
         ],
-        "icon": "coin",
         "tone": "gold",
         "big": true,
         "sub": "a crypto trading fund, 2017"
@@ -580,14 +551,6 @@
         "at": [
          "a",
          0.1
-        ]
-       },
-       {
-        "a": "g",
-        "b": "a",
-        "at": [
-         "a",
-         0.3
         ]
        }
       ]
@@ -622,19 +585,11 @@
     ],
     [
      "ui",
-     74.789
-    ],
-    [
-     "ui",
      80.509
     ],
     [
      "tick",
      80.909
-    ],
-    [
-     "tick",
-     81.109
     ]
    ]
   },

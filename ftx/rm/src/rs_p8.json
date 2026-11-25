@@ -8,10 +8,10 @@
     "n": 8,
     "title": "Twenty-Five Years",
     "q": "What is the [[price]] of an $8 billion hole?",
-    "photo": null,
-    "pos": "50% 50%",
-    "b": 0.55,
-    "cap": ""
+    "photo": "fx_court",
+    "pos": "50% 75%",
+    "b": 0.4,
+    "cap": "The federal courthouse at 500 Pearl Street, New York \u00b7 Ajay Suresh \u00b7 CC BY 2.0"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -176,30 +176,63 @@
    "props": {
     "els": [
      {
-      "k": "zwords",
-      "text": "\"...a word of remorse for the commission of terrible crimes\"",
-      "by": "what Judge Lewis A. Kaplan said he had never heard",
+      "k": "zwho",
+      "name": "Judge Lewis A. Kaplan",
+      "role": "what he said he had never heard",
+      "photo": "fx_kaplan",
+      "pw": 360,
+      "ph": 440,
+      "pos": "50% 22%",
+      "note": "U.S. Courts",
       "at": 0.25,
-      "s": 64,
-      "wt": 400,
+      "s": 56,
+      "tw": 1000,
+      "quote": "\"...a word of remorse for the commission of terrible crimes\"",
+      "quoteAt": [
+       "r",
+       -0.9
+      ],
+      "qs": 46,
       "out": 4.96
      },
      {
-      "k": "zwords",
-      "text": "\"There is a risk that this man will be in position to do something very bad in the future.\"",
-      "by": "Judge Lewis A. Kaplan",
+      "k": "zwho",
+      "name": "Judge Lewis A. Kaplan",
+      "role": "at the sentencing",
+      "photo": "fx_kaplan",
+      "pw": 360,
+      "ph": 440,
+      "pos": "50% 22%",
+      "note": "U.S. Courts",
       "at": 5.41,
-      "s": 62,
-      "wt": 400,
+      "s": 56,
+      "tw": 1000,
+      "quote": "\"There is a risk that this man will be in position to do something very bad in the future.\"",
+      "quoteAt": [
+       "k",
+       -0.2
+      ],
+      "qs": 46,
       "out": 9.87
      },
      {
-      "k": "zwords",
-      "text": "\"And it's not a trivial risk at all.\"",
-      "by": "Judge Lewis A. Kaplan",
+      "k": "zwho",
+      "name": "Judge Lewis A. Kaplan",
+      "role": "at the sentencing",
+      "photo": "fx_kaplan",
+      "pw": 360,
+      "ph": 440,
+      "pos": "50% 22%",
+      "note": "U.S. Courts",
       "at": 10.32,
-      "s": 84,
-      "wt": 400
+      "s": 56,
+      "tw": 1000,
+      "quote": "\"And it's not a trivial risk at all.\"",
+      "quoteAt": [
+       "t",
+       -0.4
+      ],
+      "qs": 56
      }
     ],
     "seed": 63
@@ -223,7 +256,20 @@
     "p8_07",
     "p8_08"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     41.351
+    ],
+    [
+     "ui",
+     46.511
+    ],
+    [
+     "ui",
+     51.421
+    ]
+   ]
   },
   {
    "name": "p8d",
@@ -399,12 +445,23 @@
       "out": 8.35
      },
      {
-      "k": "zwords",
-      "text": "\"She cooperated and he denied the whole thing.\"",
-      "by": "Judge Lewis A. Kaplan",
+      "k": "zwho",
+      "name": "Judge Lewis A. Kaplan",
+      "role": "sentencing Caroline Ellison",
+      "photo": "fx_kaplan",
+      "pw": 360,
+      "ph": 440,
+      "pos": "50% 22%",
+      "note": "U.S. Courts",
       "at": 8.8,
-      "s": 72,
-      "wt": 400
+      "s": 56,
+      "tw": 1000,
+      "quote": "\"She cooperated and he denied the whole thing.\"",
+      "quoteAt": [
+       "c",
+       -0.8
+      ],
+      "qs": 52
      }
     ],
     "seed": 66
@@ -440,6 +497,10 @@
     [
      "tick",
      79.251
+    ],
+    [
+     "ui",
+     83.301
     ]
    ]
   },
@@ -449,12 +510,23 @@
    "props": {
     "els": [
      {
-      "k": "zwords",
-      "text": "\"I've seen a lot of cooperators in 30 years here. I've never seen one quite like Ms. Ellison.\"",
-      "by": "Judge Lewis A. Kaplan",
+      "k": "zwho",
+      "name": "Judge Lewis A. Kaplan",
+      "role": "sentencing Caroline Ellison",
+      "photo": "fx_kaplan",
+      "pw": 360,
+      "ph": 440,
+      "pos": "50% 22%",
+      "note": "U.S. Courts",
       "at": 0.67,
-      "s": 62,
-      "wt": 400,
+      "s": 56,
+      "tw": 1000,
+      "quote": "\"I've seen a lot of cooperators in 30 years here. I've never seen one quite like Ms. Ellison.\"",
+      "quoteAt": [
+       "s",
+       -0.7
+      ],
+      "qs": 46,
       "out": 6.85
      },
      {
@@ -487,6 +559,10 @@
     "p8_13"
    ],
    "snd": [
+    [
+     "ui",
+     88.331
+    ],
     [
      "ui",
      94.961

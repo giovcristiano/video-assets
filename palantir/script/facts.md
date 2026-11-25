@@ -97,3 +97,5 @@ Every source below was fetched for this film. Quotes are verbatim from the fetch
 - That Palantir helped find bin Laden (never confirmed by the company).
 - That Karp studied "under Habermas" (repeated by S29, disputed elsewhere).
 - Specific ICE contracts before 2025, Israel partnership details: not researched for this cut.
+
+- On screen (25 Nov, Gio: no dashes anywhere): Fortune prints the censored word with a dash; the film shows the same censored word with asterisks ("bats**t crazy"). Same word, same quote.

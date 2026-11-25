@@ -31,3 +31,17 @@ HELD OUT
 11 Karp AI Summit — CC BY-NC-ND 2.0 on the UK Government's Flickr page: non-commercial
 18 Bankman-Fried, MIT Bitcoin Expo — CC BY 3.0 claimed from YouTube, never reviewed
 20 Zhao 2018 — CC BY-SA 4.0 "own work" claim, small file, nothing to corroborate it
+SECOND BATCH (23:46), all read on Commons through Chrome
+35 D'Angelo, The Grove 2022 — CC BY 2.0 — Village Global — reviewed
+36 Dario Amodei, TechCrunch Disrupt 2023 — CC BY 2.0 — TechCrunch — reviewed
+37 Bret Taylor, TechCrunch Disrupt 2024 — CC BY 2.0 — TechCrunch — reviewed
+38 Summers, Treasury portrait — public domain — U.S. Department of the Treasury
+39 Lonsdale — CC BY 2.0 — TechCrunch — reviewed
+40 Kaplan — public domain — Administrative Office of the U.S. Courts
+41 Damian Williams — public domain — U.S. Department of Justice
+42 Garland — public domain — U.S. Department of Justice
+43 Mathrani — CC BY-SA 4.0 — uploaded by the account "Sandeep Mathrani" as own work
+34 Sutskever wide shot — CC BY-SA 4.0 (Eladkarmel) but three people: waiting for the cropped file
+NO FREE PHOTO ANYWHERE (Commons exact-name search, Wikidata P18, Flickr free-licence search, 25 Nov): Helen Toner, Tasha McCauley, Daniela Amodei, Jan Leike,
+Michael Burry, Gary Wang, Caroline Ellison, Artie Minson, Sebastian Gunningham. Gio: no visual and no gap for them.
+Miguel McKelvey: flickr.com/photos/collisionconf/26692259776 (CC BY 2.0, tagged with his name; asked Gio for it)

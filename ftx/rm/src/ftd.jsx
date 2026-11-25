@@ -11,7 +11,7 @@
 //   cal     a run of days as small tiles with a day counter
 //   mark    the name FTX in type, with a line under it
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp, rnd} from './lib.jsx';
 import {TH} from './edtheme.js';
 import {BP, Icon} from './oad.jsx';
@@ -91,11 +91,11 @@ const Wd = ({t, c, at, to = 6, label = 'withdrawn in 72 hours', dur = 2.6, pause
     </div></Panel></Center>; };
 
 // ---- post: who, role, date, lines [{text, at}] each typed when reached, del (time it is struck as deleted), src
-const Post = ({t, c, at, who, role, date, lines = [], del, src, w = 1300, init}) => { const a0 = A(c, at, .2); if (t < a0) return null; const k0 = eo5(seg(t, a0, a0 + .55)); const da = del != null ? A(c, del) : null; const dk = da != null ? eo5(seg(t, da, da + .6)) : 0;
+const Post = ({t, c, at, who, role, date, lines = [], del, src, w = 1300, init, photo, pos}) => { const a0 = A(c, at, .2); if (t < a0) return null; const k0 = eo5(seg(t, a0, a0 + .55)); const da = del != null ? A(c, del) : null; const dk = da != null ? eo5(seg(t, da, da + .6)) : 0;
   const ini = init || String(who).split(/\s+/).map(x => x[0]).slice(0, 2).join('');
   return <Center><Panel w={w} k={k0} style={{padding: '34px 44px 36px'}}>
     <div style={{display: 'flex', alignItems: 'center', gap: 22}}>
-      <div style={{width: 84, height: 84, borderRadius: '50%', background: BP.p3, border: `2px solid ${BP.line2}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F, fontWeight: 600, fontSize: 32, color: BP.text}}>{ini}</div>
+      <div style={{width: 84, height: 84, borderRadius: '50%', background: BP.p3, border: `2px solid ${BP.line2}`, display: 'flex', alignItems: 'center', justifyContent: 'center', fontFamily: F, fontWeight: 600, fontSize: 32, color: BP.text, overflow: 'hidden', flexShrink: 0}}>{photo ? <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: 84, height: 84, objectFit: 'cover', objectPosition: pos || '50% 20%'}}/> : ini}</div>
       <div><div style={{fontFamily: F, fontWeight: 600, fontSize: 38, color: BP.text}}>{who}</div><div style={{fontFamily: F, fontSize: 26, color: BP.dim}}>{role}</div></div>
       <div style={{marginLeft: 'auto', fontFamily: M, fontSize: 26, color: BP.dim}}>{date}</div></div>
     <div style={{marginTop: 26, position: 'relative', opacity: 1 - .5 * dk}}>

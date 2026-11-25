@@ -8,10 +8,10 @@
     "n": 7,
     "title": "The Trial",
     "q": "Was it a [[mistake]], or a [[crime]]?",
-    "photo": "nyt",
-    "pos": "50% 50%",
+    "photo": "fx_court",
+    "pos": "50% 30%",
     "b": 0.45,
-    "cap": "The New York Times building, New York \u00b7 Michal Osmenda \u00b7 CC BY-SA 2.0"
+    "cap": "The federal courthouse at 500 Pearl Street, New York \u00b7 Ajay Suresh \u00b7 CC BY 2.0"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -616,12 +616,23 @@
       "out": 8.0
      },
      {
-      "k": "zwords",
-      "text": "\"Sam Bankman-Fried thought that he was above the law.\"",
-      "by": "Merrick Garland, Attorney General",
+      "k": "zwho",
+      "name": "Merrick Garland",
+      "role": "Attorney General",
+      "photo": "fx_garland",
+      "pw": 360,
+      "ph": 440,
+      "pos": "50% 22%",
+      "note": "U.S. Department of Justice",
       "at": 8.45,
-      "s": 68,
-      "wt": 400,
+      "s": 56,
+      "tw": 1000,
+      "quote": "\"Sam Bankman-Fried thought that he was above the law.\"",
+      "quoteAt": [
+       "g",
+       -1.8
+      ],
+      "qs": 46,
       "out": 12.86
      },
      {
@@ -666,6 +677,10 @@
     [
      "mark",
      95.651
+    ],
+    [
+     "ui",
+     99.971
     ]
    ]
   },

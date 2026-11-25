@@ -90,7 +90,7 @@
      {
       "k": "seats",
       "at": 0.25,
-      "title": "the board, 17 November 2023",
+      "title": "the board, 17 November 2023: with Tasha McCauley and Helen Toner",
       "items": [
        {
         "name": "Ilya Sutskever",
@@ -104,24 +104,10 @@
         "name": "Adam D'Angelo",
         "role": "chief executive, Quora",
         "init": "AD",
+        "photo": "oa_dangelo",
+        "pos": "50% 40%",
         "at": [
          "ad",
-         -0.2
-        ]
-       },
-       {
-        "name": "Tasha McCauley",
-        "role": "technology entrepreneur",
-        "at": [
-         "tm",
-         -0.2
-        ]
-       },
-       {
-        "name": "Helen Toner",
-        "role": "Georgetown, Center for Security and Emerging Technology",
-        "at": [
-         "ht",
          -0.2
         ]
        }
@@ -159,14 +145,6 @@
     [
      "ui",
      20.61
-    ],
-    [
-     "ui",
-     23.59
-    ],
-    [
-     "ui",
-     25.07
     ]
    ]
   },
@@ -305,7 +283,7 @@
          "ms",
          -0.1
         ],
-        "icon": "building",
+        "logo": "microsoft",
         "tone": "gov",
         "big": true
        }
@@ -653,7 +631,9 @@
         "at": [
          "bt",
          -0.1
-        ]
+        ],
+        "photo": "oa_taylor",
+        "pos": "50% 40%"
        },
        {
         "name": "Larry Summers",
@@ -661,7 +641,9 @@
         "at": [
          "ls",
          -0.1
-        ]
+        ],
+        "photo": "oa_summers",
+        "pos": "50% 35%"
        },
        {
         "name": "Adam D'Angelo",
@@ -671,7 +653,9 @@
          "ad",
          -0.1
         ],
-        "tone": "green"
+        "tone": "green",
+        "photo": "oa_dangelo",
+        "pos": "50% 40%"
        }
       ]
      }
@@ -716,12 +700,23 @@
    "props": {
     "els": [
      {
-      "k": "zwords",
-      "text": "\"...a first essential step on a path to more stable, well-informed, and effective governance\"",
-      "by": "Satya Nadella, Microsoft, November 2023",
+      "k": "zwho",
+      "name": "Satya Nadella",
+      "role": "chief executive, Microsoft: November 2023",
+      "photo": "oa_nadella",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 25%",
+      "note": "Brian Smale \u00b7 CC BY-SA 4.0",
       "at": 0.25,
-      "s": 62,
-      "wt": 400
+      "s": 64,
+      "tw": 980,
+      "quote": "\"...a first essential step on a path to more stable, well-informed, and effective governance\"",
+      "quoteAt": [
+       "f",
+       -1.0
+      ],
+      "qs": 44
      }
     ],
     "seed": 54
@@ -737,7 +732,12 @@
    "lines": [
     "p5_18"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     99.08
+    ]
+   ]
   },
   {
    "name": "p5k",

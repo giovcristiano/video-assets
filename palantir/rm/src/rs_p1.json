@@ -641,7 +641,7 @@
        {
         "id": "p",
         "label": "PayPal",
-        "icon": "bank-account",
+        "logo": "paypal",
         "x": 760,
         "y": 660,
         "at": [
@@ -791,33 +791,21 @@
    "props": {
     "els": [
      {
-      "k": "zlist",
-      "title": "co-founders",
+      "k": "zwho",
+      "name": "Joe Lonsdale",
+      "top": "co-founders",
+      "role": "with Stephen Cohen, also from Stanford computer science,\nand Nathan Gettings, a PayPal engineer",
+      "roleAt": [
+       "sc",
+       -0.2
+      ],
+      "photo": "pl_lonsdale",
+      "pw": 440,
+      "ph": 460,
+      "pos": "40% 25%",
+      "note": "TechCrunch \u00b7 CC BY 2.0",
       "at": 0.25,
-      "w": 1000,
-      "items": [
-       {
-        "text": "Joe Lonsdale \u00b7 Stanford computer science",
-        "at": [
-         "jl",
-         -0.1
-        ]
-       },
-       {
-        "text": "Stephen Cohen \u00b7 Stanford computer science",
-        "at": [
-         "sc",
-         -0.1
-        ]
-       },
-       {
-        "text": "Nathan Gettings \u00b7 PayPal engineer",
-        "at": [
-         "ng",
-         -0.1
-        ]
-       }
-      ]
+      "s": 80
      }
     ],
     "seed": 13
@@ -837,16 +825,8 @@
    ],
    "snd": [
     [
-     "tick",
-     95.355
-    ],
-    [
-     "tick",
-     96.445
-    ],
-    [
-     "tick",
-     99.195
+     "ui",
+     91.915
     ]
    ]
   },

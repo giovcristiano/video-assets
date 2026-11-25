@@ -7,6 +7,7 @@ import os, sys, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tl import S, build, ROOT
 from bk import *
+from bk import _shift
 from polish import polish
 
 def SHOT(name): return os.path.exists(f'{ROOT}/rm/public/a/shots/{name}.png')
@@ -36,7 +37,10 @@ def CAL(lit, evs=None, month='November 2022', at=.2, **kw):
     """the nine days as tiles: `lit` = {day number: time it lights}; the rest stay dark"""
     days = [('Wed', 2), ('Thu', 3), ('Fri', 4), ('Sat', 5), ('Sun', 6), ('Mon', 7), ('Tue', 8), ('Wed', 9), ('Thu', 10), ('Fri', 11)]; evs = evs or {}
     return Z('cal', month=month, at=at, items=[dict(d=d, n=str(n), ev=evs.get(n, ''), at=lit.get(n, NEV), **({'tone': 'red'} if n == 11 and 11 in lit else {})) for d, n in days], **kw)
-SBF = dict(who='Sam Bankman-Fried', role='chief executive, FTX', init='SB')
+def QW(text, name, role, photo, at, pos='50% 22%', note='', s=56, qs=46, **kw):
+    """a quote with the speaker's photograph beside it"""
+    return Z('zwho', name=name, role=role, photo=photo, pw=360, ph=440, pos=pos, note=note, at=at, s=s, tw=1000, quote=text, quoteAt=_shift(at, .5), qs=qs, **kw)
+SBF = dict(who='Sam Bankman-Fried', role='chief executive, FTX', init='SB', photo='fx_sbf', pos='45% 30%')
 
 P1 = [
  # ---- cold open
@@ -45,11 +49,11 @@ P1 = [
         OBJ('Court filing', 'FTX: Chapter 11 bankruptcy', [('Filed', '11 November 2022', ['b', -.6]), ('Court', 'U.S. Bankruptcy Court, Delaware', ['b', .1])], at=['b', -1.3], icon='scale')]),
  B('co2', ['co03', 'co04'], gaps=[.4], cues={'v': '$32 billion', 'a': ('co04', '29'), 'f': ('co04', '$22 billion')},
    els=[Z('znum', to=32, pre='$', unit='B', at=['v', -.8], dur=1.0, s=300, sub='what investors valued FTX at, January 2022', subAt=['v', .3], out=['a', -.9]),
-        OBJ('Founder', 'Sam Bankman-Fried', [('Age', '29', ['a', -.1]), ('Fortune, according to Forbes', 'more than $22 billion', ['f', -.3], dict(tone='green'))], at=['a', -.7], icon='person')]),
+        Z('zwho', name='Sam Bankman-Fried', top='Founder, aged 29', role='fortune, according to Forbes: [[more than $22 billion]]', roleAt=['f', -.3], photo='fx_sbf', pw=420, ph=440, pos='45% 30%', note='2021 · Cointelegraph, CC BY 3.0', at=['a', -.7], s=76)]),
  B('co3', ['co05', 'co06'], gaps=[.6], post=.7, cues={'f': 'FTX is fine', 'n': ('co06', 'not fine')}, flat=True,
    els=[Z('post', **SBF, date='7 November 2022', at=['f', -1.6], lines=[dict(text='FTX is fine. Assets are fine.', at=['f', -.2], s=76)], src='public post, as reported by AP and Blockworks', **{'del': ['n', -.1]})]),
  B('co4', ['co07', 'co08'], gaps=[.4], cues={'j': 'John Ray', 'e': 'Enron', 'n': ('co08', 'Never')},
-   els=[OBJ('New chief executive', 'John J. Ray III', [('Before FTX', 'helped guide Enron through its bankruptcy', ['e', -.2])], at=['j', -.5], icon='person', out=['n', -.8]),
+   els=[Z('zwho', name='John J. Ray III', top='New chief executive', role='helped guide Enron through its bankruptcy', roleAt=['e', -.2], photo='fx_ray', pw=440, ph=500, pos='45% 25%', note='House hearing, December 2022 · U.S. House of Representatives', at=['j', -.5], s=80, out=['n', -.8]),
         Q('"Never in my career have I seen such a complete failure of corporate controls..."', 'John J. Ray III, declaration to the bankruptcy court, 17 November 2022', at=['n', -.5], s=66)]),
  B('co5', ['co09'], post=.7, cues={'e': '$8 billion'},
    els=[Z('znum', to=8, pre='$', unit='B', at=['e', -.8], dur=1.1, s=320, sub='of customer money, missing', subAt=['e', .4])]),
@@ -61,9 +65,9 @@ P1 = [
    els=[Z('zdate', text='2014', at=['y', -.3], s=170, out=['j', -.5]),
         OBJ('First job', 'Jane Street', [('What it is', 'a Wall Street trading firm', ['j', .5]), ('He stayed', 'three years', ['t', -.2])], at=['j', -.4], icon='building')]),
  B('p1b', ['p1_03', 'p1_04', 'p1_05'], gaps=[.35, .35], cues={'y': '2017', 'g': 'Gary Wang', 'a': ('p1_04', 'Alameda'), 'f': ('p1_05', 'fund')},
-   els=[Z('graph', at=['y', -.4], nodes=[N('s', 'Sam Bankman-Fried', 560, 400, ['y', -.4], init='SB'), N('g', 'Gary Wang', 1360, 400, ['g', -.2], init='GW', sub='software engineer, Google'),
-          N('a', 'Alameda Research', 960, 760, ['a', -.3], icon='coin', tone='gold', big=True, sub='a crypto trading fund, 2017')],
-          edges=[E('s', 'a', ['a', .1]), E('g', 'a', ['a', .3])])]),
+   els=[Z('graph', at=['y', -.4], nodes=[N('s', 'Sam Bankman-Fried', 960, 340, ['y', -.4], init='SB', photo='fx_sbf', pos='45% 30%', sub='with Gary Wang, a software engineer from Google'),
+          N('a', 'Alameda Research', 960, 760, ['a', -.3], tone='gold', big=True, sub='a crypto trading fund, 2017')],
+          edges=[E('s', 'a', ['a', .1])])]),
  B('p1c', ['p1_06', 'p1_07', 'p1_08'], gaps=[.4, .35], cues={'s': 'somewhere', 'm': ('p1_07', 'May 2019'), 'x': ('p1_08', 'FTX')},
    els=[Z('pipe', nodes=[dict(id='a', label='Alameda Research', sub='trading firm', x=560, y=540, at=.1, tone='gold'), dict(id='q', label='?', sub='somewhere to trade', x=1360, y=540, at=['s', -.3], w=300, s=60)],
           links=[dict(a='a', b='q', at=['s', .2], dash=True, tone='dim')], out=['m', -.6]),
@@ -105,7 +109,7 @@ P3 = [
  CH(3, 'The Brand', 'How do you make people [[trust]] a crypto exchange?', None),
  B('p3a', ['p3_01', 'p3_02'], gaps=[.45], cues={'t': 'Trust', 'b': ('p3_02', 'bought')},
    els=[W('money is one thing.\n[[trust]] is another', at=['t', -.9], s=84, out=['b', -.5]), W('so FTX [[bought it]]', at=['b', -.3], s=96)]),
- B('p3b', ['p3_03', 'p3_04', 'p3_05'], gaps=[.35, .35], cues={'m': 'Mercedes', 'a': ('p3_04', 'arena'), 'd': ('p3_04', '$135 million'), 's': ('p3_05', 'Super Bowl')},
+ B('p3b', ['p3_03', 'p3_04', 'p3_05'], gaps=[.35, .35], cues={'m': 'Mercedes', 'a': ('p3_04', 'arena'), 'd': ('p3_04', '$135 million'), 's': ('p3_05', 'Super Bowl')}, bg=BGP('fx_mercedes', b=.36, zoom=[1.03, 1.1], out=['a', -.6]),
    els=[Z('zlist', title='where the FTX name went', at=['m', -.6], w=1350, items=[dict(text='the Mercedes Formula 1 cars', at=['m', -.2]), dict(text="the Miami Heat's arena: 19 years, $135 million", at=['d', -.9]),
           dict(text='a Super Bowl commercial with Larry David, February 2022', at=['s', -.6])])]),
  B('p3c', ['p3_06'], cues={'p': '$40 million'},
@@ -143,7 +147,7 @@ P4 = [
           dict(id='r', label='lavish real estate', x=1420, y=540, at=['r', -.3], w=460), dict(id='p', label='political donations', x=1420, y=830, at=['p', -.3], w=460)],
           links=[dict(a='a', b='v', at=['v', -.1], tone='red'), dict(a='a', b='r', at=['r', -.1], tone='red'), dict(a='a', b='p', at=['p', -.1], tone='red')])]),
  B('p4f', ['p4_09', 'p4_10', 'p4_11', 'p4_12'], gaps=[.35, .4, .35], cues={'c': 'Caroline', 's': ('p4_11', 'systems'), 'd': ('p4_12', 'directed')},
-   els=[OBJ('Witness', 'Caroline Ellison', [('Role', 'chief executive, Alameda Research', ['c', .5]), ('In court', 'pleaded guilty, testified for the prosecution', ['c', 1.4])], at=['c', -.4], icon='person', out=['s', -1.6]),
+   els=[OBJ('Witness', 'Caroline Ellison', [('Role', 'chief executive, Alameda Research', ['c', .5]), ('In court', 'pleaded guilty, testified for the prosecution', ['c', 1.4])], at=['c', -.4], icon='scale', out=['s', -1.6]),
         Q('"He was the one who set up the systems that allowed Alameda to take the money..."', 'Caroline Ellison, testimony, October 2023 (NPR)', at=['s', -1.3], s=62, out=['d', -1.5]),
         Q('"...and he was the one who directed us to take customer money to repay our loans."', 'Caroline Ellison, testimony, October 2023 (NPR)', at=['d', -1.2], s=62)]),
  B('p4g', ['p4_13', 'p4_14'], gaps=[.45], cues={'l': 'lender', 's': 'seven', 'd': ('p4_14', 'dread')},
@@ -165,7 +169,7 @@ P5 = [
           note='as reported by CoinDesk. FTT: the token issued by FTX, its sister company')]),
  B('p5c', ['p5_07', 'p5_08', 'p5_09'], gaps=[.4, .4], cues={'d': '6th', 'z': ('p5_08', 'Changpeng'), 'l': ('p5_09', 'liquidate')},
    els=[CAL({2: 0, 3: 0, 4: 0, 5: 0, 6: ['d', -.3]}, {2: 'a report', 6: 'Binance'}, at=.05, out=['z', -.5]),
-        Z('post', who='Changpeng Zhao', role='chief executive, Binance', init='CZ', date='6 November 2022', at=['z', -.3], lines=[dict(text='"...we have decided to liquidate any remaining FTT on our books."', at=['l', -2.4], s=52)],
+        Z('post', who='Changpeng Zhao', role='chief executive, Binance', init='CZ', photo='fx_cz', pos='50% 22%', date='6 November 2022', at=['z', -.3], lines=[dict(text='"...we have decided to liquidate any remaining FTT on our books."', at=['l', -2.4], s=52)],
           src='public post, as reported by Quartz and Blockworks')]),
  B('p5d', ['p5_10', 'p5_10b', 'p5_10c'], gaps=[.35, .4], cues={'m': '23 million', 'i': ('p5_10b', 'investor'), 'o': ('p5_10c', '$22'), 'n': ('p5_10c', 'declined')},
    els=[Z('znum', to=23, unit='M', at=['m', -.6], dur=.9, s=280, sub='FTT tokens held by Binance (Quartz)', subAt=['m', .4], out=['i', -1.2]),
@@ -204,7 +208,7 @@ P5 = [
 P6 = [
  CH(6, 'The Cleanup', 'What was left [[inside]] FTX?', None),
  B('p6a', ['p6_01', 'p6_02', 'p6_03'], gaps=[.4, .45], cues={'j': 'John Ray', 'y': '40 years', 's': ('p6_02', 'Six days'), 'n': ('p6_03', 'Never')},
-   els=[OBJ('New chief executive', 'John J. Ray III', [('Experience', 'about 40 years with failed companies', ['y', -.2]), ('His report to the court', '17 November 2022', ['s', -.1])], at=['j', -.4], icon='person', out=['n', -.8]),
+   els=[Z('zwho', name='John J. Ray III', top='New chief executive', role='about 40 years with failed companies', roleAt=['y', -.2], photo='fx_ray', pw=440, ph=500, pos='45% 25%', note='House hearing, December 2022 · U.S. House of Representatives', at=['j', -.4], s=80, out=['n', -.8]),
         Q('"Never in my career have I seen such a complete failure of corporate controls..."', 'John J. Ray III, declaration to the bankruptcy court', at=['n', -.5], s=66)]),
  B('p6b', ['p6_04'], cues={'v': '$32 billion', 'n': 'no accounting'},
    els=[OBJ('Company', 'FTX', [('Once valued at', '$32 billion', ['v', -.3]), ('Accounting department', 'none', ['n', -.1], dict(tone='red'))], at=.15, icon='building')]),
@@ -227,7 +231,7 @@ P6 = [
 ]
 
 P7 = [
- CH(7, 'The Trial', 'Was it a [[mistake]], or a [[crime]]?', 'nyt', b=.45, what='The New York Times building, New York'),
+ CH(7, 'The Trial', 'Was it a [[mistake]], or a [[crime]]?', 'fx_court', pos='50% 30%', b=.45, what='The federal courthouse at 500 Pearl Street, New York'),
  B('p7a', ['p7_01', 'p7_02'], gaps=[.45], cues={'t': 'talking', 'f': ('p7_02', 'fraud')}, bg=BGP('nyt', b=.2, zoom=[1.05, 1.13]),
    els=[W('he [[kept talking]]', at=['t', -.5], s=90, out=['f', -3.6]),
         Q('"...didn\'t ever try to commit fraud"', 'Sam Bankman-Fried, New York Times DealBook Summit, 30 November 2022 (Reuters)', at=['f', -3.2], s=74)]),
@@ -254,13 +258,13 @@ P7 = [
  B('p7j', ['p7_16', 'p7_16b', 'p7_17'], gaps=[.4, .5], post=.8, cues={'l': 'lying', 'g': ('p7_16b', 'above the law'), 'i': ('p7_17', 'innocence')},
    els=[CAP('doj_conv_q', .15, 'justice.gov, 2 November 2023', marks=[('l', ['l', -.2])], w=1560, out=['g', -2.6],
             alt=Q('"This case has always been about lying, cheating, and stealing..."', 'Damian Williams, U.S. Attorney', at=['l', -.9], out=['g', -2.6])),
-        Q('"Sam Bankman-Fried thought that he was above the law."', 'Merrick Garland, Attorney General', at=['g', -2.3], s=68, out=['i', -1.5]),
+        QW('"Sam Bankman-Fried thought that he was above the law."', 'Merrick Garland', 'Attorney General', 'fx_garland', ['g', -2.3], note='U.S. Department of Justice', out=['i', -1.5]),
         Q('"...maintains his innocence"', 'his lawyers, after the verdict (Axios)', at=['i', -1.2], s=84)]),
  END(),
 ]
 
 P8 = [
- CH(8, 'Twenty-Five Years', 'What is the [[price]] of an $8 billion hole?', None),
+ CH(8, 'Twenty-Five Years', 'What is the [[price]] of an $8 billion hole?', 'fx_court', pos='50% 75%', b=.4, what='The federal courthouse at 500 Pearl Street, New York'),
  B('p8a', ['p8_01', 'p8_01b', 'p8_02', 'p8_02b', 'p8_03', 'p8_03b'], gaps=[.4, .35, .35, .4, .35], cues={'d': '28th', 'g': ('p8_01b', '110'), 'p': ('p8_02', '40 to 50'), 'h': ('p8_02b', 'greed'), 'x': ('p8_03', 'six and a half'), 'v': ('p8_03b', 'villain')},
    els=[Z('zdate', top='Sentencing', text='28 March 2024', at=['d', -.4], s=140, out=['g', -1.5]),
         Z('bars', title='years in prison', at=['g', -1.2], max=118, lw=470, items=[dict(label='the guidelines allowed', v=110, s='up to 110', tone='dim', at=['g', -.5]),
@@ -270,9 +274,9 @@ P8 = [
    els=[Q('"I\'m sorry about what happened at every stage."', 'Sam Bankman-Fried, at his sentencing', at=['s', -.5], s=70, out=['u', -.9]),
         Q('"My useful life is probably over."', 'Sam Bankman-Fried, at his sentencing', at=['u', -.6], s=84)]),
  B('p8c', ['p8_06', 'p8_07', 'p8_08'], gaps=[.4, .4], cues={'r': 'remorse', 'k': ('p8_07', 'risk'), 't': ('p8_08', 'trivial')},
-   els=[Q('"...a word of remorse for the commission of terrible crimes"', 'what Judge Lewis A. Kaplan said he had never heard', at=['r', -1.4], s=64, out=['k', -1.0]),
-        Q('"There is a risk that this man will be in position to do something very bad in the future."', 'Judge Lewis A. Kaplan', at=['k', -.7], s=62, out=['t', -1.2]),
-        Q('"And it\'s not a trivial risk at all."', 'Judge Lewis A. Kaplan', at=['t', -.9], s=84)]),
+   els=[QW('"...a word of remorse for the commission of terrible crimes"', 'Judge Lewis A. Kaplan', 'what he said he had never heard', 'fx_kaplan', ['r', -1.4], note='U.S. Courts', out=['k', -1.0]),
+        QW('"There is a risk that this man will be in position to do something very bad in the future."', 'Judge Lewis A. Kaplan', 'at the sentencing', 'fx_kaplan', ['k', -.7], note='U.S. Courts', out=['t', -1.2]),
+        QW('"And it\'s not a trivial risk at all."', 'Judge Lewis A. Kaplan', 'at the sentencing', 'fx_kaplan', ['t', -.9], note='U.S. Courts', qs=56)]),
  B('p8d', ['p8_09', 'p8_10'], gaps=[.5], post=.7, cues={'y': '25 years', 'f': ('p8_10', '$11 billion')},
    els=[CAP('doj_sent_head', .15, 'justice.gov, 28 March 2024', w=1400, out=['f', -1.6],
             alt=Z('znum', text='25 years', at=['y', -.5], s=230, out=['f', -1.6])),
@@ -282,9 +286,9 @@ P8 = [
           dict(label='from investors in FTX', v=1.7, s='more than $1.7B', tone='gold', at=['i', -.2]), dict(label='from lenders to Alameda', v=1.3, s='more than $1.3B', tone='blue', at=['l', -.2])], note="U.S. Attorney's Office, 28 March 2024")]),
  B('p8f', ['p8_11', 'p8_11b', 'p8_11c'], gaps=[.4, .45], cues={'e': 'Ellison', 'y': ('p8_11b', '110'), 'c': ('p8_11c', 'cooperated')},
    els=[OBJ('Sentencing', 'Caroline Ellison, 24 September 2024', [('Before the same judge', 'Lewis A. Kaplan', ['e', .6]), ('She had faced', 'up to 110 years', ['y', -.4], dict(tone='red'))], at=['e', -.6], icon='scale', out=['c', -1.6]),
-        Q('"She cooperated and he denied the whole thing."', 'Judge Lewis A. Kaplan', at=['c', -1.3], s=72)]),
+        QW('"She cooperated and he denied the whole thing."', 'Judge Lewis A. Kaplan', 'sentencing Caroline Ellison', 'fx_kaplan', ['c', -1.3], note='U.S. Courts', qs=52)]),
  B('p8g', ['p8_12', 'p8_13'], gaps=[.5], cues={'s': 'cooperators', 't': ('p8_13', 'two years')},
-   els=[Q('"I\'ve seen a lot of cooperators in 30 years here. I\'ve never seen one quite like Ms. Ellison."', 'Judge Lewis A. Kaplan', at=['s', -1.2], s=62, out=['t', -1.0]),
+   els=[QW('"I\'ve seen a lot of cooperators in 30 years here. I\'ve never seen one quite like Ms. Ellison."', 'Judge Lewis A. Kaplan', 'sentencing Caroline Ellison', 'fx_kaplan', ['s', -1.2], note='U.S. Courts', out=['t', -1.0]),
         Z('znum', text='2 years', at=['t', -.7], s=250, sub="Caroline Ellison's sentence", subAt=['t', -.2])]),
  B('p8h', ['p8_14'], post=.9, cues={'d': 'day'},
    els=[Q('"Not a day goes by when I don\'t think about all the people I hurt."', 'Caroline Ellison, at her sentencing', at=['d', -.6], s=66)]),
