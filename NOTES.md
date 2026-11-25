@@ -27,6 +27,12 @@ Gio, after watching all four: "All 4 videos are good except ONE thing - the audi
 - Gio asked that each new film be checked on its own: do not re-check or compare the earlier films every time.
 - For the next films (his words): "add even more real photos and even more animations specific to [the business] and less just numbers numbers".
 
+## The Tycoon Media reference (25 Nov 2026, afternoon)
+Gio sent his Tycoon Media channel (https://www.youtube.com/@TycoonMediaOfficial) and its playbook (Mac `~/Downloads/skill/`). Studied: vidIQ watch analyses of both uploads (Anthropic 34:54, Nvidia 35:29), the Anthropic master from `hd-master` measured directly, the Palantir film's ElevenLabs music prompts (flow `HkFbZYNoKrkEXfoh6Hmo`), contact sheets of the Anthropic and Hampton films (`refcheck/`).
+- Level: Tycoon's bed sits 17.6 dB under the speech in the narrator's pauses; ours 17.4 (Hampton) and 17.7 (McDonald's). Above 300 Hz (a phone) Tycoon's bed is 22 dB under, ours about 20. The new mixes are at the reference's level.
+- Style: Tycoon's music is cinematic underscore (library beds in the uploaded films, ElevenLabs cues with mid-range instruments and light bass in Palantir and Rockstar). The eight NomicsTube tracks still to run (C2 C3 C5 C7 S1 S2 S4 S5) were rewritten in that pattern; Hampton's and McDonald's tracks were written before the reference and include some genre flavour (funk, lo-fi, Americana, city-pop). Offered to redo them in the Tycoon pattern if Gio prefers.
+- Picture: Tycoon frames are mostly real material (captured headlines, press releases, filings and product pages with the marker, photographs, the company's own interface); NomicsTube's Hampton has many type-only frames and almost no captured pages. That is the direction for film five (skill section 19).
+
 # The Economics of Owning a Hampton Inn (film 4, key `htl`, photo prefix `h_`, delivered 25 Nov 2026)
 
 Gio's brief: "Fully independently create the next in depth video change nothing else." Subject chosen from the ideas he had been given (hotel): a Hampton Inn, because Hilton owned or leased 46 of its 9,158 hotels at the end of 2025.
