@@ -184,7 +184,7 @@ ul.plain li { margin: 3px 0; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
 const KIT = /*KIT_JSON*/null;
-const ORDER = ['nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai'];
+const ORDER = ['nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx'];
 const SCHED = {
   nvidia: { no: 1, ny: 'Sun 22 Nov, 10:00 New York', mel: 'Mon 23 Nov, 2:00 am Melbourne', why: 'Huang resigned on 12 Nov and people are still searching it. The film ends on that week, and its dated lines (as of 17 Nov) are freshest now.' },
   anthropic: { no: 2, ny: 'Wed 25 Nov, 10:00 New York', mel: 'Thu 26 Nov, 2:00 am Melbourne', why: 'The IPO priced on 18 Nov and listed on 19 Nov. Still news, and the film is the approved reference.' },
@@ -192,8 +192,9 @@ const SCHED = {
   rockstar: { no: 4, ny: 'Tue 24 Nov, 10:00 New York', mel: 'Wed 25 Nov, 2:00 am Melbourne', why: 'GTA VI came out on 19 Nov and people are searching for it this week, so this one loses the most by waiting. My pick: slot it in here, between Nvidia and Anthropic, or even first.' },
   palantir: { no: 5, ny: 'Tue 1 Dec, 10:00 New York', mel: 'Wed 2 Dec, 2:00 am Melbourne', why: 'Not tied to one news week, so it can wait its turn. Its dated lines (the share price and valuation of 20 Nov) get re-checked on the day.' },
   openai: { no: 6, ny: 'Fri 4 Dec, 10:00 New York', mel: 'Sat 5 Dec, 2:00 am Melbourne', why: 'Its last chapter is the newest of all six (California sued on 16 Nov, the reported $1.25T round), so re-check those lines on the day. It links to the Anthropic and SpaceX films with cards.' }
+  ftx: { no: 7, ny: 'Tue 8 Dec, 10:00 New York', mel: 'Wed 9 Dec, 2:00 am Melbourne', why: 'A finished story with a court record behind every line, and the first finance film on the channel. One dated line to re-check on the day: no pardon or commutation (the film ends on the Senate resolution of July 2026 and release "around 2044").' },
 };
-const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['openai', 'OpenAI'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
+const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['openai', 'OpenAI'], ['ftx', 'FTX'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
 
 /* ---------- small helpers ---------- */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -321,9 +322,9 @@ function filmView(k) {
 function thumbsView() {
   const st = window.__th || (window.__th = { film: 'all', set: 'all', sel: new Set() });
   const list = KIT.thumbs.filter(t => (st.film === 'all' || t.film === st.film) && (st.set === 'all' || String(t.set) === st.set));
-  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['openai', 'OpenAI']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
+  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['openai', 'OpenAI'], ['ftx', 'FTX']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
   const segS = [['all', 'Both sets'], ['1', 'Set 1 · dark'], ['2', 'Set 2 · bright']].map(([v, l]) => `<button data-set="${v}" aria-pressed="${st.set === v}">${l}</button>`).join('');
-  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 each for Nvidia, Anthropic and SpaceX, 10 for Rockstar and 6 each for Palantir and OpenAI. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs (Rockstar's, Palantir's and OpenAI's are all in that style). Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
+  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 each for Nvidia, Anthropic and SpaceX, 10 for Rockstar and 6 each for Palantir, OpenAI and FTX. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs (Rockstar's, Palantir's and OpenAI's are all in that style). Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
   <div class="note warn"><p>Before any of these goes live, I re-check the numbers printed on it against the film's sources (for example $1.75T, 530 landings, 12×, $965B) and fix any that drifted. Rockstar's are already checked: £1 (1999, plus the debt Take-Two took on), $3.79B (Take-Two's day-one estimate), $1B in 3 days (GTA V), 90M views in 24 hours (Guinness), room M15 (from the trial). Palantir's are checked too: up to $10B (the Army's ceiling, army.mil), $2M (In-Q-Tel, BuzzFeed News), +340% (2024, Axios), "We have chosen sides" (Karp, S-1, 2020). OpenAI's too: back within 5 days (17-21 Nov 2023), 770 (AP), 100M users in 2 months (UBS estimate), $500B Stargate (OpenAI), $1.25T (reported by Bloomberg, so the thumbnail says "reported"). These are 1280×720. YouTube now recommends 3840×2160, so I'll export the final picks at that size.</p></div>
   <div class="toolbar"><div class="seg" role="group" aria-label="Film">${segF}</div><div class="seg" role="group" aria-label="Set">${segS}</div>
   <span class="count" id="selcount">${st.sel.size} selected</span>

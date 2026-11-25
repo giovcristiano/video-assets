@@ -1,0 +1,820 @@
+{
+ "total": 109.59,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 7,
+    "title": "The Trial",
+    "q": "Was it a [[mistake]], or a [[crime]]?",
+    "photo": "nyt",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "The New York Times building, New York \u00b7 Michal Osmenda \u00b7 CC BY-SA 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "he [[kept talking]]",
+      "at": 0.88,
+      "s": 90,
+      "out": 3.746
+     },
+     {
+      "k": "zwords",
+      "text": "\"...didn't ever try to commit fraud\"",
+      "by": "Sam Bankman-Fried, New York Times DealBook Summit, 30 November 2022 (Reuters)",
+      "at": 4.196,
+      "s": 74,
+      "wt": 400
+     }
+    ],
+    "seed": 51,
+    "bg": {
+     "src": "nyt",
+     "cap": "The New York Times building, New York \u00b7 Michal Osmenda \u00b7 CC BY-SA 2.0",
+     "b": 0.2,
+     "zoom": [
+      1.05,
+      1.13
+     ]
+    }
+   },
+   "start": 9.0,
+   "dur": 8.476,
+   "cues": {
+    "t": 1.38,
+    "f": 7.396,
+    "L_p7_01": 0.0,
+    "E_p7_01": 1.996,
+    "L_p7_02": 2.446,
+    "E_p7_02": 8.026
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Arrest",
+      "title": "12 December 2022",
+      "icon": "flag",
+      "at": 0.0,
+      "rows": [
+       {
+        "k": "Where",
+        "v": "the Bahamas",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "k": "Due the next day",
+        "v": "to testify before Congress",
+        "at": [
+         "c",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 52
+   },
+   "start": 17.476,
+   "dur": 7.49,
+   "cues": {
+    "d": 0.25,
+    "b": 2.55,
+    "c": 5.59,
+    "L_p7_03": 0.0,
+    "E_p7_03": 3.42,
+    "L_p7_04": 3.82,
+    "E_p7_04": 7.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     17.476
+    ],
+    [
+     "tick",
+     19.826
+    ],
+    [
+     "tick",
+     22.466
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"We allege that Sam Bankman-Fried built a house of cards on a foundation of deception...\"",
+      "by": "Gary Gensler, chair of the SEC, 13 December 2022",
+      "at": 0.25,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 53
+   },
+   "start": 24.966,
+   "dur": 9.22,
+   "cues": {
+    "h": 5.67,
+    "L_p7_05": 0.0,
+    "E_p7_05": 8.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 250,
+      "pre": "$",
+      "unit": "M",
+      "at": 0.25,
+      "dur": 1.85,
+      "s": 290,
+      "sub": "bail, December 2022",
+      "subAt": [
+       "b",
+       0.3
+      ],
+      "out": 5.23
+     },
+     {
+      "k": "zwords",
+      "text": "August 2023: bail [[revoked]]",
+      "at": 5.68,
+      "s": 90
+     }
+    ],
+    "seed": 54
+   },
+   "start": 34.186,
+   "dur": 9.49,
+   "cues": {
+    "b": 1.8,
+    "r": 6.98,
+    "L_p7_06": 0.0,
+    "E_p7_06": 4.29,
+    "L_p7_07": 4.69,
+    "E_p7_07": 9.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06",
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     34.436,
+     36.286
+    ],
+    [
+     "land",
+     36.286
+    ]
+   ]
+  },
+  {
+   "name": "p7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Trial",
+      "title": "United States v. Samuel Bankman-Fried",
+      "icon": "scale",
+      "at": 0.15,
+      "rows": [
+       {
+        "k": "Began",
+        "v": "October 2023, New York",
+        "at": [
+         "o",
+         -0.2
+        ]
+       },
+       {
+        "k": "Judge",
+        "v": "Lewis A. Kaplan",
+        "at": [
+         "k",
+         -0.2
+        ]
+       },
+       {
+        "k": "Against him",
+        "v": "his closest colleagues",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "k": "Cooperating",
+        "v": "Caroline Ellison, who had pleaded guilty",
+        "at": [
+         "e",
+         -0.2
+        ]
+       }
+      ],
+      "w": 1360
+     }
+    ],
+    "seed": 55,
+    "bg": {
+     "src": "nyc_skyline",
+     "cap": "New York \u00b7 Billie Grace Ward \u00b7 CC BY 2.0",
+     "b": 0.2,
+     "zoom": [
+      1.1,
+      1.02
+     ]
+    }
+   },
+   "start": 43.676,
+   "dur": 10.47,
+   "cues": {
+    "o": 1.03,
+    "k": 2.86,
+    "c": 4.6,
+    "e": 7.32,
+    "L_p7_08": 0.0,
+    "E_p7_08": 3.52,
+    "L_p7_09": 3.92,
+    "E_p7_09": 10.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08",
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     43.826
+    ],
+    [
+     "tick",
+     44.506
+    ],
+    [
+     "tick",
+     46.336
+    ],
+    [
+     "tick",
+     48.076
+    ],
+    [
+     "tick",
+     50.796
+    ]
+   ]
+  },
+  {
+   "name": "p7f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"FTX defrauded all of its customers.\"",
+      "by": "Adam Yedidia, former FTX developer, testimony",
+      "at": 0.25,
+      "s": 78,
+      "wt": 400
+     }
+    ],
+    "seed": 56
+   },
+   "start": 54.146,
+   "dur": 7.12,
+   "cues": {
+    "d": 4.58,
+    "L_p7_10": -0.0,
+    "E_p7_10": 6.67
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "three days on the stand:\n[[never committed fraud]], he said",
+      "at": 0.77,
+      "s": 66,
+      "out": 6.755
+     },
+     {
+      "k": "zwords",
+      "text": "\"...some sort of villain, some sort of monster\"",
+      "by": "Mark Cohen, defence lawyer, on how prosecutors portrayed him (AP)",
+      "at": 7.205,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 57
+   },
+   "start": 61.266,
+   "dur": 11.845,
+   "cues": {
+    "t": 1.57,
+    "v": 9.405,
+    "L_p7_11": -0.0,
+    "E_p7_11": 4.905,
+    "L_p7_12": 5.305,
+    "E_p7_12": 11.395
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11",
+    "p7_12"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"His crimes caught up to him. His crimes have been exposed.\"",
+      "by": "Danielle Sassoon, prosecutor (AP)",
+      "at": 0.25,
+      "s": 68,
+      "wt": 400,
+      "out": 7.73
+     },
+     {
+      "k": "zwords",
+      "text": "customer accounts:\nhis [[\"personal piggy bank\"]]",
+      "at": 8.18,
+      "s": 78,
+      "by": "Danielle Sassoon, to the jury (AP)"
+     }
+    ],
+    "seed": 58
+   },
+   "start": 73.111,
+   "dur": 11.52,
+   "cues": {
+    "c": 3.06,
+    "p": 10.18,
+    "L_p7_13": -0.0,
+    "E_p7_13": 6.3,
+    "L_p7_13b": 6.7,
+    "E_p7_13b": 11.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13",
+    "p7_13b"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "text": "< 5 hours",
+      "at": 0.25,
+      "s": 230,
+      "sub": "the jury deliberated",
+      "subAt": [
+       "h",
+       -0.4
+      ],
+      "out": 2.89
+     },
+     {
+      "k": "cal",
+      "month": "the verdict, 2 November 2023",
+      "at": 3.34,
+      "w": 1500,
+      "items": [
+       {
+        "d": "count",
+        "n": "1",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         -0.1
+        ]
+       },
+       {
+        "d": "count",
+        "n": "2",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         0.04000000000000001
+        ]
+       },
+       {
+        "d": "count",
+        "n": "3",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         0.18000000000000002
+        ]
+       },
+       {
+        "d": "count",
+        "n": "4",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         0.32000000000000006
+        ]
+       },
+       {
+        "d": "count",
+        "n": "5",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         0.4600000000000001
+        ]
+       },
+       {
+        "d": "count",
+        "n": "6",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         0.6000000000000001
+        ]
+       },
+       {
+        "d": "count",
+        "n": "7",
+        "ev": "guilty",
+        "tone": "red",
+        "at": [
+         "g",
+         0.7400000000000001
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 59
+   },
+   "start": 84.631,
+   "dur": 6.89,
+   "cues": {
+    "h": 1.76,
+    "g": 3.64,
+    "s": 5.01,
+    "L_p7_14": -0.0,
+    "E_p7_14": 3.01,
+    "L_p7_15": 3.61,
+    "E_p7_15": 6.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14",
+    "p7_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     84.881
+    ],
+    [
+     "tick",
+     88.171
+    ],
+    [
+     "tick",
+     88.311
+    ],
+    [
+     "tick",
+     88.451
+    ],
+    [
+     "tick",
+     88.591
+    ],
+    [
+     "tick",
+     88.731
+    ],
+    [
+     "tick",
+     88.871
+    ],
+    [
+     "tick",
+     89.011
+    ]
+   ]
+  },
+  {
+   "name": "p7j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "doj_conv_q",
+      "at": 0.15,
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         1711,
+         218,
+         113,
+         54
+        ],
+        "at": [
+         "l",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         154,
+         284,
+         437,
+         54
+        ],
+        "at": [
+         "l",
+         0.08
+        ]
+       }
+      ],
+      "cap": "justice.gov, 2 November 2023",
+      "out": 8.0
+     },
+     {
+      "k": "zwords",
+      "text": "\"Sam Bankman-Fried thought that he was above the law.\"",
+      "by": "Merrick Garland, Attorney General",
+      "at": 8.45,
+      "s": 68,
+      "wt": 400,
+      "out": 12.86
+     },
+     {
+      "k": "zwords",
+      "text": "\"...maintains his innocence\"",
+      "by": "his lawyers, after the verdict (Axios)",
+      "at": 13.31,
+      "s": 84,
+      "wt": 400
+     }
+    ],
+    "seed": 60
+   },
+   "start": 91.521,
+   "dur": 16.119,
+   "cues": {
+    "l": 4.05,
+    "g": 10.75,
+    "i": 14.51,
+    "L_p7_16": -0.0,
+    "E_p7_16": 6.27,
+    "L_p7_16b": 6.67,
+    "E_p7_16b": 11.83,
+    "L_p7_17": 12.33,
+    "E_p7_17": 15.319
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_16",
+    "p7_16b",
+    "p7_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.521
+    ],
+    [
+     "mark",
+     95.371
+    ],
+    [
+     "mark",
+     95.651
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 107.64,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.0,
+   "dur": 1.996,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_01.wav",
+   "text": "Bankman-Fried kept talking."
+  },
+  {
+   "id": "p7_02",
+   "start": 11.446,
+   "dur": 5.58,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_02.wav",
+   "text": "On the 30th of November, he told a New York Times conference that he \"didn't ever try to commit fraud\"."
+  },
+  {
+   "id": "p7_03",
+   "start": 17.476,
+   "dur": 3.42,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_03.wav",
+   "text": "On the 12th of December, he was arrested in the Bahamas."
+  },
+  {
+   "id": "p7_04",
+   "start": 21.296,
+   "dur": 3.22,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_04.wav",
+   "text": "He had been due to testify before Congress the next day."
+  },
+  {
+   "id": "p7_05",
+   "start": 24.966,
+   "dur": 8.77,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_05.wav",
+   "text": "The chair of the SEC, Gary Gensler, said: \"We allege that Sam Bankman-Fried built a house of cards on a foundation of deception.\""
+  },
+  {
+   "id": "p7_06",
+   "start": 34.186,
+   "dur": 4.29,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_06.wav",
+   "text": "A judge in New York set bail at $250 million."
+  },
+  {
+   "id": "p7_07",
+   "start": 38.876,
+   "dur": 4.35,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_07.wav",
+   "text": "In August 2023, the bail was revoked, and he was sent to jail."
+  },
+  {
+   "id": "p7_08",
+   "start": 43.676,
+   "dur": 3.52,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_08.wav",
+   "text": "The trial began that October, before Judge Lewis Kaplan."
+  },
+  {
+   "id": "p7_09",
+   "start": 47.596,
+   "dur": 6.1,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_09.wav",
+   "text": "His closest colleagues testified against him. Caroline Ellison had pleaded guilty and was cooperating."
+  },
+  {
+   "id": "p7_10",
+   "start": 54.146,
+   "dur": 6.67,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_10.wav",
+   "text": "Adam Yedidia, a former FTX developer, told the jury: \"FTX defrauded all of its customers.\""
+  },
+  {
+   "id": "p7_11",
+   "start": 61.266,
+   "dur": 4.905,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_11.wav",
+   "text": "Bankman-Fried took the stand for three days, and said he had never committed fraud."
+  },
+  {
+   "id": "p7_12",
+   "start": 66.571,
+   "dur": 6.09,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_12.wav",
+   "text": "His lawyer told the jury that prosecutors were turning him into \"some sort of villain, some sort of monster\"."
+  },
+  {
+   "id": "p7_13",
+   "start": 73.111,
+   "dur": 6.3,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_13.wav",
+   "text": "The prosecutor, Danielle Sassoon: \"His crimes caught up to him. His crimes have been exposed.\""
+  },
+  {
+   "id": "p7_13b",
+   "start": 79.811,
+   "dur": 4.37,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_13b.wav",
+   "text": "She told the jury he had treated customer accounts as his \"personal piggy bank\"."
+  },
+  {
+   "id": "p7_14",
+   "start": 84.631,
+   "dur": 3.01,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_14.wav",
+   "text": "The jury deliberated for less than five hours."
+  },
+  {
+   "id": "p7_15",
+   "start": 88.241,
+   "dur": 2.48,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_15.wav",
+   "text": "Guilty, on all seven counts."
+  },
+  {
+   "id": "p7_16",
+   "start": 91.521,
+   "dur": 6.27,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_16.wav",
+   "text": "The U.S. Attorney, Damian Williams, said the case \"has always been about lying, cheating, and stealing\"."
+  },
+  {
+   "id": "p7_16b",
+   "start": 98.191,
+   "dur": 5.16,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_16b.wav",
+   "text": "The Attorney General, Merrick Garland: \"Sam Bankman-Fried thought that he was above the law.\""
+  },
+  {
+   "id": "p7_17",
+   "start": 103.851,
+   "dur": 2.989,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p7_17.wav",
+   "text": "His lawyers said he \"maintains his innocence\"."
+  }
+ ],
+ "t0": 608.661
+}

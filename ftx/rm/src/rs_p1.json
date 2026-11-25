@@ -1,0 +1,1033 @@
+{
+ "total": 109.206,
+ "scenes": [
+  {
+   "name": "co1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Friday",
+      "text": "11 November 2022",
+      "at": 1.06,
+      "s": 150,
+      "out": 5.64
+     },
+     {
+      "k": "obj",
+      "type": "Court filing",
+      "title": "FTX: Chapter 11 bankruptcy",
+      "icon": "scale",
+      "at": 6.09,
+      "rows": [
+       {
+        "k": "Filed",
+        "v": "11 November 2022",
+        "at": [
+         "b",
+         -0.6
+        ]
+       },
+       {
+        "k": "Court",
+        "v": "U.S. Bankruptcy Court, Delaware",
+        "at": [
+         "b",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 1,
+    "bg": {
+     "src": "nyc_skyline",
+     "cap": "New York \u00b7 Billie Grace Ward \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.12,
+      1.0
+     ]
+    }
+   },
+   "start": 0.0,
+   "dur": 8.7,
+   "cues": {
+    "d": 1.46,
+    "b": 7.39,
+    "L_co01": 0.6,
+    "E_co01": 3.82,
+    "L_co02": 4.22,
+    "E_co02": 8.25
+   },
+   "enter": "fade",
+   "lines": [
+    "co01",
+    "co02"
+   ],
+   "snd": [
+    [
+     "ui",
+     1.06
+    ],
+    [
+     "ui",
+     6.09
+    ],
+    [
+     "tick",
+     6.79
+    ],
+    [
+     "tick",
+     7.49
+    ]
+   ]
+  },
+  {
+   "name": "co2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 32,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 3.14,
+      "s": 300,
+      "sub": "what investors valued FTX at, January 2022",
+      "subAt": [
+       "v",
+       0.3
+      ],
+      "out": 5.63
+     },
+     {
+      "k": "obj",
+      "type": "Founder",
+      "title": "Sam Bankman-Fried",
+      "icon": "person",
+      "at": 6.08,
+      "rows": [
+       {
+        "k": "Age",
+        "v": "29",
+        "at": [
+         "a",
+         -0.1
+        ]
+       },
+       {
+        "k": "Fortune, according to Forbes",
+        "v": "more than $22 billion",
+        "at": [
+         "f",
+         -0.3
+        ],
+        "tone": "green"
+       }
+      ]
+     }
+    ],
+    "seed": 2
+   },
+   "start": 8.7,
+   "dur": 12.62,
+   "cues": {
+    "v": 3.19,
+    "a": 6.78,
+    "f": 10.11,
+    "L_co03": 0.0,
+    "E_co03": 5.33,
+    "L_co04": 5.73,
+    "E_co04": 12.17
+   },
+   "enter": "cut",
+   "lines": [
+    "co03",
+    "co04"
+   ],
+   "snd": [
+    [
+     "roll",
+     8.95,
+     12.09
+    ],
+    [
+     "land",
+     12.09
+    ],
+    [
+     "ui",
+     14.78
+    ],
+    [
+     "tick",
+     15.38
+    ],
+    [
+     "tick",
+     18.51
+    ]
+   ]
+  },
+  {
+   "name": "co3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "who": "Sam Bankman-Fried",
+      "role": "chief executive, FTX",
+      "init": "SB",
+      "date": "7 November 2022",
+      "at": 0.25,
+      "lines": [
+       {
+        "text": "FTX is fine. Assets are fine.",
+        "at": [
+         "f",
+         -0.2
+        ],
+        "s": 76
+       }
+      ],
+      "src": "public post, as reported by AP and Blockworks",
+      "del": [
+       "n",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 21.32,
+   "dur": 8.53,
+   "cues": {
+    "f": 3.3,
+    "n": 6.9,
+    "L_co05": 0.0,
+    "E_co05": 5.89,
+    "L_co06": 6.49,
+    "E_co06": 7.83
+   },
+   "enter": "cut",
+   "lines": [
+    "co05",
+    "co06"
+   ],
+   "snd": [
+    [
+     "msg",
+     21.57
+    ],
+    [
+     "type",
+     24.42,
+     0.87,
+     14
+    ],
+    [
+     "tick",
+     28.12
+    ]
+   ]
+  },
+  {
+   "name": "co4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "New chief executive",
+      "title": "John J. Ray III",
+      "icon": "person",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Before FTX",
+        "v": "helped guide Enron through its bankruptcy",
+        "at": [
+         "e",
+         -0.2
+        ]
+       }
+      ],
+      "out": 5.25
+     },
+     {
+      "k": "zwords",
+      "text": "\"Never in my career have I seen such a complete failure of corporate controls...\"",
+      "by": "John J. Ray III, declaration to the bankruptcy court, 17 November 2022",
+      "at": 5.7,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 4
+   },
+   "start": 29.85,
+   "dur": 11.47,
+   "cues": {
+    "j": 1.6,
+    "e": 3.41,
+    "n": 6.2,
+    "L_co07": 0.0,
+    "E_co07": 5.0,
+    "L_co08": 5.4,
+    "E_co08": 11.02
+   },
+   "enter": "cut",
+   "lines": [
+    "co07",
+    "co08"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.1
+    ],
+    [
+     "tick",
+     33.06
+    ]
+   ]
+  },
+  {
+   "name": "co5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 8,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.0,
+      "dur": 1.1,
+      "s": 320,
+      "sub": "of customer money, missing",
+      "subAt": [
+       "e",
+       0.4
+      ]
+     }
+    ],
+    "seed": 5
+   },
+   "start": 41.32,
+   "dur": 4.2,
+   "cues": {
+    "e": 0.47,
+    "L_co09": 0.0,
+    "E_co09": 3.5
+   },
+   "enter": "cut",
+   "lines": [
+    "co09"
+   ],
+   "snd": [
+    [
+     "roll",
+     41.32,
+     42.42
+    ],
+    [
+     "land",
+     42.42
+    ]
+   ]
+  },
+  {
+   "name": "co6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mark",
+      "at": 0.82,
+      "sub": "the story",
+      "out": 2.91
+     },
+     {
+      "k": "zlist",
+      "at": 3.36,
+      "w": 1000,
+      "items": [
+       {
+        "text": "how it was built",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "text": "how it fell apart in nine days",
+        "at": [
+         "n",
+         -0.6
+        ]
+       },
+       {
+        "text": "where the money went",
+        "at": [
+         "m",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 6,
+    "flat": true
+   },
+   "start": 45.52,
+   "dur": 8.941,
+   "cues": {
+    "x": 1.72,
+    "b": 3.86,
+    "n": 5.65,
+    "m": 7.38,
+    "L_co10": 0.3,
+    "E_co10": 2.7,
+    "L_co11": 3.2,
+    "E_co11": 8.141
+   },
+   "enter": "cut",
+   "lines": [
+    "co10",
+    "co11"
+   ],
+   "snd": [
+    [
+     "swell",
+     46.04
+    ],
+    [
+     "tick",
+     49.18
+    ],
+    [
+     "tick",
+     50.57
+    ],
+    [
+     "tick",
+     52.3
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 1,
+    "title": "The Trader",
+    "q": "Who was [[Sam Bankman-Fried]]?",
+    "photo": "wallst",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Wall Street, New York \u00b7 Alex Proimos \u00b7 CC BY 2.0"
+   },
+   "start": 54.461,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p1a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2014",
+      "at": 0.0,
+      "s": 170,
+      "out": 2.3
+     },
+     {
+      "k": "obj",
+      "type": "First job",
+      "title": "Jane Street",
+      "icon": "building",
+      "at": 2.75,
+      "rows": [
+       {
+        "k": "What it is",
+        "v": "a Wall Street trading firm",
+        "at": [
+         "j",
+         0.5
+        ]
+       },
+       {
+        "k": "He stayed",
+        "v": "three years",
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 7,
+    "bg": {
+     "src": "wallst",
+     "cap": "Wall Street, New York \u00b7 Alex Proimos \u00b7 CC BY 2.0",
+     "b": 0.22,
+     "zoom": [
+      1.06,
+      1.14
+     ]
+    }
+   },
+   "start": 63.461,
+   "dur": 9.688,
+   "cues": {
+    "y": 0.16,
+    "j": 3.15,
+    "t": 6.113,
+    "L_p1_01": 0.0,
+    "E_p1_01": 5.683,
+    "L_p1_02": 6.083,
+    "E_p1_02": 9.238
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01",
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.461
+    ],
+    [
+     "ui",
+     66.211
+    ],
+    [
+     "tick",
+     67.111
+    ],
+    [
+     "tick",
+     69.374
+    ]
+   ]
+  },
+  {
+   "name": "p1b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.0,
+      "nodes": [
+       {
+        "id": "s",
+        "label": "Sam Bankman-Fried",
+        "x": 560,
+        "y": 400,
+        "at": [
+         "y",
+         -0.4
+        ],
+        "init": "SB"
+       },
+       {
+        "id": "g",
+        "label": "Gary Wang",
+        "x": 1360,
+        "y": 400,
+        "at": [
+         "g",
+         -0.2
+        ],
+        "init": "GW",
+        "sub": "software engineer, Google"
+       },
+       {
+        "id": "a",
+        "label": "Alameda Research",
+        "x": 960,
+        "y": 760,
+        "at": [
+         "a",
+         -0.3
+        ],
+        "icon": "coin",
+        "tone": "gold",
+        "big": true,
+        "sub": "a crypto trading fund, 2017"
+       }
+      ],
+      "edges": [
+       {
+        "a": "s",
+        "b": "a",
+        "at": [
+         "a",
+         0.1
+        ]
+       },
+       {
+        "a": "g",
+        "b": "a",
+        "at": [
+         "a",
+         0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 8
+   },
+   "start": 73.149,
+   "dur": 11.61,
+   "cues": {
+    "y": 0.17,
+    "g": 1.84,
+    "a": 7.66,
+    "f": 10.65,
+    "L_p1_03": 0.0,
+    "E_p1_03": 6.59,
+    "L_p1_04": 6.94,
+    "E_p1_04": 9.06,
+    "L_p1_05": 9.41,
+    "E_p1_05": 11.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03",
+    "p1_04",
+    "p1_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.919
+    ],
+    [
+     "ui",
+     74.789
+    ],
+    [
+     "ui",
+     80.509
+    ],
+    [
+     "tick",
+     80.909
+    ],
+    [
+     "tick",
+     81.109
+    ]
+   ]
+  },
+  {
+   "name": "p1c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "a",
+        "label": "Alameda Research",
+        "sub": "trading firm",
+        "x": 560,
+        "y": 540,
+        "at": 0.1,
+        "tone": "gold"
+       },
+       {
+        "id": "q",
+        "label": "?",
+        "sub": "somewhere to trade",
+        "x": 1360,
+        "y": 540,
+        "at": [
+         "s",
+         -0.3
+        ],
+        "w": 300,
+        "s": 60
+       }
+      ],
+      "links": [
+       {
+        "a": "a",
+        "b": "q",
+        "at": [
+         "s",
+         0.2
+        ],
+        "dash": true,
+        "tone": "dim"
+       }
+      ],
+      "out": 2.55,
+      "at": 0.0
+     },
+     {
+      "k": "zdate",
+      "text": "May 2019",
+      "at": 3.0,
+      "s": 150,
+      "out": 8.16
+     },
+     {
+      "k": "mark",
+      "at": 8.61,
+      "sub": "an exchange, founded by Bankman-Fried and Wang"
+     }
+    ],
+    "seed": 9
+   },
+   "start": 84.759,
+   "dur": 10.61,
+   "cues": {
+    "s": 1.39,
+    "m": 3.4,
+    "x": 9.11,
+    "L_p1_06": 0.0,
+    "E_p1_06": 2.57,
+    "L_p1_07": 2.97,
+    "E_p1_07": 7.38,
+    "L_p1_08": 7.73,
+    "E_p1_08": 10.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_06",
+    "p1_07",
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     84.859
+    ],
+    [
+     "ui",
+     85.849
+    ],
+    [
+     "whoosh1",
+     86.349
+    ],
+    [
+     "ui",
+     87.759
+    ],
+    [
+     "swell",
+     93.069
+    ]
+   ]
+  },
+  {
+   "name": "p1d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "s",
+        "label": "Sam Bankman-Fried",
+        "sub": "behind both",
+        "x": 960,
+        "y": 250,
+        "at": [
+         "o",
+         -0.3
+        ],
+        "w": 420
+       },
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "the exchange: customers' money",
+        "x": 520,
+        "y": 700,
+        "at": [
+         "e",
+         -0.3
+        ],
+        "tone": "blue",
+        "w": 460
+       },
+       {
+        "id": "a",
+        "label": "Alameda Research",
+        "sub": "the trading firm",
+        "x": 1400,
+        "y": 700,
+        "at": [
+         "t",
+         -0.3
+        ],
+        "tone": "gold",
+        "w": 420
+       }
+      ],
+      "links": [
+       {
+        "a": "s",
+        "b": "x",
+        "at": [
+         "e",
+         0.1
+        ],
+        "tone": "dim"
+       },
+       {
+        "a": "s",
+        "b": "a",
+        "at": [
+         "t",
+         0.1
+        ],
+        "tone": "dim"
+       },
+       {
+        "a": "x",
+        "b": "a",
+        "at": [
+         "c",
+         -0.6
+        ],
+        "dash": true,
+        "tone": "red",
+        "label": "how close?"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 10
+   },
+   "start": 95.369,
+   "dur": 11.887,
+   "cues": {
+    "o": 0.89,
+    "e": 2.99,
+    "t": 5.51,
+    "c": 9.53,
+    "L_p1_09": -0.0,
+    "E_p1_09": 7.06,
+    "L_p1_10": 7.51,
+    "E_p1_10": 11.087
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_09",
+    "p1_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     95.959
+    ],
+    [
+     "ui",
+     98.059
+    ],
+    [
+     "ui",
+     100.579
+    ],
+    [
+     "whoosh1",
+     98.459
+    ],
+    [
+     "whoosh1",
+     100.979
+    ],
+    [
+     "whoosh1",
+     104.299
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 107.256,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.6,
+   "dur": 3.22,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co01.wav",
+   "text": "Friday, the 11th of November, 2022."
+  },
+  {
+   "id": "co02",
+   "start": 4.22,
+   "dur": 4.03,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co02.wav",
+   "text": "One of the biggest crypto exchanges in the world filed for bankruptcy."
+  },
+  {
+   "id": "co03",
+   "start": 8.7,
+   "dur": 5.33,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co03.wav",
+   "text": "Ten months earlier, investors had valued FTX at $32 billion."
+  },
+  {
+   "id": "co04",
+   "start": 14.43,
+   "dur": 6.44,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co04.wav",
+   "text": "Its founder was then 29 years old, and Forbes put his fortune at more than $22 billion."
+  },
+  {
+   "id": "co05",
+   "start": 21.32,
+   "dur": 5.89,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co05.wav",
+   "text": "Four days before the bankruptcy, he had told the world: \"FTX is fine. Assets are fine.\""
+  },
+  {
+   "id": "co06",
+   "start": 27.81,
+   "dur": 1.34,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co06.wav",
+   "text": "They were not fine."
+  },
+  {
+   "id": "co07",
+   "start": 29.85,
+   "dur": 5.0,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co07.wav",
+   "text": "The man brought in to clean up was John Ray, who had helped guide Enron through its bankruptcy."
+  },
+  {
+   "id": "co08",
+   "start": 35.25,
+   "dur": 5.62,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co08.wav",
+   "text": "He wrote: \"Never in my career have I seen such a complete failure of corporate controls.\""
+  },
+  {
+   "id": "co09",
+   "start": 41.32,
+   "dur": 3.5,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co09.wav",
+   "text": "About $8 billion of customer money was missing."
+  },
+  {
+   "id": "co10",
+   "start": 45.82,
+   "dur": 2.4,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co10.wav",
+   "text": "This is the story of FTX."
+  },
+  {
+   "id": "co11",
+   "start": 48.72,
+   "dur": 4.941,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/co11.wav",
+   "text": "Of how it was built, how it fell apart in nine days, and where the money went."
+  },
+  {
+   "id": "p1_01",
+   "start": 63.461,
+   "dur": 5.683,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_01.wav",
+   "text": "In 2014, Sam Bankman-Fried took a job at Jane Street, a Wall Street trading firm."
+  },
+  {
+   "id": "p1_02",
+   "start": 69.544,
+   "dur": 3.155,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_02.wav",
+   "text": "Three years later, he left to trade crypto."
+  },
+  {
+   "id": "p1_03",
+   "start": 73.149,
+   "dur": 6.59,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_03.wav",
+   "text": "In 2017, he asked Gary Wang, a software engineer at Google, to help him create a trading firm."
+  },
+  {
+   "id": "p1_04",
+   "start": 80.089,
+   "dur": 2.12,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_04.wav",
+   "text": "They called it Alameda Research."
+  },
+  {
+   "id": "p1_05",
+   "start": 82.559,
+   "dur": 1.75,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_05.wav",
+   "text": "It was a crypto trading fund."
+  },
+  {
+   "id": "p1_06",
+   "start": 84.759,
+   "dur": 2.57,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_06.wav",
+   "text": "But a trading firm needs somewhere to trade."
+  },
+  {
+   "id": "p1_07",
+   "start": 87.729,
+   "dur": 4.41,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_07.wav",
+   "text": "And in May 2019, Bankman-Fried and Wang founded that too."
+  },
+  {
+   "id": "p1_08",
+   "start": 92.489,
+   "dur": 2.43,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_08.wav",
+   "text": "An exchange, called FTX."
+  },
+  {
+   "id": "p1_09",
+   "start": 95.369,
+   "dur": 7.06,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_09.wav",
+   "text": "From then on, one man was behind both: the exchange where customers kept their money, and a trading firm that used it."
+  },
+  {
+   "id": "p1_10",
+   "start": 102.879,
+   "dur": 3.577,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p1_10.wav",
+   "text": "Almost nobody outside knew how close the two really were."
+  }
+ ],
+ "t0": 0.0
+}

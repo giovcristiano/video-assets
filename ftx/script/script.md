@@ -1,0 +1,190 @@
+# The Story of FTX: script
+
+- `co01` Friday, the 11th of November, 2022.  _[F4 F6]_
+- `co02` One of the biggest crypto exchanges in the world filed for bankruptcy.  _[F6 F21]_
+- `co03` Ten months earlier, investors had valued FTX at $32 billion.  _[F6 F8]_
+- `co04` Its founder was then 29 years old, and Forbes put his fortune at more than $22 billion.  _[F8]_
+- `co05` Four days before the bankruptcy, he had told the world: "FTX is fine. Assets are fine."  _[F4 F5]_
+- `co06` They were not fine.  _[F4]_
+- `co07` The man brought in to clean up was John Ray, who had helped guide Enron through its bankruptcy.  _[F10]_
+- `co08` He wrote: "Never in my career have I seen such a complete failure of corporate controls."  _[F9 F10]_
+- `co09` About $8 billion of customer money was missing.  _[F1 F4]_
+- `co10` This is the story of FTX.
+- `co11` Of how it was built, how it fell apart in nine days, and where the money went.  _[F3 F4]_
+- `p1_01` In 2014, Sam Bankman-Fried took a job at Jane Street, a Wall Street trading firm.  _[F7]_
+- `p1_02` Three years later, he left to trade crypto.  _[F7]_
+- `p1_03` In 2017, he asked Gary Wang, a software engineer at Google, to help him create a trading firm.  _[F7]_
+- `p1_04` They called it Alameda Research.  _[F7]_
+- `p1_05` It was a crypto trading fund.  _[F1]_
+- `p1_06` But a trading firm needs somewhere to trade.  _[F7]_
+- `p1_07` And in May 2019, Bankman-Fried and Wang founded that too.  _[F6]_
+- `p1_08` An exchange, called FTX.  _[F6]_
+- `p1_09` From then on, one man was behind both: the exchange where customers kept their money, and a trading firm that used it.  _[F1]_
+- `p1_10` Almost nobody outside knew how close the two really were.  _[F2]_
+- `p2_01` FTX let people buy, sell and bet on cryptocurrencies.  _[F6]_
+- `p2_02` It also issued a token of its own, called FTT.  _[F3]_
+- `p2_03` Remember that token.  _[F3]_
+- `p2_04` The exchange started in Hong Kong, where Alameda was based, and then moved to the Bahamas.  _[F7]_
+- `p2_05` And the money came fast.  _[F6]_
+- `p2_06` In July 2021, it raised $900 million, at a valuation of $18 billion.  _[F6]_
+- `p2_07` Three months later: $25 billion.  _[F6]_
+- `p2_08` And on the 31st of January 2022, it raised another $400 million, at $32 billion.  _[F6 F8]_
+- `p2_08b` Its American arm, FTX US, was valued separately, at $8 billion.  _[F6]_
+- `p2_09` By then, about $14 billion was changing hands on FTX on an average day.  _[F8]_
+- `p2_10` Crypto prices were already falling. Bankman-Fried was not worried.  _[F8]_
+- `p2_11` "I think we're not entering a long term crypto winter."  _[F8]_
+- `p2_12` In all, FTX raised more than $1.8 billion from investors.  _[F2]_
+- `p2_12b` About $1.1 billion of that came from roughly 90 investors in the United States.  _[F2]_
+- `p2_13` What they were shown was a fast-growing, well-run exchange.  _[F2]_
+- `p2_14` The Securities and Exchange Commission would later say of that image: "that veneer wasn't just thin, it was fraudulent".  _[F2]_
+- `p3_01` Money in the bank is one thing. Trust is another.
+- `p3_02` So FTX bought it.
+- `p3_03` It put its logo on the Mercedes Formula 1 cars.  _[F6]_
+- `p3_04` It signed a 19-year, $135 million deal to put its name on the arena of the Miami Heat.  _[F7]_
+- `p3_05` And in February 2022, it bought a commercial in the Super Bowl, starring Larry David.  _[F7]_
+- `p3_06` In the Bahamas, the company was run from a $40 million waterfront penthouse.  _[F7]_
+- `p3_07` And when the crypto market crashed in 2022, FTX played the rescuer.  _[F6]_
+- `p3_08` In July, it signed a deal giving it the option to buy the lender BlockFi, for up to $240 million.  _[F6]_
+- `p3_08b` It offered to rescue part of another one, Voyager, which called the offer a "low-ball bid".  _[F6]_
+- `p3_08c` There was one warning sign in public.  _[F6]_
+- `p3_08d` In August, a U.S. bank regulator ordered FTX to stop making "false and misleading" claims about its funds being government-insured.  _[F6]_
+- `p3_09` To the outside world, FTX was the safe pair of hands in a dangerous industry.  _[F2]_
+- `p3_10` Inside, something else was going on.  _[F1]_
+- `p4_01` Customers sent money to FTX to trade with.  _[F1]_
+- `p4_02` Prosecutors say that from 2019 to 2022, Bankman-Fried "misappropriated billions of dollars of customer funds deposited with FTX".  _[F1]_
+- `p4_03` The money went to Alameda.  _[F1 F2]_
+- `p4_04` According to the SEC, Alameda had a virtually unlimited line of credit on the exchange, funded by FTX's own customers.  _[F2]_
+- `p4_05` And it had one more privilege.  _[F10]_
+- `p4_06` On FTX, a trader whose bets went bad was automatically sold out.  _[F10]_
+- `p4_07` John Ray would later describe "the secret exemption of Alameda" from parts of that system.  _[F10]_
+- `p4_08` The SEC says the customers' money was used for venture investments, lavish real estate, and large political donations.  _[F2]_
+- `p4_09` Alameda was run by Caroline Ellison.  _[F11]_
+- `p4_10` At the trial, she said of Bankman-Fried:  _[F11]_
+- `p4_11` "He was the one who set up the systems that allowed Alameda to take the money."  _[F11]_
+- `p4_12` "And he was the one who directed us to take customer money to repay our loans."  _[F11]_
+- `p4_13` When a lender asked for Alameda's balance sheet, she testified, she prepared seven different versions of it.  _[F11]_
+- `p4_14` She described her state of mind in four words: "a state of dread".  _[F11]_
+- `p4_15` For three years, nobody outside saw the balance sheet.  _[F3]_
+- `p4_16` Then somebody did.  _[F3]_
+- `p5_01` Wednesday, the 2nd of November, 2022.  _[F3 F4]_
+- `p5_02` The news site CoinDesk published a story about a private document it had reviewed.  _[F3]_
+- `p5_03` "Alameda had $14.6 billion of assets as of June 30."  _[F3]_
+- `p5_04` "Much of it is the FTT token issued by FTX, another Bankman-Fried company."  _[F3]_
+- `p5_05` Nearly $6 billion of it was FTT.  _[F4]_
+- `p5_06` A trading firm's wealth rested on a token that its sister company had created.  _[F3]_
+- `p5_07` Sunday, the 6th.  _[F4]_
+- `p5_08` Changpeng Zhao, the head of Binance, the biggest exchange in the world, posted a message.  _[F4 F5]_
+- `p5_09` "Due to recent revelations that have come to light, we have decided to liquidate any remaining FTT on our books."  _[F5]_
+- `p5_10` Binance held about 23 million of the tokens.  _[F5]_
+- `p5_10b` It had them because it had once been an investor in FTX, and had been paid out partly in FTT.  _[F5]_
+- `p5_10c` Alameda's chief executive offered to buy the lot, at $22 a token. Zhao declined.  _[F5]_
+- `p5_11` Customers started pulling their money out of FTX.  _[F4]_
+- `p5_12` Monday, the 7th. Bankman-Fried answered.  _[F4]_
+- `p5_13` "FTX is fine. Assets are fine."  _[F4 F5]_
+- `p5_14` "FTX has enough to cover all client holdings."  _[F5]_
+- `p5_15` "We don't invest in client assets."  _[F5]_
+- `p5_16` He later deleted the post.  _[F4]_
+- `p5_17` In 72 hours, customers withdrew roughly $6 billion.  _[F4]_
+- `p5_18` Tuesday, the 8th. FTX paused withdrawals.  _[F4]_
+- `p5_19` The same day, Binance said it had signed a non-binding letter of intent to buy FTX, "to help cover the liquidity crunch".  _[F4 F5]_
+- `p5_20` Bankman-Fried wrote: "We are in the best of hands."  _[F5]_
+- `p5_21` FTT, which had started the day near $17, fell as low as $4.23.  _[F4]_
+- `p5_22` Wednesday, the 9th. Binance looked at the books, and walked away.  _[F4]_
+- `p5_23` It cited its due diligence, and "the latest news reports regarding mishandled customer funds".  _[F4]_
+- `p5_24` The problems, it said, were "beyond our control or ability to help".  _[F4]_
+- `p5_25` Thursday, the 10th. Reuters reported that Bankman-Fried was looking for a rescue of up to $9.4 billion.  _[F6]_
+- `p5_26` He wrote: "I clearly failed in that. I'm sorry."  _[F4]_
+- `p5_27` Friday, the 11th of November.  _[F4 F6]_
+- `p5_28` FTX, Alameda, and about 130 affiliated companies filed for bankruptcy.  _[F6 F21]_
+- `p5_29` Sam Bankman-Fried resigned.  _[F6]_
+- `p5_30` From the first report to the bankruptcy: nine days.  _[F3 F6]_
+- `p6_01` John Ray had about 40 years of experience cleaning up failed companies.  _[F10]_
+- `p6_02` Six days after taking over, he told the court what he had found.  _[F9]_
+- `p6_03` "Never in my career have I seen such a complete failure of corporate controls."  _[F9]_
+- `p6_04` FTX, a company once valued at $32 billion, had no accounting department.  _[F9]_
+- `p6_05` Payments were approved in a chat.  _[F9 F10]_
+- `p6_06` Supervisors, Ray wrote, "approved disbursements by responding with personalized emojis".  _[F10]_
+- `p6_07` Company money had been used "to purchase homes and other personal items for employees and advisors".  _[F10]_
+- `p6_08` And the new management had "located and secured only a fraction of the digital assets".  _[F9]_
+- `p6_08b` Ray did not trust the numbers either.  _[F10]_
+- `p6_08c` "I do not believe it appropriate for stakeholders or the Court to rely on the audited financial statements."  _[F10]_
+- `p6_09` The day after the bankruptcy, FTX said it had found unauthorized transactions.  _[F6]_
+- `p6_10` Analysts estimated that between $473 million and $659 million had flowed out.  _[F6]_
+- `p6_11` FTX told the court it could have more than a million creditors.  _[F6]_
+- `p6_12` And Ray's team put a number on the hole in customer deposits: $8 billion.  _[F4]_
+- `p7_01` Bankman-Fried kept talking.  _[F6]_
+- `p7_02` On the 30th of November, he told a New York Times conference that he "didn't ever try to commit fraud".  _[F6]_
+- `p7_03` On the 12th of December, he was arrested in the Bahamas.  _[F6 F7]_
+- `p7_04` He had been due to testify before Congress the next day.  _[F7]_
+- `p7_05` The chair of the SEC, Gary Gensler, said: "We allege that Sam Bankman-Fried built a house of cards on a foundation of deception."  _[F2]_
+- `p7_06` A judge in New York set bail at $250 million.  _[F7]_
+- `p7_07` In August 2023, the bail was revoked, and he was sent to jail.  _[F7]_
+- `p7_08` The trial began that October, before Judge Lewis Kaplan.  _[F1]_
+- `p7_09` His closest colleagues testified against him. Caroline Ellison had pleaded guilty and was cooperating.  _[F11]_
+- `p7_10` Adam Yedidia, a former FTX developer, told the jury: "FTX defrauded all of its customers."  _[F4]_
+- `p7_11` Bankman-Fried took the stand for three days, and said he had never committed fraud.  _[F12]_
+- `p7_12` His lawyer told the jury that prosecutors were turning him into "some sort of villain, some sort of monster".  _[F12]_
+- `p7_13` The prosecutor, Danielle Sassoon: "His crimes caught up to him. His crimes have been exposed."  _[F12]_
+- `p7_13b` She told the jury he had treated customer accounts as his "personal piggy bank".  _[F12]_
+- `p7_14` The jury deliberated for less than five hours.  _[F13]_
+- `p7_15` Guilty, on all seven counts.  _[F1 F13]_
+- `p7_16` The U.S. Attorney, Damian Williams, said the case "has always been about lying, cheating, and stealing".  _[F14]_
+- `p7_16b` The Attorney General, Merrick Garland: "Sam Bankman-Fried thought that he was above the law."  _[F13]_
+- `p7_17` His lawyers said he "maintains his innocence".  _[F13]_
+- `p8_01` The 28th of March, 2024. Sentencing.  _[F1]_
+- `p8_01b` The sentencing guidelines allowed for as much as 110 years.  _[F15]_
+- `p8_02` Prosecutors asked for 40 to 50 years.  _[F15]_
+- `p8_02b` They called his crimes a matter of "unmatched greed and hubris".  _[F15]_
+- `p8_03` His lawyers asked for no more than six and a half.  _[F15]_
+- `p8_03b` They wrote that he was not a "depraved super villain".  _[F15]_
+- `p8_04` Bankman-Fried spoke. "I'm sorry about what happened at every stage."  _[F15]_
+- `p8_05` And: "My useful life is probably over."  _[F15]_
+- `p8_06` Judge Kaplan said he had never heard "a word of remorse for the commission of terrible crimes".  _[F15]_
+- `p8_07` "There is a risk that this man will be in position to do something very bad in the future."  _[F15]_
+- `p8_08` "And it's not a trivial risk at all."  _[F15]_
+- `p8_09` The sentence: 25 years in prison.  _[F1]_
+- `p8_10` And he was ordered to forfeit more than $11 billion.  _[F1]_
+- `p8_10b` Prosecutors counted three groups of victims.  _[F1]_
+- `p8_10c` Customers: more than $8 billion. Investors: more than $1.7 billion. Lenders to Alameda: more than $1.3 billion.  _[F1]_
+- `p8_11` Six months later, Caroline Ellison stood in the same courtroom.  _[F16]_
+- `p8_11b` She had faced up to 110 years herself.  _[F16]_
+- `p8_11c` Of the two of them, the judge said: "She cooperated and he denied the whole thing."  _[F16]_
+- `p8_12` The judge said: "I've seen a lot of cooperators in 30 years here. I've never seen one quite like Ms. Ellison."  _[F16]_
+- `p8_13` He sentenced her to two years.  _[F16]_
+- `p8_14` She said: "Not a day goes by when I don't think about all the people I hurt."  _[F16]_
+- `p9_01` And the customers?  _[F17]_
+- `p9_02` John Ray's team spent two years tracking down what FTX and Alameda had owned.  _[F17]_
+- `p9_03` In October 2024, the bankruptcy court approved the plan.  _[F17]_
+- `p9_04` There would be "between $14.7 billion and $16.5 billion" to repay creditors.  _[F17]_
+- `p9_05` 98% of customers, those with $50,000 or less, would be paid first.  _[F17]_
+- `p9_06` They would get back an estimated 118% of what their accounts had been worth.  _[F17]_
+- `p9_07` Judge John Dorsey called it "a model case" for a complex bankruptcy.  _[F17]_
+- `p9_08` But there was a catch, and some customers objected.  _[F17]_
+- `p9_09` Accounts were valued at the prices of November 2022.  _[F17]_
+- `p9_10` Their lawyer told the court that a bitcoin had risen "to over $63,000" from $16,000.  _[F17]_
+- `p9_11` A customer who had held one bitcoin got dollars back. Not the bitcoin.  _[F17]_
+- `p9_12` The plan took effect on the 3rd of January 2025, and the payments began.  _[F18]_
+- `p9_12b` The first round was about $1.2 billion, for the smallest accounts.  _[F18]_
+- `p9_13` Bankman-Fried appealed.  _[F19]_
+- `p9_14` On the 12th of June 2026, three judges of the Second Circuit rejected the appeal, unanimously.  _[F19]_
+- `p9_14b` The evidence against him, the court said, was, "conservatively stated, robust".  _[F19]_
+- `p9_15` One of them wrote that he had been "using FTX as his own personal piggy bank".  _[F19]_
+- `p9_16` That left one way out: a pardon from the president.  _[F19 F20]_
+- `p9_17` Asked whether he wanted one, Bankman-Fried said: "Absolutely."  _[F19]_
+- `p9_18` In January 2026, President Trump said he had no plans to pardon him.  _[F20]_
+- `p9_19` And in July, the Senate passed a resolution, without a single objection.  _[F20]_
+- `p9_20` He should, it said, "under no circumstances" receive a pardon.  _[F20]_
+- `p9_20b` One of its sponsors, Senator Cynthia Lummis, put it in six words: "He had his day in court."  _[F20]_
+- `p9_21` He is not eligible for release until around 2044.  _[F20]_
+- `r1` A trader started a trading firm, and then an exchange.  _[F6 F7]_
+- `r2` Investors valued the exchange at $32 billion.  _[F6]_
+- `r3` Its name went on an arena, a racing car and the Super Bowl.  _[F6 F7]_
+- `r4` And behind it, the customers' money went out through a back door.  _[F1 F2]_
+- `r5` One report about one balance sheet, and nine days later it was bankrupt.  _[F3 F6]_
+- `r6` Its founder got 25 years.  _[F1]_
+- `r7` Most customers were set to get their dollars back, with interest.  _[F17]_
+- `r8` What they could not get back was what those dollars would have bought if nobody had touched them.  _[F17]_
+- `r9` "FTX is fine. Assets are fine."  _[F4]_
+- `r10` Six words. Four days later, there was nothing left to defend.  _[F4 F6]_
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

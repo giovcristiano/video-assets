@@ -1,0 +1,842 @@
+{
+ "total": 89.813,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 4,
+    "title": "The Back Door",
+    "q": "Where did the [[customers' money]] go?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "c",
+        "label": "Customers",
+        "sub": "deposits",
+        "x": 480,
+        "y": 540,
+        "at": [
+         "c",
+         -0.3
+        ],
+        "w": 380
+       },
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "the exchange",
+        "x": 1440,
+        "y": 540,
+        "at": [
+         "x",
+         -0.4
+        ],
+        "tone": "blue",
+        "w": 380
+       }
+      ],
+      "links": [
+       {
+        "a": "c",
+        "b": "x",
+        "at": [
+         "x",
+         -0.1
+        ],
+        "tone": "green",
+        "label": "money to trade with"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 24
+   },
+   "start": 9.0,
+   "dur": 3.48,
+   "cues": {
+    "c": 0.03,
+    "x": 1.3,
+    "L_p4_01": 0.0,
+    "E_p4_01": 3.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     8.73
+    ],
+    [
+     "ui",
+     9.9
+    ],
+    [
+     "whoosh1",
+     10.2
+    ]
+   ]
+  },
+  {
+   "name": "p4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "doj_sent_para",
+      "at": 0.15,
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         374,
+         230,
+         1078,
+         38
+        ],
+        "at": [
+         "m",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "justice.gov, 28 March 2024"
+     }
+    ],
+    "seed": 25
+   },
+   "start": 12.48,
+   "dur": 9.72,
+   "cues": {
+    "m": 4.39,
+    "L_p4_02": 0.0,
+    "E_p4_02": 9.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     12.48
+    ],
+    [
+     "mark",
+     16.67
+    ]
+   ]
+  },
+  {
+   "name": "p4c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "c",
+        "label": "Customers",
+        "sub": "deposits",
+        "x": 360,
+        "y": 330,
+        "at": 0.1,
+        "w": 340
+       },
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "the exchange",
+        "x": 960,
+        "y": 330,
+        "at": 0.1,
+        "tone": "blue",
+        "w": 340
+       },
+       {
+        "id": "a",
+        "label": "Alameda Research",
+        "sub": "the trading firm",
+        "x": 1500,
+        "y": 760,
+        "at": [
+         "a",
+         -0.4
+        ],
+        "tone": "gold",
+        "w": 420
+       }
+      ],
+      "links": [
+       {
+        "a": "c",
+        "b": "x",
+        "at": 0.2,
+        "tone": "green"
+       },
+       {
+        "a": "x",
+        "b": "a",
+        "at": [
+         "a",
+         -0.1
+        ],
+        "tone": "red",
+        "bend": 120,
+        "label": "the back door",
+        "ly": 20
+       }
+      ],
+      "at": 0.0
+     },
+     {
+      "k": "zwords",
+      "text": "a virtually unlimited [[line of credit]]\nfunded by FTX's customers (the SEC's allegation)",
+      "at": 4.97,
+      "s": 44,
+      "dy": -350
+     }
+    ],
+    "seed": 26
+   },
+   "start": 22.2,
+   "dur": 10.77,
+   "cues": {
+    "a": 0.88,
+    "l": 5.87,
+    "f": 7.71,
+    "L_p4_03": 0.0,
+    "E_p4_03": 1.67,
+    "L_p4_04": 2.07,
+    "E_p4_04": 10.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03",
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.3
+    ],
+    [
+     "ui",
+     22.3
+    ],
+    [
+     "ui",
+     22.68
+    ],
+    [
+     "whoosh1",
+     22.4
+    ],
+    [
+     "whoosh1",
+     22.98
+    ]
+   ]
+  },
+  {
+   "name": "p4d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "liq",
+      "at": 0.25,
+      "fall": [
+       "b",
+       -0.9
+      ],
+      "hit": [
+       "s",
+       -0.1
+      ],
+      "pass": [
+       "e",
+       -1.9
+      ],
+      "src": "John Ray: \"the secret exemption of Alameda from certain aspects of FTX.com's auto-liquidation protocol\""
+     }
+    ],
+    "seed": 27
+   },
+   "start": 32.97,
+   "dur": 13.3,
+   "cues": {
+    "p": 1.29,
+    "b": 4.66,
+    "s": 6.33,
+    "e": 9.97,
+    "L_p4_05": 0.0,
+    "E_p4_05": 1.98,
+    "L_p4_06": 2.38,
+    "E_p4_06": 7.17,
+    "L_p4_07": 7.57,
+    "E_p4_07": 12.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05",
+    "p4_06",
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.22
+    ],
+    [
+     "stamp",
+     39.2
+    ],
+    [
+     "pop",
+     42.54
+    ]
+   ]
+  },
+  {
+   "name": "p4e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "a",
+        "label": "customers' money",
+        "sub": "the SEC's allegation",
+        "x": 420,
+        "y": 540,
+        "at": 0.1,
+        "tone": "red",
+        "w": 420
+       },
+       {
+        "id": "v",
+        "label": "venture investments",
+        "x": 1420,
+        "y": 250,
+        "at": [
+         "v",
+         -0.3
+        ],
+        "w": 460
+       },
+       {
+        "id": "r",
+        "label": "lavish real estate",
+        "x": 1420,
+        "y": 540,
+        "at": [
+         "r",
+         -0.3
+        ],
+        "w": 460
+       },
+       {
+        "id": "p",
+        "label": "political donations",
+        "x": 1420,
+        "y": 830,
+        "at": [
+         "p",
+         -0.3
+        ],
+        "w": 460
+       }
+      ],
+      "links": [
+       {
+        "a": "a",
+        "b": "v",
+        "at": [
+         "v",
+         -0.1
+        ],
+        "tone": "red"
+       },
+       {
+        "a": "a",
+        "b": "r",
+        "at": [
+         "r",
+         -0.1
+        ],
+        "tone": "red"
+       },
+       {
+        "a": "a",
+        "b": "p",
+        "at": [
+         "p",
+         -0.1
+        ],
+        "tone": "red"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 28
+   },
+   "start": 46.27,
+   "dur": 7.855,
+   "cues": {
+    "v": 2.61,
+    "r": 4.39,
+    "p": 5.86,
+    "L_p4_08": 0.0,
+    "E_p4_08": 7.405
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     46.37
+    ],
+    [
+     "ui",
+     48.58
+    ],
+    [
+     "ui",
+     50.36
+    ],
+    [
+     "ui",
+     51.83
+    ],
+    [
+     "whoosh1",
+     48.78
+    ],
+    [
+     "whoosh1",
+     50.56
+    ],
+    [
+     "whoosh1",
+     52.03
+    ]
+   ]
+  },
+  {
+   "name": "p4f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Witness",
+      "title": "Caroline Ellison",
+      "icon": "person",
+      "at": 0.84,
+      "rows": [
+       {
+        "k": "Role",
+        "v": "chief executive, Alameda Research",
+        "at": [
+         "c",
+         0.5
+        ]
+       },
+       {
+        "k": "In court",
+        "v": "pleaded guilty, testified for the prosecution",
+        "at": [
+         "c",
+         1.4
+        ]
+       }
+      ],
+      "out": 5.495
+     },
+     {
+      "k": "zwords",
+      "text": "\"He was the one who set up the systems that allowed Alameda to take the money...\"",
+      "by": "Caroline Ellison, testimony, October 2023 (NPR)",
+      "at": 5.945,
+      "s": 62,
+      "wt": 400,
+      "out": 9.925
+     },
+     {
+      "k": "zwords",
+      "text": "\"...and he was the one who directed us to take customer money to repay our loans.\"",
+      "by": "Caroline Ellison, testimony, October 2023 (NPR)",
+      "at": 10.375,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 29
+   },
+   "start": 54.125,
+   "dur": 15.38,
+   "cues": {
+    "c": 1.24,
+    "s": 7.245,
+    "d": 11.575,
+    "L_p4_09": -0.0,
+    "E_p4_09": 2.525,
+    "L_p4_10": 2.875,
+    "E_p4_10": 5.535,
+    "L_p4_11": 5.935,
+    "E_p4_11": 9.835,
+    "L_p4_12": 10.185,
+    "E_p4_12": 14.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09",
+    "p4_10",
+    "p4_11",
+    "p4_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     54.965
+    ],
+    [
+     "tick",
+     55.865
+    ],
+    [
+     "tick",
+     56.765
+    ]
+   ]
+  },
+  {
+   "name": "p4g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "month": "one lender asks for Alameda's balance sheet",
+      "at": 0.0,
+      "w": 1500,
+      "items": [
+       {
+        "d": "version",
+        "n": "1",
+        "ev": "",
+        "at": [
+         "s",
+         -0.5
+        ]
+       },
+       {
+        "d": "version",
+        "n": "2",
+        "ev": "",
+        "at": [
+         "s",
+         -0.33999999999999997
+        ]
+       },
+       {
+        "d": "version",
+        "n": "3",
+        "ev": "",
+        "at": [
+         "s",
+         -0.18
+        ]
+       },
+       {
+        "d": "version",
+        "n": "4",
+        "ev": "",
+        "at": [
+         "s",
+         -0.020000000000000018
+        ]
+       },
+       {
+        "d": "version",
+        "n": "5",
+        "ev": "",
+        "at": [
+         "s",
+         0.14
+        ]
+       },
+       {
+        "d": "version",
+        "n": "6",
+        "ev": "",
+        "at": [
+         "s",
+         0.30000000000000004
+        ]
+       },
+       {
+        "d": "version",
+        "n": "7",
+        "ev": "",
+        "at": [
+         "s",
+         0.45999999999999996
+        ]
+       }
+      ],
+      "out": 8.56
+     },
+     {
+      "k": "zwords",
+      "text": "\"I was in a state of dread.\"",
+      "by": "Caroline Ellison, testimony (NPR)",
+      "at": 9.01,
+      "s": 84,
+      "wt": 400
+     }
+    ],
+    "seed": 30
+   },
+   "start": 69.505,
+   "dur": 11.495,
+   "cues": {
+    "l": 0.23,
+    "s": 4.12,
+    "d": 10.21,
+    "L_p4_13": -0.0,
+    "E_p4_13": 5.93,
+    "L_p4_14": 6.38,
+    "E_p4_14": 11.045
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13",
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "tick",
+     73.125
+    ],
+    [
+     "tick",
+     73.285
+    ],
+    [
+     "tick",
+     73.445
+    ],
+    [
+     "tick",
+     73.605
+    ],
+    [
+     "tick",
+     73.765
+    ],
+    [
+     "tick",
+     73.925
+    ],
+    [
+     "tick",
+     74.085
+    ]
+   ]
+  },
+  {
+   "name": "p4h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "three years.\n[[nobody outside saw the balance sheet]]",
+      "at": 0.48,
+      "s": 70,
+      "out": 4.33
+     },
+     {
+      "k": "zwords",
+      "text": "then [[somebody did]]",
+      "at": 4.78,
+      "s": 100
+     }
+    ],
+    "seed": 31
+   },
+   "start": 81.0,
+   "dur": 6.863,
+   "cues": {
+    "n": 1.38,
+    "s": 5.08,
+    "L_p4_15": -0.0,
+    "E_p4_15": 3.71,
+    "L_p4_16": 4.31,
+    "E_p4_16": 5.963
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_15",
+    "p4_16"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 87.863,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 9.0,
+   "dur": 3.03,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_01.wav",
+   "text": "Customers sent money to FTX to trade with."
+  },
+  {
+   "id": "p4_02",
+   "start": 12.48,
+   "dur": 9.27,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_02.wav",
+   "text": "Prosecutors say that from 2019 to 2022, Bankman-Fried \"misappropriated billions of dollars of customer funds deposited with FTX\"."
+  },
+  {
+   "id": "p4_03",
+   "start": 22.2,
+   "dur": 1.67,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The money went to Alameda."
+  },
+  {
+   "id": "p4_04",
+   "start": 24.27,
+   "dur": 8.25,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_04.wav",
+   "text": "According to the SEC, Alameda had a virtually unlimited line of credit on the exchange, funded by FTX's own customers."
+  },
+  {
+   "id": "p4_05",
+   "start": 32.97,
+   "dur": 1.98,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_05.wav",
+   "text": "And it had one more privilege."
+  },
+  {
+   "id": "p4_06",
+   "start": 35.35,
+   "dur": 4.79,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_06.wav",
+   "text": "On FTX, a trader whose bets went bad was automatically sold out."
+  },
+  {
+   "id": "p4_07",
+   "start": 40.54,
+   "dur": 5.28,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_07.wav",
+   "text": "John Ray would later describe \"the secret exemption of Alameda\" from parts of that system."
+  },
+  {
+   "id": "p4_08",
+   "start": 46.27,
+   "dur": 7.405,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_08.wav",
+   "text": "The SEC says the customers' money was used for venture investments, lavish real estate, and large political donations."
+  },
+  {
+   "id": "p4_09",
+   "start": 54.125,
+   "dur": 2.525,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_09.wav",
+   "text": "Alameda was run by Caroline Ellison."
+  },
+  {
+   "id": "p4_10",
+   "start": 57.0,
+   "dur": 2.66,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_10.wav",
+   "text": "At the trial, she said of Bankman-Fried:"
+  },
+  {
+   "id": "p4_11",
+   "start": 60.06,
+   "dur": 3.9,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_11.wav",
+   "text": "\"He was the one who set up the systems that allowed Alameda to take the money.\""
+  },
+  {
+   "id": "p4_12",
+   "start": 64.31,
+   "dur": 4.745,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_12.wav",
+   "text": "\"And he was the one who directed us to take customer money to repay our loans.\""
+  },
+  {
+   "id": "p4_13",
+   "start": 69.505,
+   "dur": 5.93,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_13.wav",
+   "text": "When a lender asked for Alameda's balance sheet, she testified, she prepared seven different versions of it."
+  },
+  {
+   "id": "p4_14",
+   "start": 75.885,
+   "dur": 4.665,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_14.wav",
+   "text": "She described her state of mind in four words: \"a state of dread\"."
+  },
+  {
+   "id": "p4_15",
+   "start": 81.0,
+   "dur": 3.71,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_15.wav",
+   "text": "For three years, nobody outside saw the balance sheet."
+  },
+  {
+   "id": "p4_16",
+   "start": 85.31,
+   "dur": 1.653,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p4_16.wav",
+   "text": "Then somebody did."
+  }
+ ],
+ "t0": 275.669
+}

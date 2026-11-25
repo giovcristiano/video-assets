@@ -1,0 +1,1712 @@
+{
+ "total": 158.468,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 5,
+    "title": "Nine Days",
+    "q": "How fast can [[$32 billion]] disappear?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "month": "November 2022",
+      "at": 0.2,
+      "items": [
+       {
+        "d": "Wed",
+        "n": "2",
+        "ev": "a report",
+        "at": [
+         "d",
+         -0.3
+        ]
+       },
+       {
+        "d": "Thu",
+        "n": "3",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Fri",
+        "n": "4",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Sat",
+        "n": "5",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Sun",
+        "n": "6",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Mon",
+        "n": "7",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Tue",
+        "n": "8",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Wed",
+        "n": "9",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Thu",
+        "n": "10",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Fri",
+        "n": "11",
+        "ev": "",
+        "at": 9999
+       }
+      ],
+      "out": 3.45
+     },
+     {
+      "k": "obj",
+      "type": "News report",
+      "title": "CoinDesk, 2 November 2022",
+      "icon": "doc",
+      "at": 3.9,
+      "rows": [
+       {
+        "k": "Based on",
+        "v": "a private document it had reviewed",
+        "at": [
+         "c",
+         1.2
+        ]
+       },
+       {
+        "k": "About",
+        "v": "Alameda Research's balance sheet",
+        "at": [
+         "c",
+         2.0
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 32
+   },
+   "start": 9.0,
+   "dur": 8.53,
+   "cues": {
+    "d": 0.9,
+    "c": 4.2,
+    "L_p5_01": 0.0,
+    "E_p5_01": 3.14,
+    "L_p5_02": 3.54,
+    "E_p5_02": 8.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     9.6
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "tick",
+     10008.0
+    ],
+    [
+     "ui",
+     12.9
+    ],
+    [
+     "tick",
+     14.4
+    ],
+    [
+     "tick",
+     15.2
+    ]
+   ]
+  },
+  {
+   "name": "p5b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sheet",
+      "title": "Alameda Research: assets, 30 June 2022",
+      "total": {
+       "v": 14.6,
+       "s": "$14.6B"
+      },
+      "at": 0.0,
+      "rest": "everything else",
+      "parts": [
+       {
+        "label": "unlocked FTT",
+        "v": 3.66,
+        "s": "$3.66B",
+        "tone": "blue",
+        "at": [
+         "f",
+         -0.2
+        ]
+       },
+       {
+        "label": "FTT collateral",
+        "v": 2.16,
+        "s": "$2.16B",
+        "tone": "gold",
+        "at": [
+         "s",
+         -0.6
+        ]
+       }
+      ],
+      "note": "as reported by CoinDesk. FTT: the token issued by FTX, its sister company"
+     }
+    ],
+    "seed": 33
+   },
+   "start": 17.53,
+   "dur": 19.34,
+   "cues": {
+    "t": 0.77,
+    "f": 6.25,
+    "s": 11.14,
+    "r": 15.63,
+    "L_p5_03": 0.0,
+    "E_p5_03": 5.05,
+    "L_p5_04": 5.4,
+    "E_p5_04": 10.42,
+    "L_p5_05": 10.77,
+    "E_p5_05": 13.86,
+    "L_p5_06": 14.31,
+    "E_p5_06": 18.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03",
+    "p5_04",
+    "p5_05",
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     17.53
+    ],
+    [
+     "pop",
+     23.58
+    ],
+    [
+     "pop",
+     28.07
+    ]
+   ]
+  },
+  {
+   "name": "p5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "month": "November 2022",
+      "at": 0.05,
+      "items": [
+       {
+        "d": "Wed",
+        "n": "2",
+        "ev": "a report",
+        "at": 0
+       },
+       {
+        "d": "Thu",
+        "n": "3",
+        "ev": "",
+        "at": 0
+       },
+       {
+        "d": "Fri",
+        "n": "4",
+        "ev": "",
+        "at": 0
+       },
+       {
+        "d": "Sat",
+        "n": "5",
+        "ev": "",
+        "at": 0
+       },
+       {
+        "d": "Sun",
+        "n": "6",
+        "ev": "Binance",
+        "at": [
+         "d",
+         -0.3
+        ]
+       },
+       {
+        "d": "Mon",
+        "n": "7",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Tue",
+        "n": "8",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Wed",
+        "n": "9",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Thu",
+        "n": "10",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Fri",
+        "n": "11",
+        "ev": "",
+        "at": 9999
+       }
+      ],
+      "out": 1.22
+     },
+     {
+      "k": "post",
+      "who": "Changpeng Zhao",
+      "role": "chief executive, Binance",
+      "init": "CZ",
+      "date": "6 November 2022",
+      "at": 1.67,
+      "lines": [
+       {
+        "text": "\"...we have decided to liquidate any remaining FTT on our books.\"",
+        "at": [
+         "l",
+         -2.4
+        ],
+        "s": 52
+       }
+      ],
+      "src": "public post, as reported by Quartz and Blockworks"
+     }
+    ],
+    "seed": 34
+   },
+   "start": 36.87,
+   "dur": 14.65,
+   "cues": {
+    "d": 0.83,
+    "z": 1.97,
+    "l": 11.21,
+    "L_p5_07": 0.0,
+    "E_p5_07": 1.54,
+    "L_p5_08": 1.94,
+    "E_p5_08": 7.37,
+    "L_p5_09": 7.77,
+    "E_p5_09": 14.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07",
+    "p5_08",
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "tick",
+     36.87
+    ],
+    [
+     "tick",
+     36.87
+    ],
+    [
+     "tick",
+     36.87
+    ],
+    [
+     "tick",
+     36.87
+    ],
+    [
+     "tick",
+     37.4
+    ],
+    [
+     "tick",
+     10035.87
+    ],
+    [
+     "tick",
+     10035.87
+    ],
+    [
+     "tick",
+     10035.87
+    ],
+    [
+     "tick",
+     10035.87
+    ],
+    [
+     "tick",
+     10035.87
+    ],
+    [
+     "msg",
+     38.54
+    ],
+    [
+     "type",
+     45.68,
+     1.5,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 23,
+      "unit": "M",
+      "at": 0.43,
+      "dur": 0.9,
+      "s": 280,
+      "sub": "FTT tokens held by Binance (Quartz)",
+      "subAt": [
+       "m",
+       0.4
+      ],
+      "out": 3.94
+     },
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "b",
+        "label": "Binance",
+        "sub": "once an investor in FTX",
+        "x": 480,
+        "y": 420,
+        "at": [
+         "i",
+         -0.9
+        ],
+        "w": 420
+       },
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "paid it out partly in FTT",
+        "x": 1440,
+        "y": 420,
+        "at": [
+         "i",
+         -0.2
+        ],
+        "tone": "blue",
+        "w": 420
+       }
+      ],
+      "links": [
+       {
+        "a": "x",
+        "b": "b",
+        "at": [
+         "i",
+         0.4
+        ],
+        "tone": "blue",
+        "label": "FTT",
+        "bend": -110
+       }
+      ],
+      "out": 10.84,
+      "at": 0.0
+     },
+     {
+      "k": "obj",
+      "type": "Offer",
+      "title": "Alameda, to Binance",
+      "icon": "coin",
+      "at": 11.29,
+      "rows": [
+       {
+        "k": "Price",
+        "v": "$22 a token",
+        "at": [
+         "o",
+         -0.2
+        ],
+        "mono": true
+       },
+       {
+        "k": "Answer",
+        "v": "declined",
+        "at": [
+         "n",
+         -0.2
+        ],
+        "tone": "red"
+       }
+      ]
+     }
+    ],
+    "seed": 35
+   },
+   "start": 51.52,
+   "dur": 15.69,
+   "cues": {
+    "m": 1.03,
+    "i": 5.14,
+    "o": 12.29,
+    "n": 14.47,
+    "L_p5_10": 0.0,
+    "E_p5_10": 3.1,
+    "L_p5_10b": 3.45,
+    "E_p5_10b": 8.77,
+    "L_p5_10c": 9.17,
+    "E_p5_10c": 15.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10",
+    "p5_10b",
+    "p5_10c"
+   ],
+   "snd": [
+    [
+     "roll",
+     51.95,
+     52.85
+    ],
+    [
+     "land",
+     52.85
+    ],
+    [
+     "ui",
+     55.76
+    ],
+    [
+     "ui",
+     56.46
+    ],
+    [
+     "whoosh1",
+     57.06
+    ],
+    [
+     "ui",
+     62.81
+    ],
+    [
+     "tick",
+     63.61
+    ],
+    [
+     "tick",
+     65.79
+    ]
+   ]
+  },
+  {
+   "name": "p5e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "customers start [[pulling their money out]]",
+      "at": 0.24,
+      "s": 70,
+      "out": 3.11
+     },
+     {
+      "k": "cal",
+      "month": "November 2022",
+      "at": 3.56,
+      "items": [
+       {
+        "d": "Wed",
+        "n": "2",
+        "ev": "a report",
+        "at": 0
+       },
+       {
+        "d": "Thu",
+        "n": "3",
+        "ev": "",
+        "at": 0
+       },
+       {
+        "d": "Fri",
+        "n": "4",
+        "ev": "",
+        "at": 0
+       },
+       {
+        "d": "Sat",
+        "n": "5",
+        "ev": "",
+        "at": 0
+       },
+       {
+        "d": "Sun",
+        "n": "6",
+        "ev": "Binance",
+        "at": 0
+       },
+       {
+        "d": "Mon",
+        "n": "7",
+        "ev": "the answer",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "d": "Tue",
+        "n": "8",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Wed",
+        "n": "9",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Thu",
+        "n": "10",
+        "ev": "",
+        "at": 9999
+       },
+       {
+        "d": "Fri",
+        "n": "11",
+        "ev": "",
+        "at": 9999
+       }
+      ]
+     }
+    ],
+    "seed": 36
+   },
+   "start": 67.21,
+   "dur": 6.84,
+   "cues": {
+    "p": 0.84,
+    "d": 4.06,
+    "L_p5_11": 0.0,
+    "E_p5_11": 2.78,
+    "L_p5_12": 3.28,
+    "E_p5_12": 6.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11",
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "tick",
+     67.21
+    ],
+    [
+     "tick",
+     67.21
+    ],
+    [
+     "tick",
+     67.21
+    ],
+    [
+     "tick",
+     67.21
+    ],
+    [
+     "tick",
+     67.21
+    ],
+    [
+     "tick",
+     71.07
+    ],
+    [
+     "tick",
+     10066.21
+    ],
+    [
+     "tick",
+     10066.21
+    ],
+    [
+     "tick",
+     10066.21
+    ],
+    [
+     "tick",
+     10066.21
+    ]
+   ]
+  },
+  {
+   "name": "p5f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "who": "Sam Bankman-Fried",
+      "role": "chief executive, FTX",
+      "init": "SB",
+      "date": "7 November 2022",
+      "at": 0.1,
+      "lines": [
+       {
+        "text": "FTX is fine. Assets are fine.",
+        "at": [
+         "a",
+         -0.1
+        ],
+        "s": 58
+       },
+       {
+        "text": "FTX has enough to cover all client holdings.",
+        "at": [
+         "b",
+         -0.4
+        ],
+        "s": 50
+       },
+       {
+        "text": "We don't invest in client assets...",
+        "at": [
+         "c",
+         -0.5
+        ],
+        "s": 50
+       }
+      ],
+      "src": "public posts, as reported by Quartz and Blockworks",
+      "del": [
+       "x",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 37,
+    "flat": true
+   },
+   "start": 74.05,
+   "dur": 11.14,
+   "cues": {
+    "a": 0.03,
+    "b": 3.72,
+    "c": 6.74,
+    "x": 9.4,
+    "L_p5_13": 0.0,
+    "E_p5_13": 2.57,
+    "L_p5_14": 2.92,
+    "E_p5_14": 6.01,
+    "L_p5_15": 6.36,
+    "E_p5_15": 8.45,
+    "L_p5_16": 8.95,
+    "E_p5_16": 10.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13",
+    "p5_14",
+    "p5_15",
+    "p5_16"
+   ],
+   "snd": [
+    [
+     "msg",
+     74.15
+    ],
+    [
+     "type",
+     73.98,
+     0.87,
+     14
+    ],
+    [
+     "type",
+     77.37,
+     1.3199999999999998,
+     14
+    ],
+    [
+     "type",
+     80.29,
+     1.05,
+     14
+    ],
+    [
+     "tick",
+     83.25
+    ]
+   ]
+  },
+  {
+   "name": "p5g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wd",
+      "to": 6,
+      "at": 0.15,
+      "dur": 2.8,
+      "label": "withdrawn in 72 hours",
+      "src": "Blockworks",
+      "pause": [
+       "p",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 38
+   },
+   "start": 85.19,
+   "dur": 9.51,
+   "cues": {
+    "h": 0.17,
+    "p": 7.42,
+    "L_p5_17": 0.0,
+    "E_p5_17": 4.67,
+    "L_p5_18": 5.12,
+    "E_p5_18": 8.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_17",
+    "p5_18"
+   ],
+   "snd": [
+    [
+     "roll",
+     85.64,
+     88.44
+    ],
+    [
+     "land",
+     88.44
+    ],
+    [
+     "stamp",
+     92.56
+    ]
+   ]
+  },
+  {
+   "name": "p5h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "b",
+        "label": "Binance",
+        "sub": "non-binding",
+        "x": 420,
+        "y": 540,
+        "at": [
+         "b",
+         -0.3
+        ],
+        "tone": "gold",
+        "w": 380
+       },
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "8 November 2022",
+        "x": 1500,
+        "y": 540,
+        "at": 0.1,
+        "tone": "blue",
+        "w": 380
+       }
+      ],
+      "links": [
+       {
+        "a": "b",
+        "b": "x",
+        "at": [
+         "l",
+         -0.4
+        ],
+        "tone": "gold",
+        "label": "letter of intent to buy"
+       }
+      ],
+      "out": 7.42,
+      "at": 0.0
+     },
+     {
+      "k": "post",
+      "who": "Sam Bankman-Fried",
+      "role": "chief executive, FTX",
+      "init": "SB",
+      "date": "8 November 2022",
+      "at": 7.87,
+      "lines": [
+       {
+        "text": "\"We are in the best of hands.\"",
+        "at": [
+         "h",
+         -0.9
+        ],
+        "s": 64
+       }
+      ],
+      "src": "public post, as reported by Quartz"
+     }
+    ],
+    "seed": 39
+   },
+   "start": 94.7,
+   "dur": 10.84,
+   "cues": {
+    "b": 0.86,
+    "l": 2.88,
+    "h": 9.17,
+    "L_p5_19": 0.0,
+    "E_p5_19": 6.89,
+    "L_p5_20": 7.34,
+    "E_p5_20": 10.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_19",
+    "p5_20"
+   ],
+   "snd": [
+    [
+     "ui",
+     95.26
+    ],
+    [
+     "ui",
+     94.8
+    ],
+    [
+     "whoosh1",
+     97.18
+    ],
+    [
+     "msg",
+     102.57
+    ],
+    [
+     "type",
+     102.97,
+     0.8999999999999999,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p5i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ticker",
+      "pair": "FTT / USD",
+      "at": 0.15,
+      "w": 1400,
+      "h": 440,
+      "pts": [
+       {
+        "v": 17,
+        "at": 0.4,
+        "s0": "nearly $17",
+        "x": "start of 8 November"
+       },
+       {
+        "v": 4.23,
+        "at": [
+         "l",
+         0.2
+        ],
+        "s": "$4.23",
+        "x": "low of the day"
+       }
+      ],
+      "src": "CoinGecko, via Blockworks"
+     }
+    ],
+    "seed": 40
+   },
+   "start": 105.54,
+   "dur": 7.11,
+   "cues": {
+    "s": 2.09,
+    "l": 4.19,
+    "L_p5_21": 0.0,
+    "E_p5_21": 6.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     105.69
+    ],
+    [
+     "tick",
+     109.93
+    ]
+   ]
+  },
+  {
+   "name": "p5j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "b",
+        "label": "Binance",
+        "x": 480,
+        "y": 540,
+        "at": 0.1,
+        "tone": "gold",
+        "w": 380
+       },
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "9 November 2022",
+        "x": 1440,
+        "y": 540,
+        "at": 0.1,
+        "tone": "blue",
+        "w": 380
+       }
+      ],
+      "links": [
+       {
+        "a": "b",
+        "b": "x",
+        "at": 0.1,
+        "tone": "gold",
+        "label": "letter of intent",
+        "until": [
+         "w",
+         -0.2
+        ]
+       }
+      ],
+      "out": 6.34,
+      "at": 0.0
+     },
+     {
+      "k": "zwords",
+      "text": "\"...the latest news reports regarding mishandled customer funds\"",
+      "by": "Binance, 9 November 2022",
+      "at": 6.79,
+      "s": 62,
+      "wt": 400,
+      "out": 11.17
+     },
+     {
+      "k": "zwords",
+      "text": "\"The issues are beyond our control or ability to help.\"",
+      "by": "Binance, 9 November 2022",
+      "at": 11.62,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 41
+   },
+   "start": 112.65,
+   "dur": 15.84,
+   "cues": {
+    "d": 0.86,
+    "w": 3.36,
+    "m": 8.49,
+    "b": 12.52,
+    "L_p5_22": 0.0,
+    "E_p5_22": 4.17,
+    "L_p5_23": 4.57,
+    "E_p5_23": 10.33,
+    "L_p5_24": 10.73,
+    "E_p5_24": 15.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_22",
+    "p5_23",
+    "p5_24"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.75
+    ],
+    [
+     "ui",
+     112.75
+    ],
+    [
+     "whoosh1",
+     112.75
+    ]
+   ]
+  },
+  {
+   "name": "p5k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 9.4,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 4.0,
+      "s": 280,
+      "sub": "the rescue he was looking for, as reported by Reuters",
+      "subAt": [
+       "r",
+       0.3
+      ],
+      "out": 8.08
+     },
+     {
+      "k": "post",
+      "who": "Sam Bankman-Fried",
+      "role": "chief executive, FTX",
+      "init": "SB",
+      "date": "10 November 2022",
+      "at": 8.53,
+      "lines": [
+       {
+        "text": "\"I clearly failed in that. I'm sorry.\"",
+        "at": [
+         "s",
+         -0.7
+        ],
+        "s": 64
+       }
+      ],
+      "src": "public post, as reported by Blockworks"
+     }
+    ],
+    "seed": 42
+   },
+   "start": 128.49,
+   "dur": 11.98,
+   "cues": {
+    "d": 0.68,
+    "r": 5.17,
+    "s": 9.63,
+    "L_p5_25": 0.0,
+    "E_p5_25": 7.64,
+    "L_p5_26": 8.09,
+    "E_p5_26": 11.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_25",
+    "p5_26"
+   ],
+   "snd": [
+    [
+     "roll",
+     128.74,
+     132.74
+    ],
+    [
+     "land",
+     132.74
+    ],
+    [
+     "msg",
+     137.02
+    ],
+    [
+     "type",
+     137.42,
+     1.14,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p5l",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Chapter 11 bankruptcy",
+      "title": "11 November 2022",
+      "icon": "scale",
+      "at": 0.39,
+      "rows": [
+       {
+        "k": "Filed by",
+        "v": "FTX",
+        "at": [
+         "f",
+         -0.1
+        ]
+       },
+       {
+        "k": "And",
+        "v": "Alameda Research",
+        "at": [
+         "a",
+         -0.1
+        ]
+       },
+       {
+        "k": "And",
+        "v": "about 130 affiliated companies",
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "k": "Chief executive",
+        "v": "resigned",
+        "at": [
+         "r",
+         -0.2
+        ],
+        "tone": "red"
+       }
+      ],
+      "out": 11.8
+     },
+     {
+      "k": "cal",
+      "month": "November 2022",
+      "at": 12.25,
+      "items": [
+       {
+        "d": "Wed",
+        "n": "2",
+        "ev": "a report",
+        "at": [
+         "e",
+         -1.6
+        ]
+       },
+       {
+        "d": "Thu",
+        "n": "3",
+        "ev": "",
+        "at": [
+         "e",
+         -1.45
+        ]
+       },
+       {
+        "d": "Fri",
+        "n": "4",
+        "ev": "",
+        "at": [
+         "e",
+         -1.3
+        ]
+       },
+       {
+        "d": "Sat",
+        "n": "5",
+        "ev": "",
+        "at": [
+         "e",
+         -1.15
+        ]
+       },
+       {
+        "d": "Sun",
+        "n": "6",
+        "ev": "Binance sells",
+        "at": [
+         "e",
+         -1.0
+        ]
+       },
+       {
+        "d": "Mon",
+        "n": "7",
+        "ev": "\"fine\"",
+        "at": [
+         "e",
+         -0.85
+        ]
+       },
+       {
+        "d": "Tue",
+        "n": "8",
+        "ev": "paused",
+        "at": [
+         "e",
+         -0.7
+        ]
+       },
+       {
+        "d": "Wed",
+        "n": "9",
+        "ev": "Binance walks",
+        "at": [
+         "e",
+         -0.55
+        ]
+       },
+       {
+        "d": "Thu",
+        "n": "10",
+        "ev": "\"sorry\"",
+        "at": [
+         "e",
+         -0.4
+        ]
+       },
+       {
+        "d": "Fri",
+        "n": "11",
+        "ev": "bankrupt",
+        "at": [
+         "e",
+         -0.2
+        ],
+        "tone": "red"
+       }
+      ]
+     }
+    ],
+    "seed": 43
+   },
+   "start": 140.47,
+   "dur": 16.048,
+   "cues": {
+    "d": 0.89,
+    "f": 2.5,
+    "a": 3.45,
+    "n": 4.71,
+    "r": 10.1,
+    "e": 14.05,
+    "L_p5_27": 0.0,
+    "E_p5_27": 2.07,
+    "L_p5_28": 2.47,
+    "E_p5_28": 8.38,
+    "L_p5_29": 8.78,
+    "E_p5_29": 10.87,
+    "L_p5_30": 11.47,
+    "E_p5_30": 15.048
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_27",
+    "p5_28",
+    "p5_29",
+    "p5_30"
+   ],
+   "snd": [
+    [
+     "ui",
+     140.86
+    ],
+    [
+     "tick",
+     142.87
+    ],
+    [
+     "tick",
+     143.82
+    ],
+    [
+     "tick",
+     144.98
+    ],
+    [
+     "tick",
+     150.37
+    ],
+    [
+     "tick",
+     152.92
+    ],
+    [
+     "tick",
+     153.07
+    ],
+    [
+     "tick",
+     153.22
+    ],
+    [
+     "tick",
+     153.37
+    ],
+    [
+     "tick",
+     153.52
+    ],
+    [
+     "tick",
+     153.67
+    ],
+    [
+     "tick",
+     153.82
+    ],
+    [
+     "tick",
+     153.97
+    ],
+    [
+     "tick",
+     154.12
+    ],
+    [
+     "tick",
+     154.32
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 156.518,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.0,
+   "dur": 3.14,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_01.wav",
+   "text": "Wednesday, the 2nd of November, 2022."
+  },
+  {
+   "id": "p5_02",
+   "start": 12.54,
+   "dur": 4.54,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_02.wav",
+   "text": "The news site CoinDesk published a story about a private document it had reviewed."
+  },
+  {
+   "id": "p5_03",
+   "start": 17.53,
+   "dur": 5.05,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_03.wav",
+   "text": "\"Alameda had $14.6 billion of assets as of June 30.\""
+  },
+  {
+   "id": "p5_04",
+   "start": 22.93,
+   "dur": 5.02,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_04.wav",
+   "text": "\"Much of it is the FTT token issued by FTX, another Bankman-Fried company.\""
+  },
+  {
+   "id": "p5_05",
+   "start": 28.3,
+   "dur": 3.09,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_05.wav",
+   "text": "Nearly $6 billion of it was FTT."
+  },
+  {
+   "id": "p5_06",
+   "start": 31.84,
+   "dur": 4.58,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_06.wav",
+   "text": "A trading firm's wealth rested on a token that its sister company had created."
+  },
+  {
+   "id": "p5_07",
+   "start": 36.87,
+   "dur": 1.54,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_07.wav",
+   "text": "Sunday, the 6th."
+  },
+  {
+   "id": "p5_08",
+   "start": 38.81,
+   "dur": 5.43,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_08.wav",
+   "text": "Changpeng Zhao, the head of Binance, the biggest exchange in the world, posted a message."
+  },
+  {
+   "id": "p5_09",
+   "start": 44.64,
+   "dur": 6.43,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_09.wav",
+   "text": "\"Due to recent revelations that have come to light, we have decided to liquidate any remaining FTT on our books.\""
+  },
+  {
+   "id": "p5_10",
+   "start": 51.52,
+   "dur": 3.1,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_10.wav",
+   "text": "Binance held about 23 million of the tokens."
+  },
+  {
+   "id": "p5_10b",
+   "start": 54.97,
+   "dur": 5.32,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_10b.wav",
+   "text": "It had them because it had once been an investor in FTX, and had been paid out partly in FTT."
+  },
+  {
+   "id": "p5_10c",
+   "start": 60.69,
+   "dur": 6.07,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_10c.wav",
+   "text": "Alameda's chief executive offered to buy the lot, at $22 a token. Zhao declined."
+  },
+  {
+   "id": "p5_11",
+   "start": 67.21,
+   "dur": 2.78,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_11.wav",
+   "text": "Customers started pulling their money out of FTX."
+  },
+  {
+   "id": "p5_12",
+   "start": 70.49,
+   "dur": 3.11,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_12.wav",
+   "text": "Monday, the 7th. Bankman-Fried answered."
+  },
+  {
+   "id": "p5_13",
+   "start": 74.05,
+   "dur": 2.57,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_13.wav",
+   "text": "\"FTX is fine. Assets are fine.\""
+  },
+  {
+   "id": "p5_14",
+   "start": 76.97,
+   "dur": 3.09,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_14.wav",
+   "text": "\"FTX has enough to cover all client holdings.\""
+  },
+  {
+   "id": "p5_15",
+   "start": 80.41,
+   "dur": 2.09,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_15.wav",
+   "text": "\"We don't invest in client assets.\""
+  },
+  {
+   "id": "p5_16",
+   "start": 83.0,
+   "dur": 1.59,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_16.wav",
+   "text": "He later deleted the post."
+  },
+  {
+   "id": "p5_17",
+   "start": 85.19,
+   "dur": 4.67,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_17.wav",
+   "text": "In 72 hours, customers withdrew roughly $6 billion."
+  },
+  {
+   "id": "p5_18",
+   "start": 90.31,
+   "dur": 3.69,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_18.wav",
+   "text": "Tuesday, the 8th. FTX paused withdrawals."
+  },
+  {
+   "id": "p5_19",
+   "start": 94.7,
+   "dur": 6.89,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_19.wav",
+   "text": "The same day, Binance said it had signed a non-binding letter of intent to buy FTX, \"to help cover the liquidity crunch\"."
+  },
+  {
+   "id": "p5_20",
+   "start": 102.04,
+   "dur": 3.05,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_20.wav",
+   "text": "Bankman-Fried wrote: \"We are in the best of hands.\""
+  },
+  {
+   "id": "p5_21",
+   "start": 105.54,
+   "dur": 6.41,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_21.wav",
+   "text": "FTT, which had started the day near $17, fell as low as $4.23."
+  },
+  {
+   "id": "p5_22",
+   "start": 112.65,
+   "dur": 4.17,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_22.wav",
+   "text": "Wednesday, the 9th. Binance looked at the books, and walked away."
+  },
+  {
+   "id": "p5_23",
+   "start": 117.22,
+   "dur": 5.76,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_23.wav",
+   "text": "It cited its due diligence, and \"the latest news reports regarding mishandled customer funds\"."
+  },
+  {
+   "id": "p5_24",
+   "start": 123.38,
+   "dur": 4.66,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_24.wav",
+   "text": "The problems, it said, were \"beyond our control or ability to help\"."
+  },
+  {
+   "id": "p5_25",
+   "start": 128.49,
+   "dur": 7.64,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_25.wav",
+   "text": "Thursday, the 10th. Reuters reported that Bankman-Fried was looking for a rescue of up to $9.4 billion."
+  },
+  {
+   "id": "p5_26",
+   "start": 136.58,
+   "dur": 3.44,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_26.wav",
+   "text": "He wrote: \"I clearly failed in that. I'm sorry.\""
+  },
+  {
+   "id": "p5_27",
+   "start": 140.47,
+   "dur": 2.07,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_27.wav",
+   "text": "Friday, the 11th of November."
+  },
+  {
+   "id": "p5_28",
+   "start": 142.94,
+   "dur": 5.91,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_28.wav",
+   "text": "FTX, Alameda, and about 130 affiliated companies filed for bankruptcy."
+  },
+  {
+   "id": "p5_29",
+   "start": 149.25,
+   "dur": 2.09,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_29.wav",
+   "text": "Sam Bankman-Fried resigned."
+  },
+  {
+   "id": "p5_30",
+   "start": 151.94,
+   "dur": 3.578,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p5_30.wav",
+   "text": "From the first report to the bankruptcy: nine days."
+  }
+ ],
+ "t0": 365.482
+}

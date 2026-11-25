@@ -1,0 +1,518 @@
+{
+ "total": 78.23,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 3,
+    "title": "The Brand",
+    "q": "How do you make people [[trust]] a crypto exchange?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p3a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "money is one thing.\n[[trust]] is another",
+      "at": 0.25,
+      "s": 84,
+      "out": 4.57
+     },
+     {
+      "k": "zwords",
+      "text": "so FTX [[bought it]]",
+      "at": 5.02,
+      "s": 96
+     }
+    ],
+    "seed": 18
+   },
+   "start": 9.0,
+   "dur": 6.505,
+   "cues": {
+    "t": 2.05,
+    "b": 5.32,
+    "L_p3_01": 0.0,
+    "E_p3_01": 3.67,
+    "L_p3_02": 4.12,
+    "E_p3_02": 6.055
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p3b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "where the FTX name went",
+      "at": 0.58,
+      "w": 1350,
+      "items": [
+       {
+        "text": "the Mercedes Formula 1 cars",
+        "at": [
+         "m",
+         -0.2
+        ]
+       },
+       {
+        "text": "the Miami Heat's arena: 19 years, $135 million",
+        "at": [
+         "d",
+         -0.9
+        ]
+       },
+       {
+        "text": "a Super Bowl commercial with Larry David, February 2022",
+        "at": [
+         "s",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 19
+   },
+   "start": 15.505,
+   "dur": 16.71,
+   "cues": {
+    "m": 1.18,
+    "a": 8.94,
+    "d": 5.06,
+    "s": 14.04,
+    "L_p3_03": 0.0,
+    "E_p3_03": 3.19,
+    "L_p3_04": 3.54,
+    "E_p3_04": 10.56,
+    "L_p3_05": 10.91,
+    "E_p3_05": 16.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03",
+    "p3_04",
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     16.485
+    ],
+    [
+     "tick",
+     19.665
+    ],
+    [
+     "tick",
+     28.945
+    ]
+   ]
+  },
+  {
+   "name": "p3c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 40,
+      "pre": "$",
+      "unit": "M",
+      "at": 0.25,
+      "dur": 2.18,
+      "s": 300,
+      "sub": "the waterfront penthouse in the Bahamas that served as its base (Fortune)",
+      "subAt": [
+       "p",
+       0.4
+      ]
+     }
+    ],
+    "seed": 20
+   },
+   "start": 32.215,
+   "dur": 5.45,
+   "cues": {
+    "p": 2.13,
+    "L_p3_06": 0.0,
+    "E_p3_06": 5.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "roll",
+     32.465,
+     34.645
+    ],
+    [
+     "land",
+     34.645
+    ]
+   ]
+  },
+  {
+   "name": "p3d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "x",
+        "label": "FTX",
+        "sub": "the rescuer, 2022",
+        "x": 960,
+        "y": 300,
+        "at": [
+         "r",
+         -0.6
+        ],
+        "tone": "blue",
+        "w": 380
+       },
+       {
+        "id": "b",
+        "label": "BlockFi",
+        "sub": "lender",
+        "x": 520,
+        "y": 760,
+        "at": [
+         "b",
+         -0.3
+        ],
+        "w": 360
+       },
+       {
+        "id": "v",
+        "label": "Voyager",
+        "sub": "lender",
+        "x": 1400,
+        "y": 760,
+        "at": [
+         "v",
+         -0.3
+        ],
+        "w": 360
+       }
+      ],
+      "links": [
+       {
+        "a": "x",
+        "b": "b",
+        "at": [
+         "m",
+         -0.8
+        ],
+        "tone": "green",
+        "label": "option to buy: up to $240M"
+       },
+       {
+        "a": "x",
+        "b": "v",
+        "at": [
+         "l",
+         -0.5
+        ],
+        "dash": true,
+        "tone": "dim",
+        "label": "\"a low-ball bid\""
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 21
+   },
+   "start": 37.665,
+   "dur": 18.48,
+   "cues": {
+    "r": 3.96,
+    "b": 8.665,
+    "m": 9.935,
+    "v": 14.95,
+    "l": 16.85,
+    "L_p3_07": -0.0,
+    "E_p3_07": 4.885,
+    "L_p3_08": 5.285,
+    "E_p3_08": 12.5,
+    "L_p3_08b": 12.9,
+    "E_p3_08b": 18.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07",
+    "p3_08",
+    "p3_08b"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.025
+    ],
+    [
+     "ui",
+     46.03
+    ],
+    [
+     "ui",
+     52.315
+    ],
+    [
+     "whoosh1",
+     46.8
+    ],
+    [
+     "whoosh1",
+     54.015
+    ]
+   ]
+  },
+  {
+   "name": "p3e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "A U.S. bank regulator's order",
+      "title": "August 2022",
+      "icon": "shield",
+      "at": 0.51,
+      "rows": [
+       {
+        "k": "FTX was told to stop",
+        "v": "\"false and misleading\" claims",
+        "at": [
+         "f",
+         -0.3
+        ],
+        "tone": "red"
+       },
+       {
+        "k": "About",
+        "v": "its funds being government-insured",
+        "at": [
+         "g",
+         -0.5
+        ]
+       }
+      ],
+      "chip": {
+       "text": "warning sign",
+       "tone": "gold",
+       "at": [
+        "w",
+        0.2
+       ]
+      }
+     }
+    ],
+    "seed": 22
+   },
+   "start": 56.145,
+   "dur": 11.535,
+   "cues": {
+    "w": 0.91,
+    "a": 3.115,
+    "f": 6.995,
+    "g": 9.765,
+    "L_p3_08c": -0.0,
+    "E_p3_08c": 2.295,
+    "L_p3_08d": 2.745,
+    "E_p3_08d": 11.085
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08c",
+    "p3_08d"
+   ],
+   "snd": [
+    [
+     "ui",
+     56.655
+    ],
+    [
+     "tick",
+     62.84
+    ],
+    [
+     "tick",
+     65.41
+    ],
+    [
+     "pop",
+     57.255
+    ]
+   ]
+  },
+  {
+   "name": "p3f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "to the outside world:\n[[the safe pair of hands]]",
+      "at": 0.25,
+      "s": 76,
+      "out": 4.79
+     },
+     {
+      "k": "zwords",
+      "text": "inside: [[something else]]",
+      "at": 5.24,
+      "s": 96
+     }
+    ],
+    "seed": 23
+   },
+   "start": 67.68,
+   "dur": 8.6,
+   "cues": {
+    "s": 2.18,
+    "i": 5.44,
+    "L_p3_09": 0.0,
+    "E_p3_09": 4.91,
+    "L_p3_10": 5.41,
+    "E_p3_10": 7.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09",
+    "p3_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 76.28,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 9.0,
+   "dur": 3.67,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_01.wav",
+   "text": "Money in the bank is one thing. Trust is another."
+  },
+  {
+   "id": "p3_02",
+   "start": 13.12,
+   "dur": 1.935,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_02.wav",
+   "text": "So FTX bought it."
+  },
+  {
+   "id": "p3_03",
+   "start": 15.505,
+   "dur": 3.19,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_03.wav",
+   "text": "It put its logo on the Mercedes Formula 1 cars."
+  },
+  {
+   "id": "p3_04",
+   "start": 19.045,
+   "dur": 7.02,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_04.wav",
+   "text": "It signed a 19-year, $135 million deal to put its name on the arena of the Miami Heat."
+  },
+  {
+   "id": "p3_05",
+   "start": 26.415,
+   "dur": 5.35,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_05.wav",
+   "text": "And in February 2022, it bought a commercial in the Super Bowl, starring Larry David."
+  },
+  {
+   "id": "p3_06",
+   "start": 32.215,
+   "dur": 5.0,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_06.wav",
+   "text": "In the Bahamas, the company was run from a $40 million waterfront penthouse."
+  },
+  {
+   "id": "p3_07",
+   "start": 37.665,
+   "dur": 4.885,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_07.wav",
+   "text": "And when the crypto market crashed in 2022, FTX played the rescuer."
+  },
+  {
+   "id": "p3_08",
+   "start": 42.95,
+   "dur": 7.215,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_08.wav",
+   "text": "In July, it signed a deal giving it the option to buy the lender BlockFi, for up to $240 million."
+  },
+  {
+   "id": "p3_08b",
+   "start": 50.565,
+   "dur": 5.13,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_08b.wav",
+   "text": "It offered to rescue part of another one, Voyager, which called the offer a \"low-ball bid\"."
+  },
+  {
+   "id": "p3_08c",
+   "start": 56.145,
+   "dur": 2.295,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_08c.wav",
+   "text": "There was one warning sign in public."
+  },
+  {
+   "id": "p3_08d",
+   "start": 58.89,
+   "dur": 8.34,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_08d.wav",
+   "text": "In August, a U.S. bank regulator ordered FTX to stop making \"false and misleading\" claims about its funds being government-insured."
+  },
+  {
+   "id": "p3_09",
+   "start": 67.68,
+   "dur": 4.91,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_09.wav",
+   "text": "To the outside world, FTX was the safe pair of hands in a dangerous industry."
+  },
+  {
+   "id": "p3_10",
+   "start": 73.09,
+   "dur": 2.39,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p3_10.wav",
+   "text": "Inside, something else was going on."
+  }
+ ],
+ "t0": 197.439
+}

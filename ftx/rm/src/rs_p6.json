@@ -1,0 +1,592 @@
+{
+ "total": 84.711,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Cleanup",
+    "q": "What was left [[inside]] FTX?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "New chief executive",
+      "title": "John J. Ray III",
+      "icon": "person",
+      "at": 0.0,
+      "rows": [
+       {
+        "k": "Experience",
+        "v": "about 40 years with failed companies",
+        "at": [
+         "y",
+         -0.2
+        ]
+       },
+       {
+        "k": "His report to the court",
+        "v": "17 November 2022",
+        "at": [
+         "s",
+         -0.1
+        ]
+       }
+      ],
+      "out": 8.16
+     },
+     {
+      "k": "zwords",
+      "text": "\"Never in my career have I seen such a complete failure of corporate controls...\"",
+      "by": "John J. Ray III, declaration to the bankruptcy court",
+      "at": 8.61,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 44
+   },
+   "start": 9.0,
+   "dur": 14.6,
+   "cues": {
+    "j": 0.03,
+    "y": 1.11,
+    "s": 4.92,
+    "n": 9.11,
+    "L_p6_01": 0.0,
+    "E_p6_01": 4.46,
+    "L_p6_02": 4.86,
+    "E_p6_02": 8.63,
+    "L_p6_03": 9.08,
+    "E_p6_03": 14.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "tick",
+     9.91
+    ],
+    [
+     "tick",
+     13.82
+    ]
+   ]
+  },
+  {
+   "name": "p6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Company",
+      "title": "FTX",
+      "icon": "building",
+      "at": 0.15,
+      "rows": [
+       {
+        "k": "Once valued at",
+        "v": "$32 billion",
+        "at": [
+         "v",
+         -0.3
+        ]
+       },
+       {
+        "k": "Accounting department",
+        "v": "none",
+        "at": [
+         "n",
+         -0.1
+        ],
+        "tone": "red"
+       }
+      ]
+     }
+    ],
+    "seed": 45
+   },
+   "start": 23.6,
+   "dur": 6.68,
+   "cues": {
+    "v": 2.45,
+    "n": 4.74,
+    "L_p6_04": 0.0,
+    "E_p6_04": 6.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.75
+    ],
+    [
+     "tick",
+     25.75
+    ],
+    [
+     "tick",
+     28.24
+    ]
+   ]
+  },
+  {
+   "name": "p6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "chat",
+      "title": "payments",
+      "at": 0.38,
+      "rows": [
+       {
+        "text": "payment request",
+        "at": [
+         "c",
+         -0.3
+        ],
+        "ok": [
+         "c",
+         0.9
+        ],
+        "emoji": "thumb"
+       },
+       {
+        "text": "payment request",
+        "at": [
+         "c",
+         1.5
+        ],
+        "ok": [
+         "e",
+         -1.6
+        ]
+       },
+       {
+        "text": "payment request",
+        "at": [
+         "e",
+         -0.9
+        ],
+        "ok": [
+         "e",
+         -0.1
+        ],
+        "emoji": "thumb"
+       }
+      ],
+      "cap": "an illustration. John Ray: \"...approved disbursements by responding with personalized emojis\""
+     }
+    ],
+    "seed": 46
+   },
+   "start": 30.28,
+   "dur": 8.88,
+   "cues": {
+    "c": 1.28,
+    "e": 7.31,
+    "L_p6_05": 0.0,
+    "E_p6_05": 2.01,
+    "L_p6_06": 2.41,
+    "E_p6_06": 8.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05",
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "msg",
+     31.26
+    ],
+    [
+     "msg",
+     33.06
+    ],
+    [
+     "msg",
+     36.69
+    ],
+    [
+     "pop",
+     32.46
+    ],
+    [
+     "pop",
+     35.99
+    ],
+    [
+     "pop",
+     37.49
+    ]
+   ]
+  },
+  {
+   "name": "p6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...to purchase homes and other personal items for employees and advisors\"",
+      "by": "John J. Ray III, on what company money had been used for",
+      "at": 0.81,
+      "s": 62,
+      "wt": 400,
+      "out": 6.93
+     },
+     {
+      "k": "zwords",
+      "text": "\"The Debtors have located and secured only a fraction of the digital assets...\"",
+      "by": "John J. Ray III, declaration to the bankruptcy court",
+      "at": 7.38,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 47
+   },
+   "start": 39.16,
+   "dur": 11.75,
+   "cues": {
+    "h": 2.11,
+    "f": 9.28,
+    "L_p6_07": 0.0,
+    "E_p6_07": 5.77,
+    "L_p6_08": 6.22,
+    "E_p6_08": 11.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07",
+    "p6_08"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the numbers? [[not trusted either]]",
+      "at": 0.04,
+      "s": 70,
+      "out": 2.34
+     },
+     {
+      "k": "zwords",
+      "text": "\"I do not believe it appropriate for stakeholders or the Court to rely on the audited financial statements...\"",
+      "by": "John J. Ray III, declaration to the bankruptcy court",
+      "at": 2.79,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 48
+   },
+   "start": 50.91,
+   "dur": 8.68,
+   "cues": {
+    "t": 0.64,
+    "a": 3.39,
+    "L_p6_08b": 0.0,
+    "E_p6_08b": 1.99,
+    "L_p6_08c": 2.44,
+    "E_p6_08c": 8.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08b",
+    "p6_08c"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "12 November 2022",
+      "title": "the day after the bankruptcy",
+      "icon": "flag",
+      "at": 0.15,
+      "rows": [
+       {
+        "k": "FTX said it had found",
+        "v": "unauthorized transactions",
+        "at": [
+         "u",
+         -0.2
+        ],
+        "tone": "red"
+       }
+      ],
+      "out": 5.44,
+      "dy": -10
+     },
+     {
+      "k": "bars",
+      "title": "what analysts estimated had flowed out (Reuters)",
+      "at": 5.89,
+      "max": 800,
+      "lw": 300,
+      "items": [
+       {
+        "label": "estimate",
+        "v0": 473,
+        "v": 659,
+        "s": "$473M to $659M",
+        "tone": "red",
+        "at": [
+         "e",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 49
+   },
+   "start": 59.59,
+   "dur": 12.87,
+   "cues": {
+    "u": 3.07,
+    "e": 6.99,
+    "L_p6_09": 0.0,
+    "E_p6_09": 4.88,
+    "L_p6_10": 5.28,
+    "E_p6_10": 12.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09",
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.74
+    ],
+    [
+     "tick",
+     62.46
+    ],
+    [
+     "ui",
+     65.98
+    ]
+   ]
+  },
+  {
+   "name": "p6g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "text": "1M+",
+      "at": 0.25,
+      "s": 260,
+      "sub": "creditors, FTX told the court it could have",
+      "subAt": [
+       "m",
+       0.2
+      ],
+      "out": 6.21
+     },
+     {
+      "k": "znum",
+      "to": 8,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.71,
+      "dur": 1.0,
+      "s": 320,
+      "sub": "the hole in customer deposits",
+      "subAt": [
+       "h",
+       0.3
+      ]
+     }
+    ],
+    "seed": 50
+   },
+   "start": 72.46,
+   "dur": 10.301,
+   "cues": {
+    "m": 2.25,
+    "h": 7.71,
+    "L_p6_11": 0.0,
+    "E_p6_11": 3.66,
+    "L_p6_12": 4.11,
+    "E_p6_12": 9.401
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11",
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.71
+    ],
+    [
+     "roll",
+     79.17,
+     80.17
+    ],
+    [
+     "land",
+     80.17
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 82.761,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 4.46,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_01.wav",
+   "text": "John Ray had about 40 years of experience cleaning up failed companies."
+  },
+  {
+   "id": "p6_02",
+   "start": 13.86,
+   "dur": 3.77,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_02.wav",
+   "text": "Six days after taking over, he told the court what he had found."
+  },
+  {
+   "id": "p6_03",
+   "start": 18.08,
+   "dur": 5.07,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_03.wav",
+   "text": "\"Never in my career have I seen such a complete failure of corporate controls.\""
+  },
+  {
+   "id": "p6_04",
+   "start": 23.6,
+   "dur": 6.23,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_04.wav",
+   "text": "FTX, a company once valued at $32 billion, had no accounting department."
+  },
+  {
+   "id": "p6_05",
+   "start": 30.28,
+   "dur": 2.01,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_05.wav",
+   "text": "Payments were approved in a chat."
+  },
+  {
+   "id": "p6_06",
+   "start": 32.69,
+   "dur": 5.87,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_06.wav",
+   "text": "Supervisors, Ray wrote, \"approved disbursements by responding with personalized emojis\"."
+  },
+  {
+   "id": "p6_07",
+   "start": 39.16,
+   "dur": 5.77,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_07.wav",
+   "text": "Company money had been used \"to purchase homes and other personal items for employees and advisors\"."
+  },
+  {
+   "id": "p6_08",
+   "start": 45.38,
+   "dur": 5.08,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_08.wav",
+   "text": "And the new management had \"located and secured only a fraction of the digital assets\"."
+  },
+  {
+   "id": "p6_08b",
+   "start": 50.91,
+   "dur": 1.99,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_08b.wav",
+   "text": "Ray did not trust the numbers either."
+  },
+  {
+   "id": "p6_08c",
+   "start": 53.35,
+   "dur": 5.79,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_08c.wav",
+   "text": "\"I do not believe it appropriate for stakeholders or the Court to rely on the audited financial statements.\""
+  },
+  {
+   "id": "p6_09",
+   "start": 59.59,
+   "dur": 4.88,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_09.wav",
+   "text": "The day after the bankruptcy, FTX said it had found unauthorized transactions."
+  },
+  {
+   "id": "p6_10",
+   "start": 64.87,
+   "dur": 7.14,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Analysts estimated that between $473 million and $659 million had flowed out."
+  },
+  {
+   "id": "p6_11",
+   "start": 72.46,
+   "dur": 3.66,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_11.wav",
+   "text": "FTX told the court it could have more than a million creditors."
+  },
+  {
+   "id": "p6_12",
+   "start": 76.57,
+   "dur": 5.291,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p6_12.wav",
+   "text": "And Ray's team put a number on the hole in customer deposits: $8 billion."
+  }
+ ],
+ "t0": 523.95
+}

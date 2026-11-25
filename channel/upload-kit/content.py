@@ -368,6 +368,57 @@ FILMS['openai']['sources'] = (
     'Bloomberg Law, The Wall Street Journal (via Silicon UK), Fortune, Axios, The Register, CNN, CBS News, TechCrunch, The Next Web, SiliconANGLE and AFP, credited on screen where used. '
     'Full source list with links: in the pinned comment thread.')
 
+# ---- FTX (parts 1-10: cold open + chapter 1, chapters 2-9, the recap and outro)
+fx_parts, fx_len = parts('/home/claude/ftx/rm/src/rs_p%d.json', range(1, 11))
+fx_card1 = [x for x in fx_parts[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
+_fxf = open('/home/claude/ftx/script/facts.md').read(); fx_src = []
+for _m in re.finditer(r'^\*\*(F\d+)\*\* (.+?) — (https?://\S+)', _fxf, re.M):
+    fx_src.append(f'{_m.group(2).strip()} {_m.group(3)}')
+_fxp = json.load(open('/home/claude/ftx/h1/photos.json'))
+_fxused = set()
+for _n, _tl, _o in fx_parts:
+    for _sc in _tl['scenes']:
+        _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
+        for _b in _bgs: _fxused.add(_b.get('src'))
+        if _pr.get('photo'): _fxused.add(_pr['photo'])
+fx_photo_list = '; '.join(f"{_fxp[k].get('what', k)}: {_fxp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_fxused) if k in _fxp)
+FILMS['ftx'] = dict(
+    name='FTX', co='FTX', file='FTX_full_1080p.mp4', bytes=os.path.getsize('/home/claude/ftx/FTX_full_1080p.mp4') if os.path.exists('/home/claude/ftx/FTX_full_1080p.mp4') else 0, length=fx_len,
+    timelines=fx_parts, cold='Bankrupt: "FTX is fine. Assets are fine."',
+    chapters=['1. The Trader', '2. The Exchange', '3. The Brand', '4. The Back Door', '5. Nine Days', '6. The Cleanup', '7. The Trial', '8. Twenty-Five Years', '9. The Money'], ch1_card=fx_card1,
+    titles=[('A', 'FTX Was Worth $32 Billion. Nine Days Later It Was Bankrupt.',
+             'Valued at $32B in January 2022 (Reuters, CNBC); CoinDesk\'s report on Alameda\'s balance sheet ran on 2 Nov 2022 and FTX filed for bankruptcy on 11 Nov. "Nine days" is from that report to the filing, which is how the film counts it. Pairs with X01.'),
+            ('B', '"FTX Is Fine. Assets Are Fine." Four Days Later It Was Bankrupt.',
+             'Bankman-Fried posted it on 7 Nov 2022 and later deleted it (Blockworks, AP); the bankruptcy was 11 Nov. Pairs with X02.'),
+            ('C', 'Where Did $8 Billion of FTX Customers\' Money Go?',
+             'U.S. Attorney: he stole "over $8 billion of his customers\' money"; the film follows it into Alameda and back out through the bankruptcy. Pairs with X03.')],
+    spares=['The Story of FTX', 'FTX: The Back Door'],
+    hook=('On 11 November 2022, one of the biggest crypto exchanges in the world filed for bankruptcy. Ten months earlier, investors had valued FTX at $32 billion. '
+          'Four days earlier, its founder had told the world: "FTX is fine. Assets are fine." The man brought in to clean up wrote that he had never seen '
+          '"such a complete failure of corporate controls".\n\n'
+          'This is the story of FTX: the trader and the trading firm, the exchange and its token, the arena and the Super Bowl ad, the back door to Alameda, '
+          'the nine days from one news report to bankruptcy, what was found inside, the trial and the 25-year sentence, and whether the customers ever got their money back.'),
+    music=('original', []), macleod=[],
+    disc=('FTX was an early investor in Anthropic, and its bankruptcy estate sold that stake in 2024; the film does not cover it. '
+          'Sam Bankman-Fried was convicted by a jury and his appeal was rejected; he maintains his innocence, and the film says so.'),
+    hashtags='#FTX #Crypto #BusinessDocumentary',
+    tags=['ftx', 'ftx documentary', 'ftx collapse', 'sam bankman-fried', 'sbf', 'alameda research', 'ftx bankruptcy', 'caroline ellison', 'crypto fraud', 'ftx explained',
+          'binance ftx', 'sbf trial', 'sbf sentence', 'crypto documentary', 'business documentary', 'company documentary', 'finance documentary', 'tycoon media'],
+    pinned=('Most FTX customers were paid back about 118% of what their accounts were worth in November 2022, in dollars. Bitcoin was around $16,000 then. '
+            'Is that being made whole, or not? Pick one and tell me why.\n\nAnd tell me which company I should break down next.'),
+    reply='Sources (full list with links):\n' + '\n'.join(fx_src),
+    voice_names=('Bankman-Fried (throughout), Jane Street (1:03), Gary Wang (1:13), Alameda Research (1:20), BlockFi, said Block-Fye (4:00), Voyager (4:07), Caroline Ellison (5:29), CoinDesk (6:18), Changpeng Zhao, said Chang-pung Jow (6:44), Binance (6:56), Judge Lewis Kaplan (10:52), Adam Yedidia, said Yeh-DID-ee-ah (11:02), Danielle Sassoon (11:21), Damian Williams (11:40), Merrick Garland (11:46), John Dorsey (14:21), Second Circuit (14:58), Cynthia Lummis (15:39)'),
+)
+FILMS['ftx']['photos'] = (
+    'IMAGES\nWikimedia Commons (licence after each name): ' + fx_photo_list + '.\n'
+    'Interface elements are original designs in the style of a trading screen; no FTX screens are copied and no FTX logo is used. Posts are set in an original card, with the text as the cited sources give it. '
+    'The chat in chapter 6 and the withdrawal queue in chapter 5 are illustrations and are labelled as such. No photographs of people.\n'
+    'Pages shown: justice.gov (the U.S. Attorney\'s Office, Southern District of New York).')
+FILMS['ftx']['sources'] = (
+    'SOURCES\nThe U.S. Attorney\'s Office for the Southern District of New York; the Securities and Exchange Commission; John J. Ray III\'s declaration to the bankruptcy court '
+    '(as quoted by Axios and CNBC); the U.S. Senate (S.Res.772); reporting by CoinDesk, Reuters, AP (via PBS NewsHour), NPR, CNBC, Fortune, Quartz, Blockworks, Axios, ABC News, '
+    'Fox Business and Crypto Briefing, credited on screen where used. Full source list with links: in the pinned comment thread.')
+
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
     rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
@@ -412,6 +463,7 @@ FILMS['spacex']['cards'] = [(mmss(find_line(FILMS['spacex'], r'^Musk has another
                             (mmss(find_line(FILMS['spacex'], r'largest stock-market debut in history')), 'Anthropic film', '"At the time" the largest debut: Anthropic\'s IPO raised more in November')]
 FILMS['rockstar']['cards'] = [(mmss(find_line(FILMS['rockstar'], r'already on bail, over a hack on Nvidia')), 'Nvidia film', 'Nvidia comes up: he was already on bail over a hack on Nvidia (the line says exactly that)')]
 FILMS['palantir']['cards'] = [(mmss(find_line(FILMS['palantir'], r'^Nvidia\. And Palantir')), 'Nvidia film', 'Michael Burry bets against Nvidia and Palantir (the line names both)')]
+FILMS['ftx']['cards'] = []
 FILMS['openai']['cards'] = [(mmss(find_line(FILMS['openai'], r'launched a rival: Anthropic')), 'Anthropic film', 'Anthropic: the rival started by people who left OpenAI'), (mmss(find_line(FILMS['openai'], r"ahead of Elon Musk's SpaceX")), 'SpaceX film', 'SpaceX comes up: OpenAI passed it as the largest startup (Bloomberg)')]
 
 # ---------------------------------------------------------------- captions (.srt) from the timelines
@@ -429,7 +481,7 @@ def display_text(k, ln):
         t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
         for a, b in RESPELL['anthropic']: t = t.replace(a, b)
         return t
-    if k in ('rockstar', 'palantir', 'openai'): return ln['text']        # tts/vo.json display text (take edits applied)
+    if k in ('rockstar', 'palantir', 'openai', 'ftx'): return ln['text']        # tts/vo.json display text (take edits applied)
     return script[k].get(ln['id'], ln['text'])
 
 def srt_time(t):
@@ -488,25 +540,25 @@ for k, f in FILMS.items():
 
 # ---------------------------------------------------------------- thumbnails (every one made so far)
 WORDS = {}
-for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2)):
+for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2), ('make_oa.py', 2), ('make_fx.py', 2)):
     src = open(f'/home/claude/video-assets/thumbnails/{fn}').read()
-    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRP]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
+    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRPOX]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
         body = m.group(2)
         ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
         WORDS[(setn, m.group(1))] = ' / '.join(ws)
 thumbs = []
-for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa')):
-    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPO][0-9][0-9].jpg')):
+for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa'), (2, 'out_fx')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPOX][0-9][0-9].jpg')):
         tid = os.path.basename(p)[:-4]
-        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai'}[tid[0]]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai', 'X': 'ftx'}[tid[0]]
         thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
                            words=WORDS.get((setn, tid), '')))
-assert len(thumbs) == 82, len(thumbs)
+assert len(thumbs) == 88, len(thumbs)
 
 # ---------------------------------------------------------------- write
 kit = dict(channel='Tycoon Media', built='25 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
            settings=SETTINGS)
-for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai'):
+for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx'):
     f = FILMS[k]
     kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
                            titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),

@@ -1,0 +1,841 @@
+{
+ "total": 129.885,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 9,
+    "title": "The Money",
+    "q": "Did the customers ever get [[paid back]]?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "and the [[customers]]?",
+      "at": 0.0,
+      "s": 100,
+      "out": 1.195
+     },
+     {
+      "k": "obj",
+      "type": "Bankruptcy",
+      "title": "John Ray's team",
+      "icon": "doc",
+      "at": 1.645,
+      "rows": [
+       {
+        "k": "Two years",
+        "v": "tracking down what FTX and Alameda had owned",
+        "at": [
+         "t",
+         -0.3
+        ]
+       },
+       {
+        "k": "October 2024",
+        "v": "the court approves the plan",
+        "at": [
+         "a",
+         -0.6
+        ],
+        "tone": "green"
+       }
+      ],
+      "w": 1360
+     }
+    ],
+    "seed": 69
+   },
+   "start": 9.0,
+   "dur": 11.65,
+   "cues": {
+    "c": 0.23,
+    "t": 2.945,
+    "o": 7.305,
+    "a": 9.935,
+    "L_p9_01": 0.0,
+    "E_p9_01": 1.085,
+    "L_p9_02": 1.585,
+    "E_p9_02": 6.745,
+    "L_p9_03": 7.145,
+    "E_p9_03": 11.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02",
+    "p9_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     10.645
+    ],
+    [
+     "tick",
+     11.645
+    ],
+    [
+     "tick",
+     18.335
+    ]
+   ]
+  },
+  {
+   "name": "p9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "The plan",
+      "title": "what creditors get",
+      "icon": "coin",
+      "at": 0.15,
+      "rows": [
+       {
+        "k": "To repay creditors",
+        "v": "$14.7 billion to $16.5 billion",
+        "at": [
+         "m",
+         -0.3
+        ],
+        "mono": true
+       },
+       {
+        "k": "Paid first",
+        "v": "98% of customers",
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "k": "Who they are",
+        "v": "those with $50,000 or less",
+        "at": [
+         "f",
+         -0.3
+        ]
+       }
+      ],
+      "out": 11.82
+     },
+     {
+      "k": "bars",
+      "title": "for those customers",
+      "at": 12.27,
+      "max": 135,
+      "lw": 470,
+      "items": [
+       {
+        "label": "account value, November 2022",
+        "v": 100,
+        "s": "100%",
+        "tone": "dim",
+        "at": [
+         "e",
+         -1.7
+        ]
+       },
+       {
+        "label": "paid back (estimated)",
+        "v": 118,
+        "s": "118%",
+        "tone": "green",
+        "at": [
+         "e",
+         -0.4
+        ]
+       }
+      ],
+      "note": "Reuters, 8 October 2024"
+     }
+    ],
+    "seed": 70
+   },
+   "start": 20.65,
+   "dur": 18.36,
+   "cues": {
+    "m": 0.98,
+    "n": 7.05,
+    "f": 9.44,
+    "e": 14.27,
+    "L_p9_04": -0.0,
+    "E_p9_04": 6.46,
+    "L_p9_05": 6.86,
+    "E_p9_05": 12.38,
+    "L_p9_06": 12.78,
+    "E_p9_06": 17.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_04",
+    "p9_05",
+    "p9_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.8
+    ],
+    [
+     "tick",
+     21.33
+    ],
+    [
+     "tick",
+     27.5
+    ],
+    [
+     "tick",
+     29.79
+    ],
+    [
+     "ui",
+     33.22
+    ],
+    [
+     "ui",
+     34.52
+    ]
+   ]
+  },
+  {
+   "name": "p9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...a model case for how to deal with a very complex Chapter 11 bankruptcy proceeding.\"",
+      "by": "Judge John Dorsey, U.S. bankruptcy court",
+      "at": 0.23,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 71
+   },
+   "start": 39.01,
+   "dur": 4.88,
+   "cues": {
+    "m": 1.83,
+    "L_p9_07": -0.0,
+    "E_p9_07": 4.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the catch: accounts valued at\n[[November 2022]] prices",
+      "at": 0.38,
+      "s": 64,
+      "out": 6.81
+     },
+     {
+      "k": "ticker",
+      "pair": "BTC / USD",
+      "at": 7.26,
+      "w": 1400,
+      "h": 420,
+      "dp": 0,
+      "pts": [
+       {
+        "v": 16000,
+        "at": [
+         "r",
+         -2.8
+        ],
+        "s": "$16,000",
+        "x": "November 2022"
+       },
+       {
+        "v": 63000,
+        "at": [
+         "r",
+         0.2
+        ],
+        "s": "over $63,000",
+        "x": "October 2024"
+       }
+      ],
+      "src": "the objecting customers' lawyer, in court (Reuters)",
+      "out": 14.2
+     },
+     {
+      "k": "zwords",
+      "text": "one bitcoin in.\ndollars back. [[not the bitcoin]]",
+      "at": 14.65,
+      "s": 78
+     }
+    ],
+    "seed": 72
+   },
+   "start": 43.89,
+   "dur": 19.81,
+   "cues": {
+    "c": 0.68,
+    "n": 5.43,
+    "r": 10.36,
+    "b": 15.95,
+    "x": 18.16,
+    "L_p9_08": -0.0,
+    "E_p9_08": 3.23,
+    "L_p9_09": 3.63,
+    "E_p9_09": 7.19,
+    "L_p9_10": 7.59,
+    "E_p9_10": 13.97,
+    "L_p9_11": 14.47,
+    "E_p9_11": 19.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08",
+    "p9_09",
+    "p9_10",
+    "p9_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     51.15
+    ],
+    [
+     "tick",
+     54.45
+    ]
+   ]
+  },
+  {
+   "name": "p9e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "3 January 2025",
+      "top": "the plan takes effect",
+      "at": 0.7,
+      "s": 140,
+      "out": 5.115
+     },
+     {
+      "k": "znum",
+      "to": 1.2,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 5.615,
+      "dur": 0.9,
+      "s": 290,
+      "sub": "the first round, for the smallest accounts (reported)",
+      "subAt": [
+       "f",
+       0.3
+      ]
+     }
+    ],
+    "seed": 73
+   },
+   "start": 63.7,
+   "dur": 10.505,
+   "cues": {
+    "d": 1.2,
+    "f": 6.615,
+    "L_p9_12": -0.0,
+    "E_p9_12": 4.825,
+    "L_p9_12b": 5.225,
+    "E_p9_12b": 10.055
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_12",
+    "p9_12b"
+   ],
+   "snd": [
+    [
+     "ui",
+     64.4
+    ],
+    [
+     "roll",
+     69.315,
+     70.215
+    ],
+    [
+     "land",
+     70.215
+    ]
+   ]
+  },
+  {
+   "name": "p9f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Appeal",
+      "title": "U.S. Court of Appeals, Second Circuit",
+      "icon": "scale",
+      "at": 0.4,
+      "rows": [
+       {
+        "k": "Decided",
+        "v": "12 June 2026",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "k": "By",
+        "v": "three judges",
+        "at": [
+         "d",
+         1.0
+        ]
+       },
+       {
+        "k": "Result",
+        "v": "rejected, unanimously",
+        "at": [
+         "u",
+         -0.3
+        ],
+        "tone": "red"
+       }
+      ],
+      "w": 1360,
+      "out": 11.13
+     },
+     {
+      "k": "zwords",
+      "text": "\"...conservatively stated, robust\"",
+      "by": "the Second Circuit, on the evidence against him",
+      "at": 11.58,
+      "s": 80,
+      "wt": 400,
+      "out": 15.53
+     },
+     {
+      "k": "zwords",
+      "text": "\"...using FTX as his own personal piggy bank\"",
+      "by": "Judge Barrington Parker, Second Circuit",
+      "at": 15.98,
+      "s": 72,
+      "wt": 400
+     }
+    ],
+    "seed": 74
+   },
+   "start": 74.205,
+   "dur": 19.24,
+   "cues": {
+    "a": 0.8,
+    "d": 2.24,
+    "u": 7.45,
+    "r": 12.98,
+    "p": 17.88,
+    "L_p9_13": -0.0,
+    "E_p9_13": 1.55,
+    "L_p9_14": 2.0,
+    "E_p9_14": 8.43,
+    "L_p9_14b": 8.83,
+    "E_p9_14b": 13.96,
+    "L_p9_15": 14.36,
+    "E_p9_15": 18.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_14",
+    "p9_14b",
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     74.605
+    ],
+    [
+     "tick",
+     76.245
+    ],
+    [
+     "tick",
+     77.445
+    ],
+    [
+     "tick",
+     81.355
+    ]
+   ]
+  },
+  {
+   "name": "p9g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "one way out: [[a pardon]]",
+      "at": 0.99,
+      "s": 90,
+      "out": 6.01
+     },
+     {
+      "k": "zwords",
+      "text": "\"Absolutely.\"",
+      "by": "Sam Bankman-Fried, asked whether he wanted one (Fox Business, June 2026)",
+      "at": 6.46,
+      "s": 120,
+      "wt": 400,
+      "out": 7.68
+     },
+     {
+      "k": "zwords",
+      "text": "President Trump, January 2026:\n[[no plans]] to pardon him",
+      "at": 8.13,
+      "s": 72,
+      "by": "as reported by CoinDesk"
+     }
+    ],
+    "seed": 75,
+    "bg": {
+     "src": "whitehouse",
+     "cap": "The White House \u00b7 DJTechYT \u00b7 CC BY-SA 4.0",
+     "b": 0.22,
+     "zoom": [
+      1.04,
+      1.12
+     ]
+    }
+   },
+   "start": 93.445,
+   "dur": 13.51,
+   "cues": {
+    "p": 1.89,
+    "a": 6.86,
+    "j": 8.43,
+    "n": 11.45,
+    "L_p9_16": -0.0,
+    "E_p9_16": 3.44,
+    "L_p9_17": 3.89,
+    "E_p9_17": 7.81,
+    "L_p9_18": 8.26,
+    "E_p9_18": 13.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16",
+    "p9_17",
+    "p9_18"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "U.S. Senate",
+      "title": "a resolution, July 2026",
+      "icon": "building",
+      "at": 0.59,
+      "rows": [
+       {
+        "k": "Passed",
+        "v": "without a single objection",
+        "at": [
+         "o",
+         -0.5
+        ],
+        "tone": "green"
+       },
+       {
+        "k": "It says he should",
+        "v": "\"under no circumstances\" receive a pardon",
+        "at": [
+         "u",
+         -0.4
+        ]
+       }
+      ],
+      "w": 1360,
+      "out": 13.24
+     },
+     {
+      "k": "zwords",
+      "text": "\"He had his day in court.\"",
+      "by": "Senator Cynthia Lummis, a sponsor of the resolution",
+      "at": 13.69,
+      "s": 84,
+      "wt": 400,
+      "out": 16.57
+     },
+     {
+      "k": "zdate",
+      "top": "not eligible for release until around",
+      "text": "2044",
+      "at": 17.02,
+      "s": 200
+     }
+    ],
+    "seed": 76
+   },
+   "start": 106.955,
+   "dur": 20.98,
+   "cues": {
+    "s": 1.09,
+    "o": 3.58,
+    "u": 6.22,
+    "l": 14.59,
+    "y": 18.62,
+    "L_p9_19": -0.0,
+    "E_p9_19": 4.29,
+    "L_p9_20": 4.69,
+    "E_p9_20": 8.98,
+    "L_p9_20b": 9.43,
+    "E_p9_20b": 15.68,
+    "L_p9_21": 16.23,
+    "E_p9_21": 19.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_19",
+    "p9_20",
+    "p9_20b",
+    "p9_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     107.545
+    ],
+    [
+     "tick",
+     110.035
+    ],
+    [
+     "tick",
+     112.775
+    ],
+    [
+     "ui",
+     123.975
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 127.935,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.0,
+   "dur": 1.085,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_01.wav",
+   "text": "And the customers?"
+  },
+  {
+   "id": "p9_02",
+   "start": 10.585,
+   "dur": 5.16,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_02.wav",
+   "text": "John Ray's team spent two years tracking down what FTX and Alameda had owned."
+  },
+  {
+   "id": "p9_03",
+   "start": 16.145,
+   "dur": 4.055,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_03.wav",
+   "text": "In October 2024, the bankruptcy court approved the plan."
+  },
+  {
+   "id": "p9_04",
+   "start": 20.65,
+   "dur": 6.46,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_04.wav",
+   "text": "There would be \"between $14.7 billion and $16.5 billion\" to repay creditors."
+  },
+  {
+   "id": "p9_05",
+   "start": 27.51,
+   "dur": 5.52,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_05.wav",
+   "text": "98% of customers, those with $50,000 or less, would be paid first."
+  },
+  {
+   "id": "p9_06",
+   "start": 33.43,
+   "dur": 5.13,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_06.wav",
+   "text": "They would get back an estimated 118% of what their accounts had been worth."
+  },
+  {
+   "id": "p9_07",
+   "start": 39.01,
+   "dur": 4.43,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_07.wav",
+   "text": "Judge John Dorsey called it \"a model case\" for a complex bankruptcy."
+  },
+  {
+   "id": "p9_08",
+   "start": 43.89,
+   "dur": 3.23,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_08.wav",
+   "text": "But there was a catch, and some customers objected."
+  },
+  {
+   "id": "p9_09",
+   "start": 47.52,
+   "dur": 3.56,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_09.wav",
+   "text": "Accounts were valued at the prices of November 2022."
+  },
+  {
+   "id": "p9_10",
+   "start": 51.48,
+   "dur": 6.38,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_10.wav",
+   "text": "Their lawyer told the court that a bitcoin had risen \"to over $63,000\" from $16,000."
+  },
+  {
+   "id": "p9_11",
+   "start": 58.36,
+   "dur": 4.64,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_11.wav",
+   "text": "A customer who had held one bitcoin got dollars back. Not the bitcoin."
+  },
+  {
+   "id": "p9_12",
+   "start": 63.7,
+   "dur": 4.825,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_12.wav",
+   "text": "The plan took effect on the 3rd of January 2025, and the payments began."
+  },
+  {
+   "id": "p9_12b",
+   "start": 68.925,
+   "dur": 4.83,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_12b.wav",
+   "text": "The first round was about $1.2 billion, for the smallest accounts."
+  },
+  {
+   "id": "p9_13",
+   "start": 74.205,
+   "dur": 1.55,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_13.wav",
+   "text": "Bankman-Fried appealed."
+  },
+  {
+   "id": "p9_14",
+   "start": 76.205,
+   "dur": 6.43,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_14.wav",
+   "text": "On the 12th of June 2026, three judges of the Second Circuit rejected the appeal, unanimously."
+  },
+  {
+   "id": "p9_14b",
+   "start": 83.035,
+   "dur": 5.13,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_14b.wav",
+   "text": "The evidence against him, the court said, was, \"conservatively stated, robust\"."
+  },
+  {
+   "id": "p9_15",
+   "start": 88.565,
+   "dur": 4.43,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_15.wav",
+   "text": "One of them wrote that he had been \"using FTX as his own personal piggy bank\"."
+  },
+  {
+   "id": "p9_16",
+   "start": 93.445,
+   "dur": 3.44,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_16.wav",
+   "text": "That left one way out: a pardon from the president."
+  },
+  {
+   "id": "p9_17",
+   "start": 97.335,
+   "dur": 3.92,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_17.wav",
+   "text": "Asked whether he wanted one, Bankman-Fried said: \"Absolutely.\""
+  },
+  {
+   "id": "p9_18",
+   "start": 101.705,
+   "dur": 4.8,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_18.wav",
+   "text": "In January 2026, President Trump said he had no plans to pardon him."
+  },
+  {
+   "id": "p9_19",
+   "start": 106.955,
+   "dur": 4.29,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_19.wav",
+   "text": "And in July, the Senate passed a resolution, without a single objection."
+  },
+  {
+   "id": "p9_20",
+   "start": 111.645,
+   "dur": 4.29,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_20.wav",
+   "text": "He should, it said, \"under no circumstances\" receive a pardon."
+  },
+  {
+   "id": "p9_20b",
+   "start": 116.385,
+   "dur": 6.25,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_20b.wav",
+   "text": "One of its sponsors, Senator Cynthia Lummis, put it in six words: \"He had his day in court.\""
+  },
+  {
+   "id": "p9_21",
+   "start": 123.185,
+   "dur": 3.75,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p9_21.wav",
+   "text": "He is not eligible for release until around 2044."
+  }
+ ],
+ "t0": 822.749
+}
