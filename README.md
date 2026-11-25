@@ -2,6 +2,13 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Video 1 in the Quantum Light look: first 3 minutes (26 Nov 2026)
+
+Same 0:00 to 2:58, same narration and music, rebuilt as fields of glowing particles (look C from style round 4). 2560x1440, 30 fps, CRF 10, -14.4 LUFS. The master is 2.27 GB, over the 2 GB GitHub file limit, so it is stored in two parts: download both, then join them with `cat How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4.part1of2 How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4.part2of2 > How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4` (Mac/Linux) or `copy /b part1of2+part2of2 How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4` (Windows). The sha256 file checks the joined file.
+
+- [1440p master part 1](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video1/quantum-sample/How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4.part1of2) · [part 2](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video1/quantum-sample/How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.mp4.part2of2) · [sha256](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video1/quantum-sample/How_You_Can_Bend_Reality_First3Min_QuantumLight_MASTER_1440p.sha256)
+- [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/video1/quantum-sample/How_You_Can_Bend_Reality_First3Min_QuantumLight_1080p.mp4) (238 MB, plays directly)
+
 ## Video 1 in the new Cosmic Flat look: first 3 minutes (26 Nov 2026)
 
 0:00 to 2:58 of "How You Can Bend Reality (No, Seriously)" (cold open, title, chapter I The Space of Variants, chapter II card) redrawn in look A from style round 4, on the existing Declan Sage narration and music. 2560x1440, 30 fps, CRF 10, -14.4 LUFS.
