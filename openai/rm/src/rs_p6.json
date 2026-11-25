@@ -1,0 +1,428 @@
+{
+ "total": 64.769,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "Shiny Products",
+    "q": "Who decides when an AI is [[safe enough]] to ship?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "May 2024",
+      "at": 0.0,
+      "s": 150,
+      "out": 2.23
+     },
+     {
+      "k": "seats",
+      "at": 2.68,
+      "title": "superalignment team, led by",
+      "items": [
+       {
+        "name": "Ilya Sutskever",
+        "role": "co-founder, chief scientist",
+        "at": [
+         "is",
+         -0.2
+        ],
+        "gone": [
+         "sa",
+         1.0
+        ]
+       },
+       {
+        "name": "Jan Leike",
+        "role": "co-lead",
+        "at": [
+         "jl",
+         -0.2
+        ],
+        "gone": [
+         "sa",
+         1.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 59
+   },
+   "start": 9.0,
+   "dur": 10.27,
+   "cues": {
+    "y": 0.37,
+    "is": 3.08,
+    "jl": 4.55,
+    "l": 5.42,
+    "sa": 8.36,
+    "L_p6_01": 0.0,
+    "E_p6_01": 1.55,
+    "L_p6_02": 1.9,
+    "E_p6_02": 6.56,
+    "L_p6_03": 6.96,
+    "E_p6_03": 9.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "ui",
+     11.88
+    ],
+    [
+     "ui",
+     13.35
+    ],
+    [
+     "tick",
+     18.36
+    ],
+    [
+     "tick",
+     18.56
+    ]
+   ]
+  },
+  {
+   "name": "p6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Building smarter-than-human machines is an inherently dangerous endeavor.\"",
+      "by": "Jan Leike, May 2024",
+      "at": 0.25,
+      "s": 66,
+      "wt": 400,
+      "out": 8.525
+     },
+     {
+      "k": "zwords",
+      "text": "\"...safety culture and processes have taken a backseat to shiny products\"",
+      "by": "Jan Leike, May 2024",
+      "at": 8.975,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 60
+   },
+   "start": 19.27,
+   "dur": 12.85,
+   "cues": {
+    "d": 3.97,
+    "s": 10.975,
+    "L_p6_04": 0.0,
+    "E_p6_04": 5.435,
+    "L_p6_05": 5.885,
+    "E_p6_05": 12.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04",
+    "p6_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the team: [[disbanded]]",
+      "at": 0.32,
+      "s": 96,
+      "by": "OpenAI: its work is being spread across the company (Axios, paraphrased)",
+      "byAt": [
+       "s",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 61
+   },
+   "start": 32.12,
+   "dur": 5.17,
+   "cues": {
+    "d": 0.72,
+    "s": 3.34,
+    "L_p6_06": -0.0,
+    "E_p6_06": 4.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"we're not sure yet when we'll reach our safety bar for releases, and it's ok if that pushes out release timelines.\"",
+      "by": "Sam Altman and Greg Brockman, May 2024",
+      "at": 0.25,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 62
+   },
+   "start": 37.29,
+   "dur": 9.23,
+   "cues": {
+    "a": 1.17,
+    "sb": 4.38,
+    "L_p6_07": -0.0,
+    "E_p6_07": 2.43,
+    "L_p6_08": 2.83,
+    "E_p6_08": 8.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07",
+    "p6_08"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "September 2024",
+      "at": 0.0,
+      "s": 140,
+      "out": 3.07
+     },
+     {
+      "k": "zwords",
+      "text": "\"...made the difficult decision to leave OpenAI\"",
+      "by": "Mira Murati, chief technology officer, 25 September 2024",
+      "at": 3.52,
+      "s": 70,
+      "wt": 400,
+      "out": 8.29
+     },
+     {
+      "k": "zlist",
+      "title": "also leaving, the same day (AP)",
+      "at": 8.74,
+      "w": 900,
+      "items": [
+       {
+        "text": "Bob McGrew",
+        "at": [
+         "two",
+         0.1
+        ]
+       },
+       {
+        "text": "Barret Zoph",
+        "at": [
+         "two",
+         0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 63
+   },
+   "start": 46.52,
+   "dur": 11.59,
+   "cues": {
+    "s": 0.16,
+    "mm": 0.99,
+    "dd": 4.22,
+    "two": 9.14,
+    "L_p6_09": -0.0,
+    "E_p6_09": 2.5,
+    "L_p6_10": 2.9,
+    "E_p6_10": 6.88,
+    "L_p6_11": 7.28,
+    "E_p6_11": 11.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09",
+    "p6_10",
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     46.52
+    ],
+    [
+     "tick",
+     55.76
+    ],
+    [
+     "tick",
+     56.06
+    ]
+   ]
+  },
+  {
+   "name": "p6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "much, [[much bigger]]",
+      "at": 0.25,
+      "s": 110
+     }
+    ],
+    "seed": 64
+   },
+   "start": 58.11,
+   "dur": 4.709,
+   "cues": {
+    "b": 3.33,
+    "L_p6_13": -0.0,
+    "E_p6_13": 3.809
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_13"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 62.819,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 1.55,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_01.wav",
+   "text": "May 2024."
+  },
+  {
+   "id": "p6_02",
+   "start": 10.9,
+   "dur": 4.66,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_02.wav",
+   "text": "In the same week, Ilya Sutskever and Jan Leike both left OpenAI."
+  },
+  {
+   "id": "p6_03",
+   "start": 15.96,
+   "dur": 2.86,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_03.wav",
+   "text": "Together, they had led its superalignment team."
+  },
+  {
+   "id": "p6_04",
+   "start": 19.27,
+   "dur": 5.435,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_04.wav",
+   "text": "Leike wrote: \"Building smarter-than-human machines is an inherently dangerous endeavor.\""
+  },
+  {
+   "id": "p6_05",
+   "start": 25.155,
+   "dur": 6.515,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_05.wav",
+   "text": "And at OpenAI, he said, \"safety culture and processes have taken a backseat to shiny products\"."
+  },
+  {
+   "id": "p6_06",
+   "start": 32.12,
+   "dur": 4.72,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_06.wav",
+   "text": "Their team was disbanded. OpenAI said its work was being spread across the company."
+  },
+  {
+   "id": "p6_07",
+   "start": 37.29,
+   "dur": 2.43,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_07.wav",
+   "text": "Altman and Brockman answered together."
+  },
+  {
+   "id": "p6_08",
+   "start": 40.12,
+   "dur": 5.95,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_08.wav",
+   "text": "\"We're not sure yet when we'll reach our safety bar for releases, and it's ok if that pushes out release timelines.\""
+  },
+  {
+   "id": "p6_09",
+   "start": 46.52,
+   "dur": 2.5,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_09.wav",
+   "text": "In September, Mira Murati left too."
+  },
+  {
+   "id": "p6_10",
+   "start": 49.42,
+   "dur": 3.98,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_10.wav",
+   "text": "She said she had \"made the difficult decision to leave OpenAI\"."
+  },
+  {
+   "id": "p6_11",
+   "start": 53.8,
+   "dur": 3.86,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_11.wav",
+   "text": "The same day, Altman announced that two more senior leaders were leaving."
+  },
+  {
+   "id": "p6_13",
+   "start": 58.11,
+   "dur": 3.809,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p6_13.wav",
+   "text": "And the company they had left was about to get much, much bigger."
+  }
+ ],
+ "t0": 607.652
+}

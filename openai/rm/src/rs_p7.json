@@ -1,0 +1,951 @@
+{
+ "total": 119.018,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 7,
+    "title": "Stargate",
+    "q": "How much [[money]] does it take to build [[AGI]]?",
+    "photo": "whitehouse",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "The White House \u00b7 DJTechYT \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "The White House",
+      "text": "January 2025",
+      "at": 0.27,
+      "s": 150,
+      "out": 3.31
+     },
+     {
+      "k": "seats",
+      "at": 3.76,
+      "items": [
+       {
+        "name": "Donald Trump",
+        "role": "President",
+        "at": [
+         "tr",
+         -0.2
+        ],
+        "tone": "gov"
+       },
+       {
+        "name": "Sam Altman",
+        "role": "OpenAI",
+        "at": [
+         "sa",
+         -0.2
+        ],
+        "tone": "green"
+       },
+       {
+        "name": "Masayoshi Son",
+        "role": "SoftBank",
+        "at": [
+         "ms",
+         -0.2
+        ]
+       },
+       {
+        "name": "Larry Ellison",
+        "role": "Oracle",
+        "at": [
+         "le",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 65,
+    "bg": {
+     "src": "whitehouse",
+     "cap": "The White House \u00b7 DJTechYT \u00b7 CC BY-SA 4.0",
+     "b": 0.36,
+     "zoom": [
+      1.06,
+      1.0
+     ]
+    }
+   },
+   "start": 9.0,
+   "dur": 10.12,
+   "cues": {
+    "y": 0.67,
+    "wh": 2.29,
+    "tr": 4.16,
+    "sa": 4.91,
+    "ms": 6.61,
+    "le": 8.57,
+    "L_p7_01": 0.0,
+    "E_p7_01": 3.31,
+    "L_p7_02": 3.71,
+    "E_p7_02": 9.67
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.27
+    ],
+    [
+     "ui",
+     12.96
+    ],
+    [
+     "ui",
+     13.71
+    ],
+    [
+     "ui",
+     15.41
+    ],
+    [
+     "ui",
+     17.37
+    ]
+   ]
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "oa_stargate_p",
+      "at": 0.0,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         993,
+         79,
+         181,
+         40
+        ],
+        "at": [
+         "b",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "openai.com, 21 January 2025",
+      "out": 7.12
+     },
+     {
+      "k": "znum",
+      "to": 100,
+      "pre": "$",
+      "unit": "B",
+      "at": 7.57,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "to be deployed immediately",
+      "subAt": [
+       "h",
+       0.5
+      ]
+     }
+    ],
+    "seed": 66
+   },
+   "start": 19.12,
+   "dur": 10.9,
+   "cues": {
+    "s": 0.11,
+    "b": 3.2,
+    "h": 8.07,
+    "L_p7_03": 0.0,
+    "E_p7_03": 6.61,
+    "L_p7_04": 7.01,
+    "E_p7_04": 10.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     19.12
+    ],
+    [
+     "mark",
+     22.12
+    ],
+    [
+     "roll",
+     26.69,
+     27.69
+    ],
+    [
+     "land",
+     27.69
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.61,
+      "nodes": [
+       {
+        "id": "s",
+        "label": "Stargate",
+        "x": 960,
+        "y": 540,
+        "at": [
+         "sb",
+         -0.5
+        ],
+        "icon": "chip",
+        "tone": "green",
+        "big": true,
+        "sub": "chairman: Masayoshi Son"
+       },
+       {
+        "id": "sb",
+        "label": "SoftBank",
+        "x": 500,
+        "y": 290,
+        "at": [
+         "sb",
+         -0.1
+        ],
+        "icon": "coin"
+       },
+       {
+        "id": "oa",
+        "label": "OpenAI",
+        "x": 1420,
+        "y": 290,
+        "at": [
+         "oa",
+         -0.1
+        ],
+        "icon": "chat"
+       },
+       {
+        "id": "or",
+        "label": "Oracle",
+        "x": 500,
+        "y": 800,
+        "at": [
+         "or",
+         -0.1
+        ],
+        "icon": "cloud"
+       },
+       {
+        "id": "mg",
+        "label": "MGX",
+        "x": 1420,
+        "y": 800,
+        "at": [
+         "mg",
+         -0.1
+        ],
+        "icon": "coin"
+       }
+      ],
+      "edges": [
+       {
+        "a": "sb",
+        "b": "s",
+        "at": [
+         "sb",
+         0.3
+        ]
+       },
+       {
+        "a": "oa",
+        "b": "s",
+        "at": [
+         "oa",
+         0.3
+        ]
+       },
+       {
+        "a": "or",
+        "b": "s",
+        "at": [
+         "or",
+         0.3
+        ]
+       },
+       {
+        "a": "mg",
+        "b": "s",
+        "at": [
+         "mg",
+         0.3
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "first site: [[Texas]]",
+      "at": 9.51,
+      "s": 60,
+      "dy": 400
+     }
+    ],
+    "seed": 67
+   },
+   "start": 30.02,
+   "dur": 11.07,
+   "cues": {
+    "sb": 1.11,
+    "oa": 2.04,
+    "or": 3.07,
+    "mg": 3.9,
+    "ch": 6.58,
+    "tx": 9.71,
+    "L_p7_05": -0.0,
+    "E_p7_05": 7.4,
+    "L_p7_06": 7.8,
+    "E_p7_06": 10.62
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.63
+    ],
+    [
+     "ui",
+     31.03
+    ],
+    [
+     "ui",
+     31.96
+    ],
+    [
+     "ui",
+     32.99
+    ],
+    [
+     "ui",
+     33.82
+    ],
+    [
+     "tick",
+     31.43
+    ],
+    [
+     "tick",
+     32.36
+    ],
+    [
+     "tick",
+     33.39
+    ],
+    [
+     "tick",
+     34.22
+    ]
+   ]
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"What we want to do is we want to keep it in this country.\"",
+      "by": "President Trump, 21 January 2025 (CBS News)",
+      "at": 0.25,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 68
+   },
+   "start": 41.09,
+   "dur": 4.815,
+   "cues": {
+    "k": 2.73,
+    "L_p7_07": -0.0,
+    "E_p7_07": 4.365
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 300,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 4.0,
+      "s": 300,
+      "sub": "valuation, March 2025 ($40B raised)",
+      "subAt": [
+       "v",
+       0.4
+      ],
+      "out": 6.1
+     },
+     {
+      "k": "znum",
+      "to": 500,
+      "unit": "M",
+      "at": 6.55,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "people using ChatGPT every week (OpenAI)",
+      "subAt": [
+       "u",
+       0.5
+      ]
+     }
+    ],
+    "seed": 69
+   },
+   "start": 45.905,
+   "dur": 11.46,
+   "cues": {
+    "f": 2.11,
+    "v": 4.81,
+    "u": 7.05,
+    "L_p7_08": -0.0,
+    "E_p7_08": 6.22,
+    "L_p7_09": 6.62,
+    "E_p7_09": 11.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08",
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "roll",
+     46.155,
+     50.155
+    ],
+    [
+     "land",
+     50.155
+    ],
+    [
+     "roll",
+     52.455,
+     53.455
+    ],
+    [
+     "land",
+     53.455
+    ]
+   ]
+  },
+  {
+   "name": "p7f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "spark",
+      "at": 0.25,
+      "title": "valuation",
+      "w": 1100,
+      "pts": [
+       {
+        "x": "Mar 2025",
+        "v": 300,
+        "s": "$300B",
+        "at": [
+         "e",
+         -0.2
+        ]
+       },
+       {
+        "x": "Oct 2025",
+        "v": 500,
+        "s": "$500B",
+        "at": [
+         "v",
+         -0.1
+        ]
+       }
+      ],
+      "note": "October 2025: about $6.6B of employee shares sold (Bloomberg)"
+     },
+     {
+      "k": "zwords",
+      "text": "the world's [[largest startup]]",
+      "at": 10.515,
+      "s": 56,
+      "dy": 380
+     }
+    ],
+    "seed": 70
+   },
+   "start": 57.365,
+   "dur": 14.555,
+   "cues": {
+    "e": 2.16,
+    "v": 7.27,
+    "l": 10.815,
+    "L_p7_10": -0.0,
+    "E_p7_10": 8.835,
+    "L_p7_11": 9.235,
+    "E_p7_11": 14.105
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10",
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     59.325
+    ],
+    [
+     "tick",
+     64.535
+    ]
+   ]
+  },
+  {
+   "name": "p7g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "oa_recap",
+      "at": 0.9,
+      "w": 1350,
+      "hl": [],
+      "cap": "openai.com, 28 October 2025",
+      "out": 6.49
+     },
+     {
+      "k": "zwords",
+      "text": "\"OpenAI has completed its recapitalization\"",
+      "at": 4.23,
+      "s": 60,
+      "dy": 250,
+      "out": 6.49
+     },
+     {
+      "k": "graph",
+      "at": 6.94,
+      "nodes": [
+       {
+        "id": "f",
+        "label": "OpenAI Foundation",
+        "x": 960,
+        "y": 290,
+        "at": [
+         "pbc",
+         -0.4
+        ],
+        "icon": "shield",
+        "tone": "green",
+        "big": true,
+        "sub": "the non-profit"
+       },
+       {
+        "id": "g",
+        "label": "OpenAI Group PBC",
+        "x": 960,
+        "y": 760,
+        "at": [
+         "pbc",
+         -0.1
+        ],
+        "icon": "building",
+        "sub": "public benefit corporation"
+       }
+      ],
+      "edges": [
+       {
+        "a": "f",
+        "b": "g",
+        "at": [
+         "pbc",
+         0.5
+        ],
+        "label": "controls",
+        "tone": "green"
+       }
+      ]
+     }
+    ],
+    "seed": 71
+   },
+   "start": 71.92,
+   "dur": 11.78,
+   "cues": {
+    "s": 1.2,
+    "r": 4.73,
+    "pbc": 7.34,
+    "L_p7_12": -0.0,
+    "E_p7_12": 2.52,
+    "L_p7_13": 2.92,
+    "E_p7_13": 6.0,
+    "L_p7_14": 6.4,
+    "E_p7_14": 11.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12",
+    "p7_13",
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     72.52
+    ],
+    [
+     "ui",
+     78.86
+    ],
+    [
+     "ui",
+     79.16
+    ],
+    [
+     "tick",
+     79.76
+    ]
+   ]
+  },
+  {
+   "name": "p7h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Recapitalization",
+      "title": "28 October 2025",
+      "icon": "scale",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "OpenAI Foundation",
+        "v": "controls it; stake about $130B",
+        "at": [
+         "st",
+         -0.3
+        ]
+       },
+       {
+        "k": "Microsoft",
+        "v": "27%, about $135B",
+        "at": [
+         "ms",
+         0.2
+        ]
+       },
+       {
+        "k": "AGI",
+        "v": "verified by an independent panel",
+        "at": [
+         "pn",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 72
+   },
+   "start": 83.7,
+   "dur": 21.06,
+   "cues": {
+    "fd": 2.44,
+    "st": 5.96,
+    "ms": 8.63,
+    "agi": 16.42,
+    "pn": 18.145,
+    "L_p7_15": -0.0,
+    "E_p7_15": 8.2,
+    "L_p7_16": 8.6,
+    "E_p7_16": 14.11,
+    "L_p7_17": 14.51,
+    "E_p7_17": 20.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15",
+    "p7_16",
+    "p7_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     83.95
+    ],
+    [
+     "tick",
+     89.36
+    ],
+    [
+     "tick",
+     92.53
+    ],
+    [
+     "tick",
+     101.445
+    ]
+   ]
+  },
+  {
+   "name": "p7i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.0,
+      "w": 1300,
+      "items": [
+       {
+        "text": "Delaware's attorney general: \"a statement of no objection\"",
+        "at": [
+         "de",
+         0.2
+        ]
+       },
+       {
+        "text": "California's: would \"not be in court opposing\" it",
+        "at": [
+         "ca",
+         0.2
+        ]
+       }
+      ],
+      "out": 8.775
+     },
+     {
+      "k": "zwords",
+      "text": "one co-chair was\n[[still in court]]",
+      "at": 9.225,
+      "s": 92
+     }
+    ],
+    "seed": 73
+   },
+   "start": 104.76,
+   "dur": 12.308,
+   "cues": {
+    "de": 0.34,
+    "ca": 4.27,
+    "c": 9.525,
+    "L_p7_18": -0.0,
+    "E_p7_18": 7.815,
+    "L_p7_19": 8.265,
+    "E_p7_19": 11.858
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_18",
+    "p7_19"
+   ],
+   "snd": [
+    [
+     "tick",
+     105.3
+    ],
+    [
+     "tick",
+     109.23
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 117.068,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.0,
+   "dur": 3.31,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_01.wav",
+   "text": "January 2025. The White House."
+  },
+  {
+   "id": "p7_02",
+   "start": 12.71,
+   "dur": 5.96,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_02.wav",
+   "text": "President Trump stood with Sam Altman, SoftBank's Masayoshi Son and Oracle's Larry Ellison."
+  },
+  {
+   "id": "p7_03",
+   "start": 19.12,
+   "dur": 6.61,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_03.wav",
+   "text": "\"The Stargate Project is a new company which intends to invest $500 billion over the next four years.\""
+  },
+  {
+   "id": "p7_04",
+   "start": 26.13,
+   "dur": 3.44,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_04.wav",
+   "text": "\"We will begin deploying $100 billion immediately.\""
+  },
+  {
+   "id": "p7_05",
+   "start": 30.02,
+   "dur": 7.4,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_05.wav",
+   "text": "Its first funders were SoftBank, OpenAI, Oracle and MGX. Masayoshi Son would be its chairman."
+  },
+  {
+   "id": "p7_06",
+   "start": 37.82,
+   "dur": 2.82,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_06.wav",
+   "text": "The building had already started, in Texas."
+  },
+  {
+   "id": "p7_07",
+   "start": 41.09,
+   "dur": 4.365,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Trump said: \"What we want to do is we want to keep it in this country.\""
+  },
+  {
+   "id": "p7_08",
+   "start": 45.905,
+   "dur": 6.22,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_08.wav",
+   "text": "Ten weeks later, OpenAI raised $40 billion, at a valuation of $300 billion."
+  },
+  {
+   "id": "p7_09",
+   "start": 52.525,
+   "dur": 4.39,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_09.wav",
+   "text": "It said 500 million people were using ChatGPT every week."
+  },
+  {
+   "id": "p7_10",
+   "start": 57.365,
+   "dur": 8.835,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_10.wav",
+   "text": "In October, current and former employees sold about $6.6 billion of their shares, at a valuation of $500 billion."
+  },
+  {
+   "id": "p7_11",
+   "start": 66.6,
+   "dur": 4.87,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_11.wav",
+   "text": "That made OpenAI the world's largest startup, ahead of Elon Musk's SpaceX."
+  },
+  {
+   "id": "p7_12",
+   "start": 71.92,
+   "dur": 2.52,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_12.wav",
+   "text": "Four weeks later, the structure changed again."
+  },
+  {
+   "id": "p7_13",
+   "start": 74.84,
+   "dur": 3.08,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_13.wav",
+   "text": "\"OpenAI has completed its recapitalization.\""
+  },
+  {
+   "id": "p7_14",
+   "start": 78.32,
+   "dur": 4.93,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_14.wav",
+   "text": "The business became a public benefit corporation: OpenAI Group PBC."
+  },
+  {
+   "id": "p7_15",
+   "start": 83.7,
+   "dur": 8.2,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_15.wav",
+   "text": "The non-profit, now called the OpenAI Foundation, still controls it, and its stake was valued at about $130 billion."
+  },
+  {
+   "id": "p7_16",
+   "start": 92.3,
+   "dur": 5.51,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_16.wav",
+   "text": "Microsoft got a stake of 27%, worth around $135 billion."
+  },
+  {
+   "id": "p7_17",
+   "start": 98.21,
+   "dur": 6.1,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_17.wav",
+   "text": "And if OpenAI ever says it has reached AGI, an independent panel of experts will have to verify it."
+  },
+  {
+   "id": "p7_18",
+   "start": 104.76,
+   "dur": 7.815,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_18.wav",
+   "text": "Delaware's attorney general issued \"a statement of no objection\". California's said it would \"not be in court opposing\" the plan."
+  },
+  {
+   "id": "p7_19",
+   "start": 113.025,
+   "dur": 3.593,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p7_19.wav",
+   "text": "But one of its first two co-chairs was still fighting it in court."
+  }
+ ],
+ "t0": 672.421
+}

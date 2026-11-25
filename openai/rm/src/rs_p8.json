@@ -1,0 +1,575 @@
+{
+ "total": 89.282,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 8,
+    "title": "The Trial",
+    "q": "Who does a [[non-profit]] really [[belong]] to?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p8a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Elon Musk sues",
+      "text": "2024",
+      "at": 0.29,
+      "s": 170,
+      "out": 3.455
+     },
+     {
+      "k": "znum",
+      "to": 38,
+      "pre": "$",
+      "unit": "M",
+      "at": 3.905,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "what he gave OpenAI, over several years (NPR)",
+      "subAt": [
+       "g",
+       0.5
+      ]
+     }
+    ],
+    "seed": 74
+   },
+   "start": 9.0,
+   "dur": 8.115,
+   "cues": {
+    "s": 0.89,
+    "g": 4.405,
+    "L_p8_01": 0.0,
+    "E_p8_01": 2.815,
+    "L_p8_02": 3.215,
+    "E_p8_02": 7.665
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01",
+    "p8_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.29
+    ],
+    [
+     "roll",
+     12.905,
+     13.905
+    ],
+    [
+     "land",
+     13.905
+    ]
+   ]
+  },
+  {
+   "name": "p8b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Lawsuit",
+      "title": "Musk v. Altman: what he asked for",
+      "icon": "scale",
+      "at": 0.55,
+      "rows": [
+       {
+        "k": "Damages",
+        "v": "up to $150B, paid into the non-profit",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "k": "Altman and Brockman",
+        "v": "removed",
+        "at": [
+         "r",
+         -0.3
+        ]
+       },
+       {
+        "k": "The for-profit company",
+        "v": "dismantled",
+        "at": [
+         "x",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 75
+   },
+   "start": 17.115,
+   "dur": 14.32,
+   "cues": {
+    "d": 1.05,
+    "b": 2.42,
+    "r": 8.55,
+    "x": 12.84,
+    "L_p8_03": 0.0,
+    "E_p8_03": 6.64,
+    "L_p8_04": 6.99,
+    "E_p8_04": 10.15,
+    "L_p8_05": 10.5,
+    "E_p8_05": 13.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03",
+    "p8_04",
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     17.665
+    ],
+    [
+     "tick",
+     19.235
+    ],
+    [
+     "tick",
+     25.365
+    ],
+    [
+     "tick",
+     29.655
+    ]
+   ]
+  },
+  {
+   "name": "p8c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Trial",
+      "title": "U.S. District Court, Northern District of California",
+      "icon": "scale",
+      "at": 0.29,
+      "rows": [
+       {
+        "k": "Judge",
+        "v": "Yvonne Gonzalez Rogers",
+        "at": [
+         "j",
+         0.2
+        ]
+       },
+       {
+        "k": "Year",
+        "v": "2026",
+        "at": [
+         "t",
+         0.2
+        ],
+        "mono": true
+       }
+      ],
+      "out": 8.14
+     },
+     {
+      "k": "zwords",
+      "text": "\"...it's not OK to steal a charity.\"",
+      "by": "Elon Musk, at the trial (AP)",
+      "at": 8.59,
+      "s": 76,
+      "wt": 400
+     }
+    ],
+    "seed": 76
+   },
+   "start": 31.435,
+   "dur": 12.57,
+   "cues": {
+    "t": 0.69,
+    "j": 5.17,
+    "ms": 8.79,
+    "L_p8_06": 0.0,
+    "E_p8_06": 7.33,
+    "L_p8_07": 7.78,
+    "E_p8_07": 12.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06",
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.725
+    ],
+    [
+     "tick",
+     36.805
+    ],
+    [
+     "tick",
+     32.325
+    ]
+   ]
+  },
+  {
+   "name": "p8d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "a nine-member\n[[advisory jury]]",
+      "at": 0.25,
+      "s": 96,
+      "out": 3.54
+     },
+     {
+      "k": "zdate",
+      "top": "deliberations begin",
+      "text": "8:30 a.m.",
+      "at": 3.99,
+      "s": 170,
+      "out": 5.87
+     },
+     {
+      "k": "znum",
+      "text": "< 2 hours",
+      "at": 6.32,
+      "s": 260,
+      "sub": "to reach a verdict, after a three-week trial",
+      "subAt": [
+       "t",
+       0.6
+      ]
+     }
+    ],
+    "seed": 77
+   },
+   "start": 44.005,
+   "dur": 8.63,
+   "cues": {
+    "n": 1.36,
+    "h": 4.29,
+    "t": 6.52,
+    "L_p8_08": 0.0,
+    "E_p8_08": 5.84,
+    "L_p8_09": 6.34,
+    "E_p8_09": 8.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08",
+    "p8_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.995
+    ],
+    [
+     "ui",
+     50.325
+    ]
+   ]
+  },
+  {
+   "name": "p8e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...beyond the statute of limitations when he launched his case...\"",
+      "by": "NPR, on the advisory jury's finding",
+      "at": 0.25,
+      "s": 66,
+      "wt": 400,
+      "out": 10.24
+     },
+     {
+      "k": "zshot",
+      "src": "abc7_verdict",
+      "at": 10.69,
+      "w": 1500,
+      "hl": [],
+      "cap": "AP via ABC7, 18 May 2026"
+     }
+    ],
+    "seed": 78
+   },
+   "start": 52.635,
+   "dur": 13.25,
+   "cues": {
+    "s": 2.57,
+    "w": 7.49,
+    "d": 11.39,
+    "L_p8_10": -0.0,
+    "E_p8_10": 5.4,
+    "L_p8_11": 5.8,
+    "E_p8_11": 8.3,
+    "L_p8_12": 8.7,
+    "E_p8_12": 12.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_10",
+    "p8_11",
+    "p8_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     63.025
+    ]
+   ]
+  },
+  {
+   "name": "p8f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.58,
+      "w": 1350,
+      "items": [
+       {
+        "text": "Musk: \"a calendar technicality\"",
+        "at": [
+         "ct",
+         -0.2
+        ]
+       },
+       {
+        "text": "his lawyer, Marc Toberoff: \"I can sum it up in one word: appeal.\"",
+        "at": [
+         "ap",
+         -0.9
+        ]
+       },
+       {
+        "text": "OpenAI's lawyer, William Savitt: \"We're pleased that the jury reached the right result and reached it quickly.\"",
+        "at": [
+         "pl",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 79
+   },
+   "start": 65.885,
+   "dur": 15.05,
+   "cues": {
+    "ct": 1.08,
+    "ap": 7.38,
+    "pl": 11.04,
+    "L_p8_13": 0.0,
+    "E_p8_13": 2.61,
+    "L_p8_14": 3.01,
+    "E_p8_14": 8.08,
+    "L_p8_15": 8.48,
+    "E_p8_15": 14.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_13",
+    "p8_14",
+    "p8_15"
+   ],
+   "snd": [
+    [
+     "tick",
+     66.765
+    ],
+    [
+     "tick",
+     72.365
+    ],
+    [
+     "tick",
+     76.525
+    ]
+   ]
+  },
+  {
+   "name": "p8g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "decided: [[too late]]\nnot decided: who was right",
+      "at": 0.25,
+      "s": 86
+     }
+    ],
+    "seed": 80
+   },
+   "start": 80.935,
+   "dur": 6.397,
+   "cues": {
+    "r": 2.03,
+    "l": 4.8,
+    "L_p8_16": -0.0,
+    "E_p8_16": 5.497
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_16"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 87.332,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 9.0,
+   "dur": 2.815,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_01.wav",
+   "text": "Elon Musk had sued in 2024."
+  },
+  {
+   "id": "p8_02",
+   "start": 12.215,
+   "dur": 4.45,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_02.wav",
+   "text": "He had given OpenAI $38 million over several years."
+  },
+  {
+   "id": "p8_03",
+   "start": 17.115,
+   "dur": 6.64,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_03.wav",
+   "text": "Now he wanted damages, with up to $150 billion paid into OpenAI's non-profit."
+  },
+  {
+   "id": "p8_04",
+   "start": 24.105,
+   "dur": 3.16,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_04.wav",
+   "text": "He wanted Altman and Brockman removed from their posts."
+  },
+  {
+   "id": "p8_05",
+   "start": 27.615,
+   "dur": 3.37,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_05.wav",
+   "text": "And he wanted the for-profit company dismantled."
+  },
+  {
+   "id": "p8_06",
+   "start": 31.435,
+   "dur": 7.33,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_06.wav",
+   "text": "The case went to trial in 2026, in a federal court in Northern California, before Judge Yvonne Gonzalez Rogers."
+  },
+  {
+   "id": "p8_07",
+   "start": 39.215,
+   "dur": 4.34,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_07.wav",
+   "text": "At the trial, Musk said: \"it's not OK to steal a charity.\""
+  },
+  {
+   "id": "p8_08",
+   "start": 44.005,
+   "dur": 5.84,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_08.wav",
+   "text": "After three weeks, a nine-member advisory jury began deliberating, at half past eight in the morning."
+  },
+  {
+   "id": "p8_09",
+   "start": 50.345,
+   "dur": 1.84,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_09.wav",
+   "text": "It took less than two hours."
+  },
+  {
+   "id": "p8_10",
+   "start": 52.635,
+   "dur": 5.4,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_10.wav",
+   "text": "The jury found that Musk had been \"beyond the statute of limitations when he launched his case\"."
+  },
+  {
+   "id": "p8_11",
+   "start": 58.435,
+   "dur": 2.5,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_11.wav",
+   "text": "In other words: he had waited too long."
+  },
+  {
+   "id": "p8_12",
+   "start": 61.335,
+   "dur": 4.1,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_12.wav",
+   "text": "The judge accepted the verdict as the court's own, and dismissed his claims."
+  },
+  {
+   "id": "p8_13",
+   "start": 65.885,
+   "dur": 2.61,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_13.wav",
+   "text": "Musk called it \"a calendar technicality\"."
+  },
+  {
+   "id": "p8_14",
+   "start": 68.895,
+   "dur": 5.07,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_14.wav",
+   "text": "His lawyer, Marc Toberoff, said: \"I can sum it up in one word: appeal.\""
+  },
+  {
+   "id": "p8_15",
+   "start": 74.365,
+   "dur": 6.12,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_15.wav",
+   "text": "OpenAI's lawyer, William Savitt: \"We're pleased that the jury reached the right result and reached it quickly.\""
+  },
+  {
+   "id": "p8_16",
+   "start": 80.935,
+   "dur": 5.497,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p8_16.wav",
+   "text": "The jury never decided whether Musk was right about the non-profit. Only that he was too late."
+  }
+ ],
+ "t0": 791.439
+}

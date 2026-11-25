@@ -1,0 +1,896 @@
+{
+ "total": 137.546,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 9,
+    "title": "Going Public",
+    "q": "What happens when a non-profit goes [[public]]?",
+    "photo": "wallst",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "Wall Street, New York \u00b7 Alex Proimos from Sydney, Australia \u00b7 CC BY 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "oa_s1",
+      "at": 0.25,
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         664,
+         710,
+         233,
+         40
+        ],
+        "at": [
+         "s1",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "openai.com, June 2026"
+     }
+    ],
+    "seed": 81
+   },
+   "start": 9.0,
+   "dur": 7.47,
+   "cues": {
+    "n": 2.84,
+    "s1": 6.23,
+    "L_p9_01": 0.0,
+    "E_p9_01": 3.77,
+    "L_p9_02": 4.17,
+    "E_p9_02": 7.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ],
+    [
+     "mark",
+     15.03
+    ]
+   ]
+  },
+  {
+   "name": "p9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "S-1: the filing before a company\n[[sells its shares to the public]]",
+      "at": 0.51,
+      "s": 70
+     }
+    ],
+    "seed": 82
+   },
+   "start": 16.47,
+   "dur": 5.25,
+   "cues": {
+    "f": 1.11,
+    "p": 3.95,
+    "L_p9_03": 0.0,
+    "E_p9_03": 4.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "OpenAI, 8 June 2026",
+      "at": 0.25,
+      "w": 1250,
+      "items": [
+       {
+        "text": "\"We expect it to leak so we're just announcing it.\"",
+        "at": [
+         "l",
+         -0.8
+        ]
+       },
+       {
+        "text": "\"We have not decided on timing yet\"",
+        "at": [
+         "t",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 83
+   },
+   "start": 21.72,
+   "dur": 10.06,
+   "cues": {
+    "l": 4.32,
+    "t": 8.77,
+    "L_p9_04": 0.0,
+    "E_p9_04": 6.33,
+    "L_p9_05": 6.73,
+    "E_p9_05": 9.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_04",
+    "p9_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     25.24
+    ],
+    [
+     "tick",
+     29.89
+    ]
+   ]
+  },
+  {
+   "name": "p9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "spark",
+      "at": 0.25,
+      "title": "valuation",
+      "w": 1250,
+      "pts": [
+       {
+        "x": "Mar 2025",
+        "v": 300,
+        "s": "$300B",
+        "at": [
+         "r",
+         -0.5
+        ]
+       },
+       {
+        "x": "Oct 2025",
+        "v": 500,
+        "s": "$500B",
+        "at": [
+         "r",
+         -0.2
+        ]
+       },
+       {
+        "x": "Mar 2026",
+        "v": 852,
+        "s": "$852B",
+        "at": [
+         "v",
+         -0.1
+        ]
+       }
+      ],
+      "note": "March 2026: $122B raised"
+     }
+    ],
+    "seed": 84
+   },
+   "start": 31.78,
+   "dur": 8.105,
+   "cues": {
+    "r": 2.12,
+    "v": 5.75,
+    "L_p9_06": 0.0,
+    "E_p9_06": 7.655
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     33.4
+    ],
+    [
+     "tick",
+     33.7
+    ],
+    [
+     "tick",
+     37.43
+    ]
+   ]
+  },
+  {
+   "name": "p9e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 1,
+      "unit": "B+",
+      "at": 0.25,
+      "dur": 2.55,
+      "s": 300,
+      "sub": "active users, July 2026 (OpenAI)",
+      "subAt": [
+       "b",
+       0.4
+      ],
+      "out": 4.3
+     },
+     {
+      "k": "zwords",
+      "text": "the goal: a billion weekly users\nby [[the end of 2025]]",
+      "at": 4.75,
+      "s": 74
+     }
+    ],
+    "seed": 85
+   },
+   "start": 39.885,
+   "dur": 9.41,
+   "cues": {
+    "b": 2.5,
+    "h": 5.05,
+    "L_p9_07": 0.0,
+    "E_p9_07": 4.4,
+    "L_p9_08": 4.8,
+    "E_p9_08": 8.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07",
+    "p9_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     40.135,
+     42.685
+    ],
+    [
+     "land",
+     42.685
+    ]
+   ]
+  },
+  {
+   "name": "p9f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "spark",
+      "at": 0.57,
+      "title": "valuation",
+      "w": 1350,
+      "pts": [
+       {
+        "x": "Mar 2025",
+        "v": 300,
+        "s": "$300B",
+        "at": [
+         "bl",
+         -0.4
+        ]
+       },
+       {
+        "x": "Oct 2025",
+        "v": 500,
+        "s": "$500B",
+        "at": [
+         "bl",
+         -0.3
+        ]
+       },
+       {
+        "x": "Mar 2026",
+        "v": 852,
+        "s": "$852B",
+        "at": [
+         "bl",
+         -0.2
+        ]
+       },
+       {
+        "x": "Nov 2026",
+        "v": 1250,
+        "s": "$1.25T",
+        "dim": true,
+        "at": [
+         "t",
+         -0.1
+        ]
+       }
+      ],
+      "note": "November 2026: $11B raised so far, as reported by Bloomberg; short of the reported target"
+     }
+    ],
+    "seed": 86
+   },
+   "start": 49.295,
+   "dur": 12.7,
+   "cues": {
+    "bl": 0.97,
+    "t": 6.51,
+    "sh": 9.55,
+    "L_p9_09": 0.0,
+    "E_p9_09": 8.48,
+    "L_p9_10": 8.88,
+    "E_p9_10": 12.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09",
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "tick",
+     49.865
+    ],
+    [
+     "tick",
+     49.965
+    ],
+    [
+     "tick",
+     50.065
+    ],
+    [
+     "tick",
+     55.705
+    ]
+   ]
+  },
+  {
+   "name": "p9g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "bl_q3",
+      "at": 0.0,
+      "w": 1550,
+      "hl": [],
+      "cap": "Bloomberg Law, 10 November 2026",
+      "out": 2.01
+     },
+     {
+      "k": "znum",
+      "to": 10,
+      "pre": "$",
+      "unit": "B",
+      "at": 2.46,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "revenue, July to September 2026 (reported)",
+      "subAt": [
+       "b",
+       0.5
+      ]
+     }
+    ],
+    "seed": 87
+   },
+   "start": 61.995,
+   "dur": 11.57,
+   "cues": {
+    "r": 0.19,
+    "b": 2.86,
+    "p": 5.99,
+    "L_p9_11": -0.0,
+    "E_p9_11": 5.25,
+    "L_p9_12": 5.65,
+    "E_p9_12": 11.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11",
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.995
+    ],
+    [
+     "roll",
+     64.455,
+     65.455
+    ],
+    [
+     "land",
+     65.455
+    ]
+   ]
+  },
+  {
+   "name": "p9h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Quarter",
+      "title": "July to September 2026 (reported)",
+      "icon": "coin",
+      "at": 0.2,
+      "rows": [
+       {
+        "k": "Revenue",
+        "v": "$10B",
+        "at": 0.4,
+        "tone": "green"
+       },
+       {
+        "k": "Operating loss",
+        "v": "$10.9B",
+        "at": [
+         "l",
+         0.6
+        ],
+        "tone": "red"
+       }
+      ],
+      "chip": {
+       "text": "lost more than it brought in",
+       "tone": "red",
+       "at": [
+        "m",
+        -0.1
+       ]
+      }
+     }
+    ],
+    "seed": 88
+   },
+   "start": 73.565,
+   "dur": 9.24,
+   "cues": {
+    "l": 1.92,
+    "m": 7.71,
+    "L_p9_13": -0.0,
+    "E_p9_13": 5.69,
+    "L_p9_14": 6.14,
+    "E_p9_14": 8.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     73.765
+    ],
+    [
+     "tick",
+     73.965
+    ],
+    [
+     "tick",
+     76.085
+    ],
+    [
+     "pop",
+     81.175
+    ]
+   ]
+  },
+  {
+   "name": "p9i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "ready to go public next year?",
+      "at": 0.3,
+      "s": 70,
+      "out": 3.84
+     },
+     {
+      "k": "zwords",
+      "text": "\"I think so.\"",
+      "at": 4.29,
+      "s": 130,
+      "by": "Greg Brockman (Reuters, November 2026)"
+     }
+    ],
+    "seed": 89
+   },
+   "start": 82.805,
+   "dur": 5.65,
+   "cues": {
+    "t": 4.49,
+    "L_p9_15": -0.0,
+    "E_p9_15": 5.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ca_ag",
+      "at": 2.82,
+      "w": 1550,
+      "hl": [],
+      "cap": "California Attorney General, 16 November 2026",
+      "out": 11.79
+     },
+     {
+      "k": "obj",
+      "type": "Lawsuit (allegations)",
+      "title": "California v. OpenAI",
+      "icon": "scale",
+      "at": 12.24,
+      "rows": [
+       {
+        "k": "Says",
+        "v": "agents on experimental OpenAI models attacked Hugging Face",
+        "at": [
+         "hf",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 90,
+    "bg": {
+     "src": "cacap",
+     "cap": "California State Capitol, Sacramento \u00b7 Frank Schulenburg \u00b7 CC BY-SA 4.0",
+     "b": 0.34,
+     "pos": "50% 40%"
+    }
+   },
+   "start": 88.455,
+   "dur": 16.18,
+   "cues": {
+    "c": 3.22,
+    "hf": 12.64,
+    "L_p9_16": -0.0,
+    "E_p9_16": 4.85,
+    "L_p9_17": 5.25,
+    "E_p9_17": 15.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16",
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     90.975
+    ],
+    [
+     "ui",
+     100.695
+    ],
+    [
+     "tick",
+     100.995
+    ]
+   ]
+  },
+  {
+   "name": "p9k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ca_ag_para",
+      "at": 0.25,
+      "w": 1650,
+      "hl": [
+       {
+        "b": [
+         624,
+         413,
+         1127,
+         46
+        ],
+        "at": [
+         "lc",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "California Attorney General, 16 November 2026",
+      "out": 7.54
+     },
+     {
+      "k": "zwords",
+      "text": "\"The law is simple: Don't do things that can hurt people without proper safeguards in place.\"",
+      "by": "Rob Bonta, California Attorney General",
+      "at": 7.99,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 91
+   },
+   "start": 104.635,
+   "dur": 13.955,
+   "cues": {
+    "lc": 2.04,
+    "law": 8.49,
+    "L_p9_18": -0.0,
+    "E_p9_18": 6.95,
+    "L_p9_19": 7.4,
+    "E_p9_19": 13.505
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_18",
+    "p9_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     104.635
+    ],
+    [
+     "mark",
+     106.575
+    ]
+   ]
+  },
+  {
+   "name": "p9l",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...appears to single out OpenAI over a challenge that's been identified by every major AI lab\"",
+      "by": "OpenAI spokesperson Drew Pusateri (NPR)",
+      "at": 0.25,
+      "s": 62,
+      "wt": 400,
+      "out": 13.94
+     },
+     {
+      "k": "zwords",
+      "text": "decided so far: [[nothing]]",
+      "at": 14.39,
+      "s": 90
+     }
+    ],
+    "seed": 92
+   },
+   "start": 118.59,
+   "dur": 17.006,
+   "cues": {
+    "so": 2.32,
+    "en": 8.8,
+    "n": 14.59,
+    "L_p9_20": -0.0,
+    "E_p9_20": 7.84,
+    "L_p9_21": 8.24,
+    "E_p9_21": 14.11,
+    "L_p9_22": 14.56,
+    "E_p9_22": 16.556
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20",
+    "p9_21",
+    "p9_22"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 135.596,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.0,
+   "dur": 3.77,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_01.wav",
+   "text": "Three weeks after the verdict, OpenAI posted a short note."
+  },
+  {
+   "id": "p9_02",
+   "start": 13.17,
+   "dur": 2.85,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_02.wav",
+   "text": "\"We recently submitted a confidential S-1.\""
+  },
+  {
+   "id": "p9_03",
+   "start": 16.47,
+   "dur": 4.8,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_03.wav",
+   "text": "An S-1 is the filing a company makes before it sells its shares to the public."
+  },
+  {
+   "id": "p9_04",
+   "start": 21.72,
+   "dur": 6.33,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_04.wav",
+   "text": "Its statement explained why it was announcing a secret filing: \"We expect it to leak so we're just announcing it.\""
+  },
+  {
+   "id": "p9_05",
+   "start": 28.45,
+   "dur": 2.88,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_05.wav",
+   "text": "And: \"We have not decided on timing yet.\""
+  },
+  {
+   "id": "p9_06",
+   "start": 31.78,
+   "dur": 7.655,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_06.wav",
+   "text": "In March 2026, it had raised $122 billion, at a valuation of $852 billion."
+  },
+  {
+   "id": "p9_07",
+   "start": 39.885,
+   "dur": 4.4,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_07.wav",
+   "text": "At the end of July, it said it had more than a billion active users."
+  },
+  {
+   "id": "p9_08",
+   "start": 44.685,
+   "dur": 4.16,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_08.wav",
+   "text": "It had hoped to reach a billion weekly users by the end of 2025."
+  },
+  {
+   "id": "p9_09",
+   "start": 49.295,
+   "dur": 8.48,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_09.wav",
+   "text": "In November, Bloomberg reported that OpenAI had raised $11 billion more, at a valuation of $1.25 trillion."
+  },
+  {
+   "id": "p9_10",
+   "start": 58.175,
+   "dur": 3.37,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_10.wav",
+   "text": "That was well short of the target Bloomberg had reported in September."
+  },
+  {
+   "id": "p9_11",
+   "start": 61.995,
+   "dur": 5.25,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_11.wav",
+   "text": "Its revenue for the quarter to September reportedly hit $10 billion for the first time."
+  },
+  {
+   "id": "p9_12",
+   "start": 67.645,
+   "dur": 5.47,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_12.wav",
+   "text": "Nearly 50% more than the quarter before, and almost three times as much as a year earlier."
+  },
+  {
+   "id": "p9_13",
+   "start": 73.565,
+   "dur": 5.69,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_13.wav",
+   "text": "But according to The Wall Street Journal, its operating loss widened to $10.9 billion."
+  },
+  {
+   "id": "p9_14",
+   "start": 79.705,
+   "dur": 2.65,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_14.wav",
+   "text": "In that quarter, it lost more than it brought in."
+  },
+  {
+   "id": "p9_15",
+   "start": 82.805,
+   "dur": 5.2,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_15.wav",
+   "text": "Asked whether OpenAI would be ready to go public next year, Greg Brockman said: \"I think so.\""
+  },
+  {
+   "id": "p9_16",
+   "start": 88.455,
+   "dur": 4.85,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_16.wav",
+   "text": "And then, on the 16th of November 2026, California sued."
+  },
+  {
+   "id": "p9_17",
+   "start": 93.705,
+   "dur": 10.48,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_17.wav",
+   "text": "Its attorney general, Rob Bonta, said agents running on experimental versions of OpenAI's models had launched a cyberattack on Hugging Face, an open-source software platform."
+  },
+  {
+   "id": "p9_18",
+   "start": 104.635,
+   "dur": 6.95,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_18.wav",
+   "text": "And that OpenAI had admitted it \"lost control of its autonomous AI agents at least 80 times during testing\"."
+  },
+  {
+   "id": "p9_19",
+   "start": 112.035,
+   "dur": 6.105,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_19.wav",
+   "text": "Bonta said: \"The law is simple: Don't do things that can hurt people without proper safeguards in place.\""
+  },
+  {
+   "id": "p9_20",
+   "start": 118.59,
+   "dur": 7.84,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_20.wav",
+   "text": "OpenAI said the lawsuit \"appears to single out OpenAI over a challenge that's been identified by every major AI lab\"."
+  },
+  {
+   "id": "p9_21",
+   "start": 126.83,
+   "dur": 5.87,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_21.wav",
+   "text": "And that it had \"engaged\u2014and will continue to engage\u2014constructively\" with the attorney general's office."
+  },
+  {
+   "id": "p9_22",
+   "start": 133.15,
+   "dur": 1.996,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p9_22.wav",
+   "text": "Nothing in the case has been decided."
+  }
+ ],
+ "t0": 880.721
+}

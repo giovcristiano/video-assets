@@ -1,0 +1,500 @@
+{
+ "total": 78.262,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Split",
+    "q": "Who gets to [[control]] a lab that wants to build [[AGI]]?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2017",
+      "at": 0.25,
+      "s": 170,
+      "out": 4.85
+     },
+     {
+      "k": "zwords",
+      "text": "\"We realized building AGI will require far more resources than we'd initially imagined\"",
+      "by": "OpenAI, March 2024",
+      "at": 5.3,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 21
+   },
+   "start": 9.0,
+   "dur": 10.45,
+   "cues": {
+    "p": 1.96,
+    "r": 6.2,
+    "L_p2_01": 0.0,
+    "E_p2_01": 2.73,
+    "L_p2_02": 3.13,
+    "E_p2_02": 10.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ]
+   ]
+  },
+  {
+   "name": "p2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "AGI\n[[artificial general intelligence]]",
+      "at": 0.73,
+      "s": 96
+     }
+    ],
+    "seed": 22
+   },
+   "start": 19.45,
+   "dur": 6.9,
+   "cues": {
+    "a": 1.23,
+    "L_p2_03": 0.0,
+    "E_p2_03": 6.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"In late 2017, we and Elon decided the next step for the mission was to create a for-profit entity.\"",
+      "by": "OpenAI, March 2024",
+      "at": 0.25,
+      "s": 62,
+      "wt": 400,
+      "out": 7.64
+     },
+     {
+      "k": "zwords",
+      "text": "who would [[control]] it?",
+      "at": 8.09,
+      "s": 96
+     }
+    ],
+    "seed": 23
+   },
+   "start": 26.35,
+   "dur": 9.65,
+   "cues": {
+    "fp": 5.04,
+    "c": 8.39,
+    "L_p2_04": 0.0,
+    "E_p2_04": 6.49,
+    "L_p2_05": 6.94,
+    "E_p2_05": 9.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04",
+    "p2_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "oa_musk_para",
+      "at": 0.25,
+      "w": 1450,
+      "hl": [
+       {
+        "b": [
+         326,
+         121,
+         890,
+         40
+        ],
+        "at": [
+         "m",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         80,
+         177,
+         69,
+         40
+        ],
+        "at": [
+         "m",
+         0.18
+        ]
+       }
+      ],
+      "cap": "openai.com, 5 March 2024 (OpenAI's account)"
+     }
+    ],
+    "seed": 24
+   },
+   "start": 36.0,
+   "dur": 6.835,
+   "cues": {
+    "m": 2.34,
+    "L_p2_06": 0.0,
+    "E_p2_06": 6.385
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     36.0
+    ],
+    [
+     "mark",
+     38.24
+    ],
+    [
+     "mark",
+     38.52
+    ]
+   ]
+  },
+  {
+   "name": "p2e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.1,
+      "nodes": [
+       {
+        "id": "o",
+        "label": "OpenAI",
+        "x": 560,
+        "y": 520,
+        "at": 0.1,
+        "icon": "chat",
+        "tone": "green",
+        "big": true
+       },
+       {
+        "id": "t",
+        "label": "Tesla",
+        "x": 1360,
+        "y": 520,
+        "at": [
+         "mg",
+         -0.4
+        ],
+        "icon": "building"
+       }
+      ],
+      "edges": [
+       {
+        "a": "o",
+        "b": "t",
+        "at": [
+         "mg",
+         -0.1
+        ],
+        "label": "merge into Tesla? (OpenAI's account)",
+        "dash": true,
+        "tone": "gold"
+       }
+      ]
+     }
+    ],
+    "seed": 25
+   },
+   "start": 42.835,
+   "dur": 5.94,
+   "cues": {
+    "t": 4.78,
+    "mg": 3.26,
+    "L_p2_07": 0.0,
+    "E_p2_07": 5.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.935
+    ],
+    [
+     "ui",
+     45.695
+    ],
+    [
+     "tick",
+     45.995
+    ]
+   ]
+  },
+  {
+   "name": "p2f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Musk leaves",
+      "text": "February 2018",
+      "at": 0.0,
+      "s": 140,
+      "out": 4.23
+     },
+     {
+      "k": "zwords",
+      "text": "\"...saying that our probability of success was 0\"",
+      "by": "OpenAI's account, March 2024",
+      "at": 4.68,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 26
+   },
+   "start": 48.775,
+   "dur": 13.83,
+   "cues": {
+    "f": 0.4,
+    "s": 5.38,
+    "b": 9.94,
+    "L_p2_08": -0.0,
+    "E_p2_08": 3.06,
+    "L_p2_09": 3.46,
+    "E_p2_09": 7.72,
+    "L_p2_10": 8.12,
+    "E_p2_10": 13.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08",
+    "p2_09",
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.775
+    ]
+   ]
+  },
+  {
+   "name": "p2g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Musk's side",
+      "at": 0.37,
+      "s": 96,
+      "out": 2.78
+     },
+     {
+      "k": "zwords",
+      "text": "OpenAI's leaders betrayed a shared vision: that it would stay a non-profit",
+      "by": "Elon Musk's claim in court (AP, paraphrased)",
+      "at": 3.23,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 27
+   },
+   "start": 62.605,
+   "dur": 8.44,
+   "cues": {
+    "d": 0.77,
+    "v": 4.13,
+    "L_p2_11": -0.0,
+    "E_p2_11": 1.47,
+    "L_p2_12": 1.87,
+    "E_p2_12": 7.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11",
+    "p2_12"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "billions of dollars,\n[[without him]]",
+      "at": 0.25,
+      "s": 96
+     }
+    ],
+    "seed": 28
+   },
+   "start": 71.045,
+   "dur": 5.267,
+   "cues": {
+    "b": 2.46,
+    "L_p2_13": -0.0,
+    "E_p2_13": 4.367
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 76.312,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.0,
+   "dur": 2.73,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_01.wav",
+   "text": "Within two years, the plan had a problem."
+  },
+  {
+   "id": "p2_02",
+   "start": 12.13,
+   "dur": 6.87,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_02.wav",
+   "text": "\"We realized building AGI will require far more resources than we'd initially imagined,\" OpenAI would later write."
+  },
+  {
+   "id": "p2_03",
+   "start": 19.45,
+   "dur": 6.45,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_03.wav",
+   "text": "AGI: artificial general intelligence. The thing OpenAI's whole mission is built around."
+  },
+  {
+   "id": "p2_04",
+   "start": 26.35,
+   "dur": 6.49,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_04.wav",
+   "text": "\"In late 2017, we and Elon decided the next step for the mission was to create a for-profit entity.\""
+  },
+  {
+   "id": "p2_05",
+   "start": 33.29,
+   "dur": 2.26,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_05.wav",
+   "text": "The question was who would control it."
+  },
+  {
+   "id": "p2_06",
+   "start": 36.0,
+   "dur": 6.385,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_06.wav",
+   "text": "According to OpenAI, \"Elon wanted majority equity, initial board control, and to be CEO.\""
+  },
+  {
+   "id": "p2_07",
+   "start": 42.835,
+   "dur": 5.49,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Then, OpenAI says, he \"suggested instead merging OpenAI into Tesla\"."
+  },
+  {
+   "id": "p2_08",
+   "start": 48.775,
+   "dur": 3.06,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_08.wav",
+   "text": "In late February 2018, Musk left."
+  },
+  {
+   "id": "p2_09",
+   "start": 52.235,
+   "dur": 4.26,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_09.wav",
+   "text": "OpenAI says he left \"saying that our probability of success was 0\"."
+  },
+  {
+   "id": "p2_10",
+   "start": 56.895,
+   "dur": 5.26,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_10.wav",
+   "text": "It also says he told the team he was supportive of them finding their own path to raising billions."
+  },
+  {
+   "id": "p2_11",
+   "start": 62.605,
+   "dur": 1.47,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_11.wav",
+   "text": "Musk tells it differently."
+  },
+  {
+   "id": "p2_12",
+   "start": 64.475,
+   "dur": 6.12,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_12.wav",
+   "text": "He would later accuse its leaders of betraying a shared vision: that OpenAI would stay a non-profit."
+  },
+  {
+   "id": "p2_13",
+   "start": 71.045,
+   "dur": 4.367,
+   "file": "/home/claude/openai/tts/ev/vincent/lines/p2_13.wav",
+   "text": "Either way, OpenAI now had to find billions of dollars without him."
+  }
+ ],
+ "t0": 180.526
+}

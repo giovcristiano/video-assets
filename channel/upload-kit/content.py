@@ -313,6 +313,61 @@ FILMS['palantir']['sources'] = (
     'The Register, TechCrunch, Israel Hayom, Business Insider, Axios, Meduza, Investing.com and 24/7 Wall St., credited on screen where used. '
     'Full source list with links: in the pinned comment thread.')
 
+# ---- OpenAI (parts 1-10: cold open + chapter 1, chapters 2-9, the recap and outro)
+oa_parts, oa_len = parts('/home/claude/openai/rm/src/rs_p%d.json', range(1, 11))
+oa_card1 = [x for x in oa_parts[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
+_oaf = open('/home/claude/openai/script/facts.md').read(); oa_src = []
+for _m in re.finditer(r'^\*\*(S\d+)\*\* (.+?) — (https?://\S+)', _oaf, re.M):
+    oa_src.append(f'{_m.group(2).strip()} {_m.group(3)}')
+_oap = json.load(open('/home/claude/openai/h1/photos.json')) if os.path.exists('/home/claude/openai/h1/photos.json') else {}
+_oaused = set()
+for _n, _tl, _o in oa_parts:
+    for _sc in _tl['scenes']:
+        _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
+        for _b in _bgs: _oaused.add(_b.get('src'))
+        if _pr.get('photo'): _oaused.add(_pr['photo'])
+        for _e in _pr.get('els', []):
+            if _e.get('k') == 'zphoto': _oaused.add(_e.get('src'))
+oa_photo_list = '; '.join(f"{_oap[k].get('what', k)}: {_oap[k]['credit'].replace(' · ', ', ')}" for k in sorted(_oaused) if k in _oap)
+FILMS['openai'] = dict(
+    name='OpenAI', co='OpenAI', file='OpenAI_full_1080p.mp4', bytes=os.path.getsize('/home/claude/openai/OpenAI_full_1080p.mp4') if os.path.exists('/home/claude/openai/OpenAI_full_1080p.mp4') else 0, length=oa_len,
+    timelines=oa_parts, cold='Fired, and back within five days',
+    chapters=['1. The Non-Profit', '2. The Split', '3. Capped', '4. ChatGPT', '5. Five Days', '6. Shiny Products', '7. Stargate', '8. The Trial', '9. Going Public'], ch1_card=oa_card1,
+    titles=[('A', 'OpenAI Fired Sam Altman. Five Days Later He Was Back.',
+             'The board said on 17 Nov 2023 that he "was not consistently candid"; late on 21 Nov OpenAI announced an agreement in principle for his return with a new board (AP). Pairs with O01 / O03.'),
+            ('B', 'OpenAI: From Non-Profit to a Reported $1.25 Trillion',
+             'Founded in Dec 2015 as "a non-profit artificial intelligence research company"; Bloomberg reported on 6 Nov 2026 that it had raised $11B at a $1.25T valuation (unconfirmed by OpenAI, so the title says "reported"). Pairs with O02.'),
+            ('C', 'Elon Musk Sued OpenAI. He Lost Because He Waited Too Long.',
+             'The advisory jury found his claims beyond the statute of limitations and the judge dismissed them (NPR, AP, 18 May 2026); he says he will appeal. Pairs with O06.')],
+    spares=['The Story of OpenAI', 'OpenAI: The Fight Over Who Controls It'],
+    hook=('On 17 November 2023, the board of the company behind ChatGPT said Sam Altman "was not consistently candid in his communications with the board" and removed him as chief executive. '
+          'Within five days he was back, and most of that board was gone. OpenAI started in 2015 as a non-profit, "unconstrained by a need to generate financial return". '
+          'In November 2026 it was reported to be raising money at a valuation of $1.25 trillion, and it has filed, in confidence, to go public.\n\n'
+          'This is the story of OpenAI: the non-profit and the billion-dollar announcement, the split with Elon Musk, GPT-2 and the capped-profit company, Microsoft\'s money, '
+          'ChatGPT, the five days in November 2023, the safety researchers who left, Stargate and the recapitalization, Musk\'s lawsuit and the verdict, '
+          'and the road to going public, with the losses and the lawsuit that came with it.'),
+    music=('original', []), macleod=[],
+    disc=('Anthropic, which makes Claude, is a direct competitor of OpenAI and was founded by people who left OpenAI (chapter 3). '
+          'The film holds OpenAI to the same standard as every other company: its own posts, court records and named reporting, with both sides of every dispute.'),
+    hashtags='#OpenAI #ChatGPT #BusinessDocumentary',
+    tags=['openai', 'openai documentary', 'sam altman', 'sam altman fired', 'chatgpt', 'openai board', 'elon musk openai lawsuit', 'musk v altman', 'openai ipo',
+          'openai valuation', 'stargate project', 'openai nonprofit', 'ilya sutskever', 'microsoft openai', 'business documentary', 'company documentary', 'tech documentary', 'tycoon media'],
+    pinned=('OpenAI started as a non-profit, "unconstrained by a need to generate financial return". Should it be allowed to go public, or should the non-profit stay firmly in charge? '
+            'Pick one and tell me why.\n\nAnd tell me which company I should break down next.'),
+    reply='Sources (full list with links):\n' + '\n'.join(oa_src),
+    voice_names=('Sutskever (1:48), Thiel, said Teel (1:54), Infosys (1:54), Amodei, said Amoday (5:46), D\'Angelo (7:41), McCauley and Toner (7:47), Murati (7:57), '
+                 'Emmett Shear (8:03), Nadella (9:03), WilmerHale (9:13), Jan Leike, said Yahn Lyka (10:18), Masayoshi Son (11:25), MGX (11:42), Gonzalez Rogers (13:42), '
+                 'Toberoff (14:20), Savitt (14:25), Bonta and Hugging Face (16:14)'),
+)
+FILMS['openai']['photos'] = (
+    'IMAGES\nWikimedia Commons (licence after each name): ' + oa_photo_list + '.\n'
+    'OpenAI logo: the official vector (Simple Icons). Interface elements are original designs in the style of ChatGPT\'s dark mode; no OpenAI screens are copied. No photographs of people.\n'
+    'Pages shown: openai.com (OpenAI\'s own posts), Microsoft\'s blog, the California Attorney General, and headlines from The Register, ABC7 (AP) and Bloomberg Law.')
+FILMS['openai']['sources'] = (
+    'SOURCES\nOpenAI\'s own posts (2015-2026); Microsoft; the California Attorney General; reporting by AP (via PBS NewsHour, ABC7 and Fortune), NPR (via KPBS and GPB), Reuters, Bloomberg, '
+    'Bloomberg Law, The Wall Street Journal (via Silicon UK), Fortune, Axios, The Register, CNN, CBS News, TechCrunch, The Next Web, SiliconANGLE and AFP, credited on screen where used. '
+    'Full source list with links: in the pinned comment thread.')
+
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
     rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
@@ -357,6 +412,7 @@ FILMS['spacex']['cards'] = [(mmss(find_line(FILMS['spacex'], r'^Musk has another
                             (mmss(find_line(FILMS['spacex'], r'largest stock-market debut in history')), 'Anthropic film', '"At the time" the largest debut: Anthropic\'s IPO raised more in November')]
 FILMS['rockstar']['cards'] = [(mmss(find_line(FILMS['rockstar'], r'already on bail, over a hack on Nvidia')), 'Nvidia film', 'Nvidia comes up: he was already on bail over a hack on Nvidia (the line says exactly that)')]
 FILMS['palantir']['cards'] = [(mmss(find_line(FILMS['palantir'], r'^Nvidia\. And Palantir')), 'Nvidia film', 'Michael Burry bets against Nvidia and Palantir (the line names both)')]
+FILMS['openai']['cards'] = [(mmss(find_line(FILMS['openai'], r'launched a rival: Anthropic')), 'Anthropic film', 'Anthropic: the rival started by people who left OpenAI'), (mmss(find_line(FILMS['openai'], r"ahead of Elon Musk's SpaceX")), 'SpaceX film', 'SpaceX comes up: OpenAI passed it as the largest startup (Bloomberg)')]
 
 # ---------------------------------------------------------------- captions (.srt) from the timelines
 RESPELL = {'anthropic': [('Amoday', 'Amodei'), ('Bankman-Freed', 'Bankman-Fried'), ('Yahn', 'Jaan'), ('Co-work', 'Cowork'),
@@ -373,7 +429,7 @@ def display_text(k, ln):
         t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
         for a, b in RESPELL['anthropic']: t = t.replace(a, b)
         return t
-    if k in ('rockstar', 'palantir'): return ln['text']        # tts/vo.json display text (take edits applied)
+    if k in ('rockstar', 'palantir', 'openai'): return ln['text']        # tts/vo.json display text (take edits applied)
     return script[k].get(ln['id'], ln['text'])
 
 def srt_time(t):
@@ -439,18 +495,18 @@ for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.p
         ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
         WORDS[(setn, m.group(1))] = ' / '.join(ws)
 thumbs = []
-for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl')):
-    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRP][0-9][0-9].jpg')):
+for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPO][0-9][0-9].jpg')):
         tid = os.path.basename(p)[:-4]
-        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir'}[tid[0]]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai'}[tid[0]]
         thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
                            words=WORDS.get((setn, tid), '')))
-assert len(thumbs) == 76, len(thumbs)
+assert len(thumbs) == 82, len(thumbs)
 
 # ---------------------------------------------------------------- write
 kit = dict(channel='Tycoon Media', built='25 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
            settings=SETTINGS)
-for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir'):
+for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai'):
     f = FILMS[k]
     kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
                            titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),
