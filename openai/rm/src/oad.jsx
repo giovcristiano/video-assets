@@ -7,7 +7,7 @@
 //   spark   one quantity over a few dates: a single line that draws itself, the values set at the points
 //   plogo   the OpenAI mark and name
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import {TH} from './edtheme.js';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
@@ -28,9 +28,9 @@ const G = {person: ['M10 2.8a3.7 3.7 0 1 1 0 7.4a3.7 3.7 0 1 1 0-7.4Z', 'M2.8 18
 export const Icon = ({n, s = 20, c = BP.sub}) => <svg width={s} height={s} viewBox="0 0 20 20" style={{display: 'block'}}>{(G[n] || G.chat).map((d, i) => <path key={i} d={d} fill={c} fillRule="evenodd"/>)}</svg>;
 const TONE = {blue: BP.blue, green: BP.green, red: BP.red, gold: BP.gold, dim: BP.dim, gov: BP.gov};
 const initials = s => String(s).replace(/[^A-Za-z' .-]/g, '').split(/[\s.-]+/).filter(w => w && /[A-Z]/.test(w[0])).slice(0, 2).map(w => w[0]).join('') || String(s)[0];
-const Avatar = ({name, init, r = 54, col, icon}) => <div style={{width: r * 2, height: r * 2, borderRadius: '50%', background: col ? col + '26' : BP.p3, border: `2px solid ${col || BP.line2}`,
-  display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 10px 30px rgba(0,0,0,.5)'}}>
-  {icon ? <Icon n={icon} s={r * .9} c={col || BP.sub}/> : <div style={{fontFamily: F, fontWeight: 600, fontSize: r * .74, color: col || BP.text, letterSpacing: '-.02em'}}>{init || initials(name)}</div>}</div>;
+const Avatar = ({name, init, r = 54, col, icon, photo, pos}) => <div style={{width: r * 2, height: r * 2, borderRadius: '50%', background: col ? col + '26' : BP.p3, border: `2px solid ${col || BP.line2}`,
+  display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 10px 30px rgba(0,0,0,.5)', overflow: 'hidden'}}>
+  {photo ? <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: r * 2, height: r * 2, objectFit: 'cover', objectPosition: pos || '50% 20%'}}/> : icon ? <Icon n={icon} s={r * .9} c={col || BP.sub}/> : <div style={{fontFamily: F, fontWeight: 600, fontSize: r * .74, color: col || BP.text, letterSpacing: '-.02em'}}>{init || initials(name)}</div>}</div>;
 
 // ---- graph: nodes [{id, label, sub, x, y, at, icon | init, tone, big}], edges [{a, b, at, label, tone, dash}]; x/y in px of a 1920x1080 frame
 const Graph = ({t, c, nodes = [], edges = [], focus}) => { const N = Object.fromEntries(nodes.map(n => [n.id, n]));
@@ -46,7 +46,7 @@ const Graph = ({t, c, nodes = [], edges = [], focus}) => { const N = Object.from
       const dim = focus && !(focus.ids || []).includes(n.id) ? 1 - .7 * fk : 1; const lift = focus && (focus.ids || []).includes(n.id) ? 1 + .06 * fk : 1;
       const gone = n.gone != null ? eo5(seg(t, A(c, n.gone), A(c, n.gone) + .6)) : 0;
       return <div key={i} style={{position: 'absolute', left: n.x - 220, top: n.y - r, width: 440, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: clamp(k * 1.4) * dim * (1 - .72 * gone), transform: `scale(${(.7 + .3 * k) * lift * (1 - .08 * gone)})`, filter: gone ? `grayscale(${gone})` : 'none'}}>
-        <Avatar name={n.label} init={n.init} r={r} col={col} icon={n.icon}/>
+        <Avatar name={n.label} init={n.init} r={n.photo ? r * 1.35 : r} col={col} icon={n.icon} photo={n.photo} pos={n.pos}/>
         <div style={{marginTop: 16, fontFamily: F, fontWeight: 600, fontSize: n.big ? 42 : 34, color: BP.text, textAlign: 'center', lineHeight: 1.15, textShadow: '0 2px 10px rgba(0,0,0,.9)', textDecoration: gone > .5 ? 'line-through' : 'none'}}>{n.label}</div>
         {n.sub && <div style={{marginTop: 6, fontFamily: BP.mono, fontSize: 24, color: BP.dim, textAlign: 'center'}}>{n.sub}</div>}
       </div>; })}
@@ -78,7 +78,7 @@ const Seats = ({t, c, at, title, items = [], w = 1700}) => { const a0 = A(c, at,
     <div style={{display: 'flex', gap: 40, alignItems: 'flex-start'}}>
       {items.map((p, i) => { const pa = A(c, p.at, a0 + .3 + i * .25); const pk = eo5(seg(t, pa, pa + .5)); const g = p.gone != null ? eo5(seg(t, A(c, p.gone), A(c, p.gone) + .6)) : 0; const col = TONE[p.tone];
         return <div key={i} style={{width: cw, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: t < pa ? .0 : clamp(pk * 1.4) * (1 - .7 * g), transform: `translateY(${(1 - pk) * 26 + g * 14}px)`, filter: g ? `grayscale(${g})` : 'none'}}>
-          <Avatar name={p.name} init={p.init} r={62} col={col}/>
+          <Avatar name={p.name} init={p.init} r={62} col={col} photo={p.photo} pos={p.pos}/>
           <div style={{marginTop: 18, fontFamily: F, fontWeight: 600, fontSize: 32, color: BP.text, textAlign: 'center', lineHeight: 1.15, position: 'relative'}}>{p.name}
             {g > 0 && <div style={{position: 'absolute', left: -6, right: -6, top: '52%', height: 3, background: BP.red, transformOrigin: 'left', transform: `scaleX(${g})`}}/>}</div>
           {p.role && <div style={{marginTop: 8, fontFamily: F, fontSize: 23, color: BP.dim, textAlign: 'center', lineHeight: 1.25}}>{p.role}</div>}

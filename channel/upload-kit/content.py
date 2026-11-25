@@ -269,11 +269,13 @@ for _n, _tl, _o in pl_parts:
         if _pr.get('photo'): _plused.add(_pr['photo'])
         for _e in _pr.get('els', []):
             if _e.get('k') == 'zphoto': _plused.add(_e.get('src'))
+            for _q in [_e] + list(_e.get('nodes', [])) + list(_e.get('items', [])):
+                if isinstance(_q, dict) and _q.get('photo'): _plused.add(_q['photo'])
 PL_WHAT = {'court': 'U.S. Court of Federal Claims, Washington', 'court2': 'Howard T. Markey National Courts Building', 'pentagon': 'The Pentagon', 'pentagon2': 'The Pentagon',
            'stanford': 'Stanford University', 'stanford2': 'Stanford University', 'sv': 'Silicon Valley', 'sv2': 'Silicon Valley', 'denver': 'Denver Union Station',
            'nyse': 'New York Stock Exchange', 'nyse_sign': 'New York Stock Exchange', 'kyiv': 'Mariinskyi Palace, Kyiv', 'kyiv2': 'Mariinskyi Palace, Kyiv', 'nato': 'NATO headquarters, Brussels',
            'nyt': 'The New York Times Building', 'wallst': 'Wall Street', 'cia': 'CIA headquarters'}
-pl_photo_list = '; '.join(f"{PL_WHAT.get(k, k)}: {_plp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_plused) if k in _plp)
+pl_photo_list = '; '.join(f"{PL_WHAT.get(k, _plp[k].get('what', k))}: {_plp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_plused) if k in _plp)
 FILMS['palantir'] = dict(
     name='Palantir', co='Palantir Technologies', file='Palantir_full_1080p.mp4', bytes=os.path.getsize('/home/claude/palantir/Palantir_full_1080p.mp4') if os.path.exists('/home/claude/palantir/Palantir_full_1080p.mp4') else 0, length=pl_len,
     timelines=pl_parts, cold='Palantir v. the US Army',
@@ -303,7 +305,7 @@ FILMS['palantir'] = dict(
     voice_names='Palantir (spoken pal-an-TEER), Thiel (Teel), In-Q-Tel, Lonsdale, Gettings, Goethe, HBGary, Berico, Greenwald, Raytheon, Zelensky, Fedorov, Garciga, Mabrey, Zapata, Burry, Scion',
 )
 FILMS['palantir']['photos'] = (
-    'IMAGES\nWikimedia Commons (licence after each name): ' + pl_photo_list + '.\n'
+    'IMAGES\nPhotographs (licence after each name): ' + pl_photo_list + '.\n'
     'Palantir logo: the official vector (Simple Icons). Interface elements drawn in the style of Blueprint, Palantir\'s open-source UI toolkit (Apache-2.0), with its icon set.\n'
     'Pages shown: army.mil (U.S. Army), Penguin Random House, and headlines from Defense News, Quartz, InfoWorld, NPR, The Register, TechCrunch, Meduza, Business Insider (via Yahoo), '
     'Investing.com (via Yahoo Finance) and Business Wire (via Finviz).')
@@ -328,6 +330,8 @@ for _n, _tl, _o in oa_parts:
         if _pr.get('photo'): _oaused.add(_pr['photo'])
         for _e in _pr.get('els', []):
             if _e.get('k') == 'zphoto': _oaused.add(_e.get('src'))
+            for _q in [_e] + list(_e.get('nodes', [])) + list(_e.get('items', [])):
+                if isinstance(_q, dict) and _q.get('photo'): _oaused.add(_q['photo'])
 oa_photo_list = '; '.join(f"{_oap[k].get('what', k)}: {_oap[k]['credit'].replace(' · ', ', ')}" for k in sorted(_oaused) if k in _oap)
 FILMS['openai'] = dict(
     name='OpenAI', co='OpenAI', file='OpenAI_full_1080p.mp4', bytes=os.path.getsize('/home/claude/openai/OpenAI_full_1080p.mp4') if os.path.exists('/home/claude/openai/OpenAI_full_1080p.mp4') else 0, length=oa_len,
@@ -360,8 +364,8 @@ FILMS['openai'] = dict(
                  'Toberoff (14:20), Savitt (14:25), Bonta and Hugging Face (16:14)'),
 )
 FILMS['openai']['photos'] = (
-    'IMAGES\nWikimedia Commons (licence after each name): ' + oa_photo_list + '.\n'
-    'OpenAI logo: the official vector (Simple Icons). Interface elements are original designs in the style of ChatGPT\'s dark mode; no OpenAI screens are copied. No photographs of people.\n'
+    'IMAGES\nPhotographs (licence after each name): ' + oa_photo_list + '.\n'
+    'OpenAI logo: the official vector (Simple Icons). Interface elements are original designs in the style of ChatGPT\'s dark mode; no OpenAI screens are copied.\n'
     'Pages shown: openai.com (OpenAI\'s own posts), Microsoft\'s blog, the California Attorney General, and headlines from The Register, ABC7 (AP) and Bloomberg Law.')
 FILMS['openai']['sources'] = (
     'SOURCES\nOpenAI\'s own posts (2015-2026); Microsoft; the California Attorney General; reporting by AP (via PBS NewsHour, ABC7 and Fortune), NPR (via KPBS and GPB), Reuters, Bloomberg, '
