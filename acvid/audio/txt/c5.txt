@@ -1,0 +1,9 @@
+Chapter five. Permissions and settings.
+
+Every setting lives in a JSON file, and where you put it decides who it affects. Settings dot json in the dot claude folder in your home directory applies to all your projects. Dot claude slash settings dot json in a project is shared with your team through git. And settings dot local dot json, in the same folder, is just for you. Above those sit command line flags, and at the very top, settings your organization manages. When the same setting appears twice, the higher one wins.
+
+Permissions are rules in those files, in three lists: allow, ask, and deny. A rule is a tool name, with an optional pattern in brackets. Bash, npm run build, matches exactly that command. Read, dot env, matches reading your env file. And web fetch, domain, example dot com, matches one website.
+
+The rule to remember: deny wins. If any level denies something, no other level can allow it.
+
+When you approve a command with, don't ask again, Claude Code writes the rule into your local settings for you. Type slash permissions to see them all.

@@ -1,0 +1,13 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="common.css"><link rel="stylesheet" href="../assets/xterm/xterm.css">
+<style>body{margin:0;background:#141413}#h{position:absolute;left:20px;top:20px}</style></head><body><div id="h"></div>
+<script src="../assets/xterm/xterm.js"></script><script src="casts.js"></script>
+<script>
+const b64u=s=>Uint8Array.from(atob(s),c=>c.charCodeAt(0));
+const q=new URLSearchParams(location.search);const cast=CASTS[q.get('c')];
+const term=new Terminal({cols:cast.cols,rows:cast.rows,fontFamily:'JBM, monospace',fontSize:18,lineHeight:1,scrollback:0,allowProposedApi:true,theme:{background:'#141413',foreground:'#e9e6dc'}});
+term.open(document.getElementById('h'));let idx=0;
+window.seek=(ct)=>new Promise(res=>{let j=0;while(j<cast.events.length&&cast.events[j][0]<=ct)j++;if(j<idx){term.reset();idx=0}
+ const parts=[];let tot=0;for(let k=idx;k<j;k++){const p=b64u(cast.events[k][1]);parts.push(p);tot+=p.length}idx=j;const buf=new Uint8Array(tot);let n=0;for(const p of parts){buf.set(p,n);n+=p.length}
+ term.write(buf,()=>{term.refresh(0,term.rows-1);requestAnimationFrame(()=>requestAnimationFrame(()=>res(true)))})});
+window.ready=document.fonts.load('400 18px JBM').then(()=>true);
+</script></body></html>

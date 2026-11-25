@@ -1,0 +1,11 @@
+Chapter three. Build your own subagents.
+
+A subagent is a helper with its own context window. It does one job, and hands back only a summary. And you can write your own.
+
+Make a markdown file in dot claude slash agents. At the top, give it a name, a description that says when to use it, the tools it's allowed, and a model. Underneath, write its instructions.
+
+Here's the code reviewer from Anthropic's docs. Its tools are Read, Grep, Glob and Bash. No Edit or Write tool. Its instructions: run git diff, focus on the files that changed, and report problems as critical issues, warnings, and suggestions.
+
+Because of that description, Claude can hand work to it by itself. Or you ask for it: type the at sign and pick it, or just say, have the code reviewer look at my changes.
+
+Two more lines worth knowing. Model can be sonnet, opus, haiku, fable, or inherit, to match your session. And isolation, set to worktree, gives the subagent its own temporary copy of your repository to work in.

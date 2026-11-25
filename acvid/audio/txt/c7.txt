@@ -1,0 +1,13 @@
+Chapter seven. Control the context.
+
+Long sessions are where good sessions go bad. These are your controls.
+
+Slash context shows what's filling your context window, as a coloured grid, with suggestions.
+
+Slash compact summarizes the conversation so far. Add a focus, like, slash compact, focus on the auth bug fix, and the summary keeps what you choose.
+
+Press escape twice with an empty prompt, or type slash rewind. Every prompt you sent is a checkpoint. You can restore the code, the conversation, or both. Or summarize from that point, to free up space without losing the rest.
+
+One catch. A file that only a shell command changed isn't tracked, so rewind won't undo it. It's not a replacement for git.
+
+And slash B T W asks a quick side question, without adding it to the conversation.

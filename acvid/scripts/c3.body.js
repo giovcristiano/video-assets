@@ -1,0 +1,28 @@
+/* c3: build your own subagents */
+const s=i=>S(PAGE,i);
+chapter(3,s(2).a-.3);
+seq('A',s(5).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;const svg=svgLayer(g);
+  const M=panel(g,{title:'your session',x:240,y:250,w:720,h:520});enter(M.el,t2-.2,{dy:30});
+  const ctx=(par,lbl,fill,col)=>{const d=mk(par,'',`<div style="display:flex;justify-content:space-between;font:500 21px JBM,monospace;color:#8a857a"><span>${lbl}</span><span class="v"></span></div><div style="margin-top:12px;height:26px;border-radius:9px;background:#262420;overflow:hidden"><div class="f" style="height:100%;width:0;background:${col}"></div></div>`,'margin-bottom:26px');return {f:d.querySelector('.f'),v:d.querySelector('.v'),fill}};
+  const c1=ctx(M.body,'context window','',CLY);const rows=['your prompt','Claude reads src/','Claude edits login.js'].map((r,i)=>{const e=mk(M.body,'mdchip',r,`position:relative;margin-top:${i?14:0}px;font-size:21px;height:46px`);enter(e,t2+.3+i*.25,{dy:14,snd:null});return e});
+  const A=panel(g,{title:'code-reviewer',x:1180,y:330,w:500,h:300});enter(A.el,t2+.6,{dy:30});
+  const c2=ctx(A.body,'its own context','',"#7aa2d6");const job=mk(A.body,'mdchip','reviews the diff','position:relative;font-size:21px;height:46px');
+  wire(svg,{x1:960,y1:420,x2:1180,y2:420,c:-40,a:t2+.9,d0:.5,col:'#7a4430',w:4});
+  const sm=chip(g,`${SV(IC.file,26,'#8fc27d',1.8)}summary`,1000,600,'');enter(sm,W('c3',3,'summary',-.2),{dy:14});
+  wire(svg,{x1:1180,y1:560,x2:960,y2:640,c:-30,a:W('c3',3,'summary',-.3),d0:.5,col:'#3d5a37',w:4});
+  on(t=>{const u=eio(prog(t,t2+.3,t2+1.5));c1.f.style.width=(u*38)+'%';c1.v.textContent=Math.round(u*38)+'%';const k=eio(prog(t,t2+1,t3));c2.f.style.width=(k*62)+'%';c2.v.textContent=Math.round(k*62)+'%'});push(.03)});
+seq('B',s(8).a-.3,{},g=>{const t5=s(5).a;
+  const T=TW(g,'ui_c3',[[t5-.3,1.15],[t5+.3,1.2],[t5+1.4,3.35],[t5+1.6,3.7],[t5+1.9,5.29]],{r0:0,rows:12,fs:30,w:1780});enter(T.el,t5-.2,{dy:30});
+  T.hl('name: code-reviewer',W('c3',6,'name',-.2),s(7).a);T.hl('description: Expert',W('c3',6,'description',-.2),s(7).a,{cols:91,rows:2});T.hl('tools: Read',W('c3',6,'tools',-.2),s(7).a,{cols:28});T.hl('model: inherit',W('c3',6,'model',-.2),s(7).a);
+  T.hl('You are a senior',W('c3',7,'instructions',-.3),s(8).a,{cols:86});push(.02)});
+seq('C',s(11).a-.3,{},g=>{const t8=s(8).a;const B=BX.sa_rev;const bw=page(g,'sa_rev',[[t8-.3,V(330,60,900)],[s(11).a,V(340,90,860)]]);hl(bw,B.tools,W('c3',9,'Read',-.2));hl(bw,B.no,W('c3',10,'No',-.2))});
+seq('D',s(13).a-.3,{},g=>{const t11=s(11).a;
+  const T=TW(g,'ui_c3',[[t11-.3,5.29],[DUR,5.29]],{r0:10,rows:24,fs:25,w:1500});enter(T.el,t11-.2,{dy:30});
+  T.hl('1. Run git diff',W('c3',11,'git diff',-.2),s(12).a,{cols:36});T.hl('2. Focus on modified',W('c3',11,'focus',-.2),s(12).a,{cols:24});T.hl('- Critical issues',W('c3',11,'critical',-.2),s(12).a,{cols:34,rows:3});
+  T.hl('description: Expert',W('c3',12,'description',-.2),s(13).a,{cols:91,rows:2});push(.02)});
+seq('E',s(14).a-.3,{},g=>{const t13=s(13).a,ta=W('c3',13,'at sign',-.2);
+  const T=TW(g,'ui_c3',[[t13-.3,29.4],[ta,29.47],[ta+.6,29.94],[ta+1.2,32.4]],{r0:26,rows:8,fs:30,w:1780});enter(T.el,t13-.2,{dy:30});
+  T.hl('code-reviewer (agent)',ta+1.1,s(14).a,{cols:21});push(.02)});
+seq('F',s(16).a-.3,{},g=>{const t14=s(14).a;const B=BX.sa_front;const bw=page(g,'sa_front',[[t14-.3,V(330,560,920)],[s(16).a,V(340,580,880)]]);hl(bw,B.model,W('c3',15,'Model',-.2))});
+seq('G',DUR,{},g=>{const t16=s(16).a;const B=BX.sa_iso;const bw=page(g,'sa_iso',[[t16-.3,V(330,90,920)],[DUR,V(340,110,880)]]);hl(bw,B.iso,W('c3',16,'worktree',-.2))});
+finish();

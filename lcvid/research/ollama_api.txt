@@ -1,0 +1,99 @@
+https://docs.ollama.com/api/introduction
+
+Documentation Index
+
+Fetch the complete documentation index at: /llms.txt
+
+Use this file to discover all available pages before exploring further.
+
+Skip to main content
+Ollama home page
+Search...
+Ctrl K
+API Reference
+Introduction
+Authentication
+Streaming
+Usage
+Errors
+OpenAI compatibility
+Anthropic compatibility
+Endpoints
+POST
+/api/generate
+POST
+/api/chat
+POST
+/api/embed
+POST
+/v1/systemone
+GET
+/api/tags
+GET
+/api/ps
+POST
+/api/show
+POST
+/api/create
+POST
+/api/copy
+POST
+/api/pull
+POST
+/api/push
+DEL
+/api/delete
+GET
+/api/version
+GET
+/api/usage
+GET
+/api/balance
+Sign in
+Download
+Guide
+Integrations
+API Reference
+API Reference
+Introduction
+Copy page
+Use Ollama’s API to build applications with cloud or local models.
+Get started
+Call cloud models with an API key. No Ollama installation required. Start with the API quickstart.
+To run models on your computer, install Ollama and run a local model.
+Base URLs
+API	Direct cloud access	Local Ollama server
+Ollama	https://ollama.com/api	http://localhost:11434/api
+OpenAI compatibility	https://ollama.com/v1	http://localhost:11434/v1
+Anthropic client base URL	https://ollama.com	http://localhost:11434
+The Anthropic client appends /v1/messages to its base URL.
+Cloud requests need an API key. Local requests do not. To use cloud models through your local server, sign in to Ollama.
+Creating or deleting models requires a local Ollama server. For supported API features, see OpenAI compatibility and Anthropic compatibility.
+Ollama API example
+Set OLLAMA_API_KEY to your API key, then call a cloud model:
+curl https://ollama.com/api/chat \
+  -H "Authorization: Bearer $OLLAMA_API_KEY" \
+  -H "Content-Type: application/json" \
+  -d '{
+    "model": "gemma4:31b",
+    "messages": [{"role": "user", "content": "Why is the sky blue?"}],
+    "stream": false
+  }'
+
+Read the answer from message.content. For local inference, use http://localhost:11434/api/chat with a downloaded model and omit the authorization header.
+Libraries
+Use Ollama’s official libraries with either a local server or the hosted API:
+Python
+JavaScript
+For direct cloud access, set the host to https://ollama.com and supply your API key in the Authorization: Bearer header.
+Browse community libraries.
+Versioning
+Ollama’s API isn’t strictly versioned, but the API is expected to be stable and backwards compatible. Deprecations are rare and will be announced in the release notes.
+Authentication
+Next
+On this page
+Get started
+Base URLs
+Ollama API example
+Libraries
+Versioning

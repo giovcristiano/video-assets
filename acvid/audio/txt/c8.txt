@@ -1,0 +1,9 @@
+Chapter eight. Run it with no one watching.
+
+Add dash P, and Claude Code runs one prompt, prints the answer, and exits. So you can pipe things into it. Cat a build error, pipe it into claude dash P, explain the root cause, and save the answer to a file.
+
+Dash dash allowed tools says which tools it can use without asking. Dash dash output format JSON gives you the result, the session I D, and the cost. And dash dash JSON schema makes the answer come back in exactly the shape your script expects. For scripts, add dash dash bare. It skips your hooks, skills, plugins, M C P servers and claude dot M D, so it starts faster. Anthropic recommends it for scripted calls.
+
+Then GitHub. Run slash install GitHub app, and mention at claude in an issue or a pull request. Claude Code runs in GitHub Actions, and it can turn an issue into a pull request.
+
+To repeat a prompt on a timer while your session is open, use slash loop. Like, slash loop, five M, check if the deployment finished. And for work that should run even when your computer is off, slash schedule creates a scheduled task in the cloud.

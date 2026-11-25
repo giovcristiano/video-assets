@@ -1,0 +1,9 @@
+Chapter six. Connect real tools with M C P.
+
+M C P connects Claude Code to your other apps, like GitHub, Notion, or your database. One command adds a server: claude M C P add, the transport, a name, and its address.
+
+Where it's saved depends on the scope. Local is the default: just you, in this project. Project scope writes a file called dot M C P dot json into your project, so your team gets the server through git. And user scope gives it to you in every project.
+
+For GitHub, you add GitHub's server with your personal access token. Then you just ask. Review pull request four five six. Or, show me all open pull requests assigned to me.
+
+Type slash M C P to see what's connected, and to sign in to servers that need it.

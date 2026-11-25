@@ -1,0 +1,392 @@
+{
+"clip": "c3",
+"dur": 71.3667,
+"lead": 0.4,
+"speech": 65.2,
+"added": 5.18,
+"sent": [
+{
+"i": 0,
+"text": "Chapter three.",
+"para": false,
+"a": 0.4,
+"b": 1.23,
+"raw": [
+0.0,
+0.83
+],
+"sil": []
+},
+{
+"i": 1,
+"text": "Build your own subagents.",
+"para": true,
+"a": 1.73,
+"b": 3.46,
+"raw": [
+1.22,
+2.95
+],
+"sil": []
+},
+{
+"i": 2,
+"text": "A subagent is a helper with its own context window.",
+"para": false,
+"a": 4.61,
+"b": 7.7,
+"raw": [
+3.46,
+6.55
+],
+"sil": []
+},
+{
+"i": 3,
+"text": "It does one job, and hands back only a summary.",
+"para": false,
+"a": 8.2,
+"b": 11.07,
+"raw": [
+6.88,
+9.75
+],
+"sil": [
+[
+1.09,
+1.21
+]
+]
+},
+{
+"i": 4,
+"text": "And you can write your own.",
+"para": true,
+"a": 11.57,
+"b": 12.61,
+"raw": [
+10.19,
+11.23
+],
+"sil": []
+},
+{
+"i": 5,
+"text": "Make a markdown file in dot claude slash agents.",
+"para": false,
+"a": 13.76,
+"b": 16.99,
+"raw": [
+11.66,
+14.89
+],
+"sil": []
+},
+{
+"i": 6,
+"text": "At the top, give it a name, a description that says when to use it, the tools it's allowed, and a model.",
+"para": false,
+"a": 17.49,
+"b": 23.36,
+"raw": [
+15.24,
+21.11
+],
+"sil": [
+[
+0.71,
+0.82
+],
+[
+1.57,
+1.74
+],
+[
+3.56,
+3.89
+],
+[
+4.94,
+5.17
+]
+]
+},
+{
+"i": 7,
+"text": "Underneath, write its instructions.",
+"para": true,
+"a": 23.86,
+"b": 25.82,
+"raw": [
+21.52,
+23.48
+],
+"sil": [
+[
+0.66,
+0.83
+]
+]
+},
+{
+"i": 8,
+"text": "Here's the code reviewer from Anthropic's docs.",
+"para": false,
+"a": 26.97,
+"b": 29.26,
+"raw": [
+23.84,
+26.13
+],
+"sil": []
+},
+{
+"i": 9,
+"text": "Its tools are Read, Grep, Glob and Bash.",
+"para": false,
+"a": 29.76,
+"b": 33.35,
+"raw": [
+26.44,
+30.03
+],
+"sil": [
+[
+1.22,
+1.49
+],
+[
+1.99,
+2.23
+],
+[
+2.77,
+2.9
+]
+]
+},
+{
+"i": 10,
+"text": "No Edit or Write tool.",
+"para": false,
+"a": 33.85,
+"b": 35.15,
+"raw": [
+30.36,
+31.66
+],
+"sil": []
+},
+{
+"i": 11,
+"text": "Its instructions: run git diff, focus on the files that changed, and report problems as critical issues, warnings, and suggestions.",
+"para": true,
+"a": 35.65,
+"b": 43.88,
+"raw": [
+32.08,
+40.31
+],
+"sil": [
+[
+0.93,
+1.23
+],
+[
+1.77,
+1.89
+],
+[
+2.26,
+2.52
+],
+[
+4.17,
+4.43
+],
+[
+6.54,
+6.63
+]
+]
+},
+{
+"i": 12,
+"text": "Because of that description, Claude can hand work to it by itself.",
+"para": false,
+"a": 45.03,
+"b": 48.41,
+"raw": [
+40.7,
+44.08
+],
+"sil": [
+[
+1.18,
+1.32
+]
+]
+},
+{
+"i": 13,
+"text": "Or you ask for it: type the at sign and pick it, or just say, have the code reviewer look at my changes.",
+"para": true,
+"a": 48.91,
+"b": 55.01,
+"raw": [
+44.4,
+50.5
+],
+"sil": [
+[
+0.31,
+0.4
+],
+[
+1.12,
+1.45
+],
+[
+2.88,
+3.18
+],
+[
+3.9,
+4.18
+]
+]
+},
+{
+"i": 14,
+"text": "Two more lines worth knowing.",
+"para": false,
+"a": 56.16,
+"b": 57.47,
+"raw": [
+50.88,
+52.19
+],
+"sil": []
+},
+{
+"i": 15,
+"text": "Model can be sonnet, opus, haiku, fable, or inherit, to match your session.",
+"para": false,
+"a": 57.97,
+"b": 63.58,
+"raw": [
+52.54,
+58.15
+],
+"sil": [
+[
+1.26,
+1.59
+],
+[
+2.15,
+2.3
+],
+[
+2.95,
+3.14
+],
+[
+4.45,
+4.7
+]
+]
+},
+{
+"i": 16,
+"text": "And isolation, set to worktree, gives the subagent its own temporary copy of your repository to work in.",
+"para": true,
+"a": 64.08,
+"b": 70.66,
+"raw": [
+58.5,
+65.08
+],
+"sil": [
+[
+0.35,
+0.44
+],
+[
+1.27,
+1.41
+],
+[
+2.41,
+2.66
+]
+]
+}
+],
+"cuts": [
+[
+0.96,
+0.11
+],
+[
+3.38,
+0.64
+],
+[
+6.78,
+0.17
+],
+[
+9.97,
+0.06
+],
+[
+11.56,
+0.72
+],
+[
+14.91,
+0.15
+],
+[
+21.47,
+0.09
+],
+[
+23.79,
+0.79
+],
+[
+26.15,
+0.19
+],
+[
+30.33,
+0.17
+],
+[
+31.68,
+0.08
+],
+[
+40.46,
+0.76
+],
+[
+44.3,
+0.18
+],
+[
+50.66,
+0.77
+],
+[
+52.21,
+0.15
+],
+[
+58.28,
+0.15
+]
+]
+}

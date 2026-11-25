@@ -1,0 +1,11 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Georgia, 'Times New Roman', serif; background: #fbf7f0; color: #2b2622; }
+header { text-align: center; padding: 72px 24px 36px; }
+h1 { font-size: 56px; margin: 0 0 10px; letter-spacing: -0.5px; }
+header p { font-size: 22px; color: #7a6f64; margin: 0; }
+main { display: grid; grid-template-columns: repeat(3, 1fr); gap: 28px; max-width: 1180px; margin: 0 auto; padding: 24px; }
+.recipe { background: #fff; border: 1px solid #eadfd0; border-radius: 16px; padding: 28px; box-shadow: 0 6px 18px rgba(60, 40, 20, 0.06); }
+.tag { display: inline-block; font: 600 14px system-ui, sans-serif; color: #b4532a; background: #fbe9df; padding: 6px 12px; border-radius: 999px; }
+h2 { font-size: 30px; margin: 16px 0 8px; }
+.recipe p { font-size: 18px; line-height: 1.5; color: #5c534a; margin: 0 0 14px; }
+ul { margin: 0; padding-left: 20px; font: 16px/1.8 system-ui, sans-serif; color: #4a423a; }

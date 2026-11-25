@@ -1,0 +1,11 @@
+Chapter four. Hooks.
+
+Memory is advice. A hook is a rule. Hooks live in your settings file, and each one is an event, a matcher, and a command.
+
+The events are moments in a session. Session start, when a session begins. User prompt submit, when you send a prompt. Pre tool use, before a tool runs, and it can block it. Post tool use, after a tool succeeds. Notification, when Claude Code needs you. And stop, when Claude finishes responding.
+
+Here's a hook from the docs that protects your files. It's a pre tool use hook, with the matcher edit or write, and it runs a small script. The script reads which file Claude wants to change. If it's dot env, package lock dot json, or anything in dot git, it prints a reason, and exits with code two.
+
+Exit code two is the key. It blocks the edit, and Claude reads your reason and changes its approach.
+
+Two more favourites. A post tool use hook can run Prettier on every file Claude edits. And a stop hook can send Claude back to work when your own check fails. Type slash hooks to see yours.

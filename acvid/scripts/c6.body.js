@@ -1,0 +1,21 @@
+/* c6: connect real tools with MCP */
+const s=i=>S(PAGE,i);
+chapter(6,s(2).a-.3);
+seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;const svg=svgLayer(g);
+  const cc=mk(g,'mdcard','','left:760px;top:390px;width:400px;height:250px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px');img(cc,LG('claude_spark.png'),'position:static;height:90px');mk(cc,'mdcH','Claude Code');enter(cc,t2-.2,{dy:24});
+  const apps=[[IC.globe,'GitHub',W('c6',2,'GitHub',-.2)],[IC.file,'Notion',W('c6',2,'Notion',-.2)],['<ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/><path d="M4.5 5.5v13c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8v-13"/><path d="M4.5 12c0 1.5 3.4 2.8 7.5 2.8s7.5-1.3 7.5-2.8"/>','your database',W('c6',2,'database',-.2)]];
+  apps.forEach(([ic,n,a],i)=>{const y=190+i*260;const c=mk(g,'mdcard',`${SV(ic,54,'#a8a396',1.5)}<div class="mdcS" style="margin:0">${n}</div>`,`left:1360px;top:${y}px;width:360px;display:flex;align-items:center;gap:20px;padding:26px 30px`);enter(c,a,{dy:20});
+    wire(svg,{x1:1170,y1:515,x2:1350,y2:y+55,c:0,a:a+.1,d0:.5,col:'#7a4430',w:4,flow:'10 12'})});
+  const mc=chip(g,'MCP',260,490,'clay');mc.style.fontSize='30px';mc.style.height='70px';enter(mc,t2,{dy:14});wire(svg,{x1:380,y1:525,x2:750,y2:515,a:t2+.3,d0:.5,col:'#7a4430',w:4});push(.03)});
+seq('B',s(4).a-.3,{},g=>{const t3=s(3).a;
+  const T=TW(g,'ui_c6',[[t3-.3,1.15],[t3+.2,1.2],[W('c6',3,'address',.2),5.61],[W('c6',3,'address',.4),5.97],[W('c6',3,'address',.8),9.3]],{r0:0,rows:5,fs:26,w:1800});enter(T.el,t3-.2,{dy:30});
+  T.hl('--transport http',W('c6',3,'transport',-.2),s(4).a,{cols:16});T.hl(' notion ',W('c6',3,'name',-.2),s(4).a,{dc:1,cols:6});T.hl('https://mcp.notion.com/mcp',W('c6',3,'address',-.1),s(4).a);push(.02)});
+seq('C',s(6).a-.3,{},g=>{const t4=s(4).a;const B=BX.mcp_scopes;const bw=page(g,'mcp_scopes',[[t4-.3,V(330,150,900)],[s(6).a,V(340,170,870)]]);hl(bw,B.loc,W('c6',5,'Local',-.2))});
+seq('D',s(7).a-.3,{},g=>{const t6=s(6).a;
+  const T=TW(g,'ui_c6',[[t6-.3,9.3],[t6+.2,9.34],[t6+1.1,10.5],[t6+1.3,10.85],[t6+1.6,11.95]],{r0:0,rows:13,fs:28,w:1800});enter(T.el,t6-.2,{dy:30});
+  T.hl('--scope project',W('c6',6,'Project',-.2),s(7).a);T.hl('File modified',W('c6',6,'dot M C P',-.2),s(7).a,{cols:46});T.hl('"mcpServers"',W('c6',6,'team',-.2),s(7).a);push(.02)});
+seq('E',s(8).a-.3,{},g=>{const t7=s(7).a;const B=BX.mcp_scopes;const bw=page(g,'mcp_scopes',[[t7-.3,V(330,170,880)],[s(8).a,V(340,180,860)]]);hl(bw,B.proj,t7-.1,t7+.3);hl(bw,B.user,W('c6',7,'user',-.2))});
+seq('F',s(12).a-.3,{},g=>{const t8=s(8).a;const B=BX.mcp_gh;const bw=page(g,'mcp_gh',[[t8-.3,V(330,120,900)],[s(10).a-.2,V(340,160,880)],[s(10).a+.4,V(340,420,880)],[s(12).a,V(345,440,860)]]);
+  hl(bw,[[378,251,552,20],[395,277,412,20]],W('c6',8,'GitHub',-.2),s(9).a+.5);hl(bw,B.pr,W('c6',10,'Review',-.2));hl(bw,B.mine,W('c6',11,'show me',-.2))});
+seq('G',DUR,{},g=>{const t12=s(12).a;const B=BX.cm_mcp;const bw=page(g,'cm_mcp',[[t12-.3,V(330,100,900)],[DUR,V(340,120,870)]]);hl(bw,B.m,t12+.3)});
+finish();

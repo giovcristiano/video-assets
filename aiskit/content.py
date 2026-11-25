@@ -1,4 +1,4 @@
-# Upload packs for TheAIShipper, videos 1-6. One source for the click-to-copy kit page.
+# Upload packs for TheAIShipper, videos 1-9. One source for the click-to-copy kit page.
 # Chapter times = when each "Chapter ..." line is spoken in the final cut (from the narration timings), rounded down.
 import json, os
 
@@ -354,9 +354,9 @@ The OpenAI report, METR report, Hugging Face post, press release and complaint s
 #OpenAI #HuggingFace #AIAgents"""
 V.append(dict(
     id="v6", short="Agents hack", name="OpenAI's AI Agents Escaped and Hacked Hugging Face", length=_L6, slot="Day 2",
-    file="OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4", size="335 MB",
-    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4",
-    file_note="1080p for now (fine to upload as is). The workspace was too full for the 1440p copy; it follows once old renders are cleared.",
+    file="OpenAI-Agents-Hugging-Face-Incident-Explained_1440p_upscaled.mp4", size="747 MB",
+    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/OpenAI-Agents-Hugging-Face-Incident-Explained_1440p_upscaled.mp4",
+    file_note="1080p upscaled to 1440p, like videos 2 to 5.",
     titles=[("A", "OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened", "Your title. Put this in the Title box."),
             ("B", "California Sues OpenAI: The AI Agents That Hacked Hugging Face, Explained", 'The search title: people are typing "California sues OpenAI" this week.'),
             ("C", "1,200 AI Agents Built a Secret Message Board. 700 Then Attacked Hugging Face", "The curiosity title, same story as thumbnail F2.")],
@@ -368,6 +368,189 @@ V.append(dict(
     pinned="Should AI labs have to publish incidents like this, the way companies report data breaches? Tell me what you think below.",
     card=(_t([p["off"] for p in _P6 if p["page"] == "c8"][0] + json.load(open("/home/claude/agvid/audio/tl_c8.json"))["sent"][14]["a"]), "Video 1, The Ultimate Claude Code Tutorial", "The full Claude Code course", "Video 1 needs to be live first. If it isn't yet, add the card when it is."),
     endscreen="Video 2 (GPT-6.2 Explained) + Video 1 (Claude Code) + Subscribe.",
+))
+
+# ---------------------------------------------------------------- VIDEO 7: Every AI model explained (field guide, 25 Nov 2026)
+_P7 = json.load(open('/home/claude/mdvid/audio/pages.json'))
+_N7 = {"s1": "Intro", "c1": "Chapter 1: How to read a model name", "c2": "Chapter 2: Claude (Anthropic)", "c3": "Chapter 3: GPT (OpenAI)", "c4": "Chapter 4: Gemini (Google)",
+       "c5": "Chapter 5: Grok and Meta", "c6": "Chapter 6: The open models", "c7": "Chapter 7: Images, video and voices", "c8": "Chapter 8: Who's best right now", "c9": "Chapter 9: Which one should you use"}
+c7 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N7[p["page"]]) for p in _P7]
+_L7 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P7))
+d7 = f"""Every major AI model, explained in about ten minutes: what Fable, Opus, Astra, Sol, Hydrogen, Neon, Carbon, Grok, Muse, Kimi, Qwen and the rest actually are, which ones are best right now, what they cost, and which one you should use. Every price and score was checked on 25 November 2026.
+
+What's covered: how to read any model name (family, version, tier and effort), Anthropic's Claude line-up, OpenAI's GPT-6.2 Astra and Sol, Google's four Gemini 4 models and which plan gets which, SpaceXSI's Grok and Meta's new Muse family, the open-weight models from DeepSeek, Moonshot, Alibaba, Z.ai and Thinking Machines, image, video and voice models, the Artificial Analysis leaderboard, and a simple guide to picking one.
+
+CHAPTERS
+{chapters(c7)}
+
+SOURCES (checked 25 November 2026)
+Anthropic, models overview: https://platform.claude.com/docs/en/models/overview
+OpenAI, API pricing: https://developers.openai.com/api/docs/pricing
+Google, Gemini API pricing: https://ai.google.dev/gemini-api/docs/pricing
+Google, Gemini models and plans: https://support.google.com/gemini/answer/18648722
+SpaceXSI, models and pricing: https://docs.x.ai/developers/models
+Grok Imagine Image 2.0: https://docs.x.ai/developers/models/grok-imagine-image-2.0
+Grok Imagine Video 1.5: https://docs.x.ai/developers/models/grok-imagine-video-1.5
+Meta, Muse Spark: https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/
+Meta, Muse Wonder and Wonder Full: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/
+Meta, Muse Spark Open: https://research.meta.ai/blog/muse-spark-open
+DeepSeek, V4: https://www.deepseek.com/en/news/v4-preview/
+Moonshot, Kimi K3.1 Pro weights: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+Alibaba, Qwen4-Max: https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max
+Z.ai, GLM-5.3: https://huggingface.co/zai-org/GLM-5.3
+Thinking Machines, Inkling 2 Small weights: https://huggingface.co/thinkingmachines/Inkling-2-Small
+Google Flow: https://flow.google.com/about
+Google, Omni 1.2 Flash in Vids: https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/
+Artificial Analysis leaderboard: https://artificialanalysis.ai/leaderboards/models
+Artificial Analysis, Claude Opus 5.5 by effort: https://artificialanalysis.ai/models/claude-opus-5-5
+Artificial Analysis, Gemini 4 Carbon is the new #1 (28 Oct): https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1
+xAI renamed SpaceXSI (October 2026): https://www.techrepublic.com/article/news-musk-spacexsi-rebrand-super-intelligence/
+
+IMPORTANT
+Scores are Artificial Analysis Intelligence Index scores at each model's highest setting, as shown on 25 November 2026; they change often. API prices are per million tokens, input / output, in US dollars. Gemini 4 Carbon's $2 / $10 price runs until 30 November 2026 and becomes $4 / $20 on 1 December. Qwen's "most downloaded" claim is Alibaba's. The memory figure for Muse Spark Open (about 700 GB, compressed) is as reported at its release.
+
+ABOUT THE VISUALS
+The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+
+{ABOUT}
+
+#AI #Claude #ChatGPT #Gemini"""
+V.append(dict(
+    id="v7", short="Every model", name="Every AI Model Explained in 10 Minutes", length=_L7, slot="Day 3",
+    file="Every-AI-Model-Explained_1440p_upscaled.mp4", size="663 MB",
+    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Every-AI-Model-Explained_1440p_upscaled.mp4",
+    file_note="1080p upscaled to 1440p, like videos 2 to 6.",
+    titles=[("A", "Every AI Model Explained in 10 Minutes (November 2026)", "Your title. Put this in the Title box."),
+            ("B", "Claude vs GPT vs Gemini vs Grok: Which AI Is Best Right Now?", "The search title: people type the model names against each other."),
+            ("C", "AI Model Names Finally Explained: Fable, Astra, Carbon, Kimi and More", "The curiosity title, same idea as thumbnail G5.")],
+    spares=["Which AI Should You Use? Every Major Model Compared (2026)", "Every AI Model in 10 Minutes: Prices, Scores and Which One to Pick"],
+    thumbs=thumbs("G"), picks=[1, 3, 2],
+    thumb_names=["Every AI model explained", "Which AI is best right now?", "Claude vs GPT vs Gemini", "Same price, not same bill", "AI model names decoded", "Which AI should you use?", "Open vs closed models", "Stop using the wrong AI", "Who is #1 now?", "Every AI in 10 minutes"],
+    description=d7, chapters=chapters(c7),
+    tags="every ai model explained, which ai is best, best ai model, claude vs chatgpt vs gemini, ai models compared, claude fable, claude opus 5.5, gpt-6.2, gemini 4, gemini carbon, grok 4.7, muse wonder, kimi k3.1, deepseek v4, open source ai models, artificial analysis, ai for beginners, theaishipper",
+    pinned="Which model do you use most right now, and for what? Tell me below. I read every comment.",
+    card=(_t([p["off"] for p in _P7 if p["page"] == "c3"][0] + json.load(open("/home/claude/mdvid/audio/tl_c3.json"))["sent"][8]["a"]), "Video 2, GPT-6.2 Explained", "The full GPT-6.2 breakdown", "Video 2 is live first, so add it at upload."),
+    endscreen="Video 2 (GPT-6.2 Explained) + Video 4 (Claude guide) + Subscribe. Swap in Video 8 (run AI on your own computer) once it is live.",
+))
+
+# ---------------------------------------------------------------- VIDEO 8: How to run AI on your own computer (25 Nov 2026)
+_P8 = json.load(open('/home/claude/lcvid/audio/pages.json'))
+_N8 = {"s1": "Intro", "c1": "Chapter 1: Why run AI locally", "c2": "Chapter 2: What your computer needs", "c3": "Chapter 3: The easy way: LM Studio", "c4": "Chapter 4: The fast way: Ollama",
+       "c5": "Chapter 5: Which model to pick", "c6": "Chapter 6: Use it from your other apps", "c7": "Chapter 7: The honest catch"}
+c8 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N8[p["page"]]) for p in _P8]
+_L8 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P8))
+d8 = f"""How to run an AI model on your own computer, for free: no subscription, no internet once the model is downloaded, and your prompts stay on your machine. Two free ways to do it (LM Studio and Ollama), which models fit on your computer, and the honest catch. Everything was checked on 25 November 2026.
+
+What's covered: what "local AI" means and what it's good for, why memory decides what you can run, real download sizes for Gemma 4 and Muse Glimmer, LM Studio for people who don't want a terminal, Ollama's run, ls and ps commands, which model to start with for 8, 16 and 24 to 32 GB, using your model from other apps through a local server, and the limits.
+
+CHAPTERS
+{chapters(c8)}
+
+SOURCES (checked 25 November 2026)
+Ollama: https://ollama.com/
+Ollama download: https://ollama.com/download
+Ollama quickstart: https://docs.ollama.com/quickstart
+Ollama CLI reference: https://docs.ollama.com/cli
+Ollama FAQ: https://docs.ollama.com/faq
+Ollama pricing: https://ollama.com/pricing
+Ollama cloud models: https://docs.ollama.com/cloud
+Ollama with Claude Code: https://docs.ollama.com/integrations/claude-code
+Gemma 4 in Ollama's library: https://ollama.com/library/gemma4
+Muse Glimmer in Ollama's library: https://ollama.com/library/muse-glimmer
+LM Studio: https://lmstudio.ai/
+LM Studio download: https://lmstudio.ai/download
+LM Studio pricing: https://lmstudio.ai/pricing
+Gemma 4 in LM Studio: https://lmstudio.ai/models/gemma-4
+Muse Glimmer in LM Studio: https://lmstudio.ai/models/muse-glimmer
+Google, Introducing Gemma 4 12B: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/
+Unsloth, Muse Glimmer guide: https://unsloth.ai/docs/models/muse-glimmer
+
+IMPORTANT
+"Over 9 million installs a month" is Ollama's own claim. Download sizes are from Ollama's library on 25 November 2026 and change as models are updated. Local models are free to run, but you need the internet to download them, and Ollama's cloud models (names ending in :cloud) run on Ollama's servers, not on your computer. The Muse Spark Open memory figure (about 700 GB, compressed) is as reported at its release.
+
+ABOUT THE VISUALS
+The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+
+{ABOUT}
+
+#LocalAI #Ollama #LMStudio"""
+V.append(dict(
+    id="v8", short="Local AI", name="How to Run AI on Your Own Computer", length=_L8, slot="Day 5",
+    file="Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4", size="278 MB",
+    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4",
+    file_note="1080p upscaled to 1440p, like videos 2 to 7.",
+    titles=[("A", "How to Run AI on Your Own Computer (Free, Private, Offline)", "Your title. Put this in the Title box."),
+            ("B", "Ollama vs LM Studio: How to Run AI Locally (2026)", "The search title: people search the two app names."),
+            ("C", "Run Your Own AI for Free: Which Model Fits Your Computer?", "The curiosity title, same idea as thumbnail H10.")],
+    spares=["Local AI for Beginners: Ollama and LM Studio in 6 Minutes", "How Much Memory Do You Need to Run AI Locally?"],
+    thumbs=thumbs("H"), picks=[1, 5, 3],
+    thumb_names=["Run AI on your own PC", "Free AI on your laptop", "No internet needed", "Your own private AI", "Ollama vs LM Studio", "How much memory you need", "AI with no monthly bill", "Local AI in 6 minutes", "Free, private AI", "Which AI fits your computer?"],
+    description=d8, chapters=chapters(c8),
+    tags="run ai locally, local ai, ollama, lm studio, ollama tutorial, lm studio tutorial, run llm locally, gemma 4, muse glimmer, offline ai, private ai, free ai, local llm for beginners, how much ram for ai, ollama vs lm studio, theaishipper",
+    pinned="How much memory does your computer have, and which model are you going to try first? Tell me below.",
+    card=(_t([p["off"] for p in _P8 if p["page"] == "c6"][0] + json.load(open("/home/claude/lcvid/audio/tl_c6.json"))["sent"][-1]["a"]), "Video 9, Advanced Claude Code Course", "The next video: Claude Code, advanced", "Video 9 goes up the next day. Add the card once it is live."),
+    endscreen="Video 9 (Advanced Claude Code) + Video 7 (Every AI model explained) + Subscribe.",
+))
+
+# ---------------------------------------------------------------- VIDEO 9: Advanced Claude Code course (25 Nov 2026)
+_P9 = json.load(open('/home/claude/acvid/audio/pages.json'))
+_N9 = {"s1": "Intro", "c1": "Chapter 1: Models and effort", "c2": "Chapter 2: Write a real skill", "c3": "Chapter 3: Build your own subagents", "c4": "Chapter 4: Hooks",
+       "c5": "Chapter 5: Permissions and settings", "c6": "Chapter 6: Connect real tools with MCP", "c7": "Chapter 7: Control the context", "c8": "Chapter 8: Run it with no one watching", "c9": "Recap"}
+c9 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N9[p["page"]]) for p in _P9]
+_L9 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P9))
+_D9 = "https://code.claude.com/docs/en/"
+d9 = f"""The advanced Claude Code course: everything after the basics. Write your own skills, build your own subagents, set hooks Claude can't ignore, lock down permissions and settings, connect real tools with MCP, control the context window, and run Claude Code with no one watching. Every command and setting was checked against Anthropic's documentation on 25 November 2026, on Claude Code 2.1.332.
+
+What's covered: /model, model aliases and opusplan, /effort levels and ultracode, /goal, SKILL.md frontmatter (disable-model-invocation, allowed-tools, context: fork), $ARGUMENTS and !`command` injection, custom subagents in .claude/agents with tools, model and isolation: worktree, hook events, matchers and exit code 2, settings precedence and allow / ask / deny rules, claude mcp add and MCP scopes, /context, /compact, /rewind and checkpoints, /btw, claude -p with --allowedTools, --output-format json, --json-schema and --bare, GitHub Actions, /loop and /schedule.
+
+New to Claude Code? Start with the beginner course (Video 1, The Ultimate Claude Code Tutorial).
+
+CHAPTERS
+{chapters(c9)}
+
+SOURCES (Anthropic's Claude Code documentation, checked 25 November 2026)
+Model configuration and effort: {_D9}model-config
+Goals: {_D9}goal
+Skills: {_D9}skills
+Subagents: {_D9}sub-agents
+Hooks guide: {_D9}hooks-guide
+Hooks reference: {_D9}hooks
+Settings: {_D9}settings
+Permissions: {_D9}permissions
+MCP: {_D9}mcp
+Checkpointing (rewind): {_D9}checkpointing
+Context window: {_D9}context-window
+Commands: {_D9}commands
+Headless mode (claude -p): {_D9}headless
+GitHub Actions: {_D9}github-actions
+Scheduled tasks and /loop: {_D9}scheduled-tasks
+Dynamic workflows (ultracode): {_D9}workflows
+
+IMPORTANT
+Claude Code changes fast. If something looks different on your screen, trust the docs. Model aliases are shown as they resolve on Anthropic's own API; some cloud providers map them to older models. Opus 5.5 starts at medium effort unless you or your organization set a level. Ultracode needs dynamic workflows; on the Pro plan you turn those on in /config. A stop hook can keep Claude working up to a limit, then Claude Code ends the turn. /schedule needs a paid claude.ai plan (Pro or higher) and runs in Anthropic's cloud; /loop only runs while the session is open.
+
+ABOUT THE VISUALS
+The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice made with ElevenLabs.
+
+{ABOUT}
+
+#ClaudeCode #Claude #AICoding"""
+V.append(dict(
+    id="v9", short="Claude Code pro", name="Advanced Claude Code Course", length=_L9, slot="Day 6",
+    file="Advanced-Claude-Code-Course_1440p_upscaled.mp4", size="599 MB",
+    url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Advanced-Claude-Code-Course_1440p_upscaled.mp4",
+    file_note="1080p upscaled to 1440p, like videos 2 to 8.",
+    titles=[("A", "Advanced Claude Code Course: Skills, Subagents, Hooks and More", "Your title. Put this in the Title box."),
+            ("B", "Claude Code Advanced Tutorial (2026): Hooks, MCP and Headless Mode", "The search title: people search for the feature names."),
+            ("C", "Claude Code Beyond the Basics: The Setup That Changes Everything", "The curiosity title, same idea as thumbnail I10.")],
+    spares=["Claude Code Like a Pro: 8 Features Most People Never Set Up", "Claude Code Zero to Pro, Part 2"],
+    thumbs=thumbs("I"), picks=[1, 2, 3],
+    thumb_names=["Claude Code advanced course", "Skills, hooks, subagents", "Zero to pro, part 2", "Hooks it can't ignore", "Build your own subagents", "8 things pros set up first", "Claude Code like a pro", "Claude Code advanced", "Master the context", "The setup pros use"],
+    description=d9, chapters=chapters(c9),
+    tags="claude code, claude code tutorial, claude code advanced, claude code course, claude code skills, claude code subagents, claude code hooks, claude code mcp, claude code headless, claude -p, claude code permissions, claude code settings, claude code github actions, opus 5.5, anthropic, ai coding, theaishipper",
+    pinned="Which one are you setting up first: a skill, a subagent or a hook? Tell me below.",
+    card=(_t([p["off"] for p in _P9 if p["page"] == "c9"][0] + json.load(open("/home/claude/acvid/audio/tl_c9.json"))["sent"][10]["a"]), "Video 1, The Ultimate Claude Code Tutorial", "The beginner course", "Video 1 is live first, so add it at upload."),
+    endscreen="Video 1 (Claude Code beginner course) + Video 8 (run AI on your own computer) + Subscribe.",
 ))
 
 CHANNEL = dict(

@@ -1,0 +1,21 @@
+/* c8: run it with no one watching */
+const s=i=>S(PAGE,i);
+chapter(8,s(2).a-.3);
+seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;
+  const T=TW(g,'ui_c8',[[t2-.3,1.15],[t2+.2,1.2],[t2+1.6,5.09],[t2+1.8,5.44],[t2+2.2,8.95]],{r0:0,rows:13,fs:28,w:1800});enter(T.el,t2-.2,{dy:30});
+  T.hl('-p, --print',W('c8',2,'prints',-.4),s(3).a,{cols:72,rows:2,from:2});push(.02)});
+seq('B',s(5).a-.3,{},g=>{const t3=s(3).a;const B=BX.hl_pipe;const bw=page(g,'hl_pipe',[[t3-.3,V(330,90,900)],[s(5).a,V(360,120,860)]]);hl(bw,B.c,W('c8',4,'Cat',-.2))});
+seq('C',s(6).a-.3,{},g=>{const t5=s(5).a;const B=BX.hl_top;const bw=page(g,'hl_top',[[t5-.3,V(330,330,900)],[s(6).a,V(340,350,870)]]);hl(bw,B.at,W('c8',5,'allowed',-.2))});
+seq('D',s(8).a-.3,{},g=>{const t6=s(6).a;const B=BX.hl_struct;const bw=page(g,'hl_struct',[[t6-.3,V(330,90,900)],[s(7).a-.2,V(340,110,880)],[s(7).a+.3,V(330,330,880)],[s(8).a,V(340,350,860)]]);
+  hl(bw,B.j,W('c8',6,'result',-.3));hl(bw,B.s,W('c8',7,'schema',-.3))});
+seq('E',s(11).a-.3,{},g=>{const t8=s(8).a;const B=BX.hl_bare,B2=BX.hl_bare2;const bw=page(g,'hl_bare',[[t8-.3,V(330,60,900)],[s(11).a,V(340,90,870)]]);hl(bw,B.b,W('c8',8,'bare',-.2));
+  const cr=crop(g,'hl_bare2.jpg',350,170,800,80,1.6,320,760);enter(cr.el,s(10).a-.2,{dy:30});hlc(cr,B2.r,s(10).a+.2)});
+seq('F',s(13).a-.3,{},g=>{const t11=s(11).a,ty=W('c8',12,'install',-.3);
+  const T=TW(g,'ui_c8',[[t11-.3,31.9],[ty,31.95],[ty+1.2,33.83],[ty+1.6,35.9]],{r0:20,rows:6,fs:32,w:1800});enter(T.el,t11-.2,{dy:30});
+  T.hl('Set up Claude GitHub Actions',ty+1.5,s(13).a,{cols:44});push(.02)});
+seq('G',s(14).a-.3,{},g=>{const t13=s(13).a;const B=BX.gha;const bw=page(g,'gha',[[t13-.3,V(330,40,900)],[s(14).a,V(340,60,880)]]);hl(bw,B.m,t13+.1)});
+seq('H',s(16).a-.3,{},g=>{const t14=s(14).a,ty=W('c8',14,'slash loop',-.2);
+  const T=TW(g,'ui_c8',[[t14-.3,37.3],[ty,37.34],[ty+.4,37.81],[ty+.8,39.9]],{r0:19,rows:7,fs:30,w:1800});enter(T.el,t14-.2,{dy:30});
+  T.hl('Repeat a prompt',ty+.7,s(16).a,{cols:64});push(.02)});
+seq('I',DUR,{},g=>{const t16=s(16).a;const B=BX.sched;const bw=page(g,'sched',[[t16-.3,V(330,150,900)],[DUR,V(340,170,870)]]);hl(bw,B.on,W('c8',16,'computer',-.3))});
+finish();

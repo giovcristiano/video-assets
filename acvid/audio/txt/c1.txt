@@ -1,0 +1,9 @@
+Chapter one. Models and effort.
+
+Two dials decide how hard Claude thinks. The first is the model. Type slash model to open the picker. On Anthropic's own API, opus means Opus five point five, sonnet means Sonnet five point five, and haiku means Haiku five point five. There's also fable, for your hardest and longest-running tasks. And opusplan, which uses Opus while you plan, then switches to Sonnet to write the code.
+
+The second dial is effort. Type slash effort, and pick low, medium, high, extra high, or max. Opus five point five starts at medium. Lower is faster and cheaper. Higher thinks deeper, for the hard problems.
+
+The same menu has a switch called ultracode. Turn it on, and Claude decides when a task deserves a workflow: a script that runs many subagents at once. It uses more tokens, so save it for big jobs.
+
+And when a task has a clear finish line, use slash goal. Say, slash goal, all tests pass. After every turn, a separate model checks the condition, and Claude keeps going until it's met, or judged impossible.

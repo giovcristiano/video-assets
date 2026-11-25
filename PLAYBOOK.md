@@ -12,6 +12,9 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 | 4 | How to Use Claude: The Complete Beginner's Guide | 18:34 | `clvid` (Claude app recreation engine: `scripts/capp.js`) |
 | 5 | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | `gmvid` (Gemini app recreation engine, dark: `scripts/gapp.js` + `gkit.js`) |
 | 6 | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | `agvid` (news explainer from documents: `scripts/akit.js` + `akit.css`, real PDF pages with phrase highlights via `scripts/pdfcap.py`) |
+| 7 | Every AI Model Explained in 10 Minutes | 9:57 | `mdvid` (field-guide look: element tiles per lab, `scripts/mkit.js` + `mkit.css`; real pages via `cap.py`, inner-scroll pages via `capv.py`) |
+| 8 | How to Run AI on Your Own Computer | 6:04 | `lcvid` (same engine as 7 plus `scripts/lkit.js`: teal look, memory bars, illustrated terminal; running Ollama itself was blocked, so its terminal is an illustration) |
+| 9 | Advanced Claude Code Course | 10:29 | `acvid` (mkit engine plus `scripts/akit.js` + `akit.css`: the real Claude Code UI recorded with `scripts/recA.py` (no network, placeholder key) and replayed with xterm.js inside the page (`tw()`/`TW()`, terminal highlights found in the live screen); demo project in `acvid/demo-project`) |
 
 ## Gio's rules (all stated by him; follow them without being asked)
 

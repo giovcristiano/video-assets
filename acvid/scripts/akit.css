@@ -1,0 +1,28 @@
+/* akit: video 9 (advanced Claude Code course). Claude Code's own terminal palette: warm near-black, clay accent. */
+.mdp,.mdcard{background:#1c1b19;border-color:#34322d}
+.mdp .mdpH{border-bottom-color:#2c2a26;color:#a8a396}
+.mdchip{background:#1f1d1a;border-color:#3a372f;color:#d9d4c6}
+.mdchip.clay{border-color:#7a4430;background:#2a1a13;color:#f2a283}
+.mdk{color:#a8a396}
+.acw{position:absolute;background:#141413;border:1.5px solid #34322d;border-radius:18px;box-shadow:0 40px 110px rgba(0,0,0,.6);overflow:hidden}
+.acw .acwH{height:52px;display:flex;align-items:center;gap:10px;padding:0 22px;border-bottom:1px solid #2a2824;font:500 19px JBM,monospace;color:#8a857a;white-space:nowrap}
+.acw .acwH i{width:13px;height:13px;border-radius:50%;background:#3a3832;display:inline-block}
+.acw .acwV{position:absolute;left:0;right:0;bottom:0;overflow:hidden}
+.acw .acwI{position:absolute;left:0;top:0;transform-origin:0 0}
+.acw .xterm .xterm-viewport{overflow:hidden!important;background:#141413!important}
+.acw .xterm-screen{background:#141413}
+.achl{position:absolute;z-index:5;border:2.5px solid #e8835f;border-radius:7px;box-shadow:0 0 0 4px rgba(232,131,95,.16),0 0 26px rgba(232,131,95,.25);pointer-events:none;opacity:0}
+/* chapter card: Claude Code's own slash menu */
+.acch{position:absolute;left:330px;width:1260px;background:#141413;border:1.5px solid #34322d;border-radius:20px;box-shadow:0 50px 120px rgba(0,0,0,.6);padding:26px 34px 22px}
+.acchP{display:flex;align-items:center;gap:14px;height:62px;border-top:1.5px solid #3a3832;border-bottom:1.5px solid #3a3832;font:500 30px JBM,monospace;color:#e9e6dc}
+.acchP .car{display:inline-block;width:16px;height:34px;background:#e9e6dc}
+.acchL{position:relative;margin-bottom:18px}
+.acchR{position:relative;display:flex;height:52px;align-items:center;font:500 25px JBM,monospace;color:#8a857a;white-space:nowrap}
+.acchR .c{width:470px;color:inherit}.acchR .d{color:inherit}
+.acchH{position:absolute;left:-14px;right:-14px;height:52px;border-radius:10px;background:rgba(232,131,95,.10);border:1.5px solid rgba(232,131,95,.45)}
+.acchS{margin-top:14px;font:500 21px JBM,monospace;color:#77736a}
+/* stacked settings levels */
+.aclv{position:absolute;height:92px;border-radius:16px;background:#1c1b19;border:1.5px solid #34322d;display:flex;align-items:center;padding:0 30px;gap:22px;box-shadow:0 24px 60px rgba(0,0,0,.45)}
+.aclv b{font:600 27px Inter;color:#e9e6dc;white-space:nowrap}.aclv span{font:500 21px JBM,monospace;color:#8a857a;white-space:nowrap}
+.aclv .n{width:44px;height:44px;border-radius:12px;background:#2a2824;display:flex;align-items:center;justify-content:center;font:700 22px JBM,monospace;color:#a8a396}
+.acend{position:absolute;border-radius:18px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.6);border:1.5px solid #34322d}

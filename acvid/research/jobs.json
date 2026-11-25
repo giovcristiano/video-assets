@@ -1,0 +1,405 @@
+[
+ {
+  "name": "mc_alias",
+  "url": "https://code.claude.com/docs/en/model-config",
+  "at": "^Model aliases$",
+  "above": 90,
+  "h": 1250,
+  "keys": {
+   "opus": "Uses the latest Opus model for complex reasoning tasks",
+   "fable": "for your hardest and longest-running tasks",
+   "plan": "Special mode that uses",
+   "api": "^Anthropic API$"
+  }
+ },
+ {
+  "name": "mc_effort",
+  "url": "https://code.claude.com/docs/en/model-config",
+  "at": "^Adjust effort level$",
+  "above": 90,
+  "h": 1300,
+  "keys": {
+   "lv": "^Opus 5.5, Sonnet 5.5, Haiku 5.5, Opus 5, Sonnet 5, Opus 4.8, and Opus 4.7$",
+   "low": "Lower effort is faster and cheaper for straightforward tasks",
+   "high": "higher effort provides deeper reasoning for complex problems",
+   "med": "Haiku 5.5 default to"
+  }
+ },
+ {
+  "name": "mc_ultra",
+  "url": "https://code.claude.com/docs/en/model-config",
+  "at": "slider also has an",
+  "above": 150,
+  "h": 700,
+  "keys": {
+   "u": "with it on, Claude orchestrates"
+  }
+ },
+ {
+  "name": "goal",
+  "url": "https://code.claude.com/docs/en/goal",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "a": "After each turn, a model checks whether the condition holds",
+   "b": "Claude keeps working until it's met"
+  }
+ },
+ {
+  "name": "sk_where",
+  "url": "https://code.claude.com/docs/en/skills",
+  "at": "^Choose where skills load$",
+  "above": 90,
+  "h": 900,
+  "keys": {
+   "pers": "All your projects on this machine",
+   "proj": "^Sessions in this repository"
+  }
+ },
+ {
+  "name": "sk_front",
+  "url": "https://code.claude.com/docs/en/skills",
+  "at": "^Frontmatter reference$",
+  "above": 90,
+  "h": 1700,
+  "keys": {
+   "name": "Command name shown in the",
+   "desc": "What the skill does and when to use it",
+   "dmi": "to prevent Claude from automatically loading this skill",
+   "at": "Tools Claude can use without asking permission",
+   "ctx": "to run in a forked subagent context"
+  }
+ },
+ {
+  "name": "sk_args",
+  "url": "https://code.claude.com/docs/en/skills",
+  "at": "This skill fixes a GitHub issue by number",
+  "above": 160,
+  "h": 900,
+  "keys": {
+   "ph": "placeholder gets replaced with whatever follows the skill name",
+   "ex": "When you run"
+  }
+ },
+ {
+  "name": "sk_dyn",
+  "url": "https://code.claude.com/docs/en/skills",
+  "at": "^Inject dynamic context$",
+  "above": 90,
+  "h": 900,
+  "keys": {
+   "run": "runs shell commands before the skill content is sent to Claude",
+   "diff": "gh pr diff"
+  }
+ },
+ {
+  "name": "sa_scope",
+  "url": "https://code.claude.com/docs/en/sub-agents",
+  "at": "^Choose the subagent scope$",
+  "above": 90,
+  "h": 900,
+  "keys": {
+   "proj": "^Current project$",
+   "user": "^All your projects$"
+  }
+ },
+ {
+  "name": "sa_front",
+  "url": "https://code.claude.com/docs/en/sub-agents",
+  "at": "^Frontmatter reference$",
+  "above": 90,
+  "h": 1900,
+  "keys": {
+   "desc": "When Claude should delegate to this subagent",
+   "tools": "the subagent can use, as a comma-separated string",
+   "model": "to use: ",
+   "iso": "to run the subagent in a temporary"
+  }
+ },
+ {
+  "name": "sa_inv",
+  "url": "https://code.claude.com/docs/en/sub-agents",
+  "at": "^Invoke subagents explicitly$",
+  "above": 90,
+  "h": 1000,
+  "keys": {
+   "at": "tells Claude to run the subagent for one task",
+   "nl": "Have the code-reviewer subagent look at my recent changes"
+  }
+ },
+ {
+  "name": "sa_rev",
+  "url": "https://code.claude.com/docs/en/sub-agents",
+  "at": "^Code reviewer$",
+  "above": 90,
+  "h": 900,
+  "keys": {
+   "no": "A subagent that reviews code without the Edit and Write tools",
+   "tools": "tools: Read, Grep, Glob, Bash"
+  }
+ },
+ {
+  "name": "hk_events",
+  "url": "https://code.claude.com/docs/en/hooks-guide",
+  "at": "^How hooks work$",
+  "above": 90,
+  "h": 1300,
+  "keys": {
+   "ss": "When a session begins or resumes",
+   "ups": "When a prompt is submitted, before Claude processes it",
+   "pre": "Before a tool call executes. Can block it",
+   "post": "After a tool call succeeds",
+   "notif": "When Claude Code sends a notification",
+   "stop": "When Claude finishes responding"
+  }
+ },
+ {
+  "name": "hk_protect",
+  "url": "https://code.claude.com/docs/en/hooks-guide",
+  "at": "^Block edits to protected files$",
+  "above": 90,
+  "h": 1000,
+  "keys": {
+   "fb": "Claude receives feedback explaining why the edit was blocked",
+   "ex": "exits with code 2 to block the edit"
+  }
+ },
+ {
+  "name": "hk_exit",
+  "url": "https://code.claude.com/docs/en/hooks-guide",
+  "at": "write a reason to stderr",
+  "above": 300,
+  "h": 800,
+  "keys": {
+   "e2": "write a reason to stderr"
+  }
+ },
+ {
+  "name": "st_prec",
+  "url": "https://code.claude.com/docs/en/settings",
+  "at": "When the same key appears in more than one place",
+  "above": 150,
+  "h": 1500,
+  "keys": {
+   "m": "^Managed settings$",
+   "c": "^Command line$",
+   "pl": "^Project local settings$",
+   "sp": "^Shared project settings$",
+   "u": "^User settings$",
+   "win": "a key at a higher level overrides the same key anywhere below it"
+  }
+ },
+ {
+  "name": "st_files",
+  "url": "https://code.claude.com/docs/en/settings",
+  "at": "^Settings files and who they affect$",
+  "above": 90,
+  "h": 1000,
+  "keys": {
+   "loc": "You, in this one project only"
+  }
+ },
+ {
+  "name": "pm_rules",
+  "url": "https://code.claude.com/docs/en/permissions",
+  "at": "^Use specifiers for fine-grained control$",
+  "above": 90,
+  "h": 700,
+  "keys": {
+   "b": "Matches the exact command",
+   "r": "file in the current directory",
+   "w": "Matches fetch requests to example.com"
+  }
+ },
+ {
+  "name": "pm_deny",
+  "url": "https://code.claude.com/docs/en/permissions",
+  "at": "^Settings precedence$",
+  "above": 90,
+  "h": 700,
+  "keys": {
+   "d": "If a tool is denied at any level, no other level can allow it"
+  }
+ },
+ {
+  "name": "pm_local",
+  "url": "https://code.claude.com/docs/en/settings",
+  "at": "When Claude asks permission to run a Bash command and you choose",
+  "above": 200,
+  "h": 600,
+  "keys": {
+   "l": "saves that approval as an",
+   "f": "settings\\.local\\.json"
+  }
+ },
+ {
+  "name": "mcp_scopes",
+  "url": "https://code.claude.com/docs/en/mcp",
+  "at": "^MCP installation scopes$",
+  "above": 90,
+  "h": 800,
+  "keys": {
+   "loc": "^Current project only$",
+   "proj": "^Yes, via version control$",
+   "user": "^All your projects$"
+  }
+ },
+ {
+  "name": "mcp_gh",
+  "url": "https://code.claude.com/docs/en/mcp",
+  "at": "^Example: Connect to GitHub for code reviews$",
+  "above": 90,
+  "h": 1000,
+  "keys": {
+   "pr": "Review PR #456 and suggest improvements",
+   "mine": "Show me all open PRs assigned to me",
+   "cmd": "claude mcp add --transport http github"
+  }
+ },
+ {
+  "name": "ck_rewind",
+  "url": "https://code.claude.com/docs/en/checkpointing",
+  "at": "^Rewind and summarize$",
+  "above": 90,
+  "h": 1100,
+  "keys": {
+   "esc": "press",
+   "both": "Restore code and conversation",
+   "conv": "^Restore conversation$",
+   "code": "^Restore code$",
+   "sum": "^Summarize from here$"
+  }
+ },
+ {
+  "name": "ck_limit",
+  "url": "https://code.claude.com/docs/en/checkpointing",
+  "at": "^Bash command changes not tracked$",
+  "above": 90,
+  "h": 700,
+  "keys": {
+   "b": "A file that only Bash commands changed"
+  }
+ },
+ {
+  "name": "ck_git",
+  "url": "https://code.claude.com/docs/en/checkpointing",
+  "at": "^Not a replacement for version control$",
+  "above": 90,
+  "h": 600,
+  "keys": {
+   "h": "^Not a replacement for version control$",
+   "t": "Checkpoints are designed for quick, session-level recovery"
+  }
+ },
+ {
+  "name": "cw_fill",
+  "url": "https://code.claude.com/docs/en/context-window",
+  "at": "^When your context fills up$",
+  "above": 90,
+  "h": 900,
+  "keys": {
+   "c": "focus on the auth bug fix"
+  }
+ },
+ {
+  "name": "hl_pipe",
+  "url": "https://code.claude.com/docs/en/headless",
+  "at": "^Pipe data through Claude$",
+  "above": 90,
+  "h": 800,
+  "keys": {
+   "c": "claude -p 'concisely explain the root cause of this build error'"
+  }
+ },
+ {
+  "name": "hl_struct",
+  "url": "https://code.claude.com/docs/en/headless",
+  "at": "^Get structured output$",
+  "above": 90,
+  "h": 1000,
+  "keys": {
+   "j": "structured JSON with result, session ID, and metadata",
+   "s": "To get output conforming to a specific schema"
+  }
+ },
+ {
+  "name": "hl_bare",
+  "url": "https://code.claude.com/docs/en/headless",
+  "at": "^Start faster with bare mode$",
+  "above": 90,
+  "h": 1000,
+  "keys": {
+   "b": "to reduce startup time by skipping auto-discovery",
+   "r": "is the recommended mode for scripted and SDK calls"
+  }
+ },
+ {
+  "name": "hl_top",
+  "url": "https://code.claude.com/docs/en/headless",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "at": "allowedTools"
+  }
+ },
+ {
+  "name": "gha",
+  "url": "https://code.claude.com/docs/en/github-actions",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "m": "to respond to @claude mentions, automate tasks, and turn issues into pull requests"
+  }
+ },
+ {
+  "name": "sched",
+  "url": "https://code.claude.com/docs/en/scheduled-tasks",
+  "at": "^Compare scheduling options$",
+  "above": 90,
+  "h": 800,
+  "keys": {
+   "on": "^Requires machine on$",
+   "open": "^Requires open session$"
+  }
+ },
+ {
+  "name": "cm_btw",
+  "url": "https://code.claude.com/docs/en/commands",
+  "at": "Ask a side question",
+  "above": 300,
+  "h": 700,
+  "keys": {
+   "b": "about the current session without adding to the conversation"
+  }
+ },
+ {
+  "name": "sa_iso",
+  "url": "https://code.claude.com/docs/en/sub-agents",
+  "at": "to run the subagent in a temporary",
+  "above": 320,
+  "h": 700,
+  "keys": {
+   "iso": "to run the subagent in a temporary"
+  }
+ },
+ {
+  "name": "cm_mcp",
+  "url": "https://code.claude.com/docs/en/commands",
+  "at": "Manage MCP server connections and OAuth authentication",
+  "above": 250,
+  "h": 600,
+  "keys": {
+   "m": "Manage MCP server connections and OAuth authentication"
+  }
+ },
+ {
+  "name": "hl_bare2",
+  "url": "https://code.claude.com/docs/en/headless",
+  "at": "is the recommended mode for scripted and SDK calls",
+  "above": 200,
+  "h": 600,
+  "keys": {
+   "r": "is the recommended mode for scripted and SDK calls"
+  }
+ }
+]

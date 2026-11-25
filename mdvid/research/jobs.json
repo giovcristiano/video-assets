@@ -1,0 +1,253 @@
+[
+ {
+  "name": "ant_tbl",
+  "url": "https://platform.claude.com/docs/en/models/overview",
+  "at": "If you\u2019re unsure which model to use",
+  "above": 140,
+  "h": 1150,
+  "keys": {
+   "rec": "start with Claude Opus 5.5 for most workloads",
+   "fable": "For demanding reasoning and long-horizon agentic work",
+   "sonnet": "The best combination of speed and intelligence",
+   "haiku": "For high-volume, latency-sensitive tasks",
+   "hp": "From \\$0.10 / input MTok",
+   "fp": "\\$8 / input MTok",
+   "op": "\\$4 / input MTok",
+   "sp": "\\$2 / input MTok"
+  }
+ },
+ {
+  "name": "oai_price",
+  "url": "https://developers.openai.com/api/docs/pricing",
+  "at": "gpt-6\\.2-astra",
+  "above": 330,
+  "h": 800,
+  "keys": {
+   "astra": "gpt-6\\.2-astra",
+   "sol": "gpt-6\\.2-sol",
+   "a_in": "\\$8\\.00",
+   "a_out": "\\$40\\.00",
+   "s_in": "\\$2\\.00",
+   "s_out": "2:\\$10\\.00"
+  }
+ },
+ {
+  "name": "g_carbon",
+  "url": "https://aistudio.google.com/docs/pricing",
+  "at": "^gemini-4-carbon$",
+  "above": 70,
+  "h": 900,
+  "keys": {
+   "intro": "\\$2\\.00 through November 30, 2026\\.",
+   "after": "\\$4\\.00 starting December 1, 2026\\.",
+   "oin": "\\$10\\.00 through November 30, 2026\\.",
+   "oafter": "\\$20\\.00 starting December 1, 2026"
+  }
+ },
+ {
+  "name": "g_neon",
+  "url": "https://aistudio.google.com/docs/pricing",
+  "at": "^gemini-4-neon$",
+  "above": 70,
+  "h": 900,
+  "keys": {
+   "in": "\\$3\\.00",
+   "out": "\\$15\\.00"
+  }
+ },
+ {
+  "name": "g_hyd",
+  "url": "https://aistudio.google.com/docs/pricing",
+  "at": "^gemini-4-hydrogen$",
+  "above": 70,
+  "h": 900,
+  "keys": {
+   "in": "\\$1\\.50",
+   "out": "\\$7\\.50"
+  }
+ },
+ {
+  "name": "g_app",
+  "url": "https://support.google.com/gemini/answer/18648722?hl=en",
+  "at": "Gemini 4 Hydrogen:",
+  "above": 260,
+  "h": 1300,
+  "keys": {
+   "hyd": "A high-speed, capable model",
+   "neon": "Frontier-level intelligence",
+   "carbon": "Our strongest model designed for advanced coding"
+  }
+ },
+ {
+  "name": "x_grok",
+  "url": "https://docs.x.ai/developers/models",
+  "at": "Meet grok-4\\.7",
+  "above": 120,
+  "h": 800,
+  "keys": {
+   "flag": "Our flagship model for code and everything else",
+   "ctx": "500k tokens",
+   "in": "\\$2\\.00 / 1M tokens",
+   "out": "\\$6\\.00 / 1M tokens"
+  }
+ },
+ {
+  "name": "x_img",
+  "url": "https://docs.x.ai/developers/models/grok-imagine-image-2.0",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "name": "grok-imagine-image-2\\.0",
+   "p": "\\$0\\.04"
+  }
+ },
+ {
+  "name": "x_vid",
+  "url": "https://docs.x.ai/developers/models/grok-imagine-video-1.5",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "name": "grok-imagine-video-1\\.5",
+   "p": "\\$0\\.08"
+  }
+ },
+ {
+  "name": "meta_wonder",
+  "url": "https://about.fb.com/news/2026/10/introducing-muse-wonder-models/",
+  "at": "^Takeaways$",
+  "above": 40,
+  "h": 760,
+  "keys": {
+   "code": "Muse Wonder Full is available today for Muse Code subscribers",
+   "api": "through the Meta Model API and Muse Code"
+  }
+ },
+ {
+  "name": "meta_spark",
+  "url": "https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/",
+  "at": "small and fast by design",
+  "above": 500,
+  "h": 1000,
+  "keys": {
+   "sf": "small and fast by design",
+   "pw": "Muse Spark now powers the Meta AI assistant"
+  }
+ },
+ {
+  "name": "spark_open",
+  "url": "https://research.meta.ai/blog/muse-spark-open",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "title": "The Most Capable US Open.Weight Model to Date",
+   "date": "October 15, 2026"
+  }
+ },
+ {
+  "name": "kimi_hf",
+  "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "name": "Kimi-K3\\.1-Pro"
+  }
+ },
+ {
+  "name": "tml_hf",
+  "url": "https://huggingface.co/thinkingmachines/Inkling-2-Small",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "name": "Inkling-2-Small",
+   "lic": "apache-2\\.0"
+  }
+ },
+ {
+  "name": "aa_lb",
+  "url": "https://artificialanalysis.ai/leaderboards/models",
+  "at": "Claude Fable 5\\.2",
+  "above": 260,
+  "h": 1250,
+  "keys": {
+   "fable": "Claude Fable 5\\.2",
+   "f65": "^65$",
+   "fcost": "\\$26\\.54",
+   "astra": "GPT-6\\.2 Astra",
+   "acost": "\\$4\\.00",
+   "sol": "GPT-6\\.2 Sol",
+   "scost": "\\$1\\.01",
+   "opus": "Claude Opus 5\\.5",
+   "ocost": "\\$10\\.04",
+   "kimi": "Kimi K3\\.1 Pro"
+  }
+ },
+ {
+  "name": "aa_home",
+  "url": "https://artificialanalysis.ai/",
+  "at": "Artificial Analysis Intelligence Index \u00b7 Higher is better",
+  "above": 220,
+  "h": 900,
+  "keys": {
+   "wf": "Muse Wonder Full \\(max\\)",
+   "kimi": "Kimi K3\\.1 Pro",
+   "high": "^Highest$"
+  }
+ },
+ {
+  "name": "aa_opus",
+  "url": "https://artificialanalysis.ai/models/claude-opus-5-5",
+  "at": "Artificial Analysis Intelligence Index \u00b7 Higher is better",
+  "above": 220,
+  "h": 900,
+  "keys": {
+   "low": "Claude Opus 5\\.5 \\(low\\)",
+   "max": "Claude Opus 5\\.5 \\(max\\)"
+  }
+ },
+ {
+  "name": "aa_carbon",
+  "url": "https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "date": "October 28, 2026",
+   "title": "Gemini 4 Carbon is the new #1 on the Artificial Analysis Intelligence Index v5"
+  }
+ },
+ {
+  "name": "vids",
+  "url": "https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/",
+  "at": "Starting today, anyone with a Google account",
+  "above": 500,
+  "h": 1000,
+  "keys": {
+   "three": "up to three 15-second videos per month in Vids at no cost",
+   "model": "Omni 1\\.2 Flash"
+  }
+ },
+ {
+  "name": "flow_models",
+  "url": "https://flow.google.com/about",
+  "at": "^Our Models$",
+  "above": 120,
+  "h": 950,
+  "keys": {
+   "omni": "^Gemini Omni$",
+   "nb": "^Nano Banana$"
+  },
+  "css": "html,body{height:auto!important;overflow:visible!important;min-height:0!important}"
+ },
+ {
+  "name": "flow_plan",
+  "url": "https://flow.google.com/about",
+  "at": "^Free of Charge$",
+  "above": 300,
+  "h": 1000,
+  "keys": {
+   "nbp": "^Nano Banana Pro$",
+   "veo": "^Veo 3\\.1 Lite$",
+   "omni": "^Omni 1\\.2 Flash \\(\u226410s\\)$"
+  },
+  "css": "html,body{height:auto!important;overflow:visible!important;min-height:0!important}"
+ }
+]

@@ -1,0 +1,24 @@
+/* Video 8: How to run AI on your own computer (6:04). Accent = teal. Pictures are stills from the video; logos from each company's own site. */
+const LC = '#4FD1C5', LCG = 'rgba(79,209,197,.40)';
+const lcpair = (x, y, h) => { E('', x, y, null, null, `<div style="display:flex;gap:${h * .35}px;align-items:center"><img src="logo/lmstudio.png" style="height:${h}px;border-radius:${h * .22}px"><span style="display:inline-flex;align-items:center;justify-content:center;height:${h}px;padding:0 ${h * .25}px;border-radius:${h * .22}px;background:#fff"><img src="logo/ollama.png" style="height:${h * .78}px"></span></div>`); };
+const lap = (x, y, w, inner) => { const d = E('', x, y, w, w * .66, `<div style="position:absolute;left:0;top:0;width:100%;height:86%;border-radius:${w * .03}px;background:#11181b;border:${w * .012}px solid #2a3538;overflow:hidden">${inner}</div><div style="position:absolute;left:-6%;right:-6%;bottom:0;height:9%;border-radius:0 0 ${w * .03}px ${w * .03}px;background:#2a3538"></div>`); return d; };
+TH.lc1 = () => { A(LC, LCG); glow(950, 370, 360, .18); lap(640, 120, 600, `<img src="img/lc_tiers_c.png" style="width:100%;margin-top:14%">`); lcpair(60, 60, 64);
+  T(['RUN AI', 'ON YOUR', '*OWN PC*'], { x: 56, y: 200, s: 132, w: 540, lh: .96 }); };
+TH.lc2 = () => { A(LC, LCG); glow(950, 360, 380, .2); pic('img/lc_tiers_c.png', { x: 640, y: 150, w: 600, r: 18, rot: 2.5 });
+  T(['FREE AI', 'ON YOUR', '*LAPTOP*'], { x: 56, y: 190, s: 136, w: 540, lh: .96 }); };
+TH.lc3 = () => { A(LC, LCG); glow(930, 360, 360, .2); lcpair(700, 230, 190);
+  T(['NO', 'INTERNET', '*NEEDED*'], { x: 56, y: 190, s: 138, w: 560, lh: .96 }); };
+TH.lc4 = () => { A(LC, LCG); glow(950, 370, 360, .18); lap(650, 140, 580, `<img src="img/lc_tiers_c.png" style="width:100%;margin-top:14%">`);
+  T(['YOUR OWN', '*PRIVATE*', 'AI'], { x: 56, y: 200, s: 134, w: 540, lh: .96 }); };
+TH.lc5 = () => { A(LC, LCG); glow(950, 360, 380, .2); lcpair(690, 120, 150); E('', 700, 340, 500, null, '<div style="font:800 150px Inter;color:#fff">vs</div>', 'opacity:.18');
+  T(['OLLAMA', 'vs LM', '*STUDIO*'], { x: 56, y: 190, s: 136, w: 560, lh: .96 }); };
+TH.lc6 = () => { A(LC, LCG); glow(950, 360, 360, .18); pic('img/lc_tiers_c.png', { x: 620, y: 120, w: 620, r: 18, rot: -2 });
+  T(['HOW MUCH', '*MEMORY*', 'YOU NEED'], { x: 56, y: 190, s: 120, w: 540, lh: .96 }); };
+TH.lc7 = () => { A(LC, LCG); glow(950, 370, 360, .2); lcpair(700, 120, 120); pic('img/lc_apps_c.png', { x: 660, y: 330, w: 560, r: 18, rot: 2 });
+  T(['AI WITH', 'NO *MONTHLY*', 'BILL'], { x: 56, y: 190, s: 124, w: 560, lh: .96 }); };
+TH.lc8 = () => { A(LC, LCG); glow(950, 370, 360, .18); lap(640, 120, 600, `<img src="img/lc_tiers_c.png" style="width:100%;margin-top:14%">`);
+  T(['LOCAL AI', 'IN *6*', 'MINUTES'], { x: 56, y: 190, s: 136, w: 520, lh: .96 }); };
+TH.lc9 = () => { A(LC, LCG); glow(940, 360, 380, .2); lcpair(690, 230, 200);
+  T(['FREE,', '*PRIVATE*', 'AI'], { x: 56, y: 200, s: 150, w: 540, lh: .96 }); };
+TH.lc10 = () => { A(LC, LCG); glow(950, 360, 360, .18); pic('img/lc_tiers_c.png', { x: 630, y: 140, w: 610, r: 18, rot: 3 });
+  T(['WHICH AI', 'FITS YOUR', '*COMPUTER*?'], { x: 56, y: 200, s: 118, w: 560, lh: .96 }); };

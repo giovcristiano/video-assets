@@ -1,0 +1,102 @@
+https://lmstudio.ai/docs/developer/core/server
+
+LM Studio
+Search
+⌘
+K
+
+Developer
+
+LM Studio Developer Docs
+API Changelog
+
+Core
+
+Server
+Serve on Local Network
+Server Settings
+Authentication
+Setup llmster as a Startup Task on Linux
+Run LM Studio as a service (headless)
+Using LM Link
+Using MCP via API
+Idle TTL and Auto-Evict
+
+REST API
+
+Overview
+Quickstart
+Stateful Chats
+Streaming events
+Chat with a model
+POST
+List your models
+GET
+Load a model
+POST
+Download a model
+POST
+Unload a model
+POST
+Get download status
+GET
+REST API v0
+
+OpenAI Compatibility
+
+OpenAI Compatibility Endpoints
+Chat Completions
+Completions (Legacy)
+Decisions
+Embeddings
+List Models
+Responses
+Structured Output
+Tool Use
+
+Anthropic Compatibility
+
+Anthropic Compatibility Endpoints
+Messages
+
+Jev Compatibility
+
+Jev Compatibility Endpoints
+Decisions (System One)
+LM Studio as a Local LLM API Server
+
+Run an LLM API server on localhost with LM Studio
+
+Copy Markdown
+Open
+
+You can serve local LLMs from LM Studio's Developer tab, either on localhost or on the network.
+
+LM Studio's APIs can be used through REST API, client libraries like lmstudio-js and lmstudio-python, and compatibility endpoints like OpenAI-compatible, Anthropic-compatible, and Jev (TypeSafe AI)-compatible.
+
+Running the server
+
+To run the server, go to the Developer tab in LM Studio, and toggle the "Start server" switch to start the API server.
+
+Alternatively, you can use lms (LM Studio's CLI) to start the server from your terminal:
+
+lms server start
+API options
+LM Studio REST API
+TypeScript SDK - lmstudio-js
+Python SDK - lmstudio-python
+OpenAI-compatible endpoints
+Anthropic-compatible endpoints
+Jev (TypeSafe AI)-compatible endpoints
+
+API Changelog
+
+Updates and changes to the LM Studio API.
+
+Serve on Local Network
+
+Allow other devices in your network use this LM Studio API server
+
+On this page
+Running the server
+API options

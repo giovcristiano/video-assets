@@ -1,0 +1,24 @@
+/* c7: control the context */
+const s=i=>S(PAGE,i);
+chapter(7,s(2).a-.3);
+seq('A',s(4).a-.3,{},g=>{const t2=s(2).a;
+  const P=panel(g,{title:'one long session',x:560,y:170,w:800,h:700});enter(P.el,t2-.2,{dy:30});
+  const rows=['your prompt','Claude reads 14 files','test output, 2,400 lines','your next prompt','Claude edits 6 files','a log you pasted','your next prompt','more test output'];
+  rows.forEach((r,i)=>{const e=mk(P.body,'mdchip',r,`position:relative;margin-bottom:12px;font-size:21px;height:46px;width:fit-content;${i%3==0?'margin-left:auto;':''}`);enter(e,t2+.2+i*.32,{dy:14,snd:null})});
+  const bar=mk(g,'mdcard',`<div style="display:flex;justify-content:space-between;font:500 21px JBM,monospace;color:#8a857a"><span>context window</span><span class="v"></span></div><div style="margin-top:12px;height:26px;border-radius:9px;background:#262420;overflow:hidden;width:480px"><div class="f" style="height:100%;width:0"></div></div>`,'left:1400px;top:430px;padding:24px 28px');enter(bar,t2+.1,{dy:20});
+  const f=bar.querySelector('.f'),v=bar.querySelector('.v');on(t=>{const u=eio(prog(t,t2+.2,s(4).a-.5));f.style.width=(u*86)+'%';f.style.background=u>.6?'#e8835f':'#a8a396';v.textContent=Math.round(u*86)+'%'});ILL9(g,560,880);push(.03)});
+seq('B',s(5).a-.3,{},g=>{const t4=s(4).a,ty=W('c7',4,'Slash context',-.2);
+  const T=TW(g,'ui_c7',[[t4-.3,23.96],[ty,24.02],[ty+.6,24.68],[ty+.9,25.2],[ty+1.4,30.66]],{r0:7,rows:23,fs:26,w:1600});enter(T.el,t4-.2,{dy:30});
+  T.hl('Context usage',W('c7',4,'coloured grid',-.4),s(5).a,{dc:-1,cols:42,rows:11});T.hl('Estimated tokens by category',W('c7',4,'filling',-.2),s(5).a,{cols:32,rows:8});push(.02)});
+seq('C',s(7).a-.3,{},g=>{const t5=s(5).a,ty=W('c7',5,'Slash compact',-.2),tf=W('c7',6,'slash compact',-.1);
+  const T=TW(g,'ui_c7',[[t5-.3,32.6],[ty,32.66],[ty+.5,33.05],[tf,33.06],[W('c7',6,'fix',.2),35.02]],{r0:27,rows:3,fs:34,w:1800});enter(T.el,t5-.2,{dy:30});
+  T.hl('/compact',ty+.6,s(7).a,{cols:44});push(.02)});
+seq('D',s(11).a-.3,{},g=>{const t7=s(7).a;const B=BX.ck_rewind;const bw=page(g,'ck_rewind',[[t7-.3,V(330,60,900)],[s(9).a-.2,V(340,100,880)],[s(9).a+.3,V(330,300,880)],[s(11).a,V(340,320,860)]]);
+  hl(bw,B.esc,W('c7',7,'escape',-.2),s(9).a-.2);hl(bw,B.both,W('c7',9,'both',-.2));hl(bw,B.conv,W('c7',9,'conversation',-.2));hl(bw,B.code,W('c7',9,'code',-.2));hl(bw,B.sum,W('c7',10,'summarize',-.2))});
+seq('E',s(14).a-.3,{},g=>{const t11=s(11).a;const B=BX.ck_limit,G=BX.ck_git;
+  const bw=page(g,'ck_limit',[[t11-.3,V(330,60,900)],[s(14).a,V(340,80,870)]]);hl(bw,B.b,W('c7',12,'shell',-.3));
+  const cg=crop(g,'ck_git.jpg',350,70,820,110,1.25,520,760);enter(cg.el,s(13).a-.1,{dy:30});hlc(cg,G.h,s(13).a+.2)});
+seq('F',DUR,{},g=>{const t14=s(14).a,ty=W('c7',14,'slash B T W',-.2);
+  const T=TW(g,'ui_c7',[[t14-.3,42.7],[ty,42.78],[ty+.4,43.13],[ty+.9,45.3]],{r0:24,rows:6,fs:34,w:1800});enter(T.el,t14-.2,{dy:30});
+  T.hl('Ask a side question',ty+.8,DUR,{cols:46});push(.02)});
+finish();

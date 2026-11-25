@@ -1,0 +1,2 @@
+cd /home/claude/mdvid
+python3 scripts/build.py s1 0 && python3 scripts/build.py c1 31.03 && python3 scripts/build.py c2 103.97 && python3 scripts/build.py c3 174.2 && python3 scripts/build.py c4 237.13 && python3 scripts/build.py c5 297.4 && cat scripts/env_c7.js scripts/c7.main.js > scripts/c7.body.js && python3 scripts/build.py c6 352.2 && python3 scripts/build.py c7 422.73 && python3 scripts/build.py c8 469.93 && python3 scripts/build.py c9 530.03 "window.END_FADE=1.4;"

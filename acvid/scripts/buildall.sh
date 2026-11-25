@@ -1,0 +1,2 @@
+cd /home/claude/acvid
+python3 scripts/build.py s1 0 && python3 scripts/build.py c1 26.93 && python3 scripts/build.py c2 105.97 && python3 scripts/build.py c3 179.57 && python3 scripts/build.py c4 250.93 && python3 scripts/build.py c5 327.43 && python3 scripts/build.py c6 407.0 && python3 scripts/build.py c7 462.03 && python3 scripts/build.py c8 521.7 && python3 scripts/build.py c9 598.8 "window.END_FADE=1.4;"

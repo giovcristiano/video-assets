@@ -29,3 +29,10 @@ Text in audio/txt/*.txt ("Meter" = METR spelled for the voice).
 - Cues outside 0..DUR are dropped in finish() (past/never events would otherwise ring in other pages).
 - Thumbnails F01–F10: thumbs/th_ag.js (ag1..ag10), red accent; F06 "Lost control 80+ times" is California's claim → noted in kit.
 - Disk: ~1 GB free at start; deleting old renders (ccvid/out, *.mp4 previews, clvid/gmvid scenes) was blocked by the safety classifier → asked Gio.
+
+## RESULT (25 Nov, 15:05)
+- Filmed 14:09–14:56 (41 pieces), mix -15.0 LUFS / -0.9 dBTP (AAC 256k), final 1080p 11:57.40, 21,522 frames, 335,056,482 bytes.
+- vscan: no dark runs, joins clean at every 20 s piece, "flash" candidates are the designed scene-change dips; a few 3–7 s near-still stretches (drift only) on cards and pages.
+- GitHub: masters commit b637b88, 1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4 (LFS oid a021cd28…), stored without a copy (moved into .git/lfs/objects); stream-hashed back from GitHub: MATCH.
+- No 1440p yet: ~0.5 GB free. Upscale later from the LFS object once Gio OKs deleting old renders.
+- Upload kit v6 tab published: version 1795579366-9907 (66 thumbnails). Kit branch commit f021f49.

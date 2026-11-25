@@ -1,0 +1,194 @@
+[
+ {
+  "name": "ol_home",
+  "url": "https://ollama.com/",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "pop": "Ollama is the most popular way to build with open models",
+   "inst": "^9M\\+$",
+   "priv": "Your prompts are never stored or trained on"
+  }
+ },
+ {
+  "name": "ol_dl",
+  "url": "https://ollama.com/download",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "curl": "curl -fsSL https://ollama.com/install.sh \\| sh",
+   "mac": "^macOS$",
+   "win": "^Windows$",
+   "cloud": "a cloud model name ends in :cloud"
+  }
+ },
+ {
+  "name": "ol_quick",
+  "url": "https://docs.ollama.com/quickstart",
+  "at": "^Run a model locally$",
+  "above": 200,
+  "h": 800,
+  "keys": {
+   "run": "^ollama run gemma4:e2b$",
+   "bye": "Type /bye to leave"
+  }
+ },
+ {
+  "name": "ol_gemma4",
+  "url": "https://ollama.com/library/gemma4",
+  "at": "^gemma4:latest$",
+  "above": 140,
+  "h": 760,
+  "keys": {
+   "e2b": "4\\.6GB - 7\\.5GB",
+   "b12": "7\\.7GB - 8\\.0GB",
+   "b31": "19GB - 20GB",
+   "b26": "16GB - 19GB",
+   "n12": "^gemma4:12b$",
+   "n31": "^gemma4:31b$",
+   "ne2b": "^gemma4:e2b$"
+  }
+ },
+ {
+  "name": "ol_glimmer",
+  "url": "https://ollama.com/library/muse-glimmer",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "size": "^18GB$",
+   "run": "^ollama run muse-glimmer$"
+  }
+ },
+ {
+  "name": "ol_cli",
+  "url": "https://docs.ollama.com/cli",
+  "at": "^List models$",
+  "above": 520,
+  "h": 1000,
+  "keys": {
+   "ls": "^ollama ls$",
+   "ps": "^ollama ps$"
+  }
+ },
+ {
+  "name": "ol_faq",
+  "url": "https://docs.ollama.com/faq",
+  "at": "Use the ollama ps command",
+  "above": 120,
+  "h": 800,
+  "keys": {
+   "col": "The Processor column will show which memory the model was loaded into",
+   "gpu": "100% GPU means",
+   "cpu": "100% CPU means"
+  }
+ },
+ {
+  "name": "ol_cc",
+  "url": "https://docs.ollama.com/integrations/claude-code",
+  "y": 0,
+  "h": 1300,
+  "keys": {
+   "launch": "^ollama launch claude$",
+   "ctx": "Choose a model and set a 64k\\+ context window"
+  }
+ },
+ {
+  "name": "ol_price",
+  "url": "https://ollama.com/pricing",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "local": "^Run models locally$",
+   "nosub": "^No subscription$"
+  }
+ },
+ {
+  "name": "lms_home",
+  "url": "https://lmstudio.ai/",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "bionic": "Bionic is LM Studio's agent for open models"
+  }
+ },
+ {
+  "name": "lms_dl",
+  "url": "https://lmstudio.ai/download",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "classic": "^Download LM Studio$",
+   "exp": "Experiment with LLMs on your computer"
+  }
+ },
+ {
+  "name": "lms_price",
+  "url": "https://lmstudio.ai/pricing",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "free": "^Run local LLMs on your machine$"
+  }
+ },
+ {
+  "name": "lms_glimmer",
+  "url": "https://lmstudio.ai/models/muse-glimmer",
+  "y": 0,
+  "h": 900,
+  "keys": {
+   "mem": "To run the smallest Muse Glimmer, you need at least 26 GB of RAM"
+  }
+ },
+ {
+  "name": "g12",
+  "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/",
+  "at": "Laptop ready",
+  "above": 400,
+  "h": 900,
+  "keys": {
+   "lap": "Small enough to run locally with just 16GB of VRAM or unified memory"
+  }
+ },
+ {
+  "name": "uns",
+  "url": "https://unsloth.ai/docs/models/muse-glimmer",
+  "at": "As a rule of thumb",
+  "above": 300,
+  "h": 800,
+  "keys": {
+   "rule": "your total available memory should at least exceed the size of the quantized model you download",
+   "slow": "generation will be slower"
+  }
+ },
+ {
+  "name": "ol_cloud",
+  "url": "https://docs.ollama.com/cloud",
+  "at": "Run larger models in Ollama",
+  "above": 160,
+  "h": 800,
+  "keys": {
+   "run": "Inference runs on Ollama.s cloud service",
+   "local": "disable cloud features"
+  }
+ },
+ {
+  "name": "ol_cc2",
+  "url": "https://docs.ollama.com/integrations/claude-code",
+  "at": "Choose a model and set a 64k",
+  "above": 360,
+  "h": 800,
+  "keys": {
+   "ctx": "Choose a model and set a 64k\\+ context window",
+   "cloudex": "gemma4:cloud"
+  }
+ },
+ {
+  "name": "lms_gemma4",
+  "url": "https://lmstudio.ai/models/gemma-4",
+  "at": "^Memory Requirements$",
+  "above": 420,
+  "keys": {
+   "mem": "To run the smallest Gemma 4, you need at least 4 GB of RAM"
+  }
+ }
+]

@@ -1,0 +1,11 @@
+Chapter two. What your computer needs.
+
+One thing decides what you can run: memory.
+
+A model is a big file of numbers, and it has to fit in memory while it runs. Unsloth, who package many of these models, give a simple rule: your available memory should be bigger than the model file you download.
+
+On a Mac with Apple Silicon, that's the unified memory, which the processor and graphics share. On a Windows or Linux PC, it's ideally your graphics card's memory. If a model doesn't fit, it can spill into normal RAM, but it gets much slower.
+
+Here are real download sizes from Ollama's library. Google's Gemma 4 E2B is four point six gigabytes. Gemma 4 twelve B is about eight. Meta's Muse Glimmer, a thirty billion parameter model, is eighteen. And Gemma 4 thirty-one B is about twenty.
+
+Google says Gemma 4 twelve B runs on a laptop with sixteen gigabytes of memory.

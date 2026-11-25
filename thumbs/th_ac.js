@@ -1,0 +1,22 @@
+/* Video 9: Advanced Claude Code course (10:29). Accent = Claude coral. Pictures are the real Claude Code screens recorded for the video. */
+const AC = '#F28B60';
+TH.ac1 = () => { A(AC); glow(950, 370, 360, .2); pic('img/ac_model_c.png', { x: 600, y: 150, w: 660, r: 16, rot: 2.5 }); logo('claude_dark', 60, 58, 56);
+  T(['CLAUDE CODE', '*ADVANCED*', ['COURSE', .9]], { x: 54, y: 220, s: 104, w: 540, lh: .98 }); };
+TH.ac2 = () => { A(AC); glow(950, 360, 360, .2); pic('img/ac_hooks_c.png', { x: 600, y: 140, w: 660, r: 16, rot: -2 });
+  T(['SKILLS,', 'HOOKS,', '*SUBAGENTS*'], { x: 56, y: 190, s: 120, w: 540, lh: .96 }); };
+TH.ac3 = () => { A(AC); glow(950, 370, 360, .18); pic('img/ac_context_c.png', { x: 640, y: 110, w: 600, r: 16, rot: 2 }); logo('claude_dark', 60, 58, 56);
+  T(['ZERO TO', 'PRO, *PART 2*'], { x: 54, y: 240, s: 128, w: 560, lh: .98 }); };
+TH.ac4 = () => { A(AC); glow(950, 360, 380, .2); pic('img/ac_script_c.png', { x: 640, y: 100, w: 600, r: 16, rot: -2.5 });
+  T(['HOOKS IT', '*CAN\'T*', 'IGNORE'], { x: 56, y: 200, s: 132, w: 540, lh: .96 }); };
+TH.ac5 = () => { A(AC); glow(950, 370, 360, .2); pic('img/ac_agent_c.png', { x: 600, y: 170, w: 660, r: 16, rot: 2 });
+  T(['BUILD YOUR', 'OWN', '*SUBAGENTS*'], { x: 56, y: 200, s: 112, w: 540, lh: .96 }); };
+TH.ac6 = () => { A(AC); glow(950, 360, 360, .18); pic('img/ac_menu_c.png', { x: 610, y: 160, w: 640, r: 16, rot: -2 });
+  T(['8 THINGS', '*PROS* SET', 'UP FIRST'], { x: 56, y: 200, s: 118, w: 540, lh: .96 }); };
+TH.ac7 = () => { A(AC); glow(950, 370, 360, .2); pic('img/ac_model_c.png', { x: 610, y: 160, w: 650, r: 16, rot: -2.5 });
+  T(['CLAUDE CODE', 'LIKE A', '*PRO*'], { x: 56, y: 190, s: 118, w: 540, lh: .96 }); };
+TH.ac8 = () => { A(AC); glow(950, 360, 360, .2); E('', 700, 160, 480, 480, '<img src="logo/claude_spark.png" style="width:100%;display:block;filter:drop-shadow(0 0 70px rgba(217,119,87,.6))">');
+  T(['CLAUDE CODE', '*ADVANCED*'], { x: 56, y: 250, s: 112, w: 560, lh: .98 }); };
+TH.ac9 = () => { A(AC); glow(950, 370, 360, .18); pic('img/ac_context_c.png', { x: 620, y: 120, w: 620, r: 16, rot: -2 });
+  T(['MASTER', 'THE', '*CONTEXT*'], { x: 56, y: 190, s: 134, w: 540, lh: .96 }); };
+TH.ac10 = () => { A(AC); glow(950, 360, 360, .2); pic('img/ac_hooks_c.png', { x: 600, y: 170, w: 660, r: 16, rot: 2 }); logo('claude_dark', 60, 58, 56);
+  T(['THE SETUP', '*PROS* USE'], { x: 56, y: 250, s: 124, w: 560, lh: .98 }); };

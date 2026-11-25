@@ -1,0 +1,26 @@
+/* c4: hooks */
+const s=i=>S(PAGE,i);
+chapter(4,s(2).a-.3);
+seq('A',s(5).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;
+  const M=filePanel(g,'CLAUDE.md',['# Conventions','- Use 2-space indentation','- Run npm test before committing'],110,360,560,22);enter(M.el,t2-.2,{dy:30});ILL9(g,110,560);
+  on(t=>{M.el.style.opacity=lerp(1,.45,eo(prog(t,t3,t3+.4)))});
+  const F=filePanel(g,'.claude/settings.json',['{',`  ${JK('"hooks"')}: {`,`    ${JK('"PreToolUse"')}: [`,'      {',`        ${JK('"matcher"')}: ${JS('"Edit|Write"')},`,`        ${JK('"hooks"')}: [`,'          {',`            ${JK('"type"')}: ${JS('"command"')},`,`            ${JK('"command"')}: ${JS('"\\"$CLAUDE_PROJECT_DIR\\"/.claude/hooks/protect-files.sh"')}`,'          }','        ]','      }','    ]','  }','}'],720,130,1120,20);
+  enter(F.el,t3-.1,{dy:30});litLine(F.L[2],W('c4',4,'event',-.2));litLine(F.L[4],W('c4',4,'matcher',-.2));litLine(F.L[8],W('c4',4,'command',-.2));push(.02)});
+seq('B',s(12).a-.3,{},g=>{const t5=s(5).a;const B=BX.hk_events;
+  const bw=page(g,'hk_events',[[t5-.3,V(330,150,920)],[s(6).a,V(340,200,880)],[s(9).a,V(340,420,880)],[s(11).a,V(340,640,880)],[s(12).a,V(345,660,860)]]);
+  hl(bw,B.ss,W('c4',6,'Session',-.2),s(7).a);hl(bw,B.ups,W('c4',7,'User',-.2),s(8).a);hl(bw,B.pre,W('c4',8,'Pre',-.2),s(9).a);hl(bw,B.post,W('c4',9,'Post',-.2),s(10).a);hl(bw,B.notif,W('c4',10,'Notification',-.2),s(11).a);hl(bw,B.stop,W('c4',11,'stop',-.2))});
+seq('C',s(14).a-.3,{},g=>{const t12=s(12).a,ty=t12+.2;
+  const T=TW(g,'ui_c4',[[t12-.3,29.9],[ty,29.95],[ty+.5,30.43],[ty+.9,30.93],[ty+1.3,33.6]],{r0:15,rows:14,fs:30,w:1780});enter(T.el,t12-.2,{dy:30});
+  T.hl('PreToolUse',W('c4',13,'pre tool',-.2),s(14).a);T.hl('Edit|Write · command',W('c4',13,'matcher',-.2),s(14).a,{cols:10});T.hl('protect-files',W('c4',13,'script',-.2),s(14).a);push(.02)});
+seq('D',s(16).a-.3,{},g=>{const t14=s(14).a;
+  const T=TW(g,'ui_c4',[[t14-.3,1.15],[t14+.2,1.2],[t14+1.1,3.28],[t14+1.3,3.63],[t14+1.6,5.2]],{r0:0,rows:21,fs:27,w:1500});enter(T.el,t14-.2,{dy:30});
+  T.hl('FILE_PATH=$(echo',W('c4',14,'reads',-.2),s(15).a,{cols:66});T.hl('PROTECTED_PATTERNS=',W('c4',15,'env',-.3),s(16).a,{cols:52});
+  T.hl('echo "Blocked',W('c4',15,'prints',-.2),s(16).a,{cols:72});T.hl('exit 2',W('c4',15,'exits',-.2),s(16).a);push(.02)});
+seq('E',s(18).a-.3,{},g=>{const t16=s(16).a;const B=BX.hk_protect;const bw=page(g,'hk_protect',[[t16-.3,V(330,80,900)],[s(18).a,V(340,100,870)]]);hl(bw,B.ex,W('c4',16,'Exit',-.2));hl(bw,B.fb,W('c4',17,'reads',-.3))});
+seq('F',s(20).a-.3,{},g=>{const t18=s(18).a;
+  const T=TW(g,'ui_c4',[[t18-.3,33.62],[DUR,33.62]],{r0:15,rows:14,fs:30,w:1780});enter(T.el,t18-.2,{dy:30});
+  T.hl('PostToolUse',W('c4',19,'post',-.2),s(20).a);T.hl('npx prettie',W('c4',19,'Prettier',-.2),s(20).a,{cols:12});push(.02)});
+seq('G',s(21).a-.3,{},g=>{const t20=s(20).a;const B=BX.hk_events;const bw=page(g,'hk_events',[[t20-.3,V(330,820,900)],[s(21).a,V(340,830,880)]]);hl(bw,B.stop,W('c4',20,'stop',-.2))});
+seq('H',DUR,{},g=>{const t21=s(21).a;const ty=W('c4',21,'slash hooks',-.2);
+  const T=TW(g,'ui_c4',[[t21-.3,29.9],[ty,29.95],[ty+.4,30.43],[ty+.6,30.93],[ty+.9,33.6]],{r0:15,rows:14,fs:30,w:1780});enter(T.el,t21-.2,{dy:30});push(.02)});
+finish();

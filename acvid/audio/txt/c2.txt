@@ -1,0 +1,9 @@
+Chapter two. Write a real skill.
+
+A skill is a folder with one file in it, called skill dot M D. Put the folder in dot claude slash skills inside your project, and your whole team gets it. Put it in the same folder in your home directory, and you get it in every project.
+
+The file starts with a short header. The name becomes the slash command. The description is how Claude decides when to use it, so put the main use case first.
+
+Three more lines make it powerful. Disable model invocation, set to true, means only you can run it. That's what you want for anything like a deploy. Allowed tools lets it use the tools you list without asking, until your next message. And context fork runs it in a subagent, so it doesn't fill up your conversation.
+
+Then two tricks. Dollar arguments is replaced by whatever you type after the command. So slash fix issue, one two three, tells Claude to fix issue one two three. And an exclamation mark, with a command in backticks, runs that command first and pastes in the result. So a pull request skill can arrive with the real diff already inside it.

@@ -1,0 +1,25 @@
+/* c1: models and effort (real /model and /effort menus) */
+const s=i=>S(PAGE,i);
+chapter(1,s(2).a-.3);
+seq('A',s(7).a-.3,{},g=>{const t2=s(2).a,t4=s(4).a,t5=s(5).a,t6=s(6).a;const ty=W('c1',4,'slash model',-.2);
+  const T=TW(g,'ui_c1',[[t2,24.3],[ty,24.43],[ty+.5,24.9],[ty+.9,25.4],[ty+1.2,27.45],[W('c1',5,'opus means',-.3),27.5],[W('c1',5,'opus means',.1),28.4],[W('c1',6,'fable',-.3),28.45],[W('c1',6,'fable',.1),28.6]],{r0:15,rows:15,fs:30,w:1780});
+  enter(T.el,t2-.2,{dy:30});
+  T.hl('Opus 5.5 · Best',W('c1',5,'opus means',-.1),W('c1',5,'sonnet',-.2),{dc:0,cols:15});
+  T.hl('Sonnet 5.5',W('c1',5,'sonnet means',-.1),W('c1',5,'haiku',-.2),{cols:10});
+  T.hl('Haiku 5.5 ·',W('c1',5,'haiku means',-.1),s(6).a-.1,{cols:9});
+  T.hl('Fable 5.2',W('c1',6,'fable',-.1),s(7).a,{cols:72});push(.02)});
+seq('B',s(8).a-.3,{},g=>{const t7=s(7).a;const B=BX.mc_alias;const bw=page(g,'mc_alias',[[t7-.3,V(330,250,980)],[s(8).a,V(340,330,940)]]);hl(bw,B.plan,W('c1',7,'opusplan',-.2))});
+seq('C',s(10).a-.3,{},g=>{const t8=s(8).a,ty=W('c1',9,'slash effort',-.2);
+  const T=TW(g,'ui_c1',[[t8,36.06],[W('c1',9,'medium',-.1),36.1],[W('c1',9,'high',-.15),36.12],[W('c1',9,'high',.05),37.05],[W('c1',9,'extra',-.15),37.12],[W('c1',9,'extra',.1),37.4],[W('c1',9,'max',-.15),62.22],[W('c1',9,'max',.2),62.6]],{r0:18,rows:10,fs:32,w:1780});
+  enter(T.el,t8-.2,{dy:30});T.hl('Faster',W('c1',9,'pick',-.1),s(10).a,{cols:41,rows:3,from:10});push(.02)});
+seq('D',s(13).a-.3,{},g=>{const t10=s(10).a;const B=BX.mc_effort;const bw=page(g,'mc_effort',[[t10-.3,V(330,700,900)],[s(11).a-.2,V(340,690,900)],[s(11).a+.3,V(330,100,900)],[s(13).a,V(340,130,880)]]);
+  hl(bw,B.med,W('c1',10,'medium',-.3),s(11).a-.3);hl(bw,B.low,W('c1',11,'faster',-.2));hl(bw,B.high,W('c1',12,'deeper',-.2))});
+seq('E',s(14).a+1.6,{},g=>{const t13=s(13).a,tu=W('c1',13,'ultracode',-.1);
+  const T=TW(g,'ui_c1',[[t13-.3,112.6],[tu,112.7],[tu+.15,113.36],[tu+.6,113.5]],{r0:18,rows:10,fs:32,w:1780});enter(T.el,t13-.2,{dy:30});
+  T.hl('Ultracode',tu+.2,s(14).a+1.9,{cols:12});T.hl('Ultracode: dynamic',W('c1',14,'workflow',-.3),s(14).a+1.9,{cols:39});push(.02)});
+seq('F',s(16).a-.3,{},g=>{const a=s(14).a+1.6;const B=BX.mc_ultra;const bw=page(g,'mc_ultra',[[a-.3,V(330,60,900)],[s(16).a,V(340,80,870)]]);hl(bw,B.u,a+.3)});
+seq('G',s(18).a-.3,{},g=>{const t16=s(16).a,tg=W('c1',16,'slash goal',-.2),t17=s(17).a;
+  const T=TW(g,'ui_c1',[[t16-.3,139.85],[tg,139.9],[tg+.5,140.42],[tg+1.1,140.9],[W('c1',17,'all',-.1),141.9],[W('c1',17,'pass',.3),143.26]],{r0:23,rows:7,fs:34,w:1780});enter(T.el,t16-.2,{dy:30});
+  T.hl('Set a goal',tg+1.0,t17,{cols:42});T.hl('/goal all tests pass',W('c1',17,'pass',.35),s(18).a,{dc:0,cols:20});push(.02)});
+seq('H',DUR,{},g=>{const t18=s(18).a;const B=BX.goal;const bw=page(g,'goal',[[t18-.3,V(330,250,900)],[DUR,V(340,270,860)]]);hl(bw,B.a,t18+.2)});
+finish();
