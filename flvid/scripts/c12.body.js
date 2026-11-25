@@ -1,0 +1,20 @@
+/* c12: before you post */
+const s=i=>S(PAGE,i);
+chapter(12,s(2).a-.3);
+seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;const C=[['eye','Watermarks'],['coin','Ownership'],['lock','Privacy'],['shield','Content']];
+  C.forEach((c,i)=>{const e=mk(g,'fcard',`${I(c[0],46,'#f6b453',1.8)}<div class="fcH" style="margin-top:20px">${c[1]}</div>`,`left:${(200+i*400)/1.2}px;top:${360/1.2}px;width:${340/1.2}px;zoom:1.2`);enter(e,t2+.2+i*.2,{dy:30})});push(.04)});
+RA('B1',s(5).a-.3,'gs_wm',[['syn',s(4).a+.1]],{up:200});
+seq('B2',s(6).a-.3,{},g=>{const t5=s(5).a;const A=fapp(g,{x:160,y:80,w:1600,h:920,cols:3,pb:false,tiles:['cliff','lamp','storm2','ship','window','relight'].map(k=>({k,dur:'8s'}))});
+  const P=profile(g,1300,150,{show:[t5+.4,1e9],tog:{row:1,K:[[0,false],[t5+1.6,true]]},hv:[[0,-1],[t5+1.2,1]]});cue('tick',t5+1.6);
+  cursor(g,[[t5,900,600],[t5+.3,1721,114],[t5+1.3,1690,320],[s(6).a,1690,320]],[t5+.35,t5+1.6]);push(.02)});
+RA('B3',s(7).a-.3,'gs_wm',[['vis',s(5).a-.5],['auto',s(6).a+.1]],{up:260});
+RA('C',s(10).a-.3,'gs_own',[['own',s(8).a+.2]],{up:180});
+RA('D1',s(12).a-.3,'dt_priv',[['imp',s(11).a]],{up:120});
+RA('D2',s(13).a-.3,'dt_rev',[['rev',s(12).a+.1]],{up:200});
+RA('D3',s(14).a-.3,'dt_priv',[['conf',s(13).a+.1]],{up:200});
+seq('D4',s(15).a-.3,{},g=>{const t14=s(14).a;const A=fapp(g,{x:160,y:80,w:1600,h:920,cols:3,pb:false,tiles:['cliff','lamp','storm2'].map(k=>({k,dur:'8s'}))});
+  const p=mk(g,'fpop','','left:1180px;top:150px;width:520px;padding:12px 16px');ftogs(p,[['Help improve Google Flow',[[0,true],[t14+1.4,false]]]]);showAt(p,t14+.5,1e9,-10);cue('pop',t14+.5);
+  cursor(g,[[t14,900,600],[t14+.4,1675,114],[t14+1.3,1640,180],[s(15).a,1640,180]],[t14+.45]);push(.02)});
+RA('E1',s(17).a-.3,'gs_policy',[['p',s(16).a+.1],['m',W(PAGE,16,'minors',-.3)]],{up:200});
+seq('E2',DUR,{},g=>{const t17=s(17).a;const e=mk(g,'fcard',`<div style="display:flex;align-items:center;gap:22px">${I('yt',64,'#f28b82',1.6)}<div class="fcH">YouTube Community Guidelines</div></div>`,`left:${520/1.3}px;top:${430/1.3}px;width:${880/1.3}px;zoom:1.3`);enter(e,t17,{dy:30});push(.04)});
+finish();

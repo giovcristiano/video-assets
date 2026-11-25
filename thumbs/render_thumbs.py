@@ -7,7 +7,7 @@ from playwright.sync_api import sync_playwright
 D = os.path.dirname(os.path.abspath(__file__)); OUT = D + "/out"; os.makedirs(OUT + "/notext", exist_ok=True)
 draft = "--draft" in sys.argv; ids = [a for a in sys.argv[1:] if not a.startswith("--")]
 if not ids:
-    for f in ("th_cc.js", "th_gp.js", "th_ap.js", "th_cl.js", "th_gm.js", "th_ag.js", "th_md.js", "th_lc.js", "th_ac.js"): ids += re.findall(r"^TH\.(\w+)\s*=", open(f"{D}/{f}").read(), re.M)
+    for f in ("th_cc.js", "th_gp.js", "th_ap.js", "th_cl.js", "th_gm.js", "th_ag.js", "th_md.js", "th_lc.js", "th_ac.js", "th_fl.js"): ids += re.findall(r"^TH\.(\w+)\s*=", open(f"{D}/{f}").read(), re.M)
 def save_under(im, path, cap=1_950_000):
     for q in (92, 90, 88, 85, 82, 78):
         buf = io.BytesIO(); im.save(buf, "JPEG", quality=q, optimize=True, subsampling=0 if q >= 88 else 2)

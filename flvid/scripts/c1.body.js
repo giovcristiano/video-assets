@@ -1,0 +1,25 @@
+/* c1: what Google Flow is, and who can use it */
+const s=i=>S(PAGE,i);
+chapter(1,s(2).a-.3);
+seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;
+  const A=fapp(g,{x:200,y:70,w:1520,h:940,cols:3,pb:false,tiles:[{k:'cliff',at:t2,dur:'8s'},{k:'lamp',at:t2+.08,dur:'8s'},{k:'storm',at:t2+.16,dur:'8s'},{k:'ship',at:t2+.24,dur:'8s'},{k:'pip',at:t2+.32,img:1},{k:'window',at:t2+.4,dur:'8s'},{k:'relight',at:t2+.48,dur:'8s'},{k:'stairs',at:t2+.56,img:1},{k:'pip2',at:t2+.64,img:1}]});
+  enter(A.el,t2-.25,{dy:30,snd:null});push(.035)});
+seq('B',s(4).a-.3,{},g=>{const t3=s(3).a;const bw=vpage(g,'ab_mod',[[t3-.3,V(160,150,1120)],[s(4).a,V(190,170,1060)]]);hl(bw,BX.ab_mod.adv,W(PAGE,3,'advanced',-.2))});
+RP('C',W(PAGE,4,'this May',-.35),'bm_intro',[330,60,780],[['io',s(4).a+.2]]);
+RP('D',s(5).a-.3,'bm_head',[180,40,1120],[['date',W(PAGE,4,'this May',-.1)]],{fn:(g,bw)=>{const L=[['spark','agent'],['video','Gemini Omni'],['apps','tools'],['phone','phone apps']];
+  L.forEach((q,i)=>{const n=note(g,`${I(q[0],26,'#ffe2b0',2)}<span style="margin-left:12px">${q[1]==='agent'?'Agent':q[1]==='tools'?'Tools':q[1]==='phone apps'?'Mobile apps':q[1]}</span>`,1240,300+i*96,W(PAGE,4,q[1],-.2));n.style.display='flex';n.style.alignItems='center'})}});
+seq('E',s(7).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a;
+  const A=fapp(g,{x:150,y:70,w:1620,h:940,cols:4,model:'Omni Flash 1.2',tiles:[{k:'cliff',dur:'8s'},{k:'pip',img:1},{k:'lamp',gen:[t5+2.2,t5+4.4],dur:'8s'},{k:'window',gen:[t5+2.3,t5+4.6],dur:'8s'}],pbo:{model:'Video · Omni Flash 1.2'}});
+  A.pb.type('Pip polishes the giant lamp lens, warm light, storybook style',t5+.1,t5+1.8);A.pb.press(t5+2.05);
+  railHi(A,2,t6+.1,t6+1.4);railHi(A,4,W(PAGE,6,'scenes',-.3),1e9);
+  const st=mk(g,'','','position:absolute;left:470px;top:820px;width:1100px;height:120px;border-radius:16px;background:#17181b;border:1.5px solid #2b2c31;box-shadow:0 30px 70px rgba(0,0,0,.6)');showAt(st,W(PAGE,6,'scenes',-.2),1e9,24);
+  ['cliff','lamp','storm','ship','window','relight'].forEach((k,i)=>{const c=mk(st,'ft','',`position:absolute;left:${14+i*180}px;top:14px;width:166px;height:92px;border-radius:10px`);mk(c,'ftArt',art(k));artTick(c.querySelector('svg'),2+i);showAt(c,W(PAGE,6,'scenes',0)+i*.1,1e9,10)});
+  push(.03)});
+RP('F',s(9).a-.3,'gs_who',[140,60,850],[['age',W(PAGE,8,'eighteen',-.2)]]);
+RP('G',s(10).a-.3,'gs_who',[140,60,850],[['reg',s(9).a+.1]]);
+RP('H',s(11).a-.3,'wh_au',[60,240,780],[['au',W(PAGE,10,'Australia',-.2)]]);
+RP('I',s(13).a-.3,'gs_browser',[140,240,850],[['vpn',s(11).a+.1]]);
+RP('J',s(14).a-.3,'gs_browser',[140,20,850],[['br',s(13).a+.1]]);
+RP('K',s(15).a-.3,'bm_apps',[330,10,780],[['web',W(PAGE,14,'web version',-.3)]]);
+RP('L',DUR,'gs_who',[140,180,850],[['free',s(16).a+.1],['ws',W(PAGE,17,'Workspace',-.2)]]);
+finish();

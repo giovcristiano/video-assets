@@ -1,0 +1,24 @@
+/* Video 10: Google Flow complete course (~23 min). Accent = lamp amber. Pictures are the video's own original drawings and app recreation; logo = Google Flow wordmark from Google's own site. */
+const FL = '#F6B453', FLG = 'rgba(246,180,83,.38)';
+const flogo = (x, y, h) => E('lg', x, y, null, h, `<img src="logo/google_flow_white.svg" style="height:${h}px;display:block">`);
+TH.fl1 = () => { A(FL, FLG); glow(900, 360, 380, .22); pic('img/fl_relight.png', { x: 650, y: 120, w: 585, r: 20, rot: 2 }); flogo(56, 52, 40);
+  T(['AI SHORT', 'FILM FOR', '*FREE*'], { x: 54, y: 180, s: 128, w: 520, lh: .96 }); };
+TH.fl2 = () => { A(FL, FLG); glow(950, 360, 380, .2); pic('img/fl_app_c.png', { x: 650, y: 130, w: 585, r: 18, rot: -2 }); flogo(56, 52, 40);
+  T(['GOOGLE FLOW', '*FULL*', 'COURSE'], { x: 54, y: 190, s: 118, w: 500, lh: .96 }); };
+TH.fl3 = () => { A(FL, FLG); glow(930, 380, 360, .24); pic('img/fl_pip.png', { x: 650, y: 140, w: 585, r: 20, rot: 2.5 });
+  T(['MAKE A', 'FILM WITH', '*AI*'], { x: 56, y: 190, s: 130, w: 540, lh: .96 }); };
+TH.fl4 = () => { A(FL, FLG); glow(950, 360, 380, .22); pic('img/fl_bars_c.png', { x: 650, y: 170, w: 585, r: 18, rot: -2 }); flogo(56, 52, 40);
+  T(['*50* FREE', 'CREDITS', 'A DAY'], { x: 54, y: 200, s: 124, w: 540, lh: .96 }); };
+TH.fl5 = () => { A(FL, FLG); glow(900, 380, 380, .2); pic('img/fl_storm2.png', { x: 650, y: 110, w: 585, r: 20, rot: -2.5 }); flogo(56, 52, 40);
+  T(['GOOGLE FLOW', '*TUTORIAL*'], { x: 54, y: 250, s: 112, w: 500, lh: .98 }); };
+TH.fl6 = () => { A(FL, FLG); glow(950, 370, 380, .22);
+  ['fl_pip', 'fl_pip2', 'fl_pip'].forEach((f, i) => pic('img/' + f + '.png', { x: 660 + i * 110, y: 130 + i * 125, w: 360, r: 16, rot: (i - 1) * 3 }));
+  T(['SAME', 'CHARACTER', '*EVERY* SHOT'], { x: 54, y: 200, s: 104, w: 500, lh: .96 }); };
+TH.fl7 = () => { A(FL, FLG); glow(930, 370, 380, .2); pic('img/fl_window.png', { x: 650, y: 130, w: 585, r: 20, rot: 2 }); flogo(56, 52, 40);
+  T(['ZERO TO', '*FILMMAKER*'], { x: 54, y: 250, s: 112, w: 540, lh: .98 }); };
+TH.fl8 = () => { A(FL, FLG); glow(950, 330, 380, .2); pic('img/fl_frames_c.png', { x: 650, y: 210, w: 585, r: 18, rot: -1.5 });
+  T(['FRAMES +', '*INGREDIENTS*'], { x: 54, y: 250, s: 100, w: 600, lh: .98 }); };
+TH.fl9 = () => { A(FL, FLG); glow(930, 380, 380, .22); pic('img/fl_scene_c.png', { x: 650, y: 120, w: 585, r: 18, rot: 2 }); flogo(56, 52, 40);
+  T(['GOOGLE FLOW', 'FOR', '*FREE*'], { x: 54, y: 190, s: 120, w: 500, lh: .96 }); };
+TH.fl10 = () => { A(FL, FLG); glow(950, 380, 380, .22); pic('img/fl_menu_c.png', { x: 650, y: 150, w: 585, r: 18, rot: -2.5 });
+  T(['STOP', 'WASTING', '*CREDITS*'], { x: 56, y: 190, s: 128, w: 540, lh: .96 }); };

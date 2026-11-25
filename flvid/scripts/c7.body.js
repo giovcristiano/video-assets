@@ -1,0 +1,37 @@
+/* c7: your first clip */
+const s=i=>S(PAGE,i);
+chapter(7,s(2).a-.3);
+seq('A',s(4).a-.3,{},g=>{const t2=s(2).a;const ks=['cliff','lamp','storm','ship','window','relight'];const x0=210,w=1500;
+  ks.forEach((k,i)=>{const p=pic(g,i?'blank':k,x0+i*(w/6)+10,380,w/6-20,{at:t2+.05*i,t0:t2,snd:i?null:undefined});if(i)p.style.opacity=.5;const l=lab(g,`Shot ${i+1}`,x0+i*(w/6)+14,530,'font:600 22px Inter;color:#9fb0cc');fade(l,t2)});
+  const r=mk(g,'','',`position:absolute;left:${x0+4}px;top:374px;width:${w/6-8}px;height:${(w/6-20)*9/16+12}px;border-radius:16px;border:3.5px solid #f6b453;box-shadow:0 0 0 7px rgba(246,180,83,.18)`);showAt(r,s(3).a,1e9,0);
+  on(t=>{const u=eio(prog(t,s(3).a,s(3).a+1));g.style.transformOrigin=`${x0+w/12}px 470px`;g.style.transform=`scale(${lerp(1,1.9,u)})`})});
+seq('B',s(11).a-.3,{},g=>{const t4=s(4).a,t5=s(5).a;
+  const A=fapp(g,{x:160,y:80,w:1600,h:920,cols:4,tiles:[{k:'pip',img:1},{k:'cliff',img:1},{k:'lamp',img:1},{k:'stairs',img:1}],pbo:{agK:[[0,true],[t4+.3,false]],mK:[[0,'Nano Banana Pro'],[s(10).a+.6,'Video · 16:9 · ×1 · Omni 1.2 · 8s']]}});
+  const M=fmm(g,900,190,[{l:'Type',opts:['Image','Video'],K:[[0,0],[W(PAGE,5,'Video',-.1),1]]},{l:'Aspect ratio',opts:['Landscape','Portrait'],K:[[0,1],[s(7).a+.3,0]]},{l:'Outputs',opts:['1','2','3','4'],K:[[0,1],[s(8).a+.2,0]]},
+    {l:'Model',opts:['Omni Flash 1.2','Veo 3.1 Lite'],K:[[0,1],[s(9).a+.3,0]]},{l:'Length',opts:['4s','6s','8s','10s'],K:[[0,1],[s(10).a+.3,2]]}],{show:[W(PAGE,5,'model',-.1),s(11).a+.2],w:620});
+  const xy=(i,j)=>[900+20+4+(j+.5)*((620-40-8)/[2,2,4,2,4][i]),190+18+i*84+22+24];
+  cursor(g,[[t4,800,600],[t4+.2,620,935],[W(PAGE,5,'model',-.3),1480,935],[W(PAGE,5,'Video',-.3),...xy(0,1)],[s(7).a,...xy(1,0)],[s(8).a,...xy(2,0)],[s(9).a,...xy(3,0)],[s(10).a,...xy(4,2)],[s(11).a,...xy(4,2)]],[t4+.25,W(PAGE,5,'model',-.25),W(PAGE,5,'Video',-.15),s(7).a+.25,s(8).a+.15,s(9).a+.25,s(10).a+.25]);push(.02)});
+RA('C1',s(13).a-.3,'vd_std',[['spec',s(12).a+.1]],{up:150});
+seq('C2',s(24).a-.3,{},g=>{const t13=s(13).a;const C=mk(g,'fpb','','left:260px;top:220px;width:1400px;padding:30px 36px');enter(C,t13-.2,{dy:20,snd:null});
+  const P=[['A tall white lighthouse on a rocky cliff.',14,'#f6b453','subject'],['Its beam slowly turns.',16,'#8ab4f8','action'],['Above a calm sea at dusk, with gulls drifting past.',18,'#81c995','environment'],['Warm lamp light against a deep blue sky.',20,'#f28b82','lighting'],['Storybook animation, soft painted textures, and a slow push in.',22,'#c58af9','style + camera']];
+  const tx=mk(C,'','','font:400 34px/1.55 Inter;color:#e8eaed;white-space:normal');const tg=mk(g,'','','position:absolute;left:260px;top:640px;width:1400px;display:flex;gap:16px;flex-wrap:wrap');
+  P.forEach(p=>{const a=s(p[1]).a;cue('type',a,a+Math.min(2.4,p[0].length*.045));const e=mk(tg,'fnote',p[3],`position:relative;border-color:${p[2]}aa;color:${p[2]}`);showAt(e,s(p[1]+1).a-.1,1e9,10)});
+  on(t=>{tx.innerHTML=P.map(p=>{const a=s(p[1]).a;const x=typed(p[0],t,a,a+Math.min(2.4,p[0].length*.045));return x?`<span style="color:${p[2]}">${esc(x)}</span>`:''}).join(' ')});
+  const pv=pic(g,'cliff',760,770,400,{at:s(23).a-.2,t0:s(23).a});push(.02)});
+seq('D1',s(30).a-.3,{},g=>{const t24=s(24).a,t25=s(25).a,t26=s(26).a,t28=s(28).a;
+  const A=fapp(g,{x:160,y:80,w:1600,h:920,cols:3,tiles:[{k:'pip',img:1},{k:'cliff',gen:[t26-.2,t26+1.6],dur:'8s',genTxt:'Generating · 360p'},{k:'cliff',gen:[t28+.6,t28+2.6],dur:'8s',genTxt:'Generating · 720p'}],pbo:{mK:[[0,'Video · Omni 1.2 · 8s · 720p'],[t25+.8,'Video · Omni 1.2 · 8s · 360p'],[t28+.2,'Video · Omni 1.2 · 8s · 720p']]}});
+  A.tiles[2].el.querySelector('.ftArt').style.transform='scaleX(-1)';A.tiles[2].el.querySelector('.ftArt').style.filter='hue-rotate(-12deg) saturate(1.15)';
+  A.pb.press(t26-.3);A.pb.press(t28+.5);
+  const M=fmm(g,1000,330,[{l:'Resolution',opts:['360p','720p'],K:[[0,1],[t25+.6,0],[t28,1]]}],{show:[t25+.2,t28+.6],w:520,cost:[[0,'24 credits'],[t25+.6,'8 credits'],[t28,'24 credits']]});
+  const m=meter(g,1430,40,[[0,50],[t26-.2,42],[t28+.6,18]]);showAt(m,t24,1e9,14);
+  const r=mk(g,'','',`position:absolute;left:${A.tiles[1].cx-A.tw/2-6}px;top:${A.tiles[1].cy-A.th/2-6}px;width:${A.tw+12}px;height:${A.th+12}px;border-radius:18px;border:3px solid #8ab4f8`);showAt(r,s(27).a,t28,0);
+  note(g,'lost 8 credits, not 24',840,700,s(29).a,1e9,'r');push(.02)});
+seq('D2',s(31).a-.3,{},g=>{const t30=s(30).a;const a=pic(g,'cliff',190,280,720,{at:t30,t0:t30});const b=pic(g,'cliff',1010,280,720,{at:t30+.2,t0:t30});b.querySelector('.ftArt').style.transform='scaleX(-1)';b.querySelector('.ftArt').style.filter='hue-rotate(-12deg) saturate(1.15)';
+  lab(g,'360p draft',190,700,'font:600 28px Inter;color:#9fb0cc');lab(g,'720p: a new take',1010,700,'font:600 28px Inter;color:#ffe2b0');push(.03)});
+seq('D3',s(32).a-.3,{},g=>{const t31=s(31).a;const bw=vpage(g,'ab_p3',[[t31-.3,V(250,220,880)],[s(32).a,V(270,240,840)]]);hl(bw,BX.ab_p3.up,t31+.3)});
+RA('E1',s(34).a-.3,'gs_pending',[['p',s(33).a+.2]],{up:220});
+RA('E2',s(36).a-.3,'gs_rate',[['q',s(35).a-.3]],{up:280});
+seq('E3',s(37).a-.3,{},g=>{const t36=s(36).a;const m=meter(g,795,390,[[0,26],[t36+1,50]],{l:'Credits'});m.style.zoom=1.4;m.style.left=(795/1.4)+'px';m.style.top=(390/1.4)+'px';showAt(m,t36-.1,1e9,14);
+  note(g,'returned within an hour',820,620,t36+1.2,1e9,'b');push(.04)});
+RA('F',DUR,'gs_tv',[['tv',s(39).a],['pr',W(PAGE,39,'prompt',-.2)]],{up:200});
+finish();

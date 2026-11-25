@@ -1,0 +1,796 @@
+[
+ {
+  "name": "gs_who",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "^Who can use Google Flow$",
+  "above": 110,
+  "h": 900,
+  "keys": {
+   "age": "You must be 18 years of age or older",
+   "reg": "Be located in one of",
+   "free": "50 Google Flow credits per day to try Google Flow",
+   "ws": "get access at no extra charge to Google Flow with 50 daily credits"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_browser",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "^What browsers can I use Google Flow on\\?$",
+  "above": 80,
+  "h": 620,
+  "keys": {
+   "br": "we recommend using Google Flow on a desktop computer with a Chromium-based browser, such as Google Chrome",
+   "vpn": "VPNs will not enable access in unsupported regions"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_refund",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "Credits are deducted when your generation begins",
+  "above": 170,
+  "h": 520,
+  "keys": {
+   "ref": "those credits are returned to you within one hour"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_wm",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "include invisible SynthID watermarks",
+  "above": 170,
+  "h": 560,
+  "keys": {
+   "syn": "include invisible SynthID watermarks",
+   "vis": "Visible watermarking",
+   "auto": "A visible watermark will be applied automatically for users in India, South Korea, and Vietnam"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_rate",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "the number of generations you can make within a minute will decrease",
+  "above": 260,
+  "h": 560,
+  "keys": {
+   "q": "the number of generations you can make within a minute will decrease"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_policy",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "we prohibit users from knowingly generating harmful",
+  "above": 170,
+  "h": 500,
+  "keys": {
+   "p": "we prohibit users from knowingly generating harmful, illegal, or inappropriate content",
+   "m": "precautions to protect minors and uploaded photos of people"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_tv",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "Flow TV is an ever-growing showcase",
+  "above": 170,
+  "h": 520,
+  "keys": {
+   "tv": "Flow TV is an ever-growing showcase of clips, channels, and content generated with Google.s Veo generative model",
+   "pr": "see the prompt behind the clip"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_own",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "Can I use outputs of these tools for commercial purposes",
+  "above": 80,
+  "h": 420,
+  "keys": {
+   "own": "Google won.t claim ownership over that content"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_pending",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "or error card persists",
+  "above": 170,
+  "h": 420,
+  "keys": {
+   "p": "check the top right corner for system notifications"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "gs_silent",
+  "url": "https://support.google.com/flow/answer/16353333?hl=en",
+  "at": "Sometimes Veo can produce low-quality audio",
+  "above": 170,
+  "h": 520,
+  "keys": {
+   "a": "your video will not be generated. Instead, your credits will be refunded",
+   "s": "turn on Return silent videos"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "wh_top",
+  "url": "https://support.google.com/flow/answer/16353544?hl=en",
+  "at": "countries and territories where Google Flow is currently available",
+  "above": 200,
+  "h": 560,
+  "keys": {
+   "a18": "available to users ages 18\\+"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "wh_au",
+  "url": "https://support.google.com/flow/answer/16353544?hl=en",
+  "at": "^Australia$",
+  "above": 320,
+  "h": 820,
+  "keys": {
+   "au": "^Australia$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_peak",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "^Generation limits for non-subscribers$",
+  "above": 90,
+  "h": 420,
+  "keys": {
+   "peak": "During peak hours, roughly 2\\sPM\\sto 5\\sPM\\sUTC, you may not be able to generate videos without a subscription",
+   "img": "You can still generate images and use the Google Flow Agent"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_plans",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "^Number of Google Flow credits received$",
+  "above": 90,
+  "h": 560,
+  "keys": {
+   "d50": "you receive 50 Google Flow credits per day",
+   "plus": "Google AI Plus subscribers receive an extra 200 Google Flow credits each month",
+   "pro": "Google AI Pro subscribers receive an extra 1,000 Google Flow credits each month",
+   "u100": "Google AI Ultra .100 subscribers receive an extra 10,000 Google Flow credits each month",
+   "u200": "Google AI Ultra .200 subscribers receive an extra 25,000 Google Flow credits each month"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_refresh",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "^How daily Google Flow credits refresh$",
+  "above": 90,
+  "h": 620,
+  "keys": {
+   "trig": "Your daily credit refresh is triggered by your first generation",
+   "ex": "if you use your Google Flow credits for the first time on August 12, your next 50 Google Flow credits will become available on August 13",
+   "roll": "the unused Google Flow credits don.t roll over",
+   "mroll": "Unused monthly Google Flow credits do not roll over to the next month"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_omni",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "^Omni Flash 1.2 credit costs$",
+  "above": 90,
+  "h": 1150,
+  "keys": {
+   "gen10": "^Generate or edit videos up to 10s$",
+   "c360": "^1 credit per second$",
+   "c720": "^3 credits per second$",
+   "up": "^Upscale videos to 720p or 1080p$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_veo",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "^Veo 3.1 Lite credit costs$",
+  "above": 90,
+  "h": 620,
+  "keys": {
+   "all": "all users can generate 4s, 6s, or 8s videos in 720p",
+   "ten": "^10 credits$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_pergen",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "are per generation, not per request",
+  "above": 120,
+  "h": 420,
+  "keys": {
+   "pg": "are per generation, not per request",
+   "two": "you can make a single request that may generate 2 videos"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "cr_check",
+  "url": "https://support.google.com/flow/answer/16526234?hl=en",
+  "at": "^To check your remaining Google Flow credits:$",
+  "above": 90,
+  "h": 420,
+  "keys": {
+   "prof": "click your profile picture or initial"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "md_omni",
+  "url": "https://support.google.com/flow/answer/16352836?hl=en",
+  "at": "^Learn about supported features in Omni Flash 1.2$",
+  "above": 90,
+  "h": 1900,
+  "keys": {
+   "free": "^Without a Google AI subscription$",
+   "t10": "^3 to 10s video length$",
+   "sub": "^With a Google AI Plus, Pro, or Ultra subscription$",
+   "t15": "^3 to 15s video length$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "md_veo",
+  "url": "https://support.google.com/flow/answer/16352836?hl=en",
+  "at": "^Learn about supported features in Veo 3.1 Lite$",
+  "above": 90,
+  "h": 900,
+  "keys": {
+   "base": "as a dependable, low-cost baseline for standard 720p creation",
+   "only8": "^8s videos only$",
+   "uns": "^Unsupported features in Veo 3.1 - Lite$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "md_retire",
+  "url": "https://support.google.com/flow/answer/16352836?hl=en",
+  "at": "On December 5, 2026, Veo 3.1 Fast, Veo 3.1 Quality, and Omni Flash 1.1 will be retired",
+  "above": 160,
+  "h": 440,
+  "keys": {
+   "dec": "On December 5, 2026, Veo 3.1 Fast, Veo 3.1 Quality, and Omni Flash 1.1 will be retired",
+   "nov": "On November 5, 2026, Veo Extend was retired"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "md_img",
+  "url": "https://support.google.com/flow/answer/16352836?hl=en",
+  "at": "^Learn about image models & features$",
+  "above": 90,
+  "h": 640,
+  "keys": {
+   "pro": "An advanced image model built for complex designs",
+   "lite": "A highly efficient model",
+   "std": "The standard model for fast, high-quality image generation and editing"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "md_360",
+  "url": "https://support.google.com/flow/answer/16352836?hl=en",
+  "at": "Generate videos at lower cost with Omni 360p",
+  "above": 160,
+  "h": 420,
+  "keys": {
+   "third": "at one-third the credit cost of 720p"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "im_limits",
+  "url": "https://support.google.com/flow/answer/16729550?hl=en",
+  "at": "^Learn about daily image generation limits & quotas$",
+  "above": 90,
+  "h": 820,
+  "keys": {
+   "nocred": "does not currently use your monthly Google Flow credits or AI credits",
+   "pro20": "^Up to 20 / day$",
+   "nb400": "^Up to 400 / day \\(combined\\)$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "im_create",
+  "url": "https://support.google.com/flow/answer/16729550?hl=en",
+  "at": "^Create an image with the standard Google Flow prompt box$",
+  "above": 80,
+  "h": 640,
+  "keys": {
+   "pref": "Select your image preferences"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_std",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Create videos with the standard Google Flow prompt box$",
+  "above": 80,
+  "h": 860,
+  "keys": {
+   "spec": "Be specific about the subject, action, environment, lighting, and style",
+   "prefs": "Select your video preferences"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_frames",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "Add start & end frames to your prompt",
+  "above": 80,
+  "h": 720,
+  "keys": {
+   "sf": "Add start frame",
+   "ef": "Add end frame",
+   "desc": "describe the action or transition that should happen between the frames"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_ingr",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Add visual references to your prompt$",
+  "above": 80,
+  "h": 900,
+  "keys": {
+   "at": "type @ followed by your asset.s name",
+   "lava": "The woman, whose torso is the lava lamp, walks down the foggy street",
+   "plain": "provide subject or product references on a plain or segmented background"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_voice",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Add voice references to your prompt$",
+  "above": 80,
+  "h": 660,
+  "keys": {
+   "one": "add a single-speaker voice reference to your prompt",
+   "ref": "To reference your chosen voice directly"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_custom",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Create custom voices$",
+  "above": 80,
+  "h": 700,
+  "keys": {
+   "ny": "Make the voice sound slightly raspy with a New York accent",
+   "s8": "preview an 8-second sample of your custom voice"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_limit",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Understand limitations & guardrails$",
+  "above": 80,
+  "h": 560,
+  "keys": {
+   "lim": "You can add voice references only to video generations that use ingredients"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_best",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Best practices & advanced tips when generating in Google Flow$",
+  "above": 80,
+  "h": 760,
+  "keys": {
+   "comp": "Your text prompt should complement, not contradict, your visual inputs",
+   "ref": "Make sure your prompt references the frames or ingredients you.ve provided",
+   "cons": "A consistent look and feel across all your ingredient images"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "vd_chars",
+  "url": "https://support.google.com/flow/answer/16353334?hl=en",
+  "at": "^Add characters to your prompt$",
+  "above": 80,
+  "h": 520,
+  "keys": {
+   "me": "To add your avatar to your prompt, type @me"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_hist",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "you don.t lose the original video",
+  "above": 130,
+  "h": 360,
+  "keys": {
+   "hist": "In the History panel, you can find all previous versions of the video and the prompts you used to generate them"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_agent",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "^Edit a video with the Google Flow Agent$",
+  "above": 80,
+  "h": 560,
+  "keys": {
+   "drag": "Drag the video you want to edit into the prompt box",
+   "stack": "Edits are automatically saved to the asset.s stack"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_extend",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "^Extend an existing clip$",
+  "above": 80,
+  "h": 680,
+  "keys": {
+   "sub": "only available to Google AI Plus, Pro & Ultra subscribers on the Omni Flash 1.2 model",
+   "ref": "You can add up to 3 image references"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_upload",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "^Step 2: Upload your video$",
+  "above": 80,
+  "h": 520,
+  "keys": {
+   "up": "a video up to 60 seconds long and 1 GB",
+   "trim": "you must trim it down to 30 seconds in Google Flow"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_v2v",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "^Step 3: Edit your video$",
+  "above": 80,
+  "h": 760,
+  "keys": {
+   "seg": "select up to a 10-second segment of your video",
+   "s15": "you can select up to 15 seconds",
+   "ex1": "Change the lighting to a cinematic sunset",
+   "turns": "You can continue for up to 3 conversational turns without losing the context of your previous edits",
+   "cost": "Edits cost the same credits per second as standard generations"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_save",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "^Save past videos$",
+  "above": 80,
+  "h": 820,
+  "keys": {
+   "stp": "in the .History. panel, hover over the version you want",
+   "frame": "Use this saved frame as an ingredient, start frame, or end frame for future generations"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ed_scene",
+  "url": "https://support.google.com/flow/answer/16935718?hl=en",
+  "at": "^Build your scene in Google Flow$",
+  "above": 80,
+  "h": 760,
+  "keys": {
+   "arr": "Arrange multiple clips in a sequence",
+   "trim": "Trim the beginning and end of each clip with the handles",
+   "prev": "Preview the whole sequence",
+   "dl": "Download a scene"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_settings",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Change your project settings$",
+  "above": 80,
+  "h": 760,
+  "keys": {
+   "tile": "Show tile details",
+   "clear": "Clear prompt on submit",
+   "silent": "Return silent videos"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_search",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Search & filter your project assets$",
+  "above": 80,
+  "h": 560,
+  "keys": {
+   "nl": "using natural language descriptions",
+   "ex": "Neon lighting"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_find",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Find your assets$",
+  "above": 80,
+  "h": 520,
+  "keys": {
+   "sel": "select the media type you want to find"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_char",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Create a character in Google Flow$",
+  "above": 80,
+  "h": 900,
+  "keys": {
+   "one": "Upload or generate 1 or 2 images that show the visual appearance of your character",
+   "atl": "A character must contain at least one image to be used"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_dl",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Download your videos from Google Flow$",
+  "above": 80,
+  "h": 460,
+  "keys": {
+   "gif": "To download a GIF, select 270p"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_share",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Share images & videos from Google Flow$",
+  "above": 80,
+  "h": 520,
+  "keys": {
+   "any": "anyone with the link can find and use your creation",
+   "stop": "To stop sharing an image or video, you must delete the original creation from Google Flow"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "pj_yt",
+  "url": "https://support.google.com/flow/answer/16935308?hl=en",
+  "at": "^Supported video formats & limitations$",
+  "above": 80,
+  "h": 420,
+  "keys": {
+   "sb": "Currently, direct YouTube upload is only supported for individual video clips"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ag_imp",
+  "url": "https://support.google.com/flow/answer/17093911?hl=en",
+  "at": "Media generated by the Agent uses your Google Flow credits",
+  "above": 140,
+  "h": 460,
+  "keys": {
+   "gen": "Media generated by the Agent uses your Google Flow credits",
+   "q": "Agent queries do not currently cost Google Flow credits"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ag_sess",
+  "url": "https://support.google.com/flow/answer/17093911?hl=en",
+  "at": "^Manage your Google Flow Agent sessions$",
+  "above": 80,
+  "h": 900,
+  "keys": {
+   "auto": "Your conversations with the Agent are saved automatically as .Sessions.",
+   "del": "Deleting a session clears the chat history"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ag_instr",
+  "url": "https://support.google.com/flow/answer/17093911?hl=en",
+  "at": "^Add instructions for the Google Flow Agent$",
+  "above": 80,
+  "h": 460,
+  "keys": {
+   "ins": "Add a reference image and enter your guidelines for the Agent"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ag_conf",
+  "url": "https://support.google.com/flow/answer/17093911?hl=en",
+  "at": "^Change default Google Flow Agent settings$",
+  "above": 80,
+  "h": 620,
+  "keys": {
+   "def": "By default, the Agent asks for your permission before taking any actions that use your AI credits",
+   "never": "If you select Never, the Agent can generate media and use credits on your behalf without pausing for approval"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "av_where",
+  "url": "https://support.google.com/flow/answer/17102997?hl=en",
+  "at": "^Who can use avatars in Google Flow$",
+  "above": 80,
+  "h": 620,
+  "keys": {
+   "eea": "^The EEA$",
+   "uk": "^The UK$",
+   "ch": "^Switzerland$",
+   "phone": "you.ll need a mobile device to complete the process"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "dt_priv",
+  "url": "https://support.google.com/flow/answer/17025472?hl=en",
+  "at": "enter confidential information in your Google Flow interactions",
+  "above": 260,
+  "h": 520,
+  "keys": {
+   "imp": "When you have .Help improve Google Flow. enabled",
+   "conf": "enter confidential information in your Google Flow interactions"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "dt_rev",
+  "url": "https://support.google.com/flow/answer/17025472?hl=en",
+  "at": "reviewed by trained reviewers and kept for up to 18 months",
+  "above": 200,
+  "h": 380,
+  "keys": {
+   "rev": "These interactions are reviewed by trained reviewers and kept for up to 18 months"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "tk_what",
+  "url": "https://support.google.com/flow/answer/17571126?hl=en",
+  "at": "^What data is exported$",
+  "above": 80,
+  "h": 620,
+  "keys": {
+   "med": "Generated and uploaded media",
+   "pr": "Prompts and generation settings",
+   "ch": "Characters and scenes",
+   "ed": "Edit stacks"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "tl_avail",
+  "url": "https://support.google.com/flow/answer/17104535?hl=en",
+  "at": "^Understand feature availability$",
+  "above": 80,
+  "h": 760,
+  "keys": {
+   "sub": "To build custom tools, you must be\\ssubscribed",
+   "use": "you\\scan still\\sexplore and use\\spre-built tools",
+   "warn": "Google Flow will always display a warning banner"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "ky_tab",
+  "url": "https://support.google.com/flow/answer/17069754?hl=en",
+  "at": "^Supported shortcuts for Windows$",
+  "above": 80,
+  "h": 1300,
+  "keys": {
+   "sp": "^Preview or open lightbox$",
+   "dl": "^Ctrl \\+ D$",
+   "u": "^u or Esc$",
+   "en": "^Enter/Return$",
+   "env": "^Go into edit view on asset$",
+   "ret": "^Return to grid$",
+   "prev": "^Spacebar$",
+   "dld": "^Download$"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ },
+ {
+  "name": "bm_head",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/",
+  "at": "^New agents, mobile apps and Gemini Omni for Google Flow and Google Flow Music$",
+  "above": 140,
+  "h": 560,
+  "keys": {
+   "date": "^May 19, 2026$"
+  },
+  "click": "OK, got it"
+ },
+ {
+  "name": "bm_intro",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/",
+  "at": "On last year.s I/O stage, we introduced Google Flow",
+  "above": 120,
+  "h": 440,
+  "keys": {
+   "io": "On last year.s I/O stage, we introduced Google Flow",
+   "c140": "launched in over 140 countries around the world"
+  },
+  "click": "OK, got it"
+ },
+ {
+  "name": "bm_agent",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/",
+  "at": "Collaborate at every stage",
+  "above": 24,
+  "h": 300,
+  "keys": {
+   "sb": "the agent can be a sounding board for dialogue between characters in a specific scene, or even make plot recommendations"
+  },
+  "click": "OK, got it"
+ },
+ {
+  "name": "bm_apps",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/flow-updates/",
+  "at": "we.re launching mobile apps",
+  "above": 120,
+  "h": 360,
+  "keys": {
+   "web": "the web versions remain the go-to platforms for access to all capabilities and features"
+  },
+  "click": "OK, got it"
+ },
+ {
+  "name": "bo_any",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/",
+  "at": "Gemini Omni Flash is a model that can create anything from any input",
+  "above": 260,
+  "h": 520,
+  "click": "OK, got it",
+  "keys": {
+   "any": "Gemini Omni Flash is a model that can create anything from any input"
+  }
+ },
+ {
+  "name": "bo_in",
+  "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni/",
+  "at": "With Omni, you can combine images, audio, video and text as input",
+  "above": 120,
+  "h": 420,
+  "click": "OK, got it",
+  "keys": {
+   "in": "With Omni, you can combine images, audio, video and text as input",
+   "ed": "You can also easily edit your videos through conversation"
+  }
+ },
+ {
+  "name": "dt_off",
+  "url": "https://support.google.com/flow/answer/17025472?hl=en",
+  "at": "^Turn off Google Flow product improvement$",
+  "above": 80,
+  "h": 420,
+  "keys": {
+   "more": "At the top, click More",
+   "off": "Turn off Help improve Google Flow"
+  },
+  "js": "()=>{document.querySelectorAll('.goog-zippy-collapsed').forEach(e=>e.click());return true}"
+ }
+]

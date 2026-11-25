@@ -1,0 +1,21 @@
+/* c11: the free-plan budget */
+const s=i=>S(PAGE,i);
+const K6=['cliff','lamp','storm2','ship','window','relight'];
+chapter(11,s(2).a-.3);
+seq('A1',s(4).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;K6.forEach((k,i)=>{pic(g,k,170+i*270,380,250,{at:t3+i*.12,t0:t3});const l=lab(g,'8 s',170+i*270,540,'font:600 24px Inter;color:#9fb0cc');fade(l,t3+.3+i*.12)});
+  const m=meter(g,795,140,[[0,50]],{l:'Free credits a day'});m.style.zoom=1.3;m.style.left=(795/1.3)+'px';m.style.top=(140/1.3)+'px';showAt(m,t2,1e9,14);push(.03)});
+seq('A2',s(6).a-.3,{},g=>{const t4=s(4).a,t5=s(5).a;const c=mk(g,'fcard','<div class="fcH">Six 8-second shots at 720p, first try</div>','left:300px;top:200px;width:1320px');enter(c,t4-.2,{dy:20});
+  fbars(g,[{n:'Veo 3.1 Lite',sub:'10 a shot',v:60,at:W(PAGE,4,'sixty',-.3),col:'#81c995'},{n:'Omni Flash 1.2',sub:'24 a shot',v:144,at:W(PAGE,5,'hundred',-.3)}],{x:300,y:400,w:700,max:144,labW:360,unit:' credits',gap:170});push(.03)});
+seq('B',s(16).a-.3,{},g=>{const t6=s(6).a,t7=s(7).a;const D=[[1,'plan + images','0',0,s(8).a,'#81c995'],[2,'drafts · 360p','6 × 8',48,s(10).a,'#8ab4f8'],[3,'drafts · 360p','6 × 8',48,s(10).a+.25,'#8ab4f8'],[4,'keepers · 720p','',50,s(12).a,'#f6b453'],[5,'keepers · 720p','',50,s(12).a+.2,'#f6b453'],[6,'keepers · 720p','',50,s(12).a+.4,'#f6b453'],[7,'fixes + scene','',0,s(15).a,'#c58af9']];
+  const tt=lab(g,'50 credits a day',760,150,'font:600 40px Inter;color:#eef1f5');fade(tt,t7);
+  D.forEach((d,i)=>{const x=110+i*247;const c=mk(g,'fday',`<div class="fdH">DAY</div><div class="fdN" style="font-size:64px">${d[0]}</div><div class="fdS" style="white-space:normal;height:50px">${d[1]}</div><div class="u" style="font:600 20px Inter;color:#eef1f5;height:30px"></div><div style="margin:4px 16px 18px;height:10px;border-radius:5px;background:#1f2a40;overflow:hidden"><i style="display:block;height:100%;width:0;background:${d[5]}"></i></div>`,`left:${x}px;top:330px;width:225px`);
+    enter(c,t7+.1+i*.08,{dy:24});const f=c.querySelector('i'),u=c.querySelector('.u');
+    on(t=>{const k=eio(prog(t,d[4],d[4]+.7));f.style.width=(d[3]/50*100*k)+'%';u.style.opacity=k;
+      if(d[0]>=4&&d[0]<=6){const v=t>=s(14).a?'Omni: 2 × 24':'Veo Lite: 5 × 10';u.textContent=v}else u.textContent=d[0]===1?'0 credits':d[0]===7?'as needed':d[2]+' = '+d[3]});
+    on(t=>{const lit=t>=d[4]&&t<d[4]+2.6+(d[0]>=4&&d[0]<=6?4:0);c.style.borderColor=lit?d[5]:'#273149'})});
+  note(g,'Omni for voice and edits',1080,640,s(14).a+.6);push(.02)});
+seq('C',DUR,{},g=>{const t16=s(16).a;const fr=mk(g,'','','position:absolute;left:360px;top:120px;width:1200px;height:675px;border-radius:22px;overflow:hidden;box-shadow:0 60px 150px rgba(0,0,0,.7);border:1.5px solid #2b3245');enter(fr,t16-.2,{dy:30});
+  const K=['title',...K6],L=K.map(k=>mk(fr,'',art(k),'position:absolute;inset:0'));const a0=t16;
+  on(t=>{const p=Math.max(0,t-a0),i=Math.min(K.length-1,Math.floor(p/1.6));L.forEach((d,j)=>{d.style.opacity=j===i?1:0;if(j===i)artTick(d.firstChild,p-i*1.6+2)})});
+  [['coin','spend them daily',s(17).a],['stack','outputs × 1',s(18).a],['clock','failed? back in an hour',s(19).a+.6]].forEach((q,i)=>{const n=note(g,`${I(q[0],24,'#ffe2b0',2)}<span style="margin-left:10px">${q[1]}</span>`,360+i*420,850,q[2]);n.style.display='flex';n.style.alignItems='center'});push(.02)});
+finish();

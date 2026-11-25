@@ -1,0 +1,48 @@
+/* c9: fix any shot */
+const s=i=>S(PAGE,i);
+chapter(9,s(2).a-.3);
+seq('A',s(4).a-.3,{},g=>{const t2=s(2).a;pic(g,'storm',460,170,1000,{at:t2,t0:t2+5});note(g,'the rain is too light',790,770,s(3).a-.2,1e9,'r');push(.04)});
+seq('B1',s(7).a-.3,{},g=>{const t4=s(4).a,t5=s(5).a,t6=s(6).a;
+  const A=fapp(g,{x:160,y:60,w:1600,h:960,cols:3,pb:false,agent:true,agW:620,tiles:[{k:'storm',dur:'8s',t0:t4+5},{k:'lamp',dur:'8s'},{k:'cliff',dur:'8s'},{k:'storm2',gen:[t6+1.2,t6+3],dur:'8s'}],ago:{title:'Fixes',pb:1}});
+  const u=A.ag.user('Make the rain heavier.',t6-.1);u.style.fontSize='20px';const th=mk(u,'ft','','width:180px;height:101px;margin-bottom:8px');mk(th,'ftArt',art('storm'));artTick(th.querySelector('svg'),6);u.insertBefore(th,u.firstChild);
+  A.ag.agent('Done. The new version is in the clip’s stack.',t6+2.8).style.fontSize='20px';
+  const fly=mk(g,'ft','','position:absolute;width:280px;height:158px;box-shadow:0 20px 50px rgba(0,0,0,.6)');mk(fly,'ftArt',art('storm'));artTick(fly.querySelector('svg'),6);
+  const fa=W(PAGE,5,'drag',-.1);on(t=>{const k=eio(prog(t,fa,fa+.7));fly.style.opacity=t>fa&&t<fa+.72?1:0;fly.style.left=lerp(260,1300,k)+'px';fly.style.top=lerp(160,880,k)+'px';fly.style.transform=`scale(${lerp(1,.6,k)})`});
+  cursor(g,[[t4,800,600],[fa,400,240],[fa+.7,1400,950],[s(7).a,1400,950]],[]);push(.02)});
+RA('B2',s(8).a-.3,'ed_agent',[['drag',s(7).a-.8],['stack',s(7).a+.1]],{up:240});
+seq('C1',s(12).a-.3,{},g=>{const t8=s(8).a,t9=s(9).a,t10=s(10).a,t11=s(11).a;const E=fedit(g,{title:'Shot 3',player:[[0,'storm']],t0:t8,hist:[['storm','Storm clouds roll in fast…']]});
+  const st=mk(g,'fstrip','',`left:${E.pX}px;top:${E.pY+E.ph+60}px;width:${E.pW}px`);for(let i=0;i<10;i++){const f=mk(st,'fsF',art('storm'));artTick(f.querySelector('svg'),i*.8+.3)}
+  const sel=mk(g,'fsel','<b>10 s</b>',`left:${E.pX+40}px;top:${E.pY+E.ph+54}px;height:98px;width:${E.pW*.5}px`);showAt(sel,W(PAGE,9,'trimming',-.2),1e9,8);cue('tick',W(PAGE,9,'trimming',0));
+  on(t=>{const u=eio(prog(t,t11,t11+.5));sel.style.width=(E.pW*lerp(.5,.75,u))+'px';sel.querySelector('b').textContent=u>.5?'15 s':'10 s'});note(g,'subscribers',E.pX+E.pW*.75+70,E.pY+E.ph+76,t11+.2,1e9,'b');push(.02)});
+seq('C2',s(15).a-.3,{},g=>{const t12=s(12).a,t13=s(13).a,t14=s(14).a;const E=fedit(g,{title:'Shot 3',player:[[0,'storm']],t0:t12,hist:[['storm','Storm clouds roll in fast…']]});
+  const pb=fpb(g,{x:E.pX+E.pW*.08,y:E.pY+E.ph+60,w:E.pW*.84,model:'Omni Flash 1.2'});pb.mK=[[0,'Video · Omni Flash 1.2']];
+  pb.type('Change the lighting to a cinematic sunset',t13+.1,t13+1.8);pb.press(t13+2);pb.clear(t14);pb.type('Add a text overlay that says “Coming Soon”',t14+.1,t14+1.9);pb.press(t14+2);
+  const pv=E.P;const sun=mk(pv,'','','position:absolute;inset:0;background:linear-gradient(rgba(255,170,90,.15),rgba(255,120,50,.6));mix-blend-mode:overlay;opacity:0');const sun2=mk(pv,'','','position:absolute;inset:0;background:radial-gradient(ellipse 60% 40% at 30% 75%,rgba(255,190,110,.45),rgba(255,190,110,0) 70%);mix-blend-mode:screen;opacity:0');on(t=>{const u=eo(prog(t,t13+2.2,t13+2.8));sun.style.opacity=u;sun2.style.opacity=u});
+  const ov=mk(pv,'','Coming Soon','position:absolute;left:0;right:0;bottom:16%;text-align:center;font:500 42px Newsreader,serif;letter-spacing:.12em;color:#fff3d6;text-shadow:0 2px 12px rgba(0,0,0,.6);opacity:0');on(t=>ov.style.opacity=eo(prog(t,t14+2.2,t14+2.7)));push(.02)});
+RA('C3',s(17).a-.3,'ed_v2v',[['ex1',s(13).a-1],['turns',s(15).a+.1],['cost',s(16).a+.1]],{up:300});
+seq('D1',s(18).a-.3,{},g=>{const t17=s(17).a;const f=mk(g,'fcard',`<div style="display:flex;align-items:center;gap:22px">${I('video',60,'#8ab4f8',1.6)}<div><div class="fcH">lighthouse_trip.mp4</div><div class="fcS">0:45 · 820 MB</div></div></div>`,'left:610px;top:380px;width:700px');enter(f,t17,{dy:24});push(.04)});
+RA('D2',s(19).a-.3,'ed_upload',[['up',s(18).a+.1]],{up:200});
+seq('D3',s(20).a-.3,{},g=>{const t19=s(19).a;const st=mk(g,'fstrip','','left:260px;top:440px;width:1400px;height:130px');for(let i=0;i<12;i++){const f=mk(st,'fsF',art(i%3?'cliff':'ship'));artTick(f.querySelector('svg'),i)}
+  lab(g,'45 s',1600,600,'font:600 26px Inter;color:#9fb0cc');const sel=mk(g,'fsel','<b>30 s</b>','left:260px;top:432px;height:146px;width:1400px');showAt(sel,t19,1e9,0);on(t=>sel.style.width=lerp(1400,933,eio(prog(t,t19+.3,t19+1.2)))+'px');push(.03)});
+seq('E',s(23).a-.3,{},g=>{const t20=s(20).a,t22=s(22).a;const E=fedit(g,{title:'Shot 3',player:[[0,'storm2']],t0:t20,hist:[['storm2','Make the rain heavier'],['storm','Storm clouds roll in fast…'],['storm','Change the lighting to a cinematic sunset']],onK:[[0,0],[t22,1]]});
+  mk(E.V[2],'','','position:absolute;inset:0;background:linear-gradient(rgba(255,170,90,.15),rgba(255,120,50,.6));mix-blend-mode:overlay');
+  const r=mk(g,'','','position:absolute;left:1418px;top:140px;width:330px;height:640px;border-radius:16px;border:3px solid #f6b453');showAt(r,t20+.3,s(21).b,0);
+  const b=mk(g,'fsv',`${I('plus',18)}Save to Project`,'left:1490px;top:395px');showAt(b,t22+.3,1e9,6);cursor(g,[[t20,900,600],[t22,1580,370],[s(23).a,1560,410]],[t22+.9]);push(.02)});
+seq('F1',s(27).a-.3,{},g=>{const t23=s(23).a,t24=s(24).a,t25=s(25).a,t26=s(26).a;const E=fedit(g,{title:'Shot 4',player:[[0,'ship']],t0:t23,hist:[['ship','A ship’s lights in the fog']]});
+  const pz=W(PAGE,24,'pause',-.1);const sf=mk(g,'fsv',`${I('frame',18)}Save frame`,`left:${E.pX+E.pW-190}px;top:${E.pY+20}px`);showAt(sf,W(PAGE,24,'hover',-.1),t25+.4,6);
+  const fl=mk(g,'ft','','position:absolute;box-shadow:0 30px 70px rgba(0,0,0,.6)');mk(fl,'ftArt',art('ship'));artTick(fl.querySelector('svg'),8);
+  on(t=>{const u=eio(prog(t,t25,t25+.9));fl.style.opacity=t>t25?1:0;fl.style.left=lerp(E.pX,1440,u)+'px';fl.style.top=lerp(E.pY,820,u)+'px';fl.style.width=lerp(E.pW,300,u)+'px';fl.style.height=lerp(E.ph,169,u)+'px'});
+  const lb=note(g,'start frame of shot 5',1080,880,t26,1e9);cursor(g,[[t23,900,600],[pz,E.pX+E.pW-40,E.pY+E.ph+22],[W(PAGE,24,'hover',-.3),E.pX+E.pW-120,E.pY+44],[t25,E.pX+E.pW-120,E.pY+44]],[pz,W(PAGE,24,'Save frame',0)]);push(.02)});
+seq('F2',s(30).a-.3,{},g=>{const t27=s(27).a,t28=s(28).a;const row=(y,ks,a,lb)=>{lab(g,lb,150,y+40,'font:600 26px Inter;color:#9fb0cc');return ks.map((k,i)=>{const p=pic(g,k,360+i*360,y,330,{at:a+i*.1,t0:i===3?30:a});return p})};
+  const r4=row(220,['ship','ship','ship','ship'],t27,'Shot 4');const r5=row(560,['ship','window','window','window'],t28,'Shot 5');
+  const r=mk(g,'','','position:absolute;left:1434px;top:214px;width:342px;height:198px;border-radius:16px;border:3.5px solid #f6b453');showAt(r,W(PAGE,27,'lights',-.2),1e9,0);
+  const r2=mk(g,'','','position:absolute;left:354px;top:554px;width:342px;height:198px;border-radius:16px;border:3.5px solid #f6b453');showAt(r2,t28+.3,1e9,0);
+  const sv=svgLayer(g);wire(sv,{x1:1600,y1:420,x2:530,y2:550,c:-60,a:t28+.2,d0:.6,col:'#f6b453',w:4});push(.02)});
+seq('G1',s(32).a-.3,{},g=>{const t30=s(30).a,t31=s(31).a;const E=fedit(g,{title:'Shot 5',player:[[0,'window']],t0:t30,hist:[['window','Pip sees the ship…']]});
+  const ex=mk(g,'fbtn o',`${I('plus',20)}Extend`,`position:absolute;left:${E.pX}px;top:${E.pY+E.ph+40}px`);const r=mk(ex,'','','position:absolute;inset:-6px;border-radius:30px;border:3px solid #f6b453');showAt(r,t30,t31+.6,0);
+  const M=fmm(g,E.pX+170,E.pY+E.ph-170,[{l:'Extend by',opts:['3s','5s','8s','10s'],K:[[0,0],[W(PAGE,31,'how much',.2),2]]}],{show:[t31+.4,1e9],w:520});
+  const pb=fpb(g,{x:E.pX+E.pW*.05,y:E.pY+E.ph+120,w:E.pW*.9,model:'Omni Flash 1.2'});pb.mK=[[0,'Extend · Omni Flash 1.2']];pb.type('Pip turns from the window and runs for the stairs',W(PAGE,31,'describe',-.1),s(31).b);
+  cursor(g,[[t30,900,600],[t30+.6,E.pX+70,E.pY+E.ph+74],[t31+.4,E.pX+500,E.pY+E.ph-90],[s(32).a,E.pX+500,E.pY+E.ph-90]],[t31+.1,W(PAGE,31,'how much',.25)]);push(.02)});
+RA('G2',s(34).a-.3,'ed_extend',[['ref',s(32).a+.4],['sub',s(33).a]],{up:120});
+RA('G3',DUR,'md_retire',[['nov',s(34).a+.1]],{up:200});
+finish();
