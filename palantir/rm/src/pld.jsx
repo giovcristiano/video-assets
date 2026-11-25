@@ -7,7 +7,7 @@
 //   spark  one quantity over a few dates: a single line that draws itself, the values set at the points
 //   plogo  the Palantir mark and name
 import React from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import {TH} from './edtheme.js';
 import ICONS from './bpicons.json';
@@ -34,7 +34,7 @@ const Graph = ({t, c, nodes = [], edges = [], focus}) => { const N = Object.from
       const dim = focus && !(focus.ids || []).includes(n.id) ? 1 - .7 * fk : 1; const lift = focus && (focus.ids || []).includes(n.id) ? 1 + .06 * fk : 1;
       return <div key={i} style={{position: 'absolute', left: n.x - 210, top: n.y - r, width: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: clamp(k * 1.4) * dim, transform: `scale(${(.7 + .3 * k) * lift})`}}>
         <div style={{width: r * 2, height: r * 2, borderRadius: '50%', background: BP.p2, border: `3px solid ${col || BP.line2}`, boxShadow: col ? `0 0 0 6px ${col}22, 0 10px 30px rgba(0,0,0,.5)` : '0 10px 30px rgba(0,0,0,.5)',
-          display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Icon n={n.icon || 'cube'} s={r * .9} c={col || BP.sub}/></div>
+          display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>{n.photo ? <Img src={staticFile(`a/photos/${n.photo}.jpg`)} style={{width: r * 2, height: r * 2, objectFit: 'cover', objectPosition: n.pos || '50% 20%'}}/> : <Icon n={n.icon || 'cube'} s={r * .9} c={col || BP.sub}/>}</div>
         <div style={{marginTop: 16, fontFamily: F, fontWeight: 600, fontSize: n.big ? 42 : 34, color: BP.text, textAlign: 'center', lineHeight: 1.15, textShadow: '0 2px 10px rgba(0,0,0,.9)'}}>{n.label}</div>
         {n.sub && <div style={{marginTop: 6, fontFamily: BP.mono, fontSize: 24, color: BP.dim, textAlign: 'center'}}>{n.sub}</div>}
       </div>; })}
