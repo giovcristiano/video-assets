@@ -1,0 +1,819 @@
+{
+ "total": 100.772,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 4,
+    "title": "The Filing",
+    "q": "What happens when you have to [[open the books]]?",
+    "photo": "wallst",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Wall Street, New York \u00b7 Alex Proimos \u00b7 CC BY 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "to sell shares to the public,\na company has to\n[[open its books]]",
+      "at": 0.25,
+      "s": 78,
+      "out": 4.171
+     },
+     {
+      "k": "obj",
+      "type": "Filing",
+      "title": "Form S-1",
+      "icon": "doc",
+      "at": 4.621,
+      "rows": [
+       {
+        "k": "Company",
+        "v": "The We Company",
+        "at": [
+         "d",
+         -1.0
+        ]
+       },
+       {
+        "k": "Filed",
+        "v": "14 August 2019",
+        "at": [
+         "d",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 25,
+    "bg": {
+     "src": "wallst",
+     "cap": "Wall Street, New York \u00b7 Alex Proimos \u00b7 CC BY 2.0",
+     "b": 0.2,
+     "zoom": [
+      1.05,
+      1.13
+     ]
+    }
+   },
+   "start": 9.0,
+   "dur": 8.961,
+   "cues": {
+    "o": 2.64,
+    "d": 5.921,
+    "L_p4_01": 0.0,
+    "E_p4_01": 3.971,
+    "L_p4_02": 4.421,
+    "E_p4_02": 8.511
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01",
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.621
+    ],
+    [
+     "tick",
+     13.921
+    ],
+    [
+     "tick",
+     14.821
+    ]
+   ]
+  },
+  {
+   "name": "p4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "doc",
+      "at": 0.26,
+      "head": "FORM S-1",
+      "meta": "The We Company \u00b7 14 August 2019",
+      "lines": [
+       {
+        "text": "WE DEDICATE THIS TO THE ENERGY OF WE- GREATER THAN ANY ONE OF US BUT INSIDE EACH OF US.",
+        "at": [
+         "w",
+         -0.3
+        ],
+        "hl": "THE ENERGY OF WE",
+        "hlAt": [
+         "e",
+         0.5
+        ],
+        "s": 42
+       },
+       {
+        "text": "\u201cPhilosophically, we believe in bringing comfort and happiness to the workplace.\u201d",
+        "at": [
+         "p",
+         -0.3
+        ],
+        "hl": "comfort and happiness",
+        "hlAt": [
+         "c",
+         0.7
+        ],
+        "s": 42
+       }
+      ],
+      "foot": "words of the filing (sec.gov), set in type: not a capture of the page",
+      "w": 1440
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 17.961,
+   "dur": 16.95,
+   "cues": {
+    "d": 1.26,
+    "w": 2.91,
+    "e": 4.06,
+    "p": 11.72,
+    "c": 13.84,
+    "L_p4_03": 0.0,
+    "E_p4_03": 2.22,
+    "L_p4_04": 2.67,
+    "E_p4_04": 8.73,
+    "L_p4_04b": 9.33,
+    "E_p4_04b": 16.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03",
+    "p4_04",
+    "p4_04b"
+   ],
+   "snd": [
+    [
+     "paper",
+     18.021
+    ],
+    [
+     "type",
+     20.571,
+     1.6,
+     14
+    ],
+    [
+     "type",
+     29.381,
+     1.6,
+     14
+    ],
+    [
+     "mark",
+     22.521
+    ],
+    [
+     "mark",
+     32.501
+    ]
+   ]
+  },
+  {
+   "name": "p4c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "towers",
+      "title": "The We Company, 30 June 2019",
+      "at": 0.16,
+      "items": [
+       {
+        "label": "locations",
+        "v": 528,
+        "at": [
+         "l",
+         -0.5
+        ]
+       },
+       {
+        "label": "cities",
+        "v": 111,
+        "at": [
+         "c",
+         -0.5
+        ]
+       },
+       {
+        "label": "countries",
+        "v": 29,
+        "at": [
+         "n",
+         -0.5
+        ]
+       }
+      ],
+      "out": 7.4
+     },
+     {
+      "k": "znum",
+      "to": 527000,
+      "at": 7.85,
+      "dur": 1.2,
+      "s": 260,
+      "sub": "memberships",
+      "subAt": [
+       "m",
+       0.9
+      ]
+     }
+    ],
+    "seed": 27
+   },
+   "start": 34.911,
+   "dur": 12.18,
+   "cues": {
+    "s": 0.76,
+    "l": 1.84,
+    "c": 4.35,
+    "n": 6.56,
+    "m": 8.55,
+    "L_p4_05": 0.0,
+    "E_p4_05": 8.02,
+    "L_p4_06": 8.52,
+    "E_p4_06": 11.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05",
+    "p4_06"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     36.251
+    ],
+    [
+     "whoosh1",
+     38.761
+    ],
+    [
+     "whoosh1",
+     40.971
+    ],
+    [
+     "roll",
+     42.761,
+     43.961
+    ],
+    [
+     "land",
+     43.961
+    ]
+   ]
+  },
+  {
+   "name": "p4d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 70,
+      "unit": "%",
+      "at": 0.25,
+      "dur": 2.6,
+      "s": 300,
+      "cap": "most of it was new",
+      "capAt": [
+       "n",
+       -0.8
+      ],
+      "sub": "of its locations had been open two years or less (Bloomberg)",
+      "subAt": [
+       "s",
+       0.4
+      ],
+      "out": 8.27
+     },
+     {
+      "k": "znum",
+      "to": 1.8,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 8.72,
+      "dur": 0.9,
+      "s": 300,
+      "cap": "revenue, 2018",
+      "capAt": [
+       "b",
+       -1.1
+      ],
+      "sub": "more than doubled in a year",
+      "subAt": [
+       "b",
+       0.4
+      ]
+     }
+    ],
+    "seed": 28
+   },
+   "start": 47.091,
+   "dur": 12.12,
+   "cues": {
+    "n": 0.72,
+    "s": 2.65,
+    "r": 7.12,
+    "b": 9.52,
+    "L_p4_06b": 0.0,
+    "E_p4_06b": 6.56,
+    "L_p4_06c": 7.06,
+    "E_p4_06c": 11.67
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06b",
+    "p4_06c"
+   ],
+   "snd": [
+    [
+     "roll",
+     47.341,
+     49.941
+    ],
+    [
+     "land",
+     49.941
+    ],
+    [
+     "roll",
+     55.811,
+     56.711
+    ],
+    [
+     "land",
+     56.711
+    ]
+   ]
+  },
+  {
+   "name": "p4e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "net loss, from the filing",
+      "at": 0.0,
+      "lw": 400,
+      "items": [
+       {
+        "label": "2016",
+        "v": 0.4,
+        "s": "$0.4B",
+        "tone": "red",
+        "at": [
+         "a",
+         -0.5
+        ]
+       },
+       {
+        "label": "2017",
+        "v": 0.9,
+        "s": "$0.9B",
+        "tone": "red",
+        "at": [
+         "b",
+         -0.5
+        ]
+       },
+       {
+        "label": "2018",
+        "v": 1.9,
+        "s": "$1.9B",
+        "tone": "red",
+        "at": [
+         "c",
+         -0.5
+        ]
+       },
+       {
+        "label": "2019",
+        "sub": "first six months only",
+        "v": 0.9,
+        "s": "$0.9B",
+        "tone": "red",
+        "at": [
+         "d",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 29
+   },
+   "start": 59.211,
+   "dur": 15.315,
+   "cues": {
+    "l": 0.43,
+    "a": 1.81,
+    "b": 4.84,
+    "c": 7.33,
+    "d": 10.975,
+    "L_p4_07": 0.0,
+    "E_p4_07": 1.28,
+    "L_p4_08": 1.78,
+    "E_p4_08": 9.985,
+    "L_p4_09": 10.435,
+    "E_p4_09": 14.715
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07",
+    "p4_08",
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     60.521
+    ],
+    [
+     "ui",
+     63.551
+    ],
+    [
+     "ui",
+     66.041
+    ],
+    [
+     "ui",
+     69.586
+    ]
+   ]
+  },
+  {
+   "name": "p4f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "doc",
+      "at": 0.0,
+      "head": "FORM S-1 \u00b7 RISK FACTORS",
+      "meta": "The We Company \u00b7 14 August 2019",
+      "lines": [
+       {
+        "text": "\u201c\u2026may be unable to achieve profitability at a company level\u2026\u201d",
+        "at": [
+         "w",
+         0.2
+        ],
+        "hl": "unable to achieve profitability",
+        "hlAt": [
+         "u",
+         0.9
+        ],
+        "s": 52
+       }
+      ],
+      "foot": "words of the filing (sec.gov), set in type: not a capture of the page"
+     }
+    ],
+    "seed": 30,
+    "flat": true
+   },
+   "start": 74.526,
+   "dur": 5.56,
+   "cues": {
+    "w": 0.5,
+    "u": 1.85,
+    "L_p4_10": 0.0,
+    "E_p4_10": 4.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     74.526
+    ],
+    [
+     "type",
+     75.226,
+     1.3419999999999999,
+     14
+    ],
+    [
+     "mark",
+     77.276
+    ]
+   ]
+  },
+  {
+   "name": "p4g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 47.2,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 4.0,
+      "s": 300,
+      "cap": "promised to its landlords",
+      "capAt": [
+       "p",
+       -0.6
+      ],
+      "sub": "future lease payments, as of 30 June 2019",
+      "subAt": [
+       "n",
+       0.6
+      ],
+      "out": 7.93
+     },
+     {
+      "k": "bars",
+      "title": "two numbers from 2019",
+      "at": 8.38,
+      "lw": 560,
+      "items": [
+       {
+        "label": "owed to landlords",
+        "sub": "future lease payments",
+        "v": 47.2,
+        "s": "$47.2B",
+        "tone": "red",
+        "at": [
+         "a",
+         -0.1
+        ]
+       },
+       {
+        "label": "what SoftBank said it was worth",
+        "v": 47,
+        "s": "$47B",
+        "at": [
+         "w",
+         -1.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 31
+   },
+   "start": 80.086,
+   "dur": 13.45,
+   "cues": {
+    "p": 1.42,
+    "n": 4.18,
+    "a": 8.78,
+    "w": 12.29,
+    "L_p4_11": 0.0,
+    "E_p4_11": 3.65,
+    "L_p4_12": 4.15,
+    "E_p4_12": 8.2,
+    "L_p4_13": 8.75,
+    "E_p4_13": 12.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11",
+    "p4_12",
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "roll",
+     80.336,
+     84.336
+    ],
+    [
+     "land",
+     84.336
+    ],
+    [
+     "ui",
+     88.766
+    ],
+    [
+     "ui",
+     90.776
+    ]
+   ]
+  },
+  {
+   "name": "p4h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "floor",
+      "at": 0.1,
+      "fit": 0.15,
+      "fill": 0.3,
+      "to": 0.88,
+      "empty": [
+       "f",
+       -0.2
+      ],
+      "toEmpty": 0.22,
+      "label": "the rent is owed either way",
+      "sub": "the lease payment does not change",
+      "counter": true
+     }
+    ],
+    "seed": 32
+   },
+   "start": 93.536,
+   "dur": 5.286,
+   "cues": {
+    "o": 1.23,
+    "f": 2.51,
+    "L_p4_14": 0.3,
+    "E_p4_14": 3.686
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     93.636
+    ],
+    [
+     "type",
+     93.686,
+     1.0,
+     18
+    ],
+    [
+     "roll",
+     93.836,
+     96.236
+    ],
+    [
+     "land",
+     96.236
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 98.822,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 9.0,
+   "dur": 3.971,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_01.wav",
+   "text": "To sell shares to the public, a company has to open its books."
+  },
+  {
+   "id": "p4_02",
+   "start": 13.421,
+   "dur": 4.09,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_02.wav",
+   "text": "The We Company did that on the 14th of August, 2019."
+  },
+  {
+   "id": "p4_03",
+   "start": 17.961,
+   "dur": 2.22,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The document began with a dedication."
+  },
+  {
+   "id": "p4_04",
+   "start": 20.631,
+   "dur": 6.06,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_04.wav",
+   "text": "\"We dedicate this to the energy of we, greater than any one of us but inside each of us.\""
+  },
+  {
+   "id": "p4_04b",
+   "start": 27.291,
+   "dur": 7.02,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_04b.wav",
+   "text": "It described the business in a sentence. \"Philosophically, we believe in bringing comfort and happiness to the workplace.\""
+  },
+  {
+   "id": "p4_05",
+   "start": 34.911,
+   "dur": 8.02,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_05.wav",
+   "text": "Then came the size of it. 528 locations, in 111 cities, across 29 countries."
+  },
+  {
+   "id": "p4_06",
+   "start": 43.431,
+   "dur": 3.16,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_06.wav",
+   "text": "527,000 memberships."
+  },
+  {
+   "id": "p4_06b",
+   "start": 47.091,
+   "dur": 6.56,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_06b.wav",
+   "text": "Most of it was new. According to Bloomberg, 70% of the locations had been open for two years or less."
+  },
+  {
+   "id": "p4_06c",
+   "start": 54.151,
+   "dur": 4.61,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_06c.wav",
+   "text": "Revenue had more than doubled in a year, to $1.8 billion."
+  },
+  {
+   "id": "p4_07",
+   "start": 59.211,
+   "dur": 1.28,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_07.wav",
+   "text": "And then the losses."
+  },
+  {
+   "id": "p4_08",
+   "start": 60.991,
+   "dur": 8.205,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_08.wav",
+   "text": "$400 million in 2016. $900 million in 2017. $1.9 billion in 2018."
+  },
+  {
+   "id": "p4_09",
+   "start": 69.646,
+   "dur": 4.28,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_09.wav",
+   "text": "And another $900 million in the first six months of 2019."
+  },
+  {
+   "id": "p4_10",
+   "start": 74.526,
+   "dur": 4.86,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_10.wav",
+   "text": "The company warned that it \"may be unable to achieve profitability at a company level\"."
+  },
+  {
+   "id": "p4_11",
+   "start": 80.086,
+   "dur": 3.65,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_11.wav",
+   "text": "And it gave the size of the promises it had made to its landlords."
+  },
+  {
+   "id": "p4_12",
+   "start": 84.236,
+   "dur": 4.05,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_12.wav",
+   "text": "$47.2 billion in future lease payments."
+  },
+  {
+   "id": "p4_13",
+   "start": 88.836,
+   "dur": 4.1,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_13.wav",
+   "text": "Almost exactly the number its investor said the whole company was worth."
+  },
+  {
+   "id": "p4_14",
+   "start": 93.836,
+   "dur": 3.386,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p4_14.wav",
+   "text": "And those payments were owed whether the desks were full or not."
+  }
+ ],
+ "t0": 271.341
+}

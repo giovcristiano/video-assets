@@ -1,0 +1,150 @@
+# The Story of WeWork: script
+
+- `co01` The 14th of August, 2019.  _[W1]_
+- `co02` A company that rented out desks filed to sell its shares to the public.  _[W1]_
+- `co03` Its biggest investor had valued it at $47 billion.  _[W2 W9]_
+- `co04` The filing opened with a mission. "Our mission is to elevate the world's consciousness."  _[W1]_
+- `co05` It also showed that the company had lost $1.9 billion the year before.  _[W1]_
+- `co06` Forty-seven days later, the offering was called off.  _[W6]_
+- `co07` By then, the founder was no longer chief executive.  _[W5]_
+- `co08` And a month after that, the same investor took over the company, at a valuation of less than $8 billion.  _[W7]_
+- `co09` This is the story of WeWork.
+- `co10` Of what it built, what it promised, and what it was really worth.
+- `p1_01` WeWork launched in New York in 2010.  _[W8]_
+- `p1_02` Its founders were Adam Neumann and Miguel McKelvey.  _[W8]_
+- `p1_03` The idea was simple.
+- `p1_04` Rent a whole floor of an office building. Fit it out. Then rent it again, one desk at a time.  _[W1]_
+- `p1_05` The company would later call this "space-as-a-service".  _[W1]_
+- `p1_05b` A landlord would call it subletting. WeWork called its tenants "members".  _[W1]_
+- `p1_06` And it had a catch, which the company itself would spell out years later.  _[W1]_
+- `p1_07` WeWork signed its leases for an average of about 15 years.  _[W1]_
+- `p1_08` Its members could leave with as little as one month's notice.  _[W1]_
+- `p1_09` Long promises on one side. Short ones on the other.  _[W1 W16]_
+- `p1_10` In good times, that gap is a business. In bad times, it is a bill.
+- `p1_11` By 2018, WeWork had 200 locations and more than 200,000 members.  _[W8]_
+- `p1_11b` It was valued at around $20 billion. And it was still losing money.  _[W8 W10]_
+- `p2_01` The turning point came in late 2016.  _[W16]_
+- `p2_02` By Neumann's own account, his board had just agreed on a plan.  _[W16]_
+- `p2_03` Raise $300 to $400 million. Slow down. Turn a profit.  _[W16]_
+- `p2_04` The next day, he got into a car with Masayoshi Son, the founder of SoftBank.  _[W16]_
+- `p2_05` During the ride, Son offered him about $4.2 billion.  _[W16]_
+- `p2_06` Neumann says they signed on an iPad.  _[W16]_
+- `p2_06b` Then, he says, he walked the 36 blocks back to his office.  _[W16]_
+- `p2_06c` On that walk, he says, he lost his sense of what the company was for.  _[W16]_
+- `p2_07` The investment, announced the following year, came to $4.4 billion.  _[W8 W16]_
+- `p2_08` It valued WeWork at around $20 billion.  _[W8]_
+- `p2_09` Ten years later, Neumann described what that money did to him.  _[W16]_
+- `p2_10` "It suddenly became about the money."  _[W16]_
+- `p2_11` "I forgot what we were all about."  _[W16]_
+- `p3_01` With SoftBank's money, WeWork grew as fast as it could sign leases.  _[W10]_
+- `p3_02` In 2017, its revenue doubled, to $886 million.  _[W10]_
+- `p3_03` Its net loss more than doubled too, to $933 million.  _[W10]_
+- `p3_04` So in 2018, when it borrowed $700 million from bond investors, it showed them a new number.  _[W10]_
+- `p3_05` It was called "community adjusted EBITDA".  _[W10]_
+- `p3_06` It counted the income and the costs of buildings that were already open, and little else.  _[W10]_
+- `p3_06b` It was a kinder number than a net loss of $933 million.  _[W10]_
+- `p3_06c` The bonds sold anyway.  _[W10]_
+- `p3_07` In January 2019, SoftBank invested another $2 billion, at a valuation of $47 billion.  _[W9]_
+- `p3_07b` It was less than planned. Fortune reported that SoftBank had been discussing a deal of $20 billion, to buy out the other investors.  _[W9]_
+- `p3_08` And WeWork changed its name. It was now "The We Company".  _[W9]_
+- `p3_09` There was WeWork, for offices. WeLive, for apartments.  _[W9]_
+- `p3_10` And WeGrow, which included an elementary school.  _[W9]_
+- `p3_11` An office landlord had become a company with a school. Valued at $47 billion.  _[W9]_
+- `p3_12` The next step was to sell that story to the public.  _[W1]_
+- `p4_01` To sell shares to the public, a company has to open its books.  _[W1]_
+- `p4_02` The We Company did that on the 14th of August, 2019.  _[W1]_
+- `p4_03` The document began with a dedication.  _[W1]_
+- `p4_04` "We dedicate this to the energy of we, greater than any one of us but inside each of us."  _[W1]_
+- `p4_04b` It described the business in a sentence. "Philosophically, we believe in bringing comfort and happiness to the workplace."  _[W2]_
+- `p4_05` Then came the size of it. 528 locations, in 111 cities, across 29 countries.  _[W1]_
+- `p4_06` 527,000 memberships.  _[W1]_
+- `p4_06b` Most of it was new. According to Bloomberg, 70% of the locations had been open for two years or less.  _[W4]_
+- `p4_06c` Revenue had more than doubled in a year, to $1.8 billion.  _[W4]_
+- `p4_07` And then the losses.  _[W1]_
+- `p4_08` $400 million in 2016. $900 million in 2017. $1.9 billion in 2018.  _[W1]_
+- `p4_09` And another $900 million in the first six months of 2019.  _[W1]_
+- `p4_10` The company warned that it "may be unable to achieve profitability at a company level".  _[W1]_
+- `p4_11` And it gave the size of the promises it had made to its landlords.  _[W1]_
+- `p4_12` $47.2 billion in future lease payments.  _[W1]_
+- `p4_13` Almost exactly the number its investor said the whole company was worth.  _[W1 W9]_
+- `p4_14` And those payments were owed whether the desks were full or not.  _[W1]_
+- `p5_01` The filing also showed who was in charge.  _[W1]_
+- `p5_02` Adam Neumann held shares with twenty votes each.  _[W1]_
+- `p5_03` The filing said he would "have the ability to control the outcome of matters submitted to our stockholders".  _[W1]_
+- `p5_03b` He and his wife had pledged $1 billion to charity within ten years. If they failed, they would lose half of their voting rights.  _[W2]_
+- `p5_04` It said WeWork had signed leases with landlords in which he had "a significant ownership interest".  _[W1]_
+- `p5_05` In other words, the company was renting buildings partly owned by its own chief executive.  _[W1]_
+- `p5_06` Fortune reported that the company had lent him $362 million that April.  _[W3]_
+- `p5_07` And that banks had given him a $500 million line of credit, secured by his shares.  _[W3]_
+- `p5_08` Then there was the name.  _[W5]_
+- `p5_09` He had trademarked the word "We", and sold the rights back to his own company, for about $6 million.  _[W5]_
+- `p5_09b` NPR summed it up: he "was involved in a number of conflicts of interest".  _[W5]_
+- `p5_10` Investors now had the numbers, and they had the founder.
+- `p5_11` They did not like either.  _[W5 W6]_
+- `p6_01` In January, SoftBank had said $47 billion.  _[W9]_
+- `p6_02` By September, the valuation had reportedly dropped to less than $20 billion.  _[W5]_
+- `p6_03` Then came reports that public investors would go as low as $10 billion.  _[W6]_
+- `p6_04` On the 24th of September, Adam Neumann stepped down as chief executive.  _[W5]_
+- `p6_05` "The scrutiny directed toward me has become a significant distraction."  _[W5]_
+- `p6_06` Two executives took over as co-chief executives. Neumann stayed on as non-executive chairman.  _[W5]_
+- `p6_07` Six days later, they made the call.  _[W6]_
+- `p6_08` "We have decided to postpone our IPO to focus on our core business, the fundamentals of which remain strong."  _[W6]_
+- `p6_09` From the filing to the retreat: forty-seven days.  _[W1 W6]_
+- `p6_10` And without the money from the offering, WeWork had a new problem.  _[W7]_
+- `p6_11` It needed a rescue.  _[W7]_
+- `p7_01` The rescue came from the investor who had set the price in the first place.  _[W7]_
+- `p7_02` On the 23rd of October, SoftBank announced a package of $9.5 billion.  _[W7]_
+- `p7_03` It would end up with 80% of the company.  _[W7]_
+- `p7_04` And the deal valued WeWork at less than $8 billion.  _[W7]_
+- `p7_05` In nine months, about $39 billion of value on paper had gone.  _[W7 W9]_
+- `p7_06` Masayoshi Son said: "Since the vision remains unchanged, SoftBank has decided to double down on the company."  _[W7]_
+- `p7_06b` He added that it was "not unusual for the world's leading technology disruptors to experience growth challenges".  _[W7]_
+- `p7_07` Neumann left the board. And he did not leave empty-handed.  _[W7]_
+- `p7_08` He could sell nearly $1 billion of his shares to SoftBank.  _[W7]_
+- `p7_09` He got a consulting fee of roughly $185 million.  _[W7]_
+- `p7_10` And a $500 million line of credit.  _[W7]_
+- `p7_10b` In all, the package was reported to be worth up to $1.7 billion.  _[W11]_
+- `p7_11` The same month, Bloomberg reported, WeWork was expected to fire thousands of employees.  _[W7]_
+- `p8_01` WeWork got a new chief executive, Sandeep Mathrani.  _[W11]_
+- `p8_02` "WeWork is an amazing brand, and if someone gives you a super brand to turn around, you're going to have to say yes."  _[W11]_
+- `p8_03` In October 2021, two years after the first attempt, WeWork finally reached the stock market.  _[W11 W12]_
+- `p8_04` Not through a normal offering. Through a merger with a shell company.  _[W11]_
+- `p8_05` The deal valued it at about $9 billion.  _[W11]_
+- `p8_06` On the first day, the shares rose more than 13%.  _[W11]_
+- `p8_06b` Adam Neumann was there for the debut. "This has always been about the team," he said, "and about what we did together."  _[W11]_
+- `p8_07` But the leases had not gone anywhere.  _[W12]_
+- `p8_08` By the middle of 2023, WeWork had 777 locations in 39 countries.  _[W12]_
+- `p8_08b` In March 2023, it cut about $1.5 billion of debt in a deal with its lenders. It was not enough.  _[W13]_
+- `p8_09` On the 6th of November 2023, it filed for bankruptcy.  _[W12 W13]_
+- `p8_10` It listed debts of nearly $19 billion.  _[W13]_
+- `p8_10b` And assets of $15 billion.  _[W13]_
+- `p8_11` Its chief executive by then, David Tolley, said it was time to deal with "our legacy leases".  _[W12]_
+- `p8_12` From the outside, Adam Neumann gave his view.  _[W12]_
+- `p8_13` He said it had been challenging to watch as WeWork "failed to take advantage of a product".  _[W12]_
+- `p9_01` WeWork came out of bankruptcy in June 2024.  _[W14]_
+- `p9_02` It had shed more than $4 billion of debt.  _[W14]_
+- `p9_02b` And raised $400 million in new money.  _[W14]_
+- `p9_03` It had cut its future lease obligations in half, and walked away from 170 locations.  _[W14]_
+- `p9_04` About 600 were left.  _[W14]_
+- `p9_05` It was a private company again, majority-owned by Yardi, a property software firm.  _[W14]_
+- `p9_05b` It also had its fourth permanent chief executive in five years.  _[W14]_
+- `p9_06` Adam Neumann had tried to buy it back, with a bid of $650 million. He dropped the bid.  _[W14]_
+- `p9_07` For a company once valued at $47 billion.  _[W9]_
+- `p9_08` By then, he had a new company.  _[W15]_
+- `p9_09` It is called Flow. It owns and runs apartment buildings.  _[W15]_
+- `p9_10` In 2022, the venture firm Andreessen Horowitz put $350 million into it.  _[W15]_
+- `p9_10b` Marc Andreessen wrote: "We understand how difficult it is to build something like this."  _[W15]_
+- `p9_11` And in 2026, Neumann summed up what had gone wrong at WeWork in one sentence.  _[W16]_
+- `p9_12` "We were taking long-term commitments against short-term commitments."  _[W16]_
+- `p9_13` The company had written the same thing, in its own filing, seven years earlier.  _[W1]_
+- `r1` Two founders rented a floor, and rented it again, one desk at a time.  _[W1 W8]_
+- `r2` An investor offered billions in the back of a car.  _[W16]_
+- `r3` The valuation went to $47 billion.  _[W9]_
+- `r4` Then the company showed its numbers, and its founder.  _[W1]_
+- `r5` Forty-seven days later, the offering was off, and the founder was out.  _[W5 W6]_
+- `r6` The same investor bought the company at less than $8 billion.  _[W7]_
+- `r7` It went bankrupt anyway, under the weight of its leases.  _[W12]_
+- `r8` The desks are still there. About 600 locations of them.  _[W14]_
+- `r9` The business was real. The price never was.
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

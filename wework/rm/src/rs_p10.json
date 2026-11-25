@@ -1,0 +1,316 @@
+{
+ "total": 50.679,
+ "scenes": [
+  {
+   "name": "r1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.73,
+      "w": 1200,
+      "s": 40,
+      "items": [
+       {
+        "text": "one floor, rented again desk by desk",
+        "at": [
+         "a",
+         -0.3
+        ]
+       },
+       {
+        "text": "billions, offered in the back of a car",
+        "at": [
+         "b",
+         -0.6
+        ]
+       },
+       {
+        "text": "a valuation of $47 billion",
+        "at": [
+         "c",
+         -0.8
+        ]
+       },
+       {
+        "text": "the numbers, and the founder",
+        "at": [
+         "d",
+         -0.8
+        ]
+       },
+       {
+        "text": "47 days: offering off, founder out",
+        "at": [
+         "e",
+         -0.3
+        ]
+       },
+       {
+        "text": "bought at less than $8 billion",
+        "at": [
+         "f",
+         -1.2
+        ]
+       },
+       {
+        "text": "bankrupt anyway, under its leases",
+        "at": [
+         "g",
+         -0.4
+        ]
+       },
+       {
+        "text": "about 600 locations, still open",
+        "at": [
+         "h",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 65
+   },
+   "start": 0.0,
+   "dur": 32.472,
+   "cues": {
+    "a": 1.33,
+    "b": 6.802,
+    "c": 10.132,
+    "d": 13.872,
+    "e": 16.092,
+    "f": 23.042,
+    "g": 25.192,
+    "h": 28.242,
+    "L_r1": 0.6,
+    "E_r1": 5.412,
+    "L_r2": 5.762,
+    "E_r2": 8.642,
+    "L_r3": 8.992,
+    "E_r3": 12.382,
+    "L_r4": 12.732,
+    "E_r4": 15.662,
+    "L_r5": 16.062,
+    "E_r5": 20.332,
+    "L_r6": 20.682,
+    "E_r6": 24.492,
+    "L_r7": 24.842,
+    "E_r7": 27.722,
+    "L_r8": 28.122,
+    "E_r8": 32.022
+   },
+   "enter": "fade",
+   "lines": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8"
+   ],
+   "snd": [
+    [
+     "tick",
+     1.03
+    ],
+    [
+     "tick",
+     6.202
+    ],
+    [
+     "tick",
+     9.332
+    ],
+    [
+     "tick",
+     13.072
+    ],
+    [
+     "tick",
+     15.792
+    ],
+    [
+     "tick",
+     21.842
+    ],
+    [
+     "tick",
+     24.792
+    ],
+    [
+     "tick",
+     27.942
+    ]
+   ]
+  },
+  {
+   "name": "r2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the business was real.",
+      "at": 0.11,
+      "s": 96,
+      "dy": -90
+     },
+     {
+      "k": "zwords",
+      "text": "[[the price never was]]",
+      "at": 1.67,
+      "s": 110,
+      "dy": 70
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 32.472,
+   "dur": 5.12,
+   "cues": {
+    "b": 0.61,
+    "p": 2.07,
+    "L_r9": 0.5,
+    "E_r9": 3.72
+   },
+   "enter": "cut",
+   "lines": [
+    "r9"
+   ],
+   "snd": []
+  },
+  {
+   "name": "outro",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Tycoon Media",
+      "at": 0.93,
+      "s": 104,
+      "by": "subscribe, and tell me which company to break down next",
+      "byAt": [
+       "sub",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 67,
+    "flat": true
+   },
+   "start": 37.592,
+   "dur": 10.837,
+   "cues": {
+    "tm": 1.23,
+    "sub": 4.51,
+    "L_out01": 0.6,
+    "E_out01": 2.28,
+    "L_out02": 2.88,
+    "E_out02": 8.337
+   },
+   "enter": "fade",
+   "lines": [
+    "out01",
+    "out02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 48.429,
+   "dur": 1.95,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "r1",
+   "start": 0.6,
+   "dur": 4.812,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r1.wav",
+   "text": "Two founders rented a floor, and rented it again, one desk at a time."
+  },
+  {
+   "id": "r2",
+   "start": 5.762,
+   "dur": 2.88,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r2.wav",
+   "text": "An investor offered billions in the back of a car."
+  },
+  {
+   "id": "r3",
+   "start": 8.992,
+   "dur": 3.39,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r3.wav",
+   "text": "The valuation went to $47 billion."
+  },
+  {
+   "id": "r4",
+   "start": 12.732,
+   "dur": 2.93,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r4.wav",
+   "text": "Then the company showed its numbers, and its founder."
+  },
+  {
+   "id": "r5",
+   "start": 16.062,
+   "dur": 4.27,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r5.wav",
+   "text": "Forty-seven days later, the offering was off, and the founder was out."
+  },
+  {
+   "id": "r6",
+   "start": 20.682,
+   "dur": 3.81,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r6.wav",
+   "text": "The same investor bought the company at less than $8 billion."
+  },
+  {
+   "id": "r7",
+   "start": 24.842,
+   "dur": 2.88,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r7.wav",
+   "text": "It went bankrupt anyway, under the weight of its leases."
+  },
+  {
+   "id": "r8",
+   "start": 28.122,
+   "dur": 3.9,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r8.wav",
+   "text": "The desks are still there. About 600 locations of them."
+  },
+  {
+   "id": "r9",
+   "start": 32.972,
+   "dur": 3.22,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/r9.wav",
+   "text": "The business was real. The price never was."
+  },
+  {
+   "id": "out01",
+   "start": 38.192,
+   "dur": 1.68,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/out01.wav",
+   "text": "This has been Tycoon Media."
+  },
+  {
+   "id": "out02",
+   "start": 40.472,
+   "dur": 5.457,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/out02.wav",
+   "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
+  }
+ ],
+ "t0": 770.885
+}

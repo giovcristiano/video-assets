@@ -1,0 +1,196 @@
+"""The WeWork film: script lines (display text, what ElevenLabs was given, sources in facts.md), written to the files the kit reads.
+python3 script/script.py  ->  tts/vo.json, tts/ev/el_text.json, tts/ev/vincent/chunks.json, tts/ev/vincent/edits.json, script/script.md
+Spoken forms: S one, I P O and C E O as letters; Neumann -> Noy-man; McKelvey -> Mc-KEL-vee; Masayoshi Son -> Mah-sah-yo-shee Sahn; Claure -> Clow-ray; Mathrani -> Mah-trah-nee; EBITDA -> ee-bit-dah."""
+import json, os, re
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PARTS = [  # (chapter, title, the question typed into the search box)
+ (1, 'The Desk', 'How do you make money [[renting desks]]?'),
+ (2, 'The Car Ride', 'What does [[$4.4 billion]] do to a founder?'),
+ (3, 'The We Company', 'Is it an [[office]] company, or something [[bigger]]?'),
+ (4, 'The Filing', 'What happens when you [[show the numbers]]?'),
+ (5, 'The Founder', 'Who really [[controlled]] WeWork?'),
+ (6, 'Forty-Seven Days', 'How fast can [[$47 billion]] fall apart?'),
+ (7, 'The Rescue', 'Who pays when a [[unicorn]] runs out of cash?'),
+ (8, 'Second Try', 'Can you [[fix]] a company built on leases?'),
+ (9, 'After', 'What was WeWork [[really worth]]?'),
+]
+# (chapter, id, display text, text as sent to ElevenLabs or None if the same, sources)
+L = [
+ (0, 'co01', 'The 14th of August, 2019.', 'The fourteenth of August, twenty nineteen.', 'W1'),
+ (0, 'co02', 'A company that rented out desks filed to sell its shares to the public.', None, 'W1'),
+ (0, 'co03', 'Its biggest investor had valued it at $47 billion.', 'Its biggest investor had valued it at forty-seven billion dollars.', 'W2 W9'),
+ (0, 'co04', 'The filing opened with a mission. "Our mission is to elevate the world\'s consciousness."', None, 'W1'),
+ (0, 'co05', 'It also showed that the company had lost $1.9 billion the year before.', 'It also showed that the company had lost one point nine billion dollars the year before.', 'W1'),
+ (0, 'co06', 'Forty-seven days later, the offering was called off.', None, 'W6'),
+ (0, 'co07', 'By then, the founder was no longer chief executive.', None, 'W5'),
+ (0, 'co08', 'And a month after that, the same investor took over the company, at a valuation of less than $8 billion.', 'And a month after that, the same investor took over the company, at a valuation of less than eight billion dollars.', 'W7'),
+ (0, 'co09', 'This is the story of WeWork.', None, ''),
+ (0, 'co10', 'Of what it built, what it promised, and what it was really worth.', None, ''),
+ (1, 'p1_01', 'WeWork launched in New York in 2010.', 'WeWork launched in New York in twenty ten.', 'W8'),
+ (1, 'p1_02', 'Its founders were Adam Neumann and Miguel McKelvey.', 'Its founders were Adam Noy-man and Miguel Mc-Kelvey.', 'W8'),
+ (1, 'p1_03', 'The idea was simple.', None, ''),
+ (1, 'p1_04', 'Rent a whole floor of an office building. Fit it out. Then rent it again, one desk at a time.', None, 'W1'),
+ (1, 'p1_05', 'The company would later call this "space-as-a-service".', None, 'W1'),
+ (1, 'p1_05b', 'A landlord would call it subletting. WeWork called its tenants "members".', None, 'W1'),
+ (1, 'p1_06', 'And it had a catch, which the company itself would spell out years later.', None, 'W1'),
+ (1, 'p1_07', 'WeWork signed its leases for an average of about 15 years.', 'WeWork signed its leases for an average of about fifteen years.', 'W1'),
+ (1, 'p1_08', "Its members could leave with as little as one month's notice.", None, 'W1'),
+ (1, 'p1_09', 'Long promises on one side. Short ones on the other.', None, 'W1 W16'),
+ (1, 'p1_10', 'In good times, that gap is a business. In bad times, it is a bill.', None, ''),
+ (1, 'p1_11', 'By 2018, WeWork had 200 locations and more than 200,000 members.', 'By twenty eighteen, WeWork had two hundred locations and more than two hundred thousand members.', 'W8'),
+ (1, 'p1_11b', 'It was valued at around $20 billion. And it was still losing money.', 'It was valued at around twenty billion dollars. And it was still losing money.', 'W8 W10'),
+ (2, 'p2_01', 'The turning point came in late 2016.', 'The turning point came in late twenty sixteen.', 'W16'),
+ (2, 'p2_02', "By Neumann's own account, his board had just agreed on a plan.", "By Noy-man's own account, his board had just agreed on a plan.", 'W16'),
+ (2, 'p2_03', 'Raise $300 to $400 million. Slow down. Turn a profit.', 'Raise three hundred to four hundred million dollars. Slow down. Turn a profit.', 'W16'),
+ (2, 'p2_04', 'The next day, he got into a car with Masayoshi Son, the founder of SoftBank.', 'The next day, he got into a car with Mah-sah-yo-shee Sahn, the founder of SoftBank.', 'W16'),
+ (2, 'p2_05', 'During the ride, Son offered him about $4.2 billion.', 'During the ride, Sahn offered him about four point two billion dollars.', 'W16'),
+ (2, 'p2_06', 'Neumann says they signed on an iPad.', 'Noy-man says they signed on an iPad.', 'W16'),
+ (2, 'p2_06b', 'Then, he says, he walked the 36 blocks back to his office.', 'Then, he says, he walked the thirty-six blocks back to his office.', 'W16'),
+ (2, 'p2_06c', 'On that walk, he says, he lost his sense of what the company was for.', None, 'W16'),
+ (2, 'p2_07', 'The investment, announced the following year, came to $4.4 billion.', 'The investment, announced the following year, came to four point four billion dollars.', 'W8 W16'),
+ (2, 'p2_08', 'It valued WeWork at around $20 billion.', 'It valued WeWork at around twenty billion dollars.', 'W8'),
+ (2, 'p2_09', 'Ten years later, Neumann described what that money did to him.', 'Ten years later, Noy-man described what that money did to him.', 'W16'),
+ (2, 'p2_10', '"It suddenly became about the money."', None, 'W16'),
+ (2, 'p2_11', '"I forgot what we were all about."', None, 'W16'),
+ (3, 'p3_01', "With SoftBank's money, WeWork grew as fast as it could sign leases.", None, 'W10'),
+ (3, 'p3_02', 'In 2017, its revenue doubled, to $886 million.', 'In twenty seventeen, its revenue doubled, to eight hundred and eighty-six million dollars.', 'W10'),
+ (3, 'p3_03', 'Its net loss more than doubled too, to $933 million.', 'Its net loss more than doubled too, to nine hundred and thirty-three million dollars.', 'W10'),
+ (3, 'p3_04', 'So in 2018, when it borrowed $700 million from bond investors, it showed them a new number.', 'So in twenty eighteen, when it borrowed seven hundred million dollars from bond investors, it showed them a new number.', 'W10'),
+ (3, 'p3_05', 'It was called "community adjusted EBITDA".', 'It was called community adjusted ee-bit-dah.', 'W10'),
+ (3, 'p3_06', 'It counted the income and the costs of buildings that were already open, and little else.', None, 'W10'),
+ (3, 'p3_06b', 'It was a kinder number than a net loss of $933 million.', 'It was a kinder number than a net loss of nine hundred and thirty-three million dollars.', 'W10'),
+ (3, 'p3_06c', 'The bonds sold anyway.', None, 'W10'),
+ (3, 'p3_07', 'In January 2019, SoftBank invested another $2 billion, at a valuation of $47 billion.', 'In January twenty nineteen, SoftBank invested another two billion dollars, at a valuation of forty-seven billion dollars.', 'W9'),
+ (3, 'p3_07b', 'It was less than planned. Fortune reported that SoftBank had been discussing a deal of $20 billion, to buy out the other investors.', 'It was less than planned. Fortune reported that SoftBank had been discussing a deal of twenty billion dollars, to buy out the other investors.', 'W9'),
+ (3, 'p3_08', 'And WeWork changed its name. It was now "The We Company".', None, 'W9'),
+ (3, 'p3_09', 'There was WeWork, for offices. WeLive, for apartments.', None, 'W9'),
+ (3, 'p3_10', 'And WeGrow, which included an elementary school.', None, 'W9'),
+ (3, 'p3_11', 'An office landlord had become a company with a school. Valued at $47 billion.', 'An office landlord had become a company with a school. Valued at forty-seven billion dollars.', 'W9'),
+ (3, 'p3_12', 'The next step was to sell that story to the public.', None, 'W1'),
+ (4, 'p4_01', 'To sell shares to the public, a company has to open its books.', None, 'W1'),
+ (4, 'p4_02', 'The We Company did that on the 14th of August, 2019.', 'The We Company did that on the fourteenth of August, twenty nineteen.', 'W1'),
+ (4, 'p4_03', 'The document began with a dedication.', None, 'W1'),
+ (4, 'p4_04', '"We dedicate this to the energy of we, greater than any one of us but inside each of us."', None, 'W1'),
+ (4, 'p4_04b', 'It described the business in a sentence. "Philosophically, we believe in bringing comfort and happiness to the workplace."', None, 'W2'),
+ (4, 'p4_05', 'Then came the size of it. 528 locations, in 111 cities, across 29 countries.', 'Then came the size of it. Five hundred and twenty-eight locations, in one hundred and eleven cities, across twenty-nine countries.', 'W1'),
+ (4, 'p4_06', '527,000 memberships.', 'Five hundred and twenty-seven thousand memberships.', 'W1'),
+ (4, 'p4_06b', 'Most of it was new. According to Bloomberg, 70% of the locations had been open for two years or less.', 'Most of it was new. According to Bloomberg, seventy percent of the locations had been open for two years or less.', 'W4'),
+ (4, 'p4_06c', 'Revenue had more than doubled in a year, to $1.8 billion.', 'Revenue had more than doubled in a year, to one point eight billion dollars.', 'W4'),
+ (4, 'p4_07', 'And then the losses.', None, 'W1'),
+ (4, 'p4_08', '$400 million in 2016. $900 million in 2017. $1.9 billion in 2018.', 'Four hundred million dollars in twenty sixteen. Nine hundred million in twenty seventeen. One point nine billion in twenty eighteen.', 'W1'),
+ (4, 'p4_09', 'And another $900 million in the first six months of 2019.', 'And another nine hundred million dollars in the first six months of twenty nineteen.', 'W1'),
+ (4, 'p4_10', 'The company warned that it "may be unable to achieve profitability at a company level".', None, 'W1'),
+ (4, 'p4_11', 'And it gave the size of the promises it had made to its landlords.', None, 'W1'),
+ (4, 'p4_12', '$47.2 billion in future lease payments.', 'Forty-seven point two billion dollars in future lease payments.', 'W1'),
+ (4, 'p4_13', 'Almost exactly the number its investor said the whole company was worth.', None, 'W1 W9'),
+ (4, 'p4_14', 'And those payments were owed whether the desks were full or not.', None, 'W1'),
+ (5, 'p5_01', 'The filing also showed who was in charge.', None, 'W1'),
+ (5, 'p5_02', 'Adam Neumann held shares with twenty votes each.', 'Adam Noy-man held shares with twenty votes each.', 'W1'),
+ (5, 'p5_03', 'The filing said he would "have the ability to control the outcome of matters submitted to our stockholders".', None, 'W1'),
+ (5, 'p5_03b', 'He and his wife had pledged $1 billion to charity within ten years. If they failed, they would lose half of their voting rights.', 'He and his wife had pledged one billion dollars to charity within ten years. If they failed, they would lose half of their voting rights.', 'W2'),
+ (5, 'p5_04', 'It said WeWork had signed leases with landlords in which he had "a significant ownership interest".', None, 'W1'),
+ (5, 'p5_05', 'In other words, the company was renting buildings partly owned by its own chief executive.', None, 'W1'),
+ (5, 'p5_06', 'Fortune reported that the company had lent him $362 million that April.', 'Fortune reported that the company had lent him three hundred and sixty-two million dollars that April.', 'W3'),
+ (5, 'p5_07', 'And that banks had given him a $500 million line of credit, secured by his shares.', 'And that banks had given him a five hundred million dollar line of credit, secured by his shares.', 'W3'),
+ (5, 'p5_08', 'Then there was the name.', None, 'W5'),
+ (5, 'p5_09', 'He had trademarked the word "We", and sold the rights back to his own company, for about $6 million.', 'He had trademarked the word We, and sold the rights back to his own company, for about six million dollars.', 'W5'),
+ (5, 'p5_09b', 'NPR summed it up: he "was involved in a number of conflicts of interest".', None, 'W5'),
+ (5, 'p5_10', 'Investors now had the numbers, and they had the founder.', None, ''),
+ (5, 'p5_11', 'They did not like either.', None, 'W5 W6'),
+ (6, 'p6_01', 'In January, SoftBank had said $47 billion.', 'In January, SoftBank had said forty-seven billion dollars.', 'W9'),
+ (6, 'p6_02', 'By September, the valuation had reportedly dropped to less than $20 billion.', 'By September, the valuation had reportedly dropped to less than twenty billion dollars.', 'W5'),
+ (6, 'p6_03', 'Then came reports that public investors would go as low as $10 billion.', 'Then came reports that public investors would go as low as ten billion dollars.', 'W6'),
+ (6, 'p6_04', 'On the 24th of September, Adam Neumann stepped down as chief executive.', 'On the twenty-fourth of September, Adam Noy-man stepped down as chief executive.', 'W5'),
+ (6, 'p6_05', '"The scrutiny directed toward me has become a significant distraction."', None, 'W5'),
+ (6, 'p6_06', 'Two executives took over as co-chief executives. Neumann stayed on as non-executive chairman.', 'Two executives took over as co-chief executives. Noy-man stayed on as non-executive chairman.', 'W5'),
+ (6, 'p6_07', 'Six days later, they made the call.', None, 'W6'),
+ (6, 'p6_08', '"We have decided to postpone our IPO to focus on our core business, the fundamentals of which remain strong."', 'We have decided to postpone our I P O to focus on our core business, the fundamentals of which remain strong.', 'W6'),
+ (6, 'p6_09', 'From the filing to the retreat: forty-seven days.', None, 'W1 W6'),
+ (6, 'p6_10', 'And without the money from the offering, WeWork had a new problem.', None, 'W7'),
+ (6, 'p6_11', 'It needed a rescue.', None, 'W7'),
+ (7, 'p7_01', 'The rescue came from the investor who had set the price in the first place.', None, 'W7'),
+ (7, 'p7_02', 'On the 23rd of October, SoftBank announced a package of $9.5 billion.', 'On the twenty-third of October, SoftBank announced a package of nine point five billion dollars.', 'W7'),
+ (7, 'p7_03', 'It would end up with 80% of the company.', 'It would end up with eighty percent of the company.', 'W7'),
+ (7, 'p7_04', 'And the deal valued WeWork at less than $8 billion.', 'And the deal valued WeWork at less than eight billion dollars.', 'W7'),
+ (7, 'p7_05', 'In nine months, about $39 billion of value on paper had gone.', 'In nine months, about thirty-nine billion dollars of value on paper had gone.', 'W7 W9'),
+ (7, 'p7_06', 'Masayoshi Son said: "Since the vision remains unchanged, SoftBank has decided to double down on the company."', 'Mah-sah-yo-shee Sahn said: Since the vision remains unchanged, SoftBank has decided to double down on the company.', 'W7'),
+ (7, 'p7_06b', 'He added that it was "not unusual for the world\'s leading technology disruptors to experience growth challenges".', None, 'W7'),
+ (7, 'p7_07', 'Neumann left the board. And he did not leave empty-handed.', 'Noy-man left the board. And he did not leave empty-handed.', 'W7'),
+ (7, 'p7_08', 'He could sell nearly $1 billion of his shares to SoftBank.', 'He could sell nearly one billion dollars of his shares to SoftBank.', 'W7'),
+ (7, 'p7_09', 'He got a consulting fee of roughly $185 million.', 'He got a consulting fee of roughly one hundred and eighty-five million dollars.', 'W7'),
+ (7, 'p7_10', 'And a $500 million line of credit.', 'And a five hundred million dollar line of credit.', 'W7'),
+ (7, 'p7_10b', 'In all, the package was reported to be worth up to $1.7 billion.', 'In all, the package was reported to be worth up to one point seven billion dollars.', 'W11'),
+ (7, 'p7_11', 'The same month, Bloomberg reported, WeWork was expected to fire thousands of employees.', None, 'W7'),
+ (8, 'p8_01', 'WeWork got a new chief executive, Sandeep Mathrani.', 'WeWork got a new chief executive, Sandeep Mah-trah-nee.', 'W11'),
+ (8, 'p8_02', '"WeWork is an amazing brand, and if someone gives you a super brand to turn around, you\'re going to have to say yes."', None, 'W11'),
+ (8, 'p8_03', 'In October 2021, two years after the first attempt, WeWork finally reached the stock market.', 'In October twenty twenty-one, two years after the first attempt, WeWork finally reached the stock market.', 'W11 W12'),
+ (8, 'p8_04', 'Not through a normal offering. Through a merger with a shell company.', None, 'W11'),
+ (8, 'p8_05', 'The deal valued it at about $9 billion.', 'The deal valued it at about nine billion dollars.', 'W11'),
+ (8, 'p8_06', 'On the first day, the shares rose more than 13%.', 'On the first day, the shares rose more than thirteen percent.', 'W11'),
+ (8, 'p8_06b', 'Adam Neumann was there for the debut. "This has always been about the team," he said, "and about what we did together."', 'Adam Noy-man was there for the debut. This has always been about the team, he said, and about what we did together.', 'W11'),
+ (8, 'p8_07', 'But the leases had not gone anywhere.', None, 'W12'),
+ (8, 'p8_08', 'By the middle of 2023, WeWork had 777 locations in 39 countries.', 'By the middle of twenty twenty-three, WeWork had seven hundred and seventy-seven locations in thirty-nine countries.', 'W12'),
+ (8, 'p8_08b', 'In March 2023, it cut about $1.5 billion of debt in a deal with its lenders. It was not enough.', 'In March twenty twenty-three, it cut about one point five billion dollars of debt in a deal with its lenders. It was not enough.', 'W13'),
+ (8, 'p8_09', 'On the 6th of November 2023, it filed for bankruptcy.', 'On the sixth of November twenty twenty-three, it filed for bankruptcy.', 'W12 W13'),
+ (8, 'p8_10', 'It listed debts of nearly $19 billion.', 'It listed debts of nearly nineteen billion dollars.', 'W13'),
+ (8, 'p8_10b', 'And assets of $15 billion.', 'And assets of fifteen billion dollars.', 'W13'),
+ (8, 'p8_11', 'Its chief executive by then, David Tolley, said it was time to deal with "our legacy leases".', None, 'W12'),
+ (8, 'p8_12', 'From the outside, Adam Neumann gave his view.', 'From the outside, Adam Noy-man gave his view.', 'W12'),
+ (8, 'p8_13', 'He said it had been challenging to watch as WeWork "failed to take advantage of a product".', None, 'W12'),
+ (9, 'p9_01', 'WeWork came out of bankruptcy in June 2024.', 'WeWork came out of bankruptcy in June twenty twenty-four.', 'W14'),
+ (9, 'p9_02', 'It had shed more than $4 billion of debt.', 'It had shed more than four billion dollars of debt.', 'W14'),
+ (9, 'p9_02b', 'And raised $400 million in new money.', 'And raised four hundred million dollars in new money.', 'W14'),
+ (9, 'p9_03', 'It had cut its future lease obligations in half, and walked away from 170 locations.', 'It had cut its future lease obligations in half, and walked away from one hundred and seventy locations.', 'W14'),
+ (9, 'p9_04', 'About 600 were left.', 'About six hundred were left.', 'W14'),
+ (9, 'p9_05', 'It was a private company again, majority-owned by Yardi, a property software firm.', None, 'W14'),
+ (9, 'p9_05b', 'It also had its fourth permanent chief executive in five years.', None, 'W14'),
+ (9, 'p9_06', 'Adam Neumann had tried to buy it back, with a bid of $650 million. He dropped the bid.', 'Adam Noy-man had tried to buy it back, with a bid of six hundred and fifty million dollars. He dropped the bid.', 'W14'),
+ (9, 'p9_07', 'For a company once valued at $47 billion.', 'For a company once valued at forty-seven billion dollars.', 'W9'),
+ (9, 'p9_08', 'By then, he had a new company.', None, 'W15'),
+ (9, 'p9_09', 'It is called Flow. It owns and runs apartment buildings.', None, 'W15'),
+ (9, 'p9_10', 'In 2022, the venture firm Andreessen Horowitz put $350 million into it.', 'In twenty twenty-two, the venture firm Andreessen Horowitz put three hundred and fifty million dollars into it.', 'W15'),
+ (9, 'p9_10b', 'Marc Andreessen wrote: "We understand how difficult it is to build something like this."', None, 'W15'),
+ (9, 'p9_11', 'And in 2026, Neumann summed up what had gone wrong at WeWork in one sentence.', 'And in twenty twenty-six, Noy-man summed up what had gone wrong at WeWork in one sentence.', 'W16'),
+ (9, 'p9_12', '"We were taking long-term commitments against short-term commitments."', None, 'W16'),
+ (9, 'p9_13', 'The company had written the same thing, in its own filing, seven years earlier.', None, 'W1'),
+ (10, 'r1', 'Two founders rented a floor, and rented it again, one desk at a time.', None, 'W1 W8'),
+ (10, 'r2', 'An investor offered billions in the back of a car.', None, 'W16'),
+ (10, 'r3', 'The valuation went to $47 billion.', 'The valuation went to forty-seven billion dollars.', 'W9'),
+ (10, 'r4', 'Then the company showed its numbers, and its founder.', None, 'W1'),
+ (10, 'r5', 'Forty-seven days later, the offering was off, and the founder was out.', None, 'W5 W6'),
+ (10, 'r6', 'The same investor bought the company at less than $8 billion.', 'The same investor bought the company at less than eight billion dollars.', 'W7'),
+ (10, 'r7', 'It went bankrupt anyway, under the weight of its leases.', None, 'W12'),
+ (10, 'r8', 'The desks are still there. About 600 locations of them.', 'The desks are still there. About six hundred locations of them.', 'W14'),
+ (10, 'r9', 'The business was real. The price never was.', None, ''),
+ (10, 'out01', 'This has been Tycoon Media.', None, ''),
+ (10, 'out02', 'If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.', None, ''),
+]
+EDITS = {}
+# chunks: k01 = the cold open; then one ElevenLabs chunk per chapter, split at a line boundary over 1,750 characters
+CHUNKS = [('k01', [l[1] for l in L if l[0] == 0])]
+_n = 2
+for ch in sorted({l[0] for l in L if l[0] > 0}):
+    cur, size = [], 0
+    for c, i, d, e, s_ in [l for l in L if l[0] == ch]:
+        t = len(e or d) + 1
+        if cur and size + t > 1820: CHUNKS.append((f'k{_n:02d}', cur)); _n += 1; cur, size = [], 0
+        cur.append(i); size += t
+    CHUNKS.append((f'k{_n:02d}', cur)); _n += 1
+
+def spoken(i):
+    c, i_, d, e, s = next(l for l in L if l[1] == i); return e or d
+
+if __name__ == '__main__':
+    os.makedirs(f'{ROOT}/tts/ev/vincent', exist_ok=True)
+    assert len({l[1] for l in L}) == len(L), 'duplicate ids'
+    json.dump([[c, i, EDITS.get(i, {}).get('text', d)] for c, i, d, e, s in L], open(f'{ROOT}/tts/vo.json', 'w'), indent=0)
+    json.dump(EDITS, open(f'{ROOT}/tts/ev/vincent/edits.json', 'w'), indent=1)
+    json.dump({i: (e or d) for c, i, d, e, s in L}, open(f'{ROOT}/tts/ev/el_text.json', 'w'), indent=0)
+    json.dump([{'id': k, 'lines': ls} for k, ls in CHUNKS], open(f'{ROOT}/tts/ev/vincent/chunks.json', 'w'), indent=1)
+    with open(f'{ROOT}/script/script.md', 'w') as f:
+        f.write('# The Story of WeWork: script\n\n')
+        for c, i, d, e, s in L:
+            f.write(f'- `{i}` {d}' + (f'  _[{s}]_' if s else '') + '\n')
+    words = sum(len(d.split()) for c, i, d, e, s in L)
+    print(len(L), 'lines,', words, 'words, about', round(words / 135, 1), 'min of speech;', len(CHUNKS), 'chunks:',
+          ', '.join(f'{k} {sum(len(spoken(i)) + 1 for i in ls)}' for k, ls in CHUNKS))

@@ -1,0 +1,701 @@
+{
+ "total": 93.38,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 8,
+    "title": "Second Try",
+    "q": "Can WeWork be [[turned around]]?",
+    "photo": "ww_vancouver",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "a WeWork in Vancouver \u00b7 GoToVan \u00b7 CC BY 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p8a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "New chief executive",
+      "title": "Sandeep Mathrani",
+      "icon": "person",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "The job",
+        "v": "turn WeWork around",
+        "at": [
+         "n",
+         0.6
+        ]
+       }
+      ],
+      "out": 3.385
+     },
+     {
+      "k": "zwords",
+      "text": "\"WeWork is an amazing brand and if someone gives you a super brand to turn around, you're going to have to say yes\"",
+      "by": "Sandeep Mathrani, to CNBC, October 2021",
+      "at": 3.835,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 9.0,
+   "dur": 11.115,
+   "cues": {
+    "n": 2.27,
+    "q": 4.935,
+    "L_p8_01": 0.0,
+    "E_p8_01": 3.595,
+    "L_p8_02": 4.095,
+    "E_p8_02": 10.615
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01",
+    "p8_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ],
+    [
+     "tick",
+     11.87
+    ]
+   ]
+  },
+  {
+   "name": "p8b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "October 2021",
+      "at": 0.0,
+      "s": 150,
+      "sub": "two years after the first attempt",
+      "out": 7.15
+     },
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "w",
+        "label": "WeWork",
+        "x": 440,
+        "y": 320,
+        "at": [
+         "m",
+         -1.5
+        ],
+        "tone": "blue",
+        "w": 340
+       },
+       {
+        "id": "b",
+        "label": "BowX",
+        "sub": "a shell company, already listed",
+        "x": 440,
+        "y": 760,
+        "at": [
+         "s",
+         -0.5
+        ],
+        "w": 460
+       },
+       {
+        "id": "m",
+        "label": "WeWork, listed",
+        "sub": "valued at about $9 billion",
+        "x": 1400,
+        "y": 540,
+        "at": [
+         "v",
+         -0.6
+        ],
+        "tone": "green",
+        "w": 480
+       }
+      ],
+      "links": [
+       {
+        "a": "w",
+        "b": "m",
+        "at": [
+         "m",
+         -0.3
+        ],
+        "tone": "dim",
+        "label": "merger"
+       },
+       {
+        "a": "b",
+        "b": "m",
+        "at": [
+         "s",
+         0
+        ],
+        "tone": "dim"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 53
+   },
+   "start": 20.115,
+   "dur": 14.895,
+   "cues": {
+    "d": 0.17,
+    "k": 5.56,
+    "m": 8.95,
+    "s": 9.78,
+    "v": 12.59,
+    "L_p8_03": -0.0,
+    "E_p8_03": 6.38,
+    "L_p8_04": 6.83,
+    "E_p8_04": 10.72,
+    "L_p8_05": 11.17,
+    "E_p8_05": 14.395
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03",
+    "p8_04",
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.115
+    ],
+    [
+     "ui",
+     27.565
+    ],
+    [
+     "ui",
+     29.395
+    ],
+    [
+     "ui",
+     32.105
+    ],
+    [
+     "whoosh1",
+     28.765
+    ],
+    [
+     "whoosh1",
+     29.895
+    ]
+   ]
+  },
+  {
+   "name": "p8c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 13.49,
+      "dec": 2,
+      "pre": "+",
+      "unit": "%",
+      "at": 0.25,
+      "dur": 2.03,
+      "s": 280,
+      "sub": "the shares on their first day (CNBC)",
+      "subAt": [
+       "p",
+       0.3
+      ],
+      "out": 5.61
+     },
+     {
+      "k": "zwords",
+      "text": "\"This has always been about the team and about what we did together\u2026\"",
+      "by": "Adam Neumann, at the debut, October 2021 (CNBC)",
+      "at": 6.06,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 54,
+    "flat": true
+   },
+   "start": 35.01,
+   "dur": 11.41,
+   "cues": {
+    "p": 2.28,
+    "n": 4.58,
+    "q": 6.96,
+    "L_p8_06": 0.0,
+    "E_p8_06": 3.75,
+    "L_p8_06b": 4.25,
+    "E_p8_06b": 10.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06",
+    "p8_06b"
+   ],
+   "snd": [
+    [
+     "roll",
+     35.26,
+     37.29
+    ],
+    [
+     "land",
+     37.29
+    ]
+   ]
+  },
+  {
+   "name": "p8d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "but the leases\n[[had not gone anywhere]]",
+      "at": 0.25,
+      "s": 86,
+      "out": 1.8
+     },
+     {
+      "k": "towers",
+      "title": "WeWork locations",
+      "at": 2.25,
+      "max": 777,
+      "items": [
+       {
+        "label": "2018",
+        "v": 200,
+        "at": [
+         "y",
+         -0.8
+        ],
+        "tone": "dim"
+       },
+       {
+        "label": "June 2019",
+        "v": 528,
+        "at": [
+         "y",
+         -0.3
+        ],
+        "tone": "dim"
+       },
+       {
+        "label": "June 2023",
+        "v": 777,
+        "at": [
+         "s",
+         -0.6
+        ]
+       }
+      ],
+      "note": "in 39 countries by June 2023"
+     }
+    ],
+    "seed": 55,
+    "bg": {
+     "src": "ww_entrance",
+     "cap": "a WeWork entrance, Manhattan, 2019 \u00b7 Ajay Suresh \u00b7 CC BY 2.0",
+     "b": 0.3,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "out": [
+      "y",
+      -1.4
+     ]
+    }
+   },
+   "start": 46.42,
+   "dur": 9.77,
+   "cues": {
+    "l": 0.23,
+    "y": 3.25,
+    "s": 5.09,
+    "L_p8_07": 0.0,
+    "E_p8_07": 2.12,
+    "L_p8_08": 2.62,
+    "E_p8_08": 9.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07",
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     48.87
+    ],
+    [
+     "whoosh1",
+     49.37
+    ],
+    [
+     "whoosh1",
+     50.91
+    ]
+   ]
+  },
+  {
+   "name": "p8e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 1.5,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 2.05,
+      "s": 290,
+      "cap": "debt cut in a deal with its lenders, March 2023",
+      "capAt": [
+       "m",
+       -0.4
+      ],
+      "out": 5.8
+     },
+     {
+      "k": "zwords",
+      "text": "it was [[not enough]]",
+      "at": 6.25,
+      "s": 104
+     }
+    ],
+    "seed": 56
+   },
+   "start": 56.19,
+   "dur": 8.21,
+   "cues": {
+    "m": 0.17,
+    "c": 2.2,
+    "n": 6.65,
+    "L_p8_08b": 0.0,
+    "E_p8_08b": 7.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08b"
+   ],
+   "snd": [
+    [
+     "roll",
+     56.44,
+     58.49
+    ],
+    [
+     "land",
+     58.49
+    ]
+   ]
+  },
+  {
+   "name": "p8f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Court filing",
+      "title": "WeWork: Chapter 11 bankruptcy",
+      "icon": "scale",
+      "at": 0.0,
+      "rows": [
+       {
+        "k": "Filed",
+        "v": "6 November 2023",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "k": "Court",
+        "v": "U.S. Bankruptcy Court, New Jersey",
+        "at": [
+         "b",
+         -0.3
+        ]
+       }
+      ],
+      "out": 3.93
+     },
+     {
+      "k": "bars",
+      "title": "listed in the bankruptcy filing (Bloomberg)",
+      "at": 4.38,
+      "lw": 380,
+      "items": [
+       {
+        "label": "Debts",
+        "v": 19,
+        "s": "nearly $19B",
+        "tone": "red",
+        "at": [
+         "o",
+         -0.7
+        ]
+       },
+       {
+        "label": "Assets",
+        "v": 15,
+        "s": "$15B",
+        "at": [
+         "a",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 57
+   },
+   "start": 64.4,
+   "dur": 11.45,
+   "cues": {
+    "d": 0.24,
+    "b": 3.04,
+    "o": 5.68,
+    "a": 8.98,
+    "L_p8_09": 0.0,
+    "E_p8_09": 3.82,
+    "L_p8_10": 4.32,
+    "E_p8_10": 7.68,
+    "L_p8_10b": 8.08,
+    "E_p8_10b": 10.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09",
+    "p8_10",
+    "p8_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     64.4
+    ],
+    [
+     "tick",
+     64.44
+    ],
+    [
+     "tick",
+     67.14
+    ],
+    [
+     "ui",
+     69.38
+    ],
+    [
+     "ui",
+     72.78
+    ]
+   ]
+  },
+  {
+   "name": "p8g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Now is the time for us to pull the future forward by aggressively addressing [[our legacy leases]]\"",
+      "by": "David Tolley, chief executive, November 2023",
+      "at": 0.25,
+      "s": 60,
+      "wt": 400,
+      "out": 8.815
+     },
+     {
+      "k": "zwords",
+      "text": "\"\u2026to watch from the sidelines since 2019 as WeWork has [[failed to take advantage of a product]]\u2026\"",
+      "by": "Adam Neumann, statement, November 2023 (AP)",
+      "at": 9.265,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 58,
+    "flat": true
+   },
+   "start": 75.85,
+   "dur": 15.58,
+   "cues": {
+    "t": 2.01,
+    "q": 3.17,
+    "o": 6.63,
+    "c": 10.465,
+    "L_p8_11": -0.0,
+    "E_p8_11": 5.82,
+    "L_p8_12": 6.32,
+    "E_p8_12": 9.265,
+    "L_p8_13": 9.715,
+    "E_p8_13": 14.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11",
+    "p8_12",
+    "p8_13"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 91.43,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 9.0,
+   "dur": 3.595,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_01.wav",
+   "text": "WeWork got a new chief executive, Sandeep Mathrani."
+  },
+  {
+   "id": "p8_02",
+   "start": 13.095,
+   "dur": 6.52,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_02.wav",
+   "text": "\"WeWork is an amazing brand, and if someone gives you a super brand to turn around, you're going to have to say yes.\""
+  },
+  {
+   "id": "p8_03",
+   "start": 20.115,
+   "dur": 6.38,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_03.wav",
+   "text": "In October 2021, two years after the first attempt, WeWork finally reached the stock market."
+  },
+  {
+   "id": "p8_04",
+   "start": 26.945,
+   "dur": 3.89,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_04.wav",
+   "text": "Not through a normal offering. Through a merger with a shell company."
+  },
+  {
+   "id": "p8_05",
+   "start": 31.285,
+   "dur": 3.225,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_05.wav",
+   "text": "The deal valued it at about $9 billion."
+  },
+  {
+   "id": "p8_06",
+   "start": 35.01,
+   "dur": 3.75,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_06.wav",
+   "text": "On the first day, the shares rose more than 13%."
+  },
+  {
+   "id": "p8_06b",
+   "start": 39.26,
+   "dur": 6.66,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_06b.wav",
+   "text": "Adam Neumann was there for the debut. \"This has always been about the team,\" he said, \"and about what we did together.\""
+  },
+  {
+   "id": "p8_07",
+   "start": 46.42,
+   "dur": 2.12,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_07.wav",
+   "text": "But the leases had not gone anywhere."
+  },
+  {
+   "id": "p8_08",
+   "start": 49.04,
+   "dur": 6.55,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_08.wav",
+   "text": "By the middle of 2023, WeWork had 777 locations in 39 countries."
+  },
+  {
+   "id": "p8_08b",
+   "start": 56.19,
+   "dur": 7.61,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_08b.wav",
+   "text": "In March 2023, it cut about $1.5 billion of debt in a deal with its lenders. It was not enough."
+  },
+  {
+   "id": "p8_09",
+   "start": 64.4,
+   "dur": 3.82,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_09.wav",
+   "text": "On the 6th of November 2023, it filed for bankruptcy."
+  },
+  {
+   "id": "p8_10",
+   "start": 68.72,
+   "dur": 3.36,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_10.wav",
+   "text": "It listed debts of nearly $19 billion."
+  },
+  {
+   "id": "p8_10b",
+   "start": 72.48,
+   "dur": 2.67,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_10b.wav",
+   "text": "And assets of $15 billion."
+  },
+  {
+   "id": "p8_11",
+   "start": 75.85,
+   "dur": 5.82,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_11.wav",
+   "text": "Its chief executive by then, David Tolley, said it was time to deal with \"our legacy leases\"."
+  },
+  {
+   "id": "p8_12",
+   "start": 82.17,
+   "dur": 2.945,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_12.wav",
+   "text": "From the outside, Adam Neumann gave his view."
+  },
+  {
+   "id": "p8_13",
+   "start": 85.565,
+   "dur": 4.965,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p8_13.wav",
+   "text": "He said it had been challenging to watch as WeWork \"failed to take advantage of a product\"."
+  }
+ ],
+ "t0": 590.899
+}

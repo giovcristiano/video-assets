@@ -1,0 +1,510 @@
+{
+ "total": 64.121,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Car Ride",
+    "q": "What would you do with [[$4.2 billion]]?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "late 2016",
+      "at": 0.88,
+      "s": 160,
+      "out": 3.221
+     },
+     {
+      "k": "zlist",
+      "title": "the board's plan, by Adam Neumann's account",
+      "at": 3.671,
+      "w": 1050,
+      "items": [
+       {
+        "text": "raise $300 to $400 million",
+        "at": [
+         "r",
+         -0.2
+        ]
+       },
+       {
+        "text": "slow down",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "text": "turn a profit",
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 13
+   },
+   "start": 9.0,
+   "dur": 12.881,
+   "cues": {
+    "y": 1.28,
+    "b": 4.771,
+    "r": 7.151,
+    "s": 10.451,
+    "t": 11.571,
+    "L_p2_01": 0.0,
+    "E_p2_01": 2.671,
+    "L_p2_02": 3.071,
+    "E_p2_02": 6.721,
+    "L_p2_03": 7.121,
+    "E_p2_03": 12.431
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02",
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.88
+    ],
+    [
+     "tick",
+     15.951
+    ],
+    [
+     "tick",
+     19.251
+    ],
+    [
+     "tick",
+     20.371
+    ]
+   ]
+  },
+  {
+   "name": "p2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "nodes": [
+       {
+        "id": "a",
+        "label": "Adam Neumann",
+        "x": 560,
+        "y": 500,
+        "at": [
+         "c",
+         -1.6
+        ],
+        "init": "AN",
+        "sub": "WeWork"
+       },
+       {
+        "id": "m",
+        "label": "Masayoshi Son",
+        "x": 1360,
+        "y": 500,
+        "at": [
+         "m",
+         -0.3
+        ],
+        "init": "MS",
+        "sub": "founder of SoftBank"
+       }
+      ],
+      "edges": [
+       {
+        "a": "a",
+        "b": "m",
+        "at": [
+         "f",
+         0.2
+        ]
+       }
+      ],
+      "out": 5.97,
+      "at": 0.0
+     },
+     {
+      "k": "znum",
+      "to": 4.2,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.47,
+      "dur": 1.0,
+      "s": 310,
+      "sub": "offered during the ride, by Neumann's account",
+      "subAt": [
+       "o",
+       0.4
+      ]
+     }
+    ],
+    "seed": 14
+   },
+   "start": 21.881,
+   "dur": 10.12,
+   "cues": {
+    "c": 1.46,
+    "m": 1.99,
+    "f": 3.97,
+    "o": 7.27,
+    "L_p2_04": 0.0,
+    "E_p2_04": 4.81,
+    "L_p2_05": 5.26,
+    "E_p2_05": 9.62
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04",
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.741
+    ],
+    [
+     "ui",
+     23.571
+    ],
+    [
+     "tick",
+     26.051
+    ],
+    [
+     "roll",
+     28.351,
+     29.351
+    ],
+    [
+     "land",
+     29.351
+    ]
+   ]
+  },
+  {
+   "name": "p2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "signed [[on an iPad]]",
+      "at": 0.74,
+      "s": 100,
+      "top": "by Neumann's account",
+      "out": 2.95
+     },
+     {
+      "k": "count",
+      "n": 36,
+      "label": "blocks",
+      "at": 3.4,
+      "dur": 1.8,
+      "from": "the car",
+      "to": "his office",
+      "note": "Neumann's own account, 2026",
+      "out": 7.76
+     },
+     {
+      "k": "zwords",
+      "text": "on that walk, he says,\nhe lost his sense of\n[[what the company was for]]",
+      "at": 8.21,
+      "s": 76
+     }
+    ],
+    "seed": 15
+   },
+   "start": 32.001,
+   "dur": 12.01,
+   "cues": {
+    "i": 1.64,
+    "b": 4.7,
+    "l": 9.21,
+    "L_p2_06": 0.0,
+    "E_p2_06": 2.42,
+    "L_p2_06b": 2.82,
+    "E_p2_06b": 7.02,
+    "L_p2_06c": 7.47,
+    "E_p2_06c": 11.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06",
+    "p2_06b",
+    "p2_06c"
+   ],
+   "snd": [
+    [
+     "roll",
+     35.701,
+     37.501
+    ],
+    [
+     "land",
+     37.501
+    ]
+   ]
+  },
+  {
+   "name": "p2d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 4.4,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 2.61,
+      "s": 300,
+      "sub": "the SoftBank investment, announced in 2017",
+      "subAt": [
+       "a",
+       0.4
+      ],
+      "out": 5.72
+     },
+     {
+      "k": "znum",
+      "to": 20,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.22,
+      "dur": 0.9,
+      "s": 300,
+      "cap": "it valued WeWork at around",
+      "capAt": [
+       "v",
+       -1.1
+      ]
+     }
+    ],
+    "seed": 16
+   },
+   "start": 44.011,
+   "dur": 8.94,
+   "cues": {
+    "a": 2.66,
+    "v": 7.02,
+    "L_p2_07": 0.0,
+    "E_p2_07": 5.0,
+    "L_p2_08": 5.45,
+    "E_p2_08": 8.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07",
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     44.261,
+     46.871
+    ],
+    [
+     "land",
+     46.871
+    ],
+    [
+     "roll",
+     50.231,
+     51.131
+    ],
+    [
+     "land",
+     51.131
+    ]
+   ]
+  },
+  {
+   "name": "p2e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "ten years later",
+      "at": 0.0,
+      "s": 70,
+      "out": 3.37
+     },
+     {
+      "k": "zwords",
+      "text": "\"It suddenly became\nabout the money.\"",
+      "by": "Adam Neumann, The Diary of a CEO, 2026 (via Fortune)",
+      "at": 3.82,
+      "s": 84,
+      "wt": 400,
+      "out": 5.84
+     },
+     {
+      "k": "zwords",
+      "text": "\"I forgot what we were all about.\"",
+      "by": "Adam Neumann, The Diary of a CEO, 2026 (via Fortune)",
+      "at": 6.29,
+      "s": 80,
+      "wt": 400
+     }
+    ],
+    "seed": 17,
+    "flat": true
+   },
+   "start": 52.951,
+   "dur": 9.22,
+   "cues": {
+    "t": 0.03,
+    "s": 4.22,
+    "f": 6.59,
+    "L_p2_09": 0.0,
+    "E_p2_09": 3.46,
+    "L_p2_10": 4.06,
+    "E_p2_10": 5.95,
+    "L_p2_11": 6.45,
+    "E_p2_11": 8.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09",
+    "p2_10",
+    "p2_11"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 62.171,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.0,
+   "dur": 2.671,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_01.wav",
+   "text": "The turning point came in late 2016."
+  },
+  {
+   "id": "p2_02",
+   "start": 12.071,
+   "dur": 3.65,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_02.wav",
+   "text": "By Neumann's own account, his board had just agreed on a plan."
+  },
+  {
+   "id": "p2_03",
+   "start": 16.121,
+   "dur": 5.31,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_03.wav",
+   "text": "Raise $300 to $400 million. Slow down. Turn a profit."
+  },
+  {
+   "id": "p2_04",
+   "start": 21.881,
+   "dur": 4.81,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_04.wav",
+   "text": "The next day, he got into a car with Masayoshi Son, the founder of SoftBank."
+  },
+  {
+   "id": "p2_05",
+   "start": 27.141,
+   "dur": 4.36,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_05.wav",
+   "text": "During the ride, Son offered him about $4.2 billion."
+  },
+  {
+   "id": "p2_06",
+   "start": 32.001,
+   "dur": 2.42,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_06.wav",
+   "text": "Neumann says they signed on an iPad."
+  },
+  {
+   "id": "p2_06b",
+   "start": 34.821,
+   "dur": 4.2,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_06b.wav",
+   "text": "Then, he says, he walked the 36 blocks back to his office."
+  },
+  {
+   "id": "p2_06c",
+   "start": 39.471,
+   "dur": 4.04,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_06c.wav",
+   "text": "On that walk, he says, he lost his sense of what the company was for."
+  },
+  {
+   "id": "p2_07",
+   "start": 44.011,
+   "dur": 5.0,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_07.wav",
+   "text": "The investment, announced the following year, came to $4.4 billion."
+  },
+  {
+   "id": "p2_08",
+   "start": 49.461,
+   "dur": 3.04,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_08.wav",
+   "text": "It valued WeWork at around $20 billion."
+  },
+  {
+   "id": "p2_09",
+   "start": 52.951,
+   "dur": 3.46,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_09.wav",
+   "text": "Ten years later, Neumann described what that money did to him."
+  },
+  {
+   "id": "p2_10",
+   "start": 57.011,
+   "dur": 1.89,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_10.wav",
+   "text": "\"It suddenly became about the money.\""
+  },
+  {
+   "id": "p2_11",
+   "start": 59.401,
+   "dur": 1.77,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p2_11.wav",
+   "text": "\"I forgot what we were all about.\""
+  }
+ ],
+ "t0": 115.071
+}

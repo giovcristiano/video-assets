@@ -431,6 +431,8 @@ for _n, _tl, _o in ww_parts:
     for _sc in _tl['scenes']:
         _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
         for _b in _bgs: _wwused.add(_b.get('src'))
+        for _e in _pr.get('els', []):
+            if _e.get('k') == 'zphoto': _wwused.add(_e.get('src'))
         if _pr.get('photo'): _wwused.add(_pr['photo'])
 ww_photo_list = '; '.join(f"{_wwp[k].get('what', k)}: {_wwp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_wwused) if k in _wwp)
 def _wwt(pat):
@@ -467,9 +469,9 @@ FILMS['wework'] = dict(
                  f"David Tolley ({_wwt('David Tolley')}), Yardi ({_wwt('Yardi')}), Andreessen Horowitz ({_wwt('Andreessen Horowitz')}), Marc Andreessen ({_wwt('Marc Andreessen')})"),
 )
 FILMS['wework']['photos'] = (
-    'IMAGES\nWikimedia Commons (licence after each name): ' + ww_photo_list + '.\n'
+    'IMAGES\nPhotographs (licence after each name): ' + ww_photo_list + '.\n'
     'Diagrams (the office floor, the lease bars, the towers, the vote squares) are original illustrations. No WeWork screens are copied and no WeWork logo is used. '
-    'The pages headed "Form S-1" show words of the filing set in type; they are not captures of the document. No photographs of people.')
+    'The pages headed "Form S-1" show words of the filing set in type; they are not captures of the document.')
 FILMS['wework']['sources'] = (
     'SOURCES\nThe We Company\'s Form S-1 (U.S. Securities and Exchange Commission, 14 August 2019); reporting by CNBC, Fortune, Bloomberg, NPR, AP (via PBS NewsHour and NY1), Axios and Quartz, '
     'credited on screen where used; Adam Neumann\'s 2026 interview on The Diary of a CEO, as reported by Fortune. Full source list with links: in the pinned comment thread.')

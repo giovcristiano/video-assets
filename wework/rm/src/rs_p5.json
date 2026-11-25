@@ -1,0 +1,684 @@
+{
+ "total": 77.762,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 5,
+    "title": "The Founder",
+    "q": "Who was [[really in charge]]?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ww_neumann",
+      "at": 0.15,
+      "pos": "55% 30%",
+      "b": 0.75,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "over": "chief executive and co-founder",
+      "label": "Adam Neumann",
+      "credit": "Adam Neumann, TechCrunch Disrupt NY, May 2015 \u00b7 TechCrunch \u00b7 CC BY 2.0",
+      "out": 2.98
+     },
+     {
+      "k": "votes",
+      "at": 3.43,
+      "a": [
+       "s",
+       -0.6
+      ],
+      "b": [
+       "t",
+       -0.3
+      ],
+      "src": "the filing: his classes of stock \u201chave twenty votes per share\u201d"
+     }
+    ],
+    "seed": 33
+   },
+   "start": 9.0,
+   "dur": 7.2,
+   "cues": {
+    "c": 1.92,
+    "s": 4.43,
+    "t": 5.06,
+    "L_p5_01": 0.0,
+    "E_p5_01": 2.82,
+    "L_p5_02": 3.27,
+    "E_p5_02": 6.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ],
+    [
+     "ui",
+     12.83
+    ],
+    [
+     "type",
+     13.76,
+     1.2,
+     20
+    ]
+   ]
+  },
+  {
+   "name": "p5b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "doc",
+      "at": 0.0,
+      "head": "FORM S-1",
+      "meta": "The We Company \u00b7 14 August 2019",
+      "lines": [
+       {
+        "text": "\u201c\u2026will have the ability to control the outcome of matters submitted to our stockholders for approval.\u201d",
+        "at": [
+         "f",
+         0.2
+        ],
+        "hl": "control the outcome",
+        "hlAt": [
+         "c",
+         0.8
+        ],
+        "s": 46
+       }
+      ],
+      "foot": "words of the filing (sec.gov), set in type: not a capture of the page"
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 16.2,
+   "dur": 6.56,
+   "cues": {
+    "f": 0.12,
+    "c": 2.49,
+    "L_p5_03": 0.0,
+    "E_p5_03": 5.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     16.2
+    ],
+    [
+     "type",
+     16.52,
+     1.6,
+     14
+    ],
+    [
+     "mark",
+     19.49
+    ]
+   ]
+  },
+  {
+   "name": "p5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "A pledge in the filing",
+      "title": "Adam Neumann and his wife",
+      "icon": "person",
+      "at": 0.0,
+      "rows": [
+       {
+        "k": "Pledged",
+        "v": "$1 billion to charity",
+        "at": [
+         "p",
+         -0.2
+        ]
+       },
+       {
+        "k": "Deadline",
+        "v": "within ten years",
+        "at": [
+         "t",
+         -0.4
+        ]
+       },
+       {
+        "k": "If they fail",
+        "v": "they lose half of their voting rights",
+        "at": [
+         "h",
+         -0.6
+        ],
+        "tone": "red"
+       }
+      ]
+     }
+    ],
+    "seed": 35
+   },
+   "start": 22.76,
+   "dur": 8.46,
+   "cues": {
+    "p": 0.98,
+    "t": 3.64,
+    "f": 5.02,
+    "h": 6.33,
+    "L_p5_03b": 0.0,
+    "E_p5_03b": 7.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03b"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.76
+    ],
+    [
+     "tick",
+     23.54
+    ],
+    [
+     "tick",
+     26.0
+    ],
+    [
+     "tick",
+     28.49
+    ]
+   ]
+  },
+  {
+   "name": "p5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "n",
+        "label": "Adam Neumann",
+        "sub": "chief executive",
+        "x": 960,
+        "y": 250,
+        "at": 0.2,
+        "w": 420
+       },
+       {
+        "id": "w",
+        "label": "WeWork",
+        "sub": "the tenant",
+        "x": 460,
+        "y": 740,
+        "at": [
+         "l",
+         -0.9
+        ],
+        "tone": "blue",
+        "w": 360
+       },
+       {
+        "id": "b",
+        "label": "Some of its buildings",
+        "sub": "the landlords",
+        "x": 1460,
+        "y": 740,
+        "at": [
+         "l",
+         -0.2
+        ],
+        "w": 440
+       }
+      ],
+      "links": [
+       {
+        "a": "n",
+        "b": "w",
+        "at": [
+         "l",
+         -0.5
+        ],
+        "tone": "dim",
+        "label": "runs"
+       },
+       {
+        "a": "w",
+        "b": "b",
+        "at": [
+         "l",
+         0.3
+        ],
+        "tone": "blue",
+        "label": "pays rent"
+       },
+       {
+        "a": "n",
+        "b": "b",
+        "at": [
+         "s",
+         -0.4
+        ],
+        "tone": "red",
+        "label": "\u201ca significant ownership interest\u201d"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 36
+   },
+   "start": 31.22,
+   "dur": 12.14,
+   "cues": {
+    "l": 1.33,
+    "s": 3.62,
+    "r": 7.75,
+    "o": 9.23,
+    "L_p5_04": -0.0,
+    "E_p5_04": 5.67,
+    "L_p5_05": 6.17,
+    "E_p5_05": 11.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04",
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.42
+    ],
+    [
+     "ui",
+     31.65
+    ],
+    [
+     "ui",
+     32.35
+    ],
+    [
+     "whoosh1",
+     32.05
+    ],
+    [
+     "whoosh1",
+     32.85
+    ],
+    [
+     "whoosh1",
+     34.44
+    ]
+   ]
+  },
+  {
+   "name": "p5e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "money lent to Adam Neumann (Fortune, from the filing)",
+      "at": 0.3,
+      "lw": 520,
+      "items": [
+       {
+        "label": "a loan from the company",
+        "sub": "April 2019",
+        "v": 362,
+        "s": "$362M",
+        "at": [
+         "a",
+         -0.7
+        ]
+       },
+       {
+        "label": "a credit line from banks",
+        "sub": "secured by his shares",
+        "v": 500,
+        "s": "$500M",
+        "tone": "gold",
+        "at": [
+         "b",
+         -0.7
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 37
+   },
+   "start": 43.36,
+   "dur": 11.865,
+   "cues": {
+    "a": 2.13,
+    "b": 7.225,
+    "L_p5_06": 0.0,
+    "E_p5_06": 5.465,
+    "L_p5_07": 5.915,
+    "E_p5_07": 11.365
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06",
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     44.79
+    ],
+    [
+     "ui",
+     49.885
+    ]
+   ]
+  },
+  {
+   "name": "p5f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[\u201cWe\u201d]]",
+      "at": 0.74,
+      "s": 260,
+      "out": 2.05
+     },
+     {
+      "k": "obj",
+      "type": "Trademark",
+      "title": "\u201cWe\u201d",
+      "icon": "doc",
+      "at": 2.5,
+      "rows": [
+       {
+        "k": "Held by",
+        "v": "Adam Neumann",
+        "at": [
+         "t",
+         0.4
+        ]
+       },
+       {
+        "k": "Sold to",
+        "v": "his own company",
+        "at": [
+         "s",
+         -0.3
+        ]
+       },
+       {
+        "k": "For",
+        "v": "about $6 million",
+        "at": [
+         "m",
+         -0.6
+        ],
+        "tone": "green"
+       }
+      ]
+     }
+    ],
+    "seed": 38
+   },
+   "start": 55.225,
+   "dur": 9.02,
+   "cues": {
+    "n": 1.04,
+    "t": 2.5,
+    "s": 4.38,
+    "m": 7.01,
+    "L_p5_08": 0.0,
+    "E_p5_08": 1.72,
+    "L_p5_09": 2.17,
+    "E_p5_09": 8.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08",
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.725
+    ],
+    [
+     "tick",
+     58.125
+    ],
+    [
+     "tick",
+     59.305
+    ],
+    [
+     "tick",
+     61.635
+    ]
+   ]
+  },
+  {
+   "name": "p5g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "he \u201cwas involved in a number of [[conflicts of interest]]\u201d",
+      "by": "NPR, 24 September 2019",
+      "at": 0.53,
+      "s": 70,
+      "wt": 400,
+      "out": 4.91
+     },
+     {
+      "k": "zlist",
+      "title": "what investors now had",
+      "at": 5.36,
+      "w": 900,
+      "items": [
+       {
+        "text": "the numbers",
+        "at": [
+         "i",
+         -0.4
+        ]
+       },
+       {
+        "text": "the founder",
+        "at": [
+         "f",
+         -0.4
+        ]
+       }
+      ],
+      "out": 8.91
+     },
+     {
+      "k": "zwords",
+      "text": "they did not like [[either]]",
+      "at": 9.36,
+      "s": 100
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 64.245,
+   "dur": 11.567,
+   "cues": {
+    "n": 0.03,
+    "c": 3.57,
+    "i": 6.56,
+    "f": 8.03,
+    "e": 10.16,
+    "L_p5_09b": 0.0,
+    "E_p5_09b": 4.91,
+    "L_p5_10": 5.41,
+    "E_p5_10": 8.69,
+    "L_p5_11": 9.19,
+    "E_p5_11": 10.667
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09b",
+    "p5_10",
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     70.405
+    ],
+    [
+     "tick",
+     71.875
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 75.812,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.0,
+   "dur": 2.82,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_01.wav",
+   "text": "The filing also showed who was in charge."
+  },
+  {
+   "id": "p5_02",
+   "start": 12.27,
+   "dur": 3.33,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_02.wav",
+   "text": "Adam Neumann held shares with twenty votes each."
+  },
+  {
+   "id": "p5_03",
+   "start": 16.2,
+   "dur": 5.96,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_03.wav",
+   "text": "The filing said he would \"have the ability to control the outcome of matters submitted to our stockholders\"."
+  },
+  {
+   "id": "p5_03b",
+   "start": 22.76,
+   "dur": 7.86,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_03b.wav",
+   "text": "He and his wife had pledged $1 billion to charity within ten years. If they failed, they would lose half of their voting rights."
+  },
+  {
+   "id": "p5_04",
+   "start": 31.22,
+   "dur": 5.67,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_04.wav",
+   "text": "It said WeWork had signed leases with landlords in which he had \"a significant ownership interest\"."
+  },
+  {
+   "id": "p5_05",
+   "start": 37.39,
+   "dur": 5.37,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_05.wav",
+   "text": "In other words, the company was renting buildings partly owned by its own chief executive."
+  },
+  {
+   "id": "p5_06",
+   "start": 43.36,
+   "dur": 5.465,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_06.wav",
+   "text": "Fortune reported that the company had lent him $362 million that April."
+  },
+  {
+   "id": "p5_07",
+   "start": 49.275,
+   "dur": 5.45,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_07.wav",
+   "text": "And that banks had given him a $500 million line of credit, secured by his shares."
+  },
+  {
+   "id": "p5_08",
+   "start": 55.225,
+   "dur": 1.72,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_08.wav",
+   "text": "Then there was the name."
+  },
+  {
+   "id": "p5_09",
+   "start": 57.395,
+   "dur": 6.35,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_09.wav",
+   "text": "He had trademarked the word \"We\", and sold the rights back to his own company, for about $6 million."
+  },
+  {
+   "id": "p5_09b",
+   "start": 64.245,
+   "dur": 4.91,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_09b.wav",
+   "text": "NPR summed it up: he \"was involved in a number of conflicts of interest\"."
+  },
+  {
+   "id": "p5_10",
+   "start": 69.655,
+   "dur": 3.28,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_10.wav",
+   "text": "Investors now had the numbers, and they had the founder."
+  },
+  {
+   "id": "p5_11",
+   "start": 73.435,
+   "dur": 1.477,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p5_11.wav",
+   "text": "They did not like either."
+  }
+ ],
+ "t0": 372.113
+}

@@ -1,0 +1,448 @@
+{
+ "total": 62.693,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "Forty-Seven Days",
+    "q": "How fast can [[$47 billion]] disappear?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "spark",
+      "title": "what WeWork was said to be worth, 2019",
+      "at": 0.2,
+      "tone": "red",
+      "pts": [
+       {
+        "v": 47,
+        "s": "$47B",
+        "x": "January: SoftBank",
+        "at": [
+         "j",
+         -0.3
+        ]
+       },
+       {
+        "v": 20,
+        "s": "under $20B",
+        "x": "September: reported",
+        "at": [
+         "s",
+         -0.3
+        ]
+       },
+       {
+        "v": 10,
+        "s": "as low as $10B",
+        "x": "late September: reported",
+        "at": [
+         "t",
+         -0.3
+        ]
+       }
+      ],
+      "note": "reports: NPR, CNBC"
+     }
+    ],
+    "seed": 40
+   },
+   "start": 9.0,
+   "dur": 15.363,
+   "cues": {
+    "j": 2.09,
+    "s": 7.663,
+    "t": 13.153,
+    "L_p6_01": 0.0,
+    "E_p6_01": 4.133,
+    "L_p6_02": 4.583,
+    "E_p6_02": 9.673,
+    "L_p6_03": 10.123,
+    "E_p6_03": 14.663
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "tick",
+     10.79
+    ],
+    [
+     "tick",
+     16.363
+    ],
+    [
+     "tick",
+     21.853
+    ]
+   ]
+  },
+  {
+   "name": "p6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "24 September 2019",
+      "at": 0.0,
+      "s": 130,
+      "sub": "Adam Neumann steps down as chief executive",
+      "subAt": [
+       "s",
+       -0.5
+      ],
+      "out": 4.25
+     },
+     {
+      "k": "zwords",
+      "text": "\"The scrutiny directed toward me has become a significant distraction\"",
+      "by": "Adam Neumann, statement, 24 September 2019",
+      "at": 4.7,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 41
+   },
+   "start": 24.363,
+   "dur": 9.23,
+   "cues": {
+    "d": 0.25,
+    "s": 2.43,
+    "q": 5.1,
+    "L_p6_04": 0.0,
+    "E_p6_04": 4.48,
+    "L_p6_05": 4.98,
+    "E_p6_05": 8.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04",
+    "p6_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     24.363
+    ]
+   ]
+  },
+  {
+   "name": "p6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "nodes": [
+       {
+        "id": "a",
+        "label": "Artie Minson",
+        "x": 440,
+        "y": 620,
+        "at": [
+         "t",
+         -0.3
+        ],
+        "init": "AM",
+        "sub": "co-chief executive"
+       },
+       {
+        "id": "s",
+        "label": "Sebastian Gunningham",
+        "x": 960,
+        "y": 620,
+        "at": [
+         "t",
+         0.4
+        ],
+        "init": "SG",
+        "sub": "co-chief executive"
+       },
+       {
+        "id": "n",
+        "label": "Adam Neumann",
+        "x": 1480,
+        "y": 620,
+        "at": [
+         "n",
+         -0.3
+        ],
+        "init": "AN",
+        "sub": "now non-executive chairman"
+       }
+      ],
+      "edges": [],
+      "at": 0.0
+     }
+    ],
+    "seed": 42
+   },
+   "start": 33.593,
+   "dur": 6.36,
+   "cues": {
+    "t": 0.03,
+    "n": 3.19,
+    "L_p6_06": 0.0,
+    "E_p6_06": 5.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.323
+    ],
+    [
+     "ui",
+     34.023
+    ],
+    [
+     "ui",
+     36.483
+    ]
+   ]
+  },
+  {
+   "name": "p6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "six days later",
+      "text": "30 September 2019",
+      "at": 0.0,
+      "s": 130,
+      "out": 2.015
+     },
+     {
+      "k": "zwords",
+      "text": "\"We have decided to postpone our IPO to focus on our core business, the fundamentals of which remain strong.\"",
+      "by": "the company's statement, 30 September 2019",
+      "at": 2.465,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 39.953,
+   "dur": 9.995,
+   "cues": {
+    "s": 0.03,
+    "q": 3.165,
+    "f": 7.205,
+    "L_p6_07": 0.0,
+    "E_p6_07": 2.415,
+    "L_p6_08": 2.915,
+    "E_p6_08": 9.395
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07",
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     39.953
+    ]
+   ]
+  },
+  {
+   "name": "p6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "count",
+      "n": 47,
+      "at": 0.0,
+      "dur": 2.0,
+      "from": "14 August: the filing",
+      "to": "30 September: the retreat"
+     }
+    ],
+    "seed": 44
+   },
+   "start": 49.948,
+   "dur": 4.5,
+   "cues": {
+    "f": 0.31,
+    "d": 2.08,
+    "L_p6_09": 0.0,
+    "E_p6_09": 3.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "roll",
+     50.248,
+     52.248
+    ],
+    [
+     "land",
+     52.248
+    ]
+   ]
+  },
+  {
+   "name": "p6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "no offering,\n[[no new money]]",
+      "at": 0.0,
+      "s": 90,
+      "out": 3.58
+     },
+     {
+      "k": "zwords",
+      "text": "it needed [[a rescue]]",
+      "at": 4.03,
+      "s": 104
+     }
+    ],
+    "seed": 45
+   },
+   "start": 54.448,
+   "dur": 6.295,
+   "cues": {
+    "m": 0.58,
+    "r": 4.63,
+    "L_p6_10": 0.0,
+    "E_p6_10": 3.45,
+    "L_p6_11": 4.0,
+    "E_p6_11": 5.395
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10",
+    "p6_11"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 60.743,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 4.133,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_01.wav",
+   "text": "In January, SoftBank had said $47 billion."
+  },
+  {
+   "id": "p6_02",
+   "start": 13.583,
+   "dur": 5.09,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_02.wav",
+   "text": "By September, the valuation had reportedly dropped to less than $20 billion."
+  },
+  {
+   "id": "p6_03",
+   "start": 19.123,
+   "dur": 4.54,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_03.wav",
+   "text": "Then came reports that public investors would go as low as $10 billion."
+  },
+  {
+   "id": "p6_04",
+   "start": 24.363,
+   "dur": 4.48,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_04.wav",
+   "text": "On the 24th of September, Adam Neumann stepped down as chief executive."
+  },
+  {
+   "id": "p6_05",
+   "start": 29.343,
+   "dur": 3.75,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_05.wav",
+   "text": "\"The scrutiny directed toward me has become a significant distraction.\""
+  },
+  {
+   "id": "p6_06",
+   "start": 33.593,
+   "dur": 5.86,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_06.wav",
+   "text": "Two executives took over as co-chief executives. Neumann stayed on as non-executive chairman."
+  },
+  {
+   "id": "p6_07",
+   "start": 39.953,
+   "dur": 2.415,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_07.wav",
+   "text": "Six days later, they made the call."
+  },
+  {
+   "id": "p6_08",
+   "start": 42.868,
+   "dur": 6.48,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_08.wav",
+   "text": "\"We have decided to postpone our IPO to focus on our core business, the fundamentals of which remain strong.\""
+  },
+  {
+   "id": "p6_09",
+   "start": 49.948,
+   "dur": 3.7,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_09.wav",
+   "text": "From the filing to the retreat: forty-seven days."
+  },
+  {
+   "id": "p6_10",
+   "start": 54.448,
+   "dur": 3.45,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_10.wav",
+   "text": "And without the money from the offering, WeWork had a new problem."
+  },
+  {
+   "id": "p6_11",
+   "start": 58.448,
+   "dur": 1.395,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p6_11.wav",
+   "text": "It needed a rescue."
+  }
+ ],
+ "t0": 449.875
+}
