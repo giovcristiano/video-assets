@@ -1,5 +1,5 @@
 {
- "total": 37.826,
+ "total": 40.026,
  "scenes": [
   {
    "name": "r1",
@@ -8,7 +8,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.34,
+      "at": 1.44,
       "w": 1200,
       "s": 42,
       "items": [
@@ -58,29 +58,133 @@
       ]
      }
     ],
-    "seed": 54
+    "seed": 54,
+    "bg": [
+     {
+      "src": "rb_chao",
+      "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.14,
+      "out": [
+       "b",
+       -0.8
+      ]
+     },
+     {
+      "src": "rb_mur",
+      "cap": "the M\u00fcrz valley, Styria \u00b7 Karlo Pavlovic \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": [
+       "b",
+       -1.1
+      ],
+      "fade": 0.8,
+      "out": [
+       "c",
+       -0.6000000000000001
+      ]
+     },
+     {
+      "src": "rb_cans",
+      "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": [
+       "c",
+       -0.9
+      ],
+      "fade": 0.8,
+      "out": [
+       "d",
+       -0.39999999999999997
+      ]
+     },
+     {
+      "src": "rb_ibtown",
+      "cap": "Dalt Vila, Ibiza, at night \u00b7 Chixoy \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": [
+       "d",
+       -0.7
+      ],
+      "fade": 0.8,
+      "out": [
+       "e",
+       -0.6000000000000001
+      ]
+     },
+     {
+      "src": "rb_stratos1",
+      "cap": "the Red Bull Stratos capsule, on display at Hangar-7, Salzburg \u00b7 Ank Kumar \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": [
+       "e",
+       -0.9
+      ],
+      "fade": 0.8,
+      "out": [
+       "f",
+       -0.8
+      ]
+     },
+     {
+      "src": "rb_shelf",
+      "cap": "energy drinks on a shelf \u00b7 AlienFood \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": [
+       "f",
+       -1.1
+      ],
+      "fade": 0.8
+     }
+    ]
    },
    "start": 0.0,
-   "dur": 18.11,
+   "dur": 19.21,
    "cues": {
-    "a": 1.04,
-    "b": 3.62,
-    "c": 6.16,
-    "d": 8.44,
-    "e": 10.93,
-    "f": 15.24,
-    "L_r1": 0.6,
-    "E_r1": 2.56,
-    "L_r2": 2.91,
-    "E_r2": 5.31,
-    "L_r3": 5.66,
-    "E_r3": 7.96,
-    "L_r4": 8.31,
-    "E_r4": 10.27,
-    "L_r5": 10.67,
-    "E_r5": 14.32,
-    "L_r6": 14.72,
-    "E_r6": 17.66
+    "a": 2.14,
+    "b": 4.72,
+    "c": 7.26,
+    "d": 9.54,
+    "e": 12.03,
+    "f": 16.34,
+    "L_r1": 1.7,
+    "E_r1": 3.66,
+    "L_r2": 4.01,
+    "E_r2": 6.41,
+    "L_r3": 6.76,
+    "E_r3": 9.06,
+    "L_r4": 9.41,
+    "E_r4": 11.37,
+    "L_r5": 11.77,
+    "E_r5": 15.42,
+    "L_r6": 15.82,
+    "E_r6": 18.76
    },
    "enter": "fade",
    "lines": [
@@ -94,27 +198,27 @@
    "snd": [
     [
      "tick",
-     0.54
+     1.64
     ],
     [
      "tick",
-     2.82
+     3.92
     ],
     [
      "tick",
-     5.56
+     6.66
     ],
     [
      "tick",
-     8.04
+     9.14
     ],
     [
      "tick",
-     10.33
+     11.43
     ],
     [
      "tick",
-     14.44
+     15.54
     ]
    ]
   },
@@ -126,28 +230,40 @@
      {
       "k": "zwords",
       "text": "the drink was half of the product.",
-      "at": 0.32,
+      "at": 1.42,
       "s": 80,
       "dy": -90
      },
      {
       "k": "zwords",
       "text": "[[the other half was the story]]",
-      "at": 2.74,
+      "at": 3.84,
       "s": 96,
       "dy": 70
      }
     ],
     "seed": 55,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "rb_hq",
+     "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.12
+    }
    },
-   "start": 18.11,
-   "dur": 6.38,
+   "start": 19.21,
+   "dur": 7.48,
    "cues": {
-    "h": 1.72,
-    "s": 4.34,
-    "L_r7": 0.5,
-    "E_r7": 4.98
+    "h": 2.82,
+    "s": 5.44,
+    "L_r7": 1.6,
+    "E_r7": 6.08
    },
    "enter": "cut",
    "lines": [
@@ -175,7 +291,7 @@
     "seed": 56,
     "flat": true
    },
-   "start": 24.49,
+   "start": 26.69,
    "dur": 11.086,
    "cues": {
     "tm": 1.29,
@@ -196,7 +312,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 35.576,
+   "start": 37.776,
    "dur": 1.95,
    "cues": {},
    "enter": "fade",
@@ -207,67 +323,67 @@
  "lines": [
   {
    "id": "r1",
-   "start": 0.6,
+   "start": 1.7,
    "dur": 1.96,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r1.wav",
    "text": "A Thai tonic for labourers."
   },
   {
    "id": "r2",
-   "start": 2.91,
+   "start": 4.01,
    "dur": 2.4,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r2.wav",
    "text": "An Austrian salesman with jet lag."
   },
   {
    "id": "r3",
-   "start": 5.66,
+   "start": 6.76,
    "dur": 2.3,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r3.wav",
    "text": "A small can at a high price."
   },
   {
    "id": "r4",
-   "start": 8.31,
+   "start": 9.41,
    "dur": 1.96,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r4.wav",
    "text": "A rumour the company let run."
   },
   {
    "id": "r5",
-   "start": 10.67,
+   "start": 11.77,
    "dur": 3.65,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r5.wav",
    "text": "Two racing teams, and a man falling from the edge of space."
   },
   {
    "id": "r6",
-   "start": 14.72,
+   "start": 15.82,
    "dur": 2.94,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r6.wav",
    "text": "And nearly 14 billion cans a year."
   },
   {
    "id": "r7",
-   "start": 18.61,
+   "start": 20.81,
    "dur": 4.48,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/r7.wav",
    "text": "The drink was only ever half of the product. The other half was the story."
   },
   {
    "id": "out01",
-   "start": 25.09,
+   "start": 27.29,
    "dur": 1.79,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/out01.wav",
    "text": "This has been Tycoon Media."
   },
   {
    "id": "out02",
-   "start": 27.48,
+   "start": 29.68,
    "dur": 5.596,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/out02.wav",
    "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
   }
  ],
- "t0": 659.151
+ "t0": 693.241
 }

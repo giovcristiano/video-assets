@@ -1,5 +1,5 @@
 {
- "total": 79.598,
+ "total": 81.268,
  "scenes": [
   {
    "name": "part5",
@@ -51,15 +51,32 @@
      }
     ],
     "seed": 27,
-    "bg": {
-     "src": "rb_flugtag",
-     "cap": "Red Bull Flugtag, Moscow, 2011 \u00b7 A.Savin \u00b7 CC BY-SA 3.0",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_flugtag",
+      "cap": "Red Bull Flugtag, Moscow, 2011 \u00b7 A.Savin \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 3.47,
+      "out": 5.27
+     },
+     {
+      "src": "rb_airrace",
+      "cap": "Red Bull Air Race, Chiba, 2015 \u00b7 Morio \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.97,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 9.0,
    "dur": 7.43,
@@ -95,7 +112,7 @@
     "els": [
      {
       "k": "graph",
-      "at": 0.0,
+      "at": 0.67,
       "nodes": [
        {
         "id": "f",
@@ -154,13 +171,13 @@
         "tone": "blue"
        }
       ],
-      "out": 8.82
+      "out": 9.92
      },
      {
       "k": "znum",
       "to": 1,
       "pre": "$",
-      "at": 9.27,
+      "at": 10.37,
       "dur": 0.5,
       "s": 360,
       "cap": "the reported price",
@@ -176,28 +193,43 @@
      }
     ],
     "seed": 28,
-    "bg": {
-     "src": "rb_jaguar",
-     "cap": "a Jaguar R5 Formula One car \u00b7 Brian Snelson \u00b7 CC BY 2.0",
-     "b": 0.2,
-     "zoom": [
-      1.03,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_jaguar",
+      "cap": "a Jaguar R5 Formula One car \u00b7 Brian Snelson \u00b7 CC BY 2.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.71
+     },
+     {
+      "src": "rb_rb1",
+      "cap": "the Red Bull RB1, 2005 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.41,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 16.43,
-   "dur": 11.71,
+   "dur": 12.81,
    "cues": {
-    "n": 0.17,
-    "j": 3.72,
-    "f": 5.59,
-    "p": 7.62,
-    "d": 10.17,
-    "L_p5_03": 0.0,
-    "E_p5_03": 6.22,
-    "L_p5_04": 6.72,
-    "E_p5_04": 11.21
+    "n": 1.27,
+    "j": 4.82,
+    "f": 6.69,
+    "p": 8.72,
+    "d": 11.27,
+    "L_p5_03": 1.1,
+    "E_p5_03": 7.32,
+    "L_p5_04": 7.82,
+    "E_p5_04": 12.31
    },
    "enter": "cut",
    "lines": [
@@ -207,32 +239,32 @@
    "snd": [
     [
      "ui",
-     21.42
+     22.52
     ],
     [
      "ui",
-     19.75
+     20.85
     ],
     [
      "ui",
-     16.3
+     17.4
     ],
     [
      "tick",
-     19.95
+     21.05
     ],
     [
      "tick",
-     22.22
+     23.32
     ],
     [
      "roll",
-     25.7,
-     26.2
+     26.8,
+     27.3
     ],
     [
      "land",
-     26.2
+     27.3
     ]
    ]
   },
@@ -243,7 +275,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.93,
+      "at": 1.5,
       "w": 1250,
       "s": 46,
       "title": "bought",
@@ -288,32 +320,57 @@
      }
     ],
     "seed": 29,
-    "bg": {
-     "src": "rb_leipzig",
-     "cap": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0",
-     "b": 0.16,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "s",
-      -0.8
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_minardi",
+      "cap": "a Minardi PS05, 2005 \u00b7 Lukas Raich \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 4.47
+     },
+     {
+      "src": "rb_salzburg",
+      "cap": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.17,
+      "fade": 0.8,
+      "out": 8.63
+     },
+     {
+      "src": "rb_leipzig",
+      "cap": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 8.33,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 28.14,
-   "dur": 11.93,
+   "start": 29.24,
+   "dur": 12.5,
    "cues": {
-    "m": 2.13,
-    "s": 4.49,
-    "g": 6.76,
-    "l": 8.47,
-    "b": 9.57,
-    "L_p5_05": 0.0,
-    "E_p5_05": 2.78,
-    "L_p5_06": 3.28,
-    "E_p5_06": 11.53
+    "m": 2.7,
+    "s": 5.06,
+    "g": 7.33,
+    "l": 9.04,
+    "b": 10.14,
+    "L_p5_05": 0.57,
+    "E_p5_05": 3.35,
+    "L_p5_06": 3.85,
+    "E_p5_06": 12.1
    },
    "enter": "cut",
    "lines": [
@@ -323,23 +380,23 @@
    "snd": [
     [
      "tick",
-     29.07
+     30.74
     ],
     [
      "tick",
-     29.77
+     31.44
     ],
     [
      "tick",
-     32.03
+     33.7
     ],
     [
      "tick",
-     34.3
+     35.97
     ],
     [
      "tick",
-     36.91
+     38.58
     ]
    ]
   },
@@ -394,21 +451,46 @@
      }
     ],
     "seed": 30,
-    "bg": {
-     "src": "rb_airrace",
-     "cap": "Red Bull Air Race, Chiba, 2015 \u00b7 Morio \u00b7 CC BY-SA 4.0",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "out": [
-      "c",
-      -1.4
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_xf",
+      "cap": "Red Bull X-Fighters \u00b7 Crusier \u00b7 CC BY 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.3,
+      "out": 3.94
+     },
+     {
+      "src": "rb_tororosso",
+      "cap": "a Toro Rosso, United States Grand Prix, 2006 \u00b7 Ryosuke Yagi \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 3.64,
+      "fade": 0.8,
+      "out": 7.59
+     },
+     {
+      "src": "rb_at",
+      "cap": "an AlphaTauri, Austrian Grand Prix, 2023 \u00b7 Lukas Raich \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 7.29,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 40.07,
+   "start": 41.74,
    "dur": 10.93,
    "cues": {
     "a": 2.5,
@@ -427,20 +509,20 @@
    "snd": [
     [
      "whoosh1",
-     42.07
+     43.74
     ],
     [
      "whoosh1",
-     43.75
+     45.42
     ],
     [
      "roll",
-     47.53,
-     48.53
+     49.2,
+     50.2
     ],
     [
      "land",
-     48.53
+     50.2
     ]
    ]
   },
@@ -459,17 +541,34 @@
      }
     ],
     "seed": 31,
-    "bg": {
-     "src": "rb_rb9",
-     "cap": "a Red Bull RB9, 2013 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
-     "b": 0.16,
-     "zoom": [
-      1.04,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_rb9",
+      "cap": "a Red Bull RB9, 2013 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.5,
+      "out": 5.37
+     },
+     {
+      "src": "rb_mk",
+      "cap": "Red Bull Racing's factory, Milton Keynes \u00b7 Morio \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.07,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 51.0,
+   "start": 52.67,
    "dur": 10.14,
    "cues": {
     "a": 0.58,
@@ -511,17 +610,34 @@
      }
     ],
     "seed": 32,
-    "bg": {
-     "src": "rb_vettelcar",
-     "cap": "Sebastian Vettel's Red Bull, Singapore Grand Prix, 2013 \u00b7 Benjamin Goetzinger \u00b7 CC BY-SA 4.0",
-     "b": 0.15,
-     "zoom": [
-      1.03,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_vettelcar",
+      "cap": "Sebastian Vettel's Red Bull, Singapore Grand Prix, 2013 \u00b7 Benjamin Goetzinger \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.49,
+      "out": 4.29
+     },
+     {
+      "src": "rb_rb7",
+      "cap": "the Red Bull RB7, 2011 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 3.99,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 61.14,
+   "start": 62.81,
    "dur": 5.895,
    "cues": {
     "t": 1.36,
@@ -536,12 +652,12 @@
    "snd": [
     [
      "roll",
-     63.93,
-     64.63
+     65.6,
+     66.3
     ],
     [
      "land",
-     64.63
+     66.3
     ]
    ]
   },
@@ -589,7 +705,7 @@
     "seed": 33,
     "flat": true
    },
-   "start": 67.035,
+   "start": 68.705,
    "dur": 10.613,
    "cues": {
     "v": 0.61,
@@ -608,11 +724,11 @@
    "snd": [
     [
      "pop",
-     67.245
+     68.915
     ],
     [
      "pop",
-     70.285
+     71.955
     ]
    ]
   },
@@ -620,7 +736,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 77.648,
+   "start": 79.318,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -645,81 +761,81 @@
   },
   {
    "id": "p5_03",
-   "start": 16.43,
+   "start": 17.53,
    "dur": 6.22,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_03.wav",
    "text": "In November 2004, Mateschitz confirmed that he had bought the Jaguar Formula One team from Ford."
   },
   {
    "id": "p5_04",
-   "start": 23.15,
+   "start": 24.25,
    "dur": 4.49,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_04.wav",
    "text": "The price was never published. It has been reported as a nominal $1."
   },
   {
    "id": "p5_05",
-   "start": 28.14,
+   "start": 29.81,
    "dur": 2.78,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_05.wav",
    "text": "A year later he bought a second team, Minardi."
   },
   {
    "id": "p5_06",
-   "start": 31.42,
+   "start": 33.09,
    "dur": 8.25,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_06.wav",
    "text": "He bought a football club in Salzburg. Then a small club in Germany, which became RB Leipzig and reached the Bundesliga in 2016."
   },
   {
    "id": "p5_07",
-   "start": 40.07,
+   "start": 41.74,
    "dur": 5.69,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_07.wav",
    "text": "By 2011, the company was backing more than 500 athletes in 97 sports."
   },
   {
    "id": "p5_08",
-   "start": 46.26,
+   "start": 47.93,
    "dur": 4.34,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_08.wav",
    "text": "The two racing teams alone cost about $200 million a year."
   },
   {
    "id": "p5_09",
-   "start": 51.0,
+   "start": 52.67,
    "dur": 2.96,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_09.wav",
    "text": "Mateschitz admitted that they did not pay for themselves."
   },
   {
    "id": "p5_10",
-   "start": 54.46,
+   "start": 56.13,
    "dur": 6.08,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_10.wav",
    "text": "\"In literal financial terms, our sports teams are not yet profitable, but in value terms, they are.\""
   },
   {
    "id": "p5_11",
-   "start": 61.14,
+   "start": 62.81,
    "dur": 5.495,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_11.wav",
    "text": "The value showed up on the track. Red Bull Racing has won 6 constructors' championships."
   },
   {
    "id": "p5_12",
-   "start": 67.035,
+   "start": 68.705,
    "dur": 5.74,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_12.wav",
    "text": "Sebastian Vettel won 4 world titles in its cars. Max Verstappen won 4 in a row."
   },
   {
    "id": "p5_13",
-   "start": 73.275,
+   "start": 74.945,
    "dur": 3.473,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_13.wav",
    "text": "Every one of them was won in a car painted like a can."
   }
  ],
- "t0": 299.353
+ "t0": 319.513
 }

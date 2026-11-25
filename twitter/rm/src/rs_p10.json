@@ -1,5 +1,5 @@
 {
- "total": 39.712,
+ "total": 41.912,
  "scenes": [
   {
    "name": "r1",
@@ -8,7 +8,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.1,
+      "at": 1.2,
       "w": 1200,
       "s": 42,
       "items": [
@@ -58,29 +58,133 @@
       ]
      }
     ],
-    "seed": 48
+    "seed": 48,
+    "bg": [
+     {
+      "src": "tw_phone",
+      "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+      "b": 0.13,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.9,
+      "out": [
+       "b",
+       -0.5
+      ]
+     },
+     {
+      "src": "tw_laptop",
+      "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": [
+       "b",
+       -0.8
+      ],
+      "fade": 0.8,
+      "out": [
+       "c",
+       -0.8999999999999999
+      ]
+     },
+     {
+      "src": "tw_court",
+      "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": [
+       "c",
+       -1.2
+      ],
+      "fade": 0.8,
+      "out": [
+       "d",
+       -0.8999999999999999
+      ]
+     },
+     {
+      "src": "tw_cubicle",
+      "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+      "b": 0.2,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": [
+       "d",
+       -1.2
+      ],
+      "fade": 0.8,
+      "out": [
+       "e",
+       -0.7
+      ]
+     },
+     {
+      "src": "tw_hq_bare",
+      "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": [
+       "e",
+       -1.0
+      ],
+      "fade": 0.8,
+      "out": [
+       "f",
+       -1.3
+      ]
+     },
+     {
+      "src": "tw_fh",
+      "cap": "a Falcon Heavy on the pad \u00b7 Daniel Oberhaus \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": [
+       "f",
+       -1.6
+      ],
+      "fade": 0.8
+     }
+    ]
    },
    "start": 0.0,
-   "dur": 19.43,
+   "dur": 20.53,
    "cues": {
-    "a": 0.7,
-    "b": 2.97,
-    "c": 6.59,
-    "d": 9.65,
-    "e": 12.92,
-    "f": 15.82,
-    "L_r1": 0.6,
-    "E_r1": 2.45,
-    "L_r2": 2.8,
-    "E_r2": 5.58,
-    "L_r3": 5.93,
-    "E_r3": 8.59,
-    "L_r4": 8.94,
-    "E_r4": 11.99,
-    "L_r5": 12.34,
-    "E_r5": 14.36,
-    "L_r6": 14.76,
-    "E_r6": 18.98
+    "a": 1.8,
+    "b": 4.07,
+    "c": 7.69,
+    "d": 10.75,
+    "e": 14.02,
+    "f": 16.92,
+    "L_r1": 1.7,
+    "E_r1": 3.55,
+    "L_r2": 3.9,
+    "E_r2": 6.68,
+    "L_r3": 7.03,
+    "E_r3": 9.69,
+    "L_r4": 10.04,
+    "E_r4": 13.09,
+    "L_r5": 13.44,
+    "E_r5": 15.46,
+    "L_r6": 15.86,
+    "E_r6": 20.08
    },
    "enter": "fade",
    "lines": [
@@ -94,27 +198,27 @@
    "snd": [
     [
      "tick",
-     0.3
+     1.4
     ],
     [
      "tick",
-     2.47
+     3.57
     ],
     [
      "tick",
-     5.69
+     6.79
     ],
     [
      "tick",
-     8.75
+     9.85
     ],
     [
      "tick",
-     12.22
+     13.32
     ],
     [
      "tick",
-     14.52
+     15.62
     ]
    ]
   },
@@ -126,28 +230,40 @@
      {
       "k": "zwords",
       "text": "he paid $44 billion for a bird.",
-      "at": 0.0,
+      "at": 1.02,
       "s": 84,
       "dy": -90
      },
      {
       "k": "zwords",
       "text": "[[then he let it go]]",
-      "at": 4.0,
+      "at": 5.1,
       "s": 104,
       "dy": 70
      }
     ],
     "seed": 49,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_sign",
+     "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.72
+    }
    },
-   "start": 19.43,
-   "dur": 7.0,
+   "start": 20.53,
+   "dur": 8.1,
    "cues": {
-    "p": 0.92,
-    "l": 4.9,
-    "L_r7": 0.5,
-    "E_r7": 5.6
+    "p": 2.02,
+    "l": 6.0,
+    "L_r7": 1.6,
+    "E_r7": 6.7
    },
    "enter": "cut",
    "lines": [
@@ -175,7 +291,7 @@
     "seed": 50,
     "flat": true
    },
-   "start": 26.43,
+   "start": 28.63,
    "dur": 11.032,
    "cues": {
     "tm": 1.24,
@@ -196,7 +312,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 37.462,
+   "start": 39.662,
    "dur": 1.95,
    "cues": {},
    "enter": "fade",
@@ -207,67 +323,67 @@
  "lines": [
   {
    "id": "r1",
-   "start": 0.6,
+   "start": 1.7,
    "dur": 1.85,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r1.wav",
    "text": "A stake built quietly."
   },
   {
    "id": "r2",
-   "start": 2.8,
+   "start": 3.9,
    "dur": 2.78,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r2.wav",
    "text": "An offer he called his best and final."
   },
   {
    "id": "r3",
-   "start": 5.93,
+   "start": 7.03,
    "dur": 2.66,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r3.wav",
    "text": "A summer in court, trying to take it back."
   },
   {
    "id": "r4",
-   "start": 8.94,
+   "start": 10.04,
    "dur": 3.05,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r4.wav",
    "text": "About half the staff, cut in a single week."
   },
   {
    "id": "r5",
-   "start": 12.34,
+   "start": 13.44,
    "dur": 2.02,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r5.wav",
    "text": "A famous name, deleted."
   },
   {
    "id": "r6",
-   "start": 14.76,
+   "start": 15.86,
    "dur": 4.22,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r6.wav",
    "text": "And a company sold twice more, each time to another of his own."
   },
   {
    "id": "r7",
-   "start": 19.93,
+   "start": 22.13,
    "dur": 5.1,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/r7.wav",
    "text": "He paid $44 billion for a bird. Then he let it go."
   },
   {
    "id": "out01",
-   "start": 27.03,
+   "start": 29.23,
    "dur": 1.77,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/out01.wav",
    "text": "This has been Tycoon Media."
   },
   {
    "id": "out02",
-   "start": 29.4,
+   "start": 31.6,
    "dur": 5.562,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/out02.wav",
    "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
   }
  ],
- "t0": 581.786
+ "t0": 612.126
 }

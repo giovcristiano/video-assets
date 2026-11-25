@@ -1,5 +1,5 @@
 {
- "total": 46.105,
+ "total": 48.305,
  "scenes": [
   {
    "name": "part5",
@@ -40,13 +40,16 @@
     ],
     "seed": 24,
     "bg": {
-     "src": "tw_hq",
-     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
-     "b": 0.24,
+     "src": "tw_sign",
+     "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
      "zoom": [
       1.03,
       1.1
-     ]
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.82
     }
    },
    "start": 9.0,
@@ -79,7 +82,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.0,
+      "at": 0.66,
       "w": 1250,
       "s": 46,
       "title": "fired that day",
@@ -116,18 +119,28 @@
       "foot": "Axios, 28 October 2022"
      }
     ],
-    "seed": 25
+    "seed": 25,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
    "start": 17.011,
-   "dur": 7.66,
+   "dur": 8.76,
    "cues": {
-    "c": 0.16,
-    "f": 1.68,
-    "g": 3.02,
-    "l": 4.77,
-    "x": 6.07,
-    "L_p5_03": 0.0,
-    "E_p5_03": 7.16
+    "c": 1.26,
+    "f": 2.78,
+    "g": 4.12,
+    "l": 5.87,
+    "x": 7.17,
+    "L_p5_03": 1.1,
+    "E_p5_03": 8.26
    },
    "enter": "cut",
    "lines": [
@@ -136,19 +149,19 @@
    "snd": [
     [
      "tick",
-     16.871
+     17.971
     ],
     [
      "tick",
-     18.191
+     19.291
     ],
     [
      "tick",
-     19.731
+     20.831
     ],
     [
      "tick",
-     21.181
+     22.281
     ]
    ]
   },
@@ -159,7 +172,7 @@
     "els": [
      {
       "k": "post",
-      "at": 0.0,
+      "at": 0.75,
       "who": "Elon Musk",
       "role": "post",
       "date": "27 Oct 2022",
@@ -175,31 +188,41 @@
        }
       ],
       "src": "words as quoted in the sources: not a capture of the post",
-      "out": 5.83
+      "out": 6.93
      },
      {
       "k": "zwords",
       "text": "[[\u201cChief Twit\u201d]]",
-      "at": 6.43,
+      "at": 7.53,
       "s": 130,
       "top": "his new profile"
      }
     ],
     "seed": 26,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_sfsky",
+     "cap": "San Francisco from Twin Peaks \u00b7 King of Hearts \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 24.671,
-   "dur": 8.95,
+   "start": 25.771,
+   "dur": 10.05,
    "cues": {
-    "f": 0.25,
-    "b": 3.57,
-    "t": 7.43,
-    "L_p5_04": 0.0,
-    "E_p5_04": 2.89,
-    "L_p5_05": 3.39,
-    "E_p5_05": 5.03,
-    "L_p5_06": 5.53,
-    "E_p5_06": 8.45
+    "f": 1.35,
+    "b": 4.67,
+    "t": 8.53,
+    "L_p5_04": 1.1,
+    "E_p5_04": 3.99,
+    "L_p5_05": 4.49,
+    "E_p5_05": 6.13,
+    "L_p5_06": 6.63,
+    "E_p5_06": 9.55
    },
    "enter": "cut",
    "lines": [
@@ -210,11 +233,11 @@
    "snd": [
     [
      "msg",
-     24.671
+     26.521
     ],
     [
      "type",
-     27.941,
+     30.141,
      0.51,
      14
     ]
@@ -256,27 +279,40 @@
      }
     ],
     "seed": 27,
-    "bg": {
-     "src": "tw_gm",
-     "cap": "General Motors headquarters, Detroit \u00b7 Crisco 1492 \u00b7 public domain",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "g",
-      -0.8
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_gm",
+      "cap": "General Motors headquarters, Detroit \u00b7 Crisco 1492 \u00b7 public domain",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.96,
+      "out": 5.57
+     },
+     {
+      "src": "tw_tsq2",
+      "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.27,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 33.621,
+   "start": 35.821,
    "dur": 10.534,
    "cues": {
     "a": 0.53,
     "h": 4.46,
     "g": 6.88,
-    "L_p5_07": 0.0,
+    "L_p5_07": -0.0,
     "E_p5_07": 5.39,
     "L_p5_08": 5.89,
     "E_p5_08": 9.634
@@ -289,11 +325,11 @@
    "snd": [
     [
      "ui",
-     40.001
+     42.201
     ],
     [
      "tick",
-     40.701
+     42.901
     ]
    ]
   },
@@ -301,7 +337,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 44.155,
+   "start": 46.355,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -326,46 +362,46 @@
   },
   {
    "id": "p5_03",
-   "start": 17.011,
+   "start": 18.111,
    "dur": 7.16,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_03.wav",
    "text": "The chief executive, the chief financial officer, the general counsel and the head of legal and policy were fired that day."
   },
   {
    "id": "p5_04",
-   "start": 24.671,
+   "start": 26.871,
    "dur": 2.89,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_04.wav",
    "text": "His first post as owner was four words long."
   },
   {
    "id": "p5_05",
-   "start": 28.061,
+   "start": 30.261,
    "dur": 1.64,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_05.wav",
    "text": "\"The bird is freed.\""
   },
   {
    "id": "p5_06",
-   "start": 30.201,
+   "start": 32.401,
    "dur": 2.92,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_06.wav",
    "text": "He changed his profile to read \"Chief Twit\"."
   },
   {
    "id": "p5_07",
-   "start": 33.621,
+   "start": 35.821,
    "dur": 5.39,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_07.wav",
    "text": "And he told advertisers that Twitter could not become what he called a \"free-for-all hellscape\"."
   },
   {
    "id": "p5_08",
-   "start": 39.511,
+   "start": 41.711,
    "dur": 3.744,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_08.wav",
    "text": "The next day, General Motors paused its advertising on Twitter."
   }
  ],
- "t0": 265.1
+ "t0": 280.25
 }

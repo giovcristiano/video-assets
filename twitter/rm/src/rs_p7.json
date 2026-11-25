@@ -1,5 +1,5 @@
 {
- "total": 65.076,
+ "total": 67.276,
  "scenes": [
   {
    "name": "part7",
@@ -28,14 +28,14 @@
      {
       "k": "zdate",
       "text": "July 2023",
-      "at": 0.0,
+      "at": 0.86,
       "s": 170,
       "sub": "the bird goes too",
       "subAt": [
        "b",
        -0.4
       ],
-      "out": 4.378
+      "out": 5.478
      },
      {
       "k": "pipe",
@@ -80,18 +80,28 @@
      }
     ],
     "seed": 35,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
    "start": 9.0,
-   "dur": 7.148,
+   "dur": 8.248,
    "cues": {
-    "j": 0.16,
-    "b": 2.1,
-    "x": 5.978,
-    "L_p7_01": 0.0,
-    "E_p7_01": 3.138,
-    "L_p7_02": 3.588,
-    "E_p7_02": 6.648
+    "j": 1.26,
+    "b": 3.2,
+    "x": 7.078,
+    "L_p7_01": 1.1,
+    "E_p7_01": 4.238,
+    "L_p7_02": 4.688,
+    "E_p7_02": 7.748
    },
    "enter": "cut",
    "lines": [
@@ -101,19 +111,19 @@
    "snd": [
     [
      "ui",
-     9.0
+     9.86
     ],
     [
      "ui",
-     13.678
+     14.778
     ],
     [
      "ui",
-     14.678
+     15.778
     ],
     [
      "whoosh1",
-     14.278
+     15.378
     ]
    ]
   },
@@ -126,7 +136,7 @@
       "k": "zwords",
       "text": "an \"[[everything app]]\"",
       "by": "Musk's phrase for the idea",
-      "at": 0.25,
+      "at": 1.99,
       "s": 96,
       "wt": 400,
       "out": 4.54
@@ -151,15 +161,27 @@
       "qs": 48
      }
     ],
-    "seed": 36
+    "seed": 36,
+    "bg": {
+     "src": "tw_cafe",
+     "cap": "the caf\u00e9 inside Twitter's headquarters \u00b7 Runner1928 \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.69
+    }
    },
-   "start": 16.148,
+   "start": 17.248,
    "dur": 12.425,
    "cues": {
     "e": 2.79,
     "l": 5.89,
     "f": 8.74,
-    "L_p7_03": -0.0,
+    "L_p7_03": 0.0,
     "E_p7_03": 4.0,
     "L_p7_04": 4.5,
     "E_p7_04": 11.825
@@ -172,7 +194,7 @@
    "snd": [
     [
      "ui",
-     21.138
+     22.238
     ]
    ]
   },
@@ -184,13 +206,13 @@
      {
       "k": "zwords",
       "text": "the advertisers were\n[[less sure]]",
-      "at": 0.0,
+      "at": 0.86,
       "s": 92,
-      "out": 2.24
+      "out": 3.34
      },
      {
       "k": "zlist",
-      "at": 2.69,
+      "at": 3.79,
       "w": 1100,
       "s": 54,
       "title": "November 2023: campaigns suspended",
@@ -222,36 +244,55 @@
      }
     ],
     "seed": 37,
-    "bg": {
-     "src": "tw_disney",
-     "cap": "Walt Disney Studios, Burbank \u00b7 Coolcaesar \u00b7 CC BY-SA 4.0",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "d",
-      -0.7
-     ],
-     "out": [
-      "p",
-      -0.5
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_disney",
+      "cap": "Walt Disney Studios, Burbank \u00b7 Coolcaesar \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 4.63
+     },
+     {
+      "src": "tw_apple",
+      "cap": "Apple Park, Cupertino \u00b7 Daniel L. Lu \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.33,
+      "fade": 0.8,
+      "out": 8.96
+     },
+     {
+      "src": "tw_appst",
+      "cap": "the Apple store on Fifth Avenue \u00b7 Jorge L\u00e1scar \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 8.66,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 28.573,
-   "dur": 11.895,
+   "start": 29.673,
+   "dur": 12.995,
    "cues": {
-    "a": 0.26,
-    "n": 3.09,
-    "d": 5.69,
-    "p": 6.36,
-    "s": 6.84,
-    "L_p7_05": -0.0,
-    "E_p7_05": 2.42,
-    "L_p7_06": 2.92,
-    "E_p7_06": 11.395
+    "a": 1.36,
+    "n": 4.19,
+    "d": 6.79,
+    "p": 7.46,
+    "s": 7.94,
+    "L_p7_05": 1.1,
+    "E_p7_05": 3.52,
+    "L_p7_06": 4.02,
+    "E_p7_06": 12.495
    },
    "enter": "cut",
    "lines": [
@@ -261,15 +302,15 @@
    "snd": [
     [
      "tick",
-     34.063
+     36.263
     ],
     [
      "tick",
-     34.733
+     36.933
     ],
     [
      "tick",
-     35.913
+     38.113
     ]
    ]
   },
@@ -306,17 +347,46 @@
      }
     ],
     "seed": 38,
-    "bg": {
-     "src": "tw_nyc",
-     "cap": "Manhattan \u00b7 Dmitry Avdeev \u00b7 CC BY-SA 3.0",
-     "b": 0.2,
-     "zoom": [
-      1.06,
-      1.14
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_nyc",
+      "cap": "Manhattan \u00b7 Dmitry Avdeev \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.05,
+      "out": 5.13
+     },
+     {
+      "src": "tw_lincoln",
+      "cap": "Jazz at Lincoln Center, New York \u00b7 NevinThompson \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.83,
+      "fade": 0.8,
+      "out": 9.96
+     },
+     {
+      "src": "tw_colcirc",
+      "cap": "Columbus Circle, New York \u00b7 Alex Proimos \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 9.66,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 40.468,
+   "start": 42.668,
    "dur": 14.495,
    "cues": {
     "s": 0.25,
@@ -348,15 +418,27 @@
       "k": "zwords",
       "text": "\"one of the [[most foolish]]\" things he had done on the platform",
       "by": "how he described one of his own posts, in the same interview: he apologised for it (CNBC)",
-      "at": 0.25,
+      "at": 1.72,
       "s": 60,
       "wt": 400
      }
     ],
     "seed": 39,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_nytb",
+     "cap": "the New York Times building \u00b7 Ermell \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.42
+    }
    },
-   "start": 54.963,
+   "start": 57.163,
    "dur": 8.163,
    "cues": {
     "f": 3.52,
@@ -374,7 +456,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 63.126,
+   "start": 65.326,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -385,74 +467,74 @@
  "lines": [
   {
    "id": "p7_01",
-   "start": 9.0,
+   "start": 10.1,
    "dur": 3.138,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_01.wav",
    "text": "In July 2023, the bird went too."
   },
   {
    "id": "p7_02",
-   "start": 12.588,
+   "start": 13.688,
    "dur": 3.06,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_02.wav",
    "text": "Musk announced that Twitter would now be called X."
   },
   {
    "id": "p7_03",
-   "start": 16.148,
+   "start": 17.248,
    "dur": 4.0,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_03.wav",
    "text": "The idea, in his own phrase, was an \"everything app\"."
   },
   {
    "id": "p7_04",
-   "start": 20.648,
+   "start": 21.748,
    "dur": 7.325,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_04.wav",
    "text": "His new chief executive, Linda Yaccarino, described X as \"the future state of unlimited interactivity\"."
   },
   {
    "id": "p7_05",
-   "start": 28.573,
+   "start": 30.773,
    "dur": 2.42,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_05.wav",
    "text": "The advertisers were less sure."
   },
   {
    "id": "p7_06",
-   "start": 31.493,
+   "start": 33.693,
    "dur": 8.475,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_06.wav",
    "text": "In November 2023, companies including Disney and Apple suspended their campaigns, over posts Musk himself had promoted."
   },
   {
    "id": "p7_07",
-   "start": 40.468,
+   "start": 42.668,
    "dur": 4.72,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_07.wav",
    "text": "On stage in New York, he was asked about it. He said they were trying to blackmail him."
   },
   {
    "id": "p7_08",
-   "start": 45.688,
+   "start": 47.888,
    "dur": 5.15,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_08.wav",
    "text": "Then he told them where to go, in two words. The second was \"yourself\"."
   },
   {
    "id": "p7_09",
-   "start": 51.388,
+   "start": 53.588,
    "dur": 2.875,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_09.wav",
    "text": "And he added. \"Don't advertise.\""
   },
   {
    "id": "p7_10",
-   "start": 54.963,
+   "start": 57.163,
    "dur": 7.263,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_10.wav",
    "text": "In the same interview, he called one of his own posts among the most foolish things he had done on the platform, and apologised for it."
   }
  ],
- "t0": 389.199
+ "t0": 411.049
 }

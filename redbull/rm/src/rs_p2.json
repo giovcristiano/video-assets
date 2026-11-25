@@ -1,5 +1,5 @@
 {
- "total": 67.765,
+ "total": 73.165,
  "scenes": [
   {
    "name": "part2",
@@ -28,16 +28,16 @@
      {
       "k": "zwords",
       "text": "[[Dietrich Mateschitz]]",
-      "at": 0.5,
+      "at": 1.5,
       "s": 120,
-      "out": 2.303
+      "out": 3.303
      },
      {
       "k": "obj",
       "type": "Person",
       "title": "Dietrich Mateschitz",
       "icon": "doc",
-      "at": 2.753,
+      "at": 3.753,
       "rows": [
        {
         "k": "Born",
@@ -58,18 +58,30 @@
       ]
      }
     ],
-    "seed": 10
+    "seed": 10,
+    "bg": {
+     "src": "rb_mur",
+     "cap": "the M\u00fcrz valley, Styria \u00b7 Karlo Pavlovic \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
    "start": 9.0,
-   "dur": 8.153,
+   "dur": 9.153,
    "cues": {
-    "n": 0.9,
-    "b": 3.453,
-    "s": 6.913,
-    "L_p2_01": 0.0,
-    "E_p2_01": 2.323,
-    "L_p2_02": 2.773,
-    "E_p2_02": 7.703
+    "n": 1.9,
+    "b": 4.453,
+    "s": 7.913,
+    "L_p2_01": 1.0,
+    "E_p2_01": 3.323,
+    "L_p2_02": 3.773,
+    "E_p2_02": 8.703
    },
    "enter": "cut",
    "lines": [
@@ -79,15 +91,15 @@
    "snd": [
     [
      "ui",
-     11.753
+     12.753
     ],
     [
      "tick",
-     12.153
+     13.153
     ],
     [
      "tick",
-     14.713
+     15.713
     ]
    ]
   },
@@ -99,7 +111,7 @@
      {
       "k": "bars",
       "title": "the first twenty years",
-      "at": 0.0,
+      "at": 0.59,
       "lw": 560,
       "items": [
        {
@@ -122,12 +134,12 @@
         ]
        }
       ],
-      "out": 8.33
+      "out": 9.43
      },
      {
       "k": "znum",
       "to": 38,
-      "at": 8.78,
+      "at": 9.88,
       "dur": 0.8,
       "s": 340,
       "sub": "years old, and tired of it",
@@ -139,34 +151,45 @@
     ],
     "seed": 11,
     "flat": true,
-    "bg": {
-     "src": "rb_vienna",
-     "cap": "Vienna University of Economics and Business \u00b7 P e z i \u00b7 CC BY-SA 3.0",
-     "b": 0.17,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "out": [
-      "a",
-      -0.9
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_vienna",
+      "cap": "Vienna University of Economics and Business \u00b7 P e z i \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.76
+     },
+     {
+      "src": "rb_blendax",
+      "cap": "Blendax toothpaste \u00b7 126Edward \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.46,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 17.153,
-   "dur": 11.83,
+   "start": 18.153,
+   "dur": 12.93,
    "cues": {
-    "d": 0.39,
-    "v": 2.46,
-    "m": 4.33,
-    "b": 7.64,
-    "a": 9.28,
-    "L_p2_03": 0.0,
-    "E_p2_03": 3.08,
-    "L_p2_04": 3.48,
-    "E_p2_04": 8.62,
-    "L_p2_05": 9.12,
-    "E_p2_05": 11.43
+    "d": 1.49,
+    "v": 3.56,
+    "m": 5.43,
+    "b": 8.74,
+    "a": 10.38,
+    "L_p2_03": 1.1,
+    "E_p2_03": 4.18,
+    "L_p2_04": 4.58,
+    "E_p2_04": 9.72,
+    "L_p2_05": 10.22,
+    "E_p2_05": 12.53
    },
    "enter": "cut",
    "lines": [
@@ -177,20 +200,20 @@
    "snd": [
     [
      "ui",
-     17.043
+     19.143
     ],
     [
      "ui",
-     20.983
+     23.083
     ],
     [
      "roll",
-     25.933,
-     26.733
+     28.033,
+     28.833
     ],
     [
      "land",
-     26.733
+     28.833
     ]
    ]
   },
@@ -203,30 +226,33 @@
       "k": "zwords",
       "text": "\"All I could see was the same [[gray airplanes]], the same [[gray suits]], the same [[gray faces]]\"",
       "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
-      "at": 0.01,
+      "at": 1.11,
       "s": 66,
       "wt": 400
      }
     ],
     "seed": 12,
     "bg": {
-     "src": "rb_hq",
-     "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
-     "b": 0.14,
+     "src": "rb_fuschl",
+     "cap": "Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
      "zoom": [
-      1.04,
+      1.03,
       1.1
-     ]
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.81
     }
    },
-   "start": 28.983,
-   "dur": 6.84,
+   "start": 31.083,
+   "dur": 7.94,
    "cues": {
-    "g": 1.61,
-    "s": 3.31,
-    "f": 4.94,
-    "L_p2_06": 0.0,
-    "E_p2_06": 6.14
+    "g": 2.71,
+    "s": 4.41,
+    "f": 6.04,
+    "L_p2_06": 1.1,
+    "E_p2_06": 7.24
    },
    "enter": "cut",
    "lines": [
@@ -244,7 +270,7 @@
       "type": "Business trip",
       "title": "Thailand, 1982",
       "icon": "doc",
-      "at": 0.0,
+      "at": 1.06,
       "rows": [
        {
         "k": "He tried",
@@ -265,7 +291,7 @@
        }
       ],
       "foot": "as told by Bloomberg Businessweek, 2011",
-      "out": 8.57
+      "out": 9.67
      },
      {
       "k": "pipe",
@@ -329,35 +355,48 @@
      }
     ],
     "seed": 13,
-    "bg": {
-     "src": "rb_bkknight",
-     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
-     "b": 0.18,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "out": [
-      "i",
-      -0.8
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_sukhumvit",
+      "cap": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.76,
+      "out": 7.81
+     },
+     {
+      "src": "rb_chao",
+      "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.51,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 35.823,
-   "dur": 13.93,
+   "start": 39.023,
+   "dur": 15.03,
    "cues": {
-    "t": 0.56,
-    "k": 2.98,
-    "j": 6.94,
-    "i": 9.27,
-    "b": 11.34,
-    "w": 12.71,
-    "L_p2_07": 0.0,
-    "E_p2_07": 4.09,
-    "L_p2_08": 4.54,
-    "E_p2_08": 7.62,
-    "L_p2_09": 8.12,
-    "E_p2_09": 13.43
+    "t": 1.66,
+    "k": 4.08,
+    "j": 8.04,
+    "i": 10.37,
+    "b": 12.44,
+    "w": 13.81,
+    "L_p2_07": 1.1,
+    "E_p2_07": 5.19,
+    "L_p2_08": 5.64,
+    "E_p2_08": 8.72,
+    "L_p2_09": 9.22,
+    "E_p2_09": 14.53
    },
    "enter": "cut",
    "lines": [
@@ -368,35 +407,35 @@
    "snd": [
     [
      "ui",
-     35.823
+     40.083
     ],
     [
      "tick",
-     38.503
+     42.803
     ],
     [
      "tick",
-     42.163
+     46.463
     ],
     [
      "ui",
-     45.593
+     49.893
     ],
     [
      "ui",
-     46.763
+     51.063
     ],
     [
      "ui",
-     47.633
+     51.933
     ],
     [
      "whoosh1",
-     46.563
+     50.863
     ],
     [
      "whoosh1",
-     47.433
+     51.733
     ]
    ]
   },
@@ -434,13 +473,13 @@
     ],
     "seed": 14
    },
-   "start": 49.753,
+   "start": 54.053,
    "dur": 6.75,
    "cues": {
     "y": 0.17,
     "o": 2.47,
     "m": 4.53,
-    "L_p2_10": 0.0,
+    "L_p2_10": -0.0,
     "E_p2_10": 3.04,
     "L_p2_11": 3.49,
     "E_p2_11": 6.35
@@ -453,16 +492,16 @@
    "snd": [
     [
      "ui",
-     49.753
+     54.053
     ],
     [
      "roll",
-     53.483,
-     54.383
+     57.783,
+     58.683
     ],
     [
      "land",
-     54.383
+     58.683
     ]
    ]
   },
@@ -473,7 +512,7 @@
     "els": [
      {
       "k": "split",
-      "at": 0.0,
+      "at": 1.03,
       "title": "the new company, 1984",
       "parts": [
        {
@@ -504,11 +543,11 @@
        }
       ],
       "note": "as reported by Bloomberg Businessweek and The Nation",
-      "out": 6.66
+      "out": 7.76
      },
      {
       "k": "graph",
-      "at": 7.11,
+      "at": 8.21,
       "nodes": [
        {
         "id": "rb",
@@ -529,18 +568,30 @@
      }
     ],
     "seed": 15,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "rb_hq",
+     "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.73
+    }
    },
-   "start": 56.503,
-   "dur": 9.312,
+   "start": 60.803,
+   "dur": 10.412,
    "cues": {
-    "a": 0.83,
-    "l": 3.27,
-    "r": 7.81,
-    "L_p2_12": 0.0,
-    "E_p2_12": 5.7,
-    "L_p2_13": 6.2,
-    "E_p2_13": 8.412
+    "a": 1.93,
+    "l": 4.37,
+    "r": 8.91,
+    "L_p2_12": 1.1,
+    "E_p2_12": 6.8,
+    "L_p2_13": 7.3,
+    "E_p2_13": 9.512
    },
    "enter": "cut",
    "lines": [
@@ -550,23 +601,23 @@
    "snd": [
     [
      "ui",
-     56.503
+     61.833
     ],
     [
      "pop",
-     56.833
+     62.233
     ],
     [
      "pop",
-     57.633
+     63.033
     ],
     [
      "pop",
-     59.473
+     64.873
     ],
     [
      "ui",
-     63.613
+     69.013
     ]
    ]
   },
@@ -574,7 +625,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 65.815,
+   "start": 71.215,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -585,95 +636,95 @@
  "lines": [
   {
    "id": "p2_01",
-   "start": 9.0,
+   "start": 10.0,
    "dur": 2.323,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_01.wav",
    "text": "His name was Dietrich Mateschitz."
   },
   {
    "id": "p2_02",
-   "start": 11.773,
+   "start": 12.773,
    "dur": 4.93,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_02.wav",
    "text": "He was born in 1944, in a small town in the Austrian state of Styria."
   },
   {
    "id": "p2_03",
-   "start": 17.153,
+   "start": 19.253,
    "dur": 3.08,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_03.wav",
    "text": "He took 10 years to finish a business degree in Vienna."
   },
   {
    "id": "p2_04",
-   "start": 20.633,
+   "start": 22.733,
    "dur": 5.14,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_04.wav",
    "text": "Then he spent another 10 in marketing, at a German toothpaste company called Blendax."
   },
   {
    "id": "p2_05",
-   "start": 26.273,
+   "start": 28.373,
    "dur": 2.31,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_05.wav",
    "text": "By 38, he was tired of it."
   },
   {
    "id": "p2_06",
-   "start": 28.983,
+   "start": 32.183,
    "dur": 6.14,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_06.wav",
    "text": "\"All I could see was the same gray airplanes, the same gray suits, the same gray faces.\""
   },
   {
    "id": "p2_07",
-   "start": 35.823,
+   "start": 40.123,
    "dur": 4.09,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_07.wav",
    "text": "On a trip to Thailand in 1982, he tried Krating Daeng."
   },
   {
    "id": "p2_08",
-   "start": 40.363,
+   "start": 44.663,
    "dur": 3.08,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_08.wav",
    "text": "As Bloomberg told it, the drink cured his jet lag."
   },
   {
    "id": "p2_09",
-   "start": 43.943,
+   "start": 48.243,
    "dur": 5.31,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_09.wav",
    "text": "And he had an idea. Take the drink, add bubbles, and sell it to the West."
   },
   {
    "id": "p2_10",
-   "start": 49.753,
+   "start": 54.053,
    "dur": 3.04,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_10.wav",
    "text": "In 1984, he went to Chaleo with an offer."
   },
   {
    "id": "p2_11",
-   "start": 53.243,
+   "start": 57.543,
    "dur": 2.86,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_11.wav",
    "text": "Each man would put in $500,000."
   },
   {
    "id": "p2_12",
-   "start": 56.503,
+   "start": 61.903,
    "dur": 5.7,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_12.wav",
    "text": "Each would own 49% of a new company. The last 2% went to Chaleo's son."
   },
   {
    "id": "p2_13",
-   "start": 62.703,
+   "start": 68.103,
    "dur": 2.212,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_13.wav",
    "text": "The company would be called Red Bull."
   }
  ],
- "t0": 90.157
+ "t0": 96.027
 }

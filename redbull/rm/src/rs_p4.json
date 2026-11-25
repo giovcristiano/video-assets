@@ -1,5 +1,5 @@
 {
- "total": 75.031,
+ "total": 78.951,
  "scenes": [
   {
    "name": "part4",
@@ -45,19 +45,32 @@
      }
     ],
     "seed": 21,
-    "bg": {
-     "src": "rb_ibiza",
-     "cap": "the port of Ibiza \u00b7 Josi \u00b7 CC BY 4.0",
-     "b": 0.22,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "y",
-      -0.8
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_ibiza",
+      "cap": "the port of Ibiza \u00b7 Josi \u00b7 CC BY 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.77,
+      "out": 5.06
+     },
+     {
+      "src": "rb_ibtown",
+      "cap": "Dalt Vila, Ibiza, at night \u00b7 Chixoy \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.76,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 9.0,
    "dur": 9.525,
@@ -91,7 +104,7 @@
      {
       "k": "zwords",
       "text": "taurine comes from\n[[bull testicles]]",
-      "at": 0.02,
+      "at": 1.12,
       "s": 92,
       "top": "the rumour, Ibiza, early 1990s",
       "by": "a rumour: not a fact",
@@ -99,28 +112,40 @@
        "b",
        0.9
       ],
-      "out": 5.4
+      "out": 6.5
      },
      {
       "k": "zwords",
       "text": "the company\n[[let it run]]",
-      "at": 5.9,
+      "at": 7.0,
       "s": 100,
       "by": "as reported by Bloomberg Businessweek, 2011"
      }
     ],
-    "seed": 22
+    "seed": 22,
+    "bg": {
+     "src": "rb_ibclub",
+     "cap": "Ibiza from the International Space Station \u00b7 NASA \u00b7 public domain",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.82
+    }
    },
    "start": 18.525,
-   "dur": 8.54,
+   "dur": 9.64,
    "cues": {
-    "t": 0.62,
-    "b": 3.22,
-    "l": 6.7,
-    "L_p4_03": -0.0,
-    "E_p4_03": 4.48,
-    "L_p4_04": 4.98,
-    "E_p4_04": 8.04
+    "t": 1.72,
+    "b": 4.32,
+    "l": 7.8,
+    "L_p4_03": 1.1,
+    "E_p4_03": 5.58,
+    "L_p4_04": 6.08,
+    "E_p4_04": 9.14
    },
    "enter": "cut",
    "lines": [
@@ -138,22 +163,34 @@
       "k": "zwords",
       "text": "\"The most dangerous thing for a branded product is [[low interest]]\"",
       "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
-      "at": 0.25,
+      "at": 1.5,
       "s": 70,
       "wt": 400
      }
     ],
-    "seed": 23
+    "seed": 23,
+    "bg": {
+     "src": "rb_cliff",
+     "cap": "Red Bull Cliff Diving, Wolfgangsee, 2008 \u00b7 Tigerente \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
-   "start": 27.065,
-   "dur": 6.43,
+   "start": 28.165,
+   "dur": 6.71,
    "cues": {
-    "d": 2.42,
-    "l": 4.76,
-    "L_p4_05": 0.0,
-    "E_p4_05": 1.62,
-    "L_p4_06": 2.07,
-    "E_p4_06": 5.83
+    "d": 2.7,
+    "l": 5.04,
+    "L_p4_05": 0.28,
+    "E_p4_05": 1.9,
+    "L_p4_06": 2.35,
+    "E_p4_06": 6.11
    },
    "enter": "cut",
    "lines": [
@@ -170,33 +207,43 @@
      {
       "k": "zwords",
       "text": "was the controversy\n[[deliberate]]?",
-      "at": 0.0,
+      "at": 0.83,
       "s": 84,
       "top": "the question",
-      "out": 2.13
+      "out": 3.23
      },
      {
       "k": "zwords",
       "text": "\"Yes. We expected it. It was a part of [[the strategy from the beginning]]\"",
       "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
-      "at": 2.58,
+      "at": 3.68,
       "s": 70,
       "wt": 400
      }
     ],
     "seed": 24,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "rb_shelf",
+     "cap": "energy drinks on a shelf \u00b7 AlienFood \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 33.495,
-   "dur": 7.6,
+   "start": 34.875,
+   "dur": 8.7,
    "cues": {
-    "a": 0.33,
-    "y": 2.98,
-    "s": 5.42,
-    "L_p4_07": -0.0,
-    "E_p4_07": 2.45,
-    "L_p4_08": 2.95,
-    "E_p4_08": 6.8
+    "a": 1.43,
+    "y": 4.08,
+    "s": 6.52,
+    "L_p4_07": 1.1,
+    "E_p4_07": 3.55,
+    "L_p4_08": 4.05,
+    "E_p4_08": 7.9
    },
    "enter": "cut",
    "lines": [
@@ -213,44 +260,54 @@
      {
       "k": "zwords",
       "text": "[[regulators]]\nwere less amused",
-      "at": 0.0,
+      "at": 0.75,
       "s": 88,
-      "out": 3.77
+      "out": 4.87
      },
      {
       "k": "count",
       "n": 12,
-      "at": 4.22,
+      "at": 5.32,
       "dur": 1.6,
       "label": "years",
       "to": "July 2008",
-      "out": 6.24,
+      "out": 7.34,
       "from": "France: original recipe not allowed"
      },
      {
       "k": "zwords",
       "text": "\"the [[safety of use]] was not guaranteed\"",
       "by": "France's food safety agency, as quoted by Reuters, July 2008",
-      "at": 6.69,
+      "at": 7.79,
       "s": 70,
       "wt": 400
      }
     ],
-    "seed": 25
+    "seed": 25,
+    "bg": {
+     "src": "rb_paris",
+     "cap": "a supermarket in France \u00b7 Nicolas18 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 41.095,
-   "dur": 12.46,
+   "start": 43.575,
+   "dur": 13.56,
    "cues": {
-    "r": 0.05,
-    "f": 2.73,
-    "y": 5.52,
-    "s": 7.79,
-    "L_p4_09": -0.0,
-    "E_p4_09": 2.25,
-    "L_p4_10": 2.7,
-    "E_p4_10": 6.89,
-    "L_p4_11": 7.34,
-    "E_p4_11": 12.06
+    "r": 1.15,
+    "f": 3.83,
+    "y": 6.62,
+    "s": 8.89,
+    "L_p4_09": 1.1,
+    "E_p4_09": 3.35,
+    "L_p4_10": 3.8,
+    "E_p4_10": 7.99,
+    "L_p4_11": 8.44,
+    "E_p4_11": 13.16
    },
    "enter": "cut",
    "lines": [
@@ -261,12 +318,12 @@
    "snd": [
     [
      "roll",
-     45.615,
-     47.215
+     49.195,
+     50.795
     ],
     [
      "land",
-     47.215
+     50.795
     ]
    ]
   },
@@ -280,7 +337,7 @@
       "type": "In France",
       "title": "the version on sale",
       "icon": "doc",
-      "at": 0.25,
+      "at": 1.5,
       "rows": [
        {
         "k": "Caffeine",
@@ -301,14 +358,14 @@
         "tone": "red"
        }
       ],
-      "out": 3.86
+      "out": 4.2
      },
      {
       "k": "obj",
       "type": "July 2008",
       "title": "the ban ends",
       "icon": "scale",
-      "at": 4.31,
+      "at": 4.65,
       "rows": [
        {
         "k": "The rule",
@@ -349,24 +406,36 @@
      }
     ],
     "seed": 26,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "rb_ecj",
+     "cap": "the main courtroom of the Court of Justice of the European Union \u00b7 Isderion \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
-   "start": 53.555,
-   "dur": 19.526,
+   "start": 57.135,
+   "dur": 19.866,
    "cues": {
-    "c": 2.26,
-    "t": 3.69,
-    "j": 4.91,
-    "e": 7.76,
-    "p": 12.35,
-    "w": 15.45,
-    "o": 17.07,
-    "L_p4_12": -0.0,
-    "E_p4_12": 4.3,
-    "L_p4_13": 4.75,
-    "E_p4_13": 13.72,
-    "L_p4_14": 14.22,
-    "E_p4_14": 18.626
+    "c": 2.6,
+    "t": 4.03,
+    "j": 5.25,
+    "e": 8.1,
+    "p": 12.69,
+    "w": 15.79,
+    "o": 17.41,
+    "L_p4_12": 0.34,
+    "E_p4_12": 4.64,
+    "L_p4_13": 5.09,
+    "E_p4_13": 14.06,
+    "L_p4_14": 14.56,
+    "E_p4_14": 18.966
    },
    "enter": "cut",
    "lines": [
@@ -377,35 +446,35 @@
    "snd": [
     [
      "ui",
-     53.805
+     58.635
     ],
     [
      "tick",
-     55.415
+     59.335
     ],
     [
      "tick",
-     56.745
+     60.665
     ],
     [
      "ui",
-     57.865
+     61.785
     ],
     [
      "tick",
-     60.915
+     64.835
     ],
     [
      "tick",
-     65.305
+     69.225
     ],
     [
      "tick",
-     68.105
+     72.025
     ],
     [
      "tick",
-     70.025
+     73.945
     ]
    ]
   },
@@ -413,7 +482,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 73.081,
+   "start": 77.001,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -438,88 +507,88 @@
   },
   {
    "id": "p4_03",
-   "start": 18.525,
+   "start": 19.625,
    "dur": 4.48,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_03.wav",
    "text": "It said that taurine, one of the ingredients, came from bull testicles."
   },
   {
    "id": "p4_04",
-   "start": 23.505,
+   "start": 24.605,
    "dur": 3.06,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_04.wav",
    "text": "Bloomberg reported that the company let the rumour run."
   },
   {
    "id": "p4_05",
-   "start": 27.065,
+   "start": 28.445,
    "dur": 1.62,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_05.wav",
    "text": "Mateschitz explained why."
   },
   {
    "id": "p4_06",
-   "start": 29.135,
+   "start": 30.515,
    "dur": 3.76,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_06.wav",
    "text": "\"The most dangerous thing for a branded product is low interest.\""
   },
   {
    "id": "p4_07",
-   "start": 33.495,
+   "start": 35.975,
    "dur": 2.45,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_07.wav",
    "text": "He was asked if the controversy had been deliberate."
   },
   {
    "id": "p4_08",
-   "start": 36.445,
+   "start": 38.925,
    "dur": 3.85,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_08.wav",
    "text": "\"Yes. We expected it. It was a part of the strategy from the beginning.\""
   },
   {
    "id": "p4_09",
-   "start": 41.095,
+   "start": 44.675,
    "dur": 2.25,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_09.wav",
    "text": "Regulators were less amused."
   },
   {
    "id": "p4_10",
-   "start": 43.795,
+   "start": 47.375,
    "dur": 4.19,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_10.wav",
    "text": "France kept the original recipe off its shelves for 12 years."
   },
   {
    "id": "p4_11",
-   "start": 48.435,
+   "start": 52.015,
    "dur": 4.72,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_11.wav",
    "text": "Its food safety agency said that \"the safety of use was not guaranteed\"."
   },
   {
    "id": "p4_12",
-   "start": 53.555,
+   "start": 57.475,
    "dur": 4.3,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_12.wav",
    "text": "So Red Bull sold the French a version with caffeine, but without taurine."
   },
   {
    "id": "p4_13",
-   "start": 58.305,
+   "start": 62.225,
    "dur": 8.97,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_13.wav",
    "text": "In July 2008, the ban ended. Under European rules, France could not block a product sold in other member states without proof of a health risk."
   },
   {
    "id": "p4_14",
-   "start": 67.775,
+   "start": 71.695,
    "dur": 4.406,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_14.wav",
    "text": "Red Bull agreed to print warnings on the can. And the original went on sale."
   }
  ],
- "t0": 224.322
+ "t0": 240.562
 }

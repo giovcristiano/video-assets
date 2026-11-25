@@ -1,5 +1,5 @@
 {
- "total": 59.014,
+ "total": 62.314,
  "scenes": [
   {
    "name": "part6",
@@ -28,10 +28,10 @@
      {
       "k": "zdate",
       "text": "2012",
-      "at": 0.0,
+      "at": 0.86,
       "s": 220,
       "sub": "the idea reaches its limit",
-      "out": 4.285
+      "out": 5.385
      },
      {
       "k": "zwho",
@@ -42,7 +42,7 @@
       "ph": 460,
       "pos": "50% 22%",
       "note": "Internationale Sportnacht Davos \u00b7 CC BY-SA 2.0",
-      "at": 4.735,
+      "at": 5.835,
       "s": 76,
       "tw": 900,
       "quote": "with Red Bull since 1996",
@@ -53,18 +53,28 @@
       "qs": 44
      }
     ],
-    "seed": 34
+    "seed": 34,
+    "bg": {
+     "src": "rb_hangar",
+     "cap": "Hangar-7, Salzburg \u00b7 Ank Kumar \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
    "start": 9.0,
-   "dur": 10.105,
+   "dur": 11.205,
    "cues": {
-    "y": 0.16,
-    "f": 5.335,
-    "s": 8.155,
-    "L_p6_01": 0.0,
-    "E_p6_01": 3.125,
-    "L_p6_02": 3.625,
-    "E_p6_02": 9.705
+    "y": 1.26,
+    "f": 6.435,
+    "s": 9.255,
+    "L_p6_01": 1.1,
+    "E_p6_01": 4.225,
+    "L_p6_02": 4.725,
+    "E_p6_02": 10.805
    },
    "enter": "cut",
    "lines": [
@@ -74,11 +84,11 @@
    "snd": [
     [
      "ui",
-     9.0
+     9.86
     ],
     [
      "ui",
-     13.735
+     14.835
     ]
    ]
   },
@@ -92,7 +102,7 @@
       "type": "Mission",
       "title": "Red Bull Stratos",
       "icon": "doc",
-      "at": 0.38,
+      "at": 1.48,
       "rows": [
        {
         "k": "Preparation",
@@ -123,27 +133,44 @@
      }
     ],
     "seed": 35,
-    "bg": {
-     "src": "rb_stratos2",
-     "cap": "the Red Bull Stratos capsule and suit, Hangar-7, Salzburg \u00b7 Ank Kumar \u00b7 CC BY-SA 4.0",
-     "b": 0.18,
-     "zoom": [
-      1.04,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_stratos2",
+      "cap": "the Red Bull Stratos capsule and suit, Hangar-7, Salzburg \u00b7 Ank Kumar \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.18,
+      "out": 6.08
+     },
+     {
+      "src": "rb_balloon2",
+      "cap": "a NASA scientific balloon (not the Stratos balloon) \u00b7 NASA, Scott Battaion \u00b7 public domain",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.78,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 19.105,
-   "dur": 10.46,
+   "start": 20.205,
+   "dur": 11.56,
    "cues": {
-    "s": 1.08,
-    "y": 2.6,
-    "b": 5.49,
-    "o": 9.16,
-    "L_p6_03": 0.0,
-    "E_p6_03": 4.36,
-    "L_p6_04": 4.86,
-    "E_p6_04": 10.06
+    "s": 2.18,
+    "y": 3.7,
+    "b": 6.59,
+    "o": 10.26,
+    "L_p6_03": 1.1,
+    "E_p6_03": 5.46,
+    "L_p6_04": 5.96,
+    "E_p6_04": 11.16
    },
    "enter": "cut",
    "lines": [
@@ -153,19 +180,19 @@
    "snd": [
     [
      "ui",
-     19.485
+     21.685
     ],
     [
      "tick",
-     21.305
+     23.505
     ],
     [
      "tick",
-     24.195
+     26.395
     ],
     [
      "tick",
-     27.865
+     30.065
     ]
    ]
   },
@@ -212,7 +239,7 @@
     "seed": 36,
     "flat": true
    },
-   "start": 29.565,
+   "start": 31.765,
    "dur": 17.94,
    "cues": {
     "d": 0.25,
@@ -241,15 +268,15 @@
    "snd": [
     [
      "ui",
-     29.565
+     31.765
     ],
     [
      "whoosh1",
-     36.375
+     38.575
     ],
     [
      "land",
-     46.435
+     48.635
     ]
    ]
   },
@@ -262,7 +289,7 @@
       "k": "znum",
       "to": 8,
       "unit": "M",
-      "at": 0.36,
+      "at": 1.46,
       "dur": 1.0,
       "s": 320,
       "cap": "streams at the same moment",
@@ -275,42 +302,55 @@
        "v",
        0.4
       ],
-      "out": 6.15
+      "out": 7.25
      },
      {
       "k": "zwords",
       "text": "Red Bull [[Stratos]]",
-      "at": 6.6,
+      "at": 7.7,
       "s": 120,
       "top": "about two hours, live",
       "by": "a mission with an energy drink in its name"
      }
     ],
     "seed": 37,
-    "bg": {
-     "src": "rb_stratos1",
-     "cap": "the Red Bull Stratos capsule, on display at Hangar-7, Salzburg \u00b7 Ank Kumar \u00b7 CC BY-SA 4.0",
-     "b": 0.18,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "h",
-      -1.0
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_roswell",
+      "cap": "Roswell, New Mexico \u00b7 SRSMITH555 \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.16,
+      "out": 5.63
+     },
+     {
+      "src": "rb_stratos1",
+      "cap": "the Red Bull Stratos capsule, on display at Hangar-7, Salzburg \u00b7 Ank Kumar \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.33,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 47.505,
-   "dur": 9.559,
+   "start": 49.705,
+   "dur": 10.659,
    "cues": {
-    "v": 1.16,
-    "h": 4.73,
-    "n": 8.2,
-    "L_p6_09": 0.0,
-    "E_p6_09": 3.66,
-    "L_p6_10": 4.16,
-    "E_p6_10": 8.659
+    "v": 2.26,
+    "h": 5.83,
+    "n": 9.3,
+    "L_p6_09": 1.1,
+    "E_p6_09": 4.76,
+    "L_p6_10": 5.26,
+    "E_p6_10": 9.759
    },
    "enter": "cut",
    "lines": [
@@ -320,12 +360,12 @@
    "snd": [
     [
      "roll",
-     47.865,
-     48.865
+     51.165,
+     52.165
     ],
     [
      "land",
-     48.865
+     52.165
     ]
    ]
   },
@@ -333,7 +373,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 57.064,
+   "start": 60.364,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -344,74 +384,74 @@
  "lines": [
   {
    "id": "p6_01",
-   "start": 9.0,
+   "start": 10.1,
    "dur": 3.125,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_01.wav",
    "text": "In 2012, the idea reached its limit."
   },
   {
    "id": "p6_02",
-   "start": 12.625,
+   "start": 13.725,
    "dur": 6.08,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_02.wav",
    "text": "An Austrian skydiver named Felix Baumgartner had been working with Red Bull since 1996."
   },
   {
    "id": "p6_03",
-   "start": 19.105,
+   "start": 21.305,
    "dur": 4.36,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_03.wav",
    "text": "The plan was called Stratos. It took 5 years to prepare."
   },
   {
    "id": "p6_04",
-   "start": 23.965,
+   "start": 26.165,
    "dur": 5.2,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_04.wav",
    "text": "A helium balloon would carry him to the edge of space. Then he would step off."
   },
   {
    "id": "p6_05",
-   "start": 29.565,
+   "start": 31.765,
    "dur": 6.34,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_05.wav",
    "text": "On the 14th of October, over Roswell, New Mexico, the balloon rose to about 39 kilometres."
   },
   {
    "id": "p6_06",
-   "start": 36.405,
+   "start": 38.605,
    "dur": 3.3,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_06.wav",
    "text": "He fell at more than 1,300 kilometres an hour."
   },
   {
    "id": "p6_07",
-   "start": 40.155,
+   "start": 42.355,
    "dur": 4.56,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_07.wav",
    "text": "Red Bull says he was the first person to break the sound barrier without an engine."
   },
   {
    "id": "p6_08",
-   "start": 45.215,
+   "start": 47.415,
    "dur": 1.69,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_08.wav",
    "text": "And he landed safely."
   },
   {
    "id": "p6_09",
-   "start": 47.505,
+   "start": 50.805,
    "dur": 3.66,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_09.wav",
    "text": "YouTube counted more than 8 million streams at the same moment."
   },
   {
    "id": "p6_10",
-   "start": 51.665,
+   "start": 54.965,
    "dur": 4.499,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p6_10.wav",
    "text": "And for about two hours, they were watching a mission with an energy drink in its name."
   }
  ],
- "t0": 378.951
+ "t0": 400.781
 }

@@ -1,5 +1,5 @@
 {
- "total": 68.171,
+ "total": 71.821,
  "scenes": [
   {
    "name": "part8",
@@ -28,18 +28,18 @@
      {
       "k": "zdate",
       "text": "28 March 2025",
-      "at": 0.0,
+      "at": 0.93,
       "s": 150,
       "sub": "one more deal, with Musk on both sides",
       "subAt": [
        "b",
        -0.6
       ],
-      "out": 8.52
+      "out": 9.62
      },
      {
       "k": "graph",
-      "at": 8.97,
+      "at": 10.07,
       "nodes": [
        {
         "id": "a",
@@ -82,34 +82,59 @@
      }
     ],
     "seed": 40,
-    "bg": {
-     "src": "tw_dcenter",
-     "cap": "a data centre (not xAI's) \u00b7 PiDatacenters \u00b7 CC BY-SA 4.0",
-     "b": 0.16,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "x",
-      -0.8
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_dcenter",
+      "cap": "a data centre (not xAI's) \u00b7 PiDatacenters \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.63,
+      "out": 6.2
+     },
+     {
+      "src": "tw_memphis",
+      "cap": "Memphis, Tennessee \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.9,
+      "fade": 0.8,
+      "out": 12.09
+     },
+     {
+      "src": "tw_server",
+      "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 11.79,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 9.0,
-   "dur": 16.59,
+   "dur": 17.69,
    "cues": {
-    "d": 0.23,
-    "b": 6.03,
-    "x": 9.57,
-    "a": 10.73,
-    "s": 15.26,
-    "L_p8_01": 0.0,
-    "E_p8_01": 7.18,
-    "L_p8_02": 7.63,
-    "E_p8_02": 11.96,
-    "L_p8_03": 12.46,
-    "E_p8_03": 16.09
+    "d": 1.33,
+    "b": 7.13,
+    "x": 10.67,
+    "a": 11.83,
+    "s": 16.36,
+    "L_p8_01": 1.1,
+    "E_p8_01": 8.28,
+    "L_p8_02": 8.73,
+    "E_p8_02": 13.06,
+    "L_p8_03": 13.56,
+    "E_p8_03": 17.19
    },
    "enter": "cut",
    "lines": [
@@ -120,19 +145,19 @@
    "snd": [
     [
      "ui",
-     9.0
+     9.93
     ],
     [
      "ui",
-     17.97
+     19.07
     ],
     [
      "ui",
-     19.53
+     20.63
     ],
     [
      "tick",
-     19.93
+     21.03
     ]
    ]
   },
@@ -144,7 +169,7 @@
      {
       "k": "bars",
       "title": "what X was worth",
-      "at": 0.25,
+      "at": 1.5,
       "lw": 560,
       "items": [
        {
@@ -173,17 +198,29 @@
      }
     ],
     "seed": 41,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
-   "start": 25.59,
-   "dur": 8.1,
+   "start": 26.69,
+   "dur": 8.45,
    "cues": {
-    "v": 2.35,
-    "p": 5.5,
-    "L_p8_04": 0.0,
-    "E_p8_04": 4.36,
-    "L_p8_05": 4.91,
-    "E_p8_05": 7.4
+    "v": 2.7,
+    "p": 5.85,
+    "L_p8_04": 0.35,
+    "E_p8_04": 4.71,
+    "L_p8_05": 5.26,
+    "E_p8_05": 7.75
    },
    "enter": "cut",
    "lines": [
@@ -193,11 +230,11 @@
    "snd": [
     [
      "ui",
-     30.29
+     31.74
     ],
     [
      "ui",
-     27.24
+     28.69
     ]
    ]
   },
@@ -216,7 +253,7 @@
       "ph": 460,
       "pos": "40% 25%",
       "note": "UK Home Office \u00b7 CC BY 2.0",
-      "at": 0.24,
+      "at": 1.34,
       "s": 70,
       "tw": 980,
       "quote": "\"the [[opportunity of a lifetime]]\"",
@@ -225,12 +262,12 @@
        -0.8
       ],
       "qs": 50,
-      "out": 10.15
+      "out": 11.25
      },
      {
       "k": "bars",
       "title": "X's advertising revenue",
-      "at": 10.6,
+      "at": 11.7,
       "lw": 480,
       "items": [
        {
@@ -257,20 +294,32 @@
       "note": "a forecast by eMarketer, as reported by Axios, July 2025"
      }
     ],
-    "seed": 42
+    "seed": 42,
+    "bg": {
+     "src": "tw_tsq2",
+     "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.04
+    }
    },
-   "start": 33.69,
-   "dur": 15.705,
+   "start": 35.14,
+   "dur": 16.805,
    "cues": {
-    "l": 1.14,
-    "o": 5.9,
-    "h": 12.6,
-    "L_p8_06": -0.0,
-    "E_p8_06": 2.97,
-    "L_p8_06b": 3.42,
-    "E_p8_06b": 7.79,
-    "L_p8_06c": 8.29,
-    "E_p8_06c": 15.205
+    "l": 2.24,
+    "o": 7.0,
+    "h": 13.7,
+    "L_p8_06": 1.1,
+    "E_p8_06": 4.07,
+    "L_p8_06b": 4.52,
+    "E_p8_06b": 8.89,
+    "L_p8_06c": 9.39,
+    "E_p8_06c": 16.305
    },
    "enter": "cut",
    "lines": [
@@ -281,15 +330,15 @@
    "snd": [
     [
      "ui",
-     33.93
+     36.48
     ],
     [
      "ui",
-     44.49
+     47.04
     ],
     [
      "ui",
-     45.79
+     48.34
     ]
    ]
   },
@@ -300,7 +349,7 @@
     "els": [
      {
       "k": "graph",
-      "at": 0.0,
+      "at": 0.87,
       "nodes": [
        {
         "id": "s",
@@ -359,7 +408,7 @@
         "label": "owns"
        }
       ],
-      "out": 8.47
+      "out": 9.57
      },
      {
       "k": "znum",
@@ -367,7 +416,7 @@
       "dec": 2,
       "pre": "$",
       "unit": "T",
-      "at": 8.92,
+      "at": 10.02,
       "dur": 1.0,
       "s": 300,
       "cap": "the combined company, as reported",
@@ -380,40 +429,91 @@
        "t",
        0.5
       ],
-      "out": 13.13
+      "out": 14.23
      },
      {
       "k": "zwords",
       "text": "the town square:\n[[a division of a rocket company]]",
-      "at": 13.58,
+      "at": 14.68,
       "s": 80
      }
     ],
     "seed": 43,
-    "bg": {
-     "src": "tw_falcon",
-     "cap": "a SpaceX Falcon 9 booster \u00b7 SpaceX \u00b7 CC0",
-     "b": 0.18,
-     "zoom": [
-      1.04,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_falcon",
+      "cap": "a SpaceX Falcon 9 booster \u00b7 SpaceX \u00b7 CC0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 3.89
+     },
+     {
+      "src": "tw_spacex",
+      "cap": "SpaceX's Starship site, Texas \u00b7 Jared Krahn \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 3.59,
+      "fade": 0.8,
+      "out": 7.47
+     },
+     {
+      "src": "tw_starship",
+      "cap": "SpaceX's Starbase launch site, Texas \u00b7 Lars Plougmann \u00b7 CC BY-SA 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 7.17,
+      "fade": 0.8,
+      "out": 11.06
+     },
+     {
+      "src": "tw_hawthorne",
+      "cap": "SpaceX's headquarters, Hawthorne \u00b7 SpaceX \u00b7 CC0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 10.76,
+      "fade": 0.8,
+      "out": 14.64
+     },
+     {
+      "src": "tw_merlin",
+      "cap": "SpaceX rocket engines at Hawthorne \u00b7 Brandon De Young \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 14.34,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 49.395,
-   "dur": 16.826,
+   "start": 51.945,
+   "dur": 17.926,
    "cues": {
-    "f": 0.27,
-    "s": 3.68,
-    "x": 5.91,
-    "t": 9.72,
-    "r": 14.88,
-    "L_p8_07": 0.0,
-    "E_p8_07": 7.06,
-    "L_p8_08": 7.56,
-    "E_p8_08": 12.14,
-    "L_p8_09": 12.69,
-    "E_p8_09": 15.926
+    "f": 1.37,
+    "s": 4.78,
+    "x": 7.01,
+    "t": 10.82,
+    "r": 15.98,
+    "L_p8_07": 1.1,
+    "E_p8_07": 8.16,
+    "L_p8_08": 8.66,
+    "E_p8_08": 13.24,
+    "L_p8_09": 13.79,
+    "E_p8_09": 17.026
    },
    "enter": "cut",
    "lines": [
@@ -424,32 +524,32 @@
    "snd": [
     [
      "ui",
-     52.675
+     56.325
     ],
     [
      "ui",
-     53.575
+     57.225
     ],
     [
      "ui",
-     54.905
+     58.555
     ],
     [
      "tick",
-     53.875
+     57.525
     ],
     [
      "tick",
-     55.205
+     58.855
     ],
     [
      "roll",
-     58.315,
-     59.315
+     61.965,
+     62.965
     ],
     [
      "land",
-     59.315
+     62.965
     ]
    ]
   },
@@ -457,7 +557,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 66.221,
+   "start": 69.871,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -468,81 +568,81 @@
  "lines": [
   {
    "id": "p8_01",
-   "start": 9.0,
+   "start": 10.1,
    "dur": 7.18,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_01.wav",
    "text": "On the 28th of March, 2025, Musk announced one more deal. This time, he was on both sides of it."
   },
   {
    "id": "p8_02",
-   "start": 16.63,
+   "start": 17.73,
    "dur": 4.33,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_02.wav",
    "text": "His artificial intelligence company, xAI, had acquired X."
   },
   {
    "id": "p8_03",
-   "start": 21.46,
+   "start": 22.56,
    "dur": 3.63,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_03.wav",
    "text": "No cash changed hands. It was paid for in shares."
   },
   {
    "id": "p8_04",
-   "start": 25.59,
+   "start": 27.04,
    "dur": 4.36,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_04.wav",
    "text": "By his own figures, the deal valued X at $33 billion."
   },
   {
    "id": "p8_05",
-   "start": 30.5,
+   "start": 31.95,
    "dur": 2.49,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_05.wav",
    "text": "He had paid $44 billion for it."
   },
   {
    "id": "p8_06",
-   "start": 33.69,
+   "start": 36.24,
    "dur": 2.97,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06.wav",
    "text": "Three months later, Linda Yaccarino stepped down."
   },
   {
    "id": "p8_06b",
-   "start": 37.11,
+   "start": 39.66,
    "dur": 4.37,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06b.wav",
    "text": "In her farewell post, she called the job \"the opportunity of a lifetime\"."
   },
   {
    "id": "p8_06c",
-   "start": 41.98,
+   "start": 44.53,
    "dur": 6.915,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06c.wav",
    "text": "That year, one forecaster expected X's advertising revenue to reach about half of what it had been in 2021."
   },
   {
    "id": "p8_07",
-   "start": 49.395,
+   "start": 53.045,
    "dur": 7.06,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_07.wav",
    "text": "And in February 2026, the company moved again. SpaceX acquired xAI, and X came with it."
   },
   {
    "id": "p8_08",
-   "start": 56.955,
+   "start": 60.605,
    "dur": 4.58,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_08.wav",
    "text": "The combined company was reported to be worth $1.25 trillion."
   },
   {
    "id": "p8_09",
-   "start": 62.085,
+   "start": 65.735,
    "dur": 3.236,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_09.wav",
    "text": "The town square was now a division of a rocket company."
   }
  ],
- "t0": 454.275
+ "t0": 478.325
 }

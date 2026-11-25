@@ -1,5 +1,5 @@
 {
- "total": 59.34,
+ "total": 61.98,
  "scenes": [
   {
    "name": "part9",
@@ -28,16 +28,16 @@
      {
       "k": "zwords",
       "text": "one piece was still open:\n[[the very first one]]",
-      "at": 0.25,
+      "at": 1.5,
       "s": 84,
-      "out": 3.84
+      "out": 4.41
      },
      {
       "k": "obj",
       "type": "Lawsuit",
       "title": "SEC v. Musk",
       "icon": "scale",
-      "at": 4.29,
+      "at": 4.86,
       "rows": [
        {
         "k": "Filed",
@@ -59,18 +59,44 @@
       "w": 1400
      }
     ],
-    "seed": 44
+    "seed": 44,
+    "bg": [
+     {
+      "src": "tw_sec",
+      "cap": "the SEC's headquarters, Washington, D.C. \u00b7 David (dbking) \u00b7 CC BY 2.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 5.87
+     },
+     {
+      "src": "tw_dc",
+      "cap": "the federal courthouse, Washington, D.C. \u00b7 Toohool \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.57,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 9.0,
-   "dur": 10.57,
+   "dur": 11.14,
    "cues": {
-    "o": 1.83,
-    "j": 4.79,
-    "s": 7.43,
-    "L_p9_01": 0.0,
-    "E_p9_01": 4.11,
-    "L_p9_02": 4.61,
-    "E_p9_02": 10.17
+    "o": 2.4,
+    "j": 5.36,
+    "s": 8.0,
+    "L_p9_01": 0.57,
+    "E_p9_01": 4.68,
+    "L_p9_02": 5.18,
+    "E_p9_02": 10.74
    },
    "enter": "cut",
    "lines": [
@@ -80,15 +106,15 @@
    "snd": [
     [
      "ui",
-     13.29
+     13.86
     ],
     [
      "tick",
-     13.59
+     14.16
     ],
     [
      "tick",
-     16.83
+     17.4
     ]
    ]
   },
@@ -99,7 +125,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.53,
+      "at": 1.5,
       "w": 1350,
       "s": 48,
       "title": "what the SEC alleged",
@@ -120,14 +146,14 @@
        }
       ],
       "foot": "allegations: Fortune, July 2026",
-      "out": 10.03
+      "out": 11.0
      },
      {
       "k": "znum",
       "to": 150,
       "pre": "$",
       "unit": "M",
-      "at": 10.48,
+      "at": 11.45,
       "dur": 1.0,
       "s": 300,
       "cap": "what the delay saved him, the SEC said: about",
@@ -138,20 +164,32 @@
      }
     ],
     "seed": 45,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_wallst",
+     "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
-   "start": 19.57,
-   "dur": 14.31,
+   "start": 20.14,
+   "dur": 15.28,
    "cues": {
-    "l": 1.73,
-    "b": 4.66,
-    "v": 11.38,
-    "L_p9_03": 0.0,
-    "E_p9_03": 3.17,
-    "L_p9_03b": 3.62,
-    "E_p9_03b": 8.92,
-    "L_p9_04": 9.42,
-    "E_p9_04": 13.81
+    "l": 2.7,
+    "b": 5.63,
+    "v": 12.35,
+    "L_p9_03": 0.97,
+    "E_p9_03": 4.14,
+    "L_p9_03b": 4.59,
+    "E_p9_03b": 9.89,
+    "L_p9_04": 10.39,
+    "E_p9_04": 14.78
    },
    "enter": "cut",
    "lines": [
@@ -162,20 +200,20 @@
    "snd": [
     [
      "tick",
-     20.4
+     21.94
     ],
     [
      "tick",
-     23.33
+     24.87
     ],
     [
      "roll",
-     30.05,
-     31.05
+     31.59,
+     32.59
     ],
     [
      "land",
-     31.05
+     32.59
     ]
    ]
   },
@@ -187,7 +225,7 @@
      {
       "k": "bars",
       "title": "the SEC, and the settlement",
-      "at": 0.0,
+      "at": 0.81,
       "lw": 620,
       "items": [
        {
@@ -216,18 +254,28 @@
      }
     ],
     "seed": 46,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_sec",
+     "cap": "the SEC's headquarters, Washington, D.C. \u00b7 David (dbking) \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 33.88,
-   "dur": 12.38,
+   "start": 35.42,
+   "dur": 13.48,
    "cues": {
-    "m": 0.21,
-    "p": 5.17,
-    "d": 8.66,
-    "L_p9_05": 0.0,
-    "E_p9_05": 7.2,
-    "L_p9_06": 7.7,
-    "E_p9_06": 11.88
+    "m": 1.31,
+    "p": 6.27,
+    "d": 9.76,
+    "L_p9_05": 1.1,
+    "E_p9_05": 8.3,
+    "L_p9_06": 8.8,
+    "E_p9_06": 12.98
    },
    "enter": "cut",
    "lines": [
@@ -237,11 +285,11 @@
    "snd": [
     [
      "ui",
-     33.89
+     36.53
     ],
     [
      "ui",
-     38.25
+     40.89
     ]
    ]
   },
@@ -276,17 +324,34 @@
      }
     ],
     "seed": 47,
-    "bg": {
-     "src": "tw_dc",
-     "cap": "the federal courthouse, Washington, D.C. \u00b7 Toohool \u00b7 CC BY-SA 4.0",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_dc",
+      "cap": "the federal courthouse, Washington, D.C. \u00b7 Toohool \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 3.23,
+      "out": 5.87
+     },
+     {
+      "src": "tw_gavel",
+      "cap": "a gavel \u00b7 Joe Gratz \u00b7 CC0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.57,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 46.26,
+   "start": 48.9,
    "dur": 11.13,
    "cues": {
     "j": 1.46,
@@ -312,7 +377,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 57.39,
+   "start": 60.03,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -323,74 +388,74 @@
  "lines": [
   {
    "id": "p9_01",
-   "start": 9.0,
+   "start": 9.57,
    "dur": 4.11,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_01.wav",
    "text": "One piece of the story was still open. The very first one."
   },
   {
    "id": "p9_02",
-   "start": 13.61,
+   "start": 14.18,
    "dur": 5.56,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_02.wav",
    "text": "In January 2025, the SEC sued Musk over how he had built his stake."
   },
   {
    "id": "p9_03",
-   "start": 19.57,
+   "start": 21.11,
    "dur": 3.17,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_03.wav",
    "text": "It said he had told the market too late that he was buying."
   },
   {
    "id": "p9_03b",
-   "start": 23.19,
+   "start": 24.73,
    "dur": 5.3,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_03b.wav",
    "text": "It said he bought about $500 million of shares after the deadline had passed."
   },
   {
    "id": "p9_04",
-   "start": 28.99,
+   "start": 30.53,
    "dur": 4.39,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_04.wav",
    "text": "And that the delay had saved him about $150 million."
   },
   {
    "id": "p9_05",
-   "start": 33.88,
+   "start": 36.52,
    "dur": 7.2,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_05.wav",
    "text": "In May 2026, the case was settled. A trust of his would pay a penalty of $1.5 million."
   },
   {
    "id": "p9_06",
-   "start": 41.58,
+   "start": 44.22,
    "dur": 4.18,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_06.wav",
    "text": "The SEC had dropped its demand for the $150 million."
   },
   {
    "id": "p9_07",
-   "start": 46.26,
+   "start": 48.9,
    "dur": 5.51,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_07.wav",
    "text": "In July, a federal judge approved it. She wrote that she had \"serious misgivings\"."
   },
   {
    "id": "p9_08",
-   "start": 52.27,
+   "start": 54.91,
    "dur": 2.31,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_08.wav",
    "text": "And that she saw \"red flags\"."
   },
   {
    "id": "p9_09",
-   "start": 55.18,
+   "start": 57.82,
    "dur": 1.21,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_09.wav",
    "text": "But she signed."
   }
  ],
- "t0": 522.446
+ "t0": 550.146
 }

@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tl import S, build, ROOT
 from bk import *
 from polish import polish
+import pplan
 
 def Q(text, by, at=.25, s=60, **kw): return Z('zwords', text=text, by=by, at=at, s=s, wt=400, **kw)
 def W(text, at=.25, s=78, **kw): return Z('zwords', text=text, at=at, s=s, **kw)
@@ -253,6 +254,21 @@ P10 = [
  S('end', hold=1.5, enter='fade', comp='rs_black'),
 ]
 
+def _p(d): return {k: [(('rb_' + x) if isinstance(x, str) else ('rb_' + x[0], x[1])) for x in v] for k, v in d.items()}
+PLAN = _p({
+ 'co2': ['ythq'], 'co4': ['earth'], 'co5': ['cans', 'bkkday'],
+ 'p1a': ['bkknight', 'bkkwork'], 'p1b': ['bkkst', 'bkkwork'], 'p1d': ['bkkday'],
+ 'p2a': ['mur'], 'p2b': ['vienna', 'blendax'], 'p2c': ['fuschl'], 'p2d': ['sukhumvit', 'chao'], 'p2f': ['hq'],
+ 'p3a': ['fuschlsee'], 'p3b': ['salzcity'], 'p3c': ['shelf'], 'p3d': ['cans'], 'p3e': ['truck'],
+ 'p4a': ['ibiza', 'ibtown'], 'p4b': ['ibclub'], 'p4c': ['cliff'], 'p4d': ['shelf'], 'p4e': ['paris'], 'p4f': ['ecj'],
+ 'p5a': ['flugtag', 'airrace'], 'p5b': ['jaguar', 'rb1'], 'p5c': ['minardi', 'salzburg', 'leipzig'], 'p5d': ['xf', 'tororosso', 'at'], 'p5e': ['rb9', 'mk'], 'p5f': ['vettelcar', 'rb7'],
+ 'p6a': ['hangar'], 'p6b': ['stratos2', 'balloon2'], 'p6d': ['roswell', 'stratos1'],
+ 'p7a': ['courtny'], 'p7b': ['coffee'], 'p7c': ['nyrb'], 'p7d': ['cans'],
+ 'p8a': ['chao'], 'p8b': ['bkknight', 'ferrari'], 'p8c': ['thpolice'], 'p8d': ['sukhumvit'], 'p8f': ['bkknight'],
+ 'p9a': ['hangar2', 'cota'], 'p9b': ['hq', 'ring'], 'p9c': ['h7in', 'flybulls'], 'p9e': ['bkkst', 'rb18'], 'p9f': ['vetcar10'],
+ 'r1': ['chao', ('mur', ['b', -1.1]), ('cans', ['c', -.9]), ('ibtown', ['d', -.7]), ('stratos1', ['e', -.9]), ('shelf', ['f', -1.1])], 'r2': ['hq'],
+})
+
 PARTS = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10}
 
 def parts_js():
@@ -266,5 +282,6 @@ if __name__ == '__main__':
     shots_json()
     for a in sys.argv[1:]:
         n = int(a); build(PARTS[n], f'rs_p{n}', quiet=True)
+        pplan.apply(PARTS[n], json.load(open(f'{ROOT}/rm/src/rs_p{n}.json')), PLAN); build(PARTS[n], f'rs_p{n}', quiet=True)
         polish(PARTS[n], json.load(open(f'{ROOT}/rm/src/rs_p{n}.json'))); build(PARTS[n], f'rs_p{n}', quiet=True)
     parts_js()

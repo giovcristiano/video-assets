@@ -8,6 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tl import S, build, ROOT
 from bk import *
 from polish import polish
+import pplan
 
 def Q(text, by, at=.25, s=60, **kw): return Z('zwords', text=text, by=by, at=at, s=s, wt=400, **kw)
 def W(text, at=.25, s=78, **kw): return Z('zwords', text=text, at=at, s=s, **kw)
@@ -80,7 +81,7 @@ P2 = [
 ]
 
 P3 = [
- CH(3, 'On Hold', 'Can you [[walk away]] from a signed deal?', None),
+ CH(3, 'On Hold', 'Can you [[walk away]] from a signed deal?', PH('tw_market'), b=.4, what='Market Street, San Francisco'),
  B('p3a', ['p3_01', 'p3_02'], gaps=[.45], post=.4, cues={'e': 'Eighteen', 'h': ('p3_02', 'temporarily')}, flat=True,
    els=[Z('count', n=18, at=['e', -.4], dur=1.3, label='days', from_='25 April: signed', to='13 May: a new post', out=['h', -1.4]),
         Q('"[[temporarily on hold]]"', 'Elon Musk, post of 13 May 2022, on the deal', at=['h', -.8], s=104)]),
@@ -139,7 +140,7 @@ P5 = [
 ]
 
 P6 = [
- CH(6, 'The Cuts', 'How many people does Twitter [[need]]?', None),
+ CH(6, 'The Cuts', 'How many people does Twitter [[need]]?', PH('tw_cubicle'), b=.4, what='empty office cubicles (not Twitter\'s)'),
  B('p6a', ['p6_01', 'p6_02'], gaps=[.45], post=.6, cues={'e': '7,500', 'w': ('p6_02', 'week'), 'c': ('p6_02', '3,700')}, flat=True,
    els=[Z('crowd', at=['e', -1.0], cutAt=['c', -.8], cut=3700, cutLabel='about 3,700 cut, a week after the deal closed', note='one dot = 50 people · CBS News, Bloomberg')]),
  B('p6b', ['p6_03', 'p6_04'], gaps=[.45], post=.5, cues={'r': 'reason', 'n': ('p6_04', 'no choice'), 'm': ('p6_04', '$4 million')}, flat=True,
@@ -230,6 +231,21 @@ P10 = [
  S('end', hold=1.5, enter='fade', comp='rs_black'),
 ]
 
+def _p(d): return {k: [(('tw_' + x) if isinstance(x, str) else ('tw_' + x[0], x[1])) for x in v] for k, v in d.items()}
+PLAN = _p({
+ 'co1': ['hq', 'sink'], 'co2': ['sign'], 'co3': ['sfsky'], 'co4': ['hq_bare'],
+ 'p1a': ['phone'], 'p1b': ['hq'], 'p1c': ['market'],
+ 'p2a': ['laptop'], 'p2b': ['gg'], 'p2c': ['wallst'], 'p2d': ['nyc'], 'p2e': ['civic'],
+ 'p3a': ['laptop'], 'p3b': ['server'], 'p3c': ['market'], 'p3d': ['tesla', 'frem', 'giga', 'models', 'cyber'], 'p3e': ['hq'],
+ 'p4a': ['wilmington', 'court'], 'p4b': ['rodney'], 'p4c': ['gavel'], 'p4d': ['court'],
+ 'p5a': ['sign'], 'p5b': ['cubicle'], 'p5c': ['sfsky'], 'p5d': ['gm', 'tsq2'],
+ 'p6b': ['cubicle'], 'p6c': ['phone'], 'p6d': ['laptop'], 'p6e': ['macys', 'chipotle'], 'p6f': ['cubicle'], 'p6g': ['market'],
+ 'p7a': ['hq_bare'], 'p7b': ['cafe'], 'p7c': ['disney', 'apple', 'appst'], 'p7d': ['nyc', 'lincoln', 'colcirc'], 'p7e': ['nytb'],
+ 'p8a': ['dcenter', 'memphis', 'server'], 'p8b': ['hq_bare'], 'p8c': ['tsq2'], 'p8d': ['falcon', 'spacex', 'starship', 'hawthorne', 'merlin'],
+ 'p9a': ['sec', 'dc'], 'p9b': ['wallst'], 'p9c': ['sec'], 'p9d': ['dc', 'gavel'],
+ 'r1': ['phone', ('laptop', ['b', -.8]), ('court', ['c', -1.2]), ('cubicle', ['d', -1.2]), ('hq_bare', ['e', -1.0]), ('fh', ['f', -1.6])], 'r2': ['sign'],
+})
+
 PARTS = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9, 10: P10}
 
 def parts_js():
@@ -243,5 +259,6 @@ if __name__ == '__main__':
     shots_json()
     for a in sys.argv[1:]:
         n = int(a); build(PARTS[n], f'rs_p{n}', quiet=True)
+        pplan.apply(PARTS[n], json.load(open(f'{ROOT}/rm/src/rs_p{n}.json')), PLAN); build(PARTS[n], f'rs_p{n}', quiet=True)
         polish(PARTS[n], json.load(open(f'{ROOT}/rm/src/rs_p{n}.json'))); build(PARTS[n], f'rs_p{n}', quiet=True)
     parts_js()

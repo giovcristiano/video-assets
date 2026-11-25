@@ -1,5 +1,5 @@
 {
- "total": 65.411,
+ "total": 69.781,
  "scenes": [
   {
    "name": "part2",
@@ -35,17 +35,17 @@
       "ph": 460,
       "pos": "50% 22%",
       "note": "TechCrunch \u00b7 CC BY 2.0",
-      "at": 0.0,
+      "at": 0.82,
       "s": 76,
       "tw": 900,
-      "out": 4.092
+      "out": 5.192
      },
      {
       "k": "znum",
       "to": 54.2,
       "dec": 2,
       "pre": "$",
-      "at": 4.542,
+      "at": 5.642,
       "dur": 1.0,
       "s": 320,
       "cap": "for every share",
@@ -55,18 +55,28 @@
       ]
      }
     ],
-    "seed": 8
+    "seed": 8,
+    "bg": {
+     "src": "tw_laptop",
+     "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
    "start": 9.0,
-   "dur": 8.862,
+   "dur": 9.962,
    "cues": {
-    "d": 0.22,
-    "t": 3.4,
-    "p": 5.342,
-    "L_p2_01": 0.0,
-    "E_p2_01": 4.362,
-    "L_p2_02": 4.812,
-    "E_p2_02": 8.462
+    "d": 1.32,
+    "t": 4.5,
+    "p": 6.442,
+    "L_p2_01": 1.1,
+    "E_p2_01": 5.462,
+    "L_p2_02": 5.912,
+    "E_p2_02": 9.562
    },
    "enter": "cut",
    "lines": [
@@ -76,16 +86,16 @@
    "snd": [
     [
      "ui",
-     9.0
+     9.82
     ],
     [
      "roll",
-     13.542,
-     14.542
+     14.642,
+     15.642
     ],
     [
      "land",
-     14.542
+     15.642
     ]
    ]
   },
@@ -98,7 +108,7 @@
       "k": "zwords",
       "text": "\"This is my [[best and final offer]].\"",
       "by": "Elon Musk, letter to Twitter's board, 13 April 2022",
-      "at": 0.25,
+      "at": 1.92,
       "s": 78,
       "wt": 400,
       "out": 4.78
@@ -113,9 +123,21 @@
      }
     ],
     "seed": 9,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_gg",
+     "cap": "the Golden Gate Bridge \u00b7 Frank Schulenburg \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.62
+    }
    },
-   "start": 17.862,
+   "start": 18.962,
    "dur": 9.9,
    "cues": {
     "b": 2.42,
@@ -141,21 +163,21 @@
      {
       "k": "zdate",
       "text": "25 April 2022",
-      "at": 0.43,
+      "at": 1.5,
       "s": 150,
       "sub": "Twitter says yes",
       "subAt": [
        "y",
        -0.3
       ],
-      "out": 2.81
+      "out": 3.88
      },
      {
       "k": "znum",
       "to": 44,
       "pre": "$",
       "unit": "B",
-      "at": 3.26,
+      "at": 4.33,
       "dur": 1.0,
       "s": 320,
       "cap": "in cash",
@@ -163,12 +185,12 @@
        "t",
        0.5
       ],
-      "out": 6.55
+      "out": 7.62
      },
      {
       "k": "bars",
       "title": "price per share",
-      "at": 7.0,
+      "at": 8.07,
       "lw": 560,
       "items": [
        {
@@ -198,25 +220,28 @@
     "bg": {
      "src": "tw_wallst",
      "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
-     "b": 0.16,
+     "b": 0.26,
      "zoom": [
-      1.04,
+      1.03,
       1.1
-     ]
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
     }
    },
-   "start": 27.762,
-   "dur": 12.99,
+   "start": 28.862,
+   "dur": 14.06,
    "cues": {
-    "y": 1.83,
-    "t": 4.06,
-    "p": 8.0,
-    "L_p2_04": 0.0,
-    "E_p2_04": 2.45,
-    "L_p2_05": 2.9,
-    "E_p2_05": 7.13,
-    "L_p2_06": 7.63,
-    "E_p2_06": 12.49
+    "y": 2.9,
+    "t": 5.13,
+    "p": 9.07,
+    "L_p2_04": 1.07,
+    "E_p2_04": 3.52,
+    "L_p2_05": 3.97,
+    "E_p2_05": 8.2,
+    "L_p2_06": 8.7,
+    "E_p2_06": 13.56
    },
    "enter": "cut",
    "lines": [
@@ -227,24 +252,24 @@
    "snd": [
     [
      "ui",
-     28.192
+     30.362
     ],
     [
      "roll",
-     31.022,
-     32.022
+     33.192,
+     34.192
     ],
     [
      "land",
-     32.022
+     34.192
     ],
     [
      "ui",
-     34.962
+     37.132
     ],
     [
      "ui",
-     35.462
+     37.632
     ]
    ]
   },
@@ -255,7 +280,7 @@
     "els": [
      {
       "k": "split",
-      "at": 0.26,
+      "at": 1.36,
       "title": "how he would pay",
       "parts": [
        {
@@ -282,15 +307,27 @@
      }
     ],
     "seed": 11,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_nyc",
+     "cap": "Manhattan \u00b7 Dmitry Avdeev \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.06
+    }
    },
-   "start": 40.752,
-   "dur": 8.21,
+   "start": 42.922,
+   "dur": 9.31,
    "cues": {
-    "d": 1.46,
-    "e": 5.69,
-    "L_p2_07": 0.0,
-    "E_p2_07": 7.71
+    "d": 2.56,
+    "e": 6.79,
+    "L_p2_07": 1.1,
+    "E_p2_07": 8.81
    },
    "enter": "cut",
    "lines": [
@@ -299,15 +336,15 @@
    "snd": [
     [
      "ui",
-     41.012
+     44.282
     ],
     [
      "pop",
-     41.512
+     44.782
     ],
     [
      "pop",
-     45.642
+     48.912
     ]
    ]
   },
@@ -326,7 +363,7 @@
       "ph": 460,
       "pos": "50% 25%",
       "note": "Minist\u00e9rio das Comunica\u00e7\u00f5es \u00b7 CC BY 2.0",
-      "at": 0.37,
+      "at": 1.47,
       "s": 72,
       "tw": 1000,
       "quote": "\"[[Free speech]] is the bedrock of a functioning democracy\"",
@@ -335,31 +372,43 @@
        -0.4
       ],
       "qs": 48,
-      "out": 7.02
+      "out": 8.12
      },
      {
       "k": "zwords",
       "text": "\"the digital [[town square]]\"",
       "by": "what he called Twitter, in the same announcement",
-      "at": 7.47,
+      "at": 8.57,
       "s": 92,
       "wt": 400
      }
     ],
-    "seed": 12
+    "seed": 12,
+    "bg": {
+     "src": "tw_civic",
+     "cap": "San Francisco City Hall and Civic Center \u00b7 Dllu \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.17
+    }
    },
-   "start": 48.962,
-   "dur": 10.24,
+   "start": 52.232,
+   "dur": 11.34,
    "cues": {
-    "w": 1.57,
-    "f": 3.13,
-    "t": 8.57,
-    "L_p2_08": 0.0,
-    "E_p2_08": 2.65,
-    "L_p2_09": 3.1,
-    "E_p2_09": 6.43,
-    "L_p2_10": 6.93,
-    "E_p2_10": 9.64
+    "w": 2.67,
+    "f": 4.23,
+    "t": 9.67,
+    "L_p2_08": 1.1,
+    "E_p2_08": 3.75,
+    "L_p2_09": 4.2,
+    "E_p2_09": 7.53,
+    "L_p2_10": 8.03,
+    "E_p2_10": 10.74
    },
    "enter": "cut",
    "lines": [
@@ -370,7 +419,7 @@
    "snd": [
     [
      "ui",
-     49.332
+     53.702
     ]
    ]
   },
@@ -406,7 +455,7 @@
     "seed": 13,
     "flat": true
    },
-   "start": 59.202,
+   "start": 63.572,
    "dur": 4.259,
    "cues": {
     "s": 0.75,
@@ -421,11 +470,11 @@
    "snd": [
     [
      "tick",
-     59.452
+     63.822
     ],
     [
      "tick",
-     61.092
+     65.462
     ]
    ]
   },
@@ -433,7 +482,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 63.461,
+   "start": 67.831,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -444,88 +493,88 @@
  "lines": [
   {
    "id": "p2_01",
-   "start": 9.0,
+   "start": 10.1,
    "dur": 4.362,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_01.wav",
    "text": "On the 13th of April, he wrote to the chair of Twitter's board, Bret Taylor."
   },
   {
    "id": "p2_02",
-   "start": 13.812,
+   "start": 14.912,
    "dur": 3.65,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_02.wav",
    "text": "He offered $54.20 for every share."
   },
   {
    "id": "p2_03",
-   "start": 17.862,
+   "start": 18.962,
    "dur": 4.19,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_03.wav",
    "text": "And he added one line. \"This is my best and final offer.\""
   },
   {
    "id": "p2_03b",
-   "start": 22.552,
+   "start": 23.652,
    "dur": 4.61,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_03b.wav",
    "text": "He wrote that Twitter had \"extraordinary potential\". \"I will unlock it.\""
   },
   {
    "id": "p2_04",
-   "start": 27.762,
+   "start": 29.932,
    "dur": 2.45,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_04.wav",
    "text": "Twelve days later, Twitter said yes."
   },
   {
    "id": "p2_05",
-   "start": 30.662,
+   "start": 32.832,
    "dur": 4.23,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_05.wav",
    "text": "The total came to about $44 billion, in cash."
   },
   {
    "id": "p2_06",
-   "start": 35.392,
+   "start": 37.562,
    "dur": 4.86,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_06.wav",
    "text": "That was 38% more than the shares had been worth before anyone knew he was buying."
   },
   {
    "id": "p2_07",
-   "start": 40.752,
+   "start": 44.022,
    "dur": 7.71,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_07.wav",
    "text": "To pay for it, he lined up $25.5 billion of debt and margin loans, and about $21 billion of equity."
   },
   {
    "id": "p2_08",
-   "start": 48.962,
+   "start": 53.332,
    "dur": 2.65,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_08.wav",
    "text": "In the announcement, he explained why he wanted it."
   },
   {
    "id": "p2_09",
-   "start": 52.062,
+   "start": 56.432,
    "dur": 3.33,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_09.wav",
    "text": "\"Free speech is the bedrock of a functioning democracy.\""
   },
   {
    "id": "p2_10",
-   "start": 55.892,
+   "start": 60.262,
    "dur": 2.71,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_10.wav",
    "text": "He called Twitter \"the digital town square\"."
   },
   {
    "id": "p2_11",
-   "start": 59.202,
+   "start": 63.572,
    "dur": 3.359,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_11.wav",
    "text": "The contract was signed. All that was left was to pay."
   }
  ],
- "t0": 77.617
+ "t0": 83.087
 }

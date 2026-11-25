@@ -494,7 +494,13 @@ def _newfilm(tree, pre):
     ph = json.load(open(f'/home/claude/{tree}/h1/photos.json'))
     blob = ''.join(json.dumps(tl) for _, tl, _ in P)
     used = [k for k in ph if re.search(r'\b' + k + r'\b', blob)]
-    plist = '; '.join(f"{ph[k].get('what', k)}: {ph[k]['credit'].replace(' · ', ', ')}" for k in sorted(used))
+    full = '; '.join(f"{ph[k].get('what', k)}: {ph[k]['credit'].replace(' · ', ', ')}" for k in sorted(used))
+    by = {}
+    for k in sorted(used):
+        a, l = ph[k]['credit'].rsplit(' · ', 1); by.setdefault(l, [])
+        if a not in by[l]: by[l].append(a)
+    plist = f'{len(used)} photographs, credited one by one in the pinned comment thread. By licence: ' + '; '.join(f"{l}: {', '.join(v)}" for l, v in sorted(by.items()))
+    src = src + ['', 'Photographs (what each shows, who made it, licence): ' + full + '.']
     def at(pat):
         for _n, _tl, _o in P:
             for _ln in _tl['lines']:
@@ -534,7 +540,7 @@ FILMS['redbull'] = dict(
                  f"Felix Baumgartner ({_rbt('Felix Baumgartner')}), Vorayuth Yoovidhya ({_rbt('Vorayuth Yoovidhya')})"),
 )
 FILMS['redbull']['photos'] = (
-    'IMAGES\nPhotographs (licence after each name): ' + rb_photo_list + '.\n'
+    'IMAGES\n' + rb_photo_list + '.\n'
     'Diagrams (the altitude scale, the ownership bar, the cans, the price tags) are original illustrations. Logos are the companies\' own marks, used only to identify them.')
 FILMS['redbull']['sources'] = (
     'SOURCES\nRed Bull\'s own company profile and its Stratos pages; the YouTube Official Blog; formula1.com; Bloomberg Businessweek (2011, as carried by NBC News) for Dietrich Mateschitz\'s quotes; '
@@ -569,7 +575,7 @@ FILMS['twitter'] = dict(
                  f"xAI, said ex-A-I ({_twt('xAI, had acquired X')}), SEC ({_twt('the SEC sued')})"),
 )
 FILMS['twitter']['photos'] = (
-    'IMAGES\nPhotographs (licence after each name): ' + tw_photo_list + '.\n'
+    'IMAGES\n' + tw_photo_list + '.\n'
     'Posts are set in an original card with the words as the cited sources quote them; they are not captures of the posts. No Twitter bird is drawn. '
     'The crowd of dots in chapter 6 and the other diagrams are original illustrations. Logos are the companies\' own marks, used only to identify them.')
 FILMS['twitter']['sources'] = (

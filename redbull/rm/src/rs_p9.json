@@ -1,5 +1,5 @@
 {
- "total": 78.682,
+ "total": 82.302,
  "scenes": [
   {
    "name": "part9",
@@ -29,18 +29,18 @@
       "k": "zdate",
       "top": "Dietrich Mateschitz, 1944 to 2022",
       "text": "22 October 2022",
-      "at": 1.18,
+      "at": 1.5,
       "s": 140,
       "sub": "aged 78",
       "subAt": [
        "a",
        -0.3
       ],
-      "out": 6.88
+      "out": 7.2
      },
      {
       "k": "zlist",
-      "at": 7.33,
+      "at": 7.65,
       "w": 1300,
       "s": 48,
       "items": [
@@ -63,32 +63,45 @@
      }
     ],
     "seed": 48,
-    "bg": {
-     "src": "rb_hangar2",
-     "cap": "Hangar-7, Salzburg \u00b7 Morio \u00b7 CC BY-SA 4.0",
-     "b": 0.18,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "g",
-      -1.5
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_hangar2",
+      "cap": "Hangar-7, Salzburg \u00b7 Morio \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 7.05
+     },
+     {
+      "src": "rb_cota",
+      "cap": "Circuit of the Americas, Texas \u00b7 Spheroidite \u00b7 CC0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.75,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 9.0,
-   "dur": 13.19,
+   "dur": 13.51,
    "cues": {
-    "d": 1.68,
-    "a": 4.94,
-    "g": 8.43,
-    "n": 9.63,
-    "c": 11.84,
-    "L_p9_01": 0.0,
-    "E_p9_01": 5.83,
-    "L_p9_02": 6.33,
-    "E_p9_02": 12.79
+    "d": 2.0,
+    "a": 5.26,
+    "g": 8.75,
+    "n": 9.95,
+    "c": 12.16,
+    "L_p9_01": 0.32,
+    "E_p9_01": 6.15,
+    "L_p9_02": 6.65,
+    "E_p9_02": 13.11
    },
    "enter": "cut",
    "lines": [
@@ -98,15 +111,15 @@
    "snd": [
     [
      "ui",
-     10.18
+     10.5
     ],
     [
      "tick",
-     16.53
+     16.85
     ],
     [
      "tick",
-     18.23
+     18.55
     ]
    ]
   },
@@ -120,7 +133,7 @@
       "type": "Heir",
       "title": "Mark Mateschitz",
       "icon": "doc",
-      "at": 0.0,
+      "at": 0.64,
       "rows": [
        {
         "k": "Inherited",
@@ -147,23 +160,23 @@
         ]
        }
       ],
-      "out": 5.11
+      "out": 6.21
      },
      {
       "k": "zwords",
       "text": "\"I will concentrate on my role as a [[shareholder]]\"",
       "by": "Mark Mateschitz, November 2022 (Fortune)",
-      "at": 5.56,
+      "at": 6.66,
       "s": 70,
       "wt": 400,
-      "out": 10.6
+      "out": 11.7
      },
      {
       "k": "znum",
       "to": 615,
       "pre": "$",
       "unit": "M",
-      "at": 11.1,
+      "at": 12.2,
       "dur": 1.1,
       "s": 300,
       "cap": "his dividend the year after",
@@ -179,22 +192,46 @@
      }
     ],
     "seed": 49,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_hq",
+      "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 8.5
+     },
+     {
+      "src": "rb_ring",
+      "cap": "the Red Bull Ring, Austria, from orbit \u00b7 Planet Labs, Inc. \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.2,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 22.19,
-   "dur": 15.3,
+   "start": 22.51,
+   "dur": 16.4,
    "cues": {
-    "p": 0.24,
-    "m": 2.09,
-    "j": 5.01,
-    "q": 6.56,
-    "d": 12.0,
-    "L_p9_03": 0.0,
-    "E_p9_03": 3.59,
-    "L_p9_04": 4.09,
-    "E_p9_04": 8.97,
-    "L_p9_05": 9.47,
-    "E_p9_05": 14.8
+    "p": 1.34,
+    "m": 3.19,
+    "j": 6.11,
+    "q": 7.66,
+    "d": 13.1,
+    "L_p9_03": 1.1,
+    "E_p9_03": 4.69,
+    "L_p9_04": 5.19,
+    "E_p9_04": 10.07,
+    "L_p9_05": 10.57,
+    "E_p9_05": 15.9
    },
    "enter": "cut",
    "lines": [
@@ -205,28 +242,28 @@
    "snd": [
     [
      "ui",
-     22.19
+     23.15
     ],
     [
      "tick",
-     22.13
+     23.55
     ],
     [
      "tick",
-     25.18
+     26.6
     ],
     [
      "tick",
-     26.8
+     28.22
     ],
     [
      "roll",
-     33.29,
-     34.39
+     34.71,
+     35.81
     ],
     [
      "land",
-     34.39
+     35.81
     ]
    ]
   },
@@ -238,40 +275,57 @@
      {
       "k": "zwords",
       "text": "never sold shares\n[[to the public]]",
-      "at": 0.11,
+      "at": 1.21,
       "s": 84,
-      "out": 3.88
+      "out": 4.98
      },
      {
       "k": "zwords",
       "text": "\"It's not a question of money. It's a question of [[fun]].\"",
       "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
-      "at": 4.33,
+      "at": 5.43,
       "s": 74,
       "wt": 400
      }
     ],
     "seed": 50,
-    "bg": {
-     "src": "rb_hq",
-     "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
-     "b": 0.15,
-     "zoom": [
-      1.04,
-      1.1
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_h7in",
+      "cap": "inside Hangar-7, Salzburg \u00b7 Keule1978 \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.91,
+      "out": 4.89
+     },
+     {
+      "src": "rb_flybulls",
+      "cap": "the Flying Bulls in formation \u00b7 Peng Chen \u00b7 CC BY-SA 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.59,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 37.49,
-   "dur": 8.08,
+   "start": 38.91,
+   "dur": 9.18,
    "cues": {
-    "n": 0.71,
-    "m": 5.43,
-    "f": 6.82,
-    "L_p9_06": 0.0,
-    "E_p9_06": 4.07,
-    "L_p9_07": 4.57,
-    "E_p9_07": 7.38
+    "n": 1.81,
+    "m": 6.53,
+    "f": 7.92,
+    "L_p9_06": 1.1,
+    "E_p9_06": 5.17,
+    "L_p9_07": 5.67,
+    "E_p9_07": 8.48
    },
    "enter": "cut",
    "lines": [
@@ -335,7 +389,7 @@
     "seed": 51,
     "flat": true
    },
-   "start": 45.57,
+   "start": 48.09,
    "dur": 14.67,
    "cues": {
     "a": 1.83,
@@ -358,30 +412,30 @@
    "snd": [
     [
      "roll",
-     46.5,
-     47.7
+     49.02,
+     50.22
     ],
     [
      "land",
-     47.7
+     50.22
     ],
     [
      "roll",
-     51.03,
-     52.83
+     53.55,
+     55.35
     ],
     [
      "land",
-     52.83
+     55.35
     ],
     [
      "roll",
-     56.83,
-     57.93
+     59.35,
+     60.45
     ],
     [
      "land",
-     57.93
+     60.45
     ]
    ]
   },
@@ -477,21 +531,32 @@
      }
     ],
     "seed": 52,
-    "bg": {
-     "src": "rb_cans",
-     "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
-     "b": 0.16,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "c",
-      -0.3
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_bkkst",
+      "cap": "traffic in Bangkok \u00b7 kallerna \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 5.56
+     },
+     {
+      "src": "rb_rb18",
+      "cap": "the Red Bull RB18, 2022 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.26,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 60.24,
+   "start": 62.76,
    "dur": 10.53,
    "cues": {
     "t": 0.95,
@@ -500,7 +565,7 @@
     "m": 5.25,
     "j": 6.15,
     "s": 9.26,
-    "L_p9_11": 0.0,
+    "L_p9_11": -0.0,
     "E_p9_11": 3.05,
     "L_p9_12": 3.55,
     "E_p9_12": 10.13
@@ -513,31 +578,31 @@
    "snd": [
     [
      "ui",
-     60.39
+     62.91
     ],
     [
      "ui",
-     62.95
+     65.47
     ],
     [
      "whoosh1",
-     63.35
+     65.87
     ],
     [
      "tick",
-     63.85
+     66.37
     ],
     [
      "tick",
-     64.4
+     66.92
     ],
     [
      "tick",
-     65.19
+     67.71
     ],
     [
      "tick",
-     66.09
+     68.61
     ]
    ]
   },
@@ -549,29 +614,39 @@
      {
       "k": "zwords",
       "text": "he never claimed that\n[[taste]] was the point",
-      "at": 0.0,
+      "at": 0.75,
       "s": 84,
-      "out": 2.4
+      "out": 3.5
      },
      {
       "k": "zwords",
       "text": "he made sure you had\n[[heard of it]]",
-      "at": 2.85,
+      "at": 3.95,
       "s": 100
      }
     ],
     "seed": 53,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "rb_vetcar10",
+     "cap": "the Red Bull RB6, Korean Grand Prix, 2010 \u00b7 LG Electronics \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 70.77,
-   "dur": 5.962,
+   "start": 73.29,
+   "dur": 7.062,
    "cues": {
-    "t": 0.95,
-    "h": 3.85,
-    "L_p9_13": -0.0,
-    "E_p9_13": 2.2,
-    "L_p9_14": 2.9,
-    "E_p9_14": 4.562
+    "t": 2.05,
+    "h": 4.95,
+    "L_p9_13": 1.1,
+    "E_p9_13": 3.3,
+    "L_p9_14": 4.0,
+    "E_p9_14": 5.662
    },
    "enter": "cut",
    "lines": [
@@ -584,7 +659,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 76.732,
+   "start": 80.352,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -595,102 +670,102 @@
  "lines": [
   {
    "id": "p9_01",
-   "start": 9.0,
+   "start": 9.32,
    "dur": 5.83,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_01.wav",
    "text": "Dietrich Mateschitz died on the 22nd of October, 2022. He was 78."
   },
   {
    "id": "p9_02",
-   "start": 15.33,
+   "start": 15.65,
    "dur": 6.46,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_02.wav",
    "text": "The news was announced at the United States Grand Prix. The next day, his team won the constructors' championship."
   },
   {
    "id": "p9_03",
-   "start": 22.19,
+   "start": 23.61,
    "dur": 3.59,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_03.wav",
    "text": "His 49% passed to his son, Mark, who was 30."
   },
   {
    "id": "p9_04",
-   "start": 26.28,
+   "start": 27.7,
    "dur": 4.88,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_04.wav",
    "text": "Mark gave up his job at the company. \"I will concentrate on my role as a shareholder.\""
   },
   {
    "id": "p9_05",
-   "start": 31.66,
+   "start": 33.08,
    "dur": 5.33,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_05.wav",
    "text": "The year after, that role paid him a dividend of $615 million."
   },
   {
    "id": "p9_06",
-   "start": 37.49,
+   "start": 40.01,
    "dur": 4.07,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_06.wav",
    "text": "His father had never sold shares to the public, and he had explained why."
   },
   {
    "id": "p9_07",
-   "start": 42.06,
+   "start": 44.58,
    "dur": 2.81,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_07.wav",
    "text": "\"It's not a question of money. It's a question of fun.\""
   },
   {
    "id": "p9_08",
-   "start": 45.57,
+   "start": 48.09,
    "dur": 4.17,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_08.wav",
    "text": "In 2010, Red Bull sold 4.2 billion cans."
   },
   {
    "id": "p9_09",
-   "start": 50.24,
+   "start": 52.76,
    "dur": 6.05,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_09.wav",
    "text": "In 2025, it sold nearly 14 billion, in 178 countries."
   },
   {
    "id": "p9_10",
-   "start": 56.79,
+   "start": 59.31,
    "dur": 2.85,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_10.wav",
    "text": "Its turnover passed 12 billion euros."
   },
   {
    "id": "p9_11",
-   "start": 60.24,
+   "start": 62.76,
    "dur": 3.05,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_11.wav",
    "text": "The drink began as a tonic for labourers in Thailand."
   },
   {
    "id": "p9_12",
-   "start": 63.79,
+   "start": 66.31,
    "dur": 6.58,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_12.wav",
    "text": "The can, the price, the teams and the jump were all added later, by a man who used to sell toothpaste."
   },
   {
    "id": "p9_13",
-   "start": 70.77,
+   "start": 74.39,
    "dur": 2.2,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_13.wav",
    "text": "He never claimed that taste was the point."
   },
   {
    "id": "p9_14",
-   "start": 73.67,
+   "start": 77.29,
    "dur": 1.662,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_14.wav",
    "text": "He made sure you had heard of it."
   }
  ],
- "t0": 580.469
+ "t0": 610.939
 }

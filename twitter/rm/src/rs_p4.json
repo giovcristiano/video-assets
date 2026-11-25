@@ -1,5 +1,5 @@
 {
- "total": 61.259,
+ "total": 62.839,
  "scenes": [
   {
    "name": "part4",
@@ -28,21 +28,21 @@
      {
       "k": "zdate",
       "text": "12 July 2022",
-      "at": 0.0,
+      "at": 0.73,
       "s": 160,
       "sub": "Twitter sues Elon Musk",
       "subAt": [
        "s",
        -0.4
       ],
-      "out": 2.72
+      "out": 3.82
      },
      {
       "k": "obj",
       "type": "Court",
       "title": "Delaware's Court of Chancery",
       "icon": "scale",
-      "at": 3.17,
+      "at": 4.27,
       "rows": [
        {
         "k": "Where",
@@ -65,31 +65,42 @@
      }
     ],
     "seed": 19,
-    "bg": {
-     "src": "tw_wilmington",
-     "cap": "Wilmington, Delaware \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "d",
-      -0.7
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_wilmington",
+      "cap": "Wilmington, Delaware \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 5.27
+     },
+     {
+      "src": "tw_court",
+      "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.97,
+      "fade": 0.8
+     }
+    ]
    },
    "start": 9.0,
-   "dur": 8.85,
+   "dur": 9.95,
    "cues": {
-    "f": 0.03,
-    "s": 1.59,
-    "d": 3.67,
-    "c": 6.23,
-    "L_p4_01": 0.0,
-    "E_p4_01": 2.53,
-    "L_p4_02": 2.98,
-    "E_p4_02": 8.45
+    "f": 1.13,
+    "s": 2.69,
+    "d": 4.77,
+    "c": 7.33,
+    "L_p4_01": 1.1,
+    "E_p4_01": 3.63,
+    "L_p4_02": 4.08,
+    "E_p4_02": 9.55
    },
    "enter": "cut",
    "lines": [
@@ -99,19 +110,19 @@
    "snd": [
     [
      "ui",
-     9.0
+     9.73
     ],
     [
      "ui",
-     12.17
+     13.27
     ],
     [
      "tick",
-     12.47
+     13.57
     ],
     [
      "tick",
-     14.33
+     15.43
     ]
    ]
   },
@@ -170,9 +181,19 @@
      }
     ],
     "seed": 20,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_rodney",
+     "cap": "Rodney Square, Wilmington, Delaware \u00b7 Tim Kiser \u00b7 CC BY-SA 2.5",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 17.85,
+   "start": 18.95,
    "dur": 13.715,
    "cues": {
     "r": 2.4,
@@ -194,37 +215,37 @@
    "snd": [
     [
      "paper",
-     17.85
+     18.95
     ],
     [
      "type",
-     19.65,
+     20.75,
      1.5619999999999998,
      14
     ],
     [
      "type",
-     25.41,
+     26.51,
      1.034,
      14
     ],
     [
      "type",
-     29.065,
+     30.165,
      1.034,
      14
     ],
     [
      "mark",
-     20.85
+     21.95
     ],
     [
      "mark",
-     26.81
+     27.91
     ],
     [
      "mark",
-     29.965
+     31.065
     ]
    ]
   },
@@ -236,7 +257,7 @@
      {
       "k": "zwords",
       "text": "an order making him\n[[buy the company]]",
-      "at": 0.25,
+      "at": 2.02,
       "s": 92,
       "top": "what Twitter asked the court for",
       "out": 4.24
@@ -265,15 +286,27 @@
       ]
      }
     ],
-    "seed": 21
+    "seed": 21,
+    "bg": {
+     "src": "tw_gavel",
+     "cap": "a gavel \u00b7 Joe Gratz \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.72
+    }
    },
-   "start": 31.565,
+   "start": 32.665,
    "dur": 9.66,
    "cues": {
     "o": 2.62,
     "m": 4.99,
     "f": 8.1,
-    "L_p4_06": 0.0,
+    "L_p4_06": -0.0,
     "E_p4_06": 4.46,
     "L_p4_07": 4.96,
     "E_p4_07": 9.16
@@ -286,11 +319,11 @@
    "snd": [
     [
      "tick",
-     36.455
+     37.555
     ],
     [
      "tick",
-     38.265
+     39.365
     ]
    ]
   },
@@ -302,10 +335,10 @@
      {
       "k": "zwords",
       "text": "shareholders vote\n[[to accept his money]]",
-      "at": 0.25,
+      "at": 1.5,
       "s": 88,
       "top": "13 September 2022",
-      "out": 3.41
+      "out": 3.89
      },
      {
       "k": "zwho",
@@ -317,23 +350,35 @@
       "ph": 480,
       "pos": "50% 22%",
       "note": "Eric Crossan \u00b7 CC BY-SA 4.0",
-      "at": 3.86,
+      "at": 4.34,
       "s": 62,
       "tw": 980
      }
     ],
-    "seed": 22
+    "seed": 22,
+    "bg": {
+     "src": "tw_court",
+     "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
-   "start": 41.225,
-   "dur": 7.22,
+   "start": 42.325,
+   "dur": 7.7,
    "cues": {
-    "s": 0.17,
-    "v": 2.02,
-    "t": 5.16,
-    "L_p4_08": 0.0,
-    "E_p4_08": 3.53,
-    "L_p4_09": 4.03,
-    "E_p4_09": 6.82
+    "s": 0.65,
+    "v": 2.5,
+    "t": 5.64,
+    "L_p4_08": 0.48,
+    "E_p4_08": 4.01,
+    "L_p4_09": 4.51,
+    "E_p4_09": 7.3
    },
    "enter": "cut",
    "lines": [
@@ -343,7 +388,7 @@
    "snd": [
     [
      "ui",
-     45.085
+     46.665
     ]
    ]
   },
@@ -390,14 +435,14 @@
     "seed": 23,
     "flat": true
    },
-   "start": 48.445,
+   "start": 50.025,
    "dur": 10.864,
    "cues": {
     "n": 0.16,
     "a": 3.95,
     "j": 6.94,
     "d": 7.93,
-    "L_p4_10": 0.0,
+    "L_p4_10": -0.0,
     "E_p4_10": 6.32,
     "L_p4_11": 6.82,
     "E_p4_11": 9.964
@@ -410,15 +455,15 @@
    "snd": [
     [
      "tick",
-     50.995
+     52.575
     ],
     [
      "tick",
-     48.405
+     49.985
     ],
     [
      "tick",
-     55.875
+     57.455
     ]
    ]
   },
@@ -426,7 +471,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 59.309,
+   "start": 60.889,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -437,81 +482,81 @@
  "lines": [
   {
    "id": "p4_01",
-   "start": 9.0,
+   "start": 10.1,
    "dur": 2.53,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_01.wav",
    "text": "Four days later, Twitter sued him."
   },
   {
    "id": "p4_02",
-   "start": 11.98,
+   "start": 13.08,
    "dur": 5.47,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_02.wav",
    "text": "It filed in Delaware's Court of Chancery, where disputes over contracts like this one are decided."
   },
   {
    "id": "p4_03",
-   "start": 17.85,
+   "start": 18.95,
    "dur": 6.31,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_03.wav",
    "text": "The complaint opened bluntly. \"Musk refuses to honor his obligations to Twitter and its stockholders.\""
   },
   {
    "id": "p4_04",
-   "start": 24.61,
+   "start": 25.71,
    "dur": 3.345,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_04.wav",
    "text": "It called his exit strategy \"a model of hypocrisy\"."
   },
   {
    "id": "p4_05",
-   "start": 28.405,
+   "start": 29.505,
    "dur": 2.56,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_05.wav",
    "text": "And \"a model of bad faith\"."
   },
   {
    "id": "p4_06",
-   "start": 31.565,
+   "start": 32.665,
    "dur": 4.46,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_06.wav",
    "text": "What Twitter asked the court for was simple. An order making him buy the company."
   },
   {
    "id": "p4_07",
-   "start": 36.525,
+   "start": 37.625,
    "dur": 4.2,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_07.wav",
    "text": "Musk sued back, saying Twitter had misled him about fake accounts."
   },
   {
    "id": "p4_08",
-   "start": 41.225,
+   "start": 42.805,
    "dur": 3.53,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_08.wav",
    "text": "In September, Twitter's shareholders voted to accept his money."
   },
   {
    "id": "p4_09",
-   "start": 45.255,
+   "start": 46.835,
    "dur": 2.79,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_09.wav",
    "text": "The trial was set for the 17th of October."
   },
   {
    "id": "p4_10",
-   "start": 48.445,
+   "start": 50.025,
    "dur": 6.32,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_10.wav",
    "text": "It never happened. Two weeks before it, Musk said he would buy Twitter after all, at the original price."
   },
   {
    "id": "p4_11",
-   "start": 55.265,
+   "start": 56.845,
    "dur": 3.144,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_11.wav",
    "text": "The judge gave him until the 28th of October to close."
   }
  ],
- "t0": 203.841
+ "t0": 217.411
 }

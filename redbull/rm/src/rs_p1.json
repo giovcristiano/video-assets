@@ -1,5 +1,5 @@
 {
- "total": 90.157,
+ "total": 96.027,
  "scenes": [
   {
    "name": "co1",
@@ -75,7 +75,7 @@
     "els": [
      {
       "k": "graph",
-      "at": 0.0,
+      "at": 0.34,
       "nodes": [
        {
         "id": "y",
@@ -92,13 +92,13 @@
        }
       ],
       "edges": [],
-      "out": 0.0
+      "out": 0.64
      },
      {
       "k": "znum",
       "to": 8,
       "unit": "M",
-      "at": 0.0,
+      "at": 0.84,
       "dur": 1.0,
       "s": 320,
       "cap": "live streams on YouTube, at the same moment",
@@ -113,15 +113,25 @@
       ]
      }
     ],
-    "seed": 2
+    "seed": 2,
+    "bg": {
+     "src": "rb_ythq",
+     "cap": "YouTube's headquarters, San Bruno \u00b7 Coolcaesar \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
    "start": 10.459,
-   "dur": 5.795,
+   "dur": 6.895,
    "cues": {
-    "v": 0.44,
-    "y": 2.69,
-    "L_co03": -0.0,
-    "E_co03": 5.295
+    "v": 1.54,
+    "y": 3.79,
+    "L_co03": 1.1,
+    "E_co03": 6.395
    },
    "enter": "cut",
    "lines": [
@@ -130,16 +140,16 @@
    "snd": [
     [
      "ui",
-     9.699
+     10.799
     ],
     [
      "roll",
-     10.459,
-     11.459
+     11.299,
+     12.299
     ],
     [
      "land",
-     11.459
+     12.299
     ]
    ]
   },
@@ -179,7 +189,7 @@
     "seed": 3,
     "flat": true
    },
-   "start": 16.254,
+   "start": 17.354,
    "dur": 7.43,
    "cues": {
     "j": 0.86,
@@ -198,15 +208,15 @@
    "snd": [
     [
      "ui",
-     16.304
+     17.404
     ],
     [
      "whoosh1",
-     16.964
+     18.064
     ],
     [
      "land",
-     23.284
+     24.384
     ]
    ]
   },
@@ -217,7 +227,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.29,
+      "at": 1.39,
       "w": 1100,
       "s": 54,
       "items": [
@@ -238,30 +248,42 @@
         ]
        }
       ],
-      "out": 6.03
+      "out": 7.13
      },
      {
       "k": "zwords",
       "text": "\"Taste is of [[no importance whatsoever]]\"",
       "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
-      "at": 6.48,
+      "at": 7.58,
       "s": 74,
       "wt": 400
      }
     ],
-    "seed": 4
+    "seed": 4,
+    "bg": {
+     "src": "rb_earth",
+     "cap": "a NASA scientific balloon (not the Stratos balloon) \u00b7 NASA Goddard Space Flight Center \u00b7 public domain",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.09
+    }
    },
-   "start": 23.684,
-   "dur": 10.89,
+   "start": 24.784,
+   "dur": 11.99,
    "cues": {
-    "a": 1.19,
-    "d": 3.67,
-    "c": 6.06,
-    "t": 7.48,
-    "L_co06": 0.0,
-    "E_co06": 4.6,
-    "L_co07": 5.1,
-    "E_co07": 10.29
+    "a": 2.29,
+    "d": 4.77,
+    "c": 7.16,
+    "t": 8.58,
+    "L_co06": 1.1,
+    "E_co06": 5.7,
+    "L_co07": 6.2,
+    "E_co07": 11.39
    },
    "enter": "cut",
    "lines": [
@@ -271,11 +293,11 @@
    "snd": [
     [
      "tick",
-     24.274
+     26.474
     ],
     [
      "tick",
-     26.854
+     29.054
     ]
    ]
   },
@@ -286,7 +308,7 @@
     "els": [
      {
       "k": "graph",
-      "at": 0.89,
+      "at": 1.5,
       "nodes": [
        {
         "id": "rb",
@@ -304,11 +326,11 @@
        }
       ],
       "edges": [],
-      "out": 2.22
+      "out": 2.83
      },
      {
       "k": "zlist",
-      "at": 2.67,
+      "at": 3.28,
       "w": 1150,
       "items": [
        {
@@ -336,19 +358,45 @@
      }
     ],
     "seed": 5,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_cans",
+      "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 6.1
+     },
+     {
+      "src": "rb_bkkday",
+      "cap": "the Bangkok skyline \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.8,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 34.574,
-   "dur": 10.987,
+   "start": 36.774,
+   "dur": 11.597,
    "cues": {
-    "x": 1.79,
-    "t": 3.37,
-    "s": 5.75,
-    "a": 7.64,
-    "L_co08": 0.3,
-    "E_co08": 2.64,
-    "L_co09": 3.14,
-    "E_co09": 10.187
+    "x": 2.4,
+    "t": 3.98,
+    "s": 6.36,
+    "a": 8.25,
+    "L_co08": 0.91,
+    "E_co08": 3.25,
+    "L_co09": 3.75,
+    "E_co09": 10.797
    },
    "enter": "cut",
    "lines": [
@@ -358,19 +406,19 @@
    "snd": [
     [
      "ui",
-     35.464
+     38.274
     ],
     [
      "tick",
-     37.544
+     40.354
     ],
     [
      "tick",
-     39.424
+     42.234
     ],
     [
      "tick",
-     40.614
+     43.424
     ]
    ]
   },
@@ -386,7 +434,7 @@
     "b": 0.4,
     "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0"
    },
-   "start": 45.561,
+   "start": 48.371,
    "dur": 9.0,
    "cues": {},
    "enter": "fade",
@@ -400,7 +448,7 @@
     "els": [
      {
       "k": "zlist",
-      "at": 0.64,
+      "at": 1.5,
       "w": 900,
       "s": 64,
       "items": [
@@ -421,14 +469,14 @@
         ]
        }
       ],
-      "out": 3.752
+      "out": 4.612
      },
      {
       "k": "obj",
       "type": "Founder",
       "title": "Chaleo Yoovidhya",
       "icon": "doc",
-      "at": 4.202,
+      "at": 5.062,
       "rows": [
        {
         "k": "When",
@@ -458,32 +506,45 @@
      }
     ],
     "seed": 6,
-    "bg": {
-     "src": "rb_bkknight",
-     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
-     "b": 0.2,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "t",
-      -0.6
-     ]
-    }
+    "bg": [
+     {
+      "src": "rb_bkknight",
+      "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 6.21
+     },
+     {
+      "src": "rb_bkkwork",
+      "cap": "a construction site in Bangkok \u00b7 Chainwit. \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.91,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 54.561,
-   "dur": 10.952,
+   "start": 57.371,
+   "dur": 11.812,
    "cues": {
-    "a": 1.54,
-    "t": 3.42,
-    "y": 4.902,
-    "c": 7.212,
-    "e": 9.432,
-    "L_p1_01": 0.0,
-    "E_p1_01": 4.222,
-    "L_p1_02": 4.672,
-    "E_p1_02": 10.502
+    "a": 2.4,
+    "t": 4.28,
+    "y": 5.762,
+    "c": 8.072,
+    "e": 10.292,
+    "L_p1_01": 0.86,
+    "E_p1_01": 5.082,
+    "L_p1_02": 5.532,
+    "E_p1_02": 11.362
    },
    "enter": "cut",
    "lines": [
@@ -493,27 +554,27 @@
    "snd": [
     [
      "tick",
-     55.601
+     59.271
     ],
     [
      "tick",
-     57.581
+     61.251
     ],
     [
      "ui",
-     58.763
+     62.433
     ],
     [
      "tick",
-     59.163
+     62.833
     ],
     [
      "tick",
-     61.573
+     65.243
     ],
     [
      "tick",
-     63.493
+     67.163
     ]
    ]
   },
@@ -525,39 +586,65 @@
      {
       "k": "zwords",
       "text": "born into\n[[modest circumstances]]",
-      "at": 0.08,
+      "at": 1.18,
       "s": 84,
-      "out": 3.36
+      "out": 4.46
      },
      {
       "k": "zwords",
       "text": "a drink for people who\n[[worked with their hands]]",
-      "at": 3.81,
+      "at": 4.91,
       "s": 80,
-      "out": 6.1
+      "out": 7.2
      },
      {
       "k": "zwords",
       "text": "\"to combat [[fatigue]] amongst labourers\"",
       "by": "how The Nation (Thailand) describes its purpose, July 2025",
-      "at": 6.55,
+      "at": 7.65,
       "s": 70,
       "wt": 400
      }
     ],
-    "seed": 7
+    "seed": 7,
+    "bg": [
+     {
+      "src": "rb_bkkst",
+      "cap": "traffic in Bangkok \u00b7 kallerna \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.88,
+      "out": 5.51
+     },
+     {
+      "src": "rb_bkkwork",
+      "cap": "a construction site in Bangkok \u00b7 Chainwit. \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.21,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 65.513,
-   "dur": 9.31,
+   "start": 69.183,
+   "dur": 10.41,
    "cues": {
-    "m": 0.98,
-    "h": 5.11,
-    "f": 7.25,
-    "l": 8.08,
-    "L_p1_03": 0.0,
-    "E_p1_03": 5.87,
-    "L_p1_04": 6.32,
-    "E_p1_04": 8.91
+    "m": 2.08,
+    "h": 6.21,
+    "f": 8.35,
+    "l": 9.18,
+    "L_p1_03": 1.1,
+    "E_p1_03": 6.97,
+    "L_p1_04": 7.42,
+    "E_p1_04": 10.01
    },
    "enter": "cut",
    "lines": [
@@ -632,13 +719,13 @@
     "seed": 8,
     "flat": true
    },
-   "start": 74.823,
+   "start": 79.593,
    "dur": 8.19,
    "cues": {
     "k": 0.68,
     "r": 3.71,
     "t": 5.44,
-    "L_p1_05": -0.0,
+    "L_p1_05": 0.0,
     "E_p1_05": 1.75,
     "L_p1_06": 2.25,
     "E_p1_06": 4.56,
@@ -654,15 +741,15 @@
    "snd": [
     [
      "ui",
-     77.533
+     82.303
     ],
     [
      "ui",
-     78.233
+     83.003
     ],
     [
      "whoosh1",
-     77.933
+     82.703
     ]
    ]
   },
@@ -674,7 +761,7 @@
      {
       "k": "zdate",
       "text": "1982",
-      "at": 0.28,
+      "at": 1.38,
       "s": 220,
       "sub": "an Austrian on a business trip",
       "subAt": [
@@ -685,23 +772,26 @@
     ],
     "seed": 9,
     "bg": {
-     "src": "rb_bkknight",
-     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
-     "b": 0.22,
+     "src": "rb_bkkday",
+     "cap": "the Bangkok skyline \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
      "zoom": [
-      1.1,
-      1.02
-     ]
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.08
     }
    },
-   "start": 83.013,
-   "dur": 5.194,
+   "start": 87.783,
+   "dur": 6.294,
    "cues": {
-    "y": 0.68,
-    "a": 2.06,
-    "d": 3.58,
-    "L_p1_08": 0.0,
-    "E_p1_08": 4.294
+    "y": 1.78,
+    "a": 3.16,
+    "d": 4.68,
+    "L_p1_08": 1.1,
+    "E_p1_08": 5.394
    },
    "enter": "cut",
    "lines": [
@@ -710,7 +800,7 @@
    "snd": [
     [
      "ui",
-     83.293
+     89.163
     ]
    ]
   },
@@ -718,7 +808,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 88.207,
+   "start": 94.077,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -743,105 +833,105 @@
   },
   {
    "id": "co03",
-   "start": 10.459,
+   "start": 11.559,
    "dur": 5.295,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co03.wav",
    "text": "More than 8 million live streams were watching on YouTube, all at the same moment."
   },
   {
    "id": "co04",
-   "start": 16.254,
+   "start": 17.354,
    "dur": 1.52,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co04.wav",
    "text": "Then he jumped."
   },
   {
    "id": "co05",
-   "start": 18.274,
+   "start": 19.374,
    "dur": 4.91,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co05.wav",
    "text": "He fell for 4 minutes and 19 seconds, and he broke the speed of sound."
   },
   {
    "id": "co06",
-   "start": 23.684,
+   "start": 25.884,
    "dur": 4.6,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co06.wav",
    "text": "It was not paid for by a space agency. It was paid for by a soft drink."
   },
   {
    "id": "co07",
-   "start": 28.784,
+   "start": 30.984,
    "dur": 5.19,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co07.wav",
    "text": "A drink whose own co-founder once said that its taste was \"of no importance whatsoever\"."
   },
   {
    "id": "co08",
-   "start": 34.874,
+   "start": 37.684,
    "dur": 2.34,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co08.wav",
    "text": "This is the story of Red Bull."
   },
   {
    "id": "co09",
-   "start": 37.714,
+   "start": 40.524,
    "dur": 7.047,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/co09.wav",
    "text": "Of a tonic for Thai labourers, an Austrian salesman, and the most ambitious advertising ever built around a can."
   },
   {
    "id": "p1_01",
-   "start": 54.561,
+   "start": 58.231,
    "dur": 4.222,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_01.wav",
    "text": "The story does not start in Austria. It starts in Thailand."
   },
   {
    "id": "p1_02",
-   "start": 59.233,
+   "start": 62.903,
    "dur": 5.83,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_02.wav",
    "text": "In the 1970s, a businessman named Chaleo Yoovidhya developed an energy tonic."
   },
   {
    "id": "p1_03",
-   "start": 65.513,
+   "start": 70.283,
    "dur": 5.87,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_03.wav",
    "text": "He had been born into modest circumstances. And his drink was made for people who worked with their hands."
   },
   {
    "id": "p1_04",
-   "start": 71.833,
+   "start": 76.603,
    "dur": 2.59,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_04.wav",
    "text": "It was meant to fight fatigue among labourers."
   },
   {
    "id": "p1_05",
-   "start": 74.823,
+   "start": 79.593,
    "dur": 1.75,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_05.wav",
    "text": "He called it Krating Daeng."
   },
   {
    "id": "p1_06",
-   "start": 77.073,
+   "start": 81.843,
    "dur": 2.31,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_06.wav",
    "text": "In English, that means \"red bull\"."
   },
   {
    "id": "p1_07",
-   "start": 79.883,
+   "start": 84.653,
    "dur": 2.63,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_07.wav",
    "text": "It was a Thai drink, for Thai workers."
   },
   {
    "id": "p1_08",
-   "start": 83.013,
+   "start": 88.883,
    "dur": 4.294,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_08.wav",
    "text": "Then, in 1982, an Austrian on a business trip drank one."

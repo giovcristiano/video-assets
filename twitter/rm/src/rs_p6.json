@@ -1,5 +1,5 @@
 {
- "total": 77.994,
+ "total": 82.494,
  "scenes": [
   {
    "name": "part6",
@@ -8,10 +8,10 @@
     "n": 6,
     "title": "The Cuts",
     "q": "How many people does Twitter [[need]]?",
-    "photo": null,
+    "photo": "tw_cubicle",
     "pos": "50% 50%",
-    "b": 0.55,
-    "cap": ""
+    "b": 0.4,
+    "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -79,7 +79,7 @@
     "els": [
      {
       "k": "post",
-      "at": 0.0,
+      "at": 0.98,
       "who": "Elon Musk",
       "role": "post",
       "date": "4 Nov 2022",
@@ -115,18 +115,30 @@
      }
     ],
     "seed": 29,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.68
+    }
    },
    "start": 18.058,
-   "dur": 8.48,
+   "dur": 9.58,
    "cues": {
-    "r": 0.78,
-    "n": 3.87,
-    "m": 5.95,
-    "L_p6_03": 0.0,
-    "E_p6_03": 2.07,
-    "L_p6_04": 2.52,
-    "E_p6_04": 7.98
+    "r": 1.88,
+    "n": 4.97,
+    "m": 7.05,
+    "L_p6_03": 1.1,
+    "E_p6_03": 3.17,
+    "L_p6_04": 3.62,
+    "E_p6_04": 9.08
    },
    "enter": "cut",
    "lines": [
@@ -136,23 +148,23 @@
    "snd": [
     [
      "msg",
-     18.058
+     19.038
     ],
     [
      "type",
-     18.538,
+     19.638,
      1.17,
      14
     ],
     [
      "type",
-     20.928,
+     22.028,
      1.23,
      14
     ],
     [
      "type",
-     22.808,
+     23.908,
      0.9299999999999999,
      14
     ]
@@ -166,18 +178,18 @@
      {
       "k": "zwords",
       "text": "the [[blue check mark]]",
-      "at": 0.3,
+      "at": 1.4,
       "s": 110,
       "by": "a sign that an account was who it claimed to be",
       "byAt": [
        "s",
        -0.3
       ],
-      "out": 5.38
+      "out": 6.48
      },
      {
       "k": "post",
-      "at": 5.83,
+      "at": 6.93,
       "who": "Elon Musk",
       "role": "reply to the author Stephen King",
       "date": "31 Oct 2022",
@@ -196,19 +208,31 @@
      }
     ],
     "seed": 30,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_phone",
+     "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+     "b": 0.13,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.1
+    }
    },
-   "start": 26.538,
-   "dur": 12.89,
+   "start": 27.638,
+   "dur": 13.99,
    "cues": {
-    "b": 0.9,
-    "s": 2.62,
-    "k": 6.33,
-    "e": 11.53,
-    "L_p6_05": 0.0,
-    "E_p6_05": 5.22,
-    "L_p6_04b": 5.72,
-    "E_p6_04b": 12.39
+    "b": 2.0,
+    "s": 3.72,
+    "k": 7.43,
+    "e": 12.63,
+    "L_p6_05": 1.1,
+    "E_p6_05": 6.32,
+    "L_p6_04b": 6.82,
+    "E_p6_04b": 13.49
    },
    "enter": "cut",
    "lines": [
@@ -218,11 +242,11 @@
    "snd": [
     [
      "msg",
-     32.368
+     34.568
     ],
     [
      "type",
-     37.668,
+     39.868,
      0.39,
      14
     ]
@@ -235,7 +259,7 @@
     "els": [
      {
       "k": "tag",
-      "at": 0.0,
+      "at": 0.76,
       "items": [
        {
         "kicker": "THE BLUE CHECK",
@@ -250,28 +274,38 @@
         ]
        }
       ],
-      "out": 4.28
+      "out": 5.38
      },
      {
       "k": "zwords",
       "text": "quickly bought by\n[[impersonators]]",
-      "at": 4.73,
+      "at": 5.83,
       "s": 96,
       "by": "Bloomberg"
      }
     ],
-    "seed": 31
+    "seed": 31,
+    "bg": {
+     "src": "tw_laptop",
+     "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 39.428,
-   "dur": 7.15,
+   "start": 41.628,
+   "dur": 8.25,
    "cues": {
-    "d": 0.26,
-    "p": 2.82,
-    "i": 5.73,
-    "L_p6_06": -0.0,
-    "E_p6_06": 4.09,
-    "L_p6_07": 4.59,
-    "E_p6_07": 6.75
+    "d": 1.36,
+    "p": 3.92,
+    "i": 6.83,
+    "L_p6_06": 1.1,
+    "E_p6_06": 5.19,
+    "L_p6_07": 5.69,
+    "E_p6_07": 7.85
    },
    "enter": "cut",
    "lines": [
@@ -281,7 +315,7 @@
    "snd": [
     [
      "paper",
-     41.648
+     44.948
     ]
    ]
   },
@@ -330,21 +364,34 @@
      }
     ],
     "seed": 32,
-    "bg": {
-     "src": "tw_macys",
-     "cap": "Macy's, Herald Square, New York \u00b7 Arild V\u00e5gen \u00b7 CC BY-SA 4.0",
-     "b": 0.18,
-     "zoom": [
-      1.04,
-      1.1
-     ],
-     "at": [
-      "a",
-      -0.6
-     ]
-    }
+    "bg": [
+     {
+      "src": "tw_macys",
+      "cap": "Macy's, Herald Square, New York \u00b7 Arild V\u00e5gen \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.07,
+      "out": 6.31
+     },
+     {
+      "src": "tw_chipotle",
+      "cap": "a Chipotle restaurant \u00b7 Michael Rivera \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.01,
+      "fade": 0.8
+     }
+    ]
    },
-   "start": 46.578,
+   "start": 49.878,
    "dur": 12.03,
    "cues": {
     "b": 3.37,
@@ -352,7 +399,7 @@
     "g": 8.46,
     "m": 9.45,
     "c": 10.31,
-    "L_p6_08": 0.0,
+    "L_p6_08": -0.0,
     "E_p6_08": 5.03,
     "L_p6_07b": 5.53,
     "E_p6_07b": 11.53
@@ -365,15 +412,15 @@
    "snd": [
     [
      "tick",
-     54.838
+     58.138
     ],
     [
      "tick",
-     55.828
+     59.128
     ],
     [
      "tick",
-     56.688
+     59.988
     ]
    ]
   },
@@ -387,7 +434,7 @@
       "type": "Form",
       "title": "16 November 2022",
       "icon": "doc",
-      "at": 0.25,
+      "at": 1.5,
       "rows": [
        {
         "k": "Stay",
@@ -407,29 +454,41 @@
        }
       ],
       "w": 1400,
-      "out": 8.68
+      "out": 8.78
      },
      {
       "k": "zwords",
       "text": "[[hundreds]] left",
-      "at": 9.13,
+      "at": 9.23,
       "s": 130
      }
     ],
     "seed": 33,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
    },
-   "start": 58.608,
-   "dur": 11.15,
+   "start": 61.908,
+   "dur": 11.25,
    "cues": {
-    "f": 2.2,
-    "s": 3.06,
-    "l": 6.96,
-    "h": 9.63,
-    "L_p6_09": 0.0,
-    "E_p6_09": 9.1,
-    "L_p6_10": 9.6,
-    "E_p6_10": 10.75
+    "f": 2.3,
+    "s": 3.16,
+    "l": 7.06,
+    "h": 9.73,
+    "L_p6_09": 0.1,
+    "E_p6_09": 9.2,
+    "L_p6_10": 9.7,
+    "E_p6_10": 10.85
    },
    "enter": "cut",
    "lines": [
@@ -439,15 +498,15 @@
    "snd": [
     [
      "ui",
-     58.858
+     63.408
     ],
     [
      "tick",
-     61.468
+     64.868
     ],
     [
      "tick",
-     65.268
+     68.668
     ]
    ]
   },
@@ -458,7 +517,7 @@
     "els": [
      {
       "k": "post",
-      "at": 0.0,
+      "at": 0.48,
       "who": "Elon Musk",
       "role": "post",
       "date": "17 Nov 2022",
@@ -486,16 +545,26 @@
      }
     ],
     "seed": 34,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "tw_market",
+     "cap": "Market Street, San Francisco \u00b7 Dllu \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
    },
-   "start": 69.758,
-   "dur": 6.286,
+   "start": 73.158,
+   "dur": 7.386,
    "cues": {
-    "j": 0.58,
-    "q": 2.05,
-    "l": 4.77,
-    "L_p6_11": -0.0,
-    "E_p6_11": 5.386
+    "j": 1.68,
+    "q": 3.15,
+    "l": 5.87,
+    "L_p6_11": 1.1,
+    "E_p6_11": 6.486
    },
    "enter": "cut",
    "lines": [
@@ -504,17 +573,17 @@
    "snd": [
     [
      "msg",
-     69.758
+     73.638
     ],
     [
      "type",
-     70.408,
+     74.908,
      1.44,
      14
     ],
     [
      "type",
-     73.328,
+     77.828,
      0.8099999999999999,
      14
     ]
@@ -524,7 +593,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 76.044,
+   "start": 80.544,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -549,81 +618,81 @@
   },
   {
    "id": "p6_03",
-   "start": 18.058,
+   "start": 19.158,
    "dur": 2.07,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_03.wav",
    "text": "Musk gave his reason in a post."
   },
   {
    "id": "p6_04",
-   "start": 20.578,
+   "start": 21.678,
    "dur": 5.46,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_04.wav",
    "text": "\"Unfortunately there is no choice when the company is losing over $4 million a day.\""
   },
   {
    "id": "p6_05",
-   "start": 26.538,
+   "start": 28.738,
    "dur": 5.22,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_05.wav",
    "text": "Then came the blue check mark. It had been a sign that an account was who it claimed to be."
   },
   {
    "id": "p6_04b",
-   "start": 32.258,
+   "start": 34.458,
    "dur": 6.67,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_04b.wav",
    "text": "When the author Stephen King objected to paying for his check mark, Musk answered him in public. \"How about $8?\""
   },
   {
    "id": "p6_06",
-   "start": 39.428,
+   "start": 42.728,
    "dur": 4.09,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_06.wav",
    "text": "On the 9th of November, it went on sale, for $8 a month."
   },
   {
    "id": "p6_07",
-   "start": 44.018,
+   "start": 47.318,
    "dur": 2.16,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_07.wav",
    "text": "It was quickly bought by impersonators."
   },
   {
    "id": "p6_08",
-   "start": 46.578,
+   "start": 49.878,
    "dur": 5.03,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_08.wav",
    "text": "The next day, Bloomberg reported, Musk told his staff that bankruptcy was possible."
   },
   {
    "id": "p6_07b",
-   "start": 52.108,
+   "start": 55.408,
    "dur": 6.0,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_07b.wav",
    "text": "Advertisers kept pausing. Bloomberg listed General Motors, Macy's and Chipotle among them."
   },
   {
    "id": "p6_09",
-   "start": 58.608,
+   "start": 62.008,
    "dur": 9.1,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_09.wav",
    "text": "Days later, the remaining employees got a form. Stay, for \"long hours at high intensity\". Or leave, with three months of pay."
   },
   {
    "id": "p6_10",
-   "start": 68.208,
+   "start": 71.608,
    "dur": 1.15,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_10.wav",
    "text": "Hundreds left."
   },
   {
    "id": "p6_11",
-   "start": 69.758,
+   "start": 74.258,
    "dur": 5.386,
    "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_11.wav",
    "text": "Musk made a joke of it. \"How do you make a small fortune in social media? Start out with a large one.\""
   }
  ],
- "t0": 311.205
+ "t0": 328.555
 }
