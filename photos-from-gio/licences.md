@@ -45,3 +45,6 @@ SECOND BATCH (23:46), all read on Commons through Chrome
 NO FREE PHOTO ANYWHERE (Commons exact-name search, Wikidata P18, Flickr free-licence search, 25 Nov): Helen Toner, Tasha McCauley, Daniela Amodei, Jan Leike,
 Michael Burry, Gary Wang, Caroline Ellison, Artie Minson, Sebastian Gunningham. Gio: no visual and no gap for them.
 Miguel McKelvey: flickr.com/photos/collisionconf/26692259776 (CC BY 2.0, tagged with his name; asked Gio for it)
+44 studio headshot sent as 'Sutskever' — NOT the Commons file (that one is a crop of the stage photo); unknown source, held out
+45 McKelvey, Collision 2016 — CC BY 2.0 — Collision Conf (flickr 26692259776, tagged with his name)
+Sutskever portrait in the film = a crop of file 34 (the man in the suit at right, matched to the Commons crop by clothing and setting) — CC BY-SA 4.0, Eladkarmel

@@ -56,7 +56,7 @@ P1 = [
  CH(1, 'The Desk', 'How do you make money [[renting out desks]]?', 'ww_entrance', b=.45, what='a WeWork entrance, Manhattan, 2019'),
  B('p1a', ['p1_01', 'p1_02'], gaps=[.4], cues={'y': '2010', 'a': ('p1_02', 'Adam'), 'm': ('p1_02', 'Miguel')},
    els=[Z('zdate', text='2010', at=['y', -.4], s=190, sub='New York', out=['a', -1.0]),
-        Z('zphoto', src='ww_neumann', at=['a', -.7], pos='55% 30%', b=.8, zoom=[1.02, 1.09], over='co-founder', label='Adam Neumann', sub='with Miguel McKelvey: WeWork, New York, 2010', subAt=['m', -.2], credit='Adam Neumann, TechCrunch Disrupt NY, May 2015 · TechCrunch · CC BY 2.0')]),
+        Z('zpair', at=['a', -.7], size=330, gap=170, items=[dict(name='Adam Neumann', role='co-founder', photo='ww_neumann2', pos='50% 30%', at=['a', -.4]), dict(name='Miguel McKelvey', role='co-founder', photo='ww_mckelvey', pos='55% 22%', at=['m', -.3])])]),
  B('p1b', ['p1_03', 'p1_04'], gaps=[.4], post=1.3, cues={'r': ('p1_04', 'Rent'), 'f': ('p1_04', 'Fit'), 'd': ('p1_04', 'one desk')},
    els=[Z('floor', at=['r', -.5], fit=['f', -.2], fill=['d', -.5], to=.86, label='one floor of an office building', sub='leased whole, rented out desk by desk', counter=True)]),
  B('p1c', ['p1_05', 'p1_05b'], gaps=[.45], cues={'s': 'space', 'l': ('p1_05b', 'landlord'), 'm': ('p1_05b', 'members')}, bg=BGP('ww_kitchen', b=.17, zoom=[1.04, 1.12]),
