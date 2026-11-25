@@ -1,0 +1,629 @@
+{
+ "total": 77.994,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Cuts",
+    "q": "How many people does Twitter [[need]]?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "crowd",
+      "at": 0.0,
+      "cutAt": [
+       "c",
+       -0.8
+      ],
+      "cut": 3700,
+      "cutLabel": "about 3,700 cut, a week after the deal closed",
+      "note": "one dot = 50 people \u00b7 CBS News, Bloomberg"
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 9.0,
+   "dur": 9.058,
+   "cues": {
+    "e": 0.92,
+    "w": 3.988,
+    "c": 5.938,
+    "L_p6_01": 0.0,
+    "E_p6_01": 3.438,
+    "L_p6_02": 3.888,
+    "E_p6_02": 8.458
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "roll",
+     14.138,
+     15.938
+    ],
+    [
+     "land",
+     15.938
+    ]
+   ]
+  },
+  {
+   "name": "p6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 0.0,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "4 Nov 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "Regarding Twitter's reduction in force,",
+        "at": [
+         "r",
+         -0.3
+        ],
+        "s": 44
+       },
+       {
+        "text": "unfortunately there is no choice when the",
+        "at": [
+         "n",
+         -1.0
+        ],
+        "s": 44
+       },
+       {
+        "text": "company is losing over $4M/day.",
+        "at": [
+         "m",
+         -1.2
+        ],
+        "s": 44
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 29,
+    "flat": true
+   },
+   "start": 18.058,
+   "dur": 8.48,
+   "cues": {
+    "r": 0.78,
+    "n": 3.87,
+    "m": 5.95,
+    "L_p6_03": 0.0,
+    "E_p6_03": 2.07,
+    "L_p6_04": 2.52,
+    "E_p6_04": 7.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03",
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "msg",
+     18.058
+    ],
+    [
+     "type",
+     18.538,
+     1.17,
+     14
+    ],
+    [
+     "type",
+     20.928,
+     1.23,
+     14
+    ],
+    [
+     "type",
+     22.808,
+     0.9299999999999999,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the [[blue check mark]]",
+      "at": 0.3,
+      "s": 110,
+      "by": "a sign that an account was who it claimed to be",
+      "byAt": [
+       "s",
+       -0.3
+      ],
+      "out": 5.38
+     },
+     {
+      "k": "post",
+      "at": 5.83,
+      "who": "Elon Musk",
+      "role": "reply to the author Stephen King",
+      "date": "31 Oct 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "How about $8?",
+        "at": [
+         "e",
+         -0.4
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 30,
+    "flat": true
+   },
+   "start": 26.538,
+   "dur": 12.89,
+   "cues": {
+    "b": 0.9,
+    "s": 2.62,
+    "k": 6.33,
+    "e": 11.53,
+    "L_p6_05": 0.0,
+    "E_p6_05": 5.22,
+    "L_p6_04b": 5.72,
+    "E_p6_04b": 12.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05",
+    "p6_04b"
+   ],
+   "snd": [
+    [
+     "msg",
+     32.368
+    ],
+    [
+     "type",
+     37.668,
+     0.39,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tag",
+      "at": 0.0,
+      "items": [
+       {
+        "kicker": "THE BLUE CHECK",
+        "label": "on sale: 9 November 2022",
+        "price": "$8",
+        "sub": "a month",
+        "big": true,
+        "tone": "blue",
+        "at": [
+         "p",
+         -0.6
+        ]
+       }
+      ],
+      "out": 4.28
+     },
+     {
+      "k": "zwords",
+      "text": "quickly bought by\n[[impersonators]]",
+      "at": 4.73,
+      "s": 96,
+      "by": "Bloomberg"
+     }
+    ],
+    "seed": 31
+   },
+   "start": 39.428,
+   "dur": 7.15,
+   "cues": {
+    "d": 0.26,
+    "p": 2.82,
+    "i": 5.73,
+    "L_p6_06": -0.0,
+    "E_p6_06": 4.09,
+    "L_p6_07": 4.59,
+    "E_p6_07": 6.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06",
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     41.648
+    ]
+   ]
+  },
+  {
+   "name": "p6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[bankruptcy]]\nwas possible",
+      "at": 2.37,
+      "s": 100,
+      "top": "10 November 2022: what Musk told staff, Bloomberg reported",
+      "out": 4.71
+     },
+     {
+      "k": "zlist",
+      "at": 5.16,
+      "w": 1000,
+      "s": 54,
+      "title": "advertising paused, as listed by Bloomberg",
+      "items": [
+       {
+        "text": "General Motors",
+        "at": [
+         "g",
+         -0.2
+        ]
+       },
+       {
+        "text": "Macy's",
+        "at": [
+         "m",
+         -0.2
+        ]
+       },
+       {
+        "text": "Chipotle",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 32,
+    "bg": {
+     "src": "tw_macys",
+     "cap": "Macy's, Herald Square, New York \u00b7 Arild V\u00e5gen \u00b7 CC BY-SA 4.0",
+     "b": 0.18,
+     "zoom": [
+      1.04,
+      1.1
+     ],
+     "at": [
+      "a",
+      -0.6
+     ]
+    }
+   },
+   "start": 46.578,
+   "dur": 12.03,
+   "cues": {
+    "b": 3.37,
+    "a": 5.56,
+    "g": 8.46,
+    "m": 9.45,
+    "c": 10.31,
+    "L_p6_08": 0.0,
+    "E_p6_08": 5.03,
+    "L_p6_07b": 5.53,
+    "E_p6_07b": 11.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08",
+    "p6_07b"
+   ],
+   "snd": [
+    [
+     "tick",
+     54.838
+    ],
+    [
+     "tick",
+     55.828
+    ],
+    [
+     "tick",
+     56.688
+    ]
+   ]
+  },
+  {
+   "name": "p6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Form",
+      "title": "16 November 2022",
+      "icon": "doc",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Stay",
+        "v": "for \"long hours at high intensity\"",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "k": "Or leave",
+        "v": "with three months' pay",
+        "at": [
+         "l",
+         -0.3
+        ]
+       }
+      ],
+      "w": 1400,
+      "out": 8.68
+     },
+     {
+      "k": "zwords",
+      "text": "[[hundreds]] left",
+      "at": 9.13,
+      "s": 130
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 58.608,
+   "dur": 11.15,
+   "cues": {
+    "f": 2.2,
+    "s": 3.06,
+    "l": 6.96,
+    "h": 9.63,
+    "L_p6_09": 0.0,
+    "E_p6_09": 9.1,
+    "L_p6_10": 9.6,
+    "E_p6_10": 10.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09",
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     58.858
+    ],
+    [
+     "tick",
+     61.468
+    ],
+    [
+     "tick",
+     65.268
+    ]
+   ]
+  },
+  {
+   "name": "p6g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 0.0,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "17 Nov 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "How do you make a small fortune in social media?",
+        "at": [
+         "q",
+         -1.4
+        ],
+        "s": 44
+       },
+       {
+        "text": "Start out with a large one.",
+        "at": [
+         "l",
+         -1.2
+        ],
+        "s": 44
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 69.758,
+   "dur": 6.286,
+   "cues": {
+    "j": 0.58,
+    "q": 2.05,
+    "l": 4.77,
+    "L_p6_11": -0.0,
+    "E_p6_11": 5.386
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "msg",
+     69.758
+    ],
+    [
+     "type",
+     70.408,
+     1.44,
+     14
+    ],
+    [
+     "type",
+     73.328,
+     0.8099999999999999,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 76.044,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 3.438,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_01.wav",
+   "text": "Twitter had roughly 7,500 employees."
+  },
+  {
+   "id": "p6_02",
+   "start": 12.888,
+   "dur": 4.57,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_02.wav",
+   "text": "A week after the deal closed, about 3,700 of them were cut."
+  },
+  {
+   "id": "p6_03",
+   "start": 18.058,
+   "dur": 2.07,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_03.wav",
+   "text": "Musk gave his reason in a post."
+  },
+  {
+   "id": "p6_04",
+   "start": 20.578,
+   "dur": 5.46,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_04.wav",
+   "text": "\"Unfortunately there is no choice when the company is losing over $4 million a day.\""
+  },
+  {
+   "id": "p6_05",
+   "start": 26.538,
+   "dur": 5.22,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_05.wav",
+   "text": "Then came the blue check mark. It had been a sign that an account was who it claimed to be."
+  },
+  {
+   "id": "p6_04b",
+   "start": 32.258,
+   "dur": 6.67,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_04b.wav",
+   "text": "When the author Stephen King objected to paying for his check mark, Musk answered him in public. \"How about $8?\""
+  },
+  {
+   "id": "p6_06",
+   "start": 39.428,
+   "dur": 4.09,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_06.wav",
+   "text": "On the 9th of November, it went on sale, for $8 a month."
+  },
+  {
+   "id": "p6_07",
+   "start": 44.018,
+   "dur": 2.16,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_07.wav",
+   "text": "It was quickly bought by impersonators."
+  },
+  {
+   "id": "p6_08",
+   "start": 46.578,
+   "dur": 5.03,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_08.wav",
+   "text": "The next day, Bloomberg reported, Musk told his staff that bankruptcy was possible."
+  },
+  {
+   "id": "p6_07b",
+   "start": 52.108,
+   "dur": 6.0,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_07b.wav",
+   "text": "Advertisers kept pausing. Bloomberg listed General Motors, Macy's and Chipotle among them."
+  },
+  {
+   "id": "p6_09",
+   "start": 58.608,
+   "dur": 9.1,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_09.wav",
+   "text": "Days later, the remaining employees got a form. Stay, for \"long hours at high intensity\". Or leave, with three months of pay."
+  },
+  {
+   "id": "p6_10",
+   "start": 68.208,
+   "dur": 1.15,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Hundreds left."
+  },
+  {
+   "id": "p6_11",
+   "start": 69.758,
+   "dur": 5.386,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_11.wav",
+   "text": "Musk made a joke of it. \"How do you make a small fortune in social media? Start out with a large one.\""
+  }
+ ],
+ "t0": 311.205
+}

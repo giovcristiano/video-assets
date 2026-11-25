@@ -1,0 +1,126 @@
+# The Story of Red Bull: script
+
+- `co01` The 14th of October, 2012.  _[R5]_
+- `co02` A man stood on the step of a capsule, 128,100 feet above New Mexico.  _[R5]_
+- `co03` More than 8 million live streams were watching on YouTube, all at the same moment.  _[R5]_
+- `co04` Then he jumped.  _[R5]_
+- `co05` He fell for 4 minutes and 19 seconds, and he broke the speed of sound.  _[R6]_
+- `co06` It was not paid for by a space agency. It was paid for by a soft drink.  _[R5 R6]_
+- `co07` A drink whose own co-founder once said that its taste was "of no importance whatsoever".  _[R2]_
+- `co08` This is the story of Red Bull.
+- `co09` Of a tonic for Thai labourers, an Austrian salesman, and the most ambitious advertising ever built around a can.
+- `p1_01` The story does not start in Austria. It starts in Thailand.  _[R15]_
+- `p1_02` In the 1970s, a businessman named Chaleo Yoovidhya developed an energy tonic.  _[R15]_
+- `p1_03` He had been born into modest circumstances. And his drink was made for people who worked with their hands.  _[R15]_
+- `p1_04` It was meant to fight fatigue among labourers.  _[R15]_
+- `p1_05` He called it Krating Daeng.  _[R3 R15]_
+- `p1_06` In English, that means "red bull".  _[R3]_
+- `p1_07` It was a Thai drink, for Thai workers.  _[R15]_
+- `p1_08` Then, in 1982, an Austrian on a business trip drank one.  _[R2 R15]_
+- `p2_01` His name was Dietrich Mateschitz.  _[R2 R3]_
+- `p2_02` He was born in 1944, in a small town in the Austrian state of Styria.  _[R2 R3]_
+- `p2_03` He took 10 years to finish a business degree in Vienna.  _[R2]_
+- `p2_04` Then he spent another 10 in marketing, at a German toothpaste company called Blendax.  _[R2 R3]_
+- `p2_05` By 38, he was tired of it.  _[R2]_
+- `p2_06` "All I could see was the same gray airplanes, the same gray suits, the same gray faces."  _[R2]_
+- `p2_07` On a trip to Thailand in 1982, he tried Krating Daeng.  _[R2]_
+- `p2_08` As Bloomberg told it, the drink cured his jet lag.  _[R2]_
+- `p2_09` And he had an idea. Take the drink, add bubbles, and sell it to the West.  _[R2]_
+- `p2_10` In 1984, he went to Chaleo with an offer.  _[R2 R16]_
+- `p2_11` Each man would put in $500,000.  _[R2 R15]_
+- `p2_12` Each would own 49% of a new company. The last 2% went to Chaleo's son.  _[R2 R15]_
+- `p2_13` The company would be called Red Bull.  _[R2 R16]_
+- `p3_01` Mateschitz did not launch for three years.  _[R1]_
+- `p3_02` From 1984 to 1987, by the company's own account, he worked on the formula, the packaging and the marketing.  _[R1]_
+- `p3_03` An agency run by Johannes Kastner produced about 50 designs over a year and a half.  _[R2]_
+- `p3_04` The slogan, Bloomberg later reported, arrived at 3 in the morning.  _[R2]_
+- `p3_05` "Red Bull gives you wings."  _[R2]_
+- `p3_06` On the 1st of April, 1987, the drink went on sale in Austria.  _[R1]_
+- `p3_07` It cost about $2 a can, far more than other soft drinks.  _[R2]_
+- `p3_08` That was deliberate.  _[R2]_
+- `p3_09` "If we'd only had a 15 percent price premium, we'd merely be a premium brand among soft drinks."  _[R2]_
+- `p3_10` He did not want the best soft drink. He wanted a new kind of drink, with its own price.  _[R2]_
+- `p3_11` As for the flavour, he was just as direct.  _[R2]_
+- `p3_12` "Taste is of no importance whatsoever."  _[R2]_
+- `p4_01` A strange new drink at a high price needed people to talk about it.  _[R2]_
+- `p4_02` In the early 1990s, they did. A rumour went around Ibiza.  _[R2]_
+- `p4_03` It said that taurine, one of the ingredients, came from bull testicles.  _[R2]_
+- `p4_04` Bloomberg reported that the company let the rumour run.  _[R2]_
+- `p4_05` Mateschitz explained why.  _[R2]_
+- `p4_06` "The most dangerous thing for a branded product is low interest."  _[R2]_
+- `p4_07` He was asked if the controversy had been deliberate.  _[R2]_
+- `p4_08` "Yes. We expected it. It was a part of the strategy from the beginning."  _[R2]_
+- `p4_09` Regulators were less amused.  _[R8]_
+- `p4_10` France kept the original recipe off its shelves for 12 years.  _[R8]_
+- `p4_11` Its food safety agency said that "the safety of use was not guaranteed".  _[R8]_
+- `p4_12` So Red Bull sold the French a version with caffeine, but without taurine.  _[R8]_
+- `p4_13` In July 2008, the ban ended. Under European rules, France could not block a product sold in other member states without proof of a health risk.  _[R8]_
+- `p4_14` Red Bull agreed to print warnings on the can. And the original went on sale.  _[R8]_
+- `p5_01` By then, Red Bull had stopped behaving like a drinks company.  _[R2]_
+- `p5_02` It did not just sponsor sport. It bought it.  _[R4]_
+- `p5_03` In November 2004, Mateschitz confirmed that he had bought the Jaguar Formula One team from Ford.  _[R9]_
+- `p5_04` The price was never published. It has been reported as a nominal $1.  _[R9]_
+- `p5_05` A year later he bought a second team, Minardi.  _[R4]_
+- `p5_06` He bought a football club in Salzburg. Then a small club in Germany, which became RB Leipzig and reached the Bundesliga in 2016.  _[R4]_
+- `p5_07` By 2011, the company was backing more than 500 athletes in 97 sports.  _[R2]_
+- `p5_08` The two racing teams alone cost about $200 million a year.  _[R2]_
+- `p5_09` Mateschitz admitted that they did not pay for themselves.  _[R2]_
+- `p5_10` "In literal financial terms, our sports teams are not yet profitable, but in value terms, they are."  _[R2]_
+- `p5_11` The value showed up on the track. Red Bull Racing has won 6 constructors' championships.  _[R10]_
+- `p5_12` Sebastian Vettel won 4 world titles in its cars. Max Verstappen won 4 in a row.  _[R10]_
+- `p5_13` Every one of them was won in a car painted like a can.  _[R10]_
+- `p6_01` In 2012, the idea reached its limit.  _[R5]_
+- `p6_02` An Austrian skydiver named Felix Baumgartner had been working with Red Bull since 1996.  _[R2]_
+- `p6_03` The plan was called Stratos. It took 5 years to prepare.  _[R5 R6]_
+- `p6_04` A helium balloon would carry him to the edge of space. Then he would step off.  _[R6]_
+- `p6_05` On the 14th of October, over Roswell, New Mexico, the balloon rose to about 39 kilometres.  _[R5 R6]_
+- `p6_06` He fell at more than 1,300 kilometres an hour.  _[R5 R6]_
+- `p6_07` Red Bull says he was the first person to break the sound barrier without an engine.  _[R6]_
+- `p6_08` And he landed safely.  _[R5]_
+- `p6_09` YouTube counted more than 8 million streams at the same moment.  _[R5]_
+- `p6_10` And for about two hours, they were watching a mission with an energy drink in its name.  _[R5]_
+- `p7_01` Two years later, the slogan ended up in court.  _[R7]_
+- `p7_02` A class action in New York accused Red Bull of misleading its customers.  _[R7]_
+- `p7_03` The version that went around the world was that a man had sued because the drink did not give him wings.  _[R7]_
+- `p7_04` The core of the complaint was caffeine.  _[R7]_
+- `p7_05` It said the drink was no more effective than a cup of coffee, despite adverts that promised more performance and concentration.  _[R7]_
+- `p7_06` In 2014, Red Bull agreed to pay $13 million.  _[R7]_
+- `p7_07` Anyone in America who had bought a can since 2002 could claim $10 in cash, or $15 of Red Bull.  _[R7]_
+- `p7_08` No receipt was needed.  _[R7]_
+- `p7_09` Red Bull said it settled to "avoid the cost and distraction of litigation".  _[R7]_
+- `p7_10` And it said its marketing had "always been truthful and accurate".  _[R7]_
+- `p8_01` A large share of Red Bull still belonged to the family in Thailand. And in 2012, their name was in the news for another reason.  _[R11 R16]_
+- `p8_02` On the 3rd of September, in Bangkok, a Ferrari hit a police officer on a motorcycle. The officer died.  _[R11 R12]_
+- `p8_03` The driver was Vorayuth Yoovidhya, 27 years old, a grandson of Chaleo.  _[R11 R12]_
+- `p8_04` NPR reported that he first said his chauffeur had been driving, then admitted that he was at the wheel.  _[R11]_
+- `p8_05` He was charged, and released on bail.  _[R11]_
+- `p8_06` He then missed his court dates. In 2017, he left the country.  _[R11 R12]_
+- `p8_07` In July 2020, the Thai authorities dropped every charge.  _[R11]_
+- `p8_08` After a public outcry, new charges were filed the following month.  _[R12]_
+- `p8_09` In April 2025, a Thai court sentenced two former prosecutors to prison, for altering statements to lower the recorded speed of the car. The case went to appeal.  _[R13]_
+- `p8_10` Vorayuth himself has not stood trial. At the time of that ruling, he was still a fugitive.  _[R13]_
+- `p8_11` The last charge against him expires on the 3rd of September, 2027.  _[R12 R13]_
+- `p8_12` The case is against him, not the company. But it carries the family name.  _[R11 R13]_
+- `p9_01` Dietrich Mateschitz died on the 22nd of October, 2022. He was 78.  _[R3 R4]_
+- `p9_02` The news was announced at the United States Grand Prix. The next day, his team won the constructors' championship.  _[R3 R4]_
+- `p9_03` His 49% passed to his son, Mark, who was 30.  _[R14]_
+- `p9_04` Mark gave up his job at the company. "I will concentrate on my role as a shareholder."  _[R14]_
+- `p9_05` The year after, that role paid him a dividend of $615 million.  _[R14]_
+- `p9_06` His father had never sold shares to the public, and he had explained why.  _[R2]_
+- `p9_07` "It's not a question of money. It's a question of fun."  _[R2]_
+- `p9_08` In 2010, Red Bull sold 4.2 billion cans.  _[R2]_
+- `p9_09` In 2025, it sold nearly 14 billion, in 178 countries.  _[R1]_
+- `p9_10` Its turnover passed 12 billion euros.  _[R1]_
+- `p9_11` The drink began as a tonic for labourers in Thailand.  _[R15]_
+- `p9_12` The can, the price, the teams and the jump were all added later, by a man who used to sell toothpaste.  _[R2]_
+- `p9_13` He never claimed that taste was the point.  _[R2]_
+- `p9_14` He made sure you had heard of it.
+- `r1` A Thai tonic for labourers.  _[R15]_
+- `r2` An Austrian salesman with jet lag.  _[R2]_
+- `r3` A small can at a high price.  _[R2]_
+- `r4` A rumour the company let run.  _[R2]_
+- `r5` Two racing teams, and a man falling from the edge of space.  _[R4 R5]_
+- `r6` And nearly 14 billion cans a year.  _[R1]_
+- `r7` The drink was only ever half of the product. The other half was the story.
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

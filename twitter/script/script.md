@@ -1,0 +1,111 @@
+# How Twitter Became X: script
+
+- `co01` The 26th of October, 2022.  _[T2]_
+- `co02` A man walked into Twitter's headquarters in San Francisco, carrying a sink.  _[T2 T5]_
+- `co03` He posted a video of it. "Entering Twitter HQ. Let that sink in."  _[T2]_
+- `co04` One day later, he owned the company. The price was $44 billion.  _[T1 T2]_
+- `co05` It was a price he had offered himself. And then spent a summer in court trying not to pay.  _[T2 T3]_
+- `co06` Within a year, the name Twitter was gone.  _[T10]_
+- `co07` This is the story of how Twitter became X.
+- `p1_01` On the 4th of April, 2022, Elon Musk revealed something he had been building quietly.  _[T2]_
+- `p1_02` He owned about 9% of Twitter. That made him its largest shareholder.  _[T1 T2]_
+- `p1_03` The same day, Twitter agreed to give him a seat on its board.  _[T2]_
+- `p1_04` Its chief executive, Parag Agrawal, welcomed him with a careful sentence.  _[T2]_
+- `p1_05` He called Musk "both a passionate believer and intense critic of the service".  _[T2]_
+- `p1_06` Five days later, Musk turned the seat down.  _[T2]_
+- `p1_07` A board member has duties to the company. A buyer does not.
+- `p2_01` On the 13th of April, he wrote to the chair of Twitter's board, Bret Taylor.  _[T2]_
+- `p2_02` He offered $54.20 for every share.  _[T2]_
+- `p2_03` And he added one line. "This is my best and final offer."  _[T2]_
+- `p2_03b` He wrote that Twitter had "extraordinary potential". "I will unlock it."  _[T9]_
+- `p2_04` Twelve days later, Twitter said yes.  _[T1]_
+- `p2_05` The total came to about $44 billion, in cash.  _[T1]_
+- `p2_06` That was 38% more than the shares had been worth before anyone knew he was buying.  _[T1]_
+- `p2_07` To pay for it, he lined up $25.5 billion of debt and margin loans, and about $21 billion of equity.  _[T1]_
+- `p2_08` In the announcement, he explained why he wanted it.  _[T1]_
+- `p2_09` "Free speech is the bedrock of a functioning democracy."  _[T1]_
+- `p2_10` He called Twitter "the digital town square".  _[T1]_
+- `p2_11` The contract was signed. All that was left was to pay.  _[T1]_
+- `p3_01` Eighteen days after signing, Musk posted again.  _[T2]_
+- `p3_02` The deal, he wrote, was "temporarily on hold".  _[T2]_
+- `p3_03` He wanted more detail on how many accounts were spam, or fake.  _[T2]_
+- `p3_04` He added that he was "still committed to acquisition".  _[T2]_
+- `p3_05` Three days later, Agrawal published a long explanation of how Twitter counted spam.  _[T2]_
+- `p3_06` Musk replied with a single emoji. It was not a compliment.  _[T2]_
+- `p3_06b` Twitter would later tell a court what it thought had really changed. The market had fallen.  _[T3]_
+- `p3_06c` And Musk's stake in Tesla, its complaint said, had lost more than $100 billion in value since its peak.  _[T3]_
+- `p3_07` On the 8th of July, his lawyers sent Twitter a letter.  _[T2 T3]_
+- `p3_08` It accused the company of "false and misleading representations".  _[T2]_
+- `p3_09` And it said he was ending the agreement.  _[T2 T3]_
+- `p4_01` Four days later, Twitter sued him.  _[T3 T4]_
+- `p4_02` It filed in Delaware's Court of Chancery, where disputes over contracts like this one are decided.  _[T3]_
+- `p4_03` The complaint opened bluntly. "Musk refuses to honor his obligations to Twitter and its stockholders."  _[T3]_
+- `p4_04` It called his exit strategy "a model of hypocrisy".  _[T3]_
+- `p4_05` And "a model of bad faith".  _[T3]_
+- `p4_06` What Twitter asked the court for was simple. An order making him buy the company.  _[T3]_
+- `p4_07` Musk sued back, saying Twitter had misled him about fake accounts.  _[T2]_
+- `p4_08` In September, Twitter's shareholders voted to accept his money.  _[T2]_
+- `p4_09` The trial was set for the 17th of October.  _[T9]_
+- `p4_10` It never happened. Two weeks before it, Musk said he would buy Twitter after all, at the original price.  _[T2 T5]_
+- `p4_11` The judge gave him until the 28th of October to close.  _[T2 T5]_
+- `p5_01` He closed with a day to spare.  _[T2]_
+- `p5_02` On the 27th of October, 2022, Twitter belonged to Elon Musk.  _[T2 T5]_
+- `p5_03` The chief executive, the chief financial officer, the general counsel and the head of legal and policy were fired that day.  _[T6]_
+- `p5_04` His first post as owner was four words long.  _[T5]_
+- `p5_05` "The bird is freed."  _[T5]_
+- `p5_06` He changed his profile to read "Chief Twit".  _[T2 T5]_
+- `p5_07` And he told advertisers that Twitter could not become what he called a "free-for-all hellscape".  _[T5]_
+- `p5_08` The next day, General Motors paused its advertising on Twitter.  _[T7]_
+- `p6_01` Twitter had roughly 7,500 employees.  _[T8]_
+- `p6_02` A week after the deal closed, about 3,700 of them were cut.  _[T7]_
+- `p6_03` Musk gave his reason in a post.  _[T8]_
+- `p6_04` "Unfortunately there is no choice when the company is losing over $4 million a day."  _[T8]_
+- `p6_05` Then came the blue check mark. It had been a sign that an account was who it claimed to be.  _[T7]_
+- `p6_04b` When the author Stephen King objected to paying for his check mark, Musk answered him in public. "How about $8?"  _[T7]_
+- `p6_06` On the 9th of November, it went on sale, for $8 a month.  _[T7]_
+- `p6_07` It was quickly bought by impersonators.  _[T7]_
+- `p6_08` The next day, Bloomberg reported, Musk told his staff that bankruptcy was possible.  _[T7]_
+- `p6_07b` Advertisers kept pausing. Bloomberg listed General Motors, Macy's and Chipotle among them.  _[T7]_
+- `p6_09` Days later, the remaining employees got a form. Stay, for "long hours at high intensity". Or leave, with three months of pay.  _[T7 T9]_
+- `p6_10` Hundreds left.  _[T7]_
+- `p6_11` Musk made a joke of it. "How do you make a small fortune in social media? Start out with a large one."  _[T7]_
+- `p7_01` In July 2023, the bird went too.  _[T10]_
+- `p7_02` Musk announced that Twitter would now be called X.  _[T10]_
+- `p7_03` The idea, in his own phrase, was an "everything app".  _[T10]_
+- `p7_04` His new chief executive, Linda Yaccarino, described X as "the future state of unlimited interactivity".  _[T10]_
+- `p7_05` The advertisers were less sure.  _[T11]_
+- `p7_06` In November 2023, companies including Disney and Apple suspended their campaigns, over posts Musk himself had promoted.  _[T11]_
+- `p7_07` On stage in New York, he was asked about it. He said they were trying to blackmail him.  _[T11]_
+- `p7_08` Then he told them where to go, in two words. The second was "yourself".  _[T11]_
+- `p7_09` And he added. "Don't advertise."  _[T11]_
+- `p7_10` In the same interview, he called one of his own posts among the most foolish things he had done on the platform, and apologised for it.  _[T11]_
+- `p8_01` On the 28th of March, 2025, Musk announced one more deal. This time, he was on both sides of it.  _[T12]_
+- `p8_02` His artificial intelligence company, xAI, had acquired X.  _[T12]_
+- `p8_03` No cash changed hands. It was paid for in shares.  _[T12]_
+- `p8_04` By his own figures, the deal valued X at $33 billion.  _[T12]_
+- `p8_05` He had paid $44 billion for it.  _[T1 T12]_
+- `p8_06` Three months later, Linda Yaccarino stepped down.  _[T13]_
+- `p8_06b` In her farewell post, she called the job "the opportunity of a lifetime".  _[T13]_
+- `p8_06c` That year, one forecaster expected X's advertising revenue to reach about half of what it had been in 2021.  _[T13]_
+- `p8_07` And in February 2026, the company moved again. SpaceX acquired xAI, and X came with it.  _[T14]_
+- `p8_08` The combined company was reported to be worth $1.25 trillion.  _[T14]_
+- `p8_09` The town square was now a division of a rocket company.  _[T14]_
+- `p9_01` One piece of the story was still open. The very first one.  _[T15]_
+- `p9_02` In January 2025, the SEC sued Musk over how he had built his stake.  _[T15]_
+- `p9_03` It said he had told the market too late that he was buying.  _[T15]_
+- `p9_03b` It said he bought about $500 million of shares after the deadline had passed.  _[T15]_
+- `p9_04` And that the delay had saved him about $150 million.  _[T15]_
+- `p9_05` In May 2026, the case was settled. A trust of his would pay a penalty of $1.5 million.  _[T15]_
+- `p9_06` The SEC had dropped its demand for the $150 million.  _[T15]_
+- `p9_07` In July, a federal judge approved it. She wrote that she had "serious misgivings".  _[T15]_
+- `p9_08` And that she saw "red flags".  _[T15]_
+- `p9_09` But she signed.  _[T15]_
+- `r1` A stake built quietly.  _[T2]_
+- `r2` An offer he called his best and final.  _[T2]_
+- `r3` A summer in court, trying to take it back.  _[T3]_
+- `r4` About half the staff, cut in a single week.  _[T7 T8]_
+- `r5` A famous name, deleted.  _[T10]_
+- `r6` And a company sold twice more, each time to another of his own.  _[T12 T14]_
+- `r7` He paid $44 billion for a bird. Then he let it go.
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

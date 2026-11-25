@@ -1,0 +1,396 @@
+{
+ "total": 59.34,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 9,
+    "title": "The Bill",
+    "q": "What did it all [[cost]]?",
+    "photo": "tw_sec",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "the SEC's headquarters, Washington, D.C. \u00b7 David (dbking) \u00b7 CC BY 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "one piece was still open:\n[[the very first one]]",
+      "at": 0.25,
+      "s": 84,
+      "out": 3.84
+     },
+     {
+      "k": "obj",
+      "type": "Lawsuit",
+      "title": "SEC v. Musk",
+      "icon": "scale",
+      "at": 4.29,
+      "rows": [
+       {
+        "k": "Filed",
+        "v": "January 2025",
+        "at": [
+         "j",
+         -0.2
+        ]
+       },
+       {
+        "k": "About",
+        "v": "how he built his Twitter stake in 2022",
+        "at": [
+         "s",
+         0.4
+        ]
+       }
+      ],
+      "w": 1400
+     }
+    ],
+    "seed": 44
+   },
+   "start": 9.0,
+   "dur": 10.57,
+   "cues": {
+    "o": 1.83,
+    "j": 4.79,
+    "s": 7.43,
+    "L_p9_01": 0.0,
+    "E_p9_01": 4.11,
+    "L_p9_02": 4.61,
+    "E_p9_02": 10.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.29
+    ],
+    [
+     "tick",
+     13.59
+    ],
+    [
+     "tick",
+     16.83
+    ]
+   ]
+  },
+  {
+   "name": "p9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.53,
+      "w": 1350,
+      "s": 48,
+      "title": "what the SEC alleged",
+      "items": [
+       {
+        "text": "he told the market too late that he was buying",
+        "at": [
+         "l",
+         -0.9
+        ]
+       },
+       {
+        "text": "about $500 million of shares bought after the deadline",
+        "at": [
+         "b",
+         -0.9
+        ]
+       }
+      ],
+      "foot": "allegations: Fortune, July 2026",
+      "out": 10.03
+     },
+     {
+      "k": "znum",
+      "to": 150,
+      "pre": "$",
+      "unit": "M",
+      "at": 10.48,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "what the delay saved him, the SEC said: about",
+      "capAt": [
+       "v",
+       -1.2
+      ]
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 19.57,
+   "dur": 14.31,
+   "cues": {
+    "l": 1.73,
+    "b": 4.66,
+    "v": 11.38,
+    "L_p9_03": 0.0,
+    "E_p9_03": 3.17,
+    "L_p9_03b": 3.62,
+    "E_p9_03b": 8.92,
+    "L_p9_04": 9.42,
+    "E_p9_04": 13.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03",
+    "p9_03b",
+    "p9_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     20.4
+    ],
+    [
+     "tick",
+     23.33
+    ],
+    [
+     "roll",
+     30.05,
+     31.05
+    ],
+    [
+     "land",
+     31.05
+    ]
+   ]
+  },
+  {
+   "name": "p9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "the SEC, and the settlement",
+      "at": 0.0,
+      "lw": 620,
+      "items": [
+       {
+        "label": "what the SEC first asked him to give up",
+        "sub": "dropped before the settlement",
+        "v": 150,
+        "s": "$150M",
+        "tone": "dim",
+        "at": [
+         "m",
+         -0.2
+        ]
+       },
+       {
+        "label": "the penalty, paid by a trust of his",
+        "sub": "May 2026",
+        "v": 1.5,
+        "s": "$1.5M",
+        "at": [
+         "p",
+         -0.8
+        ]
+       }
+      ],
+      "note": "Fortune, 9 July 2026"
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 33.88,
+   "dur": 12.38,
+   "cues": {
+    "m": 0.21,
+    "p": 5.17,
+    "d": 8.66,
+    "L_p9_05": 0.0,
+    "E_p9_05": 7.2,
+    "L_p9_06": 7.7,
+    "E_p9_06": 11.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05",
+    "p9_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.89
+    ],
+    [
+     "ui",
+     38.25
+    ]
+   ]
+  },
+  {
+   "name": "p9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"[[serious misgivings]]\"",
+      "by": "the federal judge who approved the settlement, July 2026 (Fortune)",
+      "at": 3.53,
+      "s": 92,
+      "wt": 400,
+      "out": 5.54
+     },
+     {
+      "k": "zwords",
+      "text": "\"[[red flags]]\"",
+      "by": "the same ruling",
+      "at": 5.99,
+      "s": 110,
+      "wt": 400,
+      "out": 8.4
+     },
+     {
+      "k": "zwords",
+      "text": "but she [[signed]]",
+      "at": 8.85,
+      "s": 110
+     }
+    ],
+    "seed": 47,
+    "bg": {
+     "src": "tw_dc",
+     "cap": "the federal courthouse, Washington, D.C. \u00b7 Toohool \u00b7 CC BY-SA 4.0",
+     "b": 0.2,
+     "zoom": [
+      1.04,
+      1.1
+     ]
+    }
+   },
+   "start": 46.26,
+   "dur": 11.13,
+   "cues": {
+    "j": 1.46,
+    "m": 4.53,
+    "r": 6.89,
+    "s": 9.55,
+    "L_p9_07": 0.0,
+    "E_p9_07": 5.51,
+    "L_p9_08": 6.01,
+    "E_p9_08": 8.32,
+    "L_p9_09": 8.92,
+    "E_p9_09": 10.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07",
+    "p9_08",
+    "p9_09"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 57.39,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.0,
+   "dur": 4.11,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_01.wav",
+   "text": "One piece of the story was still open. The very first one."
+  },
+  {
+   "id": "p9_02",
+   "start": 13.61,
+   "dur": 5.56,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_02.wav",
+   "text": "In January 2025, the SEC sued Musk over how he had built his stake."
+  },
+  {
+   "id": "p9_03",
+   "start": 19.57,
+   "dur": 3.17,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_03.wav",
+   "text": "It said he had told the market too late that he was buying."
+  },
+  {
+   "id": "p9_03b",
+   "start": 23.19,
+   "dur": 5.3,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_03b.wav",
+   "text": "It said he bought about $500 million of shares after the deadline had passed."
+  },
+  {
+   "id": "p9_04",
+   "start": 28.99,
+   "dur": 4.39,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_04.wav",
+   "text": "And that the delay had saved him about $150 million."
+  },
+  {
+   "id": "p9_05",
+   "start": 33.88,
+   "dur": 7.2,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_05.wav",
+   "text": "In May 2026, the case was settled. A trust of his would pay a penalty of $1.5 million."
+  },
+  {
+   "id": "p9_06",
+   "start": 41.58,
+   "dur": 4.18,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_06.wav",
+   "text": "The SEC had dropped its demand for the $150 million."
+  },
+  {
+   "id": "p9_07",
+   "start": 46.26,
+   "dur": 5.51,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_07.wav",
+   "text": "In July, a federal judge approved it. She wrote that she had \"serious misgivings\"."
+  },
+  {
+   "id": "p9_08",
+   "start": 52.27,
+   "dur": 2.31,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_08.wav",
+   "text": "And that she saw \"red flags\"."
+  },
+  {
+   "id": "p9_09",
+   "start": 55.18,
+   "dur": 1.21,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_09.wav",
+   "text": "But she signed."
+  }
+ ],
+ "t0": 522.446
+}

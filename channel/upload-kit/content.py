@@ -486,6 +486,96 @@ FILMS['wework']['sources'] = (
     'SOURCES\nThe We Company\'s Form S-1 (U.S. Securities and Exchange Commission, 14 August 2019); reporting by CNBC, Fortune, Bloomberg, NPR, AP (via PBS NewsHour and NY1), Axios and Quartz, '
     'credited on screen where used; Adam Neumann\'s 2026 interview on The Diary of a CEO, as reported by Fortune. Full source list with links: in the pinned comment thread.')
 
+# ---- Red Bull and Twitter to X (parts 1-10 each: cold open + chapter 1, chapters 2-9, the recap and outro)
+def _newfilm(tree, pre):
+    P, L = parts(f'/home/claude/{tree}/rm/src/rs_p%d.json', range(1, 11))
+    card1 = [x for x in P[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
+    src = [m.group(2).strip() for m in re.finditer(r'^- ([RT]\d+) (.+)$', open(f'/home/claude/{tree}/script/facts.md').read(), re.M)]
+    ph = json.load(open(f'/home/claude/{tree}/h1/photos.json'))
+    blob = ''.join(json.dumps(tl) for _, tl, _ in P)
+    used = [k for k in ph if re.search(r'\b' + k + r'\b', blob)]
+    plist = '; '.join(f"{ph[k].get('what', k)}: {ph[k]['credit'].replace(' · ', ', ')}" for k in sorted(used))
+    def at(pat):
+        for _n, _tl, _o in P:
+            for _ln in _tl['lines']:
+                if re.search(pat, _ln['text']): return mmss(_o + _ln['start'])
+        raise SystemExit(f'{tree} line not found: ' + pat)
+    mp4 = f'/home/claude/{tree}/' + {'redbull': 'RedBull', 'twitter': 'Twitter'}[tree] + '_full_1080p.mp4'
+    return P, L, card1, src, plist, at, (os.path.getsize(mp4) if os.path.exists(mp4) else 0)
+
+rb_parts, rb_len, rb_card1, rb_src, rb_photo_list, _rbt, _rbb = _newfilm('redbull', 'rb')
+FILMS['redbull'] = dict(
+    name='Red Bull', co='Red Bull', file='RedBull_full_1080p.mp4', bytes=_rbb, length=rb_len,
+    timelines=rb_parts, cold='14 October 2012: a jump from 128,100 feet, paid for by a soft drink',
+    chapters=['1. The Tonic', '2. The Jet Lag', '3. The Can', '4. The Rumour', '5. The Teams', '6. The Jump', '7. The Wings', '8. The Heir', '9. After'], ch1_card=rb_card1,
+    titles=[('A', 'Red Bull\'s Founder Said Taste Was "of No Importance". It Sells Nearly 14 Billion Cans a Year.',
+             'The quote is Dietrich Mateschitz to Bloomberg Businessweek (2011): "Taste is of no importance whatsoever." Red Bull says it sold nearly 14 billion cans in 2025. Pairs with B01 or B04.'),
+            ('B', 'A Soft Drink Paid for a Jump From 128,100 Feet. Here Is Why.',
+             'Red Bull Stratos, 14 Oct 2012: 128,100 ft is Red Bull\'s own figure; YouTube counted more than 8 million concurrent streams. Pairs with B02 or B06.'),
+            ('C', 'Red Bull Bought an F1 Team for a Reported $1. It Has Won 6 Constructors\' Titles.',
+             'Mateschitz confirmed the Jaguar purchase in Nov 2004; the price was never published and is reported as a nominal $1 (the film says "reported"). 6 constructors\' championships: formula1.com. Pairs with B03.')],
+    spares=['The Story of Red Bull', 'Red Bull: The Drink Was Only Half the Product'],
+    hook=('On 14 October 2012, a man stepped off a capsule 128,100 feet above New Mexico, with more than 8 million live streams watching on YouTube. '
+          'It was not paid for by a space agency. It was paid for by a soft drink, whose co-founder once said its taste was "of no importance whatsoever".\n\n'
+          'This is the story of Red Bull: a Thai tonic for labourers, an Austrian toothpaste salesman with jet lag, a small can at about $2, the rumour the company let run, '
+          'the French ban, two Formula One teams, the jump, the "gives you wings" lawsuit, the hit-and-run case that carries the family name, and nearly 14 billion cans a year.'),
+    music=('original', []), macleod=[],
+    disc=('Chapter 8 covers a criminal case against a member of the family that co-owns Red Bull; the case is against him, not the company, and he has not stood trial.'),
+    hashtags='#RedBull #Formula1 #BusinessDocumentary',
+    tags=['red bull', 'red bull documentary', 'red bull story', 'dietrich mateschitz', 'red bull gives you wings', 'red bull stratos', 'felix baumgartner', 'red bull racing',
+          'red bull f1', 'krating daeng', 'chaleo yoovidhya', 'red bull marketing', 'red bull lawsuit', 'how red bull started', 'energy drink', 'max verstappen',
+          'business documentary', 'company documentary', 'tycoon media'],
+    pinned=('Red Bull\'s founder said taste was "of no importance whatsoever" and charged about $2 a can anyway. Is Red Bull a drinks company, or an advertising company that happens to sell a drink? '
+            'Pick one and tell me why.\n\nAnd tell me which company I should break down next.'),
+    reply='Sources:\n' + '\n'.join(rb_src),
+    voice_names=(f"Chaleo Yoovidhya, said Chah-lay-oh Yoo-wit-ta-ya ({_rbt('Chaleo Yoovidhya developed')}), Krating Daeng, said Kra-ting Dang ({_rbt('He called it Krating')}), "
+                 f"Dietrich Mateschitz ({_rbt('His name was Dietrich')}), Styria ({_rbt('Styria')}), Blendax ({_rbt('Blendax')}), Johannes Kastner ({_rbt('Johannes Kastner')}), "
+                 f"Ibiza and taurine ({_rbt('around Ibiza')}), Minardi ({_rbt('Minardi')}), RB Leipzig and Bundesliga ({_rbt('RB Leipzig')}), Sebastian Vettel and Max Verstappen ({_rbt('Sebastian Vettel won')}), "
+                 f"Felix Baumgartner ({_rbt('Felix Baumgartner')}), Vorayuth Yoovidhya ({_rbt('Vorayuth Yoovidhya')})"),
+)
+FILMS['redbull']['photos'] = (
+    'IMAGES\nPhotographs (licence after each name): ' + rb_photo_list + '.\n'
+    'Diagrams (the altitude scale, the ownership bar, the cans, the price tags) are original illustrations. Logos are the companies\' own marks, used only to identify them.')
+FILMS['redbull']['sources'] = (
+    'SOURCES\nRed Bull\'s own company profile and its Stratos pages; the YouTube Official Blog; formula1.com; Bloomberg Businessweek (2011, as carried by NBC News) for Dietrich Mateschitz\'s quotes; '
+    'reporting by Reuters, AP (via Fortune), NPR, NBC News, Bloomberg, Fortune, the Irish Times, grandprix.com and The Nation (Thailand), credited on screen where used. Full source list: in the pinned comment thread.')
+
+tw_parts, tw_len, tw_card1, tw_src, tw_photo_list, _twt, _twb = _newfilm('twitter', 'tw')
+FILMS['twitter'] = dict(
+    name='Twitter', co='Twitter, X Corp., xAI, SpaceX', file='Twitter_full_1080p.mp4', bytes=_twb, length=tw_len,
+    timelines=tw_parts, cold='26 October 2022: "Let that sink in"',
+    chapters=['1. The Stake', '2. The Offer', '3. On Hold', '4. The Lawsuit', '5. The Keys', '6. The Cuts', '7. The X', '8. The Merger', '9. The Bill'], ch1_card=tw_card1,
+    titles=[('A', 'Elon Musk Paid $44 Billion for Twitter. Within a Year, the Name Was Gone.',
+             'About $44B: Twitter\'s own release of 25 Apr 2022. The deal closed 27 Oct 2022 and the rebrand to X was July 2023, so "within a year" holds. Pairs with T02 or T01.'),
+            ('B', 'He Called $54.20 His "Best and Final Offer". Then He Spent a Summer Trying Not to Pay It.',
+             'The offer letter of 13 Apr 2022; the termination letter of 8 July and the Delaware case until he reversed in early October. Pairs with T04.'),
+            ('C', 'Twitter Had About 7,500 Employees. A Week After Musk Bought It, 3,700 Were Cut.',
+             'Roughly 7,500 staff and about 3,700 cut on 4 Nov 2022 (CBS News, Bloomberg). Keep "about". Pairs with T03.')],
+    spares=['How Twitter Became X', 'Twitter: The $44 Billion Bird'],
+    hook=('On 26 October 2022, a man walked into Twitter\'s headquarters carrying a sink. One day later he owned the company, for about $44 billion: '
+          'a price he had offered himself, and then spent a summer in court trying not to pay. Within a year, the name Twitter was gone.\n\n'
+          'This is the story of how Twitter became X: the quiet 9% stake, the "best and final offer" of $54.20 a share, the deal put "on hold", the lawsuit in Delaware, '
+          'the day the keys changed hands, about 3,700 jobs cut in a week, the $8 check mark, the rebrand, the advertisers, the sale to xAI and then to SpaceX, and the SEC case that closed in 2026.'),
+    music=('original', []), macleod=[],
+    disc=('xAI, which appears in chapter 8, competes with Anthropic; the film holds it to the same sources as everyone else. Posts are shown as words quoted in the cited sources, not as captures.'),
+    hashtags='#Twitter #ElonMusk #BusinessDocumentary',
+    tags=['twitter', 'twitter documentary', 'elon musk twitter', 'twitter to x', 'how twitter became x', 'elon musk', 'twitter takeover', 'x corp', 'twitter layoffs',
+          'parag agrawal', 'linda yaccarino', 'twitter v musk', 'xai', 'twitter blue', 'twitter explained', 'business documentary', 'company documentary', 'tycoon media'],
+    pinned=('Musk paid about $44 billion for Twitter, and by his own figures the xAI deal valued it at $33 billion. Was buying it a mistake, or was the price never the point? '
+            'Pick one and tell me why.\n\nAnd tell me which company I should break down next.'),
+    reply='Sources:\n' + '\n'.join(tw_src),
+    voice_names=(f"Parag Agrawal, said Puh-rahg Ag-ra-wahl ({_twt('Parag Agrawal')}), Bret Taylor ({_twt('Bret Taylor')}), Court of Chancery ({_twt('Court of Chancery')}), "
+                 f"hellscape ({_twt('hellscape')}), Macy's and Chipotle ({_twt('Chipotle')}), Linda Yaccarino, said Yak-uh-REE-no ({_twt('His new chief executive')}), "
+                 f"xAI, said ex-A-I ({_twt('xAI, had acquired X')}), SEC ({_twt('the SEC sued')})"),
+)
+FILMS['twitter']['photos'] = (
+    'IMAGES\nPhotographs (licence after each name): ' + tw_photo_list + '.\n'
+    'Posts are set in an original card with the words as the cited sources quote them; they are not captures of the posts. No Twitter bird is drawn. '
+    'The crowd of dots in chapter 6 and the other diagrams are original illustrations. Logos are the companies\' own marks, used only to identify them.')
+FILMS['twitter']['sources'] = (
+    'SOURCES\nTwitter\'s press release of 25 April 2022 (filed with the SEC); the complaint in Twitter v. Musk (Delaware Court of Chancery, 12 July 2022); '
+    'reporting by NPR, Bloomberg, Reuters, CNBC, TechCrunch, Fortune, Axios, CBS News, NBC News and The Guardian, credited on screen where used. Full source list: in the pinned comment thread.')
+
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
     rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
@@ -532,6 +622,8 @@ FILMS['rockstar']['cards'] = [(mmss(find_line(FILMS['rockstar'], r'already on ba
 FILMS['palantir']['cards'] = [(mmss(find_line(FILMS['palantir'], r'^Nvidia\. And Palantir')), 'Nvidia film', 'Michael Burry bets against Nvidia and Palantir (the line names both)')]
 FILMS['ftx']['cards'] = []
 FILMS['wework']['cards'] = []
+FILMS['redbull']['cards'] = []
+FILMS['twitter']['cards'] = [(mmss(find_line(FILMS['twitter'], r'SpaceX acquired xAI')), 'SpaceX film', 'SpaceX acquires xAI, and X with it')]
 FILMS['openai']['cards'] = [(mmss(find_line(FILMS['openai'], r'launched a rival: Anthropic')), 'Anthropic film', 'Anthropic: the rival started by people who left OpenAI'), (mmss(find_line(FILMS['openai'], r"ahead of Elon Musk's SpaceX")), 'SpaceX film', 'SpaceX comes up: OpenAI passed it as the largest startup (Bloomberg)')]
 
 # ---------------------------------------------------------------- captions (.srt) from the timelines
@@ -549,7 +641,7 @@ def display_text(k, ln):
         t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
         for a, b in RESPELL['anthropic']: t = t.replace(a, b)
         return t
-    if k in ('rockstar', 'palantir', 'openai', 'ftx', 'wework'): return ln['text']        # tts/vo.json display text (take edits applied)
+    if k in ('rockstar', 'palantir', 'openai', 'ftx', 'wework', 'redbull', 'twitter'): return ln['text']        # tts/vo.json display text (take edits applied)
     return script[k].get(ln['id'], ln['text'])
 
 def srt_time(t):
@@ -603,30 +695,30 @@ for k, f in FILMS.items():
                 d = dur * len(c) / tot
                 n += 1; rows.append(f'{n}\n{srt_time(t)} --> {srt_time(t + d - 0.04)}\n{two_lines(c)}\n')
                 t += d
-    open(f'{HERE}/captions/TycoonMedia_{f["name"]}_EN.srt', 'w').write('\n'.join(rows))
-    f['srt'] = f'captions/TycoonMedia_{f["name"]}_EN.srt'; f['srt_cues'] = n
+    open(f'{HERE}/captions/TycoonMedia_{f["name"].replace(" ", "")}_EN.srt', 'w').write('\n'.join(rows))
+    f['srt'] = f'captions/TycoonMedia_{f["name"].replace(" ", "")}_EN.srt'; f['srt_cues'] = n
 
 # ---------------------------------------------------------------- thumbnails (every one made so far)
 WORDS = {}
-for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2), ('make_oa.py', 2), ('make_fx.py', 2), ('make_ww.py', 2)):
+for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2), ('make_oa.py', 2), ('make_fx.py', 2), ('make_ww.py', 2), ('make_rb.py', 2), ('make_tw.py', 2)):
     src = open(f'/home/claude/video-assets/thumbnails/{fn}').read()
-    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRPOXW]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
+    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRPOXWBT]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
         body = m.group(2)
         ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
         WORDS[(setn, m.group(1))] = ' / '.join(ws)
 thumbs = []
-for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa'), (2, 'out_fx'), (2, 'out_ww')):
-    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPOXW][0-9][0-9].jpg')):
+for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa'), (2, 'out_fx'), (2, 'out_ww'), (2, 'out_rb'), (2, 'out_tw')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPOXWBT][0-9][0-9].jpg')):
         tid = os.path.basename(p)[:-4]
-        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai', 'X': 'ftx', 'W': 'wework'}[tid[0]]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai', 'X': 'ftx', 'W': 'wework', 'B': 'redbull', 'T': 'twitter'}[tid[0]]
         thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
                            words=WORDS.get((setn, tid), '')))
-assert len(thumbs) == 94, len(thumbs)
+assert len(thumbs) == 106, len(thumbs)
 
 # ---------------------------------------------------------------- write
-kit = dict(channel='Tycoon Media', built='25 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
+kit = dict(channel='Tycoon Media', built='26 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
            settings=SETTINGS)
-for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx', 'wework'):
+for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx', 'wework', 'redbull', 'twitter'):
     f = FILMS[k]
     kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
                            titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),

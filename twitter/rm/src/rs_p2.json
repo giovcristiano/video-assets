@@ -1,0 +1,531 @@
+{
+ "total": 65.411,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Offer",
+    "q": "What is a [[town square]] worth?",
+    "photo": "tw_hq",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "Twitter's headquarters, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Bret Taylor",
+      "top": "13 April 2022: a letter to",
+      "role": "chair of Twitter's board",
+      "photo": "tw_taylor",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 22%",
+      "note": "TechCrunch \u00b7 CC BY 2.0",
+      "at": 0.0,
+      "s": 76,
+      "tw": 900,
+      "out": 4.092
+     },
+     {
+      "k": "znum",
+      "to": 54.2,
+      "dec": 2,
+      "pre": "$",
+      "at": 4.542,
+      "dur": 1.0,
+      "s": 320,
+      "cap": "for every share",
+      "capAt": [
+       "p",
+       -1.1
+      ]
+     }
+    ],
+    "seed": 8
+   },
+   "start": 9.0,
+   "dur": 8.862,
+   "cues": {
+    "d": 0.22,
+    "t": 3.4,
+    "p": 5.342,
+    "L_p2_01": 0.0,
+    "E_p2_01": 4.362,
+    "L_p2_02": 4.812,
+    "E_p2_02": 8.462
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "roll",
+     13.542,
+     14.542
+    ],
+    [
+     "land",
+     14.542
+    ]
+   ]
+  },
+  {
+   "name": "p2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"This is my [[best and final offer]].\"",
+      "by": "Elon Musk, letter to Twitter's board, 13 April 2022",
+      "at": 0.25,
+      "s": 78,
+      "wt": 400,
+      "out": 4.78
+     },
+     {
+      "k": "zwords",
+      "text": "\"Twitter has [[extraordinary potential]]. I will unlock it.\"",
+      "by": "the same letter",
+      "at": 5.23,
+      "s": 68,
+      "wt": 400
+     }
+    ],
+    "seed": 9,
+    "flat": true
+   },
+   "start": 17.862,
+   "dur": 9.9,
+   "cues": {
+    "b": 2.42,
+    "x": 6.03,
+    "u": 8.49,
+    "L_p2_03": 0.0,
+    "E_p2_03": 4.19,
+    "L_p2_03b": 4.69,
+    "E_p2_03b": 9.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03",
+    "p2_03b"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "25 April 2022",
+      "at": 0.43,
+      "s": 150,
+      "sub": "Twitter says yes",
+      "subAt": [
+       "y",
+       -0.3
+      ],
+      "out": 2.81
+     },
+     {
+      "k": "znum",
+      "to": 44,
+      "pre": "$",
+      "unit": "B",
+      "at": 3.26,
+      "dur": 1.0,
+      "s": 320,
+      "cap": "in cash",
+      "capAt": [
+       "t",
+       0.5
+      ],
+      "out": 6.55
+     },
+     {
+      "k": "bars",
+      "title": "price per share",
+      "at": 7.0,
+      "lw": 560,
+      "items": [
+       {
+        "label": "1 April: before anyone knew",
+        "v": 39.3,
+        "s": "the market price",
+        "tone": "dim",
+        "at": [
+         "p",
+         -0.8
+        ]
+       },
+       {
+        "label": "Musk's offer",
+        "v": 54.2,
+        "s": "$54.20: 38% more",
+        "at": [
+         "p",
+         -0.3
+        ]
+       }
+      ],
+      "note": "38% premium: Twitter's announcement, 25 April 2022"
+     }
+    ],
+    "seed": 10,
+    "bg": {
+     "src": "tw_wallst",
+     "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+     "b": 0.16,
+     "zoom": [
+      1.04,
+      1.1
+     ]
+    }
+   },
+   "start": 27.762,
+   "dur": 12.99,
+   "cues": {
+    "y": 1.83,
+    "t": 4.06,
+    "p": 8.0,
+    "L_p2_04": 0.0,
+    "E_p2_04": 2.45,
+    "L_p2_05": 2.9,
+    "E_p2_05": 7.13,
+    "L_p2_06": 7.63,
+    "E_p2_06": 12.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04",
+    "p2_05",
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     28.192
+    ],
+    [
+     "roll",
+     31.022,
+     32.022
+    ],
+    [
+     "land",
+     32.022
+    ],
+    [
+     "ui",
+     34.962
+    ],
+    [
+     "ui",
+     35.462
+    ]
+   ]
+  },
+  {
+   "name": "p2d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "split",
+      "at": 0.26,
+      "title": "how he would pay",
+      "parts": [
+       {
+        "pct": 55,
+        "label": "debt and margin loans",
+        "sub": "$25.5 billion",
+        "tone": "dim",
+        "at": [
+         "d",
+         -0.7
+        ]
+       },
+       {
+        "pct": 45,
+        "label": "equity",
+        "sub": "about $21 billion",
+        "at": [
+         "e",
+         -0.8
+        ]
+       }
+      ],
+      "note": "Twitter's announcement, 25 April 2022 (shares of the $46.5 billion committed, rounded)"
+     }
+    ],
+    "seed": 11,
+    "flat": true
+   },
+   "start": 40.752,
+   "dur": 8.21,
+   "cues": {
+    "d": 1.46,
+    "e": 5.69,
+    "L_p2_07": 0.0,
+    "E_p2_07": 7.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.012
+    ],
+    [
+     "pop",
+     41.512
+    ],
+    [
+     "pop",
+     45.642
+    ]
+   ]
+  },
+  {
+   "name": "p2e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Elon Musk",
+      "top": "in Twitter's announcement",
+      "role": "25 April 2022",
+      "photo": "tw_musk2",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 25%",
+      "note": "Minist\u00e9rio das Comunica\u00e7\u00f5es \u00b7 CC BY 2.0",
+      "at": 0.37,
+      "s": 72,
+      "tw": 1000,
+      "quote": "\"[[Free speech]] is the bedrock of a functioning democracy\"",
+      "quoteAt": [
+       "f",
+       -0.4
+      ],
+      "qs": 48,
+      "out": 7.02
+     },
+     {
+      "k": "zwords",
+      "text": "\"the digital [[town square]]\"",
+      "by": "what he called Twitter, in the same announcement",
+      "at": 7.47,
+      "s": 92,
+      "wt": 400
+     }
+    ],
+    "seed": 12
+   },
+   "start": 48.962,
+   "dur": 10.24,
+   "cues": {
+    "w": 1.57,
+    "f": 3.13,
+    "t": 8.57,
+    "L_p2_08": 0.0,
+    "E_p2_08": 2.65,
+    "L_p2_09": 3.1,
+    "E_p2_09": 6.43,
+    "L_p2_10": 6.93,
+    "E_p2_10": 9.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08",
+    "p2_09",
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     49.332
+    ]
+   ]
+  },
+  {
+   "name": "p2f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.0,
+      "w": 900,
+      "s": 60,
+      "items": [
+       {
+        "text": "the contract: signed",
+        "at": [
+         "s",
+         -0.5
+        ]
+       },
+       {
+        "text": "all that was left: to pay",
+        "at": [
+         "p",
+         -1.0
+        ],
+        "tone": "blue"
+       }
+      ]
+     }
+    ],
+    "seed": 13,
+    "flat": true
+   },
+   "start": 59.202,
+   "dur": 4.259,
+   "cues": {
+    "s": 0.75,
+    "p": 2.89,
+    "L_p2_11": 0.0,
+    "E_p2_11": 3.359
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     59.452
+    ],
+    [
+     "tick",
+     61.092
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 63.461,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.0,
+   "dur": 4.362,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_01.wav",
+   "text": "On the 13th of April, he wrote to the chair of Twitter's board, Bret Taylor."
+  },
+  {
+   "id": "p2_02",
+   "start": 13.812,
+   "dur": 3.65,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_02.wav",
+   "text": "He offered $54.20 for every share."
+  },
+  {
+   "id": "p2_03",
+   "start": 17.862,
+   "dur": 4.19,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_03.wav",
+   "text": "And he added one line. \"This is my best and final offer.\""
+  },
+  {
+   "id": "p2_03b",
+   "start": 22.552,
+   "dur": 4.61,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_03b.wav",
+   "text": "He wrote that Twitter had \"extraordinary potential\". \"I will unlock it.\""
+  },
+  {
+   "id": "p2_04",
+   "start": 27.762,
+   "dur": 2.45,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_04.wav",
+   "text": "Twelve days later, Twitter said yes."
+  },
+  {
+   "id": "p2_05",
+   "start": 30.662,
+   "dur": 4.23,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_05.wav",
+   "text": "The total came to about $44 billion, in cash."
+  },
+  {
+   "id": "p2_06",
+   "start": 35.392,
+   "dur": 4.86,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_06.wav",
+   "text": "That was 38% more than the shares had been worth before anyone knew he was buying."
+  },
+  {
+   "id": "p2_07",
+   "start": 40.752,
+   "dur": 7.71,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_07.wav",
+   "text": "To pay for it, he lined up $25.5 billion of debt and margin loans, and about $21 billion of equity."
+  },
+  {
+   "id": "p2_08",
+   "start": 48.962,
+   "dur": 2.65,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_08.wav",
+   "text": "In the announcement, he explained why he wanted it."
+  },
+  {
+   "id": "p2_09",
+   "start": 52.062,
+   "dur": 3.33,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_09.wav",
+   "text": "\"Free speech is the bedrock of a functioning democracy.\""
+  },
+  {
+   "id": "p2_10",
+   "start": 55.892,
+   "dur": 2.71,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_10.wav",
+   "text": "He called Twitter \"the digital town square\"."
+  },
+  {
+   "id": "p2_11",
+   "start": 59.202,
+   "dur": 3.359,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p2_11.wav",
+   "text": "The contract was signed. All that was left was to pay."
+  }
+ ],
+ "t0": 77.617
+}

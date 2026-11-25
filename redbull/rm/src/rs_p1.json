@@ -1,0 +1,851 @@
+{
+ "total": 90.157,
+ "scenes": [
+  {
+   "name": "co1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Sunday",
+      "text": "14 October 2012",
+      "at": 0.32,
+      "s": 150,
+      "out": 2.969
+     },
+     {
+      "k": "alt",
+      "at": 3.419,
+      "rise": [
+       "m",
+       -0.1
+      ],
+      "topAt": [
+       "f",
+       0.2
+      ],
+      "unit": "ft",
+      "top": 39.045,
+      "topText": "128,100",
+      "marks": [
+       {
+        "km": 11,
+        "label": "airliners cruise about here"
+       }
+      ],
+      "title": "ROSWELL, NEW MEXICO",
+      "note": "height of the jump: 128,100 feet (YouTube, 14 October 2012)"
+     }
+    ],
+    "seed": 1,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 10.459,
+   "cues": {
+    "d": 0.72,
+    "m": 3.719,
+    "f": 5.939,
+    "L_co01": 0.6,
+    "E_co01": 3.149,
+    "L_co02": 3.599,
+    "E_co02": 10.059
+   },
+   "enter": "fade",
+   "lines": [
+    "co01",
+    "co02"
+   ],
+   "snd": [
+    [
+     "ui",
+     0.32
+    ],
+    [
+     "ui",
+     3.419
+    ]
+   ]
+  },
+  {
+   "name": "co2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.0,
+      "nodes": [
+       {
+        "id": "y",
+        "label": "YouTube",
+        "x": 960,
+        "y": 300,
+        "at": [
+         "v",
+         -1.2
+        ],
+        "logo": "youtube",
+        "tone": "red",
+        "big": true
+       }
+      ],
+      "edges": [],
+      "out": 0.0
+     },
+     {
+      "k": "znum",
+      "to": 8,
+      "unit": "M",
+      "at": 0.0,
+      "dur": 1.0,
+      "s": 320,
+      "cap": "live streams on YouTube, at the same moment",
+      "capAt": [
+       "v",
+       -1.0
+      ],
+      "sub": "\"more than 8 million concurrent livestreams\": YouTube, 14 October 2012",
+      "subAt": [
+       "v",
+       0.5
+      ]
+     }
+    ],
+    "seed": 2
+   },
+   "start": 10.459,
+   "dur": 5.795,
+   "cues": {
+    "v": 0.44,
+    "y": 2.69,
+    "L_co03": -0.0,
+    "E_co03": 5.295
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.699
+    ],
+    [
+     "roll",
+     10.459,
+     11.459
+    ],
+    [
+     "land",
+     11.459
+    ]
+   ]
+  },
+  {
+   "name": "co3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "alt",
+      "at": 0.05,
+      "rise": -9,
+      "topAt": -5,
+      "jump": [
+       "j",
+       -0.15
+      ],
+      "land": [
+       "s",
+       1.0
+      ],
+      "marks": [
+       {
+        "km": 11,
+        "label": "airliners cruise about here"
+       }
+      ],
+      "clock": 259,
+      "speed": "faster than sound",
+      "speedAt": [
+       "s",
+       -0.9
+      ],
+      "title": "ROSWELL, NEW MEXICO"
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 16.254,
+   "dur": 7.43,
+   "cues": {
+    "j": 0.86,
+    "f": 2.18,
+    "s": 6.03,
+    "L_co04": 0.0,
+    "E_co04": 1.52,
+    "L_co05": 2.02,
+    "E_co05": 6.93
+   },
+   "enter": "cut",
+   "lines": [
+    "co04",
+    "co05"
+   ],
+   "snd": [
+    [
+     "ui",
+     16.304
+    ],
+    [
+     "whoosh1",
+     16.964
+    ],
+    [
+     "land",
+     23.284
+    ]
+   ]
+  },
+  {
+   "name": "co4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.29,
+      "w": 1100,
+      "s": 54,
+      "items": [
+       {
+        "text": "paid for by a space agency",
+        "tone": "dim",
+        "strike": true,
+        "at": [
+         "a",
+         -0.6
+        ]
+       },
+       {
+        "text": "paid for by a soft drink",
+        "at": [
+         "d",
+         -0.5
+        ]
+       }
+      ],
+      "out": 6.03
+     },
+     {
+      "k": "zwords",
+      "text": "\"Taste is of [[no importance whatsoever]]\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 6.48,
+      "s": 74,
+      "wt": 400
+     }
+    ],
+    "seed": 4
+   },
+   "start": 23.684,
+   "dur": 10.89,
+   "cues": {
+    "a": 1.19,
+    "d": 3.67,
+    "c": 6.06,
+    "t": 7.48,
+    "L_co06": 0.0,
+    "E_co06": 4.6,
+    "L_co07": 5.1,
+    "E_co07": 10.29
+   },
+   "enter": "cut",
+   "lines": [
+    "co06",
+    "co07"
+   ],
+   "snd": [
+    [
+     "tick",
+     24.274
+    ],
+    [
+     "tick",
+     26.854
+    ]
+   ]
+  },
+  {
+   "name": "co5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.89,
+      "nodes": [
+       {
+        "id": "rb",
+        "label": "Red Bull",
+        "x": 960,
+        "y": 500,
+        "at": [
+         "x",
+         -0.9
+        ],
+        "logo": "redbull",
+        "tone": "blue",
+        "big": true,
+        "sub": "the story"
+       }
+      ],
+      "edges": [],
+      "out": 2.22
+     },
+     {
+      "k": "zlist",
+      "at": 2.67,
+      "w": 1150,
+      "items": [
+       {
+        "text": "a tonic for Thai labourers",
+        "at": [
+         "t",
+         -0.4
+        ]
+       },
+       {
+        "text": "an Austrian salesman",
+        "at": [
+         "s",
+         -0.9
+        ]
+       },
+       {
+        "text": "the most ambitious advertising ever built around a can",
+        "at": [
+         "a",
+         -1.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 5,
+    "flat": true
+   },
+   "start": 34.574,
+   "dur": 10.987,
+   "cues": {
+    "x": 1.79,
+    "t": 3.37,
+    "s": 5.75,
+    "a": 7.64,
+    "L_co08": 0.3,
+    "E_co08": 2.64,
+    "L_co09": 3.14,
+    "E_co09": 10.187
+   },
+   "enter": "cut",
+   "lines": [
+    "co08",
+    "co09"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.464
+    ],
+    [
+     "tick",
+     37.544
+    ],
+    [
+     "tick",
+     39.424
+    ],
+    [
+     "tick",
+     40.614
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 1,
+    "title": "The Tonic",
+    "q": "Where did Red Bull [[really]] come from?",
+    "photo": "rb_cans",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0"
+   },
+   "start": 45.561,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p1a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.64,
+      "w": 900,
+      "s": 64,
+      "items": [
+       {
+        "text": "Austria",
+        "tone": "dim",
+        "strike": true,
+        "at": [
+         "a",
+         -0.5
+        ]
+       },
+       {
+        "text": "Thailand",
+        "at": [
+         "t",
+         -0.4
+        ]
+       }
+      ],
+      "out": 3.752
+     },
+     {
+      "k": "obj",
+      "type": "Founder",
+      "title": "Chaleo Yoovidhya",
+      "icon": "doc",
+      "at": 4.202,
+      "rows": [
+       {
+        "k": "When",
+        "v": "the 1970s",
+        "at": [
+         "y",
+         -0.3
+        ]
+       },
+       {
+        "k": "Where",
+        "v": "Thailand",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "k": "What he made",
+        "v": "an energy tonic",
+        "at": [
+         "e",
+         -0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 6,
+    "bg": {
+     "src": "rb_bkknight",
+     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.2,
+     "zoom": [
+      1.04,
+      1.1
+     ],
+     "at": [
+      "t",
+      -0.6
+     ]
+    }
+   },
+   "start": 54.561,
+   "dur": 10.952,
+   "cues": {
+    "a": 1.54,
+    "t": 3.42,
+    "y": 4.902,
+    "c": 7.212,
+    "e": 9.432,
+    "L_p1_01": 0.0,
+    "E_p1_01": 4.222,
+    "L_p1_02": 4.672,
+    "E_p1_02": 10.502
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01",
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     55.601
+    ],
+    [
+     "tick",
+     57.581
+    ],
+    [
+     "ui",
+     58.763
+    ],
+    [
+     "tick",
+     59.163
+    ],
+    [
+     "tick",
+     61.573
+    ],
+    [
+     "tick",
+     63.493
+    ]
+   ]
+  },
+  {
+   "name": "p1b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "born into\n[[modest circumstances]]",
+      "at": 0.08,
+      "s": 84,
+      "out": 3.36
+     },
+     {
+      "k": "zwords",
+      "text": "a drink for people who\n[[worked with their hands]]",
+      "at": 3.81,
+      "s": 80,
+      "out": 6.1
+     },
+     {
+      "k": "zwords",
+      "text": "\"to combat [[fatigue]] amongst labourers\"",
+      "by": "how The Nation (Thailand) describes its purpose, July 2025",
+      "at": 6.55,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 7
+   },
+   "start": 65.513,
+   "dur": 9.31,
+   "cues": {
+    "m": 0.98,
+    "h": 5.11,
+    "f": 7.25,
+    "l": 8.08,
+    "L_p1_03": 0.0,
+    "E_p1_03": 5.87,
+    "L_p1_04": 6.32,
+    "E_p1_04": 8.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03",
+    "p1_04"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p1c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[Krating Daeng]]",
+      "at": 0.28,
+      "s": 150,
+      "top": "the name on the bottle",
+      "out": 2.41
+     },
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "k",
+        "label": "Krating Daeng",
+        "sub": "Thai",
+        "x": 560,
+        "y": 520,
+        "at": [
+         "r",
+         -1.0
+        ],
+        "w": 440
+       },
+       {
+        "id": "r",
+        "label": "\"red bull\"",
+        "sub": "in English",
+        "x": 1360,
+        "y": 520,
+        "at": [
+         "r",
+         -0.3
+        ],
+        "tone": "blue",
+        "w": 440
+       }
+      ],
+      "links": [
+       {
+        "a": "k",
+        "b": "r",
+        "at": [
+         "r",
+         -0.6
+        ],
+        "tone": "blue"
+       }
+      ],
+      "out": 4.69,
+      "at": 0.0
+     },
+     {
+      "k": "zwords",
+      "text": "a Thai drink,\nfor [[Thai workers]]",
+      "at": 5.14,
+      "s": 92
+     }
+    ],
+    "seed": 8,
+    "flat": true
+   },
+   "start": 74.823,
+   "dur": 8.19,
+   "cues": {
+    "k": 0.68,
+    "r": 3.71,
+    "t": 5.44,
+    "L_p1_05": -0.0,
+    "E_p1_05": 1.75,
+    "L_p1_06": 2.25,
+    "E_p1_06": 4.56,
+    "L_p1_07": 5.06,
+    "E_p1_07": 7.69
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05",
+    "p1_06",
+    "p1_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     77.533
+    ],
+    [
+     "ui",
+     78.233
+    ],
+    [
+     "whoosh1",
+     77.933
+    ]
+   ]
+  },
+  {
+   "name": "p1d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "1982",
+      "at": 0.28,
+      "s": 220,
+      "sub": "an Austrian on a business trip",
+      "subAt": [
+       "a",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 9,
+    "bg": {
+     "src": "rb_bkknight",
+     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.22,
+     "zoom": [
+      1.1,
+      1.02
+     ]
+    }
+   },
+   "start": 83.013,
+   "dur": 5.194,
+   "cues": {
+    "y": 0.68,
+    "a": 2.06,
+    "d": 3.58,
+    "L_p1_08": 0.0,
+    "E_p1_08": 4.294
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     83.293
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 88.207,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.6,
+   "dur": 2.549,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co01.wav",
+   "text": "The 14th of October, 2012."
+  },
+  {
+   "id": "co02",
+   "start": 3.599,
+   "dur": 6.46,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co02.wav",
+   "text": "A man stood on the step of a capsule, 128,100 feet above New Mexico."
+  },
+  {
+   "id": "co03",
+   "start": 10.459,
+   "dur": 5.295,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co03.wav",
+   "text": "More than 8 million live streams were watching on YouTube, all at the same moment."
+  },
+  {
+   "id": "co04",
+   "start": 16.254,
+   "dur": 1.52,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co04.wav",
+   "text": "Then he jumped."
+  },
+  {
+   "id": "co05",
+   "start": 18.274,
+   "dur": 4.91,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co05.wav",
+   "text": "He fell for 4 minutes and 19 seconds, and he broke the speed of sound."
+  },
+  {
+   "id": "co06",
+   "start": 23.684,
+   "dur": 4.6,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co06.wav",
+   "text": "It was not paid for by a space agency. It was paid for by a soft drink."
+  },
+  {
+   "id": "co07",
+   "start": 28.784,
+   "dur": 5.19,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co07.wav",
+   "text": "A drink whose own co-founder once said that its taste was \"of no importance whatsoever\"."
+  },
+  {
+   "id": "co08",
+   "start": 34.874,
+   "dur": 2.34,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co08.wav",
+   "text": "This is the story of Red Bull."
+  },
+  {
+   "id": "co09",
+   "start": 37.714,
+   "dur": 7.047,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/co09.wav",
+   "text": "Of a tonic for Thai labourers, an Austrian salesman, and the most ambitious advertising ever built around a can."
+  },
+  {
+   "id": "p1_01",
+   "start": 54.561,
+   "dur": 4.222,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_01.wav",
+   "text": "The story does not start in Austria. It starts in Thailand."
+  },
+  {
+   "id": "p1_02",
+   "start": 59.233,
+   "dur": 5.83,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_02.wav",
+   "text": "In the 1970s, a businessman named Chaleo Yoovidhya developed an energy tonic."
+  },
+  {
+   "id": "p1_03",
+   "start": 65.513,
+   "dur": 5.87,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_03.wav",
+   "text": "He had been born into modest circumstances. And his drink was made for people who worked with their hands."
+  },
+  {
+   "id": "p1_04",
+   "start": 71.833,
+   "dur": 2.59,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_04.wav",
+   "text": "It was meant to fight fatigue among labourers."
+  },
+  {
+   "id": "p1_05",
+   "start": 74.823,
+   "dur": 1.75,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_05.wav",
+   "text": "He called it Krating Daeng."
+  },
+  {
+   "id": "p1_06",
+   "start": 77.073,
+   "dur": 2.31,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_06.wav",
+   "text": "In English, that means \"red bull\"."
+  },
+  {
+   "id": "p1_07",
+   "start": 79.883,
+   "dur": 2.63,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_07.wav",
+   "text": "It was a Thai drink, for Thai workers."
+  },
+  {
+   "id": "p1_08",
+   "start": 83.013,
+   "dur": 4.294,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_08.wav",
+   "text": "Then, in 1982, an Austrian on a business trip drank one."
+  }
+ ],
+ "t0": 0.0
+}

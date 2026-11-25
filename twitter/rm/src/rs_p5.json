@@ -1,0 +1,371 @@
+{
+ "total": 46.105,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 5,
+    "title": "The Keys",
+    "q": "What do you do on [[day one]]?",
+    "photo": "tw_sign",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Thursday",
+      "text": "27 October 2022",
+      "at": 2.121,
+      "s": 150,
+      "sub": "Twitter belongs to Elon Musk",
+      "subAt": [
+       "b",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 24,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.24,
+     "zoom": [
+      1.03,
+      1.1
+     ]
+    }
+   },
+   "start": 9.0,
+   "dur": 8.011,
+   "cues": {
+    "s": 1.23,
+    "d": 2.621,
+    "b": 5.761,
+    "L_p5_01": 0.0,
+    "E_p5_01": 1.921,
+    "L_p5_02": 2.371,
+    "E_p5_02": 7.611
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     11.121
+    ]
+   ]
+  },
+  {
+   "name": "p5b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.0,
+      "w": 1250,
+      "s": 46,
+      "title": "fired that day",
+      "items": [
+       {
+        "text": "Parag Agrawal, chief executive",
+        "at": [
+         "c",
+         -0.3
+        ]
+       },
+       {
+        "text": "Ned Segal, chief financial officer",
+        "at": [
+         "f",
+         -0.5
+        ]
+       },
+       {
+        "text": "Sean Edgett, general counsel",
+        "at": [
+         "g",
+         -0.3
+        ]
+       },
+       {
+        "text": "Vijaya Gadde, head of legal and policy",
+        "at": [
+         "l",
+         -0.6
+        ]
+       }
+      ],
+      "foot": "Axios, 28 October 2022"
+     }
+    ],
+    "seed": 25
+   },
+   "start": 17.011,
+   "dur": 7.66,
+   "cues": {
+    "c": 0.16,
+    "f": 1.68,
+    "g": 3.02,
+    "l": 4.77,
+    "x": 6.07,
+    "L_p5_03": 0.0,
+    "E_p5_03": 7.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "tick",
+     16.871
+    ],
+    [
+     "tick",
+     18.191
+    ],
+    [
+     "tick",
+     19.731
+    ],
+    [
+     "tick",
+     21.181
+    ]
+   ]
+  },
+  {
+   "name": "p5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 0.0,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "27 Oct 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "the bird is freed",
+        "at": [
+         "b",
+         -0.3
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post",
+      "out": 5.83
+     },
+     {
+      "k": "zwords",
+      "text": "[[\u201cChief Twit\u201d]]",
+      "at": 6.43,
+      "s": 130,
+      "top": "his new profile"
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 24.671,
+   "dur": 8.95,
+   "cues": {
+    "f": 0.25,
+    "b": 3.57,
+    "t": 7.43,
+    "L_p5_04": 0.0,
+    "E_p5_04": 2.89,
+    "L_p5_05": 3.39,
+    "E_p5_05": 5.03,
+    "L_p5_06": 5.53,
+    "E_p5_06": 8.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04",
+    "p5_05",
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "msg",
+     24.671
+    ],
+    [
+     "type",
+     27.941,
+     0.51,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "a \"[[free-for-all hellscape]]\"",
+      "by": "what he told advertisers Twitter could not become, 27 October 2022",
+      "at": 3.26,
+      "s": 84,
+      "wt": 400,
+      "out": 5.93
+     },
+     {
+      "k": "obj",
+      "type": "Advertiser",
+      "title": "General Motors",
+      "icon": "doc",
+      "at": 6.38,
+      "rows": [
+       {
+        "k": "28 October 2022",
+        "v": "pauses its advertising on Twitter",
+        "at": [
+         "g",
+         0.2
+        ],
+        "tone": "red"
+       }
+      ],
+      "w": 1400,
+      "foot": "Bloomberg"
+     }
+    ],
+    "seed": 27,
+    "bg": {
+     "src": "tw_gm",
+     "cap": "General Motors headquarters, Detroit \u00b7 Crisco 1492 \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.04,
+      1.1
+     ],
+     "at": [
+      "g",
+      -0.8
+     ]
+    }
+   },
+   "start": 33.621,
+   "dur": 10.534,
+   "cues": {
+    "a": 0.53,
+    "h": 4.46,
+    "g": 6.88,
+    "L_p5_07": 0.0,
+    "E_p5_07": 5.39,
+    "L_p5_08": 5.89,
+    "E_p5_08": 9.634
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07",
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.001
+    ],
+    [
+     "tick",
+     40.701
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 44.155,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.0,
+   "dur": 1.921,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_01.wav",
+   "text": "He closed with a day to spare."
+  },
+  {
+   "id": "p5_02",
+   "start": 11.371,
+   "dur": 5.24,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_02.wav",
+   "text": "On the 27th of October, 2022, Twitter belonged to Elon Musk."
+  },
+  {
+   "id": "p5_03",
+   "start": 17.011,
+   "dur": 7.16,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_03.wav",
+   "text": "The chief executive, the chief financial officer, the general counsel and the head of legal and policy were fired that day."
+  },
+  {
+   "id": "p5_04",
+   "start": 24.671,
+   "dur": 2.89,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_04.wav",
+   "text": "His first post as owner was four words long."
+  },
+  {
+   "id": "p5_05",
+   "start": 28.061,
+   "dur": 1.64,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_05.wav",
+   "text": "\"The bird is freed.\""
+  },
+  {
+   "id": "p5_06",
+   "start": 30.201,
+   "dur": 2.92,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_06.wav",
+   "text": "He changed his profile to read \"Chief Twit\"."
+  },
+  {
+   "id": "p5_07",
+   "start": 33.621,
+   "dur": 5.39,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_07.wav",
+   "text": "And he told advertisers that Twitter could not become what he called a \"free-for-all hellscape\"."
+  },
+  {
+   "id": "p5_08",
+   "start": 39.511,
+   "dur": 3.744,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_08.wav",
+   "text": "The next day, General Motors paused its advertising on Twitter."
+  }
+ ],
+ "t0": 265.1
+}

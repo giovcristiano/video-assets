@@ -1,0 +1,458 @@
+{
+ "total": 65.076,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 7,
+    "title": "The X",
+    "q": "Why delete a [[famous name]]?",
+    "photo": "tw_hq_bare",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "the headquarters with its sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "July 2023",
+      "at": 0.0,
+      "s": 170,
+      "sub": "the bird goes too",
+      "subAt": [
+       "b",
+       -0.4
+      ],
+      "out": 4.378
+     },
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "t",
+        "label": "Twitter",
+        "x": 560,
+        "y": 520,
+        "at": [
+         "x",
+         -1.3
+        ],
+        "w": 380,
+        "tone": "dim"
+       },
+       {
+        "id": "x",
+        "label": "X",
+        "x": 1360,
+        "y": 520,
+        "at": [
+         "x",
+         -0.3
+        ],
+        "tone": "blue",
+        "w": 300
+       }
+      ],
+      "links": [
+       {
+        "a": "t",
+        "b": "x",
+        "at": [
+         "x",
+         -0.7
+        ],
+        "tone": "blue"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 35,
+    "flat": true
+   },
+   "start": 9.0,
+   "dur": 7.148,
+   "cues": {
+    "j": 0.16,
+    "b": 2.1,
+    "x": 5.978,
+    "L_p7_01": 0.0,
+    "E_p7_01": 3.138,
+    "L_p7_02": 3.588,
+    "E_p7_02": 6.648
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "ui",
+     13.678
+    ],
+    [
+     "ui",
+     14.678
+    ],
+    [
+     "whoosh1",
+     14.278
+    ]
+   ]
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "an \"[[everything app]]\"",
+      "by": "Musk's phrase for the idea",
+      "at": 0.25,
+      "s": 96,
+      "wt": 400,
+      "out": 4.54
+     },
+     {
+      "k": "zwho",
+      "name": "Linda Yaccarino",
+      "role": "chief executive of X: July 2023",
+      "photo": "tw_yaccarino",
+      "pw": 380,
+      "ph": 460,
+      "pos": "40% 25%",
+      "note": "UK Home Office \u00b7 CC BY 2.0",
+      "at": 4.99,
+      "s": 70,
+      "tw": 980,
+      "quote": "\"the future state of [[unlimited interactivity]]\"",
+      "quoteAt": [
+       "f",
+       -0.6
+      ],
+      "qs": 48
+     }
+    ],
+    "seed": 36
+   },
+   "start": 16.148,
+   "dur": 12.425,
+   "cues": {
+    "e": 2.79,
+    "l": 5.89,
+    "f": 8.74,
+    "L_p7_03": -0.0,
+    "E_p7_03": 4.0,
+    "L_p7_04": 4.5,
+    "E_p7_04": 11.825
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.138
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the advertisers were\n[[less sure]]",
+      "at": 0.0,
+      "s": 92,
+      "out": 2.24
+     },
+     {
+      "k": "zlist",
+      "at": 2.69,
+      "w": 1100,
+      "s": 54,
+      "title": "November 2023: campaigns suspended",
+      "items": [
+       {
+        "text": "Disney",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "text": "Apple",
+        "at": [
+         "p",
+         -0.2
+        ]
+       },
+       {
+        "text": "over posts Musk himself had promoted",
+        "at": [
+         "s",
+         0.5
+        ],
+        "tone": "dim"
+       }
+      ],
+      "foot": "CNBC, 29 November 2023"
+     }
+    ],
+    "seed": 37,
+    "bg": {
+     "src": "tw_disney",
+     "cap": "Walt Disney Studios, Burbank \u00b7 Coolcaesar \u00b7 CC BY-SA 4.0",
+     "b": 0.2,
+     "zoom": [
+      1.04,
+      1.1
+     ],
+     "at": [
+      "d",
+      -0.7
+     ],
+     "out": [
+      "p",
+      -0.5
+     ]
+    }
+   },
+   "start": 28.573,
+   "dur": 11.895,
+   "cues": {
+    "a": 0.26,
+    "n": 3.09,
+    "d": 5.69,
+    "p": 6.36,
+    "s": 6.84,
+    "L_p7_05": -0.0,
+    "E_p7_05": 2.42,
+    "L_p7_06": 2.92,
+    "E_p7_06": 11.395
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     34.063
+    ],
+    [
+     "tick",
+     34.733
+    ],
+    [
+     "tick",
+     35.913
+    ]
+   ]
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"If somebody's gonna try to [[blackmail]] me with advertising\"",
+      "by": "Elon Musk, DealBook Summit, New York, 29 November 2023 (CNBC)",
+      "at": 2.35,
+      "s": 62,
+      "wt": 400,
+      "out": 8.08
+     },
+     {
+      "k": "zwords",
+      "text": "\"Go [[f*** yourself]].\"",
+      "by": "the same answer",
+      "at": 8.53,
+      "s": 110,
+      "wt": 400,
+      "out": 11.42
+     },
+     {
+      "k": "zwords",
+      "text": "\"[[Don't advertise.]]\"",
+      "by": "and then",
+      "at": 11.92,
+      "s": 110,
+      "wt": 400
+     }
+    ],
+    "seed": 38,
+    "bg": {
+     "src": "tw_nyc",
+     "cap": "Manhattan \u00b7 Dmitry Avdeev \u00b7 CC BY-SA 3.0",
+     "b": 0.2,
+     "zoom": [
+      1.06,
+      1.14
+     ]
+    }
+   },
+   "start": 40.468,
+   "dur": 14.495,
+   "cues": {
+    "s": 0.25,
+    "b": 3.75,
+    "t": 7.1,
+    "y": 9.43,
+    "d": 12.62,
+    "L_p7_07": 0.0,
+    "E_p7_07": 4.72,
+    "L_p7_08": 5.22,
+    "E_p7_08": 10.37,
+    "L_p7_09": 10.92,
+    "E_p7_09": 13.795
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08",
+    "p7_09"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"one of the [[most foolish]]\" things he had done on the platform",
+      "by": "how he described one of his own posts, in the same interview: he apologised for it (CNBC)",
+      "at": 0.25,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 54.963,
+   "dur": 8.163,
+   "cues": {
+    "f": 3.52,
+    "a": 6.07,
+    "L_p7_10": -0.0,
+    "E_p7_10": 7.263
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 63.126,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.0,
+   "dur": 3.138,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In July 2023, the bird went too."
+  },
+  {
+   "id": "p7_02",
+   "start": 12.588,
+   "dur": 3.06,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Musk announced that Twitter would now be called X."
+  },
+  {
+   "id": "p7_03",
+   "start": 16.148,
+   "dur": 4.0,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_03.wav",
+   "text": "The idea, in his own phrase, was an \"everything app\"."
+  },
+  {
+   "id": "p7_04",
+   "start": 20.648,
+   "dur": 7.325,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_04.wav",
+   "text": "His new chief executive, Linda Yaccarino, described X as \"the future state of unlimited interactivity\"."
+  },
+  {
+   "id": "p7_05",
+   "start": 28.573,
+   "dur": 2.42,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_05.wav",
+   "text": "The advertisers were less sure."
+  },
+  {
+   "id": "p7_06",
+   "start": 31.493,
+   "dur": 8.475,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_06.wav",
+   "text": "In November 2023, companies including Disney and Apple suspended their campaigns, over posts Musk himself had promoted."
+  },
+  {
+   "id": "p7_07",
+   "start": 40.468,
+   "dur": 4.72,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_07.wav",
+   "text": "On stage in New York, he was asked about it. He said they were trying to blackmail him."
+  },
+  {
+   "id": "p7_08",
+   "start": 45.688,
+   "dur": 5.15,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_08.wav",
+   "text": "Then he told them where to go, in two words. The second was \"yourself\"."
+  },
+  {
+   "id": "p7_09",
+   "start": 51.388,
+   "dur": 2.875,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_09.wav",
+   "text": "And he added. \"Don't advertise.\""
+  },
+  {
+   "id": "p7_10",
+   "start": 54.963,
+   "dur": 7.263,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_10.wav",
+   "text": "In the same interview, he called one of his own posts among the most foolish things he had done on the platform, and apologised for it."
+  }
+ ],
+ "t0": 389.199
+}

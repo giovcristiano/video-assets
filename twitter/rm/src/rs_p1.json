@@ -1,0 +1,627 @@
+{
+ "total": 77.617,
+ "scenes": [
+  {
+   "name": "co1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Wednesday",
+      "text": "26 October 2022",
+      "at": 0.31,
+      "s": 150,
+      "out": 6.28
+     },
+     {
+      "k": "zwords",
+      "text": "carrying [[a sink]]",
+      "at": 6.73,
+      "s": 110,
+      "top": "Twitter's headquarters, San Francisco"
+     }
+    ],
+    "seed": 1,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.3,
+     "zoom": [
+      1.1,
+      1.0
+     ],
+     "at": [
+      "m",
+      -0.5
+     ]
+    }
+   },
+   "start": 0.0,
+   "dur": 8.67,
+   "cues": {
+    "d": 0.71,
+    "m": 3.97,
+    "s": 7.63,
+    "L_co01": 0.6,
+    "E_co01": 3.4,
+    "L_co02": 3.85,
+    "E_co02": 8.27
+   },
+   "enter": "fade",
+   "lines": [
+    "co01",
+    "co02"
+   ],
+   "snd": [
+    [
+     "ui",
+     0.31
+    ]
+   ]
+  },
+  {
+   "name": "co2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 0.0,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "26 Oct 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "Entering Twitter HQ",
+        "at": [
+         "e",
+         -0.2
+        ]
+       },
+       {
+        "text": "let that sink in!",
+        "at": [
+         "l",
+         -0.2
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 2,
+    "flat": true
+   },
+   "start": 8.67,
+   "dur": 5.36,
+   "cues": {
+    "p": 0.16,
+    "e": 1.71,
+    "l": 3.64,
+    "L_co03": 0.0,
+    "E_co03": 4.86
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "msg",
+     8.67
+    ],
+    [
+     "type",
+     10.18,
+     0.57,
+     14
+    ],
+    [
+     "type",
+     12.11,
+     0.51,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "co3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 44,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 3.27,
+      "s": 340,
+      "cap": "the price of Twitter, 27 October 2022",
+      "capAt": [
+       "o",
+       -0.4
+      ],
+      "out": 5.29
+     },
+     {
+      "k": "zlist",
+      "at": 5.74,
+      "w": 1150,
+      "s": 52,
+      "items": [
+       {
+        "text": "a price he had offered himself",
+        "at": [
+         "h",
+         -1.0
+        ]
+       },
+       {
+        "text": "then a summer in court, trying not to pay it",
+        "at": [
+         "c",
+         -1.6
+        ],
+        "tone": "blue"
+       }
+      ]
+     }
+    ],
+    "seed": 3
+   },
+   "start": 14.03,
+   "dur": 11.24,
+   "cues": {
+    "o": 1.33,
+    "v": 3.32,
+    "h": 7.04,
+    "c": 9.15,
+    "L_co04": -0.0,
+    "E_co04": 5.32,
+    "L_co05": 5.82,
+    "E_co05": 10.74
+   },
+   "enter": "cut",
+   "lines": [
+    "co04",
+    "co05"
+   ],
+   "snd": [
+    [
+     "roll",
+     14.28,
+     17.55
+    ],
+    [
+     "land",
+     17.55
+    ],
+    [
+     "tick",
+     20.07
+    ],
+    [
+     "tick",
+     21.58
+    ]
+   ]
+  },
+  {
+   "name": "co4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[Twitter]]",
+      "at": 0.88,
+      "s": 150,
+      "top": "within a year, the name was gone",
+      "out": 4.43
+     },
+     {
+      "k": "graph",
+      "at": 5.48,
+      "nodes": [
+       {
+        "id": "x",
+        "label": "X",
+        "x": 960,
+        "y": 480,
+        "at": [
+         "x",
+         -0.5
+        ],
+        "logo": "x",
+        "big": true,
+        "sub": "how Twitter became it"
+       }
+      ],
+      "edges": []
+     }
+    ],
+    "seed": 4,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.02,
+      1.1
+     ]
+    }
+   },
+   "start": 25.27,
+   "dur": 7.581,
+   "cues": {
+    "g": 2.48,
+    "t": 5.03,
+    "x": 5.98,
+    "L_co06": 0.3,
+    "E_co06": 3.04,
+    "L_co07": 3.64,
+    "E_co07": 6.681
+   },
+   "enter": "cut",
+   "lines": [
+    "co06",
+    "co07"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.75
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 1,
+    "title": "The Stake",
+    "q": "How do you become Twitter's [[largest shareholder]]?",
+    "photo": "tw_sign",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0"
+   },
+   "start": 32.851,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p1a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Elon Musk",
+      "top": "4 April 2022",
+      "role": "reveals a stake he had built quietly",
+      "photo": "tw_musk",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 22%",
+      "note": "U.S. Air Force Academy \u00b7 public domain",
+      "at": 0.0,
+      "s": 76,
+      "tw": 900,
+      "out": 5.82
+     },
+     {
+      "k": "znum",
+      "to": 9,
+      "unit": "%",
+      "at": 6.27,
+      "dur": 0.8,
+      "s": 340,
+      "cap": "of Twitter: about",
+      "capAt": [
+       "p",
+       -0.9
+      ],
+      "sub": "its largest shareholder",
+      "subAt": [
+       "l",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 5
+   },
+   "start": 41.851,
+   "dur": 11.48,
+   "cues": {
+    "d": 0.22,
+    "m": 2.53,
+    "p": 6.87,
+    "l": 9.76,
+    "L_p1_01": -0.0,
+    "E_p1_01": 5.65,
+    "L_p1_02": 6.1,
+    "E_p1_02": 11.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01",
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.851
+    ],
+    [
+     "roll",
+     48.121,
+     48.921
+    ],
+    [
+     "land",
+     48.921
+    ]
+   ]
+  },
+  {
+   "name": "p1b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "a seat on\n[[the board]]",
+      "at": 0.25,
+      "s": 96,
+      "top": "the same day",
+      "out": 3.91
+     },
+     {
+      "k": "zwho",
+      "name": "Parag Agrawal",
+      "role": "chief executive of Twitter",
+      "photo": "tw_agrawal",
+      "pw": 360,
+      "ph": 460,
+      "pos": "50% 22%",
+      "note": "photograph from 2005 \u00b7 icpcnews \u00b7 CC BY 2.0",
+      "at": 4.36,
+      "s": 72,
+      "tw": 980,
+      "quote": "\"both a [[passionate believer]] and [[intense critic]] of the service\"",
+      "quoteAt": [
+       "q",
+       -0.9
+      ],
+      "qs": 46
+     }
+    ],
+    "seed": 6
+   },
+   "start": 53.331,
+   "dur": 14.25,
+   "cues": {
+    "s": 2.05,
+    "a": 4.96,
+    "q": 10.25,
+    "c": 12.33,
+    "L_p1_03": -0.0,
+    "E_p1_03": 3.32,
+    "L_p1_04": 3.77,
+    "E_p1_04": 8.34,
+    "L_p1_05": 8.84,
+    "E_p1_05": 13.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03",
+    "p1_04",
+    "p1_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.691
+    ]
+   ]
+  },
+  {
+   "name": "p1c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "count",
+      "n": 5,
+      "at": 0.0,
+      "dur": 1.2,
+      "label": "days",
+      "to": "9 April: turns it down",
+      "out": 2.51,
+      "from": "4 April: offered a seat"
+     },
+     {
+      "k": "zlist",
+      "at": 2.96,
+      "w": 1150,
+      "s": 52,
+      "items": [
+       {
+        "text": "a board member has duties to the company",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "text": "a buyer does not",
+        "at": [
+         "y",
+         -0.6
+        ],
+        "tone": "blue"
+       }
+      ]
+     }
+    ],
+    "seed": 7
+   },
+   "start": 67.581,
+   "dur": 8.086,
+   "cues": {
+    "f": 0.03,
+    "t": 1.58,
+    "b": 3.46,
+    "y": 5.9,
+    "L_p1_06": -0.0,
+    "E_p1_06": 2.79,
+    "L_p1_07": 3.34,
+    "E_p1_07": 7.186
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_06",
+    "p1_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     67.881,
+     69.081
+    ],
+    [
+     "land",
+     69.081
+    ],
+    [
+     "tick",
+     70.741
+    ],
+    [
+     "tick",
+     72.881
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 75.667,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.6,
+   "dur": 2.8,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co01.wav",
+   "text": "The 26th of October, 2022."
+  },
+  {
+   "id": "co02",
+   "start": 3.85,
+   "dur": 4.42,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co02.wav",
+   "text": "A man walked into Twitter's headquarters in San Francisco, carrying a sink."
+  },
+  {
+   "id": "co03",
+   "start": 8.67,
+   "dur": 4.86,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co03.wav",
+   "text": "He posted a video of it. \"Entering Twitter HQ. Let that sink in.\""
+  },
+  {
+   "id": "co04",
+   "start": 14.03,
+   "dur": 5.32,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co04.wav",
+   "text": "One day later, he owned the company. The price was $44 billion."
+  },
+  {
+   "id": "co05",
+   "start": 19.85,
+   "dur": 4.92,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co05.wav",
+   "text": "It was a price he had offered himself. And then spent a summer in court trying not to pay."
+  },
+  {
+   "id": "co06",
+   "start": 25.57,
+   "dur": 2.74,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co06.wav",
+   "text": "Within a year, the name Twitter was gone."
+  },
+  {
+   "id": "co07",
+   "start": 28.91,
+   "dur": 3.041,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/co07.wav",
+   "text": "This is the story of how Twitter became X."
+  },
+  {
+   "id": "p1_01",
+   "start": 41.851,
+   "dur": 5.65,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_01.wav",
+   "text": "On the 4th of April, 2022, Elon Musk revealed something he had been building quietly."
+  },
+  {
+   "id": "p1_02",
+   "start": 47.951,
+   "dur": 4.98,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_02.wav",
+   "text": "He owned about 9% of Twitter. That made him its largest shareholder."
+  },
+  {
+   "id": "p1_03",
+   "start": 53.331,
+   "dur": 3.32,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_03.wav",
+   "text": "The same day, Twitter agreed to give him a seat on its board."
+  },
+  {
+   "id": "p1_04",
+   "start": 57.101,
+   "dur": 4.57,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_04.wav",
+   "text": "Its chief executive, Parag Agrawal, welcomed him with a careful sentence."
+  },
+  {
+   "id": "p1_05",
+   "start": 62.171,
+   "dur": 4.91,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_05.wav",
+   "text": "He called Musk \"both a passionate believer and intense critic of the service\"."
+  },
+  {
+   "id": "p1_06",
+   "start": 67.581,
+   "dur": 2.79,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_06.wav",
+   "text": "Five days later, Musk turned the seat down."
+  },
+  {
+   "id": "p1_07",
+   "start": 70.921,
+   "dur": 3.846,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p1_07.wav",
+   "text": "A board member has duties to the company. A buyer does not."
+  }
+ ],
+ "t0": 0.0
+}

@@ -1,0 +1,517 @@
+{
+ "total": 61.259,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 4,
+    "title": "The Lawsuit",
+    "q": "What happens when the company [[sues the buyer]]?",
+    "photo": "tw_court",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "the courthouse in Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "12 July 2022",
+      "at": 0.0,
+      "s": 160,
+      "sub": "Twitter sues Elon Musk",
+      "subAt": [
+       "s",
+       -0.4
+      ],
+      "out": 2.72
+     },
+     {
+      "k": "obj",
+      "type": "Court",
+      "title": "Delaware's Court of Chancery",
+      "icon": "scale",
+      "at": 3.17,
+      "rows": [
+       {
+        "k": "Where",
+        "v": "Wilmington, Delaware",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "k": "What it decides",
+        "v": "disputes over contracts like this one",
+        "at": [
+         "c",
+         -0.9
+        ]
+       }
+      ],
+      "w": 1400
+     }
+    ],
+    "seed": 19,
+    "bg": {
+     "src": "tw_wilmington",
+     "cap": "Wilmington, Delaware \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
+     "b": 0.2,
+     "zoom": [
+      1.04,
+      1.1
+     ],
+     "at": [
+      "d",
+      -0.7
+     ]
+    }
+   },
+   "start": 9.0,
+   "dur": 8.85,
+   "cues": {
+    "f": 0.03,
+    "s": 1.59,
+    "d": 3.67,
+    "c": 6.23,
+    "L_p4_01": 0.0,
+    "E_p4_01": 2.53,
+    "L_p4_02": 2.98,
+    "E_p4_02": 8.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01",
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "ui",
+     12.17
+    ],
+    [
+     "tick",
+     12.47
+    ],
+    [
+     "tick",
+     14.33
+    ]
+   ]
+  },
+  {
+   "name": "p4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "doc",
+      "at": 0.15,
+      "head": "COMPLAINT",
+      "meta": "Twitter, Inc. v. Elon R. Musk \u00b7 12 July 2022",
+      "foot": "words of the complaint, set in type: not a capture of the page",
+      "lines": [
+       {
+        "text": "\u201cMusk refuses to honor his obligations to Twitter and its stockholders\u201d",
+        "at": [
+         "r",
+         -0.6
+        ],
+        "hl": "refuses to honor his obligations",
+        "hlAt": [
+         "r",
+         0.6
+        ],
+        "s": 46
+       },
+       {
+        "text": "\u201cMusk\u2019s exit strategy is a model of hypocrisy.\u201d",
+        "at": [
+         "h",
+         -1.6
+        ],
+        "hl": "a model of hypocrisy",
+        "hlAt": [
+         "h",
+         -0.2
+        ],
+        "s": 46
+       },
+       {
+        "text": "\u201cMusk\u2019s strategy is also a model of bad faith.\u201d",
+        "at": [
+         "b",
+         -0.8
+        ],
+        "hl": "a model of bad faith",
+        "hlAt": [
+         "b",
+         0.1
+        ],
+        "s": 46
+       }
+      ]
+     }
+    ],
+    "seed": 20,
+    "flat": true
+   },
+   "start": 17.85,
+   "dur": 13.715,
+   "cues": {
+    "r": 2.4,
+    "h": 9.16,
+    "b": 12.015,
+    "L_p4_03": 0.0,
+    "E_p4_03": 6.31,
+    "L_p4_04": 6.76,
+    "E_p4_04": 10.105,
+    "L_p4_05": 10.555,
+    "E_p4_05": 13.115
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03",
+    "p4_04",
+    "p4_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     17.85
+    ],
+    [
+     "type",
+     19.65,
+     1.5619999999999998,
+     14
+    ],
+    [
+     "type",
+     25.41,
+     1.034,
+     14
+    ],
+    [
+     "type",
+     29.065,
+     1.034,
+     14
+    ],
+    [
+     "mark",
+     20.85
+    ],
+    [
+     "mark",
+     26.81
+    ],
+    [
+     "mark",
+     29.965
+    ]
+   ]
+  },
+  {
+   "name": "p4c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "an order making him\n[[buy the company]]",
+      "at": 0.25,
+      "s": 92,
+      "top": "what Twitter asked the court for",
+      "out": 4.24
+     },
+     {
+      "k": "zlist",
+      "at": 4.69,
+      "w": 1200,
+      "s": 50,
+      "title": "29 July 2022",
+      "items": [
+       {
+        "text": "Musk sues back",
+        "at": [
+         "m",
+         -0.1
+        ]
+       },
+       {
+        "text": "his claim: Twitter misled him about fake accounts",
+        "at": [
+         "f",
+         -1.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 21
+   },
+   "start": 31.565,
+   "dur": 9.66,
+   "cues": {
+    "o": 2.62,
+    "m": 4.99,
+    "f": 8.1,
+    "L_p4_06": 0.0,
+    "E_p4_06": 4.46,
+    "L_p4_07": 4.96,
+    "E_p4_07": 9.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06",
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "tick",
+     36.455
+    ],
+    [
+     "tick",
+     38.265
+    ]
+   ]
+  },
+  {
+   "name": "p4d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "shareholders vote\n[[to accept his money]]",
+      "at": 0.25,
+      "s": 88,
+      "top": "13 September 2022",
+      "out": 3.41
+     },
+     {
+      "k": "zwho",
+      "name": "Chancellor Kathaleen McCormick",
+      "top": "the judge",
+      "role": "trial set for 17 October 2022",
+      "photo": "tw_mccormick",
+      "pw": 380,
+      "ph": 480,
+      "pos": "50% 22%",
+      "note": "Eric Crossan \u00b7 CC BY-SA 4.0",
+      "at": 3.86,
+      "s": 62,
+      "tw": 980
+     }
+    ],
+    "seed": 22
+   },
+   "start": 41.225,
+   "dur": 7.22,
+   "cues": {
+    "s": 0.17,
+    "v": 2.02,
+    "t": 5.16,
+    "L_p4_08": 0.0,
+    "E_p4_08": 3.53,
+    "L_p4_09": 4.03,
+    "E_p4_09": 6.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08",
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     45.085
+    ]
+   ]
+  },
+  {
+   "name": "p4e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "at": 0.15,
+      "month": "October 2022",
+      "items": [
+       {
+        "d": "Mon",
+        "n": "3",
+        "ev": "Musk: will buy after all",
+        "at": [
+         "a",
+         -1.4
+        ]
+       },
+       {
+        "d": "Mon",
+        "n": "17",
+        "ev": "trial: never held",
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "d": "Fri",
+        "n": "28",
+        "ev": "the judge's deadline",
+        "at": [
+         "d",
+         -0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 23,
+    "flat": true
+   },
+   "start": 48.445,
+   "dur": 10.864,
+   "cues": {
+    "n": 0.16,
+    "a": 3.95,
+    "j": 6.94,
+    "d": 7.93,
+    "L_p4_10": 0.0,
+    "E_p4_10": 6.32,
+    "L_p4_11": 6.82,
+    "E_p4_11": 9.964
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10",
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     50.995
+    ],
+    [
+     "tick",
+     48.405
+    ],
+    [
+     "tick",
+     55.875
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 59.309,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 9.0,
+   "dur": 2.53,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_01.wav",
+   "text": "Four days later, Twitter sued him."
+  },
+  {
+   "id": "p4_02",
+   "start": 11.98,
+   "dur": 5.47,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_02.wav",
+   "text": "It filed in Delaware's Court of Chancery, where disputes over contracts like this one are decided."
+  },
+  {
+   "id": "p4_03",
+   "start": 17.85,
+   "dur": 6.31,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The complaint opened bluntly. \"Musk refuses to honor his obligations to Twitter and its stockholders.\""
+  },
+  {
+   "id": "p4_04",
+   "start": 24.61,
+   "dur": 3.345,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_04.wav",
+   "text": "It called his exit strategy \"a model of hypocrisy\"."
+  },
+  {
+   "id": "p4_05",
+   "start": 28.405,
+   "dur": 2.56,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_05.wav",
+   "text": "And \"a model of bad faith\"."
+  },
+  {
+   "id": "p4_06",
+   "start": 31.565,
+   "dur": 4.46,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_06.wav",
+   "text": "What Twitter asked the court for was simple. An order making him buy the company."
+  },
+  {
+   "id": "p4_07",
+   "start": 36.525,
+   "dur": 4.2,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_07.wav",
+   "text": "Musk sued back, saying Twitter had misled him about fake accounts."
+  },
+  {
+   "id": "p4_08",
+   "start": 41.225,
+   "dur": 3.53,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_08.wav",
+   "text": "In September, Twitter's shareholders voted to accept his money."
+  },
+  {
+   "id": "p4_09",
+   "start": 45.255,
+   "dur": 2.79,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_09.wav",
+   "text": "The trial was set for the 17th of October."
+  },
+  {
+   "id": "p4_10",
+   "start": 48.445,
+   "dur": 6.32,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_10.wav",
+   "text": "It never happened. Two weeks before it, Musk said he would buy Twitter after all, at the original price."
+  },
+  {
+   "id": "p4_11",
+   "start": 55.265,
+   "dur": 3.144,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_11.wav",
+   "text": "The judge gave him until the 28th of October to close."
+  }
+ ],
+ "t0": 203.841
+}
