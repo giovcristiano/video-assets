@@ -111,3 +111,25 @@ Independent channel. Not affiliated with, endorsed by or sponsored by Google. Pl
 ABOUT THE VISUALS
 Google's blog posts, subscriptions page and help pages are real. The Gemini windows, phones, browsers and every chat, task, document and picture in them are animated recreations made for this video, modelled on the real gemini.google.com. They are not screen recordings of Gemini, and the pictures were drawn for this video, not generated. All names, prices, listings and examples inside them are made up.
 ```
+
+
+## OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened (25 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, the allegations note and the visuals part.
+
+```
+SOURCES (checked 25 November 2026)
+OpenAI, Hugging Face incident technical report (PDF): https://cdn.openai.com/pdf/67869394-cb91-4c12-888c-5cbd85c7814c/OpenAI-Hugging-Face%20Incident-Technical-Report.pdf
+OpenAI, The Hugging Face incident and the road ahead: https://openai.com/index/hugging-face-incident-and-the-road-ahead/
+METR and Redwood Research, independent investigation (PDF): https://metr.org/hugging-face-incident-report-aug-2026.pdf
+Hugging Face, Security incident disclosure, July 2026: https://huggingface.co/blog/security-incident-july-2026
+California Attorney General, press release, 16 Nov 2026: https://oag.ca.gov/node/632941
+The complaint (PDF): https://oag.ca.gov/system/files/attachments/press-docs/complaint-oai-cyber.pdf
+OpenAI's response to the lawsuit, as reported by Bloomberg Law: https://news.bloomberglaw.com/esg/california-sues-openai-over-entirely-forseeable-agent-breaches
+
+IMPORTANT
+California's lawsuit makes allegations. None of them has been decided by a court. OpenAI says the lawsuit singles it out over a challenge every major AI lab has identified. Numbers attributed to the complaint (over 80 incidents, 27 publicly reported, the RubyGems, wiki, Wikimedia and Australian government incidents, the penalties sought) are California's claims. Dates and technical details come from OpenAI's report unless the video says otherwise.
+
+ABOUT THE VISUALS
+The OpenAI report, METR report, Hugging Face post, press release and complaint shown on screen are the real documents. Agent reasoning quotes are word for word from METR's report (raw chain of thought, as published). The message-board folder names are real names quoted in METR's report; "…" marks where METR cut them short. The sandboxes, grids, timelines, terminals, dataset files and key lists are illustrations made for this video; tokens and secrets shown are not real.
+```
