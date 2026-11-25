@@ -28,6 +28,7 @@ After the Tycoon Media reference Gio said to "recreate all 4 with new music": ev
 | 7-Eleven (20:19, 36,590 frames) | 931,608,213 | `e337a98b4a6a4b091913e4cb631bfb67807135b40f91eb865ed6f1ccb4127f49` |
 | Hampton Inn (19:01, 34,242 frames) | 691,518,339 | `8da7a3bfb0fcee67ad5b3b6b24c4ecfd3d70e4436ee4a88b4eb78fac9e1469a6` |
 - Measured on the finished files: -16.0 LUFS, true peak -1.8 to -1.9 dBFS, no silence over 1.5 s, the music in Trevor's pauses 23.7 to 24.1 dB under the speech.
+- After hearing the final four (25 Nov, evening): "can be about 15% louder from next video onwards the music its almost too quiet now but no need to change what you already did". So `BED_LU` is 21 from film five (music about 2 dB louder: about 21 LU under the voice while he talks, about 22 dB under in his pauses); the four delivered films stay as they are at 23.
 - Credits for the new sound: 135,525 for 48 music generations (28 tracks in the films) and 102 for the six effects.
 - Gio asked to share the quiet level and the music method with the other channels without forcing one style on them ("some channels for example sleepy sci fi have their own themes"): playbook proposals sent for Sleep Sci-Fi, earnd, Unexplained Atlas, Borderlines, Flamy Explains, Real Time AGI and On The Brink. Bookatory, Historomia and Tycoon Media have no saved playbook in this account, so they were not changed.
 - Gio asked that each new film be checked on its own: do not re-check or compare the earlier films every time.

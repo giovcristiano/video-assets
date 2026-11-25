@@ -16,7 +16,7 @@ from scipy import signal, ndimage
 
 SR = 48000
 MUSIC = '/home/claude/eco/music'
-BED_LU = 23.0         # bed under the voice while he talks (16 until Gio asked for the music about half as loud, 25 Nov)
+BED_LU = 21.0         # bed under the voice while he talks: 16 in the first new mix, 23 after "50% quieter" (the four films of 25 Nov), 21 from film five ("about 15% louder ... almost too quiet now")
 SWELL_DB = 4.0        # extra in pauses (with hold and a slow release, so the breaths between sentences barely move it)
 LONG_DB = 3.0         # and more again in long clear stretches (title card, chapter breaths, the end): from 0.8 s clear of speech
 TARGET_LUFS = -16.0

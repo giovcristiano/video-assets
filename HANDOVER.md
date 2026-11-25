@@ -40,7 +40,7 @@ Gio's brief: "Fully independently create the next in depth video change nothing 
 Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING". All four films now have original ElevenLabs music (seven tracks per film, all in the Tycoon Media prompt pattern), soft real-sound effects, the bed 23 LU under the voice ("50% quieter ... almost like a background", after he heard the first new mix and said it sounds good), master -16 LUFS. The picture did not change (video md5 checked). How it works, levels, ids: the first section of `NOTES.md`, code `engine/nt_remix.py` and `engine/film_remix.py`, tracks `music/`.
 
 ## What comes next
-1. Wait for Gio's reaction or his next subject.
+1. Wait for Gio's reaction or his next subject. From film five the music is about 15% louder than in the four delivered films (`BED_LU` 21, was 23); the four stay as they are.
 2. The reference for sound and picture is his own Tycoon Media channel (studied 25 Nov: skill section 19, `refcheck/`). Next films: "add even more real photos and even more animations specific to [the business] and less just numbers numbers", with captured pages and the marker as a core device. Check each new film on its own; he does not want the earlier films compared every time.
 Ideas already given to him are at the bottom of this page.
 
