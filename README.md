@@ -25,14 +25,6 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 15 | Pancakes at sunrise (3 hours, 50/10 breaks) | `earnd-15-pancakes-at-sunrise-3-hours.mp4` | 3:00:36 | 396 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-15-pancakes-at-sunrise-3-hours.mp4) |
 | 16 | The tea house in spring (4 hours, 50/10 breaks) | `earnd-16-the-tea-house-in-spring-4-hours.mp4` | 4:00:47 | 628 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-16-the-tea-house-in-spring-4-hours.mp4) |
 
-## Earlier versions (old sound, do not upload)
-
-- `earnd-1-burger-by-the-window-v5.mp4`
-- `earnd-2-the-chef-at-his-cart-v5.mp4`
-- `earnd-3-hot-chocolate-in-the-cabin-v5.mp4`
-- `earnd-4-ramen-in-the-alley-v5.mp4`
-- `earnd-5-pizza-from-the-oven-v5.mp4`
-
 ## sha256
 
 - `earnd-1-burger-by-the-window-v6.mp4`: `004dccb984d60136e95ad19328a13076f4e706a6a9dff39136e7e81d2abeda6a` (377,612,240 bytes)
