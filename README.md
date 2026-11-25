@@ -9,7 +9,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | # | Video | File | Length | Size | Download |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Burger by the window | `earnd-1-burger-by-the-window-v6.mp4` | 1:00:35 | 378 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-1-burger-by-the-window-v6.mp4) |
-| 2 | The chef at his cart | `earnd-2-the-chef-at-his-cart-v5.mp4` | 1:00:36 | 372 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-2-the-chef-at-his-cart-v5.mp4) |
+| 2 | The chef at his cart | `earnd-2-the-chef-at-his-cart-v6.mp4` | 1:00:36 | 370 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-2-the-chef-at-his-cart-v6.mp4) |
 | 3 | Hot chocolate in the cabin | `earnd-3-hot-chocolate-in-the-cabin-v5.mp4` | 1:00:35 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v5.mp4) |
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v5.mp4` | 1:00:33 | 383 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v5.mp4) |
 | 5 | Pizza from the oven | `earnd-5-pizza-from-the-oven-v5.mp4` | 1:00:36 | 284 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v5.mp4) |
@@ -28,11 +28,12 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 ## Earlier versions (old sound, do not upload)
 
 - `earnd-1-burger-by-the-window-v5.mp4`
+- `earnd-2-the-chef-at-his-cart-v5.mp4`
 
 ## sha256
 
 - `earnd-1-burger-by-the-window-v6.mp4`: `004dccb984d60136e95ad19328a13076f4e706a6a9dff39136e7e81d2abeda6a` (377,612,240 bytes)
-- `earnd-2-the-chef-at-his-cart-v5.mp4`: `1383b1304522714bb3053d60c50c77e588efba2b9272242e25c19c8b1d5bed95` (372,278,125 bytes)
+- `earnd-2-the-chef-at-his-cart-v6.mp4`: `2f2ba0134fb9a1825224976f08df5458d037e64a4a4181ffe109988d0690c76f` (370,494,156 bytes)
 - `earnd-3-hot-chocolate-in-the-cabin-v5.mp4`: `fa1a5ea95b62d7ab9cfe8870fc2c91c463353d78650d8bfe0dee29572bf3263e` (281,255,007 bytes)
 - `earnd-4-ramen-in-the-alley-v5.mp4`: `11caa867f9723bc12de3328e903613f8eb94f2ded902648e6e10ef2acc2f24c6` (383,141,329 bytes)
 - `earnd-5-pizza-from-the-oven-v5.mp4`: `93875ed1885d020dfb465fe918b9e5e5fcb07b27c45cea9b4991af9b822de4e0` (284,064,976 bytes)
