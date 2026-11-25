@@ -11,7 +11,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 |
 | `1080p/How-to-Use-Claude-Beginners-Guide_1080p.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 |
 | `1080p/How-to-Use-Google-Gemini-Beginners-Guide_1080p.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 |
-| `1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened (upload this one as is; 1440p to follow) | 11:57 |
+| `1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 |
 
 ## 1440p (upload these)
 
@@ -22,10 +22,13 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 | upscaled from the 1080p final (lanczos) |
 | `How-to-Use-Claude-Beginners-Guide_1440p_upscaled.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 | upscaled from the 1080p final (lanczos) |
 | `How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | upscaled from the 1080p final (lanczos) |
+| `OpenAI-Agents-Hugging-Face-Incident-Explained_1440p_upscaled.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | upscaled from the 1080p final (lanczos) |
 
-The `1080p/` folder holds the 1080p finals of the same five videos, plus video 6, which is 1080p only for now: the workspace was too full to make the 1440p copy (see Changes).
+The `1080p/` folder holds the 1080p finals of the same six videos.
 
 ## Changes
+
+- 25 Nov 2026, evening: added the 1440p copy of OpenAI's AI Agents Escaped and Hacked Hugging Face (upscaled from the 1080p final, lanczos; 21,522 frames, 11:57.40, same sound). The upload was hashed back from GitHub.
 
 - 25 Nov 2026, afternoon: new video, OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened (11:57, 21,522 frames, 1080p). A news explainer on the July 2026 Hugging Face incident and California's lawsuit against OpenAI (filed 16 Nov), told from the documents: OpenAI's 38-page technical report, METR and Redwood Research's 91-page investigation, Hugging Face's disclosure, and the 31-page complaint.
   - Every number and quote was checked against those documents (fact table in the kit's `agvid/script.md`). Agent quotes are word for word from METR's report. California's claims are called claims, and OpenAI's response is included.
