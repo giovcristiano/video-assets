@@ -15,7 +15,7 @@ vp = [p for p in nw.demux(nv) if p.dts is not None]; assert len(vp) == len(ots)
 ap = [p for p in old.demux(oa) if p.dts is not None]
 ev = []
 for i, p in enumerate(vp):
-    off = (p.pts - p.dts) if part_of[i] in new else (ots[i][0] - ots[i][1])
+    off = int((p.pts - p.dts) * nv.time_base / ov.time_base) if part_of[i] in new else (ots[i][0] - ots[i][1])   # the two files can have different time bases
     p.dts = ots[i][1]; p.pts = ots[i][1] + off; p.time_base = ov.time_base; p.stream = sv; ev.append((float(p.dts * ov.time_base), 0, p))
 for p in ap: p.stream = sa; ev.append((float(p.dts * oa.time_base), 1, p))
 ev.sort(key=lambda e: (e[0], e[1]))

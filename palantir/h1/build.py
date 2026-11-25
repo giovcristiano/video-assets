@@ -131,7 +131,7 @@ P3 = [
         Q('"marred by controversy"', 'Defense News, 2016', at=['mc', -.3], s=92)]),
  B('p3b', ['p3_05'], cues={'g': 'Gotham', 'c': 'lower cost'},
    els=[Z('graph', at=['g', -.3], nodes=[dict(id='g', label='Gotham', sub="Palantir's platform", icon='layers', x=620, y=500, at=['g', -.3], tone='blue', big=True), dict(id='d', label="The Army's own system", sub='$3 billion so far', icon='satellite', x=1300, y=500, at=['g', .6], big=True)],
-          edges=[dict(a='g', b='d', at=['c', -.6], label='same job, much lower cost (Palantir)', tone='blue')])]),
+          edges=[dict(a='g', b='d', at=['c', -.6], label='same job, much lower cost (Palantir)', tone='blue', ly=-110)])]),
  B('p3c', ['p3_06', 'p3_07'], gaps=[.35], cues={'y': '2015', 'bids': 'bids', 'out': ('p3_07', 'shut out')},
    els=[OBJ('Solicitation', 'W56KGY-16-R-0001', [('For', 'the next version of the system', ['bids', .2]), ('Issued', '23 December 2015', ['y', .3])], at=['y', -.4], icon='clipboard',
             chip=dict(text='shut products like Palantir\'s out (Palantir)', tone='red', at=['out', -.2]))]),

@@ -29,10 +29,16 @@ const Graph = ({t, c, nodes = [], edges = [], focus}) => { const N = Object.from
       {edges.map((e, i) => { const a = N[e.a], b = N[e.b]; if (!a || !b) return null; const at = A(c, e.at, Math.max(A(c, a.at), A(c, b.at)) + .2); const k = eo(seg(t, at, at + .7)); if (k <= 0) return null;
         const x2 = lerp(a.x, b.x, k), y2 = lerp(a.y, b.y, k); const col = TONE[e.tone] || BP.line2; const dim = focus && !(focus.ids || []).includes(e.a) && !(focus.ids || []).includes(e.b) ? 1 - .7 * fk : 1;
         return <g key={i} opacity={dim}><line x1={a.x} y1={a.y} x2={x2} y2={y2} stroke={col} strokeWidth={e.tone ? 3 : 2.2} strokeDasharray={e.dash ? '8 8' : undefined}/>
-          {e.label && k > .9 && <text x={(a.x + b.x) / 2} y={(a.y + b.y) / 2 - 16} fill={BP.sub} fontFamily={BP.mono} fontSize={26} textAnchor="middle" opacity={seg(t, at + .5, at + .9)}>{e.label}</text>}</g>; })}
+          {e.label && k > .9 && <text x={(a.x + b.x) / 2} y={(a.y + b.y) / 2 - 16 + (e.ly || 0)} fill={BP.sub} fontFamily={BP.mono} fontSize={26} textAnchor="middle" opacity={seg(t, at + .5, at + .9)}>{e.label}</text>}</g>; })}
     </svg>
     {nodes.map((n, i) => { const at = A(c, n.at); if (t < at) return null; const k = eo5(seg(t, at, at + .55)); const r = n.big ? 70 : 54; const col = TONE[n.tone];
       const dim = focus && !(focus.ids || []).includes(n.id) ? 1 - .7 * fk : 1; const lift = focus && (focus.ids || []).includes(n.id) ? 1 + .06 * fk : 1;
+      // no photo and no official logo: the name on a plain card (no stand-in icon)
+      if (!n.photo && !(n.logo && BRAND[n.logo])) return <div key={i} style={{position: 'absolute', left: n.x - 260, top: n.y - 60, width: 520, height: 120, display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: clamp(k * 1.4) * dim, transform: `scale(${(.7 + .3 * k) * lift})`}}>
+        <div style={{padding: '16px 28px', borderRadius: 10, background: BP.p2, border: `3px solid ${col || BP.line2}`, boxShadow: col ? `0 0 0 6px ${col}22, 0 10px 30px rgba(0,0,0,.5)` : '0 10px 30px rgba(0,0,0,.5)', textAlign: 'center', maxWidth: 480}}>
+          <div style={{fontFamily: F, fontWeight: 600, fontSize: n.big ? 40 : 32, color: BP.text, lineHeight: 1.15}}>{n.label}</div>
+          {n.sub && <div style={{marginTop: 6, fontFamily: BP.mono, fontSize: 22, color: BP.dim}}>{n.sub}</div>}
+        </div></div>;
       return <div key={i} style={{position: 'absolute', left: n.x - 210, top: n.y - r, width: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: clamp(k * 1.4) * dim, transform: `scale(${(.7 + .3 * k) * lift})`}}>
         <div style={{width: r * 2, height: r * 2, borderRadius: '50%', background: BP.p2, border: `3px solid ${col || BP.line2}`, boxShadow: col ? `0 0 0 6px ${col}22, 0 10px 30px rgba(0,0,0,.5)` : '0 10px 30px rgba(0,0,0,.5)',
           display: 'flex', alignItems: 'center', justifyContent: 'center', overflow: 'hidden'}}>{n.photo ? <Img src={staticFile(`a/photos/${n.photo}.jpg`)} style={{width: r * 2, height: r * 2, objectFit: 'cover', objectPosition: n.pos || '50% 20%'}}/> : n.logo && BRAND[n.logo] ? <svg width={r * 1.06} height={r * 1.06} viewBox="0 0 24 24"><path d={BRAND[n.logo]} fill="#fff"/></svg> : <Icon n={n.icon || 'cube'} s={r * .9} c={col || BP.sub}/>}</div>
