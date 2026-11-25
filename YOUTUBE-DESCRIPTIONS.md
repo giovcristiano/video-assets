@@ -168,3 +168,34 @@ Scores are Artificial Analysis Intelligence Index scores at each model's highest
 ABOUT THE VISUALS
 The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
 ```
+
+## How to Run AI on Your Own Computer (25 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, the notes and the visuals part.
+
+```
+SOURCES (checked 25 November 2026)
+Ollama: https://ollama.com/
+Ollama download: https://ollama.com/download
+Ollama quickstart: https://docs.ollama.com/quickstart
+Ollama CLI reference: https://docs.ollama.com/cli
+Ollama FAQ: https://docs.ollama.com/faq
+Ollama pricing: https://ollama.com/pricing
+Ollama cloud models: https://docs.ollama.com/cloud
+Ollama with Claude Code: https://docs.ollama.com/integrations/claude-code
+Gemma 4 in Ollama's library: https://ollama.com/library/gemma4
+Muse Glimmer in Ollama's library: https://ollama.com/library/muse-glimmer
+LM Studio: https://lmstudio.ai/
+LM Studio download: https://lmstudio.ai/download
+LM Studio pricing: https://lmstudio.ai/pricing
+Gemma 4 in LM Studio: https://lmstudio.ai/models/gemma-4
+Muse Glimmer in LM Studio: https://lmstudio.ai/models/muse-glimmer
+Google, Introducing Gemma 4 12B: https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemma-4-12b/
+Unsloth, Muse Glimmer guide: https://unsloth.ai/docs/models/muse-glimmer
+
+IMPORTANT
+"Over 9 million installs a month" is Ollama's own claim. Download sizes are from Ollama's library on 25 November 2026 and change as models are updated. Local models are free to run, but you need the internet to download them, and Ollama's cloud models (names ending in :cloud) run on Ollama's servers, not on your computer. The Muse Spark Open memory figure (about 700 GB, compressed) is as reported at its release.
+
+ABOUT THE VISUALS
+The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+```
