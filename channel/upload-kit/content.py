@@ -419,6 +419,61 @@ FILMS['ftx']['sources'] = (
     '(as quoted by Axios and CNBC); the U.S. Senate (S.Res.772); reporting by CoinDesk, Reuters, AP (via PBS NewsHour), NPR, CNBC, Fortune, Quartz, Blockworks, Axios, ABC News, '
     'Fox Business and Crypto Briefing, credited on screen where used. Full source list with links: in the pinned comment thread.')
 
+# ---- WeWork (parts 1-10: cold open + chapter 1, chapters 2-9, the recap and outro)
+ww_parts, ww_len = parts('/home/claude/wework/rm/src/rs_p%d.json', range(1, 11))
+ww_card1 = [x for x in ww_parts[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
+_wwf = open('/home/claude/wework/script/facts.md').read(); ww_src = []
+for _m in re.finditer(r'^\*\*(W\d+)\*\* (.+?) — (https?://\S+)', _wwf, re.M):
+    ww_src.append(f'{_m.group(2).strip()} {_m.group(3)}')
+_wwp = json.load(open('/home/claude/wework/h1/photos.json'))
+_wwused = set()
+for _n, _tl, _o in ww_parts:
+    for _sc in _tl['scenes']:
+        _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
+        for _b in _bgs: _wwused.add(_b.get('src'))
+        if _pr.get('photo'): _wwused.add(_pr['photo'])
+ww_photo_list = '; '.join(f"{_wwp[k].get('what', k)}: {_wwp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_wwused) if k in _wwp)
+def _wwt(pat):
+    for _n, _tl, _o in ww_parts:
+        for _ln in _tl['lines']:
+            if re.search(pat, _ln['text']): return mmss(_o + _ln['start'])
+    raise SystemExit('wework line not found: ' + pat)
+FILMS['wework'] = dict(
+    name='WeWork', co='WeWork', file='WeWork_full_1080p.mp4', bytes=os.path.getsize('/home/claude/wework/WeWork_full_1080p.mp4') if os.path.exists('/home/claude/wework/WeWork_full_1080p.mp4') else 0, length=ww_len,
+    timelines=ww_parts, cold='14 August 2019: "elevate the world\'s consciousness"',
+    chapters=['1. The Desk', '2. The Car Ride', '3. The We Company', '4. The Filing', '5. The Founder', '6. Forty-Seven Days', '7. The Rescue', '8. Second Try', '9. After'], ch1_card=ww_card1,
+    titles=[('A', 'WeWork Was Worth $47 Billion. Nine Months Later: Under $8 Billion.',
+             'SoftBank invested at a $47B valuation in January 2019 (Fortune, CNBC); its October 2019 rescue valued WeWork at less than $8B (Bloomberg). Pairs with W01.'),
+            ('B', 'WeWork Filed to Go Public. 47 Days Later, the IPO Was Off.',
+             'The filing is dated 14 Aug 2019; the company said it would postpone the IPO on 30 Sep 2019 (CNBC). 47 days, which is how the film counts it. Pairs with W02.'),
+            ('C', 'WeWork Owed Its Landlords $47 Billion. Its Investor Said It Was Worth $47 Billion.',
+             'The filing: $47.2B of future lease payments as of 30 June 2019; the valuation was SoftBank\'s, from January 2019. Pairs with W03.')],
+    spares=['The Story of WeWork', 'WeWork: The Price Was Never Real'],
+    hook=('On 14 August 2019, a company that rented out desks filed to sell its shares to the public. Its biggest investor had valued it at $47 billion. '
+          'The filing opened with a mission, "to elevate the world\'s consciousness", and showed a loss of $1.9 billion the year before. '
+          'Forty-seven days later the offering was off and the founder was out as chief executive.\n\n'
+          'This is the story of WeWork: one rented floor, a car ride with Masayoshi Son, "community adjusted EBITDA", the filing and what was in it, '
+          'the founder\'s twenty votes a share, the SoftBank rescue, the second try at the stock market, the bankruptcy, and what is left today.'),
+    music=('original', []), macleod=[],
+    disc=('Adam Neumann has given his own account of these events, most recently in 2026; where the film relies on it, it says so.'),
+    hashtags='#WeWork #AdamNeumann #BusinessDocumentary',
+    tags=['wework', 'wework documentary', 'wework collapse', 'adam neumann', 'wework ipo', 'softbank', 'masayoshi son', 'wework bankruptcy', 'wework explained', 'the we company',
+          'community adjusted ebitda', 'wecrashed', 'flow adam neumann', 'coworking', 'startup collapse', 'business documentary', 'company documentary', 'tycoon media'],
+    pinned=('WeWork signed leases for about 15 years and rented the desks out by the month. Was that a real business with the wrong price on it, or was it never going to work? '
+            'Pick one and tell me why.\n\nAnd tell me which company I should break down next.'),
+    reply='Sources (full list with links):\n' + '\n'.join(ww_src),
+    voice_names=(f"Adam Neumann, said Noy-man ({_wwt('Adam Neumann and Miguel')}), Miguel McKelvey ({_wwt('Miguel McKelvey')}), Masayoshi Son ({_wwt('Masayoshi Son, the founder')}), "
+                 f"EBITDA, said ee-bit-dah ({_wwt('community adjusted EBITDA')}), WeLive and WeGrow ({_wwt('WeLive')}), Sandeep Mathrani, said Mah-trah-nee ({_wwt('Sandeep Mathrani')}), "
+                 f"David Tolley ({_wwt('David Tolley')}), Yardi ({_wwt('Yardi')}), Andreessen Horowitz ({_wwt('Andreessen Horowitz')}), Marc Andreessen ({_wwt('Marc Andreessen')})"),
+)
+FILMS['wework']['photos'] = (
+    'IMAGES\nWikimedia Commons (licence after each name): ' + ww_photo_list + '.\n'
+    'Diagrams (the office floor, the lease bars, the towers, the vote squares) are original illustrations. No WeWork screens are copied and no WeWork logo is used. '
+    'The pages headed "Form S-1" show words of the filing set in type; they are not captures of the document. No photographs of people.')
+FILMS['wework']['sources'] = (
+    'SOURCES\nThe We Company\'s Form S-1 (U.S. Securities and Exchange Commission, 14 August 2019); reporting by CNBC, Fortune, Bloomberg, NPR, AP (via PBS NewsHour and NY1), Axios and Quartz, '
+    'credited on screen where used; Adam Neumann\'s 2026 interview on The Diary of a CEO, as reported by Fortune. Full source list with links: in the pinned comment thread.')
+
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
     rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
@@ -464,6 +519,7 @@ FILMS['spacex']['cards'] = [(mmss(find_line(FILMS['spacex'], r'^Musk has another
 FILMS['rockstar']['cards'] = [(mmss(find_line(FILMS['rockstar'], r'already on bail, over a hack on Nvidia')), 'Nvidia film', 'Nvidia comes up: he was already on bail over a hack on Nvidia (the line says exactly that)')]
 FILMS['palantir']['cards'] = [(mmss(find_line(FILMS['palantir'], r'^Nvidia\. And Palantir')), 'Nvidia film', 'Michael Burry bets against Nvidia and Palantir (the line names both)')]
 FILMS['ftx']['cards'] = []
+FILMS['wework']['cards'] = []
 FILMS['openai']['cards'] = [(mmss(find_line(FILMS['openai'], r'launched a rival: Anthropic')), 'Anthropic film', 'Anthropic: the rival started by people who left OpenAI'), (mmss(find_line(FILMS['openai'], r"ahead of Elon Musk's SpaceX")), 'SpaceX film', 'SpaceX comes up: OpenAI passed it as the largest startup (Bloomberg)')]
 
 # ---------------------------------------------------------------- captions (.srt) from the timelines
@@ -481,7 +537,7 @@ def display_text(k, ln):
         t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
         for a, b in RESPELL['anthropic']: t = t.replace(a, b)
         return t
-    if k in ('rockstar', 'palantir', 'openai', 'ftx'): return ln['text']        # tts/vo.json display text (take edits applied)
+    if k in ('rockstar', 'palantir', 'openai', 'ftx', 'wework'): return ln['text']        # tts/vo.json display text (take edits applied)
     return script[k].get(ln['id'], ln['text'])
 
 def srt_time(t):
@@ -540,25 +596,25 @@ for k, f in FILMS.items():
 
 # ---------------------------------------------------------------- thumbnails (every one made so far)
 WORDS = {}
-for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2), ('make_oa.py', 2), ('make_fx.py', 2)):
+for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2), ('make_oa.py', 2), ('make_fx.py', 2), ('make_ww.py', 2)):
     src = open(f'/home/claude/video-assets/thumbnails/{fn}').read()
-    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRPOX]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
+    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRPOXW]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
         body = m.group(2)
         ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
         WORDS[(setn, m.group(1))] = ' / '.join(ws)
 thumbs = []
-for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa'), (2, 'out_fx')):
-    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPOX][0-9][0-9].jpg')):
+for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl'), (2, 'out_oa'), (2, 'out_fx'), (2, 'out_ww')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRPOXW][0-9][0-9].jpg')):
         tid = os.path.basename(p)[:-4]
-        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai', 'X': 'ftx'}[tid[0]]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir', 'O': 'openai', 'X': 'ftx', 'W': 'wework'}[tid[0]]
         thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
                            words=WORDS.get((setn, tid), '')))
-assert len(thumbs) == 88, len(thumbs)
+assert len(thumbs) == 94, len(thumbs)
 
 # ---------------------------------------------------------------- write
 kit = dict(channel='Tycoon Media', built='25 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
            settings=SETTINGS)
-for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx'):
+for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx', 'wework'):
     f = FILMS[k]
     kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
                            titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),
