@@ -14,6 +14,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 |
 | `1080p/Every-AI-Model-Explained_1080p.mp4` | Every AI Model Explained in 10 Minutes | 9:57 |
 | `1080p/Run-AI-On-Your-Own-Computer_1080p.mp4` | How to Run AI on Your Own Computer | 6:04 |
+| `1080p/Advanced-Claude-Code-Course_1080p.mp4` | Advanced Claude Code Course | 10:29 |
 
 ## 1440p (upload these)
 
@@ -27,10 +28,16 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `OpenAI-Agents-Hugging-Face-Incident-Explained_1440p_upscaled.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | upscaled from the 1080p final (lanczos) |
 | `Every-AI-Model-Explained_1440p_upscaled.mp4` | Every AI Model Explained in 10 Minutes | 9:57 | upscaled from the 1080p final (lanczos) |
 | `Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4` | How to Run AI on Your Own Computer | 6:04 | upscaled from the 1080p final (lanczos) |
+| `Advanced-Claude-Code-Course_1440p_upscaled.mp4` | Advanced Claude Code Course | 10:29 | upscaled from the 1080p final (lanczos) |
 
 The `1080p/` folder holds the 1080p finals of the same videos.
 
 ## Changes
+
+- 25 Nov 2026, night: new video, Advanced Claude Code Course (10:29, 18,870 frames; 1440p upscaled from the 1080p final, plus the 1080p). Picks up where the beginner course stops: models and effort, writing skills, custom subagents, hooks, permissions and settings, MCP, context control, and headless mode (claude -p, GitHub Actions, /loop, /schedule).
+  - Every command and setting was checked against Anthropic's Claude Code documentation on the day (Claude Code 2.1.332).
+  - The Claude Code screens are the real program, recorded in a small demo project whose skill, subagent, hook and permission files are Anthropic's own examples from the docs. The docs pages are real. The session diagrams, context bar, settings stack and CLAUDE.md example are illustrations.
+  - Checked: the narration was transcribed back and matches the script word for word; all 141 inserted pauses sit in real silences; every frame scanned (no black frames, no flashes; the only dark dips are the designed scene changes; clean joins at all 33 piece boundaries); mix at -15 LUFS, true peak -0.9 dB; the upload was hashed back from GitHub.
 
 - 25 Nov 2026, night: new video, How to Run AI on Your Own Computer (6:04, 10,921 frames; 1440p upscaled from the 1080p final, plus the 1080p). Two free ways to run a model locally (LM Studio and Ollama), what memory you need, which model fits 8, 16 and 24 to 32 GB, using it from other apps, and the limits.
   - Every size, requirement and claim was checked against Ollama's, LM Studio's, Google's and Unsloth's own pages on the day.

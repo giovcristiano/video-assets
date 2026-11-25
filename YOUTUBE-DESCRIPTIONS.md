@@ -199,3 +199,33 @@ IMPORTANT
 ABOUT THE VISUALS
 The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
 ```
+
+## Advanced Claude Code Course (25 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, the notes and the visuals part.
+
+```
+SOURCES (Anthropic's Claude Code documentation, checked 25 November 2026)
+Model configuration and effort: https://code.claude.com/docs/en/model-config
+Goals: https://code.claude.com/docs/en/goal
+Skills: https://code.claude.com/docs/en/skills
+Subagents: https://code.claude.com/docs/en/sub-agents
+Hooks guide: https://code.claude.com/docs/en/hooks-guide
+Hooks reference: https://code.claude.com/docs/en/hooks
+Settings: https://code.claude.com/docs/en/settings
+Permissions: https://code.claude.com/docs/en/permissions
+MCP: https://code.claude.com/docs/en/mcp
+Checkpointing (rewind): https://code.claude.com/docs/en/checkpointing
+Context window: https://code.claude.com/docs/en/context-window
+Commands: https://code.claude.com/docs/en/commands
+Headless mode (claude -p): https://code.claude.com/docs/en/headless
+GitHub Actions: https://code.claude.com/docs/en/github-actions
+Scheduled tasks and /loop: https://code.claude.com/docs/en/scheduled-tasks
+Dynamic workflows (ultracode): https://code.claude.com/docs/en/workflows
+
+IMPORTANT
+Claude Code changes fast. If something looks different on your screen, trust the docs. Model aliases are shown as they resolve on Anthropic's own API; some cloud providers map them to older models. Opus 5.5 starts at medium effort unless you or your organization set a level. Ultracode needs dynamic workflows; on the Pro plan you turn those on in /config. A stop hook can keep Claude working up to a limit, then Claude Code ends the turn. /schedule needs a paid claude.ai plan (Pro or higher) and runs in Anthropic's cloud; /loop only runs while the session is open.
+
+ABOUT THE VISUALS
+The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice made with ElevenLabs.
+```
