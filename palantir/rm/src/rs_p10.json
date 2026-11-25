@@ -1,0 +1,344 @@
+{
+ "total": 51.798,
+ "scenes": [
+  {
+   "name": "r1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 1.95,
+      "w": 1100,
+      "items": [
+       {
+        "text": "fraud software from PayPal",
+        "at": [
+         "pp",
+         -0.2
+        ]
+       },
+       {
+        "text": "$2 million from the CIA's venture fund",
+        "at": [
+         "iq",
+         -0.2
+        ]
+       },
+       {
+        "text": "an apology to a journalist",
+        "at": [
+         "ap",
+         -0.2
+        ]
+       },
+       {
+        "text": "sued the US Army, and won",
+        "at": [
+         "su",
+         -0.2
+        ]
+       },
+       {
+        "text": "left Silicon Valley for Denver",
+        "at": [
+         "dv",
+         -0.2
+        ]
+       },
+       {
+        "text": "Ukraine \u00b7 NATO \u00b7 ICE",
+        "at": [
+         "uk",
+         -0.1
+        ]
+       },
+       {
+        "text": "more of its US money from companies",
+        "at": [
+         "mo",
+         -0.3
+        ]
+       },
+       {
+        "text": "\"We have chosen sides\"",
+        "at": [
+         "cs",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 92
+   },
+   "start": 0.0,
+   "dur": 27.33,
+   "cues": {
+    "pp": 2.35,
+    "iq": 3.38,
+    "ap": 6.82,
+    "su": 9.25,
+    "dv": 13.58,
+    "uk": 16.07,
+    "mo": 21.7,
+    "cs": 25.6,
+    "L_p10_01": 0.6,
+    "E_p10_01": 6.32,
+    "L_p10_02": 6.67,
+    "E_p10_02": 8.77,
+    "L_p10_03": 9.07,
+    "E_p10_03": 11.8,
+    "L_p10_04": 12.1,
+    "E_p10_04": 14.22,
+    "L_p10_05": 14.57,
+    "E_p10_05": 18.98,
+    "L_p10_06": 19.33,
+    "E_p10_06": 23.55,
+    "L_p10_07": 23.9,
+    "E_p10_07": 26.88
+   },
+   "enter": "fade",
+   "lines": [
+    "p10_01",
+    "p10_02",
+    "p10_03",
+    "p10_04",
+    "p10_05",
+    "p10_06",
+    "p10_07"
+   ],
+   "snd": [
+    [
+     "tick",
+     2.15
+    ],
+    [
+     "tick",
+     3.18
+    ],
+    [
+     "tick",
+     6.62
+    ],
+    [
+     "tick",
+     9.05
+    ],
+    [
+     "tick",
+     13.38
+    ],
+    [
+     "tick",
+     15.97
+    ],
+    [
+     "tick",
+     21.4
+    ],
+    [
+     "tick",
+     25.4
+    ]
+   ]
+  },
+  {
+   "name": "r2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.01,
+      "w": 1000,
+      "items": [
+       {
+        "text": "to its customers: the point",
+        "at": [
+         "cu",
+         -0.1
+        ]
+       },
+       {
+        "text": "to its critics: the danger",
+        "at": [
+         "cr",
+         -0.1
+        ]
+       }
+      ],
+      "out": 4.92
+     },
+     {
+      "k": "plogo",
+      "d": "M20.147 18L12 21.178 3.853 18 2.5 20.343 12 24l9.5-3.657L20.147 18zM12 0a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19zm0 16.078a6.568 6.568 0 1 1 0-13.136 6.568 6.568 0 0 1 0 13.136z",
+      "at": 5.37,
+      "s": 200,
+      "sub": "it all depends on whose hands it is in"
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 27.33,
+   "dur": 11.29,
+   "cues": {
+    "cu": 0.31,
+    "cr": 2.82,
+    "st": 5.77,
+    "L_p10_08": 0.0,
+    "E_p10_08": 4.98,
+    "L_p10_09": 5.48,
+    "E_p10_09": 10.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p10_08",
+    "p10_09"
+   ],
+   "snd": [
+    [
+     "tick",
+     27.54
+    ],
+    [
+     "tick",
+     30.05
+    ],
+    [
+     "swell",
+     32.4
+    ]
+   ]
+  },
+  {
+   "name": "outro",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Tycoon Media",
+      "at": 0.93,
+      "s": 104,
+      "by": "subscribe, and tell me which company to break down next",
+      "byAt": [
+       "sub",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 38.62,
+   "dur": 10.928,
+   "cues": {
+    "tm": 1.23,
+    "sub": 4.54,
+    "L_out01": 0.6,
+    "E_out01": 2.31,
+    "L_out02": 2.91,
+    "E_out02": 8.428
+   },
+   "enter": "fade",
+   "lines": [
+    "out01",
+    "out02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 49.548,
+   "dur": 1.95,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p10_01",
+   "start": 0.6,
+   "dur": 5.72,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_01.wav",
+   "text": "It started with fraud software at PayPal, and $2 million from the CIA's venture fund."
+  },
+  {
+   "id": "p10_02",
+   "start": 6.67,
+   "dur": 2.1,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_02.wav",
+   "text": "It apologised to a journalist."
+  },
+  {
+   "id": "p10_03",
+   "start": 9.07,
+   "dur": 2.73,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_03.wav",
+   "text": "It sued the United States Army, and won."
+  },
+  {
+   "id": "p10_04",
+   "start": 12.1,
+   "dur": 2.12,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_04.wav",
+   "text": "It left Silicon Valley for Denver."
+  },
+  {
+   "id": "p10_05",
+   "start": 14.57,
+   "dur": 4.41,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_05.wav",
+   "text": "Its software went to war in Ukraine, to NATO, and to ICE."
+  },
+  {
+   "id": "p10_06",
+   "start": 19.33,
+   "dur": 4.22,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_06.wav",
+   "text": "And now it makes more of its American money from companies than from the government."
+  },
+  {
+   "id": "p10_07",
+   "start": 23.9,
+   "dur": 2.98,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_07.wav",
+   "text": "Its chief executive says it has chosen sides."
+  },
+  {
+   "id": "p10_08",
+   "start": 27.33,
+   "dur": 4.98,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_08.wav",
+   "text": "To its customers, that is the point. To its critics, that is the danger."
+  },
+  {
+   "id": "p10_09",
+   "start": 32.81,
+   "dur": 4.61,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p10_09.wav",
+   "text": "Like the seeing stone it is named after, it all depends on whose hands it is in."
+  },
+  {
+   "id": "out01",
+   "start": 39.22,
+   "dur": 1.71,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/out01.wav",
+   "text": "This has been Tycoon Media."
+  },
+  {
+   "id": "out02",
+   "start": 41.53,
+   "dur": 5.518,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/out02.wav",
+   "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
+  }
+ ],
+ "t0": 958.246
+}

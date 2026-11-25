@@ -1,0 +1,1568 @@
+{
+ "total": 179.116,
+ "scenes": [
+  {
+   "name": "co1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2016",
+      "at": 0.44,
+      "s": 150,
+      "out": 3.46
+     },
+     {
+      "k": "obj",
+      "type": "Case",
+      "title": "Palantir USG, Inc. v. United States",
+      "icon": "manual",
+      "at": 3.91,
+      "rows": [
+       {
+        "k": "Court",
+        "v": "U.S. Court of Federal Claims",
+        "at": [
+         "sued",
+         0.3
+        ]
+       },
+       {
+        "k": "Case number",
+        "v": "16-784C",
+        "at": [
+         "sued",
+         0.6
+        ],
+        "mono": true
+       },
+       {
+        "k": "Plaintiff",
+        "v": "Palantir",
+        "at": [
+         "sued",
+         0.9
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 1
+   },
+   "start": 0.0,
+   "dur": 6.39,
+   "cues": {
+    "y": 0.64,
+    "sued": 4.01,
+    "L_co01": 0.5,
+    "E_co01": 5.94
+   },
+   "enter": "fade",
+   "lines": [
+    "co01"
+   ],
+   "snd": [
+    [
+     "ui",
+     0.44
+    ],
+    [
+     "ui",
+     3.91
+    ],
+    [
+     "tick",
+     4.31
+    ],
+    [
+     "tick",
+     4.61
+    ],
+    [
+     "tick",
+     4.91
+    ]
+   ]
+  },
+  {
+   "name": "co2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "a law from",
+      "text": "1994",
+      "at": 0.25,
+      "s": 170,
+      "out": 5.765
+     },
+     {
+      "k": "graph",
+      "at": 6.215,
+      "nodes": [
+       {
+        "id": "a",
+        "label": "US Army",
+        "icon": "shield",
+        "x": 640,
+        "y": 500,
+        "at": [
+         "chk",
+         -0.4
+        ]
+       },
+       {
+        "id": "m",
+        "label": "Software already on the market",
+        "icon": "cube",
+        "x": 1280,
+        "y": 500,
+        "at": [
+         "mkt",
+         -0.3
+        ]
+       }
+      ],
+      "edges": [
+       {
+        "a": "a",
+        "b": "m",
+        "at": [
+         "mkt",
+         0.3
+        ],
+        "label": "never properly checked (Palantir)",
+        "tone": "red",
+        "dash": true
+       }
+      ]
+     }
+    ],
+    "seed": 2
+   },
+   "start": 6.39,
+   "dur": 10.605,
+   "cues": {
+    "law": 1.97,
+    "chk": 6.615,
+    "mkt": 8.555,
+    "L_co02": -0.0,
+    "E_co02": 3.665,
+    "L_co03": 3.965,
+    "E_co03": 10.155
+   },
+   "enter": "cut",
+   "lines": [
+    "co02",
+    "co03"
+   ],
+   "snd": [
+    [
+     "ui",
+     6.64
+    ],
+    [
+     "ui",
+     12.605
+    ],
+    [
+     "ui",
+     14.645
+    ],
+    [
+     "tick",
+     15.245
+    ]
+   ]
+  },
+  {
+   "name": "co3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 3,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.25,
+      "dur": 2.96,
+      "s": 300,
+      "sub": "what the Army spent building its own, over more than a decade",
+      "subAt": [
+       "d",
+       0.5
+      ]
+     }
+    ],
+    "seed": 3
+   },
+   "start": 16.995,
+   "dur": 5.96,
+   "cues": {
+    "d": 2.61,
+    "L_co04": 0.0,
+    "E_co04": 5.51
+   },
+   "enter": "cut",
+   "lines": [
+    "co04"
+   ],
+   "snd": [
+    [
+     "roll",
+     17.245,
+     20.205
+    ],
+    [
+     "land",
+     20.205
+    ]
+   ]
+  },
+  {
+   "name": "co4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...the Army acted in an arbitrary and capricious manner\"",
+      "by": "U.S. Court of Federal Claims, opinion filed 3 November 2016",
+      "at": 3.85,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 4,
+    "bg": {
+     "src": "court",
+     "cap": "G. Edward Johnson \u00b7 CC BY 4.0",
+     "b": 0.36
+    }
+   },
+   "start": 22.955,
+   "dur": 7.12,
+   "cues": {
+    "j": 0.52,
+    "q": 4.45,
+    "L_co05": -0.0,
+    "E_co05": 6.67
+   },
+   "enter": "cut",
+   "lines": [
+    "co05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "co5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "army_ea",
+      "at": 0.0,
+      "w": 1300,
+      "hl": [],
+      "cap": "army.mil, 31 July 2025",
+      "crop": 600,
+      "out": 3.87
+     },
+     {
+      "k": "znum",
+      "to": 10,
+      "pre": "$",
+      "unit": "B",
+      "at": 4.32,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "the ceiling of the Army's agreement with Palantir",
+      "subAt": [
+       "d",
+       0.5
+      ]
+     }
+    ],
+    "seed": 5
+   },
+   "start": 30.075,
+   "dur": 6.945,
+   "cues": {
+    "n": 0.03,
+    "d": 4.72,
+    "L_co06": 0.0,
+    "E_co06": 6.495
+   },
+   "enter": "cut",
+   "lines": [
+    "co06"
+   ],
+   "snd": [
+    [
+     "paper",
+     30.075
+    ],
+    [
+     "roll",
+     34.395,
+     35.395
+    ],
+    [
+     "land",
+     35.395
+    ]
+   ]
+  },
+  {
+   "name": "co6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "fv_q3",
+      "at": 0.0,
+      "w": 1400,
+      "hl": [],
+      "cap": "Palantir Q3 2026 results (Business Wire via Finviz), 2 November 2026",
+      "out": 5.62
+     },
+     {
+      "k": "obj",
+      "type": "Quarter",
+      "title": "Palantir, July to September 2026",
+      "icon": "timeline-line-chart",
+      "at": 6.07,
+      "rows": [
+       {
+        "k": "US commercial revenue",
+        "v": "$984M",
+        "at": [
+         "bus",
+         -0.2
+        ],
+        "tone": "green"
+       },
+       {
+        "k": "US government revenue",
+        "v": "$953M",
+        "at": [
+         "bus",
+         0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 6
+   },
+   "start": 37.02,
+   "dur": 11.64,
+   "cues": {
+    "nov": 0.26,
+    "first": 6.27,
+    "bus": 9.32,
+    "L_co07": 0.0,
+    "E_co07": 5.47,
+    "L_co08": 5.87,
+    "E_co08": 11.19
+   },
+   "enter": "cut",
+   "lines": [
+    "co07",
+    "co08"
+   ],
+   "snd": [
+    [
+     "paper",
+     37.02
+    ],
+    [
+     "ui",
+     43.09
+    ],
+    [
+     "tick",
+     46.14
+    ],
+    [
+     "tick",
+     46.84
+    ]
+   ]
+  },
+  {
+   "name": "co7",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "qz_names",
+      "at": 0.49,
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         625,
+         225,
+         1035,
+         132
+        ],
+        "at": [
+         "lotr",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Quartz",
+      "out": 2.86
+     },
+     {
+      "k": "zwords",
+      "text": "palant\u00edr\n[[a seeing stone]]",
+      "at": 3.31,
+      "s": 120
+     }
+    ],
+    "seed": 7
+   },
+   "start": 48.66,
+   "dur": 7.62,
+   "cues": {
+    "lotr": 1.09,
+    "st": 3.81,
+    "L_co09": -0.0,
+    "E_co09": 2.26,
+    "L_co10": 2.56,
+    "E_co10": 7.17
+   },
+   "enter": "cut",
+   "lines": [
+    "co09",
+    "co10"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.85
+    ],
+    [
+     "mark",
+     49.65
+    ]
+   ]
+  },
+  {
+   "name": "co8",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plogo",
+      "d": "M20.147 18L12 21.178 3.853 18 2.5 20.343 12 24l9.5-3.657L20.147 18zM12 0a9.5 9.5 0 1 0 0 19 9.5 9.5 0 0 0 0-19zm0 16.078a6.568 6.568 0 1 1 0-13.136 6.568 6.568 0 0 1 0 13.136z",
+      "at": 0.25,
+      "s": 220
+     }
+    ],
+    "seed": 8,
+    "flat": true
+   },
+   "start": 56.28,
+   "dur": 3.22,
+   "cues": {
+    "p": 1.71,
+    "L_co11": 0.4,
+    "E_co11": 2.62
+   },
+   "enter": "cut",
+   "lines": [
+    "co11"
+   ],
+   "snd": [
+    [
+     "swell",
+     56.28
+    ]
+   ]
+  },
+  {
+   "name": "co9",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.1,
+      "w": 900,
+      "items": [
+       {
+        "text": "Built for spies",
+        "at": [
+         "spies",
+         -0.2
+        ]
+       },
+       {
+        "text": "Sued the Army",
+        "at": [
+         "army",
+         -0.1
+        ]
+       },
+       {
+        "text": "Valued at hundreds of billions",
+        "at": [
+         "val",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 9
+   },
+   "start": 59.5,
+   "dur": 6.44,
+   "cues": {
+    "spies": 0.4,
+    "army": 1.38,
+    "val": 3.78,
+    "L_co12": -0.0,
+    "E_co12": 5.99
+   },
+   "enter": "cut",
+   "lines": [
+    "co12"
+   ],
+   "snd": [
+    [
+     "tick",
+     59.7
+    ],
+    [
+     "tick",
+     60.78
+    ],
+    [
+     "tick",
+     63.18
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 1,
+    "title": "Seeing Stones",
+    "q": "What does a [[fraud filter]] have to do with [[spies]]?",
+    "photo": "sv",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Silicon Valley \u00b7 Coolcaesar \u00b7 CC BY-SA 3.0"
+   },
+   "start": 65.94,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p1a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Silicon Valley",
+      "text": "2003",
+      "at": 0.97,
+      "s": 160
+     }
+    ],
+    "seed": 10,
+    "bg": {
+     "src": "sv",
+     "cap": "Coolcaesar \u00b7 CC BY-SA 3.0",
+     "b": 0.5,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 74.94,
+   "dur": 2.87,
+   "cues": {
+    "y": 1.27,
+    "L_p1_01": -0.0,
+    "E_p1_01": 2.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     75.91
+    ]
+   ]
+  },
+  {
+   "name": "p1b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.0,
+      "nodes": [
+       {
+        "id": "t",
+        "label": "Peter Thiel",
+        "sub": "co-founder",
+        "icon": "person",
+        "x": 330,
+        "y": 420,
+        "at": [
+         "t",
+         -0.3
+        ]
+       },
+       {
+        "id": "p",
+        "label": "PayPal",
+        "icon": "bank-account",
+        "x": 760,
+        "y": 660,
+        "at": [
+         "pp",
+         -0.2
+        ]
+       },
+       {
+        "id": "f",
+        "label": "Fraud-catching software",
+        "icon": "shield",
+        "x": 1190,
+        "y": 420,
+        "at": [
+         "fr",
+         -0.2
+        ]
+       },
+       {
+        "id": "n",
+        "label": "A new company",
+        "icon": "eye-open",
+        "x": 1600,
+        "y": 660,
+        "at": [
+         "new",
+         -0.2
+        ],
+        "tone": "blue",
+        "big": true
+       }
+      ],
+      "edges": [
+       {
+        "a": "t",
+        "b": "p",
+        "at": [
+         "pp",
+         0.1
+        ]
+       },
+       {
+        "a": "p",
+        "b": "f",
+        "at": [
+         "fr",
+         0.2
+        ]
+       },
+       {
+        "a": "f",
+        "b": "n",
+        "at": [
+         "new",
+         0.1
+        ],
+        "tone": "blue"
+       }
+      ]
+     }
+    ],
+    "seed": 11
+   },
+   "start": 77.81,
+   "dur": 10.165,
+   "cues": {
+    "t": 0.03,
+    "pp": 1.57,
+    "fr": 4.935,
+    "new": 8.855,
+    "L_p1_02": -0.0,
+    "E_p1_02": 2.425,
+    "L_p1_03": 2.775,
+    "E_p1_03": 5.585,
+    "L_p1_04": 5.935,
+    "E_p1_04": 9.715
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02",
+    "p1_03",
+    "p1_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     77.54
+    ],
+    [
+     "ui",
+     79.18
+    ],
+    [
+     "ui",
+     82.545
+    ],
+    [
+     "ui",
+     86.465
+    ],
+    [
+     "tick",
+     79.48
+    ],
+    [
+     "tick",
+     82.945
+    ],
+    [
+     "tick",
+     86.765
+    ]
+   ]
+  },
+  {
+   "name": "p1c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"We were founded in 2003 and started building software for the intelligence community in the United States.\"",
+      "by": "Palantir, Form S-1, August 2020",
+      "at": 0.25,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 12
+   },
+   "start": 87.975,
+   "dur": 3.69,
+   "cues": {
+    "ic": 1.99,
+    "L_p1_05": -0.0,
+    "E_p1_05": 3.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p1d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "co-founders",
+      "at": 0.25,
+      "w": 1000,
+      "items": [
+       {
+        "text": "Joe Lonsdale \u00b7 Stanford computer science",
+        "at": [
+         "jl",
+         -0.1
+        ]
+       },
+       {
+        "text": "Stephen Cohen \u00b7 Stanford computer science",
+        "at": [
+         "sc",
+         -0.1
+        ]
+       },
+       {
+        "text": "Nathan Gettings \u00b7 PayPal engineer",
+        "at": [
+         "ng",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 13
+   },
+   "start": 91.665,
+   "dur": 9.24,
+   "cues": {
+    "jl": 3.79,
+    "sc": 4.88,
+    "ng": 7.63,
+    "L_p1_06": -0.0,
+    "E_p1_06": 8.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     95.355
+    ],
+    [
+     "tick",
+     96.445
+    ],
+    [
+     "tick",
+     99.195
+    ]
+   ]
+  },
+  {
+   "name": "p1e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Alex Karp",
+      "role": "Peter Thiel's classmate at Stanford",
+      "at": 2.34,
+      "s": 84,
+      "out": 4.12
+     },
+     {
+      "k": "zshot",
+      "src": "prh_karp",
+      "at": 4.57,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         246,
+         118,
+         738,
+         44
+        ],
+        "at": [
+         "hv",
+         1.0
+        ]
+       }
+      ],
+      "cap": "Penguin Random House, author page"
+     }
+    ],
+    "seed": 14,
+    "bg": {
+     "src": "stanford",
+     "cap": "King of Hearts \u00b7 CC BY-SA 3.0",
+     "b": 0.34
+    }
+   },
+   "start": 100.905,
+   "dur": 8.1,
+   "cues": {
+    "ak": 2.64,
+    "hv": 4.87,
+    "L_p1_07": -0.0,
+    "E_p1_07": 3.69,
+    "L_p1_08": 3.99,
+    "E_p1_08": 7.65
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07",
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     103.245
+    ],
+    [
+     "paper",
+     105.175
+    ],
+    [
+     "mark",
+     106.775
+    ]
+   ]
+  },
+  {
+   "name": "p1f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Degree",
+      "title": "Doctorate in social theory",
+      "icon": "manual",
+      "at": 0.42,
+      "rows": [
+       {
+        "k": "University",
+        "v": "Goethe University",
+        "at": [
+         "d",
+         0.4
+        ]
+       },
+       {
+        "k": "City",
+        "v": "Frankfurt, Germany",
+        "at": [
+         "d",
+         0.9
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 15
+   },
+   "start": 109.005,
+   "dur": 5.88,
+   "cues": {
+    "g": 0.72,
+    "d": 1.78,
+    "L_p1_09": -0.0,
+    "E_p1_09": 5.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     109.425
+    ],
+    [
+     "tick",
+     111.185
+    ],
+    [
+     "tick",
+     111.685
+    ]
+   ]
+  },
+  {
+   "name": "p1g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Company",
+      "title": "Caedmon Group",
+      "icon": "office",
+      "at": 0.0,
+      "rows": [
+       {
+        "k": "City",
+        "v": "London",
+        "at": [
+         "l",
+         0.3
+        ]
+       },
+       {
+        "k": "Invested for",
+        "v": "wealthy clients",
+        "at": [
+         "l",
+         1.6
+        ]
+       }
+      ],
+      "out": 3.69
+     },
+     {
+      "k": "zdate",
+      "top": "chief executive of Palantir",
+      "text": "2004",
+      "at": 4.14,
+      "s": 150
+     }
+    ],
+    "seed": 16
+   },
+   "start": 114.885,
+   "dur": 8.29,
+   "cues": {
+    "l": 0.2,
+    "y": 4.44,
+    "L_p1_10": 0.0,
+    "E_p1_10": 3.98,
+    "L_p1_11": 4.28,
+    "E_p1_11": 7.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_10",
+    "p1_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     114.885
+    ],
+    [
+     "tick",
+     115.385
+    ],
+    [
+     "tick",
+     116.685
+    ],
+    [
+     "ui",
+     119.025
+    ]
+   ]
+  },
+  {
+   "name": "p1h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "J. R. R. Tolkien",
+      "at": 0.25,
+      "s": 96,
+      "out": 4.19
+     },
+     {
+      "k": "zwords",
+      "text": "\"palant\u00edrs are seeing-stones that help users communicate with others, as well as see past or far-away events\"",
+      "by": "Quartz, on the name",
+      "at": 4.64,
+      "s": 56,
+      "wt": 400,
+      "out": 14.74
+     },
+     {
+      "k": "zwords",
+      "text": "used carelessly,\none puts the world [[in danger]]",
+      "at": 15.19,
+      "s": 84
+     }
+    ],
+    "seed": 17
+   },
+   "start": 123.175,
+   "dur": 16.82,
+   "cues": {
+    "t": 1.6,
+    "ss": 5.04,
+    "dg": 15.79,
+    "L_p1_12": -0.0,
+    "E_p1_12": 2.29,
+    "L_p1_13": 2.69,
+    "E_p1_13": 11.08,
+    "L_p1_14": 11.48,
+    "E_p1_14": 16.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_12",
+    "p1_13",
+    "p1_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p1i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Investor",
+      "title": "In-Q-Tel",
+      "icon": "bank-account",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "What it is",
+        "v": "the CIA's venture capital arm",
+        "at": [
+         "iq",
+         0.6
+        ]
+       }
+      ],
+      "out": 8.61
+     },
+     {
+      "k": "znum",
+      "to": 2,
+      "pre": "$",
+      "unit": "M",
+      "at": 9.06,
+      "dur": 0.9,
+      "s": 300,
+      "sub": "In-Q-Tel's early investment",
+      "subAt": [
+       "m",
+       0.4
+      ],
+      "out": 10.89
+     },
+     {
+      "k": "zwords",
+      "text": "the CIA:\none of its [[signature clients]]",
+      "at": 11.34,
+      "s": 80
+     }
+    ],
+    "seed": 18
+   },
+   "start": 139.995,
+   "dur": 15.34,
+   "cues": {
+    "iq": 4.91,
+    "m": 9.36,
+    "cia": 11.54,
+    "L_p1_15": 0.0,
+    "E_p1_15": 4.53,
+    "L_p1_16": 4.88,
+    "E_p1_16": 8.46,
+    "L_p1_17": 8.76,
+    "E_p1_17": 10.89,
+    "L_p1_18": 11.29,
+    "E_p1_18": 14.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_15",
+    "p1_16",
+    "p1_17",
+    "p1_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     140.245
+    ],
+    [
+     "tick",
+     145.505
+    ],
+    [
+     "roll",
+     149.055,
+     149.955
+    ],
+    [
+     "land",
+     149.955
+    ]
+   ]
+  },
+  {
+   "name": "p1j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Our early days with the U.S. intelligence community informed our development approach.\"",
+      "by": "Palantir, Form S-1, August 2020",
+      "at": 0.25,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 19
+   },
+   "start": 155.335,
+   "dur": 6.65,
+   "cues": {
+    "ed": 1.88,
+    "L_p1_19": 0.0,
+    "E_p1_19": 6.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_19"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p1k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Platform",
+      "title": "Gotham",
+      "icon": "layers",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Made for",
+        "v": "governments",
+        "at": [
+         "g",
+         0.5
+        ]
+       }
+      ],
+      "out": 4.82
+     },
+     {
+      "k": "zwords",
+      "text": "\"...to target terrorists and to keep soldiers safe.\"",
+      "by": "Alex Karp, letter to investors, Form S-1, 2020",
+      "at": 5.82,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 20
+   },
+   "start": 161.985,
+   "dur": 9.75,
+   "cues": {
+    "g": 1.9,
+    "w": 5.02,
+    "q": 6.32,
+    "L_p1_20": 0.0,
+    "E_p1_20": 2.64,
+    "L_p1_21": 3.04,
+    "E_p1_21": 9.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_20",
+    "p1_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     162.235
+    ],
+    [
+     "tick",
+     164.385
+    ]
+   ]
+  },
+  {
+   "name": "p1l",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "its first big headline\nwas [[not one it wanted]]",
+      "at": 0.25,
+      "s": 78
+     }
+    ],
+    "seed": 21
+   },
+   "start": 171.735,
+   "dur": 5.431,
+   "cues": {
+    "h": 2.6,
+    "L_p1_22": 0.0,
+    "E_p1_22": 4.531
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_22"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 177.166,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.5,
+   "dur": 5.44,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co01.wav",
+   "text": "In 2016, a software company from Silicon Valley sued the United States Army."
+  },
+  {
+   "id": "co02",
+   "start": 6.39,
+   "dur": 3.665,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co02.wav",
+   "text": "It said the Army had broken a law from 1994."
+  },
+  {
+   "id": "co03",
+   "start": 10.355,
+   "dur": 6.19,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co03.wav",
+   "text": "The Army, it argued, had never properly checked whether software already on the market could do the job."
+  },
+  {
+   "id": "co04",
+   "start": 16.995,
+   "dur": 5.51,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co04.wav",
+   "text": "Instead, it had spent more than a decade, and $3 billion, building its own."
+  },
+  {
+   "id": "co05",
+   "start": 22.955,
+   "dur": 6.67,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co05.wav",
+   "text": "A federal judge agreed with the company. She found that the Army had acted \"in an arbitrary and capricious manner\"."
+  },
+  {
+   "id": "co06",
+   "start": 30.075,
+   "dur": 6.495,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co06.wav",
+   "text": "Nine years later, the same Army signed a deal with the same company, worth up to $10 billion."
+  },
+  {
+   "id": "co07",
+   "start": 37.02,
+   "dur": 5.47,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co07.wav",
+   "text": "And in November 2026, that company reported something that had never happened in its history."
+  },
+  {
+   "id": "co08",
+   "start": 42.89,
+   "dur": 5.32,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co08.wav",
+   "text": "For the first time, more of its American revenue came from businesses than from the government."
+  },
+  {
+   "id": "co09",
+   "start": 48.66,
+   "dur": 2.26,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co09.wav",
+   "text": "Its name comes from The Lord of the Rings."
+  },
+  {
+   "id": "co10",
+   "start": 51.22,
+   "dur": 4.61,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co10.wav",
+   "text": "A palant\u00edr is a seeing stone: a way to watch events from far away."
+  },
+  {
+   "id": "co11",
+   "start": 56.68,
+   "dur": 2.22,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co11.wav",
+   "text": "This is the story of Palantir."
+  },
+  {
+   "id": "co12",
+   "start": 59.5,
+   "dur": 5.99,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/co12.wav",
+   "text": "Built for spies, it sued the Army, and it is now valued at hundreds of billions of dollars."
+  },
+  {
+   "id": "p1_01",
+   "start": 74.94,
+   "dur": 2.42,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_01.wav",
+   "text": "Silicon Valley, 2003."
+  },
+  {
+   "id": "p1_02",
+   "start": 77.81,
+   "dur": 2.425,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_02.wav",
+   "text": "Peter Thiel had co-founded PayPal."
+  },
+  {
+   "id": "p1_03",
+   "start": 80.585,
+   "dur": 2.81,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_03.wav",
+   "text": "And PayPal had built software to catch fraud."
+  },
+  {
+   "id": "p1_04",
+   "start": 83.745,
+   "dur": 3.78,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_04.wav",
+   "text": "Out of that software, Thiel and his partners developed a new company."
+  },
+  {
+   "id": "p1_05",
+   "start": 87.975,
+   "dur": 3.24,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_05.wav",
+   "text": "It would build software for America's intelligence community."
+  },
+  {
+   "id": "p1_06",
+   "start": 91.665,
+   "dur": 8.79,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_06.wav",
+   "text": "The co-founders included two Stanford computer science graduates, Joe Lonsdale and Stephen Cohen, and a PayPal engineer, Nathan Gettings."
+  },
+  {
+   "id": "p1_07",
+   "start": 100.905,
+   "dur": 3.69,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_07.wav",
+   "text": "And one of Thiel's classmates from Stanford: Alex Karp."
+  },
+  {
+   "id": "p1_08",
+   "start": 104.895,
+   "dur": 3.66,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_08.wav",
+   "text": "Karp had studied at Haverford College, and at Stanford Law School."
+  },
+  {
+   "id": "p1_09",
+   "start": 109.005,
+   "dur": 5.43,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_09.wav",
+   "text": "Then he went to Germany, and earned a doctorate in social theory at Goethe University in Frankfurt."
+  },
+  {
+   "id": "p1_10",
+   "start": 114.885,
+   "dur": 3.98,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_10.wav",
+   "text": "In London, he had set up a firm that invested money for wealthy clients."
+  },
+  {
+   "id": "p1_11",
+   "start": 119.165,
+   "dur": 3.56,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_11.wav",
+   "text": "By 2004, he was Palantir's chief executive."
+  },
+  {
+   "id": "p1_12",
+   "start": 123.175,
+   "dur": 2.29,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_12.wav",
+   "text": "The name came from J. R. R. Tolkien."
+  },
+  {
+   "id": "p1_13",
+   "start": 125.865,
+   "dur": 8.39,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_13.wav",
+   "text": "In The Lord of the Rings, the palant\u00edrs are seeing stones. They let their users talk to each other, and see events far away, or long ago."
+  },
+  {
+   "id": "p1_14",
+   "start": 134.655,
+   "dur": 4.89,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_14.wav",
+   "text": "And in the story, a palant\u00edr used carelessly puts the whole world in danger."
+  },
+  {
+   "id": "p1_15",
+   "start": 139.995,
+   "dur": 4.53,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_15.wav",
+   "text": "The company needed money. An early cheque came from an unusual investor."
+  },
+  {
+   "id": "p1_16",
+   "start": 144.875,
+   "dur": 3.58,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_16.wav",
+   "text": "In-Q-Tel: the venture capital arm of the CIA."
+  },
+  {
+   "id": "p1_17",
+   "start": 148.755,
+   "dur": 2.13,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_17.wav",
+   "text": "It put in $2 million."
+  },
+  {
+   "id": "p1_18",
+   "start": 151.285,
+   "dur": 3.6,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_18.wav",
+   "text": "And the CIA became one of Palantir's signature clients."
+  },
+  {
+   "id": "p1_19",
+   "start": 155.335,
+   "dur": 6.2,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_19.wav",
+   "text": "Years later, it would write: \"Our early days with the U.S. intelligence community informed our development approach.\""
+  },
+  {
+   "id": "p1_20",
+   "start": 161.985,
+   "dur": 2.64,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_20.wav",
+   "text": "Its platform for governments was called Gotham."
+  },
+  {
+   "id": "p1_21",
+   "start": 165.025,
+   "dur": 6.26,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_21.wav",
+   "text": "And Karp would sum up what it was for in eight words: \"to target terrorists and to keep soldiers safe\"."
+  },
+  {
+   "id": "p1_22",
+   "start": 171.735,
+   "dur": 4.531,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p1_22.wav",
+   "text": "For a company that worked in secret, its first big headline was not one it wanted."
+  }
+ ],
+ "t0": 0.0
+}

@@ -253,6 +253,66 @@ FILMS['rockstar']['sources'] = (
     'Bloomberg, Kotaku, Game Developer, Game Informer, GameSpot, GamesRadar+, Engadget, The Register, PC Gamer, VGC, TechCrunch, CNBC, Guinness World Records, '
     'JURIST and the ABA Journal, credited on screen where used. Full source list with links: in the pinned comment thread.')
 
+# ---- Palantir (parts 1-10: cold open + chapter 1, chapters 2-9, the recap and outro)
+pl_parts, pl_len = parts('/home/claude/palantir/rm/src/rs_p%d.json', range(1, 11))
+pl_card1 = [x for x in pl_parts[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
+_plf = open('/home/claude/palantir/script/facts.md').read(); pl_src = []
+for _m in re.finditer(r'^- (S\d+) (.+?):? (https?://\S+)', _plf, re.M):
+    _t = re.sub(r',?\s*"[^"]*"', '', _m.group(2)); _t = re.sub(r'\s*\((?:confirmed|reported|on record|critic)[^)]*\)', '', _t).strip().rstrip(',:;')
+    pl_src.append(f'{_t} {_m.group(3)}')
+_plp = json.load(open('/home/claude/palantir/h1/photos.json')) if os.path.exists('/home/claude/palantir/h1/photos.json') else {}
+_plused = set()
+for _n, _tl, _o in pl_parts:
+    for _sc in _tl['scenes']:
+        _pr = _sc['props']; _bg = _pr.get('bg'); _bgs = _bg if isinstance(_bg, list) else ([_bg] if _bg else [])
+        for _b in _bgs: _plused.add(_b.get('src'))
+        if _pr.get('photo'): _plused.add(_pr['photo'])
+        for _e in _pr.get('els', []):
+            if _e.get('k') == 'zphoto': _plused.add(_e.get('src'))
+PL_WHAT = {'court': 'U.S. Court of Federal Claims, Washington', 'court2': 'Howard T. Markey National Courts Building', 'pentagon': 'The Pentagon', 'pentagon2': 'The Pentagon',
+           'stanford': 'Stanford University', 'stanford2': 'Stanford University', 'sv': 'Silicon Valley', 'sv2': 'Silicon Valley', 'denver': 'Denver Union Station',
+           'nyse': 'New York Stock Exchange', 'nyse_sign': 'New York Stock Exchange', 'kyiv': 'Mariinskyi Palace, Kyiv', 'kyiv2': 'Mariinskyi Palace, Kyiv', 'nato': 'NATO headquarters, Brussels',
+           'nyt': 'The New York Times Building', 'wallst': 'Wall Street', 'cia': 'CIA headquarters'}
+pl_photo_list = '; '.join(f"{PL_WHAT.get(k, k)}: {_plp[k]['credit'].replace(' · ', ', ')}" for k in sorted(_plused) if k in _plp)
+FILMS['palantir'] = dict(
+    name='Palantir', co='Palantir Technologies', file='Palantir_full_1080p.mp4', bytes=os.path.getsize('/home/claude/palantir/Palantir_full_1080p.mp4') if os.path.exists('/home/claude/palantir/Palantir_full_1080p.mp4') else 0, length=pl_len,
+    timelines=pl_parts, cold='Palantir v. the US Army',
+    chapters=['1. Seeing Stones', '2. The Leak', '3. Palantir v. United States', '4. Leaving the Valley', '5. The Digital Frontline', '6. AIP', '7. ImmigrationOS',
+              '8. Ten Billion', '9. Sovereign AI'], ch1_card=pl_card1,
+    titles=[('A', 'Palantir Sued the US Army. Nine Years Later: A Deal Worth Up to $10B',
+             'Palantir sued in 2016 and the Court of Federal Claims found the Army acted "in an arbitrary and capricious manner"; on 31 July 2025 the Army announced an enterprise agreement worth up to $10B over up to ten years (army.mil; a ceiling, not money committed). Pairs with P01 / P02.'),
+            ('B', 'How a CIA-Backed Startup Became Palantir',
+             'Its early investors included In-Q-Tel, the CIA\'s venture capital arm, with $2M (BuzzFeed News); the CIA became a signature client. Pairs with P03 / P06.'),
+            ('C', 'Palantir: The Company That Chose Sides',
+             '"We have chosen sides, and we know that our partners value our commitment." (Alex Karp, letter in the S-1, 2020). Pairs with P04.')],
+    spares=['The Story of Palantir', 'Palantir: From the CIA to Wall Street'],
+    hook=('In 2016, a software company from Silicon Valley sued the United States Army, and a federal judge found the Army had acted "in an arbitrary and capricious manner". '
+          'Nine years later, the same Army signed an agreement with the same company worth up to $10 billion. And in November 2026, for the first time, '
+          'more of its American revenue came from businesses than from the government.\n\n'
+          'This is the story of Palantir: fraud software from PayPal and a cheque from the CIA\'s venture fund, the leaked plan against WikiLeaks and the apology, '
+          'the lawsuit against the Army, the move to Denver and the direct listing, Ukraine and NATO, AIP and the boot camps, ICE and ImmigrationOS, the Army deal worth up to $10 billion, '
+          'Michael Burry\'s bet against it, and the record quarter the shares fell after.'),
+    music=('original', []), macleod=[],
+    disc='Anthropic announced a partnership with Palantir and AWS in November 2024 to offer Claude to U.S. defense and intelligence agencies (TechCrunch, 7 Nov 2024); the film does not cover it.',
+    hashtags='#Palantir #PLTR #BusinessDocumentary',
+    tags=['palantir', 'palantir documentary', 'palantir technologies', 'pltr', 'palantir stock', 'alex karp', 'peter thiel', 'palantir army lawsuit',
+          'palantir ice', 'immigrationos', 'palantir aip', 'palantir ukraine', 'maven smart system', 'in-q-tel', 'cia', 'michael burry palantir',
+          'business documentary', 'company documentary', 'tech documentary', 'tycoon media'],
+    pinned='Palantir says it has "chosen sides". Is a company like this what keeps democracies safe, or something they should worry about? Pick one and tell me why.\n\nAnd tell me which company I should break down next.',
+    reply='Sources (full list with links):\n' + '\n'.join(pl_src),
+    voice_names='Palantir (spoken pal-an-TEER), Thiel (Teel), In-Q-Tel, Lonsdale, Gettings, Goethe, HBGary, Berico, Greenwald, Raytheon, Zelensky, Fedorov, Garciga, Mabrey, Zapata, Burry, Scion',
+)
+FILMS['palantir']['photos'] = (
+    'IMAGES\nWikimedia Commons (licence after each name): ' + pl_photo_list + '.\n'
+    'Palantir logo: the official vector (Simple Icons). Interface elements drawn in the style of Blueprint, Palantir\'s open-source UI toolkit (Apache-2.0), with its icon set.\n'
+    'Pages shown: army.mil (U.S. Army), Penguin Random House, and headlines from Defense News, Quartz, InfoWorld, NPR, The Register, TechCrunch, Meduza, Business Insider (via Yahoo), '
+    'Investing.com (via Yahoo Finance) and Business Wire (via Finviz).')
+FILMS['palantir']['sources'] = (
+    'SOURCES\nPalantir\'s filings with the SEC (the 2020 S-1 and its quarterly results), its documentation; the U.S. Court of Federal Claims (Palantir USG, Inc. v. United States, No. 16-784C); '
+    'the U.S. Army; the NATO Communications and Information Agency; S&P Dow Jones Indices; reporting by Defense News, Reuters, Fortune, BuzzFeed News, Quartz, InfoWorld, NPR, Techdirt, '
+    'The Register, TechCrunch, Israel Hayom, Business Insider, Axios, Meduza, Investing.com and 24/7 Wall St., credited on screen where used. '
+    'Full source list with links: in the pinned comment thread.')
+
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
     rows = [('0:00', f['cold']), (mmss(f['ch1_card']), f['chapters'][0])]
@@ -296,6 +356,7 @@ FILMS['nvidia']['cards'] = [(mmss(find_line(FILMS['nvidia'], r'Elon Musk, is the
 FILMS['spacex']['cards'] = [(mmss(find_line(FILMS['spacex'], r'^Musk has another company')), 'Nvidia film', 'xAI enters the story: the race for AI computing'),
                             (mmss(find_line(FILMS['spacex'], r'largest stock-market debut in history')), 'Anthropic film', '"At the time" the largest debut: Anthropic\'s IPO raised more in November')]
 FILMS['rockstar']['cards'] = [(mmss(find_line(FILMS['rockstar'], r'already on bail, over a hack on Nvidia')), 'Nvidia film', 'Nvidia comes up: he was already on bail over a hack on Nvidia (the line says exactly that)')]
+FILMS['palantir']['cards'] = [(mmss(find_line(FILMS['palantir'], r'^Nvidia\. And Palantir')), 'Nvidia film', 'Michael Burry bets against Nvidia and Palantir (the line names both)')]
 
 # ---------------------------------------------------------------- captions (.srt) from the timelines
 RESPELL = {'anthropic': [('Amoday', 'Amodei'), ('Bankman-Freed', 'Bankman-Fried'), ('Yahn', 'Jaan'), ('Co-work', 'Cowork'),
@@ -312,7 +373,7 @@ def display_text(k, ln):
         t = an_k20.get(ln['id']) or an_el.get(ln['id']) or ln['text']
         for a, b in RESPELL['anthropic']: t = t.replace(a, b)
         return t
-    if k == 'rockstar': return ln['text']        # tts/vo.json display text (take edits applied)
+    if k in ('rockstar', 'palantir'): return ln['text']        # tts/vo.json display text (take edits applied)
     return script[k].get(ln['id'], ln['text'])
 
 def srt_time(t):
@@ -371,25 +432,25 @@ for k, f in FILMS.items():
 
 # ---------------------------------------------------------------- thumbnails (every one made so far)
 WORDS = {}
-for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2)):
+for fn, setn in (('make.py', 1), ('make2.py', 2), ('make_rs.py', 2), ('make_pl.py', 2)):
     src = open(f'/home/claude/video-assets/thumbnails/{fn}').read()
-    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSR]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
+    for m in re.finditer(r"^(?:S|N|AN|R)\['([ANSRP]\d\d)'\] = (.*?)(?=^\w+\[|^\w+ = |^def |^for |^if |\Z)", src, re.S | re.M):
         body = m.group(2)
         ws = [re.sub(r'<[^>]+>', '', w).replace('\\n', ' ') for w in re.findall(r"(?:W|lab|txt|T|big|line)\('([^']+)'", body)]
         WORDS[(setn, m.group(1))] = ' / '.join(ws)
 thumbs = []
-for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs')):
-    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSR][0-9][0-9].jpg')):
+for setn, folder in ((1, 'out'), (2, 'out2'), (2, 'out_rs'), (2, 'out_pl')):
+    for p in sorted(glob.glob(f'/home/claude/video-assets/thumbnails/{folder}/[ANSRP][0-9][0-9].jpg')):
         tid = os.path.basename(p)[:-4]
-        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar'}[tid[0]]
+        film = {'A': 'anthropic', 'N': 'nvidia', 'S': 'spacex', 'R': 'rockstar', 'P': 'palantir'}[tid[0]]
         thumbs.append(dict(id=f'{tid}-{setn}', code=tid, set=setn, film=film, src=f'thumbs/set{setn}/{tid}.jpg', path=p,
                            words=WORDS.get((setn, tid), '')))
-assert len(thumbs) == 70, len(thumbs)
+assert len(thumbs) == 76, len(thumbs)
 
 # ---------------------------------------------------------------- write
-kit = dict(channel='Tycoon Media', built='22 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
+kit = dict(channel='Tycoon Media', built='25 Nov 2026', films={}, thumbs=[{k: v for k, v in t.items() if k != 'path'} for t in thumbs],
            settings=SETTINGS)
-for k in ('nvidia', 'anthropic', 'spacex', 'rockstar'):
+for k in ('nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir'):
     f = FILMS[k]
     kit['films'][k] = dict(name=f['name'], file=f['file'], url=RAW + f['file'], bytes=f['bytes'], length=mmss(f['length']),
                            titles=f['titles'], spares=f['spares'], description=f['description'], tags=', '.join(f['tags']),

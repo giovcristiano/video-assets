@@ -184,14 +184,15 @@ ul.plain li { margin: 3px 0; }
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
 <script>
 const KIT = /*KIT_JSON*/null;
-const ORDER = ['nvidia', 'anthropic', 'spacex', 'rockstar'];
+const ORDER = ['nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir'];
 const SCHED = {
   nvidia: { no: 1, ny: 'Sun 22 Nov, 10:00 New York', mel: 'Mon 23 Nov, 2:00 am Melbourne', why: 'Huang resigned on 12 Nov and people are still searching it. The film ends on that week, and its dated lines (as of 17 Nov) are freshest now.' },
   anthropic: { no: 2, ny: 'Wed 25 Nov, 10:00 New York', mel: 'Thu 26 Nov, 2:00 am Melbourne', why: 'The IPO priced on 18 Nov and listed on 19 Nov. Still news, and the film is the approved reference.' },
   spacex: { no: 3, ny: 'Sat 28 Nov, 10:00 New York', mel: 'Sun 29 Nov, 2:00 am Melbourne', why: 'The least time-sensitive of the three. By then it can link to both other films with cards.' },
-  rockstar: { no: 4, ny: 'Tue 24 Nov, 10:00 New York', mel: 'Wed 25 Nov, 2:00 am Melbourne', why: 'GTA VI came out on 19 Nov and people are searching for it this week, so this one loses the most by waiting. My pick: slot it in here, between Nvidia and Anthropic, or even first.' }
+  rockstar: { no: 4, ny: 'Tue 24 Nov, 10:00 New York', mel: 'Wed 25 Nov, 2:00 am Melbourne', why: 'GTA VI came out on 19 Nov and people are searching for it this week, so this one loses the most by waiting. My pick: slot it in here, between Nvidia and Anthropic, or even first.' },
+  palantir: { no: 5, ny: 'Tue 1 Dec, 10:00 New York', mel: 'Wed 2 Dec, 2:00 am Melbourne', why: 'Not tied to one news week, so it can wait its turn. Its dated lines (the share price and valuation of 20 Nov) get re-checked on the day.' }
 };
-const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
+const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
 
 /* ---------- small helpers ---------- */
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
@@ -319,10 +320,10 @@ function filmView(k) {
 function thumbsView() {
   const st = window.__th || (window.__th = { film: 'all', set: 'all', sel: new Set() });
   const list = KIT.thumbs.filter(t => (st.film === 'all' || t.film === st.film) && (st.set === 'all' || String(t.set) === st.set));
-  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
+  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
   const segS = [['all', 'Both sets'], ['1', 'Set 1 · dark'], ['2', 'Set 2 · bright']].map(([v, l]) => `<button data-set="${v}" aria-pressed="${st.set === v}">${l}</button>`).join('');
-  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 each for Nvidia, Anthropic and SpaceX and 10 for Rockstar. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs (Rockstar's are all in that style). Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
-  <div class="note warn"><p>Before any of these goes live, I re-check the numbers printed on it against the film's sources (for example $1.75T, 530 landings, 12×, $965B) and fix any that drifted. Rockstar's are already checked: £1 (1999, plus the debt Take-Two took on), $3.79B (Take-Two's day-one estimate), $1B in 3 days (GTA V), 90M views in 24 hours (Guinness), room M15 (from the trial). These are 1280×720. YouTube now recommends 3840×2160, so I'll export the final picks at that size.</p></div>
+  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 each for Nvidia, Anthropic and SpaceX, 10 for Rockstar and 6 for Palantir. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs (Rockstar's and Palantir's are all in that style). Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
+  <div class="note warn"><p>Before any of these goes live, I re-check the numbers printed on it against the film's sources (for example $1.75T, 530 landings, 12×, $965B) and fix any that drifted. Rockstar's are already checked: £1 (1999, plus the debt Take-Two took on), $3.79B (Take-Two's day-one estimate), $1B in 3 days (GTA V), 90M views in 24 hours (Guinness), room M15 (from the trial). Palantir's are checked too: up to $10B (the Army's ceiling, army.mil), $2M (In-Q-Tel, BuzzFeed News), +340% (2024, Axios), "We have chosen sides" (Karp, S-1, 2020). These are 1280×720. YouTube now recommends 3840×2160, so I'll export the final picks at that size.</p></div>
   <div class="toolbar"><div class="seg" role="group" aria-label="Film">${segF}</div><div class="seg" role="group" aria-label="Set">${segS}</div>
   <span class="count" id="selcount">${st.sel.size} selected</span>
   <button class="btn" id="selall">Select shown</button><button class="btn" id="selnone">Clear</button>
@@ -363,16 +364,16 @@ function planView() {
     ['bad', 'music', 'Clear the music claims on the drafts', 'The drafts went up with no description, so Scott Buckley\'s system claimed every track. Paste each film\'s description, then send his release form. Each film tab has the steps under "Checks".'],
     ['bad', 'bell', 'Anthropic, chapter 9: the Nasdaq opening-bell photo', 'You supplied it. It looks like an Associated Press photo (Seth Wenig). Without a licence, it is the likeliest thing in all three films to get a copyright claim. Options: keep it and accept the risk, or I swap it for the CC BY Nasdaq MarketSite photo and re-render only the chunks of chapter 9 it sits in (about 30 to 40 minutes), before Anthropic goes up on the 25th.'],
     ['warn', 'faces', 'Photos you supplied: add their real credits if you know them', 'Nvidia: Lori Huang (2), Curtis Priem, Chris Malachowsky, Shoichiro Irimajiri, Lisa Su, Morris Chang. SpaceX: Elon Musk 2014 (2 crops), Gwynne Shotwell (2; one file name looks like a stock-agency file), Hans Koenigsmann. Anthropic: Daniela Amodei. The descriptions say "supplied by the channel". Swap in the photographer or agency if you know it. Agency and stock photos can be claimed.'],
-    ['warn', 'facts', 'Re-check the dated lines on each upload day', 'Nvidia, chapter 11, as of 17 Nov: the board won\'t reinstate Huang, a search firm is retained, the SEC is looking. Anthropic, chapter 9: the IPO numbers before the underwriters\' option. SpaceX, chapter 10: the SpaceX-Tesla talks line (Oct 2026), and the cold open (the 14 Nov catch). Rockstar, chapter 11: the launch numbers are Take-Two\'s of 20 Nov. Tell me what changed and I\'ll check it and fix only that line.'],
-    ['warn', 'ears', 'Listen for names', 'I can\'t hear, and nobody has listened through all three for pronunciation yet. The names to listen for are listed in each film\'s last step. Send timestamps and I\'ll re-voice only those lines (Vincent, one take each).'],
+    ['warn', 'facts', 'Re-check the dated lines on each upload day', 'Nvidia, chapter 11, as of 17 Nov: the board won\'t reinstate Huang, a search firm is retained, the SEC is looking. Anthropic, chapter 9: the IPO numbers before the underwriters\' option. SpaceX, chapter 10: the SpaceX-Tesla talks line (Oct 2026), and the cold open (the 14 Nov catch). Rockstar, chapter 11: the launch numbers are Take-Two\'s of 20 Nov. Palantir, chapter 9: the share price, its fall from the record and the earnings multiple are as of 20 Nov. Tell me what changed and I\'ll check it and fix only that line.'],
+    ['warn', 'ears', 'Listen for names', 'I can\'t hear, and nobody has listened through the films for pronunciation yet. The names to listen for are listed in each film\'s last step. Send timestamps and I\'ll re-voice only those lines (Vincent, one take each).'],
     ['warn', 'rs-cut', 'Rockstar, chapter 2: listen at 2:57', 'Re-checking every quote against the sources showed two narration lines were wrong as recorded: the "designed all the outcry" quote is Mike Dailly\'s, not Keith Hamilton\'s, and Lord Avebury\'s line had his joke backwards. Fixed in the edit: the wrong name is cut out of the take (the card names Dailly) and the Avebury line is dropped (his real words are on screen). Listen at 2:57 that the cut sounds natural.'],
     ['warn', 'rs-ap', 'Rockstar, chapter 5 (12:07): the Jack Thompson photo', 'You supplied it and it carries an Associated Press credit (Jason Getz). Content ID does not match still photos, but AP can file a manual claim. Keep it, or I swap in his name alone and re-render that one chunk.'],
-    ['ok', 'voice', 'One narrator on all four films', 'Michael C. Vincent (ElevenLabs, eleven_v4) on every line of every film, Rockstar included. The old placeholder-voice Anthropic file (Anthropic_full_1080p.mp4) must never be uploaded. The kit links only the Vincent master.'],
+    ['ok', 'voice', 'One narrator on every film', 'Michael C. Vincent (ElevenLabs, eleven_v4) on every line of every film, Rockstar and Palantir included. The old placeholder-voice Anthropic file (Anthropic_full_1080p.mp4) must never be uploaded. The kit links only the Vincent master.'],
     ['ok', 'verify', 'Account verification', 'Already done: YouTube only lets verified accounts upload videos over 15 minutes, and your drafts went up. Verified accounts can also upload custom thumbnails.']
   ];
   const cards = ORDER.map(k => { const s = SCHED[k], f = KIT.films[k]; return `<div class="card"><div class="no">UPLOAD ${s.no}</div><div class="film">${f.name}</div><div class="when">${esc(s.ny)}<span>${esc(s.mel)}</span></div><p class="where" style="margin-top:8px">${esc(s.why)}</p><p style="margin:8px 0 0"><a href="#${k}">Open the ${f.name} steps →</a></p></div>`; }).join('');
-  return `<h1>Launch plan</h1><p class="lede">Four films, one narrator, one look. Everything below is ready apart from the thumbnails, which we pick together. Schedule them in Studio so they go out at the same hour for the US audience.</p>
-  <div class="chips"><span class="chip ok"><b>4</b> films finished</span><span class="chip ok">Vincent on all 4</span><span class="chip ok">Titles, descriptions, tags, captions ready</span><span class="chip warn">Music claims on the drafts: fixable</span><span class="chip warn"><b>60</b> thumbnails, none picked</span></div>
+  return `<h1>Launch plan</h1><p class="lede">${ORDER.length} films, one narrator, one look per company. Everything below is ready apart from the thumbnails, which we pick together. Schedule them in Studio so they go out at the same hour for the US audience.</p>
+  <div class="chips"><span class="chip ok"><b>${ORDER.length}</b> films finished</span><span class="chip ok">Vincent on all ${ORDER.length}</span><span class="chip ok">Titles, descriptions, tags, captions ready</span><span class="chip warn">Music claims on the drafts: fixable</span><span class="chip warn"><b>${KIT.thumbs.length}</b> thumbnails, none picked</span></div>
   <h2>Order and schedule</h2><div class="order">${cards}</div>
   <p class="where" style="margin-top:10px">One every three days gives each film its own first 48 hours, and new visitors find a backlog to binge by the end of the week. My recommendation; change the dates if you like. 10:00 New York is 2:00 am Melbourne, so use Schedule.</p>
   <h2>Before the first one goes out</h2>
@@ -393,7 +394,7 @@ function render() {
   v.innerHTML = key === 'plan' ? planView() : key === 'thumbnails' ? thumbsView() : key === 'channel' ? channelView() : filmView(key);
   document.title = 'Tycoon Media Upload Kit';
 }
-document.getElementById('meta').textContent = '3 films · 60 thumbnails · built ' + KIT.built;
+document.getElementById('meta').textContent = ORDER.length + ' films · ' + KIT.thumbs.length + ' thumbnails · built ' + KIT.built;
 window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
 document.addEventListener('click', async e => {
   const c = e.target.closest('[data-copy]');

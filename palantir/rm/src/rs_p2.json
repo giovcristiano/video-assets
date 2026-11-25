@@ -1,0 +1,697 @@
+{
+ "total": 85.842,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Leak",
+    "q": "What was in the [[stolen emails]]?",
+    "photo": "nyt",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Michal Osmenda from Brussels, Belgium \u00b7 CC BY-SA 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "February 2011",
+      "at": 0.0,
+      "s": 130,
+      "out": 3.11
+     },
+     {
+      "k": "obj",
+      "type": "Company",
+      "title": "HBGary Federal",
+      "icon": "office",
+      "at": 3.56,
+      "rows": [
+       {
+        "k": "Business",
+        "v": "security firm",
+        "at": [
+         "hb",
+         0.8
+        ]
+       },
+       {
+        "k": "Its claim",
+        "v": "it had penetrated Anonymous",
+        "at": [
+         "an",
+         -0.2
+        ],
+        "tone": "red"
+       }
+      ]
+     }
+    ],
+    "seed": 22
+   },
+   "start": 9.0,
+   "dur": 9.19,
+   "cues": {
+    "f": 0.03,
+    "hb": 3.86,
+    "an": 7.86,
+    "L_p2_01": 0.0,
+    "E_p2_01": 1.59,
+    "L_p2_02": 1.99,
+    "E_p2_02": 8.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "ui",
+     12.56
+    ],
+    [
+     "tick",
+     13.66
+    ],
+    [
+     "tick",
+     16.66
+    ]
+   ]
+  },
+  {
+   "name": "p2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...including many of their real names\"",
+      "by": "HBGary Federal's chief executive, to the Financial Times, on Anonymous's leaders",
+      "at": 0.25,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 23
+   },
+   "start": 18.19,
+   "dur": 6.97,
+   "cues": {
+    "ft": 0.45,
+    "n": 5.43,
+    "L_p2_03": 0.0,
+    "E_p2_03": 6.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "iw_hbgary",
+      "at": 0.35,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         818,
+         216,
+         734,
+         120
+        ],
+        "at": [
+         "em",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "InfoWorld, 15 February 2011",
+      "out": 8.62
+     },
+     {
+      "k": "zshot",
+      "src": "npr_hbgary",
+      "at": 9.07,
+      "w": 1400,
+      "hl": [],
+      "cap": "NPR, 16 February 2011"
+     }
+    ],
+    "seed": 24
+   },
+   "start": 25.16,
+   "dur": 10.765,
+   "cues": {
+    "sb": 0.65,
+    "em": 6.78,
+    "pub": 9.37,
+    "L_p2_04": 0.0,
+    "E_p2_04": 1.73,
+    "L_p2_05": 2.13,
+    "E_p2_05": 8.26,
+    "L_p2_06": 8.66,
+    "E_p2_06": 10.315
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04",
+    "p2_05",
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     25.21
+    ],
+    [
+     "mark",
+     31.74
+    ],
+    [
+     "paper",
+     33.93
+    ]
+   ]
+  },
+  {
+   "name": "p2d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"The WikiLeaks Threat\"",
+      "at": 0.25,
+      "s": 96,
+      "top": "a presentation among the leaked files"
+     }
+    ],
+    "seed": 25
+   },
+   "start": 35.925,
+   "dur": 4.03,
+   "cues": {
+    "t": 2.46,
+    "L_p2_07": -0.0,
+    "E_p2_07": 3.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.83,
+      "nodes": [
+       {
+        "id": "b",
+        "label": "Bank of America",
+        "sub": "the presentation was for",
+        "icon": "bank-account",
+        "x": 960,
+        "y": 330,
+        "at": [
+         "boa",
+         -0.3
+        ],
+        "big": true
+       },
+       {
+        "id": "h",
+        "label": "HBGary Federal",
+        "icon": "office",
+        "x": 500,
+        "y": 720,
+        "at": [
+         "hb",
+         -0.2
+        ]
+       },
+       {
+        "id": "r",
+        "label": "Berico Technologies",
+        "icon": "office",
+        "x": 960,
+        "y": 760,
+        "at": [
+         "be",
+         -0.2
+        ]
+       },
+       {
+        "id": "p",
+        "label": "Palantir",
+        "icon": "eye-open",
+        "x": 1420,
+        "y": 720,
+        "at": [
+         "pl",
+         -0.2
+        ],
+        "tone": "blue"
+       }
+      ],
+      "edges": [
+       {
+        "a": "h",
+        "b": "b",
+        "at": [
+         "hb",
+         0.2
+        ]
+       },
+       {
+        "a": "r",
+        "b": "b",
+        "at": [
+         "be",
+         0.2
+        ]
+       },
+       {
+        "a": "p",
+        "b": "b",
+        "at": [
+         "pl",
+         0.2
+        ],
+        "tone": "blue"
+       }
+      ]
+     }
+    ],
+    "seed": 26
+   },
+   "start": 39.955,
+   "dur": 8.795,
+   "cues": {
+    "boa": 1.13,
+    "three": 2.35,
+    "hb": 4.015,
+    "be": 5.475,
+    "pl": 7.245,
+    "L_p2_08": -0.0,
+    "E_p2_08": 3.515,
+    "L_p2_09": 3.815,
+    "E_p2_09": 8.345
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08",
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.785
+    ],
+    [
+     "ui",
+     43.77
+    ],
+    [
+     "ui",
+     45.23
+    ],
+    [
+     "ui",
+     47.0
+    ],
+    [
+     "tick",
+     44.17
+    ],
+    [
+     "tick",
+     45.63
+    ],
+    [
+     "tick",
+     47.4
+    ]
+   ]
+  },
+  {
+   "name": "p2f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "what the plan described",
+      "at": 0.78,
+      "w": 1000,
+      "items": [
+       {
+        "text": "ways to undermine WikiLeaks",
+        "at": [
+         "u",
+         -0.2
+        ]
+       },
+       {
+        "text": "pressuring the journalist Glenn Greenwald to stop supporting it",
+        "at": [
+         "gg",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 27
+   },
+   "start": 48.75,
+   "dur": 8.23,
+   "cues": {
+    "u": 1.18,
+    "gg": 5.34,
+    "L_p2_10": -0.0,
+    "E_p2_10": 2.55,
+    "L_p2_11": 2.9,
+    "E_p2_11": 7.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10",
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     49.73
+    ],
+    [
+     "tick",
+     53.79
+    ]
+   ]
+  },
+  {
+   "name": "p2g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Company",
+      "title": "HBGary Federal",
+      "icon": "office",
+      "at": 0.35,
+      "rows": [
+       {
+        "k": "Relationship",
+        "v": "Palantir",
+        "at": [
+         "cut",
+         -0.2
+        ]
+       }
+      ],
+      "chip": {
+       "text": "Ties cut",
+       "tone": "red",
+       "at": [
+        "cut",
+        0.4
+       ]
+      }
+     }
+    ],
+    "seed": 28
+   },
+   "start": 56.98,
+   "dur": 6.02,
+   "cues": {
+    "cut": 0.85,
+    "st": 4.85,
+    "L_p2_12": -0.0,
+    "E_p2_12": 3.13,
+    "L_p2_13": 3.53,
+    "E_p2_13": 5.57
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12",
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.33
+    ],
+    [
+     "tick",
+     57.63
+    ],
+    [
+     "pop",
+     58.23
+    ]
+   ]
+  },
+  {
+   "name": "p2h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"The right to free speech and the right to privacy are critical to a flourishing democracy.\"",
+      "by": "Alex Karp, February 2011",
+      "at": 0.0,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 29
+   },
+   "start": 63.0,
+   "dur": 5.63,
+   "cues": {
+    "q": 0.54,
+    "L_p2_14": -0.0,
+    "E_p2_14": 5.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"I want to publicly apologize to progressive organizations in general, and Mr. Greenwald in particular, for any involvement that we may have had in these matters.\"",
+      "by": "Alex Karp, February 2011",
+      "at": 0.04,
+      "s": 54,
+      "wt": 400
+     }
+    ],
+    "seed": 30
+   },
+   "start": 68.63,
+   "dur": 9.535,
+   "cues": {
+    "q": 1.04,
+    "L_p2_15": -0.0,
+    "E_p2_15": 9.085
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_15"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "not the last time\nit would have to [[answer]] for its tools",
+      "at": 0.25,
+      "s": 76
+     }
+    ],
+    "seed": 31
+   },
+   "start": 78.165,
+   "dur": 5.727,
+   "cues": {
+    "a": 2.36,
+    "L_p2_16": 0.0,
+    "E_p2_16": 4.827
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_16"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 83.892,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.0,
+   "dur": 1.59,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_01.wav",
+   "text": "February 2011."
+  },
+  {
+   "id": "p2_02",
+   "start": 10.99,
+   "dur": 6.75,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_02.wav",
+   "text": "The head of a security company called HBGary Federal claimed his firm had penetrated the hacker group Anonymous."
+  },
+  {
+   "id": "p2_03",
+   "start": 18.19,
+   "dur": 6.52,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_03.wav",
+   "text": "He told the Financial Times he had collected information on its core leaders, \"including many of their real names\"."
+  },
+  {
+   "id": "p2_04",
+   "start": 25.16,
+   "dur": 1.73,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_04.wav",
+   "text": "Anonymous struck back."
+  },
+  {
+   "id": "p2_05",
+   "start": 27.29,
+   "dur": 6.13,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_05.wav",
+   "text": "It broke into HBGary Federal's server, and took tens of thousands of internal emails and documents."
+  },
+  {
+   "id": "p2_06",
+   "start": 33.82,
+   "dur": 1.655,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_06.wav",
+   "text": "Then it published them."
+  },
+  {
+   "id": "p2_07",
+   "start": 35.925,
+   "dur": 3.58,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Among the files was a presentation called \"The WikiLeaks Threat\"."
+  },
+  {
+   "id": "p2_08",
+   "start": 39.955,
+   "dur": 3.515,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_08.wav",
+   "text": "It had been prepared for Bank of America, by three companies."
+  },
+  {
+   "id": "p2_09",
+   "start": 43.77,
+   "dur": 4.53,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_09.wav",
+   "text": "HBGary Federal. Berico Technologies. And Palantir."
+  },
+  {
+   "id": "p2_10",
+   "start": 48.75,
+   "dur": 2.55,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_10.wav",
+   "text": "It described ways to undermine WikiLeaks."
+  },
+  {
+   "id": "p2_11",
+   "start": 51.65,
+   "dur": 4.88,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_11.wav",
+   "text": "And part of the plan was to pressure a journalist, Glenn Greenwald, to stop supporting it."
+  },
+  {
+   "id": "p2_12",
+   "start": 56.98,
+   "dur": 3.13,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_12.wav",
+   "text": "Palantir cut its ties with HBGary Federal."
+  },
+  {
+   "id": "p2_13",
+   "start": 60.51,
+   "dur": 2.04,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_13.wav",
+   "text": "And Alex Karp put out a statement."
+  },
+  {
+   "id": "p2_14",
+   "start": 63.0,
+   "dur": 5.18,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_14.wav",
+   "text": "\"The right to free speech and the right to privacy are critical to a flourishing democracy.\""
+  },
+  {
+   "id": "p2_15",
+   "start": 68.63,
+   "dur": 9.085,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_15.wav",
+   "text": "\"I want to publicly apologize to progressive organizations in general, and Mr. Greenwald in particular, for any involvement that we may have had in these matters.\""
+  },
+  {
+   "id": "p2_16",
+   "start": 78.165,
+   "dur": 4.827,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p2_16.wav",
+   "text": "It was not the last time Palantir would have to answer for how its tools might be used."
+  }
+ ],
+ "t0": 179.116
+}

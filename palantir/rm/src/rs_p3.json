@@ -1,0 +1,991 @@
+{
+ "total": 119.31,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 3,
+    "title": "Palantir v. United States",
+    "q": "Can a [[software company]] sue the [[US Army]] and win?",
+    "photo": "court",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "U.S. Court of Federal Claims, Washington \u00b7 G. Edward Johnson \u00b7 CC BY 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p3a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Program",
+      "title": "Distributed Common Ground System\u2013Army",
+      "icon": "satellite",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Built by",
+        "v": "the US Army",
+        "at": [
+         "dc",
+         1.2
+        ]
+       },
+       {
+        "k": "Time",
+        "v": "more than a decade",
+        "at": [
+         "dec",
+         -0.1
+        ]
+       },
+       {
+        "k": "Cost",
+        "v": "$3 billion",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "tone": "gold"
+       }
+      ],
+      "out": 13.81
+     },
+     {
+      "k": "zwords",
+      "text": "\"marred by controversy\"",
+      "by": "Defense News, 2016",
+      "at": 14.26,
+      "s": 92,
+      "wt": 400
+     }
+    ],
+    "seed": 32
+   },
+   "start": 9.0,
+   "dur": 16.67,
+   "cues": {
+    "sw": 1.56,
+    "dc": 4.13,
+    "dec": 7.68,
+    "b": 8.51,
+    "mc": 14.56,
+    "L_p3_01": 0.0,
+    "E_p3_01": 3.08,
+    "L_p3_02": 3.38,
+    "E_p3_02": 6.34,
+    "L_p3_03": 6.69,
+    "E_p3_03": 10.71,
+    "L_p3_04": 11.06,
+    "E_p3_04": 16.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02",
+    "p3_03",
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ],
+    [
+     "tick",
+     14.33
+    ],
+    [
+     "tick",
+     16.58
+    ],
+    [
+     "tick",
+     17.41
+    ]
+   ]
+  },
+  {
+   "name": "p3b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.25,
+      "nodes": [
+       {
+        "id": "g",
+        "label": "Gotham",
+        "sub": "Palantir's platform",
+        "icon": "layers",
+        "x": 620,
+        "y": 500,
+        "at": [
+         "g",
+         -0.3
+        ],
+        "tone": "blue",
+        "big": true
+       },
+       {
+        "id": "d",
+        "label": "The Army's own system",
+        "sub": "$3 billion so far",
+        "icon": "satellite",
+        "x": 1300,
+        "y": 500,
+        "at": [
+         "g",
+         0.6
+        ],
+        "big": true
+       }
+      ],
+      "edges": [
+       {
+        "a": "g",
+        "b": "d",
+        "at": [
+         "c",
+         -0.6
+        ],
+        "label": "same job, much lower cost (Palantir)",
+        "tone": "blue"
+       }
+      ]
+     }
+    ],
+    "seed": 33
+   },
+   "start": 25.67,
+   "dur": 6.97,
+   "cues": {
+    "g": 2.08,
+    "c": 5.56,
+    "L_p3_05": 0.0,
+    "E_p3_05": 6.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.45
+    ],
+    [
+     "ui",
+     28.35
+    ],
+    [
+     "tick",
+     30.63
+    ]
+   ]
+  },
+  {
+   "name": "p3c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Solicitation",
+      "title": "W56KGY-16-R-0001",
+      "icon": "clipboard",
+      "at": 0.19,
+      "rows": [
+       {
+        "k": "For",
+        "v": "the next version of the system",
+        "at": [
+         "bids",
+         0.2
+        ]
+       },
+       {
+        "k": "Issued",
+        "v": "23 December 2015",
+        "at": [
+         "y",
+         0.3
+        ]
+       }
+      ],
+      "chip": {
+       "text": "shut products like Palantir's out (Palantir)",
+       "tone": "red",
+       "at": [
+        "out",
+        -0.2
+       ]
+      }
+     }
+    ],
+    "seed": 34
+   },
+   "start": 32.64,
+   "dur": 9.395,
+   "cues": {
+    "y": 0.59,
+    "bids": 2.52,
+    "out": 8.155,
+    "L_p3_06": 0.0,
+    "E_p3_06": 4.235,
+    "L_p3_07": 4.585,
+    "E_p3_07": 8.945
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06",
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.83
+    ],
+    [
+     "tick",
+     35.36
+    ],
+    [
+     "tick",
+     33.53
+    ],
+    [
+     "pop",
+     40.595
+    ]
+   ]
+  },
+  {
+   "name": "p3d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Case",
+      "title": "Palantir USG, Inc. v. United States",
+      "icon": "manual",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Court",
+        "v": "U.S. Court of Federal Claims",
+        "at": [
+         "s",
+         0.3
+        ]
+       },
+       {
+        "k": "Case number",
+        "v": "16-784C",
+        "at": [
+         "s",
+         0.7
+        ],
+        "mono": true
+       },
+       {
+        "k": "Filed",
+        "v": "2016",
+        "at": [
+         "s",
+         1.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 35
+   },
+   "start": 42.035,
+   "dur": 4.7,
+   "cues": {
+    "s": 2.46,
+    "L_p3_08": -0.0,
+    "E_p3_08": 4.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.285
+    ],
+    [
+     "tick",
+     44.795
+    ],
+    [
+     "tick",
+     45.195
+    ],
+    [
+     "tick",
+     45.595
+    ]
+   ]
+  },
+  {
+   "name": "p3e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "a law from",
+      "text": "1994",
+      "at": 0.25,
+      "s": 160,
+      "out": 4.75
+     },
+     {
+      "k": "zwords",
+      "text": "Did the Army check what was\n[[already on the market]]?",
+      "at": 5.2,
+      "s": 72,
+      "by": "Palantir's argument",
+      "out": 11.48
+     },
+     {
+      "k": "zwords",
+      "text": "\"illegal and irrational\"",
+      "by": "Palantir's lawyers, on the Army's plans (Defense News)",
+      "at": 11.93,
+      "s": 100,
+      "wt": 400
+     }
+    ],
+    "seed": 36
+   },
+   "start": 46.735,
+   "dur": 14.4,
+   "cues": {
+    "y": 1.67,
+    "nc": 5.5,
+    "ii": 12.33,
+    "L_p3_09": -0.0,
+    "E_p3_09": 3.07,
+    "L_p3_10": 3.42,
+    "E_p3_10": 9.91,
+    "L_p3_11": 10.31,
+    "E_p3_11": 13.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09",
+    "p3_10",
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     46.985
+    ]
+   ]
+  },
+  {
+   "name": "p3f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "dn_2016",
+      "at": 0.0,
+      "w": 1400,
+      "hl": [],
+      "cap": "Defense News, 31 October 2016",
+      "out": 5.05
+     },
+     {
+      "k": "zdate",
+      "top": "the written opinion",
+      "text": "3 November 2016",
+      "at": 5.5,
+      "s": 120
+     }
+    ],
+    "seed": 37
+   },
+   "start": 61.135,
+   "dur": 7.93,
+   "cues": {
+    "d": 0.25,
+    "r": 3.14,
+    "op": 5.7,
+    "L_p3_12": -0.0,
+    "E_p3_12": 4.57,
+    "L_p3_13": 4.97,
+    "E_p3_13": 7.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12",
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.135
+    ],
+    [
+     "ui",
+     66.635
+    ]
+   ]
+  },
+  {
+   "name": "p3g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...the Army acted in an arbitrary and capricious manner\"",
+      "by": "Judge Marian Blank Horn, U.S. Court of Federal Claims, 3 November 2016",
+      "at": 2.74,
+      "s": 62,
+      "wt": 400,
+      "out": 6.995
+     },
+     {
+      "k": "zwords",
+      "text": "\"The Army must satisfy the requirements of 10 U.S.C. \u00a7 2377, which, thus far, the Army has failed to do.\"",
+      "by": "the same opinion",
+      "at": 7.445,
+      "s": 54,
+      "wt": 400,
+      "out": 11.055
+     },
+     {
+      "k": "obj",
+      "type": "Solicitation",
+      "title": "W56KGY-16-R-0001",
+      "icon": "clipboard",
+      "at": 11.505,
+      "rows": [
+       {
+        "k": "Court order",
+        "v": "no contract award",
+        "at": [
+         "bar",
+         0.3
+        ],
+        "tone": "red"
+       }
+      ],
+      "chip": {
+       "text": "Enjoined",
+       "tone": "red",
+       "at": [
+        "bar",
+        0.6
+       ]
+      }
+     }
+    ],
+    "seed": 38,
+    "bg": {
+     "src": "court",
+     "cap": "G. Edward Johnson \u00b7 CC BY 4.0",
+     "b": 0.3
+    }
+   },
+   "start": 69.065,
+   "dur": 14.215,
+   "cues": {
+    "q": 3.64,
+    "f": 8.345,
+    "bar": 11.805,
+    "L_p3_14": -0.0,
+    "E_p3_14": 5.735,
+    "L_p3_15": 6.185,
+    "E_p3_15": 10.395,
+    "L_p3_16": 10.795,
+    "E_p3_16": 13.765
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14",
+    "p3_15",
+    "p3_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     80.57
+    ],
+    [
+     "tick",
+     81.17
+    ],
+    [
+     "pop",
+     81.47
+    ]
+   ]
+  },
+  {
+   "name": "p3h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"They didn't listen when Palantir repeatedly told them that they could do this on a fixed-price, commercial-item basis.\"",
+      "by": "Hamish Hume, Palantir's lead lawyer (Defense News)",
+      "at": 0.25,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 39
+   },
+   "start": 83.28,
+   "dur": 8.74,
+   "cues": {
+    "q": 3.5,
+    "L_p3_17": -0.0,
+    "E_p3_17": 8.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p3i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.25,
+      "nodes": [
+       {
+        "id": "a",
+        "label": "US Army",
+        "sub": "March 2018: two companies picked",
+        "icon": "shield",
+        "x": 960,
+        "y": 230,
+        "at": [
+         "m18",
+         -0.4
+        ],
+        "big": true
+       },
+       {
+        "id": "r",
+        "label": "Raytheon",
+        "icon": "office",
+        "x": 420,
+        "y": 800,
+        "at": [
+         "r",
+         -0.2
+        ]
+       },
+       {
+        "id": "p",
+        "label": "Palantir",
+        "icon": "eye-open",
+        "x": 1500,
+        "y": 800,
+        "at": [
+         "p",
+         -0.2
+        ],
+        "tone": "blue"
+       }
+      ],
+      "edges": [
+       {
+        "a": "a",
+        "b": "r",
+        "at": [
+         "r",
+         0.2
+        ]
+       },
+       {
+        "a": "a",
+        "b": "p",
+        "at": [
+         "p",
+         0.2
+        ]
+       },
+       {
+        "a": "r",
+        "b": "p",
+        "at": [
+         "hh",
+         -0.2
+        ],
+        "dash": true,
+        "label": "head to head"
+       }
+      ],
+      "focus": {
+       "at": [
+        "won",
+        -0.1
+       ],
+       "ids": [
+        "a",
+        "p"
+       ]
+      }
+     }
+    ],
+    "seed": 40
+   },
+   "start": 92.02,
+   "dur": 14.25,
+   "cues": {
+    "r": 5.62,
+    "p": 6.59,
+    "m18": 2.53,
+    "hh": 9.46,
+    "won": 13.23,
+    "L_p3_18": -0.0,
+    "E_p3_18": 1.68,
+    "L_p3_19": 2.03,
+    "E_p3_19": 7.33,
+    "L_p3_20": 7.68,
+    "E_p3_20": 10.5,
+    "L_p3_21": 10.9,
+    "E_p3_21": 13.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_18",
+    "p3_19",
+    "p3_20",
+    "p3_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     94.15
+    ],
+    [
+     "ui",
+     97.44
+    ],
+    [
+     "ui",
+     98.41
+    ],
+    [
+     "tick",
+     97.84
+    ],
+    [
+     "tick",
+     98.81
+    ],
+    [
+     "tick",
+     101.28
+    ]
+   ]
+  },
+  {
+   "name": "p3j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "dn_2019",
+      "at": 0.0,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         564,
+         170,
+         1017,
+         90
+        ],
+        "at": [
+         "d",
+         -0.9
+        ]
+       }
+      ],
+      "cap": "Defense News, 29 March 2019",
+      "out": 1.68
+     },
+     {
+      "k": "znum",
+      "to": 876,
+      "pre": "$",
+      "unit": "M",
+      "at": 2.13,
+      "dur": 1.0,
+      "s": 280,
+      "sub": "over ten years",
+      "subAt": [
+       "d",
+       1.6
+      ]
+     }
+    ],
+    "seed": 41
+   },
+   "start": 106.27,
+   "dur": 5.53,
+   "cues": {
+    "d": 1.13,
+    "L_p3_22": -0.0,
+    "E_p3_22": 5.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_22"
+   ],
+   "snd": [
+    [
+     "paper",
+     106.27
+    ],
+    [
+     "mark",
+     106.5
+    ],
+    [
+     "roll",
+     108.4,
+     109.4
+    ],
+    [
+     "land",
+     109.4
+    ]
+   ]
+  },
+  {
+   "name": "p3k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "from suing the Army\nto [[building the Army's software]]",
+      "at": 0.25,
+      "s": 76
+     }
+    ],
+    "seed": 42
+   },
+   "start": 111.8,
+   "dur": 5.56,
+   "cues": {
+    "b": 2.74,
+    "L_p3_23": -0.0,
+    "E_p3_23": 4.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_23"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 117.36,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 9.0,
+   "dur": 3.08,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_01.wav",
+   "text": "The US Army had its own intelligence software."
+  },
+  {
+   "id": "p3_02",
+   "start": 12.38,
+   "dur": 2.96,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_02.wav",
+   "text": "It was called the Distributed Common Ground System."
+  },
+  {
+   "id": "p3_03",
+   "start": 15.69,
+   "dur": 4.02,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_03.wav",
+   "text": "It had taken more than a decade and $3 billion to develop."
+  },
+  {
+   "id": "p3_04",
+   "start": 20.06,
+   "dur": 5.16,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_04.wav",
+   "text": "And, as the trade paper Defense News put it, it had been \"marred by controversy\"."
+  },
+  {
+   "id": "p3_05",
+   "start": 25.67,
+   "dur": 6.52,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_05.wav",
+   "text": "Palantir said its own platform, Gotham, did what the Army was trying to build, at a much lower cost."
+  },
+  {
+   "id": "p3_06",
+   "start": 32.64,
+   "dur": 4.235,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_06.wav",
+   "text": "At the end of 2015, the Army asked for bids on the next version."
+  },
+  {
+   "id": "p3_07",
+   "start": 37.225,
+   "dur": 4.36,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_07.wav",
+   "text": "The way it was written, Palantir said, a product like its own was shut out."
+  },
+  {
+   "id": "p3_08",
+   "start": 42.035,
+   "dur": 4.25,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_08.wav",
+   "text": "So, in 2016, Palantir sued the United States Army."
+  },
+  {
+   "id": "p3_09",
+   "start": 46.735,
+   "dur": 3.07,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_09.wav",
+   "text": "Its case rested on a law from 1994."
+  },
+  {
+   "id": "p3_10",
+   "start": 50.155,
+   "dur": 6.49,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_10.wav",
+   "text": "The Army, Palantir argued, had never properly checked whether products already on the market could meet its needs."
+  },
+  {
+   "id": "p3_11",
+   "start": 57.045,
+   "dur": 3.64,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_11.wav",
+   "text": "Its lawyers called the Army's plans \"illegal and irrational\"."
+  },
+  {
+   "id": "p3_12",
+   "start": 61.135,
+   "dur": 4.57,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_12.wav",
+   "text": "On the 31st of October 2016, the judge ruled for Palantir."
+  },
+  {
+   "id": "p3_13",
+   "start": 66.105,
+   "dur": 2.51,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_13.wav",
+   "text": "Her written opinion came three days later."
+  },
+  {
+   "id": "p3_14",
+   "start": 69.065,
+   "dur": 5.735,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_14.wav",
+   "text": "Judge Marian Blank Horn found that \"the Army acted in an arbitrary and capricious manner\"."
+  },
+  {
+   "id": "p3_15",
+   "start": 75.25,
+   "dur": 4.21,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_15.wav",
+   "text": "So far, she wrote, the Army had failed to do what the law required."
+  },
+  {
+   "id": "p3_16",
+   "start": 79.86,
+   "dur": 2.97,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_16.wav",
+   "text": "And she barred it from awarding the contract."
+  },
+  {
+   "id": "p3_17",
+   "start": 83.28,
+   "dur": 8.29,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_17.wav",
+   "text": "Palantir's lead lawyer said the Army \"didn't listen when Palantir repeatedly told them that they could do this on a fixed-price, commercial-item basis\"."
+  },
+  {
+   "id": "p3_18",
+   "start": 92.02,
+   "dur": 1.68,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_18.wav",
+   "text": "The Army rethought its plan."
+  },
+  {
+   "id": "p3_19",
+   "start": 94.05,
+   "dur": 5.3,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_19.wav",
+   "text": "In March 2018, it picked two companies for the work: Raytheon, and Palantir."
+  },
+  {
+   "id": "p3_20",
+   "start": 99.7,
+   "dur": 2.82,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_20.wav",
+   "text": "A year later, the two went head to head."
+  },
+  {
+   "id": "p3_21",
+   "start": 102.92,
+   "dur": 2.9,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_21.wav",
+   "text": "And in March 2019, Palantir won."
+  },
+  {
+   "id": "p3_22",
+   "start": 106.27,
+   "dur": 5.08,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_22.wav",
+   "text": "A contract worth $876 million, over ten years."
+  },
+  {
+   "id": "p3_23",
+   "start": 111.8,
+   "dur": 4.66,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p3_23.wav",
+   "text": "The company that had taken the Army to court was now building the Army's software."
+  }
+ ],
+ "t0": 264.958
+}

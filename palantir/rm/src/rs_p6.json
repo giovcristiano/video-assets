@@ -1,0 +1,752 @@
+{
+ "total": 100.729,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "AIP",
+    "q": "What happens when [[spy software]] meets [[AI]]?",
+    "photo": "sv2",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Patrick Nouhailler \u00b7 CC BY-SA 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2023",
+      "at": 0.0,
+      "s": 150,
+      "out": 4.58
+     },
+     {
+      "k": "obj",
+      "type": "Platform",
+      "title": "AIP",
+      "icon": "predictive-analysis",
+      "at": 5.03,
+      "rows": [
+       {
+        "k": "Full name",
+        "v": "Artificial Intelligence Platform",
+        "at": [
+         "aip",
+         0.2
+        ]
+       }
+      ],
+      "out": 10.31
+     },
+     {
+      "k": "zwords",
+      "text": "\"...secure connectivity to large language models\"",
+      "by": "Palantir documentation, on AIP",
+      "at": 10.76,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 58
+   },
+   "start": 9.0,
+   "dur": 13.89,
+   "cues": {
+    "y": 0.15,
+    "aip": 5.53,
+    "llm": 11.76,
+    "L_p6_01": 0.0,
+    "E_p6_01": 3.7,
+    "L_p6_02": 4.0,
+    "E_p6_02": 7.78,
+    "L_p6_03": 8.18,
+    "E_p6_03": 13.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ],
+    [
+     "ui",
+     14.03
+    ],
+    [
+     "tick",
+     14.73
+    ]
+   ]
+  },
+  {
+   "name": "p6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "the first version goes out",
+      "text": "May 2023",
+      "at": 0.25,
+      "s": 130,
+      "out": 4.87
+     },
+     {
+      "k": "zwords",
+      "text": "\"...nothing I've ever seen in 20 years of being involved in Palantir\"",
+      "by": "Alex Karp, on demand for AIP (Fortune, 9 May 2023)",
+      "at": 5.32,
+      "s": 62,
+      "wt": 400,
+      "out": 11.7
+     },
+     {
+      "k": "znum",
+      "to": 21,
+      "pre": "+",
+      "unit": "%",
+      "at": 12.15,
+      "dur": 0.9,
+      "s": 280,
+      "sub": "Palantir shares, at their highest that day",
+      "subAt": [
+       "p",
+       0.3
+      ],
+      "from": 0
+     }
+    ],
+    "seed": 59
+   },
+   "start": 22.89,
+   "dur": 14.57,
+   "cues": {
+    "m": 2.2,
+    "q": 5.72,
+    "p": 12.55,
+    "L_p6_04": 0.0,
+    "E_p6_04": 3.75,
+    "L_p6_05": 4.1,
+    "E_p6_05": 9.99,
+    "L_p6_06": 10.39,
+    "E_p6_06": 14.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04",
+    "p6_05",
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.14
+    ],
+    [
+     "roll",
+     35.04,
+     35.94
+    ],
+    [
+     "land",
+     35.94
+    ]
+   ]
+  },
+  {
+   "name": "p6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "bi_bootcamp",
+      "at": 0.25,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         1704,
+         58,
+         210,
+         122
+        ],
+        "at": [
+         "bc",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         80,
+         154,
+         295,
+         122
+        ],
+        "at": [
+         "bc",
+         0.18
+        ]
+       }
+      ],
+      "cap": "Business Insider, 23 April 2024",
+      "out": 9.24
+     },
+     {
+      "k": "zwords",
+      "text": "Pontiac, Michigan:\nrides around [[a racetrack]]",
+      "at": 9.69,
+      "s": 80
+     }
+    ],
+    "seed": 60
+   },
+   "start": 37.46,
+   "dur": 14.5,
+   "cues": {
+    "bc": 3.4,
+    "tr": 6.35,
+    "pt": 9.99,
+    "L_p6_07": 0.0,
+    "E_p6_07": 4.32,
+    "L_p6_08": 4.67,
+    "E_p6_08": 8.72,
+    "L_p6_09": 9.07,
+    "E_p6_09": 14.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07",
+    "p6_08",
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     37.46
+    ],
+    [
+     "mark",
+     40.76
+    ],
+    [
+     "mark",
+     41.04
+    ]
+   ]
+  },
+  {
+   "name": "p6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "text": "500+",
+      "at": 0.76,
+      "s": 280,
+      "sub": "boot camps in a year",
+      "subAt": [
+       "n",
+       0.3
+      ],
+      "out": 4.283
+     },
+     {
+      "k": "zwords",
+      "text": "\"It's like a rock concert.\"",
+      "by": "Alex Karp",
+      "at": 4.733,
+      "s": 86,
+      "wt": 400,
+      "out": 5.53
+     },
+     {
+      "k": "zwords",
+      "text": "\"We're limiting the number of people who can come.\"",
+      "by": "Alex Karp (Business Insider)",
+      "at": 5.98,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 61
+   },
+   "start": 51.96,
+   "dur": 8.54,
+   "cues": {
+    "n": 1.16,
+    "rc": 5.133,
+    "lm": 6.18,
+    "L_p6_10": 0.0,
+    "E_p6_10": 4.0,
+    "L_p6_11": 4.35,
+    "E_p6_11": 5.71,
+    "L_p6_12": 6.01,
+    "E_p6_12": 8.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10",
+    "p6_11",
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.72
+    ]
+   ]
+  },
+  {
+   "name": "p6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Year",
+      "title": "2023",
+      "icon": "timeline-line-chart",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Revenue",
+        "v": "$2.23B",
+        "at": [
+         "rv",
+         -0.2
+        ]
+       },
+       {
+        "k": "Net income",
+        "v": "$210M",
+        "at": [
+         "ni",
+         -0.2
+        ],
+        "tone": "green"
+       }
+      ],
+      "chip": {
+       "text": "first full-year profit",
+       "tone": "green",
+       "at": [
+        "ni",
+        0.5
+       ]
+      },
+      "out": 12.08
+     },
+     {
+      "k": "znum",
+      "to": 70,
+      "pre": "+",
+      "unit": "%",
+      "at": 12.53,
+      "dur": 0.9,
+      "s": 280,
+      "sub": "US commercial revenue, last quarter of 2023, year on year",
+      "subAt": [
+       "us",
+       0.3
+      ],
+      "from": 0
+     }
+    ],
+    "seed": 62
+   },
+   "start": 60.5,
+   "dur": 16.125,
+   "cues": {
+    "fy": 3.31,
+    "ni": 4.47,
+    "rv": 7.14,
+    "us": 12.93,
+    "L_p6_13": 0.0,
+    "E_p6_13": 9.4,
+    "L_p6_14": 9.8,
+    "E_p6_14": 15.675
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_13",
+    "p6_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     60.75
+    ],
+    [
+     "tick",
+     67.44
+    ],
+    [
+     "tick",
+     64.77
+    ],
+    [
+     "pop",
+     65.47
+    ],
+    [
+     "roll",
+     73.03,
+     73.93
+    ],
+    [
+     "land",
+     73.93
+    ]
+   ]
+  },
+  {
+   "name": "p6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Index change",
+      "title": "S&P 500",
+      "icon": "trending-up",
+      "at": 2.39,
+      "rows": [
+       {
+        "k": "Joins",
+        "v": "Palantir Technologies",
+        "at": [
+         "sp",
+         0.3
+        ],
+        "tone": "blue"
+       },
+       {
+        "k": "Replaces",
+        "v": "American Airlines Group",
+        "at": [
+         "aa",
+         -0.1
+        ]
+       },
+       {
+        "k": "From",
+        "v": "23 September 2024",
+        "at": [
+         "aa",
+         0.8
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 63,
+    "bg": {
+     "src": "nyse_sign",
+     "cap": "Billie Grace Ward \u00b7 CC0",
+     "b": 0.3
+    }
+   },
+   "start": 76.625,
+   "dur": 7.35,
+   "cues": {
+    "sp": 2.89,
+    "aa": 5.55,
+    "L_p6_15": 0.0,
+    "E_p6_15": 4.33,
+    "L_p6_16": 4.68,
+    "E_p6_16": 6.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_15",
+    "p6_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     79.015
+    ],
+    [
+     "tick",
+     79.815
+    ],
+    [
+     "tick",
+     82.075
+    ],
+    [
+     "tick",
+     82.975
+    ]
+   ]
+  },
+  {
+   "name": "p6g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 340,
+      "pre": "+",
+      "unit": "%",
+      "at": 0.25,
+      "dur": 2.3,
+      "s": 280,
+      "sub": "Palantir shares in 2024: up more than 340%, one of the three best in the S&P 500",
+      "subAt": [
+       "b3",
+       -0.4
+      ],
+      "out": 10.12,
+      "from": 0
+     },
+     {
+      "k": "spark",
+      "at": 10.57,
+      "title": "market value",
+      "w": 1300,
+      "pts": [
+       {
+        "x": "Sep 2020",
+        "v": 18,
+        "s": "$18B",
+        "at": [
+         "v",
+         -0.9
+        ]
+       },
+       {
+        "x": "Dec 2022",
+        "v": 13.35,
+        "s": "$13B",
+        "at": [
+         "v",
+         -0.5
+        ]
+       },
+       {
+        "x": "Dec 2024",
+        "v": 172.29,
+        "s": "$172B",
+        "at": [
+         "v",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 64
+   },
+   "start": 83.975,
+   "dur": 14.804,
+   "cues": {
+    "p": 2.05,
+    "b3": 5.11,
+    "v": 11.57,
+    "L_p6_17": -0.0,
+    "E_p6_17": 4.13,
+    "L_p6_18": 4.48,
+    "E_p6_18": 7.98,
+    "L_p6_19": 8.38,
+    "E_p6_19": 14.354
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_17",
+    "p6_18",
+    "p6_19"
+   ],
+   "snd": [
+    [
+     "roll",
+     84.225,
+     86.525
+    ],
+    [
+     "land",
+     86.525
+    ],
+    [
+     "tick",
+     94.645
+    ],
+    [
+     "tick",
+     95.045
+    ],
+    [
+     "tick",
+     95.645
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 98.779,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 3.7,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_01.wav",
+   "text": "In 2023, Palantir started selling something new."
+  },
+  {
+   "id": "p6_02",
+   "start": 13.0,
+   "dur": 3.78,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_02.wav",
+   "text": "AIP: its Artificial Intelligence Platform."
+  },
+  {
+   "id": "p6_03",
+   "start": 17.18,
+   "dur": 5.26,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_03.wav",
+   "text": "In its own words, AIP provides \"secure connectivity to large language models\"."
+  },
+  {
+   "id": "p6_04",
+   "start": 22.89,
+   "dur": 3.75,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_04.wav",
+   "text": "The first version went out to some customers in May 2023."
+  },
+  {
+   "id": "p6_05",
+   "start": 26.99,
+   "dur": 5.89,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_05.wav",
+   "text": "Karp said the demand was \"nothing I've ever seen in 20 years of being involved in Palantir\"."
+  },
+  {
+   "id": "p6_06",
+   "start": 33.28,
+   "dur": 3.73,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_06.wav",
+   "text": "That day, the shares jumped as much as 21%."
+  },
+  {
+   "id": "p6_07",
+   "start": 37.46,
+   "dur": 4.32,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_07.wav",
+   "text": "To sell it, Palantir did something unusual. It ran boot camps."
+  },
+  {
+   "id": "p6_08",
+   "start": 42.13,
+   "dur": 4.05,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_08.wav",
+   "text": "Companies sent their people, and they tried Palantir's software for themselves."
+  },
+  {
+   "id": "p6_09",
+   "start": 46.53,
+   "dur": 4.98,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_09.wav",
+   "text": "At one, in Pontiac, Michigan, a professional driver gave rides around a racetrack."
+  },
+  {
+   "id": "p6_10",
+   "start": 51.96,
+   "dur": 4.0,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Palantir held more than 500 of them in a year."
+  },
+  {
+   "id": "p6_11",
+   "start": 56.31,
+   "dur": 1.36,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_11.wav",
+   "text": "Karp: \"It's like a rock concert.\""
+  },
+  {
+   "id": "p6_12",
+   "start": 57.97,
+   "dur": 2.08,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_12.wav",
+   "text": "\"We're limiting the number of people who can come.\""
+  },
+  {
+   "id": "p6_13",
+   "start": 60.5,
+   "dur": 9.4,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_13.wav",
+   "text": "In 2023, Palantir made its first profit for a full year: $210 million, on $2.23 billion of revenue."
+  },
+  {
+   "id": "p6_14",
+   "start": 70.3,
+   "dur": 5.875,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_14.wav",
+   "text": "Its sales to American businesses grew fastest: up 70% in the last quarter of the year."
+  },
+  {
+   "id": "p6_15",
+   "start": 76.625,
+   "dur": 4.33,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_15.wav",
+   "text": "In September 2024, Palantir joined the S&P 500."
+  },
+  {
+   "id": "p6_16",
+   "start": 81.305,
+   "dur": 2.22,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_16.wav",
+   "text": "It took the place of American Airlines."
+  },
+  {
+   "id": "p6_17",
+   "start": 83.975,
+   "dur": 4.13,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_17.wav",
+   "text": "That year, its shares rose more than 340%."
+  },
+  {
+   "id": "p6_18",
+   "start": 88.455,
+   "dur": 3.5,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_18.wav",
+   "text": "It was one of the three best performers in the whole index."
+  },
+  {
+   "id": "p6_19",
+   "start": 92.355,
+   "dur": 5.974,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p6_19.wav",
+   "text": "By the end of 2024, Palantir was worth about $172 billion."
+  }
+ ],
+ "t0": 574.499
+}

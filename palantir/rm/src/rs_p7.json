@@ -1,0 +1,608 @@
+{
+ "total": 92.52,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 7,
+    "title": "ImmigrationOS",
+    "q": "Who decides what [[the data]] is [[used for]]?",
+    "photo": "nyt",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "Michal Osmenda from Brussels, Belgium \u00b7 CC BY-SA 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Contract",
+      "title": "ImmigrationOS",
+      "icon": "clipboard",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Agency",
+        "v": "U.S. Immigration and Customs Enforcement",
+        "at": [
+         "ice",
+         0.5
+        ]
+       },
+       {
+        "k": "Value",
+        "v": "$29.9M",
+        "at": [
+         "v",
+         -0.1
+        ],
+        "tone": "gold"
+       },
+       {
+        "k": "When",
+        "v": "April 2025",
+        "at": [
+         "os",
+         0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 65
+   },
+   "start": 9.0,
+   "dur": 12.35,
+   "cues": {
+    "ice": 2.77,
+    "v": 6.73,
+    "os": 10.423,
+    "L_p7_01": 0.0,
+    "E_p7_01": 6.33,
+    "L_p7_02": 6.73,
+    "E_p7_02": 11.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ],
+    [
+     "tick",
+     12.27
+    ],
+    [
+     "tick",
+     15.63
+    ],
+    [
+     "tick",
+     20.023
+    ]
+   ]
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "from ICE's contract documents",
+      "at": 0.76,
+      "w": 1100,
+      "items": [
+       {
+        "text": "\"targeting and enforcement prioritization\"",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "text": "\"real-time visibility into instances of self-deportation\"",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "text": "\"immigration lifecycle from identification to removal\"",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 66
+   },
+   "start": 21.35,
+   "dur": 15.38,
+   "cues": {
+    "doc": 0.96,
+    "a": 3.47,
+    "b": 6.39,
+    "c": 12.95,
+    "L_p7_03": 0.0,
+    "E_p7_03": 3.14,
+    "L_p7_04": 3.44,
+    "E_p7_04": 6.06,
+    "L_p7_05": 6.36,
+    "E_p7_05": 10.23,
+    "L_p7_06": 10.58,
+    "E_p7_06": 14.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04",
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     24.62
+    ],
+    [
+     "tick",
+     27.54
+    ],
+    [
+     "tick",
+     34.1
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Palantir is the only source that can provide the required capabilities...\"",
+      "by": "ICE's justification for not holding a competition (The Register)",
+      "at": 0.25,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 67
+   },
+   "start": 36.73,
+   "dur": 7.06,
+   "cues": {
+    "nc": 0.33,
+    "q": 3.36,
+    "L_p7_07": -0.0,
+    "E_p7_07": 6.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "register_ice",
+      "at": 0.0,
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         1283,
+         70,
+         392,
+         104
+        ],
+        "at": [
+         "h",
+         0.6
+        ]
+       }
+      ],
+      "cap": "The Register, 21 April 2025"
+     }
+    ],
+    "seed": 68
+   },
+   "start": 43.79,
+   "dur": 5.5,
+   "cues": {
+    "h": 0.26,
+    "L_p7_08": -0.0,
+    "E_p7_08": 5.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     43.79
+    ],
+    [
+     "mark",
+     44.65
+    ]
+   ]
+  },
+  {
+   "name": "p7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "tc_mabrey",
+      "at": 0.25,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         560,
+         74,
+         295,
+         78
+        ],
+        "at": [
+         "tm",
+         0.6
+        ]
+       }
+      ],
+      "cap": "TechCrunch, 20 April 2025",
+      "out": 8.02
+     },
+     {
+      "k": "zwords",
+      "text": "after the murder of\nAgent [[Jaime Zapata]]",
+      "at": 8.47,
+      "s": 84,
+      "by": "where Palantir's work with Homeland Security began, Mabrey said"
+     }
+    ],
+    "seed": 69
+   },
+   "start": 49.29,
+   "dur": 10.96,
+   "cues": {
+    "tm": 1.53,
+    "jz": 9.47,
+    "L_p7_09": -0.0,
+    "E_p7_09": 3.49,
+    "L_p7_10": 3.89,
+    "E_p7_10": 10.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09",
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     49.29
+    ],
+    [
+     "mark",
+     51.42
+    ]
+   ]
+  },
+  {
+   "name": "p7f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"When people are alive because of what you built, and others are dead because what you built was not yet good enough...\"",
+      "by": "Ted Mabrey, Palantir's global head of commercial, April 2025",
+      "at": 0.0,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 70
+   },
+   "start": 60.25,
+   "dur": 6.52,
+   "cues": {
+    "q": 0.65,
+    "L_p7_11": -0.0,
+    "E_p7_11": 6.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "30 May 2025",
+      "at": 0.41,
+      "s": 124,
+      "out": 6.84
+     },
+     {
+      "k": "zwords",
+      "text": "The New York Times: Palantir and the push to\n[[merge data across federal agencies]]",
+      "at": 7.29,
+      "s": 60
+     }
+    ],
+    "seed": 71,
+    "bg": {
+     "src": "nyt",
+     "cap": "Michal Osmenda from Brussels, Belgium \u00b7 CC BY-SA 2.0",
+     "b": 0.34
+    }
+   },
+   "start": 66.77,
+   "dur": 10.85,
+   "cues": {
+    "d": 0.81,
+    "nyt": 3.17,
+    "m": 7.89,
+    "L_p7_12": -0.0,
+    "E_p7_12": 10.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.18
+    ]
+   ]
+  },
+  {
+   "name": "p7h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...blatantly untrue.\"",
+      "by": "Palantir, on the New York Times article, June 2025",
+      "at": 0.25,
+      "s": 96,
+      "wt": 400,
+      "out": 3.33
+     },
+     {
+      "k": "zwords",
+      "text": "\"Palantir never collects data to unlawfully surveil Americans\"",
+      "by": "Palantir, June 2025",
+      "at": 3.78,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 72
+   },
+   "start": 77.62,
+   "dur": 7.97,
+   "cues": {
+    "u": 1.59,
+    "n": 4.18,
+    "L_p7_13": -0.0,
+    "E_p7_13": 3.14,
+    "L_p7_14": 3.54,
+    "E_p7_14": 7.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13",
+    "p7_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.0,
+      "w": 1000,
+      "items": [
+       {
+        "text": "its critics: not convinced",
+        "at": [
+         "cr",
+         -0.1
+        ]
+       },
+       {
+        "text": "its customers: kept buying",
+        "at": [
+         "cu",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 73
+   },
+   "start": 85.59,
+   "dur": 4.98,
+   "cues": {
+    "cr": 0.21,
+    "cu": 2.26,
+    "L_p7_15": -0.0,
+    "E_p7_15": 4.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15"
+   ],
+   "snd": [
+    [
+     "tick",
+     85.7
+    ],
+    [
+     "tick",
+     87.75
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 90.57,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.0,
+   "dur": 6.33,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In April 2025, a new order from Immigration and Customs Enforcement appeared in federal records."
+  },
+  {
+   "id": "p7_02",
+   "start": 15.73,
+   "dur": 5.17,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_02.wav",
+   "text": "$29.9 million, for a system called ImmigrationOS."
+  },
+  {
+   "id": "p7_03",
+   "start": 21.35,
+   "dur": 3.14,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_03.wav",
+   "text": "ICE's documents set out what it was for."
+  },
+  {
+   "id": "p7_04",
+   "start": 24.79,
+   "dur": 2.62,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_04.wav",
+   "text": "\"Targeting and enforcement prioritization.\""
+  },
+  {
+   "id": "p7_05",
+   "start": 27.71,
+   "dur": 3.87,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_05.wav",
+   "text": "\"Real-time visibility into instances of self-deportation.\""
+  },
+  {
+   "id": "p7_06",
+   "start": 31.93,
+   "dur": 4.35,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_06.wav",
+   "text": "The whole \"immigration lifecycle\", \"from identification to removal\"."
+  },
+  {
+   "id": "p7_07",
+   "start": 36.73,
+   "dur": 6.61,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_07.wav",
+   "text": "There was no competition. ICE said Palantir was \"the only source that can provide the required capabilities\"."
+  },
+  {
+   "id": "p7_08",
+   "start": 43.79,
+   "dur": 5.05,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_08.wav",
+   "text": "One headline called it an \"all-seeing\" eye, built to speed up deportations."
+  },
+  {
+   "id": "p7_09",
+   "start": 49.29,
+   "dur": 3.49,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Palantir's head of commercial, Ted Mabrey, defended the work."
+  },
+  {
+   "id": "p7_10",
+   "start": 53.18,
+   "dur": 6.62,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_10.wav",
+   "text": "Palantir, he said, had started working with Homeland Security after the murder of a federal agent, Jaime Zapata."
+  },
+  {
+   "id": "p7_11",
+   "start": 60.25,
+   "dur": 6.07,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_11.wav",
+   "text": "\"When people are alive because of what you built, and others are dead because what you built was not yet good enough...\""
+  },
+  {
+   "id": "p7_12",
+   "start": 66.77,
+   "dur": 10.4,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_12.wav",
+   "text": "Then, on the 30th of May 2025, The New York Times reported on Palantir's growing role in the Trump administration's push to merge data across federal agencies."
+  },
+  {
+   "id": "p7_13",
+   "start": 77.62,
+   "dur": 3.14,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_13.wav",
+   "text": "Palantir called the article \"blatantly untrue\"."
+  },
+  {
+   "id": "p7_14",
+   "start": 81.16,
+   "dur": 3.98,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_14.wav",
+   "text": "\"Palantir never collects data to unlawfully surveil Americans.\""
+  },
+  {
+   "id": "p7_15",
+   "start": 85.59,
+   "dur": 4.08,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p7_15.wav",
+   "text": "Its critics weren't convinced. Its customers kept buying."
+  }
+ ],
+ "t0": 675.228
+}
