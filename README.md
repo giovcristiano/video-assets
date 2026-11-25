@@ -12,6 +12,7 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/How-to-Use-Claude-Beginners-Guide_1080p.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 |
 | `1080p/How-to-Use-Google-Gemini-Beginners-Guide_1080p.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 |
 | `1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 |
+| `1080p/Every-AI-Model-Explained_1080p.mp4` | Every AI Model Explained in 10 Minutes | 9:57 |
 
 ## 1440p (upload these)
 
@@ -23,10 +24,16 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `How-to-Use-Claude-Beginners-Guide_1440p_upscaled.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 | upscaled from the 1080p final (lanczos) |
 | `How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | upscaled from the 1080p final (lanczos) |
 | `OpenAI-Agents-Hugging-Face-Incident-Explained_1440p_upscaled.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | upscaled from the 1080p final (lanczos) |
+| `Every-AI-Model-Explained_1440p_upscaled.mp4` | Every AI Model Explained in 10 Minutes | 9:57 | upscaled from the 1080p final (lanczos) |
 
-The `1080p/` folder holds the 1080p finals of the same six videos.
+The `1080p/` folder holds the 1080p finals of the same videos.
 
 ## Changes
+
+- 25 Nov 2026, night: new video, Every AI Model Explained in 10 Minutes (9:57, 17,927 frames; 1440p upscaled from the 1080p final, plus the 1080p). A field guide to every major model as of 25 November: how to read a model name, Claude, GPT-6.2, Gemini 4, Grok and Meta's Muse, the open-weight models, image/video/voice models, the Artificial Analysis leaderboard, and which one to use.
+  - Every price and score was checked against each company's own page and Artificial Analysis on the day. Three clips were re-recorded after the check (Opus max score 58 to 59; SpaceXSI's name). Gemini 4 Carbon's $2 / $10 launch price ends on 30 November: the description says so.
+  - Pricing pages, docs, blog posts and the leaderboard on screen are the real pages; tiles, charts, menus and timelines are drawn from those numbers. Logos come from each company's own site.
+  - Checked: every frame scanned (no black frames, no one-frame flashes, clean joins at all 35 piece boundaries); mix at -15 LUFS, true peak -0.9 dB; the upload was hashed back from GitHub.
 
 - 25 Nov 2026, evening: added the 1440p copy of OpenAI's AI Agents Escaped and Hacked Hugging Face (upscaled from the 1080p final, lanczos; 21,522 frames, 11:57.40, same sound). The upload was hashed back from GitHub.
 

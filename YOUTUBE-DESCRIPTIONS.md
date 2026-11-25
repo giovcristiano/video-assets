@@ -133,3 +133,38 @@ California's lawsuit makes allegations. None of them has been decided by a court
 ABOUT THE VISUALS
 The OpenAI report, METR report, Hugging Face post, press release and complaint shown on screen are the real documents. Agent reasoning quotes are word for word from METR's report (raw chain of thought, as published). The message-board folder names are real names quoted in METR's report; "…" marks where METR cut them short. The sandboxes, grids, timelines, terminals, dataset files and key lists are illustrations made for this video; tokens and secrets shown are not real.
 ```
+
+## Every AI Model Explained in 10 Minutes (25 Nov 2026)
+
+The full description, with chapters, is in the upload kit. This is the sources, the notes and the visuals part.
+
+```
+SOURCES (checked 25 November 2026)
+Anthropic, models overview: https://platform.claude.com/docs/en/models/overview
+OpenAI, API pricing: https://developers.openai.com/api/docs/pricing
+Google, Gemini API pricing: https://ai.google.dev/gemini-api/docs/pricing
+Google, Gemini models and plans: https://support.google.com/gemini/answer/18648722
+SpaceXSI, models and pricing: https://docs.x.ai/developers/models
+Grok Imagine Image 2.0: https://docs.x.ai/developers/models/grok-imagine-image-2.0
+Grok Imagine Video 1.5: https://docs.x.ai/developers/models/grok-imagine-video-1.5
+Meta, Muse Spark: https://about.fb.com/news/2026/04/introducing-muse-spark-meta-superintelligence-labs/
+Meta, Muse Wonder and Wonder Full: https://about.fb.com/news/2026/10/introducing-muse-wonder-models/
+Meta, Muse Spark Open: https://research.meta.ai/blog/muse-spark-open
+DeepSeek, V4: https://www.deepseek.com/en/news/v4-preview/
+Moonshot, Kimi K3.1 Pro weights: https://huggingface.co/moonshotai/Kimi-K3.1-Pro
+Alibaba, Qwen4-Max: https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max
+Z.ai, GLM-5.3: https://huggingface.co/zai-org/GLM-5.3
+Thinking Machines, Inkling 2 Small weights: https://huggingface.co/thinkingmachines/Inkling-2-Small
+Google Flow: https://flow.google.com/about
+Google, Omni 1.2 Flash in Vids: https://blog.google/products-and-platforms/products/workspace/omni-1-2-flash-google-vids/
+Artificial Analysis leaderboard: https://artificialanalysis.ai/leaderboards/models
+Artificial Analysis, Claude Opus 5.5 by effort: https://artificialanalysis.ai/models/claude-opus-5-5
+Artificial Analysis, Gemini 4 Carbon is the new #1 (28 Oct): https://artificialanalysis.ai/articles/gemini-4-carbon-new-number-1
+xAI renamed SpaceXSI (October 2026): https://www.techrepublic.com/article/news-musk-spacexsi-rebrand-super-intelligence/
+
+IMPORTANT
+Scores are Artificial Analysis Intelligence Index scores at each model's highest setting, as shown on 25 November 2026; they change often. API prices are per million tokens, input / output, in US dollars. Gemini 4 Carbon's $2 / $10 price runs until 30 November 2026 and becomes $4 / $20 on 1 December. Qwen's "most downloaded" claim is Alibaba's. The memory figure for Muse Spark Open (about 700 GB, compressed) is as reported at its release.
+
+ABOUT THE VISUALS
+The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+```
