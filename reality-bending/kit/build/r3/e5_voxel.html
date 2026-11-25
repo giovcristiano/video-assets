@@ -1,0 +1,53 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"></head>
+<body><canvas id="out"></canvas><script type="module">
+// Engine 5: voxel world. A custom isometric cube painter with face culling, cast shadows and ambient occlusion.
+import { W, H, TAU, cl, lerp, EZ, uu, rng, CUE, tempAt, fmtT, stage, fonts, expose, txt } from '/common.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Grotesk', 'Mono']);
+const c = st.c, R = rng(4), G = 30, V = new Map(), key = (x, y, z) => x + y * 64 + z * 4096, set = (x, y, z, col, em) => V.set(key(x, y, z), { x, y, z, col, em }), has = (x, y, z) => V.has(key(x, y, z));
+const hx = h => [h >> 16 & 255, h >> 8 & 255, h & 255];
+// terrain: rounded slab, drifts in front, ice peaks at the back
+const nz = []; for (let i = 0; i < 40 * 40; i++) nz.push(R()); const sm = (x, y) => { const xi = Math.floor(x), yi = Math.floor(y), fx = x - xi, fy = y - yi, g = (a, b) => nz[(a + 40) % 40 + ((b + 40) % 40) * 40]; return lerp(lerp(g(xi, yi), g(xi + 1, yi), fx), lerp(g(xi, yi + 1), g(xi + 1, yi + 1), fx), fy); };
+for (let x = 0; x < G; x++) for (let y = 0; y < G; y++) { const dx = x - 14.5, dy = y - 14.5, d = Math.hypot(dx, dy); if (d > 15.2 + sm(x * .4, y * .4) * 1.2) continue; let h = 4 + Math.round(sm(x * .22, y * .22) * 1.6); const pk = Math.max(0, 1 - Math.hypot(x - 6, y - 7) / 7.5) * 12 * (.6 + sm(x * .7, y * .7) * .8) + Math.max(0, 1 - Math.hypot(x - 15, y - 3) / 5) * 8 * (.6 + sm(x * .9 + 5, y * .9) * .8) + Math.max(0, 1 - Math.hypot(x - 2, y - 17) / 5) * 7 * (.5 + sm(x * .8, y * .8 + 9)); h += Math.round(pk);
+  const depth = Math.round((1 - (d / 16) ** 2) * 9 + sm(x * .5 + 3, y * .5) * 3); for (let z = 4 - depth; z < h; z++) { const top = z === h - 1; let col = top ? (pk > 3 && h < 11 ? 0xbfdcf5 : 0xf6fbff) : z > 2 ? (pk > 1 ? 0x8fbfe8 : 0xdcecfa) : z > -2 ? 0x79b4e6 : 0x4f8fd0; if (!top && pk > 2 && (x + z) % 5 === 0) col = 0x7aaede; set(x, y, z, col); } }
+const topZ = (x, y) => { let z = 20; while (z > -12 && !has(x, y, z)) z--; return z + 1; };
+// station
+const hx0 = 17, hy0 = 12, hz = topZ(19, 14); for (const [x, y] of [[17, 12], [22, 12], [17, 15], [22, 15]]) set(x, y, hz, 0x2a3160); for (let x = 0; x < 6; x++) for (let y = 0; y < 4; y++) for (let z = 1; z < 4; z++) set(hx0 + x, hy0 + y, hz + z, (z === 2 && y === 3 && (x === 1 || x === 3)) ? 0xffe08a : (z < 3 && y === 3 && x === 5) ? 0x2a3160 : z === 1 ? 0xc93a34 : 0xe5483f, (z === 2 && y === 3 && (x === 1 || x === 3)) ? 1 : 0); for (let x = -0; x < 6; x++) for (let y = 0; y < 4; y++) set(hx0 + x, hy0 + y, hz + 4, 0x2a3160); for (let x = 1; x < 5; x++) for (let y = 1; y < 3; y++) set(hx0 + x, hy0 + y, hz + 5, 0xf6fbff);
+for (let z = 5; z < 12; z++) set(18, 13, hz + z, z === 11 ? 0xff5050 : 0xcfd8ea, z === 11 ? 2 : 0); set(19, 13, hz + 9, 0xffd23f); set(20, 13, hz + 9, 0xffd23f); set(19, 13, hz + 10, 0xffd23f); set(20, 13, hz + 10, 0xffd23f);
+for (const [x, y, col] of [[24, 17, 0x3d9b8f], [24, 18, 0x3d9b8f], [25, 17, 0xd98a2b]]) { const z = topZ(x, y); set(x, y, z, col); if (col === 0x3d9b8f && y === 17) set(x, y, z + 1, 0xd98a2b); }
+// thermometer tower
+const tx = 9, ty = 20, tz = topZ(tx, ty); set(tx, ty, tz, 0x2a3160); const TH = 9; for (let z = 1; z <= TH; z++) set(tx, ty, tz + z, 0xe9f1fb); set(tx, ty, tz + TH + 1, 0x2a3160);
+// explorer
+const kx = 14, ky = 20, kz = topZ(kx, ky), KM = new Map(), kset = (x, y, z, col) => KM.set(key(x + 8, y + 8, z), { x, y, z, col }), khas = (x, y, z) => KM.has(key(x + 8, y + 8, z));
+for (const x of [1, 2, 4, 5]) for (let y = 1; y < 4; y++) { kset(x, y, 0, 0x1d2148); kset(x, y, 1, 0x1d2148); kset(x, y, 2, 0x2c3566); kset(x, y, 3, 0x2c3566); } for (const x of [1, 2, 4, 5]) kset(x, 4, 0, 0x1d2148);
+for (let x = 0; x < 7; x++) for (let y = 0; y < 4; y++) for (let z = 4; z < 9; z++) { if ((x === 0 || x === 6) && (y === 0 || y === 3)) continue; kset(x, y, z, (x === 0 || x === 6) ? (z === 4 ? 0x3fbf9f : 0xe57f12) : (z === 6 ? 0xe57f12 : 0xff9a2e)); }
+for (let x = 0; x < 7; x++) for (let y = -1; y < 5; y++) for (let z = 9; z < 15; z++) { if ((x === 0 || x === 6) && (y === -1 || y === 4)) continue; if (z === 14 && (x === 0 || x === 6 || y === -1 || y === 4)) continue; const face = y === 4 && x > 0 && x < 6 && z > 9 && z < 14, rimF = y === 4 && !face; kset(x, y, z, face ? ((z === 12 && (x === 2 || x === 4)) ? 0x1d2148 : (z === 11 && (x === 1 || x === 5)) ? 0xff9d8f : 0xffd9bd) : rimF ? 0xfff6ea : 0xff9a2e); }
+const klist = [...KM.values()].sort((a, b) => (a.x + a.y) - (b.x + b.y) || a.z - b.z); for (const v of klist) { v.t = !khas(v.x, v.y, v.z + 1); v.l = !khas(v.x, v.y + 1, v.z); v.r = !khas(v.x + 1, v.y, v.z); }
+const list = [...V.values()].sort((a, b) => (a.x + a.y) - (b.x + b.y) || a.z - b.z);
+for (const v of list) { v.t = !has(v.x, v.y, v.z + 1); v.l = !has(v.x, v.y + 1, v.z); v.r = !has(v.x + 1, v.y, v.z); let sh = 0; for (let k = 1; k < 9; k++) if (has(v.x - k, v.y - (k >> 1), v.z + k)) { sh = 1; break; } v.sh = sh; v.ao = (has(v.x - 1, v.y, v.z + 1) ? 1 : 0) + (has(v.x, v.y - 1, v.z + 1) ? 1 : 0); v.n = .96 + R() * .08; }
+const TW = 30, THh = 15, VH = 17, mul = (h, k) => { const [r, g, b] = hx(h); return `rgb(${Math.min(255, r * k) | 0},${Math.min(255, g * k) | 0},${Math.min(255, b * k) | 0})`; }, tint = (h, k, t) => { const [r, g, b] = hx(h); return `rgb(${Math.min(255, r * k * t[0]) | 0},${Math.min(255, g * k * t[1]) | 0},${Math.min(255, b * k * t[2]) | 0})`; };
+const pr = (x, y, z) => [(x - y) * TW, (x + y) * THh - z * VH];
+expose(st, t => {
+  const g = c.createLinearGradient(0, 0, 0, H); g.addColorStop(0, '#0e1240'); g.addColorStop(.55, '#2b2a7a'); g.addColorStop(1, '#6a4aa5'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  const Rs = rng(9); for (let i = 0; i < 90; i++) { const s = Rs() < .2 ? 6 : 3; c.fillStyle = `rgba(255,255,255,${.25 + .5 * Rs() * (.6 + .4 * Math.sin(t * 2 + i))})`; c.fillRect(Math.round(Rs() * W / 3) * 3, Math.round(Rs() * 700 / 3) * 3, s, s); }
+  c.fillStyle = '#fff3c4'; for (const [x, y, w, h] of [[1500, 150, 90, 90], [1485, 165, 120, 60], [1515, 135, 60, 120]]) c.fillRect(x, y, w, h);
+  const z = lerp(1.22, 1.42, uu(t, 0, 7.4, EZ.io)), bob = 6 * Math.sin(t * .9), v = tempAt(t), lv = Math.round(cl((v + 100) / 110) * TH), fr = uu(t, 2.5, 3.5), shx = Math.round(Math.sin(t * 40) * 1.6 * (.3 + fr));
+  c.save(); c.translate(lerp(820, 760, uu(t, 0, 7.4, EZ.io)), 300 + bob); c.scale(z, z);
+  for (const v0 of list) { let col = v0.col, em = v0.em, ox = 0; if (v0.x === tx && v0.y === ty && v0.z > tz && v0.z <= tz + TH) { if (v0.z - tz <= Math.max(1, lv)) { col = 0x3aa8ff; em = 1; } } if (em === 2 && Math.sin(t * 6) < 0) col = 0x7a2a2a;
+    const [px, py] = pr(v0.x, v0.y, v0.z), x = px + ox, y = py, night = [.86, .9, 1.08], k = v0.n * (em ? 1.25 : 1);
+    if (v0.t) { c.fillStyle = tint(col, k * (em ? 1 : (v0.sh ? .70 : 1) * (1 - v0.ao * .07)), em ? [1, 1, 1] : night); c.beginPath(); c.moveTo(x, y - THh); c.lineTo(x + TW, y); c.lineTo(x, y + THh); c.lineTo(x - TW, y); c.closePath(); c.fill(); }
+    if (v0.l) { c.fillStyle = tint(col, k * (em ? .95 : .78), em ? [1, 1, 1] : night); c.beginPath(); c.moveTo(x - TW, y); c.lineTo(x, y + THh); c.lineTo(x, y + THh + VH); c.lineTo(x - TW, y + VH); c.closePath(); c.fill(); }
+    if (v0.r) { c.fillStyle = tint(col, k * (em ? .9 : .58), em ? [1, 1, 1] : night); c.beginPath(); c.moveTo(x + TW, y); c.lineTo(x, y + THh); c.lineTo(x, y + THh + VH); c.lineTo(x + TW, y + VH); c.closePath(); c.fill(); }
+    if (v0.t && !em) { c.strokeStyle = 'rgba(255,255,255,.22)'; c.lineWidth = 1; c.beginPath(); c.moveTo(x - TW, y); c.lineTo(x, y - THh); c.lineTo(x + TW, y); c.stroke(); } }
+  { const [bx, by] = pr(kx, ky, kz), q = .5, cube = (x, y, col, kk) => { for (const [f, m, pts] of [['t', 1, [[0, -THh], [TW, 0], [0, THh], [-TW, 0]]], ['l', .78, [[-TW, 0], [0, THh], [0, THh + VH], [-TW, VH]]], ['r', .58, [[TW, 0], [0, THh], [0, THh + VH], [TW, VH]]]]) if (kk[f]) { c.fillStyle = tint(col, m, [.9, .93, 1.06]); c.beginPath(); pts.forEach((p, i) => i ? c.lineTo(x + p[0] * q, y + p[1] * q) : c.moveTo(x + p[0] * q, y + p[1] * q)); c.closePath(); c.fill(); } };
+    c.fillStyle = 'rgba(20,30,90,.28)'; c.beginPath(); c.ellipse(bx + 14, by + 34, 74, 30, 0, 0, TAU); c.fill(); for (const k of klist) { const [px, py] = pr(k.x * q, k.y * q, k.z * q * (VH / VH)); let col = k.col; if (fr > .45 && k.z >= 13 && col === 0xff9a2e) col = 0xe6f2ff; if (fr > .8 && k.z === 8 && col === 0xff9a2e) col = 0xe6f2ff; cube(bx + px + shx - 20, by + py + 26 - (k.z >= 4 ? Math.round(Math.sin(t * 5) * 1) : 0), col, k); } }
+  // window + lamp glows, breath
+  c.globalCompositeOperation = 'lighter'; for (const [gx, gy, gz, r, col] of [[18.5, 16.4, hz + 2, 120, '255,200,110'], [20.5, 16.4, hz + 2, 120, '255,200,110'], [tx, ty + .5, tz + lv / 2, 90, '60,160,255']]) { const [px, py] = pr(gx, gy, gz), gr = c.createRadialGradient(px, py, 0, px, py, r); gr.addColorStop(0, `rgba(${col},.5)`); gr.addColorStop(1, `rgba(${col},0)`); c.fillStyle = gr; c.fillRect(px - r, py - r, r * 2, r * 2); } c.globalCompositeOperation = 'source-over';
+  for (let i = 0; i < 4; i++) { const ph = (t * .6 + i / 4) % 1, [px, py] = pr(kx + 1.6 + ph * 1.5, ky + 2.6, kz + 4.6 + ph * 1.6), s = 6 + ph * 10; c.fillStyle = `rgba(255,255,255,${.6 * Math.sin(Math.PI * ph)})`; c.fillRect(Math.round(px - s / 2), Math.round(py - s / 2), s, s); }
+  c.restore();
+  const R3 = rng(30); for (let i = 0; i < 150; i++) { const s = R3() < .3 ? 8 : 5, sp = .5 + R3(), x = (R3() * W + t * 60 * sp) % W, y = (R3() * H + t * 150 * sp) % H; c.fillStyle = `rgba(255,255,255,${.5 + .5 * R3()})`; c.fillRect(Math.round(x), Math.round(y), s, s); }
+  // type: blocky panel
+  const a = uu(t, .3, .5, EZ.back), X = 1250, Y = 300; c.save(); c.translate(X + 240, Y + 120); c.scale(a, a); c.translate(-(X + 240), -(Y + 120)); c.fillStyle = '#0a0d30'; c.fillRect(X + 10, Y + 10, 500, 250); c.fillStyle = '#f6fbff'; c.fillRect(X, Y, 500, 250); c.fillStyle = '#e5483f'; c.fillRect(X, Y, 500, 54); txt(c, 'RECORD LOW', X + 250, Y + 39, { font: 'Grotesk', w: 700, size: 28, sp: 8, col: '#fff' });
+  const w1 = txt(c, fmtT(v), X + 34, Y + 190, { font: 'Grotesk', w: 700, size: 120, align: 'left', col: '#151a4a' }); txt(c, '°C', X + 40 + w1, Y + 150, { font: 'Grotesk', w: 700, size: 54, align: 'left', col: '#3aa8ff' }); c.restore();
+  const pa = uu(t, CUE.here, .4, EZ.back); if (pa > 0) { c.save(); c.translate(X + 250, Y + 316); c.scale(pa, pa); c.fillStyle = '#0a0d30'; c.fillRect(-244, -24, 500, 62); c.fillStyle = '#ffd23f'; c.fillRect(-250, -30, 500, 62); txt(c, 'VOSTOK STATION · 1983', 0, 12, { font: 'Grotesk', w: 700, size: 28, sp: 4, col: '#151a4a' }); c.restore(); }
+});
+</script></body></html>

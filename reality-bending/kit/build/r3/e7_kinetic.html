@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"></head>
+<body><canvas id="out"></canvas><script type="module">
+// Engine 7: kinetic editorial. No character at all: a scrolling temperature scale, hard typography, one accent colour.
+import { W, H, TAU, cl, lerp, EZ, uu, rng, CUE, fmtT, stage, fonts, expose, txt } from '/common.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Grotesk', 'GroteskL', 'Mono']);
+const c = st.c, mixc = (a, b, u) => `rgb(${a.map((v, i) => Math.round(lerp(v, b[i], cl(u)))).join(',')})`;
+// reference points on the way down (all standard values)
+const MARKS = [[20, 'ROOM TEMPERATURE'], [0, 'WATER FREEZES'], [-18, 'HOME FREEZER'], [-38.8, 'MERCURY FREEZES'], [-78.5, 'DRY ICE'], [-89.2, 'VOSTOK STATION']];
+expose(st, t => {
+  const v = lerp(24, -89.2, uu(t, .45, 5.35, EZ.io)), cold = cl((10 - v) / 70), bg = mixc([242, 238, 230], [9, 22, 64], cold * 1.15), ink = cold > .45 ? [244, 246, 255] : [17, 17, 20], inkS = `rgb(${ink.join(',')})`, sub = cold > .45 ? 'rgba(200,214,255,.6)' : 'rgba(17,17,20,.5)', RED = '#ff3b2f';
+  c.fillStyle = bg; c.fillRect(0, 0, W, H);
+  // faint grid
+  c.strokeStyle = cold > .45 ? 'rgba(255,255,255,.055)' : 'rgba(0,0,0,.06)'; c.lineWidth = 1; for (let x = 120; x < W; x += 120) { c.beginPath(); c.moveTo(x, 0); c.lineTo(x, H); c.stroke(); } const gy = ((-v * 26) % 120 + 120) % 120; for (let y = gy - 120; y < H; y += 120) { c.beginPath(); c.moveTo(0, y); c.lineTo(W, y); c.stroke(); }
+  // scale
+  const PX = 26, SXc = 1180, CY = 560, yOf = d => CY + (v - d) * PX; c.save(); c.beginPath(); c.rect(0, 90, W, 900); c.clip();
+  c.strokeStyle = inkS; c.fillStyle = inkS; for (let d = Math.ceil(v + 20); d >= Math.floor(v - 20); d--) { const y = yOf(d), big = d % 10 === 0, mid = d % 5 === 0, a = cl(1 - Math.abs(y - CY) / 470); c.globalAlpha = a * (big ? 1 : .55); c.lineWidth = big ? 4 : 2; c.beginPath(); c.moveTo(SXc, y); c.lineTo(SXc - (big ? 74 : mid ? 46 : 26), y); c.stroke(); if (big) { c.globalAlpha = a; txt(c, (d < 0 ? '−' : '') + Math.abs(d), SXc - 96, y + 13, { font: 'Grotesk', w: 700, size: 38, align: 'right', col: inkS, a }); } }
+  c.globalAlpha = 1; c.lineWidth = 4; c.beginPath(); c.moveTo(SXc, 90); c.lineTo(SXc, 990); c.stroke();
+  for (const [d, name] of MARKS) { const y = yOf(d), a = cl(1 - Math.abs(y - CY) / 430), hit = cl(1 - Math.abs(y - CY) / 60), last = d === -89.2, col = last ? RED : inkS; if (a <= 0) continue; c.globalAlpha = a; c.fillStyle = col; c.beginPath(); c.arc(SXc, y, 10 + 5 * hit, 0, TAU); c.fill(); c.fillRect(SXc + 20, y - 2, 46 + 30 * hit, 4); txt(c, name, SXc + 86 + 30 * hit, y + 13, { font: 'Grotesk', w: 700, size: 36 + 8 * hit, align: 'left', col, a, sp: 1 }); txt(c, (d < 0 ? '−' : '') + Math.abs(d) + ' °C', SXc + 86 + 30 * hit, y + 50, { font: 'Mono', w: 500, size: 20, align: 'left', col: last ? RED : sub, a, sp: 2 }); }
+  c.restore(); c.globalAlpha = 1;
+  // fixed read line
+  c.fillStyle = RED; c.fillRect(120, CY - 2, SXc - 120 - 150, 4); c.beginPath(); c.moveTo(SXc - 150, CY - 14); c.lineTo(SXc - 122, CY); c.lineTo(SXc - 150, CY + 14); c.fill();
+  // the number
+  txt(c, 'AIR TEMPERATURE', 124, 300, { font: 'Mono', w: 500, size: 24, sp: 8, align: 'left', col: sub, a: uu(t, .2, .5) });
+  const s = (v < 0 ? '−' : '') + Math.abs(v).toFixed(1); c.save(); c.font = '700 290px "Grotesk"'; c.letterSpacing = '-8px'; const w1 = c.measureText('−89.2').width; c.restore();
+  c.save(); c.beginPath(); c.rect(100, 300, 900, 250); c.clip(); const rise = (1 - uu(t, .15, .7, EZ.o5)) * 260; txt(c, s, 112 + w1, 530 + rise, { font: 'Grotesk', w: 700, size: 290, sp: -8, align: 'right', col: inkS }); c.restore(); txt(c, '°C', 124 + w1 + 6, 410, { font: 'GroteskL', w: 400, size: 96, align: 'left', col: RED, a: uu(t, .4, .5) });
+  // closing slab
+  const e = uu(t, CUE.celsius - .35, .7, EZ.o5); if (e > 0) { c.fillStyle = RED; c.fillRect(120, 640, 820 * e, 96); c.save(); c.beginPath(); c.rect(120, 640, 820 * e, 96); c.clip(); txt(c, 'LOWEST EVER RECORDED ON EARTH', 146, 704, { font: 'Grotesk', w: 700, size: 40, sp: 2, align: 'left', col: '#fff' }); c.restore(); }
+  const pa = uu(t, CUE.here, .5); txt(c, '78°27′S  106°50′E', 124, 800, { font: 'Mono', w: 500, size: 24, sp: 4, align: 'left', col: sub, a: pa }); txt(c, '21 JULY 1983', 124, 838, { font: 'Mono', w: 500, size: 24, sp: 4, align: 'left', col: sub, a: uu(t, CUE.minus, .5) });
+  // corner furniture
+  c.strokeStyle = inkS; c.lineWidth = 3; for (const [x, y, dx, dy] of [[70, 70, 1, 1], [W - 70, 70, -1, 1], [70, H - 70, 1, -1], [W - 70, H - 70, -1, -1]]) { c.beginPath(); c.moveTo(x + 30 * dx, y); c.lineTo(x, y); c.lineTo(x, y + 30 * dy); c.stroke(); } txt(c, 'ON THE BRINK', 124, 96, { font: 'Grotesk', w: 700, size: 24, sp: 6, align: 'left', col: inkS }); txt(c, '№ 01 / ANTARCTICA', W - 124, 96, { font: 'Mono', w: 500, size: 20, sp: 4, align: 'right', col: sub });
+});
+</script></body></html>

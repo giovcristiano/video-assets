@@ -1,0 +1,37 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css"></head>
+<body><canvas id="out"></canvas><script type="module">
+// Engine 4: particle swarm. 34,000 points of light: a blizzard becomes a person, the person freezes and blows apart into the number.
+import { W, H, TAU, cl, lerp, EZ, uu, rng, CUE, tempAt, fmtT, stage, fonts, expose, txt } from '/common.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Sora', 'Mono', 'SoraL']);
+const N = 34000, R = rng(21);
+function sample(draw, n, seed) { const k = document.createElement('canvas'); k.width = W; k.height = H; const g = k.getContext('2d', { willReadFrequently: true }); g.fillStyle = '#fff'; g.strokeStyle = '#fff'; draw(g); const d = g.getImageData(0, 0, W, H).data, pts = [], r = rng(seed); let guard = 0; while (pts.length < n && guard++ < n * 400) { const x = r() * W, y = r() * H, v = d[((y | 0) * W + (x | 0)) * 4]; if (v > 20 && r() * 255 < v) pts.push([x, y, v / 255]); } return pts; }
+// target 1: the explorer (hood, face opening, parka, mittens, boots, a walking pole)
+const FX = 820, FY = 900, fig = sample(g => { g.translate(FX, FY); g.beginPath(); g.arc(0, -520, 118, 0, TAU); g.fill(); g.beginPath(); g.roundRect(-150, -430, 300, 300, 120); g.fill(); g.lineCap = 'round'; g.lineWidth = 72; g.beginPath(); g.moveTo(-120, -370); g.lineTo(-196, -210); g.moveTo(120, -370); g.lineTo(206, -250); g.stroke(); g.beginPath(); g.arc(-200, -190, 46, 0, TAU); g.arc(214, -232, 46, 0, TAU); g.fill(); g.lineWidth = 86; g.beginPath(); g.moveTo(-62, -150); g.lineTo(-66, -40); g.moveTo(62, -150); g.lineTo(66, -40); g.stroke(); g.beginPath(); g.roundRect(-128, -52, 116, 56, 26); g.roundRect(12, -52, 124, 56, 26); g.fill(); g.lineWidth = 12; g.beginPath(); g.moveTo(232, -300); g.lineTo(262, 0); g.stroke();
+  g.fillStyle = 'rgb(70,70,70)'; g.beginPath(); g.ellipse(0, -505, 76, 84, 0, 0, TAU); g.fill(); g.fillStyle = '#fff'; g.beginPath(); g.arc(-28, -516, 10, 0, TAU); g.arc(28, -516, 10, 0, TAU); g.fill(); }, N, 5);
+// target 2: the number
+const num = sample(g => { g.textAlign = 'left'; g.textBaseline = 'alphabetic'; g.font = '800 330px "Sora"'; const w1 = g.measureText('−89.2').width; g.font = '300 170px "SoraL"'; const w2 = g.measureText('°C').width, x0 = 960 - (w1 + w2 + 20) / 2; g.font = '800 330px "Sora"'; g.fillText('−89.2', x0, 640); g.font = '300 170px "SoraL"'; g.fillText('°C', x0 + w1 + 20, 540); }, N, 9);
+num.sort((a, b) => a[0] - b[0]); const figS = fig.map((p, i) => [p, i]).sort((a, b) => a[0][0] - b[0][0]); const map = new Int32Array(N); figS.forEach((f, k) => { map[f[1]] = k; });
+const P = []; for (let i = 0; i < N; i++) P.push({ bx: R() * 2600 - 300, by: R() * H, bs: .6 + R() * 1.4, d: R(), ph: R() * TAU, sz: .8 + R() * 1.6, j: R() });
+const off = document.createElement('canvas'); off.width = st.cv.width; off.height = st.cv.height; const o = off.getContext('2d'), c = st.c;
+const ramp = (h, l) => `hsl(${h},100%,${l}%)`;
+expose(st, t => {
+  o.setTransform(sc, 0, 0, sc, 0, 0); o.globalCompositeOperation = 'source-over'; o.globalAlpha = 1; o.fillStyle = '#000'; o.fillRect(0, 0, W, H); o.globalCompositeOperation = 'lighter';
+  const frost = uu(t, 1.6, 2.2, EZ.lin), v = tempAt(t);
+  for (let i = 0; i < N; i++) { const p = P[i], f = fig[i], n = num[map[i]], u1 = uu(t, .25 + p.d * .7, 1.0, EZ.io), u2 = uu(t, CUE.here + .1 + (f[0] - 560) / 520 * .35 + p.d * .5, 1.25, EZ.io);
+    const wx = ((p.bx + t * 620 * p.bs) % 2600 + 2600) % 2600 - 300, wy = (p.by + t * 90 * p.bs + 30 * Math.sin(t * 2 + p.ph)) % H;
+    let x = lerp(wx, f[0] + 2.2 * Math.sin(t * 3 + p.ph), u1), y = lerp(wy, f[1] + 2.2 * Math.cos(t * 2.6 + p.ph), u1);
+    if (u2 > 0) { const arc = Math.sin(Math.PI * u2); x = lerp(x, n[0], u2) + arc * (260 + 260 * p.j) * Math.cos(p.ph * .5 + 1); y = lerp(y, n[1], u2) - arc * (60 + 200 * p.j) * Math.sin(p.ph + t); if (u2 >= 1) { x += 1.2 * Math.sin(t * 4 + p.ph); y += 1.2 * Math.cos(t * 3.4 + p.ph); } }
+    // colour: warm body, frost climbs from the boots up, then ice white for the number
+    const hgt = cl((FY - f[1]) / 640), frozen = cl((frost * 1.35 - hgt) * 5), core = f[2] < .5, warm = u1 * (1 - frozen) * (1 - u2);
+    const ic = u2 > 0 ? [190 + 50 * u2, 228 + 20 * u2, 255] : [120, 190, 255], wc = core ? [255, 214, 120] : [255, 128, 40], a = (.34 + .3 * p.j) * (u1 < .02 ? .55 : 1) * (.8 + .2 * Math.sin(t * 7 + p.ph * 3));
+    o.globalAlpha = a; o.fillStyle = `rgb(${lerp(ic[0], wc[0], warm) | 0},${lerp(ic[1], wc[1], warm) | 0},${lerp(ic[2], wc[2], warm) | 0})`; const s = p.sz * (u2 > .99 ? 1.15 : 1); o.fillRect(x - s / 2, y - s / 2, s, s); }
+  // ambient snow streaks
+  o.globalAlpha = .5; o.strokeStyle = 'rgba(160,210,255,.5)'; o.lineWidth = 1.2; const R2 = rng(77); for (let i = 0; i < 260; i++) { const sp = .5 + R2() * 1.5, x = ((R2() * 2600 + t * 900 * sp) % 2600) - 300, y = (R2() * H + t * 120 * sp) % H, l = 18 + 30 * sp; o.beginPath(); o.moveTo(x, y); o.lineTo(x + l, y + l * .14); o.stroke(); }
+  c.fillStyle = '#02040c'; c.fillRect(0, 0, W, H); const g = c.createRadialGradient(960, 560, 50, 960, 560, 1100); g.addColorStop(0, 'rgba(24,46,110,.55)'); g.addColorStop(1, 'rgba(2,4,12,0)'); c.fillStyle = g; c.fillRect(0, 0, W, H);
+  c.globalCompositeOperation = 'lighter'; c.filter = `blur(${16}px)`; c.globalAlpha = .9; c.drawImage(off, 0, 0, W, H); c.filter = 'blur(4px)'; c.globalAlpha = .7; c.drawImage(off, 0, 0, W, H); c.filter = 'none'; c.globalAlpha = 1; c.drawImage(off, 0, 0, W, H); c.globalCompositeOperation = 'source-over';
+  // small type
+  const a0 = uu(t, CUE.lowest, .6) * (1 - uu(t, CUE.here, .5)); txt(c, 'AIR TEMPERATURE', 1210, 420, { font: 'Mono', w: 500, size: 20, sp: 4, align: 'left', a: a0, col: '#8fb6e8' }); txt(c, fmtT(v) + ' °C', 1210, 474, { font: 'Sora', w: 800, size: 46, align: 'left', a: a0 });
+  if (a0 > 0) { c.save(); c.globalAlpha = a0 * .6; c.strokeStyle = '#8fb6e8'; c.lineWidth = 1.5; c.beginPath(); c.moveTo(1040, 520); c.lineTo(1190, 440); c.stroke(); c.restore(); }
+  txt(c, 'LOWEST TEMPERATURE EVER RECORDED ON EARTH', 960, 232, { font: 'SoraL', w: 300, size: 24, sp: 11, a: uu(t, CUE.minus + .6, .7), col: '#cfe4ff' }); txt(c, 'VOSTOK STATION, ANTARCTICA  ·  21 JULY 1983', 960, 800, { font: 'Mono', w: 500, size: 22, sp: 5, a: uu(t, CUE.minus + 1.1, .7), col: '#7fd6ff' });
+});
+</script></body></html>

@@ -1,0 +1,54 @@
+<!doctype html><html><head><meta charset="utf-8"><link rel="stylesheet" href="/fonts.css">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script></head>
+<body><canvas id="out"></canvas><script type="module">
+// Engine 3: hologram globe. 70,000 light points placed from real coastline data, bloom, camera flies to the South Pole.
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { W, H, TAU, cl, lerp, EZ, uu, rng, CUE, tempAt, fmtT, stage, fonts, expose, txt } from '/common.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc); await fonts(['Grotesk', 'GroteskL', 'Mono']);
+const land = await (await fetch('/land.json')).json();
+// rasterise land to an equirectangular mask
+const MW = 2048, MH = 1024, mc = document.createElement('canvas'); mc.width = MW; mc.height = MH; const mg = mc.getContext('2d', { willReadFrequently: true }); mg.fillStyle = '#fff'; for (const p of land) { mg.beginPath(); p.forEach(([x, y], i) => { const px = (x + 180) / 360 * MW, py = (90 - y) / 180 * MH; i ? mg.lineTo(px, py) : mg.moveTo(px, py); }); mg.closePath(); mg.fill(); } const md = mg.getImageData(0, 0, MW, MH).data;
+const isLand = (lon, lat) => md[(Math.min(MH - 1, Math.floor((90 - lat) / 180 * MH)) * MW + Math.min(MW - 1, Math.floor((lon + 180) / 360 * MW))) * 4] > 128;
+const ll = (lon, lat, r = 1) => { const a = lon * Math.PI / 180, b = lat * Math.PI / 180; return new THREE.Vector3(r * Math.cos(b) * Math.sin(a), r * Math.sin(b), r * Math.cos(b) * Math.cos(a)); };
+const gl = new THREE.WebGLRenderer({ antialias: false, preserveDrawingBuffer: true }); gl.setSize(st.cv.width, st.cv.height, false); gl.setClearColor(0x01030a);
+const scene = new THREE.Scene(), cam = new THREE.PerspectiveCamera(30, 16 / 9, .05, 100), globe = new THREE.Group(); scene.add(globe);
+const R = rng(3), N = 150000, pos = [], colr = [], siz = [], cA = new THREE.Color(0x28d7ff), cI = new THREE.Color(0x8fd4ff), cO = new THREE.Color(0x12356e);
+for (let i = 0; i < N; i++) { const y = 1 - 2 * (i + .5) / N, r = Math.sqrt(1 - y * y), th = i * 2.399963229728653; const lat = Math.asin(y) * 180 / Math.PI, lon = ((th * 180 / Math.PI) % 360 + 540) % 360 - 180; const L = isLand(lon, lat), ant = lat < -60 && L; if (!L && R() > .16) continue; const p = ll(lon, lat, L ? (ant ? 1.012 : 1.004) : 1); pos.push(p.x, p.y, p.z); const c = ant ? cI : L ? cA : cO; colr.push(c.r, c.g, c.b); siz.push(ant ? 1.05 : L ? 1.0 : .7); }
+const pg = new THREE.BufferGeometry(); pg.setAttribute('position', new THREE.Float32BufferAttribute(pos, 3)); pg.setAttribute('color', new THREE.Float32BufferAttribute(colr, 3)); pg.setAttribute('sz', new THREE.Float32BufferAttribute(siz, 1));
+const pm = new THREE.ShaderMaterial({ transparent: true, depthWrite: false, blending: THREE.AdditiveBlending, uniforms: { px: { value: st.cv.height / 1080 }, T: { value: 0 } }, vertexShader: 'attribute float sz;attribute vec3 color;varying vec3 vc;varying float f;uniform float px,T;void main(){vec4 mv=modelViewMatrix*vec4(position,1.);vec3 n=normalize(normalMatrix*normalize(position));f=smoothstep(-.15,.35,n.z);vc=color*(.82+.18*sin(T*3.+position.y*40.+position.x*23.));gl_PointSize=sz*px*13./-mv.z;gl_Position=projectionMatrix*mv;}', fragmentShader: 'varying vec3 vc;varying float f;void main(){float d=length(gl_PointCoord-.5);if(d>.5)discard;gl_FragColor=vec4(vc*f*(1.-d*1.6)*.62,1.);}' }); globe.add(new THREE.Points(pg, pm));
+// graticule + coast outline of Antarctica
+const lm = new THREE.LineBasicMaterial({ color: 0x1b5fa8, transparent: true, opacity: .35, blending: THREE.AdditiveBlending, depthWrite: false }); for (let la = -75; la <= 75; la += 15) { const p = []; for (let lo = -180; lo <= 180; lo += 3) p.push(ll(lo, la, 1.001)); globe.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(p), lm)); } for (let lo = -180; lo < 180; lo += 15) { const p = []; for (let la = -90; la <= 90; la += 3) p.push(ll(lo, la, 1.001)); globe.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(p), lm)); }
+const big = land.reduce((a, b) => b.length > a.length && Math.min(...b.map(q => q[1])) < -80 ? b : a, []), cp = big.filter(q => q[1] > -89.5).map(([x, y]) => ll(x, y, 1.014)); globe.add(new THREE.Line(new THREE.BufferGeometry().setFromPoints(cp), new THREE.LineBasicMaterial({ color: 0x9ff0ff, transparent: true, opacity: .9, blending: THREE.AdditiveBlending })));
+globe.add(new THREE.Mesh(new THREE.SphereGeometry(.995, 64, 48), new THREE.MeshBasicMaterial({ color: 0x01040d })));
+const atm = new THREE.Mesh(new THREE.SphereGeometry(1.09, 64, 48), new THREE.ShaderMaterial({ transparent: true, side: THREE.BackSide, blending: THREE.AdditiveBlending, depthWrite: false, vertexShader: 'varying vec3 n;void main(){n=normalize(normalMatrix*normal);gl_Position=projectionMatrix*modelViewMatrix*vec4(position,1.);}', fragmentShader: 'varying vec3 n;void main(){float i=pow(.72-dot(n,vec3(0.,0.,-1.))*-1.,3.);gl_FragColor=vec4(.15,.6,1.,1.)*clamp(pow(1.-abs(n.z),3.),0.,1.)*.4;}' })); scene.add(atm);
+// Vostok: 78.46 S, 106.84 E
+const VP = ll(106.84, -78.46, 1.014), beam = new THREE.Mesh(new THREE.CylinderGeometry(.0022, .0022, 1, 6, 1, true), new THREE.MeshBasicMaterial({ color: 0xffc24a, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false })); globe.add(beam);
+const rings = []; for (let i = 0; i < 3; i++) { const r = new THREE.Mesh(new THREE.RingGeometry(.96, 1, 64), new THREE.MeshBasicMaterial({ color: 0xffc24a, transparent: true, side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false })); r.position.copy(VP); r.lookAt(VP.clone().multiplyScalar(2)); globe.add(r); rings.push(r); }
+const dotm = new THREE.Mesh(new THREE.SphereGeometry(.007, 12, 8), new THREE.MeshBasicMaterial({ color: 0xfff0c0 })); dotm.position.copy(VP); globe.add(dotm);
+// far stars
+{ const sp = []; for (let i = 0; i < 1800; i++) { const v = new THREE.Vector3(R() - .5, R() - .5, R() - .5).normalize().multiplyScalar(40); sp.push(v.x, v.y, v.z); } const g = new THREE.BufferGeometry(); g.setAttribute('position', new THREE.Float32BufferAttribute(sp, 3)); scene.add(new THREE.Points(g, new THREE.PointsMaterial({ color: 0x9fb8ff, size: 1.6 * st.cv.height / 1080, sizeAttenuation: false, transparent: true, opacity: .7 }))); }
+const comp = new EffectComposer(gl); comp.setSize(st.cv.width, st.cv.height); comp.addPass(new RenderPass(scene, cam)); comp.addPass(new UnrealBloomPass(new THREE.Vector2(st.cv.width, st.cv.height), .42, .55, .3)); comp.addPass(new OutputPass());
+const c = st.c, mono = (s, x, y, o = {}) => txt(c, s, x, y, { font: 'Mono', w: 500, size: 20, sp: 2.5, align: 'left', col: '#8fdcff', ...o });
+expose(st, t => {
+  pm.uniforms.T.value = t; const u = uu(t, 0, 4.6, EZ.io), u2 = uu(t, 3.2, 4.2, EZ.io);
+  // globe orientation: start on the Indian Ocean side, end looking down at East Antarctica
+  globe.rotation.set(0, 0, 0); globe.rotateX(lerp(-.25, -1.2, u)); globe.rotateY(lerp(-2.9, -106.84 * Math.PI / 180, u) + t * .012);
+  const d = lerp(5.6, 3.5, u) - .15 * u2, cx = lerp(-1.25, -.3, u), cy = lerp(.1, -.34, u); cam.position.set(cx, cy, d); cam.lookAt(cx, cy, 0);
+  const bu = uu(t, CUE.here - .25, .7), bh = .42 * bu; beam.position.copy(VP.clone().multiplyScalar(1 + bh / 2)); beam.scale.set(1, Math.max(bh, .0001), 1); beam.quaternion.setFromUnitVectors(new THREE.Vector3(0, 1, 0), VP.clone().normalize()); beam.material.opacity = bu;
+  rings.forEach((r, i) => { const ph = ((t - CUE.here) * .7 + i / 3) % 1; const s = .01 + ph * .085; r.scale.setScalar(t > CUE.here ? s : 0.0001); r.material.opacity = (1 - ph) * .9; }); dotm.scale.setScalar(bu * (1 + .3 * Math.sin(t * 8)));
+  comp.render(); c.drawImage(gl.domElement, 0, 0, W, H);
+  // marker label, projected
+  globe.updateMatrixWorld(); const tip = VP.clone().multiplyScalar(1 + bh).applyMatrix4(globe.matrixWorld).project(cam), tx = (tip.x * .5 + .5) * W, ty = (-tip.y * .5 + .5) * H, la = uu(t, CUE.here + .15, .5);
+  if (la > 0) { c.save(); c.globalAlpha = la; c.strokeStyle = '#ffc24a'; c.lineWidth = 2; c.beginPath(); c.moveTo(tx, ty); c.lineTo(tx + 40, ty - 46); c.lineTo(tx + 40 + 280 * la, ty - 46); c.stroke(); c.restore(); txt(c, 'VOSTOK STATION', tx + 46, ty - 60, { font: 'Grotesk', w: 700, size: 30, sp: 4, align: 'left', a: la, col: '#ffd98a' }); mono("78°27′S  106°50′E", tx + 46, ty - 16, { a: la, col: '#ffc24a', size: 19 }); mono('ELEVATION 3,488 M', tx + 46, ty + 12, { a: la, col: '#ffc24a', size: 19 }); }
+  // HUD
+  const v = tempAt(t), x = 150; c.save(); c.globalAlpha = uu(t, .2, .6); c.strokeStyle = 'rgba(120,220,255,.5)'; c.lineWidth = 2; c.beginPath(); c.moveTo(x, 250); c.lineTo(x, 620); c.stroke(); c.restore();
+  mono('SURFACE AIR TEMPERATURE', x + 28, 276, { a: uu(t, CUE.lowest, .5) }); mono('LOWEST EVER RECORDED ON EARTH', x + 28, 306, { a: uu(t, CUE.lowest + .3, .5), col: '#5aa8d8' });
+  const w1 = txt(c, fmtT(v), x + 22, 470, { font: 'Grotesk', w: 700, size: 170, align: 'left', a: uu(t, .3, .6), col: '#eaffff', glow: 34, glowCol: 'rgba(60,200,255,.9)' }); txt(c, '°C', x + 34 + w1, 400, { font: 'GroteskL', w: 400, size: 70, align: 'left', a: uu(t, .3, .6), col: '#5fd8ff' });
+  const bw = 520, f = cl((-20 - v) / 69.2); c.save(); c.globalAlpha = uu(t, .5, .6); c.fillStyle = 'rgba(120,220,255,.18)'; c.fillRect(x + 28, 520, bw, 8); c.shadowColor = '#3cc8ff'; c.shadowBlur = 16; c.fillStyle = '#9ff0ff'; c.fillRect(x + 28, 520, bw * f, 8); c.restore(); mono('21 JULY 1983', x + 28, 572, { a: uu(t, CUE.minus, .5) }); mono('REC ' + String(Math.floor(t * 30)).padStart(4, '0'), x + 28, 602, { a: uu(t, .5, .5), col: '#3f7fb0', size: 17 });
+  c.save(); c.globalAlpha = .07; c.fillStyle = '#9fe8ff'; for (let y = (t * 40) % 4; y < H; y += 4) c.fillRect(0, y, W, 1); c.restore();
+});
+</script></body></html>
