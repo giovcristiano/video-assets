@@ -211,6 +211,13 @@ Disclosure: this film is researched, written and assembled with Claude, which is
 - California lawsuit (S37, S38): filed 16 Nov 2026; nothing decided
 - Musk appeal (S26): announced, not decided
 
+**Render-day re-check, 25 Nov 2026 (searches plus the pages below; nothing in the narration changed):**
+**S40** OpenAI, "OpenAI raises $122 billion to accelerate the next phase of AI", 31 Mar 2026 — https://openai.com/index/accelerating-the-next-phase-ai/ — confirmed: "Today, we closed our latest funding round with $122 billion in committed capital at a post money valuation of $852 billion." (p9_06 is now confirmed by OpenAI itself, not only S28.)
+- **S41** Value Add Pulse, 14 Nov 2026 — https://valueaddvc.com/pulse/openai-15b-raise-1-25t-valuation-half-target-2026 — reported: CNBC (David Faber) reported on 12 Nov that OpenAI raised $15 billion at a $1.25 trillion valuation, "half the $30 billion it first sought"; "OpenAI has not announced the round"; unclear whether the $15B includes Bloomberg's $11B. The film's p9_09/p9_10 stay true as written (they are attributed to Bloomberg, 6 Nov, and $15B is still well short of the $30B target). Not added to the film.
+- The $150 billion in p8_03 (S26, NPR): other outlets' headlines in the search say the same ("Musk is seeking $150 billion in damages", Arab News; "Elon Musk Loses $150 Billion AI Lawsuit", Decrypt). The $134B in some headlines is the earlier damages estimate.
+- IPO: no public S-1 found; every result is the June confidential filing (S29, S30).
+- California's lawsuit: nothing decided found. The Pennsylvania AG's coalition letter (4 Aug 2026, https://www.attorneygeneral.gov/?p=10794) asked OpenAI to preserve documents and stop the testing; it predates the lawsuit and does not mention it. The film says only that California sued on 16 Nov, not that it was the first.
+
 ## Not used
 - The exact clock time of the 17 Nov 2023 post, and who voted for what: not in a fetched source.
 - Any reason for the 2020 departures to start Anthropic: S6 gives none.
