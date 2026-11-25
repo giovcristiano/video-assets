@@ -23,10 +23,10 @@ Set up: `git clone --depth 1 -b economics-of-x-kit <repo> /home/claude/eco`, run
 ## Films
 | Film | State | Length | File on the masters branch | sha256 |
 |---|---|---|---|---|
-| The Economics of Owning a McDonald's | delivered, new sound 25 Nov | 19:18 | `The-Economics-of-Owning-a-McDonalds_1080p.mp4` | `618513714069d60fceec654096434c477137e663a85d2151ccc14b8bbdc746c2` |
-| The Economics of Owning a Chick-fil-A | delivered, new sound 25 Nov | 19:44 | `The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4` | `fa99bcced2dc9fd16393a7cbde383ef9c7a7c7ce3d994a17f31a44cb9b7c028c` |
-| The Economics of Owning a 7-Eleven | delivered, new sound 25 Nov | 20:19 | `The-Economics-of-Owning-a-7-Eleven_1080p.mp4` | `fdcc2fca5a268e1aa957966b23592fcdd9c116d85517dd375f0c1db3c7b2ec19` |
-| The Economics of Owning a Hampton Inn | delivered, new sound 25 Nov | 19:01 | `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` | `e8a1b64f3e783a37326a5a3800cbbfd3d75384d3f57d32546c4fe66d1498b6ef` |
+| The Economics of Owning a McDonald's | delivered, new sound 25 Nov | 19:18 | `The-Economics-of-Owning-a-McDonalds_1080p.mp4` | `b7a9dff514f8cb3f5aff372ff85c0230482098020ae87fb55a5894f9bd46a500` |
+| The Economics of Owning a Chick-fil-A | delivered, new sound 25 Nov | 19:44 | `The-Economics-of-Owning-a-Chick-fil-A_1080p.mp4` | `d9f09d2b5c1227ec9d87095626332472cf1fb96de1ef8632ef263231123e6774` |
+| The Economics of Owning a 7-Eleven | delivered, new sound 25 Nov | 20:19 | `The-Economics-of-Owning-a-7-Eleven_1080p.mp4` | `e337a98b4a6a4b091913e4cb631bfb67807135b40f91eb865ed6f1ccb4127f49` |
+| The Economics of Owning a Hampton Inn | delivered, new sound 25 Nov | 19:01 | `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` | `8da7a3bfb0fcee67ad5b3b6b24c4ecfd3d70e4436ee4a88b4eb78fac9e1469a6` |
 
 ## The 7-Eleven film: delivered on 24 Nov 2026
 Finished the same evening it was paused: 20:19, 36,590 frames, on the masters branch, checked by pulling it back and comparing the checksum. Its tab is in the upload kit. Told to Gio: the 2026 franchise disclosure document was not read directly; the 52% and 50% charge rates in the worked examples are assumptions; nobody has listened to the takes end to end.
@@ -37,7 +37,7 @@ Gio has not yet reacted to any of the films. For the channel page he asked for p
 Gio's brief: "Fully independently create the next in depth video change nothing else." Subject picked from the ideas list (hotel). 19:01, 34,242 frames, on the masters branch, checked by streaming it back from GitHub and comparing the checksum. Its tab is first in the upload kit. Made with no Mac connected: photos through the cloud browser (`docs/tools_cloud/`), voice downloaded straight from ElevenLabs. Told to Gio: the one-go narration failed, so it is six takes; the franchise document was read through summaries; Hilton's own claims (67% of nights from Honors, 95% of EBITDA from fees, a 15% premium) came through a summary of its investor presentation; the worked hotel is our assumption and Hilton's 13% our estimate, both marked on screen; nobody listened to the mix.
 
 ## New sound (25 Nov 2026)
-Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING". All four films now have original ElevenLabs music (seven tracks per film), soft real-sound effects, the bed 23 LU under the voice ("50% quieter ... almost like a background", after he heard the first new mix and said it sounds good), master -16 LUFS. The picture did not change (video md5 checked). How it works, levels, ids: the first section of `NOTES.md`, code `engine/nt_remix.py` and `engine/film_remix.py`, tracks `music/`.
+Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING". All four films now have original ElevenLabs music (seven tracks per film, all in the Tycoon Media prompt pattern), soft real-sound effects, the bed 23 LU under the voice ("50% quieter ... almost like a background", after he heard the first new mix and said it sounds good), master -16 LUFS. The picture did not change (video md5 checked). How it works, levels, ids: the first section of `NOTES.md`, code `engine/nt_remix.py` and `engine/film_remix.py`, tracks `music/`.
 
 ## What comes next
 1. Wait for Gio's reaction or his next subject.

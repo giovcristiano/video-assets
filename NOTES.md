@@ -19,17 +19,17 @@ Gio, after watching all four: "All 4 videos are good except ONE thing - the audi
 - Master: one fixed gain to **-16 LUFS integrated**, then a look-ahead limiter (ceiling -2 dBFS). Finished files: -16.0 to -16.1 LUFS, true peak -0.9 to -1.9 dBFS, no silence over 1.5 s.
 - The music still cuts dead before each film's biggest lines (the same places as before) and comes back over 0.35 s.
 
-## State (final, 25 Nov 2026 afternoon)
-All four films have the new sound; the picture of each is bit-for-bit the old one (video stream md5 checked). Pushed to the masters branch (commit bdade6c) and every file downloaded back from GitHub: checksums match. Old local LFS copies pruned (GitHub keeps them in the history).
+## State (final, 25 Nov 2026, late afternoon)
+After the Tycoon Media reference Gio said to "recreate all 4 with new music": every one of the 28 tracks is now in the Tycoon prompt pattern (the first Hampton and McDonald's sets and C1 C4 C6 S3 S6 S7 were replaced on the same nodes, four at a time; ids in `music/tracks.json`). The picture of each film is bit-for-bit the old one (video stream md5 checked). Pushed to the masters branch (commit 6e4ffdd).
 | Film | Bytes | sha256 |
 |---|---|---|
-| McDonald's (19:18, 34,768 frames) | 992,610,779 | `618513714069d60fceec654096434c477137e663a85d2151ccc14b8bbdc746c2` |
-| Chick-fil-A (19:44, 35,529 frames) | 788,432,722 | `fa99bcced2dc9fd16393a7cbde383ef9c7a7c7ce3d994a17f31a44cb9b7c028c` |
-| 7-Eleven (20:19, 36,590 frames) | 931,300,827 | `fdcc2fca5a268e1aa957966b23592fcdd9c116d85517dd375f0c1db3c7b2ec19` |
-| Hampton Inn (19:01, 34,242 frames) | 691,030,397 | `e8a1b64f3e783a37326a5a3800cbbfd3d75384d3f57d32546c4fe66d1498b6ef` |
-- Kit artifact republished (version 1795579149-4b94) with these facts; `docs/master_facts/` updated.
-- The eight tracks that failed at first (C2 C3 C5 C7 S1 S2 S4 S5) were rewritten in the Tycoon Media prompt pattern and made with Gio's OK, four at a time: no failures.
-- Credits for the new sound: 79,650 for 28 music tracks and 102 for the six effects.
+| McDonald's (19:18, 34,768 frames) | 992,754,342 | `b7a9dff514f8cb3f5aff372ff85c0230482098020ae87fb55a5894f9bd46a500` |
+| Chick-fil-A (19:44, 35,529 frames) | 788,189,129 | `d9f09d2b5c1227ec9d87095626332472cf1fb96de1ef8632ef263231123e6774` |
+| 7-Eleven (20:19, 36,590 frames) | 931,608,213 | `e337a98b4a6a4b091913e4cb631bfb67807135b40f91eb865ed6f1ccb4127f49` |
+| Hampton Inn (19:01, 34,242 frames) | 691,518,339 | `8da7a3bfb0fcee67ad5b3b6b24c4ecfd3d70e4436ee4a88b4eb78fac9e1469a6` |
+- Measured on the finished files: -16.0 LUFS, true peak -1.8 to -1.9 dBFS, no silence over 1.5 s, the music in Trevor's pauses 23.7 to 24.1 dB under the speech.
+- Credits for the new sound: 135,525 for 48 music generations (28 tracks in the films) and 102 for the six effects.
+- Gio asked to share the quiet level and the music method with the other channels without forcing one style on them ("some channels for example sleepy sci fi have their own themes"): playbook proposals sent for Sleep Sci-Fi, earnd, Unexplained Atlas, Borderlines, Flamy Explains, Real Time AGI and On The Brink. Bookatory, Historomia and Tycoon Media have no saved playbook in this account, so they were not changed.
 - Gio asked that each new film be checked on its own: do not re-check or compare the earlier films every time.
 - For the next films (his words): "add even more real photos and even more animations specific to [the business] and less just numbers numbers".
 
@@ -45,7 +45,7 @@ Gio's brief: "Fully independently create the next in depth video change nothing 
 
 ## Delivered
 - Master `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` on `economics-of-x-masters`: 19:01, 1920x1080, 30 fps, 34,242 frames, AAC 320k 48 kHz, 689,299,098 bytes, sha256 `1708b9aaa1a755933b26e1a941c5100e3826c4ae89d18fe2b72dba77cf19aec7`. Pushed with Git LFS (commit b9f3a44 on the masters branch) and streamed back from GitHub: the checksum matches.
-- Kit: first tab of the kit page (artifact republished, version 1795562749-2064, then 1795568670-cf5c for the new-sound master facts; 354 caption cues, description 3,033 characters, tags 364, sources reply 9,763 characters, 55 photo credits, three thumbnails H01 to H03). The three older tabs were compared with the published copy: unchanged, except the channel page's release plan, which now names four films.
+- Kit: first tab of the kit page (artifact republished, version 1795562749-2064, then 1795568670-cf5c and later 1795581327-7d28 for the new-sound master facts; 354 caption cues, description 3,033 characters, tags 364, sources reply 9,763 characters, 55 photo credits, three thumbnails H01 to H03). The three older tabs were compared with the published copy: unchanged, except the channel page's release plan, which now names four films.
 
 ## Files
 - Script `engine/htl_script.py` (216 lines, about 2,780 words, 18 chapters a b c d q e f g h i j k l m n o p v). Sources `docs/sources_hampton.md` (with our own arithmetic at the end). Photo titles `docs/photo_titles_hampton.tsv`, credits `docs/photo_credits_hampton.tsv` (author and licence from the Commons API).
