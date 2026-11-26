@@ -2,6 +2,19 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Two-minute versions (26 Nov 2026)
+
+Gio picked styles 2, 3, 5 and 6 for 2-minute versions (Video 1, 1:14 to 3:19), asked for Style 4 again with real photographs, then for the same 2 minutes in the Tycoon Media channel's look. Sign in to GitHub first, open a link, then press the download button.
+
+- Style 2, dark documentary with framed real photos, 2:04: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style2_DarkDocumentary_2min_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style2_DarkDocumentary_2min_1080p.mp4)
+- Style 3, flat vector space, 2:04: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style3_FlatVectorSpace_2min_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style3_FlatVectorSpace_2min_1080p.mp4)
+- Style 5, real NASA photography, 2:04: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style5_RealSpacePhotos_2min_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style5_RealSpacePhotos_2min_1080p.mp4)
+- Style 6, bending 3D spacetime grid, 2:04: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style6_SpacetimeGrid_2min_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style6_SpacetimeGrid_2min_1080p.mp4)
+- Style 4 remade with real photographs, cinematic and letterboxed, 0:34: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style4_CinematicRealPhotos_34s_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/Style4_CinematicRealPhotos_34s_1080p.mp4)
+- Tycoon Media grammar (one real photograph per frame, quiet labels, type beats, the tracks and dial animations), 2:04: [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/TycoonMediaStyle_2min_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/TycoonMediaStyle_2min_1080p.mp4)
+
+Photo credits and the source photos are in `two-minute-styles/CREDITS.md` and `two-minute-styles/source-photos/`.
+
 ## Six styles on the same 34 seconds of Video 1 (26 Nov 2026)
 
 The passage is 1:50 to 2:24 of Video 1 (life lines, the signal, the track that lights up), same narration and music in all six. 2560x1440, 30 fps, CRF 10.

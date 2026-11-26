@@ -62,3 +62,10 @@ NASA imagery is public domain; Hubble and Webb images are credited NASA / ESA (/
 - `PIA23214`: Deep Space Network dish
 - `iss059e027932`: orbital dawn
 - `iss040e080833`: Earth by day from the ISS
+
+## Tycoon Media style (2 min)
+
+Uses photos already listed above plus stars6, window6 (below) and surf, crowd, mirror, reach, grip from the earlier samples.
+
+- `stars6_-wEFdRCG4IU.jpg`: photo by Robson Hatsukami Morgan, https://unsplash.com/photos/-wEFdRCG4IU
+- `window6_sWNMkst_070.jpg`: photo by Lucas, https://unsplash.com/photos/sWNMkst_070
