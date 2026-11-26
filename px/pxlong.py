@@ -293,6 +293,10 @@ def recolour_neptune(img):
 # ---------------------------------------------------------------- scenes
 # steps between updates (15 steps a second): every divisor of 360 keeps the loop exact
 DIV = {"Pulse": 15, "Boil": 5, "Wave": 3, "Corona": 3, "Flicker": 3, "Glitter": 2}
+FXCFG = {}
+for _p in filter(None, os.environ.get("FXCFG", "").split(",")):
+    FXCFG.update(json.load(open(_p)))      # per-video scene settings (see fx.json in each video folder)
+
 DIM = {"titan": 0.86, "venus_surface": 0.88, "sun_surface": 0.9, "parker": 0.9, "mars_sunset": 0.92, "sun": 0.95,
        "mercury_surface": 0.92, "venus_space": 0.94, "rings": 0.95,
        "bh_giant_star": 0.70, "eu_betelgeuse": 0.80, "eu_early_universe": 0.74, "eu_recombination": 0.80, "eu_hubble_telescope": 0.86, "eu_pale_dot": 0.86, "eu_alpha_cen": 0.86, "eu_proxima_planet": 0.92, "bh_binary": 0.88, "bh_gaia": 0.90, "bh_horizon": 0.92, "bh_globular": 0.94, "bh_elliptical": 0.94}
@@ -304,7 +308,7 @@ class Scene:
         img = load(name)
         if name == "neptune":
             img = recolour_neptune(img)
-        img *= DIM.get(name, 1.0)
+        img *= DIM.get(name, FXCFG.get(name, {}).get("dim", 1.0))
         self.img = img
         lum = img.mean(-1)
         r, g, b = img[..., 0], img[..., 1], img[..., 2]
@@ -627,6 +631,44 @@ class Scene:
                 fx += [Pulse(460, 165, 70, 70, (0.75, 0.5, 1.0), 0.03, 0.02, 0.3), Pulse(460, 165, 40, 40, (0.8, 0.6, 1.0), 0.02, 0.012, 0.5, 1.0)]
             elif name == "bh_farfuture":
                 fx += [Boil(blur((lum > 0.10) & (xx > 200)), 231, 0.08, w1=0.25, w2=0.6)]
+        cfg = FXCFG.get(name)
+        if cfg:
+            # Config-driven effects (added 27 Nov 2026). Canvas coordinates 640x360. Keys:
+            # sky: "all" or [[x0,y0,x1,y1],...] where stars may twinkle; nosky: rects removed from it;
+            # neb / warm: Boil strength on saturated (nebula) or warm-bright areas; glow: [[x,y,rx,ry,r,g,b,base,amp,w]];
+            # lamp: [[x,y]]; glitter: [[x0,y0,x1,y1]]; flicker: [[x0,y0,x1,y1,amp]]; wave: [[x0,y0,x1,y1,strength]];
+            # snow / bubbles: number of drifting specks (marine snow falls, bubbles rise); dim: brightness factor.
+            sat_ = img.max(-1) - img.min(-1)
+            bl_ = lambda m, s=2.0: cv2.GaussianBlur(m.astype(np.float32), (0, 0), s)
+            def rects_(rs):
+                m = np.zeros((GH, GW), bool)
+                for x0, y0, x1, y1 in rs:
+                    m[int(y0):int(y1), int(x0):int(x1)] = True
+                return m
+            sd = sum(map(ord, name))
+            if "sky" in cfg:
+                sky = None if cfg["sky"] == "all" else rects_(cfg["sky"])
+            if cfg.get("nosky"):
+                sky = (np.ones((GH, GW), bool) if sky is None else sky) & ~rects_(cfg["nosky"])
+            if cfg.get("neb"):
+                fx.append(Boil(bl_(np.clip((sat_ - 0.12) / 0.25, 0, 1) * np.clip((lum - 0.10) / 0.25, 0, 1)), sd + 1, cfg["neb"], w1=0.3, w2=0.7))
+            if cfg.get("warm"):
+                fx.append(Boil(bl_(np.clip(((r - b) - 0.10) / 0.25, 0, 1) * np.clip((lum - 0.18) / 0.25, 0, 1)), sd + 2, cfg["warm"], w1=0.35, w2=0.8))
+            for g in cfg.get("glow", []):
+                fx.append(Pulse(g[0], g[1], g[2], g[3], tuple(g[4:7]), g[7], g[8], g[9]))
+            for x, y in cfg.get("lamp", []):
+                fx += [Pulse(x, y, 5, 6, (1.0, 0.65, 0.25), 0.12, 0.04, 2.3, div=3), Pulse(x, y, 5, 6, (1.0, 0.65, 0.25), 0.0, 0.025, 5.1, 1.3, div=3),
+                       Pulse(x, y + 20, 90, 50, (1.0, 0.65, 0.3), 0.025, 0.007, 2.3, div=5)]
+            for i, rr in enumerate(cfg.get("glitter", [])):
+                fx.append(Glitter(img, rects_([rr]), sd + 10 + i, 0.06))
+            for i, rr in enumerate(cfg.get("flicker", [])):
+                fx.append(Flicker(rects_([rr[:4]]) & (lum > 0.2), sd + 20 + i, rr[4] if len(rr) > 4 else 0.3, (2.0, 5.0)))
+            for i, rr in enumerate(cfg.get("wave", [])):
+                fx.append(Wave(bl_(rects_([rr[:4]]) * (lum > 0.10), 3), rr[4], kx=TAU / 120, w=0.45, seed=sd + 30 + i))
+            if cfg.get("snow"):
+                fx.append(Particles(int(cfg["snow"]), sd + 40, (0, -10, GW, GH), (80, 100), (1.0, 2.6), (8, 12), (0.72, 0.82, 0.88), 1, (0, 0), 0.45))
+            if cfg.get("bubbles"):
+                fx.append(Particles(int(cfg["bubbles"]), sd + 41, (0, 60, GW, GH + 10), (262, 278), (2.0, 4.0), (6, 12), (0.8, 0.9, 1.0), 1, (0, 0), 0.5))
         self.fx = fx
         self.tw = Twinkle(img, seed, sky)
 
