@@ -44,8 +44,7 @@ The full list, with lengths, sizes and every direct download link, is in **`VIDE
 - **`captions/`:** an English .srt for each film. The timings still match, because no scene moved in the redesign.
 - **`content.py`, `build_kit.py`, `kit_template.html`, `kit_data.json`:** the source that builds the page.
 - **`TycoonMedia_Watermark_300.png`:** the video watermark.
-- **Live copy:** https://claude.ai/artifact/3B5mZgagspo3ng6jXtGtPE (private to you).
-  - That live copy still shows the 1080p names for Red Bull and Twitter. Use the `index.html` in this folder, or ask a new chat to republish it.
+- **Live copy:** https://claude.ai/artifact/3B5mZgagspo3ng6jXtGtPE (private to you). It was updated to Version 13 on 26 Nov, so Red Bull and Twitter point at the 1440p files there too.
 
 ### `3_thumbnails/`
 
