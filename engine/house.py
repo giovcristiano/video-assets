@@ -522,7 +522,7 @@ def draw(c, t):
 def cli(tag):
     SC.sort(key=lambda s: s[0])
     cmd = sys.argv[1]
-    fr = f'{ROOT}/{tag}/frames'
+    fr = f'{ROOT}/{tag}/' + os.environ.get('FRAMES', 'frames')
     os.makedirs(fr, exist_ok=True)
     if cmd == 'stills':
         ts = [float(x) for x in sys.argv[2].split(',')]

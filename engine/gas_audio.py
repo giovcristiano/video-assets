@@ -27,12 +27,16 @@ def voice():
         nz = x[np.abs(x) > 1e-4]
         g = target / np.sqrt(np.mean(nz ** 2))
         rep.append((take, round(db(nz), 1)))
-        for k in IDS:
+        for n_, k in enumerate(IDS):
             m = M[k]
-            if m['take'] != take:
+            if m['take'] != take or m.get('glue'):
                 continue
+            src1 = m['src1']
+            j = n_ + 1
+            while j < len(IDS) and M[IDS[j]].get('glue'):       # lines Trevor ran together are cut as one piece
+                src1 = M[IDS[j]]['src1']; j += 1
             a = max(int((m['src0'] - 0.06) * SR), 0)
-            b = min(int((m['src1'] + 0.16) * SR), len(x))
+            b = min(int((src1 + 0.16) * SR), len(x))
             seg = x[a:b] * g
             thr = 0.06 * np.max(np.abs(seg))
             on = int(np.argmax(np.abs(seg) > thr))

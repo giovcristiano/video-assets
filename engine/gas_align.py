@@ -1,7 +1,10 @@
-"""Where each line of the gas station script sits inside Trevor's take. Sentence starts come from the free ElevenLabs
-Scribe transcript (gas/stt/t1.json, word times); each start and end is then snapped to the energy profile of the take
-(Scribe pads its word ends). Writes gas/vo/align.json in the same shape as the other films."""
-import sys, json, re, subprocess
+"""Where each sentence of the gas station script sits inside Trevor's takes.
+Word times come from a transcript of each take (gas/stt/t<n>.json: ElevenLabs Scribe for takes 1 and 2, a local
+faster-whisper run for the rest, see gas_stt.py). Script words are matched to transcript words (numbers are written
+differently, so the match is by sequence, not word for word); each sentence boundary is then put on the longest quiet
+stretch of the take between the last matched word of one sentence and the first matched word of the next.
+Writes gas/vo/align.json in the same shape as the other films, and prints any sentence whose words were poorly matched."""
+import sys, json, re, subprocess, difflib
 import numpy as np
 sys.path.insert(0, '/home/claude/eco/engine')
 from gas_script import S, TAKES
@@ -21,80 +24,75 @@ def sentences(t):
 norm = lambda w: re.sub(r'[^a-z0-9]', '', w.lower())
 
 if __name__ == '__main__':
-    out = {}
+    out, poor = {}, []
     for take, pre in TAKES.items():
         x = load(f'{ROOT}/gas/trevor/gas_trevor_part{take}.mp3')
-        hop = SR // 200
-        env = np.sqrt(np.convolve(x ** 2, np.ones(hop * 2) / (hop * 2), 'same'))[::hop]
+        env = np.sqrt(np.convolve(x ** 2, np.ones(480) / 480, 'same'))[::240]      # 200 frames a second
         thr = 0.035 * np.percentile(env, 99)
         W = json.load(open(f'{ROOT}/gas/stt/t{take}.json'))
-        W = W['words'] if isinstance(W, dict) else W
-        W = [w for w in W if w.get('type', 'word') == 'word']
-        wi = 0
-        sents = []          # (line id, text, first word index, last word index)
+        W = [w for w in (W['words'] if isinstance(W, dict) else W) if w.get('type', 'word') == 'word' and norm(w['text'])]
+        sw, owner = [], []          # script words and the sentence each belongs to
+        sents = []
         for k, t in S:
             if k[0] not in pre:
                 continue
             for s in sentences(t):
-                ws = s.split()
-                assert norm(W[wi]['text']) == norm(ws[0]), (k, s, W[wi])
-                assert norm(W[wi + len(ws) - 1]['text']) == norm(ws[-1]), (k, s, W[wi + len(ws) - 1])
-                sents.append((k, s, wi, wi + len(ws) - 1))
-                wi += len(ws)
-        assert wi == len(W), (wi, len(W))
-        rows = []
-        for n, (k, s, a, b) in enumerate(sents):
-            t0 = W[a]['start']
-            nxt = W[sents[n + 1][2]]['start'] if n + 1 < len(sents) else len(x) / SR
-            # onset: first loud frame from 0.12 s before Scribe's start; end: last loud frame before the next sentence
-            i0 = max(int((t0 - 0.12) * 200), 0)
-            i1 = int(nxt * 200)
-            loud = np.nonzero(env[i0:i1] > thr)[0]
-            on = (i0 + loud[0]) / 200 if len(loud) else t0
-            # the sentence ends at the start of the longest quiet run before the next sentence's first word
-            seg = env[int(W[b]['start'] * 200):i1] > thr
-            end = nxt - 0.02
-            if len(seg):
-                last = np.nonzero(seg)[0]
-                # walk back from the next start to the last loud frame of this sentence's last word
-                j = len(seg) - 1
-                gap_start = None
-                q = ~seg
-                # longest quiet run
-                best, cur, cs = (0, None), 0, None
-                for i, v in enumerate(q):
-                    if v:
-                        cs = i if cur == 0 else cs
-                        cur += 1
-                        if cur > best[0]:
-                            best = (cur, cs)
-                    else:
-                        cur = 0
-                if best[1] is not None and best[0] >= 8:
-                    end = W[b]['start'] + best[1] / 200
-                    nxt_on = W[b]['start'] + (best[1] + best[0]) / 200
-                elif len(last):
-                    end = W[b]['start'] + (last[-1] + 1) / 200
-            rows.append([k, s, round(on, 3), round(end, 3)])
-        # a sentence starts where the quiet run before it ends
-        for n in range(1, len(rows)):
-            lo = int(rows[n - 1][3] * 200)
-            hi = int((rows[n][2] + 0.3) * 200)
-            lq = env[lo:hi] > thr
-            quiet = np.nonzero(~lq)[0]
-            if len(quiet):                      # the previous sentence really ends at the first quiet frame
-                q0 = quiet[0]
-                rows[n - 1][3] = round((lo + q0) / 200, 3)
-                loud = np.nonzero(lq[q0:])[0]
-                if len(loud):
-                    rows[n][2] = round((lo + q0 + loud[0]) / 200, 3)
-        for k, s, a, b in rows:
-            o = out.setdefault(k, dict(take=take, src0=a, src1=b, sent=[]))
-            o['src1'] = b
-            o['sent'].append(dict(src0=a, src1=b, text=s))
+                for w in s.split():
+                    if norm(w):
+                        sw.append(norm(w)); owner.append(len(sents))
+                sents.append((k, s))
+        tw_ = [norm(w['text']) for w in W]
+        sm = difflib.SequenceMatcher(None, sw, tw_, autojunk=False)
+        first, last, hits = {}, {}, {}
+        for a, b, n in sm.get_matching_blocks():
+            for i in range(n):
+                o = owner[a + i]
+                first.setdefault(o, b + i)
+                last[o] = b + i
+                hits[o] = hits.get(o, 0) + 1
+        nw = [sum(1 for o in owner if o == i) for i in range(len(sents))]
+        for i, (k, s) in enumerate(sents):
+            if hits.get(i, 0) < 0.5 * nw[i]:
+                poor.append((take, k, hits.get(i, 0), nw[i], s[:60]))
+        # boundaries
+        N = len(sents)
+        start, end = [0.0] * N, [0.0] * N
+        loud = np.nonzero(env > thr)[0]
+        start[0] = loud[0] / 200
+        end[-1] = (loud[-1] + 1) / 200
+        for i in range(N - 1):
+            # the gap lies between the last matched word of sentence i and the first matched word of sentence i+1
+            ia = max((last[j] for j in range(i, -1, -1) if j in last and j == i), default=None)
+            ib = min((first[j] for j in range(i + 1, N) if j in first and j == i + 1), default=None)
+            ta = W[ia]['start'] if ia is not None else (end[i - 1] if i else 0.0)
+            tb = W[ib]['start'] + 0.08 if ib is not None else None
+            if tb is None:      # next sentence had no matched first word: look ahead to the next matched word at all
+                nxt = min((first[j] for j in range(i + 1, N) if j in first), default=len(W) - 1)
+                tb = W[nxt]['start']
+            a_, b_ = int(ta * 200), int(tb * 200)
+            q = env[a_:b_] <= thr
+            best, cur, cs = (0, None), 0, None
+            for n_, v in enumerate(q):
+                if v:
+                    cs = n_ if cur == 0 else cs
+                    cur += 1
+                    if cur > best[0]:
+                        best = (cur, cs)
+                else:
+                    cur = 0
+            if best[1] is None:
+                mid = (ta + tb) / 2
+                end[i], start[i + 1] = mid, mid
+                poor.append((take, sents[i][0], 'no pause found before', sents[i + 1][1][:40]))
+            else:
+                end[i] = a_ / 200 + best[1] / 200
+                start[i + 1] = a_ / 200 + (best[1] + best[0]) / 200
+        for (k, s), a, b in zip(sents, start, end):
+            o = out.setdefault(k, dict(take=take, src0=round(a, 3), src1=round(b, 3), sent=[]))
+            o['src1'] = round(b, 3)
+            o['sent'].append(dict(src0=round(a, 3), src1=round(b, 3), text=s))
+        gaps = [start[i + 1] - end[i] for i in range(N - 1)]
+        print('take', take, len(sents), 'sentences', 'matched words %.0f%%' % (100 * sum(hits.values()) / max(len(sw), 1)), 'smallest pause %.2f' % min(gaps) if gaps else '', 'length %.1f' % (len(x) / SR), flush=True)
     json.dump(out, open(f'{ROOT}/gas/vo/align.json', 'w'), indent=0)
-    ks = list(out)
-    for i, k in enumerate(ks):
-        o = out[k]
-        gap = out[ks[i + 1]]['src0'] - o['src1'] if i + 1 < len(ks) else 0
-        print(k, '%.2f-%.2f' % (o['src0'], o['src1']), 'pause after %.2f' % gap, '|', ' / '.join('%.2f' % s['src0'] for s in o['sent'][1:]), '|', o['sent'][0]['text'][:40])
+    for p in poor:
+        print('  CHECK', p)
