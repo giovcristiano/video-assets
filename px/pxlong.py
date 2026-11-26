@@ -295,7 +295,7 @@ def recolour_neptune(img):
 DIV = {"Pulse": 15, "Boil": 5, "Wave": 3, "Corona": 3, "Flicker": 3, "Glitter": 2}
 DIM = {"titan": 0.86, "venus_surface": 0.88, "sun_surface": 0.9, "parker": 0.9, "mars_sunset": 0.92, "sun": 0.95,
        "mercury_surface": 0.92, "venus_space": 0.94, "rings": 0.95,
-       "bh_giant_star": 0.70, "bh_binary": 0.88, "bh_gaia": 0.90, "bh_horizon": 0.92, "bh_globular": 0.94, "bh_elliptical": 0.94}
+       "bh_giant_star": 0.70, "eu_betelgeuse": 0.80, "eu_early_universe": 0.74, "eu_recombination": 0.80, "eu_hubble_telescope": 0.86, "eu_pale_dot": 0.86, "eu_alpha_cen": 0.86, "eu_proxima_planet": 0.92, "bh_binary": 0.88, "bh_gaia": 0.90, "bh_horizon": 0.92, "bh_globular": 0.94, "bh_elliptical": 0.94}
 
 
 class Scene:
@@ -460,6 +460,84 @@ class Scene:
                    Pulse(249, 79, 16, 7, (0.85, 0.8, 1.0), 0.05, 0.035, 0.5),
                    Pulse(580, 233, 10, 10, (1.0, 0.95, 0.8), 0.06, 0.03, 0.6),
                    Glitter(img, (yy > 292) & (yy < 336) & (xx > 440), 302, 0.06)]
+        elif name.startswith("eu_"):
+            # Edge of the Universe stills (26 Nov 2026). Canvas coordinates (640x360).
+            sat = img.max(-1) - img.min(-1)
+            blur = lambda m, s=2.0: cv2.GaussianBlur(m.astype(np.float32), (0, 0), s)
+            neb = blur(np.clip((sat - 0.12) / 0.25, 0, 1) * np.clip((lum - 0.10) / 0.25, 0, 1))
+            warm = blur(np.clip(((r - b) - 0.10) / 0.25, 0, 1) * np.clip((lum - 0.18) / 0.25, 0, 1))
+            lamp = lambda x, y, k=0.13: [Pulse(x, y, 5, 6, (1.0, 0.65, 0.25), k, 0.04, 2.3, div=3),
+                                         Pulse(x, y, 5, 6, (1.0, 0.65, 0.25), 0.0, 0.025, 5.1, 1.3, div=3),
+                                         Pulse(x, y + 20, 90, 50, (1.0, 0.65, 0.3), 0.025, 0.007, 2.3, div=5)]
+            space_neb = {"eu_orion_nebula": 0.14, "eu_spiral_top": 0.10, "eu_orion_arm": 0.10, "eu_andromeda": 0.08,
+                         "eu_triangulum": 0.10, "eu_galaxy_rotation": 0.09, "eu_bullet": 0.12, "eu_cosmic_web": 0.12,
+                         "eu_first_galaxies": 0.12, "eu_first_stars": 0.12, "eu_laniakea": 0.10, "eu_virgo": 0.08,
+                         "eu_infinite": 0.07, "eu_lookback": 0.07, "eu_deep_field": 0.06, "eu_void": 0.08, "eu_cmb": 0.10,
+                         "eu_pleiades": 0.10, "eu_heliopause": 0.10, "eu_pale_dot": 0.06, "eu_star_colours": 0.06,
+                         "eu_stretched_light": 0.10, "eu_planck": 0.06}
+            if name in space_neb:
+                fx += [Boil(neb, sum(map(ord, name)) + 7, space_neb[name], w1=0.3, w2=0.7)]
+            if name == "eu_romer":
+                sky = (xx > 540) & (xx < 603) & (yy < 140); fx += lamp(596, 253)
+            elif name == "eu_lighthouse":
+                sky = (yy < 175) & ~((xx > 530) & (xx < 600)); fx += [Pulse(571, 69, 8, 8, (1.0, 0.85, 0.5), 0.12, 0.05, 1.3, div=3),
+                                                                       Pulse(480, 78, 110, 14, (1.0, 0.9, 0.6), 0.03, 0.02, 0.8, div=3),
+                                                                       Glitter(img, (yy > 200) & (xx < 420), 701, 0.06)]
+            elif name == "eu_plates":
+                sky = (xx < 70) & (yy < 190); fx += lamp(433, 60, 0.10) + [Pulse(353, 193, 40, 25, (1.0, 0.95, 0.8), 0.02, 0.01, 0.6, div=5)]
+            elif name == "eu_bread":
+                sky = (xx > 240) & (xx < 390) & (yy < 160); fx += lamp(433, 40, 0.10) + [Pulse(560, 133, 50, 45, (1.0, 0.55, 0.2), 0.05, 0.02, 1.1, div=3), Puffs(575, 105, period=8.0, seed=7)]
+            elif name == "eu_old_television":
+                sky = (xx > 437) & (xx < 610) & (yy < 118) & (lum < 0.3)
+                tv = np.zeros((GH, GW), np.float32); tv[127:220, 473:567] = 1
+                tv *= (lum > 0.25)
+                fx += [Flicker(tv.astype(bool), 711, 0.35, (2.0, 5.0)), Pulse(520, 175, 70, 60, (0.75, 0.8, 0.95), 0.03, 0.012, 1.7, div=3)] + lamp(363, 120, 0.06)
+            elif name == "eu_hooker":
+                sky = ((xx > 300) & (xx < 345) & (yy < 120)) | ((xx > 460) & (xx < 545) & (yy < 70))
+                fx += [Pulse(187, 293, 30, 22, (1.0, 0.25, 0.2), 0.05, 0.02, 0.6, div=5)]
+            elif name == "eu_galileo":
+                sky = (yy < 200) & (xx < 520); fx += lamp(567, 233, 0.10) + [Glitter(img, (yy > 200) & (yy < 245) & (xx > 150) & (xx < 330), 712, 0.06)]
+            elif name == "eu_mountwilson":
+                sky = (yy < 130) & ~((xx > 440) & (yy > 55)); fx += [Glitter(img, (yy > 225) & (yy < 290) & (xx < 270), 713, 0.08), Pulse(505, 110, 10, 8, (1.0, 0.85, 0.55), 0.06, 0.03, 0.7, div=5)]
+            elif name == "eu_horn_antenna":
+                sky = (yy < 160) & ~((xx > 285) & (xx < 560) & (yy < 215)); fx += [Pulse(580, 240, 8, 6, (1.0, 0.7, 0.35), 0.10, 0.04, 0.9, div=3)]
+            elif name == "eu_dust_lanes":
+                sky = yy < 255; mw = blur(np.clip((lum - 0.16) / 0.25, 0, 1) * (yy < 255)); fx += [Boil(mw, 714, 0.10, w1=0.3, w2=0.7)]
+            elif name == "eu_magellanic":
+                sky = (yy < 200) & ~((xx < 85) & (yy > 115)); fx += [Pulse(480, 80, 26, 22, (0.85, 0.9, 1.0), 0.05, 0.03, 0.5), Pulse(567, 133, 14, 12, (0.85, 0.9, 1.0), 0.05, 0.03, 0.5, 1.7),
+                                       Glitter(img, (yy > 232) & (yy < 300) & (xx > 70), 715, 0.06)]
+            elif name in ("eu_merger_sky", "eu_milkomeda"):
+                sky = (yy < 160) | ((xx > 115) & (xx < 540) & (yy < 200))
+                gal = blur(np.clip((lum - 0.18) / 0.3, 0, 1) * sky); fx += [Boil(gal, 716, 0.10, w1=0.3, w2=0.7), Glitter(img, (yy > 240) & (yy < 288) & (xx > 150) & (xx < 560), 717, 0.06)]
+            elif name == "eu_horizon_shells":
+                sky = yy < 100; mist = blur(np.clip((lum - 0.25) / 0.2, 0, 1) * (yy > 120) * (yy < 300), 3)
+                fx += [Pulse(480, 53, 14, 14, (0.9, 0.95, 1.0), 0.05, 0.03, 0.5), Wave(mist, 0.09, kx=TAU / 160, w=0.4, seed=718)]
+            elif name == "eu_proxima_planet":
+                sky = (yy < 170) & ~(np.hypot(xx - 487, yy - 80) < 80)
+                fx += [Pulse(487, 80, 90, 90, (1.0, 0.35, 0.2), 0.03, 0.02, 0.5), Boil(blur(np.hypot(xx - 487, yy - 80) < 76) * 0.6, 719, 0.10, w1=0.3, w2=0.6),
+                       ]
+            elif name == "eu_betelgeuse":
+                fx += [Boil(warm, 721, 0.22, w1=0.35, w2=0.8)]
+            elif name in ("eu_early_universe", "eu_recombination"):
+                fx += [Boil(warm, 722, 0.14, w1=0.3, w2=0.6)]
+            elif name == "eu_alpha_cen":
+                fx += [Boil(warm, 723, 0.18, w1=0.4, w2=0.9), Pulse(73, 57, 6, 6, (1.0, 0.4, 0.3), 0.06, 0.04, 0.6)]
+            elif name == "eu_sirius":
+                sky = np.hypot(xx - 453, yy - 147) > 88
+                fx += [Pulse(453, 147, 70, 70, (0.75, 0.85, 1.0), 0.04, 0.03, 0.6), Pulse(453, 147, 25, 25, (0.9, 0.95, 1.0), 0.05, 0.04, 1.1, 0.7)]
+            elif name == "eu_starfield":
+                fx += [Pulse(533, 120, 14, 14, (1.0, 0.85, 0.5), 0.05, 0.04, 0.6)]
+            elif name == "eu_earth_moon":
+                sky = (np.hypot(xx - 425, yy - 165) > 112) & (np.hypot(xx - 572, yy - 113) > 26)
+                fx += [Pulse(400, 220, 80, 80, (0.5, 0.7, 1.0), 0.04, 0.03, 0.5)]
+            elif name == "eu_hubble_telescope":
+                sky = (yy < 330 - 0.48 * xx) & ~((xx > 380) & (xx < 610) & (yy < 260))
+                fx += [Pulse(500, 280, 200, 90, (0.5, 0.7, 1.0), 0.03, 0.02, 0.5)]
+            elif name == "eu_jwst":
+                sky = ~((xx > 230) & (yy > 45))
+                fx += [Pulse(467, 107, 50, 50, (1.0, 0.8, 0.4), 0.03, 0.025, 0.6), Pulse(505, 75, 6, 6, (1.0, 0.95, 0.8), 0.10, 0.08, 1.3, div=3)]
+            elif name == "eu_redshift":
+                fx += [Pulse(467, 153, 30, 30, (0.9, 0.95, 1.0), 0.04, 0.03, 0.8)]
         # ---------------- Black Holes (2 h video, 25 Nov 2026)
         else:
             sat = img.max(-1) - img.min(-1)

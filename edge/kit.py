@@ -1,9 +1,9 @@
-"""Upload kit text files for the Black Holes video: captions, chapters, titles, description, tags,
+"""Upload kit text files for the Edge of the Universe video: captions, chapters, titles, description, tags,
 pinned comment. Reads timeline.json and scenes.json."""
 import json, os, re
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-KIT = "/home/claude/sleep/upload_kit/a-journey-to-the-black-holes"
+KIT = "/home/claude/sleep/upload_kit/a-journey-to-the-edge-of-the-universe"
 tl = json.load(open(os.path.join(HERE, "timeline.json")))
 sc = json.load(open(os.path.join(HERE, "scenes.json")))
 END = tl["end"]
@@ -93,24 +93,24 @@ def chapters():
     return txt
 
 
-TITLES = """A (main):    2 Hours of Black Hole Facts to Fall Asleep To | A Slow Journey to the Darkest Places in Space
-B (search):  Fall Asleep to Black Holes | 2 Hours of Calm Space Science for Sleep
-C (curious): Squeeze the Earth to the Size of a Marble and It Becomes a Black Hole | 2 Hours for Sleep
-Spare 1:     Black Holes, Told Slowly | 2 Hours of Relaxing Space Facts for Sleep
-Spare 2:     From Dark Stars to the Last Light in the Universe | Sleepy Space Science (2 Hours)
+TITLES = """A (main):    1 Hour 40 Minutes of Space Facts to Fall Asleep To | A Slow Journey to the Edge of the Universe
+B (search):  Fall Asleep to the Edge of the Universe | Calm Space Science for Sleep (1 Hour 40 Min)
+C (curious): Andromeda's Light Left Before Modern Humans Existed | Sleepy Journey to the Edge of the Universe
+Spare 1:     How Big Is the Universe? Told Slowly | 100 Minutes of Relaxing Space Facts for Sleep
+Spare 2:     From the Moon to the Oldest Light There Is | Sleepy Space Science (1 Hour 40 Minutes)
 """
 
-TAGS = ("black holes for sleep, black holes, space facts to fall asleep to, event horizon, sagittarius a*, m87, "
-        "event horizon telescope, hawking radiation, gravitational waves, ligo, cygnus x-1, gaia bh3, quasars, "
-        "science to fall asleep to, sleep science, sleepy science, fall asleep fast, bedtime stories for adults, "
-        "relaxing space documentary, calm narration, sleep documentary, pixel art, ambient sleep music, sleep sci-fi")
+TAGS = ("edge of the universe, observable universe, space facts to fall asleep to, universe for sleep, andromeda galaxy, "
+        "milky way, cosmic microwave background, james webb telescope, hubble deep field, big bang, dark matter, dark energy, "
+        "cosmic web, speed of light, voyager 1, science to fall asleep to, sleep science, sleepy science, fall asleep fast, "
+        "bedtime stories for adults, relaxing space documentary, calm narration, pixel art, ambient sleep music, sleep sci-fi")
 
 
 def description(chtxt):
     end = hms(END)
-    d = f"""Tonight, we drift slowly towards the darkest places in the universe. Squeeze the whole Earth down to the size of a marble and it would become a black hole: nothing about its weight would change, but not even light could climb away from it.
+    d = f"""Tonight, we travel slowly outwards, as far as anyone can go, to the edge of the universe. The faint smudge of the Andromeda galaxy on a dark night is light that set out two and a half million years ago, when our distant ancestors were only just learning to shape stone tools. Every time we look up, we are looking back in time.
 
-Get comfortable and let the night unfold: an English clergyman imagining dark stars by candlelight in 1783, how giant stars collapse, the black holes we found by the stars that circle them, the quiet giant at the heart of our galaxy, the first pictures of a black hole's shadow, the ripples in space from two black holes meeting, Hawking's faint glow, and the very long night at the end of time. The narration ends at {end}; soft music carries on to the two-hour mark so nothing wakes you.
+Get comfortable and let the night unfold: how we learned that light takes time, a drift past the Moon, the Sun and the planets to where Voyager 1 is now a full light day from home, the nearest stars, the great spiral of the Milky Way, the night we discovered other galaxies, the expanding universe and the cosmic web, Hubble and Webb looking back towards the first galaxies, the oldest light there is, dark matter and dark energy, whether the universe has an edge at all, and its long, gentle future. The narration ends at {end}; soft music carries on to the end so nothing wakes you.
 
 CHAPTERS
 {chtxt}
@@ -119,24 +119,24 @@ ABOUT SLEEP SCI-FI
 Science to fall asleep to. Long, gentle journeys through space and science, told slowly by a calm narrator over hand-animated pixel-art scenes and soft ambient music. Subscribe for new sleep stories, and sleep well.
 
 SOURCES
-NASA Science, Black Holes: science.nasa.gov/universe/black-holes
-Event Horizon Telescope (M87* in 2019, Sagittarius A* in 2022): eventhorizontelescope.org
-ESO, the star S2 near the black hole at the centre of the Milky Way (2018): eso.org/public/news/eso1825
-ESO, Gaia BH3, the most massive stellar black hole in our galaxy (2024): eso.org/public/news/eso2408
-LIGO, gravitational waves detected 100 years after Einstein's prediction (2016): ligo.caltech.edu/news/ligo20160211
-NASA Chandra and Webb, the black hole in the early galaxy UHZ1 (2023): chandra.harvard.edu/photo/2023/uhz1
-The Nobel Prize in Physics 2017 and 2020: nobelprize.org
-Michell 1784, Philosophical Transactions of the Royal Society (dark stars)
-Schmidt 1963, Nature (the quasar 3C 273)
-Hawking 1974, Nature (black holes give off a faint glow)
-Miller-Jones et al. 2021, Science (the mass and distance of Cygnus X-1)
-El-Badry et al. 2023, Monthly Notices of the Royal Astronomical Society (Gaia BH1)
-Gaia Collaboration, Panuzzo et al. 2024, Astronomy and Astrophysics (Gaia BH3)
+NASA Science, Universe: science.nasa.gov/universe
+NASA JPL, Voyager mission status: science.nasa.gov/mission/voyager
+NASA Hubble Deep Field (1995): science.nasa.gov/mission/hubble
+NASA James Webb Space Telescope: science.nasa.gov/mission/webb
+ESA Planck, the cosmic microwave background (2009 to 2013): esa.int/Science_Exploration/Space_Science/Planck
+NASA LAMBDA and COBE: lambda.gsfc.nasa.gov
+Tully et al. 2014, Nature (the Laniakea supercluster)
+Sawala et al. 2025, Nature Astronomy (the chance that the Milky Way and Andromeda merge)
+Leavitt and Pickering 1912, Harvard College Observatory Circular 173 (the period-luminosity relation)
+Hubble 1929, Proceedings of the National Academy of Sciences (the distance-velocity relation)
+Penzias and Wilson 1965, Astrophysical Journal (the cosmic microwave background)
+Rubin and Ford 1970, Astrophysical Journal (the rotation of the Andromeda galaxy)
+Riess et al. 1998 and Perlmutter et al. 1999 (the accelerating universe); The Nobel Prize in Physics 2011 and 2020: nobelprize.org
 
 CREDITS AND DISCLAIMER
-Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA, ESO or any space agency.
+Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA or any space agency.
 
-#sleep #space #blackholes
+#sleep #space #universe
 """
     open(os.path.join(KIT, "description.txt"), "w").write(d)
     return d
@@ -150,7 +150,7 @@ if __name__ == "__main__":
     open(os.path.join(KIT, "titles.txt"), "w").write(TITLES)
     open(os.path.join(KIT, "tags.txt"), "w").write(TAGS + "\n")
     open(os.path.join(KIT, "pinned_comment.txt"), "w").write(
-        "Where did you drift off tonight: John Michell's dark stars, the stars racing round the heart of our galaxy, or the long quiet night at the end of time? Tell me where you'd like to travel next. Sleep well.\n")
+        "Where did you drift off tonight: Voyager a light day from home, the night Andromeda became a galaxy, or the oldest light in the universe? Tell me where you'd like to travel next. Sleep well.\n")
     print("cues", n, "| description bytes", len(d.encode()), "| tags chars", len(TAGS))
     for line in TITLES.strip().splitlines():
         print(len(line.split(":", 1)[1].strip()), line)

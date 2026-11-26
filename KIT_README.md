@@ -43,3 +43,4 @@ Not in the zip (too big, rebuilt by the scripts): the scene loops, tails, narrat
 - Video 3, "A Journey to the Edge of the Universe": first 3:03 made and checked (edge/), on the masters branch as `sleep-scifi-3-edge-of-the-universe-first-3-min-v2.mp4`. New still: px/ai/edge_hill.png (65 in the library).
 - Rendering now happens on a rented vast.ai GPU box (SKILL.md section 14). Never leave keys or files on it.
 - The whole kit is also on GitHub: `giovcristiano/video-assets`, branch `sleep-scifi-kit`.
+- Video 3 finished: "A Journey to the Edge of the Universe", 1:40:00, on the masters branch as `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4` (sha256 2717de45...). Upload kit in upload_kit/a-journey-to-the-edge-of-the-universe/. 113 stills in the library now.
