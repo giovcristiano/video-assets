@@ -53,7 +53,7 @@ Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING"
 Ideas already given to him are at the bottom of this page.
 
 ## Gio's standing rules (his words where quoted)
-- Animations made for the business at least every 15 to 20 seconds, and no generic templates (no squares, plain bars, bare number cards): "every 15-20 seconds there's animations SPECIFICALLY MADE for the brand/company" (26 Nov 2026; skill section 22, model: the Software Works Discord sample).
+- Animations made for the business about every 30 seconds, real photos between them, no generic templates (no squares, plain bars, bare number cards). No source credits on screen under statistics. No text across the lines of a drawing. (26 Nov 2026; skill sections 1 and 22.)
 - Music 25.5 LU under the voice from film six: "make it 40% quieter" (26 Nov 2026).
 - Visuals are made by hand in code. No AI image or video generation unless he asks. ElevenLabs voices are fine.
 - Narration: "generate the full narration in one go instead of many separate clips".
