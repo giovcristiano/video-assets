@@ -2,6 +2,14 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## The locked look: Painted Pixel (26 Nov 2026)
+
+The reference for every new Transurfer video: painted pixel-art scenes, locked camera, animated events inside each scene. 1:10, Video 1 from 1:14 to 2:24.
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/PaintedPixel_LOCKED_reference_70s_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/two-minute-styles/PaintedPixel_LOCKED_reference_70s_1080p.mp4)
+- How to make more: `reality-bending/kit/build/pixel/PAINTED_PIXEL.md` on the `reality-bending-channel` branch.
+- Earlier passes kept for comparison: `PixelArtStyle_70s` (atmosphere only), `PixelArtAnimated_70s` (moving camera, rejected), `PixelArtAnimated_StillCamera_70s` (approved, before the cinema screen fix).
+
 ## Two-minute versions (26 Nov 2026)
 
 Gio picked styles 2, 3, 5 and 6 for 2-minute versions (Video 1, 1:14 to 3:19), asked for Style 4 again with real photographs, then for the same 2 minutes in the Tycoon Media channel's look. Sign in to GitHub first, open a link, then press the download button.
