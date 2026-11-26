@@ -4,7 +4,8 @@ usage: import gas_events; gas_events.EV -> list of (kind, t, extra)"""
 import sys
 sys.path.insert(0, '/home/claude/eco/engine')
 import house as Hs
-import gas_draw as D
+import gas_draw2 as D
+import sub_draw as SD
 
 EV = []
 
@@ -72,6 +73,12 @@ def _sign(t0, t_price, *a, **k):
         ev('marker', sl[0] + 0.3)
 
 
+def _meter(t0, rows, *a, **k):
+    for r in rows:
+        if r[2] - r[1] >= 0.3 and r[1] > t0:
+            ev('roll', r[1], r[2])
+
+
 def _pump(t0, segs, *a, **k):
     for i, sg in enumerate(segs):
         if sg[3] > t0 + 0.2:
@@ -91,22 +98,57 @@ def _pump(t0, segs, *a, **k):
     lf = k.get('left')
     if lf and lf[0] > t0 + 0.2:
         ev('land', lf[0] + 0.2)
+    mg = k.get('margin')
+    if mg:
+        ev('land', mg[0] + 0.2)
 
 
-def _share(t0, rows, *a, **k):
-    for (lab, pct, ti, te) in rows:
-        count(ti, te)
+def _stations(t0, total, t_lit, *a, **k):
+    if t_lit > t0:
+        ev('run', t_lit, 12)
+    mk = k.get('mark')
+    if mk:
+        ev('run', mk[0], 10)
 
 
-def _grid(t0, total, steps, *a, **k):
-    for i, (ts, kind, n) in enumerate(steps):
-        if ts > t0 + 0.2 or i == 0:
-            ev('run' if kind in ('lit', 'close') else 'marker', ts, 12)
+def _tanker(t0, t_fill, *a, **k):
+    ev('run', t_fill, 8)
+    ev('land', t_fill + 1.3)
 
 
-def _bars(t0, rows, *a, **k):
-    for i, r in enumerate(rows):
-        ev('lift', r[3], 64 + 3 * i)
+def _station(t0, *a, **k):
+    b = k.get('brand')
+    if b:
+        ev('soft', b[0], 64)
+    o = k.get('owner')
+    if o:
+        ev('marker', o[0])
+    for i, cl in enumerate(k.get('callouts') or ()):
+        ev('lift', cl[0], 62 + 3 * i)
+    for z in (k.get('zones') or ()):
+        ev('roll', z[0], z[1])
+    st = k.get('steps')
+    if st:
+        ev('run', st[0], 12)
+    f = k.get('figure')
+    if f:
+        ev('roll', f[0], f[1])
+
+
+def _reader(t0, phases, t_card, *a, **k):
+    ev('soft', t_card + 0.6, 70)
+    for p in phases:
+        ev('roll', p[0], p[1])
+
+
+def _shelf(t0, items, *a, **k):
+    for i, it in enumerate(items):
+        ev('lift', it[0], 64 + 3 * i)
+
+
+def _cups(t0, cups, *a, **k):
+    for cp in cups:
+        ev('roll', cp[2], cp[3])
 
 
 def _headline(outlet, date, lines, kl, key, t_in, t_mark, *a, **k):
@@ -115,15 +157,19 @@ def _headline(outlet, date, lines, kl, key, t_in, t_mark, *a, **k):
 
 
 wrap(D, 'sign_scene', _sign)
+wrap(D, 'meter_scene', _meter)
 wrap(D, 'pump_scene', _pump)
-wrap(D, 'share_scene', _share)
-wrap(D, 'grid_scene', _grid)
-wrap(D, 'bars_scene', _bars)
-wrap(D, 'headline_scene', _headline)
+wrap(D, 'stations_scene', _stations)
+wrap(D, 'tanker_scene', _tanker)
+wrap(D, 'station_scene', _station)
+wrap(D, 'reader_scene', _reader)
+wrap(D, 'shelf_scene', _shelf)
+wrap(D, 'cups_scene', _cups)
+wrap(SD, 'headline_scene', _headline)
 
 import gas          # noqa: E402  builds the scene list with the wrapped builders
 EV.sort(key=lambda e: e[1])
-EV = [e for i, e in enumerate(EV) if e not in EV[:i]]     # a scene added twice (cut away and back) reports its cues twice
+EV = [e for i, e in enumerate(EV) if e not in EV[:i]]
 if __name__ == '__main__':
     from collections import Counter
     print(len(EV), Counter(k for k, _, _ in EV))

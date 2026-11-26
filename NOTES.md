@@ -6,7 +6,15 @@ Five films, all delivered: **Subway** (18:15, 25 Nov, below), **Hampton Inn** (1
 
 Gio's brief (new chat, on his Mac): make videos in the new style; as a check, "create the first 3 minutes of the next video - you independently choose what the topic can be about", and "when you are done all videos go on git". Subject picked from the ideas list: gas station (the fuel makes the sales, the store makes the profit).
 
-## Delivered
+## Second cut (26 Nov 2026, late evening): the current one
+Gio on the first cut: "it looks too sloppy and there aren't enough animations specific to the company/game/brand", the squares are a generic template, the music "slightly too high, make it 40% quieter"; model: Software Works' Discord sample (skill section 22). Rebuilt with the same narration and timing:
+- `The-Economics-of-Owning-a-Gas-Station_first-3-minutes_v2_1080p.mp4` on `economics-of-x-masters` (commit 2b58e1b): 3:14.11, 5,823 frames, 132,078,758 bytes, sha256 `cdcf87326c783b9ce56439d5c0d52b88fd618bf5816cc6bf801315741a8655c7`, pulled back through LFS and matched. Copies on the Mac in `Desktop/FINALLY/nomicstube FINAL/` (plus a 720p phone copy).
+- New drawings `engine/gas_draw2.py` (solid panels): `sign_scene`, `meter_scene` (the pump's face counting gallons and dollars), `pump_scene` (now with `margin=`), `stations_scene` (123 small stations instead of squares), `tanker_scene` (80% as four of five compartments), `station_scene` (the forecourt from the road: brand and owner, what the margin pays for, fuel against the store, thirty steps to the door, a figure over the store), `reader_scene` (card fees on the card reader's screen), `shelf_scene`, `cups_scene`. `engine/gas_draw.py` is the first cut's set, kept for reference only.
+- `engine/gas.py`: 49 scenes, 29 photos, 20 business-specific animations, no squares, no bare number cards, no words cards. `engine/gas_events.py`: 47 cues.
+- Sound: `BED_LU` 25.5 in `nt_remix.py`. Measured: bed 25.5 under the voice while talking, 21.0 in pauses, phone check 25.5; master -16.1 LUFS, peak -1.9 dBFS.
+- Checked: stills of every scene before rendering, no empty stretch, 18 frames from the finished file. Not checked: nobody listened.
+
+## Delivered (first cut)
 - `The-Economics-of-Owning-a-Gas-Station_first-3-minutes_1080p.mp4` on `economics-of-x-masters` (commit c47a016): 3:14.11, 1920x1080, 30 fps, 5,823 frames, AAC 320k, 150,380,734 bytes, sha256 `0bb4c61da1051f5f029d374c4a491fa74994e1a94fb729e9e5465467fedb1b73`. Pulled back through Git LFS: checksum matches. A copy is in `Desktop/FINALLY/nomicstube FINAL/` on the Mac.
 - No upload kit, thumbnails or captions yet: this is a style check, not a release. The film goes on from line d07.
 
