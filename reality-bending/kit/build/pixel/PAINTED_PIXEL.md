@@ -34,8 +34,9 @@ The reference file is `two-minute-styles/PaintedPixel_LOCKED_reference_70s_MASTE
 5. **Stepped time.** Effects update 15 times a second inside a 30 fps video (`t = floor(g * 15) / 15`). That is what makes it feel like pixel animation and not a filter.
 6. **Scene changes** are an 8x8 Bayer dither dissolve, 1.4 s, centred 0.7 s before the cue. The video fades in from black over 1.2 s and out over 1.6 s, also dithered.
 7. **Pace.** About one scene every 9 seconds (8 scenes in 70 s). A scene may hold up to about 15 s if it has three or more timed events. Never less than 4 s.
-8. **No text on the pictures.** No captions and no labels. The title card and chapter cards are not built in this look yet (section 8).
+8. **No text at all.** No captions, no labels, no title card, no chapter cards. A pixel-type title and chapter card were tried on 26 Nov 2026 and Gio said: "No text/chapters like that they look ugly, just the animations". The title and chapter slots of the timeline get a wordless painted scene with its own events, timed to the card sound effect.
 9. **Everything in the channel skill that is not about the look still applies**: Declan Sage, the script rules, fact checks, the sound mix, 1440p CRF 10 masters on GitHub, no em dashes, nothing that can draw a copyright claim (AI-painted stills from ElevenLabs are ours to use; say in the description that the pictures are AI-painted and animated in code).
+10. **Music at half level.** Every video's music bed is 50% quieter than in the Neon-era mixes (x0.5, -6 dB; channel skill section 6).
 
 ## 3. How a scene is built
 
@@ -88,8 +89,21 @@ Cues come from the narration's word timings (the same forced-alignment timeline 
 2. Split each paragraph into scenes of about 9 s on sentence boundaries. For each scene write one line: what is in the painting, and the two or three events with the words that trigger them. The events come first: a scene with nothing that can happen in it is the wrong scene.
 3. Write all the prompts, fire all the stills, look at every one at 640x360, repaint the bad ones.
 4. Build the page chapter by chapter (one `FX` and `FX2` pair per scene). Check stills for every scene.
-5. Render in two halves per chapter or for the whole film, join, mux with the existing mix. Master: 2560x1440, 30 fps, CRF 10, AAC 384k. Make the 1080p copy with `flags=neighbor`.
+5. Render in two halves per chapter or for the whole film, join, mux with the half-music remix of the existing mix (channel skill section 6). Master: 2560x1440, 30 fps, CRF 10, AAC 384k. Make the 1080p copy with `flags=neighbor`.
 6. QA: frames at every cue show the event; no scene without an event; no text; nothing flat drawn on a painting; duration equals the audio. Then GitHub, direct links, and a 1080p copy in the chat.
+
+### 6A. How the five remakes were actually built (26 Nov 2026)
+
+All five existing videos were remade this way; the files are in `kit/build/pixel/fullvideo/` and each video's plans and stills under `painted-pixel/` on the masters branch.
+
+1. **Scenes.** `seg2.py TIMELINE OUTDIR` splits the narration timeline into scenes of about 9 s on sentence ends and merges anything under 4 s. Title and chapter-card slots get no picture of their own: the next scene starts at the card's time (no text, rule 8).
+2. **Scene sheet.** Three helpers write `sheet0-2.json` from `SHEET_BRIEF.md`: one painting per scene (Scene / Composition / Light clauses) and 2-3 events on exact cue words. Each video gets its own visual world (V1 libraries, railways, lakes; V2 branching rivers, labs, mirrored rooms; V3 fog, camera obscuras, shadow theatres; V4 server halls, grids, dioramas; V5 clocktowers, glaciers, star trails). No stills are shared between videos.
+3. **Paint.** `prep_paint.py` writes the prompts (fixed formula). Four helpers fire one `gpt-image-2.5-sunburst` call per still (`PAINT_BRIEF.md`), never retrying. About 190 credits a still; a 20-30 minute video is 100-180 stills (19-35k credits). Check every still at 640x360 for lettering, faces toward the camera, a second moon, or a recognisable character/logo. Repaint those, or blank a small region with its own background colour (a poster with an arcade alien was blanked in V4).
+4. **Event plans.** `grid.py` makes a gridded copy of each still. Helpers look at each one and write `specs/<idx>.json` in the format of `EVENT_SPEC.md`: atmosphere (stars, glints, breathing lamps) plus events of fixed types (glow, orbpath, rings, sweep, rotate, sparks, snow, lights, beam, shoot, flicker, bubble), all light or the painting's own pixels, keyed to cue words.
+5. **Build.** `build_gen.py PLAN FULL TIMELINE TOTAL` resolves every cue to its word time and writes `scenes.js` and `full.html` (the reference engine plus `gx.js`, the event interpreter). `crashcheck.py` evaluates a frame after every event and at the end of every scene; it must report 0 bad before rendering.
+6. **Audio.** The old mixes are split with Demucs (`htdemucs`, two stems, on the GPU) and rebuilt by `halfmix.py`: voice + 0.5 x bed, loudnorm -14 LUFS. The voice measured 15 dB over the bed before and 21-22 dB after.
+7. **Render** on the rented GPU box, inside `tmux` (a plain nohup job dies when the SSH session closes): `renderN.sh full FRAMES AUDIO OUT 96 40`. Keep at most 40 Chrome workers at once and `-threads 4` on each encoder; the container caps threads at about 15,600, and more workers fail with "Resource temporarily unavailable". About 14 minutes for 31 minutes of video.
+8. **QA and upload.** Check that the durations equal the audio, run blackdetect, and pull a frame sheet. Then `push_video.sh` splits masters over 2 GB, verifies the parts rejoin to the same sha256, and pushes with a temporary deploy key, retrying until the remote branch shows the commit. Delete the deploy key and wipe the machine afterwards (rented: never log in to anything there).
 
 ## 7. Restore
 
@@ -103,8 +117,8 @@ The folder is self-contained: it serves its own files, so it runs from wherever 
 
 ## 8. Not built yet (say so, do not pretend)
 
-- No full video exists in this look. Only the 70 s reference.
-- The title card and chapter cards in this look. Suggested and unapproved: a painted still with the title set in a pixel typeface on a dark dialog panel, as the Sleep Sci-Fi channel does. Show Gio one before using it.
+- (Done 26 Nov 2026) All five existing videos were remade in this look; see section 6A.
+- (Settled 26 Nov 2026) There are no title or chapter cards in this look: a pixel-type dialog-panel card was shown and rejected ("they look ugly, just the animations").
 - Thumbnails, profile picture and banner are still the Neon 2 set. Gio has said not to make thumbnails unless asked.
 - Painted character sprites (a figure that walks). Not tried. Wisps of light are the approved stand-in.
 - A per-video cue table generator. The reference uses hand-entered cue tables.

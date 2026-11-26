@@ -28,15 +28,12 @@ Use it as-is and read its README first. If neither is available, rebuild it from
 
 ## 0. Non-negotiables (read these first)
 
-- **Style.** Painted Pixel (section 5A): one AI-painted pixel-art still per scene (ElevenLabs `gpt-image-2.5-sunburst`), shown whole at 640x360 scaled x4, the camera locked, with two or three animated events inside each scene timed to the narration (reels turning, a message bubble flying off, lights running down rails, rings from a radio). Events are made of light or of the painting's own pixels; nothing flat and code-drawn is placed on a painting. Where section 5A disagrees with anything below about shots, devices, cards or cameras, section 5A wins. Neon 2 (section 5) is retired for new videos. Cosmic Geometry is retired. Gio keeps #2 Old Engraving and #9 Ink Wash for other channels; never use them here.
+- **Style.** Painted Pixel (section 5A): one AI-painted pixel-art still per scene (ElevenLabs `gpt-image-2.5-sunburst`), shown whole at 640x360 scaled x4, the camera locked, with two or three animated events inside each scene timed to the narration (reels turning, a message bubble flying off, lights running down rails, rings from a radio). Events are made of light or of the painting's own pixels; nothing flat and code-drawn is placed on a painting. Where section 5A disagrees with anything below about shots, devices, cards or cameras, section 5A wins. There are no title or chapter cards in Painted Pixel. Neon 2 (section 5) is retired for new videos. Cosmic Geometry is retired. Gio keeps #2 Old Engraving and #9 Ink Wash for other channels; never use them here.
 - **Voice.** ElevenLabs "Declan Sage – Wise, Deliberate, Captivating" on model `eleven_v4`.
 - **Must not look like AI slop or a template.** No stock-AI imagery, no generated photos, no AI video clips, no clip-art. The one kind of generated picture he approved is the painted pixel-art still of section 5A, made with its fixed prompt formula and animated in code; say in each video's description that the pictures are AI-painted and animated in code. Every shot is composed for its sentence, and no two videos share a visual world (YouTube won't pay on mass-produced, template-looking videos).
-- **No big on-screen words copied from the narration.** No burned-in subtitles and no kinetic typography. On-screen text is limited to:
-  - chapter cards;
-  - the title card;
-  - tiny labels of one to three words, numbers, names or years.
-- **Keep text away from the edges.** All text sits inside x 260–1660 and y 180–900 on a 1920×1080 canvas.
-- **Every chapter card gets its own line.** That is a short lowercase subtitle, typed on under the chapter title, and no two are the same.
+- **No text on screen, ever (26 Nov 2026).** No title card, no chapter cards, no labels, no subtitles, no kinetic typography. Gio saw a pixel-type title and chapter card on 26 Nov 2026 and said: "No text/chapters like that they look ugly, just the animations". The title and chapter slots in the timeline are filled with painted scenes and their animations (a short wordless "breath" scene that carries the title or card sound effect). Chapters live only in the YouTube description timestamps.
+- **Music 50% quieter, on every video (26 Nov 2026).** Gio: "For every single video, make the music 50% quieter. It's too loud right now." The whole non-voice bed (pads, textures, bells, sound effects) plays at half the amplitude it had in the Neon-era mixes (x0.5, -6 dB), so the voice sits about 19 dB over the bed while he speaks. This applies to the remakes of the five existing videos and to every new video (section 6).
+- **Order of work (26 Nov 2026).** Remake the five existing videos in Painted Pixel (V1, then V2 to V5) before making any new video. Before the full remakes, make a 2 to 3 minute test of the start of Video 1 for Gio to check that the right videos and the right look are being used, and wait for his OK.
 - **Vary the visual devices.** About one new shot every 5–8 s. Never the same device set in two shots in a row (`lint_neon.py` checks it). Every chapter gets its own motif.
 - **Animations always move and stay clean.**
   - Something is always slowly alive: drift, rotation, a breathing glow.
@@ -45,7 +42,7 @@ Use it as-is and read its README first. If neither is available, rebuild it from
 - **Sound stays in the background.**
   - Sound effects are never loud or weird.
   - Bells sit far behind the voice: quiet, low-passed and drenched in reverb.
-  - The voice is clearly on top, about 13 dB over the music bed while he speaks.
+  - The voice is clearly on top, about 19 dB over the music bed while he speaks (the bed is at half the old level; see "Music 50% quieter" above).
 - **Honest framing.**
   - Woo or self-help material is "a model, not physics", and the video says so.
   - Physics is explained properly, with the real disagreements left in.
@@ -364,9 +361,11 @@ seq('c5_2', [
 - High-pass the voice at 70 Hz.
 - Duck the music by about 45% under the voice, with a smoothed envelope.
 - High-pass the music at 40 Hz.
-- The voice should measure **about 13 dB over the bed while he speaks.** Measure only the frames where he is speaking.
+- **The bed is at half level (Gio, 26 Nov 2026: "make the music 50% quieter").** Multiply the whole non-voice bus (pads, textures, bells, sound effects) by 0.5 (-6 dB) relative to the gains listed above before the mix. The voice should measure **about 19 dB over the bed while he speaks** (it was 13 dB before). Measure only the frames where he is speaking.
 - Process the mix in blocks of about 60 s so it stays within memory.
 - Run loudnorm in **two passes to −14 LUFS integrated and −1.5 dBTP.**
+
+**Remixing the five existing videos at half music.** Their music was synthesised and only the finished mixes survive (V1 and V5 as FLAC in `audio/` on the masters branch, V2 to V4 inside their masters). Separate each mix into voice and bed with Demucs (`python3 -m demucs --two-stems=vocals -n htdemucs`, in blocks of a few minutes), then rebuild it as `voice + 0.5 x bed`, high-pass 70 Hz on the voice, and two-pass loudnorm to -14 LUFS / -1.5 dBTP. Check the voice-over-bed figure (about 19 dB) on speaking frames and listen to a minute before rendering. Keep the new mix next to the old one; never overwrite the original.
 
 ---
 
