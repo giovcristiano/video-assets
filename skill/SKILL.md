@@ -63,6 +63,8 @@ The style reference is `~/Desktop/FINALLY/UNEXATLAS FINAL/The Most Mysterious Is
 
 ## Formats (rotate between videos; don't repeat the same one twice in a row)
 
+Gio, 26 Nov 2026: "i kind of want deep dives now if you notice all of our videos are the same". **Deep dives (format 3) are the main format from now on**; use the other three for variety between them.
+
 1. **Countdown list**: the islands reference, with 10 to 12 entries of about 80 s each. Good for 15 to 20 minutes.
 2. **Chaptered investigation** (the default for 35 to 45 minutes): one theme split into 5 or 6 chapters by *kind* of mystery (e.g. "found by accident", "the city no one can read", "abandoned overnight", "under the sea", "still not found"). Each chapter has one long case of 5 to 7 minutes plus one or two shorter ones, with a cold open per chapter, chapter cards, and a recurring question that pays off at the end.
 3. **Single deep dive**: one mystery for 25 to 40 minutes, told as setting → discovery → evidence → each theory tested → verdict → what's still open.
