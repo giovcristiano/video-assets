@@ -90,8 +90,8 @@ P3 = [
  B('twenty', ['p3_12'], post=.6, flat=True, cues={'t': 'twenty years'},
    els=[Z('rw_stack', at=0, top='1990 to 2013', to=23, per=1, n=23, cols=12, runAt=['t', -1.0], dur=1.4, text='20+ years', s=170, sub='working together', subAt=['t', .4], note='One brick, one year')]),
  B('nice', ['p3_13'], post=.9, flat=True, cues={'n': 'nicest guy'}, els=[zc('tribute_nice', .05, marks=[('n', ['n', -.2])], w=1320, cap='David Baszucki, Roblox blog, 12 February 2013')]),
- B('line', ['p3_14'], post=.9, flat=True, cues={'d': 'audacity', 'e': 'capacity'}, bg=BG('k_inside_roblox_hq_offices_in_', b=.18, what='Roblox headquarters'),
-   els=[quote('“Dave’s Audacity of Vision\ncoupled with Erik’s [[Capacity to Deliver]].”', 'An early Roblox engineer, in the same post', at=['d', -.5], byAt=['e', 1.2], s=74)]),
+ B('line', ['p3_14'], post=.9, flat=True, cues={'d': 'audacity', 'e': 'capacity'}, bg=BG('k_inside_roblox_hq_offices_in_', b=.14, what=''),
+   els=[Z('zpair', at=.1, size=360, top=170, s=56, gap=170, items=[{'name': 'David Baszucki', 'role': '“Audacity of Vision”', 'at': ['d', -.6], 'photo': 'p_baszucki21', 'pos': '50% 22%'}, {'name': 'Erik Cassel', 'role': '“Capacity to Deliver”', 'at': ['e', -.6], 'photo': 'p_cassel', 'pos': '50% 20%'}])]),
  B('apparel', ['p3_15'], post=1.6, flat=True, cues={'a': 'apparel', 'p': 'proceeds'}, bg=BG('k_roblox_landscape_avatar_cust', b=.2, what='Roblox'),
    els=[Z('rb_prompt', at=.1, title='Catalog', q1='', item='Erik Cassel Apparel', q2='', pre='', price='', note='Proceeds go to Cancer Research · Roblox blog, February 2013', noteAt=['p', -.4], pressAt=['p', 1.2], done='Bought', doneTitle='Catalog')]),
 ]
