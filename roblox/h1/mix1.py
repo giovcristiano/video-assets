@@ -2,7 +2,8 @@
 Music: one original bed generated for this film on Gio's ElevenLabs account (eleven_music_v2_5, instrumental), music/rb_bed.mp3 (filtered from music/raw/rb_bed_raw.mp3).
 Sounds: the Mixkit effects the other films use, placed by the tags h1/build.py writes."""
 import os, sys
-os.environ['H1_TL'] = 'rs_p1'; sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+os.environ['H1_TL'] = 'rs_p1'; os.environ.setdefault('MUSIC_TRIM', '-4.84')   # 26 Nov, Gio: music 40% quieter (x0.6 = -4.44 dB) on top of the kit's -0.4
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mixlib
 from mixlib import *
 mixlib.MUS = mixlib.ROOT + '/music/'

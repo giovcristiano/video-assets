@@ -70,6 +70,19 @@ def auto_snd(els, mp=None):
         elif k == 'rb_bricks': o += [('type', _ref(e.get('typeAt', _shift(at, .2))), e.get('type', 2.6), 14)] + [('pop', _shift(b['at'], .32)) for b in e.get('items', [])]
         elif k == 'rb_url': o += [('ui', _ref(at))] + [x for it in e.get('items', []) for x in (('type', _ref(it['at']), it.get('type', .7), 12), ('pop', _shift(it['at'], it.get('type', .7) + .3)))]
         elif k == 'rb_days': o += [('ui', _ref(at))] + [('tick', _ref(w['at'])) for w in e.get('words', [])]
+        elif k == 'rw_stack': ra = e.get('runAt', _shift(at, .4)); d = e.get('dur', 1.8); o += [('roll', _ref(ra), _end(ra, d)), ('land', _shift(ra, d))] + [('pop', _shift(ra, d * q)) for q in (.15, .3, .45, .6, .75, .9)]
+        elif k == 'rw_obby': ga = e.get('goAt', _shift(at, .25)); o += [('whoosh1', _ref(ga)), ('land', _shift(ga, e.get('travel', 1.1)))]
+        elif k == 'rw_words': o += ([('type', _ref(e.get('typeAt', _shift(at, .2))), e.get('type', 4), 14)] if e.get('text') else []) + [('pop', _shift(b['at'], .34)) for b in e.get('items', [])]
+        elif k == 'rw_wall': fa = e.get('fillAt', _shift(at, .4)); o += [('ticks', _shift(fa, .34), 24, e.get('per', .085))] + [('tick', _ref(w['at'])) for w in e.get('words', [])]
+        elif k == 'rw_hud':
+            b = e.get('board') or {}; g = e.get('big')
+            o += [x for r in b.get('rows', []) if r.get('at') is not None for x in ((('roll', _ref(r['at']), _end(r['at'], r.get('dur', 1.2))), ('land', _shift(r['at'], r.get('dur', 1.2)))) if r.get('to') is not None else (('tick', _ref(r['at'])),))]
+            o += [('sub', _ref(r['outAt'])) for r in b.get('rows', []) if r.get('outAt') is not None] + [('msg', _ref(m['at'])) for m in e.get('chat', []) if m.get('at') is not None]
+            if g: ra = g.get('runAt', _shift(g.get('at'), .3)); o += [('roll', _ref(ra), _end(ra, g.get('dur', 1.6))), ('land', _shift(ra, g.get('dur', 1.6)))]
+        elif k == 'rb_page': na = e.get('numAt', _shift(at, 2)); o += [('ui', _ref(at)), ('type', _ref(e.get('titleAt', _shift(at, .3))), e.get('type', .9), 10), ('roll', _ref(na), _end(na, e.get('dur', 1.4))), ('land', _shift(na, e.get('dur', 1.4)))]
+        elif k == 'rb_prompt': ra = e.get('runAt', _shift(at, .3)); o += [('pop', _ref(at))] + ([('roll', _ref(ra), _end(ra, e.get('dur', 1.1))), ('land', _shift(ra, e.get('dur', 1.1)))] if e.get('to') is not None else []) + [('ui', _ref(e.get('pressAt', _shift(at, 2.4)))), ('coin', _shift(e.get('pressAt', _shift(at, 2.4)), .25))]
+        elif k == 'rb_ie': o += [('ui', _ref(at))] + [x for it in e.get('items', []) for x in (('type', _ref(it['at']), it.get('type', .7), 12), ('pop', _shift(it['at'], it.get('type', .7) + .3)))]
+        elif k == 'rb_mail6': o += [('paper', _shift(at, -.2)), ('type', _ref(e.get('typeAt', _shift(at, .5))), e.get('type', 1.6), 14)]
     if mp:
         o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if not p.get('quiet')] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not r.get('quiet')]   # quiet: already on screen from the scene before
     return o
@@ -79,7 +92,7 @@ def B(name, vo, els=(), cues=None, map=None, cam=None, flat=None, snd=(), bg=Non
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)
 def CH(n, title, q, hold=7.0, **kw):
-    return S(f'part{n}', hold=hold, enter='fade', post=.4, comp='rb_chapter', props={'n': n, 'title': title, 'q': q, **kw})
+    return S(f'part{n}', hold=hold, enter='fade', post=.4, comp='rw_chapter', props={'n': n, 'title': title, 'q': q, **kw})
 def shots_json():
     from PIL import Image
     import numpy as np

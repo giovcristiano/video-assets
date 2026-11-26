@@ -93,15 +93,24 @@ export const RbMail = ({t, c, ...e}) => { const at = A(c, e.at, .15); if (t < at
   </Center>; };
 
 // ---- the 2D physics lab. A workspace with a ground line; what happens in it depends on the mode.
-const LabFrame = ({t, at, title, children, note}) => { const k = eo5(seg(t, at, at + .55)); const X = 210, Y = 150, W = 1500, H = 760;
+const LabFrame = ({t, at, title, children, note}) => { const k = eo5(seg(t, at, at + .55)); const X = 150, Y = 96, W = 1620, H = 888; const F = 'Arial, Helvetica, sans-serif';
+  const tool = (i) => <div key={i} style={{width: 44, height: 44, background: '#dcdcdc', boxShadow: 'inset 2px 2px 0 #fff, inset -2px -2px 0 #808080', display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
+    {i === 0 ? <div style={{width: 22, height: 22, borderRadius: 11, border: '3px solid #222'}}/> : i === 1 ? <div style={{width: 22, height: 18, border: '3px solid #222'}}/> : i === 2 ? <div style={{width: 3, height: 26, background: '#222', transform: 'rotate(35deg)'}}/> : i === 3 ? <svg width="26" height="26"><polyline points="13,1 20,6 6,11 20,16 6,21 13,25" fill="none" stroke="#222" strokeWidth="2.5"/></svg> : i === 4 ? <div style={{width: 0, height: 0, borderLeft: '10px solid transparent', borderRight: '10px solid transparent', borderTop: '18px solid #222'}}/> : <div style={{width: 20, height: 3, background: '#222'}}/>}</div>;
   return <AbsoluteFill style={{opacity: clamp(k * 1.4), transform: `translateY(${(1 - k) * 22}px)`}}>
-    <div style={{position: 'absolute', left: X, top: Y, width: W, height: H, borderRadius: 14, overflow: 'hidden', background: '#eef0ea', boxShadow: '0 50px 120px rgba(0,0,0,.7)'}}>
-      <div style={{height: 54, background: '#cfd3cc', display: 'flex', alignItems: 'center', padding: '0 22px', gap: 14}}>{['#d5342a', '#f2c230', '#3fa34d'].map(q => <div key={q} style={{width: 15, height: 15, borderRadius: 8, background: q}}/>)}
-        <Tx s={24} w={600} c={'#3c4047'} style={{marginLeft: 14}}>{title}</Tx></div>
-      <svg width={W} height={H - 54} viewBox={`0 0 ${W} ${H - 54}`} style={{display: 'block'}}>
+    <div style={{position: 'absolute', left: X, top: Y, width: W, height: H, overflow: 'hidden', background: '#c0c0c0', boxShadow: '0 50px 120px rgba(0,0,0,.7), inset 2px 2px 0 #fff, 0 0 0 2px #000'}}>
+      <div style={{height: 46, background: '#000080', display: 'flex', alignItems: 'center', padding: '0 14px'}}><div style={{fontFamily: F, fontWeight: 700, fontSize: 24, color: '#fff', flex: 1}}>{title}</div>
+        {['_', '□', '×'].map(q => <div key={q} style={{width: 32, height: 30, marginLeft: 4, background: '#c0c0c0', boxShadow: 'inset 2px 2px 0 #fff, inset -2px -2px 0 #808080', fontFamily: F, fontWeight: 700, fontSize: 20, textAlign: 'center', lineHeight: '28px', color: '#000'}}>{q}</div>)}</div>
+      <div style={{height: 38, display: 'flex', alignItems: 'center', gap: 28, padding: '0 14px'}}>{['File', 'Edit', 'World', 'View', 'Object', 'Define', 'Measure', 'Window', 'Help'].map(m => <div key={m} style={{fontFamily: F, fontSize: 21, color: '#000'}}>{m}</div>)}
+        <div style={{flex: 1}}/>{['Run ▶', 'Reset'].map(m => <div key={m} style={{padding: '3px 16px', background: '#c0c0c0', boxShadow: 'inset 2px 2px 0 #fff, inset -2px -2px 0 #808080', fontFamily: F, fontWeight: 700, fontSize: 20, color: '#000'}}>{m}</div>)}</div>
+      <div style={{position: 'absolute', left: 8, top: 92, width: 96, display: 'grid', gridTemplateColumns: '44px 44px', gap: 4}}>{[0, 1, 2, 3, 4, 5, 1, 0].map((q, i) => tool(i < 6 ? q : q))}</div>
+      <div style={{position: 'absolute', left: 112, top: 88, width: 1500, height: 706, background: '#f4f6f0', boxShadow: 'inset 2px 2px 0 #808080'}}>
+      <svg width={1500} height={706} viewBox={`0 0 1500 706`} style={{display: 'block'}}>
         <defs><pattern id="labgrid" width="50" height="50" patternUnits="userSpaceOnUse"><path d="M50 0H0V50" fill="none" stroke="rgba(40,60,90,.09)" strokeWidth="1"/></pattern></defs>
-        <rect width={W} height={H - 54} fill="url(#labgrid)"/>{children}</svg></div>
-    {note && <div style={{position: 'absolute', right: 226, top: 876, ...fin(t, at + .6, .5)}}><Tx s={15} c={'rgba(40,44,52,.7)'}>{note}</Tx></div>}
+        <rect width={1500} height={706} fill="url(#labgrid)"/>{children}</svg></div>
+      <div style={{position: 'absolute', left: 112, right: 8, bottom: 8, height: 78, display: 'flex', alignItems: 'center', gap: 16}}>
+        <div style={{fontFamily: F, fontSize: 22, color: '#000'}}>Time</div><div style={{flex: 1, height: 22, background: '#fff', boxShadow: 'inset 2px 2px 0 #808080', position: 'relative'}}><div style={{position: 'absolute', left: `${((t - at) * 9) % 96}%`, top: 2, width: 26, height: 18, background: '#000080'}}/></div>
+        {note && <div style={{fontFamily: F, fontSize: 16, color: '#404040'}}>{note}</div>}</div>
+    </div>
   </AbsoluteFill>; };
 const GY = 600;   // the ground line inside the lab's drawing area (1500 x 706)
 const Ground = () => <><rect x={0} y={GY} width={1500} height={110} fill="#b9c2a8"/><line x1={0} y1={GY} x2={1500} y2={GY} stroke="#5d6b4c" strokeWidth={3}/></>;
@@ -149,7 +158,7 @@ export const RbTiles = ({t, c, ...e}) => { const at = A(c, e.at, .1); if (t < at
   return <AbsoluteFill>
     {order.map((i, o) => { const a = o === 0 ? at : ga + o * .045; const k = eo5(seg(t, a, a + .4)); if (k <= 0) return null; const x = X0 + (i % cols) * (w + g), y = Y0 + Math.floor(i / cols) * (h + g); const ph = (t + i * .37) * (2.2 + (i % 5) * .25); const by = Math.abs(Math.sin(ph)) * 70;
       return <div key={i} style={{position: 'absolute', left: x, top: y, width: w, height: h, borderRadius: 8, background: '#eef0ea', overflow: 'hidden', opacity: clamp(k * 1.4), transform: `scale(${lerp(.8, 1, k)})`, boxShadow: '0 12px 30px rgba(0,0,0,.5)'}}>
-        <div style={{height: 16, background: '#cfd3cc'}}/><div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 22, background: '#b9c2a8'}}/>
+        <div style={{height: 18, background: '#000080'}}/><div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 22, background: '#b9c2a8'}}/>
         <div style={{position: 'absolute', left: 30 + ((i * 53) % 110), bottom: 22 + by, width: 26, height: 26, borderRadius: i % 3 ? 13 : 3, background: [BR.red, BR.blue, BR.yellow, BR.green][i % 4]}}/></div>; })}
     <div style={{position: 'absolute', left: 0, width: 1920, top: Y0 + rows * (h + g) + 30, textAlign: 'center', ...up(t, A(c, e.labAt, ga + .8))}}><Tx s={64} w={700}>{rich(e.label)}</Tx>
       {e.sub && <Tx s={30} c={TH.sub} style={{marginTop: 12}}>{e.sub}</Tx>}</div>

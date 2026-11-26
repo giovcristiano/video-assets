@@ -5,8 +5,9 @@ import {clamp, seg, lerp} from './lib.jsx';
 import {T, fadeIn, Stage, Cam3} from './rskit.jsx';
 import {ED} from './ed.jsx';
 import {RBK, RbChapter} from './rbd.jsx';
+import {RWK, RwChapter} from './rbw.jsx';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
-const KIND = {...Object.fromEntries(Object.entries(ED).map(([k, C]) => [k, p => <C t={p.t} c={p.cues} sd={p.sd} e={p}/>])), ...Object.fromEntries(Object.entries(RBK).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>]))};
+const KIND = {...Object.fromEntries(Object.entries(ED).map(([k, C]) => [k, p => <C t={p.t} c={p.cues} sd={p.sd} e={p}/>])), ...Object.fromEntries(Object.entries({...RBK, ...RWK}).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>]))};
 const CAMS = [{z: [-40, 50], rx: [1.4, .3], ry: [-1.8, 1.1]}, {z: [20, 90], rx: [.7, 0], ry: [1.4, -1.1]}, {z: [40, -20], rx: [.3, 1.6], ry: [1.4, -1.4]}, {z: [-20, 60], rx: [1.6, .6], ry: [1.1, -1.8]}];
 const Backdrop = ({t, dur, c, bg}) => { const at = A(c, bg.at ?? 0); if (t < at) return null; const fo = bg.out != null ? 1 - seg(t, A(c, bg.out), A(c, bg.out) + .5) : 1; const o = seg(t, at, at + (bg.fade ?? .9)) * fo; if (o <= 0) return null;
   const zm = bg.zoom || [1.1, 1.0]; const z = lerp(zm[0], zm[1], clamp((t - at) / Math.max(1, dur - at)));
@@ -21,4 +22,4 @@ export const Board = ({t, dur, c, els = [], cam, seed = 0, flat, bg}) => { const
       return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}><K {...e} t={t} cues={c} sd={dur}/></div>; })}</Cam3>
   </Stage>; };
 const Black = () => <AbsoluteFill style={{background: '#000'}}/>;
-export const RST = {t: Board, rb_chapter: RbChapter, rs_black: Black};
+export const RST = {t: Board, rb_chapter: RbChapter, rw_chapter: RwChapter, rs_black: Black};
