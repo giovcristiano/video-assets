@@ -106,8 +106,8 @@ Quantum suicide and immortality (Wikipedia): https://en.wikipedia.org/wiki/Quant
 #ManyWorlds #QuantumPhysics #Multiverse"""
 V.append(dict(
     id="v2", short="Every Version", name="Every Version of You Already Exists (No, Seriously)", length="31:30", slot="Week 3",
-    file="Every_Version_of_You_Already_Exists_No_Seriously.mp4",
-    file_note="Only the 1080p preview exists (219 MB). It uploads fine, but a 1440p master gets YouTube's better encode. Still your call: exact quality in two halves, or one file of about 1.9 GB.",
+    file="Every_Version_of_You_Already_Exists_No_Seriously_NEON_MASTER_1440p.mp4",
+    file_note="Upload the Neon 2 1440p master: one file (1.80 GB), on GitHub in the masters branch, folder video2/. The 1080p copy is for watching.",
     srt="Every_Version_of_You_Already_Exists.srt",
     titles=[("A", "Every Version of You Already Exists (No, Seriously)", "The channel's own format. Put this in the Title box."),
             ("B", "The Many-Worlds Interpretation, Explained Properly", "The search title."),
@@ -161,8 +161,8 @@ The hollow-mask illusion and schizophrenia (UCL, 2009): https://www.ucl.ac.uk/ne
 #Neuroscience #Perception #OpticalIllusion"""
 V.append(dict(
     id="v3", short="Hallucinating", name="You're Hallucinating Reality Right Now (No, Seriously)", length="19:02", slot="Week 2",
-    file="Youre_Hallucinating_Reality_Right_Now_No_Seriously.mp4",
-    file_note="Only the 1080p file exists (149 MB). The 1440p master isn't rendered yet; at this length it fits in one file.",
+    file="Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON_MASTER_1440p.mp4",
+    file_note="Upload the Neon 2 1440p master: one file (1.56 GB), on GitHub in the masters branch, folder video3/. The 1080p copy is for watching.",
     srt="Youre_Hallucinating_Reality_Right_Now.srt",
     titles=[("A", "You're Hallucinating Reality Right Now (No, Seriously)", "The channel's own format. Put this in the Title box."),
             ("B", "Your Brain Isn't Seeing the World. It's Predicting It.", "The idea in one line."),

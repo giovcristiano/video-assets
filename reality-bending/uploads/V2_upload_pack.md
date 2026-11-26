@@ -1,8 +1,8 @@
 # Upload pack: Every Version of You Already Exists (No, Seriously)
 
-Length 31:30 · publish Week 3 · file `Every_Version_of_You_Already_Exists_No_Seriously.mp4`
+Length 31:30 · publish Week 3 · file `Every_Version_of_You_Already_Exists_No_Seriously_NEON_MASTER_1440p.mp4`
 
-Only the 1080p preview exists (219 MB). It uploads fine, but a 1440p master gets YouTube's better encode. Still your call: exact quality in two halves, or one file of about 1.9 GB.
+Upload the Neon 2 1440p master: one file (1.80 GB), on GitHub in the masters branch, folder video2/. The 1080p copy is for watching.
 
 ## Titles (A goes in the Title box; B and C are for the title A/B test)
 

@@ -1,6 +1,6 @@
 ---
 name: "the-transurfer-yt-channel-skill"
-description: "Use for anything on Gio's reality-bending / quantum YouTube channel \"The Transurfer\": ideas, scripts, Declan Sage voiceover, Neon 2 animation, music, render, thumbnails, profile picture, banner, uploads."
+description: "Use for anything on Gio's reality-bending / quantum YouTube channel \"The Transurfer\": ideas, scripts, Declan Sage voiceover, Painted Pixel animation (locked 26 Nov 2026), music, render, uploads."
 ---
 
 # The reality-bending channel: how every video is made
@@ -15,7 +15,7 @@ Five videos exist. Videos 1–4 were first made in the retired Cosmic Geometry s
 4. **You Might Be Living in a Simulation (No, Seriously).** About the simulation hypothesis. 19:54, 14 chapters. Made end to end without a script review because Gio said "make it good, just optimise for views and watch time… I trust you" (22 Nov 2026). Script doc: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC.
 5. **Time Doesn't Actually Exist (No, Seriously).** About the block universe and the problem of time. 17:40, 14 chapters, 2,406 words, 192 Neon 2 shots. Gio said "you genuinely choose everything and dont ask me to do anything" (23 Nov 2026), so the topic, script, voice and animation were all done without review. Script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, 13,914 credits.
 
-**The look is Neon 2** (section 5). Gio picked it from ten test styles and then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". Match the Neon 2 videos. Don't reinvent them.
+**The look is Painted Pixel, locked on 26 Nov 2026** (section 5A): painted pixel-art scenes, a locked camera, and animated events inside each scene. No full video exists in it yet: the five videos above are still their Neon 2 versions, and only a 70-second reference has been made. Every new video and every remake uses Painted Pixel. Neon 2 (section 5) was the look before it. Gio picked it from ten test styles and then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". That history matters for one reason: on 26 Nov 2026 he said of the Neon 2 films "its just not good", rejected about fifteen other looks in a day, and then locked Painted Pixel ("that's it, that's the style"). Match the Painted Pixel reference. Don't reinvent it, and don't go back to Neon 2 unless he asks.
 
 The working engine (the code for the animation, sound, render and thumbnails) travels two ways:
 
@@ -28,9 +28,9 @@ Use it as-is and read its README first. If neither is available, rebuild it from
 
 ## 0. Non-negotiables (read these first)
 
-- **Style.** Neon 2: glowing neon line art (cyan, magenta, gold, violet) on pure black, with a rigged stick-figure cast acting out every sentence, one visual world per video, and real 3D camera moves (section 5). Cosmic Geometry is retired. Gio keeps #2 Old Engraving and #9 Ink Wash for other channels; never use them here.
+- **Style.** Painted Pixel (section 5A): one AI-painted pixel-art still per scene (ElevenLabs `gpt-image-2.5-sunburst`), shown whole at 640x360 scaled x4, the camera locked, with two or three animated events inside each scene timed to the narration (reels turning, a message bubble flying off, lights running down rails, rings from a radio). Events are made of light or of the painting's own pixels; nothing flat and code-drawn is placed on a painting. Where section 5A disagrees with anything below about shots, devices, cards or cameras, section 5A wins. Neon 2 (section 5) is retired for new videos. Cosmic Geometry is retired. Gio keeps #2 Old Engraving and #9 Ink Wash for other channels; never use them here.
 - **Voice.** ElevenLabs "Declan Sage – Wise, Deliberate, Captivating" on model `eleven_v4`.
-- **Must not look like AI slop or a template.** No stock-AI imagery, no generated photos or video clips, no clip-art. Everything is drawn in code. Every shot is composed for its sentence, and no two videos share a visual world (YouTube won't pay on mass-produced, template-looking videos).
+- **Must not look like AI slop or a template.** No stock-AI imagery, no generated photos, no AI video clips, no clip-art. The one kind of generated picture he approved is the painted pixel-art still of section 5A, made with its fixed prompt formula and animated in code; say in each video's description that the pictures are AI-painted and animated in code. Every shot is composed for its sentence, and no two videos share a visual world (YouTube won't pay on mass-produced, template-looking videos).
 - **No big on-screen words copied from the narration.** No burned-in subtitles and no kinetic typography. On-screen text is limited to:
   - chapter cards;
   - the title card;
@@ -185,7 +185,47 @@ Keep a machine copy of the script too, for example a `*_script.py` that writes J
 
 ---
 
-## 5. Visual style: Neon 2
+## 5A. Visual style: Painted Pixel (the locked look, 26 Nov 2026)
+
+The full playbook, the prompt formula, the engine and the eight approved stills are in the kit at `kit/build/pixel/` (GitHub `giovcristiano/video-assets`, branch `reality-bending-channel`, folder `reality-bending/kit/build/pixel/`). Read `PAINTED_PIXEL.md` there first and copy the engine; rebuild from this section only if the kit is gone. The reference file is `two-minute-styles/PaintedPixel_LOCKED_reference_70s_MASTER_1440p.mp4` on the `reality-bending-masters` branch (70 s, Video 1 from 1:14 to 2:24).
+
+### How it was locked
+
+- He attached the Sleep Sci-Fi channel's skill and asked for a minute "like this, pixelated".
+- Painted stills with only twinkling stars and breathing glows: "can you try as ACTUAL animations not just like that".
+- Events inside the picture plus a slow camera scroll: "its perfect but the moving isnt good i mean ANIMATED effects like the wheel spinning the notifications, those are good, the actual SCREEN/video moving no."
+- Camera locked: "that's it, that's the style", with a close-up of the cinema screen, where a flat code-drawn figure and house sat on the painting: "Look here be careful".
+
+### The rules
+
+1. **One painted still per scene.** ElevenLabs `gpt-image-2.5-sunburst`, `generations_count: 1`, about 190 credits each, 1280x720, box-resized to 640x360. Fixed prompt: "Painted 16-bit pixel art scene, detailed hand-placed pixels, rich dithered shading, limited deep night palette of indigo, violet and teal with warm amber light, in the style of a classic 1990s adventure game background. Scene: ... Composition: wide 16:9, ... Light: dark overall, ... No text, no letters, no logos, no watermark, no border, no UI, no blur, no photorealism." Only the Scene, Composition and Light clauses change. A person is a small lone figure seen from behind. Ask for things that can be animated with light later (lamps, windows, a screen, a beam, glowing rails, water, stars, smoke, round reels, a radio dial).
+2. **The camera never moves.** No pan, zoom, scroll or push. The whole painting fills the frame, scaled exactly x4 with nearest neighbour to 2560x1440.
+3. **Every scene has events, not only atmosphere.** Twinkle and breathing glows are the floor. On top, two or three things happen on the narrator's words. From the reference: books lift off shelves and one flies out; a wisp of light travels each path at the fork; a message bubble types and flies out of the window, a second one fades and the phone dims; pulses run along the threads of a cosmic web; projector reels turn and speed up, the screen flickers and scratches, dust drifts in the beam; lights run down railway rails and sparks fall on one; rings go out from a radio and a star answers; a light travels up a rail to a house and its windows flare. Plan the events before painting: a scene with nothing that can happen in it is the wrong scene.
+4. **What an event may be made of.** Light (glows, orbs, wisps, sparks, rings, beams, flicker); the painting's own pixels moved (a round region rotated, rows shifted, a colour mask brightened); and tiny interface-like objects that are flat by nature (a message bubble with three dots, a book as a small block). Never a figure, building, vehicle or object drawn in flat code shapes on top of the painting: it reads as a cheap sticker. A second figure or object is painted into the still, or painted separately on a plain dark background and cut out. A person walking away is a wisp of light.
+5. **Stepped time.** Effects update 15 times a second inside a 30 fps video.
+6. **Scene changes** are an 8x8 Bayer dither dissolve of 1.4 s; the video dithers in from black over 1.2 s and out over 1.6 s.
+7. **Pace.** About one scene every 9 s (8 scenes in 70 s); up to about 15 s when a scene has three or more timed events; never under 4 s.
+8. **No text on the pictures.** No captions or labels.
+
+### Engine (in `kit/build/pixel/`)
+
+`pixel_ref.html` is one plain-canvas page: `stars` and `twinkle`, `glow`, `orb`, `ripple` (keep its strength at 0.5 to 0.6), `rot` (rotate a round painted region), `rect`, `px`, `shoot`, `walkers` (pulses along bright threads), `lerpP` (a point along a hand-placed path), colour masks, the Bayer dissolve. Each scene has an `FX` function for atmosphere and an `FX2` function for events, keyed to word cues from the narration timeline. `pxshot.py still` draws check frames, `render.sh` renders two halves in parallel and joins them, `prep.py` makes the 640x360 stills. The folder serves its own files, so it runs from wherever it is cloned.
+
+### Cost and time
+
+- The 70 s reference cost 1,523 credits (8 stills); narration and music were reused. It renders in about 2 minutes on two cores.
+- A 20-minute video at this pace needs about 137 stills, about 26,100 credits, plus about 16,000 for new narration. A remake of an existing video reuses its narration.
+
+### Not built yet
+
+- No full video in this look, only the reference.
+- The title card and chapter cards in this look (show him one before using it).
+- Painted character sprites that walk; wisps of light are the approved stand-in.
+- Thumbnails, profile picture and banner are still the Neon 2 set. He has said not to make thumbnails unless asked.
+
+---
+
+## 5. Visual style: Neon 2 (retired for new videos on 26 Nov 2026; kept as history and for the five existing files)
 
 **Neon 2 replaced Cosmic Geometry on 22–23 Nov 2026.** Gio tested ten styles, picked the neon look ("make all 4 videos like #1"), then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". Cosmic Geometry (thin gold and ice-blue lines on a nebula) is retired. Never make a new video in it, and treat old Cosmic files as history only.
 
@@ -398,7 +438,9 @@ Delete a video's chunks (by name, after asking Gio once per session) only after 
 
 ## 10. Feedback Gio has already given (don't repeat these mistakes)
 
-- "Not AI/slop-looking": everything drawn in code, no generated imagery.
+- "Not AI/slop-looking". Until 26 Nov 2026 that meant everything drawn in code; since then the approved exception is the painted pixel-art still of section 5A.
+- 26 Nov 2026, the day the look changed. Rejected in order: Neon and Cosmic Flat with real photos added, an Aperture-style cut ("its just not good"), six styles copied from successful channels (maths animation, dark documentary, flat vector, procedural cinematic space, NASA photos, spacetime grid), 2-minute versions of four of them, a cinematic cut made of real photographs, and the Tycoon Media grammar. None was picked. Painted Pixel was.
+- In Painted Pixel: a moving camera ("the actual SCREEN/video moving no"), atmosphere-only scenes ("ACTUAL animations"), and flat code-drawn figures or objects on a painting ("Look here be careful") were each sent back.
 - No big words on screen taken from the narration. No text near the edges.
 - Give every chapter card its own line.
 - Keep animations moving, clean and varied. Don't reuse the same device again and again.

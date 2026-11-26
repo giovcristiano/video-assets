@@ -1,8 +1,8 @@
 # Upload pack: You're Hallucinating Reality Right Now (No, Seriously)
 
-Length 19:02 · publish Week 2 · file `Youre_Hallucinating_Reality_Right_Now_No_Seriously.mp4`
+Length 19:02 · publish Week 2 · file `Youre_Hallucinating_Reality_Right_Now_No_Seriously_NEON_MASTER_1440p.mp4`
 
-Only the 1080p file exists (149 MB). The 1440p master isn't rendered yet; at this length it fits in one file.
+Upload the Neon 2 1440p master: one file (1.56 GB), on GitHub in the masters branch, folder video3/. The 1080p copy is for watching.
 
 ## Titles (A goes in the Title box; B and C are for the title A/B test)
 
