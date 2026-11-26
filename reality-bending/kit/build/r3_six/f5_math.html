@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>@font-face{font-family:'LM';src:url('/f5fonts/lmroman10-regular.otf')}@font-face{font-family:'LMI';src:url('/f5fonts/lmroman10-italic.otf')}html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="out"></canvas><script type="module">
+// Style C: mathematical animation on black (serif labels, coloured curves, everything transforms into the next thing)
+import { K, cl, lerp, TAU, E, uu, pop, win, rng, setup, expose } from '/f5.js';
+const S = setup(['40px LM', '40px LMI']); await S.ready; const c = S.c, sc = S.sc;
+const COL = ['#58C4DD', '#5CD0B3', '#83C167', '#F4B860', '#FC6255'], YEL = '#FFE84A', GREY = '#8a8f98', PINK = '#E48BD0';
+const txt = (s, x, y, o = {}) => { const a = o.a ?? 1; if (a <= .003) return 0; c.save(); c.globalAlpha *= a; c.font = `${o.size ?? 48}px ${o.it ? 'LMI' : 'LM'}`; c.textAlign = o.align ?? 'center'; c.textBaseline = 'alphabetic'; c.fillStyle = o.col ?? '#fff'; if (o.glow) { c.shadowColor = o.col ?? '#fff'; c.shadowBlur = o.glow * sc; } c.fillText(s, x, y); const w = c.measureText(s).width; c.restore(); return w; };
+// "write" a string: letters fade in left to right
+function wr(s, x, y, u, o = {}) { if (u <= 0) return; c.save(); c.font = `${o.size ?? 48}px ${o.it ? 'LMI' : 'LM'}`; const W = c.measureText(s).width; let x0 = (o.align ?? 'center') === 'center' ? x - W / 2 : o.align === 'right' ? x - W : x; c.textAlign = 'left'; c.fillStyle = o.col ?? '#fff'; const n = s.length; for (let i = 0; i < n; i++) { const a = cl((u * (n + 5) - i) / 5); if (a > 0) { c.globalAlpha = a * (o.a ?? 1); c.fillText(s[i], x0, y - 8 * (1 - E.o(a))); } x0 += c.measureText(s[i]).width; } c.restore(); }
+function curve(fn, x0, x1, p, col, w, a, glow = 0) { if (a <= .003 || p <= 0) return; c.save(); c.globalAlpha *= a; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; c.lineJoin = 'round'; if (glow) { c.shadowColor = col; c.shadowBlur = glow * sc; } c.beginPath(); const xe = lerp(x0, x1, cl(p)); for (let x = x0; x <= xe; x += 4) { const y = fn(x); x === x0 ? c.moveTo(x, y) : c.lineTo(x, y); } c.lineTo(xe, fn(xe)); c.stroke(); c.restore(); }
+function dot(x, y, r, col, a = 1, glow = 0) { if (a <= .003 || r <= 0) return; c.save(); c.globalAlpha *= a; if (glow) { c.shadowColor = col; c.shadowBlur = glow * sc; } c.fillStyle = col; c.beginPath(); c.arc(x, y, r, 0, TAU); c.fill(); c.restore(); }
+function seg(x0, y0, x1, y1, col, w, a = 1, dash) { if (a <= .003) return; c.save(); c.globalAlpha *= a; c.strokeStyle = col; c.lineWidth = w; c.lineCap = 'round'; if (dash) c.setLineDash(dash); c.beginPath(); c.moveTo(x0, y0); c.lineTo(x1, y1); c.stroke(); c.restore(); }
+function arrow(x0, y0, x1, y1, col, w, a = 1, p = 1) { if (a <= .003 || p <= 0) return; const ex = lerp(x0, x1, p), ey = lerp(y0, y1, p), an = Math.atan2(y1 - y0, x1 - x0); seg(x0, y0, ex, ey, col, w, a); c.save(); c.globalAlpha *= a; c.fillStyle = col; c.translate(ex, ey); c.rotate(an); c.beginPath(); c.moveTo(14, 0); c.lineTo(-8, 9); c.lineTo(-8, -9); c.fill(); c.restore(); }
+// ---------- the five life lines (scene 1) and the plot they turn into (scene 2)
+const XA = 240, XB = 1680, lineY = (i, x) => 250 + i * 135 + 26 * Math.sin(x * .006 * (1 + .13 * i) + i * 1.7) + 12 * Math.sin(x * .013 + i);
+const OY = 900, redY = x => 790 + 9 * Math.sin(x * .021) + 6 * Math.sin(x * .047 + 1), XS = [620, 860, 1100, 1340, 1560], TK = k => K.opp + k * .42;
+const goldY = (x, t) => { let y = 770; for (let k = 0; k < 5; k++) y -= E.o(cl((t - TK(k)) / .4)) * 85 * E.sm(cl((x - XS[k] + 40) / 80)); return y; };
+const R = rng(11), DOTS = []; for (let k = 0; k < 150; k++) DOTS.push({ i: k % 5, tx: 260 + R() * 1400, sx: 260 + R() * 1400, sy: 190 + R() * 700, d: R() * .8, d0: R() });
+function scene12(t) { const m = uu(t, 7.0, 1.0, E.io), out = 1 - uu(t, 16.5, .5);
+  if (out <= 0) return; c.save(); c.globalAlpha = out;
+  // dots: appear scattered, line up, then flow along their line
+  if (m < 1) for (const d of DOTS) { const ap = uu(t, K.similar - .1 + d.d0 * .9, .4), mv = E.io(cl((t - K.lineup - d.d) / 1.3)), flow = Math.max(0, t - K.tracks) * 90 * (.7 + .1 * d.i), x = XA + ((d.tx - XA + flow) % (XB - XA)), ty = lineY(d.i, x), px = lerp(d.sx, x, mv), py = lerp(d.sy + 6 * Math.sin(t * 1.3 + d.d0 * 9), ty, mv), ed = cl((x - XA) / 60) * cl((XB - x) / 60);
+    dot(px, py, 7, '#d8dce6', ap * (1 - mv) * (1 - m)); dot(px, py, 7, COL[d.i], ap * mv * (1 - m) * (t > K.tracks ? ed : 1)); }
+  // the lines themselves draw on, then three fade while two become the plot
+  for (let i = 0; i < 5; i++) { const p = uu(t, K.life - .1 + i * .08, 1.2, E.io), keep = i >= 3, fn = i === 3 ? (x => lerp(lineY(3, x), goldY(x, t), m)) : i === 4 ? (x => lerp(lineY(4, x), redY(x), m)) : (x => lineY(i, x)), x0 = lerp(XA, 360, keep ? m : 0), x1 = lerp(XB, 1640, keep ? m : 0);
+    curve(fn, x0, x1, p, COL[i], lerp(4, 6, keep ? m : 0), keep ? 1 : 1 - m); }
+  wr('life lines', 960, 168, uu(t, K.lines - .25, .7, E.lin ?? (x => x)) * 1, { size: 76, it: 1, a: 1 - m });
+  if (t > K.tracks && m < 1) for (let i = 0; i < 5; i++) { const a = uu(t, K.tracks + i * .06, .4) * (1 - m); arrow(XB + 8, lineY(i, XB), XB + 50, lineY(i, XB) + 1, COL[i], 4, a); }
+  // axes
+  if (m > 0) { const ax = E.o(m); arrow(360, OY, lerp(360, 1700, ax), OY, '#fff', 3, m); arrow(360, OY, 360, lerp(OY, 200, ax), '#fff', 3, m); txt('time', 1690, OY + 56, { size: 44, it: 1, a: m, col: '#cfd3da', align: 'right' }); txt('money', 380, 196, { size: 44, it: 1, a: m, col: '#cfd3da', align: 'left' });
+    wr('tight', 1500, 862, uu(t, K.tight - .2, .5), { size: 50, col: COL[4], it: 1 });
+    for (let k = 0; k < 5; k++) { const f = cl((t - (TK(k) - .55)) / .55); if (f > 0 && f < 1) dot(XS[k] + 40, lerp(150, goldY(XS[k] + 40, t), E.i(f)), 11, YEL, 1, 18); const fl = cl((t - TK(k)) / .5); if (fl > 0 && fl < 1) { c.save(); c.globalAlpha = (1 - fl) * out; c.strokeStyle = YEL; c.lineWidth = 3; c.beginPath(); c.arc(XS[k] + 40, goldY(XS[k] + 40, t), 12 + 44 * E.o(fl), 0, TAU); c.stroke(); c.restore(); } }
+    wr('opportunities', 1010, 300, uu(t, K.opp - .1, .7), { size: 56, col: COL[3], it: 1 });
+    // same you, different track
+    const X = 1210, ya = redY(X), yb = goldY(X, t), s1 = pop(t, K.same - .1, .4), dv = uu(t, K.different - .2, .6, E.io);
+    seg(X, ya - 16, X, lerp(ya - 16, yb + 16, dv), '#fff', 3, dv > 0 ? .8 : 0, [10, 12]);
+    dot(X, ya, 14 * s1, YEL, 1, 22); dot(X, yb, 14 * s1, YEL, 1, 22); txt('you', X + 34, ya + 16, { size: 50, col: YEL, it: 1, align: 'left', a: uu(t, K.you1 - .15, .3) }); txt('you', X + 34, yb + 16, { size: 50, col: YEL, it: 1, align: 'left', a: uu(t, K.you1 - .15, .3) });
+    wr('different track', X + 40, (ya + yb) / 2 + 16, uu(t, K.different - .05, .6), { size: 50, align: 'left' }); }
+  c.restore(); }
+// ---------- scene 3: track = f(?)  ->  f(you)
+function scene3(t) { const a = uu(t, K.so - .2, .4) * (1 - uu(t, K.thoughts - .35, .4)); if (a <= 0) return; c.save(); c.globalAlpha = a;
+  const size = 150, parts = [['track', 1, '#fff'], [' = ', 0, '#fff'], ['f', 1, '#fff'], ['(', 0, '#fff']], yq = uu(t, K.you - .12, .45, E.io); c.font = `${size}px LMI`; const wq = c.measureText('?').width, wy = c.measureText('you').width, wa = lerp(wq, wy, yq);
+  let W = wa; for (const p of parts) { c.font = `${size}px ${p[1] ? 'LMI' : 'LM'}`; p[3] = c.measureText(p[0]).width; W += p[3]; } c.font = `${size}px LM`; const wp = c.measureText(')').width; W += wp;
+  let x = 960 - W / 2, y = 590, k = 0; const u = uu(t, K.so, K.on - K.so + .3, x2 => x2);
+  for (const p of parts) { wr(p[0], x, y, cl(u * 5.6 - k), { size, it: p[1], align: 'left' }); x += p[3]; k++; }
+  const pulse = 1 + .12 * Math.sin((t - K.according) * 7) * win(t, K.according, K.you - .1, .3); c.save(); c.translate(x + wa / 2, y - 50); c.scale(pulse, pulse); txt('?', 0, 50, { size, it: 1, col: YEL, a: cl(u * 5.6 - 4) * (1 - yq) }); c.restore();
+  const ys = lerp(.6, 1, E.back(cl(yq))); c.save(); c.translate(x + wa / 2, y - 50); c.scale(ys, ys); txt('you', 0, 50, { size, it: 1, col: YEL, a: yq, glow: 40 * (1 - uu(t, K.you + .3, .8)) + 8 }); c.restore();
+  wr(')', x + wa, y, cl(u * 5.6 - 4.4), { size, align: 'left' });
+  c.restore(); }
+// ---------- scenes 4 and 5: three waves add into one signal; the signal is tuned to one line
+const WA = [46, 34, 26], WF = [.012, .021, .034], WC = [COL[0], COL[2], PINK], WN = ['thoughts', 'attitude', 'reactions'], WT = [K.thoughts, K.attitude, K.react];
+function scene45(t) { const a = uu(t, K.thoughts - .25, .4) * (1 - uu(t, K.END - .5, .5)); if (a <= 0) return; c.save(); c.globalAlpha = a;
+  const mg = uu(t, K.they, .75, E.io), g = uu(t, K.whatever - .25, .9, E.io), X0 = lerp(520, 150, g), X1 = lerp(1560, 850, g), YC = lerp(560, 380, g), amp = lerp(1, .8, g);
+  const P = t < K.whatever ? 0 : t < K.tuned + .35 ? lerp(.1, .68, E.io(cl((t - K.whatever) / (K.tuned + .35 - K.whatever)))) : .68, fm = t < K.whatever - .25 ? 1 : lerp(1, .6 + 1.2 * P, g);
+  const wv = (k, x) => WA[k] * amp * Math.sin((x - X0) * WF[k] * (1040 / (X1 - X0)) * fm - t * (2.2 + k * .9) + k * 1.3);
+  for (let k = 0; k < 3; k++) { const y = lerp(380 + k * 180, 560, mg), p = uu(t, WT[k] - .2, .8, E.io); curve(x => y + wv(k, x), X0, X1, p, WC[k], 5, 1 - mg); wr(WN[k], 470, 396 + k * 180, uu(t, WT[k] - .15, .5), { size: 54, it: 1, col: WC[k], align: 'right', a: 1 - mg }); }
+  if (mg > 0) { curve(x => YC + wv(0, x) + wv(1, x) + wv(2, x), X0, X1, 1, YEL, 6, mg, 14); wr('signal', lerp(960, 500, g), lerp(372, 236, g), uu(t, K.signal - .2, .5), { size: lerp(84, 60, g), it: 1, col: YEL }); }
+  if (g > 0) { c.save(); c.globalAlpha *= g; const NX0 = 150, NX1 = 850, NY = 640, TICK = [.18, .36, .52, .68, .86]; seg(NX0, NY, NX1, NY, '#fff', 3); TICK.forEach((q, i) => { const x = lerp(NX0, NX1, q); seg(x, NY - 14, x, NY + 14, COL[i], 5); });
+    txt('tuning', NX1, NY + 70, { size: 42, it: 1, col: '#cfd3da', align: 'right' }); const mx = lerp(NX0, NX1, P); seg(mx, NY - 26, mx, 500, YEL, 2, .5, [6, 8]); c.fillStyle = YEL; c.beginPath(); c.moveTo(mx, NY - 18); c.lineTo(mx - 15, NY - 46); c.lineTo(mx + 15, NY - 46); c.fill();
+    const lit = uu(t, K.lights - .2, .6);
+    for (let i = 0; i < 5; i++) { const fn = x => lineY(i, x * 1.3 - 900) * .86 + 60, blip = Math.exp(-Math.pow((P - TICK[i]) / .04, 2)), on = i === 3 ? lit : 0; curve(fn, 1040, 1790, uu(t, K.whatever - .1 + i * .06, .7, E.io), GREY, 3, .5 * (1 - on) * (1 - .6 * lit)); curve(fn, 1040, 1790, 1, COL[i], lerp(4, 9, on), Math.max(blip * .9 * (1 - lit), on), 10 + 26 * on);
+      if (i === 3) { const yu = pop(t, K.version - .1, .4), x = 1040 + ((t - K.version) * 150 % 750 + 750) % 750, ed = cl((x - 1040) / 50) * cl((1790 - x) / 50); dot(x, fn(x), 15 * yu, YEL, ed, 26); wr('physical reality', 1415, fn(1415) - 78, uu(t, K.physical - .25, .7), { size: 62 }); } }
+    c.restore(); }
+  c.restore(); }
+expose(S, t => { c.fillStyle = '#000'; c.fillRect(0, 0, 1920, 1080); scene12(t); scene3(t); scene45(t); const f = 1 - cl(t / .35); if (f > 0) { c.fillStyle = `rgba(0,0,0,${f})`; c.fillRect(0, 0, 1920, 1080); } });
+</script></body></html>

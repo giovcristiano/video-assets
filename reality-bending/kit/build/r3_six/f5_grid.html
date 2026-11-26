@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><style>@font-face{font-family:'IL';src:url('/apfonts/InterDisplay-Light.otf')}html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="out"></canvas><script type="module">
+// Style F: spacetime-grid physics visualisation. A glowing 3D grid that bends and ripples, coloured worldlines running across it, particles riding them.
+import * as THREE from 'three';
+import { EffectComposer } from 'three/addons/postprocessing/EffectComposer.js';
+import { RenderPass } from 'three/addons/postprocessing/RenderPass.js';
+import { UnrealBloomPass } from 'three/addons/postprocessing/UnrealBloomPass.js';
+import { OutputPass } from 'three/addons/postprocessing/OutputPass.js';
+import { K, cl, lerp, TAU, E, uu, pop, win, setup, expose } from '/f5.js';
+const S = setup(['30px IL']); await S.ready; const c = S.c, sc = S.sc, GW = Math.round(1920 * Math.min(sc, 1.34)), GH = Math.round(1080 * Math.min(sc, 1.34));
+const glc = document.createElement('canvas'); glc.width = GW; glc.height = GH; const R = new THREE.WebGLRenderer({ canvas: glc, antialias: true, preserveDrawingBuffer: true }); R.setPixelRatio(1); R.setSize(GW, GH, false); R.outputColorSpace = THREE.SRGBColorSpace;
+const SCN = new THREE.Scene(); SCN.background = new THREE.Color(0x02030a); SCN.fog = new THREE.Fog(0x02030a, 12, 40); const cam = new THREE.PerspectiveCamera(42, 16 / 9, .1, 120);
+const C = new EffectComposer(R); C.addPass(new RenderPass(SCN, cam)); C.addPass(new UnrealBloomPass(new THREE.Vector2(GW, GH), .7, .5, .1)); C.addPass(new OutputPass());
+const LX = i => (i - 2) * 2.2, LCOL = [0x4fd0e8, 0x5b8cff, 0xb07bff, 0xffc04a, 0xff5a6a], TKk = k => K.opp + k * .42, YZ = -2;
+let T = 0, youX = -2.2;
+function h(x, z) { let y = 0; for (let k = 0; k < 4; k++) { const a = E.o(cl((T - TKk(k)) / .6)) * (1 - uu(T, K.so, 1.5)); if (a > 0) { const dx = x - 2.2, dz = z - (-3 - k * 4.5); y -= a * 1.1 / (1 + (dx * dx + dz * dz) / .9); } }
+  if (T > K.they - .2) { const r = Math.hypot(x - youX, z - YZ), tt = T - (K.they - .2), front = cl((tt * 5 - r) / 2); y += front * .32 * Math.sin(3.2 * r - 7 * tt) * Math.exp(-r * .13) * cl(r / .8); }
+  const lit = uu(T, K.lights - .2, 1.0, E.io); if (lit > 0) y += lit * .7 * Math.exp(-Math.pow(x - 2.2, 2) / 1.2); return y; }
+// grid
+const SEG = []; for (let x = -13.2; x <= 13.21; x += .6) for (let z = 6; z > -30; z -= .3) SEG.push([x, z, x, z - .3]); for (let z = 6; z >= -30.01; z -= .6) for (let x = -13.2; x < 13.2; x += .3) SEG.push([x, z, x + .3, z]);
+const GP = new Float32Array(SEG.length * 6), GG = new THREE.BufferGeometry(); GG.setAttribute('position', new THREE.BufferAttribute(GP, 3)); const grid = new THREE.LineSegments(GG, new THREE.LineBasicMaterial({ color: 0x4a70ff, transparent: true, opacity: 1 })); SCN.add(grid);
+function updGrid() { for (let i = 0; i < SEG.length; i++) { const s = SEG[i]; GP[i * 6] = s[0]; GP[i * 6 + 1] = h(s[0], s[1]); GP[i * 6 + 2] = s[1]; GP[i * 6 + 3] = s[2]; GP[i * 6 + 4] = h(s[2], s[3]); GP[i * 6 + 5] = s[3]; } GG.attributes.position.needsUpdate = true; }
+// worldlines (tubes rebuilt every frame so they follow the surface), particles and the "you" spheres
+const LM = LCOL.map(col => new THREE.MeshBasicMaterial({ color: col })), TUBE = [null, null, null, null, null];
+function updLines() { for (let i = 0; i < 5; i++) { const p = uu(T, K.life - .2 + i * .1, 1.4, E.io); if (TUBE[i]) { SCN.remove(TUBE[i]); TUBE[i].geometry.dispose(); } if (p <= .01) { TUBE[i] = null; continue; } const pts = [], zEnd = lerp(6, -30, p); for (let z = 6; z >= zEnd; z -= .3) pts.push(new THREE.Vector3(LX(i), h(LX(i), z) + .04, z)); if (pts.length < 2) { TUBE[i] = null; continue; }
+    const lit = i === 3 ? uu(T, K.lights - .2, .8) : 0, dim = uu(T, K.lights - .2, .8), f1 = win(T, K.onone - .2, K.another - .3, .6), f3 = win(T, K.another - .2, K.same - .3, .6), foc = Math.max(f1, f3), on = (i === 1 ? f1 : 0) + (i === 3 ? f3 : 0); const m = LM[i]; const col = new THREE.Color(LCOL[i]); col.multiplyScalar(lerp(1, i === 3 ? 2.2 : .25, dim) * lerp(1, on > 0 ? 1.5 : .2, foc)); m.color.copy(col);
+    TUBE[i] = new THREE.Mesh(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(pts), pts.length * 2, lerp(.032, .075, lit), 6, false), m); SCN.add(TUBE[i]); } }
+const sph = (r, col) => new THREE.Mesh(new THREE.SphereGeometry(r, 24, 16), new THREE.MeshBasicMaterial({ color: col })), PART = [];
+for (let i = 0; i < 5; i++) for (let k = 0; k < 7; k++) { const m = sph(.09, LCOL[i]); SCN.add(m); PART.push([m, i, k]); }
+const you = sph(.3, 0xfff1cf), twin = sph(.3, 0xfff1cf), MASS = [0, 1, 2, 3].map(() => { const m = sph(.34, 0xffd27a); SCN.add(m); return m; }); SCN.add(you, twin);
+const kf = (t, ks) => { if (t <= ks[0][0]) return ks[0][1]; for (let i = 1; i < ks.length; i++) if (t <= ks[i][0]) { const u = E.io((t - ks[i - 1][0]) / (ks[i][0] - ks[i - 1][0])); return ks[i - 1][1].map((v, j) => lerp(v, ks[i][1][j], u)); } return ks[ks.length - 1][1]; };
+const CAMK = [[0, [0, 7.5, 13, 0, 0, -6]], [7.0, [0, 6, 11, 0, 0, -6]], [8.4, [-5.2, 2.3, 6, -2.2, 0, -8]], [10.2, [-4.8, 2.2, 5, -2.2, 0, -9]], [11.6, [5.6, 2.9, 5.5, 2.2, -.4, -8]], [13.8, [5.2, 2.7, 4, 2.2, -.4, -9]], [15.2, [0, 9, 8, 0, 0, -4]], [16.9, [0, 10, 8, 0, 0, -4]], [20.6, [0, 14, 7, 0, 0, -4]], [21.9, [1.6, 2.4, 2.6, -2.2, .3, -2]], [24, [2.2, 3.2, 3.6, -2.2, .2, -2]], [27.5, [4, 6, 7.5, -1, 0, -3]], [29.5, [0, 8.5, 10, 0, 0, -5]], [34.2, [1.2, 6.5, 8.5, 1, 0, -5]]];
+const CAPS = [[K.lines - .2, 7.0, 'LIFE LINES'], [K.money - .1, 10.2, 'MONEY: ALWAYS TIGHT'], [K.opp - .1, 13.8, 'OPPORTUNITIES'], [K.same - .1, K.different - .1, 'SAME YOU'], [K.different - .1, 16.7, 'SAME YOU.  DIFFERENT TRACK.'], [K.decides - .1, 20.9, 'WHAT DECIDES?'], [K.you - .05, 22.1, 'YOU'], [K.thoughts - .1, K.attitude - .1, 'THOUGHTS'], [K.attitude - .1, K.react - .1, 'ATTITUDE'], [K.react - .1, 26.1, 'REACTIONS'], [K.signal - .1, 28.9, 'SIGNAL'], [K.tuned - .1, 30.9, 'TUNED'], [K.physical - .1, 34.2, 'PHYSICAL REALITY']];
+expose(S, t => { T = t; youX = lerp(-2.2, 2.2, uu(t, K.tuned, K.lights - K.tuned + .2, E.io)); updGrid(); updLines();
+  for (const [m, i, k] of PART) { const p = uu(t, K.tracks - .3, .6), z = 6 - ((t * (2.2 + i * .25) + k * 5.2) % 36), base = i === 1 ? .6 : 1; m.visible = p > .01 && t < K.so + .5; m.position.set(LX(i), h(LX(i), z) + .14, z); m.scale.setScalar(p * base * (1 - uu(t, K.so - .5, 1))); }
+  MASS.forEach((m, k) => { const f = cl((t - (TKk(k) - .6)) / .6), a = (1 - uu(t, K.so, 1.2)); m.visible = f > 0 && a > .01; const z = -3 - k * 4.5; m.position.set(2.2, lerp(7, h(2.2, z) + .34, E.i(f)), z); m.scale.setScalar(a); });
+  const ya = pop(t, K.same - .15, .4), pulse = 1 + .12 * Math.sin(t * 6) * uu(t, K.they, .5); you.visible = ya > 0; you.position.set(youX, h(youX, YZ) + .34 + .5 * Math.sin(Math.PI * uu(t, K.tuned, K.lights - K.tuned + .2)), YZ); you.scale.setScalar(ya * pulse);
+  const ta = ya * (1 - uu(t, K.so - .2, .8)); twin.visible = ta > .01; twin.position.set(2.2, h(2.2, YZ) + .34, YZ); twin.scale.setScalar(ta);
+  const k = kf(t, CAMK); cam.position.set(k[0] + .15 * Math.sin(t * .5), k[1], k[2]); cam.lookAt(k[3], k[4], k[5]); C.render(); c.imageSmoothingQuality = 'high'; c.drawImage(glc, 0, 0, 1920, 1080);
+  const vg = c.createRadialGradient(960, 540, 480, 960, 540, 1200); vg.addColorStop(0, 'rgba(0,0,0,0)'); vg.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = vg; c.fillRect(0, 0, 1920, 1080);
+  { const bg = c.createLinearGradient(0, 820, 0, 1080); bg.addColorStop(0, 'rgba(0,0,0,0)'); bg.addColorStop(1, 'rgba(0,0,0,.85)'); c.fillStyle = bg; c.fillRect(0, 820, 1920, 260); } for (const [a, b, s] of CAPS) { const al = cl((t - a) / .4) * cl((b - t) / .3); if (al <= 0) continue; c.save(); c.globalAlpha = al * .95; c.font = '40px IL'; c.letterSpacing = '12px'; c.textAlign = 'center'; c.fillStyle = '#fff'; c.shadowColor = 'rgba(0,0,0,.9)'; c.shadowBlur = 16 * sc; c.fillText(s, 966, 960); c.restore(); }
+  const f = Math.max(1 - cl(t / .6), cl((t - (K.END - .6)) / .6)); if (f > 0) { c.fillStyle = `rgba(0,0,0,${f})`; c.fillRect(0, 0, 1920, 1080); } });
+</script></body></html>
