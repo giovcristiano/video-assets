@@ -28,7 +28,7 @@ EARND_MIN=1 ./make_hour.sh burger      # 90 s test of the whole one-hour structu
 python3 hourly.py songs                # only for the first five videos: builds their shared 24-song pool into audio_h/ (do this before their audio step)
 EARND_TEST=1 ./make_dinner.sh          # short test of the three-course video
 ./make_dinner.sh                       # the real three hours (about 50 min, about 1 GB)
-./split_for_chat.sh out_full/earnd-three-course-dinner.mp4     # parts under 400 MiB + JOIN.txt
+./split_for_chat.sh out_full/earnd-three-course-dinner-v4.mp4     # parts under 400 MiB + JOIN.txt
 python3 grid.py burger fx              # the still with a coordinate grid and its effects
 python3 cleanthumbs.py && python3 upload_kit/source/content.py && python3 upload_kit/source/build.py     # rebuild the whole upload kit
 python3 earnd_music.py guitar night    # measure palettes (Claude can't hear: numbers only)
