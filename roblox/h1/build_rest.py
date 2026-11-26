@@ -282,7 +282,7 @@ P9 = [
  B('payers', ['p9_11'], post=.7, flat=True, cues={'a': '127 million', 'b': '1.8 million'},
    els=[Z('rw_stack', at=0, top='Of 127 million daily users', to=70, per=1, n=70, cols=14, hi=1, sc=.8, runAt=.3, dur=1.4, text='1.8 million', s=170, sub='a day paid for anything', subAt=['b', .4], note='One brick in 70: about 1.4%')]),
  B('loss', ['p9_12'], post=.9, flat=True, cues={'l': 'lost more'},
-   els=[HUD(bg='world', dim=.5, big={'at': .1, 'runAt': ['l', -.5], 'to': 1065, 'pre': '-$', 'unit': 'M', 'dur': 1.1, 'top': 'Net loss, 2025', 'y': 400, 'c': '#ff7b72'})]),
+   els=[HUD(bg='world', dim=.5, big={'at': .1, 'runAt': ['l', -.5], 'to': 1.07, 'dec': 2, 'pre': '-$', 'unit': 'B', 'dur': 1.1, 'top': 'Net loss, 2025', 'y': 400, 'c': '#ff7b72'})]),
  B('share', ['p9_12b'], post=.7, flat=True, cues={'a': '3.4 percent', 'b': '3,065'},
    els=[Z('rw_stack', at=0, top='Roblox’s share of the global games market', to=60, per=1, n=60, cols=12, hi=2, sc=.9, runAt=.3, dur=1.2, text='3.4%', s=210, sub='by its own estimate · 3,065 employees', subAt=['b', -.5], note='End of 2025')]),
  B('bent', ['p9_13', 'p9_14'], gaps=[.6], post=.9, flat=True, cues={'bent': 'the line bent', 'n': '138 million', 'nine': 'nine percent', 'h': 'fifteen percent'},

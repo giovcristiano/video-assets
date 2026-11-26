@@ -30,3 +30,11 @@
 - 27 Nov, about 01:50: the Vast box went offline for an hour mid-render and the Mac's session scratch folder was wiped at the same time. Nothing was lost because the box came back intact, but the only copies of a night's work were there. From now on: push the project to GitHub at every milestone (script recorded, scenes built, before each long render).
 - The Mac's Desktop folder stalls on reads when the disk is nearly full. Work from the session scratch folder (`kit/`), sync code up with `up.sh`, never push generated files over the box's copies.
 - Render: `PAR=6 CONC=8 bash h1/final.sh` (mixes, renders every part in 600-frame chunks, keeps chunks that exist, joins, masters to -15.5 LUFS, prints chapter start times). Other chats share the box: do not kill processes there.
+
+## 27 Nov 2026: full film delivered
+- `The_Entire_Story_of_Roblox_1080p.mp4`: 20:06.9, 36,208 frames, 1080p30, -15.5 LUFS, true peak -1.3 dB, 0 decode errors, 1.0 GB. sha256 1f33048b...a30e29.
+- Where it is: release `roblox-full-film` on the private repo (the account's Git LFS budget is used up, so the film is a release file, not an LFS object on `tropicgames-masters`). `Roblox_full_preview.mp4` (720p, 28 MB) sits beside it.
+- Chapters: 0:00 cold open, 0:53 The Physics Lab, 3:08 Five Players, 6:03 The Handover, 7:54 Getting Paid, 9:49 Lockdown, 11:40 The Listing, 13:04 Oof, 13:55 The Report, 16:59 Bigger Than Itself.
+- Watched back on contact sheets (a frame every 5 s). One fix after the first full render: the 2025 loss read "-$1,065M" while the narrator says "more than a billion"; now "-$1.07B" (chunks p9 c04, c05 re-rendered). Rule: the unit on screen is the unit spoken.
+- Not checked by ear: pronunciation (Baszucki, Robux, Qatar) and how the music sits. Roblox's rules on using its press-kit art in videos were not read (Cloudflare blocks the page). Erik Cassel photo came from Gio and is not free-licensed.
+- Re-render one scene: change it, `H1_VOICE=vincent python h1/build.py <part>`, delete the chunk files that cover it in `rm/out/full/p<part>/`, run `h1/final.sh` again.
