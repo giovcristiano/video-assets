@@ -486,9 +486,9 @@ FILMS['wework']['sources'] = (
     'SOURCES\nThe We Company\'s Form S-1 (U.S. Securities and Exchange Commission, 14 August 2019); reporting by CNBC, Fortune, Bloomberg, NPR, AP (via PBS NewsHour and NY1), Axios and Quartz, '
     'credited on screen where used; Adam Neumann\'s 2026 interview on The Diary of a CEO, as reported by Fortune. Full source list with links: in the pinned comment thread.')
 
-# ---- Red Bull and Twitter to X (parts 1-10 each: cold open + chapter 1, chapters 2-9, the recap and outro)
+# ---- Red Bull and Twitter to X (the long cuts, parts 1-14 each: cold open + chapter 1, chapters 2-13, the recap and outro)
 def _newfilm(tree, pre):
-    P, L = parts(f'/home/claude/{tree}/rm/src/rs_p%d.json', range(1, 11))
+    P, L = parts(f'/home/claude/{tree}/rm/src/rs_p%d.json', range(1, 15))
     card1 = [x for x in P[0][1]['scenes'] if x['name'] == 'part1'][0]['start']
     src = [m.group(2).strip() for m in re.finditer(r'^- ([RT]\d+) (.+)$', open(f'/home/claude/{tree}/script/facts.md').read(), re.M)]
     ph = json.load(open(f'/home/claude/{tree}/h1/photos.json'))
@@ -513,7 +513,7 @@ rb_parts, rb_len, rb_card1, rb_src, rb_photo_list, _rbt, _rbb = _newfilm('redbul
 FILMS['redbull'] = dict(
     name='Red Bull', co='Red Bull', file='RedBull_full_1080p.mp4', bytes=_rbb, length=rb_len,
     timelines=rb_parts, cold='14 October 2012: a jump from 128,100 feet, paid for by a soft drink',
-    chapters=['1. The Tonic', '2. The Jet Lag', '3. The Can', '4. The Rumour', '5. The Teams', '6. The Jump', '7. The Wings', '8. The Heir', '9. After'], ch1_card=rb_card1,
+    chapters=['1. The Tonic', '2. The Jet Lag', '3. The Can', '4. The Spread', '5. The Rumour', '6. The Teams', '7. The Fall', '8. The Clubs', '9. The Jump', '10. The Wings', '11. The Yeti', '12. The Heir', '13. After'], ch1_card=rb_card1,
     titles=[('A', 'Red Bull\'s Founder Said Taste Was "of No Importance". It Sells Nearly 14 Billion Cans a Year.',
              'The quote is Dietrich Mateschitz to Bloomberg Businessweek (2011): "Taste is of no importance whatsoever." Red Bull says it sold nearly 14 billion cans in 2025. Pairs with B01 or B04.'),
             ('B', 'A Soft Drink Paid for a Jump From 128,100 Feet. Here Is Why.',
@@ -523,10 +523,11 @@ FILMS['redbull'] = dict(
     spares=['The Story of Red Bull', 'Red Bull: The Drink Was Only Half the Product'],
     hook=('On 14 October 2012, a man stepped off a capsule 128,100 feet above New Mexico, with more than 8 million live streams watching on YouTube. '
           'It was not paid for by a space agency. It was paid for by a soft drink, whose co-founder once said its taste was "of no importance whatsoever".\n\n'
-          'This is the story of Red Bull: a Thai tonic for labourers, an Austrian toothpaste salesman with jet lag, a small can at about $2, the rumour the company let run, '
-          'the French ban, two Formula One teams, the jump, the "gives you wings" lawsuit, the hit-and-run case that carries the family name, and nearly 14 billion cans a year.'),
+          'This is the story of Red Bull: a Thai tonic for labourers, an Austrian toothpaste salesman with jet lag, a small can at about $2, how it spread from Austrian ski bars to 178 countries, '
+          'the rumour the company let run, the French ban, two Formula One teams and what happened to the one that kept winning, the football clubs, the jump, the "gives you wings" lawsuit, '
+          'the hit-and-run case that carries the family name, and nearly 14 billion cans a year.'),
     music=('original', []), macleod=[],
-    disc=('Chapter 8 covers a criminal case against a member of the family that co-owns Red Bull; the case is against him, not the company, and he has not stood trial.'),
+    disc=('Chapter 12 covers a criminal case against a member of the family that co-owns Red Bull; the case is against him, not the company, and he has not stood trial.'),
     hashtags='#RedBull #Formula1 #BusinessDocumentary',
     tags=['red bull', 'red bull documentary', 'red bull story', 'dietrich mateschitz', 'red bull gives you wings', 'red bull stratos', 'felix baumgartner', 'red bull racing',
           'red bull f1', 'krating daeng', 'chaleo yoovidhya', 'red bull marketing', 'red bull lawsuit', 'how red bull started', 'energy drink', 'max verstappen',
@@ -537,20 +538,24 @@ FILMS['redbull'] = dict(
     voice_names=(f"Chaleo Yoovidhya, said Chah-lay-oh Yoo-wit-ta-ya ({_rbt('Chaleo Yoovidhya developed')}), Krating Daeng, said Kra-ting Dang ({_rbt('He called it Krating')}), "
                  f"Dietrich Mateschitz ({_rbt('His name was Dietrich')}), Styria ({_rbt('Styria')}), Blendax ({_rbt('Blendax')}), Johannes Kastner ({_rbt('Johannes Kastner')}), "
                  f"Ibiza and taurine ({_rbt('around Ibiza')}), Minardi ({_rbt('Minardi')}), RB Leipzig and Bundesliga ({_rbt('RB Leipzig')}), Sebastian Vettel and Max Verstappen ({_rbt('Sebastian Vettel won')}), "
-                 f"Felix Baumgartner ({_rbt('Felix Baumgartner')}), Vorayuth Yoovidhya ({_rbt('Vorayuth Yoovidhya')})"),
+                 f"Felix Baumgartner ({_rbt('Felix Baumgartner')}), Vorayuth Yoovidhya ({_rbt('Vorayuth Yoovidhya')}), "
+                 f"and in the long cut: Hainan ({_rbt('Hainan')}), Lipovitan ({_rbt('Lipovitan')}), Gerhard Berger ({_rbt('Gerhard Berger')}), Sauber ({_rbt('Sauber')}), Adrian Newey ({_rbt('Adrian Newey')}), "
+                 f"Oliver Mintzlaff ({_rbt('Mintzlaff')}), Laurent Mekies ({_rbt('Mekies')}), Daniel Ricciardo ({_rbt('Ricciardo')}), UEFA Cup, said you-AY-fa ({_rbt('UEFA Cup')}), SSV Markranstädt ({_rbt('Markranst')}), "
+                 f"RasenBallsport ({_rbt('RasenBallsport')}), Franz Beckenbauer ({_rbt('Beckenbauer')}), Giovanni Trapattoni and Lothar Matthäus ({_rbt('Trapattoni')}), Ralf Rangnick ({_rbt('Rangnick')}), "
+                 f"Joseph Kittinger ({_rbt('Kittinger')}), Alan Eustace ({_rbt('Eustace')}), Chuck Yeager ({_rbt('Yeager')}), Thierry Henry ({_rbt('Thierry Henry')})"),
 )
 FILMS['redbull']['photos'] = (
     'IMAGES\n' + rb_photo_list + '.\n'
     'Diagrams (the altitude scale, the ownership bar, the cans, the price tags) are original illustrations. Logos are the companies\' own marks, used only to identify them.')
 FILMS['redbull']['sources'] = (
     'SOURCES\nRed Bull\'s own company profile and its Stratos pages; the YouTube Official Blog; formula1.com; Bloomberg Businessweek (2011, as carried by NBC News) for Dietrich Mateschitz\'s quotes; '
-    'reporting by Reuters, AP (via Fortune), NPR, NBC News, Bloomberg, Fortune, the Irish Times, grandprix.com and The Nation (Thailand), credited on screen where used. Full source list: in the pinned comment thread.')
+    'reporting by Reuters, AP (via Fortune), NPR, NBC News, Bloomberg, Fortune, the Irish Times, grandprix.com and The Nation (Thailand), and the other outlets in the full list, credited on screen where used. Full source list: in the pinned comment thread.')
 
 tw_parts, tw_len, tw_card1, tw_src, tw_photo_list, _twt, _twb = _newfilm('twitter', 'tw')
 FILMS['twitter'] = dict(
     name='Twitter', co='Twitter, X Corp., xAI, SpaceX', file='Twitter_full_1080p.mp4', bytes=_twb, length=tw_len,
     timelines=tw_parts, cold='26 October 2022: "Let that sink in"',
-    chapters=['1. The Stake', '2. The Offer', '3. On Hold', '4. The Lawsuit', '5. The Keys', '6. The Cuts', '7. The X', '8. The Merger', '9. The Bill'], ch1_card=tw_card1,
+    chapters=['1. The Side Project', '2. The Problem', '3. The Stake', '4. The Offer', '5. On Hold', '6. The Lawsuit', '7. The Keys', '8. The Cuts', '9. The Polls', '10. The X', '11. The Fallout', '12. The Merger', '13. The Bill'], ch1_card=tw_card1,
     titles=[('A', 'Elon Musk Paid $44 Billion for Twitter. Within a Year, the Name Was Gone.',
              'About $44B: Twitter\'s own release of 25 Apr 2022. The deal closed 27 Oct 2022 and the rebrand to X was July 2023, so "within a year" holds. Pairs with T02 or T01.'),
             ('B', 'He Called $54.20 His "Best and Final Offer". Then He Spent a Summer Trying Not to Pay It.',
@@ -560,10 +565,11 @@ FILMS['twitter'] = dict(
     spares=['How Twitter Became X', 'Twitter: The $44 Billion Bird'],
     hook=('On 26 October 2022, a man walked into Twitter\'s headquarters carrying a sink. One day later he owned the company, for about $44 billion: '
           'a price he had offered himself, and then spent a summer in court trying not to pay. Within a year, the name Twitter was gone.\n\n'
-          'This is the story of how Twitter became X: the quiet 9% stake, the "best and final offer" of $54.20 a share, the deal put "on hold", the lawsuit in Delaware, '
-          'the day the keys changed hands, about 3,700 jobs cut in a week, the $8 check mark, the rebrand, the advertisers, the sale to xAI and then to SpaceX, and the SEC case that closed in 2026.'),
+          'This is the story of how Twitter became X: the side project of 2006, the company that could never make it pay, the quiet 9% stake, the private texts filed in court, '
+          'the "best and final offer" of $54.20 a share, the deal put "on hold", the lawsuit in Delaware and the whistleblower, the day the keys changed hands, about 3,700 jobs cut in a week, '
+          'the $8 check mark and the fake Eli Lilly post, the polls, the Twitter Files, the rebrand, the advertisers, Brazil, the banks left holding $13 billion of loans, the sale to xAI and then to SpaceX, and the SEC case that closed in 2026.'),
     music=('original', []), macleod=[],
-    disc=('xAI, which appears in chapter 8, competes with Anthropic; the film holds it to the same sources as everyone else. Posts are shown as words quoted in the cited sources, not as captures.'),
+    disc=('xAI, which appears in chapter 12, competes with Anthropic; the film holds it to the same sources as everyone else. Posts are shown as words quoted in the cited sources, not as captures.'),
     hashtags='#Twitter #ElonMusk #BusinessDocumentary',
     tags=['twitter', 'twitter documentary', 'elon musk twitter', 'twitter to x', 'how twitter became x', 'elon musk', 'twitter takeover', 'x corp', 'twitter layoffs',
           'parag agrawal', 'linda yaccarino', 'twitter v musk', 'xai', 'twitter blue', 'twitter explained', 'business documentary', 'company documentary', 'tycoon media'],
@@ -572,15 +578,17 @@ FILMS['twitter'] = dict(
     reply='Sources:\n' + '\n'.join(tw_src),
     voice_names=(f"Parag Agrawal, said Puh-rahg Ag-ra-wahl ({_twt('Parag Agrawal')}), Bret Taylor ({_twt('Bret Taylor')}), Court of Chancery ({_twt('Court of Chancery')}), "
                  f"hellscape ({_twt('hellscape')}), Macy's and Chipotle ({_twt('Chipotle')}), Linda Yaccarino, said Yak-uh-REE-no ({_twt('His new chief executive')}), "
-                 f"xAI, said ex-A-I ({_twt('xAI, had acquired X')}), SEC ({_twt('the SEC sued')})"),
+                 f"xAI, said ex-A-I ({_twt('xAI, had acquired X')}), SEC ({_twt('the SEC sued')}), "
+                 f"and in the long cut: Odeo ({_twt('Odeo')}), \"twttr\" ({_twt('twttr')}), Dick Costolo ({_twt('Costolo')}), Peiter Zatko ({_twt('Peiter Zatko')}), Mathias Döpfner ({_twt('Döpfner')}), "
+                 f"Reid Hoffman ({_twt('Reid Hoffman')}), Sam Bankman-Fried ({_twt('Bankman-Fried')}), Eli Lilly ({_twt('Eli Lilly')}), Matt Taibbi ({_twt('Taibbi')}), Mastodon ({_twt('Mastodon')}), Fidelity ({_twt('Fidelity')})"),
 )
 FILMS['twitter']['photos'] = (
     'IMAGES\n' + tw_photo_list + '.\n'
     'Posts are set in an original card with the words as the cited sources quote them; they are not captures of the posts. No Twitter bird is drawn. '
-    'The crowd of dots in chapter 6 and the other diagrams are original illustrations. Logos are the companies\' own marks, used only to identify them.')
+    'The text messages are set in type from the words quoted in court filings, as reported; they are not captures. The crowd of dots in chapter 8 and the other diagrams are original illustrations. Logos are the companies\' own marks, used only to identify them.')
 FILMS['twitter']['sources'] = (
     'SOURCES\nTwitter\'s press release of 25 April 2022 (filed with the SEC); the complaint in Twitter v. Musk (Delaware Court of Chancery, 12 July 2022); '
-    'reporting by NPR, Bloomberg, Reuters, CNBC, TechCrunch, Fortune, Axios, CBS News, NBC News and The Guardian, credited on screen where used. Full source list: in the pinned comment thread.')
+    'the SEC and the European Commission; reporting by NPR, AP, Bloomberg, Reuters, CNBC, TechCrunch, Fortune, AFP, Axios, CBS News, NBC News, Al Jazeera, Fox Business, the Columbia Journalism Review and The Guardian, credited on screen where used. Full source list: in the pinned comment thread.')
 
 # ---------------------------------------------------------------- derived fields
 def chapters(f):
