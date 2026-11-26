@@ -1,0 +1,12 @@
+Chapter two.
+It doesn't read words.
+
+Now, I said word. That's not quite true. A model doesn't see words or letters. It sees tokens.
+
+A token can be a whole word, part of a word, a single character, or a punctuation mark. Before your message reaches the model, it gets chopped into these pieces, and every piece becomes a number.
+
+Here's a real example, from one of OpenAI's tokenizers. The sentence, instead of turning left, she turned right, becomes nine tokens. Most of them are whole words, and the comma and the period get one each. But a longer word like unbelievable gets split into three pieces: un, bel, and ievable. And strawberry becomes st, raw, and berry.
+
+OpenAI's rule of thumb for English: one token is about four characters, or about three quarters of a word. So a hundred tokens is roughly seventy-five words. Other languages split differently, so the same sentence can take more tokens in another language.
+
+Why should you care? Two reasons. First, everything in AI is counted in tokens: how much a model can read at once, how long its answers can be, and what developers pay to use it. Second, it explains some strange mistakes. The model never sees the letters inside strawberry. It sees three chunks. So questions about spelling and letters can be harder for it than they look.

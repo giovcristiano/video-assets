@@ -1,0 +1,281 @@
+[
+ {
+  "name": "ab_bea_def",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "Workflows are systems where LLMs and tools are orchestrated",
+  "above": 260,
+  "h": 700,
+  "keys": {
+   "wf": "Workflows are systems where LLMs and tools are orchestrated through predefined code paths",
+   "ag": "Agents, on the other hand, are systems where LLMs dynamically direct their own processes and tool usage"
+  }
+ },
+ {
+  "name": "ab_bea_simple",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "we recommend finding the simplest solution possible",
+  "above": 180,
+  "h": 620,
+  "keys": {
+   "simple": "we recommend finding the simplest solution possible",
+   "not": "This might mean not building agentic systems at all",
+   "trade": "Agentic systems often trade latency and cost for better task performance"
+  }
+ },
+ {
+  "name": "ab_bea_aug",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "The basic building block of agentic systems is an LLM enhanced",
+  "above": 200,
+  "h": 620,
+  "keys": {
+   "aug": "The basic building block of agentic systems is an LLM enhanced with augmentations such as retrieval, tools, and memory"
+  }
+ },
+ {
+  "name": "ab_bea_loop",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "They are typically just LLMs using tools based on environmental feedback in a loop",
+  "above": 420,
+  "h": 760,
+  "keys": {
+   "gt": "crucial for the agents to gain .ground truth. from the environment at each step",
+   "stop": "it.s also common to include stopping conditions",
+   "loop": "They are typically just LLMs using tools based on environmental feedback in a loop"
+  }
+ },
+ {
+  "name": "ab_bea_when",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "Agents can be used for open-ended problems",
+  "above": 160,
+  "h": 600,
+  "keys": {
+   "open": "Agents can be used for open-ended problems where it.s difficult or impossible to predict the required number of steps",
+   "comp": "the potential for compounding errors"
+  }
+ },
+ {
+  "name": "ab_bea_apps",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "two particularly promising applications",
+  "above": 160,
+  "h": 1100,
+  "keys": {
+   "two": "two particularly promising applications",
+   "refund": "Actions such as issuing refunds or updating tickets can be handled programmatically",
+   "tests": "Code solutions are verifiable through automated tests",
+   "review": "human review remains crucial",
+   "crit": "have clear success criteria"
+  }
+ },
+ {
+  "name": "ab_react",
+  "url": "https://arxiv.org/abs/2210.03629",
+  "at": "ReAct: Synergizing Reasoning and Acting in Language Models$",
+  "above": 160,
+  "h": 800,
+  "keys": {
+   "title": "ReAct: Synergizing Reasoning and Acting in Language Models",
+   "inter": "generate both reasoning traces and task-specific actions in an interleaved manner",
+   "hall": "ReAct overcomes issues of hallucination"
+  }
+ },
+ {
+  "name": "ab_tool",
+  "url": "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+  "at": "Claude determines when to call a tool",
+  "above": 200,
+  "h": 700,
+  "keys": {
+   "how": "Claude determines when to call a tool based on the user.s request and the tool.s description"
+  }
+ },
+ {
+  "name": "ab_tool_rt",
+  "url": "https://docs.claude.com/en/docs/agents-and-tools/tool-use/overview",
+  "at": "your code runs the lookup",
+  "above": 220,
+  "h": 560,
+  "keys": {
+   "rt": "your code runs the lookup, and a second request sends the result back in a tool_result block"
+  }
+ },
+ {
+  "name": "ab_cu",
+  "url": "https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool",
+  "at": "Claude can interact with computer environments through the computer use tool",
+  "above": 200,
+  "h": 560,
+  "keys": {
+   "cu": "Claude can interact with computer environments through the computer use tool, which provides screenshot capabilities and mouse/keyboard control"
+  }
+ },
+ {
+  "name": "ab_mcp",
+  "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "at": "open-source standard for connecting AI applications",
+  "above": 220,
+  "h": 900,
+  "keys": {
+   "open": "open-source standard for connecting AI applications to external systems",
+   "usb": "Think of MCP like a USB-C port for AI applications",
+   "sup": "AI assistants like Claude and ChatGPT, development tools like Visual Studio Code, Cursor",
+   "once": "build once and integrate everywhere"
+  }
+ },
+ {
+  "name": "ab_ctx",
+  "url": "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+  "at": "refers to all the text a language model can reference",
+  "above": 160,
+  "h": 560,
+  "keys": {
+   "wm": "represents a .working memory. for the model",
+   "rot": "As token count grows, accuracy and recall degrade, a phenomenon known as context rot"
+  }
+ },
+ {
+  "name": "ab_ce_budget",
+  "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "at": "attention budget",
+  "above": 260,
+  "h": 620,
+  "keys": {
+   "budget": "LLMs have an .attention budget."
+  }
+ },
+ {
+  "name": "ab_ce_comp",
+  "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "at": "Compaction is the practice of taking a conversation nearing the context window limit",
+  "above": 200,
+  "h": 560,
+  "keys": {
+   "comp": "Compaction is the practice of taking a conversation nearing the context window limit, summarizing its contents, and reinitiating a new context window with the summary"
+  }
+ },
+ {
+  "name": "ab_ce_notes",
+  "url": "https://www.anthropic.com/engineering/effective-context-engineering-for-ai-agents",
+  "at": "the agent regularly writes notes persisted to memory outside of the context window",
+  "above": 200,
+  "h": 560,
+  "keys": {
+   "notes": "the agent regularly writes notes persisted to memory outside of the context window"
+  }
+ },
+ {
+  "name": "ab_mu_lead",
+  "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "at": "a lead agent coordinates the process while delegating to specialized subagents",
+  "above": 200,
+  "h": 620,
+  "keys": {
+   "lead": "a lead agent coordinates the process while delegating to specialized subagents that operate in parallel"
+  }
+ },
+ {
+  "name": "ab_mu_tok",
+  "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "at": "agents typically use about 4",
+  "above": 200,
+  "h": 560,
+  "keys": {
+   "tok": "agents typically use about 4. more tokens than chat interactions, and multi-agent systems use about 15. more tokens than chats"
+  }
+ },
+ {
+  "name": "ab_mu_brief",
+  "url": "https://www.anthropic.com/engineering/multi-agent-research-system",
+  "at": "Each subagent needs an objective, an output format",
+  "above": 220,
+  "h": 620,
+  "keys": {
+   "brief": "Each subagent needs an objective, an output format, guidance on the tools and sources to use, and clear task boundaries",
+   "dup": "Without detailed task descriptions, agents duplicate work, leave gaps, or fail to find necessary information"
+  }
+ },
+ {
+  "name": "ab_owasp",
+  "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+  "at": "Indirect prompt injections occur when an LLM accepts input from external sources",
+  "above": 420,
+  "h": 800,
+  "keys": {
+   "vis": "prompt injections do not need to be human-visible/readable, as long as the content is parsed by the model",
+   "ind": "Indirect prompt injections occur when an LLM accepts input from external sources, such as websites or files"
+  },
+  "nofilter": true
+ },
+ {
+  "name": "ab_owasp_fool",
+  "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+  "at": "it is unclear if there are fool-proof methods of prevention",
+  "above": 200,
+  "h": 520,
+  "keys": {
+   "fool": "it is unclear if there are fool-proof methods of prevention for prompt injection"
+  },
+  "nofilter": true
+ },
+ {
+  "name": "ab_tri",
+  "url": "https://simonwillison.net/2025/Jun/16/the-lethal-trifecta/",
+  "at": "The lethal trifecta of capabilities is",
+  "above": 420,
+  "h": 900,
+  "keys": {
+   "p1": "Access to your private data",
+   "p2": "Exposure to untrusted content",
+   "p3": "The ability to externally communicate",
+   "steal": "an attacker can easily trick it into accessing your private data and sending it to that attacker"
+  }
+ },
+ {
+  "name": "ab_gcloud",
+  "url": "https://cloud.google.com/discover/what-are-ai-agents",
+  "at": "AI agents are software systems that use AI to pursue goals",
+  "above": 220,
+  "h": 560,
+  "keys": {
+   "def": "AI agents are software systems that use AI to pursue goals and complete tasks on behalf of users"
+  },
+  "js": "()=>{for(const b of document.querySelectorAll('button,a')){if(/OK, got it/i.test(b.innerText||''))b.click()};return true}",
+  "css": "devsite-snackbar,.devsite-snackbar,[class*=snackbar]{display:none!important}"
+ },
+ {
+  "name": "ab_bea_review",
+  "url": "https://www.anthropic.com/engineering/building-effective-agents",
+  "at": "human review remains crucial",
+  "above": 260,
+  "h": 560,
+  "keys": {
+   "tests": "Code solutions are verifiable through automated tests",
+   "review": "human review remains crucial"
+  }
+ },
+ {
+  "name": "ab_mcp2",
+  "url": "https://modelcontextprotocol.io/docs/getting-started/intro",
+  "at": "MCP is an open protocol supported across",
+  "above": 220,
+  "h": 560,
+  "keys": {
+   "sup": "AI assistants like Claude and ChatGPT, development tools like Visual Studio Code, Cursor",
+   "once": "build once and integrate everywhere"
+  }
+ },
+ {
+  "name": "ab_owasp_vis",
+  "url": "https://genai.owasp.org/llmrisk/llm01-prompt-injection/",
+  "at": "do not need to be human-visible",
+  "above": 200,
+  "h": 520,
+  "nofilter": true,
+  "keys": {
+   "def": "A Prompt Injection Vulnerability occurs when user prompts alter the LLM.s behavior or output in unintended ways",
+   "vis": "prompt injections do not need to be human-visible/readable, as long as the content is parsed by the model"
+  }
+ }
+]

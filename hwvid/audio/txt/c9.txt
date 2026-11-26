@@ -1,0 +1,14 @@
+Chapter nine.
+Why it makes things up.
+
+Sometimes a chatbot states something false with complete confidence. A fake quote. A book that doesn't exist. A wrong date. This is called a hallucination. And you now know enough to understand why it happens.
+
+The model's job is to produce a likely next word, and it always produces one. Anthropic puts it simply: at a basic level, training encourages hallucination, because models are always supposed to give a guess for the next word.
+
+Researchers at OpenAI compare it to students facing a hard exam question. On most tests, saying I don't know earns nothing, while a guess might be right. So guessing wins. They argue that the way models are trained and tested rewards guessing over admitting uncertainty. The models learn to be good test-takers.
+
+Anthropic's microscope found how this goes wrong inside. In Claude, refusing to answer is actually the default. There's a circuit that says I don't have enough information, and it's on, unless something switches it off. Ask about someone famous, like Michael Jordan, and a known-entity signal switches that default off, so Claude answers. Ask about a made-up name, like Michael Batkin, and the default stays on, so it declines. But when Claude recognizes a name without actually knowing anything about the person, that signal can misfire. It switches the default off anyway, and out comes a confident, invented answer.
+
+So how do you protect yourself? Anthropic's own advice works for anyone. Tell the model it's allowed to say I don't know. Ask it to quote its sources word for word, then check the important ones yourself. And ask the same thing more than once: if the answers don't match, something is probably made up. Be most careful with names, numbers, quotes and dates.
+
+And when a chatbot searches the web for you, that helps, but it doesn't make it perfect. The search results are added to its context window, and it still writes the answer with the same next-word engine. So always check the source.

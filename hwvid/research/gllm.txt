@@ -1,0 +1,222 @@
+https://developers.google.com/machine-learning/crash-course/llm
+
+Skip to main content
+
+developers.google.com uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic. Learn more
+
+OK, got it
+Machine Learning
+ML Concepts
+Foundational courses
+Advanced courses
+Guides
+Glossary
+/
+Sign in
+ML Concepts
+Home
+Crash Course
+Quick links
+Prerequisites
+Exercises
+Help Center
+ML models
+Linear regression (80 min)
+Logistic regression (35 min)
+Classification (70 min)
+Data
+Working with numerical data (85 min)
+Working with categorical data (50 min)
+Datasets, generalization, and overfitting (105 min)
+Advanced ML models
+Neural networks (75 min)
+Embeddings (45 min)
+Intro to Large Language Models (45 min)
+What is a language model? (10 min)
+What's a Large Language Model? (15 min)
+Fine-tuning, distillation, and prompt engineering (10 min)
+Test your knowledge (10 min)
+What's next
+Real-world ML
+Production ML systems (80 min)
+Automated machine learning (30 min)
+Fairness (110 min)
+On this page
+What is a language model?
+N-gram language models
+Context
+Recurrent neural networks
+Exercise: Check your understanding
+Home
+Products
+Machine Learning
+ML Concepts
+Crash Course
+Was this helpful?
+Send feedback
+Introduction to Large Language Models
+Page Summary
+
+Estimated module length: 45 minutes
+Learning objectives
+Define a few different types of language models and their components.
+Describe how large language models are created and the importance of context and parameters.
+Identify how large language models take advantage of self-attention.
+Reveal three key problems with large language models.
+Explain how fine-tuning and distillation can improve a model's predictions and efficiency.
+Prerequisites:
+
+This module assumes you are familiar with the concepts covered in the following modules:
+
+Introduction to Machine Learning
+Linear regression
+Working with categorical data
+Datasets, generalization, and overfitting
+Neural networks
+Embeddings
+What is a language model?
+
+A language model estimates the probability of a token or sequence of tokens occurring within a longer sequence of tokens. A token could be a word, a subword (a subset of a word), or even a single character.
+
+ Click the icon to learn more about tokens.
+
+Consider the following sentence and the token(s) that might complete it:
+
+When I hear rain on my roof, I _______ in my kitchen.
+
+
+A language model determines the probabilities of different tokens or sequences of tokens to complete that blank. For example, the following probability table identifies some possible tokens and their probabilities:
+
+Probability	Token(s)
+9.4%	cook soup
+5.2%	warm up a kettle
+3.6%	cower
+2.5%	nap
+2.2%	relax
+
+In some situations, the sequence of tokens could be an entire sentence, paragraph, or even an entire essay.
+
+An application can use the probability table to make predictions. The prediction might be the highest probability (for example, "cook soup") or a random selection from tokens having a probability greater than a certain threshold.
+
+Estimating the probability of what fills in the blank in a text sequence can be extended to more complex tasks, including:
+
+Generating text.
+Translating text from one language to another.
+Summarizing documents.
+
+By modeling the statistical patterns of tokens, modern language models develop extremely powerful internal representations of language and can generate plausible language.
+
+N-gram language models
+
+N-grams are ordered sequences of words used to build language models, where N is the number of words in the sequence. For example, when N is 2, the N-gram is called a 2-gram (or a bigram); when N is 5, the N-gram is called a 5-gram. Given the following phrase in a training document:
+
+you are very nice
+
+
+The resulting 2-grams are as follows:
+
+you are
+are very
+very nice
+
+When N is 3, the N-gram is called a 3-gram (or a trigram). Given that same phrase, the resulting 3-grams are:
+
+you are very
+are very nice
+
+Given two words as input, a language model based on 3-grams can predict the likelihood of the third word. For example, given the following two words:
+
+orange is
+
+
+A language model examines all the different 3-grams derived from its training corpus that start with orange is to determine the most likely third word. Hundreds of 3-grams could start with the two words orange is, but you can focus solely on the following two possibilities:
+
+orange is ripe
+orange is cheerful
+
+
+The first possibility (orange is ripe) is about orange the fruit, while the second possibility (orange is cheerful) is about the color orange.
+
+Context
+
+Humans can retain relatively long contexts. While watching Act 3 of a play, you retain knowledge of characters introduced in Act 1. Similarly, the punchline of a long joke makes you laugh because you can remember the context from the joke's setup.
+
+In language models, context is helpful information before or after the target token. Context can help a language model determine whether "orange" refers to a citrus fruit or a color.
+
+Context can help a language model make better predictions, but does a 3-gram provide sufficient context? Unfortunately, the only context a 3-gram provides is the first two words. For example, the two words orange is doesn't provide enough context for the language model to predict the third word. Due to lack of context, language models based on 3-grams make a lot of mistakes.
+
+Longer N-grams would certainly provide more context than shorter N-grams. However, as N grows, the relative occurrence of each instance decreases. When N becomes very large, the language model typically has only a single instance of each occurrence of N tokens, which isn't very helpful in predicting the target token.
+
+Recurrent neural networks
+
+Recurrent neural networks provide more context than N-grams. A recurrent neural network is a type of neural network that trains on a sequence of tokens. For example, a recurrent neural network can gradually learn (and learn to ignore) selected context from each word in a sentence, kind of like you would when listening to someone speak. A large recurrent neural network can gain context from a passage of several sentences.
+
+Although recurrent neural networks learn more context than N-grams, the amount of useful context recurrent neural networks can intuit is still relatively limited. Recurrent neural networks evaluate information "token by token." In contrast, large language models—the topic of the next section—can evaluate the whole context at once.
+
+Note that training recurrent neural networks for long contexts is constrained by the vanishing gradient problem.
+
+Exercise: Check your understanding
+Which language model makes better predictions for English text?
+A language model based on 6-grams
+A language model based on 5-grams
+The language model based on 6-grams.
+The language model based on 5-grams.
+The answer depends on the size and diversity of the training set.
+Key terms:
+Bigram
+Language model
+N-gram
+Neural network
+Recurrent neural network
+Token
+Trigram
+Vanishing gradient problem
+Help Center
+Previous
+arrow_back
+Test your knowledge (10 min)
+Next
+What's a Large Language Model? (15 min)
+arrow_forward
+Was this helpful?
+Send feedback
+
+No recommendations at this time.
+
+Try signing in to your Google account.
+
+Except as otherwise noted, the content of this page is licensed under the Creative Commons Attribution 4.0 License, and code samples are licensed under the Apache 2.0 License. For details, see the Google Developers Site Policies. Java is a registered trademark of Oracle and/or its affiliates.
+
+Last updated 2026-01-09 UTC.
+
+Engage
+Google AI Forum
+Google Developer Program
+Google Developer Groups
+Google Developer Experts
+Accelerators
+Google Cloud & NVIDIA
+Connect
+Blog
+Bluesky
+Instagram
+LinkedIn
+X (Twitter)
+YouTube
+Build
+Android
+Chrome
+Firebase
+Google AI Studio
+Google Antigravity
+Google Cloud
+Google Play
+View all
+Android
+Chrome
+Firebase
+Google Cloud Platform
+Google AI
+All products
+Terms
+Privacy

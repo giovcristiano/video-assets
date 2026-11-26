@@ -1,0 +1,14 @@
+Chapter six.
+Is it just autocomplete?
+
+So is it just a fancy autocomplete? Anthropic wanted to find out. They built what they call an AI microscope, a way to look inside Claude and trace what happens while it writes. And what they found surprised them.
+
+First, it plans ahead. They asked Claude to finish a two-line rhyme. The first line was: he saw a carrot and had to grab it. The researchers expected it to write word by word, and only worry about the rhyme at the very end. Instead, before it started the second line, Claude was already thinking of words that rhyme with grab it, like rabbit. Then it wrote a line to land there: his hunger was like a starving rabbit. When the researchers removed the idea of rabbit from inside the model, it planned a different rhyme instead.
+
+Second, it shares ideas across languages. Ask for the opposite of small in English, French or Chinese, and the same internal features for smallness and for opposites light up, before the answer gets translated into the language of the question.
+
+Third, it does maths its own way. Asked to add thirty-six and fifty-nine, Claude ran two paths at once. One worked out roughly how big the answer should be. The other worked out the exact last digit. Together, they gave ninety-five. But when asked how it did it, Claude described the method you learned at school: carrying the one. Its explanation didn't match what actually happened inside.
+
+That last point matters. Some models can think out loud before they answer, writing out their reasoning step by step. Often, that gives better answers. But Anthropic found that sometimes, the written reasoning is a plausible-sounding story, not the real process. So the thinking you see is useful, but it isn't a perfect window into the machine.
+
+So yes, it's trained to predict the next word. But to do that well, it learned to plan, to share ideas across languages, and to calculate, in ways nobody programmed.

@@ -1,0 +1,22 @@
+/* c3: the loop */
+const s=i=>S(PAGE,i);
+chapter(3,s(2).a-.3);
+RA('A',s(4).a-.3,'ab_bea_loop',[['loop',s(3).a+.3]],{x:380,up:300,w:820});
+seq('B',s(15).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a,t7=s(7).a,t10=s(10).a,t11=s(11).a,t12=s(12).a,t13=s(13).a,t14=s(14).a;
+  loopd(g,960,560,300,{at:s(4).a,K:[[t5,0],[t6,1],[t7,2],[t10,3],[t11,3],[t12,4],[t13,5]],spin:[t14,s(15).a,260]});
+  const goal=node(g,'Goal: the task you gave it',0,110,{at:t5-.3,css:'left:960px;transform:translateX(-50%);font-size:28px'});
+  const r1=node(g,`${ICO('search',30,'#c6ced8',2)} 3 results`,1350,760,{at:W(PAGE,8,'search'),css:'font-size:26px;display:flex;gap:12px;align-items:center'}),r2=node(g,`${ICO('code',30,RED,2)} Error on line 12`,1350,860,{at:W(PAGE,9,'error'),cls:'warn',css:'font-size:26px;display:flex;gap:12px;align-items:center'});
+  push(.02)});
+RA('C',s(18).a-.3,'ab_react',[['title',s(15).a+.3],['inter',s(16).a+.4],['hall',s(17).a+.3]],{x:10,up:110,w:1180});
+RA('D',s(19).a-.3,'ab_bea_loop',[['gt',s(18).a+.4]],{x:380,up:200,w:820});
+RA('E1',s(21).a-.3,'ab_bea_loop',[['stop',s(20).a+.6]],{x:380,up:240,w:820});
+seq('E2',s(22).a-.3,{},g=>{const t21=s(21).a;loopd(g,820,540,260,{at:t21-.3,K:[[t21-.3,0]],spin:[t21,s(22).a,420],fs:26,isz:40});
+  const cnt=mk(g,'abMono','','left:1300px;top:420px;font-size:40px');const lim=node(g,'limit: 25 steps',1300,520,{at:t21,css:'font-size:28px'});const st=node(g,`${ICO('warn',34,RED,2)} stopped`,1300,640,{at:t21+3,cls:'warn',css:'font-size:30px;display:flex;gap:12px;align-items:center'});
+  on(t=>{const n=Math.min(25,Math.floor(Math.max(0,t-t21)*8));cnt.textContent='step '+n});cue('blip',t21+3);mk(g,'mdk','illustration','left:1300px;top:740px;font:500 19px Inter;color:#5f6976');push(.02)});
+seq('F',DUR,{},g=>{const T=[s(23).a,s(24).a,s(25).a,s(26).a,W(PAGE,26,'searches again'),s(27).a,W(PAGE,27,'builds'),W(PAGE,27,'makes sure'),W(PAGE,27,'and stops')];
+  const task=mk(g,'abBox','<span style="color:#8d97a5">Task: </span>find three highly rated vegetarian restaurants near me that are open tonight, and put them in a table.','left:150px;top:80px;width:1620px;padding:24px 34px;box-sizing:border-box;font:500 30px Inter;color:#eef1f5');enter(task,T[0]-.2,{dy:24});
+  const R=[['think','Need: vegetarian, open tonight, highly rated, nearby',T[0]+1.4],['act','Search: vegetarian restaurants nearby',T[1]],['check','Read the results',T[2]],['check','One is closed tonight: drop it',T[3]],['act','Search again',T[4]],['check','Compare the ratings',T[5]],['act','Build the table',T[6]],['check','Three rows? Yes',T[7]],['done','Table ready',T[8]]];
+  runlog(g,{x:150,y:220,w:960,h:780,title:'Agent run',rows:R.map(r=>({k:r[0],txt:r[1],at:r[2]})),fs:26,rowH:76});
+  const tb=mk(g,'abBox','','left:1180px;top:300px;width:590px;padding:26px 28px;box-sizing:border-box');[['Restaurant','Rating'],['Green Fork','4.7'],['Leaf & Lantern','4.6'],['The Lentil House','4.5']].forEach((r,i)=>{const e=mk(tb,'',r.map((c,j)=>`<span style="${j?'margin-left:auto':''}">${c}</span>`).join(''),`display:flex;padding:14px 6px;font:${i?500:600} 28px Inter;color:${i?'#dfe4ea':'#8d97a5'};border-bottom:1px solid #222a35`);fade(e,T[6]+.2+i*.2)});
+  mk(g,'mdk','illustration','left:1640px;top:620px;font:500 19px Inter;color:#5f6976');push(.02)});
+finish();

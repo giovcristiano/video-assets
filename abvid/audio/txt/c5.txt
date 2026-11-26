@@ -1,0 +1,12 @@
+Chapter five.
+How agents remember.
+
+An agent working on a long task produces a lot of text. Every search result, every file it reads, every step it takes. All of it lands in the model's context window, its working memory. And that window has a limit.
+
+It gets worse. Anthropic says more isn't automatically better. As the context fills up, accuracy and recall get worse. They call it context rot, and they describe the model as having an attention budget, just like people have limited working memory.
+
+So agents use tricks. One is compaction. When the window is nearly full, the agent summarizes everything so far, and starts a fresh window with just the summary. Another is note-taking. The agent writes important notes to a file outside its working memory, and pulls them back in when it needs them. Exactly like you'd keep a notebook on a big project.
+
+When a task is too big for one agent, there's another option: a team. Anthropic built a research system where a lead agent plans the work and sends several sub-agents off in parallel, each with its own fresh context window, to explore different parts of the question. Then they report back the most important parts.
+
+But teams aren't free. In Anthropic's data, agents typically use about four times more tokens than a normal chat, and multi-agent systems about fifteen times more. More tokens means more cost and more time. So a team only makes sense when the task is worth it.

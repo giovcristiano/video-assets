@@ -1,0 +1,22 @@
+/* Video 12: AI Agents for Beginners. Accent = run-log amber. Pictures are the video's own frames; MCP wordmark from modelcontextprotocol.io. */
+const AB = '#FFB454', ABG = 'rgba(255,180,84,.34)';
+TH.ab1 = () => { A(AB, ABG); glow(930, 370, 380, .2); pic('img/l_run.png', { x: 640, y: 140, w: 600, r: 18, rot: 2 });
+  T(['AI AGENTS', 'FOR', '*BEGINNERS*'], { x: 54, y: 190, s: 116, w: 560, lh: .96 }); };
+TH.ab2 = () => { A(AB, ABG); glow(940, 370, 380, .22); pic('img/l_loop.png', { x: 680, y: 130, w: 540, r: 18, rot: -2 });
+  T(['AI AGENTS', '*EXPLAINED*'], { x: 54, y: 250, s: 112, w: 600, lh: .98 }); };
+TH.ab3 = () => { A(AB, ABG); glow(930, 370, 380, .22); pic('img/l_hub.png', { x: 640, y: 150, w: 600, r: 18, rot: 2 });
+  T(['WHAT IS', 'AN AI', '*AGENT*?'], { x: 54, y: 190, s: 124, w: 540, lh: .96 }); };
+TH.ab4 = () => { A(AB, ABG); glow(930, 370, 380, .22); pic('img/l_run.png', { x: 620, y: 160, w: 620, r: 18, rot: -2 });
+  T(['IT DOES', 'THE *WORK*'], { x: 54, y: 250, s: 124, w: 560, lh: .98 }); };
+TH.ab5 = () => { A(AB, ABG); glow(950, 370, 380, .22); pic('img/l_loop.png', { x: 690, y: 140, w: 530, r: 18, rot: 2 });
+  T(['THINK.', 'ACT.', '*CHECK.*'], { x: 54, y: 170, s: 132, w: 540, lh: .96 }); };
+TH.ab6 = () => { A(AB, ABG); glow(930, 380, 380, .22); pic('img/l_tri.png', { x: 650, y: 150, w: 580, r: 18, rot: -2 });
+  T(['THE *LETHAL*', 'TRIFECTA'], { x: 54, y: 250, s: 108, w: 600, lh: .98 }); };
+TH.ab7 = () => { A(AB, ABG); glow(930, 380, 380, .22); pic('img/l_inject.png', { x: 630, y: 150, w: 610, r: 18, rot: 2 });
+  T(['ONE HIDDEN', '*LINE*'], { x: 54, y: 250, s: 116, w: 580, lh: .98 }); };
+TH.ab8 = () => { A(AB, ABG); glow(930, 370, 380, .22); pic('img/l_brief.png', { x: 630, y: 160, w: 610, r: 18, rot: -2 });
+  T(['BRIEF IT', '*LIKE THIS*'], { x: 54, y: 250, s: 116, w: 580, lh: .98 }); };
+TH.ab9 = () => { A(AB, ABG); glow(930, 370, 380, .22); pic('img/l_vs.png', { x: 640, y: 200, w: 600, r: 18, rot: 2 });
+  T(['CHATBOT', 'VS', '*AGENT*'], { x: 54, y: 190, s: 128, w: 540, lh: .96 }); };
+TH.ab10 = () => { A(AB, ABG); glow(940, 370, 380, .22); pic('img/l_plan.png', { x: 660, y: 150, w: 570, r: 18, rot: -2 });
+  T(['STOP IT', '*HERE*'], { x: 54, y: 250, s: 132, w: 540, lh: .98 }); };

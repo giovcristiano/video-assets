@@ -1,0 +1,14 @@
+Chapter three.
+The loop.
+
+Here's how an agent actually works, and it's simpler than you'd think. Anthropic says agents are typically just language models using tools, based on feedback from their environment, in a loop.
+
+It goes like this. The agent looks at the goal and thinks about what to do first. It takes an action, using a tool. Then it looks at the result. Did the search find anything? Did the code run, or did it throw an error? Based on what it sees, it thinks again, and picks the next action. Think. Act. Check. Over and over.
+
+That idea goes back to a twenty twenty-two research paper called React, short for reasoning and acting. The researchers had a model switch back and forth between reasoning and taking actions, like looking things up, and it beat methods that only did one or the other. It even helped with made-up facts, because the model could check a real source instead of guessing.
+
+Anthropic says the crucial part is that at every step, the agent gets ground truth from the real world, like the result of a tool or a piece of code, to judge how it's doing.
+
+And every loop needs a way to stop. Anthropic says a task usually ends when it's complete, but it's common to add a stopping condition too, like a maximum number of steps. Without a limit, a confused agent can keep going around in circles.
+
+Let's watch one. Say you ask: find three highly rated vegetarian restaurants near me that are open tonight, and put them in a table. The agent searches. It reads the results. It notices one place is closed tonight, so it drops it and searches again. It checks the ratings, builds the table, makes sure there are three, and stops. Nobody gave it those exact steps. It worked them out as it went.

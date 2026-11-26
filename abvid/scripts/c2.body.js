@@ -1,0 +1,21 @@
+/* c2: what an agent is made of */
+const s=i=>S(PAGE,i);
+chapter(2,s(2).a-.3);
+RP('A',s(3).a-.3,'ab_oai_p7',[60,380,1320],[['three',s(2).a+.5]]);
+seq('B',s(16).a-.3,{},g=>{const t3=s(3).a,t7=s(7).a,t10=s(10).a,t11=s(11).a,t12=s(12).a,t14=s(14).a,t15=s(15).a;const cx=760,cy=540;
+  const H=hub(g,cx,cy,{at:t3+.4,lab:'model',r:400,tools:[{n:'Search',ic:'search',ang:-150,at:W(PAGE,10,'Search')},{n:'Files',ic:'file',ang:-90,at:W(PAGE,10,'read a file')},{n:'Code',ic:'code',ang:-30,at:W(PAGE,10,'run some')},{n:'Email',ic:'mail',ang:150,at:W(PAGE,10,'send an')},{n:'Browser',ic:'web',ang:30,at:W(PAGE,10,'click')}]});
+  on(t=>{const u=eio(prog(t,t11+.3,t11+1)),v=1-eio(prog(t,t12-.6,t12-.1));H.T.forEach(e=>{e.style.opacity*=lerp(1,.15,u*v)});g.querySelectorAll('.mdw path').forEach(p=>{p.style.opacity=lerp(1,.1,u*v)})});
+  const tk=mk(g,'',`${ICO('chat',44,'#c6ced8',1.8)}<span style="margin-left:12px">just talk</span>`,'position:absolute;left:640px;top:740px;display:flex;align-items:center;font:500 28px Inter;color:#9aa4b2;opacity:0');on(t=>{tk.style.opacity=eo(prog(t,t11+.6,t11+1))*(1-prog(t,t12-.6,t12-.2))});
+  const ins=mk(g,'abBox',`<div style="display:flex;align-items:center;gap:14px;font:600 30px Inter;color:#eef1f5">${ICO('note',40,BLU,2)}Instructions</div>`+['Your job: ...','You may: ...','Never: ...'].map((x,i)=>`<div class="r" style="font:500 28px JBM;color:#c6ced8;margin-top:22px;opacity:0">${x}</div>`).join(''),'left:1320px;top:330px;width:460px;padding:34px 38px;box-sizing:border-box');enter(ins,t12+.2,{dy:30});
+  const rr=[...ins.querySelectorAll('.r')];on(t=>{rr.forEach((r,i)=>{r.style.opacity=eo(prog(t,W(PAGE,15,['What its job','allowed','limits'][i]),W(PAGE,15,['What its job','allowed','limits'][i])+.3))})});
+  push(.02)});
+RA('C',s(17).a-.3,'ab_bea_aug',[['aug',s(16).a+.4]],{x:380,up:200,w:820});
+seq('D',s(19).a-.3,{},g=>{const t17=s(17).a,t18=s(18).a;const cx=960,cy=520;const md=mk(g,'abHub',`${ICO('brain',64,AMB2,1.8)}<div>model</div>`,`left:${cx}px;top:${cy}px`);enter(md,t17-.4,{dy:20,pre:'translate(-50%,-50%) '});
+  const doc=mk(g,'abBox',`${ICO('file',60,BLU,1.8)}<div style="font:500 24px Inter;color:#9aa4b2;margin-top:10px">retrieval</div>`,'left:260px;top:400px;width:260px;height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center');enter(doc,t17,{dy:30});
+  const nb=mk(g,'abBox',`${ICO('note',60,AGR,1.8)}<div style="font:500 24px Inter;color:#9aa4b2;margin-top:10px">memory</div>`,'left:1400px;top:400px;width:260px;height:240px;display:flex;flex-direction:column;align-items:center;justify-content:center');enter(nb,t18,{dy:30});
+  const sv=svgLayer(g);wire(sv,{x1:530,y1:520,x2:840,y2:520,a:t17+.4,col:BLU,w:5,flow:'5 14',speed:60});wire(sv,{x1:1080,y1:520,x2:1390,y2:520,a:t18+.4,col:AGR,w:5,flow:'5 14',speed:60});
+  const ln=mk(g,'abMono','done: step 1, step 2, step 3...','left:1400px;top:680px;font-size:22px;color:#6fe3a1;opacity:0');fade(ln,t18+1.2);push(.03)});
+seq('E',DUR,{},g=>{const P=[['brain','the brain',W(PAGE,20,'brain'),AMB2],['hand','the hands',W(PAGE,21,'hands'),AMB2],['note','the job description',W(PAGE,22,'job'),BLU],['list','the notebook',W(PAGE,23,'notebook'),AGR]];
+  P.forEach((p,i)=>{const e=node(g,`${ICO(p[0],70,p[3],1.6)}<div style="margin-top:14px">${p[1]}</div>`,190+i*400,360,{at:p[2]-.2,css:'text-align:center;width:330px;padding:38px 10px;box-sizing:border-box;font-size:30px'})});
+  ['model','tools','instructions','memory'].forEach((x,i)=>{const c=cap(g,x,355+i*400,660,'transform:translateX(-50%);font:600 26px JBM;color:#ffb454');fade(c,P[i][2]+.2)});push(.04)});
+finish();

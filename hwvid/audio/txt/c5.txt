@@ -1,0 +1,12 @@
+Chapter five.
+How it understands context.
+
+Guessing the next word only works if the model understands what the earlier words mean together. That's the job of the invention that made all of this possible.
+
+In twenty seventeen, a team of researchers at Google published a paper called Attention Is All You Need. It introduced a design called the Transformer. That's the T in G P T. And Google says large language models are typically built on architectures like it.
+
+The key idea is called attention. For every token, the model asks: how much does each of the other tokens affect what this one means?
+
+Google's course uses this example. The animal didn't cross the street because it was too tired. What does it refer to? You know it's the animal. Attention lets the model work that out too, by linking it most strongly to animal. Now change one word. The animal didn't cross the street because it was too wide. Now it means the street, and the attention should shift with it. One word different, and the connections change.
+
+A model doesn't do this just once. It runs many attention patterns side by side, each picking up different relationships, and stacks layer after layer of them. Google explains that earlier layers might focus on basic grammar, while deeper layers can grasp more nuanced meaning. By the top of the stack, every token carries information from all the text before it. And that's what the next guess is built on.

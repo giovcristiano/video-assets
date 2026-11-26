@@ -1,0 +1,23 @@
+/* Video 11: How AI Actually Works. Accent = attention teal. Pictures are the video's own frames; logos from each company's own site (see logo/). */
+const HW = '#7EE0C3', HWG = 'rgba(126,224,195,.34)';
+const trio = (x, y, h) => E('lg', x, y, null, h, `<div style="display:flex;gap:${h * .55}px;align-items:center"><img src="logo/openai_blossom_white.svg" style="height:${h}px"><img src="logo/claude_spark.png" style="height:${h}px"><img src="logo/gemini_sparkle.svg" style="height:${h}px"></div>`);
+TH.hw1 = () => { A(HW, HWG); glow(930, 370, 380, .2); pic('img/k_next.png', { x: 640, y: 170, w: 600, r: 18, rot: 2 }); trio(56, 52, 40);
+  T(['HOW AI', '*ACTUALLY*', 'WORKS'], { x: 54, y: 190, s: 124, w: 540, lh: .96 }); };
+TH.hw2 = () => { A(HW, HWG); glow(900, 380, 380, .22); pic('img/k_next.png', { x: 600, y: 200, w: 640, r: 18, rot: -2 });
+  T(['IT’S', '*GUESSING*'], { x: 54, y: 250, s: 124, w: 560, lh: .98 }); };
+TH.hw3 = () => { A(HW, HWG); glow(940, 360, 360, .24); pic('img/k_tok.png', { x: 650, y: 170, w: 570, r: 18, rot: 2 });
+  T(['WHAT AI', 'ACTUALLY', '*SEES*'], { x: 54, y: 190, s: 124, w: 540, lh: .96 }); };
+TH.hw4 = () => { A(HW, HWG); glow(950, 380, 380, .2); pic('img/k_warn.png', { x: 600, y: 230, w: 650, r: 16, rot: -2 });
+  T(['WHY AI', '*MAKES IT UP*'], { x: 54, y: 240, s: 110, w: 560, lh: .98 }); };
+TH.hw5 = () => { A(HW, HWG); glow(930, 370, 380, .22); pic('img/k_rhyme.png', { x: 640, y: 200, w: 600, r: 18, rot: 2 }); logo('anthropic_white', 56, 58, 30);
+  T(['IT PLANS', '*AHEAD*'], { x: 54, y: 250, s: 124, w: 560, lh: .98 }); };
+TH.hw6 = () => { A(HW, HWG); glow(950, 370, 380, .2); pic('img/k_layers.png', { x: 660, y: 130, w: 560, r: 18, rot: -2 }); trio(56, 52, 40);
+  T(['AI', 'EXPLAINED', '*SIMPLY*'], { x: 54, y: 190, s: 124, w: 540, lh: .96 }); };
+TH.hw7 = () => { A(HW, HWG); glow(900, 360, 400, .22); pic('img/k_attn.png', { x: 560, y: 250, w: 690, r: 16, rot: 2 });
+  T(['THE *T*', 'IN GPT'], { x: 54, y: 230, s: 140, w: 520, lh: .96 }); };
+TH.hw8 = () => { A(HW, HWG); glow(930, 370, 380, .22); pic('img/k_next.png', { x: 640, y: 180, w: 600, r: 18, rot: -2 }); logo('openai_white', 56, 58, 30);
+  T(['HOW CHATGPT', '*REALLY*', 'WORKS'], { x: 54, y: 190, s: 110, w: 560, lh: .96 }); };
+TH.hw9 = () => { A(HW, HWG); glow(930, 380, 380, .22); pic('img/k_temp.png', { x: 680, y: 140, w: 520, r: 18, rot: 2 });
+  T(['SAME', 'QUESTION,', '*NEW* ANSWER'], { x: 54, y: 190, s: 108, w: 600, lh: .96 }); };
+TH.hw10 = () => { A(HW, HWG); glow(950, 380, 380, .2); pic('img/k_circ.png', { x: 580, y: 280, w: 670, r: 16, rot: -2 });
+  T(['BEFORE YOU', '*TRUST* AI'], { x: 54, y: 240, s: 112, w: 580, lh: .98 }); };

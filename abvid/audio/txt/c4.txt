@@ -1,0 +1,14 @@
+Chapter four.
+How an AI uses tools.
+
+Here's something most people get wrong. The model can't click anything. It can't run code or open a website by itself. All it can do is write text.
+
+So how does it use tools? The app around the model gives it a list of tools, each with a name and a description of what it does. When the model decides it needs one, it writes a structured request. Basically: use the weather tool, for Melbourne. The app sees that request, runs the tool for real, and sends the result back. Then the model carries on. Anthropic's documentation shows exactly this round trip. The model asks for a tool, your code runs it, and the result goes back in.
+
+That's the whole trick. Search, code, a web browser, your files. To the model, they're all just tools it can ask to use.
+
+Some agents can even use a computer the way you do. Anthropic's computer use tool gives Claude screenshots of a screen, plus control of the mouse and keyboard. Same loop: look, act, check.
+
+But every tool needs a connection, and building a custom one for every app gets messy. So Anthropic released an open standard called the Model Context Protocol, or M C P. Its own site calls it a U S B C port for AI applications: one standard way to connect AI to other systems. Build once, and integrate everywhere. And it's supported well beyond Anthropic, by Claude, ChatGPT, Visual Studio Code, Cursor and many others.
+
+The more tools an agent has, the more it can do. And as you'll see later, the more careful you need to be.

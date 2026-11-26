@@ -1,0 +1,25 @@
+/* c10: the whole journey */
+const s=i=>S(PAGE,i);
+chapter(10,s(2).a-.3);
+seq('A',s(4).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;const c=chatwin(g,{x:330,y:200,w:1260,h:560,q:'Explain black holes',qa:t2,qb:t2+1,qs:t3+.6});ILL(g,1450,780);push(.05)});
+seq('B',s(11).a-.3,{},g=>{const t4=s(4).a,t5=s(5).a,t6=s(6).a,t7=s(7).a,t8=s(8).a,t9=s(9).a,t10=s(10).a;
+  const lab=(x,txt,at)=>{const e=cap(g,txt,x,140,'font:600 26px Inter;color:#7ee0c3');fade(e,at)};
+  lab(90,'context window',t4);ctxwin(g,{x:90,y:190,w:400,h:300,at:t4-.1,B:[{lab:'chat',col:'#9fd8a8',w:180,at:t4+.3},{lab:'you',col:'#8fc2f5',w:200,at:t4+.7}]});
+  lab(560,'tokens → numbers',t5);const T=toks(g,['Explain',' black',' holes'],560,230,{fs:44,at:t5,split:t5+.3,ids:[176289,5960,30416],idAt:t5+1.2});
+  lab(1000,'layers of attention',t6);layers(g,1000,450,5,{at:t6,w:380,gap:64,flowAt:t6+.6,dots:5});
+  lab(1440,'scores',t7);probs(g,[{w:' A',p:.48},{w:' Black',p:.31},{w:' In',p:.09}],1440,200,{at:t7,pick:0,pickAt:t8+.8,w:190,labW:110,gap:62,fs:30,ill:false});
+  const ts=tslider(g,1440,420,330,[[0,.35]]);fade(ts,t8);
+  const sv=svgLayer(g);[[490,330,560,280,t5-.2],[940,280,1000,330,t6-.2],[1390,330,1470,260,t7-.2]].forEach(w=>wire(sv,{x1:w[0],y1:w[1],x2:w[2],y2:w[3],a:w[4],col:'#3d5163',w:4,flow:'4 12',speed:50}));
+  wire(sv,{d:'M1640 540 C1640 760 290 760 290 500',a:t9,col:'#7ee0c3',w:5,flow:'5 14',speed:80});cue('whoosh',t9);
+  const A=words('A black hole is a region of space where gravity is so strong that nothing can escape.');writer(g,240,800,A,steps(A.length,t9+.8,s(11).a-.6),{w:1440,fs:40});push(.02)});
+seq('C',s(12).a-.3,{},g=>{const t11=s(11).a;wgrid(g,200,180,8,12,{cw:108,at:t11-.3,nudge:[t11+.8,t11+1.6,t11+2.4],seed:21});
+  const st=['read a vast amount of text','trained with people’s help'];st.forEach((x,i)=>node(g,x,1360,330+i*180,{at:W(PAGE,11,i?'trained':'tuned'),cls:i?'on':''}));push(.03)});
+seq('D',s(13).a-.3,{},g=>{const t12=s(12).a;[['plans ahead',W(PAGE,12,'plan')],['shares ideas across languages',W(PAGE,12,'share')],['works things out its own way',W(PAGE,12,'work things')]].forEach((c,i)=>node(g,`<div style="font:600 34px Inter">${c[0]}</div>`,0,300+i*170,{at:c[1]-.2,cls:'on',css:'left:960px;transform:translateX(-50%)'}));push(.04)});
+seq('E',s(16).a-.3,{},g=>{const t13=s(13).a,t14=s(14).a,t15=s(15).a;
+  ['writing','explaining','brainstorming'].forEach((c,i)=>node(g,c,330+i*420,220,{at:W(PAGE,13,c)-.1,cls:'on',css:'font-size:34px'}));
+  const ck=node(g,'check anything that matters',0,380,{at:W(PAGE,13,'check'),cls:'warn',css:'left:960px;transform:translateX(-50%);font-size:32px'});
+  ['a search engine','a mind reader'].forEach((c,i)=>{const n=node(g,`<span style="text-decoration:line-through;text-decoration-color:#f4a6a6;text-decoration-thickness:4px">${c}</span>`,520+i*480,560,{at:t14+i*1.2,css:'font-size:32px;color:#8d97a5'})});
+  toks(g,words('...the most likely next'),0,780,{fs:52,at:t15-.2,split:t15,ctr:true});push(.03)});
+seq('F',DUR,{},g=>{const t16=s(16).a;const P=['The','AI','Shipper'];const T=toks(g,P,0,430,{fs:90,at:t16,split:t16,ctr:true,show:steps(P.length,t16+.3,t16+1.6)});
+  push(.03)});
+finish();

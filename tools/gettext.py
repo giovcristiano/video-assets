@@ -15,7 +15,7 @@ with sync_playwright() as p:
             H = pg.evaluate("document.documentElement.scrollHeight")
             for y in range(0, min(H, 60000), 900): pg.evaluate(f"window.scrollTo(0,{y})"); pg.wait_for_timeout(60)
             t = pg.evaluate("document.body.innerText"); open(f"{out}/{n}.txt", "w").write(u + "\n\n" + t)
-            links = pg.evaluate("[...document.querySelectorAll('a')].map(a=>a.innerText.trim().replace(/\\s+/g,' ')+' | '+a.href).filter(x=>x.length>4)")
+            links = pg.evaluate("[...document.querySelectorAll('a')].map(a=>(a.innerText||'').trim().replace(/\\s+/g,' ')+' | '+a.href).filter(x=>x.length>4)")
             open(f"{out}/{n}.links", "w").write("\n".join(links)); print(n, r.status if r else None, len(t)); pg.close()
         except Exception as e: print("FAIL", n, str(e)[:120])
     b.close()

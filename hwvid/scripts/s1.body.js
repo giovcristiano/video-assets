@@ -1,0 +1,31 @@
+/* s1: intro */
+const s=i=>S(PAGE,i);
+seq('A1',s(1).a-.3,{},g=>{brand(g,'oai','ChatGPT',285,360,150,.3);brand(g,'ant','Claude',735,360,150,.6);brand(g,'goo','Gemini',1185,360,150,.9);push(.05)});
+seq('A2',s(3).a-.3,{},g=>{const t0=s(1).a-.3;chatwin(g,{x:330,y:70,w:1260,h:940,q:'How does AI actually work?',qa:t0+.3,qb:t0+1.3,qs:t0+1.6,
+    ans:'It predicts the most likely next word, one piece at a time, using patterns it learned from a huge amount of text.',aa:t0+2.3,ab:s(2).a+.6,ansY:200,afs:40});
+  ILL(g,1450,1030);push(.05)});
+seq('B',s(5).a-.3,{},g=>{const t3=s(3).a,t4=s(4).a;
+  const db=mk(g,'hwBox',`<svg viewBox="0 0 200 200" width="200" height="200"><ellipse cx="100" cy="46" rx="70" ry="22" fill="none" stroke="#8fc2f5" stroke-width="7"/><path d="M30 46v108c0 12 31 22 70 22s70-10 70-22V46M30 100c0 12 31 22 70 22s70-10 70-22" fill="none" stroke="#8fc2f5" stroke-width="7"/></svg>`,'left:420px;top:300px;width:400px;height:400px;display:flex;align-items:center;justify-content:center');
+  const cp=mk(g,'hwBox',`<svg viewBox="0 0 200 200" width="200" height="200"><rect x="56" y="22" width="110" height="136" rx="14" fill="none" stroke="#c5a8f5" stroke-width="7"/><rect x="30" y="50" width="110" height="136" rx="14" fill="#10141b" stroke="#c5a8f5" stroke-width="7"/><path d="M52 92h66M52 118h66M52 144h44" stroke="#c5a8f5" stroke-width="6" stroke-linecap="round"/></svg>`,'left:1100px;top:300px;width:400px;height:400px;display:flex;align-items:center;justify-content:center');
+  enter(db,t3-.1,{dy:30});enter(cp,t4-.1,{dy:30});cap(g,'looking it up',536,730);cap(g,'copying an answer',1196,730);
+  const sv=svgLayer(g);[[db,t3+1.2,420,300],[cp,t4+.9,1100,300]].forEach(([e,tt,x,y])=>{wire(sv,{d:`M${x+70} ${y+70}L${x+330} ${y+330}`,a:tt,col:'#f4a6a6',w:12,d0:.35});wire(sv,{d:`M${x+330} ${y+70}L${x+70} ${y+330}`,a:tt+.15,col:'#f4a6a6',w:12,d0:.35});cue('blip',tt)});
+  on(t=>{g.querySelectorAll('.hwCap').forEach((c,i)=>{c.style.opacity=eo(prog(t,[t3,t4][i]+.2,[t3,t4][i]+.5))})});push(.04)});
+seq('C',s(6).a-.3,{},g=>{const t5=s(5).a;const P=['The',' sky',' is'];toks(g,P,300,250,{fs:84,at:t5-.2,split:t5+.4});
+  probs(g,[{w:' blue',p:.62},{w:' grey',p:.11},{w:' clear',p:.09},{w:' dark',p:.05}],420,470,{at:t5+1.2,pick:0,pickAt:t5+3.2,w:620,labW:190});
+  const nx=toks(g,[' blue'],880,250,{fs:84,at:t5+3.5,split:t5+3.5,col0:3});push(.04)});
+seq('D',s(11).a-.3,{},g=>{const T=[s(7).a,s(8).a,s(9).a,s(10).a],X=[150,580,1010,1440],W=330,Y=290,H=400;
+  const B=T.map((tt,i)=>{const b=mk(g,'hwBox','',`left:${X[i]}px;top:${Y}px;width:${W}px;height:${H}px;overflow:hidden`);enter(b,tt-.2,{dy:30});return b});
+  const L=[];for(let k=0;k<7;k++)L.push(mk(B[0],'','',`position:absolute;left:36px;top:${50+k*44}px;height:14px;border-radius:7px;background:${HC[k%6]};opacity:.75`));
+  const bub=(p,y,w,c)=>mk(p,'','',`position:absolute;left:${36}px;top:${y}px;width:${w}px;height:66px;border-radius:18px;background:${c}`);
+  const a1=bub(B[1],60,250,'rgba(143,194,245,.22)'),a2=bub(B[1],60,200,'rgba(246,200,122,.22)');
+  const M=[];for(let k=0;k<9;k++)M.push(mk(B[2],'','',`position:absolute;${k%2?'right':'left'}:30px;width:${150+(k*53)%90}px;height:48px;border-radius:14px;background:${k%2?'#1e2530':'#151b24'}`));
+  const q=bub(B[3],70,258,'#151b24');const wr=mk(B[3],'',`<svg viewBox="0 0 100 90" width="120" height="108"><path d="M50 6L95 84H5Z" fill="none" stroke="#f4a6a6" stroke-width="7" stroke-linejoin="round"/><path d="M50 34v24" stroke="#f4a6a6" stroke-width="8" stroke-linecap="round"/><circle cx="50" cy="70" r="5" fill="#f4a6a6"/></svg>`,'position:absolute;left:105px;top:190px;opacity:0');
+  ['seconds','a new answer','long chats','confident errors'].forEach((c,i)=>{const e=cap(g,c,X[i]+W/2,Y+H+28,'transform:translateX(-50%)');fade(e,T[i]+.3)});
+  on(t=>{L.forEach((l,k)=>{l.style.width=(258*(k===6?.55:1)*eio(prog(t,T[0]+.2+k*.12,T[0]+.5+k*.12)))+'px'});
+    const sw=Math.floor(Math.max(0,t-T[1])/.9)%2;a1.style.opacity=t<T[1]?0:sw?0:1;a2.style.opacity=t<T[1]?0:sw?1:0;
+    M.forEach((m,k)=>{const y=40+k*64-Math.max(0,t-T[2])*38;m.style.top=y+'px';const f=clamp((y-40)/200);m.style.opacity=t<T[2]?0:.25+.75*f;m.style.filter=`blur(${(1-f)*3}px)`});
+    q.style.opacity=t<T[3]?0:1;wr.style.opacity=eo(prog(t,T[3]+.6,T[3]+.9));wr.style.transform=`scale(${lerp(.6,1,eback(prog(t,T[3]+.6,T[3]+1)))})`});cue('blip',T[3]+.6);push(.03)});
+seq('E',DUR,{},g=>{const t11=s(11).a;
+  const C=[['hw_att.jpg',0,60,1100,520,.62,190,280,-5],['hw_tr_intro.jpg',380,130,820,560,.8,640,230,2],['hw_g_auto.jpg',300,150,900,420,.7,1100,320,6]];
+  C.forEach((c,i)=>{const cr=crop(g,c[0],c[1],c[2],c[3],c[4],c[5],c[6],c[7]);const host=cr.el||g.lastChild;enter(host,t11+.3+i*.5,{dy:50,pre:`rotate(${c[8]}deg) `})});push(.05)});
+finish();

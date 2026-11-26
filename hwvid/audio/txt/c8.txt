@@ -1,0 +1,12 @@
+Chapter eight.
+Why it never answers the same way twice.
+
+Ask the same question twice and you'll often get two different answers. That's not a bug. It's by design.
+
+When the model makes its guess, it doesn't produce just one word. It gives a score to every possible next token. Right might be very likely, back a bit less, around less likely still. Then one gets picked, and it isn't always the top one.
+
+How adventurous that pick is depends on a setting called temperature. Anthropic explains it like this. Higher temperatures lead to more creative and varied outputs. Lower temperatures stick to the most probable words and answers. Developers can set it themselves. In the chat apps, it's set for you.
+
+And even at the lowest setting, Anthropic says the results aren't fully identical every time.
+
+This is why a second try can give you a better answer. It's also a handy way to catch made-up facts. Which brings us to the biggest problem of all.

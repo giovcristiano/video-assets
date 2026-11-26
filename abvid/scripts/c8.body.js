@@ -1,0 +1,24 @@
+/* c8: how to brief an agent */
+const s=i=>S(PAGE,i);
+chapter(8,s(2).a-.3);
+seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;const tk=node(g,'<span style="color:#8d97a5">Task:</span> research laptops',0,120,{at:t2-.2,css:'left:960px;transform:translateX(-50%);font-size:32px'});
+  const R=[['act','Search: laptops'],['act','Search: laptops'],['check','47 results, which ones?'],['act','Search: best laptops'],['check','No budget given'],['check','No idea what “done” looks like']];
+  runlog(g,{x:460,y:260,w:1000,h:640,title:'Agent run',rows:R.map((r,i)=>({k:r[0],txt:r[1],at:t2+.4+i*.45})),fs:27});mk(g,'mdk','illustration','left:1340px;top:920px;font:500 19px Inter;color:#5f6976');push(.02)});
+RA('B',s(6).a-.3,'ab_mu_brief',[['dup',s(4).a+.3],['brief',s(5).a+.2]],{x:380,up:180,w:820});
+seq('C',s(26).a-.3,{},g=>{const t6=s(6).a;const card=mk(g,'abBox','','left:150px;top:110px;width:1000px;height:860px;padding:34px 44px;box-sizing:border-box');enter(card,t6-.2,{dy:30});
+  mk(card,'',`<div style="display:flex;align-items:center;gap:14px;font:600 30px Inter;color:#eef1f5">${ICO('list',38,AMB2,2)}The brief</div>`,'');
+  const ROW=[['Objective',s(8).a,s(11).a,'Find 3 laptops that are good for video editing, within a budget you set'],['Output format',s(13).a,s(15).a,'A table: name, price, battery life, source link'],['Tools and sources',s(17).a,s(19).a,'Only the makers’ own sites and 2 review sites you trust'],['Boundaries',s(21).a,s(23).a,'Don’t buy anything. Don’t sign up for anything. Stop and ask me if you’re not sure.']];
+  ROW.forEach((r,i)=>{const e=mk(card,'',`<div style="display:flex;align-items:center;gap:16px"><span class="bx abBx"></span><b style="font:700 30px Inter;color:#ffb454">${i+1}. ${r[0]}</b></div><div class="v" style="font:500 27px Inter;color:#dfe4ea;margin:12px 0 0 56px;line-height:1.4;min-height:38px"></div>`,'margin-top:34px;opacity:0');
+    const v=e.querySelector('.v'),bx=e.querySelector('.bx');cue('pop',r[1]);cue('tick',r[2]+.2);
+    on(t=>{e.style.opacity=eo(prog(t,r[1]-.2,r[1]+.2));const full=i===3?r[3]:r[3];let txt=typed(full,t,r[2],r[2]+(i===3?3.6:1.4));
+      if(i===0&&t>s(10).a&&t<r[2])txt='<span style="text-decoration:line-through;text-decoration-color:#ff7a6b;text-decoration-thickness:3px;color:#8d97a5">research laptops</span>';v.innerHTML=txt;
+      const d=t>r[2]+1.5;bx.innerHTML=d?ICO('check',28,AGR,3):'';bx.style.borderColor=d?AGR:'#3d4a57'})});
+  const tb=mk(g,'abBox','','left:1220px;top:300px;width:560px;padding:24px 26px;box-sizing:border-box');enter(tb,s(15).a+.4,{dy:30});[['Name','Price','Battery','Link'],['Laptop A','$$','10h','↗'],['Laptop B','$$$','14h','↗'],['Laptop C','$$','12h','↗']].forEach((r,i)=>mk(tb,'',r.map(c=>`<span style="flex:1">${c}</span>`).join(''),`display:flex;padding:12px 4px;font:${i?500:600} 24px Inter;color:${i?'#dfe4ea':'#8d97a5'};border-bottom:1px solid #222a35`));
+  cap(g,'what you’ll get back',1220,250);mk(g,'mdk','illustration','left:1660px;top:560px;font:500 19px Inter;color:#5f6976');push(.015)});
+seq('D',DUR,{},g=>{const t26=s(26).a,t27=s(27).a,t28=s(28).a;const p=mk(g,'abBox','','left:460px;top:140px;width:1000px;padding:34px 44px;box-sizing:border-box');enter(p,t26+.2,{dy:30});
+  mk(p,'',`<div style="display:flex;align-items:center;gap:14px;font:600 30px Inter;color:#eef1f5">${ICO('list',36,BLU,2)}Here’s my plan</div>`,'');
+  const S2=['Search the makers’ sites for video-editing laptops','Check two review sites for each one','Buy the cheapest one','Put the top 3 in a table'].map((x,i)=>mk(p,'',`${i+1}. ${x}`,`font:500 28px Inter;color:#dfe4ea;margin-top:20px;padding:6px 10px;border-radius:8px`));
+  const bt=mk(p,'','<span style="padding:14px 30px;border-radius:12px;background:#ffb454;color:#1a1f28;font:600 26px Inter">Approve</span><span style="padding:14px 30px;border-radius:12px;border:2px solid #3d4a57;color:#dfe4ea;font:600 26px Inter;margin-left:18px">Change step 3</span>','margin-top:34px;display:flex;opacity:0');
+  on(t=>{S2.forEach((e,i)=>{e.style.opacity=eo(prog(t,t27+i*.25,t27+.3+i*.25))});bt.style.opacity=eo(prog(t,t27+1.4,t27+1.7));const w=S2[2];const bad=t>t28;w.style.background=bad?'rgba(255,122,107,.14)':'transparent';w.style.color=bad?'#ff7a6b':'#dfe4ea';w.style.textDecoration=t>t28+1.2?'line-through':'none'});
+  cue('blip',t28);cue('tick',t28+1.2);mk(g,'mdk','illustration','left:1340px;top:820px;font:500 19px Inter;color:#5f6976');push(.02)});
+finish();

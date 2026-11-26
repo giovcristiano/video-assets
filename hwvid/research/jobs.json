@@ -1,0 +1,285 @@
+[
+ {
+  "name": "hw_att",
+  "url": "https://arxiv.org/abs/1706.03762",
+  "at": "Attention Is All You Need$",
+  "above": 160,
+  "h": 760,
+  "keys": {
+   "title": "Attention Is All You Need",
+   "date": "Submitted on 12 Jun 2017",
+   "tf": "We propose a new simple network architecture, the Transformer, based solely on attention mechanisms"
+  }
+ },
+ {
+  "name": "hw_instr",
+  "url": "https://arxiv.org/abs/2203.02155",
+  "at": "Training language models to follow instructions with human feedback$",
+  "above": 160,
+  "h": 820,
+  "keys": {
+   "title": "Training language models to follow instructions with human feedback",
+   "pref": "outputs from the 1.3B parameter InstructGPT model are preferred to outputs from the 175B GPT-3, despite having 100x fewer parameters",
+   "rlhf": "reinforcement learning from human feedback"
+  }
+ },
+ {
+  "name": "hw_gpt3",
+  "url": "https://arxiv.org/abs/2005.14165",
+  "at": "Language Models are Few-Shot Learners$",
+  "above": 160,
+  "h": 760,
+  "keys": {
+   "title": "Language Models are Few-Shot Learners",
+   "p175": "an autoregressive language model with 175 billion parameters"
+  }
+ },
+ {
+  "name": "hw_hall",
+  "url": "https://arxiv.org/abs/2509.04664",
+  "at": "Why Language Models Hallucinate$",
+  "above": 160,
+  "h": 760,
+  "keys": {
+   "title": "Why Language Models Hallucinate",
+   "stud": "Like students facing hard exam questions",
+   "rew": "reward guessing over acknowledging uncertainty",
+   "test": "language models are optimized to be good test-takers"
+  }
+ },
+ {
+  "name": "hw_gl_pre",
+  "url": "https://docs.claude.com/en/docs/about-claude/glossary",
+  "at": "Pretraining is the initial process",
+  "above": 110,
+  "h": 420,
+  "keys": {
+   "pre": "These pretrained models are not inherently good at answering questions or following instructions"
+  }
+ },
+ {
+  "name": "hw_gl_ft",
+  "url": "https://docs.claude.com/en/docs/about-claude/glossary",
+  "at": "Fine-tuning is the process of further training",
+  "above": 110,
+  "h": 380,
+  "keys": {
+   "ft": "Fine-tuning is the process of further training a pretrained language model using additional data"
+  }
+ },
+ {
+  "name": "hw_gl_rlhf",
+  "url": "https://docs.claude.com/en/docs/about-claude/glossary",
+  "at": "Reinforcement learning from human feedback \\(RLHF\\) is a technique",
+  "above": 110,
+  "h": 420,
+  "keys": {
+   "rank": "Human feedback consists of ranking a set of two or more example texts",
+   "pref": "encourages the model to prefer outputs that are similar to the higher-ranked ones"
+  }
+ },
+ {
+  "name": "hw_gl_temp",
+  "url": "https://docs.claude.com/en/docs/about-claude/glossary",
+  "at": "Temperature is a parameter",
+  "above": 110,
+  "h": 520,
+  "keys": {
+   "hi": "Higher temperatures lead to more creative and diverse outputs",
+   "lo": "Lower temperatures result in more conservative and deterministic outputs",
+   "zero": "Even with temperature set to 0, the results will not be fully deterministic"
+  }
+ },
+ {
+  "name": "hw_gl_ctx",
+  "url": "https://docs.claude.com/en/docs/about-claude/glossary",
+  "at": "refers to the amount of text a language model can look back on",
+  "above": 110,
+  "h": 420,
+  "keys": {
+   "wm": "represents a .working memory. for the model"
+  }
+ },
+ {
+  "name": "hw_gl_rag",
+  "url": "https://docs.claude.com/en/docs/about-claude/glossary",
+  "at": "Retrieval augmented generation \\(RAG\\) is a technique",
+  "above": 110,
+  "h": 460,
+  "keys": {
+   "ctx": "passed into the context window"
+  }
+ },
+ {
+  "name": "hw_ctx",
+  "url": "https://docs.claude.com/en/docs/build-with-claude/context-windows",
+  "at": "refers to all the text a language model can reference",
+  "above": 160,
+  "h": 560,
+  "keys": {
+   "wm": "represents a .working memory. for the model",
+   "rot": "As token count grows, accuracy and recall degrade, a phenomenon known as context rot"
+  }
+ },
+ {
+  "name": "hw_tr_intro",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "aren.t programmed directly by humans",
+  "above": 220,
+  "h": 760,
+  "keys": {
+   "prog": "Language models like Claude aren.t programmed directly by humans",
+   "strat": "they learn their own strategies to solve problems",
+   "dont": "we don.t understand how models do most of the things they do"
+  }
+ },
+ {
+  "name": "hw_tr_micro",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "try to build a kind of AI microscope",
+  "above": 200,
+  "h": 640,
+  "keys": {
+   "mic": "try to build a kind of AI microscope"
+  }
+ },
+ {
+  "name": "hw_tr_rhyme",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "Instead, we found that Claude plans ahead",
+  "above": 420,
+  "h": 760,
+  "keys": {
+   "poem": "He saw a carrot and had to grab it",
+   "plan": "Instead, we found that Claude plans ahead"
+  }
+ },
+ {
+  "name": "hw_tr_lang",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "the same core features for the concepts of smallness and oppositeness activate",
+  "above": 260,
+  "h": 620,
+  "keys": {
+   "small": "the same core features for the concepts of smallness and oppositeness activate"
+  }
+ },
+ {
+  "name": "hw_tr_math",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "One path computes a rough approximation",
+  "above": 220,
+  "h": 760,
+  "keys": {
+   "two": "One path computes a rough approximation of the answer and the other focuses on precisely determining the last digit of the sum"
+  }
+ },
+ {
+  "name": "hw_tr_cot",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "Claude sometimes makes up plausible-sounding steps",
+  "above": 220,
+  "h": 560,
+  "keys": {
+   "steps": "Claude sometimes makes up plausible-sounding steps to get where it wants to go"
+  }
+ },
+ {
+  "name": "hw_tr_hall",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "At a basic level, language model training incentivizes hallucination",
+  "above": 200,
+  "h": 760,
+  "keys": {
+   "basic": "At a basic level, language model training incentivizes hallucination: models are always supposed to give a guess for the next word",
+   "def": "refusal to answer is the default behavior"
+  }
+ },
+ {
+  "name": "hw_tr_batkin",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "Michael Batkin\\)",
+  "above": 560,
+  "h": 760,
+  "keys": {
+   "mj": "basketball player Michael Jordan",
+   "mb": "Michael Batkin"
+  }
+ },
+ {
+  "name": "hw_g_attn",
+  "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+  "at": "Consider the following sentence",
+  "above": 380,
+  "h": 760,
+  "keys": {
+   "q": "How much does each other token of input affect the interpretation of this token",
+   "tired": "The animal didn't cross the street because it was too tired"
+  }
+ },
+ {
+  "name": "hw_g_wide",
+  "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+  "at": "The animal didn't cross the street because it was too wide",
+  "above": 160,
+  "h": 520,
+  "keys": {
+   "wide": "The animal didn't cross the street because it was too wide"
+  }
+ },
+ {
+  "name": "hw_g_layers",
+  "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+  "at": "While earlier layers might focus on basic syntax",
+  "above": 220,
+  "h": 560,
+  "keys": {
+   "lay": "While earlier layers might focus on basic syntax"
+  }
+ },
+ {
+  "name": "hw_g_auto",
+  "url": "https://developers.google.com/machine-learning/crash-course/llm/transformers",
+  "at": "LLMs are essentially autocomplete mechanisms",
+  "above": 220,
+  "h": 560,
+  "keys": {
+   "auto": "LLMs are essentially autocomplete mechanisms"
+  }
+ },
+ {
+  "name": "hw_cloud",
+  "url": "https://cloud.google.com/ai/llms",
+  "at": "the Transformer developed by Google in 2017",
+  "above": 260,
+  "h": 620,
+  "keys": {
+   "tf": "the Transformer developed by Google in 2017"
+  },
+  "js": "()=>{for(const b of document.querySelectorAll('button,a')){if(/OK, got it/i.test(b.innerText||''))b.click()};return true}",
+  "css": "devsite-snackbar,.devsite-snackbar,[class*=cookie-bar],[class*=snackbar]{display:none!important}"
+ },
+ {
+  "name": "hw_redhall",
+  "url": "https://docs.claude.com/en/docs/test-and-evaluate/strengthen-guardrails/reduce-hallucinations",
+  "at": "Allow Claude to say",
+  "above": 200,
+  "h": 900,
+  "keys": {
+   "idk": "Allow Claude to say .I don.t know.",
+   "quote": "Use direct quotes for factual grounding",
+   "cite": "Verify with citations",
+   "bon": "Best-of-N verification"
+  }
+ },
+ {
+  "name": "hw_tr_carry",
+  "url": "https://www.anthropic.com/research/tracing-thoughts-language-model",
+  "at": "it describes the standard algorithm involving carrying the 1",
+  "above": 260,
+  "h": 560,
+  "keys": {
+   "carry": "it describes the standard algorithm involving carrying the 1"
+  }
+ }
+]

@@ -1,0 +1,343 @@
+https://www.ibm.com/think/topics/ai-agents
+
+Subscribe
+Join IBM at AWS re:Invent Discover how we deliver AI speed with enterprise control on AWS 
+What are AI agents?
+AI agents
+Welcome
+Introduction
+Overview
+AI agents versus AI assistants
+Agentic AI
+Agentic AI versus generative AI
+AI agent development
+Evolution of AI agents
+Types of AI agents
+Components
+Architecture
+Protocols
+Lifecycle and operations
+Multi-agent systems
+Frameworks
+Governance
+Agentic RAG
+Use cases and applications
+By Anna Gutowska
+AI agents defined
+
+An artificial intelligence (AI) agent is a system that autonomously performs tasks by designing workflows with available tools.
+
+AI agents can encompass a wide range of functions beyond natural language processing including decision-making, problem-solving, interacting with external environments and performing actions.
+
+AI agents solve complex tasks across enterprise applications, including software design, IT automation, code generation and conversational assistance. They use the advanced natural language processing techniques of large language models (LLMs) to comprehend and respond to user inputs step-by-step and determine when to call on external tools.
+
+For instance, Dynamiq built a multi-agent legal research assistant for a major insurance client using IBM watsonx Orchestrate. The system routes incoming legal queries through a low-cost IBM Granite classifier first, escalating only complex cases to a more capable research agent. This pattern of intelligent routing between specialized agents cut contract review time from 90 minutes to just 45 while keeping every decision auditable and cost-effective.
+
+How AI agents work
+
+At the core of AI agents are large language models (LLMs). For this reason, AI agents are often referred to as LLM agents. Traditional LLMs, such as IBM Granite® models, produce their responses based on the data used to train them and are bounded by knowledge and reasoning limitations. In contrast, agentic technology uses tool calling on the backend to obtain up-to-date information, optimize workflows and create subtasks autonomously to achieve complex goals.
+
+In this process, the autonomous agent learns to adapt to user expectations over time. The agent’s ability to store past interactions in memory and plan future actions encourages a personalized experience and comprehensive responses.1 This tool calling can be achieved without human intervention and broadens the possibilities for real-world applications of these AI systems. These three stages or agentic components define how agents operate:
+
+NEW: AI agents are evolving. How enterprises manage them needs to evolve too.
+
+Discover the latest watsonx Orchestrate developments announced at TechXchange 2026 and see what’s changing in enterprise AI agent management, orchestration and governance.
+
+See what’s next
+Goal initialization and planning
+
+Although AI agents are autonomous in their decision-making processes, they require goals and predefined rules defined by humans.2 There are three main influences on autonomous agent behavior:
+
+The team of developers that design and train the agentic AI system. 
+The team that deploys the agent and provides the user with access to it.
+The user that provides the AI agent with specific goals to accomplish and establishes available tools to use.
+
+Given the user's goals and the agent’s available tools, the AI agent then performs task decomposition to improve performance.3 Essentially, the agent creates a plan of specific tasks and subtasks to accomplish the complex goal.
+
+For simple tasks, planning is not a necessary step. Instead, an agent can iteratively reflect on its responses and improve them without planning its next steps.
+
+Reasoning with available tools
+
+AI agents base their actions on the information that they perceive. However, they often lack the full knowledge required to tackle every subtask within a complex goal. To bridge this gap, they turn to available tools such as external datasets, web searches, APIs and even other agents.
+
+When the missing information is gathered, the agent updates its knowledge base and engages in agentic reasoning. This process involves continuously reassessing its plan of action and making self-corrections, which enables more informed and adaptive decision-making.
+
+To help illustrate this process, imagine a user planning their vacation. The user tasks an AI agent with predicting which week in the next year would likely have the best weather for their surfing trip in Greece. 
+
+Because the LLM model at the core of the agent does not specialize in weather patterns, it cannot rely solely on its internal knowledge. Therefore, the agent gathers information from an external database containing daily weather reports for Greece over the past several years.
+
+Despite acquiring this new information, the agent still cannot determine the optimal weather conditions for surfing and so, the next subtask is created. For this subtask, the agent communicates with an external agent that specializes in surfing. Let’s say that in doing so, the agent learns that high tides and sunny weather with little to no rain provide the best surfing conditions.
+
+The agent can now combine the information it has learned from its tools to identify patterns. It can predict which week next year in Greece will likely have high tides, sunny weather and a low chance of rain. These findings are then presented to the user. This sharing of information between tools is what allows AI agents to be more general purpose than traditional AI models.3
+
+Learning and reflection
+
+AI agents use feedback mechanisms, such as other AI agents and human-in-the-loop (HITL) to improve the accuracy of their responses. Let’s return to our previous surfing example to highlight this process. After the agent forms its response to the user, it stores the learned information along with the user’s feedback to improve performance and adjust to user preferences for future goals.
+
+If other agents were used to reach the goal, their feedback might also be used. Multi-agent feedback can be especially useful in minimizing the time that human users spend providing direction. However, users can also provide feedback throughout the agent’s actions and internal reasoning to better align the results with the intended goal.2
+
+Feedback mechanisms improve the AI agent’s reasoning and accuracy, which is commonly referred to as iterative refinement.3 To avoid repeating the same mistakes, AI agents can also store data about solutions to previous obstacles in a knowledge base.
+
+Join 100,000+ subscribers for the latest tech news
+
+Stay up to date on the most important—and intriguing—industry news on AI, automation, data, quantum, infrastructure and security with the Think Newsletter, delivered twice weekly. 
+
+Agentic versus nonagentic AI chatbots
+
+AI chatbots use conversational AI techniques such as natural language processing (NLP) to understand user questions and automate responses to them. These chatbots are a modality whereas agency is a technological framework.
+
+Nonagentic AI chatbots are ones without available tools, memory or reasoning. They can reach only short-term goals and cannot plan ahead. As we know them, nonagentic chatbots require continuous user input to respond.
+
+They can produce responses to common prompts that most likely align with user expectations but perform poorly on questions unique to the user and their data. Because these chatbots do not hold memory, they cannot learn from their mistakes if their responses are unsatisfactory.
+
+In contrast, agentic AI chatbots learn to adapt to user expectations over time, providing a more personalized experience and comprehensive responses. They can complete complex tasks by creating subtasks without human intervention and considering different plans. These plans can also be self-corrected and updated as needed. Agentic AI chatbots, unlike nonagentic ones, assess their tools and use their available resources to complete information gaps.
+
+Reasoning paradigms
+
+There is not one standard architecture for building AI agents. Several paradigms exist for solving multistep problems.
+
+ReAct (reasoning and action)
+
+With the ReAct paradigm, we can instruct agents to “think” and plan after each action taken and with each tool response to decide which tool to use next. These loops, known as Think-Act-Observe, are used to solve problems step by step and iteratively improve upon responses.
+
+Through the prompt structure, agents can be instructed to reason slowly and to display each “thought.”4 The agent’s verbal reasoning gives insight into how responses are formulated. In this framework, agents continuously update their context with new reasoning. This approach can be interpreted as a form of Chain-of-Thought prompting.
+
+ReWOO (reasoning without observation)
+
+The ReWOO method, unlike ReAct, eliminates the dependence on tool outputs for action planning. Instead, agents plan upfront. Redundant tool usage is avoided by anticipating which tools to use upon receiving the initial prompt from the user. This approach is desirable from a human-centered perspective because the user can confirm the plan before it is executed.
+
+The ReWOO workflow is made up of three modules. In the planning module, the agent anticipates its next steps given a user's prompt. The next stage entails collecting the outputs produced by calling these tools. Lastly, the agent pairs the initial plan with the tool outputs to formulate a response. This planning ahead can greatly reduce token usage and computational complexity and the repercussions of intermediate tool failure.5
+
+Types of AI agents
+
+AI agents can be developed to have varying levels of capabilities. A simple agent might be preferred for straightforward goals to limit unnecessary computational complexity. In order of simplest to most advanced, there are 5 main agent types:
+
+1. Simple reflex agents
+
+Simple reflex agents are the simplest agent form that grounds actions on perception. This agent does not hold any memory, nor does it interact with other agents if it is missing information. These agents function on a set of so-called reflexes or rules. This behavior means that the agent is preprogrammed to perform actions that correspond to certain conditions being met.
+
+If the agent encounters a situation that it is not prepared for, it cannot respond appropriately. The agents are effective in environments that are fully observable granting access to all necessary information.6
+
+Example: If it is 8 PM, then the heating is activated—for instance, a thermostat that turns on the heating system at a set time every night.
+
+
+Simple reflex agent diagram
+2. Model-based reflex agents
+
+Model-based reflex agents use both their current perception and memory to maintain an internal model of the world. As the agent continues to receive new information, the model is updated. The agent’s actions depend on its model, reflexes, previous precepts and current state.
+
+These agents, unlike simple reflex agents, can store information in memory and can operate in environments that are partially observable and changing. However, they are still limited by their set of rules.6
+
+Example: A robot vacuum cleaner. As it cleans a dirty room, it senses obstacles such as furniture and adjusts around them. The robot also stores a model of the areas that it has already cleaned to not get stuck in a loop of repeated cleaning.
+
+Model-based reflex agent diagram
+3. Goal-based agents
+
+Goal-based agents have an internal model of the world and also a goal or set of goals. These agents search for action sequences that reach their goal and plan these actions before acting on them. This search and planning improve their effectiveness when compared to simple and model-based reflex agents.7
+
+Example: A navigation system that recommends the fastest route to your destination. The model considers various routes that reach your destination, or in other words, your goal. In this example, the agent’s condition-action rule states that if a quicker route is found, the agent recommends that one instead.
+
+Goal-based agent diagram
+4. Utility-based agents
+
+Utility-based agents select the sequence of actions that reach the goal and also maximize utility or reward. Utility is calculated through a utility function. This function assigns a utility value, a metric measuring the usefulness of an action or how “happy” makes the agent, to each scenario based on a set of fixed criteria.
+
+The criteria can include factors such as progression toward the goal, time requirements or computational complexity. The agent then selects the actions that maximize the expected utility. Hence, these agents are useful in cases where multiple scenarios achieve a wanted goal and an optimal one must be selected.7
+
+Example: A navigation system that recommends the route to your destination that optimizes fuel efficiency and minimizes the time spent in traffic and the cost of tolls. This agent measures utility through this set of criteria to select the most favorable route.
+
+Utility-based agent diagram
+5. Learning agents
+
+Learning agents hold the same capabilities as the other agent types but are unique in their ability to learn. New experiences are added to their initial knowledge base, which occurs autonomously. This learning enhances the agent’s ability to operate in unfamiliar environments. Learning agents might be utility or goal-based in their reasoning and are composed of four main elements:7
+
+Learning: This process improves the agent’s knowledge by learning from the environment through its precepts and sensors.
+Critic: This component provides feedback to the agent on whether the quality of its responses meets the performance standard.
+Performance: This element is responsible for selecting actions upon learning.
+Problem generator: This module creates various proposals for actions to be taken.
+
+Example: Personalized recommendations on e-commerce sites. These agents track user activity and preferences in their memory. This information is used to recommend certain products and services to the user. The cycle repeats each time new recommendations are made. The user’s activity is continuously stored for learning purposes. In doing so, the agent improves its accuracy over time.
+
+Learning agent diagram
+Use cases of AI agents
+Customer experience
+
+AI agents can be integrated into websites and apps to enhance the customer experience by serving as a virtual assistant, providing mental health support, simulating interviews and other related tasks.8 There are many no-code templates for user implementation, making the process of creating these AI agents even easier.
+
+Healthcare
+
+AI agents can be used for various real-world healthcare applications. Multi-agent systems can be useful for problem-solving in such settings. From treatment planning for patients in the emergency department to managing drug processes, these systems save the time and effort of medical professionals for more urgent tasks.9
+
+Emergency response
+
+If there is a natural disaster, AI agents can use deep learning algorithms to retrieve the information of users on social media sites that need rescue. The locations of these users can be mapped to assist rescue services in saving more people in less time. Therefore, AI agents can greatly benefit human life in both mundane, repetitive tasks and life-saving situations.10
+
+Finance and supply chain
+
+Agents can be designed to analyze real-time financial data, anticipate future market trends and optimize supply chain management. The customizability of autonomous AI agents provides us with personalized outputs to our unique data. When working with financial data, it is important to enforce security measures for data privacy.
+
+Benefits of AI agents
+Task automation
+
+With the ongoing advancements in generative AI and machine learning, there is a growing interest in workflow optimization through AI, or intelligent automation. AI agents are AI tools that can automate complex tasks that would otherwise require human resources. This shift converts to goals being reached inexpensively, rapidly and at scale. In turn, these advancements mean human agents do not need to provide direction to the AI assistant for creating and navigating its tasks.
+
+Greater performance
+
+Multi-agent frameworks tend to outperform singular agents.11 This is because the more plans of action are available to an agent, the more learning and reflection occur.
+
+An AI agent incorporating knowledge and feedback from other AI agents specializing in related areas can be useful for information synthesis. This backend collaboration of AI agents and the ability to fill information gaps are unique to agentic frameworks, making them a powerful tool and a meaningful advancement in artificial intelligence.
+
+Quality of responses
+
+AI agents provide responses that are more comprehensive, accurate and personalized to the user than traditional AI models. This adaptability is important to us as users because higher-quality responses typically yield a better customer experience. As previously described, this capability is made possible through exchanging information with other agents, through tools and updating their memory stream. These behaviors emerge on their own and are not preprogrammed.12
+
+Risks and limitations
+Multi-agent dependencies
+
+Certain complex tasks require the knowledge of multiple AI agents. Orchestration of these multi-agent frameworks has a risk of malfunction. Multi-agent systems built on the same foundation models might experience shared pitfalls. Such weaknesses can cause a system-wide failure of all involved agents or display vulnerability to adverse attacks.13 This highlights the importance of data governance in building foundation models and thorough training and testing processes.
+
+Infinite feedback loops
+
+The convenience of the hands-off reasoning for human users enabled by AI agents also comes with its risks. Agents that are unable to create a comprehensive plan or reflect on their findings, might find themselves repeatedly calling the same tools, causing infinite feedback loops. To avoid these redundancies, some level of real-time human monitoring might be used.13
+
+Computational complexity
+
+Building AI agents from scratch is both time-consuming and can also be computationally expensive. The resources required for training a high-performance agent can be extensive. In addition, depending on the complexity of the task, agents can take several days to complete tasks.12
+
+Data privacy
+
+If mismanaged, the integration of AI agents with business processes and customer management systems can raise some serious security concerns. For example, imagine AI agents leading the software development process, taking coding copilots to the next level, or determining pricing for clients—without any human oversight or guardrails. The results of such scenarios might be detrimental due to the experimental and often unpredictable behavior of agentic AI.
+
+Therefore, it is essential for AI providers such as IBM, Microsoft and OpenAI to remain proactive. They must implement extensive security protocols to ensure that sensitive employee and customer data are securely stored. Responsible deployment practices are key to minimizing risk and maintaining trust in these rapidly evolving technologies.
+
+Best practices
+Activity logs
+
+To address the concerns of multi-agent dependencies, developers can provide users with access to a log of agent actions.14 The actions can include the use of external tools and describe the external agents used to reach the goal. This transparency grants users insight into the iterative decision-making process, provides the opportunity to discover errors and builds trust.
+
+Interruption
+
+Preventing autonomous AI agents from running for overly long periods of time is recommended. Particularly, in cases of unintended infinite feedback loops, changes in access to certain tools, or malfunctioning due to design flaws. One way to accomplish this goal is by implementing interruptibility.
+
+Maintaining control of this decision involves allowing human users the option to gracefully interrupt a sequence of actions or the entire operation. Choosing if and when to interrupt an AI agent requires some thoughtfulness as some terminations can cause more harm than good. For instance, it might be safer to allow a faulty agent to continue assisting in a life-threatening emergency than to completely shut it down.5
+
+Unique agent identifiers
+
+To mitigate the risk of agentic systems being used for malicious purposes, unique identifiers can be implemented. If these identifiers were required for agents to access external systems, tracing the origin of the agent’s developers, deployers and user would become easier.
+
+This approach adds an essential layer of accountability. Traceability helps identify responsible parties when an agent causes malicious use or unintended harm. Ultimately, this kind of safeguard would foster a safer operational environment for AI agents.
+
+Human supervision
+
+To assist in the learning process for AI agents, especially in their early stages in a new environment, it can be helpful to provide some level of human oversight. So, based on this guidance, the AI agent can compare its performance to the expected standard and make adjustments. This form of feedback is helpful in improving the agent’s adaptability to user preferences.5
+
+Apart from this safeguard, it is best practice to require human approval before an AI agent takes highly impactful actions. For instance, actions ranging from sending mass emails to financial trading should require human confirmation.7 Some level of human monitoring is recommended for such high-risk domains.
+
+Author
+
+Anna Gutowska
+
+AI Engineer, Developer Advocate
+
+IBM
+
+NEW: IBM named a Leader in agentic AI. See why IDC recognized watsonx Orchestrate in 2026
+Upcoming webinar | Dec 3, 2026
+Can you trust every interaction?
+
+See how trusted AI agents can help you scale smarter customer service without adding friction. Join IBM and Reality Defender on 3 December.
+
+Register now
+Next step in your AI journey
+See watsonx Orchestrate in action
+NEW | See why IBM was named a Gartner® Leader in AI Agent Management
+Start your free trial
+Resources
+Topic
+What Is AI Agent Memory?
+
+Understand how AI agent memory works, enabling systems to retain context, learn from past interactions, and adapt over time, and why memory is a key component of intelligent, goal_oriented AI applications.
+
+Read the article
+Topic
+How AI Agents Communicate and Collaborate
+
+Learn how AI agents share information with other agents, humans, and systems, enabling coordinated action, decentralized problem_solving, and more effective task execution in complex environments.
+
+Read the article
+Topic
+What is a multi-agent system?
+
+Learn how multiple AI agents collaborate to solve complex tasks and power scalable, intelligent systems.
+
+Explore multi-agent systems
+Topic
+Understanding Agentic AI vs. Generative AI
+
+Explore the differences between agentic AI and generative AI, from autonomous decision_making to task execution, and how each approach drives innovation and productivity in enterprise applications.
+
+Read the article
+Insights
+The problem with managing a mixed agentic estate
+
+Managing a mixed-vendor agent estate is harder than any platform claims.
+
+Announcement
+The digital workforce: Why the next competitive frontier isn’t AI—it’s how you operationalize it
+
+IBM Consulting® and Microsoft made a joint investment to co-develop Imagine Enterprise, an agentic platform designed to help enterprises build, run and govern digital workforces at scale.
+
+Interview
+Change Agents with Ethan Mollick: How AI agents will reinvent productivity
+
+Ethan Mollick, Generative AI Lab Co-Director at Wharton describes how AI agents are about to transform the way we work and how we can benefit.
+
+Case study
+Bakstage.AI integrates IBM watsonx.ai to help businesses unlock the full potential of their online sales
+
+Designed to boost conversion rates and simplify the work of customer service specialists, Bakstage.AI helps make interactions more personal.
+
+AI agents for business
+
+Build, deploy and manage powerful AI assistants and agents that automate workflows and processes with generative AI.
+
+Explore watsonx Orchestrate 
+IBM AI agent solutions
+
+Build the future of your business with AI solutions that you can trust.
+
+Explore AI agent solutions 
+IBM Consulting AI services
+
+IBM Consulting AI services help reimagine how businesses work with AI for transformation.
+
+Explore artificial intelligence services 
+Take the next step
+
+Whether you choose to customize pre-built apps and skills or build and deploy custom agentic services using an AI studio, the IBM watsonx platform has you covered.
+
+Explore watsonx Orchestrate
+Explore watsonx.ai
+Footnotes
+
+1. Andrew Zhao, Daniel Huang, Quentin Xu, Matthieu Lin, Yong-Jin Liu and Gao Huang, “Expel: LLM agents are experiential learners,” Proceedings of the AAAI conference on artificial intelligence, Vol. 38, No. 17, pp. 19632-19642, 2024, https://ojs.aaai.org/index.php/AAAI/article/view/29936
+2. Yonadov Shavit, Sandhini Agarwal, Miles Brundage, Steven Adler, Cullen O’Keefe, Rosie Campbell, Teddy Lee, Pamela Mishkin, Tyna Eloundou, Alan Hickey, Katarina Slama, Lama Ahmad, Paul McMillan, Alex Beutel, Alexandre Passos and David G. Robinson, “Practices for governing agentic AI Systems,” OpenAI, 2023, https://arxiv.org/pdf/2401.13138v3
+3. Tula Masterman, Sandi Besen, Mason Sawtell and Alex Chao, “The landscape of emerging AI agent architectures for reasoning, planning and tool calling: A Survey” arXiv preprint, 2024, https://arxiv.org/abs/2404.11584
+4. Gautier Dagan, Frank Keller and Alex Lascarides, “Dynamic planning with an LLM,” arXiv preprint, 2023 https://arxiv.org/abs/2308.06391
+5. Binfeng Xu, Zhiyuan Peng, Bowen Lei, Subhabrata Mukherjee, Yuchen Liu and Dongkuan Xu, “ReWOO: Decoupling reasoning from observations for efficient augmented language models,” arXiv preprint, 2023 https://arxiv.org/abs/2305.18323
+6. Sebastian Schmid, Daniel Schraudner and Andreas Harth, “Performance comparison of simple reflex agents using stigmergy with model-based agents in self-organizing transportation.” IEEE International conference on autonomic computing and self-organizing systems companion, pp. 93–98, 2021, https://ieeexplore.ieee.org/document/9599196
+7. Veselka Sasheva Petrova-Dimitrova, “Classifications of intelligence agents and their applications,” Fundamental sciences and applications, Vol. 28, No. 1, 2022.
+8. Lei Wang, Chen Ma, Xueyang Feng, Zeyu Zhang, Hao Yang, Jingsen Zhang, Zhiyuan Chen, Jiakai Tang, Xu Chen, Yankai Lin, Wayne Xin Zhao, Zhewei Wei and Jirong Wen, “A survey on large language model based autonomous agents,” Frontiers of computer science, Vol. 18, No. 6, 2024, https://link.springer.com/article/10.1007/s11704-024-40231-1
+9. Jaya R. Haleema, Haleema, N. C. S. N. Narayana, “Enhancing a traditional health care system of an organization for better service with agent technology by ensuring confidentiality of patients’ medical information,” Cybernetics and information technologies, Vol. 12, No. 3, pp.140-156, 2013, https://sciendo.com/article/10.2478/cait-2013-0031
+10. Jingwei Huang, Wael Khallouli, Ghaith Rabadi and Mamadou Seck, “Intelligent agent for hurricane emergency identification and text information extraction from streaming social media big data,” International journal of critical infrastructures, Vol. 19, No. 2, pp. 124–139, 2023, https://arxiv.org/abs/2106.07114
+11. Junyou Li, Qin Zhang, Yangbin Yu, Qiang Fu and Deheng Ye. “More agents is all you need.” arXiv preprint, 2024, https://arxiv.org/abs/2402.05120
+12. Joon Sung Park, Joseph O’Brien, Carrie Jun Cai, Meredith Ringel Morris, Percy Liang and Michael S. Bernstein, “Generative agents: Interactive simulacra of human behavior,” Proceedings of the 36th annual ACM symposium on user interface software and technology, pp. 1–22, 2023, https://dl.acm.org/doi/10.1145/3586183.3606763
+13. Alan Chan, Carson Ezell, Max Kaufmann, Kevin Wei, Lewis Hammond, Herbie Bradley, Emma Bluemke, Nitarshan Rajkumar, David Krueger, Noam Kolt, Lennart Heim and Markus Anderljung, “Visibility into AI agents,” The 2024 ACM Conference on fairness, accountability and transparency, pp. 958–973, 2024, https://arxiv.org/abs/2401.13138
+14. Devjeet Roy, Xuchao Zhang, Rashi Bhave, Chetan Bansal, Pedro Las-Casas, Rodrigo Fonseca and Saravan Rajmohan, “Exploring LLM-based agents for root cause analysis,” arXiv preprint, 2024, https://arxiv.org/abs/2403.04123
+
+About cookies on this site
+Our websites require some cookies to function properly (required). In addition, other cookies may be used with your consent to analyze site usage, improve the user experience and for advertising.
+For more information, please review your cookie preferences  options. By visiting our website, you agree to our processing of information as described in IBM’s privacy statement. 
+To provide a smooth navigation, your cookie preferences will be shared across the IBM web domains listed here.
+Accept All
+More options

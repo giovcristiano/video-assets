@@ -1,0 +1,12 @@
+Chapter seven.
+Its working memory.
+
+Now, memory. A model doesn't remember things the way you do. What it has is a context window: all the text it can look at while it writes, including the answer it's writing. Your messages, its replies, any files you've added. Anthropic calls it the model's working memory, and it's separate from everything it learned in training.
+
+In a normal chat, the whole conversation is fed back into the model with every new message. That's how it seems to remember what you said ten messages ago.
+
+But the window has a limit, measured in tokens. And bigger isn't automatically better. Anthropic warns that as the amount of text grows, accuracy and recall get worse. They call it context rot. Like a person trying to hold too many things in their head at once, the model can start losing track of the details.
+
+That explains a lot. Why a very long chat starts to drift. Why it forgets an instruction you gave at the start. And it points to a simple fix: when you switch to a new task, start a new chat, and put the most important information clearly in your message, instead of hoping it remembers.
+
+Some chatbots also have memory features that save notes about you between chats. But those notes still have to be put in front of the model, in its context window, for it to use them. The model itself doesn't change.

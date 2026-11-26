@@ -1,0 +1,10 @@
+Chapter four.
+From autocomplete to assistant.
+
+Here's something surprising. A model that has only done that first stage, called pretraining, isn't a good chatbot. Anthropic's own documentation says pretrained models aren't naturally good at answering questions or following instructions. Ask one a question, and it might simply keep writing, continuing your text instead of answering it.
+
+So there's a second stage. First, the model is trained further on examples of the answers people actually want. That's called fine-tuning. Then comes the clever part: reinforcement learning from human feedback, or R L H F. The model writes several answers to the same prompt, people rank them from best to worst, and the model is trained to prefer answers like the higher-ranked ones.
+
+The results were dramatic. In a twenty twenty-two paper, OpenAI trained G P T three this way and called the result Instruct G P T. In their tests, people preferred the answers from a version with one point three billion parameters over the answers from the original G P T three, with a hundred and seventy-five billion. A model more than a hundred times smaller won, because it had learned what people actually wanted.
+
+That's the difference between a raw text predictor and the assistant you talk to. The same next-word engine underneath. But trained, on top of it, to be helpful.

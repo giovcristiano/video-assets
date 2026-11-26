@@ -1,0 +1,10 @@
+Chapter seven.
+When to use one, and when not to.
+
+Here's advice you might not expect from a company that sells AI. Anthropic tells developers to find the simplest solution possible, and says that might mean not building an agent at all.
+
+Agents trade speed and cost for better results on harder tasks. And because they work in a loop, a small mistake early on can snowball. Anthropic calls these compounding errors.
+
+So when is an agent worth it? Anthropic says agents shine on open-ended problems, where you can't predict how many steps it'll take, and you can't write the path out in advance. And they add the most value when success is clear and can be checked.
+
+So here's a simple test before you hand something to an agent. Is it a single question? Just ask a chatbot. Is it a fixed routine that's the same every time? A simple automation is probably better. Is it a task with lots of steps, where each step depends on what you find along the way, and you can check the result at the end? That's agent territory.

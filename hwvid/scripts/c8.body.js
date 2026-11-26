@@ -1,0 +1,20 @@
+/* c8: randomness and temperature */
+const s=i=>S(PAGE,i);
+chapter(8,s(2).a-.3);
+seq('A',s(5).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;[['The Daily Grind',260],['Bean There',1000]].forEach((a,i)=>{const c=mk(g,'hwChat','',`left:${a[1]}px;top:200px;width:660px;height:560px`);enter(c,t2+i*.3,{dy:30});
+    mk(c,'hwQ','Name my coffee shop','opacity:1;font-size:30px');const w=words(`How about “${a[0]}”?`);writer(c,40,190,w,steps(w.length,t2+1+i*.2,t2+2.2+i*.2),{w:580,fs:36})});
+  const ok=node(g,'by design',0,820,{at:s(4).a,cls:'on',css:'left:960px;transform:translateX(-50%)'});ILL(g,1560,780);push(.03)});
+seq('B',s(9).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a,t8=s(8).a;toks(g,words('Instead of turning left, she turned'),0,200,{fs:64,at:t5-.2,split:t5,ctr:true});
+  const R=probs(g,[{w:' right',p:.62},{w:' back',p:.2},{w:' around',p:.12},{w:' away',p:.06}],560,420,{at:t6,pick:1,pickAt:t8+1.4,w:560,labW:220});
+  const sel=mk(g,'','','position:absolute;left:540px;width:1060px;height:64px;border-radius:14px;border:3px solid #7ee0c3;opacity:0');
+  on(t=>{if(t<t8){sel.style.opacity=0;return}const k=t<t8+1.4?Math.floor((t-t8)*9)%4:1;sel.style.top=(420+k*76-12)+'px';sel.style.opacity=1});cue('tick',t8+.2);cue('tick',t8+.6);cue('tick',t8+1);push(.03)});
+seq('C1',s(10).a-.3,{},g=>{const t9=s(9).a;tslider(g,560,230,800,[[0,.3],[t9+1,.3],[t9+2.4,.8],[t9+3.6,.15]]);
+  probs(g,[{w:' right',p:.62},{w:' back',p:.2},{w:' around',p:.12},{w:' away',p:.06}],560,480,{at:t9,w:560,labW:220,temp:[[0,1],[t9+1,1],[t9+2.4,2.2],[t9+3.6,.45]]});push(.03)});
+RA('C2',s(13).a-.3,'hw_gl_temp',[['hi',s(11).a+.2],['lo',s(12).a+.2]],{x:300,up:180,w:860});
+seq('C3',s(15).a-.3,{},g=>{const t13=s(13).a,t14=s(14).a;const d=mk(g,'hwBox','<div style="font:600 26px Inter;color:#9aa4b2">developer settings</div><div class="hwMono" style="position:static;margin-top:24px;font-size:34px">temperature  <span style="color:#7ee0c3">0.2</span></div>','left:300px;top:320px;width:600px;padding:36px 40px;box-sizing:border-box');enter(d,t13,{dy:30});
+  const c=mk(g,'hwChat','','left:1020px;top:270px;width:600px;height:420px');enter(c,t14,{dy:30});mk(c,'hwComp','<span class="ph">Ask anything</span>','');cap(g,'no setting to change',1100,720);ILL(g,300,760);push(.03)});
+RA('D',s(16).a-.3,'hw_gl_temp',[['zero',s(15).a+.4]],{x:300,up:240,w:860});
+seq('E',DUR,{},g=>{const t16=s(16).a,t17=s(17).a;const A=[['The bridge opened in 1932.',260],['The bridge opened in 1927.',1000]];
+  A.forEach((a,i)=>{const c=mk(g,'hwChat','',`left:${a[1]}px;top:220px;width:660px;height:400px`);enter(c,t16+i*.8,{dy:30});const w=words(a[0]);writer(c,40,60,w,steps(w.length,t16+.4+i*.8,t16+1.4+i*.8),{w:580,fs:38})});
+  const rg=node(g,'↻  Try again',1000,140,{at:t16+.5,css:'font-size:26px;padding:12px 22px'});const fl=node(g,'answers don’t match: check it',0,700,{at:t17+.3,cls:'warn',css:'left:960px;transform:translateX(-50%);color:#f4a6a6'});cue('blip',t17+.3);ILL(g,1560,640);push(.03)});
+finish();

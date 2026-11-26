@@ -1,0 +1,26 @@
+/* c1: what an agent is */
+const s=i=>S(PAGE,i);
+chapter(1,s(2).a-.3);
+seq('A',s(3).a-.3,{},g=>{const t2=s(2).a;[['oai',560],['goo',900],['ant',1240]].forEach(([l,x],i)=>{const e=logo(g,l,x,380,120);enter(e,t2+.2+i*.25,{dy:24})});push(.05)});
+RP('B',s(4).a-.3,'ab_oai_p4',[60,660,1320],[['def',s(3).a+.4]]);
+RP('C',s(5).a-.3,'ab_gcloud',[285,150,630],[['def',s(4).a+.3]],{box2:[290,156,612]});
+seq('D',s(8).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a,t7=s(7).a;const c=mk(g,'abBox','','left:300px;top:150px;width:1320px;height:720px');enter(c,t6-.3,{dy:30});
+  const b1=mk(c,'','You ask...','position:absolute;right:40px;top:50px;background:#1e2530;border-radius:22px;padding:16px 26px;font:500 32px Inter;color:#eef1f5;opacity:0');
+  const b2=mk(c,'','...it answers.','position:absolute;left:40px;top:170px;font:500 32px Inter;color:#dfe4ea;opacity:0');
+  const w=mk(c,'',`<span class="abCar" style="height:30px"></span>  waiting for you`,'position:absolute;left:40px;top:300px;font:500 26px JBM;color:#8d97a5;opacity:0');
+  on(t=>{b1.style.opacity=eo(prog(t,W(PAGE,7,'You ask'),W(PAGE,7,'You ask')+.3));b2.style.opacity=eo(prog(t,W(PAGE,7,'it answers'),W(PAGE,7,'it answers')+.3));w.style.opacity=eo(prog(t,W(PAGE,7,'waits'),W(PAGE,7,'waits')+.3))*blink(t,false)});
+  const k=node(g,'independently',0,920,{at:t5,cls:'on',css:'left:960px;transform:translateX(-50%);font-size:30px'});cap(g,'a normal chatbot',300,100);push(.03)});
+RP('E',s(9).a-.3,'ab_oai_p4',[60,800,1320],[['chat',s(8).a+.4],['notag',W(PAGE,8,'are not agents')]]);
+RA('F1',s(11).a-.3,'ab_bea_def',[['wf',s(10).a+.2]],{x:380,up:200,w:820});
+seq('F2',s(13).a-.3,{},g=>{const t11=s(11).a,t12=s(12).a;const sv=svgLayer(g);cap(g,'workflow: the path is written out in advance',180,180,'font:600 28px Inter;color:#9aa4b2');
+  ['Step 1','Step 2','Step 3'].forEach((x,i)=>{const n=node(g,x,180+i*260,260,{at:W(PAGE,11,['one','two','three'][i])-.2,cls:'on',css:'font-size:30px'});if(i)wire(sv,{x1:180+i*260-80,y1:300,x2:180+i*260-6,y2:300,a:W(PAGE,11,['one','two','three'][i])-.3,col:'#ffb454',w:4})});
+  cap(g,'agent: the AI decides what to do next',180,520,'font:600 28px Inter;color:#9aa4b2');
+  const md=node(g,`${ICO('brain',44,AMB2,1.8)}`,200,640,{at:t12,cls:'on',css:'padding:18px 22px'});
+  const T=[['search',830,600],['file',1180,560],['code',830,820],['web',1180,850],['mail',1530,700]];T.forEach((tl,i)=>{node(g,`${ICO(tl[0],40,'#c6ced8',2)}`,tl[1],tl[2],{at:t12+.4+i*.15,css:'padding:16px 18px'})});
+  wire(sv,{d:'M300 680 C520 640 640 620 830 640',a:t12+1.2,col:'#ffb454',w:5});wire(sv,{d:'M900 680 C1000 720 1080 820 1180 880',a:t12+2.2,col:'#ffb454',w:5});wire(sv,{d:'M1260 880 C1380 820 1420 760 1530 740',a:t12+3.2,col:'#ffb454',w:5});
+  cue('tick',t12+1.2);cue('tick',t12+2.2);cue('tick',t12+3.2);push(.02)});
+seq('G',DUR,{},g=>{const t13=s(13).a,t14=s(14).a,t15=s(15).a,t16=s(16).a;
+  const rc=mk(g,'abBox','<div style="font:600 30px Inter;color:#eef1f5;margin-bottom:22px">Recipe</div>'+['1. Boil water','2. Add pasta','3. Drain','4. Add sauce'].map(x=>`<div style="font:500 28px Inter;color:#c6ced8;margin-bottom:16px">${x}</div>`).join(''),'left:160px;top:240px;width:520px;padding:36px 40px;box-sizing:border-box');enter(rc,t14-.2,{dy:30});
+  const R=[['think','Pasta for dinner. What do we have?'],['check','Fridge: no basil'],['act','Use spinach instead'],['check','Taste: needs salt'],['act','Add a pinch of salt'],['done','Dinner’s ready']];const d=(DUR-.8-t16-.6)/R.length;
+  runlog(g,{x:780,y:200,w:980,h:640,title:'The cook',rows:R.map((r,i)=>({k:r[0],txt:r[1],at:t16+.3+i*d})),at:t15-.2,fs:28});push(.03)});
+finish();
