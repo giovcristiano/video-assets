@@ -1,0 +1,22 @@
+<!doctype html><html><head><meta charset=utf-8></head><body style="margin:0;background:#000">
+<canvas id=c width=1920 height=1080></canvas>
+<script src="../../../shared/mocap/mocap.js"></script>
+<script src="../pencil.js"></script>
+<script>
+const q=new URLSearchParams(location.search); const specs=q.get('s').split(';').map(x=>x.split(':'));
+let left=specs.length;
+for(const sp of specs){ const s=document.createElement('script'); s.src='../../../shared/mocap/clips/'+sp[0]+'.js'; s.onload=()=>{ if(--left===0) go(); }; document.head.appendChild(s); }
+async function go(){
+  await P.setup({});
+  const c=document.getElementById('c'), ctx=c.getContext('2d');
+  ctx.drawImage(P.paper[0],0,0,1920,1080);
+  const rows=specs.length, ch=1080/rows, sc=ch/220, n=9, cw=1920/n;
+  specs.forEach((sp,r)=>{ const [clip,a,b,turn]=[sp[0],+sp[1],+sp[2],+(sp[3]||0.4)];
+    for(let i=0;i<n;i++){ const t=a+(b-a)*i/(n-1); const pose=MC.pose(clip,t,{inPlace:true});
+      const x=i*cw+cw/2, y=r*ch+ch-12;
+      P.figure(ctx,pose,{x,y,scale:sc,yaw:P.yawFor(clip,a,turn),pitch:0.1,seed:i,construct:false,shadow:false});
+      ctx.fillStyle='#c00'; ctx.font='16px sans-serif'; ctx.fillText(clip+' '+t.toFixed(2),i*cw+4,r*ch+16);
+    }});
+  window.__done=1;
+}
+</script></body></html>
