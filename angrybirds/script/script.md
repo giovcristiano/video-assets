@@ -1,0 +1,181 @@
+# The Entire Story of Angry Birds: script
+
+- `co01` On the 7th of May 2026, a museum in Rochester, New York, put a mobile game into the World Video Game Hall of Fame.  _(S4)_
+- `co02` You pull back a slingshot. You let go. And something made of wood, glass and stone falls down.  _(S2)_
+- `co03` By its maker's count, its games have been downloaded more than 5 billion times.  _(S4)_
+- `co04` It became a toy line, a theme park, a cartoon, and a film that took 352 million dollars at the box office.  _(S3)_
+- `co05` The company behind it was valued at about a billion dollars. Five months later, its shares lost almost half their value within hours.  _(S6 S5)_
+- `co06` And in 2023, its own maker took the original game off Google Play, and gave it another name on the iPhone.  _(S10 S2)_
+- `co07` It was the 52nd game its makers had built. By their designer's account, they had the money for only one.  _(S1 S2)_
+- `co08` This is the entire story of Angry Birds.  _()_
+- `co09` And it starts in Finland, at a party for programmers.  _(S1)_
+- `p1_01` Helsinki, 2003. Three students from the Helsinki University of Technology enter a mobile game competition.  _(S1)_
+- `p1_02` It is held at a demo party called Assembly, and sponsored by Nokia and Hewlett-Packard.  _(S1)_
+- `p1_03` Niklas Hed, Jarno Vakevainen and Kim Dikert win it, with a game called King of the Cabbage World.  _(S1)_
+- `p1_04` They start a company, and they call it Relude.  _(S1)_
+- `p1_05` The winning game is sold to another Finnish studio, and renamed Mole War.  _(S1)_
+- `p1_06` In January 2005, after a first investment from a business angel, Relude becomes Rovio Mobile.  _(S1)_
+- `p1_07` Rovio is a Finnish word. It means a pyre. A bonfire.  _(S1)_
+- `p1_08` For the next four years, Rovio makes mobile games. Some for other publishers, some of its own.  _(S1)_
+- `p1_09` By 2009, it has made 51 of them.  _(S1)_
+- `p1_10` None of them has made Rovio a household name.  _(S1)_
+- `p1_11` That year, the board gives the job of chief executive to Mikael Hed.  _(S1)_
+- `p1_12` And the world outside has changed. In 2008, Apple opened the App Store.  _(S4)_
+- `p1_12b` Angry Birds would launch one year after it.  _(S4)_
+- `p1_13` One touch screen, one shop, and a sales chart that a small studio could climb.  _()_
+- `p1_14` In March 2009, Rovio starts work on a new game for the iPhone.  _(S2)_
+- `p1_15` About ten people will work on it. Four or five will stay to the end.  _(S2)_
+- `p1_16` And according to its designer, Rovio then had funds for only one game.  _(S2)_
+- `p2_01` The designer was Jaakko Iisalo.  _(S2)_
+- `p2_02` What he brought in was not a game. It was a picture.  _(S9 S2)_
+- `p2_03` It showed round birds with angry eyebrows, going at a pile of coloured blocks.  _(S2)_
+- `p2_04` "Angry Birds itself started from one image," Mikael Hed said later. "We didn't have a proper game at that time."  _(S9)_
+- `p2_05` So the team built a game around the picture.  _(S9)_
+- `p2_06` The birds needed an enemy. And in 2009, the news was full of the swine flu pandemic.  _(S2)_
+- `p2_07` That is widely believed to be where the green pigs came from. Though Iisalo has said he was drawing pigs when he was ten.  _(S2)_
+- `p2_08` The game they ended up with can be explained without a single word.  _()_
+- `p2_09` A slingshot on the left. A structure on the right. Wood, glass and stone, stacked up, with the targets inside.  _(S2)_
+- `p2_10` Pull back, aim, and let go. The shot flies on an arc, and whatever it hits falls the way real things fall.  _(S2)_
+- `p2_11` Knock out every target, and the level is cleared. Do it well, and you get three stars.  _(S2)_
+- `p2_12` There was a beta. "A lot of mistakes became apparent," Hed said. The touch screen needed different designs.  _(S9)_
+- `p2_13` A publisher called Chillingo came in to release it on the App Store.  _(S2)_
+- `p2_14` Chillingo later said it had helped with the final polish, including the line of dots that traces your last shot, and pinching the screen to zoom.  _(S2)_
+- `p2_15` On the 1st of December 2009, Angry Birds went on sale in Finland.  _(S2)_
+- `p2_16` Ten days later, it was released to the rest of the world.  _(S2)_
+- `p2_17` It was Rovio's 52nd game. And it cost 99 cents.  _(S1 S2)_
+- `p3_01` It did not go to the top at once.  _(S9)_
+- `p3_02` In February 2010, it became the top-selling paid app on Apple's App Store in the United Kingdom.  _(S2)_
+- `p3_03` That same month, it was nominated for Best Casual Game at the International Mobile Gaming Awards.  _(S2)_
+- `p3_04` And on the 11th of February, it got its first new set of levels: an episode called Mighty Hoax.  _(S2)_
+- `p3_05` "Initial feedback told us that people actually wanted more content," Hed said.  _(S9)_
+- `p3_06` So Rovio kept adding to it. New levels in April. In May. In June. In July.  _(S2)_
+- `p3_07` "We launched it in December 2009," Hed said, "and it took six months to reach the top of the US charts."  _(S9)_
+- `p3_08` Once it was there, it stayed. It held the top of the American App Store until October.  _(S2)_
+- `p3_09` In April it came to the iPad. In August, to Palm phones.  _(S2)_
+- `p3_09b` In October it reached Nokia phones as well.  _(S2)_
+- `p3_10` By September 2010, the paid iPhone version had been downloaded nearly 7 million times. A free version, more than 11 million.  _(S2)_
+- `p3_11` That month, the games site IGN ranked it the fourth best iPhone game there was.  _(S2)_
+- `p3_11b` The next spring it won a Webby Award, for the best game on a handheld device.  _(S2)_
+- `p3_12` Then, in October, Rovio took the whole game to Android. And there, it charged nothing at all.  _(S2)_
+- `p4_01` On the 15th of October 2010, Angry Birds was released for Android phones. Free to download, and paid for by advertising.  _(S2)_
+- `p4_02` It was downloaded more than a million times in the first 24 hours. More than 2 million in the first weekend.  _(S2)_
+- `p4_03` The adverts in the Android version were reported to be bringing in about a million dollars a month.  _(S2)_
+- `p4_04` By November, 36 million downloads. By December, 50 million.  _(S2)_
+- `p4_05` Two days before Christmas, an update added the Mighty Eagle: something you bought once, inside the game, to clear a level you were stuck on.  _(S2)_
+- `p4_06` In January 2011, the game reached Windows computers, the Mac, and the PlayStation.  _(S2)_
+- `p4_06b` That spring there was a version that ran in a web browser. In June, Windows Phone. In July, a box that plugs into a television.  _(S2)_
+- `p4_07` In March 2011, investors put 42 million dollars into Rovio. Among them were Accel Partners and Atomico.  _(S1)_
+- `p4_08` A second game, Angry Birds Seasons, had already arrived. A third, Angry Birds Rio, came out that same month.  _(S3)_
+- `p4_09` In July, Rovio Mobile changed its name to Rovio Entertainment.  _(S1)_
+- `p4_10` Angry Birds was the top-selling paid iPhone app of 2011.  _(S2)_
+- `p4_11` By November of that year, the games had been downloaded half a billion times.  _(S11)_
+- `p4_12` On Christmas Day alone, 6.5 million copies were downloaded.  _(S3)_
+- `p4_12b` In February 2012, the game arrived on Facebook. That version was later renamed Angry Birds Friends.  _(S2)_
+- `p4_13` In March 2012 came Angry Birds Space. 10 million downloads in three days. 50 million in 35 days.  _(S11)_
+- `p4_14` And on the 9th of May 2012, Rovio announced the number. 1 billion downloads.  _(S11)_
+- `p4_15` It said 200 million people were playing every month, for more than 300 million minutes every day.  _(S3)_
+- `p5_01` By then, Rovio no longer wanted to be a games company. It wanted to be an entertainment company.  _(S1)_
+- `p5_02` In June 2011, it hired a Hollywood producer to make an Angry Birds film.  _(S1)_
+- `p5_03` In October, it bought an animation studio in Helsinki.  _(S1)_
+- `p5_03b` In March 2012, it bought a games studio as well.  _(S1)_
+- `p5_04` In November 2011, the first official Angry Birds shop opened, also in Helsinki.  _(S3)_
+- `p5_05` There were plush toys. More than 10 million Angry Birds toys have been sold.  _(S3)_
+- `p5_06` There was a board game from Mattel.  _(S3)_
+- `p5_07` In April 2012, an amusement park in Finland opened Angry Birds Land.  _(S3)_
+- `p5_08` The next year, there was an Angry Birds attraction at the Kennedy Space Center in Florida.  _(S3)_
+- `p5_09` In 2014, two more Angry Birds Lands opened. One in Malaysia. One at Thorpe Park in England.  _(S3)_
+- `p5_09b` In September 2012, three of the games were sold together on consoles, as the Angry Birds Trilogy.  _(S1)_
+- `p5_10` The games kept coming too. Bad Piggies. Angry Birds Star Wars. A racing game. A role-playing game.  _(S3)_
+- `p5_11` In March 2013, a cartoon series began: Angry Birds Toons.  _(S3)_
+- `p5_12` In 2012, 45 percent of Rovio's revenue came from merchandise.  _(S3)_
+- `p5_13` In 2013, its revenue reached 216 million dollars. About half of that was merchandising and licensing.  _(S1)_
+- `p5_14` In January 2014, Rovio announced 2 billion downloads.  _(S1)_
+- `p5_15` That was the top of the arc.  _()_
+- `p6_01` The first hit came from outside.  _()_
+- `p6_02` In January 2014, news reports described Angry Birds as a "leaky app".  _(S3)_
+- `p6_03` They said American and British spy agencies had used apps like it to collect data about the people playing them.  _(S3 S1)_
+- `p6_04` On the 29th of January, the Angry Birds website was defaced. The words left on it were "Spying Birds".  _(S3)_
+- `p6_05` Rovio said it was caught in minutes, and corrected immediately.  _(S3)_
+- `p6_06` The second hit was the market.  _()_
+- `p6_07` Angry Birds had been built to be bought once, for 99 cents.  _(S2)_
+- `p6_08` Mobile games were now given away, and paid for inside the game, a little at a time.  _()_
+- `p6_09` Rovio's profit halved in 2013.  _(S1)_
+- `p6_10` In 2014, it fell by another 73 percent, to 10 million euros.  _(S1)_
+- `p6_11` Revenue from toys and merchandise fell by 43 percent in that one year.  _(S1)_
+- `p6_11b` Total revenue slipped too. From 173.5 million euros in 2013, to 158.3 million in 2014.  _(S12)_
+- `p6_12` In August 2014, Mikael Hed announced that he would step down as chief executive.  _(S1)_
+- `p6_13` In December, Rovio laid off 110 people, and closed its studio in the city of Tampere.  _(S1)_
+- `p6_14` On the 30th of July 2015, it released a full sequel, Angry Birds 2. Free to download, with purchases inside.  _(S3)_
+- `p6_15` It was downloaded about 50 million times in its first month.  _(S12)_
+- `p6_16` Before that month was over, Rovio announced that it would cut up to 260 more jobs.  _(S12 S1)_
+- `p6_17` Reporters put that at more than a third of the company.  _(S12)_
+- `p6_18` At its peak, around 2012, Rovio had employed more than 800 people.  _(S12)_
+- `p6_19` The new chief executive left after a year. In January 2016, the job passed to Kati Levoranta.  _(S1)_
+- `p6_20` And by then, a great deal was riding on a film.  _()_
+- `p7_01` The Angry Birds Movie opened on the 20th of May 2016, released by Sony Pictures.  _(S3)_
+- `p7_02` It cost 73 million dollars to make.  _(S3)_
+- `p7_03` It took 352 million dollars in cinemas around the world.  _(S3)_
+- `p7_03b` Lego made six sets based on it.  _(S3)_
+- `p7_04` The next spring, Rovio reported that it was back in profit.  _(S1)_
+- `p7_05` It sold its animation division to a company founded by Mikael Hed.  _(S1)_
+- `p7_06` And on the 5th of September 2017, it announced that it would go public.  _(S1)_
+- `p7_07` The shares were priced at 11 euros 50, the top of the range. That valued Rovio at about a billion dollars.  _(S6)_
+- `p7_08` Earlier, it had been reported to be hoping for two.  _(S6)_
+- `p7_09` On the 29th of September, its first day of trading in Helsinki, the stock opened at 12 euros. It closed at 11 euros 50. Exactly where it began.  _(S6)_
+- `p7_10` In November, after its first report as a listed company, the shares fell by about 20 percent.  _(S5)_
+- `p7_11` Then, on the 22nd of February 2018, Rovio warned that the year ahead would be worse than investors expected.  _(S5)_
+- `p7_12` It forecast sales of 260 to 300 million euros. Analysts had expected 336 million.  _(S5)_
+- `p7_13` It blamed higher marketing costs. Finding new players was getting more expensive.  _(S5)_
+- `p7_13b` The odd thing was the quarter it had just finished. Revenue was up 17 percent, and operating profit had more than doubled.  _(S5)_
+- `p7_14` Early that morning, the shares were down 39 percent. By the middle of the day, 45.  _(S5 S6)_
+- `p7_14b` One trade site counted the damage since the float at 59 percent.  _(S6)_
+- `p7_15` A week later, Rovio closed its studio in London. It had been open for a little over a year.  _(S1)_
+- `p7_15b` That June, the indoor part of an Angry Birds World theme park opened in Doha, Qatar.  _(S3)_
+- `p7_16` In August 2019, The Angry Birds Movie 2 came out. It cost 65 million dollars, and took 148 million. Less than half of the first.  _(S3)_
+- `p8_01` During 2019, something else happened, without any warning.  _(S2)_
+- `p8_02` The original Angry Birds disappeared from the App Store and from Google Play.  _(S2)_
+- `p8_03` So did many of the games that had followed it.  _(S2)_
+- `p8_04` Rovio's business was now its free games: Angry Birds 2, Angry Birds Friends, and a puzzle game called Angry Birds Dream Blast.  _(S3 S10)_
+- `p8_05` In 2021, the state of New Mexico sued Rovio, alleging that it had collected and sold the data of players under thirteen.  _(S1)_
+- `p8_05b` That year Rovio got a new chief executive, and bought a studio in Turkey that made casual games.  _(S1)_
+- `p8_05c` In January 2022, a new cartoon series, Angry Birds: Summer Madness, arrived on Netflix.  _(S3)_
+- `p8_06` Then, on the 31st of March 2022, the original came back.  _(S2)_
+- `p8_07` It was called Rovio Classics: Angry Birds. The first game, rebuilt from scratch in a new engine.  _(S2)_
+- `p8_08` It cost 99 cents. There were no purchases inside it, and no pop-up adverts.  _(S2 S10)_
+- `p8_09` A month later, Rovio said its games had passed 5 billion downloads.  _(S2)_
+- `p8_09b` For 2022, it reported revenue of 317.7 million euros, with 513 employees in 8 studios.  _(S1)_
+- `p8_10` The remake lasted less than eleven months.  _(S2)_
+- `p8_11` On the 21st of February 2023, Rovio announced that it would be unlisted from Google Play, and renamed on the App Store.  _(S10 S2)_
+- `p8_12` The reason it gave was the game's "impact on our wider games portfolio".  _(S10)_
+- `p8_13` Two days later, on Android, it was gone from the store. On the iPhone, it became Red's First Flight.  _(S2 S10)_
+- `p8_14` Anyone who already had it could keep playing.  _(S10)_
+- `p8_15` One later account said the trouble was search. People looking for Angry Birds found the one-dollar classic, and went no further.  _(S10)_
+- `p8_16` A game you paid for once was standing in front of the games that were free.  _(S10)_
+- `p9_01` By then, Rovio itself was for sale.  _(S1)_
+- `p9_02` In January 2023, an Israeli games company, Playtika, made an offer. In March, the talks ended without a deal.  _(S10b)_
+- `p9_03` On the 17th of April, Sega Sammy of Japan announced a bid of 9 euros 25 a share. 706 million euros in all.  _(S1 S10b)_
+- `p9_03b` About 776 million dollars.  _(S1)_
+- `p9_04` That was less per share than the price on the day Rovio went public.  _(S6)_
+- `p9_05` On the 18th of August 2023, the deal was completed. Angry Birds belonged to the company behind Sonic the Hedgehog.  _(S1 S10b)_
+- `p9_06` That December, Rovio closed its studio in Montreal.  _(S1)_
+- `p9_06b` At the end of that season, Thorpe Park closed its Angry Birds Land.  _(S3)_
+- `p9_07` In March 2024, Sonic appeared inside the Angry Birds games for a week.  _(S3)_
+- `p9_08` In June 2024, a third film was announced.  _(S3)_
+- `p9_08b` A new series, Angry Birds Mystery Island, had started on Amazon Prime Video in May.  _(S3)_
+- `p9_08c` That year a new game, Angry Birds Block Quest, was soft-launched, and criticised for artwork that appeared to be made with generative AI.  _(S3)_
+- `p9_09` But in November 2025, Sega said that Rovio's main titles had declined steadily since the acquisition.  _(S7)_
+- `p9_09b` A month earlier, 36 Rovio employees had been laid off.  _(S7)_
+- `p9_10` In January 2026, Angry Birds licensing was merged into Sega's own.  _(S1)_
+- `p9_11` And on the 13th of February 2026, Sega Sammy wrote down the value of what it had bought, by about 31.3 billion yen. Roughly 200 million dollars.  _(S8)_
+- `p9_12` Rovio, it said, had found it difficult to advance the business development it had planned.  _(S8)_
+- `p9_13` That summer, a Sonic mobile game built by Rovio's studio in Copenhagen was cancelled. About 20 people had worked on it. Rovio said it would end all its operations in Denmark.  _(S7)_
+- `p9_13b` The chief executive said player retention had not been good. The game, he said, "didn't work".  _(S7)_
+- `p9_14` In between those two announcements, in May, came the Hall of Fame.  _(S4)_
+- `p9_15` And on the 23rd of December 2026, The Angry Birds Movie 3 is due in cinemas, from Paramount.  _(S13)_
+- `p9_15b` It was first dated for January 2027, and then moved forward. Sony, which released the first two, is not involved.  _(S13 S3)_
+- `p9_16` Sega's plan includes new Angry Birds games, and taking Angry Birds 2 to mainland China.  _(S7 S13)_
+- `p9_17` It began as one picture, at a company with the money for one more game.  _(S9 S2)_
+- `p9_18` It was downloaded more than 5 billion times.  _(S4)_
+- `p9_19` And the original, the one in the Hall of Fame, is the one its own maker took off the shelf.  _(S10)_
+- `p9_20` Pull back. Aim. Let go. Seventeen years on, it is still in the air.  _()_
+- `p9_21` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_
