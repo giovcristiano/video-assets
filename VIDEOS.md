@@ -27,6 +27,14 @@ Files that end in `.part1of2` and `.part2of2` are one master split in two becaus
 - Video 1, How You Can Bend Reality (31:40, the original Cosmic Geometry version): [1440p master part 1 of 2](https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/Bend_Reality_MASTER_1440p.mp4.part1of2) (1.3 GB) · [1440p master part 2 of 2](https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/Bend_Reality_MASTER_1440p.mp4.part2of2) (1.3 GB)
 - Captions: `video2/`, `video3/` and `video4/` each hold the `.srt`; narration takes are in `video3/narration/`, `video4/narration/` and `narration/`.
 
+## Audio that existed only on the render machine (saved 26 Nov 2026)
+
+A remake in Painted Pixel reuses each video's finished narration-and-music mix. Videos 2, 3 and 4 carry theirs inside their masters. Videos 1 and 5 are saved here, lossless:
+
+- [Video 1 final mix, 31:40 (FLAC, 127 MB)](https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/audio/Video1_How_You_Can_Bend_Reality_final_mix.flac)
+- [Video 5 final mix, 17:40 (FLAC, 70 MB)](https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/audio/Video5_Time_Doesnt_Actually_Exist_final_mix.flac)
+- Video 5's 15 narration takes (Declan Sage): `audio/v5-narration/t0.mp3` to `t14.mp3`
+
 ## Video 1 samples in other looks (26 Nov 2026)
 
 - First 3 minutes, Cosmic Flat: [1440p master](https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/video1/cosmic-flat-sample/How_You_Can_Bend_Reality_First3Min_CosmicFlat_MASTER_1440p.mp4) (1.0 GB) · [1080p](https://github.com/giovcristiano/video-assets/raw/reality-bending-masters/video1/cosmic-flat-sample/How_You_Can_Bend_Reality_First3Min_CosmicFlat_1080p.mp4) (57 MB)
