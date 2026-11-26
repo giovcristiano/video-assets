@@ -1,0 +1,75 @@
+{
+ "idx": 43,
+ "atmos": {
+  "stars": [
+   [
+    200,
+    0,
+    420,
+    110
+   ],
+   [
+    240,
+    180,
+    400,
+    230
+   ]
+  ],
+  "glints": [
+   [
+    160,
+    250,
+    480,
+    290
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "don't work like that",
+   "type": "sweep",
+   "box": [
+    130,
+    110,
+    640,
+    205
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dir": "lr",
+   "dur": 2
+  },
+  {
+   "cue": "the surface, not the inside",
+   "type": "glow",
+   "x": 160,
+   "y": 55,
+   "r": 55,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.55,
+   "mode": "on"
+  },
+  {
+   "cue": "goes up by four",
+   "type": "rings",
+   "x": 160,
+   "y": 55,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "rmax": 170,
+   "squash": 1,
+   "amp": 0.5,
+   "dur": 3
+  }
+ ]
+}

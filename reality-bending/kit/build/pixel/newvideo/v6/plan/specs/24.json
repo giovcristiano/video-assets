@@ -1,0 +1,87 @@
+{
+ "idx": 24,
+ "atmos": {
+  "stars": [
+   [
+    500,
+    0,
+    640,
+    160
+   ]
+  ],
+  "glints": [
+   [
+    450,
+    245,
+    640,
+    300
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "The branches don't all count the same",
+   "type": "sweep",
+   "box": [
+    60,
+    20,
+    600,
+    170
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dir": "lr",
+   "dur": 2.5
+  },
+  {
+   "cue": "Each one carries a weight",
+   "type": "glow",
+   "x": 420,
+   "y": 125,
+   "r": 45,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.45,
+   "mode": "on"
+  },
+  {
+   "cue": "the square of its share",
+   "type": "orbpath",
+   "pts": [
+    [
+     320,
+     135
+    ],
+    [
+     370,
+     125
+    ],
+    [
+     420,
+     122
+    ],
+    [
+     470,
+     130
+    ],
+    [
+     500,
+     145
+    ]
+   ],
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "r": 6,
+   "dur": 2.5
+  }
+ ]
+}

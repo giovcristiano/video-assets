@@ -1,0 +1,66 @@
+{
+ "idx": 6,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    150
+   ]
+  ],
+  "glints": [
+   [
+    280,
+    200,
+    640,
+    300
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "the black holes that started it",
+   "type": "sweep",
+   "box": [
+    180,
+    20,
+    520,
+    140
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dir": "lr",
+   "dur": 2.2
+  },
+  {
+   "cue": "the pixels of space",
+   "type": "sparks",
+   "box": [
+    0,
+    0,
+    640,
+    150
+   ],
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "n": 45,
+   "dir": "drift",
+   "dur": 3
+  },
+  {
+   "cue": "the part almost every video",
+   "type": "shoot",
+   "x": 580,
+   "y": 25,
+   "dx": -0.9,
+   "dy": 0.45
+  }
+ ]
+}

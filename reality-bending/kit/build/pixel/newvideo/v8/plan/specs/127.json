@@ -1,0 +1,76 @@
+{
+ "idx": 127,
+ "atmos": {
+  "stars": [
+   [
+    140,
+    0,
+    300,
+    70
+   ],
+   [
+    440,
+    0,
+    640,
+    170
+   ]
+  ],
+  "glints": [
+   [
+    240,
+    235,
+    620,
+    330
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "is the universe a hologram",
+   "type": "glow",
+   "x": 360,
+   "y": 95,
+   "r": 60,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.45,
+   "mode": "flare",
+   "dur": 3
+  },
+  {
+   "cue": "Black holes have entropy",
+   "type": "sweep",
+   "box": [
+    330,
+    230,
+    420,
+    330
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dir": "tb",
+   "dur": 2
+  },
+  {
+   "cue": "set by their surface",
+   "type": "rings",
+   "x": 360,
+   "y": 90,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "rmax": 180,
+   "squash": 1,
+   "amp": 0.5,
+   "dur": 3
+  }
+ ]
+}

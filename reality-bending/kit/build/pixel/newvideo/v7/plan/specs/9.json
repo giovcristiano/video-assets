@@ -1,0 +1,68 @@
+{
+ "idx": 9,
+ "atmos": {
+  "lamps": [
+   [
+    570,
+    70,
+    10,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "a whole row of stripes",
+   "type": "sweep",
+   "box": [
+    95,
+    170,
+    640,
+    360
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "dir": "lr",
+   "dur": 2.5
+  },
+  {
+   "cue": "Bright, dark",
+   "type": "glow",
+   "x": 130,
+   "y": 50,
+   "r": 50,
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "amp": 0.5,
+   "mode": "pulse",
+   "dur": 3
+  },
+  {
+   "cue": "That pattern",
+   "type": "sweep",
+   "box": [
+    95,
+    170,
+    640,
+    360
+   ],
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "dir": "rl",
+   "dur": 2
+  }
+ ]
+}

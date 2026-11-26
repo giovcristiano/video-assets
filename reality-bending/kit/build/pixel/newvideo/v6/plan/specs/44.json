@@ -1,0 +1,83 @@
+{
+ "idx": 44,
+ "atmos": {
+  "stars": [
+   [
+    530,
+    50,
+    570,
+    80
+   ]
+  ],
+  "lamps": [
+   [
+    135,
+    65,
+    12,
+    [
+     255,
+     200,
+     110
+    ]
+   ],
+   [
+    377,
+    55,
+    9,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "puts a sandbag",
+   "type": "glow",
+   "x": 495,
+   "y": 195,
+   "r": 40,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.4,
+   "mode": "on"
+  },
+  {
+   "cue": "pull the trigger ten times",
+   "type": "glow",
+   "x": 135,
+   "y": 65,
+   "r": 30,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.4,
+   "mode": "on"
+  },
+  {
+   "cue": "Every interpretation agrees",
+   "type": "sparks",
+   "box": [
+    330,
+    60,
+    430,
+    160
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "n": 20,
+   "dir": "drift",
+   "dur": 3
+  }
+ ]
+}

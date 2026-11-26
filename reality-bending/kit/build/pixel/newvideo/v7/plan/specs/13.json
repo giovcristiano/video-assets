@@ -1,0 +1,70 @@
+{
+ "idx": 13,
+ "atmos": {
+  "lamps": [
+   [
+    30,
+    178,
+    14,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "@start",
+   "type": "sparks",
+   "box": [
+    300,
+    90,
+    460,
+    230
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "n": 30,
+   "dir": "drift",
+   "dur": 5,
+   "delay": 0.5
+  },
+  {
+   "cue": "But the conclusion",
+   "type": "glow",
+   "x": 340,
+   "y": 62,
+   "r": 55,
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "amp": 0.55,
+   "mode": "on"
+  },
+  {
+   "cue": "conclusion stuck",
+   "type": "sweep",
+   "box": [
+    320,
+    210,
+    560,
+    320
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "dir": "lr",
+   "dur": 2,
+   "delay": 1.0
+  }
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "idx": 102,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    320,
+    80
+   ],
+   [
+    540,
+    160,
+    640,
+    230
+   ]
+  ],
+  "glints": [
+   [
+    300,
+    240,
+    560,
+    310
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "gives the can its walls",
+   "type": "rings",
+   "x": 440,
+   "y": 92,
+   "col": [
+    190,
+    150,
+    255
+   ],
+   "rmax": 200,
+   "squash": 1,
+   "amp": 0.5,
+   "dur": 3
+  },
+  {
+   "cue": "exploding stars",
+   "type": "glow",
+   "x": 440,
+   "y": 92,
+   "r": 55,
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "amp": 0.7,
+   "mode": "flare",
+   "dur": 2
+  },
+  {
+   "cue": "shared the 2011 Nobel Prize",
+   "type": "glow",
+   "x": 440,
+   "y": 262,
+   "r": 60,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.45,
+   "mode": "on"
+  }
+ ]
+}

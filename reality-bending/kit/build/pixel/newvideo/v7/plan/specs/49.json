@@ -1,0 +1,64 @@
+{
+ "idx": 49,
+ "atmos": {
+  "stars": [
+   [
+    160,
+    0,
+    480,
+    40
+   ]
+  ],
+  "lamps": [
+   [
+    331,
+    275,
+    12,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "your decision tonight",
+   "type": "glow",
+   "x": 331,
+   "y": 275,
+   "r": 40,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.65,
+   "mode": "flare"
+  },
+  {
+   "cue": "settles",
+   "type": "glow",
+   "x": 528,
+   "y": 55,
+   "r": 50,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.45,
+   "mode": "flare",
+   "dur": 3
+  },
+  {
+   "cue": "before the Earth",
+   "type": "shoot",
+   "x": 300,
+   "y": 20,
+   "dx": -0.9,
+   "dy": 0.4
+  }
+ ]
+}

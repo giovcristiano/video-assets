@@ -1,0 +1,69 @@
+{
+ "idx": 132,
+ "atmos": {
+  "stars": [
+   [
+    160,
+    0,
+    640,
+    30
+   ]
+  ],
+  "glints": [
+   [
+    80,
+    55,
+    420,
+    80
+   ]
+  ],
+  "lamps": [
+   [
+    325,
+    158,
+    14,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "a good habit",
+   "type": "rotate",
+   "x": 325,
+   "y": 158,
+   "r": 22,
+   "speed": 0.5
+  },
+  {
+   "cue": "someone tells you",
+   "type": "glow",
+   "x": 325,
+   "y": 158,
+   "r": 35,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.55,
+   "mode": "pulse",
+   "dur": 2
+  },
+  {
+   "cue": "reality is fake",
+   "type": "flicker",
+   "box": [
+    300,
+    135,
+    350,
+    180
+   ],
+   "dur": 1.5
+  }
+ ]
+}

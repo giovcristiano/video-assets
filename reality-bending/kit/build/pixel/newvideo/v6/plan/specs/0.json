@@ -1,0 +1,81 @@
+{
+ "idx": 0,
+ "atmos": {
+  "stars": [
+   [
+    150,
+    0,
+    520,
+    60
+   ]
+  ],
+  "glints": [
+   [
+    350,
+    140,
+    480,
+    175
+   ]
+  ],
+  "lamps": [
+   [
+    297,
+    232,
+    14,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "a machine with one job",
+   "type": "glow",
+   "x": 297,
+   "y": 232,
+   "r": 32,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.45,
+   "mode": "on"
+  },
+  {
+   "cue": "measures a single quantum particle",
+   "type": "sparks",
+   "box": [
+    322,
+    236,
+    345,
+    260
+   ],
+   "col": [
+    140,
+    255,
+    230
+   ],
+   "n": 14,
+   "dir": "drift",
+   "dur": 3
+  },
+  {
+   "cue": "comes out the other way",
+   "type": "glow",
+   "x": 297,
+   "y": 232,
+   "r": 32,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.45,
+   "mode": "off"
+  }
+ ]
+}

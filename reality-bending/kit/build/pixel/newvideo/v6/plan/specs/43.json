@@ -1,0 +1,64 @@
+{
+ "idx": 43,
+ "atmos": {
+  "stars": [
+   [
+    420,
+    0,
+    600,
+    60
+   ]
+  ],
+  "lamps": [
+   [
+    615,
+    225,
+    10,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "@start",
+   "delay": 0.6,
+   "type": "glow",
+   "x": 337,
+   "y": 85,
+   "r": 30,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.35,
+   "mode": "off"
+  },
+  {
+   "cue": "Up, and it only clicks",
+   "type": "glow",
+   "x": 337,
+   "y": 85,
+   "r": 28,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.4,
+   "mode": "on"
+  },
+  {
+   "cue": "faster than a person can perceive",
+   "type": "rotate",
+   "x": 331,
+   "y": 175,
+   "r": 38,
+   "speed": 0.4
+  }
+ ]
+}

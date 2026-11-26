@@ -1,0 +1,97 @@
+{
+ "idx": 34,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    200
+   ]
+  ],
+  "glints": [
+   [
+    380,
+    260,
+    580,
+    310
+   ]
+  ],
+  "lamps": [
+   [
+    169,
+    128,
+    5,
+    [
+     255,
+     200,
+     110
+    ]
+   ],
+   [
+    138,
+    247,
+    8,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "absurdly weak",
+   "type": "glow",
+   "x": 452,
+   "y": 52,
+   "r": 22,
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "amp": 0.45,
+   "mode": "pulse",
+   "dur": 3
+  },
+  {
+   "cue": "microwave glow left over from the Big Bang",
+   "type": "sweep",
+   "box": [
+    0,
+    0,
+    640,
+    230
+   ],
+   "col": [
+    140,
+    255,
+    230
+   ],
+   "dir": "lr",
+   "dur": 2.5
+  },
+  {
+   "cue": "Nobody has detected it",
+   "type": "beam",
+   "from": [
+    169,
+    128
+   ],
+   "to": [
+    430,
+    60
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "width": 8,
+   "amp": 0.4,
+   "dur": 3
+  }
+ ]
+}

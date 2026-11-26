@@ -1,0 +1,84 @@
+{
+ "idx": 110,
+ "atmos": {
+  "glints": [
+   [
+    470,
+    40,
+    620,
+    110
+   ]
+  ],
+  "lamps": [
+   [
+    228,
+    190,
+    10,
+    [
+     255,
+     200,
+     110
+    ]
+   ],
+   [
+    400,
+    230,
+    10,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "Two laser interferometers",
+   "type": "glow",
+   "x": 228,
+   "y": 190,
+   "r": 35,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.55,
+   "mode": "flare",
+   "dur": 2
+  },
+  {
+   "cue": "Two laser interferometers",
+   "type": "glow",
+   "x": 400,
+   "y": 230,
+   "r": 35,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.55,
+   "mode": "flare",
+   "dur": 2
+  },
+  {
+   "cue": "about forty metres long",
+   "type": "sweep",
+   "box": [
+    40,
+    30,
+    600,
+    250
+   ],
+   "col": [
+    140,
+    255,
+    230
+   ],
+   "dir": "lr",
+   "dur": 2
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "idx": 67,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    60
+   ]
+  ],
+  "glints": [
+   [
+    150,
+    205,
+    640,
+    360
+   ]
+  ],
+  "lamps": [
+   [
+    318,
+    190,
+    20,
+    [
+     255,
+     215,
+     140
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "Imagine a sphere",
+   "type": "sparks",
+   "box": [
+    230,
+    60,
+    410,
+    225
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "n": 30,
+   "dir": "drift",
+   "dur": 3
+  },
+  {
+   "cue": "stuffed with as much information",
+   "type": "flicker",
+   "box": [
+    222,
+    55,
+    415,
+    225
+   ],
+   "dur": 3
+  },
+  {
+   "cue": "Keep adding more",
+   "type": "glow",
+   "x": 318,
+   "y": 180,
+   "r": 60,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.5,
+   "mode": "on"
+  }
+ ]
+}

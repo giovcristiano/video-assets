@@ -1,0 +1,86 @@
+{
+ "idx": 8,
+ "atmos": {
+  "lamps": [
+   [
+    178,
+    55,
+    10,
+    [
+     150,
+     190,
+     255
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "two thin slits",
+   "type": "beam",
+   "from": [
+    182,
+    25
+   ],
+   "to": [
+    182,
+    245
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "width": 8,
+   "amp": 0.55,
+   "dur": 1.5
+  },
+  {
+   "cue": "tiny bullets",
+   "type": "sparks",
+   "box": [
+    190,
+    120,
+    440,
+    230
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "n": 30,
+   "dir": "drift",
+   "dur": 4
+  },
+  {
+   "cue": "two bright stripes",
+   "type": "glow",
+   "x": 415,
+   "y": 150,
+   "r": 30,
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "amp": 0.55,
+   "mode": "on"
+  },
+  {
+   "cue": "two bright stripes",
+   "type": "glow",
+   "x": 455,
+   "y": 150,
+   "r": 30,
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "amp": 0.55,
+   "mode": "on",
+   "delay": 0.4
+  }
+ ]
+}

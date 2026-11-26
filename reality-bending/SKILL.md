@@ -7,7 +7,7 @@ description: "Use for anything on Gio's reality-bending / quantum YouTube channe
 
 This is **The Transurfer**, Gio's faceless long-form YouTube channel about ideas that sound like they bend reality: Reality Transurfing, Many Worlds, the multiverse, simulation theory, the nature of time, and other "wait, is that actually true?" topics. It is not only Transurfing. Quantum physics, cosmology and the philosophy of mind are all fair game.
 
-Five videos exist. Videos 1–4 were first made in the retired Cosmic Geometry style, then rebuilt shot by shot in **Neon 2** (23 Nov 2026), reusing their narration, music, timing and titles. Video 5 was made in Neon 2 from the start.
+Eight videos exist. Videos 1–5 were remade in Painted Pixel on 26–27 Nov 2026 (same narration, music at half level, no on-screen text); videos 6–8 were made new in Painted Pixel on 27 Nov 2026 (listed below). Before that, videos 1–4 were first made in the retired Cosmic Geometry style, then rebuilt shot by shot in **Neon 2** (23 Nov 2026), reusing their narration, music, timing and titles. Video 5 was made in Neon 2 from the start.
 
 1. **How You Can Bend Reality (No, Seriously).** About Reality Transurfing. 31:40, 15 chapters, about 245 Neon 2 shots.
 2. **Every Version of You Already Exists (No, Seriously).** About Many Worlds. 31:30, 13 chapters, 281 shots.
@@ -15,7 +15,13 @@ Five videos exist. Videos 1–4 were first made in the retired Cosmic Geometry s
 4. **You Might Be Living in a Simulation (No, Seriously).** About the simulation hypothesis. 19:54, 14 chapters. Made end to end without a script review because Gio said "make it good, just optimise for views and watch time… I trust you" (22 Nov 2026). Script doc: https://claude.ai/artifact/2rbTXaVdQVFPpcLSTgLRyC.
 5. **Time Doesn't Actually Exist (No, Seriously).** About the block universe and the problem of time. 17:40, 14 chapters, 2,406 words, 192 Neon 2 shots. Gio said "you genuinely choose everything and dont ask me to do anything" (23 Nov 2026), so the topic, script, voice and animation were all done without review. Script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, 13,914 credits.
 
-**The look is Painted Pixel, locked on 26 Nov 2026** (section 5A): painted pixel-art scenes, a locked camera, and animated events inside each scene. No full video exists in it yet: the five videos above are still their Neon 2 versions, and only a 70-second reference has been made. Every new video and every remake uses Painted Pixel. Neon 2 (section 5) was the look before it. Gio picked it from ten test styles and then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". That history matters for one reason: on 26 Nov 2026 he said of the Neon 2 films "its just not good", rejected about fifteen other looks in a day, and then locked Painted Pixel ("that's it, that's the style"). Match the Painted Pixel reference. Don't reinvent it, and don't go back to Neon 2 unless he asks.
+6. **You Can't Die (No, Seriously).** About quantum immortality. 20:23, 12 chapters, 2,862 words, 107 Painted Pixel scenes (a mountain and ancient-forest world). Gio: "independently make video 6,7,8, you choose the length & topic" (27 Nov 2026). Narration flow `rmvEdo2jizpsaqEVqaIC`. The Everett family chapter states Elizabeth Everett's death plainly with no detail of her note, and points to a support line; keep it that way, and put a helpline line in the description.
+7. **The Future Can Rewrite the Past (No, Seriously).** About the delayed-choice quantum eraser. 18:27, 12 chapters, 2,586 words, 102 scenes (a night farm-and-workshop world: light through barn slats for the slits). Narration flow `tAC4nfx7zvnFgEVBOur3`.
+8. **The Universe Is a Hologram (No, Seriously).** About the holographic principle. 22:14, 14 chapters, 3,092 words, 120 scenes (outer space, black holes, alien archives). Narration flow `sa8fmcuMdQ2a3XpDFlyT`.
+
+Scripts, sources, captions, scene sheets and event specs for 6–8 are in the kit at `kit/build/pixel/newvideo/`.
+
+**The look is Painted Pixel, locked on 26 Nov 2026** (section 5A): painted pixel-art scenes, a locked camera, and animated events inside each scene. All eight videos now exist in it. Every new video and every remake uses Painted Pixel. Neon 2 (section 5) was the look before it. Gio picked it from ten test styles and then asked for "WAY more effort in the animations… it can't just be repetitiveness or mass templates for youtube monetisation". That history matters for one reason: on 26 Nov 2026 he said of the Neon 2 films "its just not good", rejected about fifteen other looks in a day, and then locked Painted Pixel ("that's it, that's the style"). Match the Painted Pixel reference. Don't reinvent it, and don't go back to Neon 2 unless he asks.
 
 The working engine (the code for the animation, sound, render and thumbnails) travels two ways:
 
@@ -215,10 +221,26 @@ The full playbook, the prompt formula, the engine and the eight approved stills 
 
 ### Not built yet
 
-- No full video in this look, only the reference.
-- The title card and chapter cards in this look (show him one before using it).
+- Title and chapter cards are banned (26 Nov 2026), so they will never be built.
 - Painted character sprites that walk; wisps of light are the approved stand-in.
 - Thumbnails, profile picture and banner are still the Neon 2 set. He has said not to make thumbnails unless asked.
+
+---
+
+## 5B. Making a new Painted Pixel video (the pipeline used for videos 6–8)
+
+Everything is in `kit/build/pixel/newvideo/` (tools in `lib/`, helper briefs in `briefs/`, one folder per video as a worked example) and `kit/build/pixel/fullvideo/` (the render engine shared with the remakes). Render on the rented machine, not the Mac.
+
+1. **Script** (section 2) as `vN_script.py`, writing `vN_script.json` and one `p_<id>.txt` per chapter. Three scripts can be written in parallel by helpers, each told to web-check every claim and keep `sources.md`. Read every chapter yourself before paying for voice; soften anything about suicide or self-harm to plain facts with no method or note content.
+2. **Voice** (section 3): one flow per video, one `creative_generate_speech` per chapter, Declan Sage, `eleven_v4`, one take. Download each take and keep it.
+3. **Align**: `lib/align.py vN` (pocketsphinx; years, decades and possessives are handled automatically; put names in `pron.json` as `{"ipa": {"/.../": "Name"}, "pron": {"word": "ARPABET"}, "num": {"cft": "c f t"}}`). It must print `OOV: []` before `--run`.
+4. **Timeline and audio**: `lib/build_tl.py vN` writes `layout.json` and `kit/build/vN/vN_tl.js` (title and card slots stay in the timeline: they become the next painted scene and keep their sound effect). `lib/audio.py vN` synthesises the per-chapter music with the whole bed at x0.5, then `lib/loudnorm.sh vN`. Target: voice about 19 dB over the bed (V6 18.6, V7 19.1, V8 19.0) and -14 LUFS.
+5. **Scenes**: `lib/seg2.py vN_tl.js PLANDIR` cuts about 9 s scenes on sentence ends (V6 107, V7 102, V8 120).
+6. **Scene sheets** (`briefs/SHEET_BRIEF_NEW.md`): one helper per video. Give each video its own visual world and a list of settings already used by earlier videos. The worlds so far: V6 mountains and ancient forest, V7 a farm countryside at night, V8 outer space. Earlier videos used coasts, canals, lighthouses, clocks, trains, snow globes, arcades, glaciers, observatories and libraries.
+7. **Paint**: `fullvideo/prep_paint.py PLANDIR` makes four paint jobs; two helpers per video (`briefs/PAINT_BRIEF_NEW.md`), one call per still, never a retry. Then `fullvideo/grid.py FULLDIR`, contact sheets, and look at every still: lettering, faces toward the camera, extra moons on Earth skies (alien skies may have several), anything off-brief. Swap in another painting from the same video before paying for a repaint.
+8. **Event specs**: `fullvideo/prep_inputs.py PLANDIR FULLDIR TOTAL`, then two helpers per video (`briefs/SPEC_BRIEF_NEW.md`). Never `rotate` a black hole (a dark disc shows nothing).
+9. **Build and render** on the machine: `tools/build_gen.py vNplan vNfull vN/vN_tl.js TOTAL` (must print `errors 0`; accented cue words such as Schrödinger can fail to match), `crashcheck.py`, then `renderN.sh full FRAMES new/vN/final.wav outVN 64 PAR` in tmux.
+10. **Cost** for the three new videos: narration 49,638 credits; 293 paintings at 190 = 55,670 credits.
 
 ---
 

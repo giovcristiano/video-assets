@@ -1,0 +1,83 @@
+{
+ "idx": 129,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    120,
+    60
+   ],
+   [
+    520,
+    180,
+    640,
+    260
+   ],
+   [
+    260,
+    290,
+    520,
+    360
+   ]
+  ],
+  "glints": [
+   [
+    150,
+    150,
+    500,
+    240
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "every region of space",
+   "type": "lights",
+   "box": [
+    130,
+    30,
+    510,
+    270
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dur": 3
+  },
+  {
+   "cue": "one universe, not ours",
+   "type": "glow",
+   "x": 325,
+   "y": 100,
+   "r": 50,
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "amp": 0.5,
+   "mode": "flare",
+   "dur": 2.5
+  },
+  {
+   "cue": "a world with depth and gravity",
+   "type": "sweep",
+   "box": [
+    130,
+    20,
+    510,
+    280
+   ],
+   "col": [
+    140,
+    230,
+    255
+   ],
+   "dir": "lr",
+   "dur": 2.2
+  }
+ ]
+}

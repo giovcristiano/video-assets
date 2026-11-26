@@ -1,0 +1,69 @@
+{
+ "idx": 105,
+ "atmos": {
+  "stars": [
+   [
+    300,
+    0,
+    460,
+    60
+   ],
+   [
+    150,
+    0,
+    250,
+    30
+   ]
+  ],
+  "glints": [
+   [
+    300,
+    200,
+    640,
+    320
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "holographic description",
+   "type": "sweep",
+   "box": [
+    40,
+    0,
+    460,
+    180
+   ],
+   "col": [
+    140,
+    255,
+    230
+   ],
+   "dir": "lr",
+   "dur": 2
+  },
+  {
+   "cue": "on that horizon",
+   "type": "glow",
+   "x": 420,
+   "y": 165,
+   "r": 60,
+   "col": [
+    140,
+    255,
+    230
+   ],
+   "amp": 0.45,
+   "mode": "flare",
+   "dur": 3
+  },
+  {
+   "cue": "the far edge of time",
+   "type": "shoot",
+   "x": 250,
+   "y": 40,
+   "dx": 0.9,
+   "dy": 0.3
+  }
+ ]
+}

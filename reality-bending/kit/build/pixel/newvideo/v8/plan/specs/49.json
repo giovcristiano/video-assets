@@ -1,0 +1,56 @@
+{
+ "idx": 49,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    140
+   ]
+  ],
+  "glints": [
+   [
+    280,
+    170,
+    360,
+    290
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "shrinks and disappears",
+   "type": "glow",
+   "x": 320,
+   "y": 82,
+   "r": 30,
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "amp": 0.65,
+   "mode": "flare",
+   "dur": 1.5
+  },
+  {
+   "cue": "everything that fell in",
+   "type": "sparks",
+   "box": [
+    270,
+    45,
+    370,
+    125
+   ],
+   "col": [
+    190,
+    150,
+    255
+   ],
+   "n": 25,
+   "dir": "drift",
+   "dur": 2.5
+  }
+ ]
+}

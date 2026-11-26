@@ -1,0 +1,55 @@
+{
+ "idx": 31,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    200
+   ]
+  ],
+  "glints": [
+   [
+    260,
+    260,
+    500,
+    320
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "give off particles",
+   "type": "sparks",
+   "box": [
+    360,
+    110,
+    540,
+    230
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "n": 30,
+   "dir": "drift",
+   "dur": 3
+  },
+  {
+   "cue": "a definite temperature",
+   "type": "glow",
+   "x": 375,
+   "y": 122,
+   "r": 40,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.5,
+   "mode": "on"
+  }
+ ]
+}

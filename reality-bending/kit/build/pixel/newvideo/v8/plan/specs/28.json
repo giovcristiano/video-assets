@@ -1,0 +1,76 @@
+{
+ "idx": 28,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    180,
+    330
+   ],
+   [
+    460,
+    0,
+    640,
+    330
+   ]
+  ],
+  "lamps": [
+   [
+    355,
+    125,
+    14,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "made sense",
+   "type": "sweep",
+   "box": [
+    188,
+    35,
+    448,
+    290
+   ],
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "dir": "lr",
+   "dur": 2
+  },
+  {
+   "cue": "it has a temperature",
+   "type": "flicker",
+   "box": [
+    190,
+    40,
+    445,
+    285
+   ],
+   "dur": 3
+  },
+  {
+   "cue": "anything with a temperature glows",
+   "type": "rings",
+   "x": 317,
+   "y": 162,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "rmax": 210,
+   "squash": 1,
+   "amp": 0.5,
+   "dur": 3
+  }
+ ]
+}

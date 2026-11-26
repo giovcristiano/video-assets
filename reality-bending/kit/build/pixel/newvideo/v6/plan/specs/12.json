@@ -1,0 +1,80 @@
+{
+ "idx": 12,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    75
+   ]
+  ],
+  "glints": [
+   [
+    320,
+    180,
+    500,
+    230
+   ]
+  ],
+  "lamps": [
+   [
+    293,
+    125,
+    12,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "The textbook answer",
+   "type": "lights",
+   "box": [
+    335,
+    178,
+    400,
+    196
+   ],
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "dur": 2
+  },
+  {
+   "cue": "Copenhagen school",
+   "type": "glow",
+   "x": 293,
+   "y": 125,
+   "r": 35,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.5,
+   "mode": "on"
+  },
+  {
+   "cue": "measuring makes the wave collapse",
+   "type": "rings",
+   "x": 293,
+   "y": 125,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "rmax": 160,
+   "squash": 1,
+   "amp": 0.5,
+   "dur": 3
+  }
+ ]
+}

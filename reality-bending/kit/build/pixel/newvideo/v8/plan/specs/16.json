@@ -1,0 +1,69 @@
+{
+ "idx": 16,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    340,
+    160
+   ]
+  ],
+  "glints": [
+   [
+    0,
+    185,
+    640,
+    360
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "A flat surface",
+   "type": "sweep",
+   "box": [
+    0,
+    180,
+    640,
+    360
+   ],
+   "col": [
+    150,
+    190,
+    255
+   ],
+   "dir": "lr",
+   "dur": 2.2
+  },
+  {
+   "cue": "something with depth",
+   "type": "glow",
+   "x": 490,
+   "y": 250,
+   "r": 60,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.4,
+   "mode": "flare",
+   "dur": 3
+  },
+  {
+   "cue": "black holes started telling",
+   "type": "glow",
+   "x": 490,
+   "y": 95,
+   "r": 60,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "amp": 0.55,
+   "mode": "on"
+  }
+ ]
+}

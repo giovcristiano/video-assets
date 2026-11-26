@@ -1,0 +1,67 @@
+{
+ "idx": 58,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    70
+   ]
+  ],
+  "glints": [
+   [
+    0,
+    205,
+    640,
+    330
+   ]
+  ],
+  "lamps": [
+   [
+    320,
+    140,
+    16,
+    [
+     255,
+     215,
+     140
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "gravitational collapse",
+   "type": "glow",
+   "x": 320,
+   "y": 140,
+   "r": 30,
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "amp": 0.6,
+   "mode": "flare",
+   "dur": 2
+  },
+  {
+   "cue": "not three plus one dimensional",
+   "type": "sweep",
+   "box": [
+    248,
+    56,
+    388,
+    206
+   ],
+   "col": [
+    190,
+    150,
+    255
+   ],
+   "dir": "tb",
+   "dur": 1.8
+  }
+ ]
+}

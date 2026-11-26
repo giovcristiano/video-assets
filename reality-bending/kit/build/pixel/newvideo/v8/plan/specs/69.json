@@ -1,0 +1,91 @@
+{
+ "idx": 69,
+ "atmos": {
+  "stars": [
+   [
+    140,
+    45,
+    400,
+    110
+   ],
+   [
+    540,
+    40,
+    640,
+    150
+   ]
+  ],
+  "glints": [
+   [
+    0,
+    205,
+    640,
+    330
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "a quarter of its horizon area",
+   "type": "glow",
+   "x": 125,
+   "y": 130,
+   "r": 55,
+   "col": [
+    190,
+    150,
+    255
+   ],
+   "amp": 0.6,
+   "mode": "flare",
+   "dur": 3
+  },
+  {
+   "cue": "squeeze it into a black hole",
+   "type": "orbpath",
+   "pts": [
+    [
+     330,
+     95
+    ],
+    [
+     270,
+     110
+    ],
+    [
+     210,
+     120
+    ],
+    [
+     160,
+     128
+    ]
+   ],
+   "col": [
+    255,
+    235,
+    190
+   ],
+   "r": 7,
+   "dur": 2.5,
+   "loop": false
+  },
+  {
+   "cue": "the total entropy",
+   "type": "sweep",
+   "box": [
+    108,
+    10,
+    535,
+    45
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dir": "lr",
+   "dur": 2
+  }
+ ]
+}

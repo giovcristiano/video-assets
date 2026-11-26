@@ -1,0 +1,87 @@
+{
+ "idx": 59,
+ "atmos": {
+  "stars": [
+   [
+    200,
+    20,
+    330,
+    80
+   ]
+  ],
+  "glints": [
+   [
+    220,
+    190,
+    280,
+    220
+   ]
+  ],
+  "lamps": [
+   [
+    532,
+    145,
+    12,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "Apply the same inside view",
+   "type": "glow",
+   "x": 532,
+   "y": 145,
+   "r": 35,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.45,
+   "mode": "on"
+  },
+  {
+   "cue": "quantum immortality",
+   "type": "beam",
+   "from": [
+    532,
+    140
+   ],
+   "to": [
+    540,
+    10
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "width": 14,
+   "amp": 0.4,
+   "dur": 3
+  },
+  {
+   "cue": "never experience your own death",
+   "type": "sparks",
+   "box": [
+    500,
+    40,
+    580,
+    140
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "n": 15,
+   "dir": "up",
+   "dur": 3
+  }
+ ]
+}

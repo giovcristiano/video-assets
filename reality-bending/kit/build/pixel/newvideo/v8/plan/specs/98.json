@@ -1,0 +1,72 @@
+{
+ "idx": 98,
+ "atmos": {
+  "stars": [
+   [
+    200,
+    0,
+    380,
+    90
+   ]
+  ],
+  "glints": [
+   [
+    150,
+    190,
+    470,
+    330
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "depth isn't fake",
+   "type": "lights",
+   "box": [
+    470,
+    40,
+    620,
+    180
+   ],
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "dur": 2
+  },
+  {
+   "cue": "a second, equally valid way",
+   "type": "lights",
+   "box": [
+    470,
+    200,
+    620,
+    330
+   ],
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "dur": 2
+  },
+  {
+   "cue": "with one fewer dimension",
+   "type": "sweep",
+   "box": [
+    140,
+    30,
+    640,
+    340
+   ],
+   "col": [
+    140,
+    230,
+    255
+   ],
+   "dir": "tb",
+   "dur": 2.5
+  }
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "idx": 10,
+ "atmos": {
+  "stars": [
+   [
+    0,
+    0,
+    640,
+    60
+   ]
+  ],
+  "glints": [
+   [
+    150,
+    230,
+    600,
+    350
+   ]
+  ],
+  "lamps": [
+   [
+    338,
+    186,
+    10,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "Start with a problem",
+   "type": "glow",
+   "x": 338,
+   "y": 186,
+   "r": 28,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.45,
+   "mode": "on"
+  },
+  {
+   "cue": "bothered physics for a century",
+   "type": "shoot",
+   "x": 260,
+   "y": 30,
+   "dx": 0.9,
+   "dy": 0.4
+  },
+  {
+   "cue": "describes particles",
+   "type": "rings",
+   "x": 320,
+   "y": 200,
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "rmax": 240,
+   "squash": 2.6,
+   "amp": 0.5,
+   "dur": 4
+  }
+ ]
+}

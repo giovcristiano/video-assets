@@ -1,0 +1,82 @@
+{
+ "idx": 3,
+ "atmos": {
+  "stars": [
+   [
+    310,
+    0,
+    600,
+    100
+   ]
+  ],
+  "glints": [
+   [
+    505,
+    165,
+    545,
+    210
+   ]
+  ],
+  "lamps": [
+   [
+    195,
+    188,
+    12,
+    [
+     255,
+     200,
+     110
+    ]
+   ]
+  ]
+ },
+ "events": [
+  {
+   "cue": "Institute for Advanced Study",
+   "type": "lights",
+   "box": [
+    515,
+    168,
+    540,
+    182
+   ],
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "dur": 2
+  },
+  {
+   "cue": "Max Tegmark",
+   "type": "glow",
+   "x": 195,
+   "y": 186,
+   "r": 35,
+   "col": [
+    255,
+    200,
+    110
+   ],
+   "amp": 0.45,
+   "mode": "on"
+  },
+  {
+   "cue": "wrote exactly that experiment",
+   "type": "sweep",
+   "box": [
+    200,
+    232,
+    275,
+    256
+   ],
+   "col": [
+    255,
+    215,
+    140
+   ],
+   "dir": "lr",
+   "dur": 2
+  }
+ ]
+}
