@@ -1,0 +1,94 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'IN';src:url('/node_modules/@fontsource/inter/files/inter-latin-400-normal.woff2');font-weight:400}@font-face{font-family:'IN';src:url('/node_modules/@fontsource/inter/files/inter-latin-500-normal.woff2');font-weight:500}@font-face{font-family:'IN';src:url('/node_modules/@fontsource/inter/files/inter-latin-700-normal.woff2');font-weight:700}@font-face{font-family:'IN';src:url('/node_modules/@fontsource/inter/files/inter-latin-800-normal.woff2');font-weight:800}
+html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="out"></canvas><script type="module">
+// Tycoon Media grammar on the Transurfer passage: ONE real thing per frame on a soft near-black stage. A real photograph full frame with a slow push and a quiet
+// label at the lower left, a date/number/sentence alone in type, one short list on one card, and three animations that only make sense for this topic (the tracks, the dial).
+import { K, cl, lerp, TAU, E, uu, win, rng, setup, expose } from '/f5.js';
+import { Q, MID0, END2, P } from '/f2.js';
+const S = setup(['400 40px IN', '500 40px IN', '700 40px IN', '800 40px IN']); await S.ready; const c = S.c, sc = S.sc, m = MID0;
+const TH = { text: '#f3f1ea', sub: '#bdb9ad', dim: '#8a867b', accent: '#e2b356', card: '#17171a' };
+const CR = { library0: 'Simon Ray', library3: 'Rafi Thissen', sign2: 'Cytonn Photography', door3: 'Advaith Narayan', handphone0: 'Akshar Dave', phone0: 'Jp Valery', stars6: 'Robson Hatsukami Morgan', reel2: 'Hossein Nasr', proj0: 'Jeremy Yap', trails4: 'Tim Rüßmann', switch0: 'Mihai Lazăr', wallet1: 'Towfiqu barbhuiya', door5: 'Aman Upadhyay', milky5: 'Thái Nguyễn', dish0: 'Stephan Widua', earthrise5: 'Maddy R.', frame4: 'Avel Chuklanov', window6: 'Lucas', tie2: 'Ben Rosett', crown2: 'Amy-Leigh Barnard', lone2: 'Jordan Seott' };
+const AP = { surf: 'eInYMejR-WM', crowd: 'm1WZS5ye404', mirror: 'yoH-EVwxqm4', reach: '2hzjY7vMA_s', grip: 'W03iF08TEew' }, IMG = {};
+await Promise.all([...Object.keys(CR).map(k => [k, `/us2/full/${k}.jpg`]), ...Object.entries(AP).map(([k, id]) => [k, `/ap/photos/${k}_${id}.jpg`])].map(async ([k, src]) => { const im = new Image(); im.src = src; await im.decode(); IMG[k] = im; }));
+const seg = (t, a, b) => cl((t - a) / (b - a));
+function tx(s, x, y, o = {}) { const a = o.a ?? 1; if (a <= .003) return; c.save(); c.globalAlpha *= a; c.font = `${o.w ?? 400} ${o.s ?? 40}px IN`; c.letterSpacing = `${(o.s ?? 40) * (o.ls ?? -.012)}px`; c.textAlign = o.al ?? 'left'; c.fillStyle = o.c ?? TH.text; if (o.sh) { c.shadowColor = `rgba(0,0,0,${o.sh})`; c.shadowBlur = (o.sb ?? 26) * sc; c.shadowOffsetY = 3 * sc; } c.fillText(s, x, y); c.restore(); }
+// text with [[accent]] spans, centred or left
+function rich(s, x, y, o = {}) { const parts = s.split(/(\[\[.*?\]\])/).filter(Boolean).map(p => p.startsWith('[[') ? [p.slice(2, -2), TH.accent] : [p, o.c ?? TH.text]); c.save(); c.font = `${o.w ?? 400} ${o.s ?? 40}px IN`; c.letterSpacing = `${(o.s ?? 40) * (o.ls ?? -.012)}px`; const W = parts.reduce((a, p) => a + c.measureText(p[0]).width, 0); c.restore(); let cx = (o.al ?? 'center') === 'center' ? x - W / 2 : x; for (const [p, col] of parts) { tx(p, cx, y, { ...o, c: col, al: 'left' }); c.save(); c.font = `${o.w ?? 400} ${o.s ?? 40}px IN`; c.letterSpacing = `${(o.s ?? 40) * (o.ls ?? -.012)}px`; cx += c.measureText(p).width; c.restore(); } }
+const up = (t, at, d = .55) => { const k = E.o5(seg(t, at, at + d)); return [t < at ? 0 : cl(k * 1.4), (1 - k) * 16]; };
+function stage() { c.fillStyle = '#0b0b0d'; c.fillRect(0, 0, 1920, 1080); const g = c.createRadialGradient(960, 400, 0, 960, 400, 1100); g.addColorStop(0, 'rgba(70,66,58,.34)'); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(0, 0, 1920, 1080); const v = c.createRadialGradient(960, 540, 520, 960, 540, 1200); v.addColorStop(0, 'rgba(0,0,0,0)'); v.addColorStop(1, 'rgba(0,0,0,.6)'); c.fillStyle = v; c.fillRect(0, 0, 1920, 1080); }
+// ---- kinds
+function zphoto(t, lt, D, e) { const im = IMG[e.src], k = cl(lt / Math.max(2.5, D)), z = lerp(e.z0 ?? 1.03, e.z1 ?? 1.11, k), s = Math.max(1920 / im.width, 1080 / im.height) * z, dw = im.width * s, dh = im.height * s; c.save(); c.filter = `brightness(${e.b ?? .94}) saturate(${e.sat ?? .97})`; c.drawImage(im, -(dw - 1920) * (e.fx ?? .5), -(dh - 1080) * (e.fy ?? .5), dw, dh); c.restore();
+  const v = c.createRadialGradient(960, 497, 430, 960, 497, 1150); v.addColorStop(0, 'rgba(6,6,7,0)'); v.addColorStop(1, 'rgba(6,6,7,.55)'); c.fillStyle = v; c.fillRect(0, 0, 1920, 1080);
+  const g = c.createLinearGradient(0, 1080, 0, 580); g.addColorStop(0, 'rgba(6,6,7,.8)'); g.addColorStop(.5, 'rgba(6,6,7,.36)'); g.addColorStop(1, 'rgba(6,6,7,0)'); c.fillStyle = g; c.fillRect(0, 580, 1920, 500);
+  const la = e.at ?? .5, L = (e.label || '').split('\n'), ls = e.ls ?? 60, by = 1080 - 104 - (e.sub ? 46 : 0), y0 = by - (L.length - 1) * ls * 1.12;
+  c.fillStyle = TH.accent; c.beginPath(); c.roundRect(120, y0 - ls - 22, 56 * E.o5(seg(t, la, la + .45)), 4, 2); c.fill();
+  if (e.over) tx(e.over, 120, y0 - ls - 44, { s: 30, c: 'rgba(255,255,255,.8)', a: seg(t, la, la + .5), sh: .8 });
+  const [a, dy] = up(t, la + .05); L.forEach((s, i) => tx(s, 120, y0 + i * ls * 1.12 + dy, { s: ls, w: 500, a, sh: .7 }));
+  if (e.sub) { const [a2, d2] = up(t, e.subAt ?? la + .25); tx(e.sub, 120, by + 52 + d2, { s: 28, c: 'rgba(255,255,255,.8)', a: a2, sh: .8 }); }
+  tx('Photo: ' + (CR[e.src] ?? e.cr) + ' / Unsplash', 1890, 1060, { s: 15, c: 'rgba(255,255,255,.62)', al: 'right', a: seg(lt, .6, 1.2), sh: .95, sb: 8 }); }
+function zwords(t, e) { stage(); const L = e.text.split('\n'), s = e.s ?? 92, y0 = 540 - (L.length - 1) * s * .6 + (e.dy ?? 0); if (e.top) tx(e.top, 960, y0 - s - 26, { s: 30, c: TH.dim, al: 'center', a: seg(t, e.at, e.at + .5), ls: .02 });
+  L.forEach((s1, i) => { const at = (e.ats ?? [])[i] ?? e.at + .08 + i * .35, [a, dy] = up(t, at, .6); rich(s1, 960, y0 + i * s * 1.2 + dy, { s, w: 700, a }); });
+  if (e.sub) rich(e.sub, 960, y0 + (L.length - 1) * s * 1.2 + 78, { s: 34, c: TH.sub, a: seg(t, e.subAt, e.subAt + .5) }); }
+function zline(t, e) { stage(); const w = 1240, x0 = 340, y = 540, n = e.items.length, last = e.items[n - 1][1], kl = E.o(seg(t, e.at, Math.max(e.at + .8, last + .3))); c.fillStyle = 'rgba(255,255,255,.22)'; c.beginPath(); c.roundRect(x0, y - 1.5, w * kl, 3, 2); c.fill();
+  e.items.forEach(([s, at], i) => { const x = x0 + i * w / (n - 1), k = E.o5(seg(t, at, at + .45)); if (k > 0) { c.fillStyle = '#0b0b0d'; c.beginPath(); c.arc(x, y, 18 * k, 0, TAU); c.fill(); c.fillStyle = TH.text; c.beginPath(); c.arc(x, y, 11 * k, 0, TAU); c.fill(); } const [a, dy] = up(t, at, .45); tx(s, x, y - 62 + dy, { s: 58, w: 700, al: 'center', a }); });
+  if (e.cap) rich(e.cap, 960, y + 150, { s: 44, c: TH.sub, w: 500, a: seg(t, e.capAt, e.capAt + .5) }); }
+function zlist(t, e) { stage(); const n = e.items.length, rh = 112, W = e.w ?? 900, H = 110 + n * rh, x = 960 - W / 2, y = 540 - H / 2, k = E.o5(seg(t, e.at, e.at + .6)); c.save(); c.globalAlpha = cl(k * 1.5); c.translate(0, (1 - k) * 30); c.shadowColor = 'rgba(0,0,0,.7)'; c.shadowBlur = 110 * sc; c.shadowOffsetY = 40 * sc; c.fillStyle = TH.card; c.beginPath(); c.roundRect(x, y, W, H, 18); c.fill(); c.shadowColor = 'transparent'; c.strokeStyle = 'rgba(255,255,255,.09)'; c.lineWidth = 1; c.stroke();
+  tx(e.head, x + 56, y + 70, { s: 30, c: TH.dim }); e.items.forEach(([s, at], i) => { const [a, dy] = up(t, at, .45), yy = y + 110 + i * rh; if (i) { c.fillStyle = `rgba(255,255,255,${.08 * a})`; c.fillRect(x + 56, yy - 10, W - 112, 1); } c.fillStyle = TH.accent; c.globalAlpha = cl(k * 1.5) * a; c.beginPath(); c.arc(x + 68, yy + 46, 7, 0, TAU); c.fill(); c.globalAlpha = cl(k * 1.5); tx(s, x + 104, yy + 64 + dy, { s: 54, w: 500, a }); }); c.restore(); }
+function chapter(t, lt) { stage(); tx('Part 2', 960, 420, { s: 30, c: TH.dim, al: 'center', a: seg(lt, .2, .7), ls: .04 }); const [a, dy] = up(lt, .35, .7); tx('Importance', 960, 575 + dy, { s: 150, w: 800, al: 'center', a, ls: -.03 }); c.fillStyle = TH.accent; const u = E.o5(seg(lt, .8, 1.3)); c.beginPath(); c.roundRect(960 - 28 * u, 628, 56 * u, 4, 2); c.fill(); const s = 'Why gripping harder pushes it away', n = Math.round(s.length * seg(lt, 1.1, 2.3)); c.save(); c.font = '400 36px IN'; c.letterSpacing = '-0.4px'; const W = c.measureText(s).width; c.restore(); tx(s.slice(0, n), 960 - W / 2, 708, { s: 36, c: TH.sub }); }
+// ---- the topic's own animations: five life tracks, alone in the frame, small sentence-case labels
+const TY = i => 300 + i * 120, TX0 = 300, TX1 = 1620;
+function tracks(t, lt, o) { stage(); for (let i = 0; i < 5; i++) { const p = E.io(seg(lt, i * .06, .9 + i * .06)), lit = i === o.lit ? (o.litU ?? 0) : 0; c.save(); c.strokeStyle = lit > 0 ? TH.accent : 'rgba(255,255,255,.5)'; c.globalAlpha = lerp(.75, 1, lit); c.lineWidth = lerp(3, 6, lit); c.lineCap = 'round'; if (lit > 0) { c.shadowColor = TH.accent; c.shadowBlur = 30 * lit * sc; } c.beginPath(); c.moveTo(TX0, TY(i)); c.lineTo(lerp(TX0, TX1, p), TY(i)); c.stroke(); c.restore(); c.save(); c.strokeStyle = 'rgba(255,255,255,.22)'; c.lineWidth = 2; for (let x = TX0 + 30; x < lerp(TX0, TX1, p); x += 44) { c.beginPath(); c.moveTo(x, TY(i) - 9); c.lineTo(x, TY(i) + 9); c.stroke(); } c.restore(); }
+  for (const d of o.dots) { if (d.a <= 0) continue; c.save(); c.globalAlpha = d.a; c.shadowColor = 'rgba(255,255,255,.7)'; c.shadowBlur = 26 * sc; c.fillStyle = TH.text; c.beginPath(); c.arc(d.x, d.y, 17, 0, TAU); c.fill(); c.restore(); if (d.label) tx(d.label, d.x, d.y - 38, { s: 28, c: TH.sub, al: 'center', a: d.a * (d.la ?? 1) }); }
+  for (const [s, x, y, a, col] of o.labels || []) tx(s, x, y, { s: 34, w: 500, a, c: col ?? TH.text }); }
+function dial(t, lt) { stage(); const X0 = 360, X1 = 1560, y = 330, pu = E.io(seg(t, m + K.whatever + .1, m + K.tuned + .45)), nx = lerp(X0 + 150, X0 + 870, pu) + (pu < 1 ? 5 * Math.sin(t * 30) * pu : 0), lit = uu(t, m + K.lights - .15, .6), a = seg(lt, 0, .5);
+  c.save(); c.globalAlpha = a; c.fillStyle = TH.card; c.shadowColor = 'rgba(0,0,0,.7)'; c.shadowBlur = 90 * sc; c.shadowOffsetY = 30 * sc; c.beginPath(); c.roundRect(X0 - 60, y - 120, X1 - X0 + 120, 240, 18); c.fill(); c.restore(); c.save(); c.globalAlpha = a;
+  for (let i = 0; i <= 60; i++) { const x = lerp(X0, X1, i / 60), big = i % 5 === 0; c.fillStyle = `rgba(255,255,255,${big ? .7 : .3})`; c.fillRect(x - 1, y + 20, 2, big ? 34 : 18); if (i % 10 === 0) tx(String(88 + i / 10 * 4), x, y - 12, { s: 30, c: TH.sub, al: 'center', w: 500 }); }
+  c.fillStyle = TH.accent; c.shadowColor = TH.accent; c.shadowBlur = 20 * sc; c.fillRect(nx - 2.5, y - 86, 5, 170); c.restore();
+  for (let i = 0; i < 5; i++) { const yy = 600 + i * 78, on = i === 3 ? lit : 0, x0 = 420, x1 = 1500; c.save(); c.globalAlpha = a * lerp(.6 - .3 * lit, 1, on); c.strokeStyle = on > 0 ? TH.accent : 'rgba(255,255,255,.55)'; c.lineWidth = lerp(3, 7, on); c.lineCap = 'round'; if (on > 0) { c.shadowColor = TH.accent; c.shadowBlur = 34 * on * sc; } c.beginPath(); c.moveTo(x0, yy); c.lineTo(x1, yy); c.stroke(); c.restore(); }
+  tx('Whatever you’re tuned to', 420, 1010, { s: 30, c: TH.sub, a: seg(t, m + K.whatever, m + K.whatever + .5) }); tx('lights up', 1500, 1010, { s: 30, c: TH.accent, al: 'right', w: 500, a: seg(t, m + K.lights, m + K.lights + .4) }); }
+// ---- the scene list: [start, fn]
+const ph = e => (t, lt, D) => zphoto(t, lt, D, { ...e, at: e.atT != null ? e.atT - (t - lt) : e.at });
+const SC = [
+  [0, ph({ src: 'library0', label: 'The biggest library\nyou can imagine', atT: Q.picture - .1, fy: .45 })],
+  [Q.except - .25, ph({ src: 'library3', label: 'Every shelf holds a version\nof your life', atT: Q.shelf - .2, fx: .6 })],
+  [Q.took - .45, ph({ src: 'sign2', label: 'The one where you took the job', atT: Q.took - .1, ls: 54, fy: .4, b: .8 })],
+  [Q.didnt - .35, ph({ src: 'door3', label: 'The one where you didn’t', atT: Q.didnt - .1, ls: 54, b: 1.5 })],
+  [Q.sent - .35, ph({ src: 'handphone0', label: 'The one where you sent that text', over: '2 am', atT: Q.sent, ls: 54, b: 1.5 })],
+  [Q.wisely - .5, ph({ src: 'phone0', label: 'And the one where you did not', atT: Q.wisely - .1, ls: 54, b: 1.5 })],
+  [P.c1_2 - .1, (t, lt) => zwords(t, { top: 'Vadim Zeland calls this', at: P.c1_2 + .2, text: 'The space of [[variants]]', ats: [Q.space - .25], s: 110, sub: 'In his model, an information field', subAt: Q.model - .1 })],
+  [Q.information - .6, ph({ src: 'stars6', label: 'An information field', sub: 'that holds every possible event', atT: Q.information - .2, subAt: Q.every - .1, b: 1.05 })],
+  [Q.past - .4, (t, lt) => zline(t, { at: Q.past - .3, items: [['Past', Q.past - .1], ['Present', Q.present - .1], ['Future', Q.future - .1]], cap: 'All of it [[already written]]', capAt: Q.all })],
+  [Q.film - .5, ph({ src: 'reel2', label: 'The way a film is already on the reel', atT: Q.film - .1, ls: 54, b: 1.1 })],
+  [Q.presses - .5, ph({ src: 'proj0', label: 'before anyone presses play', atT: Q.presses - .1, ls: 54, fx: .3, b: 1.1 })],
+  [m, ph({ src: 'trails4', label: 'Life lines', atT: m + K.lines - .2, z0: 1.0, z1: 1.14 })],
+  [m + K.tracks - .3, ph({ src: 'switch0', label: 'Like tracks', atT: m + K.tracks, b: 1.2 })],
+  [m + K.onone - .25, ph({ src: 'wallet1', label: 'On one, money is always tight', atT: m + K.money - .3, ls: 54, sat: .75 })],
+  [m + K.another - .3, ph({ src: 'door5', label: 'On another, opportunities\nkeep landing in your lap', atT: m + K.opp - .3, ls: 54, fx: .56, b: 1.25 })],
+  [m + K.same - .3, (t, lt) => { const a1 = seg(t, m + K.same - .1, m + K.same + .3), a2 = seg(t, m + K.different - .15, m + K.different + .25); tracks(t, lt, { lit: -1, dots: [{ x: 760, y: TY(1), a: a1, label: 'You' }, { x: 1160, y: TY(3), a: a2, label: 'You' }], labels: [['Same you.', 300, 930, a1], ['Different track.', 520, 930, a2, TH.accent]] }); }],
+  [m + K.so - .25, (t, lt) => zwords(t, { at: m + K.so - .1, text: 'What decides\nwhich track you’re on?', ats: [m + K.so, m + K.which - .15], s: 96, sub: 'According to Zeland', subAt: m + K.according - .1 })],
+  [m + K.you - .3, ph({ src: 'milky5', label: 'You', atT: m + K.you - .05, ls: 84, fy: .55, b: 1.15 })],
+  [m + K.thoughts - .4, (t, lt) => zlist(t, { at: m + K.thoughts - .35, head: 'What sets the track', items: [['Your thoughts', m + K.thoughts - .1], ['Your attitude', m + K.attitude - .1], ['How you react to things', m + K.react - .15]] })],
+  [m + K.they - .35, ph({ src: 'dish0', label: 'They work like a signal', atT: m + K.signal - .35, fx: .35, fy: .55 })],
+  [m + K.whatever - .3, (t, lt) => dial(t, lt)],
+  [m + K.becomes - .35, ph({ src: 'earthrise5', label: 'becomes physical reality', atT: m + K.physical - .5, fy: .42 })],
+  [P.c1_5, ph({ src: 'frame4', label: 'You don’t build the better life\nfrom scratch', atT: Q.dont - .2, ls: 54, fy: .6, b: 1.05 })],
+  [Q.already - .45, ph({ src: 'window6', label: 'It already exists', atT: Q.already - .05, b: 1.15 })],
+  [Q.yourjob - .35, (t, lt) => { const mv = E.io(seg(t, Q.move - .05, Q.track + .35)), y = lerp(TY(1), TY(3), mv), x = 700 + 420 * mv; tracks(t, lt, { lit: 3, litU: .35 + .65 * uu(t, Q.true - .2, .6), dots: [{ x, y, a: seg(lt, .2, .6), label: 'You', la: 1 - seg(t, Q.move - .2, Q.move) + seg(t, Q.track + .4, Q.track + .7) }], labels: [['Select it.', 300, 930, seg(t, Q.select - .1, Q.select + .3)], ['Move across.', 500, 930, seg(t, Q.move - .1, Q.move + .3), TH.accent], ['The track where it’s already true', 1620 - 560, TY(3) + 56, seg(t, Q.already + 4.6, Q.already + 5.1) * .0 + seg(t, Q.true - .5, Q.true - .1), TH.sub]] }); }],
+  [Q.thats - .35, ph({ src: 'surf', cr: 'Unsplash', label: 'Transurfing', sub: 'Surfing across the variants', atT: Q.transurfing - .1, subAt: Q.surfing - .1, ls: 84 })],
+  [P.c1_6, ph({ src: 'crowd', cr: 'Unsplash', label: 'So why isn’t everyone\npicking the good track?', atT: Q.why - .2, ls: 54 })],
+  [Q.because - .35, (t, lt) => { const pu = E.io(seg(t, Q.pushing - .05, Q.off + .55)), y = lerp(TY(3), TY(2) + 30, pu) + (pu > 0 && pu < 1 ? 3 * Math.sin(t * 46) : 0); tracks(t, lt, { lit: 3, litU: 1 - .5 * pu, dots: [{ x: 960, y, a: seg(lt, .2, .6), label: 'Most of us', la: seg(t, Q.most - .1, Q.most + .3) }], labels: [['According to Zeland', 300, 200, seg(t, Q.because, Q.because + .4), TH.dim], ['pushing ourselves off it', 300, 930, seg(t, Q.pushing - .1, Q.pushing + .3), TH.accent]] }); }],
+  [Q.main - .35, (t, lt) => zwords(t, { at: Q.main - .2, text: 'And the main way we do that\nhas a [[name]]', ats: [Q.main - .15, Q.name - .45], s: 84 })],
+  [P.card, (t, lt) => chapter(t, lt)],
+  [P.c2_1, (t, lt) => zwords(t, { at: P.c2_1 + .1, text: 'Importance', ats: [Q.importance - .2], s: 150, sub: 'Zeland splits it in [[two]]', subAt: Q.splits - .1 })],
+  [Q.internal - .35, ph({ src: 'tie2', over: 'Internal importance', label: 'Overvaluing yourself', atT: Q.internal - .1, b: 1.3 })],
+  [Q.image - .4, ph({ src: 'mirror', cr: 'Unsplash', label: 'Your image', atT: Q.image - .15, fx: .6, fy: .3 })],
+  [Q.status - .3, ph({ src: 'crown2', label: 'Your status', sub: 'The idea that you deserve something', atT: Q.status - .1, subAt: Q.deserve - .7, b: 1.15 })],
+  [Q.external - .35, ph({ src: 'reach', cr: 'Unsplash', over: 'External importance', label: 'Overvaluing something\noutside you', atT: Q.external - .1, ls: 54 })],
+  [Q.thejob - .4, (t, lt) => zlist(t, { at: Q.thejob - .35, head: 'Something outside you', w: 760, items: [['The job', Q.thejob - .1], ['The deal', Q.deal - .1], ['The person', Q.person - .1]] })],
+  [Q.has - .3, ph({ src: 'grip', cr: 'Unsplash', label: 'This has to happen', atT: Q.has - .05, ls: 72 })]];
+const draw = (i, t) => SC[i][1](t, t - SC[i][0], (SC[i + 1] ? SC[i + 1][0] : END2) - SC[i][0] + .7);
+const B = document.createElement('canvas'); B.width = S.cv ? S.cv.width : c.canvas.width; B.height = c.canvas.height; const b = B.getContext('2d');
+expose(S, t => { let i = 0; for (let k = 0; k < SC.length; k++) if (SC[k][0] <= t) i = k; const lt = t - SC[i][0], X = .6; c.fillStyle = '#0b0b0d'; c.fillRect(0, 0, 1920, 1080);
+  if (i > 0 && lt < X) { draw(i - 1, t); b.setTransform(1, 0, 0, 1, 0, 0); b.clearRect(0, 0, B.width, B.height); b.drawImage(c.canvas, 0, 0); draw(i, t); c.save(); c.setTransform(1, 0, 0, 1, 0, 0); c.globalAlpha = 1 - E.sm(lt / X); c.drawImage(B, 0, 0); c.restore(); } else draw(i, t);
+  const f = Math.max(1 - cl(t / .5), cl((t - (END2 - .7)) / .7)); if (f > 0) { c.fillStyle = `rgba(0,0,0,${f})`; c.fillRect(0, 0, 1920, 1080); } });
+</script></body></html>
