@@ -2,6 +2,17 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Six styles on the same 34 seconds of Video 1 (26 Nov 2026)
+
+The passage is 1:50 to 2:24 of Video 1 (life lines, the signal, the track that lights up), same narration and music in all six. 2560x1440, 30 fps, CRF 10.
+
+- maths animation on black (3Blue1Brown approach): [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style1_MathAnimation_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style1_MathAnimation_1080p.mp4)
+- dark documentary with framed real photos (LEMMiNO approach): [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style2_DarkDocumentary_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style2_DarkDocumentary_1080p.mp4)
+- saturated flat vector in space (Kurzgesagt approach): [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style3_FlatVectorSpace_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style3_FlatVectorSpace_1080p.mp4)
+- procedural cinematic space, letterboxed (melodysheep approach): [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style4_CinematicSpace_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style4_CinematicSpace_1080p.mp4)
+- real NASA photography (Astrum approach): [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style5_RealSpacePhotos_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style5_RealSpacePhotos_1080p.mp4)
+- bending 3D spacetime grid (ScienceClic approach): [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style6_SpacetimeGrid_MASTER_1440p.mp4) · [1080p](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/five-styles/Style6_SpacetimeGrid_1080p.mp4)
+
 ## Aperture style: first minute of Video 1 (26 Nov 2026)
 
 The first 1:11 of Video 1 (same narration and music) cut the way Aperture cuts their videos, minus the on-camera presenter: real photos played as footage (slow push or pan, a little handheld drift) with a teal and orange grade and film grain, hard cuts every 1 to 4 seconds, abstract renders (a particle sphere that breaks apart and re-forms, a field of glass orbs linked by light), big white caption lines on key words, a name lower-third, and minimal white "arch room" cards with thin grey type for "Strange Vocabulary", "Just the model." and the title. 19 real photos, all Unsplash License. 2560x1440, 30 fps, CRF 10, 1.11 GB (the film grain costs bits).
