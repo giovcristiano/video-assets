@@ -226,3 +226,7 @@ His words, after the SpaceX and Nvidia finals: "from now on i want WAY more real
 - **People:** Gio supplies them. Ask early for two to three times as many: three to five of each main person across the years, one or two of everyone else named.
 - **Things and places:** the company's press and media images, NASA and other government agencies, Commons (PD, CC0, CC BY, CC BY-SA).
 - **If a route is blocked** (Commons answered 429 for a whole session in November): send Gio a numbered photo list early instead of lowering the count.
+
+## Standing rules, 26 Nov 2026
+
+See the section at the top of `HANDOVER.md`: a company-specific animation every 12 to 15 seconds, no accent dash above labels or names, nobody named without a photo, high-resolution photos only, no thumbnails unless asked.

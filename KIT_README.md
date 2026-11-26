@@ -10,3 +10,7 @@ What this is: everything needed to make another film or thumbnail set for the ch
 - Not in the zip, to keep it under the chat's size limit: the narration audio and the music (in the private repo under `assets/` and each film's `tts/`), and the finished masters (branch `hd-master` of the repo).
 
 The full kit, with all audio and every asset, is the private GitHub repo `giovcristiano/video-assets`. Give a new Claude session that repo and it can carry on from `HANDOVER.md`.
+
+## Standing rules, 26 Nov 2026
+
+See the section at the top of `HANDOVER.md`: a company-specific animation every 12 to 15 seconds, no accent dash above labels or names, nobody named without a photo, high-resolution photos only, no thumbnails unless asked.

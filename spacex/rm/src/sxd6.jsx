@@ -112,7 +112,7 @@ export const Classes = ({t, at = 0, on, items = [{name: 'CLASS A', who: 'the pub
       <T s={84} w={700} f="c" lh={1}>{it.votes}<span style={{color: c}}>{it.votes === 1 ? ' vote' : ' votes'}</span></T><Mono s={18} c={SX.dim} w={700} ls={3} style={{marginTop: 6}}>PER SHARE</Mono></div>; })}</div>; };
 
 // a dashed link between two things that are only talking
-export const Dash = ({t, at = 0, w = 400, label, c = SX.sub}) => t < at ? null : <div style={{width: w, textAlign: 'center', ...fadeIn(t, at, .4)}}><svg width={w} height={12}><path d={`M0,6 L${w},6`} stroke={c} strokeWidth={3} strokeDasharray="14 12" strokeDashoffset={-t * 26}/></svg>{label && <Mono s={18} w={700} c={c} ls={4} style={{marginTop: 12, whiteSpace: 'pre'}}>{label}</Mono>}</div>;
+export const Dash = () => null;   // Gio, 26 Nov 2026: the short accent dash above labels and names 'looks AI'. Removed from every film, never bring it back.
 
 // a day counter: the days run up, with the two dates under the bar
 export const Stay = ({t, at = 0, goAt, days = 286, d = 3, w = 1300, a: from, b: to, unit = 'days'}) => { if (t < at) return null; const k = eo5(seg(t, at, at + .5)); const g = goAt != null ? eo(seg(t, goAt, goAt + d)) : 0; const n = Math.round(days * g);

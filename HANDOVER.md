@@ -2,6 +2,17 @@
 
 Read this whole file before doing anything. It is the full context of a long working session, written so a fresh Claude session can pick the job up with nothing else.
 
+## 26 Nov 2026, 16:20: STANDING RULES FOR EVERY FILM FROM NOW ON (Tycoon Media and TropicGames). Read before building anything.
+
+Gio set these while reviewing "The Entire Story of Among Us". They apply to every kit in this repo.
+
+1. **Company or game specific animations every 12 to 15 seconds.** Measured on the approved Anthropic film (youtu.be/o-7WyeYgdfA): 28 company-only devices in 34 minutes, about two thirds of the runtime. Plan 20 to 30 devices per film, in every chapter including the cold open and chapter 1, each one carrying a fact and each one showing something different. Write the device list with the sentence each carries and count per chapter before the first sample. His words: "it also needs more animations SPECIFIC to the video".
+2. **The short accent dash is gone.** The little coloured bar above labels, names, captions and attributions "looks AI... never again". `Dash` in every `ed.jsx` here now returns nothing, and the bars in `amongus/rm/src/amd.jsx` are deleted. Do not draw it again in any new component.
+3. **Nobody is named without a photo.** No name-only plates. Before building, send Gio one full list of every person the script names with a link to the best high-resolution photo of each. He downloads and sends them (Claude does not download photos of people). He accepts the fair-use risk and does not want it raised again; say once which ones are not free-licensed.
+4. **High-resolution photos only.** Check the pixel size of every photo (at least 1400 px wide for a full-frame picture). Commons TIFFs: ask the API for the 1920 px JPEG with `iiurlwidth=1920` and confirm the size.
+5. **No thumbnails** unless he asks. Just the video and the upload kit text.
+6. **Changing a finished film** means rendering those chapters again (about 5 frames a second on this machine). Say the real time before starting, change only what he asked for, keep the old chapter files until the new film is uploaded, and remember `render_full.mjs` skips chunks that already exist, so move old ones aside first. Unchanged chapters can be cut out of the finished film without re-encoding: `ffmpeg -i film.mp4 -map 0:v -c copy -f segment -segment_frames <part boundaries> -reset_timestamps 1 s%d.mp4`, then remux each with `-video_track_timescale 90000` before joining with fresh chunks.
+
 ## 1. What this is
 
 Gio (owner of this private repo) is making a YouTube documentary about Anthropic in the style of the channel **Magnates Media**. Claude builds everything: script, narration (AI voice for now), designed motion-graphics scenes, music and sound, final render. Gio will replace the AI voice with his own recording at the end ("Voice don't worry - I will use voice").
