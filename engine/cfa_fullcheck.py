@@ -2,7 +2,7 @@
 python3 cfa_fullcheck.py md5 <file...>   cache per-frame md5s of each file (decoded, video only)
 python3 cfa_fullcheck.py film <film.mp4>   compare every frame of the film with the expected source frame"""
 import subprocess, sys, os
-SEG = '/home/claude/eco/cfa/seg'
+SEG = '/tmp/nteco/cfa/seg'
 MD = f'{SEG}/md5'
 # (source file under seg/, first frame, count) in film order
 PLAN = [('p0', 0, 1402), ('fix_p0', 0, 371), ('p0', 1773, 1827),

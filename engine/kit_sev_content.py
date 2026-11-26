@@ -6,7 +6,7 @@ NAME = 'The Economics of Owning a 7-Eleven'
 TAB = '7-Eleven film'
 MASTER_NAME = 'The-Economics-of-Owning-a-7-Eleven_1080p.mp4'
 SRT_NAME = 'NomicsTube_SevenEleven_EN.srt'
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 
 TITLES = [
     ('A', "Why a 7-Eleven Owner Doesn't Own the Store",

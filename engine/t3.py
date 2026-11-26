@@ -1,7 +1,7 @@
 """Part three (from 173 s to the end): the rules, the machine, getting in, the changing deal, the top of the ladder."""
 import sys, math, json
 import skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from t2 import *
 import t2 as T2
 

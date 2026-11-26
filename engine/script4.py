@@ -122,7 +122,7 @@ if __name__ == '__main__':
     for n, p in TAKES4.items():
         ls = [t for k, t in S4 if k[0] == p]
         txt = '\n'.join(ls)
-        open(f'/home/claude/eco/vo4/take{n}.txt', 'w').write(txt)
+        open(f'/tmp/nteco/vo4/take{n}.txt', 'w').write(txt)
         w = len(txt.split()); tot += w
         print(n, p, len(ls), 'lines', w, 'words', len(txt), 'chars')
     print('total', len(S4), 'lines', tot, 'words')

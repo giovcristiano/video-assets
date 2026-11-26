@@ -3,7 +3,7 @@ soft sounds on screen events (taken from the scene list by sev_events.py). Built
 Writes cfa/out/sev_mix.wav (48 kHz stereo, exactly the film's length)."""
 import sys, json, math, os
 import numpy as np, soundfile as sf
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import audio as A
 import audio_t2 as T2
 from sev_script import S

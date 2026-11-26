@@ -3,10 +3,10 @@ a local voice gives the expected length of every sentence; pauses in Trevor's ta
 dynamic programming picks the pauses that best match. Writes vo3/align3.json (per sentence: take, src0, src1)."""
 import sys, re, json, subprocess
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from script3 import S, TAKES
 
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 SR = 22050
 
 

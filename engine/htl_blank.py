@@ -1,6 +1,6 @@
 """Hampton Inn film: find stretches where the stage is empty: draws a small frame every 0.5 s"""
 import sys, numpy as np, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import htl as sev
 from house import draw, DUR
 import house

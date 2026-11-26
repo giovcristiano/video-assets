@@ -1,6 +1,6 @@
 """Upload-kit artwork made in code: thumbnails for the McDonald's film, plus the channel banner, profile picture and watermark."""
 import sys, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from t3 import *
 OUT = f'{ROOT}/kit'
 F8 = 'figtree-800'

@@ -2,12 +2,12 @@
 usage: python3 engine/kit4.py            -> kit/upload-kit/
 The film file is read only for its length and size; if it is not there yet those fields say so."""
 import sys, os, re, json, math, shutil, subprocess, html
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import kit4_content as K
 from script4 import S4
 import align3 as A3
 
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 OUT = f'{ROOT}/kit/upload-kit'
 M = json.load(open(f'{ROOT}/vo4/marks4.json'))
 SHIFT = M['_shift']['cue']

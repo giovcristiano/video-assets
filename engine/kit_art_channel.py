@@ -1,7 +1,7 @@
 """Ten profile pictures (1600 x 1600 PNG) and ten banners (2560 x 1440 JPG) for NomicsTube, drawn in code.
 Banner text stays inside YouTube's safe area: the centre 1546 x 423 (x 507..2053, y 508..931)."""
 import sys, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from t3 import *
 from PIL import Image
 OUT = f'{ROOT}/kit/channel-art'

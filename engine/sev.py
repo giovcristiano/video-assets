@@ -1,10 +1,10 @@
 """The Economics of Owning a 7-Eleven (NomicsTube, film 3): scene list on the house library.
 usage: sev.py list | stills <t,t,...> <tag> [cols] | mid [a b] | render <a> <b> <out.mp4>"""
 import sys
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/sev/vo/marks.json', accent='#00875A', accent_text='#3ACB92', on_accent='#F4EFE6', photo_prefix='s_')
+Hs.setup('/tmp/nteco/sev/vo/marks.json', accent='#00875A', accent_text='#3ACB92', on_accent='#F4EFE6', photo_prefix='s_')
 from sev_draw import *
 
 DUR = Hs.DUR

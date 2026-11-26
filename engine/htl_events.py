@@ -2,7 +2,7 @@
 so every count, card row, marker and drawing step reports its time. Writes nothing to the picture.
 usage: import htl_events; htl_events.EV -> list of (kind, t, extra)"""
 import sys
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 import htl_draw as D
 

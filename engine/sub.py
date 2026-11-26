@@ -1,15 +1,15 @@
 """The Economics of Owning a Subway (NomicsTube, film 5): scene list on the house library.
 usage: sub.py list | stills <t,t,...> <tag> [cols] | mid [a b] | render <a> <b> <out.mp4> | photos"""
 import sys, json
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/sub/vo/marks.json', accent='#00A04B', accent_text='#5BD68F', on_accent='#F4EFE6', photo_prefix='w_')
+Hs.setup('/tmp/nteco/sub/vo/marks.json', accent='#00A04B', accent_text='#5BD68F', on_accent='#F4EFE6', photo_prefix='w_')
 from sub_draw import *
 
 DUR = Hs.DUR
 TITLE = 'The economics of owning a Subway'
-AL = json.load(open('/home/claude/eco/sub/vo/align.json'))
+AL = json.load(open('/tmp/nteco/sub/vo/align.json'))
 usd = lambda v: f'${int(round(v)):,}'
 fK = lambda v: f'${int(round(v)):,}K'
 fM0 = lambda v: f'${v:.0f}M'

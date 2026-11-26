@@ -6,9 +6,9 @@ stretch of the take between the last matched word of one sentence and the first 
 Writes gas/vo/align.json in the same shape as the other films, and prints any sentence whose words were poorly matched."""
 import sys, json, re, subprocess, difflib
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from gas_script import S, TAKES
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 SR = 48000
 
 

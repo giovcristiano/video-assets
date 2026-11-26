@@ -2,7 +2,7 @@
 (sub/vo/marks.json), each take levelled to -21 dBFS RMS. Music and effects are made by nt_remix via film_remix.py."""
 import sys, json
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import audio as A
 import audio_t2 as T2
 

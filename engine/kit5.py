@@ -3,7 +3,7 @@ usage: python3 engine/kit5.py  -> kit/upload-kit/ (index.html, captions/, text/,
 The McDonald's film is built by kit4's functions, unchanged; the Chick-fil-A, 7-Eleven, Hampton Inn and Subway films from their kit_*_content.py and <tag>/vo/marks.json.
 To add a film: write its content file, add a block like chickfila() below, and append it to FILMS."""
 import sys, os, re, json, math, shutil, subprocess
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import kit4 as K4
 import kit4_content as K
 import kit_cfa_content as C
@@ -16,7 +16,7 @@ from htl_script import S as HTL_S
 import kit_sub_content as SB
 from sub_script import S as SUB_S
 
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 OUT = f'{ROOT}/kit/upload-kit'
 
 

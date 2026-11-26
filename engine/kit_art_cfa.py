@@ -1,10 +1,10 @@
 """Thumbnails for the Chick-fil-A film, made in code (1920x1080 JPEG). Key words in the channel's marker yellow.
 usage: python3 engine/kit_art_cfa.py -> kit/thumbs/NomicsTube_ChickfilA_C01..C06.jpg"""
 import sys, os, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/cfa/vo/marks.json', accent='#E51636', accent_text='#FF5468', on_accent='#F4EFE6', photo_prefix='c_')
+Hs.setup('/tmp/nteco/cfa/vo/marks.json', accent='#E51636', accent_text='#FF5468', on_accent='#F4EFE6', photo_prefix='c_')
 OUT = f'{ROOT}/kit/thumbs'
 F8 = 'figtree-800'
 MARK = '#FFD23F'

@@ -246,7 +246,7 @@ TAKES = {1: 'a', 2: 'b', 3: 'c', 4: 'd', 5: 'e', 6: 'f', 7: 'g', 8: 'h', 9: 'i',
 
 if __name__ == '__main__':
     import os
-    out = '/home/claude/eco/cfa/vo'
+    out = '/tmp/nteco/cfa/vo'
     os.makedirs(out, exist_ok=True)
     tw = tc = 0
     for n, letters in TAKES.items():

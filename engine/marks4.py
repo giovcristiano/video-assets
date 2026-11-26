@@ -2,10 +2,10 @@
 the same spacing rule; the verdict (d01..d11) keeps its internal timing and moves to the end. Writes vo4/marks4.json."""
 import sys, json
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from script3 import S
 from script4 import S4
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 M3 = json.load(open(f'{ROOT}/vo3/marks3.json'))
 AL3 = json.load(open(f'{ROOT}/vo3/align3.json'))
 AL4 = json.load(open(f'{ROOT}/vo4/align4.json'))

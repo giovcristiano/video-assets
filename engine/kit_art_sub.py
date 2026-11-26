@@ -1,12 +1,12 @@
 """Thumbnails for the Subway film, made in code (1920x1080 JPEG). Key words in the channel's marker yellow.
 usage: python3 engine/kit_art_sub.py -> kit/thumbs/NomicsTube_Subway_S01..S03.jpg"""
 import sys, os, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
 import kit_art_htl as KA                      # its helpers; it sets up the Hampton Inn film on import, so set up Subway after it
 from kit_art_htl import save, shadow_text, words, photo_thumb, F8, MARK
-Hs.setup('/home/claude/eco/sub/vo/marks.json', accent='#00A04B', accent_text='#5BD68F', on_accent='#F4EFE6', photo_prefix='w_')
+Hs.setup('/tmp/nteco/sub/vo/marks.json', accent='#00A04B', accent_text='#5BD68F', on_accent='#F4EFE6', photo_prefix='w_')
 import sub_draw as D
 
 

@@ -3,10 +3,10 @@ approved mixes; only the music and the effects are new (nt_remix). The picture i
 usage: python3 film_remix.py <htl|cfa|sev|mcd|sub> [t1]   -> <tag>/out/<tag>_mix2.wav (or a test window 0..t1)"""
 import sys, json, importlib, math
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import nt_remix as R
 
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 
 # which bed plays under which chapter (each film has its own set; chapters that sit together share a bed and play on)
 TRACKS = dict(
@@ -19,6 +19,10 @@ TRACKS = dict(
              n='W4', o='W4', v='W7'),
     gas=dict(a='G1', b='G1', c='G2', d='G2', e='G3', f='G3', q='G3', g='G4', h='G4', i='G5', j='G5', k='G6', l='G6', m='G7', n='G7',
              o='G8', p='G8', v='G9'),
+    cin=dict(a='T1', b='T1', c='T2', d='T2', e='T3', f='T3', g='T4', h='T4', i='T1', j='T1', v='T5'),
+    cas=dict(a='V1', b='V1', c='V2', d='V2', e='V2', f='V3', g='V3', h='V3', i='V4', j='V4', k='V1', v='V5'),
+    air=dict(a='A1', b='A1', c='A1', d='A2', e='A2', f='A3', g='A3', h='A4', i='A4', j='A4', k='A1', v='A5'),
+    nfl=dict(a='F1', b='F1', c='F2', d='F2', e='F3', f='F3', g='F4', h='F4', i='F4', j='F1', v='F5'),
     mcd=dict(A='M1', T='M1', y='M2', z='M3', r='M5', w='M2', a='M4', b='M4', c='M6', e='M5', f='M5', g='M5', h='M2', i='M6',
              j='M3', k='M4', l='M4', m='M5', d='M7'),
 )
@@ -52,6 +56,11 @@ def house(tag):
         quiet = [(C('a13', -0.42), max(title, C('a13', 0.0))), (C('c18', -0.42), C('c18', 0.0)), (C('f11', -0.42), C('f11', 0.0)),
                  (C('n07', -0.45), E_('n07', 0.25)), (C('v11', -0.42), C('v11', 0.0))]
         t_up = E_('v11', 0.4)
+    elif tag in ('cin', 'cas', 'air', 'nfl'):     # films seven to ten: the music dips for "Let's open the books." and the last line
+        la = [k for k in HA.IDS if k[0] == 'a'][-1]
+        lv = [k for k in HA.IDS if k[0] == 'v'][-1]
+        quiet = [(C(la, -0.42), max(title, C(la, 0.0))), (C(lv, -0.42), C(lv, 0.0))]
+        t_up = E_(lv, 0.4)
     elif tag == 'cfa':
         quiet = [(C('a12', -0.42), C('a12', 0.0)), (C('d11', -0.45), E_('d11', 0.25)), (C('v02', -0.42), C('v02', 0.0))]
         t_up = E_('v09', 0.4)

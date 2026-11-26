@@ -1,10 +1,10 @@
 """The Economics of Owning a Chick-fil-A (NomicsTube): scene list on the house library.
 usage: cfa.py list | stills <t,t,...> <tag> [cols] | mid [a b] | render <a> <b> <out.mp4>"""
 import sys
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/cfa/vo/marks.json', accent='#E51636', accent_text='#FF5468', on_accent='#F4EFE6', photo_prefix='c_')
+Hs.setup('/tmp/nteco/cfa/vo/marks.json', accent='#E51636', accent_text='#FF5468', on_accent='#F4EFE6', photo_prefix='c_')
 from cfa_draw import *
 
 DUR = Hs.DUR

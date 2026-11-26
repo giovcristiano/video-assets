@@ -3,7 +3,7 @@ part three (Trevor takes 3-7, music, soft effects) is added after it."""
 import sys, json, math
 import numpy as np, soundfile as sf
 from scipy import signal
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import audio as A
 import audio_t2 as T2
 

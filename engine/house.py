@@ -3,7 +3,7 @@
 A film module does:
     import house as Hs
     from house import *
-    Hs.setup('/home/claude/eco/<film>/vo/marks.json', accent='#E51636', accent_text='#FF5A6B', on_accent='#F4EFE6', photo_prefix='c_')
+    Hs.setup('/tmp/nteco/<film>/vo/marks.json', accent='#E51636', accent_text='#FF5A6B', on_accent='#F4EFE6', photo_prefix='c_')
     add(C('a01', -0.2), PH('name', ...), 0.35) ...        # start time, scene function, crossfade-in seconds (0 = cut)
     if __name__ == '__main__': Hs.cli('<tag>')
 
@@ -11,7 +11,7 @@ Everything is drawn with skia at 1920x1080. Times are film seconds. Marks: {line
 """
 import sys, os, json, math
 import skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from core import *
 
 CREAM = '#F4EFE6'

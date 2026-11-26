@@ -1,7 +1,7 @@
 """First minute, Tycoon-style: one real thing per frame, real photos, real figures, one company-only drawing."""
 import sys, math, random
 import skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from core import *
 from s678 import photo, grade
 

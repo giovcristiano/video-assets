@@ -1,15 +1,15 @@
 """The Economics of Owning a Hampton Inn (NomicsTube, film 4): scene list on the house library.
 usage: htl.py list | stills <t,t,...> <tag> [cols] | mid [a b] | render <a> <b> <out.mp4> | photos"""
 import sys, json
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/htl/vo/marks.json', accent='#2E6FD8', accent_text='#7FB0FF', on_accent='#F4EFE6', photo_prefix='h_')
+Hs.setup('/tmp/nteco/htl/vo/marks.json', accent='#2E6FD8', accent_text='#7FB0FF', on_accent='#F4EFE6', photo_prefix='h_')
 from htl_draw import *
 
 DUR = Hs.DUR
 TITLE = 'The economics of owning a Hampton Inn'
-AL = json.load(open('/home/claude/eco/htl/vo/align.json'))
+AL = json.load(open('/tmp/nteco/htl/vo/align.json'))
 usd = lambda v: f'${int(round(v)):,}'
 usd1k = lambda v: f'${int(round(v / 1000) * 1000):,}'
 usd2 = lambda v: f'${v:.2f}'

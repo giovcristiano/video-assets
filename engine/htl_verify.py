@@ -5,7 +5,7 @@ and report the mean absolute difference to each. The film's frame should be clos
 difference (only x264's loss). Then: frame count, packet timestamps, and decode errors over the whole file."""
 import sys, subprocess, json
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import htl as sev
 from core import frame, W, H
 

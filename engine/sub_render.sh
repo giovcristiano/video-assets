@@ -1,8 +1,8 @@
 #!/bin/bash
 # Renders the Subway film in restart-safe pieces. usage: sub_render.sh <worker 0|1>   (run two, one per core)
 # A piece that already exists is skipped, so after an interruption just start both workers again.
-cd /home/claude/eco/engine
-SEG=/home/claude/eco/sub/seg
+cd /tmp/nteco/engine
+SEG=/tmp/nteco/sub/seg
 B=(0 120 240 360 480 600 720 840 960 1080 1095.53)
 for i in 0 1 2 3 4 5 6 7 8 9; do
   if [ $((i % 2)) -eq "$1" ] && [ ! -f $SEG/p$i.mp4 ]; then

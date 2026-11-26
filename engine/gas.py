@@ -3,16 +3,16 @@ Chapters a to d here; e to v in gas_b.py. Every figure sits on something from a 
 gas_draw3.py); no squares, no bare number cards, no source credits under figures.
 usage: gas.py list | stills <t,t,...> <tag> [cols] | mid [a b] | render <a> <b> <out.mp4> | photos"""
 import sys, json
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/gas/vo/marks.json', accent='#F2711C', accent_text='#FF9A4D', on_accent='#1B1713', photo_prefix='g_')
+Hs.setup('/tmp/nteco/gas/vo/marks.json', accent='#F2711C', accent_text='#FF9A4D', on_accent='#1B1713', photo_prefix='g_')
 from gas_draw2 import *
 from sub_draw import headline_scene
 
 DUR = Hs.DUR
 TITLE = 'The economics of owning a gas station'
-AL = json.load(open('/home/claude/eco/gas/vo/align.json'))
+AL = json.load(open('/tmp/nteco/gas/vo/align.json'))
 usd = lambda v: f'${int(round(v)):,}'
 fB1 = lambda v: f'${v:.1f}B'
 pct0 = lambda v: f'{v:.0f}%'

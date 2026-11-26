@@ -46,6 +46,6 @@ for name, f, W, H, vb, mode in P:
         hp = min(100.0, (9 / 16) * W / H * 100)
         y = (100 - hp) * vb
         out[name] = [f"{b}?crop=0,{y:.1f},100,{hp:.1f}&w=1464"]
-json.dump(out, open('/home/claude/eco/photos3/urls.json', 'w'), indent=1)
+json.dump(out, open('/tmp/nteco/photos3/urls.json', 'w'), indent=1)
 for k, v in out.items():
     for u in v: print(k, u)

@@ -1,10 +1,10 @@
 """Thumbnails for the 7-Eleven film, made in code (1920x1080 JPEG). Key words in the channel's marker yellow.
 usage: python3 engine/kit_art_sev.py -> kit/thumbs/NomicsTube_SevenEleven_S01..S03.jpg"""
 import sys, os, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/sev/vo/marks.json', accent='#00875A', accent_text='#3ACB92', on_accent='#F4EFE6', photo_prefix='s_')
+Hs.setup('/tmp/nteco/sev/vo/marks.json', accent='#00875A', accent_text='#3ACB92', on_accent='#F4EFE6', photo_prefix='s_')
 OUT = f'{ROOT}/kit/thumbs'
 F8 = 'figtree-800'
 MARK = '#FFD23F'

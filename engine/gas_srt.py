@@ -1,8 +1,8 @@
 """Captions for the gas station film from the script and the timeline: one cue per sentence, split into pieces of at
 most two lines of 42 characters, time shared by length. Writes gas/out/NomicsTube_GasStation_EN.srt."""
 import sys, json, re, textwrap
-sys.path.insert(0, '/home/claude/eco/engine')
-ROOT = '/home/claude/eco'
+sys.path.insert(0, '/tmp/nteco/engine')
+ROOT = '/tmp/nteco'
 M = json.load(open(f'{ROOT}/gas/vo/marks.json'))
 AL = json.load(open(f'{ROOT}/gas/vo/align.json'))
 

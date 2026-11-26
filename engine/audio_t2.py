@@ -3,7 +3,7 @@ usage: audio_t2.py trevor_part1.mp3 trevor_part2.mp3"""
 import sys, json, math
 import numpy as np, soundfile as sf
 from scipy import signal
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import audio as A
 
 ROOT, SR = A.ROOT, A.SR

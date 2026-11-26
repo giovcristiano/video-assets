@@ -3,7 +3,7 @@ Cut the finished pieces around the keyframe-aligned patches, check every cut, wr
 Each cut: (out, source, first frame in source, frame count). Pieces are 120 s; frame n of the film = 3600*piece + local frame."""
 import subprocess, hashlib, sys, os, math
 import cfa_fullcheck as FC
-SEG = '/home/claude/eco/cfa/seg'
+SEG = '/tmp/nteco/cfa/seg'
 FPS = 30
 
 def run(a):

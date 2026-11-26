@@ -2,10 +2,10 @@
 Writes cfa/vo/align.json (per line: take, src0, src1, and the same for each sentence)."""
 import sys, json, os
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import align3 as A
 from sub_script import S, TAKES
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 if __name__ == '__main__':
     cache_p = f'{ROOT}/sub/vo/pred.json'
     cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}

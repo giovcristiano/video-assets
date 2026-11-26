@@ -4,7 +4,7 @@ It writes numbers its own way and can drop a whole sentence (it did once, in tak
 sentence it cannot match; re-run that stretch on its own and add the words by hand."""
 import sys, json
 from faster_whisper import WhisperModel
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 m = WhisperModel('small.en', device='cpu', compute_type='int8')
 for n in sys.argv[1:]:
     segs, info = m.transcribe(f'{ROOT}/gas/trevor/gas_trevor_part{n}.mp3', word_timestamps=True, beam_size=5, vad_filter=False, condition_on_previous_text=True)

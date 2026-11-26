@@ -255,7 +255,7 @@ TAKES = {1: 'abc', 2: 'd', 3: 'e', 4: 'fq', 5: 'gh', 6: 'ij', 7: 'kl', 8: 'mn', 
 
 if __name__ == '__main__':
     import os
-    out = '/home/claude/eco/gas/vo'
+    out = '/tmp/nteco/gas/vo'
     os.makedirs(out, exist_ok=True)
     ids = [i for i, _ in S]
     assert len(ids) == len(set(ids)), 'duplicate ids'

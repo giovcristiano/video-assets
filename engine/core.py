@@ -2,7 +2,7 @@
 import skia, math, json, os, subprocess, sys, random
 import numpy as np
 
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 W, H = 1920, 1080
 FPS = 30
 MARKS = json.load(open(f'{ROOT}/vo/marks.json'))

@@ -2,9 +2,9 @@
 never under 0.55 s or over 1.5 s), a breath before each chapter, a pause for the title after the cold open.
 Writes cfa/vo/marks.json: {id: cue, len, take, src0, src1, sent[], send[]} and END."""
 import sys, json
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from sub_script import S
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 AL = json.load(open(f'{ROOT}/sub/vo/align.json'))
 SCALE = 1.679                  # the gap scale of the approved McDonald's film
 T_START = 1.0                  # first word

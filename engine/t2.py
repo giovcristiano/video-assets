@@ -1,7 +1,7 @@
 """Full film (3 min), Tycoon-style. Minute one comes from t1; this adds 'follow one dollar' to the end."""
 import sys, math
 import skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from t1 import *
 import t1 as T1
 

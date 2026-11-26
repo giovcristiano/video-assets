@@ -6,7 +6,7 @@ NAME = 'The Economics of Owning a Subway'
 TAB = 'Subway film'
 MASTER_NAME = 'The-Economics-of-Owning-a-Subway_1080p.mp4'
 SRT_NAME = 'NomicsTube_Subway_EN.srt'
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 
 TITLES = [
     ('A', "Subway Closed 729 Stores Last Year. Its Profit Went Up. Here's How.",

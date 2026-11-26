@@ -2,7 +2,7 @@
 import numpy as np, soundfile as sf, json, sys, math
 from scipy import signal
 
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 SR = 48000
 MARKS = json.load(open(f'{ROOT}/vo/marks.json'))
 DUR = MARKS['END'][0]

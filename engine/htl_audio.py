@@ -3,7 +3,7 @@ soft sounds on screen events (taken from the scene list by htl_events.py). Built
 Writes htl/out/htl_mix.wav (48 kHz stereo, exactly the film's length)."""
 import sys, json, math, os
 import numpy as np, soundfile as sf
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import audio as A
 import audio_t2 as T2
 from htl_script import S

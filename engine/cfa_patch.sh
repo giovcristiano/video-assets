@@ -1,8 +1,8 @@
 #!/bin/bash
 # keyframe-aligned patches for the on-screen corrections (film seconds; each start/end is a keyframe of the original piece)
-cd /home/claude/eco/engine
-OUT=/home/claude/eco/cfa/seg/patch
-LOG=/home/claude/eco/cfa/seg/render.log
+cd /tmp/nteco/engine
+OUT=/tmp/nteco/cfa/seg/patch
+LOG=/tmp/nteco/cfa/seg/render.log
 while pgrep -f "cfa.py render 9[0-9]0 \|cfa.py render 1080 " >/dev/null; do sleep 15; done
 NAMES=(c06 e07b f05 g08 j12)
 A=(147.1 397.5 503.0333333333 586.3333333333 889.0)

@@ -4,7 +4,7 @@ untouched, to the new end. Only the nine new chapters are built here (Trevor tak
 window that starts at OFF seconds, then joined to the approved audio with two short crossfades inside ringing chords."""
 import sys, json, math
 import numpy as np, soundfile as sf
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import audio as A
 import audio_t2 as T2
 from script4 import S4

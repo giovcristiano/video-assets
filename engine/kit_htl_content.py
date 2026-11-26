@@ -6,7 +6,7 @@ NAME = 'The Economics of Owning a Hampton Inn'
 TAB = 'Hampton Inn film'
 MASTER_NAME = 'The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4'
 SRT_NAME = 'NomicsTube_HamptonInn_EN.srt'
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 
 TITLES = [
     ('A', "Hilton Owns or Leases Just 46 of Its 9,158 Hotels. Who Owns the Rest?",

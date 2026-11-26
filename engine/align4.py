@@ -1,10 +1,10 @@
 """Alignment of the new chapters (takes 8 onward): same method as align3.py, script4 lines, files in vo4/."""
 import sys, json, os
 import numpy as np
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import align3 as A
 from script4 import S4, TAKES4
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 if __name__ == '__main__':
     cache_p = f'{ROOT}/vo4/pred4.json'
     cache = json.load(open(cache_p)) if os.path.exists(cache_p) else {}

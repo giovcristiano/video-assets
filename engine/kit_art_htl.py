@@ -1,10 +1,10 @@
 """Thumbnails for the Hampton Inn film, made in code (1920x1080 JPEG). Key words in the channel's marker yellow.
 usage: python3 engine/kit_art_htl.py -> kit/thumbs/NomicsTube_HamptonInn_H01..H03.jpg"""
 import sys, os, skia
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 import house as Hs
 from house import *
-Hs.setup('/home/claude/eco/htl/vo/marks.json', accent='#2E6FD8', accent_text='#7FB0FF', on_accent='#F4EFE6', photo_prefix='h_')
+Hs.setup('/tmp/nteco/htl/vo/marks.json', accent='#2E6FD8', accent_text='#7FB0FF', on_accent='#F4EFE6', photo_prefix='h_')
 OUT = f'{ROOT}/kit/thumbs'
 F8 = 'figtree-800'
 MARK = '#FFD23F'

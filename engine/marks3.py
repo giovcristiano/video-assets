@@ -1,8 +1,8 @@
 """Timeline for part three: every line placed after 174.93 s, with air between lines and a longer breath at chapter turns."""
 import sys, json
-sys.path.insert(0, '/home/claude/eco/engine')
+sys.path.insert(0, '/tmp/nteco/engine')
 from script3 import S
-ROOT = '/home/claude/eco'
+ROOT = '/tmp/nteco'
 AL = json.load(open(f'{ROOT}/vo3/align3.json'))
 CH = {'y01': 3.4, 'z01': 3.2, 'r01': 2.6, 'w01': 3.2, 'a01': 3.0, 'b01': 3.2, 'c01': 3.2, 'd01': 3.4}   # silence before a chapter's first line
 T0 = 174.93       # end of the last word of part two

@@ -2,8 +2,8 @@
 Everything up to 587.93 s is the approved picture; the verdict scenes (t3.py) follow the new chapters because their
 times come from the marks file. Timeline: vo4/marks4.json (engine/marks4.py)."""
 import os, sys
-os.environ['ECO_MARKS'] = '/home/claude/eco/vo4/marks4.json'
-sys.path.insert(0, '/home/claude/eco/engine')
+os.environ['ECO_MARKS'] = '/tmp/nteco/vo4/marks4.json'
+sys.path.insert(0, '/tmp/nteco/engine')
 import t3
 from t3 import *
 
