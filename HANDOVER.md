@@ -53,6 +53,7 @@ Gio found the old soundtrack (synth piano bed and piano-note effects) "SHOCKING"
 Ideas already given to him are at the bottom of this page.
 
 ## Gio's standing rules (his words where quoted)
+- A new animation specific to the business every 20 seconds: "every 20 seconds, a new one" (26 Nov 2026; skill section 22).
 - Visuals are made by hand in code. No AI image or video generation unless he asks. ElevenLabs voices are fine.
 - Narration: "generate the full narration in one go instead of many separate clips".
 - Once a film is approved: "CHANGE NOTHING". Extend only.
