@@ -1,0 +1,701 @@
+{
+ "total": 84.634,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rw_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Listing",
+    "q": "What is a world of bricks worth?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "nyse",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nyse",
+      "at": 0,
+      "credit": "Arild V\u00e5gen \u00b7 CC BY-SA 4.0",
+      "label": "New York Stock Exchange",
+      "sub": "10 March 2021",
+      "labAt": [
+       "ny",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 5.161,
+   "cues": {
+    "ny": 3.02,
+    "L_p6_01": 0.4,
+    "E_p6_01": 4.661
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "direct",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": "nyse3",
+      "b": 0.5,
+      "credit": "Jakub Ha\u0142un \u00b7 CC BY 4.0",
+      "board": {
+       "title": "RBLX",
+       "col": "Direct listing",
+       "w": 1100,
+       "s": 48,
+       "vs": 44,
+       "pad": 26,
+       "rows": [
+        {
+         "name": "New shares sold",
+         "v": "None",
+         "at": [
+          "new",
+          -0.3
+         ]
+        },
+        {
+         "name": "Sellers",
+         "v": "Existing shareholders",
+         "at": [
+          "ex",
+          -0.3
+         ],
+         "hot": true
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 89,
+    "flat": true
+   },
+   "start": 12.561,
+   "dur": 6.99,
+   "cues": {
+    "new": 1.4,
+    "ex": 2.96,
+    "dl": 5.38,
+    "L_p6_02": 0.0,
+    "E_p6_02": 6.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     13.661
+    ],
+    [
+     "tick",
+     15.221
+    ]
+   ]
+  },
+  {
+   "name": "lockup",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rb_prompt",
+      "at": 0.1,
+      "title": "Sell shares",
+      "q1": "Sell",
+      "item": "RBLX",
+      "q2": "on the first day?",
+      "pre": "",
+      "price": "No lockup",
+      "s": 150,
+      "pressAt": [
+       "s",
+       -0.2
+      ],
+      "done": "Sold",
+      "doneTitle": "Order filled"
+     }
+    ],
+    "seed": 90,
+    "flat": true,
+    "bg": {
+     "src": "nyse_sign",
+     "cap": "Billie Grace Ward \u00b7 CC0",
+     "b": 0.25
+    }
+   },
+   "start": 19.551,
+   "dur": 3.86,
+   "cues": {
+    "l": 0.29,
+    "s": 2.33,
+    "L_p6_02b": -0.0,
+    "E_p6_02b": 3.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_02b"
+   ],
+   "snd": [
+    [
+     "pop",
+     19.651
+    ],
+    [
+     "ui",
+     21.681
+    ],
+    [
+     "coin",
+     21.931
+    ]
+   ]
+  },
+  {
+   "name": "prices",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_obby",
+      "at": 0,
+      "items": [
+       {
+        "label": "$45",
+        "sub": "Reference price",
+        "c": "#f2c230"
+       },
+       {
+        "label": "$64.50",
+        "sub": "First trade",
+        "c": "#2f6fd6"
+       },
+       {
+        "label": "$69.50",
+        "sub": "Close",
+        "c": "#3fa34d"
+       }
+      ],
+      "cur": 1,
+      "goAt": [
+       "first",
+       -1.0
+      ],
+      "travel": 1.0,
+      "out": [
+       "close",
+       -1.2
+      ]
+     },
+     {
+      "k": "rw_obby",
+      "at": [
+       "close",
+       -1.15
+      ],
+      "items": [
+       {
+        "label": "$45",
+        "sub": "Reference price",
+        "c": "#f2c230"
+       },
+       {
+        "label": "$64.50",
+        "sub": "First trade",
+        "c": "#2f6fd6"
+       },
+       {
+        "label": "$69.50",
+        "sub": "Close",
+        "c": "#3fa34d"
+       }
+      ],
+      "cur": 2,
+      "goAt": [
+       "close",
+       -1.0
+      ],
+      "travel": 1.0
+     },
+     {
+      "k": "rw_hud",
+      "at": [
+       "val",
+       -0.8
+      ],
+      "bg": null,
+      "bar": false,
+      "big": {
+       "at": [
+        "val",
+        -0.8
+       ],
+       "runAt": [
+        "val",
+        -0.5
+       ],
+       "to": 38.26,
+       "dec": 2,
+       "pre": "$",
+       "unit": "B",
+       "dur": 1.1,
+       "top": "Value at the close",
+       "y": 700,
+       "s": 190,
+       "c": "#fff"
+      }
+     }
+    ],
+    "seed": 91,
+    "flat": true
+   },
+   "start": 23.411,
+   "dur": 14.025,
+   "cues": {
+    "ref": 1.1,
+    "first": 4.04,
+    "close": 7.3,
+    "val": 10.31,
+    "L_p6_03": 0.0,
+    "E_p6_03": 2.46,
+    "L_p6_04": 2.96,
+    "E_p6_04": 5.72,
+    "L_p6_05": 6.22,
+    "E_p6_05": 13.225
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03",
+    "p6_04",
+    "p6_05"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     26.451
+    ],
+    [
+     "land",
+     27.451
+    ],
+    [
+     "whoosh1",
+     29.711
+    ],
+    [
+     "land",
+     30.711
+    ],
+    [
+     "roll",
+     33.221,
+     34.321
+    ],
+    [
+     "land",
+     34.321
+    ]
+   ]
+  },
+  {
+   "name": "cnbc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "cnbc",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "CNBC, 10 March 2021",
+      "crop": 478
+     }
+    ],
+    "seed": 92,
+    "flat": true,
+    "bg": {
+     "src": "nyse_sign",
+     "cap": "Billie Grace Ward \u00b7 CC0",
+     "b": 0.3
+    }
+   },
+   "start": 37.436,
+   "dur": 6.12,
+   "cues": {
+    "n": 3.48,
+    "L_p6_05b": 0.0,
+    "E_p6_05b": 5.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05b"
+   ],
+   "snd": [
+    [
+     "paper",
+     37.436
+    ]
+   ]
+  },
+  {
+   "name": "dark",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_outage",
+      "at": 0,
+      "top": "28 October 2021",
+      "downAt": [
+       "down",
+       -0.3
+      ],
+      "hoursAt": [
+       "h",
+       -1.0
+      ],
+      "hoursDur": 1.6,
+      "hours": 73,
+      "sub": "50 million daily players \u00b7 more than 18,000 servers",
+      "subAt": [
+       "fifty",
+       0
+      ],
+      "note": "One brick, 500 servers"
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 43.556,
+   "dur": 21.03,
+   "cues": {
+    "dark": 1.8,
+    "down": 6.62,
+    "fifty": 8.05,
+    "srv": 11.9,
+    "h": 18.055,
+    "L_p6_06": -0.0,
+    "E_p6_06": 2.63,
+    "L_p6_07": 3.23,
+    "E_p6_07": 7.52,
+    "L_p6_08": 8.02,
+    "E_p6_08": 16.465,
+    "L_p6_09": 16.965,
+    "E_p6_09": 19.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06",
+    "p6_07",
+    "p6_08",
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "sub",
+     49.876
+    ],
+    [
+     "roll",
+     60.611,
+     62.211
+    ],
+    [
+     "land",
+     62.211
+    ]
+   ]
+  },
+  {
+   "name": "cause",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "outage_cause",
+      "at": 0.05,
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         72,
+         72,
+         807,
+         60
+        ],
+        "at": [
+         "two",
+         -0.5
+        ]
+       }
+      ],
+      "cap": "Roblox, \u201cRoblox Return to Service\u201d, 20 January 2022"
+     }
+    ],
+    "seed": 94,
+    "flat": true,
+    "bg": {
+     "src": "racks",
+     "cap": "PiDatacenters \u00b7 CC BY-SA 4.0",
+     "b": 0.2
+    }
+   },
+   "start": 64.586,
+   "dur": 7.145,
+   "cues": {
+    "two": 2.21,
+    "find": 5.29,
+    "L_p6_10": 0.0,
+    "E_p6_10": 6.445
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.586
+    ],
+    [
+     "mark",
+     66.296
+    ]
+   ]
+  },
+  {
+   "name": "back",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_outage",
+      "at": 0,
+      "top": "28 October 2021",
+      "topUp": "31 October 2021 \u00b7 Halloween",
+      "downAt": -5,
+      "hoursAt": -5,
+      "hours": 73,
+      "upAt": [
+       "b",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 95,
+    "flat": true
+   },
+   "start": 71.731,
+   "dur": 4.6,
+   "cues": {
+    "b": 0.33,
+    "h": 3.03,
+    "L_p6_11": -0.0,
+    "E_p6_11": 3.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "sub",
+     71.731
+    ],
+    [
+     "roll",
+     71.731,
+     68.931
+    ],
+    [
+     "land",
+     71.731
+    ],
+    [
+     "shimmer",
+     71.761
+    ]
+   ]
+  },
+  {
+   "name": "account",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "servers",
+      "at": 0,
+      "credit": "Victorgrigas \u00b7 CC BY-SA 3.0",
+      "label": "The full account",
+      "sub": "Published 20 January 2022, written with HashiCorp",
+      "labAt": [
+       "acc",
+       -0.5
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 96,
+    "flat": true
+   },
+   "start": 76.331,
+   "dur": 8.003,
+   "cues": {
+    "acc": 2.05,
+    "L_p6_12": -0.0,
+    "E_p6_12": 6.503
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     76.331
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 7.8,
+   "dur": 4.261,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_01.wav",
+   "text": "The 10th of March, 2021. The New York Stock Exchange."
+  },
+  {
+   "id": "p6_02",
+   "start": 12.561,
+   "dur": 6.39,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_02.wav",
+   "text": "Roblox did not sell new shares. It let its existing shareholders sell theirs, in a direct listing."
+  },
+  {
+   "id": "p6_02b",
+   "start": 19.551,
+   "dur": 3.26,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_02b.wav",
+   "text": "There was no lockup. Shareholders could sell straight away."
+  },
+  {
+   "id": "p6_03",
+   "start": 23.411,
+   "dur": 2.46,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_03.wav",
+   "text": "The reference price was 45 dollars."
+  },
+  {
+   "id": "p6_04",
+   "start": 26.371,
+   "dur": 2.76,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_04.wav",
+   "text": "The first trade was at 64 dollars 50."
+  },
+  {
+   "id": "p6_05",
+   "start": 29.631,
+   "dur": 7.005,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_05.wav",
+   "text": "It closed the day at 69 dollars 50, which valued the company at 38.26 billion dollars."
+  },
+  {
+   "id": "p6_05b",
+   "start": 37.436,
+   "dur": 5.42,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_05b.wav",
+   "text": "Counting shares still to be issued, CNBC put the figure at 45.3 billion."
+  },
+  {
+   "id": "p6_06",
+   "start": 43.556,
+   "dur": 2.63,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_06.wav",
+   "text": "Seven months later, it all went dark."
+  },
+  {
+   "id": "p6_07",
+   "start": 46.786,
+   "dur": 4.29,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_07.wav",
+   "text": "On the 28th of October 2021, Roblox went down."
+  },
+  {
+   "id": "p6_08",
+   "start": 51.576,
+   "dur": 8.445,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_08.wav",
+   "text": "Fifty million people used it every day. It ran on more than 18,000 servers and 170,000 containers."
+  },
+  {
+   "id": "p6_09",
+   "start": 60.521,
+   "dur": 2.865,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_09.wav",
+   "text": "It stayed down for 73 hours."
+  },
+  {
+   "id": "p6_10",
+   "start": 64.586,
+   "dur": 6.445,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_10.wav",
+   "text": "The cause, Roblox said later, was two problems at once, in the system its services use to find one another."
+  },
+  {
+   "id": "p6_11",
+   "start": 71.731,
+   "dur": 3.7,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_11.wav",
+   "text": "It was fully back on the 31st of October. Halloween."
+  },
+  {
+   "id": "p6_12",
+   "start": 76.331,
+   "dur": 6.503,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p6_12.wav",
+   "text": "Three months later, Roblox published a full account of what went wrong, written with the company whose software was involved."
+  }
+ ],
+ "t0": 700.072
+}

@@ -18,15 +18,16 @@ COLD = [
    els=[Z('rw_hud', at=0, bg='k_gameplay_on_roblox', b=.6, credit='Roblox · Roblox press kit', board={'title': 'Roblox', 'col': '2025', 'w': 880, 's': 44, 'vs': 64, 'pad': 22,
           'rows': [{'name': 'People a day, on average', 'to': 127, 'unit': 'M', 'at': .5, 'dur': 1.0}, {'name': 'Hours spent', 'to': 123.9, 'dec': 1, 'unit': 'B', 'at': ['h', -.2], 'dur': 1.4, 'hot': True, 's': 84},
                    {'name': 'Hours a day, each', 'to': 2.7, 'dec': 1, 'at': ['h', 2.2], 'dur': .8}]},
-          big={'at': ['L_co04', 0], 'runAt': ['earn', -.3], 'to': 1503.1, 'dec': 1, 'pre': '+$', 'unit': 'M', 'dur': 1.6, 'top': 'Earned by the people who make the games', 'sub': 'in 2025', 'y': 470})]),
+          big={'at': ['L_co04', 0], 'runAt': ['earn', -.3], 'to': 1.5, 'dec': 1, 'pre': '+$', 'unit': 'B', 'dur': 1.6, 'top': 'Earned by the people who make the games', 'sub': '$1,503.1 million in 2025', 'y': 470})]),
  B('users', ['co05'], post=.6, flat=True, cues={'its': 'Its users'},
    els=[ph('k_millions_of_roblox_experienc', 0, label='Roblox did not make these games', labAt=.25, zoom=[1.3, 1.42], b=1.0, sat=1.0, vig=.35, out=['its', -.1]),
         ph('k_environment_creation_in_robl', ['its', -.15], label='Its users did', sub='Roblox Studio, the tool they build with', labAt=['its', 0], zoom=[1.3, 1.42], b=1.0, sat=1.0, vig=.35)]),
  B('duty', ['co06'], post=.5, flat=True, cues={'aug': 'in August', 'duty': 'server duty'},
-   els=[ph('crossroads', 0, label='August 2006', over='Nineteen years earlier', sub='Roblox, as it looked that month', labAt=['aug', -.3], zoom=[1.02, 1.1], b=1.0, sat=1.0, vig=.35, what='Roblox blog, 20 August 2007')]),
- B('mail', ['co07'], pre=.3, post=1.3, flat=True, cues={'new': 'A new record'}, bg=BG('crossroads', b=.3, what=''),
-   els=[Z('rb_mail6', at=0, left=True, w=1060, dy=60, win='New record', head=[['From:', 'David'], ['To:', 'The team'], ['Sent:', '11 August 2006']], text='5 people in-game,\na new record!', s=84, typeAt=.3, type=2.3),
-        Z('rw_hud', at=.1, bg=None, bar=False, board={'title': 'In game', 'col': '5', 'w': 520, 's': 38, 'pad': 16, 'rows': [{'name': f'Player {i + 1}', 'at': ['new', .9 + i * .16]} for i in range(5)]})]),
+   els=[Z('rw_hud', at=0, bg='world', dim=.22, board={'title': 'Roblox', 'col': 'August 2006', 'w': 900, 's': 46, 'vs': 62, 'pad': 22, 'rows': [{'name': 'Accounts, about', 'to': 1850, 'at': ['aug', .2], 'dur': 1.0}, {'name': 'Multiplayer maps', 'v': '1', 'at': ['aug', 1.6]}]},
+          big={'at': .2, 'text': '2006', 'top': 'Nineteen years earlier', 'y': 430, 'c': '#fff', 's': 260})]),
+ B('mail', ['co07'], pre=.3, post=1.3, flat=True, cues={'new': 'A new record'},
+   els=[Z('rw_hud', at=0, bg='world', dim=.34, bar=False, board={'title': 'In game', 'col': '5', 'w': 520, 's': 38, 'pad': 16, 'rows': [{'name': f'Player {i + 1}', 'at': ['new', .9 + i * .16]} for i in range(5)]}),
+        Z('rb_mail6', at=0, left=True, w=1060, dy=60, win='New record', head=[['From:', 'David'], ['To:', 'The team'], ['Sent:', '11 August 2006']], text='5 people in-game,\na new record!', s=84, typeAt=.3, type=2.3)]),
  B('title', ['co08'], pre=.5, post=1.0, flat=True, enter='fade', cues={'story': 'entire story'},
    els=[ph('k_roblox_brand_horizontal_expe', 0, label='The entire story', labAt=['story', -.1], zoom=[1.02, 1.1], b=1.0, sat=1.0, vig=.4)]),
  B('tease', ['co09'], post=.9, flat=True, els=[Z('rb_lab', at=.05, mode='tease', title='Physics lab - [cars]')]),
@@ -34,9 +35,10 @@ COLD = [
 P1 = [
  CH(1, 'The Physics Lab', 'Why were the students crashing the cars?'),
  B('stan', ['p1_01'], pre=.4, post=.6, flat=True, enter='fade', cues={'david': 'David', 'grad': 'graduates'},
-   els=[ph('stanford', 0, label='Stanford University', sub='1985', zoom=[1.03, 1.1], out=['david', .7]),
-        ph('stanford2', ['david', .6], zoom=[1.08, 1.02], b=.5),
-        zc('kr_david', ['david', .9], marks=[('name', ['david', 1.2]), ('grad', ['grad', .1]), ('grad2', ['grad', .7])], w=1500, crop=DCROP, cap=KR99)]),
+   els=[ph('stanford', 0, label='Stanford University', sub='1985', zoom=[1.03, 1.1], out=['david', -.2]),
+        ph('p_baszucki18', ['david', -.3], label='David Baszucki', sub='Photo: TechCrunch, 2018', labAt=['david', -.1], zoom=[1.02, 1.08], pos='50% 30%', out=['grad', .5]),
+        ph('stanford2', ['grad', .4], zoom=[1.08, 1.02], b=.5),
+        zc('kr_david', ['grad', .6], marks=[('name', ['grad', .8]), ('grad', ['grad', 1.1]), ('grad2', ['grad', 1.6])], w=1500, crop=DCROP, cap=KR99)]),
  B('apple', ['p1_02'], post=.5, flat=True, cues={'ap': 'Apple'}, els=[ph('apple2', 0, label='An Apple II', sub='Minnesota, as a teenager', labAt=['ap', -.5], zoom=[1.03, 1.12])]),
  B('kr', ['p1_03'], post=.6, flat=True, cues={'f': 'founded', 'kr': 'Knowledge'},
    els=[Z('rw_obby', at=0, items=YEARS, cur=1, goAt=.25, travel=1.1, out=['kr', -.35]), zc('kr_home', ['kr', -.3], w=960, cap='krev.com, archived November 1996', veil=.6)]),
@@ -49,8 +51,8 @@ P1 = [
  B('millions', ['p1_08'], post=.5, flat=True, cues={'m': 'millions'}, els=[Z('rb_tiles', at=.05, growAt=['m', -.4], label='[[Millions]] of students', sub='David Baszucki, writing in 2013', labAt=['m', .4])]),
  B('chaos', ['p1_09', 'p1_10'], gaps=[.4], post=1.0, flat=True, cues={'not': 'were not', 'car': 'car crashes', 'fall': 'buildings'},
    els=[Z('rb_lab', at=.05, mode='chaos', lesson='The lesson', crash=['car', -.75], run=.75, fall=['fall', -.25], title='Physics lab - [lesson 4]')]),
- B('fun', ['p1_11'], post=.9, flat=True, cues={'seemed': 'seemed'}, bg=BG('k_players_on_roblox', b=.22, what='Roblox'),
-   els=[Z('zwords', text='“The fun seemed to be in [[building your own experiment]].”', at=.15, s=76, w=1300, by='David Baszucki to TechCrunch, 2019', byAt=['seemed', 1.4])]),
+ B('fun', ['p1_11'], post=.9, flat=True, cues={'seemed': 'seemed'}, bg=BG('k_players_on_roblox', b=.2, what='Roblox'),
+   els=[Z('zwho', name='David Baszucki', role='To TechCrunch, 2019 · photo: Village Global, 2021', at=.1, photo='p_baszucki21', pos='50% 25%', pw=440, ph=460, tw=900, quote='“The fun seemed to be in [[building your own experiment]].”', quoteAt=.3, qs=56)]),
  B('sale', ['p1_12'], post=.9, flat=True, cues={'dec': 'December', 'mac': 'MacNeal', 'about': 'about 19.2'},
    els=[Z('rw_obby', at=0, items=YEARS, cur=2, goAt=.1, travel=1.0, out=['mac', -.5]),
         zc('msc_news', ['mac', -.45], marks=[('date', ['mac', -.2]), ('h1', ['mac', .1]), ('h2', ['mac', .7])], w=880, cap='interactivephysics.com, archived January 1999', veil=.6, out=['about', -.4]),
@@ -68,9 +70,11 @@ P1 = [
           sub='As archived in July and August 2004', subAt=['three', 0])]),
  B('two', ['p1_20'], pre=.2, post=1.2, flat=True, cues={'two': 'two years', 'des': 'Designing', 'talk': 'talking', 'code': 'coding'},
    els=[Z('rw_wall', at=0, title='Two years. Two people.', fillAt=['two', -.3], per=.085, words=[{'s': 'Designing', 'at': ['des', -.1]}, {'s': 'Talking', 'at': ['talk', -.1]}, {'s': 'Coding', 'at': ['code', -.1]}])]),
- B('site', [], hold=4.6, post=.4, flat=True, bg=BG('crossroads', b=.25, what=''), els=[zc('rbx2005', .1, marks=[('toy', 1.0)], w=1120, push=1.02, cap='roblox.com, archived 24 June 2005')]),
+ B('site', [], hold=4.6, post=.4, flat=True, els=[zc('rbx2005', .1, marks=[('toy', 1.0)], w=1120, push=1.02, cap='roblox.com, archived 24 June 2005')]),
 ]
 PARTS = {1: COLD + P1}
+from build_rest import PARTS_REST
+PARTS.update(PARTS_REST)
 def parts_js():
     have_ = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('rs_p') and f.endswith('.json')), key=lambda s: (len(s), s)); t0 = 0.
     for n in have_:

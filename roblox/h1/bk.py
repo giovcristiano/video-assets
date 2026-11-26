@@ -83,6 +83,15 @@ def auto_snd(els, mp=None):
         elif k == 'rb_prompt': ra = e.get('runAt', _shift(at, .3)); o += [('pop', _ref(at))] + ([('roll', _ref(ra), _end(ra, e.get('dur', 1.1))), ('land', _shift(ra, e.get('dur', 1.1)))] if e.get('to') is not None else []) + [('ui', _ref(e.get('pressAt', _shift(at, 2.4)))), ('coin', _shift(e.get('pressAt', _shift(at, 2.4)), .25))]
         elif k == 'rb_ie': o += [('ui', _ref(at))] + [x for it in e.get('items', []) for x in (('type', _ref(it['at']), it.get('type', .7), 12), ('pop', _shift(it['at'], it.get('type', .7) + .3)))]
         elif k == 'rb_mail6': o += [('paper', _shift(at, -.2)), ('type', _ref(e.get('typeAt', _shift(at, .5))), e.get('type', 1.6), 14)]
+        elif k == 'rw_bars': o += [x for it in e.get('items', []) if it.get('at') is not None for x in (('ticks', _ref(it['at']), 5, .09), ('land', _shift(it['at'], .6)))]
+        elif k == 'rw_labels': o += [('pop', _shift(it['at'], .34)) for it in e.get('items', []) if it.get('at') is not None]
+        elif k == 'rw_outage': da = e.get('downAt', _shift(at, 1)); ha = e.get('hoursAt', _shift(da, 1.4)); o += [('sub', _ref(da)), ('roll', _ref(ha), _end(ha, e.get('hoursDur', 2.2))), ('land', _shift(ha, e.get('hoursDur', 2.2)))] + ([('shimmer', _ref(e['upAt']))] if e.get('upAt') is not None else [])
+        elif k == 'rb_disc': o += [('sub', _ref(s_.get('at', at))) for s_ in (e.get('steps') or [{'at': at}])]
+        elif k == 'rb_coin': ra = e.get('runAt', _shift(at, .4)); o += [('coin', _ref(at))] + ([('roll', _ref(ra), _end(ra, e.get('dur', 1.5))), ('land', _shift(ra, e.get('dur', 1.5)))] if e.get('to') is not None else [])
+        elif k == 'rb_card': o += [('paper', _shift(at, -.2))] + [('tick', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None]
+        elif k == 'rb_age': o += [('ui', _ref(at)), ('ticks', _ref(e.get('groupsAt', _shift(at, 2.2))), 6, .16)] + ([('pop', _ref(e['chatAt']))] if e.get('chatAt') is not None else [])
+        elif k == 'rb_oof': o += [('pop', _ref(e.get('hitAt', _shift(at, 1.2))))] + ([('sub', _ref(e['goneAt']))] if e.get('goneAt') is not None else []) + ([('shimmer', _ref(e['backAt']))] if e.get('backAt') is not None else [])
+        elif k == 'rb_logo': o += [('swell', _shift(at, -.2))] + [('tick', _ref(w['at'])) for w in e.get('words', []) if w.get('at') is not None]
     if mp:
         o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if not p.get('quiet')] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not r.get('quiet')]   # quiet: already on screen from the scene before
     return o

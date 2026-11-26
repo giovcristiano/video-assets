@@ -49,14 +49,14 @@ const drop = (d, Y = 0, from = 900) => d <= 0 ? null : (d < .34 ? lerp(from, Y, 
 export const RwStack = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const ra = A(c, e.runAt, at + .4), dur = e.dur ?? 1.8; const k = eo(seg(t, ra, ra + dur)); const v = (e.to || 0) * k; const cols = e.cols ?? 9, n = e.n ?? 45, per = e.per ?? 1e6;
   const cols5 = [BR.red, BR.yellow, BR.blue, BR.green, '#e8e8ea']; const W = 150, D = 150, H = 90, G = 16; const kk = clamp((t - at) / sd);
   return <AbsoluteFill style={fin(t, at, .4)}>
-    <World t={t} rx={lerp(-27, -23, kk)} ry={lerp(-33, -24, kk)} cy={820} s={lerp(.92, 1, kk)}>
+    <World t={t} rx={lerp(-27, -23, kk)} ry={lerp(-33, -24, kk)} cy={e.cy ?? 820} s={(e.sc ?? 1) * lerp(.92, 1, kk)}>
       {Array.from({length: n}, (_, i) => { const col = i % cols, row = Math.floor(i / cols); const need = (i + .5) * per; const kq = (e.to || 0) > 0 ? need / e.to : 0; const tq = ra + dur * (1 - Math.cbrt(1 - Math.min(.999, kq)));   // when the count passes this brick
-        const y = drop(t - tq + .34); if (y == null) return null;
-        return <Box key={i} x={(col - (cols - 1) / 2) * (W + G)} z={(row - 2) * (D + G) - 80} y={y} w={W} h={H} d={D} c={cols5[(col + row * 2) % 5]} u={75}/>; })}
+        let y = drop(t - tq + .34); if (y == null) return null; if (e.floatAt != null) { const fk = seg(t, A(c, e.floatAt), A(c, e.floatAt) + .8); y += fk * (70 + 34 * Math.sin((t + i * .7) * 1.6)); }
+        return <Box key={i} x={(col - (cols - 1) / 2) * (W + G)} z={(row - (Math.ceil(n / cols) - 1) / 2) * (D + G) - 80} y={y} w={W} h={H} d={D} c={e.hi != null ? (i < e.hi ? '#f2c230' : '#8d9199') : cols5[(col + row * 2) % 5]} u={75}/>; })}
     </World>
     <div style={{position: 'absolute', left: 0, width: 1920, top: 70, textAlign: 'center'}}>
       {e.top && <Tx s={38} w={600} c={'#fff'} style={{textShadow: HUDSH}}>{e.top}</Tx>}
-      <Tx s={e.s ?? 220} w={800} lh={1.05} ls={-3} c={'#fff'} style={{textShadow: HUDSH}}>{num(v)}{t >= ra + dur ? (e.plus ?? '') : ''}</Tx>
+      <Tx s={e.s ?? 220} w={800} lh={1.05} ls={-3} c={'#fff'} style={{textShadow: HUDSH}}>{e.text != null ? e.text : <>{e.pre ?? ''}{e.div ? num(v / e.div, e.dec || 0) : num(v)}{e.unit ?? ''}{t >= ra + dur ? (e.plus ?? '') : ''}</>}</Tx>
       {e.sub && <div style={up(t, A(c, e.subAt, ra + dur + .2))}><Tx s={44} w={600} c={'#fff'} style={{textShadow: HUDSH}}>{e.sub}</Tx></div>}</div>
     {e.note && <div style={{position: 'absolute', right: 34, bottom: 22, ...fin(t, at + .8, .5)}}><Tx s={18} c={'rgba(255,255,255,.9)'} style={{textShadow: '0 1px 6px rgba(0,0,0,.8)'}}>{e.note}</Tx></div>}
   </AbsoluteFill>; };
@@ -119,16 +119,16 @@ export const RwHud = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if (t
           <div style={{width: 18, height: 18, borderRadius: 9, background: gone > .5 ? '#6a6e76' : (r.c || BR.play), marginRight: 18}}/>
           <Tx s={b.s ?? 40} w={600} c={'#fff'} style={{flex: 1, textDecoration: gone > .5 ? 'line-through' : 'none', whiteSpace: 'nowrap'}}>{r.name}</Tx>
           <Tx s={r.s ?? (b.vs ?? 52)} w={800} c={'#fff'} lh={1} style={{whiteSpace: 'pre'}}>{r.pre ?? ''}{v != null ? num(v, r.dec || 0) : (r.v ?? '')}{r.unit ?? ''}</Tx></div>; })}</div>}
-    {big && t >= A(c, big.at, at) && (() => { const a = A(c, big.at, at), ra = A(c, big.runAt, a + .3), d = big.dur ?? 1.6; const v = lerp(0, big.to, eo(seg(t, ra, ra + d))); const land = t >= ra + d ? lerp(1.04, 1, eo5(seg(t, ra + d, ra + d + .4))) : 1;
+    {big && t >= A(c, big.at, at) && (() => { const a = A(c, big.at, at), ra = A(c, big.runAt, a + .3), d = big.dur ?? 1.6; const v = lerp(0, big.to || 0, eo(seg(t, ra, ra + d))); const land = t >= ra + d ? lerp(1.04, 1, eo5(seg(t, ra + d, ra + d + .4))) : 1;
       return <div style={{position: 'absolute', left: 0, width: 1920, top: big.y ?? 400, textAlign: 'center', ...fin(t, a, .35)}}>
         {big.top && <Tx s={44} w={700} c={'#fff'} style={{textShadow: HUDSH, marginBottom: 6}}>{big.top}</Tx>}
-        <div style={{transform: `scale(${land})`}}><Tx s={big.s ?? 230} w={800} lh={1.05} ls={-3} c={big.c || '#7dffb2'} style={{textShadow: HUDSH, whiteSpace: 'pre'}}>{big.pre ?? ''}{num(v, big.dec || 0)}{big.unit ?? ''}</Tx></div>
+        <div style={{transform: `scale(${land})`}}><Tx s={big.s ?? 230} w={800} lh={1.05} ls={-3} c={big.c || '#7dffb2'} style={{textShadow: HUDSH, whiteSpace: 'pre'}}>{big.text != null ? big.text : <>{big.pre ?? ''}{num(v, big.dec || 0)}{big.unit ?? ''}</>}</Tx></div>
         {big.sub && <div style={up(t, A(c, big.subAt, ra + d + .1))}><Tx s={44} w={600} c={'#fff'} style={{textShadow: HUDSH, marginTop: 4}}>{big.sub}</Tx></div>}</div>; })()}
     {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20}}><Tx s={15} c={'rgba(255,255,255,.7)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)'}}>{e.credit}</Tx></div>}
   </AbsoluteFill>; };
 
 // ---- an experience's page: a studded thumbnail, the title typed, who made it, the active count, the green Play button
-export const RbPage = ({t, c, ...e}) => { const at = A(c, e.at, .1); if (t < at) return null; const k = eo5(seg(t, at, at + .55)); const ta = A(c, e.titleAt, at + .3); const na = A(c, e.numAt, at + 2), d = e.dur ?? 1.4; const v = lerp(0, e.to, eo(seg(t, na, na + d)));
+export const RbPage = ({t, c, ...e}) => { const at = A(c, e.at, .1); if (t < at) return null; const k = eo5(seg(t, at, at + .55)); const ta = A(c, e.titleAt, at + .3); const na = A(c, e.numAt, at + 2), d = e.dur ?? 1.4; const v = lerp(0, e.to || 0, eo(seg(t, na, na + d)));
   const pulse = 1 + .03 * Math.sin((t - at) * 5) * (t >= na ? 1 : 0); const title = typed(e.title, t, ta, e.type ?? .9);
   return <AbsoluteFill style={{opacity: clamp(k * 1.4), transform: `translateY(${(1 - k) * 22}px)`}}>
     <div style={{position: 'absolute', left: 150, top: 200, width: 760, height: 428, borderRadius: 20, overflow: 'hidden', background: BR.base, ...studs(95, .22), boxShadow: '0 40px 100px rgba(0,0,0,.6)'}}>
@@ -136,9 +136,9 @@ export const RbPage = ({t, c, ...e}) => { const at = A(c, e.at, .1); if (t < at)
       <div style={{position: 'absolute', right: 14, bottom: 10}}><Tx s={15} c={'rgba(255,255,255,.85)'}>{e.thumbNote || 'Illustration, not the game’s artwork'}</Tx></div></div>
     <div style={{position: 'absolute', left: 980, top: 196, width: 820}}>
       <Tx s={e.ts ?? 92} w={800} lh={1.05} style={{whiteSpace: 'pre', minHeight: 100}}>{title}</Tx>
-      <div style={fin(t, A(c, e.byAt, ta + 1), .4)}><Tx s={38} c={TH.sub} style={{marginTop: 14}}>By <span style={{color: '#fff', fontWeight: 600}}>{e.by}</span></Tx></div>
+      {e.by && <div style={fin(t, A(c, e.byAt, ta + 1), .4)}><Tx s={38} c={TH.sub} style={{marginTop: 14}}>By <span style={{color: '#fff', fontWeight: 600}}>{e.by}</span></Tx></div>}
       <div style={{display: 'flex', gap: 60, marginTop: 44}}>
-        <div style={fin(t, na - .2, .3)}><Tx s={30} c={TH.sub}>Active</Tx><Tx s={e.ns ?? 110} w={800} lh={1.1} ls={-2}>{num(v)}</Tx></div></div>
+        {e.to != null && <div style={fin(t, na - .2, .3)}><Tx s={30} c={TH.sub}>{e.numLabel || 'Active'}</Tx><Tx s={e.ns ?? 110} w={800} lh={1.1} ls={-2}>{num(v)}</Tx></div>}</div>
       <div style={{display: 'flex', gap: 40, marginTop: 6}}>{(e.stats || []).map((s, i) => <div key={i} style={fin(t, A(c, s.at, at + 1), .4)}><Tx s={28} c={TH.sub}>{s.k}</Tx><Tx s={46} w={700}>{s.v}</Tx></div>)}</div>
     </div>
     <div style={{position: 'absolute', left: 150, top: 668, width: 1650, height: 132, borderRadius: 22, background: BR.play, transform: `scale(${pulse})`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 24px 60px rgba(0,176,111,.35)', ...fin(t, at + .4, .4)}}>
@@ -152,8 +152,8 @@ export const RbPrompt = ({t, c, ...e}) => { const at = A(c, e.at, .1); if (t < a
     <div style={{width: 1180, borderRadius: 26, background: '#2b2d33', boxShadow: '0 50px 130px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.1)', overflow: 'hidden'}}>
       <div style={{padding: '30px 48px', borderBottom: '1px solid rgba(255,255,255,.1)', textAlign: 'center'}}><Tx s={44} w={700}>{done ? (e.doneTitle || 'Purchase completed') : (e.title || 'Buy item')}</Tx></div>
       <div style={{padding: '44px 56px 30px', textAlign: 'center'}}>
-        <Tx s={44} c={TH.sub} lh={1.35}>{e.q1 || 'Would you like to buy'} <span style={{color: '#fff', fontWeight: 700}}>{e.item}</span> {e.q2 || 'for'}</Tx>
-        <Tx s={e.s ?? 190} w={800} lh={1.15} ls={-3} style={{whiteSpace: 'pre'}}>{e.pre ?? '$'}{v != null ? num(v, e.dec || 0) : e.price}<span style={{color: TH.accent}}>{e.unit ?? ''}</span></Tx>
+        <Tx s={44} c={TH.sub} lh={1.35}>{e.q1 ?? 'Would you like to buy'} <span style={{color: '#fff', fontWeight: 700}}>{e.item}</span> {e.q2 ?? 'for'}</Tx>
+        {(v != null || e.price) ? <Tx s={e.s ?? 190} w={800} lh={1.15} ls={-3} style={{whiteSpace: 'pre'}}>{e.pre ?? '$'}{v != null ? num(v, e.dec || 0) : e.price}<span style={{color: TH.accent}}>{e.unit ?? ''}</span></Tx> : <div style={{height: 24}}/>}
         {e.note && <div style={fin(t, A(c, e.noteAt, at + 1.4), .4)}><Tx s={32} c={TH.sub}>{e.note}</Tx></div>}</div>
       <div style={{display: 'flex', gap: 24, padding: '20px 48px 46px'}}>
         <div style={{flex: 1, height: 100, borderRadius: 16, border: '2px solid rgba(255,255,255,.3)', display: 'flex', alignItems: 'center', justifyContent: 'center', opacity: done ? .3 : 1}}><Tx s={42} w={700}>Cancel</Tx></div>

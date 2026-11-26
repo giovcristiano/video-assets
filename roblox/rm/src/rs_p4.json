@@ -1,0 +1,1119 @@
+{
+ "total": 114.536,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "rw_chapter",
+   "props": {
+    "n": 4,
+    "title": "Getting Paid",
+    "q": "What is a game worth to the kid who made it?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "later",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": "world",
+      "dim": 0.3,
+      "bar": false
+     },
+     {
+      "k": "rb_coin",
+      "at": 0.1,
+      "top": "Later in 2013",
+      "text": "Robux",
+      "s": 200,
+      "sub": "were about to be worth something else",
+      "subAt": [
+       "cur",
+       0.2
+      ]
+     }
+    ],
+    "seed": 61,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 4.51,
+   "cues": {
+    "cur": 2.67,
+    "L_p4_01": 0.4,
+    "E_p4_01": 4.01
+   },
+   "enter": "fade",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "coin",
+     7.5
+    ]
+   ]
+  },
+  {
+   "name": "devex",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "devex_title",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         370,
+         348,
+         258,
+         42
+        ],
+        "at": [
+         "d",
+         0
+        ]
+       },
+       {
+        "b": [
+         78,
+         213,
+         1262,
+         132
+        ],
+        "at": [
+         "dx",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Roblox blog, 1 October 2013",
+      "crop": 400,
+      "out": [
+       "cash",
+       -1.0
+      ]
+     },
+     {
+      "k": "rb_prompt",
+      "at": [
+       "cash",
+       -0.95
+      ],
+      "title": "Developer Exchange",
+      "q1": "Exchange",
+      "item": "earned Robux",
+      "q2": "for",
+      "pre": "",
+      "price": "real money",
+      "s": 150,
+      "pressAt": [
+       "cash",
+       0.6
+      ],
+      "done": "Paid",
+      "doneTitle": "Developer Exchange"
+     }
+    ],
+    "seed": 62,
+    "flat": true,
+    "bg": {
+     "src": "k_creator_working_on_a_roblox_",
+     "cap": "Roblox press kit",
+     "b": 0.14
+    }
+   },
+   "start": 11.91,
+   "dur": 9.56,
+   "cues": {
+    "d": 0.25,
+    "dx": 3.21,
+    "cash": 7.29,
+    "L_p4_02": 0.0,
+    "E_p4_02": 8.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     11.91
+    ],
+    [
+     "mark",
+     12.16
+    ],
+    [
+     "mark",
+     15.02
+    ],
+    [
+     "pop",
+     18.25
+    ],
+    [
+     "ui",
+     19.8
+    ],
+    [
+     "coin",
+     20.05
+    ]
+   ]
+  },
+  {
+   "name": "pay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": "k_car_racing_on_roblox",
+      "b": 0.5,
+      "credit": "Roblox \u00b7 Roblox press kit",
+      "chat": [
+       {
+        "name": "Roblox",
+        "text": "Keep making great games",
+        "at": [
+         "keep",
+         -0.2
+        ],
+        "type": 0.9
+       },
+       {
+        "name": "Roblox",
+        "text": "we\u2019ll pay you for it!",
+        "at": [
+         "pay",
+         -0.5
+        ],
+        "type": 0.7
+       }
+      ],
+      "chatW": 1300,
+      "chatS": 64
+     }
+    ],
+    "seed": 63,
+    "flat": true
+   },
+   "start": 21.47,
+   "dur": 5.39,
+   "cues": {
+    "keep": 1.84,
+    "pay": 3.75,
+    "L_p4_03": -0.0,
+    "E_p4_03": 4.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "msg",
+     23.11
+    ],
+    [
+     "msg",
+     24.72
+    ]
+   ]
+  },
+  {
+   "name": "first",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "pr_500k",
+      "at": 0.05,
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         72,
+         580,
+         1419,
+         75
+        ],
+        "at": [
+         "n",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "Roblox press release, 8 September 2014"
+     }
+    ],
+    "seed": 64,
+    "flat": true,
+    "bg": {
+     "src": "giftcards",
+     "cap": "3df \u00b7 CC BY-SA 4.0",
+     "b": 0.16,
+     "pos": "50% 30%"
+    }
+   },
+   "start": 26.86,
+   "dur": 8.15,
+   "cues": {
+    "n": 1.99,
+    "y": 5.59,
+    "L_p4_04": -0.0,
+    "E_p4_04": 7.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     26.86
+    ],
+    [
+     "mark",
+     28.55
+    ]
+   ]
+  },
+  {
+   "name": "rules",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rb_prompt",
+      "at": 0.1,
+      "title": "Cash Out",
+      "q1": "Exchange",
+      "item": "30,000 earned Robux",
+      "q2": "for",
+      "to": 114,
+      "runAt": [
+       "usd",
+       -0.5
+      ],
+      "dur": 0.8,
+      "note": "Minimum age: 13 \u00b7 the rate since September 2025",
+      "noteAt": [
+       "age",
+       -0.2
+      ],
+      "pressAt": [
+       "usd",
+       1.2
+      ],
+      "done": "Paid",
+      "doneTitle": "Cash Out"
+     }
+    ],
+    "seed": 65,
+    "flat": true,
+    "bg": {
+     "src": "k_marketplace_with_virtual_ite",
+     "cap": "Roblox press kit",
+     "b": 0.14
+    }
+   },
+   "start": 35.01,
+   "dur": 9.53,
+   "cues": {
+    "age": 2.14,
+    "rbx": 3.42,
+    "usd": 6.78,
+    "L_p4_05": -0.0,
+    "E_p4_05": 8.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05"
+   ],
+   "snd": [
+    [
+     "pop",
+     35.11
+    ],
+    [
+     "roll",
+     41.29,
+     42.09
+    ],
+    [
+     "land",
+     42.09
+    ],
+    [
+     "ui",
+     42.99
+    ],
+    [
+     "coin",
+     43.24
+    ]
+   ]
+  },
+  {
+   "name": "xbox",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "xbox",
+      "at": 0,
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "Xbox One",
+      "sub": "Early 2016",
+      "labAt": [
+       "x",
+       -0.5
+      ],
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fit": "contain",
+      "back": "#ffffff",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.2
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 44.54,
+   "dur": 6.55,
+   "cues": {
+    "x": 5.05,
+    "L_p4_06": -0.0,
+    "E_p4_06": 6.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     44.54
+    ]
+   ]
+  },
+  {
+   "name": "nine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_bars",
+      "at": 0,
+      "title": "Players a month",
+      "ts": 80,
+      "max": 100,
+      "items": [
+       {
+        "label": "Feb 2016",
+        "v": 9,
+        "unit": "M",
+        "at": [
+         "n",
+         -0.5
+        ]
+       }
+      ],
+      "unit": "M"
+     }
+    ],
+    "seed": 67,
+    "flat": true
+   },
+   "start": 51.09,
+   "dur": 4.02,
+   "cues": {
+    "n": 1.69,
+    "L_p4_07": 0.0,
+    "E_p4_07": 3.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "ticks",
+     52.28,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     52.88
+    ]
+   ]
+  },
+  {
+   "name": "invest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_bars",
+      "at": 0,
+      "title": "Money raised",
+      "ts": 80,
+      "max": 150,
+      "rows": 8,
+      "items": [
+       {
+        "label": "2017",
+        "v": 25,
+        "text": "~$25",
+        "unit": "M",
+        "at": [
+         "a",
+         -0.5
+        ],
+        "c": "#3fa34d"
+       },
+       {
+        "label": "2018",
+        "v": 150,
+        "text": "~$150",
+        "unit": "M",
+        "at": [
+         "b",
+         -0.5
+        ],
+        "c": "#3fa34d"
+       }
+      ]
+     }
+    ],
+    "seed": 68,
+    "flat": true
+   },
+   "start": 55.11,
+   "dur": 8.23,
+   "cues": {
+    "a": 1.78,
+    "b": 5.05,
+    "L_p4_08": -0.0,
+    "E_p4_08": 7.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "ticks",
+     56.39,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     56.99
+    ],
+    [
+     "ticks",
+     59.66,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     60.26
+    ]
+   ]
+  },
+  {
+   "name": "hundred",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_bars",
+      "at": 0,
+      "title": "Players a month",
+      "ts": 80,
+      "max": 100,
+      "sub": "\u201cBigger than Minecraft big\u201d \u00b7 TechCrunch",
+      "subAt": [
+       "mc",
+       -0.4
+      ],
+      "items": [
+       {
+        "label": "Feb 2016",
+        "v": 9,
+        "unit": "M",
+        "at": -1
+       },
+       {
+        "label": "Apr 2019",
+        "v": 90,
+        "unit": "M",
+        "at": [
+         "n90",
+         -0.8
+        ],
+        "c": "#f2c230"
+       },
+       {
+        "label": "Aug 2019",
+        "v": 100,
+        "unit": "M",
+        "at": [
+         "n100",
+         -0.8
+        ],
+        "c": "#d5342a"
+       }
+      ]
+     }
+    ],
+    "seed": 69,
+    "flat": true
+   },
+   "start": 63.34,
+   "dur": 12.25,
+   "cues": {
+    "n90": 1.89,
+    "n100": 7.03,
+    "mc": 10.5,
+    "L_p4_09": -0.0,
+    "E_p4_09": 4.03,
+    "L_p4_10": 4.48,
+    "E_p4_10": 11.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09",
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "ticks",
+     63.34,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     63.34
+    ],
+    [
+     "ticks",
+     64.43,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     65.03
+    ],
+    [
+     "ticks",
+     69.57,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     70.17
+    ]
+   ]
+  },
+  {
+   "name": "dau",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_bars",
+      "at": 0,
+      "title": "Daily users",
+      "ts": 80,
+      "max": 17.6,
+      "rows": 7,
+      "items": [
+       {
+        "label": "2018",
+        "v": 12.0,
+        "dec": 1,
+        "unit": "M",
+        "at": [
+         "a",
+         -0.5
+        ]
+       },
+       {
+        "label": "2019",
+        "v": 17.6,
+        "dec": 1,
+        "unit": "M",
+        "at": [
+         "b",
+         -0.5
+        ]
+       }
+      ],
+      "out": [
+       "c",
+       -0.6
+      ]
+     },
+     {
+      "k": "rw_bars",
+      "at": [
+       "c",
+       -0.55
+      ],
+      "title": "Hours played",
+      "ts": 80,
+      "max": 13.7,
+      "rows": 7,
+      "items": [
+       {
+        "label": "2018",
+        "v": 9.4,
+        "dec": 1,
+        "unit": "B",
+        "at": [
+         "c",
+         -0.4
+        ],
+        "c": "#f2c230"
+       },
+       {
+        "label": "2019",
+        "v": 13.7,
+        "dec": 1,
+        "unit": "B",
+        "at": [
+         "d",
+         -0.5
+        ],
+        "c": "#3fa34d"
+       }
+      ]
+     }
+    ],
+    "seed": 70,
+    "flat": true
+   },
+   "start": 75.59,
+   "dur": 12.05,
+   "cues": {
+    "a": 1.23,
+    "b": 3.31,
+    "c": 7.65,
+    "d": 9.43,
+    "L_p4_10b": 0.0,
+    "E_p4_10b": 11.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10b"
+   ],
+   "snd": [
+    [
+     "ticks",
+     76.32,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     76.92
+    ],
+    [
+     "ticks",
+     78.4,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     79.0
+    ],
+    [
+     "ticks",
+     82.84,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     83.44
+    ],
+    [
+     "ticks",
+     84.52,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     85.12
+    ]
+   ]
+  },
+  {
+   "name": "premium",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rb_card",
+      "at": 0.05,
+      "title": "Builders Club",
+      "rows": [
+       {
+        "v": "2007 to 2019",
+        "k": "",
+        "at": [
+         "bc",
+         0.2
+        ],
+        "s": 76
+       },
+       {
+        "v": "Replaced",
+        "k": "by Roblox Premium",
+        "at": [
+         "pr",
+         -0.5
+        ],
+        "s": 76
+       }
+      ]
+     }
+    ],
+    "seed": 71,
+    "flat": true,
+    "bg": {
+     "src": "k_roblox_landscape_avatar_cust",
+     "cap": "Roblox press kit",
+     "b": 0.14
+    }
+   },
+   "start": 87.64,
+   "dur": 6.21,
+   "cues": {
+    "bc": 1.13,
+    "pr": 4.2,
+    "L_p4_10c": 0.0,
+    "E_p4_10c": 5.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10c"
+   ],
+   "snd": [
+    [
+     "paper",
+     87.64
+    ],
+    [
+     "tick",
+     88.97
+    ],
+    [
+     "tick",
+     91.34
+    ]
+   ]
+  },
+  {
+   "name": "earn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": "world",
+      "dim": 0.3,
+      "bar": false
+     },
+     {
+      "k": "rb_coin",
+      "at": 0.1,
+      "cc": "#00b06f",
+      "top": "Earned by developers \u00b7 first nine months of 2019",
+      "to": 72.2,
+      "dec": 1,
+      "pre": "$",
+      "unit": "M",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.2
+     }
+    ],
+    "seed": 72,
+    "flat": true
+   },
+   "start": 93.85,
+   "dur": 6.63,
+   "cues": {
+    "n": 3.36,
+    "L_p4_11": 0.0,
+    "E_p4_11": 6.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "coin",
+     93.95
+    ],
+    [
+     "roll",
+     96.71,
+     97.91
+    ],
+    [
+     "land",
+     97.91
+    ]
+   ]
+  },
+  {
+   "name": "loss",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_bars",
+      "at": 0,
+      "title": "What Roblox lost",
+      "ts": 80,
+      "max": 97.2,
+      "rows": 7,
+      "items": [
+       {
+        "label": "2018",
+        "v": 97.2,
+        "text": "$97.2",
+        "unit": "M",
+        "at": [
+         "a",
+         -0.5
+        ],
+        "c": "#d5342a"
+       },
+       {
+        "label": "2019",
+        "v": 86.0,
+        "text": "$86.0",
+        "unit": "M",
+        "at": [
+         "b",
+         -0.5
+        ],
+        "c": "#d5342a"
+       }
+      ]
+     }
+    ],
+    "seed": 73,
+    "flat": true
+   },
+   "start": 100.48,
+   "dur": 9.69,
+   "cues": {
+    "a": 3.21,
+    "b": 6.72,
+    "L_p4_12": 0.0,
+    "E_p4_12": 8.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12"
+   ],
+   "snd": [
+    [
+     "ticks",
+     103.19,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     103.79
+    ],
+    [
+     "ticks",
+     106.7,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     107.3
+    ]
+   ]
+  },
+  {
+   "name": "schools",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": "world",
+      "dim": 0.78,
+      "bar": false
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 110.17,
+   "dur": 4.066,
+   "cues": {
+    "L_p4_13": 0.5,
+    "E_p4_13": 2.266
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 7.8,
+   "dur": 3.61,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_01.wav",
+   "text": "Later that year, Roblox changed what its currency was for."
+  },
+  {
+   "id": "p4_02",
+   "start": 11.91,
+   "dur": 8.96,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_02.wav",
+   "text": "On the 1st of October 2013, it launched the Developer Exchange. Robux earned inside a game could now be cashed out for real money."
+  },
+  {
+   "id": "p4_03",
+   "start": 21.47,
+   "dur": 4.59,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The announcement put it simply. \"Keep making great games. We'll pay you for it.\""
+  },
+  {
+   "id": "p4_04",
+   "start": 26.86,
+   "dur": 7.55,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_04.wav",
+   "text": "In the first year, it paid out more than 500,000 dollars, to what its press release called young indie game developers."
+  },
+  {
+   "id": "p4_05",
+   "start": 35.01,
+   "dur": 8.73,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_05.wav",
+   "text": "Today a developer has to be at least thirteen, and needs thirty thousand earned Robux to cash out. That is worth 114 dollars."
+  },
+  {
+   "id": "p4_06",
+   "start": 44.54,
+   "dur": 6.05,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_06.wav",
+   "text": "Then Roblox went where the players were. Early in 2016, it arrived on the Xbox One."
+  },
+  {
+   "id": "p4_07",
+   "start": 51.09,
+   "dur": 3.52,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_07.wav",
+   "text": "That February, it had around nine million players a month."
+  },
+  {
+   "id": "p4_08",
+   "start": 55.11,
+   "dur": 7.63,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_08.wav",
+   "text": "Investors followed. About 25 million dollars in 2017. About 150 million in 2018."
+  },
+  {
+   "id": "p4_09",
+   "start": 63.34,
+   "dur": 4.03,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_09.wav",
+   "text": "By April 2019, there were ninety million monthly users."
+  },
+  {
+   "id": "p4_10",
+   "start": 67.82,
+   "dur": 6.97,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_10.wav",
+   "text": "And that August, Roblox announced it had passed one hundred million. Bigger, TechCrunch wrote, than Minecraft."
+  },
+  {
+   "id": "p4_10b",
+   "start": 75.59,
+   "dur": 11.35,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_10b.wav",
+   "text": "Daily users went from 12 million in 2018 to 17.6 million in 2019. Hours played, from 9.4 billion to 13.7 billion."
+  },
+  {
+   "id": "p4_10c",
+   "start": 87.64,
+   "dur": 5.61,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_10c.wav",
+   "text": "That September, Builders Club, hard hat and all, was replaced by Roblox Premium."
+  },
+  {
+   "id": "p4_11",
+   "start": 93.85,
+   "dur": 6.03,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_11.wav",
+   "text": "In the first nine months of 2019, its developers earned 72.2 million dollars."
+  },
+  {
+   "id": "p4_12",
+   "start": 100.48,
+   "dur": 8.99,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_12.wav",
+   "text": "But the company itself was not making money. It lost 97.2 million dollars in 2018, and 86 million in 2019."
+  },
+  {
+   "id": "p4_13",
+   "start": 110.67,
+   "dur": 1.766,
+   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p4_13.wav",
+   "text": "Then the schools closed."
+  }
+ ],
+ "t0": 474.923
+}
