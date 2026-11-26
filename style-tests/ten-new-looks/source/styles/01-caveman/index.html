@@ -1,0 +1,30 @@
+<!doctype html><html><head><meta charset=utf-8><title>Caveman Explains</title>
+<script src="../../shared/timeline.js"></script><script src="../../shared/harness.js"></script>
+<script src="lib.js"></script><script src="scenes.js"></script><link rel="stylesheet" href="fonts.css">
+</head><body>
+<script>
+window.STYLE={name:'Caveman Explains',
+  fonts:['100px "Anton"','80px "Permanent Marker"'],
+  draw(ctx,t,H){L.setBoil(t);const S=window.SC;let id='s0';for(const [a,k] of S.list)if(t>=a)id=k;S[id](ctx,t);},
+  thumb(ctx,H){window.SC.thumb(ctx);},
+  sfx:[[0.05,'whoosh'],[1.75,'impact'],[2.17,'thud'],
+    [3.06,'pop'],[3.42,'boing'],[4.76,'swish'],[4.98,'thud'],
+    [5.87,'whoosh'],[6.62,'swish'],[7.19,'thud'],
+    [8.37,'whoosh'],[8.8,'buzz'],
+    [9.67,'swish'],[11.6,'ding'],[12.22,'whoosh'],
+    [13.12,'paper'],[13.64,'paper'],[14.16,'paper'],[15.09,'pop'],
+    [15.84,'ding'],[16.9,'swish'],[17.35,'pop'],[18.24,'whoosh'],[19.06,'impact'],
+    [20.38,'scratch'],[22.41,'thud'],[23.4,'pop'],[24.98,'slidedown'],
+    [26.41,'whoosh'],[27.07,'click'],
+    [28.47,'click'],[29.17,'ding'],[30.16,'whoosh'],[31.5,'cash'],[31.57,'impact'],
+    [32.45,'swish'],[34.79,'glitch'],[35.55,'slidedown'],
+    [36.55,'thud'],[37.14,'impact'],
+    [38.39,'whoosh'],[39.93,'scratch'],[40.57,'pop'],[41.15,'paper'],[41.47,'paper'],[41.85,'paper'],
+    [42.99,'boing'],[43.91,'pop'],
+    [45.6,'swish'],[46.25,'boing'],[46.99,'slidedown'],[47.86,'ding'],
+    [50.89,'thud'],[51.15,'buzz'],
+    [52.0,'pop'],[52.73,'boing'],[54.04,'swish'],[55.18,'whoosh'],[56.97,'whoosh'],
+    [58.56,'chime'],[59.92,'swish'],[60.4,'whoosh'],[60.85,'impact'],
+    [62.63,'impact'],[63.32,'pop'],[64.25,'ding']],
+  fps:30};
+</script></body></html>

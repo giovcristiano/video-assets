@@ -1,0 +1,52 @@
+<!doctype html><html><head><meta charset=utf-8>
+<title>Deadpan Stick Figure</title>
+<script src="../../shared/timeline.js"></script><script src="../../shared/harness.js"></script>
+<script src="lib.js"></script><script src="props.js"></script><script src="shots1.js"></script><script src="shots2.js"></script>
+<link rel="stylesheet" href="fonts.css">
+</head><body>
+<script>
+const SHOTS = [
+  [0, 3.06, s0], [3.06, 5.87, s1], [5.87, 8.37, s2], [8.37, 9.67, s3], [9.67, 13.06, s4], [13.06, 15.84, s5],
+  [15.84, 17.25, s6a], [17.25, 18.55, s6b], [18.55, 26.41, s7], [26.41, 27.94, s8], [27.94, 31.95, s9],
+  [31.95, 38.39, s10], [38.39, 42.84, s12], [42.84, 44.91, s13], [44.91, 51.53, s14], [51.53, 62.35, s16], [62.35, 99, s17],
+];
+function thumb(ctx) {
+  ctx.fillStyle = PAPER; ctx.fillRect(0, 0, 1920, 1080);
+  const W = 24, sg = (a, b, sd) => ink(ctx, [a, b], W, { seed: sd, taper: .25 });
+  ground(ctx, 1010, -100, 2100, 9);
+  sg([420, 1004], [452, 846], 1); sg([600, 1004], [574, 848], 2);           // shins still standing
+  sg([380, 800], [455, 672], 3);                                            // thigh sliding off
+  sg([640, 990], [760, 940], 4);                                            // other thigh already down
+  sg([500, 640], [400, 420], 5);                                            // torso tipping over
+  sg([350, 440], [250, 520], 6); sg([180, 880], [200, 1000], 7);            // left arm: falling / fallen
+  sg([470, 400], [580, 330], 8); sg([630, 300], [700, 205], 9);             // right arm flying up
+  const pl = (x, y, a) => { for (const d of [-.5, 0, .5]) ink(ctx, [[x + cos(a + d) * 26, y + sin(a + d) * 26], [x + cos(a + d) * 50, y + sin(a + d) * 50]], 7, { taper: .6 }); };
+  pl(515, 830, -.3); pl(395, 830, PI + .3); pl(372, 380, -PI / 2 - .8); pl(205, 840, -PI / 2);
+  // motion arcs
+  ink(ctx, quadPts([420, 330], [520, 120], [700, 110]), 6, { taper: .9 }); ink(ctx, quadPts([200, 560], [150, 700], [180, 820]), 6, { taper: .9 });
+  const hx = 820, hy = 170, r = 98;
+  inkCircle(ctx, hx, hy, r, 22, { fill: PAPER });
+  const J = { head: [hx, hy], hA: -.35, s: 2.45, f: 1, r };
+  LW = 2.2; face(ctx, Object.assign({}, DEF, { fo: -.05, look: -.3, eyeW: 1.6, browA: 1, brow: .2, bq: 1, mA: 1, m: -.1, hb: 1, wind: .6, eyeC: -1 }), J, 2.0, 7); LW = 1;
+  T(ctx, 'WEEK', 1440, 330, 270, { rot: -.04 });
+  T(ctx, '2', 1450, 745, 540, { col: RED, rot: .05 });
+}
+window.STYLE = {
+  name: 'Deadpan Stick Figure',
+  fonts: ['400 80px "Permanent Marker"', '400 60px "Patrick Hand"'],
+  draw(ctx, t, H) {
+    ctx.fillStyle = PAPER; ctx.fillRect(0, 0, 1920, 1080);
+    let s = SHOTS[0]; for (const sh of SHOTS) if (t >= sh[0]) s = sh;
+    LW = 1; ctx.save(); s[2](ctx, t); ctx.restore(); LW = 1;
+  },
+  thumb(ctx, H) { thumb(ctx); },
+  sfx: [[1.3, 'swish'], [2.2, 'whoosh'], [4.8, 'impact'], [5.25, 'pop'], [6.2, 'swish'], [7.19, 'ding'], [8.86, 'boing'], [9.1, 'whoosh'],
+    [10.25, 'tick'], [10.8, 'tick'], [11.6, 'ding'], [12.33, 'whoosh'], [12.85, 'thud'], [13.5, 'tick'], [14.2, 'tick'], [15.09, 'chime'],
+    [15.84, 'buzz'], [16.3, 'boing'], [17.48, 'click'], [17.79, 'chime'], [18.6, 'whoosh'], [19.32, 'impact'], [20.38, 'scratch'], [21.25, 'slidedown'],
+    [22.6, 'thud'], [25.1, 'thud'], [26.6, 'thud'], [26.9, 'whoosh'], [29.3, 'click'], [30.16, 'riser'], [31.12, 'ding'], [32.0, 'swish'],
+    [34.95, 'slidedown'], [35.92, 'thud'], [37.3, 'impact'], [37.84, 'impact'], [39.65, 'scratch'], [41.15, 'paper'], [41.47, 'paper'], [41.85, 'paper'],
+    [42.99, 'pop'], [43.91, 'boing'], [45.49, 'whoosh'], [46.99, 'ding'], [47.32, 'thud'], [48.55, 'chime'], [50.55, 'swish'], [50.89, 'impact'], [51.2, 'scratch'],
+    [52.5, 'whoosh'], [53.5, 'pop'], [55.18, 'swish'], [56.97, 'swish'], [58.8, 'click'], [59.2, 'whoosh'], [59.75, 'thud'], [60.85, 'whoosh'],
+    [62.35, 'whoosh'], [62.63, 'boing'], [64.25, 'whoosh'], [65.05, 'pop']],
+};
+</script></body></html>
