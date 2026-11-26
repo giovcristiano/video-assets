@@ -141,7 +141,11 @@ def meter_scene(t0, rows, head=None, lines=(), grade=0, caps=(), foot=None):
             u = eo(pr(t, ta, max(tb - ta, 0.01)))
             if t >= ta - 0.02:
                 sc_ = settle(t, tb)
-                size = (128 if n <= 2 else 104) * sc_
+                size = 128 if n <= 2 else 104
+                room = PW - 168 - tw(lab, F5, 38) - 50
+                while tnum(c, fmt(v1), -9999, 0, size, CREAM, 0) > room and size > 60:
+                    size -= 6
+                size *= sc_
                 tnum(c, fmt(lerp(v0, v1, u)), X0 + PW - 84, y + RH / 2 + size * 0.36, size, AT() if (acc and acc[0]) else CREAM, a * ra)
             else:
                 tnum(c, fmt(v0), X0 + PW - 84, y + RH / 2 + 46, 128 if n <= 2 else 104, CREAM, 0.22 * a)
@@ -345,10 +349,10 @@ def stations_scene(t0, total, t_lit, mark=None, cols=18, head=None, legend=None,
 
 
 # ---------- the tanker ----------
-def tanker_scene(t0, t_fill, filled=4, comps=5, big=None, line=None, labels=None, caps=(), foot=None):
+def tanker_scene(t0, t_fill, filled=4, comps=5, big=None, line=None, labels=None, caps=(), foot=None, bigtext=None):
     """a fuel tanker from the side; its tank is all the fuel sold, split into compartments. filled of comps fill in the
     accent one after another. big: (text, t) the figure; line: (t, text); labels: (t, text for the filled part, text for the rest)"""
-    TX, TY, TW_, TH = 520, 400, 1180, 250
+    TX, TY, TW_, TH = 520, 470, 1180, 250
 
     def fn(c, t):
         stage(c, t)
@@ -388,12 +392,18 @@ def tanker_scene(t0, t_fill, filled=4, comps=5, big=None, line=None, labels=None
         c.restore()
         if labels:
             ul = eo(pr(t, labels[0], 0.5))
-            label(c, labels[1], TX + filled * cw / 2, TY + TH / 2 + 16, 46, ul, Hs.ON_ACC, 'c', F7)
-            label(c, labels[2], TX + (filled + (comps - filled) / 2) * cw, TY + TH / 2 + 12, 30, ul * 0.8, CREAM, 'c', F5)
+            # labels sit above the tank, clear of the compartment lines, each under its own bracket
+            for x0, x1, txt, col_, fn_, al in ((TX + 60, TX + filled * cw - 10, labels[1], AT(), F6, 1.0), (TX + filled * cw + 10, TX + TW_ - 60, labels[2], CREAM, F5, 0.8)):
+                c.drawRoundRect(skia.Rect.MakeXYWH(x0 + dx, TY - 44, (x1 - x0) * ul, 5), 2, 2, P(col_, 0.8 * al))
+                label(c, txt, (x0 + x1) / 2 + dx, TY - 62, 36, ul * al, col_, 'c', fn_)
         if big:
             ub = eo(pr(t, big[1], 0.4))
             v = big[0] * eo(pr(t, big[1], 0.9))
-            tnum(c, f'{v:.0f}%', W / 2 + tnum(c, f'{big[0]:.0f}%', -9999, 0, 190, CREAM, 0) / 2, 300 + 10 * (1 - ub), 190 * settle(t, big[1] + 0.9), CREAM, ub)
+            tnum(c, f'{v:.0f}%', W / 2 + tnum(c, f'{big[0]:.0f}%', -9999, 0, 190, CREAM, 0) / 2, 290 + 10 * (1 - ub), 190 * settle(t, big[1] + 0.9), CREAM, ub)
+        if bigtext:
+            ub = eo(pr(t, bigtext[1], 0.4))
+            wv = tnum(c, bigtext[0], -9999, 0, 170, CREAM, 0)
+            tnum(c, bigtext[0], W / 2 + wv / 2, 290 + 10 * (1 - ub), 170, CREAM, ub)
         if line:
             la = eo(pr(t, line[0], 0.5))
             text(c, line[1], W / 2, gy + 96 + 10 * (1 - la), F4, 40, CREAM, 'c', 0.78 * la)
@@ -423,7 +433,7 @@ def _car(c, x, a):
 
 
 def station_scene(t0, head=None, brand=None, owner=None, callouts=(), zones=(), steps=None, store_glow=None, canopy_glow=None,
-                  car=None, figure=None, lines=(), caps=(), foot=None):
+                  car=None, figure=None, lines=(), caps=(), foot=None, tags=(), names=('fuel', 'everything sold inside'), textfig=None, sign_text='3.10'):
     """the station seen from the road: sign, canopy with two pumps, the store with its door.
     brand: (t, text) the band on the canopy picked out.  owner: (t, text, accent text) a bracket under the whole station.
     callouts: [(t, 'staff'|'building'|'lights'|'card', text)].  zones: [(t_a, t_b, label, fuel value, store value)] figures
@@ -438,7 +448,7 @@ def station_scene(t0, head=None, brand=None, owner=None, callouts=(), zones=(), 
         a = eo(pr(t, t0, 0.5))
         if a <= 0:
             return
-        head_(c, t, head, 96)
+        head_(c, t, head, 66)
         sg = eo(pr(t, store_glow, 0.9)) if store_glow is not None else 0.0
         cg = eo(pr(t, canopy_glow, 0.9)) if canopy_glow is not None else 0.0
         lights = max([eo(pr(t, tc, 0.5)) for (tc, k, _) in callouts if k == 'lights'] + [cg])
@@ -449,7 +459,7 @@ def station_scene(t0, head=None, brand=None, owner=None, callouts=(), zones=(), 
         panel(c, 110, GY - 470, 130, 150, 12, a, shadow=False)
         c.drawRoundRect(skia.Rect.MakeXYWH(122, GY - 458, 106, 40), 6, 6, P(EDGE, 0.16 * a))
         glass(c, 122, GY - 408, 106, 76, 6, a)
-        label(c, '3.10', 175, GY - 356, 34, a, AT(), 'c', F7)
+        label(c, sign_text, 175, GY - 356, 34, a, AT(), 'c', F7)
         # canopy
         if lights > 0:
             g = lin(0, GY - 380, 0, GY, [(0, '#FFF3DC', 0.20 * lights * a), (1, '#FFF3DC', 0.0)])
@@ -538,16 +548,27 @@ def station_scene(t0, head=None, brand=None, owner=None, callouts=(), zones=(), 
                 tnum(c, f'{sv * g:.0f}%' if sv == round(sv) else f'{sv * g:.1f}%', (SX0 + SX1) / 2 + 150, y + 30, 104 * settle(t, tb), CREAM if i == 0 else AT(), u)
         if zones:
             za = eo(pr(t, zones[0][0] - 0.2, 0.4))
-            label(c, 'fuel', (CX0 + CX1) / 2, GY + 70, 36, za * 0.8, CREAM, 'c', F6)
-            label(c, 'everything sold inside', (SX0 + SX1) / 2, GY + 70, 36, za * 0.8, CREAM, 'c', F6)
+            label(c, names[0], (CX0 + CX1) / 2, GY + 70, 36, za * 0.8, CREAM, 'c', F6)
+            label(c, names[1], (SX0 + SX1) / 2, GY + 70, 36, za * 0.8, CREAM, 'c', F6)
         if figure:
             ta, tb, v, fmt, small = figure
             u = eo(pr(t, ta - 0.1, 0.35))
             if u > 0:
                 s = fmt(v * eo(pr(t, ta, tb - ta)))
                 wv = tnum(c, fmt(v), -9999, 0, 170, CREAM, 0)
-                tnum(c, s, (SX0 + SX1) / 2 + wv / 2 - 60, 290, 170 * settle(t, tb), CREAM, u)
-                label(c, small, (SX0 + SX1) / 2 - 60, 356, 36, u * 0.75 * eo(pr(t, ta + 0.3, 0.5)), CREAM, 'c', F4)
+                tnum(c, s, (SX0 + SX1) / 2 + wv / 2 - 60, 232, 160 * settle(t, tb), CREAM, u)
+                label(c, small, (SX0 + SX1) / 2 - 60, 296, 36, u * 0.75 * eo(pr(t, ta + 0.3, 0.5)), CREAM, 'c', F4)
+        for (tt, ax, ay, lx, ly, txt, al) in tags:       # a label in clear space, tied to its part by a leader line
+            u = eo(pr(t, tt, 0.45))
+            if u > 0:
+                c.drawLine(ax, ay, lx, ly + (18 if ly < ay else -34), P(AT(), 0.7 * u, stroke=3))
+                c.drawCircle(ax, ay, 7, P(AT(), u))
+                label(c, txt, lx, ly, 42, u, CREAM, al, F6)
+        if textfig:
+            u = eo(pr(t, textfig[0], 0.4))
+            wv = tnum(c, textfig[1], -9999, 0, 120, CREAM, 0)
+            tnum(c, textfig[1], W / 2 + wv / 2, 190, 120, CREAM, u)
+            label(c, textfig[2], W / 2, 246, 36, 0.75 * u, CREAM, 'c', F4)
         swap_line(c, t, lines, GY + 130)
         tail(c, t, caps, foot, 1012, 1054)
     fn.__name__ = 'station'
