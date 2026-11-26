@@ -21,8 +21,13 @@ To download: click a link below while logged in to GitHub, or open the file on t
 
 Titles, descriptions, chapters, tags, thumbnails and captions for each video are in the BrandBusters upload kit.
 
+## Channel kit
+
+Everything needed to replicate the channel (playbook skill, step-by-step handbook, pipeline scripts, upload kit, thumbnails, channel art, every project's data): [BrandBusters_channel_kit_v2.zip](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/BrandBusters_channel_kit_v2.zip)
+
 ## Changes
 
+- 26 Nov 2026: channel kit v2 added (all 12 videos).
 - 26 Nov 2026: video 12 added, 14 chapters (Marriott, Hilton, Airbnb, Booking.com, Hertz, Expedia, trivago, Tripadvisor, Avis Budget, Europcar, Flight Centre, Webjet, lastminute.com, Uber).
 - 26 Nov 2026: video 11 added, 14 chapters (Pfizer, Johnson & Johnson, Merck, GSK, Purdue Pharma, Novartis, Eli Lilly, AstraZeneca, Abbott, Mylan, Teva, Valeant, Indivior, Vyera).
 - 26 Nov 2026: video 10 extended to 15:27 (v2): more detail in every chapter, about 65 new photos. The 6:38 v1 file stays on the branch.
