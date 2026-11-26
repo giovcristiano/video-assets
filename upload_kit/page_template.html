@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleep Sci-Fi upload kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, night-time, practical; a checklist Gio copies from before he uploads.
+   IDEA: the dialog boxes of a 16-bit adventure game, the same panel the videos use for their title card.
+   PICTURE: the pixel planet mascot and the real banner, thumbnails and profile picture at the top of each tab.
+   COLOUR and TYPE: the channel's own night palette in every theme (indigo sky, cream text, ice-blue edges, one warm planet orange); Press Start 2P for labels, Jost for reading.
+   LAYOUT: one column of panels up to 980px, tabs as a wrapping row of pixel buttons, art in a wrapping row. */
+:root{color-scheme:dark;--sky:#140b29;--panel:#1a0f33;--deep:#24154a;--edge:#bfe6ff;--line:#3d2275;--cream:#ffe9c4;--ink:#e9e3ff;--mute:#a99cd6;--warm:#ff9e4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;
+ background-image:radial-gradient(#bfe6ff 1px,transparent 1.5px),radial-gradient(#ffe9a8 1px,transparent 1.5px);
+ background-size:173px 151px,229px 197px;background-position:13px 29px,97px 61px}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px) 64px}
+header{display:flex;gap:18px;align-items:center;margin-bottom:26px}
+header img{width:84px;height:84px;image-rendering:pixelated;flex:none}
+h1,h2,h3,h4,.tabs a,.copy,.status,figcaption{font-family:"Press Start 2P",monospace;font-weight:400}
+h1{font-size:clamp(20px,4vw,32px);line-height:1.25;margin:0;color:var(--cream);text-shadow:3px 3px 0 #0e0820}
+.sub{margin:10px 0 0;color:var(--mute);font-size:16px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;position:sticky;top:0;z-index:2;padding:10px 0;background:var(--sky)}
+.tabs a{font-size:11px;line-height:1.4;color:var(--ink);text-decoration:none;padding:13px 14px;background:var(--panel);border:2px solid var(--line);min-height:44px;display:inline-flex;align-items:center}
+.tabs a[aria-current=true]{border-color:var(--edge);color:var(--cream);box-shadow:3px 3px 0 #0e0820}
+.tabs a:focus-visible,.copy:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.tab{display:none}.tab.on{display:block}
+.art{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:22px}
+figure{margin:0;flex:1 1 260px;background:var(--panel);border:2px solid var(--line);padding:10px}
+figure.wide{flex:2 1 420px}
+figure img{display:block;width:100%;height:auto;image-rendering:pixelated}
+img.pfp{max-width:220px;margin:0 auto;border-radius:50%}
+figcaption{font-size:9px;color:var(--mute);margin-top:10px}
+.field{background:var(--panel);border:2px solid var(--edge);padding:16px 18px;margin:0 0 16px;box-shadow:4px 4px 0 #0e0820}
+.fhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h4{font-size:11px;line-height:1.5;color:var(--cream);margin:0 0 10px;flex:1 1 auto}
+.fhead h4{margin:0}
+.note{font-size:14px;color:var(--mute)}
+.copy{font-size:10px;background:var(--deep);color:var(--edge);border:2px solid var(--edge);padding:10px 12px;min-height:44px;cursor:pointer}
+.copy.done{color:var(--sky);background:var(--edge)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;font:15px/1.55 Jost,system-ui,sans-serif;color:var(--ink);background:#120a26;padding:12px 14px;border:1px solid var(--line);max-height:420px;overflow:auto}
+p,li{max-width:70ch}
+code{font-size:15px;color:var(--edge)}
+.status{font-size:10px;line-height:1.8;color:var(--sky);background:var(--warm);padding:12px 14px;margin:0 0 18px}
+.status a{color:var(--sky);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;overflow-wrap:anywhere}
+details{margin:0 0 16px}summary{cursor:pointer;font-family:"Press Start 2P",monospace;font-size:11px;color:var(--cream);padding:14px 0;min-height:44px}
+ul.checks{list-style:none;padding:0;margin:0}ul.checks li{padding:6px 0}
+input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;margin-right:8px;accent-color:var(--warm)}
+h3{font-size:13px;color:var(--cream);margin:28px 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:2px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Press Start 2P",monospace;font-size:10px;color:var(--cream);font-weight:400}
+td.n{text-align:right;white-space:nowrap}
+ol.steps li{padding:3px 0}
+.small{font-size:15px;color:var(--mute)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}header img{width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header><img src="img/mascot.png" alt="The Sleep Sci-Fi mascot, a sleepy pixel planet">
+<div><h1>Sleep Sci-Fi upload kit</h1><p class="sub">Science to fall asleep to · voice: Theo Silk · painted pixel art</p></div></header>
+<nav class="tabs" aria-label="Kit sections">
+<a href="#channel">Channel</a><a href="#solar">Solar System (3h)</a><a href="#blackholes">Black Holes (2h)</a><a href="#moon">The Moon Is Leaving</a><a href="#template">Video template</a><a href="#production">Production</a>
+</nav>
+%%BODY%%
+</div>
+<script>
+{
+  const tabs=[...document.querySelectorAll('.tab')], links=[...document.querySelectorAll('.tabs a')];
+  const show=()=>{const id=(location.hash||'#channel').slice(1);const t=tabs.find(x=>x.id===id)||tabs[0];
+    tabs.forEach(x=>x.classList.toggle('on',x===t));links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+t.id?'true':'false'));};
+  window.addEventListener('hashchange',show);show();
+  document.addEventListener('click',async ev=>{
+    const b=ev.target.closest('.copy');if(!b)return;
+    const el=document.getElementById(b.dataset.t);if(!el)return;
+    try{await navigator.clipboard.writeText(el.textContent);}
+    catch(err){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);}
+    b.textContent='Copied';b.classList.add('done');setTimeout(()=>{b.textContent='Copy';b.classList.remove('done');},1400);
+  });
+  document.querySelectorAll('details.lazy').forEach(d=>d.addEventListener('toggle',()=>{
+    const p=d.querySelector('pre[data-src]');if(!d.open||!p||p.dataset.done)return;p.dataset.done='1';
+    fetch(p.dataset.src).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+      .then(a=>{p.textContent=a.join('\n\n')+'\n';})
+      .catch(()=>{p.textContent='The captions could not load here. Upload captions.srt from the kit folder instead.';});
+  }));
+  let saved={};try{saved=JSON.parse(localStorage.getItem('ssf-checks')||'{}');}catch(err){}
+  document.querySelectorAll('.checks input').forEach(c=>{c.checked=!!saved[c.dataset.k];
+    c.addEventListener('change',()=>{saved[c.dataset.k]=c.checked;try{localStorage.setItem('ssf-checks',JSON.stringify(saved));}catch(err){}});});
+}
+</script>
+</body>
+</html>

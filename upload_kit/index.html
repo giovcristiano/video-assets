@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sleep Sci-Fi upload kit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Press+Start+2P&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, night-time, practical; a checklist Gio copies from before he uploads.
+   IDEA: the dialog boxes of a 16-bit adventure game, the same panel the videos use for their title card.
+   PICTURE: the pixel planet mascot and the real banner, thumbnails and profile picture at the top of each tab.
+   COLOUR and TYPE: the channel's own night palette in every theme (indigo sky, cream text, ice-blue edges, one warm planet orange); Press Start 2P for labels, Jost for reading.
+   LAYOUT: one column of panels up to 980px, tabs as a wrapping row of pixel buttons, art in a wrapping row. */
+:root{color-scheme:dark;--sky:#140b29;--panel:#1a0f33;--deep:#24154a;--edge:#bfe6ff;--line:#3d2275;--cream:#ffe9c4;--ink:#e9e3ff;--mute:#a99cd6;--warm:#ff9e4a}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--sky);color:var(--ink);font:17px/1.6 Jost,system-ui,sans-serif;overflow-x:clip;
+ background-image:radial-gradient(#bfe6ff 1px,transparent 1.5px),radial-gradient(#ffe9a8 1px,transparent 1.5px);
+ background-size:173px 151px,229px 197px;background-position:13px 29px,97px 61px}
+.wrap{max-width:980px;margin:0 auto;padding:clamp(20px,4vw,48px) max(4vw,16px) 64px}
+header{display:flex;gap:18px;align-items:center;margin-bottom:26px}
+header img{width:84px;height:84px;image-rendering:pixelated;flex:none}
+h1,h2,h3,h4,.tabs a,.copy,.status,figcaption{font-family:"Press Start 2P",monospace;font-weight:400}
+h1{font-size:clamp(20px,4vw,32px);line-height:1.25;margin:0;color:var(--cream);text-shadow:3px 3px 0 #0e0820}
+.sub{margin:10px 0 0;color:var(--mute);font-size:16px}
+nav.tabs{display:flex;flex-wrap:wrap;gap:10px;margin:0 0 26px;position:sticky;top:0;z-index:2;padding:10px 0;background:var(--sky)}
+.tabs a{font-size:11px;line-height:1.4;color:var(--ink);text-decoration:none;padding:13px 14px;background:var(--panel);border:2px solid var(--line);min-height:44px;display:inline-flex;align-items:center}
+.tabs a[aria-current=true]{border-color:var(--edge);color:var(--cream);box-shadow:3px 3px 0 #0e0820}
+.tabs a:focus-visible,.copy:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid var(--warm);outline-offset:2px}
+.tab{display:none}.tab.on{display:block}
+.art{display:flex;flex-wrap:wrap;gap:16px;margin-bottom:22px}
+figure{margin:0;flex:1 1 260px;background:var(--panel);border:2px solid var(--line);padding:10px}
+figure.wide{flex:2 1 420px}
+figure img{display:block;width:100%;height:auto;image-rendering:pixelated}
+img.pfp{max-width:220px;margin:0 auto;border-radius:50%}
+figcaption{font-size:9px;color:var(--mute);margin-top:10px}
+.field{background:var(--panel);border:2px solid var(--edge);padding:16px 18px;margin:0 0 16px;box-shadow:4px 4px 0 #0e0820}
+.fhead{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+h4{font-size:11px;line-height:1.5;color:var(--cream);margin:0 0 10px;flex:1 1 auto}
+.fhead h4{margin:0}
+.note{font-size:14px;color:var(--mute)}
+.copy{font-size:10px;background:var(--deep);color:var(--edge);border:2px solid var(--edge);padding:10px 12px;min-height:44px;cursor:pointer}
+.copy.done{color:var(--sky);background:var(--edge)}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;margin:12px 0 0;font:15px/1.55 Jost,system-ui,sans-serif;color:var(--ink);background:#120a26;padding:12px 14px;border:1px solid var(--line);max-height:420px;overflow:auto}
+p,li{max-width:70ch}
+code{font-size:15px;color:var(--edge)}
+.status{font-size:10px;line-height:1.8;color:var(--sky);background:var(--warm);padding:12px 14px;margin:0 0 18px}
+.status a{color:var(--sky);text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:3px;overflow-wrap:anywhere}
+details{margin:0 0 16px}summary{cursor:pointer;font-family:"Press Start 2P",monospace;font-size:11px;color:var(--cream);padding:14px 0;min-height:44px}
+ul.checks{list-style:none;padding:0;margin:0}ul.checks li{padding:6px 0}
+input[type=checkbox]{width:20px;height:20px;vertical-align:-4px;margin-right:8px;accent-color:var(--warm)}
+h3{font-size:13px;color:var(--cream);margin:28px 0 12px}
+table{width:100%;border-collapse:collapse;background:var(--panel);border:2px solid var(--line)}
+th,td{text-align:left;padding:10px 12px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-family:"Press Start 2P",monospace;font-size:10px;color:var(--cream);font-weight:400}
+td.n{text-align:right;white-space:nowrap}
+ol.steps li{padding:3px 0}
+.small{font-size:15px;color:var(--mute)}
+@media(max-width:600px){table{font-size:14px}.stack thead{display:none}.stack tr{display:grid;padding-block:10px}.stack td{display:flow-root;border:0;padding:3px 0;padding-inline-start:8em;text-align:start}.stack td::before{content:attr(data-l);float:inline-start;width:7.5em;margin-inline-start:-8em;white-space:normal;color:var(--mute)}.stack td:empty{display:none}header img{width:64px;height:64px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+<script>new MutationObserver(()=>{for(const c of document.querySelectorAll('.stack td:not([data-l])')){let i=0,p=c;while(p=p.previousElementSibling)i+=p.colSpan;c.dataset.l=c.closest('table').rows[0].cells[i]?.textContent||''}}).observe(document,{childList:true,subtree:true})</script>
+</head>
+<body>
+<div class="wrap">
+<header><img src="img/mascot.png" alt="The Sleep Sci-Fi mascot, a sleepy pixel planet">
+<div><h1>Sleep Sci-Fi upload kit</h1><p class="sub">Science to fall asleep to · voice: Theo Silk · painted pixel art</p></div></header>
+<nav class="tabs" aria-label="Kit sections">
+<a href="#channel">Channel</a><a href="#solar">Solar System (3h)</a><a href="#blackholes">Black Holes (2h)</a><a href="#moon">The Moon Is Leaving</a><a href="#template">Video template</a><a href="#production">Production</a>
+</nav>
+
+<section id="channel" class="tab">
+  <div class="art"><figure><img src="img/profile.png" alt="Profile picture: logo 28, a pixel-art sleepy ringed planet" class="pfp"><figcaption>Profile picture (logo 28)</figcaption></figure>
+  <figure class="wide"><img src="img/banner.png" alt="Pixel banner with the planet, SLEEP SCI-FI and the tagline"><figcaption>Banner, 2560x1440</figcaption></figure></div>
+  <div class="field"><div class="fhead"><h4>Channel name</h4><button class="copy" data-t="channel-name">Copy</button></div><pre id="channel-name">Sleep Sci-Fi</pre></div>
+  <div class="field"><div class="fhead"><h4>Handle</h4><span class="note">not checked for availability</span><button class="copy" data-t="handle">Copy</button></div><pre id="handle">@SleepSciFi</pre></div>
+  <div class="field"><div class="fhead"><h4>Channel description</h4><span class="note">548 of 1,000 characters</span><button class="copy" data-t="channel-description">Copy</button></div><pre id="channel-description">Science to fall asleep to.
+
+Sleep Sci-Fi is a quiet place for curious minds at the end of the day. Each video is a long, slow journey through space and science: how the Moon was born, what lies inside a black hole, the strange weather of other worlds. A calm British narrator tells it gently over hand-animated pixel-art scenes and soft ambient music, so you can learn something wonderful and drift off whenever you&#x27;re ready.
+
+Put it on, turn the lights down, and let the universe tell you a bedtime story.
+
+New sleep stories regularly. Sleep well.</pre></div>
+  <div class="field"><div class="fhead"><h4>Channel keywords</h4><button class="copy" data-t="channel-keywords">Copy</button></div><pre id="channel-keywords">&quot;science to fall asleep to&quot; &quot;sleep science&quot; &quot;sleepy science&quot; &quot;space facts for sleep&quot; &quot;bedtime stories for adults&quot; &quot;relaxing documentary&quot; &quot;fall asleep fast&quot; &quot;sleep stories&quot; &quot;calm narration&quot; &quot;space documentary&quot; &quot;astronomy for sleep&quot; &quot;pixel art&quot; &quot;ambient space music&quot; &quot;boring science to sleep&quot; &quot;sleep podcast&quot;</pre></div>
+  <div class="field"><div class="fhead"><h4>Description footer (upload defaults)</h4><button class="copy" data-t="description-footer-upload-defaults">Copy</button></div><pre id="description-footer-upload-defaults">ABOUT SLEEP SCI-FI
+Science to fall asleep to. Long, gentle journeys through space and science, told slowly by a calm narrator over hand-animated pixel-art scenes and soft ambient music. Subscribe for new sleep stories, and sleep well.
+
+CREDITS AND DISCLAIMER
+Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA or any space agency.</pre></div>
+  <div class="field"><div class="fhead"><h4>Playlists</h4><button class="copy" data-t="playlists">Copy</button></div><pre id="playlists">Sleepy Space
+Sleepy Universe
+Sleepy Earth
+Short Sleep Stories</pre></div>
+  <div class="field"><h4>Upload defaults</h4><p>Category Education · Language English (United Kingdom) · Standard YouTube licence · Comments on, holding potentially inappropriate ones for review.</p></div>
+</section>
+
+<section id="solar" class="tab">
+  <p class="status">Ready to upload: 3:00:00, 2560x1440, Theo Silk. Narration ends at 2:48:43; quiet music to the end. This is v2: every sentence re-cut at its real end (v1 had 244 sentences cut one clause off); captions and chapters below are the new ones. The video file (2.06 GB) is on GitHub: <a href="https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-1-journey-through-the-solar-system-3-hours-v2.mp4">download it</a> (log in to GitHub first) or open the <a href="https://github.com/giovcristiano/video-assets/tree/sleep-scifi-masters">sleep-scifi-masters branch</a>.</p>
+  <div class="art"><figure><img src="img/solar_thumb_A.jpg" alt="Thumbnail A: THE SOLAR SYSTEM over Saturn, 3 HOURS TO SLEEP"><figcaption>Thumbnail A</figcaption></figure>
+  <figure><img src="img/solar_thumb_B.jpg" alt="Thumbnail B: EVERY PLANET, SLOWLY over Jupiter rising above Europa, 3 HOURS"><figcaption>Thumbnail B</figcaption></figure></div>
+  <div class="field"><div class="fhead"><h4>Solar title A (main)</h4><span class="note">88 characters</span><button class="copy" data-t="solar-title-a-main">Copy</button></div><pre id="solar-title-a-main">3 Hours of Solar System Facts to Fall Asleep To | A Slow Journey From the Sun to Voyager</pre></div><div class="field"><div class="fhead"><h4>Solar title B (search)</h4><span class="note">81 characters</span><button class="copy" data-t="solar-title-b-search">Copy</button></div><pre id="solar-title-b-search">Fall Asleep to a Journey Through the Solar System | 3 Hours of Calm Space Science</pre></div><div class="field"><div class="fhead"><h4>Solar title C (curious)</h4><span class="note">88 characters</span><button class="copy" data-t="solar-title-c-curious">Copy</button></div><pre id="solar-title-c-curious">A Message Sent Tonight Won&#x27;t Reach Voyager 1 Until Tomorrow | 3 Hours of Space for Sleep</pre></div><div class="field"><div class="fhead"><h4>Solar title Spare 1</h4><span class="note">69 characters</span><button class="copy" data-t="solar-title-spare-1">Copy</button></div><pre id="solar-title-spare-1">Every Planet, Told Slowly | 3 Hours of Relaxing Space Facts for Sleep</pre></div><div class="field"><div class="fhead"><h4>Solar title Spare 2</h4><span class="note">86 characters</span><button class="copy" data-t="solar-title-spare-2">Copy</button></div><pre id="solar-title-spare-2">From the Sun to the Oort Cloud | Sleepy Space Science for a Deep, Calm Sleep (3 Hours)</pre></div>
+  <div class="field"><div class="fhead"><h4>Solar description</h4><span class="note">2457 of 5,000 bytes</span><button class="copy" data-t="solar-description">Copy</button></div><pre id="solar-description">Tonight, we drift slowly through our whole solar system, from the quiet heart of the Sun to the cold edge where Voyager 1 is still travelling. In November 2026 it became the first spacecraft ever to reach a full light-day from home.
+
+Get comfortable and let the planets go by: how the Sun was born, the slow strange sunrises of Mercury, cloud-wrapped Venus, the blue Earth and its drifting Moon, the blue sunsets of Mars, the giants and their moons, the frozen heart of Pluto, comets, visitors from other stars, and the long quiet road out to the Oort Cloud. The narration ends at 2:48:43; soft music carries on to the three-hour mark so nothing wakes you.
+
+CHAPTERS
+0:00 Welcome
+1:41 The Sun
+16:21 Mercury
+25:55 Venus
+37:24 Earth
+52:40 The Moon
+1:05:22 Mars
+1:20:42 The Asteroid Belt
+1:27:18 Jupiter
+1:45:47 Saturn
+2:03:01 Uranus
+2:13:04 Neptune
+2:22:53 Pluto and the Kuiper Belt
+2:33:22 The Edge of the Solar System
+2:47:04 Goodnight
+2:48:51 Quiet music to the end
+
+ABOUT SLEEP SCI-FI
+Science to fall asleep to. Long, gentle journeys through space and science, told slowly by a calm narrator over hand-animated pixel-art scenes and soft ambient music. Subscribe for new sleep stories, and sleep well.
+
+SOURCES
+NASA Science, Our Solar System: science.nasa.gov/solar-system
+NASA, Voyager: science.nasa.gov/mission/voyager
+NASA, Parker Solar Probe: science.nasa.gov/mission/parker-solar-probe
+ESA, BepiColombo: esa.int/Science_Exploration/Space_Science/BepiColombo
+NASA, Artemis II: nasa.gov/mission/artemis-ii
+NASA, Mars 2020 Perseverance (Cheyava Falls): science.nasa.gov/mission/mars-2020-perseverance
+NASA, Europa Clipper: science.nasa.gov/mission/europa-clipper
+ESA, Juice: esa.int/Science_Exploration/Space_Science/Juice
+NASA, Cassini: science.nasa.gov/mission/cassini
+NASA, New Horizons: science.nasa.gov/mission/new-horizons
+NASA, Comet 3I/ATLAS: science.nasa.gov/solar-system/comets/3i-atlas
+Irwin et al. 2024, Monthly Notices of the Royal Astronomical Society (the true colours of Uranus and Neptune)
+Constantinou et al. 2024, Nature Astronomy (a dry interior for Venus)
+Jasinski et al. 2024, Nature Astronomy (Voyager 2 at Uranus during a solar wind event)
+
+CREDITS AND DISCLAIMER
+Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA or any space agency.
+
+#sleep #space #solarsystem</pre></div>
+  <div class="field"><div class="fhead"><h4>Solar tags</h4><span class="note">404 of 500 characters</span><button class="copy" data-t="solar-tags">Copy</button></div><pre id="solar-tags">solar system for sleep, the solar system, planets, journey through the solar system, space facts to fall asleep to, voyager 1, one light day, saturn rings, jupiter, pluto, oort cloud, the sun, science to fall asleep to, sleep science, sleepy science, fall asleep fast, bedtime stories for adults, relaxing space documentary, calm narration, sleep documentary, pixel art, ambient sleep music, sleep sci-fi</pre></div>
+  <div class="field"><div class="fhead"><h4>Solar chapters</h4><button class="copy" data-t="solar-chapters">Copy</button></div><pre id="solar-chapters">0:00 Welcome
+1:41 The Sun
+16:21 Mercury
+25:55 Venus
+37:24 Earth
+52:40 The Moon
+1:05:22 Mars
+1:20:42 The Asteroid Belt
+1:27:18 Jupiter
+1:45:47 Saturn
+2:03:01 Uranus
+2:13:04 Neptune
+2:22:53 Pluto and the Kuiper Belt
+2:33:22 The Edge of the Solar System
+2:47:04 Goodnight
+2:48:51 Quiet music to the end</pre></div>
+  <div class="field"><div class="fhead"><h4>Solar pinned comment</h4><button class="copy" data-t="solar-pinned-comment">Copy</button></div><pre id="solar-pinned-comment">Where did you drift off tonight: the Sun, Saturn&#x27;s rings, or somewhere out past Neptune? Tell me where you&#x27;d like to travel next. Sleep well.</pre></div>
+  <details class="lazy"><summary>Captions (.srt, 2,098 cues; upload the file captions.srt from the kit folder)</summary><div class="field"><div class="fhead"><h4>solar captions.srt</h4><button class="copy" data-t="solar-captions-srt">Copy</button></div><pre id="solar-captions-srt" data-src="data/solar_captions.json">Loading the captions…</pre></div></details>
+  <div class="field"><h4>Studio checklist</h4><ul class="checks"><li><label><input type="checkbox" data-k="s0"> Made for kids: No</label></li><li><label><input type="checkbox" data-k="s1"> Altered or synthetic content: No</label></li><li><label><input type="checkbox" data-k="s2"> Category: Education</label></li><li><label><input type="checkbox" data-k="s3"> Language: English (United Kingdom)</label></li><li><label><input type="checkbox" data-k="s4"> Captions: upload captions.srt</label></li><li><label><input type="checkbox" data-k="s5"> Paid promotion: No</label></li><li><label><input type="checkbox" data-k="s6"> Cards: none</label></li><li><label><input type="checkbox" data-k="s7"> End screen: last 20 seconds, subscribe + best for viewer, on the right</label></li><li><label><input type="checkbox" data-k="s8"> Thumbnail A set (test B in Studio&#x27;s Test &amp; Compare)</label></li><li><label><input type="checkbox" data-k="s9"> Pinned comment posted</label></li></ul></div>
+</section>
+
+<section id="blackholes" class="tab">
+  <p class="status">Ready to upload: 2:00:00, 2560x1440, Theo Silk. Narration ends at 1:49:28; quiet music to the end. The video file (1.75 GB) is on GitHub: <a href="https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4">download it</a> (log in to GitHub first) or open the <a href="https://github.com/giovcristiano/video-assets/tree/sleep-scifi-masters">sleep-scifi-masters branch</a>.</p>
+  <div class="art"><figure><img src="img/bh_thumb_A.jpg" alt="Thumbnail A: BLACK HOLES beside a glowing black hole, 2 HOURS TO FALL ASLEEP TO"><figcaption>Thumbnail A</figcaption></figure>
+  <figure><img src="img/bh_thumb_B.jpg" alt="Thumbnail B: FALLING GENTLY beside a black hole's bright ring, 2 HOURS OF BLACK HOLES"><figcaption>Thumbnail B</figcaption></figure></div>
+  <div class="field"><div class="fhead"><h4>Black holes title A (main)</h4><span class="note">93 characters</span><button class="copy" data-t="black-holes-title-a-main">Copy</button></div><pre id="black-holes-title-a-main">2 Hours of Black Hole Facts to Fall Asleep To | A Slow Journey to the Darkest Places in Space</pre></div><div class="field"><div class="fhead"><h4>Black holes title B (search)</h4><span class="note">68 characters</span><button class="copy" data-t="black-holes-title-b-search">Copy</button></div><pre id="black-holes-title-b-search">Fall Asleep to Black Holes | 2 Hours of Calm Space Science for Sleep</pre></div><div class="field"><div class="fhead"><h4>Black holes title C (curious)</h4><span class="note">89 characters</span><button class="copy" data-t="black-holes-title-c-curious">Copy</button></div><pre id="black-holes-title-c-curious">Squeeze the Earth to the Size of a Marble and It Becomes a Black Hole | 2 Hours for Sleep</pre></div><div class="field"><div class="fhead"><h4>Black holes title Spare 1</h4><span class="note">68 characters</span><button class="copy" data-t="black-holes-title-spare-1">Copy</button></div><pre id="black-holes-title-spare-1">Black Holes, Told Slowly | 2 Hours of Relaxing Space Facts for Sleep</pre></div><div class="field"><div class="fhead"><h4>Black holes title Spare 2</h4><span class="note">82 characters</span><button class="copy" data-t="black-holes-title-spare-2">Copy</button></div><pre id="black-holes-title-spare-2">From Dark Stars to the Last Light in the Universe | Sleepy Space Science (2 Hours)</pre></div>
+  <div class="field"><div class="fhead"><h4>Black holes description</h4><span class="note">2662 of 5,000 bytes</span><button class="copy" data-t="black-holes-description">Copy</button></div><pre id="black-holes-description">Tonight, we drift slowly towards the darkest places in the universe. Squeeze the whole Earth down to the size of a marble and it would become a black hole: nothing about its weight would change, but not even light could climb away from it.
+
+Get comfortable and let the night unfold: an English clergyman imagining dark stars by candlelight in 1783, how giant stars collapse, the black holes we found by the stars that circle them, the quiet giant at the heart of our galaxy, the first pictures of a black hole&#x27;s shadow, the ripples in space from two black holes meeting, Hawking&#x27;s faint glow, and the very long night at the end of time. The narration ends at 1:49:28; soft music carries on to the two-hour mark so nothing wakes you.
+
+CHAPTERS
+0:00 Welcome
+2:11 What Is a Black Hole
+11:53 How Stars Become Black Holes
+22:57 Finding the Invisible
+35:32 The Heart of Our Galaxy
+45:42 Giants in Other Galaxies
+56:40 Seeing a Shadow
+1:07:00 Ripples in Space
+1:15:56 Falling In, Gently
+1:29:31 Not Quite Black
+1:39:09 The Long Night
+1:46:57 Goodnight
+1:49:36 Quiet music to the end
+
+ABOUT SLEEP SCI-FI
+Science to fall asleep to. Long, gentle journeys through space and science, told slowly by a calm narrator over hand-animated pixel-art scenes and soft ambient music. Subscribe for new sleep stories, and sleep well.
+
+SOURCES
+NASA Science, Black Holes: science.nasa.gov/universe/black-holes
+Event Horizon Telescope (M87* in 2019, Sagittarius A* in 2022): eventhorizontelescope.org
+ESO, the star S2 near the black hole at the centre of the Milky Way (2018): eso.org/public/news/eso1825
+ESO, Gaia BH3, the most massive stellar black hole in our galaxy (2024): eso.org/public/news/eso2408
+LIGO, gravitational waves detected 100 years after Einstein&#x27;s prediction (2016): ligo.caltech.edu/news/ligo20160211
+NASA Chandra and Webb, the black hole in the early galaxy UHZ1 (2023): chandra.harvard.edu/photo/2023/uhz1
+The Nobel Prize in Physics 2017 and 2020: nobelprize.org
+Michell 1784, Philosophical Transactions of the Royal Society (dark stars)
+Schmidt 1963, Nature (the quasar 3C 273)
+Hawking 1974, Nature (black holes give off a faint glow)
+Miller-Jones et al. 2021, Science (the mass and distance of Cygnus X-1)
+El-Badry et al. 2023, Monthly Notices of the Royal Astronomical Society (Gaia BH1)
+Gaia Collaboration, Panuzzo et al. 2024, Astronomy and Astrophysics (Gaia BH3)
+
+CREDITS AND DISCLAIMER
+Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA, ESO or any space agency.
+
+#sleep #space #blackholes</pre></div>
+  <div class="field"><div class="fhead"><h4>Black holes tags</h4><span class="note">416 of 500 characters</span><button class="copy" data-t="black-holes-tags">Copy</button></div><pre id="black-holes-tags">black holes for sleep, black holes, space facts to fall asleep to, event horizon, sagittarius a*, m87, event horizon telescope, hawking radiation, gravitational waves, ligo, cygnus x-1, gaia bh3, quasars, science to fall asleep to, sleep science, sleepy science, fall asleep fast, bedtime stories for adults, relaxing space documentary, calm narration, sleep documentary, pixel art, ambient sleep music, sleep sci-fi</pre></div>
+  <div class="field"><div class="fhead"><h4>Black holes chapters</h4><button class="copy" data-t="black-holes-chapters">Copy</button></div><pre id="black-holes-chapters">0:00 Welcome
+2:11 What Is a Black Hole
+11:53 How Stars Become Black Holes
+22:57 Finding the Invisible
+35:32 The Heart of Our Galaxy
+45:42 Giants in Other Galaxies
+56:40 Seeing a Shadow
+1:07:00 Ripples in Space
+1:15:56 Falling In, Gently
+1:29:31 Not Quite Black
+1:39:09 The Long Night
+1:46:57 Goodnight
+1:49:36 Quiet music to the end</pre></div>
+  <div class="field"><div class="fhead"><h4>Black holes pinned comment</h4><button class="copy" data-t="black-holes-pinned-comment">Copy</button></div><pre id="black-holes-pinned-comment">Where did you drift off tonight: John Michell&#x27;s dark stars, the stars racing round the heart of our galaxy, or the long quiet night at the end of time? Tell me where you&#x27;d like to travel next. Sleep well.</pre></div>
+  <details class="lazy"><summary>Captions (.srt, 1,420 cues; upload the file captions.srt from the kit folder)</summary><div class="field"><div class="fhead"><h4>black holes captions.srt</h4><button class="copy" data-t="bh-captions-srt">Copy</button></div><pre id="bh-captions-srt" data-src="data/blackholes_captions.json">Loading the captions…</pre></div></details>
+  <div class="field"><h4>Studio checklist</h4><ul class="checks"><li><label><input type="checkbox" data-k="b0"> Made for kids: No</label></li><li><label><input type="checkbox" data-k="b1"> Altered or synthetic content: No</label></li><li><label><input type="checkbox" data-k="b2"> Category: Education</label></li><li><label><input type="checkbox" data-k="b3"> Language: English (United Kingdom)</label></li><li><label><input type="checkbox" data-k="b4"> Captions: upload captions.srt</label></li><li><label><input type="checkbox" data-k="b5"> Paid promotion: No</label></li><li><label><input type="checkbox" data-k="b6"> Cards: none</label></li><li><label><input type="checkbox" data-k="b7"> End screen: last 20 seconds, subscribe + best for viewer, on the right</label></li><li><label><input type="checkbox" data-k="b8"> Thumbnail A set (test B in Studio&#x27;s Test &amp; Compare)</label></li><li><label><input type="checkbox" data-k="b9"> Pinned comment posted</label></li></ul></div>
+</section>
+
+<section id="moon" class="tab">
+  <p class="status">Worked example: the 3-minute test, made with the stand-in voice. Re-voice with Theo before uploading anything.</p>
+  <div class="art"><figure><img src="img/thumb_A.jpg" alt="Thumbnail A: THE MOON IS LEAVING over a moonlit ocean"><figcaption>Thumbnail A</figcaption></figure>
+  <figure><img src="img/thumb_B.jpg" alt="Thumbnail B: IT'S SLOWLY LEAVING US beside the full Moon"><figcaption>Thumbnail B</figcaption></figure></div>
+  <div class="field"><div class="fhead"><h4>Title A (main)</h4><span class="note">57 characters</span><button class="copy" data-t="title-a-main">Copy</button></div><pre id="title-a-main">The Moon Is Slowly Leaving Us | Science to Fall Asleep To</pre></div><div class="field"><div class="fhead"><h4>Title B (search)</h4><span class="note">67 characters</span><button class="copy" data-t="title-b-search">Copy</button></div><pre id="title-b-search">Fall Asleep to the Story of the Moon | Calm Space Science for Sleep</pre></div><div class="field"><div class="fhead"><h4>Title C (curious)</h4><span class="note">63 characters</span><button class="copy" data-t="title-c-curious">Copy</button></div><pre id="title-c-curious">Why the Moon Is Drifting Away From Earth | Sleepy Space Science</pre></div><div class="field"><div class="fhead"><h4>Title Spare 1</h4><span class="note">67 characters</span><button class="copy" data-t="title-spare-1">Copy</button></div><pre id="title-spare-1">The Moon Was Born From a Collision | Relaxing Space Facts for Sleep</pre></div><div class="field"><div class="fhead"><h4>Title Spare 2</h4><span class="note">70 characters</span><button class="copy" data-t="title-spare-2">Copy</button></div><pre id="title-spare-2">Footprints That Last a Million Years | The Moon, Told Slowly for Sleep</pre></div>
+  <div class="field"><div class="fhead"><h4>Description</h4><button class="copy" data-t="description">Copy</button></div><pre id="description">Four and a half billion years ago, a world the size of Mars crashed into the young Earth. From the wreckage, the Moon was born, and it has been slowly drifting away from us ever since.
+
+Get comfortable and drift off to the story of our Moon: how it formed, why we only ever see one face, the footprints that could last for millions of years, and why it moves about 3.8 centimetres further from us every year.
+
+CHAPTERS
+0:00 The Moon is leaving
+0:04 A world called Theia
+0:40 When the Moon was close
+1:04 The face we always see
+1:34 Footprints that last
+2:09 The Moon is drifting away
+2:42 Still here, for now
+
+ABOUT SLEEP SCI-FI
+Science to fall asleep to. Long, gentle journeys through space and science, told slowly by a calm narrator over hand-animated pixel-art scenes and soft ambient music. Subscribe for new sleep stories, and sleep well.
+
+SOURCES
+NASA Science, Earth&#x27;s Moon: science.nasa.gov/moon
+NASA, Apollo lunar laser ranging retroreflectors
+
+CREDITS AND DISCLAIMER
+Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA or any space agency.
+
+#sleep #space #science</pre></div>
+  <div class="field"><div class="fhead"><h4>Tags</h4><span class="note">327 of 500 characters</span><button class="copy" data-t="tags">Copy</button></div><pre id="tags">science to fall asleep to, sleep science, sleepy science, fall asleep fast, the moon, moon facts, why is the moon moving away, theia, giant impact, how the moon formed, space facts for sleep, bedtime stories for adults, relaxing space documentary, calm narration, sleep documentary, pixel art, ambient sleep music, sleep sci-fi</pre></div>
+  <div class="field"><div class="fhead"><h4>Chapters</h4><button class="copy" data-t="chapters">Copy</button></div><pre id="chapters">0:00 The Moon is leaving
+0:04 A world called Theia
+0:40 When the Moon was close
+1:04 The face we always see
+1:34 Footprints that last
+2:09 The Moon is drifting away
+2:42 Still here, for now</pre></div>
+  <div class="field"><div class="fhead"><h4>Pinned comment</h4><button class="copy" data-t="pinned-comment">Copy</button></div><pre id="pinned-comment">What should we drift through next: a black hole, the deep ocean, or the edge of the universe? Tell me below. Sleep well.</pre></div>
+  <details><summary>Captions (.srt)</summary><div class="field"><div class="fhead"><h4>captions.srt</h4><button class="copy" data-t="captions-srt">Copy</button></div><pre id="captions-srt">1
+00:00:04,600 --&gt; 00:00:10,078
+Four and a half billion years ago, the
+Earth was young, and it was not alone.
+
+2
+00:00:11,278 --&gt; 00:00:14,296
+Another world, about the size of Mars, was
+
+3
+00:00:14,296 --&gt; 00:00:17,314
+travelling on a path that crossed our own.
+
+4
+00:00:18,514 --&gt; 00:00:20,570
+Scientists call it Theia.
+
+5
+00:00:21,870 --&gt; 00:00:26,382
+When the two collided, the impact melted
+the surface of both
+
+6
+00:00:26,382 --&gt; 00:00:30,593
+worlds, and threw a vast ring of molten
+rock into orbit.
+
+7
+00:00:31,893 --&gt; 00:00:34,935
+Slowly, that glowing ring came together.
+
+8
+00:00:35,935 --&gt; 00:00:38,529
+And from it, the Moon was born.
+
+9
+00:00:40,929 --&gt; 00:00:45,582
+In those early days, the Moon was much
+closer than it is now.
+
+10
+00:00:46,682 --&gt; 00:00:51,512
+Seen from the young Earth, it would have
+filled a huge part of the sky.
+
+11
+00:00:52,612 --&gt; 00:00:55,519
+The tides it raised were enormous.
+
+12
+00:00:56,519 --&gt; 00:00:59,900
+And the Earth itself spun much faster, so
+a
+
+13
+00:00:59,900 --&gt; 00:01:03,123
+whole day lasted only a handful of hours.
+
+14
+00:01:05,523 --&gt; 00:01:10,771
+Over billions of years, the Earth and the
+Moon have slowly shaped each other.
+
+15
+00:01:11,871 --&gt; 00:01:15,607
+The Earth&#x27;s pull has slowed the Moon&#x27;s
+spin, until
+
+16
+00:01:15,607 --&gt; 00:01:19,118
+it turns exactly once for every trip
+around us.
+
+17
+00:01:20,318 --&gt; 00:01:23,736
+That&#x27;s why, no matter where you are, or
+what night
+
+18
+00:01:23,736 --&gt; 00:01:26,607
+you look up, you always see the same face.
+
+19
+00:01:27,707 --&gt; 00:01:32,580
+The far side is always turned away,
+quietly facing the stars.
+
+20
+00:01:34,980 --&gt; 00:01:38,400
+There is no wind on the Moon, and no rain.
+
+21
+00:01:39,500 --&gt; 00:01:43,205
+So the footprints left by astronauts more
+than fifty
+
+22
+00:01:43,205 --&gt; 00:01:46,768
+years ago are still there, just as they
+were made.
+
+23
+00:01:47,868 --&gt; 00:01:51,028
+Unless a tiny meteorite happens to land on
+
+24
+00:01:51,028 --&gt; 00:01:54,264
+one, they could last for millions of
+years.
+
+25
+00:01:55,564 --&gt; 00:01:59,550
+The astronauts left small mirrors behind
+as well.
+
+26
+00:02:00,550 --&gt; 00:02:04,552
+Even now, observatories on Earth fire
+lasers at them,
+
+27
+00:02:04,552 --&gt; 00:02:08,101
+and time how long the light takes to come
+back.
+
+28
+00:02:10,301 --&gt; 00:02:15,024
+And those measurements tell us something
+gentle, and a little strange.
+
+29
+00:02:16,224 --&gt; 00:02:18,195
+The Moon is leaving.
+
+30
+00:02:19,695 --&gt; 00:02:24,448
+Very slowly. About three point eight
+centimetres every year.
+
+31
+00:02:25,348 --&gt; 00:02:28,976
+Roughly as fast as your fingernails grow.
+
+32
+00:02:30,176 --&gt; 00:02:35,840
+In around six hundred million years, it
+will be too far away to cover the Sun
+
+33
+00:02:35,840 --&gt; 00:02:40,694
+completely, and the last total eclipse
+will pass across the Earth.
+
+34
+00:02:43,294 --&gt; 00:02:45,598
+But for now, it&#x27;s still here.
+
+35
+00:02:46,798 --&gt; 00:02:51,553
+Lighting the oceans. Pulling the tides in,
+and letting them go.
+
+36
+00:02:52,753 --&gt; 00:02:57,526
+Keeping us company, the way it has on
+every night there has ever been.
+
+37
+00:02:59,126 --&gt; 00:03:03,809
+So let your breathing slow, and let the
+Moon keep watch for a while.</pre></div></details>
+  <div class="field"><h4>Studio checklist</h4><ul class="checks"><li><label><input type="checkbox" data-k="0"> Made for kids: No</label></li><li><label><input type="checkbox" data-k="1"> Altered or synthetic content: No</label></li><li><label><input type="checkbox" data-k="2"> Category: Education</label></li><li><label><input type="checkbox" data-k="3"> Language: English (United Kingdom)</label></li><li><label><input type="checkbox" data-k="4"> Captions: upload captions.srt</label></li><li><label><input type="checkbox" data-k="5"> Paid promotion: No</label></li><li><label><input type="checkbox" data-k="6"> Cards: none</label></li><li><label><input type="checkbox" data-k="7"> End screen: last 20 seconds, subscribe + best for viewer, on the right</label></li><li><label><input type="checkbox" data-k="8"> Thumbnail A set (test B in Studio&#x27;s Test &amp; Compare)</label></li><li><label><input type="checkbox" data-k="9"> Pinned comment posted</label></li></ul></div>
+</section>
+
+<section id="template" class="tab">
+  <p>Every video gets a folder like <code>upload_kit/the-moon-is-leaving/</code>: two thumbnails, titles (A main, B search, C curious, 2 spares), description, tags, chapters, captions and a pinned comment.</p>
+  <div class="field"><h4>Title formulas</h4><ul>
+   <li>&lt;N&gt; Hours of &lt;Topic&gt; Facts to Fall Asleep To</li><li>Fall Asleep to &lt;the Story of X&gt; | Calm Space Science for Sleep</li>
+   <li>&lt;A curious fact, stated&gt; | Science to Fall Asleep To</li><li>The Most &lt;Calming / Mysterious&gt; &lt;Places / Facts&gt; in the Universe | Sleepy Science</li></ul>
+   <p>Put the length in long titles: sleepers choose by length. Titles stay under 100 characters.</p></div>
+  <div class="field"><h4>Thumbnails</h4><ul><li>One painted still, crisp, subject large and bright.</li><li>Two lines of pixel text, at most 4 words each, on the calm left side.</li><li>Mascot and SLEEP SCI-FI top left; nothing bottom right.</li><li>Optional small third line ("3 HOURS"). Every number must be in the script.</li></ul></div>
+  <div class="field"><h4>Description, in order</h4><ol><li>Two-line hook in the narrator's calm voice</li><li>What the video covers</li><li>CHAPTERS (from 0:00, at least 10 seconds apart)</li><li>The footer (ABOUT + CREDITS AND DISCLAIMER)</li><li>SOURCES</li><li>#sleep #space #science</li></ol></div>
+  <div class="field"><div class="fhead"><h4>Tag base list</h4><span class="note">add after the video&#x27;s own tags; 500 characters in total</span><button class="copy" data-t="tag-base-list">Copy</button></div><pre id="tag-base-list">science to fall asleep to, sleep science, sleepy science, fall asleep fast, space facts for sleep, bedtime stories for adults, relaxing space documentary, calm narration, sleep documentary, pixel art, ambient sleep music, sleep sci-fi</pre></div>
+  <div class="field"><h4>End screen and cards</h4><p>End screen in the last 20 seconds: subscribe + best for viewer, on the right. No cards: nothing pops up while someone is falling asleep.</p></div>
+</section>
+
+<section id="production" class="tab">
+  <table class="stack"><thead><tr><th>Locked</th><th>Decision</th></tr></thead><tbody><tr><td>Name</td><td>Sleep Sci-Fi</td></tr><tr><td>Look</td><td>Painted 16-bit pixel-art stills (earnd style), animated in code</td></tr><tr><td>Voice</td><td>Theo Silk, British Deep Sleep &amp; Calm (ElevenLabs UmQN7jS1Ee8B1czsUtQh, eleven_v4)</td></tr><tr><td>Length</td><td>2 to 3 hours per real video</td></tr><tr><td>Profile picture</td><td>Logo 28, the pixel sleepy planet</td></tr><tr><td>Banner</td><td>The matching pixel banner</td></tr><tr><td>Music</td><td>Original ambient pads made in code</td></tr></tbody></table>
+  <h3>Making a video</h3><ol class="steps"><li>Pick the topic (vast, slow, wonderful) and research it</li><li>Write the script: title card, intro, about 100 segments of about 200 words, outro</li><li>Fact-check every number; list the sources</li><li>Plan the scenes: reuse library stills, prompt the new ones (PROMPTS.md)</li><li>Generate the stills (190 credits each), look at every one</li><li>Generate Theo&#x27;s narration in as few long parts as possible; tell Gio the cost</li><li>Find every sentence end from a speech recogniser&#x27;s word times (qc/asr_words.py), then lengthen the pauses to about 120 words a minute</li><li>Build the pad and mix (about 16 dB under the voice)</li><li>Render: scene loops (px/pxlong.py), then head, tails and the join (solar/build.py), 2560x1440</li><li>QC: every word against the script (qc/content_check.py), every sentence start and end (qc/boundary_check.py), seams, black frames, levels (qc/video_qc.py); say what you could not check (by ear)</li><li>Thumbnails A and B, upload kit folder, update this page and the kit zip</li></ol>
+  <h3>ElevenLabs credits</h3><table class="costs"><tbody><tr><td>Painted still</td><td class="n">190 credits</td></tr><tr><td>27 new stills for the Solar System video</td><td class="n">5,140</td></tr><tr><td>Narration, Solar System video (113,226 characters, 23 parts)</td><td class="n">113,226</td></tr><tr><td>25 new stills for the Black Holes video</td><td class="n">4,750</td></tr><tr><td>Narration, Black Holes video (74,987 characters, 16 parts)</td><td class="n">75,111</td></tr><tr><td>Total for a 3-hour video</td><td class="n">about 120,000 to 126,000</td></tr><tr><td>Total for a 2-hour video</td><td class="n">about 80,000</td></tr><tr><td>Animation, music, thumbnails</td><td class="n">0</td></tr></tbody></table>
+  <p class="small">Full detail lives in SKILL.md and PROMPTS.md inside Sleep_Sci-Fi_channel_kit.zip.</p>
+</section>
+
+</div>
+<script>
+{
+  const tabs=[...document.querySelectorAll('.tab')], links=[...document.querySelectorAll('.tabs a')];
+  const show=()=>{const id=(location.hash||'#channel').slice(1);const t=tabs.find(x=>x.id===id)||tabs[0];
+    tabs.forEach(x=>x.classList.toggle('on',x===t));links.forEach(a=>a.setAttribute('aria-current',a.getAttribute('href')==='#'+t.id?'true':'false'));};
+  window.addEventListener('hashchange',show);show();
+  document.addEventListener('click',async ev=>{
+    const b=ev.target.closest('.copy');if(!b)return;
+    const el=document.getElementById(b.dataset.t);if(!el)return;
+    try{await navigator.clipboard.writeText(el.textContent);}
+    catch(err){const r=document.createRange();r.selectNodeContents(el);const s=getSelection();s.removeAllRanges();s.addRange(r);}
+    b.textContent='Copied';b.classList.add('done');setTimeout(()=>{b.textContent='Copy';b.classList.remove('done');},1400);
+  });
+  document.querySelectorAll('details.lazy').forEach(d=>d.addEventListener('toggle',()=>{
+    const p=d.querySelector('pre[data-src]');if(!d.open||!p||p.dataset.done)return;p.dataset.done='1';
+    fetch(p.dataset.src).then(r=>{if(!r.ok)throw new Error(r.status);return r.json();})
+      .then(a=>{p.textContent=a.join('\n\n')+'\n';})
+      .catch(()=>{p.textContent='The captions could not load here. Upload captions.srt from the kit folder instead.';});
+  }));
+  let saved={};try{saved=JSON.parse(localStorage.getItem('ssf-checks')||'{}');}catch(err){}
+  document.querySelectorAll('.checks input').forEach(c=>{c.checked=!!saved[c.dataset.k];
+    c.addEventListener('change',()=>{saved[c.dataset.k]=c.checked;try{localStorage.setItem('ssf-checks',JSON.stringify(saved));}catch(err){}});});
+}
+</script>
+</body>
+</html>
