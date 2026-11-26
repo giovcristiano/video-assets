@@ -29,6 +29,9 @@ Set up: `git clone --depth 1 -b economics-of-x-kit <repo> /home/claude/eco`, run
 | The Economics of Owning a Hampton Inn | delivered, new sound 25 Nov | 19:01 | `The-Economics-of-Owning-a-Hampton-Inn_1080p.mp4` | `8da7a3bfb0fcee67ad5b3b6b24c4ecfd3d70e4436ee4a88b4eb78fac9e1469a6` |
 | The Economics of Owning a Subway | delivered 25 Nov (music 15% louder) | 18:15 | `The-Economics-of-Owning-a-Subway_1080p.mp4` | `80d473581ff7ba03bb6d9a5dc07359933233ab70b7e739b80cda6f9b011064e2` |
 
+## Film six, Gas Station: first three minutes delivered 26 Nov 2026
+A style check for a new chat on Gio's Mac: 3:14, on the masters branch as `The-Economics-of-Owning-a-Gas-Station_first-3-minutes_1080p.mp4`. The full film is not made yet; it continues from line d07 of `engine/gas_script.py`. Notes: first section of `NOTES.md`.
+
 ## The 7-Eleven film: delivered on 24 Nov 2026
 Finished the same evening it was paused: 20:19, 36,590 frames, on the masters branch, checked by pulling it back and comparing the checksum. Its tab is in the upload kit. Told to Gio: the 2026 franchise disclosure document was not read directly; the 52% and 50% charge rates in the worked examples are assumptions; nobody has listened to the takes end to end.
 

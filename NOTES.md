@@ -2,6 +2,41 @@
 
 Five films, all delivered: **Subway** (18:15, 25 Nov, below), **Hampton Inn** (19:01, 25 Nov), **7-Eleven** (20:19, notes at the end), **Chick-fil-A** (19:44) and **McDonald's** (19:18). Masters on `economics-of-x-masters` (Git LFS); one kit with a tab per film in `kit/upload-kit/` and as the artifact "NomicsTube Upload Kit" (https://claude.ai/artifact/1FoZXoRTSTbucDoidu4c5x).
 
+# The Economics of Owning a Gas Station: first three minutes (film 6, key `gas`, photo prefix `g_`, 26 Nov 2026)
+
+Gio's brief (new chat, on his Mac): make videos in the new style; as a check, "create the first 3 minutes of the next video - you independently choose what the topic can be about", and "when you are done all videos go on git". Subject picked from the ideas list: gas station (the fuel makes the sales, the store makes the profit).
+
+## Delivered
+- `The-Economics-of-Owning-a-Gas-Station_first-3-minutes_1080p.mp4` on `economics-of-x-masters` (commit c47a016): 3:14.11, 1920x1080, 30 fps, 5,823 frames, AAC 320k, 150,380,734 bytes, sha256 `0bb4c61da1051f5f029d374c4a491fa74994e1a94fb729e9e5465467fedb1b73`. Pulled back through Git LFS: checksum matches. A copy is in `Desktop/FINALLY/nomicstube FINAL/` on the Mac.
+- No upload kit, thumbnails or captions yet: this is a style check, not a release. The film goes on from line d07.
+
+## Files
+- Script `engine/gas_script.py` (54 lines, 477 words, chapters a b c d; two takes: abc, then d added to reach three minutes). Sources `docs/sources_gas.md`. Photos `gas/ph/list.tsv` (60 fetched, 31 used), `gas/ph/meta.json`, credits `docs/photo_credits_gas.tsv`.
+- Timing: `engine/gas_align.py` is new: it takes sentence starts from the free Scribe transcript (`gas/stt/t1.json`, `t2.json`) and snaps them to the take's energy profile. No kokoro model needed. Then `engine/gas_marks.py` (same spacing rule, TAIL 4 s because the film is not over).
+- Drawings `engine/gas_draw.py`: `sign_scene` (the price sign out the front, one price, a sliver bar), `pump_scene` (a fuel pump whose body is one gallon, filled from the bottom by who takes each cent; federal/state split; a list of what the last 55 cents covers; the whole body outlined for the card fee; the top slice for the owner), `share_scene` (fuel against the store as split bars). Squares, bars and headline cards come from `sub_draw.py`.
+- Scenes `engine/gas.py` (51 scenes). Accent a pump orange `#F2711C`, accent text `#FF9A4D`, ink on the marker.
+- Sound `engine/gas_events.py` (41 cues), `engine/gas_audio.py`, `film_remix.py gas` (beds G1 under a and b, G2 under c and d, BED_LU 21). Measured: voice -22.0 LUFS, bed 21.0 under while talking, 16.5 in pauses, phone check 21.0; master -16.1 LUFS, peak -2.0 dBFS, no silence over 1.5 s.
+- Render `engine/gas_render.sh` (ten 20 s pieces, eight at once), join `engine/gas_join.sh`.
+
+## Made on Gio's Mac, not the cloud workspace
+- The engine's `/home/claude/eco` cannot exist on macOS. Work on a clone and `sed` that path to the clone's path in `engine/`; sed it back before committing (done here).
+- A Python 3.11 venv with skia-python, numpy, scipy, soundfile, pillow, pyloudnorm, fonttools, brotli. The python.org 3.14 on the Mac has no certificates and no skia.
+- Ten cores: 5,823 frames rendered in about three minutes. No GPU is used by this engine (skia on the CPU, libx264).
+- Wikimedia works straight from the Mac (search with `gas/ph/cs.py`, 7 s between searches or it answers 429; download with `gas/ph/dl.py`).
+- `fonts/newsreader-500.ttf` (headline cards) was missing from the branch; added from `@fontsource/newsreader`.
+- The old ElevenLabs flows (voice `DAtHtsLVnHHS9s6UCTSY`, music `fSOTasVPcDeEc7GpybM2`) answered "You do not have access to this template" here. This film is on flow `0UzxwJfjky8vUWX1VNwq` (voice, transcripts and music together); ids in `gas/vo/generations.txt`. Credits: voice 2,548, music 3,525.
+- The vast.ai machine Gio named (ports 40088 direct, 14117 through ssh2.vast.ai) refused every connection all evening, so nothing ran there.
+
+## Checked
+- Both takes against a Scribe transcript: word for word. One still per scene read before rendering; `gas_blank.py`: no empty stretch. After the first render: a label alone on the stage for 2 s before the "40 cents" figure, fixed by holding the photo (two pieces rendered again).
+- Master: 5,823 frames, decodes without errors, 14 frames pulled and looked at.
+
+## Not checked, or to know (told to Gio)
+- Nobody listened to the mix.
+- The cents of the gallon are our arithmetic on EIA's 2025 percentages, marked "rounded"; $7,750 a day is our arithmetic, marked.
+- "A little over 40 cents" is the industry's average gross margin (NACS Magazine), not profit. No net profit per gallon is given because no primary source was found.
+- The 82% card share is of all industry sales, not fuel alone.
+
 # The Economics of Owning a Subway (film 5, key `sub`, photo prefix `w_`, delivered 25 Nov 2026)
 
 Gio's brief: "Alright go fully independently create the next video you choose, exactly the same style as always but even more pics animations etc given copyright free obv". Subject chosen: Subway, because it has more US restaurants than any other brand (18,773 at the end of 2025) yet a net 729 closed in 2025 while the company's profit went from $15 million (2023) to about $690 million (2025).

@@ -17,6 +17,7 @@ TRACKS = dict(
              r='S2', m='S5', v='S7'),
     sub=dict(a='W1', b='W1', c='W1', d='W2', q='W2', e='W3', f='W3', g='W4', h='W5', i='W5', j='W5', k='W2', l='W6', m='W6',
              n='W4', o='W4', v='W7'),
+    gas=dict(a='G1', b='G1', c='G2', d='G2'),
     mcd=dict(A='M1', T='M1', y='M2', z='M3', r='M5', w='M2', a='M4', b='M4', c='M6', e='M5', f='M5', g='M5', h='M2', i='M6',
              j='M3', k='M4', l='M4', m='M5', d='M7'),
 )
@@ -46,6 +47,9 @@ def house(tag):
         quiet = [(C('a12', -0.42), max(title, C('a12', 0.0))), (M['g05']['sent'][2] - 0.45, E_('g05', 0.25)),
                  (C('j05', -0.45), E_('j05', 0.25)), (C('v09', -0.42), C('v09', 0.0))]
         t_up = E_('v09', 0.4)
+    elif tag == 'gas':     # film six, the first three minutes
+        quiet = [(C('a13', -0.42), max(title, C('a13', 0.0))), (C('c18', -0.42), C('c18', 0.0))]
+        t_up = E_('d07', 0.4)
     elif tag == 'cfa':
         quiet = [(C('a12', -0.42), C('a12', 0.0)), (C('d11', -0.45), E_('d11', 0.25)), (C('v02', -0.42), C('v02', 0.0))]
         t_up = E_('v09', 0.4)
