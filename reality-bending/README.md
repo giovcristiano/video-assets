@@ -13,10 +13,10 @@ Gio locked a new look for the channel on 26 Nov 2026: painted pixel-art scenes, 
 | Video | Length | Neon 2 code | Neon 2 master |
 |---|---|---|---|
 | V4 You Might Be Living in a Simulation | 19:54 | `kit/build/neon/v4x_0–4.js`, page `sim2.html` | done 23 Nov: `video4/` on `reality-bending-masters` (1440p in two parts + 1080p) |
-| V3 You're Hallucinating Reality Right Now | 19:03 | `v3x_0–3.js`, page `hl2.html` (224 shots, lint clean) | rendering (`queue.sh`), goes to `video3/` |
-| V2 Every Version of You Already Exists | 31:30 | `v2x_0–3.js`, page `mw2.html` (281 shots, lint clean) | queued after V3, goes to `video2/` |
-| V1 How You Can Bend Reality | 31:40 | `v1x_0–3.js`, page `v1x.html` (about 245 shots) | queued after V2, goes to `video1/` (replaces the Cosmic `Bend_Reality` parts) |
-| V5 Time Doesn't Actually Exist | 17:40 | `v5x_0–3.js`, page `v5x.html` (192 shots, lint clean, NEGK/MISSN empty); script, alignment, audio and captions in `kit/v5/`, timeline `kit/build/v5/v5_tl.js` | queued after V1, goes to `video5/` |
+| V3 You're Hallucinating Reality Right Now | 19:03 | `v3x_0–3.js`, page `hl2.html` (224 shots, lint clean) | done: `video3/` on `reality-bending-masters` |
+| V2 Every Version of You Already Exists | 31:30 | `v2x_0–3.js`, page `mw2.html` (281 shots, lint clean) | done: `video2/` on `reality-bending-masters` |
+| V1 How You Can Bend Reality | 31:40 | `v1x_0–3.js`, page `v1x.html` (about 245 shots) | never rendered. The only full Video 1 is the Cosmic `Bend_Reality` parts |
+| V5 Time Doesn't Actually Exist | 17:40 | `v5x_0–3.js`, page `v5x.html` (192 shots, lint clean, NEGK/MISSN empty); script, alignment, audio and captions in `kit/v5/`, timeline `kit/build/v5/v5_tl.js` | never rendered. No Video 5 file exists; its final mix is in `audio/` on the masters branch |
 
 V5's script doc: https://claude.ai/artifact/KUKysS6yGoi8W5uvzgqgD7. Narration: ElevenLabs flow `wAGHbyLhHOmUFgxXyIt2`, voice `kqVT88a5QfII1HNAEPTJ`, `eleven_v4`, one take per chapter, 13,914 credits. Final mix `v5/final_v5.wav` (two-pass loudnorm, −14.3 LUFS integrated; voice 12.7 dB over the bed). Captions: `kit/v5/Time_Doesnt_Actually_Exist.srt` (409 captions, at most 42 characters a line). Ten thumbnails: `thumbnails/final/4K/V5_*`, specs in `kit/build/mw/thumb5.js`. Upload pack: `uploads/V5_upload_pack.md` and the V5 tab of the upload kit page.
 
