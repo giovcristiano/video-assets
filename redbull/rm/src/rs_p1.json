@@ -1,5 +1,5 @@
 {
- "total": 96.027,
+ "total": 156.07,
  "scenes": [
   {
    "name": "co1",
@@ -226,28 +226,24 @@
    "props": {
     "els": [
      {
-      "k": "zlist",
+      "k": "swap",
       "at": 1.39,
-      "w": 1100,
-      "s": 54,
-      "items": [
+      "no": [
        {
         "text": "paid for by a space agency",
-        "tone": "dim",
-        "strike": true,
         "at": [
          "a",
          -0.6
         ]
-       },
-       {
-        "text": "paid for by a soft drink",
-        "at": [
-         "d",
-         -0.5
-        ]
        }
       ],
+      "yes": {
+       "text": "paid for by a soft drink",
+       "at": [
+        "d",
+        -0.5
+       ]
+      },
       "out": 7.13
      },
      {
@@ -259,11 +255,11 @@
       "wt": 400
      }
     ],
-    "seed": 4,
+    "seed": 196,
     "bg": {
      "src": "rb_earth",
      "cap": "a NASA scientific balloon (not the Stratos balloon) \u00b7 NASA Goddard Space Flight Center \u00b7 public domain",
-     "b": 0.26,
+     "b": 0.17,
      "zoom": [
       1.03,
       1.1
@@ -329,35 +325,39 @@
       "out": 2.83
      },
      {
-      "k": "zlist",
+      "k": "plines",
+      "src": "rb_cans",
       "at": 3.28,
-      "w": 1150,
-      "items": [
+      "lines": [
        {
         "text": "a tonic for Thai labourers",
         "at": [
          "t",
          -0.4
-        ]
+        ],
+        "s": 58
        },
        {
         "text": "an Austrian salesman",
         "at": [
          "s",
          -0.9
-        ]
+        ],
+        "s": 58
        },
        {
         "text": "the most ambitious advertising ever built around a can",
         "at": [
          "a",
          -1.6
-        ]
+        ],
+        "s": 58
        }
-      ]
+      ],
+      "credit": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0"
      }
     ],
-    "seed": 5,
+    "seed": 197,
     "flat": true,
     "bg": [
      {
@@ -447,65 +447,62 @@
    "props": {
     "els": [
      {
-      "k": "zlist",
+      "k": "swap",
       "at": 1.5,
-      "w": 900,
-      "s": 64,
-      "items": [
+      "no": [
        {
         "text": "Austria",
-        "tone": "dim",
-        "strike": true,
         "at": [
          "a",
          -0.5
         ]
-       },
-       {
-        "text": "Thailand",
-        "at": [
-         "t",
-         -0.4
-        ]
        }
       ],
+      "yes": {
+       "text": "Thailand",
+       "at": [
+        "t",
+        -0.4
+       ]
+      },
+      "s": 120,
       "out": 4.612
      },
      {
-      "k": "obj",
-      "type": "Founder",
-      "title": "Chaleo Yoovidhya",
-      "icon": "doc",
+      "k": "plines",
+      "src": "rb_bkknight",
       "at": 5.062,
-      "rows": [
+      "lines": [
        {
-        "k": "When",
-        "v": "the 1970s",
+        "text": "the 1970s",
         "at": [
          "y",
          -0.3
-        ]
+        ],
+        "s": 50
        },
        {
-        "k": "Where",
-        "v": "Thailand",
+        "text": "Chaleo Yoovidhya, a businessman",
         "at": [
          "c",
          -0.2
-        ]
+        ],
+        "s": 64
        },
        {
-        "k": "What he made",
-        "v": "an energy tonic",
+        "text": "develops an energy tonic",
         "at": [
          "e",
          -0.5
-        ]
+        ],
+        "s": 64
        }
-      ]
+      ],
+      "credit": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+      "over": "Thailand"
      }
     ],
-    "seed": 6,
+    "seed": 198,
     "bg": [
      {
       "src": "rb_bkknight",
@@ -579,6 +576,133 @@
    ]
   },
   {
+   "name": "n1a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_chao",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "his parents: poor immigrants from Hainan, in China",
+        "at": [
+         "h",
+         -0.3
+        ],
+        "s": 52
+       },
+       {
+        "text": "they raised ducks",
+        "at": [
+         "d",
+         -0.3
+        ],
+        "s": 52
+       },
+       {
+        "text": "the 1950s: he moves to Bangkok to sell medicine",
+        "at": [
+         "y",
+         -0.3
+        ],
+        "s": 52
+       },
+       {
+        "text": "then a small drug company of his own",
+        "at": [
+         "c",
+         -0.8
+        ],
+        "s": 52
+       }
+      ],
+      "credit": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+      "over": "Chaleo Yoovidhya \u00b7 South China Morning Post",
+      "out": 14.623
+     },
+     {
+      "k": "znum",
+      "to": 11,
+      "at": 15.073,
+      "dur": 0.8,
+      "s": 320,
+      "sub": "children",
+      "subAt": [
+       "e",
+       0.2
+      ]
+     }
+    ],
+    "seed": 199,
+    "bg": {
+     "src": "rb_chao",
+     "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 69.183,
+   "dur": 17.303,
+   "cues": {
+    "h": 2.7,
+    "d": 4.99,
+    "y": 6.313,
+    "c": 12.873,
+    "e": 15.573,
+    "L_x1_01": 0.92,
+    "E_x1_01": 5.633,
+    "L_x1_02": 6.083,
+    "E_x1_02": 14.033,
+    "L_x1_08": 14.483,
+    "E_x1_08": 16.903
+   },
+   "enter": "cut",
+   "lines": [
+    "x1_01",
+    "x1_02",
+    "x1_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     70.683
+    ],
+    [
+     "tick",
+     71.583
+    ],
+    [
+     "tick",
+     73.873
+    ],
+    [
+     "tick",
+     75.196
+    ],
+    [
+     "tick",
+     81.256
+    ],
+    [
+     "roll",
+     84.256,
+     85.056
+    ],
+    [
+     "land",
+     85.056
+    ]
+   ]
+  },
+  {
    "name": "p1b",
    "comp": "t",
    "props": {
@@ -634,7 +758,7 @@
      }
     ]
    },
-   "start": 69.183,
+   "start": 86.486,
    "dur": 10.41,
    "cues": {
     "m": 2.08,
@@ -719,13 +843,13 @@
     "seed": 8,
     "flat": true
    },
-   "start": 79.593,
+   "start": 96.896,
    "dur": 8.19,
    "cues": {
     "k": 0.68,
     "r": 3.71,
     "t": 5.44,
-    "L_p1_05": 0.0,
+    "L_p1_05": -0.0,
     "E_p1_05": 1.75,
     "L_p1_06": 2.25,
     "E_p1_06": 4.56,
@@ -741,17 +865,370 @@
    "snd": [
     [
      "ui",
-     82.303
+     99.606
     ],
     [
      "ui",
-     83.003
+     100.306
     ],
     [
      "whoosh1",
-     82.703
+     100.006
     ]
    ]
+  },
+  {
+   "name": "n1b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "drink",
+      "at": 1.07,
+      "title": "the original",
+      "bottle": {
+       "label": "Krating Daeng",
+       "sub": "a small amber glass bottle",
+       "at": [
+        "b",
+        -1.0
+       ]
+      },
+      "rows": [
+       {
+        "text": "like medicine",
+        "at": [
+         "b",
+         0.9
+        ]
+       },
+       {
+        "text": "sweet",
+        "at": [
+         "s",
+         -0.3
+        ]
+       },
+       {
+        "text": "no bubbles",
+        "at": [
+         "n",
+         -0.3
+        ]
+       }
+      ],
+      "out": 8.41,
+      "sfx": [
+       [
+        "ui",
+        [
+         "b",
+         -1.0
+        ]
+       ],
+       [
+        "tick",
+        [
+         "s",
+         -0.3
+        ]
+       ],
+       [
+        "tick",
+        [
+         "n",
+         -0.3
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "plines",
+      "src": "rb_tokyo",
+      "at": 8.86,
+      "lines": [
+       {
+        "text": "Lipovitan D, a tonic from Japan",
+        "at": [
+         "j",
+         -0.2
+        ],
+        "s": 60
+       },
+       {
+        "text": "on sale since 1962",
+        "at": [
+         "y",
+         -0.3
+        ],
+        "s": 60
+       },
+       {
+        "text": "it had reached Thailand first",
+        "at": [
+         "t",
+         -0.6
+        ],
+        "s": 60
+       }
+      ],
+      "credit": "Tokyo \u00b7 Luke Ma \u00b7 CC BY 2.0",
+      "over": "the idea was not new \u00b7 South China Morning Post"
+     }
+    ],
+    "seed": 200,
+    "bg": [
+     {
+      "src": "rb_sukhumvit",
+      "cap": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.77,
+      "out": 8.9
+     },
+     {
+      "src": "rb_tokyo",
+      "cap": "Tokyo \u00b7 Luke Ma \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.6,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 105.086,
+   "dur": 17.19,
+   "cues": {
+    "b": 2.27,
+    "s": 5.0,
+    "n": 6.11,
+    "j": 9.46,
+    "y": 13.32,
+    "t": 15.62,
+    "L_x1_03": 1.1,
+    "E_x1_03": 7.08,
+    "L_x1_09": 7.58,
+    "E_x1_09": 16.79
+   },
+   "enter": "cut",
+   "lines": [
+    "x1_03",
+    "x1_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     106.356
+    ],
+    [
+     "tick",
+     109.786
+    ],
+    [
+     "tick",
+     110.896
+    ],
+    [
+     "ui",
+     113.946
+    ],
+    [
+     "tick",
+     114.346
+    ],
+    [
+     "tick",
+     118.106
+    ],
+    [
+     "tick",
+     120.106
+    ]
+   ]
+  },
+  {
+   "name": "n1c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "about [[10 baht]]\na bottle",
+      "at": 1.34,
+      "s": 92,
+      "out": 3.7
+     },
+     {
+      "k": "plines",
+      "src": "rb_bkkwork",
+      "at": 4.15,
+      "lines": [
+       {
+        "text": "drivers of trucks, taxis and tuk-tuks",
+        "at": [
+         "t",
+         -0.2
+        ],
+        "s": 58
+       },
+       {
+        "text": "workers on building sites",
+        "at": [
+         "b",
+         -0.6
+        ],
+        "s": 58
+       }
+      ],
+      "credit": "a construction site in Bangkok \u00b7 Chainwit. \u00b7 CC BY-SA 4.0",
+      "over": "who bought it",
+      "out": 8.46
+     },
+     {
+      "k": "zwords",
+      "text": "two wild bulls,\n[[a yellow sun]]",
+      "at": 8.91,
+      "s": 88,
+      "top": "the label",
+      "out": 13.67
+     },
+     {
+      "k": "plines",
+      "src": "rb_muay",
+      "at": 14.12,
+      "lines": [
+       {
+        "text": "the drink of Thai boxing",
+        "at": [
+         "x",
+         -0.9
+        ],
+        "s": 66
+       }
+      ],
+      "credit": "Rajadamnern boxing stadium, Bangkok \u00b7 DiverDave \u00b7 CC BY-SA 4.0"
+     }
+    ],
+    "seed": 201,
+    "bg": [
+     {
+      "src": "rb_bkkwork",
+      "cap": "a construction site in Bangkok \u00b7 Chainwit. \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.04,
+      "out": 6.4
+     },
+     {
+      "src": "rb_muay",
+      "cap": "Rajadamnern boxing stadium, Bangkok \u00b7 DiverDave \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.1,
+      "fade": 0.8,
+      "out": 12.5
+     },
+     {
+      "src": "rb_lumpinee",
+      "cap": "Lumpinee boxing stadium, Bangkok \u00b7 Mark Rauterkus \u00b7 CC BY 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 12.2,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 122.276,
+   "dur": 18.3,
+   "cues": {
+    "p": 2.24,
+    "t": 4.55,
+    "b": 7.64,
+    "l": 9.41,
+    "x": 15.32,
+    "L_x1_04": 1.1,
+    "E_x1_04": 8.69,
+    "L_x1_05": 9.14,
+    "E_x1_05": 13.66,
+    "L_x1_06": 14.11,
+    "E_x1_06": 17.9
+   },
+   "enter": "cut",
+   "lines": [
+    "x1_04",
+    "x1_05",
+    "x1_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     126.626
+    ],
+    [
+     "tick",
+     129.316
+    ]
+   ]
+  },
+  {
+   "name": "n1d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"At first it was [[not very popular]], actually.\"",
+      "by": "Saravoot Yoovidhya, chief executive of T.C. Pharmaceutical, 2015 (South China Morning Post)",
+      "at": 3.88,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 65,
+    "bg": {
+     "src": "rb_bkkday",
+     "cap": "the Bangkok skyline \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 3.58
+    }
+   },
+   "start": 140.576,
+   "dur": 7.25,
+   "cues": {
+    "n": 5.08,
+    "L_x1_07": 0.0,
+    "E_x1_07": 6.65
+   },
+   "enter": "cut",
+   "lines": [
+    "x1_07"
+   ],
+   "snd": []
   },
   {
    "name": "p1d",
@@ -784,7 +1261,7 @@
      "dim": 1.08
     }
    },
-   "start": 87.783,
+   "start": 147.826,
    "dur": 6.294,
    "cues": {
     "y": 1.78,
@@ -800,7 +1277,7 @@
    "snd": [
     [
      "ui",
-     89.163
+     149.206
     ]
    ]
   },
@@ -808,7 +1285,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 94.077,
+   "start": 154.12,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -895,43 +1372,106 @@
    "text": "In the 1970s, a businessman named Chaleo Yoovidhya developed an energy tonic."
   },
   {
+   "id": "x1_01",
+   "start": 70.103,
+   "dur": 4.713,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_01.wav",
+   "text": "His parents were poor immigrants from Hainan, in China. They raised ducks."
+  },
+  {
+   "id": "x1_02",
+   "start": 75.266,
+   "dur": 7.95,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_02.wav",
+   "text": "In the 1950s, in his early twenties, he moved to Bangkok to sell medicine. Then he started a small drug company of his own."
+  },
+  {
+   "id": "x1_08",
+   "start": 83.666,
+   "dur": 2.42,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_08.wav",
+   "text": "He would go on to have eleven children."
+  },
+  {
    "id": "p1_03",
-   "start": 70.283,
+   "start": 87.586,
    "dur": 5.87,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_03.wav",
    "text": "He had been born into modest circumstances. And his drink was made for people who worked with their hands."
   },
   {
    "id": "p1_04",
-   "start": 76.603,
+   "start": 93.906,
    "dur": 2.59,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_04.wav",
    "text": "It was meant to fight fatigue among labourers."
   },
   {
    "id": "p1_05",
-   "start": 79.593,
+   "start": 96.896,
    "dur": 1.75,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_05.wav",
    "text": "He called it Krating Daeng."
   },
   {
    "id": "p1_06",
-   "start": 81.843,
+   "start": 99.146,
    "dur": 2.31,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_06.wav",
    "text": "In English, that means \"red bull\"."
   },
   {
    "id": "p1_07",
-   "start": 84.653,
+   "start": 101.956,
    "dur": 2.63,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_07.wav",
    "text": "It was a Thai drink, for Thai workers."
   },
   {
+   "id": "x1_03",
+   "start": 106.186,
+   "dur": 5.98,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_03.wav",
+   "text": "It came in a small amber glass bottle, like medicine. It was sweet, and it had no bubbles."
+  },
+  {
+   "id": "x1_09",
+   "start": 112.666,
+   "dur": 9.21,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_09.wav",
+   "text": "The idea was not new. In Japan, a tonic called Lipovitan D had been on sale since 1962, and it had reached Thailand first."
+  },
+  {
+   "id": "x1_04",
+   "start": 123.376,
+   "dur": 7.59,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_04.wav",
+   "text": "A bottle cost about 10 baht. The people who bought it drove trucks, taxis and tuk-tuks, or worked on building sites."
+  },
+  {
+   "id": "x1_05",
+   "start": 131.416,
+   "dur": 4.52,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_05.wav",
+   "text": "On the label, two wild bulls charged at each other in front of a yellow sun."
+  },
+  {
+   "id": "x1_06",
+   "start": 136.386,
+   "dur": 3.79,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_06.wav",
+   "text": "The company sponsored Thai boxing, and the drink became part of the sport."
+  },
+  {
+   "id": "x1_07",
+   "start": 140.576,
+   "dur": 6.65,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x1_07.wav",
+   "text": "Years later, the man running the family firm admitted how it began. \"At first it was not very popular, actually.\""
+  },
+  {
    "id": "p1_08",
-   "start": 88.883,
+   "start": 148.926,
    "dur": 4.294,
    "file": "/home/claude/redbull/tts/ev/vincent/lines/p1_08.wav",
    "text": "Then, in 1982, an Austrian on a business trip drank one."

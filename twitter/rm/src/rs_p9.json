@@ -1,17 +1,17 @@
 {
- "total": 61.98,
+ "total": 265.578,
  "scenes": [
   {
    "name": "part9",
    "comp": "rs_chapter",
    "props": {
     "n": 9,
-    "title": "The Bill",
-    "q": "What did it all [[cost]]?",
-    "photo": "tw_sec",
+    "title": "The Polls",
+    "q": "Who decides what Twitter [[allows]]?",
+    "photo": "tw_whitehouse",
     "pos": "50% 50%",
     "b": 0.4,
-    "cap": "the SEC's headquarters, Washington, D.C. \u00b7 David (dbking) \u00b7 CC BY 2.0"
+    "cap": "The White House \u00b7 DJTechYT \u00b7 CC BY-SA 4.0"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -21,153 +21,855 @@
    "snd": []
   },
   {
-   "name": "p9a",
+   "name": "s9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_hq",
+      "at": 1.19,
+      "lines": [
+       {
+        "text": "no one banned comes back until there is",
+        "at": [
+         "p",
+         -2.4
+        ],
+        "s": 46
+       },
+       {
+        "text": "a \"clear process for doing so\"",
+        "at": [
+         "p",
+         -0.6
+        ],
+        "tone": "text",
+        "s": 64
+       },
+       {
+        "text": "and a council with \"widely diverse viewpoints\"",
+        "at": [
+         "c",
+         -0.9
+        ],
+        "tone": "text",
+        "s": 64
+       }
+      ],
+      "credit": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+      "over": "what Musk had said \u00b7 Al Jazeera, November 2022",
+      "sfx": [
+       [
+        "tick",
+        [
+         "p",
+         -2.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "c",
+         -0.9
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 181,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.89
+    }
+   },
+   "start": 9.0,
+   "dur": 9.83,
+   "cues": {
+    "p": 4.59,
+    "c": 6.84,
+    "L_a9_01": 1.1,
+    "E_a9_01": 9.43
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_01"
+   ],
+   "snd": [
+    [
+     "tick",
+     11.19
+    ],
+    [
+     "tick",
+     14.94
+    ]
+   ]
+  },
+  {
+   "name": "s9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "poll",
+      "at": 0.74,
+      "date": "19 Nov 2022",
+      "q": "Should Donald Trump be let back?",
+      "opts": [
+       {
+        "label": "Yes",
+        "pct": 51.8,
+        "win": true
+       },
+       {
+        "label": "No",
+        "pct": 48.2
+       }
+      ],
+      "votes": {
+       "to": 15,
+       "unit": " million",
+       "label": "votes",
+       "pre": "more than "
+      },
+      "count": [
+       "v",
+       -0.5
+      ],
+      "dur": 2.0,
+      "final": [
+       "y",
+       0.7
+      ],
+      "out": 10.74,
+      "sfx": [
+       [
+        "ui",
+        [
+         "d",
+         -0.6
+        ]
+       ],
+       [
+        "tick",
+        [
+         "v",
+         -0.5
+        ]
+       ],
+       [
+        "land",
+        [
+         "y",
+         0.7
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "post",
+      "at": 11.34,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "19 Nov 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "The people have spoken.",
+        "at": [
+         "s",
+         -1.0
+        ]
+       },
+       {
+        "text": "Trump will be reinstated.",
+        "at": [
+         "r",
+         -0.9
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 144,
+    "bg": {
+     "src": "tw_whitehouse",
+     "cap": "The White House \u00b7 DJTechYT \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 18.83,
+   "dur": 15.93,
+   "cues": {
+    "d": 1.34,
+    "t": 4.98,
+    "v": 6.82,
+    "y": 9.17,
+    "s": 12.94,
+    "r": 14.47,
+    "L_a9_02": 1.1,
+    "E_a9_02": 11.75,
+    "L_a9_03": 12.35,
+    "E_a9_03": 15.43
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_02",
+    "a9_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.57
+    ],
+    [
+     "tick",
+     25.15
+    ],
+    [
+     "land",
+     28.7
+    ],
+    [
+     "msg",
+     30.17
+    ],
+    [
+     "type",
+     30.77,
+     0.69,
+     14
+    ],
+    [
+     "type",
+     32.4,
+     0.75,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Donald Trump",
+      "top": "the same day",
+      "role": "by then with a platform of his own",
+      "photo": "tw_trump",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 20%",
+      "note": "official portrait, January 2025 \u00b7 The White House \u00b7 public domain",
+      "at": 0.93,
+      "s": 76,
+      "tw": 1000,
+      "quote": "\"I don't see any reason for it.\"",
+      "quoteAt": [
+       "r",
+       -1.6
+      ],
+      "qs": 46,
+      "out": 6.14
+     },
+     {
+      "k": "plines",
+      "src": "tw_capitol",
+      "at": 6.59,
+      "lines": [
+       {
+        "text": "Twitter's problems: \"incredible\"",
+        "at": [
+         "i",
+         -1.2
+        ],
+        "s": 60
+       },
+       {
+        "text": "his own platform: doing \"phenomenally well\"",
+        "at": [
+         "p",
+         -1.6
+        ],
+        "s": 60
+       }
+      ],
+      "credit": "the U.S. Capitol \u00b7 Photo: Martin Falbisoner \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "over": "Trump, that day \u00b7 Al Jazeera",
+      "sfx": [
+       [
+        "tick",
+        [
+         "i",
+         -1.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "p",
+         -1.6
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 182,
+    "bg": {
+     "src": "tw_capitol",
+     "cap": "the U.S. Capitol \u00b7 Photo: Martin Falbisoner \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.63
+    }
+   },
+   "start": 34.76,
+   "dur": 13.24,
+   "cues": {
+    "t": 1.13,
+    "r": 5.74,
+    "i": 8.79,
+    "p": 11.53,
+    "L_a9_04": 1.1,
+    "E_a9_04": 6.52,
+    "L_b9_06": 7.02,
+    "E_b9_06": 12.84
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_04",
+    "b9_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.69
+    ],
+    [
+     "tick",
+     42.35
+    ],
+    [
+     "tick",
+     44.69
+    ]
+   ]
+  },
+  {
+   "name": "s9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "accounts",
+      "at": 1.29,
+      "title": "also let back",
+      "w": 560,
+      "items": [
+       {
+        "name": "Kathy Griffin",
+        "sub": "banned days earlier for renaming her profile \"Elon Musk\"",
+        "at": [
+         "k",
+         -0.6
+        ],
+        "state": {
+         "text": "let back",
+         "tone": "green",
+         "at": [
+          "k",
+          0.5
+         ]
+        }
+       },
+       {
+        "name": "accounts banned for racist posts",
+        "s": 32,
+        "sub": " ",
+        "at": [
+         "r",
+         -1.0
+        ],
+        "state": {
+         "text": "let back",
+         "tone": "green",
+         "at": [
+          "r",
+          -0.1
+         ]
+        }
+       },
+       {
+        "name": "accounts banned for spreading misinformation",
+        "s": 32,
+        "at": [
+         "m",
+         -1.2
+        ],
+        "state": {
+         "text": "let back",
+         "tone": "green",
+         "at": [
+          "m",
+          -0.2
+         ]
+        }
+       }
+      ],
+      "note": "Al Jazeera \u00b7 AP",
+      "sfx": [
+       [
+        "pop",
+        [
+         "k",
+         0.5
+        ]
+       ],
+       [
+        "pop",
+        [
+         "r",
+         -0.1
+        ]
+       ],
+       [
+        "pop",
+        [
+         "m",
+         -0.2
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 143,
+    "bg": {
+     "src": "tw_phone",
+     "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+     "b": 0.13,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.99
+    }
+   },
+   "start": 48.0,
+   "dur": 18.345,
+   "cues": {
+    "k": 4.29,
+    "n": 8.0,
+    "r": 14.94,
+    "m": 16.79,
+    "L_b9_01": 1.1,
+    "E_b9_01": 10.08,
+    "L_b9_02": 10.58,
+    "E_b9_02": 17.945
+   },
+   "enter": "cut",
+   "lines": [
+    "b9_01",
+    "b9_02"
+   ],
+   "snd": [
+    [
+     "pop",
+     52.79
+    ],
+    [
+     "pop",
+     62.84
+    ],
+    [
+     "pop",
+     64.59
+    ]
+   ]
+  },
+  {
+   "name": "s9e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "guard",
+      "at": 0.17,
+      "a": {
+       "label": "contract content moderators",
+       "state": "cut",
+       "show": [
+        "c",
+        -1.2
+       ],
+       "at": [
+        "c",
+        -0.3
+       ]
+      },
+      "b": {
+       "label": "the trust and safety council",
+       "state": "dissolved",
+       "show": [
+        "c",
+        -1.0
+       ],
+       "at": [
+        "d",
+        -0.4
+       ]
+      },
+      "d": {
+       "label": "the rules on Covid-19 misinformation",
+       "state": "no longer enforced",
+       "show": [
+        "c",
+        -0.8
+       ],
+       "at": [
+        "v",
+        -0.6
+       ]
+      },
+      "note": "AP, December 2022 \u00b7 illustrations, not to scale"
+     }
+    ],
+    "seed": 196,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 66.345,
+   "dur": 13.405,
+   "cues": {
+    "c": 1.57,
+    "d": 3.9,
+    "v": 11.465,
+    "L_b9_03": 1.1,
+    "E_b9_03": 7.625,
+    "L_b9_08": 8.125,
+    "E_b9_08": 13.005
+   },
+   "enter": "cut",
+   "lines": [
+    "b9_03",
+    "b9_08"
+   ],
+   "snd": [
+    [
+     "tick",
+     67.315
+    ],
+    [
+     "tick",
+     69.745
+    ],
+    [
+     "tick",
+     75.41
+    ]
+   ]
+  },
+  {
+   "name": "s9f",
    "comp": "t",
    "props": {
     "els": [
      {
       "k": "zwords",
-      "text": "one piece was still open:\n[[the very first one]]",
-      "at": 1.5,
+      "text": "\"what really happened\"",
+      "by": "Elon Musk, on why he opened Twitter's internal files to a group of writers (CBS News)",
+      "at": 4.43,
       "s": 84,
-      "out": 4.41
+      "wt": 400,
+      "out": 10.38
      },
      {
-      "k": "obj",
-      "type": "Lawsuit",
-      "title": "SEC v. Musk",
-      "icon": "scale",
-      "at": 4.86,
-      "rows": [
+      "k": "tfiles",
+      "at": 10.83,
+      "sub": "published in instalments, December 2022",
+      "steps": [
        {
-        "k": "Filed",
-        "v": "January 2025",
+        "kind": "link",
+        "label": "a link to a newspaper's story, 2020",
+        "state": "limited",
+        "text": "how Twitter limited a 2020 newspaper story about Hunter Biden's laptop",
         "at": [
-         "j",
-         -0.2
+         "l",
+         -3.4
         ]
        },
        {
-        "k": "About",
-        "v": "how he built his Twitter stake in 2022",
+        "kind": "reach",
+        "label": "reach",
+        "state": "turned down",
+        "text": "how it reduced the reach of some accounts",
         "at": [
-         "s",
-         0.4
+         "r",
+         -1.2
+        ]
+       },
+       {
+        "kind": "ban",
+        "name": "Donald Trump",
+        "label": "the President of the United States, January 2021",
+        "state": "permanently suspended",
+        "text": "how it decided to ban Trump",
+        "at": [
+         "b",
+         -1.2
         ]
        }
       ],
-      "w": 1400
+      "note": "CBS News, December 2022 \u00b7 illustrations of what the instalments covered, not captures",
+      "sfx": [
+       [
+        "tick",
+        [
+         "l",
+         -3.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "r",
+         -1.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "b",
+         -1.2
+        ]
+       ]
+      ]
      }
     ],
-    "seed": 44,
-    "bg": [
-     {
-      "src": "tw_sec",
-      "cap": "the SEC's headquarters, Washington, D.C. \u00b7 David (dbking) \u00b7 CC BY 2.0",
-      "b": 0.26,
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "fade": 0.5,
-      "b0": 0.86,
-      "dim": 1.2,
-      "out": 5.87
-     },
-     {
-      "src": "tw_dc",
-      "cap": "the federal courthouse, Washington, D.C. \u00b7 Toohool \u00b7 CC BY-SA 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.08,
-       1.02
-      ],
-      "at": 5.57,
-      "fade": 0.8
-     }
-    ]
+    "seed": 170,
+    "bg": {
+     "src": "tw_laptop",
+     "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 4.13
+    }
    },
-   "start": 9.0,
-   "dur": 11.14,
+   "start": 79.75,
+   "dur": 21.45,
    "cues": {
-    "o": 2.4,
-    "j": 5.36,
-    "s": 8.0,
-    "L_p9_01": 0.57,
-    "E_p9_01": 4.68,
-    "L_p9_02": 5.18,
-    "E_p9_02": 10.74
+    "w": 6.03,
+    "l": 15.03,
+    "r": 17.56,
+    "b": 20.02,
+    "L_a9_05": 0.0,
+    "E_a9_05": 8.53,
+    "L_a9_06": 9.03,
+    "E_a9_06": 21.05
    },
    "enter": "cut",
    "lines": [
-    "p9_01",
-    "p9_02"
+    "a9_05",
+    "a9_06"
    ],
    "snd": [
     [
-     "ui",
-     13.86
+     "tick",
+     91.38
     ],
     [
      "tick",
-     14.16
+     96.11
     ],
     [
      "tick",
-     17.4
+     98.57
     ]
    ]
   },
   {
-   "name": "p9b",
+   "name": "s9g",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zlist",
-      "at": 1.5,
-      "w": 1350,
-      "s": 48,
-      "title": "what the SEC alleged",
-      "items": [
+      "k": "zwords",
+      "text": "\"There's no evidence, that I've seen, of any [[government involvement]] in the laptop story.\"",
+      "by": "Matt Taibbi, one of the writers",
+      "at": 3.57,
+      "s": 58,
+      "wt": 400,
+      "out": 9.26
+     },
+     {
+      "k": "thread",
+      "at": 9.71,
+      "s": 44,
+      "w": 1500,
+      "rows": [
        {
-        "text": "he told the market too late that he was buying",
+        "who": "Matt Taibbi (paraphrased)",
+        "text": "requests to take posts down came from both parties",
         "at": [
-         "l",
-         -0.9
+         "p",
+         -2.4
         ]
        },
        {
-        "text": "about $500 million of shares bought after the deadline",
+        "who": "Elon Musk",
+        "text": "\"If this isn't a violation of the Constitution's First Amendment, what is?\"",
         "at": [
-         "b",
-         -0.9
+         "f",
+         -3.2
         ]
+       },
+       {
+        "context": true,
+        "who": "context: CBS News",
+        "text": "the files showed requests, not orders",
+        "at": [
+         "c",
+         -1.4
+        ],
+        "tone": "blue"
        }
       ],
-      "foot": "allegations: Fortune, July 2026",
-      "out": 11.0
-     },
-     {
-      "k": "znum",
-      "to": 150,
-      "pre": "$",
-      "unit": "M",
-      "at": 11.45,
-      "dur": 1.0,
-      "s": 300,
-      "cap": "what the delay saved him, the SEC said: about",
-      "capAt": [
-       "v",
-       -1.2
+      "note": "CBS News, December 2022",
+      "sfx": [
+       [
+        "tick",
+        [
+         "p",
+         -2.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "f",
+         -3.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "c",
+         -1.4
+        ]
+       ]
       ]
      }
     ],
-    "seed": 45,
-    "flat": true,
+    "seed": 161,
     "bg": {
-     "src": "tw_wallst",
-     "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+     "src": "tw_capitol",
+     "cap": "the U.S. Capitol \u00b7 Photo: Martin Falbisoner \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 3.27
+    }
+   },
+   "start": 101.2,
+   "dur": 24.895,
+   "cues": {
+    "e": 4.57,
+    "p": 12.71,
+    "f": 17.46,
+    "c": 22.14,
+    "L_a9_07": 0.0,
+    "E_a9_07": 8.82,
+    "L_b9_07": 9.32,
+    "E_b9_07": 24.395
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_07",
+    "b9_07"
+   ],
+   "snd": [
+    [
+     "tick",
+     111.51
+    ],
+    [
+     "tick",
+     115.46
+    ],
+    [
+     "tick",
+     121.94
+    ]
+   ]
+  },
+  {
+   "name": "s9h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"no ill intent or hidden agendas\"",
+      "by": "Jack Dorsey, on what the files showed",
+      "at": 1.5,
+      "s": 72,
+      "wt": 400,
+      "out": 4.84
+     },
+     {
+      "k": "zwords",
+      "text": "\"sloppy, anecdotal, devoid of context, and, well, [[old news]]\"",
+      "by": "The Atlantic",
+      "at": 5.29,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 111,
+    "bg": {
+     "src": "tw_nyc",
+     "cap": "Manhattan \u00b7 Dmitry Avdeev \u00b7 CC BY-SA 3.0",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -178,86 +880,557 @@
      "dim": 1.2
     }
    },
-   "start": 20.14,
-   "dur": 15.28,
+   "start": 126.095,
+   "dur": 11.698,
    "cues": {
-    "l": 2.7,
-    "b": 5.63,
-    "v": 12.35,
-    "L_p9_03": 0.97,
-    "E_p9_03": 4.14,
-    "L_p9_03b": 4.59,
-    "E_p9_03b": 9.89,
-    "L_p9_04": 10.39,
-    "E_p9_04": 14.78
+    "n": 2.3,
+    "s": 6.09,
+    "L_a9_08": 0.18,
+    "E_a9_08": 11.198
    },
    "enter": "cut",
    "lines": [
-    "p9_03",
-    "p9_03b",
-    "p9_04"
+    "a9_08"
    ],
-   "snd": [
-    [
-     "tick",
-     21.94
-    ],
-    [
-     "tick",
-     24.87
-    ],
-    [
-     "roll",
-     31.59,
-     32.59
-    ],
-    [
-     "land",
-     32.59
-    ]
-   ]
+   "snd": []
   },
   {
-   "name": "p9c",
+   "name": "s9i",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "bars",
-      "title": "the SEC, and the settlement",
-      "at": 0.81,
-      "lw": 620,
+      "k": "zwords",
+      "text": "an account that tracked\nhis [[private jet]]: banned",
+      "at": 1.5,
+      "s": 74,
+      "top": "December 2022",
+      "out": 8.76
+     },
+     {
+      "k": "accounts",
+      "at": 9.21,
+      "title": "then suspended: journalists who had covered it",
       "items": [
        {
-        "label": "what the SEC first asked him to give up",
-        "sub": "dropped before the settlement",
-        "v": 150,
-        "s": "$150M",
-        "tone": "dim",
+        "name": "The New York Times",
+        "sub": "a reporter",
         "at": [
-         "m",
+         "t",
+         -2.2
+        ],
+        "state": {
+         "text": "suspended",
+         "at": [
+          "t",
+          -0.3
+         ]
+        }
+       },
+       {
+        "name": "The Washington Post",
+        "sub": "a reporter",
+        "at": [
+         "t",
+         -2.0
+        ],
+        "state": {
+         "text": "suspended",
+         "at": [
+          "w",
+          -0.3
+         ]
+        }
+       },
+       {
+        "name": "CNN",
+        "sub": "a reporter",
+        "at": [
+         "t",
+         -1.8
+        ],
+        "state": {
+         "text": "suspended",
+         "at": [
+          "x",
+          -0.2
+         ]
+        }
+       }
+      ],
+      "out": 15.26,
+      "sfx": [
+       [
+        "tick",
+        [
+         "t",
+         -0.3
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.3
+        ]
+       ],
+       [
+        "tick",
+        [
+         "x",
          -0.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\"basically [[assassination coordinates]]\"",
+      "by": "Elon Musk, on what they had shared (AP)",
+      "at": 16.46,
+      "s": 72,
+      "wt": 400
+     }
+    ],
+    "seed": 145,
+    "bg": [
+     {
+      "src": "tw_nytb",
+      "cap": "the New York Times building \u00b7 Ermell \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 7.88
+     },
+     {
+      "src": "tw_wapo",
+      "cap": "One Franklin Square, home of The Washington Post \u00b7 APK \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.58,
+      "fade": 0.8,
+      "out": 15.47
+     },
+     {
+      "src": "tw_cnn",
+      "cap": "CNN Center, Atlanta \u00b7 Ken Lund \u00b7 CC BY-SA 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 15.17,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 137.793,
+   "dur": 22.75,
+   "cues": {
+    "j": 4.5,
+    "t": 12.01,
+    "w": 13.16,
+    "x": 14.45,
+    "c": 18.06,
+    "L_a9_09": 0.49,
+    "E_a9_09": 7.17,
+    "L_a9_10": 7.67,
+    "E_a9_10": 15.25,
+    "L_a9_11": 15.75,
+    "E_a9_11": 22.35
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_09",
+    "a9_10",
+    "a9_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     149.503
+    ],
+    [
+     "tick",
+     150.653
+    ],
+    [
+     "tick",
+     152.043
+    ]
+   ]
+  },
+  {
+   "name": "s9j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "accounts",
+      "at": 1.1,
+      "cols": 1,
+      "w": 980,
+      "items": [
+       {
+        "name": "a reporter, The Washington Post",
+        "s": 46,
+        "sub": "asked Elon Musk for an interview",
+        "at": [
+         "r",
+         -0.6
+        ],
+        "state": {
+         "text": "suspended",
+         "at": [
+          "s",
+          -0.4
+         ]
+        }
+       }
+      ],
+      "out": 7.3,
+      "sfx": [
+       [
+        "stamp",
+        [
+         "s",
+         -0.35
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\"no warning, process or explanation\"",
+      "by": "the Post's executive editor, on the suspension (AP)",
+      "at": 7.75,
+      "s": 68,
+      "wt": 400
+     }
+    ],
+    "seed": 154,
+    "bg": {
+     "src": "tw_wapo",
+     "cap": "One Franklin Square, home of The Washington Post \u00b7 APK \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.8
+    }
+   },
+   "start": 160.543,
+   "dur": 11.73,
+   "cues": {
+    "r": 2.3,
+    "s": 2.87,
+    "w": 8.75,
+    "L_b9_05": 1.1,
+    "E_b9_05": 11.23
+   },
+   "enter": "cut",
+   "lines": [
+    "b9_05"
+   ],
+   "snd": [
+    [
+     "stamp",
+     163.063
+    ]
+   ]
+  },
+  {
+   "name": "s9k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "links",
+      "at": 1.5,
+      "title": "that weekend, a new rule: no links to rival platforms",
+      "items": [
+       {
+        "text": "a link to Facebook",
+        "at": [
+         "f",
+         -0.5
         ]
        },
        {
-        "label": "the penalty, paid by a trust of his",
-        "sub": "May 2026",
-        "v": 1.5,
-        "s": "$1.5M",
+        "text": "a link to Instagram",
         "at": [
-         "p",
-         -0.8
+         "ig",
+         -0.4
+        ]
+       },
+       {
+        "text": "a link to Mastodon",
+        "at": [
+         "ma",
+         -0.4
         ]
        }
       ],
-      "note": "Fortune, 9 July 2026"
+      "back": [
+       "h",
+       -0.8
+      ],
+      "out": 9.25,
+      "sfx": [
+       [
+        "tick",
+        [
+         "f",
+         -0.5
+        ]
+       ],
+       [
+        "tick",
+        [
+         "h",
+         -0.8
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "accounts",
+      "at": 9.7,
+      "cols": 1,
+      "w": 900,
+      "title": "the investor",
+      "big": {
+       "text": "the ban on links: the \"last straw\"",
+       "at": [
+        "s",
+        -1.0
+       ]
+      },
+      "items": [
+       {
+        "name": "Paul Graham",
+        "s": 60,
+        "sub": "a million and a half followers",
+        "at": [
+         "g",
+         -0.6
+        ],
+        "state": {
+         "text": "suspended",
+         "at": [
+          "u",
+          -0.6
+         ]
+        }
+       }
+      ],
+      "sfx": [
+       [
+        "stamp",
+        [
+         "u",
+         -0.55
+        ]
+       ]
+      ]
      }
     ],
-    "seed": 46,
-    "flat": true,
+    "seed": 159,
     "bg": {
-     "src": "tw_sec",
-     "cap": "the SEC's headquarters, Washington, D.C. \u00b7 David (dbking) \u00b7 CC BY 2.0",
+     "src": "tw_market",
+     "cap": "Market Street, San Francisco \u00b7 Dllu \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 172.273,
+   "dur": 20.68,
+   "cues": {
+    "f": 4.7,
+    "ig": 5.48,
+    "ma": 6.39,
+    "h": 7.73,
+    "g": 11.3,
+    "s": 15.29,
+    "u": 19.57,
+    "L_a9_12": 0.91,
+    "E_a9_12": 9.82,
+    "L_b9_04": 10.32,
+    "E_b9_04": 20.28
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_12",
+    "b9_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     176.473
+    ],
+    [
+     "tick",
+     179.203
+    ],
+    [
+     "stamp",
+     191.293
+    ]
+   ]
+  },
+  {
+   "name": "s9l",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "no more major changes\n[[without a vote]]",
+      "at": 1.17,
+      "s": 76,
+      "out": 5.66
+     },
+     {
+      "k": "poll",
+      "at": 6.11,
+      "q": "Should he step down as head of Twitter?",
+      "opts": [
+       {
+        "label": "Yes",
+        "pct": 0
+       },
+       {
+        "label": "No",
+        "pct": 0
+       }
+      ],
+      "count": 9999,
+      "note": "he said he would abide by the result",
+      "sfx": [
+       [
+        "ui",
+        [
+         "s",
+         -1.6
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 147,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.87
+    }
+   },
+   "start": 192.953,
+   "dur": 11.95,
+   "cues": {
+    "v": 3.77,
+    "s": 7.71,
+    "a": 10.21,
+    "L_a9_13": 1.1,
+    "E_a9_13": 6.84,
+    "L_a9_14": 7.34,
+    "E_a9_14": 11.55
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_13",
+    "a9_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     199.063
+    ]
+   ]
+  },
+  {
+   "name": "s9m",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "poll",
+      "at": 0.05,
+      "date": "Dec 2022",
+      "q": "Should he step down as head of Twitter?",
+      "opts": [
+       {
+        "label": "Yes",
+        "pct": 57.5,
+        "win": true
+       },
+       {
+        "label": "No",
+        "pct": 42.5
+       }
+      ],
+      "votes": {
+       "to": 17.5,
+       "dec": 1,
+       "unit": " million",
+       "label": "votes",
+       "pre": "about "
+      },
+      "count": [
+       "v",
+       -0.6
+      ],
+      "dur": 2.0,
+      "final": [
+       "g",
+       0.8
+      ],
+      "note": "AP, 19 December 2022 \u00b7 an original card, not a capture of the poll",
+      "sfx": [
+       [
+        "tick",
+        [
+         "v",
+         -0.6
+        ]
+       ],
+       [
+        "land",
+        [
+         "g",
+         0.8
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 148,
+    "bg": {
+     "src": "tw_sfsky",
+     "cap": "San Francisco from Twin Peaks \u00b7 King of Hearts \u00b7 CC BY-SA 3.0",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -266,68 +1439,317 @@
      "fade": 0.5
     }
    },
-   "start": 35.42,
-   "dur": 13.48,
+   "start": 204.903,
+   "dur": 6.83,
    "cues": {
-    "m": 1.31,
-    "p": 6.27,
-    "d": 9.76,
-    "L_p9_05": 1.1,
-    "E_p9_05": 8.3,
-    "L_p9_06": 8.8,
-    "E_p9_06": 12.98
+    "v": 0.33,
+    "g": 3.24,
+    "L_a9_15": -0.0,
+    "E_a9_15": 6.23
    },
    "enter": "cut",
    "lines": [
-    "p9_05",
-    "p9_06"
+    "a9_15"
    ],
    "snd": [
     [
-     "ui",
-     36.53
+     "tick",
+     204.633
     ],
     [
-     "ui",
-     40.89
+     "land",
+     208.943
     ]
    ]
   },
   {
-   "name": "p9d",
+   "name": "s9n",
    "comp": "t",
    "props": {
     "els": [
      {
       "k": "zwords",
-      "text": "\"[[serious misgivings]]\"",
-      "by": "the federal judge who approved the settlement, July 2026 (Fortune)",
-      "at": 3.53,
-      "s": 92,
+      "text": "\"must like [[pain]] a lot\"",
+      "by": "Elon Musk, on whoever takes the job (AP)",
+      "at": 3.3,
+      "s": 84,
       "wt": 400,
       "out": 5.54
      },
      {
       "k": "zwords",
-      "text": "\"[[red flags]]\"",
-      "by": "the same ruling",
-      "at": 5.99,
-      "s": 110,
+      "text": "\"has been in the [[fast lane to bankruptcy]]\"",
+      "by": "Elon Musk, on Twitter (AP)",
+      "at": 6.14,
+      "s": 66,
       "wt": 400,
-      "out": 8.4
+      "out": 9.07
      },
      {
-      "k": "zwords",
-      "text": "but she [[signed]]",
-      "at": 8.85,
-      "s": 110
+      "k": "post",
+      "at": 9.52,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "Dec 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "No one wants the job who can actually keep Twitter alive.",
+        "at": [
+         "n",
+         -0.1
+        ],
+        "s": 42
+       },
+       {
+        "text": "There is no successor.",
+        "at": [
+         "u",
+         -1.0
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
      }
     ],
-    "seed": 47,
+    "seed": 117,
+    "flat": true,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 3.0
+    }
+   },
+   "start": 211.733,
+   "dur": 15.39,
+   "cues": {
+    "p": 4.9,
+    "b": 8.54,
+    "n": 9.92,
+    "u": 14.04,
+    "L_a9_16": -0.0,
+    "E_a9_16": 9.39,
+    "L_a9_17": 9.89,
+    "E_a9_17": 14.79
+   },
+   "enter": "cut",
+   "lines": [
+    "a9_16",
+    "a9_17"
+   ],
+   "snd": [
+    [
+     "msg",
+     221.253
+    ],
+    [
+     "type",
+     221.553,
+     1.5,
+     14
+    ],
+    [
+     "type",
+     224.773,
+     0.6599999999999999,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s9o",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_court",
+      "at": 0.61,
+      "lines": [
+       {
+        "text": "a case about his pay at Tesla",
+        "at": [
+         "p",
+         -0.5
+        ],
+        "s": 62
+       },
+       {
+        "text": "he never meant to be chief executive there either",
+        "at": [
+         "n",
+         -0.6
+        ],
+        "s": 46
+       },
+       {
+        "text": "he preferred to see himself as an engineer",
+        "at": [
+         "e",
+         -0.6
+        ],
+        "s": 46
+       }
+      ],
+      "credit": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+      "over": "November 2022, a Delaware courtroom \u00b7 AP",
+      "out": 11.685
+     },
+     {
+      "k": "plines",
+      "src": "tw_tesla",
+      "at": 12.135,
+      "lines": [
+       {
+        "text": "promised: about a week",
+        "at": [
+         "w",
+         -0.6
+        ],
+        "s": 64
+       },
+       {
+        "text": "by then: well into its second month",
+        "at": [
+         "m",
+         -1.2
+        ],
+        "tone": "text",
+        "s": 64
+       }
+      ],
+      "credit": "new Teslas at the factory \u00b7 Steve Jurvetson \u00b7 CC BY 2.0",
+      "over": "the restructuring of Twitter"
+     }
+    ],
+    "seed": 206,
     "bg": [
      {
-      "src": "tw_dc",
-      "cap": "the federal courthouse, Washington, D.C. \u00b7 Toohool \u00b7 CC BY-SA 4.0",
+      "src": "tw_court",
+      "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 9.54
+     },
+     {
+      "src": "tw_tesla",
+      "cap": "new Teslas at the factory \u00b7 Steve Jurvetson \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 9.24,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 227.123,
+   "dur": 18.485,
+   "cues": {
+    "d": 2.21,
+    "p": 4.22,
+    "n": 6.63,
+    "e": 10.87,
+    "w": 14.935,
+    "m": 17.145,
+    "L_b9_09": 1.1,
+    "E_b9_09": 11.855,
+    "L_b9_10": 12.355,
+    "E_b9_10": 18.085
+   },
+   "enter": "cut",
+   "lines": [
+    "b9_09",
+    "b9_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     227.733
+    ],
+    [
+     "tick",
+     230.843
+    ],
+    [
+     "tick",
+     233.153
+    ],
+    [
+     "tick",
+     237.393
+    ],
+    [
+     "tick",
+     241.458
+    ],
+    [
+     "tick",
+     243.068
+    ]
+   ]
+  },
+  {
+   "name": "s9p",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "in January,\nthe [[furniture]] went",
+      "at": 1.02,
+      "s": 88,
+      "out": 6.4
+     },
+     {
+      "k": "znum",
+      "to": 100000,
+      "pre": "$",
+      "at": 6.85,
+      "dur": 2.2,
+      "s": 300,
+      "cap": "one of more than 600 lots: a statue of the blue bird",
+      "out": 11.58
+     },
+     {
+      "k": "znum",
+      "to": 40000,
+      "pre": "$",
+      "at": 12.03,
+      "dur": 0.7,
+      "s": 300,
+      "cap": "a neon bird",
+      "out": 13.75
+     },
+     {
+      "k": "znum",
+      "to": 13500,
+      "pre": "$",
+      "at": 14.2,
+      "dur": 0.8,
+      "s": 300,
+      "cap": "an espresso machine",
+      "sub": "The Washington Times, January 2023"
+     }
+    ],
+    "seed": 185,
+    "bg": [
+     {
+      "src": "tw_nyhq",
+      "cap": "Twitter's New York office \u00b7 Nan Palmero \u00b7 CC BY 2.0",
       "b": 0.26,
       "zoom": [
        1.03,
@@ -335,49 +1757,59 @@
       ],
       "fade": 0.5,
       "b0": 0.86,
-      "dim": 3.23,
-      "out": 5.87
+      "dim": 0.72,
+      "out": 9.31
      },
      {
-      "src": "tw_gavel",
-      "cap": "a gavel \u00b7 Joe Gratz \u00b7 CC0",
+      "src": "tw_bird",
+      "cap": "a mountain bluebird \u00b7 Dominic Sherony \u00b7 CC BY-SA 2.0",
       "b": 0.25,
       "zoom": [
        1.08,
        1.02
       ],
-      "at": 5.57,
+      "at": 9.01,
       "fade": 0.8
      }
     ]
    },
-   "start": 48.9,
-   "dur": 11.13,
+   "start": 245.608,
+   "dur": 18.02,
    "cues": {
-    "j": 1.46,
-    "m": 4.53,
-    "r": 6.89,
-    "s": 9.55,
-    "L_p9_07": 0.0,
-    "E_p9_07": 5.51,
-    "L_p9_08": 6.01,
-    "E_p9_08": 8.32,
-    "L_p9_09": 8.92,
-    "E_p9_09": 10.13
+    "j": 1.32,
+    "b": 9.45,
+    "n": 12.63,
+    "e": 15.2,
+    "L_a9_18": 1.1,
+    "E_a9_18": 7.23,
+    "L_a9_19": 7.73,
+    "E_a9_19": 17.12
    },
    "enter": "cut",
    "lines": [
-    "p9_07",
-    "p9_08",
-    "p9_09"
+    "a9_18",
+    "a9_19"
    ],
-   "snd": []
+   "snd": [
+    [
+     "tick",
+     254.058
+    ],
+    [
+     "tick",
+     257.638
+    ],
+    [
+     "tick",
+     259.808
+    ]
+   ]
   },
   {
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 60.03,
+   "start": 263.628,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -387,75 +1819,208 @@
  ],
  "lines": [
   {
-   "id": "p9_01",
-   "start": 9.57,
-   "dur": 4.11,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_01.wav",
-   "text": "One piece of the story was still open. The very first one."
+   "id": "a9_01",
+   "start": 10.1,
+   "dur": 8.33,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_01.wav",
+   "text": "Musk had said nobody banned from Twitter would return until there was a \"clear process for doing so\", and a council with \"widely diverse viewpoints\"."
   },
   {
-   "id": "p9_02",
-   "start": 14.18,
-   "dur": 5.56,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_02.wav",
-   "text": "In January 2025, the SEC sued Musk over how he had built his stake."
+   "id": "a9_02",
+   "start": 19.93,
+   "dur": 10.65,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_02.wav",
+   "text": "On the 19th of November, he ran a poll instead. Should Donald Trump be let back? More than 15 million accounts voted. 51.8% said yes."
   },
   {
-   "id": "p9_03",
-   "start": 21.11,
-   "dur": 3.17,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_03.wav",
-   "text": "It said he had told the market too late that he was buying."
+   "id": "a9_03",
+   "start": 31.18,
+   "dur": 3.08,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_03.wav",
+   "text": "\"The people have spoken. Trump will be reinstated.\""
   },
   {
-   "id": "p9_03b",
-   "start": 24.73,
-   "dur": 5.3,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_03b.wav",
-   "text": "It said he bought about $500 million of shares after the deadline had passed."
+   "id": "a9_04",
+   "start": 35.86,
+   "dur": 5.42,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_04.wav",
+   "text": "Trump, who by then had a platform of his own, was not in a hurry. \"I don't see any reason for it.\""
   },
   {
-   "id": "p9_04",
-   "start": 30.53,
-   "dur": 4.39,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_04.wav",
-   "text": "And that the delay had saved him about $150 million."
+   "id": "b9_06",
+   "start": 41.78,
+   "dur": 5.82,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_06.wav",
+   "text": "Trump said Twitter's problems were \"incredible\", and that his own platform was doing \"phenomenally well\"."
   },
   {
-   "id": "p9_05",
-   "start": 36.52,
-   "dur": 7.2,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_05.wav",
-   "text": "In May 2026, the case was settled. A trust of his would pay a penalty of $1.5 million."
+   "id": "b9_01",
+   "start": 49.1,
+   "dur": 8.98,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_01.wav",
+   "text": "One of the first people he let back that week was the comedian Kathy Griffin. She had been banned days earlier, for changing her profile name to \"Elon Musk\"."
   },
   {
-   "id": "p9_06",
-   "start": 44.22,
-   "dur": 4.18,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_06.wav",
-   "text": "The SEC had dropped its demand for the $150 million."
+   "id": "b9_02",
+   "start": 58.58,
+   "dur": 7.365,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_02.wav",
+   "text": "Other accounts came back too, AP reported, including some that had been banned for racist posts, or for spreading misinformation."
   },
   {
-   "id": "p9_07",
-   "start": 48.9,
-   "dur": 5.51,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_07.wav",
-   "text": "In July, a federal judge approved it. She wrote that she had \"serious misgivings\"."
+   "id": "b9_03",
+   "start": 67.445,
+   "dur": 6.525,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_03.wav",
+   "text": "He cut the contractors who moderated content, and dissolved the council that advised the company on trust and safety."
   },
   {
-   "id": "p9_08",
-   "start": 54.91,
-   "dur": 2.31,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_08.wav",
-   "text": "And that she saw \"red flags\"."
+   "id": "b9_08",
+   "start": 74.47,
+   "dur": 4.88,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_08.wav",
+   "text": "Twitter also stopped enforcing its rules on misinformation about Covid-19."
   },
   {
-   "id": "p9_09",
-   "start": 57.82,
-   "dur": 1.21,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p9_09.wav",
-   "text": "But she signed."
+   "id": "a9_05",
+   "start": 79.75,
+   "dur": 8.53,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_05.wav",
+   "text": "In December, Musk gave a group of writers access to the company's internal files. He said he wanted to show \"what really happened\" before he owned it."
+  },
+  {
+   "id": "a9_06",
+   "start": 88.78,
+   "dur": 12.02,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_06.wav",
+   "text": "The Twitter Files came out in instalments. How the company had limited a newspaper story about Hunter Biden's laptop in 2020. How it reduced the reach of some accounts. How it decided to ban Trump."
+  },
+  {
+   "id": "a9_07",
+   "start": 101.2,
+   "dur": 8.82,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_07.wav",
+   "text": "One of the writers, Matt Taibbi, noted what he had not found. \"There's no evidence, that I've seen, of any government involvement in the laptop story.\""
+  },
+  {
+   "id": "b9_07",
+   "start": 110.52,
+   "dur": 15.075,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_07.wav",
+   "text": "Taibbi wrote that requests to take posts down had come from both parties. Musk asked: \"If this isn't a violation of the Constitution's First Amendment, what is?\" CBS News pointed out that the files showed requests, not orders."
+  },
+  {
+   "id": "a9_08",
+   "start": 126.275,
+   "dur": 11.018,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_08.wav",
+   "text": "Jack Dorsey wrote that the files showed \"no ill intent or hidden agendas\". The Atlantic called them \"sloppy, anecdotal, devoid of context, and, well, old news\"."
+  },
+  {
+   "id": "a9_09",
+   "start": 138.283,
+   "dur": 6.68,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_09.wav",
+   "text": "That same month, Musk permanently banned an account that tracked his private jet. He called it a security risk."
+  },
+  {
+   "id": "a9_10",
+   "start": 145.463,
+   "dur": 7.58,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_10.wav",
+   "text": "Then Twitter suspended journalists who had covered it, among them reporters from The New York Times, The Washington Post and CNN."
+  },
+  {
+   "id": "a9_11",
+   "start": 153.543,
+   "dur": 6.6,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_11.wav",
+   "text": "Musk said they had been sharing \"basically assassination coordinates\". Many were restored after another poll."
+  },
+  {
+   "id": "b9_05",
+   "start": 161.643,
+   "dur": 10.13,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_05.wav",
+   "text": "A Washington Post reporter was suspended after asking Musk for an interview. Her editor called it an \"arbitrary suspension\", with \"no warning, process or explanation\"."
+  },
+  {
+   "id": "a9_12",
+   "start": 173.183,
+   "dur": 8.91,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_12.wav",
+   "text": "That weekend, Twitter banned links to rival platforms, including Facebook, Instagram and Mastodon. Within hours, the rule was withdrawn."
+  },
+  {
+   "id": "b9_04",
+   "start": 182.593,
+   "dur": 9.96,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_04.wav",
+   "text": "The investor Paul Graham, with a million and a half followers, called the ban on links the \"last straw\", and told people to find him elsewhere. His account was suspended."
+  },
+  {
+   "id": "a9_13",
+   "start": 194.053,
+   "dur": 5.74,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_13.wav",
+   "text": "Musk promised no more major changes without a vote. Then he put his own job to one."
+  },
+  {
+   "id": "a9_14",
+   "start": 200.293,
+   "dur": 4.21,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_14.wav",
+   "text": "Should he step down as head of Twitter? He said he would abide by the result."
+  },
+  {
+   "id": "a9_15",
+   "start": 204.903,
+   "dur": 6.23,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_15.wav",
+   "text": "About 17.5 million accounts voted. 57.5% said he should go."
+  },
+  {
+   "id": "a9_16",
+   "start": 211.733,
+   "dur": 9.39,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_16.wav",
+   "text": "He had already described the vacancy. Whoever took the job, he wrote, \"must like pain a lot\". The company \"has been in the fast lane to bankruptcy\"."
+  },
+  {
+   "id": "a9_17",
+   "start": 221.623,
+   "dur": 4.9,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_17.wav",
+   "text": "\"No one wants the job who can actually keep Twitter alive. There is no successor.\""
+  },
+  {
+   "id": "b9_09",
+   "start": 228.223,
+   "dur": 10.755,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_09.wav",
+   "text": "That November, in a Delaware courtroom, in a case about his pay at Tesla, he had testified that he never meant to be chief executive there either. He preferred to see himself as an engineer."
+  },
+  {
+   "id": "b9_10",
+   "start": 239.478,
+   "dur": 5.73,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b9_10.wav",
+   "text": "He had said the restructuring of Twitter would take about a week. It was now well into its second month."
+  },
+  {
+   "id": "a9_18",
+   "start": 246.708,
+   "dur": 6.13,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_18.wav",
+   "text": "In January, the furniture went. An auction house sold more than 600 lots from the headquarters."
+  },
+  {
+   "id": "a9_19",
+   "start": 253.338,
+   "dur": 9.39,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a9_19.wav",
+   "text": "A statue of the blue bird went for $100,000. A neon bird, for $40,000. An espresso machine, for $13,500."
   }
  ],
- "t0": 550.146
+ "t0": 1095.196
 }

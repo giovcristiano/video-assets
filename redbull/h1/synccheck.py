@@ -17,7 +17,7 @@ def load(path, ss=None, t=None):
 
 film = load(sys.argv[1])
 off, rows = 0.0, []
-for n in range(1, 11):
+for n in range(1, 15):
     tl = json.load(open(f'{R}/rm/src/rs_p{n}.json'))
     for l in tl['lines']:
         exp = off + l['start']

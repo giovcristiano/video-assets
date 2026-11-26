@@ -1,17 +1,17 @@
 {
- "total": 48.305,
+ "total": 106.172,
  "scenes": [
   {
    "name": "part5",
    "comp": "rs_chapter",
    "props": {
     "n": 5,
-    "title": "The Keys",
-    "q": "What do you do on [[day one]]?",
-    "photo": "tw_sign",
+    "title": "On Hold",
+    "q": "Can you [[walk away]] from a signed deal?",
+    "photo": "tw_market",
     "pos": "50% 50%",
     "b": 0.4,
-    "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0"
+    "cap": "Market Street, San Francisco \u00b7 Dllu \u00b7 CC BY-SA 4.0"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -21,27 +21,395 @@
    "snd": []
   },
   {
-   "name": "p5a",
+   "name": "p3a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "count",
+      "n": 18,
+      "at": 0.73,
+      "dur": 1.3,
+      "label": "days",
+      "to": "13 May: a new post",
+      "out": 5.15,
+      "from": "25 April: signed"
+     },
+     {
+      "k": "zwords",
+      "text": "\"[[temporarily on hold]]\"",
+      "by": "Elon Musk, post of 13 May 2022, on the deal",
+      "at": 5.75,
+      "s": 104,
+      "wt": 400
+     }
+    ],
+    "seed": 14,
+    "flat": true,
+    "bg": {
+     "src": "tw_laptop",
+     "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 9.0,
+   "dur": 8.63,
+   "cues": {
+    "e": 1.13,
+    "h": 6.55,
+    "L_p3_01": 1.1,
+    "E_p3_01": 4.29,
+    "L_p3_02": 4.74,
+    "E_p3_02": 8.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "roll",
+     10.03,
+     11.33
+    ],
+    [
+     "land",
+     11.33
+    ]
+   ]
+  },
+  {
+   "name": "p3b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "how many accounts were\n[[spam, or fake]]?",
+      "at": 1.5,
+      "s": 84,
+      "top": "what he said he wanted to know",
+      "out": 5.17
+     },
+     {
+      "k": "post",
+      "at": 5.62,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "13 May 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "Still committed to acquisition",
+        "at": [
+         "c",
+         -0.6
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 15,
+    "flat": true,
+    "bg": {
+     "src": "tw_server",
+     "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 17.63,
+   "dur": 8.7,
+   "cues": {
+    "s": 3.1,
+    "c": 6.72,
+    "L_p3_03": 0.58,
+    "E_p3_03": 4.63,
+    "L_p3_04": 5.13,
+    "E_p3_04": 8.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03",
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "msg",
+     23.25
+    ],
+    [
+     "type",
+     23.75,
+     0.8999999999999999,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "diverge",
+      "at": 1.5,
+      "title": "13 May 2022: the day of the post",
+      "a": {
+       "label": "Twitter's shares",
+       "sub": "down",
+       "at": [
+        "t",
+        0.2
+       ]
+      },
+      "b": {
+       "label": "Tesla's shares",
+       "sub": "up",
+       "at": [
+        "s",
+        -0.2
+       ]
+      },
+      "note": "AP \u00b7 direction only: an illustration, not the prices",
+      "out": 6.06,
+      "sfx": [
+       [
+        "tick",
+        [
+         "t",
+         0.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "s",
+         -0.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "znum",
+      "to": 5,
+      "unit": "%",
+      "at": 6.51,
+      "dur": 0.8,
+      "s": 320,
+      "cap": "fewer than: Twitter's long-standing estimate of fake accounts",
+      "capAt": [
+       "f",
+       -1.3
+      ],
+      "sub": "NBC News",
+      "subAt": [
+       "f",
+       0.6
+      ]
+     }
+    ],
+    "seed": 179,
+    "bg": [
+     {
+      "src": "tw_wallst",
+      "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 5.3
+     },
+     {
+      "src": "tw_laptop",
+      "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.0,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 26.33,
+   "dur": 10.0,
+   "cues": {
+    "t": 1.8,
+    "s": 3.44,
+    "f": 7.41,
+    "L_b5_01": 0.99,
+    "E_b5_01": 4.87,
+    "L_b5_02": 5.37,
+    "E_b5_02": 9.6
+   },
+   "enter": "cut",
+   "lines": [
+    "b5_01",
+    "b5_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     28.33
+    ],
+    [
+     "tick",
+     29.57
+    ],
+    [
+     "roll",
+     32.84,
+     33.64
+    ],
+    [
+     "land",
+     33.64
+    ]
+   ]
+  },
+  {
+   "name": "s5b",
    "comp": "t",
    "props": {
     "els": [
      {
       "k": "zdate",
-      "top": "Thursday",
-      "text": "27 October 2022",
-      "at": 2.121,
-      "s": 150,
-      "sub": "Twitter belongs to Elon Musk",
+      "text": "8 May 2022",
+      "at": 3.78,
+      "s": 140,
+      "top": "a text read out in court",
+      "sub": "to his banker: slow down, because of the war in Ukraine",
       "subAt": [
-       "b",
-       -0.5
-      ]
+       "u",
+       -2.2
+      ],
+      "out": 8.75
+     },
+     {
+      "k": "texts",
+      "at": 9.2,
+      "sub": "8 May 2022 \u00b7 Elon Musk to his banker",
+      "rows": [
+       {
+        "who": "Elon Musk",
+        "side": "r",
+        "text": "It won't make sense to buy Twitter if we're heading into World War 3.",
+        "at": [
+         "w",
+         -0.8
+        ],
+        "s": 38
+       }
+      ],
+      "foot": "read out in court, September 2022 (NPR)",
+      "out": 13.31
+     },
+     {
+      "k": "zwords",
+      "text": "five days later: \"on hold\".\n[[No mention of the war]]",
+      "at": 13.76,
+      "s": 70
      }
     ],
-    "seed": 24,
+    "seed": 88,
+    "flat": true,
     "bg": {
-     "src": "tw_sign",
-     "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0",
+     "src": "tw_ukraine",
+     "cap": "Independence Square, Kyiv \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 3.48
+    }
+   },
+   "start": 36.33,
+   "dur": 18.38,
+   "cues": {
+    "d": 4.38,
+    "u": 8.68,
+    "w": 10.4,
+    "h": 14.76,
+    "L_a5_01": 0.0,
+    "E_a5_01": 9.37,
+    "L_a5_02": 9.87,
+    "E_a5_02": 13.3,
+    "L_a5_03": 13.9,
+    "E_a5_03": 17.88
+   },
+   "enter": "cut",
+   "lines": [
+    "a5_01",
+    "a5_02",
+    "a5_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.11
+    ],
+    [
+     "ui",
+     45.53
+    ],
+    [
+     "msg",
+     45.93
+    ]
+   ]
+  },
+  {
+   "name": "s5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "texts",
+      "at": 2.12,
+      "sub": "Elon Musk, in another message",
+      "rows": [
+       {
+        "who": "Elon Musk",
+        "side": "r",
+        "text": "Purging fake users will make the numbers look terrible.",
+        "at": [
+         "p",
+         -0.4
+        ],
+        "s": 38
+       }
+      ],
+      "foot": "words quoted from the texts filed in court (NPR, Fortune): set in type, not a capture"
+     }
+    ],
+    "seed": 89,
+    "flat": true,
+    "bg": {
+     "src": "tw_server",
+     "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -52,237 +420,158 @@
      "dim": 1.82
     }
    },
-   "start": 9.0,
-   "dur": 8.011,
+   "start": 54.71,
+   "dur": 7.29,
    "cues": {
-    "s": 1.23,
-    "d": 2.621,
-    "b": 5.761,
-    "L_p5_01": 0.0,
-    "E_p5_01": 1.921,
-    "L_p5_02": 2.371,
-    "E_p5_02": 7.611
+    "p": 3.72,
+    "L_a5_04": 0.0,
+    "E_a5_04": 6.79
    },
    "enter": "cut",
    "lines": [
-    "p5_01",
-    "p5_02"
+    "a5_04"
    ],
    "snd": [
     [
      "ui",
-     11.121
+     56.83
+    ],
+    [
+     "msg",
+     58.03
     ]
    ]
   },
   {
-   "name": "p5b",
+   "name": "p3c",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zlist",
-      "at": 0.66,
-      "w": 1250,
-      "s": 46,
-      "title": "fired that day",
-      "items": [
-       {
-        "text": "Parag Agrawal, chief executive",
-        "at": [
-         "c",
-         -0.3
-        ]
-       },
-       {
-        "text": "Ned Segal, chief financial officer",
-        "at": [
-         "f",
-         -0.5
-        ]
-       },
-       {
-        "text": "Sean Edgett, general counsel",
-        "at": [
-         "g",
-         -0.3
-        ]
-       },
-       {
-        "text": "Vijaya Gadde, head of legal and policy",
-        "at": [
-         "l",
-         -0.6
-        ]
-       }
-      ],
-      "foot": "Axios, 28 October 2022"
-     }
-    ],
-    "seed": 25,
-    "bg": {
-     "src": "tw_cubicle",
-     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
-     "b": 0.2,
-     "zoom": [
-      1.03,
-      1.1
-     ],
-     "fade": 0.5
-    }
-   },
-   "start": 17.011,
-   "dur": 8.76,
-   "cues": {
-    "c": 1.26,
-    "f": 2.78,
-    "g": 4.12,
-    "l": 5.87,
-    "x": 7.17,
-    "L_p5_03": 1.1,
-    "E_p5_03": 8.26
-   },
-   "enter": "cut",
-   "lines": [
-    "p5_03"
-   ],
-   "snd": [
-    [
-     "tick",
-     17.971
-    ],
-    [
-     "tick",
-     19.291
-    ],
-    [
-     "tick",
-     20.831
-    ],
-    [
-     "tick",
-     22.281
-    ]
-   ]
-  },
-  {
-   "name": "p5c",
-   "comp": "t",
-   "props": {
-    "els": [
-     {
-      "k": "post",
-      "at": 0.75,
-      "who": "Elon Musk",
-      "role": "post",
-      "date": "27 Oct 2022",
-      "photo": "tw_musk",
+      "k": "zwho",
+      "name": "Parag Agrawal",
+      "top": "16 May 2022",
+      "role": "publishes how Twitter counts spam",
+      "photo": "tw_agrawal",
+      "pw": 360,
+      "ph": 460,
       "pos": "50% 22%",
-      "lines": [
-       {
-        "text": "the bird is freed",
-        "at": [
-         "b",
-         -0.3
-        ]
-       }
-      ],
-      "src": "words as quoted in the sources: not a capture of the post",
-      "out": 6.93
+      "note": "photograph from 2005 \u00b7 icpcnews \u00b7 CC BY 2.0",
+      "at": 1.5,
+      "s": 72,
+      "tw": 900,
+      "out": 6.24
      },
      {
       "k": "zwords",
-      "text": "[[\u201cChief Twit\u201d]]",
-      "at": 7.53,
-      "s": 130,
-      "top": "his new profile"
+      "text": "one emoji",
+      "at": 6.69,
+      "s": 120,
+      "top": "Musk's reply",
+      "by": "it was not a compliment",
+      "byAt": [
+       "c",
+       -0.9
+      ]
      }
     ],
-    "seed": 26,
-    "flat": true,
+    "seed": 16,
     "bg": {
-     "src": "tw_sfsky",
-     "cap": "San Francisco from Twin Peaks \u00b7 King of Hearts \u00b7 CC BY-SA 3.0",
+     "src": "tw_market",
+     "cap": "Market Street, San Francisco \u00b7 Dllu \u00b7 CC BY-SA 4.0",
      "b": 0.26,
      "zoom": [
       1.03,
       1.1
      ],
-     "fade": 0.5
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
     }
    },
-   "start": 25.771,
-   "dur": 10.05,
+   "start": 62.0,
+   "dur": 11.11,
    "cues": {
-    "f": 1.35,
-    "b": 4.67,
-    "t": 8.53,
-    "L_p5_04": 1.1,
-    "E_p5_04": 3.99,
-    "L_p5_05": 4.49,
-    "E_p5_05": 6.13,
-    "L_p5_06": 6.63,
-    "E_p5_06": 9.55
+    "a": 2.2,
+    "l": 3.07,
+    "e": 7.89,
+    "c": 9.7,
+    "L_p3_05": 0.95,
+    "E_p3_05": 5.92,
+    "L_p3_06": 6.42,
+    "E_p3_06": 10.51
    },
    "enter": "cut",
    "lines": [
-    "p5_04",
-    "p5_05",
-    "p5_06"
+    "p3_05",
+    "p3_06"
    ],
    "snd": [
     [
-     "msg",
-     26.521
-    ],
-    [
-     "type",
-     30.141,
-     0.51,
-     14
+     "ui",
+     63.5
     ]
    ]
   },
   {
-   "name": "p5d",
+   "name": "p3d",
    "comp": "t",
    "props": {
     "els": [
      {
       "k": "zwords",
-      "text": "a \"[[free-for-all hellscape]]\"",
-      "by": "what he told advertisers Twitter could not become, 27 October 2022",
-      "at": 3.26,
-      "s": 84,
-      "wt": 400,
-      "out": 5.93
+      "text": "the market\n[[had fallen]]",
+      "at": 2.66,
+      "s": 96,
+      "top": "what Twitter later told a court had changed",
+      "out": 5.6
      },
      {
-      "k": "obj",
-      "type": "Advertiser",
-      "title": "General Motors",
-      "icon": "doc",
-      "at": 6.38,
-      "rows": [
+      "k": "graph",
+      "at": 6.05,
+      "nodes": [
        {
-        "k": "28 October 2022",
-        "v": "pauses its advertising on Twitter",
+        "id": "t",
+        "label": "Tesla",
+        "x": 960,
+        "y": 300,
         "at": [
-         "g",
-         0.2
+         "t",
+         -0.5
         ],
-        "tone": "red"
+        "logo": "tesla",
+        "big": true,
+        "sub": "Musk's stake"
        }
       ],
-      "w": 1400,
-      "foot": "Bloomberg"
+      "edges": [],
+      "out": 7.81
+     },
+     {
+      "k": "znum",
+      "to": 100,
+      "pre": "$",
+      "unit": "B",
+      "at": 8.26,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "lost from the value of his Tesla stake since its peak: more than",
+      "capAt": [
+       "h",
+       -1.2
+      ],
+      "sub": "Twitter's complaint, 12 July 2022",
+      "subAt": [
+       "h",
+       0.5
+      ]
      }
     ],
-    "seed": 27,
+    "seed": 17,
     "bg": [
      {
-      "src": "tw_gm",
-      "cap": "General Motors headquarters, Detroit \u00b7 Crisco 1492 \u00b7 public domain",
+      "src": "tw_tesla",
+      "cap": "new Teslas at the factory \u00b7 Steve Jurvetson \u00b7 CC BY 2.0",
       "b": 0.26,
       "zoom": [
        1.03,
@@ -290,46 +579,202 @@
       ],
       "fade": 0.5,
       "b0": 0.86,
-      "dim": 2.96,
-      "out": 5.57
+      "dim": 2.36,
+      "out": 4.16
      },
      {
-      "src": "tw_tsq2",
-      "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+      "src": "tw_frem",
+      "cap": "the Tesla factory, Fremont \u00b7 Maurizio Pesce \u00b7 CC BY 2.0",
       "b": 0.25,
       "zoom": [
        1.08,
        1.02
       ],
-      "at": 5.27,
+      "at": 3.86,
+      "fade": 0.8,
+      "out": 5.47
+     },
+     {
+      "src": "tw_giga",
+      "cap": "Tesla's Gigafactory Texas, 2022 \u00b7 Larry D. Moore \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 5.17,
+      "fade": 0.8,
+      "out": 8.06
+     },
+     {
+      "src": "tw_models",
+      "cap": "a Tesla Model S \u00b7 Alexander-93 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.76,
+      "fade": 0.8,
+      "out": 10.64
+     },
+     {
+      "src": "tw_cyber",
+      "cap": "a Tesla Cybertruck \u00b7 Alexander-93 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 10.34,
       "fade": 0.8
      }
     ]
    },
-   "start": 35.821,
-   "dur": 10.534,
+   "start": 73.11,
+   "dur": 12.93,
    "cues": {
-    "a": 0.53,
-    "h": 4.46,
-    "g": 6.88,
-    "L_p5_07": -0.0,
-    "E_p5_07": 5.39,
-    "L_p5_08": 5.89,
-    "E_p5_08": 9.634
+    "m": 3.56,
+    "t": 6.55,
+    "h": 9.16,
+    "L_p3_06b": 0.0,
+    "E_p3_06b": 5.04,
+    "L_p3_06c": 5.54,
+    "E_p3_06c": 12.43
    },
    "enter": "cut",
    "lines": [
-    "p5_07",
-    "p5_08"
+    "p3_06b",
+    "p3_06c"
    ],
    "snd": [
     [
      "ui",
-     42.201
+     79.16
     ],
     [
-     "tick",
-     42.901
+     "roll",
+     81.37,
+     82.37
+    ],
+    [
+     "land",
+     82.37
+    ]
+   ]
+  },
+  {
+   "name": "s5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "June: he threatens\nto [[end the agreement]]",
+      "at": 1.01,
+      "s": 76,
+      "by": "accusing Twitter of withholding data",
+      "byAt": [
+       "w",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 90,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.71
+    }
+   },
+   "start": 86.04,
+   "dur": 5.959,
+   "cues": {
+    "j": 1.31,
+    "w": 4.56,
+    "L_b5_03": 1.1,
+    "E_b5_03": 5.559
+   },
+   "enter": "cut",
+   "lines": [
+    "b5_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p3e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "8 July 2022",
+      "at": 1.0,
+      "s": 160,
+      "sub": "a letter from Musk's lawyers",
+      "out": 4.69
+     },
+     {
+      "k": "zwords",
+      "text": "\"[[false and misleading]] representations\"",
+      "by": "what the letter accused Twitter of (NPR)",
+      "at": 5.14,
+      "s": 74,
+      "wt": 400,
+      "out": 8.73
+     },
+     {
+      "k": "zwords",
+      "text": "he was\n[[ending the agreement]]",
+      "at": 9.18,
+      "s": 100
+     }
+    ],
+    "seed": 18,
+    "flat": true,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.7
+    }
+   },
+   "start": 91.999,
+   "dur": 12.223,
+   "cues": {
+    "d": 1.4,
+    "f": 5.94,
+    "e": 10.18,
+    "L_p3_07": 1.1,
+    "E_p3_07": 4.18,
+    "L_p3_08": 4.63,
+    "E_p3_08": 8.52,
+    "L_p3_09": 9.02,
+    "E_p3_09": 11.323
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07",
+    "p3_08",
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     92.999
     ]
    ]
   },
@@ -337,7 +782,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 46.355,
+   "start": 104.222,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -347,61 +792,131 @@
  ],
  "lines": [
   {
-   "id": "p5_01",
-   "start": 9.0,
-   "dur": 1.921,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_01.wav",
-   "text": "He closed with a day to spare."
+   "id": "p3_01",
+   "start": 10.1,
+   "dur": 3.19,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_01.wav",
+   "text": "Eighteen days after signing, Musk posted again."
   },
   {
-   "id": "p5_02",
-   "start": 11.371,
-   "dur": 5.24,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_02.wav",
-   "text": "On the 27th of October, 2022, Twitter belonged to Elon Musk."
+   "id": "p3_02",
+   "start": 13.74,
+   "dur": 3.49,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_02.wav",
+   "text": "The deal, he wrote, was \"temporarily on hold\"."
   },
   {
-   "id": "p5_03",
-   "start": 18.111,
-   "dur": 7.16,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_03.wav",
-   "text": "The chief executive, the chief financial officer, the general counsel and the head of legal and policy were fired that day."
+   "id": "p3_03",
+   "start": 18.21,
+   "dur": 4.05,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_03.wav",
+   "text": "He wanted more detail on how many accounts were spam, or fake."
   },
   {
-   "id": "p5_04",
-   "start": 26.871,
-   "dur": 2.89,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_04.wav",
-   "text": "His first post as owner was four words long."
+   "id": "p3_04",
+   "start": 22.76,
+   "dur": 3.07,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_04.wav",
+   "text": "He added that he was \"still committed to acquisition\"."
   },
   {
-   "id": "p5_05",
-   "start": 30.261,
-   "dur": 1.64,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_05.wav",
-   "text": "\"The bird is freed.\""
+   "id": "b5_01",
+   "start": 27.32,
+   "dur": 3.88,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b5_01.wav",
+   "text": "That day, Twitter's shares fell. Tesla's went up."
   },
   {
-   "id": "p5_06",
-   "start": 32.401,
-   "dur": 2.92,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_06.wav",
-   "text": "He changed his profile to read \"Chief Twit\"."
+   "id": "b5_02",
+   "start": 31.7,
+   "dur": 4.23,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b5_02.wav",
+   "text": "Twitter had long estimated that fewer than 5% of its accounts were fake."
   },
   {
-   "id": "p5_07",
-   "start": 35.821,
-   "dur": 5.39,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_07.wav",
-   "text": "And he told advertisers that Twitter could not become what he called a \"free-for-all hellscape\"."
+   "id": "a5_01",
+   "start": 36.33,
+   "dur": 9.37,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a5_01.wav",
+   "text": "A text read out in court months later showed what else was on his mind. On the 8th of May, he had asked his banker to slow things down, because of the war in Ukraine."
   },
   {
-   "id": "p5_08",
-   "start": 41.711,
-   "dur": 3.744,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p5_08.wav",
-   "text": "The next day, General Motors paused its advertising on Twitter."
+   "id": "a5_02",
+   "start": 46.2,
+   "dur": 3.43,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a5_02.wav",
+   "text": "\"It won't make sense to buy Twitter if we're heading into World War 3.\""
+  },
+  {
+   "id": "a5_03",
+   "start": 50.23,
+   "dur": 3.98,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a5_03.wav",
+   "text": "His post about the hold, five days later, did not mention the war."
+  },
+  {
+   "id": "a5_04",
+   "start": 54.71,
+   "dur": 6.79,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a5_04.wav",
+   "text": "And in another message, he had already seen the trouble coming. \"Purging fake users will make the numbers look terrible.\""
+  },
+  {
+   "id": "p3_05",
+   "start": 62.95,
+   "dur": 4.97,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_05.wav",
+   "text": "Three days later, Agrawal published a long explanation of how Twitter counted spam."
+  },
+  {
+   "id": "p3_06",
+   "start": 68.42,
+   "dur": 4.09,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_06.wav",
+   "text": "Musk replied with a single emoji. It was not a compliment."
+  },
+  {
+   "id": "p3_06b",
+   "start": 73.11,
+   "dur": 5.04,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_06b.wav",
+   "text": "Twitter would later tell a court what it thought had really changed. The market had fallen."
+  },
+  {
+   "id": "p3_06c",
+   "start": 78.65,
+   "dur": 6.89,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_06c.wav",
+   "text": "And Musk's stake in Tesla, its complaint said, had lost more than $100 billion in value since its peak."
+  },
+  {
+   "id": "b5_03",
+   "start": 87.14,
+   "dur": 4.459,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b5_03.wav",
+   "text": "In June, he threatened to end the agreement, accusing Twitter of withholding data."
+  },
+  {
+   "id": "p3_07",
+   "start": 93.099,
+   "dur": 3.08,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_07.wav",
+   "text": "On the 8th of July, his lawyers sent Twitter a letter."
+  },
+  {
+   "id": "p3_08",
+   "start": 96.629,
+   "dur": 3.89,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_08.wav",
+   "text": "It accused the company of \"false and misleading representations\"."
+  },
+  {
+   "id": "p3_09",
+   "start": 101.019,
+   "dur": 2.303,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p3_09.wav",
+   "text": "And it said he was ending the agreement."
   }
  ],
- "t0": 280.25
+ "t0": 647.211
 }

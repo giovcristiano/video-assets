@@ -1,0 +1,7 @@
+// (run from a copy inside a tree's rm/ folder so the imports resolve) A flat world map (Natural Earth 110m via world-atlas, public domain) for the films' own map devices:  node mkwmap.mjs <out.json>
+import fs from 'fs'; import {geoNaturalEarth1, geoPath} from 'd3-geo'; import {feature} from 'topojson-client';
+const D = ['/home/claude/anthropic_v2/node_modules/world-atlas/countries-110m.json', '/tmp/claude-0/-home-claude/1085c603-a156-5917-ab70-5d90b6535478/scratchpad/npmx/node_modules/world-atlas/countries-110m.json'].find(p => fs.existsSync(p));
+const w = JSON.parse(fs.readFileSync(D)); const proj = geoNaturalEarth1().scale(330).translate([960, 580]); const path = geoPath(proj); const r = d => d.replace(/(\d+\.\d)\d+/g, '$1');
+const out = []; for (const f of feature(w, w.objects.countries).features) { if (f.properties.name === 'Antarctica') continue; const d = path(f); if (d) out.push({n: f.properties.name, d: r(d), c: path.centroid(f).map(x => Math.round(x))}); }
+const FIX = {'United States of America': proj([-98, 39]), France: proj([2.5, 46.5]), Norway: proj([9, 61])}; for (const o of out) if (FIX[o.n]) o.c = FIX[o.n].map(x => Math.round(x));
+fs.writeFileSync(process.argv[2], JSON.stringify({countries: out})); console.log(out.length, fs.statSync(process.argv[2]).size, out.filter(o => ['Austria', 'Hungary', 'Slovenia', 'Germany', 'United Kingdom', 'United States of America', 'France', 'Denmark', 'Brazil', 'Thailand'].includes(o.n)).map(o => o.n + ' ' + o.c));

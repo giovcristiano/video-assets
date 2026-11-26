@@ -71,6 +71,7 @@ def auto_snd(els, mp=None):
         elif k == 'split': o += [('ui', _ref(at))] + [('pop', _ref(p['at'])) for p in e.get('parts', []) if p.get('at') is not None]
         elif k == 'cans': o += [('roll', _ref(e['a']['at']), _end(e['a']['at'], 1.2)), ('land', _shift(e['a']['at'], 1.2))] + ([('roll', _ref(e['b']['at']), _end(e['b']['at'], 1.8)), ('land', _shift(e['b']['at'], 1.8))] if e.get('b') else [])
         elif k == 'tag': o += [('paper', _ref(i['at'])) for i in e.get('items', []) if i.get('at') is not None]
+        elif k == 'texts': o += [('ui', _ref(at))] + [('msg', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None]
         elif k == 'crowd': o += [('ui', _ref(at))] + ([('roll', _ref(e['cutAt']), _end(e['cutAt'], 1.8)), ('land', _shift(e['cutAt'], 1.8))] if e.get('cutAt') is not None else [])
         elif k == 'days': o += [('tick', _ref(d['at'])) for d in e.get('items', []) if d.get('at') is not None]
     if mp:

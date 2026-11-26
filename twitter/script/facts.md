@@ -66,3 +66,34 @@ Labels: **confirmed** (company, filing, court, regulator), **on record** (a name
 - User numbers and revenue after 2022 (private company; estimates only).
 - The content of the posts behind the 2023 advertiser pause.
 - Zatko's whistleblower complaint (not needed for the line of the story).
+
+## Sources added for the long cut (fetched 26 Nov 2026)
+- T16 CNBC, 29 Oct 2022, "A brief history of Twitter, from its founding in 2006 to the Musk takeover"
+- T17 TechCrunch, 7 Nov 2013, Twitter's first day on the NYSE
+- T18 NPR, 30 Sep 2022, "Texts released ahead of Twitter trial show Elon Musk assembling the deal"
+- T19 Fortune, 30 Sep 2022 (the texts: Dorsey, Ellison, Hoffman, Bankman-Fried, Rogan, Döpfner, Merill)
+- T20 NPR, 13 Sep 2022 (Peiter Zatko's Senate testimony)
+- T21 Fortune, 11 Nov 2022 (the fake Eli Lilly account)
+- T22 AP via PBS NewsHour, 19 Dec 2022 (the poll on stepping down; suspensions; the links ban)
+- T23 Al Jazeera, 20 Nov 2022 (Trump reinstated)
+- T24 Columbia Journalism Review, July 2023 (rate limits; Threads; ad revenue)
+- T25 Fortune / AFP, 9 Oct 2024 (Brazil lifts the ban)
+- T26 Fox Business via KTVU, 9 Oct 2025 (severance suits settled)
+- T27 Reuters via The Star, 29 Apr 2025 (banks sell the last of the buyout debt)
+- T28 European Commission, 5 Dec 2025, "Commission fines X EUR 120 million under the Digital Services Act"
+- T29 SEC press release 2018-226, 29 Sep 2018 (the "funding secured" settlement)
+- T30 CBS News, 14 Dec 2022, "Twitter Files: what they are and why they matter"
+- T31 CBS News, Aug/Sep 2024 (San Francisco headquarters to close 13 Sept; move to Texas; first office at 164 South Park)
+- T32 The Washington Times, 19 Jan 2023 (the headquarters auction)
+- T33 NPR, 31 July 2023 (the X sign: 24 complaints)
+- T34 AP timeline via KSAT, 27 Oct 2022
+- T35 TechCrunch, 2 Jan 2024 (Fidelity marks X down 71.5%; advertisers; NYT and FT estimates)
+- T36 Fortune, 8 Aug 2024 (X sues GARM and the WFA; GARM discontinues)
+
+## Notes on the long cut
+- Could not be re-read today (rate limited): the complaint text at the Harvard forum (T3). No new quotes were taken from it.
+- Brazil: Fortune/AFP gives 31 August for the block; other reports say 30 August. Script: "at the end of August 2024".
+- The buyout debt "nearly two years" is Reuters's wording (T27); attributed in the line.
+- The texts: T18 does not name the recipient of "Purging fake users..." and calls the context of "universally beloved" unclear; both are quoted without a claimed context.
+- The Twitter Files: the film gives what they covered, one writer's own caveat, Dorsey's view and The Atlantic's; Musk's First Amendment question and CBS's note on it.
+- Not named: the Washington Post reporter suspended (private person for the film's purposes); the games-company founder.

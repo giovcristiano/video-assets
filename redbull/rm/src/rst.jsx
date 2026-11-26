@@ -10,9 +10,11 @@ import {PLK, BP, Icon} from './oad.jsx';
 import {FTK} from './ftd.jsx';
 import {WWK} from './wwd.jsx';
 import {RBK} from './rbd.jsx';
+import {RBK2} from './rbd2.jsx';
+import {RBK3} from './rbd3.jsx';
 import {TH} from './edtheme.js';
 const KINDE = Object.fromEntries(Object.entries(ED).map(([k, C]) => [k, p => <C t={p.t} c={p.cues} sd={p.sd} e={p}/>]));
-const KIND = {...KINDE, ...Object.fromEntries(Object.entries({...RSK, ...RSK2, ...PLK, ...FTK, ...WWK, ...RBK}).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>])),
+const KIND = {...KINDE, ...Object.fromEntries(Object.entries({...RSK, ...RSK2, ...PLK, ...FTK, ...WWK, ...RBK, ...RBK2, ...RBK3}).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>])),
   t: ({t, cues, at, text, s = 44, w = 400, c, ls = 0}) => <div style={fadeUp(t, A(cues, at))}><T s={s} w={w} c={c || RS.text} ls={ls} style={{whiteSpace: 'pre', textAlign: 'center'}}>{text}</T></div>};
 const CAMS = [{z: [-40, 50], rx: [1.4, .3], ry: [-1.8, 1.1]}, {z: [20, 90], rx: [.7, 0], ry: [1.4, -1.1]}, {z: [40, -20], rx: [.3, 1.6], ry: [1.4, -1.4]}, {z: [-20, 60], rx: [1.6, .6], ry: [1.1, -1.8]}];
 const MASK = {l: 'linear-gradient(90deg, transparent 0%, #000 42%)', r: 'linear-gradient(270deg, transparent 0%, #000 42%)'};

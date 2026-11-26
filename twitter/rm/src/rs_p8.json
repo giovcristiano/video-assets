@@ -1,17 +1,17 @@
 {
- "total": 71.821,
+ "total": 145.654,
  "scenes": [
   {
    "name": "part8",
    "comp": "rs_chapter",
    "props": {
     "n": 8,
-    "title": "The Merger",
-    "q": "Who owns X [[now]]?",
-    "photo": "tw_spacex",
+    "title": "The Cuts",
+    "q": "How many people does Twitter [[need]]?",
+    "photo": "tw_cubicle",
     "pos": "50% 50%",
     "b": 0.4,
-    "cap": "SpaceX's Starship site, Texas \u00b7 Jared Krahn \u00b7 CC BY-SA 4.0"
+    "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -21,188 +21,393 @@
    "snd": []
   },
   {
-   "name": "p8a",
+   "name": "p6a",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zdate",
-      "text": "28 March 2025",
-      "at": 0.93,
-      "s": 150,
-      "sub": "one more deal, with Musk on both sides",
-      "subAt": [
-       "b",
-       -0.6
+      "k": "crowd",
+      "at": 0.0,
+      "cutAt": [
+       "c",
+       -0.8
       ],
-      "out": 9.62
-     },
-     {
-      "k": "graph",
-      "at": 10.07,
-      "nodes": [
-       {
-        "id": "a",
-        "label": "xAI",
-        "x": 560,
-        "y": 500,
-        "at": [
-         "x",
-         -0.6
-        ],
-        "sub": "Musk's AI company",
-        "big": true
-       },
-       {
-        "id": "x",
-        "label": "X",
-        "x": 1360,
-        "y": 500,
-        "at": [
-         "a",
-         -0.2
-        ],
-        "logo": "x",
-        "big": true,
-        "sub": "the former Twitter"
-       }
-      ],
-      "edges": [
-       {
-        "a": "a",
-        "b": "x",
-        "at": [
-         "a",
-         0.2
-        ],
-        "tone": "blue",
-        "label": "acquires, paid in shares"
-       }
-      ]
+      "cut": 3700,
+      "cutLabel": "about 3,700 cut, a week after the deal closed",
+      "note": "one dot = 50 people \u00b7 CBS News, Bloomberg"
      }
     ],
-    "seed": 40,
-    "bg": [
-     {
-      "src": "tw_dcenter",
-      "cap": "a data centre (not xAI's) \u00b7 PiDatacenters \u00b7 CC BY-SA 4.0",
-      "b": 0.26,
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "fade": 0.5,
-      "b0": 0.86,
-      "dim": 0.63,
-      "out": 6.2
-     },
-     {
-      "src": "tw_memphis",
-      "cap": "Memphis, Tennessee \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.08,
-       1.02
-      ],
-      "at": 5.9,
-      "fade": 0.8,
-      "out": 12.09
-     },
-     {
-      "src": "tw_server",
-      "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.03,
-       1.09
-      ],
-      "at": 11.79,
-      "fade": 0.8
-     }
-    ]
+    "seed": 28,
+    "flat": true
    },
    "start": 9.0,
-   "dur": 17.69,
+   "dur": 9.058,
    "cues": {
-    "d": 1.33,
-    "b": 7.13,
-    "x": 10.67,
-    "a": 11.83,
-    "s": 16.36,
-    "L_p8_01": 1.1,
-    "E_p8_01": 8.28,
-    "L_p8_02": 8.73,
-    "E_p8_02": 13.06,
-    "L_p8_03": 13.56,
-    "E_p8_03": 17.19
+    "e": 0.92,
+    "w": 3.988,
+    "c": 5.938,
+    "L_p6_01": 0.0,
+    "E_p6_01": 3.438,
+    "L_p6_02": 3.888,
+    "E_p6_02": 8.458
    },
    "enter": "cut",
    "lines": [
-    "p8_01",
-    "p8_02",
-    "p8_03"
+    "p6_01",
+    "p6_02"
    ],
    "snd": [
     [
      "ui",
-     9.93
+     9.0
     ],
     [
-     "ui",
-     19.07
+     "roll",
+     14.138,
+     15.938
     ],
     [
-     "ui",
-     20.63
-    ],
-    [
-     "tick",
-     21.03
+     "land",
+     15.938
     ]
    ]
   },
   {
-   "name": "p8b",
+   "name": "s8a",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "bars",
-      "title": "what X was worth",
-      "at": 1.5,
-      "lw": 560,
-      "items": [
+      "k": "zwords",
+      "text": "among those laid off:\nthe people who worked\nagainst [[misinformation]]",
+      "at": 0.23,
+      "s": 68,
+      "top": "NBC News"
+     }
+    ],
+    "seed": 98,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 18.058,
+   "dur": 6.465,
+   "cues": {
+    "m": 2.43,
+    "L_b8_01": 1.1,
+    "E_b8_01": 6.065
+   },
+   "enter": "cut",
+   "lines": [
+    "b8_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 0.98,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "4 Nov 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
        {
-        "label": "what he paid, October 2022",
-        "v": 44,
-        "s": "$44B",
-        "tone": "dim",
+        "text": "Regarding Twitter's reduction in force,",
         "at": [
-         "p",
-         -0.8
-        ]
+         "r",
+         -0.3
+        ],
+        "s": 44
        },
        {
-        "label": "his own figure, March 2025",
-        "sub": "\"$45B less $12B debt\"",
-        "v": 33,
-        "s": "$33B",
-        "tone": "red",
+        "text": "unfortunately there is no choice when the",
         "at": [
-         "v",
-         -0.7
+         "n",
+         -1.0
+        ],
+        "s": 44
+       },
+       {
+        "text": "company is losing over $4M/day.",
+        "at": [
+         "m",
+         -1.2
+        ],
+        "s": 44
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 29,
+    "flat": true,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.68
+    }
+   },
+   "start": 24.523,
+   "dur": 9.58,
+   "cues": {
+    "r": 1.88,
+    "n": 4.97,
+    "m": 7.05,
+    "L_p6_03": 1.1,
+    "E_p6_03": 3.17,
+    "L_p6_04": 3.62,
+    "E_p6_04": 9.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03",
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "msg",
+     25.503
+    ],
+    [
+     "type",
+     26.103,
+     1.17,
+     14
+    ],
+    [
+     "type",
+     28.493,
+     1.23,
+     14
+    ],
+    [
+     "type",
+     30.373,
+     0.9299999999999999,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s8b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "staff",
+      "at": 1.49,
+      "one": [
+       "e",
+       -0.5
+      ],
+      "more": [
+       "t",
+       -0.8
+      ],
+      "spoke": [
+       "c",
+       -1.6
+      ],
+      "note": "NBC News \u00b7 one dot is one person; the size of the team is an illustration",
+      "sfx": [
+       [
+        "tick",
+        [
+         "e",
+         -0.5
+        ]
+       ],
+       [
+        "tick",
+        [
+         "t",
+         -0.8
+        ]
+       ],
+       [
+        "tick",
+        [
+         "c",
+         -1.6
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 157,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.19
+    }
+   },
+   "start": 34.103,
+   "dur": 9.775,
+   "cues": {
+    "e": 3.09,
+    "t": 4.62,
+    "c": 6.47,
+    "L_b8_02": 1.1,
+    "E_b8_02": 9.375
+   },
+   "enter": "cut",
+   "lines": [
+    "b8_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     36.693
+    ],
+    [
+     "tick",
+     37.923
+    ],
+    [
+     "tick",
+     38.973
+    ]
+   ]
+  },
+  {
+   "name": "p6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the [[blue check mark]]",
+      "at": 1.4,
+      "s": 110,
+      "by": "a sign that an account was who it claimed to be",
+      "byAt": [
+       "s",
+       -0.3
+      ],
+      "out": 6.48
+     },
+     {
+      "k": "post",
+      "at": 6.93,
+      "who": "Elon Musk",
+      "role": "reply to the author Stephen King",
+      "date": "31 Oct 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "How about $8?",
+        "at": [
+         "e",
+         -0.4
         ]
        }
       ],
-      "note": "Musk's post, 28 March 2025 (TechCrunch)"
+      "src": "words as quoted in the sources: not a capture of the post"
      }
     ],
-    "seed": 41,
+    "seed": 30,
     "flat": true,
     "bg": {
-     "src": "tw_hq_bare",
-     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
-     "b": 0.26,
+     "src": "tw_phone",
+     "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+     "b": 0.13,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.1
+    }
+   },
+   "start": 43.878,
+   "dur": 13.99,
+   "cues": {
+    "b": 2.0,
+    "s": 3.72,
+    "k": 7.43,
+    "e": 12.63,
+    "L_p6_05": 1.1,
+    "E_p6_05": 6.32,
+    "L_p6_04b": 6.82,
+    "E_p6_04b": 13.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05",
+    "p6_04b"
+   ],
+   "snd": [
+    [
+     "msg",
+     50.808
+    ],
+    [
+     "type",
+     56.108,
+     0.39,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s8c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "badge",
+      "at": 1.5,
+      "text": "\"just like the celebrities, companies, and politicians you already follow\"",
+      "textAt": [
+       "j",
+       -1.0
+      ],
+      "by": "how Twitter described the paid blue check mark (Fortune)",
+      "sfx": [
+       [
+        "pop",
+        [
+         "j",
+         -1.7
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 155,
+    "bg": {
+     "src": "tw_phone",
+     "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+     "b": 0.13,
      "zoom": [
       1.03,
       1.1
@@ -212,92 +417,197 @@
      "dim": 1.2
     }
    },
-   "start": 26.69,
-   "dur": 8.45,
+   "start": 57.868,
+   "dur": 7.81,
    "cues": {
-    "v": 2.7,
-    "p": 5.85,
-    "L_p8_04": 0.35,
-    "E_p8_04": 4.71,
-    "L_p8_05": 5.26,
-    "E_p8_05": 7.75
+    "j": 3.3,
+    "L_b8_03": 0.3,
+    "E_b8_03": 7.31
    },
    "enter": "cut",
    "lines": [
-    "p8_04",
-    "p8_05"
+    "b8_03"
    ],
    "snd": [
     [
-     "ui",
-     31.74
-    ],
-    [
-     "ui",
-     28.69
+     "pop",
+     59.468
     ]
    ]
   },
   {
-   "name": "p8c",
+   "name": "p6d",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zwho",
-      "name": "Linda Yaccarino",
-      "top": "9 July 2025",
-      "role": "steps down as chief executive",
-      "photo": "tw_yaccarino",
-      "pw": 380,
-      "ph": 460,
-      "pos": "40% 25%",
-      "note": "UK Home Office \u00b7 CC BY 2.0",
-      "at": 1.34,
-      "s": 70,
-      "tw": 980,
-      "quote": "\"the [[opportunity of a lifetime]]\"",
-      "quoteAt": [
-       "o",
-       -0.8
+      "k": "badge",
+      "at": 0.76,
+      "kicker": "the blue check mark: on sale, 9 November 2022",
+      "text": "$8 a month",
+      "textAt": [
+       "p",
+       -0.6
       ],
-      "qs": 50,
-      "out": 11.25
+      "out": 5.38
      },
      {
-      "k": "bars",
-      "title": "X's advertising revenue",
-      "at": 11.7,
-      "lw": 480,
-      "items": [
-       {
-        "label": "2021",
-        "v": 100,
-        "s": "",
-        "tone": "dim",
-        "at": [
-         "h",
-         -1.8
-        ]
-       },
-       {
-        "label": "2025, forecast",
-        "v": 50,
-        "s": "about half",
-        "tone": "red",
-        "at": [
-         "h",
-         -0.5
-        ]
-       }
-      ],
-      "note": "a forecast by eMarketer, as reported by Axios, July 2025"
+      "k": "zwords",
+      "text": "quickly bought by\n[[impersonators]]",
+      "at": 5.83,
+      "s": 96,
+      "by": "Bloomberg"
      }
     ],
-    "seed": 42,
+    "seed": 211,
     "bg": {
-     "src": "tw_tsq2",
-     "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+     "src": "tw_laptop",
+     "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 65.678,
+   "dur": 8.25,
+   "cues": {
+    "d": 1.36,
+    "p": 3.92,
+    "i": 6.83,
+    "L_p6_06": 1.1,
+    "E_p6_06": 5.19,
+    "L_p6_07": 5.69,
+    "E_p6_07": 7.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06",
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     68.998
+    ]
+   ]
+  },
+  {
+   "name": "s8d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 1.61,
+      "who": "an account using the name Eli Lilly",
+      "role": "with a paid check mark: a fake",
+      "date": "Nov 2022",
+      "photo": null,
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "We are excited to announce insulin is free now.",
+        "at": [
+         "i",
+         -0.3
+        ],
+        "s": 44
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post",
+      "out": 10.24
+     },
+     {
+      "k": "zwords",
+      "text": "\"served a [[misleading message]] from a fake Lilly account\"",
+      "by": "the real Eli Lilly, apologising (Fortune)",
+      "at": 11.04,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 101,
+    "flat": true,
+    "bg": [
+     {
+      "src": "tw_lilly",
+      "cap": "an Eli Lilly building, Indianapolis \u00b7 Paul Sableman \u00b7 CC BY 2.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.31,
+      "out": 8.35
+     },
+     {
+      "src": "tw_insulin",
+      "cap": "a vial of insulin \u00b7 MallardTV \u00b7 CC0",
+      "b": 0.16,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.05,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 73.928,
+   "dur": 16.1,
+   "cues": {
+    "l": 3.21,
+    "i": 6.69,
+    "m": 12.84,
+    "L_a8_01": 0.0,
+    "E_a8_01": 9.58,
+    "L_a8_02": 10.08,
+    "E_a8_02": 15.6
+   },
+   "enter": "cut",
+   "lines": [
+    "a8_01",
+    "a8_02"
+   ],
+   "snd": [
+    [
+     "msg",
+     75.538
+    ],
+    [
+     "type",
+     80.318,
+     1.41,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s8e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Lilly's shares [[fell sharply]]",
+      "at": 0.91,
+      "s": 84,
+      "by": "how much of that was the post: not clear (Fortune)",
+      "byAt": [
+       "c",
+       -1.2
+      ]
+     }
+    ],
+    "seed": 102,
+    "bg": {
+     "src": "tw_wallst",
+     "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -305,251 +615,509 @@
      ],
      "fade": 0.5,
      "b0": 0.86,
-     "dim": 1.04
+     "dim": 0.61
     }
    },
-   "start": 35.14,
-   "dur": 16.805,
+   "start": 90.028,
+   "dur": 7.64,
    "cues": {
-    "l": 2.24,
-    "o": 7.0,
-    "h": 13.7,
-    "L_p8_06": 1.1,
-    "E_p8_06": 4.07,
-    "L_p8_06b": 4.52,
-    "E_p8_06b": 8.89,
-    "L_p8_06c": 9.39,
-    "E_p8_06c": 16.305
+    "s": 1.31,
+    "c": 4.51,
+    "L_a8_03": 1.1,
+    "E_a8_03": 7.24
    },
    "enter": "cut",
    "lines": [
-    "p8_06",
-    "p8_06b",
-    "p8_06c"
+    "a8_03"
    ],
-   "snd": [
-    [
-     "ui",
-     36.48
-    ],
-    [
-     "ui",
-     47.04
-    ],
-    [
-     "ui",
-     48.34
-    ]
-   ]
+   "snd": []
   },
   {
-   "name": "p8d",
+   "name": "s8f",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "graph",
-      "at": 0.87,
-      "nodes": [
+      "k": "accounts",
+      "at": 0.55,
+      "title": "other fakes with a paid check mark",
+      "items": [
        {
-        "id": "s",
-        "label": "SpaceX",
-        "x": 480,
-        "y": 500,
+        "name": "\"Lockheed Martin\"",
+        "check": true,
+        "sub": "said it was halting some weapons sales",
         "at": [
-         "s",
-         -0.4
+         "l",
+         -0.8
         ],
-        "logo": "spacex",
-        "big": true
+        "state": {
+         "text": "fake",
+         "at": [
+          "l",
+          0.3
+         ]
+        },
+        "off": [
+         "t",
+         -0.2
+        ]
        },
        {
-        "id": "a",
-        "label": "xAI",
-        "x": 960,
-        "y": 500,
+        "name": "\"Nintendo\"",
+        "check": true,
+        "sub": " ",
         "at": [
-         "s",
-         0.5
-        ],
-        "big": true
-       },
-       {
-        "id": "x",
-        "label": "X",
-        "x": 1440,
-        "y": 500,
-        "at": [
-         "x",
+         "n",
          -0.4
         ],
-        "logo": "x",
-        "big": true
+        "state": {
+         "text": "fake",
+         "at": [
+          "n",
+          0.4
+         ]
+        },
+        "off": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "name": "\"LeBron James\"",
+        "check": true,
+        "sub": " ",
+        "at": [
+         "j",
+         -1.0
+        ],
+        "state": {
+         "text": "fake",
+         "at": [
+          "j",
+          -0.1
+         ]
+        },
+        "off": [
+         "t",
+         -0.2
+        ]
        }
       ],
-      "edges": [
-       {
-        "a": "s",
-        "b": "a",
-        "at": [
-         "s",
-         0.8
-        ],
-        "tone": "blue",
-        "label": "acquires, February 2026"
-       },
-       {
-        "a": "a",
-        "b": "x",
-        "at": [
-         "x",
+      "foot": {
+       "text": "two days after it went on sale, the $8 check mark is switched off",
+       "at": [
+        "t",
+        -0.4
+       ]
+      },
+      "note": "Fortune, November 2022",
+      "sfx": [
+       [
+        "tick",
+        [
+         "l",
+         0.3
+        ]
+       ],
+       [
+        "tick",
+        [
+         "n",
+         0.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "j",
          -0.1
-        ],
-        "label": "owns"
-       }
-      ],
-      "out": 9.57
-     },
-     {
-      "k": "znum",
-      "to": 1.25,
-      "dec": 2,
-      "pre": "$",
-      "unit": "T",
-      "at": 10.02,
-      "dur": 1.0,
-      "s": 300,
-      "cap": "the combined company, as reported",
-      "capAt": [
-       "t",
-       -1.1
-      ],
-      "sub": "The Guardian, 3 February 2026",
-      "subAt": [
-       "t",
-       0.5
-      ],
-      "out": 14.23
-     },
-     {
-      "k": "zwords",
-      "text": "the town square:\n[[a division of a rocket company]]",
-      "at": 14.68,
-      "s": 80
+        ]
+       ],
+       [
+        "thud",
+        [
+         "t",
+         -0.2
+        ]
+       ]
+      ]
      }
     ],
-    "seed": 43,
+    "seed": 142,
     "bg": [
      {
-      "src": "tw_falcon",
-      "cap": "a SpaceX Falcon 9 booster \u00b7 SpaceX \u00b7 CC0",
+      "src": "tw_nintendo",
+      "cap": "Nintendo's headquarters, Kyoto \u00b7 Insightwm \u00b7 CC BY-SA 4.0",
       "b": 0.26,
       "zoom": [
        1.03,
        1.1
       ],
       "fade": 0.5,
-      "out": 3.89
+      "out": [
+       "j",
+       -0.7
+      ]
      },
      {
-      "src": "tw_spacex",
-      "cap": "SpaceX's Starship site, Texas \u00b7 Jared Krahn \u00b7 CC BY-SA 4.0",
+      "src": "tw_bball",
+      "cap": "a basketball arena \u00b7 Daniel Lobo \u00b7 CC0",
       "b": 0.25,
       "zoom": [
        1.08,
        1.02
       ],
-      "at": 3.59,
+      "at": [
+       "j",
+       -1.0
+      ],
       "fade": 0.8,
-      "out": 7.47
+      "out": [
+       "t",
+       -0.3
+      ]
      },
      {
-      "src": "tw_starship",
-      "cap": "SpaceX's Starbase launch site, Texas \u00b7 Lars Plougmann \u00b7 CC BY-SA 2.0",
-      "b": 0.25,
+      "src": "tw_phone",
+      "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+      "b": 0.13,
       "zoom": [
        1.03,
        1.09
       ],
-      "at": 7.17,
-      "fade": 0.8,
-      "out": 11.06
-     },
-     {
-      "src": "tw_hawthorne",
-      "cap": "SpaceX's headquarters, Hawthorne \u00b7 SpaceX \u00b7 CC0",
-      "b": 0.25,
-      "zoom": [
-       1.08,
-       1.02
+      "at": [
+       "t",
+       -0.6
       ],
-      "at": 10.76,
-      "fade": 0.8,
-      "out": 14.64
-     },
-     {
-      "src": "tw_merlin",
-      "cap": "SpaceX rocket engines at Hawthorne \u00b7 Brandon De Young \u00b7 CC BY-SA 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.03,
-       1.09
-      ],
-      "at": 14.34,
       "fade": 0.8
      }
     ]
    },
-   "start": 51.945,
-   "dur": 17.926,
+   "start": 97.668,
+   "dur": 15.37,
    "cues": {
-    "f": 1.37,
-    "s": 4.78,
-    "x": 7.01,
-    "t": 10.82,
-    "r": 15.98,
-    "L_p8_07": 1.1,
-    "E_p8_07": 8.16,
-    "L_p8_08": 8.66,
-    "E_p8_08": 13.24,
-    "L_p8_09": 13.79,
-    "E_p8_09": 17.026
+    "l": 2.55,
+    "n": 6.83,
+    "j": 9.05,
+    "t": 10.81,
+    "L_a8_04": 1.1,
+    "E_a8_04": 10.28,
+    "L_a8_05": 10.78,
+    "E_a8_05": 14.87
    },
    "enter": "cut",
    "lines": [
-    "p8_07",
-    "p8_08",
-    "p8_09"
+    "a8_04",
+    "a8_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     100.518
+    ],
+    [
+     "tick",
+     104.898
+    ],
+    [
+     "tick",
+     106.618
+    ],
+    [
+     "thud",
+     108.278
+    ]
+   ]
+  },
+  {
+   "name": "p6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[bankruptcy]]\nwas possible",
+      "at": 2.37,
+      "s": 100,
+      "top": "10 November 2022: what Musk told staff, Bloomberg reported",
+      "out": 4.71
+     },
+     {
+      "k": "adfeed",
+      "at": 5.16,
+      "title": "advertising in the feed, November 2022",
+      "ads": [
+       {
+        "name": "General Motors",
+        "at": [
+         "g",
+         -0.2
+        ]
+       },
+       {
+        "name": "Macy's",
+        "at": [
+         "m",
+         -0.2
+        ]
+       },
+       {
+        "name": "Chipotle",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "note": "paused, as listed by Bloomberg \u00b7 an illustration of a feed, not a capture",
+      "sfx": [
+       [
+        "tick",
+        [
+         "g",
+         -0.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "m",
+         -0.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "c",
+         -0.2
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 158,
+    "bg": [
+     {
+      "src": "tw_macys",
+      "cap": "Macy's, Herald Square, New York \u00b7 Arild V\u00e5gen \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.07,
+      "out": 6.31
+     },
+     {
+      "src": "tw_chipotle",
+      "cap": "a Chipotle restaurant \u00b7 Michael Rivera \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.01,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 113.038,
+   "dur": 12.03,
+   "cues": {
+    "b": 3.37,
+    "a": 5.56,
+    "g": 8.46,
+    "m": 9.45,
+    "c": 10.31,
+    "L_p6_08": 0.0,
+    "E_p6_08": 5.03,
+    "L_p6_07b": 5.53,
+    "E_p6_07b": 11.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08",
+    "p6_07b"
+   ],
+   "snd": [
+    [
+     "tick",
+     121.298
+    ],
+    [
+     "tick",
+     122.288
+    ],
+    [
+     "tick",
+     123.148
+    ]
+   ]
+  },
+  {
+   "name": "p6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_cubicle",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "stay, for \"long hours at high intensity\"",
+        "at": [
+         "s",
+         -0.2
+        ],
+        "s": 62
+       },
+       {
+        "text": "or leave, with three months' pay",
+        "at": [
+         "l",
+         -0.3
+        ],
+        "s": 62
+       }
+      ],
+      "credit": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+      "over": "16 November 2022: a form for everyone still there",
+      "out": 8.78,
+      "b": 0.8
+     },
+     {
+      "k": "zwords",
+      "text": "[[hundreds]] left",
+      "at": 9.23,
+      "s": 130
+     }
+    ],
+    "seed": 205,
+    "flat": true,
+    "bg": {
+     "src": "tw_cubicle",
+     "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 125.068,
+   "dur": 11.25,
+   "cues": {
+    "f": 2.3,
+    "s": 3.16,
+    "l": 7.06,
+    "h": 9.73,
+    "L_p6_09": 0.1,
+    "E_p6_09": 9.2,
+    "L_p6_10": 9.7,
+    "E_p6_10": 10.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09",
+    "p6_10"
    ],
    "snd": [
     [
      "ui",
-     56.325
-    ],
-    [
-     "ui",
-     57.225
-    ],
-    [
-     "ui",
-     58.555
+     126.568
     ],
     [
      "tick",
-     57.525
+     128.028
     ],
     [
      "tick",
-     58.855
+     131.828
+    ]
+   ]
+  },
+  {
+   "name": "p6g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "at": 0.48,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "17 Nov 2022",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "How do you make a small fortune in social media?",
+        "at": [
+         "q",
+         -1.4
+        ],
+        "s": 44
+       },
+       {
+        "text": "Start out with a large one.",
+        "at": [
+         "l",
+         -1.2
+        ],
+        "s": 44
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post"
+     }
+    ],
+    "seed": 34,
+    "flat": true,
+    "bg": {
+     "src": "tw_market",
+     "cap": "Market Street, San Francisco \u00b7 Dllu \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 136.318,
+   "dur": 7.386,
+   "cues": {
+    "j": 1.68,
+    "q": 3.15,
+    "l": 5.87,
+    "L_p6_11": 1.1,
+    "E_p6_11": 6.486
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "msg",
+     136.798
     ],
     [
-     "roll",
-     61.965,
-     62.965
+     "type",
+     138.068,
+     1.44,
+     14
     ],
     [
-     "land",
-     62.965
+     "type",
+     140.988,
+     0.8099999999999999,
+     14
     ]
    ]
   },
@@ -557,7 +1125,7 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 69.871,
+   "start": 143.704,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -567,82 +1135,152 @@
  ],
  "lines": [
   {
-   "id": "p8_01",
-   "start": 10.1,
-   "dur": 7.18,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_01.wav",
-   "text": "On the 28th of March, 2025, Musk announced one more deal. This time, he was on both sides of it."
+   "id": "p6_01",
+   "start": 9.0,
+   "dur": 3.438,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_01.wav",
+   "text": "Twitter had roughly 7,500 employees."
   },
   {
-   "id": "p8_02",
-   "start": 17.73,
-   "dur": 4.33,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_02.wav",
-   "text": "His artificial intelligence company, xAI, had acquired X."
+   "id": "p6_02",
+   "start": 12.888,
+   "dur": 4.57,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_02.wav",
+   "text": "A week after the deal closed, about 3,700 of them were cut."
   },
   {
-   "id": "p8_03",
-   "start": 22.56,
-   "dur": 3.63,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_03.wav",
-   "text": "No cash changed hands. It was paid for in shares."
+   "id": "b8_01",
+   "start": 19.158,
+   "dur": 4.965,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b8_01.wav",
+   "text": "People who had worked against misinformation were among those laid off, NBC News reported."
   },
   {
-   "id": "p8_04",
-   "start": 27.04,
-   "dur": 4.36,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_04.wav",
-   "text": "By his own figures, the deal valued X at $33 billion."
+   "id": "p6_03",
+   "start": 25.623,
+   "dur": 2.07,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_03.wav",
+   "text": "Musk gave his reason in a post."
   },
   {
-   "id": "p8_05",
-   "start": 31.95,
-   "dur": 2.49,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_05.wav",
-   "text": "He had paid $44 billion for it."
+   "id": "p6_04",
+   "start": 28.143,
+   "dur": 5.46,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_04.wav",
+   "text": "\"Unfortunately there is no choice when the company is losing over $4 million a day.\""
   },
   {
-   "id": "p8_06",
-   "start": 36.24,
-   "dur": 2.97,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06.wav",
-   "text": "Three months later, Linda Yaccarino stepped down."
+   "id": "b8_02",
+   "start": 35.203,
+   "dur": 8.275,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b8_02.wav",
+   "text": "Days later, Musk fired an engineer, and then up to 20 others, some of whom had criticised him on the company's internal channels."
   },
   {
-   "id": "p8_06b",
-   "start": 39.66,
-   "dur": 4.37,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06b.wav",
-   "text": "In her farewell post, she called the job \"the opportunity of a lifetime\"."
+   "id": "p6_05",
+   "start": 44.978,
+   "dur": 5.22,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_05.wav",
+   "text": "Then came the blue check mark. It had been a sign that an account was who it claimed to be."
   },
   {
-   "id": "p8_06c",
-   "start": 44.53,
-   "dur": 6.915,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06c.wav",
-   "text": "That year, one forecaster expected X's advertising revenue to reach about half of what it had been in 2021."
+   "id": "p6_04b",
+   "start": 50.698,
+   "dur": 6.67,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_04b.wav",
+   "text": "When the author Stephen King objected to paying for his check mark, Musk answered him in public. \"How about $8?\""
   },
   {
-   "id": "p8_07",
-   "start": 53.045,
-   "dur": 7.06,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_07.wav",
-   "text": "And in February 2026, the company moved again. SpaceX acquired xAI, and X came with it."
+   "id": "b8_03",
+   "start": 58.168,
+   "dur": 7.01,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b8_03.wav",
+   "text": "The offer had been simple. A blue check mark, \"just like the celebrities, companies, and politicians you already follow\"."
   },
   {
-   "id": "p8_08",
-   "start": 60.605,
-   "dur": 4.58,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_08.wav",
-   "text": "The combined company was reported to be worth $1.25 trillion."
+   "id": "p6_06",
+   "start": 66.778,
+   "dur": 4.09,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_06.wav",
+   "text": "On the 9th of November, it went on sale, for $8 a month."
   },
   {
-   "id": "p8_09",
-   "start": 65.735,
-   "dur": 3.236,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_09.wav",
-   "text": "The town square was now a division of a rocket company."
+   "id": "p6_07",
+   "start": 71.368,
+   "dur": 2.16,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_07.wav",
+   "text": "It was quickly bought by impersonators."
+  },
+  {
+   "id": "a8_01",
+   "start": 73.928,
+   "dur": 9.58,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a8_01.wav",
+   "text": "One account bought a check mark and took the name of the drug maker Eli Lilly. It posted one sentence. \"We are excited to announce insulin is free now.\""
+  },
+  {
+   "id": "a8_02",
+   "start": 84.008,
+   "dur": 5.52,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a8_02.wav",
+   "text": "The real company apologised to anyone \"served a misleading message from a fake Lilly account\"."
+  },
+  {
+   "id": "a8_03",
+   "start": 91.128,
+   "dur": 6.14,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a8_03.wav",
+   "text": "Its shares fell sharply that day. Fortune noted that it was not clear how much of that was down to the post."
+  },
+  {
+   "id": "a8_04",
+   "start": 98.768,
+   "dur": 9.18,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a8_04.wav",
+   "text": "Another fake, posing as Lockheed Martin, said it was halting some weapons sales. Others posed as Nintendo, and as the basketball player LeBron James."
+  },
+  {
+   "id": "a8_05",
+   "start": 108.448,
+   "dur": 4.09,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a8_05.wav",
+   "text": "Two days after it went on sale, the $8 check mark was switched off."
+  },
+  {
+   "id": "p6_08",
+   "start": 113.038,
+   "dur": 5.03,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_08.wav",
+   "text": "The next day, Bloomberg reported, Musk told his staff that bankruptcy was possible."
+  },
+  {
+   "id": "p6_07b",
+   "start": 118.568,
+   "dur": 6.0,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_07b.wav",
+   "text": "Advertisers kept pausing. Bloomberg listed General Motors, Macy's and Chipotle among them."
+  },
+  {
+   "id": "p6_09",
+   "start": 125.168,
+   "dur": 9.1,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_09.wav",
+   "text": "Days later, the remaining employees got a form. Stay, for \"long hours at high intensity\". Or leave, with three months of pay."
+  },
+  {
+   "id": "p6_10",
+   "start": 134.768,
+   "dur": 1.15,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Hundreds left."
+  },
+  {
+   "id": "p6_11",
+   "start": 137.418,
+   "dur": 5.386,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p6_11.wav",
+   "text": "Musk made a joke of it. \"How do you make a small fortune in social media? Start out with a large one.\""
   }
  ],
- "t0": 478.325
+ "t0": 949.542
 }

@@ -3,7 +3,7 @@ first element comes on; where the first element is tied to a spoken word the sce
 Further photos cross in at even steps (or at the cue given as (src, cue)). Run between the first build and polish: apply(scenes, built_json, PLAN)."""
 from bk import BG, PHOTOS
 B0, DIM, DIM2, LEAD, MAXX = .86, .26, .25, 1.5, 1.1
-DARK = {'tw_phone': .13, 'tw_cubicle': .2}
+DARK = {'tw_phone': .13, 'tw_cubicle': .2, 'rb_airrace': .13, 'rb_calif': .15, 'rb_ski': .15, 'rb_earth': .17, 'rb_balloon2': .18, 'rb_stock': .18, 'rb_campus': .18, 'rb_coffee': .2, 'rb_chao': .2}
 def _first(sc, bs):
     c = bs['cues']; d = bs['dur']; ts = []; rel = True
     for e in sc['props'].get('els', []):

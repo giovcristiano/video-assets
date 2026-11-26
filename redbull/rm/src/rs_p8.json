@@ -1,17 +1,17 @@
 {
- "total": 87.136,
+ "total": 216.823,
  "scenes": [
   {
    "name": "part8",
    "comp": "rs_chapter",
    "props": {
     "n": 8,
-    "title": "The Heir",
-    "q": "What is a [[famous name]] worth in court?",
-    "photo": "rb_bkknight",
+    "title": "The Clubs",
+    "q": "Can you buy a club's [[history]]?",
+    "photo": "rb_salzburg",
     "pos": "50% 50%",
     "b": 0.4,
-    "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0"
+    "cap": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de"
    },
    "start": 0.0,
    "dur": 9.0,
@@ -21,271 +21,125 @@
    "snd": []
   },
   {
-   "name": "p8a",
+   "name": "n7a",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "split",
-      "at": 1.5,
-      "title": "Red Bull, as reported in 2023",
-      "parts": [
+      "k": "zwords",
+      "text": "football was\n[[harder to buy]]",
+      "at": 1.14,
+      "s": 92,
+      "out": 4.24
+     },
+     {
+      "k": "kit",
+      "at": 4.69,
+      "label": "SV Austria Salzburg",
+      "title": "the colours",
+      "rows": [
        {
-        "pct": 49,
-        "label": "the Mateschitz side",
-        "tone": "dim",
+        "text": "violet and white",
         "at": [
-         "f",
-         -1.2
-        ]
+         "v",
+         -0.8
+        ],
+        "tone": "violet",
+        "big": true,
+        "s": 64
        },
        {
-        "pct": 51,
-        "label": "the Yoovidhya family",
-        "sub": "Thailand",
+        "text": "since 1933",
         "at": [
-         "f",
-         -0.5
+         "y",
+         -0.4
         ]
        }
       ],
-      "note": "Fortune, November 2023",
-      "out": 3.93
-     },
-     {
-      "k": "zdate",
-      "text": "2012",
-      "at": 4.38,
-      "s": 200,
-      "sub": "the family name is in the news for another reason",
-      "subAt": [
-       "r",
-       -0.8
+      "sfx": [
+       [
+        "ui",
+        [
+         "v",
+         -1.5
+        ]
+       ]
       ]
      }
     ],
-    "seed": 42,
-    "bg": {
-     "src": "rb_chao",
-     "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
-     "b": 0.26,
-     "zoom": [
-      1.03,
-      1.1
-     ],
-     "fade": 0.5,
-     "b0": 0.86,
-     "dim": 1.2
-    }
-   },
-   "start": 9.0,
-   "dur": 8.646,
-   "cues": {
-    "f": 3.1,
-    "y": 4.88,
-    "r": 7.29,
-    "L_p8_01": 0.74,
-    "E_p8_01": 8.246
-   },
-   "enter": "cut",
-   "lines": [
-    "p8_01"
-   ],
-   "snd": [
-    [
-     "ui",
-     10.5
-    ],
-    [
-     "pop",
-     10.9
-    ],
-    [
-     "pop",
-     11.6
-    ],
-    [
-     "ui",
-     13.38
-    ]
-   ]
-  },
-  {
-   "name": "p8b",
-   "comp": "t",
-   "props": {
-    "els": [
-     {
-      "k": "obj",
-      "type": "Bangkok",
-      "title": "3 September 2012",
-      "icon": "scale",
-      "at": 0.78,
-      "rows": [
-       {
-        "k": "What happened",
-        "v": "a Ferrari hit a police officer on a motorcycle",
-        "at": [
-         "f",
-         -0.3
-        ]
-       },
-       {
-        "k": "The officer",
-        "v": "died",
-        "at": [
-         "o",
-         -0.2
-        ],
-        "tone": "red"
-       },
-       {
-        "k": "The driver",
-        "v": "Vorayuth Yoovidhya, 27",
-        "at": [
-         "v",
-         -0.3
-        ]
-       },
-       {
-        "k": "Family",
-        "v": "a grandson of Chaleo Yoovidhya",
-        "at": [
-         "g",
-         -0.5
-        ]
-       }
-      ],
-      "w": 1500,
-      "foot": "NPR, July 2020"
-     }
-    ],
-    "seed": 43,
-    "flat": true,
+    "seed": 182,
     "bg": [
      {
-      "src": "rb_bkknight",
-      "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+      "src": "rb_salzcity",
+      "cap": "Salzburg old town \u00b7 Uoaei1 \u00b7 CC BY-SA 4.0",
       "b": 0.26,
       "zoom": [
        1.03,
        1.1
       ],
       "fade": 0.5,
-      "out": 7.6
+      "b0": 0.86,
+      "dim": 0.84,
+      "out": 4.88
      },
      {
-      "src": "rb_ferrari",
-      "cap": "a Ferrari FF (not the car in the case) \u00b7 Alexander Migl \u00b7 CC BY-SA 4.0",
+      "src": "rb_salzstad",
+      "cap": "the stadium at Wals-Siezenheim, Salzburg \u00b7 Arne M\u00fcseler \u00b7 CC BY-SA 3.0 de",
       "b": 0.25,
       "zoom": [
        1.08,
        1.02
       ],
-      "at": 7.3,
+      "at": 4.58,
       "fade": 0.8
      }
     ]
    },
-   "start": 17.646,
-   "dur": 14.6,
+   "start": 9.0,
+   "dur": 9.17,
    "cues": {
-    "d": 1.38,
-    "b": 2.76,
-    "f": 3.7,
-    "o": 6.99,
-    "v": 9.51,
-    "a": 11.17,
-    "g": 12.73,
-    "L_p8_02": 1.1,
-    "E_p8_02": 8.03,
-    "L_p8_03": 8.53,
-    "E_p8_03": 14.2
+    "h": 2.34,
+    "v": 6.19,
+    "y": 7.44,
+    "L_x7_01": 1.1,
+    "E_x7_01": 4.16,
+    "L_x7_02": 4.66,
+    "E_x7_02": 8.77
    },
    "enter": "cut",
    "lines": [
-    "p8_02",
-    "p8_03"
+    "x7_01",
+    "x7_02"
    ],
    "snd": [
     [
      "ui",
-     18.426
-    ],
-    [
-     "tick",
-     21.046
-    ],
-    [
-     "tick",
-     24.436
-    ],
-    [
-     "tick",
-     26.856
-    ],
-    [
-     "tick",
-     29.876
+     13.69
     ]
    ]
   },
   {
-   "name": "p8c",
+   "name": "m7a",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zlist",
-      "at": 1.5,
-      "w": 1350,
-      "s": 46,
-      "title": "what followed, as reported by NPR",
-      "items": [
-       {
-        "text": "first account: his chauffeur was driving",
-        "at": [
-         "c",
-         -1.2
-        ],
-        "tone": "dim"
-       },
-       {
-        "text": "then: he admitted he was at the wheel",
-        "at": [
-         "w",
-         -1.2
-        ]
-       },
-       {
-        "text": "charged, and released on bail",
-        "at": [
-         "b",
-         -0.9
-        ]
-       },
-       {
-        "text": "missed his court dates",
-        "at": [
-         "m",
-         -0.5
-        ]
-       },
-       {
-        "text": "2017: left the country",
-        "at": [
-         "l",
-         -0.5
-        ],
-        "tone": "red"
-       }
+      "k": "zwords",
+      "text": "UEFA Cup finalists",
+      "at": 0.92,
+      "s": 100,
+      "top": "SV Austria Salzburg",
+      "by": "1994",
+      "byAt": [
+       "y",
+       -0.3
       ]
      }
     ],
-    "seed": 44,
+    "seed": 150,
     "bg": {
-     "src": "rb_thpolice",
-     "cap": "Royal Thai Police headquarters, Bangkok \u00b7 Chainwit. \u00b7 CC BY 4.0",
+     "src": "rb_salzstad",
+     "cap": "the stadium at Wals-Siezenheim, Salzburg \u00b7 Arne M\u00fcseler \u00b7 CC BY-SA 3.0 de",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -293,94 +147,130 @@
      ],
      "fade": 0.5,
      "b0": 0.86,
-     "dim": 1.2
+     "dim": 0.62
     }
    },
-   "start": 32.246,
-   "dur": 14.55,
+   "start": 18.17,
+   "dur": 4.83,
    "cues": {
-    "c": 3.1,
-    "w": 6.25,
-    "b": 8.91,
-    "m": 10.26,
-    "l": 11.91,
-    "L_p8_04": 0.99,
-    "E_p8_04": 6.75,
-    "L_p8_05": 7.2,
-    "E_p8_05": 9.4,
-    "L_p8_06": 9.85,
-    "E_p8_06": 14.15
+    "u": 2.32,
+    "y": 3.21,
+    "L_y7_1": 1.1,
+    "E_y7_1": 4.43
    },
    "enter": "cut",
    "lines": [
-    "p8_04",
-    "p8_05",
-    "p8_06"
+    "y7_1"
    ],
-   "snd": [
-    [
-     "tick",
-     34.146
-    ],
-    [
-     "tick",
-     37.296
-    ],
-    [
-     "tick",
-     40.256
-    ],
-    [
-     "tick",
-     42.006
-    ],
-    [
-     "tick",
-     43.656
-    ]
-   ]
+   "snd": []
   },
   {
-   "name": "p8d",
+   "name": "n7b",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zlist",
-      "at": 0.67,
-      "w": 1200,
-      "s": 54,
-      "title": "2020",
-      "items": [
+      "k": "kit",
+      "at": 0.57,
+      "to": [
+       "white",
+       "red",
+       "blue"
+      ],
+      "change": [
+       "v",
+       0.3
+      ],
+      "label": "SV Austria Salzburg",
+      "label2": "Red Bull Salzburg",
+      "nameAt": [
+       "n",
+       -0.3
+      ],
+      "title": "April 2005",
+      "rows": [
        {
-        "text": "July: the Thai authorities drop every charge",
+        "k": "the owner",
+        "text": "Red Bull takes over",
         "at": [
-         "d",
-         -0.8
-        ],
-        "tone": "red"
-       },
-       {
-        "text": "a public outcry",
-        "at": [
-         "o",
-         -0.5
+         "a",
+         0.4
         ]
        },
        {
-        "text": "August: new charges are filed",
+        "k": "the name",
+        "text": "Red Bull Salzburg",
         "at": [
          "n",
-         -0.5
+         -0.3
+        ]
+       },
+       {
+        "k": "the colours",
+        "text": "red, white and blue",
+        "at": [
+         "v",
+         0.9
         ]
        }
+      ],
+      "out": 9.14,
+      "sfx": [
+       [
+        "ui",
+        [
+         "n",
+         -0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "v",
+         0.3
+        ]
+       ]
       ]
+     },
+     {
+      "k": "plines",
+      "src": "rb_salzburg",
+      "at": 9.59,
+      "lines": [
+       {
+        "text": "a budget of \u20ac30 million",
+        "at": [
+         "b",
+         -0.5
+        ],
+        "s": 60
+       },
+       {
+        "text": "Franz Beckenbauer as an adviser",
+        "at": [
+         "k",
+         -0.5
+        ],
+        "s": 60
+       },
+       {
+        "text": "from relegation fight to title favourite",
+        "at": [
+         "f",
+         -2.2
+        ],
+        "s": 60
+       }
+      ],
+      "credit": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+      "over": "April 2005: the new owner \u00b7 When Saturday Comes"
      }
     ],
-    "seed": 45,
+    "seed": 227,
+    "flat": true,
     "bg": {
-     "src": "rb_sukhumvit",
-     "cap": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0",
+     "src": "rb_salzburg",
+     "cap": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -389,177 +279,92 @@
      "fade": 0.5
     }
    },
-   "start": 46.796,
-   "dur": 10.05,
+   "start": 23.0,
+   "dur": 19.46,
    "cues": {
-    "j": 1.27,
-    "d": 3.62,
-    "o": 6.46,
-    "n": 7.31,
-    "L_p8_07": 1.1,
-    "E_p8_07": 5.14,
-    "L_p8_08": 5.64,
-    "E_p8_08": 9.65
+    "a": 1.27,
+    "n": 5.2,
+    "v": 6.85,
+    "b": 10.69,
+    "k": 13.05,
+    "f": 17.78,
+    "L_x7_03": 1.1,
+    "E_x7_03": 9.42,
+    "L_x7_20": 9.92,
+    "E_x7_20": 19.06
    },
    "enter": "cut",
    "lines": [
-    "p8_07",
-    "p8_08"
-   ],
-   "snd": [
-    [
-     "tick",
-     49.616
-    ],
-    [
-     "tick",
-     52.756
-    ],
-    [
-     "tick",
-     53.606
-    ]
-   ]
-  },
-  {
-   "name": "p8e",
-   "comp": "t",
-   "props": {
-    "els": [
-     {
-      "k": "obj",
-      "type": "Bangkok",
-      "title": "April 2025",
-      "icon": "scale",
-      "at": 0.0,
-      "rows": [
-       {
-        "k": "Court",
-        "v": "Thailand's court for corruption cases",
-        "at": [
-         "s",
-         -0.9
-        ]
-       },
-       {
-        "k": "Sentenced",
-        "v": "two former prosecutors: three years and two years",
-        "at": [
-         "s",
-         0.2
-        ],
-        "tone": "red"
-       },
-       {
-        "k": "For",
-        "v": "altering statements to lower the car's recorded speed",
-        "at": [
-         "r",
-         -1.6
-        ]
-       },
-       {
-        "k": "Status",
-        "v": "the case went to appeal",
-        "at": [
-         "p",
-         -0.8
-        ]
-       }
-      ],
-      "w": 1560,
-      "foot": "The Nation, via The Star, 22 April 2025"
-     }
-    ],
-    "seed": 46,
-    "flat": true
-   },
-   "start": 56.846,
-   "dur": 10.89,
-   "cues": {
-    "a": 0.18,
-    "s": 2.6,
-    "r": 7.65,
-    "p": 9.82,
-    "L_p8_09": 0.0,
-    "E_p8_09": 10.39
-   },
-   "enter": "cut",
-   "lines": [
-    "p8_09"
+    "x7_03",
+    "x7_20"
    ],
    "snd": [
     [
      "ui",
-     56.846
+     27.9
+    ],
+    [
+     "whoosh1",
+     30.15
     ],
     [
      "tick",
-     58.546
+     33.19
     ],
     [
      "tick",
-     59.646
+     35.55
     ],
     [
      "tick",
-     62.896
-    ],
-    [
-     "tick",
-     65.866
+     38.58
     ]
    ]
   },
   {
-   "name": "p8f",
+   "name": "n7c",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zlist",
+      "k": "zwords",
+      "text": "\"founded in [[2005]]\"",
       "at": 1.5,
-      "w": 1100,
-      "s": 54,
-      "items": [
-       {
-        "text": "has not stood trial",
-        "at": [
-         "t",
-         -0.9
-        ]
-       },
-       {
-        "text": "April 2025: still a fugitive",
-        "at": [
-         "f",
-         -0.9
-        ],
-        "tone": "red"
-       }
-      ],
-      "out": 7.83
-     },
-     {
-      "k": "zdate",
-      "top": "the last charge expires",
-      "text": "3 September 2027",
-      "at": 8.28,
-      "s": 140,
-      "out": 12.06
+      "s": 96,
+      "top": "how club officials presented it",
+      "out": 6.37
      },
      {
       "k": "zwords",
-      "text": "the case is against him,\n[[not the company]]",
-      "at": 12.51,
-      "s": 84
+      "text": "\"There is [[no tradition, no history, no archive]].\"",
+      "by": "club officials, as quoted by When Saturday Comes, 2006",
+      "at": 6.82,
+      "s": 66,
+      "wt": 400,
+      "out": 12.69
+     },
+     {
+      "k": "zwords",
+      "text": "\"kindergarten stuff\"",
+      "by": "Dietrich Mateschitz, on the protests (When Saturday Comes, 2005)",
+      "at": 13.29,
+      "s": 96,
+      "wt": 400,
+      "out": 17.405
+     },
+     {
+      "k": "zwords",
+      "text": "\"The red bull [[can't be violet]], or else we couldn't call it Red Bull.\"",
+      "by": "Dietrich Mateschitz (When Saturday Comes, 2005)",
+      "at": 17.855,
+      "s": 64,
+      "wt": 400
      }
     ],
-    "seed": 47,
-    "flat": true,
+    "seed": 103,
     "bg": {
-     "src": "rb_bkknight",
-     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "src": "rb_salzstad",
+     "cap": "the stadium at Wals-Siezenheim, Salzburg \u00b7 Arne M\u00fcseler \u00b7 CC BY-SA 3.0 de",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -570,48 +375,1093 @@
      "dim": 1.2
     }
    },
-   "start": 67.736,
-   "dur": 17.45,
+   "start": 42.46,
+   "dur": 22.565,
    "cues": {
-    "t": 2.7,
-    "f": 5.49,
-    "e": 8.08,
-    "d": 8.88,
-    "c": 13.71,
-    "n": 15.53,
-    "L_p8_10": 0.66,
-    "E_p8_10": 6.29,
-    "L_p8_11": 6.79,
-    "E_p8_11": 11.19,
-    "L_p8_12": 11.74,
-    "E_p8_12": 16.45
+    "n": 2.3,
+    "q": 7.92,
+    "k": 14.29,
+    "v": 18.855,
+    "L_x7_04": 0.74,
+    "E_x7_04": 11.03,
+    "L_x7_05": 11.53,
+    "E_x7_05": 15.665,
+    "L_x7_06": 16.165,
+    "E_x7_06": 21.965
    },
    "enter": "cut",
    "lines": [
-    "p8_10",
-    "p8_11",
-    "p8_12"
+    "x7_04",
+    "x7_05",
+    "x7_06"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_salzstad",
+      "at": 1.28,
+      "lines": [
+       {
+        "text": "fans in violet and white: refused entry at a friendly",
+        "at": [
+         "r",
+         -2.6
+        ],
+        "s": 52
+       },
+       {
+        "text": "drums, flags and banners: banned",
+        "at": [
+         "d",
+         -0.4
+        ],
+        "s": 52
+       },
+       {
+        "text": "the one concession: cardboard glasses with violet lenses",
+        "at": [
+         "g",
+         -1.6
+        ],
+        "s": 52
+       }
+      ],
+      "credit": "the stadium at Wals-Siezenheim, Salzburg \u00b7 Arne M\u00fcseler \u00b7 CC BY-SA 3.0 de",
+      "over": "at the stadium \u00b7 When Saturday Comes, 2005"
+     }
+    ],
+    "seed": 228,
+    "bg": {
+     "src": "rb_salzburg",
+     "cap": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.98
+    }
+   },
+   "start": 65.025,
+   "dur": 15.778,
+   "cues": {
+    "r": 4.48,
+    "d": 6.84,
+    "g": 13.29,
+    "L_x7_21": 1.1,
+    "E_x7_21": 9.54,
+    "L_x7_22": 10.04,
+    "E_x7_22": 15.378
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_21",
+    "x7_22"
    ],
    "snd": [
     [
      "tick",
-     69.536
+     66.905
     ],
     [
      "tick",
-     72.326
+     71.465
+    ],
+    [
+     "tick",
+     76.715
+    ]
+   ]
+  },
+  {
+   "name": "n7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "18 September 2005",
+      "at": 0.98,
+      "s": 130,
+      "out": 3.15
+     },
+     {
+      "k": "znum",
+      "to": 1500,
+      "at": 3.6,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "fans walk out of a home match, and do not come back",
+      "capAt": [
+       "f",
+       -1.0
+      ],
+      "out": 8.59
+     },
+     {
+      "k": "ladder",
+      "at": 9.04,
+      "tiers": 7,
+      "labels": {
+       "1": "top division"
+      },
+      "marks": [
+       {
+        "label": "Red Bull Salzburg",
+        "tone": "red",
+        "tier": 1,
+        "at": [
+         "o",
+         -0.5
+        ]
+       },
+       {
+        "label": "the fans' club",
+        "tone": "violet",
+        "tier": 7,
+        "at": [
+         "s",
+         -0.6
+        ]
+       }
+      ],
+      "title": "SV Austria Salzburg, founded again by its fans",
+      "rows": [
+       {
+        "text": "the old name, the old colours",
+        "at": [
+         "o",
+         -0.3
+        ]
+       },
+       {
+        "text": "starting in the seventh tier",
+        "at": [
+         "s",
+         -0.6
+        ]
+       },
+       {
+        "text": "first match: won 6-0",
+        "at": [
+         "w",
+         -0.5
+        ],
+        "tone": "blue"
+       }
+      ],
+      "note": "When Saturday Comes, 2006",
+      "sfx": [
+       [
+        "pop",
+        [
+         "s",
+         -0.6
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.5
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 184,
+    "bg": {
+     "src": "rb_salzcity",
+     "cap": "Salzburg old town \u00b7 Uoaei1 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.68
+    }
+   },
+   "start": 80.803,
+   "dur": 19.49,
+   "cues": {
+    "d": 1.38,
+    "f": 4.3,
+    "o": 9.94,
+    "s": 14.28,
+    "w": 18.04,
+    "L_x7_07": 1.1,
+    "E_x7_07": 8.64,
+    "L_x7_08": 9.24,
+    "E_x7_08": 18.99
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_07",
+    "x7_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.783
+    ],
+    [
+     "roll",
+     84.403,
+     85.403
+    ],
+    [
+     "land",
+     85.403
+    ],
+    [
+     "pop",
+     94.483
+    ],
+    [
+     "tick",
+     98.343
+    ]
+   ]
+  },
+  {
+   "name": "m7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 700,
+      "at": 1.03,
+      "dur": 1.5,
+      "s": 340,
+      "cap": "members of the fans' own club, within months",
+      "sub": "crowds of about 900 \u00b7 When Saturday Comes, 2006",
+      "subAt": [
+       "c",
+       -0.9
+      ],
+      "out": 7.44
+     },
+     {
+      "k": "zwords",
+      "text": "\"My anger towards them has been replaced almost by [[indifference]].\"",
+      "by": "one of the founders of the fans' club (When Saturday Comes, 2006)",
+      "at": 7.89,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 229,
+    "bg": {
+     "src": "rb_salzcity",
+     "cap": "Salzburg old town \u00b7 Uoaei1 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.73
+    }
+   },
+   "start": 100.293,
+   "dur": 12.7,
+   "cues": {
+    "m": 2.83,
+    "c": 5.13,
+    "q": 8.69,
+    "L_y7_2": 1.1,
+    "E_y7_2": 6.05,
+    "L_y7_3": 6.55,
+    "E_y7_3": 12.2
+   },
+   "enter": "cut",
+   "lines": [
+    "y7_2",
+    "y7_3"
+   ],
+   "snd": [
+    [
+     "tick",
+     102.723
+    ],
+    [
+     "tick",
+     104.523
+    ]
+   ]
+  },
+  {
+   "name": "m7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_salzburg",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "coaches: Giovanni Trapattoni and Lothar Matth\u00e4us",
+        "at": [
+         "t",
+         -0.9
+        ],
+        "s": 52
+       },
+       {
+        "text": "budget: \u20ac40 million",
+        "at": [
+         "b",
+         -0.5
+        ],
+        "s": 52
+       },
+       {
+        "text": "a team without a single Austrian in it",
+        "at": [
+         "a",
+         -1.6
+        ],
+        "s": 52
+       },
+       {
+        "text": "lost to Valencia: no Champions League",
+        "at": [
+         "v",
+         -0.7
+        ],
+        "s": 52,
+        "tone": "text"
+       }
+      ],
+      "credit": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+      "over": "Red Bull Salzburg, 2006 \u00b7 When Saturday Comes"
+     }
+    ],
+    "seed": 230,
+    "bg": {
+     "src": "rb_salzburg",
+     "cap": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 112.993,
+   "dur": 16.52,
+   "cues": {
+    "t": 3.7,
+    "b": 6.94,
+    "a": 11.63,
+    "v": 13.71,
+    "L_y7_4": 1.04,
+    "E_y7_4": 8.61,
+    "L_y7_5": 9.11,
+    "E_y7_5": 16.02
+   },
+   "enter": "cut",
+   "lines": [
+    "y7_4",
+    "y7_5"
+   ],
+   "snd": [
+    [
+     "tick",
+     115.793
+    ],
+    [
+     "tick",
+     119.433
+    ],
+    [
+     "tick",
+     123.023
+    ],
+    [
+     "tick",
+     126.003
+    ]
+   ]
+  },
+  {
+   "name": "n7f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "New York MetroStars",
+      "at": 1.5,
+      "s": 96,
+      "top": "bought, and renamed",
+      "out": 2.49
+     },
+     {
+      "k": "znum",
+      "to": 100,
+      "pre": "$",
+      "unit": "M",
+      "at": 2.94,
+      "dur": 0.9,
+      "s": 300,
+      "cap": "more than",
+      "capAt": [
+       "p",
+       -1.1
+      ],
+      "sub": "the price, according to When Saturday Comes, 2006",
+      "subAt": [
+       "p",
+       0.5
+      ]
+     }
+    ],
+    "seed": 106,
+    "bg": {
+     "src": "rb_nyrb",
+     "cap": "Red Bull Arena, Harrison, New Jersey \u00b7 Sam Szapucki \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 129.513,
+   "dur": 7.73,
+   "cues": {
+    "m": 2.5,
+    "p": 3.84,
+    "L_x7_10": 0.19,
+    "E_x7_10": 7.23
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_10"
+   ],
+   "snd": [
+    [
+     "roll",
+     132.453,
+     133.353
+    ],
+    [
+     "land",
+     133.353
+    ]
+   ]
+  },
+  {
+   "name": "n7g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fifty",
+      "at": 0.73,
+      "title": "Germany: two rules",
+      "one": {
+       "text": "no sponsor's name in the name of a club",
+       "at": [
+        "s",
+        -0.8
+       ]
+      },
+      "two": {
+       "text": "of the votes stay with the club's members: \"50+1\"",
+       "at": [
+        "f",
+        -0.8
+       ]
+      },
+      "note": "the dots are votes: an illustration"
+     }
+    ],
+    "seed": 231,
+    "bg": {
+     "src": "rb_dortmund",
+     "cap": "Borussia Dortmund's south stand \u00b7 Der-wuppertaler \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 137.243,
+   "dur": 12.37,
+   "cues": {
+    "g": 1.13,
+    "s": 3.77,
+    "f": 7.52,
+    "m": 10.44,
+    "L_x7_11": 1.1,
+    "E_x7_11": 11.87
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     140.213
+    ],
+    [
+     "tick",
+     143.963
+    ]
+   ]
+  },
+  {
+   "name": "n7h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_leipcity",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "first target: a club in Leipzig",
+        "at": [
+         "l",
+         -1.2
+        ],
+        "s": 58
+       },
+       {
+        "text": "protests end the bid",
+        "at": [
+         "p",
+         -0.2
+        ],
+        "s": 58,
+        "tone": "text"
+       }
+      ],
+      "credit": "Leipzig \u00b7 LeipzigTravel \u00b7 CC BY-SA 4.0",
+      "over": "the way in \u00b7 These Football Times, 2015",
+      "out": 6.34
+     },
+     {
+      "k": "plines",
+      "src": "rb_markr",
+      "at": 6.79,
+      "lines": [
+       {
+        "text": "instead: SSV Markranst\u00e4dt, a small lower-league club",
+        "at": [
+         "m",
+         -1.6
+        ],
+        "s": 52
+       },
+       {
+        "text": "someone spreads weed killer across its pitch",
+        "at": [
+         "w",
+         -0.9
+        ],
+        "s": 52,
+        "tone": "text"
+       }
+      ],
+      "credit": "Markranst\u00e4dt town hall \u00b7 Joeb07 \u00b7 CC BY 3.0"
+     }
+    ],
+    "seed": 232,
+    "bg": [
+     {
+      "src": "rb_leipcity",
+      "cap": "Leipzig \u00b7 LeipzigTravel \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 7.83
+     },
+     {
+      "src": "rb_markr",
+      "cap": "Markranst\u00e4dt town hall \u00b7 Joeb07 \u00b7 CC BY 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.53,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 149.613,
+   "dur": 15.06,
+   "cues": {
+    "l": 3.1,
+    "p": 3.99,
+    "m": 8.59,
+    "w": 12.64,
+    "L_x7_12": 1.07,
+    "E_x7_12": 5.69,
+    "L_x7_13": 6.19,
+    "E_x7_13": 11.41,
+    "L_x7_14": 11.91,
+    "E_x7_14": 14.56
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_12",
+    "x7_13",
+    "x7_14"
+   ],
+   "snd": [
+    [
+     "tick",
+     151.513
+    ],
+    [
+     "tick",
+     153.403
+    ],
+    [
+     "tick",
+     156.603
+    ],
+    [
+     "tick",
+     161.353
+    ]
+   ]
+  },
+  {
+   "name": "n7i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "k",
+        "label": "RasenBallsport Leipzig",
+        "sub": "\"lawn ball sports\"",
+        "x": 540,
+        "y": 520,
+        "at": [
+         "r",
+         -0.5
+        ],
+        "w": 560
+       },
+       {
+        "id": "r",
+        "label": "RB Leipzig",
+        "sub": "what everyone called it",
+        "x": 1380,
+        "y": 520,
+        "at": [
+         "b",
+         -0.4
+        ],
+        "tone": "blue",
+        "w": 440
+       }
+      ],
+      "links": [
+       {
+        "a": "k",
+        "b": "r",
+        "at": [
+         "b",
+         -0.8
+        ],
+        "tone": "blue"
+       }
+      ],
+      "out": 13.19,
+      "at": 0.0
+     },
+     {
+      "k": "zwords",
+      "text": "Red Bull Arena",
+      "at": 13.64,
+      "s": 110,
+      "top": "the stadium rebuilt for the 2006 World Cup, renamed"
+     }
+    ],
+    "seed": 109,
+    "flat": true,
+    "bg": {
+     "src": "rb_leipzig",
+     "cap": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 164.673,
+   "dur": 15.98,
+   "cues": {
+    "r": 1.32,
+    "b": 6.57,
+    "s": 9.48,
+    "a": 14.44,
+    "L_x7_15": 0.0,
+    "E_x7_15": 7.32,
+    "L_x7_23": 7.82,
+    "E_x7_23": 15.58
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_15",
+    "x7_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     165.493
     ],
     [
      "ui",
-     76.016
+     170.843
+    ],
+    [
+     "whoosh1",
+     170.443
     ]
    ]
+  },
+  {
+   "name": "n7j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "towers",
+      "title": "voting members",
+      "at": 2.6,
+      "items": [
+       {
+        "label": "RB Leipzig, 2015",
+        "v": 11,
+        "s": "11",
+        "at": [
+         "e",
+         -0.5
+        ]
+       },
+       {
+        "label": "Borussia Dortmund",
+        "v": 100000,
+        "s": "100,000+",
+        "at": [
+         "d",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 110,
+    "bg": {
+     "src": "rb_dortmund",
+     "cap": "Borussia Dortmund's south stand \u00b7 Der-wuppertaler \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 2.3
+    }
+   },
+   "start": 180.653,
+   "dur": 13.69,
+   "cues": {
+    "e": 3.5,
+    "f": 8.23,
+    "d": 11.74,
+    "L_x7_16": 0.0,
+    "E_x7_16": 9.7,
+    "L_x7_17": 10.2,
+    "E_x7_17": 13.19
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_16",
+    "x7_17"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     183.653
+    ],
+    [
+     "whoosh1",
+     191.793
+    ]
+   ]
+  },
+  {
+   "name": "n7k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_leipzig",
+      "at": 0.95,
+      "lines": [
+       {
+        "text": "rival fans boycott matches",
+        "at": [
+         "b",
+         -0.6
+        ],
+        "s": 60
+       },
+       {
+        "text": "stretching the rules",
+        "at": [
+         "s",
+         -0.4
+        ],
+        "s": 60
+       },
+       {
+        "text": "not breaking them",
+        "at": [
+         "n",
+         -0.2
+        ],
+        "s": 60,
+        "tone": "text"
+       }
+      ],
+      "credit": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0",
+      "over": "These Football Times, 2015",
+      "out": 9.05
+     },
+     {
+      "k": "ladder",
+      "at": 9.5,
+      "tiers": 5,
+      "numbers": false,
+      "marks": [
+       {
+        "label": "RB Leipzig",
+        "tier": 5,
+        "at": [
+         "p",
+         -1.3
+        ],
+        "moves": [
+         {
+          "to": 4,
+          "at": [
+           "p",
+           -0.9
+          ]
+         },
+         {
+          "to": 3,
+          "at": [
+           "p",
+           -0.3
+          ]
+         },
+         {
+          "to": 2,
+          "at": [
+           "p",
+           0.3
+          ]
+         }
+        ]
+       }
+      ],
+      "rows": [
+       {
+        "text": "3 promotions",
+        "big": true,
+        "s": 76,
+        "at": [
+         "p",
+         -0.7
+        ]
+       },
+       {
+        "text": "in its first five years",
+        "at": [
+         "p",
+         0.3
+        ]
+       }
+      ],
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "p",
+         -0.9
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "p",
+         -0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "p",
+         0.3
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 233,
+    "bg": {
+     "src": "rb_leipzig",
+     "cap": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.65
+    }
+   },
+   "start": 194.343,
+   "dur": 14.36,
+   "cues": {
+    "b": 1.95,
+    "s": 5.55,
+    "n": 7.0,
+    "p": 11.1,
+    "L_x7_18": 1.1,
+    "E_x7_18": 7.85,
+    "L_x7_19": 8.35,
+    "E_x7_19": 13.46
+   },
+   "enter": "cut",
+   "lines": [
+    "x7_18",
+    "x7_19"
+   ],
+   "snd": [
+    [
+     "tick",
+     195.693
+    ],
+    [
+     "tick",
+     199.493
+    ],
+    [
+     "tick",
+     201.143
+    ],
+    [
+     "whoosh1",
+     204.543
+    ],
+    [
+     "whoosh1",
+     205.143
+    ],
+    [
+     "whoosh1",
+     205.743
+    ]
+   ]
+  },
+  {
+   "name": "m7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Ralf Rangnick",
+      "at": 1.5,
+      "s": 110,
+      "top": "overseeing Leipzig",
+      "by": "and working for the Salzburg club at the same time",
+      "byAt": [
+       "s",
+       -0.9
+      ]
+     }
+    ],
+    "seed": 153,
+    "bg": {
+     "src": "rb_leipcity",
+     "cap": "Leipzig \u00b7 LeipzigTravel \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 208.703,
+   "dur": 6.17,
+   "cues": {
+    "r": 2.3,
+    "s": 3.42,
+    "L_y7_6": 0.69,
+    "E_y7_6": 5.27
+   },
+   "enter": "cut",
+   "lines": [
+    "y7_6"
+   ],
+   "snd": []
   },
   {
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 85.186,
+   "start": 214.873,
    "dur": 1.65,
    "cues": {},
    "enter": "fade",
@@ -621,89 +1471,201 @@
  ],
  "lines": [
   {
-   "id": "p8_01",
-   "start": 9.74,
-   "dur": 7.506,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_01.wav",
-   "text": "A large share of Red Bull still belonged to the family in Thailand. And in 2012, their name was in the news for another reason."
+   "id": "x7_01",
+   "start": 10.1,
+   "dur": 3.06,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_01.wav",
+   "text": "Football turned out to be harder to buy than Formula One."
   },
   {
-   "id": "p8_02",
-   "start": 18.746,
-   "dur": 6.93,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_02.wav",
-   "text": "On the 3rd of September, in Bangkok, a Ferrari hit a police officer on a motorcycle. The officer died."
+   "id": "x7_02",
+   "start": 13.66,
+   "dur": 4.11,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_02.wav",
+   "text": "The Salzburg club had played in violet and white since 1933."
   },
   {
-   "id": "p8_03",
-   "start": 26.176,
-   "dur": 5.67,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_03.wav",
-   "text": "The driver was Vorayuth Yoovidhya, 27 years old, a grandson of Chaleo."
+   "id": "y7_1",
+   "start": 19.27,
+   "dur": 3.33,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y7_1.wav",
+   "text": "It had reached the final of the UEFA Cup in 1994."
   },
   {
-   "id": "p8_04",
-   "start": 33.236,
-   "dur": 5.76,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_04.wav",
-   "text": "NPR reported that he first said his chauffeur had been driving, then admitted that he was at the wheel."
+   "id": "x7_03",
+   "start": 24.1,
+   "dur": 8.32,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_03.wav",
+   "text": "In April 2005, Red Bull took it over. The name became Red Bull Salzburg. The violet became red, white and blue."
   },
   {
-   "id": "p8_05",
-   "start": 39.446,
-   "dur": 2.2,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_05.wav",
-   "text": "He was charged, and released on bail."
+   "id": "x7_20",
+   "start": 32.92,
+   "dur": 9.14,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_20.wav",
+   "text": "The budget was 30 million euros. Franz Beckenbauer was brought in as an adviser. A side that had been fighting relegation became the favourite for the title."
   },
   {
-   "id": "p8_06",
-   "start": 42.096,
-   "dur": 4.3,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_06.wav",
-   "text": "He then missed his court dates. In 2017, he left the country."
+   "id": "x7_04",
+   "start": 43.2,
+   "dur": 10.29,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_04.wav",
+   "text": "Club officials presented it as a new club, founded in 2005. One of their lines was quoted for years. \"There is no tradition, no history, no archive.\""
   },
   {
-   "id": "p8_07",
-   "start": 47.896,
-   "dur": 4.04,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_07.wav",
-   "text": "In July 2020, the Thai authorities dropped every charge."
+   "id": "x7_05",
+   "start": 53.99,
+   "dur": 4.135,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_05.wav",
+   "text": "Supporters protested. Mateschitz called it \"kindergarten stuff\"."
   },
   {
-   "id": "p8_08",
-   "start": 52.436,
-   "dur": 4.01,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_08.wav",
-   "text": "After a public outcry, new charges were filed the following month."
+   "id": "x7_06",
+   "start": 58.625,
+   "dur": 5.8,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_06.wav",
+   "text": "And he explained the colours in one sentence. \"The red bull can't be violet, or else we couldn't call it Red Bull.\""
   },
   {
-   "id": "p8_09",
-   "start": 56.846,
-   "dur": 10.39,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_09.wav",
-   "text": "In April 2025, a Thai court sentenced two former prosecutors to prison, for altering statements to lower the recorded speed of the car. The case went to appeal."
+   "id": "x7_21",
+   "start": 66.125,
+   "dur": 8.44,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_21.wav",
+   "text": "Before one friendly, fans who turned up in violet and white were refused entry. At the stadium, drums, flags and banners were banned."
   },
   {
-   "id": "p8_10",
-   "start": 68.396,
-   "dur": 5.63,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_10.wav",
-   "text": "Vorayuth himself has not stood trial. At the time of that ruling, he was still a fugitive."
+   "id": "x7_22",
+   "start": 75.065,
+   "dur": 5.338,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_22.wav",
+   "text": "The one concession for the traditionalists was a pair of cardboard glasses, with violet lenses."
   },
   {
-   "id": "p8_11",
-   "start": 74.526,
-   "dur": 4.4,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_11.wav",
-   "text": "The last charge against him expires on the 3rd of September, 2027."
+   "id": "x7_07",
+   "start": 81.903,
+   "dur": 7.54,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_07.wav",
+   "text": "On the 18th of September, 2005, about 1,500 fans walked out of a home match, and did not come back."
   },
   {
-   "id": "p8_12",
-   "start": 79.476,
-   "dur": 4.71,
-   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_12.wav",
-   "text": "The case is against him, not the company. But it carries the family name."
+   "id": "x7_08",
+   "start": 90.043,
+   "dur": 9.75,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_08.wav",
+   "text": "They founded their own club, under the old name, in the old colours. It started in the seventh tier of Austrian football. It won its first match 6-0."
+  },
+  {
+   "id": "y7_2",
+   "start": 101.393,
+   "dur": 4.95,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y7_2.wav",
+   "text": "Within months, the new club had 700 members, and crowds of about 900."
+  },
+  {
+   "id": "y7_3",
+   "start": 106.843,
+   "dur": 5.65,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y7_3.wav",
+   "text": "One of its founders said of Red Bull: \"My anger towards them has been replaced almost by indifference.\""
+  },
+  {
+   "id": "y7_4",
+   "start": 114.033,
+   "dur": 7.57,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y7_4.wav",
+   "text": "Red Bull Salzburg, meanwhile, hired Giovanni Trapattoni and Lothar Matth\u00e4us, and raised the budget to 40 million euros."
+  },
+  {
+   "id": "y7_5",
+   "start": 122.103,
+   "dur": 6.91,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y7_5.wav",
+   "text": "That summer, it fielded a team without a single Austrian in it. Then it lost to Valencia, and missed the Champions League."
+  },
+  {
+   "id": "x7_10",
+   "start": 129.703,
+   "dur": 7.04,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_10.wav",
+   "text": "In America, Mateschitz bought the New York MetroStars for more than $100 million, and renamed them as well."
+  },
+  {
+   "id": "x7_11",
+   "start": 138.343,
+   "dur": 10.77,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_11.wav",
+   "text": "Germany was harder. The league did not allow a sponsor's name in the name of a club. And under a rule known as 50 plus 1, a club's members must hold the majority of the votes."
+  },
+  {
+   "id": "x7_12",
+   "start": 150.683,
+   "dur": 4.62,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_12.wav",
+   "text": "Red Bull's first target was a club in Leipzig. Protests there ended the bid."
+  },
+  {
+   "id": "x7_13",
+   "start": 155.803,
+   "dur": 5.22,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_13.wav",
+   "text": "So it took over a small lower-league club instead, SSV Markranst\u00e4dt."
+  },
+  {
+   "id": "x7_14",
+   "start": 161.523,
+   "dur": 2.65,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_14.wav",
+   "text": "Someone spread weed killer across its pitch."
+  },
+  {
+   "id": "x7_15",
+   "start": 164.673,
+   "dur": 7.32,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_15.wav",
+   "text": "The new club was named RasenBallsport Leipzig. It means lawn ball sports. Everyone shortened it to RB."
+  },
+  {
+   "id": "x7_23",
+   "start": 172.493,
+   "dur": 7.76,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_23.wav",
+   "text": "After a year, it moved into the stadium Leipzig had rebuilt for the 2006 World Cup. That was renamed the Red Bull Arena."
+  },
+  {
+   "id": "x7_16",
+   "start": 180.653,
+   "dur": 9.7,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_16.wav",
+   "text": "And the members' rule? In 2015, one account counted 11 voting members, all of them employees of the drinks company. Each paid 800 euros a year."
+  },
+  {
+   "id": "x7_17",
+   "start": 190.853,
+   "dur": 2.99,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_17.wav",
+   "text": "Borussia Dortmund had more than 100,000."
+  },
+  {
+   "id": "x7_18",
+   "start": 195.443,
+   "dur": 6.75,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_18.wav",
+   "text": "Rival fans boycotted matches. The club, the same account said, was stretching the rules. Not breaking them."
+  },
+  {
+   "id": "x7_19",
+   "start": 202.693,
+   "dur": 5.11,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x7_19.wav",
+   "text": "On the pitch, it worked. Leipzig was promoted three times in its first five years."
+  },
+  {
+   "id": "y7_6",
+   "start": 209.393,
+   "dur": 4.58,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y7_6.wav",
+   "text": "The man overseeing it, Ralf Rangnick, worked for the Salzburg club at the same time."
   }
  ],
- "t0": 523.803
+ "t0": 1018.402
 }

@@ -1,0 +1,648 @@
+{
+ "total": 71.821,
+ "scenes": [
+  {
+   "name": "part12",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 12,
+    "title": "The Merger",
+    "q": "Who owns X [[now]]?",
+    "photo": "tw_spacex",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "SpaceX's Starship site, Texas \u00b7 Jared Krahn \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p8a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "28 March 2025",
+      "at": 0.93,
+      "s": 150,
+      "sub": "one more deal, with Musk on both sides",
+      "subAt": [
+       "b",
+       -0.6
+      ],
+      "out": 9.62
+     },
+     {
+      "k": "graph",
+      "at": 10.07,
+      "nodes": [
+       {
+        "id": "a",
+        "label": "xAI",
+        "x": 560,
+        "y": 500,
+        "at": [
+         "x",
+         -0.6
+        ],
+        "sub": "Musk's AI company",
+        "big": true
+       },
+       {
+        "id": "x",
+        "label": "X",
+        "x": 1360,
+        "y": 500,
+        "at": [
+         "a",
+         -0.2
+        ],
+        "logo": "x",
+        "big": true,
+        "sub": "the former Twitter"
+       }
+      ],
+      "edges": [
+       {
+        "a": "a",
+        "b": "x",
+        "at": [
+         "a",
+         0.2
+        ],
+        "tone": "blue",
+        "label": "acquires, paid in shares"
+       }
+      ]
+     }
+    ],
+    "seed": 40,
+    "bg": [
+     {
+      "src": "tw_dcenter",
+      "cap": "a data centre (not xAI's) \u00b7 PiDatacenters \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.63,
+      "out": 6.2
+     },
+     {
+      "src": "tw_memphis",
+      "cap": "Memphis, Tennessee \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.9,
+      "fade": 0.8,
+      "out": 12.09
+     },
+     {
+      "src": "tw_server",
+      "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 11.79,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 9.0,
+   "dur": 17.69,
+   "cues": {
+    "d": 1.33,
+    "b": 7.13,
+    "x": 10.67,
+    "a": 11.83,
+    "s": 16.36,
+    "L_p8_01": 1.1,
+    "E_p8_01": 8.28,
+    "L_p8_02": 8.73,
+    "E_p8_02": 13.06,
+    "L_p8_03": 13.56,
+    "E_p8_03": 17.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01",
+    "p8_02",
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.93
+    ],
+    [
+     "ui",
+     19.07
+    ],
+    [
+     "ui",
+     20.63
+    ],
+    [
+     "tick",
+     21.03
+    ]
+   ]
+  },
+  {
+   "name": "p8b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "what X was worth",
+      "at": 1.5,
+      "lw": 560,
+      "items": [
+       {
+        "label": "what he paid, October 2022",
+        "v": 44,
+        "s": "$44B",
+        "tone": "dim",
+        "at": [
+         "p",
+         -0.8
+        ]
+       },
+       {
+        "label": "his own figure, March 2025",
+        "sub": "\"$45B less $12B debt\"",
+        "v": 33,
+        "s": "$33B",
+        "tone": "red",
+        "at": [
+         "v",
+         -0.7
+        ]
+       }
+      ],
+      "note": "Musk's post, 28 March 2025 (TechCrunch)"
+     }
+    ],
+    "seed": 41,
+    "flat": true,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 26.69,
+   "dur": 8.45,
+   "cues": {
+    "v": 2.7,
+    "p": 5.85,
+    "L_p8_04": 0.35,
+    "E_p8_04": 4.71,
+    "L_p8_05": 5.26,
+    "E_p8_05": 7.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04",
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.74
+    ],
+    [
+     "ui",
+     28.69
+    ]
+   ]
+  },
+  {
+   "name": "p8c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Linda Yaccarino",
+      "top": "9 July 2025",
+      "role": "steps down as chief executive",
+      "photo": "tw_yaccarino",
+      "pw": 380,
+      "ph": 460,
+      "pos": "40% 25%",
+      "note": "UK Home Office \u00b7 CC BY 2.0",
+      "at": 1.34,
+      "s": 70,
+      "tw": 980,
+      "quote": "\"the [[opportunity of a lifetime]]\"",
+      "quoteAt": [
+       "o",
+       -0.8
+      ],
+      "qs": 50,
+      "out": 11.25
+     },
+     {
+      "k": "bars",
+      "title": "X's advertising revenue",
+      "at": 11.7,
+      "lw": 480,
+      "items": [
+       {
+        "label": "2021",
+        "v": 100,
+        "s": "",
+        "tone": "dim",
+        "at": [
+         "h",
+         -1.8
+        ]
+       },
+       {
+        "label": "2025, forecast",
+        "v": 50,
+        "s": "about half",
+        "tone": "red",
+        "at": [
+         "h",
+         -0.5
+        ]
+       }
+      ],
+      "note": "a forecast by eMarketer, as reported by Axios, July 2025"
+     }
+    ],
+    "seed": 42,
+    "bg": {
+     "src": "tw_tsq2",
+     "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.04
+    }
+   },
+   "start": 35.14,
+   "dur": 16.805,
+   "cues": {
+    "l": 2.24,
+    "o": 7.0,
+    "h": 13.7,
+    "L_p8_06": 1.1,
+    "E_p8_06": 4.07,
+    "L_p8_06b": 4.52,
+    "E_p8_06b": 8.89,
+    "L_p8_06c": 9.39,
+    "E_p8_06c": 16.305
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06",
+    "p8_06b",
+    "p8_06c"
+   ],
+   "snd": [
+    [
+     "ui",
+     36.48
+    ],
+    [
+     "ui",
+     47.04
+    ],
+    [
+     "ui",
+     48.34
+    ]
+   ]
+  },
+  {
+   "name": "p8d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.87,
+      "nodes": [
+       {
+        "id": "s",
+        "label": "SpaceX",
+        "x": 480,
+        "y": 500,
+        "at": [
+         "s",
+         -0.4
+        ],
+        "logo": "spacex",
+        "big": true
+       },
+       {
+        "id": "a",
+        "label": "xAI",
+        "x": 960,
+        "y": 500,
+        "at": [
+         "s",
+         0.5
+        ],
+        "big": true
+       },
+       {
+        "id": "x",
+        "label": "X",
+        "x": 1440,
+        "y": 500,
+        "at": [
+         "x",
+         -0.4
+        ],
+        "logo": "x",
+        "big": true
+       }
+      ],
+      "edges": [
+       {
+        "a": "s",
+        "b": "a",
+        "at": [
+         "s",
+         0.8
+        ],
+        "tone": "blue",
+        "label": "acquires, February 2026"
+       },
+       {
+        "a": "a",
+        "b": "x",
+        "at": [
+         "x",
+         -0.1
+        ],
+        "label": "owns"
+       }
+      ],
+      "out": 9.57
+     },
+     {
+      "k": "znum",
+      "to": 1.25,
+      "dec": 2,
+      "pre": "$",
+      "unit": "T",
+      "at": 10.02,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "the combined company, as reported",
+      "capAt": [
+       "t",
+       -1.1
+      ],
+      "sub": "The Guardian, 3 February 2026",
+      "subAt": [
+       "t",
+       0.5
+      ],
+      "out": 14.23
+     },
+     {
+      "k": "zwords",
+      "text": "the town square:\n[[a division of a rocket company]]",
+      "at": 14.68,
+      "s": 80
+     }
+    ],
+    "seed": 43,
+    "bg": [
+     {
+      "src": "tw_falcon",
+      "cap": "a SpaceX Falcon 9 booster \u00b7 SpaceX \u00b7 CC0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 3.89
+     },
+     {
+      "src": "tw_spacex",
+      "cap": "SpaceX's Starship site, Texas \u00b7 Jared Krahn \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 3.59,
+      "fade": 0.8,
+      "out": 7.47
+     },
+     {
+      "src": "tw_starship",
+      "cap": "SpaceX's Starbase launch site, Texas \u00b7 Lars Plougmann \u00b7 CC BY-SA 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 7.17,
+      "fade": 0.8,
+      "out": 11.06
+     },
+     {
+      "src": "tw_hawthorne",
+      "cap": "SpaceX's headquarters, Hawthorne \u00b7 SpaceX \u00b7 CC0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 10.76,
+      "fade": 0.8,
+      "out": 14.64
+     },
+     {
+      "src": "tw_merlin",
+      "cap": "SpaceX rocket engines at Hawthorne \u00b7 Brandon De Young \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 14.34,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 51.945,
+   "dur": 17.926,
+   "cues": {
+    "f": 1.37,
+    "s": 4.78,
+    "x": 7.01,
+    "t": 10.82,
+    "r": 15.98,
+    "L_p8_07": 1.1,
+    "E_p8_07": 8.16,
+    "L_p8_08": 8.66,
+    "E_p8_08": 13.24,
+    "L_p8_09": 13.79,
+    "E_p8_09": 17.026
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07",
+    "p8_08",
+    "p8_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     56.325
+    ],
+    [
+     "ui",
+     57.225
+    ],
+    [
+     "ui",
+     58.555
+    ],
+    [
+     "tick",
+     57.525
+    ],
+    [
+     "tick",
+     58.855
+    ],
+    [
+     "roll",
+     61.965,
+     62.965
+    ],
+    [
+     "land",
+     62.965
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 69.871,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 10.1,
+   "dur": 7.18,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_01.wav",
+   "text": "On the 28th of March, 2025, Musk announced one more deal. This time, he was on both sides of it."
+  },
+  {
+   "id": "p8_02",
+   "start": 17.73,
+   "dur": 4.33,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_02.wav",
+   "text": "His artificial intelligence company, xAI, had acquired X."
+  },
+  {
+   "id": "p8_03",
+   "start": 22.56,
+   "dur": 3.63,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_03.wav",
+   "text": "No cash changed hands. It was paid for in shares."
+  },
+  {
+   "id": "p8_04",
+   "start": 27.04,
+   "dur": 4.36,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_04.wav",
+   "text": "By his own figures, the deal valued X at $33 billion."
+  },
+  {
+   "id": "p8_05",
+   "start": 31.95,
+   "dur": 2.49,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_05.wav",
+   "text": "He had paid $44 billion for it."
+  },
+  {
+   "id": "p8_06",
+   "start": 36.24,
+   "dur": 2.97,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06.wav",
+   "text": "Three months later, Linda Yaccarino stepped down."
+  },
+  {
+   "id": "p8_06b",
+   "start": 39.66,
+   "dur": 4.37,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06b.wav",
+   "text": "In her farewell post, she called the job \"the opportunity of a lifetime\"."
+  },
+  {
+   "id": "p8_06c",
+   "start": 44.53,
+   "dur": 6.915,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_06c.wav",
+   "text": "That year, one forecaster expected X's advertising revenue to reach about half of what it had been in 2021."
+  },
+  {
+   "id": "p8_07",
+   "start": 53.045,
+   "dur": 7.06,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_07.wav",
+   "text": "And in February 2026, the company moved again. SpaceX acquired xAI, and X came with it."
+  },
+  {
+   "id": "p8_08",
+   "start": 60.605,
+   "dur": 4.58,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_08.wav",
+   "text": "The combined company was reported to be worth $1.25 trillion."
+  },
+  {
+   "id": "p8_09",
+   "start": 65.735,
+   "dur": 3.236,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p8_09.wav",
+   "text": "The town square was now a division of a rocket company."
+  }
+ ],
+ "t0": 1764.445
+}

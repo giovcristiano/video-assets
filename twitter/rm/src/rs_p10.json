@@ -1,252 +1,389 @@
 {
- "total": 41.912,
+ "total": 190.494,
  "scenes": [
   {
-   "name": "r1",
+   "name": "part10",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 10,
+    "title": "The X",
+    "q": "Why delete a [[famous name]]?",
+    "photo": "tw_hq_bare",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "the headquarters with its sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "s10a",
    "comp": "t",
    "props": {
     "els": [
      {
-      "k": "zlist",
-      "at": 1.2,
-      "w": 1200,
-      "s": 42,
-      "items": [
-       {
-        "text": "a stake built quietly",
-        "at": [
-         "a",
-         -0.4
-        ]
-       },
-       {
-        "text": "an offer he called his best and final",
-        "at": [
-         "b",
-         -0.5
-        ]
-       },
-       {
-        "text": "a summer in court, trying to take it back",
-        "at": [
-         "c",
-         -0.9
-        ]
-       },
-       {
-        "text": "about half the staff, cut in a single week",
-        "at": [
-         "d",
-         -0.9
-        ]
-       },
-       {
-        "text": "a famous name, deleted",
-        "at": [
-         "e",
-         -0.7
-        ]
-       },
-       {
-        "text": "a company sold twice more, each time to another of his own",
-        "at": [
-         "f",
-         -1.3
-        ],
-        "tone": "blue"
-       }
+      "k": "zwho",
+      "name": "Linda Yaccarino",
+      "top": "June 2023: chief executive",
+      "role": "an advertising executive from NBC",
+      "photo": "tw_yaccarino",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 25%",
+      "note": "UK Home Office \u00b7 CC BY 2.0",
+      "at": 3.83,
+      "s": 76,
+      "tw": 950,
+      "out": 16.83
+     },
+     {
+      "k": "znum",
+      "to": 60,
+      "unit": "%",
+      "at": 17.28,
+      "dur": 0.9,
+      "s": 320,
+      "cap": "almost: the fall in American advertising revenue that April, year on year",
+      "capAt": [
+       "p",
+       -2.6
+      ],
+      "sub": "The New York Times, as cited by the Columbia Journalism Review",
+      "subAt": [
+       "p",
+       0.7
       ]
      }
     ],
-    "seed": 48,
+    "seed": 120,
     "bg": [
      {
-      "src": "tw_phone",
-      "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
-      "b": 0.13,
+      "src": "tw_30rock",
+      "cap": "30 Rockefeller Plaza, New York \u00b7 D. Benjamin Miller \u00b7 CC0",
+      "b": 0.26,
       "zoom": [
        1.03,
        1.1
       ],
       "fade": 0.5,
       "b0": 0.86,
-      "dim": 0.9,
-      "out": [
-       "b",
-       -0.5
-      ]
+      "dim": 3.53,
+      "out": 10.63
      },
      {
-      "src": "tw_laptop",
-      "cap": "a laptop keyboard \u00b7 Carissa Rogers \u00b7 CC BY 2.0",
+      "src": "tw_tsq2",
+      "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
       "b": 0.25,
       "zoom": [
        1.08,
        1.02
       ],
-      "at": [
-       "b",
-       -0.8
-      ],
-      "fade": 0.8,
-      "out": [
-       "c",
-       -0.8999999999999999
-      ]
-     },
-     {
-      "src": "tw_court",
-      "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.03,
-       1.09
-      ],
-      "at": [
-       "c",
-       -1.2
-      ],
-      "fade": 0.8,
-      "out": [
-       "d",
-       -0.8999999999999999
-      ]
-     },
-     {
-      "src": "tw_cubicle",
-      "cap": "empty office cubicles (not Twitter's) \u00b7 AlainV \u00b7 public domain",
-      "b": 0.2,
-      "zoom": [
-       1.08,
-       1.02
-      ],
-      "at": [
-       "d",
-       -1.2
-      ],
-      "fade": 0.8,
-      "out": [
-       "e",
-       -0.7
-      ]
-     },
-     {
-      "src": "tw_hq_bare",
-      "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.03,
-       1.09
-      ],
-      "at": [
-       "e",
-       -1.0
-      ],
-      "fade": 0.8,
-      "out": [
-       "f",
-       -1.3
-      ]
-     },
-     {
-      "src": "tw_fh",
-      "cap": "a Falcon Heavy on the pad \u00b7 Daniel Oberhaus \u00b7 CC BY-SA 4.0",
-      "b": 0.25,
-      "zoom": [
-       1.08,
-       1.02
-      ],
-      "at": [
-       "f",
-       -1.6
-      ],
+      "at": 10.33,
       "fade": 0.8
      }
     ]
    },
-   "start": 0.0,
-   "dur": 20.53,
+   "start": 9.0,
+   "dur": 20.66,
    "cues": {
-    "a": 1.8,
-    "b": 4.07,
-    "c": 7.69,
-    "d": 10.75,
-    "e": 14.02,
-    "f": 16.92,
-    "L_r1": 1.7,
-    "E_r1": 3.55,
-    "L_r2": 3.9,
-    "E_r2": 6.68,
-    "L_r3": 7.03,
-    "E_r3": 9.69,
-    "L_r4": 10.04,
-    "E_r4": 13.09,
-    "L_r5": 13.44,
-    "E_r5": 15.46,
-    "L_r6": 15.86,
-    "E_r6": 20.08
+    "y": 4.73,
+    "p": 18.18,
+    "L_a10_01": 0.0,
+    "E_a10_01": 9.54,
+    "L_a10_02": 10.04,
+    "E_a10_02": 20.26
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
-    "r1",
-    "r2",
-    "r3",
-    "r4",
-    "r5",
-    "r6"
+    "a10_01",
+    "a10_02"
    ],
    "snd": [
     [
-     "tick",
-     1.4
+     "ui",
+     12.83
     ],
     [
-     "tick",
-     3.57
+     "roll",
+     26.28,
+     27.18
     ],
     [
-     "tick",
-     6.79
-    ],
-    [
-     "tick",
-     9.85
-    ],
-    [
-     "tick",
-     13.32
-    ],
-    [
-     "tick",
-     15.62
+     "land",
+     27.18
     ]
    ]
   },
   {
-   "name": "r2",
+   "name": "s10b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "1 July 2023",
+      "at": 1.5,
+      "s": 150,
+      "out": 4.39
+     },
+     {
+      "k": "feed",
+      "at": 4.84,
+      "limit": 600,
+      "hit": [
+       "f",
+       -0.1
+      ],
+      "label": "posts read today, without a paid check mark",
+      "out": 10.353,
+      "sfx": [
+       [
+        "thud",
+        [
+         "f",
+         -0.1
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "plines",
+      "src": "tw_phone",
+      "at": 10.803,
+      "lines": [
+       {
+        "text": "a \"temporary emergency measure\"",
+        "at": [
+         "e",
+         -1.2
+        ],
+        "s": 64
+       },
+       {
+        "text": "against \"data pillaging\"",
+        "at": [
+         "p",
+         -1.0
+        ],
+        "tone": "text",
+        "s": 64
+       }
+      ],
+      "credit": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+      "over": "Elon Musk called it \u00b7 Columbia Journalism Review, July 2023",
+      "b": 0.8,
+      "sfx": [
+       [
+        "tick",
+        [
+         "e",
+         -1.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "p",
+         -1.0
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 186,
+    "bg": {
+     "src": "tw_phone",
+     "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+     "b": 0.13,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 29.66,
+   "dur": 19.983,
+   "cues": {
+    "d": 2.0,
+    "w": 6.84,
+    "f": 9.7,
+    "e": 13.003,
+    "p": 15.083,
+    "L_a10_03": 1.1,
+    "E_a10_03": 10.723,
+    "L_a10_04": 11.223,
+    "E_a10_04": 19.583
+   },
+   "enter": "cut",
+   "lines": [
+    "a10_03",
+    "a10_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.16
+    ],
+    [
+     "thud",
+     39.26
+    ],
+    [
+     "tick",
+     41.463
+    ],
+    [
+     "tick",
+     43.743
+    ]
+   ]
+  },
+  {
+   "name": "s10c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "limits",
+      "at": 0.52,
+      "title": "posts an account could read in a day, once the limits were raised",
+      "rows": [
+       {
+        "label": "without a paid check mark",
+        "from": 600,
+        "to": 800,
+        "fromLabel": "600 at first",
+        "at": [
+         "r",
+         -1.4
+        ],
+        "bc": "#8e8e8e"
+       },
+       {
+        "label": "paying accounts",
+        "check": true,
+        "to": 8000,
+        "at": [
+         "k",
+         -0.7
+        ],
+        "tone": "blue"
+       }
+      ],
+      "quotes": [
+       {
+        "k": "Twitter said they were needed to",
+        "text": "\"detect and eliminate bots and other bad actors\"",
+        "at": [
+         "b",
+         -2.2
+        ]
+       },
+       {
+        "k": "and that the effect on advertising was",
+        "text": "\"minimal\"",
+        "at": [
+         "m",
+         -1.6
+        ]
+       }
+      ],
+      "note": "Twitter's statement, July 2023",
+      "sfx": [
+       [
+        "tick",
+        [
+         "r",
+         -1.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "b",
+         -2.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "m",
+         -1.6
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 162,
+    "bg": {
+     "src": "tw_server",
+     "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 49.643,
+   "dur": 14.855,
+   "cues": {
+    "r": 2.92,
+    "k": 4.36,
+    "b": 9.33,
+    "m": 13.5,
+    "L_b10_01": 1.1,
+    "E_b10_01": 14.455
+   },
+   "enter": "cut",
+   "lines": [
+    "b10_01"
+   ],
+   "snd": [
+    [
+     "tick",
+     51.163
+    ],
+    [
+     "tick",
+     56.773
+    ],
+    [
+     "tick",
+     61.543
+    ]
+   ]
+  },
+  {
+   "name": "s10d",
    "comp": "t",
    "props": {
     "els": [
      {
       "k": "zwords",
-      "text": "he paid $44 billion for a bird.",
-      "at": 1.02,
-      "s": 84,
-      "dy": -90
-     },
-     {
-      "k": "zwords",
-      "text": "[[then he let it go]]",
-      "at": 5.1,
-      "s": 104,
-      "dy": 70
+      "text": "Threads",
+      "at": 1.77,
+      "s": 140,
+      "top": "5 July 2023: Meta launches a rival",
+      "by": "2 million sign-ups in under two hours, said Mark Zuckerberg",
+      "byAt": [
+       "z",
+       -1.4
+      ]
      }
     ],
-    "seed": 49,
-    "flat": true,
+    "seed": 123,
     "bg": {
-     "src": "tw_sign",
-     "cap": "the sign on Twitter's headquarters, San Francisco \u00b7 Runner1928 \u00b7 CC BY-SA 4.0",
+     "src": "tw_sfsky",
+     "cap": "San Francisco from Twin Peaks \u00b7 King of Hearts \u00b7 CC BY-SA 3.0",
      "b": 0.26,
      "zoom": [
       1.03,
@@ -254,57 +391,956 @@
      ],
      "fade": 0.5,
      "b0": 0.86,
-     "dim": 0.72
+     "dim": 1.47
     }
    },
-   "start": 20.53,
-   "dur": 8.1,
+   "start": 64.498,
+   "dur": 8.36,
    "cues": {
-    "p": 2.02,
-    "l": 6.0,
-    "L_r7": 1.6,
-    "E_r7": 6.7
+    "t": 2.67,
+    "z": 5.07,
+    "L_a10_05": 0.0,
+    "E_a10_05": 7.86
    },
    "enter": "cut",
    "lines": [
-    "r7"
+    "a10_05"
    ],
    "snd": []
   },
   {
-   "name": "outro",
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "July 2023",
+      "at": 0.86,
+      "s": 170,
+      "sub": "the bird goes too",
+      "subAt": [
+       "b",
+       -0.4
+      ],
+      "out": 5.478
+     },
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "t",
+        "label": "Twitter",
+        "x": 560,
+        "y": 520,
+        "at": [
+         "x",
+         -1.3
+        ],
+        "w": 380,
+        "tone": "dim"
+       },
+       {
+        "id": "x",
+        "label": "X",
+        "x": 1360,
+        "y": 520,
+        "at": [
+         "x",
+         -0.3
+        ],
+        "tone": "blue",
+        "w": 300
+       }
+      ],
+      "links": [
+       {
+        "a": "t",
+        "b": "x",
+        "at": [
+         "x",
+         -0.7
+        ],
+        "tone": "blue"
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 35,
+    "flat": true,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 72.858,
+   "dur": 8.248,
+   "cues": {
+    "j": 1.26,
+    "b": 3.2,
+    "x": 7.078,
+    "L_p7_01": 1.1,
+    "E_p7_01": 4.238,
+    "L_p7_02": 4.688,
+    "E_p7_02": 7.748
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     73.718
+    ],
+    [
+     "ui",
+     78.636
+    ],
+    [
+     "ui",
+     79.636
+    ],
+    [
+     "whoosh1",
+     79.236
+    ]
+   ]
+  },
+  {
+   "name": "s10e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sign",
+      "at": 1.5,
+      "title": "the old sign",
+      "drop": [
+       "p",
+       -3.4
+      ],
+      "gap": 0.42,
+      "kept": 2,
+      "rows": [
+       {
+        "text": "taken down without a permit",
+        "at": [
+         "p",
+         -1.2
+        ]
+       },
+       {
+        "text": "and without closing the pavement below",
+        "at": [
+         "v",
+         -1.4
+        ]
+       }
+      ],
+      "note": "NPR, July 2023",
+      "out": 8.315,
+      "sfx": [
+       [
+        "thud",
+        [
+         "p",
+         -2.8
+        ]
+       ],
+       [
+        "thud",
+        [
+         "p",
+         -2.38
+        ]
+       ],
+       [
+        "thud",
+        [
+         "p",
+         -1.96
+        ]
+       ],
+       [
+        "thud",
+        [
+         "p",
+         -1.5399999999999998
+        ]
+       ],
+       [
+        "thud",
+        [
+         "p",
+         -1.1199999999999999
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "sign",
+      "at": 8.765,
+      "x": [
+       "x",
+       -0.5
+      ],
+      "title": "on the roof",
+      "counter": {
+       "to": 24,
+       "at": [
+        "c",
+        -0.8
+       ],
+       "label": "complaints to the city"
+      },
+      "rows": [
+       {
+        "text": "inspectors turned away at the door, twice",
+        "at": [
+         "i",
+         -0.4
+        ]
+       }
+      ],
+      "sfx": [
+       [
+        "swell",
+        [
+         "x",
+         -0.6
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 150,
+    "flat": true,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 81.106,
+   "dur": 19.005,
+   "cues": {
+    "p": 5.9,
+    "v": 7.48,
+    "x": 9.665,
+    "c": 13.665,
+    "i": 15.505,
+    "L_b10_02": 0.93,
+    "E_b10_02": 8.465,
+    "L_a10_06": 8.965,
+    "E_a10_06": 18.605
+   },
+   "enter": "cut",
+   "lines": [
+    "b10_02",
+    "a10_06"
+   ],
+   "snd": [
+    [
+     "thud",
+     84.206
+    ],
+    [
+     "thud",
+     84.626
+    ],
+    [
+     "thud",
+     85.046
+    ],
+    [
+     "thud",
+     85.466
+    ],
+    [
+     "thud",
+     85.886
+    ],
+    [
+     "swell",
+     90.171
+    ]
+   ]
+  },
+  {
+   "name": "s10f",
    "comp": "t",
    "props": {
     "els": [
      {
       "k": "zwords",
-      "text": "Tycoon Media",
-      "at": 0.94,
-      "s": 104,
-      "by": "subscribe, and tell me which company to break down next",
-      "byAt": [
-       "sub",
-       -0.2
+      "text": "his reply:\na [[laughing emoji]]",
+      "at": 3.35,
+      "s": 88,
+      "out": 5.25
+     },
+     {
+      "k": "sign",
+      "at": 5.7,
+      "x": -5,
+      "down": [
+       "d",
+       -0.5
+      ],
+      "rows": [
+       {
+        "text": "within days, the sign came down",
+        "big": true,
+        "s": 56,
+        "at": [
+         "d",
+         -0.3
+        ]
+       }
+      ],
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "d",
+         -0.5
+        ]
+       ],
+       [
+        "thud",
+        [
+         "d",
+         0.6
+        ]
+       ]
       ]
      }
     ],
-    "seed": 50,
-    "flat": true
+    "seed": 151,
+    "flat": true,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 3.05
+    }
    },
-   "start": 28.63,
-   "dur": 11.032,
+   "start": 100.111,
+   "dur": 9.28,
    "cues": {
-    "tm": 1.24,
-    "sub": 4.64,
-    "L_out01": 0.6,
-    "E_out01": 2.37,
-    "L_out02": 2.97,
-    "E_out02": 8.532
+    "l": 4.95,
+    "d": 6.9,
+    "L_b10_03": 0.0,
+    "E_b10_03": 6.04,
+    "L_a10_07": 6.54,
+    "E_a10_07": 8.78
    },
-   "enter": "fade",
+   "enter": "cut",
    "lines": [
-    "out01",
-    "out02"
+    "b10_03",
+    "a10_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     106.511
+    ],
+    [
+     "thud",
+     107.611
+    ]
+   ]
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "an \"[[everything app]]\"",
+      "by": "Musk's phrase for the idea",
+      "at": 1.99,
+      "s": 96,
+      "wt": 400,
+      "out": 4.54
+     },
+     {
+      "k": "zwho",
+      "name": "Linda Yaccarino",
+      "role": "chief executive of X: July 2023",
+      "photo": "tw_yaccarino",
+      "pw": 380,
+      "ph": 460,
+      "pos": "40% 25%",
+      "note": "UK Home Office \u00b7 CC BY 2.0",
+      "at": 4.99,
+      "s": 70,
+      "tw": 980,
+      "quote": "\"the future state of [[unlimited interactivity]]\"",
+      "quoteAt": [
+       "f",
+       -0.6
+      ],
+      "qs": 48
+     }
+    ],
+    "seed": 36,
+    "bg": {
+     "src": "tw_cafe",
+     "cap": "the caf\u00e9 inside Twitter's headquarters \u00b7 Runner1928 \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.69
+    }
+   },
+   "start": 109.391,
+   "dur": 12.425,
+   "cues": {
+    "e": 2.79,
+    "l": 5.89,
+    "f": 8.74,
+    "L_p7_03": 0.0,
+    "E_p7_03": 4.0,
+    "L_p7_04": 4.5,
+    "E_p7_04": 11.825
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     114.381
+    ]
+   ]
+  },
+  {
+   "name": "s10g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "a profit in [[2024]]",
+      "at": 1.5,
+      "s": 96,
+      "top": "Linda Yaccarino, September 2023",
+      "out": 12.45
+     },
+     {
+      "k": "znum",
+      "to": 71.5,
+      "dec": 1,
+      "unit": "%",
+      "at": 12.9,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "Fidelity's markdown of its own shares in X, by the end of 2023",
+      "capAt": [
+       "f",
+       -0.6
+      ],
+      "sub": "TechCrunch, January 2024",
+      "subAt": [
+       "m",
+       0.7
+      ]
+     }
+    ],
+    "seed": 126,
+    "bg": {
+     "src": "tw_wallst",
+     "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 121.816,
+   "dur": 16.465,
+   "cues": {
+    "p": 3.1,
+    "f": 10.63,
+    "m": 13.9,
+    "L_b10_04": 0.37,
+    "E_b10_04": 4.92,
+    "L_b10_05": 5.42,
+    "E_b10_05": 16.065
+   },
+   "enter": "cut",
+   "lines": [
+    "b10_04",
+    "b10_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     134.716,
+     135.716
+    ],
+    [
+     "land",
+     135.716
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the advertisers were\n[[less sure]]",
+      "at": 0.86,
+      "s": 92,
+      "out": 3.34
+     },
+     {
+      "k": "plines",
+      "src": "tw_disney",
+      "at": 3.79,
+      "lines": [
+       {
+        "text": "Disney: campaign suspended",
+        "at": [
+         "d",
+         -0.2
+        ],
+        "s": 64
+       }
+      ],
+      "credit": "Walt Disney Studios, Burbank \u00b7 Coolcaesar \u00b7 CC BY-SA 4.0",
+      "over": "November 2023 \u00b7 CNBC",
+      "out": 7.26,
+      "sfx": [
+       [
+        "tick",
+        [
+         "d",
+         -0.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "plines",
+      "src": "tw_apple",
+      "at": 6.96,
+      "lines": [
+       {
+        "text": "Apple: campaign suspended",
+        "at": [
+         "p",
+         -0.2
+        ],
+        "s": 64
+       },
+       {
+        "text": "over posts Musk himself had promoted",
+        "at": [
+         "s",
+         0.5
+        ],
+        "s": 42
+       }
+      ],
+      "credit": "Apple Park, Cupertino \u00b7 Daniel L. Lu \u00b7 CC BY-SA 4.0",
+      "sfx": [
+       [
+        "tick",
+        [
+         "p",
+         -0.2
+        ]
+       ],
+       [
+        "tick",
+        [
+         "s",
+         0.5
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 187,
+    "bg": [
+     {
+      "src": "tw_disney",
+      "cap": "Walt Disney Studios, Burbank \u00b7 Coolcaesar \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 4.63
+     },
+     {
+      "src": "tw_apple",
+      "cap": "Apple Park, Cupertino \u00b7 Daniel L. Lu \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.33,
+      "fade": 0.8,
+      "out": 8.96
+     },
+     {
+      "src": "tw_appst",
+      "cap": "the Apple store on Fifth Avenue \u00b7 Jorge L\u00e1scar \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 8.66,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 138.281,
+   "dur": 12.995,
+   "cues": {
+    "a": 1.36,
+    "n": 4.19,
+    "d": 6.79,
+    "p": 7.46,
+    "s": 7.94,
+    "L_p7_05": 1.1,
+    "E_p7_05": 3.52,
+    "L_p7_06": 4.02,
+    "E_p7_06": 12.495
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     144.871
+    ],
+    [
+     "tick",
+     145.541
+    ],
+    [
+     "tick",
+     146.721
+    ]
+   ]
+  },
+  {
+   "name": "s10h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_comcast",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "IBM",
+        "at": [
+         "i",
+         -0.3
+        ],
+        "s": 72
+       },
+       {
+        "text": "Comcast",
+        "at": [
+         "c",
+         -0.3
+        ],
+        "s": 72
+       }
+      ],
+      "credit": "the Comcast towers, Philadelphia \u00b7 Chapsam \u00b7 CC BY-SA 4.0",
+      "over": "also paused",
+      "out": 5.14,
+      "sfx": [
+       [
+        "tick",
+        [
+         "i",
+         -0.3
+        ]
+       ],
+       [
+        "tick",
+        [
+         "c",
+         -0.3
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "bars",
+      "title": "the cost to X of the pause",
+      "at": 5.59,
+      "lw": 620,
+      "items": [
+       {
+        "label": "The New York Times estimate",
+        "v": 75,
+        "s": "$75M",
+        "at": [
+         "n",
+         -0.8
+        ]
+       },
+       {
+        "label": "X's own figure, to the Financial Times",
+        "v": 12,
+        "s": "$10M to $12M",
+        "tone": "dim",
+        "at": [
+         "f",
+         -0.4
+        ]
+       }
+      ],
+      "note": "TechCrunch, January 2024"
+     }
+    ],
+    "seed": 188,
+    "bg": [
+     {
+      "src": "tw_comcast",
+      "cap": "the Comcast towers, Philadelphia \u00b7 Chapsam \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 7.6
+     },
+     {
+      "src": "tw_ft",
+      "cap": "Bracken House, home of the Financial Times \u00b7 Katie Chan \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.3,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 151.276,
+   "dur": 14.61,
+   "cues": {
+    "i": 3.7,
+    "c": 4.57,
+    "n": 8.19,
+    "f": 10.98,
+    "L_b10_06": 0.92,
+    "E_b10_06": 14.11
+   },
+   "enter": "cut",
+   "lines": [
+    "b10_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     154.676
+    ],
+    [
+     "tick",
+     155.546
+    ],
+    [
+     "ui",
+     158.666
+    ],
+    [
+     "ui",
+     161.856
+    ]
+   ]
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"If somebody's gonna try to [[blackmail]] me with advertising\"",
+      "by": "Elon Musk, DealBook Summit, New York, 29 November 2023 (CNBC)",
+      "at": 2.35,
+      "s": 62,
+      "wt": 400,
+      "out": 8.08
+     },
+     {
+      "k": "zwords",
+      "text": "\"Go [[f*** yourself]].\"",
+      "by": "the same answer",
+      "at": 8.53,
+      "s": 110,
+      "wt": 400,
+      "out": 11.42
+     },
+     {
+      "k": "zwords",
+      "text": "\"[[Don't advertise.]]\"",
+      "by": "and then",
+      "at": 11.92,
+      "s": 110,
+      "wt": 400
+     }
+    ],
+    "seed": 38,
+    "bg": [
+     {
+      "src": "tw_nyc",
+      "cap": "Manhattan \u00b7 Dmitry Avdeev \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.05,
+      "out": 5.13
+     },
+     {
+      "src": "tw_lincoln",
+      "cap": "Jazz at Lincoln Center, New York \u00b7 NevinThompson \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.83,
+      "fade": 0.8,
+      "out": 9.96
+     },
+     {
+      "src": "tw_colcirc",
+      "cap": "Columbus Circle, New York \u00b7 Alex Proimos \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 9.66,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 165.886,
+   "dur": 14.495,
+   "cues": {
+    "s": 0.25,
+    "b": 3.75,
+    "t": 7.1,
+    "y": 9.43,
+    "d": 12.62,
+    "L_p7_07": 0.0,
+    "E_p7_07": 4.72,
+    "L_p7_08": 5.22,
+    "E_p7_08": 10.37,
+    "L_p7_09": 10.92,
+    "E_p7_09": 13.795
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08",
+    "p7_09"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"one of the [[most foolish]]\" things he had done on the platform",
+      "by": "how he described one of his own posts, in the same interview: he apologised for it (CNBC)",
+      "at": 1.72,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 39,
+    "flat": true,
+    "bg": {
+     "src": "tw_nytb",
+     "cap": "the New York Times building \u00b7 Ermell \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.42
+    }
+   },
+   "start": 180.381,
+   "dur": 8.163,
+   "cues": {
+    "f": 3.52,
+    "a": 6.07,
+    "L_p7_10": 0.0,
+    "E_p7_10": 7.263
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
    ],
    "snd": []
   },
@@ -312,8 +1348,8 @@
    "name": "end",
    "comp": "rs_black",
    "props": {},
-   "start": 39.662,
-   "dur": 1.95,
+   "start": 188.544,
+   "dur": 1.65,
    "cues": {},
    "enter": "fade",
    "lines": [],
@@ -322,68 +1358,166 @@
  ],
  "lines": [
   {
-   "id": "r1",
-   "start": 1.7,
-   "dur": 1.85,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r1.wav",
-   "text": "A stake built quietly."
+   "id": "a10_01",
+   "start": 9.0,
+   "dur": 9.54,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_01.wav",
+   "text": "It took six months to find a successor. In June 2023, Linda Yaccarino, an advertising executive from NBC, became chief executive."
   },
   {
-   "id": "r2",
-   "start": 3.9,
-   "dur": 2.78,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r2.wav",
-   "text": "An offer he called his best and final."
+   "id": "a10_02",
+   "start": 19.04,
+   "dur": 10.22,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_02.wav",
+   "text": "Her stated priority was to win the advertisers back. The New York Times had reported that American advertising revenue that April was down almost 60% on the year before."
   },
   {
-   "id": "r3",
-   "start": 7.03,
-   "dur": 2.66,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r3.wav",
-   "text": "A summer in court, trying to take it back."
+   "id": "a10_03",
+   "start": 30.76,
+   "dur": 9.623,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_03.wav",
+   "text": "Then, on the 1st of July, users hit a wall. Accounts without a paid check mark could read 600 posts a day. After that, the feed stopped."
   },
   {
-   "id": "r4",
-   "start": 10.04,
-   "dur": 3.05,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r4.wav",
-   "text": "About half the staff, cut in a single week."
+   "id": "a10_04",
+   "start": 40.883,
+   "dur": 8.36,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_04.wav",
+   "text": "Musk called it a \"temporary emergency measure\" against \"data pillaging\", by companies collecting posts to train artificial intelligence."
   },
   {
-   "id": "r5",
-   "start": 13.44,
-   "dur": 2.02,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r5.wav",
-   "text": "A famous name, deleted."
+   "id": "b10_01",
+   "start": 50.743,
+   "dur": 13.355,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b10_01.wav",
+   "text": "The limits were later raised, to 800 posts, and 8,000 for paying accounts. Twitter said they were needed to \"detect and eliminate bots and other bad actors\", and that the effect on advertising was \"minimal\"."
   },
   {
-   "id": "r6",
-   "start": 15.86,
-   "dur": 4.22,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r6.wav",
-   "text": "And a company sold twice more, each time to another of his own."
+   "id": "a10_05",
+   "start": 64.498,
+   "dur": 7.86,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_05.wav",
+   "text": "Four days later, Meta launched a rival called Threads. Mark Zuckerberg said it had 2 million sign-ups in under two hours."
   },
   {
-   "id": "r7",
-   "start": 22.13,
-   "dur": 5.1,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/r7.wav",
-   "text": "He paid $44 billion for a bird. Then he let it go."
+   "id": "p7_01",
+   "start": 73.958,
+   "dur": 3.138,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In July 2023, the bird went too."
   },
   {
-   "id": "out01",
-   "start": 29.23,
-   "dur": 1.77,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/out01.wav",
-   "text": "This has been Tycoon Media."
+   "id": "p7_02",
+   "start": 77.546,
+   "dur": 3.06,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Musk announced that Twitter would now be called X."
   },
   {
-   "id": "out02",
-   "start": 31.6,
-   "dur": 5.562,
-   "file": "/home/claude/twitter/tts/ev/vincent/lines/out02.wav",
-   "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
+   "id": "b10_02",
+   "start": 82.036,
+   "dur": 7.535,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b10_02.wav",
+   "text": "A week before the new sign went up, the company had started taking the old one down, without a permit, and without closing the pavement below."
+  },
+  {
+   "id": "a10_06",
+   "start": 90.071,
+   "dur": 9.64,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_06.wav",
+   "text": "A giant flashing X went up on the roof of the headquarters. The city received 24 complaints. Inspectors were turned away at the door, twice."
+  },
+  {
+   "id": "b10_03",
+   "start": 100.111,
+   "dur": 6.04,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b10_03.wav",
+   "text": "When someone posted that the city was trying to make him remove the X, Musk replied with a laughing emoji."
+  },
+  {
+   "id": "a10_07",
+   "start": 106.651,
+   "dur": 2.24,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a10_07.wav",
+   "text": "Within days, the sign came down."
+  },
+  {
+   "id": "p7_03",
+   "start": 109.391,
+   "dur": 4.0,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_03.wav",
+   "text": "The idea, in his own phrase, was an \"everything app\"."
+  },
+  {
+   "id": "p7_04",
+   "start": 113.891,
+   "dur": 7.325,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_04.wav",
+   "text": "His new chief executive, Linda Yaccarino, described X as \"the future state of unlimited interactivity\"."
+  },
+  {
+   "id": "b10_04",
+   "start": 122.186,
+   "dur": 4.55,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b10_04.wav",
+   "text": "In September, Yaccarino said the company would turn a profit in 2024."
+  },
+  {
+   "id": "b10_05",
+   "start": 127.236,
+   "dur": 10.645,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b10_05.wav",
+   "text": "One of its own investors was less sure. By the end of 2023, the fund manager Fidelity had marked down the value of its shares in X by 71.5%."
+  },
+  {
+   "id": "p7_05",
+   "start": 139.381,
+   "dur": 2.42,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_05.wav",
+   "text": "The advertisers were less sure."
+  },
+  {
+   "id": "p7_06",
+   "start": 142.301,
+   "dur": 8.475,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_06.wav",
+   "text": "In November 2023, companies including Disney and Apple suspended their campaigns, over posts Musk himself had promoted."
+  },
+  {
+   "id": "b10_06",
+   "start": 152.196,
+   "dur": 13.19,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b10_06.wav",
+   "text": "The companies that paused their adverts also included IBM and Comcast. The New York Times estimated the cost to X at $75 million. X told the Financial Times it would be nearer 10 to 12 million."
+  },
+  {
+   "id": "p7_07",
+   "start": 165.886,
+   "dur": 4.72,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_07.wav",
+   "text": "On stage in New York, he was asked about it. He said they were trying to blackmail him."
+  },
+  {
+   "id": "p7_08",
+   "start": 171.106,
+   "dur": 5.15,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_08.wav",
+   "text": "Then he told them where to go, in two words. The second was \"yourself\"."
+  },
+  {
+   "id": "p7_09",
+   "start": 176.806,
+   "dur": 2.875,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_09.wav",
+   "text": "And he added. \"Don't advertise.\""
+  },
+  {
+   "id": "p7_10",
+   "start": 180.381,
+   "dur": 7.263,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p7_10.wav",
+   "text": "In the same interview, he called one of his own posts among the most foolish things he had done on the platform, and apologised for it."
   }
  ],
- "t0": 612.126
+ "t0": 1360.774
 }

@@ -11,37 +11,83 @@
 - `co09` Of a tonic for Thai labourers, an Austrian salesman, and the most ambitious advertising ever built around a can.
 - `p1_01` The story does not start in Austria. It starts in Thailand.  _[R15]_
 - `p1_02` In the 1970s, a businessman named Chaleo Yoovidhya developed an energy tonic.  _[R15]_
+- `x1_01` His parents were poor immigrants from Hainan, in China. They raised ducks.  _[R17]_
+- `x1_02` In the 1950s, in his early twenties, he moved to Bangkok to sell medicine. Then he started a small drug company of his own.  _[R17]_
+- `x1_08` He would go on to have eleven children.  _[R17]_
 - `p1_03` He had been born into modest circumstances. And his drink was made for people who worked with their hands.  _[R15]_
 - `p1_04` It was meant to fight fatigue among labourers.  _[R15]_
 - `p1_05` He called it Krating Daeng.  _[R3 R15]_
 - `p1_06` In English, that means "red bull".  _[R3]_
+- `x1_03` It came in a small amber glass bottle, like medicine. It was sweet, and it had no bubbles.  _[R17]_
+- `x1_09` The idea was not new. In Japan, a tonic called Lipovitan D had been on sale since 1962, and it had reached Thailand first.  _[R17]_
+- `x1_04` A bottle cost about 10 baht. The people who bought it drove trucks, taxis and tuk-tuks, or worked on building sites.  _[R17]_
+- `x1_05` On the label, two wild bulls charged at each other in front of a yellow sun.  _[R17]_
+- `x1_06` The company sponsored Thai boxing, and the drink became part of the sport.  _[R17]_
+- `x1_07` Years later, the man running the family firm admitted how it began. "At first it was not very popular, actually."  _[R17]_
 - `p1_07` It was a Thai drink, for Thai workers.  _[R15]_
 - `p1_08` Then, in 1982, an Austrian on a business trip drank one.  _[R2 R15]_
 - `p2_01` His name was Dietrich Mateschitz.  _[R2 R3]_
 - `p2_02` He was born in 1944, in a small town in the Austrian state of Styria.  _[R2 R3]_
+- `x2_01` Both of his parents were teachers.  _[R2]_
 - `p2_03` He took 10 years to finish a business degree in Vienna.  _[R2]_
+- `x2_02` He paid the bills by working as a ski instructor, and he graduated at 28.  _[R2]_
 - `p2_04` Then he spent another 10 in marketing, at a German toothpaste company called Blendax.  _[R2 R3]_
 - `p2_05` By 38, he was tired of it.  _[R2]_
 - `p2_06` "All I could see was the same gray airplanes, the same gray suits, the same gray faces."  _[R2]_
 - `p2_07` On a trip to Thailand in 1982, he tried Krating Daeng.  _[R2]_
 - `p2_08` As Bloomberg told it, the drink cured his jet lag.  _[R2]_
+- `x2_03` Then, in Hong Kong, he read something that stayed with him. The biggest corporate taxpayer in Japan that year was a company that made tonics just like it.  _[R2]_
 - `p2_09` And he had an idea. Take the drink, add bubbles, and sell it to the West.  _[R2]_
 - `p2_10` In 1984, he went to Chaleo with an offer.  _[R2 R16]_
 - `p2_11` Each man would put in $500,000.  _[R2 R15]_
 - `p2_12` Each would own 49% of a new company. The last 2% went to Chaleo's son.  _[R2 R15]_
 - `p2_13` The company would be called Red Bull.  _[R2 R16]_
+- `x2_05` Chaleo stayed in Thailand, as a silent partner. The selling would be done by the Austrian.  _[R2]_
 - `p3_01` Mateschitz did not launch for three years.  _[R1]_
 - `p3_02` From 1984 to 1987, by the company's own account, he worked on the formula, the packaging and the marketing.  _[R1]_
+- `x3_01` One business school account says he also waited three years for a licence to sell it in Austria.  _[R20]_
 - `p3_03` An agency run by Johannes Kastner produced about 50 designs over a year and a half.  _[R2]_
 - `p3_04` The slogan, Bloomberg later reported, arrived at 3 in the morning.  _[R2]_
 - `p3_05` "Red Bull gives you wings."  _[R2]_
+- `x3_02` When the drink was tested on consumers in Britain, the research firm's verdict was brutal.  _[R2]_
+- `x3_03` "No other new product has ever failed this convincingly."  _[R2]_
+- `x3_04` In another survey, half the people who tried it disliked the flavour.  _[R20]_
+- `x3_05` He launched it anyway.  _[R1]_
 - `p3_06` On the 1st of April, 1987, the drink went on sale in Austria.  _[R1]_
+- `x3_06` In its first year, it sold about a million cans.  _[R19]_
 - `p3_07` It cost about $2 a can, far more than other soft drinks.  _[R2]_
 - `p3_08` That was deliberate.  _[R2]_
 - `p3_09` "If we'd only had a 15 percent price premium, we'd merely be a premium brand among soft drinks."  _[R2]_
 - `p3_10` He did not want the best soft drink. He wanted a new kind of drink, with its own price.  _[R2]_
 - `p3_11` As for the flavour, he was just as direct.  _[R2]_
 - `p3_12` "Taste is of no importance whatsoever."  _[R2]_
+- `x3_07` He had a different word for what he was selling. "It's an efficiency product."  _[R2]_
+- `x3_08` "I'm talking about improving endurance, concentration, reaction time."  _[R2]_
+- `x3_09` A can held 80 milligrams of caffeine. That is about the same as a cup of coffee.  _[R2]_
+- `x3_10` Years later, he described the bet in one sentence. "There is no existing market for Red Bull, but Red Bull will create it."  _[R17]_
+- `x4_01` For five years, Red Bull was an Austrian curiosity.  _[R19]_
+- `x4_02` In 1992, it crossed its first borders, into Hungary and Slovenia.  _[R19]_
+- `x4_03` In March 1994, it arrived in Germany. By June, the Associated Press reported, it had a quarter of the country's sports drink market.  _[R19]_
+- `x4_04` Britain came the same year. And in 1997, the United States, starting in California, Oregon, Texas and Colorado.  _[R19]_
+- `x4_05` The can was 8.3 ounces. The price was $2.  _[R19 R18]_
+- `y4_1` A design critic called that small can Red Bull's "anti-Pepsi statement".  _[R18]_
+- `x4_06` The method was the same everywhere, and it did not look like advertising.  _[R18]_
+- `x4_07` Students were given free cases, and encouraged to throw parties.  _[R18]_
+- `x4_08` Staff drove around in silver cars with a giant can strapped to the back. Their job was to find people who needed energy, and hand them a free one.  _[R18]_
+- `x4_09` Red Bull called them consumer educators.  _[R18]_
+- `x4_19` The events it paid for were built the same way. Cliff diving in Hawaii. Skateboarding in San Francisco.  _[R18]_
+- `x4_20` A company spokesman said the aim was "to support a community of athletes and to bring credibility to the sports they compete in".  _[R18]_
+- `x4_10` There were no billboards, and no Super Bowl adverts. The television spots were simple cartoons.  _[R18 R19]_
+- `x4_11` A brand consultant told Fast Company why it worked. "Cool college students have become Red Bull's best ambassadors because they carry the most credibility."  _[R18]_
+- `x4_12` In bars, it was mixed with vodka. That became a standard order around the world.  _[R18]_
+- `x4_13` Even its critics helped. Mateschitz said so himself.  _[R2]_
+- `x4_14` "In the beginning, the high-school teachers who were against the product were at least as important as the students who were for it."  _[R2]_
+- `x4_15` In 1998, the company sold 300 million cans. By the end of 1999, it was in more than 50 countries.  _[R19]_
+- `x4_16` Imitators followed, by the dozen. One was called Whoop Ass. Another, Red Devil.  _[R18]_
+- `x4_21` None of them got close. Red Bull had started the category, and it kept most of it.  _[R19]_
+- `y4_2` In the early 2000s, one industry history gave it 70 percent of the world market for energy drinks.  _[R19]_
+- `x4_17` By 2004, Red Bull expected to sell one and a half billion cans a year.  _[R20]_
+- `x4_18` By 2011, more than a billion a year were sold in the United States alone.  _[R2]_
 - `p4_01` A strange new drink at a high price needed people to talk about it.  _[R2]_
 - `p4_02` In the early 1990s, they did. A rumour went around Ibiza.  _[R2]_
 - `p4_03` It said that taurine, one of the ingredients, came from bull testicles.  _[R2]_
@@ -56,29 +102,127 @@
 - `p4_12` So Red Bull sold the French a version with caffeine, but without taurine.  _[R8]_
 - `p4_13` In July 2008, the ban ended. Under European rules, France could not block a product sold in other member states without proof of a health risk.  _[R8]_
 - `p4_14` Red Bull agreed to print warnings on the can. And the original went on sale.  _[R8]_
+- `x5_01` France was not alone. Denmark banned the drink for a time as well.  _[R2]_
+- `x5_02` In 2001, Sweden's food agency opened an investigation, after reports that at least three people had died after drinking it.  _[R21]_
+- `x5_03` It warned the public not to mix Red Bull with alcohol, and not to drink it after exercise.  _[R21]_
+- `x5_04` Britain's food regulator looked at the same reports. It said such drinks were "as safe as any other drinks for adults to consume in moderation".  _[R21]_
+- `x5_05` Ten years on, Bloomberg went back over the deaths that had been linked to the drink. Investigators, it wrote, had found no connection to Red Bull.  _[R2]_
+- `x5_06` Mateschitz's own answer was shorter. "We have meters and meters of scientific evidence and support."  _[R2]_
+- `x5_07` And every headline, good or bad, carried the name.
 - `p5_01` By then, Red Bull had stopped behaving like a drinks company.  _[R2]_
 - `p5_02` It did not just sponsor sport. It bought it.  _[R4]_
+- `x6_01` Its first sporting ambassador was an Austrian racing driver, Gerhard Berger.  _[R2]_
+- `x6_02` For a time, it owned most of a Formula One team called Sauber. Then it sold.  _[R23]_
 - `p5_03` In November 2004, Mateschitz confirmed that he had bought the Jaguar Formula One team from Ford.  _[R9]_
 - `p5_04` The price was never published. It has been reported as a nominal $1.  _[R9]_
+- `x6_03` Ford had run Jaguar for five seasons, and wanted out. In its last year, the team scored 9 points.  _[R23]_
+- `x6_04` Mateschitz put a 31-year-old in charge. His name was Christian Horner.  _[R23]_
+- `x6_05` In the first race, in Australia, the cars finished fourth and seventh.  _[R23]_
+- `x6_06` After two races, Red Bull had more points than Jaguar had scored in the whole of the previous season.  _[R22]_
+- `y6_1` It finished that first season with 34 points.  _[R23]_
 - `p5_05` A year later he bought a second team, Minardi.  _[R4]_
-- `p5_06` He bought a football club in Salzburg. Then a small club in Germany, which became RB Leipzig and reached the Bundesliga in 2016.  _[R4]_
+- `x6_07` For 2006, the team signed Adrian Newey, widely considered one of the greatest designers the sport has had.  _[R23 R24]_
+- `x6_08` The wins did not come at once. In 2007, at least one of its cars failed to finish in each of the first seven races.  _[R22]_
+- `x6_09` Then, in China in 2009, Sebastian Vettel gave the team its first pole position, and its first victory.  _[R22]_
+- `x6_10` In 2010, its two drivers collided in Turkey. The team refused to order either one to give way. It won both world championships anyway.  _[R22]_
+- `x6_11` Then it won both again, three more times in a row.  _[R22 R23]_
+- `x6_26` In 2011, Vettel and his car took 11 wins and 15 pole positions. Both titles were settled with three races to spare.  _[R22]_
+- `y6_2` In 2012, a rule change took away one of its technical advantages. It won both titles again. In 2013, it sealed the fourth pair in India.  _[R22]_
 - `p5_07` By 2011, the company was backing more than 500 athletes in 97 sports.  _[R2]_
+- `x6_27` About 100 of them were in the United States. Bloomberg reported that their deals were not written contracts. They were spoken agreements of support.  _[R2]_
+- `y6_7` The names included the footballer Thierry Henry, and the snowboarder Shaun White.  _[R2]_
+- `x6_28` By then the company owned four football teams, a NASCAR team, and its two teams in Formula One.  _[R2]_
 - `p5_08` The two racing teams alone cost about $200 million a year.  _[R2]_
 - `p5_09` Mateschitz admitted that they did not pay for themselves.  _[R2]_
 - `p5_10` "In literal financial terms, our sports teams are not yet profitable, but in value terms, they are."  _[R2]_
+- `x6_12` In 2014, with a weaker engine, Red Bull fell behind Mercedes. Vettel left for Ferrari.  _[R22]_
+- `x6_13` Two years later, the team promoted Max Verstappen. He won on his debut.  _[R22]_
+- `y6_3` In 2018, Daniel Ricciardo won for the team in China and in Monaco. It still finished third, behind Mercedes and Ferrari.  _[R22]_
+- `x6_29` In 2019, the team switched to Honda engines. Verstappen won four races that year.  _[R22]_
+- `x6_14` In 2021, he took the drivers' title, the team's first in 8 years.  _[R22]_
+- `x6_15` In 2022, he won 15 races, a record. That year, the team was fined $7 million, for spending more than the sport's budget cap allowed in 2021.  _[R22]_
+- `x6_16` And in 2023, Red Bull won 21 of the 22 races.  _[R24 R22]_
+- `y6_4` Verstappen won 10 of them in a row. Nobody had done that before.  _[R24]_
 - `p5_11` The value showed up on the track. Red Bull Racing has won 6 constructors' championships.  _[R10]_
 - `p5_12` Sebastian Vettel won 4 world titles in its cars. Max Verstappen won 4 in a row.  _[R10]_
 - `p5_13` Every one of them was won in a car painted like a can.  _[R10]_
+- `x6_17` Then it started to come apart.
+- `x6_18` In early 2024, it emerged that a female employee had accused Horner of sexual harassment and controlling behaviour. Red Bull's parent company cleared him, twice.  _[R24]_
+- `x6_19` Verstappen's father said in public that the team was in danger. "It can't go on the way it is. It will explode."  _[R24]_
+- `x6_20` Adrian Newey left for a rival, Aston Martin.  _[R22 R24]_
+- `x6_21` Verstappen still won the title in 2024. But the team finished third.  _[R22]_
+- `x6_22` On the 9th of July, 2025, after 20 years, Christian Horner was removed. No reason was given in public.  _[R24]_
+- `y6_5` His replacement was Laurent Mekies, who had been running Red Bull's sister team.  _[R24]_
+- `x6_23` Months later, a senior Red Bull executive, Oliver Mintzlaff, offered one. "Sometimes you just need a change to shake things up."  _[R25]_
+- `y6_6` Verstappen had sounded resigned as early as April. "McLaren are not my rivals right now. I am just taking part in this world championship."  _[R24]_
+- `x6_25` That season, Verstappen won six of the last nine races. It was not enough to keep his title.  _[R22]_
+- `x6_24` By its 20th anniversary, the team bought for a reported dollar had won 14 world titles, and 130 races.  _[R23]_
+- `x7_01` Football turned out to be harder to buy than Formula One.
+- `p5_06` He bought a football club in Salzburg. Then a small club in Germany, which became RB Leipzig and reached the Bundesliga in 2016.  _[R4]_
+- `x7_02` The Salzburg club had played in violet and white since 1933.  _[R26]_
+- `y7_1` It had reached the final of the UEFA Cup in 1994.  _[R26]_
+- `x7_03` In April 2005, Red Bull took it over. The name became Red Bull Salzburg. The violet became red, white and blue.  _[R26]_
+- `x7_20` The budget was 30 million euros. Franz Beckenbauer was brought in as an adviser. A side that had been fighting relegation became the favourite for the title.  _[R26]_
+- `x7_04` Club officials presented it as a new club, founded in 2005. One of their lines was quoted for years. "There is no tradition, no history, no archive."  _[R26]_
+- `x7_05` Supporters protested. Mateschitz called it "kindergarten stuff".  _[R26]_
+- `x7_06` And he explained the colours in one sentence. "The red bull can't be violet, or else we couldn't call it Red Bull."  _[R26]_
+- `x7_21` Before one friendly, fans who turned up in violet and white were refused entry. At the stadium, drums, flags and banners were banned.  _[R26]_
+- `x7_22` The one concession for the traditionalists was a pair of cardboard glasses, with violet lenses.  _[R26]_
+- `x7_07` On the 18th of September, 2005, about 1,500 fans walked out of a home match, and did not come back.  _[R26]_
+- `x7_08` They founded their own club, under the old name, in the old colours. It started in the seventh tier of Austrian football. It won its first match 6-0.  _[R26]_
+- `y7_2` Within months, the new club had 700 members, and crowds of about 900.  _[R26]_
+- `y7_3` One of its founders said of Red Bull: "My anger towards them has been replaced almost by indifference."  _[R26]_
+- `y7_4` Red Bull Salzburg, meanwhile, hired Giovanni Trapattoni and Lothar Matthäus, and raised the budget to 40 million euros.  _[R26]_
+- `y7_5` That summer, it fielded a team without a single Austrian in it. Then it lost to Valencia, and missed the Champions League.  _[R26]_
+- `x7_10` In America, Mateschitz bought the New York MetroStars for more than $100 million, and renamed them as well.  _[R26]_
+- `x7_11` Germany was harder. The league did not allow a sponsor's name in the name of a club. And under a rule known as 50 plus 1, a club's members must hold the majority of the votes.  _[R27]_
+- `x7_12` Red Bull's first target was a club in Leipzig. Protests there ended the bid.  _[R27]_
+- `x7_13` So it took over a small lower-league club instead, SSV Markranstädt.  _[R27 R4]_
+- `x7_14` Someone spread weed killer across its pitch.  _[R27]_
+- `x7_15` The new club was named RasenBallsport Leipzig. It means lawn ball sports. Everyone shortened it to RB.  _[R27]_
+- `x7_23` After a year, it moved into the stadium Leipzig had rebuilt for the 2006 World Cup. That was renamed the Red Bull Arena.  _[R27]_
+- `x7_16` And the members' rule? In 2015, one account counted 11 voting members, all of them employees of the drinks company. Each paid 800 euros a year.  _[R27]_
+- `x7_17` Borussia Dortmund had more than 100,000.  _[R27]_
+- `x7_18` Rival fans boycotted matches. The club, the same account said, was stretching the rules. Not breaking them.  _[R27]_
+- `x7_19` On the pitch, it worked. Leipzig was promoted three times in its first five years.  _[R27]_
+- `y7_6` The man overseeing it, Ralf Rangnick, worked for the Salzburg club at the same time.  _[R27]_
 - `p6_01` In 2012, the idea reached its limit.  _[R5]_
 - `p6_02` An Austrian skydiver named Felix Baumgartner had been working with Red Bull since 1996.  _[R2]_
+- `x8_01` He had made his first parachute jump at 16, and served as a parachutist in the Austrian army.  _[R30]_
+- `x8_02` In 1999, he jumped from the Petronas Towers in Kuala Lumpur. The same year, from the statue of Christ the Redeemer in Rio.  _[R30]_
+- `x8_03` In 2003, he crossed the English Channel in free fall, wearing a carbon-fibre wing.  _[R30]_
 - `p6_03` The plan was called Stratos. It took 5 years to prepare.  _[R5 R6]_
+- `x8_04` Guinness World Records put the budget at $20 million.  _[R28]_
+- `x8_05` The record he was chasing had stood since 1960. It belonged to an American colonel, Joe Kittinger.  _[R28 R29]_
+- `x8_06` Kittinger was now 84. Red Bull made him the voice in Baumgartner's ear.  _[R28]_
+- `y8_1` Baumgartner had a line for why he did any of it. "The air is where I am at home."  _[R28]_
+- `x8_18` Fifteen cameras were fixed to the capsule, and five more to his suit.  _[R28]_
 - `p6_04` A helium balloon would carry him to the edge of space. Then he would step off.  _[R6]_
+- `x8_07` Fully inflated, the balloon held about 30 million cubic feet of helium. Guinness lists it as the largest ever to carry a person.  _[R28]_
+- `y8_2` His rig weighed 27 kilos. It carried three parachutes, and two bottles of oxygen.  _[R28]_
 - `p6_05` On the 14th of October, over Roswell, New Mexico, the balloon rose to about 39 kilometres.  _[R5 R6]_
+- `x8_19` The date had a history. On the same day in 1947, Chuck Yeager became the first pilot to break the sound barrier.  _[R28]_
+- `x8_08` The climb took about two hours. On the way up, his visor began to fog.  _[R28]_
+- `x8_20` Outside the capsule, the temperature fell to about minus 70 degrees.  _[R28]_
+- `x8_09` At the top, before he stepped off, he said: "I'm going home now."  _[R28]_
 - `p6_06` He fell at more than 1,300 kilometres an hour.  _[R5 R6]_
+- `x8_10` Then he began to spin. He said later that it was "really brutal at times", and that for a few seconds he thought he might pass out.  _[R28]_
+- `x8_11` He steadied himself. He was supersonic for 30 seconds.  _[R28]_
+- `x8_21` He never heard the sonic boom. "I was so busy just trying to stabilize myself."  _[R28]_
 - `p6_07` Red Bull says he was the first person to break the sound barrier without an engine.  _[R6]_
 - `p6_08` And he landed safely.  _[R5]_
+- `y8_3` The whole jump, from the step to the ground, lasted about nine minutes.  _[R28]_
+- `y8_4` Ten years later, the sport's governing body noted that two of his records still stood: the speed, and the distance fallen.  _[R28]_
 - `p6_09` YouTube counted more than 8 million streams at the same moment.  _[R5]_
+- `x8_22` Guinness says the number would have been higher, but demand went beyond what YouTube's servers could carry.  _[R28]_
 - `p6_10` And for about two hours, they were watching a mission with an energy drink in its name.  _[R5]_
+- `x8_16` The danger in these sports was real. By 2011, Bloomberg counted three athletes backed by Red Bull who had died in accidents.  _[R2]_
+- `x8_17` Mateschitz was asked about the risk. "There are almost no sports within which mortal accidents are not a reality."  _[R2]_
+- `x8_12` Two years after Stratos, a Google executive named Alan Eustace jumped from even higher, above 41 kilometres.  _[R28 R29]_
+- `x8_13` He paid for it himself, and kept it out of the spotlight.  _[R29]_
+- `x8_14` The record was never the point of Stratos. The audience was.
+- `x8_15` Felix Baumgartner died on the 17th of July, 2025, in a paragliding accident in Italy. He was 56.  _[R30]_
+- `x8_23` About two hours before the crash, he had posted three words. "Too much wind."  _[R30]_
 - `p7_01` Two years later, the slogan ended up in court.  _[R7]_
 - `p7_02` A class action in New York accused Red Bull of misleading its customers.  _[R7]_
 - `p7_03` The version that went around the world was that a man had sued because the drink did not give him wings.  _[R7]_
@@ -89,6 +233,32 @@
 - `p7_08` No receipt was needed.  _[R7]_
 - `p7_09` Red Bull said it settled to "avoid the cost and distraction of litigation".  _[R7]_
 - `p7_10` And it said its marketing had "always been truthful and accurate".  _[R7]_
+- `x10_01` For a man who sold attention, Dietrich Mateschitz avoided it.  _[R2]_
+- `x10_02` He rarely gave interviews. His staff had a nickname for him. The Yeti.  _[R2]_
+- `x10_03` The headquarters were in Fuschl, an Austrian village of 1,500 people.  _[R2]_
+- `x10_04` Near Salzburg, he built a glass hangar for his collection of vintage aircraft, the Flying Bulls. Among them, a Corsair fighter from 1945.  _[R2]_
+- `x10_05` It had bars, and a restaurant. Of one of the bars, he said: "It wouldn't be Red Bull if it didn't start harmless and end up as a catastrophe."  _[R2]_
+- `x10_06` In 2003, he bought an island in Fiji, 3,000 acres of it, for a reported $10 million.  _[R2]_
+- `x10_18` Its previous owner, the publisher Malcolm Forbes, had paid $1 million for it in 1972.  _[R2]_
+- `y10_1` Forbes had explained the purchase with a question. "Doesn't everybody want their own South Pacific island?"  _[R2]_
+- `y10_2` Mateschitz answered it decades later. "Well, in my case, he was right. I did."  _[R2]_
+- `y10_3` He once described how he would run a country of his own. "The rules would be simple. Nobody tells you what you have to do. Only what you don't have to do."  _[R2]_
+- `x10_16` At nearly 70, he rode horses, flew planes, and raced off-road motorcycles.  _[R2]_
+- `x10_07` He did not go to society events. "It's the most senseless use of time."  _[R2]_
+- `x10_08` "I don't believe in 50 friends. I believe in a smaller number."  _[R2]_
+- `x10_17` Asked why he had never married, he said: "It's just that I'm not old and wise enough to be married yet."  _[R2]_
+- `x10_09` Meanwhile, the company was turning into something new. In 2007, it launched the Red Bull Media House.  _[R2]_
+- `x10_10` It made films, television and a magazine. In May 2011, more than 1.2 million copies of that magazine were slipped into American Sunday newspapers.  _[R2]_
+- `x10_11` He called media "our most important line extension so far".  _[R2]_
+- `y10_4` In 2011, its snowboarding film, The Art of Flight, was on its way to American cinemas.  _[R2]_
+- `x10_12` By 2010, the company's revenue had passed $5 billion. It employed 7,758 people.  _[R2]_
+- `x10_19` Six years earlier, it had employed 2,605.  _[R2]_
+- `y10_5` That worked out at about $667,000 of revenue for every employee.  _[R2]_
+- `y10_6` As early as 2001, Fast Company had called him the richest man in Austria.  _[R18]_
+- `x10_13` There were reports that Coca-Cola had offered to buy it. Nothing came of them.  _[R2]_
+- `x10_14` He had one child, a son. In 2011, he was asked about him. "My 19-year-old son will join the company after finishing his studies, if he wants to and if the time is right."  _[R2]_
+- `x10_15` Eleven years later, the time came. But first, the other family.
+- `x11_01` Chaleo Yoovidhya died in March 2012, at 89. Forbes had put his fortune at $5 billion.  _[R16 R31]_
 - `p8_01` A large share of Red Bull still belonged to the family in Thailand. And in 2012, their name was in the news for another reason.  _[R11 R16]_
 - `p8_02` On the 3rd of September, in Bangkok, a Ferrari hit a police officer on a motorcycle. The officer died.  _[R11 R12]_
 - `p8_03` The driver was Vorayuth Yoovidhya, 27 years old, a grandson of Chaleo.  _[R11 R12]_
@@ -108,9 +278,12 @@
 - `p9_05` The year after, that role paid him a dividend of $615 million.  _[R14]_
 - `p9_06` His father had never sold shares to the public, and he had explained why.  _[R2]_
 - `p9_07` "It's not a question of money. It's a question of fun."  _[R2]_
+- `x12_01` And he had added: "Can you imagine me in a shareholders' meeting?"  _[R2]_
 - `p9_08` In 2010, Red Bull sold 4.2 billion cans.  _[R2]_
 - `p9_09` In 2025, it sold nearly 14 billion, in 178 countries.  _[R1]_
 - `p9_10` Its turnover passed 12 billion euros.  _[R1]_
+- `x12_02` In Thailand, the original is still sold in its glass bottle, without bubbles. At home, it has been losing ground to local rivals.  _[R17]_
+- `y12_1` In America, it is a different story. A few years ago, one report gave Red Bull 43 percent of the energy drink market.  _[R17]_
 - `p9_11` The drink began as a tonic for labourers in Thailand.  _[R15]_
 - `p9_12` The can, the price, the teams and the jump were all added later, by a man who used to sell toothpaste.  _[R2]_
 - `p9_13` He never claimed that taste was the point.  _[R2]_

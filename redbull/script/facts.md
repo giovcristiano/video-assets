@@ -79,3 +79,28 @@ Labels: **confirmed** (company, court, regulator, record body), **on record** (a
 - Deaths linked in press to the drink (R2 says investigators found no link): not needed.
 - Who physically fills the cans: Red Bull's site says only "main production sites in Austria, Switzerland and the US". No outsourcing claim.
 - Horner's 2025 exit: moving story, not needed.
+
+## Sources added for the long cut (fetched 26 Nov 2026)
+- R17 South China Morning Post, "Red Bull story: how world's top energy drink began in Thailand" (scmp.com, lifestyle/food-drink, article 2156996)
+- R18 Fast Company, 30 Sep 2001, "It's a (Red) Bull Market After All", Anni Layne Rodgers
+- R19 International Directory of Company Histories, "Red Bull GmbH" (fundinguniverse.com): launch and expansion dates, AP June 1994, Beverage World 1998
+- R20 Knowledge at Wharton, 19 May 2004, "How Far Can Red Bull Fly?"
+- R21 FoodNavigator, 16 July 2001, "Red Bull under investigation following deaths"
+- R22 formula1.com, "Red Bull Racing: Year by Year" (read 26 Nov 2026)
+- R23 Motor Sport Magazine, 15 Jan 2026, "20 years of Red Bull: The 'unplanned' team that took over F1"
+- R24 Al Jazeera, 9 July 2025, "Why was Christian Horner sacked as Red Bull F1 team boss?"
+- R25 RACER, 26 Dec 2025 (Oliver Mintzlaff to De Telegraaf)
+- R26 When Saturday Comes, Paul Joyce: "Austria: Red Bull Salzburg" (Sept 2005) and "A load of old bull" (Oct 2006)
+- R27 These Football Times, 14 Apr 2015, "RB Leipzig: mocking Germany's 50+1 rule"
+- R28 Guinness World Records, hall of fame page on Felix Baumgartner; FAI, 10-year anniversary note
+- R29 Smithsonian National Air and Space Museum, 12 Nov 2014, "A New High-Altitude Jump" (Alan Eustace)
+- R30 Al Jazeera, 17 July 2025 (Felix Baumgartner's death)
+- R31 NBC News / AP obituary of Chaleo Yoovidhya (March 2012): Forbes 2012, $5 billion
+
+## Facts added (each line of the long cut carries its source id in script/gen.py)
+- Conflicts noted: T.C. Pharmaceutical founded 1956 (R17) or 1962 (R19): script says "in the 1950s ... then he started a small drug company". Krating Daeng 1976 (R17) or "early 1970s" (R19): script keeps "the 1970s".
+- Eustace's altitude: 41,422 m (R28) or 41,419 m (R29): script says "above 41 kilometres".
+- R20 says the trip was to Hong Kong and the employer made toothbrushes: not used (R2, R3 and R15 agree on Thailand and Blendax). R20 is used only for the licence wait and the taste survey, both attributed.
+- Horner: accused in early 2024 by a female employee of sexual harassment and coercive, controlling behaviour; Red Bull GmbH cleared him twice (R24). Removed 9 July 2025; no reason given (R24). Mintzlaff: "Sometimes you just need a change to shake things up." (R25)
+- The three athletes Bloomberg names as having died are not named in the film.
+- Marc Gobé (R18) is quoted as "a brand consultant", not named in narration.
