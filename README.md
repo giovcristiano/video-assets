@@ -46,7 +46,7 @@ Decide first: video 11 names Michael Jordan (Anthropic's own example) and video 
 | Folder / file | What it holds |
 |---|---|
 | `README.md` | This page |
-| `SKILL.md` | The channel skill: every rule, the method, the checks, the mistakes not to repeat. Same text as `PLAYBOOK.md` |
+| `SKILL.md` | The channel skill: every rule, the method, the checks, the mistakes not to repeat (same text as `PLAYBOOK.md`; save it as the TheAIShipper skill in your Claude account) |
 | `restore.sh` | Puts every project back under /home/claude, relinks shared assets, reinstalls fonts, checks the tools |
 | `channel-docs/` | Video descriptions (sources and notes), the masters README with the check log, scripts for videos 11 and 12 |
 | `aiskit/` | Upload kit source (`content.py`, `template.html`, `data.json`) and the offline site with every thumbnail |
