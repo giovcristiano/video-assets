@@ -57,3 +57,38 @@ Licence: https://www.pexels.com/license/
 - Spotlight effect: Gilovich, Medvec & Savitsky (2000), Cornell University
 - Planning fallacy named by Kahneman & Tversky (1979)
 - Thesis study: Buehler, Griffin & Ross (1994), 37 students; average guess 33.9 days, best case 27.4, worst case 48.6, actual 55.5; about 30% finished by their predicted date
+
+---
+
+# Second test: first minute of "Why Your Brain Hates Hard Things"
+
+File: `The_Rewrite_Einzelganger_Style_Why_Your_Brain_Hates_Hard_Things_First_Minute_1440p.mp4` (2560x1440, 30 fps, 1:03)
+Audio: the finished video's own narration and bed, with the 6-second title jingle cut so it opens straight on the hook.
+
+## Stock footage (Pexels License)
+
+| Time | Shot | Pexels clip |
+|---|---|---|
+| 0:00 | Silhouette at a desk | https://www.pexels.com/video/guy-sitting-in-dark-room-working-on-his-laptop-20563164/ (Onkar Mehta) |
+| 0:03 | Fountain pen | https://www.pexels.com/video/close-up-view-of-a-person-writing-7612016/ (cottonbro studio) |
+| 0:04 | Gym | https://www.pexels.com/video/a-man-lifting-weights-2722910/ (Tarin Golden) |
+| 0:05 | Late-night office | https://www.pexels.com/video/a-man-sitting-at-a-desk-in-a-dark-room-4069295/ (cottonbro studio) |
+| 0:08 | Opening a laptop | https://www.pexels.com/video/opening-and-turning-on-laptop-14470912/ (Matthew Twin) |
+| 0:11 | Frustrated at laptop | https://www.pexels.com/video/frustrated-man-with-laptop-6290481/ (Gustavo Fring) |
+| 0:14 | Phone in the dark | https://www.pexels.com/video/people-browsing-on-their-phone-7987510/ (SHVETS production) |
+| 0:20 | Sea of clouds | https://www.pexels.com/video/sea-of-clouds-and-mountains-during-golden-hour-6989014/ (Mikhail Nilov) |
+| 0:30 | Man alone on a chair | https://www.pexels.com/video/bored-man-sitting-on-chair-9064769/ (cottonbro studio) |
+| 0:34, 0:53 | Hand pressing a button | https://www.pexels.com/video/a-person-pressing-a-button-4957783/ (Tima Miroshnichenko) |
+| 0:40 | Tesla coil | https://www.pexels.com/video/tesla-coil-demonstration-854411/ (Pixabay) |
+| 0:44 | Coins | https://www.pexels.com/video/close-up-footage-of-a-coins-5253412/ (Jerms) |
+| 0:48 | Smoke | https://www.pexels.com/video/soft-smoke-against-black-background-9694805/ (cottonbro studio) |
+
+## Public-domain paintings (Art Institute of Chicago, CC0)
+
+- 0:22 Vincent van Gogh, *The Bedroom*, 1889 (AIC 28560)
+- 0:57 Domenico Fetti, *Melancholia*, c. 1615 (AIC 250762)
+
+## On-screen facts
+
+- Wilson et al., "Just think: The challenges of the disengaged mind", Science 345 (2014), University of Virginia and Harvard
+- 15 minutes alone; 67% of men (12 of 18) and 25% of women (6 of 24) shocked themselves; one man pressed the button 190 times
