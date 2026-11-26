@@ -2,6 +2,14 @@
 
 Full-quality files for The Transurfer (the reality-bending channel). Videos are being rebuilt in the Neon 2 style; each folder says which version it holds. Kept on this branch only (Git LFS), so a clone of `main` never pulls them. The code, scripts and style guide are on the `reality-bending-channel` branch under `reality-bending/`.
 
+## Aperture style: first minute of Video 1 (26 Nov 2026)
+
+The first 1:11 of Video 1 (same narration and music) cut the way Aperture cuts their videos, minus the on-camera presenter: real photos played as footage (slow push or pan, a little handheld drift) with a teal and orange grade and film grain, hard cuts every 1 to 4 seconds, abstract renders (a particle sphere that breaks apart and re-forms, a field of glass orbs linked by light), big white caption lines on key words, a name lower-third, and minimal white "arch room" cards with thin grey type for "Strange Vocabulary", "Just the model." and the title. 19 real photos, all Unsplash License. 2560x1440, 30 fps, CRF 10, 1.11 GB (the film grain costs bits).
+
+- [1440p master](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/aperture-sample/How_You_Can_Bend_Reality_First1Min_ApertureStyle_MASTER_1440p.mp4) · [sha256](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/aperture-sample/How_You_Can_Bend_Reality_First1Min_ApertureStyle_MASTER_1440p.sha256)
+- [1080p copy](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/aperture-sample/How_You_Can_Bend_Reality_First1Min_ApertureStyle_1080p.mp4) (79 MB)
+- [Source photos and credits](https://github.com/giovcristiano/video-assets/blob/reality-bending-masters/aperture-sample/source-photos/CREDITS.md)
+
 ## Cosmic Flat with real photos: first minute of Video 1 (26 Nov 2026)
 
 The Cosmic Flat look (chibi astronaut, galaxy sky), unchanged, with the seven real photos worked in as taped or pinned prints: the dream beach house at the end of the daydream trail and again above the relaxed version, real fridge magnets pinned on the fridge, St Basil's with a RUSSIA tag, a real Foucault pendulum under PENDULUMS, a real surfer beside the surfing astronaut, a real railway switch inside THE MOVES card, and real amethyst under the ban sign. 0:00 to 1:11, same narration and music. 2560x1440, 30 fps, CRF 10, 411 MB.
