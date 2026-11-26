@@ -15,7 +15,8 @@ Titles, description, tags, chapters, captions, the pinned comment and both thumb
 
 ## Tests and previews (not for upload)
 
-- `sleep-scifi-3-edge-of-the-universe-first-3-min.mp4`: the first 3:06 of video 3, "A Journey to the Edge of the Universe" (title card, welcome, first segment), 2560x1440, Theo Silk, -18.1 LUFS, -2.9 dBTP. 40 MB. [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-3-edge-of-the-universe-first-3-min.mp4)
+- `sleep-scifi-3-edge-of-the-universe-first-3-min-v2.mp4`: the first 3:03 of video 3, "A Journey to the Edge of the Universe", in the new opening: no title card (it opens on the cabin and "Welcome to Sleep Sci-Fi"), and a small pixel subscribe animation during the subscribe line only. 2560x1440, Theo Silk, -18.1 LUFS, -2.8 dBTP. 40 MB. [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-3-edge-of-the-universe-first-3-min-v2.mp4)
+- `sleep-scifi-3-edge-of-the-universe-first-3-min.mp4`: the first version (with the title card), replaced by v2.
 
 ## Replaced: do not upload
 
@@ -27,3 +28,4 @@ Titles, description, tags, chapters, captions, the pinned comment and both thumb
 - `sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4`: `89257498ad74c29f068458e0f9723833730647af49df4c2d7efb6b56a6ba9666` (1,752,798,649 bytes)
 - `sleep-scifi-1-journey-through-the-solar-system-3-hours.mp4` (v1, replaced): `6007b090fdfe0ecadf14476ba9335fcf42dbdf711104b01f42c5523bb1427973` (2,064,063,811 bytes)
 - `sleep-scifi-3-edge-of-the-universe-first-3-min.mp4` (test): `070d3cc69d5b74fbdb1c3741975844cfb0df204270bed1abc5db617d127ff89e` (40,261,933 bytes)
+- `sleep-scifi-3-edge-of-the-universe-first-3-min-v2.mp4` (test): `789f3c8fc06dba5c406eb33e53858ee7a53fc0d9a76b40b885114eea2a6d465c` (39,835,153 bytes)
