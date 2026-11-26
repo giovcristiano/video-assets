@@ -11,6 +11,7 @@ Log in to GitHub, then open the link.
 | 1 | A Journey Through the Solar System, v2 (narration to 2:48:43, then quiet music) | `sleep-scifi-1-journey-through-the-solar-system-3-hours-v2.mp4` | 3:00:00 | 2062 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-1-journey-through-the-solar-system-3-hours-v2.mp4) |
 | 2 | A Journey to the Black Holes (narration to 1:49:28, then quiet music) | `sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4` | 2:00:00 | 1753 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-2-a-journey-to-the-black-holes-2-hours.mp4) |
 | 3 | A Journey to the Edge of the Universe (narration to 1:27:32, then quiet music) | `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4` | 1:40:00 | 1377 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4) |
+| 4 | Other Worlds: The Search for Planets Around Other Stars (narration to 1:04:20, then quiet music) | `sleep-scifi-4-other-worlds-1h16.mp4` | 1:16:00 | 1002 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-4-other-worlds-1h16.mp4) |
 
 Titles, description, tags, chapters, captions, the pinned comment and both thumbnails for each video are in the channel kit (`upload_kit/journey-through-the-solar-system/`, `upload_kit/a-journey-to-the-black-holes/` and `upload_kit/a-journey-to-the-edge-of-the-universe/`) and on the upload kit page. The Solar System captions and chapters changed with v2: use the new ones.
 
@@ -31,3 +32,4 @@ Titles, description, tags, chapters, captions, the pinned comment and both thumb
 - `sleep-scifi-3-edge-of-the-universe-first-3-min.mp4` (test): `070d3cc69d5b74fbdb1c3741975844cfb0df204270bed1abc5db617d127ff89e` (40,261,933 bytes)
 - `sleep-scifi-3-edge-of-the-universe-first-3-min-v2.mp4` (test): `789f3c8fc06dba5c406eb33e53858ee7a53fc0d9a76b40b885114eea2a6d465c` (39,835,153 bytes)
 - `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4`: `2717de45d9cd8571daa36e8550552b7dec20c66c0f5764239580b7ae6b359dca` (1,377,463,368 bytes)
+- `sleep-scifi-4-other-worlds-1h16.mp4`: `2e0f8298be58ebc4ef20916a753a7fb388797d88f2ec6d9fb09908b1caaa8397` (1,001,869,209 bytes)
