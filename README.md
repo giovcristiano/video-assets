@@ -16,11 +16,13 @@ To download: click a link below while logged in to GitHub, or open the file on t
 | 8 | Every Airline That Got Caught Ripping Off Passengers | 17:07 | [Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v2.mp4) |
 | 9 | Every Phone Company That Got Caught Ripping You Off | 15:36 | [Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
 | 10 | Every Supermarket That Got Caught Ripping You Off | 15:27 | [Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
+| 11 | Every Drug Company That Got Caught Lying to You | 15:14 | [Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v1.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v1.mp4) |
 
 Titles, descriptions, chapters, tags, thumbnails and captions for each video are in the BrandBusters upload kit.
 
 ## Changes
 
+- 26 Nov 2026: video 11 added, 14 chapters (Pfizer, Johnson & Johnson, Merck, GSK, Purdue Pharma, Novartis, Eli Lilly, AstraZeneca, Abbott, Mylan, Teva, Valeant, Indivior, Vyera).
 - 26 Nov 2026: video 10 extended to 15:27 (v2): more detail in every chapter, about 65 new photos. The 6:38 v1 file stays on the branch.
 - 26 Nov 2026: video 8 extended to 17:07 (v2): more detail in every chapter, about 70 new photos. The 9:19 v1 file stays on the branch.
 - 26 Nov 2026: video 9 extended to 15:36 (v2): more detail in every chapter, about 55 new photos. The 8:18 v1 file stays on the branch.
