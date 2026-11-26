@@ -140,7 +140,8 @@ P4 = [
 P5 = [
  CH(5, 'The Cost', 'What does it cost to [[go viral]]?'),
  K('gdcost', ['p5_01'], 'gd_cost', capline='Game Developer, 18 June 2021', w=1640, top=30, crop=228, pre=.4, enter='fade', post=.6),
- Q('pressure', ['p5_02'], '“The pressure to get things done quickly was [[really high]].”', 'Amy Liu, artist · ' + PAD, at='The pressure', typ=2.6, s=78, w=1300),
+ B('pressure', ['p5_02'], post=.8, cues={'q': 'The pressure'},
+   els=[Z('zwho', name='Amy Liu', role='Artist · ' + PAD, at=.2, photo='p_liu', pos='50% 30%', pw=440, ph=440, quote='“The pressure to get things done quickly was really high.”', quoteAt=['q', -.1], qs=50, tw=1100)]),
  B('consoles', ['p5_03'], post=.45, flat=True, cues={'x': 'Xbox', 'p': 'PlayStation'},
    els=[ph('xbox', 0, label='September to December 2020', sub='Talks with Xbox', labAt=.4, zoom=[1.03, 1.1], out=['p', -.1]), ph('playstation', ['p', -.2], label='and PlayStation', zoom=[1.03, 1.1])]),
  B('three', ['p5_04'], post=.6, cues={'half': 'half a year', 'three': 'three months'},
@@ -148,7 +149,7 @@ P5 = [
  Q('burnt', ['p5_05'], '“I definitely [[burnt out]].”', 'Amy Liu', at=.1, s=110, post=.8),
  F('alone', ['p5_06'], 'b_loaf_hat', 6, 'The holidays, alone', '“That was definitely the hardest time.”', lab='holidays alone', post=.6),
  B('marcus', ['p5_07'], post=.5, cues={'m': 'Marcus', 'q': 'Every little'},
-   els=[Z('zwho', name='Marcus Bromander', role='Co-founder, artist and designer', at=['m', -.3], quote='“Every little thing we do is gonna get looked at and criticized.”', quoteAt=['q', -.1], qs=50, tw=1300)]),
+   els=[Z('zwho', name='Marcus Bromander', role='Co-founder, artist and designer', at=['m', -.3], quote='“Every little thing we do is gonna get looked at and criticized.”', quoteAt=['q', -.1], qs=50, tw=1150, photo='p_bromander', pos='50% 20%')]),
  Q('font', ['p5_08'], '“Bring back the old font!”', 'Players, as Bromander remembered it', at='People demanded', s=96),
  D('early21', ['p5_09'], 'Early [[2021]]', top='The comments', at=.2, s=150),
  Q('done', ['p5_10'], '“I don’t even want to work on this anymore. [[I’m done.]]”', 'Marcus Bromander · ' + PAD, at=.1, typ=2.4, s=80, w=1300, post=1.0),

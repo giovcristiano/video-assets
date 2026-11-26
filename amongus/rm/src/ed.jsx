@@ -16,7 +16,7 @@ const richN = (s, n) => { let left = n; return String(s).split(/(\[\[.*?\]\])/).
 const plainLen = s => String(s).replace(/\[\[|\]\]/g, '').length;
 const up_ = (t, at, d = .55, dy = 16) => { const k = eo5(seg(t, at, at + d)); return {opacity: t < at ? 0 : clamp(k * 1.4), transform: `translateY(${(1 - k) * dy}px)`}; };
 const fin = (t, at, d = .45) => ({opacity: seg(t, at, at + d)});
-const Dash = ({t, at, w = 56}) => <div style={{width: w * eo5(seg(t, at, at + .45)), height: 4, background: TH.accent, marginBottom: 20, borderRadius: 2}}/>;
+const Dash = () => null;   // Gio, 26 Nov 2026: the short accent dash above labels and names 'looks AI'. Removed everywhere, never bring it back.
 const Col = ({children, dy = 0, dx = 0, style}) => <AbsoluteFill style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translate(${dx}px, ${dy}px)`, ...style}}>{children}</AbsoluteFill>;
 
 // a real photograph filling the frame: a slow push, a soft vignette, a quiet label at the lower left, the credit very small inside the picture
@@ -121,7 +121,7 @@ const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
     {e.items.map((p, i) => { const a = A(c, p.at, at + i * .5); const k = eo5(seg(t, a, a + .55));
       return <div key={i} style={{width: sz + 160, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: t < a ? 0 : clamp(k * 1.4), transform: `translateY(${(1 - k) * 18}px)`}}>
         {p.photo ? <div style={{width: sz, height: sz, borderRadius: '50%', overflow: 'hidden', boxShadow: '0 40px 100px rgba(0,0,0,.65), 0 0 0 1px rgba(255,255,255,.1)'}}><Img src={staticFile(`a/photos/${p.photo}.jpg`)} style={{width: sz, height: sz, objectFit: 'cover', objectPosition: p.pos || '50% 25%'}}/></div>
-          : <div style={{width: sz, height: sz, display: 'flex', alignItems: 'flex-end', justifyContent: 'center'}}><div style={{width: 56, height: 4, background: TH.accent, borderRadius: 2, marginBottom: 6}}/></div>}
+          : <div style={{width: sz, height: sz, display: 'flex', alignItems: 'flex-end', justifyContent: 'center'}}></div>}
         <Tx s={e.s ?? 50} w={TH.labW} style={{marginTop: 34, textAlign: 'center', whiteSpace: 'pre'}}>{p.name}</Tx>
         {p.role && <Tx s={27} c={TH.sub} style={{marginTop: 10, textAlign: 'center', whiteSpace: 'pre'}}>{rich(p.role)}</Tx>}</div>; })}
   </AbsoluteFill>; };

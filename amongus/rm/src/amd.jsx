@@ -21,7 +21,6 @@ export const ZClip = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if (t
     <AbsoluteFill style={{background: `radial-gradient(ellipse 84% 82% at 50% 46%, rgba(4,5,10,0) 52%, rgba(4,5,10,${e.vig ?? .5}) 100%)`}}/>
     {e.label && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(4,5,10,.82) 0%, rgba(4,5,10,.36) 24%, rgba(4,5,10,0) 46%)'}}/>}
     {e.label && <div style={{position: 'absolute', left: 120, bottom: 104}}>
-      <div style={{width: 56 * eo5(seg(t, la, la + .45)), height: 4, background: TH.accent, marginBottom: 20, borderRadius: 2}}/>
       <div style={{opacity: seg(t, la + .05, la + .5), transform: `translateY(${(1 - eo5(seg(t, la + .05, la + .6))) * 16}px)`}}><Tx s={e.ls ?? 60} w={TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
       {e.sub && <div style={{opacity: seg(t, la + .3, la + .8)}}><Tx s={28} c={'rgba(255,255,255,.8)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.85)'}}>{e.sub}</Tx></div>}</div>}
     <div style={{position: 'absolute', right: 30, bottom: 20, opacity: seg(t, at + .6, at + 1.2)}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)'}}>{e.credit || 'Among Us footage · Innersloth press kit'}</Tx></div>
@@ -36,7 +35,6 @@ export const ZVid = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if (t 
     <AbsoluteFill style={{background: `radial-gradient(ellipse 84% 82% at 50% 46%, rgba(4,5,10,0) 52%, rgba(4,5,10,${e.vig ?? .5}) 100%)`}}/>
     {e.label && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(4,5,10,.82) 0%, rgba(4,5,10,.36) 24%, rgba(4,5,10,0) 46%)'}}/>}
     {e.label && <div style={{position: 'absolute', left: 120, bottom: 104}}>
-      <div style={{width: 56 * eo5(seg(t, la, la + .45)), height: 4, background: TH.accent, marginBottom: 20, borderRadius: 2}}/>
       <div style={{opacity: seg(t, la + .05, la + .5), transform: `translateY(${(1 - eo5(seg(t, la + .05, la + .6))) * 16}px)`}}><Tx s={e.ls ?? 60} w={TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
       {e.sub && <div style={{opacity: seg(t, la + .3, la + .8)}}><Tx s={28} c={'rgba(255,255,255,.8)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.85)'}}>{e.sub}</Tx></div>}</div>}
     <div style={{position: 'absolute', right: 30, bottom: 20, opacity: seg(t, at + .6, at + 1.2)}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)'}}>{e.credit || 'Among Us footage · Innersloth press kit'}</Tx></div>

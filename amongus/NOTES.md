@@ -9,3 +9,10 @@
 - Script: script/script.py (181 lines, 2,870 words; chapters p2 The Stream, p3 The Sequel, p4 Everyone, p5 The Cost, p6 The Drop, p7 The Impostor, p8 More, p9 Independent + outro inside p9).
 - 12:18 Gio: wants MORE game-specific animations, not the usual layouts. Added in rm/src/amd.jsx: zwires, zdata, zvote, zten, zswipe, zkeypad, zfuel, zalert, zchat, task bar drain/vals; swapped in at the end of h1/build_rest.py (swap()). Skill tropicgames-channel must be updated (propose_skills) + preference saved.
 - Parts: rs_p1..rs_p9 (comps RSP1..RSP9). Full render: rm/out/full/p<n>/c*.mp4 via /tmp/render_all.sh (log /tmp/render_all.log). Music: 4 more ElevenLabs beds (flows pQw36qdkfsm8YLQcyPbT/pBje2bdjMmCcVxwwmiWT rise, T5y7h9w9kQsjOUHqOgn7/1MOiicogJkZLr9aF5mzX tense, CT3eV2K1LOMvfnGIWOMh/zRwv1eTmTbBnFbJpMPlW sad, LZ89dunRHPN37o6NUd4D/HaRzhyl4hTmOVqR7evKS warm).
+
+## 26 Nov 2026, after delivery (rules for the NEXT film)
+- Anthropic reference film (youtu.be/o-7WyeYgdfA) measured: 28 company-only devices in 34 min, a new one every 12 to 15 s, about 65% of runtime. Among Us had 12. Next film: 20 to 30 devices, every chapter including cold open and chapter 1.
+- The short accent dash above labels/names is deleted from ed.jsx (Dash returns null) and amd.jsx. Never bring it back. The delivered Among Us file still has it in chapters 2,3,4,6,7,8 (his call: "keep the dashes in for that one video").
+- Nobody named without a photo. Send the full people-photo list before building. High-res only (check pixel size; TIFF on Commons: use iiurlwidth=1920).
+- v2 of the film: chapters 1, 5, 9 re-rendered (Bromander and Liu photos, full-size Paramount photo); other chapters cut from v1 with ffmpeg segment_frames.
+- render_full.mjs skips chunks that already exist: move old chunks aside before a re-render.
