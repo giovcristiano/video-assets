@@ -1,0 +1,97 @@
+<!doctype html><html><head><meta charset="utf-8">
+<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script>
+<style>@font-face{font-family:'ApCap';src:url('/apfonts/InterDisplay-Bold.otf');font-weight:700}@font-face{font-family:'ApThin';src:url('/apfonts/InterDisplay-Light.otf');font-weight:300}html,body{margin:0;background:#000;overflow:hidden}canvas{display:block}</style></head>
+<body><canvas id="out"></canvas><script type="module">
+// Aperture-style faceless sample (V1 cold open + title): real photos as the footage, teal/orange grade, abstract renders, white caption lines, minimal white cards.
+import { W, H, cl, lerp, EZ, uu, stage, expose } from '/common.js';
+import { initFX, particles, orbs, white } from '/apfx.js';
+const sc = +new URLSearchParams(location.search).get('sc') || 1, st = stage(sc), c = st.c;
+await Promise.all([document.fonts.load('700 80px ApCap'), document.fonts.load('300 80px ApThin')]);
+const PH = { eye: 'WTThc6UmwEI', beach: 'lWHJwoSZf7M', mirror: 'yoH-EVwxqm4', bed: '2oBd2axWGug', stress: 'lLLZkSmxe7A', calm: 'JU98Bstez0A', fridge: 'MyzKYhcHkmg', basil: 'ExnfmtA6V5k', books: 'mhKJcZycew0', gears: 'UQ2Fw_9oApU', pend: 'NJ5AqmE-E40', grip: 'W03iF08TEew', reach: '2hzjY7vMA_s', surf: 'eInYMejR-WM', crowd: 'm1WZS5ye404', run: 'gymj4RSvsHw', rail: 'lFLdnvIkgYI', amethyst: '8VWMB5Rmhn4', vision: 'Y_LgXwQEx2c' }, IMG = {};
+await Promise.all(Object.entries(PH).map(async ([k, id]) => { const im = new Image(); im.src = `/ap/photos/${k}_${id}.jpg`; await im.decode(); IMG[k] = im; }));
+const FX = initFX(Math.round(W * sc), Math.round(H * sc)), SP = particles(), SO = orbs(), SW = white();
+const LAY = await (await fetch('/v1lay.json')).json(), IT = Object.fromEntries(LAY.items.map(i => [i.id, i])), END = 71.15;
+window.MISS = new Set(); const A = (id, w, n = 0) => { const it = IT[id]; let k = 0; for (const x of it.words) if (x.w === w) { if (k === n) return it.t0 + x.t0; k++; } window.MISS.add(id + ':' + w + ':' + n); return 0; };
+// ---------- look: grade, grain, vignette
+const NZ = document.createElement('canvas'); NZ.width = NZ.height = 256; { const g = NZ.getContext('2d'), d = g.createImageData(256, 256); let s = 7; for (let i = 0; i < d.data.length; i += 4) { s = (s * 16807) % 2147483647; const v = 128 + ((s / 2147483647) - .5) * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } g.putImageData(d, 0, 0); }
+const NP = c.createPattern(NZ, 'repeat');
+function grain(T, a) { c.save(); c.globalCompositeOperation = 'overlay'; c.globalAlpha = a; const f = Math.floor(T * 24); c.translate((f * 97) % 256 - 256, (f * 61) % 256 - 256); c.fillStyle = NP; c.fillRect(0, 0, W + 512, H + 512); c.restore(); }
+function vign(a) { const g = c.createRadialGradient(960, 540, 420, 960, 540, 1180); g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${a})`); c.fillStyle = g; c.fillRect(0, 0, W, H); }
+function grade(warm = 0) { c.save(); c.globalCompositeOperation = 'soft-light'; c.fillStyle = 'rgba(0,95,120,.55)'; c.fillRect(0, 0, W, H); c.globalCompositeOperation = 'overlay'; const g = c.createLinearGradient(0, 0, W, H); g.addColorStop(0, `rgba(255,150,70,${.10 + warm})`); g.addColorStop(1, 'rgba(255,120,50,.04)'); c.fillStyle = g; c.fillRect(0, 0, W, H); c.restore(); }
+function cover(im, x, y, w, h, z, fx, fy) { const s = Math.max(w / im.width, h / im.height) * z, dw = im.width * s, dh = im.height * s; c.drawImage(im, x - (dw - w) * fx, y - (dh - h) * fy, dw, dh); }
+// a photo played like footage: slow push or pan plus a tiny handheld drift
+function foot(k, lt, T, o = {}) { const d = o.dur ?? 4, u = EZ.io(cl(lt / d)), z = lerp(o.z0 ?? 1.04, o.z1 ?? 1.13, u), hx = .006 * Math.sin(T * 1.7) + .004 * Math.sin(T * 2.9), hy = .006 * Math.cos(T * 1.3);
+  c.save(); c.filter = `contrast(${o.con ?? 1.12}) saturate(${o.sat ?? .92}) brightness(${o.br ?? .9})`; cover(IMG[k], 0, 0, W, H, z, cl(lerp(o.fx0 ?? .5, o.fx1 ?? .5, u) + hx), cl(lerp(o.fy0 ?? .5, o.fy1 ?? .5, u) + hy)); c.restore(); grade(o.warm ?? 0); }
+function tall(k, lt, T, o = {}) { const im = IMG[k], u = EZ.io(cl(lt / (o.dur ?? 4))); c.save(); c.filter = 'blur(40px) brightness(.35) saturate(.8)'; cover(im, -80, -80, W + 160, H + 160, 1.1, .5, .5); c.restore();
+  const h = 960 * lerp(1, 1.05, u), w = h * im.width / im.height; c.save(); c.shadowColor = 'rgba(0,0,0,.7)'; c.shadowBlur = 60 * sc; c.filter = 'contrast(1.1) saturate(.92) brightness(.93)'; c.drawImage(im, 960 - w / 2 + (o.dx ?? 0), 540 - h / 2, w, h); c.restore(); grade(); }
+function fx(sceneFn, lt, T, o) { sceneFn(lt, T, o); c.drawImage(FX, 0, 0, W, H); }
+// ---------- type: white bold caption lines on footage; thin grey lines on white cards; lower-thirds
+function capLine(s, lt, o = {}) { if (lt < 0 || !s) return; const size = o.size ?? 74, k = 1 + .05 * Math.exp(-lt * 20), a = cl(lt / .08); c.save(); c.translate(960, o.y ?? 540); c.scale(k, k); c.globalAlpha = a; c.textAlign = 'center'; c.textBaseline = 'middle'; c.font = `700 ${size}px ApCap`; c.letterSpacing = `${-size * .015}px`;
+  c.fillStyle = '#fff'; const L = o.lines || [s]; for (const [b, al] of [[44, .75], [14, .6]]) { c.shadowColor = `rgba(0,0,0,${al})`; c.shadowBlur = b * sc; L.forEach((l, i) => c.fillText(l, 0, (i - (L.length - 1) / 2) * size * 1.08)); } c.restore(); }
+function thin(s, lt, o = {}) { if (lt < 0) return; const a = cl(lt / .5), size = o.size ?? 64; c.save(); c.globalAlpha = a; c.textAlign = o.align ?? 'center'; c.textBaseline = 'middle'; c.font = `300 ${size}px ApThin`; c.letterSpacing = `${o.sp ?? 1}px`; c.fillStyle = o.col || '#5d5a55'; c.fillText(s, o.x ?? 960, (o.y ?? 540) + 10 * (1 - EZ.o(a))); c.restore(); }
+function lower(name, sub, lt) { if (lt < 0) return; const a = cl(lt / .35), x = 300, y = 840; c.save(); c.globalAlpha = a; c.fillStyle = 'rgba(255,255,255,.9)'; c.fillRect(x - 24, y - 52, 4, 84 * EZ.o(a)); c.textAlign = 'left'; c.shadowColor = 'rgba(0,0,0,.6)'; c.shadowBlur = 20 * sc;
+  c.font = '700 54px ApCap'; c.letterSpacing = '1px'; c.fillStyle = '#fff'; c.fillText(name, x, y); if (sub) { c.font = '300 30px ApThin'; c.letterSpacing = '4px'; c.fillStyle = 'rgba(235,240,245,.9)'; c.fillText(sub, x + 2, y + 44); } c.restore(); }
+// ---------- the edit
+const SH = [], CAP = [], shot = (t0, fn) => SH.push({ t0, fn }), cap = (t0, fn) => CAP.push({ t0, fn });
+const capT = (t0, s, o) => cap(t0, lt => capLine(s, lt, o));
+shot(0, (lt, T) => foot('eye', lt, T, { z0: 1.0, z1: 1.18, fx0: .3, fx1: .34, fy0: .45, fy1: .47, dur: 3.6 }));
+capT(A('intro_1', "there's") - .05, 'THERE’S A VERSION OF YOU');
+shot(A('intro_1', 'life') - .3, (lt, T) => foot('beach', lt, T, { z0: 1.02, z1: 1.12, fx0: .45, fx1: .55, sat: 1.0, br: .95, dur: 2.4, warm: .06 }));
+capT(A('intro_1', 'life') - .1, 'THE LIFE YOU KEEP DAYDREAMING ABOUT', { size: 66 });
+shot(A('intro_1', 'same') - .2, (lt, T) => foot('mirror', lt, T, { z0: 1.05, z1: 1.15, fx0: .58, fx1: .62, dur: 2.2 }));
+capT(A('intro_1', 'same'), 'SAME FACE.'); capT(A('intro_1', 'same', 1), 'SAME NAME.');
+shot(A('intro_1', 'same', 2) - .2, (lt, T) => foot('bed', lt, T, { z0: 1.06, z1: 1.18, fx0: .55, fx1: .6, br: 1.0, dur: 2.4 }));
+capT(A('intro_1', 'same', 2), 'SAME QUESTIONABLE SLEEP SCHEDULE.', { size: 62 });
+shot(IT.intro_2.t0 + .05, (lt, T) => foot('stress', lt, T, { z0: 1.0, z1: 1.14, fy0: .4, fy1: .35, dur: 2.8 }));
+capT(A('intro_2', 'only') - .05, 'THE ONLY REAL DIFFERENCE?');
+shot(A('intro_2', 'stopped') - .15, (lt, T) => foot('calm', lt, T, { z0: 1.03, z1: 1.1, fx0: .62, fx1: .55, sat: 1.0, br: .95, dur: 3, warm: .05 }));
+capT(A('intro_2', 'stopped') - .05, 'STOPPED TRYING SO HARD.');
+shot(A('intro_2', 'i') - .15, (lt, T) => foot('fridge', lt, T, { z0: 1.05, fx0: .55, fx1: .6, fy0: .6, fy1: .7, z1: 1.38, br: 1.05, dur: 3.3 }));
+shot(IT.intro_3.t0 + .05, (lt, T) => fx(SP, lt, T, { u: t => .55 * EZ.o(cl(t / 1.8)), dist: t => 6 - t * .4 }));
+shot(A('intro_3', 'mid2000s') - .2, (lt, T) => tall('basil', lt, T, { dur: 3.6, dx: 260 }));
+cap(A('intro_3', 'mid2000s'), lt => lower('MID-2000s', 'RUSSIA', lt)); cap(A('intro_3', 'vadim') - .1, lt => lower('VADIM ZELAND', 'RUSSIAN AUTHOR', lt));
+shot(A('intro_3', 'published') - .2, (lt, T) => foot('books', lt, T, { z0: 1.0, z1: 1.3, fy0: .5, fy1: .5, br: .95, dur: 5.2 }));
+capT(A('intro_3', 'full') - .05, 'A FULL SYSTEM.');
+shot(A('intro_3', 'rules') - .2, (lt, T) => foot('gears', lt, T, { z0: 1.05, z1: 1.16, fx0: .3, fx1: .4, dur: 2 }));
+capT(A('intro_3', 'rules'), 'RULES.'); capT(A('intro_3', 'mechanics'), 'MECHANICS.');
+shot(A('intro_3', 'and') - .15, (lt, T) => fx(SW, lt, T, { orb: 0, pod: false, cam: t => [3.4 - t * .2, 1.7, 10 - t * .45], tgt: () => [-2.4, 1.5, -4] }));
+cap(A('intro_3', 'strange') - .1, lt => thin('Strange Vocabulary', lt, { size: 88, x: 220, y: 470, align: 'left' }));
+shot(A('intro_3', 'pendulums') - .15, (lt, T) => foot('pend', lt, T, { z0: 1.06, z1: 1.18, fx0: .42, fx1: .48, dur: 1.2 }));
+capT(A('intro_3', 'pendulums') - .05, 'PENDULUMS');
+shot(A('intro_3', 'space') - .15, (lt, T) => fx(SO, lt, T, { gold: t => uu(t + A('intro_3', 'space') - .15, A('intro_3', 'variants') - .2, .5) }));
+capT(A('intro_3', 'space') - .05, 'THE SPACE OF VARIANTS');
+shot(A('intro_3', 'importance') - .15, (lt, T) => foot('grip', lt, T, { z0: 1.04, z1: 1.16, dur: 1.2, br: .95 }));
+capT(A('intro_3', 'importance') - .05, 'IMPORTANCE');
+shot(A('intro_3', 'outer') - .15, (lt, T) => foot('reach', lt, T, { z0: 1.04, z1: 1.14, dur: 1.4, con: 1.05, br: 1.0 }));
+capT(A('intro_3', 'outer') - .05, 'OUTER INTENTION');
+shot(IT.intro_4.t0 + .05, (lt, T) => foot('surf', lt, T, { z0: 1.04, z1: 1.3, fx0: .47, fx1: .49, fy0: .45, fy1: .47, dur: 3.2 }));
+capT(A('intro_4', 'reality') - .05, 'REALITY TRANSURFING');
+shot(A('intro_4', 'cult') - .2, (lt, T) => foot('crowd', lt, T, { z0: 1.02, z1: 1.12, fx0: .4, fx1: .55, br: .95, dur: 2.4, warm: .04 }));
+capT(A('intro_4', 'cult') - .05, 'A CULT FOLLOWING');
+{ const s0 = A('intro_4', 'so') - .15, b = A('intro_4', 'breaking'), tg = A('intro_4', 'together');
+  shot(s0, (lt, T) => fx(SP, lt, T, { u: t => { const a = t + s0; return 1 - EZ.io(cl((a - b) / .9)) + EZ.io(cl((a - (tg - 1.4)) / 1.5)); }, dist: t => 4.8 - t * .12 })); }
+capT(A('intro_4', 'reality', 1) - .05, 'REALITY IS PUT TOGETHER.');
+shot(A('intro_4', 'why') - .15, (lt, T) => foot('run', lt, T, { z0: 1.02, z1: 1.14, fx0: .2, fx1: .3, dur: 4, warm: .02 }));
+capT(A('intro_4', 'harder') - .1, 'THE HARDER YOU CHASE SOMETHING,', { size: 66 }); capT(A('intro_4', 'faster') - .05, 'THE FASTER IT SEEMS TO RUN.', { size: 66 });
+shot(A('intro_4', 'specific') - .2, (lt, T) => foot('rail', lt, T, { z0: 1.02, z1: 1.3, fx0: .55, fx1: .62, fy0: .6, fy1: .78, dur: 4.6, br: .95 }));
+capT(A('intro_4', 'different') - .05, 'A DIFFERENT TRACK.');
+shot(IT.intro_5.t0 + .1, (lt, T) => foot('amethyst', lt, T, { z0: 1.05, z1: 1.15, sat: 1.0, dur: 1.2 }));
+capT(A('intro_5', 'no') - .05, 'NO CRYSTALS.');
+shot(A('intro_5', 'no', 1) - .1, (lt, T) => foot('vision', lt, T, { z0: 1.04, z1: 1.12, fx0: .38, fx1: .4, dur: 1.4, br: .95 }));
+capT(A('intro_5', 'no', 1) - .05, 'NO VISION BOARDS.', { y: 975 });
+{ const s0 = A('intro_5', 'just') - .15, lz = A('intro_5', "let's");
+  shot(s0, (lt, T) => fx(SW, lt, T, { orb: EZ.back(cl(lt / .6)), zoom: t => EZ.i(cl((t + s0 - lz) / 1.3)), cam: t => [2.3 - t * .15, 1.45, 5.4 - t * .25], tgt: () => [-1.05, 1.0, 0] })); }
+cap(A('intro_5', 'just') - .05, lt => thin('Just the model.', lt, { size: 76, x: 200, y: 450, align: 'left' }));
+cap(A('intro_5', "let's") - .1, () => { });
+shot(IT.title.t0, (lt, T) => fx(SW, lt, T, { orb: 1, cam: t => [3.6 - t * .15, 1.8, 9.4 - t * .3], tgt: () => [-3.2, 1.4, -3] }));
+cap(IT.title.t0 + .3, lt => { thin('HOW YOU CAN', lt, { size: 104, x: 210, y: 380, sp: 8, col: '#4a463f', align: 'left' }); thin('BEND REALITY', lt - .15, { size: 104, x: 210, y: 500, sp: 8, col: '#4a463f', align: 'left' }); thin('(no, seriously)', lt - .6, { size: 50, x: 214, y: 590, sp: 3, col: '#7d776d', align: 'left' }); });
+SH.sort((a, b) => a.t0 - b.t0); CAP.sort((a, b) => a.t0 - b.t0);
+const at = (L, T) => { let i = -1; for (let k = 0; k < L.length; k++) if (L[k].t0 <= T) i = k; return i; };
+const WHITE = new Set(); SH.forEach((s, i) => { if (/SW/.test(s.fn.toString())) WHITE.add(i); });
+expose(st, T => { const i = Math.max(0, at(SH, T)), sh = SH[i]; c.fillStyle = '#000'; c.fillRect(0, 0, W, H); sh.fn(T - sh.t0, T); const wht = WHITE.has(i);
+  if (!wht) vign(.55); else vign(.12);
+  grain(T, wht ? .05 : .09);
+  const ci = at(CAP, T); if (ci >= 0) { const cp = CAP[ci], nx = SH[i + 1] ? SH[i + 1].t0 : END; if (cp.t0 >= sh.t0 - .3 && T < nx + (cp.t0 >= IT.title.t0 ? 99 : 0)) cp.fn(T - cp.t0); }
+  const fl = uu(T, A('intro_5', "let's") + .75, .45, EZ.i) * (1 - uu(T, IT.title.t0, .35)); if (fl > 0) { c.fillStyle = `rgba(255,250,242,${fl})`; c.fillRect(0, 0, W, H); }
+  const bk = Math.max(1 - cl(T / .4), cl((T - (END - .7)) / .7)); if (bk > 0) { c.fillStyle = `rgba(0,0,0,${bk})`; c.fillRect(0, 0, W, H); } });
+</script></body></html>
