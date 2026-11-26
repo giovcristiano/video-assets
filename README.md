@@ -13,6 +13,7 @@ Log in to GitHub, then open the link.
 | 3 | A Journey to the Edge of the Universe (narration to 1:27:32, then quiet music) | `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4` | 1:40:00 | 1377 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4) |
 | 4 | Other Worlds: The Search for Planets Around Other Stars (narration to 1:04:20, then quiet music) | `sleep-scifi-4-other-worlds-1h16.mp4` | 1:16:00 | 1002 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-4-other-worlds-1h16.mp4) |
 | 5 | A Journey to the Bottom of the Ocean (narration to 1:14:51, then quiet music) | `sleep-scifi-5-a-journey-to-the-bottom-of-the-ocean-1h27.mp4` | 1:27:12 | 702 MB | [release](https://github.com/giovcristiano/video-assets/releases/tag/sleep-scifi-5-ocean) |
+| 6 | The Moons of the Solar System (narration to 1:24:46, then quiet music) | `sleep-scifi-6-the-moons-of-the-solar-system-1h37.mp4` | 1:36:54 | 1047 MB | [release](https://github.com/giovcristiano/video-assets/releases/tag/sleep-scifi-6-moons) |
 
 Titles, description, tags, chapters, captions, the pinned comment and both thumbnails for each video are in the channel kit (`upload_kit/journey-through-the-solar-system/`, `upload_kit/a-journey-to-the-black-holes/` and `upload_kit/a-journey-to-the-edge-of-the-universe/`) and on the upload kit page. The Solar System captions and chapters changed with v2: use the new ones.
 
@@ -35,3 +36,4 @@ Titles, description, tags, chapters, captions, the pinned comment and both thumb
 - `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40.mp4`: `2717de45d9cd8571daa36e8550552b7dec20c66c0f5764239580b7ae6b359dca` (1,377,463,368 bytes)
 - `sleep-scifi-4-other-worlds-1h16.mp4`: `2e0f8298be58ebc4ef20916a753a7fb388797d88f2ec6d9fb09908b1caaa8397` (1,001,869,209 bytes)
 - `sleep-scifi-5-a-journey-to-the-bottom-of-the-ocean-1h27.mp4` (GitHub Release asset): `7f1094bb1400df1dfe3e9aca0091f42c8ae05018c0a7eb8a6fe70522c34b8e9f` (701,909,985 bytes)
+- `sleep-scifi-6-the-moons-of-the-solar-system-1h37.mp4` (GitHub Release asset): `6932774e34e06cb5fddfe8235e37caace79180cb5074c6e6db172e79a1481062` (1,047,184,685 bytes)
