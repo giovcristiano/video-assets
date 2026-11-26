@@ -1,0 +1,1374 @@
+{
+ "total": 176.67,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "au_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Stream",
+    "q": "Who pressed the [[button]]?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "s616",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "to": 616,
+      "s": 300,
+      "cap": "Average players on Steam, June 2020",
+      "sub": "SteamCharts"
+     }
+    ],
+    "seed": 31
+   },
+   "start": 7.4,
+   "dur": 7.93,
+   "cues": {
+    "n": 3.83,
+    "L_p2_01": 0.4,
+    "E_p2_01": 7.23
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": [
+    [
+     "roll",
+     11.08,
+     12.28
+    ],
+    [
+     "land",
+     12.28
+    ]
+   ]
+  },
+  {
+   "name": "done",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_p_roll_robot",
+      "at": 0,
+      "frm": 6,
+      "len": 59.2,
+      "label": "Two years old. Considered done.",
+      "labAt": [
+       "lab",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 32,
+    "flat": true
+   },
+   "start": 15.33,
+   "dur": 6.13,
+   "cues": {
+    "lab": 2.54,
+    "L_p2_02": 0.0,
+    "E_p2_02": 5.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "small",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_walking_hammy",
+      "at": 0,
+      "frm": 2,
+      "len": 29.7,
+      "label": "Small streams, 2019 and 2020",
+      "labAt": [
+       "lab",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 21.46,
+   "dur": 8.84,
+   "cues": {
+    "lab": 0.03,
+    "L_p2_02b": 0.0,
+    "E_p2_02b": 8.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02b"
+   ],
+   "snd": []
+  },
+  {
+   "name": "soda",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Twitch",
+      "text": "Mid-July [[2020]]",
+      "at": [
+       "mid",
+       -0.2
+      ],
+      "s": 150,
+      "out": [
+       "soda",
+       -0.3
+      ]
+     },
+     {
+      "k": "zwho",
+      "photo": "p_soda24",
+      "name": "Sodapoppin",
+      "role": "Chance Morris \u00b7 Twitch streamer",
+      "roleAt": [
+       "chance",
+       -0.1
+      ],
+      "at": [
+       "soda",
+       -0.2
+      ],
+      "pos": "50% 30%",
+      "note": "Photo: 2024"
+     }
+    ],
+    "seed": 34
+   },
+   "start": 30.3,
+   "dur": 10.16,
+   "cues": {
+    "mid": 0.66,
+    "soda": 3.1,
+    "chance": 5.92,
+    "L_p2_03": 0.0,
+    "E_p2_03": 4.91,
+    "L_p2_04": 5.26,
+    "E_p2_04": 9.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03",
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.76
+    ],
+    [
+     "ui",
+     33.2
+    ]
+   ]
+  },
+  {
+   "name": "willard",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_willard",
+      "at": 0,
+      "credit": "Forest Willard, GDC 2026 \u00b7 GDC \u00b7 CC BY 4.0",
+      "label": "Forest Willard",
+      "sub": "Photo: GDC 2026",
+      "labAt": 0.3,
+      "pos": "50% 25%",
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 35,
+    "flat": true
+   },
+   "start": 40.46,
+   "dur": 3.38,
+   "cues": {
+    "L_p2_05": 0.0,
+    "E_p2_05": 2.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     40.46
+    ]
+   ]
+  },
+  {
+   "name": "pluto",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "twitch_hq",
+      "at": 0,
+      "credit": "9yz \u00b7 CC BY-SA 4.0",
+      "label": "Twitch",
+      "sub": "Someone on the partnerships team, known as Pluto",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "zoom": [
+       1.03,
+       1.11
+      ]
+     }
+    ],
+    "seed": 36,
+    "flat": true
+   },
+   "start": 43.84,
+   "dur": 7.71,
+   "cues": {
+    "lab": 3.53,
+    "L_p2_06": 0.0,
+    "E_p2_06": 7.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     43.84
+    ]
+   ]
+  },
+  {
+   "name": "chain",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwires",
+      "at": 0.2,
+      "top": "The chain, as Forest Willard worked it out",
+      "items": [
+       {
+        "text": "A daily deal on Steam",
+        "at": [
+         "deal",
+         0.1
+        ]
+       },
+       {
+        "text": "A Steam sale",
+        "at": [
+         "sale",
+         0.1
+        ]
+       },
+       {
+        "text": "Pluto, at Twitch",
+        "at": [
+         "rec",
+         0.25
+        ]
+       },
+       {
+        "text": "Sodapoppin goes live",
+        "at": [
+         "str",
+         0.25
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 172
+   },
+   "start": 51.55,
+   "dur": 9.63,
+   "cues": {
+    "sale": 2.19,
+    "deal": 4.58,
+    "rec": 6.9,
+    "str": 8.1,
+    "L_p2_07": 0.0,
+    "E_p2_07": 5.52,
+    "L_p2_08": 5.92,
+    "E_p2_08": 8.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07",
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     51.75
+    ],
+    [
+     "whoosh1",
+     55.78
+    ],
+    [
+     "whoosh1",
+     53.39
+    ],
+    [
+     "whoosh1",
+     58.25
+    ],
+    [
+     "whoosh1",
+     59.45
+    ],
+    [
+     "pop",
+     56.23
+    ],
+    [
+     "pop",
+     53.84
+    ],
+    [
+     "pop",
+     58.7
+    ],
+    [
+     "pop",
+     59.9
+    ]
+   ]
+  },
+  {
+   "name": "pulled",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_twitchcon18",
+      "at": 0,
+      "credit": "TwitchCon 2018 \u00b7 CC BY 3.0",
+      "label": "Then xQc, Andy Milonakis and others",
+      "sub": "Photo: streamers at TwitchCon 2018",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "fit": "contain",
+      "back": "#000",
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "b": 1.0
+     }
+    ],
+    "seed": 38,
+    "flat": true
+   },
+   "start": 61.18,
+   "dur": 6.33,
+   "cues": {
+    "lab": 0.76,
+    "L_p2_09": 0.0,
+    "E_p2_09": 5.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.18
+    ]
+   ]
+  },
+  {
+   "name": "saw",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_kill_in_o2",
+      "at": 0,
+      "frm": 0,
+      "len": 42.2
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 67.51,
+   "dur": 3.82,
+   "cues": {
+    "L_p2_10": 0.0,
+    "E_p2_10": 3.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "rules1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_kill_in_o2",
+      "at": 0,
+      "frm": 3.2,
+      "len": 42.2,
+      "label": "A crew, with small jobs to do",
+      "labAt": [
+       "jobs",
+       -0.6
+      ],
+      "out": [
+       "one",
+       -0.05
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "rolescreen",
+      "at": [
+       "one",
+       -0.15
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "One or more is an [[Impostor]]",
+      "zoom": [
+       1.02,
+       1.08
+      ],
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 40,
+    "flat": true
+   },
+   "start": 71.33,
+   "dur": 7.91,
+   "cues": {
+    "jobs": 1.58,
+    "one": 3.03,
+    "L_p2_11": 0.0,
+    "E_p2_11": 7.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     74.01
+    ]
+   ]
+  },
+  {
+   "name": "rules2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_kill_in_o2",
+      "at": 0,
+      "frm": 30.6,
+      "len": 42.2,
+      "out": [
+       "vote",
+       -0.05
+      ]
+     },
+     {
+      "k": "zvid",
+      "src": "b_kill_in_o2",
+      "at": [
+       "vote",
+       -0.15
+      ],
+      "frm": 38.2,
+      "len": 42.2,
+      "out": [
+       "air",
+       -0.05
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_eject",
+      "at": [
+       "air",
+       -0.15
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.3
+     }
+    ],
+    "seed": 41,
+    "flat": true
+   },
+   "start": 79.24,
+   "dur": 6.88,
+   "cues": {
+    "vote": 3.53,
+    "air": 5.14,
+    "L_p2_12": 0.0,
+    "E_p2_12": 6.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     84.03
+    ]
+   ]
+  },
+  {
+   "name": "notkiller",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "k_airshipeject",
+      "at": 0,
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "Sometimes it is the killer. Often it is not.",
+      "labAt": 0.2,
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 42,
+    "flat": true
+   },
+   "start": 86.12,
+   "dur": 3.64,
+   "cues": {
+    "L_p2_13": 0.0,
+    "E_p2_13": 3.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     86.12
+    ]
+   ]
+  },
+  {
+   "name": "pandemic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "lockdown",
+      "at": 0,
+      "credit": "Jxseph14 \u00b7 CC BY-SA 4.0",
+      "label": "The first year of the pandemic",
+      "sub": "Edinburgh, April 2020",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "zoom": [
+       1.03,
+       1.11
+      ]
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 89.76,
+   "dur": 7.65,
+   "cues": {
+    "lab": 2.76,
+    "L_p2_14": 0.0,
+    "E_p2_14": 7.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     89.76
+    ]
+   ]
+  },
+  {
+   "name": "climb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zline",
+      "at": 0.2,
+      "cap": "Average players on Steam, 2020 \u00b7 SteamCharts",
+      "w": 1100,
+      "items": [
+       {
+        "label": "616",
+        "sub": "June",
+        "at": [
+         "jun",
+         -0.1
+        ]
+       },
+       {
+        "label": "2,106",
+        "sub": "July",
+        "at": [
+         "jul",
+         -0.1
+        ]
+       },
+       {
+        "label": "18,720",
+        "sub": "August",
+        "at": [
+         "aug",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 44
+   },
+   "start": 97.41,
+   "dur": 8.34,
+   "cues": {
+    "jun": 1.72,
+    "jul": 3.62,
+    "aug": 5.36,
+    "L_p2_15": 0.0,
+    "E_p2_15": 7.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_15"
+   ],
+   "snd": []
+  },
+  {
+   "name": "downloads",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdata",
+      "at": 0.15,
+      "to": 18.4,
+      "dec": 1,
+      "unit": "M",
+      "runAt": [
+       "a",
+       -0.5
+      ],
+      "cap": "Mobile downloads, August 2020",
+      "to2": 41.9,
+      "at2": [
+       "b",
+       -0.3
+      ],
+      "cap2": "Mobile downloads, September 2020",
+      "sub": "Sensor Tower",
+      "left": "App stores",
+      "right": "Phones"
+     }
+    ],
+    "seed": 173
+   },
+   "start": 105.75,
+   "dur": 10.84,
+   "cues": {
+    "a": 3.4,
+    "b": 7.48,
+    "L_p2_16": 0.0,
+    "E_p2_16": 6.8,
+    "L_p2_17": 7.3,
+    "E_p2_17": 10.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_16",
+    "p2_17"
+   ],
+   "snd": [
+    [
+     "roll",
+     108.65,
+     110.05
+    ],
+    [
+     "land",
+     110.05
+    ],
+    [
+     "roll",
+     112.93,
+     114.33
+    ],
+    [
+     "land",
+     114.33
+    ]
+   ]
+  },
+  {
+   "name": "twitch400",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zveil",
+      "o": 0.5,
+      "at": 0,
+      "d": 0.01
+     },
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "to": 400000,
+      "s": 240,
+      "cap": "Nearly",
+      "sub": "watching on Twitch at once \u00b7 first weekend of September 2020"
+     }
+    ],
+    "seed": 47,
+    "bg": {
+     "src": "twitchcon",
+     "cap": "TwitchCon 2018 \u00b7 Dean Herbert \u00b7 CC BY-SA 4.0",
+     "b": 0.16
+    }
+   },
+   "start": 116.59,
+   "dur": 7.032,
+   "cues": {
+    "n": 2.23,
+    "L_p2_18": 0.0,
+    "E_p2_18": 6.332
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_18"
+   ],
+   "snd": [
+    [
+     "roll",
+     118.67,
+     119.87
+    ],
+    [
+     "land",
+     119.87
+    ]
+   ]
+  },
+  {
+   "name": "fifty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "text": "[[50]]\u00d7",
+      "s": 300,
+      "cap": "Sales from Twitch",
+      "sub": "against any deal or event the studio had ever run"
+     }
+    ],
+    "seed": 48
+   },
+   "start": 123.622,
+   "dur": 7.758,
+   "cues": {
+    "n": 2.42,
+    "L_p2_19": 0.0,
+    "E_p2_19": 7.058
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     125.892
+    ]
+   ]
+  },
+  {
+   "name": "snowball",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\u201cWe\u2019re a slow-growing company. We [[snowball]] our way to the top.\u201d",
+      "at": [
+       "q",
+       -0.1
+      ],
+      "by": "Forest Willard to Kotaku, September 2020",
+      "type": 2.8,
+      "typeAt": [
+       "q",
+       -0.1
+      ],
+      "s": 78,
+      "w": 1300
+     }
+    ],
+    "seed": 49
+   },
+   "start": 131.38,
+   "dur": 7.57,
+   "cues": {
+    "q": 3.1,
+    "L_p2_19b": 0.0,
+    "E_p2_19b": 6.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_19b"
+   ],
+   "snd": [
+    [
+     "type",
+     134.38,
+     2.8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "avalanche",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zeject",
+      "at": [
+       "e",
+       -0.15
+      ],
+      "text": "This was an avalanche.",
+      "type": 0.8,
+      "s": 84
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 138.95,
+   "dur": 5.02,
+   "cues": {
+    "e": 3.2,
+    "L_p2_19c": 0.0,
+    "E_p2_19c": 4.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_19c"
+   ],
+   "snd": [
+    [
+     "type",
+     142.35,
+     0.8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "mexico",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "mexico",
+      "at": 0,
+      "credit": "Jonathan Salvador \u00b7 CC BY-SA 4.0",
+      "label": "Mexico, Brazil, Korea",
+      "sub": "All bigger than the United States, Willard said",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "zoom": [
+       1.03,
+       1.11
+      ]
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 143.97,
+   "dur": 9.01,
+   "cues": {
+    "lab": 6.04,
+    "L_p2_20": 0.0,
+    "E_p2_20": 8.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_20"
+   ],
+   "snd": [
+    [
+     "paper",
+     143.97
+    ]
+   ]
+  },
+  {
+   "name": "m15",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "to": 1.5,
+      "dec": 1,
+      "unit": "M",
+      "s": 290,
+      "cap": "Playing at the same time",
+      "sub": "Start of September 2020 \u00b7 Innersloth"
+     }
+    ],
+    "seed": 52
+   },
+   "start": 152.98,
+   "dur": 5.2,
+   "cues": {
+    "n": 1.41,
+    "L_p2_21": 0.0,
+    "E_p2_21": 4.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_21"
+   ],
+   "snd": [
+    [
+     "roll",
+     154.24,
+     155.44
+    ],
+    [
+     "land",
+     155.44
+    ]
+   ]
+  },
+  {
+   "name": "m38",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "to": 3.8,
+      "dec": 1,
+      "unit": "M",
+      "s": 290,
+      "cap": "Playing at once, over one weekend",
+      "sub": "Innersloth, via TheGamer, 29 September 2020",
+      "from": 1.5
+     }
+    ],
+    "seed": 53
+   },
+   "start": 158.18,
+   "dur": 5.22,
+   "cues": {
+    "n": 3.03,
+    "L_p2_22": 0.0,
+    "E_p2_22": 4.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_22"
+   ],
+   "snd": [
+    [
+     "roll",
+     161.06,
+     162.26
+    ],
+    [
+     "land",
+     162.26
+    ]
+   ]
+  },
+  {
+   "name": "m100",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 100,
+      "unit": "M",
+      "at": [
+       "hund",
+       -0.15
+      ],
+      "s": 290,
+      "cap": "Downloads",
+      "out": [
+       "sixty",
+       -0.2
+      ]
+     },
+     {
+      "k": "znum",
+      "to": 60,
+      "unit": "M",
+      "at": [
+       "sixty",
+       0.05
+      ],
+      "s": 290,
+      "cap": "Playing every day",
+      "sub": "Forest Willard, September 2020",
+      "from": 0
+     }
+    ],
+    "seed": 54
+   },
+   "start": 163.4,
+   "dur": 7.63,
+   "cues": {
+    "hund": 2.0,
+    "sixty": 4.24,
+    "L_p2_23": 0.0,
+    "E_p2_23": 7.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_23"
+   ],
+   "snd": [
+    [
+     "roll",
+     165.25,
+     166.45
+    ],
+    [
+     "land",
+     166.45
+    ],
+    [
+     "roll",
+     167.69,
+     168.89
+    ],
+    [
+     "land",
+     168.89
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "60 million players a day.\n[[A team of three.]]",
+      "at": 0.15,
+      "textAt": 0.2,
+      "s": 92
+     }
+    ],
+    "seed": 55
+   },
+   "start": 171.03,
+   "dur": 5.34,
+   "cues": {
+    "L_p2_24": 0.0,
+    "E_p2_24": 4.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_24"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.8,
+   "dur": 6.83,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_01.wav",
+   "text": "In June 2020, on Steam, an average of about six hundred people were playing Among Us at any one moment."
+  },
+  {
+   "id": "p2_02",
+   "start": 15.33,
+   "dur": 5.48,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_02.wav",
+   "text": "The game was two years old. Its makers considered it done, and had moved on to something else."
+  },
+  {
+   "id": "p2_02b",
+   "start": 21.46,
+   "dur": 8.19,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_02b.wav",
+   "text": "Smaller streamers had tried it through 2019 and 2020. A British one called Kaif. A handful of others. Nothing had caught."
+  },
+  {
+   "id": "p2_03",
+   "start": 30.3,
+   "dur": 4.91,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_03.wav",
+   "text": "Then, in the middle of July, a Twitch streamer called Sodapoppin started playing it."
+  },
+  {
+   "id": "p2_04",
+   "start": 35.56,
+   "dur": 4.3,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_04.wav",
+   "text": "His name is Chance Morris, and he had been a star on Twitch for years."
+  },
+  {
+   "id": "p2_05",
+   "start": 40.46,
+   "dur": 2.73,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_05.wav",
+   "text": "Forest Willard later traced the chain backwards."
+  },
+  {
+   "id": "p2_06",
+   "start": 43.84,
+   "dur": 7.06,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_06.wav",
+   "text": "Sodapoppin, he learned, had been told about the game by someone on the partnerships team at Twitch, a person known as Pluto."
+  },
+  {
+   "id": "p2_07",
+   "start": 51.55,
+   "dur": 5.52,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Willard's guess was that Pluto had found it in a Steam sale, and that the sale had come from a daily deal."
+  },
+  {
+   "id": "p2_08",
+   "start": 57.47,
+   "dur": 2.91,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_08.wav",
+   "text": "A discount. A recommendation. A stream."
+  },
+  {
+   "id": "p2_09",
+   "start": 61.18,
+   "dur": 5.73,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_09.wav",
+   "text": "Sodapoppin pulled in xQc, Andy Milonakis and a bunch of others. And they just played it."
+  },
+  {
+   "id": "p2_10",
+   "start": 67.51,
+   "dur": 3.42,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_10.wav",
+   "text": "What their viewers saw took about ten seconds to understand."
+  },
+  {
+   "id": "p2_11",
+   "start": 71.33,
+   "dur": 7.46,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_11.wav",
+   "text": "A crew on a spaceship, with small jobs to do. One or more of them is secretly an Impostor, who is there to kill the rest."
+  },
+  {
+   "id": "p2_12",
+   "start": 79.24,
+   "dur": 6.43,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_12.wav",
+   "text": "When a body is found, everyone stops, and talks. Then they vote, and somebody is thrown out of the airlock."
+  },
+  {
+   "id": "p2_13",
+   "start": 86.12,
+   "dur": 3.04,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_13.wav",
+   "text": "Sometimes it is the killer. Often it is not."
+  },
+  {
+   "id": "p2_14",
+   "start": 89.76,
+   "dur": 7.0,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_14.wav",
+   "text": "It was the summer of 2020, the first year of the pandemic, and here was a game you played by talking to your friends."
+  },
+  {
+   "id": "p2_15",
+   "start": 97.41,
+   "dur": 7.74,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_15.wav",
+   "text": "On Steam, the average went from six hundred players in June, to two thousand in July, to almost nineteen thousand in August."
+  },
+  {
+   "id": "p2_16",
+   "start": 105.75,
+   "dur": 6.8,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_16.wav",
+   "text": "On phones it was far bigger. Sensor Tower counted 18.4 million mobile downloads in August."
+  },
+  {
+   "id": "p2_17",
+   "start": 113.05,
+   "dur": 2.74,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_17.wav",
+   "text": "And 41.9 million in September."
+  },
+  {
+   "id": "p2_18",
+   "start": 116.59,
+   "dur": 6.332,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_18.wav",
+   "text": "By the first weekend of September, nearly 400,000 people were watching it on Twitch at the same time."
+  },
+  {
+   "id": "p2_19",
+   "start": 123.622,
+   "dur": 7.058,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_19.wav",
+   "text": "Twitch, the studio said, had brought in fifty times more sales than any deal or event it had ever run."
+  },
+  {
+   "id": "p2_19b",
+   "start": 131.38,
+   "dur": 6.77,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_19b.wav",
+   "text": "Willard had once described the studio like this. We're a slow-growing company. We snowball our way to the top."
+  },
+  {
+   "id": "p2_19c",
+   "start": 138.95,
+   "dur": 4.22,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_19c.wav",
+   "text": "This was not a snowball. This was an avalanche."
+  },
+  {
+   "id": "p2_20",
+   "start": 143.97,
+   "dur": 8.36,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_20.wav",
+   "text": "And the biggest crowds were not even American. The United States, Willard said, played third fiddle to Mexico, Brazil and Korea."
+  },
+  {
+   "id": "p2_21",
+   "start": 152.98,
+   "dur": 4.5,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_21.wav",
+   "text": "At the start of September, one and a half million people were playing at once."
+  },
+  {
+   "id": "p2_22",
+   "start": 158.18,
+   "dur": 4.52,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_22.wav",
+   "text": "A few weeks later, over a single weekend, it was 3.8 million."
+  },
+  {
+   "id": "p2_23",
+   "start": 163.4,
+   "dur": 7.03,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_23.wav",
+   "text": "Willard gave two more numbers. One hundred million downloads. And sixty million people playing every day."
+  },
+  {
+   "id": "p2_24",
+   "start": 171.03,
+   "dur": 4.14,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p2_24.wav",
+   "text": "Sixty million players a day. And a team of three."
+  }
+ ],
+ "t0": 178.837
+}

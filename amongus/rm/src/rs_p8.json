@@ -1,0 +1,899 @@
+{
+ "total": 95.485,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "au_chapter",
+   "props": {
+    "n": 8,
+    "title": "More",
+    "q": "What do you add to a [[finished game]]?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "building",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_pineapple_jelly",
+      "at": 0,
+      "frm": 3,
+      "len": 26.73,
+      "label": "It kept building the first game",
+      "labAt": [
+       "lab",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 134,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 7.24,
+   "cues": {
+    "lab": 4.83,
+    "L_p8_01": 0.4,
+    "E_p8_01": 6.59
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "fifteen",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "bday3",
+      "at": 0.1,
+      "w": 1400,
+      "hl": [],
+      "cap": "innersloth.com, June 2021",
+      "out": [
+       "lob",
+       -0.1
+      ]
+     },
+     {
+      "k": "zvid",
+      "src": "t_15playertrailer_e3",
+      "at": [
+       "lob",
+       -0.1
+      ],
+      "frm": 7.6,
+      "len": 34.93,
+      "label": "15 players, six new colors",
+      "labAt": [
+       "lob",
+       0.2
+      ]
+     }
+    ],
+    "seed": 135,
+    "flat": true
+   },
+   "start": 14.64,
+   "dur": 5.51,
+   "cues": {
+    "lob": 1.82,
+    "L_p8_02": -0.0,
+    "E_p8_02": 5.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     14.64
+    ]
+   ]
+  },
+  {
+   "name": "roles",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "k_roles",
+      "at": 0,
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "November 2021: roles",
+      "labAt": [
+       "r",
+       -0.1
+      ],
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "s",
+       -0.05
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_scientist",
+      "at": [
+       "s",
+       -0.1
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "Scientist",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "e",
+       -0.05
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_engineer",
+      "at": [
+       "e",
+       -0.1
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "Engineer",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "g",
+       -0.05
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_guardian",
+      "at": [
+       "g",
+       -0.1
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "Guardian Angel",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "sh",
+       -0.3
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_shapeshifter",
+      "at": [
+       "sh",
+       -0.3
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "Shapeshifter",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "fit": "contain",
+      "back": "#07080f"
+     }
+    ],
+    "seed": 136,
+    "flat": true
+   },
+   "start": 20.15,
+   "dur": 8.77,
+   "cues": {
+    "r": 1.92,
+    "s": 2.77,
+    "e": 3.69,
+    "g": 4.66,
+    "sh": 7.25,
+    "L_p8_03": -0.0,
+    "E_p8_03": 8.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     20.15
+    ],
+    [
+     "paper",
+     22.62
+    ],
+    [
+     "paper",
+     23.54
+    ],
+    [
+     "paper",
+     24.51
+    ],
+    [
+     "paper",
+     26.9
+    ]
+   ]
+  },
+  {
+   "name": "xbox",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "consoles",
+      "at": 0.1,
+      "w": 1400,
+      "hl": [],
+      "cap": "innersloth.com, 14 December 2021",
+      "out": [
+       "year",
+       -0.1
+      ]
+     },
+     {
+      "k": "zvid",
+      "src": "t_playstationannouncement",
+      "at": [
+       "year",
+       -0.1
+      ],
+      "frm": 4,
+      "len": 35.43,
+      "label": "A year after the three-month plan",
+      "labAt": [
+       "year",
+       0.2
+      ]
+     }
+    ],
+    "seed": 137,
+    "flat": true
+   },
+   "start": 28.92,
+   "dur": 8.93,
+   "cues": {
+    "arr": 2.96,
+    "year": 5.36,
+    "L_p8_04": 0.0,
+    "E_p8_04": 8.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     28.92
+    ]
+   ]
+  },
+  {
+   "name": "friends",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvote",
+      "at": 0.1,
+      "top": "The promises of 23 September 2020",
+      "voteAt": [
+       "f",
+       0.2
+      ],
+      "votes": 1,
+      "w": 1180,
+      "rows": [
+       {
+        "text": "Better servers",
+        "at": 0.2
+       },
+       {
+        "text": "Colorblind support",
+        "at": 0.3
+       },
+       {
+        "text": "A new map",
+        "at": 0.4,
+        "note": "The Airship, March 2021"
+       },
+       {
+        "text": "Friends and accounts",
+        "at": 0.5,
+        "win": true,
+        "note": "March 2022"
+       }
+      ]
+     }
+    ],
+    "seed": 184
+   },
+   "start": 37.85,
+   "dur": 6.15,
+   "cues": {
+    "f": 1.86,
+    "p": 2.93,
+    "L_p8_05": 0.0,
+    "E_p8_05": 5.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.95
+    ],
+    [
+     "tick",
+     38.05
+    ],
+    [
+     "tick",
+     38.15
+    ],
+    [
+     "tick",
+     38.25
+    ],
+    [
+     "tick",
+     38.35
+    ],
+    [
+     "land",
+     39.91
+    ]
+   ]
+  },
+  {
+   "name": "vr",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "quest2",
+      "at": 0,
+      "credit": "Maximilian Prandst\u00e4tter \u00b7 CC BY 2.0",
+      "label": "Among Us VR",
+      "sub": "10 November 2022 \u00b7 made with Schell Games",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "zoom": [
+       1.02,
+       1.08
+      ]
+     }
+    ],
+    "seed": 139,
+    "flat": true
+   },
+   "start": 44.0,
+   "dur": 5.75,
+   "cues": {
+    "lab": 2.37,
+    "L_p8_06": 0.0,
+    "E_p8_06": 5.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     44.0
+    ]
+   ]
+  },
+  {
+   "name": "vrprice",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "text": "$[[9.99]]",
+      "s": 280,
+      "cap": "Among Us VR, at launch"
+     }
+    ],
+    "seed": 140
+   },
+   "start": 49.75,
+   "dur": 6.05,
+   "cues": {
+    "n": 3.76,
+    "L_p8_06b": 0.0,
+    "E_p8_06b": 5.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06b"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.36
+    ]
+   ]
+  },
+  {
+   "name": "vr1m",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "at": [
+       "n",
+       -0.15
+      ],
+      "to": 1,
+      "unit": "M",
+      "s": 320,
+      "cap": "Among Us VR",
+      "sub": "copies sold in under ten weeks \u00b7 Innersloth, January 2023",
+      "from": 0
+     }
+    ],
+    "seed": 141
+   },
+   "start": 55.8,
+   "dur": 3.98,
+   "cues": {
+    "n": 0.46,
+    "L_p8_07": -0.0,
+    "E_p8_07": 3.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     56.11,
+     57.31
+    ],
+    [
+     "land",
+     57.31
+    ]
+   ]
+  },
+  {
+   "name": "hns",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "hns",
+      "at": 0.1,
+      "w": 1400,
+      "hl": [],
+      "cap": "innersloth.com, 9 December 2022",
+      "out": [
+       "h",
+       -0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_hns",
+      "at": [
+       "h",
+       -0.2
+      ],
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "An idea from the community",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 142,
+    "flat": true
+   },
+   "start": 59.78,
+   "dur": 5.46,
+   "cues": {
+    "h": 4.01,
+    "L_p8_08": -0.0,
+    "E_p8_08": 4.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.78
+    ],
+    [
+     "paper",
+     63.39
+    ]
+   ]
+  },
+  {
+   "name": "fungle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "t_the_fungle_launch",
+      "at": 0,
+      "frm": 22,
+      "len": 61.13,
+      "label": "The Fungle",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "sub": "24 October 2023 \u00b7 the fifth map"
+     }
+    ],
+    "seed": 143,
+    "flat": true
+   },
+   "start": 65.24,
+   "dur": 5.18,
+   "cues": {
+    "lab": 3.8,
+    "L_p8_09": -0.0,
+    "E_p8_09": 4.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09"
+   ],
+   "snd": []
+  },
+  {
+   "name": "cross",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.15,
+      "title": "Turning up inside Among Us",
+      "w": 900,
+      "items": [
+       {
+        "text": "Halo",
+        "note": "2022",
+        "at": [
+         "a",
+         -0.05
+        ]
+       },
+       {
+        "text": "Scream",
+        "note": "2022",
+        "at": [
+         "b",
+         -0.05
+        ]
+       },
+       {
+        "text": "Ratchet & Clank",
+        "note": "2022",
+        "at": [
+         "c",
+         -0.05
+        ]
+       },
+       {
+        "text": "Ace Attorney",
+        "note": "2024",
+        "at": [
+         "d",
+         -0.05
+        ]
+       },
+       {
+        "text": "Stardew Valley",
+        "note": "2025",
+        "at": [
+         "e",
+         -0.05
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 144
+   },
+   "start": 70.42,
+   "dur": 8.1,
+   "cues": {
+    "a": 2.28,
+    "b": 2.97,
+    "c": 3.86,
+    "d": 5.7,
+    "e": 6.62,
+    "L_p8_10": -0.0,
+    "E_p8_10": 7.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_10"
+   ],
+   "snd": [
+    [
+     "tick",
+     72.65
+    ],
+    [
+     "tick",
+     73.34
+    ],
+    [
+     "tick",
+     74.23
+    ],
+    [
+     "tick",
+     76.07
+    ],
+    [
+     "tick",
+     76.99
+    ]
+   ]
+  },
+  {
+   "name": "wanted",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "k_cosmetics",
+      "at": 0,
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "Now others wanted in",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "b": 0.95,
+      "sat": 1.0,
+      "vig": 0.45
+     }
+    ],
+    "seed": 145,
+    "flat": true
+   },
+   "start": 78.52,
+   "dur": 4.55,
+   "cues": {
+    "lab": 2.38,
+    "L_p8_11": -0.0,
+    "E_p8_11": 3.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     78.52
+    ]
+   ]
+  },
+  {
+   "name": "no2020",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_eggy_bacon_face",
+      "at": 0,
+      "frm": 0,
+      "len": 6.7,
+      "label": "None of it brought back 2020",
+      "labAt": 0.2
+     }
+    ],
+    "seed": 146,
+    "flat": true
+   },
+   "start": 83.07,
+   "dur": 3.54,
+   "cues": {
+    "L_p8_12": -0.0,
+    "E_p8_12": 2.94
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12"
+   ],
+   "snd": []
+  },
+  {
+   "name": "team",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "k_team",
+      "at": 0,
+      "credit": "Among Us \u00b7 Innersloth press kit",
+      "label": "No longer three people in trouble",
+      "sub": "Team portraits from Innersloth\u2019s press kit",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "b": 0.95,
+      "sat": 1.0,
+      "vig": 0.45,
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     }
+    ],
+    "seed": 147,
+    "flat": true
+   },
+   "start": 86.61,
+   "dur": 8.575,
+   "cues": {
+    "lab": 1.47,
+    "L_p8_13": -0.0,
+    "E_p8_13": 7.275
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     86.61
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 7.8,
+   "dur": 6.19,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_01.wav",
+   "text": "Meanwhile, Innersloth did what it had promised in that post about the sequel. It kept building the first game."
+  },
+  {
+   "id": "p8_02",
+   "start": 14.64,
+   "dur": 5.01,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_02.wav",
+   "text": "June 2021. Lobbies of fifteen players, and six new colors."
+  },
+  {
+   "id": "p8_03",
+   "start": 20.15,
+   "dur": 8.27,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_03.wav",
+   "text": "November 2021. Roles. A Scientist, an Engineer, a Guardian Angel. And for the Impostor, a Shapeshifter."
+  },
+  {
+   "id": "p8_04",
+   "start": 28.92,
+   "dur": 8.43,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_04.wav",
+   "text": "On the 14th of December 2021, Among Us arrived on Xbox and PlayStation. A year later than the three months the team had once hoped for."
+  },
+  {
+   "id": "p8_05",
+   "start": 37.85,
+   "dur": 5.35,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_05.wav",
+   "text": "March 2022. A friends list, one of the promises from September 2020."
+  },
+  {
+   "id": "p8_06",
+   "start": 44.0,
+   "dur": 5.1,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_06.wav",
+   "text": "On the 10th of November 2022 came Among Us VR, made with Schell Games."
+  },
+  {
+   "id": "p8_06b",
+   "start": 49.75,
+   "dur": 5.35,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_06b.wav",
+   "text": "It put you inside the ship, looking out through the visor. It cost 9 dollars 99."
+  },
+  {
+   "id": "p8_07",
+   "start": 55.8,
+   "dur": 3.28,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_07.wav",
+   "text": "It sold more than a million copies in under ten weeks."
+  },
+  {
+   "id": "p8_08",
+   "start": 59.78,
+   "dur": 4.96,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_08.wav",
+   "text": "A month later, a new mode that began as an idea from the community. Hide and Seek."
+  },
+  {
+   "id": "p8_09",
+   "start": 65.24,
+   "dur": 4.53,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_09.wav",
+   "text": "And on the 24th of October 2023, a fifth map, The Fungle."
+  },
+  {
+   "id": "p8_10",
+   "start": 70.42,
+   "dur": 7.6,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_10.wav",
+   "text": "Other games started turning up inside it. Halo. Scream. Ratchet and Clank. Later, Ace Attorney and Stardew Valley."
+  },
+  {
+   "id": "p8_11",
+   "start": 78.52,
+   "dur": 3.9,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_11.wav",
+   "text": "The game that had been copied was now the game others wanted to appear in."
+  },
+  {
+   "id": "p8_12",
+   "start": 83.07,
+   "dur": 2.94,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_12.wav",
+   "text": "None of this brought back 2020. Nothing could."
+  },
+  {
+   "id": "p8_13",
+   "start": 86.61,
+   "dur": 7.275,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p8_13.wav",
+   "text": "But the studio behind it was no longer three people in trouble. It had kept its game. And it had kept something rarer."
+  }
+ ],
+ "t0": 900.594
+}
