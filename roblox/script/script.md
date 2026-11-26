@@ -1,0 +1,31 @@
+# The Entire Story of Roblox: script
+
+- `co01` On the 23rd of August 2025, more than 45 million people were inside Roblox at the same moment.  _(S34)_
+- `co02` That autumn, a single game on it, built in four months by a group of young developers, reached 25 million players at once.  _(S11 S34)_
+- `co03` Across the whole of 2025, people spent 123.9 billion hours there.  _(S32)_
+- `co04` And the people who make its games earned more than one and a half billion dollars.  _(S32)_
+- `co05` Roblox did not make those games. Its users did.  _(S8 S1)_
+- `co06` Nineteen years earlier, in August 2006, its founder was on server duty, and sent his team an email.  _(S79)_
+- `co07` "Five people in game. A new record."  _(S79)_
+- `co08` This is the entire story of Roblox.  _()_
+- `co09` And it starts in a physics class, with two cars about to crash.  _(S1)_
+- `p1_01` Stanford University, 1985. David Baszucki graduates with a degree in electrical engineering.  _(S66 S1)_
+- `p1_02` As a teenager in Minnesota, he had spent hours programming on an Apple II.  _(S8)_
+- `p1_03` In 1989, he founded a software company called Knowledge Revolution.  _(S65 S68)_
+- `p1_04` For schools, it made a physics lab that ran on a computer screen, called Interactive Physics.  _(S1 S7)_
+- `p1_05` Students could draw circles and blocks, join them with ropes and springs, change the gravity, and watch what happened.  _(S101)_
+- `p1_06` The next year, a physics graduate from Cornell read about it in a magazine, and flew out for an interview.  _(S64 S66)_
+- `p1_07` His name was Erik Cassel. He joined as employee number three, and went on to run its engineering.  _(S66 S64)_
+- `p1_08` By Baszucki's account, millions of students around the world used Interactive Physics.  _(S64)_
+- `p1_09` But when the company went into schools and labs, the students were not sticking to the lesson.  _(S6 S64)_
+- `p1_10` They were making car crashes. They were making buildings fall down.  _(S6)_
+- `p1_11` "The fun," Baszucki said later, "seemed to be in building your own experiment."  _(S6)_
+- `p1_12` In December 1998, a company called MacNeal-Schwendler agreed to buy Knowledge Revolution, for about 19.2 million dollars in cash.  _(S68 S22)_
+- `p1_13` Baszucki and Cassel both took senior roles there. After a few years, both of them left.  _(S64)_
+- `p1_14` And they talked about what Baszucki called their ultimate idea for an online toy.  _(S64)_
+- `p1_15` "A 3D world that was completely physically simulated, where users could build, share and play."  _(S64)_
+- `p1_16` In 2004, they incorporated a company, and worked from a small office in Menlo Park, California.  _(S1)_
+- `p1_17` That summer, three web addresses led to the same empty page.  _(S12 S17 S18)_
+- `p1_18` Go Blocks dot com. Dyna Blocks dot com. And Roblox dot com.  _(S12 S17 S18)_
+- `p1_19` They kept the third name.  _(S1 S13)_
+- `p1_20` For two years it was just the two of them. Designing, talking, and coding, every day.  _(S64 S6)_

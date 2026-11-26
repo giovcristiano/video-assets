@@ -1,0 +1,188 @@
+SOURCE S89
+URL: https://web.archive.org/web/20070503222824/http://blog.roblox.com:80/
+Fetched: 2026-11-26
+HTTP: 200
+
+
+ Roblox Developers’ Journal
+Roblox Developers’ Journal
+The Roblog
+ May 3rd 2007
+A Hairy Problem…
+Here’s a sneak-peek at something we’re working on right now. It probably won’t be done in time for the next release, but people have asked for a great degree of character customization, and so that’s one of the things on our short list.
+Making hair look good on blocky characters is hard, especially when you want the characters to also wear hats. There’s a lot we could do here, with enough time, 3D math, and artistic skill.
+- Telamon
+Posted in: News, Deep Alpha 
+ Comments (0) 
+ May 2nd 2007
+Travelogue: Obstacle Course & Club Blox
+For the second article in the Roblox Travelogue series, Waffleboy gives us a tour of his Obstacle Course. This level has been a top-5 ranked place for the last couple of weeks. To date, I do not believe that anyone has been able to successfully complete it!
+- Telamon
+Welcome to the Obstacle Course! Everything you see will be engulfed on top of lava. One wrong move and you end up swimming with the fishes!
+(Are there any fishes in lava anyways?) 
+You will encounter many bumps in the road to victory. For example, you will have to pass the treacherous small wall, the stones of annoyance, and the many heart-stopping stepping stones! Each task gets harder by the minute! Let’s continue on our tour, shall we? 
+Ooh, the stools of doom, I’m so scared~! Don’t let these stools fool you. A lot of people don’t know that if you fall into the gap, you pretty much have to start over. Please don’t ask where I got these stools. I might get into deep trouble. Anyways, good luck on the stools of doom! 
+….So fishes do live in lava! Who would of thought! Anyways, these fishes are your jumping pads. You start out on the wooden plank and hop onto the beast, and go to the other side and jump over the whales. Seems simple right? Wrong. Be careful on the sea (lava?) monster. He is quite big.
+Ah, the end of the course! Oh, a question? What are those two blocks you say? Those are my prize boxes! The black one makes you completely invisible and can walk through walls and the white one makes you into an invincible…thing! Phew, this course wasn’t such a stroll in the park as I thought. I need a break. I got it! To Club Blox! 
+Wow, Club Blox is amazing! The stereo is great and the dance floor is a ton of fun! The bartender seems to be happy. Ooh! What a nice couch! Well everybody, thanks for reading, I think I’m going to take a quick nap on one of the couches. Thank you and g’night!
+- Waffleboy
+Posted in: News, Travelogue 
+ Comments (10) 
+ May 1st 2007
+Upgrades!
+New in this release:
+Games Page
+The ugly old games page is gone! Clicking on the Games link will now display the most popular Roblox games of the moment. You can still get to the old official Roblox games page using the “Featured Games” link, but look for this to be replaced in the future. We’re hoping that this new page will make it much easier for Robloxians to find good games to join. This page is a work in progress, so let us know if you have ideas for improving it further!
+Max Player Cap
+Have you ever been in Crossroads when suddenly 14 players join the game and it becomes laggy and unplayable? Not fun. We have capped the maximum number of players that can be in a single Roblox place at the same time. Right now, the max is 8. We are going to experiment to find the best cap. 
+Multiple Instances of Places
+If a popular place fills up, we will start a second copy of it. This will allow 50 people to play minigame world or rafting world all at the same time, if they want to. You can see how many copies of a place are running on that place’s page.
+Place Page
+Yes, places now have their own page. This is necessary because soon many people will have more than one place. There’s not much on this page yet, but we have lots of exciting ideas for it in the future.
+SpawnLocation Object
+This is something that has been missing from Roblox for a long time: a way to set player start locations. We actually have made these objects very customizable - but to get people started we have published some to the Toolbox (under Game Objects). Here’s how it works… There are two types of SpawnLocations: neutral and team. 
+Neutral spawn locations can be used by anyone. If you put 5 neutral spawn locations in your map, incoming players have a 1 in 5 chance of spawning at any particular location.
+Team spawn locations can be used to set up a team game. If you insert a red and a blue team spawn location into a map, Roblox Studio will create a red and a blue team for you. Players entering the map will be assigned to a team and then only spawn at locations of their own color. As a bonus, players will automatically be team-colored for you - no messy scripts required.
+By default you are stuck on the team you were assigned to. However, if you set the AllowTeamChangeOnTouch property of a location to true, it will let players join the team by touching the spawner.
+I will write up a detailed report on SpawnLocations in the wiki for powerusers.
+Bottom line is you no longer need to write a single line of script to make a team game.
+LeaderBoard Insertable from Toolbox
+Check out the Game Objects tab of the Toolbox. Inserting the leaderboard into your place will put a script called “LinkedLeaderboard” in your place that will fetch the latest version of the leaderboard script when your place launches. This leaderboard will track KOs and WOs for you. If you want to track other stats, you will need to use a custom leaderboard script instead.
+Bugfixes
+There are many important bug fixes in this release, including:
+Model regen bug (where model would disappear)
+Camera goes to infinity bug (randomly on occassion)
+Tools render in Toolbox
+Game join bugs fixed
+A couple of other random crash bugs
+- Telamon
+Posted in: News, Release Notes 
+ Comments (24) 
+ April 26th 2007
+Roblox Featured on Devmaster.net
+Roblox is featured on Devmaster.net today. Thanks to everyone who participated in my impromptu photo op yesterday. 
+This photo op was set in a slightly modified version Grey City by Robloxian EarlGrey. I took several pictures, and chose to use the one where are92 just bloxxed me (because I just had to fit the Godbuilder sign in there).
+There will be more photo ops in the future. Keep a look out!
+- Telamon
+Posted in: News 
+ Comments (22) 
+ April 23rd 2007
+Travelogue: Roblox Museum
+Hello. This is the first in a series of Travelogue articles, where an explorer visits a place and then writes about their journeys.
+Today I’m exploring the Roblox Museum. This will be a seek peek for most of you, as it is currently not open to the general public (though that may change soon).
+In the museum lobby, I encountered this amazing dinosaur skeleton. No one was around to stop me, so I climbed onto the display to get a better picture. Rar! The lobby is a very large room. There is a short hallway that goes to the cafeteria, an entrance to the lower floor exhibit hall, and an elevator to the second floor.
+I enter the first floor exhibit hall. There is a moving walkway, which slowly carries me past a series of dioramas commemorating some of Robloxia’s greatest builders. I took some pictures - see if you can recognize them all.
+Here is a nice mini-map of the Drome Racers level.
+This exhibit belongs to one of Robloxia’s most prolific developers, surrounded by his inventions.
+TNT in a museum!? Is that safe?
+The famous desk of Builderman. I feel humbled looking upon it.
+The second floor exhibit hall is filled with iconic artifacts from popular Roblox places.
+I feel like I’m in an Andy Warhol. Everyone loves Bloxflakes!
+Wallowing in those Bloxflakes made me hungry, so I headed down to the museum cafeteria, where you canget some decent grub. The floor is made out of glass, and you can see mysterious critters swimming around below your feet. After a long day of exploration, I head home.
+Write the Next Roblox Travelogue
+Do you want to write the next Roblox Travelogue article? Think you’ve found an undiscovered corner of Robloxia that demands recognition? We’re accepting submissions from qualified authors. Are you qualified? You need to be able to:
+Write an interesting story about your journey
+Have good grammar, spelling, and punctuation.
+Be able to supply a couple of photographs from your journey (i.e. take some good-looking screenshots)
+If you can do this, email an article to Roblox Travelogue (send photos as attachments - or just send a Word doc with everything in one file). Only high-quality articles will be published - this is the company dev journal, after all . All authors will get credit and a link back to their profile page.
+- Telamon
+Posted in: News, Travelogue 
+ Comments (33) 
+ April 18th 2007
+"How do I add weapons to my map?"
+The #1 most asked question of all time has now been answered for all eternity. Since the new release, adding weapons to your place is easy and fun.
+Step by step article on Roblox Wiki.
+If you can see how to insert a weapon into your map, you can probably also figure out how to insert a nice custom skybox (hint: see that Skybox tab in the Toolbox?).
+One of the nice things about adding weapons to your map in this way is that if we later improve those weapons, you will get the new weapon without needing to update your level. For this reason, it is suggested that even people used to copying scripts around use the weapons from the Toolbox unless you are doing something special.
+- Telamon
+Posted in: News 
+ Comments (9) 
+ April 12th 2007
+Advertising on Roblox
+There has been some discussion in the community about our move to put ads on Roblox. 
+We’re experimenting with ads for several reasons:
+Ads are a good way to monetize a site while keeping it free.
+We are validating our per user ad revenue model.
+In the future we plan to sell membership to a Builder’s Club that will prevent ads from appearing when you play Roblox (among many other things).
+As you can imagine, there are many ways that sites such as Roblox generate revenue, including advertising, memberships, digital economies, etc etc. We welcome your feedback as we continue to incorporate various revenue generating components into the site. It is our belief that Roblox should be remain free to play for the casual user, while we provide premium services to those who want more. Casual users help to support the site by viewing ads, whereas dedicated users can join the Builder’s Club and support Roblox more directly (in return we will gladly remove ads).
+Roblox is a business. Hardware has gotten cheaper, but it is not free. Roblox has a team of full-time developers, without whom there would be no bi-monthly updates, new features, or bug fixes. Telamon has student loans to pay, Matt has to maintain his race car, Erik has kids to feed, and Builderman is afraid of losing his place in line for a customized double-decker Airbus 380.
+- Builderman
+Posted in: News, Design Docs 
+ Comments (17) 
+ April 12th 2007
+Paintballs and Pointy Things
+A new release was put out today. Here’s what we got:
+New features
+Builder’s Club (early testing)
+Physics performance improvements
+Cool new game server backend
+Sword weapon
+Paintball weapon
+Seven custom skyboxes added to Toolbox
+Tools insertable from Toolbox
+Builder’s Club
+Builder’s Club membership grants a variety of privileges. It gives you five places instead of one. It stops ads from displaying on the site. In the future, we will be adding more features to the Builder’s Club. Right now we are testing the BC with a limited pool of players, in the future we will sell membership.
+Physics Improvements
+Large moving objects should lag less (eight times less, in matter of fact). Collision detection was also improved 20-30%. These physics improvements may reduce the amount of lag that occurs during CPU-intense simulation situations (such as when a huge explosion happens). We will see.
+Cool Game Servers
+You can’t tell right now, but we took serious steps this release towards the day when you will never see a “server not available” message. 
+Sword Weapon
+Who doesn’t like swords? They will be added to at least one of the official Roblox maps tomorrow. There are two sword moves that you can do. One click makes you guy slash with the sword. A double click makes your guy lunge. Lunging does triple damage.
+Paintball Weapon
+This weapon shoots paint everywhere. It doesn’t do much damage, but it is fun to mess around with.
+Toolbox Improvements
+One of the most frequently asked questions to Builderman is “How do I put weapons in my place???” Well, today we finally have a good answer. In Roblox Studio go to the Toolbox, select the Tools, and click the tool you want to add to your map. That’s it. You will get the option to either put the tool in the StarterPack, so that everyone entering your game starts with the tool, or you can insert it into the Workspace, where it will lay on the ground until someone picks it up. Another thing you can now insert from the Toolbox are skyboxes - check it out. One click and you can change the sky in your place.
+Posted in: News, Release Notes 
+ Comments (24) 
+ April 11th 2007
+Billboard Contest Winners
+We have some winners! Five of them, actually. We got a lot of great submissions and everyone in the jury had a hard time choosing just one to be their winner. 
+Billboards were judged for humor, composition, and graphic appeal. They should appear in official Roblox maps sometime soon.
+Winners should receive Builder’s Club status by the end of the day. The BC is in early testing - once we have ironned out the kinks, we will be offering it to everyone.
+Cruss Kilderstrohe
+StealthPilot
+Gamer3D
+Rombom
+Miked
+- Telamon
+Posted in: News, Contests 
+ Comments (15) 
+ April 11th 2007
+Code Storm
+The Roblox Team was hard at work testing the upcoming release today, so the judging and announcement of billboard contest winners will happen tomorrow instead. If we’re lucky we might push out a release as well.
+- Telamon
+Posted in: News, Contests 
+ Comments (11) 
+ — Next Page »
+Search 
+Pages
+About
+Blogroll
+Roblox
+Categories 
+News
+Bits and Bytes
+Design Docs
+Release Notes
+Deep Alpha
+Reports From Robloxia
+Travelogue
+Contests
+Archives 
+May 2007
+April 2007
+March 2007
+February 2007
+January 2007
+December 2006
+Meta 
+Register 
+Login
+RSS
+Comments RSS
+Valid XHTML
+XFN
+WP
+ Roblox Developers’ Journal is powered by
+ WordPress and a thousand networked Amigas
+ All rights reserved 2006
