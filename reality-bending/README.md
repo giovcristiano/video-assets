@@ -4,6 +4,10 @@ Gio's faceless long-form YouTube channel, named **The Transurfer** on 20 Nov 202
 
 **Read `SKILL.md` first.** It is the full playbook: topic and script rules, voice settings, the Neon 2 look and engine, the effort bar, sound levels, render settings, the QA checklist and every correction Gio has given. Cosmic Geometry, the first style, is retired; the notes about it further down are history.
 
+## The look is Painted Pixel (locked 26 Nov 2026)
+
+Gio locked a new look for the channel on 26 Nov 2026: painted pixel-art scenes, a locked camera, and animated events inside each scene. Everything needed to make a video in it is in `kit/build/pixel/`: start with `kit/build/pixel/PAINTED_PIXEL.md`. Neon 2 is retired for new videos; its engine stays in the kit as history.
+
 ## Status (23 Nov 2026)
 
 | Video | Length | Neon 2 code | Neon 2 master |

@@ -1,0 +1,7 @@
+// 2-minute cut: V1 74.35 to 198.85. Q = cue times local to that window. MID0 = where the earlier 34 s sample (f5.js K times) sits.
+export const MID0 = 35.95, END2 = 124.5, P = { c1_1: 0, c1_2: 18.67, mid: 35.95, c1_5: 70.15, c1_6: 86.89, card: 99.76, c2_1: 103.36 };
+export const Q = { okay: .4, picture: 1.33, biggest: 1.85, library: 2.46, imagine: 3.38, except: 4.48, shelf: 5.58, version: 6.53, life: 7.23, took: 9.02, job: 9.35, didnt: 11.22, sent: 12.89, text: 13.47, twoam: 14.07, wisely: 16.7, not: 17.86,
+  zeland: 18.97, space: 20.28, variants: 21.11, model: 22.7, information: 23.64, field: 24.39, every: 25.44, event: 26.44, past: 27.2, present: 28.05, future: 28.81, all: 29.87, written: 30.95, film: 32.17, reel: 33.51, presses: 34.84, play: 35.23,
+  which: 70.45, dont: 72.47, build: 72.65, scratch: 73.89, already: 75.12, exists: 75.63, yourjob: 77.12, select: 77.81, move: 78.99, across: 79.28, track: 79.95, true: 81.26, thats: 82.29, transurfing: 82.85, surfing: 84.43, variants2: 85.72,
+  so: 87.19, why: 87.54, everyone: 88.21, picking: 89.45, good: 89.91, because: 91.22, zeland2: 92.5, most: 93.41, actively: 94.3, pushing: 94.8, off: 95.82, main: 96.9, name: 98.52,
+  importance: 103.72, splits: 105.71, two: 106.4, internal: 107.44, over1: 108.9, yourself: 109.83, image: 111.04, status: 111.93, deserve: 113.89, external: 115.66, over2: 117.11, outside: 118.45, thejob: 119.91, deal: 120.83, person: 121.67, has: 122.98, happen: 123.58 };
