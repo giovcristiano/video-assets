@@ -46,3 +46,57 @@ Gio: "there's literally no game footage for angry birds clash of clans etc... fi
 - **Scene kind:** `cc_video` in `rm/src/coc.jsx` (Remotion `OffthreadVideo`, muted; full frame, or `kind: 'tv'` framed), with the game's display type for titles and captions. Scene rewrites are the `SC3` table in `h1/build.py`; REELS `vunder` puts footage under a kept device. The small "Supercell" credit the previous pass put on every clip was removed (no source lines on screen).
 - **Keep the mix:** footage replaced game stills (fan-kit loading screens and sceneries) and filler drawings (the drawn village, the drawn 2011 browser, the drawn television and tablet frames). Kept: every device with a number the narrator says (restored after the 28 Nov note: the 6.old five-years timer, the Gold Pass track with $4.99, the training timer with 13 years, the three-games shop card, the Town Hall levels road), and the real photographs: Commons photographs 94 uses in v3 against 111 in v2 (36 full frame on their own, 58 behind a device; 52 of the 55 different photographs), Liam Neeson's photo is back on his line, the Etihad photo is back behind the Haaland card. The two scenes added on the first pass of this session over real photographs (3.rev, 3.android) were reverted.
 - Checked before rendering: every clip as an 8-frame row (`h1/clipsheet.py`) and every scene as a still (`h1/sheet.py`). Fixes from those: clips starting on black or a transition get an `ss` offset (th19_c, bb_b), 0.check uses the Town Hall 16 village instead of a clip with black title cards, 7.three keeps the three-games card instead of Clash Heroes footage under "Clash Mini", 9.worlds26 uses the Clan War Leagues stage instead of a 2026 teaser full of its own text.
+- **Footage on screen in v3:** 85 clips, 8.1 minutes (49 of Supercell's videos). Per chapter (clips, seconds; full frame on its own / behind a kept device): cold open 6, 30 (5/1); Six Desks 3, 17 (2/1); Magic 8, 44 (7/1); 2.4 Million a Day 4, 25 (3/1); Clan Wars 8, 49 (6/2); The Shield 5, 36 (4/1); The Second Village 16, 81 (12/4); The Spinoffs 15, 78 (14/1); No More Waiting 12, 75 (10/2); Town Hall 19 8, 53 (4/4). Seven of the "on its own" clips play framed (the Gunshine videos, the retro advert, the Windows and training screens).
+- **Render:** `NOMIX=1 PAR=3 CONC=6 CRF=21 X264=medium VIDEO_ASSETS=/workspace/tg/coc/assets_va OUT=The_Entire_Story_of_Clash_of_Clans_v3_1080p.mp4 bash h1/final.sh` on the dedicated box (shared by eight films, load 200 to 400, about 2 to 3.5 fps per chunk, under two hours). One chunk re-rendered after the contact sheets (p9 c06: the builder footage was hidden under the village's grass; the village now appears when the clip ends).
+- **Version 3 film:** `The_Entire_Story_of_Clash_of_Clans_v3_1080p.mp4`, 19:32.6, 35,179 frames, 1920x1080, 30 fps, 617,569,930 bytes (x264 medium, crf 21), -15.55 LUFS, true peak -0.86 dB, 0 decode errors, black only at the nine 0.6 s chapter fades. sha256 28db33186d21e0f961e2257bf2cca972e7e279b30b775de520d904d3633ed012. On the release `clash-of-clans-full-film`. Chapter times as version 1 and 2.
+- **Description notices:** the Supercell Fan Content Policy notice (on the last card and in the description); footage from Supercell's official channels (list below); Commons photograph credits from `h1/photos.json`; the animated devices are graphics made for the video.
+- **Footage sources** (all official channels, standard YouTube licence, used under the Supercell Fan Content Policy):
+  - Gunshine.net Gameplay (gunshinenet, 2011-06-23): https://www.youtube.com/watch?v=Nhc2VSxOs4c
+  - Gunshine.net Release Trailer (gunshinenet, 2011-11-02): https://www.youtube.com/watch?v=Df5Wa041xkg
+  - Clash of Clans: The Hog Rider (Clash of Clans, 2013-03-10): https://www.youtube.com/watch?v=bMUFMz-z1Bk
+  - Clash of Clans: The Valkyrie (Clash of Clans, 2013-03-11): https://www.youtube.com/watch?v=ka14VBDTDn0
+  - New Dark Elixir Troop: The Golem (Clash of Clans, 2013-04-12): https://www.youtube.com/watch?v=cUvRQ9Y-XbM
+  - Introducing The Inferno Tower (Clash of Clans, 2013-05-31): https://www.youtube.com/watch?v=6Uc7rdAD-d0
+  - Play Clash of Clans for Free! (Clash of Clans, 2013-11-27): https://www.youtube.com/watch?v=0X6ClDDAtEs
+  - Pick Your Battles: Clan Wars has Arrived | Clash of Clans (Clash of Clans, 2014-04-29): https://www.youtube.com/watch?v=pwN5Q2brdlI
+  - Clash of Clans: Revenge (Official Super Bowl TV Commercial) (Clash of Clans, 2015-02-02): https://www.youtube.com/watch?v=GC2qk2X3fKA
+  - Clash of Clans: Ride of the Hog Riders (Official TV Commercial) (Clash of Clans, 2015-05-11): https://www.youtube.com/watch?v=XH3Xu1-cvII
+  - Clash-A-Rama! Edit Mode (Clash of Clans, 2015-11-23): https://www.youtube.com/watch?v=1VcBNh5tFlQ
+  - Clash Royale: Gameplay First Look (Clash Royale, 2016-01-04): https://www.youtube.com/watch?v=_hNxfiXmeAE
+  - Clash Royale: Global Launch Announcement (Clash Royale, 2016-02-08): https://www.youtube.com/watch?v=G6iursoHQ1k
+  - Clash of Clans: Introducing Army Training & Quick Train (Clash of Clans, 2016-10-05): https://www.youtube.com/watch?v=Kxti3rT4F50
+  - Clash of Clans: Introducing the Bomb Tower! (Clash of Clans, 2016-10-10): https://www.youtube.com/watch?v=W7_sH4TTLck
+  - Clash of Clans: How Do We Get Over There? (Update Teaser) (Clash of Clans, 2017-05-03): https://www.youtube.com/watch?v=TfQc3pDBHaY
+  - Clash of Clans: Welcome To The Builder Base (New Update!) (Clash of Clans, 2017-05-22): https://www.youtube.com/watch?v=bSyYEzITzCw
+  - Clash of Clans: Bye Bye Builder! (Clash of Clans, 2017-08-04): https://www.youtube.com/watch?v=DRepbLikfNA
+  - Clash of Clans: The GoWiPE Battle Strategy! (Clash of Clans, 2017-11-24): https://www.youtube.com/watch?v=KT2n7X2Nx98
+  - Clash of Clans: Introducing Clan Games (Clash of Clans, 2017-12-19): https://www.youtube.com/watch?v=Yun2DlSfQgI
+  - Hay Day - Game Trailer (Hay Day, 2018-05-03): https://www.youtube.com/watch?v=mSev84nF1HA
+  - Town Hall 12 In Action (Clash of Clans Official) (Clash of Clans, 2018-06-15): https://www.youtube.com/watch?v=6h1437gSuts
+  - Clash of Clans: CLAN WAR LEAGUES are HERE! Sign Up your Clan! (Clash of Clans, 2018-10-24): https://www.youtube.com/watch?v=wVxcKaxx_GM
+  - Clash of Clans World Championship 2019 ($1,000,000 Prize Pool!) (Clash of Clans, 2019-02-13): https://www.youtube.com/watch?v=GJIesSUxkns
+  - P.E.K.K.A King At Your Disposal! (Clash of Clans June Season Challenges) (Clash of Clans, 2019-05-31): https://www.youtube.com/watch?v=65HQnbwszwI
+  - Introducing RUSH WARS! #BETA (Rush Wars, 2019-08-26): https://www.youtube.com/watch?v=T2LC14Qbr-c
+  - Clash of Clans World Championship Finals 2019 - Official Aftermovie (Clash of Clans, 2019-11-13): https://www.youtube.com/watch?v=FNY9pSVBOIo
+  - 3 NEW CLASH Games Announcement! (Clash of Clans, 2021-04-02): https://www.youtube.com/watch?v=6eKE9pf01FY
+  - TOWN HALL 14 Is Here! (Clash Of Clans Official) (Clash of Clans, 2021-04-12): https://www.youtube.com/watch?v=vqF8DrrBrII
+  - Everdale - Join the Neverending Adventure! (Everdale, 2021-08-23): https://www.youtube.com/watch?v=sEB9x48b2h4
+  - Clash Mini: Beta is now live! [Cinematic Trailer] (Clash Mini, 2021-11-08): https://www.youtube.com/watch?v=4HvEeQrRYQ0
+  - Epic risks lead to epic rewards - Clash Quest (Clash Quest, 2022-02-10): https://www.youtube.com/watch?v=sIQz5Dt90XE
+  - Welcome to CLAN CAPITAL! Clash of Clans New Update! (Clash of Clans, 2022-05-02): https://www.youtube.com/watch?v=DDY6KjQCMoQ
+  - The First Raid Weekend Is Here! Clash of Clans Clan Capital (Clash of Clans, 2022-05-06): https://www.youtube.com/watch?v=MMzyokAq6YQ
+  - Retro CLASH Commercials (Clash of Clans) (Clash of Clans, 2022-08-01): https://www.youtube.com/watch?v=kiVFxY0VGeA
+  - Town Hall 15 Is Here! Clash of Clans New Update Available Now! (Clash of Clans, 2022-10-10): https://www.youtube.com/watch?v=rvInpw0WGLc
+  - Builder Base 2.0 Is Here! Clash of Clans Official (Clash of Clans, 2023-05-15): https://www.youtube.com/watch?v=96TCZDtzfOM
+  - Get Ready For Town Hall 16! Clash of Clans New Update (Clash of Clans, 2023-12-06): https://www.youtube.com/watch?v=DVK_BOxsYCQ
+  - New Hero Equipment! Customize Your Heroes! Clash of Clans New Update (Clash of Clans, 2023-12-10): https://www.youtube.com/watch?v=Ven3oWJnS6Q
+  - Unleash The Force of Nature With Town Hall 16! Clash of Clans Animation (Clash of Clans, 2023-12-13): https://www.youtube.com/watch?v=W40REQBKK3g
+  - Haaland for the Win! Clash of Clans x Erling Haaland (Clash of Clans, 2024-04-30): https://www.youtube.com/watch?v=YWQjWdQ6tOA
+  - Clash With Haaland! Clash of Clans Football Season (Clash of Clans, 2024-05-01): https://www.youtube.com/watch?v=4qFTxwArAU0
+  - Launch Trailer: Time to SQUAD UP! (Squad Busters, 2024-05-28): https://www.youtube.com/watch?v=aFHM24c86p0
+  - Turn Your Village Into a Kingdom! New Clash of Dragons Legendary Scenery (Clash of Clans, 2024-09-11): https://www.youtube.com/watch?v=ybJPLeMa2lM
+  - Case Closed - A new Town Hall appears! (Clash of Clans, 2024-11-21): https://www.youtube.com/watch?v=Xshm7VF7mMM
+  - RIP Training Time | Clash of Clans Says Goodbye (Clash of Clans, 2025-04-29): https://www.youtube.com/watch?v=bLXhxzqC9B8
+  - TOWN HALL 18 IS HERE! (Clash of Clans, 2025-11-17): https://www.youtube.com/watch?v=OEFTt0DeOlw
+  - HAMMER JAM IS BACK! 🔨Get Those Upgrades Going! (Clash of Clans, 2026-11-01): https://www.youtube.com/watch?v=6YoR2DN0SFE
+  - TOWN HALL 19 IS HERE! Bring Your Squad! (Clash of Clans Official) (Clash of Clans, 2026-11-16): https://www.youtube.com/watch?v=wXjS-20nlEg

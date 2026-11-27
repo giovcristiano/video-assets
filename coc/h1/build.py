@@ -213,7 +213,7 @@ SC3 = {
  '9.stay': lambda e: [V('sc26_a', 0, title='Not the fastest growing game Supercell has', ts=50, sub='The one that does not go away', subAt=['away', -.4])],
  '9.worlds26': lambda e: [V('wc_e', 0), K(e, 'cc_result', veil=.25)],
  '9.titans': lambda e: [V('th19_b', 0, out=L('p9_09', -.4)), K(e, 'cc_popup', veil=.15), V('th19_c', L('p9_09', -.4), ss=1.3, label='Town Hall 19', sub='16 November 2026', labAt=['th', -.3], cy=70, caps=[cap(['def', -.2], 'New defences', s=60, sub='Troops that guard the Town Hall itself', subAt=['tr', -.3])])],
- '9.builder': lambda e: [V('bye_b', 0, out=L('p9_17', -.3), label='A builder is finishing an upgrade', ls=50, labAt=['b', -.2]), K(e, 'cc_village')],
+ '9.builder': lambda e: [V('bye_b', 0, out=L('p9_17', -.3), label='A builder is finishing an upgrade', ls=50, labAt=['b', -.2]), K(e, 'cc_village', at=L('p9_17', -.3))],
 }
 
 _PART = 0
