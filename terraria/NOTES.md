@@ -10,3 +10,11 @@
 - **People:** Markus Persson has a Commons photo (Official GDC, CC BY 2.0, 1280 px, used on a card). Andrew Spinks, Finn Brice, Scott Lloyd Shelly, Whitney Spinks and Ethan Lee have no free photo: none of them is named on screen.
 - **Commands (box):** `python script/script.py`; `python h1/vv_build.py vincent tts/ev/vincent/src/k01.mp3=k01 ...`; `H1_VOICE=vincent python h1/build.py`; `PAR=8 CONC=8 bash h1/final.sh` (needs `VIDEO_ASSETS` pointing at the folder that holds `assets/sfx`). Stills for contact sheets: `python h1/sheet.py spec 1 2 ...`, `node stills_multi.mjs out/sheet_spec.json`, `python h1/sheet.py join p1`.
 - **Not verified:** pronunciation and how the music sits (cannot hear); Re-Logic's policy on using its screenshots and trailer frames in monetised videos was not found.
+
+## 27 Nov 2026: full film rendered and delivered
+- `The_Entire_Story_of_Terraria_1080p.mp4`: 19:13.6, 34,609 frames, 1080p30, -15.5 LUFS, true peak -1.4 dB, 0 decode errors, 780 MB. sha256 a2f075f5...e4f3fc6b. Preview `Terraria_full_preview.mp4` (720p, 27 MB). Release `terraria-full-film` on the private repo.
+- Chapters: 0:00 cold open, 0:55 The Living Room, 2:41 The Leak, 4:48 Time to Move On, 6:14 Everywhere, 8:03 Otherworld, 10:21 Journey's End, 12:10 A Liability, 13:57 Labor of Love, 16:28 Bigger and Boulder.
+- Black frames: only the half-second fade at each of the eight chapter joins (the kit's part fade-in).
+- Watched on contact sheets (`checks/cs_*.jpg`, one frame every 5 s; the labels run about 2.5 s early). Fixes after the first full render: lead-in lines before three centre-screen quotes (they sat on an empty world while the narrator set them up), "Nearly 5M" no longer rolls up from zero, the cross-play scene opens on a 1.4.6 tooltip.
+- Render: the first pass failed on almost every chunk ("FFmpeg closed its Remotion shared-memory ACK pipe") while the box load average was above 1,000, and one hung chunk blocked the retry pass until it was killed. Once the other renders finished, the whole film took about five minutes at `PAR=8` plus a second runner (`h1/second.sh`, `PAR=12`).
+- Device traps: a device prop called `out` is eaten by the board as a fade-out time (the crafting result is `res`); `D()` and `P()` take the scene name as `sn` so a device can have a `name`; a device that draws its own world covers anything listed before it in `els`.
