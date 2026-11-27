@@ -253,16 +253,18 @@
     ],
     "seed": 103,
     "flat": true,
-    "bg": {
-     "src": "u14_031",
-     "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "u14_019",
+      "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     }
+    ]
    },
    "start": 34.4,
    "dur": 4.17,
@@ -422,16 +424,30 @@
     ],
     "seed": 106,
     "flat": true,
-    "bg": {
-     "src": "u14_035",
-     "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t14",
+       "from": 44.0
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 2.74
+     },
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t14",
+       "from": 76.0
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "at": 2.69
+     }
+    ]
    },
    "start": 51.54,
    "dur": 5.97,
@@ -488,16 +504,30 @@
     ],
     "seed": 107,
     "flat": true,
-    "bg": {
-     "src": "u14_036",
-     "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "u14_020",
+      "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 2.6
+     },
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t14",
+       "from": 35.58
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "at": 2.55
+     }
+    ]
    },
    "start": 57.51,
    "dur": 5.69,
@@ -560,16 +590,34 @@
     ],
     "seed": 108,
     "flat": true,
-    "bg": {
-     "src": "stadia",
-     "cap": "ubahnverleih \u00b7 CC0",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "stadia",
+      "cap": "ubahnverleih \u00b7 CC0",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 3.72
+     },
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "y_stadia",
+       "from": 58.0
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.04,
+       1.0
+      ],
+      "at": 3.6700000000000004
+     }
+    ]
    },
    "start": 63.2,
    "dur": 7.93,
@@ -601,15 +649,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "t14_009",
+      "k": "zvid",
+      "src": "y_stadia",
       "at": 0,
-      "credit": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "vw": 1920,
+      "vh": 1080,
+      "back": "art",
       "label": "18 March 2021",
       "sub": "Terraria comes out on Stadia",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.4
+      "from": 68.0
      }
     ],
     "seed": 109,
@@ -625,12 +673,7 @@
    "lines": [
     "p7_11"
    ],
-   "snd": [
-    [
-     "paper",
-     71.13
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "shut",
@@ -784,7 +827,18 @@
     "flat": true,
     "bg": [
      {
-      "src": "u14_039",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t14",
+       "from": 44.01
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 5.23
+     },
+     {
+      "src": "u14_021",
       "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
       "b": 0.95,
       "sat": 1.0,
@@ -792,18 +846,7 @@
        1.0,
        1.06
       ],
-      "out": 4.9
-     },
-     {
-      "src": "u14_040",
-      "cap": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
-      "b": 0.95,
-      "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 4.8500000000000005
+      "at": 5.18
      }
     ]
    },
@@ -882,8 +925,12 @@
     "seed": 113,
     "flat": true,
     "bg": {
-     "src": "dst_00",
-     "cap": "Don\u2019t Starve Together \u00b7 Klei Entertainment, Steam store page",
+     "src": "art",
+     "cap": "",
+     "vid": {
+      "src": "y_dst",
+      "from": 56.0
+     },
      "b": 0.95,
      "sat": 1.0,
      "zoom": [

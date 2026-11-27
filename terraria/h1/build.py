@@ -130,7 +130,7 @@ COLD = era(1) + [
  D('finished', ['co05', 'co06', 'co07'], 'tr_tip', cues={'a': 'finished', 'b': 'final major', 'c': 'still adding'}, gaps=[.35, .35], name='Terraria', icon='block', night=.6,
    lines=[{'t': '2012: declared finished', 'at': ['a', -.3]}, {'t': '2020: "the final major update"', 'at': ['b', -.4]}, {'t': '2026: still being added to', 'c': GRN, 'at': ['c', -.2]}]),
  P('room', ['co08'], 'indiana2', label='Indiana', sub='One programmer, in his living room', cues={'one': 'one programmer'}, subAt=['one', 0]),
- FT('never', ['co09'], 'y_launch@86', label='It was never supposed to come out when it did', ls=52, fallback='s_12', back='u13_004'),
+ FT('never', ['co09'], 'y_launch@202', label='It was never supposed to come out when it did', ls=52, fallback='s_12', back='u13_004'),
  P('title', ['co10'], 't14_002', label='The entire story', cues={'s': 'entire story'}, labAt=['s', -.1], pre=.5, post=1.0, zoom=[1.0, 1.06]),
  D('tease', ['co11'], 'tr_craft', cues={'f': 'fan game'}, top='It starts with', ings=[{'icon': 'pad', 'label': 'A fan game\nabout Mario', 'at': ['f', -.2]}], res={'icon': 'block', 'label': '?', 'at': ['f', 1.3]}, post=1.0),
 ]
@@ -156,7 +156,7 @@ P1 = era(1) + [
    ([Z('zveil', at=['m', -.3], o=.55), ph('t12_003', ['m', -.3], b=.3, sat=.8), Z('zwho', name='Markus Persson', role='Creator of Minecraft\nPhoto: Official GDC, 2011 · CC BY 2.0', at=['m', -.2], photo='p_persson', pos='50% 18%', pw=460, ph=520, tw=820, quote='Tweeted about Terraria early in its development', qs=44)] if have('p_persson')
     else [Z('tr_tip', at=['m', -.2], clear=True, name='Minecraft', icon='block', lines=[{'t': 'Its creator tweeted about Terraria', 'at': ['m', .3]}, {'t': 'Early in development', 'at': ['m', 1.6]}])])),
  B('beta', ['p1_16', 'p1_17'], pre=.2, post=1.4, gaps=[.5], flat=True, cues={'s': 'spring', 'c': 'closed group', 'o': 'got out'},
-   bg=BG('u12_013', b=.8, sat=1.0), els=[Z('tr_chat', at=0, clear=True, lines=[{'t': 'Spring 2011', 'c': YEL, 'at': ['s', -.2]}, {'t': 'A closed group of testers is playing a beta', 'at': ['c', -.2]}], out=['o', -.9]), Z('tr_slain', clear=True, at=['o', -.8], text='The beta got out', s=150)]),
+   bg=BGV('v:t12@2', need=12, b=.85, sat=1.0), els=[Z('tr_chat', at=0, clear=True, lines=[{'t': 'Spring 2011', 'c': YEL, 'at': ['s', -.2]}, {'t': 'A closed group of testers is playing a beta', 'at': ['c', -.2]}], out=['o', -.9]), Z('tr_slain', clear=True, at=['o', -.8], text='The beta got out', s=150)]),
 ]
 P2 = era(1) + [
  CP(2, 'The Leak', 'What do you do when your game escapes?', 'u13_085'),
@@ -207,8 +207,8 @@ P4 = era(2) + [
  P('ps3', ['p4_01'], 'ps3', label='PlayStation 3', sub='26 March 2013, North America', cues={'p': 'PlayStation'}, labAt=['p', -.3], b=.92),
  P('x360', ['p4_02'], pic('x360', 't12_026'), label='Xbox 360', sub='27 March 2013, through Xbox Live Arcade', b=.92),
  D('coop', ['p4_03'], 'tr_tip', bg=['x360c', 'v:y_con@46'], cues={'s': 'share one', 'o': 'one sofa'}, name='Console edition', icon='pad', nc='#6fd6e8', lines=[{'t': 'Something the PC game did not have', 'at': .6}, {'t': 'Players share one screen', 'c': YEL, 'at': ['s', -.2]}]),
- D('mobile', ['p4_04'], 'tr_craft', bg=['ipad', 'v:y_mob@22'], cues={'f': 'Five Oh', 'c': 'Code Glue', 'm': 'mobile version'}, top='May 2013', ings=[{'icon': 'coin', 'label': '505 Games', 'at': ['f', -.2]}, {'icon': 'gear', 'label': 'Codeglue\nNetherlands', 'at': ['c', -.4]}], res={'icon': 'phone', 'label': 'Terraria\non mobile', 'at': ['c', .7]}),
- D('phones', ['p4_05', 'p4_05b'], 'tr_hotbar', bg=['galaxy', 'v:y_mob@12'], cues={'i': 'iPhone', 'a': 'Android', 'w': 'Windows Phone'}, gaps=[.4], top='Mobile', s=170,
+ D('mobile', ['p4_04'], 'tr_craft', bg='ipad', cues={'f': 'Five Oh', 'c': 'Code Glue', 'm': 'mobile version'}, top='May 2013', ings=[{'icon': 'coin', 'label': '505 Games', 'at': ['f', -.2]}, {'icon': 'gear', 'label': 'Codeglue\nNetherlands', 'at': ['c', -.4]}], res={'icon': 'phone', 'label': 'Terraria\non mobile', 'at': ['c', .7]}),
+ D('phones', ['p4_05', 'p4_05b'], 'tr_hotbar', bg='galaxy', cues={'i': 'iPhone', 'a': 'Android', 'w': 'Windows Phone'}, gaps=[.4], top='Mobile', s=170,
    items=[{'icon': 'phone', 'label': 'iPhone', 'sub': '29 August 2013', 'at': ['i', -.2]}, {'icon': 'phone', 'tint': '#4caf3a', 'label': 'Android', 'sub': '13 September 2013', 'at': ['a', -.2]}, {'icon': 'phone', 'tint': '#a05bd6', 'label': 'Windows Phone', 'sub': 'September 2014', 'at': ['w', -.3]}]),
  P('v12', ['p4_06'], 't12_039', label='Version 1.2', sub='October 2013', cues={'v': 'Version one'}, labAt=['v', -.3], zoom=[1.0, 1.05], b=1.0),
  D('two', ['p4_07'], 'tr_create', cues={'s': 'sequel', 't': 'Terraria two'}, name='Terraria 2', nameAt=['t', -.3], nameDur=.7, night=.7, foot='Hinted at in October 2013', post=1.1),

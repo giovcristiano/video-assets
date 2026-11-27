@@ -32,26 +32,26 @@
     "flat": true,
     "bg": [
      {
-      "src": "u12_004",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 2.0
+      },
       "b": 0.95,
       "sat": 1.0,
-      "zoom": [
-       1.0,
-       1.06
-      ],
-      "out": 3.06
+      "out": 3.11
      },
      {
-      "src": "u13_004",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 22.0
+      },
       "b": 0.95,
       "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 3.0100000000000002
+      "at": 3.06
      }
     ]
    },
@@ -179,7 +179,7 @@
     "flat": true,
     "bg": [
      {
-      "src": "u12_006",
+      "src": "u12_004",
       "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
       "b": 0.95,
       "sat": 1.0,
@@ -187,18 +187,18 @@
        1.0,
        1.06
       ],
-      "out": 3.62
+      "out": 3.94
      },
      {
-      "src": "u13_084",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 72.0
+      },
       "b": 0.95,
       "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 3.5700000000000003
+      "at": 3.89
      }
     ]
    },
@@ -265,26 +265,26 @@
     "flat": true,
     "bg": [
      {
-      "src": "u12_012",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 104.0
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 3.09
+     },
+     {
+      "src": "u13_004",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
       "b": 0.95,
       "sat": 1.0,
       "zoom": [
        1.0,
        1.06
       ],
-      "out": 2.77
-     },
-     {
-      "src": "u13_085",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
-      "b": 0.95,
-      "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 2.72
+      "at": 3.04
      }
     ]
    },
@@ -353,26 +353,38 @@
     "flat": true,
     "bg": [
      {
-      "src": "u12_013",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 4.79
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 3.67
+     },
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 6.54
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "at": 3.62,
+      "out": 7.59
+     },
+     {
+      "src": "u13_084",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
       "b": 0.95,
       "sat": 1.0,
       "zoom": [
        1.0,
        1.06
       ],
-      "out": 5.31
-     },
-     {
-      "src": "u13_087",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
-      "b": 0.95,
-      "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 5.26
+      "at": 7.54
      }
     ]
    },
@@ -462,14 +474,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "s_12",
+      "k": "zvid",
+      "src": "y_launch",
       "at": 0,
-      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "vw": 1440,
+      "vh": 1080,
+      "back": "u13_004",
       "label": "It was never supposed to come out when it did",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.4,
+      "sub": null,
+      "from": 202.0,
       "ls": 52
      }
     ],
@@ -486,12 +499,7 @@
    "lines": [
     "co09"
    ],
-   "snd": [
-    [
-     "paper",
-     42.955
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "title",
@@ -499,21 +507,17 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "t14_002",
+      "k": "zvid",
+      "src": "t14",
       "at": 0,
-      "credit": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "vw": 1920,
+      "vh": 1080,
       "label": "The entire story",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.4,
+      "sub": null,
+      "from": 3.5,
       "labAt": [
        "s",
        -0.1
-      ],
-      "zoom": [
-       1.0,
-       1.06
       ]
      }
     ],
@@ -531,12 +535,7 @@
    "lines": [
     "co10"
    ],
-   "snd": [
-    [
-     "paper",
-     46.175
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "tease",
@@ -570,16 +569,18 @@
     ],
     "seed": 9,
     "flat": true,
-    "bg": {
-     "src": "u12_039",
-     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 72.73
+      },
+      "b": 0.95,
+      "sat": 1.0
+     }
+    ]
    },
    "start": 50.405,
    "dur": 4.03,
@@ -614,7 +615,11 @@
     "n": 1,
     "title": "The Living Room",
     "q": "Who builds a whole world alone?",
-    "photo": "u12_004"
+    "photo": "u12_004",
+    "vid": {
+     "src": "t12",
+     "from": 4.0
+    }
    },
    "start": 54.435,
    "dur": 7.4,
@@ -703,26 +708,38 @@
     "flat": true,
     "bg": [
      {
-      "src": "u13_058",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 164.38
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 3.48
+     },
+     {
+      "src": "u12_012",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
       "b": 0.95,
       "sat": 1.0,
       "zoom": [
        1.0,
        1.06
       ],
-      "out": 5.03
+      "at": 3.44,
+      "out": 7.22
      },
      {
-      "src": "u12_040",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 7.77
+      },
       "b": 0.95,
       "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 4.98
+      "at": 7.17
      }
     ]
    },
@@ -795,16 +812,18 @@
     ],
     "seed": 12,
     "flat": true,
-    "bg": {
-     "src": "u13_043",
-     "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 6.65
+      },
+      "b": 0.95,
+      "sat": 1.0
+     }
+    ]
    },
    "start": 78.1,
    "dur": 4.35,
@@ -865,7 +884,7 @@
     "flat": true,
     "bg": [
      {
-      "src": "u13_010",
+      "src": "u13_085",
       "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
       "b": 0.95,
       "sat": 1.0,
@@ -873,18 +892,18 @@
        1.0,
        1.06
       ],
-      "out": 3.58
+      "out": 3.91
      },
      {
-      "src": "u13_012",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 73.34
+      },
       "b": 0.95,
       "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 3.5300000000000002
+      "at": 3.86
      }
     ]
    },
@@ -1007,7 +1026,18 @@
     "flat": true,
     "bg": [
      {
-      "src": "t12_008",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 72.0
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 4.3
+     },
+     {
+      "src": "u12_013",
       "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
       "b": 0.95,
       "sat": 1.0,
@@ -1015,18 +1045,7 @@
        1.0,
        1.06
       ],
-      "out": 3.9699999999999998
-     },
-     {
-      "src": "u13_083",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
-      "b": 0.95,
-      "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 3.92
+      "at": 4.25
      }
     ]
    },
@@ -1086,8 +1105,12 @@
     "seed": 16,
     "flat": true,
     "bg": {
-     "src": "t13_057",
-     "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+     "src": "art",
+     "cap": "",
+     "vid": {
+      "src": "t13",
+      "from": 164
+     },
      "b": 0.5,
      "sat": 0.9
     }
@@ -1115,15 +1138,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "t145_001",
+      "k": "zvid",
+      "src": "y_launch",
       "at": 0,
-      "credit": "Terraria \u00b7 Re-Logic, official Bigger and Boulder trailer",
+      "vw": 1440,
+      "vh": 1080,
+      "back": "u13_085",
       "label": "A world seen from the side",
       "sub": "Made of small square tiles",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.4,
+      "from": 4.0,
       "subAt": [
        "s",
        -0.2
@@ -1144,12 +1167,7 @@
    "lines": [
     "p1_10"
    ],
-   "snd": [
-    [
-     "paper",
-     110.8
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "random",
@@ -1182,16 +1200,30 @@
     ],
     "seed": 18,
     "flat": true,
-    "bg": {
-     "src": "t12_009",
-     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
-     "b": 0.95,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.08
-     ]
-    }
+    "bg": [
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 76.3
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "out": 2.66
+     },
+     {
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t12",
+       "from": 104.3
+      },
+      "b": 0.95,
+      "sat": 1.0,
+      "at": 2.61
+     }
+    ]
    },
    "start": 118.465,
    "dur": 5.82,
@@ -1355,26 +1387,26 @@
     "flat": true,
     "bg": [
      {
-      "src": "u12_004",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "src": "u13_087",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
       "b": 0.95,
       "sat": 1.0,
       "zoom": [
        1.0,
        1.06
       ],
-      "out": 3.13
+      "out": 3.46
      },
      {
-      "src": "u13_004",
-      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "src": "art",
+      "cap": "",
+      "vid": {
+       "src": "t13",
+       "from": 72.0
+      },
       "b": 0.95,
       "sat": 1.0,
-      "zoom": [
-       1.06,
-       1.0
-      ],
-      "at": 3.08
+      "at": 3.41
      }
     ]
    },
@@ -1421,14 +1453,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "s_14",
+      "k": "zvid",
+      "src": "y_launch",
       "at": 0,
-      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "vw": 1440,
+      "vh": 1080,
+      "back": "u13_058",
       "label": "When night fell, the world came for you",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.4,
+      "sub": null,
+      "from": 228.0,
       "ls": 54
      }
     ],
@@ -1445,12 +1478,7 @@
    "lines": [
     "p1_14"
    ],
-   "snd": [
-    [
-     "paper",
-     141.665
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "notch",
@@ -1582,9 +1610,13 @@
     "seed": 23,
     "flat": true,
     "bg": {
-     "src": "u12_013",
-     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
-     "b": 0.8,
+     "src": "art",
+     "cap": "",
+     "vid": {
+      "src": "t12",
+      "from": 2.0
+     },
+     "b": 0.85,
      "sat": 1.0
     }
    },
