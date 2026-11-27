@@ -1,10 +1,10 @@
-// Roblox film: fonts (Montserrat variable and IBM Plex Mono, both SIL OFL) and small maths.
+// Flappy Bird film: fonts (Montserrat variable and IBM Plex Mono, both SIL OFL) and small maths.
 import {staticFile, delayRender, continueRender} from 'remotion';
 if (typeof document !== 'undefined' && !window.__fontsStarted) {
   window.__fontsStarted = true;
   const h = delayRender('fonts');
   const F = (fam, file, d = {}) => new FontFace(fam, `url(${staticFile('fonts/' + file)})`, d);
-  const faces = [F('Montserrat', 'montserrat-latin-wght-normal.woff2', {weight: '100 900'}), F('IBM Plex Mono', 'ibm-plex-mono-latin-400-normal.woff2', {weight: '400'}), F('IBM Plex Mono', 'ibm-plex-mono-latin-600-normal.woff2', {weight: '600'}), F('Lilita One', 'lilita-one-latin-400-normal.woff2', {weight: '400'}), F('Caveat', 'caveat-latin-700-normal.woff2', {weight: '700'})];
+  const faces = [F('Montserrat', 'montserrat-latin-wght-normal.woff2', {weight: '100 900'}), F('IBM Plex Mono', 'ibm-plex-mono-latin-400-normal.woff2', {weight: '400'}), F('IBM Plex Mono', 'ibm-plex-mono-latin-600-normal.woff2', {weight: '600'}), F('Press Start 2P', 'press-start-2p-latin-400-normal.woff2', {weight: '400'}), F('Pixelify Sans', 'pixelify-sans-latin-400-normal.woff2', {weight: '400'}), F('Pixelify Sans', 'pixelify-sans-latin-700-normal.woff2', {weight: '700'})];
   Promise.all(faces.map(f => f.load().then(ff => document.fonts.add(ff)))).then(() => continueRender(h)).catch(e => { console.error('font load failed', e); continueRender(h); });
 }
 export const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));

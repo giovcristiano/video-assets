@@ -1,0 +1,1181 @@
+{
+ "total": 93.774,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 2,
+    "title": "Three Days",
+    "q": "How long does a hit take to make?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "days",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "over": "Built in",
+      "big": "2 TO 3 DAYS",
+      "s": 150,
+      "at": [
+       "two",
+       -0.2
+      ],
+      "sub": "By his account",
+      "label": "2013",
+      "labelAt": [
+       "two",
+       0.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_old3",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Hanoi",
+      "labAt": 0.35,
+      "out": [
+       "acc",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 21,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 7.46,
+   "cues": {
+    "acc": 4.01,
+    "two": 5.26,
+    "L_p2_01": 0.4,
+    "E_p2_01": 6.61
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": [
+    [
+     "pop",
+     12.46
+    ],
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "flap",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "Its first name",
+      "title": "FLAP FLAP",
+      "s": 170,
+      "at": [
+       "f",
+       -0.1
+      ],
+      "tap": true
+     },
+     {
+      "k": "zphoto",
+      "src": "coffee",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "f",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 22,
+    "flat": true
+   },
+   "start": 14.86,
+   "dur": 3.28,
+   "cues": {
+    "f": 1.42,
+    "L_p2_02": -0.0,
+    "E_p2_02": 2.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "pop",
+     16.18
+    ],
+    [
+     "paper",
+     14.86
+    ]
+   ]
+  },
+  {
+   "name": "pong",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "pp2",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "The idea",
+      "labAt": 0.35,
+      "sub": "A ping-pong paddle"
+     },
+     {
+      "k": "zphoto",
+      "src": "pp1",
+      "at": [
+       "b",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Keep the ball in the air",
+      "labAt": [
+       "b",
+       0.15
+      ],
+      "sub": "For as long as you can"
+     }
+    ],
+    "seed": 23,
+    "flat": true
+   },
+   "start": 18.14,
+   "dur": 5.75,
+   "cues": {
+    "b": 2.49,
+    "L_p2_03": -0.0,
+    "E_p2_03": 5.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     18.14
+    ],
+    [
+     "paper",
+     20.23
+    ]
+   ]
+  },
+  {
+   "name": "rules",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "live": true,
+      "title": "TAP TO FLAP",
+      "s": 150,
+      "top": 250,
+      "at": [
+       "tap",
+       -0.1
+      ],
+      "sub": "Do not touch anything",
+      "subAt": [
+       "no",
+       0
+      ],
+      "tap": true,
+      "tx": 1500,
+      "ty": 760
+     },
+     {
+      "k": "zphoto",
+      "src": "sub2",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "tap",
+       -0.25
+      ]
+     }
+    ],
+    "seed": 24,
+    "flat": true
+   },
+   "start": 23.89,
+   "dur": 5.65,
+   "cues": {
+    "tap": 2.16,
+    "no": 3.4,
+    "L_p2_04": -0.0,
+    "E_p2_04": 4.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "pop",
+     25.95
+    ],
+    [
+     "paper",
+     23.89
+    ]
+   ]
+  },
+  {
+   "name": "phys",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "noScore": true,
+      "pipes": [],
+      "seed": 4,
+      "pops": [
+       {
+        "text": "MOVES RIGHT",
+        "at": [
+         "r",
+         0
+        ],
+        "x": 780,
+        "y": 150,
+        "sub": "On its own"
+       },
+       {
+        "text": "FALLS",
+        "at": [
+         "f",
+         0
+        ],
+        "x": 780,
+        "y": 400,
+        "sub": "On its own, too"
+       },
+       {
+        "text": "TAP = UP",
+        "at": [
+         "up",
+         0
+        ],
+        "x": 780,
+        "y": 640,
+        "c": "#f8d21e"
+       }
+      ]
+     }
+    ],
+    "seed": 25,
+    "flat": true
+   },
+   "start": 29.54,
+   "dur": 7.09,
+   "cues": {
+    "r": 0.42,
+    "f": 2.25,
+    "up": 4.02,
+    "L_p2_05": -0.0,
+    "E_p2_05": 6.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     29.96
+    ],
+    [
+     "tick",
+     31.79
+    ],
+    [
+     "tick",
+     33.56
+    ]
+   ]
+  },
+  {
+   "name": "gap",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_gap",
+      "measureAt": [
+       "gap",
+       0
+      ],
+      "tag": "THE GAP",
+      "tagSub": "Always the same size",
+      "moves": [
+       {
+        "at": [
+         "h",
+         0
+        ],
+        "g": 0.08
+       },
+       {
+        "at": [
+         "h",
+         0.9
+        ],
+        "g": 0.95
+       },
+       {
+        "at": [
+         "h",
+         1.8
+        ],
+        "g": 0.4
+       }
+      ],
+      "head": "Pipes, in pairs",
+      "headAt": [
+       "pairs",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 36.63,
+   "dur": 7.74,
+   "cues": {
+    "pairs": 0.94,
+    "gap": 1.82,
+    "same": 3.76,
+    "h": 5.4,
+    "L_p2_06": -0.0,
+    "E_p2_06": 6.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     38.45
+    ],
+    [
+     "whoosh1",
+     42.03
+    ],
+    [
+     "whoosh1",
+     42.93
+    ],
+    [
+     "whoosh1",
+     43.83
+    ]
+   ]
+  },
+  {
+   "name": "point",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "pipes": [
+       {
+        "at": 1.1,
+        "g": 0.5
+       },
+       {
+        "at": [
+         "pt",
+         0.3
+        ],
+        "g": 0.3
+       },
+       {
+        "at": [
+         "over",
+         0.1
+        ],
+        "g": 1.0,
+        "hit": true
+       }
+      ],
+      "fill": false,
+      "count": "all",
+      "over": {
+       "title": "GAME OVER",
+       "medal": "none",
+       "rows": [
+        {
+         "label": "SCORE",
+         "v": "2"
+        },
+        {
+         "label": "BEST",
+         "v": "2"
+        }
+       ],
+       "btns": [
+        "OK",
+        "SHARE"
+       ]
+      }
+     }
+    ],
+    "seed": 27,
+    "flat": true
+   },
+   "start": 44.37,
+   "dur": 7.82,
+   "cues": {
+    "pt": 1.39,
+    "touch": 2.45,
+    "over": 4.72,
+    "L_p2_07": -0.0,
+    "E_p2_07": 5.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "pop",
+     45.47
+    ],
+    [
+     "pop",
+     46.06
+    ],
+    [
+     "thud",
+     48.86
+    ],
+    [
+     "sub",
+     49.44
+    ],
+    [
+     "whoosh1",
+     46.57
+    ]
+   ]
+  },
+  {
+   "name": "medals",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_medals",
+      "title": "FOUR MEDALS",
+      "items": [
+       {
+        "m": "bronze",
+        "label": "BRONZE",
+        "val": "10",
+        "sub": "points",
+        "at": [
+         "b",
+         0
+        ]
+       },
+       {
+        "m": "silver",
+        "label": "SILVER",
+        "val": "20",
+        "sub": "points",
+        "at": [
+         "s",
+         0
+        ]
+       },
+       {
+        "m": "gold",
+        "label": "GOLD",
+        "val": "30",
+        "sub": "points",
+        "at": [
+         "g",
+         0
+        ]
+       },
+       {
+        "m": "plat",
+        "label": "PLATINUM",
+        "val": "40",
+        "sub": "points",
+        "at": [
+         "p",
+         0
+        ]
+       }
+      ],
+      "pw": 1400
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 52.19,
+   "dur": 7.95,
+   "cues": {
+    "b": 1.48,
+    "s": 2.96,
+    "g": 4.36,
+    "p": 5.67,
+    "L_p2_08": -0.0,
+    "E_p2_08": 7.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     52.29
+    ],
+    [
+     "coin",
+     53.67
+    ],
+    [
+     "coin",
+     55.15
+    ],
+    [
+     "coin",
+     56.55
+    ],
+    [
+     "coin",
+     57.86
+    ]
+   ]
+  },
+  {
+   "name": "hard",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_gap",
+      "gap": 510,
+      "gaps": [
+       {
+        "at": [
+         "hard",
+         -0.1
+        ],
+        "gap": 312
+       }
+      ],
+      "head": "The first version",
+      "sub": "Much easier",
+      "subAt": [
+       "easy",
+       -0.2
+      ],
+      "flyAt": 1.2,
+      "flyDur": 2.4,
+      "measureAt": [
+       "hard",
+       0.5
+      ],
+      "tag": "HARDER",
+      "tagSub": "The version he released",
+      "pops": [
+       {
+        "text": "BORING",
+        "at": [
+         "bor",
+         -0.1
+        ],
+        "x": 140,
+        "y": 520,
+        "sub": "His verdict"
+       }
+      ]
+     }
+    ],
+    "seed": 29,
+    "flat": true
+   },
+   "start": 60.14,
+   "dur": 5.07,
+   "cues": {
+    "easy": 0.98,
+    "bor": 2.61,
+    "hard": 3.34,
+    "L_p2_09": -0.0,
+    "E_p2_09": 4.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.98
+    ],
+    [
+     "whoosh1",
+     63.38
+    ],
+    [
+     "tick",
+     62.65
+    ]
+   ]
+  },
+  {
+   "name": "free",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "ad": true,
+      "adAt": [
+       "ad",
+       -0.1
+      ],
+      "big": "FREE",
+      "s": 210,
+      "at": 0.3,
+      "label": "With advertisements inside",
+      "labelS": 44,
+      "labelAt": [
+       "ad",
+       0
+      ],
+      "sub": "\"very common in the Japanese market\"",
+      "subAt": [
+       "jp",
+       -0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "unbox",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": 0.9
+     }
+    ],
+    "seed": 30,
+    "flat": true
+   },
+   "start": 65.21,
+   "dur": 7.0,
+   "cues": {
+    "ad": 1.22,
+    "jp": 4.09,
+    "L_p2_10": -0.0,
+    "E_p2_10": 6.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "pop",
+     65.51
+    ],
+    [
+     "paper",
+     65.21
+    ]
+   ]
+  },
+  {
+   "name": "rel",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "24 May 2013",
+      "title": "FLAPPY BIRD",
+      "s": 150,
+      "sub": "Out on the iPhone",
+      "at": [
+       "fb",
+       -0.2
+      ],
+      "tap": true
+     },
+     {
+      "k": "zphoto",
+      "src": "ip5a",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "24 May 2013",
+      "labAt": 0.35,
+      "out": [
+       "fb",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 31,
+    "flat": true
+   },
+   "start": 72.21,
+   "dur": 5.46,
+   "cues": {
+    "fb": 2.53,
+    "L_p2_11": -0.0,
+    "E_p2_11": 4.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "pop",
+     74.54
+    ],
+    [
+     "paper",
+     72.21
+    ]
+   ]
+  },
+  {
+   "name": "nowhere",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "head": "At first: nowhere",
+      "bars": [
+       {
+        "label": "May",
+        "v": 0.035,
+        "at": 0.3
+       },
+       {
+        "label": "Jun",
+        "v": 0.035,
+        "at": 0.52
+       },
+       {
+        "label": "Jul",
+        "v": 0.035,
+        "at": 0.74
+       },
+       {
+        "label": "Aug",
+        "v": 0.035,
+        "at": 0.96
+       },
+       {
+        "label": "Sep",
+        "v": 0.035,
+        "at": 1.18
+       }
+      ],
+      "out": [
+       "sat",
+       -0.2
+      ]
+     },
+     {
+      "k": "fb_phone",
+      "on": [
+       "sat",
+       -0.2
+      ],
+      "at": [
+       "sat",
+       -0.2
+      ],
+      "bar": "Free Games",
+      "rows": [
+       {
+        "title": "A free game",
+        "at": [
+         "sat",
+         0.2
+        ],
+        "ours": false
+       },
+       {
+        "title": "Another free game",
+        "at": [
+         "sat",
+         0.42000000000000004
+        ],
+        "ours": false
+       },
+       {
+        "title": "One more free game",
+        "at": [
+         "sat",
+         0.64
+        ],
+        "ours": false
+       },
+       {
+        "title": "Flappy Bird",
+        "at": [
+         "sat",
+         0.8600000000000001
+        ],
+        "ours": true
+       },
+       {
+        "title": "A free game",
+        "at": [
+         "sat",
+         1.08
+        ],
+        "ours": false
+       },
+       {
+        "title": "Another free game",
+        "at": [
+         "sat",
+         1.3
+        ],
+        "ours": false
+       },
+       {
+        "title": "One more free game",
+        "at": [
+         "sat",
+         1.52
+        ],
+        "ours": false
+       }
+      ],
+      "head": "In the store",
+      "lines": [
+       {
+        "text": "One of thousands\nof free games",
+        "at": [
+         "th",
+         -0.2
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ip5s2",
+      "at": [
+       "sep",
+       -0.2
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "September 2013",
+      "labAt": [
+       "sep",
+       0.15
+      ],
+      "sub": "An update for iOS 7",
+      "out": [
+       "sat",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 32,
+    "flat": true
+   },
+   "start": 77.67,
+   "dur": 12.204,
+   "cues": {
+    "no": 1.33,
+    "sep": 2.34,
+    "sat": 7.6,
+    "th": 9.54,
+    "L_p2_12": -0.0,
+    "E_p2_12": 1.91,
+    "L_p2_13": 2.31,
+    "E_p2_13": 11.354
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12",
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     77.97
+    ],
+    [
+     "pop",
+     78.57
+    ],
+    [
+     "whoosh1",
+     78.19
+    ],
+    [
+     "pop",
+     78.79
+    ],
+    [
+     "whoosh1",
+     78.41
+    ],
+    [
+     "pop",
+     79.01
+    ],
+    [
+     "whoosh1",
+     78.63
+    ],
+    [
+     "pop",
+     79.23
+    ],
+    [
+     "whoosh1",
+     78.85
+    ],
+    [
+     "pop",
+     79.45
+    ],
+    [
+     "whoosh1",
+     85.07
+    ],
+    [
+     "tick",
+     85.47
+    ],
+    [
+     "tick",
+     85.69
+    ],
+    [
+     "tick",
+     85.91
+    ],
+    [
+     "tick",
+     86.13
+    ],
+    [
+     "tick",
+     86.35
+    ],
+    [
+     "tick",
+     86.57
+    ],
+    [
+     "tick",
+     86.79
+    ],
+    [
+     "paper",
+     79.61
+    ]
+   ]
+  },
+  {
+   "name": "end2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "apl2",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 122,
+    "flat": true
+   },
+   "start": 89.874,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     89.874
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.8,
+   "dur": 6.21,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_01.wav",
+   "text": "In 2013, he built a new game around that bird. By his account, it took two to three days."
+  },
+  {
+   "id": "p2_02",
+   "start": 14.86,
+   "dur": 2.43,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_02.wav",
+   "text": "Its first name was Flap Flap."
+  },
+  {
+   "id": "p2_03",
+   "start": 18.14,
+   "dur": 5.0,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_03.wav",
+   "text": "The idea came from a ping-pong paddle: bouncing a ball on it for as long as you can."
+  },
+  {
+   "id": "p2_04",
+   "start": 23.89,
+   "dur": 4.9,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_04.wav",
+   "text": "The rules fit in one breath. Tap to flap, and do not touch anything."
+  },
+  {
+   "id": "p2_05",
+   "start": 29.54,
+   "dur": 6.24,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_05.wav",
+   "text": "The bird moves to the right on its own. It falls on its own, too. It only rises when you tap the screen."
+  },
+  {
+   "id": "p2_06",
+   "start": 36.63,
+   "dur": 6.89,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_06.wav",
+   "text": "Green pipes come in pairs, with a gap between them. The gap is always the same size. Only its height changes."
+  },
+  {
+   "id": "p2_07",
+   "start": 44.37,
+   "dur": 5.37,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Every pair you pass is one point. Touch a pipe, or the ground, and the game is over."
+  },
+  {
+   "id": "p2_08",
+   "start": 52.19,
+   "dur": 7.0,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_08.wav",
+   "text": "There are four medals. Bronze at 10 points. Silver at 20. Gold at 30. Platinum at 40."
+  },
+  {
+   "id": "p2_09",
+   "start": 60.14,
+   "dur": 4.12,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_09.wav",
+   "text": "The first version was much easier. He found it boring, and made it harder."
+  },
+  {
+   "id": "p2_10",
+   "start": 65.21,
+   "dur": 6.15,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_10.wav",
+   "text": "It was free to download, with advertisements inside it. He called that model \"very common in the Japanese market\"."
+  },
+  {
+   "id": "p2_11",
+   "start": 72.21,
+   "dur": 4.61,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_11.wav",
+   "text": "On the 24th of May 2013, Flappy Bird came out on the iPhone."
+  },
+  {
+   "id": "p2_12",
+   "start": 77.67,
+   "dur": 1.91,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_12.wav",
+   "text": "And at first, it went nowhere."
+  },
+  {
+   "id": "p2_13",
+   "start": 79.98,
+   "dur": 9.044,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p2_13.wav",
+   "text": "In September it got an update for iOS 7, the new version of the iPhone software. Then it sat in the store, like thousands of other free games."
+  }
+ ],
+ "t0": 140.561
+}

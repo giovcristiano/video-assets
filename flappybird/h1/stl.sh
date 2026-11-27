@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # stills of every scene (two frames each: 45% and 88% through) for the parts given, in parallel; then contact sheets rm/out/st/sheet_<part>_<k>.jpg
-cd "$(dirname "$0")/../rm"; . /opt/nvm/nvm.sh; export TMPDIR=/dev/shm/tg/ab/tmp; mkdir -p $TMPDIR; mkdir -p out/st
+cd "$(dirname "$0")/../rm"; . /opt/nvm/nvm.sh; export TMPDIR=/dev/shm/tg/flappy/tmp; mkdir -p $TMPDIR; mkdir -p out/st
 for n in "$@"; do rm -f out/st/RSP${n}_*.jpeg out/st/sheet_${n}_*.jpg
   T=$(python3 -c "
 import json;d=json.load(open('src/rs_p$n.json'))

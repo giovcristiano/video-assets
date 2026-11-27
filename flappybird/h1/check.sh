@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # checks on the finished film + the 720p preview + contact sheets (a frame every 5 s).   bash h1/check.sh
-R=$(cd "$(dirname "$0")/.." && pwd); cd "$R"; F=${F:-rm/out/The_Entire_Story_of_Angry_Birds_1080p_v2.mp4}; PV=${PV:-rm/out/Angry_Birds_v2_preview.mp4}; O=rm/out/chk; mkdir -p $O; rm -f $O/cs_*.jpg
+R=$(cd "$(dirname "$0")/.." && pwd); cd "$R"; F=${F:-The_Entire_Story_of_Flappy_Bird_1080p.mp4}; PV=${PV:-rm/out/Flappy_Bird_full_preview.mp4}; O=rm/out/chk; mkdir -p $O; rm -f $O/cs_*.jpg
 echo "duration $(ffprobe -v error -show_entries format=duration -of csv=p=0 $F) frames $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets,width,height,r_frame_rate -of csv=p=0 $F)"
 (ffmpeg -v error -i $F -f null - 2>&1 | wc -l | sed 's/^/decode errors /') &
 (ffmpeg -hide_banner -i $F -af loudnorm=I=-16:TP=-1:LRA=20:print_format=json -vn -f null - 2>&1 | grep -E '"input_i"|"input_tp"') &

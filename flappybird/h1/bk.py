@@ -62,22 +62,17 @@ def auto_snd(els, mp=None):
         elif k == 'zalert': o += [('sub', _ref(at))] + ([('roll', _ref(e.get('numAt', _shift(at, .5))), _end(e.get('numAt', _shift(at, .5)), 1.1)), ('land', _shift(e.get('numAt', _shift(at, .5)), 1.1))] if e.get('to') is not None else [])
         elif k == 'zchat': o += [('msg', _ref(m['at'])) for m in e.get('msgs', []) if m.get('at') is not None]
         elif k == 'zlist': o += [('tick', _ref(r['at'])) for r in e.get('items', []) if r.get('at') is not None]
-        elif k == 'ab_tower':
-            o += [('pop', _shift(L['at'], .3)) for L in e.get('levels', []) if L.get('at') is not None] + [x for sh in e.get('shots', []) for x in (('whoosh1', _ref(sh['at'])), ('thud', _shift(sh['at'], sh.get('fly', .85))))] + _score(e)
-        elif k == 'ab_bars': o += [x for b in e.get('bars', []) if b.get('at') is not None for x in (('ticks', _ref(b['at']), 5, .09), ('land', _shift(b['at'], .6)))] + [('thud', _ref(b['cut']['at'])) for b in e.get('bars', []) if b.get('cut')] + _score(e)
-        elif k == 'ab_pile': a0 = e.get('at', .4); o += [('ticks', _shift(a0, .3), min(24, e.get('n', 10)), max(.06, e.get('per', .06)))] + ([('shimmer', _ref(e['gold']['at'])), ('land', _shift(e['gold']['at'], .3))] if e.get('gold') else []) + ([('thud', _ref(e['knockOut']['at']))] if e.get('knockOut') else []) + _score(e)
-        elif k == 'ab_arc': o += [('whoosh1', _shift(e['pts'][0]['at'], -.8))] + [('pop', _ref(p['at'])) for p in e.get('pts', [])] + ([('thud', _ref(e['crash']['at']))] if e.get('crash') else []) + _score(e)
-        elif k == 'ab_stars':
-            sa = e.get('starAts') or [_shift(at, .7 + i * .35) for i in range(3)]
-            o += [('ui', _ref(at))] + ([('sub', _shift(at, .3))] if e.get('fail') else [('tick', _ref(a)) for a in sa[:e.get('stars', 3)]])
-            sc = e.get('score')
-            if sc and sc.get('to') is not None: ra = sc.get('at', _shift(at, .6)); o += [('roll', _ref(ra), _end(ra, sc.get('dur', 1.4))), ('land', _shift(ra, sc.get('dur', 1.4)))]
-            o += [('tick', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None]
-        elif k == 'ab_map': o += [('ui', _ref(at))] + [('tick', _ref(i['at'])) for i in e.get('items', []) if i.get('at') is not None][:14]
-        elif k == 'ab_chart': ca = e.get('climbAt', 1.2); o += [('ui', _ref(at)), ('whoosh1', _ref(ca)), ('land', _shift(ca, e.get('dur', 2.2)))] + [('tick', _ref(l['at'])) for l in e.get('lines', []) if l.get('at') is not None]
-        elif k == 'ab_store': ta = e.get('typeAt', .3); o += [('type', _ref(ta), .8, 10)] + [('tick', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None] + [('sub', _ref(r['goneAt'])) for r in e.get('rows', []) if r.get('goneAt') is not None] + [('type', _ref(r['rename']['at']), .9, 12) for r in e.get('rows', []) if r.get('rename')] + [('tick', _ref(l['at'])) for l in e.get('lines', []) if l.get('at') is not None]
-        elif k == 'ab_tag': o += [('whoosh1', _ref(at))] + [('coin' if i == 0 else 'stamp', _ref(p['at'])) for i, p in enumerate(e.get('prices', [])) if p.get('at') is not None]
-        elif k == 'ab_sketch': o += [('paper', _shift(at, -.2)), ('type', _shift(at, .3), .8, 10)] + [('tick', _ref(n['at'])) for n in e.get('notes', []) if n.get('at') is not None]
+        elif k == 'fb_run':
+            o += [('pop', _ref(p['at'])) for p in e.get('pipes', []) if not p.get('hit')] + [x for p in e.get('pipes', []) if p.get('hit') for x in (('thud', _shift(p['at'], -.33)), ('sub', _shift(p['at'], .25)))] + _score(e) + [('tick', _ref(p['at'])) for p in e.get('pops', [])]
+            if e.get('over'): o += [('whoosh1', _shift(e['over'].get('at', 2), .2))] + [('tick', _ref(r['at'])) for r in e['over'].get('rows', []) if r.get('at') is not None]
+        elif k == 'fb_over': o += [('whoosh1', _shift(at, .2))] + [('tick', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None] + ([('stamp', _ref(e['stamp']['at']))] if e.get('stamp') else []) + ([('shimmer', _ref(e['medalAt']))] if e.get('medalAt') is not None else [])
+        elif k == 'fb_bars': o += [x for b in e.get('bars', []) if b.get('at') is not None for x in (('whoosh1', _ref(b['at'])), ('pop', _shift(b['at'], .6)))] + [('thud', _ref(b['cut']['at'])) for b in e.get('bars', []) if b.get('cut')]
+        elif k == 'fb_score': o += _score(e) + ([('pop', _ref(e.get('bigAt', at)))] if e.get('big') else [])
+        elif k == 'fb_medals': o += [('whoosh1', _shift(at, .1))] + [('coin', _ref(r['at'])) for r in e.get('items', []) if r.get('at') is not None]
+        elif k == 'fb_gap': o += [('ui', _ref(e.get('measureAt', .6)))] + [('whoosh1', _ref(m['at'])) for m in e.get('moves', []) + e.get('gaps', [])] + [('tick', _ref(p['at'])) for p in e.get('pops', [])] + ([('thud', _shift(e['flyAt'], .6))] if e.get('bonk') else [])
+        elif k == 'fb_title': o += [('pop', _ref(at))]
+        elif k == 'fb_say': o += [('whoosh1', _ref(at))] + [('type', _ref(l['at']), l.get('dur', 2.4), 14) for l in e.get('lines', [])]
+        elif k == 'fb_phone': o += [('whoosh1', _ref(at))] + ([('ticks', _ref(e.get('climbAt', 1.2)), 8, e.get('dur', 2.2) / 8), ('land', _shift(e.get('climbAt', 1.2), e.get('dur', 2.2)))] if e.get('chart') else []) + [('tick', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None][:12] + [('sub', _ref(r['goneAt'])) for r in e.get('rows', []) if r.get('goneAt') is not None][:2] + [('stamp', _ref(r['blockAt'])) for r in e.get('rows', []) if r.get('blockAt') is not None][:1] + _score(e)
     if mp:
         o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if not p.get('quiet')] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not r.get('quiet')]   # quiet: already on screen from the scene before
     return o
@@ -87,7 +82,7 @@ def B(name, vo, els=(), cues=None, map=None, cam=None, flat=None, snd=(), bg=Non
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)
 def CH(n, title, q, hold=7.0, **kw):
-    return S(f'part{n}', hold=hold, enter='fade', post=.4, comp='ab_chapter', props={'n': n, 'title': title, 'q': q, **kw})
+    return S(f'part{n}', hold=hold, enter='fade', post=.4, comp='fb_chapter', props={'n': n, 'title': title, 'q': q, **kw})
 def shots_json():
     from PIL import Image
     import numpy as np

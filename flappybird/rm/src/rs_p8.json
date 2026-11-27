@@ -1,0 +1,1662 @@
+{
+ "total": 171.686,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 8,
+    "title": "The Name",
+    "q": "Who owns Flappy Bird now?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "name",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "title": "THE NAME",
+      "s": 170,
+      "at": 0.25,
+      "sub": "What he did not hold on to",
+      "subAt": [
+       "n",
+       -0.6
+      ],
+      "tap": true
+     }
+    ],
+    "seed": 102,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 3.92,
+   "cues": {
+    "n": 2.35,
+    "L_p8_01": 0.4,
+    "E_p8_01": 3.07
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_01"
+   ],
+   "snd": [
+    [
+     "pop",
+     7.65
+    ]
+   ]
+  },
+  {
+   "name": "tm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "TRADEMARK",
+      "medal": false,
+      "pw": 1200,
+      "at": [
+       "us",
+       -0.3
+      ],
+      "rows": [
+       {
+        "label": "FILED BY",
+        "v": "GAMETECH HOLDINGS",
+        "s": 44,
+        "at": [
+         "us",
+         0
+        ]
+       },
+       {
+        "label": "THE CLAIM",
+        "v": "ABANDONED",
+        "at": [
+         "ab",
+         0
+        ]
+       },
+       {
+        "label": "NAME NOT USED FOR",
+        "v": "A DECADE",
+        "at": [
+         "dec",
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "uspto",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "The United States trademark office",
+      "labAt": 0.35,
+      "out": [
+       "us",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 103,
+    "flat": true
+   },
+   "start": 11.32,
+   "dur": 12.67,
+   "cues": {
+    "g": 0.86,
+    "us": 2.71,
+    "ab": 6.3,
+    "dec": 10.88,
+    "L_p8_02": 0.0,
+    "E_p8_02": 7.68,
+    "L_p8_03": 8.08,
+    "E_p8_03": 11.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02",
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     13.93
+    ],
+    [
+     "tick",
+     14.03
+    ],
+    [
+     "tick",
+     17.62
+    ],
+    [
+     "tick",
+     22.2
+    ],
+    [
+     "paper",
+     11.32
+    ]
+   ]
+  },
+  {
+   "name": "term",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "12 JANUARY 2024",
+      "titleS": 76,
+      "medal": false,
+      "pw": 1200,
+      "rows": [
+       {
+        "label": "CONTESTED",
+        "v": "NO",
+        "at": [
+         "no",
+         0
+        ],
+        "c": "#ff6a55"
+       },
+       {
+        "label": "HIS TRADEMARK",
+        "v": "FLAPPY BIRD",
+        "at": 0.4
+       }
+      ],
+      "stamp": {
+       "text": "TERMINATED",
+       "at": [
+        "term",
+        0
+       ]
+      }
+     }
+    ],
+    "seed": 104,
+    "flat": true
+   },
+   "start": 23.99,
+   "dur": 7.24,
+   "cues": {
+    "no": 0.18,
+    "d": 1.58,
+    "term": 5.25,
+    "L_p8_04": -0.0,
+    "E_p8_04": 6.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     24.19
+    ],
+    [
+     "tick",
+     24.17
+    ],
+    [
+     "tick",
+     24.39
+    ],
+    [
+     "stamp",
+     29.24
+    ]
+   ]
+  },
+  {
+   "name": "found",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "12 September 2024",
+      "title": "THE FLAPPY BIRD\nFOUNDATION",
+      "s": 96,
+      "top": 210,
+      "at": [
+       "fbf",
+       -0.2
+      ],
+      "sub": "Announces that Flappy Bird is coming back",
+      "subAt": [
+       "back",
+       -0.4
+      ],
+      "my": 790
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_fborg",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "fbf",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 31.23,
+   "dur": 9.04,
+   "cues": {
+    "grp": 2.72,
+    "fbf": 3.85,
+    "back": 7.3,
+    "L_p8_05": -0.0,
+    "E_p8_05": 8.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "pop",
+     34.88
+    ],
+    [
+     "paper",
+     31.23
+    ]
+   ]
+  },
+  {
+   "name": "rights",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_medals",
+      "list": true,
+      "title": "WHAT IT SAID IT HELD",
+      "titleS": 60,
+      "items": [
+       {
+        "m": "gold",
+        "label": "The Flappy Bird rights",
+        "sub": "From Gametech Holdings",
+        "at": [
+         "r",
+         0
+        ]
+       },
+       {
+        "m": "silver",
+        "label": "Piou Piou vs. Cactus",
+        "sub": "The 2011 game, and its developer",
+        "at": [
+         "p",
+         0
+        ]
+       }
+      ],
+      "at": [
+       "r",
+       -0.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_wiki24",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "r",
+       -0.7
+      ]
+     }
+    ],
+    "seed": 106,
+    "flat": true
+   },
+   "start": 40.27,
+   "dur": 7.94,
+   "cues": {
+    "r": 0.66,
+    "p": 3.28,
+    "dev": 5.66,
+    "L_p8_06": 0.0,
+    "E_p8_06": 7.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     40.43
+    ],
+    [
+     "coin",
+     40.93
+    ],
+    [
+     "coin",
+     43.55
+    ],
+    [
+     "paper",
+     40.27
+    ]
+   ]
+  },
+  {
+   "name": "modes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "flock": 26,
+      "over": "New characters, new modes",
+      "score": {
+       "from": 0,
+       "to": 100,
+       "at": [
+        "n",
+        -0.2
+       ],
+       "dur": 1.1
+      },
+      "at": [
+       "n",
+       -0.2
+      ],
+      "label": "PLAYERS IN ONE MODE",
+      "labelAt": [
+       "n",
+       0.5
+      ]
+     }
+    ],
+    "seed": 107,
+    "flat": true
+   },
+   "start": 48.21,
+   "dur": 5.84,
+   "cues": {
+    "n": 3.46,
+    "L_p8_07": 0.0,
+    "E_p8_07": 4.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     51.47,
+     52.57
+    ],
+    [
+     "land",
+     52.57
+    ]
+   ]
+  },
+  {
+   "name": "web3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "mood": "night",
+      "title": "UNLISTED PAGES",
+      "titleS": 76,
+      "medal": false,
+      "pw": 1100,
+      "at": [
+       "un",
+       -0.2
+      ],
+      "rows": [
+       {
+        "label": "THEY MENTIONED",
+        "v": "WEB 3.0",
+        "at": [
+         "w",
+         0
+        ]
+       },
+       {
+        "label": "AND A BLOCKCHAIN",
+        "v": "SOLANA",
+        "at": [
+         "s",
+         0.2
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "btc1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "un",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 108,
+    "flat": true
+   },
+   "start": 54.05,
+   "dur": 8.14,
+   "cues": {
+    "un": 1.62,
+    "w": 4.73,
+    "s": 5.93,
+    "L_p8_08": -0.0,
+    "E_p8_08": 7.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     55.67
+    ],
+    [
+     "tick",
+     58.78
+    ],
+    [
+     "tick",
+     60.18
+    ],
+    [
+     "paper",
+     54.05
+    ]
+   ]
+  },
+  {
+   "name": "post8",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "15 SEPTEMBER 2024",
+      "lines": [
+       {
+        "text": "\"No, I have no related with their game.",
+        "at": [
+         "a",
+         0
+        ],
+        "dur": 2.0
+       },
+       {
+        "text": "I did not sell anything.",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "dur": 1.3
+       },
+       {
+        "text": "I also don't support crypto.\"",
+        "at": [
+         "c",
+         -0.1
+        ],
+        "dur": 1.5
+       }
+      ],
+      "mood": "night",
+      "at": [
+       "a",
+       -0.5
+      ],
+      "s": 60
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_night2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "15 September 2024",
+      "labAt": 0.35,
+      "sub": "His first post since 2017",
+      "out": [
+       "a",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 62.19,
+   "dur": 12.75,
+   "cues": {
+    "a": 5.3,
+    "b": 8.02,
+    "c": 9.71,
+    "L_p8_09": -0.0,
+    "E_p8_09": 4.77,
+    "L_p8_10": 5.27,
+    "E_p8_10": 11.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09",
+    "p8_10"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     66.99
+    ],
+    [
+     "type",
+     67.49,
+     2.0,
+     14
+    ],
+    [
+     "type",
+     70.11,
+     1.3,
+     14
+    ],
+    [
+     "type",
+     71.8,
+     1.5,
+     14
+    ],
+    [
+     "paper",
+     62.19
+    ]
+   ]
+  },
+  {
+   "name": "nft",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "THE REPLY",
+      "medal": false,
+      "pw": 1100,
+      "rows": [
+       {
+        "label": "NFTS",
+        "v": "NEVER",
+        "at": [
+         "n",
+         0
+        ]
+       },
+       {
+        "label": "WEB3 FEATURES",
+        "v": "OPTIONAL",
+        "at": [
+         "o",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 110,
+    "flat": true
+   },
+   "start": 74.94,
+   "dur": 6.72,
+   "cues": {
+    "n": 1.69,
+    "o": 5.23,
+    "L_p8_11": -0.0,
+    "E_p8_11": 5.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     75.14
+    ],
+    [
+     "tick",
+     76.63
+    ],
+    [
+     "tick",
+     80.07
+    ]
+   ]
+  },
+  {
+   "name": "tg",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "mood": "night",
+      "over": "A token to be mined, on the TON blockchain",
+      "overAt": [
+       "ton",
+       -0.2
+      ],
+      "big": "FLAP",
+      "s": 230,
+      "c": "#f8d21e",
+      "at": [
+       "flap",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tg1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "September 2024",
+      "labAt": 0.35,
+      "sub": "The new game opens inside Telegram",
+      "out": [
+       "tg",
+       0.4
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tg2",
+      "at": [
+       "tg",
+       0.4
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "out": [
+       "ton",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 81.66,
+   "dur": 9.35,
+   "cues": {
+    "tg": 3.15,
+    "ton": 5.47,
+    "flap": 7.12,
+    "L_p8_12": -0.0,
+    "E_p8_12": 8.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12"
+   ],
+   "snd": [
+    [
+     "pop",
+     88.68
+    ],
+    [
+     "paper",
+     81.66
+    ],
+    [
+     "paper",
+     85.01
+    ]
+   ]
+  },
+  {
+   "name": "never",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "mood": "night",
+      "mc": "#f8d21e",
+      "noScore": true,
+      "fill": false,
+      "pipes": [
+       {
+        "at": 0.8,
+        "g": 0.5
+       },
+       {
+        "at": [
+         "n",
+         0.5
+        ],
+        "g": 1.0,
+        "hit": true
+       }
+      ],
+      "over": {
+       "title": "NEVER LAUNCHED",
+       "titleS": 76,
+       "titleC": "#ff6a55",
+       "medal": "none",
+       "medalLabel": "TOKEN",
+       "rows": [
+        {
+         "label": "THE TOKEN",
+         "v": "FLAP"
+        },
+        {
+         "label": "MINING ENDED",
+         "v": "APRIL 2025",
+         "s": 46,
+         "at": [
+          "apr",
+          0.2
+         ]
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 112,
+    "flat": true
+   },
+   "start": 91.01,
+   "dur": 7.04,
+   "cues": {
+    "n": 0.69,
+    "apr": 1.86,
+    "L_p8_13": 0.0,
+    "E_p8_13": 4.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_13"
+   ],
+   "snd": [
+    [
+     "pop",
+     91.81
+    ],
+    [
+     "thud",
+     91.87
+    ],
+    [
+     "sub",
+     92.45
+    ],
+    [
+     "whoosh1",
+     93.21
+    ],
+    [
+     "tick",
+     93.07
+    ]
+   ]
+  },
+  {
+   "name": "epic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "29 APRIL 2025",
+      "titleS": 76,
+      "medal": false,
+      "pw": 1200,
+      "at": [
+       "no",
+       -0.5
+      ],
+      "rows": [
+       {
+        "label": "WEB3 FEATURES",
+        "v": "NONE",
+        "at": [
+         "no",
+         0
+        ]
+       },
+       {
+        "label": "OFFICIAL FLAPPY BIRD TOKEN",
+        "v": "NONE",
+        "at": [
+         "tok",
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_fborg2",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "d",
+       1.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "epic1",
+      "at": [
+       "d",
+       1.6
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "29 April 2025",
+      "labAt": [
+       "d",
+       1.95
+      ],
+      "sub": "On Android, through the Epic Games Store",
+      "out": [
+       "no",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 113,
+    "flat": true
+   },
+   "start": 98.05,
+   "dur": 12.91,
+   "cues": {
+    "d": 0.03,
+    "no": 6.58,
+    "warn": 9.2,
+    "tok": 9.97,
+    "L_p8_14": -0.0,
+    "E_p8_14": 12.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_14"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     104.33
+    ],
+    [
+     "tick",
+     104.63
+    ],
+    [
+     "tick",
+     108.02
+    ],
+    [
+     "paper",
+     98.05
+    ],
+    [
+     "paper",
+     99.48
+    ]
+   ]
+  },
+  {
+   "name": "june",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "cap_tg",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "fb_score",
+      "on": [
+       "w",
+       -0.2
+      ],
+      "at": [
+       "w",
+       -0.2
+      ],
+      "mood": "night",
+      "over": "June 2025, on its channel",
+      "big": "WEB3 REBOOT?",
+      "s": 110,
+      "sub": "Talk of on-chain rewards",
+      "c": "#f8d21e"
+     }
+    ],
+    "seed": 114,
+    "flat": true
+   },
+   "start": 110.96,
+   "dur": 8.011,
+   "cues": {
+    "ch": 1.94,
+    "w": 3.74,
+    "L_p8_14b": -0.0,
+    "E_p8_14b": 7.161
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_14b"
+   ],
+   "snd": [
+    [
+     "paper",
+     110.96
+    ],
+    [
+     "pop",
+     114.5
+    ]
+   ]
+  },
+  {
+   "name": "wh",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "db",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "wh1",
+      "at": [
+       "d",
+       -0.3
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "3 September 2026",
+      "labAt": [
+       "d",
+       0.05
+      ],
+      "sub": "The White House puts an arcade on its website"
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_arcade",
+      "at": [
+       "one",
+       -0.2
+      ],
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "eagle2",
+      "at": [
+       "eagle",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Flappy Bill",
+      "labAt": [
+       "eagle",
+       0.15
+      ],
+      "sub": "A bald eagle, carrying a bill"
+     },
+     {
+      "k": "zphoto",
+      "src": "mall1",
+      "at": [
+       "mall",
+       -0.4
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "The National Mall",
+      "labAt": [
+       "mall",
+       -0.05
+      ]
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 118.971,
+   "dur": 14.68,
+   "cues": {
+    "d": 2.37,
+    "one": 7.64,
+    "eagle": 9.87,
+    "mall": 11.97,
+    "L_p8_15": 0.0,
+    "E_p8_15": 13.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     118.971
+    ],
+    [
+     "paper",
+     120.841
+    ],
+    [
+     "paper",
+     126.211
+    ],
+    [
+     "paper",
+     128.441
+    ],
+    [
+     "paper",
+     130.341
+    ]
+   ]
+  },
+  {
+   "name": "tetris",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "tetris",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "A block-stacking game",
+      "labAt": 0.35,
+      "sub": "Removed after The Tetris Company objected"
+     },
+     {
+      "k": "zphoto",
+      "src": "wh2",
+      "at": [
+       "rm",
+       0.9
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 116,
+    "flat": true
+   },
+   "start": 133.651,
+   "dur": 8.99,
+   "cues": {
+    "rm": 2.94,
+    "L_p8_15b": 0.0,
+    "E_p8_15b": 8.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_15b"
+   ],
+   "snd": [
+    [
+     "paper",
+     133.651
+    ],
+    [
+     "paper",
+     137.291
+    ]
+   ]
+  },
+  {
+   "name": "gone8",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "bar": "Search",
+      "rows": [
+       {
+        "title": "Flappy Bird",
+        "sub": ".GEARS Studios",
+        "at": 0,
+        "goneAt": 0
+       }
+      ],
+      "head": "The original",
+      "lines": [
+       {
+        "text": "Still gone",
+        "at": [
+         "still",
+         -0.1
+        ],
+        "c": "#ff6a55"
+       },
+       {
+        "text": "Not in a store\nsince February 2014",
+        "at": [
+         "feb",
+         -0.3
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ip4s",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "still",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 142.641,
+   "dur": 6.21,
+   "cues": {
+    "still": 1.01,
+    "feb": 3.32,
+    "L_p8_16": -0.0,
+    "E_p8_16": 5.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_16"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     142.641
+    ],
+    [
+     "tick",
+     142.641
+    ],
+    [
+     "sub",
+     142.641
+    ],
+    [
+     "paper",
+     142.641
+    ]
+   ]
+  },
+  {
+   "name": "sum",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "noScore": true,
+      "fill": false,
+      "pipes": [
+       {
+        "at": [
+         "two",
+         2.3
+        ],
+        "g": 0.6,
+        "label": "2 or 3 days",
+        "sub": "To make it"
+       },
+       {
+        "at": [
+         "j",
+         2.5
+        ],
+        "g": 0.4,
+        "label": "17 January 2014",
+        "sub": "Number one"
+       },
+       {
+        "at": [
+         "took",
+         0.3
+        ],
+        "g": 1.0,
+        "hit": true
+       }
+      ],
+      "over": {
+       "title": "24 DAYS LATER",
+       "titleS": 76,
+       "medal": "gold",
+       "rows": [
+        {
+         "label": "TAKEN AWAY BY",
+         "v": "ITS MAKER",
+         "s": 50
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 118,
+    "flat": true
+   },
+   "start": 148.851,
+   "dur": 10.69,
+   "cues": {
+    "two": 0.41,
+    "j": 3.3,
+    "d24": 5.29,
+    "took": 7.23,
+    "L_p8_17": -0.0,
+    "E_p8_17": 8.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_17"
+   ],
+   "snd": [
+    [
+     "pop",
+     151.561
+    ],
+    [
+     "pop",
+     154.651
+    ],
+    [
+     "thud",
+     156.051
+    ],
+    [
+     "sub",
+     156.631
+    ],
+    [
+     "whoosh1",
+     151.051
+    ]
+   ]
+  },
+  {
+   "name": "last",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_sun",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "e",
+       -0.2
+      ]
+     },
+     {
+      "k": "fb_score",
+      "on": [
+       "e",
+       -0.2
+      ],
+      "at": [
+       "e",
+       -0.2
+      ],
+      "flock": 26,
+      "flockAt": [
+       "e",
+       -0.2
+      ],
+      "big": "EVERYONE ELSE\nKEEPS TRYING",
+      "s": 100
+     }
+    ],
+    "seed": 119,
+    "flat": true
+   },
+   "start": 159.541,
+   "dur": 4.79,
+   "cues": {
+    "e": 1.96,
+    "L_p8_18": -0.0,
+    "E_p8_18": 3.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     159.541
+    ],
+    [
+     "pop",
+     161.301
+    ]
+   ]
+  },
+  {
+   "name": "subs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "live": true,
+      "over": "Graphics made for this video \u00b7 unofficial, not endorsed by .GEARS",
+      "title": "TROPICGAMES",
+      "s": 130,
+      "top": 280,
+      "at": [
+       "sub",
+       -0.2
+      ],
+      "sub": "Which game next?"
+     }
+    ],
+    "seed": 120,
+    "flat": true
+   },
+   "start": 164.331,
+   "dur": 7.055,
+   "cues": {
+    "sub": 2.42,
+    "L_p8_19": -0.0,
+    "E_p8_19": 5.205
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_19"
+   ],
+   "snd": [
+    [
+     "pop",
+     166.551
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 7.8,
+   "dur": 2.67,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_01.wav",
+   "text": "What he did not hold on to was the name."
+  },
+  {
+   "id": "p8_02",
+   "start": 11.32,
+   "dur": 7.68,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_02.wav",
+   "text": "A company called Gametech Holdings filed with the United States trademark office to have the Flappy Bird trademark declared abandoned."
+  },
+  {
+   "id": "p8_03",
+   "start": 19.4,
+   "dur": 3.74,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_03.wav",
+   "text": "Its lawyers argued that Nguyen had not used the name in a decade."
+  },
+  {
+   "id": "p8_04",
+   "start": 23.99,
+   "dur": 6.19,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_04.wav",
+   "text": "He did not contest it. On the 12th of January 2024, his trademark was terminated."
+  },
+  {
+   "id": "p8_05",
+   "start": 31.23,
+   "dur": 8.19,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_05.wav",
+   "text": "On the 12th of September 2024, a group calling itself the Flappy Bird Foundation announced that Flappy Bird was coming back."
+  },
+  {
+   "id": "p8_06",
+   "start": 40.27,
+   "dur": 7.09,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_06.wav",
+   "text": "It said it had the rights from Gametech. It had also acquired Piou Piou vs. Cactus, and brought in its developer, Kek."
+  },
+  {
+   "id": "p8_07",
+   "start": 48.21,
+   "dur": 4.99,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_07.wav",
+   "text": "It promised new characters and new modes, including one where 100 players compete."
+  },
+  {
+   "id": "p8_08",
+   "start": 54.05,
+   "dur": 7.29,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_08.wav",
+   "text": "Then a researcher found unlisted pages on the foundation's site. They mentioned Web 3.0, and the Solana blockchain."
+  },
+  {
+   "id": "p8_09",
+   "start": 62.19,
+   "dur": 4.77,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_09.wav",
+   "text": "On the 15th of September, Nguyen posted for the first time since 2017."
+  },
+  {
+   "id": "p8_10",
+   "start": 67.46,
+   "dur": 6.33,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_10.wav",
+   "text": "\"No, I have no related with their game. I did not sell anything. I also don't support crypto.\""
+  },
+  {
+   "id": "p8_11",
+   "start": 74.94,
+   "dur": 5.87,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_11.wav",
+   "text": "The developers answered that the game would never have NFTs, and that every Web3 feature would be optional."
+  },
+  {
+   "id": "p8_12",
+   "start": 81.66,
+   "dur": 8.5,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_12.wav",
+   "text": "That same month, the new game opened inside the messaging app Telegram, tied to a blockchain called TON, with a token called FLAP to be mined."
+  },
+  {
+   "id": "p8_13",
+   "start": 91.01,
+   "dur": 4.79,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_13.wav",
+   "text": "The token never launched. In April 2025, the mining ended."
+  },
+  {
+   "id": "p8_14",
+   "start": 98.05,
+   "dur": 12.06,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_14.wav",
+   "text": "On the 29th of April 2025, the new Flappy Bird arrived on Android, through the Epic Games Store, with no Web3 features. The foundation warned that there was no official Flappy Bird token."
+  },
+  {
+   "id": "p8_14b",
+   "start": 110.96,
+   "dur": 7.161,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_14b.wav",
+   "text": "By June 2025, its Telegram channel was sharing talk of a Web3 reboot again, with on-chain rewards."
+  },
+  {
+   "id": "p8_15",
+   "start": 118.971,
+   "dur": 13.93,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_15.wav",
+   "text": "And the copying never stopped. On the 3rd of September 2026, the White House put an arcade on its website. One of its games is Flappy Bill: a bald eagle carrying a bill past the landmarks of the National Mall."
+  },
+  {
+   "id": "p8_15b",
+   "start": 133.651,
+   "dur": 8.24,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_15b.wav",
+   "text": "Another game in that arcade, a block-stacking one, was removed days later, after The Tetris Company said it takes copyright infringement seriously."
+  },
+  {
+   "id": "p8_16",
+   "start": 142.641,
+   "dur": 5.36,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_16.wav",
+   "text": "The original is still gone. It has not been in a store since February 2014."
+  },
+  {
+   "id": "p8_17",
+   "start": 148.851,
+   "dur": 8.04,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_17.wav",
+   "text": "It took two or three days to make. It reached number one on the 17th of January. 24 days later, its maker took it away."
+  },
+  {
+   "id": "p8_18",
+   "start": 159.541,
+   "dur": 3.54,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_18.wav",
+   "text": "He has never put it back. Everyone else keeps trying."
+  },
+  {
+   "id": "p8_19",
+   "start": 164.331,
+   "dur": 5.205,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p8_19.wav",
+   "text": "If you want the entire story of another game, subscribe to TropicGames, and tell us which one."
+  }
+ ],
+ "t0": 788.845
+}

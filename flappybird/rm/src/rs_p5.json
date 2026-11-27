@@ -1,0 +1,815 @@
+{
+ "total": 87.362,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 5,
+    "title": "Gone Forever",
+    "q": "Why would anyone delete it?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "sale",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ip5s2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "s4b",
+      "at": [
+       "so",
+       -0.2
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Phones with the game on them",
+      "labAt": [
+       "so",
+       0.15
+      ],
+      "sub": "Up for sale"
+     }
+    ],
+    "seed": 62,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 6.309,
+   "cues": {
+    "so": 3.7,
+    "L_p5_01": 0.4,
+    "E_p5_01": 5.559
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ],
+    [
+     "paper",
+     10.7
+    ]
+   ]
+  },
+  {
+   "name": "ebay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "head": "On eBay",
+      "sub": "Phones with Flappy Bird installed",
+      "bars": [
+       {
+        "label": "Asking price",
+        "v": 0.05,
+        "val": "$1,499",
+        "sub": "or more",
+        "at": [
+         "a",
+         -0.2
+        ],
+        "vs": 64
+       },
+       {
+        "label": "Bids on some listings",
+        "v": 1.0,
+        "val": "OVER $90,000",
+        "at": [
+         "b",
+         -0.2
+        ],
+        "vs": 64
+       }
+      ],
+      "span": 640,
+      "cx": 1080,
+      "maxH": 500
+     },
+     {
+      "k": "zphoto",
+      "src": "ebay1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "eBay",
+      "labAt": 0.35,
+      "out": [
+       "a",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 63,
+    "flat": true
+   },
+   "start": 13.709,
+   "dur": 11.925,
+   "cues": {
+    "a": 3.52,
+    "b": 8.62,
+    "L_p5_02": 0.0,
+    "E_p5_02": 10.975
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     17.029
+    ],
+    [
+     "pop",
+     17.629
+    ],
+    [
+     "whoosh1",
+     22.129
+    ],
+    [
+     "pop",
+     22.729
+    ],
+    [
+     "paper",
+     13.709
+    ]
+   ]
+  },
+  {
+   "name": "ebay2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "LISTINGS",
+      "medal": false,
+      "pw": 1150,
+      "rows": [
+       {
+        "label": "ON EBAY",
+        "v": "TAKEN DOWN",
+        "c": "#ff6a55",
+        "at": [
+         "down",
+         0.2
+        ]
+       },
+       {
+        "label": "THE RULE, BEFORE A PHONE IS SOLD",
+        "v": "FACTORY RESET",
+        "s": 50,
+        "at": [
+         "rule",
+         0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 64,
+    "flat": true
+   },
+   "start": 25.634,
+   "dur": 7.69,
+   "cues": {
+    "down": 0.41,
+    "rule": 2.0,
+    "L_p5_03": 0.0,
+    "E_p5_03": 6.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     25.834
+    ],
+    [
+     "tick",
+     26.244
+    ],
+    [
+     "tick",
+     28.034
+    ]
+   ]
+  },
+  {
+   "name": "nin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vnnews",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "A theory, reported in Vietnam",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "nin1",
+      "at": [
+       "nin",
+       -0.3
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Nintendo, Kyoto",
+      "labAt": [
+       "nin",
+       0.05
+      ],
+      "sub": "The theory: a legal challenge"
+     },
+     {
+      "k": "zphoto",
+      "src": "nin2",
+      "at": [
+       "den",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Denied",
+      "labAt": [
+       "den",
+       0.15
+      ],
+      "sub": "By a Nintendo spokesman, to The Wall Street Journal"
+     }
+    ],
+    "seed": 65,
+    "flat": true
+   },
+   "start": 33.324,
+   "dur": 9.96,
+   "cues": {
+    "nin": 3.66,
+    "den": 6.4,
+    "L_p5_04": 0.0,
+    "E_p5_04": 9.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     33.324
+    ],
+    [
+     "paper",
+     36.484
+    ],
+    [
+     "paper",
+     39.324
+    ]
+   ]
+  },
+  {
+   "name": "forbes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "forbes",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Forbes",
+      "labAt": 0.35,
+      "sub": "February 2014"
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 43.284,
+   "dur": 3.7,
+   "cues": {
+    "L_p5_05": 0.0,
+    "E_p5_05": 3.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     43.284
+    ]
+   ]
+  },
+  {
+   "name": "q1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "TO FORBES",
+      "lines": [
+       {
+        "text": "\"Flappy Bird was designed to play in a few minutes when you are relaxed.",
+        "at": [
+         "a",
+         0
+        ],
+        "dur": 3.2
+       },
+       {
+        "text": "But it happened to become an addictive product.",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "dur": 2.3
+       },
+       {
+        "text": "I think it has become a problem.\"",
+        "at": [
+         "c",
+         -0.1
+        ],
+        "dur": 1.6
+       }
+      ],
+      "mood": "night",
+      "s": 50
+     }
+    ],
+    "seed": 67,
+    "flat": true
+   },
+   "start": 46.984,
+   "dur": 8.91,
+   "cues": {
+    "a": 0.03,
+    "b": 4.01,
+    "c": 6.55,
+    "L_p5_06": 0.0,
+    "E_p5_06": 8.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     46.984
+    ],
+    [
+     "type",
+     47.014,
+     3.2,
+     14
+    ],
+    [
+     "type",
+     50.894,
+     2.3,
+     14
+    ],
+    [
+     "type",
+     53.434,
+     1.6,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "q2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "TO FORBES",
+      "lines": [
+       {
+        "text": "\"To solve that problem, it's best to take down Flappy Bird.",
+        "at": [
+         "a",
+         0
+        ],
+        "dur": 2.6
+       },
+       {
+        "text": "It's gone forever.\"",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "dur": 1.1
+       }
+      ],
+      "mood": "night",
+      "s": 54
+     }
+    ],
+    "seed": 68,
+    "flat": true
+   },
+   "start": 55.894,
+   "dur": 6.01,
+   "cues": {
+    "a": 0.03,
+    "b": 3.54,
+    "L_p5_07": 0.0,
+    "E_p5_07": 4.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     55.894
+    ],
+    [
+     "type",
+     55.924,
+     2.6,
+     14
+    ],
+    [
+     "type",
+     59.334,
+     1.1,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "sleep",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "wom1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "hadong2",
+      "at": [
+       "once",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 69,
+    "flat": true
+   },
+   "start": 61.904,
+   "dur": 6.49,
+   "cues": {
+    "once": 2.7,
+    "L_p5_08": 0.0,
+    "E_p5_08": 5.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.904
+    ],
+    [
+     "paper",
+     64.104
+    ]
+   ]
+  },
+  {
+   "name": "earn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "bar": "Search",
+      "rows": [
+       {
+        "title": "Flappy Bird",
+        "sub": ".GEARS Studios",
+        "at": 0,
+        "goneAt": 0
+       }
+      ],
+      "head": "After the removal",
+      "lines": [
+       {
+        "text": "Copies already on phones\nkept earning",
+        "at": [
+         "kept",
+         -0.3
+        ]
+       },
+       {
+        "text": "No new downloads",
+        "at": [
+         "no",
+         -0.1
+        ],
+        "c": "#ff6a55"
+       }
+      ]
+     }
+    ],
+    "seed": 70,
+    "flat": true
+   },
+   "start": 68.394,
+   "dur": 6.99,
+   "cues": {
+    "kept": 1.7,
+    "no": 3.91,
+    "L_p5_09": 0.0,
+    "E_p5_09": 6.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     68.394
+    ],
+    [
+     "tick",
+     68.394
+    ],
+    [
+     "sub",
+     68.394
+    ]
+   ]
+  },
+  {
+   "name": "off",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "count": "all",
+      "s0": 0,
+      "vals0": "#1",
+      "vals": [
+       "#1",
+       "#1"
+      ],
+      "fill": false,
+      "pipes": [
+       {
+        "at": 1.0,
+        "g": 0.5
+       },
+       {
+        "at": [
+         "off",
+         0.5
+        ],
+        "g": 0.02,
+        "hit": true
+       }
+      ],
+      "over": {
+       "title": "SWITCHED OFF",
+       "titleC": "#ff6a55",
+       "medal": "gold",
+       "rows": [
+        {
+         "label": "PRICE",
+         "v": "FREE"
+        },
+        {
+         "label": "RANK",
+         "v": "#1"
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 71,
+    "flat": true
+   },
+   "start": 75.384,
+   "dur": 8.078,
+   "cues": {
+    "one": 1.16,
+    "off": 2.39,
+    "L_p5_10": 0.0,
+    "E_p5_10": 5.628
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "pop",
+     76.384
+    ],
+    [
+     "thud",
+     77.944
+    ],
+    [
+     "sub",
+     78.524
+    ],
+    [
+     "whoosh1",
+     77.584
+    ]
+   ]
+  },
+  {
+   "name": "end5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "opera",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 125,
+    "flat": true
+   },
+   "start": 83.462,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     83.462
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 7.8,
+   "dur": 5.159,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_01.wav",
+   "text": "The game still ran on every phone that already had it. So the phones went up for sale."
+  },
+  {
+   "id": "p5_02",
+   "start": 13.709,
+   "dur": 10.975,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_02.wav",
+   "text": "On eBay, sellers offered phones with Flappy Bird installed for 1,499 dollars or more. Some listings drew bids of over 90,000 dollars."
+  },
+  {
+   "id": "p5_03",
+   "start": 25.634,
+   "dur": 6.84,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_03.wav",
+   "text": "eBay took the listings down. Its rules say a smartphone must be restored to factory settings before it is sold."
+  },
+  {
+   "id": "p5_04",
+   "start": 33.324,
+   "dur": 9.21,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_04.wav",
+   "text": "A Vietnamese newspaper reported a theory from a local expert: that Nintendo had made a legal challenge. A Nintendo spokesman denied it to The Wall Street Journal."
+  },
+  {
+   "id": "p5_05",
+   "start": 43.284,
+   "dur": 3.05,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_05.wav",
+   "text": "Then Nguyen explained it himself, to Forbes."
+  },
+  {
+   "id": "p5_06",
+   "start": 46.984,
+   "dur": 8.06,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_06.wav",
+   "text": "\"Flappy Bird was designed to play in a few minutes when you are relaxed. But it happened to become an addictive product. I think it has become a problem.\""
+  },
+  {
+   "id": "p5_07",
+   "start": 55.894,
+   "dur": 4.86,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_07.wav",
+   "text": "\"To solve that problem, it's best to take down Flappy Bird. It's gone forever.\""
+  },
+  {
+   "id": "p5_08",
+   "start": 61.904,
+   "dur": 5.74,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_08.wav",
+   "text": "He said the guilt had been affecting his sleep. And that once the game was down, his conscience was relieved."
+  },
+  {
+   "id": "p5_09",
+   "start": 68.394,
+   "dur": 6.14,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_09.wav",
+   "text": "The copies already on phones kept earning. But from that day, nobody new could download Flappy Bird."
+  },
+  {
+   "id": "p5_10",
+   "start": 75.384,
+   "dur": 5.628,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p5_10.wav",
+   "text": "A free game, at number one, switched off by the only person who could switch it off."
+  }
+ ],
+ "t0": 460.438
+}

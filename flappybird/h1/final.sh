@@ -1,9 +1,9 @@
 #!/usr/bin/env bash
-# The whole Angry Birds film: mix every part, render every part in chunks, join, master, check.   PAR=4 CONC=6 bash h1/final.sh
+# The whole Flappy Bird film: mix every part, render every part in chunks, join, master, check.   PAR=4 CONC=6 bash h1/final.sh
 # Chunks that already exist are kept: delete rm/out/full/p<n> to re-render a part.
 R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; date
-. /opt/nvm/nvm.sh; export TMPDIR=/dev/shm/tg/ab/tmp; mkdir -p $TMPDIR 2>/dev/null; source /workspace/tg/venv/bin/activate 2>/dev/null; export VIDEO_ASSETS=$R
-OUTF=$R/${OUT:-The_Entire_Story_of_Angry_Birds_1080p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8 9}; mkdir -p rm/out/full
+. /opt/nvm/nvm.sh; export TMPDIR=/dev/shm/tg/flappy/tmp; mkdir -p $TMPDIR 2>/dev/null; source /workspace/tg/venv/bin/activate 2>/dev/null; export VIDEO_ASSETS=$R
+OUTF=$R/${OUT:-The_Entire_Story_of_Flappy_Bird_1080p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8}; mkdir -p rm/out/full
 export H1_VOICE=vincent
 for n in $PARTS; do python h1/mixn.py $n > rm/out/full/mix$n.log 2>&1 & done; wait; for n in $PARTS; do tail -1 rm/out/full/mix$n.log; done
 cd rm; node render_par.mjs bundle > out/full/bundle.log 2>&1 || { echo "BUNDLE FAILED"; tail -5 out/full/bundle.log; exit 1; }

@@ -1,0 +1,1246 @@
+{
+ "total": 131.05,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 6,
+    "title": "Sixty a Day",
+    "q": "What fills the gap?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "gap6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_gap",
+      "tag": "THE GAP",
+      "tagSub": "In the store",
+      "measureAt": 0.4,
+      "flyAt": [
+       "not",
+       -0.2
+      ],
+      "flyDur": 2.2,
+      "mx": 300
+     }
+    ],
+    "seed": 72,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 3.67,
+   "cues": {
+    "not": 1.44,
+    "L_p6_01": 0.4,
+    "E_p6_01": 2.82
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.8
+    ]
+   ]
+  },
+  {
+   "name": "cnet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "bar": "Search",
+      "rows": [
+       {
+        "title": "A Flappy copycat",
+        "at": [
+         "seven",
+         -0.2
+        ]
+       },
+       {
+        "title": "A Flappy copycat",
+        "at": [
+         "seven",
+         -0.04000000000000001
+        ]
+       },
+       {
+        "title": "A Flappy copycat",
+        "at": [
+         "seven",
+         0.12
+        ]
+       },
+       {
+        "title": "A Flappy copycat",
+        "at": [
+         "seven",
+         0.27999999999999997
+        ]
+       },
+       {
+        "title": "A Flappy copycat",
+        "at": [
+         "seven",
+         0.44
+        ]
+       },
+       {
+        "title": "A Flappy copycat",
+        "at": [
+         "seven",
+         0.6000000000000001
+        ]
+       },
+       {
+        "title": "Splashy Fish",
+        "sub": "The underwater one",
+        "ic": "#2f8fe0",
+        "at": [
+         "sp",
+         -0.1
+        ]
+       }
+      ],
+      "head": "Two days later",
+      "lines": [
+       {
+        "text": "CNET reviews seven copycats",
+        "at": [
+         "seven",
+         0
+        ]
+       },
+       {
+        "text": "\"pretty bleak\"",
+        "at": [
+         "bleak",
+         -0.1
+        ],
+        "c": "#ff6a55"
+       },
+       {
+        "text": "The closest: Splashy Fish",
+        "at": [
+         "sp",
+         0.2
+        ],
+        "c": "#f8d21e"
+       }
+      ]
+     }
+    ],
+    "seed": 73,
+    "flat": true
+   },
+   "start": 11.07,
+   "dur": 14.2,
+   "cues": {
+    "seven": 2.56,
+    "bleak": 6.52,
+    "sp": 12.18,
+    "L_p6_02": 0.0,
+    "E_p6_02": 7.85,
+    "L_p6_03": 8.25,
+    "E_p6_03": 13.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_02",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     11.07
+    ],
+    [
+     "tick",
+     13.43
+    ],
+    [
+     "tick",
+     13.59
+    ],
+    [
+     "tick",
+     13.75
+    ],
+    [
+     "tick",
+     13.91
+    ],
+    [
+     "tick",
+     14.07
+    ],
+    [
+     "tick",
+     14.23
+    ],
+    [
+     "tick",
+     23.15
+    ]
+   ]
+  },
+  {
+   "name": "sixty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "flock": 18,
+      "flockAt": [
+       "n",
+       -0.3
+      ],
+      "score": {
+       "from": 0,
+       "to": 60,
+       "at": [
+        "n",
+        -0.2
+       ],
+       "dur": 1.2
+      },
+      "at": [
+       "n",
+       -0.2
+      ],
+      "label": "CLONES A DAY",
+      "labelAt": [
+       "n",
+       0.6
+      ],
+      "sub": "Reaching the App Store, on average \u00b7 counted by Pocket Gamer",
+      "subAt": [
+       "n",
+       1.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "apl3",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "avg",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 25.27,
+   "dur": 8.85,
+   "cues": {
+    "avg": 3.07,
+    "n": 4.02,
+    "L_p6_04": -0.0,
+    "E_p6_04": 7.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "roll",
+     29.09,
+     30.29
+    ],
+    [
+     "land",
+     30.29
+    ],
+    [
+     "paper",
+     25.27
+    ]
+   ]
+  },
+  {
+   "name": "third",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "head": "The Guardian counted",
+      "sub": "About one in three",
+      "subAt": [
+       "c",
+       -0.1
+      ],
+      "bars": [
+       {
+        "label": "New iPhone games",
+        "v": 1.0,
+        "val": "293",
+        "at": [
+         "a",
+         -0.1
+        ]
+       },
+       {
+        "label": "Flappy Bird clones",
+        "v": 0.324,
+        "val": "95",
+        "at": [
+         "b",
+         -0.2
+        ],
+        "c": "#f8d21e"
+       }
+      ],
+      "span": 560,
+      "cx": 1120,
+      "maxH": 480
+     }
+    ],
+    "seed": 75,
+    "flat": true
+   },
+   "start": 34.12,
+   "dur": 10.36,
+   "cues": {
+    "a": 3.28,
+    "b": 5.12,
+    "c": 7.86,
+    "L_p6_05": -0.0,
+    "E_p6_05": 9.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     37.3
+    ],
+    [
+     "pop",
+     37.9
+    ],
+    [
+     "whoosh1",
+     39.04
+    ],
+    [
+     "pop",
+     39.64
+    ]
+   ]
+  },
+  {
+   "name": "reject",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "bar": "New submissions",
+      "rows": [
+       {
+        "title": "Flappy ________",
+        "at": 0.3,
+        "blockAt": [
+         "rej",
+         0.2
+        ]
+       },
+       {
+        "title": "Flappy ________",
+        "at": 0.44999999999999996,
+        "blockAt": [
+         "rej",
+         0.45
+        ]
+       },
+       {
+        "title": "Flappy ________",
+        "at": 0.6,
+        "blockAt": [
+         "rej",
+         0.7
+        ]
+       },
+       {
+        "title": "Flappy ________",
+        "at": 0.75,
+        "blockAt": [
+         "rej",
+         0.95
+        ]
+       },
+       {
+        "title": "Flappy ________",
+        "at": 0.8999999999999999,
+        "blockAt": [
+         "rej",
+         1.2
+        ]
+       }
+      ],
+      "head": "Apple and Google",
+      "headAt": 0.2,
+      "lines": [
+       {
+        "text": "Games with \"Flappy\"\nin the name: rejected",
+        "at": [
+         "w",
+         -0.3
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "goog2",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": 0.9
+     }
+    ],
+    "seed": 76,
+    "flat": true
+   },
+   "start": 44.48,
+   "dur": 4.79,
+   "cues": {
+    "rej": 0.84,
+    "w": 2.26,
+    "L_p6_06": -0.0,
+    "E_p6_06": 3.94
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     44.48
+    ],
+    [
+     "tick",
+     44.78
+    ],
+    [
+     "tick",
+     44.93
+    ],
+    [
+     "tick",
+     45.08
+    ],
+    [
+     "tick",
+     45.23
+    ],
+    [
+     "tick",
+     45.38
+    ],
+    [
+     "stamp",
+     45.52
+    ],
+    [
+     "paper",
+     44.48
+    ]
+   ]
+  },
+  {
+   "name": "bert",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sesame",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Sesame Street",
+      "labAt": 0.35,
+      "sub": "Made Flappy Bert"
+     },
+     {
+      "k": "zphoto",
+      "src": "fob",
+      "at": [
+       "band",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Fall Out Boy",
+      "labAt": [
+       "band",
+       0.15
+      ],
+      "sub": "Made Fall Out Bird"
+     }
+    ],
+    "seed": 77,
+    "flat": true
+   },
+   "start": 49.27,
+   "dur": 5.91,
+   "cues": {
+    "band": 2.45,
+    "L_p6_07": 0.0,
+    "E_p6_07": 5.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     49.27
+    ],
+    [
+     "paper",
+     51.32
+    ]
+   ]
+  },
+  {
+   "name": "tom",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_medals",
+      "list": true,
+      "title": "EVERYONE MADE ONE",
+      "titleS": 60,
+      "items": [
+       {
+        "label": "Flappy Bert",
+        "sub": "Sesame Street",
+        "at": 0.2
+       },
+       {
+        "label": "Fall Out Bird",
+        "sub": "Fall Out Boy",
+        "at": 0.5
+       },
+       {
+        "label": "Flappy Tom",
+        "sub": "A mini-game in My Talking Tom",
+        "m": "gold",
+        "at": [
+         "t",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 78,
+    "flat": true
+   },
+   "start": 55.18,
+   "dur": 5.12,
+   "cues": {
+    "t": 3.34,
+    "L_p6_07b": -0.0,
+    "E_p6_07b": 4.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07b"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     55.28
+    ],
+    [
+     "coin",
+     55.38
+    ],
+    [
+     "coin",
+     55.68
+    ],
+    [
+     "coin",
+     58.42
+    ]
+   ]
+  },
+  {
+   "name": "malware",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "mood": "night",
+      "title": "WARNING",
+      "titleC": "#ff6a55",
+      "medal": false,
+      "pw": 1200,
+      "at": [
+       "mal",
+       -1.0
+      ],
+      "rows": [
+       {
+        "label": "COPIES ON ALTERNATIVE ANDROID STORES",
+        "v": "MALWARE",
+        "at": [
+         "mal",
+         0
+        ],
+        "c": "#ff6a55"
+       },
+       {
+        "label": "ON THE PHONE BILL",
+        "v": "UNAUTHORISED\nCHARGES",
+        "s": 44,
+        "at": [
+         "bill",
+         -0.6
+        ]
+       }
+      ],
+      "ph": 470
+     },
+     {
+      "k": "zphoto",
+      "src": "lawn1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "mal",
+       -1.1
+      ]
+     }
+    ],
+    "seed": 79,
+    "flat": true
+   },
+   "start": 60.3,
+   "dur": 8.92,
+   "cues": {
+    "mal": 4.21,
+    "bill": 7.35,
+    "L_p6_08": -0.0,
+    "E_p6_08": 8.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     63.71
+    ],
+    [
+     "tick",
+     64.51
+    ],
+    [
+     "tick",
+     67.05
+    ],
+    [
+     "paper",
+     60.3
+    ]
+   ]
+  },
+  {
+   "name": "code",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hoc1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "February 2014",
+      "labAt": 0.35,
+      "sub": "Code.org publishes lessons \u00b7 an Hour of Code class, pictured that year"
+     },
+     {
+      "k": "zphoto",
+      "src": "hoc2",
+      "at": [
+       "they",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Make your own Flappy Bird clone",
+      "labAt": [
+       "they",
+       0.15
+      ]
+     }
+    ],
+    "seed": 80,
+    "flat": true
+   },
+   "start": 69.22,
+   "dur": 9.14,
+   "cues": {
+    "les": 4.6,
+    "they": 5.84,
+    "L_p6_09": 0.0,
+    "E_p6_09": 8.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     69.22
+    ],
+    [
+     "paper",
+     74.66
+    ]
+   ]
+  },
+  {
+   "name": "lolli",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "lawn2",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Google hid one inside Android",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "lol1",
+      "at": [
+       "in",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Android Lollipop",
+      "labAt": [
+       "in",
+       0.15
+      ],
+      "sub": "A secret game: a robot flying between lollipops"
+     }
+    ],
+    "seed": 81,
+    "flat": true
+   },
+   "start": 78.36,
+   "dur": 9.24,
+   "cues": {
+    "in": 2.75,
+    "robot": 5.24,
+    "L_p6_10": 0.0,
+    "E_p6_10": 8.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     78.36
+    ],
+    [
+     "paper",
+     80.71
+    ]
+   ]
+  },
+  {
+   "name": "six",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "mood": "night",
+      "flock": 6,
+      "big": "6",
+      "s": 260,
+      "at": [
+       "n",
+       0
+      ],
+      "label": "PLAYERS AT ONCE",
+      "sub": "In the next version of Android",
+      "over": "The secret game"
+     }
+    ],
+    "seed": 82,
+    "flat": true
+   },
+   "start": 87.6,
+   "dur": 3.95,
+   "cues": {
+    "n": 0.99,
+    "L_p6_11": 0.0,
+    "E_p6_11": 3.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "pop",
+     88.59
+    ]
+   ]
+  },
+  {
+   "name": "doodle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "goog1",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "New Year's Eve 2014",
+      "labAt": 0.35,
+      "sub": "A Google Doodle of the most searched things of the year"
+     },
+     {
+      "k": "zphoto",
+      "src": "wc",
+      "at": [
+       "wc",
+       -0.2
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "The World Cup",
+      "labAt": [
+       "wc",
+       0.15
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ice",
+      "at": [
+       "ice",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "The Ice Bucket Challenge",
+      "labAt": [
+       "ice",
+       0.15
+      ]
+     }
+    ],
+    "seed": 83,
+    "flat": true
+   },
+   "start": 91.55,
+   "dur": 10.02,
+   "cues": {
+    "wc": 6.94,
+    "ice": 7.93,
+    "L_p6_12": 0.0,
+    "E_p6_12": 9.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.55
+    ],
+    [
+     "paper",
+     98.09
+    ],
+    [
+     "paper",
+     99.08
+    ]
+   ]
+  },
+  {
+   "name": "seth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "snes",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "2016",
+      "labAt": 0.35,
+      "sub": "Rebuilt inside Super Mario World, by injecting code"
+     }
+    ],
+    "seed": 84,
+    "flat": true
+   },
+   "start": 101.57,
+   "dur": 8.98,
+   "cues": {
+    "L_p6_13": 0.0,
+    "E_p6_13": 8.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     101.57
+    ]
+   ]
+  },
+  {
+   "name": "drg",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "mood": "night",
+      "over": "Deep Rock Galactic, 2023",
+      "title": "JETTY BOOT",
+      "s": 150,
+      "sub": "A Flappy Bird parody, on an arcade cabinet in its bar",
+      "at": [
+       "on",
+       -0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "arc1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "on",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 85,
+    "flat": true
+   },
+   "start": 110.55,
+   "dur": 10.36,
+   "cues": {
+    "on": 5.98,
+    "j": 8.58,
+    "L_p6_14": 0.0,
+    "E_p6_14": 9.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_14"
+   ],
+   "snd": [
+    [
+     "pop",
+     116.33
+    ],
+    [
+     "paper",
+     110.55
+    ]
+   ]
+  },
+  {
+   "name": "genre",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "flock": 24,
+      "big": "A GENRE",
+      "s": 170,
+      "at": [
+       "g",
+       -0.2
+      ],
+      "over": "One small game, made in a few days"
+     }
+    ],
+    "seed": 86,
+    "flat": true
+   },
+   "start": 120.91,
+   "dur": 6.24,
+   "cues": {
+    "g": 3.67,
+    "L_p6_15": 0.0,
+    "E_p6_15": 4.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_15"
+   ],
+   "snd": [
+    [
+     "pop",
+     124.38
+    ]
+   ]
+  },
+  {
+   "name": "end6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "arc2",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 126,
+    "flat": true
+   },
+   "start": 127.15,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     127.15
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 7.8,
+   "dur": 2.42,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_01.wav",
+   "text": "The gap in the store did not stay empty."
+  },
+  {
+   "id": "p6_02",
+   "start": 11.07,
+   "dur": 7.85,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_02.wav",
+   "text": "Two days after the removal, CNET reviewed seven Flappy copycats for the iPhone. It called the options \"pretty bleak\"."
+  },
+  {
+   "id": "p6_03",
+   "start": 19.32,
+   "dur": 5.1,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_03.wav",
+   "text": "The closest to the real thing, it said, was an underwater one. Splashy Fish."
+  },
+  {
+   "id": "p6_04",
+   "start": 25.27,
+   "dur": 7.9,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_04.wav",
+   "text": "The website Pocket Gamer counted the new arrivals. On average, 60 Flappy Bird clones were reaching the App Store every day."
+  },
+  {
+   "id": "p6_05",
+   "start": 34.12,
+   "dur": 9.41,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_05.wav",
+   "text": "A reporter at The Guardian went through the new iPhone games. Out of 293, 95 were Flappy Bird clones. About one in three."
+  },
+  {
+   "id": "p6_06",
+   "start": 44.48,
+   "dur": 3.94,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_06.wav",
+   "text": "Apple and Google began rejecting games with the word Flappy in the name."
+  },
+  {
+   "id": "p6_07",
+   "start": 49.27,
+   "dur": 5.16,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_07.wav",
+   "text": "Sesame Street made Flappy Bert. The band Fall Out Boy made Fall Out Bird."
+  },
+  {
+   "id": "p6_07b",
+   "start": 55.18,
+   "dur": 4.27,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_07b.wav",
+   "text": "The hit game My Talking Tom added a mini-game called Flappy Tom."
+  },
+  {
+   "id": "p6_08",
+   "start": 60.3,
+   "dur": 8.07,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_08.wav",
+   "text": "Security researchers warned that some copies on alternative Android stores contained malware, which could put unauthorised charges on a phone bill."
+  },
+  {
+   "id": "p6_09",
+   "start": 69.22,
+   "dur": 8.39,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_09.wav",
+   "text": "In February 2014, the education charity Code.org published a set of lessons. They let students make their own Flappy Bird clone."
+  },
+  {
+   "id": "p6_10",
+   "start": 78.36,
+   "dur": 8.49,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Google hid one inside Android itself. In Android Lollipop, a secret game has a small robot flying between giant lollipops."
+  },
+  {
+   "id": "p6_11",
+   "start": 87.6,
+   "dur": 3.1,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_11.wav",
+   "text": "The next version let up to 6 people play it at once."
+  },
+  {
+   "id": "p6_12",
+   "start": 91.55,
+   "dur": 9.27,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_12.wav",
+   "text": "And on New Year's Eve 2014, a Google Doodle listed Flappy Bird among the most searched things of the year, beside the World Cup and the Ice Bucket Challenge."
+  },
+  {
+   "id": "p6_13",
+   "start": 101.57,
+   "dur": 8.23,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_13.wav",
+   "text": "In 2016, a streamer called SethBling even rebuilt it inside Super Mario World, by injecting code into the old game."
+  },
+  {
+   "id": "p6_14",
+   "start": 110.55,
+   "dur": 9.51,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_14.wav",
+   "text": "And in 2023, the mining game Deep Rock Galactic put an arcade cabinet in its bar. The game on it is a Flappy Bird parody, called Jetty Boot."
+  },
+  {
+   "id": "p6_15",
+   "start": 120.91,
+   "dur": 4.99,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p6_15.wav",
+   "text": "One small game, made in a few days, had turned into a genre of its own."
+  }
+ ],
+ "t0": 547.8
+}

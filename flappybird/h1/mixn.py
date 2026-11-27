@@ -1,5 +1,5 @@
-"""Mix one part of the Angry Birds film:  H1_VOICE=vincent python3 h1/mixn.py <part>
-Music: three original beds generated for this film on Gio's ElevenLabs account (eleven_music_v2_5, 60 s each): music/ab_bed, ab_rise, ab_tense (filtered copies of music/raw/*).
+"""Mix one part of the Flappy Bird film:  H1_VOICE=vincent python3 h1/mixn.py <part>
+Music: four original beds generated for this film on Gio's ElevenLabs account (eleven_music_v2_5, 170 s each): music/fb_main, fb_rise, fb_tense, fb_soft (filtered copies of music/raw/*).
 One bed per part, in crossfaded passes, about 20 dB under the voice (MUSIC_TRIM -4.84). Sounds: the tags h1/bk.py writes for each device."""
 import os, sys
 PN = int(sys.argv[1]); os.environ['H1_TL'] = f'rs_p{PN}'; os.environ.setdefault('MUSIC_TRIM', '-4.84')
@@ -7,8 +7,8 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mixlib
 from mixlib import *
 mixlib.MUS = mixlib.ROOT + '/music/'
-BEDS = {1: 'ab_bed', 2: 'ab_bed', 3: 'ab_rise', 4: 'ab_rise', 5: 'ab_bed', 6: 'ab_tense', 7: 'ab_rise', 8: 'ab_tense', 9: 'ab_bed'}
-BED = BEDS[PN]; LEN = 60; scs = TL['scenes']; ci = next(i for i, s in enumerate(scs) if s['comp'] == 'ab_chapter'); ch = scs[ci]; first = scs[ci + 1]
+BEDS = {1: 'fb_main', 2: 'fb_main', 3: 'fb_rise', 4: 'fb_tense', 5: 'fb_soft', 6: 'fb_rise', 7: 'fb_soft', 8: 'fb_tense'}
+BED = BEDS[PN]; LEN = 168; scs = TL['scenes']; ci = next(i for i, s in enumerate(scs) if s['comp'] == 'fb_chapter'); ch = scs[ci]; first = scs[ci + 1]
 for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .5, .5)
 def passes(a, end, k0=0):
     k = k0

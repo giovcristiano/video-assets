@@ -27,7 +27,7 @@ export const mkPart = (TL, {fadeIn = true} = {}) => () => {
       const mv = nx && ['rise', 'drop', 'side', 'zoom'].includes(nx.enter) ? nx.enter : null; const ov = mv ? Math.round(OV * fps) : 0;
       return <Sequence key={i} from={a} durationInFrames={Math.max(1, b - a + ov)}><Host sc={s} hasExit={mv} T0={TL.t0 || 0}/></Sequence>;
     })}
-    <AbsoluteFill style={{pointerEvents: 'none', background: 'radial-gradient(ellipse 85% 80% at 50% 50%, transparent 60%, rgba(0,0,0,.55) 100%)'}}/>
+    <AbsoluteFill style={{pointerEvents: 'none', background: 'radial-gradient(ellipse 85% 80% at 50% 50%, transparent 66%, rgba(0,0,0,.26) 100%)'}}/>
     <AbsoluteFill style={{pointerEvents: 'none', opacity: .045, mixBlendMode: 'overlay'}}><Img src={staticFile(`grain/g${f % 6}.png`)} style={{width: '100%', height: '100%'}}/></AbsoluteFill>
     {fadeIn && <AbsoluteFill style={{background: '#000', opacity: 1 - seg(T, 0, .5), pointerEvents: 'none'}}/>}
   </AbsoluteFill>;
