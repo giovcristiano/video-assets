@@ -25,31 +25,31 @@ BA = 'TPUvHtUq2mc'; src(BA, "Clash Royale: BANDIT'S BATTLE SKILLS! (New Legendar
 CC = '1GLcCCzx8Og'; src(CC, 'Who Will Be Crowned the World Champion? - Clash Royale CCGS World Finals', '2017-11-14')
 SR = '_6iuFQTXC84'; src(SR, 'SergioRamos:) Becomes the Clash Royale World Champion!! - CCGS World Finals', '2017-12')
 # ---- cold open
-C('c_match', FL, 100, 7.4, 'phone', TAB);            P(0, 'match', 'c_match')
+# dropped 28 Nov 2026 (keep the mix): C('c_match', FL, 100, 7.4, 'phone', TAB)
 C('c_title', LS, 30, 5.0);                           P(0, 'title', 'c_title', after='ls_b10', label='The Entire Story of Clash Royale', ls=84, labAt=.6)
 # ---- 1
 C('c_duel', FL, 27, 6.8);                            P(1, 'duel', 'c_duel', label='A duel in real time', ls=64, labAt=2.0)
 C('c_coc', LS, 12, 6.9);                             P(1, 'coc', 'c_coc', 1.4, after='ka_tower5')
 C('c_old', FL, 40, 7.9, 'phone', TAB);               P(1, 'old', 'c_old', after='ka_king47')
-C('c_phone', FL, 110, 5.0, 'phone', TAB, cx=640);    P(1, 'phone', 'c_phone', 3.0, label='Made for a phone', sub='Held upright, in one hand', lx=1130, ly=470, labAt=4.4)
+C('c_phone', FL, 110, 5.0, 'phone', TAB, cx=640);    P(1, 'phone', 'c_phone', 3.9, label='Made for a phone', sub='Held upright, in one hand', lx=1130, ly=470, labAt=4.6)
 # ---- 2
 C('c_whole', FL, 84, 5.4);                           P(2, 'whole', 'c_whole', 0, 4.0)
-C('c_elixir', FL, 112, 7.2, 'phone', TAB);           P(2, 'elixir', 'c_elixir')
-C('c_crown', FL, 222.5, 7.0);                        P(2, 'crown', 'c_crown')
-C('c_clock', FL, 196.5, 6.2, 'phone', TAB);          P(2, 'clock', 'c_clock', 0, 5.3)
+# dropped 28 Nov 2026 (keep the mix): C('c_elixir', FL, 112, 7.2, 'phone', TAB)
+# dropped 28 Nov 2026 (keep the mix): C('c_crown', FL, 222.5, 7.0)
+C('c_clock', FL, 196.5, 6.2, 'phone', TAB);          P(2, 'clock', 'c_clock', 5.4)
 C('c_chest', EA, 15.3, 4.6);                         P(2, 'chest', 'c_chest', 0, 3.9, after='ls_heist')
-C('c_world', GL, 1.0, 9.0);                          P(2, 'world', 'c_world')
+# dropped 28 Nov 2026 (keep the mix): C('c_world', GL, 1.0, 9.0)
 # ---- 3
-C('c_march', LS, 6, 4.3);                            P(3, 'march', 'c_march', 4.7, 8.3)
-C('c_bil1', EW, 12, 4.2);                            P(3, 'billion', 'c_bil1', 2.0, 5.4)
+C('c_march', LS, 6, 4.3);                            P(3, 'march', 'c_march', 5.0, 8.3)
+C('c_bil1', EW, 12, 4.2);                            P(3, 'billion', 'c_bil1', 2.6, 5.6)
 C('c_bil2', TO, 78, 5.0);                             P(3, 'billion', 'c_bil2', 8.9)
-C('c_tencent', FL, 119, 4.4);                        P(3, 'tencent', 'c_tencent', 7.9, 11.6)
+C('c_tencent', FL, 119, 4.4);                        P(3, 'tencent', 'c_tencent', 7.9, 10.9)
 C('c_y16a', EW, 6, 6.9);                             P(3, 'y2016', 'c_y16a', 0, 6.0, after='ka_rock')
 C('c_y16b', LS, 19, 5.4);                            P(3, 'y2016', 'c_y16b', 8.0, 12.8)
-C('c_y17', MKN, 40.5, 5.6);                          P(3, 'y2017', 'c_y17', 12.4)
-C('c_sport', CC, 0, 5.0);                            P(3, 'sport', 'c_sport', 0, 4.1, after='crl')
+C('c_y17', MKN, 40.5, 5.6);                          P(3, 'y2017', 'c_y17', 13.4)
+# dropped 28 Nov 2026 (keep the mix): C('c_sport', CC, 0, 5.0)
 # ---- 4
-C('c_hel', TO, 3, 5.2) ;                             P(4, 'hel', 'c_hel', 0, 4.3, after='helsinki2')
+# dropped 28 Nov 2026 (keep the mix): C('c_hel', TO, 3, 5.2)
 C('c_open', JU, 12, 4.2);                            P(4, 'open', 'c_open', 4.5, 7.7, after='players2')
 C('c_london', SR, 5.5, 4.6);                         P(4, 'london', 'c_london', 4.4, after='copperbox2')
 
@@ -87,22 +87,22 @@ src('fk_160290', 'Vikings_LoadingScreen', '2026', 'Supercell fan kit'); src('fk_
 TVR = [1230, 1080, 690, 0]     # TV Royale: a presenter stands on the left third. Only the game picture on the right is used.
 WFC = [950, 1080, 0, 0]       # the 2017 broadcast: the match is the left half, the players' cameras the right. Only the match is used.
 C('c_july', HER, 20.3, 4.3, 'frame', TVR, h=940);                        P(0, 'july', 'c_july', 0, 3.8, after='ka_evergreen')
-C('c_july2', HER, 27.6, 4.0, 'frame', TVR, h=940);                        P(0, 'july', 'c_july2', 6.2)
+C('c_july2', HER, 28.1, 4.0, 'frame', TVR, h=940);                        P(0, 'july', 'c_july2', 6.5)
 # ---- 4 (the rest)
-C('c_crl', WF1, 22, 5.0, 'frame', WFC, h=1000);                             P(4, 'crl', 'c_crl', 0, 4.4, after='crl')
-C('c_qual', WF1, 4, 4.6, 'frame', WFC, h=1000);      P(4, 'qual', 'c_qual', 0, 4.0)
-C('c_clubs', WF0, 1, 4.4);                           P(4, 'clubs', 'c_clubs', 7.8)
+C('c_crl', WF1, 22, 5.0, 'frame', WFC, h=1000);                             P(4, 'crl', 'c_crl', 0, 4.4, after='crl', label='The Clash Royale League', labAt=1.3)
+# dropped 28 Nov 2026 (keep the mix): C('c_qual', WF1, 4, 4.6, 'frame', WFC, h=1000)
+# dropped 28 Nov 2026 (keep the mix): C('c_clubs', WF0, 1, 4.4)
 # ---- 5
 C('c_adds1', CWA, 10, 3.6);                          P(5, 'adds', 'c_adds1', 0, 3.0, after='ka_heal')
 C('c_adds2', PR, 22, 4.2);                         P(5, 'adds', 'c_adds2', 6.4, 10.0)
 C('c_cw2', CW2, 5, 4.2);                             P(5, 'cw2', 'c_cw2', 0, 3.6, after='ls_cw2')
-C('c_three', HEI, 32, 3.7);                          P(5, 'three', 'c_three', 6.7)
+# dropped 28 Nov 2026 (keep the mix): C('c_three', HEI, 32, 3.7)
 C('c_hard', GOB, 17, 6.9);                           P(5, 'hard', 'c_hard', label='Years, or money', ls=64, labAt=4.0)
 # ---- 6
 C('c_max', CHA, 2, 4.6);                             P(6, 'max', 'c_max', 6.5, 10.5)
 C('c_champ', CHA, 44, 3.7);                          P(6, 'champ', 'c_champ', 0, 3.1, after='ls_champions')
 C('c_losers', LOS, 1.2, 4.1);                         P(6, 'losers', 'c_losers', 0, 3.5, after='ls_books')
-C('c_pass3', LOS, 41.5, 4.6);                        P(6, 'pass3', 'c_pass3', 7.8)
+# dropped 28 Nov 2026 (keep the mix): C('c_pass3', LOS, 41.5, 4.6)
 C('c_less', LOS, 24, 7.7);                           P(6, 'less', 'c_less', after='ls_pekka', b=.6)
 C('c_feb23', LOS, 37.4, 3.7);                         P(6, 'feb23', 'c_feb23', 0, 3.2)
 C('c_next1', MON, 56.5, 6.7);                        P(6, 'next', 'c_next1', 0, 6.1, after='ls_bone')
@@ -110,37 +110,56 @@ C('c_next2', EVO, 42, 4.1);                          P(6, 'next', 'c_next2', 6.1
 # ---- 7
 C('c_evo', EVO, 2, 6.6);                             P(7, 'evo', 'c_evo', 0, 6.0, after='ls_evo2')
 C('c_rates', EVR, 30, 6.0);                          P(7, 'rates', 'c_rates', after='ls_shock', b=.6)
-C('c_double', EVO, 76.5, 4.0);                       P(7, 'double', 'c_double', 4.4, 7.8)
+C('c_double', EVO, 76.5, 4.0);                       P(7, 'double', 'c_double', 0, 3.0, after='ka_exe')
 C('c_viral1', FRE, 9.0, 4.7);                         P(7, 'viral', 'c_viral1', 0, 4.1, after='ka_archer')
 C('c_viral2', EVO, 81, 5.2);                         P(7, 'viral', 'c_viral2', 4.1, 8.7, after='ka_gbarrel')
 C('c_lucky', LUC, 12.6, 5.1, 'frame', TVR, h=940);                         P(7, 'lucky', 'c_lucky', 1.9)
 C('c_gqj1', GQA, 23, 5.6);                           P(7, 'gqj', 'c_gqj1', 0, 5.0, after='ka_gqj_day', label="Goblin Queen's Journey, June 2024", sub='Followed by a dip in monthly players')
 C('c_gqj2', GQB, 6, 4.4);                            P(7, 'gqj', 'c_gqj2', 5.0, after='ka_gqj_night')
 C('c_mk', MKE, 6, 7.1);                              P(7, 'mk', 'c_mk', 0, 6.5, after='ka_mk')
-C('c_hel24', SUP, 1.0, 3.9);                         P(7, 'hel24', 'c_hel24', 6.2, 9.5)
+C('c_hel24', SUP, 1.0, 3.9);                         P(7, 'hel24', 'c_hel24', 6.6, 9.6)
 # ---- 8
 C('c_song', BOL, .5, 7.9);                           P(8, 'song', 'c_song', 0, 7.4, after='roses2')
-C('c_timers', LUC, 20.2, 4.2, 'frame', TVR, h=940);                          P(8, 'timers', 'c_timers', 7.0, 10.6)
+C('c_timers', LUC, 20.2, 4.2, 'frame', TVR, h=940);                          P(8, 'timers', 'c_timers', 7.4, 10.6)
 C('c_shopgone', FRE, 3.2, 4.6);                      P(8, 'shopgone', 'c_shopgone', 3.2)
 C('c_merge', MT, .3, 6.4, 'frame', TVR, h=940);                          P(8, 'merge', 'c_merge', 3.5, after='ka_riders')
-C('c_july8', BB, 1, 4.7);                            P(8, 'july', 'c_july8', 8.6)
+C('c_july8', BB, 1, 4.7);                            P(8, 'july', 'c_july8', 9.0)
 C('c_sept', FUR, 4, 4.1);                            P(8, 'sept', 'c_sept', 6.9)
-C('c_year', RUN, 28.5, 4.6);                         P(8, 'year', 'c_year', 3.4, 7.5)
-C('c_atl', ATL, 0, 4.95);                             P(8, 'atl', 'c_atl', 1.7, 6.2, after='gwcc')
+# dropped 28 Nov 2026 (keep the mix): C('c_year', RUN, 28.5, 4.6)
+C('c_atl', ATL, 0, 4.95);                             P(8, 'atl', 'c_atl', 3.2, 6.2, after='gwcc')
 # ---- 9
 C('c_top', NML, 1, 6.1);                             P(9, 'top', 'c_top', after='ka_ultima')
 C('c_ten1', HBA, 2, 6.5);                          P(9, 'ten', 'c_ten1', 0, 6.0, after='ls_b10')
-C('c_ten2', HBA, 30, 3.9);                           P(9, 'ten', 'c_ten2', 8.2, 11.6)
+C('c_ten2', HBA, 30, 3.9);                           P(9, 'ten', 'c_ten2', 8.6, 11.6)
 C('c_villains', HER, .2, 3.6);                        P(9, 'villains', 'c_villains', 1.8, 4.8)
 C('c_chaos1', KH, 2, 4.4);                           P(9, 'chaos', 'c_chaos1', 0, 3.9, after='ka_hunter')
 C('c_chaos2', KH, 27.5, 6.1);                          P(9, 'chaos', 'c_chaos2', 3.9, after='ls_chaos', label='Chaos mode, March 2026', sub='One of the most played temporary modes the game has had')
 C('c_s89', 'fk_160290', 2, 5.1, 'phone');            P(9, 's89', 'c_s89', after='ls_comp')
-C('c_still', 'fk_163127', 8.0, 8.2, 'phone');          P(9, 'still', 'c_still', label='Still three towers', lx=1330, ly=470, labAt=1.3)
+# dropped 28 Nov 2026 (keep the mix): C('c_still', 'fk_163127', 8.0, 8.2, 'phone')
+
+# ---- keep the mix (Gio, 28 Nov 2026: "not JUST game footage like KEEP some stills as well and some drawings"). Clips that hid a real photograph or a number
+# the narrator says were dropped or moved (see NOTES.md); these replace only fan-kit stills and drawn filler, or play behind a device.
+C('c_know', FL, 228.3, 4.2);                          P(1, 'know', 'c_know', 3.5)
+C('c_drop', FL, 140, 8.2, 'phone', TAB);              P(2, 'drop', 'c_drop')
+C('c_troph', FL, 223, 4.9);                           P(2, 'troph', 'c_troph')
+C('c_meta', FL, 156, 6.9, 'phone', TAB);              P(5, 'meta', 'c_meta', 0.7)
+C('c_revolt', LOS, 13.6, 4.6);                        P(0, 'revolt', 'c_revolt', 0, after='ls_treasure')       # behind the emote bubble
+C('c_low', LS, 40.5, 4.1);                            P(0, 'low', 'c_low', 0, 3.6, after='ls_shock')
+C('c_merge0', MT, 7.0, 3.9, 'frame', TVR, h=940);     P(8, 'merge', 'c_merge0', 0, 3.5, after='ka_merge2')
+C('c_around', LS, 36, 3.5);                           P(9, 'around', 'c_around', 0, 3.0, after='ls_classic')
+C('c_three22', MON, 20, 4.1);                         P(6, 'three22', 'c_three22', 0, 3.6, after='ka_pancakes')
+C('c_left', EVO, 20, 7.5);                            P(9, 'left', 'c_left')
+# behind each chapter card, dimmed (CrChapter vid=)
+CHV = {}
+for n_, (s_, a_) in {1: (FL, 160), 2: (FL, 180), 3: (MKN, 10), 4: (SUP, 10), 5: (GOB, 0), 6: (CHA, 10), 7: (EVR, 40), 8: (BB, 15), 9: (HBA, 45)}.items():
+    C(f'c_ch{n_}', s_, a_, 8.6); CHV[n_] = f'c_ch{n_}'
 
 # ------------------------------------------------------------------------------------------------------------------------------
 def apply(PARTS):
     """lay every clip into its scene; returns the seconds of footage per part"""
     box = json.load(open(f'{ROOT}/h1/clipbox.json')) if os.path.exists(f'{ROOT}/h1/clipbox.json') else {}
+    for n_, k_ in CHV.items():
+        sc = [s for s in PARTS[n_] if s['name'] == f'part{n_}']; assert len(sc) == 1; sc[0]['props']['vid'] = k_
     for part, scene, clip, at, out, kw in PLACE:
         kw = dict(kw); sc = [s for s in PARTS[part] if s['name'] == scene]; assert len(sc) == 1, (part, scene); els = sc[0]['props']['els']; after = kw.pop('after', None)
         e = dict(k='zvid', src=clip, at=at, len=CLIPS[clip]['d'], fade=.01 if at == 0 else .2, **box.get(clip, {}), **kw)
@@ -148,6 +167,10 @@ def apply(PARTS):
         if after:
             i = [j for j, x in enumerate(els) if x.get('k') == 'zphoto' and x.get('src') == after]; assert i, (part, scene, after, [x.get('src') for x in els]); els.insert(i[-1] + 1, e)
         else: els.append(e)
+def _A(c, v):
+    if isinstance(v, (int, float)): return float(v)
+    if isinstance(v, list): return c.get(v[0], 0) + v[1]
+    return c.get(v, 0.) if v else 0.
 def report():
     """after the build: how long each clip is really on screen, and whether each clip is long enough for its slot"""
     tot = {}; bad = []; n = {}
@@ -160,6 +183,16 @@ def report():
                 need = (e['out'] + .4) if 'out' in e else (s['dur'] + .5)
                 if e['len'] < need - at: bad.append((part, s['name'], e['src'], 'clip %.1f s, slot needs %.1f' % (e['len'], need - at)))
                 if end - at < 2.95: bad.append((part, s['name'], e['src'], 'on screen only %.1f s' % (end - at)))
-    print('footage: %.1f s in %d clips;' % (sum(tot.values()), sum(n.values())), ' '.join('p%d %.0fs/%d' % (p, tot[p], n[p]) for p in sorted(tot)))
+    beh = {}; nb = {}; chs = {}      # behind a device: chapter-card backdrops, and clips with an emote bubble or portrait card above them
+    for part in range(10):
+        d = json.load(open(f'{ROOT}/rm/src/rs_p{part}.json'))
+        for s in d['scenes']:
+            pr = s.get('props') or {}; els = pr.get('els', [])
+            if pr.get('vid'): chs[part] = chs.get(part, 0) + s['dur']; beh[part] = beh.get(part, 0) + s['dur']; nb[part] = nb.get(part, 0) + 1
+            for i, e in enumerate(els):
+                if e.get('k') == 'zvid' and any(x.get('k') in ('cr_emote', 'zwho', 'zveil') and _A(s.get('cues') or {}, x.get('at')) < e.get('out', s['dur']) for x in els[i + 1:]): beh[part] = beh.get(part, 0) + e.get('out', s['dur']) - e['at']; nb[part] = nb.get(part, 0) + 1
+    T = {p: tot.get(p, 0) + chs.get(p, 0) for p in range(10)}; N = {p: n.get(p, 0) + (1 if chs.get(p) else 0) for p in range(10)}
+    print('footage: %.1f s in %d clips; full frame alone %.1f s in %d, behind a device %.1f s in %d' % (sum(T.values()), sum(N.values()), sum(T.values()) - sum(beh.values()), sum(N.values()) - sum(nb.values()), sum(beh.values()), sum(nb.values())))
+    print('per part (all / behind a device):', ' '.join('p%d %.0fs/%d (%.0fs/%d)' % (p, T[p], N[p], beh.get(p, 0), nb.get(p, 0)) for p in range(10)))
     if bad: print('FOOTAGE PROBLEMS:', bad)
     json.dump(dict(clips={k: dict(v, source=SOURCES.get(v['src'].split('@')[0], {})) for k, v in CLIPS.items()}, places=[list(p[:5]) for p in PLACE]), open(f'{ROOT}/h1/clips.json', 'w'), indent=1)

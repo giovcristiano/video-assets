@@ -15,7 +15,8 @@ for key, title in rows[:48]:
     if not (re.search(r'(CC0|CC BY|Public domain|PD)', lic, re.I) and 'NC' not in lic and 'ND' not in lic): print('LICENCE', key, lic); continue
     url = ii.get('thumburl') if ii['width'] > 2560 else ii['url']; out = f'{ROOT}/dl_photos/{key}.jpg'
     for i in range(4):
-        subprocess.run(['curl', '-s', '-L', '-m', '120', '-A', UA, '-o', out, url if i % 2 == 0 or not ii.get('thumburl') else ii['thumburl']])   # an original that is refused is tried as its thumbnail address on the next go
+        fp = 'https://commons.wikimedia.org/wiki/Special:FilePath/' + urllib.parse.quote(title[5:].replace(' ', '_')) + '?width=1920'   # 28 Nov 2026: odd thumbnail widths and originals answer 429 or an error page; the standard 1920 px thumbnail comes
+        subprocess.run(['curl', '-s', '-L', '-m', '120', '-A', UA, '-o', out, fp if (i >= 1 and ii['width'] > 1920) else url if i % 2 == 0 or not ii.get('thumburl') else ii['thumburl']])   # an original that is refused is tried as the 1920 px thumbnail
         if os.path.exists(out) and os.path.getsize(out) > 20000 and open(out, 'rb').read(3) in (b'\xff\xd8\xff', b'\x89PN'): break
         time.sleep(8 * (i + 1))
     else: print('DOWNLOAD FAILED', key, open(out, 'rb').read(120) if os.path.exists(out) else ''); os.path.exists(out) and os.remove(out); continue

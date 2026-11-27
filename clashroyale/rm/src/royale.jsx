@@ -20,7 +20,7 @@
 //   cr_phone   a phone held upright with a real loading screen in it
 //   CrChapter  the chapter card as the "new arena" screen
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, rnd} from './lib.jsx';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
 const GF = 'Lilita One', BF = 'Montserrat', INK = '#0b1322';
@@ -395,8 +395,9 @@ const CrPhone = ({t, c, at: at0, z: zz, cy: cyy, src, pos = '50% 40%', x = 560, 
 export const CRK = {cr_arena: CrArena, cr_deck: CrDeck, cr_elixir: CrElixir, cr_chest: CrChest, cr_result: CrResult, cr_road: CrRoad, cr_shop: CrShop, cr_pass: CrPass, cr_emote: CrEmote, cr_card: CrCard, cr_chat: CrChat, cr_board: CrBoard, cr_vs: CrVs, cr_towers: CrTowers, cr_phone: CrPhone};
 
 // ---- the chapter card: the game's "new arena" screen. The arena model turns up in a burst of light, the ribbon carries the part, the title lands, a hint is typed.
-export const CrChapter = ({t, n, title, q, sp: spk = 's_a_royal', tone = 'blue', photo}) => { const k = pop(t, .5, .6); const tk = pop(t, 1.5, .5); const done = 2.3; const qn = Math.floor(clamp((t - done) / (q.length * .035)) * q.length);
-  return <AbsoluteFill><MenuBg t={t} tone={tone}/>
+export const CrChapter = ({t, n, title, q, sp: spk = 's_a_royal', tone = 'blue', photo, vid}) => { const k = pop(t, .5, .6); const tk = pop(t, 1.5, .5); const done = 2.3; const qn = Math.floor(clamp((t - done) / (q.length * .035)) * q.length);
+  // vid: a real footage clip playing behind the card, dimmed, under the card's own colours (28 Nov 2026)
+  return <AbsoluteFill>{vid && <AbsoluteFill style={{background: '#000'}}><OffthreadVideo muted src={staticFile(`a/vid/${vid}.mp4`)} style={{width: 1920, height: 1080, objectFit: 'cover', filter: 'brightness(.62) saturate(1.05)'}}/></AbsoluteFill>}<MenuBg t={t} tone={tone} o={vid ? .5 : 1}/>
     <div style={{position: 'absolute', left: 480, top: 540}}><Rays t={t} s={1500} o={.5 * clamp(k)}/></div>
     <Sp k={spk} w={800} h={800} style={{position: 'absolute', left: 60, top: 140, objectFit: 'contain', transform: `scale(${lerp(.2, 1, k)}) translateY(${Math.sin(t * 1.2) * 8}px)`, opacity: clamp(k * 2), filter: 'drop-shadow(0 40px 40px rgba(0,0,0,.5))'}}/>
     <div style={{position: 'absolute', left: 900, top: 250, transform: `scale(${pop(t, .9, .45)})`, transformOrigin: '0 50%'}}><Ribbon c="yellow" w={360} h={86}>Part {n}</Ribbon></div>
