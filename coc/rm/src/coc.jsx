@@ -1,6 +1,9 @@
-// The Clash of Clans film's own devices: the game's world and screens, as original designs in its visual language.
-// Buildings, icons and HUD buttons are Supercell's own fan-kit art (rm/public/a/sp, used under the Supercell Fan Content Policy); panels, bars, grids, stars, clouds and type are drawn here.
-// No character is drawn. Lilita One (SIL OFL) stands in for the game's display face.
+// The Clash of Clans film's own devices, built from the game's real art (second version, 27 November 2026).
+// Ground: Supercell's own in-game sceneries (the real field diamond, 44 tiles across; two real tiles per layout unit, 4:3 tile ratio as in the game).
+// Buildings, walls, trees, rocks, stars, icons and HUD buttons: fan-kit art (rm/public/a/sp), used under the Supercell Fan Content Policy.
+// Windows: the game's own look (warm grey frame, lighter title strip, dark inset body, red close button with a white rim, split-gloss buttons), drawn here in CSS.
+// Motion: buildings drop, squash and settle with a puff of dust and a soft shadow; resources fly to the counters; trees sway; cloud shadows drift over the field.
+// No character is drawn. Lilita One (SIL OFL) stands in for the game's display face, which the fan kit does not supply.
 //   cc_village  the home village seen from the game's angle: a grass diamond grid, buildings popping onto tiles, walls, a shield dome, name tags
 //   Hud         the in-game screen furniture: resource bars top right (the film's numbers live in them), player badge top left, Battle and Shop buttons
 //   cc_hud      that furniture over a real picture
@@ -32,11 +35,11 @@ const fmt = (v, dec = 0) => dec ? v.toLocaleString('en-US', {minimumFractionDigi
 const typed = (txt, t, at, dur) => String(txt).slice(0, Math.floor(clamp((t - at) / Math.max(.01, dur)) * String(txt).length));
 // the game's display type: white, thick dark outline, a hard drop
 export const G = ({children, s = 48, c = '#fff', o, style}) => <div style={{fontFamily: GF, fontSize: s, color: c, lineHeight: 1.1, WebkitTextStroke: `${o ?? Math.max(3, s * .12)}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${Math.max(2, s * .075)}px 0 ${INK}`, letterSpacing: s * .012, whiteSpace: 'pre', ...style}}>{children}</div>;
-const B = ({children, s = 34, c = '#4a3420', style}) => <div style={{fontFamily: GF, fontSize: s, color: c, lineHeight: 1.18, whiteSpace: 'pre-line', ...style}}>{children}</div>;
+const BMAP = {'#4a3420': '#ffffff', '#9a8358': '#d8cdb8', '#2f8a1e': '#9cf06a', '#2a5ea8': '#8fd0ff', '#c0392b': '#ff8f7a'};
+const B = ({children, s = 34, c = '#4a3420', style}) => <div style={{fontFamily: GF, fontSize: s, color: BMAP[c] || c, lineHeight: 1.18, whiteSpace: 'pre-line', WebkitTextStroke: `${Math.max(2.5, s * .09)}px ${INK}`, paintOrder: 'stroke fill', textShadow: `0 ${Math.max(2, s * .06)}px 0 ${INK}`, ...style}}>{children}</div>;
 const P = ({children, s = 26, c = 'rgba(255,255,255,.82)', w = 600, style}) => <div style={{fontFamily: TH.font, fontWeight: w, fontSize: s, color: c, lineHeight: 1.25, whiteSpace: 'pre', textShadow: '0 2px 10px rgba(0,0,0,.8)', ...style}}>{children}</div>;
 const Sp = ({k, w, h, style}) => <Img src={staticFile(`a/sp/${k}.png`)} style={{width: w, height: h ?? 'auto', display: 'block', ...style}}/>;
-const Star = ({s = 90, on = 1, style}) => <svg width={s} height={s} viewBox="0 0 100 100" style={style}><polygon points="50,5 63,36 96,39 71,61 79,94 50,76 21,94 29,61 4,39 37,36" fill={on > 0 ? '#ffd83a' : '#6d6f78'} stroke={INK} strokeWidth="7" strokeLinejoin="round"/>
-  <polygon points="50,16 59,40 84,43 65,59 71,84 50,70" fill={on > 0 ? '#fff3a0' : '#8b8d96'} opacity=".55"/></svg>;
+const Star = ({s = 90, on = 1, style}) => <div style={{width: s, height: s, position: 'relative', ...style}}><Img src={staticFile(`a/sp/${on > 0 ? 's_star' : 's_star_n'}.png`)} style={{position: 'absolute', left: on > 0 ? 0 : '4%', top: on > 0 ? 0 : '4%', width: on > 0 ? '100%' : '92%', height: on > 0 ? '100%' : '92%', objectFit: 'contain', filter: on > 0 ? 'drop-shadow(0 4px 0 rgba(0,0,0,.55)) drop-shadow(0 0 14px rgba(255,220,80,.55))' : 'drop-shadow(0 4px 0 rgba(0,0,0,.5)) brightness(.8)'}}/></div>;
 const COL = {gold: ['#ffe45c', '#f2a900'], elixir: ['#f790f2', '#c22cc4'], dark: ['#7d6aa6', '#2c2140'], gem: ['#a5f25f', '#3da51c'], red: ['#ff8a70', '#d42b1e'], blue: ['#8fd0ff', '#2b7fd6'], grey: ['#c9ccd4', '#7c808c'], orange: ['#ffc45c', '#f07b12']};
 const ICON = {gold: 's_gold', elixir: 's_elixir', dark: 's_dark', gem: 's_gem'};
 // a resource bar as the game draws it: a dark slot, the fill growing from the right, the icon on the right end, the value inside
@@ -50,34 +53,37 @@ export const RBar = ({w = 420, h = 54, k = 'gold', frac = 1, text, label, icon =
   </div>; };
 const BT = {green: ['#c4f55a', '#62b81c', '#3f8a0c'], orange: ['#ffd36a', '#f59a1b', '#c96d06'], red: ['#ff8d7a', '#e0382a', '#a81c12'], blue: ['#9bd8ff', '#3b93e6', '#1f62b0'], grey: ['#dfe2e8', '#9da1ad', '#6f7380']};
 export const Btn = ({children, w = 300, h = 86, c = 'green', s, press = 0, style}) => { const cc = BT[c] || BT.green;
-  return <div style={{width: w, height: h, borderRadius: h * .22, border: `4px solid ${INK}`, background: `linear-gradient(180deg, ${cc[0]} 0%, ${cc[1]} 50%, ${cc[2]} 100%)`, boxShadow: `inset 0 4px 0 rgba(255,255,255,.5), 0 ${7 * (1 - press)}px 0 ${INK}`, transform: `translateY(${press * 7}px)`, filter: `brightness(${1 + press * .25})`,
+  return <div style={{width: w, height: h, borderRadius: h * .22, border: `4px solid ${INK}`, background: `linear-gradient(180deg, ${cc[0]} 0%, ${cc[0]} 46%, ${cc[1]} 50%, ${cc[2]} 100%)`, boxShadow: `inset 0 3px 0 rgba(255,255,255,.75), inset 0 -4px 0 rgba(0,0,0,.18), 0 ${7 * (1 - press)}px 0 ${INK}, 0 ${12 * (1 - press)}px 14px rgba(0,0,0,.35)`, transform: `translateY(${press * 7}px)`, filter: `brightness(${1 + press * .25})`,
     display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10, flexShrink: 0, ...style}}><G s={s ?? h * .5}>{children}</G></div>; };
 const pressK = (t, at) => at == null ? 0 : (t < at ? 0 : t < at + .12 ? seg(t, at, at + .12) : 1 - seg(t, at + .12, at + .3));
-// the game's window: dark outline, brown title bar, parchment body, the red close button
-export const Panel = ({w, h, title, x, y, k = 1, children, sub, z}) => <div style={{position: 'absolute', left: x ?? (1920 - w) / 2, top: y ?? (1080 - h) / 2, width: w, height: h, borderRadius: 36, background: INK, boxShadow: '0 40px 110px rgba(0,0,0,.65)', transform: `scale(${lerp(.82, 1, k) * (z ?? Math.min(1.4, 1000 / h, 1780 / w))})`, opacity: clamp(k * 1.6)}}>
-  <div style={{position: 'absolute', inset: 6, borderRadius: 30, background: 'linear-gradient(180deg, #f4ecd6 0%, #e3d6b4 100%)', overflow: 'hidden'}}>
-    <div style={{height: 88, background: 'linear-gradient(180deg, #8a6844 0%, #5e432b 100%)', borderBottom: `5px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: 'inset 0 4px 0 rgba(255,255,255,.2)'}}><G s={48}>{title}</G></div>
-    <div style={{position: 'absolute', right: 16, top: 13, width: 62, height: 62, borderRadius: 14, background: 'linear-gradient(180deg, #ff7a68, #d3261c)', border: `4px solid ${INK}`, boxShadow: 'inset 0 4px 0 rgba(255,255,255,.4)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><G s={40} o={5}>X</G></div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 93, bottom: 0}}>{children}</div>
+// the game's window
+export const Panel = ({w, h, title, x, y, k = 1, children, sub, z}) => <div style={{position: 'absolute', left: x ?? (1920 - w) / 2, top: y ?? (1080 - h) / 2, width: w, height: h, borderRadius: 30, background: '#1d1916', boxShadow: '0 40px 110px rgba(0,0,0,.7), 0 0 0 2px rgba(0,0,0,.5)', transform: `scale(${lerp(.82, 1, back(clamp(k))) * (z ?? Math.min(1.18, 900 / h, 1700 / w))})`, opacity: clamp(k * 1.6)}}>
+  <div style={{position: 'absolute', inset: 5, borderRadius: 26, background: 'linear-gradient(180deg, #7d7267 0%, #6a6056 100%)', boxShadow: 'inset 0 3px 0 rgba(255,255,255,.22), inset 0 -5px 0 rgba(0,0,0,.25)', overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: 14, right: 14, top: 12, height: 70, borderRadius: 12, background: 'linear-gradient(180deg, #8f8478 0%, #81766a 100%)', boxShadow: 'inset 0 2px 0 rgba(255,255,255,.18)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><G s={50}>{title}</G></div>
+    <div style={{position: 'absolute', right: 10, top: 8, width: 78, height: 78, borderRadius: 16, background: '#fff', border: `4px solid ${INK}`, boxShadow: '0 5px 0 rgba(0,0,0,.45)'}}><div style={{position: 'absolute', inset: 4, borderRadius: 10, background: 'linear-gradient(180deg, #ff5a4a 0%, #f0352a 48%, #d31f18 52%, #b0120f 100%)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><G s={46} o={6}>X</G></div></div>
+    <div style={{position: 'absolute', left: 14, right: 14, top: 94, bottom: 14, borderRadius: 16, background: 'linear-gradient(180deg, #37312d 0%, #2c2724 100%)', boxShadow: 'inset 0 5px 12px rgba(0,0,0,.55), 0 2px 0 rgba(255,255,255,.12)', overflow: 'hidden'}}>{children}</div>
   </div></div>;
 // grass seen from the game's angle: a diamond grid (2:1), darker towards the forest edge. Tile (i, j) -> screen
-const TW = 120; export const tile = (i, j, cx = 960, cy = 560) => [cx + (i - j) * TW / 2, cy + (i + j) * TW / 4];
-const GRID = 'repeating-linear-gradient(26.565deg, rgba(20,60,10,.13) 0 2px, transparent 2px 53.666px), repeating-linear-gradient(-26.565deg, rgba(20,60,10,.13) 0 2px, transparent 2px 53.666px)';
-export const Grass = ({t = 0, dur = 10, dim = 0, night, zoom = [1, 1.06], children, over}) => { const z = lerp(zoom[0], zoom[1], clamp(t / Math.max(1, dur)));
-  return <AbsoluteFill style={{background: night ? '#16301f' : '#2f641f', overflow: 'hidden'}}>
-    <AbsoluteFill style={{transform: `scale(${z})`}}>
-      <AbsoluteFill style={{background: night ? 'radial-gradient(ellipse 78% 74% at 50% 54%, #3f7f55 0%, #2f6646 48%, #1d4733 80%, #12301f 100%)' : 'radial-gradient(ellipse 78% 74% at 50% 54%, #9fd24a 0%, #86bf3c 46%, #5e9a2e 78%, #2f641f 100%)'}}/>
-      <AbsoluteFill style={{backgroundImage: GRID}}/>
-      {Array.from({length: 26}, (_, i) => { const e = i % 2, x = e ? rnd(i) * 1920 : (rnd(i + 3) < .5 ? rnd(i) * 230 : 1690 + rnd(i) * 230), y = e ? (rnd(i + 9) < .5 ? rnd(i + 5) * 110 : 985 + rnd(i + 5) * 80) : rnd(i + 7) * 1080, s = 70 + rnd(i + 11) * 70;
-        return <div key={i} style={{position: 'absolute', left: x - s / 2, top: y - s / 2, width: s, height: s * .8, borderRadius: '50%', background: night ? '#143524' : (i % 3 ? '#2e6b22' : '#3b7d29'), boxShadow: `inset -8px -10px 0 rgba(0,0,0,.18), inset 6px 6px 0 rgba(255,255,255,.08), 0 10px 14px rgba(0,0,0,.25)`}}/>; })}
+const UX = 52, UY = 39; export const tile = (i, j, cx = 960, cy = 560) => [cx + (i - j) * UX, cy + (i + j) * UY];
+const SCN = {day: ['sc_day', 2560, 2048, 1282, 915, 49.5], night: ['sc_classic', 2498, 1932, 1249, 927, 37.4], war: ['sc_war', 2048, 1536, 1024, 720, 35.6]};
+const DECO = [['s_tree1', -13.5, -3, 86], ['s_tree2', -12, -6.5, 78], ['s_bush', -14, 1.5, 60], ['s_stone', -9.5, -10, 72], ['s_tree3', -5, -13, 64], ['s_tree1', 3, -14, 86], ['s_trunk', 8.5, -11, 44], ['s_tree2', 13, -5, 78], ['s_mush', 14, 0, 44], ['s_tree1', 12.5, 5.5, 86], ['s_bush', 9, 10, 60], ['s_tree3', 3.5, 13.5, 64], ['s_stone', -3, 14, 72], ['s_tree2', -8, 11, 78], ['s_tree1', -12, 6.5, 86], ['s_gembox', 11, -9.5, 48]];
+export const Grass = ({t = 0, dur = 10, dim = 0, night, scn, zoom = [1, 1.06], gx = 960, gy = 600, tw = 62, deco = true, children, over}) => { const z = lerp(zoom[0], zoom[1], clamp(t / Math.max(1, dur))); const key = scn || (night ? 'night' : 'day'); const [src, W, H, ox, oy, tw0] = SCN[key]; const sc = tw / tw0;
+  return <AbsoluteFill style={{background: night ? '#0c1a16' : '#1c3a12', overflow: 'hidden'}}>
+    <AbsoluteFill style={{transform: `scale(${z})`, transformOrigin: `${gx}px ${gy}px`}}>
+      <Img src={staticFile(`a/photos/${src}.jpg`)} style={{position: 'absolute', left: gx - ox * sc, top: gy - oy * sc, width: W * sc, height: H * sc, maxWidth: 'none'}}/>
+      {deco && key === 'day' && DECO.map(([k, i, j, w], n) => { const x = gx + (i - j) * tw * .5, y = gy + (i + j) * tw * .375; const sw = Math.sin(t * 1.3 + n) * 1.2; return <React.Fragment key={n}>
+        <div style={{position: 'absolute', left: x - w * .45, top: y - w * .16, width: w * 1.15, height: w * .36, borderRadius: '50%', background: 'rgba(10,30,5,.42)', filter: 'blur(5px)'}}/>
+        <Img src={staticFile(`a/sp/${k}.png`)} style={{position: 'absolute', left: x - w / 2, bottom: 1080 - y - w * .1, width: w, transformOrigin: '50% 100%', transform: k.startsWith('s_tree') ? `rotate(${sw}deg)` : 'none'}}/></React.Fragment>; })}
+      {[0, 1, 2].map(n => { const x = ((t * (14 + n * 5) + n * 900) % 3200) - 800; return <div key={n} style={{position: 'absolute', left: x, top: 80 + n * 330, width: 760, height: 330, borderRadius: '50%', background: 'rgba(0,25,10,.13)', filter: 'blur(60px)'}}/>; })}
       {children}</AbsoluteFill>
+    <AbsoluteFill style={{background: 'radial-gradient(ellipse 90% 85% at 50% 50%, rgba(0,0,0,0) 55%, rgba(0,0,0,.38) 100%)'}}/>
     {dim > 0 && <AbsoluteFill style={{background: `rgba(10,14,8,${dim})`}}/>}{over}
   </AbsoluteFill>; };
 const Tag = ({x, y, name, sub, k, s = 34, c}) => <div style={{position: 'absolute', left: x - 300, top: y, width: 600, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: clamp(k * 1.5), transform: `translateY(${(1 - k) * 12}px)`}}>
   <G s={s} c={c}>{name}</G>{sub && <G s={s * .78} c={'#ffe45c'} style={{marginTop: 2}}>{sub}</G>}</div>;
-const WallBlock = ({x, y, k}) => <div style={{position: 'absolute', left: x - 17, top: y - 34, width: 34, height: 40, transform: `scale(${k})`, transformOrigin: '50% 100%'}}>
-  <div style={{position: 'absolute', left: 0, top: 10, width: 34, height: 30, borderRadius: 6, background: 'linear-gradient(90deg, #8d8f99 0%, #6c6e79 100%)', border: `2.5px solid ${INK}`}}/>
-  <div style={{position: 'absolute', left: 0, top: 0, width: 34, height: 20, borderRadius: 6, background: '#c1c4cf', border: `2.5px solid ${INK}`}}/></div>;
+const WallBlock = ({x, y, k}) => <div style={{position: 'absolute', left: x - 21, top: y - 46, width: 42, height: 40, transform: `scale(${k})`, transformOrigin: '50% 100%'}}>
+  <div style={{position: 'absolute', left: 2, top: 24, width: 44, height: 18, borderRadius: '50%', background: 'rgba(10,30,5,.4)', filter: 'blur(3px)'}}/>
+  <Img src={staticFile('a/sp/s_wall12.png')} style={{position: 'absolute', left: 0, top: 0, width: 42}}/></div>;
 // ---- the in-game screen furniture
 export const Hud = ({t, c, bars = [], name, lvl, trophies, trophiesAt, battle = true, shop = true, builders, shield, at = 0, y0 = 46}) => { const k = eo5(seg(t, A(c, at), A(c, at) + .5)); if (k <= 0) return null;
   return <AbsoluteFill style={{opacity: clamp(k * 1.5)}}>
@@ -99,27 +105,33 @@ const Big = ({t, c, big}) => { if (!big) return null; const a = A(c, big.at, 0);
     <div style={{transform: `scale(${lerp(.7, 1, pop(t, a))})`, opacity: seg(t, a, a + .2)}}><G s={big.s ?? 150} c={big.c ?? '#ffe45c'}>{big.to != null ? `${big.pre ?? ''}${fmt(lerp(big.from || 0, big.to, k), big.dec)}${big.unit ?? ''}` : big.text}</G></div>
     {big.sub && <div style={fin(t, A(c, big.subAt, a + .6), .4)}><G s={big.ss ?? 40} style={{marginTop: 6}}>{big.sub}</G></div>}</div>; };
 // ---- the village
-export const CcVillage = ({t, c, sd = 10, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const cx = e.cx ?? 960, cy = e.cy ?? 610; const sc = e.sc ?? 1.32;
+export const CcVillage = ({t, c, sd = 10, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const cx = e.cx ?? 960, cy = e.cy ?? 600; const sc = (e.sc ?? 1.32) * .84;
   const items = (e.items || []).map((it, n) => { const a = A(c, it.at, at); let i = it.i, j = it.j; if (it.to) { const m = eio(seg(t, A(c, it.moveAt), A(c, it.moveAt) + (it.moveDur ?? .9))); i = lerp(it.i, it.to[0], m); j = lerp(it.j, it.to[1], m); } return {...it, a, i, j, n}; }).sort((p, q) => (p.i + p.j) - (q.i + q.j));
   const ring = []; if (e.walls) { const r = e.walls.r, wa = A(c, e.walls.at, at), [oi, oj] = e.walls.o || [0, 0]; for (let q = -r; q <= r; q += .5) { ring.push([oi + q, oj - r], [oi + q, oj + r]); if (Math.abs(q) < r) ring.push([oi - r, oj + q], [oi + r, oj + q]); } ring.sort((p, q) => (p[0] + p[1]) - (q[0] + q[1])); ring.forEach((w, n) => w.push(wa + n * (e.walls.per ?? .012))); }
   const sh = e.shield; const sa = sh ? A(c, sh.at) : 0; const sb = sh && sh.breakAt != null ? A(c, sh.breakAt) : 1e9; const [sx, sy] = sh ? tile(sh.i ?? 0, sh.j ?? 0, cx, cy) : [0, 0];
   const back_ = ring.filter(w => w[0] + w[1] <= (e.walls?.o?.[0] ?? 0) + (e.walls?.o?.[1] ?? 0)), front = ring.filter(w => !back_.includes(w));
   const drawW = (w, n) => { const [x, y] = tile(w[0], w[1], cx, cy); const k = pop(t, w[2], .25); return k > 0 ? <WallBlock key={'w' + n + w[0] + w[1]} x={x} y={y + 14} k={k}/> : null; };
-  return <Grass t={t} dur={sd} dim={e.dim || 0} night={e.night} zoom={e.zoom} over={<><Hud t={t} c={c} {...(e.hud || {battle: false, shop: false})}/><Big t={t} c={c} big={e.big}/>
+  return <Grass t={t} dur={sd} dim={e.dim || 0} night={e.night} scn={e.scn} zoom={e.zoom} gx={cx} gy={cy} tw={UX * sc} over={<><Hud t={t} c={c} {...(e.hud || {battle: false, shop: false})}/><Big t={t} c={c} big={e.big}/>
       {e.title && <div style={{position: 'absolute', left: 0, right: 0, top: e.ty ?? (e.hud && (e.hud.shield || e.hud.builders) ? 124 : 60), display: 'flex', flexDirection: 'column', alignItems: 'center', ...fin(t, A(c, e.titleAt, at + .2), .4)}}><G s={e.ts ?? 64}>{e.title}</G>{e.sub && <G s={36} c={'#ffe45c'} style={{marginTop: 8, ...fin(t, A(c, e.subAt, at + .6), .4)}}>{e.sub}</G>}</div>}</>}>
     <div style={{position: 'absolute', inset: 0, transform: `scale(${sc})`, transformOrigin: `${cx}px ${cy}px`}}>
     {back_.map(drawW)}
     {items.map(it => { const k = pop(t, it.a); if (k <= 0) return null; const fo = it.out != null ? 1 - seg(t, A(c, it.out), A(c, it.out) + .3) : 1; if (fo <= 0) return null; const [x, y] = tile(it.i, it.j, cx, cy); const w = it.w ?? 200; const lk = eo5(seg(t, A(c, it.labAt, it.a + .15), A(c, it.labAt, it.a + .15) + .4));
       const gl = it.glow != null && t >= A(c, it.glow) ? .5 + .5 * Math.sin((t - A(c, it.glow)) * 6) : 0; const br = it.dimAt != null ? lerp(1, .45, seg(t, A(c, it.dimAt), A(c, it.dimAt) + .4)) : 1;
       return <React.Fragment key={it.n}>
-        <div style={{position: 'absolute', left: x - w * .5, top: y - w * .16, width: w, height: w * .42, borderRadius: '50%', background: 'rgba(20,50,10,.34)', filter: 'blur(6px)', opacity: clamp(k) * fo}}/>
-        <div style={{position: 'absolute', left: x - w / 2, bottom: 1080 - y - w * .16, width: w, transform: `scale(${k})`, transformOrigin: '50% 100%', opacity: fo, filter: `brightness(${br}) drop-shadow(0 0 ${gl * 26}px rgba(255,230,90,${gl}))`}}><Sp k={it.sp} w={w}/></div>
+        {(() => { const q = clamp((t - it.a) / .5), drop = q < .45 ? 1 - eo(q / .45) : 0, sq = q >= .45 && q < 1 ? Math.sin((q - .45) / .55 * Math.PI) * .09 : 0, du = clamp((t - it.a - .2) / .7);
+          return <>
+        <div style={{position: 'absolute', left: x - w * .42, top: y - w * .15, width: w * 1.12, height: w * .46, borderRadius: '50%', background: 'rgba(8,28,4,.5)', filter: 'blur(9px)', opacity: clamp(q * 2) * fo * (1 - drop * .6), transform: `scale(${1 - drop * .35})`}}/>
+        {du > 0 && du < 1 && <div style={{position: 'absolute', left: x - w * .7, top: y - w * .2, width: w * 1.4, height: w * .5, borderRadius: '50%', border: `${10 * (1 - du)}px solid rgba(230,215,170,${.55 * (1 - du)})`, transform: `scale(${.6 + du * .6})`, filter: 'blur(4px)'}}/>}
+        <div style={{position: 'absolute', left: x - w / 2, bottom: 1080 - y - w * .16, width: w, transform: `translateY(${-drop * 140}px) scale(${1 + sq}, ${1 - sq})`, transformOrigin: '50% 100%', opacity: fo * clamp(q * 4), filter: `brightness(${br}) drop-shadow(0 0 ${gl * 26}px rgba(255,230,90,${gl}))`}}><Sp k={it.sp} w={w}/></div></>; })()}
       </React.Fragment>; })}
     {front.map(drawW)}
     {items.map(it => { const k = pop(t, it.a); if (k <= 0) return null; const fo = it.out != null ? 1 - seg(t, A(c, it.out), A(c, it.out) + .3) : 1; if (fo <= 0) return null; const [x, y] = tile(it.i, it.j, cx, cy); const w = it.w ?? 200; const lk = eo5(seg(t, A(c, it.labAt, it.a + .15), A(c, it.labAt, it.a + .15) + .4));
       return <React.Fragment key={'l' + it.n}>
         {it.label && <Tag x={x} y={y + w * .2 + 6} name={it.label} sub={it.sub} k={lk * fo} s={it.ls ?? 34}/>}
-        {it.gain && t >= A(c, it.gain.at) && (() => { const g = seg(t, A(c, it.gain.at), A(c, it.gain.at) + 1.4); return <div style={{position: 'absolute', left: x - 300, top: y - w * .9 - g * 70, width: 600, display: 'flex', justifyContent: 'center', opacity: 1 - seg(g, .75, 1)}}><G s={40} c={it.gain.c ?? '#ffe45c'}>{it.gain.text}</G></div>; })()}
+        {it.gain && t >= A(c, it.gain.at) && (() => { const g = seg(t, A(c, it.gain.at), A(c, it.gain.at) + 1.4); const ic = it.gain.ic ?? (/Elixir/.test(it.gain.text) ? 's_elixir' : /Gold/.test(it.gain.text) ? 's_gold' : null); const ga = A(c, it.gain.at);
+          return <><div style={{position: 'absolute', left: x - 300, top: y - w * .9 - g * 70, width: 600, display: 'flex', justifyContent: 'center', opacity: 1 - seg(g, .75, 1)}}><G s={40} c={it.gain.c ?? '#ffe45c'}>{it.gain.text}</G></div>
+            {ic && [0, 1, 2, 3, 4, 5, 6].map(n => { const q = clamp((t - ga - n * .09) / .8); if (q <= 0 || q >= 1) return null; const e2 = eio(q); const tx = cx + (1640 - cx) / sc, ty = cy + ((ic === 's_gold' ? 70 : 170) - cy) / sc; const px = lerp(x + (rnd(n + 3) - .5) * 60, tx, e2), py = lerp(y - w * .5, ty, e2) - Math.sin(q * Math.PI) * 150;
+              return <Img key={n} src={staticFile(`a/sp/${ic}.png`)} style={{position: 'absolute', left: px - 20, top: py - 20, width: ic === 's_gold' ? 56 : 36, opacity: q < .9 ? 1 : (1 - q) * 10}}/>; })}</>; })()}
       </React.Fragment>; })}
     {sh && t >= sa && t < sb + .5 && (() => { const k = eo5(seg(t, sa, sa + .6)) * (1 - seg(t, sb, sb + .35)); const rx = sh.rx ?? 430, ry = sh.ry ?? 300;
       return <div style={{position: 'absolute', left: sx - rx, top: sy - ry * 1.25, width: rx * 2, height: ry * 2, borderRadius: '50%', background: 'radial-gradient(ellipse at 50% 30%, rgba(160,220,255,.16) 0%, rgba(70,160,255,.3) 70%, rgba(120,200,255,.55) 100%)', border: '5px solid rgba(190,230,255,.85)', opacity: k, transform: `scale(${lerp(.6, 1, k)})`, boxShadow: '0 0 60px rgba(90,170,255,.5)'}}/>; })()}
@@ -185,7 +197,7 @@ export const CcWar = ({t, c, sd = 10, ...e}) => { const at = A(c, e.at, 0); if (
     return <div key={r} style={{display: 'flex', flexDirection: side ? 'row' : 'row-reverse', alignItems: 'center', gap: 16, padding: '8px 20px', width: 560, borderRadius: 18, background: side ? 'rgba(160,50,40,.78)' : 'rgba(40,90,170,.78)', border: `4px solid ${INK}`, opacity: clamp(rk * 1.5), transform: `translateX(${(1 - rk) * (side ? 60 : -60)}px) scale(${hs.length ? lerp(1.07, 1, seg(t, la, la + .3)) : 1})`}}>
       <G s={34} style={{width: 44, textAlign: 'center'}}>{r + 1}</G><Sp k={(e.ths || ['s_th9', 's_th9', 's_th8', 's_th8', 's_th7'])[r % 5]} w={78}/>
       <div style={{display: 'flex', gap: 4, flex: 1, justifyContent: 'center'}}>{[0, 1, 2].map(q => <div key={q} style={{transform: `scale(${q < st ? lerp(1.7, 1, seg(t, la + q * .12, la + q * .12 + .25)) : 1})`}}><Star s={54} on={q < st && t >= la + q * .12 ? 1 : 0}/></div>)}</div></div>; })}</div>;
-  return <Grass t={t} dur={sd} night dim={.12} over={<>
+  return <Grass t={t} dur={sd} scn={"war"} gy={640} tw={66} dim={.2} over={<>
     <div style={{position: 'absolute', left: 0, right: 0, top: 36, display: 'flex', justifyContent: 'center', alignItems: 'center', gap: 34, opacity: clamp(k * 1.5)}}>
       <div style={{display: 'flex', alignItems: 'center', gap: 18}}><G s={46} c={'#8fd0ff'}>{e.a?.name ?? 'Your clan'}</G><Star s={64}/><G s={72}>{(e.a?.base ?? 0) + sc(0)}</G></div>
       <G s={54} c={'#ffe45c'}>VS</G>
@@ -197,15 +209,15 @@ export const CcWar = ({t, c, sd = 10, ...e}) => { const at = A(c, e.at, 0); if (
 export const CcChat = ({t, c, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const k = eo5(seg(t, at, at + .5)); const W = e.w ?? 760; const msgs = (e.msgs || []).filter(m => t >= A(c, m.at, at + .4)); const right = e.side === 'right';
   return <AbsoluteFill>
     <div style={{position: 'absolute', [right ? 'right' : 'left']: -6 - (1 - k) * W, top: 0, bottom: 0, width: W, background: INK}}>
-      <div style={{position: 'absolute', inset: `0 6px 0 6px`, background: 'linear-gradient(180deg, #efe6cf 0%, #dfd2b0 100%)'}}>
-        <div style={{height: 110, background: 'linear-gradient(180deg, #8a6844 0%, #5e432b 100%)', borderBottom: `5px solid ${INK}`, display: 'flex', alignItems: 'center', gap: 20, padding: '0 28px'}}>
+      <div style={{position: 'absolute', inset: `0 6px 0 6px`, background: 'linear-gradient(180deg, #4b423a 0%, #3a332d 100%)'}}>
+        <div style={{height: 110, background: 'linear-gradient(180deg, #8f8478 0%, #6f655a 100%)', borderBottom: `5px solid ${INK}`, display: 'flex', alignItems: 'center', gap: 20, padding: '0 28px'}}>
           <div style={{width: 74, height: 82, borderRadius: '14px 14px 38px 38px', background: `linear-gradient(180deg, ${e.badge?.[0] ?? '#ffd24a'}, ${e.badge?.[1] ?? '#d42b1e'})`, border: `4px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Star s={44}/></div>
           <div><G s={48}>{e.clan ?? 'Clan'}</G>{e.info && <P s={26} c={'#f4e6c8'}>{e.info}</P>}</div></div>
         <div style={{position: 'absolute', left: 0, right: 0, top: 115, bottom: 0, display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '0 24px 30px', gap: 22}}>
           {msgs.slice(-(e.max ?? 5)).map((m, i) => { const a = A(c, m.at, at + .4); const kk = eo5(seg(t, a, a + .35)); const base = {opacity: clamp(kk * 1.6), transform: `translateY(${(1 - kk) * 26}px)`};
             if (m.kind === 'join') return <div key={m.text + i} style={{...base, textAlign: 'center', padding: '6px 0'}}><B s={40} c={m.c ?? '#2f8a1e'}>{m.text}</B></div>;
             const fr = m.to != null ? eo(seg(t, A(c, m.fillAt, a + .5), A(c, m.fillAt, a + .5) + (m.dur ?? 1))) : 0;
-            return <div key={m.text + i} style={{...base, borderRadius: 18, background: m.me ? '#cfe6b8' : '#f8f1de', border: `3.5px solid ${INK}`, padding: '14px 22px 16px'}}>
+            return <div key={m.text + i} style={{...base, borderRadius: 18, background: m.me ? '#3d4a2f' : '#2c2724', boxShadow: 'inset 0 3px 8px rgba(0,0,0,.5), 0 2px 0 rgba(255,255,255,.1)', border: `3.5px solid ${INK}`, padding: '14px 22px 16px'}}>
               <div style={{display: 'flex', alignItems: 'baseline', gap: 14}}><B s={38} c={m.nc ?? '#2a5ea8'}>{m.name}</B>{m.role && <B s={28} c={'#9a8358'}>{m.role}</B>}</div>
               <B s={m.s ?? 46} style={{marginTop: 4}}>{m.type ? typed(m.text, t, a + .2, m.type) : m.text}</B>
               {m.kind === 'req' && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 12}}>
@@ -218,7 +230,6 @@ export const CcChat = ({t, c, ...e}) => { const at = A(c, e.at, 0); if (t < at) 
 export const CcTh = ({t, c, sd = 10, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const items = e.items || []; const gap = e.gap ?? 520; let fx = e.f0 ?? 0, prev = fx; let ft = at; (e.cam || []).forEach(m => { const a = A(c, m.at); if (t >= a) { prev = fx; fx = m.i; ft = a; } });
   const f = lerp(prev, fx, eio(seg(t, ft, ft + (e.travel ?? .9)))); const y = e.y ?? 720;
   return <Grass t={t} dur={sd} zoom={[1, 1]} dim={e.dim ?? 0} night={e.night} over={<>{e.title && <div style={{position: 'absolute', left: 0, right: 0, top: 64, display: 'flex', flexDirection: 'column', alignItems: 'center', ...fin(t, A(c, e.titleAt, at + .2))}}><G s={60}>{e.title}</G>{e.sub && <G s={36} c={'#ffe45c'} style={{marginTop: 8, ...fin(t, A(c, e.subAt, at + .5))}}>{e.sub}</G>}</div>}<Big t={t} c={c} big={e.big}/></>}>
-    <div style={{position: 'absolute', left: -200, right: -200, top: y - 10, height: 84, background: 'linear-gradient(180deg, #d9c08a 0%, #c7a96c 100%)', borderTop: '5px solid rgba(90,60,20,.45)', borderBottom: '6px solid rgba(90,60,20,.5)', transform: 'skewX(-30deg)'}}/>
     {items.map((it, i) => { const a = A(c, it.at, at + i * .08); const k = pop(t, a); if (k <= 0) return null; const x = 960 + (i - f) * gap; if (x < -400 || x > 2320) return null; const d = Math.abs(i - f); const hot = clamp(1 - d); const w = (it.w ?? 380) * lerp(.7, 1.12, hot); const lit = it.dimmed ? .5 : lerp(.62, 1, hot);
       return <React.Fragment key={i}>
         <div style={{position: 'absolute', left: x - w * .5, top: y - w * .1, width: w, height: w * .34, borderRadius: '50%', background: 'rgba(40,30,10,.34)', filter: 'blur(6px)'}}/>

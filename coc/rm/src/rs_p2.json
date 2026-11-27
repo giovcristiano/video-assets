@@ -23,11 +23,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
-     {
       "k": "cc_browser",
       "at": 0,
       "tab": "Magic",
@@ -85,7 +80,47 @@
      }
     ],
     "seed": 26,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "ipad12",
+      "cap": "Robert Scoble from Half Moon Bay, USA \u00b7 CC BY 2.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.7066666666666666
+     },
+     {
+      "src": "applestore",
+      "cap": "Tony Hisgett from Birmingham, UK \u00b7 CC BY 2.0",
+      "at": 3.5566666666666666,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 7.513333333333334
+     },
+     {
+      "src": "ipadevent",
+      "cap": "matt buchanan \u00b7 CC BY 2.0",
+      "at": 7.363333333333333,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 7.8,
    "dur": 11.42,
@@ -105,10 +140,6 @@
     "p2_02"
    ],
    "snd": [
-    [
-     "ui",
-     7.8
-    ],
     [
      "ui",
      7.8
@@ -141,18 +172,10 @@
    "props": {
     "els": [
      {
-      "k": "cc_frame",
+      "k": "zphoto",
+      "src": "ipadevent",
       "at": 0,
-      "kind": "ipad",
-      "w": 980,
-      "src": "sc_frost",
-      "pos": "40% 60%",
-      "dy": -20,
-      "chip": "Code name: Magic",
-      "chipAt": [
-       "new",
-       0
-      ],
+      "credit": "matt buchanan \u00b7 CC BY 2.0",
       "label": "A strategy game",
       "sub": "Made to be played with a finger",
       "labAt": [
@@ -162,16 +185,18 @@
       "subAt": [
        "f",
        -0.6
-      ]
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
      }
     ],
     "seed": 27,
-    "flat": true,
-    "bg": {
-     "src": "hq2",
-     "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
-     "b": 0.25
-    }
+    "flat": true
    },
    "start": 19.22,
    "dur": 4.94,
@@ -188,7 +213,7 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      19.22
     ]
    ]
@@ -1414,7 +1439,7 @@
       "k": "cc_result",
       "at": 0.1,
       "bad": true,
-      "veil": 0.45,
+      "veil": 0.34,
       "title": "Pets vs Orcs",
       "ts": 76,
       "sub": "2012",
@@ -1442,7 +1467,7 @@
        -0.15
       ],
       "bad": true,
-      "veil": 0.45,
+      "veil": 0.34,
       "title": "Battle Buddies",
       "ts": 76,
       "sub": "Cancelled, 2012",
@@ -1462,11 +1487,59 @@
     ],
     "seed": 35,
     "flat": true,
-    "bg": {
-     "src": "champagne",
-     "cap": "Jorge Royan \u00b7 CC BY-SA 3.0",
-     "b": 0.3
-    }
+    "bg": [
+     {
+      "src": "champagne",
+      "cap": "Jorge Royan \u00b7 CC BY-SA 3.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.4975
+     },
+     {
+      "src": "hq5",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 3.3475,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 7.095000000000001
+     },
+     {
+      "src": "hqlock",
+      "cap": "See-ming Lee from Hong Kong, Hong Kong \u00b7 CC BY 2.0",
+      "at": 6.945,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 10.6925
+     },
+     {
+      "src": "champagne",
+      "cap": "Jorge Royan \u00b7 CC BY-SA 3.0",
+      "at": 10.5425,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 78.62,
    "dur": 14.39,
@@ -1537,11 +1610,33 @@
     ],
     "seed": 36,
     "flat": true,
-    "bg": {
-     "src": "bg_village",
-     "cap": "Clash of Clans \u00b7 Supercell",
-     "b": 0.55
-    }
+    "bg": [
+     {
+      "src": "bg9",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.015
+     },
+     {
+      "src": "bg6",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 2.865,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 93.01,
    "dur": 6.23,
@@ -1574,8 +1669,7 @@
       "kind": "ipad",
       "w": 980,
       "dy": -20,
-      "src": "sc_frost",
-      "pos": "40% 60%",
+      "src": "l12",
       "b": 0.4,
       "over": "Magic",
       "over2": "Code name",
@@ -1603,7 +1697,7 @@
       "kind": "ipad",
       "w": 980,
       "dy": -20,
-      "src": "ls2019",
+      "src": "l12b",
       "chip": "2 August 2012",
       "chipAt": 0,
       "label": "Clash of Clans",
@@ -1616,11 +1710,46 @@
     ],
     "seed": 37,
     "flat": true,
-    "bg": {
-     "src": "hq2",
-     "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
-     "b": 0.25
-    }
+    "bg": [
+     {
+      "src": "ipad2q",
+      "cap": "Andreas Johannsen \u00b7 CC BY 2.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.0533333333333337
+     },
+     {
+      "src": "iphone5q",
+      "cap": "Sharon Hahn Darlin \u00b7 CC BY 2.0",
+      "at": 2.9033333333333338,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.206666666666668
+     },
+     {
+      "src": "applestore",
+      "cap": "Tony Hisgett from Birmingham, UK \u00b7 CC BY 2.0",
+      "at": 6.0566666666666675,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 99.24,
    "dur": 9.46,
@@ -1658,7 +1787,7 @@
      {
       "k": "cc_popup",
       "at": 0,
-      "veil": 0.2,
+      "veil": 0.16,
       "title": "First reviews",
       "left": true,
       "w": 1050,
@@ -1690,11 +1819,33 @@
     ],
     "seed": 38,
     "flat": true,
-    "bg": {
-     "src": "ls2019",
-     "cap": "Clash of Clans \u00b7 Supercell",
-     "b": 0.4
-    }
+    "bg": [
+     {
+      "src": "iphone4s2",
+      "cap": "Scott Swigart from Portland \u00b7 CC BY 2.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.62
+     },
+     {
+      "src": "iphone5q",
+      "cap": "Sharon Hahn Darlin \u00b7 CC BY 2.0",
+      "at": 2.47,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 108.7,
    "dur": 5.44,
@@ -1813,41 +1964,65 @@
    "props": {
     "els": [
      {
-      "k": "cc_chart",
+      "k": "zphoto",
+      "src": "iphone4s",
       "at": 0,
-      "veil": 0.2,
-      "title": "App Store",
-      "tabs": [
-       "Paid",
-       "Free",
-       "Top Grossing"
-      ],
-      "tab": 1,
-      "n": 7,
-      "x": 300,
-      "frm": 6,
-      "to": 4,
-      "moveAt": [
+      "credit": "Domenic K. \u00b7 CC BY 2.0",
+      "out": [
        "five",
-       -0.9
+       -1.0
       ],
-      "side": {
-       "text": "Top 5",
-       "sub": "Most downloaded apps\nDecember 2012 to May 2013",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "iphone5q",
+      "at": [
+       "five",
+       -1.0
+      ],
+      "credit": "Sharon Hahn Darlin \u00b7 CC BY 2.0",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_hud",
+      "at": [
+       "five",
+       -0.5
+      ],
+      "hud": {
+       "battle": false,
+       "shop": false
+      },
+      "big": {
        "at": [
         "five",
-        -0.2
-       ]
+        -0.4
+       ],
+       "top": "Most downloaded apps",
+       "ts": 54,
+       "text": "Top 5",
+       "s": 220,
+       "y": 300,
+       "sub": "December 2012 to May 2013",
+       "ss": 50
       }
      }
     ],
     "seed": 40,
-    "flat": true,
-    "bg": {
-     "src": "ls2019",
-     "cap": "Clash of Clans \u00b7 Supercell",
-     "b": 0.35
-    }
+    "flat": true
    },
    "start": 119.0,
    "dur": 7.65,
@@ -1863,16 +2038,20 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      119.0
     ],
     [
-     "whoosh1",
-     122.28
+     "paper",
+     121.98
+    ],
+    [
+     "ui",
+     122.68
     ],
     [
      "tick",
-     122.98
+     122.78
     ]
    ]
   },
@@ -1881,11 +2060,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
      {
       "k": "cc_browser",
       "at": 0,
@@ -1900,7 +2074,34 @@
      }
     ],
     "seed": 41,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "niitty",
+      "cap": "Drefer \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 4.055000000000001
+     },
+     {
+      "src": "box",
+      "cap": "MrBeastRapper \u00b7 CC BY-SA 4.0",
+      "at": 3.9050000000000002,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 126.65,
    "dur": 8.314,
@@ -1920,10 +2121,6 @@
      126.65
     ],
     [
-     "ui",
-     126.65
-    ],
-    [
      "sub",
      130.27
     ]
@@ -1935,154 +2132,154 @@
    "id": "p2_01",
    "start": 8.2,
    "dur": 4.96,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_01.wav",
    "text": "One of the things Supercell threw away was a Facebook game with the code name Magic."
   },
   {
    "id": "p2_02",
    "start": 13.81,
    "dur": 4.51,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_02.wav",
    "text": "The team behind it stayed together. And they kept the name for what came next."
   },
   {
    "id": "p2_03",
    "start": 19.22,
    "dur": 4.04,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_03.wav",
    "text": "The new Magic was a strategy game, made to be played with a finger."
   },
   {
    "id": "p2_04",
    "start": 24.16,
    "dur": 4.91,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_04.wav",
    "text": "You get a village. You dig for gold, and you pump a purple liquid called elixir."
   },
   {
    "id": "p2_05",
    "start": 29.67,
    "dur": 3.0,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_05.wav",
    "text": "You spend them on walls, cannons, and an army."
   },
   {
    "id": "p2_06",
    "start": 33.57,
    "dur": 4.33,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_06.wav",
    "text": "Then you send that army to raid somebody else's village, and take what they have."
   },
   {
    "id": "p2_07",
    "start": 38.55,
    "dur": 3.23,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_07.wav",
    "text": "While you are away, somebody else is doing the same to you."
   },
   {
    "id": "p2_07b",
    "start": 42.78,
    "dur": 5.42,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_07b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_07b.wav",
    "text": "Win a raid, and you take trophies as well as loot. Lose a defence, and you give some back."
   },
   {
    "id": "p2_08",
    "start": 49.1,
    "dur": 5.36,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_08.wav",
    "text": "Everything takes time. A building can take minutes, then hours, then days."
   },
   {
    "id": "p2_09",
    "start": 55.36,
    "dur": 6.43,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_09.wav",
    "text": "And there is a third currency, green gems, that makes the waiting disappear. Gems cost real money."
   },
   {
    "id": "p2_09b",
    "start": 62.44,
    "dur": 3.99,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_09b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_09b.wav",
    "text": "Nothing in the game has to be bought. But almost everything can be hurried."
   },
   {
    "id": "p2_09c",
    "start": 67.43,
    "dur": 5.38,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_09c.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_09c.wav",
    "text": "And players could band together, in groups called clans, to chat and to send each other troops."
   },
   {
    "id": "p2_10",
    "start": 73.71,
    "dur": 4.01,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_10.wav",
    "text": "According to one of its developers, the game took about six months to make."
   },
   {
    "id": "p2_11",
    "start": 78.62,
    "dur": 8.13,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_11.wav",
    "text": "Other teams at Supercell were not so lucky. In 2012, a game called Pets versus Orcs was pulled after a little over a month."
   },
   {
    "id": "p2_12",
    "start": 87.4,
    "dur": 4.71,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_12.wav",
    "text": "Another, Battle Buddies, was cancelled that same year. It was not making money."
   },
   {
    "id": "p2_13",
    "start": 93.01,
    "dur": 5.33,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_13.wav",
    "text": "In June 2012, a farming game called Hay Day reached the App Store. It worked."
   },
   {
    "id": "p2_14",
    "start": 99.24,
    "dur": 6.24,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_14.wav",
    "text": "And on the 2nd of August 2012, Magic was released for iPhone and iPad, under its real name."
   },
   {
    "id": "p2_15",
    "start": 106.23,
    "dur": 1.47,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_15.wav",
    "text": "Clash of Clans."
   },
   {
    "id": "p2_15b",
    "start": 108.7,
    "dur": 4.54,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_15b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_15b.wav",
    "text": "Within a week, sites like 148Apps and Gamezebo had reviewed it."
   },
   {
    "id": "p2_16",
    "start": 114.14,
    "dur": 3.86,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_16.wav",
    "text": "At launch, a village could grow as far as Town Hall level 8."
   },
   {
    "id": "p2_17",
    "start": 119.0,
    "dur": 6.75,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_17.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_17.wav",
    "text": "From December 2012 until May 2013, it stayed among the five most downloaded apps on the App Store."
   },
   {
    "id": "p2_18",
    "start": 126.65,
    "dur": 7.014,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p2_18.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p2_18.wav",
    "text": "On the 30th of November 2012, the Gunshine servers were switched off. Nobody at Supercell needed them any more."
   }
  ],

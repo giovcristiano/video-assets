@@ -75,7 +75,7 @@
       "k": "cc_hud",
       "at": 0,
       "bg": "ls9",
-      "b": 0.5,
+      "b": 0.8,
       "credit": "Clash of Clans \u00b7 Supercell",
       "hud": {
        "name": "Supercell",
@@ -169,7 +169,7 @@
       "k": "cc_hud",
       "at": 0,
       "bg": "ls2017",
-      "b": 0.5,
+      "b": 0.8,
       "credit": "Clash of Clans \u00b7 Supercell",
       "hud": {
        "name": "Supercell",
@@ -228,81 +228,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": [
-       {
-        "sp": "s_th8",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
-      "dim": 0.3,
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      }
-     },
-     {
       "k": "cc_shop",
       "at": 0,
       "title": "Shop",
@@ -344,11 +269,52 @@
       "footAt": [
        "en",
        -0.4
-      ]
+      ],
+      "veil": 0.16
      }
     ],
     "seed": 45,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "giftcards",
+      "cap": "Eh\u00e9catl Cabrera \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.1166666666666667
+     },
+     {
+      "src": "phones5",
+      "cap": "Kskhh \u00b7 CC BY-SA 4.0",
+      "at": 2.966666666666667,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.333333333333334
+     },
+     {
+      "src": "gplaybooth",
+      "cap": "Solomon203 \u00b7 CC BY-SA 4.0",
+      "at": 6.183333333333334,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 25.55,
    "dur": 9.655,
@@ -368,50 +334,6 @@
     "p3_05"
    ],
    "snd": [
-    [
-     "ui",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "pop",
-     25.55
-    ],
-    [
-     "tick",
-     25.55
-    ],
     [
      "ui",
      25.55
@@ -457,16 +379,39 @@
         ],
         "sold": "Sold"
        }
-      ]
+      ],
+      "veil": 0.16
      }
     ],
     "seed": 46,
     "flat": true,
-    "bg": {
-     "src": "hq2",
-     "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
-     "b": 0.3
-    }
+    "bg": [
+     {
+      "src": "helsinki",
+      "cap": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.935
+     },
+     {
+      "src": "hq3",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 2.785,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 35.205,
    "dur": 6.07,
@@ -501,11 +446,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
      {
       "k": "cc_bars",
       "at": 0,
@@ -572,7 +512,73 @@
      }
     ],
     "seed": 47,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "ls15",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.802
+     },
+     {
+      "src": "helsinki2",
+      "cap": "William John Gauthier from Denmark \u00b7 CC BY-SA 2.0",
+      "at": 3.652,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 7.704000000000001
+     },
+     {
+      "src": "hq4",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 7.554,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 11.606
+     },
+     {
+      "src": "bridge",
+      "cap": "JIP \u00b7 CC BY-SA 4.0",
+      "at": 11.456,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 15.508000000000001
+     },
+     {
+      "src": "helsinki",
+      "cap": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "at": 15.358,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 41.275,
    "dur": 19.51,
@@ -598,10 +604,6 @@
     "p3_09b"
    ],
    "snd": [
-    [
-     "ui",
-     41.275
-    ],
     [
      "ui",
      41.275
@@ -650,81 +652,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": [
-       {
-        "sp": "s_th9",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
-      "dim": 0.15,
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      }
-     },
-     {
       "k": "cc_chat",
       "at": [
        "two",
@@ -772,7 +699,34 @@
      }
     ],
     "seed": 48,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "tokyo",
+      "cap": "Nalilord \u00b7 CC BY-SA 3.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.695
+     },
+     {
+      "src": "shiodome",
+      "cap": "Another Believer \u00b7 CC BY-SA 4.0",
+      "at": 3.545,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 60.785,
    "dur": 7.59,
@@ -789,50 +743,6 @@
     "p3_10"
    ],
    "snd": [
-    [
-     "ui",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "pop",
-     60.785
-    ],
-    [
-     "tick",
-     60.785
-    ],
     [
      "ui",
      62.585
@@ -860,81 +770,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": [
-       {
-        "sp": "s_th9",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
-      "dim": 0.3,
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      }
-     },
      {
       "k": "cc_shop",
       "at": 0,
@@ -964,11 +799,65 @@
       "footAt": [
        "v",
        -0.5
-      ]
+      ],
+      "veil": 0.16
      }
     ],
     "seed": 49,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "softbank",
+      "cap": "\u3063 \u00b7 CC BY-SA 3.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.05
+     },
+     {
+      "src": "tokyo2",
+      "cap": "David Kernan \u00b7 CC BY 4.0",
+      "at": 2.9,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.2
+     },
+     {
+      "src": "shiodome",
+      "cap": "Another Believer \u00b7 CC BY-SA 4.0",
+      "at": 6.05,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 9.35
+     },
+     {
+      "src": "tokyo",
+      "cap": "Nalilord \u00b7 CC BY-SA 3.0",
+      "at": 9.2,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 68.375,
    "dur": 12.595,
@@ -994,50 +883,6 @@
     ],
     [
      "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "pop",
-     68.375
-    ],
-    [
-     "tick",
-     68.375
-    ],
-    [
-     "ui",
-     68.375
-    ],
-    [
-     "pop",
      68.995
     ],
     [
@@ -1051,85 +896,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": [
-       {
-        "sp": "s_th9",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
-      "dim": 0.3,
-      "out": [
-       "L_p3_13b",
-       -0.2
-      ],
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      }
-     },
      {
       "k": "cc_popup",
       "at": 0,
@@ -1166,7 +932,8 @@
         ],
         "hold": true
        }
-      ]
+      ],
+      "veil": 0.16
      },
      {
       "k": "cc_timer",
@@ -1191,7 +958,47 @@
      }
     ],
     "seed": 50,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "nexus5",
+      "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.0999999999999996
+     },
+     {
+      "src": "s4",
+      "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "at": 1.9499999999999997,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 4.3
+     },
+     {
+      "src": "nexus5b",
+      "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "at": 4.1499999999999995,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 80.97,
    "dur": 11.36,
@@ -1211,50 +1018,6 @@
     "p3_13b"
    ],
    "snd": [
-    [
-     "ui",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "pop",
-     80.97
-    ],
-    [
-     "tick",
-     80.97
-    ],
     [
      "ui",
      80.97
@@ -1285,7 +1048,7 @@
      {
       "k": "cc_league",
       "at": 0,
-      "veil": 0.35,
+      "veil": 0.3,
       "title": "The most profitable mobile game in the world",
       "sub": "According to App Annie",
       "stops": [
@@ -1314,11 +1077,33 @@
     ],
     "seed": 51,
     "flat": true,
-    "bg": {
-     "src": "ls9",
-     "cap": "Clash of Clans \u00b7 Supercell",
-     "b": 0.4
-    }
+    "bg": [
+     {
+      "src": "ls15",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 4.2
+     },
+     {
+      "src": "ls16h",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 4.05,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 92.33,
    "dur": 8.6,
@@ -1440,126 +1225,126 @@
    "id": "p3_01",
    "start": 8.2,
    "dur": 4.8,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_01.wav",
    "text": "In April 2013, Paananen gave an interview to Forbes, and shared a number."
   },
   {
    "id": "p3_02",
    "start": 13.9,
    "dur": 6.68,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_02.wav",
    "text": "Supercell had two games. Together they were making 2.4 million dollars. Every day."
   },
   {
    "id": "p3_03",
    "start": 21.58,
    "dur": 3.07,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_03.wav",
    "text": "About eight and a half million people were playing them daily."
   },
   {
    "id": "p3_04",
    "start": 25.55,
    "dur": 3.58,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_04.wav",
    "text": "Most of them never paid anything. The game did not need them to."
   },
   {
    "id": "p3_05",
    "start": 29.78,
    "dur": 4.425,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_05.wav",
    "text": "A small share of players bought gems, to skip the timers, and that was enough."
   },
   {
    "id": "p3_06",
    "start": 35.205,
    "dur": 5.17,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_06.wav",
    "text": "That spring, Supercell sold about a sixth of its shares for 100 million euros."
   },
   {
    "id": "p3_07",
    "start": 41.275,
    "dur": 3.78,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_07.wav",
    "text": "The year before, its revenue had been 101 million dollars."
   },
   {
    "id": "p3_08",
    "start": 45.705,
    "dur": 3.55,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_08.wav",
    "text": "In 2013, it was 892 million."
   },
   {
    "id": "p3_09",
    "start": 49.905,
    "dur": 5.37,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_09.wav",
    "text": "More than half of that, 464 million dollars, was profit before tax."
   },
   {
    "id": "p3_09b",
    "start": 55.925,
    "dur": 3.86,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_09b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_09b.wav",
    "text": "It paid 345 million dollars in tax that year."
   },
   {
    "id": "p3_10",
    "start": 60.785,
    "dur": 6.69,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_10.wav",
    "text": "Then, in October 2013, two Japanese companies arrived. SoftBank, and the game maker GungHo."
   },
   {
    "id": "p3_11",
    "start": 68.375,
    "dur": 5.585,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_11.wav",
    "text": "Together they bought 51 percent of Supercell, for 1.53 billion dollars."
   },
   {
    "id": "p3_12",
    "start": 74.66,
    "dur": 5.31,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_12.wav",
    "text": "That valued a company three years old, with two games, at 3 billion dollars."
   },
   {
    "id": "p3_13",
    "start": 80.97,
    "dur": 6.04,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_13.wav",
    "text": "The same month, on the 7th of October 2013, Clash of Clans finally arrived on Android."
   },
   {
    "id": "p3_13b",
    "start": 87.66,
    "dur": 3.77,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_13b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_13b.wav",
    "text": "For fourteen months, it had made its fortune on Apple devices alone."
   },
   {
    "id": "p3_14",
    "start": 92.33,
    "dur": 7.6,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_14.wav",
    "text": "According to the analysts at App Annie, it was the most profitable mobile game in the world in 2013. And again in 2014."
   },
   {
    "id": "p3_15",
    "start": 100.93,
    "dur": 2.66,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_15.wav",
    "text": "But the game still had a problem with its own name."
   },
   {
    "id": "p3_16",
    "start": 104.34,
    "dur": 4.321,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p3_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_16.wav",
    "text": "It was called Clash of Clans. And the clans could not clash."
   }
  ],

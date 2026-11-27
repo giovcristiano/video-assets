@@ -2,7 +2,7 @@
 Resizing only, never altered otherwise.   python3 h1/install_photos.py key [key ...]"""
 import sys, os
 from PIL import Image, ImageOps
-R = '/home/claude/amongus'
+R = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 for k in sys.argv[1:]:
     src, dst = f'{R}/dl_photos/{k}.jpg', f'{R}/rm/public/a/photos/{k}.jpg'
     if not os.path.exists(src) or os.path.getsize(src) < 20000: print('missing', k); continue

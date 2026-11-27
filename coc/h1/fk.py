@@ -15,7 +15,7 @@ else:
         if '@' in t: t, w = t.rsplit('@', 1); w = int(w)
         c = [x for x in A if x['title'].strip() == t.strip()]
         if not c: print('MISSING', t); continue
-        x = c[0]; ww = min(w, x['width']); url = x['generic_url'].replace('{width}', str(ww)); tmp = f'/dev/shm/tg/coc/dl_{key}.{x["ext"]}'
+        x = c[0]; ww = min(w, x['width']); url = x['generic_url'].replace('{width}', str(ww)); tmp = f'/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/tmp/dl_{key}.{x["ext"]}'
         subprocess.run(['curl', '-s', '-m', '180', '-A', 'Mozilla/5.0', '-o', tmp, url]); im = Image.open(tmp)
         if key.startswith('s_'): out = f'{ROOT}/rm/public/a/sp/{key}.png'; im.convert('RGBA').save(out)
         else: out = f'{ROOT}/rm/public/a/photos/{key}.jpg'; im.convert('RGB').save(out, quality=90)

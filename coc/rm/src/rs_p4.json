@@ -377,81 +377,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": [
-       {
-        "sp": "s_th8",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
-      "dim": 0.3,
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      }
-     },
-     {
       "k": "cc_popup",
       "at": 0,
       "title": "Update",
@@ -491,11 +416,39 @@
          0.9
         ]
        }
-      ]
+      ],
+      "veil": 0.16
      }
     ],
     "seed": 55,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "ls_war",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.1599999999999997
+     },
+     {
+      "src": "sc_arena",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 3.01,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 17.733,
    "dur": 6.52,
@@ -511,50 +464,6 @@
     "p4_03"
    ],
    "snd": [
-    [
-     "ui",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "pop",
-     17.733
-    ],
-    [
-     "tick",
-     17.733
-    ],
     [
      "ui",
      17.733
@@ -1061,6 +970,19 @@
       "vig": 0.4
      },
      {
+      "k": "zphoto",
+      "src": "sbfly",
+      "at": 2.2,
+      "credit": "(U.S. Air Force photo by Staff Sgt. Staci Miller) \u00b7 Public domain",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
       "k": "cc_frame",
       "at": [
        "L_p4_10",
@@ -1124,6 +1046,10 @@
     [
      "paper",
      60.843
+    ],
+    [
+     "paper",
+     62.843
     ],
     [
      "ui",
@@ -1201,7 +1127,7 @@
      {
       "k": "cc_result",
       "at": 0,
-      "veil": 0.4,
+      "veil": 0.34,
       "title": "Most viewed",
       "sub": "Super Bowl adverts on YouTube, 2015",
       "stars": [
@@ -1234,11 +1160,46 @@
     ],
     "seed": 61,
     "flat": true,
-    "bg": {
-     "src": "ls2019",
-     "cap": "Clash of Clans \u00b7 Supercell",
-     "b": 0.35
-    }
+    "bg": [
+     {
+      "src": "sbfly",
+      "cap": "(U.S. Air Force photo by Staff Sgt. Staci Miller) \u00b7 Public domain",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.8333333333333335
+     },
+     {
+      "src": "stadium",
+      "cap": "Gage Skidmore from Peoria, AZ, United States of America \u00b7 CC BY-SA 2.0",
+      "at": 2.6833333333333336,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 5.7666666666666675
+     },
+     {
+      "src": "ls15",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 5.616666666666667,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 79.063,
    "dur": 8.8,
@@ -1273,42 +1234,89 @@
    "props": {
     "els": [
      {
-      "k": "cc_chart",
+      "k": "zphoto",
+      "src": "s4b",
       "at": 0,
-      "veil": 0.2,
-      "title": "App Store and Google Play, 2015",
-      "tabs": [
-       "Paid",
-       "Free",
-       "Top Grossing"
-      ],
-      "tab": 2,
-      "n": 7,
-      "x": 260,
-      "frm": 3,
-      "to": 0,
-      "moveAt": [
+      "credit": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "out": [
        "tg",
-       -0.8
+       -0.6
       ],
-      "side": {
-       "text": "$1.5M",
-       "s": 130,
-       "sub": "a day, about",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "gplaybooth",
+      "at": [
+       "tg",
+       -0.6
+      ],
+      "credit": "Solomon203 \u00b7 CC BY-SA 4.0",
+      "label": "Top grossing",
+      "sub": "App Store and Google Play, 2015",
+      "labAt": [
+       "tg",
+       -0.3
+      ],
+      "out": [
+       "n",
+       -0.7
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "phones5",
+      "at": [
+       "n",
+       -0.7
+      ],
+      "credit": "Kskhh \u00b7 CC BY-SA 4.0",
+      "b": 0.7,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_hud",
+      "at": [
+       "n",
+       -0.5
+      ],
+      "hud": {
+       "battle": false,
+       "shop": false
+      },
+      "big": {
        "at": [
         "n",
-        -0.3
-       ]
+        -0.4
+       ],
+       "text": "$1.5M",
+       "s": 220,
+       "y": 330,
+       "sub": "a day, about",
+       "ss": 60
       }
      }
     ],
     "seed": 62,
-    "flat": true,
-    "bg": {
-     "src": "ls9",
-     "cap": "Clash of Clans \u00b7 Supercell",
-     "b": 0.35
-    }
+    "flat": true
    },
    "start": 87.863,
    "dur": 10.03,
@@ -1325,16 +1333,24 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      87.863
     ],
     [
-     "whoosh1",
+     "paper",
      89.663
     ],
     [
+     "paper",
+     93.373
+    ],
+    [
+     "ui",
+     93.773
+    ],
+    [
      "tick",
-     93.973
+     93.873
     ]
    ]
   },
@@ -1343,11 +1359,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
      {
       "k": "cc_bars",
       "at": 0,
@@ -1385,7 +1396,47 @@
      }
     ],
     "seed": 63,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "hq2",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.1566666666666663
+     },
+     {
+      "src": "hq3",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 3.0066666666666664,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.413333333333333
+     },
+     {
+      "src": "softbank",
+      "cap": "\u3063 \u00b7 CC BY-SA 3.0",
+      "at": 6.263333333333333,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 97.893,
    "dur": 9.77,
@@ -1403,10 +1454,6 @@
     "p4_15"
    ],
    "snd": [
-    [
-     "ui",
-     97.893
-    ],
     [
      "ui",
      97.893
@@ -1600,133 +1647,133 @@
    "id": "p4_01",
    "start": 8.2,
    "dur": 4.223,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_01.wav",
    "text": "Players could join a clan. They could chat, and donate troops to each other."
   },
   {
    "id": "p4_02",
    "start": 13.323,
    "dur": 3.51,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_02.wav",
    "text": "But every attack was one player against one village."
   },
   {
    "id": "p4_03",
    "start": 17.733,
    "dur": 5.62,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_03.wav",
    "text": "On the 9th of April 2014, that changed, with an update called Clan Wars."
   },
   {
    "id": "p4_04",
    "start": 24.253,
    "dur": 4.03,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_04.wav",
    "text": "Two clans are matched. There is a day to prepare, and a day of battle."
   },
   {
    "id": "p4_05",
    "start": 28.933,
    "dur": 4.79,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_05.wav",
    "text": "Every member gets two attacks. Every attack can earn up to three stars."
   },
   {
    "id": "p4_05b",
    "start": 34.373,
    "dur": 3.6,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_05b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_05b.wav",
    "text": "Three stars means the enemy village has been completely destroyed."
   },
   {
    "id": "p4_06",
    "start": 38.623,
    "dur": 3.53,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_06.wav",
    "text": "The clan with the most stars wins, and takes the bonus loot."
   },
   {
    "id": "p4_06b",
    "start": 42.803,
    "dur": 3.91,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_06b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_06b.wav",
    "text": "Win or lose, your clan mates can watch every attack you make."
   },
   {
    "id": "p4_07",
    "start": 47.713,
    "dur": 4.3,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_07.wav",
    "text": "The launch was rough. Players complained of long waits and glitches."
   },
   {
    "id": "p4_08",
    "start": 52.913,
    "dur": 6.93,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_08.wav",
    "text": "But it turned a solo habit into a team sport. Now, forty-nine other people were counting on your attack."
   },
   {
    "id": "p4_09",
    "start": 60.843,
    "dur": 1.45,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_09.wav",
    "text": "Then came the advert."
   },
   {
    "id": "p4_10",
    "start": 63.143,
    "dur": 6.91,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_10.wav",
    "text": "Super Bowl forty-nine, February 2015. Sixty seconds, for about 9 million dollars."
   },
   {
    "id": "p4_11",
    "start": 71.053,
    "dur": 7.11,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_11.wav",
    "text": "Liam Neeson sits in a coffee shop, in a parody of his film Taken, swearing revenge on the player who raided his village."
   },
   {
    "id": "p4_12",
    "start": 79.063,
    "dur": 3.72,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_12.wav",
    "text": "It became the most viewed Super Bowl advert of that year on YouTube."
   },
   {
    "id": "p4_12b",
    "start": 83.433,
    "dur": 3.53,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_12b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_12b.wav",
    "text": "When YouTube asked viewers to vote for their favourite, it came second."
   },
   {
    "id": "p4_13",
    "start": 87.863,
    "dur": 9.13,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_13.wav",
    "text": "In 2015, Clash of Clans was the top grossing app on both the App Store and Google Play, at about 1.5 million dollars a day."
   },
   {
    "id": "p4_14",
    "start": 97.893,
    "dur": 4.22,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_14.wav",
    "text": "Supercell's revenue for the year reached 2.3 billion dollars."
   },
   {
    "id": "p4_15",
    "start": 102.763,
    "dur": 4.0,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_15.wav",
    "text": "In June, SoftBank raised its stake to 73 percent."
   },
   {
    "id": "p4_16",
    "start": 107.663,
    "dur": 4.154,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p4_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p4_16.wav",
    "text": "Everything was going up. And then the game changed one rule."
   }
  ],

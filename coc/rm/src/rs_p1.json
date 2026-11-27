@@ -139,11 +139,20 @@
     ],
     "seed": 11,
     "flat": true,
-    "bg": {
-     "src": "helsinki2",
-     "cap": "William John Gauthier from Denmark \u00b7 CC BY-SA 2.0",
-     "b": 0.4
-    }
+    "bg": [
+     {
+      "src": "bridge",
+      "cap": "JIP \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 17.1,
    "dur": 4.365,
@@ -212,16 +221,39 @@
        "stay",
        -0.4
       ],
-      "h": 760
+      "h": 760,
+      "veil": 0.16
      }
     ],
     "seed": 12,
     "flat": true,
-    "bg": {
-     "src": "helsinki2",
-     "cap": "William John Gauthier from Denmark \u00b7 CC BY-SA 2.0",
-     "b": 0.3
-    }
+    "bg": [
+     {
+      "src": "helsinki",
+      "cap": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.51
+     },
+     {
+      "src": "otaniemi",
+      "cap": "Aatu Dorochenko \u00b7 CC BY-SA 4.0",
+      "at": 3.36,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 21.465,
    "dur": 7.22,
@@ -293,11 +325,20 @@
     ],
     "seed": 13,
     "flat": true,
-    "bg": {
-     "src": "helsinki2",
-     "cap": "William John Gauthier from Denmark \u00b7 CC BY-SA 2.0",
-     "b": 0.4
-    }
+    "bg": [
+     {
+      "src": "helsinki2",
+      "cap": "William John Gauthier from Denmark \u00b7 CC BY-SA 2.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 28.685,
    "dur": 5.3,
@@ -335,11 +376,6 @@
    "comp": "t",
    "props": {
     "els": [
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
      {
       "k": "cc_popup",
       "at": 0,
@@ -395,11 +431,39 @@
          0.6
         ]
        }
-      ]
+      ],
+      "veil": 0.16
      }
     ],
     "seed": 14,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "espoo",
+      "cap": "Tiia Monto \u00b7 CC BY-SA 3.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 4.025
+     },
+     {
+      "src": "niitty3",
+      "cap": "Drefer \u00b7 CC BY-SA 4.0",
+      "at": 3.875,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 33.985,
    "dur": 8.25,
@@ -416,10 +480,6 @@
     "p1_05"
    ],
    "snd": [
-    [
-     "ui",
-     33.985
-    ],
     [
      "ui",
      33.985
@@ -477,6 +537,19 @@
       "b": 0.96,
       "sat": 1.0,
       "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "niitty2",
+      "at": 3.3,
+      "credit": "Markus S\u00e4ynevirta \u00b7 CC BY-SA 4.0",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
      }
     ],
     "seed": 15,
@@ -498,6 +571,10 @@
     [
      "paper",
      42.235
+    ],
+    [
+     "paper",
+     45.335
     ]
    ]
   },
@@ -509,7 +586,7 @@
      {
       "k": "cc_popup",
       "at": 0,
-      "veil": 0.3,
+      "veil": 0.16,
       "title": "First office",
       "left": true,
       "w": 1180,
@@ -563,11 +640,33 @@
     ],
     "seed": 16,
     "flat": true,
-    "bg": {
-     "src": "niitty",
-     "cap": "Drefer \u00b7 CC BY-SA 4.0",
-     "b": 0.3
-    }
+    "bg": [
+     {
+      "src": "niitty4",
+      "cap": "Drefer \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 5.5
+     },
+     {
+      "src": "coffee",
+      "cap": "Tiia Monto \u00b7 CC BY-SA 4.0",
+      "at": 5.35,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 48.055,
    "dur": 8.41,
@@ -659,11 +758,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
-     {
       "k": "cc_bars",
       "at": 0,
       "veil": 0.25,
@@ -711,7 +805,60 @@
      }
     ],
     "seed": 18,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "niitty2",
+      "cap": "Markus S\u00e4ynevirta \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.6149999999999998
+     },
+     {
+      "src": "tekes",
+      "cap": "Htm \u00b7 CC BY-SA 3.0",
+      "at": 3.465,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 7.33
+     },
+     {
+      "src": "helsinki",
+      "cap": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "at": 7.18,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 11.045
+     },
+     {
+      "src": "hq2",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 10.895,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 63.965,
    "dur": 14.86,
@@ -730,10 +877,6 @@
     "p1_09b"
    ],
    "snd": [
-    [
-     "ui",
-     63.965
-    ],
     [
      "ui",
      63.965
@@ -945,11 +1088,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
-     {
       "k": "cc_browser",
       "at": 0,
       "urlAt": [
@@ -986,7 +1124,47 @@
      }
     ],
     "seed": 21,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "otaniemi",
+      "cap": "Aatu Dorochenko \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.7266666666666666
+     },
+     {
+      "src": "bridge",
+      "cap": "JIP \u00b7 CC BY-SA 4.0",
+      "at": 3.5766666666666667,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 7.553333333333334
+     },
+     {
+      "src": "espoo",
+      "cap": "Tiia Monto \u00b7 CC BY-SA 3.0",
+      "at": 7.403333333333333,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 93.035,
    "dur": 11.48,
@@ -1006,10 +1184,6 @@
     "p1_11b"
    ],
    "snd": [
-    [
-     "ui",
-     93.035
-    ],
     [
      "ui",
      93.035
@@ -1055,16 +1229,39 @@
         ],
         "sold": "\u20ac8M"
        }
-      ]
+      ],
+      "veil": 0.16
      }
     ],
     "seed": 22,
     "flat": true,
-    "bg": {
-     "src": "hq2",
-     "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
-     "b": 0.3
-    }
+    "bg": [
+     {
+      "src": "hq4",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.945
+     },
+     {
+      "src": "hq2",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 2.795,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 104.515,
    "dur": 6.09,
@@ -1100,11 +1297,6 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
-      "at": 0,
-      "items": []
-     },
-     {
       "k": "cc_browser",
       "at": 0,
       "urlAt": -5,
@@ -1129,7 +1321,7 @@
       "title": "Gunshine",
       "w": 980,
       "h": 520,
-      "veil": 0.4,
+      "veil": 0.16,
       "lines": [
        {
         "text": "November 2011",
@@ -1157,7 +1349,34 @@
      }
     ],
     "seed": 23,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "niitty",
+      "cap": "Drefer \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.695
+     },
+     {
+      "src": "box",
+      "cap": "MrBeastRapper \u00b7 CC BY-SA 4.0",
+      "at": 2.545,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
    },
    "start": 110.605,
    "dur": 5.59,
@@ -1172,10 +1391,6 @@
     "p1_13"
    ],
    "snd": [
-    [
-     "ui",
-     110.605
-    ],
     [
      "ui",
      110.605
@@ -1200,16 +1415,30 @@
    "props": {
     "els": [
      {
-      "k": "cc_frame",
+      "k": "zphoto",
+      "src": "applestore",
+      "at": 0,
+      "credit": "Tony Hisgett from Birmingham, UK \u00b7 CC BY 2.0",
+      "out": [
+       "scr",
+       -1.0
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "ipad1",
       "at": [
        "scr",
-       -1.2
+       -1.0
       ],
-      "kind": "ipad",
-      "w": 980,
-      "src": "sc_frost",
-      "pos": "40% 60%",
-      "dy": -20,
+      "credit": "Yutaka Tsutano \u00b7 CC BY 2.0",
       "label": "A new kind of screen",
       "labAt": [
        "scr",
@@ -1218,19 +1447,23 @@
       "out": [
        "L_p1_15",
        -0.2
-      ]
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
      },
      {
-      "k": "cc_frame",
+      "k": "zphoto",
+      "src": "ipad2q",
       "at": [
        "L_p1_15",
        -0.2
       ],
-      "kind": "ipad",
-      "w": 980,
-      "src": "sc_frost",
-      "pos": "40% 60%",
-      "dy": -20,
+      "credit": "Andreas Johannsen \u00b7 CC BY 2.0",
       "label": "Tablet first",
       "sub": "From now on, Supercell builds for the iPad first",
       "labAt": [
@@ -1240,16 +1473,18 @@
       "subAt": [
        "ipad",
        -0.6
-      ]
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
      }
     ],
     "seed": 24,
-    "flat": true,
-    "bg": {
-     "src": "hq2",
-     "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
-     "b": 0.25
-    }
+    "flat": true
    },
    "start": 116.195,
    "dur": 10.92,
@@ -1269,12 +1504,16 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
+     116.195
+    ],
+    [
+     "paper",
      118.185
     ],
     [
-     "ui",
-     121.045
+     "paper",
+     120.845
     ]
    ]
   },
@@ -1339,140 +1578,140 @@
    "id": "p1_01",
    "start": 8.2,
    "dur": 7.9,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_01.wav",
    "text": "Helsinki, the year 2000. Ilkka Paananen becomes chief executive of a small mobile games studio called Sumea."
   },
   {
    "id": "p1_02",
    "start": 17.1,
    "dur": 3.465,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_02.wav",
    "text": "One of its founders is a designer named Mikko Kodisoja."
   },
   {
    "id": "p1_03",
    "start": 21.465,
    "dur": 6.32,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_03.wav",
    "text": "In 2004, an American company, Digital Chocolate, buys the studio. The two of them stay on."
   },
   {
    "id": "p1_04",
    "start": 28.685,
    "dur": 4.4,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_04.wav",
    "text": "In 2010, Kodisoja leaves. Paananen follows soon after."
   },
   {
    "id": "p1_05",
    "start": 33.985,
    "dur": 7.25,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_05.wav",
    "text": "On the 14th of May 2010, with four other founders, they register a new company. They call it Supercell."
   },
   {
    "id": "p1_06",
    "start": 42.235,
    "dur": 4.92,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_06.wav",
    "text": "The first office is in Niittykumpu, a district of Espoo, just outside Helsinki."
   },
   {
    "id": "p1_07",
    "start": 48.055,
    "dur": 7.51,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_07.wav",
    "text": "By the company's own account, it was one room of 30 square metres, with six desks from a recycling centre, and a coffee maker."
   },
   {
    "id": "p1_08",
    "start": 56.465,
    "dur": 6.5,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_08.wav",
    "text": "As more people arrived, the chief executive moved his desk into the hallway. His desk was a cardboard box."
   },
   {
    "id": "p1_09",
    "start": 63.965,
    "dur": 7.88,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_09.wav",
    "text": "The money was small. The two of them put in 250,000 euros. A Finnish state agency lent 400,000 more."
   },
   {
    "id": "p1_09b",
    "start": 72.495,
    "dur": 5.33,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_09b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_09b.wav",
    "text": "That October, outside investors added a seed round of 750,000 euros."
   },
   {
    "id": "p1_10",
    "start": 78.825,
    "dur": 7.6,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_10.wav",
    "text": "The idea was big. Small teams, which they called cells, would each make a game, and decide for themselves what to do with it."
   },
   {
    "id": "p1_10b",
    "start": 87.325,
    "dur": 4.81,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_10b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_10b.wav",
    "text": "Paananen has said his goal is to be the least powerful chief executive in the world."
   },
   {
    "id": "p1_11",
    "start": 93.035,
    "dur": 4.8,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_11.wav",
    "text": "Their first game was called Gunshine. It ran in a web browser, and on Facebook."
   },
   {
    "id": "p1_11b",
    "start": 98.435,
    "dur": 5.18,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_11b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_11b.wav",
    "text": "It was an online role-playing game with guns, and the plan was for it to work on every device."
   },
   {
    "id": "p1_12",
    "start": 104.515,
    "dur": 5.19,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_12.wav",
    "text": "In May 2011, the investor Accel Partners put 8 million euros into the company."
   },
   {
    "id": "p1_13",
    "start": 110.605,
    "dur": 4.69,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_13.wav",
    "text": "Six months later, in November 2011, Supercell gave up on Gunshine."
   },
   {
    "id": "p1_14",
    "start": 116.195,
    "dur": 4.4,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_14.wav",
    "text": "The players were not staying. And the world was moving to a new kind of screen."
   },
   {
    "id": "p1_15",
    "start": 121.245,
    "dur": 4.87,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_15.wav",
    "text": "So the company made a decision. From now on, it would build for the iPad first."
   },
   {
    "id": "p1_16",
    "start": 127.115,
    "dur": 5.11,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_16.wav",
    "text": "It had one more habit. When a game was killed, the team that made it was given champagne."
   },
   {
    "id": "p1_17",
    "start": 132.925,
    "dur": 2.92,
-   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p1_17.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_17.wav",
    "text": "In the next year, they would open quite a few bottles."
   }
  ],
