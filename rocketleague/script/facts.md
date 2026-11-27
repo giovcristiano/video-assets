@@ -29,7 +29,7 @@ Every line of `script.py` carries source keys. Raw text of each source is in `re
 - "Pitched the idea to publishers twice" = the Battle-Cars pitch to publishers (none interested) and the 2011 pitch of the sequel to Electronic Arts.
 - The 1983 text adventure lines on screen, the blueprint drawing, the seat counters and the rarity cards are illustrations and are marked or plainly schematic; no figure on screen is invented. Blueprint prices are shown as a percentage (100% to 50%), because the credit prices are not in the sources.
 - Launch price of Rocket League is not in the saved sources, so the store device says "Paid game", not a price.
-- The Madrid 2019 beat uses a photograph of the Palacio Vistalegre in Madrid as a picture of the city only; the film does not say which venue hosted the final.
+- The Madrid 2019 beat has no photograph (the arena device carries it); the film does not say which venue hosted the final.
 - The Lyon 2025 beat shows the Parc Olympique Lyonnais at Décines; the final was at the arena beside it, and the caption says so.
 
 ## People named, and their photographs
