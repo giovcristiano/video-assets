@@ -40,7 +40,7 @@ CUTS = {
  'night': ['o_br20'], 'once': ['party6'], 'bythen': ['e3_a'], 'built': ['gc17'], 'later': ['epichq'], 'tease': ['cos17a'],
  'potomac': ['potomac'], 'kid': ['sw17a'], 'zzt': ['sw16b'], 'unreal': ['ue16a', 'ue_b2'], 'cliff': ['cl06a'], 'cary': ['epic_bld'], 'jam': ['gow_trike', 'cl_g3'], 'mix': ['cl_cc11'], 'vga': ['cm4'], 'quote': ['cl_e308'], 'weeks': ['mustard3'], 'six': ['cl06b'], 'why': ['cl_e310'],
  # chapter 2
- 'engine': ['ue16b', 'ue_b3'], 'late': ['cl_gd'], 'biz': ['cl06c'], 'tencent': ['tencent2', 'tencent3'], 'left': ['cl_rod', 'cl16'], 'systems': ['statue', 'gow_gun'], 'mini': ['gow_graf'], 'poland': ['epic_berlin'], 'paragon': ['rein'], 'sale': ['cos17b'], 'four': ['cos17c'], 'spring': ['paxc2'],
+ 'engine': ['ue16b', 'ue_b3'], 'late': ['cl_gd'], 'biz': ['cl06c'], 'tencent': ['tencent2', 'tencent3'], 'left': ['cl_rod', 'cl16'], 'systems': ['statue', 'gow_gun'], 'mini': ['gow_graf'], 'poland': ['epic_berlin'], 'paragon': [], 'sale': ['cos17b'], 'four': ['cos17c'], 'spring': ['paxc2'],
  # chapter 3
  'pubg': ['pubg'], 'loved': ['ue_booth'], 'ride': ['disney2', 'e3_bus', 'fs2'], 'work': ['gdc18b'], 'rule': ['gdc18', 'la_cc'], 'map': ['e3_drop'], 'free': ['e3_c', 'fs1'], 'out': ['ps4b'], 'sued': ['seoul2', 'seoul3'], 'point': ['iem'],
  # chapter 4

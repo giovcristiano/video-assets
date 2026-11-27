@@ -227,7 +227,7 @@ export const FnBoard = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if 
     <Credit t={t}>{e.credit}</Credit></AbsoluteFill>; };
 
 // ---- a phone: two ways to pay, or a store listing that disappears and comes back
-const PhoneFrame = ({children, x, y = 110, w = 440, h = 860}) => <div style={{position: 'absolute', left: x, top: y, width: w, height: h, borderRadius: 54, background: '#0a0d18', border: '8px solid #2c3242', boxShadow: '0 30px 80px rgba(0,0,0,.55)', overflow: 'hidden'}}><div style={{position: 'absolute', left: w / 2 - 60, top: 10, width: 120, height: 26, borderRadius: 20, background: '#000', zIndex: 3}}/>{children}</div>;
+const PhoneFrame = ({children, x, y = 110, w = 440, h = 860}) => <div style={{position: 'absolute', left: x, top: y, width: w, height: h, borderRadius: 54, background: '#0a0d18', border: '8px solid #2c3242', boxShadow: '0 30px 80px rgba(0,0,0,.55)', overflow: 'hidden'}}><div style={{position: 'absolute', left: w / 2 - 60, top: 10, width: 120, height: 26, borderRadius: 20, background: '#000'}}/>{children}</div>;
 const AppIcon = ({s = 120}) => <div style={{width: s, height: s, borderRadius: s * .22, background: 'linear-gradient(160deg,#58c0ff,#1b55d8 60%,#8a3ff0)', display: 'flex', alignItems: 'center', justifyContent: 'center'}}><div style={{transform: 'rotate(-8deg)'}}><Piece mat={'wood'} s={s * .5}/></div></div>;
 export const FnPhone = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null;
   if (e.mode === 'pay') { const o = e.opts || []; const sel = e.selAt != null && t >= A(c, e.selAt); return <AbsoluteFill style={fin(t, at, .4)}><Back bg={e.bg || 'sky'} t={t - at} sd={sd} b={e.b}/>
