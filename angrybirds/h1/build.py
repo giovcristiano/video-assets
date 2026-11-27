@@ -78,11 +78,32 @@ def parts_js():
     open(f'{ROOT}/rm/src/parts.js', 'w').write(''.join(f"import p{n} from './rs_p{n}.json';\n" for n in have_) + 'export const PARTS = {' + ', '.join(f"'{n}': p{n}" for n in have_) + '};\n')
 # a held photograph closes each chapter (no narration): a breath before the next card
 END = {1: ('iphone2', 'The iPhone', 'The screen the next game is built for'), 2: ('helsinki', 'Helsinki', 'December 2009'), 3: ('iphone', '2010', 'Number one on the iPhone'), 4: ('hq', 'Rovio Entertainment', 'Espoo, Finland'),
-       5: ('abland3', 'Angry Birds Land', 'Särkänniemi, Finland'), 6: ('tampere', 'Tampere, Finland', ''), 7: ('hq1', 'Rovio', 'Espoo, Finland'), 9: ('strong2', 'The Strong National Museum of Play', 'Rochester, New York')}
+       5: ('abland3', 'Angry Birds Land', 'Särkänniemi, Finland'), 6: ('tampere', 'Tampere, Finland', ''), 7: ('keil2', 'Keilaniemi, Espoo', 'Where Rovio has its offices'), 9: ('strong2', 'The Strong National Museum of Play', 'Rochester, New York')}
+from ins import INS
+from bk import _shift
+NPH = [0]
+def _ph(key, at, label, sub, i, **kw):
+    z = [[1.03, 1.11], [1.12, 1.04], [1.05, 1.13]][i % 3]; return ph(key, at, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), zoom=z, labAt=_shift(at, .35), **kw)
+def cut_in(sc):
+    """the real pictures of h1/ins.py, cut into this scene"""
+    rows = INS.get(sc['name']); els = list(sc['props']['els']); snd = list(sc['snd'])
+    if not rows: return sc
+    def add(kind, key, *a):
+        if not have(key): print('  no picture', key, 'for', sc['name']); return
+        NPH[0] += 1
+        if kind == 'lead': out, lab, sub = a; els.append(_ph(key, 0, lab, sub, NPH[0], fade=.12, out=out))
+        elif kind == 'tail': at, lab, sub = a; els.append(_ph(key, at, lab, sub, NPH[0])); snd.append(('paper', _shift(at, -.2)))
+        elif kind == 'mid': at, out, lab, sub = a; els.append(_ph(key, at, lab, sub, NPH[0], out=out)); snd.append(('paper', _shift(at, -.2)))
+    for r in rows:
+        if r[0] == 'only':
+            if all(have(x[1]) for x in r[1]): els = []; snd = []
+            for x in r[1]: add(*x)
+        else: add(*r)
+    return dict(sc, props=dict(sc['props'], els=els), snd=snd)
 def finish(n, scenes):
     out = []
     for sc in scenes:
-        if sc['comp'] == 't': sc = dict(sc, post=sc['post'] + .3)
+        if sc['comp'] == 't': sc = cut_in(dict(sc, post=sc['post'] + .3))
         out.append(sc)
     k, lab, sub = END.get(n, ('', '', ''))
     if k and have(k) and n != 9: out.append(B(f'end{n}', [], hold=3.4, post=.4, flat=True, els=[ph(k, 0, label=lab, **({'sub': sub} if sub else {}), labAt=.5, zoom=[1.03, 1.1])]))
