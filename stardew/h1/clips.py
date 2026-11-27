@@ -8,16 +8,17 @@ import numpy as np
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); DL = '/dev/shm/tg/stardew/dl'; OUT = f'{ROOT}/rm/public/a/vid'; os.makedirs(OUT, exist_ok=True)
 YT = 'https://www.youtube.com/watch?v='
 SRC = {
- 'tr': dict(f=f'{DL}/trailer/m0.mp4', what='Stardew Valley launch trailer, 2016', url='https://store.steampowered.com/app/413150/Stardew_Valley/', r=[(8, 184)]),
- 'ycon': dict(f=f'{DL}/yt/y_7IDfb0kU4ws.mp4', what='Stardew Valley console release trailer, 2016', url=YT + '7IDfb0kU4ws', r=[(5, 178)]),
- 'y11': dict(f=f'{DL}/yt/y_xf9e3c-nMRA.mp4', what='Stardew Valley 1.1 launch trailer, 2016', url=YT + 'xf9e3c-nMRA', r=[(8, 58)]),
- 'ymp': dict(f=f'{DL}/yt/y_-vlBE3vSfNU.mp4', what='Stardew Valley multiplayer update trailer, 2018', url=YT + '-vlBE3vSfNU', r=[(6, 74)]),
+ 'tr': dict(f=f'{DL}/trailer/m0.mp4', what='Stardew Valley launch trailer, 2016', url='https://store.steampowered.com/app/413150/Stardew_Valley/', r=[(8, 172)]),
+ 'ycon': dict(f=f'{DL}/yt/y_7IDfb0kU4ws.mp4', what='Stardew Valley console release trailer, 2016', url=YT + '7IDfb0kU4ws', r=[(5, 168)]),
+ 'y11': dict(f=f'{DL}/yt/y_xf9e3c-nMRA.mp4', what='Stardew Valley 1.1 launch trailer, 2016', url=YT + 'xf9e3c-nMRA', r=[(8, 52)]),
+ 'ymp': dict(f=f'{DL}/yt/y_-vlBE3vSfNU.mp4', what='Stardew Valley multiplayer update trailer, 2018', url=YT + '-vlBE3vSfNU', r=[(6, 66)]),
  'y14': dict(f=f'{DL}/yt/y_4IYbC5o-a-A.mp4', what='Stardew Valley gameplay footage, fall 2014', url=YT + '4IYbC5o-a-A', r=[(0, 104)]),
  'a12': dict(f=f'{DL}/yt/y_geiTg6Z7w3A.mp4', what='10-year anniversary video: the 2012 build', url=YT + 'geiTg6Z7w3A', r=[(52, 286)]),
+ 'a13': dict(f=f'{DL}/yt/y_geiTg6Z7w3A.mp4', what='10-year anniversary video: the 2013 build', url=YT + 'geiTg6Z7w3A', r=[(296, 430)], edge=-1),
  'a14': dict(f=f'{DL}/yt/y_geiTg6Z7w3A.mp4', what='10-year anniversary video: the 2014 build', url=YT + 'geiTg6Z7w3A', r=[(597, 682)]),
  'a15': dict(f=f'{DL}/yt/y_geiTg6Z7w3A.mp4', what='10-year anniversary video: the August 2015 build', url=YT + 'geiTg6Z7w3A', r=[(687, 820)]),
  'alate': dict(f=f'{DL}/yt/y_geiTg6Z7w3A.mp4', what='10-year anniversary video: the updates', url=YT + 'geiTg6Z7w3A', r=[(1002, 1088), (1101, 1174)]),
- 'yhc': dict(f=f'{DL}/yt/y_kJy7LF789lo.mp4', what='Haunted Chocolatier early gameplay, 2021', url=YT + 'kJy7LF789lo', r=[(4, 140)]),
+ 'yhc': dict(f=f'{DL}/yt/y_kJy7LF789lo.mp4', what='Haunted Chocolatier early gameplay, 2021', url=YT + 'kJy7LF789lo', r=[(4, 140)], lo=34, dk=.62),
  'ybg': dict(f=f'{DL}/yt/y_31Sz4vMWYes.mp4', what='Stardew Valley: The Board Game trailer, 2021', url=YT + '31Sz4vMWYes', r=[(4, 48)]),
 }
 FPS = 4
@@ -32,8 +33,8 @@ for k, s in SRC.items():
         fr = scan(s['f'], a, b)
         if len(fr) < 8: continue
         mean = fr.mean((1, 2)); std = fr.std((1, 2)); edge = np.minimum(fr[:, :, :2].mean((1, 2)), fr[:, :, -2:].mean((1, 2))); dark = (fr < 22).mean((1, 2))
-        ok = (mean > 52) & (mean < 232) & (std > 20) & (edge > 16) & (dark < .3)
-        diff = np.r_[0, np.abs(fr[1:] - fr[:-1]).mean((1, 2))]; cut = diff > 20
+        ok = (mean > s.get('lo', 50)) & (mean < 232) & (std > 18) & (edge > s.get('edge', 14)) & (dark < s.get('dk', .4))
+        cut = np.zeros(len(fr), bool)             # a clip may hold one of the trailer's own cuts; only slates, fades and dark stretches end it
         runs = []; i0 = None
         for i in range(len(fr) + 1):
             good = i < len(fr) and ok[i] and not (cut[i] and i0 is not None and i > i0)
@@ -41,9 +42,9 @@ for k, s in SRC.items():
             if good and i0 is None: i0 = i
             if not good and i0 is not None: runs.append((i0, i)); i0 = None
         for i0, i1 in runs:
-            t0 = a + i0 / FPS + .3; t1 = a + i1 / FPS - .3; L = t1 - t0
-            if L < 3.4: continue
-            parts = max(1, round(L / 7.5)); pl = L / parts
+            t0 = a + i0 / FPS + .25; t1 = a + i1 / FPS - .25; L = t1 - t0
+            if L < 3.0: continue
+            parts = max(1, round(L / 6.5)); pl = L / parts
             for j in range(parts):
                 key = f'{k}{n:02d}'; st = round(t0 + j * pl, 2); du = round(min(pl, 9.5), 2); out = f'{OUT}/{key}.mp4'
                 if not os.path.exists(out):
