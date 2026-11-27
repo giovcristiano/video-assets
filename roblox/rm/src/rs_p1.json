@@ -176,11 +176,38 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "v": "DZo6u0c7DWk",
+      "frm": 0.5,
+      "at": 0,
+      "out": [
+       "L_co04",
+       -0.3
+      ],
+      "b": 0.66,
+      "clip": "p1_year_0",
+      "len": 7.033,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "zvid",
+      "v": "DZo6u0c7DWk",
+      "frm": 18,
+      "at": [
+       "L_co04",
+       -0.35
+      ],
+      "b": 0.66,
+      "clip": "p1_year_1",
+      "len": 5.6,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
       "k": "rw_hud",
       "at": 0,
-      "bg": "k_gameplay_on_roblox",
-      "b": 0.6,
-      "credit": "Roblox \u00b7 Roblox press kit",
+      "bg": null,
       "board": {
        "title": "Roblox",
        "col": "2025",
@@ -304,45 +331,20 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "k_millions_of_roblox_experienc",
+      "k": "zvid",
+      "v": "DZo6u0c7DWk",
+      "frm": 32,
       "at": 0,
-      "credit": "Roblox press kit",
-      "label": "Roblox did not make these games",
-      "labAt": 0.25,
-      "zoom": [
-       1.3,
-       1.42
-      ],
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.35,
-      "out": [
-       "its",
-       -0.1
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "k_environment_creation_in_robl",
-      "at": [
-       "its",
-       -0.15
-      ],
-      "credit": "Roblox press kit",
       "label": "Its users did",
-      "sub": "Roblox Studio, the tool they build with",
+      "sub": "Roblox did not make these games",
       "labAt": [
        "its",
-       0
+       -0.05
       ],
-      "zoom": [
-       1.3,
-       1.42
-      ],
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.35
+      "clip": "p1_users_0",
+      "len": 4.033,
+      "vw": 1920,
+      "vh": 1080
      }
     ],
     "seed": 4,
@@ -970,6 +972,19 @@
       "hl": [],
       "cap": "Interactive Physics \u00b7 Design Simulation Technologies",
       "push": 1.05
+     },
+     {
+      "k": "zvid",
+      "v": "PkNcd9uVF0Y_98_128",
+      "frm": 17,
+      "at": 0,
+      "out": 3.0,
+      "label": "Interactive Physics",
+      "sub": "The program, as its publisher shows it today",
+      "clip": "p1_ip_1",
+      "len": 3.533,
+      "vw": 1920,
+      "vh": 1080
      }
     ],
     "seed": 12,
@@ -1129,9 +1144,27 @@
    "props": {
     "els": [
      {
+      "k": "zwho",
+      "name": "Erik Cassel",
+      "role": "Later the co-founder of Roblox \u00b7 photo supplied to the channel",
+      "at": 0.1,
+      "photo": "p_cassel",
+      "pos": "50% 22%",
+      "pw": 380,
+      "ph": 560,
+      "tw": 820,
+      "out": [
+       "emp",
+       -0.5
+      ]
+     },
+     {
       "k": "zshot",
       "src": "kr_erik",
-      "at": 0.05,
+      "at": [
+       "emp",
+       -0.45
+      ],
       "w": 1500,
       "hl": [
        {
@@ -1142,20 +1175,8 @@
          51
         ],
         "at": [
-         "erik",
-         -0.05
-        ]
-       },
-       {
-        "b": [
-         676,
-         96,
-         568,
-         51
-        ],
-        "at": [
-         "erik",
-         1.0
+         "emp",
+         -0.3
         ]
        },
        {
@@ -1167,7 +1188,7 @@
         ],
         "at": [
          "emp",
-         -0.1
+         -0.05
         ]
        },
        {
@@ -1191,7 +1212,7 @@
     "bg": {
      "src": "macse",
      "cap": "Shelby Jueden \u00b7 CC BY 4.0",
-     "b": 0.22,
+     "b": 0.2,
      "pos": "50% 30%"
     }
    },
@@ -1210,20 +1231,20 @@
    ],
    "snd": [
     [
+     "ui",
+     100.483
+    ],
+    [
      "paper",
-     100.383
+     102.603
     ],
     [
      "mark",
-     101.413
+     103.053
     ],
     [
      "mark",
-     102.463
-    ],
-    [
-     "mark",
-     103.253
+     103.303
     ],
     [
      "mark",
@@ -1296,6 +1317,28 @@
        -0.25
       ],
       "title": "Physics lab - [lesson 4]"
+     },
+     {
+      "k": "zvid",
+      "v": "TfkmnWqTJWA",
+      "frm": 0,
+      "at": 0,
+      "frame": "card",
+      "dw": 1280,
+      "out": [
+       "car",
+       -1.0
+      ],
+      "label": "Not the lesson",
+      "sub": "A car jump built in Interactive Physics",
+      "labAt": [
+       "not",
+       -0.2
+      ],
+      "clip": "p1_chaos_1",
+      "len": 5.4,
+      "vw": 1280,
+      "vh": 618
      }
     ],
     "seed": 17,
@@ -1346,6 +1389,17 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "v": "QWg8LbV6dpM_40_80",
+      "frm": 0.3,
+      "at": 0,
+      "b": 0.42,
+      "clip": "p1_fun_0",
+      "len": 5.933,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
       "k": "zwho",
       "name": "David Baszucki",
       "role": "To TechCrunch, 2019 \u00b7 photo: Village Global, 2021",
@@ -1361,12 +1415,7 @@
      }
     ],
     "seed": 18,
-    "flat": true,
-    "bg": {
-     "src": "k_players_on_roblox",
-     "cap": "Roblox \u00b7 Roblox press kit",
-     "b": 0.2
-    }
+    "flat": true
    },
    "start": 122.168,
    "dur": 5.775,
@@ -2115,203 +2164,203 @@
    "id": "co01",
    "start": 0.9,
    "dur": 7.69,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co01.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co01.wav",
    "text": "On the 23rd of August 2025, more than 45 million people were inside Roblox at the same moment."
   },
   {
    "id": "co02",
    "start": 9.09,
    "dur": 8.09,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co02.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co02.wav",
    "text": "That autumn, a single game on it, built in four months by a group of young developers, reached 25 million players at once."
   },
   {
    "id": "co03",
    "start": 17.78,
    "dur": 6.4,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co03.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co03.wav",
    "text": "Across the whole of 2025, people spent 123.9 billion hours there."
   },
   {
    "id": "co04",
    "start": 24.58,
    "dur": 4.41,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co04.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co04.wav",
    "text": "And the people who make its games earned more than one and a half billion dollars."
   },
   {
    "id": "co05",
    "start": 29.69,
    "dur": 3.28,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co05.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co05.wav",
    "text": "Roblox did not make those games. Its users did."
   },
   {
    "id": "co06",
    "start": 33.57,
    "dur": 6.49,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co06.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co06.wav",
    "text": "Nineteen years earlier, in August 2006, its founder was on server duty, and sent his team an email."
   },
   {
    "id": "co07",
    "start": 40.86,
    "dur": 2.86,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co07.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co07.wav",
    "text": "\"Five people in game. A new record.\""
   },
   {
    "id": "co08",
    "start": 45.52,
    "dur": 3.01,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co08.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co08.wav",
    "text": "This is the entire story of Roblox."
   },
   {
    "id": "co09",
    "start": 49.53,
    "dur": 4.283,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/co09.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/co09.wav",
    "text": "And it starts in a physics class, with two cars about to crash."
   },
   {
    "id": "p1_01",
    "start": 62.513,
    "dur": 6.86,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_01.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_01.wav",
    "text": "Stanford University, 1985. David Baszucki graduates with a degree in electrical engineering."
   },
   {
    "id": "p1_02",
    "start": 69.973,
    "dur": 4.51,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_02.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_02.wav",
    "text": "As a teenager in Minnesota, he had spent hours programming on an Apple II."
   },
   {
    "id": "p1_03",
    "start": 74.983,
    "dur": 4.52,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_03.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_03.wav",
    "text": "In 1989, he founded a software company called Knowledge Revolution."
   },
   {
    "id": "p1_04",
    "start": 80.103,
    "dur": 5.59,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_04.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_04.wav",
    "text": "For schools, it made a physics lab that ran on a computer screen, called Interactive Physics."
   },
   {
    "id": "p1_05",
    "start": 86.193,
    "dur": 6.68,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_05.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_05.wav",
    "text": "Students could draw circles and blocks, join them with ropes and springs, change the gravity, and watch what happened."
   },
   {
    "id": "p1_06",
    "start": 94.173,
    "dur": 5.71,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_06.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_06.wav",
    "text": "The next year, a physics graduate from Cornell read about it in a magazine, and flew out for an interview."
   },
   {
    "id": "p1_07",
    "start": 100.383,
    "dur": 6.13,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_07.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_07.wav",
    "text": "His name was Erik Cassel. He joined as employee number three, and went on to run its engineering."
   },
   {
    "id": "p1_08",
    "start": 107.113,
    "dur": 4.67,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_08.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_08.wav",
    "text": "By Baszucki's account, millions of students around the world used Interactive Physics."
   },
   {
    "id": "p1_09",
    "start": 112.283,
    "dur": 4.89,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_09.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_09.wav",
    "text": "But when the company went into schools and labs, the students were not sticking to the lesson."
   },
   {
    "id": "p1_10",
    "start": 117.573,
    "dur": 3.595,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_10.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_10.wav",
    "text": "They were making car crashes. They were making buildings fall down."
   },
   {
    "id": "p1_11",
    "start": 122.168,
    "dur": 4.875,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_11.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_11.wav",
    "text": "\"The fun,\" Baszucki said later, \"seemed to be in building your own experiment.\""
   },
   {
    "id": "p1_12",
    "start": 127.943,
    "dur": 9.05,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_12.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_12.wav",
    "text": "In December 1998, a company called MacNeal-Schwendler agreed to buy Knowledge Revolution, for about 19.2 million dollars in cash."
   },
   {
    "id": "p1_13",
    "start": 137.893,
    "dur": 5.68,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_13.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_13.wav",
    "text": "Baszucki and Cassel both took senior roles there. After a few years, both of them left."
   },
   {
    "id": "p1_14",
    "start": 144.273,
    "dur": 4.48,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_14.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_14.wav",
    "text": "And they talked about what Baszucki called their ultimate idea for an online toy."
   },
   {
    "id": "p1_15",
    "start": 149.203,
    "dur": 6.6,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_15.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_15.wav",
    "text": "\"A 3D world that was completely physically simulated, where users could build, share and play.\""
   },
   {
    "id": "p1_16",
    "start": 157.003,
    "dur": 5.895,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_16.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_16.wav",
    "text": "In 2004, they incorporated a company, and worked from a small office in Menlo Park, California."
   },
   {
    "id": "p1_17",
    "start": 163.498,
    "dur": 4.05,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_17.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_17.wav",
    "text": "That summer, three web addresses led to the same empty page."
   },
   {
    "id": "p1_18",
    "start": 167.898,
    "dur": 5.015,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_18.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_18.wav",
    "text": "Go Blocks dot com. Dyna Blocks dot com. And Roblox dot com."
   },
   {
    "id": "p1_19",
    "start": 173.463,
    "dur": 1.45,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_19.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_19.wav",
    "text": "They kept the third name."
   },
   {
    "id": "p1_20",
    "start": 176.013,
    "dur": 5.692,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p1_20.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p1_20.wav",
    "text": "For two years it was just the two of them. Designing, talking, and coding, every day."
   }
  ],

@@ -22,11 +22,38 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "v": "LHdA7Yc-8Rg",
+      "frm": 13.5,
+      "at": 0,
+      "out": [
+       "large",
+       -0.8
+      ],
+      "b": 0.55,
+      "clip": "p3_stop_0",
+      "len": 7.533,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "zvid",
+      "v": "mq0CXVCxhl8",
+      "frm": 16.5,
+      "at": [
+       "large",
+       -0.85
+      ],
+      "b": 0.55,
+      "clip": "p3_stop_1",
+      "len": 4.4,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
       "k": "rw_hud",
       "at": 0,
-      "bg": "k_virtual_shopping_mall_on_rob",
-      "b": 0.55,
-      "credit": "Roblox \u00b7 Roblox press kit",
+      "bg": null,
       "board": {
        "title": "Who makes the games",
        "col": "2008",
@@ -96,6 +123,17 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "v": "85PNb99CT68",
+      "frm": 29.5,
+      "at": 0,
+      "b": 0.42,
+      "clip": "p3_script_0",
+      "len": 7.567,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
       "k": "zshot",
       "src": "tribute_api",
       "at": 0.05,
@@ -132,12 +170,7 @@
      }
     ],
     "seed": 48,
-    "flat": true,
-    "bg": {
-     "src": "k_creator_working_on_a_roblox_",
-     "cap": "Roblox \u00b7 Roblox press kit",
-     "b": 0.2
-    }
+    "flat": true
    },
    "start": 18.61,
    "dur": 7.42,
@@ -222,6 +255,23 @@
        "lk",
        0.5
       ]
+     },
+     {
+      "k": "zvid",
+      "v": "97dyt7MXWpo",
+      "frm": 3,
+      "at": 0,
+      "frame": "lcd",
+      "out": [
+       "lk",
+       -1.8
+      ],
+      "label": "Steady, and mostly unnoticed",
+      "sub": "Roblox in 2011",
+      "clip": "p3_quiet_1",
+      "len": 6.033,
+      "vw": 1280,
+      "vh": 720
      }
     ],
     "seed": 50,
@@ -252,23 +302,21 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "k_roblox_app_on_tablet",
+      "k": "zvid",
+      "v": "fklDq4AUClA_46_80",
+      "frm": 3,
       "at": 0,
-      "credit": "Roblox press kit",
+      "frame": "card",
       "label": "2012",
-      "sub": "Roblox arrives on the iPad \u00b7 shown here as it looks today",
+      "sub": "Roblox arrives on the iPad",
       "labAt": [
        "ip",
        -0.6
       ],
-      "zoom": [
-       1.02,
-       1.1
-      ],
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.35
+      "clip": "p3_ipad_0",
+      "len": 3.7,
+      "vw": 1280,
+      "vh": 720
      }
     ],
     "seed": 51,
@@ -298,23 +346,21 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "k_roblox_app_on_a_mobile_devic",
+      "k": "zvid",
+      "v": "fklDq4AUClA_46_80",
+      "frm": 17.5,
       "at": 0,
-      "credit": "Roblox press kit",
+      "frame": "card",
       "label": "One world",
-      "sub": "Phones and desktops on the same servers \u00b7 David Baszucki, February 2013",
+      "sub": "Mobile players on the same servers as desktops",
       "labAt": [
        "same",
        -0.6
       ],
-      "zoom": [
-       1.02,
-       1.1
-      ],
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.35
+      "clip": "p3_mobile_0",
+      "len": 6.1,
+      "vw": 1280,
+      "vh": 720
      }
     ],
     "seed": 52,
@@ -872,18 +918,33 @@
    "props": {
     "els": [
      {
-      "k": "zwords",
-      "text": "\u201cDave\u2019s Audacity of Vision\ncoupled with Erik\u2019s [[Capacity to Deliver]].\u201d",
-      "at": [
-       "d",
-       -0.5
-      ],
-      "s": 74,
-      "w": 1400,
-      "by": "An early Roblox engineer, in the same post",
-      "byAt": [
-       "e",
-       1.2
+      "k": "zpair",
+      "at": 0.1,
+      "size": 360,
+      "top": 170,
+      "s": 56,
+      "gap": 170,
+      "items": [
+       {
+        "name": "David Baszucki",
+        "role": "\u201cAudacity of Vision\u201d",
+        "at": [
+         "d",
+         -0.6
+        ],
+        "photo": "p_baszucki21",
+        "pos": "50% 22%"
+       },
+       {
+        "name": "Erik Cassel",
+        "role": "\u201cCapacity to Deliver\u201d",
+        "at": [
+         "e",
+         -0.6
+        ],
+        "photo": "p_cassel",
+        "pos": "50% 20%"
+       }
       ]
      }
     ],
@@ -891,8 +952,8 @@
     "flat": true,
     "bg": {
      "src": "k_inside_roblox_hq_offices_in_",
-     "cap": "Roblox headquarters \u00b7 Roblox press kit",
-     "b": 0.18
+     "cap": "Roblox press kit",
+     "b": 0.14
     }
    },
    "start": 94.725,
@@ -907,13 +968,33 @@
    "lines": [
     "p3_14"
    ],
-   "snd": []
+   "snd": [
+    [
+     "pop",
+     97.655
+    ],
+    [
+     "pop",
+     100.115
+    ]
+   ]
   },
   {
    "name": "apparel",
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "v": "mvQmmTMXoFw",
+      "frm": 16.9,
+      "at": 0,
+      "b": 0.42,
+      "clip": "p3_apparel_0",
+      "len": 7.867,
+      "vw": 1920,
+      "vh": 1080
+     },
      {
       "k": "rb_prompt",
       "at": 0.1,
@@ -937,12 +1018,7 @@
      }
     ],
     "seed": 60,
-    "flat": true,
-    "bg": {
-     "src": "k_roblox_landscape_avatar_cust",
-     "cap": "Roblox \u00b7 Roblox press kit",
-     "b": 0.2
-    }
+    "flat": true
    },
    "start": 103.075,
    "dur": 7.72,
@@ -977,112 +1053,112 @@
    "id": "p3_01",
    "start": 7.8,
    "dur": 4.27,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_01.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_01.wav",
    "text": "In 2008, Roblox stopped routinely making its own games."
   },
   {
    "id": "p3_02",
    "start": 12.52,
    "dur": 5.49,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_02.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_02.wav",
    "text": "It no longer needed to. The community was now large enough to make most of what there was to play."
   },
   {
    "id": "p3_03",
    "start": 18.61,
    "dur": 6.82,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_03.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_03.wav",
    "text": "It was Cassel who first thought Roblox needed a scripting engine, rather than the more hard-wired approach Baszucki had suggested."
   },
   {
    "id": "p3_04",
    "start": 26.03,
    "dur": 3.88,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_04.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_04.wav",
    "text": "Cassel also built much of Roblox's original web infrastructure."
   },
   {
    "id": "p3_05",
    "start": 30.41,
    "dur": 8.35,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_05.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_05.wav",
    "text": "For years the growth was steady, and mostly unnoticed. In 2010, an interview with Baszucki still called Roblox little-known."
   },
   {
    "id": "p3_06",
    "start": 39.46,
    "dur": 3.05,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_06.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_06.wav",
    "text": "By the end of 2012, it was running on the iPad."
   },
   {
    "id": "p3_06b",
    "start": 43.01,
    "dur": 5.33,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_06b.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_06b.wav",
    "text": "Mobile players, Baszucki said, joined the same game servers as everyone on a desktop."
   },
   {
    "id": "p3_07",
    "start": 48.94,
    "dur": 8.895,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_07.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_07.wav",
    "text": "And in February 2013, it reached one hundred thousand players online at the same time. The entire company went to Lake Tahoe to celebrate."
   },
   {
    "id": "p3_08",
    "start": 58.285,
    "dur": 3.84,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_08.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_08.wav",
    "text": "By the time they left, the number was a hundred and forty thousand."
   },
   {
    "id": "p3_09",
    "start": 62.925,
    "dur": 7.97,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_09.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_09.wav",
    "text": "That same month, on the morning of the 11th of February, Erik Cassel died. He had been battling cancer for three years."
   },
   {
    "id": "p3_10",
    "start": 71.895,
    "dur": 6.39,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_10.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_10.wav",
    "text": "After his diagnosis, Baszucki wrote, Cassel worked to make sure his knowledge was passed on to the engineering team."
   },
   {
    "id": "p3_11",
    "start": 78.985,
    "dur": 6.99,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_11.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_11.wav",
    "text": "\"He didn't go to the beach,\" Baszucki said years later. \"He didn't go to climb Mount Everest. He just kept working on Roblox.\""
   },
   {
    "id": "p3_12",
    "start": 86.975,
    "dur": 3.19,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_12.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_12.wav",
    "text": "The two of them had worked together for more than twenty years."
   },
   {
    "id": "p3_13",
    "start": 90.765,
    "dur": 3.06,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_13.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_13.wav",
    "text": "Baszucki called him the nicest guy he had ever met."
   },
   {
    "id": "p3_14",
    "start": 94.725,
    "dur": 7.45,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_14.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_14.wav",
    "text": "One of the early engineers put the partnership in a line. Dave's audacity of vision, coupled with Erik's capacity to deliver."
   },
   {
    "id": "p3_15",
    "start": 103.075,
    "dur": 6.12,
-   "file": "/workspace/tg/va/roblox/tts/ev/vincent/lines/p3_15.wav",
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_15.wav",
    "text": "That week, Roblox sold Erik Cassel apparel in its catalog. The proceeds went to cancer research."
   }
  ],

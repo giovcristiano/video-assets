@@ -19,8 +19,8 @@ WEL, GAG, T19, T20, XBX, LNX, AGE, AGC, AGU, BB4, CLS, CRS, G06, IPA, IPB, STU, 
  'tVeEucGN8MU', 'oy3LFc_yFs4', 'S-fKAVMkEk8', 'nKiWWH7eCtY', '8GST_Nz5irA', '97dyt7MXWpo', 'jt8r9V_1mZM', 'kmSZ0wlBJcI', 'ZqFgDAwthUM_300_325')
 # in-points: seconds into each source, chosen from contact sheets of the sources (h1/vsheet.sh)
 IN = {'year.a': .5, 'year.b': 18, 'users': 32, 'duty': 54, 'ip': 17, 'millions': 2.0, 'testers': 15, 'hire': 148, 'aug06.a': 232, 'aug06.b': 8, 'aug06.c': 22, 'studio': 16, 'surprise': 78, 'thousand': 5,
-      'stop.a': 18.5, 'stop.b': 13.5, 'quiet': 3, 'ipad': 3, 'mobile': 17.5, 'pay': 8, 'xbox': 2.2, 'nine': 24.5, 'hundred': 8.2, 'dau4': 40, 'earn': 3.0, 'march': 4, 'book.a': 25, 'book.b': 40, 'dau5': 58, 'hours': 12.6,
-      'made.a': 2.2, 'made.b': 10.4, 'direct': 34, 'dark': 46, 'account': 65, 'oof': 22.6, 'back7': 11.2, 'age1.a': 4.0, 'age1.b': 9.1, 'groups': 16.5, 'vendor': 29.2, 'global': 16.0, 'fortyfive': 6, 'checked': 5,
+      'stop.a': 18.5, 'stop.b': 13.5, 'quiet': 3, 'ipad': 3, 'mobile': 17.5, 'pay': 8, 'xbox': 2.2, 'nine': 24.5, 'hundred': 59.0, 'dau4': 40, 'earn': 3.0, 'march': 4, 'book.a': 25, 'book.b': 40, 'dau5': 58, 'hours': 12.6,
+      'made.a': 3.0, 'made.b': 11.0, 'direct': 34, 'dark': 46, 'account': 65, 'oof': 0.5, 'back7': 11.2, 'age1.a': 4.0, 'age1.b': 9.1, 'groups': 16.5, 'vendor': 29.2, 'global': 16.0, 'fortyfive': 6, 'checked': 5,
       'biggest': 36.5, 'gag.a': 1.0, 'gag.b': 6.3, 'gag.c': 13.2, 'gag.d': 19.7, 'p45': 44.5, 'yt': 2, 'rev': 3, 'q3loss': 22, 'ai.a': 14.3, 'ai.b': 36, 'today': 7.6, 'safe': 32}
 def under(P, part, name, v, frm, out=None, keep=False):
     """Keep the mix (Gio, 28 Nov): a moving shot of the game replaces only the still game picture behind a scene's capture, quote, card or prompt; everything on top stays"""
@@ -47,7 +47,7 @@ def apply(P):
     put(P, 2, 'surprise', els(P, 2, 'surprise') + [vid(G06, IN['surprise'], frame='crt', out=['way', -.5], label='What the players built', sub='Roblox, filmed in 2006')])
     # thousand: the brick stack stays
     # ---- chapter 3
-    o = els(P, 3, 'stop')[0]; put(P, 3, 'stop', [vid(WWB, IN['stop.b'], out=['large', -.8], b=.55), vid(WWB, 7.5, at=['large', -.85], b=.55), over(o)])   # the 'who makes the games' board over footage
+    o = els(P, 3, 'stop')[0]; put(P, 3, 'stop', [vid(WWB, IN['stop.b'], out=['large', -.8], b=.55), vid(BB4, 16.5, at=['large', -.85], b=.55), over(o)])   # the 'who makes the games' board over footage
     put(P, 3, 'quiet', els(P, 3, 'quiet') + [vid(BA11, IN['quiet'], frame='lcd', out=['lk', -1.8], label='Steady, and mostly unnoticed', sub='Roblox in 2011')])
     put(P, 3, 'ipad', [vid(IOS, IN['ipad'], frame='card', label='2012', sub='Roblox arrives on the iPad', labAt=['ip', -.6])])
     put(P, 3, 'mobile', [vid(IOS, IN['mobile'], frame='card', label='One world', sub='Mobile players on the same servers as desktops', labAt=['same', -.6])])
@@ -55,7 +55,7 @@ def apply(P):
     o = els(P, 4, 'pay')[0]; put(P, 4, 'pay', [vid(ANT, IN['pay'], b=.7), over(o)])
     x = els(P, 4, 'xbox'); put(P, 4, 'xbox', x + [vid(XBX, IN['xbox'], out=['x', -.6])])   # footage, then the photograph of the console
     # nine: the bars stay
-    put(P, 4, 'hundred', els(P, 4, 'hundred') + [vid(T19, IN['hundred'], out=['n100', -1.0], label='90 million', sub='monthly users, April 2019', labAt=['n90', -.5])])
+    put(P, 4, 'hundred', els(P, 4, 'hundred') + [vid(T20, IN['hundred'], out=['n100', -1.0], label='90 million', sub='monthly users, April 2019', labAt=['n90', -.5])])
     # dau (2018, 2019): the bars stay
     e = els(P, 4, 'earn'); put(P, 4, 'earn', [vid(JLB, IN['earn'], b=.5)] + e[1:])
     # ---- chapter 5
@@ -63,7 +63,7 @@ def apply(P):
     o = els(P, 5, 'book')[0]; put(P, 5, 'book', [vid(T20, IN['book.a'], out=4.1, b=.62), vid(T20, IN['book.b'], at=4.05, b=.62), over(o)])
     # dau 2019/2020: the bars stay
     # hours: the bars stay
-    o = els(P, 5, 'made')[0]; put(P, 5, 'made', [vid(EGG, IN['made.a'], out=4.1, b=.6), vid(EGG, IN['made.b'], at=4.05, b=.6), over(o)])
+    o = els(P, 5, 'made')[0]; put(P, 5, 'made', [vid(EGG, IN['made.a'], out=3.6, b=.6), vid(EGG, IN['made.b'], at=3.55, b=.6), over(o)])
     # ---- chapter 6
     # direct: the board over the NYSE photograph stays
     put(P, 6, 'dark', els(P, 6, 'dark') + [vid(CIN, IN['dark'], out=['down', -.5], label='Seven months later', sub='October 2021')])
@@ -91,7 +91,7 @@ def apply(P):
     put(P, 9, 'safe', [vid(P26, IN['safe'], label='The next twenty years', labAt=['s', .6])])
     # ---- Keep the mix: moving game footage in place of the still game pictures behind captures, quotes, cards and prompts
     under(P, 1, 'fun', STU, 0.3); under(P, 2, 'debate', N99, 9.0); under(P, 2, 'levels', P26, 38.2); under(P, 2, 'graph', P26, 19.5)
-    under(P, 2, 'release', STU, 24.5); under(P, 2, 'bc', BLX, 31.5); under(P, 2, 'kidsafe', P26, 8.0); under(P, 3, 'script', CUB, 28.2)
-    under(P, 3, 'apparel', BLX, 15.6); under(P, 4, 'devex', P26, 46.6); under(P, 4, 'rules', JLB, 10.1); under(P, 4, 'premium', DRL, 7.8)
-    under(P, 5, 'party', CUB, 19.8); under(P, 5, 'verge', TPT, 8.0, out=5.6, keep=True); under(P, 7, 'kotaku', BB4, 0.3); under(P, 8, 'first', CLS, 17.0, out=3.6, keep=True)
-    under(P, 9, 'each', GAG, 13.5); under(P, 9, 'rate', T19, 20.0); under(P, 9, 'twoyr', EGG, 19.8, out=4.6, keep=True); under(P, 9, 'plus', TPT, 16.0, out=5.4, keep=True)
+    under(P, 2, 'release', STU, 24.5); under(P, 2, 'bc', BLX, 33.6); under(P, 2, 'kidsafe', P26, 8.0); under(P, 3, 'script', CUB, 29.5)
+    under(P, 3, 'apparel', BLX, 16.9); under(P, 4, 'devex', P26, 46.6); under(P, 4, 'rules', JLB, 10.1); under(P, 4, 'premium', DRL, 7.8)
+    under(P, 5, 'party', CUB, 20.4); under(P, 5, 'verge', TPT, 8.4, out=5.6, keep=True); under(P, 7, 'kotaku', BB4, 23.5, out=5.0, keep=True); under(P, 8, 'first', CLS, 18.0, out=3.3, keep=True)
+    under(P, 9, 'each', GAG, 13.5); under(P, 9, 'rate', T19, 20.9); under(P, 9, 'twoyr', EGG, 21.0, out=3.6, keep=True); under(P, 9, 'plus', TPT, 17.2, out=5.4, keep=True)
