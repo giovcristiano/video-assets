@@ -45,3 +45,39 @@ Gio on the sibling films, confirmed for this one: "it needs like genuinely 5X th
 - Two full renders (`h1/final_v2.sh`, about 22 minutes each on the busy box; the 3D scenes render at 2 to 6 fps per chunk process). Watched on 5 s contact sheets both times. Fixed after the first: the chest sat behind the number and was oversized, the lobby camera was buried in trees, the phone notch floated outside the phone, one photo (Mark Rein) named a person the narration does not mention.
 - Known and left: black detection shows only the 0.47 s fades into parts 2 to 9. The video stream is 3 frames shorter than v1's (36,155 against 36,158).
 - Description must carry Epic's notice (text above) and the photo credits from `h1/photos.json`.
+
+
+## 27 Nov 2026, evening: v3 with real game footage
+Gio: "you CAN put game footage... find anything like ANYTHING", "add it everywhere... a lot of it". Narration, script, music and timings unchanged; no credits spent.
+- **Footage:** 67 muted clips, 328 seconds (5:28), in every chapter. Clip list with source, URL and terms for each: `h1/clips.json` (cut by `h1/fn_clips.py` from `h1/clips_src.py`; sources in `h1/fn_sources.txt`). Where each one plays: `h1/cuts.py` ("V:" = footage carries the whole scene in place of its device, "v:" = footage over the longest free stretch).
+- **Sources used (for the description):**
+- Fortnite (Epic) - Chapter 2 Launch Trailer, https://www.youtube.com/watch?v=3KgmY5NrEzU (Epic Games, used under Epic's Fan Content Policy): 24 s
+- Fortnite (Epic) - Season 4 Announce Trailer, https://www.youtube.com/watch?v=fDRrqJU4-Tk (Epic Games, used under Epic's Fan Content Policy): 4 s
+- Fortnite (Epic) - Chapter 4 Season OG Gameplay Trailer, https://www.youtube.com/watch?v=CZLcCeH2dHU (Epic Games, used under Epic's Fan Content Policy): 15 s
+- Fortnite (Epic) - Launch Gameplay Trailer, https://www.youtube.com/watch?v=wGLG94nfDXs (Epic Games, used under Epic's Fan Content Policy): 17 s
+- GameTrailers upload of Epic's 2011 VGA teaser, https://www.youtube.com/watch?v=84-l6Ct3hAI (Epic Games, used under Epic's Fan Content Policy): 19 s
+- Fortnite (Epic) - E3 2017 Gameplay Trailer, https://www.youtube.com/watch?v=gZWg4iXp_lE (Epic Games, used under Epic's Fan Content Policy): 14 s
+- Paragon (Epic) - Announce Trailer, https://www.youtube.com/watch?v=3OCJCZJWA68 (Epic Games, used under Epic's Fan Content Policy): 11 s
+- PUBG: BATTLEGROUNDS - Steam Early Access Launch Trailer, https://www.youtube.com/watch?v=fDLAFIhfFy4 (Publisher trailer): 14 s
+- PlayStation - Fortnite Battle Royale Gameplay Trailer, https://www.youtube.com/watch?v=WJW-bzXZM8M (Epic Games, used under Epic's Fan Content Policy): 27 s
+- Fortnite (Epic) - Battle Pass Season 3 Announce, https://www.youtube.com/watch?v=jGqDVknzX3o (Epic Games, used under Epic's Fan Content Policy): 6 s
+- Fortnite (Epic) - Mobile Reveal Trailer, https://www.youtube.com/watch?v=iyYzfMOUvZU (Epic Games, used under Epic's Fan Content Policy): 7 s
+- Nintendo - Fortnite Nintendo Switch Trailer E3 2018, https://www.youtube.com/watch?v=Dk56OpKuFts (Epic Games, used under Epic's Fan Content Policy): 5 s
+- Fortnite Marshmello Concert, full event, no commentary, https://www.youtube.com/watch?v=IbsZKdiyzj4 (Gameplay recording of an Epic event, no commentary): 13 s
+- Fortnite Events - Season X The End Event, https://www.youtube.com/watch?v=1j6fjivY2Z8 (Epic Games, used under Epic's Fan Content Policy): 8 s
+- Fortnite (Epic) - Astronomical Full Event Video, https://www.youtube.com/watch?v=wYeFAlVC8qU (Epic Games, used under Epic's Fan Content Policy): 17 s
+- Fortnite (Epic) - Zero Build Gameplay Trailer, https://www.youtube.com/watch?v=BIFM5e4OFfI (Epic Games, used under Epic's Fan Content Policy): 32 s
+- Fortnite (Epic) - Nineteen Eighty-Fortnite, https://www.youtube.com/watch?v=euiSHuaw6Q4 (Epic Games, used under Epic's Fan Content Policy): 11 s
+- Fortnite (Epic) - Chapter 3 Season 1 Flipped Overview Trailer, https://www.youtube.com/watch?v=knAYcg7Tt8E (Epic Games, used under Epic's Fan Content Policy): 18 s
+- Fortnite (Epic) - Powered by Unreal Engine 5.1, https://www.youtube.com/watch?v=dutuuFWs_Ns (Epic Games, used under Epic's Fan Content Policy): 3 s
+- Fortnite (Epic) - Creative Free Launch, https://www.youtube.com/watch?v=yaWI4yQ8Xm8 (Epic Games, used under Epic's Fan Content Policy): 9 s
+- Fortnite Developers (Epic) - Make Games with Unreal Editor For Fortnite, https://www.youtube.com/watch?v=Sl5nhS39D8A (Epic Games, used under Epic's Fan Content Policy): 13 s
+- LEGO Fortnite - Gameplay Trailer, https://www.youtube.com/watch?v=AZAuqt_AvYY (Epic Games, used under Epic's Fan Content Policy): 14 s
+- Fortnite (Epic) - Rocket Racing Official Launch Trailer, https://www.youtube.com/watch?v=NIhbK4-ZdKA (Epic Games, used under Epic's Fan Content Policy): 9 s
+- Fortnite (Epic) - Fortnite Festival Official Launch Trailer, https://www.youtube.com/watch?v=HsahlWt7Um0 (Epic Games, used under Epic's Fan Content Policy): 5 s
+- Fortnite (Epic) - Ballistic Launch Trailer, https://www.youtube.com/watch?v=wYdar6yxg7E (Epic Games, used under Epic's Fan Content Policy): 8 s
+- Fortnite (Epic) - Chapter Seven Pacific Break Gameplay Trailer, https://www.youtube.com/watch?v=Tv2zM8jI4gU (Epic Games, used under Epic's Fan Content Policy): 5 s
+- Fetched on the Mac with yt-dlp at 1080p (YouTube blocks the box) and streamed straight to the box; cut there to constant 30 fps h264 with a keyframe every 15 frames. The 2011 trailer (360p) and the 4:3 "Nineteen Eighty-Fortnite" video play inside a television frame, not upscaled.
+- Left out on purpose: clips showing licensed crossover characters (the DeLorean in the Chapter 7 trailer, Spider-Man in the Chapter 3 trailer, the bat signal in the black hole recording, a film character in the Ballistic trailer), every creator's face in the Creative launch video, and the rocket launch recording (it was a 2025 replay at 360p). The two concerts show the performers' in-game figures, which is what those events were.
+- New scene kind `fn_vid` in `rm/src/fn3.jsx` (Remotion OffthreadVideo, muted; modes full, tv, phone). Render: `h1/final_v3.sh` (chunks, join, v1 soundtrack copied in, x264 medium crf 20 master, 720p preview, checks, 5 s contact sheets).
+- Description must carry Epic's notice (above) and say that footage is from the publishers' own trailers.
