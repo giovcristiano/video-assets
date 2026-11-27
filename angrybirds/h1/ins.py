@@ -7,7 +7,7 @@ Times are seconds into the scene or [cue name, offset]. Keys are in h1/photos.js
 RV = 'Official art · Rovio'
 INS = {
  # cold open
- 'five': [('lead', 'k_key4', ['five', -.25], 'Angry Birds', 'Official key art, Angry Birds 2 · Rovio')],
+ 'five': [('vlead', 'cine', 6.2, ['five', -.25], 'Angry Birds', 'The first trailer, 2010')],
  'more': [('only', [('tail', 'market3', 0, 'A toy line', 'A market stall in Hong Kong, 2012'), ('tail', 'abl2', ['park', -.15], 'A theme park', 'Angry Birds Land, Särkänniemi, Finland'), ('tail', 'k_gang', ['toon', -.15], 'A cartoon', RV), ('tail', 'sony2', ['film', -.15], 'A film', 'It took $352M at the box office')])],
  'gone': [('lead', 'gplay2', ['y', 1.3], 'Google Play', None)],
  'g52': [('tail', 'keil2', ['one', .5], 'Espoo, Finland', 'Where Rovio is based')],
@@ -24,7 +24,7 @@ INS = {
  'beta': [('lead', 'i3gw', ['mis', -.5], 'The beta', 'On the iPhone, 2009')],
  'chill': [('lead', 'i3gs', ['pol', -.5], 'The App Store, 2009', 'An iPhone 3GS')],
  'dec': [('only', [('tail', 'helair', 0, '1 December 2009', 'On sale in Finland'), ('tail', 'i3gsmkt', ['ten', -.1], '11 December 2009', 'The rest of the world · iPhones on sale in Taipei that month')])],
- 'price': [('lead', 'iph3', ['c', -.5], 'December 2009', None)],
+ 'price': [('vlead', 'ingame', 12.5, ['c', -.5], 'December 2009', 'The game as it launched')],
  # 3
  'more3': [('lead', 'ipadmm', ['apr', -.4], 'Spring 2010', None)],
  'us': [('lead', 'i3gmbp', ['six', -.4], 'Summer 2010', 'United States')],

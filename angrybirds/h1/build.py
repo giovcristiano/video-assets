@@ -94,12 +94,39 @@ def cut_in(sc):
         if kind == 'lead': out, lab, sub = a; els.append(_ph(key, 0, lab, sub, NPH[0], fade=.12, out=out))
         elif kind == 'tail': at, lab, sub = a; els.append(_ph(key, at, lab, sub, NPH[0])); snd.append(('paper', _shift(at, -.2)))
         elif kind == 'mid': at, out, lab, sub = a; els.append(_ph(key, at, lab, sub, NPH[0], out=out)); snd.append(('paper', _shift(at, -.2)))
+    def vadd(kind, key, start, *a):
+        if key not in SRCI: print('  no footage', key, 'for', sc['name']); return
+        i = SRCI[key]; h = min(1080, i['h']); w = round(i['w'] * h / i['h']); nm = f"{sc['name']}_{len([e for e in els if e['k'] == 'zvid'])}_{key}"; base = dict(k='zvid', src=nm, w=w, h=h, _key=key, _start=start)
+        if kind == 'vlead': out, lab, sub = a; els.append(dict(base, at=0, fade=.1, out=out, **({'label': lab} if lab else {}), **({'sub': sub} if sub else {})))
+        elif kind == 'vtail': at, lab, sub = a; els.append(dict(base, at=at, **({'label': lab} if lab else {}), **({'sub': sub} if sub else {})))
+        elif kind == 'vmid': at, out, lab, sub = a; els.append(dict(base, at=at, out=out, **({'label': lab} if lab else {}), **({'sub': sub} if sub else {})))
     for r in rows:
         if r[0] == 'only':
             if all(have(x[1]) for x in r[1]): els = []; snd = []
             for x in r[1]: add(*x)
+        elif r[0] == 'vonly':
+            if all(x[1] in SRCI for x in r[1]): els = []; snd = []
+            for x in r[1]: vadd(*x)
+        elif r[0].startswith('v'): vadd(*r)
         else: add(*r)
     return dict(sc, props=dict(sc['props'], els=els), snd=snd)
+SRCI = json.load(open(f'{ROOT}/h1/srcinfo.json')) if os.path.exists(f'{ROOT}/h1/srcinfo.json') else {}
+def clip_needs():
+    """every footage element of every built part -> h1/clipneeds.json (what h1/cut.py cuts), and a count per part"""
+    needs = []; per = {}
+    for f in sorted(os.listdir(f'{ROOT}/rm/src')):
+        if not (f.startswith('rs_p') and f.endswith('.json')): continue
+        d = json.load(open(f'{ROOT}/rm/src/{f}')); n = f[4:-5]
+        for sc in d['scenes']:
+            cu = sc['cues']; R = lambda v, dflt: dflt if v is None else (v if isinstance(v, (int, float)) else cu[v[0]] + v[1])
+            vs = [e for e in (sc.get('props') or {}).get('els', []) if e.get('k') == 'zvid']
+            for j, e in enumerate(vs):
+                a = R(e.get('at'), 0); b = R(e.get('out'), None); nxt = [R(x.get('at'), 0) for x in vs[j + 1:] if x.get('out') is None and e.get('out') is None]
+                end = (b + .4) if b is not None else (min(nxt) + .5 if nxt else sc['dur'] + .45); dur = round(max(1.2, end - a) + .35, 2)
+                assert e['_start'] + dur <= SRCI[e['_key']]['dur'] + .05, ('clip runs past its source', sc['name'], e['_key'], e['_start'], dur)
+                needs.append(dict(name=e['src'], src=e['_key'], start=e['_start'], dur=dur, part=n, scene=sc['name'])); per.setdefault(n, [0, 0.]); per[n][0] += 1; per[n][1] += min(dur, end - a)
+    json.dump(needs, open(f'{ROOT}/h1/clipneeds.json', 'w'), indent=1)
+    print('footage:', len(needs), 'clips,', round(sum(v[1] for v in per.values())), 's on screen |', ' '.join(f'p{k}: {v[0]} / {v[1]:.0f}s' for k, v in sorted(per.items())))
 def finish(n, scenes):
     out = []
     for sc in scenes:
@@ -110,5 +137,6 @@ def finish(n, scenes):
     return out
 if __name__ == '__main__':
     shots_json()
-    for a in sys.argv[1:]: build(finish(int(a), PARTS[int(a)]), f'rs_p{a}')
+    for a in sys.argv[1:]: build(finish(int(a), PARTS[int(a)]), f'rs_p{a}', quiet=os.environ.get('QUIET') is not None)
+    clip_needs()
     parts_js()

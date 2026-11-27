@@ -5,7 +5,7 @@
 //              the structure tumbles, slides and comes to rest; collisions give dust, debris and the camera shake
 // No bird and no pig is drawn: the shot is a plain ball.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, staticFile, OffthreadVideo, Sequence} from 'remotion';
 import Matter from 'matter-js';
 import {clamp, seg, eo, eo5, eio, lerp, rnd} from './lib.jsx';
 import {TH} from './edtheme.js';
@@ -117,3 +117,29 @@ export const Dust = ({t, puffs}) => <>{puffs.map((u, i) => { const k = (t - u.t)
       return <circle key={j} cx={u.x + Math.cos(a) * d} cy={u.y + Math.sin(a) * d * (u.g ? .55 : 1) - k * 14} r={(10 + 20 * u.s) * (1 - k * .5) * (.6 + rnd(j + i) * .6)} fill={u.g ? '#e9dcc4' : '#fff'} opacity={.8}/>; })}
     {Array.from({length: 4}, (_, j) => { const a = -Math.PI / 2 + (rnd(i * 3 + j) - .5) * 2.6, d = (60 + 150 * u.s) * k; return <rect key={'d' + j} x={u.x + Math.cos(a) * d} y={u.y + Math.sin(a) * d + 260 * k * k} width={9} height={5} fill={j % 2 ? '#c98d43' : '#8a5424'} transform={`rotate(${k * 500 + j * 40} ${u.x + Math.cos(a) * d} ${u.y + Math.sin(a) * d + 260 * k * k})`}/>; })}</g>; })}</>;
 export const Shadow = ({x, y, w, h, rot = 0}) => { const a = rot * Math.PI / 180; const half = Math.abs(Math.cos(a)) * w / 2 + Math.abs(Math.sin(a)) * h / 2; const bottom = y + Math.abs(Math.sin(a)) * w / 2 + Math.abs(Math.cos(a)) * h / 2; const o = clamp(.3 - (FLOOR - bottom) / 700, 0, .3); return o <= .01 ? null : <ellipse cx={x + 8} cy={FLOOR + 5} rx={half * 1.02 + 6} ry={9} fill={`rgba(0,0,0,${o})`}/>; };
+
+// ---- zvid: real footage (27 Nov 2026, Gio: "find anything like ANYTHING ... add it everywhere"). Muted clips cut by h1/cut.py to exactly the seconds they are on screen.
+//   full   a 1080p clip fills the frame
+//   frame  a clip under 1080p keeps its own size inside a monitor of its era, over a blurred copy of itself (never enlarged)
+//   phone  vertical footage inside a phone, over a blurred copy of itself
+const A2 = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
+export const ZVid = ({t, c, src, at = 0, out, w = 1920, h = 1080, label, sub, credit, fade = .25, labAt}) => { const a = A2(c, at, 0); if (t < a) return null; const o = seg(t, a, a + fade); const f0 = Math.round(a * 30); const file = staticFile(`a/vid/${src}.mp4`); const la = A2(c, labAt, a + .35);
+  const full = h >= 1070 && w >= h; const tall = h > w; const vid = st => <Sequence from={f0} layout="none"><OffthreadVideo src={file} muted style={st}/></Sequence>;
+  const lab = (label || sub) && <><AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.78) 0%, rgba(6,6,7,.3) 20%, rgba(6,6,7,0) 40%)'}}/><div style={{position: 'absolute', left: 120, bottom: 96, opacity: seg(t, la, la + .4)}}>
+      {label && <div style={{fontFamily: TH.font, fontWeight: TH.labW, fontSize: 60, color: '#fff', lineHeight: 1.12, textShadow: '0 3px 30px rgba(0,0,0,.7)', whiteSpace: 'pre'}}>{label}</div>}
+      {sub && <div style={{fontFamily: TH.font, fontSize: 28, color: 'rgba(255,255,255,.8)', marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{sub}</div>}</div></>;
+  const cr = credit && <div style={{position: 'absolute', right: 30, bottom: 20, fontFamily: TH.font, fontSize: 15, color: 'rgba(255,255,255,.62)', textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre', opacity: seg(t, a + .5, a + 1)}}>{credit}</div>;
+  if (full) return <AbsoluteFill style={{opacity: o, background: '#000'}}>{vid({position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover'})}{lab}{cr}</AbsoluteFill>;
+  const back = <>{vid({position: 'absolute', left: -160, top: -90, width: 2240, height: 1260, objectFit: 'cover', filter: 'blur(38px) brightness(.42) saturate(1.1)'})}<AbsoluteFill style={{background: 'radial-gradient(ellipse 80% 80% at 50% 45%, rgba(0,0,0,0) 40%, rgba(0,0,0,.55) 100%)'}}/></>;
+  if (tall) { const ph = 960, pw = Math.round(ph * w / h); const x = (1920 - pw) / 2, y = 50;
+    return <AbsoluteFill style={{opacity: o, background: '#000', overflow: 'hidden'}}>{back}<div style={{position: 'absolute', left: x - 22, top: y - 22, width: pw + 44, height: ph + 44, borderRadius: 56, background: 'linear-gradient(160deg,#2b2b2e,#0b0b0c)', boxShadow: '0 40px 90px rgba(0,0,0,.6), inset 0 0 0 4px #5d6066'}}/>
+      <div style={{position: 'absolute', left: x, top: y, width: pw, height: ph, borderRadius: 36, overflow: 'hidden', background: '#000'}}>{vid({width: pw, height: ph, objectFit: 'cover'})}</div>{lab}{cr}</AbsoluteFill>; }
+  if (w <= 720 && w > h) { const vh2 = 700, vw2 = Math.round(vh2 * w / h); const x2 = (1920 - vw2) / 2, y2 = 150;     // a 2009 phone held sideways: the footage is that phone's own screen size, shown on its screen
+    return <AbsoluteFill style={{opacity: o, background: '#000', overflow: 'hidden'}}>{back}<div style={{position: 'absolute', left: x2 - 150, top: y2 - 40, width: vw2 + 300, height: vh2 + 80, borderRadius: 90, background: 'linear-gradient(160deg,#2b2b2e,#0b0b0c)', boxShadow: '0 40px 100px rgba(0,0,0,.65), inset 0 0 0 5px #5d6066, inset 0 0 0 10px #17181a'}}/>
+      <div style={{position: 'absolute', left: x2 + vw2 + 38, top: y2 + vh2 / 2 - 38, width: 76, height: 76, borderRadius: 38, border: '4px solid #3a3c41', boxSizing: 'border-box'}}/><div style={{position: 'absolute', left: x2 - 86, top: y2 + vh2 / 2 - 50, width: 12, height: 100, borderRadius: 6, background: '#2f3136'}}/>
+      <div style={{position: 'absolute', left: x2, top: y2, width: vw2, height: vh2, overflow: 'hidden', background: '#000'}}>{vid({width: vw2, height: vh2, objectFit: 'cover'})}</div>{lab}{cr}</AbsoluteFill>; }
+  const k = Math.min(1, 1500 / w, 844 / h); const vw = Math.round(w * k), vh = Math.round(h * k); const x = (1920 - vw) / 2, y = 62;
+  return <AbsoluteFill style={{opacity: o, background: '#000', overflow: 'hidden'}}>{back}
+    <div style={{position: 'absolute', left: x - 26, top: y - 26, width: vw + 52, height: vh + 70, borderRadius: 22, background: 'linear-gradient(180deg,#2a2c30,#141517)', boxShadow: '0 40px 100px rgba(0,0,0,.65), inset 0 0 0 2px #4a4d53'}}/>
+    <div style={{position: 'absolute', left: 960 - 150, top: y + vh + 44, width: 300, height: 46, background: 'linear-gradient(180deg,#1b1c1f,#0c0d0e)', clipPath: 'polygon(22% 0, 78% 0, 100% 100%, 0 100%)'}}/><div style={{position: 'absolute', left: 960 - 6, top: y + vh + 20, width: 12, height: 12, borderRadius: 6, background: '#3a3d43'}}/>
+    <div style={{position: 'absolute', left: x, top: y, width: vw, height: vh, overflow: 'hidden', background: '#000'}}>{vid({width: vw, height: vh, objectFit: 'cover'})}</div>{lab}{cr}</AbsoluteFill>; };
