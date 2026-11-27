@@ -130,16 +130,7 @@ def rlogo_path():
     if RLOGO is None: RLOGO = re.search(r' d="([^"]+)"', open(f'{ROOT}/rm/public/a/logos/rockstargames.svg').read()).group(1)
     return RLOGO
 
-CLIPS = {d: len(os.listdir(f'{ROOT}/rm/public/a/clips/{d}')) for d in os.listdir(f'{ROOT}/rm/public/a/clips')} if os.path.isdir(f'{ROOT}/rm/public/a/clips') else {}
-def clip(src, at=0, frm=0, **kw):
-    """real gameplay footage (Innersloth's public-use B-roll, cut to frames in rm/public/a/clips/<src>) filling the frame"""
-    return dict(k='zclip', src=src, at=at, n=CLIPS[src], **{'from': frm}, **kw)
-
-import subprocess
-_VD = {}
-def vdur(src):
-    if src not in _VD: _VD[src] = float(subprocess.check_output(['ffprobe', '-v', '0', '-show_entries', 'format=duration', '-of', 'csv=p=0', f'{ROOT}/rm/public/a/vid/{src}.mp4']).decode().strip())
-    return _VD[src]
-def vid(src, at=0, frm=0., **kw):
-    """real footage from a converted press-kit video (rm/public/a/vid/<src>.mp4), starting frm seconds in"""
-    return dict(k='zvid', src=src, at=at, frm=frm, len=round(vdur(src), 2), **kw)
+def vid(v, frm, at=0, **kw):
+    """real footage: source video v (h1/sources.json, file src/<v>.mp4 on the render box) from frm seconds in. h1/clips.py cuts the clip to the time it is on screen and fills in clip, len, vw, vh.
+    frame='crt' (2006 footage, 4:3) or 'lcd' (720p and 4:3 HD footage) shows it at about its own size inside a monitor; without frame it fills the screen (1080p sources only)."""
+    return dict(k='zvid', v=v, frm=frm, at=at, **kw)

@@ -2,7 +2,7 @@
 // The grammar of the approved film: ONE real thing per frame, centred and calm, on a soft dark stage. A real photograph filling the frame, a capture of a real
 // page on a paper card with a highlighter, a date or a number set in type, a person's photograph with a name. Nothing in this file draws an object.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, staticFile, OffthreadVideo, Sequence} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import SHOTS from './shots.json';
 import {TH} from './edtheme.js';
@@ -129,7 +129,33 @@ const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 // a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
 const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
 
-export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+// real moving footage: one clip cut for this exact moment (rm/public/a/vid/<clip>.mp4, constant 30 fps, a keyframe every 15 frames, no sound; h1/clips.py cuts it and fills in clip, len, vw, vh).
+// Full frame when the source is 1080p. Older, smaller footage plays at about its own size inside a monitor of its era (frame: 'crt' or 'lcd') over a blurred copy of itself: never stretched to the frame.
+const ZVid = ({t, c, e}) => { const at = A(c, e.at, 0); const tt = t - at; if (tt < 0 || !e.clip) return null; const n = Math.max(2, Math.round((e.len ?? 6) * 30) - 1);
+  const src = staticFile(`a/vid/${e.clip}.mp4`); const la = e.labAt != null ? A(c, e.labAt) - at : .35; const vw = e.vw || 1920, vh = e.vh || 1080; const fr = e.frame;
+  const dw = e.dw ?? (fr === 'crt' ? 900 : Math.min(vw, 1280)), dh = Math.round(dw * vh / vw); const cy = e.cy ?? (fr === 'crt' ? 470 : fr === 'card' ? 500 : 482); const x0 = (1920 - dw) / 2, y0 = cy - dh / 2; const bz = fr === 'crt' ? 62 : 16;
+  const lab = e.label && <div style={{position: 'absolute', left: e.lx ?? (fr ? 96 : 120), bottom: e.ly ?? (fr ? 44 : 104)}}>
+    <div style={up_(tt, la)}><Tx s={e.ls ?? (fr ? 46 : 60)} w={TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
+    {e.sub && <div style={up_(tt, e.subAt != null ? A(c, e.subAt) - at : la + .2)}><Tx s={fr ? 26 : 28} c={'rgba(255,255,255,.82)'} style={{marginTop: fr ? 6 : 12, textShadow: '0 2px 16px rgba(0,0,0,.9)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>;
+  return <Sequence from={Math.round(at * 30)} durationInFrames={n} layout="none"><AbsoluteFill style={{background: '#000', opacity: e.fade ? seg(tt, 0, e.fade) : 1}}>
+    {!fr && <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover', objectPosition: e.pos || '50% 50%', filter: e.b != null ? `brightness(${e.b})` : undefined}}/>}
+    {!fr && e.label && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.8) 0%, rgba(6,6,7,.36) 22%, rgba(6,6,7,0) 42%)'}}/>}
+    {fr && <><OffthreadVideo src={src} muted style={{position: 'absolute', left: -120, top: -68, width: 2160, height: 1216, objectFit: 'cover', filter: 'blur(42px) brightness(.42) saturate(1.1)'}}/>
+      <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 80% at 50% 46%, rgba(6,6,7,0) 40%, rgba(6,6,7,.6) 100%)'}}/>
+      {/* the stand, the case, the screen */}
+      {fr !== 'card' && <div style={{position: 'absolute', left: 960 - (fr === 'crt' ? 150 : 110), top: y0 + dh + bz - 4, width: fr === 'crt' ? 300 : 220, height: fr === 'crt' ? 46 : 64, background: fr === 'crt' ? 'linear-gradient(180deg, #a9a391, #c9c3b0)' : 'linear-gradient(180deg, #0c0d0f, #23252a)', borderRadius: fr === 'crt' ? '0 0 26px 26px' : '0 0 8px 8px', boxShadow: '0 30px 60px rgba(0,0,0,.6)'}}/>}
+      {fr === 'lcd' && <div style={{position: 'absolute', left: 960 - 230, top: y0 + dh + bz + 56, width: 460, height: 14, background: '#1b1d21', borderRadius: 7, boxShadow: '0 14px 30px rgba(0,0,0,.6)'}}/>}
+      <div style={{position: 'absolute', left: x0 - bz, top: y0 - bz, width: dw + 2 * bz, height: dh + 2 * bz + (fr === 'crt' ? 34 : 0), borderRadius: fr === 'crt' ? 34 : 14, background: fr === 'crt' ? 'linear-gradient(160deg, #e6e0cf 0%, #cfc9b6 60%, #b9b3a0 100%)' : '#0e0f12', boxShadow: fr === 'crt' ? '0 40px 90px rgba(0,0,0,.65), inset 0 2px 0 rgba(255,255,255,.6), inset 0 -6px 0 rgba(0,0,0,.12)' : '0 40px 90px rgba(0,0,0,.7), inset 0 0 0 2px #2a2c31'}}>
+        {fr === 'crt' && <><div style={{position: 'absolute', right: 54, bottom: 22, width: 14, height: 14, borderRadius: 7, background: '#59d36a', boxShadow: '0 0 10px #59d36a'}}/><div style={{position: 'absolute', right: 86, bottom: 20, width: 46, height: 18, borderRadius: 5, background: '#b3ad9a', boxShadow: 'inset 0 1px 2px rgba(0,0,0,.35)'}}/></>}</div>
+      <div style={{position: 'absolute', left: x0 - (fr === 'crt' ? 14 : 0), top: y0 - (fr === 'crt' ? 14 : 0), width: dw + (fr === 'crt' ? 28 : 0), height: dh + (fr === 'crt' ? 28 : 0), background: '#07080a', borderRadius: fr === 'crt' ? 26 : 2}}/>
+      <div style={{position: 'absolute', left: x0, top: y0, width: dw, height: dh, overflow: 'hidden', borderRadius: fr === 'crt' ? 16 : 0, background: '#000'}}>
+        <OffthreadVideo src={src} muted style={{position: 'absolute', left: 0, top: 0, width: dw, height: dh, objectFit: 'cover'}}/>
+        {fr === 'crt' && <div style={{position: 'absolute', inset: 0, borderRadius: 16, boxShadow: 'inset 0 0 50px rgba(0,0,0,.45)', background: 'linear-gradient(135deg, rgba(255,255,255,.07) 0%, rgba(255,255,255,0) 30%)'}}/>}</div>
+      <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.7) 0%, rgba(6,6,7,0) 22%)'}}/></>}
+    {lab}
+  </AbsoluteFill></Sequence>; };
+
+export const ED = {zvid: ZVid, zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;

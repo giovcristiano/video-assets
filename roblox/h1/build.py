@@ -76,6 +76,7 @@ P1 = [
 PARTS = {1: COLD + P1}
 from build_rest import PARTS_REST
 PARTS.update(PARTS_REST)
+import footage; footage.apply(PARTS)   # the footage pass: real clips over the same timings (h1/footage.py, then h1/clips.py cuts them)
 def parts_js():
     have_ = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('rs_p') and f.endswith('.json')), key=lambda s: (len(s), s)); t0 = 0.
     for n in have_:
