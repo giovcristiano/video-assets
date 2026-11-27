@@ -54,7 +54,7 @@ INSV = {
  'fb': [('vlead', 'friends', .3, ['ren', -.4], 'February 2012', 'The game arrives on Facebook')],
  'buy': [('vlead', 'movie1', 39.2, ['anim', -.3], 'June 2011', 'A Hollywood producer is hired to make a film')],
  'tri': [('vonly', [('vtail', 'trilogy', 3.2, 0, 'Angry Birds Trilogy', 'Three games on consoles, September 2012'), ('vtail', 'trilogy', 38.6, ['tri', -1.6], 'Angry Birds Trilogy', 'Three games on consoles, September 2012')])],
- 'games': [('vonly', [('vtail', 'piggies', 23.6, 0, 'Bad Piggies', 'September 2012'), ('vtail', 'swars', 9.2, ['sw', -.5], 'Angry Birds Star Wars', 'November 2012'), ('vtail', 'go', 2.6, ['race', -.3], 'A racing game', 'Angry Birds Go!, 2013'), ('vtail', 'epic', 12.2, ['rpg', -.3], 'A role-playing game', 'Angry Birds Epic, 2014')])],
+ 'games': [('vonly', [('vtail', 'piggies', 23.6, 0, 'Bad Piggies', 'September 2012'), ('vtail', 'swars', 15.0, ['sw', -.5], 'Angry Birds Star Wars', 'November 2012'), ('vtail', 'go', 2.6, ['race', -.3], 'A racing game', 'Angry Birds Go!, 2013'), ('vtail', 'epic', 12.2, ['rpg', -.3], 'A role-playing game', 'Angry Birds Epic, 2014')])],
  'riding': [('lead', 'sony1', ['film', -.6], 'Sony Pictures Studios', 'Culver City, California'), ('vtail', 'movie1', 24.2, ['film', -.6], 'Riding on a film', None)],
  'movie': [('vonly', [('vtail', 'movie1', 18.2, 0, 'The Angry Birds Movie', '20 May 2016 · released by Sony Pictures')])],
  'box': [('vlead', 'movie1', 27.2, ['took', -.9], 'The Angry Birds Movie', 'It cost $73M to make')],
