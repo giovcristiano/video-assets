@@ -1,0 +1,141 @@
+# The Entire Story of Fortnite: script
+
+- `co01` On the 1st of December 2020, 15.3 million people were inside one video game at the same moment.  _(S14)_
+- `co02` They had not come to win a match. They had come to watch something happen once, live, that would never be shown again.  _(S2 S14)_
+- `co03` By then, Fortnite had more than 350 million registered players, and had brought in more than nine billion dollars.  _(S1 S2)_
+- `co04` The mode they were all playing had been built in about two months, as an extra, for a game that took almost six years to make.  _(S2 S3)_
+- `co05` And a little over five years later, the company behind it would lay off more than a thousand people, and tell them it was spending significantly more than it was making.  _(S13)_
+- `co06` This is the entire story of Fortnite.  _()_
+- `co07` And it starts with a different game. One about building a fort, and surviving the night.  _(S3)_
+- `p1_01` Potomac, Maryland, 1991. A student named Tim Sweeney starts a software company in his parents' house.  _(S5 S8)_
+- `p1_01b` As a child he had taken a lawnmower apart, and later built his own go-kart. Now he was writing games at night and at weekends, around his college work.  _(S8)_
+- `p1_02` Its first game, ZZT, grows out of a text editor he wrote himself. He sells it as shareware.  _(S8 S5)_
+- `p1_03` The company becomes Epic MegaGames, and later just Epic Games. In 1998 it releases a shooter called Unreal, and the engine built for it becomes a business of its own.  _(S5 S20)_
+- `p1_03b` One early hire was a seventeen-year-old called Cliff Bleszinski, who had sent Sweeney a game he made himself.  _(S5)_
+- `p1_04` In 1999, Epic moves to Cary, North Carolina. It goes on to make Gears of War: dark, heavy, and very successful.  _(S5)_
+- `p1_05` By 2011, the third Gears of War was finished. And the studio held an internal game jam, a chance to try something small and different.  _(S3 S1)_
+- `p1_06` One idea mixed two things. The building of Minecraft, and the monsters of Left 4 Dead.  _(S2 S3)_
+- `p1_07` In December 2011, at the Spike Video Game Awards, the designer Cliff Bleszinski walked on stage and showed a trailer.  _(S3)_
+- `p1_08` Epic, he said, wanted to switch things up a little, and do something different and fun.  _(S3)_
+- `p1_09` "A world where you explore, you scavenge, you build, and ultimately, you survive."  _(S3)_
+- `p1_10` The game was called Fortnite.  _(S3)_
+- `p1_11` Years later, its creative lead, Donald Mustard, admitted how early that was. The trailer came three weeks after the idea. "Before we even made the game."  _(S3)_
+- `p1_12` Nobody on that stage knew it would take almost six years.  _(S3)_
+- `p1_13` The reveal was meant to test whether the public was interested, and to find partners to publish it.  _(S3)_
+- `p2_01` The first problem was the engine. Epic decided Fortnite would be the first game on its new one, Unreal Engine 4. So the game was being built with tools that were not finished.  _(S3)_
+- `p2_02` In July 2012, Epic said Fortnite would come out the following year. It did not.  _(S3)_
+- `p2_03` The second problem was the business. Games sold once in a box were giving way to games that are free, and updated for years.  _(S5 S2)_
+- `p2_04` A month earlier, the Chinese company Tencent had paid 330 million dollars for about forty percent of Epic. Part of the deal was help in making that change.  _(S5)_
+- `p2_04b` Sweeney called it the start of Epic 4.0: the fourth version of the company.  _(S5)_
+- `p2_05` People left. Cliff Bleszinski, who was leading the design, was one of them.  _(S3)_
+- `p2_06` A senior producer who also left said later that if he had stayed, he would probably have cancelled Fortnite.  _(S3)_
+- `p2_07` To keep players for years, the game needed loot, heroes, and deep progression. So Epic brought in designers from online role-playing games to build those systems.  _(S3)_
+- `p2_07b` Some ideas were thrown out. At first, placing a wall meant finishing a mini-game before it was built. That went.  _(S3)_
+- `p2_07c` Part of the work was done in Poland, by a studio called People Can Fly.  _(S3)_
+- `p2_08` By March 2014, about ninety developers were working on it.  _(S3)_
+- `p2_09` And Epic's attention kept moving. Its first free-to-play game was not Fortnite. It was an arena game called Paragon, launched in 2016.  _(S2 S5)_
+- `p2_10` Finally, on the 25th of July 2017, Fortnite went on sale, as a paid early access game.  _(S3)_
+- `p2_11` Four players. A storm. A fort to build, and zombie-like creatures to hold it against.  _(S1)_
+- `p2_12` By August, it had more than a million players.  _(S1)_
+- `p2_13` It was a solid start. But that spring, another game had changed what players wanted.  _(S2 S19)_
+- `p3_01` PlayerUnknown's Battlegrounds reached early access in March 2017. A hundred players drop onto one island. One survives.  _(S19 S2)_
+- `p3_02` It ran on Epic's own engine. And the people at Epic loved it.  _(S2 S19)_
+- `p3_03` In the middle of 2017, Tim Sweeney, Donald Mustard and two other executives shared a three-hour car ride to a meeting with Disney.  _(S2)_
+- `p3_04` On the way, Mustard wrote a one-page design for a battle royale mode. They saw a school bus on the road. That became the Battle Bus.  _(S2)_
+- `p3_05` Work began in July, as soon as the main game was out, with help from the Unreal Tournament team. It lasted about two months.  _(S2)_
+- `p3_06` The rule was to use what already existed, and leave anything complicated for later.  _(S2)_
+- `p3_07` That included the building. Nobody knew what players would do with walls and ramps while the safe zone kept shrinking.  _(S2)_
+- `p3_07b` The mode got a smoother, more natural map, a small set of traps, and simpler weapons.  _(S2)_
+- `p3_08` Matches were meant to last no longer than twenty-five minutes.  _(S2)_
+- `p3_09` At first, the mode was going to be part of the paid game. Two weeks before release, Epic changed its mind, and made it free.  _(S2)_
+- `p3_09b` Anyone who had bought the paid game just to play the new mode was offered a refund.  _(S2)_
+- `p3_10` Fortnite Battle Royale came out on the 26th of September 2017.  _(S2)_
+- `p3_10b` It reached consoles before Battlegrounds did.  _(S2)_
+- `p3_11` Within two weeks, more than ten million people had played it.  _(S2)_
+- `p3_12` The makers of Battlegrounds were not pleased. In January 2018 they filed a copyright lawsuit in South Korea. In June, they closed it.  _(S19)_
+- `p3_13` And the building turned out to be the point. Expert players used it constantly, to win.  _(S2)_
+- `p4_01` Fortnite cost nothing to play. What it sold was cosmetic: outfits, dances, gliders, paid for with a currency called V-Bucks. About a thousand of them for ten dollars.  _(S1)_
+- `p4_02` Then came the Battle Pass. A track of rewards for each season, unlocked tier by tier by playing, with enough V-Bucks along the way to earn back what it cost.  _(S1 S2)_
+- `p4_03` In March 2018, the streamer Ninja played a few matches with the rapper Drake. At the peak, more than 600,000 people were watching live.  _(S2)_
+- `p4_04` That spring, Fortnite came to phones. In June, to the Nintendo Switch, where it passed two million downloads in a day.  _(S2)_
+- `p4_05` The money followed. By one estimate, 126 million dollars in February. 223 million in March. 296 million in April. And 318 million in May.  _(S2)_
+- `p4_06` By June, Epic counted 125 million players.  _(S2 S1)_
+- `p4_06b` The team keeping it running had been handling twenty to forty support tickets a day. Now it was more than three thousand.  _(S2)_
+- `p4_06c` Its dances left the game. In the final of the 2018 World Cup, the French forward Antoine Griezmann celebrated a goal with one.  _(S2)_
+- `p4_07` And the island began to tell a story. At the end of June, a countdown ended, a rocket launched, and it left a crack in the sky. It happened once, live, for whoever was there.  _(S2)_
+- `p4_08` Everything else at Epic made way. Paragon was shut down. Work on a new Unreal Tournament stopped, and its team moved to Fortnite.  _(S2)_
+- `p4_09` In October, seven investment firms put in one and a quarter billion dollars, valuing Epic at close to fifteen billion.  _(S5)_
+- `p4_10` By November there were 200 million accounts, and a record 8.3 million people playing at the same time.  _(S2)_
+- `p4_11` One research firm put the year's revenue at 2.4 billion dollars. The most a free game had ever made in a year.  _(S2 S7)_
+- `p4_12` Epic set aside a hundred million dollars of it for prize money.  _(S2 S7)_
+- `p5_01` In February 2019, the DJ Marshmello played a concert inside the game.  _(S2 S14)_
+- `p5_02` 10.7 million people attended.  _(S14)_
+- `p5_02b` The next month, at a conference for game developers, Sweeney announced 250 million players.  _(S2 S5)_
+- `p5_03` That July, the Fortnite World Cup came to Arthur Ashe Stadium in New York. An estimated forty million players had tried to qualify. The prize pool was thirty million dollars.  _(S7)_
+- `p5_04` The solo final was won by a sixteen-year-old from Pennsylvania, who played under the name Bugha. He took home three million dollars.  _(S7 S21)_
+- `p5_04b` Epic planned another World Cup for 2020. The pandemic cancelled it.  _(S7)_
+- `p5_05` Then, on the 13th of October 2019, Epic ended it. Rockets fell, and the whole island was pulled into a black hole.  _(S22)_
+- `p5_06` For more than a day, one of the biggest games in the world could not be played. There was only a dark screen.  _(S22)_
+- `p5_07` On the 15th, it came back, with a new island, and a new name: Chapter 2.  _(S22)_
+- `p5_08` In April 2020, with much of the world shut indoors, the rapper Travis Scott performed above the island. 12.3 million people were there for the first show.  _(S14 S22)_
+- `p5_09` Each showing lasted under ten minutes. Across five of them, Epic counted 27.7 million different players.  _(S22)_
+- `p5_10` By May, 350 million accounts.  _(S2)_
+- `p5_11` And on the 1st of December came the night this film began with. A battle against a giant from Marvel's comics, and 15.3 million players at once.  _(S14)_
+- `p5_12` Fortnite was no longer only a game people played. It was a place they went.  _()_
+- `p6_01` Every time a player bought V-Bucks on an iPhone, Apple kept thirty percent. On Android, through its own store, Google took the same.  _(S1 S11)_
+- `p6_02` On the 13th of August 2020, Epic pushed out a small update. It added a second way to pay, straight to Epic, twenty percent cheaper.  _(S6 S1)_
+- `p6_03` Within hours, Apple removed Fortnite from the App Store. Google removed it from Google Play.  _(S6)_
+- `p6_04` Epic was ready. It sued the same day, and released a video that parodied Apple's famous 1984 advert. It was called Nineteen Eighty-Fortnite.  _(S6)_
+- `p6_04b` Eleven days later, the judge stopped Apple from cutting off the tools Epic used for its engine. But she did not order the game restored.  _(S6)_
+- `p6_05` The Apple trial ran for three weeks in May 2021, before Judge Yvonne Gonzalez Rogers, with no jury.  _(S6)_
+- `p6_06` That September, she ruled. Of ten counts, Apple won nine. Epic was ordered to pay Apple 3.6 million dollars.  _(S6)_
+- `p6_07` But the one count Epic won mattered. Apple could no longer stop apps from pointing their customers to other ways to pay.  _(S6 S5)_
+- `p6_08` The appeals took years. In January 2024, the Supreme Court declined to hear either side.  _(S6)_
+- `p6_09` Against Google, Epic had a jury. In December 2023, it found for Epic on all eleven counts.  _(S11)_
+- `p6_10` And in April 2025, Judge Rogers found that Apple had willfully failed to comply with her order.  _(S6)_
+- `p6_10b` Epic sent the game back to Apple on the 9th of May. A week later it was still waiting. Apple approved it after the court asked for an explanation.  _(S6)_
+- `p6_11` On the 20th of May 2025, Fortnite returned to the App Store in the United States. It had been gone for 1,741 days.  _(S6)_
+- `p7_01` While the lawyers argued, the game kept changing. In November 2021, the Chinese version, run with Tencent and never out of beta, was shut down.  _(S2)_
+- `p7_02` That December, Chapter 3 moved Fortnite onto Unreal Engine 5.  _(S2)_
+- `p7_03` And in March 2022, Epic took away the thing that made Fortnite different. For the first week of a new season, nobody could build.  _(S2)_
+- `p7_04` In place of walls, every player got an overshield, an extra layer of protection that refilled by itself.  _(S2)_
+- `p7_05` The mode was called Zero Build. Within weeks, it was a permanent choice next to the original.  _(S2)_
+- `p7_06` That same season, for two weeks, Epic gave away everything Fortnite earned, to humanitarian relief for Ukraine. With Xbox, it came to 144 million dollars.  _(S23)_
+- `p7_07` In April, Sony and the family company behind Lego each invested a billion dollars. Epic was now valued at 31.5 billion.  _(S15)_
+- `p7_08` Then, in December 2022, came a bill. The United States Federal Trade Commission announced two settlements with Epic.  _(S16 S5)_
+- `p7_09` 275 million dollars for breaking a children's privacy law, by collecting personal data from children without a parent's consent.  _(S16 S5)_
+- `p7_09b` The agency also said the game had exposed children and teenagers to harassment.  _(S5 S16)_
+- `p7_10` And 245 million dollars in refunds, over designs the agency said had led players into purchases they did not mean to make.  _(S16 S5)_
+- `p7_11` 520 million dollars in total. The privacy penalty was the largest the agency had ever obtained for breaking one of its rules.  _(S16)_
+- `p8_01` Back in December 2018, Epic had added a mode called Creative. A private island, and the pieces of the game to build with.  _(S4 S1)_
+- `p8_02` In March 2023, it went much further. Unreal Editor for Fortnite put Epic's own professional tools in players' hands.  _(S10 S24)_
+- `p8_02b` It came with its own programming language, called Verse.  _(S10)_
+- `p8_03` And Epic began paying the people who made islands: a pool worth forty percent of the game's net revenue, shared out by how much each island was played, Epic's own islands included.  _(S24)_
+- `p8_04` That September, Epic laid off more than 800 people. Sweeney said it was needed to rein in spending.  _(S5 S13)_
+- `p8_05` Then, in November 2023, Epic did something simple. It brought back the original map.  _(S14)_
+- `p8_06` On one day that month, more than 44 million people played.  _(S14)_
+- `p8_07` In December, three new games opened inside Fortnite in three days. A survival game made with Lego. A racing game from the makers of Rocket League. And a music game from the studio behind Rock Band.  _(S1 S9 S25)_
+- `p8_08` Lego Fortnite alone drew 2.4 million players at once.  _(S9)_
+- `p8_09` In February 2024, Disney invested one and a half billion dollars, and said it would build a universe of its own, connected to Fortnite.  _(S5 S15)_
+- `p8_10` On the 30th of November 2024, a concert closed a season. More than 14 million people were in the game for it. Only the night of December 2020 had been bigger.  _(S14)_
+- `p8_11` By 2026, Epic estimated that about forty percent of all the time played in Fortnite was spent on islands made by its players.  _(S4)_
+- `p9_01` From the outside, 2025 looked like more of the same. New seasons. The return to the iPhone. A faster mode, Blitz Royale: thirty-two players, on a small map, in matches of about five minutes.  _(S1 S2 S6)_
+- `p9_02` On the 29th of November, a finale called Zero Hour drew ten and a half million players, and Chapter 7 began.  _(S18 S1)_
+- `p9_03` But between the peaks, fewer people were playing.  _(S13)_
+- `p9_04` In December, after a settlement with Google, Fortnite came back to Google Play in the United States. On the 19th of March 2026, it returned worldwide.  _(S17 S11)_
+- `p9_05` On that same day, Epic raised the price of V-Bucks. It said the cost of running Fortnite had gone up.  _(S17 S1)_
+- `p9_06` Five days later, Tim Sweeney wrote to his staff.  _(S13)_
+- `p9_07` "The downturn in Fortnite engagement that started in 2025 means we're spending significantly more than we're making, and we have to make major cuts to keep the company funded."  _(S13)_
+- `p9_07b` "I'm sorry we're here again," he wrote. After the last round, in 2023, he had not expected to need another.  _(S13 S5)_
+- `p9_08` More than a thousand people lost their jobs. About four thousand remained.  _(S13 S5)_
+- `p9_08b` Those who left got at least four months of pay. Sweeney said the company had found more than 500 million dollars of other savings, and that none of it had to do with AI.  _(S13)_
+- `p9_09` The newest modes were cut. Ballistic, the tactical shooter, was removed in April. Rocket Racing, in October.  _(S1 S13)_
+- `p9_10` And Save the World, the game Fortnite was supposed to be, was finally made free. Almost nine years after it went on sale.  _(S1 S3 S17)_
+- `p9_11` The fight with Apple is not over either. The Supreme Court has agreed to hear Apple's appeal over the contempt finding.  _(S6)_
+- `p9_12` Fortnite is now in its seventh chapter, and its forty-second season.  _(S1)_
+- `p9_13` It began as a game jam idea about building a fort.  _(S3)_
+- `p9_14` It became a side mode, made in two months. And then the biggest game in the world.  _(S2)_
+- `p9_15` Then a concert stage, a court case, and a toolbox for other people's games.  _()_
+- `p9_16` Every match of Fortnite ends the same way. The storm closes in, and the circle gets smaller, until one player is left standing.  _(S1)_
+- `p9_17` What Epic has to work out now, is what stays inside the circle.  _()_
+- `p9_18` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_
