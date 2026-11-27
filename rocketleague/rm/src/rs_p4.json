@@ -241,28 +241,47 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "e3",
-      "ss": 9,
+      "k": "rl_kick",
       "at": 0,
-      "label": "7 July 2015",
-      "out": [
-       "v_ps",
-       -0.4
+      "top": "7 July 2015",
+      "items": [
+       {
+        "label": "3",
+        "at": 0.15
+       },
+       {
+        "label": "2",
+        "at": 0.7
+       },
+       {
+        "label": "1",
+        "at": 1.25
+       },
+       {
+        "label": "GO!",
+        "at": [
+         "l",
+         -0.05
+        ],
+        "glow": "#ff8a1c"
+       }
       ],
-      "labAt": [
-       "v_j",
+      "goAt": [
+       "l",
+       -0.05
+      ],
+      "sub": "PlayStation 4 and Windows",
+      "subAt": [
+       "ps",
        -0.2
-      ],
-      "src": "e3_00090",
-      "credit": ""
+      ]
      },
      {
       "k": "zvid",
       "vsrc": "e3",
       "ss": 66,
       "at": [
-       "v_ps",
+       "ps",
        -0.4
       ],
       "label": "7 July 2015",
@@ -280,8 +299,6 @@
    "cues": {
     "l": 2.08,
     "ps": 5.01,
-    "v_j": 2.69,
-    "v_ps": 4.84,
     "L_p4_03": 1.7,
     "E_p4_03": 7.13
    },
@@ -289,7 +306,36 @@
    "lines": [
     "p4_03"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     29.512
+    ],
+    [
+     "tick",
+     29.662
+    ],
+    [
+     "tick",
+     30.212
+    ],
+    [
+     "tick",
+     30.762
+    ],
+    [
+     "tick",
+     31.542
+    ],
+    [
+     "whoosh1",
+     31.542
+    ],
+    [
+     "thud",
+     32.342
+    ]
+   ]
   },
   {
    "name": "quiet",
@@ -300,7 +346,7 @@
       "k": "zphoto",
       "src": "ps4",
       "at": 0,
-      "credit": "Evan-Amos \u00b7 Public domain",
+      "credit": "",
       "label": "July 2015",
       "sub": "A quiet month. The big releases were due in November",
       "labAt": [
@@ -470,31 +516,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_patch",
+      "k": "zphoto",
+      "src": "racks",
       "at": 0,
-      "head": "Hotfix",
-      "date": "July 2015",
-      "lines": [
-       {
-        "tag": "CHANGED",
-        "text": "Network code rewritten",
-        "at": [
-         "re",
-         -0.1
-        ],
-        "type": 1.0
-       }
+      "credit": "",
+      "label": "The network code",
+      "sub": "Rewritten while the game was live",
+      "labAt": [
+       "live",
+       -0.5
       ],
-      "bar": {
-       "at": [
-        "re",
-        0.6
-       ],
-       "dur": 2.2,
-       "label": "Deploying while the game is live",
-       "done": "Live"
-      },
-      "minH": 230
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 58,
@@ -514,18 +551,8 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      55.932
-    ],
-    [
-     "type",
-     56.392,
-     1.0,
-     12
-    ],
-    [
-     "tick",
-     57.092
     ]
    ]
   },
@@ -603,7 +630,7 @@
       "at": 0,
       "bg": "gamescom",
       "b": 0.42,
-      "credit": "Gamescom, August 2015 \u00b7 Sergey Galyonkin from Raleigh, USA \u00b7 CC BY-SA 2.0",
+      "credit": "",
       "sb": {
        "l": {
         "name": "Rocket League",
@@ -761,8 +788,29 @@
    "props": {
     "els": [
      {
-      "k": "rl_store",
+      "k": "zphoto",
+      "src": "valve",
       "at": 0,
+      "credit": "",
+      "label": "Valve",
+      "sub": "The company behind Steam",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4,
+      "out": [
+       "n",
+       -0.6
+      ]
+     },
+     {
+      "k": "rl_store",
+      "at": [
+       "n",
+       -0.6
+      ],
       "store": "Steam",
       "title": "Rocket League",
       "by": "Psyonix \u00b7 summer 2015",
@@ -815,8 +863,12 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      80.762
+    ],
+    [
+     "ui",
+     84.502
     ],
     [
      "tick",
@@ -974,7 +1026,7 @@
       "k": "zphoto",
       "src": "psy_gdc",
       "at": 0,
-      "credit": "Official GDC \u00b7 CC BY 2.0",
+      "credit": "",
       "label": "Psyonix on stage",
       "sub": "Game Developers Choice Awards, March 2016",
       "pos": "50% 40%",
@@ -1264,6 +1316,23 @@
        "c": "#1c3f8f"
       },
       "note": "One seat, one employee"
+     },
+     {
+      "k": "zphoto",
+      "src": "sdsky",
+      "at": [
+       "fl",
+       -0.3
+      ],
+      "credit": "",
+      "label": "San Diego",
+      "sub": "Two floors of a tower",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 68,
@@ -1298,6 +1367,10 @@
     [
      "land",
      124.642
+    ],
+    [
+     "paper",
+     126.602
     ]
    ]
   },
@@ -1358,133 +1431,133 @@
    "id": "p4_01",
    "start": 7.8,
    "dur": 5.012,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_01.wav",
    "text": "Rocket League was supposed to come out in November 2014. It missed the date."
   },
   {
    "id": "p4_01b",
    "start": 13.212,
    "dur": 6.84,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_01b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_01b.wav",
    "text": "The extra months went on matchmaking, servers, and the frame rate. Players tested alpha and beta versions along the way."
   },
   {
    "id": "p4_02",
    "start": 20.972,
    "dur": 7.62,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_02.wav",
    "text": "Psyonix spent nothing on traditional marketing. It gave early copies to YouTube and Twitch streamers, and let the clips travel."
   },
   {
    "id": "p4_03",
    "start": 31.212,
    "dur": 5.43,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_03.wav",
    "text": "The game launched on the 7th of July 2015, on PlayStation 4 and Windows."
   },
   {
    "id": "p4_03b",
    "start": 37.562,
    "dur": 4.76,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_03b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_03b.wav",
    "text": "July was quiet. The big releases it would have faced in November were months away."
   },
   {
    "id": "p4_04",
    "start": 43.242,
    "dur": 4.14,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_04.wav",
    "text": "And on PlayStation, for subscribers to PlayStation Plus, it was free."
   },
   {
    "id": "p4_05",
    "start": 48.402,
    "dur": 6.61,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_05.wav",
    "text": "Within a week, more than 183,000 people had played. The servers could not hold them."
   },
   {
    "id": "p4_06",
    "start": 55.932,
    "dur": 3.36,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_06.wav",
    "text": "The team rewrote its network code while the game was live."
   },
   {
    "id": "p4_06b",
    "start": 60.212,
    "dur": 5.48,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_06b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_06b.wav",
    "text": "On the 11th of July, about 120,000 people were playing at the same time."
   },
   {
    "id": "p4_07",
    "start": 66.612,
    "dur": 4.42,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_07.wav",
    "text": "By the end of July, it had been downloaded more than 5 million times."
   },
   {
    "id": "p4_08",
    "start": 71.952,
    "dur": 7.79,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_08.wav",
    "text": "The giveaway alone accounted for an estimated 6 million downloads. The design director called it the best decision they had ever made."
   },
   {
    "id": "p4_09",
    "start": 80.762,
    "dur": 7.02,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_09.wav",
    "text": "Because the people who got it free told the people who would pay. By August, one million copies had been sold on Steam."
   },
   {
    "id": "p4_10",
    "start": 88.702,
    "dur": 4.72,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_10.wav",
    "text": "By the end of 2015 the game had grossed more than 50 million dollars."
   },
   {
    "id": "p4_11",
    "start": 94.342,
    "dur": 5.86,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_11.wav",
    "text": "At The Game Awards that December, it won Best Independent Game, and Best Sports or Racing Game."
   },
   {
    "id": "p4_11b",
    "start": 101.122,
    "dur": 6.25,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_11b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_11b.wav",
    "text": "The following spring it won three BAFTA Games Awards: for multiplayer, for sports, and for family."
   },
   {
    "id": "p4_11c",
    "start": 108.292,
    "dur": 4.52,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_11c.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_11c.wav",
    "text": "Free updates kept arriving. A hockey mode on ice. Then basketball."
   },
   {
    "id": "p4_12",
    "start": 113.732,
    "dur": 7.49,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_12.wav",
    "text": "Within one year, it had brought in 110 million dollars. Psyonix's profits had multiplied by a hundred."
   },
   {
    "id": "p4_12b",
    "start": 122.142,
    "dur": 7.2,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_12b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_12b.wav",
    "text": "By December 2016 the studio had grown to seventy people, and moved into two floors of a San Diego tower."
   },
   {
    "id": "p4_13",
    "start": 130.262,
    "dur": 3.118,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p4_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p4_13.wav",
    "text": "A game that cost under 2 million dollars to make."
   }
  ],

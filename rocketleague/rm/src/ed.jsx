@@ -37,6 +37,7 @@ const ZVid = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) retu
       <div style={up_(t, la + .05)}><Tx s={e.ls ?? (fr ? 44 : 60)} w={e.lw ?? TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
       {e.sub && <div style={up_(t, A(c, e.subAt, la + .2))}><Tx s={fr ? 30 : 28} c={'rgba(255,255,255,.8)'} style={{marginTop: fr ? 4 : 12, textShadow: '0 2px 16px rgba(0,0,0,.85)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
     {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.credit}</Tx></div>}
+    {e.notice && <div style={{position: 'absolute', left: 0, width: 1920, bottom: 26, textAlign: 'center', ...fin(t, at + 1.0, .6)}}><Tx s={19} c={'rgba(255,255,255,.72)'} lh={1.4} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.notice}</Tx></div>}
   </AbsoluteFill>; };
 
 // a real photograph filling the frame: a slow push, a soft vignette, a quiet label at the lower left, the credit very small inside the picture

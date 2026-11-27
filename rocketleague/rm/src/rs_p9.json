@@ -152,7 +152,7 @@
       "k": "zphoto",
       "src": "parcol",
       "at": 0,
-      "credit": "Noixdecoco99 \u00b7 CC BY-SA 4.0",
+      "credit": "",
       "label": "Lyon, September 2025",
       "sub": "The world championship \u00b7 stadium at D\u00e9cines, beside the arena",
       "labAt": [
@@ -414,32 +414,44 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "paris_hype",
-      "ss": 0,
+      "k": "rl_bracket",
       "at": 0,
-      "label": "May 2026",
-      "sub": "The Paris Major",
-      "out": [
-       "v_kc",
-       -0.3
+      "top": "Paris Major \u00b7 May 2026 \u00b7 grand final",
+      "cols": [
+       [
+        "Karmine Corp",
+        "Twisted Minds"
+       ],
+       [
+        "Karmine Corp"
+       ]
       ],
-      "src": "paris_hype_00000",
-      "credit": ""
+      "ats": [
+       [
+        "may",
+        -0.2
+       ],
+       [
+        "kc",
+        0.6
+       ]
+      ],
+      "bh": 90,
+      "fs": 44,
+      "cw": 600,
+      "sub": "Won in front of a home crowd",
+      "subAt": [
+       "home",
+       -0.3
+      ]
      },
      {
       "k": "zvid",
       "vsrc": "paris",
       "ss": 86,
       "at": [
-       "v_kc",
-       -0.3
-      ],
-      "label": "Karmine Corp",
-      "sub": "Paris Major, May 2026",
-      "labAt": [
-       "v_kc",
-       0
+       "home",
+       -0.4
       ],
       "src": "paris_00860",
       "credit": ""
@@ -454,7 +466,6 @@
     "may": 0.29,
     "kc": 3.68,
     "home": 5.35,
-    "v_kc": 3.68,
     "L_p9_06": -0.0,
     "E_p9_06": 6.35
    },
@@ -462,7 +473,12 @@
    "lines": [
     "p9_06"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     53.217
+    ]
+   ]
   },
   {
    "name": "ue6",
@@ -470,19 +486,43 @@
    "props": {
     "els": [
      {
+      "k": "rl_jumbo",
+      "at": 0,
+      "lines": [
+       {
+        "text": "Paris Major \u00b7 May 2026 \u00b7 a trailer",
+        "s": 46,
+        "at": 0.2,
+        "it": false,
+        "c": "#cfdcff"
+       },
+       {
+        "text": "Rocket League",
+        "s": 120,
+        "at": [
+         "rl",
+         -0.2
+        ]
+       },
+       {
+        "text": "Unreal Engine 6",
+        "s": 150,
+        "at": [
+         "ue",
+         -0.3
+        ],
+        "c": "#ffd23c",
+        "type": 0.9
+       }
+      ]
+     },
+     {
       "k": "zvid",
       "vsrc": "ue6",
       "ss": 2.6,
-      "at": 0,
-      "label": "Rocket League",
-      "sub": "Rebuilt on Unreal Engine 6",
-      "labAt": [
-       "v_rl",
-       -0.2
-      ],
-      "subAt": [
-       "v_ue",
-       -0.4
+      "at": [
+       "ue",
+       0.5
       ],
       "src": "ue6_00026",
       "credit": ""
@@ -497,8 +537,6 @@
     "tr": 2.17,
     "rl": 3.12,
     "ue": 4.89,
-    "v_rl": 3.12,
-    "v_ue": 4.89,
     "L_p9_07": -0.0,
     "E_p9_07": 6.47
    },
@@ -506,7 +544,26 @@
    "lines": [
     "p9_07"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     60.487
+    ],
+    [
+     "tick",
+     60.687
+    ],
+    [
+     "tick",
+     63.407
+    ],
+    [
+     "type",
+     65.077,
+     0.9,
+     12
+    ]
+   ]
   },
   {
    "name": "ue3",
@@ -514,18 +571,46 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "fury",
-      "ss": 42,
+      "k": "rl_patch",
       "at": 0,
-      "label": "Unreal Engine 3, since 2015",
-      "sub": "No release date for the new version",
-      "subAt": [
-       "v_no",
-       -0.2
+      "head": "Engine update",
+      "lines": [
+       {
+        "text": "Unreal Engine 3",
+        "v": "Since 2015",
+        "at": [
+         "ue3",
+         -0.2
+        ]
+       },
+       {
+        "tag": "NEW",
+        "text": "Unreal Engine 6",
+        "v": "Announced May 2026",
+        "at": [
+         "ue3",
+         1.4
+        ]
+       },
+       {
+        "text": "Release date",
+        "v": "Not given",
+        "vc": "#ff4055",
+        "at": [
+         "no",
+         -0.2
+        ]
+       }
       ],
-      "src": "fury_00420",
-      "credit": ""
+      "bar": {
+       "at": [
+        "no",
+        0.2
+       ],
+       "dur": 0.1,
+       "to": 0,
+       "label": "Download not available yet"
+      }
      }
     ],
     "seed": 137,
@@ -536,7 +621,6 @@
    "cues": {
     "ue3": 0.83,
     "no": 3.6,
-    "v_no": 3.6,
     "L_p9_08": -0.0,
     "E_p9_08": 5.0
    },
@@ -544,7 +628,33 @@
    "lines": [
     "p9_08"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     67.877
+    ],
+    [
+     "tick",
+     68.507
+    ],
+    [
+     "tick",
+     70.107
+    ],
+    [
+     "tick",
+     71.277
+    ],
+    [
+     "roll",
+     71.677,
+     71.777
+    ],
+    [
+     "land",
+     71.777
+    ]
+   ]
   },
   {
    "name": "eleven",
@@ -597,6 +707,17 @@
         ]
        }
       ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "s9",
+      "ss": 30,
+      "at": [
+       "v_job",
+       -0.3
+      ],
+      "src": "s9_00300",
+      "credit": ""
      }
     ],
     "seed": 138,
@@ -608,6 +729,7 @@
     "el": 0.03,
     "old": 3.74,
     "job": 5.68,
+    "v_job": 4.78,
     "L_p9_08b": -0.0,
     "E_p9_08b": 6.51
    },
@@ -657,13 +779,52 @@
       "ss": 8.5,
       "at": 0,
       "label": "June 2026",
-      "sub": "Players compete for their countries on a live leaderboard",
-      "subAt": [
-       "v_c",
-       -0.3
+      "out": [
+       "c",
+       -0.7
       ],
       "src": "wc26_00085",
       "credit": ""
+     },
+     {
+      "k": "rl_board",
+      "at": [
+       "c",
+       -0.7
+      ],
+      "top": "June 2026 \u00b7 the summer of the World Cup",
+      "ts": 50,
+      "l": {
+       "name": "A live global leaderboard",
+       "col": "",
+       "rows": [
+        {
+         "name": "Pick a country",
+         "v": "",
+         "at": [
+          "c",
+          -0.6
+         ]
+        },
+        {
+         "name": "Win online matches",
+         "v": "",
+         "at": [
+          "c",
+          0
+         ]
+        },
+        {
+         "name": "Your country climbs",
+         "v": "Live",
+         "at": [
+          "lb",
+          -0.3
+         ],
+         "hot": true
+        }
+       ]
+      }
      }
     ],
     "seed": 139,
@@ -675,7 +836,6 @@
     "j": 0.21,
     "c": 4.81,
     "lb": 6.66,
-    "v_c": 4.31,
     "L_p9_09": -0.0,
     "E_p9_09": 7.4
    },
@@ -683,7 +843,24 @@
    "lines": [
     "p9_09"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     85.337
+    ],
+    [
+     "tick",
+     85.437
+    ],
+    [
+     "tick",
+     86.037
+    ],
+    [
+     "tick",
+     87.587
+    ]
+   ]
   },
   {
    "name": "fw",
@@ -694,7 +871,7 @@
       "k": "zphoto",
       "src": "fortworth",
       "at": 0,
-      "credit": "Neuwieser \u00b7 CC BY-SA 2.0",
+      "credit": "",
       "label": "Fort Worth, Texas",
       "sub": "20 September 2026 \u00b7 the world championship final",
       "labAt": [
@@ -774,7 +951,10 @@
        "text": "4 : 0",
        "s": 280,
        "top": "World championship final, 2026"
-      }
+      },
+      "bgv": "wclte_00080",
+      "b": 0.5,
+      "bg": "video"
      }
     ],
     "seed": 141,
@@ -1360,6 +1540,7 @@
        "sub",
        -0.3
       ],
+      "notice": "Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic.\nThis material is not official and is not endorsed by Epic.",
       "src": "s24_00090",
       "credit": ""
      }
@@ -1386,154 +1567,154 @@
    "id": "p9_01",
    "start": 7.8,
    "dur": 4.297,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_01.wav",
    "text": "For most of its history, the world title belonged to Europe or North America."
   },
   {
    "id": "p9_02",
    "start": 13.017,
    "dur": 9.1,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_02.wav",
    "text": "In 2025 a team from the Middle East, Team Falcons, won one of the season's two Majors. It was the region's first international title."
   },
   {
    "id": "p9_03",
    "start": 23.037,
    "dur": 9.835,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_03.wav",
    "text": "That September, in Lyon, the Falcons reached the world final. They lost it, four games to one, to NRG, in front of nearly 10,000 fans."
   },
   {
    "id": "p9_03b",
    "start": 33.272,
    "dur": 4.26,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_03b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_03b.wav",
    "text": "It was the first world title for a North American team since 2019."
   },
   {
    "id": "p9_04",
    "start": 38.452,
    "dur": 4.62,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_04.wav",
    "text": "In March 2026, Epic announced that Rocket Racing would be discontinued."
   },
   {
    "id": "p9_05",
    "start": 43.472,
    "dur": 5.05,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_05.wav",
    "text": "It shut down on the 1st of October 2026, after less than three years."
   },
   {
    "id": "p9_05b",
    "start": 48.922,
    "dur": 3.275,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_05b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_05b.wav",
    "text": "The cars players had bought there stayed in their garages."
   },
   {
    "id": "p9_06",
    "start": 53.217,
    "dur": 6.35,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_06.wav",
    "text": "But in May 2026, at the Paris Major, the French team Karmine Corp won in front of a home crowd."
   },
   {
    "id": "p9_07",
    "start": 60.487,
    "dur": 6.47,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_07.wav",
    "text": "And at the same event, Psyonix showed a trailer. Rocket League, rebuilt on Unreal Engine 6."
   },
   {
    "id": "p9_08",
    "start": 67.877,
    "dur": 5.0,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_08.wav",
    "text": "The game had run on Unreal Engine 3 since 2015. No release date was given."
   },
   {
    "id": "p9_08b",
    "start": 73.797,
    "dur": 6.51,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_08b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_08b.wav",
    "text": "Eleven years of seasons, items and ranks sit on that old engine. Moving them is the job ahead."
   },
   {
    "id": "p9_09",
    "start": 81.227,
    "dur": 7.4,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_09.wav",
    "text": "In June 2026, for the summer of the World Cup, the game let players compete for their countries on a live global leaderboard."
   },
   {
    "id": "p9_10",
    "start": 89.547,
    "dur": 6.42,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_10.wav",
    "text": "And on the 20th of September 2026, in Fort Worth, Texas, the Falcons were back in the world final."
   },
   {
    "id": "p9_11",
    "start": 96.887,
    "dur": 2.97,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_11.wav",
    "text": "They beat Spacestation Gaming four games to nil."
   },
   {
    "id": "p9_12",
    "start": 100.777,
    "dur": 4.5,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_12.wav",
    "text": "It was the first world title won by a team from outside Europe and North America."
   },
   {
    "id": "p9_13",
    "start": 106.297,
    "dur": 5.26,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_13.wav",
    "text": "First prize was 300,000 dollars, from a pool of 1.2 million."
   },
   {
    "id": "p9_14",
    "start": 113.077,
    "dur": 3.83,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_14.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_14.wav",
    "text": "It began when somebody dropped a ball into a level full of cars."
   },
   {
    "id": "p9_15",
    "start": 117.827,
    "dur": 3.559,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_15.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_15.wav",
    "text": "Publishers passed on it. The first version barely broke even."
   },
   {
    "id": "p9_16",
    "start": 122.306,
    "dur": 4.519,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_16.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_16.wav",
    "text": "The second was given away, and it made its studio a hundred times richer."
   },
   {
    "id": "p9_17",
    "start": 127.745,
    "dur": 5.36,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_17.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_17.wav",
    "text": "The rules have not changed since. Two goals. One ball. Five minutes."
   },
   {
    "id": "p9_18",
    "start": 134.025,
    "dur": 2.95,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_18.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_18.wav",
    "text": "And the match is not over until the ball hits the ground."
   },
   {
    "id": "p9_19",
    "start": 138.895,
    "dur": 4.96,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p9_19.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p9_19.wav",
    "text": "If you want the entire story of another game, subscribe to TropicGames, and tell us which one."
   }
  ],

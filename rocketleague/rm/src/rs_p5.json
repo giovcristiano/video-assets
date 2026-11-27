@@ -58,22 +58,26 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "xb_ann",
-      "ss": 12,
+      "k": "zphoto",
+      "src": "xone",
       "at": 0,
+      "credit": "",
       "label": "Xbox One",
       "sub": "17 February 2016",
-      "out": [
-       "but",
-       -0.3
-      ],
       "labAt": [
        "x",
        -0.2
       ],
-      "src": "xb_ann_00120",
-      "credit": ""
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": [
+       "but",
+       -0.3
+      ],
+      "b": 0.92,
+      "vig": 0.4
      },
      {
       "k": "rl_queue",
@@ -116,6 +120,21 @@
         "c": "#b01226"
        }
       ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "xb_ann",
+      "ss": 12,
+      "at": [
+       "x",
+       2.0
+      ],
+      "out": [
+       "but",
+       -0.3
+      ],
+      "src": "xb_ann_00120",
+      "credit": ""
      }
     ],
     "seed": 71,
@@ -134,6 +153,10 @@
     "p5_02"
    ],
    "snd": [
+    [
+     "paper",
+     12.57
+    ],
     [
      "ui",
      16.78
@@ -158,58 +181,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_queue",
+      "k": "zvid",
+      "vsrc": "xb_launch",
+      "ss": 20,
       "at": 0,
-      "top": "What Psyonix wanted",
-      "hubTop": "The goal",
-      "hub0": "One\nmatch",
-      "hubS": 50,
-      "items": [
-       {
-        "label": "PlayStation 4",
-        "icon": "pad",
-        "c": "#1c8cff",
-        "linkAt": [
-         "every",
-         -0.1
-        ]
-       },
-       {
-        "label": "Xbox One",
-        "icon": "pad",
-        "c": "#39e58c",
-        "linkAt": [
-         "every",
-         0.2
-        ]
-       },
-       {
-        "label": "Nintendo\nSwitch",
-        "icon": "pad",
-        "c": "#ff4055",
-        "linkAt": [
-         "every",
-         0.5
-        ]
-       },
-       {
-        "label": "Windows",
-        "icon": "pc",
-        "linkAt": [
-         "every",
-         0.8
-        ]
-       }
+      "label": "One player base",
+      "sub": "Every platform, in the same match",
+      "labAt": [
+       "one",
+       -0.2
       ],
-      "status": [
-       {
-        "text": "One player base",
-        "at": [
-         "one",
-         -0.1
-        ]
-       }
-      ]
+      "subAt": [
+       "every",
+       -0.3
+      ],
+      "src": "xb_launch_00200",
+      "credit": ""
      }
     ],
     "seed": 72,
@@ -227,32 +214,7 @@
    "lines": [
     "p5_03"
    ],
-   "snd": [
-    [
-     "ui",
-     20.74
-    ],
-    [
-     "pop",
-     23.18
-    ],
-    [
-     "pop",
-     23.48
-    ],
-    [
-     "pop",
-     23.78
-    ],
-    [
-     "pop",
-     24.08
-    ],
-    [
-     "tick",
-     21.64
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "msft",
@@ -367,7 +329,7 @@
       "k": "zphoto",
       "src": "sie",
       "at": 0,
-      "credit": "Coolcaesar \u00b7 CC BY-SA 4.0",
+      "credit": "",
       "label": "That left Sony",
       "sub": "Sony Interactive Entertainment, California",
       "labAt": [
@@ -444,6 +406,23 @@
       ],
       "foot": "A Psyonix vice president, to IGN, July 2016",
       "footAt": 1.2
+     },
+     {
+      "k": "zphoto",
+      "src": "ps4c",
+      "at": [
+       "few",
+       -0.6
+      ],
+      "credit": "",
+      "label": "PlayStation 4",
+      "sub": "Cross-play: a few hours of work away",
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 75,
@@ -478,6 +457,10 @@
     [
      "tick",
      47.51
+    ],
+    [
+     "paper",
+     46.07
     ]
    ]
   },
@@ -487,8 +470,29 @@
    "props": {
     "els": [
      {
-      "k": "rl_jumbo",
+      "k": "zphoto",
+      "src": "sie2",
       "at": 0,
+      "credit": "",
+      "label": "Sony Interactive Entertainment",
+      "sub": "San Mateo, California",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4,
+      "out": [
+       "L_p5_07b",
+       -0.3
+      ]
+     },
+     {
+      "k": "rl_jumbo",
+      "at": [
+       "L_p5_07b",
+       -0.3
+      ],
       "lines": [
        {
         "text": "Sony did not say yes",
@@ -537,8 +541,12 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      50.14
+    ],
+    [
+     "ui",
+     52.41
     ],
     [
      "tick",
@@ -558,22 +566,26 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "switch",
-      "ss": 40,
+      "k": "zphoto",
+      "src": "switch",
       "at": 0,
+      "credit": "",
       "label": "Nintendo Switch",
       "sub": "14 November 2017",
-      "out": [
-       "day",
-       -0.5
-      ],
       "labAt": [
        "sw",
        -0.2
       ],
-      "src": "switch_00400",
-      "credit": ""
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": [
+       "day",
+       -0.5
+      ],
+      "b": 0.92,
+      "vig": 0.4
      },
      {
       "k": "rl_board",
@@ -614,6 +626,27 @@
         }
        ]
       }
+     },
+     {
+      "k": "zphoto",
+      "src": "ninhq",
+      "at": [
+       "day",
+       -0.4
+      ],
+      "credit": "",
+      "label": "Nintendo",
+      "sub": "Agreed on the day it was asked",
+      "out": [
+       "ms",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 77,
@@ -638,6 +671,10 @@
    ],
    "snd": [
     [
+     "paper",
+     59.07
+    ],
+    [
      "ui",
      65.2
     ],
@@ -652,6 +689,10 @@
     [
      "tick",
      70.92
+    ],
+    [
+     "paper",
+     65.05
     ]
    ]
   },
@@ -853,14 +894,29 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "fortnite",
-      "ss": 6,
+      "k": "zphoto",
+      "src": "fortnite",
       "at": 0,
+      "credit": "",
       "label": "September 2018",
       "sub": "Under pressure over Fortnite, Sony changes its position",
       "labAt": [
        "f",
+       -0.4
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "zvid",
+      "vsrc": "fortnite",
+      "ss": 6,
+      "at": [
+       "ch",
        -0.4
       ],
       "src": "fortnite_00060",
@@ -882,7 +938,12 @@
    "lines": [
     "p5_11"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     98.42
+    ]
+   ]
   },
   {
    "name": "all",
@@ -1069,112 +1130,112 @@
    "id": "p5_01",
    "start": 7.8,
    "dur": 3.85,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_01.wav",
    "text": "Then Rocket League ran into a wall that had nothing to do with cars."
   },
   {
    "id": "p5_02",
    "start": 12.57,
    "dur": 7.25,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_02.wav",
    "text": "It reached Xbox One on the 17th of February 2016. But Xbox players could only play each other."
   },
   {
    "id": "p5_03",
    "start": 20.74,
    "dur": 4.86,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_03.wav",
    "text": "Psyonix wanted one player base. Every platform, in the same match."
   },
   {
    "id": "p5_04",
    "start": 26.52,
    "dur": 11.23,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_04.wav",
    "text": "In March 2016, Microsoft named Rocket League the first game in a new programme to open Xbox Live to other networks. By May, Xbox and Windows players were sharing a pitch."
   },
   {
    "id": "p5_05",
    "start": 38.67,
    "dur": 1.07,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_05.wav",
    "text": "That left Sony."
   },
   {
    "id": "p5_06",
    "start": 40.76,
    "dur": 8.46,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_06.wav",
    "text": "A Psyonix vice president said the technical work was finished. Cross-play with PlayStation could be switched on within a few hours of Sony saying yes."
   },
   {
    "id": "p5_07",
    "start": 50.14,
    "dur": 1.97,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_07.wav",
    "text": "Sony did not say yes."
   },
   {
    "id": "p5_07b",
    "start": 52.71,
    "dur": 5.34,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_07b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_07b.wav",
    "text": "A PlayStation executive called it a commercial discussion between Sony and other stakeholders."
   },
   {
    "id": "p5_08",
    "start": 59.07,
    "dur": 8.11,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_08.wav",
    "text": "The game arrived on Nintendo Switch on the 14th of November 2017. Nintendo had agreed to cross-play on the day it was asked."
   },
   {
    "id": "p5_09",
    "start": 67.58,
    "dur": 4.78,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_09.wav",
    "text": "Microsoft took about a month. Psyonix said it asked Sony almost daily."
   },
   {
    "id": "p5_09b",
    "start": 73.38,
    "dur": 6.8,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_09b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_09b.wav",
    "text": "And Sony had its own numbers. It said Rocket League was the most downloaded game on the PlayStation Store in 2016."
   },
   {
    "id": "p5_10",
    "start": 81.1,
    "dur": 10.59,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_10.wav",
    "text": "Meanwhile the game kept growing. 25 million players by January 2017. 40 million at the start of 2018. 50 million that September."
   },
   {
    "id": "p5_10b",
    "start": 92.61,
    "dur": 4.89,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_10b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_10b.wav",
    "text": "On an average day in early 2017, 1.1 million people played."
   },
   {
    "id": "p5_11",
    "start": 98.42,
    "dur": 6.29,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_11.wav",
    "text": "Also in September 2018, under pressure over another game, Fortnite, Sony changed its position."
   },
   {
    "id": "p5_12",
    "start": 105.63,
    "dur": 7.53,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_12.wav",
    "text": "In February 2019, PlayStation, Xbox, Switch and PC players could finally meet in one match."
   },
   {
    "id": "p5_13",
    "start": 114.08,
    "dur": 1.959,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p5_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_13.wav",
    "text": "It had taken three years."
   }
  ],

@@ -25,7 +25,7 @@
       "k": "zphoto",
       "src": "rlcs3",
       "at": 0,
-      "credit": "RLCS Season 8 Oceanic Championship finals, 2019 \u00b7 KingOfEsports \u00b7 CC BY 2.0",
+      "credit": "",
       "label": "The prize money",
       "sub": "had to come from somewhere",
       "labAt": 0.3,
@@ -107,8 +107,29 @@
    "props": {
     "els": [
      {
-      "k": "rl_drop",
+      "k": "zphoto",
+      "src": "st2",
       "at": 0,
+      "credit": "",
+      "label": "Cosmetic items",
+      "zoom": [
+       1.02,
+       1.08
+      ],
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.3,
+      "out": [
+       "d",
+       -0.2
+      ]
+     },
+     {
+      "k": "rl_drop",
+      "at": [
+       "d",
+       -0.2
+      ],
       "top": "June 2016 \u00b7 item drops",
       "items": [
        {
@@ -182,8 +203,12 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      18.011
+    ],
+    [
+     "ui",
+     19.921
     ],
     [
      "tick",
@@ -451,6 +476,23 @@
        "eco",
        -0.1
       ]
+     },
+     {
+      "k": "zphoto",
+      "src": "st6",
+      "at": [
+       "pw",
+       -0.3
+      ],
+      "credit": "",
+      "label": "Painted wheels and rare decals",
+      "zoom": [
+       1.02,
+       1.08
+      ],
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.3
      }
     ],
     "seed": 104,
@@ -494,6 +536,10 @@
     [
      "whoosh1",
      50.501
+    ],
+    [
+     "paper",
+     48.441
     ]
    ]
   },
@@ -503,8 +549,28 @@
    "props": {
     "els": [
      {
-      "k": "rl_goal",
+      "k": "zphoto",
+      "src": "dh08",
       "at": 0,
+      "credit": "",
+      "label": "Esports",
+      "b": 1.15,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "vig": 0.4,
+      "out": [
+       "n",
+       -0.5
+      ]
+     },
+     {
+      "k": "rl_goal",
+      "at": [
+       "n",
+       -0.5
+      ],
       "hitAt": [
        "n",
        -0.1
@@ -536,17 +602,21 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      52.291
     ],
     [
+     "ui",
+     54.741
+    ],
+    [
      "roll",
-     52.691,
-     53.191
+     55.141,
+     55.641
     ],
     [
      "land",
-     53.191
+     55.641
     ],
     [
      "whoosh1",
@@ -718,13 +788,79 @@
       "ss": 9.6,
       "at": 0,
       "label": "Rocket Pass",
-      "sub": "September 2018",
-      "labAt": [
-       "v_rp",
-       -0.2
+      "out": [
+       "t",
+       -0.3
       ],
       "src": "rp1_00096",
       "credit": ""
+     },
+     {
+      "k": "rl_pass",
+      "at": [
+       "t",
+       -0.3
+      ],
+      "top": "September 2018 \u00b7 Rocket Pass",
+      "lanes": [
+       "Free",
+       "Premium"
+      ],
+      "sub": "Rewards unlocked by playing",
+      "subAt": [
+       "t",
+       -0.2
+      ],
+      "y": 330,
+      "items": [
+       {
+        "top": "Free",
+        "label": "Decal",
+        "icon": "decal",
+        "at": [
+         "rp",
+         -0.2
+        ]
+       },
+       {
+        "top": "Free",
+        "label": "Wheels",
+        "icon": "wheel",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "top": "Free",
+        "label": "Boost",
+        "icon": "boost",
+        "at": [
+         "t",
+         0.5
+        ]
+       },
+       {
+        "top": "Premium",
+        "label": "Topper",
+        "icon": "hat",
+        "c": "exotic",
+        "at": [
+         "paid",
+         -0.5
+        ]
+       },
+       {
+        "top": "Premium",
+        "label": "Car body",
+        "icon": "car",
+        "c": "exotic",
+        "at": [
+         "paid",
+         0.3
+        ]
+       }
+      ]
      }
     ],
     "seed": 108,
@@ -736,7 +872,6 @@
     "rp": 2.2,
     "t": 3.46,
     "paid": 6.3,
-    "v_rp": 2.2,
     "L_p7_09": -0.0,
     "E_p7_09": 7.96
    },
@@ -744,7 +879,32 @@
    "lines": [
     "p7_09"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     83.026
+    ],
+    [
+     "tick",
+     81.866
+    ],
+    [
+     "tick",
+     83.126
+    ],
+    [
+     "tick",
+     83.826
+    ],
+    [
+     "tick",
+     85.666
+    ],
+    [
+     "tick",
+     86.466
+    ]
+   ]
   },
   {
    "name": "gov",
@@ -1033,105 +1193,105 @@
    "id": "p7_01",
    "start": 7.8,
    "dur": 2.171,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_01.wav",
    "text": "The prize money had to come from somewhere."
   },
   {
    "id": "p7_02",
    "start": 10.891,
    "dur": 6.2,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_02.wav",
    "text": "From the start, Psyonix had promised that nothing you could buy would make you better. Only different to look at."
   },
   {
    "id": "p7_03",
    "start": 18.011,
    "dur": 5.24,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_03.wav",
    "text": "In June 2016, matches began to drop cosmetic items, graded by rarity."
   },
   {
    "id": "p7_04",
    "start": 24.171,
    "dur": 7.08,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_04.wav",
    "text": "In September 2016 came crates. A locked box, earned by playing. To open it you bought a key."
   },
   {
    "id": "p7_05",
    "start": 31.751,
    "dur": 1.88,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_05.wav",
    "text": "What was inside was random."
   },
   {
    "id": "p7_05b",
    "start": 34.951,
    "dur": 8.41,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_05b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_05b.wav",
    "text": "Players could switch crate drops off. And items could not be sold for money on outside marketplaces. Psyonix wanted no part of skin gambling."
   },
   {
    "id": "p7_06",
    "start": 44.281,
    "dur": 6.99,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_06.wav",
    "text": "In the same update, players could trade items with each other. An economy grew up around painted wheels and rare decals."
   },
   {
    "id": "p7_07",
    "start": 52.291,
    "dur": 7.81,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_07.wav",
    "text": "Psyonix said the money would support esports. More than 1 million dollars from crates and cosmetics went into competitions that first year."
   },
   {
    "id": "p7_08",
    "start": 61.021,
    "dur": 8.975,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_08.wav",
    "text": "By March 2017 the game had sold more than 10.5 million copies, and an estimated 70 percent of its players had bought extra content."
   },
   {
    "id": "p7_08b",
    "start": 70.916,
    "dur": 8.03,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_08b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_08b.wav",
    "text": "Licensed cars arrived as paid extras. A time machine from the movies. A superhero's car. A famous brand of toy cars."
   },
   {
    "id": "p7_09",
    "start": 79.866,
    "dur": 7.96,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_09.wav",
    "text": "In September 2018 it added the Rocket Pass: tiers of rewards, unlocked by playing, with a paid track on top."
   },
   {
    "id": "p7_10",
    "start": 88.746,
    "dur": 2.95,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_10.wav",
    "text": "But governments had started to look hard at loot boxes."
   },
   {
    "id": "p7_11",
    "start": 92.716,
    "dur": 10.88,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_11.wav",
    "text": "In December 2019, Psyonix removed crates altogether. In their place came blueprints. A blueprint showed exactly which item it would build, and what it would cost."
   },
   {
    "id": "p7_12",
    "start": 104.516,
    "dur": 4.665,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_12.wav",
    "text": "Players did the sums. Building from blueprints cost more than opening crates had."
   },
   {
    "id": "p7_13",
    "start": 110.101,
    "dur": 4.872,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_13.wav",
    "text": "Within a week, Psyonix cut the prices in half, and refunded the difference."
   }
  ],

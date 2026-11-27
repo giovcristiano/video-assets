@@ -84,7 +84,7 @@
       "k": "zphoto",
       "src": "epic_hq",
       "at": 0,
-      "credit": "Sergey Galyonkin from Berlin, Germany \u00b7 CC BY-SA 2.0",
+      "credit": "",
       "label": "Epic Games",
       "sub": "Cary, North Carolina",
       "labAt": [
@@ -196,8 +196,30 @@
    "props": {
     "els": [
      {
-      "k": "rl_crowd",
+      "k": "zphoto",
+      "src": "sweeney",
       "at": 0,
+      "credit": "",
+      "label": "Tim Sweeney",
+      "sub": "Founder of Epic Games, photographed in 2016",
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4,
+      "out": [
+       "n",
+       -0.5
+      ]
+     },
+     {
+      "k": "rl_crowd",
+      "at": [
+       "n",
+       -0.5
+      ],
       "top": "Price: not disclosed",
       "to": 132,
       "per": 1,
@@ -233,8 +255,12 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      21.9
+    ],
+    [
+     "ui",
+     24.42
     ],
     [
      "roll",
@@ -257,7 +283,7 @@
       "at": 0,
       "bg": "satbeach",
       "b": 0.5,
-      "credit": "Michael Seeley \u00b7 CC BY 2.0",
+      "credit": "",
       "big": {
        "at": [
         "y",
@@ -313,8 +339,29 @@
    "props": {
     "els": [
      {
-      "k": "rl_store",
+      "k": "zphoto",
+      "src": "ue_booth",
       "at": 0,
+      "credit": "",
+      "label": "Epic Games",
+      "sub": "It also ran its own store",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4,
+      "out": [
+       "steam",
+       0.4
+      ]
+     },
+     {
+      "k": "rl_store",
+      "at": [
+       "steam",
+       0.4
+      ],
       "store": "Steam",
       "title": "Rocket League",
       "by": "Now owned by the maker of a rival store",
@@ -368,8 +415,12 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      33.33
+    ],
+    [
+     "ui",
+     36.83
     ],
     [
      "tick",
@@ -454,39 +505,33 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "s1",
-      "ss": 3,
+      "k": "rl_kick",
       "at": 0,
-      "label": "23 September 2020",
-      "out": [
-       "v_free",
-       -0.3
+      "top": "23 September 2020",
+      "items": [
+       {
+        "label": "Free to play",
+        "s": 210,
+        "at": [
+         "free",
+         -0.2
+        ],
+        "glow": "#39e58c",
+        "sub": "on every platform"
+       }
       ],
-      "labAt": [
-       "v_d",
-       -0.2
-      ],
-      "src": "s1_00030",
-      "credit": ""
+      "goAt": [
+       "free",
+       -0.1
+      ]
      },
      {
       "k": "zvid",
       "vsrc": "s1",
       "ss": 18,
       "at": [
-       "v_free",
-       -0.3
-      ],
-      "label": "Free to play",
-      "sub": "on every platform",
-      "labAt": [
-       "v_free",
-       -0.1
-      ],
-      "subAt": [
-       "v_ev",
-       -0.2
+       "free",
+       0.9
       ],
       "src": "s1_00180",
       "credit": ""
@@ -500,9 +545,6 @@
    "cues": {
     "d": 0.78,
     "free": 3.87,
-    "v_d": 0.78,
-    "v_free": 3.68,
-    "v_ev": 4.86,
     "L_p8_06": 0.0,
     "E_p8_06": 6.07
    },
@@ -510,7 +552,24 @@
    "lines": [
     "p8_06"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     47.35
+    ],
+    [
+     "tick",
+     51.02
+    ],
+    [
+     "whoosh1",
+     51.12
+    ],
+    [
+     "thud",
+     51.92
+    ]
+   ]
   },
   {
    "name": "pc",
@@ -806,16 +865,32 @@
    "props": {
     "els": [
      {
+      "k": "rl_drop",
+      "at": 0,
+      "top": "November 2021",
+      "per": 1,
+      "cw": 520,
+      "ch": 590,
+      "items": [
+       {
+        "icon": "phone",
+        "label": "Rocket League\nSideswipe",
+        "c": "rare",
+        "sub": "A mobile spin-off",
+        "at": 0.5
+       }
+      ]
+     },
+     {
       "k": "zvid",
       "vsrc": "side",
       "ss": 30,
-      "at": 0,
-      "label": "Rocket League Sideswipe",
-      "sub": "November 2021, on mobile",
-      "labAt": [
-       "v_m",
-       -0.2
+      "at": [
+       "nov",
+       1.4
       ],
+      "label": "Rocket League Sideswipe",
+      "sub": "A mobile spin-off",
       "src": "side_00300",
       "credit": ""
      }
@@ -828,7 +903,6 @@
    "cues": {
     "nov": 0.16,
     "ss": 3.05,
-    "v_m": 1.87,
     "L_p8_10": -0.0,
     "E_p8_10": 4.74
    },
@@ -836,7 +910,16 @@
    "lines": [
     "p8_10"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     80.16
+    ],
+    [
+     "tick",
+     80.66
+    ]
+   ]
   },
   {
    "name": "ann",
@@ -941,6 +1024,23 @@
        "not",
        0.3
       ]
+     },
+     {
+      "k": "zphoto",
+      "src": "fortnite",
+      "at": [
+       "not",
+       -1.2
+      ],
+      "credit": "",
+      "label": "Fortnite",
+      "sub": "In Epic's games, items are not tradable",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 126,
@@ -970,6 +1070,10 @@
     [
      "tick",
      97.13
+    ],
+    [
+     "paper",
+     96.03
     ]
    ]
   },
@@ -1115,42 +1219,64 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "rr",
-      "ss": 8.5,
+      "k": "rl_queue",
       "at": 0,
-      "label": "Rocket Racing",
-      "sub": "8 December 2023, inside Fortnite",
-      "out": [
-       "cross",
-       -0.4
+      "top": "8 December 2023",
+      "hubTop": "One garage",
+      "hub0": "Cars",
+      "items": [
+       {
+        "label": "Rocket\nLeague",
+        "icon": "ball",
+        "c": "#1c8cff",
+        "linkAt": [
+         "cross",
+         -0.3
+        ],
+        "onSub": "Cars shared"
+       },
+       {
+        "label": "Rocket\nRacing",
+        "icon": "flag",
+        "c": "#ff8a1c",
+        "at": [
+         "rr",
+         -0.2
+        ],
+        "sub": "Made by Psyonix\ninside Fortnite",
+        "linkAt": [
+         "cross",
+         0
+        ],
+        "onSub": "Cars shared"
+       }
       ],
-      "labAt": [
-       "rr",
-       -0.2
-      ],
-      "subAt": [
-       "fn",
-       -0.3
-      ],
-      "src": "rr_00085",
-      "credit": ""
+      "status": [
+       {
+        "text": "A racing game, launched by Epic inside Fortnite",
+        "at": [
+         "fn",
+         -0.3
+        ],
+        "s": 40
+       }
+      ]
      },
      {
       "k": "zvid",
       "vsrc": "rr",
-      "ss": 36,
+      "ss": 8.5,
       "at": [
+       "rr",
+       -0.3
+      ],
+      "label": "Rocket Racing",
+      "sub": "Made by Psyonix, inside Fortnite",
+      "out": [
        "cross",
        -0.4
       ],
-      "label": "One garage",
-      "sub": "Cars cross between the two games",
-      "labAt": [
-       "cross",
-       -0.1
-      ],
-      "src": "rr_00360",
+      "src": "rr_00085",
       "credit": ""
      }
     ],
@@ -1171,7 +1297,28 @@
    "lines": [
     "p8_15"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     109.525
+    ],
+    [
+     "pop",
+     116.385
+    ],
+    [
+     "tick",
+     111.195
+    ],
+    [
+     "pop",
+     116.685
+    ],
+    [
+     "tick",
+     114.135
+    ]
+   ]
   },
   {
    "name": "blast",
@@ -1240,126 +1387,126 @@
    "id": "p8_01",
    "start": 7.8,
    "dur": 3.98,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_01.wav",
    "text": "On the 1st of May 2019, Psyonix was sold."
   },
   {
    "id": "p8_02",
    "start": 12.8,
    "dur": 8.18,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_02.wav",
    "text": "The buyer was Epic Games. The company that had hired Dave Hagewood to put vehicles into Unreal Tournament, sixteen years earlier."
   },
   {
    "id": "p8_03",
    "start": 21.9,
    "dur": 5.43,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_03.wav",
    "text": "The price was not disclosed. Psyonix had 132 employees."
   },
   {
    "id": "p8_03b",
    "start": 28.25,
    "dur": 4.16,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_03b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_03b.wav",
    "text": "With his share, Hagewood bought a superyacht, 56 metres long."
   },
   {
    "id": "p8_04",
    "start": 33.33,
    "dur": 6.87,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_04.wav",
    "text": "Epic ran its own store, a rival to Steam. On Steam, the game was hit with a wave of angry reviews."
   },
   {
    "id": "p8_05",
    "start": 41.12,
    "dur": 5.31,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_05.wav",
    "text": "In January 2020, Psyonix said it would end online support for Mac and Linux."
   },
   {
    "id": "p8_06",
    "start": 47.35,
    "dur": 6.07,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_06.wav",
    "text": "Then, on the 23rd of September 2020, Rocket League went free to play on every platform."
   },
   {
    "id": "p8_07",
    "start": 54.34,
    "dur": 7.61,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_07.wav",
    "text": "On PC it moved to the Epic Games Store. People who already owned it on Steam could keep playing there. Nobody new could get it."
   },
   {
    "id": "p8_07b",
    "start": 62.87,
    "dur": 3.86,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_07b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_07b.wav",
    "text": "Console players no longer needed a paid subscription to play online."
   },
   {
    "id": "p8_08",
    "start": 67.65,
    "dur": 6.12,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_08.wav",
    "text": "The ranked ladder grew a new top step. Above Grand Champion: Supersonic Legend."
   },
   {
    "id": "p8_09",
    "start": 74.79,
    "dur": 4.45,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_09.wav",
    "text": "One day after the switch, more than 1 million people were playing at once."
   },
   {
    "id": "p8_10",
    "start": 80.16,
    "dur": 4.74,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_10.wav",
    "text": "In November 2021 came a mobile spin-off, Rocket League Sideswipe."
   },
   {
    "id": "p8_11",
    "start": 85.82,
    "dur": 5.94,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_11.wav",
    "text": "Then, in October 2023, Psyonix announced that player-to-player trading would be removed."
   },
   {
    "id": "p8_12",
    "start": 92.68,
    "dur": 5.73,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_12.wav",
    "text": "The reason it gave was Epic's approach to cosmetics. In Epic's games, items are not tradable."
   },
   {
    "id": "p8_13",
    "start": 99.33,
    "dur": 4.015,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_13.wav",
    "text": "A petition against the change gathered nearly 10,000 signatures."
   },
   {
    "id": "p8_14",
    "start": 104.265,
    "dur": 4.14,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_14.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_14.wav",
    "text": "On the 5th of December 2023, trading was switched off."
   },
   {
    "id": "p8_15",
    "start": 109.525,
    "dur": 8.47,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_15.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_15.wav",
    "text": "Three days later, Epic launched Rocket Racing, a racing game made by Psyonix, inside Fortnite. Cars could now cross between the two."
   },
   {
    "id": "p8_15b",
    "start": 118.915,
    "dur": 5.471,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p8_15b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p8_15b.wav",
    "text": "And from 2024, the championship series was run by an outside organiser, BLAST."
   }
  ],

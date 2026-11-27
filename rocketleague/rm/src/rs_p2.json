@@ -66,6 +66,44 @@
         }
        ]
       }
+     },
+     {
+      "k": "zphoto",
+      "src": "ncstate",
+      "at": [
+       "int",
+       -0.3
+      ],
+      "credit": "",
+      "label": "Raleigh",
+      "sub": "Interns from nearby universities",
+      "out": [
+       "v_ct",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "gears3",
+      "at": [
+       "g",
+       -0.4
+      ],
+      "credit": "",
+      "label": "Gears of War",
+      "sub": "Contract work for Epic",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 23,
@@ -77,6 +115,7 @@
     "int": 3.58,
     "g": 9.8,
     "u": 11.04,
+    "v_ct": 6.85,
     "L_p2_01": 0.4,
     "E_p2_01": 5.67,
     "L_p2_02": 6.07,
@@ -107,6 +146,14 @@
     [
      "tick",
      18.24
+    ],
+    [
+     "paper",
+     10.48
+    ],
+    [
+     "paper",
+     16.6
     ]
    ]
   },
@@ -158,23 +205,18 @@
    "props": {
     "els": [
      {
-      "k": "rl_store",
+      "k": "zphoto",
+      "src": "x360",
       "at": 0,
-      "era": "ps3",
-      "store": "Planned for Xbox",
-      "title": "Track Addict",
-      "by": "Psyonix \u00b7 in development",
-      "prices": [
-       {
-        "at": [
-         "ms",
-         0
-        ],
-        "text": "Publisher: Microsoft",
-        "s": 56,
-        "c": "#107c10"
-       }
-      ]
+      "credit": "",
+      "label": "Xbox 360",
+      "sub": "Microsoft agreed to release it",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 25,
@@ -193,12 +235,8 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      30.05
-    ],
-    [
-     "tick",
-     30.08
     ]
    ]
   },
@@ -305,35 +343,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_menu",
+      "k": "zphoto",
+      "src": "msft92",
       "at": 0,
-      "top": "Track Addict",
-      "items": [
-       {
-        "label": "Publisher: Microsoft",
-        "at": 0.2,
-        "strikeAt": [
-         "p",
-         -0.1
-        ]
-       },
-       {
-        "label": "New direction: the ball",
-        "at": [
-         "ch",
-         -0.3
-        ],
-        "selAt": [
-         "ch",
-         0.3
-        ]
-       }
-      ],
-      "foot": "The two companies parted ways",
-      "footAt": [
+      "credit": "",
+      "label": "Microsoft",
+      "sub": "The two companies parted ways",
+      "labAt": [
        "p",
-       0.3
-      ]
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 27,
@@ -353,24 +378,8 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      43.72
-    ],
-    [
-     "tick",
-     43.92
-    ],
-    [
-     "sub",
-     47.35
-    ],
-    [
-     "tick",
-     45.02
-    ],
-    [
-     "pop",
-     45.62
     ]
    ]
   },
@@ -855,38 +864,70 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "sarp1",
-      "ss": 28,
+      "k": "rl_store",
       "at": 0,
-      "label": "More than 2 million downloads",
-      "sub": "Reviews were mixed",
-      "frame": "tv",
-      "w": 1504,
-      "h": 846,
-      "out": [
-       "v_cut",
-       -0.6
+      "era": "ps3",
+      "store": "PlayStation Network",
+      "title": "Battle-Cars",
+      "by": "Psyonix \u00b7 2008",
+      "prices": [
+       {
+        "at": 0.3,
+        "text": "Full price"
+       },
+       {
+        "at": [
+         "cut",
+         -0.2
+        ],
+        "text": "Price cut",
+        "c": "#b01226"
+       }
       ],
-      "subAt": [
-       "v_m",
-       -0.2
+      "rows": [
+       {
+        "k": "Downloads",
+        "to": 2,
+        "unit": "M+",
+        "at": [
+         "two",
+         -0.3
+        ],
+        "dur": 0.8
+       },
+       {
+        "k": "Reviews",
+        "v": "Mixed",
+        "at": [
+         "mix",
+         -0.2
+        ]
+       }
       ],
-      "src": "sarp1_00280",
-      "credit": ""
+      "banner": {
+       "at": [
+        "not",
+        -0.1
+       ],
+       "text": "Not considered a success"
+      }
      },
      {
       "k": "zvid",
       "vsrc": "sarp2",
       "ss": 45,
       "at": [
-       "v_cut",
-       -0.6
+       "cut",
+       -0.4
       ],
       "label": "Not considered a success",
       "frame": "tv",
       "w": 1504,
       "h": 846,
+      "labAt": [
+       "not",
+       -0.1
+      ],
       "src": "sarp2_00450",
       "credit": ""
      }
@@ -901,8 +942,6 @@
     "mix": 4.11,
     "cut": 6.3,
     "not": 7.55,
-    "v_m": 3.47,
-    "v_cut": 5.23,
     "L_p2_13": -0.0,
     "E_p2_13": 4.8,
     "L_p2_13b": 5.2,
@@ -913,7 +952,37 @@
     "p2_13",
     "p2_13b"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     95.67
+    ],
+    [
+     "tick",
+     95.97
+    ],
+    [
+     "tick",
+     101.77
+    ],
+    [
+     "roll",
+     96.84,
+     97.64
+    ],
+    [
+     "land",
+     97.64
+    ],
+    [
+     "tick",
+     99.58
+    ],
+    [
+     "tick",
+     103.12
+    ]
+   ]
   },
   {
    "name": "even",
@@ -997,119 +1066,119 @@
    "id": "p2_01",
    "start": 7.8,
    "dur": 5.27,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_01.wav",
    "text": "In Raleigh, Psyonix was mostly Hagewood and interns from nearby universities."
   },
   {
    "id": "p2_02",
    "start": 13.47,
    "dur": 6.42,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_02.wav",
    "text": "It survived on contract work for Epic, helping with games such as Gears of War and Unreal Tournament 3."
   },
   {
    "id": "p2_03",
    "start": 20.91,
    "dur": 8.22,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_03.wav",
    "text": "In 2006 the team designed a game of its own. It was called Track Addict: cars on platform courses, racing the clock."
   },
   {
    "id": "p2_04",
    "start": 30.05,
    "dur": 2.56,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_04.wav",
    "text": "Microsoft agreed to release it on Xbox."
   },
   {
    "id": "p2_05",
    "start": 33.53,
    "dur": 4.44,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_05.wav",
    "text": "Then, during development, somebody dropped a soccer ball into one of the levels."
   },
   {
    "id": "p2_06",
    "start": 38.47,
    "dur": 4.13,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_06.wav",
    "text": "The team enjoyed it so much that they rebuilt the whole game around the ball."
   },
   {
    "id": "p2_07",
    "start": 43.72,
    "dur": 4.675,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_07.wav",
    "text": "Hagewood told Microsoft about the change of direction. The two companies parted ways."
   },
   {
    "id": "p2_08",
    "start": 49.315,
    "dur": 7.7,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_08.wav",
    "text": "The rocket was meant to be a simple speed boost. But with the physics engine, the cars could fly off the ground and around the arena."
   },
   {
    "id": "p2_08b",
    "start": 57.935,
    "dur": 8.395,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_08b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_08b.wav",
    "text": "The ball was far bigger than the cars. A match lasted five minutes. A second jump, in mid-air, let a car climb to meet it."
   },
   {
    "id": "p2_09",
    "start": 67.35,
    "dur": 6.34,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_09.wav",
    "text": "Psyonix pitched it to publishers as soccer, but with rocket-powered cars. None of them were interested."
   },
   {
    "id": "p2_10",
    "start": 74.71,
    "dur": 6.58,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_10.wav",
    "text": "So the studio published it alone, on the PlayStation 3, in October 2008, with almost no marketing."
   },
   {
    "id": "p2_10b",
    "start": 81.69,
    "dur": 2.605,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_10b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_10b.wav",
    "text": "Europe got it in February 2009."
   },
   {
    "id": "p2_11",
    "start": 85.215,
    "dur": 3.95,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_11.wav",
    "text": "It chose an unusually long name, hoping that would get attention."
   },
   {
    "id": "p2_12",
    "start": 89.665,
    "dur": 4.785,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_12.wav",
    "text": "Supersonic Acrobatic Rocket-Powered Battle-Cars."
   },
   {
    "id": "p2_13",
    "start": 95.67,
    "dur": 4.8,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_13.wav",
    "text": "It was downloaded more than two million times. Reviews were mixed."
   },
   {
    "id": "p2_13b",
    "start": 100.87,
    "dur": 4.0,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_13b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_13b.wav",
    "text": "Even after the studio cut the price, it was not considered a success."
   },
   {
    "id": "p2_14",
    "start": 105.79,
    "dur": 4.561,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_14.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_14.wav",
    "text": "It broke even, and that was all. Psyonix went back to contract work."
   }
  ],

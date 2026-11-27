@@ -25,7 +25,7 @@
       "k": "zphoto",
       "src": "sandiego",
       "at": 0,
-      "credit": "Rufustelestrat \u00b7 CC BY 2.5",
+      "credit": "",
       "label": "San Diego",
       "sub": "December 2009",
       "labAt": [
@@ -338,34 +338,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_jumbo",
+      "k": "zphoto",
+      "src": "ea11",
       "at": 0,
-      "lines": [
-       {
-        "text": "The pitch, 2011",
-        "s": 50,
-        "at": 0.2,
-        "it": false,
-        "c": "#cfdcff"
-       },
-       {
-        "text": "Electronic Arts",
-        "s": 120,
-        "at": [
-         "ea",
-         -0.5
-        ]
-       },
-       {
-        "text": "Declined",
-        "s": 130,
-        "at": [
-         "f",
-         -0.1
-        ],
-        "c": "#ff4055"
-       }
-      ]
+      "credit": "",
+      "label": "Electronic Arts",
+      "sub": "Redwood City, photographed in 2011",
+      "labAt": [
+       "ea",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 39,
@@ -385,20 +373,8 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      39.784
-    ],
-    [
-     "tick",
-     39.984
-    ],
-    [
-     "tick",
-     41.104
-    ],
-    [
-     "tick",
-     43.284
     ]
    ]
   },
@@ -473,15 +449,35 @@
    "props": {
     "els": [
      {
+      "k": "rl_kick",
+      "at": 0,
+      "top": "Full development",
+      "items": [
+       {
+        "label": "2013",
+        "at": [
+         "y",
+         -0.2
+        ]
+       }
+      ],
+      "goAt": [
+       "y",
+       0.6
+      ],
+      "sub": "Paid for by the contract jobs",
+      "subAt": [
+       "paid",
+       -0.6
+      ]
+     },
+     {
       "k": "zvid",
       "vsrc": "ps_ann",
       "ss": 34,
-      "at": 0,
-      "label": "2013",
-      "sub": "Full development begins",
-      "labAt": [
-       "v_y",
-       -0.2
+      "at": [
+       "paid",
+       -0.3
       ],
       "src": "ps_ann_00340",
       "credit": ""
@@ -495,7 +491,6 @@
    "cues": {
     "y": 1.48,
     "paid": 3.73,
-    "v_y": 1.48,
     "L_p3_06": -0.0,
     "E_p3_06": 4.565
    },
@@ -503,7 +498,24 @@
    "lines": [
     "p3_06"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     50.144
+    ],
+    [
+     "tick",
+     51.424
+    ],
+    [
+     "whoosh1",
+     52.224
+    ],
+    [
+     "thud",
+     53.024
+    ]
+   ]
   },
   {
    "name": "hard",
@@ -833,7 +845,7 @@
       "k": "zphoto",
       "src": "servers",
       "at": 0,
-      "credit": "BalticServers.com \u00b7 CC BY-SA 3.0",
+      "credit": "",
       "label": "Dedicated servers",
       "sub": "Battle-Cars had relied on players hosting matches",
       "labAt": [
@@ -993,7 +1005,7 @@
      {
       "k": "zwho",
       "name": "Corey Davis",
-      "role": "Design director, Psyonix \u00b7 photo: Official GDC, March 2016",
+      "role": "Design director, Psyonix",
       "at": 0.1,
       "photo": "corey",
       "pos": "62% 30%",
@@ -1130,126 +1142,126 @@
    "id": "p3_01",
    "start": 7.8,
    "dur": 4.369,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_01.wav",
    "text": "In December 2009 the studio moved again, to San Diego."
   },
   {
    "id": "p3_02",
    "start": 13.089,
    "dur": 9.1,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_02.wav",
    "text": "It had about fifty employees. Nearly all of them worked on other companies' games: Bulletstorm, Homefront, Mass Effect 3, XCOM."
   },
   {
    "id": "p3_03",
    "start": 23.109,
    "dur": 6.495,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_03.wav",
    "text": "Hagewood kept a handful of people on a sequel to Battle-Cars. The game had a small fan base that would not let go of it."
   },
   {
    "id": "p3_04",
    "start": 30.624,
    "dur": 8.24,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_04.wav",
    "text": "In March 2011 Psyonix confirmed the sequel existed. It also said it was struggling to find a publisher, or the money to publish it alone."
   },
   {
    "id": "p3_05",
    "start": 39.784,
    "dur": 4.3,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_05.wav",
    "text": "That year it pitched the idea to Electronic Arts. The pitch failed."
   },
   {
    "id": "p3_02b",
    "start": 45.104,
    "dur": 4.12,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_02b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_02b.wav",
    "text": "In 2012 it released a mobile shooter of its own, ARC Squadron."
   },
   {
    "id": "p3_06",
    "start": 50.144,
    "dur": 4.565,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_06.wav",
    "text": "Full development began around 2013. The contract jobs paid for it."
   },
   {
    "id": "p3_07",
    "start": 55.629,
    "dur": 7.0,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_07.wav",
    "text": "Hagewood thought the first game had been too hardcore. New players were crushed by skilled ones. So the pace was slowed."
   },
   {
    "id": "p3_08",
    "start": 63.549,
    "dur": 3.06,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_08.wav",
    "text": "The frame rate went from thirty frames a second to sixty."
   },
   {
    "id": "p3_08b",
    "start": 67.529,
    "dur": 8.55,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_08b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_08b.wav",
    "text": "In Battle-Cars, very few players had ever gone online. So the sequel got a single-player season, built to push people towards real opponents."
   },
   {
    "id": "p3_09",
    "start": 76.999,
    "dur": 6.64,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_09.wav",
    "text": "The team tried power-ups. They tried a grittier look. They tried an open world, where you drove from stadium to stadium."
   },
   {
    "id": "p3_10",
    "start": 84.039,
    "dur": 3.87,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_10.wav",
    "text": "Then they threw all of it out, and stripped the game back to its core."
   },
   {
    "id": "p3_10b",
    "start": 89.029,
    "dur": 6.89,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_10b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_10b.wav",
    "text": "One thing they did keep working on was scale. The cars had to feel full-sized, not like radio-controlled toys."
   },
   {
    "id": "p3_11",
    "start": 96.839,
    "dur": 6.73,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_11.wav",
    "text": "Battle-Cars had relied on players hosting matches themselves. This time Psyonix paid for dedicated servers."
   },
   {
    "id": "p3_12",
    "start": 104.489,
    "dur": 7.53,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_12.wav",
    "text": "It planned to make the game free to play, built the systems for it, and then removed them. It would be sold, with cosmetic extras only."
   },
   {
    "id": "p3_13",
    "start": 112.939,
    "dur": 3.905,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_13.wav",
    "text": "And it needed a shorter name. One that would fit in a digital store."
   },
   {
    "id": "p3_13b",
    "start": 117.764,
    "dur": 7.028,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_13b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_13b.wav",
    "text": "The design director, Corey Davis, later gave his verdict on the old one. The worst game name of all time."
   },
   {
    "id": "p3_14",
    "start": 125.912,
    "dur": 4.504,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_14.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_14.wav",
    "text": "In February 2014, the sequel was announced as Rocket League."
   }
  ],

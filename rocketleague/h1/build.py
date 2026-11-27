@@ -384,7 +384,7 @@ P9 = [
 ]
 PARTS = {1: COLD + P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
 if not os.environ.get('V1'):
-    import v2; v2.apply(PARTS, V)
+    import v2; v2.apply(PARTS, V, PH)
 def parts_js():
     have_ = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('rs_p') and f.endswith('.json') and f != 'rs_p99.json'), key=lambda s: (len(s), s)); t0 = 0.
     for n in have_:

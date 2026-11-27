@@ -11,14 +11,44 @@
       "vsrc": "f2p",
       "ss": 3,
       "at": 0,
-      "label": "Free to play",
-      "sub": "23 September 2020",
-      "labAt": [
-       "free",
-       -0.1
+      "out": [
+       "v_fy",
+       -0.2
       ],
       "src": "f2p_00030",
       "credit": ""
+     },
+     {
+      "k": "rl_store",
+      "at": [
+       "v_fy",
+       -0.2
+      ],
+      "store": "Every platform",
+      "title": "Rocket League",
+      "by": "Psyonix \u00b7 23 September 2020",
+      "prices": [
+       {
+        "at": 0.5,
+        "text": "Paid game",
+        "c": "#2b3a66"
+       },
+       {
+        "at": [
+         "free",
+         -0.1
+        ],
+        "text": "Free to play",
+        "c": "#12a561"
+       }
+      ],
+      "rows": [
+       {
+        "k": "Age of the game",
+        "v": "Five years",
+        "at": 2.2
+       }
+      ]
      }
     ],
     "seed": 1,
@@ -28,6 +58,7 @@
    "dur": 8.306,
    "cues": {
     "free": 6.05,
+    "v_fy": 3.49,
     "L_co01": 0.8,
     "E_co01": 7.386
    },
@@ -35,7 +66,24 @@
    "lines": [
     "co01"
    ],
-   "snd": []
+   "snd": [
+    [
+     "ui",
+     3.29
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     5.95
+    ],
+    [
+     "tick",
+     2.2
+    ]
+   ]
   },
   {
    "name": "million",
@@ -251,21 +299,22 @@
    "props": {
     "els": [
      {
-      "k": "zvid",
-      "vsrc": "sarp2",
-      "ss": 9,
+      "k": "zphoto",
+      "src": "ps3",
       "at": 0,
+      "credit": "",
       "label": "The first version, 2008",
       "sub": "It sold poorly",
-      "frame": "tv",
-      "w": 1504,
-      "h": 846,
+      "zoom": [
+       1.0,
+       1.06
+      ],
       "out": [
        "other",
        -0.3
       ],
-      "src": "sarp2_00090",
-      "credit": ""
+      "b": 0.92,
+      "vig": 0.4
      },
      {
       "k": "rl_board",
@@ -315,6 +364,10 @@
    ],
    "snd": [
     [
+     "paper",
+     24.046
+    ],
+    [
      "ui",
      27.456
     ],
@@ -361,6 +414,28 @@
       ]
      },
      {
+      "k": "zphoto",
+      "src": "rlcs2",
+      "at": [
+       "es",
+       -0.3
+      ],
+      "credit": "",
+      "label": "An esport",
+      "sub": "with millions of dollars in prizes",
+      "labAt": [
+       "es",
+       0
+      ],
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
       "k": "zvid",
       "vsrc": "lyon2",
       "ss": 27.5,
@@ -368,11 +443,9 @@
        "es",
        -0.3
       ],
-      "label": "An esport",
-      "sub": "with millions of dollars in prizes",
-      "labAt": [
-       "es",
-       0
+      "out": [
+       "v_pz",
+       -0.3
       ],
       "src": "lyon2_00275",
       "credit": ""
@@ -386,6 +459,7 @@
    "cues": {
     "m": 0.93,
     "es": 3.39,
+    "v_pz": 4.21,
     "L_co05b": -0.0,
     "E_co05b": 6.19
    },
@@ -406,6 +480,10 @@
     [
      "land",
      32.156
+    ],
+    [
+     "paper",
+     32.816
     ]
    ]
   },
@@ -514,27 +592,16 @@
    "props": {
     "els": [
      {
-      "k": "rl_term",
+      "k": "zphoto",
+      "src": "c64",
       "at": 0,
-      "badge": "HOME COMPUTER \u00b7 1983",
-      "lines": [
-       {
-        "text": "> MAKE GAMES FOR A LIVING",
-        "at": [
-         "man",
-         0.2
-        ],
-        "type": 1.6
-       },
-       {
-        "text": "THAT IS AN IMPOSSIBLE DREAM.",
-        "at": [
-         "imp",
-         -0.1
-        ],
-        "c": "#ffe680"
-       }
-      ]
+      "credit": "",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "b": 0.9,
+      "vig": 0.4
      }
     ],
     "seed": 9,
@@ -554,18 +621,8 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      48.056
-    ],
-    [
-     "type",
-     49.006,
-     1.6,
-     12
-    ],
-    [
-     "tick",
-     51.256
     ]
    ]
   },
@@ -593,7 +650,7 @@
       "k": "zphoto",
       "src": "charlotte",
       "at": 0,
-      "credit": "Precisionviews; edits (perspective correction and colour correction) made by Cmao20 (talk). Derivative file of File:Uptown Charlotte 2018 taking by DJI Phantom 4 pro.jpg \u00b7 CC BY-SA 4.0",
+      "credit": "",
       "label": "Charlotte, North Carolina",
       "sub": "Where the founder of Psyonix grew up",
       "out": [
@@ -791,7 +848,7 @@
       "k": "zphoto",
       "src": "satbeach",
       "at": 0,
-      "credit": "Michael Seeley \u00b7 CC BY 2.0",
+      "credit": "",
       "label": "Satellite Beach, Florida",
       "sub": "Where he ran both companies",
       "out": [
@@ -1177,7 +1234,7 @@
       "k": "zphoto",
       "src": "epic_03",
       "at": 0,
-      "credit": "whohoo120 \u00b7 CC BY 2.0",
+      "credit": "",
       "label": "Epic Games",
       "sub": "North Carolina \u00b7 photographed January 2003",
       "out": [
@@ -1198,7 +1255,7 @@
        "ph",
        -0.3
       ],
-      "credit": "Microsoft Corporation \u00b7 CC BY-SA 4.0",
+      "credit": "",
       "label": "Mark Rein",
       "sub": "Epic Games, who made the call \u00b7 photo from 2010",
       "labAt": [
@@ -1340,6 +1397,27 @@
         ]
        }
       ]
+     },
+     {
+      "k": "zphoto",
+      "src": "sjcc",
+      "at": [
+       "demo",
+       -0.3
+      ],
+      "credit": "",
+      "label": "San Jose Convention Center",
+      "sub": "Where the conference was held in 2003",
+      "out": [
+       "then",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 18,
@@ -1373,6 +1451,10 @@
     [
      "tick",
      149.143
+    ],
+    [
+     "paper",
+     144.643
     ]
    ]
   },
@@ -1427,6 +1509,27 @@
        "sig",
        -0.1
       ]
+     },
+     {
+      "k": "zphoto",
+      "src": "epic_03",
+      "at": [
+       "sh",
+       -0.3
+      ],
+      "credit": "",
+      "label": "Epic Games",
+      "sub": "North Carolina, January 2003",
+      "out": [
+       "sig",
+       -0.35
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
      }
     ],
     "seed": 19,
@@ -1474,6 +1577,10 @@
     [
      "thud",
      159.428
+    ],
+    [
+     "paper",
+     155.648
     ]
    ]
   },
@@ -1527,7 +1634,7 @@
       "k": "zphoto",
       "src": "raleigh",
       "at": 0,
-      "credit": "Jmalljmall \u00b7 Public domain",
+      "credit": "",
       "label": "Raleigh, North Carolina",
       "sub": "2003 \u00b7 Epic paid for the move",
       "labAt": [
@@ -1608,182 +1715,182 @@
    "id": "co01",
    "start": 0.8,
    "dur": 6.586,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co01.wav",
    "text": "On the 23rd of September 2020, a five-year-old game about cars hitting a ball became free to play."
   },
   {
    "id": "co02",
    "start": 8.306,
    "dur": 4.69,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co02.wav",
    "text": "One day later, more than one million people were playing it at the same moment."
   },
   {
    "id": "co03",
    "start": 14.016,
    "dur": 3.96,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co03.wav",
    "text": "It had been built in two years, for less than two million dollars."
   },
   {
    "id": "co04",
    "start": 18.896,
    "dur": 4.13,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co04.wav",
    "text": "Its makers had pitched the idea to publishers twice. Nobody wanted it."
   },
   {
    "id": "co05",
    "start": 24.046,
    "dur": 4.96,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co05.wav",
    "text": "The first version sold so poorly that the studio went back to working on other people's games."
   },
   {
    "id": "co05b",
    "start": 29.926,
    "dur": 6.19,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co05b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co05b.wav",
    "text": "It went on to reach more than fifty million players, and became an esport with millions of dollars in prizes."
   },
   {
    "id": "co06",
    "start": 37.036,
    "dur": 5.15,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co06.wav",
    "text": "And one of its own designers called its original title \"the worst game name of all time\"."
   },
   {
    "id": "co07",
    "start": 43.906,
    "dur": 2.83,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co07.wav",
    "text": "This is the entire story of Rocket League."
   },
   {
    "id": "co08",
    "start": 48.056,
    "dur": 4.602,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/co08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co08.wav",
    "text": "And it starts with a man who thought that making games for a living was an impossible dream."
   },
   {
    "id": "p1_01",
    "start": 61.778,
    "dur": 9.55,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_01.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_01.wav",
    "text": "Dave Hagewood grew up in Charlotte, North Carolina. He started programming in 1983, at the age of eight, by changing the dialogue in a text adventure."
   },
   {
    "id": "p1_02",
    "start": 72.348,
    "dur": 7.325,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_02.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_02.wav",
    "text": "In 1995 he dropped out of college to start a web hosting company, and then a second firm that built internet software."
   },
   {
    "id": "p1_03",
    "start": 80.593,
    "dur": 7.3,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_03.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_03.wav",
    "text": "He ran them from Satellite Beach, Florida. In his spare time he modified video games, and he usually added vehicles."
   },
   {
    "id": "p1_03b",
    "start": 88.293,
    "dur": 4.41,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_03b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_03b.wav",
    "text": "He had bet heavily on the internet business, and the competition was fierce."
   },
   {
    "id": "p1_04",
    "start": 93.623,
    "dur": 5.78,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_04.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_04.wav",
    "text": "In 2000 he and his web team set up a game studio. He named it Psyonix."
   },
   {
    "id": "p1_04b",
    "start": 99.803,
    "dur": 4.98,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_04b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_04b.wav",
    "text": "The name came from psionics, and his fascination with the powers of the human mind."
   },
   {
    "id": "p1_05",
    "start": 105.803,
    "dur": 4.49,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_05.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_05.wav",
    "text": "The first game was a car combat game called Proteus. It was abandoned."
   },
   {
    "id": "p1_06",
    "start": 110.693,
    "dur": 6.25,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_06.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_06.wav",
    "text": "The second was an action game about a vampire hunter. It grew too big for its budget, and it was shelved too."
   },
   {
    "id": "p1_07",
    "start": 117.963,
    "dur": 7.0,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_07.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_07.wav",
    "text": "Between pitches, the team tried something small. They added vehicles to a shooter called Unreal Tournament 2003."
   },
   {
    "id": "p1_07b",
    "start": 125.363,
    "dur": 6.15,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_07b.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_07b.wav",
    "text": "Hagewood felt the game was missing them. After a few weeks, the experiment looked better than the vampire game did."
   },
   {
    "id": "p1_08",
    "start": 132.533,
    "dur": 7.41,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_08.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_08.wav",
    "text": "In December 2002, an executive at Epic Games, the company behind Unreal, phoned to ask how the vampire game was going."
   },
   {
    "id": "p1_09",
    "start": 140.863,
    "dur": 2.41,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_09.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_09.wav",
    "text": "Hagewood told him about the vehicles instead."
   },
   {
    "id": "p1_10",
    "start": 144.293,
    "dur": 7.505,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_10.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_10.wav",
    "text": "Epic asked for a demo at the Game Developers Conference in March 2003. Then it asked how fast the project could move."
   },
   {
    "id": "p1_11",
    "start": 152.718,
    "dur": 7.99,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_11.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_11.wav",
    "text": "Psyonix worked through three weeks of crunch. Hagewood showed the result at Epic's offices, and Epic signed the studio on the spot."
   },
   {
    "id": "p1_12",
    "start": 161.728,
    "dur": 4.948,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_12.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_12.wav",
    "text": "The mod became Onslaught, an official mode in Unreal Tournament 2004."
   },
   {
    "id": "p1_13",
    "start": 167.696,
    "dur": 4.95,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_13.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_13.wav",
    "text": "Hagewood moved the studio to Raleigh to be near Epic. Epic paid for the move."
   },
   {
    "id": "p1_14",
    "start": 173.566,
    "dur": 5.147,
-   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p1_14.wav",
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_14.wav",
    "text": "He gave up web hosting. Psyonix was now a company that made things drive."
   }
  ],
