@@ -149,6 +149,12 @@ S = [
 ]
 TAKES = {1: 'abc', 2: 'de', 3: 'fg', 4: 'hij', 5: 'kv'}
 
+# --- extension to 20+ minutes (27 Nov 2026): new chapters go in before the verdict ---
+from air_ext import EXT, EXT_TAKES
+_iv = [i for i, (x, _) in enumerate(S) if x[0] == 'v'][0]
+S[_iv:_iv] = EXT
+TAKES.update(EXT_TAKES)
+
 if __name__ == '__main__':
     import os
     out = '/tmp/nteco/air/vo'

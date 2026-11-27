@@ -338,6 +338,8 @@ PHOTOS.append(SLOT.get('final', ('?final',))[0])
 add(C('v08', -0.3), final_scene(PHOTOS[-1], TITLE, C('v08', -0.3), E_('v08', 0.9), 1.0, 1.1, (SLOT.get('final', (0, 0, 0, None)) + (None,) * 4)[3] or (0.5, 0.5), None, 0.9)
     if HAVE(PHOTOS[-1]) else _missing('final', None), 0.5)
 
+import gym_x          # noqa: E402  chapters k to r (the extension, between j and the verdict)
+
 
 def report():
     SC = sorted(Hs.SC, key=lambda s: s[0])

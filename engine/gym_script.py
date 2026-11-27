@@ -133,6 +133,12 @@ S = [
 ]
 TAKES = {1: 'ab', 2: 'c', 3: 'd', 4: 'ef', 5: 'gh', 6: 'ijv'}
 
+# --- extension to 20+ minutes (27 Nov 2026): new chapters go in before the verdict ---
+from gym_ext import EXT, EXT_TAKES
+_iv = [i for i, (x, _) in enumerate(S) if x[0] == 'v'][0]
+S[_iv:_iv] = EXT
+TAKES.update(EXT_TAKES)
+
 if __name__ == '__main__':
     import os
     out = '/tmp/nteco/gym/vo'
