@@ -1,0 +1,90 @@
+# Unexplained Atlas - The Tunguska Event (single deep dive, 7 chapters, ~15 min)
+SH = [
+# ---------------- COLD OPEN
+('h01', ['taiga1'], "On the morning of the thirtieth of June, nineteen-oh-eight, something exploded in the sky over Siberia."),
+('h02', ['kulik_trees'], "It flattened around eighty million trees, across more than two thousand square kilometres of forest."),
+('h03', ['night1'], "For several nights afterwards, the sky over Europe glowed so brightly that people in London could read a newspaper outside at midnight."),
+('h04', ['taiga2'], "It was the largest impact event in recorded history. And when scientists finally reached the site, nineteen years later, they could not find a crater."),
+('h05', ['kulik_trees2'], "No crater. No meteorite. Only a forest knocked flat, with the trees at the centre still standing, stripped bare."),
+('h06', ['sky1'], "What exploded over Tunguska? This is the story of the biggest blast that nobody saw coming."),
+# ---------------- 1 THE MORNING
+('a01', ['river1'], "Chapter one. The morning of the thirtieth of June."),
+('a02', ['taiga1'], "The Podkamennaya Tunguska river runs through one of the emptiest places on Earth. Endless taiga, swamps and permafrost, frozen for eight or nine months of the year."),
+('a03', ['evenk1'], "In nineteen-oh-eight, the few people who lived here were mostly Evenks, reindeer herders and hunters, who moved through the forest in small family groups and lived in conical tents."),
+('a04', ['sky1'], "At about a quarter past seven in the morning, local time, people across central Siberia saw something cross the sky. A ball of light, brighter than the Sun, moving from the southeast, trailing a thin white line."),
+('a05', ['taiga2'], "Then it exploded, a few kilometres above the forest."),
+('a06', ['vanavara1'], "At the trading post of Vanavara, about sixty kilometres away, a farmer named Semyon Semyonov was sitting on his porch at breakfast time."),
+('a07', ['sky2'], "He later wrote that the sky split in two, and the whole northern sky seemed to be covered in fire. He felt such heat that he wanted to tear off his shirt."),
+('a08', ['vanavara2'], "Then came a huge bang. He was thrown several metres from his porch, and lost consciousness. Windows shattered. The ground shook."),
+('a09', ['taiga3'], "Further north, closer to the blast, an Evenk man named Chuchan and his brother were asleep in their tent when it was knocked down around them."),
+('a10', ['fire1'], "He described trees falling, the reindeer moss burning, and a second sun appearing in the sky. Then thunder, again and again."),
+('a11', ['taiga1'], "At least three people are known to have died. Many reindeer were killed. Some Evenks believed the god of thunder had come to punish them, and for years would not talk about it."),
+# ---------------- 2 THE WHOLE WORLD FELT IT
+('b01', ['seismo1'], "Chapter two. The whole world felt it."),
+('b02', ['seismo1'], "Seismographs in Irkutsk, Tashkent and Tiflis recorded the shock, and so did a station in Jena, in Germany. It was later estimated at close to magnitude five."),
+('b03', ['baro1'], "Pressure waves from the blast travelled around the planet. They were picked up by instruments in Britain, Germany, and as far away as Washington and Batavia, in what is now Indonesia."),
+('b04', ['night1'], "And then the skies changed. On the evening of the thirtieth of June, the nights over Europe and western Asia grew strangely bright."),
+('b05', ['night2'], "Across an area of about twelve million square kilometres, people could read or take photographs at midnight without any lamps. The sky glowed white, pink, gold and green."),
+('b06', ['london1'], "The Times in London printed letters from puzzled readers. Astronomers wrote to the journal Nature, complaining that the sky was too bright to observe."),
+('b07', ['night2'], "The bright nights faded after two or three days. But strange glows lingered until the end of the summer."),
+('b08', ['taiga2'], "Almost nobody connected any of this to a remote forest in Siberia. Local newspapers reported the explosion. Then the world moved on. War and revolution came to Russia. The site stayed unvisited for nearly twenty years."),
+# ---------------- 3 KULIK
+('c01', ['kulik1'], "Chapter three. Looking for the crater."),
+('c02', ['kulik1'], "In nineteen twenty-one, a Russian mineralogist named Leonid Kulik began collecting reports of the explosion. He became convinced that a giant meteorite had fallen in the taiga."),
+('c03', ['taiga3'], "He persuaded the Soviet government to fund an expedition, partly on the promise that a meteorite that size might hold a fortune in iron."),
+('c04', ['river1'], "In nineteen twenty-seven, guided by Evenk hunters, Kulik finally reached the centre of the blast. The journey through the swamps took weeks."),
+('c05', ['kulik_trees'], "What he found was astonishing. Mile after mile of trees lay flat on the ground, all pointing away from one central area, like the spokes of a wheel."),
+('c06', ['kulik_trees2'], "But at the very centre, there was no crater. Instead, trees were still standing, upright, but stripped of their branches and bark. A dead forest of telegraph poles."),
+('c07', ['kulik2'], "Kulik refused to give up. He returned several times over the next ten years. He found small round bogs, and thought they were craters made by fragments."),
+('c08', ['swamp1'], "His team spent months draining one of them. At the bottom, they found an old tree stump. Whatever had made it, it was not a meteorite."),
+('c09', ['kulik2'], "In nineteen thirty-eight, he organised an aerial survey of the central area, fifteen hundred photographs. Then war came again."),
+('c10', ['kulik1'], "Kulik volunteered to fight in the Second World War. He was captured, and died in a German prison camp in nineteen forty-two. He never found his meteorite."),
+# ---------------- 4 THE BUTTERFLY
+('d01', ['kulik_trees'], "Chapter four. The butterfly."),
+('d02', ['map1'], "In the nineteen sixties, Soviet scientists mapped the fallen forest tree by tree. The flattened area covered about two thousand one hundred and fifty square kilometres."),
+('d03', ['GFX:card|2,150 KM²|THE AREA OF FALLEN FOREST'], "Its shape looked like a giant butterfly, its wings about seventy kilometres across."),
+('d04', ['kulik_trees2'], "The standing trees at the centre were the key. When a bomb explodes in the air, the shock wave hits the trees directly below from straight above. It strips them, but leaves them standing. Further out, the wave arrives at an angle, and knocks them flat."),
+('d05', ['taiga2'], "To test the idea, researchers built model forests out of matches on wires, and set off small charges above them. They got the same butterfly pattern."),
+('d06', ['sky2'], "The models suggested the object came in at a shallow angle, around thirty degrees, from the southeast, and exploded in mid-air."),
+('d07', ['GFX:card|5 – 10 KM|HEIGHT OF THE EXPLOSION'], "Most estimates now put the explosion somewhere between five and ten kilometres above the ground."),
+('d08', ['GFX:card|3 – 30 MEGATONS|ESTIMATES OF THE ENERGY'], "Its energy has been estimated at anything from three to thirty megatons of TNT. Often quoted is ten to fifteen. That would be around a thousand times the bomb dropped on Hiroshima."),
+('d09', ['taiga1'], "Enough to destroy a major city. It happened to fall on one of the emptiest places on the planet."),
+# ---------------- 5 WHAT WAS IT
+('e01', ['comet1'], "Chapter five. Comet or asteroid?"),
+('e02', ['asteroid1'], "So what came out of the sky? There are two main suspects."),
+('e03', ['comet1'], "In nineteen thirty-four, the British meteorologist Francis Whipple suggested it was a small comet. A comet is made of ice and dust. It could vaporise completely in the air, leaving no meteorite behind."),
+('e04', ['night2'], "A comet might also explain the bright nights, if ice and dust from its tail were spread through the upper atmosphere."),
+('e05', ['comet2'], "In nineteen seventy-eight, the Slovak astronomer Ľubor Kresák suggested it was a fragment of Comet Encke. The event happened at the peak of a meteor shower linked to that comet, the Beta Taurids."),
+('e06', ['asteroid1'], "But in nineteen eighty-three, the astronomer Zdeněk Sekanina argued that a fragile, icy comet would have broken up much higher, on such a shallow path. The Tunguska object stayed in one piece deep into the atmosphere. That suggests something stronger. A stony asteroid."),
+('e07', ['spheres1'], "In the soil, expeditions in the nineteen fifties and sixties found tiny spheres of melted rock and magnetite, rich in nickel, the kind of signature found in meteorites. Some were even found trapped in tree resin."),
+('e08', ['swamp1'], "Studies of the peat bogs reported unusual chemistry in the layer from nineteen-oh-eight. Other laboratories could not confirm all of these results."),
+('e09', ['asteroid2'], "Today, most scientists think it was a stony asteroid, perhaps fifty to sixty metres across, travelling at many kilometres per second, that blew itself apart under the pressure of the air."),
+('e10', ['asteroid1'], "But no confirmed piece of it has ever been found. And in twenty twenty, one team even suggested it was an iron asteroid that grazed the atmosphere, and skipped back out into space."),
+# ---------------- 6 THE STRANGER THEORIES
+('f01', ['cheko1'], "Chapter six. Stranger theories."),
+('f02', ['cheko1'], "About eight kilometres from the centre lies Lake Cheko. It does not appear on records before nineteen-oh-eight."),
+('f03', ['cheko2'], "In two thousand and seven, a team from the University of Bologna proposed that it might be a crater, made by a fragment that broke off before the explosion. Other studies of its sediments suggest the lake is much older."),
+('f04', ['taiga3'], "Some have suggested the explosion came from the ground, not the sky. A burst of natural gas, escaping from deep below and igniting. Most scientists reject it."),
+('f05', ['sky1'], "And the lack of a crater has attracted wilder ideas. A tiny black hole, passing through the Earth. A lump of antimatter. Even a crashed alien spacecraft."),
+('f06', ['spheres1'], "None of these has any real evidence behind it. But the fact that they keep returning shows how unsettling it is, to have the biggest impact in history, and nothing to hold in your hand."),
+# ---------------- 7 IT WILL HAPPEN AGAIN
+('g01', ['chel1'], "Chapter seven. It will happen again."),
+('g02', ['chel1'], "On the fifteenth of February, twenty thirteen, a meteor exploded over the Russian city of Chelyabinsk, in the Ural Mountains."),
+('g03', ['chel2'], "It was around twenty metres across. It burst about thirty kilometres up, with the energy of around five hundred kilotons."),
+('g04', ['chel1'], "The shock wave blew in windows across the city. About fifteen hundred people were injured, most by flying glass. And it was caught on hundreds of dashboard cameras."),
+('g05', ['chel3'], "Chelyabinsk was far smaller than Tunguska. But it behaved in a similar way. It gave scientists a modern recording of what an air burst really looks like."),
+('g06', ['asteroid2'], "How often does a Tunguska happen? Older estimates said about once every three hundred years. More recent ones suggest about once every thousand. Smaller air bursts happen almost every year, usually high over the ocean, where no one notices."),
+('g07', ['dart1'], "Today, astronomers search the sky for objects like this. And in twenty twenty-two, NASA's DART spacecraft deliberately crashed into a small asteroid moon, Dimorphos, and changed its orbit. The first test of planetary defence."),
+('g08', ['taiga2'], "Every year, on the thirtieth of June, Asteroid Day marks the anniversary of Tunguska. The site itself is now a protected nature reserve. The forest is growing back."),
+# ---------------- ENDING
+('z01', ['kulik_trees'], "So what happened over Tunguska?"),
+('z02', ['asteroid1'], "Most likely, a rock from space, the size of a building, came in at a shallow angle, and tore itself apart a few kilometres above the trees."),
+('z03', ['kulik_trees2'], "But nobody has ever found a piece of it. It left no crater, no meteorite, and a forest of dead trees still standing at its centre."),
+('z04', ['taiga1'], "If it had arrived a little earlier, or a little later, it could have exploded over a city instead of a forest."),
+('z05', ['sky1'], "What do you think came out of the sky that morning? Tell us in the comments. And for more of the world's mysteries, subscribe to Unexplained Atlas."),
+]
+PART = {}
+_p, _n = 0, 0
+for sid, _, txt in SH:
+    if _n + len(txt) + 10 > 4800: _p += 1; _n = 0
+    PART[sid] = _p; _n += len(txt) + 10
