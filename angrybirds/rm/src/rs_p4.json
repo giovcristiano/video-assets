@@ -1,0 +1,1293 @@
+{
+ "total": 131.621,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "ab_chapter",
+   "props": {
+    "n": 4,
+    "title": "Free",
+    "q": "What happens when the price is zero?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "and",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_store",
+      "store": "Android",
+      "query": "angry birds",
+      "typeAt": 0.3,
+      "head": "15 October 2010",
+      "rows": [
+       {
+        "title": "Angry Birds",
+        "sub": "Free, with adverts",
+        "price": "FREE",
+        "free": true,
+        "ours": true,
+        "hot": true,
+        "at": 1.2,
+        "ts": 26
+       }
+      ],
+      "lines": [
+       {
+        "text": "Free to download",
+        "at": [
+         "free",
+         0
+        ],
+        "c": "#9df07a"
+       },
+       {
+        "text": "Paid for by advertising",
+        "at": [
+         "ads",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 9.596,
+   "cues": {
+    "d": 0.63,
+    "free": 5.79,
+    "ads": 7.78,
+    "L_p4_01": 0.4,
+    "E_p4_01": 8.696
+   },
+   "enter": "fade",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "type",
+     7.7,
+     0.8,
+     10
+    ],
+    [
+     "tick",
+     8.6
+    ],
+    [
+     "tick",
+     13.19
+    ],
+    [
+     "tick",
+     14.78
+    ]
+   ]
+  },
+  {
+   "name": "day",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_bars",
+      "head": "Android downloads",
+      "headAt": 0.2,
+      "sub": "One block, 100,000",
+      "subAt": 0.7,
+      "bs": 27,
+      "bars": [
+       {
+        "label": "First 24 hours",
+        "n": 10,
+        "val": "1M+",
+        "at": [
+         "m",
+         -0.3
+        ]
+       },
+       {
+        "label": "First weekend",
+        "n": 20,
+        "val": "2M+",
+        "mat": "g",
+        "at": [
+         "two",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 16.996,
+   "dur": 7.31,
+   "cues": {
+    "m": 1.19,
+    "h": 2.81,
+    "two": 4.46,
+    "w": 5.73,
+    "L_p4_02": 0.0,
+    "E_p4_02": 6.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ticks",
+     17.886,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     18.486
+    ],
+    [
+     "ticks",
+     21.156,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     21.756
+    ]
+   ]
+  },
+  {
+   "name": "ads",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "prices": [
+       {
+        "text": "$1M",
+        "at": [
+         "m",
+         -0.1
+        ],
+        "s": 200,
+        "sub": "a month, from adverts"
+       }
+      ],
+      "head": "About, as reported",
+      "headAt": [
+       "rep",
+       0
+      ]
+     }
+    ],
+    "seed": 47,
+    "flat": true
+   },
+   "start": 24.306,
+   "dur": 5.92,
+   "cues": {
+    "rep": 1.79,
+    "m": 3.34,
+    "L_p4_03": 0.0,
+    "E_p4_03": 5.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     24.306
+    ],
+    [
+     "coin",
+     27.546
+    ]
+   ]
+  },
+  {
+   "name": "fifty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_bars",
+      "head": "Downloads, 2010",
+      "headAt": 0.15,
+      "sub": "One block, one million",
+      "subAt": 0.6,
+      "bs": 12.4,
+      "bars": [
+       {
+        "label": "November",
+        "n": 36,
+        "val": "36M",
+        "at": [
+         "nov",
+         0.1
+        ]
+       },
+       {
+        "label": "December",
+        "n": 50,
+        "val": "50M",
+        "mat": "gold",
+        "at": [
+         "dec",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 30.226,
+   "dur": 6.08,
+   "cues": {
+    "nov": 0.03,
+    "dec": 3.19,
+    "L_p4_04": 0.0,
+    "E_p4_04": 5.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "ticks",
+     30.356,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     30.956
+    ],
+    [
+     "ticks",
+     33.516,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     34.116
+    ]
+   ]
+  },
+  {
+   "name": "eagle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "mood": "night",
+      "prices": [
+       {
+        "text": "Mighty Eagle",
+        "at": [
+         "me",
+         -0.1
+        ],
+        "s": 100,
+        "sub": "Bought once, inside the game"
+       }
+      ],
+      "head": "23 December 2010",
+      "headAt": [
+       "two",
+       0
+      ],
+      "sub": "Clears a level you are stuck on",
+      "subAt": [
+       "clear",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 49,
+    "flat": true
+   },
+   "start": 36.306,
+   "dur": 8.68,
+   "cues": {
+    "two": 0.09,
+    "me": 2.49,
+    "once": 4.11,
+    "clear": 6.02,
+    "L_p4_05": 0.0,
+    "E_p4_05": 7.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     36.306
+    ],
+    [
+     "coin",
+     38.696
+    ]
+   ]
+  },
+  {
+   "name": "plat",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "title": "Everywhere, 2011",
+      "cols": 3,
+      "bw": 330,
+      "bh": 190,
+      "top": 260,
+      "items": [
+       {
+        "n": "Windows",
+        "s": 54,
+        "sub": "January",
+        "at": [
+         "win",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "Mac",
+        "s": 60,
+        "sub": "January",
+        "at": [
+         "mac",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "PlayStation",
+        "s": 46,
+        "sub": "January",
+        "at": [
+         "ps",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "Browser",
+        "s": 54,
+        "sub": "Spring",
+        "at": [
+         "web",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "Windows Phone",
+        "s": 38,
+        "sub": "June",
+        "at": [
+         "wp",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "TV box",
+        "s": 54,
+        "sub": "July",
+        "at": [
+         "tv",
+         -0.2
+        ],
+        "stars": 3
+       }
+      ]
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 44.986,
+   "dur": 14.36,
+   "cues": {
+    "win": 2.29,
+    "mac": 3.51,
+    "ps": 4.46,
+    "web": 7.6,
+    "wp": 9.48,
+    "tv": 11.41,
+    "L_p4_06": 0.0,
+    "E_p4_06": 5.31,
+    "L_p4_06b": 5.66,
+    "E_p4_06b": 13.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06",
+    "p4_06b"
+   ],
+   "snd": [
+    [
+     "ui",
+     44.986
+    ],
+    [
+     "tick",
+     47.076
+    ],
+    [
+     "tick",
+     48.296
+    ],
+    [
+     "tick",
+     49.246
+    ],
+    [
+     "tick",
+     52.386
+    ],
+    [
+     "tick",
+     54.266
+    ],
+    [
+     "tick",
+     56.196
+    ]
+   ]
+  },
+  {
+   "name": "inv",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "prices": [
+       {
+        "text": "$42M",
+        "at": [
+         "m",
+         -0.1
+        ],
+        "s": 200,
+        "sub": "invested, March 2011"
+       }
+      ],
+      "head": "Rovio",
+      "headAt": 0.3,
+      "sub": "Among the investors: Accel Partners and Atomico",
+      "subAt": [
+       "am",
+       0
+      ]
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 59.346,
+   "dur": 8.5,
+   "cues": {
+    "m": 2.18,
+    "am": 4.99,
+    "L_p4_07": 0.0,
+    "E_p4_07": 7.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     59.346
+    ],
+    [
+     "coin",
+     61.426
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "title": "Three games",
+      "cols": 3,
+      "bw": 320,
+      "bh": 230,
+      "top": 330,
+      "items": [
+       {
+        "n": "1",
+        "label": "Angry Birds",
+        "lbs": 38,
+        "at": 0.3,
+        "stars": 3
+       },
+       {
+        "n": "2",
+        "label": "Angry Birds Seasons",
+        "lbs": 38,
+        "at": [
+         "sea",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "3",
+        "label": "Angry Birds Rio \u00b7 March 2011",
+        "lbs": 38,
+        "at": [
+         "rio",
+         -0.2
+        ],
+        "stars": 3,
+        "hot": true
+       }
+      ]
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 67.846,
+   "dur": 7.98,
+   "cues": {
+    "sea": 1.65,
+    "rio": 5.09,
+    "L_p4_08": 0.0,
+    "E_p4_08": 7.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.846
+    ],
+    [
+     "tick",
+     68.146
+    ],
+    [
+     "tick",
+     69.296
+    ],
+    [
+     "tick",
+     72.736
+    ]
+   ]
+  },
+  {
+   "name": "name",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hq",
+      "at": 0,
+      "credit": "Htm \u00b7 CC BY-SA 4.0",
+      "label": "Rovio Entertainment",
+      "sub": "The new name, July 2011 \u00b7 the headquarters in Espoo, pictured later",
+      "labAt": [
+       "ent",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 75.826,
+   "dur": 5.17,
+   "cues": {
+    "ent": 2.87,
+    "L_p4_09": 0.0,
+    "E_p4_09": 4.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     75.826
+    ]
+   ]
+  },
+  {
+   "name": "y11",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_chart",
+      "country": "iPhone",
+      "head": "The year 2011",
+      "from_": 5,
+      "to": 1,
+      "climbAt": [
+       "top",
+       -0.4
+      ],
+      "dur": 1.8,
+      "price": "$0.99",
+      "lines": [
+       {
+        "text": "Top-selling paid app of the year",
+        "at": [
+         "top",
+         1.5
+        ],
+        "s": 44
+       }
+      ]
+     }
+    ],
+    "seed": 54,
+    "flat": true
+   },
+   "start": 80.996,
+   "dur": 4.66,
+   "cues": {
+    "top": 0.99,
+    "L_p4_10": 0.0,
+    "E_p4_10": 3.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     80.996
+    ],
+    [
+     "whoosh1",
+     81.586
+    ],
+    [
+     "land",
+     83.386
+    ],
+    [
+     "tick",
+     83.486
+    ]
+   ]
+  },
+  {
+   "name": "half",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_pile",
+      "n": 50,
+      "cols": 10,
+      "bs": 64,
+      "at": 0.2,
+      "per": 0.05,
+      "head": "Half a billion",
+      "headAt": [
+       "half",
+       -0.1
+      ],
+      "sub": "Downloads by November 2011 \u00b7 one block, ten million",
+      "subAt": [
+       "half",
+       0.7
+      ]
+     }
+    ],
+    "seed": 55,
+    "flat": true
+   },
+   "start": 85.656,
+   "dur": 5.4,
+   "cues": {
+    "nov": 0.03,
+    "half": 2.71,
+    "L_p4_11": 0.0,
+    "E_p4_11": 4.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "ticks",
+     86.156,
+     24,
+     0.06
+    ]
+   ]
+  },
+  {
+   "name": "xmas",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "mood": "night",
+      "prices": [
+       {
+        "text": "6.5M",
+        "at": [
+         "n",
+         -0.1
+        ],
+        "s": 210,
+        "sub": "copies downloaded in one day"
+       }
+      ],
+      "head": "Christmas Day, 2011",
+      "headAt": [
+       "x",
+       0
+      ]
+     }
+    ],
+    "seed": 56,
+    "flat": true
+   },
+   "start": 91.056,
+   "dur": 4.96,
+   "cues": {
+    "x": 0.18,
+    "n": 1.45,
+    "L_p4_12": 0.0,
+    "E_p4_12": 4.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     91.056
+    ],
+    [
+     "coin",
+     92.406
+    ]
+   ]
+  },
+  {
+   "name": "fb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_store",
+      "store": "Facebook",
+      "query": "angry birds",
+      "typeAt": 0.2,
+      "head": "February 2012",
+      "rows": [
+       {
+        "title": "Angry Birds",
+        "sub": "On Facebook",
+        "price": "PLAY",
+        "free": true,
+        "ours": true,
+        "at": [
+         "fb",
+         -0.3
+        ],
+        "ts": 24,
+        "rename": {
+         "to": "Angry Birds Friends",
+         "at": [
+          "ren",
+          0
+         ]
+        }
+       }
+      ],
+      "lines": [
+       {
+        "text": "The game arrives on Facebook",
+        "at": [
+         "fb",
+         0
+        ],
+        "s": 48
+       },
+       {
+        "text": "Later: Angry Birds Friends",
+        "at": [
+         "ren",
+         0.3
+        ],
+        "s": 48,
+        "c": "#ffd23e"
+       }
+      ]
+     }
+    ],
+    "seed": 57,
+    "flat": true
+   },
+   "start": 96.016,
+   "dur": 7.45,
+   "cues": {
+    "fb": 2.55,
+    "ren": 4.49,
+    "L_p4_12b": 0.0,
+    "E_p4_12b": 6.65
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12b"
+   ],
+   "snd": [
+    [
+     "type",
+     96.216,
+     0.8,
+     10
+    ],
+    [
+     "tick",
+     98.266
+    ],
+    [
+     "type",
+     100.506,
+     0.9,
+     12
+    ],
+    [
+     "tick",
+     98.566
+    ],
+    [
+     "tick",
+     100.806
+    ]
+   ]
+  },
+  {
+   "name": "space",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_arc",
+      "mood": "night",
+      "head": "Angry Birds Space",
+      "headAt": 0.15,
+      "sub": "March 2012",
+      "subAt": 0.5,
+      "pts": [
+       {
+        "x": 0.3,
+        "y": 0.55,
+        "label": "10M",
+        "sub": "in 3 days",
+        "at": [
+         "ten",
+         0.1
+        ]
+       },
+       {
+        "x": 0.78,
+        "y": 0.93,
+        "label": "50M",
+        "sub": "in 35 days",
+        "at": [
+         "fifty",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 58,
+    "flat": true
+   },
+   "start": 103.466,
+   "dur": 9.22,
+   "cues": {
+    "sp": 1.52,
+    "ten": 3.16,
+    "fifty": 5.78,
+    "L_p4_13": 0.0,
+    "E_p4_13": 8.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     105.926
+    ],
+    [
+     "pop",
+     106.726
+    ],
+    [
+     "pop",
+     109.346
+    ]
+   ]
+  },
+  {
+   "name": "bil",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "over": "9 May 2012",
+      "title": "Level Cleared!",
+      "starAts": [
+       [
+        "n",
+        0.2
+       ],
+       [
+        "n",
+        0.5
+       ],
+       [
+        "n",
+        0.8
+       ]
+      ],
+      "score": {
+       "label": "Downloads",
+       "from": 0,
+       "to": 1,
+       "dec": 1,
+       "unit": "B",
+       "at": [
+        "n",
+        -0.9
+       ],
+       "dur": 1.0
+      }
+     }
+    ],
+    "seed": 59,
+    "flat": true
+   },
+   "start": 112.686,
+   "dur": 7.01,
+   "cues": {
+    "d": 0.34,
+    "n": 3.99,
+    "L_p4_14": 0.0,
+    "E_p4_14": 6.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.686
+    ],
+    [
+     "tick",
+     116.876
+    ],
+    [
+     "tick",
+     117.176
+    ],
+    [
+     "tick",
+     117.476
+    ],
+    [
+     "roll",
+     115.776,
+     116.776
+    ],
+    [
+     "land",
+     116.776
+    ]
+   ]
+  },
+  {
+   "name": "mins",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_bars",
+      "head": "May 2012",
+      "headAt": 0.2,
+      "sub": "One block, ten million",
+      "subAt": 0.7,
+      "bs": 19,
+      "bars": [
+       {
+        "label": "Players a month",
+        "n": 20,
+        "val": "200M",
+        "at": [
+         "p",
+         -0.4
+        ]
+       },
+       {
+        "label": "Minutes played a day",
+        "n": 30.5,
+        "val": "300M+",
+        "mat": "gold",
+        "at": [
+         "m",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 60,
+    "flat": true
+   },
+   "start": 119.696,
+   "dur": 7.825,
+   "cues": {
+    "p": 0.47,
+    "m": 3.95,
+    "L_p4_15": 0.0,
+    "E_p4_15": 6.625
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_15"
+   ],
+   "snd": [
+    [
+     "ticks",
+     119.766,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     120.366
+    ],
+    [
+     "ticks",
+     123.246,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     123.846
+    ]
+   ]
+  },
+  {
+   "name": "end4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hq",
+      "at": 0,
+      "credit": "Htm \u00b7 CC BY-SA 4.0",
+      "label": "Rovio Entertainment",
+      "sub": "Espoo, Finland",
+      "labAt": 0.5,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 136,
+    "flat": true
+   },
+   "start": 127.521,
+   "dur": 3.8,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     127.521
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 7.8,
+   "dur": 8.296,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_01.wav",
+   "text": "On the 15th of October 2010, Angry Birds was released for Android phones. Free to download, and paid for by advertising."
+  },
+  {
+   "id": "p4_02",
+   "start": 16.996,
+   "dur": 6.41,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_02.wav",
+   "text": "It was downloaded more than a million times in the first 24 hours. More than 2 million in the first weekend."
+  },
+  {
+   "id": "p4_03",
+   "start": 24.306,
+   "dur": 5.02,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The adverts in the Android version were reported to be bringing in about a million dollars a month."
+  },
+  {
+   "id": "p4_04",
+   "start": 30.226,
+   "dur": 5.18,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_04.wav",
+   "text": "By November, 36 million downloads. By December, 50 million."
+  },
+  {
+   "id": "p4_05",
+   "start": 36.306,
+   "dur": 7.78,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_05.wav",
+   "text": "Two days before Christmas, an update added the Mighty Eagle: something you bought once, inside the game, to clear a level you were stuck on."
+  },
+  {
+   "id": "p4_06",
+   "start": 44.986,
+   "dur": 5.31,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_06.wav",
+   "text": "In January 2011, the game reached Windows computers, the Mac, and the PlayStation."
+  },
+  {
+   "id": "p4_06b",
+   "start": 50.646,
+   "dur": 7.9,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_06b.wav",
+   "text": "That spring there was a version that ran in a web browser. In June, Windows Phone. In July, a box that plugs into a television."
+  },
+  {
+   "id": "p4_07",
+   "start": 59.346,
+   "dur": 7.6,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_07.wav",
+   "text": "In March 2011, investors put 42 million dollars into Rovio. Among them were Accel Partners and Atomico."
+  },
+  {
+   "id": "p4_08",
+   "start": 67.846,
+   "dur": 7.18,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_08.wav",
+   "text": "A second game, Angry Birds Seasons, had already arrived. A third, Angry Birds Rio, came out that same month."
+  },
+  {
+   "id": "p4_09",
+   "start": 75.826,
+   "dur": 4.37,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_09.wav",
+   "text": "In July, Rovio Mobile changed its name to Rovio Entertainment."
+  },
+  {
+   "id": "p4_10",
+   "start": 80.996,
+   "dur": 3.86,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_10.wav",
+   "text": "Angry Birds was the top-selling paid iPhone app of 2011."
+  },
+  {
+   "id": "p4_11",
+   "start": 85.656,
+   "dur": 4.6,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_11.wav",
+   "text": "By November of that year, the games had been downloaded half a billion times."
+  },
+  {
+   "id": "p4_12",
+   "start": 91.056,
+   "dur": 4.16,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_12.wav",
+   "text": "On Christmas Day alone, 6.5 million copies were downloaded."
+  },
+  {
+   "id": "p4_12b",
+   "start": 96.016,
+   "dur": 6.65,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_12b.wav",
+   "text": "In February 2012, the game arrived on Facebook. That version was later renamed Angry Birds Friends."
+  },
+  {
+   "id": "p4_13",
+   "start": 103.466,
+   "dur": 8.32,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_13.wav",
+   "text": "In March 2012 came Angry Birds Space. 10 million downloads in three days. 50 million in 35 days."
+  },
+  {
+   "id": "p4_14",
+   "start": 112.686,
+   "dur": 6.01,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_14.wav",
+   "text": "And on the 9th of May 2012, Rovio announced the number. 1 billion downloads."
+  },
+  {
+   "id": "p4_15",
+   "start": 119.696,
+   "dur": 6.625,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p4_15.wav",
+   "text": "It said 200 million people were playing every month, for more than 300 million minutes every day."
+  }
+ ],
+ "t0": 373.538
+}

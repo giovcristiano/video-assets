@@ -1,0 +1,1182 @@
+{
+ "total": 125.009,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "ab_chapter",
+   "props": {
+    "n": 7,
+    "title": "The Film and the Float",
+    "q": "What is a hit game worth?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "movie",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "mood": "dusk",
+      "over": "20 May 2016 \u00b7 released by Sony Pictures",
+      "title": "The Angry Birds Movie",
+      "starAts": [
+       [
+        "d",
+        0
+       ],
+       [
+        "d",
+        0.3
+       ],
+       [
+        "d",
+        0.6
+       ]
+      ]
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 6.99,
+   "cues": {
+    "t": 0.43,
+    "d": 2.21,
+    "L_p7_01": 0.4,
+    "E_p7_01": 6.19
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "tick",
+     9.61
+    ],
+    [
+     "tick",
+     9.91
+    ],
+    [
+     "tick",
+     10.21
+    ]
+   ]
+  },
+  {
+   "name": "box",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_bars",
+      "mood": "dusk",
+      "head": "The Angry Birds Movie",
+      "headAt": 0.2,
+      "sub": "One block, $10 million",
+      "subAt": 0.7,
+      "bs": 17,
+      "bars": [
+       {
+        "label": "Cost",
+        "n": 7.3,
+        "val": "$73M",
+        "mat": "s",
+        "at": [
+         "cost",
+         -0.4
+        ]
+       },
+       {
+        "label": "Cinemas, worldwide",
+        "n": 35.2,
+        "val": "$352M",
+        "mat": "gold",
+        "at": [
+         "took",
+         -0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 89,
+    "flat": true
+   },
+   "start": 14.39,
+   "dur": 8.66,
+   "cues": {
+    "cost": 0.54,
+    "took": 3.76,
+    "L_p7_02": 0.0,
+    "E_p7_02": 2.95,
+    "L_p7_03": 3.35,
+    "E_p7_03": 7.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02",
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "ticks",
+     14.53,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     15.13
+    ],
+    [
+     "ticks",
+     17.65,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     18.25
+    ]
+   ]
+  },
+  {
+   "name": "lego",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_pile",
+      "mood": "dusk",
+      "n": 6,
+      "cols": 3,
+      "bs": 150,
+      "cx": 1150,
+      "mats": [
+       "r",
+       "gold",
+       "g",
+       "k"
+      ],
+      "at": [
+       "six",
+       -0.4
+      ],
+      "per": 0.1,
+      "labels": [
+       "1",
+       "2",
+       "3",
+       "4",
+       "5",
+       "6"
+      ],
+      "head": "Lego",
+      "headAt": 0.15,
+      "sub": "Six sets based on the film",
+      "subAt": [
+       "six",
+       0
+      ]
+     }
+    ],
+    "seed": 90,
+    "flat": true
+   },
+   "start": 23.05,
+   "dur": 2.94,
+   "cues": {
+    "six": 0.68,
+    "L_p7_03b": 0.0,
+    "E_p7_03b": 2.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03b"
+   ],
+   "snd": [
+    [
+     "ticks",
+     23.63,
+     6,
+     0.1
+    ]
+   ]
+  },
+  {
+   "name": "back",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "mood": "dusk",
+      "over": "Spring 2017",
+      "title": "Back in profit",
+      "starAts": [
+       [
+        "prof",
+        0
+       ],
+       [
+        "prof",
+        0.3
+       ],
+       [
+        "prof",
+        0.6
+       ]
+      ],
+      "rows": [
+       {
+        "k": "The animation division",
+        "v": "Sold",
+        "at": [
+         "sold",
+         0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 91,
+    "flat": true
+   },
+   "start": 25.99,
+   "dur": 8.19,
+   "cues": {
+    "prof": 2.19,
+    "sold": 3.8,
+    "L_p7_04": 0.0,
+    "E_p7_04": 3.25,
+    "L_p7_05": 3.65,
+    "E_p7_05": 7.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04",
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     25.99
+    ],
+    [
+     "tick",
+     28.18
+    ],
+    [
+     "tick",
+     28.48
+    ],
+    [
+     "tick",
+     28.78
+    ],
+    [
+     "tick",
+     29.99
+    ]
+   ]
+  },
+  {
+   "name": "ipo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "porssi",
+      "at": 0,
+      "credit": "Eric Fischer \u00b7 CC BY 2.0",
+      "label": "5 September 2017",
+      "sub": "Rovio announces that it will go public, in Helsinki",
+      "labAt": [
+       "d",
+       -0.2
+      ],
+      "subAt": [
+       "pub",
+       -0.6
+      ],
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ],
+    "seed": 92,
+    "flat": true
+   },
+   "start": 34.18,
+   "dur": 5.02,
+   "cues": {
+    "d": 0.33,
+    "pub": 3.39,
+    "L_p7_06": 0.0,
+    "E_p7_06": 4.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     34.18
+    ]
+   ]
+  },
+  {
+   "name": "priced",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "mood": "dusk",
+      "prices": [
+       {
+        "text": "\u20ac11.50",
+        "at": [
+         "p",
+         -0.1
+        ],
+        "s": 190,
+        "sub": "a share, the top of the range"
+       }
+      ],
+      "head": "About $1B",
+      "headAt": [
+       "b",
+       0
+      ],
+      "sub": "Reported earlier hope: $2B",
+      "subAt": [
+       "two",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 39.2,
+   "dur": 11.01,
+   "cues": {
+    "p": 1.09,
+    "b": 5.35,
+    "two": 9.03,
+    "L_p7_07": 0.0,
+    "E_p7_07": 6.97,
+    "L_p7_08": 7.37,
+    "E_p7_08": 10.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     39.2
+    ],
+    [
+     "coin",
+     40.19
+    ]
+   ]
+  },
+  {
+   "name": "day1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_arc",
+      "mood": "dusk",
+      "head": "29 September 2017",
+      "headAt": [
+       "d",
+       -0.2
+      ],
+      "sub": "First day of trading, Helsinki",
+      "subAt": [
+       "d",
+       0.6
+      ],
+      "pts": [
+       {
+        "x": 0.12,
+        "y": 0.5,
+        "label": "\u20ac11.50",
+        "sub": "Offer price",
+        "at": 1.2
+       },
+       {
+        "x": 0.46,
+        "y": 0.78,
+        "label": "\u20ac12",
+        "sub": "Opens",
+        "at": [
+         "open",
+         0.5
+        ]
+       },
+       {
+        "x": 0.84,
+        "y": 0.5,
+        "label": "\u20ac11.50",
+        "sub": "Closes",
+        "at": [
+         "close",
+         0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 50.21,
+   "dur": 11.21,
+   "cues": {
+    "d": 0.24,
+    "open": 4.2,
+    "close": 6.16,
+    "ex": 8.44,
+    "L_p7_09": 0.0,
+    "E_p7_09": 10.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     50.61
+    ],
+    [
+     "pop",
+     51.41
+    ],
+    [
+     "pop",
+     54.91
+    ],
+    [
+     "pop",
+     56.87
+    ]
+   ]
+  },
+  {
+   "name": "nov",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "mood": "storm",
+      "prices": [
+       {
+        "text": "Down 20%",
+        "at": [
+         "n",
+         -0.2
+        ],
+        "s": 130,
+        "c": "#ff8a7a",
+        "sub": "about"
+       }
+      ],
+      "head": "November 2017",
+      "headAt": [
+       "nov",
+       0
+      ],
+      "sub": "After the first report as a listed company",
+      "subAt": [
+       "nov",
+       0.6
+      ]
+     }
+    ],
+    "seed": 95,
+    "flat": true
+   },
+   "start": 61.42,
+   "dur": 6.43,
+   "cues": {
+    "nov": 0.03,
+    "n": 4.55,
+    "L_p7_10": 0.0,
+    "E_p7_10": 5.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     61.42
+    ],
+    [
+     "coin",
+     65.77
+    ]
+   ]
+  },
+  {
+   "name": "warn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "mood": "storm",
+      "fail": true,
+      "over": "22 February 2018",
+      "title": "Profit warning",
+      "sub": "The year ahead: worse than investors expected",
+      "subAt": [
+       "worse",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 96,
+    "flat": true
+   },
+   "start": 67.85,
+   "dur": 7.85,
+   "cues": {
+    "d": 0.89,
+    "warn": 3.78,
+    "worse": 5.32,
+    "L_p7_11": 0.0,
+    "E_p7_11": 7.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.85
+    ],
+    [
+     "sub",
+     68.15
+    ]
+   ]
+  },
+  {
+   "name": "fcst",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_bars",
+      "mood": "storm",
+      "head": "Sales forecast for 2018",
+      "headAt": 0.15,
+      "sub": "In euros",
+      "subAt": 0.5,
+      "bs": 17,
+      "bars": [
+       {
+        "label": "Rovio\u2019s forecast",
+        "n": 30,
+        "val": "260M to 300M",
+        "vs": 50,
+        "at": [
+         "a",
+         -0.4
+        ]
+       },
+       {
+        "label": "Analysts expected",
+        "n": 33.6,
+        "val": "336M",
+        "vs": 50,
+        "mat": "gold",
+        "at": [
+         "b",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 97,
+    "flat": true
+   },
+   "start": 75.7,
+   "dur": 8.34,
+   "cues": {
+    "a": 1.21,
+    "b": 5.6,
+    "L_p7_12": 0.0,
+    "E_p7_12": 7.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "ticks",
+     76.51,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     77.11
+    ],
+    [
+     "ticks",
+     80.9,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     81.5
+    ]
+   ]
+  },
+  {
+   "name": "cost",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "mood": "storm",
+      "prices": [
+       {
+        "text": "Marketing",
+        "at": [
+         "mk",
+         -0.2
+        ],
+        "s": 120,
+        "sub": "costs were higher"
+       }
+      ],
+      "head": "Finding new players",
+      "headAt": [
+       "find",
+       0
+      ],
+      "sub": "was getting more expensive",
+      "subAt": [
+       "find",
+       0.6
+      ]
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 84.04,
+   "dur": 5.3,
+   "cues": {
+    "mk": 0.85,
+    "find": 2.12,
+    "L_p7_13": 0.0,
+    "E_p7_13": 4.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     84.04
+    ],
+    [
+     "coin",
+     84.69
+    ]
+   ]
+  },
+  {
+   "name": "odd",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "mood": "storm",
+      "title": "The quarter just finished",
+      "cols": 2,
+      "bw": 360,
+      "bh": 230,
+      "top": 330,
+      "items": [
+       {
+        "n": "+17%",
+        "s": 80,
+        "label": "Revenue",
+        "lbs": 40,
+        "at": [
+         "r",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "2x+",
+        "s": 80,
+        "label": "Operating profit",
+        "lbs": 40,
+        "at": [
+         "p",
+         -0.2
+        ],
+        "stars": 3
+       }
+      ]
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 89.34,
+   "dur": 7.85,
+   "cues": {
+    "q": 0.9,
+    "r": 3.44,
+    "p": 6.06,
+    "L_p7_13b": 0.0,
+    "E_p7_13b": 7.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13b"
+   ],
+   "snd": [
+    [
+     "ui",
+     89.34
+    ],
+    [
+     "tick",
+     92.58
+    ],
+    [
+     "tick",
+     95.2
+    ]
+   ]
+  },
+  {
+   "name": "drop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_arc",
+      "mood": "storm",
+      "head": "Rovio\u2019s shares, 22 February 2018",
+      "headS": 60,
+      "headAt": 0.2,
+      "pts": [
+       {
+        "x": 0.1,
+        "y": 0.92,
+        "label": "Before",
+        "s": 44,
+        "at": 0.9
+       },
+       {
+        "x": 0.36,
+        "y": 0.5,
+        "label": "Down 39%",
+        "sub": "Early morning",
+        "tc": "#ff8a7a",
+        "at": [
+         "a",
+         0.2
+        ]
+       },
+       {
+        "x": 0.6,
+        "y": 0.36,
+        "label": "Down 45%",
+        "sub": "Midday",
+        "tc": "#ff8a7a",
+        "below": false,
+        "at": [
+         "b",
+         0.2
+        ]
+       }
+      ],
+      "crash": {
+       "x": 0.9,
+       "at": [
+        "c",
+        0.3
+       ],
+       "label": "Down 59%",
+       "sub": "Since the float, by one count"
+      }
+     }
+    ],
+    "seed": 100,
+    "flat": true
+   },
+   "start": 97.19,
+   "dur": 11.31,
+   "cues": {
+    "a": 1.9,
+    "b": 4.68,
+    "c": 8.76,
+    "L_p7_14": 0.0,
+    "E_p7_14": 5.77,
+    "L_p7_14b": 6.17,
+    "E_p7_14b": 10.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14",
+    "p7_14b"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     97.29
+    ],
+    [
+     "pop",
+     98.09
+    ],
+    [
+     "pop",
+     99.29
+    ],
+    [
+     "pop",
+     102.07
+    ],
+    [
+     "thud",
+     106.25
+    ]
+   ]
+  },
+  {
+   "name": "london",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "mood": "storm",
+      "title": "The London studio",
+      "cols": 2,
+      "bw": 340,
+      "bh": 220,
+      "top": 330,
+      "items": [
+       {
+        "n": "2017",
+        "label": "Opened in January",
+        "lbs": 38,
+        "at": 0.3,
+        "stars": 0
+       },
+       {
+        "lock": true,
+        "label": "Closed in March 2018",
+        "lbs": 38,
+        "at": [
+         "cl",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 108.5,
+   "dur": 6.3,
+   "cues": {
+    "cl": 1.45,
+    "yr": 4.28,
+    "L_p7_15": 0.0,
+    "E_p7_15": 5.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     108.5
+    ],
+    [
+     "tick",
+     108.8
+    ],
+    [
+     "tick",
+     109.75
+    ]
+   ]
+  },
+  {
+   "name": "doha",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "mood": "dusk",
+      "title": "Angry Birds World",
+      "sub": "Doha, Qatar",
+      "cols": 1,
+      "bw": 380,
+      "bh": 230,
+      "top": 340,
+      "items": [
+       {
+        "n": "June 2018",
+        "s": 58,
+        "label": "The indoor part of the theme park opens",
+        "lbs": 36,
+        "at": [
+         "jun",
+         0.2
+        ],
+        "stars": 3
+       }
+      ]
+     }
+    ],
+    "seed": 102,
+    "flat": true
+   },
+   "start": 114.8,
+   "dur": 6.109,
+   "cues": {
+    "jun": 0.03,
+    "doha": 4.18,
+    "L_p7_15b": 0.0,
+    "E_p7_15b": 5.309
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15b"
+   ],
+   "snd": [
+    [
+     "ui",
+     114.8
+    ],
+    [
+     "tick",
+     115.03
+    ]
+   ]
+  },
+  {
+   "name": "end7",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hq1",
+      "at": 0,
+      "credit": "Htm \u00b7 CC BY-SA 3.0",
+      "label": "Rovio",
+      "sub": "Espoo, Finland",
+      "labAt": 0.5,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 137,
+    "flat": true
+   },
+   "start": 120.909,
+   "dur": 3.8,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     120.909
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.8,
+   "dur": 5.79,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_01.wav",
+   "text": "The Angry Birds Movie opened on the 20th of May 2016, released by Sony Pictures."
+  },
+  {
+   "id": "p7_02",
+   "start": 14.39,
+   "dur": 2.95,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_02.wav",
+   "text": "It cost 73 million dollars to make."
+  },
+  {
+   "id": "p7_03",
+   "start": 17.74,
+   "dur": 4.41,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_03.wav",
+   "text": "It took 352 million dollars in cinemas around the world."
+  },
+  {
+   "id": "p7_03b",
+   "start": 23.05,
+   "dur": 2.24,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_03b.wav",
+   "text": "Lego made six sets based on it."
+  },
+  {
+   "id": "p7_04",
+   "start": 25.99,
+   "dur": 3.25,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_04.wav",
+   "text": "The next spring, Rovio reported that it was back in profit."
+  },
+  {
+   "id": "p7_05",
+   "start": 29.64,
+   "dur": 3.74,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_05.wav",
+   "text": "It sold its animation division to a company founded by Mikael Hed."
+  },
+  {
+   "id": "p7_06",
+   "start": 34.18,
+   "dur": 4.22,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_06.wav",
+   "text": "And on the 5th of September 2017, it announced that it would go public."
+  },
+  {
+   "id": "p7_07",
+   "start": 39.2,
+   "dur": 6.97,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_07.wav",
+   "text": "The shares were priced at 11 euros 50, the top of the range. That valued Rovio at about a billion dollars."
+  },
+  {
+   "id": "p7_08",
+   "start": 46.57,
+   "dur": 2.74,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_08.wav",
+   "text": "Earlier, it had been reported to be hoping for two."
+  },
+  {
+   "id": "p7_09",
+   "start": 50.21,
+   "dur": 10.21,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_09.wav",
+   "text": "On the 29th of September, its first day of trading in Helsinki, the stock opened at 12 euros. It closed at 11 euros 50. Exactly where it began."
+  },
+  {
+   "id": "p7_10",
+   "start": 61.42,
+   "dur": 5.63,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_10.wav",
+   "text": "In November, after its first report as a listed company, the shares fell by about 20 percent."
+  },
+  {
+   "id": "p7_11",
+   "start": 67.85,
+   "dur": 7.15,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_11.wav",
+   "text": "Then, on the 22nd of February 2018, Rovio warned that the year ahead would be worse than investors expected."
+  },
+  {
+   "id": "p7_12",
+   "start": 75.7,
+   "dur": 7.44,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_12.wav",
+   "text": "It forecast sales of 260 to 300 million euros. Analysts had expected 336 million."
+  },
+  {
+   "id": "p7_13",
+   "start": 84.04,
+   "dur": 4.6,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_13.wav",
+   "text": "It blamed higher marketing costs. Finding new players was getting more expensive."
+  },
+  {
+   "id": "p7_13b",
+   "start": 89.34,
+   "dur": 7.05,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_13b.wav",
+   "text": "The odd thing was the quarter it had just finished. Revenue was up 17 percent, and operating profit had more than doubled."
+  },
+  {
+   "id": "p7_14",
+   "start": 97.19,
+   "dur": 5.77,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_14.wav",
+   "text": "Early that morning, the shares were down 39 percent. By the middle of the day, 45."
+  },
+  {
+   "id": "p7_14b",
+   "start": 103.36,
+   "dur": 4.04,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_14b.wav",
+   "text": "One trade site counted the damage since the float at 59 percent."
+  },
+  {
+   "id": "p7_15",
+   "start": 108.5,
+   "dur": 5.5,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_15.wav",
+   "text": "A week later, Rovio closed its studio in London. It had been open for a little over a year."
+  },
+  {
+   "id": "p7_15b",
+   "start": 114.8,
+   "dur": 5.309,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p7_15b.wav",
+   "text": "That June, the indoor part of an Angry Birds World theme park opened in Doha, Qatar."
+  }
+ ],
+ "t0": 742.288
+}
