@@ -1,11 +1,23 @@
 {
- "total": 153.802,
+ "total": 151.102,
  "scenes": [
   {
    "name": "launch",
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr00",
+      "at": 0.0,
+      "len": 6.63
+     },
+     {
+      "k": "zvid",
+      "src": "tr01",
+      "at": 6.63,
+      "len": 3.46
+     },
      {
       "k": "sd_cal",
       "month": 2,
@@ -29,17 +41,7 @@
      }
     ],
     "seed": 1,
-    "flat": true,
-    "bg": {
-     "src": "tr0_029",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 0.0,
    "dur": 10.087,
@@ -69,6 +71,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr02",
+      "at": 0.0,
+      "len": 6.63
+     },
+     {
+      "k": "zvid",
+      "src": "tr03",
+      "at": 6.63,
+      "len": 1.71
+     },
      {
       "k": "sd_inv",
       "title": "Made by one person",
@@ -116,17 +130,7 @@
      }
     ],
     "seed": 2,
-    "flat": true,
-    "bg": {
-     "src": "tr0_011",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 10.087,
    "dur": 8.34,
@@ -171,36 +175,10 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "yan_013",
+      "k": "zvid",
+      "src": "tr04",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.2750000000000004,
-      "zoom": [
-       1.0,
-       1.05
-      ],
-      "org": "0% 100%"
-     },
-     {
-      "k": "zphoto",
-      "src": "yan_052",
-      "at": 1.88,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.2750000000000004,
-      "zoom": [
-       1.12,
-       1.16
-      ],
-      "org": "50% 0%"
+      "len": 3.75
      }
     ],
     "seed": 3,
@@ -233,55 +211,22 @@
    "props": {
     "els": [
      {
-      "k": "sd_rows",
-      "title": "Development",
-      "rows": [
-       {
-        "icon": "clock",
-        "label": "Time",
-        "v": "4.5 years",
-        "at": [
-         "y",
-         -0.2
-        ]
-       },
-       {
-        "icon": "coin",
-        "label": "Budget",
-        "v": "An usher's wage",
-        "at": [
-         "w",
-         -0.3
-        ]
-       }
-      ],
-      "at": [
-       "y",
-       -0.8999999999999999
-      ],
-      "out": 5.46
+      "k": "zvid",
+      "src": "tr05",
+      "at": 0.0,
+      "len": 5.31,
+      "label": "Four and a half years",
+      "sub": "On an usher's wage"
      }
     ],
     "seed": 4,
-    "flat": true,
-    "bg": {
-     "src": "tr0_012",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 22.177,
-   "dur": 6.66,
+   "dur": 5.31,
    "cues": {
-    "y": 0.74,
-    "w": 2.85,
-    "L_co04": 0.25,
-    "E_co04": 4.91
+    "L_co04": 0.2,
+    "E_co04": 4.86
    },
    "enter": "cut",
    "lines": [
@@ -289,16 +234,12 @@
    ],
    "snd": [
     [
-     "ui",
-     22.017
+     "paper",
+     22.177
     ],
     [
-     "tick",
-     22.717
-    ],
-    [
-     "tick",
-     24.727
+     "paper",
+     24.637
     ]
    ]
   },
@@ -307,6 +248,12 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr06",
+      "at": 0.0,
+      "len": 5.54
+     },
      {
       "k": "sd_energy",
       "title": "Near the end",
@@ -337,19 +284,9 @@
      }
     ],
     "seed": 5,
-    "flat": true,
-    "bg": {
-     "src": "tr0_013",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 28.837,
+   "start": 27.487,
    "dur": 5.54,
    "cues": {
     "s": 1.42,
@@ -364,15 +301,15 @@
    "snd": [
     [
      "ui",
-     28.837
+     27.487
     ],
     [
      "msg",
-     30.057
+     28.707
     ],
     [
      "msg",
-     30.937
+     29.587
     ]
    ]
   },
@@ -381,6 +318,12 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr07",
+      "at": 0.0,
+      "len": 5.26
+     },
      {
       "k": "sd_hud",
       "day": "April 2016",
@@ -402,19 +345,9 @@
      }
     ],
     "seed": 6,
-    "flat": true,
-    "bg": {
-     "src": "tr0_016",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 34.377,
+   "start": 33.027,
    "dur": 5.26,
    "cues": {
     "m": 2.07,
@@ -428,16 +361,16 @@
    "snd": [
     [
      "ui",
-     34.847
+     33.497
     ],
     [
      "roll",
-     35.647,
-     36.947
+     34.297,
+     35.597
     ],
     [
      "land",
-     36.947
+     35.597
     ]
    ]
   },
@@ -476,7 +409,7 @@
     "seed": 7,
     "flat": true
    },
-   "start": 39.637,
+   "start": 38.287,
    "dur": 3.94,
    "cues": {
     "t": 0.28,
@@ -491,15 +424,15 @@
    "snd": [
     [
      "ui",
-     39.637
+     38.287
     ],
     [
      "pop",
-     39.937
+     38.587
     ],
     [
      "pop",
-     40.847
+     39.497
     ]
    ]
   },
@@ -509,43 +442,17 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "yan_188",
+      "k": "zvid",
+      "src": "tr08",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.51,
-      "zoom": [
-       1.0,
-       1.05
-      ],
-      "org": "0% 100%"
-     },
-     {
-      "k": "zphoto",
-      "src": "yan_193",
-      "at": 2.11,
-      "credit": "",
-      "label": "Every content update: free",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.51,
-      "zoom": [
-       1.0,
-       1.05
-      ],
-      "org": "0% 100%"
+      "len": 4.22,
+      "label": "Every content update: free"
      }
     ],
     "seed": 8,
     "flat": true
    },
-   "start": 43.577,
+   "start": 42.227,
    "dur": 4.22,
    "cues": {
     "L_co08": 0.2,
@@ -558,11 +465,11 @@
    "snd": [
     [
      "paper",
-     43.577
+     42.227
     ],
     [
      "paper",
-     45.487
+     44.137
     ]
    ]
   },
@@ -593,7 +500,7 @@
     "seed": 9,
     "flat": true
    },
-   "start": 47.797,
+   "start": 46.447,
    "dur": 3.49,
    "cues": {
     "L_co09": 0.2,
@@ -606,7 +513,7 @@
    "snd": [
     [
      "paper",
-     47.797
+     46.447
     ]
    ]
   },
@@ -634,7 +541,7 @@
     "seed": 10,
     "flat": true
    },
-   "start": 51.287,
+   "start": 49.937,
    "dur": 4.36,
    "cues": {
     "L_co10": 0.4,
@@ -647,7 +554,7 @@
    "snd": [
     [
      "paper",
-     51.287
+     49.937
     ]
    ]
   },
@@ -676,7 +583,7 @@
     "seed": 11,
     "flat": true
    },
-   "start": 55.647,
+   "start": 54.297,
    "dur": 3.991,
    "cues": {
     "L_co11": 0.2,
@@ -689,7 +596,7 @@
    "snd": [
     [
      "paper",
-     55.647
+     54.297
     ]
    ]
   },
@@ -724,7 +631,7 @@
      "2025 to 2026"
     ]
    },
-   "start": 59.638,
+   "start": 58.288,
    "dur": 7.4,
    "cues": {},
    "enter": "fade",
@@ -786,7 +693,7 @@
     "seed": 12,
     "flat": true
    },
-   "start": 67.038,
+   "start": 65.688,
    "dur": 8.874,
    "cues": {
     "L_p1_01": 0.4,
@@ -799,15 +706,15 @@
    "snd": [
     [
      "paper",
-     67.038
+     65.688
     ],
     [
      "paper",
-     69.798
+     68.448
     ],
     [
      "paper",
-     72.758
+     71.408
     ]
    ]
   },
@@ -867,7 +774,7 @@
      ]
     }
    },
-   "start": 75.912,
+   "start": 74.562,
    "dur": 7.65,
    "cues": {
     "f": 2.7,
@@ -883,19 +790,19 @@
    "snd": [
     [
      "ui",
-     77.812
+     76.462
     ],
     [
      "pop",
-     78.512
+     77.162
     ],
     [
      "pop",
-     79.692
+     78.342
     ],
     [
      "pop",
-     80.862
+     79.512
     ]
    ]
   },
@@ -932,7 +839,7 @@
      ]
     }
    },
-   "start": 83.562,
+   "start": 82.212,
    "dur": 8.34,
    "cues": {
     "h": 1.96,
@@ -947,7 +854,7 @@
    "snd": [
     [
      "ui",
-     85.222
+     83.872
     ]
    ]
   },
@@ -956,6 +863,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr09",
+      "at": 0.0,
+      "len": 5.8
+     },
+     {
+      "k": "zvid",
+      "src": "tr10",
+      "at": 5.8,
+      "len": 3.06
+     },
      {
       "k": "sd_bundle",
       "title": "What he liked about it",
@@ -998,19 +917,9 @@
      }
     ],
     "seed": 15,
-    "flat": true,
-    "bg": {
-     "src": "tr0_017",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 91.902,
+   "start": 90.552,
    "dur": 8.86,
    "cues": {
     "f": 1.01,
@@ -1027,19 +936,19 @@
    "snd": [
     [
      "ui",
-     92.112
+     90.762
     ],
     [
      "pop",
-     92.812
+     91.462
     ],
     [
      "pop",
-     94.812
+     93.462
     ],
     [
      "pop",
-     95.752
+     94.402
     ]
    ]
   },
@@ -1089,7 +998,7 @@
      ]
     }
    },
-   "start": 100.762,
+   "start": 99.412,
    "dur": 8.66,
    "cues": {
     "b": 0.84,
@@ -1104,15 +1013,15 @@
    "snd": [
     [
      "ui",
-     100.602
+     99.252
     ],
     [
      "pop",
-     101.302
+     99.952
     ],
     [
      "pop",
-     103.582
+     102.232
     ]
    ]
   },
@@ -1155,7 +1064,7 @@
      },
      {
       "k": "zphoto",
-      "src": "tr0_019",
+      "src": "tr0_020",
       "at": 5.91,
       "credit": "",
       "b": 1.0,
@@ -1172,7 +1081,7 @@
     "seed": 17,
     "flat": true
    },
-   "start": 109.422,
+   "start": 108.072,
    "dur": 8.87,
    "cues": {
     "L_p1_06": 0.2,
@@ -1185,15 +1094,15 @@
    "snd": [
     [
      "paper",
-     109.422
+     108.072
     ],
     [
      "paper",
-     112.182
+     110.832
     ],
     [
      "paper",
-     115.132
+     113.782
     ]
    ]
   },
@@ -1257,7 +1166,7 @@
      ]
     }
    },
-   "start": 118.292,
+   "start": 116.942,
    "dur": 5.945,
    "cues": {
     "a": 0.88,
@@ -1272,19 +1181,19 @@
    "snd": [
     [
      "ui",
-     118.472
+     117.122
     ],
     [
      "tick",
-     119.172
+     117.822
     ],
     [
      "tick",
-     119.872
+     118.522
     ],
     [
      "tick",
-     121.322
+     119.972
     ]
    ]
   },
@@ -1328,7 +1237,7 @@
     "seed": 19,
     "flat": true
    },
-   "start": 124.237,
+   "start": 122.887,
    "dur": 4.975,
    "cues": {
     "L_p1_08": 0.2,
@@ -1341,11 +1250,11 @@
    "snd": [
     [
      "paper",
-     124.237
+     122.887
     ],
     [
      "paper",
-     126.527
+     125.177
     ]
    ]
   },
@@ -1405,7 +1314,7 @@
     "seed": 20,
     "flat": true
    },
-   "start": 129.212,
+   "start": 127.862,
    "dur": 5.72,
    "cues": {
     "L_p1_09": 0.2,
@@ -1418,15 +1327,15 @@
    "snd": [
     [
      "paper",
-     129.212
+     127.862
     ],
     [
      "paper",
-     130.922
+     129.572
     ],
     [
      "paper",
-     132.822
+     131.472
     ]
    ]
   },
@@ -1436,61 +1345,34 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "book",
-        "t": "The plan: practise",
-        "at": [
-         "p",
-         -0.3
-        ]
-       },
-       {
-        "icon": "code",
-        "t": "Learn C#",
-        "at": [
-         "c",
-         -0.3
-        ]
-       },
-       {
-        "icon": "sprout",
-        "t": "By building one small game",
-        "at": [
-         "g",
-         -0.3
-        ]
-       }
-      ],
-      "at": [
-       "p",
-       -1.0
-      ],
-      "out": 9.45
+      "k": "zvid",
+      "src": "tr11",
+      "at": 0.0,
+      "len": 4.07,
+      "label": "The plan: learn C#",
+      "sub": "By building one small game"
+     },
+     {
+      "k": "zvid",
+      "src": "tr12",
+      "at": 4.07,
+      "len": 2.62
+     },
+     {
+      "k": "zvid",
+      "src": "tr13",
+      "at": 6.69,
+      "len": 2.62
      }
     ],
     "seed": 21,
-    "flat": true,
-    "bg": {
-     "src": "tr0_020",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 134.932,
-   "dur": 10.655,
+   "start": 133.582,
+   "dur": 9.305,
    "cues": {
-    "p": 2.91,
-    "c": 5.92,
-    "g": 7.38,
-    "L_p1_10": 0.25,
-    "E_p1_10": 8.905
+    "L_p1_10": 0.2,
+    "E_p1_10": 8.855
    },
    "enter": "cut",
    "lines": [
@@ -1498,20 +1380,16 @@
    ],
    "snd": [
     [
-     "ui",
-     136.842
+     "paper",
+     133.582
     ],
     [
-     "pop",
-     137.542
+     "paper",
+     136.482
     ],
     [
-     "pop",
-     140.552
-    ],
-    [
-     "pop",
-     142.012
+     "paper",
+     139.582
     ]
    ]
   },
@@ -1520,6 +1398,12 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr14",
+      "at": 0.0,
+      "len": 3.83
+     },
      {
       "k": "sd_letter",
       "head": "R\u00e9sum\u00e9",
@@ -1549,19 +1433,9 @@
      }
     ],
     "seed": 22,
-    "flat": true,
-    "bg": {
-     "src": "tr0_021",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 145.587,
+   "start": 142.887,
    "dur": 3.825,
    "cues": {
     "l": 0.9,
@@ -1575,19 +1449,19 @@
    "snd": [
     [
      "ui",
-     145.587
+     142.887
     ],
     [
      "msg",
-     145.887
+     143.187
     ],
     [
      "msg",
-     146.587
+     143.887
     ],
     [
      "msg",
-     146.287
+     143.587
     ]
    ]
   },
@@ -1597,42 +1471,16 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "yan_012",
+      "k": "zvid",
+      "src": "tr15",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.445,
-      "zoom": [
-       1.0,
-       1.05
-      ],
-      "org": "0% 100%"
-     },
-     {
-      "k": "zphoto",
-      "src": "yan_015",
-      "at": 2.04,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.445,
-      "zoom": [
-       1.0,
-       1.05
-      ],
-      "org": "0% 100%"
+      "len": 4.09
      }
     ],
     "seed": 23,
     "flat": true
    },
-   "start": 149.412,
+   "start": 146.712,
    "dur": 4.09,
    "cues": {
     "L_p1_12": 0.2,
@@ -1645,11 +1493,11 @@
    "snd": [
     [
      "paper",
-     149.412
+     146.712
     ],
     [
      "paper",
-     151.252
+     148.552
     ]
    ]
   }
@@ -1678,140 +1526,140 @@
   },
   {
    "id": "co04",
-   "start": 22.427,
+   "start": 22.377,
    "dur": 4.66,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co04.wav",
    "text": "It took him four and a half years, living on the wages of a part-time theatre usher."
   },
   {
    "id": "co05",
-   "start": 29.087,
+   "start": 27.737,
    "dur": 3.54,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co05.wav",
    "text": "Near the end, he was sick of it. He thought the game was bad."
   },
   {
    "id": "co06",
-   "start": 34.627,
+   "start": 33.277,
    "dur": 3.26,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co06.wav",
    "text": "Within two months, it had sold a million copies."
   },
   {
    "id": "co07",
-   "start": 39.887,
+   "start": 38.537,
    "dur": 3.09,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co07.wav",
    "text": "Ten years later, the number was fifty million."
   },
   {
    "id": "co08",
-   "start": 43.777,
+   "start": 42.427,
    "dur": 3.57,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co08.wav",
    "text": "In all that time, every content update has been free."
   },
   {
    "id": "co09",
-   "start": 47.997,
+   "start": 46.647,
    "dur": 2.84,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co09.wav",
    "text": "And the man who made it is still working on it today."
   },
   {
    "id": "co10",
-   "start": 51.687,
+   "start": 50.337,
    "dur": 3.06,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co10.wav",
    "text": "This is the entire story of Stardew Valley."
   },
   {
    "id": "co11",
-   "start": 55.847,
+   "start": 54.497,
    "dur": 2.891,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/co11.wav",
    "text": "And it starts with a job hunt that went nowhere."
   },
   {
    "id": "p1_01",
-   "start": 67.438,
+   "start": 66.088,
    "dur": 8.024,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_01.wav",
    "text": "Eric Baroni was born in Los Angeles in December 1987, and grew up in Auburn, Washington, a small city outside Seattle."
   },
   {
    "id": "p1_02",
-   "start": 76.162,
+   "start": 74.812,
    "dur": 5.65,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_02.wav",
    "text": "As a kid he played the Super Nintendo. Final Fantasy. Chrono Trigger. EarthBound."
   },
   {
    "id": "p1_03",
-   "start": 83.812,
+   "start": 82.462,
    "dur": 6.34,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_03.wav",
    "text": "But the game that stayed with him was Harvest Moon, a Japanese farming game with almost no fighting in it."
   },
   {
    "id": "p1_04",
-   "start": 92.152,
+   "start": 90.802,
    "dur": 6.86,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_04.wav",
    "text": "He liked that you could make friends with the people in town, get married, and start a family. The world felt alive."
   },
   {
    "id": "p1_05",
-   "start": 101.012,
+   "start": 99.662,
    "dur": 6.66,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_05.wav",
    "text": "He played in bands. In 2008 he made a small adventure game to go with the music of his electronic pop duo."
   },
   {
    "id": "p1_06",
-   "start": 109.622,
+   "start": 108.272,
    "dur": 8.22,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_06.wav",
    "text": "But he did not plan to make games for a living. He studied computer science at the University of Washington Tacoma, and graduated in 2011."
   },
   {
    "id": "p1_07",
-   "start": 118.542,
+   "start": 117.192,
    "dur": 3.945,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_07.wav",
    "text": "Then he applied for programming jobs, and did not get them."
   },
   {
    "id": "p1_08",
-   "start": 124.437,
+   "start": 123.087,
    "dur": 4.325,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_08.wav",
    "text": "He was living with his girlfriend, Amber. They had met working at a pretzel shop."
   },
   {
    "id": "p1_09",
-   "start": 129.412,
+   "start": 128.062,
    "dur": 5.07,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_09.wav",
    "text": "For money, he took a part-time job as an evening usher at the Paramount Theatre in Seattle."
   },
   {
    "id": "p1_10",
-   "start": 135.182,
+   "start": 133.782,
    "dur": 8.655,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_10.wav",
    "text": "And to make himself easier to hire, he decided to practise. He would teach himself the programming language C sharp, by building one small game."
   },
   {
    "id": "p1_11",
-   "start": 145.837,
+   "start": 143.137,
    "dur": 1.825,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_11.wav",
    "text": "It was meant to be a line on his r\u00e9sum\u00e9."
   },
   {
    "id": "p1_12",
-   "start": 149.612,
+   "start": 146.912,
    "dur": 2.89,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p1_12.wav",
    "text": "He already knew which game he wanted to build."

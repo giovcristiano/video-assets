@@ -1,5 +1,5 @@
 {
- "total": 115.806,
+ "total": 114.456,
  "scenes": [
   {
    "name": "part5",
@@ -44,6 +44,24 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ycon00",
+      "at": 0.0,
+      "len": 3.67
+     },
+     {
+      "k": "zvid",
+      "src": "ycon01",
+      "at": 3.67,
+      "len": 6.57
+     },
+     {
+      "k": "zvid",
+      "src": "ycon02",
+      "at": 10.24,
+      "len": 2.79
+     },
      {
       "k": "sd_bundle",
       "title": "The plan, May 2016",
@@ -97,17 +115,7 @@
      }
     ],
     "seed": 75,
-    "flat": true,
-    "bg": {
-     "src": "ycon_008",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 7.4,
    "dur": 13.03,
@@ -157,6 +165,18 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "src": "ycon03",
+      "at": 0.0,
+      "len": 7.2
+     },
+     {
+      "k": "zvid",
+      "src": "ycon04",
+      "at": 7.2,
+      "len": 3.25
+     },
+     {
       "k": "sd_talk",
       "lines": [
        {
@@ -186,17 +206,7 @@
      }
     ],
     "seed": 76,
-    "flat": true,
-    "bg": {
-     "src": "ycon_009",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 20.43,
    "dur": 10.45,
@@ -230,6 +240,18 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "src": "ycon05",
+      "at": 0.0,
+      "len": 3.04
+     },
+     {
+      "k": "zvid",
+      "src": "ycon06",
+      "at": 3.04,
+      "len": 3.04
+     },
+     {
       "k": "sd_cal",
       "month": 7,
       "year": 2016,
@@ -249,17 +271,7 @@
      }
     ],
     "seed": 77,
-    "flat": true,
-    "bg": {
-     "src": "ycon_011",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 30.88,
    "dur": 6.08,
@@ -289,49 +301,16 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "y11_007",
+      "k": "zvid",
+      "src": "ycon07",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.756666666666667,
-      "zoom": [
-       1.02,
-       1.09
-      ]
+      "len": 3.54
      },
      {
-      "k": "zphoto",
-      "src": "y11_009",
-      "at": 2.36,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.756666666666667,
-      "zoom": [
-       1.09,
-       1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "y11_016",
-      "at": 4.71,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.756666666666667,
-      "zoom": [
-       1.02,
-       1.09
-      ]
+      "k": "zvid",
+      "src": "ycon08",
+      "at": 3.54,
+      "len": 3.54
      }
     ],
     "seed": 78,
@@ -591,47 +570,22 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "trophy",
-        "t": "Most downloaded game on Switch, 2017",
-        "sub": "After launching in October",
-        "at": [
-         "m",
-         -0.6
-        ]
-       }
-      ],
-      "y": 400,
-      "x": 300,
-      "s": 54,
-      "at": [
-       "m",
-       -1.2999999999999998
-      ],
-      "out": 5.62
+      "k": "zvid",
+      "src": "ycon09",
+      "at": 0.0,
+      "len": 5.47,
+      "label": "Most downloaded game on Switch, 2017",
+      "sub": "After launching in October"
      }
     ],
     "seed": 82,
-    "flat": true,
-    "bg": {
-     "src": "ycon_015",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 63.38,
-   "dur": 6.82,
+   "dur": 5.47,
    "cues": {
-    "m": 3.05,
-    "L_p5_08": 0.25,
-    "E_p5_08": 5.07
+    "L_p5_08": 0.2,
+    "E_p5_08": 5.02
    },
    "enter": "cut",
    "lines": [
@@ -639,12 +593,12 @@
    ],
    "snd": [
     [
-     "ui",
-     65.13
+     "paper",
+     63.38
     ],
     [
-     "pop",
-     65.83
+     "paper",
+     65.92
     ]
    ]
   },
@@ -653,6 +607,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ycon10",
+      "at": 0.0,
+      "len": 3.37
+     },
+     {
+      "k": "zvid",
+      "src": "ycon11",
+      "at": 3.37,
+      "len": 3.37
+     },
      {
       "k": "sd_hud",
       "day": "Dec. 2017",
@@ -675,19 +641,9 @@
      }
     ],
     "seed": 83,
-    "flat": true,
-    "bg": {
-     "src": "ycon_018",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 70.2,
+   "start": 68.85,
    "dur": 6.74,
    "cues": {
     "t": 2.76,
@@ -701,16 +657,16 @@
    "snd": [
     [
      "ui",
-     71.36
+     70.01
     ],
     [
      "roll",
-     72.16,
-     73.56
+     70.81,
+     72.21
     ],
     [
      "land",
-     73.56
+     72.21
     ]
    ]
   },
@@ -740,7 +696,7 @@
     "seed": 84,
     "flat": true
    },
-   "start": 76.94,
+   "start": 75.59,
    "dur": 3.63,
    "cues": {
     "L_p5_10": 0.2,
@@ -753,7 +709,7 @@
    "snd": [
     [
      "paper",
-     76.94
+     75.59
     ]
    ]
   },
@@ -773,7 +729,7 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 3.6233333333333326,
+      "len": 5.234999999999999,
       "zoom": [
        1.02,
        1.09
@@ -782,38 +738,23 @@
      {
       "k": "zphoto",
       "src": "pk_sdv_ipad_01",
-      "at": 3.22,
+      "at": 4.83,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 3.6233333333333326,
+      "len": 5.234999999999999,
       "zoom": [
        1.09,
        1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "ycon_019",
-      "at": 6.45,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.6233333333333326,
-      "zoom": [
-       1.02,
-       1.09
       ]
      }
     ],
     "seed": 85,
     "flat": true
    },
-   "start": 80.57,
+   "start": 79.22,
    "dur": 9.67,
    "cues": {
     "L_p5_11": 0.2,
@@ -826,15 +767,11 @@
    "snd": [
     [
      "paper",
-     80.57
+     79.22
     ],
     [
      "paper",
-     83.59
-    ],
-    [
-     "paper",
-     86.82
+     83.85
     ]
    ]
   },
@@ -843,6 +780,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ycon12",
+      "at": 0.0,
+      "len": 4.07
+     },
+     {
+      "k": "zvid",
+      "src": "ycon13",
+      "at": 4.07,
+      "len": 2.97
+     },
      {
       "k": "sd_hud",
       "day": "App Store",
@@ -866,19 +815,9 @@
      }
     ],
     "seed": 86,
-    "flat": true,
-    "bg": {
-     "src": "pk_sdv_ipad_01",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 90.24,
+   "start": 88.89,
    "dur": 7.04,
    "cues": {
     "m": 2.76,
@@ -892,16 +831,16 @@
    "snd": [
     [
      "ui",
-     91.3
+     89.95
     ],
     [
      "roll",
-     92.1,
-     93.5
+     90.75,
+     92.15
     ],
     [
      "land",
-     93.5
+     92.15
     ]
    ]
   },
@@ -910,6 +849,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ycon14",
+      "at": 0.0,
+      "len": 2.58
+     },
+     {
+      "k": "zvid",
+      "src": "y1100",
+      "at": 2.58,
+      "len": 2.58
+     },
      {
       "k": "sd_cal",
       "month": 3,
@@ -930,19 +881,9 @@
      }
     ],
     "seed": 87,
-    "flat": true,
-    "bg": {
-     "src": "ycon_020",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 97.28,
+   "start": 95.93,
    "dur": 5.16,
    "cues": {
     "f": 1.32,
@@ -956,11 +897,11 @@
    "snd": [
     [
      "ui",
-     97.28
+     95.93
     ],
     [
      "pop",
-     98.4
+     97.05
     ]
    ]
   },
@@ -1005,7 +946,7 @@
     "seed": 88,
     "flat": true
    },
-   "start": 102.44,
+   "start": 101.09,
    "dur": 5.565,
    "cues": {
     "L_p5_14": 0.2,
@@ -1018,11 +959,11 @@
    "snd": [
     [
      "paper",
-     102.44
+     101.09
     ],
     [
      "paper",
-     105.02
+     103.67
     ]
    ]
   },
@@ -1031,6 +972,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "y1101",
+      "at": 0.0,
+      "len": 3.31
+     },
+     {
+      "k": "zvid",
+      "src": "y1102",
+      "at": 3.31,
+      "len": 4.19
+     },
      {
       "k": "sd_bundle",
       "title": "The plan, May 2016",
@@ -1067,23 +1020,13 @@
        }
       ],
       "at": 0,
-      "out": 6.3
+      "out": 3.31
      }
     ],
     "seed": 89,
-    "flat": true,
-    "bg": {
-     "src": "ycon_022",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 108.005,
+   "start": 106.655,
    "dur": 7.501,
    "cues": {
     "o": 0.41,
@@ -1097,23 +1040,23 @@
    "snd": [
     [
      "ui",
-     108.005
+     106.655
     ],
     [
      "pop",
-     108.005
+     106.655
     ],
     [
      "pop",
-     108.005
+     106.655
     ],
     [
      "pop",
-     108.005
+     106.655
     ],
     [
      "pop",
-     108.005
+     106.655
     ]
    ]
   }
@@ -1170,56 +1113,56 @@
   },
   {
    "id": "p5_08",
-   "start": 63.63,
+   "start": 63.58,
    "dur": 4.82,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_08.wav",
    "text": "It launched in October, and still finished the year as the most downloaded game on the Switch."
   },
   {
    "id": "p5_09",
-   "start": 70.45,
+   "start": 69.1,
    "dur": 4.74,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_09.wav",
    "text": "By the end of 2017, it had sold more than three and a half million copies."
   },
   {
    "id": "p5_10",
-   "start": 77.14,
+   "start": 75.79,
    "dur": 2.98,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_10.wav",
    "text": "The PlayStation Vita followed in May 2018."
   },
   {
    "id": "p5_11",
-   "start": 80.77,
+   "start": 79.42,
    "dur": 9.02,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_11.wav",
    "text": "Then came phones. The iPhone and iPad version arrived on the twenty-fourth of October, 2018, built by a London studio called The Secret Police."
   },
   {
    "id": "p5_12",
-   "start": 90.49,
+   "start": 89.14,
    "dur": 5.04,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_12.wav",
    "text": "One estimate put its App Store revenue at more than a million dollars in the first three weeks."
   },
   {
    "id": "p5_13",
-   "start": 97.53,
+   "start": 96.18,
    "dur": 3.16,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_13.wav",
    "text": "Android followed on the fourteenth of March, 2019."
   },
   {
    "id": "p5_14",
-   "start": 102.64,
+   "start": 101.29,
    "dur": 4.915,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_14.wav",
    "text": "In December 2019, it even appeared on the dashboard screens of Tesla cars."
   },
   {
    "id": "p5_15",
-   "start": 108.255,
+   "start": 106.905,
    "dur": 5.101,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_15.wav",
    "text": "But one promise from that list of May 2016 was taking far longer than the rest."

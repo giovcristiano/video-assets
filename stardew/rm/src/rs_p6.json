@@ -1,5 +1,5 @@
 {
- "total": 93.479,
+ "total": 90.779,
  "scenes": [
   {
    "name": "part6",
@@ -45,34 +45,10 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ymp_006",
+      "k": "zvid",
+      "src": "ymp00",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1350000000000002,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "ymp_007",
-      "at": 2.74,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1350000000000002,
-      "zoom": [
-       1.09,
-       1.02
-      ]
+      "len": 5.47
      }
     ],
     "seed": 90,
@@ -105,6 +81,18 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "src": "ymp01",
+      "at": 0.0,
+      "len": 2.34
+     },
+     {
+      "k": "zvid",
+      "src": "ymp02",
+      "at": 2.34,
+      "len": 2.34
+     },
+     {
       "k": "sd_talk",
       "lines": [
        {
@@ -125,17 +113,7 @@
      }
     ],
     "seed": 91,
-    "flat": true,
-    "bg": {
-     "src": "ymp_008",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 12.87,
    "dur": 4.68,
@@ -164,55 +142,28 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "code",
-        "t": "Network code",
-        "sub": "Written by a programmer at Chucklefish",
-        "at": [
-         "n",
-         -0.3
-        ]
-       },
-       {
-        "icon": "star",
-        "t": "The publisher's only direct part in development",
-        "at": [
-         "o",
-         -0.4
-        ]
-       }
-      ],
-      "y": 360,
-      "x": 200,
-      "at": [
-       "n",
-       -1.0
-      ],
-      "out": 10.28
+      "k": "zvid",
+      "src": "ymp03",
+      "at": 0.0,
+      "len": 7.57,
+      "label": "The network code came from Chucklefish",
+      "sub": "The publisher's only direct part in development"
+     },
+     {
+      "k": "zvid",
+      "src": "ymp04",
+      "at": 7.57,
+      "len": 2.56
      }
     ],
     "seed": 92,
-    "flat": true,
-    "bg": {
-     "src": "ymp_011",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 17.55,
-   "dur": 11.48,
+   "dur": 10.13,
    "cues": {
-    "n": 0.37,
-    "o": 5.79,
-    "L_p6_03": 0.25,
-    "E_p6_03": 9.73
+    "L_p6_03": 0.2,
+    "E_p6_03": 9.68
    },
    "enter": "cut",
    "lines": [
@@ -220,16 +171,20 @@
    ],
    "snd": [
     [
-     "ui",
-     16.92
+     "paper",
+     17.55
     ],
     [
-     "pop",
-     17.62
+     "paper",
+     19.88
     ],
     [
-     "pop",
-     22.94
+     "paper",
+     22.41
+    ],
+    [
+     "paper",
+     24.95
     ]
    ]
   },
@@ -286,7 +241,7 @@
      },
      {
       "k": "zphoto",
-      "src": "ymp_014",
+      "src": "ymp_020",
       "at": 6.89,
       "credit": "",
       "b": 1.0,
@@ -303,7 +258,7 @@
     "seed": 93,
     "flat": true
    },
-   "start": 29.03,
+   "start": 27.68,
    "dur": 9.19,
    "cues": {
     "L_p6_04": 0.2,
@@ -316,19 +271,19 @@
    "snd": [
     [
      "paper",
-     29.03
+     27.68
     ],
     [
      "paper",
-     31.13
+     29.78
     ],
     [
      "paper",
-     33.42
+     32.07
     ],
     [
      "paper",
-     35.72
+     34.37
     ]
    ]
   },
@@ -337,6 +292,12 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ymp05",
+      "at": 0.0,
+      "len": 5.29
+     },
      {
       "k": "sd_energy",
       "title": "August 2017",
@@ -360,19 +321,9 @@
      }
     ],
     "seed": 94,
-    "flat": true,
-    "bg": {
-     "src": "ymp_015",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 38.22,
+   "start": 36.87,
    "dur": 5.29,
    "cues": {
     "n": 1.36,
@@ -386,11 +337,11 @@
    "snd": [
     [
      "ui",
-     38.22
+     36.87
     ],
     [
      "msg",
-     38.78
+     37.43
     ]
    ]
   },
@@ -400,40 +351,16 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ymp_019",
+      "k": "zvid",
+      "src": "y1103",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1475,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "ymp_020",
-      "at": 2.75,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1475,
-      "zoom": [
-       1.09,
-       1.02
-      ]
+      "len": 5.5
      }
     ],
     "seed": 95,
     "flat": true
    },
-   "start": 43.51,
+   "start": 42.16,
    "dur": 5.495,
    "cues": {
     "L_p6_06": 0.2,
@@ -446,11 +373,11 @@
    "snd": [
     [
      "paper",
-     43.51
+     42.16
     ],
     [
      "paper",
-     46.06
+     44.71
     ]
    ]
   },
@@ -459,6 +386,12 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ymp00",
+      "at": 0.0,
+      "len": 7.03
+     },
      {
       "k": "sd_cal",
       "month": 12,
@@ -483,19 +416,9 @@
      }
     ],
     "seed": 96,
-    "flat": true,
-    "bg": {
-     "src": "ymp_021",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 49.005,
+   "start": 47.655,
    "dur": 7.03,
    "cues": {
     "e": 2.03,
@@ -510,7 +433,7 @@
    "snd": [
     [
      "ui",
-     49.005
+     47.655
     ]
    ]
   },
@@ -519,6 +442,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ymp01",
+      "at": 0.0,
+      "len": 4.27
+     },
+     {
+      "k": "zvid",
+      "src": "ymp02",
+      "at": 4.27,
+      "len": 4.06
+     },
      {
       "k": "sd_cal",
       "month": 4,
@@ -536,23 +471,13 @@
       "foot": "The beta opens",
       "footAt": 0.4,
       "at": 0,
-      "out": 7.13
+      "out": 4.27
      }
     ],
     "seed": 97,
-    "flat": true,
-    "bg": {
-     "src": "ymp_024",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 56.035,
+   "start": 54.685,
    "dur": 8.33,
    "cues": {
     "t": 1.87,
@@ -566,11 +491,11 @@
    "snd": [
     [
      "ui",
-     56.035
+     54.685
     ],
     [
      "pop",
-     57.705
+     56.355
     ]
    ]
   },
@@ -579,6 +504,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "ymp03",
+      "at": 0.0,
+      "len": 4.61
+     },
+     {
+      "k": "zvid",
+      "src": "ymp04",
+      "at": 4.61,
+      "len": 5.3
+     },
      {
       "k": "sd_bundle",
       "title": "Version 1.3, 1 August 2018",
@@ -629,19 +566,9 @@
      }
     ],
     "seed": 98,
-    "flat": true,
-    "bg": {
-     "src": "ymp_025",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 64.365,
+   "start": 63.015,
    "dur": 9.91,
    "cues": {
     "f": 5.61,
@@ -656,23 +583,23 @@
    "snd": [
     [
      "ui",
-     69.075
+     67.725
     ],
     [
      "pop",
-     69.775
+     68.425
     ],
     [
      "pop",
-     70.075
+     68.725
     ],
     [
      "pop",
-     70.375
+     69.025
     ],
     [
      "pop",
-     70.675
+     69.325
     ]
    ]
   },
@@ -701,7 +628,7 @@
     "seed": 99,
     "flat": true
    },
-   "start": 74.275,
+   "start": 72.925,
    "dur": 2.5,
    "cues": {
     "L_p6_10": 0.2,
@@ -714,7 +641,7 @@
    "snd": [
     [
      "paper",
-     74.275
+     72.925
     ]
    ]
   },
@@ -724,44 +651,22 @@
    "props": {
     "els": [
      {
-      "k": "sd_hud",
-      "day": "Aug. 2018",
-      "time": "Co-op",
-      "gold": {
-       "text": "2.5 years",
-       "icon": "clock",
-       "at": [
-        "t",
-        -0.4
-       ]
-      },
-      "label": "From launch to multiplayer",
-      "at": [
-       "t",
-       -1.2000000000000002
-      ],
-      "out": 4.4
+      "k": "zvid",
+      "src": "ymp05",
+      "at": 0.0,
+      "len": 4.25,
+      "label": "2.5 years",
+      "sub": "From launch to multiplayer"
      }
     ],
     "seed": 100,
-    "flat": true,
-    "bg": {
-     "src": "ymp_026",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 76.775,
-   "dur": 5.6,
+   "start": 75.425,
+   "dur": 4.25,
    "cues": {
-    "t": 1.61,
-    "L_p6_11": 0.25,
-    "E_p6_11": 3.85
+    "L_p6_11": 0.2,
+    "E_p6_11": 3.8
    },
    "enter": "cut",
    "lines": [
@@ -769,8 +674,12 @@
    ],
    "snd": [
     [
-     "ui",
-     77.185
+     "paper",
+     75.425
+    ],
+    [
+     "paper",
+     77.345
     ]
    ]
   },
@@ -830,7 +739,7 @@
     "seed": 101,
     "flat": true
    },
-   "start": 82.375,
+   "start": 79.675,
    "dur": 6.285,
    "cues": {
     "L_p6_12": 0.2,
@@ -843,15 +752,15 @@
    "snd": [
     [
      "paper",
-     82.375
+     79.675
     ],
     [
      "paper",
-     84.275
+     81.575
     ],
     [
      "paper",
-     86.365
+     83.665
     ]
    ]
   },
@@ -861,40 +770,22 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ymp_030",
+      "k": "zvid",
+      "src": "y1100",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.6595,
-      "zoom": [
-       1.02,
-       1.09
-      ]
+      "len": 2.26
      },
      {
-      "k": "zphoto",
-      "src": "ymp_031",
+      "k": "zvid",
+      "src": "y1101",
       "at": 2.26,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.6595,
-      "zoom": [
-       1.09,
-       1.02
-      ]
+      "len": 2.26
      }
     ],
     "seed": 102,
     "flat": true
    },
-   "start": 88.66,
+   "start": 85.96,
    "dur": 4.519,
    "cues": {
     "L_p6_13": 0.2,
@@ -907,11 +798,11 @@
    "snd": [
     [
      "paper",
-     88.66
+     85.96
     ],
     [
      "paper",
-     90.72
+     88.02
     ]
    ]
   }
@@ -933,77 +824,77 @@
   },
   {
    "id": "p6_03",
-   "start": 17.8,
+   "start": 17.75,
    "dur": 9.48,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_03.wav",
    "text": "The network code was written by Tom Coxon, a programmer at Chucklefish. Baroni has said it was the only time the publisher was directly involved in developing the game."
   },
   {
    "id": "p6_04",
-   "start": 29.23,
+   "start": 27.88,
    "dur": 8.54,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_04.wav",
    "text": "Meanwhile, he was worn out. In August 2017 he took a road trip, to see the solar eclipse in Oregon, and then the Grand Canyon."
   },
   {
    "id": "p6_05",
-   "start": 38.47,
+   "start": 37.12,
    "dur": 3.29,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_05.wav",
    "text": "He told himself he would never touch Stardew Valley again."
   },
   {
    "id": "p6_06",
-   "start": 43.71,
+   "start": 42.36,
    "dur": 4.845,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_06.wav",
    "text": "It did not last. He came back, and made the new content for the update himself."
   },
   {
    "id": "p6_07",
-   "start": 49.255,
+   "start": 47.905,
    "dur": 5.03,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_07.wav",
    "text": "A public test had been planned for the end of 2017. It slipped into the new year."
   },
   {
    "id": "p6_08",
-   "start": 56.285,
+   "start": 54.935,
    "dur": 6.33,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_08.wav",
    "text": "The beta finally opened on the thirtieth of April, 2018. Players found more bugs than he had expected."
   },
   {
    "id": "p6_09",
-   "start": 64.615,
+   "start": 63.265,
    "dur": 7.91,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_09.wav",
    "text": "On the first of August, 2018, version one point three was released on PC. Up to four players could now share one farm."
   },
   {
    "id": "p6_10",
-   "start": 74.475,
+   "start": 73.125,
    "dur": 1.85,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_10.wav",
    "text": "It reached the Switch that December."
   },
   {
    "id": "p6_11",
-   "start": 77.025,
+   "start": 75.625,
    "dur": 3.6,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_11.wav",
    "text": "Multiplayer had arrived two and a half years after launch."
   },
   {
    "id": "p6_12",
-   "start": 82.575,
+   "start": 79.875,
    "dur": 5.635,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_12.wav",
    "text": "By then, Baroni had quietly started on a second game. He guessed it would take about three years."
   },
   {
    "id": "p6_13",
-   "start": 88.86,
+   "start": 86.16,
    "dur": 3.319,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_13.wav",
    "text": "And he was about to change who was in charge of the first one."

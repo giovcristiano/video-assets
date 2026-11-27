@@ -1,5 +1,5 @@
 {
- "total": 111.183,
+ "total": 109.833,
  "scenes": [
   {
    "name": "part4",
@@ -85,55 +85,28 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "bug",
-        "t": "A game-breaking bug",
-        "sub": "The night before launch",
-        "at": [
-         "b",
-         -0.3
-        ]
-       },
-       {
-        "icon": "clock",
-        "t": "Fixed, very late, in a panic",
-        "at": [
-         "s",
-         -0.2
-        ]
-       }
-      ],
-      "y": 360,
-      "x": 360,
-      "at": [
-       "b",
-       -1.0
-      ],
-      "out": 7.3
+      "k": "zvid",
+      "src": "tr00",
+      "at": 0.0,
+      "len": 3.58,
+      "label": "A game-breaking bug, the night before launch",
+      "sub": "Fixed, very late, in a panic"
+     },
+     {
+      "k": "zvid",
+      "src": "tr01",
+      "at": 3.58,
+      "len": 3.58
      }
     ],
     "seed": 62,
-    "flat": true,
-    "bg": {
-     "src": "ss_08",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 18.625,
-   "dur": 8.5,
+   "dur": 7.15,
    "cues": {
-    "b": 1.88,
-    "s": 3.95,
-    "L_p4_02": 0.25,
-    "E_p4_02": 6.75
+    "L_p4_02": 0.2,
+    "E_p4_02": 6.7
    },
    "enter": "cut",
    "lines": [
@@ -141,16 +114,16 @@
    ],
    "snd": [
     [
-     "ui",
-     19.505
+     "paper",
+     18.625
     ],
     [
-     "pop",
-     20.205
+     "paper",
+     20.805
     ],
     [
-     "pop",
-     22.375
+     "paper",
+     23.195
     ]
    ]
   },
@@ -171,13 +144,13 @@
     "seed": 63,
     "flat": true,
     "bg": {
-     "src": "tr0_028",
+     "src": "tr0_031",
      "cap": "",
      "b": 0.6,
      "sat": 0.95
     }
    },
-   "start": 27.125,
+   "start": 25.775,
    "dur": 4.43,
    "cues": {
     "L_p4_03": 0.25,
@@ -190,7 +163,7 @@
    "snd": [
     [
      "paper",
-     27.125
+     25.775
     ]
    ]
   },
@@ -199,6 +172,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr02",
+      "at": 0.0,
+      "len": 3.37
+     },
+     {
+      "k": "zvid",
+      "src": "tr03",
+      "at": 3.37,
+      "len": 3.37
+     },
      {
       "k": "sd_hud",
       "day": "Mar. 11",
@@ -221,19 +206,9 @@
      }
     ],
     "seed": 64,
-    "flat": true,
-    "bg": {
-     "src": "tr0_029",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 31.555,
+   "start": 30.205,
    "dur": 6.73,
    "cues": {
     "n": 2.22,
@@ -247,16 +222,16 @@
    "snd": [
     [
      "ui",
-     32.275
+     30.925
     ],
     [
      "roll",
-     33.075,
-     34.575
+     31.725,
+     33.225
     ],
     [
      "land",
-     34.575
+     33.225
     ]
    ]
   },
@@ -296,7 +271,7 @@
     "seed": 65,
     "flat": true
    },
-   "start": 38.285,
+   "start": 36.935,
    "dur": 3.41,
    "cues": {
     "m": 2.04,
@@ -310,15 +285,15 @@
    "snd": [
     [
      "ui",
-     38.285
+     36.935
     ],
     [
      "pop",
-     38.485
+     37.135
     ],
     [
      "pop",
-     39.325
+     37.975
     ]
    ]
   },
@@ -327,6 +302,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr04",
+      "at": 0.0,
+      "len": 7.2
+     },
+     {
+      "k": "zvid",
+      "src": "tr05",
+      "at": 7.2,
+      "len": 4.33
+     },
      {
       "k": "sd_rows",
       "title": "His first two months",
@@ -367,19 +354,9 @@
      }
     ],
     "seed": 66,
-    "flat": true,
-    "bg": {
-     "src": "tr0_030",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 41.695,
+   "start": 40.345,
    "dur": 11.53,
    "cues": {
     "p": 3.85,
@@ -395,19 +372,19 @@
    "snd": [
     [
      "ui",
-     44.545
+     43.195
     ],
     [
      "tick",
-     45.245
+     43.895
     ],
     [
      "tick",
-     46.715
+     45.365
     ],
     [
      "tick",
-     48.935
+     47.585
     ]
    ]
   },
@@ -416,6 +393,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr06",
+      "at": 0.0,
+      "len": 3.74
+     },
+     {
+      "k": "zvid",
+      "src": "tr07",
+      "at": 3.74,
+      "len": 3.74
+     },
      {
       "k": "sd_fish",
       "to": 89,
@@ -434,19 +423,9 @@
      }
     ],
     "seed": 67,
-    "flat": true,
-    "bg": {
-     "src": "tr0_031",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 53.225,
+   "start": 51.875,
    "dur": 7.48,
    "cues": {
     "e": 4.74,
@@ -460,16 +439,16 @@
    "snd": [
     [
      "ui",
-     55.765
+     54.415
     ],
     [
      "roll",
-     56.565,
-     58.065
+     55.215,
+     56.715
     ],
     [
      "land",
-     58.065
+     56.715
     ]
    ]
   },
@@ -479,70 +458,22 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "tr0_036",
+      "k": "zvid",
+      "src": "tr08",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.4875,
-      "zoom": [
-       1.02,
-       1.09
-      ]
+      "len": 5.8
      },
      {
-      "k": "zphoto",
-      "src": "c_sdv18",
-      "at": 2.09,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.4875,
-      "zoom": [
-       1.09,
-       1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "tr0_059",
-      "at": 4.17,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.4875,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "tr0_066",
-      "at": 6.26,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.4875,
-      "zoom": [
-       1.09,
-       1.02
-      ]
+      "k": "zvid",
+      "src": "tr09",
+      "at": 5.8,
+      "len": 2.55
      }
     ],
     "seed": 68,
     "flat": true
    },
-   "start": 60.705,
+   "start": 59.355,
    "dur": 8.35,
    "cues": {
     "L_p4_08": 0.2,
@@ -555,19 +486,15 @@
    "snd": [
     [
      "paper",
-     60.705
+     59.355
     ],
     [
      "paper",
-     62.595
+     61.935
     ],
     [
      "paper",
-     64.675
-    ],
-    [
-     "paper",
-     66.765
+     64.725
     ]
    ]
   },
@@ -577,57 +504,24 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ss_00",
+      "k": "zvid",
+      "src": "tr10",
       "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.45,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "ss_06",
-      "at": 2.05,
-      "credit": "",
+      "len": 3.08,
       "label": "Top 24 earners on Steam",
-      "sub": "For the whole of 2016",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.45,
-      "zoom": [
-       1.09,
-       1.02
-      ]
+      "sub": "For the whole of 2016"
      },
      {
-      "k": "zphoto",
-      "src": "ss_12",
-      "at": 4.1,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 2.45,
-      "zoom": [
-       1.02,
-       1.09
-      ]
+      "k": "zvid",
+      "src": "tr11",
+      "at": 3.08,
+      "len": 3.08
      }
     ],
     "seed": 69,
     "flat": true
    },
-   "start": 69.055,
+   "start": 67.705,
    "dur": 6.15,
    "cues": {
     "L_p4_09": 0.2,
@@ -640,15 +534,11 @@
    "snd": [
     [
      "paper",
-     69.055
+     67.705
     ],
     [
      "paper",
-     70.905
-    ],
-    [
-     "paper",
-     72.955
+     70.585
     ]
    ]
   },
@@ -702,7 +592,7 @@
      ]
     }
    },
-   "start": 75.205,
+   "start": 73.855,
    "dur": 9.22,
    "cues": {
     "b": 1.31,
@@ -717,15 +607,15 @@
    "snd": [
     [
      "ui",
-     75.415
+     74.065
     ],
     [
      "pop",
-     76.115
+     74.765
     ],
     [
      "pop",
-     78.755
+     77.405
     ]
    ]
   },
@@ -752,7 +642,7 @@
      },
      {
       "k": "zphoto",
-      "src": "tr0_032",
+      "src": "tr0_054",
       "at": 2.33,
       "credit": "",
       "b": 1.0,
@@ -769,7 +659,7 @@
     "seed": 71,
     "flat": true
    },
-   "start": 84.425,
+   "start": 83.075,
    "dur": 4.65,
    "cues": {
     "L_p4_11": 0.2,
@@ -782,11 +672,11 @@
    "snd": [
     [
      "paper",
-     84.425
+     83.075
     ],
     [
      "paper",
-     86.555
+     85.205
     ]
    ]
   },
@@ -795,6 +685,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr12",
+      "at": 0.0,
+      "len": 4.07
+     },
+     {
+      "k": "zvid",
+      "src": "tr13",
+      "at": 4.07,
+      "len": 3.02
+     },
      {
       "k": "sd_talk",
       "lines": [
@@ -823,19 +725,9 @@
      }
     ],
     "seed": 72,
-    "flat": true,
-    "bg": {
-     "src": "tr0_033",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 89.075,
+   "start": 87.725,
    "dur": 7.09,
    "cues": {
     "v": 1.2,
@@ -850,15 +742,15 @@
    "snd": [
     [
      "ui",
-     88.975
+     87.625
     ],
     [
      "msg",
-     89.675
+     88.325
     ],
     [
      "msg",
-     91.695
+     90.345
     ]
    ]
   },
@@ -867,6 +759,18 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "tr14",
+      "at": 0.0,
+      "len": 3.87
+     },
+     {
+      "k": "zvid",
+      "src": "tr15",
+      "at": 3.87,
+      "len": 5.3
+     },
      {
       "k": "sd_bundle",
       "title": "One year after launch",
@@ -897,19 +801,9 @@
      }
     ],
     "seed": 73,
-    "flat": true,
-    "bg": {
-     "src": "tr0_034",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
-   "start": 96.165,
+   "start": 94.815,
    "dur": 9.17,
    "cues": {
     "c": 4.87,
@@ -924,15 +818,15 @@
    "snd": [
     [
      "ui",
-     100.135
+     98.785
     ],
     [
      "pop",
-     100.835
+     99.485
     ],
     [
      "pop",
-     102.495
+     101.145
     ]
    ]
   },
@@ -976,7 +870,7 @@
     "seed": 74,
     "flat": true
    },
-   "start": 105.335,
+   "start": 103.985,
    "dur": 5.548,
    "cues": {
     "L_p4_14": 0.2,
@@ -989,11 +883,11 @@
    "snd": [
     [
      "paper",
-     105.335
+     103.985
     ],
     [
      "paper",
-     107.905
+     106.555
     ]
    ]
   }
@@ -1008,91 +902,91 @@
   },
   {
    "id": "p4_02",
-   "start": 18.875,
+   "start": 18.825,
    "dur": 6.5,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_02.wav",
    "text": "The night before launch, he found a bug that could break the game. He stayed up very late, in a panic, to fix it."
   },
   {
    "id": "p4_03",
-   "start": 27.375,
+   "start": 26.025,
    "dur": 3.58,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_03.wav",
    "text": "Then it went on sale, on Steam and on G O G."
   },
   {
    "id": "p4_04",
-   "start": 31.805,
+   "start": 30.455,
    "dur": 4.73,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_04.wav",
    "text": "In its first two weeks, it sold around four hundred and twenty-five thousand copies."
   },
   {
    "id": "p4_05",
-   "start": 38.535,
+   "start": 37.185,
    "dur": 2.56,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_05.wav",
    "text": "Within two months, it had passed a million."
   },
   {
    "id": "p4_06",
-   "start": 41.945,
+   "start": 40.595,
    "dur": 9.53,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_06.wav",
    "text": "Baroni spent those two months alone at his desk. He released seven patches, gave interviews, and helped players fix their broken save files, one at a time."
   },
   {
    "id": "p4_07",
-   "start": 53.475,
+   "start": 52.125,
    "dur": 5.48,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_07.wav",
    "text": "The reviews were strong. On Metacritic, the PC version holds a score of eighty-nine."
   },
   {
    "id": "p4_08",
-   "start": 60.905,
+   "start": 59.555,
    "dur": 7.7,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_08.wav",
    "text": "Some people pirated it, then said they liked it so much that they planned to buy it. Other players offered to pay for strangers who could not afford a copy."
   },
   {
    "id": "p4_09",
-   "start": 69.255,
+   "start": 67.905,
    "dur": 5.5,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_09.wav",
    "text": "Valve later listed it among the top twenty-four earners on Steam for the whole of 2016."
   },
   {
    "id": "p4_10",
-   "start": 75.455,
+   "start": 74.105,
    "dur": 7.22,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_10.wav",
    "text": "That year it won the Breakthrough Award at the Golden Joysticks, and Forbes went on to put Baroni on its thirty under thirty list."
   },
   {
    "id": "p4_11",
-   "start": 84.625,
+   "start": 83.275,
    "dur": 4.0,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_11.wav",
    "text": "He also got to meet Yasuhiro Wada, the man who created Harvest Moon."
   },
   {
    "id": "p4_12",
-   "start": 89.325,
+   "start": 87.975,
    "dur": 5.09,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_12.wav",
    "text": "Wada said he was very happy with the game. It meant Harvest Moon would not be forgotten."
   },
   {
    "id": "p4_13",
-   "start": 96.415,
+   "start": 95.065,
    "dur": 7.17,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_13.wav",
    "text": "A year after launch, Baroni listed what had changed in his life. One item was a decent computer, and a nice big desk."
   },
   {
    "id": "p4_14",
-   "start": 105.535,
+   "start": 104.185,
    "dur": 4.348,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_14.wav",
    "text": "Until then, he wrote, his machine had been propped up on a Wii U box."

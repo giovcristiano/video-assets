@@ -88,7 +88,7 @@ def D(sn, vo, k, cues=None, pre=.25, post=.6, gaps=None, bg=None, more=(), b=.92
     """one Stardew device for the scene, over a real picture of the game (the farm draws itself); the device leaves a moment before the cut, so the picture is seen alone"""
     own = k == 'sd_farm'; vsrc = dev.pop('vsrc', None)
     if not own:
-        bg = bg if (bg and have(bg)) else None; still = bg is not None and not bg.startswith(GAME)      # a named photograph stays; a game frame gives way to moving footage
+        bg = bg if (bg and have(bg)) else None; still = (bg is not None and not bg.startswith(GAME)) or dev.pop('keep', False)      # a named photograph stays; a game frame gives way to moving footage
         bg = bg or nxt()
     if 'at' not in dev and first_at(k, dev): dev['at'] = first_at(k, dev)          # the menu opens just before its first line is spoken; until then the picture is alone
     dev.setdefault('at', 0)
@@ -241,7 +241,7 @@ P5 = era(5) + [
  P('most', ['p5_08'], None, label='Most downloaded game on Switch, 2017', sub='After launching in October', ls=54),
  D('m35', ['p5_09'], 'sd_hud', cues={'t': 'three and a half'}, day='Dec. 2017', time='All platforms', gold={'to': 3500000, 'at': ['t', -.8], 'dur': 1.4}, label='copies sold', note='More than'),
  P('vita', ['p5_10'], ['c_vita'], label='PlayStation Vita', sub='May 2018'),
- P('ios', ['p5_11'], ['pk_sdv_iphone_08', 'pk_sdv_ipad_01'], label='iPhone and iPad', sub='24 October 2018'),
+ P('ios', ['p5_11'], ['pk_sdv_iphone_08', 'pk_sdv_ipad_01'], label='iPhone and iPad', sub='24 October 2018', still=True, fill=False),
  D('appstore', ['p5_12'], 'sd_hud', cues={'m': 'a million dollars'}, bg='pk_sdv_ipad_01', day='App Store', time='3 weeks', gold={'pre': '$', 'to': 1000000, 'at': ['m', -.9], 'dur': 1.4}, label='in revenue, by one estimate', note='More than'),
  D('android', ['p5_13'], 'sd_cal', cues={'f': 'fourteenth'}, month=3, year=2019, marks=[{'d': 14, 'at': ['f', -.2]}], foot='Android', footAt=.3),
  P('tesla', ['p5_14'], ['c_tesla'], label='Tesla Arcade', sub='December 2019'),
@@ -314,10 +314,10 @@ P9 = era(9) + [
  D('director', ['p9_05'], 'sd_rows', cues={'c': 'creative director', 'a': 'alone'}, title='Who makes what', rows=[{'icon': 'sprout', 'label': 'Stardew Valley 1.7', 'v': 'A small team', 'at': ['c', -.3]}, {'icon': 'choc', 'label': 'Haunted Chocolatier', 'v': 'Him, alone', 'at': ['a', -1.2]}], w=1300),
  D('mono', ['p9_06'], 'sd_hud', cues={'n': 'one hundred and twenty-five'}, day='Dec. 2025', time='Donation', gold={'pre': '$', 'to': 125000, 'at': ['n', -.7], 'dur': 1.3}, label='Given to MonoGame', sub='The free framework the game runs on'),
  P('sw2', ['p9_07'], ['c_sw2b', 'c_sw2c'], label='Nintendo Switch 2 Edition', sub='25 December 2025'),
- D('rumours', ['p9_08'], 'sd_bundle', cues={'a': 'not abandoned', 'f': 'not being folded'}, bg='yhc_014', b=1.0, title='Rumours, January 2026', ss=190, items=[{'icon': 'choc', 'label': 'Abandoned', 'at': .4, 'bad': ['a', .1]}, {'icon': 'sprout', 'label': 'Folded into\nStardew Valley', 'at': .6, 'bad': ['f', .2]}]),
+ D('rumours', ['p9_08'], 'sd_bundle', cues={'a': 'not abandoned', 'f': 'not being folded'}, bg='yhc_014', b=1.0, title='Two rumours, answered', ss=190, items=[{'icon': 'choc', 'label': 'Abandoned', 'at': .4, 'bad': ['a', .1]}, {'icon': 'sprout', 'label': 'Folded into\nStardew Valley', 'at': .6, 'bad': ['f', .2]}]),
  Q('done', ['p9_09'], [{'t': '"The game will come out when it\'s done."', 'at': .2, 'type': 1.8, 's': 62}], bg='yhc_017', b=1.0),
  D('ten', ['p9_10'], 'sd_cal', cues={'t': 'twenty-sixth', 'y': 'Ten years'}, month=2, year=2026, marks=[{'d': 26, 'at': ['t', -.2]}], foot='Ten years since launch', footAt=['y', -.2]),
- P('reveal', ['p9_11'], ['yan_199', 'yan_218', 'yan_200'], still=True),
+ P('reveal', ['p9_11'], ['yan_200'], still=True, fill=False),
  P('fifteen', ['p9_12'], None, label='Ten years in public hands', sub='Almost fifteen in the making'),
  D('fiftym', ['p9_13'], 'sd_farm', cues={'f': 'Fifty million'}, title='Copies sold', season='fall', bars=[{'label': y, 'v': v, 'txt': tx, 'at': (.2 + i * .28 if i < 6 else ['f', -.5]), 'dur': (.6 if i < 6 else 1.4), 'vs': 60, 'ls': 34, 'c': '#f08a1c' if i < 6 else '#e8363a'} for i, (y, v, tx) in enumerate(SALES)]),
  P('price', ['p9_14'], None, label='$14.99', sub='Still the price on Steam, November 2026'),
@@ -329,7 +329,7 @@ P9 = era(9) + [
  D('took2', ['p9_20'], 'sd_rows', cues={'y': 'four and a half', 'o': 'one person', 'u': 'usher'}, title='What it took', rows=[{'icon': 'clock', 'label': 'Time', 'v': '4.5 years', 'at': ['y', -.2]}, {'icon': 'star', 'label': 'People', 'v': '1', 'at': ['o', -.2]}, {'icon': 'coin', 'label': 'Budget', 'v': "An usher's wage", 'at': ['u', -.4]}]),
  P('touch', ['p9_21'], ['c_brick24a', 'c_brick24b'], label='Pelican Town in LEGO', sub='BrickCon 2024'),
  D('still2', ['p9_22'], 'sd_hud', cues={'f': 'fifty million'}, day='Nov. 2026', time='10 years on', gold={'to': 50000000, 'at': ['f', -.8], 'dur': 1.4}, label='copies sold', sub='And he is still adding to it'),
- D('forever', ['p9_23'], 'sd_letter', cues={'g': 'I will be gone', 'w': 'But this world'}, bg='yan_223', b=1.0, head='26 February 2026', lines=[{'t': '"I will be gone some day,', 'at': ['g', -.1], 'type': 1.4}, {'t': 'but this world I\'ve dreamed up\nmay live on forever."', 'at': ['w', -.2], 'type': 2.6}], sign='Ape', signAt=['w', 3.0], post=1.2),
+ D('forever', ['p9_23'], 'sd_letter', cues={'g': 'I will be gone', 'w': 'But this world'}, bg='yan_223', keep=True, b=1.0, head='26 February 2026', lines=[{'t': '"I will be gone some day,', 'at': ['g', -.1], 'type': 1.4}, {'t': 'but this world I\'ve dreamed up\nmay live on forever."', 'at': ['w', -.2], 'type': 2.6}], sign='Ape', signAt=['w', 3.0], post=1.2),
  P('subscribe', ['p9_24'], ['pk_farm_day'], still=True, label='Subscribe to TropicGames', sub='Which game should we tell next?', post=1.6),
 ]
 PARTS = {1: COLD + P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
