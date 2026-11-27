@@ -1,0 +1,1230 @@
+{
+ "total": 116.693,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rl_chapter",
+   "props": {
+    "n": 7,
+    "title": "Crates",
+    "q": "What is inside the box?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "money",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "rlcs3",
+      "at": 0,
+      "credit": "RLCS Season 8 Oceanic Championship finals, 2019 \u00b7 KingOfEsports \u00b7 CC BY 2.0",
+      "label": "The prize money",
+      "sub": "had to come from somewhere",
+      "labAt": 0.3,
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 3.491,
+   "cues": {
+    "s": 1.8,
+    "L_p7_01": 0.4,
+    "E_p7_01": 2.571
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "looks",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_menu",
+      "at": 0,
+      "top": "The garage",
+      "sub": "What you can buy",
+      "subAt": [
+       "pro",
+       -0.2
+      ],
+      "y": 290,
+      "pad": 14,
+      "s": 46,
+      "vs": 38,
+      "gap": 14,
+      "items": [
+       {
+        "label": "Car body",
+        "v": "Looks only",
+        "at": 0.5
+       },
+       {
+        "label": "Decal",
+        "v": "Looks only",
+        "at": 0.8
+       },
+       {
+        "label": "Wheels",
+        "v": "Looks only",
+        "at": 1.1
+       },
+       {
+        "label": "Rocket boost",
+        "v": "Looks only",
+        "at": 1.4
+       },
+       {
+        "label": "Speed and power",
+        "v": "Not for sale",
+        "vc": "#ff4055",
+        "at": [
+         "bet",
+         -0.3
+        ],
+        "selAt": [
+         "bet",
+         0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 100,
+    "flat": true
+   },
+   "start": 10.891,
+   "dur": 7.12,
+   "cues": {
+    "pro": 1.74,
+    "bet": 3.66,
+    "diff": 5.19,
+    "L_p7_02": 0.0,
+    "E_p7_02": 6.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     10.891
+    ],
+    [
+     "tick",
+     11.391
+    ],
+    [
+     "tick",
+     11.691
+    ],
+    [
+     "tick",
+     11.991
+    ],
+    [
+     "tick",
+     12.291
+    ],
+    [
+     "tick",
+     14.251
+    ],
+    [
+     "pop",
+     14.851
+    ]
+   ]
+  },
+  {
+   "name": "rarity",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_drop",
+      "at": 0,
+      "top": "June 2016 \u00b7 item drops",
+      "items": [
+       {
+        "icon": "decal",
+        "label": "Rare",
+        "c": "rare",
+        "at": [
+         "r",
+         -1.0
+        ]
+       },
+       {
+        "icon": "wheel",
+        "label": "Very rare",
+        "c": "veryrare",
+        "at": [
+         "r",
+         -0.75
+        ]
+       },
+       {
+        "icon": "boost",
+        "label": "Import",
+        "c": "import",
+        "at": [
+         "r",
+         -0.5
+        ]
+       },
+       {
+        "icon": "wheel",
+        "label": "Exotic",
+        "c": "exotic",
+        "at": [
+         "r",
+         -0.25
+        ]
+       },
+       {
+        "icon": "decal",
+        "label": "Black market",
+        "c": "black",
+        "at": [
+         "r",
+         0
+        ]
+       }
+      ],
+      "foot": "Graded by rarity",
+      "footAt": [
+       "r",
+       0.2
+      ]
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 18.011,
+   "dur": 6.16,
+   "cues": {
+    "j": 0.23,
+    "r": 4.57,
+    "L_p7_03": -0.0,
+    "E_p7_03": 5.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     18.011
+    ],
+    [
+     "tick",
+     21.581
+    ],
+    [
+     "tick",
+     21.831
+    ],
+    [
+     "tick",
+     22.081
+    ],
+    [
+     "tick",
+     22.331
+    ],
+    [
+     "tick",
+     22.581
+    ]
+   ]
+  },
+  {
+   "name": "crate",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_crate",
+      "at": 0,
+      "top": "September 2016\nCrates",
+      "notes": [
+       {
+        "text": "A locked box, earned by playing",
+        "at": [
+         "lock",
+         -0.1
+        ]
+       },
+       {
+        "text": "To open it, you buy a key",
+        "at": [
+         "key",
+         -0.5
+        ]
+       }
+      ],
+      "keyAt": [
+       "key",
+       -0.4
+      ],
+      "openAt": [
+       "rand",
+       -1.6
+      ],
+      "spin": 1.9,
+      "items": [
+       {
+        "icon": "decal",
+        "label": "Decal",
+        "c": "rare",
+        "top": "Rare"
+       },
+       {
+        "icon": "wheel",
+        "label": "Wheels",
+        "c": "veryrare",
+        "top": "Very rare"
+       },
+       {
+        "icon": "boost",
+        "label": "Boost",
+        "c": "import",
+        "top": "Import"
+       },
+       {
+        "icon": "wheel",
+        "label": "Wheels",
+        "c": "exotic",
+        "top": "Exotic"
+       }
+      ],
+      "pick": 1,
+      "sub": "What was inside was random",
+      "subAt": [
+       "rand",
+       0.1
+      ]
+     }
+    ],
+    "seed": 102,
+    "flat": true
+   },
+   "start": 24.171,
+   "dur": 10.78,
+   "cues": {
+    "cr": 2.03,
+    "lock": 2.99,
+    "key": 6.47,
+    "rand": 8.8,
+    "L_p7_04": -0.0,
+    "E_p7_04": 7.08,
+    "L_p7_05": 7.58,
+    "E_p7_05": 9.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04",
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     24.171
+    ],
+    [
+     "tick",
+     27.061
+    ],
+    [
+     "tick",
+     30.141
+    ],
+    [
+     "whoosh1",
+     30.241
+    ],
+    [
+     "lock",
+     31.371
+    ],
+    [
+     "ticks",
+     31.771,
+     12,
+     0.15
+    ],
+    [
+     "land",
+     33.571
+    ]
+   ]
+  },
+  {
+   "name": "rules",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_patch",
+      "at": 0,
+      "head": "Crate rules",
+      "date": "2016",
+      "lines": [
+       {
+        "text": "Crate drops",
+        "v": "Can be switched off",
+        "at": [
+         "off",
+         -0.2
+        ]
+       },
+       {
+        "tag": "REMOVED",
+        "text": "Selling items for money outside the game",
+        "s": 40,
+        "at": [
+         "sold",
+         -0.3
+        ]
+       },
+       {
+        "tag": "REMOVED",
+        "text": "Skin gambling",
+        "at": [
+         "skin",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 103,
+    "flat": true
+   },
+   "start": 34.951,
+   "dur": 9.33,
+   "cues": {
+    "off": 0.5,
+    "sold": 2.59,
+    "skin": 7.44,
+    "L_p7_05b": -0.0,
+    "E_p7_05b": 8.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05b"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.951
+    ],
+    [
+     "tick",
+     35.251
+    ],
+    [
+     "tick",
+     37.241
+    ],
+    [
+     "tick",
+     42.091
+    ]
+   ]
+  },
+  {
+   "name": "trade",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_trade",
+      "at": 0,
+      "top": "September 2016 \u00b7 player trading",
+      "l": [
+       {
+        "icon": "wheel",
+        "label": "Painted\nwheels",
+        "c": "exotic",
+        "at": [
+         "pw",
+         -0.3
+        ]
+       }
+      ],
+      "r": [
+       {
+        "icon": "decal",
+        "label": "Rare\ndecal",
+        "c": "rare",
+        "at": [
+         "rd",
+         -0.3
+        ]
+       },
+       {
+        "icon": "key",
+        "label": "Keys",
+        "c": "common",
+        "at": [
+         "rd",
+         0.1
+        ]
+       }
+      ],
+      "acceptAt": [
+       "rd",
+       0.15
+      ],
+      "sub": "An economy grew up around them",
+      "subAt": [
+       "eco",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 104,
+    "flat": true
+   },
+   "start": 44.281,
+   "dur": 8.01,
+   "cues": {
+    "tr": 1.67,
+    "eco": 3.3,
+    "pw": 4.66,
+    "rd": 5.77,
+    "L_p7_06": -0.0,
+    "E_p7_06": 6.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     44.281
+    ],
+    [
+     "tick",
+     48.641
+    ],
+    [
+     "tick",
+     49.751
+    ],
+    [
+     "tick",
+     50.151
+    ],
+    [
+     "pop",
+     50.201
+    ],
+    [
+     "whoosh1",
+     50.501
+    ]
+   ]
+  },
+  {
+   "name": "fund",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_goal",
+      "at": 0,
+      "hitAt": [
+       "n",
+       -0.1
+      ],
+      "pre0": "Where the crate money went",
+      "top": "From crates and cosmetics, in the first year",
+      "ts": 44,
+      "pre": "$",
+      "to": 1,
+      "unit": "M+",
+      "dur": 0.5,
+      "sub": "into competitions"
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 52.291,
+   "dur": 8.73,
+   "cues": {
+    "es": 1.37,
+    "n": 2.95,
+    "L_p7_07": -0.0,
+    "E_p7_07": 7.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.291
+    ],
+    [
+     "roll",
+     52.691,
+     53.191
+    ],
+    [
+     "land",
+     53.191
+    ],
+    [
+     "whoosh1",
+     54.241
+    ],
+    [
+     "thud",
+     55.141
+    ],
+    [
+     "shimmer",
+     55.241
+    ]
+   ]
+  },
+  {
+   "name": "seventy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_gauge",
+      "at": 0,
+      "top": "By March 2017",
+      "steps": [
+       {
+        "to": 70,
+        "at": [
+         "n",
+         -0.3
+        ],
+        "dur": 1.0
+       }
+      ],
+      "unit": "%",
+      "label": "Bought extras",
+      "sub": "10.5 million copies sold by then",
+      "subAt": [
+       "c",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 106,
+    "flat": true
+   },
+   "start": 61.021,
+   "dur": 9.895,
+   "cues": {
+    "c": 2.82,
+    "n": 5.78,
+    "L_p7_08": -0.0,
+    "E_p7_08": 8.975
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     61.021
+    ],
+    [
+     "roll",
+     66.501,
+     67.501
+    ],
+    [
+     "land",
+     67.501
+    ]
+   ]
+  },
+  {
+   "name": "lic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "k_art3",
+      "at": 0,
+      "credit": "Rocket League \u00b7 Psyonix / Epic Games",
+      "label": "Licensed cars",
+      "sub": "Sold as paid extras",
+      "labAt": [
+       "l",
+       -0.1
+      ],
+      "b": 1.0,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "vig": 0.4
+     }
+    ],
+    "seed": 107,
+    "flat": true
+   },
+   "start": 70.916,
+   "dur": 8.95,
+   "cues": {
+    "l": 0.03,
+    "L_p7_08b": -0.0,
+    "E_p7_08b": 8.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08b"
+   ],
+   "snd": [
+    [
+     "paper",
+     70.916
+    ]
+   ]
+  },
+  {
+   "name": "pass",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_pass",
+      "at": 0,
+      "top": "September 2018 \u00b7 Rocket Pass",
+      "lanes": [
+       "Free",
+       "Premium"
+      ],
+      "sub": "Rewards unlocked by playing",
+      "subAt": [
+       "t",
+       -0.2
+      ],
+      "y": 330,
+      "items": [
+       {
+        "top": "Free",
+        "label": "Decal",
+        "icon": "decal",
+        "at": [
+         "rp",
+         -0.2
+        ]
+       },
+       {
+        "top": "Free",
+        "label": "Wheels",
+        "icon": "wheel",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "top": "Free",
+        "label": "Boost",
+        "icon": "boost",
+        "at": [
+         "t",
+         0.5
+        ]
+       },
+       {
+        "top": "Premium",
+        "label": "Topper",
+        "icon": "hat",
+        "c": "exotic",
+        "at": [
+         "paid",
+         -0.5
+        ]
+       },
+       {
+        "top": "Premium",
+        "label": "Car body",
+        "icon": "car",
+        "c": "exotic",
+        "at": [
+         "paid",
+         0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 108,
+    "flat": true
+   },
+   "start": 79.866,
+   "dur": 8.88,
+   "cues": {
+    "rp": 2.2,
+    "t": 3.46,
+    "paid": 6.3,
+    "L_p7_09": -0.0,
+    "E_p7_09": 7.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     79.866
+    ],
+    [
+     "tick",
+     81.866
+    ],
+    [
+     "tick",
+     83.126
+    ],
+    [
+     "tick",
+     83.826
+    ],
+    [
+     "tick",
+     85.666
+    ],
+    [
+     "tick",
+     86.466
+    ]
+   ]
+  },
+  {
+   "name": "gov",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_crate",
+      "at": 0,
+      "top": "Loot boxes",
+      "ts": 110,
+      "cx": 1380,
+      "notes": [
+       {
+        "text": "Governments had started to look hard",
+        "at": [
+         "gov",
+         -0.1
+        ],
+        "s": 54
+       }
+      ],
+      "keyAt": 99,
+      "openAt": 99
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 88.746,
+   "dur": 3.97,
+   "cues": {
+    "gov": 0.17,
+    "lb": 1.94,
+    "L_p7_10": -0.0,
+    "E_p7_10": 2.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     88.746
+    ],
+    [
+     "tick",
+     88.816
+    ],
+    [
+     "whoosh1",
+     187.746
+    ],
+    [
+     "lock",
+     187.746
+    ],
+    [
+     "ticks",
+     188.146,
+     12,
+     0.15
+    ],
+    [
+     "land",
+     190.246
+    ]
+   ]
+  },
+  {
+   "name": "bp",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_bp",
+      "at": 0,
+      "top": "December 2019\nCrates are removed",
+      "head": "Blueprint",
+      "notes": [
+       {
+        "text": "Shows exactly which item it builds",
+        "at": [
+         "which",
+         -0.3
+        ]
+       },
+       {
+        "text": "And what it will cost",
+        "at": [
+         "cost",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 110,
+    "flat": true
+   },
+   "start": 92.716,
+   "dur": 11.8,
+   "cues": {
+    "dec": 0.16,
+    "bp": 5.55,
+    "which": 7.57,
+    "cost": 9.78,
+    "L_p7_11": -0.0,
+    "E_p7_11": 10.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     92.716
+    ],
+    [
+     "tick",
+     99.986
+    ],
+    [
+     "tick",
+     102.196
+    ]
+   ]
+  },
+  {
+   "name": "sums",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_hud",
+      "at": 0,
+      "dim": 0.3,
+      "sb": {
+       "l": {
+        "name": "Opening crates",
+        "v": "Cheaper",
+        "at": [
+         "more",
+         0.4
+        ]
+       },
+       "r": {
+        "name": "Building blueprints",
+        "v": "Dearer",
+        "at": [
+         "more",
+         -0.2
+        ]
+       },
+       "clock": {
+        "text": "vs"
+       },
+       "w": 560,
+       "vs": 54
+      },
+      "chat": [
+       {
+        "name": "Players",
+        "text": "did the sums",
+        "at": [
+         "sums",
+         -0.3
+        ],
+        "s": 60
+       }
+      ],
+      "big": {
+       "at": [
+        "more",
+        -0.2
+       ],
+       "text": "It cost more",
+       "s": 190,
+       "glow": "#ff4055"
+      }
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 104.516,
+   "dur": 5.585,
+   "cues": {
+    "sums": 0.42,
+    "more": 2.65,
+    "L_p7_12": 0.0,
+    "E_p7_12": 4.665
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     104.516
+    ],
+    [
+     "tick",
+     107.566
+    ],
+    [
+     "tick",
+     106.966
+    ],
+    [
+     "tick",
+     104.636
+    ],
+    [
+     "tick",
+     106.966
+    ]
+   ]
+  },
+  {
+   "name": "half",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_bp",
+      "at": 0,
+      "top": "One week later",
+      "head": "Blueprint",
+      "to": 100,
+      "unit": "%",
+      "costLabel": "Price to build",
+      "costAt": 0.4,
+      "halfAt": [
+       "half",
+       -0.3
+      ],
+      "cutText": "Cut in half. The difference refunded"
+     }
+    ],
+    "seed": 112,
+    "flat": true
+   },
+   "start": 110.101,
+   "dur": 6.292,
+   "cues": {
+    "week": 0.21,
+    "half": 2.55,
+    "ref": 3.48,
+    "L_p7_13": -0.0,
+    "E_p7_13": 4.872
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     110.101
+    ],
+    [
+     "roll",
+     110.501,
+     111.901
+    ],
+    [
+     "land",
+     111.901
+    ],
+    [
+     "coin",
+     112.351
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.8,
+   "dur": 2.171,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_01.wav",
+   "text": "The prize money had to come from somewhere."
+  },
+  {
+   "id": "p7_02",
+   "start": 10.891,
+   "dur": 6.2,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_02.wav",
+   "text": "From the start, Psyonix had promised that nothing you could buy would make you better. Only different to look at."
+  },
+  {
+   "id": "p7_03",
+   "start": 18.011,
+   "dur": 5.24,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_03.wav",
+   "text": "In June 2016, matches began to drop cosmetic items, graded by rarity."
+  },
+  {
+   "id": "p7_04",
+   "start": 24.171,
+   "dur": 7.08,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_04.wav",
+   "text": "In September 2016 came crates. A locked box, earned by playing. To open it you bought a key."
+  },
+  {
+   "id": "p7_05",
+   "start": 31.751,
+   "dur": 1.88,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_05.wav",
+   "text": "What was inside was random."
+  },
+  {
+   "id": "p7_05b",
+   "start": 34.951,
+   "dur": 8.41,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_05b.wav",
+   "text": "Players could switch crate drops off. And items could not be sold for money on outside marketplaces. Psyonix wanted no part of skin gambling."
+  },
+  {
+   "id": "p7_06",
+   "start": 44.281,
+   "dur": 6.99,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_06.wav",
+   "text": "In the same update, players could trade items with each other. An economy grew up around painted wheels and rare decals."
+  },
+  {
+   "id": "p7_07",
+   "start": 52.291,
+   "dur": 7.81,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Psyonix said the money would support esports. More than 1 million dollars from crates and cosmetics went into competitions that first year."
+  },
+  {
+   "id": "p7_08",
+   "start": 61.021,
+   "dur": 8.975,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_08.wav",
+   "text": "By March 2017 the game had sold more than 10.5 million copies, and an estimated 70 percent of its players had bought extra content."
+  },
+  {
+   "id": "p7_08b",
+   "start": 70.916,
+   "dur": 8.03,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_08b.wav",
+   "text": "Licensed cars arrived as paid extras. A time machine from the movies. A superhero's car. A famous brand of toy cars."
+  },
+  {
+   "id": "p7_09",
+   "start": 79.866,
+   "dur": 7.96,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_09.wav",
+   "text": "In September 2018 it added the Rocket Pass: tiers of rewards, unlocked by playing, with a paid track on top."
+  },
+  {
+   "id": "p7_10",
+   "start": 88.746,
+   "dur": 2.95,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_10.wav",
+   "text": "But governments had started to look hard at loot boxes."
+  },
+  {
+   "id": "p7_11",
+   "start": 92.716,
+   "dur": 10.88,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_11.wav",
+   "text": "In December 2019, Psyonix removed crates altogether. In their place came blueprints. A blueprint showed exactly which item it would build, and what it would cost."
+  },
+  {
+   "id": "p7_12",
+   "start": 104.516,
+   "dur": 4.665,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_12.wav",
+   "text": "Players did the sums. Building from blueprints cost more than opening crates had."
+  },
+  {
+   "id": "p7_13",
+   "start": 110.101,
+   "dur": 4.872,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_13.wav",
+   "text": "Within a week, Psyonix cut the prices in half, and refunded the difference."
+  }
+ ],
+ "t0": 803.182
+}

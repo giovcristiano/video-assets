@@ -1,0 +1,169 @@
+# The Entire Story of Rocket League: script
+
+- `co01` On the 23rd of September 2020, a five-year-old game about cars hitting a ball became free to play.  _(S1)_
+- `co02` One day later, more than one million people were playing it at the same moment.  _(S1)_
+- `co03` It had been built in two years, for less than two million dollars.  _(S1 S2)_
+- `co04` Its makers had pitched the idea to publishers twice. Nobody wanted it.  _(S1 S3)_
+- `co05` The first version sold so poorly that the studio went back to working on other people's games.  _(S2)_
+- `co05b` It went on to reach more than fifty million players, and became an esport with millions of dollars in prizes.  _(S1 S5)_
+- `co06` And one of its own designers called its original title "the worst game name of all time".  _(S1)_
+- `co07` This is the entire story of Rocket League.  _()_
+- `co08` And it starts with a man who thought that making games for a living was an impossible dream.  _(S2)_
+- `p1_01` Dave Hagewood grew up in Charlotte, North Carolina. He started programming in 1983, at the age of eight, by changing the dialogue in a text adventure.  _(S2)_
+- `p1_02` In 1995 he dropped out of college to start a web hosting company, and then a second firm that built internet software.  _(S2)_
+- `p1_03` He ran them from Satellite Beach, Florida. In his spare time he modified video games, and he usually added vehicles.  _(S2)_
+- `p1_03b` He had bet heavily on the internet business, and the competition was fierce.  _(S2)_
+- `p1_04` In 2000 he and his web team set up a game studio. He named it Psyonix.  _(S2)_
+- `p1_04b` The name came from psionics, and his fascination with the powers of the human mind.  _(S2)_
+- `p1_05` The first game was a car combat game called Proteus. It was abandoned.  _(S2)_
+- `p1_06` The second was an action game about a vampire hunter. It grew too big for its budget, and it was shelved too.  _(S2)_
+- `p1_07` Between pitches, the team tried something small. They added vehicles to a shooter called Unreal Tournament 2003.  _(S2)_
+- `p1_07b` Hagewood felt the game was missing them. After a few weeks, the experiment looked better than the vampire game did.  _(S2)_
+- `p1_08` In December 2002, an executive at Epic Games, the company behind Unreal, phoned to ask how the vampire game was going.  _(S2)_
+- `p1_09` Hagewood told him about the vehicles instead.  _(S2)_
+- `p1_10` Epic asked for a demo at the Game Developers Conference in March 2003. Then it asked how fast the project could move.  _(S2)_
+- `p1_11` Psyonix worked through three weeks of crunch. Hagewood showed the result at Epic's offices, and Epic signed the studio on the spot.  _(S2)_
+- `p1_12` The mod became Onslaught, an official mode in Unreal Tournament 2004.  _(S1 S2)_
+- `p1_13` Hagewood moved the studio to Raleigh to be near Epic. Epic paid for the move.  _(S2)_
+- `p1_14` He gave up web hosting. Psyonix was now a company that made things drive.  _(S2)_
+- `p2_01` In Raleigh, Psyonix was mostly Hagewood and interns from nearby universities.  _(S2)_
+- `p2_02` It survived on contract work for Epic, helping with games such as Gears of War and Unreal Tournament 3.  _(S2)_
+- `p2_03` In 2006 the team designed a game of its own. It was called Track Addict: cars on platform courses, racing the clock.  _(S2)_
+- `p2_04` Microsoft agreed to release it on Xbox.  _(S2)_
+- `p2_05` Then, during development, somebody dropped a soccer ball into one of the levels.  _(S2)_
+- `p2_06` The team enjoyed it so much that they rebuilt the whole game around the ball.  _(S2)_
+- `p2_07` Hagewood told Microsoft about the change of direction. The two companies parted ways.  _(S2)_
+- `p2_08` The rocket was meant to be a simple speed boost. But with the physics engine, the cars could fly off the ground and around the arena.  _(S1)_
+- `p2_08b` The ball was far bigger than the cars. A match lasted five minutes. A second jump, in mid-air, let a car climb to meet it.  _(S4)_
+- `p2_09` Psyonix pitched it to publishers as soccer, but with rocket-powered cars. None of them were interested.  _(S1)_
+- `p2_10` So the studio published it alone, on the PlayStation 3, in October 2008, with almost no marketing.  _(S1 S4)_
+- `p2_10b` Europe got it in February 2009.  _(S4)_
+- `p2_11` It chose an unusually long name, hoping that would get attention.  _(S2)_
+- `p2_12` Supersonic Acrobatic Rocket-Powered Battle-Cars.  _(S4)_
+- `p2_13` It was downloaded more than two million times. Reviews were mixed.  _(S1 S4)_
+- `p2_13b` Even after the studio cut the price, it was not considered a success.  _(S1)_
+- `p2_14` It broke even, and that was all. Psyonix went back to contract work.  _(S2)_
+- `p3_01` In December 2009 the studio moved again, to San Diego.  _(S2)_
+- `p3_02` It had about fifty employees. Nearly all of them worked on other companies' games: Bulletstorm, Homefront, Mass Effect 3, XCOM.  _(S2)_
+- `p3_03` Hagewood kept a handful of people on a sequel to Battle-Cars. The game had a small fan base that would not let go of it.  _(S1 S2)_
+- `p3_04` In March 2011 Psyonix confirmed the sequel existed. It also said it was struggling to find a publisher, or the money to publish it alone.  _(S4)_
+- `p3_05` That year it pitched the idea to Electronic Arts. The pitch failed.  _(S1)_
+- `p3_02b` In 2012 it released a mobile shooter of its own, ARC Squadron.  _(S2)_
+- `p3_06` Full development began around 2013. The contract jobs paid for it.  _(S1)_
+- `p3_07` Hagewood thought the first game had been too hardcore. New players were crushed by skilled ones. So the pace was slowed.  _(S1)_
+- `p3_08` The frame rate went from thirty frames a second to sixty.  _(S1)_
+- `p3_08b` In Battle-Cars, very few players had ever gone online. So the sequel got a single-player season, built to push people towards real opponents.  _(S1)_
+- `p3_09` The team tried power-ups. They tried a grittier look. They tried an open world, where you drove from stadium to stadium.  _(S1)_
+- `p3_10` Then they threw all of it out, and stripped the game back to its core.  _(S1)_
+- `p3_10b` One thing they did keep working on was scale. The cars had to feel full-sized, not like radio-controlled toys.  _(S1)_
+- `p3_11` Battle-Cars had relied on players hosting matches themselves. This time Psyonix paid for dedicated servers.  _(S1)_
+- `p3_12` It planned to make the game free to play, built the systems for it, and then removed them. It would be sold, with cosmetic extras only.  _(S1)_
+- `p3_13` And it needed a shorter name. One that would fit in a digital store.  _(S1)_
+- `p3_13b` The design director, Corey Davis, later gave his verdict on the old one. The worst game name of all time.  _(S1)_
+- `p3_14` In February 2014, the sequel was announced as Rocket League.  _(S1)_
+- `p4_01` Rocket League was supposed to come out in November 2014. It missed the date.  _(S1)_
+- `p4_01b` The extra months went on matchmaking, servers, and the frame rate. Players tested alpha and beta versions along the way.  _(S1)_
+- `p4_02` Psyonix spent nothing on traditional marketing. It gave early copies to YouTube and Twitch streamers, and let the clips travel.  _(S1)_
+- `p4_03` The game launched on the 7th of July 2015, on PlayStation 4 and Windows.  _(S1)_
+- `p4_03b` July was quiet. The big releases it would have faced in November were months away.  _(S1)_
+- `p4_04` And on PlayStation, for subscribers to PlayStation Plus, it was free.  _(S1)_
+- `p4_05` Within a week, more than 183,000 people had played. The servers could not hold them.  _(S1)_
+- `p4_06` The team rewrote its network code while the game was live.  _(S1)_
+- `p4_06b` On the 11th of July, about 120,000 people were playing at the same time.  _(S1)_
+- `p4_07` By the end of July, it had been downloaded more than 5 million times.  _(S1)_
+- `p4_08` The giveaway alone accounted for an estimated 6 million downloads. The design director called it the best decision they had ever made.  _(S1)_
+- `p4_09` Because the people who got it free told the people who would pay. By August, one million copies had been sold on Steam.  _(S1)_
+- `p4_10` By the end of 2015 the game had grossed more than 50 million dollars.  _(S1)_
+- `p4_11` At The Game Awards that December, it won Best Independent Game, and Best Sports or Racing Game.  _(S1)_
+- `p4_11b` The following spring it won three BAFTA Games Awards: for multiplayer, for sports, and for family.  _(S1)_
+- `p4_11c` Free updates kept arriving. A hockey mode on ice. Then basketball.  _(S1)_
+- `p4_12` Within one year, it had brought in 110 million dollars. Psyonix's profits had multiplied by a hundred.  _(S1 S2)_
+- `p4_12b` By December 2016 the studio had grown to seventy people, and moved into two floors of a San Diego tower.  _(S2)_
+- `p4_13` A game that cost under 2 million dollars to make.  _(S1)_
+- `p5_01` Then Rocket League ran into a wall that had nothing to do with cars.  _()_
+- `p5_02` It reached Xbox One on the 17th of February 2016. But Xbox players could only play each other.  _(S1)_
+- `p5_03` Psyonix wanted one player base. Every platform, in the same match.  _(S1)_
+- `p5_04` In March 2016, Microsoft named Rocket League the first game in a new programme to open Xbox Live to other networks. By May, Xbox and Windows players were sharing a pitch.  _(S1)_
+- `p5_05` That left Sony.  _(S1)_
+- `p5_06` A Psyonix vice president said the technical work was finished. Cross-play with PlayStation could be switched on within a few hours of Sony saying yes.  _(S1)_
+- `p5_07` Sony did not say yes.  _(S1)_
+- `p5_07b` A PlayStation executive called it a commercial discussion between Sony and other stakeholders.  _(S1)_
+- `p5_08` The game arrived on Nintendo Switch on the 14th of November 2017. Nintendo had agreed to cross-play on the day it was asked.  _(S1)_
+- `p5_09` Microsoft took about a month. Psyonix said it asked Sony almost daily.  _(S1)_
+- `p5_09b` And Sony had its own numbers. It said Rocket League was the most downloaded game on the PlayStation Store in 2016.  _(S1)_
+- `p5_10` Meanwhile the game kept growing. 25 million players by January 2017. 40 million at the start of 2018. 50 million that September.  _(S1)_
+- `p5_10b` On an average day in early 2017, 1.1 million people played.  _(S1)_
+- `p5_11` Also in September 2018, under pressure over another game, Fortnite, Sony changed its position.  _(S1)_
+- `p5_12` In February 2019, PlayStation, Xbox, Switch and PC players could finally meet in one match.  _(S1)_
+- `p5_13` It had taken three years.  _(S1)_
+- `p6_01` Rocket League was easy to watch. Two goals, one ball, five minutes on the clock.  _(S4)_
+- `p6_02` Psyonix noticed how many people were watching it on Twitch. In March 2016 it announced a professional league: the Rocket League Championship Series.  _(S1 S5)_
+- `p6_03` The first season paid out 55,000 dollars. It was won by a team called iBUYPOWER Cosmic.  _(S5)_
+- `p6_04` The second season: 125,000 dollars. The third: 300,000.  _(S5)_
+- `p6_05` In July 2017 a Rocket League tournament was played at the Summer X Games, with the final streamed on ESPN3.  _(S1)_
+- `p6_05b` That summer, NBC Sports ran a tournament of its own, with 100,000 dollars in prizes.  _(S1)_
+- `p6_06` In June 2018, the season five world championship came to the Copper Box Arena in London.  _(S6)_
+- `p6_07` The final was Dignitas, whose players were the reigning champions, against NRG. It went to a seventh game.  _(S6)_
+- `p6_08` In the last seconds, Dignitas scored. It looked like the title.  _(S6)_
+- `p6_09` But in Rocket League, the match does not end when the clock reaches zero. It ends when the ball touches the ground.  _(S7)_
+- `p6_10` The ball stayed up. And after time had expired, an NRG rookie who played as jstn put it in the net.  _(S6)_
+- `p6_11` Overtime. Dignitas won it anyway, and took the 100,000 dollar first prize.  _(S6)_
+- `p6_12` But the goal at zero seconds is the one people still replay.  _(S6)_
+- `p6_13` That September, the season six prize pool reached 1 million dollars.  _(S5)_
+- `p6_13b` And in December 2019, in Madrid, NRG and jstn won the world championship they had missed by one overtime.  _(S17)_
+- `p6_14` In 2020 the world championship was cancelled by the pandemic. When the series returned in full, in 2021, the prize pool was 6 million.  _(S5)_
+- `p7_01` The prize money had to come from somewhere.  _(S1)_
+- `p7_02` From the start, Psyonix had promised that nothing you could buy would make you better. Only different to look at.  _(S1)_
+- `p7_03` In June 2016, matches began to drop cosmetic items, graded by rarity.  _(S1)_
+- `p7_04` In September 2016 came crates. A locked box, earned by playing. To open it you bought a key.  _(S1)_
+- `p7_05` What was inside was random.  _(S1)_
+- `p7_05b` Players could switch crate drops off. And items could not be sold for money on outside marketplaces. Psyonix wanted no part of skin gambling.  _(S1)_
+- `p7_06` In the same update, players could trade items with each other. An economy grew up around painted wheels and rare decals.  _(S1)_
+- `p7_07` Psyonix said the money would support esports. More than 1 million dollars from crates and cosmetics went into competitions that first year.  _(S1)_
+- `p7_08` By March 2017 the game had sold more than 10.5 million copies, and an estimated 70 percent of its players had bought extra content.  _(S1)_
+- `p7_08b` Licensed cars arrived as paid extras. A time machine from the movies. A superhero's car. A famous brand of toy cars.  _(S1)_
+- `p7_09` In September 2018 it added the Rocket Pass: tiers of rewards, unlocked by playing, with a paid track on top.  _(S1)_
+- `p7_10` But governments had started to look hard at loot boxes.  _(S1)_
+- `p7_11` In December 2019, Psyonix removed crates altogether. In their place came blueprints. A blueprint showed exactly which item it would build, and what it would cost.  _(S1)_
+- `p7_12` Players did the sums. Building from blueprints cost more than opening crates had.  _(S1)_
+- `p7_13` Within a week, Psyonix cut the prices in half, and refunded the difference.  _(S1)_
+- `p8_01` On the 1st of May 2019, Psyonix was sold.  _(S2)_
+- `p8_02` The buyer was Epic Games. The company that had hired Dave Hagewood to put vehicles into Unreal Tournament, sixteen years earlier.  _(S2)_
+- `p8_03` The price was not disclosed. Psyonix had 132 employees.  _(S2)_
+- `p8_03b` With his share, Hagewood bought a superyacht, 56 metres long.  _(S2)_
+- `p8_04` Epic ran its own store, a rival to Steam. On Steam, the game was hit with a wave of angry reviews.  _(S1)_
+- `p8_05` In January 2020, Psyonix said it would end online support for Mac and Linux.  _(S1)_
+- `p8_06` Then, on the 23rd of September 2020, Rocket League went free to play on every platform.  _(S1)_
+- `p8_07` On PC it moved to the Epic Games Store. People who already owned it on Steam could keep playing there. Nobody new could get it.  _(S1)_
+- `p8_07b` Console players no longer needed a paid subscription to play online.  _(S1)_
+- `p8_08` The ranked ladder grew a new top step. Above Grand Champion: Supersonic Legend.  _(S8)_
+- `p8_09` One day after the switch, more than 1 million people were playing at once.  _(S1)_
+- `p8_10` In November 2021 came a mobile spin-off, Rocket League Sideswipe.  _(S2 S9)_
+- `p8_11` Then, in October 2023, Psyonix announced that player-to-player trading would be removed.  _(S10)_
+- `p8_12` The reason it gave was Epic's approach to cosmetics. In Epic's games, items are not tradable.  _(S10)_
+- `p8_13` A petition against the change gathered nearly 10,000 signatures.  _(S10)_
+- `p8_14` On the 5th of December 2023, trading was switched off.  _(S10)_
+- `p8_15` Three days later, Epic launched Rocket Racing, a racing game made by Psyonix, inside Fortnite. Cars could now cross between the two.  _(S11)_
+- `p8_15b` And from 2024, the championship series was run by an outside organiser, BLAST.  _(S5)_
+- `p9_01` For most of its history, the world title belonged to Europe or North America.  _(S5)_
+- `p9_02` In 2025 a team from the Middle East, Team Falcons, won one of the season's two Majors. It was the region's first international title.  _(S5)_
+- `p9_03` That September, in Lyon, the Falcons reached the world final. They lost it, four games to one, to NRG, in front of nearly 10,000 fans.  _(S12)_
+- `p9_03b` It was the first world title for a North American team since 2019.  _(S12)_
+- `p9_04` In March 2026, Epic announced that Rocket Racing would be discontinued.  _(S11)_
+- `p9_05` It shut down on the 1st of October 2026, after less than three years.  _(S11)_
+- `p9_05b` The cars players had bought there stayed in their garages.  _(S11)_
+- `p9_06` But in May 2026, at the Paris Major, the French team Karmine Corp won in front of a home crowd.  _(S13)_
+- `p9_07` And at the same event, Psyonix showed a trailer. Rocket League, rebuilt on Unreal Engine 6.  _(S14)_
+- `p9_08` The game had run on Unreal Engine 3 since 2015. No release date was given.  _(S1 S14)_
+- `p9_08b` Eleven years of seasons, items and ranks sit on that old engine. Moving them is the job ahead.  _(S14)_
+- `p9_09` In June 2026, for the summer of the World Cup, the game let players compete for their countries on a live global leaderboard.  _(S15)_
+- `p9_10` And on the 20th of September 2026, in Fort Worth, Texas, the Falcons were back in the world final.  _(S16)_
+- `p9_11` They beat Spacestation Gaming four games to nil.  _(S16)_
+- `p9_12` It was the first world title won by a team from outside Europe and North America.  _(S5)_
+- `p9_13` First prize was 300,000 dollars, from a pool of 1.2 million.  _(S16)_
+- `p9_14` It began when somebody dropped a ball into a level full of cars.  _(S2)_
+- `p9_15` Publishers passed on it. The first version barely broke even.  _(S1 S2)_
+- `p9_16` The second was given away, and it made its studio a hundred times richer.  _(S1 S2)_
+- `p9_17` The rules have not changed since. Two goals. One ball. Five minutes.  _(S4)_
+- `p9_18` And the match is not over until the ball hits the ground.  _(S7)_
+- `p9_19` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_
