@@ -54,7 +54,7 @@ P1 = [
    els=[P('ipadevent', 0), P('iphone6s', ['phone', -.5]),
         Z('cr_phone', at=['up', -.5], src='ls_orig', pos='50% 50%', title='Made for a phone', sub='Held upright, in one hand', subAt=['one', -.4], bar={'at': ['up', -.2]})]),
  B('team', ['p1_11'], cues={'small': 'small', 'conf': 'conference', 'n': '16 people'},
-   els=[P('gdc', 0), Z('cr_board', at=['conf', -.2], title='The Clash Royale team', top='As told to a conference, March 2017', w=1100, rows=[{'icon': 'crown', 'name': 'People on the team', 'val': '16', 'vs': 80, 'at': ['n', -.3], 'hl': ['n', 0]}])]),
+   els=[P('gdc', 0), Z('cr_board', at=['conf', -.2], title='The Clash Royale team', top='As told to a conference, March 2017', w=1100, rows=[{'icon': 'trophy', 'name': 'Told by one of its designers', 'sub': 'A year after launch', 'at': ['conf', .1]}, {'icon': 'crown', 'name': 'People on the team', 'val': '16', 'vs': 80, 'at': ['n', -.3], 'hl': ['n', 0]}])]),
  B('know', ['p1_12'], post=.9, cues={'duel': 'a duel', 'deck': 'deck of cards', 'king': 'a king', 'play': 'play it'},
    els=[Z('cr_deck', at=0, title='What they had', cols=4, w=210, cards=[dict(KN, at=['duel', -.2]), dict(AR_, at=['duel', 0]), dict(GI, at=['deck', -.3]), dict(MU, at=['deck', -.15]), dict(PR, at=['deck', 0]), dict(BOM, at=['deck', .15]), dict(GOB, at=['deck', .3]), dict(k='s_c_king', rar='ch', at=['king', -.2], glowAt=['king', 0])], foot='Would anyone play it?', footAt=['play', -.8])]),
 ]
@@ -95,7 +95,7 @@ P2 = [
    els=[P('ka_bday4', 0, zoom=[1.1, 1.0]),
         Z('cr_result', at=['d', -.4], title='2 March 2016', top='About eight weeks after the test began', who='Released worldwide', subAt=['ww', -.5], crowns=[['ww', -.3], ['ww', -.1], ['ww', .1]])]),
  B('leg', ['p2_16'], cues={'six': 'six more', 'new': 'new kind', 'leg': 'legendary'},
-   els=[Z('cr_deck', at=0, title='Added at launch', cols=3, w=250, cards=[dict(PRI, at=['leg', -.3], glowAt=['leg', 0], name='Princess'), dict(ICE, at=['leg', -.15], glowAt=['leg', .1], name='Ice Wizard'), dict(k='s_c_minipekka', rar='r', cost=4, at=['six', -.2], name='One of six new cards')], foot='A new kind of card: the legendary', footAt=['new', -.2])]),
+   els=[Z('cr_deck', at=0, title='Added at launch', cols=3, w=250, cards=[dict(k='s_c_minipekka', rar='r', cost=4, at=.2, name='One of six new cards'), dict(PRI, at=['six', .3], glowAt=['leg', 0], name='Princess'), dict(ICE, at=['six', .5], glowAt=['leg', .1], name='Ice Wizard')], foot='A new kind of card: the legendary', footAt=['new', -.2])]),
  B('top', ['p2_17'], cues={'rel': 'At release', 'dl': 'most downloaded', 'top': 'top earning', 'us': 'American'},
    els=[P('phones5', 0), Z('cr_board', at=['dl', -.4], title='App Store, United States', top='At release, March 2016', w=1200, rows=[{'rank': 1, 'sp': 's_logo', 'name': 'Most downloaded app', 'sub': 'Clash Royale', 'at': ['dl', -.2], 'hl': ['dl', 0]}, {'rank': 1, 'sp': 's_logo', 'name': 'Top earning app', 'sub': 'Clash Royale', 'at': ['top', -.2], 'hl': ['top', 0]}])]),
  B('ten', ['p2_18'], post=.9, cues={'lead': 'game lead', 'ten': 'last ten', 'seven': 'seven', 'two': 'two more', 'one': 'Only one'},

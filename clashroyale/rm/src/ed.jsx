@@ -2,7 +2,7 @@
 // The grammar of the approved film: ONE real thing per frame, centred and calm, on a soft dark stage. A real photograph filling the frame, a capture of a real
 // page on a paper card with a highlighter, a date or a number set in type, a person's photograph with a name. Nothing in this file draws an object.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, staticFile, OffthreadVideo, Sequence, useVideoConfig} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import SHOTS from './shots.json';
 import {TH} from './edtheme.js';
@@ -129,7 +129,21 @@ const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 // a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
 const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
 
-export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+// real game footage (rm/public/a/vid/<src>.mp4: cut and conformed on the box to 1920x1080, constant 30 fps, h264, by h1/clips.py), muted under the narration.
+// A wide clip fills the frame. A vertical or small one was laid over a blurred copy of itself by clips.py; e.box = [x, y, w, h] is where the sharp picture sits, and a phone body (or a plain frame) is drawn round it.
+const ZVid = ({t, c, e, sd = 8}) => { const {fps} = useVideoConfig(); const at = A(c, e.at, 0); if (t < at) return null; const o = seg(t, at, at + (e.fade ?? .2)); const la = A(c, e.labAt, at + .4); const bx = e.box;
+  return <AbsoluteFill style={{opacity: o, background: '#000'}}>
+    <Sequence from={Math.round(at * fps)} layout="none"><OffthreadVideo muted src={staticFile(`a/vid/${e.src}.mp4`)} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover', filter: e.b != null ? `brightness(${e.b})` : undefined}}/></Sequence>
+    {bx && (e.phone ? <div style={{position: 'absolute', left: bx[0] - 16, top: bx[1] - 16, width: bx[2] + 32, height: bx[3] + 32, borderRadius: 58, border: '16px solid #0c0d10', boxSizing: 'border-box', boxShadow: '0 0 0 3px #3a3d45, 0 40px 90px rgba(0,0,0,.7), inset 0 0 0 2px rgba(255,255,255,.08)'}}>
+        <div style={{position: 'absolute', left: '50%', top: 10, width: 120, height: 26, marginLeft: -60, borderRadius: 14, background: '#0c0d10'}}/></div>
+      : <div style={{position: 'absolute', left: bx[0] - 6, top: bx[1] - 6, width: bx[2] + 12, height: bx[3] + 12, borderRadius: 10, border: '6px solid rgba(255,255,255,.92)', boxSizing: 'border-box', boxShadow: '0 30px 80px rgba(0,0,0,.65)'}}/>)}
+    {!bx && <AbsoluteFill style={{background: `radial-gradient(ellipse 85% 82% at 50% 48%, rgba(6,6,7,0) 55%, rgba(6,6,7,${e.vig ?? .4}) 100%)`}}/>}
+    {e.label && e.ly == null && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.78) 0%, rgba(6,6,7,.34) 24%, rgba(6,6,7,0) 46%)'}}/>}
+    {e.label && <div style={{position: 'absolute', left: e.lx ?? 120, ...(e.ly != null ? {top: e.ly} : {bottom: 110}), ...up_(t, la)}}><Tx s={e.ls || 58} w={600} style={{textShadow: '0 2px 24px rgba(0,0,0,.9)'}}>{e.label}</Tx>
+      {e.sub && <Tx s={32} c={'rgba(255,255,255,.8)'} style={{marginTop: 10, textShadow: '0 2px 16px rgba(0,0,0,.9)'}}>{e.sub}</Tx>}</div>}
+    {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20, ...fin(t, at + .3, .4)}}><Tx s={15} c={'rgba(255,255,255,.6)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.credit}</Tx></div>}
+  </AbsoluteFill>; };
+export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zvid: ZVid, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;

@@ -7,4 +7,5 @@ s = open('build_a.py').read() + (open('build_b.py').read() if __import__('os').p
 ns = sorted(int(n) for n in re.findall(r'^P(\d) = \[', s, re.M))
 print('PARTS = {0: COLD, ' + ', '.join(f'{n}: P{n}' for n in ns) + '}')
 PY
+echo 'import footage; footage.apply(PARTS)'
 cat build_tail.py; } > build.py

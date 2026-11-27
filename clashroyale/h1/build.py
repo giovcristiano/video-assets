@@ -96,7 +96,7 @@ P1 = [
    els=[P('ipadevent', 0), P('iphone6s', ['phone', -.5]),
         Z('cr_phone', at=['up', -.5], src='ls_orig', pos='50% 50%', title='Made for a phone', sub='Held upright, in one hand', subAt=['one', -.4], bar={'at': ['up', -.2]})]),
  B('team', ['p1_11'], cues={'small': 'small', 'conf': 'conference', 'n': '16 people'},
-   els=[P('gdc', 0), Z('cr_board', at=['conf', -.2], title='The Clash Royale team', top='As told to a conference, March 2017', w=1100, rows=[{'icon': 'crown', 'name': 'People on the team', 'val': '16', 'vs': 80, 'at': ['n', -.3], 'hl': ['n', 0]}])]),
+   els=[P('gdc', 0), Z('cr_board', at=['conf', -.2], title='The Clash Royale team', top='As told to a conference, March 2017', w=1100, rows=[{'icon': 'trophy', 'name': 'Told by one of its designers', 'sub': 'A year after launch', 'at': ['conf', .1]}, {'icon': 'crown', 'name': 'People on the team', 'val': '16', 'vs': 80, 'at': ['n', -.3], 'hl': ['n', 0]}])]),
  B('know', ['p1_12'], post=.9, cues={'duel': 'a duel', 'deck': 'deck of cards', 'king': 'a king', 'play': 'play it'},
    els=[Z('cr_deck', at=0, title='What they had', cols=4, w=210, cards=[dict(KN, at=['duel', -.2]), dict(AR_, at=['duel', 0]), dict(GI, at=['deck', -.3]), dict(MU, at=['deck', -.15]), dict(PR, at=['deck', 0]), dict(BOM, at=['deck', .15]), dict(GOB, at=['deck', .3]), dict(k='s_c_king', rar='ch', at=['king', -.2], glowAt=['king', 0])], foot='Would anyone play it?', footAt=['play', -.8])]),
 ]
@@ -137,7 +137,7 @@ P2 = [
    els=[P('ka_bday4', 0, zoom=[1.1, 1.0]),
         Z('cr_result', at=['d', -.4], title='2 March 2016', top='About eight weeks after the test began', who='Released worldwide', subAt=['ww', -.5], crowns=[['ww', -.3], ['ww', -.1], ['ww', .1]])]),
  B('leg', ['p2_16'], cues={'six': 'six more', 'new': 'new kind', 'leg': 'legendary'},
-   els=[Z('cr_deck', at=0, title='Added at launch', cols=3, w=250, cards=[dict(PRI, at=['leg', -.3], glowAt=['leg', 0], name='Princess'), dict(ICE, at=['leg', -.15], glowAt=['leg', .1], name='Ice Wizard'), dict(k='s_c_minipekka', rar='r', cost=4, at=['six', -.2], name='One of six new cards')], foot='A new kind of card: the legendary', footAt=['new', -.2])]),
+   els=[Z('cr_deck', at=0, title='Added at launch', cols=3, w=250, cards=[dict(k='s_c_minipekka', rar='r', cost=4, at=.2, name='One of six new cards'), dict(PRI, at=['six', .3], glowAt=['leg', 0], name='Princess'), dict(ICE, at=['six', .5], glowAt=['leg', .1], name='Ice Wizard')], foot='A new kind of card: the legendary', footAt=['new', -.2])]),
  B('top', ['p2_17'], cues={'rel': 'At release', 'dl': 'most downloaded', 'top': 'top earning', 'us': 'American'},
    els=[P('phones5', 0), Z('cr_board', at=['dl', -.4], title='App Store, United States', top='At release, March 2016', w=1200, rows=[{'rank': 1, 'sp': 's_logo', 'name': 'Most downloaded app', 'sub': 'Clash Royale', 'at': ['dl', -.2], 'hl': ['dl', 0]}, {'rank': 1, 'sp': 's_logo', 'name': 'Top earning app', 'sub': 'Clash Royale', 'at': ['top', -.2], 'hl': ['top', 0]}])]),
  B('ten', ['p2_18'], post=.9, cues={'lead': 'game lead', 'ten': 'last ten', 'seven': 'seven', 'two': 'two more', 'one': 'Only one'},
@@ -220,7 +220,7 @@ P5 = [
         ARENA(at=['fall', -.5], hand=None, next=None, hud=False, dim=.2, tw={'bk': {'hp': 'Player spending', 'frac': 1, 'hitAt': ['fall', -.2], 'hitTo': .3, 'hitDur': 4.5}, 'bl': {'hp': False, 'fallAt': ['kept', 0]}, 'br': {'hp': False}}, tips=[{'text': 'After 2017', 'x': 960, 'y': 250, 'at': ['fall', -.4], 'out': L('p5_02', 0), 'tail': None}],
               banner=[{'text': 'The grind', 'at': ['grind', -.2], 'out': 99, 's': 170, 'y': 240}])]),
  B('level', ['p5_03', 'p5_04'], cues={'lvl': 'a level', 'ten': '10 percent', 'raise': 'raise a level', 'copies': 'copies', 'gold': 'gold', 'more': 'costs more'},
-   els=[Z('cr_card', at=0, card='s_c_knight', rar='c', cost=3, name='Knight', kind='Common', lvl=1, lvls=[{'at': ['lvl', .2], 'lvl': 2}, {'at': ['ten', -.2], 'lvl': 3}, {'at': ['raise', .1], 'lvl': 4}, {'at': ['more', -.2], 'lvl': 5}, {'at': ['more', .5], 'lvl': 6}],
+   els=[Z('cr_card', at=0, card='s_c_knight', rar='c', cost=3, name='Knight', kind='Common', lvl=1, cap='Every card has a level', capAt=.2, lvls=[{'at': ['lvl', .2], 'lvl': 2}, {'at': ['ten', -.2], 'lvl': 3}, {'at': ['raise', .1], 'lvl': 4}, {'at': ['more', -.2], 'lvl': 5}, {'at': ['more', .5], 'lvl': 6}],
           stats=[{'label': 'Each level', 'text': 'About 10% stronger', 'icon': 'trophy', 'at': ['ten', -.3]}, {'label': 'To upgrade, you need', 'text': 'Copies of the card', 'sp': 's_wild', 'at': ['copies', -.2]}, {'label': 'And', 'text': 'Gold', 'icon': 'coin', 'at': ['gold', -.2]}], btn={'text': 'Upgrade', 'at': ['more', -.6], 'pressAt': ['more', -.2], 'note': 'Each level costs more'})]),
  B('hard', ['p5_05'], cues={'years': 'years', 'money': 'money', 'hits': 'hits harder'},
    els=[ARENA(at=0, hand=None, next=None, hud=False, zoom=[1.05, 1.1], drops=[dict(KN, side='b', u=.2, v=.74, at=-1, to=[.2, .56], walk=3.2, label='Level 9', out=['hits', .5]), dict(KN, side='r', u=.2, v=.26, at=-1, to=[.2, .47], walk=3.2, label='Level 13')],
@@ -293,7 +293,7 @@ P7 = [
    els=[P('ls_shock', 0, pos='50% 30%', b=.6), Z('cr_emote', at=.1, veil=.3, items=[{'k': 's_em_grr', 'x': 170, 'y': 170, 's': 260, 'at': .2}, {'k': 's_em_sweat', 'x': 620, 'y': 500, 's': 270, 'name': 'Supercell, within two weeks', 'text': 'Exchange rates changed', 'ts': 54, 'at': ['ch', -.9]}])]),
  B('double', ['p7_06'], cues={'sec': 'second story', 'est': 'estimate', 'dbl': 'doubled', 'a': '250,000', 'b': '500,000'},
    els=[P('ka_exe', 0),
-        Z('cr_towers', at=['est', -.4], title='Daily revenue', top="One analyst's estimate", H=430, bw=220, items=[{'label': 'Before evolutions', 'val': '$250,000', 'frac': .5, 'c': 'grey', 'at': ['a', -.4]}, {'label': 'After', 'val': '$500,000', 'frac': 1, 'c': 'gold', 'at': ['b', -.4], 'hl': ['b', 0], 'dur': 1.2}])]),
+        Z('cr_towers', at=['est', -.4], title='Daily revenue', top="One analyst's estimate", H=430, bw=220, items=[{'label': 'Before evolutions', 'val': '$250,000', 'frac': .5, 'c': 'grey', 'at': ['est', -.2]}, {'label': 'After', 'val': '$500,000', 'frac': 1, 'c': 'gold', 'at': ['b', -.4], 'hl': ['b', 0], 'dur': 1.2}])]),
  B('viral', ['p7_07', 'p7_08'], cues={'exc': 'exciting again', 'viral': 'viral spikes', 'sped': 'sped up', 'three': 'three new', 'month': 'one a month', 'sev': 'several'},
    els=[P('ka_archer', 0), P('ka_ram', ['viral', -.6]), P('ka_gbarrel', ['sped', -.5]),
         Z('cr_road', at=['three', -.5], title='The team sped up', tone='purple', f0=0, go=[{'at': ['month', -.2], 'i': 1}, {'at': ['sev', -.2], 'i': 2}], stops=[{'card': 's_e_skel', 'rar': 'evo', 'label': '2022', 'sub': 'Three new things in a year'}, {'card': 's_e_fire', 'rar': 'evo', 'label': 'Then', 'sub': 'One a month'}, {'card': 's_e_rgiant', 'rar': 'evo', 'label': 'And then', 'sub': 'Several a month'}])]),
@@ -336,7 +336,7 @@ P8 = [
    els=[Z('cr_chest', at=0, title='July 2025', one={'k': 's_ch_legend', 'at': .05, 'shakeAt': .1, 'openAt': ['n', -.3], 'w': 380, 'y': 170, 'items': [{'top': 'Player spending', 'pre': '$', 'to': 77, 'unit': 'M', 'dur': .8, 's': 120, 'c': 'gold'}, {'top': 'On a year earlier', 'text': 'Up 251%', 's': 110, 'c': 'purple', 'at': ['up', -.4]}]}),
         Z('cr_elixir', at=['share', -.6], title="Everything players spent on Supercell's games", bar={'at': ['share', -.3], 'frac': .45, 'label': 'Clash Royale: 45%', 'rest': 'All the other games'})]),
  B('dl', ['p8_12'], cues={'six': 'six months', 'a': '500,000', 'b': '3 million'},
-   els=[P('players2', 0), Z('cr_towers', at=['a', -.7], title='Downloads per month', H=430, bw=220, items=[{'label': 'Before', 'val': 'About 500,000', 'frac': .167, 'c': 'grey', 'at': ['a', -.4]}, {'label': 'Six months later', 'val': 'About 3 million', 'frac': 1, 'c': 'gold', 'at': ['b', -.4], 'hl': ['b', 0], 'dur': 1.2}])]),
+   els=[P('players2', 0), Z('cr_towers', at=['a', -.7], title='Downloads per month', H=430, bw=220, items=[{'label': 'Before', 'val': 'About 500,000', 'frac': .167, 'c': 'grey', 'at': ['a', -.65]}, {'label': 'Six months later', 'val': 'About 3 million', 'frac': 1, 'c': 'gold', 'at': ['b', -.4], 'hl': ['b', 0], 'dur': 1.2}])]),
  B('sept', ['p8_13'], cues={'sep': 'September 2025', 'n': '98 million', 'third': 'third best', 'two': 'first two'},
    els=[Z('cr_board', at=0, title="The best months in the game's history", top='AppMagic, latest estimate', w=1250, rows=[{'rank': 1, 'sp': 's_ch_legend', 'name': 'March 2016', 'sub': 'Its first month', 'at': .3}, {'rank': 2, 'sp': 's_ch_gold', 'name': 'April 2016', 'sub': 'Its second', 'at': .5}, {'rank': 3, 'sp': 's_ch_silver', 'name': 'September 2025', 'val': 'About $98M', 'at': ['sep', -.2], 'hl': ['third', -.2]}])]),
  B('year', ['p8_14', 'p8_14b'], cues={'n': '647 million', 'up': '149 percent', 'best': 'best year since', 'half': 'more than half', 'top': 'top earner', 'eight': 'eight years'},
@@ -405,6 +405,7 @@ P9 = [
         Z('zwords', at=1.5, text='', by="This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy", dy=470, byAt=1.5)]),
 ]
 PARTS = {0: COLD, 1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
+import footage; footage.apply(PARTS)
 def parts_js():
     have_ = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('rs_p') and f.endswith('.json')), key=lambda s: (len(s), s)); t0 = 0.
     for n in have_:
@@ -441,4 +442,4 @@ if __name__ == '__main__':
         used = [l for n in sorted(PARTS) for s in PARTS[n] for l in s['vo']]; allv = [l for _, l, _ in json.load(open(f'{ROOT}/tts/vo.json'))]
         assert used == allv, ('lines out of order or missing', [l for l in allv if l not in used], [l for l in used if used.count(l) > 1], next(((a, b) for a, b in zip(used, allv) if a != b), None))
     for a in args: build(PARTS[a], f'rs_p{a}', quiet=bool(os.environ.get('QUIET')))
-    parts_js(); check_assets(); report()
+    parts_js(); check_assets(); report(); footage.report()

@@ -34,4 +34,4 @@ if __name__ == '__main__':
         used = [l for n in sorted(PARTS) for s in PARTS[n] for l in s['vo']]; allv = [l for _, l, _ in json.load(open(f'{ROOT}/tts/vo.json'))]
         assert used == allv, ('lines out of order or missing', [l for l in allv if l not in used], [l for l in used if used.count(l) > 1], next(((a, b) for a, b in zip(used, allv) if a != b), None))
     for a in args: build(PARTS[a], f'rs_p{a}', quiet=bool(os.environ.get('QUIET')))
-    parts_js(); check_assets(); report()
+    parts_js(); check_assets(); report(); footage.report()
