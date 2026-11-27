@@ -23,8 +23,21 @@
    "props": {
     "els": [
      {
-      "k": "cc_timer",
+      "k": "cc_video",
+      "src": "bye_a",
       "at": 0,
+      "title": "2017",
+      "out": [
+       "five",
+       -0.5
+      ]
+     },
+     {
+      "k": "cc_timer",
+      "at": [
+       "five",
+       -0.5
+      ],
       "sp": "s_th11",
       "w": 340,
       "title": "2017",
@@ -68,6 +81,10 @@
      7.8
     ],
     [
+     "ui",
+     10.16
+    ],
+    [
      "tick",
      10.46
     ]
@@ -79,10 +96,9 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls2017",
+      "k": "cc_video",
+      "src": "boat_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "22 May 2017",
       "sub": "A broken boat on the shore of the village",
       "labAt": [
@@ -94,38 +110,36 @@
        -0.4
       ],
       "out": [
-       "bb",
-       -0.5
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+       "L_p6_03",
+       -0.2
+      ]
      },
      {
-      "k": "zphoto",
-      "src": "ls_bb2",
+      "k": "cc_video",
+      "src": "bb_a",
+      "at": [
+       "L_p6_03",
+       -0.2
+      ],
+      "out": [
+       "bb",
+       -0.5
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "bb_b",
       "at": [
        "bb",
        -0.5
       ],
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "The Builder Base",
       "sub": "A second village, across the sea",
+      "ss": 1.0,
       "labAt": [
        "bb",
        -0.2
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      }
     ],
     "seed": 76,
@@ -150,12 +164,16 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      15.455
     ],
     [
-     "paper",
-     25.065
+     "ui",
+     21.835
+    ],
+    [
+     "ui",
+     25.265
     ]
    ]
   },
@@ -165,78 +183,28 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
+      "k": "cc_video",
+      "src": "bb_c",
       "at": 0,
-      "night": true,
       "title": "A game inside the game",
       "titleAt": [
        "g",
        -0.2
       ],
-      "sub": "Live battles between two players",
-      "subAt": [
+      "out": [
        "live",
-       -0.3
-      ],
-      "walls": {
-       "r": 4,
-       "at": [
-        "b",
-        0
-       ],
-       "per": 0.012
-      },
-      "items": [
-       {
-        "sp": "s_bh",
-        "i": 0,
-        "j": 0,
-        "w": 250,
-        "at": 0,
-        "label": "Builder Hall"
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 0,
-        "w": 100,
-        "at": [
-         "b",
-         -0.2
-        ]
-       },
-       {
-        "sp": "s_archer",
-        "i": 0,
-        "j": 3,
-        "w": 80,
-        "at": [
-         "b",
-         0
-        ]
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -3,
-        "j": 0,
-        "w": 100,
-        "at": [
-         "b",
-         0.2
-        ]
-       },
-       {
-        "sp": "s_camp",
-        "i": -4,
-        "j": -4,
-        "w": 170,
-        "at": [
-         "t",
-         -0.2
-        ],
-        "label": "Its own troops"
-       }
+       -0.4
       ]
+     },
+     {
+      "k": "cc_video",
+      "src": "bb_d",
+      "at": [
+       "live",
+       -0.4
+      ],
+      "label": "Live battles between two players",
+      "ls": 50
      }
     ],
     "seed": 77,
@@ -262,28 +230,8 @@
      28.095
     ],
     [
-     "tick",
-     30.455
-    ],
-    [
-     "pop",
-     28.095
-    ],
-    [
-     "pop",
-     30.255
-    ],
-    [
-     "pop",
-     30.455
-    ],
-    [
-     "pop",
-     30.655
-    ],
-    [
-     "pop",
-     31.325
+     "ui",
+     32.075
     ]
    ]
   },
@@ -293,49 +241,60 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
+      "k": "cc_video",
+      "src": "cg_a",
       "at": 0,
-      "cx": 640,
-      "cy": 560,
-      "sc": 1.15,
       "title": "December 2017",
-      "items": [
+      "out": [
+       "L_p6_05b",
+       -0.2
+      ],
+      "caps": [
        {
-        "sp": "s_th11",
-        "i": 2,
-        "j": -7,
-        "w": 200,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_games",
-        "i": -3,
-        "j": -1,
-        "w": 430,
-        "at": 0.3,
-        "labAt": [
+        "at": [
          "cg",
          -0.2
         ],
-        "label": "Clan Games",
+        "text": "Clan Games",
         "sub": "A whole clan works through tasks together",
-        "ls": 40
-       },
+        "c": "#ffe45c"
+       }
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "mi_a",
+      "at": [
+       "L_p6_05b",
+       -0.2
+      ],
+      "out": [
+       "L_p6_06",
+       -0.2
+      ],
+      "caps": [
        {
-        "sp": "s_magic",
-        "i": 4,
-        "j": 1,
-        "w": 150,
         "at": [
          "mi",
          -0.2
         ],
-        "label": "Magic Items",
+        "text": "Magic Items",
         "sub": "Finish a timer at once",
-        "ls": 36
+        "c": "#ffe45c",
+        "subAt": [
+         "bk",
+         -0.2
+        ]
        }
-      ],
-      "dim": 0
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "cg_b",
+      "at": [
+       "L_p6_06",
+       -0.2
+      ]
      },
      {
       "k": "cc_chat",
@@ -399,16 +358,20 @@
      35.595
     ],
     [
-     "pop",
-     35.595
+     "tick",
+     37.225
     ],
     [
-     "pop",
-     35.895
+     "ui",
+     41.525
     ],
     [
-     "pop",
+     "tick",
      42.235
+    ],
+    [
+     "ui",
+     46.955
     ],
     [
      "ui",
@@ -430,63 +393,32 @@
    "props": {
     "els": [
      {
-      "k": "cc_war",
+      "k": "cc_video",
+      "src": "cwl_a",
       "at": 0,
-      "a": {
-       "name": "Your clan",
-       "base": 12
-      },
-      "b": {
-       "name": "Clan 2 of 8",
-       "base": 11
-      },
-      "n": 5,
-      "phases": [
-       {
-        "at": [
-         "cwl",
-         -0.3
-        ],
-        "text": "Clan War Leagues",
-        "timer": "October 2018"
-       },
-       {
-        "at": [
-         "m",
-         -0.2
-        ],
-        "text": "A monthly season of wars",
-        "c": "#ffe45c"
-       }
+      "label": "Clan War Leagues",
+      "sub": "October 2018",
+      "out": [
+       "m",
+       -0.3
       ],
-      "hits": [
-       {
-        "side": 0,
-        "row": 0,
-        "stars": 3,
-        "at": [
-         "cwl",
-         0.4
-        ]
-       },
-       {
-        "side": 1,
-        "row": 1,
-        "stars": 2,
-        "at": [
-         "m",
-         0
-        ]
-       },
-       {
-        "side": 0,
-        "row": 2,
-        "stars": 2,
-        "at": [
-         "m",
-         0.6
-        ]
-       }
+      "labAt": [
+       "cwl",
+       -0.3
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "cwl_c",
+      "at": [
+       "m",
+       -0.3
+      ],
+      "label": "A monthly season of wars",
+      "ls": 50,
+      "labAt": [
+       "m",
+       -0.1
       ]
      },
      {
@@ -495,7 +427,7 @@
        "L_p6_08",
        -0.2
       ],
-      "veil": 0.72,
+      "veil": 0.5,
       "rows": [
        {
         "k": "gem",
@@ -538,24 +470,8 @@
      52.29
     ],
     [
-     "tick",
-     53.75
-    ],
-    [
-     "tick",
-     55.4
-    ],
-    [
-     "tick",
-     54.45
-    ],
-    [
-     "tick",
-     55.6
-    ],
-    [
-     "tick",
-     56.2
+     "ui",
+     55.3
     ],
     [
      "ui",
@@ -577,6 +493,21 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "cc_video",
+      "src": "gp_b",
+      "at": 0,
+      "label": "April 2019",
+      "sub": "Supercell changes how the game makes money",
+      "out": [
+       "L_p6_10",
+       -0.3
+      ],
+      "labAt": [
+       "apr",
+       -0.2
+      ]
+     },
      {
       "k": "cc_pass",
       "at": [
@@ -635,24 +566,6 @@
          "track",
          1.2
         ]
-       }
-      ]
-     },
-     {
-      "k": "cc_popup",
-      "at": 0,
-      "close": [
-       "L_p6_10",
-       -0.3
-      ],
-      "veil": 0.16,
-      "title": "April 2019",
-      "w": 1000,
-      "h": 420,
-      "lines": [
-       {
-        "text": "Supercell changes how the game makes money",
-        "s": 44
        }
       ]
      }
@@ -721,6 +634,10 @@
    "snd": [
     [
      "ui",
+     63.755
+    ],
+    [
+     "ui",
      68.695
     ],
     [
@@ -738,10 +655,6 @@
     [
      "pop",
      74.845
-    ],
-    [
-     "ui",
-     63.755
     ]
    ]
   },
@@ -978,23 +891,32 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "arena",
+      "k": "cc_video",
+      "src": "wc_a",
       "at": 0,
-      "credit": "Daniel from Glasgow, United Kingdom \u00b7 CC BY 2.0",
+      "label": "The first World Championship",
+      "sub": "2019",
+      "out": [
+       "L_p6_14",
+       -0.2
+      ],
+      "labAt": [
+       "first",
+       -0.3
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "wc_b",
+      "at": [
+       "L_p6_14",
+       -0.2
+      ],
       "label": "Hamburg, October 2019",
-      "sub": "The first Clash of Clans World Championship",
       "labAt": [
        "ham",
        -0.3
-      ],
-      "b": 0.85,
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      },
      {
       "k": "cc_bars",
@@ -1002,7 +924,7 @@
        "n",
        -1.2
       ],
-      "veil": 0.5,
+      "veil": 0.4,
       "dy": -60,
       "rows": [
        {
@@ -1042,8 +964,12 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      99.135
+    ],
+    [
+     "ui",
+     103.225
     ],
     [
      "ui",
@@ -1066,9 +992,18 @@
    "props": {
     "els": [
      {
+      "k": "cc_video",
+      "src": "wc_d",
+      "at": 0,
+      "out": [
+       "L_p6_15",
+       -0.2
+      ]
+     },
+     {
       "k": "cc_result",
       "at": 0,
-      "veil": 0.34,
+      "veil": 0.2,
       "title": "Nova Esports",
       "sub": "World champions, 2019",
       "stars": [
@@ -1096,51 +1031,29 @@
          -0.4
         ]
        }
+      ],
+      "out": [
+       "L_p6_15",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "wc_c",
+      "at": [
+       "L_p6_15",
+       -0.2
+      ],
+      "label": "A village game on a phone had become an esport",
+      "ls": 46,
+      "labAt": [
+       "es",
+       -1.2
       ]
      }
     ],
     "seed": 84,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls_war",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.4066666666666663
-     },
-     {
-      "src": "sc_arena",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.2566666666666664,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 6.913333333333333
-     },
-     {
-      "src": "arena",
-      "cap": "Daniel from Glasgow, United Kingdom \u00b7 CC BY 2.0",
-      "at": 6.763333333333333,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 110.505,
    "dur": 10.522,
@@ -1165,6 +1078,10 @@
      110.505
     ],
     [
+     "ui",
+     110.505
+    ],
+    [
      "roll",
      112.985,
      114.185
@@ -1172,6 +1089,10 @@
     [
      "land",
      114.185
+    ],
+    [
+     "ui",
+     116.225
     ]
    ]
   }
@@ -1181,133 +1102,133 @@
    "id": "p6_01",
    "start": 8.2,
    "dur": 6.355,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_01.wav",
    "text": "By 2017, Clash of Clans was five years old. For a mobile game, that is old."
   },
   {
    "id": "p6_02",
    "start": 15.455,
    "dur": 5.93,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_02.wav",
    "text": "On the 22nd of May 2017, players found a broken boat on the shore of their village."
   },
   {
    "id": "p6_03",
    "start": 22.035,
    "dur": 5.16,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_03.wav",
    "text": "Repair it, and it sails to a second village, across the sea. The Builder Base."
   },
   {
    "id": "p6_04",
    "start": 28.095,
    "dur": 6.6,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_04.wav",
    "text": "It was a game inside the game, with its own buildings, its own troops, and live battles between two players."
   },
   {
    "id": "p6_05",
    "start": 35.595,
    "dur": 5.48,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_05.wav",
    "text": "In December 2017 came Clan Games, where a whole clan works through tasks together."
   },
   {
    "id": "p6_05b",
    "start": 41.725,
    "dur": 4.78,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_05b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_05b.wav",
    "text": "With it came Magic Items, books and potions that can finish a timer at once."
   },
   {
    "id": "p6_06",
    "start": 47.155,
    "dur": 4.235,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_06.wav",
    "text": "One of its developers said later that he was pretty much the only programmer on it."
   },
   {
    "id": "p6_07",
    "start": 52.29,
    "dur": 5.08,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_07.wav",
    "text": "In October 2018 came Clan War Leagues, a monthly season of wars."
   },
   {
    "id": "p6_08",
    "start": 58.02,
    "dur": 4.835,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_08.wav",
    "text": "By then, the game had passed 500 million downloads on Google Play alone."
   },
   {
    "id": "p6_09",
    "start": 63.755,
    "dur": 4.59,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_09.wav",
    "text": "Then, in April 2019, Supercell changed how the game made money."
   },
   {
    "id": "p6_10",
    "start": 68.995,
    "dur": 6.4,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_10.wav",
    "text": "It added the Gold Pass. A monthly ticket, at 4 dollars 99, with a long track of rewards."
   },
   {
    "id": "p6_11",
    "start": 76.295,
    "dur": 4.39,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_11.wav",
    "text": "For years, the business had rested on a small number of people buying gems."
   },
   {
    "id": "p6_12",
    "start": 81.335,
    "dur": 4.18,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_12.wav",
    "text": "Now it could rest on a large number of people paying a little, every month."
   },
   {
    "id": "p6_12b",
    "start": 86.415,
    "dur": 5.73,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_12b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_12b.wav",
    "text": "In its first week, by one estimate, the Gold Pass helped bring in 27 million dollars."
   },
   {
    "id": "p6_12c",
    "start": 92.795,
    "dur": 5.44,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_12c.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_12c.wav",
    "text": "Sensor Tower estimated more than 71 million dollars for April 2019 as a whole."
   },
   {
    "id": "p6_13",
    "start": 99.135,
    "dur": 3.64,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_13.wav",
    "text": "That same year, the game held its first World Championship."
   },
   {
    "id": "p6_14",
    "start": 103.425,
    "dur": 6.18,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_14.wav",
    "text": "The finals were played in Hamburg, in October 2019, for a prize pool of 1 million dollars."
   },
   {
    "id": "p6_14b",
    "start": 110.505,
    "dur": 5.27,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_14b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_14b.wav",
    "text": "A team called Nova Esports won, and took home 250,000 dollars."
   },
   {
    "id": "p6_15",
    "start": 116.425,
    "dur": 3.302,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p6_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p6_15.wav",
    "text": "A village game on a phone had become an esport."
   }
  ],

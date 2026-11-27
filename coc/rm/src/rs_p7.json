@@ -23,89 +23,58 @@
    "props": {
     "els": [
      {
-      "k": "cc_shop",
+      "k": "cc_video",
+      "src": "mini_a",
       "at": 0,
-      "veil": 0.16,
-      "title": "April 2021",
-      "h": 700,
-      "items": [
+      "label": "April 2021",
+      "sub": "Three new Clash games, announced at once",
+      "out": [
+       "L_p7_02",
+       -0.3
+      ],
+      "subAt": [
+       "three",
+       -0.3
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "heroes_a",
+      "at": [
+       "L_p7_02",
+       -0.3
+      ],
+      "cy": 90,
+      "caps": [
        {
-        "name": "Clash Quest",
-        "big": "1",
-        "price": "New",
         "at": [
          "q",
          -0.2
-        ]
+        ],
+        "text": "Clash Quest",
+        "s": 90
        },
        {
-        "name": "Clash Mini",
-        "big": "2",
-        "price": "New",
         "at": [
          "m",
          -0.2
-        ]
+        ],
+        "text": "Clash Mini",
+        "s": 90
        },
        {
-        "name": "Clash Heroes",
-        "big": "3",
-        "price": "New",
         "at": [
          "h",
          -0.2
-        ]
+        ],
+        "text": "Clash Heroes",
+        "s": 90
        }
-      ],
-      "foot": "Three new Clash games, announced at once",
-      "footAt": [
-       "three",
-       -0.3
       ]
      }
     ],
     "seed": 85,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls_2021apr",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.9933333333333327
-     },
-     {
-      "src": "ls21l",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.843333333333333,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 8.086666666666666
-     },
-     {
-      "src": "ls21h",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 7.936666666666666,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 7.8,
    "dur": 12.28,
@@ -131,15 +100,19 @@
      7.8
     ],
     [
-     "pop",
+     "ui",
+     14.97
+    ],
+    [
+     "tick",
      15.1
     ],
     [
-     "pop",
+     "tick",
      16.26
     ],
     [
-     "pop",
+     "tick",
      17.67
     ]
    ]
@@ -191,137 +164,100 @@
    "props": {
     "els": [
      {
-      "k": "cc_popup",
+      "k": "cc_video",
+      "src": "quest_b",
       "at": 0,
-      "veil": 0.16,
-      "title": "Clash games",
-      "left": true,
-      "w": 1240,
-      "h": 640,
-      "gap": 30,
-      "lines": [
+      "out": [
+       "L_p7_05",
+       -0.15
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "minig",
+      "at": [
+       "L_p7_05",
+       -0.15
+      ],
+      "out": [
+       "L_p7_06",
+       -0.15
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "heroes_b",
+      "at": [
+       "L_p7_06",
+       -0.15
+      ],
+      "out": [
+       "L_p7_07",
+       -0.15
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "quest_a",
+      "at": [
+       "L_p7_07",
+       -0.15
+      ]
+     },
+     {
+      "k": "cc_video",
+      "at": 0,
+      "cy": 80,
+      "caps": [
        {
-        "text": "Clash Quest",
-        "s": 58,
         "at": 0.1,
-        "strike": [
+        "text": "Clash Quest",
+        "sub": "Cancelled, August 2022",
+        "s": 84,
+        "subAt": [
          "c1",
-         0
-        ],
-        "badge": "August 2022",
-        "badgeAt": [
-         "d1",
          -0.1
         ]
        },
        {
+        "at": [
+         "L_p7_05",
+         0
+        ],
         "text": "Clash Mini",
-        "s": 58,
-        "at": 0.2,
-        "strike": [
+        "sub": "Cancelled, March 2024",
+        "s": 84,
+        "subAt": [
          "c2",
-         0
-        ],
-        "badge": "March 2024",
-        "badgeAt": [
-         "d2",
          -0.1
         ]
        },
        {
+        "at": [
+         "L_p7_06",
+         0
+        ],
         "text": "Clash Heroes",
-        "s": 58,
-        "at": 0.3,
-        "strike": [
+        "sub": "Cancelled, June 2024",
+        "s": 84,
+        "subAt": [
          "c3",
-         0
-        ],
-        "badge": "June 2024",
-        "badgeAt": [
-         "d3",
          -0.1
         ]
        },
        {
-        "text": "None reached a full worldwide launch",
-        "s": 40,
-        "c": "#9a8358",
         "at": [
          "none",
          -0.2
-        ]
+        ],
+        "text": "None reached a full worldwide launch",
+        "s": 54
        }
       ]
      }
     ],
     "seed": 87,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls22x",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.06
-     },
-     {
-      "src": "ls22h",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 2.91,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 6.220000000000001
-     },
-     {
-      "src": "ls24d",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 6.07,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 9.38
-     },
-     {
-      "src": "ls24e",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 9.23,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 12.540000000000001
-     },
-     {
-      "src": "ls24s",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 12.39,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 22.47,
    "dur": 15.8,
@@ -355,28 +291,32 @@
      22.47
     ],
     [
+     "ui",
+     25.99
+    ],
+    [
+     "ui",
+     29.76
+    ],
+    [
+     "ui",
+     33.71
+    ],
+    [
+     "ui",
+     22.47
+    ],
+    [
      "tick",
      22.57
     ],
     [
-     "sub",
-     23.38
+     "tick",
+     26.14
     ],
     [
      "tick",
-     22.67
-    ],
-    [
-     "sub",
-     27.13
-    ],
-    [
-     "tick",
-     22.77
-    ],
-    [
-     "sub",
-     31.0
+     29.91
     ],
     [
      "tick",
@@ -406,24 +346,53 @@
         0
        ]
       ],
-      "rows": [
+      "rows": [],
+      "out": [
+       "L_p7_08b",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "rw_a",
+      "at": [
+       "L_p7_08b",
+       -0.2
+      ],
+      "out": [
+       "ev",
+       -0.4
+      ],
+      "cy": 80,
+      "caps": [
        {
-        "label": "Rush Wars, 2019",
-        "k": "red",
-        "text": "About 3 months",
         "at": [
          "rw",
          -0.2
-        ]
-       },
+        ],
+        "text": "Rush Wars",
+        "sub": "2019 \u00b7 about 3 months",
+        "s": 90
+       }
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "ev_a",
+      "at": [
+       "ev",
+       -0.4
+      ],
+      "cy": 80,
+      "caps": [
        {
-        "label": "Everdale",
-        "k": "red",
-        "text": "Ended October 2022",
         "at": [
          "ev",
          -0.2
-        ]
+        ],
+        "text": "Everdale",
+        "sub": "Ended October 2022",
+        "s": 90
        }
       ]
      }
@@ -521,8 +490,16 @@
      38.27
     ],
     [
+     "ui",
+     45.155
+    ],
+    [
      "tick",
      45.325
+    ],
+    [
+     "ui",
+     48.965
     ],
     [
      "tick",
@@ -611,12 +588,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls_cc",
+      "k": "cc_video",
+      "src": "cc_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Clan Capital",
       "sub": "May 2022 \u00b7 a huge shared base, built by a whole clan",
+      "out": [
+       "L_p7_10b",
+       -0.2
+      ],
       "labAt": [
        "cc",
        -0.3
@@ -624,38 +604,16 @@
       "subAt": [
        "base",
        -0.5
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      },
      {
-      "k": "zphoto",
-      "src": "ls23cc",
-      "at": 6.9,
-      "credit": "Clash of Clans \u00b7 Supercell",
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
-     },
-     {
-      "k": "cc_hud",
+      "k": "cc_video",
+      "src": "cc_c",
       "at": [
        "L_p7_10b",
        -0.2
       ],
-      "hud": {
-       "battle": false,
-       "shop": false
-      },
+      "veil": 0.2,
       "big": {
        "at": [
         "L_p7_10b",
@@ -691,12 +649,8 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      59.085
-    ],
-    [
-     "paper",
-     65.785
     ],
     [
      "ui",
@@ -830,6 +784,10 @@
        -0.3
       ],
       "pos": "50% 50%",
+      "out": [
+       "L_p7_12b",
+       0.3
+      ],
       "zoom": [
        1.03,
        1.1
@@ -839,40 +797,24 @@
       "vig": 0.4
      },
      {
-      "k": "zphoto",
-      "src": "sc_10th",
-      "at": 3.5,
-      "credit": "Clash of Clans \u00b7 Supercell",
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
-     },
-     {
-      "k": "cc_hud",
+      "k": "cc_video",
+      "src": "retro_a",
       "at": [
        "L_p7_12b",
        0.3
       ],
-      "hud": {
-       "battle": false,
-       "shop": false
-      },
-      "big": {
-       "at": [
-        "retro",
-        -0.8
-       ],
-       "top": "A playful retrospective",
-       "text": "A far longer history,\ninvented for the game",
-       "s": 80,
-       "c": "#fff",
-       "y": 180,
-       "ts": 40
-      }
+      "label": "A playful retrospective",
+      "sub": "A far longer history, invented for the game",
+      "kind": "tv",
+      "labAt": [
+       "retro",
+       -0.8
+      ],
+      "subAt": [
+       "hist",
+       -0.3
+      ],
+      "ar": 0.75
      }
     ],
     "seed": 92,
@@ -901,16 +843,8 @@
      77.015
     ],
     [
-     "paper",
-     80.315
-    ],
-    [
      "ui",
      80.975
-    ],
-    [
-     "tick",
-     81.835
     ]
    ]
   },
@@ -1029,85 +963,59 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls_th15",
+      "k": "cc_video",
+      "src": "th15_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Town Hall 15",
       "sub": "October 2022",
       "labAt": [
        "a",
-       -0.2
+       0.1
       ],
       "out": [
        "b",
-       -0.4
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+       -0.2
+      ]
      },
      {
-      "k": "zphoto",
-      "src": "ls_th16",
+      "k": "cc_video",
+      "src": "th16_a",
       "at": [
        "b",
-       -0.4
+       -0.2
       ],
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Town Hall 16",
       "sub": "December 2023",
       "labAt": [
        "b",
+       0
+      ],
+      "out": [
+       "L_p7_15",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "heq_a",
+      "at": [
+       "L_p7_15",
        -0.2
       ],
       "out": [
        "L_p7_15b",
        -0.3
       ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
-     },
-     {
-      "k": "cc_popup",
-      "at": [
-       "L_p7_15",
-       -0.1
-      ],
-      "close": [
-       "L_p7_15b",
-       -0.4
-      ],
-      "veil": 0.4,
-      "title": "What's new",
-      "left": true,
-      "w": 1000,
-      "h": 480,
-      "gap": 30,
-      "lines": [
+      "caps": [
        {
-        "text": "Hero Equipment",
-        "badge": "New",
-        "bc": "#62b81c",
         "at": [
          "he",
          -0.3
         ],
-        "s": 60
-       },
-       {
-        "text": "Gear to collect and upgrade",
-        "s": 44,
-        "at": [
+        "text": "Hero Equipment",
+        "sub": "Gear to collect and upgrade",
+        "c": "#ffe45c",
+        "subAt": [
          "gear",
          -0.4
         ]
@@ -1115,27 +1023,18 @@
       ]
      },
      {
-      "k": "zphoto",
-      "src": "ls_bb2",
+      "k": "cc_video",
+      "src": "bb2_a",
       "at": [
        "L_p7_15b",
        -0.3
       ],
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Builder Base 2.0",
       "sub": "May 2023 \u00b7 rebuilt, with a new way of attacking",
       "labAt": [
        "bbase",
        -0.3
-      ],
-      "pos": "50% 40%",
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      }
     ],
     "seed": 94,
@@ -1166,28 +1065,24 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      96.955
     ],
     [
-     "paper",
-     98.985
+     "ui",
+     99.385
     ],
     [
      "ui",
-     103.395
+     103.295
     ],
     [
      "tick",
      103.955
     ],
     [
-     "tick",
-     105.845
-    ],
-    [
-     "paper",
-     108.205
+     "ui",
+     108.405
     ]
    ]
   },
@@ -1197,58 +1092,21 @@
    "props": {
     "els": [
      {
-      "k": "cc_frame",
+      "k": "cc_video",
+      "src": "th15_b",
       "at": 0,
-      "kind": "tv",
-      "w": 1240,
-      "src": "sc_frost",
-      "pos": "40% 60%",
-      "chip": "October 2023",
-      "chipAt": [
-       "oct",
-       -0.2
-      ],
       "label": "Windows computers",
-      "sub": "The game leaves the phone",
+      "sub": "October 2023: the game leaves the phone",
+      "kind": "tv",
       "labAt": [
        "win",
        -0.4
       ],
-      "subAt": [
-       "left",
-       -0.2
-      ]
+      "ar": 0.5625
      }
     ],
     "seed": 95,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls23h",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.37
-     },
-     {
-      "src": "ls23x",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.22,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 113.905,
    "dur": 6.936,
@@ -1276,140 +1134,140 @@
    "id": "p7_01",
    "start": 8.2,
    "dur": 6.42,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_01.wav",
    "text": "In April 2021, Supercell announced three new games at once, all set in the Clash world."
   },
   {
    "id": "p7_02",
    "start": 15.27,
    "dur": 3.91,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_02.wav",
    "text": "Clash Quest. Clash Mini. And Clash Heroes."
   },
   {
    "id": "p7_03",
    "start": 20.08,
    "dur": 1.39,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_03.wav",
    "text": "Remember the champagne."
   },
   {
    "id": "p7_04",
    "start": 22.47,
    "dur": 3.07,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_04.wav",
    "text": "Clash Quest was cancelled in August 2022."
   },
   {
    "id": "p7_05",
    "start": 26.14,
    "dur": 3.17,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_05.wav",
    "text": "Clash Mini was cancelled in March 2024."
   },
   {
    "id": "p7_06",
    "start": 29.91,
    "dur": 3.25,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_06.wav",
    "text": "Clash Heroes was cancelled in June 2024."
   },
   {
    "id": "p7_07",
    "start": 33.86,
    "dur": 3.41,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_07.wav",
    "text": "None of the three ever reached a full worldwide launch."
   },
   {
    "id": "p7_08",
    "start": 38.27,
    "dur": 6.435,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_08.wav",
    "text": "Supercell kills games that are good, because they are not great. It has done it more than a dozen times."
   },
   {
    "id": "p7_08b",
    "start": 45.355,
    "dur": 8.44,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_08b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_08b.wav",
    "text": "Rush Wars, in 2019, lasted about three months. Everdale, a peaceful building game, was ended in October 2022."
   },
   {
    "id": "p7_09",
    "start": 54.695,
    "dur": 3.49,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_09.wav",
    "text": "The original was treated differently. It kept getting bigger."
   },
   {
    "id": "p7_10",
    "start": 59.085,
    "dur": 6.47,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_10.wav",
    "text": "In May 2022, it added the Clan Capital, a huge shared base that a whole clan builds together."
   },
   {
    "id": "p7_10b",
    "start": 66.205,
    "dur": 3.85,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_10b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_10b.wav",
    "text": "Supercell called it the biggest feature the game had ever received."
   },
   {
    "id": "p7_11",
    "start": 70.955,
    "dur": 5.16,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_11.wav",
    "text": "That July, training troops became free. Elixir was now only for building."
   },
   {
    "id": "p7_12",
    "start": 77.015,
    "dur": 3.01,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_12.wav",
    "text": "In August 2022, the game turned ten."
   },
   {
    "id": "p7_12b",
    "start": 80.675,
    "dur": 5.67,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_12b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_12b.wav",
    "text": "Supercell marked it with a tongue-in-cheek retrospective, inventing a far longer history for the game."
   },
   {
    "id": "p7_13",
    "start": 87.245,
    "dur": 8.81,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_13.wav",
    "text": "In ten years, the smartphone had gone from a novelty to something almost everybody carries. And Clash of Clans had been on it nearly the whole time."
   },
   {
    "id": "p7_14",
    "start": 96.955,
    "dur": 5.89,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_14.wav",
    "text": "Town Hall 15 arrived that October. Town Hall 16 followed in December 2023."
   },
   {
    "id": "p7_15",
    "start": 103.495,
    "dur": 4.56,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_15.wav",
    "text": "With it came Hero Equipment, a new system of gear to collect and upgrade."
   },
   {
    "id": "p7_15b",
    "start": 108.705,
    "dur": 4.3,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_15b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_15b.wav",
    "text": "That May, the Builder Base had been rebuilt too, with a new way of attacking."
   },
   {
    "id": "p7_16",
    "start": 113.905,
    "dur": 5.636,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p7_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p7_16.wav",
    "text": "And in October 2023, the game finally left the phone, and came to Windows computers."
   }
  ],

@@ -18,7 +18,7 @@ CLIPS = json.load(open(f'{ROOT}/h1/clips.json')) if os.path.exists(f'{ROOT}/h1/c
 FOOT = {}                            # part -> [(scene, clip, seconds on screen)]
 def V(src, at=0, label=None, sub=None, **kw):
     """real moving footage: clip `src` (h1/clips.json) plays muted from `at`; out=, title=, caps=[{at, text, sub}], kind='tv' for a clip smaller than HD"""
-    return dict(k='cc_video', src=src, at=at, credit='Supercell', **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **kw)
+    return dict(k='cc_video', src=src, at=at, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **kw)
 _INFO = None
 def _info():
     global _INFO
@@ -105,13 +105,15 @@ REELS = {
  '3.android': dict(reel=['nexus5', 's4', 'nexus5b'], nov=True, to=6.6),
  '3.annie': dict(vunder=[('ride_c', 0, None)]),
  '4.cw': dict(reel=['ls_war', 'sc_arena'], nov=True),
+ '4.team': dict(vunder=[('th12_c', 0, None)], nov=True),
  '4.ad': dict(under=[('sbfly', 2.2, None)]),
+ '8.haaland': dict(reel=['etihad']),
  '4.yt': dict(vunder=[('rev_d', 0, None)]),
  '4.rev15': dict(reel=['hq2', 'hq3', 'softbank']),
  '5.ended': dict(vcuts=[('gowipe_a', ['L_p5_09', -.2], None, dict(cy=80, caps=[dict(at=['farm', -.3], text='Farmed in peace for years'), dict(at=['raid', -.3], text='Suddenly raided', c='#ff9a88')]))]),
  '5.th11': dict(reel=[('ls15x', 8.3)], nov=True),
  '5.furious': dict(reel=['ls_dark', 'ls15x']),
- '5.patch': dict(reel=['ls15x', 'ls16h', 'ls15'], nov=True),
+ '5.patch': dict(vunder=[('bomb_a', 0, None)], nov=True),
  '5.royale': dict(reel=['crl', 'ls18', 'ls18l', 'crl']),
  '5.sold': dict(under=[('tencent2', 4.6, 12.3), ('tencent3', 12.3, 16.0), ('shenzhen', 16.0, None)]),
  '6.pass1': dict(reel=['ls19a', 'ls19l', 'ls2019']),
@@ -159,7 +161,7 @@ SC3 = {
  '0.sb': lambda e: [P('stadium', 0, label='Super Bowl XLIX', sub='1 February 2015 · Glendale, Arizona', labAt=['sb', -.2], out=['sixty', -.4]), V('rev_a', ['sixty', -.4], label='60 seconds', sub='The most expensive television on Earth', subAt=['sixty', 1.2])],
  '0.slot': lambda e: [V('rev_d', 0, out=['actor', -.1], big={'at': ['cost', -.2], 'text': 'About $9M', 's': 170, 'y': 380, 'top': '60 seconds of television', 'out': ['actor', -.4]}, veil=.25), V('rev_b', ['actor', -.1], label='Liam Neeson', sub='The actor in the advert', labAt=['actor', .3])],
  '0.free': lambda e: [V('free_a', 0, cy=400, caps=[cap(['free', -.1], 'Free', s=150, c=YEL), cap(['con', -.3], 'No console', s=84), cap(['box', -.3], 'No box', s=84), cap(['seq', -.3], 'No sequel', s=84)], veil=.2)],
- '0.check': lambda e: [V('levels_b', 0, title='Fourteen years later', sub='People still open it every day', subAt=['open', -.2])],
+ '0.check': lambda e: [V('th16_c', 0, ss=4.5, title='Fourteen years later', sub='People still open it every day', subAt=['open', -.2])],
  '1.gun': lambda e: [V('gun_a', 0, kind='tv', label='Gunshine', sub="Supercell's first game", labAt=['g', -.1], out=L('p1_11b', -.2)), V('gun_d', L('p1_11b', -.2), kind='tv', label='An online role-playing game with guns', sub='The plan: every device', labAt=['rpg', -.3], subAt=['dev', -.5])],
  '1.giveup': lambda e: [V('gun_b', 0, kind='tv'), K(e, 'cc_popup', veil=.3)],
  '2.village': lambda e: [V('hog_a', 0, out=L('p2_05', -.2)), V('valk_a', L('p2_05', -.2)), C(title='Your village', titleAt=['v', 0], caps=[cap(['gold', -.2], 'Gold', c=YEL), cap(['el', -.4], 'Elixir', c='#f790f2'), cap(['w', -.2], 'Walls'), cap(['c', -.2], 'Cannons'), cap(['a', -.2], 'An army')])],
@@ -177,15 +179,15 @@ SC3 = {
                      dict(K(e, 'cc_war', at=L('p4_05', -.2), foot=None, phases=[p for p in K(e, 'cc_war')['phases'][3:]]), out=L('p4_06b', -.2)),
                      V('cw_d', L('p4_06b', -.2), label='Every attack can be watched by the whole clan', ls=48, labAt=['watch', -.8])],
  '4.ad': lambda e: [P('stadium', 0, b=.5), V('rev_a', L('p4_10', -.3), label='Super Bowl XLIX · February 2015', ls=46, sub='60 seconds, about $9M', labAt=['six', -.6], subAt=['n', -.2]), K(e, 'cc_clouds')],
- '4.neeson': lambda e: [V('rev_c', 0, label='Liam Neeson', sub='A parody of his film Taken:\nrevenge on the player who raided his village', subAt=['tak', -.6])],
+ '4.neeson': lambda e: [V('rev_c', 0, out=['tak', -.8]), K(e, 'zphoto', at=['tak', -.8], labAt=['tak', -.6], subAt=['tak', -.2])],
  '5.shield': lambda e: [V('ride_b', 0, title='The shield', titleAt=['sh', -.3], out=L('p5_02', -.2)), dict(e[0], at=L('p5_02', -.2), titleAt=L('p5_02', -.2))],
  '5.royale': lambda e: [V('cr_a', 0, out=L('p5_13b', -.2)), V('cr_c', L('p5_13b', -.2)), C(caps=[cap(['mar', -.1], 'March 2016', sub='A second game in the same world', subAt=['mar', 2.2]), cap(['cr', -.3], 'Clash Royale', s=120, c=YEL), cap(['three', -.4], 'Card battles', sub='3 minutes'), cap(['d', -.3], 'Worldwide launch', sub='2 March 2016')])],
- '6.old': lambda e: [V('bye_a', 0, title='2017', caps=[cap(['five', -.2], '5 years old', s=100, c=YEL), cap(['old', -.5], 'For a mobile game, that is old')])],
- '6.boat': lambda e: [V('boat_a', 0, label='22 May 2017', sub='A broken boat on the shore of the village', labAt=['d', -.2], subAt=['boat', -.4], out=L('p6_03', -.2)), V('bb_a', L('p6_03', -.2), out=['bb', -.5]), V('bb_b', ['bb', -.5], label='The Builder Base', sub='A second village, across the sea', labAt=['bb', -.2])],
+ '6.old': lambda e: [V('bye_a', 0, title='2017', out=['five', -.5]), K(e, 'cc_timer', at=['five', -.5])],
+ '6.boat': lambda e: [V('boat_a', 0, label='22 May 2017', sub='A broken boat on the shore of the village', labAt=['d', -.2], subAt=['boat', -.4], out=L('p6_03', -.2)), V('bb_a', L('p6_03', -.2), out=['bb', -.5]), V('bb_b', ['bb', -.5], ss=1.0, label='The Builder Base', sub='A second village, across the sea', labAt=['bb', -.2])],
  '6.bb': lambda e: [V('bb_c', 0, title='A game inside the game', titleAt=['g', -.2], out=['live', -.4]), V('bb_d', ['live', -.4], label='Live battles between two players', ls=50)],
  '6.games': lambda e: [V('cg_a', 0, title='December 2017', out=L('p6_05b', -.2), caps=[cap(['cg', -.2], 'Clan Games', c=YEL, sub='A whole clan works through tasks together')]), V('mi_a', L('p6_05b', -.2), out=L('p6_06', -.2), caps=[cap(['mi', -.2], 'Magic Items', c=YEL, sub='Finish a timer at once', subAt=['bk', -.2])]), V('cg_b', L('p6_06', -.2)), K(e, 'cc_chat')],
  '6.cwl': lambda e: [V('cwl_a', 0, out=['m', -.3], label='Clan War Leagues', sub='October 2018', labAt=['cwl', -.3]), V('cwl_c', ['m', -.3], label='A monthly season of wars', ls=50, labAt=['m', -.1]), K(e, 'cc_bars', veil=.5)],
- '6.pass1': lambda e: [V('gp_b', 0, out=L('p6_10', -.3), label='April 2019', sub='Supercell changes how the game makes money', labAt=['apr', -.2]), V('gp_a', L('p6_10', -.3), cy=90, caps=[cap(['gp', -.3], 'Gold Pass', s=120, c=YEL, sub='A monthly ticket', subAt=['tick', -.3]), cap(['pr', -.3], '$4.99', s=140, c=YEL, sub='A long track of rewards', subAt=['track', -.2])])],
+ '6.pass1': lambda e: [V('gp_b', 0, out=L('p6_10', -.3), label='April 2019', sub='Supercell changes how the game makes money', labAt=['apr', -.2]), K(e, 'cc_pass', keepreel=True)],
  '6.worlds': lambda e: [V('wc_a', 0, out=L('p6_14', -.2), label='The first World Championship', sub='2019', labAt=['first', -.3]), V('wc_b', L('p6_14', -.2), label='Hamburg, October 2019', labAt=['ham', -.3]), K(e, 'cc_bars', veil=.4)],
  '6.nova': lambda e: [V('wc_d', 0, out=L('p6_15', -.2)), dict(K(e, 'cc_result', veil=.2), out=L('p6_15', -.2)), V('wc_c', L('p6_15', -.2), label='A village game on a phone had become an esport', ls=46, labAt=['es', -1.2])],
  '7.three': lambda e: [V('mini_a', 0, out=L('p7_02', -.3), label='April 2021', sub='Three new Clash games, announced at once', subAt=['three', -.3]), V('heroes_a', L('p7_02', -.3), cy=90, caps=[cap(['q', -.2], 'Clash Quest', s=90), cap(['m', -.2], 'Clash Mini', s=90), cap(['h', -.2], 'Clash Heroes', s=90)])],
@@ -201,7 +203,7 @@ SC3 = {
  '8.real': lambda e: [V('ha_d', 0, label='The first real person inside Clash of Clans', ls=52, labAt=['first', -.3], out=['bk', -.8]), V('ha_c', ['bk', -.8], label='In place of the Barbarian King', sub='For a month', ls=52)],
  '8.th17': lambda e: [V('th17_a', 0, label='Town Hall 17', sub='November 2024', labAt=['th', -.3])],
  '8.remove': lambda e: [V('rip_a', 0, label='March 2025', sub='Supercell removes the thing the game had been built on', labAt=['mar', -.2], subAt=['rem', -.4])],
- '8.wait': lambda e: [V('train_a', 0, kind='tv', label='Training an army', sub='Since 2012: you attacked, and then you waited', labAt=['tr', -.4], subAt=['att', -.2]), C(big={'at': ['th', -.3], 'text': '13 years', 's': 150, 'y': 40})],
+ '8.wait': lambda e: [V('train_a', 0, kind='tv', label='Training an army', sub='Since 2012: you attacked, and then you waited', labAt=['tr', -.4], subAt=['att', -.2], out=['wait', .6]), K(e, 'cc_timer', at=['wait', .6])],
  '8.gone': lambda e: [dict(K(e, 'cc_timer', sub=None, notes=K(e, 'cc_timer')['notes'][:2]), out=L('p8_08b', -.2)), V('th17_b', L('p8_08b', -.2), cy=90, caps=[cap(['ca', -.4], 'Clash Anytime', s=120, c=YEL), cap(['over', -.5], '"The wait is over"', s=84)])],
  '8.again': lambda e: [V('th14_b', 0, out=L('p8_10', -.3)), K(e, 'cc_result', veil=.15), K(e, 'cc_timer')],
  '8.rama': lambda e: [V('rama_a', 0, label='Clash-A-Rama', sub='A web series on YouTube, from 2016', labAt=['car', -.3], subAt=['yt', -.5], out=L('p8_11', -.2)), K(e, 'zphoto', 1)],
@@ -210,8 +212,7 @@ SC3 = {
  '9.players': lambda e: [V('th19_a', 0, hud=e[0]['hud'], big=e[0]['big'], veil=.2)],
  '9.stay': lambda e: [V('sc26_a', 0, title='Not the fastest growing game Supercell has', ts=50, sub='The one that does not go away', subAt=['away', -.4])],
  '9.worlds26': lambda e: [V('wc26_a', 0), K(e, 'cc_result', veil=.25)],
- '9.titans': lambda e: [V('th19_b', 0, out=L('p9_09', -.4)), K(e, 'cc_popup', veil=.15), V('th19_c', L('p9_09', -.4), label='Town Hall 19', sub='16 November 2026', labAt=['th', -.3], cy=70, caps=[cap(['def', -.2], 'New defences', s=60, sub='Troops that guard the Town Hall itself', subAt=['tr', -.3])])],
- '9.levels': lambda e: [V('levels_a', 0, title='Town Hall levels', big=dict(K(e, 'cc_th')['big'], y=160))],
+ '9.titans': lambda e: [V('th19_b', 0, out=L('p9_09', -.4)), K(e, 'cc_popup', veil=.15), V('th19_c', L('p9_09', -.4), ss=1.3, label='Town Hall 19', sub='16 November 2026', labAt=['th', -.3], cy=70, caps=[cap(['def', -.2], 'New defences', s=60, sub='Troops that guard the Town Hall itself', subAt=['tr', -.3])])],
  '9.builder': lambda e: [V('bye_b', 0, out=L('p9_17', -.3), label='A builder is finishing an upgrade', ls=50, labAt=['b', -.2]), K(e, 'cc_village')],
 }
 

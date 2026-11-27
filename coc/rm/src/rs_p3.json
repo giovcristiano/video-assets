@@ -72,11 +72,9 @@
    "props": {
     "els": [
      {
-      "k": "cc_hud",
+      "k": "cc_video",
+      "src": "inf_b",
       "at": 0,
-      "bg": "ls9",
-      "b": 0.8,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "hud": {
        "name": "Supercell",
        "lvl": 2,
@@ -125,7 +123,8 @@
         "ev",
         -0.1
        ]
-      }
+      },
+      "veil": 0.2
      }
     ],
     "seed": 43,
@@ -166,11 +165,9 @@
    "props": {
     "els": [
      {
-      "k": "cc_hud",
+      "k": "cc_video",
+      "src": "hay_b",
       "at": 0,
-      "bg": "ls2017",
-      "b": 0.8,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "hud": {
        "name": "Supercell",
        "lvl": 2,
@@ -189,7 +186,8 @@
        "y": 330,
        "top": "People playing every day",
        "sub": "April 2013, about"
-      }
+      },
+      "veil": 0.2
      }
     ],
     "seed": 44,
@@ -1046,9 +1044,14 @@
    "props": {
     "els": [
      {
+      "k": "cc_video",
+      "src": "ride_c",
+      "at": 0
+     },
+     {
       "k": "cc_league",
       "at": 0,
-      "veil": 0.3,
+      "veil": 0.35,
       "title": "The most profitable mobile game in the world",
       "sub": "According to App Annie",
       "stops": [
@@ -1076,34 +1079,7 @@
      }
     ],
     "seed": 51,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls15",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 4.2
-     },
-     {
-      "src": "ls16h",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 4.05,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 92.33,
    "dur": 8.6,
@@ -1124,6 +1100,10 @@
      92.33
     ],
     [
+     "ui",
+     92.33
+    ],
+    [
      "tick",
      96.8
     ],
@@ -1139,10 +1119,9 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls2019",
+      "k": "cc_video",
+      "src": "ride_d",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "A problem with its own name",
       "labAt": [
        "prob",
@@ -1151,14 +1130,7 @@
       "out": [
        "L_p3_16",
        0.9
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      },
      {
       "k": "cc_war",
@@ -1206,7 +1178,7 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      100.93
     ],
     [
@@ -1225,126 +1197,126 @@
    "id": "p3_01",
    "start": 8.2,
    "dur": 4.8,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_01.wav",
    "text": "In April 2013, Paananen gave an interview to Forbes, and shared a number."
   },
   {
    "id": "p3_02",
    "start": 13.9,
    "dur": 6.68,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_02.wav",
    "text": "Supercell had two games. Together they were making 2.4 million dollars. Every day."
   },
   {
    "id": "p3_03",
    "start": 21.58,
    "dur": 3.07,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_03.wav",
    "text": "About eight and a half million people were playing them daily."
   },
   {
    "id": "p3_04",
    "start": 25.55,
    "dur": 3.58,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_04.wav",
    "text": "Most of them never paid anything. The game did not need them to."
   },
   {
    "id": "p3_05",
    "start": 29.78,
    "dur": 4.425,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_05.wav",
    "text": "A small share of players bought gems, to skip the timers, and that was enough."
   },
   {
    "id": "p3_06",
    "start": 35.205,
    "dur": 5.17,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_06.wav",
    "text": "That spring, Supercell sold about a sixth of its shares for 100 million euros."
   },
   {
    "id": "p3_07",
    "start": 41.275,
    "dur": 3.78,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_07.wav",
    "text": "The year before, its revenue had been 101 million dollars."
   },
   {
    "id": "p3_08",
    "start": 45.705,
    "dur": 3.55,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_08.wav",
    "text": "In 2013, it was 892 million."
   },
   {
    "id": "p3_09",
    "start": 49.905,
    "dur": 5.37,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_09.wav",
    "text": "More than half of that, 464 million dollars, was profit before tax."
   },
   {
    "id": "p3_09b",
    "start": 55.925,
    "dur": 3.86,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_09b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_09b.wav",
    "text": "It paid 345 million dollars in tax that year."
   },
   {
    "id": "p3_10",
    "start": 60.785,
    "dur": 6.69,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_10.wav",
    "text": "Then, in October 2013, two Japanese companies arrived. SoftBank, and the game maker GungHo."
   },
   {
    "id": "p3_11",
    "start": 68.375,
    "dur": 5.585,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_11.wav",
    "text": "Together they bought 51 percent of Supercell, for 1.53 billion dollars."
   },
   {
    "id": "p3_12",
    "start": 74.66,
    "dur": 5.31,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_12.wav",
    "text": "That valued a company three years old, with two games, at 3 billion dollars."
   },
   {
    "id": "p3_13",
    "start": 80.97,
    "dur": 6.04,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_13.wav",
    "text": "The same month, on the 7th of October 2013, Clash of Clans finally arrived on Android."
   },
   {
    "id": "p3_13b",
    "start": 87.66,
    "dur": 3.77,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_13b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_13b.wav",
    "text": "For fourteen months, it had made its fortune on Apple devices alone."
   },
   {
    "id": "p3_14",
    "start": 92.33,
    "dur": 7.6,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_14.wav",
    "text": "According to the analysts at App Annie, it was the most profitable mobile game in the world in 2013. And again in 2014."
   },
   {
    "id": "p3_15",
    "start": 100.93,
    "dur": 2.66,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_15.wav",
    "text": "But the game still had a problem with its own name."
   },
   {
    "id": "p3_16",
    "start": 104.34,
    "dur": 4.321,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p3_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_16.wav",
    "text": "It was called Clash of Clans. And the clans could not clash."
   }
  ],

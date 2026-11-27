@@ -24,10 +24,9 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "etihad",
+      "k": "cc_video",
+      "src": "ha_a",
       "at": 0,
-      "credit": "Arne M\u00fcseler, cropped by Blackcat \u00b7 CC BY-SA 3.0 de",
       "label": "May 2024",
       "sub": "A footballer walks into the village",
       "labAt": [
@@ -41,14 +40,7 @@
       "out": [
        "eh",
        -0.3
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      },
      {
       "k": "zwho",
@@ -68,11 +60,20 @@
     ],
     "seed": 96,
     "flat": true,
-    "bg": {
-     "src": "etihad",
-     "cap": "Arne M\u00fcseler, cropped by Blackcat \u00b7 CC BY-SA 3.0 de",
-     "b": 0.28
-    }
+    "bg": [
+     {
+      "src": "etihad",
+      "cap": "Arne M\u00fcseler, cropped by Blackcat \u00b7 CC BY-SA 3.0 de",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 7.8,
    "dur": 12.73,
@@ -93,7 +94,7 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      7.8
     ],
     [
@@ -108,29 +109,30 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls_haaland",
+      "k": "cc_video",
+      "src": "ha_d",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "The first real person inside Clash of Clans",
-      "sub": "In place of the Barbarian King, for a month",
-      "zoom": [
-       1.0,
-       1.08
-      ],
       "ls": 52,
       "labAt": [
        "first",
        -0.3
       ],
-      "subAt": [
+      "out": [
        "bk",
-       -0.6
+       -0.8
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "ha_c",
+      "at": [
+       "bk",
+       -0.8
       ],
-      "pos": "50% 35%",
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      "label": "In place of the Barbarian King",
+      "sub": "For a month",
+      "ls": 52
      }
     ],
     "seed": 97,
@@ -153,8 +155,12 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      20.53
+    ],
+    [
+     "ui",
+     26.04
     ]
    ]
   },
@@ -164,23 +170,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls_th17",
+      "k": "cc_video",
+      "src": "th17_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Town Hall 17",
       "sub": "November 2024",
       "labAt": [
        "th",
        -0.3
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      }
     ],
     "seed": 98,
@@ -199,7 +197,7 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      31.28
     ]
    ]
@@ -210,10 +208,9 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ls_hjam",
+      "k": "cc_video",
+      "src": "rip_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "March 2025",
       "sub": "Supercell removes the thing the game had been built on",
       "labAt": [
@@ -223,15 +220,7 @@
       "subAt": [
        "rem",
        -0.4
-      ],
-      "pos": "50% 30%",
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      }
     ],
     "seed": 99,
@@ -251,7 +240,7 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      35.72
     ]
    ]
@@ -262,8 +251,32 @@
    "props": {
     "els": [
      {
-      "k": "cc_timer",
+      "k": "cc_video",
+      "src": "train_a",
       "at": 0,
+      "label": "Training an army",
+      "sub": "Since 2012: you attacked, and then you waited",
+      "kind": "tv",
+      "labAt": [
+       "tr",
+       -0.4
+      ],
+      "subAt": [
+       "att",
+       -0.2
+      ],
+      "out": [
+       "wait",
+       0.6
+      ],
+      "ar": 0.5625
+     },
+     {
+      "k": "cc_timer",
+      "at": [
+       "wait",
+       0.6
+      ],
       "sp": "s_barracks",
       "w": 280,
       "title": "Training an army",
@@ -337,6 +350,10 @@
      42.29
     ],
     [
+     "ui",
+     47.68
+    ],
+    [
      "tick",
      43.46
     ],
@@ -361,7 +378,7 @@
       "sp": "s_barracks",
       "w": 280,
       "title": "March 2025",
-      "sub": "The update is called Clash Anytime",
+      "sub": null,
       "subAt": [
        "ca",
        -0.4
@@ -398,23 +415,44 @@
         "x": 150,
         "y": 520,
         "s": 50
-       },
-       {
-        "text": "\"The wait is over\"",
-        "at": [
-         "over",
-         -0.5
-        ],
-        "x": 150,
-        "y": 640,
-        "s": 54,
-        "c": "#ffe45c"
        }
       ],
       "hud": {
        "battle": false,
        "shop": false
-      }
+      },
+      "out": [
+       "L_p8_08b",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "th17_b",
+      "at": [
+       "L_p8_08b",
+       -0.2
+      ],
+      "cy": 90,
+      "caps": [
+       {
+        "at": [
+         "ca",
+         -0.4
+        ],
+        "text": "Clash Anytime",
+        "s": 120,
+        "c": "#ffe45c"
+       },
+       {
+        "at": [
+         "over",
+         -0.5
+        ],
+        "text": "\"The wait is over\"",
+        "s": 84
+       }
+      ]
      }
     ],
     "seed": 101,
@@ -459,6 +497,14 @@
      56.51
     ],
     [
+     "ui",
+     58.21
+    ],
+    [
+     "tick",
+     59.45
+    ],
+    [
      "tick",
      61.43
     ]
@@ -469,6 +515,49 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "cc_video",
+      "src": "th14_b",
+      "at": 0,
+      "out": [
+       "L_p8_10",
+       -0.3
+      ]
+     },
+     {
+      "k": "cc_result",
+      "at": 0.05,
+      "title": "Victory",
+      "veil": 0.15,
+      "stars": [
+       [
+        "att",
+        0
+       ],
+       [
+        "att",
+        0.2
+       ],
+       [
+        "att",
+        0.4
+       ]
+      ],
+      "btn": "Attack again",
+      "btnAt": [
+       "again",
+       -0.5
+      ],
+      "pressAt": [
+       "again",
+       0.1
+      ],
+      "bw": 420,
+      "out": [
+       "L_p8_10",
+       -0.3
+      ]
+     },
      {
       "k": "cc_timer",
       "at": [
@@ -498,119 +587,6 @@
         "frac": 0.2
        }
       ]
-     },
-     {
-      "k": "cc_village",
-      "at": 0,
-      "items": [
-       {
-        "sp": "s_th17",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
-      "dim": 0.3,
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      },
-      "out": [
-       "L_p8_10",
-       -0.3
-      ]
-     },
-     {
-      "k": "cc_result",
-      "at": 0.05,
-      "title": "Victory",
-      "veil": 0.3,
-      "stars": [
-       [
-        "att",
-        0
-       ],
-       [
-        "att",
-        0.2
-       ],
-       [
-        "att",
-        0.4
-       ]
-      ],
-      "btn": "Attack again",
-      "btnAt": [
-       "again",
-       -0.5
-      ],
-      "pressAt": [
-       "again",
-       0.1
-      ],
-      "bw": 420,
-      "out": [
-       "L_p8_10",
-       -0.3
-      ]
      }
     ],
     "seed": 102,
@@ -636,54 +612,6 @@
    "snd": [
     [
      "ui",
-     68.42
-    ],
-    [
-     "tick",
-     68.72
-    ],
-    [
-     "ui",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "pop",
-     63.97
-    ],
-    [
-     "tick",
      63.97
     ],
     [
@@ -693,6 +621,14 @@
     [
      "coin",
      65.84
+    ],
+    [
+     "ui",
+     68.42
+    ],
+    [
+     "tick",
+     68.72
     ]
    ]
   },
@@ -702,10 +638,9 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "rama",
+      "k": "cc_video",
+      "src": "rama_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Clash-A-Rama",
       "sub": "A web series on YouTube, from 2016",
       "labAt": [
@@ -719,28 +654,7 @@
       "out": [
        "L_p8_11",
        -0.2
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
-     },
-     {
-      "k": "zphoto",
-      "src": "sc_rama",
-      "at": 4.2,
-      "credit": "Clash of Clans \u00b7 Supercell",
-      "out": 7.1,
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      },
      {
       "k": "zphoto",
@@ -791,12 +705,8 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      73.97
-    ],
-    [
-     "paper",
-     77.97
     ],
     [
      "paper",
@@ -810,23 +720,15 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "sc_th18",
+      "k": "cc_video",
+      "src": "th18_a",
       "at": 0,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "label": "Town Hall 18",
       "sub": "November 2025",
       "labAt": [
        "th",
        -0.3
-      ],
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      }
     ],
     "seed": 104,
@@ -845,7 +747,7 @@
    ],
    "snd": [
     [
-     "paper",
+     "ui",
      87.27
     ]
    ]
@@ -972,22 +874,24 @@
    "props": {
     "els": [
      {
-      "k": "cc_result",
+      "k": "cc_video",
+      "src": "sq_a",
       "at": 0,
-      "veil": 0.34,
-      "title": "Squad Busters",
+      "label": "Squad Busters",
       "sub": "Worldwide launch: May 2024",
+      "out": [
+       "L_p8_15",
+       -0.2
+      ],
       "subAt": [
        "may",
        -0.3
-      ],
-      "stars": [
-       [
-        "may",
-        0
-       ]
-      ],
-      "out": [
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "sq_b",
+      "at": [
        "L_p8_15",
        -0.2
       ]
@@ -999,7 +903,7 @@
        -0.15
       ],
       "bad": true,
-      "veil": 0.34,
+      "veil": 0.3,
       "title": "Squad Busters",
       "sub": "Shutdown announced: 30 October 2025",
       "subAt": [
@@ -1030,73 +934,7 @@
      }
     ],
     "seed": 106,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls_games",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.77
-     },
-     {
-      "src": "ls24w",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.62,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 7.640000000000001
-     },
-     {
-      "src": "ls24n",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 7.49,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 11.510000000000002
-     },
-     {
-      "src": "ls14",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 11.360000000000001,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 15.38
-     },
-     {
-      "src": "sp_hj25",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 15.23,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 96.09,
    "dur": 19.346,
@@ -1127,6 +965,10 @@
     ],
     [
      "ui",
+     103.37
+    ],
+    [
+     "ui",
      103.42
     ],
     [
@@ -1145,133 +987,133 @@
    "id": "p8_01",
    "start": 8.2,
    "dur": 3.79,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_01.wav",
    "text": "In May 2024, a footballer walked into the village."
   },
   {
    "id": "p8_02",
    "start": 12.64,
    "dur": 6.99,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_02.wav",
    "text": "Erling Haaland, the Manchester City striker, and a Clash player himself, became a character in the game for a month."
   },
   {
    "id": "p8_03",
    "start": 20.53,
    "dur": 4.19,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_03.wav",
    "text": "It was the first time a real person had been put inside Clash of Clans."
   },
   {
    "id": "p8_03b",
    "start": 25.37,
    "dur": 5.01,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_03b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_03b.wav",
    "text": "His character took the place of the Barbarian King, the first hero the game ever had."
   },
   {
    "id": "p8_04",
    "start": 31.28,
    "dur": 3.54,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_04.wav",
    "text": "In November 2024 came Town Hall 17."
   },
   {
    "id": "p8_05",
    "start": 35.72,
    "dur": 5.67,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_05.wav",
    "text": "And then, in March 2025, Supercell removed the thing the game had been built on."
   },
   {
    "id": "p8_06",
    "start": 42.29,
    "dur": 5.43,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_06.wav",
    "text": "Since 2012, training an army had taken time. You attacked, and then you waited."
   },
   {
    "id": "p8_07",
    "start": 48.37,
    "dur": 2.53,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_07.wav",
    "text": "It had been that way for thirteen years."
   },
   {
    "id": "p8_08",
    "start": 51.8,
    "dur": 5.96,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_08.wav",
    "text": "With the March 2025 update, training times were gone. So was the wait for heroes to heal."
   },
   {
    "id": "p8_08b",
    "start": 58.41,
    "dur": 4.66,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_08b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_08b.wav",
    "text": "Supercell named the update Clash Anytime, and wrote that the wait was over."
   },
   {
    "id": "p8_09",
    "start": 63.97,
    "dur": 4.1,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_09.wav",
    "text": "A player could now attack, and attack again, for as long as they liked."
   },
   {
    "id": "p8_10",
    "start": 68.72,
    "dur": 4.35,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_10.wav",
    "text": "The timers on buildings stayed. But the oldest wait in the game was over."
   },
   {
    "id": "p8_10b",
    "start": 73.97,
    "dur": 6.71,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_10b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_10b.wav",
    "text": "The Clash characters already had a cartoon. Clash-A-Rama, a web series on YouTube, began in 2016."
   },
   {
    "id": "p8_11",
    "start": 81.33,
    "dur": 5.04,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_11.wav",
    "text": "On the 20th of May 2025, Netflix announced an animated Clash series."
   },
   {
    "id": "p8_12",
    "start": 87.27,
    "dur": 3.93,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_12.wav",
    "text": "And in November 2025, Town Hall 18 arrived."
   },
   {
    "id": "p8_13",
    "start": 92.1,
    "dur": 3.09,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_13.wav",
    "text": "But around the old game, the newer ones kept falling."
   },
   {
    "id": "p8_14",
    "start": 96.09,
    "dur": 6.83,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_14.wav",
    "text": "Squad Busters, a game that mixed characters from every Supercell world, launched worldwide in May 2024."
   },
   {
    "id": "p8_15",
    "start": 103.57,
    "dur": 4.92,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_15.wav",
    "text": "On the 30th of October 2025, Supercell announced it would shut down."
   },
   {
    "id": "p8_16",
    "start": 109.14,
    "dur": 4.996,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p8_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p8_16.wav",
    "text": "It had lasted seventeen months. Clash of Clans was in its fourteenth year."
   }
  ],

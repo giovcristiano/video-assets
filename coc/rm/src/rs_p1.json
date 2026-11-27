@@ -1088,83 +1088,45 @@
    "props": {
     "els": [
      {
-      "k": "cc_browser",
+      "k": "cc_video",
+      "src": "gun_a",
       "at": 0,
-      "urlAt": [
-       "web",
-       -0.6
-      ],
-      "nameAt": [
+      "label": "Gunshine",
+      "sub": "Supercell's first game",
+      "kind": "tv",
+      "labAt": [
        "g",
        -0.1
       ],
-      "rows": [
-       {
-        "text": "Supercell's first game",
-        "at": [
-         "g",
-         0.5
-        ]
-       },
-       {
-        "text": "An online role-playing game with guns",
-        "at": [
-         "rpg",
-         -0.3
-        ]
-       },
-       {
-        "text": "The plan: every device",
-        "at": [
-         "dev",
-         -0.5
-        ]
-       }
-      ]
+      "out": [
+       "L_p1_11b",
+       -0.2
+      ],
+      "ar": 0.6388
+     },
+     {
+      "k": "cc_video",
+      "src": "gun_d",
+      "at": [
+       "L_p1_11b",
+       -0.2
+      ],
+      "label": "An online role-playing game with guns",
+      "sub": "The plan: every device",
+      "kind": "tv",
+      "labAt": [
+       "rpg",
+       -0.3
+      ],
+      "subAt": [
+       "dev",
+       -0.5
+      ],
+      "ar": 0.6408
      }
     ],
     "seed": 21,
-    "flat": true,
-    "bg": [
-     {
-      "src": "otaniemi",
-      "cap": "Aatu Dorochenko \u00b7 CC BY-SA 4.0",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.7266666666666666
-     },
-     {
-      "src": "bridge",
-      "cap": "JIP \u00b7 CC BY-SA 4.0",
-      "at": 3.5766666666666667,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 7.553333333333334
-     },
-     {
-      "src": "espoo",
-      "cap": "Tiia Monto \u00b7 CC BY-SA 3.0",
-      "at": 7.403333333333333,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 93.035,
    "dur": 11.48,
@@ -1189,16 +1151,8 @@
      93.035
     ],
     [
-     "tick",
-     94.755
-    ],
-    [
-     "tick",
-     99.035
-    ],
-    [
-     "tick",
-     101.985
+     "ui",
+     98.235
     ]
    ]
   },
@@ -1297,16 +1251,11 @@
    "props": {
     "els": [
      {
-      "k": "cc_browser",
+      "k": "cc_video",
+      "src": "gun_b",
       "at": 0,
-      "urlAt": -5,
-      "nameAt": -5,
-      "closeAt": [
-       "gave",
-       0.55
-      ],
-      "deadTitle": "Gunshine: abandoned",
-      "deadSub": "November 2011"
+      "kind": "tv",
+      "ar": 0.6338
      },
      {
       "k": "cc_popup",
@@ -1321,7 +1270,7 @@
       "title": "Gunshine",
       "w": 980,
       "h": 520,
-      "veil": 0.16,
+      "veil": 0.3,
       "lines": [
        {
         "text": "November 2011",
@@ -1349,34 +1298,7 @@
      }
     ],
     "seed": 23,
-    "flat": true,
-    "bg": [
-     {
-      "src": "niitty",
-      "cap": "Drefer \u00b7 CC BY-SA 4.0",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 2.695
-     },
-     {
-      "src": "box",
-      "cap": "MrBeastRapper \u00b7 CC BY-SA 4.0",
-      "at": 2.545,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 110.605,
    "dur": 5.59,
@@ -1394,10 +1316,6 @@
     [
      "ui",
      110.605
-    ],
-    [
-     "sub",
-     114.445
     ],
     [
      "ui",
@@ -1578,140 +1496,140 @@
    "id": "p1_01",
    "start": 8.2,
    "dur": 7.9,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_01.wav",
    "text": "Helsinki, the year 2000. Ilkka Paananen becomes chief executive of a small mobile games studio called Sumea."
   },
   {
    "id": "p1_02",
    "start": 17.1,
    "dur": 3.465,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_02.wav",
    "text": "One of its founders is a designer named Mikko Kodisoja."
   },
   {
    "id": "p1_03",
    "start": 21.465,
    "dur": 6.32,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_03.wav",
    "text": "In 2004, an American company, Digital Chocolate, buys the studio. The two of them stay on."
   },
   {
    "id": "p1_04",
    "start": 28.685,
    "dur": 4.4,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_04.wav",
    "text": "In 2010, Kodisoja leaves. Paananen follows soon after."
   },
   {
    "id": "p1_05",
    "start": 33.985,
    "dur": 7.25,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_05.wav",
    "text": "On the 14th of May 2010, with four other founders, they register a new company. They call it Supercell."
   },
   {
    "id": "p1_06",
    "start": 42.235,
    "dur": 4.92,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_06.wav",
    "text": "The first office is in Niittykumpu, a district of Espoo, just outside Helsinki."
   },
   {
    "id": "p1_07",
    "start": 48.055,
    "dur": 7.51,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_07.wav",
    "text": "By the company's own account, it was one room of 30 square metres, with six desks from a recycling centre, and a coffee maker."
   },
   {
    "id": "p1_08",
    "start": 56.465,
    "dur": 6.5,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_08.wav",
    "text": "As more people arrived, the chief executive moved his desk into the hallway. His desk was a cardboard box."
   },
   {
    "id": "p1_09",
    "start": 63.965,
    "dur": 7.88,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_09.wav",
    "text": "The money was small. The two of them put in 250,000 euros. A Finnish state agency lent 400,000 more."
   },
   {
    "id": "p1_09b",
    "start": 72.495,
    "dur": 5.33,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_09b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_09b.wav",
    "text": "That October, outside investors added a seed round of 750,000 euros."
   },
   {
    "id": "p1_10",
    "start": 78.825,
    "dur": 7.6,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_10.wav",
    "text": "The idea was big. Small teams, which they called cells, would each make a game, and decide for themselves what to do with it."
   },
   {
    "id": "p1_10b",
    "start": 87.325,
    "dur": 4.81,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_10b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_10b.wav",
    "text": "Paananen has said his goal is to be the least powerful chief executive in the world."
   },
   {
    "id": "p1_11",
    "start": 93.035,
    "dur": 4.8,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_11.wav",
    "text": "Their first game was called Gunshine. It ran in a web browser, and on Facebook."
   },
   {
    "id": "p1_11b",
    "start": 98.435,
    "dur": 5.18,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_11b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_11b.wav",
    "text": "It was an online role-playing game with guns, and the plan was for it to work on every device."
   },
   {
    "id": "p1_12",
    "start": 104.515,
    "dur": 5.19,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_12.wav",
    "text": "In May 2011, the investor Accel Partners put 8 million euros into the company."
   },
   {
    "id": "p1_13",
    "start": 110.605,
    "dur": 4.69,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_13.wav",
    "text": "Six months later, in November 2011, Supercell gave up on Gunshine."
   },
   {
    "id": "p1_14",
    "start": 116.195,
    "dur": 4.4,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_14.wav",
    "text": "The players were not staying. And the world was moving to a new kind of screen."
   },
   {
    "id": "p1_15",
    "start": 121.245,
    "dur": 4.87,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_15.wav",
    "text": "So the company made a decision. From now on, it would build for the iPad first."
   },
   {
    "id": "p1_16",
    "start": 127.115,
    "dur": 5.11,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_16.wav",
    "text": "It had one more habit. When a game was killed, the team that made it was given champagne."
   },
   {
    "id": "p1_17",
    "start": 132.925,
    "dur": 2.92,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p1_17.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p1_17.wav",
    "text": "In the next year, they would open quite a few bottles."
   }
  ],

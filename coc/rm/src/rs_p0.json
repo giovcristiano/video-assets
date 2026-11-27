@@ -19,7 +19,7 @@
       ],
       "out": [
        "sixty",
-       -0.2
+       -0.4
       ],
       "zoom": [
        1.03,
@@ -30,23 +30,12 @@
       "vig": 0.4
      },
      {
-      "k": "cc_frame",
-      "kind": "tv",
+      "k": "cc_video",
+      "src": "rev_a",
       "at": [
        "sixty",
        -0.4
       ],
-      "src": "ls2019",
-      "chip": "Super Bowl XLIX",
-      "timer": {
-       "from": 60,
-       "to": 54,
-       "dur": 6,
-       "at": [
-        "sixty",
-        0
-       ]
-      },
       "label": "60 seconds",
       "sub": "The most expensive television on Earth",
       "subAt": [
@@ -78,15 +67,6 @@
     [
      "ui",
      5.42
-    ],
-    [
-     "roll",
-     5.82,
-     11.82
-    ],
-    [
-     "land",
-     11.82
     ]
    ]
   },
@@ -96,69 +76,46 @@
    "props": {
     "els": [
      {
-      "k": "cc_shop",
+      "k": "cc_video",
+      "src": "rev_d",
       "at": 0,
-      "title": "Super Bowl XLIX",
-      "items": [
-       {
-        "name": "60 seconds\nof television",
-        "big": "0:60",
-        "qty": "1 February 2015",
-        "price": "About $9M",
-        "at": 0.2,
-        "pressAt": [
-         "cost",
-         0.9
-        ],
-        "sold": "Bought"
-       }
-      ],
       "out": [
        "actor",
        -0.1
       ],
-      "veil": 0.16
+      "big": {
+       "at": [
+        "cost",
+        -0.2
+       ],
+       "text": "About $9M",
+       "s": 170,
+       "y": 380,
+       "top": "60 seconds of television",
+       "out": [
+        "actor",
+        -0.4
+       ]
+      },
+      "veil": 0.25
      },
      {
-      "k": "zphoto",
-      "src": "p_neeson",
+      "k": "cc_video",
+      "src": "rev_b",
       "at": [
        "actor",
        -0.1
       ],
-      "credit": "Liam Neeson, 2008 \u00b7 Karen Seto / ???? from Toronto, Canada \u00b7 CC BY 2.0",
       "label": "Liam Neeson",
       "sub": "The actor in the advert",
       "labAt": [
        "actor",
        0.3
-      ],
-      "pos": "50% 25%",
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.96,
-      "sat": 1.0,
-      "vig": 0.4
+      ]
      }
     ],
     "seed": 2,
-    "flat": true,
-    "bg": [
-     {
-      "src": "sbfly",
-      "cap": "(U.S. Air Force photo by Staff Sgt. Staci Miller) \u00b7 Public domain",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 10.528,
    "dur": 5.82,
@@ -178,16 +135,12 @@
      10.528
     ],
     [
-     "pop",
-     10.728
+     "tick",
+     10.828
     ],
     [
-     "coin",
-     11.928
-    ],
-    [
-     "paper",
-     13.198
+     "ui",
+     13.398
     ]
    ]
   },
@@ -197,92 +150,50 @@
    "props": {
     "els": [
      {
-      "k": "cc_popup",
-      "at": 0.1,
-      "title": "Clash of Clans",
-      "w": 1000,
-      "h": 620,
-      "left": true,
-      "lines": [
+      "k": "cc_video",
+      "src": "free_a",
+      "at": 0,
+      "cy": 400,
+      "caps": [
        {
-        "g": true,
-        "text": "Free",
-        "s": 96,
         "at": [
          "free",
          -0.1
         ],
-        "hold": true
+        "text": "Free",
+        "s": 150,
+        "c": "#ffe45c"
        },
        {
-        "text": "Console",
         "at": [
          "con",
          -0.3
         ],
-        "strike": [
-         "con",
-         0.25
-        ],
-        "s": 50
+        "text": "No console",
+        "s": 84
        },
        {
-        "text": "Box",
         "at": [
          "box",
          -0.3
         ],
-        "strike": [
-         "box",
-         0.2
-        ],
-        "s": 50
+        "text": "No box",
+        "s": 84
        },
        {
-        "text": "Sequel",
         "at": [
          "seq",
          -0.3
         ],
-        "strike": [
-         "seq",
-         0.3
-        ],
-        "s": 50
+        "text": "No sequel",
+        "s": 84
        }
       ],
-      "veil": 0.16
+      "veil": 0.2
      }
     ],
     "seed": 3,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls15",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 2.8049999999999997
-     },
-     {
-      "src": "ls16h",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 2.655,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 16.348,
    "dur": 5.81,
@@ -301,7 +212,7 @@
    "snd": [
     [
      "ui",
-     16.448
+     16.348
     ],
     [
      "tick",
@@ -312,24 +223,12 @@
      18.028
     ],
     [
-     "sub",
-     18.578
-    ],
-    [
      "tick",
      19.078
     ],
     [
-     "sub",
-     19.578
-    ],
-    [
      "tick",
      20.098
-    ],
-    [
-     "sub",
-     20.698
     ]
    ]
   },
@@ -339,9 +238,14 @@
    "props": {
     "els": [
      {
+      "k": "cc_video",
+      "src": "ride_a",
+      "at": 0
+     },
+     {
       "k": "cc_bars",
       "at": 0,
-      "veil": 0.34,
+      "veil": 0.35,
       "title": "The company behind it",
       "rows": [
        {
@@ -368,34 +272,7 @@
      }
     ],
     "seed": 4,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls15x",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.33
-     },
-     {
-      "src": "ls19l",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.18,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 22.158,
    "dur": 6.86,
@@ -410,6 +287,10 @@
     "co04"
    ],
    "snd": [
+    [
+     "ui",
+     22.158
+    ],
     [
      "ui",
      22.158
@@ -566,105 +447,16 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
+      "k": "cc_video",
+      "src": "th16_c",
       "at": 0,
-      "items": [
-       {
-        "sp": "s_th19",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": 0
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": 0
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": 0
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": 0
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": 0
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": 0
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": 0
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": 0
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": 0
-       }
-      ],
-      "title": "Fourteen years later",
       "sub": "People still open it every day",
+      "ss": 4.5,
+      "title": "Fourteen years later",
       "subAt": [
        "open",
        -0.2
-      ],
-      "hud": {
-       "name": "Your village",
-       "lvl": 19,
-       "battle": true,
-       "shop": true,
-       "bars": [
-        {
-         "k": "gold",
-         "text": "Gold"
-        },
-        {
-         "k": "elixir",
-         "text": "Elixir"
-        },
-        {
-         "k": "gem",
-         "text": "Gems",
-         "w": 300
-        }
-       ]
-      },
-      "walls": {
-       "r": 4.5,
-       "at": 0.2,
-       "per": 0.006
-      }
+      ]
      }
     ],
     "seed": 7,
@@ -687,46 +479,6 @@
     [
      "ui",
      38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "pop",
-     38.698
-    ],
-    [
-     "tick",
-     38.898
     ]
    ]
   },
@@ -832,63 +584,63 @@
    "id": "co01",
    "start": 0.9,
    "dur": 8.728,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co01.wav",
    "text": "On the 1st of February 2015, during the Super Bowl, a mobile game bought sixty seconds of the most expensive television on Earth."
   },
   {
    "id": "co02",
    "start": 10.528,
    "dur": 4.82,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co02.wav",
    "text": "The slot cost about 9 million dollars. The actor in it was Liam Neeson."
   },
   {
    "id": "co03",
    "start": 16.348,
    "dur": 4.81,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co03.wav",
    "text": "The game was free. It had no console, no box, and no sequel."
   },
   {
    "id": "co04",
    "start": 22.158,
    "dur": 5.86,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co04.wav",
    "text": "That year, the company behind it took in 2.3 billion dollars, with just three games."
   },
   {
    "id": "co05",
    "start": 29.018,
    "dur": 5.31,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co05.wav",
    "text": "Three years earlier, it had been a small company in Finland that had just thrown its only game away."
   },
   {
    "id": "co06",
    "start": 35.228,
    "dur": 2.47,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co06.wav",
    "text": "What they built next took about six months."
   },
   {
    "id": "co07",
    "start": 38.698,
    "dur": 4.99,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co07.wav",
    "text": "Fourteen years later, people still open it every day, to check on a village."
   },
   {
    "id": "co08",
    "start": 45.188,
    "dur": 3.29,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co08.wav",
    "text": "This is the entire story of Clash of Clans."
   },
   {
    "id": "co09",
    "start": 49.878,
    "dur": 3.143,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/co09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/co09.wav",
    "text": "And it starts in a room with six second-hand desks."
   }
  ],

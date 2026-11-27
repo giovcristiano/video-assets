@@ -148,11 +148,9 @@
    "props": {
     "els": [
      {
-      "k": "cc_hud",
+      "k": "cc_video",
+      "src": "th19_a",
       "at": 0,
-      "bg": "ls14",
-      "b": 0.8,
-      "credit": "Clash of Clans \u00b7 Supercell",
       "hud": {
        "name": "Supercell",
        "lvl": 16,
@@ -190,7 +188,8 @@
        "y": 330,
        "top": "People a month playing its games",
        "sub": "About"
-      }
+      },
+      "veil": 0.2
      }
     ],
     "seed": 108,
@@ -370,91 +369,16 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
+      "k": "cc_video",
+      "src": "sc26_a",
       "at": 0,
-      "items": [
-       {
-        "sp": "s_th18",
-        "i": 0,
-        "j": 0,
-        "w": 230,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_storage",
-        "i": -3,
-        "j": 1,
-        "w": 120,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_storage",
-        "i": 1,
-        "j": -3,
-        "w": 125,
-        "at": -2
-       },
-       {
-        "sp": "s_gold_mine",
-        "i": -4,
-        "j": -2,
-        "w": 105,
-        "at": -2
-       },
-       {
-        "sp": "s_elixir_col",
-        "i": -2,
-        "j": -4,
-        "w": 92,
-        "at": -2
-       },
-       {
-        "sp": "s_cannon",
-        "i": 3,
-        "j": 1,
-        "w": 100,
-        "at": -2
-       },
-       {
-        "sp": "s_archer",
-        "i": 1,
-        "j": 3,
-        "w": 78,
-        "at": -2
-       },
-       {
-        "sp": "s_builder_hut",
-        "i": 6,
-        "j": -5,
-        "w": 76,
-        "at": -2
-       },
-       {
-        "sp": "s_clan_castle",
-        "i": -3,
-        "j": 4,
-        "w": 120,
-        "at": -2
-       }
-      ],
+      "sub": "The one that does not go away",
       "title": "Not the fastest growing game Supercell has",
       "ts": 50,
-      "sub": "The one that does not go away",
       "subAt": [
        "away",
        -0.4
-      ],
-      "hud": {
-       "name": "Clash of Clans",
-       "lvl": 14,
-       "battle": true,
-       "shop": true
-      },
-      "walls": {
-       "r": 4.5,
-       "at": -2,
-       "per": 0.006
-      }
+      ]
      }
     ],
     "seed": 110,
@@ -476,46 +400,6 @@
     [
      "ui",
      44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "pop",
-     44.375
-    ],
-    [
-     "tick",
-     44.375
     ]
    ]
   },
@@ -524,6 +408,17 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "cc_video",
+      "src": "hj26_a",
+      "at": 0,
+      "out": 6.3
+     },
+     {
+      "k": "cc_video",
+      "src": "sc26_b",
+      "at": 6.3
+     },
      {
       "k": "cc_popup",
       "at": 0,
@@ -573,64 +468,11 @@
         ]
        }
       ],
-      "veil": 0.16
+      "veil": 0.26
      }
     ],
     "seed": 111,
-    "flat": true,
-    "bg": [
-     {
-      "src": "sp_lny26",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.1599999999999997
-     },
-     {
-      "src": "sp_anime26",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.01,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 6.42
-     },
-     {
-      "src": "sp_skel",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 6.27,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 9.68
-     },
-     {
-      "src": "sp_sound",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 9.53,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 50.565,
    "dur": 13.04,
@@ -651,6 +493,14 @@
     "p9_05c"
    ],
    "snd": [
+    [
+     "ui",
+     50.565
+    ],
+    [
+     "ui",
+     56.865
+    ],
     [
      "ui",
      50.565
@@ -679,9 +529,14 @@
    "props": {
     "els": [
      {
+      "k": "cc_video",
+      "src": "wc26_a",
+      "at": 0
+     },
+     {
       "k": "cc_result",
       "at": 0,
-      "veil": 0.34,
+      "veil": 0.25,
       "title": "World Championship",
       "ts": 72,
       "sub": "2026",
@@ -715,34 +570,7 @@
      }
     ],
     "seed": 112,
-    "flat": true,
-    "bg": [
-     {
-      "src": "sc_tt",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.33
-     },
-     {
-      "src": "sc_arena",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.18,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 63.605,
    "dur": 6.86,
@@ -757,6 +585,10 @@
     "p9_06"
    ],
    "snd": [
+    [
+     "ui",
+     63.605
+    ],
     [
      "ui",
      63.605
@@ -884,50 +716,13 @@
    "props": {
     "els": [
      {
-      "k": "cc_th",
-      "at": [
+      "k": "cc_video",
+      "src": "th19_b",
+      "at": 0,
+      "out": [
        "L_p9_09",
        -0.4
-      ],
-      "items": [
-       {
-        "sp": "s_th15",
-        "label": "Town Hall 15"
-       },
-       {
-        "sp": "s_th16",
-        "label": "Town Hall 16"
-       },
-       {
-        "sp": "s_th17",
-        "label": "Town Hall 17"
-       },
-       {
-        "sp": "s_th18",
-        "label": "Town Hall 18"
-       },
-       {
-        "sp": "s_th19",
-        "label": "Town Hall 19",
-        "sub": "16 November 2026",
-        "note": "New defences \u00b7 troops that guard the Town Hall itself",
-        "noteAt": [
-         "def",
-         -0.2
-        ]
-       }
-      ],
-      "f0": 1,
-      "cam": [
-       {
-        "at": [
-         "th",
-         -0.6
-        ],
-        "i": 4
-       }
-      ],
-      "travel": 1.3
+      ]
      },
      {
       "k": "cc_popup",
@@ -936,7 +731,7 @@
        "L_p9_09",
        -0.4
       ],
-      "veil": 0.16,
+      "veil": 0.15,
       "title": "Update",
       "w": 1150,
       "h": 540,
@@ -973,37 +768,41 @@
         ]
        }
       ]
+     },
+     {
+      "k": "cc_video",
+      "src": "th19_c",
+      "at": [
+       "L_p9_09",
+       -0.4
+      ],
+      "label": "Town Hall 19",
+      "sub": "16 November 2026",
+      "ss": 1.3,
+      "labAt": [
+       "th",
+       -0.3
+      ],
+      "cy": 70,
+      "caps": [
+       {
+        "at": [
+         "def",
+         -0.2
+        ],
+        "text": "New defences",
+        "sub": "Troops that guard the Town Hall itself",
+        "s": 60,
+        "subAt": [
+         "tr",
+         -0.3
+        ]
+       }
+      ]
      }
     ],
     "seed": 114,
-    "flat": true,
-    "bg": [
-     {
-      "src": "sc_titans",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.1
-     },
-     {
-      "src": "th18puz",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 2.95,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 76.045,
    "dur": 14.73,
@@ -1029,11 +828,7 @@
    "snd": [
     [
      "ui",
-     82.495
-    ],
-    [
-     "tick",
-     82.735
+     76.045
     ],
     [
      "ui",
@@ -1054,6 +849,14 @@
     [
      "coin",
      82.345
+    ],
+    [
+     "ui",
+     82.495
+    ],
+    [
+     "tick",
+     85.695
     ]
    ]
   },
@@ -1675,6 +1478,21 @@
    "props": {
     "els": [
      {
+      "k": "cc_video",
+      "src": "bye_b",
+      "at": 0,
+      "label": "A builder is finishing an upgrade",
+      "out": [
+       "L_p9_17",
+       -0.3
+      ],
+      "ls": 50,
+      "labAt": [
+       "b",
+       -0.2
+      ]
+     },
+     {
       "k": "cc_village",
       "at": 0,
       "items": [
@@ -1807,38 +1625,6 @@
        ],
        "per": 0.006
       }
-     },
-     {
-      "k": "cc_timer",
-      "at": 0,
-      "sp": "s_th19",
-      "w": 340,
-      "name": "Upgrading",
-      "steps": [
-       {
-        "at": 0,
-        "text": "Almost done",
-        "frac": 0.93
-       }
-      ],
-      "gem": {
-       "at": 99,
-       "cost": "",
-       "pressAt": [
-        "fin",
-        0.5
-       ],
-       "done": "Upgrade complete!"
-      },
-      "hud": {
-       "builders": "0/6",
-       "battle": false,
-       "shop": false
-      },
-      "out": [
-       "L_p9_17",
-       -0.3
-      ]
      }
     ],
     "seed": 119,
@@ -1862,6 +1648,10 @@
     "p9_17"
    ],
    "snd": [
+    [
+     "ui",
+     121.56
+    ],
     [
      "ui",
      121.56
@@ -1909,22 +1699,6 @@
     [
      "tick",
      125.49
-    ],
-    [
-     "ui",
-     121.56
-    ],
-    [
-     "tick",
-     121.56
-    ],
-    [
-     "tick",
-     220.56
-    ],
-    [
-     "coin",
-     124.37
     ]
    ]
   },
@@ -1993,154 +1767,154 @@
    "id": "p9_01",
    "start": 8.2,
    "dur": 5.09,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_01.wav",
    "text": "In February 2026, Supercell published its results for 2025."
   },
   {
    "id": "p9_02",
    "start": 13.94,
    "dur": 6.065,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_02.wav",
    "text": "Revenue was 2.65 billion euros, down 4 percent. Profit was up."
   },
   {
    "id": "p9_03",
    "start": 20.905,
    "dur": 6.73,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_03.wav",
    "text": "About 290 million people a month were playing its games. The company had 890 staff."
   },
   {
    "id": "p9_04",
    "start": 28.535,
    "dur": 6.75,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_04.wav",
    "text": "Paananen wrote that Clash of Clans now moves gradually, without the dizzying ups and downs of the newer games."
   },
   {
    "id": "p9_04b",
    "start": 35.935,
    "dur": 7.54,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_04b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_04b.wav",
    "text": "He also said Supercell had doubled its spending on new games in 2025, and planned to double it again in 2026."
   },
   {
    "id": "p9_05",
    "start": 44.375,
    "dur": 5.29,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_05.wav",
    "text": "It is not the fastest growing game Supercell has. It is the one that does not go away."
   },
   {
    "id": "p9_05b",
    "start": 50.565,
    "dur": 5.47,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_05b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_05b.wav",
    "text": "Through 2026 the updates kept coming. February, May, June."
   },
   {
    "id": "p9_05c",
    "start": 56.685,
    "dur": 6.02,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_05c.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_05c.wav",
    "text": "In April, Supercell handed the development of another of its old games, Boom Beach, to an outside studio."
   },
   {
    "id": "p9_06",
    "start": 63.605,
    "dur": 5.96,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_06.wav",
    "text": "In 2026, its World Championship returned, with a prize pool of 1 million dollars."
   },
   {
    "id": "p9_07",
    "start": 70.465,
    "dur": 4.68,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_07.wav",
    "text": "That summer, a Clash pop-up event ran in San Diego, from July to September."
   },
   {
    "id": "p9_08",
    "start": 76.045,
    "dur": 6.2,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_08.wav",
    "text": "And on the 16th of November 2026, the game received an update called The Clash of Titans."
   },
   {
    "id": "p9_09",
    "start": 82.895,
    "dur": 1.89,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_09.wav",
    "text": "It brought Town Hall 19."
   },
   {
    "id": "p9_09b",
    "start": 85.435,
    "dur": 4.34,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_09b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_09b.wav",
    "text": "It added new defences, and troops that fight to protect the Town Hall itself."
   },
   {
    "id": "p9_10",
    "start": 90.775,
    "dur": 4.82,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_10.wav",
    "text": "At launch, in 2012, there were eight levels. There are now nineteen."
   },
   {
    "id": "p9_11",
    "start": 96.595,
    "dur": 4.69,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_11.wav",
    "text": "The village is still there. So are the gold mines, the elixir, and the green gems."
   },
   {
    "id": "p9_12",
    "start": 101.935,
    "dur": 4.73,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_12.wav",
    "text": "So is the idea, that a small team should decide what happens to its own game."
   },
   {
    "id": "p9_13",
    "start": 107.565,
    "dur": 3.01,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_13.wav",
    "text": "It began in a room with six second-hand desks."
   },
   {
    "id": "p9_14",
    "start": 111.225,
    "dur": 4.015,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_14.wav",
    "text": "Then a game with the code name Magic, made in about six months."
   },
   {
    "id": "p9_15",
    "start": 116.14,
    "dur": 4.42,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_15.wav",
    "text": "It has outlived the game that came before it, and most of the games that came after it."
   },
   {
    "id": "p9_16",
    "start": 121.56,
    "dur": 3.48,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_16.wav",
    "text": "Somewhere, right now, a builder is finishing an upgrade."
   },
   {
    "id": "p9_17",
    "start": 125.79,
    "dur": 3.52,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_17.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_17.wav",
    "text": "And somebody is opening the game, just to check on their village."
   },
   {
    "id": "p9_18",
    "start": 130.91,
    "dur": 5.196,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p9_18.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p9_18.wav",
    "text": "If you want the entire story of another game, subscribe to TropicGames, and tell us which one."
   }
  ],

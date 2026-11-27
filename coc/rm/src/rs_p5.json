@@ -23,8 +23,25 @@
    "props": {
     "els": [
      {
-      "k": "cc_village",
+      "k": "cc_video",
+      "src": "ride_b",
       "at": 0,
+      "title": "The shield",
+      "titleAt": [
+       "sh",
+       -0.3
+      ],
+      "out": [
+       "L_p5_02",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_village",
+      "at": [
+       "L_p5_02",
+       -0.2
+      ],
       "items": [
        {
         "sp": "s_th9",
@@ -92,8 +109,8 @@
       ],
       "title": "The shield",
       "titleAt": [
-       "sh",
-       -0.3
+       "L_p5_02",
+       -0.2
       ],
       "sub": "For hours, nobody else can attack you",
       "subAt": [
@@ -152,6 +169,10 @@
     [
      "ui",
      7.8
+    ],
+    [
+     "ui",
+     11.563
     ],
     [
      "pop",
@@ -811,6 +832,32 @@
         "c": "#ff9a88"
        }
       }
+     },
+     {
+      "k": "cc_video",
+      "src": "gowipe_a",
+      "at": [
+       "L_p5_09",
+       -0.2
+      ],
+      "cy": 80,
+      "caps": [
+       {
+        "at": [
+         "farm",
+         -0.3
+        ],
+        "text": "Farmed in peace for years"
+       },
+       {
+        "at": [
+         "raid",
+         -0.3
+        ],
+        "text": "Suddenly raided",
+        "c": "#ff9a88"
+       }
+      ]
      }
     ],
     "seed": 69,
@@ -889,6 +936,18 @@
     [
      "tick",
      52.488
+    ],
+    [
+     "ui",
+     54.698
+    ],
+    [
+     "tick",
+     55.228
+    ],
+    [
+     "tick",
+     57.648
     ]
    ]
   },
@@ -985,6 +1044,11 @@
    "props": {
     "els": [
      {
+      "k": "cc_video",
+      "src": "bomb_a",
+      "at": 0
+     },
+     {
       "k": "cc_popup",
       "at": 0,
       "title": "Update",
@@ -1030,51 +1094,11 @@
         ]
        }
       ],
-      "veil": 0.16
+      "veil": 0.26
      }
     ],
     "seed": 71,
-    "flat": true,
-    "bg": [
-     {
-      "src": "ls15x",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 4.08
-     },
-     {
-      "src": "ls16h",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.9299999999999997,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 8.26
-     },
-     {
-      "src": "ls15",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 8.11,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 67.288,
    "dur": 12.545,
@@ -1095,6 +1119,10 @@
     "p5_12"
    ],
    "snd": [
+    [
+     "ui",
+     67.288
+    ],
     [
      "ui",
      67.288
@@ -1123,106 +1151,68 @@
    "props": {
     "els": [
      {
-      "k": "cc_result",
+      "k": "cc_video",
+      "src": "cr_a",
       "at": 0,
-      "veil": 0.34,
-      "title": "Clash Royale",
-      "sub": "A second game in the same world",
-      "subAt": [
-       "cr",
-       0.2
-      ],
-      "stars": [
-       [
-        "cr",
-        -0.1
-       ],
-       [
-        "cr",
-        0.1
-       ],
-       [
-        "cr",
-        0.3
-       ]
-      ],
-      "rows": [
+      "out": [
+       "L_p5_13b",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "cr_c",
+      "at": [
+       "L_p5_13b",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "at": 0,
+      "caps": [
        {
-        "label": "Card battles",
-        "k": "blue",
-        "text": "3 minutes",
         "at": [
-         "three",
-         -0.3
+         "mar",
+         -0.1
+        ],
+        "text": "March 2016",
+        "sub": "A second game in the same world",
+        "subAt": [
+         "mar",
+         2.2
         ]
        },
        {
-        "label": "Worldwide launch",
-        "k": "gold",
-        "text": "2 March 2016",
+        "at": [
+         "cr",
+         -0.3
+        ],
+        "text": "Clash Royale",
+        "s": 120,
+        "c": "#ffe45c"
+       },
+       {
+        "at": [
+         "three",
+         -0.4
+        ],
+        "text": "Card battles",
+        "sub": "3 minutes"
+       },
+       {
         "at": [
          "d",
          -0.3
-        ]
+        ],
+        "text": "Worldwide launch",
+        "sub": "2 March 2016"
        }
       ]
      }
     ],
     "seed": 72,
-    "flat": true,
-    "bg": [
-     {
-      "src": "crl",
-      "cap": "Clash Royale Esports \u00b7 CC BY 4.0",
-      "at": 0,
-      "fade": 0.01,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 3.4175
-     },
-     {
-      "src": "ls18",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 3.2675,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ],
-      "out": 6.9350000000000005
-     },
-     {
-      "src": "ls18l",
-      "cap": "Clash of Clans \u00b7 Supercell",
-      "at": 6.785,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.12
-      ],
-      "out": 10.4525
-     },
-     {
-      "src": "crl",
-      "cap": "Clash Royale Esports \u00b7 CC BY 4.0",
-      "at": 10.3025,
-      "fade": 0.5,
-      "b": 0.84,
-      "sat": 1.0,
-      "zoom": [
-       1.12,
-       1.03
-      ]
-     }
-    ]
+    "flat": true
    },
    "start": 79.833,
    "dur": 14.07,
@@ -1247,8 +1237,24 @@
      79.833
     ],
     [
+     "ui",
+     86.303
+    ],
+    [
+     "ui",
+     79.833
+    ],
+    [
      "tick",
-     88.313
+     79.893
+    ],
+    [
+     "tick",
+     84.423
+    ],
+    [
+     "tick",
+     88.213
     ],
     [
      "tick",
@@ -1518,133 +1524,133 @@
    "id": "p5_01",
    "start": 8.2,
    "dur": 2.913,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_01.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_01.wav",
    "text": "To understand it, you need to know about the shield."
   },
   {
    "id": "p5_02",
    "start": 11.763,
    "dur": 6.48,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_02.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_02.wav",
    "text": "When your village is attacked and badly beaten, you get a shield. For hours, nobody else can attack you."
   },
   {
    "id": "p5_03",
    "start": 19.143,
    "dur": 2.52,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_03.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_03.wav",
    "text": "And for years, players had used a trick."
   },
   {
    "id": "p5_04",
    "start": 22.313,
    "dur": 4.48,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_04.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_04.wav",
    "text": "They moved their Town Hall outside the walls, and left it there on purpose."
   },
   {
    "id": "p5_05",
    "start": 27.693,
    "dur": 7.03,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_05.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_05.wav",
    "text": "An attacker would destroy it for easy trophies, and leave. The owner got a free shield, and kept all the gold and elixir."
   },
   {
    "id": "p5_06",
    "start": 35.723,
    "dur": 7.905,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_06.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_06.wav",
    "text": "On the 10th of December 2015, the Town Hall 11 update arrived. It was described as the biggest the game had ever had."
   },
   {
    "id": "p5_07",
    "start": 44.278,
    "dur": 3.55,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_07.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_07.wav",
    "text": "It added a new level, a new hero, and a larger map."
   },
   {
    "id": "p5_08",
    "start": 48.728,
    "dur": 5.52,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_08.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_08.wav",
    "text": "And it ended the trick. Destroying a Town Hall no longer gave its owner a shield."
   },
   {
    "id": "p5_09",
    "start": 54.898,
    "dur": 3.91,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_09.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_09.wav",
    "text": "Players who had farmed in peace for years were suddenly being raided."
   },
   {
    "id": "p5_10",
    "start": 59.708,
    "dur": 6.58,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_10.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_10.wav",
    "text": "The reaction was furious. Finnish media called it the most controversial update in the history of the game."
   },
   {
    "id": "p5_11",
    "start": 67.288,
    "dur": 5.795,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_11.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_11.wav",
    "text": "One week later, on the 17th of December, Supercell patched it, and gave players more protection."
   },
   {
    "id": "p5_12",
    "start": 73.733,
    "dur": 5.1,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_12.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_12.wav",
    "text": "But the rule itself stayed. The Town Hall has been inside the walls ever since."
   },
   {
    "id": "p5_13",
    "start": 79.833,
    "dur": 6.02,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_13.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_13.wav",
    "text": "In March 2016, Supercell released a second game set in the same world. Clash Royale."
   },
   {
    "id": "p5_13b",
    "start": 86.503,
    "dur": 6.5,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_13b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_13b.wav",
    "text": "It took the same characters, and put them into three-minute card battles. It launched worldwide on the 2nd of March."
   },
   {
    "id": "p5_14",
    "start": 93.903,
    "dur": 2.62,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_14.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_14.wav",
    "text": "And that June, the company was sold again."
   },
   {
    "id": "p5_15",
    "start": 97.173,
    "dur": 8.55,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_15.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_15.wav",
    "text": "The Chinese giant Tencent led a group that agreed to buy up to 84.3 percent of Supercell, for 8.6 billion dollars."
   },
   {
    "id": "p5_16",
    "start": 106.373,
    "dur": 2.97,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_16.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_16.wav",
    "text": "The whole company was valued at 10.2 billion."
   },
   {
    "id": "p5_16b",
    "start": 109.993,
    "dur": 6.46,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_16b.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_16b.wav",
    "text": "SoftBank, which had led the 1.53 billion dollar deal three years before, sold everything it held."
   },
   {
    "id": "p5_17",
    "start": 117.353,
    "dur": 3.547,
-   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc/kit/tts/ev/vincent/lines/p5_17.wav",
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p5_17.wav",
    "text": "Six years earlier, it had been one room and a coffee maker."
   }
  ],
