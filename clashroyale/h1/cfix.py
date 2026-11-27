@@ -5,8 +5,10 @@ C.UA = "FilmResearchBot/1.0 (low volume)"
 rows = [l.strip().split("|", 1) for l in open("h1/commons_list.txt") if "|" in l]
 rows = [(k, t) for k, t in rows if not (os.path.exists(f"dl_photos/{k}.jpg") and os.path.getsize(f"dl_photos/{k}.jpg") > 20000)]
 P = json.load(open("h1/photos.json"))
-for pg in C.info([t for _, t in rows]):
-    k = [k for k, t in rows if t.replace("_", " ") == pg["title"]][0]; ii = pg["imageinfo"][0]; m = ii.get("extmetadata", {})
+for pg in [pg for i in range(0, len(rows), 40) for pg in C.info([t for _, t in rows[i:i + 40]])]:
+    m_ = [k for k, t in rows if t.replace("_", " ") == pg["title"]]
+    if not m_ or "imageinfo" not in pg: print("NOT FOUND", pg.get("title")); continue
+    k = m_[0]; ii = pg["imageinfo"][0]; m = ii.get("extmetadata", {})
     lic = C.clean(m.get("LicenseShortName", {}).get("value")); art = C.clean(m.get("Artist", {}).get("value"))
     if not (re.search(r"(CC0|CC BY|Public domain|PD)", lic, re.I) and "NC" not in lic and "ND" not in lic): print("LICENCE", k, lic); continue
     w = 1920 if ii["width"] > 1920 else None
