@@ -6,7 +6,7 @@ import sys, os, json
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tl import S, build, ROOT, D as DUR
 from bk import *
-POOL = {1: ['u12_002', 'u12_004', 'u12_005', 'u12_006', 'u12_012', 'u12_013', 'u12_015', 'u12_016', 'u12_039', 'u12_040', 'u12_003', 'u13_004', 'u13_084', 'u13_085', 'u13_087', 'u13_058', 'u13_043', 'u13_010', 'u13_012', 'u13_083'],
+POOL = {1: ['u12_004', 'u13_004', 'u12_006', 'u13_084', 'u12_012', 'u13_085', 'u12_013', 'u13_087', 'u12_039', 'u13_058', 'u12_040', 'u13_043', 'u13_010', 't13_003', 'u13_012', 't12_008', 'u13_083', 't13_029', 't12_009', 't13_033'],
         2: ['u13_005', 'u13_007', 'u13_008', 'u13_011', 'u13_037', 'u13_038', 'u13_039', 'u13_044', 'u13_045', 'u13_054', 'u13_055', 'u13_064', 'u13_066', 'u13_067', 'u13_068', 'u13_069', 'u13_072', 'u13_074'],
         3: ['u14_006', 'u14_010', 'u14_011', 'u14_013', 'u14_018', 'u14_019', 'u14_020', 'u14_021', 'u14_023', 'u14_024', 'u14_025', 'u14_030', 'u14_031', 'u14_035', 'u14_036', 'u14_039', 'u14_040', 's_13', 's_15', 's_19'],
         4: ['u145_001', 'u145_002', 'u145_005', 'u145_006', 'u145_007', 'u145_008', 'u145_013', 'u145_017', 'u145_018', 'u145_019', 'u145_020', 'u145_021', 'u145_022', 'u145_023', 'u145_025', 'u145_028', 'u145_030', 'u145_033', 'u145_034', 'u145_038', 'u145_039', 's_12', 's_14', 's_17', 's_18', 'tmod_01', 'tmod_02', 'tmod_06', 'tmod_07']}
@@ -83,7 +83,7 @@ P1 = era(1) + [
    bg=BG('u12_013', b=.8, sat=1.0), els=[Z('tr_chat', at=0, clear=True, lines=[{'t': 'Spring 2011', 'c': YEL, 'at': ['s', -.2]}, {'t': 'A closed group of testers is playing a beta', 'at': ['c', -.2]}], out=['o', -.9]), Z('tr_slain', clear=True, at=['o', -.8], text='The beta got out', s=150)]),
 ]
 P2 = era(1) + [
- CP(2, 'The Leak', 'What do you do when your game escapes?', 'u12_015'),
+ CP(2, 'The Leak', 'What do you do when your game escapes?', 'u13_085'),
  D('leak', ['p2_01'], 'tr_tip', cues={'l': 'leaked'}, name='Terraria: closed playtest build', nc='#ff6b6b', icon='chest', night=.8, ns=70, lines=[{'t': 'For testers only', 'at': .5}, {'t': 'Leaked to the public', 'c': RED, 'at': ['l', -.1]}]),
  D('forward', ['p2_02'], 'tr_create', cues={'b': 'brought'}, name='Terraria', nameAt=.3, nameDur=.6, fields=[{'label': 'Release', 'v': 'Brought forward', 'at': ['b', -.1]}], night=.5),
  cap('launch', ['p2_03'], 'c_steam11', 'Steam store page, archived May 2011', bg='t12_002'),
@@ -136,7 +136,7 @@ P4 = era(2) + [
    items=[{'icon': 'phone', 'label': 'iPhone', 'sub': '29 August 2013', 'at': ['i', -.2]}, {'icon': 'phone', 'tint': '#4caf3a', 'label': 'Android', 'sub': '13 September 2013', 'at': ['a', -.2]}, {'icon': 'phone', 'tint': '#a05bd6', 'label': 'Windows Phone', 'sub': 'September 2014', 'at': ['w', -.3]}]),
  P('v12', ['p4_06'], 't12_039', label='Version 1.2', sub='October 2013', cues={'v': 'Version one'}, labAt=['v', -.3], zoom=[1.0, 1.05], b=1.0),
  D('two', ['p4_07'], 'tr_create', cues={'s': 'sequel', 't': 'Terraria two'}, name='Terraria 2', nameAt=['t', -.3], nameDur=.7, night=.7, foot='Hinted at in October 2013', post=1.1),
- D('more', ['p4_08'], 'tr_hotbar', bg='vita2', cues={'v': 'Vita', 'p': 'PlayStation 4', 'x': 'Xbox One'}, top='Platforms',
+ D('more', ['p4_08'], 'tr_hotbar', bg='xone', cues={'v': 'Vita', 'p': 'PlayStation 4', 'x': 'Xbox One'}, top='Platforms',
    items=PLAT + [{'icon': 'pad', 'tint': '#4a7dff', 'label': 'PlayStation Vita', 'sub': 'December 2013', 'at': ['v', -.4]}, {'icon': 'pad', 'tint': '#a05bd6', 'label': 'PlayStation 4', 'sub': 'November 2014', 'at': ['p', -.2]}, {'icon': 'pad', 'tint': '#f2c230', 'label': 'Xbox One', 'sub': 'November 2014', 'at': ['x', -.2]}]),
  P('c12', ['p4_08b'], 'ps4', label='2014', sub='Version 1.2 reaches consoles and mobile', b=.92),
  D('japan', ['p4_09'], 'tr_tip', bg='ps3b', cues={'s': 'Spike'}, name='Japan', icon='flag', nc='#ff6b6b', lines=[{'t': 'Localised by Spike Chunsoft', 'at': ['s', -.2]}]),
@@ -249,7 +249,7 @@ P9 = era(4) + [
  B('sky', ['p9_06'], pre=.2, post=.8, flat=True, cues={'s': 'It added'}, els=[ph('t145_007', 0, label='A rebuilt crafting menu', b=1.0, sat=1.0, vig=.4, out=['s', -.1]), ph('t145_014', ['s', -.2], label='A Skyblock world', sub='You start on a small island in the sky', b=1.0, sat=1.0, vig=.4)]),
  D('cross', ['p9_07'], 'tr_craft', bg='dc_02', cues={'d': 'Dead Cells', 'p': 'Pal World'}, top='Content from two other games', ings=[{'icon': 'sword', 'tint': '#e8862a', 'label': 'Dead Cells', 'at': ['d', -.2]}, {'icon': 'gem', 'tint': '#6fd6e8', 'label': 'Palworld', 'at': ['p', -.2]}], res={'icon': 'block', 'label': 'Terraria 1.4.5', 'ls': 54, 'at': ['p', .9]}),
  D('price', ['p9_07b'], 'tr_coins', cues={'n': 'nine dollars'}, to=9.99, dec=2, label='The price on Steam', runAt=['n', -.5], dur=1.0, sub='It had not moved', stacks=[{'c': 'copper', 'n': 9}, {'c': 'silver', 'n': 9}, {'c': 'gold', 'n': 9}]),
- D('fixes', ['p9_08'], 'tr_hotbar', bg=pic('deck2', nxt()), cues={'c': 'combat', 'b': 'balance'}, top='April 2026: already working on', s=180, items=[{'icon': 'sword', 'label': 'Combat fixes', 'at': ['c', -.3]}, {'icon': 'shield', 'label': 'Balance', 'at': ['b', -.2]}]),
+ D('fixes', ['p9_08'], 'tr_hotbar', cues={'c': 'combat', 'b': 'balance'}, top='April 2026: already working on', s=180, items=[{'icon': 'sword', 'label': 'Combat fixes', 'at': ['c', -.3]}, {'icon': 'shield', 'label': 'Balance', 'at': ['b', -.2]}]),
  P('anniv', ['p9_09'], 't145_026', label='16 May 2026', sub='The fifteenth anniversary', cues={'s': 'The sixteenth'}, labAt=['s', -.2]),
  D('long', ['p9_10'], 'tr_chat', cues={'f': 'Fifteen'}, night=.1, sun=.5, lines=[{'t': '"Fifteen Years?!\nThat is a long time indeed!"', 's': 84, 'at': ['f', -.2], 'type': 2.4}, {'t': 'Re-Logic, May 2026', 'c': YEL, 's': 40, 'at': ['f', 2.8], 'type': 0}], bottom=330),
  D('seventy2', ['p9_11'], 'tr_mine', cues={'n': 'Seventy'}, to=70, unit='M', top='Copies sold', runAt=['n', -.4], dur=1.4, sub='May 2026', seed=41),
