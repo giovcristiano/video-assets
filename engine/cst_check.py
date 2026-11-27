@@ -1,4 +1,5 @@
-"""checks for the Costco scene list: counts that finish late, captions that overlap, cue totals. usage: cst_check.py"""
+"""checks for the Costco scene list: counts that finish late, captions that overlap, cue totals; and for the extension
+(chapters j to q): scene lengths, photo lengths, missing photos, gaps between animation starts. usage: cst_check.py"""
 import sys
 sys.argv = ['cst.py', 'none']
 sys.path.insert(0, '/tmp/nteco/engine')
@@ -50,4 +51,25 @@ for (name, t0, t1, caps) in CAPS:
             print('SHORT caption', name, cpt[2] + cpt[3]); bad += 1
         if sc and cpt[1] > sc[0] + 0.05:
             print('caption past scene end', name, cpt[3], '%.2f>%.2f' % (cpt[1], sc[0])); bad += 1
+# ---- the extension, chapters j to q ----
+X0, X1 = Hs.C('j01', -0.7), Hs.C('v01', -0.3)
+xs = [(s, e, n) for (s, e, n) in ends if X0 <= s < X1]
+anim = [(s, n) for (s, e, n) in xs if not n.startswith('PH') and n not in ('quote', 'title', 'final')]
+for (s, e, n) in xs:
+    if n.startswith('PH:?'):
+        print('MISSING photo', n, '%.2f' % s); bad += 1
+    if e - s > 20.5:
+        print('LONG scene', n, '%.2f %.1f s' % (s, e - s)); bad += 1
+    if n.startswith('PH') and not (2.9 <= e - s <= 9.6):
+        print('photo length', n, '%.2f %.1f s' % (s, e - s))
+prev = [s for (s, e, n) in ends if s < X0 and not n.startswith('PH') and n not in ('quote', 'title', 'final')][-1]
+nxt = [s for (s, e, n) in ends if s >= X1 and not n.startswith('PH') and n not in ('quote', 'title', 'final')][0]
+st = [prev] + [s for s, n in anim] + [nxt]
+gx = [b - a for a, b in zip(st, st[1:])]
+for a, b in zip(st, st[1:]):
+    if b - a > 40.5:
+        print('GAP between animation starts %.1f (%.1f > %.1f)' % (b - a, a, b)); bad += 1
+tp = sum(e - s for (s, e, n) in xs if n.startswith('PH'))
+print('extension: %d scenes, %d animation starts (%d distinct), longest gap %.1f s, %.0f of %.0f s on photographs' %
+      (len(xs), len(anim), len(set(n for s, n in anim)), max(gx), tp, X1 - X0))
 print('title cues', sum(1 for c in cst.SFX if c[0] == 'title'), 'cues', len(cst.SFX), 'problems', bad)

@@ -221,6 +221,7 @@ add(C('d11', -0.25), quote_scene(['The NFL is more competitive', 'and more expen
 SFX.append(('paper', C('d11', -0.1), None)); SFX.append(('marker', C('d11', 1.6), None))
 
 import nfl_b          # noqa: E402  chapters e to v
+import nfl_x          # noqa: E402  the extension, chapters k to r
 
 if __name__ == '__main__':
     if len(sys.argv) > 1 and sys.argv[1] == 'photos':

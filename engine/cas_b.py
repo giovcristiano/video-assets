@@ -150,7 +150,7 @@ A_('k05', quote_scene(['This is one of the', 'healthiest evolutions', 'for the i
 SFX.append(('paper', C('k05', -0.1), None)); SFX.append(('marker', Wd('k05', 'healthiest', 0.1), None))
 P_('k05a', 'k05a', 'k06', None, (1.03, 1.09), (0.5, 0.5), caps=[(C('k05a', 0.2), C('k06', -0.4), 'the 1970s, he said: gambling was about ', '90%', ' of what a casino earned')])
 P_('k06', 'k06', Wd('k06', 'can survive', -0.2), None, (1.03, 1.09), (0.5, 0.5), caps=[(C('k06', 0.3), Wd('k06', 'can survive', -0.3), 'hotel rooms, restaurants ', 'and shows', '')])
-P_('k06b', Wd('k06', 'can survive', -0.2), 'v01', None, (1.03, 1.1), (0.5, 0.5), xf=0.25, caps=[(Wd('k06', 'can survive', 0.0), E_('k06', 0.5), 'can survive a bad night ', 'at the tables', '')])
+P_('k06b', Wd('k06', 'can survive', -0.2), 'l01', None, (1.03, 1.1), (0.5, 0.5), xf=0.25, caps=[(Wd('k06', 'can survive', 0.0), E_('k06', 0.5), 'can survive a bad night ', 'at the tables', '')])
 
 # ================= v: the verdict =================
 P_('v01', 'v01', 'v02', None, (1.03, 1.09), (0.5, 0.5))

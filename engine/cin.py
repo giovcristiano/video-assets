@@ -235,6 +235,7 @@ P_('e10b', S_('e10', 1, -0.2), 'e11', caps=[(S_('e10', 1, 0.0), C('e11', -0.3), 
 P_('e11', 'e11', 'f01', d1=-0.6, caps=[CP('e11', 'f01', 'the people who make the films are ', 'buying screens', ' again', 0.2, -0.7)])
 
 import cin_b          # noqa: E402  chapters f to v
+import cin_x          # noqa: E402  chapters k to r (the extension, between j and the verdict)
 
 
 def is_anim(name):

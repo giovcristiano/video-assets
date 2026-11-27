@@ -240,6 +240,7 @@ TL = Wd('f14', 'lose money', -0.2)
 P_('a01', 'f14', 'g01', 'Seattle-Tacoma', (1.03, 1.1), caps=[(C('f14', 0.0), TL - 0.1, 'on his numbers, ', 'the three biggest airlines', ' in America…'), (TL + 0.1, C('g01', -0.6), '…lose money ', 'on flying', '')], d1=-0.5)
 
 import air_b          # noqa: E402  chapters g to v
+import air_x          # noqa: E402  extension chapters l to s (between k and v)
 
 DOUBTS = [
     'The boarding pass cut into coupons (b05/b06) shows labor 38¢ and fuel "almost 17¢" as shares of each dollar SPENT (the release gives labor as 37.8% of expenses; fuel 16.7% is our arithmetic); the heading says "spent", and the rest of the pass is left blank rather than labelled.',

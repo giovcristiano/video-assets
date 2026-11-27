@@ -2,7 +2,7 @@
 # Renders a film in restart-safe 30 s pieces, N at a time (a finished piece is skipped).
 # usage: PY=/path/to/python JOBS=16 bash film_render.sh <key>
 K=$1; cd /tmp/nteco/engine
-SEG=/tmp/nteco/$K/seg; PY=${PY:-python3}; JOBS=${JOBS:-8}
+SEG=${SEGROOT:-/tmp/nteco}/$K/seg; PY=${PY:-python3}; JOBS=${JOBS:-8}
 mkdir -p $SEG
 END=$($PY -c "import json;print(json.load(open('/tmp/nteco/$K/vo/marks.json'))['END']['cue'])")
 $PY - "$END" <<'P' > $SEG/plan.txt

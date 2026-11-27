@@ -104,7 +104,7 @@ P_('i08', 'i08', 'i08a', caps=[CP('i08', 'i08a', 'if the store stops feeling lik
 P_('i08a', 'i08a', S_('i08a', 1, -0.2), caps=[(C('i08a', 0.2), S_('i08a', 1, -0.3), 'Sam’s Club is right behind it, at ', '$60', ' a year')])
 P_('i08b', S_('i08a', 1, -0.2), 'i09', caps=[(S_('i08a', 1, 0.2), Wd('i08a', 'where nobody', -0.2), '', '11%', ' of Costco’s own sales now happen online'),
                                               (Wd('i08a', 'where nobody', -0.1), C('i09', -0.3), 'where nobody walks past ', 'the chicken', '')], xf=0.25)
-P_('i09', 'i09', 'v01', d1=-0.6, caps=[CP('i09', 'v01', 'which is why nobody is allowed to touch ', 'the hot dog', '', 0.2, -1.2)])
+P_('i09', 'i09', 'j01', d1=-0.6, caps=[CP('i09', 'j01', 'which is why nobody is allowed to touch ', 'the hot dog', '', 0.2, -1.2)])
 
 # ================= v: the verdict =================
 P_('v01', 'v01', 'v02', d1=-0.2, caps=[(C('v01', 0.1), C('v02', -0.3), 'so, what does it take to ', 'own a Costco', '?')])

@@ -216,6 +216,7 @@ A_('d11', owed_scene(C('d11', -0.2), (T193, T193 + 1.0, 19.3, fB1, ['of goods on
 P_('d12', 'd12', 'e01', d1=-0.6, caps=[(C('d12', 0.1), S_('d12', 1, -0.15), 'the suppliers are ', 'paying for the stock', ''), (S_('d12', 1, 0.0), C('e01', -0.7), 'and ', 'then some', '')])
 
 import cst_b          # noqa: E402  chapters e to v
+import cst_x          # noqa: E402  the extension, chapters j to q
 
 
 def report():

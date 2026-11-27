@@ -265,6 +265,7 @@ land(T3RD); lift(S_('e05a', 2, 0.2), n0=70); soft(S_('e05a', 2, 0.7), 62)
 P_('e06', 'e06', 'f01', None, (1.03, 1.1), (0.5, 0.5), caps=[(C('e06', 0.0), S_('e06', 1, -0.15), 'the house ', 'wins the money', ''), (S_('e06', 1, 0.1), E_('e06', 0.6), 'then spends a large part of it ', 'bringing you back', '')])
 
 import cas_b          # noqa: E402  chapters f to v
+import cas_x          # noqa: E402  chapters l to r (the extension, between k and the verdict)
 
 
 def report():

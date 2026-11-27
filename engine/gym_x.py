@@ -17,15 +17,18 @@ f0 = lambda v: f'{v:.0f}'
 
 # SLOTS_X_BEGIN
 SLOT.update({
-    'k01': ('?k01',), 'k02': ('?k02',), 'k03': ('?k03',), 'k04': ('?k04',), 'k08': ('?k08',), 'k09': ('?k09',), 'k10': ('?k10',), 'k14': ('?k14',), 'k17': ('?k17',),
-    'l01': ('?l01',), 'l04': ('?l04',), 'l05a': ('?l05a',), 'l08a': ('?l08a',), 'l12': ('?l12',),
-    'm01': ('?m01',), 'm02': ('?m02',), 'm06': ('?m06',), 'm08a': ('h01', 'Oklahoma City'), 'm09': ('?m09',), 'm12': ('i02', 'Georgetown, Kentucky'), 'm12b': ('?m12b',),
-    'n01': ('?n01',), 'n04': ('?n04',), 'n12': ('?n12',), 'n12b': ('?n12b',),
-    'o01': ('?o01',), 'o06': ('?o06',), 'o09a': ('f03', 'Boston'), 'o09b': ('?o09b',), 'o11': ('?o11',), 'o12': ('?o12',),
-    'p01': ('?p01',), 'p05': ('?p05',), 'p08': ('?p08',), 'p09': ('?p09',), 'p11a': ('?p11a',), 'p12': ('?p12',),
-    'q01': ('?q01',), 'q03': ('?q03',), 'q07': ('v07', 'New York Stock Exchange'), 'q08': ('?q08',), 'q09': ('?q09',), 'q10': ('?q10',), 'q10b': ('?q10b',), 'q13': ('?q13',),
-    'r01': ('?r01',), 'r02': ('?r02',), 'r05': ('?r05',), 'r05b': ('?r05b',), 'r06': ('?r06',), 'r08': ('j03', 'Tallahassee, Florida'), 'r08b': ('?r08b',),
-    'r12': ('?r12',), 'r12b': ('?r12b',),
+    'k01': ('k06', 'Ontario, Ohio', (1.3, 1.34), (0.76, 0.42)), 'k02': ('k09', 'St. Augustine, Florida'), 'k03': ('k03',), 'k04': ('k05', None, None, (0.4, 0.5)),
+    'k08': ('k02',), 'k09': ('l11', None, (1.7, 1.76), (0.84, 0.64)), 'k10': ('k12',), 'k14': ('k01',), 'k17': ('k13',),
+    'l01': ('l01',), 'l04': ('l13',), 'l05a': ('l05',), 'l08a': ('l09',), 'l12': ('l10',),
+    'm01': ('m12', 'Huntington Beach, California'), 'm02': ('m15', 'Perry, Florida'), 'm06': ('m14',), 'm08a': ('k08', 'Winston-Salem, North Carolina'),
+    'm09': ('m04', 'Boardman, Ohio'), 'm12': ('m01', 'Canton, Ohio'),
+    'n01': ('n09',), 'n04': ('n11', 'New York City', None, (0.5, 0.45)), 'n12': ('n05', 'New York City'), 'n12b': ('n12', 'New York City'),
+    'o01': ('o02', 'Berkeley, California', (1.14, 1.2), (0.5, 0.35)), 'o06': ('o05',), 'o09a': ('o03', 'Berkeley, California'), 'o09b': ('o01',), 'o11': ('o04',),
+    'o12': ('k07', 'Edison, New Jersey'),
+    'p01': ('p01', 'Redfield, Arkansas'), 'p08': ('p04', 'St. Petersburg, Florida'), 'p09': ('p03',), 'p11a': ('k14',), 'p12': ('p05', 'New York City', (1.32, 1.38), (0.55, 0.2)),
+    'q01': ('q03',), 'q03': ('q02',), 'q07': ('v07', 'New York'), 'q08': ('f05',), 'q09': ('q04',), 'q10b': ('f03',),
+    'r01': ('k10',), 'r05': ('r06', 'Lisbon, Portugal'), 'r08': ('j03', 'Tallahassee, Florida'), 'r08b': ('j04', None, (1.95, 2.0), (0.86, 0.56)),
+    'r12': ('r05', 'Alpharetta, Georgia'), 'r12b': ('m10', 'Euclid, Ohio'),
 })
 # SLOTS_X_END
 
@@ -56,7 +59,7 @@ A_('k06', plan_scene(C('k06', -0.2), [R('the rent, a year: about', C('k06', -0.2
                                       R('a square foot: a little over', T18, T18 + 0.9, 0, 18, usd, True)], T18 - 0.2,
                      head=('the rent, spread over the floor', C('k06', 0.0)), lines=[(S_('k06', 1, 0.0), 'our arithmetic')]))
 BACK(C('k07', -0.25), PLATES)
-P_('k08', 'k08', 'k09', caps=[(Wd('k08', '4,020', -0.4), S_('k08', 1, -0.2), '', '4,020', ' people in its 292 clubs'),
+P_('k08', 'k08', 'k09', d0=0, caps=[(Wd('k08', '4,020', -0.4), S_('k08', 1, -0.2), '', '4,020', ' people in its 292 clubs'),
                               (S_('k08', 1, 0.0), C('k09', -0.3), 'almost ', '14 a club', ' (our arithmetic)')])
 P_('k09', 'k09', 'k10', caps=[(C('k09', 0.1), S_('k09', 1, -0.2), 'many are paid at rates tied to ', 'the minimum wage', ''),
                               (S_('k09', 1, 0.0), C('k10', -0.3), '', 'none of them', ' are in a union')])
@@ -133,9 +136,9 @@ A_('m10', lease_scene(C('m10', -0.2), [('the landlord', 'the owner of the buildi
                                        ('the clubs it runs itself: first term', '10 to 12 years', Wd('m11a', '10 to 12', -0.2))],
                       t_store=S_('m10', 1, 0.0), head=('the lease', C('m10', 0.0)),
                       lines=[(Wd('m11a', 'usually with', -0.1), 'usually with options to renew')]))
-P_('m12', 'm12', S_('m12', 2, -0.2), d1=0, caps=[(C('m12', 0.1), S_('m12', 1, -0.2), 'when a shop dies, the landlord ', 'needs a tenant', ''),
-                                                 (S_('m12', 1, 0.0), S_('m12', 2, -0.3), 'the franchisee ', 'signs the lease', '')])
-P_('m12b', S_('m12', 2, -0.2), 'n01', d0=0, d1=-0.6, caps=[(S_('m12', 2, 0.1), C('n01', -0.8), 'Planet Fitness ', 'collects the royalty', '')])
+P_('m12', 'm12', 'n01', d0=0, d1=-0.6, caps=[(C('m12', 0.1), S_('m12', 1, -0.2), 'when a shop dies, the landlord ', 'needs a tenant', ''),
+                                            (S_('m12', 1, 0.0), S_('m12', 2, -0.3), 'the franchisee ', 'signs the lease', ''),
+                                            (S_('m12', 2, 0.1), C('n01', -0.8), 'Planet Fitness ', 'collects the royalty', '')])
 
 # ================= n: the calendar and the advertising =================
 TCAL = Wd('n02', 'typically', -0.2)
@@ -206,8 +209,8 @@ A_(TAGE, tag_scene(TAGE + 0.05, [(TAGE, TAGE, 0, 0, usd)], [R('teens, last year:
                                                            R('workouts, June to August:|more than', T19, T19 + 0.9, 0, 19, lambda v: f'{v:.0f}M'),
                                                            R('dues waived:|more than', T168, T168 + 0.9, 0, 168, fM, True)],
                    sub='ages 14 to 19', head=('the summer pass', TAGE + 0.2), title='SUMMER PASS',
-                   lines=[(C('p04a', 0.1), 'the year before: just under 3 million teens')], name='pass'))
-P_('p05', 'p05', 'p06', caps=[(C('p05', 0.1), C('p06', -0.3), 'so why ', 'give it away', '?')])
+                   lines=[(C('p04a', 0.1), 'the year before: just under 3 million teens'), (C('p05', 0.0), 'so why give it away?')], name='pass'))
+# p05: no photo fits; the summer pass stays on with the line
 Q_('p06', ['…we converted 8.3 percent', 'of teen participants', 'to paying members'], 0, '8.3 percent', 'Colleen Keating',
    'chief executive of Planet Fitness, on its earnings call, 24 February 2026', Wd('p06', '8.3', 0.0), size=92, t_attr=C('p06', 1.2))
 T300 = Wd('p07', 'more than 300,000', -0.2)
@@ -216,7 +219,7 @@ A_('p07', turnstile_scene(C('p07', -0.2), [R('teens, last summer:|more than', C(
                           lamps=[(T300, 'in')], head=('8.3% of them stayed, paying', C('p07', 0.0)), lines=[(S_('p07', 1, 0.0), 'our arithmetic')], name='turnstile5'))
 P_('p08', 'p08', 'p09', caps=[(C('p08', 0.1), S_('p08', 1, -0.2), 'the other new customer comes from ', 'the pharmacy', ''),
                               (S_('p08', 1, 0.0), C('p09', -0.3), 'the weight-loss drugs known as ', 'GLP-1s', '')])
-P_('p09', 'p09', 'p09b', caps=[(C('p09', 0.1), S_('p09', 1, -0.2), 'its members should mirror ', 'the national rate of use', ''),
+P_('p09', 'p09', 'p09b', d0=0, caps=[(C('p09', 0.1), S_('p09', 1, -0.2), 'its members should mirror ', 'the national rate of use', ''),
                                (S_('p09', 1, 0.0), C('p09a', -0.1), 'roughly ', '13 percent', ''), (C('p09a', 0.1), C('p09b', -0.3), 'and she put ', 'the pitch', ' like this')])
 Q_('p09b', ['For the GLP-1 user,', 'we are perfectly positioned', 'to meet that customer'], 1, 'perfectly positioned', 'Colleen Keating',
    'chief executive of Planet Fitness, on its earnings call, 24 February 2026', Wd('p09b', 'perfectly', -0.1), size=92, t_attr=C('p09b', 1.0))
@@ -225,10 +228,10 @@ A_('p10', strength_scene(C('p10', -0.2), C('p10', 0.5), [R('of owners who opened
                          head=('the newer layout', C('p11', 0.0)),
                          lines=[(C('p10', 0.1), 'strength training is essential for those users, she said'), (S_('p11', 1, 0.0), 'reported as a more balanced mix of strength and cardio')]))
 P_('p11a', 'p11a', 'p12', caps=[(C('p11a', 0.2), C('p12', -0.3), 'the clubs now carry ', 'free weights and plate-loaded machines', '')])
-P_('p12', 'p12', 'q01', d1=-0.6, caps=[(C('p12', 0.1), C('q01', -0.8), 'built for people who don’t come, now selling to people ', 'who’ve been told they should', '')])
+P_('p12', 'p12', 'q01', d1=-1.0, caps=[(C('p12', 0.1), C('q01', -1.2), 'built for people who don’t come, now selling to people ', 'who’ve been told they should', '')])
 
 # ================= q: the debt and the old owners =================
-P_('q01', 'q01', 'q02', d0=-0.6, caps=[(C('q01', 0.1), C('q02', -0.3), 'now follow the money ', 'upstairs', '')])
+P_('q01', 'q01', 'q02', d0=-1.0, caps=[(C('q01', 0.1), C('q02', -0.3), 'now follow the money ', 'upstairs', '')])
 T25, T108 = Wd('q02', 'about 2.5', -0.1), Wd('q05', '108', -0.3)
 BOND = A_('q02', bond_scene(C('q02', -0.2), [R('owed: about', T25, T25 + 0.9, 0, 2.5, fB1, True), R('interest, last year', T108, T108 + 0.9, 0, 108, fM)],
                             t_lock=S_('q03', 2, 0.5), head=('Planet Fitness’s debt', C('q02', 0.0)),
@@ -246,18 +249,18 @@ P_('q07', 'q07', 'q08', caps=[(C('q07', 0.1), S_('q07', 1, -0.2), 'much of the m
                               (S_('q07', 1, 0.0), C('q08', -0.3), 'last year: ', '$500 million', ' buying back its own shares')])
 P_('q08', 'q08', 'q09', caps=[(C('q08', 0.1), S_('q08', 1, -0.2), 'on paper, it now owes ', 'more than it owns', ''),
                               (S_('q08', 1, 0.0), C('q09', -0.3), 'the shareholders’ stake: ', 'minus $483 million', '')])
-P_('q09', 'q09', 'q10', caps=[(C('q09', 0.1), C('q10', -0.3), 'one more bill, ', 'from 2015', '')])
-P_('q10', 'q10', S_('q10', 1, -0.2), d1=0, caps=[(C('q10', 0.1), S_('q10', 1, -0.3), 'at the listing, agreements with ', 'its owners from before', '')])
+P_('q09', 'q09', S_('q10', 1, -0.2), d1=0, caps=[(C('q09', 0.1), C('q10', -0.3), 'one more bill, ', 'from 2015', ''),
+                                                (C('q10', 0.1), S_('q10', 1, -0.3), 'at the listing, agreements with ', 'its owners from before', '')])
 P_('q10b', S_('q10', 1, -0.2), 'q11', d0=0, caps=[(S_('q10', 1, 0.1), C('q11', -0.3), 'including the private equity firm that ', 'bought a majority in 2012', '')])
 T54M, T416 = Wd('q12', 'about 54', -0.1), Wd('q12', 'almost 416', -0.1)
 A_('q11', taxform_scene(C('q11', -0.2), Wd('q11', '85 percent', -0.3), [R('paid to them, last year: about', T54M, T54M + 0.9, 0, 54, fM, True),
                                                                         R('booked, still to come: almost', T416, T416 + 0.9, 0, 416, fM)],
-                        head=('when certain tax savings come out of that history', C('q11', 0.0)), lines=[(S_('q11', 1, 0.0), 'Planet Fitness keeps 15%')]))
-P_('q13', 'q13', 'r01', d1=-0.6, caps=[(C('q13', 0.1), C('r01', -0.8), 'whether or not they still own ', 'a single share', '')])
+                        head=('when certain tax savings come out of that history', C('q11', 0.0)), lines=[(S_('q11', 1, 0.0), 'Planet Fitness keeps 15%'), (C('q13', 0.0), 'whether or not they still own a single share')]))
+# q13: no photo shows it; the tax form stays on with the line
 
 # ================= r: the price of a club, and the rivals =================
-P_('r01', 'r01', 'r02', d0=-0.6, caps=[(C('r01', 0.1), C('r02', -0.3), 'the price of ', 'a club itself', '')])
-P_('r02', 'r02', S_('r02', 1, -0.2), d1=0, caps=[(C('r02', 0.2), S_('r02', 1, -0.3), '2022: Planet Fitness bought ', 'Sunshine Fitness', ', one of its biggest franchisees')])
+P_('r01', 'r01', S_('r02', 1, -0.2), d0=-0.6, d1=0, caps=[(C('r01', 0.1), C('r02', -0.3), 'the price of ', 'a club itself', ''),
+                                                          (C('r02', 0.2), S_('r02', 1, -0.3), '2022: Planet Fitness bought ', 'one of its biggest franchisees', '')])
 T114, T800, T7M = Wd('r02', '114 clubs', -0.2), Wd('r02', '800 million', -0.2), Wd('r03', 'A little over 7', 0.2)
 T8, T216, T27M = Wd('r04', 'eight', -0.1), Wd('r04', '21.6', -0.2), Wd('r04', 'About 2.7', 0.0)
 A_(S_('r02', 1, -0.2), store_scene(S_('r02', 1, -0.15), [R('Sunshine Fitness:|clubs', T114, T114 + 0.8, 0, 114, fI, more=[('sold in California:|clubs', T8, T8 + 0.5, 0, 8, fI)]),
@@ -267,15 +270,15 @@ A_(S_('r02', 1, -0.2), store_scene(S_('r02', 1, -0.15), [R('Sunshine Fitness:|cl
                                    lines=[(Wd('r03', 'Our', -0.1), 'our arithmetic'), (C('r04', 0.1), 'last year, the other way: eight of its own clubs, to a franchisee')],
                                    name='storefront_sale'))
 TBF = S_('r05', 2, -0.2)
-P_('r05', 'r05', TBF, d1=0, caps=[(C('r05', 0.1), S_('r05', 1, -0.15), 'this year: a chain in ', 'Portugal', ''), (S_('r05', 1, 0.0), TBF - 0.2, '', 'Be-Fit', '')])
 T100 = Wd('r05', 'for about 100', -0.2)
-P_('r05b', TBF, 'r06', d0=0, caps=[(TBF + 0.1, T100 - 0.1, '', '25 clubs', ', about 80,000 members'), (T100 + 0.1, C('r06', -0.3), 'about ', '€100 million', ' in cash')])
-P_('r06', 'r06', 'r07', caps=[(C('r06', 0.1), S_('r06', 1, -0.2), '2024: it even tried to ', 'buy a rival', ''),
-                              (S_('r06', 1, 0.0), C('r07', -0.3), 'Blink Fitness went bankrupt; Planet Fitness made ', 'late bids', '')])
+P_('r05', 'r05', 'r06', d0=0, caps=[(C('r05', 0.1), S_('r05', 1, -0.15), 'this year: a chain in ', 'Portugal', ''), (S_('r05', 1, 0.0), TBF - 0.2, '', 'Be-Fit', ''),
+                                     (TBF + 0.1, T100 - 0.1, '', '25 clubs', ', about 80,000 members'), (T100 + 0.1, C('r06', -0.3), 'about ', '€100 million', ' in cash')])
+# r06: no photo shows Blink Fitness; the storefront drawing starts with the line
 T121, T60G = Wd('r07', '121', -0.2), Wd('r07', 'for 60', 0.0)
-A_('r07', store_scene(C('r07', -0.2), [R('PureGym paid', T121, T121 + 0.9, 0, 121, fM, True), R('Blink Fitness:|gyms', T60G, T60G + 0.8, 0, 60, fI), None],
-                      head=('the judge chose the British chain PureGym', C('r07', 0.0)),
-                      lines=[(S_('r07', 2, 0.0), 'its offer would avoid antitrust risks, she said')], name='storefront_bid'))
+A_('r06', store_scene(C('r06', -0.2), [R('PureGym paid', T121, T121 + 0.9, 0, 121, fM, True), R('Blink Fitness:|gyms', T60G, T60G + 0.8, 0, 60, fI), None],
+                      head=('Blink Fitness, bankrupt: its gyms for sale', C('r06', 0.0)),
+                      lines=[(C('r06', 0.1), 'in 2024, it even tried to buy a rival'), (S_('r06', 1, 0.0), 'Blink Fitness went bankrupt; Planet Fitness made late bids'),
+                             (C('r07', 0.0), 'the judge chose the British chain PureGym instead'), (S_('r07', 2, 0.0), 'its offer would avoid antitrust risks, she said')], name='storefront_bid'))
 P_('r08', 'r08', S_('r08', 2, -0.2), d1=0, caps=[(C('r08', 0.1), S_('r08', 1, -0.2), 'the low-price model ', 'has been copied', ''),
                                                  (S_('r08', 1, 0.0), S_('r08', 2, -0.3), 'Crunch Fitness: more than ', '500 gyms', ', over three million members')])
 P_('r08b', S_('r08', 2, -0.2), 'r09', d0=0, caps=[(S_('r08', 2, 0.1), S_('r08', 3, -0.3), '2025: ', 'Leonard Green', ' bought control'),
