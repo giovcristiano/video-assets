@@ -6,56 +6,33 @@ from playwright.sync_api import sync_playwright
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = f'{ROOT}/rm/public/a/shots'; os.makedirs(OUT, exist_ok=True)
 WB = 'https://web.archive.org/web/'
 SP = [
- dict(name='kr_home', url=WB + '19961108215505/http://krev.com:80/', w=900, sel='img', pad=0),
- dict(name='kr_david', url=WB + '19990218035654/http://krev.com:80/company/management_team.html', w=900, a='David Baszucki, President, CEO and Director', b='Stanford Scholarship and a winner of the Stanford', blk=True, pad=14, padx=10,
-      hl={'name': 'David Baszucki', 'grad': 'graduated with a BSEE from Stanford', 'grad2': 'University in 1985'}),
- dict(name='kr_erik', url=WB + '19990218035654/http://krev.com:80/company/management_team.html', w=900, a='Erik Cassel, Vice President of Research and Development', b='Physics II/III, Working Model, and Working Model 3D.', blk=True, pad=14, padx=10,
-      hl={'name': 'Erik Cassel', 'cornell': 'BS in Physics from Cornell', 'y1990': 'University in 1990', 'emp': '1990 (as employee #3)', 'arch': 'the architect of Interactive'}),
- dict(name='ip_list', url=WB + '2024/https://www.design-simulation.com/IP/', w=1200, a='Create objects by drawing circles, blocks, and polygons', b='Vary air resistance, gravity, or material properties', blk=True, pad=26,
-      hl={'draw': 'drawing circles, blocks, and polygons', 'ropes': 'ropes, springs', 'grav': 'gravity'}),
- dict(name='ip_shots', url=WB + '2024/https://www.design-simulation.com/IP/', w=1200, selsrc='screenshots', pad=0),
- dict(name='ip_head', url=WB + '2024/https://www.design-simulation.com/IP/', w=1200, a='Interactive Physics', b='Physics Simulation Software for the Classroom', pad=40, padx=44, minw=900),
- dict(name='msc_news', url=WB + '19990125100248/http://www.interactivephysics.com:80/', w=900, ph=['December 22, 1998', 'MacNeal-Schwendler To', 'Acquire Knowledge'], pad=26, padx=30, hl={'date': 'December 22, 1998', 'h1': 'MacNeal-Schwendler To', 'h2': 'Acquire Knowledge'}),
- dict(name='rbx2005', url=WB + '20050624075917/http://www.roblox.com:80/', w=1000, full=820, hl={'toy': 'The Online Building Toy', 'date': 'June 17, 2005:'}),
- dict(name='crossroads', url=WB + '20120108081644/http://blog.roblox.com:80/2007/08/', w=1100, big=True, pad=0),
- dict(name='email', url=WB + '20120108081644/http://blog.roblox.com:80/2007/08/', w=1100, a='Around this time last year, ROBLOX had', b='look at this email Builderman sent out to the team on August 11, 2006:', blk=True, pad=24, hl={'acc': '~1850 accounts', 'date': 'August 11, 2006'}),
- # ---- chapters 2 to 9
- dict(name='rbx_levels', url=WB + '20050624075917/http://www.roblox.com:80/', w=1000, ph=['Get Started', 'Dangerous Driver'], pad=16),
- dict(name='rbx_points', url=WB + '20050624075917/http://www.roblox.com:80/', w=1000, ph=['Top ROBLOX', 'Scott', '2817'], pad=18),
- dict(name='rbx_news', url=WB + '20050624075917/http://www.roblox.com:80/', w=1000, ph=['June 17, 2005:', 'More...', 'participating in our first user'], blk=True, pad=20, hl={'f': 'for participating in our first user', 't': 'Thanks to'}),
- dict(name='blog_bc', url=WB + '20070817151700/http://blog.roblox.com:80/', w=1000, a='This is the biggest update in the history of ROBLOX', b='This is the biggest update in the history of ROBLOX', blk=True, pad=22, hl={'big': 'This is the biggest update in the history of ROBLOX'}),
- dict(name='blog_robux', url=WB + '20070817151700/http://blog.roblox.com:80/', w=1000, a='1.47 Million ROBUX', b='more than 1.47M ROBUX have been earned by players', blk=True, pad=22, hl={'n': 'more than 1.47M ROBUX have been earned by players', 'd80': 'about 80 days ago'}),
- dict(name='blog_40k', url=WB + '20070817151700/http://blog.roblox.com:80/', w=1000, a='Roblox Nation: 40,000 Strong', b='became our 40,000th account', blk=True, pad=22, hl={'n': 'StickArena became our 40,000th account'}),
- dict(name='blog_first', url=WB + '20061210041849/http://blog.roblox.com:80/', w=1000, a='In the beginning there was an empty darkness', b='In the beginning there was an empty darkness', blk=True, pad=22, hl={'dark': 'In the beginning there was an empty darkness', 'brick': 'a black brick, Two-By-Two'}),
- dict(name='rbx2006_new', url=WB + '20061004041800/http://roblox.com:80/', w=1000, a='A major new release', b='Multiplayer performance improvements', blk=True, pad=22, hl={'rel': 'A major new release', 'mp': 'User places can be multiplayer', 'fr': 'Friends and private messaging'}),
- dict(name='blog_50k', url=WB + '20120108081644/http://blog.roblox.com:80/2007/08/', w=1100, a='This Sunday, we passed the 50,000 user mark', b='This Sunday, we passed the 50,000 user mark', blk=True, pad=22, hl={'n': 'we passed the 50,000 user mark', 'u': 'I joined as user number 261'}),
- dict(name='tribute_top', url=WB + '20130215042704/http://blog.roblox.com:80/2013/02/in-memory-of-erik-cassel/', w=1100, a='In Memory of Erik Cassel', b='Yesterday morning, Erik Cassel, my co-founder at ROBLOX, passed away', blk=True, pad=22, hl={'d': 'Yesterday morning, Erik Cassel, my co-founder at ROBLOX, passed away', 'c': 'battling cancer for the past three years', 'y': 'I have worked with Erik for over 20 years'}),
- dict(name='tribute_nice', url=WB + '20130215042704/http://blog.roblox.com:80/2013/02/in-memory-of-erik-cassel/', w=1100, a='All of us at ROBLOX will miss Erik deeply', b='All of us at ROBLOX will miss Erik deeply', blk=True, pad=22, hl={'n': 'nicest guy I’ve ever met'}),
- dict(name='tribute_know', url=WB + '20130215042704/http://blog.roblox.com:80/2013/02/in-memory-of-erik-cassel/', w=1100, a='After learning of his cancer, Erik worked selflessly', b='After learning of his cancer, Erik worked selflessly', blk=True, pad=22, hl={'k': 'worked selflessly to make sure his knowledge and insights were transferred'}),
- dict(name='tribute_api', url=WB + '20130215042704/http://blog.roblox.com:80/2013/02/in-memory-of-erik-cassel/', w=1100, a='It was Erik who first thought ROBLOX needed an API and scripting engine', b='It was Erik who first thought ROBLOX needed an API and scripting engine', blk=True, pad=22, hl={'k': 'It was Erik who first thought ROBLOX needed an API and scripting engine'}),
- dict(name='tahoe_tweet', url=WB + '20130216040505/http://blog.roblox.com:80/2013/02/12/', w=1100, a='The entire company is going to Tahoe this weekend', b='The entire company is going to Tahoe this weekend', blk=True, pad=20, hl={'a': '100,000 concurrent players', 'b': '140,000'}),
- dict(name='devex_title', url=WB + '20131003121328/http://blog.roblox.com:80/2013/10/', w=1100, ph=['Introducing Developer Central and the Developer Exchange', 'October 1, 2013'], pad=26, hl={'t': 'the Developer Exchange', 'd': 'October 1, 2013'}),
- dict(name='pr_500k', url='https://prnewswire.com/news-releases/robloxs-innovative-developer-exchange-program-reaches-half-a-million-dollars-in-payouts-for-user-created-games-274327481.html', w=1200, a="Developer Exchange Program Reaches Half a Million Dollars", b='Paid to Young Indie Game Developers within', blk=True, pad=24, hl={'n': 'More Than $500,000 Paid to Young Indie Game Developers'}),
- dict(name='xbox_post', url='https://about.roblox.com/newsroom/2017/03/celebrating-1st-anniversary-xbox-one', w=1200, a='Celebrating Our 1st Anniversary on Xbox One', b='Just a little over a year ago, Roblox took the console gaming world by storm', blk=True, pad=24, hl={'y': 'Just a little over a year ago'}),
- dict(name='tc_100m', url='https://techcrunch.com/2019/08/04/roblox-hits-100-million-monthly-active-users', w=1200, ph=['Roblox hits 100 million monthly active users'], blk=True, pad=28, hl={'h': '100 million monthly active users'}),
- dict(name='premium', url='https://about.roblox.com/newsroom/2019/09/introducing-roblox-premium', w=1200, a='replacing Builders Club', b='replacing Builders Club', blk=True, pad=24, hl={'r': 'Roblox Premium, our new subscription product replacing Builders Club'}),
- dict(name='s1_users', url='https://www.sec.gov/Archives/edgar/data/1315098/000119312520298230/d87104ds1.htm', w=1100, a='An average of 36.2 million people from around the world come to Roblox every day', b='An average of 36.2 million people from around the world come to Roblox every day', blk=True, pad=24, hl={'n': 'An average of 36.2 million people from around the world come to Roblox every day'}),
- dict(name='s1_u13', url='https://www.sec.gov/Archives/edgar/data/1315098/000119312520298230/d87104ds1.htm', w=1100, a='54% of our users were under the age of 13', b='54% of our users were under the age of 13', blk=True, pad=24, hl={'n': '54% of our users were under the age of 13'}),
- dict(name='cnbc', url='https://www.cnbc.com/2021/03/10/roblox-rblx-starts-trading-at-64point50-after-direct-listing.html', w=1200, sel='h1', pad=26),
- dict(name='verge', url='https://www.theverge.com/2020/7/21/21333431/roblox-over-half-of-us-kids-playing-virtual-parties-fortnite', w=1200, sel='h1', pad=26),
- dict(name='outage', url='https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021', w=1200, a='Starting October 28th and fully resolving on October 31st', b='Starting October 28th and fully resolving on October 31st', blk=True, pad=24, hl={'h': 'Roblox experienced a 73-hour outage', 'f': 'Fifty million players regularly use Roblox every day', 's': 'over 18,000 servers and 170,000 containers'}),
- dict(name='outage_cause', url='https://about.roblox.com/newsroom/2022/01/roblox-return-to-service-10-28-10-31-2021', w=1200, a='The root cause was due to two issues.', b='The root cause was due to two issues.', blk=True, pad=24, hl={'r': 'The root cause was due to two issues.'}),
- dict(name='logo_post', url='https://about.roblox.com/newsroom/2022/08/our-refreshed-logo', w=1200, a='which represents building, progression, and motion', b='which represents building, progression, and motion', blk=True, pad=24, hl={'r': 'which represents building, progression, and motion'}),
- dict(name='kotaku', url='https://kotaku.com/roblox-oof-sound-death-removed-licensing-tallarico-1849335787', w=1200, sel='h1', pad=26),
- dict(name='hind', url='https://hindenburgresearch.com/roblox/', w=1200, sel='h1', pad=30),
- dict(name='tx_ag', url='https://www.texasattorneygeneral.gov/news/releases/attorney-general-ken-paxton-sues-roblox-putting-pixel-pedophiles-and-profits-over-safety-texas', w=1200, a='Roblox must do more to protect kids', b='Roblox must do more to protect kids', blk=True, pad=24, hl={'q': 'Roblox must do more to protect kids'}),
- dict(name='agecheck', url='https://about.roblox.com/newsroom/2025/11/roblox-requires-age-checks-limits-minor-and-adult-chat', w=1200, a='Roblox is the first online gaming platform to require facial age checks to access chat', b='Roblox is the first online gaming platform to require facial age checks to access chat', blk=True, pad=24, hl={'f': 'Roblox is the first online gaming platform to require facial age checks to access chat'}),
- dict(name='states', url='https://www.sec.gov/Archives/edgar/data/0001315098/000162828026068253/rblx-20260930.htm', w=1100, a='U.S. states that have filed suit include', b='U.S. states that have filed suit include', blk=True, pad=24, hl={'s': 'Arkansas, Florida, Indiana, Iowa, Kentucky, Louisiana, Nebraska, Oklahoma, Tennessee, and Texas', 'c': 'Los Angeles County, California and San Diego County, California'}),
- dict(name='ftc', url='https://www.sec.gov/Archives/edgar/data/0001315098/000162828026068253/rblx-20260930.htm', w=1100, a='the Federal Trade Commission (“FTC”) and the states of Pennsylvania and Utah notified the Company', b='the Federal Trade Commission (“FTC”) and the states of Pennsylvania and Utah notified the Company', blk=True, pad=24, hl={'f': 'they are considering filing claims'}),
- dict(name='q3_26', url='https://www.sec.gov/Archives/edgar/data/1315098/000162828026068235/ex991-q32026earningsshar.htm', w=1100, a='In Q3, DAUs were 138 million', b='In Q3, DAUs were 138 million', blk=True, pad=24, hl={'d': 'DAUs were 138 million'}),
- dict(name='gag', url='https://www.sec.gov/Archives/edgar/data/1315098/000131509825000261/q225shletterex992.htm', w=1100, a='it set a world record for the most concurrent players to play a videogame', b='it set a world record for the most concurrent players to play a videogame', blk=True, pad=24, hl={'w': 'it set a world record for the most concurrent players to play a videogame', 'n': 'nearly 22 million concurrent users'}),
- dict(name='bigger', url='https://www.sec.gov/Archives/edgar/data/1315098/000131509825000326/ex991-q32025shareholderl.htm', w=1100, a='Each of these experiences achieved concurrent user peaks which would have exceeded those of our entire platform last year', b='Each of these experiences achieved concurrent user peaks', blk=True, pad=24, hl={'e': 'would have exceeded those of our entire platform last year'}),
- dict(name='little', url='https://gamedeveloper.com/game-platforms/interview-roblox-the-little-known-user-generated-lego-competitor', w=1200, sel='h1', pad=26),
+ dict(name='c_steam', url='https://store.steampowered.com/app/105600/Terraria/', w=1280, full=760),
+ dict(name='c_steam11', url=WB + '20110520000000/http://store.steampowered.com/app/105600/', w=1100, full=760),
+ dict(name='c_tonline11', url=WB + '20110601000000/http://www.terrariaonline.com/', w=1200, full=720),
+ dict(name='c_fellow', url=WB + '2012/http://www.terrariaonline.com/threads/my-fellow-terrarians.81455/', w=1200, full=760),
+ dict(name='c_guinness', url='https://www.guinnessworldrecords.com/world-records/98781-fastest-selling-open-world-2d-platform-videogame', w=1280, full=720),
+ dict(name='c_gd200k', url='https://www.gamedeveloper.com/business/2d-word-of-mouth-hit-i-terraria-i-sells-200k-in-nine-days', w=1280, full=720),
+ dict(name='c_gama200k', url=WB + '2011/http://www.gamasutra.com/view/news/34889/2D_Word_Of_Mouth_Hit_Terraria_Sells_200K_In_Nine_Days.php', w=1100, full=640),
+ dict(name='c_cgm', url='https://www.cgmagonline.com/2012/03/01/the-end-of-terraria/', w=1280, full=720),
+ dict(name='c_pcg_moveon', url=WB + '2012/http://www.pcgamer.com/terraria-has-received-its-last-update-we-have-decided-that-it-is-time-to-move-on-says-dev/', w=1200, full=720),
+ dict(name='c_pcg_ow', url=WB + '2018/https://www.pcgamer.com/terraria-otherworld-has-been-cancelled/', w=1280, full=720),
+ dict(name='c_9to5', url='https://9to5google.com/2021/02/08/stadia-port-of-terraria-cancelled-after-co-creator-is-locked-out-of-his-google-accounts/', w=1280, full=760),
+ dict(name='c_tweet', url=WB + '2021/https://twitter.com/Demilogic/status/1358661840220221442', w=1000, full=760),
+ dict(name='c_gd30', url='https://www.gamedeveloper.com/business/-i-terraria-i-has-sold-over-30-million-copies-across-all-platforms', w=1280, full=720),
+ dict(name='c_gd58', url='https://www.gamedeveloper.com/business/re-logic-s-terraria-has-sold-58-7-million-copies-in-13-years', w=1280, full=720),
+ dict(name='c_gol70', url='https://www.gamingonlinux.com/2026/05/re-logic-celebrate-15-years-of-terraria-70-million-sales-cross-play-soon-and-more-updates-to-come/', w=1280, full=760),
+ dict(name='c_awards', url='https://store.steampowered.com/steamawards/2021', w=1280, full=760),
+ dict(name='c_tmod', url='https://store.steampowered.com/app/1281930/tModLoader/', w=1280, full=760),
+ dict(name='c_wiki', url='https://en.wikipedia.org/wiki/Terraria', w=1280, full=760),
+ dict(name='c_relogic', url='https://re-logic.com/', w=1280, full=760),
+ dict(name='c_terraria', url='https://terraria.org/', w=1280, full=760),
+ dict(name='c_forum', url='https://forums.terraria.org/index.php', w=1280, full=760),
+ dict(name='c_engadget', url='https://www.engadget.com/terraria-developer-re-logic-is-giving-100000-to-two-open-source-game-engines-amid-unity-debacle-054307544.html', w=1280, full=720),
+ dict(name='c_pcgn', url='https://www.pcgamesn.com/terraria/player-count-record', w=1280, full=720),
+ dict(name='c_gr1m', url='https://www.gamesradar.com/terraria-might-be-the-best-reviewed-steam-game-ever-with-over-a-million-reviews-and-a-97-positive-rating/', w=1280, full=720),
+ dict(name='c_godot', url='https://godotengine.org/', w=1280, full=720),
+ dict(name='c_smbx', url=WB + '2010/http://www.supermariobrothers.org/', w=1100, full=720),
+ dict(name='c_xna', url=WB + '2011/http://create.msdn.com/en-US/', w=1100, full=720),
 ]
 JS = r"""(sp) => {
   const norm = s => s.replace(/\s+/g, ' ').trim();
@@ -79,13 +56,13 @@ JS = r"""(sp) => {
 }"""
 want = sys.argv[1:]; pj = f'{ROOT}/h1/caps.json'; caps = json.load(open(pj)) if os.path.exists(pj) else {}; lj = f'{ROOT}/h1/caps_log.json'; log = json.load(open(lj)) if os.path.exists(lj) else {}
 with sync_playwright() as p:
-    b = p.chromium.launch(); DS = 3
+    b = p.chromium.launch(); DS = 2
     for sp in SP:
         if want and sp['name'] not in want and want != ['new']: continue
         if want == ['new'] and os.path.exists(f"{OUT}/{sp['name']}.png"): continue
         pg = b.new_page(viewport={'width': sp['w'], 'height': 1000}, device_scale_factor=DS, **({'user_agent': 'research-bot admin@example.com'} if 'sec.gov' in sp['url'] else {}))
         try:
-            pg.goto(sp['url'], wait_until='domcontentloaded', timeout=90000); pg.wait_for_timeout(4000); pg.add_style_tag(content='#wm-ipp-base,#wm-ipp,#donato,#wm-ipp-print,[id*="onetrust" i],[class*="onetrust" i],[id*="cookie" i],[class*="cookie" i],[class*="consent" i],[id*="consent" i]{display:none!important}'); pg.wait_for_timeout(300)
+            pg.goto(sp['url'], wait_until='domcontentloaded', timeout=45000); pg.wait_for_timeout(4000); pg.add_style_tag(content='#wm-ipp-base,#wm-ipp,#donato,#wm-ipp-print,[id*="onetrust" i],[class*="onetrust" i],[id*="cookie" i],[class*="cookie" i],[class*="consent" i],[id*="consent" i]{display:none!important}'); pg.wait_for_timeout(300)
             r = pg.evaluate(JS, sp)
             if r.get('error'): print(sp['name'], 'FAILED', r); pg.close(); continue
             pg.screenshot(path=f"{OUT}/{sp['name']}.png", full_page=True, clip=r['clip'])

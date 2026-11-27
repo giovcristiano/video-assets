@@ -88,19 +88,27 @@ export const Sky = ({t, night = 0, sun, dusk = 0}) => { const top = mix3(SKY[0][
     {[0, 1, 2, 3].map(i => { const x = ((rnd(i * 5.3) * 2400 + t * (9 + i * 4)) % 2400) - 240, y = 70 + rnd(i * 9.1) * 250, s = 1 + rnd(i * 2.2);
       return <div key={i} style={{position: 'absolute', left: x, top: y, opacity: lerp(.92, .22, night), transform: `scale(${s})`, transformOrigin: '0 0'}}><div style={{position: 'absolute', left: 30, top: 0, width: 90, height: 30, background: '#fff', borderRadius: 8}}/><div style={{position: 'absolute', left: 0, top: 22, width: 170, height: 34, background: '#fff', borderRadius: 8}}/><div style={{position: 'absolute', left: 80, top: 12, width: 60, height: 24, background: '#fff', borderRadius: 8}}/></div>; })}
   </AbsoluteFill>; };
+// pixel speckle for the tile texture: [x, y, w, h, opacity (+ light, - dark)] on a 16 x 16 grid
+const SPECK = Array.from({length: 46}, (_, i) => [Math.floor(rnd(i * 3.7) * 15), Math.floor(rnd(i * 9.3) * 15), 1 + Math.floor(rnd(i * 5.1) * 2), 1 + Math.floor(rnd(i * 2.9) * 1.6), (rnd(i * 7.7) > .5 ? 1 : -1) * (.07 + rnd(i * 1.3) * .14)]);
 // tiles drawn as one path per material (cheap to render): T tile size, cam in pixels, dug(x,y) = removed, ext(x,y) = an extra tile's colour key
 export const Tiles = ({W, T = 32, cam = [0, 0], dug, ext, dark = 0, hole}) => { const x0 = Math.floor(cam[0] / T), y0 = Math.floor(cam[1] / T), nx = Math.ceil(1920 / T) + 2, ny = Math.ceil(1080 / T) + 2; const P = {}; let sh = '', li = '';
   for (let j = 0; j < ny; j++) for (let i = 0; i < nx; i++) { const x = x0 + i, y = y0 + j; let m = ext ? ext(x, y) : null; if (m === undefined) m = null;
     if (!m) { m = mat(x, y, W); if (m && dug && dug(x, y)) m = hole ? null : y >= W.under ? 'w3' : y > W.cav ? 'w2' : 'w1'; }
     if (!m) continue; const d = `M${x * T - cam[0]} ${y * T - cam[1]}h${T}v${T}h${-T}z`; P[m] = (P[m] || '') + d;
     if (m[0] !== 'w' || m === 'wood') { const r = rnd(x * 12.9 + y * 78.2); if (r < .3) sh += d; else if (r > .72) li += d; } }
+  const solid = Object.entries(P).filter(([m]) => !WALL[m] && m !== 'lava').map(([, d]) => d).join(''); const px = T / 8; const ox = -(cam[0] % T), oy = -(cam[1] % T); const id = 'tx' + T;
   return <svg width={1920} height={1080} style={{position: 'absolute', left: 0, top: 0}} shapeRendering="crispEdges">
-    {Object.entries(P).map(([m, d]) => <path key={m} d={d} fill={WALL[m] || C[m] || m} stroke={WALL[m] ? 'rgba(0,0,0,.25)' : 'rgba(0,0,0,.22)'} strokeWidth={T > 30 ? 2 : 1}/>)}
-    <path d={sh} fill="rgba(0,0,0,.12)"/><path d={li} fill="rgba(255,255,255,.09)"/>
+    <defs><pattern id={id} x={ox} y={oy} width={T * 2} height={T * 2} patternUnits="userSpaceOnUse">{SPECK.map(([x, y, w, h, o], i) => <rect key={i} x={x * px} y={y * px} width={w * px} height={h * px} fill={o > 0 ? `rgba(255,255,255,${o})` : `rgba(0,0,0,${-o})`}/>)}</pattern>
+      <pattern id={id + 'b'} x={ox} y={oy} width={T} height={T} patternUnits="userSpaceOnUse"><rect x={0} y={0} width={T} height={px} fill="rgba(255,255,255,.2)"/><rect x={0} y={0} width={px} height={T} fill="rgba(255,255,255,.12)"/><rect x={0} y={T - px} width={T} height={px} fill="rgba(0,0,0,.3)"/><rect x={T - px} y={0} width={px} height={T} fill="rgba(0,0,0,.22)"/></pattern></defs>
+    {Object.entries(P).map(([m, d]) => <path key={m} d={d} fill={WALL[m] || C[m] || m}/>)}
+    <path d={sh} fill="rgba(0,0,0,.14)"/><path d={li} fill="rgba(255,255,255,.08)"/>
+    <path d={solid} fill={`url(#${id})`}/><path d={solid} fill={`url(#${id}b)`}/>
+    {Object.entries(P).filter(([m]) => WALL[m]).map(([m, d]) => <path key={m + 'w'} d={d} fill={`url(#${id})`} opacity={.5}/>)}
     {dark > 0 && <rect x={0} y={0} width={1920} height={1080} fill={`rgba(4,5,12,${dark})`}/>}
   </svg>; };
 export const World = ({t = 0, W: w0, T = 32, cam = [0, 0], night = 0, sun: sun0, dusk, dug, ext, dark = 0, children, freeSun}) => { const W = {...DEF, ...(w0 || {})}; const sun = freeSun ? sun0 : .93;
   return <AbsoluteFill style={{overflow: 'hidden'}}><Sky t={t} night={night} sun={sun} dusk={dusk}/><Tiles W={W} T={T} cam={cam} dug={dug} ext={ext} dark={dark}/>{children}</AbsoluteFill>; };
+const Dark = ({x, y, r = 520, o = .86}) => <div style={{position: 'absolute', inset: 0, background: `radial-gradient(circle ${r}px at ${x}px ${y}px, rgba(4,5,12,0) 0%, rgba(4,5,12,${o * .45}) 55%, rgba(4,5,12,${o}) 100%)`, pointerEvents: 'none'}}/>;
 const Glow = ({x, y, r = 260, c = '255,190,90', o = .5}) => <div style={{position: 'absolute', left: x - r, top: y - r, width: r * 2, height: r * 2, background: `radial-gradient(circle, rgba(${c},${o}) 0%, rgba(${c},0) 68%)`, mixBlendMode: 'screen', pointerEvents: 'none'}}/>;
 const Panel = ({children, style, w, h, pad = 28}) => <div style={{width: w, height: h, padding: pad, boxSizing: 'border-box', background: C.ui, border: `5px solid ${C.uiB}`, borderRadius: 16, boxShadow: 'inset 0 0 0 3px rgba(130,150,255,.34), 0 24px 70px rgba(0,0,0,.55)', ...style}}>{children}</div>;
 const Slot = ({s = 110, sel, children, c, style}) => <div style={{width: s, height: s, boxSizing: 'border-box', background: c || C.slot, border: `${Math.max(3, s * .04)}px solid ${sel ? C.sel : C.slotB}`, borderRadius: s * .14, boxShadow: sel ? '0 0 0 4px rgba(255,225,77,.3), inset 0 0 0 2px rgba(255,255,255,.14)' : 'inset 0 0 0 2px rgba(255,255,255,.12)', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative', flexShrink: 0, ...style}}>{children}</div>;
@@ -115,7 +123,9 @@ const TrDig = ({t, c, sd, items = [], sp = 7, first = 4, top, W: w0, hold = 0, n
   const camY = Math.max(0, (depth - 12) * T); const cam = [0, camY]; const dug = (x, y) => (x === cx || x === cx + 1) && y <= depth;
   const px = cx * T, py = depth * T - camY; const sw = Math.sin(t * 9) * 18;
   return <World t={t} W={W} T={T} cam={cam} night={night} dug={dug}>
+    <Dark x={px + T} y={py} r={620 + Math.sin(t * 7) * 14} o={.9 * clamp((depth - s0) / 4)}/>
     <Glow x={px + T} y={py} r={330} o={.55}/>
+    {Array.from({length: 9}, (_, i) => { const ph = (t * 1.6 + i * .37) % 1; return <div key={'p' + i} style={{position: 'absolute', left: px + T + (rnd(i * 3.1) - .5) * 90 * (1 + ph), top: py + T * .6 - ph * 70 + ph * ph * 120, width: 9, height: 9, background: i % 3 ? '#868a92' : '#8b5e3c', opacity: 1 - ph}}/>; })}
     {items.map((it, i) => { if (t < ats[i] - .1) return null; const y = rows[i] * T - camY; if (y < -200 || y > 1200) return null;
       return <React.Fragment key={i}><div style={{position: 'absolute', left: px - 6, top: y - T * 1.5}}><Ico n="torch" s={T * 1.3}/></div><Glow x={px} y={y - T} r={170} o={.4}/>
         <div style={{position: 'absolute', left: px + T * 3.2, top: y - 78, ...up(t, ats[i], .45)}}><G s={it.s ?? 84} c={it.c || '#fff'}>{it.label}</G>{it.sub && <G s={46} c={'#e8ecff'} w={700} style={{marginTop: 4}}>{it.sub}</G>}</div></React.Fragment>; })}
@@ -133,6 +143,8 @@ const TrMine = ({t, c, sd, to, from = 0, dec = 0, pre = '', unit = '', text, top
     <div style={{position: 'absolute', left: x0 * T, top: y0 * T, width: cols * T, height: rows * T, background: 'radial-gradient(ellipse at 50% 50%, #3a2f22 0%, #17141a 80%)'}}/>
     <div style={{position: 'absolute', left: 0, top: cy - s * .62, width: 1920, textAlign: 'center', opacity: seg(t, ra - .1, ra + .25)}}><G s={s} c={C[ore] || C.gold} style={{display: 'inline-block'}}>{text ?? <>{pre}{num(v, dec)}{unit}</>}</G></div>
     <Tiles W={W} T={T} dug={dug} ext={ext} hole/>
+    <Dark x={cx} y={cy} r={900} o={.8}/>
+    {k > 0 && k < 1 && Array.from({length: 14}, (_, i) => { const ph = (t * 2.1 + i * .29) % 1; return <div key={'p' + i} style={{position: 'absolute', left: x0 * T + k * cols * T + (rnd(i * 3.1) - .5) * 160 * (.4 + ph), top: cy + (rnd(i * 5.7) - .5) * rows * T * .8 - ph * 60 + ph * ph * 150, width: 11, height: 11, background: i % 3 ? '#868a92' : (C[ore] || C.gold), opacity: 1 - ph}}/>; })}
     <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(8,9,18,.62) 0%, rgba(8,9,18,0) 30%, rgba(8,9,18,0) 62%, rgba(8,9,18,.7) 80%)'}}/>
     <Glow x={cx} y={cy} r={620} o={.34 * seg(t, ra, ra + .6)}/>
     {k > 0 && k < 1 && <div style={{position: 'absolute', left: x0 * T + k * cols * T - 30, top: cy - 60 + Math.sin(t * 11) * 40, transform: `rotate(${Math.sin(t * 12) * 24}deg)`}}><Ico n="pick" s={110}/></div>}
@@ -142,9 +154,9 @@ const TrMine = ({t, c, sd, to, from = 0, dec = 0, pre = '', unit = '', text, top
   </AbsoluteFill>; };
 
 // ---- ore veins as bars: items = [{label, v, show, c, at}], max
-const TrOre = ({t, c, sd, items = [], max, top, at = 0, unit = '', dec = 1, seed = 8, T = 40, note, noteAt, dur = 1.1}) => { const a = A(c, at, 0); const W = {...DEF, seed, surf: -30, cav: 300, under: 400, solid: true}; const mx = max || Math.max(...items.map(i => i.v)); const n = items.length; const gap = Math.min(6, Math.floor(20 / n)); const y0 = Math.round((27 - (n - 1) * gap) / 2) - 1 + (top ? 1 : 0); const x0 = 5, full = 32;
+const TrOre = ({t, c, sd, items = [], max, top, at = 0, unit = '', dec = 1, seed = 8, T = 40, note, noteAt, dur = 1.1, clear}) => { const a = A(c, at, 0); const W = {...DEF, seed, surf: -30, cav: 300, under: 400, solid: true}; const mx = max || Math.max(...items.map(i => i.v)); const n = items.length; const gap = Math.min(6, Math.floor(20 / n)); const y0 = Math.round((27 - (n - 1) * gap) / 2) - 1 + (top ? 1 : 0); const x0 = 5, full = 32;
   const lens = items.map((it, i) => { const ia = A(c, it.at, a + .5 + i * .7); return Math.round(full * (it.v / mx) * eo(seg(t, ia, ia + (it.dur ?? dur)))); });
-  return <AbsoluteFill style={{background: '#15161c'}}><Tiles W={W} T={T} dark={.66}/>
+  return <AbsoluteFill style={clear ? {} : {background: '#15161c'}}>{clear ? <AbsoluteFill style={{background: 'rgba(6,8,22,.6)'}}/> : <Tiles W={W} T={T} dark={.66}/>}
     {items.map((it, i) => lens[i] > 0 ? <div key={'v' + i} style={{position: 'absolute', left: x0 * T, top: (y0 + i * gap) * T, width: lens[i] * T, height: 2 * T, backgroundColor: C[it.c] || C.gold, backgroundImage: 'linear-gradient(rgba(0,0,0,.28) 2px, transparent 2px), linear-gradient(90deg, rgba(0,0,0,.28) 2px, transparent 2px), linear-gradient(180deg, rgba(255,255,255,.28), rgba(0,0,0,.12))', backgroundSize: `${T}px ${T}px, ${T}px ${T}px, 100% 100%`, boxShadow: '0 0 0 3px #16161e, 0 0 60px rgba(255,220,120,.35)'}}/> : null)}
     {items.map((it, i) => { const ia = A(c, it.at, a + .5 + i * .7); if (t < ia - .05) return null; const yy = (y0 + i * gap) * T; const v = roll(t, ia, it.dur ?? dur, it.v);
       return <React.Fragment key={i}><Glow x={x0 * T + lens[i] * T * .5} y={yy + T} r={Math.max(120, lens[i] * T * .5)} c={'255,230,150'} o={.2}/>
@@ -164,7 +176,7 @@ const TrHearts = ({t, c, sd, rows = [], at = 0, top, clear, night = 0, W, per = 
           <div style={{position: 'absolute', inset: 0, opacity: .28, filter: 'grayscale(1) brightness(.5)'}}><Ico n={r.icon || 'heart'} s={ss}/></div>
           <div style={{position: 'absolute', left: 0, top: 0, width: ss * k, height: ss, overflow: 'hidden'}}><Ico n={r.icon || 'heart'} s={ss}/></div></div>; })}</div></div>; })}
     {note && <div style={up(t, A(c, noteAt, a + 3))}><G s={48} c={'#e8ecff'} w={700}>{note}</G></div>}</Center>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.5)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 22, ...(W || {})}} night={night} sun={.7}><AbsoluteFill style={{background: 'rgba(6,8,22,.28)'}}/>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.34)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 22, ...(W || {})}} night={night} sun={.7}><AbsoluteFill style={{background: 'rgba(6,8,22,.28)'}}/>{body}</World>; };
 
 // ---- the hotbar: items = [{icon, label, sub, at, tint}]; the newest slot is selected and named above
 const TrHotbar = ({t, c, sd, items = [], at = 0, top, clear, night = 0, W, s, y = 560, all, foot, footAt, dusk}) => { const a = A(c, at, 0); const n = items.length; const ss = Math.min(210, Math.floor(1700 / n) - 14); const ats = items.map((it, i) => A(c, it.at, a + .5 + i * .8)); const cur = ats.reduce((m, x, i) => t >= x ? i : m, -1);
@@ -187,7 +199,7 @@ const TrInv = ({t, c, sd, to, dec = 0, pre = '', unit = '', label, sub, at = 0, 
       return <Slot key={i} s={s} c={i < cols ? 'rgba(74,96,200,.95)' : undefined}>{on && <div style={{transform: `scale(${lerp(.5, 1, eo5(clamp((k - th) * 12)))})`}}><Ico n={INV[Math.floor(rnd(i * 7.7) * INV.length)]} s={s * .62} tint={TINT[Math.floor(rnd(i * 1.9) * TINT.length)]}/></div>}</Slot>; })}</div></div>
     <div style={{minWidth: 520}}>{label && <div style={up(t, a + .1)}><G s={48}>{label}</G></div>}<div style={fin(t, ra - .1, .3)}><G s={200} c={C.yel} lh={1.05}>{text ?? <>{pre}{num(v, dec)}{unit}</>}</G></div>{sub && <div style={up(t, A(c, subAt, ra + dur))}><G s={42} c={'#e8ecff'} w={700}>{sub}</G></div>}</div>
   </AbsoluteFill>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.55)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 27}} night={.15} sun={.6}><AbsoluteFill style={{background: 'rgba(6,8,22,.3)'}}/>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.38)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 27}} night={.15} sun={.6}><AbsoluteFill style={{background: 'rgba(6,8,22,.3)'}}/>{body}</World>; };
 
 // ---- an item tooltip as a fact sheet: name (coloured like a rarity), lines = [{t, at, c}]
 const TrTip = ({t, c, sd, name, nc = C.yel, icon = 'block', tint, lines = [], at = 0, w = 1250, clear, night = 0, dusk, x = 0, y = 0, ns = 84, ls = 50, W, sun = .4, over}) => { const a = A(c, at, 0); const k = eo5(seg(t, a, a + .45));
@@ -195,7 +207,7 @@ const TrTip = ({t, c, sd, name, nc = C.yel, icon = 'block', tint, lines = [], at
     <Slot s={170}><Ico n={icon} s={110} tint={tint}/></Slot>
     <div style={{flex: 1}}><G s={ns} c={nc} lh={1.05} style={{whiteSpace: 'pre-wrap'}}>{name}</G>
       {lines.map((l, i) => { const la = A(c, l.at, a + .5 + i * .5); return <div key={i} style={{marginTop: i ? 8 : 16, ...up(t, la, .35, 10)}}><G s={l.s ?? ls} c={l.c ? (C[l.c] || l.c) : '#fff'} w={700} style={{whiteSpace: 'pre-wrap'}}>{l.t}</G></div>; })}</div></div></Panel></Center>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.5)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 24, ...(W || {})}} night={night} dusk={dusk} sun={sun}>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.34)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 24, ...(W || {})}} night={night} dusk={dusk} sun={sun}>{body}</World>; };
 
 // ---- a boss health bar: name, max, from -> to (steps = [{at, to, dur}]), the number under it
 const TrBoss = ({t, c, sd, name, max = 100, from = 0, to, at = 0, runAt, dur = 1.8, steps, unit = '', dec = 0, pre = '', sub, subAt, dead, deadAt, top, night = .85, clear, W, col = '#e23b3b', showMax, y = 0, big}) => { const a = A(c, at, 0); const st = steps || [{at: runAt ?? a + .6, to, dur}]; let v = from;
@@ -213,7 +225,7 @@ const TrBoss = ({t, c, sd, name, max = 100, from = 0, to, at = 0, runAt, dur = 1
       {sub && <div style={{marginTop: 22, display: 'flex', justifyContent: 'center', ...up(t, A(c, subAt, a + 1.2))}}><G s={50} c={'#e8ecff'} w={700}>{sub}</G></div>}</div>
     {dead && t >= da && <><AbsoluteFill style={{background: `rgba(10,0,0,${.45 * seg(t, da, da + .6)})`}}/><div style={{position: 'absolute', left: 0, top: 330, width: 1920, textAlign: 'center', opacity: seg(t, da, da + .7), transform: `scale(${lerp(.9, 1, eo5(seg(t, da, da + .7)))})`}}><G s={120} c={C.red} style={{display: 'inline-block'}}>{dead}</G></div></>}
   </AbsoluteFill>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.5)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 27, ...(W || {})}} night={night} sun={.75}>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.34)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 27, ...(W || {})}} night={night} sun={.75}>{body}</World>; };
 
 // ---- crafting: ings = [{icon, label, at, tint}] -> out = {icon, label, sub, at}
 const TrCraft = ({t, c, sd, ings = [], res: out, at = 0, top = 'Crafting', clear, night = .2, W, s = 150, note, noteAt}) => { const a = A(c, at, 0); const oa = out ? A(c, out.at, a + 1 + ings.length * .7) : 1e9;
@@ -225,7 +237,7 @@ const TrCraft = ({t, c, sd, ings = [], res: out, at = 0, top = 'Crafting', clear
         <div style={{width: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', ...pop(t, oa, .5)}}><Slot s={s * 1.25} sel><Ico n={out.icon} s={s * .8} tint={out.tint}/></Slot><G s={out.ls ?? 62} c={C.yel} style={{marginTop: 14, textAlign: 'center', whiteSpace: 'pre-wrap'}}>{out.label}</G>{out.sub && <G s={36} w={700} c={'#e8ecff'} style={{textAlign: 'center', whiteSpace: 'pre-wrap'}}>{out.sub}</G>}</div></>}
     </div>
     {note && <div style={up(t, A(c, noteAt, oa + .8))}><G s={36} c={'#e8ecff'} w={700}>{note}</G></div>}</Center>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.55)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 26, ...(W || {})}} night={night} sun={.5}><AbsoluteFill style={{background: 'rgba(6,8,22,.25)'}}/>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.38)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 26, ...(W || {})}} night={night} sun={.5}><AbsoluteFill style={{background: 'rgba(6,8,22,.25)'}}/>{body}</World>; };
 
 // ---- the world-creation screen: name and seed typed, size and difficulty options (each can light on a cue), the button pressed
 const Opt = ({label, on, hot, w = 230}) => <div style={{width: w, height: 74, boxSizing: 'border-box', borderRadius: 12, background: on ? 'rgba(96,120,235,.98)' : 'rgba(40,52,130,.9)', border: `4px solid ${on ? C.sel : C.slotB}`, display: 'flex', alignItems: 'center', justifyContent: 'center', transform: `scale(${hot ? 1.08 : 1})`}}><G s={38} c={on ? '#fff' : 'rgba(255,255,255,.55)'}>{label}</G></div>;
@@ -243,18 +255,19 @@ const Create = ({t, c, head = 'New World', name = '', nameAt = .5, nameDur, seed
     {foot && <G s={34} w={700} c={'rgba(255,255,255,.8)'} style={{textAlign: 'center', marginTop: 20}}>{foot}</G>}
   </Panel>; };
 const TrCreate = ({t, c, sd, at = 0, night = .1, clear, W, dusk, sun = .35, ...p}) => { const a = A(c, at, 0); const k = eo5(seg(t, a, a + .5)); const body = <Center style={{opacity: clamp(k * 1.6), transform: `translateY(${(1 - k) * 26}px) scale(1.15)`}}><Create t={t} c={c} {...p}/></Center>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.5)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 25, ...(W || {})}} night={night} dusk={dusk} sun={sun}>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.34)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 25, ...(W || {})}} night={night} dusk={dusk} sun={sun}>{body}</World>; };
 
 // ---- days passing over the surface: the sun crosses the sky once per day while a count rolls
-const TrSky = ({t, c, sd, days = 9, per = .5, at = 0, runAt, to, from = 0, dec = 0, pre = '', unit = '', label, sub, subAt, dayWord = 'Day', W, marks = [], top, s = 230}) => { const a = A(c, at, 0), ra = A(c, runAt, a + .4); const tt = clamp((t - ra) / (days * per)); const dn = Math.min(days, Math.floor(tt * days) + 1); const ph = (tt * days) % 1; const done = tt >= 1;
+const TrSky = ({t, c, sd, days = 9, per = .5, at = 0, runAt, to, from = 0, dec = 0, pre = '', unit = '', label, sub, subAt, dayWord = 'Day', W, marks = [], top, s = 230, clear}) => { const a = A(c, at, 0), ra = A(c, runAt, a + .4); const tt = clamp((t - ra) / (days * per)); const dn = Math.min(days, Math.floor(tt * days) + 1); const ph = (tt * days) % 1; const done = tt >= 1;
   const sun = done ? .55 : ph; const night = done ? 0 : clamp(Math.abs(ph - .5) * 3 - .9); const v = to != null ? lerp(from, to, eo(tt)) : null;
-  return <World t={t} freeSun W={{surf: 24, ...(W || {})}} night={night * .8} sun={sun} dusk={done ? 0 : clamp(1 - Math.abs(ph - .85) * 6) * .7}>
+  const Wrap = clear ? ({children}) => <AbsoluteFill><AbsoluteFill style={{background: `rgba(6,8,30,${.3 + night * .45})`}}/><AbsoluteFill style={{background: `rgba(255,150,60,${done ? 0 : clamp(1 - Math.abs(ph - .85) * 6) * .22})`}}/><div style={{position: 'absolute', left: 160 + sun * 1600 - 50, top: 300 - Math.sin(sun * Math.PI) * 220, width: 100, height: 100, borderRadius: 22, background: '#ffe76a', boxShadow: '0 0 0 10px rgba(255,231,106,.25), 0 0 120px rgba(255,220,90,.8)', opacity: done ? 0 : 1 - night}}/>{children}</AbsoluteFill> : ({children}) => <World t={t} freeSun W={{surf: 24, ...(W || {})}} night={night * .8} sun={sun} dusk={done ? 0 : clamp(1 - Math.abs(ph - .85) * 6) * .7}>{children}</World>;
+  return <Wrap>
     <Top t={t} at={a} top={top} y={50} s={58}/>
     <div style={{position: 'absolute', left: 0, top: 150, width: 1920, textAlign: 'center', ...fin(t, a + .1)}}><G s={84} c={C.yel} style={{display: 'inline-block'}}>{dayWord} {t < ra ? 1 : dn}</G></div>
     {v != null && <div style={{position: 'absolute', left: 0, top: 290, width: 1920, textAlign: 'center', ...fin(t, ra)}}><G s={s} style={{display: 'inline-block'}}>{pre}{num(v, dec)}{unit}</G></div>}
     {label && <div style={{position: 'absolute', left: 0, top: 290 + (v != null ? s * 1.12 : 40), width: 1920, display: 'flex', justifyContent: 'center', ...up(t, a + .3)}}><G s={70}>{label}</G></div>}
     {sub && <div style={{position: 'absolute', left: 0, top: 290 + (v != null ? s * 1.12 : 40) + 96, width: 1920, display: 'flex', justifyContent: 'center', ...up(t, A(c, subAt, ra + days * per))}}><G s={52} c={'#e8ecff'} w={700}>{sub}</G></div>}
-  </World>; };
+  </Wrap>; };
 
 // ---- the game's status text: lines = [{t, c, at, type}] bottom left, typed
 const TrChat = ({t, c, sd, lines = [], at = 0, clear, night = .9, W, s = 60, x = 130, bottom = 150, w = 1660, sun = .3, dusk, veil = .25}) => { const a = A(c, at, 0);
@@ -270,7 +283,7 @@ const TrCoins = ({t, c, sd, to, from = 0, dec = 0, pre = '$', unit = '', label, 
     {sub && <div style={{position: 'absolute', left: 0, top: hideNum ? 250 : 230 + s * 1.15, width: 1920, display: 'flex', justifyContent: 'center', ...up(t, A(c, subAt, ra + dur))}}><G s={44} c={'#e8ecff'} w={700}>{sub}</G></div>}
     <div style={{position: 'absolute', left: 0, bottom: 216, width: 1920, display: 'flex', justifyContent: 'center', alignItems: 'flex-end', gap: 26}}>{sk.map((st, i) => { const n = Math.round(st.n * k); return <div key={i} style={{display: 'flex', flexDirection: 'column-reverse'}}>{Array.from({length: n}, (_, j) => <div key={j} style={{width: 120, height: 26, marginTop: -6, borderRadius: 8, background: C[st.c], border: '4px solid #16161e', boxShadow: 'inset 0 6px 0 rgba(255,255,255,.35), inset 0 -5px 0 rgba(0,0,0,.2)'}}/>)}</div>; })}</div>
   </AbsoluteFill>;
-  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.5)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 27, flat: 1, ...(W || {})}} night={night} sun={.6}>{body}</World>; };
+  return clear ? <AbsoluteFill><AbsoluteFill style={{background: 'rgba(6,8,22,.34)'}}/>{body}</AbsoluteFill> : <World t={t} W={{surf: 27, flat: 1, ...(W || {})}} night={night} sun={.6}>{body}</World>; };
 
 // ---- a wooden house built tile by tile on the surface; windows light one by one (wins = number, winAt = when the first lights, winPer between them)
 const TrHouse = ({t, c, sd, at = 0, wide = 17, floors = 2, wins = 1, winAt, winPer = .25, label, sub, labAt, subAt, night = .85, top, build = 1.6, T = 40, big, bigAt, W: w0}) => { const a = A(c, at, 0); const W = {...DEF, surf: 19, flat: 1, ...(w0 || {})}; const gx = 24 - Math.floor(wide / 2), gy = W.surf; const fh = 5; const hh = floors * fh + 1; const total = wide * (hh + 2); const k = eo(seg(t, a + .1, a + build));
@@ -292,13 +305,13 @@ const TrHouse = ({t, c, sd, at = 0, wide = 17, floors = 2, wins = 1, winAt, winP
 const MapSvg = ({seed, w = 150, h = 60, px = 3.4}) => { const W = {...DEF, seed, surf: 14, dirt: 3, cav: 30, under: 50}; const P = {};
   for (let y = 0; y < h; y++) for (let x = 0; x < w; x++) { const m = mat(x * 1.3, y, W); if (!m) continue; P[m] = (P[m] || '') + `M${x} ${y}h1v1h-1z`; }
   return <svg width={w * px} height={h * px} viewBox={`0 0 ${w} ${h}`} shapeRendering="crispEdges" style={{display: 'block', background: 'linear-gradient(180deg,#3f93ea,#b9e2ff 30%)'}}>{Object.entries(P).map(([m, d]) => <path key={m} d={d} fill={WALL[m] || C[m]}/>)}</svg>; };
-const TrMaps = ({t, c, sd, at = 0, rolls = [], seeds = [11, 47, 83], top, label, labAt, sub, subAt, n = 3}) => { const a = A(c, at, 0); const r = rolls.reduce((m, x) => t >= A(c, x, 0) ? m + 1 : m, 0);
-  return <World t={t} W={{surf: 27}} night={.3} sun={.6}><AbsoluteFill style={{background: 'rgba(6,8,22,.35)'}}/>
+const TrMaps = ({t, c, sd, at = 0, rolls = [], seeds = [11, 47, 83], top, label, labAt, sub, subAt, n = 3, clear}) => { const a = A(c, at, 0); const r = rolls.reduce((m, x) => t >= A(c, x, 0) ? m + 1 : m, 0); const Wrap = clear ? AbsoluteFill : ({children}) => <World t={t} W={{surf: 27}} night={.3} sun={.6}>{children}</World>;
+  return <Wrap><AbsoluteFill style={{background: 'rgba(6,8,22,.34)'}}/>
     <Top t={t} at={a} top={top} y={84} s={58}/>
     <div style={{position: 'absolute', left: 0, top: 250, width: 1920, display: 'flex', justifyContent: 'center', gap: 40}}>{Array.from({length: n}, (_, i) => { const sd0 = seeds[i] + r * 17; const ia = a + .3 + i * .35;
       return <div key={i + '_' + r} style={pop(t, r ? A(c, rolls[r - 1], 0) + i * .1 : ia, .4)}><Panel pad={14}><MapSvg seed={sd0}/></Panel><G s={36} w={700} style={{textAlign: 'center', marginTop: 12}}>Seed {String(Math.floor(rnd(sd0 * 3.3) * 9e9)).padStart(10, '1')}</G></div>; })}</div>
     <div style={{position: 'absolute', left: 0, top: 640, width: 1920, display: 'flex', flexDirection: 'column', alignItems: 'center'}}>{label && <div style={up(t, A(c, labAt, a + 1.2))}><G s={76}>{label}</G></div>}{sub && <div style={up(t, A(c, subAt, a + 2))}><G s={44} c={'#e8ecff'} w={700}>{sub}</G></div>}</div>
-  </World>; };
+  </Wrap>; };
 
 // ---- the red line in the middle of the screen
 const TrSlain = ({t, c, sd, text, sub, at = 0, subAt, night = .95, clear, col: col0 = C.red, s = 130, W, veil = .45, lead}) => { const col = C[col0] || col0; const a = A(c, at, .2); const body = <Center>{lead && <div style={{position: 'absolute', left: 0, top: 200, width: 1920, display: 'flex', justifyContent: 'center', ...up(t, .25)}}><G s={58} c={C.yel}>{lead}</G></div>}<div style={{opacity: seg(t, a, a + .8), transform: `scale(${lerp(.9, 1, eo5(seg(t, a, a + .8)))})`}}><G s={s} c={col} style={{textAlign: 'center', whiteSpace: 'pre-wrap', maxWidth: 1700}}>{text}</G></div>{sub && <div style={{marginTop: 26, ...up(t, A(c, subAt, a + 1.2))}}><G s={48} w={700} style={{textAlign: 'center', whiteSpace: 'pre-wrap'}}>{sub}</G></div>}</Center>;
@@ -307,9 +320,10 @@ const TrSlain = ({t, c, sd, text, sub, at = 0, subAt, night = .95, clear, col: c
 export const TRK = {tr_dig: TrDig, tr_mine: TrMine, tr_ore: TrOre, tr_hearts: TrHearts, tr_hotbar: TrHotbar, tr_inv: TrInv, tr_tip: TrTip, tr_boss: TrBoss, tr_craft: TrCraft, tr_create: TrCreate, tr_sky: TrSky, tr_chat: TrChat, tr_coins: TrCoins, tr_house: TrHouse, tr_maps: TrMaps, tr_slain: TrSlain};
 
 // ---- the chapter card: the world-creation screen. The chapter's title is the world's name, its question is the seed, then the world is generated.
-export const TrChapter = ({t, n, title, q, seed = 1}) => { const nd = Math.max(.6, title.length * .07); const qa = 1.0 + nd + .4; const qd = Math.max(.9, q.length * .035); const pa = qa + qd + .5;
-  return <World t={t} W={{surf: 25, seed: seed + n * 2.3}} night={clamp(.75 - t * .08)} dusk={clamp(t * .1)} sun={.08 + t * .02}>
-    <AbsoluteFill style={{background: 'rgba(6,8,22,.3)'}}/>
+export const TrChapter = ({t, n, title, q, seed = 1, photo}) => { const nd = Math.max(.6, title.length * .07); const qa = 1.0 + nd + .4; const qd = Math.max(.9, q.length * .035); const pa = qa + qd + .5;
+  const Wrap = photo ? ({children}) => <AbsoluteFill style={{background: '#000'}}><Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${lerp(1.0, 1.07, clamp(t / 9))})`, opacity: seg(t, 0, .8)}}/>{children}</AbsoluteFill> : ({children}) => <World t={t} W={{surf: 25, seed: seed + n * 2.3}} night={clamp(.75 - t * .08)} dusk={clamp(t * .1)} sun={.08 + t * .02}>{children}</World>;
+  return <Wrap>
+    <AbsoluteFill style={{background: 'rgba(6,8,22,.36)'}}/>
     <Center style={{transform: 'translateY(-10px) scale(1.12)'}}><div style={fin(t, .3, .5)}><G s={40} c={C.pink} style={{letterSpacing: 6, marginBottom: 18}}>CHAPTER {n}</G></div>
       <div style={{opacity: seg(t, .2, .7)}}><Create t={t} c={{}} head="New World" name={title} nameAt={1.0} nameDur={nd} seed={q} seedAt={qa} seedDur={qd} w={Math.max(1240, 420 + Math.max(title.length * 30, q.length * 27))} press={pa} bar={pa + .35} barLabel={`Generating chapter ${n}`}/></div></Center>
-  </World>; };
+  </Wrap>; };

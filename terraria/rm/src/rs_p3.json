@@ -7,7 +7,8 @@
    "props": {
     "n": 3,
     "title": "Time to Move On",
-    "q": "Why stop a game after nine months?"
+    "q": "Why stop a game after nine months?",
+    "photo": "u12_039"
    },
    "start": 0.0,
    "dur": 7.4,
@@ -22,43 +23,26 @@
    "props": {
     "els": [
      {
-      "k": "tr_chat",
-      "night": 0.9,
-      "lines": [
-       {
-        "t": "21 February 2012",
-        "c": "yel",
-        "at": 0.3,
-        "type": 0.8
-       },
-       {
-        "t": "A message on the Terraria forums",
-        "at": [
-         "p",
-         -0.2
-        ]
-       },
-       {
-        "t": "Work on Terraria is ending.",
-        "c": "red",
-        "s": 84,
-        "at": [
-         "e",
-         -0.9
-        ]
-       }
-      ],
-      "at": 0
+      "k": "zshot",
+      "src": "c_fellow",
+      "at": 0.1,
+      "w": 1560,
+      "hl": [],
+      "cap": "terrariaonline.com, 21 February 2012, archived"
      }
     ],
     "seed": 42,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "u13_012",
+     "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+     "b": 0.5,
+     "sat": 0.9
+    }
    },
    "start": 7.4,
    "dur": 9.35,
    "cues": {
-    "p": 3.45,
-    "e": 7.9,
     "L_p3_01": 0.25,
     "E_p3_01": 5.85,
     "L_p3_02": 6.25,
@@ -71,20 +55,8 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      7.4
-    ],
-    [
-     "msg",
-     7.7
-    ],
-    [
-     "msg",
-     10.65
-    ],
-    [
-     "msg",
-     14.4
     ]
    ]
   },
@@ -94,24 +66,28 @@
    "props": {
     "els": [
      {
-      "k": "tr_slain",
-      "text": "\"We have decided that it is\ntime to move on.\"",
-      "s": 104,
-      "col": "#fff",
-      "at": [
-       "w",
-       -0.2
-      ],
-      "sub": "Re-Logic, February 2012"
+      "k": "zshot",
+      "src": "c_pcg_moveon",
+      "at": 0.1,
+      "w": 1600,
+      "hl": [],
+      "cap": "PC Gamer, February 2012, archived",
+      "top": 140,
+      "crop": 440
      }
     ],
     "seed": 43,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "u13_083",
+     "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+     "b": 0.5,
+     "sat": 0.9
+    }
    },
    "start": 16.75,
    "dur": 5.03,
    "cues": {
-    "w": 0.28,
     "L_p3_03": 0.25,
     "E_p3_03": 3.83
    },
@@ -121,12 +97,8 @@
    ],
    "snd": [
     [
-     "ui",
-     16.83
-    ],
-    [
-     "sub",
-     16.83
+     "paper",
+     16.75
     ]
    ]
   },
@@ -157,11 +129,36 @@
        "a",
        1.0
       ],
+      "clear": true,
       "at": 0
      }
     ],
     "seed": 44,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "u12_002",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 2.59
+     },
+     {
+      "src": "u12_004",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.06,
+       1.0
+      ],
+      "at": 2.54
+     }
+    ]
    },
    "start": 21.78,
    "dur": 6.63,
@@ -218,11 +215,22 @@
        "s",
        -0.2
       ],
+      "clear": true,
       "at": 0
      }
     ],
     "seed": 45,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "u12_005",
+     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
    },
    "start": 28.41,
    "dur": 5.65,
@@ -283,11 +291,36 @@
         "type": 0
        }
       ],
+      "clear": true,
       "at": 0
      }
     ],
     "seed": 46,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "u12_006",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 5.59
+     },
+     {
+      "src": "u12_012",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.06,
+       1.0
+      ],
+      "at": 5.54
+     }
+    ]
    },
    "start": 34.06,
    "dur": 12.74,
@@ -335,11 +368,36 @@
       ],
       "lead": "A week later, one gaming magazine ran a feature",
       "sub": "Headline, CGMagazine, 1 March 2012",
-      "veil": 0.6
+      "veil": 0.6,
+      "clear": true
      }
     ],
     "seed": 47,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "u12_013",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 2.99
+     },
+     {
+      "src": "u12_015",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.06,
+       1.0
+      ],
+      "at": 2.9400000000000004
+     }
+    ]
    },
    "start": 46.8,
    "dur": 7.13,
@@ -383,11 +441,22 @@
        }
       ],
       "note": "One heart, one month",
+      "clear": true,
       "at": 0
      }
     ],
     "seed": 48,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "u12_016",
+     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
    },
    "start": 53.93,
    "dur": 3.06,
@@ -483,11 +552,22 @@
         0.9
        ]
       },
+      "clear": true,
       "at": 0
      }
     ],
     "seed": 50,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "u12_039",
+     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
    },
    "start": 66.17,
    "dur": 4.28,
@@ -543,11 +623,36 @@
       "W": {
        "seed": 6
       },
+      "clear": true,
       "at": 0
      }
     ],
     "seed": 51,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "u12_040",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 3.6
+     },
+     {
+      "src": "u12_003",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.06,
+       1.0
+      ],
+      "at": 3.5500000000000003
+     }
+    ]
    },
    "start": 70.45,
    "dur": 8.36,
