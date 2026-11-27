@@ -19,10 +19,10 @@ def cut(n):
     out = f"{OUT}/{n['name']}.mp4"; tag = f"{n['src']}|{n['start']}|{n['dur']}"
     if os.path.exists(out) and os.path.exists(out + '.tag') and open(out + '.tag').read() == tag: return 'kept'
     i = info[n['src']]; h = min(1080, i['h']); h -= h % 2; w = round(i['w'] * h / i['h']); w -= w % 2
-    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(n['start']), '-i', f"{SRC}/{n['src']}.mp4", '-t', str(n['dur']), '-an', '-vf', f'fps=30,scale={w}:{h}:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-preset', 'fast', '-crf', '16', '-g', '15', '-keyint_min', '15', '-sc_threshold', '0', '-movflags', '+faststart', out], capture_output=True, text=True)
+    r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-ss', str(n['start']), '-i', f"{SRC}/{n['src']}.mp4", '-t', str(n['dur']), '-an', '-vf', f'fps=30,scale={w}:{h}:flags=lanczos,format=yuv420p', '-c:v', 'libx264', '-threads', '4', '-preset', 'fast', '-crf', '16', '-g', '15', '-keyint_min', '15', '-sc_threshold', '0', '-movflags', '+faststart', out], capture_output=True, text=True)
     if r.returncode: return 'FAILED ' + r.stderr[-200:]
     open(out + '.tag', 'w').write(tag); return 'cut'
-with ThreadPoolExecutor(12) as ex: res = list(ex.map(cut, needs))
+with ThreadPoolExecutor(4) as ex: res = list(ex.map(cut, needs))
 for n, r in zip(needs, res):
     if r != 'kept': print(n['name'], r)
 keep = {n['name'] + '.mp4' for n in needs} | {n['name'] + '.mp4.tag' for n in needs}
