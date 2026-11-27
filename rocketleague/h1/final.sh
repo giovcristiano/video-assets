@@ -33,7 +33,7 @@ t=0
 for n in "$PARTS".split():
     d=json.load(open("$R/rm/src/rs_p%s.json" % n))
     for s in d["scenes"]:
-        if s["name"].startswith("part"): print("chapter", s["props"]["n"], "%d:%02d" % ((t+s["start"])//60, (t+s["start"])%60), s["props"]["title"])
+        if s.get("comp") == "rl_chapter": print("chapter", s["props"]["n"], "%d:%02d" % ((t+s["start"])//60, (t+s["start"])%60), s["props"]["title"])
     t+=round(d["total"]*30)/30
 PY
 date -u; echo FILMDONE
