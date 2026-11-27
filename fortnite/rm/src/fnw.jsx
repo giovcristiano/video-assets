@@ -42,7 +42,7 @@ const Credit = ({children, t, at = .6}) => children ? <div style={{position: 'ab
 const Slab = ({children, c = 'rgba(6,16,60,.78)', style, sk = -8, pad = '10px 26px'}) => <div style={{display: 'inline-block', background: c, transform: `skewX(${sk}deg)`, padding: pad, boxShadow: '0 8px 24px rgba(0,0,0,.35)', ...style}}><div style={{transform: `skewX(${-sk}deg)`}}>{children}</div></div>;
 const Head = ({t, c, e, at, x = 110, y = 150, w = 800, align = 'left', s}) => <div style={{position: 'absolute', left: x, top: y, width: w, textAlign: align}}>
   {e.top && <div style={up(t, A(c, e.topAt, at + .1))}><Slab c={FN.yellow} pad={'6px 22px'}><B s={e.topS ?? 38} w={800} c={FN.ink} up style={{textShadow: 'none'}}>{e.top}</B></Slab></div>}
-  {(e.to != null || e.text != null) && <div style={{marginTop: 22, ...up(t, A(c, e.bigAt, at + .2))}}><H s={s ?? e.s ?? 200} c={e.c || '#fff'}>{rolled(t, c, e, at)}</H></div>}
+  {(e.to != null || e.text != null) && <div style={{marginTop: 22, ...up(t, A(c, e.bigAt, e.to != null && e.runAt != null ? A(c, e.runAt) - .15 : at + .2))}}><H s={s ?? e.s ?? 200} c={e.c || '#fff'}>{rolled(t, c, e, at)}</H></div>}
   {e.sub && <div style={{marginTop: 20, ...up(t, A(c, e.subAt, at + .9))}}><B s={e.subS ?? 46} w={600}>{e.sub}</B></div>}
   {e.note && <div style={{marginTop: 14, ...up(t, A(c, e.noteAt, at + 1.6))}}><B s={32} w={600} c={'rgba(255,255,255,.82)'}>{e.note}</B></div>}</div>;
 
@@ -127,7 +127,7 @@ export const FnBuild = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if 
 const Lock = ({s = 50}) => <svg width={s} height={s} viewBox="0 0 50 50"><rect x={9} y={22} width={32} height={24} rx={4} fill="rgba(255,255,255,.4)"/><path d="M16 22 V15 a9 9 0 0 1 18 0 V22" fill="none" stroke="rgba(255,255,255,.4)" strokeWidth={5}/></svg>;
 export const FnPass = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const ts = e.tiers || []; const n = ts.length; const W = e.w ?? Math.min(330, Math.floor(1720 / n) - 18); const Ht = (e.h ?? 340) * 1.25; const tot = n * (W + 18) - 18; const x0 = 960 - tot / 2; const ats = ts.map((x, i) => A(c, x.at, at + .8 + i * .8)); let f = 0; ts.forEach((x, i) => { f = Math.max(f, (i + eo(seg(t, ats[i] - .35, ats[i]))) / n * (t >= ats[i] - .35 ? 1 : 0)); });
   return <AbsoluteFill style={fin(t, at, .4)}><Back bg={e.bg || 'sky'} t={t - at} sd={sd} b={e.b}/>
-    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.k ?? Math.min(1.25, 1760 / tot)})`, transformOrigin: '50% 50%'}}>
+    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.zk ?? Math.min(1.25, 1760 / tot)})`, transformOrigin: '50% 50%'}}>
     <div style={{position: 'absolute', left: x0, top: e.ty ?? 150, ...up(t, at + .1)}}><H s={e.ts ?? 110}>{e.title}</H>{e.sub && <B s={40} w={600} style={{marginTop: 8}}>{e.sub}</B>}</div>
     {ts.map((x, i) => { const on = t >= ats[i]; const [a, b2] = RAR[x.rar || ['u', 'r', 'e', 'l', 'm'][i % 5]]; return <div key={i} style={{position: 'absolute', left: x0 + i * (W + 18), top: e.y ?? 450, width: W, height: Ht}}>
       <div style={{position: 'absolute', inset: 0, boxSizing: 'border-box', border: `5px solid ${on ? '#fff' : 'rgba(255,255,255,.3)'}`, background: on ? `linear-gradient(180deg, ${a}, ${b2})` : 'rgba(4,10,40,.6)', display: 'flex', flexDirection: 'column', justifyContent: 'center', alignItems: 'center', padding: 14, ...(on ? pop(t, ats[i]) : {})}}>
@@ -139,10 +139,10 @@ export const FnPass = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (
 
 // ---- the item shop
 const Coin = ({s = 40}) => <svg width={s} height={s} viewBox="0 0 40 40"><circle cx={20} cy={20} r={18} fill="#bfe6ff" stroke="#fff" strokeWidth={3}/><path d="M11 12 L20 30 L29 12" fill="none" stroke="#1456b8" strokeWidth={5} strokeLinejoin="round"/></svg>;
-export const FnShop = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const its = e.items || []; const cols = e.cols ?? its.length; const W = e.w ?? Math.min(420, Math.floor(1720 / cols) - 22); const Ht = e.h ?? 430; const rows = Math.ceil(its.length / cols); const tot = cols * (W + 22) - 22; const x0 = 960 - tot / 2; const y0 = e.y ?? (rows > 1 ? 250 : 400);
+export const FnShop = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const its = e.items || []; const cols = e.cols ?? its.length; const W = e.w ?? Math.min(420, Math.floor(1720 / cols) - 22); const Ht = e.h ?? 430; const rows = Math.ceil(its.length / cols); const tot = cols * (W + 22) - 22; const x0 = 960 - tot / 2; const y0 = e.y ?? (rows > 1 ? 250 : 410);
   return <AbsoluteFill style={fin(t, at, .4)}><Back bg={e.bg || 'sky'} t={t - at} sd={sd} b={e.b}/>
-    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.k ?? Math.min(1.3, 1760 / tot)})`, transformOrigin: '50% 48%'}}>
-    <div style={{position: 'absolute', left: x0, right: 1920 - x0 - tot, top: e.ty ?? 130, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', ...up(t, at + .1)}}><div><H s={e.ts ?? 96}>{e.title}</H>{e.sub && <B s={38} w={600} style={{marginTop: 6}}>{e.sub}</B>}</div>
+    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.zk ?? Math.min(1.3, 1760 / tot)})`, transformOrigin: '50% 48%'}}>
+    <div style={{position: 'absolute', left: x0, right: 1920 - x0 - tot, top: e.ty ?? 190, display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end', ...up(t, at + .1)}}><div><H s={e.ts ?? 96}>{e.title}</H>{e.sub && <B s={38} w={600} style={{marginTop: 6}}>{e.sub}</B>}</div>
       {e.bal && <Slab pad={'8px 22px'}><div style={{display: 'flex', alignItems: 'center', gap: 12}}><Coin s={44}/><H s={52} sk={0}>{e.bal}</H></div></Slab>}</div>
     {its.map((it, i) => { const ia = A(c, it.at, at + .6 + i * .6); if (t < ia) return null; const [a, b2] = RAR[it.rar || 'r']; const out = it.outAt != null ? seg(t, A(c, it.outAt), A(c, it.outAt) + .4) : 0; return <div key={i} style={{position: 'absolute', left: x0 + (i % cols) * (W + 22), top: y0 + Math.floor(i / cols) * (Ht + 22), width: W, height: Ht, ...pop(t, ia), filter: out ? `grayscale(${out}) brightness(${1 - out * .5})` : undefined}}>
       <div style={{position: 'absolute', inset: 0, background: `radial-gradient(ellipse 90% 70% at 50% 35%, ${a}, ${b2})`, border: '5px solid #fff', boxSizing: 'border-box', overflow: 'hidden'}}>
@@ -159,7 +159,7 @@ export const FnVictory = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); i
     <AbsoluteFill style={{background: `repeating-conic-gradient(from ${t * 5}deg at 50% 46%, rgba(255,255,255,.09) 0 6deg, transparent 6deg 14deg)`, opacity: e.rays ?? 1}}/>
     <div style={{position: 'absolute', left: 0, width: 1920, top: e.y ?? 220, textAlign: 'center', transform: `scale(${lerp(1.5, 1, k)})`}}>
       {e.top && <div><Slab c={FN.yellow} pad={'6px 28px'}><B s={e.topS ?? 46} w={800} c={FN.ink} up style={{textShadow: 'none'}}>{e.top}</B></Slab></div>}
-      <div style={{marginTop: 24}}><H s={e.s ?? 300} c={e.c || '#fff'} sh={'0 8px 0 rgba(6,16,60,.7), 0 20px 50px rgba(0,0,0,.45)'}>{rolled(t, c, e, at)}</H></div>
+      <div style={{marginTop: 24, ...(e.to != null && e.runAt != null ? fin(t, A(c, e.runAt) - .15, .2) : {})}}><H s={e.s ?? 300} c={e.c || '#fff'} sh={'0 8px 0 rgba(6,16,60,.7), 0 20px 50px rgba(0,0,0,.45)'}>{rolled(t, c, e, at)}</H></div>
       {e.sub && <div style={{marginTop: 22, ...up(t, A(c, e.subAt, at + 1.2))}}><H s={e.subS ?? 70} c={FN.yellow}>{e.sub}</H></div>}
       {e.note && <div style={{marginTop: 18, ...up(t, A(c, e.noteAt, at + 2))}}><B s={40} w={600}>{e.note}</B></div>}</div>
     <Credit t={t}>{e.credit}</Credit></AbsoluteFill>; };
@@ -175,7 +175,7 @@ export const FnLobby = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if 
       {e.top && <div style={up(t, at + .15)}><Slab c={FN.yellow} pad={'6px 22px'}><B s={38} w={800} c={FN.ink} up style={{textShadow: 'none'}}>{e.top}</B></Slab></div>}
       <div style={{marginTop: 20, ...up(t, A(c, e.titleAt, at + .3))}}><H s={e.s ?? 150}>{e.title}</H></div>
       {e.sub && <div style={{marginTop: 16, ...up(t, A(c, e.subAt, at + .8))}}><B s={46} w={600}>{e.sub}</B></div>}
-      {e.price && <div style={{marginTop: 30, ...up(t, A(c, e.priceAt, at + 1.2))}}><Slab pad={'10px 30px'} c={fl ? FN.hp : 'rgba(6,16,60,.82)'}><H s={e.priceS ?? 110} sk={0} c={fl ? FN.ink : '#fff'} sh={fl ? 'none' : SH} style={fl ? pop(t, fa) : {}}>{fl ? e.price2 : e.price}</H>{(fl ? e.priceSub2 : e.priceSub) && <B s={30} w={800} up c={fl ? FN.ink : 'rgba(255,255,255,.85)'} style={{textShadow: 'none'}}>{fl ? e.priceSub2 : e.priceSub}</B>}</Slab></div>}</div>
+      {e.price && <div style={{marginTop: 30, ...up(t, A(c, e.priceAt, at + 1.2))}}><Slab pad={'10px 30px'} c={fl ? (e.flipC || FN.hp) : 'rgba(6,16,60,.82)'}><H s={e.priceS ?? 110} sk={0} c={fl ? FN.ink : '#fff'} sh={fl ? 'none' : SH} style={fl ? pop(t, fa) : {}}>{fl ? e.price2 : e.price}</H>{(fl ? e.priceSub2 : e.priceSub) && <B s={30} w={800} up c={fl ? FN.ink : 'rgba(255,255,255,.85)'} style={{textShadow: 'none'}}>{fl ? e.priceSub2 : e.priceSub}</B>}</Slab></div>}</div>
     <div style={{position: 'absolute', right: 70, bottom: 64, textAlign: 'right'}}>
       {e.mode && <div style={{marginBottom: 12, ...up(t, at + .3)}}><Slab pad={'8px 24px'}><B s={34} w={800} up>{e.mode}</B></Slab></div>}
       <div style={{display: 'inline-block', background: pk > 0 ? '#fff6a8' : FN.yellow, padding: '14px 70px', transform: `skewX(-8deg) scale(${1 - pk * .06})`, boxShadow: '0 8px 0 #b79a12, 0 18px 40px rgba(0,0,0,.4)'}}><H s={84} sk={0} c={FN.ink} sh={'none'}>{pa != null && t > pa + .3 && e.btn2 ? e.btn2 : (e.btn || 'Play')}</H></div></div>
@@ -200,7 +200,7 @@ export const FnEvent = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if 
       {t >= ga && <><path d={`M1180 ${1000} Q 1150 ${lerp(1000, 500, rk)} ${lerp(1180, 1010, rk)} ${lerp(1000, 250, rk)}`} fill="none" stroke="rgba(255,255,255,.7)" strokeWidth={10} strokeLinecap="round" opacity={1 - ck * .6}/>
         <g transform={`translate(${lerp(1180, 1010, rk)} ${lerp(1000, 250, rk)}) rotate(${lerp(0, -22, rk)})`} opacity={1 - ck}><path d="M0 -44 Q18 -14 14 30 L-14 30 Q-18 -14 0 -44Z" fill="#e9eef7" stroke="#0b1440" strokeWidth={4}/><path d="M-14 12 L-30 34 L-14 30Z M14 12 L30 34 L14 30Z" fill="#e0483a" stroke="#0b1440" strokeWidth={4}/><path d="M-9 30 Q0 70 9 30Z" fill="#ffb13b"/></g></>}
       {ck > 0 && <g opacity={ck}><path d={`M1010 250 l-40 -60 l30 -50 l-50 -70 M1010 250 l50 40 l-20 60 l60 50 M1010 250 l-70 30 l-40 70 M1010 250 l80 -40 l60 10`} fill="none" stroke="#bfe9ff" strokeWidth={lerp(4, 12, ck)} strokeLinejoin="bevel" style={{filter: 'drop-shadow(0 0 18px #58c0ff)'}}/></g>}</svg>
-    {e.countdown !== false && t < ga && <div style={{position: 'absolute', left: 0, width: 1920, top: 330, textAlign: 'center'}}><H s={220} sk={0}>{`0:${String(cd).padStart(2, '0')}`}</H></div>}
+    {e.countdown !== false && t < ga && <div style={{position: 'absolute', left: 0, width: 1920, top: 130, textAlign: 'center'}}><H s={220} sk={0}>{`0:${String(cd).padStart(2, '0')}`}</H></div>}
     {hud}<Credit t={t}>{e.credit}</Credit></AbsoluteFill>; };
 
 // ---- the bus crossing the sky, dropping years
@@ -217,7 +217,7 @@ export const FnBus = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t
 // ---- the tournament board
 export const FnBoard = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const rows = e.rows || []; const W = e.w ?? 1300; const x0 = e.x ?? (960 - W / 2);
   return <AbsoluteFill style={fin(t, at, .4)}><Back bg={e.bg || 'sky'} t={t - at} sd={sd} b={e.b}/>
-    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.k ?? 1.2})`, transformOrigin: '50% 46%'}}>
+    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.zk ?? 1.2})`, transformOrigin: '50% 46%'}}>
     <div style={{position: 'absolute', left: x0, top: e.ty ?? 170, width: W, ...up(t, at + .1)}}><H s={e.ts ?? 110}>{e.title}</H>{e.sub && <B s={38} w={600} style={{marginTop: 6}}>{e.sub}</B>}</div>
     <div style={{position: 'absolute', left: x0, top: e.y ?? 400, width: W}}>{rows.map((r, i) => { const ra = A(c, r.at, at + .6 + i * .5); if (t < ra) return null; const k = eo5(seg(t, ra, ra + .4)); const [a] = RAR[r.rar || (r.hot ? 'm' : 'r')]; return <div key={i} style={{display: 'flex', alignItems: 'center', height: e.rh ?? 104, marginBottom: 14, background: r.hot ? 'rgba(255,233,59,.95)' : 'rgba(6,16,60,.8)', borderLeft: `14px solid ${a}`, transform: `skewX(-6deg) translateX(${(1 - k) * 80}px)`, opacity: clamp(k * 2), padding: '0 30px'}}>
       {r.rank != null && <div style={{width: 110}}><H s={64} sk={0} c={r.hot ? FN.ink : FN.yellow} sh={'none'}>{r.rank}</H></div>}
@@ -250,7 +250,7 @@ export const FnPhone = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if 
 // ---- shield and health style meters
 export const FnBars = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const rows = e.rows || []; const W = e.w ?? 1400; const x0 = 960 - W / 2;
   return <AbsoluteFill style={fin(t, at, .4)}><Back bg={e.bg || 'sky'} t={t - at} sd={sd} b={e.b} tone={e.tone}/>
-    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.k ?? 1.2})`, transformOrigin: '50% 46%'}}>
+    <div style={{position: 'absolute', inset: 0, transform: `scale(${e.zk ?? 1.2})`, transformOrigin: '50% 46%'}}>
     <div style={{position: 'absolute', left: x0, top: e.ty ?? 150, width: W, ...up(t, at + .1)}}>{e.top && <Slab c={FN.yellow} pad={'6px 22px'}><B s={38} w={800} c={FN.ink} up style={{textShadow: 'none'}}>{e.top}</B></Slab>}<H s={e.ts ?? 100} style={{marginTop: 14}}>{e.title}</H></div>
     <div style={{position: 'absolute', left: x0, top: e.y ?? 440, width: W}}>{rows.map((r, i) => { const ra = A(c, r.at, at + .6 + i * .7); const k = eo(seg(t, ra, ra + (r.dur ?? 1.3))); const col = r.c || (i === 0 ? FN.sh : FN.hp); return <div key={i} style={{marginBottom: e.gap ?? 44, ...fin(t, ra - .25, .3)}}>
       <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'flex-end'}}><B s={e.ls ?? 46} w={800} up>{r.label}</B><H s={e.vs ?? 90} sk={0} c={r.vc || '#fff'}>{r.text != null ? (t >= ra ? r.text : '') : `${r.pre ?? ''}${num((r.to ?? 0) * k, r.dec || 0)}${r.unit ?? ''}`}</H></div>

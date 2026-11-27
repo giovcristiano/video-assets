@@ -17,3 +17,13 @@
 - **Commands (on a render box):** `python3 script/script.py`; `python h1/vv_build.py vincent tts/ev/vincent/src/k01.mp3=k01 ... k13.mp3=k13`; `bash h1/fn_photos.sh`; `H1_VOICE=vincent python h1/build.py 1 2 3 4 5 6 7 8 9`; `python h1/fn_sheet.py 1 2 ...` (one still per scene, before rendering); `PAR=8 CONC=8 bash h1/final.sh`. `VIDEO_ASSETS` must point at the folder holding `assets/sfx` (the repo root). The bundle path is `RB_BUNDLE` (default `/dev/shm/tg/fortnite/bundle`).
 - **Box:** rented, shared, no logins on it. Root disk was 99% full: the project folder held code only, with `node_modules` linked from the shared template and everything bulky on `/dev/shm`.
 - Not checked by ear: pronunciation of the respelled names, and how the music sits.
+
+## 27 Nov 2026: full film delivered
+- `The_Entire_Story_of_Fortnite_1080p.mp4`: 20:05.3, 36,158 frames, 1080p30, -15.5 LUFS, true peak -0.9 dB, 0 decode errors, 902 MB. sha256 5f9848e6e56b74af1868cfce650bdc733b479fdc203214a82d0b1cc3691aa28e. Preview `Fortnite_full_preview.mp4` (720p, 28.7 MB), sha256 c508a4bc0994d3a57827e2c8a9a4af4c08b09de8f542d07c832872387a60eeb8.
+- Where: release `fortnite-full-film` on the private repo (release files, not LFS), and the Desktop handoff folder.
+- Chapters: 0:00 cold open, 0:56 The Game Jam, 2:59 Six Years, 5:06 Two Months, 7:02 The Battle Pass, 9:30 The Stage, 11:31 Thirty Percent, 13:37 Zero Build, 15:31 Everyone's Island, 17:26 The Storm.
+- The whole film rendered in about 4 minutes at `PAR=9 CONC=8` on the 768-thread box (about 12 fps per chunk process), so three full renders were made. Watched on contact sheets, a frame every 5 s.
+- Black detection: only the 0.53 s fade from black at the start of parts 2 to 9 (by design, as in the Roblox film). The black hole scene (9:58 to 10:10) is dark on purpose but carries a ring and type.
+- Bugs worth remembering: a device prop named `k` collides with the scene kind (`e.k` is the device name), so scale props are called `zk`. `up.sh` must exclude any folder that is a symlink on the box (`dl_photos`), or rsync replaces the link with a real folder on the full root disk. A `pgrep -f` over ssh matches its own shell.
+- The last render reused the mix made at 00:41 UTC: the shared `assets/sfx` folder on the box had been removed by then. Timelines had not changed in length (only two sizes inside one scene), so picture and sound match.
+- Not checked by ear: pronunciation (Blezinski, Ten cent, V Bucks, Marshmallow, Boo-gah, Greezman, Z Z T) and how the music sits. Epic's content policy was not read, so no Epic art or footage is used.
