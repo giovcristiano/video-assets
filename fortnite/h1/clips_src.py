@@ -20,7 +20,7 @@ CL = {
  'br_e': ('br17', 44, 9, 'Fortnite Battle Royale', '26 September 2017 · free'), 'br_f': ('br17', 54, 6, 'Battle Royale', '2017'), 'br_g': ('br17', 62, 8, 'The building', 'Expert players used it constantly'), 'br_h': ('br17', 72, 8, 'Battle Royale', 'Official trailer'),
  'bp_a': ('bp3', 3, 8, 'Battle Pass', 'Official trailer, 2018'), 'bp_b': ('bp3', 12, 9, 'Battle Pass', 'Official trailer, 2018'),
  's4_a': ('s4', 3, 9, 'Season 4', 'Official trailer, 2018'), 's4_b': ('s4', 14, 10, 'Season 4', 'Official trailer, 2018'),
- 'mobile_a': ('mobile', 3, 9, 'Fortnite on phones', 'Official trailer, 2018'), 'mobile_b': ('mobile', 12, 9.5, 'Fortnite on phones', None), 'switch_a': ('switch', 5, 9, 'Nintendo Switch, June 2018', 'Two million downloads in a day'),
+ 'mobile_a': ('mobile', 3, 9, 'Fortnite on phones', 'Official trailer, 2018', {'pad': 1}), 'mobile_b': ('mobile', 12, 9.5, 'Fortnite on phones', None, {'pad': 1}), 'switch_a': ('switch', 5, 9, 'Nintendo Switch, June 2018', 'Two million downloads in a day'),
  # other games
  'pubg_a': ('pubg', 9, 8, "PlayerUnknown's Battlegrounds", 'Early access, March 2017'), 'pubg_b': ('pubg', 20, 9, "PlayerUnknown's Battlegrounds", 'A hundred players, one island'), 'pubg_c': ('pubg', 35, 7, "PlayerUnknown's Battlegrounds", None), 'pubg_d': ('pubg', 50, 8, "PlayerUnknown's Battlegrounds", None),
  'par_a': ('paragon', 68, 8, 'Paragon', 'Epic’s first free-to-play game, 2016'), 'par_b': ('paragon', 60, 8, 'Paragon', 'Shut down in 2018'),
