@@ -80,6 +80,8 @@ def parts_js():
 END = {1: ('iphone2', 'The iPhone', 'The screen the next game is built for'), 2: ('helsinki', 'Helsinki', 'December 2009'), 3: ('iphone', '2010', 'Number one on the iPhone'), 4: ('hq', 'Rovio Entertainment', 'Espoo, Finland'),
        5: ('abland3', 'Angry Birds Land', 'Särkänniemi, Finland'), 6: ('tampere', 'Tampere, Finland', ''), 7: ('keil2', 'Keilaniemi, Espoo', 'Where Rovio has its offices'), 9: ('strong2', 'The Strong National Museum of Play', 'Rochester, New York')}
 from ins import INS
+from insv import INSV
+INS = {**INS, **INSV}
 from bk import _shift
 NPH = [0]
 def _ph(key, at, label, sub, i, **kw):
@@ -105,8 +107,8 @@ def cut_in(sc):
             if all(have(x[1]) for x in r[1]): els = []; snd = []
             for x in r[1]: add(*x)
         elif r[0] == 'vonly':
-            if all(x[1] in SRCI for x in r[1]): els = []; snd = []
-            for x in r[1]: vadd(*x)
+            if all((x[1] in SRCI) if x[0].startswith('v') else have(x[1]) for x in r[1]): els = []; snd = []
+            for x in r[1]: (vadd if x[0].startswith('v') else add)(*x)
         elif r[0].startswith('v'): vadd(*r)
         else: add(*r)
     return dict(sc, props=dict(sc['props'], els=els), snd=snd)
