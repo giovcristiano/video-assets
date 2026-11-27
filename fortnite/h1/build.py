@@ -295,6 +295,7 @@ if __name__ == '__main__':
     if os.path.isdir(f'{ROOT}/rm/public/a/shots'): shots_json()
     elif not os.path.exists(f'{ROOT}/rm/src/shots.json') or not open(f'{ROOT}/rm/src/shots.json').read().strip(): open(f'{ROOT}/rm/src/shots.json', 'w').write('{}')
     from cuts import CUTS, CAP
+    CLIPS = json.load(open(f'{ROOT}/h1/clips.json')) if os.path.exists(f'{ROOT}/h1/clips.json') else {}
     used = []
     for a in sys.argv[1:]:
         sc = [s for s in PARTS[int(a)] if s]
@@ -305,20 +306,41 @@ if __name__ == '__main__':
         # real pictures cut into the scenes (h1/cuts.py): each takes the longest stretch of its scene in which no cue lands, so no number or label is covered as it arrives.
         # Nothing here changes a duration: the narration, the music plan and every scene time stay as recorded.
         for s_, o in zip(sc, out):
-            keys = [k for k in CUTS.get(s_['name'], []) if have(k)]
-            if not keys or s_['comp'] != 't': continue
-            dur = o['dur']; cs = sorted(v for k, v in o['cues'].items() if not k.startswith(('L_', 'E_'))); wins = []; prev = None
+            if s_['comp'] != 't': continue
+            allk = CUTS.get(s_['name'], []); dur = o['dur']
+            vids = [k[2:] for k in allk if k[:2] in ('v:', 'V:') and k[2:] in CLIPS and os.path.exists(f"{ROOT}/rm/public/a/vid/{k[2:]}.mp4")]; full = [k[2:] for k in allk if k[:2] == 'V:' and k[2:] in vids]
+            pics = [k for k in allk if ':' not in k and have(k)]
+            def vel(k, lo, ln, last):
+                c_ = CLIPS[k]; e = dict(k='fn_vid', src=k, at=round(lo, 2), len=round(ln, 2), mode=c_.get('mode', 'full'), label=c_.get('label'), sub=c_.get('sub'), pos=c_.get('pos'))
+                if not last: e['out'] = round(lo + ln - .35, 2)
+                s_['props']['els'].append(e); s_['snd'].append(('whoosh1', max(0., round(lo - .1, 2)))); used.append((a, s_['name'], 'v:' + k, round(ln, 1)))
+            if full:                                  # footage carries the whole scene (one clip after another); the device underneath is not seen
+                t_ = 0.
+                for i, k in enumerate(full):
+                    ln = min(CLIPS[k]['dur'] - .1, dur - t_) if i == len(full) - 1 else min(CLIPS[k]['dur'] - .1, (dur - t_) / (len(full) - i))
+                    if ln < 1.5: break
+                    vel(k, t_, ln, t_ + ln >= dur - .2); t_ += ln - .35
+                if t_ >= dur - .6: continue
+                vids = []; pics = pics if dur - t_ > 2.2 else []; base = t_
+            else: base = 0.
+            cs = sorted(v for k, v in o['cues'].items() if not k.startswith(('L_', 'E_')) and v > base); wins = []; prev = None
             for c_ in cs + [None]:
-                lo = 0. if prev is None else prev + 1.05; hi = (dur if c_ is None else c_ - .25)
+                lo = base if prev is None else prev + 1.05; hi = (dur if c_ is None else c_ - .25)
                 if hi - lo >= 1.85: wins.append((lo, hi, prev is None, c_ is None))
                 prev = c_
-            if not cs: wins = [(dur * .5, dur, False, True)] if dur > 7 else [(0., dur, True, True)]
-            wins = sorted(wins, key=lambda w: w[0] - w[1])[:len(keys)]
-            for (lo, hi, first, last), k in zip(sorted(wins), keys):
+            if not cs: wins = [(max(base, dur * .5), dur, False, True)] if dur - base > 7 else [(base, dur, True, True)]
+            wins = sorted(wins, key=lambda w: w[0] - w[1])
+            for k in vids:                             # footage takes the longest free stretches first
+                w = next((w for w in wins if w[1] - w[0] >= 2.3), None)
+                if not w: break
+                wins.remove(w); lo, hi, first, last = w; ln = min(hi - lo, CLIPS[k]['dur'] - .1, 9.)
+                if hi - lo > ln: lo = lo if first else hi - ln
+                vel(k, lo, ln, last and lo + ln >= dur - .1)
+            for (lo, hi, first, last), k in zip(sorted(wins[:len(pics)]), pics):
                 if hi - lo > 4.4 and not (first and last): lo, hi = (lo, lo + 4.4) if first else (hi - 4.4, hi)
                 lab, sub = CAP.get(k, (None, None)); e = ph(k, round(lo, 2), label=lab, sub=sub, labAt=round(lo + .5, 2), zoom=[1.03, 1.1] if len(used) % 2 else [1.1, 1.03], b=.97, sat=1.0, vig=.3, fade=.45, len=round(hi - lo + .4, 2))
                 if not last: e['out'] = round(hi - .35, 2)
                 s_['props']['els'].append(e); s_['snd'].append(('paper', max(0., round(lo - .2, 2)))); used.append((a, s_['name'], k, round(hi - lo, 1)))
         build(sc, f'rs_p{a}', quiet=True)
-    json.dump(used, open(f'{ROOT}/h1/cuts_used.json', 'w')); print('picture cutaways placed:', len(used))
+    json.dump(used, open(f'{ROOT}/h1/cuts_used.json', 'w')); vv = [u for u in used if u[2].startswith('v:')]; print('picture cutaways placed:', len(used) - len(vv), '| footage clips:', len(vv), 'seconds: %.0f' % sum(u[3] for u in vv), {p_: round(sum(u[3] for u in vv if u[0] == p_)) for p_ in sorted({u[0] for u in vv})})
     parts_js()

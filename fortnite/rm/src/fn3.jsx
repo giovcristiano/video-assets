@@ -5,7 +5,7 @@
 //   fn_build   walls stacked piece by piece on the grass as a bar chart
 //   FnChapter3 the chapter card: the camera circles the island, the route with nine drops, the question typed
 import React, {useMemo, useLayoutEffect} from 'react';
-import {AbsoluteFill} from 'remotion';
+import {AbsoluteFill, OffthreadVideo, Sequence, staticFile} from 'remotion';
 import {ThreeCanvas} from '@remotion/three';
 import {useThree} from '@react-three/fiber';
 import * as THREE from 'three';
@@ -137,6 +137,16 @@ export const FnChapter3 = ({t, dur = 8, n = 1, title, q, of = 9}) => { const k =
 // the rocket night: the same island under a night sky, seen low from the shore; the rocket, the crack and the countdown are drawn over it
 export const Event3 = (p) => { if ((p.mode || 'rocket') !== 'rocket') return <FnEvent {...p}/>; const at = A(p.c, p.at, 0); if (p.t < at) return null; const k = clamp((p.t - at) / Math.max(1, p.sd || 9)); const ang = .5 + k * .12;
   return <AbsoluteFill><SkyBg night/><div style={{position: 'absolute', left: 0, top: 170, width: 1920, height: 1080}}><World3 seed={3} sky={'night'} cam={{pos: [Math.sin(ang) * 270, 110, Math.cos(ang) * 270], look: [0, 30, 0], fov: 36}}/></div><FnEvent {...p} bare/></AbsoluteFill>; };
+// ---- real footage: a muted clip (cut to constant 30 fps on the box by h1/fn_clips.py), full frame, or inside a television or a phone when it is small, old or upright
+export const FnVid = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const o = seg(t, at, at + .3); const len = e.len ?? (sd - at); const mode = e.mode || 'full'; const fr = Math.round(at * 30);
+  const lab = (e.label || e.sub) && <><div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 300, background: 'linear-gradient(180deg, rgba(4,8,30,0), rgba(4,8,30,.78))'}}/><div style={{position: 'absolute', left: 70, bottom: 60, ...up(t, at + .4)}}>{e.label && <H s={64} sk={-4}>{e.label}</H>}{e.sub && <B s={34} w={600} style={{marginTop: 8}}>{e.sub}</B>}</div></>;
+  const V = (st) => <Sequence from={fr} durationInFrames={Math.max(1, Math.round(len * 30))} layout="none"><OffthreadVideo src={staticFile(`a/vid/${e.src}.mp4`)} muted style={st}/></Sequence>;
+  if (mode === 'tv') return <AbsoluteFill style={{opacity: o, background: 'radial-gradient(ellipse 80% 80% at 50% 45%, #1b2a6a 0%, #060b2a 100%)'}}>
+    <div style={{position: 'absolute', left: 300, top: 70, width: 1320, height: 800, borderRadius: 26, background: '#0b0d14', boxShadow: '0 40px 120px rgba(0,0,0,.7), inset 0 0 0 3px #2a2f3d', padding: 30, boxSizing: 'border-box'}}><div style={{width: '100%', height: '100%', overflow: 'hidden', borderRadius: 8, background: '#000'}}>{V({width: 1260, height: 740, objectFit: e.fit || 'contain', display: 'block'})}</div></div>
+    <div style={{position: 'absolute', left: 860, top: 870, width: 200, height: 60, background: '#11131b'}}/><div style={{position: 'absolute', left: 700, top: 926, width: 520, height: 22, borderRadius: 10, background: '#1a1d28'}}/>{lab}</AbsoluteFill>;
+  if (mode === 'phone') return <AbsoluteFill style={{opacity: o, background: '#04081e', overflow: 'hidden'}}><div style={{position: 'absolute', inset: -80, filter: 'blur(40px) brightness(.5)'}}>{V({width: 2080, height: 1240, objectFit: 'cover'})}</div>
+    <div style={{position: 'absolute', left: 250, top: 150, width: 1420, height: 700, borderRadius: 70, background: '#0a0d18', border: '12px solid #2c3242', boxShadow: '0 40px 120px rgba(0,0,0,.7)', overflow: 'hidden'}}>{V({width: 1420, height: 700, objectFit: 'cover', display: 'block'})}</div>{lab}</AbsoluteFill>;
+  return <AbsoluteFill style={{opacity: o, background: '#000', overflow: 'hidden'}}>{V({width: 1920, height: 1080, objectFit: 'cover', objectPosition: e.pos || '50% 50%', display: 'block'})}{lab}</AbsoluteFill>; };
 // every other device plays over the live island instead of a flat sky: a different camera for each kind, so it reads as the game behind its own screens
 const VIEWS = {fn_hud: (k, n) => ({pos: [Math.sin(.9 + k * .25) * 150, 34, Math.cos(.9 + k * .25) * 150], look: [0, 12, 0], fov: 46}), fn_lobby: (k) => ({pos: [Math.sin(2.4 + k * .2) * 185, 74, Math.cos(2.4 + k * .2) * 185], look: [-10, 6, -6], fov: 40}),
   fn_shop: (k) => ({pos: [Math.sin(-1.2 + k * .2) * 210, 120, Math.cos(-1.2 + k * .2) * 210], look: [0, 0, 0], fov: 40}), fn_pass: (k) => ({pos: [Math.sin(3.6 + k * .2) * 200, 90, Math.cos(3.6 + k * .2) * 200], look: [0, 6, 0], fov: 40}),
@@ -166,4 +176,4 @@ const Years3 = (p) => <Map3 {...p} wide top={p.title} hy={40} orbit={.5} bus={{a
 // the 2023 editor: the live island in its viewport
 const Editor3 = (p) => { if (p.mode !== 'editor') return <FNK2D.fn_dos {...p}/>; const at = A(p.c, p.at, 0); if (p.t < at) return null; const k = clamp((p.t - at) / Math.max(1, p.sd || 9)); const D = FNK2D.fn_dos;
   return <AbsoluteFill style={{background: '#1b1d23', ...fin(p.t, at, .4)}}><div style={{position: 'absolute', left: 332, top: 60, width: 1216, height: 720, overflow: 'hidden', background: 'linear-gradient(180deg,#2f7df0,#c9ecff)'}}><div style={{position: 'absolute', left: -352, top: -180, width: 1920, height: 1080}}><World3 seed={21} cam={{pos: [Math.sin(.4 + k * .4) * 250, 150, Math.cos(.4 + k * .4) * 250], look: [0, 0, 0], fov: 38}}/></div></div><D {...p} bare/></AbsoluteFill>; };
-export const FN3 = {fn_map: Map3, fn_build: Build3, fn_event: Stage3, fn_bus: Years3, fn_dos: Editor3, ...Object.fromEntries(['fn_hud', 'fn_lobby', 'fn_shop', 'fn_pass', 'fn_bars', 'fn_board', 'fn_victory', 'fn_chest', 'fn_tip', 'fn_phone'].map(k => [k, over3(k, FNK2D[k])]))};
+export const FN3 = {fn_vid: FnVid, fn_map: Map3, fn_build: Build3, fn_event: Stage3, fn_bus: Years3, fn_dos: Editor3, ...Object.fromEntries(['fn_hud', 'fn_lobby', 'fn_shop', 'fn_pass', 'fn_bars', 'fn_board', 'fn_victory', 'fn_chest', 'fn_tip', 'fn_phone'].map(k => [k, over3(k, FNK2D[k])]))};
