@@ -19,13 +19,14 @@ def vref(name, need=6.):
     m = re.match(r'([ut])(12|13|14|145)_(\d+)$', name or '')
     if not m or 't' + m.group(2) not in VM: return None
     v = 't' + m.group(2), (int(m.group(3)) - .5) * (2 if m.group(1) == 'u' else 3)
+    if not any(a - .5 <= v[1] <= b + .5 for a, b in SEG.get(v[0], [])): return None      # only inside a clean stretch (no caption, logo or menu burnt in)
     mean, lo = vlum(v[0], vfrom(v[0], v[1], need=need), need)
     return v if mean >= 60 and lo >= 18 else None
 # clean stretches of each trailer (seconds): bright play with no title card, logo or caption burnt in. Read off the 2 s sheets (vs/*.jpg on the box).
 # v3 (28 Nov): bright daytime stretches only, re-read off the new box's sheets and per-second brightness (h1/vluma.json); dropped the night caves and the logo menus
-SEG = {'t12': [(2, 12), (22, 26), (28, 31), (76, 80), (104, 108)], 't13': [(6, 11.5), (20, 24), (72, 78), (90, 94), (164, 169), (172, 176)],
-       't14': [(24, 27), (32, 42.5), (44, 50), (76, 82)], 't145': [(0, 4), (12, 16), (38, 46), (48, 50.5), (66, 68.5)],
-       'tmod': [(0, 6), (82, 90)], 'y_lol1': [(0, 14)], 'y_vita': [(13, 20)], 'pp': [(30, 36)], 'pal': [(28, 36), (50, 56), (64, 72)], 'dst': [(14, 20), (32, 38)]}
+SEG = {'t12': [(2, 12), (22, 26), (28, 31), (76, 80), (104, 108)], 't13': [(6, 11.5), (20, 24), (73, 78), (84, 88), (165.5, 169.5), (172.5, 176)],
+       't14': [(24, 27), (32, 41.5), (76, 82)], 't145': [(0, 4), (12, 16), (38, 45.5), (48.5, 50.5), (66, 68.5)],
+       'tmod': [(0, 6), (82, 90)], 'y_lol1': [(0, 14)], 'y_vita': [(14, 20)], 'pp': [(30, 36)], 'pal': [(28, 36), (50, 56), (64, 72)], 'dst': [(14, 20), (32, 38)]}
 EV = {1: ['t12', 't13'], 2: ['t13', 'y_vita', 't12'], 3: ['t14'], 4: ['t145', 'y_lol1', 't14']}
 CL = {}
 def clip(need, e=None):
