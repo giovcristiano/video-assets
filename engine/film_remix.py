@@ -23,6 +23,8 @@ TRACKS = dict(
     cas=dict(a='V1', b='V1', c='V2', d='V2', e='V2', f='V3', g='V3', h='V3', i='V4', j='V4', k='V1', v='V5'),
     air=dict(a='A1', b='A1', c='A1', d='A2', e='A2', f='A3', g='A3', h='A4', i='A4', j='A4', k='A1', v='A5'),
     nfl=dict(a='F1', b='F1', c='F2', d='F2', e='F3', f='F3', g='F4', h='F4', i='F4', j='F1', v='F5'),
+    gym=dict(a='Y1', b='Y1', c='Y2', d='Y3', e='Y3', f='Y3', g='Y4', h='Y4', i='Y4', j='Y1', v='Y5'),
+    cst=dict(a='K1', b='K1', c='K2', d='K3', e='K3', f='K4', g='K4', h='K4', i='K1', v='K5'),
     mcd=dict(A='M1', T='M1', y='M2', z='M3', r='M5', w='M2', a='M4', b='M4', c='M6', e='M5', f='M5', g='M5', h='M2', i='M6',
              j='M3', k='M4', l='M4', m='M5', d='M7'),
 )
@@ -56,7 +58,7 @@ def house(tag):
         quiet = [(C('a13', -0.42), max(title, C('a13', 0.0))), (C('c18', -0.42), C('c18', 0.0)), (C('f11', -0.42), C('f11', 0.0)),
                  (C('n07', -0.45), E_('n07', 0.25)), (C('v11', -0.42), C('v11', 0.0))]
         t_up = E_('v11', 0.4)
-    elif tag in ('cin', 'cas', 'air', 'nfl'):     # films seven to ten: the music dips for "Let's open the books." and the last line
+    elif tag in ('cin', 'cas', 'air', 'nfl', 'gym', 'cst'):     # films seven to ten: the music dips for "Let's open the books." and the last line
         la = [k for k in HA.IDS if k[0] == 'a'][-1]
         lv = [k for k in HA.IDS if k[0] == 'v'][-1]
         quiet = [(C(la, -0.42), max(title, C(la, 0.0))), (C(lv, -0.42), C(lv, 0.0))]

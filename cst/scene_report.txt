@@ -1,0 +1,136 @@
+The Economics of Owning a Costco (key cst): scene report, 27 Nov 2026
+
+start    kind      name (PH/PHC = photograph co_<name>; quote = typeset quotation)
+   0.00  photo     PHC:a01
+   4.64  animation menu
+   8.06  photo     PHC:a05
+  13.18  quote     quote
+  18.04  animation menu_sold
+  22.10  photo     PHC:d03
+  25.91  photo     PHC:v05
+  28.63  photo     PHC:c03
+  35.49  title     title
+  42.29  photo     PH:b04
+  44.82  photo     PHC:d12
+  48.66  animation tags
+  59.80  animation receipt
+  67.64  photo     PHC:b05
+  73.86  photo     PHC:d01
+  82.99  photo     PHC:g01
+  87.24  photo     PHC:v01
+  90.37  animation receipt_left
+ 102.47  animation tags_two
+ 106.89  photo     PHC:a07
+ 114.51  photo     PHC:c01
+ 118.37  animation cards
+ 124.04  photo     PHC:c02
+ 127.49  photo     PHC:i06
+ 132.44  animation receipt_fees
+ 143.41  photo     PHC:i03
+ 148.55  photo     PHC:d08
+ 152.95  photo     PHC:h06
+ 155.04  photo     PHC:c04
+ 159.69  animation renewal
+ 164.03  photo     PHC:b06
+ 170.67  photo     PHC:c06
+ 179.45  photo     PHC:v06
+ 185.56  animation gate
+ 190.29  photo     PHC:h11
+ 196.68  photo     PHC:d02
+ 201.24  animation racks
+ 215.02  photo     PHC:d11
+ 219.94  photo     PHC:d04
+ 226.37  animation warehouse
+ 239.89  photo     PHC:d06
+ 245.12  photo     PHC:d09
+ 251.59  animation palletcal
+ 259.99  quote     quote
+ 266.86  animation owed
+ 275.91  photo     PHC:d05
+ 282.49  photo     PHC:a03
+ 286.90  animation menu_years
+ 299.56  photo     PHC:a02
+ 306.86  photo     PHC:h02
+ 311.20  quote     quote
+ 316.31  animation chicken
+ 324.82  photo     PHC:e02
+ 329.65  quote     quote
+ 336.92  animation plant
+ 345.78  animation fuelpump
+ 358.10  photo     PHC:e06
+ 362.93  photo     PHC:h04
+ 367.52  photo     PHC:f01
+ 371.12  photo     PHC:f02
+ 374.62  animation ownbrand
+ 391.76  photo     PHC:f04
+ 398.06  photo     PHC:g03
+ 405.03  photo     PHC:h10
+ 410.79  animation badge
+ 421.51  photo     PHC:h05
+ 424.33  quote     quote
+ 428.33  animation badgeboard
+ 438.36  photo     PHC:a04
+ 445.46  photo     PHC:i02
+ 450.09  animation fronts
+ 458.00  photo     PHC:h12
+ 464.15  animation cartons
+ 472.62  photo     PHC:h03
+ 482.40  photo     PHC:h08
+ 485.47  photo     PHC:c07
+ 489.85  animation merger
+ 501.83  photo     PHC:h01
+ 504.26  quote     quote
+ 511.17  photo     PHC:i04
+ 513.85  animation receipt_total
+ 521.65  photo     PHC:i05
+ 527.15  photo     PHC:i01
+ 531.51  animation cheque
+ 542.07  photo     PHC:h09
+ 546.01  photo     PHC:e04
+ 550.46  photo     PHC:c08
+ 553.53  photo     PHC:c05
+ 559.07  photo     PHC:a06
+ 565.64  photo     PHC:v04
+ 567.78  animation fields
+ 573.94  photo     PHC:d07
+ 577.55  photo     PHC:d10
+ 580.69  photo     PHC:f06
+ 583.02  animation gate_open
+ 586.87  photo     PHC:h07
+ 589.58  photo     PHC:e07
+ 592.33  title     final
+
+animation starts 28 distinct 28 ['badge', 'badgeboard', 'cards', 'cartons', 'cheque', 'chicken', 'fields', 'fronts', 'fuelpump', 'gate', 'gate_open', 'menu', 'menu_sold', 'menu_years', 'merger', 'owed', 'ownbrand', 'palletcal', 'plant', 'racks', 'receipt', 'receipt_fees', 'receipt_left', 'receipt_total', 'renewal', 'tags', 'tags_two', 'warehouse']
+gaps between animation starts 13.4 30.6 11.1 30.6 12.1 15.9 14.1 27.3 25.9 15.7 25.1 25.2 15.3 20.0 29.4 20.6 8.9 28.8 36.2 17.5 21.8 14.1 25.7 24.0 17.7 36.3 15.2
+longest gaps ['36.3 (532>568)', '36.2 (375>411)', '30.6 (18>49)', '30.6 (60>90)', '29.4 (287>316)', '28.8 (346>375)']
+photos 64 seconds on photographs 318 of 604 cues 129 per minute 12.8
+
+Totals: 28 animation starts from 19 distinct drawings (menu board, shelf price signs, till receipt, membership cards,
+door scanner, steel racking, warehouse in section, pallet and calendar and invoice, stock against invoices, chicken in
+its bag, Nebraska and the chicken plant, fuel pump, own-brand shelf, staff badge and pay slip, badge board, warehouses
+on their land, cartons with shipping labels, dividend cheque, footprint against football fields); 6 quotations;
+62 photographs in scenes plus the title (co_b10) and final (co_v02) photographs = 64 of the 75 listed, none twice.
+About 318 s of 604 s on photographs. 129 sound cues (12.8 a minute), exactly one title cue. Longest stretch between
+animation starts 36.3 s (cheque 531.5 to fields 567.8). PY cst.py list runs clean (no gap, no photo twice);
+cst_check.py: no count finishing later than 0.3 s before its cut, no overlapping caption lines, no cue on a photo.
+
+Changes made in this pass: e06 (Nebraska plant) is now a drawing (plant_scene) instead of the Fremont aerial photo;
+the executive-members drawing at c10 replaced by a photo with captions (keeps the count at 28 and the ceiling-only crop
+at c10a is gone); the own-brand shelf now starts at f03 with each product landing on its word, and its price rail and
+"latest figure" label wait for their figures; f02 now under the Kirkland vodka photo (the Swift-labelled ribs photo is
+no longer used); racks and owed no longer open on an empty stage; two cues moved inside their scenes.
+
+Doubts:
+- f03 photo co_f02 (pallet of vodka boxes, Korea) is described in notes as Kirkland vodka; the boxes show a V mark, the
+  Kirkland name is not legible at screen size. It sits under "Kirkland Signature was launched in 1995".
+- f01 co_f01 shows Kirkland tequila on a shelf, although the brief says Commons had no Kirkland products on shelves.
+- h06 "1983, the first Costco, in Seattle" is over co_c07 (a US Pacific Northwest warehouse, no place label): not the
+  first store. h05 (Jim Sinegal) sits over a Leeds warehouse; v04a (workers paid to stay) over a bakery line: loose fits.
+- c10 caption over co_b06 (busy checkout crowd) and f05a over co_f04 (pizza close-up) read weakly even with a darker
+  shade; worth a glance in the render.
+- ownbrand runs 17.1 s (f03 to f05) without a photo cut into it, slightly over the ~15 s guide.
+- receipt_left shows running costs as -$27.2B (sourced SG&A, $27,190M) where the voice says "a little over 9 cents";
+  the 9c figure is beside it. 245M hot dogs are combos (as the script says "them").
+- 14%/15% markup caps are reported practice (NYT 2005), not in filings: shown on photo captions, as the script says.
+- Plant cost $450M rests on a search snippet (WattAgNet headline, page 403); Nebraska shape is a simplified outline.
+- Executive share "three quarters" (10-K 75.2%) and Kirkland "about a third" (our arithmetic on FY25) shown as worded.
