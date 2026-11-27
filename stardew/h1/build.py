@@ -12,6 +12,29 @@ DARK = {'ss_04', 'yan_192', 'b201221_01', 'b191126_02', 'b191126_10', 'tr0_056',
 POOL = {1: pool('tr', 'ss', skip=DARK), 2: pool('e2012', 'e2013', skip={'yan_009', 'yan_010'}) + pool('tr', skip=DARK)[:14], 3: pool('e2013', 'e2014', 'y14', 'b13', 'b14', 'e2015', 'b15'), 4: pool('tr', 'ss', 'e2016', skip=DARK)[10:],
         5: pool('ycon', 'y11', 'e11', 'b16', skip=DARK), 6: pool('ymp', 'pk', 'emp', 'b18', skip=DARK), 7: pool('ss', 'pk', 'ycon', skip=DARK), 8: pool('e14', 'e15', 'e16', 'b19', 'b20', 'y11', skip=DARK), 9: pool('e16', 'eten', 'pk', 'ss', 'e15', skip=DARK)}
 ERA = {'n': 1, 'i': {k: 0 for k in POOL}}
+# ---- real moving footage (h1/clips.py): which sources each chapter draws on, in order; a clip is not shown twice until its source has run out
+CJ = json.load(open(f'{ROOT}/h1/clips.json')) if os.path.exists(f'{ROOT}/h1/clips.json') else {'clips': {}, 'pools': {}}
+CL, VP = CJ['clips'], {k: [c for c in v if os.path.exists(f'{ROOT}/rm/public/a/vid/{c}.mp4')] for k, v in CJ['pools'].items()}
+VERA = {1: ['tr', 'ycon'], 2: ['a12', 'tr'], 3: ['a14', 'y14', 'a15', 'a12'], 4: ['tr', 'ycon'], 5: ['ycon', 'y11', 'tr'], 6: ['ymp', 'y11'], 7: ['y11', 'ycon', 'tr'], 8: ['alate', 'ymp', 'y11'], 9: ['alate', 'ycon', 'tr']}
+VI = {}; VUSE = []
+def nclip(srcs=None):
+    srcs = [s for s in (srcs or VERA[ERA['n']]) if VP.get(s)]
+    if not srcs: return None
+    for s_ in srcs:
+        if VI.get(s_, 0) < len(VP[s_]): VI[s_] = VI.get(s_, 0) + 1; return VP[s_][VI[s_] - 1]
+    for s_ in srcs: VI[s_] = 0
+    return nclip(srcs)
+def vseq(total, kind, srcs=None, **lab):
+    """clips laid end to end to cover `total` seconds of a scene: [zvid, ...] or None when there is no footage"""
+    els = []; t = 0.
+    while t < total - .05:
+        c = nclip(srcs)
+        if c is None: return None
+        L = min(CL[c]['dur'] - .2, total - t)
+        if total - t - L < 1.6 and total - t > L: L = (total - t) / 2 if (total - t) / 2 <= CL[c]['dur'] - .2 else L      # no stub of a clip at the end
+        els.append(Z('zvid', src=c, at=round(t, 2), len=round(L, 2), **(lab if not els else {}))); VUSE.append((ERA['n'], kind, c, round(L, 2))); t += L
+    return els
+GAME = ('tr0_', 'yan_', 'ss_', 'pk_', 'y11_', 'ymp_', 'ycon_', 'y14_')
 FILL = {2: 2.6, 3: 2.6, 4: 2.6, 6: 2.6, 7: 2.6}        # seconds per full-frame picture in the chapters that have fewer picture scenes
 STAT = {}
 def era(n): ERA['n'] = n; return []
@@ -36,18 +59,28 @@ def first_at(k, dev):
     return None
 def D(sn, vo, k, cues=None, pre=.25, post=.6, gaps=None, bg=None, more=(), b=.92, tail=1.15, **dev):
     """one Stardew device for the scene, over a real picture of the game (the farm draws itself); the device leaves a moment before the cut, so the picture is seen alone"""
-    own = k == 'sd_farm'
+    own = k == 'sd_farm'; vsrc = dev.pop('vsrc', None)
     if not own:
-        bg = bg if (bg and have(bg)) else nxt(); count('behind', bg)
+        bg = bg if (bg and have(bg)) else None; still = bg is not None and not bg.startswith(GAME)      # a named photograph stays; a game frame gives way to moving footage
+        bg = bg or nxt()
     if 'at' not in dev and first_at(k, dev): dev['at'] = first_at(k, dev)          # the menu opens just before its first line is spoken; until then the picture is alone
     dev.setdefault('at', 0)
     if not own and tail:
         end = pre + sum(DUR.get(l, 3.) for l in vo) + sum((gaps[i] if gaps and i < len(gaps) else .3) for i in range(len(vo) - 1)) + post
-        dev['out'] = round(end - .05, 2); post += tail; count('tail', bg)
-    return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=None if own else BG(bg, b=b if not tail else 1.0, sat=1.0, zoom=([1.12, 1.17] if bars(bg) else [1.0, 1.06]), **org(bg)), els=[Z(k, **dev)] + list(more))
+        dev['out'] = round(end - .05, 2); post += tail
+    vids = None
+    if not own and not still:
+        tot = pre + sum(DUR.get(l, 3.) for l in vo) + sum((gaps[i] if gaps and i < len(gaps) else .3) for i in range(len(vo) - 1)) + post
+        vids = vseq(tot, 'behind', vsrc)
+    if not own and not vids: count('behind', bg)
+    return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=None if (own or vids) else BG(bg, b=b if not tail else 1.0, sat=1.0, zoom=([1.12, 1.17] if bars(bg) else [1.0, 1.06]), **org(bg)), els=(vids or []) + [Z(k, **dev)] + list(more))
 def P(sn, vo, pics=None, label=None, sub=None, cues=None, pre=.2, post=.45, gaps=None, n=None, per=3.3, li=0, fill=True, **kw):
     """real pictures filling the frame, one after another, nothing on top unless a label is given (and then only on one of them)"""
     tot = pre + sum(DUR.get(l, 3.) for l in vo) + .3 * (len(vo) - 1) + post
+    still = kw.pop('still', False); vsrc = kw.pop('vsrc', None)
+    if not still and (pics is None or all(p.startswith(GAME + ('yhc_', 'ybg_')) for p in pics)):          # pictures of the game give way to footage of the game
+        v = vseq(tot, 'alone' if not label else 'labelled', vsrc, **(dict(label=label, **({'sub': sub} if sub else {})) if label else {}))
+        if v: return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, els=v)
     if pics is None: pics = [nxt() for _ in range(n or max(1, round(tot / per)))]
     pics = [p for p in pics if have(p)] or [nxt()]
     while fill and len(pics) < round(tot / FILL.get(ERA['n'], 3.3)): pics.append(nxt())          # a long line keeps cutting to new real pictures of the chapter's era
@@ -84,7 +117,7 @@ COLD = era(1) + [
  D('fifty', ['co07'], 'sd_farm', cues={'t': 'Ten years', 'f': 'fifty'}, title='Copies sold', season='summer', bars=[{'label': 'After two months', 'v': 1, 'txt': '1 million', 'at': .3, 'c': '#f4e3b0'}, {'label': 'After ten years', 'v': 50, 'txt': '50 million', 'at': ['f', -.9], 'dur': 1.6, 'c': '#e8363a'}]),
  P('free', ['co08'], ['yan_188', 'yan_193'], label='Every content update: free', li=1),
  P('still', ['co09'], ['p_barone1'], label='Eric Barone', sub='ConcernedApe', pos='50% 30%'),
- P('title', ['co10'], ['pk_sdv_titleart'], pre=.4, post=.9),
+ P('title', ['co10'], ['pk_sdv_titleart'], pre=.4, post=.9, still=True),
  P('hunt', ['co11'], ['c_seattle1'], label='It starts with a job hunt', post=.9),
 ]
 P1 = era(1) + [
@@ -109,7 +142,7 @@ P2 = era(2) + [
  CP(2, 'What if the series you loved lost its way?', 'yan_011'),
  D('worse', ['p2_01'], 'sd_rows', cues={'f': 'favourite', 'n': 'nothing since'}, title='Harvest Moon, as he saw it', rows=[{'icon': 'star', 'label': 'Back to Nature', 'v': 'His favourite', 'at': ['f', -.2]}, {'icon': 'leaf', 'label': 'Everything since', 'v': 'Never matched it', 'c': RED, 'at': ['n', -.2]}]),
  P('own', ['p2_02']),
- P('sprout', ['p2_03'], ['yan_009', 'yan_010'], pre=.3, post=1.2, fill=False),
+ P('sprout', ['p2_03'], ['yan_009', 'yan_010'], pre=.3, post=1.2, fill=False, still=True),
  D('xna', ['p2_04'], 'sd_rows', cues={'x': 'X N A', 'l': 'Xbox Live'}, bg='c_x360', b=1.0, title='How it was built', rows=[{'icon': 'code', 'label': 'XNA', 'sub': 'A free toolkit from Microsoft', 'at': ['x', -.2]}, {'icon': 'pad', 'label': 'Xbox Live Indie Games', 'sub': 'Where he first thought of releasing it', 'at': ['l', -.3]}]),
  D('order', ['p2_05'], 'sd_bundle', cues={'c': 'single character', 'l': 'patch of land', 'r': 'crops', 'a': 'animals', 'o': 'ore'}, title='Built in this order',
    items=[{'icon': 'star', 'label': 'A character', 'at': ['c', -.1]}, {'icon': 'leaf', 'label': 'A patch of land', 'at': ['l', -.1]}, {'icon': 'sprout', 'label': 'Crops', 'at': ['r', -.1]}, {'icon': 'heart', 'label': 'Animals', 'at': ['a', -.1]}, {'icon': 'pick', 'label': 'Ore', 'at': ['o', -.1]}]),
@@ -161,7 +194,7 @@ P4 = era(4) + [
  D('patches', ['p4_06'], 'sd_rows', cues={'p': 'seven patches', 'i': 'interviews', 's': 'save files'}, title='His first two months', rows=[{'icon': 'bug', 'label': 'Patches released', 'to': 7, 'dur': .6, 'at': ['p', -.3]}, {'icon': 'mic', 'label': 'Interviews given', 'at': ['i', -.3]}, {'icon': 'chest', 'label': 'Broken saves fixed, one at a time', 'at': ['s', -.5]}], w=1300),
  D('meta', ['p4_07'], 'sd_fish', cues={'e': 'eighty-nine'}, to=89, runAt=['e', -1.4], dur=1.5, label='Metacritic, PC version', top='The reviews'),
  P('pirates', ['p4_08'], ['tr0_036', 'c_sdv18', 'tr0_059', 'tr0_066']),
- P('top24', ['p4_09'], ['ss_00', 'ss_06', 'ss_12'], label='Top 24 earners on Steam', sub='For the whole of 2016', li=1),
+ P('top24', ['p4_09'], ['ss_00', 'ss_06', 'ss_12'], still=True, label='Top 24 earners on Steam', sub='For the whole of 2016', li=1),
  D('awards', ['p4_10'], 'sd_toast', cues={'b': 'Breakthrough', 'f': 'Forbes'}, bg='c_pax16', b=1.0, items=[{'icon': 'trophy', 't': 'Breakthrough Award', 'sub': 'Golden Joystick Awards, 2016', 'at': ['b', -.4]}, {'icon': 'star', 't': 'Forbes 30 Under 30', 'sub': 'Games, 2017', 'at': ['f', -.4]}], y=330, x=120, s=52),
  P('wada', ['p4_11'], ['c_pax16'], label='PAX West, Seattle, 2016'),
  D('wada2', ['p4_12'], 'sd_talk', cues={'v': 'very happy', 'f': 'forgotten'}, lines=[{'t': 'The creator of Harvest Moon was "very happy".', 'at': ['v', -.6], 'type': 1.6}, {'t': 'It meant Harvest Moon would not be forgotten.', 'at': ['f', -2.0], 'type': 1.8}]),
@@ -200,7 +233,7 @@ P6 = era(6) + [
  D('four', ['p6_09'], 'sd_bundle', cues={'f': 'four players', 'v': 'version one'}, title='Version 1.3, 1 August 2018', foot='Up to four players on one farm', footAt=['f', -.3], items=[{'icon': 'cabin', 'label': f'Player {i + 1}', 'at': ['f', -.2 + i * .3]} for i in range(4)]),
  P('switch2', ['p6_10'], ['c_switch2'], label='On the Switch: December 2018'),
  D('wait', ['p6_11'], 'sd_hud', cues={'t': 'two and a half'}, day='Aug. 2018', time='Co-op', gold={'text': '2.5 years', 'icon': 'clock', 'at': ['t', -.4]}, label='From launch to multiplayer'),
- P('second', ['p6_12'], ['pk_farm_evening', 'pk_nightmarket', 'ss_14'], label='A second game, in secret', sub='His guess: about three years', li=1, fill=False),
+ P('second', ['p6_12'], ['pk_farm_evening', 'pk_nightmarket', 'ss_14'], still=True, label='A second game, in secret', sub='His guess: about three years', li=1, fill=False),
  P('charge', ['p6_13'], post=1.0),
 ]
 P7 = era(7) + [
@@ -228,9 +261,9 @@ P8 = era(8) + [
  GOLD('m10', 'p8_03', 'ten million', 10000000, 'By 2020', 'Total, 2020'),
  cap('v15', ['p8_04'], 'c_15', w=1200),
  P('v15b', ['p8_05'], ['yan_189', 'b201221_01', 'yan_190']),
- P('board', ['p8_06'], ['b210223_01', 'ybg_010', 'b211101_00'], label='Stardew Valley: The Board Game', sub='February 2021'),
+ P('board', ['p8_06'], ['b210223_01', 'ybg_010', 'b211101_00'], still=True, label='Stardew Valley: The Board Game', sub='February 2021'),
  GOLD('m15', 'p8_07', 'fifteen million', 15000000, 'Autumn 2021', 'Total, 2021'),
- P('hc', ['p8_08'], ['yhc_003', 'yhc_013', 'yhc_016'], label='Haunted Chocolatier', sub='Revealed in October 2021'),
+ P('hc', ['p8_08'], ['yhc_003', 'yhc_013', 'yhc_016'], label='Haunted Chocolatier', sub='Revealed in October 2021', vsrc=['yhc']),
  GOLD('m20', 'p8_09', 'twenty million', 20000000, 'March 2022', 'Mar. 2022'),
  D('pause', ['p8_10'], 'sd_toast', cues={'p': 'paused', 'o': 'one more'}, bg='yhc_027', b=1.0, items=[{'icon': 'choc', 't': 'Haunted Chocolatier: paused', 'sub': 'April 2023', 'at': ['p', -.3]}, {'icon': 'sprout', 't': 'Stardew Valley: one more update', 'at': ['o', -.3]}], y=360, x=380),
  P('grow', ['p8_11'], ['yan_193', 'yan_194']),
@@ -257,7 +290,7 @@ P9 = era(9) + [
  D('rumours', ['p9_08'], 'sd_bundle', cues={'a': 'not abandoned', 'f': 'not being folded'}, bg='yhc_014', b=1.0, title='Rumours, January 2026', ss=190, items=[{'icon': 'choc', 'label': 'Abandoned', 'at': .4, 'bad': ['a', .1]}, {'icon': 'sprout', 'label': 'Folded into\nStardew Valley', 'at': .6, 'bad': ['f', .2]}]),
  Q('done', ['p9_09'], [{'t': '"The game will come out when it\'s done."', 'at': .2, 'type': 1.8, 's': 62}], bg='yhc_017', b=1.0),
  D('ten', ['p9_10'], 'sd_cal', cues={'t': 'twenty-sixth', 'y': 'Ten years'}, month=2, year=2026, marks=[{'d': 26, 'at': ['t', -.2]}], foot='Ten years since launch', footAt=['y', -.2]),
- P('reveal', ['p9_11'], ['yan_199', 'yan_218', 'yan_200']),
+ P('reveal', ['p9_11'], ['yan_199', 'yan_218', 'yan_200'], still=True),
  D('fifteen', ['p9_12'], 'sd_rows', cues={'t': 'ten years', 'f': 'almost fifteen'}, title='Stardew Valley', rows=[{'icon': 'globe', 'label': 'In public hands', 'v': '10 years', 'at': ['t', -.3]}, {'icon': 'clock', 'label': 'In the making', 'v': 'Almost 15 years', 'at': ['f', -.3]}], w=1300),
  D('fiftym', ['p9_13'], 'sd_farm', cues={'f': 'Fifty million'}, title='Copies sold', season='fall', bars=[{'label': y, 'v': v, 'txt': tx, 'at': (.2 + i * .28 if i < 6 else ['f', -.5]), 'dur': (.6 if i < 6 else 1.4), 'vs': 60, 'ls': 34, 'c': '#f08a1c' if i < 6 else '#e8363a'} for i, (y, v, tx) in enumerate(SALES)]),
  D('price', ['p9_14'], 'sd_hud', cues={'p': 'fourteen ninety-nine'}, day='Nov. 2026', time='Steam', gold={'text': '$14.99', 'at': ['p', -.4]}, label='Still the price'),
@@ -270,7 +303,7 @@ P9 = era(9) + [
  P('touch', ['p9_21'], ['c_brick24a', 'c_brick24b'], label='Pelican Town in LEGO', sub='BrickCon 2024'),
  D('still2', ['p9_22'], 'sd_hud', cues={'f': 'fifty million'}, day='Nov. 2026', time='10 years on', gold={'to': 50000000, 'at': ['f', -.8], 'dur': 1.4}, label='copies sold', sub='And he is still adding to it'),
  D('forever', ['p9_23'], 'sd_letter', cues={'g': 'I will be gone', 'w': 'But this world'}, bg='yan_223', b=1.0, head='26 February 2026', lines=[{'t': '"I will be gone some day,', 'at': ['g', -.1], 'type': 1.4}, {'t': 'but this world I\'ve dreamed up\nmay live on forever."', 'at': ['w', -.2], 'type': 2.6}], sign='Ape', signAt=['w', 3.0], post=1.2),
- P('subscribe', ['p9_24'], ['pk_farm_day'], label='Subscribe to TropicGames', sub='Which game should we tell next?', post=1.6),
+ P('subscribe', ['p9_24'], ['pk_farm_day'], still=True, label='Subscribe to TropicGames', sub='Which game should we tell next?', post=1.6),
 ]
 PARTS = {1: COLD + P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
 if __name__ == '__main__':
@@ -284,6 +317,12 @@ if __name__ == '__main__':
         r = {k: len(STAT.get((n, k), [])) for k in ('alone', 'labelled', 'behind', 'capture', 'tail')}; rows.append((n, r))
         for k, v in r.items(): tot[k] = tot.get(k, 0) + v
         print('part', n, r)
+    vs = {}
+    for n, kind, c, L in VUSE: vs.setdefault(n, {}).setdefault(kind, []).append(L)
+    for n in sorted(vs): print('footage part', n, {k: (len(v), round(sum(v), 1)) for k, v in vs[n].items()})
+    al = [L for n, kind, c, L in VUSE if kind in ('alone', 'labelled')]; bh = [L for n, kind, c, L in VUSE if kind == 'behind']
+    print('footage full frame: %d clips, %.1f s (%.2f min) | behind devices: %d clips, %.1f s | different clips used %d' % (len(al), sum(al), sum(al) / 60, len(bh), sum(bh), len({c for _, _, c, _ in VUSE})))
+    json.dump(dict(per_part={n: {k: [len(v), round(sum(v), 1)] for k, v in vs[n].items()} for n in vs}, full_frame=[len(al), round(sum(al), 1)], behind=[len(bh), round(sum(bh), 1)], used=sorted({c for _, _, c, _ in VUSE})), open(f'{ROOT}/h1/footage_count.json', 'w'), indent=1)
     uniq = {s for (p, k), v in STAT.items() if isinstance(p, int) and k in ('alone', 'labelled') for s in v}
     print('total', tot, '| full frame', tot['alone'] + tot['labelled'], 'of which different pictures', len(uniq))
     json.dump(dict(parts={n: r for n, r in rows}, total=tot, full_frame=tot['alone'] + tot['labelled'], different=len(uniq)), open(f'{ROOT}/h1/picture_count.json', 'w'), indent=1)

@@ -2,7 +2,7 @@
 // The grammar of the approved film: ONE real thing per frame, centred and calm, on a soft dark stage. A real photograph filling the frame, a capture of a real
 // page on a paper card with a highlighter, a date or a number set in type, a person's photograph with a name. Nothing in this file draws an object.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, staticFile, OffthreadVideo, Sequence} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import SHOTS from './shots.json';
 import {TH} from './edtheme.js';
@@ -129,7 +129,16 @@ const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 // a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
 const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
 
-export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+// real game footage filling the frame: one clip (rm/public/a/vid, already 1920 x 1080 at 30 fps), played 1:1 and muted from `at` for `len` seconds; a quiet label if asked
+const ZVid = ({t, c, e}) => { const at = A(c, e.at, 0); const tt = t - at;
+  return <Sequence from={Math.round(at * 30)} durationInFrames={Math.max(1, Math.round((e.len ?? 6) * 30) + 2)} layout="none"><AbsoluteFill>
+    <OffthreadVideo src={staticFile(`a/vid/${e.src}.mp4`)} muted style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover'}}/>
+    {e.label && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.78) 0%, rgba(6,6,7,.34) 24%, rgba(6,6,7,0) 46%)'}}/>}
+    {e.label && <div style={{position: 'absolute', left: 120, bottom: 104}}><div style={up_(tt, .35)}><Tx s={e.ls ?? 60} w={TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.7)', whiteSpace: 'pre'}}>{e.label}</Tx></div>
+      {e.sub && <div style={up_(tt, .55)}><Tx s={38} c={'rgba(255,255,255,.9)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.9)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
+  </AbsoluteFill></Sequence>; };
+
+export const ED = {zvid: ZVid, zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;
