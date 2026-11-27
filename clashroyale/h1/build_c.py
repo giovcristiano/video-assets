@@ -65,7 +65,7 @@ P8 = [
  B('atl', ['p8_16', 'p8_17'], cues={'aut': 'autumn', 'atl': 'Atlanta', 'n': '698,000', 'ch': 'champion', 'third': 'third time', 'eg': 'Egyptian'},
    els=[P('atlanta', 0), P('gwcc', ['atl', -.2], what='Georgia World Congress Center, Atlanta'),
         Z('cr_result', at=['ch', -.5], title='World Finals 2025', top='Atlanta. Peak audience: about 698,000', crowns=[['third', -.4], ['third', -.2], ['third', 0]], who='Mohamed Light', sub='Champion for the third time', subAt=['third', -.3]),
-        Z('zwho', at=['ch', -.1], photo='p_light', pw=300, ph=377, pos='24% 30%', name='', dx=-720, note='Clash Royale Esports · CC BY 3.0')]),
+        Z('zwho', at=['ch', -.1], photo='p_light', pw=300, ph=377, pos='24% 30%', name='', dx=-640, note='Clash Royale Esports · CC BY 3.0')]),
  B('explode', ['p8_18'], post=.9, cues={'tenth': 'tenth year', 'hold': 'hold on', 'exp': 'exploded'},
    els=[P('p_paananen', 0, pos='50% 22%', b=.6), Z('cr_emote', at=.1, veil=.15, items=[{'k': 's_em_yeah', 'x': 150, 'y': 420, 's': 250, 'name': 'Ilkka Paananen, February 2026', 'text': '"A game approaching its tenth year\ndidn\'t just hold on. It exploded."', 'ts': 50, 'tw': 1100, 'typed': 3.6, 'at': ['tenth', -.6]}])]),
 ]
@@ -106,7 +106,7 @@ P9 = [
  B('shanghai', ['p9_17'], cues={'die': 'did not die', 'nov': 'November 2026', 'sh': 'Shanghai', 'won': 'won again', 'four': 'fourth title', 'n': '200,000'},
    els=[P('shanghai', 0), P('shanghai2', ['sh', -.2]),
         Z('cr_result', at=['won', -.5], title='World Finals 2026', top='Shanghai, November 2026', crowns=[['won', -.2], ['four', -.3], ['four', -.1]], who='Mohamed Light', sub='Champion again: a fourth title', subAt=['four', -.3], rows=[{'icon': 'coin', 'label': 'Prize', 'pre': '$', 'to': 200000, 'at': ['n', -.4], 'dur': .9}]),
-        Z('zwho', at=['won', -.1], photo='p_light', pw=300, ph=377, pos='24% 30%', name='', dx=-720, note='Clash Royale Esports · CC BY 3.0')]),
+        Z('zwho', at=['won', -.1], photo='p_light', pw=300, ph=377, pos='24% 30%', name='', dx=-640, note='Clash Royale Esports · CC BY 3.0')]),
  B('s89', ['p9_18'], cues={'new': 'new season', 'n': 'eighty-ninth'},
    els=[P('ls_comp', 0, pos='50% 34%', zoom=[1.1, 1.0], label='A new season', sub='The 89th', labAt=['new', -.2], subAt=['n', -.2])]),
  B('still', ['p9_19'], cues={'ten': 'Ten years', 'three': 'three minutes', 'tw': 'still three', 'el': 'stops at ten'},
