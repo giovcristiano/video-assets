@@ -2,7 +2,7 @@
 # The whole Terraria film: mix every part, render every part in chunks, join, master, check.   PAR=4 CONC=6 bash h1/final.sh
 # Chunks that already exist are kept: delete rm/out/full/p<n> to re-render a part.
 R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; date
-. /opt/nvm/nvm.sh 2>/dev/null; . /workspace/tg/venv/bin/activate 2>/dev/null; export VIDEO_ASSETS=${VIDEO_ASSETS:-$R}
+. /opt/nvm/nvm.sh 2>/dev/null; . ${VENV:-/workspace/tg/venv}/bin/activate 2>/dev/null; export VIDEO_ASSETS=${VIDEO_ASSETS:-$R}
 OUTF=$R/${OUT:-The_Entire_Story_of_Terraria_1080p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8 9}; mkdir -p rm/out/full
 export H1_VOICE=vincent; export BUNDLE=${BUNDLE:-$R/tmp/bundle} TMPDIR=${TMPDIR:-$R/tmp}; mkdir -p $R/tmp   # the box's root disk is full: bundle and temp files on the RAM disk
 for n in $PARTS; do H1_TLDIR=$R/h1/audio_tl python h1/mixn.py $n > rm/out/full/mix$n.log 2>&1; tail -1 rm/out/full/mix$n.log; done

@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Checks on the finished film: counts, decode errors, loudness, black frames, a 720p preview, contact sheets (one frame every 5 s).   bash h1/checks.sh
-R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; . /workspace/tg/venv/bin/activate 2>/dev/null; [ -n "$NOPREV" ] && PSKIP=1
+R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; . ${VENV:-/workspace/tg/venv}/bin/activate 2>/dev/null; [ -n "$NOPREV" ] && PSKIP=1
 F=${FILM:-The_Entire_Story_of_Terraria_1080p.mp4}; O=rm/out/chk; mkdir -p $O/f
 echo "duration $(ffprobe -v error -show_entries format=duration -of csv=p=0 $F) frames $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets,width,height,r_frame_rate -of csv=p=0 $F) size $(du -h $F | cut -f1)"
 echo "decode errors $(ffmpeg -v error -i $F -f null - 2>&1 | wc -l)"
