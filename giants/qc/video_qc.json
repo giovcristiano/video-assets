@@ -1,0 +1,117 @@
+{
+ "master": "sleep-scifi-11-the-giant-planets-1h41.mp4",
+ "container": {
+  "duration": 6083.0,
+  "size": 1212070576,
+  "video": "h264 2560x1440 30/1 yuv420p",
+  "audio": "aac 48000 Hz 2 ch 198 kb/s",
+  "video_duration": 6083.0,
+  "audio_duration": 6083.0,
+  "video_packets": 182490,
+  "expected_frames": 182490,
+  "pts_step_min": 0.03333299999940209,
+  "pts_step_max": 0.03333400000065012,
+  "pts_repeats": 0,
+  "pts_gaps_over_1_frame": 0
+ },
+ "seams": {
+  "count": 274,
+  "unique_files": 141,
+  "max_ratio": 8.03,
+  "over_1.5x_the_largest_nearby_step": 187,
+  "worst": [
+   {
+    "ratio": 8.03,
+    "seam_diff": 0.732,
+    "largest_nearby_step": 0.091,
+    "at_item": 239,
+    "from": "gp_uranus_twilight.mp4",
+    "to": "tail073.mp4"
+   },
+   {
+    "ratio": 8.03,
+    "seam_diff": 0.732,
+    "largest_nearby_step": 0.091,
+    "at_item": 238,
+    "from": "gp_uranus_twilight.mp4",
+    "to": "gp_uranus_twilight.mp4"
+   },
+   {
+    "ratio": 8.03,
+    "seam_diff": 0.732,
+    "largest_nearby_step": 0.091,
+    "at_item": 118,
+    "from": "gp_uranus_twilight.mp4",
+    "to": "tail034.mp4"
+   },
+   {
+    "ratio": 8.03,
+    "seam_diff": 0.732,
+    "largest_nearby_step": 0.091,
+    "at_item": 117,
+    "from": "gp_uranus_twilight.mp4",
+    "to": "gp_uranus_twilight.mp4"
+   },
+   {
+    "ratio": 8.03,
+    "seam_diff": 0.732,
+    "largest_nearby_step": 0.091,
+    "at_item": 116,
+    "from": "gp_uranus_twilight.mp4",
+    "to": "gp_uranus_twilight.mp4"
+   },
+   {
+    "ratio": 8.01,
+    "seam_diff": 0.646,
+    "largest_nearby_step": 0.081,
+    "at_item": 127,
+    "from": "gp_neptune_clouds.mp4",
+    "to": "tail037.mp4"
+   },
+   {
+    "ratio": 8.01,
+    "seam_diff": 0.646,
+    "largest_nearby_step": 0.081,
+    "at_item": 126,
+    "from": "gp_neptune_clouds.mp4",
+    "to": "gp_neptune_clouds.mp4"
+   },
+   {
+    "ratio": 7.38,
+    "seam_diff": 0.622,
+    "largest_nearby_step": 0.084,
+    "at_item": 153,
+    "from": "gp_uranus_rings.mp4",
+    "to": "gp_uranus_rings.mp4"
+   }
+  ]
+ },
+ "black": {
+  "head.mp4": [],
+  "tail074.mp4": []
+ },
+ "contact": [
+  "giants/qc/contact_1.jpg",
+  "giants/qc/contact_2.jpg",
+  "giants/qc/contact_3.jpg"
+ ],
+ "sound": {
+  "integrated_LUFS": -18.2,
+  "true_peak_dBTP": -2.2,
+  "LRA": 10.5,
+  "frames": 60830,
+  "short_term_max": -13.1,
+  "short_term_max_at_s": [
+   338.4,
+   429.7,
+   429.6,
+   338.5,
+   338.3
+  ],
+  "momentary_max": -9.6,
+  "narration_short_term_median": -18.0,
+  "narration_short_term_p95": -15.4,
+  "music_after_narration_short_term_median": -25.9,
+  "music_after_narration_short_term_max": -22.4
+ }
+}

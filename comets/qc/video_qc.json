@@ -1,0 +1,117 @@
+{
+ "master": "sleep-scifi-10-comets-and-asteroids-1h35.mp4",
+ "container": {
+  "duration": 5687.0,
+  "size": 1099290657,
+  "video": "h264 2560x1440 30/1 yuv420p",
+  "audio": "aac 48000 Hz 2 ch 198 kb/s",
+  "video_duration": 5687.0,
+  "audio_duration": 5687.0,
+  "video_packets": 170610,
+  "expected_frames": 170610,
+  "pts_step_min": 0.03333299999940209,
+  "pts_step_max": 0.03333400000065012,
+  "pts_repeats": 0,
+  "pts_gaps_over_1_frame": 0
+ },
+ "seams": {
+  "count": 254,
+  "unique_files": 138,
+  "max_ratio": 7.48,
+  "over_1.5x_the_largest_nearby_step": 182,
+  "worst": [
+   {
+    "ratio": 7.48,
+    "seam_diff": 0.542,
+    "largest_nearby_step": 0.073,
+    "at_item": 121,
+    "from": "cm_itokawa.mp4",
+    "to": "tail037.mp4"
+   },
+   {
+    "ratio": 7.48,
+    "seam_diff": 0.542,
+    "largest_nearby_step": 0.073,
+    "at_item": 120,
+    "from": "cm_itokawa.mp4",
+    "to": "cm_itokawa.mp4"
+   },
+   {
+    "ratio": 7.37,
+    "seam_diff": 0.776,
+    "largest_nearby_step": 0.105,
+    "at_item": 136,
+    "from": "cm_bennu_touch.mp4",
+    "to": "cm_bennu_touch.mp4"
+   },
+   {
+    "ratio": 7.2,
+    "seam_diff": 0.802,
+    "largest_nearby_step": 0.111,
+    "at_item": 137,
+    "from": "cm_bennu_touch.mp4",
+    "to": "tail042.mp4"
+   },
+   {
+    "ratio": 7.04,
+    "seam_diff": 0.418,
+    "largest_nearby_step": 0.059,
+    "at_item": 59,
+    "from": "cm_67p.mp4",
+    "to": "cm_67p.mp4"
+   },
+   {
+    "ratio": 7.04,
+    "seam_diff": 0.418,
+    "largest_nearby_step": 0.059,
+    "at_item": 58,
+    "from": "cm_67p.mp4",
+    "to": "cm_67p.mp4"
+   },
+   {
+    "ratio": 7.04,
+    "seam_diff": 0.418,
+    "largest_nearby_step": 0.059,
+    "at_item": 50,
+    "from": "cm_67p.mp4",
+    "to": "tail015.mp4"
+   },
+   {
+    "ratio": 7.04,
+    "seam_diff": 0.418,
+    "largest_nearby_step": 0.059,
+    "at_item": 49,
+    "from": "cm_67p.mp4",
+    "to": "cm_67p.mp4"
+   }
+  ]
+ },
+ "black": {
+  "head.mp4": [],
+  "tail070.mp4": []
+ },
+ "contact": [
+  "comets/qc/contact_1.jpg",
+  "comets/qc/contact_2.jpg",
+  "comets/qc/contact_3.jpg"
+ ],
+ "sound": {
+  "integrated_LUFS": -18.1,
+  "true_peak_dBTP": -2.3,
+  "LRA": 11.5,
+  "frames": 56870,
+  "short_term_max": -13.5,
+  "short_term_max_at_s": [
+   1901.8,
+   1901.9,
+   2469.5,
+   2469.4,
+   1901.7
+  ],
+  "momentary_max": -9.4,
+  "narration_short_term_median": -18.1,
+  "narration_short_term_p95": -15.5,
+  "music_after_narration_short_term_median": -27.1,
+  "music_after_narration_short_term_max": -21.3
+ }
+}
