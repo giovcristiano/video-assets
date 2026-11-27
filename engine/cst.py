@@ -99,7 +99,7 @@ SLOT.update({
     'c01': ('c01',), 'c03': ('c02', 'Neihu, Taipei, Taiwan'), 'c03a': ('i06', 'Perth, Australia'), 'c06a': ('i03', 'Ajax, Ontario, Canada'), 'c07': ('d08',),
     'c07b': ('h06', 'Sangbong, Seoul, Korea', None, (0.6, 0.4)), 'c08': ('c04', 'Neihu, Taipei, Taiwan'), 'c10': ('b06', None, None, (0.5, 0.6)), 'c10a': ('c06', 'Kaohsiung, Taiwan', None, (0.5, 0.55)),
     'c11': ('v06', 'Surrey, British Columbia, Canada'), 'c13': ('h11', 'Minnesota'),
-    'd01': ('d02', 'North Taichung, Taiwan'), 'd04': ('d11', 'Kanazawa, Japan', None, (0.65, 0.5)), 'd05': ('d04', 'North Taichung, Taiwan'),
+    'd01': ('d02', 'North Taichung, Taiwan'), 'd04': ('d11', 'Kanazawa, Japan', None, (0.65, 0.5)), 'd05': ('d04', 'Kaohsiung, Taiwan'),
     'd07a': ('d06', 'Sun Prairie, Wisconsin'), 'd08': ('d09', 'North Taichung, Taiwan'), 'd12': ('d05', 'Perth, Australia', (1.25, 1.32), (0.72, 0.4)),
     'e01': ('a03',), 'e02b': ('a02',), 'e02c': ('h02', 'Issaquah, Washington'), 'e04': ('e02', None, None, (0.55, 0.55)), 'e06': ('e11', 'Fremont, Nebraska'),
     'e08': ('e06', 'New Orleans, Louisiana'), 'e09': ('h04', 'Kitakyushu, Japan'),

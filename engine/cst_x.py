@@ -25,7 +25,7 @@ SLOT.update({
     'k12': ('k10', 'Billings, Montana'), 'k13': ('k02', 'Kawasaki, Japan'),
     'l01': ('l02', 'Bogalusa, Louisiana'), 'l02': ('m05',), 'l06': ('l05', 'Taipei, Taiwan', None, (0.62, 0.5)), 'l07': ('l06', None, None, (0.62, 0.5)),
     'l08': ('l12', 'Long Beach, California'), 'l11': ('l09', 'Washington, D.C.'), 'l14': ('l17', 'Washington, D.C.'), 'l15': ('l16', 'Pasir Panjang, Singapore'),
-    'm01': ('m04', 'Federal Way, Washington'), 'm05': ('e09', 'Mountain View, California'), 'm06': ('j10',), 'm07b': ('o03', 'Kaohsiung, Taiwan'),
+    'm01': ('m22', 'Irvine, California'), 'm05': ('e09', 'Mountain View, California'), 'm06': ('j10',), 'm07b': ('o03', 'Kaohsiung, Taiwan'),
     'm12': ('o18', 'Edmonton, Alberta, Canada', (1.0, 1.04), (0.5, 0.6)),
     'n01': ('k11', 'Neihu, Taipei, Taiwan'), 'n02': ('j11',), 'n02a': ('m02', 'Taichung, Taiwan'), 'n04': ('n01', 'Federal Way, Washington'),
     'n06a': ('q07', 'Waterford, Connecticut', None, (0.35, 0.5)), 'n07': ('g02', 'Neihu, Taipei, Taiwan'), 'n09': ('o05', 'Hsinchu, Taiwan'),
