@@ -4,7 +4,7 @@ from PIL import Image, ImageDraw
 TMP = os.environ.get('COC_TMP', '/dev/shm/tg/coc'); ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); n = sys.argv[1]; d = json.load(open(f'{ROOT}/rm/src/rs_p{n}.json'))
 if len(sys.argv) > 2: ev = float(sys.argv[2]); ts = [round(ev / 2 + i * ev, 2) for i in range(int(d['total'] / ev))]
 else: ts = [round(s['start'] + (s['dur'] - .5) * (.8 if s['comp'] != 'cc_chapter' else .6), 2) for s in d['scenes']]
-env = dict(os.environ, RB_STILLS=f'{TMP}/bundle-stills', SCALE='0.5', ST_PREFIX=f'p{n}_')
+env = dict(os.environ, RB_STILLS=f'{TMP}/bundle-stills-p{n}', SCALE='0.5', ST_PREFIX=f'p{n}_')
 r = subprocess.run(['node', 'stills.mjs', f'RSP{n}'] + [str(t) for t in ts], cwd=f'{ROOT}/rm', env=env, capture_output=True, text=True)
 err = [l for l in (r.stdout + r.stderr).split('\n') if l.strip() and not l.startswith('still')]
 if err: print('\n'.join(err[:6])[:900])

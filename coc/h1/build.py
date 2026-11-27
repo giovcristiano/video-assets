@@ -14,11 +14,37 @@ TIMES = json.load(open(f'{ROOT}/h1/scene_times.json'))      # every scene's leng
 _PART = 0
 VEIL = {'cc_popup': .16, 'cc_shop': .16, 'cc_chart': .14, 'cc_league': .3, 'cc_pass': .3, 'cc_result': .34, 'cc_bars': .34}
 NREAL = {'alone': 0, 'behind': 0, 'keys': set()}
+CLIPS = json.load(open(f'{ROOT}/h1/clips.json')) if os.path.exists(f'{ROOT}/h1/clips.json') else {}
+FOOT = {}                            # part -> [(scene, clip, seconds on screen)]
+def V(src, at=0, label=None, sub=None, **kw):
+    """real moving footage: clip `src` (h1/clips.json) plays muted from `at`; out=, title=, caps=[{at, text, sub}], kind='tv' for a clip smaller than HD"""
+    return dict(k='cc_video', src=src, at=at, credit='Supercell', **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **kw)
+_INFO = None
+def _info():
+    global _INFO
+    if _INFO is None: _INFO = json.load(open(f'{ROOT}/h1/clip_info.json')) if os.path.exists(f'{ROOT}/h1/clip_info.json') else {}
+    return _INFO
+def C(**kw): return dict(k='cc_video', at=kw.pop('at', 0), **kw)          # words over footage: title, caps, the big counter
+def cap(at, text, sub=None, **kw): return dict(at=at, text=text, **({'sub': sub} if sub else {}), **kw)
+def K(els, kind, n=0, **upd):          # the n-th old element of a kind, with changes
+    c = [e for e in els if e.get('k') == kind]
+    return dict(c[n], **upd)
+def _abs(T, v, d=0):
+    if v is None: return d
+    if isinstance(v, (int, float)): return v
+    return T.get('cues', {}).get(v[0], 0) + v[1]
 def _p(x): return x if isinstance(x, (list, tuple)) else (x,)
 def B(*a, **kw):                      # pacing: the narrator reads fast (about 168 words a minute), so every scene gets a little more air than the kit's default
     kw['post'] = kw.get('post', .45) + .4
     if kw.get('gaps'): kw['gaps'] = [g + .25 for g in kw['gaps']]
     key = f'{_PART}.{a[0]}'; R = dict(REELS.get(key, {})); T = TIMES.get(key, {'dur': 8}); els = list(kw.get('els', ()))
+    if key in SC3:                     # version 3: this scene is rebuilt around real footage (the old elements are handed in so a device can be kept)
+        els = [e for e in SC3[key](els) if e]; R = {k: v for k, v in R.items() if k == 'reel' and any(e.get('keepreel') for e in els)}; [e.pop('keepreel', None) for e in els]
+        if not R: kw.pop('bg', None)
+    if R.get('vunder') or R.get('vcuts'):
+        R.pop('reel', None); kw.pop('bg', None); els = [e for e in els if not (e.get('k') == 'cc_village' and (not e.get('items') or R.get('nov')))]
+        for e in els:
+            if e.get('k') in VEIL: e['veil'] = min(e.get('veil', 1), VEIL[e['k']] + .1)
     reel = R.get('reel')
     if reel:                           # real pictures behind the device, bright, one after another through the scene
         reel = [_p(x) for x in reel]; n = len(reel); t0 = R.get('from', 0); t1 = R.get('to', T['dur']); ts = [x[1] if len(x) > 1 else t0 + (t1 - t0) * i / n for i, x in enumerate(reel)]
@@ -32,6 +58,17 @@ def B(*a, **kw):                      # pacing: the narrator reads fast (about 1
         els.insert(i, P(c[0], c[1], label=c[3] if len(c) > 3 else None, sub=c[4] if len(c) > 4 else None, **({'out': c[2]} if c[2] is not None else {})))
     for c in R.get('cuts', ()):        # a real picture cut in on top, between the scene's beats
         els.append(P(c[0], c[1], label=c[3] if len(c) > 3 else None, sub=c[4] if len(c) > 4 else None, **({'out': c[2]} if c[2] is not None else {})))
+    for c in R.get('vunder', ()):      # footage under the device: (clip, from, to[, kwargs])
+        i = next((i for i, e in enumerate(els) if e.get('k') in ('zphoto', 'cc_video')), -1) + 1
+        els.insert(i, V(c[0], c[1], **({'out': c[2]} if c[2] is not None else {}), **(c[3] if len(c) > 3 else {})))
+    for c in R.get('vcuts', ()):       # footage cut in on top: (clip, from, to[, kwargs])
+        els.append(V(c[0], c[1], **({'out': c[2]} if c[2] is not None else {}), **(c[3] if len(c) > 3 else {})))
+    INFO = _info()
+    for e in els:
+        if e.get('k') == 'cc_video' and e.get('kind') and e.get('src') in INFO: e['ar'] = round(INFO[e['src']]['h'] / INFO[e['src']]['w'], 4)
+    for e in els:
+        if e.get('k') == 'cc_video' and e.get('src'):
+            a0 = _abs(T, e.get('at'), 0); a1 = _abs(T, e.get('out'), T['dur']) + (.35 if e.get('out') is not None else 0); a1 = min(a1, T['dur']); FOOT.setdefault(_PART, []).append((a[0], e['src'], round(a1 - a0, 2), e.get('ss', 0)))
     for e in els:
         if e.get('k') == 'zphoto': NREAL['alone'] += 1; NREAL['keys'].add(e['src'])
         if e.get('k') == 'cc_hud' and e.get('bg'): e['b'] = max(e.get('b', .6), .8); NREAL['behind'] += 1; NREAL['keys'].add(e['bg'])
@@ -43,7 +80,7 @@ REELS = {
   '0.slot': dict(reel=['sbfly']),
  '0.small': dict(reel=['niitty4']),
  '0.free': dict(reel=['ls15', 'ls16h'], nov=True),
- '0.rev': dict(reel=['ls15x', 'ls19l']),
+ '0.rev': dict(vunder=[('ride_a', 0, None)]),
  '1.kodi': dict(reel=['bridge']),
  '1.dc': dict(reel=['helsinki', 'otaniemi']),
  '1.leave': dict(reel=['helsinki2']),
@@ -66,11 +103,12 @@ REELS = {
  '3.japan': dict(reel=['tokyo', 'shiodome'], nov=True),
  '3.deal': dict(reel=['softbank', 'tokyo2', 'shiodome', 'tokyo'], nov=True),
  '3.android': dict(reel=['nexus5', 's4', 'nexus5b'], nov=True, to=6.6),
- '3.annie': dict(reel=['ls15', 'ls16h']),
+ '3.annie': dict(vunder=[('ride_c', 0, None)]),
  '4.cw': dict(reel=['ls_war', 'sc_arena'], nov=True),
  '4.ad': dict(under=[('sbfly', 2.2, None)]),
- '4.yt': dict(reel=['sbfly', 'stadium', 'ls15']),
+ '4.yt': dict(vunder=[('rev_d', 0, None)]),
  '4.rev15': dict(reel=['hq2', 'hq3', 'softbank']),
+ '5.ended': dict(vcuts=[('gowipe_a', ['L_p5_09', -.2], None, dict(cy=80, caps=[dict(at=['farm', -.3], text='Farmed in peace for years'), dict(at=['raid', -.3], text='Suddenly raided', c='#ff9a88')]))]),
  '5.th11': dict(reel=[('ls15x', 8.3)], nov=True),
  '5.furious': dict(reel=['ls_dark', 'ls15x']),
  '5.patch': dict(reel=['ls15x', 'ls16h', 'ls15'], nov=True),
@@ -92,7 +130,7 @@ REELS = {
  '8.squad': dict(reel=['ls_games', 'ls24w', 'ls24n', 'ls14', 'sp_hj25']),
  '9.results': dict(under=[('hqclarion', 3.0, None)]),
  '9.gradual': dict(under=[('statue', 7.2, 11.5), ('statue2', 11.5, None)]),
- '9.updates': dict(reel=['sp_lny26', 'sp_anime26', 'sp_skel', 'sp_sound'], nov=True),
+ '9.updates': dict(vunder=[('hj26_a', 0, 6.3), ('sc26_b', 6.3, None)], nov=True),
  '9.worlds26': dict(reel=['sc_tt', 'sc_arena']),
  '9.sd': dict(reel=['gaslamp', 'sc_rama']),
  '9.titans': dict(reel=['sc_titans', 'th18puz'], to=6.4),
@@ -113,6 +151,69 @@ def VIL(th=8, extra=(), walls=4.5, wat=0, at=0, stag=.0, **kw):
     return d
 GRASS = dict(k='cc_village', at=0, items=[])
 def Z_(k, **kw): return Z(k, **kw)
+
+# ---- version 3 (27 November 2026): real moving footage. 'part.scene' -> a function of the scene's old elements returning its new ones.
+# Clips are cut by h1/clips.py from Supercell's own videos (h1/clips.json, sources in h1/clip_sources.json). REELS 'vunder' puts a clip under a kept device.
+YEL = '#ffe45c'
+SC3 = {
+ '0.sb': lambda e: [P('stadium', 0, label='Super Bowl XLIX', sub='1 February 2015 · Glendale, Arizona', labAt=['sb', -.2], out=['sixty', -.4]), V('rev_a', ['sixty', -.4], label='60 seconds', sub='The most expensive television on Earth', subAt=['sixty', 1.2])],
+ '0.slot': lambda e: [V('rev_d', 0, out=['actor', -.1], big={'at': ['cost', -.2], 'text': 'About $9M', 's': 170, 'y': 380, 'top': '60 seconds of television', 'out': ['actor', -.4]}, veil=.25), V('rev_b', ['actor', -.1], label='Liam Neeson', sub='The actor in the advert', labAt=['actor', .3])],
+ '0.free': lambda e: [V('free_a', 0, cy=400, caps=[cap(['free', -.1], 'Free', s=150, c=YEL), cap(['con', -.3], 'No console', s=84), cap(['box', -.3], 'No box', s=84), cap(['seq', -.3], 'No sequel', s=84)], veil=.2)],
+ '0.check': lambda e: [V('levels_b', 0, title='Fourteen years later', sub='People still open it every day', subAt=['open', -.2])],
+ '1.gun': lambda e: [V('gun_a', 0, kind='tv', label='Gunshine', sub="Supercell's first game", labAt=['g', -.1], out=L('p1_11b', -.2)), V('gun_d', L('p1_11b', -.2), kind='tv', label='An online role-playing game with guns', sub='The plan: every device', labAt=['rpg', -.3], subAt=['dev', -.5])],
+ '1.giveup': lambda e: [V('gun_b', 0, kind='tv'), K(e, 'cc_popup', veil=.3)],
+ '2.village': lambda e: [V('hog_a', 0, out=L('p2_05', -.2)), V('valk_a', L('p2_05', -.2)), C(title='Your village', titleAt=['v', 0], caps=[cap(['gold', -.2], 'Gold', c=YEL), cap(['el', -.4], 'Elixir', c='#f790f2'), cap(['w', -.2], 'Walls'), cap(['c', -.2], 'Cannons'), cap(['a', -.2], 'An army')])],
+ '2.raid': lambda e: [V('golem_a', 0, out=L('p2_07', -.2)), V('golem_b', L('p2_07', -.2)), C(caps=[cap(['raid', -.3], "Raid somebody else's village"), cap(['take', -.2], 'Take what they have', c=YEL), cap(['away', 0], 'While you are away'), cap(['same', -.4], 'Somebody does the same to you', c='#ff9a88')])],
+ '2.trophies': lambda e: [V('inf_a', 0), K(e, 'cc_result', 0, veil=.3), K(e, 'cc_result', 1, veil=.3)],
+ '2.hay': lambda e: [V('hay_a', 0, label='Hay Day', sub='A farming game · App Store, June 2012', labAt=['hay', -.2])],
+ '2.launch': lambda e: [K(e, 'cc_frame', 0, out=['real', -.3], keepreel=True), V('free_a', ['real', -.3], label='Clash of Clans', sub='2 August 2012', labAt=L('p2_15', 0), ls=84)],
+ '2.off': lambda e: [V('gun_c', 0, kind='tv', label='30 November 2012', sub='The Gunshine servers are switched off', labAt=['d', -.1], subAt=['sw', -.3])],
+ '3.perday': lambda e: [V('inf_b', 0, hud=e[0]['hud'], big=e[0]['big'], veil=.2)],
+ '3.players': lambda e: [V('hay_b', 0, hud=e[0]['hud'], big=e[0]['big'], veil=.2)],
+ '3.name': lambda e: [V('ride_d', 0, label='A problem with its own name', labAt=['prob', -.3], out=L('p3_16', .9)), K(e, 'cc_war')],
+ '4.solo': lambda e: [V('cw_f', 0, title='Every attack', sub='One player against one village', subAt=['one', -.2])],
+ '4.cw': lambda e: [V('cw_a', 0, label='Clan Wars', sub='9 April 2014', labAt=['cw', -.3], ls=84)],
+ '4.war': lambda e: [V('cw_c', 0, out=L('p4_05', -.2), caps=[cap(['m', -.3], 'Two clans are matched'), cap(['prep', -.2], 'Preparation Day'), cap(['bat', -.2], 'Battle Day', c='#ff9a88')]),
+                     dict(K(e, 'cc_war', at=L('p4_05', -.2), foot=None, phases=[p for p in K(e, 'cc_war')['phases'][3:]]), out=L('p4_06b', -.2)),
+                     V('cw_d', L('p4_06b', -.2), label='Every attack can be watched by the whole clan', ls=48, labAt=['watch', -.8])],
+ '4.ad': lambda e: [P('stadium', 0, b=.5), V('rev_a', L('p4_10', -.3), label='Super Bowl XLIX · February 2015', ls=46, sub='60 seconds, about $9M', labAt=['six', -.6], subAt=['n', -.2]), K(e, 'cc_clouds')],
+ '4.neeson': lambda e: [V('rev_c', 0, label='Liam Neeson', sub='A parody of his film Taken:\nrevenge on the player who raided his village', subAt=['tak', -.6])],
+ '5.shield': lambda e: [V('ride_b', 0, title='The shield', titleAt=['sh', -.3], out=L('p5_02', -.2)), dict(e[0], at=L('p5_02', -.2), titleAt=L('p5_02', -.2))],
+ '5.royale': lambda e: [V('cr_a', 0, out=L('p5_13b', -.2)), V('cr_c', L('p5_13b', -.2)), C(caps=[cap(['mar', -.1], 'March 2016', sub='A second game in the same world', subAt=['mar', 2.2]), cap(['cr', -.3], 'Clash Royale', s=120, c=YEL), cap(['three', -.4], 'Card battles', sub='3 minutes'), cap(['d', -.3], 'Worldwide launch', sub='2 March 2016')])],
+ '6.old': lambda e: [V('bye_a', 0, title='2017', caps=[cap(['five', -.2], '5 years old', s=100, c=YEL), cap(['old', -.5], 'For a mobile game, that is old')])],
+ '6.boat': lambda e: [V('boat_a', 0, label='22 May 2017', sub='A broken boat on the shore of the village', labAt=['d', -.2], subAt=['boat', -.4], out=L('p6_03', -.2)), V('bb_a', L('p6_03', -.2), out=['bb', -.5]), V('bb_b', ['bb', -.5], label='The Builder Base', sub='A second village, across the sea', labAt=['bb', -.2])],
+ '6.bb': lambda e: [V('bb_c', 0, title='A game inside the game', titleAt=['g', -.2], out=['live', -.4]), V('bb_d', ['live', -.4], label='Live battles between two players', ls=50)],
+ '6.games': lambda e: [V('cg_a', 0, title='December 2017', out=L('p6_05b', -.2), caps=[cap(['cg', -.2], 'Clan Games', c=YEL, sub='A whole clan works through tasks together')]), V('mi_a', L('p6_05b', -.2), out=L('p6_06', -.2), caps=[cap(['mi', -.2], 'Magic Items', c=YEL, sub='Finish a timer at once', subAt=['bk', -.2])]), V('cg_b', L('p6_06', -.2)), K(e, 'cc_chat')],
+ '6.cwl': lambda e: [V('cwl_a', 0, out=['m', -.3], label='Clan War Leagues', sub='October 2018', labAt=['cwl', -.3]), V('cwl_c', ['m', -.3], label='A monthly season of wars', ls=50, labAt=['m', -.1]), K(e, 'cc_bars', veil=.5)],
+ '6.pass1': lambda e: [V('gp_b', 0, out=L('p6_10', -.3), label='April 2019', sub='Supercell changes how the game makes money', labAt=['apr', -.2]), V('gp_a', L('p6_10', -.3), cy=90, caps=[cap(['gp', -.3], 'Gold Pass', s=120, c=YEL, sub='A monthly ticket', subAt=['tick', -.3]), cap(['pr', -.3], '$4.99', s=140, c=YEL, sub='A long track of rewards', subAt=['track', -.2])])],
+ '6.worlds': lambda e: [V('wc_a', 0, out=L('p6_14', -.2), label='The first World Championship', sub='2019', labAt=['first', -.3]), V('wc_b', L('p6_14', -.2), label='Hamburg, October 2019', labAt=['ham', -.3]), K(e, 'cc_bars', veil=.4)],
+ '6.nova': lambda e: [V('wc_d', 0, out=L('p6_15', -.2)), dict(K(e, 'cc_result', veil=.2), out=L('p6_15', -.2)), V('wc_c', L('p6_15', -.2), label='A village game on a phone had become an esport', ls=46, labAt=['es', -1.2])],
+ '7.three': lambda e: [V('mini_a', 0, out=L('p7_02', -.3), label='April 2021', sub='Three new Clash games, announced at once', subAt=['three', -.3]), V('heroes_a', L('p7_02', -.3), cy=90, caps=[cap(['q', -.2], 'Clash Quest', s=90), cap(['m', -.2], 'Clash Mini', s=90), cap(['h', -.2], 'Clash Heroes', s=90)])],
+ '7.cancel': lambda e: [V('quest_b', 0, out=L('p7_05', -.15)), V('minig', L('p7_05', -.15), out=L('p7_06', -.15)), V('heroes_b', L('p7_06', -.15), out=L('p7_07', -.15)), V('quest_a', L('p7_07', -.15)),
+                        C(cy=80, caps=[cap(.1, 'Clash Quest', s=84, sub='Cancelled, August 2022', subAt=['c1', -.1]), cap(L('p7_05', 0), 'Clash Mini', s=84, sub='Cancelled, March 2024', subAt=['c2', -.1]), cap(L('p7_06', 0), 'Clash Heroes', s=84, sub='Cancelled, June 2024', subAt=['c3', -.1]), cap(['none', -.2], 'None reached a full worldwide launch', s=54)])],
+ '7.dozen': lambda e: [dict(K(e, 'cc_result', rows=[], keepreel=True), out=L('p7_08b', -.2)), V('rw_a', L('p7_08b', -.2), out=['ev', -.4], cy=80, caps=[cap(['rw', -.2], 'Rush Wars', s=90, sub='2019 · about 3 months')]), V('ev_a', ['ev', -.4], cy=80, caps=[cap(['ev', -.2], 'Everdale', s=90, sub='Ended October 2022')])],
+ '7.capital': lambda e: [V('cc_a', 0, out=L('p7_10b', -.2), label='Clan Capital', sub='May 2022 · a huge shared base, built by a whole clan', labAt=['cc', -.3], subAt=['base', -.5]), V('cc_c', L('p7_10b', -.2), veil=.2, big={'at': L('p7_10b', 0), 'top': 'Supercell called it', 'text': 'The biggest feature\nthe game had ever received', 's': 84, 'c': '#fff', 'y': 250})],
+ '7.ten': lambda e: [P('ls10', 0, label='August 2022', sub='Clash of Clans turns ten', labAt=['aug', -.2], subAt=['ten', -.3], pos='50% 50%', out=L('p7_12b', .3)), V('retro_a', L('p7_12b', .3), kind='tv', label='A playful retrospective', sub='A far longer history, invented for the game', labAt=['retro', -.8], subAt=['hist', -.3])],
+ '7.th1516': lambda e: [V('th15_a', 0, label='Town Hall 15', sub='October 2022', labAt=['a', .1], out=['b', -.2]), V('th16_a', ['b', -.2], label='Town Hall 16', sub='December 2023', labAt=['b', 0], out=L('p7_15', -.2)),
+                        V('heq_a', L('p7_15', -.2), out=L('p7_15b', -.3), caps=[cap(['he', -.3], 'Hero Equipment', c=YEL, sub='Gear to collect and upgrade', subAt=['gear', -.4])]), V('bb2_a', L('p7_15b', -.3), label='Builder Base 2.0', sub='May 2023 · rebuilt, with a new way of attacking', labAt=['bbase', -.3])],
+ '7.pc': lambda e: [V('th15_b', 0, kind='tv', label='Windows computers', sub='October 2023: the game leaves the phone', labAt=['win', -.4])],
+ '8.haaland': lambda e: [V('ha_a', 0, label='May 2024', sub='A footballer walks into the village', labAt=['may', -.1], subAt=['walk', -.5], out=['eh', -.3]), K(e, 'zwho', keepreel=True)],
+ '8.real': lambda e: [V('ha_d', 0, label='The first real person inside Clash of Clans', ls=52, labAt=['first', -.3], out=['bk', -.8]), V('ha_c', ['bk', -.8], label='In place of the Barbarian King', sub='For a month', ls=52)],
+ '8.th17': lambda e: [V('th17_a', 0, label='Town Hall 17', sub='November 2024', labAt=['th', -.3])],
+ '8.remove': lambda e: [V('rip_a', 0, label='March 2025', sub='Supercell removes the thing the game had been built on', labAt=['mar', -.2], subAt=['rem', -.4])],
+ '8.wait': lambda e: [V('train_a', 0, kind='tv', label='Training an army', sub='Since 2012: you attacked, and then you waited', labAt=['tr', -.4], subAt=['att', -.2]), C(big={'at': ['th', -.3], 'text': '13 years', 's': 150, 'y': 40})],
+ '8.gone': lambda e: [dict(K(e, 'cc_timer', sub=None, notes=K(e, 'cc_timer')['notes'][:2]), out=L('p8_08b', -.2)), V('th17_b', L('p8_08b', -.2), cy=90, caps=[cap(['ca', -.4], 'Clash Anytime', s=120, c=YEL), cap(['over', -.5], '"The wait is over"', s=84)])],
+ '8.again': lambda e: [V('th14_b', 0, out=L('p8_10', -.3)), K(e, 'cc_result', veil=.15), K(e, 'cc_timer')],
+ '8.rama': lambda e: [V('rama_a', 0, label='Clash-A-Rama', sub='A web series on YouTube, from 2016', labAt=['car', -.3], subAt=['yt', -.5], out=L('p8_11', -.2)), K(e, 'zphoto', 1)],
+ '8.th18': lambda e: [V('th18_a', 0, label='Town Hall 18', sub='November 2025', labAt=['th', -.3])],
+ '8.squad': lambda e: [V('sq_a', 0, out=L('p8_15', -.2), label='Squad Busters', sub='Worldwide launch: May 2024', subAt=['may', -.3]), V('sq_b', L('p8_15', -.2)), K(e, 'cc_result', 1, veil=.3)],
+ '9.players': lambda e: [V('th19_a', 0, hud=e[0]['hud'], big=e[0]['big'], veil=.2)],
+ '9.stay': lambda e: [V('sc26_a', 0, title='Not the fastest growing game Supercell has', ts=50, sub='The one that does not go away', subAt=['away', -.4])],
+ '9.worlds26': lambda e: [V('wc26_a', 0), K(e, 'cc_result', veil=.25)],
+ '9.titans': lambda e: [V('th19_b', 0, out=L('p9_09', -.4)), K(e, 'cc_popup', veil=.15), V('th19_c', L('p9_09', -.4), label='Town Hall 19', sub='16 November 2026', labAt=['th', -.3], cy=70, caps=[cap(['def', -.2], 'New defences', s=60, sub='Troops that guard the Town Hall itself', subAt=['tr', -.3])])],
+ '9.levels': lambda e: [V('levels_a', 0, title='Town Hall levels', big=dict(K(e, 'cc_th')['big'], y=160))],
+ '9.builder': lambda e: [V('bye_b', 0, out=L('p9_17', -.3), label='A builder is finishing an upgrade', ls=50, labAt=['b', -.2]), K(e, 'cc_village')],
+}
 
 _PART = 0
 COLD = [
@@ -480,7 +581,16 @@ def check_assets():
             for g in ([b] if isinstance(b, dict) else b or []):
                 if not os.path.exists(f"{ROOT}/rm/public/a/photos/{g['src']}.jpg"): bad.append(('missing bg', g['src']))
             if s['comp'] == 'cc_chapter' and not os.path.exists(f"{ROOT}/rm/public/a/photos/{s['props'].get('photo', 'ls2019')}.jpg"): bad.append(('missing chapter photo', s['props'].get('photo')))
+    info = json.load(open(f'{ROOT}/h1/clip_info.json')) if os.path.exists(f'{ROOT}/h1/clip_info.json') else {}
+    for n, L_ in FOOT.items():
+        for sc, k, d, ss in L_:
+            if k not in CLIPS: bad.append(('unknown clip', n, sc, k))
+            elif not os.path.exists(f'{ROOT}/rm/public/a/vid/{k}.mp4'): bad.append(('clip not cut', k))
+            elif k in info and info[k]['frames'] / 30 < d + ss - .05: bad.append(('clip too short', n, sc, k, round(info[k]['frames'] / 30, 1), 'needs', d + ss))
+            if d < 2.5: bad.append(('clip under 2.5 s', n, sc, k, d))
     print('asset check:', bad or 'ok')
+    tot = sum(d for L_ in FOOT.values() for _, _, d, _ in L_); nc = sum(len(L_) for L_ in FOOT.values())
+    print('footage: %d clips, %.0f s = %d:%02d; by part: %s' % (nc, tot, tot // 60, tot % 60, ', '.join('%s: %d clips %.0f s' % (n, len(L_), sum(x[2] for x in L_)) for n, L_ in sorted(FOOT.items()))))
 if __name__ == '__main__':
     used = [l for sc in PARTS.values() for s in sc for l in s['vo']]; allv = [l for _, l, _ in json.load(open(f'{ROOT}/tts/vo.json'))]
     assert used == allv, ('lines out of order or missing', [l for l in allv if l not in used], [l for l in used if used.count(l) > 1], next(((a, b) for a, b in zip(used, allv) if a != b), None))

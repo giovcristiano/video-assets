@@ -23,7 +23,7 @@
 //   cc_chart    a 2013 app-store chart with one row climbing
 //   CcChapter   the chapter card as the game's loading screen: splash art, title, a hint typed over the loading bar
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, staticFile, Sequence, OffthreadVideo, useVideoConfig} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, rnd} from './lib.jsx';
 import {TH} from './edtheme.js';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
@@ -366,4 +366,30 @@ export const CcChapter = ({t, dur = 7, n, title, q, photo = 'ls2019', pos = '50%
     <div style={{position: 'absolute', left: 360, bottom: 30, ...fin(t, .4, .4)}}><G s={30}>Loading{'.'.repeat(1 + Math.floor(t * 2.5) % 3)}</G></div>
     <div style={{position: 'absolute', right: 30, bottom: 18}}><P s={15} c={'rgba(255,255,255,.6)'} w={400}>Clash of Clans · Supercell</P></div>
   </AbsoluteFill>; };
-export const CCK = {cc_village: CcVillage, cc_hud: CcHud, cc_timer: CcTimer, cc_shop: CcShop, cc_result: CcResult, cc_war: CcWar, cc_chat: CcChat, cc_th: CcTh, cc_league: CcLeague, cc_bars: CcBars, cc_pass: CcPass, cc_clouds: CcClouds, cc_popup: CcPopup, cc_browser: CcBrowser, cc_frame: CcFrame, cc_chart: CcChart};
+// ---- real moving footage: a muted clip (rm/public/a/vid/<src>.mp4, constant 30 fps, made by h1/clips.py) playing from the moment the element appears.
+// Full frame when the clip is HD; kind 'tv' or 'ipad' holds a smaller or older clip at its own size in a frame over a blurred copy of itself (never enlarged to full frame).
+// Text over it is the game's display type: a title and a line under it, captions that follow the narration (caps), the HUD and the big counter.
+export const CcVideo = ({t, c, sd = 8, ...e}) => { const {fps} = useVideoConfig(); const at = A(c, e.at, 0); if (t < at) return null; const o = seg(t, at, at + (e.fade ?? .3)); const la = A(c, e.labAt, at + .5);
+  const src = e.src ? staticFile(`a/vid/${e.src}.mp4`) : null; const from = Math.round(at * fps); const ss = Math.round((e.ss || 0) * fps);
+  const V = st => src ? <Sequence from={from} layout="none"><OffthreadVideo src={src} muted startFrom={ss} style={st}/></Sequence> : null;
+  let cap = null; (e.caps || []).forEach(q => { if (t >= A(c, q.at, at)) cap = q; }); if (cap && cap.out != null && t >= A(c, cap.out)) cap = null;
+  const fr = e.kind; const W = e.w ?? (fr === 'ipad' ? 1120 : 1380), H = fr ? W * (e.ar ?? (fr === 'ipad' ? 3 / 4 : 9 / 16)) : 0; const bz = fr === 'ipad' ? 56 : 18; const fx = (1920 - W) / 2, fy = (1080 - H) / 2 + (e.dy ?? -20);
+  return <AbsoluteFill style={{opacity: o, background: src ? '#000' : 'transparent'}}>
+    {!fr && V({position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover', objectPosition: e.pos || '50% 50%', filter: `brightness(${e.b ?? 1})`})}
+    {fr && <>{V({position: 'absolute', left: -120, top: -68, width: 2160, height: 1216, objectFit: 'cover', filter: 'blur(38px) brightness(.5) saturate(1.1)'})}
+      <div style={{position: 'absolute', left: fx - bz, top: fy - bz, width: W + bz * 2, height: H + bz * 2, borderRadius: fr === 'ipad' ? 46 : 14, background: 'linear-gradient(180deg, #1c1c1f 0%, #0b0b0d 100%)', boxShadow: '0 50px 120px rgba(0,0,0,.75), inset 0 2px 0 rgba(255,255,255,.12)', transform: `scale(${lerp(.94, 1, eo5(seg(t, at, at + .5)))})`}}>
+        <div style={{position: 'absolute', left: bz, top: bz, width: W, height: H, overflow: 'hidden', background: '#000', borderRadius: 4}}>{V({position: 'absolute', left: 0, top: 0, width: W, height: H, objectFit: 'cover'})}</div>
+        {fr === 'tv' && <div style={{position: 'absolute', left: W / 2 + bz - 170, top: H + bz * 2, width: 340, height: 16, background: '#0b0b0d', borderRadius: '0 0 10px 10px'}}/>}</div></>}
+    {!fr && src && <AbsoluteFill style={{background: `radial-gradient(ellipse 85% 82% at 50% 48%, rgba(6,6,7,0) 55%, rgba(6,6,7,${e.vig ?? .4}) 100%)`}}/>}
+    {e.veil > 0 && <AbsoluteFill style={{background: `rgba(8,10,6,${e.veil})`}}/>}
+    {(e.title || cap) && <AbsoluteFill style={{background: 'linear-gradient(180deg, rgba(6,6,7,.66) 0%, rgba(6,6,7,.3) 18%, rgba(6,6,7,0) 34%)'}}/>}
+    {e.label && !fr && src && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.78) 0%, rgba(6,6,7,.3) 22%, rgba(6,6,7,0) 42%)'}}/>}
+    <Hud t={t} c={c} {...(e.hud || {battle: false, shop: false})}/><Big t={t} c={c} big={e.big}/>
+    {e.title && <div style={{position: 'absolute', left: 0, right: 0, top: e.ty ?? 54, display: 'flex', flexDirection: 'column', alignItems: 'center', ...fin(t, A(c, e.titleAt, at + .2), .4)}}><G s={e.ts ?? 64}>{e.title}</G>{e.sub && !e.label && <G s={38} c={'#ffe45c'} style={{marginTop: 8, ...fin(t, A(c, e.subAt, at + .6), .4)}}>{e.sub}</G>}</div>}
+    {cap && <div key={cap.text} style={{position: 'absolute', left: 0, right: 0, top: e.title ? 150 : (e.cy ?? 60), display: 'flex', flexDirection: 'column', alignItems: 'center', transform: `scale(${lerp(1.12, 1, eo5(seg(t, A(c, cap.at, at), A(c, cap.at, at) + .25)))})`, opacity: seg(t, A(c, cap.at, at), A(c, cap.at, at) + .2)}}>
+      <G s={cap.s ?? 62} c={cap.c}>{cap.text}</G>{cap.sub && <G s={38} c={'#ffe45c'} style={{marginTop: 6, ...fin(t, A(c, cap.subAt, A(c, cap.at, at) + .4), .3)}}>{cap.sub}</G>}</div>}
+    {e.label && <div style={{position: 'absolute', left: fr ? 0 : 120, right: fr ? 0 : undefined, bottom: fr ? 36 : 104, display: 'flex', flexDirection: 'column', alignItems: fr ? 'center' : 'flex-start', ...fin(t, la, .5)}}>
+      <P s={e.ls ?? (fr ? 44 : 60)} c={'#fff'} w={700} style={{transform: `translateY(${(1 - eo5(seg(t, la, la + .5))) * 16}px)`}}>{e.label}</P>{e.sub && <P s={28} style={{marginTop: 10, ...fin(t, A(c, e.subAt, la + .25), .4)}}>{e.sub}</P>}</div>}
+    {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20, ...fin(t, at + .6, .6)}}><P s={15} c={'rgba(255,255,255,.62)'} w={400}>{e.credit}</P></div>}
+  </AbsoluteFill>; };
+export const CCK = {cc_video: CcVideo, cc_village: CcVillage, cc_hud: CcHud, cc_timer: CcTimer, cc_shop: CcShop, cc_result: CcResult, cc_war: CcWar, cc_chat: CcChat, cc_th: CcTh, cc_league: CcLeague, cc_bars: CcBars, cc_pass: CcPass, cc_clouds: CcClouds, cc_popup: CcPopup, cc_browser: CcBrowser, cc_frame: CcFrame, cc_chart: CcChart};
