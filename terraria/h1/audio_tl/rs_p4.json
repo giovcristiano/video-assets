@@ -1,0 +1,1155 @@
+{
+ "total": 108.916,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 4,
+    "title": "Everywhere",
+    "q": "How far can a living-room game travel?",
+    "photo": "u13_037"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "ps3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ps3",
+      "at": 0,
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "PlayStation 3",
+      "sub": "26 March 2013, North America",
+      "b": 0.92,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "p",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 54,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 6.96,
+   "cues": {
+    "p": 4.05,
+    "L_p4_01": 0.2,
+    "E_p4_01": 6.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "x360",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "x360",
+      "at": 0,
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "Xbox 360",
+      "sub": "27 March 2013, through Xbox Live Arcade",
+      "b": 0.92,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 55,
+    "flat": true
+   },
+   "start": 14.36,
+   "dur": 5.57,
+   "cues": {
+    "L_p4_02": 0.2,
+    "E_p4_02": 4.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     14.36
+    ]
+   ]
+  },
+  {
+   "name": "coop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Console edition",
+      "icon": "pad",
+      "nc": "#6fd6e8",
+      "lines": [
+       {
+        "t": "Something the PC game did not have",
+        "at": 0.6
+       },
+       {
+        "t": "Players share one screen",
+        "c": "yel",
+        "at": [
+         "s",
+         -0.2
+        ]
+       }
+      ],
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 56,
+    "flat": true,
+    "bg": {
+     "src": "x360c",
+     "cap": "Evan-Amos \u00b7 Public domain",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 19.93,
+   "dur": 8.07,
+   "cues": {
+    "s": 4.65,
+    "o": 6.15,
+    "L_p4_03": 0.25,
+    "E_p4_03": 7.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.93
+    ],
+    [
+     "msg",
+     20.53
+    ],
+    [
+     "msg",
+     24.38
+    ]
+   ]
+  },
+  {
+   "name": "mobile",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_craft",
+      "top": "May 2013",
+      "ings": [
+       {
+        "icon": "coin",
+        "label": "505 Games",
+        "at": [
+         "f",
+         -0.2
+        ]
+       },
+       {
+        "icon": "gear",
+        "label": "Codeglue\nNetherlands",
+        "at": [
+         "c",
+         -0.4
+        ]
+       }
+      ],
+      "res": {
+       "icon": "phone",
+       "label": "Terraria\non mobile",
+       "at": [
+        "c",
+        0.7
+       ]
+      },
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 57,
+    "flat": true,
+    "bg": {
+     "src": "ipad",
+     "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 28.0,
+   "dur": 6.41,
+   "cues": {
+    "f": 1.0,
+    "c": 4.73,
+    "m": 2.12,
+    "L_p4_04": 0.25,
+    "E_p4_04": 5.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     28.0
+    ],
+    [
+     "pop",
+     28.8
+    ],
+    [
+     "pop",
+     32.33
+    ],
+    [
+     "shimmer",
+     33.43
+    ]
+   ]
+  },
+  {
+   "name": "phones",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Mobile",
+      "s": 170,
+      "items": [
+       {
+        "icon": "phone",
+        "label": "iPhone",
+        "sub": "29 August 2013",
+        "at": [
+         "i",
+         -0.2
+        ]
+       },
+       {
+        "icon": "phone",
+        "tint": "#4caf3a",
+        "label": "Android",
+        "sub": "13 September 2013",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "icon": "phone",
+        "tint": "#a05bd6",
+        "label": "Windows Phone",
+        "sub": "September 2014",
+        "at": [
+         "w",
+         -0.3
+        ]
+       }
+      ],
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 58,
+    "flat": true,
+    "bg": {
+     "src": "galaxy",
+     "cap": "K\u0101rlis Dambr\u0101ns \u00b7 CC BY 2.0",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 34.41,
+   "dur": 9.46,
+   "cues": {
+    "i": 0.81,
+    "a": 3.75,
+    "w": 7.53,
+    "L_p4_05": 0.25,
+    "E_p4_05": 5.59,
+    "L_p4_05b": 5.99,
+    "E_p4_05b": 8.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05",
+    "p4_05b"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.41
+    ],
+    [
+     "pop",
+     35.02
+    ],
+    [
+     "pop",
+     37.96
+    ],
+    [
+     "pop",
+     41.64
+    ]
+   ]
+  },
+  {
+   "name": "v12",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t12_039",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "label": "Version 1.2",
+      "sub": "October 2013",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "v",
+       -0.3
+      ],
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
+    ],
+    "seed": 59,
+    "flat": true
+   },
+   "start": 43.87,
+   "dur": 6.47,
+   "cues": {
+    "v": 4.24,
+    "L_p4_06": 0.2,
+    "E_p4_06": 5.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     43.87
+    ]
+   ]
+  },
+  {
+   "name": "two",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "name": "Terraria 2",
+      "nameAt": [
+       "t",
+       -0.3
+      ],
+      "nameDur": 0.7,
+      "night": 0.7,
+      "foot": "Hinted at in October 2013",
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 60,
+    "flat": true,
+    "bg": [
+     {
+      "src": "u13_008",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": 2.62
+     },
+     {
+      "src": "u13_011",
+      "cap": "Terraria \u00b7 Re-Logic, official 1.3 trailer",
+      "b": 0.95,
+      "sat": 1.0,
+      "zoom": [
+       1.06,
+       1.0
+      ],
+      "at": 2.5700000000000003
+     }
+    ]
+   },
+   "start": 50.34,
+   "dur": 6.59,
+   "cues": {
+    "s": 3.07,
+    "t": 3.99,
+    "L_p4_07": 0.25,
+    "E_p4_07": 5.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     50.34
+    ],
+    [
+     "type",
+     54.03,
+     0.7,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "more",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Platforms",
+      "items": [
+       {
+        "icon": "pad",
+        "label": "PlayStation 3",
+        "sub": "March 2013",
+        "at": 0.15
+       },
+       {
+        "icon": "pad",
+        "tint": "#4caf3a",
+        "label": "Xbox 360",
+        "sub": "March 2013",
+        "at": 0.2
+       },
+       {
+        "icon": "phone",
+        "label": "iPhone",
+        "sub": "August 2013",
+        "at": 0.25
+       },
+       {
+        "icon": "phone",
+        "tint": "#4caf3a",
+        "label": "Android",
+        "sub": "September 2013",
+        "at": 0.3
+       },
+       {
+        "icon": "pad",
+        "tint": "#4a7dff",
+        "label": "PlayStation Vita",
+        "sub": "December 2013",
+        "at": [
+         "v",
+         -0.4
+        ]
+       },
+       {
+        "icon": "pad",
+        "tint": "#a05bd6",
+        "label": "PlayStation 4",
+        "sub": "November 2014",
+        "at": [
+         "p",
+         -0.2
+        ]
+       },
+       {
+        "icon": "pad",
+        "tint": "#f2c230",
+        "label": "Xbox One",
+        "sub": "November 2014",
+        "at": [
+         "x",
+         -0.2
+        ]
+       }
+      ],
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 61,
+    "flat": true,
+    "bg": {
+     "src": "xone",
+     "cap": "Evan-Amos \u00b7 Public domain",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 56.93,
+   "dur": 7.16,
+   "cues": {
+    "v": 1.75,
+    "p": 3.88,
+    "x": 5.29,
+    "L_p4_08": 0.25,
+    "E_p4_08": 6.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     56.93
+    ],
+    [
+     "pop",
+     57.08
+    ],
+    [
+     "pop",
+     57.13
+    ],
+    [
+     "pop",
+     57.18
+    ],
+    [
+     "pop",
+     57.23
+    ],
+    [
+     "pop",
+     58.28
+    ],
+    [
+     "pop",
+     60.61
+    ],
+    [
+     "pop",
+     62.02
+    ]
+   ]
+  },
+  {
+   "name": "c12",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ps4",
+      "at": 0,
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "2014",
+      "sub": "Version 1.2 reaches consoles and mobile",
+      "b": 0.92,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 62,
+    "flat": true
+   },
+   "start": 64.09,
+   "dur": 7.09,
+   "cues": {
+    "L_p4_08b": 0.2,
+    "E_p4_08b": 6.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08b"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.09
+    ]
+   ]
+  },
+  {
+   "name": "japan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Japan",
+      "icon": "flag",
+      "nc": "#ff6b6b",
+      "lines": [
+       {
+        "t": "Localised by Spike Chunsoft",
+        "at": [
+         "s",
+         -0.2
+        ]
+       }
+      ],
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 63,
+    "flat": true,
+    "bg": {
+     "src": "ps3b",
+     "cap": "Evan-Amos \u00b7 Public domain",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 71.18,
+   "dur": 5.11,
+   "cues": {
+    "s": 1.92,
+    "L_p4_09": 0.25,
+    "E_p4_09": 4.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     71.18
+    ],
+    [
+     "msg",
+     72.9
+    ]
+   ]
+  },
+  {
+   "name": "nin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "n3ds",
+      "at": 0,
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "Nintendo 3DS",
+      "sub": "December 2015",
+      "b": 0.92,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "w",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "wiiu",
+      "at": [
+       "w",
+       -0.2
+      ],
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "Wii U",
+      "sub": "June 2016",
+      "b": 0.92,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "s",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "switch",
+      "at": [
+       "s",
+       -0.2
+      ],
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "Nintendo Switch",
+      "sub": "27 June 2019",
+      "b": 0.92,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 64,
+    "flat": true
+   },
+   "start": 76.29,
+   "dur": 6.9,
+   "cues": {
+    "w": 2.29,
+    "s": 3.32,
+    "L_p4_10": 0.2,
+    "E_p4_10": 6.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     76.29
+    ],
+    [
+     "paper",
+     78.18
+    ],
+    [
+     "paper",
+     79.21
+    ]
+   ]
+  },
+  {
+   "name": "mac",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "The PC version",
+      "s": 170,
+      "items": [
+       {
+        "icon": "pc",
+        "label": "Windows",
+        "sub": "May 2011",
+        "at": 0.3
+       },
+       {
+        "icon": "pc",
+        "tint": "#a05bd6",
+        "label": "Mac",
+        "sub": "12 August 2015",
+        "at": [
+         "m",
+         -0.2
+        ]
+       },
+       {
+        "icon": "pc",
+        "tint": "#f2c230",
+        "label": "Linux",
+        "sub": "12 August 2015",
+        "at": [
+         "l",
+         -0.2
+        ]
+       }
+      ],
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 65,
+    "flat": true,
+    "bg": {
+     "src": "deck",
+     "cap": "Daisuke Murase \u00b7 CC BY-SA 2.0",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 83.19,
+   "dur": 5.3,
+   "cues": {
+    "m": 3.18,
+    "l": 3.71,
+    "L_p4_11": 0.25,
+    "E_p4_11": 4.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     83.19
+    ],
+    [
+     "pop",
+     83.49
+    ],
+    [
+     "pop",
+     86.17
+    ],
+    [
+     "pop",
+     86.7
+    ]
+   ]
+  },
+  {
+   "name": "fouryr",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_dig",
+      "top": "From a living room to almost every screen",
+      "sp": 7,
+      "W": {
+       "seed": 9
+      },
+      "items": [
+       {
+        "label": "2011",
+        "sub": "Windows",
+        "at": 0.4
+       },
+       {
+        "label": "2013",
+        "sub": "PlayStation 3, Xbox 360, phones, Vita",
+        "at": 1.7
+       },
+       {
+        "label": "2014",
+        "sub": "PlayStation 4, Xbox One",
+        "at": 3.0
+       },
+       {
+        "label": "2015",
+        "sub": "Mac, Linux, Nintendo 3DS",
+        "at": 4.3
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 88.49,
+   "dur": 7.44,
+   "cues": {
+    "r": 3.19,
+    "L_p4_12": 0.25,
+    "E_p4_12": 6.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     88.49
+    ],
+    [
+     "pop",
+     88.89
+    ],
+    [
+     "pop",
+     90.19
+    ],
+    [
+     "pop",
+     91.49
+    ],
+    [
+     "pop",
+     92.79
+    ]
+   ]
+  },
+  {
+   "name": "piracy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Pixel Piracy",
+      "icon": "flag",
+      "nc": "#6fd6e8",
+      "over": "Re-Logic starts to behave like a studio",
+      "lines": [
+       {
+        "t": "Another team's game",
+        "at": [
+         "p",
+         -0.6
+        ]
+       },
+       {
+        "t": "Published by Re-Logic, 2014",
+        "c": "yel",
+        "at": [
+         "x",
+         -0.3
+        ]
+       }
+      ],
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 67,
+    "flat": true,
+    "bg": {
+     "src": "pp_06",
+     "cap": "Pixel Piracy \u00b7 Quadro Delta / Re-Logic, Steam store page",
+     "b": 0.95,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.08
+     ]
+    }
+   },
+   "start": 95.93,
+   "dur": 7.94,
+   "cues": {
+    "p": 4.4,
+    "x": 5.75,
+    "L_p4_13": 0.25,
+    "E_p4_13": 7.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     95.93
+    ],
+    [
+     "msg",
+     99.73
+    ],
+    [
+     "msg",
+     101.38
+    ]
+   ]
+  },
+  {
+   "name": "second",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_15",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "Next: a second Terraria",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "s",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 68,
+    "flat": true
+   },
+   "start": 103.87,
+   "dur": 4.746,
+   "cues": {
+    "s": 2.22,
+    "L_p4_14": 0.2,
+    "E_p4_14": 3.546
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     103.87
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 7.6,
+   "dur": 6.06,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_01.wav",
+   "text": "On the twenty-sixth of March, 2013, Terraria arrived on the PlayStation 3 in North America."
+  },
+  {
+   "id": "p4_02",
+   "start": 14.56,
+   "dur": 4.67,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_02.wav",
+   "text": "One day later, it was on the Xbox 360, through Xbox Live Arcade."
+  },
+  {
+   "id": "p4_03",
+   "start": 20.18,
+   "dur": 6.92,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The console versions added something the PC game did not have. Players could share one screen, on one sofa."
+  },
+  {
+   "id": "p4_04",
+   "start": 28.25,
+   "dur": 5.26,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_04.wav",
+   "text": "In May, Five Oh Five announced a mobile version, made by another Dutch studio, Code Glue."
+  },
+  {
+   "id": "p4_05",
+   "start": 34.66,
+   "dur": 5.34,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_05.wav",
+   "text": "It reached the iPhone on the twenty-ninth of August, 2013, and Android two weeks after that."
+  },
+  {
+   "id": "p4_05b",
+   "start": 40.4,
+   "dur": 2.57,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_05b.wav",
+   "text": "A year later, it was even on Windows Phone."
+  },
+  {
+   "id": "p4_06",
+   "start": 44.07,
+   "dur": 5.57,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_06.wav",
+   "text": "In October, the update Spinks had come back for was released on PC. Version one point two."
+  },
+  {
+   "id": "p4_07",
+   "start": 50.59,
+   "dur": 5.24,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_07.wav",
+   "text": "That same month, he hinted at something else. A sequel. Terraria two."
+  },
+  {
+   "id": "p4_08",
+   "start": 57.18,
+   "dur": 6.01,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_08.wav",
+   "text": "December brought the PlayStation Vita. Late in 2014, the PlayStation 4 and the Xbox One."
+  },
+  {
+   "id": "p4_08b",
+   "start": 64.29,
+   "dur": 6.19,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_08b.wav",
+   "text": "And the consoles and phones did not stay behind. In 2014, they received version one point two as well."
+  },
+  {
+   "id": "p4_09",
+   "start": 71.43,
+   "dur": 3.96,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_09.wav",
+   "text": "In Japan, a publisher called Spike Chunsoft localised the game."
+  },
+  {
+   "id": "p4_10",
+   "start": 76.49,
+   "dur": 6.0,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_10.wav",
+   "text": "Later came the Nintendo 3 D S, the Wii U, and in June 2019, the Nintendo Switch."
+  },
+  {
+   "id": "p4_11",
+   "start": 83.44,
+   "dur": 4.15,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_11.wav",
+   "text": "In August 2015, the PC version reached Mac and Linux."
+  },
+  {
+   "id": "p4_12",
+   "start": 88.74,
+   "dur": 5.79,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_12.wav",
+   "text": "In four years, a game written in a living room had reached almost every screen a game could run on."
+  },
+  {
+   "id": "p4_13",
+   "start": 96.18,
+   "dur": 6.79,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_13.wav",
+   "text": "And Re-Logic had started to behave like a studio. In 2014, it published another team's game, Pixel Piracy."
+  },
+  {
+   "id": "p4_14",
+   "start": 104.07,
+   "dur": 3.346,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p4_14.wav",
+   "text": "Its next move was bigger. A second Terraria."
+  }
+ ]
+}

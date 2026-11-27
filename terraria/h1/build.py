@@ -10,14 +10,21 @@ import re
 VM = json.load(open(f'{ROOT}/h1/vidmeta.json')) if os.path.exists(f'{ROOT}/h1/vidmeta.json') else {}     # footage on the box: id -> [width, height, seconds]
 LU = json.load(open(f'{ROOT}/h1/luma.json')) if os.path.exists(f'{ROOT}/h1/luma.json') else {}           # mean brightness of every still (0..255)
 NCLIP = {'n': 0, 's': 0.}
-def vref(name):
-    """a trailer still's own moving footage: u13_043 was frame 43 of the 1.3 trailer sampled every 2 s (t = 85 s); t13_057 every 3 s"""
+VL = json.load(open(f'{ROOT}/h1/vluma.json')) if os.path.exists(f'{ROOT}/h1/vluma.json') else {}       # footage brightness, two values a second (0..255)
+def vlum(vid, a, need=6.):
+    m = VL.get(vid) or []; x = m[int(a * 2):int((a + need) * 2)]; return (sum(x) / len(x), min(x)) if x else (99, 99)
+def vref(name, need=6.):
+    """a trailer still's own moving footage: u13_043 was frame 43 of the 1.3 trailer sampled every 2 s (t = 85 s); t13_057 every 3 s.
+    v3: None (keep the still) when that stretch of the trailer is dark or cuts to black: a moving shot only where it is a bright one"""
     m = re.match(r'([ut])(12|13|14|145)_(\d+)$', name or '')
     if not m or 't' + m.group(2) not in VM: return None
-    return 't' + m.group(2), (int(m.group(3)) - .5) * (2 if m.group(1) == 'u' else 3)
+    v = 't' + m.group(2), (int(m.group(3)) - .5) * (2 if m.group(1) == 'u' else 3)
+    mean, lo = vlum(v[0], vfrom(v[0], v[1], need=need), need)
+    return v if mean >= 60 and lo >= 18 else None
 # clean stretches of each trailer (seconds): bright play with no title card, logo or caption burnt in. Read off the 2 s sheets (vs/*.jpg on the box).
-SEG = {'t12': [(2, 12), (22, 26), (28, 32), (76, 80)], 't13': [(6, 10.5), (12, 16), (18, 23), (72, 78), (84, 90), (166, 170)],
-       't14': [(18, 24), (34, 42), (44, 50), (58, 62), (66, 72), (76, 80)], 't145': [(0, 4), (8, 16), (32, 46), (64, 68), (74, 78)],
+# v3 (28 Nov): bright daytime stretches only, re-read off the new box's sheets and per-second brightness (h1/vluma.json); dropped the night caves and the logo menus
+SEG = {'t12': [(2, 12), (22, 26), (28, 31), (76, 80), (104, 108)], 't13': [(6, 11.5), (20, 24), (72, 78), (90, 94), (164, 169), (172, 176)],
+       't14': [(24, 27), (32, 42.5), (44, 50), (76, 82)], 't145': [(0, 4), (12, 16), (38, 46), (48, 50.5), (66, 68.5)],
        'tmod': [(0, 6), (82, 90)], 'y_lol1': [(0, 14)], 'y_vita': [(13, 20)], 'pp': [(30, 36)], 'pal': [(28, 36), (50, 56), (64, 72)], 'dst': [(14, 20), (32, 38)]}
 EV = {1: ['t12', 't13'], 2: ['t13', 'y_vita', 't12'], 3: ['t14'], 4: ['t145', 'y_lol1', 't14']}
 CL = {}
@@ -66,11 +73,15 @@ def D(sn, vo, k, cues=None, pre=.25, post=.9, gaps=None, bg=None, **dev):
     if auto:                                # footage behind the device, a new clip about every five seconds
         n = max(1, math.ceil(whole / 5.6)); piece = whole / n; bg = []
         for j in range(n):
-            c = clip(piece + .5); g = vbg(c[0], c[1], b=.95, sat=1.0) if c else BG(nxt(), b=.95, sat=1.0, zoom=[1.0, 1.06])
+            NCLIP['k'] = NCLIP.get('k', 0) + 1     # Gio, 28 Nov: keep the mix. Every third backdrop piece stays one of Re-Logic's own stills
+            c = None if NCLIP['k'] % 3 == 0 else clip(piece + .5); g = vbg(c[0], c[1], b=.95, sat=1.0) if c else BG(nxt(), b=.95, sat=1.0, zoom=[1.0, 1.06])
             if j: g['at'] = round(j * piece - .3, 2)
             if j < n - 1: g['out'] = round((j + 1) * piece - .25, 2)
             bg.append(g)
     elif isinstance(bg, str): bg = BGV(bg, need=whole, b=.95, sat=1.0, zoom=[1.0, 1.08])
+    elif isinstance(bg, list) and all(isinstance(x, str) for x in bg):   # [real photo, 'v:footage']: the photograph first, the footage for the second half
+        mid = round(whole * .5, 2); a = BGV(bg[0], need=mid, b=.95, sat=1.0, zoom=[1.0, 1.06]); a['out'] = mid - .25
+        b2 = BGV(bg[1], need=whole - mid + .5, b=.95, sat=1.0, zoom=[1.04, 1.0]); b2['at'] = mid - .3; bg = [a, b2]
     dev.setdefault('at', 0)
     if isinstance(pre, str): dev['pre'] = pre; pre = .25
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=bg, els=[Z(k, **dev)])
@@ -185,7 +196,7 @@ P3 = era(1) + [
  D('end', ['p3_07'], 'tr_slain', cues={'e': 'The end of'}, text='The End of Terraria', s=150, col='#fff', at=['e', -.3], lead='A week later, one gaming magazine ran a feature', sub='Headline, CGMagazine, 1 March 2012', veil=.6),
  D('ninem', ['p3_08'], 'tr_hearts', top='February 2012', rows=[{'label': 'Terraria is', 'n': 12, 'per': 12, 'fill': 9, 'value': '9 months old', 'at': .3, 'dur': 1.3}], note='One heart, one month'),
  FT('c505', ['p3_09'], 'y_cont@70', label='September 2012', sub='505 Games announces Terraria for consoles', cues={'s': 'September'}, labAt=['s', -.3], fallback='s_13', back='u13_012'),
- DV('engine', ['p3_10'], 'y_con@28', 'tr_craft', cues={'d': 'Dutch', 'e': 'Engine'}, top='The console ports', ings=[{'icon': 'pc', 'label': 'Terraria\non PC', 'at': .3}, {'icon': 'gear', 'label': 'Engine Software\nNetherlands', 'at': ['d', -.2]}], res={'icon': 'pad', 'label': 'Terraria\non consoles', 'at': ['e', .9]}),
+ DV('engine', ['p3_10'], 'y_con@24', 'tr_craft', cues={'d': 'Dutch', 'e': 'Engine'}, top='The console ports', ings=[{'icon': 'pc', 'label': 'Terraria\non PC', 'at': .3}, {'icon': 'gear', 'label': 'Engine Software\nNetherlands', 'at': ['d', -.2]}], res={'icon': 'pad', 'label': 'Terraria\non consoles', 'at': ['e', .9]}),
  D('return', ['p3_11'], 'tr_sky', cues={'j': 'January', 't': 'Two days'}, days=2, per=1.0, runAt=['t', -.4], top='January 2013: a hint that he might return', label='An update is confirmed', sub='Two days later', subAt=['t', 0], W={'seed': 6}),
  FT('ask', ['p3_12'], 'y_launch@198', label='He asked the community what they wanted in it', ls=50, fallback='t12_008', back='u13_087'),
  D('first', ['p3_13'], 'tr_dig', top='The first ending: less than a year', sp=8, W={'seed': 5}, post=1.5, items=[{'label': 'Feb 2012', 'sub': 'Development ends', 'at': .5}, {'label': 'Sep 2012', 'sub': 'Consoles announced', 'at': 1.8}, {'label': 'Jan 2013', 'sub': 'Development resumes', 'c': '#6fe06a', 'at': 3.1}]),
@@ -195,16 +206,16 @@ P4 = era(2) + [
  CP(4, 'Everywhere', 'How far can a living-room game travel?', 'u13_037'),
  P('ps3', ['p4_01'], 'ps3', label='PlayStation 3', sub='26 March 2013, North America', cues={'p': 'PlayStation'}, labAt=['p', -.3], b=.92),
  P('x360', ['p4_02'], pic('x360', 't12_026'), label='Xbox 360', sub='27 March 2013, through Xbox Live Arcade', b=.92),
- DV('coop', ['p4_03'], 'y_con@44', 'tr_tip', cues={'s': 'share one', 'o': 'one sofa'}, name='Console edition', icon='pad', nc='#6fd6e8', lines=[{'t': 'Something the PC game did not have', 'at': .6}, {'t': 'Players share one screen', 'c': YEL, 'at': ['s', -.2]}]),
- D('mobile', ['p4_04'], 'tr_craft', bg='v:y_mob@22', cues={'f': 'Five Oh', 'c': 'Code Glue', 'm': 'mobile version'}, top='May 2013', ings=[{'icon': 'coin', 'label': '505 Games', 'at': ['f', -.2]}, {'icon': 'gear', 'label': 'Codeglue\nNetherlands', 'at': ['c', -.4]}], res={'icon': 'phone', 'label': 'Terraria\non mobile', 'at': ['c', .7]}),
- D('phones', ['p4_05', 'p4_05b'], 'tr_hotbar', bg='v:y_mob@12', cues={'i': 'iPhone', 'a': 'Android', 'w': 'Windows Phone'}, gaps=[.4], top='Mobile', s=170,
+ D('coop', ['p4_03'], 'tr_tip', bg=['x360c', 'v:y_con@46'], cues={'s': 'share one', 'o': 'one sofa'}, name='Console edition', icon='pad', nc='#6fd6e8', lines=[{'t': 'Something the PC game did not have', 'at': .6}, {'t': 'Players share one screen', 'c': YEL, 'at': ['s', -.2]}]),
+ D('mobile', ['p4_04'], 'tr_craft', bg=['ipad', 'v:y_mob@22'], cues={'f': 'Five Oh', 'c': 'Code Glue', 'm': 'mobile version'}, top='May 2013', ings=[{'icon': 'coin', 'label': '505 Games', 'at': ['f', -.2]}, {'icon': 'gear', 'label': 'Codeglue\nNetherlands', 'at': ['c', -.4]}], res={'icon': 'phone', 'label': 'Terraria\non mobile', 'at': ['c', .7]}),
+ D('phones', ['p4_05', 'p4_05b'], 'tr_hotbar', bg=['galaxy', 'v:y_mob@12'], cues={'i': 'iPhone', 'a': 'Android', 'w': 'Windows Phone'}, gaps=[.4], top='Mobile', s=170,
    items=[{'icon': 'phone', 'label': 'iPhone', 'sub': '29 August 2013', 'at': ['i', -.2]}, {'icon': 'phone', 'tint': '#4caf3a', 'label': 'Android', 'sub': '13 September 2013', 'at': ['a', -.2]}, {'icon': 'phone', 'tint': '#a05bd6', 'label': 'Windows Phone', 'sub': 'September 2014', 'at': ['w', -.3]}]),
  P('v12', ['p4_06'], 't12_039', label='Version 1.2', sub='October 2013', cues={'v': 'Version one'}, labAt=['v', -.3], zoom=[1.0, 1.05], b=1.0),
  D('two', ['p4_07'], 'tr_create', cues={'s': 'sequel', 't': 'Terraria two'}, name='Terraria 2', nameAt=['t', -.3], nameDur=.7, night=.7, foot='Hinted at in October 2013', post=1.1),
- D('more', ['p4_08'], 'tr_hotbar', bg='v:y_vita@26', cues={'v': 'Vita', 'p': 'PlayStation 4', 'x': 'Xbox One'}, top='Platforms',
+ D('more', ['p4_08'], 'tr_hotbar', bg=['xone', 'v:y_vita@26'], cues={'v': 'Vita', 'p': 'PlayStation 4', 'x': 'Xbox One'}, top='Platforms',
    items=PLAT + [{'icon': 'pad', 'tint': '#4a7dff', 'label': 'PlayStation Vita', 'sub': 'December 2013', 'at': ['v', -.4]}, {'icon': 'pad', 'tint': '#a05bd6', 'label': 'PlayStation 4', 'sub': 'November 2014', 'at': ['p', -.2]}, {'icon': 'pad', 'tint': '#f2c230', 'label': 'Xbox One', 'sub': 'November 2014', 'at': ['x', -.2]}]),
- FT('c12', ['p4_08b'], 'y_con@94', label='2014', sub='Version 1.2 reaches consoles and mobile', fallback='ps4'),
- D('japan', ['p4_09'], 'tr_tip', bg='v:y_vita@14', cues={'s': 'Spike'}, name='Japan', icon='flag', nc='#ff6b6b', lines=[{'t': 'Localised by Spike Chunsoft', 'at': ['s', -.2]}]),
+ P('c12', ['p4_08b'], 'ps4', label='2014', sub='Version 1.2 reaches consoles and mobile', b=.92),
+ D('japan', ['p4_09'], 'tr_tip', bg=['ps3b', 'v:y_vita@14'], cues={'s': 'Spike'}, name='Japan', icon='flag', nc='#ff6b6b', lines=[{'t': 'Localised by Spike Chunsoft', 'at': ['s', -.2]}]),
  B('nin', ['p4_10'], pre=.2, post=.7, flat=True, cues={'w': 'the Wii', 's': 'in June'},
    els=[ph(pic('n3ds', 'vita'), 0, label='Nintendo 3DS' if have('n3ds') else 'Handhelds', sub='December 2015' if have('n3ds') else 'PlayStation Vita, then Nintendo 3DS', b=.92, sat=1.0, vig=.4, out=['w', -.1])] +
         ([ph('wiiu', ['w', -.2], label='Wii U', sub='June 2016', b=.92, sat=1.0, vig=.4, out=['s', -.1])] if have('wiiu') else []) + [ph('switch', ['s', -.2], label='Nintendo Switch', sub='27 June 2019', b=.92, sat=1.0, vig=.4)]),
@@ -273,8 +284,8 @@ P7 = era(3) + [
  D('canc', ['p7_07'], 'tr_boss', bg='stadia2', cues={'c': 'cancelled', 'n': 'no longer'}, name='Terraria for Stadia', max=100, **{'from': 100}, unit='%', steps=[{'at': ['c', -.5], 'to': 0, 'dur': .9}], dead='Cancelled', deadAt=['c', .1], sub='No more support for any Google platform', subAt=['n', -.2], night=.95, post=1.0),
  D('liab', ['p7_08'], 'tr_slain', cues={'d': 'Doing'}, text='"Doing business with you\nis a liability."', s=112, col='#fff', at=['d', -.2], lead='He added one more line', sub="Terraria's creator, to Google, 8 February 2021", post=1.4),
  D('restored', ['p7_09'], 'tr_chat', cues={'r': 'reported', 'g': 'Google restored'}, night=.5, dusk=.5, lines=[{'t': 'Reported around the world', 'at': ['r', -.5]}, {'t': 'Google restores the accounts', 'c': GRN, 's': 84, 'at': ['g', -.1]}]),
- D('backon', ['p7_10'], 'tr_boss', bg='v:y_stadia@56', cues={'b': 'back on', 'h': 'hard work'}, name='Terraria for Stadia', max=100, unit='%', steps=[{'at': ['b', -.3], 'to': 100, 'dur': 1.3}], top='Later that month', sub='Back on, with credit to the Stadia team and 505 Games', subAt=['h', -.3], col='#6fe06a', night=.2),
- FT('out', ['p7_11'], 'y_stadia@66', label='18 March 2021', sub='Terraria comes out on Stadia'),
+ D('backon', ['p7_10'], 'tr_boss', bg=['stadia', 'v:y_stadia@58'], cues={'b': 'back on', 'h': 'hard work'}, name='Terraria for Stadia', max=100, unit='%', steps=[{'at': ['b', -.3], 'to': 100, 'dur': 1.3}], top='Later that month', sub='Back on, with credit to the Stadia team and 505 Games', subAt=['h', -.3], col='#6fe06a', night=.2),
+ FT('out', ['p7_11'], 'y_stadia@68', label='18 March 2021', sub='Terraria comes out on Stadia'),
  D('shut', ['p7_12'], 'tr_boss', bg='stadia3', cues={'s': 'shutting down', 'c': 'closed'}, name='Google Stadia', max=100, **{'from': 100}, unit='%', steps=[{'at': ['s', -.3], 'to': 0, 'dur': 1.6}], top='September 2022', dead='Closed, January 2023', deadAt=['c', -.2], night=.95, post=1.2),
  P('outlived', ['p7_13'], 'u14_040', label='Terraria had outlived a platform', post=1.0),
  D('workshop', ['p7_14'], 'tr_hotbar', cues={'w': 'worlds', 'c': 'characters', 't': 'texture'}, top='Steam Workshop, March 2021', s=180, items=[{'icon': 'globe', 'label': 'Worlds', 'at': ['w', -.1]}, {'icon': 'shield', 'label': 'Characters', 'at': ['c', -.1]}, {'icon': 'gem', 'label': 'Texture packs', 'at': ['t', -.1]}]),
