@@ -9,7 +9,7 @@ else:
     from PIL import Image
     Image.MAX_IMAGE_PIXELS = None
     pj = f'{ROOT}/h1/photos.json'; P = json.load(open(pj)) if os.path.exists(pj) else {}
-    os.makedirs(f'{ROOT}/rm/public/a/photos', exist_ok=True); os.makedirs(f'{ROOT}/rm/public/a/sp', exist_ok=True); TMP = os.environ.get('FK_TMP', '/dev/shm/tg/royale/tmp'); os.makedirs(TMP, exist_ok=True)
+    os.makedirs(f'{ROOT}/rm/public/a/photos', exist_ok=True); os.makedirs(f'{ROOT}/rm/public/a/sp', exist_ok=True); TMP = os.environ.get('FK_TMP', f'{ROOT}/dl_tmp'); os.makedirs(TMP, exist_ok=True)
     specs = sys.argv[2:] if sys.argv[1] == 'get' else [l.rstrip('\n') for l in open(sys.argv[2]) if '=' in l and not l.startswith('#')]
     import concurrent.futures as cf
     def one(spec):

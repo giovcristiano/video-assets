@@ -38,7 +38,7 @@ P1 = [
    els=[P('ls_bone', 0, pos='50% 40%'), P('hqclarion', ['bafta', -.9]), P('p_paananen', ['ilkka', -.3], pos='50% 22%', label='Ilkka Paananen', sub='Chief executive of Supercell', labAt=['ilkka', 0])]),
  B('quote', ['p1_04'], cues={'some': 'somebody', 'me': 'probably me', 'never': 'will never work', 'leave': 'leave it'},
    els=[P('p_paananen11', 0, pos='50% 28%', b=.55),
-        Z('cr_emote', at=.2, veil=.2, items=[{'k': 's_em_nope', 'x': 150, 'y': 250, 's': 280, 'name': 'Ilkka Paananen, BAFTA lecture', 'text': '"Somebody, probably me, said:\nthis real-time PvP will never work,\nso let\'s just leave it."', 'typed': 5.2, 'ts': 54, 'tw': 1100, 'at': ['some', -.3]}])]),
+        Z('cr_emote', at=.2, veil=.2, items=[{'k': 's_em_nope', 'x': 150, 'y': 250, 's': 280, 'name': 'Ilkka Paananen, BAFTA lecture', 'text': '"Somebody, probably me, said:\nthis real time PvP will never work,\nso let\'s just leave it."', 'typed': 5.2, 'ts': 54, 'tw': 1100, 'at': ['some', -.3]}])]),
  B('coc', ['p1_05'], cues={'left': 'left it', 'built': 'built Clash', 'away': 'away'},
    els=[P('ka_forbidden', 0), P('ka_tower5', ['built', -.2], zoom=[1.08, 1.0])]),
  B('rich', ['p1_06'], cues={'rich': 'rich', 'three': 'three games', 'n': '2.3 billion'},
@@ -105,7 +105,7 @@ P2 = [
 # ---------------------------------------------------------------- 3: A Billion Dollars
 _PART = 3
 P3 = [
- CH(3, 'A Billion Dollars', 'How much can a three-minute\ngame earn in a year?', sp='s_a_royal', tone='gold'),
+ CH(3, 'A Billion Dollars', 'How much can a three minute\ngame earn in a year?', sp='s_a_royal', tone='gold'),
  B('est', ['p3_01'], pre=.4, enter='fade', cues={'pub': 'does not publish', 'est': 'estimates', 'am': 'AppMagic', 'st': 'Sensor Tower'},
    els=[P('hq', 0), P('statue2', ['est', -.3]),
         Z('cr_board', at=['am', -.5], title='Where the numbers come from', top='Estimates of player spending, not company accounts', w=1100, rows=[{'icon': 'coin', 'name': 'AppMagic', 'sub': 'Analyst firm', 'at': ['am', -.2]}, {'icon': 'coin', 'name': 'Sensor Tower', 'sub': 'Analyst firm', 'at': ['st', -.2]}])]),
@@ -114,7 +114,7 @@ P3 = [
         Z('cr_chest', at=['n', -1.0], title='Player spending, 2016', one={'k': 's_ch_giant', 'open': 's_ch_gianto', 'at': ['n', -.9], 'shakeAt': ['n', -.7], 'openAt': ['n', -.15], 'y': 150, 'w': 380, 'items': [{'top': 'March, its first month', 'pre': '$', 'to': 151, 'unit': 'M', 'c': 'gold', 's': 120, 'dur': .9}, {'top': 'April', 'pre': '$', 'to': 99, 'unit': 'M', 's': 120, 'dur': .8, 'at': ['n2', -.2]}]})]),
  B('billion', ['p3_04', 'p3_05'], cues={'st': 'Sensor Tower', 'n': '1 billion', 'yr': 'less than a year', 'el': 'eleven months', 'five': 'five times'},
    els=[P('ka_bottle', 0),
-        Z('cr_towers', at=['st', -.2], title='Gross revenue, first eleven months', top='Sensor Tower estimate', H=440, bw=200, items=[{'label': 'Clash of Clans', 'sub': 'Its own first 11 months', 'frac': .2, 'val': '1x', 'c': 'grey', 'at': ['el', .3]}, {'label': 'Clash Royale', 'sub': 'Over $1 billion in under a year', 'frac': 1, 'val': 'About 5x', 'c': 'gold', 'at': ['five', -.3], 'hl': ['five', 0], 'dur': 1.3}],
+        Z('cr_towers', at=['st', -.2], title='Gross revenue, first eleven months', top='Sensor Tower estimate', H=440, bw=200, items=[{'label': 'Clash of Clans', 'sub': 'Its own first 11 months', 'frac': .2, 'val': '', 'c': 'grey', 'at': ['el', .3]}, {'label': 'Clash Royale', 'sub': 'Over $1 billion in under a year', 'frac': 1, 'val': 'About 5x', 'c': 'gold', 'at': ['five', -.3], 'hl': ['five', 0], 'dur': 1.3}],
           big={'at': ['n', -.3], 'text': '$1B', 's': 200, 'y': 330, 'sub': 'In less than a year', 'out': ['el', -.2], 'x': 1500})]),
  B('tencent', ['p3_06', 'p3_07'], cues={'d': '21st of June', 'tc': 'Tencent', 'p': '84.3 percent', 'price': '8.6 billion', 'four': 'four games', 'v': '10.2 billion'},
    els=[P('shenzhen', 0), P('tencent', ['tc', -.3]),

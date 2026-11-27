@@ -1,7 +1,7 @@
 """Preview fan-kit assets as a labelled contact sheet.   python h1/fkprev.py <out.jpg> '<regex>' [exclude] [max]"""
 import json, re, sys, os, subprocess, concurrent.futures as cf
 from PIL import Image, ImageDraw
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); A = json.load(open(f'{ROOT}/h1/fankit_raw.json')); TMP = '/dev/shm/tg/royale/prev'; os.makedirs(TMP, exist_ok=True)
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); A = json.load(open(f'{ROOT}/h1/fankit_raw.json')); TMP = os.environ.get('FK_PREV', '/dev/shm/tg/royale/prev'); os.makedirs(TMP, exist_ok=True)
 out, p = sys.argv[1], sys.argv[2]; ex = sys.argv[3] if len(sys.argv) > 3 and sys.argv[3] != '-' else None; mx = int(sys.argv[4]) if len(sys.argv) > 4 else 48
 seen = set(); r = []
 for x in A:

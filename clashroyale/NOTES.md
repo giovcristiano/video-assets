@@ -16,3 +16,37 @@
 - **Commands (on a render box):** `python script/script.py`; `python h1/vv_build.py vincent ...`; `sh h1/mkbuild.sh; H1_VOICE=vincent python h1/build.py` (all parts; also checks every picture exists and is wide enough, and prints the picture count per part); `python h1/sheet.py <part>` (one still per scene as a contact sheet); `PAR=8 CONC=8 CRF=20 X264=medium bash h1/final.sh` (mixes, renders 600-frame chunks, joins, masters, prints chapter times); `bash h1/verify.sh <film> <dir>`. Paths in `h1/final.sh`: `VENV`, `VIDEO_ASSETS` (a folder holding `assets/sfx`, the Mixkit effects listed in `v6/sfx_index.json` with their download addresses), `RB_BUNDLE`.
 - **Box rules:** rented, shared, no logins on it; work under `/workspace/tg/royale` with `rm/out` linked to `/dev/shm/tg/royale/out`; pictures are fetched on the box. Wikimedia throttles this project's client name hard when several films fetch at once (most of an hour was spent waiting): one API call per minute works, originals under 2,560 px sometimes fail and succeed on a later pass.
 - **Traps met:** a device prop named `k` collides with the element kind (`cr_card` takes `card=`); stills at 80 percent of a scene hide what lands on the last word; a device or picture that opens a scene must not fade in from black (`fin0`, and `fade=.01` on a scene's first picture).
+
+## State at 09:45 UTC, 27 November 2026: NOT RENDERED YET
+The first render box disappeared (with the scratch folder on the Mac) before the final render. Nothing paid for was lost: the twelve narration takes and the four music beds are in this folder. What has to be made again is all free and scripted.
+
+- **Done and in this folder:** research and fact file, script, narration (12 takes), music (4 raw beds), the device file `rm/src/royale.jsx`, every scene (`h1/build_a.py`, `build_b.py`, `build_c.py`), the mixer plan, the fetch lists (`h1/fk_list.txt`: 303 fan-kit assets; `h1/commons_list.txt`: 65 Commons photographs, every picture a scene uses is in one of the two).
+- **Seen before the box went:** every device on scene sheets for all ten parts (one still per scene), one 600-frame test chunk of chapter 2 (12.96 frames a second at CONC=8, so about 8 minutes for the film at PAR=8), a test mix of the cold open, the first 32 Commons photographs, and the picture sheets for the cold open and chapter 1.
+- **Lost with the box, to be made again by `bash h1/box_setup.sh`:** the fetched pictures and their credits file (`h1/photos.json` is empty on purpose until the fetch scripts fill it), the blurred arena copies, the sound effects, the filtered music copies, the cut narration lines and word times.
+- **Never done:** the picture sheets for chapters 2 to 9 with the real photographs in place (18 of the 65 Commons photographs had not arrived, so those frames have never been seen: `crl23 crl24b devcom devcom3 fnatic gdc iphone6s2 jatkasaari koeln koeln2 p_bolton p_light p_mrbeast pcsetup r6 shrine twitchbooth twitchbooth2`), the final render, the checks, delivery.
+- **Count at the last build (19:27, 35,025 frames expected):** 133 full-frame real pictures: 112 with nothing on top, 12 with a small caption, 9 behind an emote bubble; 82 different pictures. Per part (clean, captioned, behind a bubble): cold open 3/1/2, ch1 15/1/1, ch2 6/0/0, ch3 12/0/0, ch4 19/2/0, ch5 9/0/0, ch6 10/0/2, ch7 11/2/1, ch8 14/1/1, ch9 13/5/2. Chapter 2 is the thinnest (it is mostly the arena running); add pictures there if Gio wants more.
+
+### Exactly what the next box has to do
+```
+# on the Mac (no credentials ever go on the box): copy this folder up, without node_modules
+rsync -az --exclude node_modules -e "ssh -i ~/.ssh/<key> -p <port>" clashroyale/ root@<box>:/workspace/tg/royale_src/
+# on the box
+cp -a /workspace/tg/tpl /workspace/tg/royale && rsync -a /workspace/tg/royale_src/ /workspace/tg/royale/ && rm -rf /workspace/tg/royale_src
+cd /workspace/tg/royale && rm -rf rm/out rm/src/coc.jsx && mkdir -p /dev/shm/tg/royale/out && ln -s /dev/shm/tg/royale/out rm/out
+bash h1/box_setup.sh 2>&1 | tee /dev/shm/tg/royale/setup.log        # fan kit, effects, music filter, narration cut, Commons, scenes
+# look before rendering (copy the sheets to the Mac and read them)
+. /workspace/tg/venv/bin/activate; . /opt/nvm/nvm.sh; export H1_VOICE=vincent CR_TMP=/dev/shm/tg/royale
+python h1/photosheet.py /dev/shm/tg/royale/ph_commons.jpg commons      # every Commons photograph: drop any that is wrong, dark, or shows a name or a face nobody names
+for n in 0 1 2 3 4 5 6 7 8 9; do python h1/picsheet.py $n; python h1/sheet.py $n; done     # pics_p<n>.jpg (every picture in place), sheet_p<n>.jpg (every scene)
+# render, master, check
+PAR=8 CONC=8 CRF=20 X264=medium bash h1/final.sh                     # -> rm/out/The_Entire_Story_of_Clash_Royale_1080p.mp4, prints chapter times
+bash h1/verify.sh rm/out/The_Entire_Story_of_Clash_Royale_1080p.mp4 /dev/shm/tg/royale/verify     # frames, decode errors, loudness, black, 5-second contact sheets, sha256
+ffmpeg -i rm/out/The_Entire_Story_of_Clash_Royale_1080p.mp4 -vf scale=1280:720 -c:v libx264 -preset slow -b:v 150k -maxrate 190k -bufsize 400k -c:a aac -b:a 48k -movflags +faststart rm/out/Clash_Royale_full_preview.mp4   # must come out under 30 MB
+```
+Then copy both files to `Desktop/FINALLY/TROPICGAMES HANDOFF FINAL/`, compare sha256 with the box, push `h1/photos.json` (the credits) and any scene fixes here, and delete `/workspace/tg/royale` and `/dev/shm/tg/royale`.
+
+- If a Commons photograph will not come (the list was chosen from search results; five failed on their first tries and were still being retried when the box went): run `bash h1/commons_all.sh` again, or replace its key in the scene files with another picture. `h1/build.py` prints "MISSING PHOTOS" and substitutes `ka_evergreen` so a build never breaks; nothing with that warning may be rendered for delivery.
+- Things to look for on the sheets, not yet checked: the crops of the portrait loading screens (`pos=` on each `P(...)`), the eighteen unseen photographs above, `cr_pass` in the last chapter, and the last card (label, notice line).
+
+### ElevenLabs
+Total used by this film: **25,694 credits** (narration 15,494 + music 10,200), all on 27 November before Gio's rule that every paid generation is asked for first. Nothing else needs generating. Any new generation (a re-take, another bed) must be priced with `estimate_only` and put to Gio before it runs.

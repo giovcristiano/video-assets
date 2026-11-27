@@ -104,7 +104,7 @@ P9 = [
    els=[P('shanghai', 0), P('shanghai2', ['sh', -.2]),
         Z('cr_result', at=['won', -.5], title='World Finals 2026', top='Shanghai, November 2026', crowns=[['won', -.2], ['four', -.3], ['four', -.1]], who='Mohamed Light', sub='Champion again: a fourth title', subAt=['four', -.3], rows=[{'icon': 'coin', 'label': 'Prize', 'pre': '$', 'to': 200000, 'at': ['n', -.4], 'dur': .9}])]),
  B('s89', ['p9_18'], cues={'new': 'new season', 'n': 'eighty-ninth'},
-   els=[P('ls_comp', 0, pos='50% 34%', zoom=[1.1, 1.0], label='A new season', sub='The eighty-ninth', labAt=['new', -.2], subAt=['n', -.2])]),
+   els=[P('ls_comp', 0, pos='50% 34%', zoom=[1.1, 1.0], label='A new season', sub='The 89th', labAt=['new', -.2], subAt=['n', -.2])]),
  B('still', ['p9_19'], cues={'ten': 'Ten years', 'three': 'three minutes', 'tw': 'still three', 'el': 'stops at ten'},
    els=[ARENA(at=0, zoom=[1.0, 1.07], clock={'from': 180, 'at': 0}, elixir={'at': 0, 'start': 6.5, 'rate': .9}, names=['Opponent', 'You'], tips=[{'text': 'Still three minutes', 'x': 1560, 'y': 200, 'at': ['three', -.4], 'tail': 'up', 'w': 460, 'out': ['tw', -.3]}, {'text': 'Still three towers', 'x': 960, 'y': 380, 'at': ['tw', -.3], 'w': 460, 'out': ['el', -.5]}, {'text': 'Elixir still stops at 10', 'x': 1050, 'y': 900, 'at': ['el', -.4], 'w': 520}])]),
  B('around', ['p9_20'], cues={'ar': 'around the match', 'wait': 'wait for', 'pay': 'pay for', 'climb': 'How far'},
