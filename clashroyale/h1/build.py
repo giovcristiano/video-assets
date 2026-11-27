@@ -155,8 +155,7 @@ P3 = [
    els=[P('ka_gems', 0, zoom=[1.08, 1.0]),
         Z('cr_chest', at=['n', -1.0], title='Player spending, 2016', one={'k': 's_ch_giant', 'open': 's_ch_gianto', 'at': ['n', -.9], 'shakeAt': ['n', -.7], 'openAt': ['n', -.15], 'y': 150, 'w': 380, 'items': [{'top': 'March, its first month', 'pre': '$', 'to': 151, 'unit': 'M', 'c': 'gold', 's': 120, 'dur': .9}, {'top': 'April', 'pre': '$', 'to': 99, 'unit': 'M', 's': 120, 'dur': .8, 'at': ['n2', -.2]}]})]),
  B('billion', ['p3_04', 'p3_05'], cues={'st': 'Sensor Tower', 'n': '1 billion', 'yr': 'less than a year', 'el': 'eleven months', 'five': 'five times'},
-   els=[P('ka_bottle', 0),
-        Z('cr_towers', at=['st', -.2], title='Gross revenue, first eleven months', top='Sensor Tower estimate', H=440, bw=200, items=[{'label': 'Clash of Clans', 'sub': 'Its own first 11 months', 'frac': .2, 'val': '', 'c': 'grey', 'at': ['el', .3]}, {'label': 'Clash Royale', 'sub': 'Over $1 billion in under a year', 'frac': 1, 'val': 'About 5x', 'c': 'gold', 'at': ['five', -.3], 'hl': ['five', 0], 'dur': 1.3}],
+   els=[Z('cr_towers', at=0, title='Gross revenue, first eleven months', top='Sensor Tower estimate', H=440, bw=200, items=[{'label': 'Clash of Clans', 'sub': 'Its own first 11 months', 'frac': .2, 'val': '', 'c': 'grey', 'at': ['el', .3]}, {'label': 'Clash Royale', 'sub': 'Over $1 billion in under a year', 'frac': 1, 'val': 'About 5x', 'c': 'gold', 'at': ['five', -.3], 'hl': ['five', 0], 'dur': 1.3}],
           big={'at': ['n', -.3], 'text': '$1B', 's': 200, 'y': 330, 'sub': 'In less than a year', 'out': ['el', -.2], 'x': 1500})]),
  B('tencent', ['p3_06', 'p3_07'], cues={'d': '21st of June', 'tc': 'Tencent', 'p': '84.3 percent', 'price': '8.6 billion', 'four': 'four games', 'v': '10.2 billion'},
    els=[P('shenzhen', 0), P('tencent', ['tc', -.3]),
@@ -174,7 +173,7 @@ P3 = [
         P('ls_xmas', L('p3_12', -.2), pos='50% 40%', zoom=[1.02, 1.1]),
         Z('cr_chest', at=['n2', -.9], title='December 2017', one={'k': 's_ch_magic', 'at': ['n2', -.8], 'shakeAt': ['n2', -.6], 'openAt': ['n2', -.15], 'w': 360, 'y': 170, 'items': [{'pre': '$', 'to': 80, 'unit': 'M', 'c': 'purple', 's': 130, 'dur': .7, 'top': 'In one month', 'sub': 'Not matched for more than seven years', 'w': 760}]})]),
  B('sport', ['p3_14'], post=.9, cues={'money': 'money came in', 'else': 'something else', 'sport': 'A sport'},
-   els=[P('crl', 0, zoom=[1.02, 1.1]), P('dreamhack2', ['sport', -.4])]),
+   els=[P('crl', 0, zoom=[1.02, 1.1], what='Clash Royale League World Finals stage, 2024'), P('twitchcon', ['sport', -.4], what='TwitchCon, 2016')]),
 ]
 # ---------------------------------------------------------------- 4: The Crown
 _PART = 4
@@ -192,7 +191,7 @@ P4 = [
    els=[P('olympicpark', 0), P('copperbox', ['d', -.2]), P('copperbox_in', ['cb', -.1]), P('copperbox2', ['op', -.4])]),
  B('winner', ['p4_06'], cues={'w': 'winner', 'six': 'sixteen years', 'mx': 'Mexico', 'n': '150,000'},
    els=[P('mexico', 0),
-        Z('cr_result', at=['six', -.4], title='World Champion', top='London, 3 December 2017', crowns=[['six', -.1], ['mx', -.2], ['n', -.3]], who='16 years old, from Mexico', subAt=['six', 0], rows=[{'icon': 'coin', 'label': 'Prize', 'pre': '$', 'to': 150000, 'at': ['n', -.3], 'dur': 1.0}])]),
+        Z('cr_result', at=['mx', -.4], title='World Champion', top='London, 3 December 2017', crowns=[['mx', -.1], ['mx', .15], ['n', -.3]], who='16 years old, from Mexico', subAt=['mx', -.1], rows=[{'icon': 'coin', 'label': 'Prize', 'pre': '$', 'to': 150000, 'at': ['n', -.3], 'dur': 1.0}])]),
  B('crl', ['p4_07'], cues={'crl': 'Clash Royale League', 'not': 'Not single', 'teams': 'Teams'},
    els=[P('crl', 0, zoom=[1.0, 1.06], what='Clash Royale League World Finals stage, 2024', label='The Clash Royale League', sub='Launched in 2018', labAt=['crl', -.3]), P('crl23', ['teams', -.5], what='Clash Royale League World Finals, 2023')]),
  B('qual', ['p4_08'], cues={'n': '25 million', 'few': 'Fewer than 7,000'},
@@ -204,9 +203,9 @@ P4 = [
    els=[P('tokyo', 0), P('makuhari', ['d', -.3]),
         Z('cr_result', at=['pool', -.6], title='World Finals 2018', top='Tokyo, 1 December 2018', crowns=[['nova', -.2], ['nova', 0], ['nova', .2]], who='Nova Esports, from China', subAt=['nova', -.2], rows=[{'icon': 'coin', 'label': 'Prize pool', 'text': '$1 million', 'at': ['pool', -.3]}])]),
  B('la', ['p4_12'], cues={'la': 'Los Angeles', 'tl': 'Team Liquid'},
-   els=[P('la', 0), P('shrine', ['la', .5]), Z('cr_board', at=['tl', -.6], title='World champions', w=1100, rows=[{'sp': 's_kl1', 'name': 'Nova Esports', 'sub': 'Tokyo', 'val': '2018', 'at': ['tl', -.5]}, {'sp': 's_kl5', 'name': 'Team Liquid', 'sub': 'Los Angeles', 'val': '2019', 'at': ['tl', -.2], 'hl': ['tl', 0]}])]),
+   els=[P('la', 0), P('shrine', ['la', -.7], what='The Shrine Auditorium, Los Angeles'), Z('cr_board', at=['tl', -.15], title='World champions', w=1100, rows=[{'sp': 's_kl1', 'name': 'Nova Esports', 'sub': 'Tokyo', 'val': '2018', 'at': ['tl', -.1]}, {'sp': 's_kl5', 'name': 'Team Liquid', 'sub': 'Los Angeles', 'val': '2019', 'at': ['tl', .15], 'hl': ['tl', .4]}])]),
  B('shrink', ['p4_13'], cues={'fut': 'future', 'but': 'But the game', 'shr': 'shrinking'},
-   els=[P('dreamhack3', 0), ARENA(at=['but', -.3], hand=None, next=None, hud=False, dim=.25, tw={'bk': {'hp': 'The game', 'frac': 1, 'hitAt': ['but', 0], 'hitTo': .35, 'hitDur': 3}, 'bl': {'hp': False}, 'br': {'hp': False}}, tips=[{'text': 'Already shrinking', 'x': 960, 'y': 250, 'at': ['shr', -.5], 'tail': None}])]),
+   els=[P('makuhari3', 0, what='Makuhari Messe, where the first world final was held'), ARENA(at=['but', -.3], hand=None, next=None, hud=False, dim=.25, tw={'bk': {'hp': 'The game', 'frac': 1, 'hitAt': ['but', 0], 'hitTo': .35, 'hitDur': 3}, 'bl': {'hp': False}, 'br': {'hp': False}}, tips=[{'text': 'Already shrinking', 'x': 960, 'y': 250, 'at': ['shr', -.5], 'tail': None}])]),
  B('single', ['p4_14'], cues={'y': '2021', 'drop': 'dropped', 'back': 'single players'},
    els=[Z('cr_vs', at=0, foundAt=.2, title='2021: the league drops its teams', left={'name': 'One player', 'sp': 's_tk_b', 'sw': 230}, right={'name': 'One player', 'sp': 's_tk_r', 'sw': 230}, foot='Back to single players', footAt=['back', -.4])]),
  B('light', ['p4_15'], post=.9, cues={'y': '2022', 'hel': 'Helsinki', 'teen': 'teenager', 'eg': 'Egypt', 'name': 'Mohamed Light', 'rem': 'Remember'},
@@ -271,9 +270,9 @@ P6 = [
    els=[P('ls_books', 0, pos='50% 40%'),
         Z('cr_result', at=['ufl', -.4], win=False, title='An Update for Losers', top='March 2023', who='What players noticed', sub='was what it took away', subAt=['took', -1.2])]),
  B('2v2', ['p6_11'], cues={'two': 'two-versus-two', 'cr': 'crowns', 'ch': 'chests'},
-   els=[P('ka_king47', 0), Z('cr_board', at=['cr', -1.6], title='Two versus two', top='Rewards, after the update', w=1150, rows=[{'icon': 'crown', 'name': 'Crowns', 'at': ['cr', -1.3], 'strike': ['cr', -.2], 'val': 'Gone', 'valAt': ['cr', 0], 'vc': '#b02a20'}, {'sp': 's_ch_silver', 'name': 'Chests', 'at': ['cr', -1.1], 'strike': ['ch', -.2], 'val': 'Gone', 'valAt': ['ch', 0], 'vc': '#b02a20'}])]),
+   els=[P('ka_king47', 0), Z('cr_board', at=['cr', -1.2], title='Two versus two', top='Rewards, after the update', w=1150, rows=[{'icon': 'crown', 'name': 'Crowns', 'at': ['cr', -1.0], 'strike': ['cr', -.2], 'val': 'Gone', 'valAt': ['cr', 0], 'vc': '#b02a20'}, {'sp': 's_ch_silver', 'name': 'Chests', 'at': ['cr', -.8], 'strike': ['ch', -.2], 'val': 'Gone', 'valAt': ['ch', 0], 'vc': '#b02a20'}])]),
  B('pass3', ['p6_12'], cues={'split': 'three tiers', 'free': 'free', 'gold': 'gold', 'dia': 'diamond', 'rem': 'Rewards were removed', 'up': 'price went up', 'n': '11.99'},
-   els=[P('ka_gems', 0), Z('cr_pass', at=['split', -.9], title='Pass Royale, March 2023', n=8, lanes=[{'name': 'Free', 'c': 'free', 'at': ['free', -.2], 'items': [{'icon': 'coin'}, {'sp': 's_ch_wood'}, {'icon': 'coin'}, {'sp': 's_wild'}], 'removed': [1, 3, 5, 6], 'removeAt': ['rem', -.2]},
+   els=[P('ka_gems', 0), Z('cr_pass', at=['split', -.2], title='Pass Royale, March 2023', n=8, lanes=[{'name': 'Free', 'c': 'free', 'at': ['free', -.2], 'items': [{'icon': 'coin'}, {'sp': 's_ch_wood'}, {'icon': 'coin'}, {'sp': 's_wild'}], 'removed': [1, 3, 5, 6], 'removeAt': ['rem', -.2]},
         {'name': 'Gold', 'sp': 's_goldpass', 'c': 'gold', 'at': ['gold', -.2], 'items': [{'sp': 's_ch_gold'}, {'icon': 'coin'}, {'sp': 's_wild'}, {'icon': 'gem'}], 'removed': [2, 5], 'removeAt': ['rem', 0]},
         {'name': 'Diamond', 'sp': 's_diapass', 'c': 'diamond', 'at': ['dia', -.2], 'items': [{'sp': 's_ch_legend'}, {'icon': 'gem'}, {'sp': 's_em_laugh'}, {'sp': 's_ch_light'}], 'price': '$11.99', 'note': 'Price up', 'noteAt': ['up', -.2]}])]),
  B('less', ['p6_13'], cues={'pay': 'paying more', 'days': 'Within days', 'disc': 'under discussion'},
@@ -308,7 +307,7 @@ P7 = [
    els=[P('ka_mk', 0, zoom=[1.0, 1.08]),
         Z('cr_shop', at=['mk', .5], title='September 2024', iw=500, ih=600, items=[{'name': 'Mega Knight Evolution', 'ns': 36, 'card': 's_e_mk', 'rar': 'evo', 'qty': 'Earned in a week', 'price': 'Free', 'at': ['mk', .6], 'pressAt': ['free', 0], 'sold': 'Free', 'c': 'purple'}], foot='More returning players stayed', footAt=['ret', -.6])]),
  B('hel24', ['p7_13', 'p7_14'], post=.9, cues={'y': '2024', 'home': 'at home', 'peak': 'peak audience', 'n': '140,000', 'five': 'five times'},
-   els=[P('messukeskus2', 0), P('crl', ['home', .5], zoom=[1.0, 1.07], what='Clash Royale League World Finals, Helsinki, 2024'), P('crl24b', ['peak', -.6], what='After the final, Helsinki, 2024'),
+   els=[P('messukeskus2', 0), P('crl', ['home', .5], zoom=[1.0, 1.07], what='Clash Royale League World Finals, Helsinki, 2024'),
         Z('cr_towers', at=['n', -.6], title='World final: peak audience', H=430, bw=220, items=[{'label': '2024', 'sub': 'Helsinki', 'val': 'About 140,000', 'frac': .2, 'at': ['n', -.4]}, {'label': 'One year later', 'val': 'Almost 5x', 'frac': 1, 'c': 'gold', 'at': ['five', -.4], 'hl': ['five', 0], 'dur': 1.2}])]),
 ]
 # ---------------------------------------------------------------- 8: The Comeback
@@ -318,7 +317,7 @@ P8 = [
  B('song', ['p8_01', 'p8_02'], pre=.4, enter='fade', cues={'love': 'love song', 'feb': 'February 2025', 'val': "Valentine's", 'mb': 'Michael Bolton', 'left': 'had left', 'back': 'come back'},
    els=[P('roses', 0), P('roses2', ['val', -.3]), P('p_bolton', ['mb', -.2], pos='50% 25%', what='Michael Bolton, 2022', label='Michael Bolton', sub='February 2025: a love song for the players who had left', labAt=['mb', 0], subAt=['left', -.6])]),
  B('gift', ['p8_03', 'p8_04'], cues={'gift': 'a gift', 'free': 'free evolution', 'barb': 'Barbarians', 'chief': 'chief executive', 'start': 'start of the explosion'},
-   els=[P('ls_val', 0, pos='50% 40%'), Z('cr_shop', at=['gift', -.5], title="Valentine's Day 2025", tone='pink', iw=500, ih=600, items=[{'name': 'Barbarians Evolution', 'ns': 36, 'card': 's_e_barb', 'rar': 'evo', 'qty': 'A gift', 'price': 'Free', 'at': ['gift', -.2], 'pressAt': ['barb', .3], 'sold': 'Free', 'c': 'pink'}], foot="Supercell's chief executive: the start of the explosion", footAt=['start', -.8])]),
+   els=[P('ls_val', 0, pos='50% 40%'), Z('cr_shop', at=['free', -.4], title="Valentine's Day 2025", tone='pink', iw=500, ih=600, items=[{'name': 'Barbarians Evolution', 'ns': 36, 'card': 's_e_barb', 'rar': 'evo', 'qty': 'A gift', 'price': 'Free', 'at': ['free', -.3], 'pressAt': ['barb', .3], 'sold': 'Free', 'c': 'pink'}], foot="Supercell's chief executive: the start of the explosion", footAt=['start', -.8])]),
  B('timers', ['p8_05'], cues={'took': 'took things away', 'spring': 'spring of 2025', 'rem': 'removed', 'nine': 'nine years', 'four': 'four lucky drops'},
    els=[P('hourglass', 0),
         Z('cr_chest', at=['spring', -.4], title='Spring 2025: the chest timers', slots=[{'k': 's_ch_silver', 'name': 'Silver Chest', 'time': '3h 00m', 'at': -1, 'openAt': ['rem', -.2], 'done': 'No timer'}, {'k': 's_ch_gold', 'name': 'Golden Chest', 'time': '8h 00m', 'at': -1, 'openAt': ['rem', -.05], 'done': 'No timer'}, {'k': 's_ch_giant', 'name': 'Giant Chest', 'time': '12h 00m', 'at': -1, 'openAt': ['rem', .1], 'done': 'No timer'}, {'k': 's_ch_magic', 'name': 'Magical Chest', 'time': '12h 00m', 'at': -1, 'openAt': ['rem', .25], 'done': 'No timer'}], foot='Removed, after nine years', footAt=['nine', -.3]),
@@ -326,8 +325,9 @@ P8 = [
  B('shopgone', ['p8_06'], cues={'shop': 'season shop', 'aim': 'stated aim', 'bar': 'every barrier', 'rew': 'a reward'},
    els=[Z('cr_shop', at=0, title='The season shop', iw=480, ih=560, items=[{'name': 'Season Shop', 'sp': 's_shop', 'sw': 260, 'price': 'Removed', 'bc': 'red', 'at': .2, 'strikeAt': ['shop', .5]}], foot='Stated aim: no barrier between a player and a reward', footAt=['aim', -.3])]),
  B('stream', ['p8_07', 'p8_08'], cues={'apr': 'late April', 'tw': 'Twitch', 'j': 'Jynxzi', 'shoot': 'shooting game', 'joke': 'as a joke', 'n': '40,000', 'other': 'Other big'},
-   els=[P('twitchbooth', 0), P('r6', ['shoot', -.3], what='Rainbow Six Siege at Gamescom, 2019'),
-        Z('cr_board', at=['joke', -.6], title='Twitch, from late April 2025', w=1300, rows=[{'sp': 's_em_phone', 'name': 'A streamer famous for a shooting game', 'sub': 'Begins playing Clash Royale. By one account, as a joke', 's': 38, 'at': ['joke', -.4]}, {'sp': 's_em_cheer', 'name': 'Viewers at a time', 'val': 'About 40,000', 'at': ['n', -.4], 'hl': ['n', 0]}, {'sp': 's_em_clap', 'name': 'Other big streamers', 'val': 'Followed', 'at': ['other', -.2]}])]),
+   els=[P('twitchbooth', 0), dict(Z('zveil', at=['j', -.5], o=.62), out=['shoot', -.2]), dict(Z('zwho', at=['j', -.4], photo='p_jynxzi', pw=380, ph=477, pos='50% 30%', name='Jynxzi', role='Streamer on Twitch', note='Photo supplied to the channel'), out=['shoot', -.2]),
+        P('r6', ['shoot', -.2], what='Rainbow Six Siege at Gamescom, 2019'),
+        Z('cr_board', at=['joke', -.6], title='Twitch, from late April 2025', w=1300, rows=[{'sp': 's_em_phone', 'name': 'Jynxzi, famous for a shooting game', 'sub': 'Begins playing Clash Royale. By one account, as a joke', 's': 40, 'at': ['joke', -.4]}, {'sp': 's_em_cheer', 'name': 'Viewers at a time', 'val': 'About 40,000', 'at': ['n', -.4], 'hl': ['n', 0]}, {'sp': 's_em_clap', 'name': 'Other big streamers', 'val': 'Followed', 'at': ['other', -.2]}])]),
  B('may', ['p8_09'], cues={'may': 'In May', 'p': '66 percent', 'n': '40 million'},
    els=[Z('cr_chest', at=0, title='May 2025', one={'k': 's_ld4', 'at': .1, 'shakeAt': .3, 'openAt': ['p', -.3], 'w': 380, 'y': 170, 'items': [{'top': 'In one month', 'text': 'Up 66%', 's': 110, 'c': 'purple'}, {'top': 'Player spending', 'text': 'About $40M', 's': 110, 'c': 'gold', 'at': ['n', -.4]}]})]),
  B('merge', ['p8_10'], cues={'june': 'end of June', 'mode': 'new mode', 'mt': 'Merge Tactics', 'cm': 'Clash Mini'},
@@ -345,7 +345,7 @@ P8 = [
  B('new', ['p8_15'], cues={'new': 'new players', 'n': '500 percent'},
    els=[P('ls_boot', 0, pos='50% 40%'), Z('cr_result', at=['new', -.3], title='New players', top='Supercell, on 2025', crowns=[['n', -.5], ['n', -.3], ['n', -.1]], who='Up almost 500%', subAt=['n', -.3])]),
  B('atl', ['p8_16', 'p8_17'], cues={'aut': 'autumn', 'atl': 'Atlanta', 'n': '698,000', 'ch': 'champion', 'third': 'third time', 'eg': 'Egyptian'},
-   els=[P('atlanta', 0), P('gwcc', ['atl', -.2]), P('dreamhack', ['n', -1.2]),
+   els=[P('atlanta', 0), P('gwcc', ['atl', -.2], what='Georgia World Congress Center, Atlanta'),
         Z('cr_result', at=['ch', -.5], title='World Finals 2025', top='Atlanta. Peak audience: about 698,000', crowns=[['third', -.4], ['third', -.2], ['third', 0]], who='Mohamed Light', sub='Champion for the third time', subAt=['third', -.3])]),
  B('explode', ['p8_18'], post=.9, cues={'tenth': 'tenth year', 'hold': 'hold on', 'exp': 'exploded'},
    els=[P('p_paananen', 0, pos='50% 22%', b=.6), Z('cr_emote', at=.1, veil=.15, items=[{'k': 's_em_yeah', 'x': 150, 'y': 420, 's': 250, 'name': 'Ilkka Paananen, February 2026', 'text': '"A game approaching its tenth year\ndidn\'t just hold on. It exploded."', 'ts': 50, 'tw': 1100, 'typed': 3.6, 'at': ['tenth', -.6]}])]),
@@ -367,7 +367,7 @@ P9 = [
    els=[P('hq5', 0), P('p_paananen11', ['ip', -.2], pos='50% 28%', label='Ilkka Paananen', sub='10 February 2026: his yearly letter', labAt=['ip', 0]),
         Z('cr_board', at=['hist', -.5], title='The letter', top='10 February 2026', w=1300, rows=[{'icon': 'crown', 'name': 'A historic year for Clash Royale', 'at': ['hist', -.3]}, {'icon': 'trophy', 'name': 'Now declining from its peak', 'c': 'red', 'at': ['dec', -.3]}, {'sp': 's_em_clap', 'name': 'Credit: the team', 'at': ['team', -.2]}, {'sp': 's_em_phone', 'name': 'Credit: the streamers', 'at': ['str', -.6], 'strike': ['str', 0], 'val': 'None', 'valAt': ['str', .2], 'vc': '#b02a20'}])]),
  B('spit', ['p9_08'], cues={'j': 'Jynxzi', 'spit': 'biggest spit', 'mb': 'MrBeast', 'only': 'only started'},
-   els=[P('twitchbooth2', 0, b=.55), Z('cr_emote', at=.1, veil=.3, out=['mb', -.3], items=[{'k': 's_em_scream', 'x': 150, 'y': 330, 's': 270, 'name': 'The streamer', 'text': '"Probably the biggest spit in the face\nI\'ve ever seen"', 'ts': 52, 'tw': 1100, 'at': ['spit', -.5]}]),
+   els=[P('twitchbooth2', 0, b=.55), Z('cr_emote', at=.1, veil=.3, out=['mb', -.3], items=[{'k': 's_em_scream', 'x': 150, 'y': 330, 's': 270, 'name': 'Jynxzi', 'text': '"Probably the biggest spit in the face\nI\'ve ever seen"', 'ts': 52, 'tw': 1100, 'at': ['spit', -.5]}]),
         P('p_mrbeast', ['mb', -.3], what='MrBeast, 2022', label='MrBeast', sub='"I only started playing again because of you"', labAt=['mb', 0], subAt=['only', -.4])]),
  B('sorry', ['p9_09'], cues={'two': 'Two days', 'ap': 'apology', 'mis': 'my mistake', 'no': 'No one'},
    els=[P('p_paananen', 0, pos='50% 22%', b=.6), Z('cr_emote', at=.1, veil=.15, items=[{'k': 's_em_cry', 'x': 150, 'y': 420, 's': 250, 'name': 'Ilkka Paananen, 12 February 2026', 'text': '"That was my mistake.\nNo one else\'s."', 'ts': 60, 'tw': 900, 'typed': 2.4, 'at': ['mis', -.5]}])]),
@@ -399,7 +399,7 @@ P9 = [
    els=[Z('cr_chat', at=0, clan='The players', info='2016 to 2026', badge='s_lg6', w=1200, msgs=[{'kind': 'sys', 'c': '#b02a20', 'text': 'Level 14: players left', 'at': ['longer', -.3]}, {'kind': 'sys', 'c': '#b02a20', 'text': 'Level 15, level 16: players left', 'at': ['left', -.2]}, {'kind': 'sys', 'text': 'A free evolution: they came back', 'at': ['gave', -.2]}, {'kind': 'sys', 'text': 'No more chest timers: they came back', 'at': ['back', -.3]}])]),
  B('five', ['p9_22'], cues={'proto': 'prototype', 'never': 'never work', 'n': '5 billion'},
    els=[P('ka_evergreen', 0, zoom=[1.1, 1.02]),
-        Z('cr_chest', at=['never', -.2], title='The prototype that would never work', one={'k': 's_ch_legend', 'at': ['never', -.1], 'shakeAt': ['never', .1], 'openAt': ['n', -.3], 'w': 400, 'y': 170, 'items': [{'top': 'Taken in, so far', 'text': 'Close to $5B', 's': 130, 'c': 'gold', 'w': 700}]})]),
+        Z('cr_chest', at=['never', .4], title='The prototype that would never work', one={'k': 's_ch_legend', 'at': ['never', .5], 'shakeAt': ['never', .7], 'openAt': ['n', -.3], 'w': 400, 'y': 170, 'items': [{'top': 'Taken in, so far', 'text': 'Close to $5B', 's': 130, 'c': 'gold', 'w': 700}]})]),
  B('cta', ['p9_23'], pre=.4, post=4.2, cues={'sub': 'subscribe', 'w': 'which one'},
    els=[P('ls_b9', 0, pos='50% 40%', label='TropicGames', sub='Subscribe, and tell us which game is next', labAt=['sub', -.4], subAt=['w', -.6], zoom=[1.02, 1.1], vig=.45, ly=210),
         Z('zwords', at=1.5, text='', by="This material is unofficial and is not endorsed by Supercell. For more information see Supercell's Fan Content Policy: www.supercell.com/fan-content-policy", dy=470, byAt=1.5)]),
@@ -421,7 +421,7 @@ def check_assets():
                 s = o.get('src') or o.get('arena') or o.get('photo'); f = f'{ROOT}/rm/public/a/photos/{s}.jpg'
                 if not os.path.exists(f): bad.append(('missing photo', s))
                 elif os.path.getsize(f) < 20000: bad.append(('broken photo', s))
-                elif Image.open(f).size[0] < (1400 if o.get('k') == 'zphoto' else 500): bad.append(('narrow', s, Image.open(f).size))
+                elif Image.open(f).size[0] < (1400 if o.get('k') == 'zphoto' else 380): bad.append(('narrow', s, Image.open(f).size))
             for kk in ('sp', 'card', 'badge', 'open'):
                 if isinstance(o.get(kk), str) and not os.path.exists(f"{ROOT}/rm/public/a/sp/{o[kk]}.png"): bad.append(('missing sprite', o[kk]))
             if isinstance(o.get('k'), str) and o['k'].startswith('s_') and not os.path.exists(f"{ROOT}/rm/public/a/sp/{o['k']}.png"): bad.append(('missing sprite', o['k']))

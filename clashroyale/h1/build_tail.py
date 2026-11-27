@@ -14,7 +14,7 @@ def check_assets():
                 s = o.get('src') or o.get('arena') or o.get('photo'); f = f'{ROOT}/rm/public/a/photos/{s}.jpg'
                 if not os.path.exists(f): bad.append(('missing photo', s))
                 elif os.path.getsize(f) < 20000: bad.append(('broken photo', s))
-                elif Image.open(f).size[0] < (1400 if o.get('k') == 'zphoto' else 500): bad.append(('narrow', s, Image.open(f).size))
+                elif Image.open(f).size[0] < (1400 if o.get('k') == 'zphoto' else 380): bad.append(('narrow', s, Image.open(f).size))
             for kk in ('sp', 'card', 'badge', 'open'):
                 if isinstance(o.get(kk), str) and not os.path.exists(f"{ROOT}/rm/public/a/sp/{o[kk]}.png"): bad.append(('missing sprite', o[kk]))
             if isinstance(o.get('k'), str) and o['k'].startswith('s_') and not os.path.exists(f"{ROOT}/rm/public/a/sp/{o['k']}.png"): bad.append(('missing sprite', o['k']))

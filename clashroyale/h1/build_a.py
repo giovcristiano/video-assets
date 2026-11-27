@@ -113,8 +113,7 @@ P3 = [
    els=[P('ka_gems', 0, zoom=[1.08, 1.0]),
         Z('cr_chest', at=['n', -1.0], title='Player spending, 2016', one={'k': 's_ch_giant', 'open': 's_ch_gianto', 'at': ['n', -.9], 'shakeAt': ['n', -.7], 'openAt': ['n', -.15], 'y': 150, 'w': 380, 'items': [{'top': 'March, its first month', 'pre': '$', 'to': 151, 'unit': 'M', 'c': 'gold', 's': 120, 'dur': .9}, {'top': 'April', 'pre': '$', 'to': 99, 'unit': 'M', 's': 120, 'dur': .8, 'at': ['n2', -.2]}]})]),
  B('billion', ['p3_04', 'p3_05'], cues={'st': 'Sensor Tower', 'n': '1 billion', 'yr': 'less than a year', 'el': 'eleven months', 'five': 'five times'},
-   els=[P('ka_bottle', 0),
-        Z('cr_towers', at=['st', -.2], title='Gross revenue, first eleven months', top='Sensor Tower estimate', H=440, bw=200, items=[{'label': 'Clash of Clans', 'sub': 'Its own first 11 months', 'frac': .2, 'val': '', 'c': 'grey', 'at': ['el', .3]}, {'label': 'Clash Royale', 'sub': 'Over $1 billion in under a year', 'frac': 1, 'val': 'About 5x', 'c': 'gold', 'at': ['five', -.3], 'hl': ['five', 0], 'dur': 1.3}],
+   els=[Z('cr_towers', at=0, title='Gross revenue, first eleven months', top='Sensor Tower estimate', H=440, bw=200, items=[{'label': 'Clash of Clans', 'sub': 'Its own first 11 months', 'frac': .2, 'val': '', 'c': 'grey', 'at': ['el', .3]}, {'label': 'Clash Royale', 'sub': 'Over $1 billion in under a year', 'frac': 1, 'val': 'About 5x', 'c': 'gold', 'at': ['five', -.3], 'hl': ['five', 0], 'dur': 1.3}],
           big={'at': ['n', -.3], 'text': '$1B', 's': 200, 'y': 330, 'sub': 'In less than a year', 'out': ['el', -.2], 'x': 1500})]),
  B('tencent', ['p3_06', 'p3_07'], cues={'d': '21st of June', 'tc': 'Tencent', 'p': '84.3 percent', 'price': '8.6 billion', 'four': 'four games', 'v': '10.2 billion'},
    els=[P('shenzhen', 0), P('tencent', ['tc', -.3]),
@@ -132,5 +131,5 @@ P3 = [
         P('ls_xmas', L('p3_12', -.2), pos='50% 40%', zoom=[1.02, 1.1]),
         Z('cr_chest', at=['n2', -.9], title='December 2017', one={'k': 's_ch_magic', 'at': ['n2', -.8], 'shakeAt': ['n2', -.6], 'openAt': ['n2', -.15], 'w': 360, 'y': 170, 'items': [{'pre': '$', 'to': 80, 'unit': 'M', 'c': 'purple', 's': 130, 'dur': .7, 'top': 'In one month', 'sub': 'Not matched for more than seven years', 'w': 760}]})]),
  B('sport', ['p3_14'], post=.9, cues={'money': 'money came in', 'else': 'something else', 'sport': 'A sport'},
-   els=[P('crl', 0, zoom=[1.02, 1.1]), P('dreamhack2', ['sport', -.4])]),
+   els=[P('crl', 0, zoom=[1.02, 1.1], what='Clash Royale League World Finals stage, 2024'), P('twitchcon', ['sport', -.4], what='TwitchCon, 2016')]),
 ]
