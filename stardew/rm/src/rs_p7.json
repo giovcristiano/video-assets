@@ -1,5 +1,5 @@
 {
- "total": 113.845,
+ "total": 112.495,
  "scenes": [
   {
    "name": "part7",
@@ -86,7 +86,8 @@
     "els": [
      {
       "k": "sd_bundle",
-      "title": "Self-published from 14 December 2018",
+      "title": "Self-published, 14 December 2018",
+      "zk": 1.25,
       "items": [
        {
         "icon": "pc",
@@ -121,7 +122,10 @@
         ]
        }
       ],
-      "at": 0,
+      "at": [
+       "p",
+       -0.7999999999999999
+      ],
       "out": 8.51
      }
     ],
@@ -155,7 +159,7 @@
    "snd": [
     [
      "ui",
-     13.93
+     17.54
     ],
     [
      "pop",
@@ -186,13 +190,14 @@
        {
         "t": "\"When I first released Stardew Valley, I was a\ncomplete novice to the video game industry.\"",
         "at": 0.2,
-        "type": 3.6
+        "type": 3.6,
+        "s": 50
        }
       ],
-      "photo": "p_barone4",
-      "px": 86,
-      "py": 40,
-      "pz": 2.0,
+      "photo": "p_baronec1",
+      "px": 60,
+      "py": 33,
+      "pz": 2.6,
       "name": "Eric Barone",
       "role": "ConcernedApe",
       "at": 0,
@@ -202,7 +207,7 @@
     "seed": 105,
     "flat": true,
     "bg": {
-     "src": "ss_04",
+     "src": "ss_06",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -250,20 +255,23 @@
         "type": 3.0
        }
       ],
-      "photo": "p_baronec1",
-      "px": 52,
-      "py": 27,
-      "pz": 2.6,
+      "photo": "p_barone4",
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
       "name": "Eric Barone",
       "role": "ConcernedApe",
-      "at": 0,
+      "at": [
+       "b",
+       -0.8999999999999999
+      ],
       "out": 9.72
      }
     ],
     "seed": 106,
     "flat": true,
     "bg": {
-     "src": "ss_06",
+     "src": "ss_10",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -287,7 +295,7 @@
    "snd": [
     [
      "ui",
-     31.24
+     35.38
     ],
     [
      "msg",
@@ -302,7 +310,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "ss_10",
+      "src": "ss_11",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
@@ -317,7 +325,7 @@
      },
      {
       "k": "zphoto",
-      "src": "ss_11",
+      "src": "ss_12",
       "at": 2.42,
       "credit": "",
       "b": 1.0,
@@ -434,7 +442,7 @@
     "seed": 109,
     "flat": true,
     "bg": {
-     "src": "ss_12",
+     "src": "ss_13",
      "cap": "",
      "b": 0.6,
      "sat": 0.95
@@ -468,13 +476,14 @@
        {
         "t": "\"This world is so full of potential, I could probably\nwork on it for the rest of my life.\"",
         "at": 0.2,
-        "type": 4.0
+        "type": 4.0,
+        "s": 50
        }
       ],
-      "photo": "p_barone1",
-      "px": 83,
-      "py": 36,
-      "pz": 3.0,
+      "photo": "p_baronec1",
+      "px": 60,
+      "py": 33,
+      "pz": 2.6,
       "name": "Eric Barone",
       "role": "ConcernedApe",
       "at": 0,
@@ -484,7 +493,7 @@
     "seed": 110,
     "flat": true,
     "bg": {
-     "src": "ss_13",
+     "src": "ss_15",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -532,7 +541,7 @@
     "seed": 111,
     "flat": true,
     "bg": {
-     "src": "ss_15",
+     "src": "pk_multiplayer_horses",
      "cap": "",
      "b": 0.6,
      "sat": 0.95
@@ -572,7 +581,7 @@
     "seed": 112,
     "flat": true,
     "bg": {
-     "src": "pk_multiplayer_horses",
+     "src": "pk_multiplayer_screenshot2",
      "cap": "",
      "b": 0.6,
      "sat": 0.95
@@ -606,13 +615,14 @@
        {
         "t": "\"Throughout the 4.5 years of development, I was\nthe only person to work on Stardew Valley.\"",
         "at": 0.2,
-        "type": 4.2
+        "type": 4.2,
+        "s": 50
        }
       ],
-      "photo": "p_barone6",
-      "px": 82,
-      "py": 34,
-      "pz": 3.0,
+      "photo": "p_barone4",
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
       "name": "Eric Barone",
       "role": "ConcernedApe",
       "at": 0,
@@ -622,7 +632,7 @@
     "seed": 113,
     "flat": true,
     "bg": {
-     "src": "pk_multiplayer_screenshot2",
+     "src": "pk_multiplayer_screenshot3",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -659,43 +669,61 @@
    "props": {
     "els": [
      {
-      "k": "sd_cal",
-      "month": 10,
-      "year": 2019,
-      "marks": [
-       {
-        "d": 1,
-        "at": [
-         "f",
-         -0.2
-        ]
-       }
-      ],
-      "foot": "Switch: self-published",
-      "footAt": 0.5,
-      "at": 0,
-      "out": 4.68
+      "k": "zphoto",
+      "src": "c_switch2",
+      "at": 0.0,
+      "credit": "",
+      "label": "Nintendo Switch",
+      "sub": "Self-published from 1 October 2019",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 1.9100000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_switchsdv",
+      "at": 1.51,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 1.9100000000000001,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_joycon",
+      "at": 3.02,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 1.9100000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
      }
     ],
     "seed": 114,
-    "flat": true,
-    "bg": {
-     "src": "pk_multiplayer_screenshot3",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 90.35,
-   "dur": 5.88,
+   "dur": 4.53,
    "cues": {
-    "f": 0.48,
-    "L_p7_12": 0.25,
-    "E_p7_12": 4.13
+    "L_p7_12": 0.2,
+    "E_p7_12": 4.08
    },
    "enter": "cut",
    "lines": [
@@ -703,12 +731,16 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      90.35
     ],
     [
-     "pop",
-     90.63
+     "paper",
+     91.66
+    ],
+    [
+     "paper",
+     93.17
     ]
    ]
   },
@@ -754,7 +786,10 @@
        1.2
       ],
       "ss": 180,
-      "at": 0,
+      "at": [
+       "w",
+       -0.8999999999999999
+      ],
       "out": 9.31
      }
     ],
@@ -771,7 +806,7 @@
      ]
     }
    },
-   "start": 96.23,
+   "start": 94.88,
    "dur": 10.51,
    "cues": {
     "w": 0.86,
@@ -787,23 +822,23 @@
    "snd": [
     [
      "ui",
-     96.23
+     94.84
     ],
     [
      "pop",
-     96.89
+     95.54
     ],
     [
      "pop",
-     99.74
+     98.39
     ],
     [
      "pop",
-     102.53
+     101.18
     ],
     [
      "shimmer",
-     103.93
+     102.58
     ]
    ]
   },
@@ -861,7 +896,7 @@
     "seed": 116,
     "flat": true
    },
-   "start": 106.74,
+   "start": 105.39,
    "dur": 6.805,
    "cues": {
     "L_p7_14": 0.2,
@@ -874,15 +909,15 @@
    "snd": [
     [
      "paper",
-     106.74
+     105.39
     ],
     [
      "paper",
-     108.81
+     107.46
     ],
     [
      "paper",
-     111.08
+     109.73
     ]
    ]
   }
@@ -967,21 +1002,21 @@
   },
   {
    "id": "p7_12",
-   "start": 90.6,
+   "start": 90.55,
    "dur": 3.88,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_12.wav",
    "text": "On the first of October, 2019, he took over the Switch version."
   },
   {
    "id": "p7_13",
-   "start": 96.48,
+   "start": 95.13,
    "dur": 8.51,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_13.wav",
    "text": "The official wiki followed in February 2021. The iPhone version in October 2021. And Android in March 2022."
   },
   {
    "id": "p7_14",
-   "start": 106.94,
+   "start": 105.59,
    "dur": 5.605,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_14.wav",
    "text": "Six years after launch, every version of Stardew Valley was published by the person who made it."

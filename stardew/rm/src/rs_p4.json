@@ -1,5 +1,5 @@
 {
- "total": 112.533,
+ "total": 111.183,
  "scenes": [
   {
    "name": "part4",
@@ -107,7 +107,10 @@
       ],
       "y": 360,
       "x": 360,
-      "at": 0,
+      "at": [
+       "b",
+       -1.0
+      ],
       "out": 7.3
      }
     ],
@@ -139,7 +142,7 @@
    "snd": [
     [
      "ui",
-     18.625
+     19.505
     ],
     [
      "pop",
@@ -210,7 +213,10 @@
       },
       "label": "copies sold",
       "note": "Around",
-      "at": 0,
+      "at": [
+       "n",
+       -1.5
+      ],
       "out": 5.53
      }
     ],
@@ -241,7 +247,7 @@
    "snd": [
     [
      "ui",
-     31.555
+     32.275
     ],
     [
      "roll",
@@ -353,7 +359,10 @@
        }
       ],
       "w": 1300,
-      "at": 0,
+      "at": [
+       "p",
+       -1.0
+      ],
       "out": 10.33
      }
     ],
@@ -386,7 +395,7 @@
    "snd": [
     [
      "ui",
-     41.695
+     44.545
     ],
     [
      "tick",
@@ -417,7 +426,10 @@
       "dur": 1.5,
       "label": "Metacritic, PC version",
       "top": "The reviews",
-      "at": 0,
+      "at": [
+       "e",
+       -2.2
+      ],
       "out": 6.28
      }
     ],
@@ -448,7 +460,7 @@
    "snd": [
     [
      "ui",
-     53.225
+     55.765
     ],
     [
      "roll",
@@ -565,44 +577,61 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "coin",
-        "t": "Top 24 earners on Steam",
-        "sub": "For the whole of 2016",
-        "at": [
-         "t",
-         -0.6
-        ]
-       }
-      ],
-      "y": 400,
-      "x": 480,
-      "s": 58,
-      "at": 0,
-      "out": 6.3
+      "k": "zphoto",
+      "src": "ss_00",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.45,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ss_06",
+      "at": 2.05,
+      "credit": "",
+      "label": "Top 24 earners on Steam",
+      "sub": "For the whole of 2016",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.45,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ss_12",
+      "at": 4.1,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.45,
+      "zoom": [
+       1.02,
+       1.09
+      ]
      }
     ],
     "seed": 69,
-    "flat": true,
-    "bg": {
-     "src": "tr0_032",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 69.055,
-   "dur": 7.5,
+   "dur": 6.15,
    "cues": {
-    "t": 1.86,
-    "L_p4_09": 0.25,
-    "E_p4_09": 5.75
+    "L_p4_09": 0.2,
+    "E_p4_09": 5.7
    },
    "enter": "cut",
    "lines": [
@@ -610,12 +639,16 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      69.055
     ],
     [
-     "pop",
-     70.315
+     "paper",
+     70.905
+    ],
+    [
+     "paper",
+     72.955
     ]
    ]
   },
@@ -649,7 +682,10 @@
       "y": 330,
       "x": 120,
       "s": 52,
-      "at": 0,
+      "at": [
+       "b",
+       -1.1
+      ],
       "out": 8.02
      }
     ],
@@ -666,7 +702,7 @@
      ]
     }
    },
-   "start": 76.555,
+   "start": 75.205,
    "dur": 9.22,
    "cues": {
     "b": 1.31,
@@ -681,15 +717,15 @@
    "snd": [
     [
      "ui",
-     76.555
+     75.415
     ],
     [
      "pop",
-     77.465
+     76.115
     ],
     [
      "pop",
-     80.105
+     78.755
     ]
    ]
   },
@@ -708,17 +744,32 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 5.050000000000001,
+      "len": 2.725,
       "zoom": [
        1.02,
        1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tr0_032",
+      "at": 2.33,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.725,
+      "zoom": [
+       1.09,
+       1.02
       ]
      }
     ],
     "seed": 71,
     "flat": true
    },
-   "start": 85.775,
+   "start": 84.425,
    "dur": 4.65,
    "cues": {
     "L_p4_11": 0.2,
@@ -731,7 +782,11 @@
    "snd": [
     [
      "paper",
-     85.775
+     84.425
+    ],
+    [
+     "paper",
+     86.555
     ]
    ]
   },
@@ -760,7 +815,10 @@
         "type": 1.8
        }
       ],
-      "at": 0,
+      "at": [
+       "v",
+       -1.2999999999999998
+      ],
       "out": 5.89
      }
     ],
@@ -777,7 +835,7 @@
      ]
     }
    },
-   "start": 90.425,
+   "start": 89.075,
    "dur": 7.09,
    "cues": {
     "v": 1.2,
@@ -792,15 +850,15 @@
    "snd": [
     [
      "ui",
-     90.425
+     88.975
     ],
     [
      "msg",
-     91.025
+     89.675
     ],
     [
      "msg",
-     93.045
+     91.695
     ]
    ]
   },
@@ -831,7 +889,10 @@
        }
       ],
       "ss": 190,
-      "at": 0,
+      "at": [
+       "c",
+       -0.8999999999999999
+      ],
       "out": 7.97
      }
     ],
@@ -848,7 +909,7 @@
      ]
     }
    },
-   "start": 97.515,
+   "start": 96.165,
    "dur": 9.17,
    "cues": {
     "c": 4.87,
@@ -863,15 +924,15 @@
    "snd": [
     [
      "ui",
-     97.515
+     100.135
     ],
     [
      "pop",
-     102.185
+     100.835
     ],
     [
      "pop",
-     103.845
+     102.495
     ]
    ]
   },
@@ -915,7 +976,7 @@
     "seed": 74,
     "flat": true
    },
-   "start": 106.685,
+   "start": 105.335,
    "dur": 5.548,
    "cues": {
     "L_p4_14": 0.2,
@@ -928,11 +989,11 @@
    "snd": [
     [
      "paper",
-     106.685
+     105.335
     ],
     [
      "paper",
-     109.255
+     107.905
     ]
    ]
   }
@@ -996,42 +1057,42 @@
   },
   {
    "id": "p4_09",
-   "start": 69.305,
+   "start": 69.255,
    "dur": 5.5,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_09.wav",
    "text": "Valve later listed it among the top twenty-four earners on Steam for the whole of 2016."
   },
   {
    "id": "p4_10",
-   "start": 76.805,
+   "start": 75.455,
    "dur": 7.22,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_10.wav",
    "text": "That year it won the Breakthrough Award at the Golden Joysticks, and Forbes went on to put Baroni on its thirty under thirty list."
   },
   {
    "id": "p4_11",
-   "start": 85.975,
+   "start": 84.625,
    "dur": 4.0,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_11.wav",
    "text": "He also got to meet Yasuhiro Wada, the man who created Harvest Moon."
   },
   {
    "id": "p4_12",
-   "start": 90.675,
+   "start": 89.325,
    "dur": 5.09,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_12.wav",
    "text": "Wada said he was very happy with the game. It meant Harvest Moon would not be forgotten."
   },
   {
    "id": "p4_13",
-   "start": 97.765,
+   "start": 96.415,
    "dur": 7.17,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_13.wav",
    "text": "A year after launch, Baroni listed what had changed in his life. One item was a decent computer, and a nice big desk."
   },
   {
    "id": "p4_14",
-   "start": 106.885,
+   "start": 105.535,
    "dur": 4.348,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_14.wav",
    "text": "Until then, he wrote, his machine had been propped up on a Wii U box."

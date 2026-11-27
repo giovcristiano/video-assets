@@ -1,5 +1,5 @@
 {
- "total": 165.818,
+ "total": 164.468,
  "scenes": [
   {
    "name": "part3",
@@ -66,7 +66,10 @@
        }
       ],
       "w": 1300,
-      "at": 0,
+      "at": [
+       "p",
+       -1.1
+      ],
       "out": 9.5
      }
     ],
@@ -78,10 +81,10 @@
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
    "start": 7.4,
@@ -99,7 +102,7 @@
    "snd": [
     [
      "ui",
-     7.4
+     11.24
     ],
     [
      "tick",
@@ -179,45 +182,64 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "trophy",
-        "t": "Best Upcoming Indie Game",
-        "sub": "IndieDB, 2012",
-        "at": [
-         "b",
-         -0.5
-        ]
-       }
+      "k": "zphoto",
+      "src": "yan_019",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.7816666666666667,
+      "zoom": [
+       1.0,
+       1.05
       ],
-      "y": 420,
-      "x": 420,
-      "s": 58,
-      "at": 0,
-      "out": 7.29
+      "org": "0% 100%"
+     },
+     {
+      "k": "zphoto",
+      "src": "yan_020",
+      "at": 2.38,
+      "credit": "",
+      "label": "Best Upcoming Indie Game",
+      "sub": "IndieDB, 2012",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.7816666666666667,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "org": "0% 100%"
+     },
+     {
+      "k": "zphoto",
+      "src": "yan_025",
+      "at": 4.76,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.7816666666666667,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "org": "0% 100%"
      }
     ],
     "seed": 42,
-    "flat": true,
-    "bg": {
-     "src": "yan_051",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ],
-     "org": "0% 100%"
-    }
+    "flat": true
    },
    "start": 22.27,
-   "dur": 8.495,
+   "dur": 7.145,
    "cues": {
-    "b": 4.74,
-    "L_p3_03": 0.25,
-    "E_p3_03": 6.745
+    "L_p3_03": 0.2,
+    "E_p3_03": 6.695
    },
    "enter": "cut",
    "lines": [
@@ -225,12 +247,16 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      22.27
     ],
     [
-     "pop",
-     26.51
+     "paper",
+     24.45
+    ],
+    [
+     "paper",
+     26.83
     ]
    ]
   },
@@ -262,25 +288,28 @@
       "y": 360,
       "x": 480,
       "s": 54,
-      "at": 0,
+      "at": [
+       "s",
+       -0.8999999999999999
+      ],
       "out": 6.02
      }
     ],
     "seed": 43,
     "flat": true,
     "bg": {
-     "src": "yan_052",
+     "src": "yan_051",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 30.765,
+   "start": 29.415,
    "dur": 7.22,
    "cues": {
     "s": 2.0,
@@ -295,15 +324,15 @@
    "snd": [
     [
      "ui",
-     30.765
+     30.515
     ],
     [
      "pop",
-     32.565
+     31.215
     ],
     [
      "pop",
-     34.875
+     33.525
     ]
    ]
   },
@@ -324,13 +353,13 @@
     "seed": 44,
     "flat": true,
     "bg": {
-     "src": "yan_054",
+     "src": "yan_052",
      "cap": "",
      "b": 0.6,
      "sat": 0.95
     }
    },
-   "start": 37.985,
+   "start": 36.635,
    "dur": 9.35,
    "cues": {
     "L_p3_05": 0.25,
@@ -343,7 +372,7 @@
    "snd": [
     [
      "paper",
-     37.985
+     36.635
     ]
    ]
   },
@@ -380,16 +409,16 @@
       "fade": 0.3,
       "len": 2.095,
       "zoom": [
-       1.0,
-       1.05
+       1.12,
+       1.16
       ],
-      "org": "0% 100%"
+      "org": "50% 0%"
      }
     ],
     "seed": 45,
     "flat": true
    },
-   "start": 47.335,
+   "start": 45.985,
    "dur": 3.39,
    "cues": {
     "L_p3_06": 0.2,
@@ -402,11 +431,11 @@
    "snd": [
     [
      "paper",
-     47.335
+     45.985
     ],
     [
      "paper",
-     48.835
+     47.485
     ]
    ]
   },
@@ -441,18 +470,18 @@
     "seed": 46,
     "flat": true,
     "bg": {
-     "src": "yan_056",
+     "src": "yan_054",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 50.725,
+   "start": 49.375,
    "dur": 6.3,
    "cues": {
     "s": 0.49,
@@ -466,11 +495,11 @@
    "snd": [
     [
      "ui",
-     50.725
+     49.375
     ],
     [
      "pop",
-     51.015
+     49.665
     ]
    ]
   },
@@ -490,10 +519,10 @@
       "fade": 0.3,
       "len": 1.9250000000000003,
       "zoom": [
-       1.0,
-       1.05
+       1.12,
+       1.16
       ],
-      "org": "0% 100%"
+      "org": "50% 0%"
      },
      {
       "k": "zphoto",
@@ -506,16 +535,16 @@
       "fade": 0.3,
       "len": 1.9250000000000003,
       "zoom": [
-       1.0,
-       1.05
+       1.12,
+       1.16
       ],
-      "org": "0% 100%"
+      "org": "50% 0%"
      }
     ],
     "seed": 47,
     "flat": true
    },
-   "start": 57.025,
+   "start": 55.675,
    "dur": 3.05,
    "cues": {
     "L_p3_08": 0.2,
@@ -528,11 +557,11 @@
    "snd": [
     [
      "paper",
-     57.025
+     55.675
     ],
     [
      "paper",
-     58.355
+     57.005
     ]
    ]
   },
@@ -563,25 +592,28 @@
       },
       "label": "Seven days a week",
       "sub": "Then an evening shift at the theatre",
-      "at": 0,
+      "at": [
+       "t",
+       -0.9
+      ],
       "out": 8.06
      }
     ],
     "seed": 48,
     "flat": true,
     "bg": {
-     "src": "yan_057",
+     "src": "yan_056",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 60.075,
+   "start": 58.725,
    "dur": 9.26,
    "cues": {
     "t": 1.04,
@@ -596,7 +628,7 @@
    "snd": [
     [
      "ui",
-     60.075
+     58.865
     ]
    ]
   },
@@ -627,25 +659,28 @@
       ],
       "y": 380,
       "x": 300,
-      "at": 0,
+      "at": [
+       "v",
+       -1.0
+      ],
       "out": 6.81
      }
     ],
     "seed": 49,
     "flat": true,
     "bg": {
-     "src": "yan_058",
+     "src": "yan_057",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 69.335,
+   "start": 67.985,
    "dur": 8.01,
    "cues": {
     "v": 1.12,
@@ -660,15 +695,15 @@
    "snd": [
     [
      "ui",
-     69.335
+     68.105
     ],
     [
      "pop",
-     70.155
+     68.805
     ],
     [
      "pop",
-     72.795
+     71.445
     ]
    ]
   },
@@ -699,25 +734,28 @@
       ],
       "y": 380,
       "x": 260,
-      "at": 0,
+      "at": [
+       "n",
+       -0.8999999999999999
+      ],
       "out": 7.19
      }
     ],
     "seed": 50,
     "flat": true,
     "bg": {
-     "src": "yan_063",
+     "src": "yan_058",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 77.345,
+   "start": 75.995,
    "dur": 8.386,
    "cues": {
     "n": 0.44,
@@ -732,15 +770,15 @@
    "snd": [
     [
      "ui",
-     77.345
+     75.535
     ],
     [
      "pop",
-     77.585
+     76.235
     ],
     [
      "pop",
-     81.575
+     80.225
     ]
    ]
   },
@@ -764,25 +802,28 @@
        "dur": 1.8,
        "label": "Redrawn at least 10 times"
       },
-      "at": 0,
+      "at": [
+       "t",
+       -1.6
+      ],
       "out": 6.31
      }
     ],
     "seed": 51,
     "flat": true,
     "bg": {
-     "src": "yan_064",
+     "src": "yan_063",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 85.731,
+   "start": 84.381,
    "dur": 7.515,
    "cues": {
     "t": 3.94,
@@ -796,11 +837,11 @@
    "snd": [
     [
      "ui",
-     85.731
+     86.721
     ],
     [
      "ticks",
-     88.871,
+     87.521,
      10,
      0.18
     ]
@@ -821,9 +862,9 @@
        }
       ],
       "photo": "p_barone4",
-      "px": 86,
-      "py": 40,
-      "pz": 2.0,
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
       "name": "Eric Barone",
       "role": "ConcernedApe",
       "at": 0,
@@ -833,18 +874,18 @@
     "seed": 52,
     "flat": true,
     "bg": {
-     "src": "yan_065",
+     "src": "yan_064",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 93.246,
+   "start": 91.896,
    "dur": 6.8,
    "cues": {
     "L_p3_13": 0.25,
@@ -857,11 +898,11 @@
    "snd": [
     [
      "ui",
-     93.246
+     91.896
     ],
     [
      "msg",
-     93.546
+     92.196
     ]
    ]
   },
@@ -885,25 +926,28 @@
        "dur": 1.6,
        "label": "At least 8 pieces written. 1 used."
       },
-      "at": 0,
+      "at": [
+       "e",
+       -1.3
+      ],
       "out": 5.65
      }
     ],
     "seed": 53,
     "flat": true,
     "bg": {
-     "src": "yan_066",
+     "src": "yan_065",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 100.046,
+   "start": 98.696,
    "dur": 6.85,
    "cues": {
     "e": 1.12,
@@ -918,11 +962,11 @@
    "snd": [
     [
      "ui",
-     100.046
+     98.516
     ],
     [
      "ticks",
-     100.666,
+     99.316,
      8,
      0.2
     ]
@@ -948,25 +992,28 @@
        "dur": 2.2
       },
       "y": 250,
-      "at": 0,
+      "at": [
+       "t",
+       -2.4000000000000004
+      ],
       "out": 6.74
      }
     ],
     "seed": 54,
     "flat": true,
     "bg": {
-     "src": "yan_068",
+     "src": "yan_066",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 106.896,
+   "start": 105.546,
    "dur": 7.94,
    "cues": {
     "t": 4.91,
@@ -980,11 +1027,11 @@
    "snd": [
     [
      "ui",
-     106.896
+     108.056
     ],
     [
      "ticks",
-     110.206,
+     108.856,
      10,
      0.22000000000000003
     ]
@@ -1031,18 +1078,18 @@
     "seed": 55,
     "flat": true,
     "bg": {
-     "src": "yan_070",
+     "src": "yan_068",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
      "zoom": [
-      1.0,
-      1.06
+      1.12,
+      1.17
      ],
-     "org": "0% 100%"
+     "org": "50% 0%"
     }
    },
-   "start": 114.836,
+   "start": 113.486,
    "dur": 10.82,
    "cues": {
     "e": 2.47,
@@ -1058,15 +1105,15 @@
    "snd": [
     [
      "ui",
-     114.836
+     113.486
     ],
     [
      "pop",
-     115.236
+     113.886
     ],
     [
      "pop",
-     115.436
+     114.086
     ]
    ]
   },
@@ -1108,7 +1155,7 @@
     "seed": 56,
     "flat": true,
     "bg": {
-     "src": "yan_072",
+     "src": "yan_100",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1119,7 +1166,7 @@
      "org": "0% 100%"
     }
    },
-   "start": 125.656,
+   "start": 124.306,
    "dur": 6.61,
    "cues": {
     "s": 1.28,
@@ -1134,15 +1181,15 @@
    "snd": [
     [
      "ui",
-     125.656
+     124.306
     ],
     [
      "msg",
-     126.736
+     125.386
     ],
     [
      "msg",
-     129.196
+     127.846
     ]
    ]
   },
@@ -1170,8 +1217,8 @@
        }
       ],
       "photo": "p_baronec1",
-      "px": 52,
-      "py": 27,
+      "px": 60,
+      "py": 33,
       "pz": 2.6,
       "name": "Eric Barone",
       "role": "ConcernedApe",
@@ -1182,7 +1229,7 @@
     "seed": 57,
     "flat": true,
     "bg": {
-     "src": "yan_099",
+     "src": "yan_102",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1193,7 +1240,7 @@
      "org": "0% 100%"
     }
    },
-   "start": 132.266,
+   "start": 130.916,
    "dur": 10.15,
    "cues": {
     "s": 6.21,
@@ -1207,15 +1254,15 @@
    "snd": [
     [
      "ui",
-     132.266
+     130.916
     ],
     [
      "msg",
-     132.466
+     131.116
     ],
     [
      "msg",
-     138.176
+     136.826
     ]
    ]
   },
@@ -1237,20 +1284,23 @@
         "s": 84
        }
       ],
-      "photo": "p_barone1",
-      "px": 83,
-      "py": 36,
-      "pz": 3.0,
+      "photo": "p_barone4",
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
       "name": "Eric Barone",
       "role": "ConcernedApe",
-      "at": 0,
+      "at": [
+       "b",
+       -1.1
+      ],
       "out": 6.19
      }
     ],
     "seed": 58,
     "flat": true,
     "bg": {
-     "src": "yan_100",
+     "src": "yan_103",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1261,7 +1311,7 @@
      "org": "0% 100%"
     }
    },
-   "start": 142.416,
+   "start": 141.066,
    "dur": 7.39,
    "cues": {
     "b": 2.95,
@@ -1275,11 +1325,11 @@
    "snd": [
     [
      "ui",
-     142.416
+     142.916
     ],
     [
      "msg",
-     144.966
+     143.616
     ]
    ]
   },
@@ -1324,7 +1374,7 @@
     "seed": 59,
     "flat": true
    },
-   "start": 149.806,
+   "start": 148.456,
    "dur": 4.43,
    "cues": {
     "L_p3_20": 0.2,
@@ -1337,11 +1387,11 @@
    "snd": [
     [
      "paper",
-     149.806
+     148.456
     ],
     [
      "paper",
-     151.816
+     150.466
     ]
    ]
   },
@@ -1367,7 +1417,10 @@
       "label": "Played by each of them",
       "sub": "Three Twitch streamers, hunting bugs",
       "note": "More than",
-      "at": 0,
+      "at": [
+       "f",
+       -1.7000000000000002
+      ],
       "out": 10.08
      }
     ],
@@ -1385,7 +1438,7 @@
      "org": "0% 100%"
     }
    },
-   "start": 154.236,
+   "start": 152.886,
    "dur": 11.282,
    "cues": {
     "t": 0.71,
@@ -1400,16 +1453,16 @@
    "snd": [
     [
      "ui",
-     154.236
+     158.936
     ],
     [
      "roll",
-     161.086,
-     162.486
+     159.736,
+     161.136
     ],
     [
      "land",
-     162.486
+     161.136
     ]
    ]
   }
@@ -1431,133 +1484,133 @@
   },
   {
    "id": "p3_03",
-   "start": 22.52,
+   "start": 22.47,
    "dur": 6.495,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_03.wav",
    "text": "Players liked what they saw. That year, the website Indie D B named it the best upcoming indie game."
   },
   {
    "id": "p3_04",
-   "start": 31.015,
+   "start": 29.665,
    "dur": 5.22,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_04.wav",
    "text": "With that kind of support, Baroni stopped looking for a job, and went to work on the game full time."
   },
   {
    "id": "p3_05",
-   "start": 38.235,
+   "start": 36.885,
    "dur": 8.5,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_05.wav",
    "text": "In February 2013, he announced a publisher. Chucklefish, a small British company that was busy making a game of its own, called Starbound."
   },
   {
    "id": "p3_06",
-   "start": 47.535,
+   "start": 46.185,
    "dur": 2.74,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_06.wav",
    "text": "Chucklefish signed him without having played it."
   },
   {
    "id": "p3_07",
-   "start": 50.975,
+   "start": 49.625,
    "dur": 4.3,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_07.wav",
    "text": "On the seventeenth of May, 2013, Stardew Valley was greenlit."
   },
   {
    "id": "p3_08",
-   "start": 57.225,
+   "start": 55.875,
    "dur": 2.25,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_08.wav",
    "text": "It was nowhere near finished."
   },
   {
    "id": "p3_09",
-   "start": 60.325,
+   "start": 58.975,
    "dur": 7.26,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_09.wav",
    "text": "Baroni worked ten to twelve hours a day, seven days a week, often going straight from his desk to an evening shift at the theatre."
   },
   {
    "id": "p3_10",
-   "start": 69.585,
+   "start": 68.235,
    "dur": 6.01,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_10.wav",
    "text": "He used no version control. Every now and then, he simply copied the whole project onto a hard drive."
   },
   {
    "id": "p3_11",
-   "start": 77.595,
+   "start": 76.245,
    "dur": 6.386,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_11.wav",
    "text": "He never asked another developer for help. Everything he learned came from reading old forum threads and blogs."
   },
   {
    "id": "p3_12",
-   "start": 85.981,
+   "start": 84.631,
    "dur": 5.515,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_12.wav",
    "text": "And he kept starting over. The character portraits were redrawn at least ten times."
   },
   {
    "id": "p3_13",
-   "start": 93.496,
+   "start": 92.146,
    "dur": 4.7,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_13.wav",
    "text": "I put in thousands of hours on pixel art, he said, just to get better at it."
   },
   {
    "id": "p3_14",
-   "start": 100.296,
+   "start": 98.946,
    "dur": 4.85,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_14.wav",
    "text": "He wrote at least eight pieces of music for a single winter festival, and used one."
   },
   {
    "id": "p3_15",
-   "start": 107.146,
+   "start": 105.796,
    "dur": 5.94,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_15.wav",
    "text": "On his website he posted development updates. By the end of 2015 there were thirty-two of them."
   },
   {
    "id": "p3_16",
-   "start": 115.086,
+   "start": 113.736,
    "dur": 8.82,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_16.wav",
    "text": "He refused to sell the game early. No early access. No pre-orders. In April 2015 he said it would come out when it was feature complete."
   },
   {
    "id": "p3_17",
-   "start": 125.906,
+   "start": 124.556,
    "dur": 4.61,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_17.wav",
    "text": "By then, he was struggling. He talked to Amber and his friends about giving up."
   },
   {
    "id": "p3_18",
-   "start": 132.516,
+   "start": 131.166,
    "dur": 8.05,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_18.wav",
    "text": "Imagine playing the same game, every day, for four and a half years, he said later. I was just absolutely sick of it."
   },
   {
    "id": "p3_19",
-   "start": 142.666,
+   "start": 141.316,
    "dur": 5.29,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_19.wav",
    "text": "He could no longer tell whether it was any good. In fact, he said, I thought it was bad."
   },
   {
    "id": "p3_20",
-   "start": 150.006,
+   "start": 148.656,
    "dur": 3.78,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_20.wav",
    "text": "Until the final stretch, almost nobody but Baroni had played it."
   },
   {
    "id": "p3_21",
-   "start": 154.486,
+   "start": 153.136,
    "dur": 9.282,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p3_21.wav",
    "text": "Then three Twitch streamers were given early copies, to hunt for bugs. Before the game was even out, each of them had played for more than five hundred hours."

@@ -63,7 +63,7 @@ def cap(sn, vo, name, cues=None, post=.6, pre=.25, gaps=None, w=1500, bg=None, m
     bg = bg or nxt(); count('behind', bg); count('capture', name); f = f'{ROOT}/rm/public/a/shots/{name}.png'
     if os.path.exists(f): iw, ih = Image.open(f).size; kw.setdefault('crop', min(ih - kw.get('top', 0), int(maxh * iw / w)))
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=BG(bg, b=.6, sat=.95), els=[zc(name, .08, w=w, **kw)])
-BAR = [('p_barone4', 70, 44, 2.3), ('p_baronec1', 60, 33, 2.6), ('p_baronec5', 45, 38, 3.0)]; QN = [0]     # where he stands in each Hackfort photograph, and how far to push in
+BAR = [('p_barone4', 70, 44, 2.3), ('p_baronec1', 60, 33, 2.6)]; QN = [0]     # where he stands in each Hackfort photograph, and how far to push in
 def Q(sn, vo, lines, cues=None, post=.7, **kw):
     """a quote from Eric Barone in the dialogue box, his photograph (Treefort Music Fest, CC BY 2.0) in the portrait panel"""
     ph_ = next((p for p in BAR[QN[0] % len(BAR):] + BAR if have(p[0])), None); QN[0] += 1

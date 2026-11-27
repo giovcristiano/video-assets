@@ -1,5 +1,5 @@
 {
- "total": 94.829,
+ "total": 93.479,
  "scenes": [
   {
    "name": "part6",
@@ -8,7 +8,7 @@
     "n": 6,
     "title": "Together",
     "q": "Why did multiplayer take so long?",
-    "photo": "ymp_010",
+    "photo": "pk_mutiplayer_screenshot1",
     "all": [
      "The Usher",
      "A Better Harvest Moon",
@@ -114,10 +114,10 @@
         "s": 72
        }
       ],
-      "photo": "p_barone2",
-      "px": 73,
-      "py": 42,
-      "pz": 3.0,
+      "photo": "p_barone4",
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
       "name": "Eric Barone",
       "role": "ConcernedApe",
       "at": 0,
@@ -186,7 +186,10 @@
       ],
       "y": 360,
       "x": 200,
-      "at": 0,
+      "at": [
+       "n",
+       -1.0
+      ],
       "out": 10.28
      }
     ],
@@ -218,7 +221,7 @@
    "snd": [
     [
      "ui",
-     17.55
+     16.92
     ],
     [
      "pop",
@@ -245,7 +248,7 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 3.4633333333333325,
+      "len": 2.6974999999999993,
       "zoom": [
        1.02,
        1.09
@@ -254,13 +257,13 @@
      {
       "k": "zphoto",
       "src": "c_eclipse1",
-      "at": 3.06,
+      "at": 2.3,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 3.4633333333333325,
+      "len": 2.6974999999999993,
       "zoom": [
        1.09,
        1.02
@@ -269,16 +272,31 @@
      {
       "k": "zphoto",
       "src": "c_canyon2",
-      "at": 6.13,
+      "at": 4.59,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 3.4633333333333325,
+      "len": 2.6974999999999993,
       "zoom": [
        1.02,
        1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ymp_014",
+      "at": 6.89,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.6974999999999993,
+      "zoom": [
+       1.09,
+       1.02
       ]
      }
     ],
@@ -302,11 +320,15 @@
     ],
     [
      "paper",
-     31.89
+     31.13
     ],
     [
      "paper",
-     34.96
+     33.42
+    ],
+    [
+     "paper",
+     35.72
     ]
    ]
   },
@@ -340,7 +362,7 @@
     "seed": 94,
     "flat": true,
     "bg": {
-     "src": "ymp_014",
+     "src": "ymp_015",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -379,7 +401,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "ymp_015",
+      "src": "ymp_019",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
@@ -394,7 +416,7 @@
      },
      {
       "k": "zphoto",
-      "src": "ymp_019",
+      "src": "ymp_020",
       "at": 2.75,
       "credit": "",
       "b": 1.0,
@@ -463,7 +485,7 @@
     "seed": 96,
     "flat": true,
     "bg": {
-     "src": "ymp_020",
+     "src": "ymp_021",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -520,7 +542,7 @@
     "seed": 97,
     "flat": true,
     "bg": {
-     "src": "ymp_021",
+     "src": "ymp_024",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -599,14 +621,17 @@
         ]
        }
       ],
-      "at": 0,
+      "at": [
+       "f",
+       -0.8999999999999999
+      ],
       "out": 8.71
      }
     ],
     "seed": 98,
     "flat": true,
     "bg": {
-     "src": "ymp_024",
+     "src": "ymp_025",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -631,7 +656,7 @@
    "snd": [
     [
      "ui",
-     64.365
+     69.075
     ],
     [
      "pop",
@@ -711,14 +736,17 @@
        ]
       },
       "label": "From launch to multiplayer",
-      "at": 0,
+      "at": [
+       "t",
+       -1.2000000000000002
+      ],
       "out": 4.4
      }
     ],
     "seed": 100,
     "flat": true,
     "bg": {
-     "src": "ymp_025",
+     "src": "ymp_026",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -742,7 +770,7 @@
    "snd": [
     [
      "ui",
-     76.775
+     77.185
     ]
    ]
   },
@@ -752,51 +780,61 @@
    "props": {
     "els": [
      {
-      "k": "sd_toast",
-      "items": [
-       {
-        "icon": "lock",
-        "t": "A second game, in secret",
-        "at": [
-         "s",
-         -0.3
-        ]
-       },
-       {
-        "icon": "clock",
-        "t": "His guess: about three years",
-        "at": [
-         "t",
-         -0.5
-        ]
-       }
-      ],
-      "y": 380,
-      "x": 420,
-      "at": 0,
-      "out": 6.43
+      "k": "zphoto",
+      "src": "pk_farm_evening",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.495,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "pk_nightmarket",
+      "at": 2.1,
+      "credit": "",
+      "label": "A second game, in secret",
+      "sub": "His guess: about three years",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.495,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ss_14",
+      "at": 4.19,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.495,
+      "zoom": [
+       1.02,
+       1.09
+      ]
      }
     ],
     "seed": 101,
-    "flat": true,
-    "bg": {
-     "src": "ymp_026",
-     "cap": "",
-     "b": 1.0,
-     "sat": 1.0,
-     "zoom": [
-      1.0,
-      1.06
-     ]
-    }
+    "flat": true
    },
    "start": 82.375,
-   "dur": 7.635,
+   "dur": 6.285,
    "cues": {
-    "s": 2.64,
-    "t": 4.8,
-    "L_p6_12": 0.25,
-    "E_p6_12": 5.885
+    "L_p6_12": 0.2,
+    "E_p6_12": 5.835
    },
    "enter": "cut",
    "lines": [
@@ -804,16 +842,16 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      82.375
     ],
     [
-     "pop",
-     84.715
+     "paper",
+     84.275
     ],
     [
-     "pop",
-     86.675
+     "paper",
+     86.365
     ]
    ]
   },
@@ -831,17 +869,32 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 4.9190000000000005,
+      "len": 2.6595,
       "zoom": [
        1.02,
        1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ymp_031",
+      "at": 2.26,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.6595,
+      "zoom": [
+       1.09,
+       1.02
       ]
      }
     ],
     "seed": 102,
     "flat": true
    },
-   "start": 90.01,
+   "start": 88.66,
    "dur": 4.519,
    "cues": {
     "L_p6_13": 0.2,
@@ -854,7 +907,11 @@
    "snd": [
     [
      "paper",
-     90.01
+     88.66
+    ],
+    [
+     "paper",
+     90.72
     ]
    ]
   }
@@ -939,14 +996,14 @@
   },
   {
    "id": "p6_12",
-   "start": 82.625,
+   "start": 82.575,
    "dur": 5.635,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_12.wav",
    "text": "By then, Baroni had quietly started on a second game. He guessed it would take about three years."
   },
   {
    "id": "p6_13",
-   "start": 90.21,
+   "start": 88.86,
    "dur": 3.319,
    "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p6_13.wav",
    "text": "And he was about to change who was in charge of the first one."
