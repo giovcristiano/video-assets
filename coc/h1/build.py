@@ -190,7 +190,7 @@ SC3 = {
  '6.pass1': lambda e: [V('gp_b', 0, out=L('p6_10', -.3), label='April 2019', sub='Supercell changes how the game makes money', labAt=['apr', -.2]), K(e, 'cc_pass', keepreel=True)],
  '6.worlds': lambda e: [V('wc_a', 0, out=L('p6_14', -.2), label='The first World Championship', sub='2019', labAt=['first', -.3]), V('wc_b', L('p6_14', -.2), label='Hamburg, October 2019', labAt=['ham', -.3]), K(e, 'cc_bars', veil=.4)],
  '6.nova': lambda e: [V('wc_d', 0, out=L('p6_15', -.2)), dict(K(e, 'cc_result', veil=.2), out=L('p6_15', -.2)), V('wc_c', L('p6_15', -.2), label='A village game on a phone had become an esport', ls=46, labAt=['es', -1.2])],
- '7.three': lambda e: [V('mini_a', 0, out=L('p7_02', -.3), label='April 2021', sub='Three new Clash games, announced at once', subAt=['three', -.3]), V('heroes_a', L('p7_02', -.3), cy=90, caps=[cap(['q', -.2], 'Clash Quest', s=90), cap(['m', -.2], 'Clash Mini', s=90), cap(['h', -.2], 'Clash Heroes', s=90)])],
+ '7.three': lambda e: [V('mini_a', 0, out=L('p7_02', -.3), label='April 2021', sub='Three new Clash games, announced at once', subAt=['three', -.3]), K(e, 'cc_shop', keepreel=True)],
  '7.cancel': lambda e: [V('quest_b', 0, out=L('p7_05', -.15)), V('minig', L('p7_05', -.15), out=L('p7_06', -.15)), V('heroes_b', L('p7_06', -.15), out=L('p7_07', -.15)), V('quest_a', L('p7_07', -.15)),
                         C(cy=80, caps=[cap(.1, 'Clash Quest', s=84, sub='Cancelled, August 2022', subAt=['c1', -.1]), cap(L('p7_05', 0), 'Clash Mini', s=84, sub='Cancelled, March 2024', subAt=['c2', -.1]), cap(L('p7_06', 0), 'Clash Heroes', s=84, sub='Cancelled, June 2024', subAt=['c3', -.1]), cap(['none', -.2], 'None reached a full worldwide launch', s=54)])],
  '7.dozen': lambda e: [dict(K(e, 'cc_result', rows=[], keepreel=True), out=L('p7_08b', -.2)), V('rw_a', L('p7_08b', -.2), out=['ev', -.4], cy=80, caps=[cap(['rw', -.2], 'Rush Wars', s=90, sub='2019 · about 3 months')]), V('ev_a', ['ev', -.4], cy=80, caps=[cap(['ev', -.2], 'Everdale', s=90, sub='Ended October 2022')])],
@@ -211,7 +211,7 @@ SC3 = {
  '8.squad': lambda e: [V('sq_a', 0, out=L('p8_15', -.2), label='Squad Busters', sub='Worldwide launch: May 2024', subAt=['may', -.3]), V('sq_b', L('p8_15', -.2)), K(e, 'cc_result', 1, veil=.3)],
  '9.players': lambda e: [V('th19_a', 0, hud=e[0]['hud'], big=e[0]['big'], veil=.2)],
  '9.stay': lambda e: [V('sc26_a', 0, title='Not the fastest growing game Supercell has', ts=50, sub='The one that does not go away', subAt=['away', -.4])],
- '9.worlds26': lambda e: [V('wc26_a', 0), K(e, 'cc_result', veil=.25)],
+ '9.worlds26': lambda e: [V('wc_e', 0), K(e, 'cc_result', veil=.25)],
  '9.titans': lambda e: [V('th19_b', 0, out=L('p9_09', -.4)), K(e, 'cc_popup', veil=.15), V('th19_c', L('p9_09', -.4), ss=1.3, label='Town Hall 19', sub='16 November 2026', labAt=['th', -.3], cy=70, caps=[cap(['def', -.2], 'New defences', s=60, sub='Troops that guard the Town Hall itself', subAt=['tr', -.3])])],
  '9.builder': lambda e: [V('bye_b', 0, out=L('p9_17', -.3), label='A builder is finishing an upgrade', ls=50, labAt=['b', -.2]), K(e, 'cc_village')],
 }

@@ -38,43 +38,89 @@
       ]
      },
      {
-      "k": "cc_video",
-      "src": "heroes_a",
-      "at": [
-       "L_p7_02",
-       -0.3
-      ],
-      "cy": 90,
-      "caps": [
+      "k": "cc_shop",
+      "at": 0,
+      "veil": 0.16,
+      "title": "April 2021",
+      "h": 700,
+      "items": [
        {
+        "name": "Clash Quest",
+        "big": "1",
+        "price": "New",
         "at": [
          "q",
          -0.2
-        ],
-        "text": "Clash Quest",
-        "s": 90
+        ]
        },
        {
+        "name": "Clash Mini",
+        "big": "2",
+        "price": "New",
         "at": [
          "m",
          -0.2
-        ],
-        "text": "Clash Mini",
-        "s": 90
+        ]
        },
        {
+        "name": "Clash Heroes",
+        "big": "3",
+        "price": "New",
         "at": [
          "h",
          -0.2
-        ],
-        "text": "Clash Heroes",
-        "s": 90
+        ]
        }
+      ],
+      "foot": "Three new Clash games, announced at once",
+      "footAt": [
+       "three",
+       -0.3
       ]
      }
     ],
     "seed": 85,
-    "flat": true
+    "flat": true,
+    "bg": [
+     {
+      "src": "ls_2021apr",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.9933333333333327
+     },
+     {
+      "src": "ls21l",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 3.843333333333333,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 8.086666666666666
+     },
+     {
+      "src": "ls21h",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 7.936666666666666,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
    },
    "start": 7.8,
    "dur": 12.28,
@@ -101,18 +147,18 @@
     ],
     [
      "ui",
-     14.97
+     7.8
     ],
     [
-     "tick",
+     "pop",
      15.1
     ],
     [
-     "tick",
+     "pop",
      16.26
     ],
     [
-     "tick",
+     "pop",
      17.67
     ]
    ]
