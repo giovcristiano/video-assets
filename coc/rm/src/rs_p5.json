@@ -1,0 +1,1714 @@
+{
+ "total": 122.5,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "cc_chapter",
+   "props": {
+    "n": 5,
+    "title": "The Shield",
+    "q": "Why did one rule make players furious?",
+    "photo": "ls_dark"
+   },
+   "start": 0.0,
+   "dur": 7.8,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "shield",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_th9",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": -2
+       }
+      ],
+      "title": "The shield",
+      "titleAt": [
+       "sh",
+       -0.3
+      ],
+      "sub": "For hours, nobody else can attack you",
+      "subAt": [
+       "hours",
+       -0.2
+      ],
+      "shield": {
+       "at": [
+        "get",
+        0.2
+       ],
+       "i": 0,
+       "j": 0,
+       "rx": 540,
+       "ry": 340
+      },
+      "hud": {
+       "battle": false,
+       "shop": false,
+       "shield": {
+        "at": [
+         "get",
+         0.2
+        ],
+        "text": "Shield active"
+       }
+      },
+      "walls": {
+       "r": 4.5,
+       "at": -2,
+       "per": 0.006
+      }
+     }
+    ],
+    "seed": 65,
+    "flat": true
+   },
+   "start": 7.8,
+   "dur": 11.343,
+   "cues": {
+    "sh": 2.51,
+    "att": 4.723,
+    "get": 6.623,
+    "hours": 7.893,
+    "L_p5_01": 0.4,
+    "E_p5_01": 3.313,
+    "L_p5_02": 3.963,
+    "E_p5_02": 10.443
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "tick",
+     14.623
+    ],
+    [
+     "tick",
+     14.623
+    ],
+    [
+     "tick",
+     7.8
+    ]
+   ]
+  },
+  {
+   "name": "trick",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_gold_storage",
+        "i": -2,
+        "j": 1,
+        "w": 120,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -2,
+        "w": 125,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -3,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 2,
+        "j": 2,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": -1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": 1,
+        "j": 0,
+        "w": 110,
+        "at": -2
+       },
+       {
+        "sp": "s_th9",
+        "i": -1,
+        "j": -1,
+        "w": 190,
+        "at": -2,
+        "to": [
+         6,
+         -2
+        ],
+        "moveAt": [
+         "out",
+         -0.6
+        ],
+        "moveDur": 1.1,
+        "label": "Town Hall",
+        "sub": "Left outside, on purpose",
+        "labAt": [
+         "left",
+         -0.6
+        ]
+       }
+      ],
+      "walls": {
+       "r": 4,
+       "at": -3
+      },
+      "title": "The trick",
+      "titleAt": [
+       "tr",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 19.143,
+   "dur": 8.55,
+   "cues": {
+    "tr": 1.87,
+    "out": 4.55,
+    "left": 6.67,
+    "L_p5_03": 0.0,
+    "E_p5_03": 2.52,
+    "L_p5_04": 3.17,
+    "E_p5_04": 7.65
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03",
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.143
+    ],
+    [
+     "pop",
+     19.143
+    ],
+    [
+     "pop",
+     19.143
+    ],
+    [
+     "pop",
+     19.143
+    ],
+    [
+     "pop",
+     19.143
+    ],
+    [
+     "pop",
+     19.143
+    ],
+    [
+     "pop",
+     19.143
+    ],
+    [
+     "roll",
+     19.143,
+     18.343
+    ],
+    [
+     "land",
+     19.143
+    ],
+    [
+     "whoosh1",
+     23.093
+    ],
+    [
+     "tick",
+     19.143
+    ]
+   ]
+  },
+  {
+   "name": "trick2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_gold_storage",
+        "i": -2,
+        "j": 1,
+        "w": 120,
+        "at": -2,
+        "glow": [
+         "kept",
+         0
+        ],
+        "label": "Gold: kept",
+        "labAt": [
+         "kept",
+         0
+        ]
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -2,
+        "w": 125,
+        "at": -2,
+        "glow": [
+         "kept",
+         0.2
+        ],
+        "label": "Elixir: kept",
+        "labAt": [
+         "kept",
+         0.2
+        ]
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -3,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 2,
+        "j": 2,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": -1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": 1,
+        "j": 0,
+        "w": 110,
+        "at": -2
+       },
+       {
+        "sp": "s_th9",
+        "i": 6,
+        "j": -2,
+        "w": 190,
+        "at": -2,
+        "dimAt": [
+         "des",
+         0.2
+        ],
+        "gain": {
+         "at": [
+          "tro",
+          -0.1
+         ],
+         "text": "+ Trophies for the attacker",
+         "c": "#8fd0ff"
+        }
+       }
+      ],
+      "walls": {
+       "r": 4,
+       "at": -3
+      },
+      "shield": {
+       "at": [
+        "free",
+        -0.1
+       ],
+       "i": 0,
+       "j": 0,
+       "rx": 400,
+       "ry": 260
+      },
+      "hud": {
+       "battle": false,
+       "shop": false,
+       "shield": {
+        "at": [
+         "free",
+         -0.1
+        ],
+        "text": "Free shield"
+       }
+      }
+     }
+    ],
+    "seed": 67,
+    "flat": true
+   },
+   "start": 27.693,
+   "dur": 8.03,
+   "cues": {
+    "des": 0.75,
+    "tro": 1.56,
+    "free": 4.19,
+    "kept": 5.28,
+    "L_p5_05": 0.0,
+    "E_p5_05": 7.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "pop",
+     27.693
+    ],
+    [
+     "tick",
+     29.153
+    ],
+    [
+     "tick",
+     27.693
+    ],
+    [
+     "tick",
+     31.783
+    ],
+    [
+     "tick",
+     31.783
+    ]
+   ]
+  },
+  {
+   "name": "th11",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_th",
+      "at": 0,
+      "title": "10 December 2015",
+      "sub": "Described as the biggest update the game had ever had",
+      "subAt": [
+       "big",
+       -0.6
+      ],
+      "items": [
+       {
+        "sp": "s_th8",
+        "label": "Town Hall 8"
+       },
+       {
+        "sp": "s_th9",
+        "label": "Town Hall 9"
+       },
+       {
+        "sp": "s_th10",
+        "label": "Town Hall 10"
+       },
+       {
+        "sp": "s_th11",
+        "label": "Town Hall 11",
+        "sub": "New"
+       }
+      ],
+      "f0": 1,
+      "cam": [
+       {
+        "at": [
+         "th",
+         -0.5
+        ],
+        "i": 3
+       }
+      ],
+      "travel": 1.2,
+      "out": [
+       "L_p5_07",
+       -0.1
+      ]
+     },
+     {
+      "k": "cc_village",
+      "at": [
+       "L_p5_07",
+       -0.3
+      ],
+      "items": [
+       {
+        "sp": "s_th11",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": -2
+       }
+      ],
+      "dim": 0.3,
+      "walls": {
+       "r": 4.5,
+       "at": -2,
+       "per": 0.006
+      }
+     },
+     {
+      "k": "cc_popup",
+      "at": [
+       "L_p5_07",
+       -0.1
+      ],
+      "title": "What's new",
+      "left": true,
+      "w": 1000,
+      "h": 560,
+      "gap": 30,
+      "lines": [
+       {
+        "text": "A new level: Town Hall 11",
+        "at": [
+         "lvl",
+         -0.3
+        ],
+        "s": 50
+       },
+       {
+        "text": "A new hero",
+        "at": [
+         "hero",
+         -0.3
+        ],
+        "s": 50
+       },
+       {
+        "text": "A larger map",
+        "at": [
+         "map",
+         -0.3
+        ],
+        "s": 50
+       }
+      ]
+     }
+    ],
+    "seed": 68,
+    "flat": true
+   },
+   "start": 35.723,
+   "dur": 13.005,
+   "cues": {
+    "d": 0.26,
+    "th": 2.49,
+    "big": 5.83,
+    "lvl": 9.045,
+    "hero": 9.995,
+    "map": 11.055,
+    "L_p5_06": 0.0,
+    "E_p5_06": 7.905,
+    "L_p5_07": 8.555,
+    "E_p5_07": 12.105
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06",
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.723
+    ],
+    [
+     "tick",
+     37.713
+    ],
+    [
+     "ui",
+     43.978
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "pop",
+     35.723
+    ],
+    [
+     "tick",
+     35.723
+    ],
+    [
+     "ui",
+     44.178
+    ],
+    [
+     "tick",
+     44.468
+    ],
+    [
+     "tick",
+     45.418
+    ],
+    [
+     "tick",
+     46.478
+    ]
+   ]
+  },
+  {
+   "name": "ended",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_gold_storage",
+        "i": -2,
+        "j": 1,
+        "w": 120,
+        "at": -2,
+        "gain": {
+         "at": [
+          "raid",
+          -0.2
+         ],
+         "text": "Raided",
+         "c": "#ff9a88"
+        },
+        "dimAt": [
+         "raid",
+         -0.2
+        ]
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -2,
+        "w": 125,
+        "at": -2,
+        "gain": {
+         "at": [
+          "raid",
+          0.1
+         ],
+         "text": "Raided",
+         "c": "#ff9a88"
+        },
+        "dimAt": [
+         "raid",
+         0.1
+        ]
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -3,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 2,
+        "j": 2,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": -1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": 1,
+        "j": 0,
+        "w": 110,
+        "at": -2
+       },
+       {
+        "sp": "s_th9",
+        "i": 6,
+        "j": -2,
+        "w": 190,
+        "at": -2,
+        "dimAt": [
+         "no",
+         -0.3
+        ],
+        "label": "Town Hall destroyed",
+        "labAt": [
+         "no",
+         -0.3
+        ]
+       }
+      ],
+      "walls": {
+       "r": 4,
+       "at": -3
+      },
+      "title": "After the update",
+      "shield": {
+       "at": -1,
+       "breakAt": [
+        "no",
+        0.2
+       ],
+       "i": 0,
+       "j": 0,
+       "rx": 400,
+       "ry": 260
+      },
+      "hud": {
+       "battle": false,
+       "shop": false,
+       "shield": {
+        "at": [
+         "no",
+         0.3
+        ],
+        "text": "No shield",
+        "c": "#ff9a88"
+       }
+      }
+     }
+    ],
+    "seed": 69,
+    "flat": true
+   },
+   "start": 48.728,
+   "dur": 10.98,
+   "cues": {
+    "end": 0.84,
+    "no": 3.46,
+    "farm": 6.8,
+    "raid": 9.22,
+    "L_p5_08": 0.0,
+    "E_p5_08": 5.52,
+    "L_p5_09": 6.17,
+    "E_p5_09": 10.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08",
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.728
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "tick",
+     57.748
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "tick",
+     58.048
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "pop",
+     48.728
+    ],
+    [
+     "tick",
+     48.728
+    ],
+    [
+     "tick",
+     48.728
+    ],
+    [
+     "sub",
+     52.388
+    ],
+    [
+     "tick",
+     52.488
+    ]
+   ]
+  },
+  {
+   "name": "furious",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_result",
+      "at": 0,
+      "bad": true,
+      "veil": 0.45,
+      "title": "Town Hall 11 update",
+      "ts": 70,
+      "sub": "The reaction was furious",
+      "subAt": [
+       "fur",
+       -0.3
+      ],
+      "stars": [],
+      "rows": [
+       {
+        "label": "Finnish media",
+        "k": "red",
+        "text": "Most controversial update ever",
+        "w": 760,
+        "lw": 300,
+        "at": [
+         "most",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 70,
+    "flat": true,
+    "bg": {
+     "src": "ls_dark",
+     "cap": "Clash of Clans \u00b7 Supercell",
+     "b": 0.4
+    }
+   },
+   "start": 59.708,
+   "dur": 7.58,
+   "cues": {
+    "fur": 1.06,
+    "fin": 2.2,
+    "most": 3.43,
+    "L_p5_10": 0.0,
+    "E_p5_10": 6.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.708
+    ],
+    [
+     "tick",
+     62.538
+    ]
+   ]
+  },
+  {
+   "name": "patch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_th11",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": -2
+       }
+      ],
+      "dim": 0.3,
+      "walls": {
+       "r": 4.5,
+       "at": -2,
+       "per": 0.006
+      }
+     },
+     {
+      "k": "cc_popup",
+      "at": 0,
+      "title": "Update",
+      "left": true,
+      "w": 1240,
+      "h": 600,
+      "gap": 34,
+      "lines": [
+       {
+        "text": "17 December 2015",
+        "s": 42,
+        "c": "#9a8358",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "text": "More protection for players",
+        "badge": "Patched",
+        "bc": "#62b81c",
+        "at": [
+         "prot",
+         -0.4
+        ],
+        "s": 50
+       },
+       {
+        "text": "Town Hall outside the walls: free shield",
+        "s": 44,
+        "at": [
+         "rule",
+         -0.5
+        ],
+        "strike": [
+         "rule",
+         0.3
+        ],
+        "badge": "Still gone",
+        "badgeAt": [
+         "in",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 71,
+    "flat": true
+   },
+   "start": 67.288,
+   "dur": 12.545,
+   "cues": {
+    "d": 1.23,
+    "patch": 3.24,
+    "prot": 4.7,
+    "rule": 6.675,
+    "in": 9.515,
+    "L_p5_11": 0.0,
+    "E_p5_11": 5.795,
+    "L_p5_12": 6.445,
+    "E_p5_12": 11.545
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11",
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "pop",
+     67.288
+    ],
+    [
+     "tick",
+     67.288
+    ],
+    [
+     "ui",
+     67.288
+    ],
+    [
+     "tick",
+     68.318
+    ],
+    [
+     "tick",
+     71.588
+    ],
+    [
+     "tick",
+     73.463
+    ],
+    [
+     "sub",
+     74.263
+    ]
+   ]
+  },
+  {
+   "name": "royale",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_result",
+      "at": 0,
+      "veil": 0.4,
+      "title": "Clash Royale",
+      "sub": "A second game in the same world",
+      "subAt": [
+       "cr",
+       0.2
+      ],
+      "stars": [
+       [
+        "cr",
+        -0.1
+       ],
+       [
+        "cr",
+        0.1
+       ],
+       [
+        "cr",
+        0.3
+       ]
+      ],
+      "rows": [
+       {
+        "label": "Card battles",
+        "k": "blue",
+        "text": "3 minutes",
+        "at": [
+         "three",
+         -0.3
+        ]
+       },
+       {
+        "label": "Worldwide launch",
+        "k": "gold",
+        "text": "2 March 2016",
+        "at": [
+         "d",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 72,
+    "flat": true,
+    "bg": {
+     "src": "ls9",
+     "cap": "Clash of Clans \u00b7 Supercell",
+     "b": 0.4
+    }
+   },
+   "start": 79.833,
+   "dur": 14.07,
+   "cues": {
+    "mar": 0.16,
+    "cr": 4.89,
+    "three": 8.78,
+    "d": 12.07,
+    "L_p5_13": 0.0,
+    "E_p5_13": 6.02,
+    "L_p5_13b": 6.67,
+    "E_p5_13b": 13.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13",
+    "p5_13b"
+   ],
+   "snd": [
+    [
+     "ui",
+     79.833
+    ],
+    [
+     "tick",
+     88.313
+    ],
+    [
+     "tick",
+     91.603
+    ]
+   ]
+  },
+  {
+   "name": "sold",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "tencent",
+      "at": 0,
+      "credit": "Wishva de Silva \u00b7 CC BY-SA 4.0",
+      "label": "June 2016",
+      "sub": "Tencent, Shenzhen",
+      "labAt": [
+       "june",
+       -0.2
+      ],
+      "subAt": [
+       "ten",
+       -0.2
+      ],
+      "b": 0.8,
+      "pos": "50% 40%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_shop",
+      "at": [
+       "p",
+       -0.6
+      ],
+      "title": "June 2016",
+      "x": 260,
+      "w": 700,
+      "h": 820,
+      "veil": 0.45,
+      "items": [
+       {
+        "name": "Share of Supercell",
+        "big": "84.3%",
+        "bs": 104,
+        "qty": "Up to \u00b7 Tencent and partners",
+        "qs": 28,
+        "price": "$8.6B",
+        "at": [
+         "p",
+         -0.3
+        ],
+        "pressAt": [
+         "n",
+         1.0
+        ],
+        "sold": "Agreed"
+       }
+      ],
+      "foot": "Whole company: $10.2B",
+      "footAt": [
+       "v",
+       -0.6
+      ]
+     },
+     {
+      "k": "cc_chat",
+      "at": [
+       "L_p5_16b",
+       -0.2
+      ],
+      "side": "right",
+      "w": 700,
+      "clan": "Supercell",
+      "info": "June 2016",
+      "msgs": [
+       {
+        "kind": "join",
+        "text": "Tencent joined the clan",
+        "at": [
+         "L_p5_16b",
+         0
+        ]
+       },
+       {
+        "kind": "join",
+        "c": "#c0392b",
+        "text": "SoftBank left the clan",
+        "at": [
+         "sold",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 73,
+    "flat": true
+   },
+   "start": 93.903,
+   "dur": 23.45,
+   "cues": {
+    "june": 0.2,
+    "ten": 4.3,
+    "p": 6.73,
+    "n": 9.63,
+    "v": 14.1,
+    "sb": 16.12,
+    "sold": 20.97,
+    "L_p5_14": 0.0,
+    "E_p5_14": 2.62,
+    "L_p5_15": 3.27,
+    "E_p5_15": 11.82,
+    "L_p5_16": 12.47,
+    "E_p5_16": 15.44,
+    "L_p5_16b": 16.09,
+    "E_p5_16b": 22.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_14",
+    "p5_15",
+    "p5_16",
+    "p5_16b"
+   ],
+   "snd": [
+    [
+     "paper",
+     93.903
+    ],
+    [
+     "ui",
+     100.033
+    ],
+    [
+     "pop",
+     100.333
+    ],
+    [
+     "coin",
+     104.533
+    ],
+    [
+     "ui",
+     109.793
+    ],
+    [
+     "tick",
+     109.993
+    ],
+    [
+     "tick",
+     114.573
+    ]
+   ]
+  },
+  {
+   "name": "room6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "niitty",
+      "at": 0,
+      "credit": "Drefer \u00b7 CC BY-SA 4.0",
+      "label": "Six years earlier",
+      "sub": "One room and a coffee maker",
+      "subAt": [
+       "room",
+       -0.3
+      ],
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 117.353,
+   "dur": 4.847,
+   "cues": {
+    "six": 0.03,
+    "room": 1.7,
+    "L_p5_17": -0.0,
+    "E_p5_17": 3.547
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     117.353
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 8.2,
+   "dur": 2.913,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_01.wav",
+   "text": "To understand it, you need to know about the shield."
+  },
+  {
+   "id": "p5_02",
+   "start": 11.763,
+   "dur": 6.48,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_02.wav",
+   "text": "When your village is attacked and badly beaten, you get a shield. For hours, nobody else can attack you."
+  },
+  {
+   "id": "p5_03",
+   "start": 19.143,
+   "dur": 2.52,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_03.wav",
+   "text": "And for years, players had used a trick."
+  },
+  {
+   "id": "p5_04",
+   "start": 22.313,
+   "dur": 4.48,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_04.wav",
+   "text": "They moved their Town Hall outside the walls, and left it there on purpose."
+  },
+  {
+   "id": "p5_05",
+   "start": 27.693,
+   "dur": 7.03,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_05.wav",
+   "text": "An attacker would destroy it for easy trophies, and leave. The owner got a free shield, and kept all the gold and elixir."
+  },
+  {
+   "id": "p5_06",
+   "start": 35.723,
+   "dur": 7.905,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_06.wav",
+   "text": "On the 10th of December 2015, the Town Hall 11 update arrived. It was described as the biggest the game had ever had."
+  },
+  {
+   "id": "p5_07",
+   "start": 44.278,
+   "dur": 3.55,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_07.wav",
+   "text": "It added a new level, a new hero, and a larger map."
+  },
+  {
+   "id": "p5_08",
+   "start": 48.728,
+   "dur": 5.52,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_08.wav",
+   "text": "And it ended the trick. Destroying a Town Hall no longer gave its owner a shield."
+  },
+  {
+   "id": "p5_09",
+   "start": 54.898,
+   "dur": 3.91,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_09.wav",
+   "text": "Players who had farmed in peace for years were suddenly being raided."
+  },
+  {
+   "id": "p5_10",
+   "start": 59.708,
+   "dur": 6.58,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_10.wav",
+   "text": "The reaction was furious. Finnish media called it the most controversial update in the history of the game."
+  },
+  {
+   "id": "p5_11",
+   "start": 67.288,
+   "dur": 5.795,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_11.wav",
+   "text": "One week later, on the 17th of December, Supercell patched it, and gave players more protection."
+  },
+  {
+   "id": "p5_12",
+   "start": 73.733,
+   "dur": 5.1,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_12.wav",
+   "text": "But the rule itself stayed. The Town Hall has been inside the walls ever since."
+  },
+  {
+   "id": "p5_13",
+   "start": 79.833,
+   "dur": 6.02,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_13.wav",
+   "text": "In March 2016, Supercell released a second game set in the same world. Clash Royale."
+  },
+  {
+   "id": "p5_13b",
+   "start": 86.503,
+   "dur": 6.5,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_13b.wav",
+   "text": "It took the same characters, and put them into three-minute card battles. It launched worldwide on the 2nd of March."
+  },
+  {
+   "id": "p5_14",
+   "start": 93.903,
+   "dur": 2.62,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_14.wav",
+   "text": "And that June, the company was sold again."
+  },
+  {
+   "id": "p5_15",
+   "start": 97.173,
+   "dur": 8.55,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_15.wav",
+   "text": "The Chinese giant Tencent led a group that agreed to buy up to 84.3 percent of Supercell, for 8.6 billion dollars."
+  },
+  {
+   "id": "p5_16",
+   "start": 106.373,
+   "dur": 2.97,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_16.wav",
+   "text": "The whole company was valued at 10.2 billion."
+  },
+  {
+   "id": "p5_16b",
+   "start": 109.993,
+   "dur": 6.46,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_16b.wav",
+   "text": "SoftBank, which had led the 1.53 billion dollar deal three years before, sold everything it held."
+  },
+  {
+   "id": "p5_17",
+   "start": 117.353,
+   "dur": 3.547,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/p5_17.wav",
+   "text": "Six years earlier, it had been one room and a coffee maker."
+  }
+ ],
+ "t0": 551.108
+}

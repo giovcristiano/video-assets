@@ -23,7 +23,7 @@ def TH(n): return f's_th{n}'
 def VIL(th=8, extra=(), walls=4.5, wat=0, at=0, stag=.0, **kw):
     it = [dict(sp=TH(th), i=0, j=0, w=230, at=at), dict(sp='s_gold_storage', i=-3, j=1, w=120, at=at), dict(sp='s_elixir_storage', i=1, j=-3, w=125, at=at), dict(sp='s_gold_mine', i=-4, j=-2, w=105, at=at),
           dict(sp='s_elixir_col', i=-2, j=-4, w=92, at=at), dict(sp='s_cannon', i=3, j=1, w=100, at=at), dict(sp='s_archer', i=1, j=3, w=78, at=at), dict(sp='s_builder_hut', i=6, j=-5, w=76, at=at), dict(sp='s_clan_castle', i=-3, j=4, w=120, at=at)]
-    d = dict(k='cc_village', at=0, items=it + list(extra), **kw)
+    d = dict(k='cc_village', at=kw.pop('eat', 0), items=it + list(extra), **kw)
     if walls: d['walls'] = {'r': walls, 'at': wat, 'per': .006}
     return d
 GRASS = dict(k='cc_village', at=0, items=[])
@@ -37,7 +37,7 @@ COLD = [
    els=[Z('cc_shop', at=0, title='Super Bowl XLIX', items=[{'name': '60 seconds\nof television', 'big': '0:60', 'qty': '1 February 2015', 'price': 'About $9M', 'at': .2, 'pressAt': ['cost', .9], 'sold': 'Bought'}], out=['actor', -.1]),
         P('p_neeson', ['actor', -.1], what='Liam Neeson, 2008', label='Liam Neeson', sub='The actor in the advert', labAt=['actor', .3], pos='50% 25%')]),
  B('free', ['co03'], post=.6, flat=True, cues={'free': 'was free', 'con': 'no console', 'box': 'no box', 'seq': 'no sequel'},
-   els=[VIL(8, dim=.25), Z('cc_popup', at=.1, title='Clash of Clans', w=1000, h=620, left=True, lines=[{'g': True, 'text': 'Free', 's': 96, 'at': ['free', -.1]}, {'text': 'Console', 'at': ['con', -.3], 'strike': ['con', .25], 's': 50}, {'text': 'Box', 'at': ['box', -.3], 'strike': ['box', .2], 's': 50}, {'text': 'Sequel', 'at': ['seq', -.3], 'strike': ['seq', .3], 's': 50}])]),
+   els=[VIL(8, dim=.25), Z('cc_popup', at=.1, title='Clash of Clans', w=1000, h=620, left=True, lines=[{'g': True, 'text': 'Free', 's': 96, 'at': ['free', -.1], 'hold': True}, {'text': 'Console', 'at': ['con', -.3], 'strike': ['con', .25], 's': 50}, {'text': 'Box', 'at': ['box', -.3], 'strike': ['box', .2], 's': 50}, {'text': 'Sequel', 'at': ['seq', -.3], 'strike': ['seq', .3], 's': 50}])]),
  B('rev', ['co04'], post=.6, flat=True, cues={'n': '2.3 billion', 'three': 'three games'}, bg=BG('ls10', b=.5),
    els=[Z('cc_bars', at=0, veil=.35, title='The company behind it', rows=[{'k': 'gold', 'sp': 's_gold_storage', 'label': 'Revenue, 2015', 'to': 2.3, 'dec': 1, 'pre': '$', 'unit': 'B', 'at': ['n', -.3], 'show': .4, 'dur': 1.4}], foot='With just three games', footAt=['three', -.3])]),
  B('small', ['co05'], post=.5, flat=True, cues={'three': 'Three years', 'fin': 'Finland', 'thrown': 'thrown'},
@@ -65,7 +65,7 @@ P1 = [
  B('leave', ['p1_04'], post=.5, flat=True, cues={'l': 'leaves', 'f': 'follows'}, bg=BG('helsinki2', b=.4),
    els=[Z('cc_chat', at=0, clan='Digital Chocolate', info='Helsinki studio', badge=['#c9ccd4', '#7c808c'], msgs=[{'kind': 'join', 'c': '#c0392b', 'text': 'Mikko Kodisoja left the clan', 'at': ['l', -.1]}, {'kind': 'join', 'c': '#c0392b', 'text': 'Ilkka Paananen left the clan', 'at': ['f', -.1]}], big={'text': '2010', 'at': .2})]),
  B('found', ['p1_05'], post=.6, flat=True, cues={'d': '14th', 'four': 'four other', 'reg': 'register', 'sc': 'Supercell'},
-   els=[GRASS, Z('cc_popup', at=0, title='Create clan', w=1050, h=660, lines=[{'text': '14 May 2010', 'at': ['d', -.2], 's': 46}, {'text': 'Founders: 6', 'at': ['four', -.2], 's': 46}, {'text': 'Clan name', 'at': ['reg', .3], 's': 34, 'c': '#9a8358'}, {'g': True, 'text': 'Supercell', 's': 110, 'at': ['sc', -.15]}],
+   els=[GRASS, Z('cc_popup', at=0, title='Create clan', w=1050, h=660, lines=[{'text': '14 May 2010', 'at': ['d', -.2], 's': 46}, {'text': 'Founders: 6', 'at': ['four', -.2], 's': 46}, {'text': 'Clan name', 'at': ['reg', .3], 's': 34, 'c': '#9a8358'}, {'g': True, 'text': 'Supercell', 's': 110, 'at': ['sc', -.15], 'hold': True}],
           btns=[{'text': 'Create', 'at': ['reg', .3], 'pressAt': ['sc', .6]}])]),
  B('office', ['p1_06'], post=.5, flat=True, cues={'n': 'Niittykumpu', 'e': 'Espoo'}, els=[P('niitty', 0, label='Niittykumpu', sub='A district of Espoo, just outside Helsinki', labAt=['n', -.2], subAt=['e', -.4])]),
  B('room', ['p1_07'], post=.5, flat=True, cues={'r': '30 square', 'd': 'six desks', 'c': 'coffee'}, bg=BG('niitty', b=.3),
@@ -76,7 +76,7 @@ P1 = [
           {'k': 'elixir', 'sp': 's_elixir_storage', 'label': 'Seed round, October 2010', 'to': 750000, 'pre': '€', 'at': ['c', -.4]}])]),
  B('cells', ['p1_10'], post=.5, flat=True, cues={'big': 'The idea', 'cells': 'cells', 'each': 'each make', 'dec': 'decide'},
    els=[dict(k='cc_village', at=0, title='Small teams, called cells', titleAt=['cells', -.6], sub='Each one decides what happens to its own game', subAt=['dec', -.2], items=[
-          {'sp': 's_builder_hut', 'i': -7, 'j': -2, 'w': 100, 'at': ['cells', -.5]}, {'sp': 's_builder_hut', 'i': -2, 'j': -2, 'w': 100, 'at': ['cells', -.3]}, {'sp': 's_builder_hut', 'i': 3, 'j': -2, 'w': 100, 'at': ['cells', -.1]},
+          {'sp': 's_builder_hut', 'i': -7, 'j': -2, 'w': 100, 'at': .2}, {'sp': 's_builder_hut', 'i': -2, 'j': -2, 'w': 100, 'at': .45}, {'sp': 's_builder_hut', 'i': 3, 'j': -2, 'w': 100, 'at': .7},
           {'sp': 's_th1', 'i': -4, 'j': 2, 'w': 170, 'at': ['each', -.1], 'label': "A cell's game"}, {'sp': 's_th2', 'i': 1, 'j': 2, 'w': 170, 'at': ['each', .2], 'label': 'A game'}, {'sp': 's_th3', 'i': 6, 'j': 2, 'w': 170, 'at': ['each', .5], 'label': 'A game'}])]),
  B('power', ['p1_10b'], post=.5, flat=True, cues={'goal': 'his goal', 'least': 'least powerful'},
    els=[P('p_paananen', 0, what='Ilkka Paananen, 2021', label='Ilkka Paananen', sub='His stated goal: to be the least powerful chief executive in the world', subAt=['least', -.6], pos='50% 25%')]),
@@ -124,12 +124,12 @@ P2 = [
  B('sixm', ['p2_10'], post=.5, flat=True, cues={'dev': 'developers', 'six': 'about six'},
    els=[Z('cc_timer', at=0, sp='s_th8', w=340, title='Time to make the game', sub='According to one of its developers', name='Clash of Clans', steps=[{'at': ['six', -.2], 'text': 'About 6 months', 'frac': .55}])]),
  B('kills', ['p2_11', 'p2_12'], gaps=[.4], post=.5, flat=True, cues={'pets': 'Pets versus Orcs', 'month': 'a little over', 'bb': 'Battle Buddies', 'money': 'not making money'}, bg=BG('champagne', b=.3),
-   els=[Z('cc_result', at=['pets', -.4], bad=True, veil=.45, title='Pets vs Orcs', ts=76, sub='2012', stars=[], rows=[{'label': 'Pulled after', 'k': 'red', 'text': 'A little over a month', 'at': ['month', -.3]}], out=L('p2_12', -.2)),
+   els=[Z('cc_result', at=.1, bad=True, veil=.45, title='Pets vs Orcs', ts=76, sub='2012', stars=[], rows=[{'label': 'Pulled after', 'k': 'red', 'text': 'A little over a month', 'at': ['month', -.3]}], out=L('p2_12', -.2)),
         Z('cc_result', at=L('p2_12', -.15), bad=True, veil=.45, title='Battle Buddies', ts=76, sub='Cancelled, 2012', stars=[], rows=[{'label': 'Reason', 'k': 'red', 'text': 'Not making money', 'at': ['money', -.4]}])]),
  B('hay', ['p2_13'], post=.5, flat=True, cues={'june': 'June 2012', 'hay': 'Hay Day', 'w': 'It worked'}, bg=BG('bg_village', b=.55),
    els=[Z('cc_result', at=0, veil=.25, title='Hay Day', sub='A farming game · App Store, June 2012', subAt=['hay', .2], stars=[['w', -.1], ['w', .12], ['w', .34]])]),
  B('launch', ['p2_14', 'p2_15'], gaps=[.5], post=.6, flat=True, cues={'d': '2nd of August', 'm': 'Magic', 'ip': 'iPhone and iPad', 'real': 'real name'}, bg=BG('hq2', b=.25),
-   els=[Z('cc_frame', at=0, kind='ipad', w=980, dy=-20, over='Magic', over2='Code name', chip='2 August 2012', chipAt=['d', -.2], label='Released for iPhone and iPad', labAt=['ip', -.4], out=L('p2_15', -.25)),
+   els=[Z('cc_frame', at=0, kind='ipad', w=980, dy=-20, src='sc_frost', pos='40% 60%', b=.4, over='Magic', over2='Code name', chip='2 August 2012', chipAt=['d', -.2], label='Released for iPhone and iPad', labAt=['ip', -.4], out=L('p2_15', -.25)),
         Z('cc_frame', at=L('p2_15', -.25), kind='ipad', w=980, dy=-20, src='ls2019', chip='2 August 2012', chipAt=0, label='Clash of Clans', ls=70, labAt=L('p2_15', 0))]),
  B('reviews', ['p2_15b'], post=.5, flat=True, cues={'a': '148Apps', 'g': 'Gamezebo'}, bg=BG('ls2019', b=.4),
    els=[Z('cc_popup', at=0, veil=.2, title='First reviews', left=True, w=1050, h=520, gap=34, lines=[{'text': '148Apps', 'badge': '3 August 2012', 'bc': '#3b93e6', 'at': ['a', -.3], 's': 56}, {'text': 'Gamezebo', 'badge': '7 August 2012', 'bc': '#3b93e6', 'at': ['g', -.3], 's': 56}])]),
@@ -163,8 +163,8 @@ P3 = [
  B('deal', ['p3_11', 'p3_12'], gaps=[.45], post=.6, flat=True, cues={'p': '51 percent', 'n': '1.53 billion', 'v': '3 billion', 'old': 'three years old'},
    els=[VIL(9, at=-2, wat=-2, dim=.3), Z('cc_shop', at=0, title='October 2013', w=700, h=800, items=[{'name': 'Share of Supercell', 'big': '51%', 'bs': 120, 'qty': 'SoftBank and GungHo', 'qs': 34, 'price': '$1.53B', 'at': ['p', -.3], 'pressAt': ['n', .9], 'sold': 'Sold'}], foot='Whole company: $3B', footAt=['v', -.5])]),
  B('android', ['p3_13', 'p3_13b'], gaps=[.4], post=.5, flat=True, cues={'d': '7th of October', 'and': 'Android', 'f': 'fourteen months', 'ap': 'Apple devices'},
-   els=[P('nexus', 0, label='Android', sub='7 October 2013', labAt=['and', -.4], subAt=['d', -.2], out=L('p3_13b', -.2)),
-        Z('cc_timer', at=L('p3_13b', -.2), sp='s_th9', w=320, title='Apple devices only', titleAt=['ap', -.5], name='Before Android', steps=[{'at': ['f', -.2], 'text': '14 months', 'frac': .92}])]),
+   els=[VIL(9, at=-2, wat=-2, dim=.3, out=L('p3_13b', -.2)), Z('cc_popup', at=0, close=L('p3_13b', -.25), title='Google Play', sp='s_th9', sw=250, w=1150, h=540, lines=[{'text': '7 October 2013', 's': 46}, {'g': True, 'text': 'Android', 's': 120, 'at': ['and', -.2], 'hold': True}, {'text': 'Clash of Clans finally arrives', 's': 40, 'at': ['and', .1], 'hold': True}]),
+        Z('cc_timer', at=L('p3_13b', -.2), sp='s_th9', w=320, title='Apple devices only', name='Before Android', steps=[{'at': L('p3_13b', -.1), 'text': '14 months', 'frac': .92}])]),
  B('annie', ['p3_14'], post=.6, flat=True, cues={'aa': 'App Annie', 'a': 'in 2013', 'b': 'again in 2014'}, bg=BG('ls9', b=.4),
    els=[Z('cc_league', at=0, veil=.35, title='The most profitable mobile game in the world', sub='According to App Annie', stops=[{'x': .955, 'y': .12, 'label': '2013', 'sub': 'Number one', 'at': ['a', -.2]}, {'x': .955, 'y': .12, 'label': '2014', 'sub': 'Number one again', 'at': ['b', -.1]}])]),
  B('name', ['p3_15', 'p3_16'], gaps=[.5], post=.9, flat=True, cues={'prob': 'problem', 'called': 'It was called', 'not': 'could not clash'},
@@ -178,7 +178,7 @@ P4 = [
  B('solo', ['p4_02'], post=.5, flat=True, cues={'one': 'one player', 'v': 'one village'},
    els=[VIL(7, at=-2, wat=-2, walls=4, title='Every attack', sub='One player against one village', subAt=['one', -.2], hud={'battle': False, 'shop': False, 'bars': [{'k': 'gold', 'text': 'Loot'}, {'k': 'elixir', 'text': 'Loot'}]})]),
  B('cw', ['p4_03'], post=.5, flat=True, cues={'d': '9th of April', 'ch': 'changed', 'cw': 'Clan Wars'},
-   els=[VIL(8, at=-2, wat=-2, dim=.3), Z('cc_popup', at=0, title='Update', sp='s_clan_castle', sw=230, w=1100, h=560, lines=[{'text': '9 April 2014', 's': 46, 'at': ['d', -.2]}, {'g': True, 'text': 'Clan Wars', 's': 110, 'at': ['cw', -.2]}], btns=[{'text': 'Okay', 'at': ['cw', .2], 'pressAt': ['cw', .9]}])]),
+   els=[VIL(8, at=-2, wat=-2, dim=.3), Z('cc_popup', at=0, title='Update', sp='s_clan_castle', sw=230, w=1100, h=560, lines=[{'text': '9 April 2014', 's': 46, 'at': ['d', -.2]}, {'g': True, 'text': 'Clan Wars', 's': 110, 'at': ['cw', -.2], 'hold': True}], btns=[{'text': 'Okay', 'at': ['cw', .2], 'pressAt': ['cw', .9]}])]),
  B('war', ['p4_04', 'p4_05', 'p4_05b', 'p4_06', 'p4_06b'], gaps=[.4, .4, .4, .4], post=.6, flat=True, cues={'m': 'matched', 'prep': 'day to prepare', 'bat': 'day of battle', 'two': 'two attacks', 'three': 'up to three', 'dest': 'completely destroyed', 'most': 'most stars', 'loot': 'bonus loot', 'watch': 'watch every'},
    els=[Z('cc_war', at=0, a={'name': 'Your clan'}, b={'name': 'Enemy clan'}, n=5, phases=[{'at': ['m', -.3], 'text': 'Two clans matched'}, {'at': ['prep', -.2], 'text': 'Preparation Day', 'timer': '1 day'}, {'at': ['bat', -.2], 'text': 'Battle Day', 'timer': '1 day', 'c': '#ff9a88'}, {'at': ['two', -.3], 'text': 'Two attacks each', 'c': '#ffe45c'}, {'at': ['most', -.3], 'text': 'Most stars wins', 'c': '#ffe45c'}],
           hits=[{'side': 0, 'row': 0, 'stars': 2, 'at': ['two', .4]}, {'side': 1, 'row': 1, 'stars': 1, 'at': ['two', 1.1]}, {'side': 0, 'row': 1, 'stars': 3, 'at': ['three', 0]}, {'side': 1, 'row': 0, 'stars': 2, 'at': ['three', 1.0]}, {'side': 0, 'row': 2, 'stars': 3, 'at': ['dest', -.3]}, {'side': 1, 'row': 3, 'stars': 2, 'at': ['dest', .8]},
@@ -216,7 +216,7 @@ P5 = [
             gs={'glow': ['kept', 0], 'label': 'Gold: kept', 'labAt': ['kept', 0]}, es={'glow': ['kept', .2], 'label': 'Elixir: kept', 'labAt': ['kept', .2]})]),
  B('th11', ['p5_06', 'p5_07'], gaps=[.4], post=.5, flat=True, cues={'d': '10th of December', 'th': 'Town Hall 11', 'big': 'biggest', 'lvl': 'new level', 'hero': 'new hero', 'map': 'larger map'},
    els=[Z('cc_th', at=0, title='10 December 2015', sub='Described as the biggest update the game had ever had', subAt=['big', -.6], items=[{'sp': TH(n), 'label': f'Town Hall {n}', **({'sub': 'New'} if n == 11 else {})} for n in range(8, 12)], f0=1, cam=[{'at': ['th', -.5], 'i': 3}], travel=1.2, out=L('p5_07', -.1)),
-        VIL(11, at=L('p5_07', -.3), wat=L('p5_07', -.3), dim=.3, walls=5), Z('cc_popup', at=L('p5_07', -.1), title="What's new", left=True, w=1000, h=560, gap=30, lines=[{'text': 'A new level: Town Hall 11', 'at': ['lvl', -.3], 's': 50}, {'text': 'A new hero', 'at': ['hero', -.3], 's': 50}, {'text': 'A larger map', 'at': ['map', -.3], 's': 50}])]),
+        VIL(11, eat=L('p5_07', -.3), at=-2, wat=-2, dim=.3), Z('cc_popup', at=L('p5_07', -.1), title="What's new", left=True, w=1000, h=560, gap=30, lines=[{'text': 'A new level: Town Hall 11', 'at': ['lvl', -.3], 's': 50}, {'text': 'A new hero', 'at': ['hero', -.3], 's': 50}, {'text': 'A larger map', 'at': ['map', -.3], 's': 50}])]),
  B('ended', ['p5_08', 'p5_09'], gaps=[.4], post=.5, flat=True, cues={'end': 'ended the trick', 'no': 'no longer', 'farm': 'farmed in peace', 'raid': 'being raided'},
    els=[VTH(dict(sp=TH(9), i=6, j=-2, w=190, at=-2, dimAt=['no', -.3], label='Town Hall destroyed', labAt=['no', -.3]), title='After the update', shield={'at': -1, 'breakAt': ['no', .2], 'i': 0, 'j': 0, 'rx': 400, 'ry': 260}, hud={'battle': False, 'shop': False, 'shield': {'at': ['no', .3], 'text': 'No shield', 'c': '#ff9a88'}},
             gs={'gain': {'at': ['raid', -.2], 'text': 'Raided', 'c': '#ff9a88'}, 'dimAt': ['raid', -.2]}, es={'gain': {'at': ['raid', .1], 'text': 'Raided', 'c': '#ff9a88'}, 'dimAt': ['raid', .1]})]),
@@ -233,7 +233,7 @@ P5 = [
  B('room6', ['p5_17'], post=.9, flat=True, cues={'six': 'Six years', 'room': 'one room'}, els=[P('niitty', 0, label='Six years earlier', sub='One room and a coffee maker', subAt=['room', -.3], zoom=[1.12, 1.04])]),
 ]
 P6 = [
- CH(6, 'The Second Village', 'How do you keep a five-year-old game alive?', photo='ls2017'),
+ CH(6, 'The Second Village', 'How do you keep a game alive after five years?', photo='ls2017'),
  B('old', ['p6_01'], pre=.4, post=.5, flat=True, enter='fade', cues={'y': 'By 2017', 'five': 'five years old', 'old': 'that is old'},
    els=[Z('cc_timer', at=0, sp='s_th11', w=340, title='2017', sub='For a mobile game, that is old', subAt=['old', -.5], name='Clash of Clans', steps=[{'at': ['five', -.2], 'text': '5 years old', 'frac': .8}])]),
  B('boat', ['p6_02', 'p6_03'], gaps=[.4], post=.5, flat=True, cues={'d': '22nd of May', 'boat': 'broken boat', 'rep': 'Repair it', 'bb': 'The Builder Base'},
@@ -242,7 +242,7 @@ P6 = [
    els=[dict(k='cc_village', at=0, night=True, title='A game inside the game', titleAt=['g', -.2], sub='Live battles between two players', subAt=['live', -.3], walls={'r': 4, 'at': ['b', 0], 'per': .012}, items=[{'sp': 's_bh', 'i': 0, 'j': 0, 'w': 250, 'at': 0, 'label': 'Builder Hall'}, {'sp': 's_cannon', 'i': 3, 'j': 0, 'w': 100, 'at': ['b', -.2]}, {'sp': 's_archer', 'i': 0, 'j': 3, 'w': 80, 'at': ['b', 0]}, {'sp': 's_gold_mine', 'i': -3, 'j': 0, 'w': 100, 'at': ['b', .2]},
           {'sp': 's_camp', 'i': -4, 'j': -4, 'w': 170, 'at': ['t', -.2], 'label': 'Its own troops'}])]),
  B('games', ['p6_05', 'p6_05b', 'p6_06'], gaps=[.4, .4], post=.5, flat=True, cues={'dec': 'December 2017', 'cg': 'Clan Games', 'mi': 'Magic Items', 'bk': 'books and potions', 'only': 'only programmer'},
-   els=[dict(k='cc_village', at=0, cx=640, cy=560, sc=1.15, title='December 2017', items=[{'sp': TH(11), 'i': 2, 'j': -7, 'w': 200, 'at': -2}, {'sp': 's_clan_games', 'i': -3, 'j': -1, 'w': 430, 'at': ['cg', -.3], 'label': 'Clan Games', 'sub': 'A whole clan works through tasks together', 'ls': 40}, {'sp': 's_magic', 'i': 4, 'j': 1, 'w': 150, 'at': ['mi', -.2], 'label': 'Magic Items', 'sub': 'Finish a timer at once', 'ls': 36}], dim=0),
+   els=[dict(k='cc_village', at=0, cx=640, cy=560, sc=1.15, title='December 2017', items=[{'sp': TH(11), 'i': 2, 'j': -7, 'w': 200, 'at': -2}, {'sp': 's_clan_games', 'i': -3, 'j': -1, 'w': 430, 'at': .3, 'labAt': ['cg', -.2], 'label': 'Clan Games', 'sub': 'A whole clan works through tasks together', 'ls': 40}, {'sp': 's_magic', 'i': 4, 'j': 1, 'w': 150, 'at': ['mi', -.2], 'label': 'Magic Items', 'sub': 'Finish a timer at once', 'ls': 36}], dim=0),
         Z('cc_chat', at=L('p6_06', -.2), side='right', w=640, clan='Clan Games', info='December 2017', msgs=[{'kind': 'join', 'text': 'One of its developers, later', 'at': L('p6_06', 0)}, {'name': 'Developer', 'role': 'Clash of Clans team', 'text': '"Pretty much the only programmer"', 's': 40, 'at': ['only', -.9]}])]),
  B('cwl', ['p6_07', 'p6_08'], gaps=[.4], post=.5, flat=True, cues={'oct': 'October 2018', 'cwl': 'Clan War Leagues', 'm': 'monthly', 'n': '500 million'},
    els=[Z('cc_war', at=0, a={'name': 'Your clan', 'base': 12}, b={'name': 'Clan 2 of 8', 'base': 11}, n=5, phases=[{'at': ['cwl', -.3], 'text': 'Clan War Leagues', 'timer': 'October 2018'}, {'at': ['m', -.2], 'text': 'A monthly season of wars', 'c': '#ffe45c'}], hits=[{'side': 0, 'row': 0, 'stars': 3, 'at': ['cwl', .4]}, {'side': 1, 'row': 1, 'stars': 2, 'at': ['m', 0]}, {'side': 0, 'row': 2, 'stars': 2, 'at': ['m', .6]}]),
@@ -260,7 +260,7 @@ P6 = [
    els=[Z('cc_result', at=0, veil=.4, title='Nova Esports', sub='World champions, 2019', stars=[['won', -.1], ['won', .12], ['won', .34]], rows=[{'label': 'Winners take home', 'k': 'gold', 'to': 250000, 'pre': '$', 'at': ['n', -.4]}])]),
 ]
 P7 = [
- CH(7, 'The Spin-offs', 'Why does Supercell keep killing its own games?', photo='ls_cc'),
+ CH(7, 'The Spinoffs', 'Why does Supercell keep killing its own games?', photo='ls_cc'),
  B('three', ['p7_01', 'p7_02'], pre=.4, gaps=[.4], post=.5, flat=True, enter='fade', cues={'apr': 'April 2021', 'three': 'three new games', 'q': 'Clash Quest', 'm': 'Clash Mini', 'h': 'Clash Heroes'}, bg=BG('ls_2021apr', b=.4),
    els=[Z('cc_shop', at=0, veil=.35, title='April 2021', h=700, items=[{'name': 'Clash Quest', 'big': '1', 'price': 'New', 'at': ['q', -.2]}, {'name': 'Clash Mini', 'big': '2', 'price': 'New', 'at': ['m', -.2]}, {'name': 'Clash Heroes', 'big': '3', 'price': 'New', 'at': ['h', -.2]}], foot='Three new Clash games, announced at once', footAt=['three', -.3])]),
  B('champ2', ['p7_03'], post=.6, flat=True, els=[P('champagne', 0, label='Remember the champagne', labAt=.1, zoom=[1.1, 1.18])]),
@@ -278,7 +278,7 @@ P7 = [
    els=[VIL(14, at=-2, wat=-2, dim=.3), Z('cc_popup', at=0, title='July 2022', left=True, w=1160, h=540, gap=36, lines=[{'sp': 's_elixir', 'text': 'Training troops', 'badge': 'Free', 'bc': GREEN, 'at': ['free', -.5], 'badgeAt': ['free', -.1], 's': 54}, {'sp': 's_elixir_storage', 'sw': 80, 'text': 'Elixir: now only for building', 'at': ['el', -.6], 's': 46}])]),
  B('ten', ['p7_12', 'p7_12b'], gaps=[.4], post=.5, flat=True, cues={'aug': 'August 2022', 'ten': 'turned ten', 'retro': 'retrospective', 'hist': 'far longer history'},
    els=[P('ls10', 0, label='August 2022', sub='Clash of Clans turns ten', labAt=['aug', -.2], subAt=['ten', -.3], pos='50% 50%'),
-        Z('cc_hud', at=L('p7_12b', .3), hud={'battle': False, 'shop': False}, big={'at': ['retro', -.8], 'top': 'A tongue-in-cheek retrospective', 'text': 'A far longer history,\ninvented for the game', 's': 80, 'c': '#fff', 'y': 180, 'ts': 40})]),
+        Z('cc_hud', at=L('p7_12b', .3), hud={'battle': False, 'shop': False}, big={'at': ['retro', -.8], 'top': 'A playful retrospective', 'text': 'A far longer history,\ninvented for the game', 's': 80, 'c': '#fff', 'y': 180, 'ts': 40})]),
  B('phone', ['p7_13'], post=.5, flat=True, cues={'ten': 'In ten years', 'nov': 'novelty', 'every': 'almost everybody', 'whole': 'whole time'},
    els=[Z('cc_th', at=0, title='2012 to 2022', sub='On the phone nearly the whole time', subAt=['whole', -1.2], items=[{'sp': TH(n), 'label': f'Town Hall {n}', **({'sub': '2012'} if n == 8 else {'sub': '2022'} if n == 15 else {})} for n in range(8, 16)], f0=0, cam=[{'at': ['nov', -.3], 'i': 7}], travel=4.2)]),
  B('th1516', ['p7_14', 'p7_15', 'p7_15b'], gaps=[.4, .4], post=.5, flat=True, cues={'a': 'Town Hall 15', 'oct': 'that October', 'b': 'Town Hall 16', 'he': 'Hero Equipment', 'gear': 'gear to collect', 'may': 'That May', 'bbase': 'Builder Base'},
@@ -290,9 +290,9 @@ P7 = [
 ]
 P8 = [
  CH(8, 'No More Waiting', 'What happens when you take away the wait?', photo='ls_hjam', pos='50% 30%'),
- B('haaland', ['p8_01', 'p8_02'], pre=.4, gaps=[.4], post=.5, flat=True, enter='fade', cues={'may': 'May 2024', 'walk': 'walked into', 'eh': 'Erling', 'mc': 'Manchester City'},
+ B('haaland', ['p8_01', 'p8_02'], pre=.4, gaps=[.4], post=.5, flat=True, enter='fade', cues={'may': 'May 2024', 'walk': 'walked into', 'eh': 'Erling', 'mc': 'Manchester City'}, bg=BG('etihad', b=.28),
    els=[P('etihad', 0, label='May 2024', sub='A footballer walks into the village', labAt=['may', -.1], subAt=['walk', -.5], out=['eh', -.3]),
-        P('ls_haaland', ['eh', -.3], label='Erling Haaland', sub='Manchester City striker, and a Clash player himself', labAt=['eh', -.1], subAt=['mc', -.3], pos='50% 30%', zoom=[1.25, 1.32])]),
+        Z('zwho', name='Erling Haaland', role='Manchester City striker,\nand a Clash player himself', at=['eh', -.3], photo='p_haaland', pos='50% 30%', pw=560, ph=700, tw=820, note='Jacek Stanislawek · CC BY-SA 4.0')]),
  B('real', ['p8_03', 'p8_03b'], gaps=[.4], post=.5, flat=True, cues={'first': 'first time', 'bk': 'Barbarian King'},
    els=[P('ls_haaland', 0, zoom=[1.0, 1.08], label='The first real person inside Clash of Clans', ls=52, sub='In place of the Barbarian King, for a month', labAt=['first', -.3], subAt=['bk', -.6], pos='50% 35%')]),
  B('th17', ['p8_04'], post=.5, flat=True, cues={'th': 'Town Hall 17'}, els=[P('ls_th17', 0, label='Town Hall 17', sub='November 2024', labAt=['th', -.3])]),
@@ -333,10 +333,10 @@ P9 = [
  B('worlds26', ['p9_06'], post=.5, flat=True, cues={'wc': 'World Championship', 'n': '1 million'}, bg=BG('ls_war', b=.4),
    els=[Z('cc_result', at=0, veil=.4, title='World Championship', ts=72, sub='2026', stars=[['wc', -.2], ['wc', 0], ['wc', .2]], rows=[{'label': 'Prize pool', 'k': 'gold', 'to': 1, 'pre': '$', 'unit': 'M', 'at': ['n', -.4]}])]),
  B('sd', ['p9_07'], post=.5, flat=True, cues={'pop': 'pop-up', 'sd': 'San Diego', 'jul': 'July to September'}, bg=BG('rama', b=.45),
-   els=[Z('cc_popup', at=0, veil=.25, title='Summer 2026', sp='s_clan_games', sw=330, w=1240, h=520, lines=[{'text': 'A Clash pop-up event', 's': 46, 'at': ['pop', -.3]}, {'g': True, 'text': 'San Diego', 's': 100, 'at': ['sd', -.2]}, {'text': 'July to September', 's': 46, 'at': ['jul', -.3]}])]),
+   els=[Z('cc_popup', at=0, veil=.25, title='Summer 2026', sp='s_clan_games', sw=330, w=1240, h=520, lines=[{'text': 'A Clash popup event', 's': 46, 'at': ['pop', -.3]}, {'g': True, 'text': 'San Diego', 's': 100, 'at': ['sd', -.2], 'hold': True}, {'text': 'July to September', 's': 46, 'at': ['jul', -.3]}])]),
  B('titans', ['p9_08', 'p9_09', 'p9_09b'], gaps=[.4, .4], post=.6, flat=True, cues={'d': '16th of November', 'cot': 'The Clash of Titans', 'th': 'Town Hall 19', 'def': 'new defences', 'tr': 'troops that fight'},
    els=[Z('cc_th', at=0, items=[{'sp': TH(n), 'label': f'Town Hall {n}', **({'sub': '16 November 2026', 'note': 'New defences · troops that guard the Town Hall itself', 'noteAt': ['def', -.2]} if n == 19 else {})} for n in range(15, 20)], f0=1, cam=[{'at': ['th', -.6], 'i': 4}], travel=1.3),
-        Z('cc_popup', at=0, close=L('p9_09', -.4), veil=.3, title='Update', w=1150, h=540, lines=[{'text': '16 November 2026', 's': 46, 'at': ['d', -.2]}, {'g': True, 'text': 'The Clash of Titans', 's': 92, 'at': ['cot', -.2]}], btns=[{'text': 'Okay', 'at': ['cot', .3], 'pressAt': L('p9_09', -.55)}])]),
+        Z('cc_popup', at=0, close=L('p9_09', -.4), veil=.3, title='Update', w=1150, h=540, lines=[{'text': '16 November 2026', 's': 46, 'at': ['d', -.2]}, {'g': True, 'text': 'The Clash of Titans', 's': 92, 'at': ['cot', -.2], 'hold': True}], btns=[{'text': 'Okay', 'at': ['cot', .3], 'pressAt': L('p9_09', -.55)}])]),
  B('levels', ['p9_10'], post=.6, flat=True, cues={'launch': 'At launch', 'eight': 'eight levels', 'now': 'now nineteen'},
    els=[Z('cc_th', at=0, title='Town Hall levels', items=ALLTH, f0=7, gap=400, cam=[{'at': ['now', -1.6], 'i': 18}], travel=2.2, big={'at': ['eight', -.2], 'runAt': ['now', -1.2], 'from': 8, 'to': 19, 'dur': 1.8, 's': 150, 'y': 150})]),
  B('still', ['p9_11', 'p9_12'], gaps=[.4], post=.5, flat=True, cues={'v': 'still there', 'gm': 'gold mines', 'el': 'the elixir', 'gems': 'green gems', 'idea': 'the idea', 'team': 'small team'},

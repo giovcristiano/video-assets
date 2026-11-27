@@ -22,7 +22,7 @@ rm -f aw.txt; for n in $PARTS; do F=$(python -c "import json;print(round(json.lo
 ffmpeg -v error -y -f concat -safe 0 -i aw.txt -c copy a.wav || exit 1
 I=$(ffmpeg -hide_banner -i a.wav -af loudnorm=I=-16:TP=-1:LRA=20:print_format=json -f null - 2>&1 | python -c "import sys,json;t=sys.stdin.read();print(json.loads(t[t.rindex('{'):t.rindex('}')+1])['input_i'])")
 G=$(python -c "print(round(-15.5-($I),2))"); T=$(ffprobe -v error -show_entries format=duration -of csv=p=0 v.mp4); FO=$(python -c "print(round($T-1.0,2))")
-ffmpeg -v error -y -i v.mp4 -i a.wav -map 0:v -map 1:a -c:v copy -af "volume=${G}dB,alimiter=limit=0.89:attack=3:release=60:level=disabled,afade=t=out:st=${FO}:d=1.0" -c:a aac -b:a 192k -shortest -movflags +faststart $OUTF || exit 1
+ffmpeg -v error -y -i v.mp4 -i a.wav -map 0:v -map 1:a -c:v copy -af "volume=${G}dB,alimiter=limit=0.84:attack=3:release=60:level=disabled,afade=t=out:st=${FO}:d=1.0" -c:a aac -b:a 192k -shortest -movflags +faststart $OUTF || exit 1
 echo "film: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $OUTF)s, $(du -h $OUTF | cut -f1), gain $G dB, frames $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $OUTF), decode errors $(ffmpeg -v error -i $OUTF -f null - 2>&1 | wc -l)"
 ffmpeg -hide_banner -i $OUTF -af loudnorm=I=-16:TP=-1:LRA=20:print_format=json -f null - 2>&1 | grep -E '"input_i"|"input_tp"'
 python - <<PY

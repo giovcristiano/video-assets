@@ -1,0 +1,941 @@
+{
+ "total": 54.621,
+ "scenes": [
+  {
+   "name": "sb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "stadium",
+      "at": 0,
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America \u00b7 CC BY-SA 2.0",
+      "label": "Super Bowl XLIX",
+      "sub": "1 February 2015 \u00b7 Glendale, Arizona",
+      "labAt": [
+       "sb",
+       -0.2
+      ],
+      "out": [
+       "sixty",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_frame",
+      "kind": "tv",
+      "at": [
+       "sixty",
+       -0.4
+      ],
+      "src": "ls2019",
+      "chip": "Super Bowl XLIX",
+      "timer": {
+       "from": 60,
+       "to": 54,
+       "dur": 6,
+       "at": [
+        "sixty",
+        0
+       ]
+      },
+      "label": "60 seconds",
+      "sub": "The most expensive television on Earth",
+      "subAt": [
+       "sixty",
+       1.2
+      ]
+     }
+    ],
+    "seed": 1,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 10.528,
+   "cues": {
+    "sb": 3.42,
+    "sixty": 5.82,
+    "L_co01": 0.9,
+    "E_co01": 9.628
+   },
+   "enter": "fade",
+   "lines": [
+    "co01"
+   ],
+   "snd": [
+    [
+     "paper",
+     0.0
+    ],
+    [
+     "ui",
+     5.42
+    ],
+    [
+     "roll",
+     5.82,
+     11.82
+    ],
+    [
+     "land",
+     11.82
+    ]
+   ]
+  },
+  {
+   "name": "slot",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_shop",
+      "at": 0,
+      "title": "Super Bowl XLIX",
+      "items": [
+       {
+        "name": "60 seconds\nof television",
+        "big": "0:60",
+        "qty": "1 February 2015",
+        "price": "About $9M",
+        "at": 0.2,
+        "pressAt": [
+         "cost",
+         0.9
+        ],
+        "sold": "Bought"
+       }
+      ],
+      "out": [
+       "actor",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "p_neeson",
+      "at": [
+       "actor",
+       -0.1
+      ],
+      "credit": "Liam Neeson, 2008 \u00b7 Karen Seto / ???? from Toronto, Canada \u00b7 CC BY 2.0",
+      "label": "Liam Neeson",
+      "sub": "The actor in the advert",
+      "labAt": [
+       "actor",
+       0.3
+      ],
+      "pos": "50% 25%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 2,
+    "flat": true,
+    "bg": {
+     "src": "stadium",
+     "cap": "Gage Skidmore from Peoria, AZ, United States of America \u00b7 CC BY-SA 2.0",
+     "b": 0.3
+    }
+   },
+   "start": 10.528,
+   "dur": 5.82,
+   "cues": {
+    "cost": 0.5,
+    "actor": 2.97,
+    "L_co02": 0.0,
+    "E_co02": 4.82
+   },
+   "enter": "cut",
+   "lines": [
+    "co02"
+   ],
+   "snd": [
+    [
+     "ui",
+     10.528
+    ],
+    [
+     "pop",
+     10.728
+    ],
+    [
+     "coin",
+     11.928
+    ],
+    [
+     "paper",
+     13.198
+    ]
+   ]
+  },
+  {
+   "name": "free",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_th8",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": 0
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": 0
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": 0
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": 0
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": 0
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": 0
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": 0
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": 0
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": 0
+       }
+      ],
+      "dim": 0.25,
+      "walls": {
+       "r": 4.5,
+       "at": 0,
+       "per": 0.006
+      }
+     },
+     {
+      "k": "cc_popup",
+      "at": 0.1,
+      "title": "Clash of Clans",
+      "w": 1000,
+      "h": 620,
+      "left": true,
+      "lines": [
+       {
+        "g": true,
+        "text": "Free",
+        "s": 96,
+        "at": [
+         "free",
+         -0.1
+        ],
+        "hold": true
+       },
+       {
+        "text": "Console",
+        "at": [
+         "con",
+         -0.3
+        ],
+        "strike": [
+         "con",
+         0.25
+        ],
+        "s": 50
+       },
+       {
+        "text": "Box",
+        "at": [
+         "box",
+         -0.3
+        ],
+        "strike": [
+         "box",
+         0.2
+        ],
+        "s": 50
+       },
+       {
+        "text": "Sequel",
+        "at": [
+         "seq",
+         -0.3
+        ],
+        "strike": [
+         "seq",
+         0.3
+        ],
+        "s": 50
+       }
+      ]
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 16.348,
+   "dur": 5.81,
+   "cues": {
+    "free": 0.8,
+    "con": 1.98,
+    "box": 3.03,
+    "seq": 4.05,
+    "L_co03": 0.0,
+    "E_co03": 4.81
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "ui",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "pop",
+     16.348
+    ],
+    [
+     "tick",
+     16.348
+    ],
+    [
+     "ui",
+     16.448
+    ],
+    [
+     "tick",
+     17.048
+    ],
+    [
+     "tick",
+     18.028
+    ],
+    [
+     "sub",
+     18.578
+    ],
+    [
+     "tick",
+     19.078
+    ],
+    [
+     "sub",
+     19.578
+    ],
+    [
+     "tick",
+     20.098
+    ],
+    [
+     "sub",
+     20.698
+    ]
+   ]
+  },
+  {
+   "name": "rev",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_bars",
+      "at": 0,
+      "veil": 0.35,
+      "title": "The company behind it",
+      "rows": [
+       {
+        "k": "gold",
+        "sp": "s_gold_storage",
+        "label": "Revenue, 2015",
+        "to": 2.3,
+        "dec": 1,
+        "pre": "$",
+        "unit": "B",
+        "at": [
+         "n",
+         -0.3
+        ],
+        "show": 0.4,
+        "dur": 1.4
+       }
+      ],
+      "foot": "With just three games",
+      "footAt": [
+       "three",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 4,
+    "flat": true,
+    "bg": {
+     "src": "ls10",
+     "cap": "Clash of Clans \u00b7 Supercell",
+     "b": 0.5
+    }
+   },
+   "start": 22.158,
+   "dur": 6.86,
+   "cues": {
+    "n": 2.12,
+    "three": 4.8,
+    "L_co04": 0.0,
+    "E_co04": 5.86
+   },
+   "enter": "cut",
+   "lines": [
+    "co04"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.158
+    ],
+    [
+     "roll",
+     23.978,
+     25.378
+    ],
+    [
+     "land",
+     25.378
+    ]
+   ]
+  },
+  {
+   "name": "small",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "helsinki",
+      "at": 0,
+      "credit": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "label": "Three years earlier",
+      "sub": "Helsinki, Finland",
+      "labAt": 0.3,
+      "out": [
+       "thrown",
+       -0.9
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_browser",
+      "at": [
+       "thrown",
+       -1.0
+      ],
+      "urlAt": -5,
+      "nameAt": -5,
+      "closeAt": [
+       "thrown",
+       0
+      ],
+      "deadTitle": "This game has been shut down",
+      "deadSub": "Gunshine \u00b7 Supercell's only game"
+     }
+    ],
+    "seed": 5,
+    "flat": true
+   },
+   "start": 29.018,
+   "dur": 6.21,
+   "cues": {
+    "three": 0.03,
+    "fin": 2.51,
+    "thrown": 3.65,
+    "L_co05": 0.0,
+    "E_co05": 5.31
+   },
+   "enter": "cut",
+   "lines": [
+    "co05"
+   ],
+   "snd": [
+    [
+     "paper",
+     29.018
+    ],
+    [
+     "ui",
+     31.668
+    ],
+    [
+     "sub",
+     32.668
+    ]
+   ]
+  },
+  {
+   "name": "six",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_timer",
+      "at": 0,
+      "sp": "s_th1",
+      "w": 340,
+      "title": "What they built next",
+      "name": "Under construction",
+      "steps": [
+       {
+        "at": [
+         "six",
+         -0.2
+        ],
+        "text": "About 6 months",
+        "frac": 0.5
+       }
+      ]
+     }
+    ],
+    "seed": 6,
+    "flat": true
+   },
+   "start": 35.228,
+   "dur": 3.47,
+   "cues": {
+    "six": 1.24,
+    "L_co06": 0.0,
+    "E_co06": 2.47
+   },
+   "enter": "cut",
+   "lines": [
+    "co06"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.228
+    ],
+    [
+     "tick",
+     36.268
+    ]
+   ]
+  },
+  {
+   "name": "check",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_th19",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": 0
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": 0
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": 0
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": 0
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": 0
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": 0
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": 0
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": 0
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": 0
+       }
+      ],
+      "title": "Fourteen years later",
+      "sub": "People still open it every day",
+      "subAt": [
+       "open",
+       -0.2
+      ],
+      "hud": {
+       "name": "Your village",
+       "lvl": 19,
+       "battle": true,
+       "shop": true,
+       "bars": [
+        {
+         "k": "gold",
+         "text": "Gold"
+        },
+        {
+         "k": "elixir",
+         "text": "Elixir"
+        },
+        {
+         "k": "gem",
+         "text": "Gems",
+         "w": 300
+        }
+       ]
+      },
+      "walls": {
+       "r": 4.5,
+       "at": 0.2,
+       "per": 0.006
+      }
+     }
+    ],
+    "seed": 7,
+    "flat": true
+   },
+   "start": 38.698,
+   "dur": 5.99,
+   "cues": {
+    "f": 0.03,
+    "open": 1.7,
+    "v": 4.25,
+    "L_co07": 0.0,
+    "E_co07": 4.99
+   },
+   "enter": "cut",
+   "lines": [
+    "co07"
+   ],
+   "snd": [
+    [
+     "ui",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "pop",
+     38.698
+    ],
+    [
+     "tick",
+     38.898
+    ]
+   ]
+  },
+  {
+   "name": "title",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ls2019",
+      "at": 0,
+      "credit": "Clash of Clans \u00b7 Supercell",
+      "label": "The entire story",
+      "labAt": [
+       "story",
+       -0.1
+      ],
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "vig": 0.35,
+      "b": 0.96,
+      "sat": 1.0
+     }
+    ],
+    "seed": 8,
+    "flat": true
+   },
+   "start": 44.688,
+   "dur": 5.19,
+   "cues": {
+    "story": 1.27,
+    "L_co08": 0.5,
+    "E_co08": 3.79
+   },
+   "enter": "fade",
+   "lines": [
+    "co08"
+   ],
+   "snd": [
+    [
+     "paper",
+     44.688
+    ]
+   ]
+  },
+  {
+   "name": "tease",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "niitty",
+      "at": 0,
+      "credit": "Drefer \u00b7 CC BY-SA 4.0",
+      "label": "Niittykumpu, Espoo, 2010",
+      "sub": "A room with six second-hand desks",
+      "labAt": [
+       "room",
+       -0.2
+      ],
+      "subAt": [
+       "six",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 9,
+    "flat": true
+   },
+   "start": 49.878,
+   "dur": 4.443,
+   "cues": {
+    "room": 0.69,
+    "six": 1.34,
+    "L_co09": 0.0,
+    "E_co09": 3.143
+   },
+   "enter": "cut",
+   "lines": [
+    "co09"
+   ],
+   "snd": [
+    [
+     "paper",
+     49.878
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.9,
+   "dur": 8.728,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co01.wav",
+   "text": "On the 1st of February 2015, during the Super Bowl, a mobile game bought sixty seconds of the most expensive television on Earth."
+  },
+  {
+   "id": "co02",
+   "start": 10.528,
+   "dur": 4.82,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co02.wav",
+   "text": "The slot cost about 9 million dollars. The actor in it was Liam Neeson."
+  },
+  {
+   "id": "co03",
+   "start": 16.348,
+   "dur": 4.81,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co03.wav",
+   "text": "The game was free. It had no console, no box, and no sequel."
+  },
+  {
+   "id": "co04",
+   "start": 22.158,
+   "dur": 5.86,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co04.wav",
+   "text": "That year, the company behind it took in 2.3 billion dollars, with just three games."
+  },
+  {
+   "id": "co05",
+   "start": 29.018,
+   "dur": 5.31,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co05.wav",
+   "text": "Three years earlier, it had been a small company in Finland that had just thrown its only game away."
+  },
+  {
+   "id": "co06",
+   "start": 35.228,
+   "dur": 2.47,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co06.wav",
+   "text": "What they built next took about six months."
+  },
+  {
+   "id": "co07",
+   "start": 38.698,
+   "dur": 4.99,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co07.wav",
+   "text": "Fourteen years later, people still open it every day, to check on a village."
+  },
+  {
+   "id": "co08",
+   "start": 45.188,
+   "dur": 3.29,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co08.wav",
+   "text": "This is the entire story of Clash of Clans."
+  },
+  {
+   "id": "co09",
+   "start": 49.878,
+   "dur": 3.143,
+   "file": "/workspace/tg/coc/tts/ev/vincent/lines/co09.wav",
+   "text": "And it starts in a room with six second-hand desks."
+  }
+ ],
+ "t0": 0.0
+}
