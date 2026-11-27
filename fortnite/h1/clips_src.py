@@ -30,14 +30,14 @@ CL = {
  'travis_a': ('travis', 33, 9, 'April 2020', '12.3M at the first show'), 'travis_b': ('travis', 50, 8.5, 'Five showings', '27.7M different players'),
  'n84_a': ('n84', 4, 8.5, 'Nineteen Eighty-Fortnite', 'Epic’s video, 13 August 2020', {'mode': 'tv', 'crop': 'crop=1440:1080'}), 'n84_b': ('n84', 14, 10.5, 'Nineteen Eighty-Fortnite', None, {'mode': 'tv', 'crop': 'crop=1440:1080'}),
  # chapters
- 'ch2_hole': ('ch2', 4, 6.5, None, None), 'ch2_a': ('ch2', 22, 8, 'Chapter 2', 'Official trailer, October 2019'), 'ch2_b': ('ch2', 48, 9.5, 'Chapter 2', '15 October 2019 · a new island'), 'ch2_c': ('ch2', 70, 9, 'A place they went', None), 'ch2_d': ('ch2', 80.5, 9, 'Fortnite', 'Official trailer, 2019'),
+ 'ch2_hole': ('ch2', 4, 6.5, None, None), 'ch2_a': ('ch2', 22, 8, 'Chapter 2', 'Official trailer, October 2019'), 'ch2_b': ('ch2', 48, 9.5, 'Chapter 2', '15 October 2019 · a new island'), 'ch2_c': ('ch2', 72.6, 8.5, 'A place they went', None), 'ch2_d': ('ch2', 80.5, 9, 'Fortnite', 'Official trailer, 2019'),
  'c3_a': ('c3', 3, 7, 'Chapter 3', 'December 2021 · now on Unreal Engine 5'), 'c3_b': ('c3', 9, 9, 'Chapter 3', 'Official trailer'), 'c3_c': ('c3', 60, 9, 'Chapter 3', 'Official trailer, 2021'),
  'zb_a': ('zb', 3.5, 7, 'No building', 'March 2022'), 'zb_b': ('zb', 12, 8, 'Zero Build', 'Official trailer, 2022'), 'zb_c': ('zb', 20.5, 9, 'Zero Build', 'Within weeks, a permanent choice'), 'zb_d': ('zb', 30, 8, 'Zero Build', None), 'zb_e': ('zb', 48, 9, 'Zero Build', None),
  'og_a': ('og', 4, 7, 'Fortnite', 'The original island'), 'og_b': ('og', 11, 9, 'The original map', 'November 2023'), 'og_c': ('og', 20, 9, '44M+ people played', 'One day in November 2023'), 'og_d': ('og', 33, 6.5, 'Fortnite', None),
  'c7_a': ('c7', 3.5, 7, 'Chapter 7', 'November 2025'), 'c7_b': ('c7', 11, 9, '7 chapters. 42 seasons.', 'November 2026'), 'c7_c': ('c7', 39, 9, 'Fortnite', 'Chapter 7'),
  # creative and the other games inside Fortnite
- 'cr_a': ('creative_hd', 20, 5.5, 'Creative', 'December 2018'), 'cr_b': ('creative_hd', 27, 9, 'Creative', 'Islands made by players'), 'cr_d': ('creative_hd', 55, 8.5, 'Creative', None),
- 'uefn_a': ('uefn_hd', 0, 5.5, 'Unreal Editor for Fortnite', 'March 2023'), 'uefn_b': ('uefn_hd', 12, 10, 'Unreal Editor for Fortnite', 'Epic’s own tools, in players’ hands'),
+ 'cr_a': ('creative_hd', 24.45, 3.9, 'Creative', 'December 2018'), 'cr_b': ('creative_hd', 33.2, 5.5, 'Creative', 'Islands made by players'), 'cr_d': ('creative_hd', 58.2, 4.6, 'Creative', None),
+ 'uefn_a': ('uefn_hd', 0, 5.5, 'Unreal Editor for Fortnite', 'March 2023', {'mode': 'tv', 'crop': 'crop=1920:936:0:0'}), 'uefn_b': ('uefn_hd', 12, 10, 'Unreal Editor for Fortnite', 'Epic’s own tools, in players’ hands', {'mode': 'tv', 'crop': 'crop=1920:936:0:0'}),
  'ue5_a': ('ue5_hd', 5, 9, 'Fortnite', 'Unreal Engine 5'), 'ue5_b': ('ue5_hd', 24, 9, 'Fortnite', 'Unreal Engine 5'),
  'lego_a': ('lego', 9, 9, 'A survival game', 'Made with Lego'), 'lego_b': ('lego', 24, 9, 'Lego Fortnite', '2.4M players at once'), 'lego_c': ('lego', 33, 9, 'Lego Fortnite', None),
  'rr_a': ('rr', 8, 9, 'A racing game', 'From the makers of Rocket League'), 'rr_b': ('rr', 33, 9, 'Rocket Racing', 'Removed in October 2026'), 'fest_a': ('fest', 3, 9, 'A music game', 'From the studio behind Rock Band'),

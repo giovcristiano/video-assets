@@ -308,6 +308,19 @@ if __name__ == '__main__':
         for s_, o in zip(sc, out):
             if s_['comp'] != 't': continue
             allk = CUTS.get(s_['name'], []); dur = o['dur']
+            # "b:clip": footage behind the scene's first device that otherwise plays over the drawn island (the device and its numbers stay on top)
+            O3 = ('fn_hud', 'fn_lobby', 'fn_shop', 'fn_pass', 'fn_bars', 'fn_board', 'fn_victory', 'fn_tip', 'fn_phone')
+            bk_ = [k[2:] for k in allk if k[:2] == 'b:' and k[2:] in CLIPS and CLIPS[k[2:]].get('mode', 'full') == 'full' and os.path.exists(f"{ROOT}/rm/public/a/vid/{k[2:]}.mp4")]
+            if bk_:
+                rv = lambda x, d: d if x is None else (x if isinstance(x, (int, float)) else o['cues'].get(x[0], d) + (x[1] if len(x) > 1 else 0))
+                el = next((e for e in s_['props']['els'] if e.get('k') in O3 and (e.get('bg') in (None, 'sky', 'night'))), None)
+                if el is None: print('no device for b: in', s_['name'])
+                else:
+                    t_ = max(0., rv(el.get('at'), 0.)); end = min(dur, rv(el.get('out'), dur)); el['vbg'] = []
+                    for k in bk_:
+                        ln = min(CLIPS[k]['dur'] - .1, end - t_)
+                        if ln < 2.0: break
+                        el['vbg'].append(dict(src=k, at=round(t_, 2), len=round(ln, 2))); used.append((a, s_['name'], 'b:' + k, round(ln, 1))); t_ += ln
             vids = [k[2:] for k in allk if k[:2] in ('v:', 'V:') and k[2:] in CLIPS and os.path.exists(f"{ROOT}/rm/public/a/vid/{k[2:]}.mp4")]; full = [k[2:] for k in allk if k[:2] == 'V:' and k[2:] in vids]
             pics = [k for k in allk if ':' not in k and have(k)]
             def vel(k, lo, ln, last):
@@ -342,5 +355,5 @@ if __name__ == '__main__':
                 if not last: e['out'] = round(hi - .35, 2)
                 s_['props']['els'].append(e); s_['snd'].append(('paper', max(0., round(lo - .2, 2)))); used.append((a, s_['name'], k, round(hi - lo, 1)))
         build(sc, f'rs_p{a}', quiet=True)
-    json.dump(used, open(f'{ROOT}/h1/cuts_used.json', 'w')); vv = [u for u in used if u[2].startswith('v:')]; print('picture cutaways placed:', len(used) - len(vv), '| footage clips:', len(vv), 'seconds: %.0f' % sum(u[3] for u in vv), {p_: round(sum(u[3] for u in vv if u[0] == p_)) for p_ in sorted({u[0] for u in vv})})
+    json.dump(used, open(f'{ROOT}/h1/cuts_used.json', 'w')); vv = [u for u in used if u[2][:2] in ('v:', 'b:')]; print('picture cutaways placed:', len(used) - len(vv), '| footage clips:', len(vv), 'seconds: %.0f' % sum(u[3] for u in vv), '| behind devices:', sum(1 for u in vv if u[2][:2] == 'b:'), '%.0f s' % sum(u[3] for u in vv if u[2][:2] == 'b:'), {p_: round(sum(u[3] for u in vv if u[0] == p_)) for p_ in sorted({u[0] for u in vv})})
     parts_js()
