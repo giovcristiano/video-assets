@@ -1,4 +1,4 @@
-R=$(cd "$(dirname "$0")/.." && pwd); cd $R; . ${VENV:-/workspace/tg/venv}/bin/activate
+R=$(cd "$(dirname "$0")/.." && pwd); cd $R; mkdir -p src rm/public/a/vid vs; . ${VENV:-/workspace/tg/venv}/bin/activate
 python - <<'PY'
 import json, subprocess, concurrent.futures as cf, os
 W = {'t11': (105600, 'Terraria 1.1 Trailer'), 't12': (105600, 'Terraria 1.2 Trailer'), 't13': (105600, 'Terraria 1.3 Trailer'), 't14': (105600, "Terraria: Journey's End Trailer"),

@@ -4,7 +4,7 @@
 R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; date
 . /opt/nvm/nvm.sh 2>/dev/null; . ${VENV:-/workspace/tg/venv}/bin/activate 2>/dev/null; export VIDEO_ASSETS=${VIDEO_ASSETS:-$R}
 OUTF=$R/${OUT:-The_Entire_Story_of_Terraria_1080p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8 9}; mkdir -p rm/out/full
-export H1_VOICE=vincent; export BUNDLE=${BUNDLE:-$R/tmp/bundle} TMPDIR=${TMPDIR:-$R/tmp}; mkdir -p $R/tmp   # the box's root disk is full: bundle and temp files on the RAM disk
+export NODE_OPTIONS="${NODE_OPTIONS:-} --dns-result-order=ipv4first"; export H1_VOICE=vincent; export BUNDLE=${BUNDLE:-$R/tmp/bundle} TMPDIR=${TMPDIR:-$R/tmp}; mkdir -p $R/tmp   # the box's root disk is full: bundle and temp files on the RAM disk
 for n in $PARTS; do H1_TLDIR=$R/h1/audio_tl python h1/mixn.py $n > rm/out/full/mix$n.log 2>&1; tail -1 rm/out/full/mix$n.log; done
 cd rm; node render_par.mjs bundle > out/full/bundle.log 2>&1 || { echo "BUNDLE FAILED"; tail -5 out/full/bundle.log; exit 1; }
 for pass in 1 2 3; do for n in $PARTS; do
