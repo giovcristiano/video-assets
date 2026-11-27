@@ -1,0 +1,1040 @@
+{
+ "total": 112.533,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 4,
+    "title": "February",
+    "q": "What happens when one person ships a game?",
+    "photo": "tr0_031",
+    "all": [
+     "The Usher",
+     "A Better Harvest Moon",
+     "Greenlight",
+     "February",
+     "Everywhere",
+     "Together",
+     "On His Own",
+     "Free Updates",
+     "Ten Years"
+    ],
+    "years": [
+     "1987 to 2011",
+     "2011 to 2012",
+     "2012 to 2015",
+     "2016",
+     "2016 to 2019",
+     "2017 to 2018",
+     "2018 to 2022",
+     "2019 to 2024",
+     "2025 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "release",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "c_release",
+      "at": 0.08,
+      "w": 1300,
+      "hl": [],
+      "crop": 1080
+     }
+    ],
+    "seed": 61,
+    "flat": true,
+    "bg": {
+     "src": "tr0_024",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95
+    }
+   },
+   "start": 7.4,
+   "dur": 11.225,
+   "cues": {
+    "L_p4_01": 0.25,
+    "E_p4_01": 10.625
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "bug",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_toast",
+      "items": [
+       {
+        "icon": "bug",
+        "t": "A game-breaking bug",
+        "sub": "The night before launch",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "icon": "clock",
+        "t": "Fixed, very late, in a panic",
+        "at": [
+         "s",
+         -0.2
+        ]
+       }
+      ],
+      "y": 360,
+      "x": 360,
+      "at": 0,
+      "out": 7.3
+     }
+    ],
+    "seed": 62,
+    "flat": true,
+    "bg": {
+     "src": "ss_08",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 18.625,
+   "dur": 8.5,
+   "cues": {
+    "b": 1.88,
+    "s": 3.95,
+    "L_p4_02": 0.25,
+    "E_p4_02": 6.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     18.625
+    ],
+    [
+     "pop",
+     20.205
+    ],
+    [
+     "pop",
+     22.375
+    ]
+   ]
+  },
+  {
+   "name": "steam",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "c_launch",
+      "at": 0.08,
+      "w": 1000,
+      "hl": [],
+      "crop": 1497
+     }
+    ],
+    "seed": 63,
+    "flat": true,
+    "bg": {
+     "src": "tr0_028",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95
+    }
+   },
+   "start": 27.125,
+   "dur": 4.43,
+   "cues": {
+    "L_p4_03": 0.25,
+    "E_p4_03": 3.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     27.125
+    ]
+   ]
+  },
+  {
+   "name": "weeks",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_hud",
+      "day": "Mar. 11",
+      "time": "2 weeks",
+      "gold": {
+       "to": 425000,
+       "at": [
+        "n",
+        -0.7
+       ],
+       "dur": 1.5
+      },
+      "label": "copies sold",
+      "note": "Around",
+      "at": 0,
+      "out": 5.53
+     }
+    ],
+    "seed": 64,
+    "flat": true,
+    "bg": {
+     "src": "tr0_029",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 31.555,
+   "dur": 6.73,
+   "cues": {
+    "n": 2.22,
+    "L_p4_04": 0.25,
+    "E_p4_04": 4.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.555
+    ],
+    [
+     "roll",
+     33.075,
+     34.575
+    ],
+    [
+     "land",
+     34.575
+    ]
+   ]
+  },
+  {
+   "name": "months",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_farm",
+      "title": "Copies sold",
+      "season": "spring",
+      "bars": [
+       {
+        "label": "Two weeks",
+        "v": 0.425,
+        "txt": "425,000",
+        "at": 0.2,
+        "dur": 0.8,
+        "c": "#f4e3b0"
+       },
+       {
+        "label": "Two months",
+        "v": 1,
+        "txt": "1 million",
+        "at": [
+         "m",
+         -1.0
+        ],
+        "dur": 1.4,
+        "c": "#f08aa0"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 65,
+    "flat": true
+   },
+   "start": 38.285,
+   "dur": 3.41,
+   "cues": {
+    "m": 2.04,
+    "L_p4_05": 0.25,
+    "E_p4_05": 2.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     38.285
+    ],
+    [
+     "pop",
+     38.485
+    ],
+    [
+     "pop",
+     39.325
+    ]
+   ]
+  },
+  {
+   "name": "patches",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_rows",
+      "title": "His first two months",
+      "rows": [
+       {
+        "icon": "bug",
+        "label": "Patches released",
+        "to": 7,
+        "dur": 0.6,
+        "at": [
+         "p",
+         -0.3
+        ]
+       },
+       {
+        "icon": "mic",
+        "label": "Interviews given",
+        "at": [
+         "i",
+         -0.3
+        ]
+       },
+       {
+        "icon": "chest",
+        "label": "Broken saves fixed, one at a time",
+        "at": [
+         "s",
+         -0.5
+        ]
+       }
+      ],
+      "w": 1300,
+      "at": 0,
+      "out": 10.33
+     }
+    ],
+    "seed": 66,
+    "flat": true,
+    "bg": {
+     "src": "tr0_030",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 41.695,
+   "dur": 11.53,
+   "cues": {
+    "p": 3.85,
+    "i": 5.32,
+    "s": 7.74,
+    "L_p4_06": 0.25,
+    "E_p4_06": 9.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.695
+    ],
+    [
+     "tick",
+     45.245
+    ],
+    [
+     "tick",
+     46.715
+    ],
+    [
+     "tick",
+     48.935
+    ]
+   ]
+  },
+  {
+   "name": "meta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_fish",
+      "to": 89,
+      "runAt": [
+       "e",
+       -1.4
+      ],
+      "dur": 1.5,
+      "label": "Metacritic, PC version",
+      "top": "The reviews",
+      "at": 0,
+      "out": 6.28
+     }
+    ],
+    "seed": 67,
+    "flat": true,
+    "bg": {
+     "src": "tr0_031",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 53.225,
+   "dur": 7.48,
+   "cues": {
+    "e": 4.74,
+    "L_p4_07": 0.25,
+    "E_p4_07": 5.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.225
+    ],
+    [
+     "roll",
+     56.565,
+     58.065
+    ],
+    [
+     "land",
+     58.065
+    ]
+   ]
+  },
+  {
+   "name": "pirates",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "tr0_036",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.4875,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_sdv18",
+      "at": 2.09,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.4875,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tr0_059",
+      "at": 4.17,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.4875,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tr0_066",
+      "at": 6.26,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.4875,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 68,
+    "flat": true
+   },
+   "start": 60.705,
+   "dur": 8.35,
+   "cues": {
+    "L_p4_08": 0.2,
+    "E_p4_08": 7.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     60.705
+    ],
+    [
+     "paper",
+     62.595
+    ],
+    [
+     "paper",
+     64.675
+    ],
+    [
+     "paper",
+     66.765
+    ]
+   ]
+  },
+  {
+   "name": "top24",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_toast",
+      "items": [
+       {
+        "icon": "coin",
+        "t": "Top 24 earners on Steam",
+        "sub": "For the whole of 2016",
+        "at": [
+         "t",
+         -0.6
+        ]
+       }
+      ],
+      "y": 400,
+      "x": 480,
+      "s": 58,
+      "at": 0,
+      "out": 6.3
+     }
+    ],
+    "seed": 69,
+    "flat": true,
+    "bg": {
+     "src": "tr0_032",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 69.055,
+   "dur": 7.5,
+   "cues": {
+    "t": 1.86,
+    "L_p4_09": 0.25,
+    "E_p4_09": 5.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     69.055
+    ],
+    [
+     "pop",
+     70.315
+    ]
+   ]
+  },
+  {
+   "name": "awards",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_toast",
+      "items": [
+       {
+        "icon": "trophy",
+        "t": "Breakthrough Award",
+        "sub": "Golden Joystick Awards, 2016",
+        "at": [
+         "b",
+         -0.4
+        ]
+       },
+       {
+        "icon": "star",
+        "t": "Forbes 30 Under 30",
+        "sub": "Games, 2017",
+        "at": [
+         "f",
+         -0.4
+        ]
+       }
+      ],
+      "y": 330,
+      "x": 120,
+      "s": 52,
+      "at": 0,
+      "out": 8.02
+     }
+    ],
+    "seed": 70,
+    "flat": true,
+    "bg": {
+     "src": "c_pax16",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 76.555,
+   "dur": 9.22,
+   "cues": {
+    "b": 1.31,
+    "f": 3.95,
+    "L_p4_10": 0.25,
+    "E_p4_10": 7.47
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     76.555
+    ],
+    [
+     "pop",
+     77.465
+    ],
+    [
+     "pop",
+     80.105
+    ]
+   ]
+  },
+  {
+   "name": "wada",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_pax16",
+      "at": 0.0,
+      "credit": "",
+      "label": "PAX West, Seattle, 2016",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.050000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 71,
+    "flat": true
+   },
+   "start": 85.775,
+   "dur": 4.65,
+   "cues": {
+    "L_p4_11": 0.2,
+    "E_p4_11": 4.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     85.775
+    ]
+   ]
+  },
+  {
+   "name": "wada2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_talk",
+      "lines": [
+       {
+        "t": "The creator of Harvest Moon was \"very happy\".",
+        "at": [
+         "v",
+         -0.6
+        ],
+        "type": 1.6
+       },
+       {
+        "t": "It meant Harvest Moon would not be forgotten.",
+        "at": [
+         "f",
+         -2.0
+        ],
+        "type": 1.8
+       }
+      ],
+      "at": 0,
+      "out": 5.89
+     }
+    ],
+    "seed": 72,
+    "flat": true,
+    "bg": {
+     "src": "tr0_033",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 90.425,
+   "dur": 7.09,
+   "cues": {
+    "v": 1.2,
+    "f": 4.62,
+    "L_p4_12": 0.25,
+    "E_p4_12": 5.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     90.425
+    ],
+    [
+     "msg",
+     91.025
+    ],
+    [
+     "msg",
+     93.045
+    ]
+   ]
+  },
+  {
+   "name": "desk",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_bundle",
+      "title": "One year after launch",
+      "items": [
+       {
+        "icon": "pc",
+        "label": "A decent computer",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "icon": "chest",
+        "label": "A nice big desk",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "ss": 190,
+      "at": 0,
+      "out": 7.97
+     }
+    ],
+    "seed": 73,
+    "flat": true,
+    "bg": {
+     "src": "tr0_034",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 97.515,
+   "dur": 9.17,
+   "cues": {
+    "c": 4.87,
+    "d": 6.53,
+    "L_p4_13": 0.25,
+    "E_p4_13": 7.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     97.515
+    ],
+    [
+     "pop",
+     102.185
+    ],
+    [
+     "pop",
+     103.845
+    ]
+   ]
+  },
+  {
+   "name": "wiiu",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_wiiu",
+      "at": 0.0,
+      "credit": "",
+      "label": "Until then: propped up on a Wii U box",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.174,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_wiiubox",
+      "at": 2.77,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.174,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 106.685,
+   "dur": 5.548,
+   "cues": {
+    "L_p4_14": 0.2,
+    "E_p4_14": 4.548
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     106.685
+    ],
+    [
+     "paper",
+     109.255
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 7.65,
+   "dur": 10.375,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_01.wav",
+   "text": "On the twenty-ninth of January, 2016, Baroni posted the news. Stardew Valley would be released on February the twenty-sixth, priced at fourteen ninety-nine."
+  },
+  {
+   "id": "p4_02",
+   "start": 18.875,
+   "dur": 6.5,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_02.wav",
+   "text": "The night before launch, he found a bug that could break the game. He stayed up very late, in a panic, to fix it."
+  },
+  {
+   "id": "p4_03",
+   "start": 27.375,
+   "dur": 3.58,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_03.wav",
+   "text": "Then it went on sale, on Steam and on G O G."
+  },
+  {
+   "id": "p4_04",
+   "start": 31.805,
+   "dur": 4.73,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_04.wav",
+   "text": "In its first two weeks, it sold around four hundred and twenty-five thousand copies."
+  },
+  {
+   "id": "p4_05",
+   "start": 38.535,
+   "dur": 2.56,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_05.wav",
+   "text": "Within two months, it had passed a million."
+  },
+  {
+   "id": "p4_06",
+   "start": 41.945,
+   "dur": 9.53,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_06.wav",
+   "text": "Baroni spent those two months alone at his desk. He released seven patches, gave interviews, and helped players fix their broken save files, one at a time."
+  },
+  {
+   "id": "p4_07",
+   "start": 53.475,
+   "dur": 5.48,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_07.wav",
+   "text": "The reviews were strong. On Metacritic, the PC version holds a score of eighty-nine."
+  },
+  {
+   "id": "p4_08",
+   "start": 60.905,
+   "dur": 7.7,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_08.wav",
+   "text": "Some people pirated it, then said they liked it so much that they planned to buy it. Other players offered to pay for strangers who could not afford a copy."
+  },
+  {
+   "id": "p4_09",
+   "start": 69.305,
+   "dur": 5.5,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_09.wav",
+   "text": "Valve later listed it among the top twenty-four earners on Steam for the whole of 2016."
+  },
+  {
+   "id": "p4_10",
+   "start": 76.805,
+   "dur": 7.22,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_10.wav",
+   "text": "That year it won the Breakthrough Award at the Golden Joysticks, and Forbes went on to put Baroni on its thirty under thirty list."
+  },
+  {
+   "id": "p4_11",
+   "start": 85.975,
+   "dur": 4.0,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_11.wav",
+   "text": "He also got to meet Yasuhiro Wada, the man who created Harvest Moon."
+  },
+  {
+   "id": "p4_12",
+   "start": 90.675,
+   "dur": 5.09,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_12.wav",
+   "text": "Wada said he was very happy with the game. It meant Harvest Moon would not be forgotten."
+  },
+  {
+   "id": "p4_13",
+   "start": 97.765,
+   "dur": 7.17,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_13.wav",
+   "text": "A year after launch, Baroni listed what had changed in his life. One item was a decent computer, and a nice big desk."
+  },
+  {
+   "id": "p4_14",
+   "start": 106.885,
+   "dur": 4.348,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p4_14.wav",
+   "text": "Until then, he wrote, his machine had been propped up on a Wii U box."
+  }
+ ]
+}

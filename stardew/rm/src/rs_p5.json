@@ -1,0 +1,1216 @@
+{
+ "total": 115.806,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 5,
+    "title": "Everywhere",
+    "q": "How far can one farm travel?",
+    "photo": "ycon_009",
+    "all": [
+     "The Usher",
+     "A Better Harvest Moon",
+     "Greenlight",
+     "February",
+     "Everywhere",
+     "Together",
+     "On His Own",
+     "Free Updates",
+     "Ten Years"
+    ],
+    "years": [
+     "1987 to 2011",
+     "2011 to 2012",
+     "2012 to 2015",
+     "2016",
+     "2016 to 2019",
+     "2017 to 2018",
+     "2018 to 2022",
+     "2019 to 2024",
+     "2025 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "plan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_bundle",
+      "title": "The plan, May 2016",
+      "items": [
+       {
+        "icon": "sprout",
+        "label": "Content update",
+        "at": [
+         "u",
+         -0.1
+        ]
+       },
+       {
+        "icon": "cabin",
+        "label": "Co-op",
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "icon": "globe",
+        "label": "Translations",
+        "at": [
+         "t",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pc",
+        "label": "Mac and Linux",
+        "at": [
+         "m",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pad",
+        "label": "Consoles",
+        "at": [
+         "o",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0,
+      "out": 11.83
+     }
+    ],
+    "seed": 75,
+    "flat": true,
+    "bg": {
+     "src": "ycon_008",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 13.03,
+   "cues": {
+    "u": 4.57,
+    "c": 5.9,
+    "t": 7.3,
+    "m": 9.06,
+    "o": 10.43,
+    "L_p5_01": 0.25,
+    "E_p5_01": 11.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "pop",
+     11.87
+    ],
+    [
+     "pop",
+     13.2
+    ],
+    [
+     "pop",
+     14.6
+    ],
+    [
+     "pop",
+     16.36
+    ],
+    [
+     "pop",
+     17.73
+    ]
+   ]
+  },
+  {
+   "name": "oneperson",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_talk",
+      "lines": [
+       {
+        "t": "\"I am just one person.\"",
+        "at": 0.2,
+        "type": 1.0,
+        "s": 72
+       },
+       {
+        "t": "Ports and translations: Chucklefish.\nNew content: still him.",
+        "at": [
+         "c",
+         -0.2
+        ],
+        "type": 2.4,
+        "s": 46
+       }
+      ],
+      "photo": "p_barone6",
+      "px": 82,
+      "py": 34,
+      "pz": 3.0,
+      "name": "Eric Barone",
+      "role": "ConcernedApe",
+      "at": 0,
+      "out": 9.25
+     }
+    ],
+    "seed": 76,
+    "flat": true,
+    "bg": {
+     "src": "ycon_009",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 20.43,
+   "dur": 10.45,
+   "cues": {
+    "c": 2.93,
+    "L_p5_02": 0.25,
+    "E_p5_02": 8.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.43
+    ],
+    [
+     "msg",
+     20.63
+    ],
+    [
+     "msg",
+     23.16
+    ]
+   ]
+  },
+  {
+   "name": "mac",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_cal",
+      "month": 7,
+      "year": 2016,
+      "marks": [
+       {
+        "d": 29,
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ],
+      "foot": "Mac and Linux",
+      "footAt": 0.3,
+      "at": 0,
+      "out": 4.88
+     }
+    ],
+    "seed": 77,
+    "flat": true,
+    "bg": {
+     "src": "ycon_011",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 30.88,
+   "dur": 6.08,
+   "cues": {
+    "t": 2.16,
+    "L_p5_03": 0.25,
+    "E_p5_03": 4.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.88
+    ],
+    [
+     "pop",
+     32.84
+    ]
+   ]
+  },
+  {
+   "name": "v11",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "y11_007",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.756666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "y11_009",
+      "at": 2.36,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.756666666666667,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "y11_016",
+      "at": 4.71,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.756666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 78,
+    "flat": true
+   },
+   "start": 36.96,
+   "dur": 7.07,
+   "cues": {
+    "L_p5_04": 0.2,
+    "E_p5_04": 6.62
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     36.96
+    ],
+    [
+     "paper",
+     39.12
+    ],
+    [
+     "paper",
+     41.47
+    ]
+   ]
+  },
+  {
+   "name": "consoles",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_ps4",
+      "at": 0.0,
+      "credit": "",
+      "label": "PlayStation 4 and Xbox One",
+      "sub": "December 2016",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.186666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_xone",
+      "at": 1.79,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.186666666666667,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_xone2",
+      "at": 3.57,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.186666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 79,
+    "flat": true
+   },
+   "start": 44.03,
+   "dur": 5.36,
+   "cues": {
+    "L_p5_05": 0.2,
+    "E_p5_05": 4.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     44.03
+    ],
+    [
+     "paper",
+     45.62
+    ],
+    [
+     "paper",
+     47.4
+    ]
+   ]
+  },
+  {
+   "name": "wiiu2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_wiiu2",
+      "at": 0.0,
+      "credit": "",
+      "label": "Wii U: announced, then cancelled",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.0300000000000002,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ycon_013",
+      "at": 2.63,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.0300000000000002,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 80,
+    "flat": true
+   },
+   "start": 49.39,
+   "dur": 5.26,
+   "cues": {
+    "L_p5_06": 0.2,
+    "E_p5_06": 4.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     49.39
+    ],
+    [
+     "paper",
+     51.82
+    ]
+   ]
+  },
+  {
+   "name": "switch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_switchsdv",
+      "at": 0.0,
+      "credit": "",
+      "label": "Nintendo Switch",
+      "sub": "5 October 2017",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3099999999999996,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_switch1",
+      "at": 2.91,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3099999999999996,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ycon_014",
+      "at": 5.82,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3099999999999996,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 81,
+    "flat": true
+   },
+   "start": 54.65,
+   "dur": 8.73,
+   "cues": {
+    "L_p5_07": 0.2,
+    "E_p5_07": 8.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     54.65
+    ],
+    [
+     "paper",
+     57.36
+    ],
+    [
+     "paper",
+     60.27
+    ]
+   ]
+  },
+  {
+   "name": "most",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_toast",
+      "items": [
+       {
+        "icon": "trophy",
+        "t": "Most downloaded game on Switch, 2017",
+        "sub": "After launching in October",
+        "at": [
+         "m",
+         -0.6
+        ]
+       }
+      ],
+      "y": 400,
+      "x": 300,
+      "s": 54,
+      "at": 0,
+      "out": 5.62
+     }
+    ],
+    "seed": 82,
+    "flat": true,
+    "bg": {
+     "src": "ycon_015",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 63.38,
+   "dur": 6.82,
+   "cues": {
+    "m": 3.05,
+    "L_p5_08": 0.25,
+    "E_p5_08": 5.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.38
+    ],
+    [
+     "pop",
+     65.83
+    ]
+   ]
+  },
+  {
+   "name": "m35",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_hud",
+      "day": "Dec. 2017",
+      "time": "All platforms",
+      "gold": {
+       "to": 3500000,
+       "at": [
+        "t",
+        -0.8
+       ],
+       "dur": 1.4
+      },
+      "label": "copies sold",
+      "note": "More than",
+      "at": 0,
+      "out": 5.54
+     }
+    ],
+    "seed": 83,
+    "flat": true,
+    "bg": {
+     "src": "ycon_018",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 70.2,
+   "dur": 6.74,
+   "cues": {
+    "t": 2.76,
+    "L_p5_09": 0.25,
+    "E_p5_09": 4.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     70.2
+    ],
+    [
+     "roll",
+     72.16,
+     73.56
+    ],
+    [
+     "land",
+     73.56
+    ]
+   ]
+  },
+  {
+   "name": "vita",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_vita",
+      "at": 0.0,
+      "credit": "",
+      "label": "PlayStation Vita",
+      "sub": "May 2018",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.03,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 84,
+    "flat": true
+   },
+   "start": 76.94,
+   "dur": 3.63,
+   "cues": {
+    "L_p5_10": 0.2,
+    "E_p5_10": 3.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     76.94
+    ]
+   ]
+  },
+  {
+   "name": "ios",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "pk_sdv_iphone_08",
+      "at": 0.0,
+      "credit": "",
+      "label": "iPhone and iPad",
+      "sub": "24 October 2018",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6233333333333326,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "pk_sdv_ipad_01",
+      "at": 3.22,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6233333333333326,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ycon_019",
+      "at": 6.45,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6233333333333326,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 85,
+    "flat": true
+   },
+   "start": 80.57,
+   "dur": 9.67,
+   "cues": {
+    "L_p5_11": 0.2,
+    "E_p5_11": 9.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.57
+    ],
+    [
+     "paper",
+     83.59
+    ],
+    [
+     "paper",
+     86.82
+    ]
+   ]
+  },
+  {
+   "name": "appstore",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_hud",
+      "day": "App Store",
+      "time": "3 weeks",
+      "gold": {
+       "pre": "$",
+       "to": 1000000,
+       "at": [
+        "m",
+        -0.9
+       ],
+       "dur": 1.4
+      },
+      "label": "in revenue, by one estimate",
+      "note": "More than",
+      "at": 0,
+      "out": 5.84
+     }
+    ],
+    "seed": 86,
+    "flat": true,
+    "bg": {
+     "src": "pk_sdv_ipad_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 90.24,
+   "dur": 7.04,
+   "cues": {
+    "m": 2.76,
+    "L_p5_12": 0.25,
+    "E_p5_12": 5.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     90.24
+    ],
+    [
+     "roll",
+     92.1,
+     93.5
+    ],
+    [
+     "land",
+     93.5
+    ]
+   ]
+  },
+  {
+   "name": "android",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_cal",
+      "month": 3,
+      "year": 2019,
+      "marks": [
+       {
+        "d": 14,
+        "at": [
+         "f",
+         -0.2
+        ]
+       }
+      ],
+      "foot": "Android",
+      "footAt": 0.3,
+      "at": 0,
+      "out": 3.96
+     }
+    ],
+    "seed": 87,
+    "flat": true,
+    "bg": {
+     "src": "ycon_020",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 97.28,
+   "dur": 5.16,
+   "cues": {
+    "f": 1.32,
+    "L_p5_13": 0.25,
+    "E_p5_13": 3.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     97.28
+    ],
+    [
+     "pop",
+     98.4
+    ]
+   ]
+  },
+  {
+   "name": "tesla",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_tesla",
+      "at": 0.0,
+      "credit": "",
+      "label": "Tesla Arcade",
+      "sub": "December 2019",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1825,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "ycon_021",
+      "at": 2.78,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1825,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 102.44,
+   "dur": 5.565,
+   "cues": {
+    "L_p5_14": 0.2,
+    "E_p5_14": 5.115
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     102.44
+    ],
+    [
+     "paper",
+     105.02
+    ]
+   ]
+  },
+  {
+   "name": "missing",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "sd_bundle",
+      "title": "The plan, May 2016",
+      "foot": "Still missing: co-op",
+      "footAt": [
+       "o",
+       0.3
+      ],
+      "items": [
+       {
+        "icon": "sprout",
+        "label": "Content update",
+        "at": 0
+       },
+       {
+        "icon": "cabin",
+        "label": "Co-op",
+        "at": 999
+       },
+       {
+        "icon": "globe",
+        "label": "Translations",
+        "at": 0
+       },
+       {
+        "icon": "pc",
+        "label": "Mac and Linux",
+        "at": 0
+       },
+       {
+        "icon": "pad",
+        "label": "Consoles",
+        "at": 0
+       }
+      ],
+      "at": 0,
+      "out": 6.3
+     }
+    ],
+    "seed": 89,
+    "flat": true,
+    "bg": {
+     "src": "ycon_022",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 108.005,
+   "dur": 7.501,
+   "cues": {
+    "o": 0.41,
+    "L_p5_15": 0.25,
+    "E_p5_15": 5.351
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     108.005
+    ],
+    [
+     "pop",
+     108.005
+    ],
+    [
+     "pop",
+     108.005
+    ],
+    [
+     "pop",
+     108.005
+    ],
+    [
+     "pop",
+     108.005
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 7.65,
+   "dur": 11.03,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_01.wav",
+   "text": "In May 2016, Baroni set out what came next. A big content update. Co-op multiplayer. Translations. Versions for Mac, Linux and consoles."
+  },
+  {
+   "id": "p5_02",
+   "start": 20.68,
+   "dur": 8.35,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_02.wav",
+   "text": "I am just one person, he wrote. So he let Chucklefish handle the ports and the translations, while he made the new content himself."
+  },
+  {
+   "id": "p5_03",
+   "start": 31.13,
+   "dur": 4.08,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_03.wav",
+   "text": "Mac and Linux came first, on the twenty-ninth of July, 2016."
+  },
+  {
+   "id": "p5_04",
+   "start": 37.16,
+   "dur": 6.42,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_04.wav",
+   "text": "In October came version one point one, with new farm layouts, new buildings, and two more characters to marry."
+  },
+  {
+   "id": "p5_05",
+   "start": 44.23,
+   "dur": 4.71,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_05.wav",
+   "text": "In December 2016, the game arrived on PlayStation 4 and Xbox One."
+  },
+  {
+   "id": "p5_06",
+   "start": 49.59,
+   "dur": 4.61,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_06.wav",
+   "text": "A Wii U version was announced, then cancelled in favour of Nintendo's next console."
+  },
+  {
+   "id": "p5_07",
+   "start": 54.85,
+   "dur": 8.08,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_07.wav",
+   "text": "On the fifth of October, 2017, Stardew Valley came to the Nintendo Switch. For the first time, the farm could go in a bag."
+  },
+  {
+   "id": "p5_08",
+   "start": 63.63,
+   "dur": 4.82,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_08.wav",
+   "text": "It launched in October, and still finished the year as the most downloaded game on the Switch."
+  },
+  {
+   "id": "p5_09",
+   "start": 70.45,
+   "dur": 4.74,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_09.wav",
+   "text": "By the end of 2017, it had sold more than three and a half million copies."
+  },
+  {
+   "id": "p5_10",
+   "start": 77.14,
+   "dur": 2.98,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_10.wav",
+   "text": "The PlayStation Vita followed in May 2018."
+  },
+  {
+   "id": "p5_11",
+   "start": 80.77,
+   "dur": 9.02,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_11.wav",
+   "text": "Then came phones. The iPhone and iPad version arrived on the twenty-fourth of October, 2018, built by a London studio called The Secret Police."
+  },
+  {
+   "id": "p5_12",
+   "start": 90.49,
+   "dur": 5.04,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_12.wav",
+   "text": "One estimate put its App Store revenue at more than a million dollars in the first three weeks."
+  },
+  {
+   "id": "p5_13",
+   "start": 97.53,
+   "dur": 3.16,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_13.wav",
+   "text": "Android followed on the fourteenth of March, 2019."
+  },
+  {
+   "id": "p5_14",
+   "start": 102.64,
+   "dur": 4.915,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_14.wav",
+   "text": "In December 2019, it even appeared on the dashboard screens of Tesla cars."
+  },
+  {
+   "id": "p5_15",
+   "start": 108.255,
+   "dur": 5.101,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p5_15.wav",
+   "text": "But one promise from that list of May 2016 was taking far longer than the rest."
+  }
+ ]
+}
