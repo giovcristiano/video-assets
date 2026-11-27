@@ -7,39 +7,55 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from tl import S, build, ROOT, D as DUR
 from bk import *
 PO = json.load(open(f'{ROOT}/h1/pools.json'))
-def pool(*gs, skip=()): return [k for g in gs for k in PO.get(g, []) if k not in skip and PHOTOS.get(k, {}).get('lum', 99) >= 78 and PHOTOS.get(k, {}).get('dark', 0) <= .3]   # nothing dark behind a menu or between scenes
-DARK = {'tr0_056', 'tr0_057', 'tr0_058', 'ycon_033', 'ycon_034', 'ss_01', 'ss_03', 'ss_07', 'ss_09', 'pk_nightmarket', 'ss_08', 'ss_14'}     # night scenes: fine alone, too dark behind a menu
+def pool(*gs, skip=()): return [k for g in gs for k in PO.get(g, []) if k not in skip and PHOTOS.get(k, {}).get('lum', 99) >= 78 and PHOTOS.get(k, {}).get('dark', 0) <= .18]   # nothing dark behind a menu or between scenes
+DARK = {'ss_04', 'yan_192', 'b201221_01', 'b191126_02', 'b191126_10', 'tr0_056', 'tr0_057', 'tr0_058', 'ycon_033', 'ycon_034', 'ss_01', 'ss_03', 'ss_07', 'ss_09', 'pk_nightmarket', 'ss_08', 'ss_14'}     # night scenes: fine alone, too dark behind a menu
 POOL = {1: pool('tr', 'ss', skip=DARK), 2: pool('e2012', 'e2013', skip={'yan_009', 'yan_010'}) + pool('tr', skip=DARK)[:14], 3: pool('e2013', 'e2014', 'y14', 'b13', 'b14', 'e2015', 'b15'), 4: pool('tr', 'ss', 'e2016', skip=DARK)[10:],
         5: pool('ycon', 'y11', 'e11', 'b16', skip=DARK), 6: pool('ymp', 'pk', 'emp', 'b18', skip=DARK), 7: pool('ss', 'pk', 'ycon', skip=DARK), 8: pool('e14', 'e15', 'e16', 'b19', 'b20', 'y11', skip=DARK), 9: pool('e16', 'eten', 'pk', 'ss', 'e15', skip=DARK)}
 ERA = {'n': 1, 'i': {k: 0 for k in POOL}}
+FILL = {2: 2.6, 3: 2.6, 4: 2.6, 6: 2.6, 7: 2.6}        # seconds per full-frame picture in the chapters that have fewer picture scenes
 STAT = {}
 def era(n): ERA['n'] = n; return []
 def nxt():
     """the next real picture of the chapter's era, so no two scenes in a row sit on the same one"""
     e = ERA['n']; ok = [x for x in POOL[e] if have(x)] or ['pk_farm_day']; x = ok[ERA['i'][e] % len(ok)]; ERA['i'][e] += 1; return x
 def count(kind, src): STAT.setdefault((ERA['n'], kind), []).append(src)
-def org(src): return {'org': '0% 100%'} if src.startswith('yan_') else {}       # the anniversary video's own year caption sits in the lower left: keep it whole
+def bars(src): return src.startswith('yan_') and 50 <= int(src[4:]) <= 99        # the 2013 footage in the anniversary video sits between black bars
+def org(src): return {'org': '50% 0%'} if bars(src) else {'org': '0% 100%'} if src.startswith('yan_') else {}       # the anniversary video's own year caption sits in the lower left: keep it whole
+def first_at(k, dev):
+    R = lambda v: isinstance(v, (list, tuple))
+    if k == 'sd_hud':
+        tm, g = dev.get('time'), dev.get('gold') or {}
+        if isinstance(tm, dict) and R(tm.get('at')): return [tm['at'][0], tm['at'][1] - .5]
+        return [g['at'][0], g['at'][1] - .8] if R(g.get('at')) else None
+    if k == 'sd_fish': return [dev['runAt'][0], dev['runAt'][1] - .8] if R(dev.get('runAt')) else None
+    if k == 'sd_inv' and isinstance(dev.get('fill'), dict): f = dev['fill'].get('at'); return [f[0], f[1] - .8] if R(f) else None
+    if k in ('sd_rows', 'sd_inv', 'sd_toast', 'sd_talk', 'sd_letter', 'sd_bundle'):
+        v = dev.get('rows') or dev.get('items') or dev.get('lines') or []
+        if k == 'sd_bundle' and not all(R(i.get('at')) for i in v): return None
+        return [v[0]['at'][0], v[0]['at'][1] - .7] if v and R(v[0].get('at')) else None
+    return None
 def D(sn, vo, k, cues=None, pre=.25, post=.6, gaps=None, bg=None, more=(), b=.92, tail=1.15, **dev):
     """one Stardew device for the scene, over a real picture of the game (the farm draws itself); the device leaves a moment before the cut, so the picture is seen alone"""
     own = k == 'sd_farm'
     if not own:
         bg = bg if (bg and have(bg)) else nxt(); count('behind', bg)
+    if 'at' not in dev and first_at(k, dev): dev['at'] = first_at(k, dev)          # the menu opens just before its first line is spoken; until then the picture is alone
     dev.setdefault('at', 0)
     if not own and tail:
         end = pre + sum(DUR.get(l, 3.) for l in vo) + sum((gaps[i] if gaps and i < len(gaps) else .3) for i in range(len(vo) - 1)) + post
         dev['out'] = round(end - .05, 2); post += tail; count('tail', bg)
-    return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=None if own else BG(bg, b=b if not tail else 1.0, sat=1.0, zoom=[1.0, 1.06], **org(bg)), els=[Z(k, **dev)] + list(more))
+    return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=None if own else BG(bg, b=b if not tail else 1.0, sat=1.0, zoom=([1.12, 1.17] if bars(bg) else [1.0, 1.06]), **org(bg)), els=[Z(k, **dev)] + list(more))
 def P(sn, vo, pics=None, label=None, sub=None, cues=None, pre=.2, post=.45, gaps=None, n=None, per=3.3, li=0, fill=True, **kw):
     """real pictures filling the frame, one after another, nothing on top unless a label is given (and then only on one of them)"""
     tot = pre + sum(DUR.get(l, 3.) for l in vo) + .3 * (len(vo) - 1) + post
     if pics is None: pics = [nxt() for _ in range(n or max(1, round(tot / per)))]
     pics = [p for p in pics if have(p)] or [nxt()]
-    while fill and len(pics) < round(tot / 3.3): pics.append(nxt())          # a long line keeps cutting to new real pictures of the chapter's era
+    while fill and len(pics) < round(tot / FILL.get(ERA['n'], 3.3)): pics.append(nxt())          # a long line keeps cutting to new real pictures of the chapter's era
     sg = tot / len(pics); els = []; li = min(li, len(pics) - 1)
     for i, p in enumerate(pics):
         lab = dict(label=label, **({'sub': sub} if sub else {})) if (label and i == li) else {}
         count('labelled' if lab else 'alone', p)
-        els.append(ph(p, round(i * sg, 2), b=1.0, sat=1.0, vig=.22, fade=.3, len=sg + .4, zoom=([1.0, 1.05] if p.startswith('yan_') else [1.02, 1.09] if i % 2 == 0 else [1.09, 1.02]), **org(p), **lab, **kw))
+        els.append(ph(p, round(i * sg, 2), b=1.0, sat=1.0, vig=.22, fade=.3, len=sg + .4, zoom=([1.12, 1.16] if bars(p) else [1.0, 1.05] if p.startswith('yan_') else [1.02, 1.09] if i % 2 == 0 else [1.09, 1.02]), **org(p), **lab, **kw))
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, els=els)
 def cap(sn, vo, name, cues=None, post=.6, pre=.25, gaps=None, w=1500, bg=None, maxh=900, **kw):
     """a real page capture on its card, over a real picture of the game; the card is cut to what fits the frame, from the top of the post"""
@@ -47,7 +63,7 @@ def cap(sn, vo, name, cues=None, post=.6, pre=.25, gaps=None, w=1500, bg=None, m
     bg = bg or nxt(); count('behind', bg); count('capture', name); f = f'{ROOT}/rm/public/a/shots/{name}.png'
     if os.path.exists(f): iw, ih = Image.open(f).size; kw.setdefault('crop', min(ih - kw.get('top', 0), int(maxh * iw / w)))
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=BG(bg, b=.6, sat=.95), els=[zc(name, .08, w=w, **kw)])
-BAR = [('p_barone4', 86, 40, 2.0), ('p_baronec1', 52, 27, 2.6), ('p_barone1', 83, 36, 3.0), ('p_barone6', 82, 34, 3.0), ('p_barone2', 73, 42, 3.0)]; QN = [0]     # where he stands in each Hackfort photograph, and how far to push in
+BAR = [('p_barone4', 70, 44, 2.3), ('p_baronec1', 60, 33, 2.6), ('p_baronec5', 45, 38, 3.0)]; QN = [0]     # where he stands in each Hackfort photograph, and how far to push in
 def Q(sn, vo, lines, cues=None, post=.7, **kw):
     """a quote from Eric Barone in the dialogue box, his photograph (Treefort Music Fest, CC BY 2.0) in the portrait panel"""
     ph_ = next((p for p in BAR[QN[0] % len(BAR):] + BAR if have(p[0])), None); QN[0] += 1
@@ -93,7 +109,7 @@ P2 = era(2) + [
  CP(2, 'What if the series you loved lost its way?', 'yan_011'),
  D('worse', ['p2_01'], 'sd_rows', cues={'f': 'favourite', 'n': 'nothing since'}, title='Harvest Moon, as he saw it', rows=[{'icon': 'star', 'label': 'Back to Nature', 'v': 'His favourite', 'at': ['f', -.2]}, {'icon': 'leaf', 'label': 'Everything since', 'v': 'Never matched it', 'c': RED, 'at': ['n', -.2]}]),
  P('own', ['p2_02']),
- P('sprout', ['p2_03'], ['yan_009'], pre=.3, post=1.2),
+ P('sprout', ['p2_03'], ['yan_009', 'yan_010'], pre=.3, post=1.2, fill=False),
  D('xna', ['p2_04'], 'sd_rows', cues={'x': 'X N A', 'l': 'Xbox Live'}, bg='c_x360', b=1.0, title='How it was built', rows=[{'icon': 'code', 'label': 'XNA', 'sub': 'A free toolkit from Microsoft', 'at': ['x', -.2]}, {'icon': 'pad', 'label': 'Xbox Live Indie Games', 'sub': 'Where he first thought of releasing it', 'at': ['l', -.3]}]),
  D('order', ['p2_05'], 'sd_bundle', cues={'c': 'single character', 'l': 'patch of land', 'r': 'crops', 'a': 'animals', 'o': 'ore'}, title='Built in this order',
    items=[{'icon': 'star', 'label': 'A character', 'at': ['c', -.1]}, {'icon': 'leaf', 'label': 'A patch of land', 'at': ['l', -.1]}, {'icon': 'sprout', 'label': 'Crops', 'at': ['r', -.1]}, {'icon': 'heart', 'label': 'Animals', 'at': ['a', -.1]}, {'icon': 'pick', 'label': 'Ore', 'at': ['o', -.1]}]),
@@ -107,14 +123,14 @@ P2 = era(2) + [
  D('todo', ['p2_12'], 'sd_bundle', cues={'t': 'a town', 'm': 'a mine', 'f': 'fish', 'c': 'community'}, title='Around the valley', items=[{'icon': 'cabin', 'label': 'A town', 'sub': 'to get to know', 'at': ['t', -.1]}, {'icon': 'pick', 'label': 'A mine', 'sub': 'to go down', 'at': ['m', -.1]}, {'icon': 'fish', 'label': 'Fish', 'sub': 'to catch', 'at': ['f', -.1]}, {'icon': 'star', 'label': 'A community centre', 'sub': 'to rebuild', 'ls': 30, 'at': ['c', -.1]}], ss=180),
  D('day', ['p2_13'], 'sd_hud', cues={'d': 'A day', 's': 'seventeen'}, day='One day', time={'from': 6, 'to': 26, 'at': ['d', 0], 'dur': 6.5}, gold={'text': '17 minutes', 'icon': 'clock', 'at': ['s', -.3]}, label='Always time for one more'),
  P('never', ['p2_14'], ['tr0_021', 'tr0_030']),
- B('renamed', ['p2_15'], pre=.25, post=.7, flat=True, cues={'b': 'became'}, bg=BG('yan_010', b=.95, sat=1.0), els=[Z('sd_sign', at=.2, text='Sprout Valley', top='The practice game', out=['b', -.1]), Z('sd_sign', at=['b', .1], text='Stardew Valley', top='The game it grew into')]),
+ B('renamed', ['p2_15'], pre=.25, post=.7, flat=True, cues={'b': 'became'}, bg=BG('yan_014', b=.95, sat=1.0, **org('yan_014')), els=[Z('sd_sign', at=.2, text='Sprout Valley', top='The practice game', out=['b', -.1]), Z('sd_sign', at=['b', .1], text='Stardew Valley', top='The game it grew into')]),
  D('shown', ['p2_16'], 'sd_cal', cues={'s': 'September', 'p': 'public'}, month=9, year=2012, sweep={'from': 1, 'to': 30, 'at': ['s', -.2], 'per': .05}, foot='Shown to the public for the first time', footAt=['p', -.6], post=1.0),
 ]
 P3 = era(3) + [
  CP(3, 'Would anyone vote for a farming game?', 'yan_056'),
  D('gl', ['p3_01'], 'sd_rows', cues={'p': 'pass', 'v': 'voted'}, title='Steam Greenlight', rows=[{'icon': 'pc', 'label': 'A developer posts a game', 'at': ['p', -.4]}, {'icon': 'check', 'label': 'Players vote for the ones they want', 'at': ['v', -.4]}], w=1300),
  P('vote', ['p3_02'], ['yan_016', 'yan_017']),
- D('indiedb', ['p3_03'], 'sd_toast', cues={'b': 'best upcoming'}, items=[{'icon': 'trophy', 't': 'Best Upcoming Indie Game', 'sub': 'IndieDB, 2012', 'at': ['b', -.5]}], y=420, x=420, s=58),
+ P('indiedb', ['p3_03'], ['yan_019', 'yan_020', 'yan_025'], label='Best Upcoming Indie Game', sub='IndieDB, 2012', li=1),
  D('fulltime', ['p3_04'], 'sd_toast', cues={'s': 'stopped', 'f': 'full time'}, items=[{'icon': 'cross', 't': 'The job hunt: over', 'at': ['s', -.2]}, {'icon': 'sprout', 't': 'The game: full time', 'at': ['f', -.5]}], y=360, x=480, s=54),
  cap('chuckle', ['p3_05'], 'c_chuckle'),
  P('unplayed', ['p3_06'], ['c_london', 'yan_058'], label='Chucklefish, London', sub='Signed the game without playing it'),
@@ -145,7 +161,7 @@ P4 = era(4) + [
  D('patches', ['p4_06'], 'sd_rows', cues={'p': 'seven patches', 'i': 'interviews', 's': 'save files'}, title='His first two months', rows=[{'icon': 'bug', 'label': 'Patches released', 'to': 7, 'dur': .6, 'at': ['p', -.3]}, {'icon': 'mic', 'label': 'Interviews given', 'at': ['i', -.3]}, {'icon': 'chest', 'label': 'Broken saves fixed, one at a time', 'at': ['s', -.5]}], w=1300),
  D('meta', ['p4_07'], 'sd_fish', cues={'e': 'eighty-nine'}, to=89, runAt=['e', -1.4], dur=1.5, label='Metacritic, PC version', top='The reviews'),
  P('pirates', ['p4_08'], ['tr0_036', 'c_sdv18', 'tr0_059', 'tr0_066']),
- D('top24', ['p4_09'], 'sd_toast', cues={'t': 'top twenty-four'}, items=[{'icon': 'coin', 't': 'Top 24 earners on Steam', 'sub': 'For the whole of 2016', 'at': ['t', -.6]}], y=400, x=480, s=58),
+ P('top24', ['p4_09'], ['ss_00', 'ss_06', 'ss_12'], label='Top 24 earners on Steam', sub='For the whole of 2016', li=1),
  D('awards', ['p4_10'], 'sd_toast', cues={'b': 'Breakthrough', 'f': 'Forbes'}, bg='c_pax16', b=1.0, items=[{'icon': 'trophy', 't': 'Breakthrough Award', 'sub': 'Golden Joystick Awards, 2016', 'at': ['b', -.4]}, {'icon': 'star', 't': 'Forbes 30 Under 30', 'sub': 'Games, 2017', 'at': ['f', -.4]}], y=330, x=120, s=52),
  P('wada', ['p4_11'], ['c_pax16'], label='PAX West, Seattle, 2016'),
  D('wada2', ['p4_12'], 'sd_talk', cues={'v': 'very happy', 'f': 'forgotten'}, lines=[{'t': 'The creator of Harvest Moon was "very happy".', 'at': ['v', -.6], 'type': 1.6}, {'t': 'It meant Harvest Moon would not be forgotten.', 'at': ['f', -2.0], 'type': 1.8}]),
@@ -172,7 +188,7 @@ P5 = era(5) + [
  D('missing', ['p5_15'], 'sd_bundle', cues={'o': 'one promise'}, title='The plan, May 2016', foot='Still missing: co-op', footAt=['o', .3], items=[{'icon': i, 'label': l, 'at': (999 if l == 'Co-op' else 0)} for i, l in PLAN], post=1.0),
 ]
 P6 = era(6) + [
- CP(6, 'Why did multiplayer take so long?', 'ymp_010'),
+ CP(6, 'Why did multiplayer take so long?', 'pk_mutiplayer_screenshot1'),
  P('mention', ['p6_01']),
  Q('regret', ['p6_02'], [{'t': '"Yes. I think I do regret it."', 'at': .3, 'type': 1.4, 's': 72}]),
  D('netcode', ['p6_03'], 'sd_toast', cues={'n': 'network code', 'o': 'only time'}, items=[{'icon': 'code', 't': 'Network code', 'sub': 'Written by a programmer at Chucklefish', 'at': ['n', -.3]}, {'icon': 'star', 't': 'The publisher\'s only direct part in development', 'at': ['o', -.4]}], y=360, x=200),
@@ -184,23 +200,23 @@ P6 = era(6) + [
  D('four', ['p6_09'], 'sd_bundle', cues={'f': 'four players', 'v': 'version one'}, title='Version 1.3, 1 August 2018', foot='Up to four players on one farm', footAt=['f', -.3], items=[{'icon': 'cabin', 'label': f'Player {i + 1}', 'at': ['f', -.2 + i * .3]} for i in range(4)]),
  P('switch2', ['p6_10'], ['c_switch2'], label='On the Switch: December 2018'),
  D('wait', ['p6_11'], 'sd_hud', cues={'t': 'two and a half'}, day='Aug. 2018', time='Co-op', gold={'text': '2.5 years', 'icon': 'clock', 'at': ['t', -.4]}, label='From launch to multiplayer'),
- D('second', ['p6_12'], 'sd_toast', cues={'s': 'second game', 't': 'three years'}, items=[{'icon': 'lock', 't': 'A second game, in secret', 'at': ['s', -.3]}, {'icon': 'clock', 't': 'His guess: about three years', 'at': ['t', -.5]}], y=380, x=420),
+ P('second', ['p6_12'], ['pk_farm_evening', 'pk_nightmarket', 'ss_14'], label='A second game, in secret', sub='His guess: about three years', li=1, fill=False),
  P('charge', ['p6_13'], post=1.0),
 ]
 P7 = era(7) + [
  CP(7, 'Who should publish Stardew Valley?', 'ss_06'),
  cap('selfpub', ['p7_01'], 'c_selfpub', w=1400),
- D('self', ['p7_02'], 'sd_bundle', cues={'p': 'on PC', 'x': 'Xbox', 's': 'PlayStation', 'v': 'Vita'}, title='Self-published from 14 December 2018', items=[{'icon': 'pc', 'label': 'PC', 'at': ['p', -.1]}, {'icon': 'pad', 'label': 'Xbox', 'at': ['x', -.1]}, {'icon': 'pad', 'label': 'PlayStation 4', 'at': ['s', -.1]}, {'icon': 'pad', 'label': 'Vita', 'at': ['v', -.1]}]),
- Q('novice', ['p7_03'], [{'t': '"When I first released Stardew Valley, I was a\ncomplete novice to the video game industry."', 'at': .2, 'type': 3.6}]),
+ D('self', ['p7_02'], 'sd_bundle', cues={'p': 'on PC', 'x': 'Xbox', 's': 'PlayStation', 'v': 'Vita'}, title='Self-published, 14 December 2018', zk=1.25, items=[{'icon': 'pc', 'label': 'PC', 'at': ['p', -.1]}, {'icon': 'pad', 'label': 'Xbox', 'at': ['x', -.1]}, {'icon': 'pad', 'label': 'PlayStation 4', 'at': ['s', -.1]}, {'icon': 'pad', 'label': 'Vita', 'at': ['v', -.1]}]),
+ Q('novice', ['p7_03'], [{'t': '"When I first released Stardew Valley, I was a\ncomplete novice to the video game industry."', 'at': .2, 'type': 3.6, 's': 50}]),
  Q('ready', ['p7_04'], [{'t': '"But I\'m at a point now where I\'m ready\nto move forward on my own."', 'at': ['b', -.2], 'type': 3.0}], cues={'b': 'But I'}),
  P('dream', ['p7_05'], n=2),
  P('kept', ['p7_06'], ['c_switch1', 'c_iphone'], label='Still with Chucklefish', sub='Nintendo Switch and mobile', fill=False),
  cap('whats', ['p7_07'], 'c_whats', w=1300),
- Q('potential', ['p7_08'], [{'t': '"This world is so full of potential, I could probably\nwork on it for the rest of my life."', 'at': .2, 'type': 4.0}]),
+ Q('potential', ['p7_08'], [{'t': '"This world is so full of potential, I could probably\nwork on it for the rest of my life."', 'at': .2, 'type': 4.0, 's': 50}]),
  cap('jobs', ['p7_09'], 'c_jobs'),
  cap('clar', ['p7_10'], 'c_clar', w=1300),
- Q('only', ['p7_11'], [{'t': '"Throughout the 4.5 years of development, I was\nthe only person to work on Stardew Valley."', 'at': .2, 'type': 4.2}]),
- D('oct', ['p7_12'], 'sd_cal', cues={'f': 'first of October'}, month=10, year=2019, marks=[{'d': 1, 'at': ['f', -.2]}], foot='Switch: self-published', footAt=.5),
+ Q('only', ['p7_11'], [{'t': '"Throughout the 4.5 years of development, I was\nthe only person to work on Stardew Valley."', 'at': .2, 'type': 4.2, 's': 50}]),
+ P('oct', ['p7_12'], ['c_switch2', 'c_switchsdv', 'c_joycon'], label='Nintendo Switch', sub='Self-published from 1 October 2019', fill=False),
  D('rest', ['p7_13'], 'sd_bundle', cues={'w': 'wiki', 'i': 'iPhone', 'a': 'Android'}, title='Taken back', items=[{'icon': 'book', 'label': 'Official wiki', 'sub': 'February 2021', 'at': ['w', -.2]}, {'icon': 'phone', 'label': 'iPhone', 'sub': 'October 2021', 'at': ['i', -.2]}, {'icon': 'phone', 'label': 'Android', 'sub': 'March 2022', 'at': ['a', -.2]}], done=['a', 1.2], ss=180),
  P('six', ['p7_14'], n=3, post=1.0),
 ]
@@ -208,7 +224,7 @@ def GOLD(sn, lid, word, to, when, day, bg=None, **kw): return D(sn, [lid], 'sd_h
 P8 = era(8) + [
  CP(8, 'How long can you keep giving a game away?', 'yan_188'),
  cap('v14', ['p8_01'], 'c_14', w=1200),
- P('v14b', ['p8_02'], ['yan_186', 'yan_187', 'b191126_10']),
+ P('v14b', ['p8_02'], ['yan_186', 'yan_187', 'yan_181']),
  GOLD('m10', 'p8_03', 'ten million', 10000000, 'By 2020', 'Total, 2020'),
  cap('v15', ['p8_04'], 'c_15', w=1200),
  P('v15b', ['p8_05'], ['yan_189', 'b201221_01', 'yan_190']),
@@ -217,7 +233,7 @@ P8 = era(8) + [
  P('hc', ['p8_08'], ['yhc_003', 'yhc_013', 'yhc_016'], label='Haunted Chocolatier', sub='Revealed in October 2021'),
  GOLD('m20', 'p8_09', 'twenty million', 20000000, 'March 2022', 'Mar. 2022'),
  D('pause', ['p8_10'], 'sd_toast', cues={'p': 'paused', 'o': 'one more'}, bg='yhc_027', b=1.0, items=[{'icon': 'choc', 't': 'Haunted Chocolatier: paused', 'sub': 'April 2023', 'at': ['p', -.3]}, {'icon': 'sprout', 't': 'Stardew Valley: one more update', 'at': ['o', -.3]}], y=360, x=380),
- P('grow', ['p8_11'], ['yan_192', 'yan_194']),
+ P('grow', ['p8_11'], ['yan_193', 'yan_194']),
  D('mods', ['p8_12'], 'sd_hud', cues={'t': 'thirty thousand'}, day='Mods', time='By players', gold={'to': 30000, 'at': ['t', -.9], 'dur': 1.3, 'icon': 'chest'}, label='mods made for the game', note='More than'),
  cap('v16', ['p8_13'], 'c_16', w=1200),
  D('peak', ['p8_14'], 'sd_farm', cues={'h': 'one hundred and forty', 'o': 'old record'}, title='Playing at once on Steam', season='summer', bars=[{'label': 'The old record', 'v': 95, 'txt': 'Under 95,000', 'at': ['o', -.3], 'dur': 1.0, 'c': '#f4e3b0', 'vs': 64}, {'label': '19 March 2024', 'v': 140, 'txt': 'Over 140,000', 'at': ['h', -.9], 'dur': 1.5, 'c': '#3b5fd0', 'vs': 64}]),
@@ -238,7 +254,7 @@ P9 = era(9) + [
  D('director', ['p9_05'], 'sd_rows', cues={'c': 'creative director', 'a': 'alone'}, title='Who makes what', rows=[{'icon': 'sprout', 'label': 'Stardew Valley 1.7', 'v': 'A small team', 'at': ['c', -.3]}, {'icon': 'choc', 'label': 'Haunted Chocolatier', 'v': 'Him, alone', 'at': ['a', -1.2]}], w=1300),
  D('mono', ['p9_06'], 'sd_hud', cues={'n': 'one hundred and twenty-five'}, day='Dec. 2025', time='Donation', gold={'pre': '$', 'to': 125000, 'at': ['n', -.7], 'dur': 1.3}, label='Given to MonoGame', sub='The free framework the game runs on'),
  P('sw2', ['p9_07'], ['c_sw2b', 'c_sw2c'], label='Nintendo Switch 2 Edition', sub='25 December 2025'),
- D('rumours', ['p9_08'], 'sd_bundle', cues={'a': 'not abandoned', 'f': 'not being folded'}, bg='yhc_014', b=1.0, title='Rumours, answered in January 2026', ss=190, items=[{'icon': 'choc', 'label': 'Abandoned', 'at': .4, 'bad': ['a', .1]}, {'icon': 'sprout', 'label': 'Folded into\nStardew Valley', 'at': .6, 'bad': ['f', .2]}]),
+ D('rumours', ['p9_08'], 'sd_bundle', cues={'a': 'not abandoned', 'f': 'not being folded'}, bg='yhc_014', b=1.0, title='Rumours, January 2026', ss=190, items=[{'icon': 'choc', 'label': 'Abandoned', 'at': .4, 'bad': ['a', .1]}, {'icon': 'sprout', 'label': 'Folded into\nStardew Valley', 'at': .6, 'bad': ['f', .2]}]),
  Q('done', ['p9_09'], [{'t': '"The game will come out when it\'s done."', 'at': .2, 'type': 1.8, 's': 62}], bg='yhc_017', b=1.0),
  D('ten', ['p9_10'], 'sd_cal', cues={'t': 'twenty-sixth', 'y': 'Ten years'}, month=2, year=2026, marks=[{'d': 26, 'at': ['t', -.2]}], foot='Ten years since launch', footAt=['y', -.2]),
  P('reveal', ['p9_11'], ['yan_199', 'yan_218', 'yan_200']),
@@ -254,7 +270,7 @@ P9 = era(9) + [
  P('touch', ['p9_21'], ['c_brick24a', 'c_brick24b'], label='Pelican Town in LEGO', sub='BrickCon 2024'),
  D('still2', ['p9_22'], 'sd_hud', cues={'f': 'fifty million'}, day='Nov. 2026', time='10 years on', gold={'to': 50000000, 'at': ['f', -.8], 'dur': 1.4}, label='copies sold', sub='And he is still adding to it'),
  D('forever', ['p9_23'], 'sd_letter', cues={'g': 'I will be gone', 'w': 'But this world'}, bg='yan_223', b=1.0, head='26 February 2026', lines=[{'t': '"I will be gone some day,', 'at': ['g', -.1], 'type': 1.4}, {'t': 'but this world I\'ve dreamed up\nmay live on forever."', 'at': ['w', -.2], 'type': 2.6}], sign='Ape', signAt=['w', 3.0], post=1.2),
- P('subscribe', ['p9_24'], ['pk_farm_evening'], label='Subscribe to TropicGames', sub='Which game should we tell next?', post=1.6),
+ P('subscribe', ['p9_24'], ['pk_farm_day'], label='Subscribe to TropicGames', sub='Which game should we tell next?', post=1.6),
 ]
 PARTS = {1: COLD + P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
 if __name__ == '__main__':

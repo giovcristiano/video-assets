@@ -6,7 +6,7 @@ echo "duration $(ffprobe -v error -show_entries format=duration -of csv=p=0 $F) 
 echo "decode errors $(ffmpeg -v error -i $F -f null - 2>&1 | wc -l)"
 ffmpeg -hide_banner -i $F -af loudnorm=I=-16:TP=-1:LRA=20:print_format=json -f null - 2>&1 | grep -E '"input_i"|"input_tp"'
 echo "black:"; ffmpeg -hide_banner -i $F -vf blackdetect=d=0.4:pix_th=0.06 -an -f null - 2>&1 | grep blackdetect | sed 's/.*black_start/black_start/'
-ffmpeg -v error -y -i $F -vf scale=1280:720 -c:v libx264 -preset medium -b:v 165k -maxrate 260k -bufsize 600k -c:a aac -ac 1 -ar 48000 -b:a 32k -movflags +faststart ${PREV:-rm/out/Stardew_Valley_full_preview.mp4}; ls -la ${PREV:-rm/out/Stardew_Valley_full_preview.mp4}
+ffmpeg -v error -y -i $F -vf scale=1280:720 -c:v libx264 -preset medium -b:v 150k -maxrate 240k -bufsize 600k -c:a aac -ac 1 -ar 48000 -b:a 32k -movflags +faststart ${PREV:-rm/out/Stardew_Valley_full_preview.mp4}; ls -la ${PREV:-rm/out/Stardew_Valley_full_preview.mp4}
 ffmpeg -v error -y -i $F -vf "fps=1/5,scale=384:216" -q:v 4 $O/f/%04d.jpg
 python - <<'PY'
 import glob

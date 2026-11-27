@@ -112,7 +112,7 @@ const SdBundle = ({t, c, at = 0, title, items = [], foot, footAt, per = 5, ss = 
     <div style={{display: 'flex', flexWrap: 'wrap', justifyContent: 'center', gap: '18px 90px'}}>{items.map((it, i) => { const ia = A(c, it.at, a + .5 + i * .4); const on = t >= ia; const k = eo5(seg(t, ia, ia + .3)); const bad = it.bad != null && t >= A(c, it.bad);
       return <div key={i} style={{width: ss, display: 'flex', flexDirection: 'column', alignItems: 'center'}}><Slot s={ss} on={on && !bad} style={{background: on ? '#fff0c2' : K.paper2}}>
         <div style={{opacity: on ? 1 : .22, filter: on ? 'none' : 'grayscale(1)', transform: `scale(${on ? lerp(1.5, 1, k) : 1})`}}><Ic n={it.icon || 'star'} s={ss - 56}/></div>
-        {on && <div style={{position: 'absolute', right: -14, bottom: -14, transform: `scale(${lerp(0, 1, eo5(seg(t, ia + .12, ia + .4)))})`}}><div style={{width: 60, height: 60, borderRadius: 30, background: '#fff', boxShadow: `0 0 0 5px ${K.line}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Ic n={bad ? 'cross' : 'check'} s={40}/></div></div>}</Slot>
+        {on && (it.bad == null || bad) && <div style={{position: 'absolute', right: -14, bottom: -14, transform: `scale(${lerp(0, 1, eo5(seg(t, (bad ? A(c, it.bad) : ia) + .12, (bad ? A(c, it.bad) : ia) + .4)))})`}}><div style={{width: 60, height: 60, borderRadius: 30, background: '#fff', boxShadow: `0 0 0 5px ${K.line}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Ic n={bad ? 'cross' : 'check'} s={40}/></div></div>}</Slot>
         <Tx s={it.ls ?? 32} sh={false} style={{textAlign: 'center', marginTop: 12, opacity: on ? 1 : .4, whiteSpace: 'pre-wrap', height: 78, width: ss + 76, marginLeft: -38, marginRight: -38}}>{it.label}{it.sub ? <span style={{color: '#8a4a1e', fontSize: 28}}>{'\n' + it.sub}</span> : null}</Tx></div>; })}</div>
     {foot && <div style={{...pop(t, A(c, footAt, a + 1.2))}}><Tx s={44} w={700} c={K.red} style={{textAlign: 'center'}}>{foot}</Tx></div>}
   </Box></div>
@@ -198,7 +198,7 @@ const SdEnergy = ({t, c, at = 0, from = 100, to = 0, runAt, dur = 3, title, line
   </div></AbsoluteFill>; };
 
 // ---- small messages stacked at the left, as the game reports what you just picked up
-const SdToast = ({t, c, at = 0, items = [], y = 120, x = 70, s = 60}) => { const a = A(c, at, 0); if (t < a) return null;
+const SdToast = ({t, c, at = 0, items = [], y = 120, x = 70, s = 66}) => { const a = A(c, at, 0); if (t < a) return null;
   return <AbsoluteFill>{items.map((it, i) => { const ia = A(c, it.at, a + i * .5); if (t < ia) return null; return <div key={i} style={{position: 'absolute', left: x, top: y + i * (s * 2.2 + 26), ...slide(t, ia, -260, .32)}}><Box x={0} y={0} w={'auto'} h={'auto'} pad={0} style={{position: 'relative', padding: '24px 40px 24px 30px'}}>
     <div style={{display: 'flex', alignItems: 'center', gap: 20}}><Ic n={it.icon || 'star'} s={s * 1.5}/><div><Tx s={s} w={700} c={it.c || K.ink} style={{whiteSpace: 'pre'}}>{it.t}</Tx>{it.sub && <Tx s={s * .66} c={'#8a4a1e'} sh={false} style={{whiteSpace: 'pre'}}>{it.sub}</Tx>}</div></div></Box></div>; })}</AbsoluteFill>; };
 
