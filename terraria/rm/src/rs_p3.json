@@ -1,0 +1,766 @@
+{
+ "total": 86.671,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 3,
+    "title": "Time to Move On",
+    "q": "Why stop a game after nine months?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "post",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.9,
+      "lines": [
+       {
+        "t": "21 February 2012",
+        "c": "yel",
+        "at": 0.3,
+        "type": 0.8
+       },
+       {
+        "t": "A message on the Terraria forums",
+        "at": [
+         "p",
+         -0.2
+        ]
+       },
+       {
+        "t": "Work on Terraria is ending.",
+        "c": "red",
+        "s": 84,
+        "at": [
+         "e",
+         -0.9
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 42,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 9.35,
+   "cues": {
+    "p": 3.45,
+    "e": 7.9,
+    "L_p3_01": 0.25,
+    "E_p3_01": 5.85,
+    "L_p3_02": 6.25,
+    "E_p3_02": 8.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "msg",
+     7.7
+    ],
+    [
+     "msg",
+     10.65
+    ],
+    [
+     "msg",
+     14.4
+    ]
+   ]
+  },
+  {
+   "name": "moveon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_slain",
+      "text": "\"We have decided that it is\ntime to move on.\"",
+      "s": 104,
+      "col": "#fff",
+      "at": [
+       "w",
+       -0.2
+      ],
+      "sub": "Re-Logic, February 2012"
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 16.75,
+   "dur": 5.03,
+   "cues": {
+    "w": 0.28,
+    "L_p3_03": 0.25,
+    "E_p3_03": 3.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     16.83
+    ],
+    [
+     "sub",
+     16.83
+    ]
+   ]
+  },
+  {
+   "name": "last",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "New content for Terraria",
+      "max": 100,
+      "from": 100,
+      "unit": "%",
+      "steps": [
+       {
+        "at": [
+         "a",
+         -0.2
+        ],
+        "to": 0,
+        "dur": 1.2
+       }
+      ],
+      "top": "One last patch, to fix bugs",
+      "dead": "No more content",
+      "deadAt": [
+       "a",
+       1.0
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 44,
+    "flat": true
+   },
+   "start": 21.78,
+   "dur": 6.63,
+   "cues": {
+    "o": 0.73,
+    "a": 3.35,
+    "L_p3_04": 0.25,
+    "E_p3_04": 5.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.78
+    ],
+    [
+     "roll",
+     24.93,
+     26.13
+    ],
+    [
+     "sub",
+     26.13
+    ]
+   ]
+  },
+  {
+   "name": "family",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hearts",
+      "top": "Reason one",
+      "rows": [
+       {
+        "label": "His family",
+        "n": 4,
+        "per": 4,
+        "fill": 4,
+        "s": 130,
+        "at": [
+         "f",
+         -0.3
+        ],
+        "dur": 2.6
+       }
+      ],
+      "note": "A son on the way",
+      "noteAt": [
+       "s",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 28.41,
+   "dur": 5.65,
+   "cues": {
+    "f": 2.63,
+    "s": 3.87,
+    "L_p3_05": 0.25,
+    "E_p3_05": 4.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     28.41
+    ],
+    [
+     "tick",
+     30.74
+    ]
+   ]
+  },
+  {
+   "name": "next",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.4,
+      "dusk": 0.5,
+      "s": 54,
+      "lines": [
+       {
+        "t": "Reason two: the next game",
+        "c": "yel",
+        "at": 0.2,
+        "type": 0.8
+       },
+       {
+        "t": "\"I have learned a lot from working on Terraria and plan on using what I've learned, building upon it, and moving forward with another, even better project.\"",
+        "at": [
+         "i",
+         0
+        ],
+        "type": 8.5
+       },
+       {
+        "t": "Terraria's creator, February 2012",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "i",
+         9.4
+        ],
+        "type": 0
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 34.06,
+   "dur": 12.74,
+   "cues": {
+    "i": 2.34,
+    "L_p3_06": 0.25,
+    "E_p3_06": 11.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.06
+    ],
+    [
+     "msg",
+     34.26
+    ],
+    [
+     "msg",
+     36.4
+    ],
+    [
+     "msg",
+     45.8
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_slain",
+      "text": "The End of Terraria",
+      "s": 150,
+      "col": "#fff",
+      "at": [
+       "e",
+       -0.3
+      ],
+      "sub": "Headline, CGMagazine, 1 March 2012",
+      "veil": 0.6
+     }
+    ],
+    "seed": 47,
+    "flat": true
+   },
+   "start": 46.8,
+   "dur": 7.13,
+   "cues": {
+    "e": 4.79,
+    "L_p3_07": 0.25,
+    "E_p3_07": 6.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     51.29
+    ],
+    [
+     "sub",
+     51.29
+    ]
+   ]
+  },
+  {
+   "name": "ninem",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hearts",
+      "top": "February 2012",
+      "rows": [
+       {
+        "label": "Terraria is",
+        "n": 12,
+        "per": 12,
+        "fill": 9,
+        "value": "9 months old",
+        "at": 0.3,
+        "dur": 1.3
+       }
+      ],
+      "note": "One heart, one month",
+      "at": 0
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 53.93,
+   "dur": 3.06,
+   "cues": {
+    "L_p3_08": 0.25,
+    "E_p3_08": 2.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.93
+    ],
+    [
+     "tick",
+     54.23
+    ]
+   ]
+  },
+  {
+   "name": "c505",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_13",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "September 2012",
+      "sub": "505 Games announces Terraria for consoles",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "s",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 49,
+    "flat": true
+   },
+   "start": 56.99,
+   "dur": 9.18,
+   "cues": {
+    "s": 3.11,
+    "L_p3_09": 0.2,
+    "E_p3_09": 8.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     56.99
+    ]
+   ]
+  },
+  {
+   "name": "engine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_craft",
+      "top": "The console ports",
+      "ings": [
+       {
+        "icon": "pc",
+        "label": "Terraria\non PC",
+        "at": 0.3
+       },
+       {
+        "icon": "gear",
+        "label": "Engine Software\nNetherlands",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "res": {
+       "icon": "pad",
+       "label": "Terraria\non consoles",
+       "at": [
+        "e",
+        0.9
+       ]
+      },
+      "at": 0
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 66.17,
+   "dur": 4.28,
+   "cues": {
+    "d": 1.29,
+    "e": 2.3,
+    "L_p3_10": 0.25,
+    "E_p3_10": 3.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     66.17
+    ],
+    [
+     "pop",
+     66.47
+    ],
+    [
+     "pop",
+     67.26
+    ],
+    [
+     "shimmer",
+     69.37
+    ]
+   ]
+  },
+  {
+   "name": "return",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 2,
+      "per": 1.0,
+      "runAt": [
+       "t",
+       -0.4
+      ],
+      "top": "January 2013: a hint that he might return",
+      "label": "An update is confirmed",
+      "sub": "Two days later",
+      "subAt": [
+       "t",
+       0
+      ],
+      "W": {
+       "seed": 6
+      },
+      "at": 0
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 70.45,
+   "dur": 8.36,
+   "cues": {
+    "j": 0.51,
+    "t": 4.41,
+    "L_p3_11": 0.25,
+    "E_p3_11": 7.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     70.45
+    ]
+   ]
+  },
+  {
+   "name": "ask",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t12_008",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "label": "He asked the community what they wanted in it",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "ls": 50
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 78.81,
+   "dur": 3.13,
+   "cues": {
+    "L_p3_12": 0.2,
+    "E_p3_12": 2.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     78.81
+    ]
+   ]
+  },
+  {
+   "name": "first",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_dig",
+      "top": "The first ending: less than a year",
+      "sp": 8,
+      "W": {
+       "seed": 5
+      },
+      "items": [
+       {
+        "label": "Feb 2012",
+        "sub": "Development ends",
+        "at": 0.5
+       },
+       {
+        "label": "Sep 2012",
+        "sub": "Consoles announced",
+        "at": 1.8
+       },
+       {
+        "label": "Jan 2013",
+        "sub": "Development resumes",
+        "c": "#6fe06a",
+        "at": 3.1
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 81.94,
+   "dur": 4.431,
+   "cues": {
+    "L_p3_13": 0.25,
+    "E_p3_13": 2.931
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.94
+    ],
+    [
+     "pop",
+     82.44
+    ],
+    [
+     "pop",
+     83.74
+    ],
+    [
+     "pop",
+     85.04
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 7.65,
+   "dur": 5.6,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_01.wav",
+   "text": "On the twenty-first of February, 2012, Spinks posted a message on the Terraria forums."
+  },
+  {
+   "id": "p3_02",
+   "start": 13.65,
+   "dur": 2.2,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_02.wav",
+   "text": "Work on Terraria was ending."
+  },
+  {
+   "id": "p3_03",
+   "start": 17.0,
+   "dur": 3.58,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_03.wav",
+   "text": "We have decided that it is time to move on, the statement said."
+  },
+  {
+   "id": "p3_04",
+   "start": 22.03,
+   "dur": 5.18,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_04.wav",
+   "text": "There would be one last patch, to fix bugs. After that, no more content."
+  },
+  {
+   "id": "p3_05",
+   "start": 28.66,
+   "dur": 4.5,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_05.wav",
+   "text": "He gave two reasons. The first was his family. He had a son on the way."
+  },
+  {
+   "id": "p3_06",
+   "start": 34.31,
+   "dur": 11.19,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_06.wav",
+   "text": "The second was the next game. I have learned a lot from working on Terraria, he wrote, and plan on using what I have learned, building upon it, and moving forward with another, even better project."
+  },
+  {
+   "id": "p3_07",
+   "start": 47.05,
+   "dur": 5.98,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_07.wav",
+   "text": "A week later, one gaming magazine ran a feature under a simple headline. The end of Terraria."
+  },
+  {
+   "id": "p3_08",
+   "start": 54.18,
+   "dur": 1.91,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_08.wav",
+   "text": "The game was nine months old."
+  },
+  {
+   "id": "p3_09",
+   "start": 57.19,
+   "dur": 8.28,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_09.wav",
+   "text": "But Terraria was not left alone for long. That September, a publisher called Five Oh Five Games announced that it was taking the game to consoles."
+  },
+  {
+   "id": "p3_10",
+   "start": 66.42,
+   "dur": 3.13,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_10.wav",
+   "text": "The ports were built by a Dutch studio, Engine Software."
+  },
+  {
+   "id": "p3_11",
+   "start": 70.7,
+   "dur": 7.21,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_11.wav",
+   "text": "And in January 2013, Spinks hinted that he might return. Two days later, he confirmed he was working on an update."
+  },
+  {
+   "id": "p3_12",
+   "start": 79.01,
+   "dur": 2.23,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_12.wav",
+   "text": "He asked the community what they wanted in it."
+  },
+  {
+   "id": "p3_13",
+   "start": 82.19,
+   "dur": 2.681,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p3_13.wav",
+   "text": "The first ending had lasted less than a year."
+  }
+ ]
+}

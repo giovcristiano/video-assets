@@ -1,0 +1,1543 @@
+{
+ "total": 165.448,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 9,
+    "title": "Bigger and Boulder",
+    "q": "Does Terraria ever end?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 3,
+      "per": 0.8,
+      "dayWord": "Year",
+      "runAt": 0.4,
+      "label": "Waiting for version 1.4.5",
+      "sub": "More than three years",
+      "subAt": [
+       "t",
+       -0.3
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 133,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 4.02,
+   "cues": {
+    "t": 1.77,
+    "L_p9_01": 0.25,
+    "E_p9_01": 3.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "delay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "head": "Next Update",
+      "name": "1.4.5",
+      "nameAt": 0.2,
+      "nameDur": 0.5,
+      "fields": [
+       {
+        "label": "Release",
+        "v": "December 2025",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "label": "Status",
+        "v": "Delayed again",
+        "at": [
+         "a",
+         -0.2
+        ]
+       }
+      ],
+      "night": 0.6,
+      "at": 0
+     }
+    ],
+    "seed": 134,
+    "flat": true
+   },
+   "start": 11.42,
+   "dur": 5.81,
+   "cues": {
+    "d": 1.36,
+    "a": 3.72,
+    "L_p9_02": 0.25,
+    "E_p9_02": 4.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     11.42
+    ],
+    [
+     "type",
+     11.62,
+     0.5,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "bb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t145_003",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official Bigger and Boulder trailer",
+      "label": "Version 1.4.5",
+      "sub": "27 January 2026, on every platform",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "v",
+       -0.3
+      ],
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
+    ],
+    "seed": 135,
+    "flat": true
+   },
+   "start": 17.23,
+   "dur": 10.62,
+   "cues": {
+    "v": 3.32,
+    "L_p9_03": 0.2,
+    "E_p9_03": 9.92
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     17.23
+    ]
+   ]
+  },
+  {
+   "name": "fifteen2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_dig",
+      "sp": 10,
+      "W": {
+       "seed": 15
+      },
+      "items": [
+       {
+        "label": "January 2011",
+        "sub": "Work begins",
+        "at": 0.4
+       },
+       {
+        "label": "January 2026",
+        "sub": "Version 1.4.5: fifteen years, to the month",
+        "c": "#ffe14d",
+        "at": [
+         "f",
+         0.4
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 136,
+    "flat": true
+   },
+   "start": 27.85,
+   "dur": 6.04,
+   "cues": {
+    "f": 0.59,
+    "L_p9_04": 0.25,
+    "E_p9_04": 4.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.85
+    ],
+    [
+     "pop",
+     28.25
+    ],
+    [
+     "pop",
+     28.84
+    ]
+   ]
+  },
+  {
+   "name": "items",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_inv",
+      "to": 650,
+      "unit": "+",
+      "label": "New items in 1.4.5",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 2.0,
+      "top": "Inventory",
+      "at": 0
+     }
+    ],
+    "seed": 137,
+    "flat": true
+   },
+   "start": 33.89,
+   "dur": 4.65,
+   "cues": {
+    "n": 1.42,
+    "L_p9_05": 0.25,
+    "E_p9_05": 3.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.89
+    ],
+    [
+     "roll",
+     34.81,
+     36.81
+    ],
+    [
+     "land",
+     36.81
+    ]
+   ]
+  },
+  {
+   "name": "sky",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t145_007",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official Bigger and Boulder trailer",
+      "label": "A rebuilt crafting menu",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "out": [
+       "s",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "t145_014",
+      "at": [
+       "s",
+       -0.2
+      ],
+      "credit": "Terraria \u00b7 Re-Logic, official Bigger and Boulder trailer",
+      "label": "A Skyblock world",
+      "sub": "You start on a small island in the sky",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 138,
+    "flat": true
+   },
+   "start": 38.54,
+   "dur": 6.71,
+   "cues": {
+    "s": 2.05,
+    "L_p9_06": 0.2,
+    "E_p9_06": 5.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     38.54
+    ],
+    [
+     "paper",
+     40.19
+    ]
+   ]
+  },
+  {
+   "name": "cross",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_craft",
+      "top": "Content from two other games",
+      "ings": [
+       {
+        "icon": "sword",
+        "tint": "#e8862a",
+        "label": "Dead Cells",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "icon": "gem",
+        "tint": "#6fd6e8",
+        "label": "Palworld",
+        "at": [
+         "p",
+         -0.2
+        ]
+       }
+      ],
+      "res": {
+       "icon": "block",
+       "label": "Terraria 1.4.5",
+       "ls": 54,
+       "at": [
+        "p",
+        0.9
+       ]
+      },
+      "at": 0
+     }
+    ],
+    "seed": 139,
+    "flat": true
+   },
+   "start": 45.25,
+   "dur": 5.73,
+   "cues": {
+    "d": 3.0,
+    "p": 3.98,
+    "L_p9_07": 0.25,
+    "E_p9_07": 4.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     45.25
+    ],
+    [
+     "pop",
+     48.05
+    ],
+    [
+     "pop",
+     49.03
+    ],
+    [
+     "shimmer",
+     50.13
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_coins",
+      "to": 9.99,
+      "dec": 2,
+      "label": "The price on Steam",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.0,
+      "sub": "It had not moved",
+      "stacks": [
+       {
+        "c": "copper",
+        "n": 9
+       },
+       {
+        "c": "silver",
+        "n": 9
+       },
+       {
+        "c": "gold",
+        "n": 9
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 140,
+    "flat": true
+   },
+   "start": 50.98,
+   "dur": 7.13,
+   "cues": {
+    "n": 4.64,
+    "L_p9_07b": 0.25,
+    "E_p9_07b": 6.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07b"
+   ],
+   "snd": [
+    [
+     "ui",
+     50.98
+    ],
+    [
+     "roll",
+     55.12,
+     56.12
+    ],
+    [
+     "land",
+     56.12
+    ]
+   ]
+  },
+  {
+   "name": "fixes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "April 2026: already working on",
+      "s": 180,
+      "items": [
+       {
+        "icon": "sword",
+        "label": "Combat fixes",
+        "at": [
+         "c",
+         -0.3
+        ]
+       },
+       {
+        "icon": "shield",
+        "label": "Balance",
+        "at": [
+         "b",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 141,
+    "flat": true
+   },
+   "start": 58.11,
+   "dur": 5.99,
+   "cues": {
+    "c": 3.62,
+    "b": 4.35,
+    "L_p9_08": 0.25,
+    "E_p9_08": 5.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     58.11
+    ],
+    [
+     "pop",
+     61.43
+    ],
+    [
+     "pop",
+     62.26
+    ]
+   ]
+  },
+  {
+   "name": "anniv",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t145_026",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official Bigger and Boulder trailer",
+      "label": "16 May 2026",
+      "sub": "The fifteenth anniversary",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "s",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 142,
+    "flat": true
+   },
+   "start": 64.1,
+   "dur": 5.47,
+   "cues": {
+    "s": 2.19,
+    "L_p9_09": 0.2,
+    "E_p9_09": 4.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.1
+    ]
+   ]
+  },
+  {
+   "name": "long",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.1,
+      "sun": 0.5,
+      "lines": [
+       {
+        "t": "\"Fifteen Years?!\nThat is a long time indeed!\"",
+        "s": 84,
+        "at": [
+         "f",
+         -0.2
+        ],
+        "type": 2.4
+       },
+       {
+        "t": "Re-Logic, May 2026",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "f",
+         2.8
+        ],
+        "type": 0
+       }
+      ],
+      "bottom": 330,
+      "at": 0
+     }
+    ],
+    "seed": 143,
+    "flat": true
+   },
+   "start": 69.57,
+   "dur": 5.77,
+   "cues": {
+    "f": 0.28,
+    "L_p9_10": 0.25,
+    "E_p9_10": 4.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     69.57
+    ],
+    [
+     "msg",
+     69.65
+    ],
+    [
+     "msg",
+     72.65
+    ]
+   ]
+  },
+  {
+   "name": "seventy2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 70,
+      "unit": "M",
+      "top": "Copies sold",
+      "runAt": [
+       "n",
+       -0.4
+      ],
+      "dur": 1.4,
+      "sub": "May 2026",
+      "seed": 41,
+      "at": 0
+     }
+    ],
+    "seed": 144,
+    "flat": true
+   },
+   "start": 75.34,
+   "dur": 4.96,
+   "cues": {
+    "n": 1.69,
+    "L_p9_11": 0.25,
+    "E_p9_11": 4.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     75.34
+    ],
+    [
+     "roll",
+     76.63,
+     78.03
+    ],
+    [
+     "land",
+     78.03
+    ],
+    [
+     "ticks",
+     76.63,
+     8,
+     0.15555555555555556
+    ]
+   ]
+  },
+  {
+   "name": "tmod2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_inv",
+      "to": 12.3,
+      "dec": 1,
+      "unit": "M",
+      "label": "tModLoader downloads on Steam",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.8,
+      "top": "Mods",
+      "at": 0
+     }
+    ],
+    "seed": 145,
+    "flat": true
+   },
+   "start": 80.3,
+   "dur": 5.74,
+   "cues": {
+    "n": 1.95,
+    "L_p9_12": 0.25,
+    "E_p9_12": 4.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     80.3
+    ],
+    [
+     "roll",
+     81.75,
+     83.55
+    ],
+    [
+     "land",
+     83.55
+    ]
+   ]
+  },
+  {
+   "name": "hours",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 4,
+      "per": 0.5,
+      "runAt": [
+       "n",
+       -0.6
+      ],
+      "to": 101,
+      "unit": " hours",
+      "label": "Average time played, on PC",
+      "sub": "101 hours, 18 minutes",
+      "s": 200,
+      "at": 0
+     }
+    ],
+    "seed": 146,
+    "flat": true
+   },
+   "start": 86.04,
+   "dur": 5.651,
+   "cues": {
+    "n": 2.52,
+    "L_p9_13": 0.25,
+    "E_p9_13": 4.751
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     86.04
+    ],
+    [
+     "roll",
+     87.96,
+     89.96
+    ],
+    [
+     "land",
+     89.96
+    ]
+   ]
+  },
+  {
+   "name": "daily",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "people still playing",
+      "max": 461000,
+      "steps": [
+       {
+        "at": [
+         "n",
+         -0.3
+        ],
+        "to": 461000,
+        "dur": 2.2
+       }
+      ],
+      "big": true,
+      "top": "Every day, on PC alone, around",
+      "col": "#6fe06a",
+      "night": 0.2,
+      "at": 0
+     }
+    ],
+    "seed": 147,
+    "flat": true
+   },
+   "start": 91.691,
+   "dur": 7.519,
+   "cues": {
+    "n": 2.71,
+    "L_p9_14": 0.25,
+    "E_p9_14": 6.619
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     91.691
+    ],
+    [
+     "roll",
+     94.101,
+     96.301
+    ]
+   ]
+  },
+  {
+   "name": "ce",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "On the way",
+      "s": 180,
+      "items": [
+       {
+        "icon": "chest",
+        "label": "A collector's edition",
+        "sub": "Fifteenth anniversary",
+        "at": [
+         "c",
+         -0.6
+        ]
+       },
+       {
+        "icon": "book",
+        "label": "An art book",
+        "at": [
+         "a",
+         -0.3
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 148,
+    "flat": true
+   },
+   "start": 99.21,
+   "dur": 5.45,
+   "cues": {
+    "c": 1.82,
+    "a": 3.83,
+    "L_p9_14b": 0.25,
+    "E_p9_14b": 4.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_14b"
+   ],
+   "snd": [
+    [
+     "ui",
+     99.21
+    ],
+    [
+     "pop",
+     100.43
+    ],
+    [
+     "pop",
+     102.74
+    ]
+   ]
+  },
+  {
+   "name": "eleven",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_house",
+      "wide": 25,
+      "floors": 2,
+      "wins": 11,
+      "winAt": [
+       "e",
+       -0.5
+      ],
+      "winPer": 0.16,
+      "big": 11,
+      "top": "Re-Logic, as of 2025",
+      "label": "Eleven people",
+      "labAt": [
+       "e",
+       0
+      ],
+      "sub": "Most of them hired from the game's own community",
+      "subAt": [
+       "m",
+       -0.2
+      ],
+      "build": 1.2,
+      "at": 0
+     }
+    ],
+    "seed": 149,
+    "flat": true
+   },
+   "start": 104.66,
+   "dur": 7.97,
+   "cues": {
+    "e": 3.26,
+    "m": 4.65,
+    "L_p9_15": 0.25,
+    "E_p9_15": 7.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     104.66
+    ],
+    [
+     "ticks",
+     107.42,
+     11,
+     0.16
+    ]
+   ]
+  },
+  {
+   "name": "xplay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_craft",
+      "top": "Version 1.4.6: cross-play",
+      "ings": [
+       {
+        "icon": "pc",
+        "label": "PC",
+        "at": [
+         "p",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pad",
+        "label": "Console",
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "icon": "phone",
+        "label": "Mobile",
+        "at": [
+         "m",
+         -0.1
+        ]
+       }
+      ],
+      "res": {
+       "icon": "globe",
+       "label": "The same world",
+       "ls": 54,
+       "at": [
+        "s",
+        -0.2
+       ]
+      },
+      "at": 0
+     }
+    ],
+    "seed": 150,
+    "flat": true
+   },
+   "start": 112.63,
+   "dur": 11.45,
+   "cues": {
+    "v": 2.0,
+    "p": 6.78,
+    "c": 7.55,
+    "m": 8.57,
+    "s": 9.53,
+    "L_p9_16": 0.25,
+    "E_p9_16": 10.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.63
+    ],
+    [
+     "pop",
+     119.31
+    ],
+    [
+     "pop",
+     120.08
+    ],
+    [
+     "pop",
+     121.1
+    ],
+    [
+     "shimmer",
+     121.96
+    ]
+   ]
+  },
+  {
+   "name": "touch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.3,
+      "dusk": 0.7,
+      "lines": [
+       {
+        "t": "Autumn 2026",
+        "c": "yel",
+        "at": 0.2,
+        "type": 0.5
+       },
+       {
+        "t": "Cross-play: \"the finishing touches\"",
+        "s": 76,
+        "at": [
+         "f",
+         -0.5
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 151,
+    "flat": true
+   },
+   "start": 124.08,
+   "dur": 4.84,
+   "cues": {
+    "f": 2.69,
+    "L_p9_17": 0.25,
+    "E_p9_17": 3.94
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     124.08
+    ],
+    [
+     "msg",
+     124.28
+    ],
+    [
+     "msg",
+     126.27
+    ]
+   ]
+  },
+  {
+   "name": "beyond",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.15,
+      "sun": 0.45,
+      "s": 58,
+      "lines": [
+       {
+        "t": "This time, nothing is called final",
+        "at": 0.3
+       },
+       {
+        "t": "\"Terraria Updates will continue beyond\n1.4.6/Crossplay\"",
+        "c": "yel",
+        "s": 76,
+        "at": [
+         "t",
+         -0.1
+        ],
+        "type": 2.6
+       },
+       {
+        "t": "Re-Logic, May 2026",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "t",
+         3.0
+        ],
+        "type": 0
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 152,
+    "flat": true
+   },
+   "start": 128.92,
+   "dur": 10.09,
+   "cues": {
+    "t": 4.17,
+    "L_p9_18": 0.25,
+    "E_p9_18": 3.69,
+    "L_p9_19": 4.14,
+    "E_p9_19": 8.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_18",
+    "p9_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     128.92
+    ],
+    [
+     "msg",
+     129.22
+    ],
+    [
+     "msg",
+     132.99
+    ],
+    [
+     "msg",
+     136.09
+    ]
+   ]
+  },
+  {
+   "name": "recap",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_dig",
+      "sp": 7,
+      "W": {
+       "seed": 19
+      },
+      "items": [
+       {
+        "label": "2011",
+        "sub": "Released early, because of a leak",
+        "at": [
+         "a",
+         -0.3
+        ]
+       },
+       {
+        "label": "2012",
+        "sub": "Declared finished after nine months",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "label": "2020",
+        "sub": "A final update on its ninth birthday",
+        "at": [
+         "c",
+         -0.6
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 153,
+    "flat": true
+   },
+   "start": 139.01,
+   "dur": 10.01,
+   "cues": {
+    "a": 0.56,
+    "b": 3.33,
+    "c": 6.72,
+    "L_p9_20": 0.25,
+    "E_p9_20": 2.54,
+    "L_p9_21": 3.04,
+    "E_p9_21": 5.65,
+    "L_p9_22": 6.15,
+    "E_p9_22": 9.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20",
+    "p9_21",
+    "p9_22"
+   ],
+   "snd": [
+    [
+     "ui",
+     139.01
+    ],
+    [
+     "pop",
+     139.27
+    ],
+    [
+     "pop",
+     142.04
+    ],
+    [
+     "pop",
+     145.13
+    ]
+   ]
+  },
+  {
+   "name": "last",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "art",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official artwork",
+      "label": "Fifteen years. Seventy million copies.",
+      "sub": "And no promise that it will ever end",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "subAt": [
+       "s",
+       -0.3
+      ],
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "ls": 56
+     }
+    ],
+    "seed": 154,
+    "flat": true
+   },
+   "start": 149.02,
+   "dur": 8.62,
+   "cues": {
+    "s": 5.04,
+    "L_p9_23": 0.2,
+    "E_p9_23": 7.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_23"
+   ],
+   "snd": [
+    [
+     "paper",
+     149.02
+    ]
+   ]
+  },
+  {
+   "name": "subscribe",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "name": "Which game next?",
+      "nameAt": [
+       "w",
+       -1.0
+      ],
+      "nameDur": 1.0,
+      "foot": "Subscribe to TropicGames",
+      "dusk": 0.6,
+      "at": 0
+     }
+    ],
+    "seed": 155,
+    "flat": true
+   },
+   "start": 157.64,
+   "dur": 7.508,
+   "cues": {
+    "s": 2.61,
+    "w": 4.72,
+    "L_p9_24": 0.25,
+    "E_p9_24": 5.308
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_24"
+   ],
+   "snd": [
+    [
+     "ui",
+     157.64
+    ],
+    [
+     "type",
+     161.36,
+     1.0,
+     12
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 7.65,
+   "dur": 2.87,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_01.wav",
+   "text": "The next update took more than three years."
+  },
+  {
+   "id": "p9_02",
+   "start": 11.67,
+   "dur": 4.66,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_02.wav",
+   "text": "It was meant to arrive in December 2025. It was delayed again."
+  },
+  {
+   "id": "p9_03",
+   "start": 17.43,
+   "dur": 9.72,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_03.wav",
+   "text": "On the twenty-seventh of January, 2026, version one point four point five came out on every platform. Re-Logic called it Bigger and Boulder."
+  },
+  {
+   "id": "p9_04",
+   "start": 28.1,
+   "dur": 4.59,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_04.wav",
+   "text": "It was fifteen years, to the month, since Spinks had started work on the game."
+  },
+  {
+   "id": "p9_05",
+   "start": 34.14,
+   "dur": 3.5,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_05.wav",
+   "text": "The update added more than six hundred and fifty new items."
+  },
+  {
+   "id": "p9_06",
+   "start": 38.74,
+   "dur": 5.71,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_06.wav",
+   "text": "It rebuilt the crafting menu. It added a Skyblock world, where you start on a small island in the sky."
+  },
+  {
+   "id": "p9_07",
+   "start": 45.5,
+   "dur": 4.58,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_07.wav",
+   "text": "And it brought in content from two other games, Dead Cells, and Pal World."
+  },
+  {
+   "id": "p9_07b",
+   "start": 51.23,
+   "dur": 5.98,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_07b.wav",
+   "text": "And the price had not moved. On Steam, Terraria still cost nine dollars ninety-nine."
+  },
+  {
+   "id": "p9_08",
+   "start": 58.36,
+   "dur": 4.84,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_08.wav",
+   "text": "In April, the studio said it was already working on fixes to combat and balance."
+  },
+  {
+   "id": "p9_09",
+   "start": 64.3,
+   "dur": 4.57,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_09.wav",
+   "text": "Then came the anniversary. The sixteenth of May, 2026."
+  },
+  {
+   "id": "p9_10",
+   "start": 69.82,
+   "dur": 4.62,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_10.wav",
+   "text": "Fifteen years. That is a long time indeed, Re-Logic wrote."
+  },
+  {
+   "id": "p9_11",
+   "start": 75.59,
+   "dur": 3.81,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_11.wav",
+   "text": "It had the numbers ready. Seventy million copies sold."
+  },
+  {
+   "id": "p9_12",
+   "start": 80.55,
+   "dur": 4.59,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_12.wav",
+   "text": "T Mod Loader had been downloaded twelve point three million times on Steam."
+  },
+  {
+   "id": "p9_13",
+   "start": 86.29,
+   "dur": 4.501,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_13.wav",
+   "text": "On PC, the average player had spent one hundred and one hours in the game."
+  },
+  {
+   "id": "p9_14",
+   "start": 91.941,
+   "dur": 6.369,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_14.wav",
+   "text": "And every day, on PC alone, around four hundred and sixty-one thousand people were still playing."
+  },
+  {
+   "id": "p9_14b",
+   "start": 99.46,
+   "dur": 4.3,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_14b.wav",
+   "text": "There was a fifteenth anniversary collector's edition on the way, and an art book."
+  },
+  {
+   "id": "p9_15",
+   "start": 104.91,
+   "dur": 6.82,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_15.wav",
+   "text": "As of 2025, the studio that made it had eleven people. Most of them were hired from the game's own community."
+  },
+  {
+   "id": "p9_16",
+   "start": 112.88,
+   "dur": 10.3,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_16.wav",
+   "text": "There was one more announcement. Version one point four point six was on the way, and with it, cross-play: PC, console and mobile players in the same world."
+  },
+  {
+   "id": "p9_17",
+   "start": 124.33,
+   "dur": 3.69,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_17.wav",
+   "text": "In the autumn, Re-Logic said it was putting on the finishing touches."
+  },
+  {
+   "id": "p9_18",
+   "start": 129.17,
+   "dur": 3.44,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_18.wav",
+   "text": "And this time, the studio did not call anything final."
+  },
+  {
+   "id": "p9_19",
+   "start": 133.06,
+   "dur": 4.75,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_19.wav",
+   "text": "Terraria updates, it wrote, will continue beyond one point four point six."
+  },
+  {
+   "id": "p9_20",
+   "start": 139.26,
+   "dur": 2.29,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_20.wav",
+   "text": "It was released early, because of a leak."
+  },
+  {
+   "id": "p9_21",
+   "start": 142.05,
+   "dur": 2.61,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_21.wav",
+   "text": "It was declared finished after nine months."
+  },
+  {
+   "id": "p9_22",
+   "start": 145.16,
+   "dur": 2.86,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_22.wav",
+   "text": "It was given a final update on its ninth birthday."
+  },
+  {
+   "id": "p9_23",
+   "start": 149.22,
+   "dur": 7.22,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_23.wav",
+   "text": "Fifteen years and seventy million copies later, the people who make Terraria have stopped promising that it will ever end."
+  },
+  {
+   "id": "p9_24",
+   "start": 157.89,
+   "dur": 5.058,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p9_24.wav",
+   "text": "If you want the entire story of another game, subscribe to Tropic Games, and tell us which one."
+  }
+ ]
+}

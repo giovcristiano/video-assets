@@ -1,0 +1,1266 @@
+{
+ "total": 126.488,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Leak",
+    "q": "What do you do when your game escapes?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "leak",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Terraria: closed playtest build",
+      "nc": "#ff6b6b",
+      "icon": "chest",
+      "night": 0.8,
+      "ns": 70,
+      "lines": [
+       {
+        "t": "For testers only",
+        "at": 0.5
+       },
+       {
+        "t": "Leaked to the public",
+        "c": "red",
+        "at": [
+         "l",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 24,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 4.365,
+   "cues": {
+    "l": 2.04,
+    "L_p2_01": 0.25,
+    "E_p2_01": 3.465
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "msg",
+     7.9
+    ],
+    [
+     "msg",
+     9.34
+    ]
+   ]
+  },
+  {
+   "name": "forward",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "name": "Terraria",
+      "nameAt": 0.3,
+      "nameDur": 0.6,
+      "fields": [
+       {
+        "label": "Release",
+        "v": "Brought forward",
+        "at": [
+         "b",
+         -0.1
+        ]
+       }
+      ],
+      "night": 0.5,
+      "at": 0
+     }
+    ],
+    "seed": 25,
+    "flat": true
+   },
+   "start": 11.765,
+   "dur": 6.15,
+   "cues": {
+    "b": 3.86,
+    "L_p2_02": 0.25,
+    "E_p2_02": 5.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     11.765
+    ],
+    [
+     "type",
+     12.065,
+     0.6,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "launch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t12_002",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "label": "16 May 2011",
+      "sub": "Terraria goes on sale on Steam, for Windows",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "subAt": [
+       "s",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 17.915,
+   "dur": 6.4,
+   "cues": {
+    "s": 3.32,
+    "L_p2_03": 0.2,
+    "E_p2_03": 5.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     17.915
+    ]
+   ]
+  },
+  {
+   "name": "four",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 4,
+      "per": 0.55,
+      "dayWord": "Month",
+      "runAt": [
+       "f",
+       -1.2
+      ],
+      "label": "In development for about four months",
+      "at": 0
+     }
+    ],
+    "seed": 27,
+    "flat": true
+   },
+   "start": 24.315,
+   "dur": 3.62,
+   "cues": {
+    "f": 1.46,
+    "L_p2_04": 0.25,
+    "E_p2_04": 2.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     24.315
+    ]
+   ]
+  },
+  {
+   "name": "day1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 50000,
+      "top": "The first day",
+      "runAt": [
+       "n",
+       -0.6
+      ],
+      "dur": 1.5,
+      "sub": "copies sold",
+      "note": "More than",
+      "ore": "copper",
+      "seed": 9,
+      "at": 0
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 27.935,
+   "dur": 4.88,
+   "cues": {
+    "n": 2.15,
+    "L_p2_05": 0.25,
+    "E_p2_05": 3.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.935
+    ],
+    [
+     "roll",
+     29.485,
+     30.985
+    ],
+    [
+     "land",
+     30.985
+    ],
+    [
+     "ticks",
+     29.485,
+     8,
+     0.16666666666666666
+    ]
+   ]
+  },
+  {
+   "name": "no1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Steam top sellers",
+      "all": false,
+      "foot": "Number one for at least its first six days",
+      "footAt": [
+       "s",
+       -0.2
+      ],
+      "items": [
+       {
+        "icon": "star",
+        "label": "No. 1",
+        "sub": "Day 1",
+        "at": [
+         "n",
+         0.0
+        ]
+       },
+       {
+        "icon": "star",
+        "label": "No. 1",
+        "sub": "Day 2",
+        "at": [
+         "n",
+         0.55
+        ]
+       },
+       {
+        "icon": "star",
+        "label": "No. 1",
+        "sub": "Day 3",
+        "at": [
+         "n",
+         1.1
+        ]
+       },
+       {
+        "icon": "star",
+        "label": "No. 1",
+        "sub": "Day 4",
+        "at": [
+         "n",
+         1.6500000000000001
+        ]
+       },
+       {
+        "icon": "star",
+        "label": "No. 1",
+        "sub": "Day 5",
+        "at": [
+         "n",
+         2.2
+        ]
+       },
+       {
+        "icon": "star",
+        "label": "No. 1",
+        "sub": "Day 6",
+        "at": [
+         "n",
+         2.75
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 29,
+    "flat": true
+   },
+   "start": 32.815,
+   "dur": 6.875,
+   "cues": {
+    "n": 0.7,
+    "s": 5.02,
+    "L_p2_06": 0.25,
+    "E_p2_06": 5.975
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.815
+    ],
+    [
+     "pop",
+     33.515
+    ],
+    [
+     "pop",
+     34.065
+    ],
+    [
+     "pop",
+     34.615
+    ],
+    [
+     "pop",
+     35.165
+    ],
+    [
+     "pop",
+     35.715
+    ],
+    [
+     "pop",
+     36.265
+    ]
+   ]
+  },
+  {
+   "name": "nine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 9,
+      "per": 0.42,
+      "runAt": [
+       "n",
+       -0.6
+      ],
+      "to": 200000,
+      "label": "copies sold",
+      "sub": "Announced by Re-Logic, May 2011",
+      "at": 0
+     }
+    ],
+    "seed": 30,
+    "flat": true
+   },
+   "start": 39.69,
+   "dur": 6.58,
+   "cues": {
+    "n": 0.56,
+    "t": 3.66,
+    "L_p2_07": 0.25,
+    "E_p2_07": 5.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     39.69
+    ],
+    [
+     "roll",
+     39.65,
+     43.43
+    ],
+    [
+     "land",
+     43.43
+    ]
+   ]
+  },
+  {
+   "name": "ride",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.15,
+      "sun": 0.5,
+      "veil": 0.35,
+      "lines": [
+       {
+        "t": "\"It's been such an exciting ride here.\"",
+        "at": [
+         "a",
+         0
+        ],
+        "type": 2.2
+       },
+       {
+        "t": "\"All of your suggestions have helped make\nTerraria the game it is today.\"",
+        "at": [
+         "b",
+         0
+        ],
+        "type": 3.4
+       },
+       {
+        "t": "Re-Logic, to its players, May 2011",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "b",
+         3.6
+        ],
+        "type": 0
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 31,
+    "flat": true
+   },
+   "start": 46.27,
+   "dur": 9.03,
+   "cues": {
+    "a": 0.28,
+    "b": 4.26,
+    "L_p2_08": 0.25,
+    "E_p2_08": 7.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     46.27
+    ],
+    [
+     "msg",
+     46.55
+    ],
+    [
+     "msg",
+     50.53
+    ],
+    [
+     "msg",
+     54.13
+    ]
+   ]
+  },
+  {
+   "name": "month",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 432000,
+      "top": "After one month",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.7,
+      "sub": "copies sold",
+      "ore": "silver",
+      "seed": 12,
+      "at": 0
+     }
+    ],
+    "seed": 32,
+    "flat": true
+   },
+   "start": 55.3,
+   "dur": 5.55,
+   "cues": {
+    "n": 2.55,
+    "L_p2_09": 0.25,
+    "E_p2_09": 4.65
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     55.3
+    ],
+    [
+     "roll",
+     57.35,
+     59.05
+    ],
+    [
+     "land",
+     59.05
+    ],
+    [
+     "ticks",
+     57.35,
+     8,
+     0.18888888888888888
+    ]
+   ]
+  },
+  {
+   "name": "guinness",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Guinness World Records",
+      "icon": "star",
+      "nc": "#ffe14d",
+      "ns": 74,
+      "lines": [
+       {
+        "t": "Fastest-selling open-world 2D platform videogame",
+        "at": [
+         "f",
+         -0.2
+        ],
+        "s": 44
+       },
+       {
+        "t": "Terraria",
+        "c": "green",
+        "at": [
+         "f",
+         2.0
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 60.85,
+   "dur": 6.33,
+   "cues": {
+    "f": 2.08,
+    "L_p2_10": 0.25,
+    "E_p2_10": 5.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     60.85
+    ],
+    [
+     "msg",
+     62.73
+    ],
+    [
+     "msg",
+     64.93
+    ]
+   ]
+  },
+  {
+   "name": "press",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "lines": [
+       {
+        "t": "\"2D word-of-mouth hit\"",
+        "s": 96,
+        "at": [
+         "w",
+         -0.3
+        ],
+        "type": 1.2
+       },
+       {
+        "t": "Gamasutra headline, 25 May 2011",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "w",
+         1.4
+        ],
+        "type": 0
+       }
+      ],
+      "bottom": 380,
+      "clear": true,
+      "at": 0
+     }
+    ],
+    "seed": 34,
+    "flat": true,
+    "bg": {
+     "src": "t12_009",
+     "cap": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+     "b": 0.55
+    }
+   },
+   "start": 67.18,
+   "dur": 4.42,
+   "cues": {
+    "w": 1.5,
+    "L_p2_11": 0.25,
+    "E_p2_11": 3.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.18
+    ],
+    [
+     "msg",
+     68.38
+    ],
+    [
+     "msg",
+     70.08
+    ]
+   ]
+  },
+  {
+   "name": "scores",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hearts",
+      "top": "The reviews",
+      "per": 10,
+      "s": 74,
+      "rows": [
+       {
+        "label": "Metacritic, PC version",
+        "n": 10,
+        "fill": 8.3,
+        "value": 83,
+        "at": [
+         "m",
+         -0.4
+        ]
+       },
+       {
+        "label": "IGN",
+        "icon": "star",
+        "n": 10,
+        "fill": 9,
+        "value": "9 / 10",
+        "at": [
+         "i",
+         0
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 35,
+    "flat": true
+   },
+   "start": 71.6,
+   "dur": 8.51,
+   "cues": {
+    "m": 4.41,
+    "i": 5.61,
+    "L_p2_11b": 0.25,
+    "E_p2_11b": 7.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11b"
+   ],
+   "snd": [
+    [
+     "ui",
+     71.6
+    ],
+    [
+     "tick",
+     75.61
+    ],
+    [
+     "tick",
+     77.21
+    ]
+   ]
+  },
+  {
+   "name": "best",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t12_010",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official 1.2 trailer",
+      "label": "Best indie games of 2011",
+      "sub": "Gamasutra's end of year list",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "l",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 36,
+    "flat": true
+   },
+   "start": 80.11,
+   "dur": 6.91,
+   "cues": {
+    "l": 3.42,
+    "L_p2_11c": 0.2,
+    "E_p2_11c": 6.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11c"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.11
+    ]
+   ]
+  },
+  {
+   "name": "updates",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "The game kept changing",
+      "items": [
+       {
+        "icon": "potion",
+        "label": "Potions",
+        "sub": "June 2011",
+        "at": [
+         "p",
+         -0.2
+        ]
+       },
+       {
+        "icon": "book",
+        "label": "Version 1.1",
+        "sub": "1 December 2011",
+        "at": [
+         "v",
+         -0.2
+        ]
+       },
+       {
+        "icon": "sword",
+        "label": "New enemies",
+        "at": [
+         "e",
+         -0.1
+        ]
+       },
+       {
+        "icon": "heart",
+        "label": "New bosses",
+        "at": [
+         "b",
+         -0.1
+        ]
+       },
+       {
+        "icon": "house",
+        "label": "New characters for your town",
+        "ls": 70,
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "icon": "torch",
+        "label": "Better lighting",
+        "at": [
+         "l",
+         -0.1
+        ]
+       },
+       {
+        "icon": "globe",
+        "label": "A rebuilt world generator",
+        "ls": 70,
+        "at": [
+         "r",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 37,
+    "flat": true
+   },
+   "start": 87.02,
+   "dur": 16.395,
+   "cues": {
+    "p": 3.01,
+    "v": 6.495,
+    "e": 8.745,
+    "b": 9.675,
+    "c": 10.725,
+    "l": 12.845,
+    "r": 13.875,
+    "L_p2_12": 0.25,
+    "E_p2_12": 3.945,
+    "L_p2_13": 4.295,
+    "E_p2_13": 7.935,
+    "L_p2_14": 8.285,
+    "E_p2_14": 15.495
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12",
+    "p2_13",
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.02
+    ],
+    [
+     "pop",
+     89.83
+    ],
+    [
+     "pop",
+     93.315
+    ],
+    [
+     "pop",
+     95.665
+    ],
+    [
+     "pop",
+     96.595
+    ],
+    [
+     "pop",
+     97.645
+    ],
+    [
+     "pop",
+     99.765
+    ],
+    [
+     "pop",
+     100.795
+    ]
+   ]
+  },
+  {
+   "name": "wall",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "Wall of Flesh",
+      "max": 100,
+      "from": 100,
+      "unit": "%",
+      "steps": [
+       {
+        "at": [
+         "b",
+         -0.1
+        ],
+        "to": 0,
+        "dur": 1.3
+       }
+      ],
+      "top": "A new boss, in version 1.1",
+      "dead": "The whole world gets harder",
+      "deadAt": [
+       "h",
+       -1.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 38,
+    "flat": true
+   },
+   "start": 103.415,
+   "dur": 8.03,
+   "cues": {
+    "w": 1.88,
+    "b": 3.37,
+    "h": 6.53,
+    "L_p2_15": 0.25,
+    "E_p2_15": 7.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     103.415
+    ],
+    [
+     "roll",
+     106.685,
+     107.985
+    ],
+    [
+     "sub",
+     108.745
+    ]
+   ]
+  },
+  {
+   "name": "xmas",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_18",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "December 2011",
+      "sub": "A Christmas update, with snowmen",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 111.445,
+   "dur": 4.22,
+   "cues": {
+    "L_p2_16": 0.2,
+    "E_p2_16": 3.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     111.445
+    ]
+   ]
+  },
+  {
+   "name": "seven",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hearts",
+      "top": "December 2011",
+      "rows": [
+       {
+        "label": "Terraria is",
+        "n": 12,
+        "per": 12,
+        "fill": 6.5,
+        "value": "not yet 7 months old",
+        "at": [
+         "s",
+         -0.8
+        ],
+        "dur": 1.4
+       }
+      ],
+      "note": "One heart, one month",
+      "at": 0
+     }
+    ],
+    "seed": 40,
+    "flat": true
+   },
+   "start": 115.665,
+   "dur": 6.32,
+   "cues": {
+    "s": 1.55,
+    "L_p2_17": 0.25,
+    "E_p2_17": 5.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     115.665
+    ],
+    [
+     "tick",
+     116.415
+    ]
+   ]
+  },
+  {
+   "name": "stopped",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_slain",
+      "text": "Less than three months later,\nit stopped.",
+      "s": 110,
+      "at": 0.2
+     }
+    ],
+    "seed": 41,
+    "flat": true
+   },
+   "start": 121.985,
+   "dur": 4.203,
+   "cues": {
+    "s": 2.19,
+    "L_p2_18": 0.25,
+    "E_p2_18": 2.803
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     122.185
+    ],
+    [
+     "sub",
+     122.185
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.65,
+   "dur": 3.215,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_01.wav",
+   "text": "A build from the closed playtest leaked to the public."
+  },
+  {
+   "id": "p2_02",
+   "start": 12.015,
+   "dur": 5.0,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_02.wav",
+   "text": "Rather than let an unfinished copy spread on its own, Re-Logic brought the release forward."
+  },
+  {
+   "id": "p2_03",
+   "start": 18.115,
+   "dur": 5.5,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_03.wav",
+   "text": "On the sixteenth of May, 2011, Terraria went on sale on Steam, for Windows."
+  },
+  {
+   "id": "p2_04",
+   "start": 24.565,
+   "dur": 2.47,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_04.wav",
+   "text": "It had been in development for about four months."
+  },
+  {
+   "id": "p2_05",
+   "start": 28.185,
+   "dur": 3.73,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_05.wav",
+   "text": "On the first day, it sold more than fifty thousand copies."
+  },
+  {
+   "id": "p2_06",
+   "start": 33.065,
+   "dur": 5.725,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_06.wav",
+   "text": "It went to number one on the Steam top sellers list, and stayed there for at least its first six days."
+  },
+  {
+   "id": "p2_07",
+   "start": 39.94,
+   "dur": 5.43,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Within nine days of launch, Re-Logic announced that it had passed two hundred thousand sales."
+  },
+  {
+   "id": "p2_08",
+   "start": 46.52,
+   "dur": 7.58,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_08.wav",
+   "text": "It has been such an exciting ride here, the studio told its players. All of your suggestions have helped make Terraria the game it is today."
+  },
+  {
+   "id": "p2_09",
+   "start": 55.55,
+   "dur": 4.4,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_09.wav",
+   "text": "By the end of the first month, the number was four hundred and thirty-two thousand."
+  },
+  {
+   "id": "p2_10",
+   "start": 61.1,
+   "dur": 5.18,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_10.wav",
+   "text": "Guinness World Records lists it as the fastest-selling open-world two D platform game."
+  },
+  {
+   "id": "p2_11",
+   "start": 67.43,
+   "dur": 3.27,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_11.wav",
+   "text": "The trade press called it a two D, word-of-mouth hit."
+  },
+  {
+   "id": "p2_11b",
+   "start": 71.85,
+   "dur": 7.36,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_11b.wav",
+   "text": "The reviews were good. On Metacritic, the PC version holds a score of eighty-three. I G N gave it nine out of ten."
+  },
+  {
+   "id": "p2_11c",
+   "start": 80.31,
+   "dur": 6.01,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_11c.wav",
+   "text": "At the end of the year, the industry site Gamasutra put it on its list of the best indie games of 2011."
+  },
+  {
+   "id": "p2_12",
+   "start": 87.27,
+   "dur": 3.695,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_12.wav",
+   "text": "And the game kept changing. In June came potions."
+  },
+  {
+   "id": "p2_13",
+   "start": 91.315,
+   "dur": 3.64,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_13.wav",
+   "text": "On the first of December, 2011, came version one point one."
+  },
+  {
+   "id": "p2_14",
+   "start": 95.305,
+   "dur": 7.21,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_14.wav",
+   "text": "It added new enemies, new bosses, new characters to move into your town, better lighting, and a rebuilt world generator."
+  },
+  {
+   "id": "p2_15",
+   "start": 103.665,
+   "dur": 6.88,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_15.wav",
+   "text": "It also added a boss called the Wall of Flesh. Beating it changed the whole world, and made everything in it harder."
+  },
+  {
+   "id": "p2_16",
+   "start": 111.645,
+   "dur": 3.32,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_16.wav",
+   "text": "That December there was a Christmas update too, with snowmen."
+  },
+  {
+   "id": "p2_17",
+   "start": 115.915,
+   "dur": 5.17,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_17.wav",
+   "text": "Terraria was not yet seven months old, and it looked like it would go on growing for years."
+  },
+  {
+   "id": "p2_18",
+   "start": 122.235,
+   "dur": 2.553,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p2_18.wav",
+   "text": "Less than three months later, it stopped."
+  }
+ ]
+}

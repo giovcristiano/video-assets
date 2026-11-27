@@ -1,0 +1,1246 @@
+{
+ "total": 150.458,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 8,
+    "title": "Labor of Love",
+    "q": "How do you thank a million reviewers?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "awards",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "The Steam Awards",
+      "icon": "star",
+      "nc": "#ffe14d",
+      "lines": [
+       {
+        "t": "Results announced January 2022",
+        "at": 0.6
+       },
+       {
+        "t": "The winners are chosen by players",
+        "at": [
+         "c",
+         -0.6
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 114,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 7.89,
+   "cues": {
+    "c": 5.49,
+    "L_p8_01": 0.25,
+    "E_p8_01": 6.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "msg",
+     8.0
+    ],
+    [
+     "msg",
+     12.29
+    ]
+   ]
+  },
+  {
+   "name": "lol",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_slain",
+      "text": "Labor of Love",
+      "col": "#ffe14d",
+      "s": 170,
+      "at": [
+       "l",
+       -0.3
+      ],
+      "sub": "Winner: Terraria",
+      "subAt": [
+       "w",
+       -0.1
+      ],
+      "night": 0.3,
+      "veil": 0.2
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 15.29,
+   "dur": 10.79,
+   "cues": {
+    "l": 6.52,
+    "w": 8.38,
+    "L_p8_02": 0.25,
+    "E_p8_02": 7.85,
+    "L_p8_03": 8.35,
+    "E_p8_03": 9.69
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02",
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.51
+    ],
+    [
+     "sub",
+     21.51
+    ]
+   ]
+  },
+  {
+   "name": "named",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "head": "New Update",
+      "name": "Labor of Love",
+      "nameAt": [
+       "n",
+       -0.2
+      ],
+      "nameDur": 0.9,
+      "foot": "Named after the award",
+      "at": 0
+     }
+    ],
+    "seed": 116,
+    "flat": true
+   },
+   "start": 26.08,
+   "dur": 5.18,
+   "cues": {
+    "n": 2.75,
+    "L_p8_04": 0.25,
+    "E_p8_04": 4.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     26.08
+    ],
+    [
+     "type",
+     28.63,
+     0.9,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "million",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 1000000,
+      "top": "August 2022",
+      "runAt": [
+       "n",
+       -0.6
+      ],
+      "dur": 1.7,
+      "sub": "reviews on Steam",
+      "s": 210,
+      "seed": 31,
+      "at": 0
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 31.26,
+   "dur": 8.87,
+   "cues": {
+    "n": 5.74,
+    "L_p8_05": 0.25,
+    "E_p8_05": 7.97
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     31.26
+    ],
+    [
+     "roll",
+     36.4,
+     38.1
+    ],
+    [
+     "land",
+     38.1
+    ],
+    [
+     "ticks",
+     36.4,
+     8,
+     0.18888888888888888
+    ]
+   ]
+  },
+  {
+   "name": "posneg",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hearts",
+      "per": 20,
+      "s": 62,
+      "top": "One million reviews",
+      "rows": [
+       {
+        "label": "Positive",
+        "n": 20,
+        "fill": 19.6,
+        "value": 978000,
+        "at": [
+         "a",
+         -0.2
+        ],
+        "dur": 1.8
+       },
+       {
+        "label": "Not positive",
+        "icon": "star",
+        "n": 20,
+        "fill": 0.4,
+        "value": 21000,
+        "pre": "About ",
+        "at": [
+         "b",
+         -0.2
+        ],
+        "dur": 1.0
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 118,
+    "flat": true
+   },
+   "start": 40.13,
+   "dur": 6.565,
+   "cues": {
+    "a": 0.28,
+    "b": 3.65,
+    "L_p8_06": 0.25,
+    "E_p8_06": 5.665
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.13
+    ],
+    [
+     "tick",
+     40.21
+    ],
+    [
+     "tick",
+     43.58
+    ]
+   ]
+  },
+  {
+   "name": "op",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Overwhelmingly Positive",
+      "icon": "heart",
+      "nc": "#66c0f4",
+      "ns": 76,
+      "lines": [
+       {
+        "t": "The top rating on Steam",
+        "at": [
+         "t",
+         -0.4
+        ]
+       },
+       {
+        "t": "The first game to hold it past a million reviews",
+        "c": "yel",
+        "s": 44,
+        "at": [
+         "t",
+         0.9
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 119,
+    "flat": true
+   },
+   "start": 46.695,
+   "dur": 8.56,
+   "cues": {
+    "t": 4.16,
+    "f": 0.85,
+    "L_p8_07": 0.25,
+    "E_p8_07": 7.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     46.695
+    ],
+    [
+     "msg",
+     50.455
+    ],
+    [
+     "msg",
+     51.755
+    ]
+   ]
+  },
+  {
+   "name": "v144",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_17",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "Version 1.4.4: Labor of Love",
+      "sub": "28 September 2022",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "v",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 120,
+    "flat": true
+   },
+   "start": 55.255,
+   "dur": 7.77,
+   "cues": {
+    "v": 2.94,
+    "L_p8_08": 0.2,
+    "E_p8_08": 7.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     55.255
+    ]
+   ]
+  },
+  {
+   "name": "v145a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.3,
+      "lines": [
+       {
+        "t": "Announced before the end of 2022",
+        "at": 0.3
+       },
+       {
+        "t": "Version 1.4.5",
+        "c": "yel",
+        "s": 130,
+        "at": [
+         "o",
+         -0.2
+        ],
+        "type": 0.6
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 121,
+    "flat": true
+   },
+   "start": 63.025,
+   "dur": 6.46,
+   "cues": {
+    "o": 3.61,
+    "L_p8_09": 0.25,
+    "E_p8_09": 5.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.025
+    ],
+    [
+     "msg",
+     63.325
+    ],
+    [
+     "msg",
+     66.435
+    ]
+   ]
+  },
+  {
+   "name": "year",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_14",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "A year later",
+      "sub": "September 2023",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 122,
+    "flat": true
+   },
+   "start": 69.485,
+   "dur": 4.11,
+   "cues": {
+    "L_p8_10": 0.2,
+    "E_p8_10": 3.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     69.485
+    ]
+   ]
+  },
+  {
+   "name": "fee",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "The Unity Runtime Fee",
+      "icon": "coin",
+      "nc": "#ff6b6b",
+      "ns": 74,
+      "night": 0.8,
+      "lines": [
+       {
+        "t": "Announced September 2023",
+        "at": [
+         "f",
+         -0.6
+        ]
+       },
+       {
+        "t": "Charged each time a game is installed",
+        "c": "red",
+        "at": [
+         "e",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 123,
+    "flat": true
+   },
+   "start": 73.595,
+   "dur": 8.9,
+   "cues": {
+    "f": 4.82,
+    "e": 6.2,
+    "L_p8_11": 0.25,
+    "E_p8_11": 8.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     73.595
+    ],
+    [
+     "msg",
+     77.815
+    ],
+    [
+     "msg",
+     79.595
+    ]
+   ]
+  },
+  {
+   "name": "nounity",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Where Terraria uses Unity",
+      "s": 180,
+      "items": [
+       {
+        "icon": "pc",
+        "label": "PC: not at all",
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "icon": "pad",
+        "label": "Console: a few parts",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "icon": "phone",
+        "label": "Mobile: a few parts",
+        "at": [
+         "m",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 124,
+    "flat": true
+   },
+   "start": 82.495,
+   "dur": 7.36,
+   "cues": {
+    "n": 0.84,
+    "c": 4.77,
+    "m": 5.45,
+    "L_p8_12": 0.25,
+    "E_p8_12": 6.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     82.495
+    ],
+    [
+     "pop",
+     83.135
+    ],
+    [
+     "pop",
+     87.065
+    ],
+    [
+     "pop",
+     87.845
+    ]
+   ]
+  },
+  {
+   "name": "condemn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.85,
+      "s": 58,
+      "lines": [
+       {
+        "t": "Re-Logic: \"We unequivocally condemn and reject\"",
+        "at": [
+         "u",
+         -0.3
+        ]
+       },
+       {
+        "t": "\"the underhanded way they were rolled out\"",
+        "c": "yel",
+        "at": [
+         "h",
+         -0.5
+        ]
+       },
+       {
+        "t": "Re-Logic statement, September 2023",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "h",
+         2.2
+        ],
+        "type": 0
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 125,
+    "flat": true
+   },
+   "start": 89.855,
+   "dur": 8.11,
+   "cues": {
+    "u": 2.06,
+    "h": 5.49,
+    "L_p8_13": 0.25,
+    "E_p8_13": 7.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     89.855
+    ],
+    [
+     "msg",
+     91.615
+    ],
+    [
+     "msg",
+     94.845
+    ],
+    [
+     "msg",
+     97.545
+    ]
+   ]
+  },
+  {
+   "name": "gift",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_coins",
+      "to": 100000,
+      "label": "Given to each of two open-source engines",
+      "runAt": [
+       "n",
+       -0.4
+      ],
+      "dur": 1.5,
+      "sub": "Godot and FNA",
+      "subAt": [
+       "g",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 126,
+    "flat": true
+   },
+   "start": 97.965,
+   "dur": 8.19,
+   "cues": {
+    "n": 1.14,
+    "g": 5.68,
+    "L_p8_14": 0.25,
+    "E_p8_14": 7.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     97.965
+    ],
+    [
+     "roll",
+     98.705,
+     100.205
+    ],
+    [
+     "land",
+     100.205
+    ]
+   ]
+  },
+  {
+   "name": "monthly",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 6,
+      "per": 0.5,
+      "dayWord": "Month",
+      "runAt": [
+       "t",
+       -0.2
+      ],
+      "label": "$1,000 a month, to each",
+      "sub": "From then on",
+      "W": {
+       "seed": 4
+      },
+      "at": 0
+     }
+    ],
+    "seed": 127,
+    "flat": true
+   },
+   "start": 106.155,
+   "dur": 4.55,
+   "cues": {
+    "t": 1.48,
+    "L_p8_15": 0.25,
+    "E_p8_15": 3.65
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     106.155
+    ]
+   ]
+  },
+  {
+   "name": "fna",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.2,
+      "sun": 0.6,
+      "lines": [
+       {
+        "t": "\"Never received anything like this\nbefore in my career.\"",
+        "s": 70,
+        "at": [
+         "n",
+         -0.3
+        ],
+        "type": 2.2
+       },
+       {
+        "t": "The developer of FNA",
+        "c": "yel",
+        "s": 40,
+        "at": [
+         "n",
+         2.4
+        ],
+        "type": 0
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 128,
+    "flat": true
+   },
+   "start": 110.705,
+   "dur": 5.64,
+   "cues": {
+    "n": 2.08,
+    "L_p8_16": 0.25,
+    "E_p8_16": 4.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     110.705
+    ],
+    [
+     "msg",
+     112.485
+    ],
+    [
+     "msg",
+     115.185
+    ]
+   ]
+  },
+  {
+   "name": "undeluxe",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "Terraria Undeluxe Edition",
+      "icon": "bug",
+      "nc": "#ff5ea8",
+      "ns": 72,
+      "lines": [
+       {
+        "t": "1 April 2024",
+        "at": [
+         "f",
+         -0.2
+        ]
+       },
+       {
+        "t": "A joke version on Steam",
+        "at": [
+         "j",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 129,
+    "flat": true
+   },
+   "start": 116.345,
+   "dur": 10.35,
+   "cues": {
+    "f": 4.13,
+    "j": 5.22,
+    "L_p8_16b": 0.25,
+    "E_p8_16b": 9.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_16b"
+   ],
+   "snd": [
+    [
+     "ui",
+     116.345
+    ],
+    [
+     "msg",
+     120.275
+    ],
+    [
+     "msg",
+     121.365
+    ]
+   ]
+  },
+  {
+   "name": "first2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "head": "Load World",
+      "name": "Version 1.1",
+      "nameAt": [
+       "v",
+       -0.2
+      ],
+      "nameDur": 0.7,
+      "fields": [
+       {
+        "label": "From",
+        "v": "December 2011",
+        "at": [
+         "v",
+         1.0
+        ]
+       }
+      ],
+      "foot": "May 2024: \"the First Final Update\"",
+      "dusk": 0.6,
+      "at": 0
+     }
+    ],
+    "seed": 130,
+    "flat": true
+   },
+   "start": 126.695,
+   "dur": 8.56,
+   "cues": {
+    "v": 2.3,
+    "n": 5.46,
+    "L_p8_16c": 0.25,
+    "E_p8_16c": 7.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_16c"
+   ],
+   "snd": [
+    [
+     "ui",
+     126.695
+    ],
+    [
+     "type",
+     128.795,
+     0.7,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "t587",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 58.7,
+      "dec": 1,
+      "unit": "M",
+      "top": "July 2024",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.6,
+      "sub": "copies sold, in thirteen years",
+      "seed": 37,
+      "at": 0
+     }
+    ],
+    "seed": 131,
+    "flat": true
+   },
+   "start": 135.255,
+   "dur": 9.1,
+   "cues": {
+    "n": 3.74,
+    "L_p8_17": 0.25,
+    "E_p8_17": 8.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     135.255
+    ],
+    [
+     "roll",
+     138.495,
+     140.095
+    ],
+    [
+     "land",
+     140.095
+    ],
+    [
+     "ticks",
+     138.495,
+     8,
+     0.17777777777777778
+    ]
+   ]
+  },
+  {
+   "name": "pal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_craft",
+      "top": "November 2024",
+      "ings": [
+       {
+        "icon": "block",
+        "label": "Terraria",
+        "at": 0.3
+       },
+       {
+        "icon": "gem",
+        "tint": "#6fd6e8",
+        "label": "Palworld",
+        "at": [
+         "p",
+         -0.2
+        ]
+       }
+      ],
+      "res": {
+       "icon": "chest",
+       "label": "A collaboration",
+       "ls": 54,
+       "at": [
+        "c",
+        -0.2
+       ]
+      },
+      "at": 0
+     }
+    ],
+    "seed": 132,
+    "flat": true
+   },
+   "start": 144.355,
+   "dur": 5.803,
+   "cues": {
+    "p": 1.78,
+    "c": 2.94,
+    "L_p8_19": 0.25,
+    "E_p8_19": 4.603
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     144.355
+    ],
+    [
+     "pop",
+     144.655
+    ],
+    [
+     "pop",
+     145.935
+    ],
+    [
+     "shimmer",
+     147.095
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 7.65,
+   "dur": 6.74,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_01.wav",
+   "text": "In January 2022, the results of the Steam Awards were announced. The winners are chosen by players."
+  },
+  {
+   "id": "p8_02",
+   "start": 15.54,
+   "dur": 7.6,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_02.wav",
+   "text": "One of the categories is for a game that is still getting new content, years after it came out. It is called Labor of Love."
+  },
+  {
+   "id": "p8_03",
+   "start": 23.64,
+   "dur": 1.34,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_03.wav",
+   "text": "Terraria won."
+  },
+  {
+   "id": "p8_04",
+   "start": 26.33,
+   "dur": 4.03,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_04.wav",
+   "text": "So Re-Logic made another update. And named it after the award."
+  },
+  {
+   "id": "p8_05",
+   "start": 31.51,
+   "dur": 7.72,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_05.wav",
+   "text": "Before it arrived, there was another milestone. In August 2022, Terraria passed one million reviews on Steam."
+  },
+  {
+   "id": "p8_06",
+   "start": 40.38,
+   "dur": 5.415,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_06.wav",
+   "text": "Nine hundred and seventy-eight thousand of them were positive. About twenty-one thousand were not."
+  },
+  {
+   "id": "p8_07",
+   "start": 46.945,
+   "dur": 7.41,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_07.wav",
+   "text": "It was the first game to pass a million reviews and still hold the top rating on Steam: overwhelmingly positive."
+  },
+  {
+   "id": "p8_08",
+   "start": 55.455,
+   "dur": 6.87,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_08.wav",
+   "text": "On the twenty-eighth of September, 2022, version one point four point four came out. Labor of Love."
+  },
+  {
+   "id": "p8_09",
+   "start": 63.275,
+   "dur": 5.31,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_09.wav",
+   "text": "Before the year was over, Re-Logic had announced the next one. One point four point five."
+  },
+  {
+   "id": "p8_10",
+   "start": 69.685,
+   "dur": 3.21,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_10.wav",
+   "text": "A year later, the studio made the news for a different reason."
+  },
+  {
+   "id": "p8_11",
+   "start": 73.845,
+   "dur": 7.75,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_11.wav",
+   "text": "In September 2023, the company behind the Unity game engine announced a new fee, charged each time a game was installed."
+  },
+  {
+   "id": "p8_12",
+   "start": 82.745,
+   "dur": 6.21,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_12.wav",
+   "text": "Terraria does not run on Unity. Re-Logic used it only for a few parts of the console and mobile versions."
+  },
+  {
+   "id": "p8_13",
+   "start": 90.105,
+   "dur": 6.96,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_13.wav",
+   "text": "It answered anyway. It said it unequivocally condemned and rejected the changes, and the underhanded way they were rolled out."
+  },
+  {
+   "id": "p8_14",
+   "start": 98.215,
+   "dur": 7.04,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_14.wav",
+   "text": "Then it gave one hundred thousand dollars each to two free, open-source alternatives. Godot, and F N A."
+  },
+  {
+   "id": "p8_15",
+   "start": 106.405,
+   "dur": 3.4,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_15.wav",
+   "text": "And it promised each of them a thousand dollars a month from then on."
+  },
+  {
+   "id": "p8_16",
+   "start": 110.955,
+   "dur": 4.49,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_16.wav",
+   "text": "The developer of F N A said he had never received anything like it in his career."
+  },
+  {
+   "id": "p8_16b",
+   "start": 116.595,
+   "dur": 9.2,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_16b.wav",
+   "text": "In 2024, Re-Logic let players go backwards. On the first of April, a joke version appeared on Steam, called the Terraria Undeluxe Edition."
+  },
+  {
+   "id": "p8_16c",
+   "start": 126.945,
+   "dur": 7.41,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_16c.wav",
+   "text": "In May, a special branch offered version one point one, from 2011. It was nicknamed the first final update."
+  },
+  {
+   "id": "p8_17",
+   "start": 135.505,
+   "dur": 7.95,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_17.wav",
+   "text": "In July 2024, Re-Logic gave a new total. Fifty-eight point seven million copies, in thirteen years."
+  },
+  {
+   "id": "p8_19",
+   "start": 144.605,
+   "dur": 4.353,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p8_19.wav",
+   "text": "That November, the makers of Pal World announced a collaboration with Terraria."
+  }
+ ]
+}

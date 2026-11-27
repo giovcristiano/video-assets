@@ -1,0 +1,175 @@
+# The Entire Story of Terraria: script (as spoken)
+
+- `co01` On the sixteenth of May, 2026, Terraria turned fifteen years old.  _(S1 S2)_
+- `co02` By then it had sold seventy million copies.  _(S2)_
+- `co03` Thirty-nine point six million on PC. Nineteen point seven million on mobile. Ten point seven million on consoles.  _(S2)_
+- `co04` On Steam, more than a million people had reviewed it, and ninety-seven percent of them recommended it.  _(S14)_
+- `co05` Its creator announced that it was finished in 2012.  _(S9)_
+- `co06` In 2020, its makers shipped what they called the final major update.  _(S11)_
+- `co07` In 2026, they were still adding to it.  _(S3 S2)_
+- `co08` It began with one programmer, working from his living room in Indiana.  _(S1 S5)_
+- `co09` And it was never supposed to come out when it did.  _(S1 S5)_
+- `co10` This is the entire story of Terraria.  _()_
+- `co11` And it starts with a fan game about Mario.  _(S1)_
+- `p1_01` Before Terraria, Andrew Spinks was known online for something else.  _(S1 S6)_
+- `p1_02` He was the lead developer of Super Mario Brothers X, a fan-made Mario game built for the PC.  _(S1 S6)_
+- `p1_03` Several of the people who later tested Terraria had worked with him on it.  _(S6)_
+- `p1_04` In January 2011, he started on a game of his own.  _(S1 S5)_
+- `p1_05` He built it on a Microsoft toolkit called X N A, the same framework hobbyists used to make small games for the Xbox.  _(S1)_
+- `p1_06` He worked from his living room. The rest of the team worked remotely: a handful of testers, designers and volunteers.  _(S1)_
+- `p1_07` Spinks wrote the code, and shared the artwork with a designer named Finn Brice.  _(S6)_
+- `p1_08` The music came from a composer called Scott Lloyd Shelly.  _(S1)_
+- `p1_09` The studio was called Re-Logic.  _(S5)_
+- `p1_10` The idea was simple to describe. A whole world, seen from the side, made of small square tiles.  _(S1)_
+- `p1_11` Every world was generated at random. No two players started in the same place.  _(S1)_
+- `p1_12` You began on the surface with a few basic tools. You could dig straight down, through caves and caverns, until you reached an underworld of lava.  _(S1)_
+- `p1_13` Everything you dug out could be crafted into something else. Tools, weapons, armour, a house.  _(S1)_
+- `p1_14` And when night fell, the world came for you.  _(S1)_
+- `p1_15` People compared it to Minecraft straight away. And early in development, the man who made Minecraft, Markus Persson, tweeted about it.  _(S1 S7)_
+- `p1_16` By the spring of 2011, a closed group of testers was playing a beta.  _(S1)_
+- `p1_17` Then the beta got out.  _(S1 S5)_
+- `p2_01` A build from the closed playtest leaked to the public.  _(S1 S5)_
+- `p2_02` Rather than let an unfinished copy spread on its own, Re-Logic brought the release forward.  _(S1)_
+- `p2_03` On the sixteenth of May, 2011, Terraria went on sale on Steam, for Windows.  _(S1 S7)_
+- `p2_04` It had been in development for about four months.  _(S1)_
+- `p2_05` On the first day, it sold more than fifty thousand copies.  _(S1)_
+- `p2_06` It went to number one on the Steam top sellers list, and stayed there for at least its first six days.  _(S7)_
+- `p2_07` Within nine days of launch, Re-Logic announced that it had passed two hundred thousand sales.  _(S7 S8)_
+- `p2_08` It has been such an exciting ride here, the studio told its players. All of your suggestions have helped make Terraria the game it is today.  _(S7)_
+- `p2_09` By the end of the first month, the number was four hundred and thirty-two thousand.  _(S1)_
+- `p2_10` Guinness World Records lists it as the fastest-selling open-world two D platform game.  _(S8)_
+- `p2_11` The trade press called it a two D, word-of-mouth hit.  _(S7)_
+- `p2_11b` The reviews were good. On Metacritic, the PC version holds a score of eighty-three. I G N gave it nine out of ten.  _(S1)_
+- `p2_11c` At the end of the year, the industry site Gamasutra put it on its list of the best indie games of 2011.  _(S1)_
+- `p2_12` And the game kept changing. In June came potions.  _(S1)_
+- `p2_13` On the first of December, 2011, came version one point one.  _(S1)_
+- `p2_14` It added new enemies, new bosses, new characters to move into your town, better lighting, and a rebuilt world generator.  _(S1)_
+- `p2_15` It also added a boss called the Wall of Flesh. Beating it changed the whole world, and made everything in it harder.  _(S1)_
+- `p2_16` That December there was a Christmas update too, with snowmen.  _(S1)_
+- `p2_17` Terraria was not yet seven months old, and it looked like it would go on growing for years.  _(S1)_
+- `p2_18` Less than three months later, it stopped.  _(S9)_
+- `p3_01` On the twenty-first of February, 2012, Spinks posted a message on the Terraria forums.  _(S9)_
+- `p3_02` Work on Terraria was ending.  _(S9 S1)_
+- `p3_03` We have decided that it is time to move on, the statement said.  _(S10)_
+- `p3_04` There would be one last patch, to fix bugs. After that, no more content.  _(S1)_
+- `p3_05` He gave two reasons. The first was his family. He had a son on the way.  _(S9 S1)_
+- `p3_06` The second was the next game. I have learned a lot from working on Terraria, he wrote, and plan on using what I have learned, building upon it, and moving forward with another, even better project.  _(S9)_
+- `p3_07` A week later, one gaming magazine ran a feature under a simple headline. The end of Terraria.  _(S9)_
+- `p3_08` The game was nine months old.  _(S1 S9)_
+- `p3_09` But Terraria was not left alone for long. That September, a publisher called Five Oh Five Games announced that it was taking the game to consoles.  _(S1 S5)_
+- `p3_10` The ports were built by a Dutch studio, Engine Software.  _(S1 S5)_
+- `p3_11` And in January 2013, Spinks hinted that he might return. Two days later, he confirmed he was working on an update.  _(S9)_
+- `p3_12` He asked the community what they wanted in it.  _(S1)_
+- `p3_13` The first ending had lasted less than a year.  _(S9 S1)_
+- `p4_01` On the twenty-sixth of March, 2013, Terraria arrived on the PlayStation 3 in North America.  _(S1)_
+- `p4_02` One day later, it was on the Xbox 360, through Xbox Live Arcade.  _(S1)_
+- `p4_03` The console versions added something the PC game did not have. Players could share one screen, on one sofa.  _(S1)_
+- `p4_04` In May, Five Oh Five announced a mobile version, made by another Dutch studio, Code Glue.  _(S1)_
+- `p4_05` It reached the iPhone on the twenty-ninth of August, 2013, and Android two weeks after that.  _(S1)_
+- `p4_05b` A year later, it was even on Windows Phone.  _(S1)_
+- `p4_06` In October, the update Spinks had come back for was released on PC. Version one point two.  _(S1 S5)_
+- `p4_07` That same month, he hinted at something else. A sequel. Terraria two.  _(S5)_
+- `p4_08` December brought the PlayStation Vita. Late in 2014, the PlayStation 4 and the Xbox One.  _(S1)_
+- `p4_08b` And the consoles and phones did not stay behind. In 2014, they received version one point two as well.  _(S1)_
+- `p4_09` In Japan, a publisher called Spike Chunsoft localised the game.  _(S1)_
+- `p4_10` Later came the Nintendo 3 D S, the Wii U, and in June 2019, the Nintendo Switch.  _(S1)_
+- `p4_11` In August 2015, the PC version reached Mac and Linux.  _(S1)_
+- `p4_12` In four years, a game written in a living room had reached almost every screen a game could run on.  _(S1)_
+- `p4_13` And Re-Logic had started to behave like a studio. In 2014, it published another team's game, Pixel Piracy.  _(S5)_
+- `p4_14` Its next move was bigger. A second Terraria.  _(S5 S12)_
+- `p5_01` In February 2015, Re-Logic announced Terraria: Otherworld.  _(S12 S5)_
+- `p5_02` It was not the sequel. It was a spin-off, set in another dimension of the same universe, announced for PC.  _(S12)_
+- `p5_03` Re-Logic did not build it alone. It brought in Engine Software, the studio behind the console ports.  _(S12 S5)_
+- `p5_04` Meanwhile, the original kept going. On the thirtieth of June, 2015, version one point three came out.  _(S1)_
+- `p5_05` It added new biomes, new events, an expert mode, and a way to invite friends through Steam.  _(S1)_
+- `p5_06` It also added a final boss, the Moon Lord.  _(S1)_
+- `p5_07` By February 2017, Terraria had sold more than twenty million copies.  _(S13)_
+- `p5_08` Otherworld was a different story. In 2016, its development was restarted.  _(S12)_
+- `p5_09` In April 2017, Engine Software was taken off the project, and another studio, Pipeworks, took over.  _(S5 S12)_
+- `p5_09b` Pipeworks was also the studio bringing version one point three to consoles. That arrived in February 2018.  _(S1)_
+- `p5_10` A year later, in April 2018, Re-Logic went to its forum and cancelled the game.  _(S12 S5)_
+- `p5_11` It had been announced three years earlier. It was far behind schedule, and it was not reaching the quality the team wanted.  _(S12)_
+- `p5_12` Re-Logic said it had learned something. Outsourcing the core of a game was not the way to go.  _(S12)_
+- `p5_13` From then on, it said, its own staff would do that work.  _(S12)_
+- `p5_13b` That same year, the magazine PC Gamer went back and reviewed Terraria a second time. Its score went up, from seventy-nine to eighty-three.  _(S1)_
+- `p5_14` Not everything was lost. Two years later, some of the music written for Otherworld was hidden inside Terraria itself.  _(S12)_
+- `p5_15` And the studio had not changed its mind about what it was. In 2019, when other developers were signing exclusive deals with the Epic Games Store, its vice president said Re-Logic would never sell its souls, for any amount of money.  _(S5)_
+- `p5_16` There was still only one Terraria. And it was about to have its biggest day.  _(S11)_
+- `p6_01` On the first of April, 2020, Re-Logic posted the numbers.  _(S15)_
+- `p6_02` Thirty point three million copies, on every platform combined.  _(S15)_
+- `p6_03` Fourteen million on PC. Eight point seven million on mobile. Seven point six million on consoles.  _(S15)_
+- `p6_04` Six weeks later, on the sixteenth of May, 2020, the game turned nine.  _(S1 S11)_
+- `p6_05` That day, Re-Logic released version one point four. It was called Journey's End.  _(S1)_
+- `p6_06` It was described as the fourth, and final, major update.  _(S11)_
+- `p6_07` It added two new ways to play. Master mode, for players who wanted it harder.  _(S1)_
+- `p6_08` And Journey mode, where players could change the rules, and copy any item they had found.  _(S1)_
+- `p6_09` Alongside it, T Mod Loader, the tool players used to run their own mods, became an official, free add-on on Steam.  _(S1)_
+- `p6_10` It was the middle of the first lockdown. And people came back.  _(S11)_
+- `p6_11` That day, four hundred and eighty-nine thousand, eight hundred and eighty-six people were playing Terraria on Steam at the same moment.  _(S11)_
+- `p6_12` It was the highest the game had ever reached. Six years later, it still is.  _(S11)_
+- `p6_13` A nine-year-old game had become the fourth most played game on Steam.  _(S20)_
+- `p6_14` By the end of that year, it had passed thirty-five million copies.  _(S16)_
+- `p6_15` Seventeen point two million on PC. Nine point three million on mobile. Eight and a half million on consoles.  _(S16)_
+- `p6_16` Nearly five million copies, in nine months.  _(S15 S16)_
+- `p6_17` The journey was supposed to be over. It was not.  _(S1)_
+- `p7_01` One platform was still missing. Stadia, Google's game streaming service. A Terraria port was on the way.  _(S17 S1)_
+- `p7_02` Late in January 2021, the official Terraria YouTube account was disabled.  _(S17)_
+- `p7_03` Then Spinks found he was locked out of his own Google account.  _(S17)_
+- `p7_04` That meant fifteen years of email. His files on Google Drive. And thousands of dollars of purchases on Google Play.  _(S17)_
+- `p7_05` For about three weeks, he could not get it back.  _(S17)_
+- `p7_06` On the eighth of February, 2021, he wrote to Google in public.  _(S17)_
+- `p7_07` Terraria for Stadia was cancelled. His company, he said, would no longer support any Google platform.  _(S17)_
+- `p7_08` And he added one more line. Doing business with you is a liability.  _(S17)_
+- `p7_09` The post was reported around the world. Google restored the accounts.  _(S17 S1)_
+- `p7_10` Before the month was out, Re-Logic said the port was back on, and credited the hard work of the Stadia team, and its publisher.  _(S17)_
+- `p7_11` Terraria came out on Stadia on the eighteenth of March, 2021.  _(S1 S17)_
+- `p7_12` Eighteen months later, Google announced that Stadia was shutting down. It closed the following January.  _(S1)_
+- `p7_13` Terraria had outlived a platform.  _(S1)_
+- `p7_14` On PC, the game was opening up instead. In March 2021, it joined the Steam Workshop, so players could share their own worlds, characters and texture packs.  _(S1)_
+- `p7_15` That November, it traded content with another survival game, Don't Starve Together. Each one appeared inside the other.  _(S1)_
+- `p8_01` In January 2022, the results of the Steam Awards were announced. The winners are chosen by players.  _(S14)_
+- `p8_02` One of the categories is for a game that is still getting new content, years after it came out. It is called Labor of Love.  _(S14)_
+- `p8_03` Terraria won.  _(S14)_
+- `p8_04` So Re-Logic made another update. And named it after the award.  _(S1 S14)_
+- `p8_05` Before it arrived, there was another milestone. In August 2022, Terraria passed one million reviews on Steam.  _(S14)_
+- `p8_06` Nine hundred and seventy-eight thousand of them were positive. About twenty-one thousand were not.  _(S14)_
+- `p8_07` It was the first game to pass a million reviews and still hold the top rating on Steam: overwhelmingly positive.  _(S14)_
+- `p8_08` On the twenty-eighth of September, 2022, version one point four point four came out. Labor of Love.  _(S1)_
+- `p8_09` Before the year was over, Re-Logic had announced the next one. One point four point five.  _(S1)_
+- `p8_10` A year later, the studio made the news for a different reason.  _(S18)_
+- `p8_11` In September 2023, the company behind the Unity game engine announced a new fee, charged each time a game was installed.  _(S18 S5)_
+- `p8_12` Terraria does not run on Unity. Re-Logic used it only for a few parts of the console and mobile versions.  _(S18)_
+- `p8_13` It answered anyway. It said it unequivocally condemned and rejected the changes, and the underhanded way they were rolled out.  _(S18)_
+- `p8_14` Then it gave one hundred thousand dollars each to two free, open-source alternatives. Godot, and F N A.  _(S18 S5)_
+- `p8_15` And it promised each of them a thousand dollars a month from then on.  _(S18)_
+- `p8_16` The developer of F N A said he had never received anything like it in his career.  _(S18)_
+- `p8_16b` In 2024, Re-Logic let players go backwards. On the first of April, a joke version appeared on Steam, called the Terraria Undeluxe Edition.  _(S1)_
+- `p8_16c` In May, a special branch offered version one point one, from 2011. It was nicknamed the first final update.  _(S1)_
+- `p8_17` In July 2024, Re-Logic gave a new total. Fifty-eight point seven million copies, in thirteen years.  _(S19)_
+- `p8_19` That November, the makers of Pal World announced a collaboration with Terraria.  _(S1)_
+- `p9_01` The next update took more than three years.  _(S1 S3)_
+- `p9_02` It was meant to arrive in December 2025. It was delayed again.  _(S3)_
+- `p9_03` On the twenty-seventh of January, 2026, version one point four point five came out on every platform. Re-Logic called it Bigger and Boulder.  _(S3 S1)_
+- `p9_04` It was fifteen years, to the month, since Spinks had started work on the game.  _(S3 S1)_
+- `p9_05` The update added more than six hundred and fifty new items.  _(S3)_
+- `p9_06` It rebuilt the crafting menu. It added a Skyblock world, where you start on a small island in the sky.  _(S3)_
+- `p9_07` And it brought in content from two other games, Dead Cells, and Pal World.  _(S3 S1)_
+- `p9_07b` And the price had not moved. On Steam, Terraria still cost nine dollars ninety-nine.  _(S2)_
+- `p9_08` In April, the studio said it was already working on fixes to combat and balance.  _(S4)_
+- `p9_09` Then came the anniversary. The sixteenth of May, 2026.  _(S2)_
+- `p9_10` Fifteen years. That is a long time indeed, Re-Logic wrote.  _(S2)_
+- `p9_11` It had the numbers ready. Seventy million copies sold.  _(S2)_
+- `p9_12` T Mod Loader had been downloaded twelve point three million times on Steam.  _(S2)_
+- `p9_13` On PC, the average player had spent one hundred and one hours in the game.  _(S2)_
+- `p9_14` And every day, on PC alone, around four hundred and sixty-one thousand people were still playing.  _(S2)_
+- `p9_14b` There was a fifteenth anniversary collector's edition on the way, and an art book.  _(S21)_
+- `p9_15` As of 2025, the studio that made it had eleven people. Most of them were hired from the game's own community.  _(S1 S5)_
+- `p9_16` There was one more announcement. Version one point four point six was on the way, and with it, cross-play: PC, console and mobile players in the same world.  _(S2 S1)_
+- `p9_17` In the autumn, Re-Logic said it was putting on the finishing touches.  _(S4)_
+- `p9_18` And this time, the studio did not call anything final.  _(S2)_
+- `p9_19` Terraria updates, it wrote, will continue beyond one point four point six.  _(S2)_
+- `p9_20` It was released early, because of a leak.  _(S1)_
+- `p9_21` It was declared finished after nine months.  _(S9)_
+- `p9_22` It was given a final update on its ninth birthday.  _(S11)_
+- `p9_23` Fifteen years and seventy million copies later, the people who make Terraria have stopped promising that it will ever end.  _(S2)_
+- `p9_24` If you want the entire story of another game, subscribe to Tropic Games, and tell us which one.  _()_

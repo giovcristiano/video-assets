@@ -1,0 +1,1016 @@
+{
+ "total": 108.984,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 6,
+    "title": "Journey's End",
+    "q": "What does a final update look like?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "thirty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 30.3,
+      "dec": 1,
+      "unit": "M",
+      "top": "1 April 2020",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.6,
+      "sub": "copies sold, on every platform combined",
+      "seed": 21,
+      "at": 0
+     }
+    ],
+    "seed": 86,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 10.163,
+   "cues": {
+    "n": 4.643,
+    "L_p6_01": 0.25,
+    "E_p6_01": 4.313,
+    "L_p6_02": 4.613,
+    "E_p6_02": 9.263
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "roll",
+     11.543,
+     13.143
+    ],
+    [
+     "land",
+     13.143
+    ],
+    [
+     "ticks",
+     11.543,
+     8,
+     0.17777777777777778
+    ]
+   ]
+  },
+  {
+   "name": "split20",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_ore",
+      "unit": "M",
+      "top": "30.3 million copies",
+      "seed": 17,
+      "items": [
+       {
+        "label": "PC",
+        "v": 14,
+        "dec": 0,
+        "c": "gold",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "label": "Mobile",
+        "v": 8.7,
+        "c": "silver",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "label": "Console",
+        "v": 7.6,
+        "c": "copper",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 87,
+    "flat": true
+   },
+   "start": 17.563,
+   "dur": 7.77,
+   "cues": {
+    "a": 0.28,
+    "b": 2.29,
+    "c": 4.31,
+    "L_p6_03": 0.25,
+    "E_p6_03": 6.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     17.563
+    ],
+    [
+     "pop",
+     17.643
+    ],
+    [
+     "pop",
+     19.653
+    ],
+    [
+     "pop",
+     21.673
+    ]
+   ]
+  },
+  {
+   "name": "nineyr",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hearts",
+      "top": "16 May 2020",
+      "rows": [
+       {
+        "label": "Terraria",
+        "n": 9,
+        "per": 9,
+        "fill": 9,
+        "value": 9,
+        "unit": " years old",
+        "s": 110,
+        "at": [
+         "n",
+         -1.2
+        ],
+        "dur": 1.5
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 25.333,
+   "dur": 6.08,
+   "cues": {
+    "n": 4.13,
+    "L_p6_04": 0.25,
+    "E_p6_04": 5.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     25.333
+    ],
+    [
+     "tick",
+     28.263
+    ]
+   ]
+  },
+  {
+   "name": "je",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t14_028",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "label": "Version 1.4",
+      "sub": "Journey's End, 16 May 2020",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "v",
+       -0.3
+      ],
+      "zoom": [
+       1.0,
+       1.05
+      ]
+     }
+    ],
+    "seed": 89,
+    "flat": true
+   },
+   "start": 31.413,
+   "dur": 6.22,
+   "cues": {
+    "v": 1.91,
+    "L_p6_05": 0.2,
+    "E_p6_05": 5.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     31.413
+    ]
+   ]
+  },
+  {
+   "name": "fourth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "The major updates",
+      "s": 170,
+      "foot": "Described as the fourth, and final",
+      "footAt": [
+       "l",
+       -0.3
+      ],
+      "items": [
+       {
+        "icon": "book",
+        "label": "1.1",
+        "sub": "2011",
+        "at": 0.2
+       },
+       {
+        "icon": "book",
+        "tint": "#4caf3a",
+        "label": "1.2",
+        "sub": "2013",
+        "at": 0.5
+       },
+       {
+        "icon": "book",
+        "tint": "#a05bd6",
+        "label": "1.3",
+        "sub": "2015",
+        "at": 0.8
+       },
+       {
+        "icon": "book",
+        "tint": "#f2c230",
+        "label": "1.4: Journey's End",
+        "sub": "2020",
+        "at": [
+         "f",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 90,
+    "flat": true
+   },
+   "start": 37.633,
+   "dur": 4.59,
+   "cues": {
+    "f": 1.29,
+    "l": 2.08,
+    "L_p6_06": 0.25,
+    "E_p6_06": 3.69
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.633
+    ],
+    [
+     "pop",
+     37.833
+    ],
+    [
+     "pop",
+     38.133
+    ],
+    [
+     "pop",
+     38.433
+    ],
+    [
+     "pop",
+     38.723
+    ]
+   ]
+  },
+  {
+   "name": "modes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_create",
+      "name": "Journey's End",
+      "nameAt": 0.3,
+      "nameDur": 0.8,
+      "sizes": [
+       "Small",
+       "Medium",
+       "Large"
+      ],
+      "modes": [
+       {
+        "label": "Journey",
+        "at": [
+         "j",
+         -0.1
+        ]
+       },
+       {
+        "label": "Classic",
+        "on": true
+       },
+       {
+        "label": "Expert",
+        "on": true
+       },
+       {
+        "label": "Master",
+        "at": [
+         "m",
+         -0.1
+        ]
+       }
+      ],
+      "foot": "Two new ways to play",
+      "sun": 0.5,
+      "at": 0
+     }
+    ],
+    "seed": 91,
+    "flat": true
+   },
+   "start": 42.223,
+   "dur": 10.97,
+   "cues": {
+    "m": 2.34,
+    "j": 5.53,
+    "L_p6_07": 0.25,
+    "E_p6_07": 4.87,
+    "L_p6_08": 5.27,
+    "E_p6_08": 10.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07",
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.223
+    ],
+    [
+     "type",
+     42.523,
+     0.8,
+     12
+    ],
+    [
+     "tick",
+     47.653
+    ],
+    [
+     "tick",
+     44.463
+    ]
+   ]
+  },
+  {
+   "name": "tmod",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_tip",
+      "name": "tModLoader",
+      "icon": "gear",
+      "nc": "#6fe06a",
+      "lines": [
+       {
+        "t": "Runs players' own mods",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "t": "Now official: a free add-on on Steam",
+        "c": "yel",
+        "at": [
+         "o",
+         -0.3
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 92,
+    "flat": true
+   },
+   "start": 53.193,
+   "dur": 8.33,
+   "cues": {
+    "t": 2.36,
+    "o": 5.09,
+    "L_p6_09": 0.25,
+    "E_p6_09": 7.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.193
+    ],
+    [
+     "msg",
+     55.353
+    ],
+    [
+     "msg",
+     57.983
+    ]
+   ]
+  },
+  {
+   "name": "lock",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t14_027",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "label": "Spring 2020",
+      "sub": "The players came back",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "subAt": [
+       "p",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 61.523,
+   "dur": 4.97,
+   "cues": {
+    "p": 2.87,
+    "L_p6_10": 0.2,
+    "E_p6_10": 4.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.523
+    ]
+   ]
+  },
+  {
+   "name": "peak",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "Playing at the same moment, on Steam",
+      "max": 489886,
+      "steps": [
+       {
+        "at": [
+         "n",
+         -0.4
+        ],
+        "to": 489886,
+        "dur": 3.0
+       }
+      ],
+      "big": true,
+      "top": "16 May 2020",
+      "col": "#6fe06a",
+      "sub": "The record. Six years later, it still stands.",
+      "subAt": [
+       "h",
+       -0.2
+      ],
+      "night": 0.3,
+      "at": 0
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 66.493,
+   "dur": 14.32,
+   "cues": {
+    "n": 1.02,
+    "h": 8.62,
+    "s": 10.92,
+    "L_p6_11": 0.25,
+    "E_p6_11": 7.76,
+    "L_p6_12": 8.26,
+    "E_p6_12": 13.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11",
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     66.493
+    ],
+    [
+     "roll",
+     67.113,
+     70.113
+    ]
+   ]
+  },
+  {
+   "name": "rank",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Most played games on Steam",
+      "s": 170,
+      "items": [
+       {
+        "icon": "gem",
+        "tint": "#9aa0a8",
+        "label": "1st",
+        "at": 0.2
+       },
+       {
+        "icon": "gem",
+        "tint": "#9aa0a8",
+        "label": "2nd",
+        "at": 0.45
+       },
+       {
+        "icon": "gem",
+        "tint": "#9aa0a8",
+        "label": "3rd",
+        "at": 0.7
+       },
+       {
+        "icon": "block",
+        "label": "4th: Terraria",
+        "sub": "A nine-year-old game",
+        "at": [
+         "f",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 95,
+    "flat": true
+   },
+   "start": 80.813,
+   "dur": 5.42,
+   "cues": {
+    "f": 2.13,
+    "L_p6_13": 0.25,
+    "E_p6_13": 4.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     80.813
+    ],
+    [
+     "pop",
+     81.013
+    ],
+    [
+     "pop",
+     81.263
+    ],
+    [
+     "pop",
+     81.513
+    ],
+    [
+     "pop",
+     82.743
+    ]
+   ]
+  },
+  {
+   "name": "t35",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_mine",
+      "to": 35,
+      "unit": "M",
+      "top": "By the end of 2020",
+      "runAt": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.4,
+      "sub": "copies sold",
+      "seed": 25,
+      "at": 0
+     }
+    ],
+    "seed": 96,
+    "flat": true
+   },
+   "start": 86.233,
+   "dur": 5.085,
+   "cues": {
+    "n": 2.15,
+    "L_p6_14": 0.25,
+    "E_p6_14": 4.185
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     86.233
+    ],
+    [
+     "roll",
+     87.883,
+     89.283
+    ],
+    [
+     "land",
+     89.283
+    ],
+    [
+     "ticks",
+     87.883,
+     8,
+     0.15555555555555556
+    ]
+   ]
+  },
+  {
+   "name": "split21",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_ore",
+      "unit": "M",
+      "top": "35 million copies",
+      "seed": 23,
+      "items": [
+       {
+        "label": "PC",
+        "v": 17.2,
+        "c": "gold",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "label": "Mobile",
+        "v": 9.3,
+        "c": "silver",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "label": "Console",
+        "v": 8.5,
+        "c": "copper",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 97,
+    "flat": true
+   },
+   "start": 91.318,
+   "dur": 8.0,
+   "cues": {
+    "a": 0.28,
+    "b": 2.89,
+    "c": 4.93,
+    "L_p6_15": 0.25,
+    "E_p6_15": 7.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     91.318
+    ],
+    [
+     "pop",
+     91.398
+    ],
+    [
+     "pop",
+     94.008
+    ],
+    [
+     "pop",
+     96.048
+    ]
+   ]
+  },
+  {
+   "name": "five",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 9,
+      "per": 0.36,
+      "dayWord": "Month",
+      "runAt": [
+       "n",
+       0
+      ],
+      "to": 5,
+      "unit": "M",
+      "label": "copies, in nine months",
+      "s": 200,
+      "at": 0,
+      "pre": "Nearly "
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 99.318,
+   "dur": 4.6,
+   "cues": {
+    "n": 0.28,
+    "L_p6_16": 0.25,
+    "E_p6_16": 3.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     99.318
+    ],
+    [
+     "roll",
+     99.598,
+     102.838
+    ],
+    [
+     "land",
+     102.838
+    ]
+   ]
+  },
+  {
+   "name": "over",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_19",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "The journey was supposed to be over",
+      "sub": "It was not",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4,
+      "subAt": [
+       "n",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 103.918,
+   "dur": 4.766,
+   "cues": {
+    "n": 2.7,
+    "L_p6_17": 0.2,
+    "E_p6_17": 3.466
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     103.918
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 7.65,
+   "dur": 4.063,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_01.wav",
+   "text": "On the first of April, 2020, Re-Logic posted the numbers."
+  },
+  {
+   "id": "p6_02",
+   "start": 12.013,
+   "dur": 4.65,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_02.wav",
+   "text": "Thirty point three million copies, on every platform combined."
+  },
+  {
+   "id": "p6_03",
+   "start": 17.813,
+   "dur": 6.62,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_03.wav",
+   "text": "Fourteen million on PC. Eight point seven million on mobile. Seven point six million on consoles."
+  },
+  {
+   "id": "p6_04",
+   "start": 25.583,
+   "dur": 4.93,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_04.wav",
+   "text": "Six weeks later, on the sixteenth of May, 2020, the game turned nine."
+  },
+  {
+   "id": "p6_05",
+   "start": 31.613,
+   "dur": 5.32,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_05.wav",
+   "text": "That day, Re-Logic released version one point four. It was called Journey's End."
+  },
+  {
+   "id": "p6_06",
+   "start": 37.883,
+   "dur": 3.44,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_06.wav",
+   "text": "It was described as the fourth, and final, major update."
+  },
+  {
+   "id": "p6_07",
+   "start": 42.473,
+   "dur": 4.62,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_07.wav",
+   "text": "It added two new ways to play. Master mode, for players who wanted it harder."
+  },
+  {
+   "id": "p6_08",
+   "start": 47.493,
+   "dur": 4.8,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_08.wav",
+   "text": "And Journey mode, where players could change the rules, and copy any item they had found."
+  },
+  {
+   "id": "p6_09",
+   "start": 53.443,
+   "dur": 7.18,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_09.wav",
+   "text": "Alongside it, T Mod Loader, the tool players used to run their own mods, became an official, free add-on on Steam."
+  },
+  {
+   "id": "p6_10",
+   "start": 61.723,
+   "dur": 4.07,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_10.wav",
+   "text": "It was the middle of the first lockdown. And people came back."
+  },
+  {
+   "id": "p6_11",
+   "start": 66.743,
+   "dur": 7.51,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_11.wav",
+   "text": "That day, four hundred and eighty-nine thousand, eight hundred and eighty-six people were playing Terraria on Steam at the same moment."
+  },
+  {
+   "id": "p6_12",
+   "start": 74.753,
+   "dur": 4.86,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_12.wav",
+   "text": "It was the highest the game had ever reached. Six years later, it still is."
+  },
+  {
+   "id": "p6_13",
+   "start": 81.063,
+   "dur": 4.27,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_13.wav",
+   "text": "A nine-year-old game had become the fourth most played game on Steam."
+  },
+  {
+   "id": "p6_14",
+   "start": 86.483,
+   "dur": 3.935,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_14.wav",
+   "text": "By the end of that year, it had passed thirty-five million copies."
+  },
+  {
+   "id": "p6_15",
+   "start": 91.568,
+   "dur": 6.85,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_15.wav",
+   "text": "Seventeen point two million on PC. Nine point three million on mobile. Eight and a half million on consoles."
+  },
+  {
+   "id": "p6_16",
+   "start": 99.568,
+   "dur": 3.45,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_16.wav",
+   "text": "Nearly five million copies, in nine months."
+  },
+  {
+   "id": "p6_17",
+   "start": 104.118,
+   "dur": 3.266,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p6_17.wav",
+   "text": "The journey was supposed to be over. It was not."
+  }
+ ]
+}

@@ -1,0 +1,908 @@
+{
+ "total": 106.811,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "tr_chapter",
+   "props": {
+    "n": 7,
+    "title": "A Liability",
+    "q": "What happens when Google locks you out?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "stadia",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "stadia",
+      "at": 0,
+      "credit": "ubahnverleih \u00b7 CC0",
+      "label": "Stadia",
+      "sub": "Google's game streaming service",
+      "b": 0.9,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "s",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 100,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 8.13,
+   "cues": {
+    "s": 2.53,
+    "L_p7_01": 0.2,
+    "E_p7_01": 7.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "yt",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.9,
+      "lines": [
+       {
+        "t": "Late January 2021",
+        "c": "yel",
+        "at": 0.2,
+        "type": 0.7
+       },
+       {
+        "t": "Terraria's official YouTube account",
+        "at": [
+         "y",
+         -0.6
+        ]
+       },
+       {
+        "t": "Disabled",
+        "c": "red",
+        "s": 100,
+        "at": [
+         "d",
+         -0.2
+        ],
+        "type": 0.4
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 15.53,
+   "dur": 6.19,
+   "cues": {
+    "d": 4.54,
+    "y": 3.53,
+    "L_p7_02": 0.25,
+    "E_p7_02": 5.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     15.53
+    ],
+    [
+     "msg",
+     15.73
+    ],
+    [
+     "msg",
+     18.46
+    ],
+    [
+     "msg",
+     19.87
+    ]
+   ]
+  },
+  {
+   "name": "locked",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Locked out of his own Google account",
+      "s": 180,
+      "night": 0.9,
+      "items": [
+       {
+        "icon": "book",
+        "label": "15 years of email",
+        "at": [
+         "f",
+         -0.2
+        ]
+       },
+       {
+        "icon": "chest",
+        "label": "His files on Google Drive",
+        "ls": 76,
+        "at": [
+         "d",
+         -0.6
+        ]
+       },
+       {
+        "icon": "coin",
+        "label": "Google Play purchases",
+        "sub": "Thousands of dollars",
+        "ls": 76,
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 102,
+    "flat": true
+   },
+   "start": 21.72,
+   "dur": 12.68,
+   "cues": {
+    "f": 4.66,
+    "d": 7.55,
+    "t": 8.8,
+    "L_p7_03": 0.25,
+    "E_p7_03": 3.77,
+    "L_p7_04": 4.17,
+    "E_p7_04": 11.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.72
+    ],
+    [
+     "pop",
+     26.18
+    ],
+    [
+     "pop",
+     28.67
+    ],
+    [
+     "pop",
+     30.32
+    ]
+   ]
+  },
+  {
+   "name": "weeks",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_sky",
+      "days": 21,
+      "per": 0.13,
+      "runAt": 0.3,
+      "label": "Locked out",
+      "sub": "For about three weeks",
+      "subAt": [
+       "t",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 103,
+    "flat": true
+   },
+   "start": 34.4,
+   "dur": 4.17,
+   "cues": {
+    "t": 0.71,
+    "L_p7_05": 0.25,
+    "E_p7_05": 3.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.4
+    ]
+   ]
+  },
+  {
+   "name": "wrote",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "google",
+      "at": 0,
+      "credit": "Dietmar Rabich \u00b7 CC BY-SA 4.0",
+      "label": "8 February 2021",
+      "sub": "He writes to Google, in public",
+      "b": 0.9,
+      "sat": 1.0,
+      "vig": 0.4,
+      "subAt": [
+       "w",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 104,
+    "flat": true
+   },
+   "start": 38.57,
+   "dur": 5.0,
+   "cues": {
+    "w": 2.73,
+    "L_p7_06": 0.2,
+    "E_p7_06": 4.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     38.57
+    ]
+   ]
+  },
+  {
+   "name": "canc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "Terraria for Stadia",
+      "max": 100,
+      "from": 100,
+      "unit": "%",
+      "steps": [
+       {
+        "at": [
+         "c",
+         -0.5
+        ],
+        "to": 0,
+        "dur": 0.9
+       }
+      ],
+      "dead": "Cancelled",
+      "deadAt": [
+       "c",
+       0.1
+      ],
+      "sub": "No more support for any Google platform",
+      "subAt": [
+       "n",
+       -0.2
+      ],
+      "night": 0.95,
+      "at": 0
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 43.57,
+   "dur": 7.97,
+   "cues": {
+    "c": 1.84,
+    "n": 4.39,
+    "L_p7_07": 0.25,
+    "E_p7_07": 6.97
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     43.57
+    ],
+    [
+     "roll",
+     44.91,
+     45.81
+    ],
+    [
+     "sub",
+     45.51
+    ]
+   ]
+  },
+  {
+   "name": "liab",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_slain",
+      "text": "\"Doing business with you\nis a liability.\"",
+      "s": 112,
+      "col": "#fff",
+      "at": [
+       "d",
+       -0.2
+      ],
+      "sub": "Terraria's creator, to Google, 8 February 2021"
+     }
+    ],
+    "seed": 106,
+    "flat": true
+   },
+   "start": 51.54,
+   "dur": 5.97,
+   "cues": {
+    "d": 2.14,
+    "L_p7_08": 0.25,
+    "E_p7_08": 4.57
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.48
+    ],
+    [
+     "sub",
+     53.48
+    ]
+   ]
+  },
+  {
+   "name": "restored",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_chat",
+      "night": 0.5,
+      "dusk": 0.5,
+      "lines": [
+       {
+        "t": "Reported around the world",
+        "at": [
+         "r",
+         -0.5
+        ]
+       },
+       {
+        "t": "Google restores the accounts",
+        "c": "green",
+        "s": 84,
+        "at": [
+         "g",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 107,
+    "flat": true
+   },
+   "start": 57.51,
+   "dur": 5.69,
+   "cues": {
+    "r": 0.92,
+    "g": 2.91,
+    "L_p7_09": 0.25,
+    "E_p7_09": 4.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.51
+    ],
+    [
+     "msg",
+     57.93
+    ],
+    [
+     "msg",
+     60.32
+    ]
+   ]
+  },
+  {
+   "name": "backon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "Terraria for Stadia",
+      "max": 100,
+      "unit": "%",
+      "steps": [
+       {
+        "at": [
+         "b",
+         -0.3
+        ],
+        "to": 100,
+        "dur": 1.3
+       }
+      ],
+      "top": "Later that month",
+      "sub": "Back on, with credit to the Stadia team and 505 Games",
+      "subAt": [
+       "h",
+       -0.3
+      ],
+      "col": "#6fe06a",
+      "night": 0.2,
+      "at": 0
+     }
+    ],
+    "seed": 108,
+    "flat": true
+   },
+   "start": 63.2,
+   "dur": 7.93,
+   "cues": {
+    "b": 2.87,
+    "h": 4.31,
+    "L_p7_10": 0.25,
+    "E_p7_10": 7.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.2
+    ],
+    [
+     "roll",
+     65.77,
+     67.07
+    ]
+   ]
+  },
+  {
+   "name": "out",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "t14_009",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official Journey\u2019s End trailer",
+      "label": "18 March 2021",
+      "sub": "Terraria comes out on Stadia",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 71.13,
+   "dur": 4.86,
+   "cues": {
+    "L_p7_11": 0.2,
+    "E_p7_11": 4.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     71.13
+    ]
+   ]
+  },
+  {
+   "name": "shut",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_boss",
+      "name": "Google Stadia",
+      "max": 100,
+      "from": 100,
+      "unit": "%",
+      "steps": [
+       {
+        "at": [
+         "s",
+         -0.3
+        ],
+        "to": 0,
+        "dur": 1.6
+       }
+      ],
+      "top": "September 2022",
+      "dead": "Closed, January 2023",
+      "deadAt": [
+       "c",
+       -0.2
+      ],
+      "night": 0.95,
+      "at": 0
+     }
+    ],
+    "seed": 110,
+    "flat": true
+   },
+   "start": 75.99,
+   "dur": 7.37,
+   "cues": {
+    "s": 3.18,
+    "c": 4.4,
+    "L_p7_12": 0.25,
+    "E_p7_12": 6.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     75.99
+    ],
+    [
+     "roll",
+     78.87,
+     80.47
+    ],
+    [
+     "sub",
+     80.19
+    ]
+   ]
+  },
+  {
+   "name": "outlived",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s_12",
+      "at": 0,
+      "credit": "Terraria \u00b7 Re-Logic, official screenshot",
+      "label": "Terraria had outlived a platform",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 83.36,
+   "dur": 3.7,
+   "cues": {
+    "L_p7_13": 0.2,
+    "E_p7_13": 2.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     83.36
+    ]
+   ]
+  },
+  {
+   "name": "workshop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_hotbar",
+      "top": "Steam Workshop, March 2021",
+      "s": 180,
+      "items": [
+       {
+        "icon": "globe",
+        "label": "Worlds",
+        "at": [
+         "w",
+         -0.1
+        ]
+       },
+       {
+        "icon": "shield",
+        "label": "Characters",
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "icon": "gem",
+        "label": "Texture packs",
+        "at": [
+         "t",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 112,
+    "flat": true
+   },
+   "start": 87.06,
+   "dur": 10.95,
+   "cues": {
+    "w": 7.63,
+    "c": 8.21,
+    "t": 9.09,
+    "L_p7_14": 0.25,
+    "E_p7_14": 10.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.06
+    ],
+    [
+     "pop",
+     94.59
+    ],
+    [
+     "pop",
+     95.17
+    ],
+    [
+     "pop",
+     96.05
+    ]
+   ]
+  },
+  {
+   "name": "starve",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "tr_craft",
+      "top": "November 2021",
+      "ings": [
+       {
+        "icon": "block",
+        "label": "Terraria",
+        "at": 0.3
+       },
+       {
+        "icon": "torch",
+        "label": "Don't Starve\nTogether",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "res": {
+       "icon": "chest",
+       "label": "A crossover",
+       "at": [
+        "d",
+        1.4
+       ]
+      },
+      "note": "Each one appears inside the other",
+      "noteAt": [
+       "e",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 113,
+    "flat": true
+   },
+   "start": 98.01,
+   "dur": 8.501,
+   "cues": {
+    "d": 3.64,
+    "e": 5.14,
+    "L_p7_15": 0.25,
+    "E_p7_15": 7.301
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     98.01
+    ],
+    [
+     "pop",
+     98.31
+    ],
+    [
+     "pop",
+     101.45
+    ],
+    [
+     "shimmer",
+     103.05
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.6,
+   "dur": 7.23,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_01.wav",
+   "text": "One platform was still missing. Stadia, Google's game streaming service. A Terraria port was on the way."
+  },
+  {
+   "id": "p7_02",
+   "start": 15.78,
+   "dur": 5.04,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Late in January 2021, the official Terraria YouTube account was disabled."
+  },
+  {
+   "id": "p7_03",
+   "start": 21.97,
+   "dur": 3.52,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_03.wav",
+   "text": "Then Spinks found he was locked out of his own Google account."
+  },
+  {
+   "id": "p7_04",
+   "start": 25.89,
+   "dur": 7.61,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_04.wav",
+   "text": "That meant fifteen years of email. His files on Google Drive. And thousands of dollars of purchases on Google Play."
+  },
+  {
+   "id": "p7_05",
+   "start": 34.65,
+   "dur": 3.02,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_05.wav",
+   "text": "For about three weeks, he could not get it back."
+  },
+  {
+   "id": "p7_06",
+   "start": 38.77,
+   "dur": 4.1,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_06.wav",
+   "text": "On the eighth of February, 2021, he wrote to Google in public."
+  },
+  {
+   "id": "p7_07",
+   "start": 43.82,
+   "dur": 6.72,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Terraria for Stadia was cancelled. His company, he said, would no longer support any Google platform."
+  },
+  {
+   "id": "p7_08",
+   "start": 51.79,
+   "dur": 4.32,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_08.wav",
+   "text": "And he added one more line. Doing business with you is a liability."
+  },
+  {
+   "id": "p7_09",
+   "start": 57.76,
+   "dur": 4.54,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_09.wav",
+   "text": "The post was reported around the world. Google restored the accounts."
+  },
+  {
+   "id": "p7_10",
+   "start": 63.45,
+   "dur": 6.78,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_10.wav",
+   "text": "Before the month was out, Re-Logic said the port was back on, and credited the hard work of the Stadia team, and its publisher."
+  },
+  {
+   "id": "p7_11",
+   "start": 71.33,
+   "dur": 3.96,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_11.wav",
+   "text": "Terraria came out on Stadia on the eighteenth of March, 2021."
+  },
+  {
+   "id": "p7_12",
+   "start": 76.24,
+   "dur": 5.92,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_12.wav",
+   "text": "Eighteen months later, Google announced that Stadia was shutting down. It closed the following January."
+  },
+  {
+   "id": "p7_13",
+   "start": 83.56,
+   "dur": 2.5,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_13.wav",
+   "text": "Terraria had outlived a platform."
+  },
+  {
+   "id": "p7_14",
+   "start": 87.31,
+   "dur": 9.8,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_14.wav",
+   "text": "On PC, the game was opening up instead. In March 2021, it joined the Steam Workshop, so players could share their own worlds, characters and texture packs."
+  },
+  {
+   "id": "p7_15",
+   "start": 98.26,
+   "dur": 7.051,
+   "file": "/workspace/tg/terraria/tts/ev/vincent/lines/p7_15.wav",
+   "text": "That November, it traded content with another survival game, Don't Starve Together. Each one appeared inside the other."
+  }
+ ]
+}
