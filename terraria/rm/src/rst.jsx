@@ -1,6 +1,6 @@
 // The board: one data-driven scene (h1/bk.py writes it). The editorial kinds (ed.jsx), the film's own devices (tr.jsx), a real photograph behind when asked.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile} from 'remotion';
 import {clamp, seg, lerp} from './lib.jsx';
 import {T, fadeIn, Stage, Cam3} from './rskit.jsx';
 import {ED} from './ed.jsx';
@@ -11,7 +11,8 @@ const CAMS = [{z: [-40, 50], rx: [1.4, .3], ry: [-1.8, 1.1]}, {z: [20, 90], rx: 
 const Backdrop = ({t, dur, c, bg}) => { const at = A(c, bg.at ?? 0); if (t < at) return null; const fo = bg.out != null ? 1 - seg(t, A(c, bg.out), A(c, bg.out) + .5) : 1; const o = (at > 0 ? seg(t, at, at + (bg.fade ?? .9)) : 1) * fo;   // the first picture of a scene is there from its first frame; a later one dissolves in if (o <= 0) return null;
   const zm = bg.zoom || [1.1, 1.0]; const z = lerp(zm[0], zm[1], clamp((t - at) / Math.max(1, dur - at)));
   return <><div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, overflow: 'hidden', opacity: o}}>
-      <Img src={staticFile(`a/photos/${bg.src}.jpg`)} style={{width: 1920, height: 1080, objectFit: 'cover', objectPosition: bg.pos || '50% 50%', transform: `scale(${z})`, filter: `brightness(${bg.b ?? .4}) saturate(${bg.sat ?? .9})`, display: 'block'}}/>
+      {bg.vid ? <Sequence from={Math.round(at * 30)} layout="none"><OffthreadVideo muted src={staticFile(`a/vid/${bg.vid.src}.mp4`)} startFrom={Math.max(0, Math.round(bg.vid.from * 30))} style={{width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${1 + (z - 1) * .4})`, filter: `brightness(${bg.b ?? .4}) saturate(${bg.sat ?? .9})`, display: 'block'}}/></Sequence>
+        : <Img src={staticFile(`a/photos/${bg.src}.jpg`)} style={{width: 1920, height: 1080, objectFit: 'cover', objectPosition: bg.pos || '50% 50%', transform: `scale(${z})`, filter: `brightness(${bg.b ?? .4}) saturate(${bg.sat ?? .9})`, display: 'block'}}/>}
       <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(6,6,7,0) 40%, rgba(6,6,7,.62) 100%)'}}/></div>
     {bg.cap && <div style={{position: 'absolute', right: 30, bottom: 20, opacity: o, ...fadeIn(t, at + .5, .5)}}><T s={15} c={'rgba(255,255,255,.66)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{bg.cap}</T></div>}</>; };
 export const Board = ({t, dur, c, els = [], cam, seed = 0, flat, bg}) => { const cm = cam || CAMS[seed % CAMS.length];

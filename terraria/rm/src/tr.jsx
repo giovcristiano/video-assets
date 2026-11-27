@@ -19,7 +19,7 @@
 //   tr_slain    the red centre-screen line
 //   TrChapter   the chapter card: the world-creation screen with the chapter as the world's name
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, rnd} from './lib.jsx';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
 const FONT = 'Nunito';
@@ -320,8 +320,8 @@ const TrSlain = ({t, c, sd, text, sub, at = 0, subAt, night = .95, clear, col: c
 export const TRK = {tr_dig: TrDig, tr_mine: TrMine, tr_ore: TrOre, tr_hearts: TrHearts, tr_hotbar: TrHotbar, tr_inv: TrInv, tr_tip: TrTip, tr_boss: TrBoss, tr_craft: TrCraft, tr_create: TrCreate, tr_sky: TrSky, tr_chat: TrChat, tr_coins: TrCoins, tr_house: TrHouse, tr_maps: TrMaps, tr_slain: TrSlain};
 
 // ---- the chapter card: the world-creation screen. The chapter's title is the world's name, its question is the seed, then the world is generated.
-export const TrChapter = ({t, n, title, q, seed = 1, photo}) => { const nd = Math.max(.6, title.length * .07); const qa = 1.0 + nd + .4; const qd = Math.max(.9, q.length * .035); const pa = qa + qd + .5;
-  const Wrap = photo ? ({children}) => <AbsoluteFill style={{background: '#000'}}><Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${lerp(1.0, 1.07, clamp(t / 9))})`}}/>{children}</AbsoluteFill> : ({children}) => <World t={t} W={{surf: 25, seed: seed + n * 2.3}} night={clamp(.75 - t * .08)} dusk={clamp(t * .1)} sun={.08 + t * .02}>{children}</World>;
+export const TrChapter = ({t, n, title, q, seed = 1, photo, vid}) => { const nd = Math.max(.6, title.length * .07); const qa = 1.0 + nd + .4; const qd = Math.max(.9, q.length * .035); const pa = qa + qd + .5;
+  const Wrap = photo ? ({children}) => <AbsoluteFill style={{background: '#000'}}>{vid ? <OffthreadVideo muted src={staticFile(`a/vid/${vid.src}.mp4`)} startFrom={Math.round(vid.from * 30)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover'}}/> : <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${lerp(1.0, 1.07, clamp(t / 9))})`}}/>}{children}</AbsoluteFill> : ({children}) => <World t={t} W={{surf: 25, seed: seed + n * 2.3}} night={clamp(.75 - t * .08)} dusk={clamp(t * .1)} sun={.08 + t * .02}>{children}</World>;
   return <Wrap>
     <AbsoluteFill style={{background: 'rgba(6,8,22,.36)'}}/>
     <Center style={{transform: 'translateY(-10px) scale(1.12)'}}><div style={fin(t, .3, .5)}><G s={40} c={C.pink} style={{letterSpacing: 6, marginBottom: 18}}>CHAPTER {n}</G></div>

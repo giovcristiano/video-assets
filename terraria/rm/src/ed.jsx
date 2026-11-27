@@ -2,7 +2,7 @@
 // The grammar of the approved film: ONE real thing per frame, centred and calm, on a soft dark stage. A real photograph filling the frame, a capture of a real
 // page on a paper card with a highlighter, a date or a number set in type, a person's photograph with a name. Nothing in this file draws an object.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import SHOTS from './shots.json';
 import {TH} from './edtheme.js';
@@ -31,6 +31,22 @@ const ZPhoto = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) re
     {e.year && <div style={{position: 'absolute', left: 110, top: 84, ...fin(t, A(c, e.yearAt, at + .4), .6)}}><Tx s={150} w={TH.numW} c={'rgba(255,255,255,.82)'} f={TH.numFont} lh={1} style={{textShadow: '0 6px 50px rgba(0,0,0,.55)'}}>{e.year}</Tx></div>}
     {e.label && <div style={{position: 'absolute', left: e.lx ?? 120, bottom: e.ly ?? 104}}>
       <Dash t={t} at={la}/>{e.over && <div style={fin(t, la, .5)}><Tx s={30} c={'rgba(255,255,255,.8)'} style={{marginBottom: 8, textShadow: '0 2px 16px rgba(0,0,0,.8)'}}>{e.over}</Tx></div>}<div style={up_(t, la + .05)}><Tx s={e.ls ?? 60} w={e.lw ?? TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.7)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
+      {e.sub && <div style={up_(t, A(c, e.subAt, la + .2))}><Tx s={38} c={'rgba(255,255,255,.9)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.9)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
+    {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20, ...fin(t, at + .6, .6)}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.credit}</Tx></div>}
+  </AbsoluteFill>; };
+
+// real footage (official trailers, transcoded to constant 30 fps), muted. Full frame when the clip is HD; a smaller clip plays at its own size inside a monitor
+// frame over a dimmed real picture, never stretched. e.from = seconds into the file at the scene's first frame.
+const ZVid = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) return null; const o = at > 0 ? seg(t, at, at + (e.fade ?? .5)) : 1; const la = A(c, e.labAt, at + .5); const sf = Math.max(0, Math.round(e.from * 30)); const src = staticFile(`a/vid/${e.src}.mp4`);
+  const framed = e.vw && (e.vw < 1400 || e.vw / e.vh < 1.6); const fk = framed ? Math.min(1, 1500 / e.vw, 840 / e.vh) : 1; const fw = framed ? Math.round(e.vw * fk) : 1920, fh = framed ? Math.round(e.vh * fk) : 1080;
+  return <AbsoluteFill style={{opacity: o}}>
+    {!framed && <Sequence from={Math.round(at * 30)} layout="none"><OffthreadVideo muted src={src} startFrom={sf} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover', filter: `brightness(${e.b ?? 1})`}}/></Sequence>}
+    {framed && <><AbsoluteFill style={{background: '#0b0c12'}}/>{e.back && <Img src={staticFile(`a/photos/${e.back}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', filter: 'brightness(.32) blur(14px)', transform: 'scale(1.08)'}}/>}
+      <div style={{position: 'absolute', left: (1920 - fw) / 2 - 26, top: (1000 - fh) / 2 - 26, width: fw + 52, height: fh + 52, background: '#1b1c22', borderRadius: 22, boxShadow: '0 40px 120px rgba(0,0,0,.75), inset 0 0 0 3px #33353f, inset 0 0 0 10px #101116'}}/>
+      <Sequence from={Math.round(at * 30)} layout="none"><OffthreadVideo muted src={src} startFrom={sf} style={{position: 'absolute', left: (1920 - fw) / 2, top: (1000 - fh) / 2, width: fw, height: fh, objectFit: 'cover'}}/></Sequence>
+      <div style={{position: 'absolute', left: 960 - 110, top: (1000 - fh) / 2 + fh + 26, width: 220, height: 34, background: '#16171c', borderRadius: '0 0 12px 12px'}}/><div style={{position: 'absolute', left: 960 - 190, top: (1000 - fh) / 2 + fh + 58, width: 380, height: 14, background: '#1b1c22', borderRadius: 8}}/></>}
+    {e.label && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.8) 0%, rgba(6,6,7,.34) 22%, rgba(6,6,7,0) 42%)'}}/>}
+    {e.label && <div style={{position: 'absolute', left: e.lx ?? 120, bottom: e.ly ?? 104}}><div style={up_(t, la + .05)}><Tx s={e.ls ?? 60} w={e.lw ?? TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
       {e.sub && <div style={up_(t, A(c, e.subAt, la + .2))}><Tx s={38} c={'rgba(255,255,255,.9)'} style={{marginTop: 12, textShadow: '0 2px 16px rgba(0,0,0,.9)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
     {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20, ...fin(t, at + .6, .6)}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.credit}</Tx></div>}
   </AbsoluteFill>; };
@@ -129,7 +145,7 @@ const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 // a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
 const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
 
-export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+export const ED = {zvid: ZVid, zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;
