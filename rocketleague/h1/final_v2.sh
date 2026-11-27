@@ -15,7 +15,7 @@ for n in $PARTS; do NCH=$(python -c "import json,math;print(math.ceil(json.load(
   for f in p$n/c*.mp4; do echo "file '$f'" >> l.txt; done; done
 [ $OK = 1 ] || exit 1
 ffmpeg -v error -y -f concat -safe 0 -i l.txt -c copy v.mp4 || exit 1
-# the master: x264 medium, crf 20; sound = version 1's AAC track, copied
-ffmpeg -v error -y -i v.mp4 -i $R/v1_audio.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -crf ${CRF:-20} -pix_fmt yuv420p -g 60 -c:a copy -shortest -movflags +faststart $OUTF || exit 1
+# the master: x264 medium, crf 22 (about 560 MB); sound = version 1's AAC track, copied
+ffmpeg -v error -y -i v.mp4 -i $R/v1_audio.m4a -map 0:v -map 1:a -c:v libx264 -preset medium -crf ${CRF:-22} -pix_fmt yuv420p -g 60 -c:a copy -shortest -movflags +faststart $OUTF || exit 1
 echo "film: $(ffprobe -v error -show_entries format=duration -of csv=p=0 $OUTF)s, $(du -h $OUTF | cut -f1), frames $(ffprobe -v error -count_packets -select_streams v -show_entries stream=nb_read_packets -of csv=p=0 $OUTF)"
 date -u; echo FILMDONE

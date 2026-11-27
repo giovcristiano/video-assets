@@ -72,7 +72,7 @@ def apply(PARTS, V, PH):
     # ---- 5 cross-play
     SWAP(5, 'wall', 'revenge', 72)
     OVER(5, 'xbox', V('xb_ann', 12, at=['x', 2.0], out=['but', -.3]))                        # the Xbox One photo of v1 opens the scene again
-    REP(5, 'one', V('xb_launch', 20, label='One player base', sub='Every platform, in the same match', labAt=['one', -.2], subAt=['every', -.3]))   # the matchmaking drawing carried no number
+    REP(5, 'one', V('xb_launch', 31.0, out=['every', -.3], label='One player base', labAt=['one', -.2]), V('fury', 42, at=['every', -.3], label='One player base', sub='Every platform, in the same match', labAt=0, subAt=['every', -.1]))   # the matchmaking drawing carried no number
     OVER(5, 'msft', V('fury', 60, at=['v_may', -.3], label='May 2016', sub='Xbox and Windows players share a pitch'), cues={'v_may': 'By May'})
     OVER(5, 'hours', PH('ps4c', ['few', -.6], label='PlayStation 4', sub='Cross-play: a few hours of work away', zoom=[1.0, 1.05]))
     PRE(5, 'noyes', PH('sie2', 0, label='Sony Interactive Entertainment', sub='San Mateo, California'), ['L_p5_07b', -.3])
@@ -112,7 +112,7 @@ def apply(PARTS, V, PH):
     els = _find(PARTS[9], 'lyon')['props']['els']; els[1]['bgv'] = dict(vsrc='lyon2', ss=33); els[1]['b'] = .5; els[1].pop('dim', None)
     OVER(9, 'rr', V('rr', 40, out=['v_shut', -.3], label='Rocket Racing', sub='March 2026: to be discontinued', subAt=['v_dis', -.6]), cues={'v_shut': 'It shut down', 'v_dis': 'discontinued'})
     OVER(9, 'paris', V('paris', 86, at=['home', -.4]))                                      # the bracket keeps Karmine Corp and May 2026
-    OVER(9, 'ue6', V('ue6', 2.6, at=['ue', .5]))
+    OVER(9, 'ue6', V('ue6', 7.0, at=['ue', .5]))
     OVER(9, 'eleven', V('s9', 30, at=['v_job', -.3]), cues={'v_job': 'Moving them'})
     PRE(9, 'wc', V('wc26', 8.5, label='June 2026'), ['c', -.7])
     BGV(9, 'sweep', 'wclte', 8, b=.5)
