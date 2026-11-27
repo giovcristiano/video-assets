@@ -18,6 +18,7 @@ Log in to GitHub, then open the link.
 | 9 | Mars, the Red Planet (narration to 1:13:43, then quiet music) | `sleep-scifi-9-mars-the-red-planet-1h29.mp4` | 1:29:00 | 1095 MB | [release](https://github.com/giovcristiano/video-assets/releases/tag/sleep-scifi-9-mars) |
 | 8 | Deep Time: The Story of the Earth (narration to 1:32:52, then quiet music) | `sleep-scifi-8-deep-time-the-story-of-the-earth-1h48.mp4` | 1:47:54 | 1417 MB | [release](https://github.com/giovcristiano/video-assets/releases/tag/sleep-scifi-8-deep-time) |
 | 10 | Comets and Asteroids: The Small Worlds of the Solar System (narration to 1:21:59, then quiet music) | `sleep-scifi-10-comets-and-asteroids-1h35.mp4` | 1:34:47 | 1099 MB | [release](https://github.com/giovcristiano/video-assets/releases/tag/sleep-scifi-10-comets) |
+| 11 | The Giant Planets: Jupiter, Saturn, Uranus and Neptune (narration to 1:28:33, then quiet music) | `sleep-scifi-11-the-giant-planets-1h41.mp4` | 1:41:23 | 1212 MB | [release](https://github.com/giovcristiano/video-assets/releases/tag/sleep-scifi-11-giants) |
 
 Titles, description, tags, chapters, captions, the pinned comment and both thumbnails for each video are in the channel kit (`upload_kit/journey-through-the-solar-system/`, `upload_kit/a-journey-to-the-black-holes/` and `upload_kit/a-journey-to-the-edge-of-the-universe/`) and on the upload kit page. The Solar System captions and chapters changed with v2: use the new ones.
 
@@ -45,3 +46,4 @@ Titles, description, tags, chapters, captions, the pinned comment and both thumb
 - `sleep-scifi-9-mars-the-red-planet-1h29.mp4` (GitHub Release asset): `917f9ac52b6856917b2b6587c7c8ed2b12b3abb2884b891be58fbc123efb93d0` (1,095,383,550 bytes)
 - `sleep-scifi-8-deep-time-the-story-of-the-earth-1h48.mp4` (GitHub Release asset): `abf79e17c50e7206e0a03754daa23c30ce7ee77f863518b341a365ecc7c54617` (1,416,529,911 bytes)
 - `sleep-scifi-10-comets-and-asteroids-1h35.mp4` (GitHub Release asset): `d1c2e390ed11aa3cdccb744e9997b50f19fe9f3dee10a3c7ba058123b0554bd5` (1,099,290,657 bytes)
+- `sleep-scifi-11-the-giant-planets-1h41.mp4` (GitHub Release asset): `91cbe0fd01e4b1b90bc4fd258655f641813e8f6f466a18c36161bf6f81ee6bf8` (1,212,070,576 bytes)
