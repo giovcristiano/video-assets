@@ -27,6 +27,7 @@ const GF = 'Lilita One', BF = 'Montserrat', INK = '#0b1322';
 const back = x => { x = clamp(x); const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * Math.pow(x - 1, 3) + c1 * Math.pow(x - 1, 2); };
 const pop = (t, at, d = .38) => t < at ? 0 : back(seg(t, at, at + d));
 const fin = (t, at, d = .4) => ({opacity: seg(t, at, at + d)});
+const fin0 = (t, at) => at <= .02 ? {} : {opacity: seg(t, at, at + .25)};   // a device that opens its scene is simply there: no dip to black at the cut
 const fmt = (v, dec = 0) => dec ? v.toLocaleString('en-US', {minimumFractionDigits: dec, maximumFractionDigits: dec}) : Math.round(v).toLocaleString('en-US');
 const typed = (txt, t, at, dur) => String(txt).slice(0, Math.floor(clamp((t - at) / Math.max(.01, dur)) * String(txt).length));
 const sp = k => staticFile(`a/sp/${k}.png`);
@@ -103,7 +104,7 @@ const HpBar = ({w = 150, frac = 1, text, side}) => <div style={{width: w, height
   <div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: `${clamp(frac) * 100}%`, background: side === 'b' ? 'linear-gradient(180deg, #7fd0ff 0%, #2b86e6 100%)' : 'linear-gradient(180deg, #ff9a8a 0%, #e03a2e 100%)', boxShadow: 'inset 0 4px 0 rgba(255,255,255,.4)'}}/>
   <G s={22} o={4} style={{position: 'absolute', left: 0, right: 0, top: 1, textAlign: 'center'}}>{text}</G></div>;
 const CrArena = ({t, c, sd = 10, at: at0, arena = 'ar_classic', zoom = [1, 1.05], dim = 0, tw = {}, towersAt, noTowers, drops = [], clock, elixir, hand, next, banner = [], tips = [], crowns, big, names, hud = true, cap, shift = [0, 0]}) => {
-  const at = A(c, at0, 0); if (t < at) return null; const o = seg(t, at, at + .4); const [asp, fl, fr, ft, fb] = ARENAS[arena] || ARENAS.ar_classic; const W = 1640, H = W * asp; const z = lerp(zoom[0], zoom[1], clamp((t - at) / Math.max(1, sd - at)));
+  const at = A(c, at0, 0); if (t < at) return null; const o = at <= .02 ? 1 : seg(t, at, at + .3); const [asp, fl, fr, ft, fb] = ARENAS[arena] || ARENAS.ar_classic; const W = 1640, H = W * asp; const z = lerp(zoom[0], zoom[1], clamp((t - at) / Math.max(1, sd - at)));
   const px = u => W * (fl + u * (fr - fl)), py = v => H * (ft + v * (fb - ft)); const cxp = px(.5), cyp = py(.5); const ta = A(c, towersAt, at);
   const stand = {transformOrigin: '50% 100%', transform: `rotateX(${-TILT}deg)`};
   const Tower = ({id}) => { const side = id[0], king = id[1] === 'k'; const e = tw[id] || {}; const [u, v] = PADS[id]; const k = pop(t, A(c, e.at, ta) + (side === 'r' ? 0 : .12) + (king ? .1 : 0), .5); if (k <= 0) return null; const fall = e.fallAt != null ? A(c, e.fallAt) : null; const gone = fall != null && t >= fall; const fk = fall != null ? seg(t, fall, fall + .55) : 0;
@@ -165,7 +166,7 @@ const CrArena = ({t, c, sd = 10, at: at0, arena = 'ar_classic', zoom = [1, 1.05]
 
 // ---- the battle deck
 const CrDeck = ({t, c, at: at0, z: zz, cy: cyy, title = 'Battle Deck', cards = [], cols = 4, tone = 'blue', foot, footAt, big, w = 200, avg, sub, subAt, gap = 44, y = 0}) => { const at = A(c, at0, 0); if (t < at) return null; const k = pop(t, at, .45); const rows = Math.ceil(cards.length / cols); const ch = w * 1.24 + (cards.some(x => x.name) ? w * .34 : 0); const pw = Math.max(cols * w + (cols - 1) * gap + 230, 26 * Math.max((foot || '').length, (sub || '').length) + 120), phh = rows * ch + (rows - 1) * 34 + 230 + (foot ? 80 : 0);
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.5, 1720 / pw, 1000 / phh))} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.5, 1720 / pw, 1000 / phh))} cy={cyy ?? (540)}>
     <Panel w={pw} h={phh} title={title} k={k} tone={tone} plain y={(1080 - phh) / 2 + y}>
       <div style={{position: 'absolute', left: 60, right: 60, top: 40, display: 'flex', flexWrap: 'wrap', columnGap: gap, rowGap: 34, justifyContent: 'center'}}>{cards.map((cd, i) => { const a = A(c, cd.at, at + .2 + i * .07); const kk = pop(t, a, .4); const dm = cd.dimAt != null ? seg(t, A(c, cd.dimAt), A(c, cd.dimAt) + .3) : 0; const gl = cd.glowAt != null ? seg(t, A(c, cd.glowAt), A(c, cd.glowAt) + .3) : 0;
         return <div key={i} style={{width: w, height: ch, transform: `scale(${lerp(.4, 1, kk) * (1 + gl * .08)}) rotate(${(1 - kk) * 12}deg)`, opacity: clamp(kk * 2)}}><Card k={cd.k} w={w} cost={cd.cost} rar={cd.rar} lvl={cd.lvl} name={cd.name} dim={dm} glow={gl} tag={cd.tag && t >= A(c, cd.tagAt, a) ? cd.tag : null}/></div>; })}</div>
@@ -175,7 +176,7 @@ const CrDeck = ({t, c, at: at0, z: zz, cy: cyy, title = 'Battle Deck', cards = [
 
 // ---- ten drops, or one long bar
 const CrElixir = ({t, c, at: at0, z: zz, cy: cyy, title, titleAt, n = 10, marks = [], bar, tone = 'purple', foot, footAt, big, labels = []}) => { const at = A(c, at0, 0); if (t < at) return null; const S_ = 132;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1.2)} cy={cyy ?? (505)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1.2)} cy={cyy ?? (505)}>
     {title && <div style={{position: 'absolute', left: 0, width: 1920, top: bar ? 200 : 150, display: 'flex', justifyContent: 'center', ...fin(t, A(c, titleAt, at + .1))}}><G s={64}>{title}</G></div>}
     {!bar && <div style={{position: 'absolute', left: 0, width: 1920, top: 380, display: 'flex', justifyContent: 'center', gap: 26}}>{Array.from({length: n}, (_, i) => { const m = marks.find(q => i >= q.from && i <= q.to && t >= A(c, q.at) + (i - q.from) * (q.per ?? .12)); const kk = pop(t, at + .2 + i * .06, .4); const ma = m ? A(c, m.at) + (i - m.from) * (m.per ?? .12) : 0; const mk = m ? seg(t, ma, ma + .3) : 0; const dead = m && m.kind === 'x';
       return <div key={i} style={{position: 'relative', transform: `scale(${lerp(.3, 1, kk) * (m && !dead ? 1 + .18 * mk : 1)}) translateY(${dead ? mk * 26 : m ? -mk * 20 : 0}px)`, opacity: clamp(kk * 2)}}><Drop s={S_} c={dead ? 'grey' : m && m.kind === 'gold' ? 'gold' : 'pink'} n={i + 1}/>
@@ -194,7 +195,7 @@ const CrElixir = ({t, c, at: at0, z: zz, cy: cyy, title, titleAt, n = 10, marks 
 // ---- chests
 const tick = (secs, t, a, speed) => { const s = Math.max(0, secs - Math.max(0, t - a) * speed); const h = Math.floor(s / 3600), m = Math.floor((s % 3600) / 60), x = Math.floor(s % 60); return h > 0 ? `${h}h ${String(m).padStart(2, '0')}m` : `${m}m ${String(x).padStart(2, '0')}s`; };
 const CrChest = ({t, c, at: at0, z: zz, cy: cyy, title, titleAt, slots, one, tone = 'blue', foot, footAt, big, gem}) => { const at = A(c, at0, 0); if (t < at) return null;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (one ? 1.16 : 1.13)} cy={cyy ?? (one ? 475 : 560)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (one ? 1.16 : 1.13)} cy={cyy ?? (one ? 475 : 560)}>
     {title && <div style={{position: 'absolute', left: 0, width: 1920, top: one ? 70 : 130, display: 'flex', justifyContent: 'center', ...fin(t, A(c, titleAt, at + .1))}}><G s={one ? 60 : 68}>{title}</G></div>}
     {slots && <div style={{position: 'absolute', left: 0, width: 1920, top: 300, display: 'flex', justifyContent: 'center', gap: 36}}>{slots.map((s, i) => { const a = A(c, s.at, at + .2 + i * .12); const kk = pop(t, a, .45); const empty = !s.k || t < a; const oa = s.openAt != null ? A(c, s.openAt) : null; const opened = oa != null && t >= oa; const wob = !empty && !opened && s.run ? Math.sin(t * 5 + i) * 2 : 0;
       return <div key={i} style={{width: 380, height: 470, borderRadius: 30, background: INK, position: 'relative', boxShadow: '0 24px 50px rgba(0,0,0,.45)'}}><div style={{position: 'absolute', inset: 6, borderRadius: 25, background: empty ? 'linear-gradient(180deg, #1d4f9c 0%, #133a78 100%)' : 'linear-gradient(180deg, #58a8f6 0%, #2a6fd6 100%)', boxShadow: 'inset 0 4px 0 rgba(255,255,255,.3), inset 0 -8px 0 rgba(0,0,0,.25)'}}/>
@@ -215,7 +216,7 @@ const CrChest = ({t, c, at: at0, z: zz, cy: cyy, title, titleAt, slots, one, ton
 
 // ---- the result screen
 const CrResult = ({t, c, at: at0, z: zz, cy: cyy, win = true, title, crowns = [], labels = [], rows = [], who, sub, subAt, top, tone, out: out0}) => { const at = A(c, at0, 0); if (t < at) return null; const out = out0 != null ? 1 - seg(t, A(c, out0), A(c, out0) + .3) : 1; if (out <= 0) return null; const k = pop(t, at + .1, .5); const n = Math.max(3, crowns.length);
-  return <AbsoluteFill style={{opacity: seg(t, at, at + .3) * out}}><MenuBg t={t} tone={tone ?? (win ? 'blue' : 'red')}/><Fit z={zz ?? (1.12)} cy={cyy ?? (500)}>
+  return <AbsoluteFill style={{opacity: (at <= .02 ? 1 : seg(t, at, at + .25)) * out}}><MenuBg t={t} tone={tone ?? (win ? 'blue' : 'red')}/><Fit z={zz ?? (1.12)} cy={cyy ?? (500)}>
     <AbsoluteFill style={{background: win ? 'linear-gradient(180deg, rgba(190,40,40,.5) 0%, rgba(190,40,40,0) 34%)' : 'linear-gradient(0deg, rgba(40,90,200,.5) 0%, rgba(40,90,200,0) 34%)'}}/>
     {top && <div style={{position: 'absolute', left: 0, width: 1920, top: 70, display: 'flex', justifyContent: 'center', ...fin(t, at + .2)}}><G s={48} c="#ffe98a">{top}</G></div>}
     <div style={{position: 'absolute', left: 0, width: 1920, top: 300, display: 'flex', justifyContent: 'center', gap: 70}}>{Array.from({length: n}, (_, i) => { const ca = crowns[i] != null ? A(c, crowns[i]) : null; const on = ca != null && t >= ca; const kk = on ? pop(t, ca, .5) : 0; const lb = labels[i];
@@ -233,7 +234,7 @@ const CrResult = ({t, c, at: at0, z: zz, cy: cyy, win = true, title, crowns = []
 const CrRoad = ({t, c, at: at0, z: zz, cy: cyy, title, stops = [], go = [], f0 = 0, travel = 1.2, tone = 'blue', step = 520, sz = 430, foot, footAt, big}) => { const at = A(c, at0, 0); if (t < at) return null; let f = f0; let prev = f0;
   for (const g of go) { const a = A(c, g.at); if (t >= a) { f = lerp(prev, g.i, eio(seg(t, a, a + (g.d ?? travel)))); prev = g.i; } }
   const camx = 960 - f * step; const baseY = 650;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1)} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1)} cy={cyy ?? (540)}>
     {title && <div style={{position: 'absolute', left: 0, width: 1920, top: 70, display: 'flex', justifyContent: 'center', ...fin(t, at + .1)}}><G s={62}>{title}</G></div>}
     <div style={{position: 'absolute', left: camx - step, top: baseY + 60, width: (stops.length + 1) * step, height: 46, borderRadius: 23, background: 'rgba(8,14,26,.55)', border: `4px solid ${INK}`}}><div style={{position: 'absolute', left: 0, top: 0, bottom: 0, width: step + f * step, borderRadius: 20, background: 'linear-gradient(180deg, #ffe98a 0%, #ffc21f 55%, #e08a06 100%)', boxShadow: 'inset 0 6px 0 rgba(255,255,255,.5)'}}/></div>
     {stops.map((s, i) => { const x = camx + i * step; if (x < -400 || x > 2320) return null; const a = A(c, s.at, at + .15 + i * .05); const kk = pop(t, a, .45); const on = f >= i - .15; const cur = Math.abs(f - i) < .5; const w = s.w ?? sz;
@@ -250,7 +251,7 @@ const CrRoad = ({t, c, at: at0, z: zz, cy: cyy, title, stops = [], go = [], f0 =
 
 // ---- the shop
 const CrShop = ({t, c, at: at0, z: zz, cy: cyy, title = 'Shop', items = [], tone = 'blue', foot, footAt, big, iw = 400, ih = 560, top}) => { const at = A(c, at0, 0); if (t < at) return null;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.25, 1780 / (items.length * iw + (items.length - 1) * 44)))} cy={cyy ?? (490)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.25, 1780 / (items.length * iw + (items.length - 1) * 44)))} cy={cyy ?? (490)}>
     <div style={{position: 'absolute', left: 0, width: 1920, top: 70, display: 'flex', flexDirection: 'column', alignItems: 'center', ...fin(t, at + .1)}}><G s={66}>{title}</G>{top && <G s={36} c="#ffe98a">{top}</G>}</div>
     <div style={{position: 'absolute', left: 0, width: 1920, top: 220, display: 'flex', justifyContent: 'center', gap: 44}}>{items.map((it, i) => { const a = A(c, it.at, at + .2 + i * .12); const kk = pop(t, a, .45); if (kk <= 0) return <div key={i} style={{width: iw, height: ih}}/>; const pa = it.pressAt != null ? A(c, it.pressAt) : null; const sold = pa != null && t >= pa + .15; const x = it.strikeAt != null && t >= A(c, it.strikeAt);
       return <div key={i} style={{width: iw, height: ih, borderRadius: 30, background: INK, position: 'relative', transform: `scale(${lerp(.4, 1, kk)})`, opacity: clamp(kk * 2), boxShadow: '0 24px 50px rgba(0,0,0,.45)', filter: x ? 'grayscale(.9) brightness(.6)' : 'none'}}>
@@ -266,7 +267,7 @@ const CrShop = ({t, c, at: at0, z: zz, cy: cyy, title = 'Shop', items = [], tone
 
 // ---- Pass Royale
 const CrPass = ({t, c, at: at0, z: zz, cy: cyy, title = 'Pass Royale', lanes = [], n = 9, tone = 'purple', foot, footAt, big, count, top}) => { const at = A(c, at0, 0); if (t < at) return null; const lh = lanes.length > 1 ? 196 : 250; const y0 = 540 - (lanes.length * lh + (lanes.length - 1) * 22) / 2 + 40;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1)} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1)} cy={cyy ?? (540)}>
     <div style={{position: 'absolute', left: 0, width: 1920, top: 54, display: 'flex', flexDirection: 'column', alignItems: 'center', ...fin(t, at + .1)}}><G s={66}>{title}</G>{top && <G s={36} c="#ffe98a">{top}</G>}</div>
     {lanes.map((l, li) => { const a = A(c, l.at, at + .2 + li * .2); const kk = pop(t, a, .45); if (kk <= 0) return null; const ra = A(c, l.fillAt, a + .3); const x = l.strikeAt != null ? seg(t, A(c, l.strikeAt), A(c, l.strikeAt) + .3) : 0; const cc = l.c === 'gold' ? ['#ffe27a', '#e09a12'] : l.c === 'diamond' ? ['#9df0ff', '#b56bff'] : ['#8fd0ff', '#2b7fd6'];
       return <div key={li} style={{position: 'absolute', left: 90, top: y0 + li * (lh + 22), width: 1740, height: lh, borderRadius: 28, background: INK, transform: `translateX(${(1 - kk) * -200}px)`, opacity: clamp(kk * 2)}}>
@@ -285,7 +286,7 @@ const CrPass = ({t, c, at: at0, z: zz, cy: cyy, title = 'Pass Royale', lanes = [
 
 // ---- emote bubbles (over whatever is behind, or over the menu backdrop)
 const CrEmote = ({t, c, at: at0, items = [], bg, tone = 'blue', title, titleAt, veil}) => { const at = A(c, at0, 0); if (t < at) return null;
-  return <AbsoluteFill style={fin(t, at, .3)}>{bg && <MenuBg t={t} tone={tone}/>}{veil && <AbsoluteFill style={{background: `rgba(6,10,20,${veil})`}}/>}
+  return <AbsoluteFill style={fin0(t, at)}>{bg && <MenuBg t={t} tone={tone}/>}{veil && <AbsoluteFill style={{background: `rgba(6,10,20,${veil})`}}/>}
     {title && <div style={{position: 'absolute', left: 0, width: 1920, top: 70, display: 'flex', justifyContent: 'center', ...fin(t, A(c, titleAt, at + .1))}}><G s={62}>{title}</G></div>}
     {items.map((it, i) => { const a = A(c, it.at, at + .2 + i * .3); if (t < a) return null; const out = it.out != null ? 1 - seg(t, A(c, it.out), A(c, it.out) + .25) : 1; if (out <= 0) return null; const kk = pop(t, a, .4); const s = it.s ?? 260; const wig = Math.sin((t - a) * 7) * 3 * (1 - seg(t, a, a + 1.5));
       return <div key={i} style={{position: 'absolute', left: it.x, top: it.y, transform: `scale(${lerp(.2, 1, kk)}) rotate(${wig}deg)`, transformOrigin: it.right ? '100% 100%' : '0 100%', opacity: out, display: 'flex', flexDirection: it.right ? 'row-reverse' : 'row', alignItems: 'flex-end', gap: 0}}>
@@ -299,7 +300,7 @@ const CrEmote = ({t, c, at: at0, items = [], bg, tone = 'blue', title, titleAt, 
 const CrCard = ({t, c, at: at0, z: zz, cy: cyy, card: k, name, rar = 'c', cost, lvls = [], lvl, stats = [], btn, tone = 'blue', note, noteAt, kind, big, swap = [], x = 0, sub, subAt, cap, capAt}) => { const at = A(c, at0, 0); if (t < at) return null; const kk = pop(t, at + .1, .5);
   let L = lvl, la = at, key = k, rr = rar; for (const s of lvls) if (t >= A(c, s.at)) { L = s.lvl; la = A(c, s.at); } for (const s of swap) if (t >= A(c, s.at)) { key = s.k; rr = s.rar ?? rr; la = Math.max(la, A(c, s.at)); }
   const bump = 1 + .16 * (1 - seg(t, la, la + .35)) * (la > at ? 1 : 0);
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1.15)} cy={cyy ?? (572)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1.15)} cy={cyy ?? (572)}>
     <div style={{position: 'absolute', left: 250 + x, top: 190, width: 480, transform: `scale(${lerp(.4, 1, kk) * bump})`, opacity: clamp(kk * 2)}}>
       <div style={{position: 'absolute', left: 240, top: 300}}><Rays t={t} s={900} o={la > at ? .3 + .5 * (1 - seg(t, la, la + .8)) : .22}/></div>
       <Card k={key} w={480} cost={cost} rar={rr} lvl={L != null ? `Level ${L}` : null} glow={la > at ? 1 - seg(t, la, la + .8) : 0}/></div>
@@ -319,7 +320,7 @@ const CrCard = ({t, c, at: at0, z: zz, cy: cyy, card: k, name, rar = 'c', cost, 
 
 // ---- clan chat
 const CrChat = ({t, c, at: at0, z: zz, cy: cyy, clan = 'Clan', info, msgs = [], tone = 'blue', badge = 's_lg4', big, w = 1100, foot, footAt}) => { const at = A(c, at0, 0); if (t < at) return null; const k = pop(t, at, .45); const shown = msgs.filter(m => t >= A(c, m.at, at)); const H_ = 190 + Math.min(5, msgs.length) * 118;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.35, 900 / H_))} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.35, 900 / H_))} cy={cyy ?? (540)}>
     <Panel w={w} h={H_} k={k} tone={tone} x={big ? 120 : undefined} title={null}>
       <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 120, background: 'linear-gradient(180deg, #3d8bea 0%, #2a6fd6 100%)', display: 'flex', alignItems: 'center', padding: '0 28px', gap: 22, borderBottom: `4px solid ${INK}`}}><Sp k={badge} w={84}/><div><G s={46}>{clan}</G>{info && <P s={24}>{info}</P>}</div></div>
       <div style={{position: 'absolute', left: 24, right: 24, top: 140, bottom: 20, display: 'flex', flexDirection: 'column', justifyContent: 'center', gap: 22}}>{shown.slice(-5).map((m, i) => { const a = A(c, m.at, at); const mk = pop(t, a, .35);
@@ -333,7 +334,7 @@ const CrChat = ({t, c, at: at0, z: zz, cy: cyy, clan = 'Clan', info, msgs = [], 
 
 // ---- a leaderboard
 const CrBoard = ({t, c, at: at0, z: zz, cy: cyy, title, rows = [], tone = 'blue', w = 1300, rh = 108, foot, footAt, big, top, x}) => { const at = A(c, at0, 0); if (t < at) return null; const k = pop(t, at, .45); const H_ = rows.length * (rh + 12) + 150 + (foot ? 70 : 0);
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.5, 1720 / w, 960 / (H_ + 100)))} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (Math.min(1.5, 1720 / w, 960 / (H_ + 100)))} cy={cyy ?? (540)}>
     {top && <div style={{position: 'absolute', left: 0, width: 1920, top: (1080 - H_) / 2 - 76, display: 'flex', justifyContent: 'center', ...fin(t, at + .1)}}><G s={44} c="#ffe98a">{top}</G></div>}
     <Panel w={w} h={H_} title={title} k={k} tone={tone} plain x={x}>
       <div style={{position: 'absolute', left: 18, right: 18, top: 12}}>{rows.map((r, i) => { const a = A(c, r.at, at + .25 + i * .12); const rk = pop(t, a, .35); const hl = r.hl != null && t >= A(c, r.hl, a); const x_ = r.strike != null ? seg(t, A(c, r.strike), A(c, r.strike) + .3) : 0; const dm = r.dimAt != null && t >= A(c, r.dimAt);
@@ -356,7 +357,7 @@ const CrVs = ({t, c, at: at0, z: zz, cy: cyy, search, foundAt, left = {}, right 
         {(e.val != null || e.to != null) && t >= va && <div style={{transform: `scale(${pop(t, va)})`}}><G s={e.vs ?? 120}>{num({...e, at: va}, t, c)}</G></div>}
         {e.note && t >= A(c, e.noteAt, va + .5) && <G s={36} style={{textAlign: 'center', ...fin(t, A(c, e.noteAt, va + .5))}}>{e.note}</G>}</div>
       {won && <div style={{position: 'absolute', left: 0, right: 0, top: -70, display: 'flex', justifyContent: 'center', transform: `scale(${pop(t, wa)})`}}><Sp k="s_crown" w={150}/></div>}</div>; };
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1.07)} cy={cyy ?? (505)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1.07)} cy={cyy ?? (505)}>
     {title && <div style={{position: 'absolute', left: 0, width: 1920, top: 80, display: 'flex', justifyContent: 'center', ...fin(t, at + .1)}}><G s={62}>{title}</G></div>}
     {search && !found && <div style={{position: 'absolute', left: 0, width: 1920, top: 420, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 30}}><div style={{width: 150, height: 150, borderRadius: '50%', border: '16px solid rgba(255,255,255,.2)', borderTopColor: '#ffe98a', transform: `rotate(${t * 360}deg)`}}/><G s={60}>{search}{'.'.repeat(1 + Math.floor(t * 3) % 3)}</G></div>}
     {found && <><Side e={left} side="l"/><Side e={right} side="r"/><div style={{position: 'absolute', left: 0, width: 1920, top: 440, display: 'flex', justifyContent: 'center', transform: `scale(${pop(t, fa + .2, .5) * 1})`}}><div style={{width: 190, height: 190, borderRadius: '50%', background: 'radial-gradient(circle at 35% 30%, #fff3a8 0%, #ffcf2e 50%, #d98a06 100%)', border: `7px solid ${INK}`, display: 'flex', alignItems: 'center', justifyContent: 'center', boxShadow: '0 16px 30px rgba(0,0,0,.5)'}}><G s={96}>VS</G></div></div></>}
@@ -365,7 +366,7 @@ const CrVs = ({t, c, at: at0, z: zz, cy: cyy, search, foundAt, left = {}, right 
 
 // ---- towers in a row with health bars
 const CrTowers = ({t, c, at: at0, z: zz, cy: cyy, title, top, items = [], tone = 'blue', H = 420, foot, footAt, big, bw = 120}) => { const at = A(c, at0, 0); if (t < at) return null; const n = items.length; const step = n <= 3 ? 560 : Math.min(250, 1640 / n); const x0 = 960 - (n - 1) * step / 2; const base = 880;
-  return <AbsoluteFill style={fin(t, at, .3)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1)} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={fin0(t, at)}><MenuBg t={t} tone={tone}/><Fit z={zz ?? (1)} cy={cyy ?? (540)}>
     <div style={{position: 'absolute', left: 0, width: 1920, top: 60, display: 'flex', flexDirection: 'column', alignItems: 'center', ...fin(t, at + .1)}}>{title && <G s={62}>{title}</G>}{top && <G s={36} c="#ffe98a">{top}</G>}</div>
     {items.map((it, i) => { const a = A(c, it.at, at + .3 + i * .1); const kk = pop(t, a, .45); if (kk <= 0) return null; const fr = (it.frac ?? 1) * eo(seg(t, a + .1, a + .1 + (it.dur ?? .9))); const h = Math.max(8, H * fr); const col = it.c === 'red' ? ['#ff9a8a', '#e03a2e'] : it.c === 'gold' ? ['#ffe98a', '#f0a51a'] : it.c === 'grey' ? ['#c9d2e0', '#7c8798'] : ['#7fd0ff', '#2b86e6']; const hl = it.hl != null && t >= A(c, it.hl, a);
       return <div key={i} style={{position: 'absolute', left: x0 + i * step - step / 2, top: 0, width: step, height: 1080}}>
@@ -378,7 +379,7 @@ const CrTowers = ({t, c, at: at0, z: zz, cy: cyy, title, top, items = [], tone =
 
 // ---- a phone held upright, a real loading screen in it
 const CrPhone = ({t, c, at: at0, z: zz, cy: cyy, src, pos = '50% 40%', x = 560, tone = 'dark', chips = [], title, sub, subAt, titleAt, bar, bg = true, lines = [], out: out0}) => { const at = A(c, at0, 0); if (t < at) return null; const out = out0 != null ? 1 - seg(t, A(c, out0), A(c, out0) + .3) : 1; if (out <= 0) return null; const k = pop(t, at + .05, .55); const W_ = 440, H_ = 900;
-  return <AbsoluteFill style={{opacity: seg(t, at, at + .3) * out}}>{bg && <MenuBg t={t} tone={tone}/>}<Fit z={zz ?? (1.08)} cy={cyy ?? (540)}>
+  return <AbsoluteFill style={{opacity: (at <= .02 ? 1 : seg(t, at, at + .25)) * out}}>{bg && <MenuBg t={t} tone={tone}/>}<Fit z={zz ?? (1.08)} cy={cyy ?? (540)}>
     <div style={{position: 'absolute', left: x - W_ / 2, top: 90, width: W_, height: H_, borderRadius: 62, background: '#0c0e12', boxShadow: '0 50px 110px rgba(0,0,0,.65), inset 0 0 0 3px #3a3f4a, inset 0 0 0 7px #15171c', transform: `translateY(${(1 - k) * 120}px) rotate(${lerp(-7, -2, clamp(k)) + Math.sin(t * .6) * .6}deg)`, opacity: clamp(k * 2)}}>
       <div style={{position: 'absolute', left: 16, top: 16, right: 16, bottom: 16, borderRadius: 48, overflow: 'hidden', background: '#000'}}><Img src={ph(src)} style={{width: '100%', height: '100%', objectFit: 'cover', objectPosition: pos, transform: `scale(${lerp(1.02, 1.1, clamp((t - at) / 10))})`}}/>
         {bar && <div style={{position: 'absolute', left: 40, right: 40, bottom: 60, height: 26, borderRadius: 13, background: 'rgba(8,14,26,.8)', border: '3px solid #0b1322', overflow: 'hidden'}}><div style={{width: `${seg(t, A(c, bar.at, at + .4), A(c, bar.at, at + .4) + (bar.d ?? 2.4)) * 100}%`, height: '100%', background: 'linear-gradient(180deg, #ffe98a 0%, #f0a51a 100%)'}}/></div>}</div>

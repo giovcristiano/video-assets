@@ -15,6 +15,7 @@ def E(lid, off=0.): return ('E_' + lid, off)
 MISSING = set()
 def P(src, at=0, out=None, **kw):
     if not os.path.exists(f'{ROOT}/rm/public/a/photos/{src}.jpg'): MISSING.add(src); src = 'ka_evergreen'
+    kw.setdefault('fade', .01 if at == 0 else .35)      # the scene's first picture is simply there; a later one dissolves over what was on screen
     e = ph(src, at, **kw)
     if out is not None: e['out'] = out
     return e

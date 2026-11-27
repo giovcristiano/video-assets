@@ -15,6 +15,7 @@ def E(lid, off=0.): return ('E_' + lid, off)
 MISSING = set()
 def P(src, at=0, out=None, **kw):
     if not os.path.exists(f'{ROOT}/rm/public/a/photos/{src}.jpg'): MISSING.add(src); src = 'ka_evergreen'
+    kw.setdefault('fade', .01 if at == 0 else .35)      # the scene's first picture is simply there; a later one dissolves over what was on screen
     e = ph(src, at, **kw)
     if out is not None: e['out'] = out
     return e
@@ -298,7 +299,7 @@ P7 = [
    els=[P('ka_archer', 0), P('ka_ram', ['viral', -.6]), P('ka_gbarrel', ['sped', -.5]),
         Z('cr_road', at=['three', -.5], title='The team sped up', tone='purple', f0=0, go=[{'at': ['month', -.2], 'i': 1}, {'at': ['sev', -.2], 'i': 2}], stops=[{'card': 's_e_skel', 'rar': 'evo', 'label': '2022', 'sub': 'Three new things in a year'}, {'card': 's_e_fire', 'rar': 'evo', 'label': 'Then', 'sub': 'One a month'}, {'card': 's_e_rgiant', 'rar': 'evo', 'label': 'And then', 'sub': 'Several a month'}])]),
  B('pc', ['p7_09'], cues={'oct': 'October 2023', 'pc': 'PC'},
-   els=[P('gamescom25', 0), P('gplaybooth', ['pc', .3], label='October 2023', sub='On PC, through Google Play Games', labAt=['pc', .5])]),
+   els=[P('pcsetup', 0), P('gplaybooth', ['pc', .3], label='October 2023', sub='On PC, through Google Play Games', labAt=['pc', .5])]),
  B('lucky', ['p7_09b'], cues={'mar': 'March 2024', 'ld': 'lucky drops', 'daily': 'daily play'},
    els=[Z('cr_chest', at=0, title='March 2024: lucky drops', slots=[{'k': 's_ld1', 'name': 'Lucky drop', 'time': 'Daily play', 'at': ['ld', -.3], 'openAt': ['daily', -.2], 'done': 'A random reward'}, {'k': 's_ld3', 'name': 'Lucky drop', 'time': 'Daily play', 'at': ['ld', -.1], 'openAt': ['daily', 0], 'done': 'A random reward'}])]),
  B('gqj', ['p7_10'], cues={'not': 'Not everything', 'june': 'June 2024', 'gqj': 'Goblin Queen', 'dip': 'a dip'},
@@ -325,7 +326,7 @@ P8 = [
  B('shopgone', ['p8_06'], cues={'shop': 'season shop', 'aim': 'stated aim', 'bar': 'every barrier', 'rew': 'a reward'},
    els=[Z('cr_shop', at=0, title='The season shop', iw=480, ih=560, items=[{'name': 'Season Shop', 'sp': 's_shop', 'sw': 260, 'price': 'Removed', 'bc': 'red', 'at': .2, 'strikeAt': ['shop', .5]}], foot='Stated aim: no barrier between a player and a reward', footAt=['aim', -.3])]),
  B('stream', ['p8_07', 'p8_08'], cues={'apr': 'late April', 'tw': 'Twitch', 'j': 'Jynxzi', 'shoot': 'shooting game', 'joke': 'as a joke', 'n': '40,000', 'other': 'Other big'},
-   els=[P('twitchcon', 0), P('twitchcon2', ['shoot', -.3]),
+   els=[P('twitchbooth', 0), P('r6', ['shoot', -.3], what='Rainbow Six Siege at Gamescom, 2019'),
         Z('cr_board', at=['joke', -.6], title='Twitch, from late April 2025', w=1300, rows=[{'sp': 's_em_phone', 'name': 'A streamer famous for a shooting game', 'sub': 'Begins playing Clash Royale. By one account, as a joke', 's': 38, 'at': ['joke', -.4]}, {'sp': 's_em_cheer', 'name': 'Viewers at a time', 'val': 'About 40,000', 'at': ['n', -.4], 'hl': ['n', 0]}, {'sp': 's_em_clap', 'name': 'Other big streamers', 'val': 'Followed', 'at': ['other', -.2]}])]),
  B('may', ['p8_09'], cues={'may': 'In May', 'p': '66 percent', 'n': '40 million'},
    els=[Z('cr_chest', at=0, title='May 2025', one={'k': 's_ld4', 'at': .1, 'shakeAt': .3, 'openAt': ['p', -.3], 'w': 380, 'y': 170, 'items': [{'top': 'In one month', 'text': 'Up 66%', 's': 110, 'c': 'purple'}, {'top': 'Player spending', 'text': 'About $40M', 's': 110, 'c': 'gold', 'at': ['n', -.4]}]})]),
@@ -366,7 +367,7 @@ P9 = [
    els=[P('hq5', 0), P('p_paananen11', ['ip', -.2], pos='50% 28%', label='Ilkka Paananen', sub='10 February 2026: his yearly letter', labAt=['ip', 0]),
         Z('cr_board', at=['hist', -.5], title='The letter', top='10 February 2026', w=1300, rows=[{'icon': 'crown', 'name': 'A historic year for Clash Royale', 'at': ['hist', -.3]}, {'icon': 'trophy', 'name': 'Now declining from its peak', 'c': 'red', 'at': ['dec', -.3]}, {'sp': 's_em_clap', 'name': 'Credit: the team', 'at': ['team', -.2]}, {'sp': 's_em_phone', 'name': 'Credit: the streamers', 'at': ['str', -.6], 'strike': ['str', 0], 'val': 'None', 'valAt': ['str', .2], 'vc': '#b02a20'}])]),
  B('spit', ['p9_08'], cues={'j': 'Jynxzi', 'spit': 'biggest spit', 'mb': 'MrBeast', 'only': 'only started'},
-   els=[P('twitchcon2', 0, b=.55), Z('cr_emote', at=.1, veil=.3, out=['mb', -.3], items=[{'k': 's_em_scream', 'x': 150, 'y': 330, 's': 270, 'name': 'The streamer', 'text': '"Probably the biggest spit in the face\nI\'ve ever seen"', 'ts': 52, 'tw': 1100, 'at': ['spit', -.5]}]),
+   els=[P('twitchbooth2', 0, b=.55), Z('cr_emote', at=.1, veil=.3, out=['mb', -.3], items=[{'k': 's_em_scream', 'x': 150, 'y': 330, 's': 270, 'name': 'The streamer', 'text': '"Probably the biggest spit in the face\nI\'ve ever seen"', 'ts': 52, 'tw': 1100, 'at': ['spit', -.5]}]),
         P('p_mrbeast', ['mb', -.3], what='MrBeast, 2022', label='MrBeast', sub='"I only started playing again because of you"', labAt=['mb', 0], subAt=['only', -.4])]),
  B('sorry', ['p9_09'], cues={'two': 'Two days', 'ap': 'apology', 'mis': 'my mistake', 'no': 'No one'},
    els=[P('p_paananen', 0, pos='50% 22%', b=.6), Z('cr_emote', at=.1, veil=.15, items=[{'k': 's_em_cry', 'x': 150, 'y': 420, 's': 250, 'name': 'Ilkka Paananen, 12 February 2026', 'text': '"That was my mistake.\nNo one else\'s."', 'ts': 60, 'tw': 900, 'typed': 2.4, 'at': ['mis', -.5]}])]),
