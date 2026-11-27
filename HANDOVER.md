@@ -79,3 +79,21 @@ Ideas already given to him are at the bottom of this page.
 
 ## Ideas Gio has already been given for later films
 Casino, airline, hotel (made: the Hampton Inn film), sandwich chain (made: the Subway film), cargo ship, private jet, NFL team, Costco, gas station, movie theater.
+
+## Films 7 to 10 (27 Nov 2026) and where films 11 to 12 stopped
+
+Made overnight in the gas-station style (business-specific animation about every 30 s, real photos between, no stat credits, music 25.5 LU under the voice): each film has `engine/<key>_script.py`, `<key>_draw.py` (+ `_draw2.py`), `<key>.py` (+ `_b.py`), `<key>_events.py`, `<key>/vo/marks.json`, `<key>/ph/list.tsv` + `notes.tsv` + `meta.json`, `docs/research_<key>.md`, captions in `docs/`.
+
+| Film | key | prefix | Length | Master (sha256) |
+|---|---|---|---|---|
+| The Economics of Owning a Movie Theater | cin | mv_ | 10:56.07 | 459d17f1a2cbcf89ccc0fb46d79429a302925ad05dba500bb5cf7029322696f7 |
+| The Economics of Owning a Casino | cas | cs_ | 10:42.14 | 51579ca3702bec127474d5c7dbc8850f0d1378bc5c1b122773ed70a6e1d5dba0 |
+| The Economics of Owning an Airline | air | al_ | 10:36.58 | 515fd33ef088bf78942ec4e3835d9252bf660046c507fa60a965470b09e93ecc |
+| The Economics of Owning an NFL Team | nfl | nf_ | 10:04.67 | 6927a787aa85aa1e8eed3d7a9411b3fbccb232eba7199c6da3dea47ad31a4873 |
+
+- **Masters are NOT on the masters branch yet.** GitHub refused the push: "This repository exceeded its LFS budget." They are in Gio's project folder on the Mac (`Desktop/FINALLY/nomicstube FINAL/`). Once the LFS budget is raised: copy them into a clone of `economics-of-x-masters`, `git add`, commit, push, and compare the LFS pointer's oid with the sha256 above.
+- **How they were built:** scripts, timelines and review by the lead session; photos sourced by one agent per film (`ph/cs.py`, `ph/dl.py`, `ph/sheet.py`, shared 7 s rate lock); drawings and scene list by one agent per film from `docs/SCENE_BRIEF.md`; the lead reviewed contact sheets and sent fixes. Rendered with `engine/film_render.sh <key>` (30 s pieces), mixed with `film_remix.py <key>`, captions `film_srt.py <key> <key>`.
+- **Engine paths are now `/tmp/nteco`**: make that a symlink to the repo on any machine (`ln -sfn <repo> /tmp/nteco`).
+- **Do not work inside `~/Desktop` on Gio's Mac.** It is iCloud-managed and the disk is nearly full: files are offloaded ("dataless") and reads time out, and the disk hit 100% twice. Work in `~/nt_work/` (clone there), keep big files off the Mac.
+- **Films 11 (Planet Fitness, key `gym`, prefix `gy_`) and 12 (Costco, key `cst`, prefix `co_`)**: research (`docs/research_gym.md`; the Costco research is only in the session transcript and summarised in `cst_script.py`) and scripts are written; the six gym takes are in `gym/trevor/`. Everything else stopped because the ElevenLabs account ran out of credits on 27 Nov 2026 (1,809,830 of 1,810,000 used; resets about 26 Dec 2026): the six Costco takes and all ten music beds failed. Music nodes already exist on flow `0UzxwJfjky8vUWX1VNwq` (ids in `music/gens_4films.txt`): re-run them when credits return, regenerate the Costco takes from `cst/vo/take*.txt`, then photos, scenes, render as for films 7 to 10.
+- Not done for films 7 to 10: upload kits and thumbnails, `docs/sources_<key>.md` in the published form (the research files hold every source), `music/tracks.json` entries (prompts are in this session's transcript; ids in `music/nodes_4films.txt` and `gens_4films.txt`), a human listen to the mixes.
