@@ -73,7 +73,7 @@ const ZShot = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) ret
 const ZWho = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const k = eo5(seg(t, at, at + .6)); const pw = e.pw ?? 400, phh = e.ph ?? 500; const na = A(c, e.nameAt, at + .25);
   return <AbsoluteFill style={{display: 'flex', flexDirection: 'row', alignItems: 'center', justifyContent: 'center', gap: 80, transform: `translate(${e.dx || 0}px, ${e.dy || 0}px)`}}>
     {e.photo && <div style={{width: pw, height: phh, borderRadius: e.round ? '50%' : 16, overflow: 'hidden', flexShrink: 0, position: 'relative', boxShadow: '0 50px 120px rgba(0,0,0,.7), 0 0 0 1px rgba(255,255,255,.1)', opacity: clamp(k * 1.4), transform: `translateY(${(1 - k) * 20}px)`}}>
-      <Img src={staticFile(`a/photos/${e.photo}.${e.ext || 'jpg'}`)} style={{width: pw, height: phh, objectFit: 'cover', objectPosition: e.pos || '50% 22%', transform: `scale(${lerp(1.03, 1.1, clamp((t - at) / 9))})`}}/>
+      <Img src={staticFile(`a/photos/${e.photo}.${e.ext || 'jpg'}`)} style={{width: pw, height: phh, objectFit: 'cover', objectPosition: e.pos || '50% 22%', transform: `scale(${lerp((e.zm || [1.03, 1.1])[0], (e.zm || [1.03, 1.1])[1], clamp((t - at) / 9))})`}}/>
       {e.note && <div style={{position: 'absolute', right: 10, bottom: 8}}><Tx s={14} c={'rgba(255,255,255,.7)'} style={{textShadow: '0 1px 6px rgba(0,0,0,.95)'}}>{e.note}</Tx></div>}</div>}
     <div style={{maxWidth: e.tw ?? 900}}>
       {e.top && <div style={fin(t, na - .1, .5)}><Tx s={30} c={TH.dim} style={{marginBottom: 22}}>{e.top}</Tx></div>}
