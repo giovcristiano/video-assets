@@ -172,7 +172,7 @@ P5 = [
  B('hole', ['p5_06'], pre=.2, post=.6, flat=True, cues={'day': 'more than a day', 'dark': 'dark screen'},
    els=[Z('fn_event', at=0, mode='hole', holeAt=.1, text='More than a day', bigAt=['day', -.2], s=120, sub='One of the biggest games in the world could not be played', subAt=['day', .8])]),
  B('ch2', ['p5_07'], post=.7, flat=True, cues={'back': 'it came back', 'new': 'new island', 'ch': 'Chapter 2'},
-   els=[Z('fn_map', at=0, seed=11, top='15 October 2019', text='Chapter 2', bigAt=['ch', -.2], s=160, sub='A new island', subAt=['new', -.2])]),
+   els=P('o_ch2comp', 0, label='Chapter 2', sub='15 October 2019 · a new island', labAt=['ch', -.3], zoom=[1.1, 1.02]) or [Z('fn_map', at=0, seed=11, top='15 October 2019', text='Chapter 2', bigAt=['ch', -.2], s=160, sub='A new island', subAt=['new', -.2])]),
  B('travis', ['p5_08', 'p5_09'], gaps=[.4], post=.7, flat=True, cues={'apr': 'April 2020', 'n': '12.3 million', 'ten': 'under ten minutes', 'tot': '27.7 million'},
    els=[Z('fn_event', at=0, mode='stage', top='April 2020 · a concert above the island', to=12.3, dec=1, unit='M', runAt=['n', -.3], dur=1.2, s=300, hy=170, sub='at the first show', subAt=['n', 1.0], out=['ten', -.3]),
         Z('fn_pass', at=['ten', -.3], bg='night', title='Five showings', sub='Each under ten minutes', tiers=[{'label': f'Show {i + 1}', 'at': ['ten', .2 + i * .45], 'rar': 'e'} for i in range(5)], s=60, h=230, y=380, note='27.7M different players across all five', noteAt=['tot', -.3])]),
@@ -211,7 +211,7 @@ P7 = [
  B('china', ['p7_01'], pre=.4, post=.6, flat=True, enter='fade', cues={'nov': 'November 2021', 'cn': 'Chinese version', 'shut': 'shut down'},
    els=[Z('fn_lobby', at=0, bg=bgp('tencent'), b=.3, top='November 2021', title='Fortnite in China', s=140, sub='Run with Tencent. Never out of beta.', subAt=['cn', .3], price='Beta', priceAt=['cn', .6], flipAt=['shut', -.1], flipC='#ff5a5a', price2='Shut down', btn='Play', mode='China', credit='Tencent headquarters, Shenzhen · Chainwit. · CC BY 4.0' if have('tencent') else None)]),
  B('ue5', ['p7_02'], post=.6, flat=True, cues={'ch': 'Chapter 3', 'ue': 'Unreal Engine 5'},
-   els=[Z('fn_map', at=0, seed=14, top='December 2021', text='Chapter 3', s=160, sub='Now on Unreal Engine 5', subAt=['ue', -.3])]),
+   els=P('o_c3flip', 0, label='Chapter 3', sub='December 2021 · now on Unreal Engine 5', labAt=['ch', -.2], zoom=[1.1, 1.02]) or [Z('fn_map', at=0, seed=14, top='December 2021', text='Chapter 3', s=160, sub='Now on Unreal Engine 5', subAt=['ue', -.3])]),
  B('nobuild', ['p7_03'], post=.6, flat=True, cues={'mar': 'March 2022', 'took': 'took away', 'week': 'first week', 'no': 'nobody could build'},
    els=[Z('fn_hud', at=0, top='March 2022', text='No building', bigAt=['no', -.3], s=200, hy=120, sub='For the first week of a new season', subAt=['week', -.2], matY=620, mats=[{'k': 'wood', 'text': '0', 'at': ['took', -.2], 'label': 'Wood', 's': 130, 'is': 150}, {'k': 'brick', 'text': '0', 'at': ['took', .1], 'label': 'Brick', 's': 130, 'is': 150}, {'k': 'metal', 'text': '0', 'at': ['took', .4], 'label': 'Metal', 's': 130, 'is': 150}])]),
  B('shield', ['p7_04', 'p7_05'], gaps=[.4], post=.7, flat=True, cues={'over': 'overshield', 'ref': 'refilled', 'zb': 'Zero Build', 'perm': 'permanent'},
@@ -231,7 +231,7 @@ P7 = [
 P8 = [
  CH(8, "Everyone's Island", 'What if the players made the games?'),
  B('creative', ['p8_01'], pre=.4, post=.6, flat=True, enter='fade', cues={'dec': 'December 2018', 'cr': 'Creative', 'isl': 'private island', 'pc': 'pieces'},
-   els=[Z('fn_map', at=0, seed=21, R=330, top='December 2018', text='Creative', s=210, sub='A private island', subAt=['isl', -.2], note='And the pieces of the game to build with', noteAt=['pc', -.3], pins=[{'x': -.3, 'y': -.2, 'at': ['pc', -.1]}, {'x': .3, 'y': .1, 'at': ['pc', .2]}, {'x': -.05, 'y': .4, 'at': ['pc', .5]}])]),
+   els=P('o_creative20', 0, label='Creative', sub='December 2018 · a private island, and the pieces of the game to build with', labAt=['cr', -.2], zoom=[1.02, 1.1]) or [Z('fn_map', at=0, seed=21, R=330, top='December 2018', text='Creative', s=210, sub='A private island', subAt=['isl', -.2], note='And the pieces of the game to build with', noteAt=['pc', -.3], pins=[{'x': -.3, 'y': -.2, 'at': ['pc', -.1]}, {'x': .3, 'y': .1, 'at': ['pc', .2]}, {'x': -.05, 'y': .4, 'at': ['pc', .5]}])]),
  B('uefn', ['p8_02', 'p8_02b'], gaps=[.4], post=.6, flat=True, cues={'mar': 'March 2023', 'ed': 'Unreal Editor', 'tools': 'professional tools', 'verse': 'Verse'},
    els=[Z('fn_dos', at=0, mode='editor', title='Unreal Editor for Fortnite', titleAt=['ed', -.3], top='March 2023', lines=[{'text': 'Epic’s own professional tools, in players’ hands', 'at': ['tools', -.3]}, {'text': 'verse: its own programming language', 'at': ['verse', -1.0]}])]),
  B('pool', ['p8_03'], post=.7, flat=True, cues={'pay': 'paying', 'forty': 'forty percent', 'share': 'shared out', 'own': 'own islands'},
@@ -283,7 +283,7 @@ P9 = [
  B('circle', ['p9_16', 'p9_17'], gaps=[.7], post=1.2, flat=True, cues={'storm': 'storm closes', 'small': 'gets smaller', 'one': 'one player', 'what': 'what stays'},
    els=[Z('fn_map', at=0, seed=3, top='Every match ends the same way', text='What stays\ninside the circle?', bigAt=['L_p9_17', .1], s=110, count={'from': 100, 'to': 1, 'at': .3, 'runAt': ['storm', -.2], 'dur': 6.0, 'label': 'Players left'}, storm={'at': ['storm', -.3], 'dur': 9.5, 'from': 1.5, 'to': .07, 'x': .25, 'y': .1})]),
  B('subs', ['p9_18'], post=1.6, flat=True, cues={'sub': 'subscribe'},
-   els=[Z('fn_lobby', at=0, top='TropicGames', title='The entire story\nof another game?', s=120, sub='Subscribe, and tell us which one', subAt=['sub', -.2], btn='Subscribe', pressAt=['sub', .3], mode='Next match')]),
+   els=[Z('fn_lobby', at=0, top='TropicGames', title='The entire story\nof another game?', s=120, my=150, sub='Subscribe, and tell us which one', subAt=['sub', -.2], btn='Subscribe', pressAt=['sub', .3], mode='Next match', newsTop='Notice', newsS=31, newsW=1320, newsAt=.6, news='Portions of the materials used are trademarks and/or copyrighted works of Epic Games, Inc. All rights reserved by Epic. This material is not official and is not endorsed by Epic.')]),
 ]
 PARTS = {1: COLD + P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
 def parts_js():
@@ -294,10 +294,31 @@ def parts_js():
 if __name__ == '__main__':
     if os.path.isdir(f'{ROOT}/rm/public/a/shots'): shots_json()
     elif not os.path.exists(f'{ROOT}/rm/src/shots.json') or not open(f'{ROOT}/rm/src/shots.json').read().strip(): open(f'{ROOT}/rm/src/shots.json', 'w').write('{}')
+    from cuts import CUTS, CAP
+    used = []
     for a in sys.argv[1:]:
         sc = [s for s in PARTS[int(a)] if s]
         for s_ in sc:
             if s_['comp'] == 't': s_['post'] += PAD
             else: s_['hold'] = 8.2
+        out = build(sc, f'rs_p{a}', quiet=True)
+        # real pictures cut into the scenes (h1/cuts.py): each takes the longest stretch of its scene in which no cue lands, so no number or label is covered as it arrives.
+        # Nothing here changes a duration: the narration, the music plan and every scene time stay as recorded.
+        for s_, o in zip(sc, out):
+            keys = [k for k in CUTS.get(s_['name'], []) if have(k)]
+            if not keys or s_['comp'] != 't': continue
+            dur = o['dur']; cs = sorted(v for k, v in o['cues'].items() if not k.startswith(('L_', 'E_'))); wins = []; prev = None
+            for c_ in cs + [None]:
+                lo = 0. if prev is None else prev + 1.05; hi = (dur if c_ is None else c_ - .25)
+                if hi - lo >= 1.85: wins.append((lo, hi, prev is None, c_ is None))
+                prev = c_
+            if not cs: wins = [(dur * .5, dur, False, True)] if dur > 7 else [(0., dur, True, True)]
+            wins = sorted(wins, key=lambda w: w[0] - w[1])[:len(keys)]
+            for (lo, hi, first, last), k in zip(sorted(wins), keys):
+                if hi - lo > 4.4 and not (first and last): lo, hi = (lo, lo + 4.4) if first else (hi - 4.4, hi)
+                lab, sub = CAP.get(k, (None, None)); e = ph(k, round(lo, 2), label=lab, sub=sub, labAt=round(lo + .5, 2), zoom=[1.03, 1.1] if len(used) % 2 else [1.1, 1.03], b=.97, sat=1.0, vig=.3, fade=.45, len=round(hi - lo + .4, 2))
+                if not last: e['out'] = round(hi - .35, 2)
+                s_['props']['els'].append(e); s_['snd'].append(('paper', max(0., round(lo - .2, 2)))); used.append((a, s_['name'], k, round(hi - lo, 1)))
         build(sc, f'rs_p{a}', quiet=True)
+    json.dump(used, open(f'{ROOT}/h1/cuts_used.json', 'w')); print('picture cutaways placed:', len(used))
     parts_js()

@@ -26,9 +26,9 @@ export const hAt = (x, z, s = 3) => { const a = Math.atan2(z, x), d = Math.hypot
 const COL = {sand: [.9, .8, .5], grass: [.22, .6, .16], grass2: [.32, .7, .2], forest: [.1, .4, .14], desert: [.82, .64, .32], rock: [.52, .5, .5], snow: [.96, .97, 1], bed: [.16, .42, .62]};
 const colAt = (x, z, h, s) => { if (h < -.2) return COL.bed; if (h < .9) return COL.sand; if (h > 19) return COL.snow; if (h > 13) return COL.rock;
   if (Math.hypot(x - 46, z - 40) < 34) return COL.desert; if (Math.hypot(x - 44, z + 38) < 30) return COL.forest; return (Math.sin(x * .31) + Math.cos(z * .27 + s)) > .5 ? COL.grass2 : COL.grass; };
-const useLand = (s) => useMemo(() => { const N = 190, W = 300; const g = new THREE.PlaneGeometry(W, W, N, N); g.rotateX(-Math.PI / 2); const p = g.attributes.position; const c = new Float32Array(p.count * 3);
+const useLand = (s) => useMemo(() => { const N = 240, W = 300; const g = new THREE.PlaneGeometry(W, W, N, N); g.rotateX(-Math.PI / 2); const p = g.attributes.position; const c = new Float32Array(p.count * 3);
   for (let i = 0; i < p.count; i++) { const x = p.getX(i), z = p.getZ(i); const h = hAt(x, z, s); p.setY(i, h); const q = colAt(x, z, h, s); const n = .93 + .1 * rnd(i * 1.7); c[i * 3] = q[0] * n; c[i * 3 + 1] = q[1] * n; c[i * 3 + 2] = q[2] * n; }
-  g.setAttribute('color', new THREE.BufferAttribute(c, 3)); const flat = g.toNonIndexed(); flat.computeVertexNormals(); return flat; }, [s]);
+  g.setAttribute('color', new THREE.BufferAttribute(c, 3)); g.computeVertexNormals(); return g; }, [s]);   // smooth normals: rolling hills, not facets
 const useProps = (s) => useMemo(() => { const trees = [], huts = []; let i = 0;
   while (trees.length < 420 && i < 6000) { i++; const x = (rnd(i * 3.1 + s) - .5) * 230, z = (rnd(i * 7.7 + s) - .5) * 230; const h = hAt(x, z, s); if (h < 1.6 || h > 12) continue; const des = Math.hypot(x - 46, z - 40) < 34; const fo = Math.hypot(x - 44, z + 38) < 30; if (des && rnd(i) > .08) continue; if (!fo && rnd(i * 1.3) > .34) continue; trees.push([x, h, z, 2.2 + rnd(i * 2.2) * 2.4, fo]); }
   const towns = [[-20, 30], [30, -4], [62, 30], [-58, 10], [10, 58], [-10, -18], [60, -30], [-30, 62]];
@@ -56,11 +56,13 @@ export const World3 = ({seed = 3, cam, storm, bus, pins = [], route, dim = 0, sk
     <Cam {...cam}/>
     <hemisphereLight args={[night ? '#5a6cff' : '#bfe0ff', night ? '#101a40' : '#2f5a2c', night ? .55 : .85]}/>
     <directionalLight position={[-140, 190, 90]} intensity={night ? .8 : 2.7} color={night ? '#9ab0ff' : '#fff0cc'} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-170} shadow-camera-right={170} shadow-camera-top={170} shadow-camera-bottom={-170} shadow-camera-near={10} shadow-camera-far={600} shadow-bias={-.0008}/>
-    <mesh geometry={land} receiveShadow castShadow><meshStandardMaterial vertexColors roughness={.95} flatShading/></mesh>
+    <fog attach="fog" args={[night ? '#141a5a' : '#9fd0ff', 330, 1500]}/>
+    <mesh geometry={land} receiveShadow castShadow><meshStandardMaterial vertexColors roughness={.95}/></mesh>
     {water && <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, 0, 0]} receiveShadow><planeGeometry args={[4000, 4000]}/><meshStandardMaterial color={night ? '#10318a' : '#1f7fe6'} roughness={.25} metalness={.1} transparent opacity={.88}/></mesh>}
     {water && <mesh rotation={[-Math.PI / 2, 0, 0]} position={[0, -6.9, 0]}><planeGeometry args={[4000, 4000]}/><meshBasicMaterial color={night ? '#06143f' : '#0c4aa8'}/></mesh>}
     <Inst geo={geo.trunk} mat={mat.trunk} items={trees} set={t => ({p: [t[0], t[1] + t[3] * .25, t[2]], s: [t[3] * .5, t[3] * .5, t[3] * .5]})}/>
     <Inst geo={geo.cone} mat={mat.leaf} items={trees} set={(t, i) => ({p: [t[0], t[1] + t[3] * 1.05, t[2]], s: [t[3] * .55, t[3] * .62, t[3] * .55], r: i, c: t[4] ? '#1d6b2a' : ['#2f9a3a', '#3fae45', '#4a9c2f'][i % 3]})}/>
+    <Inst geo={geo.cone} mat={mat.leaf} items={trees} set={(t, i) => ({p: [t[0], t[1] + t[3] * 1.62, t[2]], s: [t[3] * .4, t[3] * .5, t[3] * .4], r: i * 2, c: t[4] ? '#23782f' : ['#38a843', '#49b94e', '#55a836'][i % 3]})}/>
     <Inst geo={geo.box} mat={mat.wall} items={huts} set={(h, i) => ({p: [h[0], h[1] + h[4] / 2 - .2, h[2]], s: [h[3], h[4], h[3]], r: h[5] * 3, c: ['#e9e2d0', '#cfd8e6', '#e6c9a0', '#d7d0c8'][i % 4]})}/>
     <Inst geo={geo.roof} mat={mat.roof} items={huts} set={h => ({p: [h[0], h[1] + h[4] + h[3] * .25 - .2, h[2]], s: [h[3] * 1.05, h[3] * .9, h[3] * 1.05], r: h[5] * 3 + Math.PI / 4})}/>
     {route && <group>{Array.from({length: 40}, (_, i) => { const f = i / 39; if (f > (route.f ?? 1)) return null; return <mesh key={i} position={[lerp(route.p0[0], route.p1[0], f), route.y ?? 46, lerp(route.p0[1], route.p1[1], f)]}><sphereGeometry args={[.9, 8, 6]}/><meshBasicMaterial color={'#ffffff'}/></mesh>; })}</group>}
@@ -106,7 +108,7 @@ const tex = (kind) => { const cv = document.createElement('canvas'); cv.width = 
 export const Build3 = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const its = e.items || []; const mx = Math.max(...its.map(i => i.n || 1)); const P = e.p3 ?? Math.min(9, 44 / mx); const gap = e.gap3 ?? Math.min(34, 150 / its.length); const x0 = -gap * (its.length - 1) / 2; const k = clamp((t - at) / Math.max(1, sd));
   const mats = useMemo(() => Object.fromEntries(['wood', 'brick', 'metal'].map(m => [m, new THREE.MeshStandardMaterial({map: tex(m), roughness: m === 'metal' ? .45 : .85, metalness: m === 'metal' ? .12 : 0})])), []);
   const ghost = useMemo(() => new THREE.MeshBasicMaterial({color: '#58b8ff', transparent: true, opacity: .28, depthWrite: false}), []); const gedge = useMemo(() => new THREE.MeshBasicMaterial({color: '#e8f6ff', wireframe: true, transparent: true, opacity: .8}), []);
-  const top = mx * P; const ang = lerp(-.34, -.12, k); const dist = Math.max(64, top * 2.05, gap * its.length * 1.12); const cam = {pos: [Math.sin(ang) * dist, top * .42 + 9, Math.cos(ang) * dist], look: [0, top * .5 + 1, 0], fov: 36};
+  const top = mx * P; const ang = lerp(-.34, -.12, k); const dist = Math.max(70, top * 2.55, gap * its.length * 1.15); const cam = {pos: [Math.sin(ang) * dist, top * .5 + 9, Math.cos(ang) * dist], look: [0, top * .66 + 1, 0], fov: 36};
   return <AbsoluteFill style={fin(t, at, .4)}><SkyBg/>
     <ThreeCanvas width={1920} height={1080} shadows style={{position: 'absolute', left: 0, top: 0}} gl={{antialias: true}}>
       <Cam {...cam}/><hemisphereLight args={['#cfe8ff', '#3a6a34', 1.2]}/><directionalLight position={[-70, 120, 110]} intensity={2.5} color={'#fff2d6'} castShadow shadow-mapSize={[2048, 2048]} shadow-camera-left={-140} shadow-camera-right={140} shadow-camera-top={140} shadow-camera-bottom={-60} shadow-camera-far={500} shadow-bias={-.0006}/>
@@ -118,7 +120,7 @@ export const Build3 = ({t, c, sd = 9, ...e}) => { const at = A(c, e.at, 0); if (
     <div style={{position: 'absolute', left: 0, width: 1920, top: 46, textAlign: 'center'}}>{e.title && <div style={up(t, at + .1)}><Slab c={FN.yellow} pad={'6px 24px'}><B s={42} w={800} c={FN.ink} up style={{textShadow: 'none'}}>{e.title}</B></Slab></div>}{e.sub && <div style={{marginTop: 14, ...up(t, A(c, e.subAt, at + .5))}}><B s={44} w={600}>{e.sub}</B></div>}</div>
     {its.map((it, j) => { const ia = A(c, it.at, at + .6 + j * .8); const n = it.n || 1; const per = it.per ?? Math.min(.14, 1.1 / n); const done = ia + n * per; const x = x0 + j * gap; const [tx, ty] = project(cam, [x, n * P + 1.5, 0]); const [bx, by] = project(cam, [x, 0, P * .6]); const vs = it.vs ?? e.vs ?? 96;
       return <React.Fragment key={j}>{it.text ? <div style={{position: 'absolute', left: tx - 300, width: 600, top: ty - vs - 22, textAlign: 'center', ...pop(t, done)}}><H s={vs}>{it.text}</H></div> : null}
-        {it.label ? <div style={{position: 'absolute', left: bx - 260, width: 520, top: by + 14, textAlign: 'center', ...up(t, ia - .3)}}><Slab pad={'6px 20px'} sk={-4}><B s={e.ls ?? 42} w={800} up>{it.label}</B>{it.sub && <B s={28} w={600} c={'rgba(255,255,255,.9)'}>{it.sub}</B>}</Slab></div> : null}</React.Fragment>; })}
+        {it.label ? <div style={{position: 'absolute', left: bx - 260, width: 520, top: Math.min(by + 14, 940), textAlign: 'center', ...up(t, ia - .3)}}><Slab pad={'6px 20px'} sk={-4}><B s={e.ls ?? 42} w={800} up>{it.label}</B>{it.sub && <B s={28} w={600} c={'rgba(255,255,255,.9)'}>{it.sub}</B>}</Slab></div> : null}</React.Fragment>; })}
     <Credit t={t}>{e.credit}</Credit></AbsoluteFill>; };
 
 // ---- the chapter card: the camera circles the island; the route with nine drops; the question typed

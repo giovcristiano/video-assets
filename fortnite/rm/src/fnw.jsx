@@ -179,7 +179,7 @@ export const FnLobby = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if 
     <div style={{position: 'absolute', right: 70, bottom: 64, textAlign: 'right'}}>
       {e.mode && <div style={{marginBottom: 12, ...up(t, at + .3)}}><Slab pad={'8px 24px'}><B s={34} w={800} up>{e.mode}</B></Slab></div>}
       <div style={{display: 'inline-block', background: pk > 0 ? '#fff6a8' : FN.yellow, padding: '14px 70px', transform: `skewX(-8deg) scale(${1 - pk * .06})`, boxShadow: '0 8px 0 #b79a12, 0 18px 40px rgba(0,0,0,.4)'}}><H s={84} sk={0} c={FN.ink} sh={'none'}>{pa != null && t > pa + .3 && e.btn2 ? e.btn2 : (e.btn || 'Play')}</H></div></div>
-    {e.news && <div style={{position: 'absolute', left: 70, bottom: 64, width: 900, ...up(t, A(c, e.newsAt, at + 1.5))}}><Slab pad={'12px 26px'}><B s={26} w={800} up c={FN.yellow}>{e.newsTop || 'News'}</B><B s={40} w={600}>{e.news}</B></Slab></div>}
+    {e.news && <div style={{position: 'absolute', left: 70, bottom: 64, width: e.newsW ?? 900, ...up(t, A(c, e.newsAt, at + 1.5))}}><Slab pad={'12px 26px'}><B s={26} w={800} up c={FN.yellow}>{e.newsTop || 'News'}</B><B s={e.newsS ?? 40} w={600}>{e.news}</B></Slab></div>}
     <Credit t={t}>{e.credit}</Credit></AbsoluteFill>; };
 
 // ---- a live event in the sky
