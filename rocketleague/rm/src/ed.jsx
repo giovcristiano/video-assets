@@ -2,7 +2,7 @@
 // The grammar of the approved film: ONE real thing per frame, centred and calm, on a soft dark stage. A real photograph filling the frame, a capture of a real
 // page on a paper card with a highlighter, a date or a number set in type, a person's photograph with a name. Nothing in this file draws an object.
 import React from 'react';
-import {AbsoluteFill, Img, staticFile} from 'remotion';
+import {AbsoluteFill, Img, staticFile, OffthreadVideo, Sequence} from 'remotion';
 import {clamp, seg, eo, eo5, lerp} from './lib.jsx';
 import SHOTS from './shots.json';
 import {TH} from './edtheme.js';
@@ -18,6 +18,26 @@ const up_ = (t, at, d = .55, dy = 16) => { const k = eo5(seg(t, at, at + d)); re
 const fin = (t, at, d = .45) => ({opacity: seg(t, at, at + d)});
 const Dash = () => null;   // Gio, 26 Nov 2026: the short accent dash above labels and names 'looks AI'. Removed everywhere, never bring it back.
 const Col = ({children, dy = 0, dx = 0, style}) => <AbsoluteFill style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', transform: `translate(${dx}px, ${dy}px)`, ...style}}>{children}</AbsoluteFill>;
+
+// real moving footage (rm/public/v/<src>.mp4, cut beforehand to constant 30 fps, muted): full frame, or inside a set of its era when the source is small
+export const VidIn = ({src, at = 0, frm = 0, style}) => <Sequence from={Math.round(at * 30)} layout="none"><OffthreadVideo muted src={staticFile(`v/${src}.mp4`)} startFrom={Math.round(frm * 30)} style={style}/></Sequence>;
+const ZVid = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) return null; const o = seg(t, at, at + (e.fade ?? .3)); const la = A(c, e.labAt, at + .5); const fr = e.frame; const W = e.w || 1280, H = e.h || 720, cy = e.cy ?? (fr ? 90 + H / 2 : 500);
+  return <AbsoluteFill style={{opacity: o}}>
+    {!fr ? <VidIn src={e.src} at={at} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover', objectPosition: e.pos || '50% 50%', filter: `brightness(${e.b ?? 1}) saturate(${e.sat ?? 1})`}}/>
+      : <><AbsoluteFill style={{background: 'radial-gradient(ellipse 75% 65% at 50% 42%, #1a2a5c 0%, #0a1024 55%, #05070f 100%)'}}/>
+        <div style={{position: 'absolute', left: 960 - W / 2 - 30, top: cy - H / 2 - 30, width: W + 60, height: H + 60 + (fr === 'tv' ? 44 : 0), borderRadius: fr === 'tv' ? 30 : 16, background: 'linear-gradient(180deg, #1b1d24 0%, #0c0d11 100%)', boxShadow: '0 40px 120px rgba(0,0,0,.75), inset 0 0 0 2px #2c3040'}}>
+          <div style={{position: 'absolute', left: 30, top: 30, width: W, height: H, overflow: 'hidden', borderRadius: fr === 'tv' ? 10 : 4, background: '#000'}}><VidIn src={e.src} at={at} style={{width: W, height: H, objectFit: e.fit || 'cover', display: 'block'}}/>
+            <div style={{position: 'absolute', inset: 0, boxShadow: 'inset 0 0 60px rgba(0,0,0,.5)'}}/></div>
+          {fr === 'tv' && <><div style={{position: 'absolute', right: 44, bottom: 18, width: 10, height: 10, borderRadius: 5, background: '#ff4055', boxShadow: '0 0 12px #ff4055'}}/>{e.badge && <div style={{position: 'absolute', left: 40, bottom: 13}}><Tx s={17} w={600} c={'rgba(255,255,255,.5)'} ls={2}>{e.badge}</Tx></div>}</>}
+        </div>
+        <div style={{position: 'absolute', left: 960 - 170, top: cy + H / 2 + 30 + (fr === 'tv' ? 44 : 0), width: 340, height: 26, background: 'linear-gradient(180deg, #14161c, #08090c)', clipPath: 'polygon(18% 0, 82% 0, 100% 100%, 0 100%)'}}/></>}
+    {!fr && <AbsoluteFill style={{background: `radial-gradient(ellipse 85% 82% at 50% 46%, rgba(6,6,7,0) 55%, rgba(6,6,7,${e.vig ?? .38}) 100%)`}}/>}
+    {e.label && !fr && <AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(6,6,7,.8) 0%, rgba(6,6,7,.36) 22%, rgba(6,6,7,0) 42%)', ...fin(t, la - .2, .5)}}/>}
+    {e.label && <div style={fr ? {position: 'absolute', left: 0, width: 1920, top: Math.min(cy + H / 2 + (fr === 'tv' ? 96 : 60), 962), textAlign: 'center'} : {position: 'absolute', left: e.lx ?? 120, bottom: e.ly ?? 104}}>
+      <div style={up_(t, la + .05)}><Tx s={e.ls ?? (fr ? 44 : 60)} w={e.lw ?? TH.labW} lh={1.12} style={{textShadow: '0 3px 30px rgba(0,0,0,.8)', whiteSpace: 'pre'}}>{rich(e.label)}</Tx></div>
+      {e.sub && <div style={up_(t, A(c, e.subAt, la + .2))}><Tx s={fr ? 30 : 28} c={'rgba(255,255,255,.8)'} style={{marginTop: fr ? 4 : 12, textShadow: '0 2px 16px rgba(0,0,0,.85)', whiteSpace: 'pre'}}>{e.sub}</Tx></div>}</div>}
+    {e.credit && <div style={{position: 'absolute', right: 30, bottom: 20}}><Tx s={15} c={'rgba(255,255,255,.62)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{e.credit}</Tx></div>}
+  </AbsoluteFill>; };
 
 // a real photograph filling the frame: a slow push, a soft vignette, a quiet label at the lower left, the credit very small inside the picture
 const ZPhoto = ({t, c, e, sd = 8}) => { const at = A(c, e.at, 0); if (t < at) return null; const o = seg(t, at, at + (e.fade ?? .7)); const k = clamp((t - at) / Math.max(2.5, (e.len ?? sd - at)));
@@ -129,7 +149,7 @@ const ZPair = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 // a plain dark veil over whatever is already there (a map, a photograph), so the next beat stands alone
 const ZVeil = ({t, c, e}) => { const at = A(c, e.at, 0); return t < at ? null : <AbsoluteFill style={{background: `rgba(8,8,9,${(e.o ?? .86) * seg(t, at, at + (e.d ?? .5))})`}}/>; };
 
-export const ED = {zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
+export const ED = {zvid: ZVid, zveil: ZVeil, zpair: ZPair, zphoto: ZPhoto, zdate: ZDate, znum: ZNum, zshot: ZShot, zwho: ZWho, zline: ZLine, zwords: ZWords, zlist: ZList};
 
 // the chapter card: the part number, the title typed out, the chapter's question under it. Over one real photograph when the film has one for the chapter.
 export const EdChapter = ({t, n, title, q, photo, pos = '50% 50%', b = .6, cap, pfit = 'cover', side, qFirst}) => { const left = !!photo || side === 'left'; const ts = TH.chapS ?? 150;

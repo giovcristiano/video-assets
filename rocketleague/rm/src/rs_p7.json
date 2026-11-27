@@ -65,54 +65,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_menu",
+      "k": "zvid",
+      "vsrc": "omg",
+      "ss": 44,
       "at": 0,
-      "top": "The garage",
-      "sub": "What you can buy",
-      "subAt": [
+      "label": "Looks only",
+      "sub": "Nothing you could buy would make you better",
+      "labAt": [
        "pro",
        -0.2
       ],
-      "y": 290,
-      "pad": 14,
-      "s": 46,
-      "vs": 38,
-      "gap": 14,
-      "items": [
-       {
-        "label": "Car body",
-        "v": "Looks only",
-        "at": 0.5
-       },
-       {
-        "label": "Decal",
-        "v": "Looks only",
-        "at": 0.8
-       },
-       {
-        "label": "Wheels",
-        "v": "Looks only",
-        "at": 1.1
-       },
-       {
-        "label": "Rocket boost",
-        "v": "Looks only",
-        "at": 1.4
-       },
-       {
-        "label": "Speed and power",
-        "v": "Not for sale",
-        "vc": "#ff4055",
-        "at": [
-         "bet",
-         -0.3
-        ],
-        "selAt": [
-         "bet",
-         0.3
-        ]
-       }
-      ]
+      "subAt": [
+       "bet",
+       -0.8
+      ],
+      "src": "omg_00440",
+      "credit": ""
      }
     ],
     "seed": 100,
@@ -131,36 +99,7 @@
    "lines": [
     "p7_02"
    ],
-   "snd": [
-    [
-     "ui",
-     10.891
-    ],
-    [
-     "tick",
-     11.391
-    ],
-    [
-     "tick",
-     11.691
-    ],
-    [
-     "tick",
-     11.991
-    ],
-    [
-     "tick",
-     12.291
-    ],
-    [
-     "tick",
-     14.251
-    ],
-    [
-     "pop",
-     14.851
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "rarity",
@@ -649,6 +588,24 @@
        "c",
        -0.2
       ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "anniv2",
+      "ss": 9,
+      "at": 0,
+      "label": "March 2017",
+      "sub": "More than 10.5 million copies sold",
+      "out": [
+       "v_70",
+       -0.4
+      ],
+      "subAt": [
+       "v_c",
+       -0.5
+      ],
+      "src": "anniv2_00090",
+      "credit": ""
      }
     ],
     "seed": 106,
@@ -659,6 +616,8 @@
    "cues": {
     "c": 2.82,
     "n": 5.78,
+    "v_70": 5.02,
+    "v_c": 2.82,
     "L_p7_08": -0.0,
     "E_p7_08": 8.975
    },
@@ -688,23 +647,46 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "k_art3",
+      "k": "zvid",
+      "vsrc": "bttf",
+      "ss": 0,
       "at": 0,
-      "credit": "Rocket League \u00b7 Psyonix / Epic Games",
       "label": "Licensed cars",
-      "sub": "Sold as paid extras",
-      "labAt": [
-       "l",
-       -0.1
+      "sub": "Paid extras",
+      "out": [
+       "v_s",
+       -0.3
       ],
-      "b": 1.0,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.1
+      "labAt": 0.4,
+      "src": "bttf_00000",
+      "credit": ""
+     },
+     {
+      "k": "zvid",
+      "vsrc": "dc",
+      "ss": 29.5,
+      "at": [
+       "v_s",
+       -0.3
       ],
-      "vig": 0.4
+      "out": [
+       "v_t",
+       -0.3
+      ],
+      "b": 1.25,
+      "src": "dc_00295",
+      "credit": ""
+     },
+     {
+      "k": "zvid",
+      "vsrc": "hotw",
+      "ss": 24,
+      "at": [
+       "v_t",
+       -0.3
+      ],
+      "src": "hotw_00240",
+      "credit": ""
      }
     ],
     "seed": 107,
@@ -714,6 +696,8 @@
    "dur": 8.95,
    "cues": {
     "l": 0.03,
+    "v_s": 4.61,
+    "v_t": 6.14,
     "L_p7_08b": -0.0,
     "E_p7_08b": 8.03
    },
@@ -721,12 +705,7 @@
    "lines": [
     "p7_08b"
    ],
-   "snd": [
-    [
-     "paper",
-     70.916
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "pass",
@@ -734,68 +713,18 @@
    "props": {
     "els": [
      {
-      "k": "rl_pass",
+      "k": "zvid",
+      "vsrc": "rp1",
+      "ss": 9.6,
       "at": 0,
-      "top": "September 2018 \u00b7 Rocket Pass",
-      "lanes": [
-       "Free",
-       "Premium"
-      ],
-      "sub": "Rewards unlocked by playing",
-      "subAt": [
-       "t",
+      "label": "Rocket Pass",
+      "sub": "September 2018",
+      "labAt": [
+       "v_rp",
        -0.2
       ],
-      "y": 330,
-      "items": [
-       {
-        "top": "Free",
-        "label": "Decal",
-        "icon": "decal",
-        "at": [
-         "rp",
-         -0.2
-        ]
-       },
-       {
-        "top": "Free",
-        "label": "Wheels",
-        "icon": "wheel",
-        "at": [
-         "t",
-         -0.2
-        ]
-       },
-       {
-        "top": "Free",
-        "label": "Boost",
-        "icon": "boost",
-        "at": [
-         "t",
-         0.5
-        ]
-       },
-       {
-        "top": "Premium",
-        "label": "Topper",
-        "icon": "hat",
-        "c": "exotic",
-        "at": [
-         "paid",
-         -0.5
-        ]
-       },
-       {
-        "top": "Premium",
-        "label": "Car body",
-        "icon": "car",
-        "c": "exotic",
-        "at": [
-         "paid",
-         0.3
-        ]
-       }
-      ]
+      "src": "rp1_00096",
+      "credit": ""
      }
     ],
     "seed": 108,
@@ -807,6 +736,7 @@
     "rp": 2.2,
     "t": 3.46,
     "paid": 6.3,
+    "v_rp": 2.2,
     "L_p7_09": -0.0,
     "E_p7_09": 7.96
    },
@@ -814,32 +744,7 @@
    "lines": [
     "p7_09"
    ],
-   "snd": [
-    [
-     "ui",
-     79.866
-    ],
-    [
-     "tick",
-     81.866
-    ],
-    [
-     "tick",
-     83.126
-    ],
-    [
-     "tick",
-     83.826
-    ],
-    [
-     "tick",
-     85.666
-    ],
-    [
-     "tick",
-     86.466
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "gov",
@@ -1021,7 +926,10 @@
        "text": "It cost more",
        "s": 190,
        "glow": "#ff4055"
-      }
+      },
+      "bgv": "rp5_00390",
+      "b": 0.6,
+      "bg": "video"
      }
     ],
     "seed": 111,
@@ -1125,105 +1033,105 @@
    "id": "p7_01",
    "start": 7.8,
    "dur": 2.171,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_01.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_01.wav",
    "text": "The prize money had to come from somewhere."
   },
   {
    "id": "p7_02",
    "start": 10.891,
    "dur": 6.2,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_02.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_02.wav",
    "text": "From the start, Psyonix had promised that nothing you could buy would make you better. Only different to look at."
   },
   {
    "id": "p7_03",
    "start": 18.011,
    "dur": 5.24,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_03.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_03.wav",
    "text": "In June 2016, matches began to drop cosmetic items, graded by rarity."
   },
   {
    "id": "p7_04",
    "start": 24.171,
    "dur": 7.08,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_04.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_04.wav",
    "text": "In September 2016 came crates. A locked box, earned by playing. To open it you bought a key."
   },
   {
    "id": "p7_05",
    "start": 31.751,
    "dur": 1.88,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_05.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_05.wav",
    "text": "What was inside was random."
   },
   {
    "id": "p7_05b",
    "start": 34.951,
    "dur": 8.41,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_05b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_05b.wav",
    "text": "Players could switch crate drops off. And items could not be sold for money on outside marketplaces. Psyonix wanted no part of skin gambling."
   },
   {
    "id": "p7_06",
    "start": 44.281,
    "dur": 6.99,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_06.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_06.wav",
    "text": "In the same update, players could trade items with each other. An economy grew up around painted wheels and rare decals."
   },
   {
    "id": "p7_07",
    "start": 52.291,
    "dur": 7.81,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_07.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_07.wav",
    "text": "Psyonix said the money would support esports. More than 1 million dollars from crates and cosmetics went into competitions that first year."
   },
   {
    "id": "p7_08",
    "start": 61.021,
    "dur": 8.975,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_08.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_08.wav",
    "text": "By March 2017 the game had sold more than 10.5 million copies, and an estimated 70 percent of its players had bought extra content."
   },
   {
    "id": "p7_08b",
    "start": 70.916,
    "dur": 8.03,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_08b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_08b.wav",
    "text": "Licensed cars arrived as paid extras. A time machine from the movies. A superhero's car. A famous brand of toy cars."
   },
   {
    "id": "p7_09",
    "start": 79.866,
    "dur": 7.96,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_09.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_09.wav",
    "text": "In September 2018 it added the Rocket Pass: tiers of rewards, unlocked by playing, with a paid track on top."
   },
   {
    "id": "p7_10",
    "start": 88.746,
    "dur": 2.95,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_10.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_10.wav",
    "text": "But governments had started to look hard at loot boxes."
   },
   {
    "id": "p7_11",
    "start": 92.716,
    "dur": 10.88,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_11.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_11.wav",
    "text": "In December 2019, Psyonix removed crates altogether. In their place came blueprints. A blueprint showed exactly which item it would build, and what it would cost."
   },
   {
    "id": "p7_12",
    "start": 104.516,
    "dur": 4.665,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_12.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_12.wav",
    "text": "Players did the sums. Building from blueprints cost more than opening crates had."
   },
   {
    "id": "p7_13",
    "start": 110.101,
    "dur": 4.872,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p7_13.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p7_13.wav",
    "text": "Within a week, Psyonix cut the prices in half, and refunded the difference."
   }
  ],

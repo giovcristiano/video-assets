@@ -17,6 +17,12 @@ def PH(src, at=0, label=None, sub=None, **kw): kw.setdefault('zoom', [1.03, 1.1]
 def HUD(**kw): return Z('rl_hud', at=kw.pop('at', 0), **kw)
 def D(k, **kw): return Z('rl_' + k, at=kw.pop('at', 0), **kw)
 def C(icon, label, c='rare', **kw): return dict(icon=icon, label=label, c=c, **kw)
+# ---- real footage (v2). V(source, seconds into it) is a muted clip; h1/cut.py cuts every clip the scenes ask for into rm/public/v/ (30 fps, a keyframe every 15 frames)
+from footage import SRC
+def V(src, ss, at=0, label=None, sub=None, **kw):
+    assert src in SRC, src
+    return dict(k='zvid', vsrc=src, ss=ss, at=at, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **({'frame': SRC[src]['frame'], 'w': SRC[src].get('w', 1280), 'h': SRC[src].get('h', 720)} if SRC[src].get('frame') and 'frame' not in kw else {}), **kw)
+def HV(src, ss, **kw): return HUD(bgv=dict(vsrc=src, ss=ss), **kw)
 LONG = 'Supersonic Acrobatic Rocket-Powered Battle-Cars'
 PLAT = lambda **o: [dict(label='PlayStation 4', icon='pad', c=BL, **o.get('ps', {})), dict(label='Xbox One', icon='pad', c=GRN, **o.get('xb', {})), dict(label='Nintendo\nSwitch', icon='pad', c=RED, **o.get('sw', {}))]
 
@@ -377,13 +383,41 @@ P9 = [
    els=[PH('k_c0', 0, label='Which game next?', sub='Subscribe to TropicGames, and tell us', labAt=['sub', -.3], zoom=[1.02, 1.1], b=.8, sat=1.0)]),
 ]
 PARTS = {1: COLD + P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
+if not os.environ.get('V1'):
+    import v2; v2.apply(PARTS, V)
 def parts_js():
     have_ = sorted((f[4:-5] for f in os.listdir(f'{ROOT}/rm/src') if f.startswith('rs_p') and f.endswith('.json') and f != 'rs_p99.json'), key=lambda s: (len(s), s)); t0 = 0.
     for n in have_:
         p = f'{ROOT}/rm/src/rs_p{n}.json'; d = json.load(open(p)); d['t0'] = round(t0, 3); json.dump(d, open(p, 'w'), indent=1); t0 += d['total']
     open(f'{ROOT}/rm/src/parts.js', 'w').write(''.join(f"import p{n} from './rs_p{n}.json';\n" for n in have_) + 'export const PARTS = {' + ', '.join(f"'{n}': p{n}" for n in have_) + '};\n')
     print('film', round(t0, 1), 's', f'{int(t0 // 60)}:{int(t0 % 60):02d}')
+def footage_pass():
+    """give every clip its file name and length, write the cut list (h1/cuts.json), the record of sources (h1/clips.json) and the count per chapter"""
+    cuts = {}; clips = []; per = {}
+    def res(c, v, d=0.):
+        return d if v is None else float(v) if isinstance(v, (int, float)) else c.get(v[0], 0) + v[1] if isinstance(v, (list, tuple)) else c.get(v, 0)
+    T0 = 0.
+    for n in range(1, 10):
+        p = f'{ROOT}/rm/src/rs_p{n}.json'; d = json.load(open(p))
+        for sc in d['scenes']:
+            for e in (sc.get('props') or {}).get('els', []):
+                tgt = e if e['k'] == 'zvid' else e.get('bgv') if isinstance(e.get('bgv'), dict) else None
+                if tgt is None: continue
+                at = res(sc['cues'], e.get('at')); end = res(sc['cues'], e['out']) + .4 if e.get('out') is not None else sc['dur'] + .45; need = round(end - at + .35, 2)
+                if tgt.get('sync'): tgt['ss'] = round(max(0., tgt['sync'][1] - (res(sc['cues'], tgt['sync'][0]) - at)), 2)
+                src = tgt['vsrc']; cid = f"{src.replace('-', '_')}_{int(round(tgt['ss'] * 10)):05d}"; cuts[cid] = dict(src=src, ss=tgt['ss'], len=max(need, cuts.get(cid, {}).get('len', 0)), frame=SRC[src].get('frame'))
+                shown = round(min(end - .4, sc['dur']) - at, 2); per.setdefault(n, []).append(shown)
+                clips.append(dict(clip=cid, part=n, scene=sc['name'], film_time=round(T0 + sc['start'] + at, 1), shown=shown, source_start=tgt['ss'], **{k: SRC[src][k] for k in ('title', 'channel', 'url', 'licence')}))
+                if e['k'] == 'zvid': e['src'] = cid; e['credit'] = e.get('credit', SRC[src].get('credit', ''))
+                else: e['bgv'] = cid; e['bg'] = 'video'
+        json.dump(d, open(p, 'w'), indent=1); T0 += round(d['total'] * 30) / 30
+    for n in range(1, 10):   # a second run finds the names already set: read them back
+        pass
+    json.dump(cuts, open(f'{ROOT}/h1/cuts.json', 'w'), indent=1); json.dump(clips, open(f'{ROOT}/h1/clips.json', 'w'), indent=1)
+    for n in sorted(per): print(f'part {n}: {len(per[n])} clips, {sum(per[n]):.0f} s of footage')
+    print('footage', len(clips), 'clips', round(sum(sum(v) for v in per.values())), 's =', round(sum(sum(v) for v in per.values()) / 60, 2), 'min')
 if __name__ == '__main__':
     shots_json()
     for a in sys.argv[1:]: build(PARTS[int(a)], f'rs_p{a}', quiet=bool(os.environ.get('QUIET')))
     parts_js()
+    if len(sys.argv) == 10: footage_pass()

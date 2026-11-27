@@ -70,7 +70,10 @@
         "s": 76
        }
       ],
-      "chatW": 1400
+      "chatW": 1400,
+      "bgv": "s5final_00600",
+      "b": 0.55,
+      "bg": "video"
      }
     ],
     "seed": 84,
@@ -158,6 +161,20 @@
        1.6
       ],
       "out": null
+     },
+     {
+      "k": "zvid",
+      "vsrc": "rlcs_teaser",
+      "ss": 20.5,
+      "at": [
+       "v_pro",
+       -0.3
+      ],
+      "label": "Rocket League Championship Series",
+      "sub": "Announced March 2016",
+      "ls": 52,
+      "src": "rlcs_teaser_00205",
+      "credit": ""
      }
     ],
     "seed": 85,
@@ -169,6 +186,7 @@
     "tw": 2.76,
     "mar": 3.8,
     "rlcs": 7.27,
+    "v_pro": 5.71,
     "L_p6_02": -0.0,
     "E_p6_02": 9.59
    },
@@ -203,17 +221,13 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "rlcs1",
+      "k": "zvid",
+      "vsrc": "s1final",
+      "ss": 61,
       "at": 0,
-      "credit": "RLCS Season 8 Oceanic Championship finals, 2019 \u00b7 KingOfEsports \u00b7 CC BY 2.0",
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "b": 0.45,
-      "pos": "50% 30%",
-      "vig": 0.4
+      "b": 0.5,
+      "src": "s1final_00610",
+      "credit": ""
      },
      {
       "k": "rl_board",
@@ -258,10 +272,6 @@
     "p6_03"
    ],
    "snd": [
-    [
-     "paper",
-     24.675
-    ],
     [
      "ui",
      24.675
@@ -489,41 +499,18 @@
    "props": {
     "els": [
      {
-      "k": "rl_hud",
+      "k": "zvid",
+      "vsrc": "s5final",
+      "ss": 96,
       "at": 0,
-      "dim": 0.2,
-      "sb": {
-       "l": {
-        "name": "NRG",
-        "v": "3",
-        "at": [
-         "nrg",
-         -0.1
-        ]
-       },
-       "r": {
-        "name": "Dignitas",
-        "v": "3",
-        "at": [
-         "d",
-         -0.1
-        ]
-       },
-       "clock": {
-        "text": "Final",
-        "s": 44,
-        "sub": "Games won"
-       }
-      },
-      "big": {
-       "at": [
-        "g7",
-        -0.4
-       ],
-       "text": "Game 7",
-       "s": 240,
-       "top": "The grand final"
-      }
+      "label": "Dignitas against NRG",
+      "sub": "The final goes to a seventh game",
+      "subAt": [
+       "v_7",
+       -0.3
+      ],
+      "src": "s5final_00960",
+      "credit": ""
      }
     ],
     "seed": 90,
@@ -535,6 +522,7 @@
     "d": 0.76,
     "nrg": 4.27,
     "g7": 6.04,
+    "v_7": 6.04,
     "L_p6_07": 0.0,
     "E_p6_07": 7.23
    },
@@ -542,24 +530,7 @@
    "lines": [
     "p6_07"
    ],
-   "snd": [
-    [
-     "ui",
-     61.325
-    ],
-    [
-     "tick",
-     65.495
-    ],
-    [
-     "tick",
-     61.985
-    ],
-    [
-     "tick",
-     66.965
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "late",
@@ -567,21 +538,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_goal",
+      "k": "zvid",
+      "vsrc": "s5final",
+      "ss": 208.46,
       "at": 0,
-      "hitAt": [
-       "sc",
-       0.2
+      "label": "Dignitas score",
+      "sub": "Seconds from the title",
+      "sync": [
+       "v_sc",
+       210.4
       ],
-      "pre0": "The last seconds",
-      "top": "In the last seconds",
-      "text": "Dignitas",
-      "s": 230,
-      "sub": "It looked like the title",
-      "subAt": [
-       "ti",
-       -0.5
-      ]
+      "labAt": [
+       "v_sc",
+       0.5
+      ],
+      "src": "s5final_02085",
+      "credit": ""
      }
     ],
     "seed": 91,
@@ -592,6 +564,7 @@
    "cues": {
     "sc": 1.37,
     "ti": 3.47,
+    "v_sc": 1.94,
     "L_p6_08": -0.0,
     "E_p6_08": 4.08
    },
@@ -599,24 +572,7 @@
    "lines": [
     "p6_08"
    ],
-   "snd": [
-    [
-     "ui",
-     69.475
-    ],
-    [
-     "whoosh1",
-     70.145
-    ],
-    [
-     "thud",
-     71.045
-    ],
-    [
-     "shimmer",
-     71.145
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "rule",
@@ -624,97 +580,22 @@
    "props": {
     "els": [
      {
-      "k": "rl_zero",
+      "k": "zvid",
+      "vsrc": "s5final",
+      "ss": 229.6,
       "at": 0,
-      "sb": {
-       "l": {
-        "name": "Blue",
-        "v": ""
-       },
-       "r": {
-        "name": "Orange",
-        "v": ""
-       },
-       "clock": {
-        "from": 4,
-        "to": 0,
-        "at": [
-         "z",
-         -3.6
-        ],
-        "dur": 3.6,
-        "zsub": "Ball still in play"
-       }
-      },
-      "pts": [
-       {
-        "at": 0.1,
-        "x": 520,
-        "h": 180
-       },
-       {
-        "at": 1.5,
-        "x": 900,
-        "h": 300,
-        "c": "o"
-       },
-       {
-        "at": 3.0,
-        "x": 1300,
-        "h": 260
-       },
-       {
-        "at": 4.5,
-        "x": 820,
-        "h": 320,
-        "c": "o"
-       },
-       {
-        "at": 6.0,
-        "x": 1150,
-        "h": 280
-       },
-       {
-        "at": 7.5,
-        "x": 700,
-        "h": 300,
-        "c": "o"
-       },
-       {
-        "at": 9.0,
-        "x": 1200,
-        "h": 260
-       },
-       {
-        "at": 10.5,
-        "x": 900,
-        "h": 240
-       }
+      "label": "The clock reaches 0:00",
+      "sub": "The match ends when the ball touches the ground",
+      "labAt": [
+       "v_z",
+       -0.2
       ],
-      "lines": [
-       {
-        "text": "The match does not end at zero",
-        "at": [
-         "z",
-         0
-        ],
-        "s": 64,
-        "up": false,
-        "out": [
-         "ends",
-         -0.2
-        ]
-       },
-       {
-        "text": "It ends when the ball touches the ground",
-        "at": [
-         "ends",
-         0
-        ],
-        "s": 64,
-        "up": false
-       }
-      ]
+      "subAt": [
+       "v_g",
+       -0.6
+      ],
+      "src": "s5final_02296",
+      "credit": ""
      }
     ],
     "seed": 92,
@@ -726,6 +607,8 @@
     "z": 2.89,
     "g": 5.18,
     "ends": 3.99,
+    "v_z": 2.89,
+    "v_g": 5.18,
     "L_p6_09": -0.0,
     "E_p6_09": 6.37
    },
@@ -733,89 +616,7 @@
    "lines": [
     "p6_09"
    ],
-   "snd": [
-    [
-     "ui",
-     74.475
-    ],
-    [
-     "roll",
-     73.765,
-     77.365
-    ],
-    [
-     "land",
-     77.365
-    ],
-    [
-     "tick",
-     74.575
-    ],
-    [
-     "tick",
-     75.975
-    ],
-    [
-     "tick",
-     77.475
-    ],
-    [
-     "tick",
-     78.975
-    ],
-    [
-     "tick",
-     80.475
-    ],
-    [
-     "tick",
-     81.975
-    ],
-    [
-     "tick",
-     83.475
-    ],
-    [
-     "tick",
-     84.975
-    ],
-    [
-     "tick",
-     77.365
-    ],
-    [
-     "tick",
-     78.465
-    ],
-    [
-     "thud",
-     75.975
-    ],
-    [
-     "thud",
-     77.475
-    ],
-    [
-     "thud",
-     78.975
-    ],
-    [
-     "thud",
-     80.475
-    ],
-    [
-     "thud",
-     81.975
-    ],
-    [
-     "thud",
-     83.475
-    ],
-    [
-     "thud",
-     84.975
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "zero",
@@ -823,99 +624,21 @@
    "props": {
     "els": [
      {
-      "k": "rl_zero",
+      "k": "zvid",
+      "vsrc": "s5final",
+      "ss": 240.38,
       "at": 0,
-      "sb": {
-       "l": {
-        "name": "NRG",
-        "v": ""
-       },
-       "r": {
-        "name": "Dignitas",
-        "v": ""
-       },
-       "clock": {
-        "text": "0:00",
-        "hot": true,
-        "sub": "Ball still in play"
-       }
-      },
-      "pts": [
-       {
-        "at": 0.1,
-        "x": 420,
-        "h": 220,
-        "c": "o"
-       },
-       {
-        "at": 1.4,
-        "x": 760,
-        "h": 320
-       },
-       {
-        "at": [
-         "exp",
-         -0.6
-        ],
-        "x": 1050,
-        "h": 300,
-        "c": "o"
-       },
-       {
-        "at": [
-         "net",
-         -1.0
-        ],
-        "x": 1380,
-        "h": 330
-       },
-       {
-        "at": [
-         "net",
-         -0.1
-        ],
-        "x": 1790,
-        "h": 130,
-        "goal": "blue",
-        "arc": 60
-       }
+      "label": "NRG score, after time had expired",
+      "sync": [
+       "v_net",
+       246.5
       ],
-      "lines": [
-       {
-        "text": "The ball stayed up",
-        "at": [
-         "up",
-         -0.2
-        ],
-        "s": 64,
-        "up": false,
-        "out": [
-         "exp",
-         -0.4
-        ]
-       },
-       {
-        "text": "After time had expired",
-        "at": [
-         "exp",
-         -0.2
-        ],
-        "s": 64,
-        "up": false,
-        "out": [
-         "net",
-         -0.2
-        ]
-       },
-       {
-        "text": "NRG score",
-        "at": [
-         "net",
-         0
-        ],
-        "s": 150
-       }
-      ]
+      "labAt": [
+       "v_net",
+       0.4
+      ],
+      "src": "s5final_02404",
+      "credit": ""
      }
     ],
     "seed": 93,
@@ -927,6 +650,7 @@
     "up": 0.61,
     "exp": 2.02,
     "net": 6.12,
+    "v_net": 6.12,
     "L_p6_10": -0.0,
     "E_p6_10": 6.82
    },
@@ -934,60 +658,7 @@
    "lines": [
     "p6_10"
    ],
-   "snd": [
-    [
-     "ui",
-     81.865
-    ],
-    [
-     "tick",
-     81.965
-    ],
-    [
-     "tick",
-     83.265
-    ],
-    [
-     "tick",
-     83.285
-    ],
-    [
-     "tick",
-     86.985
-    ],
-    [
-     "tick",
-     87.885
-    ],
-    [
-     "tick",
-     82.275
-    ],
-    [
-     "tick",
-     83.685
-    ],
-    [
-     "tick",
-     87.985
-    ],
-    [
-     "thud",
-     83.265
-    ],
-    [
-     "thud",
-     83.285
-    ],
-    [
-     "thud",
-     86.985
-    ],
-    [
-     "thud",
-     87.885
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "ot",
@@ -995,46 +666,26 @@
    "props": {
     "els": [
      {
-      "k": "rl_board",
+      "k": "zvid",
+      "vsrc": "s5final",
+      "ss": 286.91,
       "at": 0,
-      "top": "Overtime",
-      "ts": 90,
-      "l": {
-       "name": "NRG",
-       "col": "Runners-up",
-       "rows": [
-        {
-         "name": "Forced overtime at 0:00",
-         "v": "",
-         "at": 0.4
-        }
-       ]
-      },
-      "r": {
-       "name": "Dignitas",
-       "col": "World champions",
-       "rows": [
-        {
-         "name": "Won it in overtime",
-         "v": "",
-         "at": [
-          "won",
-          -0.1
-         ]
-        },
-        {
-         "name": "First prize",
-         "to": 100000,
-         "pre": "$",
-         "at": [
-          "n",
-          -0.3
-         ],
-         "dur": 0.8,
-         "hot": true
-        }
-       ]
-      }
+      "label": "Dignitas win it in overtime",
+      "sub": "First prize: $100,000",
+      "sync": [
+       "v_won",
+       288.0
+      ],
+      "labAt": [
+       "v_won",
+       0.4
+      ],
+      "subAt": [
+       "v_p",
+       -0.4
+      ],
+      "src": "s5final_02869",
+      "credit": ""
      }
     ],
     "seed": 94,
@@ -1046,6 +697,8 @@
     "ot": 0.03,
     "won": 1.09,
     "n": 2.98,
+    "v_won": 1.09,
+    "v_p": 2.98,
     "L_p6_11": 0.0,
     "E_p6_11": 5.58
    },
@@ -1053,29 +706,7 @@
    "lines": [
     "p6_11"
    ],
-   "snd": [
-    [
-     "ui",
-     89.705
-    ],
-    [
-     "tick",
-     90.105
-    ],
-    [
-     "tick",
-     90.695
-    ],
-    [
-     "roll",
-     92.385,
-     93.185
-    ],
-    [
-     "land",
-     93.185
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "replay",
@@ -1083,59 +714,13 @@
    "props": {
     "els": [
      {
-      "k": "rl_zero",
+      "k": "zvid",
+      "vsrc": "s5final",
+      "ss": 253.6,
       "at": 0,
-      "replay": 0.2,
-      "sb": {
-       "l": {
-        "name": "NRG",
-        "v": ""
-       },
-       "r": {
-        "name": "Dignitas",
-        "v": ""
-       },
-       "clock": {
-        "text": "0:00",
-        "hot": true
-       }
-      },
-      "pts": [
-       {
-        "at": 0.1,
-        "x": 760,
-        "h": 320
-       },
-       {
-        "at": 1.2,
-        "x": 1050,
-        "h": 300,
-        "c": "o"
-       },
-       {
-        "at": 2.3,
-        "x": 1380,
-        "h": 330
-       },
-       {
-        "at": 3.2,
-        "x": 1790,
-        "h": 130,
-        "goal": "blue",
-        "arc": 60
-       }
-      ],
-      "lines": [
-       {
-        "text": "The goal at zero seconds",
-        "at": [
-         "z",
-         -0.6
-        ],
-        "s": 76,
-        "up": false
-       }
-      ]
+      "label": "The goal at zero seconds",
+      "src": "s5final_02536",
+      "credit": ""
      }
     ],
     "seed": 95,
@@ -1153,44 +738,7 @@
    "lines": [
     "p6_12"
    ],
-   "snd": [
-    [
-     "ui",
-     96.205
-    ],
-    [
-     "tick",
-     96.305
-    ],
-    [
-     "tick",
-     97.405
-    ],
-    [
-     "tick",
-     98.505
-    ],
-    [
-     "tick",
-     99.405
-    ],
-    [
-     "tick",
-     96.275
-    ],
-    [
-     "thud",
-     97.405
-    ],
-    [
-     "thud",
-     98.505
-    ],
-    [
-     "thud",
-     99.405
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "s6",
@@ -1278,39 +826,39 @@
    "props": {
     "els": [
      {
-      "k": "rl_hud",
+      "k": "zvid",
+      "vsrc": "rlcs_intro",
+      "ss": 36,
       "at": 0,
-      "dim": 0.3,
-      "sb": {
-       "l": {
-        "name": "NRG",
-        "v": "World champions",
-        "at": [
-         "won",
-         -0.2
-        ]
-       },
-       "clock": {
-        "text": "2019",
-        "sub": "December"
-       },
-       "w": 560,
-       "vs": 50
-      },
-      "big": {
-       "at": [
-        "m",
-        -0.2
-       ],
-       "text": "Madrid",
-       "s": 220,
-       "top": "December 2019",
-       "sub": "The title they had missed by one overtime",
-       "subAt": [
-        "won",
-        0.6
-       ]
-      }
+      "label": "December 2019",
+      "sub": "Madrid",
+      "out": [
+       "v_nrg",
+       -0.4
+      ],
+      "src": "rlcs_intro_00360",
+      "credit": ""
+     },
+     {
+      "k": "zvid",
+      "vsrc": "s8final",
+      "ss": 60,
+      "at": [
+       "v_nrg",
+       -0.4
+      ],
+      "label": "NRG, world champions",
+      "sub": "The title they had missed by one overtime",
+      "labAt": [
+       "v_nrg",
+       0
+      ],
+      "subAt": [
+       "v_miss",
+       -0.3
+      ],
+      "src": "s8final_00600",
+      "credit": ""
      }
     ],
     "seed": 97,
@@ -1321,6 +869,8 @@
    "cues": {
     "m": 1.87,
     "won": 4.38,
+    "v_nrg": 2.66,
+    "v_miss": 5.77,
     "L_p6_13b": 0.0,
     "E_p6_13b": 7.98
    },
@@ -1328,20 +878,7 @@
    "lines": [
     "p6_13b"
    ],
-   "snd": [
-    [
-     "ui",
-     106.195
-    ],
-    [
-     "tick",
-     110.375
-    ],
-    [
-     "tick",
-     107.865
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "six",
@@ -1451,112 +988,112 @@
    "id": "p6_01",
    "start": 7.8,
    "dur": 5.445,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_01.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_01.wav",
    "text": "Rocket League was easy to watch. Two goals, one ball, five minutes on the clock."
   },
   {
    "id": "p6_02",
    "start": 14.165,
    "dur": 9.59,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_02.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_02.wav",
    "text": "Psyonix noticed how many people were watching it on Twitch. In March 2016 it announced a professional league: the Rocket League Championship Series."
   },
   {
    "id": "p6_03",
    "start": 24.675,
    "dur": 6.91,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_03.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_03.wav",
    "text": "The first season paid out 55,000 dollars. It was won by a team called iBUYPOWER Cosmic."
   },
   {
    "id": "p6_04",
    "start": 32.505,
    "dur": 6.44,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_04.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_04.wav",
    "text": "The second season: 125,000 dollars. The third: 300,000."
   },
   {
    "id": "p6_05",
    "start": 39.865,
    "dur": 7.32,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_05.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_05.wav",
    "text": "In July 2017 a Rocket League tournament was played at the Summer X Games, with the final streamed on ESPN3."
   },
   {
    "id": "p6_05b",
    "start": 47.585,
    "dur": 6.07,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_05b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_05b.wav",
    "text": "That summer, NBC Sports ran a tournament of its own, with 100,000 dollars in prizes."
   },
   {
    "id": "p6_06",
    "start": 54.575,
    "dur": 5.83,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_06.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_06.wav",
    "text": "In June 2018, the season five world championship came to the Copper Box Arena in London."
   },
   {
    "id": "p6_07",
    "start": 61.325,
    "dur": 7.23,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_07.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_07.wav",
    "text": "The final was Dignitas, whose players were the reigning champions, against NRG. It went to a seventh game."
   },
   {
    "id": "p6_08",
    "start": 69.475,
    "dur": 4.08,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_08.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_08.wav",
    "text": "In the last seconds, Dignitas scored. It looked like the title."
   },
   {
    "id": "p6_09",
    "start": 74.475,
    "dur": 6.37,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_09.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_09.wav",
    "text": "But in Rocket League, the match does not end when the clock reaches zero. It ends when the ball touches the ground."
   },
   {
    "id": "p6_10",
    "start": 81.865,
    "dur": 6.82,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_10.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_10.wav",
    "text": "The ball stayed up. And after time had expired, an NRG rookie who played as jstn put it in the net."
   },
   {
    "id": "p6_11",
    "start": 89.705,
    "dur": 5.58,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_11.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_11.wav",
    "text": "Overtime. Dignitas won it anyway, and took the 100,000 dollar first prize."
   },
   {
    "id": "p6_12",
    "start": 96.205,
    "dur": 3.59,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_12.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_12.wav",
    "text": "But the goal at zero seconds is the one people still replay."
   },
   {
    "id": "p6_13",
    "start": 100.815,
    "dur": 4.46,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_13.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_13.wav",
    "text": "That September, the season six prize pool reached 1 million dollars."
   },
   {
    "id": "p6_13b",
    "start": 106.195,
    "dur": 7.98,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_13b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_13b.wav",
    "text": "And in December 2019, in Madrid, NRG and jstn won the world championship they had missed by one overtime."
   },
   {
    "id": "p6_14",
    "start": 115.095,
    "dur": 9.068,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p6_14.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p6_14.wav",
    "text": "In 2020 the world championship was cancelled by the pandemic. When the series returned in full, in 2021, the prize pool was 6 million."
   }
  ],

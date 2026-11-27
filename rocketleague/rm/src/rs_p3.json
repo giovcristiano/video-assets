@@ -109,6 +109,23 @@
         }
        ]
       }
+     },
+     {
+      "k": "zvid",
+      "vsrc": "bullet",
+      "ss": 60,
+      "at": [
+       "v_b",
+       -0.2
+      ],
+      "label": "Bulletstorm",
+      "sub": "Contract work",
+      "out": [
+       "v_h",
+       -0.15
+      ],
+      "src": "bullet_00600",
+      "credit": ""
      }
     ],
     "seed": 36,
@@ -122,6 +139,8 @@
     "h": 6.14,
     "m": 7.01,
     "x": 8.37,
+    "v_b": 5.09,
+    "v_h": 6.14,
     "L_p3_02": 0.0,
     "E_p3_02": 9.1
    },
@@ -184,6 +203,22 @@
        "c": "#1c3f8f"
       },
       "note": "Illustration: one seat, one employee"
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp1",
+      "ss": 19,
+      "at": [
+       "v_fan",
+       -0.3
+      ],
+      "label": "Battle-Cars",
+      "sub": "A small fan base would not let go",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "src": "sarp1_00190",
+      "credit": ""
      }
     ],
     "seed": 37,
@@ -194,6 +229,7 @@
    "cues": {
     "h": 0.71,
     "fan": 3.97,
+    "v_fan": 3.5,
     "L_p3_03": 0.0,
     "E_p3_03": 6.495
    },
@@ -437,27 +473,18 @@
    "props": {
     "els": [
      {
-      "k": "rl_kick",
+      "k": "zvid",
+      "vsrc": "ps_ann",
+      "ss": 34,
       "at": 0,
-      "top": "Full development",
-      "items": [
-       {
-        "label": "2013",
-        "at": [
-         "y",
-         -0.2
-        ]
-       }
+      "label": "2013",
+      "sub": "Full development begins",
+      "labAt": [
+       "v_y",
+       -0.2
       ],
-      "goAt": [
-       "y",
-       0.6
-      ],
-      "sub": "Paid for by the contract jobs",
-      "subAt": [
-       "paid",
-       -0.6
-      ]
+      "src": "ps_ann_00340",
+      "credit": ""
      }
     ],
     "seed": 41,
@@ -468,6 +495,7 @@
    "cues": {
     "y": 1.48,
     "paid": 3.73,
+    "v_y": 1.48,
     "L_p3_06": -0.0,
     "E_p3_06": 4.565
    },
@@ -475,24 +503,7 @@
    "lines": [
     "p3_06"
    ],
-   "snd": [
-    [
-     "ui",
-     50.144
-    ],
-    [
-     "tick",
-     51.424
-    ],
-    [
-     "whoosh1",
-     52.224
-    ],
-    [
-     "thud",
-     53.024
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "hard",
@@ -500,36 +511,18 @@
    "props": {
     "els": [
      {
-      "k": "rl_gauge",
+      "k": "zvid",
+      "vsrc": "ps_ann",
+      "ss": 43,
       "at": 0,
-      "top": "The pace of the game",
-      "steps": [
-       {
-        "to": 100,
-        "at": [
-         "hc",
-         -0.3
-        ],
-        "dur": 0.8,
-        "text": "Hardcore",
-        "label": "Battle-Cars"
-       },
-       {
-        "to": 62,
-        "at": [
-         "slow",
-         -0.5
-        ],
-        "dur": 1.0,
-        "text": "Slower",
-        "label": "The sequel"
-       }
+      "label": "A slower pace",
+      "sub": "New players had been crushed by skilled ones",
+      "labAt": [
+       "v_s",
+       -0.3
       ],
-      "sub": "New players were crushed by skilled ones",
-      "subAt": [
-       "cr",
-       -0.4
-      ]
+      "src": "ps_ann_00430",
+      "credit": ""
      }
     ],
     "seed": 42,
@@ -541,6 +534,7 @@
     "hc": 1.7,
     "cr": 3.68,
     "slow": 6.33,
+    "v_s": 5.36,
     "L_p3_07": -0.0,
     "E_p3_07": 7.0
    },
@@ -548,30 +542,7 @@
    "lines": [
     "p3_07"
    ],
-   "snd": [
-    [
-     "ui",
-     55.629
-    ],
-    [
-     "roll",
-     57.029,
-     57.829
-    ],
-    [
-     "land",
-     57.829
-    ],
-    [
-     "roll",
-     61.459,
-     62.459
-    ],
-    [
-     "land",
-     62.459
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "fps",
@@ -651,37 +622,31 @@
    "props": {
     "els": [
      {
-      "k": "rl_menu",
+      "k": "zvid",
+      "vsrc": "omg",
+      "ss": 27,
       "at": 0,
-      "top": "The sequel\u2019s menu",
-      "sub": "In Battle-Cars, very few players had gone online",
-      "subAt": [
-       "few",
-       -0.2
+      "label": "Battle-Cars",
+      "sub": "Very few players had ever gone online",
+      "out": [
+       "v_so",
+       -0.3
       ],
-      "y": 330,
-      "items": [
-       {
-        "label": "Season",
-        "v": "Single player",
-        "at": [
-         "sp",
-         -0.3
-        ],
-        "selAt": [
-         "sp",
-         0.2
-        ]
-       },
-       {
-        "label": "Play online",
-        "v": "Real opponents",
-        "at": [
-         "real",
-         -0.5
-        ]
-       }
-      ]
+      "src": "omg_00270",
+      "credit": ""
+     },
+     {
+      "k": "zvid",
+      "vsrc": "omg",
+      "ss": 38.4,
+      "at": [
+       "v_so",
+       -0.3
+      ],
+      "label": "A single-player season",
+      "sub": "Built to push people towards real opponents",
+      "src": "omg_00384",
+      "credit": ""
      }
     ],
     "seed": 44,
@@ -693,6 +658,7 @@
     "few": 1.03,
     "sp": 4.63,
     "real": 7.44,
+    "v_so": 3.57,
     "L_p3_08b": -0.0,
     "E_p3_08b": 8.55
    },
@@ -700,24 +666,7 @@
    "lines": [
     "p3_08b"
    ],
-   "snd": [
-    [
-     "ui",
-     67.529
-    ],
-    [
-     "tick",
-     71.859
-    ],
-    [
-     "pop",
-     72.359
-    ],
-    [
-     "tick",
-     74.469
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "tried",
@@ -844,23 +793,18 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "k_g2",
+      "k": "zvid",
+      "vsrc": "omg",
+      "ss": 9,
       "at": 0,
-      "credit": "Rocket League \u00b7 Psyonix / Epic Games",
       "label": "Scale",
       "sub": "Full-sized cars, not radio-controlled toys",
       "labAt": [
        "scale",
        -0.2
       ],
-      "b": 1.0,
-      "sat": 1.0,
-      "zoom": [
-       1.03,
-       1.1
-      ],
-      "vig": 0.4
+      "src": "omg_00090",
+      "credit": ""
      }
     ],
     "seed": 46,
@@ -878,12 +822,7 @@
    "lines": [
     "p3_10b"
    ],
-   "snd": [
-    [
-     "paper",
-     89.029
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "serv",
@@ -1133,6 +1072,21 @@
        "rl",
        0.6
       ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "teaser14",
+      "ss": 29.1,
+      "at": [
+       "v_rl",
+       -0.5
+      ],
+      "sync": [
+       "v_rl",
+       29.6
+      ],
+      "src": "teaser14_00291",
+      "credit": ""
      }
     ],
     "seed": 51,
@@ -1143,6 +1097,7 @@
    "cues": {
     "feb": 0.16,
     "rl": 3.46,
+    "v_rl": 3.46,
     "L_p3_14": -0.0,
     "E_p3_14": 4.504
    },
@@ -1175,126 +1130,126 @@
    "id": "p3_01",
    "start": 7.8,
    "dur": 4.369,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_01.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_01.wav",
    "text": "In December 2009 the studio moved again, to San Diego."
   },
   {
    "id": "p3_02",
    "start": 13.089,
    "dur": 9.1,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_02.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_02.wav",
    "text": "It had about fifty employees. Nearly all of them worked on other companies' games: Bulletstorm, Homefront, Mass Effect 3, XCOM."
   },
   {
    "id": "p3_03",
    "start": 23.109,
    "dur": 6.495,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_03.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_03.wav",
    "text": "Hagewood kept a handful of people on a sequel to Battle-Cars. The game had a small fan base that would not let go of it."
   },
   {
    "id": "p3_04",
    "start": 30.624,
    "dur": 8.24,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_04.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_04.wav",
    "text": "In March 2011 Psyonix confirmed the sequel existed. It also said it was struggling to find a publisher, or the money to publish it alone."
   },
   {
    "id": "p3_05",
    "start": 39.784,
    "dur": 4.3,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_05.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_05.wav",
    "text": "That year it pitched the idea to Electronic Arts. The pitch failed."
   },
   {
    "id": "p3_02b",
    "start": 45.104,
    "dur": 4.12,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_02b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_02b.wav",
    "text": "In 2012 it released a mobile shooter of its own, ARC Squadron."
   },
   {
    "id": "p3_06",
    "start": 50.144,
    "dur": 4.565,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_06.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_06.wav",
    "text": "Full development began around 2013. The contract jobs paid for it."
   },
   {
    "id": "p3_07",
    "start": 55.629,
    "dur": 7.0,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_07.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_07.wav",
    "text": "Hagewood thought the first game had been too hardcore. New players were crushed by skilled ones. So the pace was slowed."
   },
   {
    "id": "p3_08",
    "start": 63.549,
    "dur": 3.06,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_08.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_08.wav",
    "text": "The frame rate went from thirty frames a second to sixty."
   },
   {
    "id": "p3_08b",
    "start": 67.529,
    "dur": 8.55,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_08b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_08b.wav",
    "text": "In Battle-Cars, very few players had ever gone online. So the sequel got a single-player season, built to push people towards real opponents."
   },
   {
    "id": "p3_09",
    "start": 76.999,
    "dur": 6.64,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_09.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_09.wav",
    "text": "The team tried power-ups. They tried a grittier look. They tried an open world, where you drove from stadium to stadium."
   },
   {
    "id": "p3_10",
    "start": 84.039,
    "dur": 3.87,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_10.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_10.wav",
    "text": "Then they threw all of it out, and stripped the game back to its core."
   },
   {
    "id": "p3_10b",
    "start": 89.029,
    "dur": 6.89,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_10b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_10b.wav",
    "text": "One thing they did keep working on was scale. The cars had to feel full-sized, not like radio-controlled toys."
   },
   {
    "id": "p3_11",
    "start": 96.839,
    "dur": 6.73,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_11.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_11.wav",
    "text": "Battle-Cars had relied on players hosting matches themselves. This time Psyonix paid for dedicated servers."
   },
   {
    "id": "p3_12",
    "start": 104.489,
    "dur": 7.53,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_12.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_12.wav",
    "text": "It planned to make the game free to play, built the systems for it, and then removed them. It would be sold, with cosmetic extras only."
   },
   {
    "id": "p3_13",
    "start": 112.939,
    "dur": 3.905,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_13.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_13.wav",
    "text": "And it needed a shorter name. One that would fit in a digital store."
   },
   {
    "id": "p3_13b",
    "start": 117.764,
    "dur": 7.028,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_13b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_13b.wav",
    "text": "The design director, Corey Davis, later gave his verdict on the old one. The worst game name of all time."
   },
   {
    "id": "p3_14",
    "start": 125.912,
    "dur": 4.504,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p3_14.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p3_14.wav",
    "text": "In February 2014, the sequel was announced as Rocket League."
   }
  ],

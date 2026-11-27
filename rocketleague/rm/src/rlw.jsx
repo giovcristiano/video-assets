@@ -15,6 +15,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, eio, lerp, rnd} from './lib.jsx';
 import {TH} from './edtheme.js';
+import {VidIn} from './ed.jsx';
 export const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
 export const RL = {blue: '#1c8cff', orange: '#ff8a1c', pitch: '#2c8a4b', pitch2: '#267c43', night: '#070b18', panel: 'rgba(8,14,34,.86)', gold: '#ffd23c', red: '#ff4055', green: '#39e58c', cyan: '#5fe3ff', purple: '#b45cff'};
 export const Tx = ({children, s = 40, w = 400, c = '#fff', f = TH.font, lh = 1.2, ls, it, up, style}) => <div style={{fontFamily: f, fontWeight: w, fontSize: s, color: c, lineHeight: lh, letterSpacing: ls, fontFeatureSettings: '"tnum" 1', textTransform: up ? 'uppercase' : 'none', transform: it ? 'skewX(-9deg)' : undefined, ...style}}>{children}</div>;
@@ -115,9 +116,11 @@ export const RlKick = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if (
 // ---- the match HUD over the arena or a real picture
 export const RlHud = ({t, c, sd = 8, ...e}) => { const at = A(c, e.at, 0); if (t < at) return null; const kk = clamp((t - at) / Math.max(3, sd - at)); const g = e.gauge; const rx = -31, ry = lerp(-24, -14, kk);
   return <AbsoluteFill style={fin(t, at, .45)}>
-    {e.bg === 'arena' || !e.bg ? <Arena t={t} rx={rx} ry={ry} cy={e.cy ?? 700} s={e.sc ?? .78} dim={e.dim ?? .18}>
+    {(e.bg === 'arena' || !e.bg) && !e.bgv ? <Arena t={t} rx={rx} ry={ry} cy={e.cy ?? 700} s={e.sc ?? .78} dim={e.dim ?? .18}>
         {(e.cars ?? [0, 1, 2, 3]).map(i => { const p = idle(t, i); return <Car key={i} x={p.x} z={p.z} yaw={p.yaw} c={i % 2 ? RL.orange : RL.blue} boost={(Math.sin(t * 1.3 + i * 2) > .5) ? .6 : 0}/>; })}
         {e.ball !== false && <Ball x={Math.sin(t * .8) * 500} y={Math.abs(Math.sin(t * 1.7)) * 300} z={Math.cos(t * .6) * 300} r={66} rx={rx} ry={ry}/>}</Arena>
+      : e.bgv ? <><VidIn src={e.bgv} at={at} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, objectFit: 'cover', filter: `brightness(${e.b ?? .62})`}}/>
+        <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(4,6,14,0) 40%, rgba(4,6,14,.55) 100%)'}}/></>
       : <><Img src={staticFile(`a/photos/${e.bg}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', objectPosition: e.pos || '50% 50%', transform: `scale(${lerp(1.04, 1.12, kk)})`, filter: `brightness(${e.b ?? .6})`}}/>
         <AbsoluteFill style={{background: 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(4,6,14,0) 40%, rgba(4,6,14,.6) 100%)'}}/></>}
     {e.sb && <Score t={t} c={c} sb={e.sb} at={at}/>}

@@ -116,44 +116,21 @@
    "props": {
     "els": [
      {
-      "k": "rl_hud",
+      "k": "zvid",
+      "vsrc": "pitch",
+      "ss": 27,
       "at": 0,
-      "ball": false,
-      "cars": [
-       0,
-       2
+      "label": "The prototype, 2006",
+      "sub": "Cars on platform courses, racing the clock",
+      "frame": "pc",
+      "w": 1504,
+      "h": 846,
+      "labAt": [
+       "v_t",
+       -0.2
       ],
-      "sb": {
-       "l": {
-        "name": "A game of its own",
-        "v": "2006",
-        "at": [
-         "y",
-         -0.2
-        ]
-       },
-       "clock": {
-        "from": 75,
-        "to": 68,
-        "at": [
-         "cl",
-         -0.5
-        ],
-        "dur": 4,
-        "sub": "Time trial"
-       },
-       "w": 420
-      },
-      "big": {
-       "at": [
-        "ta",
-        -0.2
-       ],
-       "text": "Track Addict",
-       "s": 170,
-       "top": "Cars on platform courses",
-       "y": 330
-      }
+      "src": "pitch_00270",
+      "credit": ""
      }
     ],
     "seed": 24,
@@ -165,6 +142,7 @@
     "y": 0.36,
     "ta": 4.12,
     "cl": 7.13,
+    "v_t": 4.12,
     "L_p2_03": 0.0,
     "E_p2_03": 8.22
    },
@@ -172,29 +150,7 @@
    "lines": [
     "p2_03"
    ],
-   "snd": [
-    [
-     "ui",
-     20.91
-    ],
-    [
-     "tick",
-     21.07
-    ],
-    [
-     "roll",
-     27.54,
-     31.54
-    ],
-    [
-     "land",
-     31.54
-    ],
-    [
-     "tick",
-     24.83
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "ms",
@@ -284,6 +240,20 @@
         "sub": "rebuilt around it"
        }
       ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp2",
+      "ss": 3,
+      "at": [
+       "v_r",
+       -0.3
+      ],
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "src": "sarp2_00030",
+      "credit": ""
      }
     ],
     "seed": 26,
@@ -295,6 +265,7 @@
     "drop": 2.1,
     "enj": 5.32,
     "re": 6.8,
+    "v_r": 6.8,
     "L_p2_05": -0.0,
     "E_p2_05": 4.44,
     "L_p2_06": 4.94,
@@ -409,25 +380,21 @@
    "props": {
     "els": [
      {
-      "k": "rl_gauge",
+      "k": "zvid",
+      "vsrc": "sarp1",
+      "ss": 12,
       "at": 0,
-      "top": "The rocket",
-      "steps": [
-       {
-        "to": 100,
-        "at": [
-         "sp",
-         -0.3
-        ],
-        "dur": 1.2
-       }
-      ],
-      "label": "Boost",
+      "label": "Rocket boost",
       "sub": "With the physics engine, the cars could fly",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
       "subAt": [
-       "fly",
-       -0.3
-      ]
+       "v_f",
+       -0.6
+      ],
+      "src": "sarp1_00120",
+      "credit": ""
      }
     ],
     "seed": 28,
@@ -438,6 +405,7 @@
    "cues": {
     "sp": 1.96,
     "fly": 5.08,
+    "v_f": 4.96,
     "L_p2_08": -0.0,
     "E_p2_08": 7.7
    },
@@ -445,21 +413,7 @@
    "lines": [
     "p2_08"
    ],
-   "snd": [
-    [
-     "ui",
-     49.315
-    ],
-    [
-     "roll",
-     50.975,
-     52.175
-    ],
-    [
-     "land",
-     52.175
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "rules",
@@ -717,26 +671,25 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "ps3",
+      "k": "zvid",
+      "vsrc": "sarp2",
+      "ss": 44,
       "at": 0,
-      "credit": "Evan-Amos \u00b7 Public domain",
       "label": "PlayStation 3",
       "sub": "Published by the studio itself",
-      "labAt": [
-       "alone",
-       0.2
-      ],
-      "zoom": [
-       1.0,
-       1.06
-      ],
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
       "out": [
        "oct",
        0.9
       ],
-      "b": 0.92,
-      "vig": 0.4
+      "labAt": [
+       "alone",
+       0.2
+      ],
+      "src": "sarp2_00440",
+      "credit": ""
      },
      {
       "k": "rl_patch",
@@ -799,10 +752,6 @@
    ],
    "snd": [
     [
-     "paper",
-     74.71
-    ],
-    [
      "ui",
      79.16
     ],
@@ -854,6 +803,20 @@
        "s": 42,
        "c": "#1c3f8f"
       }
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp_robo",
+      "ss": 30.3,
+      "at": [
+       "v_s",
+       -0.25
+      ],
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "src": "sarp_robo_00303",
+      "credit": ""
      }
     ],
     "seed": 32,
@@ -864,6 +827,7 @@
    "cues": {
     "long": 0.75,
     "ss": 4.48,
+    "v_s": 4.48,
     "L_p2_11": -0.0,
     "E_p2_11": 3.95,
     "L_p2_12": 4.45,
@@ -891,53 +855,40 @@
    "props": {
     "els": [
      {
-      "k": "rl_store",
+      "k": "zvid",
+      "vsrc": "sarp1",
+      "ss": 28,
       "at": 0,
-      "era": "ps3",
-      "store": "PlayStation Network",
-      "title": "Battle-Cars",
-      "by": "Psyonix \u00b7 2008",
-      "prices": [
-       {
-        "at": 0.3,
-        "text": "Full price"
-       },
-       {
-        "at": [
-         "cut",
-         -0.2
-        ],
-        "text": "Price cut",
-        "c": "#b01226"
-       }
+      "label": "More than 2 million downloads",
+      "sub": "Reviews were mixed",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "out": [
+       "v_cut",
+       -0.6
       ],
-      "rows": [
-       {
-        "k": "Downloads",
-        "to": 2,
-        "unit": "M+",
-        "at": [
-         "two",
-         -0.3
-        ],
-        "dur": 0.8
-       },
-       {
-        "k": "Reviews",
-        "v": "Mixed",
-        "at": [
-         "mix",
-         -0.2
-        ]
-       }
+      "subAt": [
+       "v_m",
+       -0.2
       ],
-      "banner": {
-       "at": [
-        "not",
-        -0.1
-       ],
-       "text": "Not considered a success"
-      }
+      "src": "sarp1_00280",
+      "credit": ""
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp2",
+      "ss": 45,
+      "at": [
+       "v_cut",
+       -0.6
+      ],
+      "label": "Not considered a success",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "src": "sarp2_00450",
+      "credit": ""
      }
     ],
     "seed": 33,
@@ -950,6 +901,8 @@
     "mix": 4.11,
     "cut": 6.3,
     "not": 7.55,
+    "v_m": 3.47,
+    "v_cut": 5.23,
     "L_p2_13": -0.0,
     "E_p2_13": 4.8,
     "L_p2_13b": 5.2,
@@ -960,37 +913,7 @@
     "p2_13",
     "p2_13b"
    ],
-   "snd": [
-    [
-     "ui",
-     95.67
-    ],
-    [
-     "tick",
-     95.97
-    ],
-    [
-     "tick",
-     101.77
-    ],
-    [
-     "roll",
-     96.84,
-     97.64
-    ],
-    [
-     "land",
-     97.64
-    ],
-    [
-     "tick",
-     99.58
-    ],
-    [
-     "tick",
-     103.12
-    ]
-   ]
+   "snd": []
   },
   {
    "name": "even",
@@ -1032,7 +955,10 @@
         ],
         "s": 50
        }
-      ]
+      ],
+      "bgv": "sarp2_00300",
+      "b": 0.5,
+      "bg": "video"
      }
     ],
     "seed": 34,
@@ -1071,119 +997,119 @@
    "id": "p2_01",
    "start": 7.8,
    "dur": 5.27,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_01.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_01.wav",
    "text": "In Raleigh, Psyonix was mostly Hagewood and interns from nearby universities."
   },
   {
    "id": "p2_02",
    "start": 13.47,
    "dur": 6.42,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_02.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_02.wav",
    "text": "It survived on contract work for Epic, helping with games such as Gears of War and Unreal Tournament 3."
   },
   {
    "id": "p2_03",
    "start": 20.91,
    "dur": 8.22,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_03.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_03.wav",
    "text": "In 2006 the team designed a game of its own. It was called Track Addict: cars on platform courses, racing the clock."
   },
   {
    "id": "p2_04",
    "start": 30.05,
    "dur": 2.56,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_04.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_04.wav",
    "text": "Microsoft agreed to release it on Xbox."
   },
   {
    "id": "p2_05",
    "start": 33.53,
    "dur": 4.44,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_05.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_05.wav",
    "text": "Then, during development, somebody dropped a soccer ball into one of the levels."
   },
   {
    "id": "p2_06",
    "start": 38.47,
    "dur": 4.13,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_06.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_06.wav",
    "text": "The team enjoyed it so much that they rebuilt the whole game around the ball."
   },
   {
    "id": "p2_07",
    "start": 43.72,
    "dur": 4.675,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_07.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_07.wav",
    "text": "Hagewood told Microsoft about the change of direction. The two companies parted ways."
   },
   {
    "id": "p2_08",
    "start": 49.315,
    "dur": 7.7,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_08.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_08.wav",
    "text": "The rocket was meant to be a simple speed boost. But with the physics engine, the cars could fly off the ground and around the arena."
   },
   {
    "id": "p2_08b",
    "start": 57.935,
    "dur": 8.395,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_08b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_08b.wav",
    "text": "The ball was far bigger than the cars. A match lasted five minutes. A second jump, in mid-air, let a car climb to meet it."
   },
   {
    "id": "p2_09",
    "start": 67.35,
    "dur": 6.34,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_09.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_09.wav",
    "text": "Psyonix pitched it to publishers as soccer, but with rocket-powered cars. None of them were interested."
   },
   {
    "id": "p2_10",
    "start": 74.71,
    "dur": 6.58,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_10.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_10.wav",
    "text": "So the studio published it alone, on the PlayStation 3, in October 2008, with almost no marketing."
   },
   {
    "id": "p2_10b",
    "start": 81.69,
    "dur": 2.605,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_10b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_10b.wav",
    "text": "Europe got it in February 2009."
   },
   {
    "id": "p2_11",
    "start": 85.215,
    "dur": 3.95,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_11.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_11.wav",
    "text": "It chose an unusually long name, hoping that would get attention."
   },
   {
    "id": "p2_12",
    "start": 89.665,
    "dur": 4.785,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_12.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_12.wav",
    "text": "Supersonic Acrobatic Rocket-Powered Battle-Cars."
   },
   {
    "id": "p2_13",
    "start": 95.67,
    "dur": 4.8,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_13.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_13.wav",
    "text": "It was downloaded more than two million times. Reviews were mixed."
   },
   {
    "id": "p2_13b",
    "start": 100.87,
    "dur": 4.0,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_13b.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_13b.wav",
    "text": "Even after the studio cut the price, it was not considered a success."
   },
   {
    "id": "p2_14",
    "start": 105.79,
    "dur": 4.561,
-   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_14.wav",
+   "file": "/dev/shm/tg/rl/tts/ev/vincent/lines/p2_14.wav",
    "text": "It broke even, and that was all. Psyonix went back to contract work."
   }
  ],
