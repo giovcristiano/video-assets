@@ -4,7 +4,8 @@
 # Chunks that already exist are kept: delete rm/out/full/p<n>/cNN.mp4 to re-render them.
 R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; date
 . /opt/nvm/nvm.sh 2>/dev/null; . /workspace/tg/venv/bin/activate 2>/dev/null
-export RB_BUNDLE=${RB_BUNDLE:-$R/bundle} TMPDIR=$R/tmp; mkdir -p $TMPDIR rm/out/full
+export GL=${GL:-angle-egl} RB_BUNDLE=${RB_BUNDLE:-$R/bundle} TMPDIR=$R/tmp;   # angle-egl uses the box GPUs: 7x faster than swangle, same pixels (checked 27 Nov)
+ mkdir -p $TMPDIR rm/out/full
 OUTF=$R/${OUT:-The_Entire_Story_of_Roblox_v2_1080p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8 9}
 cd rm; [ -n "$NOBUNDLE" ] || node render_par.mjs bundle > out/full/bundle.log 2>&1 || { echo "BUNDLE FAILED"; tail -5 out/full/bundle.log; exit 1; }
 for pass in 1 2 3 4; do for n in $PARTS; do
