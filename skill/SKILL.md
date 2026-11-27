@@ -23,7 +23,7 @@ The channel is **NomicsTube** (Gio named it on 24 Nov 2026; "Economics of X" was
 - "This is an ECONOMICS VIDEO so more than animation it needs to be CINEMATIC with REAL photos and REAL quotes or real examples." Five motion-graphics styles and a "Bold Split" style were all rejected. Do not go back to them.
 - "The audio/script is perfect": Trevor, short spoken lines, plain words.
 - No photo credits on screen: "we can just have a 'photo credits upon request' line". Place names as small labels are fine.
-- Length: "over 10 minutes minimum", and for the McDonald's film "like 20 minutes, go in depth on everything".
+- Length: **20 minutes or more, every film** (about 3,000+ narrated words). On 27 Nov 2026 six films delivered at 10 to 11 minutes were sent back: "Each video should be 20 minutes + in length, otherwise how are we going to make money". The older lines ("over 10 minutes minimum"; for McDonald's "like 20 minutes, go in depth on everything") are superseded: "you choose the length" still means over 20.
 - Once a cut is approved: "CHANGE NOTHING". New material is added after or between; approved minutes stay frame-for-frame (re-encode at most).
 - Full quality only: "no need to make a smaller copy, just upload on git, otherwise we lose quality".
 - Visuals are made by hand in code. Never use AI image or video generation for footage. ElevenLabs is for the narration voice only.
