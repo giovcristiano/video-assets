@@ -2,7 +2,7 @@
 # The whole Roblox film: mix every part, render every part in chunks, join, master, check.   PAR=4 CONC=6 bash h1/final.sh
 # Chunks that already exist are kept: delete rm/out/full/p<n> to re-render a part.
 R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; date
-. /opt/nvm/nvm.sh 2>/dev/null; source /venv/main/bin/activate 2>/dev/null
+. /opt/nvm/nvm.sh 2>/dev/null; . /workspace/tg/venv/bin/activate 2>/dev/null
 OUTF=$R/${OUT:-The_Entire_Story_of_Roblox_1080p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8 9}; mkdir -p rm/out/full
 export H1_VOICE=vincent
 for n in $PARTS; do if [ $n = 1 ]; then python h1/mix1.py > rm/out/full/mix$n.log 2>&1; else python h1/mixn.py $n > rm/out/full/mix$n.log 2>&1; fi; tail -1 rm/out/full/mix$n.log; done

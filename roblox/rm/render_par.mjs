@@ -1,9 +1,9 @@
 // Parallel chunk renderer for a many-core machine: one bundle, then one process per chunk.
-//   node render_par.mjs bundle                      -> builds /tmp/rb-bundle
+//   node render_par.mjs bundle                      -> builds $RB_BUNDLE
 //   node render_par.mjs chunk <comp> <dir> <i> [chunkFrames=600]   -> <dir>/cNN.mp4
 import {bundle} from '@remotion/bundler'; import {renderMedia, selectComposition, openBrowser} from '@remotion/renderer';
 import path from 'path'; import fs from 'fs';
-const B = process.env.RB_BUNDLE || '/dev/shm/tg/roblox/bundle'; const [cmd, ID, DIR, I, CHS] = process.argv.slice(2); const GL = {gl: process.env.GL || 'swangle'};
+const B = process.env.RB_BUNDLE || '/workspace/tg/roblox/bundle'; const [cmd, ID, DIR, I, CHS] = process.argv.slice(2); const GL = {gl: process.env.GL || 'swangle'};
 if (cmd === 'bundle') { fs.rmSync(B, {recursive: true, force: true}); await bundle({entryPoint: path.resolve('src/index.jsx'), enableCaching: false, outDir: B}); console.log('bundled'); process.exit(0); }
 const CH = +(CHS || 600), i = +I; fs.mkdirSync(DIR, {recursive: true});
 const browser = await openBrowser('chrome', {chromiumOptions: GL});
