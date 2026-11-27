@@ -33,7 +33,7 @@ C('c_coc', LS, 12, 6.9);                             P(1, 'coc', 'c_coc', 1.4, a
 C('c_old', FL, 40, 7.9, 'phone', TAB);               P(1, 'old', 'c_old', after='ka_king47')
 C('c_phone', FL, 110, 5.0, 'phone', TAB, cx=640);    P(1, 'phone', 'c_phone', 3.9, label='Made for a phone', sub='Held upright, in one hand', lx=1130, ly=470, labAt=4.6)
 # ---- 2
-C('c_whole', FL, 84, 5.4);                           P(2, 'whole', 'c_whole', 0, 4.0)
+C('c_whole', FL, 84.3, 5.4);                           P(2, 'whole', 'c_whole', 0, 4.0)
 # dropped 28 Nov 2026 (keep the mix): C('c_elixir', FL, 112, 7.2, 'phone', TAB)
 # dropped 28 Nov 2026 (keep the mix): C('c_crown', FL, 222.5, 7.0)
 C('c_clock', FL, 196.5, 6.2, 'phone', TAB);          P(2, 'clock', 'c_clock', 5.4)
@@ -41,10 +41,10 @@ C('c_chest', EA, 15.3, 4.6);                         P(2, 'chest', 'c_chest', 0,
 # dropped 28 Nov 2026 (keep the mix): C('c_world', GL, 1.0, 9.0)
 # ---- 3
 C('c_march', LS, 6, 4.3);                            P(3, 'march', 'c_march', 5.0, 8.3)
-C('c_bil1', EW, 12, 4.2);                            P(3, 'billion', 'c_bil1', 2.6, 5.6)
+C('c_bil1', EW, 12.3, 4.2);                            P(3, 'billion', 'c_bil1', 2.6, 5.6)
 C('c_bil2', TO, 78, 5.0);                             P(3, 'billion', 'c_bil2', 8.9)
 C('c_tencent', FL, 119, 4.4);                        P(3, 'tencent', 'c_tencent', 7.9, 10.9)
-C('c_y16a', EW, 6, 6.9);                             P(3, 'y2016', 'c_y16a', 0, 6.0, after='ka_rock')
+C('c_y16a', EW, 6, 6.9);                             P(3, 'y2016', 'c_y16a', 0, 3.2, after='ka_rock')     # the trailer's title card follows: the key art takes over
 C('c_y16b', LS, 19, 5.4);                            P(3, 'y2016', 'c_y16b', 8.0, 12.8)
 C('c_y17', MKN, 40.5, 5.6);                          P(3, 'y2017', 'c_y17', 13.4)
 # dropped 28 Nov 2026 (keep the mix): C('c_sport', CC, 0, 5.0)
@@ -87,7 +87,7 @@ src('fk_160290', 'Vikings_LoadingScreen', '2026', 'Supercell fan kit'); src('fk_
 TVR = [1230, 1080, 690, 0]     # TV Royale: a presenter stands on the left third. Only the game picture on the right is used.
 WFC = [950, 1080, 0, 0]       # the 2017 broadcast: the match is the left half, the players' cameras the right. Only the match is used.
 C('c_july', HER, 20.3, 4.3, 'frame', TVR, h=940);                        P(0, 'july', 'c_july', 0, 3.8, after='ka_evergreen')
-C('c_july2', HER, 28.1, 4.0, 'frame', TVR, h=940);                        P(0, 'july', 'c_july2', 6.5)
+C('c_july2', HER, 29.3, 3.5, 'frame', TVR, h=940);                        P(0, 'july', 'c_july2', 6.5)
 # ---- 4 (the rest)
 C('c_crl', WF1, 22, 5.0, 'frame', WFC, h=1000);                             P(4, 'crl', 'c_crl', 0, 4.4, after='crl', label='The Clash Royale League', labAt=1.3)
 # dropped 28 Nov 2026 (keep the mix): C('c_qual', WF1, 4, 4.6, 'frame', WFC, h=1000)
@@ -97,7 +97,7 @@ C('c_adds1', CWA, 10, 3.6);                          P(5, 'adds', 'c_adds1', 0, 
 C('c_adds2', PR, 22, 4.2);                         P(5, 'adds', 'c_adds2', 6.4, 10.0)
 C('c_cw2', CW2, 5, 4.2);                             P(5, 'cw2', 'c_cw2', 0, 3.6, after='ls_cw2')
 # dropped 28 Nov 2026 (keep the mix): C('c_three', HEI, 32, 3.7)
-C('c_hard', GOB, 17, 6.9);                           P(5, 'hard', 'c_hard', label='Years, or money', ls=64, labAt=4.0)
+C('c_hard', FL, 214, 6.9);                           P(5, 'hard', 'c_hard', label='Years, or money', ls=64, labAt=4.0)
 # ---- 6
 C('c_max', CHA, 2, 4.6);                             P(6, 'max', 'c_max', 6.5, 10.5)
 C('c_champ', CHA, 44, 3.7);                          P(6, 'champ', 'c_champ', 0, 3.1, after='ls_champions')
@@ -113,11 +113,11 @@ C('c_rates', EVR, 30, 6.0);                          P(7, 'rates', 'c_rates', af
 C('c_double', EVO, 76.5, 4.0);                       P(7, 'double', 'c_double', 0, 3.0, after='ka_exe')
 C('c_viral1', FRE, 9.0, 4.7);                         P(7, 'viral', 'c_viral1', 0, 4.1, after='ka_archer')
 C('c_viral2', EVO, 81, 5.2);                         P(7, 'viral', 'c_viral2', 4.1, 8.7, after='ka_gbarrel')
-C('c_lucky', LUC, 12.6, 5.1, 'frame', TVR, h=940);                         P(7, 'lucky', 'c_lucky', 1.9)
+C('c_lucky', LUC, 12.8, 5.1, 'frame', TVR, h=940);                         P(7, 'lucky', 'c_lucky', 1.9)
 C('c_gqj1', GQA, 23, 5.6);                           P(7, 'gqj', 'c_gqj1', 0, 5.0, after='ka_gqj_day', label="Goblin Queen's Journey, June 2024", sub='Followed by a dip in monthly players')
 C('c_gqj2', GQB, 6, 4.4);                            P(7, 'gqj', 'c_gqj2', 5.0, after='ka_gqj_night')
-C('c_mk', MKE, 6, 7.1);                              P(7, 'mk', 'c_mk', 0, 6.5, after='ka_mk')
-C('c_hel24', SUP, 1.0, 3.9);                         P(7, 'hel24', 'c_hel24', 6.6, 9.6)
+C('c_mk', MKE, 6.2, 7.1);                              P(7, 'mk', 'c_mk', 0, 6.5, after='ka_mk')
+# dropped 28 Nov 2026: the SuperFest promo shows a Clash of Clans stage at this point: C('c_hel24', SUP, 1.0, 3.9)
 # ---- 8
 C('c_song', BOL, .5, 7.9);                           P(8, 'song', 'c_song', 0, 7.4, after='roses2')
 C('c_timers', LUC, 20.2, 4.2, 'frame', TVR, h=940);                          P(8, 'timers', 'c_timers', 7.4, 10.6)
@@ -151,7 +151,7 @@ C('c_three22', MON, 20, 4.1);                         P(6, 'three22', 'c_three22
 C('c_left', EVO, 20, 7.5);                            P(9, 'left', 'c_left')
 # behind each chapter card, dimmed (CrChapter vid=)
 CHV = {}
-for n_, (s_, a_) in {1: (FL, 160), 2: (FL, 180), 3: (MKN, 10), 4: (SUP, 10), 5: (GOB, 0), 6: (CHA, 10), 7: (EVR, 40), 8: (BB, 15), 9: (HBA, 45)}.items():
+for n_, (s_, a_) in {1: (FL, 160), 2: (FL, 180), 3: (FL, 205), 4: (WF0, 1), 5: (GOB, 0), 6: (CHA, 10), 7: (EVR, 40), 8: (BB, 15), 9: (HBA, 45)}.items():
     C(f'c_ch{n_}', s_, a_, 8.6); CHV[n_] = f'c_ch{n_}'
 
 # ------------------------------------------------------------------------------------------------------------------------------
