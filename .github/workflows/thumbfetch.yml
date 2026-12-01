@@ -1,0 +1,19 @@
+name: thumbfetch
+on:
+  push:
+    branches: [sleep-scifi-thumb-fetch]
+    paths: ["urls.txt"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          mkdir -p raw
+          while read n u; do [ -n "$n" ] && curl -sSfL -o "raw/$n.png" "$u"; done < urls.txt
+          ls -la raw
+          git config user.name "asset-bot"; git config user.email "asset-bot@users.noreply.github.com"
+          git add raw && git commit -qm "thumbnail raws" && git push
