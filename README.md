@@ -19,6 +19,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 10 | Campfire under the stars (5 hours, 50/10 breaks) | `earnd-10-campfire-under-the-stars-5-hours-v4.mp4` | 5:00:57 | 836 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-10-campfire-under-the-stars-5-hours-v4.mp4) |
 | 11 | The library at night (7 hours, 50/10 breaks) | `earnd-11-the-library-at-night-7-hours-v3.mp4` | 7:01:17 | 1686 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-11-the-library-at-night-7-hours-v3.mp4) |
 | 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4) |
+| 13 | Christmas Eve by the tree | `earnd-13-christmas-eve-by-the-tree-v3.mp4` | 1:00:42 | 250 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-13-christmas-eve-by-the-tree-v3.mp4) |
 
 ## sha256
 
@@ -33,6 +34,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-10-campfire-under-the-stars-5-hours-v4.mp4`: `975d8bd5b3b68e940d6ec488519ef1840de9460b34db7b8893e0ee1eba0f6c0a` (835,522,609 bytes)
 - `earnd-11-the-library-at-night-7-hours-v3.mp4`: `fe6e0e1b4e91ef7cac158803795d2b359e1c9b7c9f363242aefda86442b22a16` (1,685,862,716 bytes)
 - `earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4`: `cfbfe0e1e61b98dded2d5c072c65d1f381e6e4a5f06abc43b998d50f01e32365` (189,986,772 bytes)
+- `earnd-13-christmas-eve-by-the-tree-v3.mp4`: `9e119be00b137c140563a33fd1369124e54dbc880683b9412b0505ca150c5df3` (250,363,707 bytes)
 
 ## Thumbnails
 
