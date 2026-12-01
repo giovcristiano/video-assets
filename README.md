@@ -16,6 +16,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill-v3.mp4` | 1:00:41 | 167 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill-v3.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier-v3.mp4` | 1:00:43 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier-v3.mp4) |
 | 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours-v3.mp4` | 3:00:36 | 810 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours-v3.mp4) |
+| 10 | Campfire under the stars (5 hours, 50/10 breaks) | `earnd-10-campfire-under-the-stars-5-hours-v4.mp4` | 5:00:57 | 836 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-10-campfire-under-the-stars-5-hours-v4.mp4) |
 
 ## sha256
 
@@ -27,6 +28,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-7-apple-pie-on-the-windowsill-v3.mp4`: `bc28492241eecc4d7ef93bfa43d4168515fc264fd8c3deb8108fc583b833c651` (166,633,784 bytes)
 - `earnd-8-fish-and-chips-on-the-pier-v3.mp4`: `24b275ed3671923f4372d64740703ec26cf3d488236de67a0adc6e6fcea655c6` (280,863,768 bytes)
 - `earnd-9-the-night-train-3-hours-v3.mp4`: `024e20a1f7963b53687b2c59256f2667e409e6c2fa5d7c48bb43e991a2427c9a` (809,623,636 bytes)
+- `earnd-10-campfire-under-the-stars-5-hours-v4.mp4`: `975d8bd5b3b68e940d6ec488519ef1840de9460b34db7b8893e0ee1eba0f6c0a` (835,522,609 bytes)
 
 ## Thumbnails
 
