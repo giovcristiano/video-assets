@@ -43,7 +43,6 @@ seq('C',s(15).a-.3,{},g=>{const t10=s(10).a,t11=s(11).a,t12=s(12).a;
   vals.forEach((v,i)=>{const at=i===0?a35:i===4?a59:lerp(a35,a59,i/4);const y=90+i*82;mk(ch,'',lv[i],`position:absolute;left:34px;top:${y+10}px;font:600 24px JBM,monospace;color:#9aa4b2`);
     const b=mk(ch,'','',`position:absolute;left:170px;top:${y}px;height:52px;border-radius:8px;background:${i===0||i===4?'#e08a66':'#7a4d3b'}`),n=mk(ch,'','',`position:absolute;top:${y}px;height:52px;line-height:52px;font:700 34px JBM,monospace;color:#eef1f5`);cue('pop',at,i);
     on(t=>{const u=eio(prog(t,at,at+.6));b.style.width=(640*v/65*u)+'px';n.style.left=(170+640*v/65*u+16)+'px';n.textContent=u>0?Math.round(v*u):'';b.style.opacity=n.style.opacity=eo(prog(t,at-.05,at+.2))})});
-  const src=lab(ch,'25 Nov 2026',34,470,'font:500 19px Inter;color:#5f6976;position:absolute');fade(src,t12+1);
   const sm=mk(g,'',`<span style="color:#e08a66">35</span> → <span style="color:#e08a66">59</span>`,'position:absolute;left:800px;top:800px;width:960px;text-align:center;font:700 64px JBM,monospace;color:#9aa4b2');enter(sm,s(13).a-.1,{dy:20});
   push(.03)});
 /* D: closed vs open weights */

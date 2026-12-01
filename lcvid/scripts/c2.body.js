@@ -17,6 +17,6 @@ seq('C2',s(13).a-.3,{},g=>{const t11=s(11).a,t12=s(12).a;
   L.forEach(([k,gb,a],i)=>{const y=210+i*175;const e=tile(g,k,330,y,140,{f:''});enter(e,i<2?t11-.3+i*.1:a-.2,{dy:20,snd:i>=2?'pop':null});
     const b=mk(g,'','',`position:absolute;left:520px;top:${y+50}px;height:50px;border-radius:10px;background:${LAB[MD[k].l].c}`);const v=lab(g,`${i===1||i===3?'about ':''}${gb} GB`,0,y+56,'font:700 32px JBM,monospace;color:#eef1f5');
     const at=i<2?t11-.2+i*.1:a;on(t=>{const u=eio(prog(t,at,at+.7));b.style.width=(1000*gb/20*u)+'px';v.style.left=(540+1000*gb/20*u)+'px';v.style.opacity=b.style.opacity=eo(prog(t,at-.1,at+.2))})});
-  const src=lab(g,'download sizes, ollama.com/library, 25 Nov 2026',330,920,'font:500 20px Inter;color:#5f6976');fade(src,t11);push(.025)});
+  const src=lab(g,'download sizes, ollama.com/library',330,920,'font:500 20px Inter;color:#5f6976');fade(src,t11);push(.025)});
 seq('D',DUR,{},g=>{const t13=s(13).a;const B=BX.g12;const bw=page(g,'g12',[[t13-.3,V(60,200,1000)],[DUR,V(80,220,960)]]);hl(bw,B.lap,W('c2',13,'laptop',-.3))});
 finish();

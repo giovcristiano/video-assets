@@ -15,16 +15,16 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 | 2 | GPT-6.2 Explained | 13:53 | `gptvid` |
 | 3 | How to Build Your First App With AI | 10:41 | `appvid` |
 | 4 | How to Use Claude: The Complete Beginner's Guide | 18:34 | `clvid` |
-| 5 | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | `gmvid` |
+| 5 | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:52 | `gmvid` |
 | 6 | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | `agvid` |
-| 7 | Every AI Model Explained in 10 Minutes | 9:57 | `mdvid` |
-| 8 | How to Run AI on Your Own Computer | 6:04 | `lcvid` |
-| 9 | Advanced Claude Code Course | 10:29 | `acvid` |
-| 10 | Google Flow Full Course: Make an AI Short Film | 23:29 | `flvid` |
+| 7 | Every AI Model Explained in 10 Minutes | 9:48 | `mdvid` |
+| 8 | How to Run AI on Your Own Computer | 5:59 | `lcvid` |
+| 9 | Advanced Claude Code Course | 10:22 | `acvid` |
+| 10 | Google Flow Full Course: Make an AI Short Film | 23:23 | `flvid` |
 | 11 | How AI Actually Works (evergreen) | ~16-17 min | `hwvid` |
 | 12 | AI Agents for Beginners (evergreen) | ~15-16 min | `abvid` |
 
-Videos 1 to 10 are finished and on GitHub. Videos 11 and 12 (26 Nov 2026) are scripted and every page is built on stand-in timings, but NOT recorded: their scripts wait for Gio's sign-off (`channel-docs/Video-11-12-scripts-awaiting-signoff.md` in the kit). He asked for them as evergreen videos "without the need to even put a date": no "this year", no model versions, no prices; only fixed historical years such as when a paper came out.
+Videos 1 to 10 are finished and on GitHub. On 1 Dec 2026 videos 5, 7, 8, 9 and 10 were re-cut to remove every dated "checked on" line and date stamp, and video 7's ElevenLabs mention (same file names on GitHub, replaced in place). Videos 11 and 12 (26 Nov 2026) are scripted and every page is built on stand-in timings, but NOT recorded: their scripts wait for Gio's sign-off (`channel-docs/Video-11-12-scripts-awaiting-signoff.md` in the kit). He asked for them as evergreen videos "without the need to even put a date": no "this year", no model versions, no prices; only fixed historical years such as when a paper came out.
 
 Videos 4 and 5 are the "beginner guide" format: a cold open, then nine chapters, each opening with a chapter card, covering where to get the app, every button, models/plans/limits with real prices, files, research, images, memory, whole tasks, and privacy. Each one shows a recreation of the app itself, built for that product: light Claude window (`capp.js`) and dark Gemini window (`gapp.js`). Keep each guide looking clearly different from the others.
 
@@ -49,6 +49,11 @@ Videos 4 and 5 are the "beginner guide" format: a cold open, then nine chapters,
 - Quiet sound effects. Music loops under the voice and ducks when he speaks.
 - Narration is levelled to -17 LUFS; the final mix to -15 LUFS, true peak -0.9 dB.
 - The ElevenLabs account is shared and credits are limited (a 15-minute video is about 14,000 characters). Check the balance with `account_get_usage` before recording: on 25 Nov it ran out mid-project, so everything was built on stand-in timings and recorded after he topped up. Get the script signed off before recording, unless he says "fully autonomous" for that video (he did for video 10). Never re-record to "retry".
+
+**Evergreen and retention (1 Dec 2026, permanent, all videos)**
+- Never say or show when facts were checked. No "Everything here was checked on <date>", no "checked this week", no "when I checked on the twenty-fifth", no calendar card or "Checked 25 Nov 2026" tag, no date on source labels ("Artificial Analysis Intelligence Index", not "..., 25 Nov 2026"), no "25 Nov" standing for "now" on a timeline. Gio: some viewers click off the moment they hear a date, even on a good video. Facts are still checked on the day; the dates live only in the YouTube description's sources.
+- Never name the voice tool in a video (no "made with ElevenLabs", no ElevenLabs logo). If the narration is mentioned, it is "an AI voice". Descriptions say "The narration is an AI voice."
+- Optimise for retention. No ultra-boring sections: a long walk through prices or plan tables (like the pricing part of the Gemini guide) gets cut, or squeezed to one sentence with the one number that matters. Every section must show or teach something; a section that only lists facts gets cut. This is for new videos; the finished ones were left as they are (his call, 1 Dec).
 
 **Working with Gio**
 - He is not a coder. Plain words, real numbers, direct tone, long and complete answers. He likes being challenged.
@@ -109,7 +114,7 @@ Each project folder has `STATE.md`: the full build diary, every decision and eve
 ## How a video is made
 
 1. **Research** current facts from primary sources (the company's docs, the benchmark's own page, papers on arXiv). Save pages in `research/` (`tools/gettext.py <dir> name=url ...` saves the page text). Never state a number that wasn't looked up. Pick topics whose official pages can be read from here: a ChatGPT guide was dropped on 22 Nov because OpenAI's help and pricing pages are blocked, so its facts couldn't be checked. Put a fact table at the bottom of the script, mapping every claim to its page.
-2. **Script** in chapters. Send it to Gio. Wait for sign-off.
+2. **Script** in chapters. Before sending, check it against "Evergreen and retention": no dated or "checked on" lines, no voice-tool name, no boring list sections. Send it to Gio. Wait for sign-off.
 3. **Narration**: one ElevenLabs clip per chapter, saved as `audio/vo_<clip>.mp3` with its text in `audio/txt/`.
 4. **Timings**: `scripts/align.py` finds the pauses in each clip (no transcript needed) and writes `audio/tl_<clip>.json`. Scenes are timed to those.
 5. **Real material**: capture the real pages with `scripts/shots3.py` or `cap.py` (saved in `real/`, with the position of every phrase so it can be highlighted). For Claude Code, record the real program with `scripts/rec.py`. `cap.py` job fields: `at`, `above`, `h`, `keys`, `css`, `js` (e.g. click Google's collapsed `.goog-zippy-collapsed` sections), `nofilter` (sites whose body class contains "sidebar", e.g. OWASP). Google text uses non-breaking spaces: write `\s` in patterns. Scroll-reveal pages: `flvid/scripts/capabout.py`. PDFs: render pages with pymupdf and find phrase boxes with `search_for` (`abvid/STATE.md`).
@@ -136,6 +141,7 @@ Each of these was a real bug once.
 - **Pause inside a word.** Extra pauses were placed using transcription word times, which run 0.2 to 0.3 seconds late, so "Chap | ter three" got split. Rule: a pause goes only in the middle of a measured silence of at least 150 ms. Check with `tools/cutaudit2.py`.
 - **Narration matches the script.** Transcribe the clips back and compare word for word (done on video 9, not on video 10).
 - **Not every flag is a bug.** Match each one-frame `vscan` flag to the scene cuts in `pages.json` first, then check the rest by eye before re-filming (on video 10 two were lightning drawn into the film). A `cutaudit2` flag under 150 ms can sit inside a longer real gap: read the waveform first.
+- **Dated lines.** Before filming, search the script and every page for "checked", "as of", "this week", month names and the year; dates of events (a launch day) can stay, dates of checking cannot.
 - **Blank first frame of a piece.** The first screenshot was taken before an image had painted. `render.py` and `tools/render1440.py` now draw the first frame once and wait before filming. Keep that warm-up.
 - **Flashes, bad joins, freezes, black frames.** `tools/vscan.py <video> <out.npz>` scans every frame.
 - **After a change, prove nothing else moved.** `tools/bardiff.py <new> <old> <out.npz>` shows where and when two versions differ. For sound, compare the uncompressed mixes, not the compressed files.
@@ -148,6 +154,14 @@ Each of these was a real bug once.
 - **Disk is tight (about 2 GB free).** Move finished files into the masters worktree instead of copying them. Pushing through LFS keeps a second copy. After a video is verified on GitHub, delete only your own leftovers (mix_full.wav, the joined video-only file).
 
 Tools: `tools/render1440.py`, `chunks1440.py` (true 1440p), `upscale.sh`, `runchunks.py` (re-film a list of pieces), `still4k.py` (one 4K frame of any page).
+
+## Changing a finished video (how the 1 Dec re-cut was done)
+
+- Words can be removed without re-recording: `tools/asr.py` (local faster-whisper, word times; `pip install faster-whisper`, model small.en) and `tools/sil.py` (the measured silences) find the cut points; `tools/edit_clip.py <proj> <clip> <new text> a:b` cuts inside real silences only, keeps the original in `audio/pre_dec1/`, writes `audio/vo_<clip>.wav` and re-runs `align.py`. `audio_full.py` uses the .wav when it exists. Then `mktl.py`.
+- Rebuild changed pages with their ORIGINAL offset (`build.py <page> <old GOFF>`, keep any extra like `window.END_FADE=1.4`), re-film only the changed pages or pieces, and check re-filmed pieces against the old ones with `tools/pdiff.py`.
+- `tools/join.py` rebuilds the piece list, the soundtrack and the 1080p file and counts frames. If a project's pieces were deleted (video 5), it takes the unchanged part from the old master, stream-copied from the keyframe at a page start.
+- Transcribe the new narration back, scan the changed ranges (`tools/flash.py`), then upscale and replace the files on GitHub under the same names.
+- Show Gio a before/after: `tools/reel.py` makes a review reel (title card, BEFORE, AFTER per change).
 
 ## Thumbnails
 

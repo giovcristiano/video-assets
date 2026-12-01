@@ -20,19 +20,13 @@ seq('B',s(3).a-.3,{},g=>{const t=s(2).a;
   const sL=mk2(315,'score',  '#41d39a'),sR=mk2(1185,'score','#e08a66');enter(sL,aW-.2,{dy:24});enter(sR,aW-.1,{dy:24});count(sL.lastChild,aW,aW+.8,0,57,v=>Math.round(v));count(sR.lastChild,aW+.1,aW+.9,0,59,v=>Math.round(v));
   const cL=mk2(315,'cost per task','#41d39a'),cR=mk2(1185,'cost per task','#e08a66');cL.style.top='770px';cR.style.top='770px';enter(cL,bW-.2,{dy:24});enter(cR,bW-.1,{dy:24});
   count(cL.lastChild,bW,bW+1,0,1.01,v=>'$'+v.toFixed(2));count(cR.lastChild,bW+.1,bW+1.3,0,10.04,v=>'$'+v.toFixed(2));
-  const src=lab(g,'Artificial Analysis, 25 Nov 2026',760,1000,'font:500 20px Inter;color:#5f6976;width:400px;text-align:center');fade(src,bW);push(.03)});
+  const src=lab(g,'Artificial Analysis',760,1000,'font:500 20px Inter;color:#5f6976;width:400px;text-align:center');fade(src,bW);push(.03)});
 /* C: what the video covers: families, who is best, which to use */
-seq('C',s(4).a-.3,{},g=>{const t=s(3).a,a1=W('s1',3,'family'),a2=W('s1',3,'best'),a3=W('s1',3,'should use');
+seq('C',DUR,{},g=>{const t=s(3).a,a1=W('s1',3,'family'),a2=W('s1',3,'best'),a3=W('s1',3,'should use');
   const P1=panel(g,{x:150,y:260,w:500,h:520,title:'families'}),P2=panel(g,{x:710,y:260,w:500,h:520,title:'who is best'}),P3=panel(g,{x:1270,y:260,w:500,h:520,title:'which to use'});
   enter(P1.el,a1-.6,{dy:30});enter(P2.el,a2-.4,{dy:30});enter(P3.el,a3-.4,{dy:30});
   ['fb','as','c','gk','wo','ki'].forEach((k,i)=>{const e=tile(P1.body,k,22+(i%3)*148,10+Math.floor(i/3)*176,130);e.style.boxShadow='none';enter(e,a1-.3+i*.08,{dy:18,snd:null})});
   [[65,'ant'],[62,'oai'],[62,'goo'],[60,'goo'],[59,'ant'],[57,'oai']].forEach(([v,l],i)=>{const b=mk(P2.body,'','',`position:absolute;left:22px;top:${22+i*62}px;height:34px;border-radius:7px;background:${LAB[l].c}`);on(t=>{b.style.width=(380*v/65*eio(prog(t,a2-.1+i*.08,a2+.6+i*.08)))+'px'})});
   ['Hard work','Building an app','Privacy'].forEach((w,i)=>{const r=mk(P3.body,'',`<span style="display:inline-block;width:40px;vertical-align:-6px">${CK(30,'#f2c14e')}</span>${w}`,`position:absolute;left:26px;top:${30+i*96}px;font:600 30px Inter;color:#eef1f5;white-space:nowrap`);enter(r,a3+.1+i*.25,{dy:16,snd:i?null:'pop'})});
   push(.03)});
-/* D: checked on 25 Nov 2026, against each company's own pages */
-seq('D',DUR,{},g=>{const t=s(4).a;
-  const cal=mk(g,'mdcard',`<div style="font:600 30px JBM,monospace;color:#f2c14e;letter-spacing:.04em">NOV 2026</div><div style="font:700 190px/1 'Inter Display',Inter;color:#eef1f5;margin-top:6px">25</div><div class="mdcS">every price and score checked</div>`,'left:240px;top:300px;width:470px;text-align:center;padding:40px 30px');enter(cal,t-.2,{dy:34});
-  const D=['platform.claude.com','developers.openai.com','ai.google.dev','docs.x.ai','about.fb.com','artificialanalysis.ai'];
-  D.forEach((d,i)=>{const c=chip(g,`<span class="ck" style="width:30px;display:inline-block"></span>${d}`,840,250+i*92);c.style.fontSize='27px';c.style.height='66px';const ck=c.querySelector('.ck');const a=t+.5+i*.45;enter(c,a,{dy:18,snd:'tick'});on(tt=>{ck.innerHTML=tt>a+.25?CK(26,'#7fe0b4'):''})});
-  push(.035)});
 finish();

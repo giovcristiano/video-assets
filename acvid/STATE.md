@@ -25,3 +25,8 @@ Pages and offsets (s): s1 0, c1 26.93, c2 105.97, c3 179.57, c4 250.93, c5 327.4
 
 ## Delivery
 Pieces in scenes/, film with chunks.py <page> 3, sound audio_full.py, then join, vscan, upscale, LFS push (Advanced-Claude-Code-Course_1440p_upscaled.mp4). Thumbnails I01-I10 (thumbs/th_ac.js; pictures are stills of the real UI from this video).
+
+
+## 1 Dec 2026: evergreen re-cut (Gio: no "checked as of <date>" lines, no ElevenLabs mention)
+Opening: cut "Everything here was checked against Anthropic's documentation on the twenty-fifth of November, twenty twenty-six." and its calendar card (scene C). Video 10:22.8 (18,683 frames).
+Method: words were cut out of the original narration inside measured silences (no re-recording): fix/edit_clip.py (in the kit's tools/) keeps the original in audio/pre_dec1/, writes audio/vo_<clip>.wav (lossless) and re-runs align.py; audio_full.py now prefers vo_<clip>.wav when it exists. Pages were rebuilt with their ORIGINAL GOFF so re-filmed pieces match their neighbours; other pages keep their old html. Backups of every edited file: audio/pre_dec1/, scripts/pre_dec1/. Checked: the new narration was transcribed back (local faster-whisper) and reads as intended; re-filmed pieces checked for blank first frames; changed ranges scanned for flashes and black frames (only flags are designed scene cuts).

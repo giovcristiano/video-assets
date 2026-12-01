@@ -29,7 +29,7 @@ seq('D',s(8).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a,t7=s(7).a;
   const ax=svgLayer(g);wire(ax,{d:`M${X0} ${Y0-HT-20} L${X0} ${Y0} L${X0+WD+20} ${Y0}`,a:t5-.2,d0:.6,col:'#3a4554',w:2});
   [0,5,10,15,20,25].forEach(v=>{const l=lab(g,'$'+v,cx(v)-20,Y0+16,'font:500 20px JBM,monospace;color:#5f6976');fade(l,t5)});[50,55,60,65].forEach(v=>{const l=lab(g,v,X0-50,cy(v)-12,'font:500 20px JBM,monospace;color:#5f6976');fade(l,t5)});
   const xl=lab(g,'cost per task, USD',X0+WD-230,Y0+52,'font:600 22px Inter;color:#9aa4b2'),yl=lab(g,'score',X0-60,Y0-HT-60,'font:600 22px Inter;color:#9aa4b2');fade(xl,t5);fade(yl,t5);
-  const src=lab(g,'Artificial Analysis, 25 Nov 2026',X0,150,'font:500 20px Inter;color:#5f6976');fade(src,t5);
+  const src=lab(g,'Artificial Analysis',X0,150,'font:500 20px Inter;color:#5f6976');fade(src,t5);
   const D=[['Fable 5.2',65,26.54,'ant'],['Astra',62,4.00,'oai'],['Neon',62,6.44,'goo'],['Carbon',60,7.76,'goo'],['Opus 5.5',59,10.04,'ant'],['Sol',57,1.01,'oai'],['Sonnet 5.5',55,10.02,'ant'],['Hydrogen',54,3.16,'goo']];
   D.forEach(([n,v,c,l],i)=>{const d=mk(g,'','',`position:absolute;left:${cx(c)-13}px;top:${cy(v)-13}px;width:26px;height:26px;border-radius:50%;background:${LAB[l].c};box-shadow:0 0 0 6px rgba(0,0,0,.35)`);enter(d,t5+.3+i*.1,{dy:0,snd:i?null:'pop'});
     const big=n==='Sol'||n==='Opus 5.5';const nl=lab(g,n,cx(c)+22,cy(v)-16,`font:600 ${big?26:20}px Inter;color:${big?'#eef1f5':'#9aa4b2'}`);fade(nl,t5+.4+i*.1);

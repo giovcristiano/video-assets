@@ -14,7 +14,7 @@ seq('B',s(3).a-.3,{},g=>{const t1=s(1).a,t2=s(2).a;const ks=['cliff','lamp','sto
   [1,4,5].forEach((i,j)=>ring(i,pipAt+j*.12,stAt-.15,'#f6b453'));ring(2,stAt,enAt-.1,'#8ab4f8');ring(5,enAt,1e9,'#f6b453');
   const v=note(g,`${I('wave',26,'#ffe2b0',2)}<span style="margin-left:10px">Pip's voice</span>`,1260+120,150+380+262,vAt);v.style.display='flex';v.style.alignItems='center';push(.03)});
 RP('C',s(5).a-.3,'ab_p2',[0,240,1220],[['free',s(3).a+.4],['d50',W(PAGE,4,'fifty',-.2)]]);
-seq('D',s(10).a-.3,{},g=>{const t5=s(5).a;
+seq('D',DUR,{},g=>{const t5=s(5).a;
   const A=fapp(g,{x:330,y:60,w:1260,h:940,agent:false,pb:false,title:'The Keeper',tiles:[]});A.search.style.display='none';
   const ag=fag(A.el,{title:'Course plan',css:'left:76px;right:0;top:68px;bottom:0;background:#131316;border-left:1px solid #222327'});
   ag.user('Teach me Google Flow, and help me make a short film on the free plan.',t5-.1).style.fontSize='22px';
@@ -23,8 +23,4 @@ seq('D',s(10).a-.3,{},g=>{const t5=s(5).a;
   rows.forEach((r,i)=>{const e=mk(ag.B,'fagS',`<span class="n" style="font-size:20px">${String(i+1).padStart(2,'0')}</span><span>${r[1]}</span>`,'padding:12px 16px;margin-bottom:10px;font-size:23px;align-items:center');showAt(e,t5+.5+i*.07,1e9,8);
     on(t=>{const u=eo(prog(t,lit[i],lit[i]+.3));e.style.borderColor=u>.05?`rgba(246,180,83,${u})`:'#2b2c31';e.style.background=u>.05?`rgba(246,180,83,${.1*u})`:'#1c1d21'})});
   push(.025)});
-seq('E',DUR,{},g=>{const t10=s(10).a;const N=['gs_who','cr_omni','vd_std','ed_v2v'];
-  N.forEach((n,i)=>{const c=mk(g,'','',`position:absolute;left:${300+i*330}px;top:${200+(i%2)*60}px;width:560px;height:620px;border-radius:16px;overflow:hidden;background:#fff url('../real/${n}.jpg') 0 0/1440px auto;background-position:-160px 0;box-shadow:0 40px 100px rgba(0,0,0,.6);transform-origin:50% 100%`);
-    c.style.backgroundSize='980px auto';c.style.backgroundPosition='-90px 0';PRELOAD.push('../real/'+n+'.jpg');on(t=>{const u=eo(prog(t,t10-.2+i*.12,t10+.3+i*.12));c.style.opacity=u;c.style.transform=`translateY(${(1-u)*60}px) rotate(${(i-1.5)*3}deg)`});cue('pop',t10+i*.12)});
-  const d=note(g,`${I('check',24,'#ffe2b0',2.4)}<span style="margin-left:10px">Checked 25 Nov 2026</span>`,770,880,W(PAGE,10,'twenty-fifth',-.3));d.style.display='flex';d.style.alignItems='center';push(.03)});
 finish();

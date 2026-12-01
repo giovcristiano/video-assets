@@ -28,3 +28,8 @@ The timeline workflow that saved the night: scripts/faketl.py estimated timings 
 - Captures: research/jobs.json + scripts/cap.py (new 'js' field clicks every collapsed '.goog-zippy-collapsed' section; NBSPs in Google's text need \s in patterns); about page = scripts/capabout.py (scrolls the inner <main> slowly so reveal animations finish, mouse parked at the top or the pricing cards blur).
 - Gotchas: const P is taken by kit.js (helper is RP); inline 'inset:0' div inside a tile measured wrong once, use the .ft/.ftArt classes; .fbtn has no position, add position:absolute when placing one; fpb is anchored by bottom so it grows upward.
 - The film shots are original drawings (fart.js), the app is a recreation: the YouTube description must say so.
+
+
+## 1 Dec 2026: evergreen re-cut (Gio: no "checked as of <date>" lines, no ElevenLabs mention)
+Opening: cut "Everything here was checked against Google's own pages on the twenty-fifth of November, twenty twenty-six." and the "Checked 25 Nov 2026" tag (scene E). Video 23:23.7 (42,111 frames).
+Method: words were cut out of the original narration inside measured silences (no re-recording): fix/edit_clip.py (in the kit's tools/) keeps the original in audio/pre_dec1/, writes audio/vo_<clip>.wav (lossless) and re-runs align.py; audio_full.py now prefers vo_<clip>.wav when it exists. Pages were rebuilt with their ORIGINAL GOFF so re-filmed pieces match their neighbours; other pages keep their old html. Backups of every edited file: audio/pre_dec1/, scripts/pre_dec1/. Checked: the new narration was transcribed back (local faster-whisper) and reads as intended; re-filmed pieces checked for blank first frames; changed ranges scanned for flashes and black frames (only flags are designed scene cuts).

@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """Soundtrack for the whole video, 0:00-17:05 (intro + chapters 1-8 + outro): narration, looped and ducked music, typing, soft interface sounds."""
-import json, math, re, subprocess, sys
+import json, math, os, re, subprocess, sys
 import numpy as np
 
 ROOT = "/home/claude/lcvid"
@@ -69,7 +69,8 @@ for f, at in VO:
 # chapters recorded in one breath get short pauses put back in at section breaks (cut points found at the quietest instant)
 def vo_gapped(fname, words_json, at0):
     J = json.load(open(f"{ROOT}/audio/{words_json}"))
-    v = dec(f"{ROOT}/audio/{fname}", 1, VOCHAIN)
+    _p = f"{ROOT}/audio/{fname}"; _w = _p[:-4] + ".wav"   # an edited clip (words removed, 1 Dec 2026) is kept lossless as .wav
+    v = dec(_w if os.path.exists(_w) else _p, 1, VOCHAIN)
     vi, _ = lufs(v)
     v = v * db(-17.0 - vi)
     cuts = [0.0] + [c for c, g in J["cuts"]] + [len(v) / SR]

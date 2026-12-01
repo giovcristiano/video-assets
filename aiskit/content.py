@@ -305,7 +305,7 @@ Google's blog posts, subscriptions page and help pages are real. The Gemini wind
 #Gemini #GoogleGemini #AI"""
 V.append(dict(
     id="v5", short="Gemini guide", name="How to Use Google Gemini: The Complete Beginner's Guide", length=_L5, slot="Day 14",
-    file="How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4", size="602 MB",
+    file="How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4", size="600 MB",
     url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4",
     file_note="1080p upscaled to 1440p, like videos 2, 3 and 4.",
     titles=[("A", "How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4)", "Your title. Put this in the Title box."),
@@ -376,7 +376,7 @@ _N7 = {"s1": "Intro", "c1": "Chapter 1: How to read a model name", "c2": "Chapte
        "c5": "Chapter 5: Grok and Meta", "c6": "Chapter 6: The open models", "c7": "Chapter 7: Images, video and voices", "c8": "Chapter 8: Who's best right now", "c9": "Chapter 9: Which one should you use"}
 c7 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N7[p["page"]]) for p in _P7]
 _L7 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P7))
-d7 = f"""Every major AI model, explained in about ten minutes: what Fable, Opus, Astra, Sol, Hydrogen, Neon, Carbon, Grok, Muse, Kimi, Qwen and the rest actually are, which ones are best right now, what they cost, and which one you should use. Every price and score was checked on 25 November 2026.
+d7 = f"""Every major AI model, explained in about ten minutes: what Fable, Opus, Astra, Sol, Hydrogen, Neon, Carbon, Grok, Muse, Kimi, Qwen and the rest actually are, which ones are best right now, what they cost, and which one you should use.
 
 What's covered: how to read any model name (family, version, tier and effort), Anthropic's Claude line-up, OpenAI's GPT-6.2 Astra and Sol, Google's four Gemini 4 models and which plan gets which, SpaceXSI's Grok and Meta's new Muse family, the open-weight models from DeepSeek, Moonshot, Alibaba, Z.ai and Thinking Machines, image, video and voice models, the Artificial Analysis leaderboard, and a simple guide to picking one.
 
@@ -410,14 +410,14 @@ IMPORTANT
 Scores are Artificial Analysis Intelligence Index scores at each model's highest setting, as shown on 25 November 2026; they change often. API prices are per million tokens, input / output, in US dollars. Gemini 4 Carbon's $2 / $10 price runs until 30 November 2026 and becomes $4 / $20 on 1 December. Qwen's "most downloaded" claim is Alibaba's. The memory figure for Muse Spark Open (about 700 GB, compressed) is as reported at its release.
 
 ABOUT THE VISUALS
-The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice. Logos come from each company's own site.
 
 {ABOUT}
 
 #AI #Claude #ChatGPT #Gemini"""
 V.append(dict(
     id="v7", short="Every model", name="Every AI Model Explained in 10 Minutes", length=_L7, slot="Day 3",
-    file="Every-AI-Model-Explained_1440p_upscaled.mp4", size="663 MB",
+    file="Every-AI-Model-Explained_1440p_upscaled.mp4", size="651 MB",
     url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Every-AI-Model-Explained_1440p_upscaled.mp4",
     file_note="1080p upscaled to 1440p, like videos 2 to 6.",
     titles=[("A", "Every AI Model Explained in 10 Minutes (November 2026)", "Your title. Put this in the Title box."),
@@ -439,7 +439,7 @@ _N8 = {"s1": "Intro", "c1": "Chapter 1: Why run AI locally", "c2": "Chapter 2: W
        "c5": "Chapter 5: Which model to pick", "c6": "Chapter 6: Use it from your other apps", "c7": "Chapter 7: The honest catch"}
 c8 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N8[p["page"]]) for p in _P8]
 _L8 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P8))
-d8 = f"""How to run an AI model on your own computer, for free: no subscription, no internet once the model is downloaded, and your prompts stay on your machine. Two free ways to do it (LM Studio and Ollama), which models fit on your computer, and the honest catch. Everything was checked on 25 November 2026.
+d8 = f"""How to run an AI model on your own computer, for free: no subscription, no internet once the model is downloaded, and your prompts stay on your machine. Two free ways to do it (LM Studio and Ollama), which models fit on your computer, and the honest catch.
 
 What's covered: what "local AI" means and what it's good for, why memory decides what you can run, real download sizes for Gemma 4 and Muse Glimmer, LM Studio for people who don't want a terminal, Ollama's run, ls and ps commands, which model to start with for 8, 16 and 24 to 32 GB, using your model from other apps through a local server, and the limits.
 
@@ -469,14 +469,14 @@ IMPORTANT
 "Over 9 million installs a month" is Ollama's own claim. Download sizes are from Ollama's library on 25 November 2026 and change as models are updated. Local models are free to run, but you need the internet to download them, and Ollama's cloud models (names ending in :cloud) run on Ollama's servers, not on your computer. The Muse Spark Open memory figure (about 700 GB, compressed) is as reported at its release.
 
 ABOUT THE VISUALS
-The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice. Logos come from each company's own site.
 
 {ABOUT}
 
 #LocalAI #Ollama #LMStudio"""
 V.append(dict(
     id="v8", short="Local AI", name="How to Run AI on Your Own Computer", length=_L8, slot="Day 5",
-    file="Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4", size="278 MB",
+    file="Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4", size="274 MB",
     url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4",
     file_note="1080p upscaled to 1440p, like videos 2 to 7.",
     titles=[("A", "How to Run AI on Your Own Computer (Free, Private, Offline)", "Your title. Put this in the Title box."),
@@ -499,7 +499,7 @@ _N9 = {"s1": "Intro", "c1": "Chapter 1: Models and effort", "c2": "Chapter 2: Wr
 c9 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N9[p["page"]]) for p in _P9]
 _L9 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P9))
 _D9 = "https://code.claude.com/docs/en/"
-d9 = f"""The advanced Claude Code course: everything after the basics. Write your own skills, build your own subagents, set hooks Claude can't ignore, lock down permissions and settings, connect real tools with MCP, control the context window, and run Claude Code with no one watching. Every command and setting was checked against Anthropic's documentation on 25 November 2026, on Claude Code 2.1.332.
+d9 = f"""The advanced Claude Code course: everything after the basics. Write your own skills, build your own subagents, set hooks Claude can't ignore, lock down permissions and settings, connect real tools with MCP, control the context window, and run Claude Code with no one watching.
 
 What's covered: /model, model aliases and opusplan, /effort levels and ultracode, /goal, SKILL.md frontmatter (disable-model-invocation, allowed-tools, context: fork), $ARGUMENTS and !`command` injection, custom subagents in .claude/agents with tools, model and isolation: worktree, hook events, matchers and exit code 2, settings precedence and allow / ask / deny rules, claude mcp add and MCP scopes, /context, /compact, /rewind and checkpoints, /btw, claude -p with --allowedTools, --output-format json, --json-schema and --bare, GitHub Actions, /loop and /schedule.
 
@@ -530,14 +530,14 @@ IMPORTANT
 Claude Code changes fast. If something looks different on your screen, trust the docs. Model aliases are shown as they resolve on Anthropic's own API; some cloud providers map them to older models. Opus 5.5 starts at medium effort unless you or your organization set a level. Ultracode needs dynamic workflows; on the Pro plan you turn those on in /config. A stop hook can keep Claude working up to a limit, then Claude Code ends the turn. /schedule needs a paid claude.ai plan (Pro or higher) and runs in Anthropic's cloud; /loop only runs while the session is open.
 
 ABOUT THE VISUALS
-The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice made with ElevenLabs.
+The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice.
 
 {ABOUT}
 
 #ClaudeCode #Claude #AICoding"""
 V.append(dict(
     id="v9", short="Claude Code pro", name="Advanced Claude Code Course", length=_L9, slot="Day 6",
-    file="Advanced-Claude-Code-Course_1440p_upscaled.mp4", size="599 MB",
+    file="Advanced-Claude-Code-Course_1440p_upscaled.mp4", size="594 MB",
     url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Advanced-Claude-Code-Course_1440p_upscaled.mp4",
     file_note="1080p upscaled to 1440p, like videos 2 to 8.",
     titles=[("A", "Advanced Claude Code Course: Skills, Subagents, Hooks and More", "Your title. Put this in the Title box."),
@@ -562,7 +562,7 @@ _N10 = {"s1": "Intro", "c1": "Chapter 1: What Google Flow is", "c2": "Chapter 2:
 c10 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N10[p["page"]]) for p in _P10]
 _L10 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P10))
 _H10 = "https://support.google.com/flow/answer/"
-d10 = f"""The complete Google Flow course: learn Flow from zero and make a short film on the free plan. We plan it with the Flow Agent, design a character that stays the same in every shot, test cheap 360p drafts before spending on 720p, lock shots with frames, keep the character consistent with ingredients and voices, fix clips with video-to-video edits, chain shots with saved frames, and put it all together in Scenebuilder. Every number was checked against Google's own pages on 25 November 2026.
+d10 = f"""The complete Google Flow course: learn Flow from zero and make a short film on the free plan. We plan it with the Flow Agent, design a character that stays the same in every shot, test cheap 360p drafts before spending on 720p, lock shots with frames, keep the character consistent with ingredients and voices, fix clips with video-to-video edits, chain shots with saved frames, and put it all together in Scenebuilder.
 
 What's covered: who can use Flow, the 50 free daily credits and how they refresh, Google AI Plus, Pro and Ultra credits and prices, peak hours, refunds, credits per generation, free daily image limits, Gemini Omni Flash 1.2 vs Veo 3.1 Lite vs Nano Banana (and what retires on 5 December 2026), the app tour, search, project settings, shortcuts, the Agent, Agent Instructions and Confirm before generating, Characters and custom voices, text to video, frames to video, ingredients, @mentions and @Voice, avatars, video-to-video editing, History, Save frame, Extend, Scenebuilder, downloads, Publish to YouTube, sharing, Takeout, watermarks, ownership, privacy and Tools.
 
@@ -592,14 +592,14 @@ IMPORTANT
 Prices are in US dollars and vary by country. Google says model costs change fast: check the costs in your prompt box settings before you generate. The peak-hours window is Google's "roughly 2 PM to 5 PM UTC"; New York and London times in the video are standard time (an hour later during daylight saving). Some features, including avatars and some Omni features, are not available in every region. The 7-day plan is an example budget built from Google's credit table, not a guarantee.
 
 ABOUT THE VISUALS
-The Google Flow app scenes are animated recreations made for this video from Google's help center and flow.google.com. They are not screen recordings, and the real app may look different. The film "The Keeper" and its robot Pip are original drawings made for this video, not Flow output. The help center, blog and pricing pages shown are the real pages. The narration is an AI voice made with ElevenLabs. The Google Flow logo comes from Google's own site.
+The Google Flow app scenes are animated recreations made for this video from Google's help center and flow.google.com. They are not screen recordings, and the real app may look different. The film "The Keeper" and its robot Pip are original drawings made for this video, not Flow output. The help center, blog and pricing pages shown are the real pages. The narration is an AI voice. The Google Flow logo comes from Google's own site.
 
 {ABOUT}
 
 #GoogleFlow #AIVideo #AIFilm"""
 V.append(dict(
     id="v10", short="Google Flow course", name="Google Flow Full Course: Make an AI Short Film", length=_L10, slot="Day 7",
-    file="Google-Flow-Full-Course_1440p_upscaled.mp4", size="1.06 GB",
+    file="Google-Flow-Full-Course_1440p_upscaled.mp4", size="1.05 GB",
     url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Google-Flow-Full-Course_1440p_upscaled.mp4",
     file_note="1080p upscaled to 1440p, like videos 2 to 9.",
     titles=[("A", "Google Flow Full Course: Make an AI Short Film for Free (2026)", "Your title. Put this in the Title box."),

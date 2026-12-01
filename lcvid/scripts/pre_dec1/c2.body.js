@@ -1,0 +1,22 @@
+/* c2: what your computer needs */
+const s=i=>S(PAGE,i);
+chapter(2,s(2).a-.3);
+seq('A',s(4).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;
+  const m=mk(g,'',`<span style="font:700 120px 'Inter Display',Inter;color:#4fd1c5">memory</span>`,'position:absolute;left:0;right:0;top:220px;text-align:center');enter(m,W('c2',2,'memory',-.3),{dy:24,out:t3-.3});
+  const R=ramBar(g,{x:360,y:420,w:1200,cap:16,title:'your memory',blocks:[{n:'model file',gb:8,col:'#4fd1c5',at:W('c2',3,'fit',-.2)}]});enter(R.box,t3-.3,{dy:24});
+  const f=mk(g,'mdcard',`${SV(IC.file,70,'#9aa4b2',1.4)}<div class="mdcS">a big file of numbers</div>`,'left:360px;top:650px;width:360px;text-align:center');enter(f,W('c2',3,'file',-.3),{dy:20});push(.03)});
+seq('A2',s(5).a-.3,{},g=>{const t4=s(4).a;const B=BX.uns;const bw=page(g,'uns',[[t4-.3,V(200,180,1100)],[s(5).a,V(240,200,1020)]]);hl(bw,B.rule,W('c2',4,'rule',-.2))});
+seq('B',s(8).a-.3,{},g=>{const t5=s(5).a,t6=s(6).a,t7=s(7).a;
+  const mac=mk(g,'mdcard','','left:300px;top:230px;width:620px;height:420px');mac.innerHTML=`<div class="mdcH">Mac with Apple Silicon</div><div class="mdcS">one shared pool</div><div style="margin-top:30px;height:140px;border-radius:16px;background:rgba(79,209,197,.16);border:2px solid #4fd1c5;display:flex;align-items:center;justify-content:center;gap:40px;font:700 30px JBM,monospace;color:#eef1f5">CPU<span style="color:#4fd1c5">+</span>GPU</div><div class="mdcS" style="margin-top:16px">unified memory</div>`;enter(mac,t5-.2,{dy:26});
+  const pc=mk(g,'mdcard','','left:1000px;top:230px;width:620px;height:420px');pc.innerHTML=`<div class="mdcH">Windows or Linux PC</div><div class="mdcS">best on the graphics card</div><div style="display:flex;gap:16px;margin-top:30px"><div style="flex:1.2;height:140px;border-radius:16px;background:rgba(79,209,197,.16);border:2px solid #4fd1c5;display:flex;align-items:center;justify-content:center;font:700 26px JBM,monospace;color:#eef1f5">GPU memory</div><div class="ram" style="flex:1;height:140px;border-radius:16px;background:#141b1e;border:2px dashed #3a4554;display:flex;align-items:center;justify-content:center;font:700 26px JBM,monospace;color:#9aa4b2">RAM</div></div><div class="sl" style="margin-top:16px;font:600 24px JBM,monospace;color:#f6d27a;opacity:0">spills over: much slower</div>`;enter(pc,t6-.2,{dy:26});
+  const sl=pc.querySelector('.sl'),ram=pc.querySelector('.ram');on(t=>{const u=eo(prog(t,t7+.4,t7+.8));sl.style.opacity=u;ram.style.borderColor=u>.5?'#f2c14e':'#3a4554'});push(.025)});
+seq('C',s(11).a-.3,{},g=>{const t8=s(8).a;const B=BX.ol_gemma4;const bw=page(g,'ol_gemma4',[[t8-.3,V(300,140,900)],[s(10).a,V(320,160,860)]]);
+  hl(bw,B.ne2b,W('c2',9,'E2B',-.2));hl(bw,B.e2b,W('c2',9,'four point six',-.2));hl(bw,B.n12,W('c2',10,'twelve',-.2));hl(bw,B.b12,W('c2',10,'eight',-.2))});
+seq('C2',s(13).a-.3,{},g=>{const t11=s(11).a,t12=s(12).a;
+  const L=[['e2',4.6,s(9).a],['g12',8,s(10).a],['gl',18,t11],['g31',20,t12]];
+  L.forEach(([k,gb,a],i)=>{const y=210+i*175;const e=tile(g,k,330,y,140,{f:''});enter(e,i<2?t11-.3+i*.1:a-.2,{dy:20,snd:i>=2?'pop':null});
+    const b=mk(g,'','',`position:absolute;left:520px;top:${y+50}px;height:50px;border-radius:10px;background:${LAB[MD[k].l].c}`);const v=lab(g,`${i===1||i===3?'about ':''}${gb} GB`,0,y+56,'font:700 32px JBM,monospace;color:#eef1f5');
+    const at=i<2?t11-.2+i*.1:a;on(t=>{const u=eio(prog(t,at,at+.7));b.style.width=(1000*gb/20*u)+'px';v.style.left=(540+1000*gb/20*u)+'px';v.style.opacity=b.style.opacity=eo(prog(t,at-.1,at+.2))})});
+  const src=lab(g,'download sizes, ollama.com/library, 25 Nov 2026',330,920,'font:500 20px Inter;color:#5f6976');fade(src,t11);push(.025)});
+seq('D',DUR,{},g=>{const t13=s(13).a;const B=BX.g12;const bw=page(g,'g12',[[t13-.3,V(60,200,1000)],[DUR,V(80,220,960)]]);hl(bw,B.lap,W('c2',13,'laptop',-.3))});
+finish();

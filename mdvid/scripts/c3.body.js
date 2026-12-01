@@ -38,6 +38,6 @@ seq('F',DUR,{},g=>{const t11=s(11).a;
   ['as','fb'].forEach((k,i)=>{const e=tile(g,k,i?1240:380,200,200,{f:''});enter(e,t11-.3+i*.1,{dy:20,snd:i?null:'pop'})});
   const bill=(x,v,col,a,d)=>{const c=mk(g,'mdcard','',`left:${x}px;top:500px;width:460px;text-align:center`);c.innerHTML=`<div class="mdcS" style="margin:0">cost per task on their test</div><div class="v" style="font:700 88px JBM,monospace;color:${col}"></div>`;enter(c,a-.2,{dy:20});count(c.querySelector('.v'),a,a+d,0,v,x=>'$'+x.toFixed(2));return c};
   bill(250,4.00,'#41d39a',W('c3',11,'four',-.1),.8);bill(1110,26.54,'#e08a66',W('c3',11,'twenty',-.1),1.6);
-  const src=lab(g,'Artificial Analysis Intelligence Index, cost per task, 25 Nov 2026',560,800,'font:500 20px Inter;color:#5f6976;width:800px;text-align:center');fade(src,W('c3',11,'four'));
+  const src=lab(g,'Artificial Analysis Intelligence Index, cost per task',560,800,'font:500 20px Inter;color:#5f6976;width:800px;text-align:center');fade(src,W('c3',11,'four'));
   const tk=lab(g,'Fable uses far more tokens',1110,760,'font:600 22px JBM,monospace;color:#e08a66;width:460px;text-align:center');fade(tk,W('c3',11,'tokens',-.3));push(.025)});
 finish();

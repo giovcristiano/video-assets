@@ -49,3 +49,8 @@ Total 14,571 credits. Thumbnail picks not given; using E1, E8, E6 (my recommenda
 - Thumbnails E01–E10 final (deliver folders, names.json), zip out/TheAIShipper_Thumbnails_56_4K.zip.
 - Upload kit published: version 1795383048-a269 (video 5 tab, 56 thumbnails, five uploads / Day 14, card 11:56 to video 4).
 - Kit branch commit 28d3641 (gmvid project; restore.sh now also restores clvid, gmvid, aiskit). Skill update card shown (skill now named the-ai-shipper-yt-channel-skill).
+
+
+## 1 Dec 2026: evergreen re-cut (Gio: no "checked as of <date>" lines, no ElevenLabs mention)
+Opening: "Every fact in this video comes from Google's own help pages and blog, checked this week." became "...help pages and blog." (raw 55.875-57.145 cut out of the narration). Opening is now 63.8 s (was 65.13); video 16:52.8 (30,384 frames). The filmed pieces of c1-c9 had been deleted earlier, so the new 1080p = new s1 pieces + the old master stream-copied from its keyframe at 65.1333 (frames checked identical).
+Method: words were cut out of the original narration inside measured silences (no re-recording): fix/edit_clip.py (in the kit's tools/) keeps the original in audio/pre_dec1/, writes audio/vo_<clip>.wav (lossless) and re-runs align.py; audio_full.py now prefers vo_<clip>.wav when it exists. Pages were rebuilt with their ORIGINAL GOFF so re-filmed pieces match their neighbours; other pages keep their old html. Backups of every edited file: audio/pre_dec1/, scripts/pre_dec1/. Checked: the new narration was transcribed back (local faster-whisper) and reads as intended; re-filmed pieces checked for blank first frames; changed ranges scanned for flashes and black frames (only flags are designed scene cuts).

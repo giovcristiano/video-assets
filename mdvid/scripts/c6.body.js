@@ -7,7 +7,7 @@ seq('A',s(4).a-.3,{},g=>{const t2=s(2).a,t3=s(3).a;
   const dl=mk(g,'',SV(IC.down,90,'#4fd1c5',1.6),'position:absolute;left:820px;top:380px');enter(dl,W('c6',2,'download',-.2),{dy:-20,out:t3-.4});
   const pc=mk(g,'mdcard',`${SV(IC.laptop,120,'#c6ced8',1.3)}<div class="mdcH" style="font-size:28px">your own hardware</div>`,'left:1060px;top:300px;width:460px;text-align:center');enter(pc,W('c6',2,'run',-.2),{dy:26,out:t3-.4});
   const L=[['Kimi K3.1 Pro','Moonshot','China',47],['GLM-5.3','Z.ai','China',32],['Inkling 2 Small','Thinking Machines','US',31],['MiMo-V2.6-Pro','Xiaomi','China',30],['Muse Spark Open','Meta','US',25]];
-  const card=mk(g,'mdcard','','left:330px;top:210px;width:1260px');card.innerHTML=`<div class="mdcS" style="margin:0 0 10px">open-weight models, Artificial Analysis Intelligence Index, 25 Nov 2026</div>`+L.map(([n,o,c,v])=>`<div style="display:flex;align-items:center;gap:20px;height:96px;border-top:1px solid #222a35"><span style="width:300px;font:600 30px Inter;color:#eef1f5">${n}</span><span style="width:260px;font:500 24px Inter;color:#9aa4b2">${o}</span><span class="cty" style="width:120px;font:600 24px JBM,monospace;color:${c==='China'?'#4fd1c5':'#9aa4b2'}">${c}</span><span class="ob" data-v="${v}" style="height:30px;border-radius:7px;background:#4fd1c5;width:0"></span><span style="font:700 28px JBM,monospace;color:#eef1f5">${v}</span></div>`).join('');
+  const card=mk(g,'mdcard','','left:330px;top:210px;width:1260px');card.innerHTML=`<div class="mdcS" style="margin:0 0 10px">open-weight models, Artificial Analysis Intelligence Index</div>`+L.map(([n,o,c,v])=>`<div style="display:flex;align-items:center;gap:20px;height:96px;border-top:1px solid #222a35"><span style="width:300px;font:600 30px Inter;color:#eef1f5">${n}</span><span style="width:260px;font:500 24px Inter;color:#9aa4b2">${o}</span><span class="cty" style="width:120px;font:600 24px JBM,monospace;color:${c==='China'?'#4fd1c5':'#9aa4b2'}">${c}</span><span class="ob" data-v="${v}" style="height:30px;border-radius:7px;background:#4fd1c5;width:0"></span><span style="font:700 28px JBM,monospace;color:#eef1f5">${v}</span></div>`).join('');
   enter(card,t3-.3,{dy:26});const ob=[...card.querySelectorAll('.ob')];on(t=>ob.forEach((b,i)=>b.style.width=(380*b.dataset.v/47*eio(prog(t,t3+i*.12,t3+.6+i*.12)))+'px'));
   push(.03)});
 /* B: DeepSeek V4 */
@@ -45,7 +45,7 @@ seq('F',s(13).a-.3,{},g=>{const t12=s(12).a;
   const svg=svgLayer(g);const a=W('c6',12,'eighteen',-.2);const x1=330+360+820*47/65,x2=330+360+820;
   wire(svg,{d:`M${x1} 600 L${x1} 640 L${x2} 640 L${x2} 600`,a,d0:.5,col:'#f2c14e',w:3});
   const gp=lab(g,'18 points',(x1+x2)/2-90,660,'font:700 40px JBM,monospace;color:#f2c14e;width:180px;text-align:center');fade(gp,a+.3);
-  const h=lab(g,'Artificial Analysis Intelligence Index, 25 Nov 2026',330,300,'font:500 22px Inter;color:#9aa4b2');fade(h,t12);push(.03)});
+  const h=lab(g,'Artificial Analysis Intelligence Index',330,300,'font:500 22px Inter;color:#9aa4b2');fade(h,t12);push(.03)});
 /* G: big open models need big hardware; next video */
 seq('G',DUR,{},g=>{const t13=s(13).a,t14=s(14).a;
   const c=mk(g,'mdcard','','left:300px;top:260px;width:720px');c.innerHTML=`<div class="mdcS" style="margin:0">Muse Spark Open, compressed (NVFP4)</div><div style="font:700 92px JBM,monospace;color:#eef1f5;margin:6px 0">≈700 GB</div><div class="mdcS">of memory to run it. Meta shows it on two Mac Studios.</div>`;enter(c,t13-.2,{dy:26});

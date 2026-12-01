@@ -22,7 +22,7 @@ seq('C',s(11).a-.3,{},g=>{const t7=s(7).a,t8=s(8).a,t9=s(9).a,t10=s(10).a;
   const cols=[['No paid plan',['h'],t8],['Google AI Pro',['h','ne'],t9],['Google AI Ultra',['h','ne','c'],t10]];
   cols.forEach(([n,ks,a],ci)=>{const x=330+ci*440;const hd=mk(g,'mdcard',`<div class="mdcH" style="font-size:30px">${n}</div>`,`left:${x}px;top:200px;width:380px;text-align:center;padding:22px`);enter(hd,t7+ci*.25,{dy:20,snd:ci?null:'pop'});
     ks.forEach((k,i)=>{const e=tile(g,k,x+105,330+i*200,170,{f:''});const at=i===ks.length-1?a-.1:a-.1;enter(e,i===ks.length-1?a-.1:t7+.5,{dy:24,snd:i===ks.length-1?'pop':null});if(i===ks.length-1)lit(e,a,a+1.3)})});
-  const src=lab(g,'support.google.com/gemini, 25 Nov 2026',330,1000,'font:500 20px Inter;color:#5f6976');fade(src,t7+.5);push(.025)});
+  const src=lab(g,'support.google.com/gemini',330,1000,'font:500 20px Inter;color:#5f6976');fade(src,t7+.5);push(.025)});
 /* D: API prices, from Google's pricing page */
 seq('D1',s(12).a-.25,{},g=>{const t=s(11).a;const B=BX.g_hyd;const bw=page(g,'g_hyd',[[t-.3,V(240,300,820)],[s(12).a,V(260,320,780)]]);
   hl(bw,B.in,W('c4',11,'dollar fifty',-.2));hl(bw,B.out,W('c4',11,'seven',-.2));
@@ -36,6 +36,6 @@ seq('D3',s(15).a-.3,{},g=>{const t13=s(13).a,t14=s(14).a;const B=BX.g_carbon;con
 /* E: the twist: Neon at its top effort scores above Carbon */
 seq('E',DUR,{},g=>{const t15=s(15).a,t16=s(16).a;
   hbars(g,{x:330,y:400,w:760,max:65,gap:120,labW:340,items:[{n:'Gemini 4 Neon',v:62,lab:'goo',at:W('c4',16,'Neon',-.2),tag:'xhigh'},{n:'Gemini 4 Carbon',v:60,lab:'goo',at:W('c4',16,'Carbon',-.2),tag:'high'}]});
-  const h=lab(g,'Artificial Analysis Intelligence Index, 25 Nov 2026',330,320,'font:500 22px Inter;color:#9aa4b2');fade(h,t15);
+  const h=lab(g,'Artificial Analysis Intelligence Index',330,320,'font:500 22px Inter;color:#9aa4b2');fade(h,t15);
   ['ne','c'].forEach((k,i)=>{const e=tile(g,k,1500,330+i*200,150,{f:''});enter(e,t15+i*.15,{dy:20,snd:null})});push(.03)});
 finish();
