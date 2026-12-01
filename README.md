@@ -6,18 +6,18 @@ To download: click a link below while logged in to GitHub, or open the file on t
 
 | # | Video | Length | Download |
 |---|---|---|---|
-| 1 | Every Ad That Lied to You (And Got Caught) | 17:24 | [Every-Ad-That-Lied-to-You_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Ad-That-Lied-to-You_1440p.mp4) |
-| 2 | Every Company That Got Caught Spying on You | 17:18 | [Every-Company-That-Got-Caught-Spying-on-You_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Company-That-Got-Caught-Spying-on-You_1440p.mp4) |
-| 3 | Every Startup That Got Caught Faking It | 29:16 | [Every-Startup-That-Got-Caught-Faking-It_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Startup-That-Got-Caught-Faking-It_1440p.mp4) |
-| 4 | Every Company That Got Caught Making It Impossible to Cancel | 13:09 | [Every-Company-That-Got-Caught-Making-It-Impossible-to-Cancel_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Company-That-Got-Caught-Making-It-Impossible-to-Cancel_1440p_v2.mp4) |
-| 5 | Every Gaming Company That Got Caught Ripping Off Gamers | 13:32 | [Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p.mp4) |
-| 6 | Every Car Company That Got Caught Cheating | 13:12 | [Every-Car-Company-That-Got-Caught-Cheating_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Car-Company-That-Got-Caught-Cheating_1440p.mp4) |
-| 7 | Every Bank That Got Caught Ripping You Off | 10:44 | [Every-Bank-That-Got-Caught-Ripping-You-Off_1440p.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Bank-That-Got-Caught-Ripping-You-Off_1440p.mp4) |
-| 8 | Every Airline That Got Caught Ripping Off Passengers | 17:07 | [Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v2.mp4) |
-| 9 | Every Phone Company That Got Caught Ripping You Off | 15:36 | [Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
-| 10 | Every Supermarket That Got Caught Ripping You Off | 15:27 | [Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
-| 11 | Every Drug Company That Got Caught Lying to You | 15:14 | [Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v1.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v1.mp4) |
-| 12 | Every Travel Company That Got Caught Ripping You Off | 15:05 | [Every-Travel-Company-That-Got-Caught-Ripping-You-Off_1440p_v1.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Travel-Company-That-Got-Caught-Ripping-You-Off_1440p_v1.mp4) |
+| 1 | Every Ad That Lied to You (And Got Caught) | 17:24 | [Every-Ad-That-Lied-to-You_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Ad-That-Lied-to-You_1440p_v2.mp4) |
+| 2 | Every Company That Got Caught Spying on You | 17:18 | [Every-Company-That-Got-Caught-Spying-on-You_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Company-That-Got-Caught-Spying-on-You_1440p_v2.mp4) |
+| 3 | Every Startup That Got Caught Faking It | 29:16 | [Every-Startup-That-Got-Caught-Faking-It_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Startup-That-Got-Caught-Faking-It_1440p_v2.mp4) |
+| 4 | Every Company That Got Caught Making It Impossible to Cancel | 13:09 | [Every-Company-That-Got-Caught-Making-It-Impossible-to-Cancel_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Company-That-Got-Caught-Making-It-Impossible-to-Cancel_1440p_v3.mp4) |
+| 5 | Every Gaming Company That Got Caught Ripping Off Gamers | 13:32 | [Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Gaming-Company-That-Got-Caught-Ripping-Off-Gamers_1440p_v2.mp4) |
+| 6 | Every Car Company That Got Caught Cheating | 13:12 | [Every-Car-Company-That-Got-Caught-Cheating_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Car-Company-That-Got-Caught-Cheating_1440p_v2.mp4) |
+| 7 | Every Bank That Got Caught Ripping You Off | 10:44 | [Every-Bank-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Bank-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
+| 8 | Every Airline That Got Caught Ripping Off Passengers | 17:07 | [Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v3.mp4) |
+| 9 | Every Phone Company That Got Caught Ripping You Off | 15:36 | [Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4) |
+| 10 | Every Supermarket That Got Caught Ripping You Off | 15:27 | [Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4) |
+| 11 | Every Drug Company That Got Caught Lying to You | 15:14 | [Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v2.mp4) |
+| 12 | Every Travel Company That Got Caught Ripping You Off | 15:05 | [Every-Travel-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Travel-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
 
 Titles, descriptions, chapters, tags, thumbnails and captions for each video are in the BrandBusters upload kit.
 
@@ -27,6 +27,7 @@ Everything needed to replicate the channel (playbook skill, step-by-step handboo
 
 ## Changes
 
+- 1 Dec 2026: all 12 videos re-mixed to remove stray voice fragments (a cut-off bit of the next word or a breath at the end of some lines, heard as a glitch then the voice carrying on). 58 spots fixed in total, including video 8 at 7:27 and 9:45. Picture, music and length are unchanged; the links above now point to the fixed files. Older files are kept in the branch.
 - 26 Nov 2026: channel kit v2 added (all 12 videos).
 - 26 Nov 2026: video 12 added, 14 chapters (Marriott, Hilton, Airbnb, Booking.com, Hertz, Expedia, trivago, Tripadvisor, Avis Budget, Europcar, Flight Centre, Webjet, lastminute.com, Uber).
 - 26 Nov 2026: video 11 added, 14 chapters (Pfizer, Johnson & Johnson, Merck, GSK, Purdue Pharma, Novartis, Eli Lilly, AstraZeneca, Abbott, Mylan, Teva, Valeant, Indivior, Vyera).
