@@ -135,7 +135,7 @@ Constantinou et al. 2024, Nature Astronomy (a dry interior for Venus)
 Jasinski et al. 2024, Nature Astronomy (Voyager 2 at Uranus during a solar wind event)
 
 CREDITS AND DISCLAIMER
-Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA or any space agency.
+Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA or any space agency.
 
 #sleep #space #solarsystem
 """

@@ -35,7 +35,7 @@ ABOUT SLEEP SCI-FI
 Science to fall asleep to. Long, gentle journeys through space and science, told slowly by a calm narrator over hand-animated pixel-art scenes and soft ambient music. Subscribe for new sleep stories, and sleep well.
 
 CREDITS AND DISCLAIMER
-Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA or any space agency.
+Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA or any space agency.
 
 ## Playlists to create
 - Sleepy Space (planets, Moon, Sun, stars)

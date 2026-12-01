@@ -116,7 +116,7 @@ SOURCES
 {src}
 
 CREDITS AND DISCLAIMER
-Narrated with an AI voice (ElevenLabs). Pixel-art scenes painted with AI image tools and animated by hand in code. Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA or any agency or organisation named.
+Music: original ambient pads made for Sleep Sci-Fi. Independent channel, not affiliated with NASA, ESA or any agency or organisation named.
 
 {CFG['hashtags']}
 """
