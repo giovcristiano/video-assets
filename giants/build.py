@@ -18,6 +18,7 @@ XF = 1.6
 HEAD = 6.0
 TITLE = ""   # no title card (Gio, 26 Nov 2026): the video opens on the scene and "Welcome to Sleep Sci-Fi"
 T_IN, T_OUT = 0.9, 4.5
+FADE_IN = float(os.environ.get("FADE_IN", "0"))   # was 1.2 s from black; Rachel, 1 Dec 2026: start on the scene at 0:00
 
 
 def g15(t):
@@ -94,7 +95,7 @@ def _compose(scenes, runs, S, k, t, tl_, ta_):
             q = min(1, (t - T_IN) / 0.5, (T_OUT - t) / 0.5)
             m = (L.BAYER < q) & (ta_ > 0)
             f = np.where(m[..., None], f * (1 - ta_[..., None]) + tl_ * ta_[..., None], f)
-        q = min(1.0, t / 1.2)
+        q = min(1.0, t / FADE_IN) if FADE_IN > 0 else 1.0   # default 0: open straight on the scene (1 Dec 2026)
         if q < 1:
             f = np.where((L.BAYER < q)[..., None], f, 0)
         return f
