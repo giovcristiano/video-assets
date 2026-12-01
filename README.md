@@ -22,6 +22,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 13 | Christmas Eve by the tree | `earnd-13-christmas-eve-by-the-tree-v3.mp4` | 1:00:42 | 250 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-13-christmas-eve-by-the-tree-v3.mp4) |
 | 14 | Dumplings on the rooftop (2 hours, 50/10 breaks) | `earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4` | 2:00:27 | 305 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4) |
 | 15 | Pancakes at sunrise (3 hours, 50/10 breaks) | `earnd-15-pancakes-at-sunrise-3-hours-v2.mp4` | 3:00:36 | 402 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-15-pancakes-at-sunrise-3-hours-v2.mp4) |
+| 16 | The tea house in spring (4 hours, 50/10 breaks) | `earnd-16-the-tea-house-in-spring-4-hours-v2.mp4` | 4:00:47 | 633 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-16-the-tea-house-in-spring-4-hours-v2.mp4) |
 
 ## sha256
 
@@ -39,6 +40,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-13-christmas-eve-by-the-tree-v3.mp4`: `9e119be00b137c140563a33fd1369124e54dbc880683b9412b0505ca150c5df3` (250,363,707 bytes)
 - `earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4`: `28ba913f618edc6eda6fbaffe7b1a89d956b2cf476678711235fb738b8114ceb` (304,967,597 bytes)
 - `earnd-15-pancakes-at-sunrise-3-hours-v2.mp4`: `47f1ce8819b80840f1446f4f38a56b18f2f6d2b48f4b2f503b3c1885b0b80eec` (402,084,569 bytes)
+- `earnd-16-the-tea-house-in-spring-4-hours-v2.mp4`: `3039ec13c15d1ceb7b4b5e3292290708cccfaf368fbfcb1dd3742880c6903bed` (633,312,592 bytes)
 
 ## Thumbnails
 
