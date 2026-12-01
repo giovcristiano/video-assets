@@ -18,6 +18,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours-v3.mp4` | 3:00:36 | 810 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours-v3.mp4) |
 | 10 | Campfire under the stars (5 hours, 50/10 breaks) | `earnd-10-campfire-under-the-stars-5-hours-v4.mp4` | 5:00:57 | 836 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-10-campfire-under-the-stars-5-hours-v4.mp4) |
 | 11 | The library at night (7 hours, 50/10 breaks) | `earnd-11-the-library-at-night-7-hours-v3.mp4` | 7:01:17 | 1686 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-11-the-library-at-night-7-hours-v3.mp4) |
+| 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4) |
 
 ## sha256
 
@@ -31,6 +32,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-9-the-night-train-3-hours-v3.mp4`: `024e20a1f7963b53687b2c59256f2667e409e6c2fa5d7c48bb43e991a2427c9a` (809,623,636 bytes)
 - `earnd-10-campfire-under-the-stars-5-hours-v4.mp4`: `975d8bd5b3b68e940d6ec488519ef1840de9460b34db7b8893e0ee1eba0f6c0a` (835,522,609 bytes)
 - `earnd-11-the-library-at-night-7-hours-v3.mp4`: `fe6e0e1b4e91ef7cac158803795d2b359e1c9b7c9f363242aefda86442b22a16` (1,685,862,716 bytes)
+- `earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4`: `cfbfe0e1e61b98dded2d5c072c65d1f381e6e4a5f06abc43b998d50f01e32365` (189,986,772 bytes)
 
 ## Thumbnails
 
