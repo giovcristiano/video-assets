@@ -11,22 +11,22 @@ Videos made so far (all 1920×1080, 30 fps):
 
 | # | File | Length | Scene | Sound bed | Music |
 |---|------|--------|-------|-----------|-------|
-| 1 | earnd-1-burger-by-the-window-v6.mp4 | 1:00:35 | diner counter, rainy window, burger and fries | rain on glass | chip pool (soft chords) |
-| 2 | earnd-2-the-chef-at-his-cart-v6.mp4 | 1:00:36 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool (soft chords) |
-| 3 | earnd-3-hot-chocolate-in-the-cabin-v6.mp4 | 1:00:35 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool (soft chords) |
-| 4 | earnd-4-ramen-in-the-alley-v6.mp4 | 1:00:33 | ramen stall counter, lanterns, wet alley | street rain | chip pool (soft chords) |
-| 5 | earnd-5-pizza-from-the-oven-v6.mp4 | 1:00:36 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool (soft chords) |
-| 6 | earnd-three-course-dinner-v4.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
-| 7 | earnd-7-apple-pie-on-the-windowsill-v2.mp4 | 1:00:34 | farmhouse kitchen, summer dusk, open window, fireflies, lattice apple pie | none (music only) | guitar 0 |
-| 8 | earnd-8-fish-and-chips-on-the-pier-v2.mp4 | 1:00:36 | fish-and-chip shack on a pier, moon on the harbour, drizzle | rain (soft, distant) | night 0 |
-| 9 | earnd-9-the-night-train-3-hours-v2.mp4 | 3:00:36 | dining car of a night train, snow streaming past, cinnamon rolls and tea | none | kalimba, harp, lo-fi (one per hour) |
-| 10 | earnd-10-campfire-under-the-stars-5-hours-v3.mp4 | 5:00:57 | campsite in the pines, campfire, stars, s'mores and hot chocolate | fire (background) | guitar, kalimba, harp, felt, music box |
-| 11 | earnd-11-the-library-at-night-7-hours-v2.mp4 | 7:01:17 | old library, rain on an arched window, green lamp, tea and cookies | rain (soft, distant) | felt, night, harp, lo-fi, music box, trio, felt |
-| 12 | earnd-12-cinnamon-donuts-at-the-cider-farm-v2.mp4 | 1:00:35 | orchard farm stand, autumn dusk, harvest moon, falling leaves, cinnamon donuts and hot cider | none | folk 0 (new palette) |
-| 13 | earnd-13-christmas-eve-by-the-tree-v2.mp4 | 1:00:35 | living room on Christmas Eve, snow in the window, twinkling tree, gingerbread and hot milk | none | music box 300 |
-| 14 | earnd-14-dumplings-on-the-rooftop-2-hours.mp4 | 2:00:27 | rooftop terrace over a city at night, windows going on and off, steamer of dumplings and tea | none | lo-fi, night |
-| 15 | earnd-15-pancakes-at-sunrise-3-hours.mp4 | 3:00:36 | lakeside cabin at sunrise (the first morning scene), misty lake, pancakes and coffee | none | felt, harp, guitar |
-| 16 | earnd-16-the-tea-house-in-spring-4-hours.mp4 | 4:00:47 | wooden tea house in spring, cherry petals drifting, garden lanterns, matcha and rice dumplings | none | kalimba, folk, trio, music box |
+| 1 | earnd-1-burger-by-the-window-v7.mp4 | 1:00:41 | diner counter, rainy window, burger and fries | rain on glass | chip pool (soft chords) |
+| 2 | earnd-2-the-chef-at-his-cart-v7.mp4 | 1:00:42 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool (soft chords) |
+| 3 | earnd-3-hot-chocolate-in-the-cabin-v7.mp4 | 1:00:42 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool (soft chords) |
+| 4 | earnd-4-ramen-in-the-alley-v7.mp4 | 1:00:40 | ramen stall counter, lanterns, wet alley | street rain | chip pool (soft chords) |
+| 5 | earnd-5-pizza-from-the-oven-v7.mp4 | 1:00:42 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool (soft chords) |
+| 6 | earnd-three-course-dinner-v5.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
+| 7 | earnd-7-apple-pie-on-the-windowsill-v3.mp4 | 1:00:41 | farmhouse kitchen, summer dusk, open window, fireflies, lattice apple pie | none (music only) | guitar 0 |
+| 8 | earnd-8-fish-and-chips-on-the-pier-v3.mp4 | 1:00:43 | fish-and-chip shack on a pier, moon on the harbour, drizzle | rain (soft, distant) | night 0 |
+| 9 | earnd-9-the-night-train-3-hours-v3.mp4 | 3:00:36 | dining car of a night train, snow streaming past, cinnamon rolls and tea | none | kalimba, harp, lo-fi (one per hour) |
+| 10 | earnd-10-campfire-under-the-stars-5-hours-v4.mp4 | 5:00:57 | campsite in the pines, campfire, stars, s'mores and hot chocolate | fire (background) | guitar, kalimba, harp, felt, music box |
+| 11 | earnd-11-the-library-at-night-7-hours-v3.mp4 | 7:01:17 | old library, rain on an arched window, green lamp, tea and cookies | rain (soft, distant) | felt, night, harp, lo-fi, music box, trio, felt |
+| 12 | earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4 | 1:00:42 | orchard farm stand, autumn dusk, harvest moon, falling leaves, cinnamon donuts and hot cider | none | folk 0 (new palette) |
+| 13 | earnd-13-christmas-eve-by-the-tree-v3.mp4 | 1:00:42 | living room on Christmas Eve, snow in the window, twinkling tree, gingerbread and hot milk | none | music box 300 |
+| 14 | earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4 | 2:00:27 | rooftop terrace over a city at night, windows going on and off, steamer of dumplings and tea | none | lo-fi, night |
+| 15 | earnd-15-pancakes-at-sunrise-3-hours-v2.mp4 | 3:00:36 | lakeside cabin at sunrise (the first morning scene), misty lake, pancakes and coffee | none | felt, harp, guitar |
+| 16 | earnd-16-the-tea-house-in-spring-4-hours-v2.mp4 | 4:00:47 | wooden tea house in spring, cherry petals drifting, garden lanterns, matcha and rice dumplings | none | kalimba, folk, trio, music box |
 
 Videos 7-11 were made on 24 Nov 2026 while Gio was away ("create 5 more, you choose the theme, the style, the music... go for a combination of 1 hour, 3 hours, 5 hours & 7 hours, start with the least ones first... NEW music every time"). They keep the approved format exactly; what changed is the place, the reward, the effects and the music. Videos 12-16 were made on 24-25 Nov 2026 the same way ("Make another 5 of your choice, you genuinely choose everything... as long as you're on brand"): one per season plus Christmas, lengths 1, 1, 2, 3 and 4 hours, all music only, settings in `scenes3.py`.
 
@@ -35,6 +35,18 @@ Videos 7-11 were made on 24 Nov 2026 while Gio was away ("create 5 more, you cho
 Follow every rule here unless Gio says otherwise in the chat. He got to this format through a long run of rejected versions (section 12). Don't "improve" it on your own; when he asks for one fix, change only that.
 
 ---
+
+
+## The eating ending (since 2 Dec 2026, every video)
+
+Gio: "make them eat as they finish the work hour or the video. Makes it really rewarding." Every video now ends each work block with a character eating the reward **inside the video's own scene**: same painting, same window, same lamp, the timer still in the corner. His GIF was a style example only. Never paste a GIF or sprite over the scene and never draw bites in code (both were rejected, hard).
+
+- **Who eats:** the boy in the brown hoodie and headphones. A woman (long wavy brown hair, cream jumper, headphones) for the hot chocolate (`cocoa`) and the Christmas gingerbread (`xmas`). Gio may ask for her elsewhere.
+- **Where:** hour videos at the very end, after the chef's last line (`tout + .6 + XF`); the video grows by 6-8 s and the music is rebuilt to the new length. Long sessions at **every** break, after the "One hour down" line, then a 3 s hold and a cross-fade back to the empty scene; length and audio unchanged. The dinner at the end of each course (starter, main, dessert), each with its own plate.
+- **Frames:** 8 per scene, `ai/eat/<key>_A1..A8.jpg`, painted with vidIQ `vidiq_image_generate` (model `gpt_image_2_6`, 16:9). Frame 1 takes the scene still (uploaded with `vidiq_upload_image`) plus the character reference; **every later frame is drawn from the frame before it**, never all from frame 1, and the prompt says the food is "the same or less, never more". This is what stops food reappearing. Arc: 1 sitting down smiling, 2-6 bites with the food shrinking, 7 nearly empty, 8 empty plate, eyes closed, OK sign. Reference images: style sheet `b5ad2046-d305-414a-a6e9-6e68e1916984`, boy `2c16a44c-bcce-41b0-aff1-ccab03127376.jpeg`, woman `1752e7d4-909a-46d9-8e42-c84cd3521bcd.jpeg`. Each frame costs about 12 credits; about 24 run at once and queued batches sometimes fail silently, so check and re-fire.
+- **Check every set on a contact sheet before using it:** the food must only go down (pizza once turned into a burger, chips grew back on the steak, cheesecake and cinnamon rolls regrew, cider grew a second mug). Redraw only the bad frame, from the good frame before it.
+- **Playback:** `eatframes.py` loads frames at 640x360 (BOX) and scales x3 NEAREST so the pixels match; rain is drawn over the window's blue pixels only. Holds `[1.4,.6,.6,.6,.6,.6,.9,2.6]`, 0.8 s cross-fades, 1.6 s fade. Samples: `python3 eatframes.py <key> A` (hour) and `python3 eatbreak.py <key>` (sessions and dinner courses c1/c2/c3).
+- **Into the master:** `python3 finalize.py <key|dinner>` re-encodes only the stretch around each eat (keyframe to keyframe, keyframes every 20 s) and stream-copies the rest with an MPEG-TS concat, so nothing else changes. Its source list is `eat_sources.json`; point it at the pre-eating master, never at a file that already has the ending. Bumps the -vN. For a new video, render the master as usual, paint the 8 frames, then run finalize.
 
 ## 1. What a finished video is
 

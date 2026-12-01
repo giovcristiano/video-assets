@@ -2,15 +2,22 @@
 Files that are LFS pointers are read from the pointer (oid, size); real files are hashed."""
 import hashlib, os, glob, re
 
-CUR = [('1', 'Burger by the window', ['earnd-1-burger-by-the-window-v6.mp4', 'earnd-1-burger-by-the-window-v5.mp4', 'earnd-1-burger-by-the-window-v4.mp4'], '1:00:35'), ('2', 'The chef at his cart', ['earnd-2-the-chef-at-his-cart-v6.mp4', 'earnd-2-the-chef-at-his-cart-v5.mp4', 'earnd-2-the-chef-at-his-cart-v4.mp4'], '1:00:36'),
-       ('3', 'Hot chocolate in the cabin', ['earnd-3-hot-chocolate-in-the-cabin-v6.mp4', 'earnd-3-hot-chocolate-in-the-cabin-v5.mp4', 'earnd-3-hot-chocolate-in-the-cabin-v4.mp4'], '1:00:35'), ('4', 'Ramen in the alley', ['earnd-4-ramen-in-the-alley-v6.mp4', 'earnd-4-ramen-in-the-alley-v5.mp4', 'earnd-4-ramen-in-the-alley-v4.mp4'], '1:00:33'),
-       ('5', 'Pizza from the oven', ['earnd-5-pizza-from-the-oven-v6.mp4', 'earnd-5-pizza-from-the-oven-v5.mp4', 'earnd-5-pizza-from-the-oven-v4.mp4'], '1:00:36'), ('6', 'Three-course dinner (3 x 50 min work + 10 min break)', ['earnd-three-course-dinner-v4.mp4', 'earnd-three-course-dinner-v3.mp4'], '3:00:39'),
-       ('7', 'Apple pie on the windowsill', ['earnd-7-apple-pie-on-the-windowsill-v2.mp4', 'earnd-7-apple-pie-on-the-windowsill.mp4'], '1:00:34'), ('8', 'Fish and chips on the pier', ['earnd-8-fish-and-chips-on-the-pier-v2.mp4', 'earnd-8-fish-and-chips-on-the-pier.mp4'], '1:00:36'),
-       ('9', 'The night train (3 hours, 50/10 breaks)', ['earnd-9-the-night-train-3-hours-v2.mp4', 'earnd-9-the-night-train-3-hours.mp4'], '3:00:36'), ('10', 'Campfire under the stars (5 hours, 50/10 breaks)', ['earnd-10-campfire-under-the-stars-5-hours-v3.mp4', 'earnd-10-campfire-under-the-stars-5-hours-v2.mp4'], '5:00:57'),
-       ('11', 'The library at night (7 hours, 50/10 breaks)', ['earnd-11-the-library-at-night-7-hours-v2.mp4', 'earnd-11-the-library-at-night-7-hours.mp4'], '7:01:17'),
-       ('12', 'Cinnamon donuts at the cider farm', ['earnd-12-cinnamon-donuts-at-the-cider-farm-v2.mp4', 'earnd-12-cinnamon-donuts-at-the-cider-farm.mp4'], '1:00:35'), ('13', 'Christmas Eve by the tree', ['earnd-13-christmas-eve-by-the-tree-v2.mp4', 'earnd-13-christmas-eve-by-the-tree.mp4'], '1:00:35'),
-       ('14', 'Dumplings on the rooftop (2 hours, 50/10 breaks)', 'earnd-14-dumplings-on-the-rooftop-2-hours.mp4', '2:00:27'), ('15', 'Pancakes at sunrise (3 hours, 50/10 breaks)', 'earnd-15-pancakes-at-sunrise-3-hours.mp4', '3:00:36'),
-       ('16', 'The tea house in spring (4 hours, 50/10 breaks)', 'earnd-16-the-tea-house-in-spring-4-hours.mp4', '4:00:47')]
+CUR = [('1', 'Burger by the window', 'earnd-1-burger-by-the-window-v7.mp4', '1:00:41'),
+       ('2', 'The chef at his cart', 'earnd-2-the-chef-at-his-cart-v7.mp4', '1:00:42'),
+       ('3', 'Hot chocolate in the cabin', 'earnd-3-hot-chocolate-in-the-cabin-v7.mp4', '1:00:42'),
+       ('4', 'Ramen in the alley', 'earnd-4-ramen-in-the-alley-v7.mp4', '1:00:40'),
+       ('5', 'Pizza from the oven', 'earnd-5-pizza-from-the-oven-v7.mp4', '1:00:42'),
+       ('6', 'Three-course dinner (3 x 50 min work + 10 min break)', 'earnd-three-course-dinner-v5.mp4', '3:00:39'),
+       ('7', 'Apple pie on the windowsill', 'earnd-7-apple-pie-on-the-windowsill-v3.mp4', '1:00:41'),
+       ('8', 'Fish and chips on the pier', 'earnd-8-fish-and-chips-on-the-pier-v3.mp4', '1:00:43'),
+       ('9', 'The night train (3 hours, 50/10 breaks)', 'earnd-9-the-night-train-3-hours-v3.mp4', '3:00:36'),
+       ('10', 'Campfire under the stars (5 hours, 50/10 breaks)', 'earnd-10-campfire-under-the-stars-5-hours-v4.mp4', '5:00:57'),
+       ('11', 'The library at night (7 hours, 50/10 breaks)', 'earnd-11-the-library-at-night-7-hours-v3.mp4', '7:01:17'),
+       ('12', 'Cinnamon donuts at the cider farm', 'earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4', '1:00:42'),
+       ('13', 'Christmas Eve by the tree', 'earnd-13-christmas-eve-by-the-tree-v3.mp4', '1:00:42'),
+       ('14', 'Dumplings on the rooftop (2 hours, 50/10 breaks)', 'earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4', '2:00:27'),
+       ('15', 'Pancakes at sunrise (3 hours, 50/10 breaks)', 'earnd-15-pancakes-at-sunrise-3-hours-v2.mp4', '3:00:36'),
+       ('16', 'The tea house in spring (4 hours, 50/10 breaks)', 'earnd-16-the-tea-house-in-spring-4-hours-v2.mp4', '4:00:47')]
 RAW = 'https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/'
 
 
@@ -25,7 +32,7 @@ def ident(f):
 
 
 out = ['# earnd: masters', '', 'Finished videos for the earnd channel (study timers with the chef). Video files are stored with Git LFS. All are 1920x1080, 30 fps.', '',
-       '## Upload these (current versions)', '', 'All have the headphone mix: clean music, rain and fire soft and in the background, the clean echo without the hiss, and (videos 1-5, from 25 Nov 2026 evening) soft chords and a gentle centred bass. Log in to GitHub, then open the link.', '',
+       '## Upload these (current versions)', '', 'All have the headphone mix: clean music, rain and fire soft and in the background, the clean echo without the hiss, and (videos 1-5, from 25 Nov 2026 evening) soft chords and a gentle centred bass. From 2 Dec 2026 every video ends each work block with the character eating the reward (hour videos at the end, long videos and the dinner at every break). Log in to GitHub, then open the link.', '',
        '| # | Video | File | Length | Size | Download |', '| --- | --- | --- | --- | --- | --- |']
 shas = []
 for n, name, f, ln in CUR:
