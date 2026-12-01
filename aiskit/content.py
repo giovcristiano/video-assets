@@ -373,12 +373,12 @@ V.append(dict(
 # ---------------------------------------------------------------- VIDEO 7: Every AI model explained (field guide, 25 Nov 2026)
 _P7 = json.load(open('/home/claude/mdvid/audio/pages.json'))
 _N7 = {"s1": "Intro", "c1": "Chapter 1: How to read a model name", "c2": "Chapter 2: Claude (Anthropic)", "c3": "Chapter 3: GPT (OpenAI)", "c4": "Chapter 4: Gemini (Google)",
-       "c5": "Chapter 5: Grok and Meta", "c6": "Chapter 6: The open models", "c7": "Chapter 7: Images, video and voices", "c8": "Chapter 8: Who's best right now", "c9": "Chapter 9: Which one should you use"}
+       "c5": "Chapter 5: Grok and Meta", "c6": "Chapter 6: The open models", "c7": "Chapter 7: Images and video", "c8": "Chapter 8: Who's best right now", "c9": "Chapter 9: Which one should you use"}
 c7 = [("00:00" if p["page"] == "s1" else _t(p["off"]), _N7[p["page"]]) for p in _P7]
 _L7 = (lambda S: f"{int(S)//60}:{int(S)%60:02d}")(sum(p["dur"] for p in _P7))
 d7 = f"""Every major AI model, explained in about ten minutes: what Fable, Opus, Astra, Sol, Hydrogen, Neon, Carbon, Grok, Muse, Kimi, Qwen and the rest actually are, which ones are best right now, what they cost, and which one you should use.
 
-What's covered: how to read any model name (family, version, tier and effort), Anthropic's Claude line-up, OpenAI's GPT-6.2 Astra and Sol, Google's four Gemini 4 models and which plan gets which, SpaceXSI's Grok and Meta's new Muse family, the open-weight models from DeepSeek, Moonshot, Alibaba, Z.ai and Thinking Machines, image, video and voice models, the Artificial Analysis leaderboard, and a simple guide to picking one.
+What's covered: how to read any model name (family, version, tier and effort), Anthropic's Claude line-up, OpenAI's GPT-6.2 Astra and Sol, Google's four Gemini 4 models and which plan gets which, SpaceXSI's Grok and Meta's new Muse family, the open-weight models from DeepSeek, Moonshot, Alibaba, Z.ai and Thinking Machines, image and video models, the Artificial Analysis leaderboard, and a simple guide to picking one.
 
 CHAPTERS
 {chapters(c7)}
@@ -417,7 +417,7 @@ The model tiles, charts, menus and timelines are drawn for this video from the n
 #AI #Claude #ChatGPT #Gemini"""
 V.append(dict(
     id="v7", short="Every model", name="Every AI Model Explained in 10 Minutes", length=_L7, slot="Day 3",
-    file="Every-AI-Model-Explained_1440p_upscaled.mp4", size="651 MB",
+    file="Every-AI-Model-Explained_1440p_upscaled.mp4", size="639 MB",
     url="https://github.com/giovcristiano/video-assets/raw/ai-tutorials-masters/Every-AI-Model-Explained_1440p_upscaled.mp4",
     file_note="1080p upscaled to 1440p, like videos 2 to 6.",
     titles=[("A", "Every AI Model Explained in 10 Minutes (November 2026)", "Your title. Put this in the Title box."),

@@ -17,14 +17,14 @@ Gio's faceless YouTube channel that teaches AI and tech tools (tutorials and "ex
 | 4 | How to Use Claude: The Complete Beginner's Guide | 18:34 | `clvid` |
 | 5 | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:52 | `gmvid` |
 | 6 | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | `agvid` |
-| 7 | Every AI Model Explained in 10 Minutes | 9:48 | `mdvid` |
+| 7 | Every AI Model Explained in 10 Minutes | 9:39 | `mdvid` |
 | 8 | How to Run AI on Your Own Computer | 5:59 | `lcvid` |
 | 9 | Advanced Claude Code Course | 10:22 | `acvid` |
 | 10 | Google Flow Full Course: Make an AI Short Film | 23:23 | `flvid` |
 | 11 | How AI Actually Works (evergreen) | ~16-17 min | `hwvid` |
 | 12 | AI Agents for Beginners (evergreen) | ~15-16 min | `abvid` |
 
-Videos 1 to 10 are finished and on GitHub. On 1 Dec 2026 videos 5, 7, 8, 9 and 10 were re-cut to remove every dated "checked on" line and date stamp, and video 7's ElevenLabs mention (same file names on GitHub, replaced in place). Videos 11 and 12 (26 Nov 2026) are scripted and every page is built on stand-in timings, but NOT recorded: their scripts wait for Gio's sign-off (`channel-docs/Video-11-12-scripts-awaiting-signoff.md` in the kit). He asked for them as evergreen videos "without the need to even put a date": no "this year", no model versions, no prices; only fixed historical years such as when a paper came out.
+Videos 1 to 10 are finished and on GitHub. On 1 Dec 2026 videos 5, 7, 8, 9 and 10 were re-cut to remove every dated "checked on" line and date stamp, and, in video 7, the ElevenLabs mention and then the whole narrator paragraph (same file names on GitHub, replaced in place). Videos 11 and 12 (26 Nov 2026) are scripted and every page is built on stand-in timings, but NOT recorded: their scripts wait for Gio's sign-off (`channel-docs/Video-11-12-scripts-awaiting-signoff.md` in the kit). He asked for them as evergreen videos "without the need to even put a date": no "this year", no model versions, no prices; only fixed historical years such as when a paper came out.
 
 Videos 4 and 5 are the "beginner guide" format: a cold open, then nine chapters, each opening with a chapter card, covering where to get the app, every button, models/plans/limits with real prices, files, research, images, memory, whole tasks, and privacy. Each one shows a recreation of the app itself, built for that product: light Claude window (`capp.js`) and dark Gemini window (`gapp.js`). Keep each guide looking clearly different from the others.
 
@@ -52,7 +52,7 @@ Videos 4 and 5 are the "beginner guide" format: a cold open, then nine chapters,
 
 **Evergreen and retention (1 Dec 2026, permanent, all videos)**
 - Never say or show when facts were checked. No "Everything here was checked on <date>", no "checked this week", no "when I checked on the twenty-fifth", no calendar card or "Checked 25 Nov 2026" tag, no date on source labels ("Artificial Analysis Intelligence Index", not "..., 25 Nov 2026"), no "25 Nov" standing for "now" on a timeline. Gio: some viewers click off the moment they hear a date, even on a good video. Facts are still checked on the day; the dates live only in the YouTube description's sources.
-- Never name the voice tool in a video (no "made with ElevenLabs", no ElevenLabs logo). If the narration is mentioned, it is "an AI voice". Descriptions say "The narration is an AI voice."
+- Never talk about the narration or the voice in a video at all: no "the narrator you're listening to is an AI voice", no waveform of the narration, no voice-tool name or logo (Gio, 1 Dec: "I don't even want ANYTHING to do with it"). The only mention is the description's line "The narration is an AI voice."
 - Optimise for retention. No ultra-boring sections: a long walk through prices or plan tables (like the pricing part of the Gemini guide) gets cut, or squeezed to one sentence with the one number that matters. Every section must show or teach something; a section that only lists facts gets cut. This is for new videos; the finished ones were left as they are (his call, 1 Dec).
 
 **Working with Gio**
@@ -114,7 +114,7 @@ Each project folder has `STATE.md`: the full build diary, every decision and eve
 ## How a video is made
 
 1. **Research** current facts from primary sources (the company's docs, the benchmark's own page, papers on arXiv). Save pages in `research/` (`tools/gettext.py <dir> name=url ...` saves the page text). Never state a number that wasn't looked up. Pick topics whose official pages can be read from here: a ChatGPT guide was dropped on 22 Nov because OpenAI's help and pricing pages are blocked, so its facts couldn't be checked. Put a fact table at the bottom of the script, mapping every claim to its page.
-2. **Script** in chapters. Before sending, check it against "Evergreen and retention": no dated or "checked on" lines, no voice-tool name, no boring list sections. Send it to Gio. Wait for sign-off.
+2. **Script** in chapters. Before sending, check it against "Evergreen and retention": no dated or "checked on" lines, no mention of the narration or the voice tool, no boring list sections. Send it to Gio. Wait for sign-off.
 3. **Narration**: one ElevenLabs clip per chapter, saved as `audio/vo_<clip>.mp3` with its text in `audio/txt/`.
 4. **Timings**: `scripts/align.py` finds the pauses in each clip (no transcript needed) and writes `audio/tl_<clip>.json`. Scenes are timed to those.
 5. **Real material**: capture the real pages with `scripts/shots3.py` or `cap.py` (saved in `real/`, with the position of every phrase so it can be highlighted). For Claude Code, record the real program with `scripts/rec.py`. `cap.py` job fields: `at`, `above`, `h`, `keys`, `css`, `js` (e.g. click Google's collapsed `.goog-zippy-collapsed` sections), `nofilter` (sites whose body class contains "sidebar", e.g. OWASP). Google text uses non-breaking spaces: write `\s` in patterns. Scroll-reveal pages: `flvid/scripts/capabout.py`. PDFs: render pages with pymupdf and find phrase boxes with `search_for` (`abvid/STATE.md`).

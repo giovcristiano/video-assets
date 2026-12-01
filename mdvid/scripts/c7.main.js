@@ -18,14 +18,6 @@ seq('B',s(6).a-.3,{},g=>{const t4=s(4).a,t5=s(5).a;const B=BX.vids;
 /* C: SpaceXSI's image and video models, priced per picture and per second */
 seq('C',W('c7',6,'Grok Imagine Video',-.4),{},g=>{const t6=s(6).a;const B=BX.x_img;
   const bw=page(g,'x_img',[[t6-.3,V(380,120,760)],[W('c7',6,'four',0),V(380,120,760)]]);hl(bw,B.name,t6+.3);hl(bw,B.p,W('c7',6,'four cents',-.2))});
-seq('C2',s(7).a-.3,{},(g,sc)=>{const B=BX.x_vid;
+seq('C2',DUR,{},(g,sc)=>{const B=BX.x_vid;
   const bw=page(g,'x_vid',[[sc.a,V(380,120,760)],[sc.b,V(400,130,720)]]);hl(bw,B.name,sc.a+.3);hl(bw,B.p,W('c7',6,'eight cents',-.2))});
-/* D: voices: this narration is an AI voice */
-seq('D',DUR,{},g=>{const t7=s(7).a,t8=s(8).a;
-  const cv=document.createElement('canvas');cv.width=2800;cv.height=600;cv.style.cssText='position:absolute;left:260px;top:330px;width:1400px;height:300px';g.appendChild(cv);const x=cv.getContext('2d');
-  const tag=mk(g,'mdcard','','left:660px;top:700px;width:600px;text-align:center');tag.innerHTML=`<div class="mdcS" style="margin:0">this narration: an AI voice</div>`;enter(tag,W('c7',8,'AI voice',-.4),{dy:20});
-  const lb=lab(g,'you are hearing it now',260,280,'font:600 22px JBM,monospace;color:#f2c14e');fade(lb,t8);
-  on(t=>{x.clearRect(0,0,2800,600);const n=140;for(let i=0;i<n;i++){const tt=t-(n-1-i)/30;const k=Math.round((tt-ENV7.t0)*30);const v=k>=0&&k<ENV7.v.length?ENV7.v[k]:0;const h=Math.max(6,v*520);
-      x.fillStyle=`rgba(242,193,78,${lerp(.25,1,i/n)})`;x.beginPath();x.roundRect(i*20,300-h/2,12,h,6);x.fill()}
-    cv.style.opacity=eo(prog(t,t7-.2,t7+.3))});push(.03)});
 finish();
