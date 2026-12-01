@@ -552,7 +552,7 @@ P9 = [
         dict(Z('cc_timer', at=0, sp='s_th19', w=340, name='Upgrading', steps=[{'at': 0, 'text': 'Almost done', 'frac': .93}], gem={'at': 99, 'cost': '', 'pressAt': ['fin', .5], 'done': 'Upgrade complete!'}, hud={'builders': '0/6', 'battle': False, 'shop': False}), out=L('p9_17', -.3))]),
  B('cta', ['p9_18'], pre=.4, post=4.0, flat=True, cues={'sub': 'subscribe', 'w': 'which one'},
    els=[P('ls2019', 0, label='TropicGames', sub='Subscribe, and tell us which game is next', labAt=['sub', -.4], subAt=['w', -.6], zoom=[1.02, 1.1], vig=.45),
-        Z('zwords', at=1.5, text='', by='This material is unofficial and is not endorsed by Supercell. See Supercell\'s Fan Content Policy: supercell.com/fan-content-policy', dy=470, byAt=1.5)]),
+        Z('zwords', at=1.5, text='', by='This material is unofficial and is not endorsed by Supercell. See Supercell\'s Fan Content Policy: supercell.com/fan-content-policy', dy=455, byW=1760, bys=24, byAt=1.5)]),
 ]
 PARTS = {0: COLD, 1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
 def parts_js():

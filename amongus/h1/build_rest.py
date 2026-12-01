@@ -244,7 +244,7 @@ P9 = [
    els=[Z('zdate', top='Among Us turns eight', text='June [[2026]]', at=['eight', -.4], s=150, out=['game', -.3]),
         Z('zwords', text='Among Us Story:\n[[On Guard]]', at=['game', -.15], s=110, top='A new game', by='Single player. A murder mystery in the same universe.', byAt=['single', -.1])]),
  B('feb17', ['p9_11'], post=.5, cues={'due': 'It is due', 'k': '100,000'},
-   els=[zc('onguard', .1, w=1400, cap='innersloth.com, 8 October 2026', out=['k', -.5]), zc('w100k', ['k', -.4], marks=[('k', ['k', -.05])], w=1700, top=58, crop=132, cap='innersloth.com, 13 November 2026')]),
+   els=[zc('onguard', .1, w=1400, cap='innersloth.com, 8 October 2026', out=['k', -.8]), zc('w100k', ['k', -.4], marks=[('k', ['k', -.05])], w=1700, top=58, crop=132, cap='innersloth.com, 13 November 2026')]),
  N('now', ['p9_12'], 'about five thousand', to=4921, s=300, cap='Average players on Steam, last 30 days', sub='SteamCharts, 26 November 2026'),
  B('ratio', ['p9_13'], post=.6, cues={'a': 'one ninetieth', 'b': 'eight times'},
    els=[Z('znum', text='[[1]]/90', at=['a', -.2], s=280, cap='of its peak', out=['b', -.3]), Z('znum', text='[[8]]×', at=['b', -.1], s=300, cap='what it had in June 2020', sub='616 then, 4,921 now · SteamCharts')]),

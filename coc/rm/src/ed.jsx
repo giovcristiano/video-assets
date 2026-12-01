@@ -101,7 +101,7 @@ const ZLine = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return nul
 const ZWords = ({t, c, e}) => { const at = A(c, e.at, .25); if (t < at) return null; const ta = A(c, e.typeAt, at); const typed = e.type ? Math.floor(clamp((t - ta) / (e.type === true ? 2.2 : e.type)) * plainLen(e.text)) : null;
   return <AbsoluteFill>{e.veil && <AbsoluteFill style={{background: `rgba(6,6,7,${e.veil * seg(t, at, at + .5)})`}}/>}<Col dy={e.dy ?? -8} dx={e.dx}>{e.top && <div style={fin(t, at, .5)}><Tx s={30} c={e.veil ? TH.sub : TH.dim} style={{marginBottom: 30}}>{e.top}</Tx></div>}
     <div style={{maxWidth: e.w ?? 1360, textAlign: 'center', ...(e.type ? {} : up_(t, A(c, e.textAt, at + .05), .6))}}><Tx s={e.s ?? 74} w={e.wt ?? TH.labW} lh={1.22} style={{whiteSpace: 'pre-line'}}>{typed != null ? richN(e.text, typed) : rich(e.text)}</Tx></div>
-    {e.by && <div style={{display: 'flex', alignItems: 'center', gap: 18, marginTop: 40, ...fin(t, A(c, e.byAt, (e.type ? ta + 2.3 : at + .7)), .5)}}><Tx s={30} c={TH.sub}>{e.by}</Tx></div>}</Col></AbsoluteFill>; };
+    {e.by && <div style={{display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 18, marginTop: 40, ...(e.byW ? {maxWidth: e.byW, textAlign: 'center'} : {}), ...fin(t, A(c, e.byAt, (e.type ? ta + 2.3 : at + .7)), .5)}}><Tx s={e.bys ?? 30} c={TH.sub}>{e.by}</Tx></div>}</Col></AbsoluteFill>; };
 
 // a short quiet list on one card (a list in the company's own app, not a diagram): rows arrive on their words; the row being spoken is lit
 const ZList = ({t, c, e}) => { const at = A(c, e.at, .2); if (t < at) return null; const w = e.w ?? 760; const k = eo5(seg(t, at, at + .5)); const rows = e.items;
