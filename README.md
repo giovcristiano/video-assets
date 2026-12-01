@@ -27,7 +27,7 @@ Everything needed to replicate the channel (playbook skill, step-by-step handboo
 
 ## Changes
 
-- 1 Dec 2026: all 12 videos re-mixed to remove stray voice fragments (a cut-off bit of the next word or a breath at the end of some lines, heard as a glitch then the voice carrying on). 58 spots fixed in total, including video 8 at 7:27 and 9:45. Picture, music and length are unchanged; the links above now point to the fixed files. Older files are kept in the branch.
+- 1 Dec 2026: all 12 videos re-mixed to remove stray voice fragments (a cut-off bit of the next word or a breath at the end of some lines, heard as a glitch then the voice carrying on). 52 spots fixed in total, including video 8 at 7:27 and 9:45. Picture, music and length are unchanged; the links above now point to the fixed files. Older files are kept in the branch.
 - 26 Nov 2026: channel kit v2 added (all 12 videos).
 - 26 Nov 2026: video 12 added, 14 chapters (Marriott, Hilton, Airbnb, Booking.com, Hertz, Expedia, trivago, Tripadvisor, Avis Budget, Europcar, Flight Centre, Webjet, lastminute.com, Uber).
 - 26 Nov 2026: video 11 added, 14 chapters (Pfizer, Johnson & Johnson, Merck, GSK, Purdue Pharma, Novartis, Eli Lilly, AstraZeneca, Abbott, Mylan, Teva, Valeant, Indivior, Vyera).
