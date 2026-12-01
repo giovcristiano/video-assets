@@ -14,7 +14,7 @@ To download: click a link below while logged in to GitHub, or open the file on t
 | 6 | Every Car Company That Got Caught Cheating | 13:12 | [Every-Car-Company-That-Got-Caught-Cheating_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Car-Company-That-Got-Caught-Cheating_1440p_v2.mp4) |
 | 7 | Every Bank That Got Caught Ripping You Off | 10:44 | [Every-Bank-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Bank-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
 | 8 | Every Airline That Got Caught Ripping Off Passengers | 17:07 | [Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Airline-That-Got-Caught-Ripping-Off-Passengers_1440p_v3.mp4) |
-| 9 | Every Phone Company That Got Caught Ripping You Off | 15:36 | [Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4) |
+| 9 | Every Phone Company That Got Caught Ripping You Off | 15:36 | [Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v4.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Phone-Company-That-Got-Caught-Ripping-You-Off_1440p_v4.mp4) |
 | 10 | Every Supermarket That Got Caught Ripping You Off | 15:27 | [Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Supermarket-That-Got-Caught-Ripping-You-Off_1440p_v3.mp4) |
 | 11 | Every Drug Company That Got Caught Lying to You | 15:14 | [Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Drug-Company-That-Got-Caught-Lying-to-You_1440p_v2.mp4) |
 | 12 | Every Travel Company That Got Caught Ripping You Off | 15:05 | [Every-Travel-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4](https://github.com/giovcristiano/video-assets/raw/refs/heads/brandbusters-masters/Every-Travel-Company-That-Got-Caught-Ripping-You-Off_1440p_v2.mp4) |
@@ -27,6 +27,7 @@ Everything needed to replicate the channel (playbook skill, step-by-step handboo
 
 ## Changes
 
+- 1 Dec 2026: video 9 v4, on-screen captions fixed ("E E", "U K", "U S", "D S L" now read EE, UK, US, DSL). Audio unchanged from v3.
 - 1 Dec 2026: all 12 videos re-mixed to remove stray voice fragments (a cut-off bit of the next word or a breath at the end of some lines, heard as a glitch then the voice carrying on). 52 spots fixed in total, including video 8 at 7:27 and 9:45. Picture, music and length are unchanged; the links above now point to the fixed files. Older files are kept in the branch.
 - 26 Nov 2026: channel kit v2 added (all 12 videos).
 - 26 Nov 2026: video 12 added, 14 chapters (Marriott, Hilton, Airbnb, Booking.com, Hertz, Expedia, trivago, Tripadvisor, Avis Budget, Europcar, Flight Centre, Webjet, lastminute.com, Uber).
