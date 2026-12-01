@@ -166,7 +166,7 @@ IMPORTANT
 Scores are Artificial Analysis Intelligence Index scores at each model's highest setting, as shown on 25 November 2026; they change often. API prices are per million tokens, input / output, in US dollars. Gemini 4 Carbon's $2 / $10 price runs until 30 November 2026 and becomes $4 / $20 on 1 December. Qwen's "most downloaded" claim is Alibaba's. The memory figure for Muse Spark Open (about 700 GB, compressed) is as reported at its release.
 
 ABOUT THE VISUALS
-The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+The model tiles, charts, menus and timelines are drawn for this video from the numbers above. The documentation pages, pricing pages, blog posts and leaderboard shown on screen are the real pages. The narration is an AI voice. Logos come from each company's own site.
 ```
 
 ## How to Run AI on Your Own Computer (25 Nov 2026)
@@ -197,7 +197,7 @@ IMPORTANT
 "Over 9 million installs a month" is Ollama's own claim. Download sizes are from Ollama's library on 25 November 2026 and change as models are updated. Local models are free to run, but you need the internet to download them, and Ollama's cloud models (names ending in :cloud) run on Ollama's servers, not on your computer. The Muse Spark Open memory figure (about 700 GB, compressed) is as reported at its release.
 
 ABOUT THE VISUALS
-The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice made with ElevenLabs. Logos come from each company's own site.
+The Ollama, LM Studio, Google and Unsloth pages shown on screen are the real pages. The terminal scenes, memory bars and model tiles are illustrations made for this video from the numbers above. The narration is an AI voice. Logos come from each company's own site.
 ```
 
 ## Advanced Claude Code Course (25 Nov 2026)
@@ -227,7 +227,7 @@ IMPORTANT
 Claude Code changes fast. If something looks different on your screen, trust the docs. Model aliases are shown as they resolve on Anthropic's own API; some cloud providers map them to older models. Opus 5.5 starts at medium effort unless you or your organization set a level. Ultracode needs dynamic workflows; on the Pro plan you turn those on in /config. A stop hook can keep Claude working up to a limit, then Claude Code ends the turn. /schedule needs a paid claude.ai plan (Pro or higher) and runs in Anthropic's cloud; /loop only runs while the session is open.
 
 ABOUT THE VISUALS
-The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice made with ElevenLabs.
+The Claude Code screens are the real program (version 2.1.332), recorded in a small demo project. The skill, subagent, hook and permission files in it are Anthropic's own examples from the docs. The documentation pages shown are the real pages. The session diagrams, the context bar, the settings stack and the CLAUDE.md example are illustrations. The narration is an AI voice.
 ```
 
 ## Google Flow Full Course: Make an AI Short Film (25 Nov 2026)
@@ -258,5 +258,5 @@ IMPORTANT
 Prices are in US dollars and vary by country. Google says model costs change fast: check the costs in your prompt box settings before you generate. The peak-hours window is Google's "roughly 2 PM to 5 PM UTC"; New York and London times in the video are standard time (an hour later during daylight saving). Some features, including avatars and some Omni features, are not available in every region. The 7-day plan is an example budget built from Google's credit table, not a guarantee.
 
 ABOUT THE VISUALS
-The Google Flow app scenes are animated recreations made for this video from Google's help center and flow.google.com. They are not screen recordings, and the real app may look different. The film "The Keeper" and its robot Pip are original drawings made for this video, not Flow output. The help center, blog and pricing pages shown are the real pages. The narration is an AI voice made with ElevenLabs. The Google Flow logo comes from Google's own site.
+The Google Flow app scenes are animated recreations made for this video from Google's help center and flow.google.com. They are not screen recordings, and the real app may look different. The film "The Keeper" and its robot Pip are original drawings made for this video, not Flow output. The help center, blog and pricing pages shown are the real pages. The narration is an AI voice. The Google Flow logo comes from Google's own site.
 ```

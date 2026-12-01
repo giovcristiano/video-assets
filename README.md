@@ -10,11 +10,11 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `1080p/First-App-With-AI_v2_1080p.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 |
 | `1080p/GPT-6.2-Explained_v2_1080p.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 |
 | `1080p/How-to-Use-Claude-Beginners-Guide_1080p.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 |
-| `1080p/How-to-Use-Google-Gemini-Beginners-Guide_1080p.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 |
+| `1080p/How-to-Use-Google-Gemini-Beginners-Guide_1080p.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:52 |
 | `1080p/OpenAI-Agents-Hugging-Face-Incident-Explained_1080p.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 |
-| `1080p/Every-AI-Model-Explained_1080p.mp4` | Every AI Model Explained in 10 Minutes | 9:57 |
-| `1080p/Run-AI-On-Your-Own-Computer_1080p.mp4` | How to Run AI on Your Own Computer | 6:04 |
-| `1080p/Advanced-Claude-Code-Course_1080p.mp4` | Advanced Claude Code Course | 10:29 |
+| `1080p/Every-AI-Model-Explained_1080p.mp4` | Every AI Model Explained in 10 Minutes | 9:48 |
+| `1080p/Run-AI-On-Your-Own-Computer_1080p.mp4` | How to Run AI on Your Own Computer | 5:59 |
+| `1080p/Advanced-Claude-Code-Course_1080p.mp4` | Advanced Claude Code Course | 10:22 |
 | `1080p/Google-Flow-Full-Course_1080p.mp4` | Google Flow Full Course: Make an AI Short Film | 23:29 |
 
 ## 1440p (upload these)
@@ -25,17 +25,24 @@ To download: open a file on this branch while logged in to GitHub and use the do
 | `First-App-With-AI_v2_1440p_upscaled.mp4` | How to Build Your First App With AI (new look, 21 Nov) | 10:41 | upscaled from the 1080p final (lanczos) |
 | `GPT-6.2-Explained_v2_1440p_upscaled.mp4` | GPT-6.2 Explained (new look, 21 Nov) | 13:53 | upscaled from the 1080p final (lanczos) |
 | `How-to-Use-Claude-Beginners-Guide_1440p_upscaled.mp4` | How to Use Claude: The Complete Beginner's Guide | 18:34 | upscaled from the 1080p final (lanczos) |
-| `How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:54 | upscaled from the 1080p final (lanczos) |
+| `How-to-Use-Google-Gemini-Beginners-Guide_1440p_upscaled.mp4` | How to Use Google Gemini: The Complete Beginner's Guide (Gemini 4) | 16:52 | upscaled from the 1080p final (lanczos) |
 | `OpenAI-Agents-Hugging-Face-Incident-Explained_1440p_upscaled.mp4` | OpenAI's AI Agents Escaped and Hacked Hugging Face. What Actually Happened | 11:57 | upscaled from the 1080p final (lanczos) |
-| `Every-AI-Model-Explained_1440p_upscaled.mp4` | Every AI Model Explained in 10 Minutes | 9:57 | upscaled from the 1080p final (lanczos) |
-| `Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4` | How to Run AI on Your Own Computer | 6:04 | upscaled from the 1080p final (lanczos) |
-| `Advanced-Claude-Code-Course_1440p_upscaled.mp4` | Advanced Claude Code Course | 10:29 | upscaled from the 1080p final (lanczos) |
+| `Every-AI-Model-Explained_1440p_upscaled.mp4` | Every AI Model Explained in 10 Minutes | 9:48 | upscaled from the 1080p final (lanczos) |
+| `Run-AI-On-Your-Own-Computer_1440p_upscaled.mp4` | How to Run AI on Your Own Computer | 5:59 | upscaled from the 1080p final (lanczos) |
+| `Advanced-Claude-Code-Course_1440p_upscaled.mp4` | Advanced Claude Code Course | 10:22 | upscaled from the 1080p final (lanczos) |
 | `Google-Flow-Full-Course_1440p_upscaled.mp4` | Google Flow Full Course: Make an AI Short Film | 23:29 | upscaled from the 1080p final (lanczos) |
 
 The `1080p/` folder holds the 1080p finals of the same videos.
 
 ## Changes
 
+- 1 Dec 2026: evergreen re-cut of videos 5, 7, 8 and 9 (same file names, replaced). Gio asked for no "checked as of <date>" lines and no ElevenLabs mention.
+  - Video 5 (16:52): "...help pages and blog, checked this week." is now "...help pages and blog."
+  - Video 7 (9:48): cut "Every price and score in this video was checked on the twenty-fifth of November, twenty twenty-six." and its calendar card; chapter 7 "...an AI voice, made with ElevenLabs." is now "...an AI voice." with no ElevenLabs logo; chapter 8 cut "when I checked on the twenty-fifth of November,", the timeline's last dot says "Now", the "checked 25 Nov 2026" line is gone; dates removed from the source labels.
+  - Video 8 (5:59): cut "Everything here was checked on the twenty-fifth of November, twenty twenty-six." and its calendar card; date removed from the download-sizes label.
+  - Video 9 (10:22): cut "Everything here was checked against Anthropic's documentation on the twenty-fifth of November, twenty twenty-six." and its calendar card.
+  - How: the words were cut out of the original narration inside measured silences (no re-recording, same voice take); only the changed pages or pieces were re-filmed; the soundtrack was rebuilt (-15 LUFS, true peak -0.8 to -0.9 dB); the descriptions now say "The narration is an AI voice."
+  - Checked: the new narration around every cut was transcribed back and reads as intended; re-filmed label pieces differ from the old ones only where the date was; the changed ranges were scanned (no black frames; the only one-frame flags are designed scene cuts); frame counts match the timelines; video 5's unchanged part is frame-identical to the old master; the uploads were streamed back from GitHub and their hashes compared.
 - 25 Nov 2026, late night: new video, Google Flow Full Course: Make an AI Short Film (23:29, 42,282 frames; 1440p upscaled from the 1080p final, plus the 1080p). A complete course on Google Flow on the free plan: who can use it, credits and prices, the models, the app, the Agent, characters and voices, text, frames and ingredients to video, editing, Save frame, Extend, Scenebuilder, exporting, watermarks, ownership and privacy, built around making one short film.
   - Every number was checked against Google's Flow help center, flow.google.com/about and Google's blog on the day (sources in YOUTUBE-DESCRIPTIONS.md).
   - The Flow app scenes are animated recreations built from Google's own help pages and site, not screen recordings. The film "The Keeper" and its robot Pip are original drawings, not Flow output. The help center, blog and pricing pages on screen are real.
