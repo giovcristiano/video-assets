@@ -14,6 +14,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v7.mp4` | 1:00:40 | 397 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v7.mp4) |
 | 5 | Pizza from the oven | `earnd-5-pizza-from-the-oven-v7.mp4` | 1:00:42 | 298 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v7.mp4) |
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill-v3.mp4` | 1:00:41 | 167 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill-v3.mp4) |
+| 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier-v3.mp4` | 1:00:43 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier-v3.mp4) |
 
 ## sha256
 
@@ -23,6 +24,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-4-ramen-in-the-alley-v7.mp4`: `bf4dd9a6ab432a9c43b115cae5e53e7179b061b03c86c74d2ccdde20536d5395` (397,367,861 bytes)
 - `earnd-5-pizza-from-the-oven-v7.mp4`: `d8278d549ed3f4f1945fa439e112a2bdbccdf6db647a5cbaad4bff8c859fd1c3` (297,735,886 bytes)
 - `earnd-7-apple-pie-on-the-windowsill-v3.mp4`: `bc28492241eecc4d7ef93bfa43d4168515fc264fd8c3deb8108fc583b833c651` (166,633,784 bytes)
+- `earnd-8-fish-and-chips-on-the-pier-v3.mp4`: `24b275ed3671923f4372d64740703ec26cf3d488236de67a0adc6e6fcea655c6` (280,863,768 bytes)
 
 ## Thumbnails
 
