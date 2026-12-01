@@ -2,7 +2,25 @@
 
 Finished videos for the Sleep Sci-Fi channel (science to fall asleep to: painted pixel-art scenes, Theo Silk's voice). Video files are stored with Git LFS. All are 2560x1440, 30 fps, H.264 with AAC 192k stereo, about -18 LUFS with true peaks under -2 dBTP.
 
-## Upload these (current versions)
+## Upload these (current versions, with the new opening hooks, 1 Dec 2026)
+
+Each video now opens with a 28 to 36 second hook in Theo's voice, then joins the original script. Everything after the join (pictures, voice, music) is bit for bit the same as the version below it, and the length is unchanged (videos 1 and 2 are 4.6 s shorter than their originals because their title card was removed earlier today). No title card. Captions in the upload kit are updated to match. Log in to GitHub, then open the link.
+
+| # | Video | File | Length | Size | Download |
+| --- | --- | --- | --- | --- | --- |
+| 1 | A Journey Through the Solar System | `sleep-scifi-1-journey-through-the-solar-system-3-hours-v4.mp4` | 2:59:55 | 2146 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-1-journey-through-the-solar-system-3-hours-v4.mp4) |
+| 2 | A Journey to the Black Holes | `sleep-scifi-2-a-journey-to-the-black-holes-2-hours-v3.mp4` | 1:59:55 | 1807 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-2-a-journey-to-the-black-holes-2-hours-v3.mp4) |
+| 3 | A Journey to the Edge of the Universe | `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40-v2.mp4` | 1:40:00 | 1378 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40-v2.mp4) |
+| 4 | Other Worlds: The Search for Planets Around Other Stars | `sleep-scifi-4-other-worlds-1h16-v2.mp4` | 1:16:00 | 1002 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-4-other-worlds-1h16-v2.mp4) |
+| 5 | A Journey to the Bottom of the Ocean | `sleep-scifi-5-a-journey-to-the-bottom-of-the-ocean-1h27-v2.mp4` | 1:27:12 | 702 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-5-a-journey-to-the-bottom-of-the-ocean-1h27-v2.mp4) |
+| 6 | The Moons of the Solar System | `sleep-scifi-6-the-moons-of-the-solar-system-1h37-v2.mp4` | 1:36:54 | 1047 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-6-the-moons-of-the-solar-system-1h37-v2.mp4) |
+| 7 | The Life of a Star | `sleep-scifi-7-the-life-of-a-star-1h45-v2.mp4` | 1:45:18 | 1522 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-7-the-life-of-a-star-1h45-v2.mp4) |
+| 8 | Deep Time: The Story of the Earth | `sleep-scifi-8-deep-time-the-story-of-the-earth-1h48-v2.mp4` | 1:47:54 | 1417 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-8-deep-time-the-story-of-the-earth-1h48-v2.mp4) |
+| 9 | Mars, the Red Planet | `sleep-scifi-9-mars-the-red-planet-1h29-v2.mp4` | 1:29:00 | 1095 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-9-mars-the-red-planet-1h29-v2.mp4) |
+| 10 | Comets and Asteroids: The Small Worlds of the Solar System | `sleep-scifi-10-comets-and-asteroids-1h35-v2.mp4` | 1:34:47 | 1099 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-10-comets-and-asteroids-1h35-v2.mp4) |
+| 11 | The Giant Planets: Jupiter, Saturn, Uranus and Neptune | `sleep-scifi-11-the-giant-planets-1h41-v2.mp4` | 1:41:23 | 1212 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/sleep-scifi-masters/sleep-scifi-11-the-giant-planets-1h41-v2.mp4) |
+
+## Previous versions (without the hook, kept)
 
 Log in to GitHub, then open the link.
 
@@ -47,3 +65,14 @@ Titles, description, tags, chapters, captions, the pinned comment and both thumb
 - `sleep-scifi-8-deep-time-the-story-of-the-earth-1h48.mp4` (GitHub Release asset): `abf79e17c50e7206e0a03754daa23c30ce7ee77f863518b341a365ecc7c54617` (1,416,529,911 bytes)
 - `sleep-scifi-10-comets-and-asteroids-1h35.mp4` (GitHub Release asset): `d1c2e390ed11aa3cdccb744e9997b50f19fe9f3dee10a3c7ba058123b0554bd5` (1,099,290,657 bytes)
 - `sleep-scifi-11-the-giant-planets-1h41.mp4` (GitHub Release asset): `91cbe0fd01e4b1b90bc4fd258655f641813e8f6f466a18c36161bf6f81ee6bf8` (1,212,070,576 bytes)
+- `sleep-scifi-1-journey-through-the-solar-system-3-hours-v4.mp4` (with hook): `8a943b63612e47f53e251a25064e2a6452c5a1edb119594282ac3a4ada071b1c` (2,145,636,680 bytes)
+- `sleep-scifi-2-a-journey-to-the-black-holes-2-hours-v3.mp4` (with hook): `4325f9e331715baf6fcbe3b131bb2d2194540c1b2efe508cc36c3898b2004c97` (1,806,998,440 bytes)
+- `sleep-scifi-3-a-journey-to-the-edge-of-the-universe-1h40-v2.mp4` (with hook): `d4349703cf935ebe7dd1bbde8f12fa002a2d52a83f5889702251db21db55fa13` (1,377,510,583 bytes)
+- `sleep-scifi-4-other-worlds-1h16-v2.mp4` (with hook): `6e1c679a345f7097211066c22b3ed65cf39dbfcf36afd0dae1b654b84d6b28a3` (1,001,927,352 bytes)
+- `sleep-scifi-5-a-journey-to-the-bottom-of-the-ocean-1h27-v2.mp4` (with hook): `0c7f8187d52528b95bbd0bbf5c3569ff70dbdb3c75cd6b24cd0b3decf6612683` (701,959,372 bytes)
+- `sleep-scifi-6-the-moons-of-the-solar-system-1h37-v2.mp4` (with hook): `022e75e231202a33a9df1a88b03b2830bccd5fd9f4947f29b541da07d3c072b0` (1,047,230,557 bytes)
+- `sleep-scifi-7-the-life-of-a-star-1h45-v2.mp4` (with hook): `a576e2d783fdf53715cdcc3c47fa2dc3964f637ed6690aaef744658a9ce8621d` (1,521,865,968 bytes)
+- `sleep-scifi-8-deep-time-the-story-of-the-earth-1h48-v2.mp4` (with hook): `f90092c41cf0ff30d6d4be02256e7e1c8404b21becfb4f31ae09b24911d0f16a` (1,416,584,165 bytes)
+- `sleep-scifi-9-mars-the-red-planet-1h29-v2.mp4` (with hook): `c9e2afcd3a9410ee1dbe85240e110932017097226d1aaaf0fd35535c16fe2304` (1,095,430,851 bytes)
+- `sleep-scifi-10-comets-and-asteroids-1h35-v2.mp4` (with hook): `3f900c11469ece0d4e5208b325fba844175582b9c169641b184bb6303018d325` (1,099,338,478 bytes)
+- `sleep-scifi-11-the-giant-planets-1h41-v2.mp4` (with hook): `4649007ae43084210c4bb565ee69975bff179d9498fb9ee96a96dfe6aae26bec` (1,212,131,815 bytes)
