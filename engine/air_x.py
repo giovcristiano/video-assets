@@ -58,13 +58,13 @@ CELLS = [('DISTANCE', (C('l03', 0.3), '780 mi'), None),
          ('LEFT', (T300, [(T300, T300 + 0.8, 0, 300, usd)], [(TGONE, 'gone')]), 'acc')]
 STRIP = strip_scene(C('l03', -0.2), CELLS, fill=(T119, T119 + 1.3), empty2=(T2E, 'two more empty seats'),
                     notes=[(2, T82i, None, 'the industry: 82%'), (5, T250p, TGONE - 0.2, 'about $2.50 a passenger')],
-                    lines=[(S_('l03', 1, 0.0), 'Southwest’s 2025 books, divided by its flights (our arithmetic)')])
+                    lines=[(S_('l03', 1, 0.0), 'Southwest’s 2025 books, divided by its flights (rough maths)')])
 A_('l03', STRIP)
 roll(T119, T119 + 0.9); lift(T119 + 0.4, 64); land(T774); soft(T82i, 66)
 T1530, T241, T3700 = Wd('l05', '1,530', -0.2), Wd('l05', '2 dollars and 41', -0.2), Wd('l05', '3,700', -0.3)
 A_('l05', fuel_scene(C('l05', -0.2), [('gallons, one flight', T1530, T1530 + 0.9, 0, 1530, fI), ('a gallon', T241, T241 + 0.8, 0, 2.41, lambda v: f'${v:.2f}'),
                                      ('the fuel bill', T3700, T3700 + 0.9, 0, 3700, usd, True)],
-                     head=('the average Southwest flight, 2025', C('l05', 0.1)), flow=(C('l05', 0.3), C('l06', -0.6)), lines=[(T3700 + 0.4, 'our arithmetic')]))
+                     head=('the average Southwest flight, 2025', C('l05', 0.1)), flow=(C('l05', 0.3), C('l06', -0.6)), lines=[(T3700 + 0.4, 'rough maths')]))
 roll(T1530, T1530 + 0.9); roll(T241, T241 + 0.8); roll(T3700, T3700 + 0.9)
 T915 = Wd('l06', '9,150', -0.3)
 P2('l06', 'l06', 'l07', caps=[(C('l06', 0.2), T915 - 0.1, 'its share of the payroll, ', 'pilots to gate staff', ''), (T915 + 0.1, C('l07', -0.3), 'about ', '$9,150', '')])
@@ -73,7 +73,7 @@ P2('l08', 'l08', 'l09', caps=[(C('l08', 0.1), S_('l08', 1, -0.2), 'maintenance: 
 P2('l09', 'l09', 'l10', caps=[(C('l09', 0.1), C('l10', -0.3), 'everything else: about ', '$3,150', '')])
 A_('l10', STRIP)
 roll(T195, T195 + 0.9); roll(T198, T198 + 0.9); roll(T300, T300 + 0.8); soft(T250p, 68)
-P2('l12a', 'l12a', 'l13', caps=[(C('l12a', 0.2), S_('l12a', 1, -0.2), 'fuel: ', 'less than a fifth', ' of that flight'), (S_('l12a', 1, 0.0), C('l13', -0.3), 'the payroll: ', 'almost half', ' (our arithmetic)')])
+P2('l12a', 'l12a', 'l13', caps=[(C('l12a', 0.2), S_('l12a', 1, -0.2), 'fuel: ', 'less than a fifth', ' of that flight'), (S_('l12a', 1, 0.0), C('l13', -0.3), 'the payroll: ', 'almost half', ' (rough maths)')])
 TU1, TU2, TS1, TS2 = Wd('l13', '17.88', -0.2), Wd('l13', '16.46', -0.2), Wd('l13a', '15.59', -0.2), Wd('l13a', '15.35', -0.2)
 fC = lambda v: f'{v:.2f}¢'
 A_('l13', dep_scene(C('l13', -0.2), [((C('l13', 0.2), 'UNITED'), (TU1, [(TU1, TU1 + 0.9, 0, 17.88, fC)], 'acc'), (TU2, [(TU2, TU2 + 0.9, 0, 16.46, fC)])),
@@ -133,7 +133,7 @@ LEGS = [(C('n10', -0.1) + 0.15 * i, r) for i, r in enumerate(('PIA – ORD', 'OR
 T187p, T250n, T7x = Wd('n10', 'Almost 19', -0.2), Wd('n11', 'About 2 dollars', -0.2), Wd('n12', 'seven times', -0.3)
 A_('n10', coupons_scene(C('n10', -0.2), LEGS, T187p, '$18.70', keep=(T250n, 2.54 / 18.70, 'about $2.50', 'what Southwest keeps, a passenger'),
                         times=(T7x, 'more than 7×', 'the government, against the airline'), head=('one passenger, four flights', C('n10', 0.1)),
-                        lines=[(S_('n10', 2, 0.0), 'our arithmetic')]))
+                        lines=[(S_('n10', 2, 0.0), 'rough maths')]))
 for i in range(4):
     lift(C('n10', -0.1) + 0.15 * i, 62 + 2 * i)
 land(T187p); land(T250n); land(T7x)
@@ -158,7 +158,7 @@ A_('o09', refinery_scene(C('o09', -0.2), ([(T150, T150 + 0.9, 0, 150, fM), (T300
                          S_('o09', 1, 0.0), t_flow=C('o10', 0.0), head=('Trainer, near Philadelphia', C('o09', 0.1))))
 lift(S_('o09', 1, 0.0), 64); roll(T150, T150 + 0.9); roll(T300o, T300o + 0.9)
 P2('o11a', 'o11', S_('o11', 1, -0.2), caps=[(C('o11', 0.2), S_('o11', 1, -0.3), 'last year, the refinery saved it ', '4¢ a gallon', '')])
-P2('o11b', S_('o11', 1, -0.2), 'o12', xf=0.25, caps=[(S_('o11', 1, 0.0), C('o12', -0.3), 'on 4.27 billion gallons: about ', '$170 million', ' (our arithmetic)')])
+P2('o11b', S_('o11', 1, -0.2), 'o12', xf=0.25, caps=[(S_('o11', 1, 0.0), C('o12', -0.3), 'on 4.27 billion gallons: about ', '$170 million', ' (rough maths)')])
 P2('o12', 'o12', S_('o12', 1, -0.2), caps=[(C('o12', 0.1), S_('o12', 1, -0.3), 'American stopped hedging ', 'in 2014', '')])
 A_(S_('o12', 1, -0.2), HEDGE)
 soft(HT['unlock'], 64); land(HT['unlock'] + 0.6)
@@ -176,7 +176,7 @@ SLOTS = slots_scene(S_('p02', 1, -0.15), one=(S_('p02', 1, 0.1), 'a slot: the ri
                     jet=(T72 - 0.1, C('p04', -1.0)), sold=(T52, 52, 17), counts=[(0, T52, '52 GIVEN UP'), (1, T17, '17 GIVEN UP')],
                     fig_gap=(C('p03a', -0.3), T425 - 0.2),
                     fig=([(T72, T72 + 0.9, 0, 72, fM), (T425, T425 + 0.9, 0, 425, lambda v: f'${v:.0f}M+')],
-                         [(T72 + 0.2, 'bid by JetBlue, 2011'), (T425 + 0.2, 'paid for American’s, 2014'), (S_('p05', 1, 0.0), 'more than $6M for each daily round trip (our arithmetic)')]))
+                         [(T72 + 0.2, 'bid by JetBlue, 2011'), (T425 + 0.2, 'paid for American’s, 2014'), (S_('p05', 1, 0.0), 'more than $6M for each daily round trip (rough maths)')]))
 A_(S_('p02', 1, -0.2), SLOTS)
 lift(S_('p02', 1, 0.1), 66); roll(T72, T72 + 0.9)
 P2('p03a', 'p03a', 'p04', caps=[(C('p03a', 0.1), S_('p03a', 1, -0.2), 'it ', 'outbid Southwest', ''), (S_('p03a', 1, 0.0), C('p04', -0.3), 'and ended up with ', '2.8%', ' of LaGuardia’s capacity')])

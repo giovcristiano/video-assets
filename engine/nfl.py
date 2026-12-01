@@ -146,7 +146,7 @@ A_('b04', cheque_scene(C('b04', -0.2), 'each of 32 teams', [(T453, T453 + 1.0, 0
                        lines=[(Wd('b05', 'about 14', -0.2), 'between them: about $14.5 billion')], **CHK))
 roll(T453, 1.0); soft(Wd('b05', 'about 14', -0.2), 69)
 P_('b_game1', 'b05a', S_('b05a', 1, -0.2), None, (1.03, 1.08), caps=[(C('b05a', 0.3), S_('b05a', 1, -0.4), '', '17 games', ' in a regular season')])
-P_('b_game2', S_('b05a', 1, -0.2), 'b06', None, (1.03, 1.09), xf=0.25, caps=[(S_('b05a', 1, 0.1), C('b06', -0.3), 'almost ', '$27 million a game', ' (our arithmetic)')])
+P_('b_game2', S_('b05a', 1, -0.2), 'b06', None, (1.03, 1.09), xf=0.25, caps=[(S_('b05a', 1, 0.1), C('b06', -0.3), 'almost ', '$27 million a game', ' (rough maths)')])
 T60 = Wd('b06', '60 percent', -0.2)
 A_('b06', field_scene(C('b06', -0.2), [(60, 'that one check', '60%', T60, 'acc'), (40, 'everything else', '', C('b06', -0.2), 'dim')],
                       whole=('everything the Packers took in last season', C('b06', 0.3))))

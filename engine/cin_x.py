@@ -76,7 +76,7 @@ P_('l04', 'l04', 'l05', caps=[(C('l04', 0.1), S_('l04', 1, -0.2), 'advertisers p
                               (S_('l04', 1, 0.0), C('l05', -0.3), 'the theaters: a fee for ', 'every person', ' and every screen')])
 T212, T651, T444, T68 = Wd('l05', '21,208', -0.2), Wd('l05', '651', -0.2), Wd('l06', '444.8', -0.2), Wd('l06', '68 cents', -0.2)
 A_('l05', adslot_scene(C('l05', -0.2), [(T212, T212 + 1.0, 0, 21208, fI), (T651, T651 + 0.9, 0, 651, fMm), (T444, T444 + 0.9, 0, 444.8, fM1), (T68, T68 + 0.8, 0, 68, cent)],
-                       flines=[(T212, 'screens in the network'), (T651, 'people sat through its ads'), (T444, 'it took in'), (T68, 'for every person in the room (our arithmetic)')],
+                       flines=[(T212, 'screens in the network'), (T651, 'people sat through its ads'), (T444, 'it took in'), (T68, 'for every person in the room (rough maths)')],
                        people=(T651, T651 + 1.5, 0.9), head=('National CineMedia, 2019', C('l05', 0.0))))
 P_('l07', 'l07', 'l08')
 P_('l08', 'l08', 'l09', caps=[CP('l08', 'l09', 'April 2023: National CineMedia’s business ', 'files for bankruptcy', '', 0.2)])
@@ -88,7 +88,7 @@ A_('l10', adslot_scene(T0L, [(T0L, T0L, 21208, 21208, fI), (T176, T176 + 1.0, 21
                        flines=[(T0L, 'screens in the network, 2019'), (T176, 'screens in the network, last year'), (T398, 'people, down from 651 million'), (T243, 'it took in, last year')],
                        people=(T0L, T0L + 0.6, 0.9), empty=(T398, 398 / 651), head=('National CineMedia', C('l10', 0.0)),
                        lines=[(C('l10', 0.1), 'during the case, Regal walked away'), (S_('l10', 1, 0.0), 'its agreement ended in July 2023'), (T176 - 0.2, '')], name='adslot2'))
-P_('l12', 'l12', 'l13', caps=[CP('l12', 'l13', 'about ', '61¢', ' a head (our arithmetic)', 0.1)])
+P_('l12', 'l12', 'l13', caps=[CP('l12', 'l13', 'about ', '61¢', ' a head (rough maths)', 0.1)])
 P_('l13', 'l13', 'l14', caps=[(C('l13', 0.1), S_('l13', 1, -0.2), 'paid to the theaters in fees: ', '$118.5 million', ''),
                               (S_('l13', 1, 0.0), C('l14', -0.3), 'about ', '30¢', ' for each person in a seat')])
 P_('l14', 'l14', 'm01', d1=-0.6, caps=[(C('l14', 0.1), S_('l14', 1, -0.2), 'the ads ', 'follow the crowd', ''),
@@ -142,7 +142,7 @@ Q_('n09', ['…we caution you against investing', 'in our Class A common stock, 
    0, 'caution you', 'AMC', 'its prospectus supplement, 3 June 2021', Wd('n09', 'caution', 0.0), size=72, t_attr=C('n09', 1.6))
 T173, T513 = Wd('n11', 'about 173', -0.1), Wd('n11', 'about 513', -0.1)
 A_('n11', certs_scene(C('n11', -0.2), stacks=[(560, 'end of 2020', T173, T173 + 0.9, 173, fMm, 8, False), (1360, 'September 2021', T513, T513 + 1.2, 513, fMm, 24, True)],
-                      head=('AMC’s shares', C('n11', 0.0)), lines=[(S_('n11', 2, 0.0), 'almost three times as many (our arithmetic)')], name='certs2'))
+                      head=('AMC’s shares', C('n11', 0.0)), lines=[(S_('n11', 2, 0.0), 'almost three times as many (rough maths)')], name='certs2'))
 P_('n12', 'n12', 'n13', caps=[CP('n12', 'n13', 'the end of June 2021: ', '$1.81 billion', ' in cash', 0.2)])
 P_('n13', 'n13', 'n14', caps=[(C('n13', 0.1), S_('n13', 1, -0.2), 'perks for ', 'its new owners', ''),
                               (S_('n13', 1, 0.0), C('n14', -0.3), 'special screenings, ', 'free popcorn', '')])
@@ -218,10 +218,10 @@ A_('p13', recliner_scene(C('p13', -0.2), C('p13', -0.2), tags=S_('p14', 1, 0.0),
 P_('q01', 'q01', 'q02', d0=-0.6, caps=[CP('q01', 'q02', 'the people who ', 'work there', '', 0.2)])
 T333, T303 = Wd('q02', '33,311', -0.2), Wd('q02', '30,380', -0.2)
 A_('q02', rota_scene(C('q02', -0.2), [R('people AMC employed,|end of last year', T333, T333 + 1.0, 0, 33311, fI), R('of them|part-time', T303, T303 + 1.0, 0, 30380, fI, True)],
-                     T303, C('q02a', 0.0), head=('AMC', C('q02', 0.0)), lines=[(C('q02a', 0.0), 'full-time: fewer than one in ten (our arithmetic)')]))
+                     T303, C('q02a', 0.0), head=('AMC', C('q02', 0.0)), lines=[(C('q02a', 0.0), 'full-time: fewer than one in ten (rough maths)')]))
 T237, T39 = Wd('q03', '23,777', -0.2), Wd('q04', 'about 39', -0.1)
 A_('q03', building_scene(C('q03', -0.2), [R('worked in America', T237, T237 + 0.9, 0, 23777, fI, True, more=[('people for each theater: about', T39, T39 + 0.8, 0, 39, fI)])],
-                         head=('AMC', C('q03', 0.0)), lines=[(T39 + 0.6, '33,311 people across 855 theaters, head office included (our arithmetic)')], name='building_staff'))
+                         head=('AMC', C('q03', 0.0)), lines=[(T39 + 0.6, '33,311 people across 855 theaters, head office included (rough maths)')], name='building_staff'))
 Q_('q06', ['A significant portion of our theatre level', 'employees are part-time workers who are', 'paid at or near the applicable minimum', 'wage in the theatre’s jurisdiction.'],
    1, 'part-time workers', 'AMC', 'its annual report for 2025', Wd('q06', 'part-time', 0.0), size=72, t_attr=C('q06', 1.6))
 P_('q07', 'q07', 'q08', caps=[(C('q07', 0.1), S_('q07', 1, -0.2), 'the minimum wage goes up: ', 'so does the wage bill', ''),
@@ -236,7 +236,7 @@ P_('q10', 'q10', 'q11', caps=[(C('q10', 0.1), S_('q10', 1, -0.2), '2023, in film
 T411, T321, T213 = Wd('q11', '411.1', -0.2), Wd('q11', '321.8', -0.2), Wd('q12', '2 dollars', -0.2)
 A_('q11', building_scene(C('q11', -0.2), [R('wages, last year', T411, T411 + 0.9, 0, 411.1, fM1), R('rent, last year', T321, T321 + 0.9, 0, 321.8, fM1),
                                           R('wages, for each customer: about', T213, T213 + 0.9, 0, 2.13, usd2, True)],
-                         head=('Cinemark', C('q11', 0.0)), lines=[(S_('q12', 1, 0.0), 'our arithmetic')], name='building_wages'))
+                         head=('Cinemark', C('q11', 0.0)), lines=[(S_('q12', 1, 0.0), 'rough maths')], name='building_wages'))
 P_('q13', 'q13', 'r01', d1=-0.6, caps=[CP('q13', 'r01', 'the shifts are staffed ', 'whether the room is full or not', '', 0.1, -0.8)])
 
 # ================= r: the small ones =================

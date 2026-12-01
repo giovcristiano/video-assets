@@ -95,7 +95,7 @@ S = [
  ('f13', "For many of its members, the swipe fees are bigger than the profit."),
  ('f14', "It has happened to the whole industry at once. In 2018, convenience stores paid 11.1 billion dollars in card fees."),
  ('f15', "Their entire profit before tax that year was 11 billion."),
- # q: one station, one year (our arithmetic)
+ # q: one station, one year (rough maths)
  ('q01', "So let's add up one station. An average one."),
  ('q02', "2,500 gallons a day is about 912,000 gallons a year."),
  ('q03', "At 40 cents, that's roughly 365,000 dollars of fuel margin."),
@@ -105,7 +105,7 @@ S = [
  ('q07', "Take 20 off 40, and half the margin is gone before the owner sees a cent."),
  ('q08', "And that's now. Ten years ago, the margin itself was barely more than 20 cents."),
  ('q09', "On those numbers, the pumps paid for themselves. And for nothing else."),
- ('q10', "That's our arithmetic, on the industry's averages. But it explains everything that comes next."),
+ ('q10', "That's rough maths, on the industry's averages. But it explains everything that comes next."),
  # g: 1913
  ('g01', "It wasn't always a store with pumps out the front."),
  ('g02', "December 1913. Pittsburgh."),

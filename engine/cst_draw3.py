@@ -786,10 +786,13 @@ def cents_scene(t0, fronts, head=None, lines=(), caps=(), name='cents'):
 # ---------- the chief executives' badges ----------
 def ceo_badges_scene(t0, items, head=None, lines=(), caps=(), name='ceo_badges', role='CHIEF EXECUTIVE'):
     """three staff badges on their lanyards, one for each chief executive: the name and the years on the badge.
-    items: [(name, years, t)]"""
+    items: [(name, years, t)] or [(name, years, t, photo or None)]: with photos (1 Dec 2026, Rachel: "put the PHOTOS") the
+    badge is taller and carries the photo like a real staff badge; a badge with no free photo shows the initials instead."""
     for i, it in enumerate(items):
         cue('lift', it[2], 64 + 3 * i)
     cue_lines(lines)
+    if any(len(it) > 3 for it in items):
+        return _ceo_badges_photo(t0, items, head, lines, caps, name, role)
     xs = [400, 960, 1520]
     BW, BH = 420, 470
     BY = 300
@@ -820,6 +823,55 @@ def ceo_badges_scene(t0, items, head=None, lines=(), caps=(), name='ceo_badges',
             for j, p_ in enumerate(parts[:2] if len(parts) <= 2 else [' '.join(parts[:-1]), parts[-1]]):
                 text(c, p_, cx, BY + 236 + j * 58 + dy, F7, 48, CREAM, 'c', oa)
             label(c, yrs, cx, BY + 420 + dy, 34, 0.9 * oa, AT(), 'c', F6)
+        swap_line(c, t, lines, 1000, 38)
+        tail(c, t, caps, None, 1040)
+    fn.__name__ = name
+    return fn
+
+
+def _ceo_badges_photo(t0, items, head, lines, caps, name, role):
+    xs = [400, 960, 1520]
+    BW, BH = 420, 610
+    BY = 240
+    PW, PH = 230, 262
+
+    def fn(c, t):
+        stage(c, t)
+        a = eo(pr(t, t0, 0.5))
+        if a <= 0:
+            return
+        head_(c, t, head, 84)
+        for cx, it in zip(xs, items):
+            nm, yrs, ti = it[:3]
+            ph = it[3] if len(it) > 3 else None
+            u = eo(pr(t, ti, 0.5)) if ti > t0 + 0.2 else 1.0
+            if u <= 0:
+                continue
+            oa = a * u
+            dy = -30 * (1 - u)
+            c.drawPath(mkpath([(cx - 110, 120), (cx - 18, BY - 30 + dy), (cx + 18, BY - 30 + dy), (cx + 110, 120), (cx + 86, 120), (cx, BY - 60 + dy), (cx - 86, 120)], True), P(A(), 0.9 * oa))
+            c.drawRoundRect(R_(cx - 30, BY - 46 + dy, 60, 70), 10, 10, P('#B9AE9C', oa))
+            panel(c, cx - BW / 2, BY + dy, BW, BH, 28, oa, fill=PAN2)
+            c.drawRoundRect(R_(cx - 50, BY + 20 + dy, 100, 18), 9, 9, P('#15120F', oa))
+            c.save()
+            c.clipRect(R_(cx - BW / 2, BY + 58 + dy, BW, 74))
+            c.drawRect(R_(cx - BW / 2, BY + 58 + dy, BW, 74), P(A(), oa))
+            c.restore()
+            text(c, role, cx, BY + 108 + dy, F7, fit_text(role, 30, BW - 60, F7, 6), Hs.ON_ACC, 'c', 0.95 * oa, track=6)
+            px, py = cx - PW / 2, BY + 158 + dy
+            c.drawRoundRect(R_(px - 6, py - 6, PW + 12, PH + 12), 18, 18, P('#0E0C0A', oa))
+            if ph:
+                c.save()
+                c.clipRRect(skia.RRect.MakeRectXY(R_(px, py, PW, PH), 14, 14), skia.ClipOp.kIntersect, True)
+                Hs.photo(c, ph, px, py, PW, PH, 1.0, 0.5, 0.42, a=oa)
+                c.restore()
+            else:
+                c.drawRoundRect(R_(px, py, PW, PH), 14, 14, P('#2A241E', oa))
+                ini = ''.join(w[0] for w in nm.split(' ')[:2])
+                text(c, ini, cx, py + PH / 2 + 34, F7, 96, CREAM, 'c', 0.55 * oa)
+            glass(c, cx - BW / 2 + 36, BY + 446 + dy, BW - 72, 86, 16, oa)
+            text(c, nm, cx, BY + 503 + dy, F7, fit_text(nm, 44, BW - 100, F7, 2), CREAM, 'c', oa)
+            label(c, yrs, cx, BY + 580 + dy, 34, 0.9 * oa, AT(), 'c', F6)
         swap_line(c, t, lines, 1000, 38)
         tail(c, t, caps, None, 1040)
     fn.__name__ = name

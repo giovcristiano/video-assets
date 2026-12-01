@@ -102,7 +102,7 @@ A_('l04', backslot_scene(C('l04', -0.2), [(T75, 'by law, at least', '75%', True)
 land(T75); mark_cue(T75 + 0.2)
 T713, T93 = Wd('l05', '7.13', -0.3), Wd('l05', 'almost 93', -0.2)
 A_('l05', slot_scene(C('l05', -0.2), [('the machines kept', T713, T713 + 0.9, 0, 7.13, pct2, True), ('so they paid back almost', T93, T93 + 0.9, 0, 93, pct0)],
-                     head=('every slot machine in Nevada, 2025', C('l05', 0.0)), lines=[(S_('l05', 3, 0.0), 'our arithmetic')], name='slot'))
+                     head=('every slot machine in Nevada, 2025', C('l05', 0.0)), lines=[(S_('l05', 3, 0.0), 'rough maths')], name='slot'))
 roll(T713, T713 + 0.9); roll(T93, T93 + 0.9)
 P_('l06', 'l06', 'l07', caps=[(C('l06', 0.1), C('l07', -0.4), 'and the casino can ', 'change the setting', '')])
 A_('l07', quote_scene(['Changes to a slot machine’s', 'hold percentage do not', 'require GCB approval.'], 2, 'require GCB approval', 'Michael Lawton',
@@ -124,7 +124,7 @@ T47, T385, TCUT = Wd('l12', '47 dollars', -0.3), Wd('l13', '385', -0.3), Wd('l13
 A_('l12', leasepair_scene(C('l12', -0.2), C('l12', -30), fee=(T47, T47 + 0.9), win=(T385, T385 + 0.9), cut=TCUT,
                           head=('two machines on one casino floor', C('l12', -1.0)),
                           lines=[(C('l12', 0.1), 'Light & Wonder’s leased machines, on average'), (C('l13', 0.1), 'a machine like that, on the Strip'),
-                                 (TCUT + 0.2, 'the maker takes more than $1 in every $10 (our arithmetic)')]), new=False)
+                                 (TCUT + 0.2, 'the maker takes more than $1 in every $10 (rough maths)')]), new=False)
 roll(T47, T47 + 0.9); roll(T385, T385 + 0.9); soft_(TCUT, 69)
 T101 = Wd('l14', 'just over a billion', -0.2)
 A_('l14', slot_scene(C('l14', -0.2), [('Aristocrat’s profit, year to September 2025', T101, T101 + 0.9, 0, 1.01, lambda v: f'${v:.2f}B', True)],
@@ -202,7 +202,7 @@ P_('n10b', S_('n10', 1, -0.2), 'n12', caps=[(S_('n10', 1, 0.0), C('n11', -0.3), 
                                           (C('n11', 0.0), C('n12', -0.4), 'Caesars, the last of the big operators: ', '2013', '')])
 T50F, T250, T20 = Wd('n12', '50 dollars', -0.3), Wd('n13', '250', -0.3), Wd('n13', '20 percent', -0.3)
 A_('n12', folio_scene(C('n12', -0.2), [(T250, 'room', '$250.00'), (T50F, 'resort fee', '$50.00', True)],
-                      side=[(T20, '+20%', 'on a $250 room|(our arithmetic)')],
+                      side=[(T20, '+20%', 'on a $250 room|(rough maths)')],
                       head=('MGM’s resort fee at the Bellagio and the Aria, from January 2024', C('n12', 0.0))))
 SFX.append(('paper', C('n12', -0.1), None)); land(T50F, T250); mark_cue(T50F + 0.2); land(T20)
 P_('n14', 'n14', 'n15', caps=[(C('n14', 0.0), S_('n14', 1, -0.2), '2016: MGM starts charging ', 'for parking', ''),
@@ -273,7 +273,7 @@ T88, T35 = Wd('p03', '8.8', -0.4), Wd('p03', 'three and a half', -0.3)
 PAST = C('p01', 0.0)
 A_('p03', stacks_scene(C('p03', -0.2), [MAC(PAST, [(PAST, 30.8, 0.01)], [(PAST, PAST + 0.01, 30.8, 30.8, fB1)], [(PAST, 'Macau, 2025')]),
                                         STRIP(T88 - 0.3, [(T88, 8.8, 0.9)], [(T88, T88 + 0.9, 0, 8.8, fB1)])], 45,
-                       head=('what the casinos won, last year', C('p03', -1.0)), lines=[(T35, 'Macau: about 3.5 times as much (our arithmetic)')]))
+                       head=('what the casinos won, last year', C('p03', -1.0)), lines=[(T35, 'Macau: about 3.5 times as much (rough maths)')]))
 roll(T88, T88 + 0.9); soft_(T35, 66)
 P_('p04', 'p04', 'p05', caps=[(C('p04', 0.0), S_('p04', 1, -0.2), 'and that’s ', 'not even the peak', ''),
                               (S_('p04', 1, 0.2), C('p04a', -0.3), '2013: 360.8 billion patacas, about ', '$45 billion', ''),
@@ -290,7 +290,7 @@ P_('p08', 'p08', 'p09', caps=[(C('p08', 0.0), S_('p08', 1, -0.2), 'the governmen
 T38P, T10P = Wd('p09', '38 percent', -0.3), Wd('p09', 'about 10', -0.3)
 A_('p09', stacks_scene(C('p09', -0.2), [MAC(PAST, [(PAST, 30.8, 0.01)], [(PAST, PAST + 0.01, 30.8, 30.8, fB1)], [(PAST, 'Macau, 2025')]),
                                         STRIP(PAST, [(PAST, 8.8, 0.01)], [(PAST, PAST + 0.01, 8.8, 8.8, fB1)])], 45,
-                       taxes=[(0, T38P, 0.38, '38%|in gaming tax (our arithmetic)', 'l'), (1, T10P, 0.10, 'about 10%|in Nevada', 'r')],
+                       taxes=[(0, T38P, 0.38, '38%|in gaming tax (rough maths)', 'l'), (1, T10P, 0.10, 'about 10%|in Nevada', 'r')],
                        head=('what the casinos won last year, and the state’s cut', C('p09', 0.0)),
                        lines=[(C('p10', 0.0), 'gaming tax: 82.7% of the Macau government’s revenue')], name='stacks'))
 land(T38P, T10P); soft_(C('p10', 0.0), 64)
@@ -333,7 +333,7 @@ TQ10 = C('q10', 0.6)
 T289, THALF = Wd('q10', '2.89', -0.4), Wd('q10', 'little over half', -0.3)
 A_(TQ10, stacks_scene(TQ10 + 0.05, [(760, [(TQ10, '2006')], [(TQ10, 5.22, 0.01)], [(TQ10, TQ10 + 0.01, 5.22, 5.22, lambda v: f'${v:.1f}B')], TQ10, None),
                                     (1300, [(T289 - 0.3, '2025: slots and tables')], [(T289, 2.89, 0.9)], [(T289, T289 + 0.9, 0, 2.89, fB2)], T289 - 0.3, None)], 6.0,
-                      head=('what Atlantic City’s casinos won', TQ10 + 0.2), lines=[(THALF, 'a little over half of 2006 (our arithmetic)')], name='stacks'))
+                      head=('what Atlantic City’s casinos won', TQ10 + 0.2), lines=[(THALF, 'a little over half of 2006 (rough maths)')], name='stacks'))
 roll(T289, T289 + 0.9); soft_(THALF, 64)
 P_('q11', 'q11', 'q12', caps=[(Wd('q11', '2.91', -0.4), S_('q11', 1, -0.2), 'in the same figures, online casinos won ', '$2.91 billion', ''),
                               (S_('q11', 1, 0.0), C('q12', -0.4), 'more than ', 'the slots and tables combined', '')])

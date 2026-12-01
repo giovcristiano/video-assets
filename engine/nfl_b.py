@@ -96,7 +96,7 @@ P_('g_mia', 'g09b', 'g09', 'Miami Gardens, Florida', (1.03, 1.09), caps=[(C('g09
 T95, T300b = Wd('g09', 'nine and a half', -0.2), Wd('g09a', '300', -0.2)
 A_('g09', helmets_scene(C('g09', -0.2), C('g09', -0.1), heads=[(C('g09', 0.0), 'the average NFL team is now valued at', [(T95, T95 + 0.9, 0, 9.5, B1)]),
                                                                (C('g09a', -0.1), '32 teams, between them: about', [(T300b, T300b + 1.0, 0, 300, B0)])],
-                        lines=[(S_('g09', 1, 0.1), 'up 34% in a single year'), (C('g09a', -0.1), 'our arithmetic')]))
+                        lines=[(S_('g09', 1, 0.1), 'up 34% in a single year'), (C('g09a', -0.1), 'rough maths')]))
 SFX.append(('roll', C('g09', -0.1), C('g09', 0.9))); roll(T95); soft(S_('g09', 1, 0.1), 67); roll(T300b, 1.0)
 quote('g11', quote_scene(['…every NFL franchise is', 'essentially guaranteed', 'to make money'], 1, 'essentially guaranteed', 'Forbes',
                          'NFL team valuations, 10 September 2026', C('g11', -0.1), C('g11', 1.5), C('g11', 0.9), size=88), C('g11', -0.1), C('g11', 1.5))
@@ -130,7 +130,7 @@ quote('h09', quote_scene(['This won’t change a thing.'], 0, 'won’t change a 
 P_('i_tax', 'i01', S_('i02', 1, -0.2), None, (1.03, 1.1), caps=[(Wd('i02', 'almost none', -0.1), S_('i02', 1, -0.4), 'almost nothing ', 'you can touch', '')])
 P_('i_name', S_('i02', 1, -0.2), 'i03', None, (1.03, 1.08), xf=0.25, caps=[(S_('i02', 1, 0.0), C('i03', -0.3), 'contracts, rights, ', 'a name', '')])
 T90, T15y, T96i, T570 = Wd('i03', '90 percent', -0.3), Wd('i03', 'fifteen', -0.2), Wd('i03a', '9.6', -0.2), Wd('i03a', '570', -0.5)
-A_('i03', tax_scene(C('i03', -0.2), 'Buying a team, on the tax return', 'an illustration: our arithmetic',
+A_('i03', tax_scene(C('i03', -0.2), 'Buying a team, on the tax return', 'an illustration: rough maths',
                     [(T90, 'the part that can be written off', 'about 90%'), (T15y, 'written off over', '15 years'),
                      (T96i, 'on a team bought for', '$9.6B'), (T570, 'the deduction, every year', 'more than $570M')],
                     years=(T15y, T15y + 2.4, 15), mark=T570 + 0.5))

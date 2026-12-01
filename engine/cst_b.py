@@ -15,7 +15,7 @@ P_('e01', 'e01', 'e02', caps=[CP('e01', 'e02', 'the things Costco sells on purpo
 T41, T245, T370 = Wd('e02', 'for 41 years', -0.1), Wd('e02a', '245 million', -0.2), Wd('e02a', '370 million', -0.2)
 A_('e02', menu_scene(C('e02', -0.2), [(0, 1985, 0), (T41, 2026, 1.5)], ylab='the price in',
                      rows=[R('sold a year: about', T245, T245 + 1.0, 0, 245, fMn), R('at $1.50 each: about', T370, T370 + 1.0, 0, 370, fM, True)],
-                     lines=[(T41 + 1.2, 'the same price for 41 years'), (C('e02a', 0.0), ''), (S_('e02a', 1, 0.0), 'our arithmetic')], name='menu_years'))
+                     lines=[(T41 + 1.2, 'the same price for 41 years'), (C('e02a', 0.0), ''), (S_('e02a', 1, 0.0), 'rough maths')], name='menu_years'))
 P_('e02b', 'e02b', 'e02c', caps=[(C('e02b', 0.2), Wd('e02b', 'twelve times', -0.3), 'every Major League ballpark, ', 'in a season', ''),
                                  (Wd('e02b', 'twelve times', -0.2), C('e02c', -0.3), 'by one comparison, Costco sells about ', 'twelve times', ' as many')])
 P_('e02c', 'e02c', 'e02d', caps=[CP('e02c', 'e02d', '2024: its new finance chief, ', 'to investors', '', 0.3)])
@@ -86,7 +86,7 @@ A_('h07', warehouse_scene(C('h07', -0.2), [R('1993: the two merge. Warehouses:',
                                            R('from nothing to $3 billion|in sales: in under', T6Y, T6Y + 0.1, 0, 0, const('6 years'), True)],
                           section=False, head=('Price Club and Costco', C('h07', 0.0)), lines=[(Wd('h07a', 'the first company', -0.1), 'Costco says it was the first company ever to do it')], name='merger'))
 P_('h08', 'h08', 'h09', d0=-0.2, d1=-0.2, caps=[CP('h08', 'h09', 'the whole plan, in ', 'one sentence', '', 0.2, -0.3)])
-Q_('h09', ['We’re just trying to sell stuff', 'for lower prices', 'than everybody else.'], 1, 'lower prices', 'Jim Sinegal',
+Q_('h09', ['We’re just trying to sell stuff for', 'lower prices than everybody else.'], 1, 'lower prices', 'Jim Sinegal',
    'Costco’s co-founder, interview with The Motley Fool, 31 July 2013', Wd('h09', 'lower prices', 0.0), size=88, t_attr=C('h09', 1.2), d=-0.2)
 
 # ================= i: what it adds up to =================

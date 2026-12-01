@@ -121,7 +121,7 @@ T8K = Wd('c03', '8,000', -0.3)
 add(C('c02', -0.25), meter_scene(C('c02', -0.15), [('gallons', T25, T25 + 1.1, 0, 2500, fI), ('this sale', T8K, T8K + 1.0, 0, 7750, usd, True),
                                                   ('price per gallon', C('c02', -9), C('c02', -9), 3.10, 3.10, lambda v: f'${v:.2f}')],
                                  head=('the average fueling location, one day', C('c02', 0.1)),
-                                 lines=[(T8K + 0.4, '2,500 gallons at $3.10: our arithmetic'), (S_('c03', 1), 'every single day')]), 0.3)
+                                 lines=[(T8K + 0.4, '2,500 gallons at $3.10: rough maths'), (S_('c03', 1), 'every single day')]), 0.3)
 T40 = Wd('c06', '40 cents', -0.3)
 P_('n06', 'c04', T40 - 1.0, None, (1.02, 1.09), (0.5, 0.5), caps=[(C('c05', 0.0), C('c06', -0.3), 'most of it was ', 'never yours', ''),
                                                               (C('c06', 0.1), T40 - 1.1, 'on paper, ', 'the station keeps', '…')])

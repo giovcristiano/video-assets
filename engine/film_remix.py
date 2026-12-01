@@ -199,6 +199,8 @@ def mcd():
 
 
 def main(tag, t1=None):
+    # each film keeps the music level it was delivered with: 23 for the first four, 21 for Subway, 25.5 from film six
+    R.BED_LU = dict(mcd=23.0, cfa=23.0, sev=23.0, htl=23.0, sub=21.0).get(tag, 25.5)
     v, EV, ch, MM, END, quiet, t_up = mcd() if tag == 'mcd' else house(tag)
     out = f'{ROOT}/{tag}/out/{tag}_mix2.wav' if t1 is None else f'{ROOT}/{tag}/out/{tag}_test_{int(t1)}.wav'
     if tag == 'mcd':

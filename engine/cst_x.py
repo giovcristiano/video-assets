@@ -62,7 +62,7 @@ P_('j10', 'j10', 'j11', caps=[(C('j10', 0.1), S_('j10', 1, -0.2), 'this year: up
 T355, T939, T380 = Wd('j11', '355,000', -0.2), Wd('j11', '939', -0.2), Wd('j11', 'almost 380', -0.1)
 A_('j11', warehouse_scene(C('j11', -0.2), [R('staff', T355, T355 + 1.0, 0, 355000, fI), R('a building: almost', T380, T380 + 0.8, 0, 380, fI, True)],
                           floor=(T939, 'spread over 939 warehouses'),
-                          head=('the people', C('j11', 0.0)), lines=[(Wd('j11', 'counting', -0.1), 'counting the depots and head office'), (S_('j11', 1, 0.0), 'our arithmetic')],
+                          head=('the people', C('j11', 0.0)), lines=[(Wd('j11', 'counting', -0.1), 'counting the depots and head office'), (S_('j11', 1, 0.0), 'rough maths')],
                           name='staff'))
 P_('j12', 'j12', 'j13', caps=[(C('j12', 0.1), S_('j12', 1, -0.2), 'and the shoppers come back ', 'more often', ''),
                               (S_('j12', 1, 0.0), S_('j12', 2, -0.2), 'last year: ', '3%', ' more visits'),
@@ -86,7 +86,7 @@ TEL, TFU, TTI, TJE = S_('k05', 0, -0.1), S_('k05', 1, -0.1), S_('k05', 2, -0.15)
 A_('k04', treasure_scene(C('k04', -0.2), [('tv', C('k04', 0.1), TFU, 'electronics', TEL), ('chair', TFU, TTI, 'furniture'), ('tires', TTI, TJE, 'tires'), ('ring', TJE, None, 'jewellery')],
                          [R('non-food goods sold|last year: more than', T77, T77 + 1.0, 0, 77, fB0, True)],
                          head=('a lot of the hunt isn’t food', C('k04', 0.0)),
-                         lines=[(S_('k04', 2, 0.0), 'more than a quarter of everything (our arithmetic)')]))
+                         lines=[(S_('k04', 2, 0.0), 'more than a quarter of everything (rough maths)')]))
 P_('k06', 'k06', 'k07', caps=[(C('k06', 0.1), S_('k06', 1, -0.2), 'December 2023: about ', '$100 million', ' of one-ounce gold bars'),
                               (S_('k06', 1, 0.0), C('k07', -0.3), 'in a ', 'single quarter', '')])
 TG1, TG2 = Wd('k07', 'between 100', 0.0), Wd('k07', 'and 200', 0.0)
@@ -147,18 +147,18 @@ A_('m03', receipt_scene(C('m03', -0.2), [('the extra fee', C('m03', -0.1), C('m0
                                          ('spent in a year', T3250, T3250 + 1.0, 0, 3250, usd, ''),
                                          ('2% back', T3250 + 1.3, T3250 + 2.0, 0, 65, usd, 'accrule')],
                         notes=[(T3250 + 2.2, 2, 2, ['$65', 'the extra fee, paid back'], True)], title='ONE MEMBER, ONE YEAR',
-                        lines=[(C('m03', 0.0), 'the executive card pays 2% back'), (S_('m03', 2, 0.0), 'our arithmetic'), (C('m04', 0.0), '$62.50 a week')],
+                        lines=[(C('m03', 0.0), 'the executive card pays 2% back'), (S_('m03', 2, 0.0), 'rough maths'), (C('m04', 0.0), '$62.50 a week')],
                         head=('the executive card, worked through', C('m03', 0.0)), name='receipt_exec'))
 P_('m05', 'm05', 'm06', caps=[(C('m05', 0.1), S_('m05', 1, -0.2), 'set that against ', 'the estimate', ' for shoppers'),
                               (S_('m05', 1, 0.0), S_('m05', 2, -0.2), 'the average shopper: ', '$3,213', ' a year'),
                               (S_('m05', 2, 0.0), C('m06', -0.3), '', 'just short', ' of the line')])
 P_('m06', 'm06', 'm07', caps=[(C('m06', 0.1), S_('m06', 1, -0.2), 'the reward stops at ', '$1,250', ''),
-                              (S_('m06', 1, 0.0), C('m07', -0.3), 'reaching it takes ', '$62,500', ' of shopping (our arithmetic)')])
+                              (S_('m06', 1, 0.0), C('m07', -0.3), 'reaching it takes ', '$62,500', ' of shopping (rough maths)')])
 T423, T354 = Wd('m07', '42.3', -0.2), Wd('m07', '35.4', -0.2)
 A_('m07', cards_scene(C('m07', -0.2), [dict(cx=490, w=800, title='EXECUTIVE', dark=True, t=T354, acc=False, phases=[(T354, T354 + 0.9, 0, 35.4, fMm1)], lab=[(T354, 'members, two|years before')]),
                                        dict(cx=1430, w=800, title='EXECUTIVE', dark=True, t=T423, phases=[(T423, T423 + 0.9, 0, 42.3, fMm1)], lab=[(T423, 'members,|last year')])],
                       head=('still, the upgrades keep coming', C('m07', 0.0)), y0=270,
-                      lines=[(C('m07a', 0.0), 'almost 7 million more, in two years (our arithmetic)')], name='cards_exec'))
+                      lines=[(C('m07a', 0.0), 'almost 7 million more, in two years (rough maths)')], name='cards_exec'))
 P_('m07b', 'm07b', 'm08', caps=[(C('m07b', 0.1), S_('m07b', 1, -0.2), 'three things that ', 'materially influence', ' its profit'),
                                 (S_('m07b', 1, 0.0), S_('m07b', 2, -0.1), '', 'growing the membership', ''),
                                 (S_('m07b', 2, 0.0), S_('m07b', 3, -0.1), 'getting more of it onto ', 'the executive card', ''),
@@ -167,7 +167,7 @@ T34R = Wd('m08', 'almost 3.4', -0.1)
 A_('m08', receipt_scene(C('m08', -0.2), [('membership fees', C('m08', -0.1), C('m08', 0.0), 5.9, 5.9, fB1, ''),
                                          ('the 2% reward: almost', T34R, T34R + 0.9, 0, 3.4, lambda v: f'−${v:.1f}B', 'accrule')],
                         notes=[(C('m09', 0.1), 1, 1, ['more than half', 'of the fees'], True)],
-                        lines=[(C('m08', 0.0), 'the reward isn’t free'), (S_('m08', 1, 0.0), 'it comes off Costco’s sales'), (S_('m09', 1, 0.0), 'our arithmetic')],
+                        lines=[(C('m08', 0.0), 'the reward isn’t free'), (S_('m08', 1, 0.0), 'it comes off Costco’s sales'), (S_('m09', 1, 0.0), 'rough maths')],
                         head=('Costco, last year', C('m08', 0.0)), name='receipt_reward'))
 T3R, T3F = Wd('m10', 'just over 3', -0.1), Wd('m10a', 'just over 3', -0.1)
 A_('m10', cards_scene(C('m10', -0.2), [dict(cx=490, w=800, title='EXECUTIVE', dark=True, phases=[(T3R, T3R + 0.9, 0, 3.0, fB1)], lab=[(C('m10', 0.0), 'rewards not yet|spent: just over')]),
@@ -195,7 +195,7 @@ TN420 = Wd('n06', 'about 420', -0.1)
 A_('n05', feeline_scene(C('n05', -0.2), [(y_, f_, TPRE) for (y_, f_, _) in EVS], ex=EXS, fig_lab='the basic card, a year',
                         over=[(TN420, '$420M', 'a year, if all 84M|members paid $5 more')],
                         head=('and the executive card', C('n05', 0.0)),
-                        lines=[(C('n06', 0.0), 'so what’s $5 worth?'), (S_('n06', 2, 0.0), 'our arithmetic')], name='feeline_exec'))
+                        lines=[(C('n06', 0.0), 'so what’s $5 worth?'), (S_('n06', 2, 0.0), 'rough maths')], name='feeline_exec'))
 P_('n06a', 'n06a', 'n07', caps=[(C('n06a', 0.1), S_('n06a', 1, -0.2), 'rivals ', 'move in step', ''),
                                 (S_('n06a', 1, 0.0), S_('n06a', 2, -0.2), 'BJ’s raised its fee in ', 'January 2025', ''),
                                 (S_('n06a', 2, 0.0), C('n07', -0.3), 'Sam’s Club, in ', 'May 2026', '')])
@@ -219,14 +219,14 @@ CTRY = [('Canada', 115, Wd('o03', 'Canada', -0.1)), ('Mexico', 43, Wd('o03', 'Me
         ('Sweden', 2, Wd('o03', 'Sweden', -0.1)), ('Iceland', 1, Wd('o03', 'Iceland', -0.1)), ('New Zealand', 1, Wd('o03', 'New Zealand', -0.1)),
         ('China', 7, T13 + 0.6)]
 A_(TO, countries_scene(TO + 0.05, CTRY, [R('outside America: warehouses', T292o, T292o + 1.0, 0, 292, fI, True)],
-                       head=('Costco’s warehouses abroad', TO + 0.2), lines=[(T13, 'in 13 other countries (our arithmetic)')]), d=0)
+                       head=('Costco’s warehouses abroad', TO + 0.2), lines=[(T13, 'in 13 other countries (rough maths)')]), d=0)
 P_('o04', 'o04', 'o04a', caps=[(C('o04', 0.1), S_('o04', 1, -0.2), 'including Canada: ', '27%', ' of the sales'),
                                (S_('o04', 1, 0.0), C('o04a', -0.3), 'and ', '35%', ' of the operating profit')])
 P_('o04a', 'o04a', 'o05', caps=[(C('o04a', 0.2), C('o05', -0.3), 'beyond America and Canada: almost ', '$42.8 billion', ' of revenue')])
 T45c, T35c = Wd('o05', 'about 4.5', -0.1), Wd('o05', 'about 3.5', -0.1)
 A_('o05', cents_scene(C('o05', -0.2), [(C('o05', -0.2), 'operating profit kept from|every dollar: about', (T45c, T45c + 0.8, 4.5, fc1), 'outside America|and Canada', True),
                                        (S_('o05', 2, -0.3), 'operating profit kept from|every dollar: about', (T35c, T35c + 0.8, 3.5, fc1), 'in America', False)],
-                      head=('per dollar, the foreign warehouses earn more', C('o05', 0.0)), lines=[(S_('o05', 3, 0.0), 'our arithmetic')]))
+                      head=('per dollar, the foreign warehouses earn more', C('o05', 0.0)), lines=[(S_('o05', 3, 0.0), 'rough maths')]))
 P_('o06', 'o06', 'o07', caps=[(C('o06', 0.1), S_('o06', 1, -0.2), 'members abroad renew ', 'a little less often', ''),
                               (S_('o06', 1, 0.0), C('o06a', -0.1), 'worldwide: ', '89.8%', ''),
                               (C('o06a', 0.0), C('o07', -0.3), 'in America and Canada: ', '92.3%', '')])
@@ -246,8 +246,8 @@ P_('o12', 'o12', 'p01', d1=-0.6, caps=[(C('o12', 0.1), C('o13', -0.2), 'Costco n
 # ================= p: the people at the top, and the union =================
 P_('p01', 'p01', 'p03', d0=-0.6, caps=[(C('p01', 0.1), C('p02', -0.2), 'now look at ', 'who runs it', ''),
                                        (C('p02', 0.0), C('p03', -0.3), 'in 43 years: ', 'three chief executives', '')])
-A_('p03', ceo_badges_scene(C('p03', -0.2), [('Jim Sinegal', '1983 to 2011', Wd('p03', 'Jim Sinegal', -0.1)), ('Craig Jelinek', '2012 to 2023', Wd('p03', 'Craig', -0.1)),
-                                            ('Ron Vachris', 'since January 2024', Wd('p03', 'Ron Vachris', -0.1))],
+A_('p03', ceo_badges_scene(C('p03', -0.2), [('Jim Sinegal', '1983 to 2011', Wd('p03', 'Jim Sinegal', -0.1), 'ceo_sinegal'), ('Craig Jelinek', '2012 to 2023', Wd('p03', 'Craig', -0.1), 'ceo_jelinek'),
+                                            ('Ron Vachris', 'since January 2024', Wd('p03', 'Ron Vachris', -0.1), None)],
                            head=('in 43 years, three chief executives', C('p03', 0.0))))
 P_('p04', 'p04', 'p06', caps=[(C('p04', 0.1), C('p05', -0.2), 'Ron Vachris started out as ', 'a forklift driver', ' at Price Club, in his teens'),
                               (C('p05', 0.0), C('p06', -0.3), 'most senior officers: with the company ', 'more than 25 years', '')])
@@ -284,11 +284,11 @@ RIV = lambda tc, ts, tb: [(tc, 'a warehouse, last year', (T292q, T292q + 0.9, 29
                           (ts, 'a club: about', (T155, T155 + 0.9, 155, fM), 'Sam’s Club|601 clubs', False),
                           (tb, 'a club: almost', (T80, T80 + 0.9, 80, fM), 'BJ’s Wholesale|263 clubs, in 21 states', False)]
 A_('q03', rivals_scene(C('q03', -0.2), RIV(S_('q03', 1, -0.3), C('q03', -0.2), C('q04', 20.0)), head=('what one club sells in a year', C('q03', 0.0)),
-                       lines=[(S_('q03', 2, 0.0), 'our arithmetic')]))
+                       lines=[(S_('q03', 2, 0.0), 'rough maths')]))
 P_('q03a', 'q03a', 'q04', caps=[(C('q03a', 0.1), S_('q03a', 1, -0.2), 'Sam’s: just over ', '$2.5 billion', ' from membership and other income'),
                                 (S_('q03a', 1, 0.0), C('q04', -0.3), 'Costco: ', '$5.9 billion', ' from fees alone')])
 A_('q04', rivals_scene(C('q04', -0.2), RIV(C('q04', -9.0), C('q04', -9.0), C('q04', 0.1)), head=('what one club sells in a year', C('q04', -9.0)),
-                       lines=[(Wd('q04', 'sold almost 21', -0.1), 'almost $21 billion from 263 clubs'), (S_('q04', 2, 0.0), 'our arithmetic'),
+                       lines=[(Wd('q04', 'sold almost 21', -0.1), 'almost $21 billion from 263 clubs'), (S_('q04', 2, 0.0), 'rough maths'),
                               (C('q05', 0.0), 'so the bigger risk isn’t a rival'), (S_('q05', 1, 0.0), 'it’s a map')], name='rivals_bj'))
 T86, T26 = Wd('q06', '86 percent', -0.1), Wd('q06', '26 percent', -0.1)
 A_('q06', share_pallets_scene(C('q06', -0.2), [(T86, 86, 'cream', '86%', 'of Costco’s sales: America and Canada'),
@@ -301,7 +301,7 @@ P_('q08', 'q08', 'q09', caps=[(C('q08', 0.1), TPART, 'among the risks: ', 'earth
 T1066, T51 = Wd('q09', '1,066', -0.2), Wd('q09', 'more than 51', -0.1)
 A_('q09', ticker_scene(C('q09', -0.2), [R('a share, in November', T1066, T1066 + 0.9, 0, 1066, usd),
                                         R('times last year’s|earnings: more than', T51, T51 + 0.8, 0, 51, ftimes, True)], tape='COST   1,066',
-                       head=('the stock market doesn’t seem to mind', C('q09', 0.0)), lines=[(S_('q09', 2, 0.0), 'our arithmetic')]))
+                       head=('the stock market doesn’t seem to mind', C('q09', 0.0)), lines=[(S_('q09', 2, 0.0), 'rough maths')]))
 P_('q10', 'q10', 'q11', caps=[(C('q10', 0.1), C('q11', -0.3), 'the price of a business people expect to work ', 'the same way for a very long time', '')])
 P_('q11', 'q11', 'v01', d1=-0.4, caps=[(C('q11', 0.1), S_('q11', 1, -0.2), 'which brings it back to ', 'the basics', ''),
                                        (S_('q11', 1, 0.0), C('v01', -0.5), 'the building, the card, and ', 'the people who keep coming back', '')])

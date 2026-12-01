@@ -197,7 +197,7 @@ roll(T495, T495 + 1.0); roll(T387, T387 + 0.9)
 P_('c03a', S_('c03a', 1, -0.2), 'c04', None, (1.03, 1.1), (0.5, 0.5), caps=[(S_('c03a', 1, 0.2), C('c04', -0.4), '', '$1.41 billion', ' of that came from one game: baccarat')])
 T385 = Wd('c04', '385', -0.1)
 REELS = A_('c04', reels_scene(C('c04', -0.2), '385', C('c04', 0.2), T385 - 0.75, '$385',
-                              sub=[(T385 + 0.4, 'won by each machine, every day'), (S_('c04', 1, 0.0), 'the Strip, 2025 (our arithmetic)')],
+                              sub=[(T385 + 0.4, 'won by each machine, every day'), (S_('c04', 1, 0.0), 'the Strip, 2025 (rough maths)')],
                               extra=(C('c06', 0.4), 'its own price back|in under two months'), head=('one slot machine on the Strip', C('c04', 0.1))))
 roll(C('c04', 0.2), T385); land(T385 + 0.1); soft(S_('c04', 1, 0.0), 64)
 P_('c05', 'c05', 'c06', None, (1.03, 1.09), (0.5, 0.5), caps=[(C('c05', 0.5), C('c06', -0.4), 'a new machine: ', '$14,000 to $18,000', ', by one estimate')])

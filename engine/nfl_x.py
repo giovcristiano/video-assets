@@ -73,7 +73,7 @@ lift(C('k05', 0.0), 66); soft(TFA, 69); soft(TSC, 71)
 T346, T301 = Wd('k06', '34.6', -0.2), Wd('k07', 'almost nine', -0.1)
 A_('k06', board_scene(C('k06', -0.2), 'THE SALARY CAP, FOR EACH TEAM', ['1994', 'this season'],
                       [('the cap', C('k06', 0.0), [[(T346, T346 + 0.9, 0, 34.6, m1)], [(T301, T301 + 0.9, 0, 301.2, m1, True)]])],
-                      lines=[(C('k06', 0.2), 'the first cap'), (C('k07', 0.3), 'almost nine times as much'), (S_('k07', 1, 0.0), 'our arithmetic')], lw=300))
+                      lines=[(C('k06', 0.2), 'the first cap'), (C('k07', 0.3), 'almost nine times as much'), (S_('k07', 1, 0.0), 'rough maths')], lw=300))
 roll(T346); roll(T301); soft(C('k06', 0.2), 62)
 PX('k08', C('k08', -0.3), C('k09', -0.3), caps=[(C('k08', 0.1), S_('k08', 1, -0.3), '2008: the owners ', 'opt out', ' of the deal'),
                                                (S_('k08', 1, 0.0), C('k09', -0.4), 'their costs, they said, were ', 'too high', '')])
@@ -104,8 +104,8 @@ A_(TL2, contract_scene(TL2 + 0.05, dict(name='a player', sub='an illustration', 
                        prorate=dict(n=5, bonus='$50M', t_bonus=TB50, t_split=TSPL, t_fly=TFLY, t_per=TB10, per='$10M', t_cut=TCUT, t_drop=TDROP,
                                     dead=(TDEAD, '$30M', 'left over:|on the cap at once'), played=(TCUT + 0.2, 'two seasons played')),
                        head=('a signing bonus, on the cap', TL2 + 0.2),
-                       lines=[(TSPL + 0.2, 'spread across the contract: up to five seasons'), (TB10 + 0.2, '$10 million a season (our arithmetic)'),
-                              (TTEAR + 0.3, 'cut after two seasons (our arithmetic)')]))
+                       lines=[(TSPL + 0.2, 'spread across the contract: up to five seasons'), (TB10 + 0.2, '$10 million a season (rough maths)'),
+                              (TTEAR + 0.3, 'cut after two seasons (rough maths)')]))
 cue('paper', TL2 + 0.05); lift(TSPL, 62); SFX.append(('roll', TFLY, TFLY + 1.4)); land(TB50); soft(TB10, 66)
 lift(TCUT, 64); cue('paper', TTEAR); SFX.append(('roll', TDROP, TDROP + 1.0)); land(TDEAD)
 PX('l05', C('l05', -0.3), C('l06', -0.3), caps=[(C('l05', 0.0), S_('l05', 1, -0.3), 'that’s called ', 'dead money', ''),
@@ -185,7 +185,7 @@ PX('m08b', C('m08b', -0.3), C('m09', -0.3), caps=[(C('m08b', 0.1), C('m09', -0.4
 T48m = Wd('m09', 'a little over 48', -0.1)
 A_('m09', cheques32_scene(C('m09', -0.2), C('m09', 0.2), head=('shared 32 ways, each team: a little over', C('m09', 0.0)),
                           counter=(T48m + 0.3, T48m + 1.2, 0, 48, m0),
-                          lines=[(S_('m09', 1, 0.0), 'our arithmetic'), (C('m10', 0.0), 'about a tenth of one season’s television check'),
+                          lines=[(S_('m09', 1, 0.0), 'rough maths'), (C('m10', 0.0), 'about a tenth of one season’s television check'),
                                  (S_('m10', 1, 0.0), 'paid out since the program began in 2017')]))
 TM10 = S_('m10', 1, -0.2)
 PX('m10b', TM10, C('m11', -0.3), caps=[(S_('m10', 1, 0.0), C('m11', -0.4), 'paid out since the program began in ', '2017', '')])
@@ -261,7 +261,7 @@ TSD = S_('o06', 1, -0.2)
 T138, T69 = Wd('o06', '138', -0.2), Wd('o07', '6.9', -0.2)
 NAME = A_(TNM, namesign_scene(TNM + 0.05, TNM + 0.1, [(TNM + 0.1, 'THE PRICE', 'not disclosed', 'twenty years'), (T400, 'SOME REPORTS', 'about $400M', ''),
                                                        (T600, 'OTHERS', 'more than $600M', ''),
-                                                       (T138 - 0.1, 'THE PRICE', '$138M', 'over 20 years'), (C('o07', 0.0), 'A YEAR', '$6.9M', 'our arithmetic')],
+                                                       (T138 - 0.1, 'THE PRICE', '$138M', 'over 20 years'), (C('o07', 0.0), 'A YEAR', '$6.9M', 'rough maths')],
                               years=(Wd('o06', 'over 20', -0.1), Wd('o06', 'over 20', 1.9), 20), head=('the name on the building', TNM + 0.1),
                               lines=[(S_('o04', 2, 0.0), 'for a stadium expected to cost just under $5 billion'), (TSD + 0.1, 'the Caesars Superdome, New Orleans'),
                                      (C('o08', 0.0), 'the lease gives the team the naming rights'), (S_('o08', 1, 0.0), 'so Caesars pays the team directly'),
@@ -339,7 +339,7 @@ A_('q03', bowl_scene(C('q03', -0.2), build=C('q03', 0.0), public=(T33, 20), phas
                      flines=[(T33 + 0.3, 'into major-league venues, 1970 to 2020')], head=('state and local governments', C('q03', 0.1)), name='bowl_public'))
 SFX.append(('roll', C('q03', 0.0), C('q03', 1.3))); roll(T33, 1.0); soft(T33 + 0.3, 67)
 TPIE = C('q04', -0.3)
-PX('q03a', C('q03a', -0.3), TPIE, caps=[(C('q03a', 0.1), TPIE - 0.2, 'about ', '$660 million a year', ', on average (our arithmetic)')])
+PX('q03a', C('q03a', -0.3), TPIE, caps=[(C('q03a', 0.1), TPIE - 0.2, 'about ', '$660 million a year', ', on average (rough maths)')])
 T73 = Wd('q04', '73', -0.4)
 A_(TPIE, pie_scene(TPIE + 0.05, (T73, 0.73, T73 + 0.6, (1220, 470)),
                    [(C('q04', 0.0), None, 330, [('the typical public share', 38, 'cream', F5, False), ('of the cost', 38, 'cream', F5, False)]),
@@ -355,7 +355,7 @@ PX('q07', C('q07', -0.3), C('q07a', -0.3), caps=[(C('q07', 0.1), C('q07a', -0.4)
 PX('q07a', C('q07a', -0.3), C('q08', -0.3), caps=[(C('q07a', 0.1), C('q08', -0.4), 'why do governments ', 'keep paying', ' anyway?')])
 T73y, T1942, T2015 = Wd('q08', '73 years', -0.2), Wd('q09', '1942', -0.3), Wd('q09', 'In 2015', -0.1)
 TPAY = S_('q11', 2, -0.2)
-TAXF = A_('q08', tax_scene(C('q08', -0.2), 'The league office, on federal income tax', 'our arithmetic: 1942 to 2015',
+TAXF = A_('q08', tax_scene(C('q08', -0.2), 'The league office, on federal income tax', 'rough maths: 1942 to 2015',
                            [(T73y, 'years exempt from income tax', '73'), (T1942, 'exempt since', '1942'), (T2015, 'gave the exemption up', '2015'),
                             (TPAY + 0.3, 'commissioner’s pay, public', 'no longer')],
                            mark=Wd('q11', 'made public', 0.0), lines=[(S_('q09', 2, 0.0), 'the commissioner wrote to the owners')], name='taxform2'))
@@ -378,7 +378,7 @@ LAD2 = A_('r02', ladder2_scene(C('r02', -0.2), [(T14 - 0.6, '2014', 'the Buffalo
                                                 (T96r - 0.6, 'this summer', 'the Seattle Seahawks', 9.6, '$9.6B')],
                                head=('what a whole team has sold for', C('r02', 0.0)),
                                lines=[(S_('r03', 1, 0.0), 'a record at the time'), (S_('r04', 1, 0.0), 'almost seven times the Bills’ price, twelve years later'),
-                                      (S_('r04', 2, 0.0), 'our arithmetic')]))
+                                      (S_('r04', 2, 0.0), 'rough maths')]))
 SFX.append(('roll', T14 - 0.6, T14 + 0.3)); SFX.append(('roll', T2275 - 0.6, T2275 + 0.3)); SFX.append(('roll', T96r - 0.6, T96r + 0.3)); soft(S_('r03', 1, 0.0), 66)
 PX('r03a', C('r03a', -0.3), C('r04', -0.3), caps=[(C('r03a', 0.1), S_('r03a', 1, -0.3), 'and he wasn’t even ', 'the highest bidder', ''),
                                                  (S_('r03a', 1, 0.0), C('r04', -0.4), 'one rival offer, as reported: ', '$2.6 billion', '')])
@@ -403,7 +403,7 @@ A_('r08', ringx_scene(C('r08', -0.2), [(C('r08', -9), 30, 66, 'cream', T075), (T
                                          ('and pension funds', 36, 'cream', F6, False)]),
                        (TNO, None, 290, [('buying in directly: not allowed', 32, 'dim', F5, False)]),
                        (T75 - 0.2, None, 330, [('through an approved fund:', 32, 'cream', F5, False), ('up to 7.5% of it', 40, 'acc', F6, False)]),
-                       (T075, None, 760, [('at most, of a team:', 34, 'cream', F5, False), ('0.75%', 84, 'acc', F7, True), ('our arithmetic', 28, 'dim', F4, False)])],
+                       (T075, None, 760, [('at most, of a team:', 34, 'cream', F5, False), ('0.75%', 84, 'acc', F7, True), ('rough maths', 28, 'dim', F4, False)])],
                       head=('one team, and the money allowed in from outside', C('r08', -9)), name='ring_limits2'))
 lift(TSW, 64); land(TNO); lift(T75, 67); land(T075)
 PX('r11', C('r11', -0.3), C('r12', 0.5), caps=[(C('r11', 0.1), S_('r11', 1, -0.3), 'the money can come from ', 'almost anywhere', ''),

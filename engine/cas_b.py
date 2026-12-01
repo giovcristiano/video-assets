@@ -57,7 +57,7 @@ P_('g03', 'g03', 'g04', 'Fontainebleau', (1.03, 1.09), (0.5, 0.5), caps=[(S_('g0
 T1300, T128, THALF = Wd('g04', '1,300', -0.2), Wd('g04', '128', -0.2), Wd('g04a', 'half a million', -0.3)
 A_('g04', floor_scene(icons_scene(C('g04', -0.2), 130, [(T1300, 'lit', 130)], mini_slot, cols=26, cw=64, ch=108, head=('slot machines at Fontainebleau on opening day:', C('g04', 0.1)),
                                   counter=[(T1300, T1300 + 1.1, 0, 1300, fI)], legend='each small machine stands for 10'),
-                      [(T128, 'and 128 tables'), (C('g04a', 0.2), 'at $385 a day each…'), (THALF, 'at $385 a day each: about $500,000 a day (our arithmetic)')], 930))
+                      [(T128, 'and 128 tables'), (C('g04a', 0.2), 'at $385 a day each…'), (THALF, 'at $385 a day each: about $500,000 a day (rough maths)')], 930))
 roll(T1300, T1300 + 1.1); soft(T128, 64); land(THALF)
 A_('g04b', tower_scene(C('g04b', -0.2), textfig=[(Wd('g04b', '3.7', -0.3), '$3.7B', 'what the building cost,|against about $500,000 a day from its machines')]))
 land(Wd('g04b', '3.7', -0.3))
@@ -79,7 +79,7 @@ A_('h02', pairslots_scene(C('h02', -0.2), [(T675, 6.75, 0.8, pct2), (T10P, 10, 0
 roll(T675, T675 + 0.8); roll(T10P, T10P + 0.8); roll(T54, T54 + 0.9)
 P_('h05', 'h05', 'h06a', None, (1.03, 1.1), (0.5, 0.5), d0=-0.1, caps=[(Wd('h06', '92,000', -0.4), C('h06a', -0.4), 'about ', '92,000 people', ' work in the Strip’s casinos')])
 TTH = Wd('h06a', 'a third', -0.4)
-A_('h06a', chip_scene(C('h06a', -0.2), [(TTH, 0.32)], words=[(TTH + 0.1, 'about a third|goes on payroll|(our arithmetic)')], head=('every dollar the Strip’s casinos took in', C('h06a', -0.1))))
+A_('h06a', chip_scene(C('h06a', -0.2), [(TTH, 0.32)], words=[(TTH + 0.1, 'about a third|goes on payroll|(rough maths)')], head=('every dollar the Strip’s casinos took in', C('h06a', -0.1))))
 land(TTH + 0.1)
 P_('h07', 'h07', 'h08', None, (1.03, 1.1), (0.5, 0.5), caps=[(Wd('h07', '40,000', -0.3), C('h08', -0.4), '2023: about 40,000 hotel workers win ', 'a 32% raise', ' over five years')])
 P_('h08', 'h08', S_('h08', 1, -0.2), None, (1.03, 1.08), (0.5, 0.5), caps=[(C('h08', 0.0), S_('h08', 1, -0.3), 'dealers, cleaners, cooks, ', 'security', '')])

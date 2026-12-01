@@ -127,13 +127,13 @@ T233, T44 = Wd('b07', '2 dollars', -0.1), Wd('b07a', '44', -0.2)
 A_(S_('b07', 1, -0.2), fuel_scene(S_('b07', 1, -0.15), [('gallons burned, 2025', 0, 0.1, 19, 19, lambda v: f'{v:.0f}B'),
                                                        ('a gallon', T233, T233 + 0.9, 0, 2.33, lambda v: f'${v:.2f}'),
                                                        ('the fuel bill', T44, T44 + 0.9, 0, 44, fB0, True)],
-                                  flow=(S_('b07', 1, 0.0), C('b08', -0.6)), lines=[(S_('b07a', 1, 0.0), 'our arithmetic')]))
+                                  flow=(S_('b07', 1, 0.0), C('b08', -0.6)), lines=[(S_('b07a', 1, 0.0), 'rough maths')]))
 roll(T233, T233 + 0.9); roll(T44, T44 + 0.9); soft(S_('b07a', 1, 0.0), 62)
 P_('b06', 'b08', 'b09', None, caps=[(C('b08', 0.2), C('b09', -0.3), 'they don’t set that price: ', 'an oil market does', '')])
 T6B = Wd('b09', 'profit', -0.4)
 P_('b08', 'b09', 'b11', None, (1.03, 1.11), caps=[(C('b09', 0.2), T6B - 0.1, 'the planes, the airports, the maintenance, ', 'the tax', ''), (T6B + 0.1, C('b10', -0.2), 'the industry’s profit: ', '$6 billion', ''), (C('b10', 0.0), C('b11', -0.3), 'a margin of ', '2.4%', '')])
 T387b, T9b = Wd('b11', '387', -0.2), Wd('b11', 'About 9', -0.2)
-A_('b11', ticket_scene(C('b11', -0.2), (T387b, T387b + 0.8, 387, usd), keep=(T9b, 9 / 387, 'about $9', 'kept (our arithmetic)')))
+A_('b11', ticket_scene(C('b11', -0.2), (T387b, T387b + 0.8, 387, usd), keep=(T9b, 9 / 387, 'about $9', 'kept (rough maths)')))
 roll(T387b, T387b + 0.8); land(T9b + 0.3)
 P_('k07', 'b12', 'b12a', 'Atlanta', caps=[(C('b12', 0.3), S_('b12', 1, -0.3), 'the airlines’ own trade group counts it ', 'the same way', ''), (S_('b12', 1, 0.0), C('b12a', -0.3), 'worldwide: ', 'about $9', ' a passenger, 2025')])
 P_('f09', 'b12a', 'b12b', 'San Francisco', caps=[(S_('b12a', 1, -0.1), C('b12b', -0.3), 'the forecast for 2026: ', '$4.50', ' a passenger')])
@@ -167,7 +167,7 @@ P_('d03', 'd04', T143 - 0.8, None, caps=[(C('d04', 0.2), T143 - 0.9, 'a Southwes
 TLAST = Wd('d05', 'the last three', -0.3)
 A_(T143 - 0.8, seatmap_scene(T143 - 0.75, (C('d03', 0.5), T82 + 0.6),
                              figs=[(420, [(T143 - 0.6, T143 - 0.5, 175, 175, fI)], 'seats on a|Southwest 737-800'), (960, [(T143, T143 + 0.9, 0, 143, fI)], 'people on board|at 82% full'),
-                                   (1500, [(T32, T32 + 0.7, 0, 32, fI)], 'empty seats|(our arithmetic)')],
+                                   (1500, [(T32, T32 + 0.7, 0, 32, fI)], 'empty seats|(rough maths)')],
                              profit=(TLAST, 'the profit: the last three or four passengers'), lines=[(C('d05', 0.2), 'at a margin of two and a half percent')]))
 roll(T143, T143 + 0.9); roll(T32, T32 + 0.7); land(TLAST + 0.2)
 P_('d06', 'd06', 'd07', None, caps=[(C('d06', 0.2), C('d07', -0.3), 'which is why the seats got ', 'closer together', '')])
@@ -243,7 +243,7 @@ import air_b          # noqa: E402  chapters g to v
 import air_x          # noqa: E402  extension chapters l to s (between k and v)
 
 DOUBTS = [
-    'The boarding pass cut into coupons (b05/b06) shows labor 38¢ and fuel "almost 17¢" as shares of each dollar SPENT (the release gives labor as 37.8% of expenses; fuel 16.7% is our arithmetic); the heading says "spent", and the rest of the pass is left blank rather than labelled.',
+    'The boarding pass cut into coupons (b05/b06) shows labor 38¢ and fuel "almost 17¢" as shares of each dollar SPENT (the release gives labor as 37.8% of expenses; fuel 16.7% is rough maths); the heading says "spent", and the rest of the pass is left blank rather than labelled.',
     'United MileagePlus is shown as $21.9B (the narration says "almost 22 billion"); the research marks that figure S (snippet only), and the airline value "about $10B" is also S.',
     'The margin board shows the exact sourced figures 8.9% / −1.9% and 4.8% / −8.3% where the voice says "almost 9 / almost minus 2" and "under 5 / minus 8". Its small heading reads "one analyst’s estimate, 2024" (no name).',
     'Seat map: 175 seats drawn as 30 rows (3 + 28×6 + 4), a simplification of the real 737-800 layout; which 32 seats are empty is arbitrary. The pitch drawing uses a 140-inch stretch of floor so that four rows at 35 inches become five at 28 (our illustration).',

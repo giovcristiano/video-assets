@@ -572,7 +572,7 @@ def pairslots_scene(t0, left, right, plaques, names, heads=(), fmt=lambda v: f'{
                 c.clipRRect(skia.RRect.MakeRectXY(R_(x + 26, Y + 26 + dy, 26, Hd - 52), 10, 10), True)
                 c.drawRect(R_(x + 26, Y + dy + Hd - 26 - hh, 26, hh), P(A(), a))
                 c.restore()
-                last = [k for k in keys if t >= k[0]][-1]
+                last = ([k for k in keys if t >= k[0]] or keys[:1])[-1]
                 sz = fit(f(last[1]), 128, Wd_ - 130, 80) * settle(t, last[0] + last[2])
                 tnum(c, f(v), x + Wd_ - 44, Y + Hd / 2 + sz * 0.36 + dy, sz, CREAM, a)
             label(c, nm, x + Wd_ / 2, Y + Hd + 316, 42, 0.9 * a, CREAM, 'c', F6)

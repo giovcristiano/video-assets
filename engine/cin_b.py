@@ -21,7 +21,7 @@ P_('f06', 'f06', S_('f06', 1, -0.2), caps=[(Wd('f06', '11.4', -0.3), S_('f06', 1
 P_('f06b', S_('f06', 1, -0.2), 'f06a', caps=[(S_('f06', 1, 0.1), C('f06a', -0.3), 'last year: about ', '$8.9 billion', '')], xf=0.25)
 T916, T1140 = Wd('f06a', '9 dollars', -0.2), Wd('f06a', 'about 11', -0.1)
 A_('f06a', window_scene(C('f06a', -0.15), [R('the average ticket, 2019', T916, T916 + 0.9, 0, 9.16, usd2), R('last year: about', T1140, T1140 + 0.9, 9.16, 11.40, usd2, True)],
-                        head=('North America', C('f06a', 0.1)), lines=[(S_('f06a', 2, 0.0), 'our arithmetic')]))
+                        head=('North America', C('f06a', 0.1)), lines=[(S_('f06a', 2, 0.0), 'rough maths')]))
 TUP, TDN = Wd('f06b', 'up by a quarter', -0.5), Wd('f06b', 'went down', -0.3)
 A_('f06b', seats_scene(C('f06b', -0.2), all_lit=C('f06b', -0.2), fade=(TDN, 87, 1.4),
                        phases=[(C('f06b', -0.1), C('f06b', 0.0), 9.16, 9.16, usd2), (TUP, TUP + 1.0, 9.16, 11.40, usd2)],
@@ -72,7 +72,7 @@ BLD_H = A_('h02', building_scene(C('h02', -0.2), [R('AMC’s rent, last year', T
                                                    more=[('a year, for each theater: about', T1M, T1M + 0.2, 0, 0, const('$1M')), ('a day, for each theater: about', T2800, T2800 + 0.9, 0, 2800, usd)]),
                                                  R('what a theater keeps in a day: about', T87b, T87b + 0.9, 0, 8700, usd)],
                                  bay=(T3RD, 'the rent: a third of it'), head=('the rent is due', C('h02', 0.0)),
-                                 lines=[(S_('h02a', 2, 0.0), 'our arithmetic'), (T87b - 0.3, ''), (T3RD + 0.4, 'gone before anyone is paid')], name='building_rent'))
+                                 lines=[(S_('h02a', 2, 0.0), 'rough maths'), (T87b - 0.3, ''), (T3RD + 0.4, 'gone before anyone is paid')], name='building_rent'))
 P_('h02a', 'h02a', T1M - 0.5, caps=[(C('h02a', 0.0), T1M - 0.6, 'spread across its ', '855', ' theaters')])
 add(T1M - 0.5, BLD_H, 0.3)
 P_('h02b', 'h02b', S_('h02b', 1, -0.3), caps=[(C('h02b', 0.1), S_('h02b', 1, -0.4), 'what a theater keeps from ', 'its tickets and its counter', '')])

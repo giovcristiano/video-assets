@@ -149,7 +149,7 @@ BACK(C('b04', -0.25), TAG_B)
 T2OF3, T2499, T49, T349 = C('b06', 0.1), S_('b06', 1, 0.1), Wd('b07', '49 dollars', -0.2), Wd('b08', '349', -0.3)
 A_('b06', blackcard_scene(C('b06', -0.2), [(T2499, T2499 + 0.9, 0, 24.99, usd2)], T2OF3,
                           [R('the annual fee, on top', T49, T49 + 0.7, 0, 49, usd), R('a year: about', T349, T349 + 0.9, 0, 349, usd, True)],
-                          head=('the Black Card', C('b06', 0.3)), lines=[(S_('b08', 1, -0.2), 'our arithmetic: twelve months, and the annual fee')]))
+                          head=('the Black Card', C('b06', 0.3)), lines=[(S_('b08', 1, -0.2), 'rough maths: twelve months, and the annual fee')]))
 P_('b09', 'b09', 'b10', z=(1.02, 1.11), caps=[(C('b09', 0.3), S_('b09', 1, -0.2), 'last year: ', '20.8 million', ' members'), (S_('b09', 1, 0.0), C('b10', -0.3), 'in ', '2,896', ' clubs')])
 T53, T18, T21 = Wd('b10', '5.3', -0.2), Wd('b11', '1.8', -0.2), Wd('b11', 'about 21', 0.0)
 A_('b10', store_scene(C('b10', -0.2), [R('all of the clubs|took in', T53, T53 + 0.9, 0, 5.3, fB1), R('each club:|about', T18, T18 + 0.9, 0, 1.8, fM1),
@@ -208,7 +208,7 @@ RACK = A_('d06', rack_scene(C('d06', -0.2), [(540, [(0, 7, 0)], pct0, 'the royal
                                              (1380, [(0, 7, 0)], pct0, 'local marketing|the owner has to spend it: about', T7L, 'dim')],
                             amounts=[(380, 700, T130, '$130,000', 'a year: about'), (800, 1540, T170, '$170,000', 'the advertising: about')],
                             head=('what a franchisee owes first', C('d06', 0.0)),
-                            lines=[(T130 - 0.3, 'on $1.9 million of dues'), (S_('d08a', 2, 0.0), 'on $1.9 million of dues: our arithmetic')]))
+                            lines=[(T130 - 0.3, 'on $1.9 million of dues'), (S_('d08a', 2, 0.0), 'on $1.9 million of dues: rough maths')]))
 P_('d08a', 'd08a', T130 - 0.35, caps=[(C('d08a', 0.0), T130 - 0.5, 'on ', '$1.9 million', ' of dues')])
 BACK(T130 - 0.35, RACK)
 P_('d09', 'd09', C('d10', 1.0), d1=0, caps=[(C('d09', 0.0), C('d10', 0.7), 'then ', 'the machines', '')])
@@ -225,7 +225,7 @@ A_('d12', stack_scene(C('d12', -0.2), [(0, 0, 0), (T43 - 0.9, 43, 1.2), (T35 - 1
 T66 = Wd('d13', '660,000', -0.4)
 A_('d13', store_scene(C('d13', -0.2), [R('dues, a year:|about', 0, 0, 1.9, 1.9, fM1), R('kept, of every|dollar: about', 0, 0, 35, 35, cent),
                                        R('left, a year:|about', T66, T66 + 1.0, 0, 660000, usd, True)], head=('a typical franchised club', C('d13', 0.0)),
-                      lines=[(S_('d13', 1, -0.2), 'our arithmetic')], name='storefront3'))
+                      lines=[(S_('d13', 1, -0.2), 'rough maths')], name='storefront3'))
 TVG = Wd('d14', "it's a very", -0.1)
 P_('d14', 'd14', 'e01', d1=-0.6, z=(1.02, 1.11), caps=[(C('d14', 0.1), TVG - 0.1, 'most of the customers ', 'don’t show up', ''), (TVG + 0.1, C('e01', -0.8), 'and it’s ', 'a very good one', '')])
 
@@ -254,7 +254,7 @@ P_('f01', 'f01', 'f03', d0=-0.6, caps=[(C('f01', 0.1), C('f02', -0.2), 'so can y
 T2604, T86, T30, T208B = Wd('f03', '2,604', -0.2), Wd('f03', '86', -0.3), Wd('f04', 'about 30', 0.0), Wd('f05', '208', -0.3)
 LEG = 'each storefront: about 10 clubs (the sizes of the groups are an illustration)'
 A_('f03', cluster_scene(C('f03', -0.2), [(T2604, T2604 + 1.0, 0, 2604, fI), (T86, T86 + 0.8, 0, 86, fI)], [(C('f03', 0.0), 'franchised clubs'), (T86 - 0.4, 'the groups that own them: just')],
-                        t_group=T86 - 0.8, big=(T208B, 'the biggest group: 208 clubs'), legend=LEG, lines=[(T30, 'about 30 clubs a group (our arithmetic)')]))
+                        t_group=T86 - 0.8, big=(T208B, 'the biggest group: 208 clubs'), legend=LEG, lines=[(T30, 'about 30 clubs a group (rough maths)')]))
 A_('f06', cluster_scene(C('f06', -0.2), [(C('f06', -0.2), C('f06', -0.1), 130, 130, fI), (S_('f06', 1, 0.2), S_('f06', 1, 1.6), 130, 86, fI)],
                         [(C('f06', -0.2), 'groups, five years ago: about'), (S_('f06', 1, 0.0), 'groups now:')], t_group=C('f06', -9), big=(C('f06', -9), 'the biggest group: 208 clubs'),
                         legend=LEG, lines=[(S_('f06', 1, 0.2), 'the big ones have been buying the small ones')], name='cluster2'))

@@ -252,6 +252,94 @@ def fx_bank():
     return bank
 
 
+# Typing and number ticks (1 Dec 2026, Rachel: typing and number-tick sound effects, Tycoon Media style).
+# Keystrokes are cut from one ElevenLabs Sound Effects take (music/sfx/typing_raw.mp3 -> keys.npy, 32 keys), the tick from
+# another (tick_raw.mp3 -> tick.npy). A word or line appearing ('soft') types a short burst; a quotation or headline card
+# ('paper') types a longer one; a counting number ('roll', t -> x) ticks along its own ease-out (1-(1-u)^3), fast at first
+# and slowing as it settles, with a slightly firmer last tick on the landing. The picture is not touched.
+TYPING = True
+KEY_LU = 15.0      # a typing burst, loudest 400 ms, LU under the voice
+TICK_LU = 15.0     # a run of ticks, loudest 400 ms, LU under the voice
+
+
+def _bank_level(y):
+    w = int(0.4 * SR)
+    ys = np.concatenate([y, np.zeros((w, 2), np.float32)])
+    return max(meter.integrated_loudness(ys[i:i + w].astype(np.float64)) if np.abs(ys[i:i + w]).max() > 1e-5 else -99
+               for i in range(0, max(len(y) - w // 2, 1), w // 8))
+
+
+def type_ticks(EV, n, voice_lufs, t0=0.0, seed=7):
+    rng = np.random.default_rng(seed + 101)
+    keys = np.load(f'{MUSIC}/sfx/keys.npy')
+    tick = np.load(f'{MUSIC}/sfx/tick.npy')
+    out = np.zeros((n, 2), np.float32)
+
+    def burst_times(t, k):
+        ts, x = [], t
+        for _ in range(k):
+            ts.append(x); x += rng.uniform(0.055, 0.095)
+        return ts
+
+    def tick_times(ta, tb):
+        d = tb - ta
+        N = int(np.clip(round(d * 16), 6, 30))
+        ts = [ta + (1 - (1 - j / N) ** (1 / 3)) * d for j in range(N + 1)]
+        keep = [ts[0]]
+        for x in ts[1:]:
+            if x - keep[-1] >= 0.045:
+                keep.append(x)
+        if tb - keep[-1] > 1e-3:
+            keep.append(tb)
+        return keep
+
+    def place(buf, s, y, g, pan):
+        y = np.stack([y * g * math.cos((pan + 1) * math.pi / 4) * math.sqrt(2), y * g * math.sin((pan + 1) * math.pi / 4) * math.sqrt(2)], 1)
+        a, b = max(s, 0), min(s + len(y), len(buf))
+        if b > a:
+            buf[a:b] += y[a - s:b - s]
+    # calibrate: a reference burst of 7 keys and a reference run of ticks over 1 s, each set to its LU under the voice
+    ref = np.zeros((int(1.2 * SR), 2), np.float32)
+    for j, x in enumerate(np.arange(7) * 0.075):
+        place(ref, int(x * SR), keys[j % len(keys)], 1.0, 0.0)
+    gk = 10 ** ((voice_lufs - KEY_LU - _bank_level(ref)) / 20)
+    ref = np.zeros((int(1.4 * SR), 2), np.float32)
+    for x in tick_times(0.0, 1.0):
+        place(ref, int(x * SR), tick, 1.0, 0.0)
+    gt = 10 ** ((voice_lufs - TICK_LU - _bank_level(ref)) / 20)
+
+    def pitch(y, r):
+        m = int(len(y) / r)
+        return np.interp(np.arange(m) * r, np.arange(len(y)), y).astype(np.float32)
+
+    busy_until = -9.0
+    nk = nt = 0
+    for kind, t, x in sorted(EV, key=lambda e: e[1]):
+        if kind in ('soft', 'paper'):
+            k = int(rng.integers(5, 9)) if kind == 'soft' else int(rng.integers(10, 14))
+            tt = t + (0.1 if kind == 'paper' else 0.0)
+            if tt < busy_until - 0.15:          # still typing the last one: don't pile a second burst on it
+                continue
+            ts = burst_times(tt, k)
+            busy_until = ts[-1] + 0.08
+            pan = rng.uniform(-0.15, 0.15)
+            for j, s in enumerate(ts):
+                y = pitch(keys[int(rng.integers(len(keys)))], rng.uniform(0.95, 1.05))
+                g = gk * 10 ** (rng.uniform(-2.0, 1.0) / 20) * (0.8 if j == len(ts) - 1 else 1.0)
+                place(out, int(round((s - t0) * SR)), y, g, pan + rng.uniform(-0.05, 0.05))
+                nk += 1
+        elif kind == 'roll' and x is not None and x - t >= 0.3:
+            ts = tick_times(t, x)
+            for j, s in enumerate(ts):
+                last = j == len(ts) - 1
+                y = pitch(tick, rng.uniform(0.97, 1.03) * (0.92 if last else 1.0))
+                g = gt * 10 ** ((rng.uniform(-1.0, 0.5) + (3.0 if last else 0.0)) / 20)
+                place(out, int(round((s - t0) * SR)), y, g, 0.0)
+                nt += 1
+    print('typing keys', nk, 'ticks', nt)
+    return out
+
+
 def effects(EV, n, voice_lufs, t0=0.0, seed=7):
     """effects stem (n samples from t0). EV: (kind, t, extra) with kinds roll (extra = end), land, marker, paper, lift, soft,
     run, title"""
@@ -276,6 +364,10 @@ def effects(EV, n, voice_lufs, t0=0.0, seed=7):
             plan.append((kind, t, kind))
         elif kind == 'title':
             plan.append(('hit', t, 'hit'))
+    if TYPING:
+        out += type_ticks(EV, n, voice_lufs, t0, seed)
+        # the typing replaces the soft tap on words, the ticks replace the roll on counting numbers (they land with it)
+        plan = [p for p in plan if p[0] not in ('soft', 'roll')]
     for k, t, grp in sorted(plan, key=lambda p: p[1]):
         gap = {'tap': 0.30, 'roll': 0.45, 'thud': 0.6}.get(grp, 0.0)
         if grp in last and t - last[grp] < gap:

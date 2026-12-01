@@ -130,7 +130,7 @@ P_('b01', 'b01', 'b02')
 T1209, T22 = Wd('b02', '12 dollars', -0.2), Wd('b02a', 'about 22', -0.1)
 WIN_B = A_('b02', window_scene(C('b02', -0.15), [R('the average ticket, 2025', T1209, T1209 + 1.0, 0, 12.09, usd2),
                                                 R('the average visit: about', T22, T22 + 0.9, 0, 22, usd, True)],
-                               head=('AMC, the biggest chain in America', C('b02', 0.1)), lines=[(S_('b02a', 1), 'with the popcorn and the drinks: our arithmetic')]))
+                               head=('AMC, the biggest chain in America', C('b02', 0.1)), lines=[(S_('b02a', 1), 'with the popcorn and the drinks: rough maths')]))
 P_('b02a', 'b02a', T22 - 0.9, caps=[(C('b02a', 0.1), T22 - 1.0, 'add the popcorn ', 'and the drinks', '')])
 add(T22 - 0.9, WIN_B, 0.3)
 P_('b03', 'b03', 'b04', caps=[CP('b03', 'b04', 'the theater doesn’t ', 'own the film', '', 0.3)])
@@ -173,7 +173,7 @@ P_('c06a', 'c06a', 'c07', d0=-0.05, z=(1.02, 1.13), f1=(0.45, 0.5),
 P_('c07', 'c07', 'c08', caps=[CP('c07', S_('c07', 1, 0.1), 'put the two ', 'side by side', '')])
 T627, T613 = Wd('c08', '6 dollars', -0.2), Wd('c09', '6 dollars', -0.2)
 A_('c08', duo_scene(C('c08', -0.2), ('a $12 ticket', T627, T627 + 0.9, 6.27, usd2, 'leaves the theater about'),
-                    ('a $7.62 trip to the counter', T613, T613 + 0.9, 6.13, usd2, 'leaves about'), head=('our arithmetic, on AMC’s own numbers', C('c08', 0.0)),
+                    ('a $7.62 trip to the counter', T613, T613 + 0.9, 6.13, usd2, 'leaves about'), head=('rough maths, on AMC’s own numbers', C('c08', 0.0)),
                     lines=[(C('c10', 0.1), 'almost the same money'), (S_('c10', 1, 0.0), 'almost the same money, from a lot less spending')]))
 P_('c11', 'c11', 'c12a', caps=[(C('c11', 0.2), C('c12', -0.2), 'food and drink: about ', 'a third', ' of AMC’s revenue'),
                                (C('c12', 0.1), C('c12a', -0.3), 'it earns about as much as ', 'the tickets', '')])
@@ -192,7 +192,7 @@ P_('d02', 'd02', 'd03', d1=-0.2, z=(1.02, 1.12), caps=[(C('d02', 0.2), S_('d02',
                                                      (S_('d02', 1, 0.2), C('d03', -0.3), '', '219 million', ' tickets, last year')])
 T62, T750, T390, T380, T800 = Wd('d03', '62 tickets', -0.3), Wd('d05', 'about 750', -0.1), Wd('d06', 'about 390', -0.1), Wd('d07', 'about 380', -0.1), Wd('d08', 'less than 800', -0.2)
 SEATS = A_('d03', seats_scene(C('d03', -0.15), people=(T62, T62 + 1.8, 62), counter=(T62, T62 + 1.8, 0, 62, fI, 'tickets a day,|for each screen'),
-                              head=('one AMC screen, an average day last year (our arithmetic)', C('d03', 0.1)),
+                              head=('one AMC screen, an average day last year (rough maths)', C('d03', 0.1)),
                               phases=[(T750, T750 + 0.9, 0, 750, usd), (T390 - 0.45, T390 + 0.15, 750, 390, usd), (T380, T380 + 0.9, 0, 380, lambda v: f'+${v:.0f}'),
                                       (T800, T800 + 0.1, 0, 0, const('under $800'))],
                               flines=[(T750, 'of tickets: about'), (T390 - 0.45, 'the theater keeps about'), (T380, 'left at the counter: about'), (T800, 'one screen, one day')],
@@ -206,10 +206,10 @@ P_('d08a', 'd08a', S_('d08a', 1, -0.2), caps=[(C('d08a', 0.1), S_('d08a', 1, -0.
 T11, T8700 = Wd('d08a', 'About 11', 0.0), Wd('d08b', 'about 8,700', -0.1)
 GY = 850
 A_(S_('d08a', 1, -0.2), building_scene(S_('d08a', 1, -0.15), [R('screens in each: about', T11, T11 + 0.6, 0, 11, fI), R('kept in a day: about', T8700, T8700 + 1.0, 0, 8700, usd, True)],
-                                       head=('one AMC theater, an average day (our arithmetic)', C('d08b', 0.0)),
+                                       head=('one AMC theater, an average day (rough maths)', C('d08b', 0.0)),
                                        tags=[(S_('d09', 0, 0.0), 490, GY - 110, 215, GY - 160, 'before the rent', 'c'), (S_('d09', 1, 0.0), 1330, GY - 90, 1690, GY - 210, 'the staff', 'c'),
                                              (S_('d09', 2, 0.0), 1400, GY - 572, 1690, GY - 650, 'the projector', 'c')]))
-P_('d10', 'd10', S_('d10', 1, -0.2), caps=[(C('d10', 0.1), S_('d10', 1, -0.3), 'that’s ', 'our arithmetic', ' again')])
+P_('d10', 'd10', S_('d10', 1, -0.2), caps=[(C('d10', 0.1), S_('d10', 1, -0.3), 'that’s ', 'rough maths', ' again')])
 P_('d10b', S_('d10', 1, -0.2), 'e01', d1=-0.6, caps=[(S_('d10', 1, 0.0), C('e01', -0.7), 'it explains ', 'every decision', ' a theater makes')], xf=0.25)
 
 # ================= e: how Hollywood lost the theaters =================

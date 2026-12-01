@@ -72,7 +72,7 @@ P_('n33', 'f14', S_('f14', 1, -0.2), 'Valdosta, Georgia', (1.03, 1.08), (0.5, 0.
 P_('m38', 'q01', 'q02', 'Greenville, South Carolina', (1.03, 1.09), (0.5, 0.5))
 T912, T365 = Wd('q02', '912,000', -0.2), Wd('q03', '365,000', -0.2)
 A_('q02', meter_scene(C('q02', -0.15), [('gallons in a year', T912, T912 + 1.0, 0, 912500, fI), ('fuel margin at 40¢', T365, T365 + 1.0, 0, 365000, usd, True)],
-                      head=('one average station, one year (our arithmetic)', C('q02', 0.1))))
+                      head=('one average station, one year (rough maths)', C('q02', 0.1))))
 T84 = Wd('q04', '8.4', -0.2)
 SQ1 = [(31.6, 'the rest of the margin', '', C('q04', -30), 'dim'), (8.4, 'the card fee', '8.4¢', T84, 'acc')]
 A_('q04', pump_scene(C('q04', -0.2), SQ1, price='40¢', head=('the margin on one gallon', C('q04', 0.1)),

@@ -119,7 +119,7 @@ P_('a_open', 0.0, 'a02', caps=[(Wd('a01', 'a dollar fifty', -0.2), C('a02', -0.4
 T85 = Wd('a02', 'in 1985', -0.5)
 A_('a02', menu_scene(C('a02', -0.25), sub='the price today', t_price=C('a02', -0.1), rows=[R('the price in 1985', T85, T85 + 0.1, 1.5, 1.5, usd2)]))
 P_('a03', 'a03', 'a04', caps=[CP('a03', 'a04', 'the man who would one day run the company wanted to ', 'raise it', '', 0.3)])
-Q_('a04', ['If you raise the effing hot dog,', 'I will kill you.', 'Figure it out.'], 2, 'Figure it out.', 'Jim Sinegal',
+Q_('a04', ['If you raise the effing hot dog,', 'I will kill you. Figure it out.'], 1, 'Figure it out.', 'Jim Sinegal',
    'Costco’s co-founder, to Craig Jelinek, as Jelinek recounted it in 2018 (reported by Fortune)', S_('a04', 1, 0.0), size=88, t_attr=C('a04', 1.0))
 T245 = Wd('a05', '245 million', -0.2)
 A_('a05', menu_scene(C('a05', -0.2), [(0, 1985, 0)], ylab='unchanged since', rows=[R('sold a year: about', T245, T245 + 1.0, 0, 245, fMn, True)], name='menu_sold'))
@@ -156,7 +156,7 @@ A_('b08', receipt_scene(C('b08', -0.2), ROWS_B + [('running the place', S_('b08'
                                                  ('what is left: about', T58, T58 + 0.9, 0, 5.8, fB1, 'accrule')],
                         notes=[(C('b08', 0.0), 0, 1, ['11¢', 'in, on every dollar'], False), (S_('b08', 1, 0.1), 2, 2, ['9¢', 'out'], False),
                                (C('b10', 0.0), 3, 3, ['under 2¢', 'on the dollar'], True)],
-                        lines=[(S_('b09', 1, 0.0), 'our arithmetic')], head=('Costco, last year', C('b08', -0.2)), name='receipt_left'))
+                        lines=[(S_('b09', 1, 0.0), 'rough maths')], head=('Costco, last year', C('b08', -0.2)), name='receipt_left'))
 A_('b10a', tags_scene(C('b10a', -0.2), [('KROGER', 23, C('b10a', -3.0), 'about', False), ('COSTCO', 11, C('b10a', -3.0), '', True)],
                       head=('the same dollar of sales', C('b10a', 0.0)), lines=[(Wd('b10a', 'more than twice', -0.1), 'at Kroger: more than twice the gross profit')], name='tags_two'))
 P_('b11', 'b11', 'c01', d1=-0.6, caps=[(C('b11', 0.1), S_('b11', 1, -0.2), 'no ordinary store could ', 'live on that', ''),

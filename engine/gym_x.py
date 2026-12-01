@@ -52,15 +52,15 @@ PLATE_ITEMS = [(250, 363.3, 'rent', '$363,000', TRE, 'cost', (T183, '18.3%')),
 PLATE_TOTAL = (124, 1478, T127, 'the club spends about $1.27 million')
 PLATE_HEAD = ('one club in the middle third, last year', C('k05', 0.0))
 PLATE_LINES = [(S_('k05', 2, 0.0), '18.3% of everything the club takes in'), (C('k07', 0.1), 'next, the people'),
-               (Wd('k11', 'Our', -0.1), 'the royalty and the marketing added up: our arithmetic'), (C('k14', 0.1), '35.8% of everything it takes in')]
+               (Wd('k11', 'Our', -0.1), 'the royalty and the marketing added up: rough maths'), (C('k14', 0.1), '35.8% of everything it takes in')]
 PLATES = A_('k05', plates_scene(C('k05', -0.2), PLATE_ITEMS, PLATE_TOTAL, head=PLATE_HEAD, lines=PLATE_LINES))
 T18 = Wd('k06', '18 dollars', -0.3)
 A_('k06', plan_scene(C('k06', -0.2), [R('the rent, a year: about', C('k06', -0.2), C('k06', -0.2), 363000, 363000, usd),
                                       R('a square foot: a little over', T18, T18 + 0.9, 0, 18, usd, True)], T18 - 0.2,
-                     head=('the rent, spread over the floor', C('k06', 0.0)), lines=[(S_('k06', 1, 0.0), 'our arithmetic')]))
+                     head=('the rent, spread over the floor', C('k06', 0.0)), lines=[(S_('k06', 1, 0.0), 'rough maths')]))
 BACK(C('k07', -0.25), PLATES)
 P_('k08', 'k08', 'k09', d0=0, caps=[(Wd('k08', '4,020', -0.4), S_('k08', 1, -0.2), '', '4,020', ' people in its 292 clubs'),
-                              (S_('k08', 1, 0.0), C('k09', -0.3), 'almost ', '14 a club', ' (our arithmetic)')])
+                              (S_('k08', 1, 0.0), C('k09', -0.3), 'almost ', '14 a club', ' (rough maths)')])
 P_('k09', 'k09', 'k10', caps=[(C('k09', 0.1), S_('k09', 1, -0.2), 'many are paid at rates tied to ', 'the minimum wage', ''),
                               (S_('k09', 1, 0.0), C('k10', -0.3), '', 'none of them', ' are in a union')])
 P_('k10', 'k10', 'k11', caps=[(TUT - 0.1, S_('k10', 1, -0.2), 'power and water: about ', '$77,000', ''), (S_('k10', 1, 0.0), C('k11', -0.3), 'supplies and repairs: about ', '$80,000', '')])
@@ -72,7 +72,7 @@ A_('k15', treads_scene(C('k15', -0.2), [R('the bottom third|took in about', T13B
                                         R('the middle third|kept', C('k15', -0.2), C('k15', -0.2), 35.8, 35.8, pct1),
                                         R('the top third|took in about', T27B, T27B + 0.8, 0, 2.7, fM1, True, more=[('the top third|kept', T42B, T42B + 0.6, 0, 42, pct0)])],
                        hot=(2, C('k16', 0.0)), head=('the clubs Planet Fitness runs itself, by thirds', C('k15', 0.0)),
-                       lines=[(C('k16', 0.1), 'the top third’s costs: about half as much again'), (S_('k16', 1, 0.0), 'its profit: almost four times as big (our arithmetic)')], name='treadmills2'))
+                       lines=[(C('k16', 0.1), 'the top third’s costs: about half as much again'), (S_('k16', 1, 0.0), 'its profit: almost four times as big (rough maths)')], name='treadmills2'))
 P_('k17', 'k17', 'l01', d1=-0.6, caps=[(C('k17', 0.1), S_('k17', 1, -0.2), 'what matters isn’t ', 'what the room costs', ''),
                                        (S_('k17', 1, 0.0), C('l01', -0.8), 'it’s how many people ', 'pay for it', '')])
 
@@ -157,13 +157,13 @@ A_('n07', rack_scene(C('n07', -0.2), [(700, [(0, 2, 0), (T3N, 3, 0.6)], pct0, 'n
                                       (1220, [(0, 7, 0), (T6L, 6, 0.6)], pct0, 'local marketing|spent by each owner', C('n07', -0.2), 'dim')],
                      amounts=[(440, 1480, T360, 'more than $360 million', 'spent together, last year:')],
                      head=('the advertising, as a share of a club’s dues', C('n07', 0.0)),
-                     lines=[(Wd('n08', 'more than 17', -0.2), 'more than $17 for every member (our arithmetic)'), (C('n09', 0.2), 'this year, the owners voted to move one point'),
+                     lines=[(Wd('n08', 'more than 17', -0.2), 'more than $17 for every member (rough maths)'), (C('n09', 0.2), 'this year, the owners voted to move one point'),
                             (S_('n09', 1, 0.0), 'to the national fund: 3% national, 6% local')], name='rack2'))
 T49, T208, T1BN = Wd('n10', '49 dollars', -0.2), Wd('n11', '20.8', -0.2), Wd('n11', 'more than a billion', -0.1)
 A_('n10', tag_scene(C('n10', -0.2), [(T49, T49 + 0.7, 0, 49, lambda v: usd(v) if v > 0.5 else '')], [R('members', T208, T208 + 0.8, 0, 20.8, fMm),
                                                                    R('if every one paid it:|more than', T1BN, T1BN + 0.9, 0, 1.0, fB1, True)],
                     sub='a year', head=('the annual fee, on top of the monthly dues', C('n10', 0.0)), title='ANNUAL FEE',
-                    lines=[(C('n10', 0.1), 'the standard one: $49 a year'), (S_('n11', 1, 0.0), 'almost a fifth of everything the clubs take in'), (S_('n11', 2, 0.0), 'our arithmetic')],
+                    lines=[(C('n10', 0.1), 'the standard one: $49 a year'), (S_('n11', 1, 0.0), 'almost a fifth of everything the clubs take in'), (S_('n11', 2, 0.0), 'rough maths')],
                     name='tag3'))
 P_('n12', 'n12', S_('n12', 1, -0.2), d1=0, caps=[(C('n12', 0.1), S_('n12', 1, -0.3), 'most sign up while ', 'the resolution is still fresh', '')])
 P_('n12b', S_('n12', 1, -0.2), 'o01', d0=0, d1=-0.6, caps=[(S_('n12', 1, 0.1), C('o01', -0.8), 'the dues keep coming ', 'after it fades', '')])
@@ -216,7 +216,7 @@ Q_('p06', ['…we converted 8.3 percent', 'of teen participants', 'to paying mem
 T300 = Wd('p07', 'more than 300,000', -0.2)
 A_('p07', turnstile_scene(C('p07', -0.2), [R('teens, last summer:|more than', C('p07', -0.2), C('p07', -0.2), 3.7, 3.7, fMm),
                                            R('paying members now:|more than', T300, T300 + 1.0, 0, 300000, fI, True)],
-                          lamps=[(T300, 'in')], head=('8.3% of them stayed, paying', C('p07', 0.0)), lines=[(S_('p07', 1, 0.0), 'our arithmetic')], name='turnstile5'))
+                          lamps=[(T300, 'in')], head=('8.3% of them stayed, paying', C('p07', 0.0)), lines=[(S_('p07', 1, 0.0), 'rough maths')], name='turnstile5'))
 P_('p08', 'p08', 'p09', caps=[(C('p08', 0.1), S_('p08', 1, -0.2), 'the other new customer comes from ', 'the pharmacy', ''),
                               (S_('p08', 1, 0.0), C('p09', -0.3), 'the weight-loss drugs known as ', 'GLP-1s', '')])
 P_('p09', 'p09', 'p09b', d0=0, caps=[(C('p09', 0.1), S_('p09', 1, -0.2), 'its members should mirror ', 'the national rate of use', ''),
@@ -267,7 +267,7 @@ A_(S_('r02', 1, -0.2), store_scene(S_('r02', 1, -0.15), [R('Sunshine Fitness:|cl
                                                          R('the price:', T800, T800 + 0.9, 0, 800, fM, more=[('the price:', T216, T216 + 0.9, 0, 21.6, fM1)]),
                                                          R('a club: a little over', T7M, T7M + 0.8, 0, 7, lambda v: f'${v:.0f}M', True, more=[('a club: about', T27M, T27M + 0.8, 0, 2.7, fM1)])],
                                    head=('a club, for sale', S_('r02', 1, 0.0)),
-                                   lines=[(Wd('r03', 'Our', -0.1), 'our arithmetic'), (C('r04', 0.1), 'last year, the other way: eight of its own clubs, to a franchisee')],
+                                   lines=[(Wd('r03', 'Our', -0.1), 'rough maths'), (C('r04', 0.1), 'last year, the other way: eight of its own clubs, to a franchisee')],
                                    name='storefront_sale'))
 TBF = S_('r05', 2, -0.2)
 T100 = Wd('r05', 'for about 100', -0.2)
@@ -284,7 +284,7 @@ P_('r08', 'r08', S_('r08', 2, -0.2), d1=0, caps=[(C('r08', 0.1), S_('r08', 1, -0
 P_('r08b', S_('r08', 2, -0.2), 'r09', d0=0, caps=[(S_('r08', 2, 0.1), S_('r08', 3, -0.3), '2025: ', 'Leonard Green', ' bought control'),
                                                   (S_('r08', 3, 0.0), C('r09', -0.3), 'the price ', 'wasn’t disclosed', '')])
 T3531, T255 = Wd('r09', '3,531', -0.4), Wd('r10', 'about 255', -0.2)
-A_('r09', tags_t_scene(C('r09', -0.2), [('$3,531', 'a year', S_('r09', 1, -0.1), T3531, 'Life Time|per membership, last year'), ('$255', 'a year', C('r10', -0.2), T255, 'Planet Fitness clubs|per member (our arithmetic)')],
+A_('r09', tags_t_scene(C('r09', -0.2), [('$3,531', 'a year', S_('r09', 1, -0.1), T3531, 'Life Time|per membership, last year'), ('$255', 'a year', C('r10', -0.2), T255, 'Planet Fitness clubs|per member (rough maths)')],
                      head=('at the top of the market, a different business', C('r09', 0.0)),
                      lines=[(S_('r09', 1, 0.0), 'the luxury chain Life Time')], name='tags2'))
 TLT, TPF = Wd('r11', '189', -0.2), Wd('r11', 'almost 2,900', -0.1)

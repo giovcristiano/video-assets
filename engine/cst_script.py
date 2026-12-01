@@ -22,7 +22,7 @@ S = [
  ('b06', "And it's deliberate. By long reported practice, Costco won't mark a branded product up by more than 14 percent. Or its own brand by more than 15."),
  ('b07', "Then it has to run the place. The wages, the buildings, the trucks. That took a little over 9 cents of every dollar."),
  ('b08', "11 cents in. 9 cents out."),
- ('b09', "On 297 billion dollars of goods, Costco made about 5.8 billion. Our arithmetic."),
+ ('b09', "On 297 billion dollars of goods, Costco made about 5.8 billion."),
  ('b10', "Less than 2 cents on the dollar."),
  ('b10a', "Kroger turns the same dollar of sales into more than twice the gross profit."),
  ('b11', "No ordinary store could live on that. Costco isn't an ordinary store."),
@@ -62,7 +62,7 @@ S = [
  # e: the things it loses on
  ('e01', "Then there are the things Costco sells on purpose for too little."),
  ('e02', "The hot dog. A dollar fifty, for 41 years."),
- ('e02a', "At a dollar fifty, 245 million of them is about 370 million dollars. Our arithmetic."),
+ ('e02a', "At a dollar fifty, 245 million of them is about 370 million dollars."),
  ('e02b', "By one comparison, Costco sells about twelve times as many hot dogs as every Major League ballpark does in a season."),
  ('e02c', "In 2024, its new finance chief said this to investors."),
  ('e02d', "I also want to confirm the $1.50 hot dog price is safe"),

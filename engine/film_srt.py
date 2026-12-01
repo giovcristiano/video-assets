@@ -26,6 +26,8 @@ for k in M:
     if k == 'END':
         continue
     for i, sdat in enumerate(AL[k]['sent']):
+        if sdat.get('cut'):          # cut from the voice (1 Dec 2026)
+            continue
         a, b = M[k]['sent'][i], M[k]['send'][i]
         txt = fix(sdat['text'])
         parts = textwrap.wrap(txt, 76)
