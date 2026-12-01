@@ -17,6 +17,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier-v3.mp4` | 1:00:43 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier-v3.mp4) |
 | 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours-v3.mp4` | 3:00:36 | 810 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours-v3.mp4) |
 | 10 | Campfire under the stars (5 hours, 50/10 breaks) | `earnd-10-campfire-under-the-stars-5-hours-v4.mp4` | 5:00:57 | 836 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-10-campfire-under-the-stars-5-hours-v4.mp4) |
+| 11 | The library at night (7 hours, 50/10 breaks) | `earnd-11-the-library-at-night-7-hours-v3.mp4` | 7:01:17 | 1686 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-11-the-library-at-night-7-hours-v3.mp4) |
 
 ## sha256
 
@@ -29,6 +30,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-8-fish-and-chips-on-the-pier-v3.mp4`: `24b275ed3671923f4372d64740703ec26cf3d488236de67a0adc6e6fcea655c6` (280,863,768 bytes)
 - `earnd-9-the-night-train-3-hours-v3.mp4`: `024e20a1f7963b53687b2c59256f2667e409e6c2fa5d7c48bb43e991a2427c9a` (809,623,636 bytes)
 - `earnd-10-campfire-under-the-stars-5-hours-v4.mp4`: `975d8bd5b3b68e940d6ec488519ef1840de9460b34db7b8893e0ee1eba0f6c0a` (835,522,609 bytes)
+- `earnd-11-the-library-at-night-7-hours-v3.mp4`: `fe6e0e1b4e91ef7cac158803795d2b359e1c9b7c9f363242aefda86442b22a16` (1,685,862,716 bytes)
 
 ## Thumbnails
 
