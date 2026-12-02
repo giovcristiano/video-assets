@@ -22,6 +22,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4) |
 | 13 | Christmas Eve by the tree | `earnd-13-christmas-eve-by-the-tree-v4.mp4` | 1:00:42 | 251 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-13-christmas-eve-by-the-tree-v4.mp4) |
 | 14 | Dumplings on the rooftop (2 hours, 50/10 breaks) | `earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4` | 2:00:27 | 306 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4) |
+| 15 | Pancakes at sunrise (3 hours, 50/10 breaks) | `earnd-15-pancakes-at-sunrise-3-hours-v3.mp4` | 3:00:36 | 401 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-15-pancakes-at-sunrise-3-hours-v3.mp4) |
 
 ## sha256
 
@@ -39,6 +40,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4`: `a4ee63e2ddfb7631577bfe0b11570e658a557c697851b64aa12974724f159135` (190,115,929 bytes)
 - `earnd-13-christmas-eve-by-the-tree-v4.mp4`: `f167bb00908ed4858eb163f91d33585527c257d17572d852bb4e89dbc6ebb531` (250,520,224 bytes)
 - `earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4`: `6d0ed10f6d0dbb550e85f0848e39dc644f9e53c860daef1fa926b03d3ac63388` (306,073,980 bytes)
+- `earnd-15-pancakes-at-sunrise-3-hours-v3.mp4`: `f5000e2a5bd4c3ad27a9f597f49e3c0c56c87d5ab16ebd40925eef5debe1959a` (401,071,280 bytes)
 
 ## Thumbnails
 
