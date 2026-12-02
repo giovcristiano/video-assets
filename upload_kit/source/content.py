@@ -38,9 +38,9 @@ V = {}
 V['burger'] = dict(
     kind='hour', key='burger', n='1', tab='Burger', name='Burger by the window',
     file='earnd-1-burger-by-the-window-v7.mp4', thumb_pick='chef',
-    titles=[('A', "You can't eat this burger until the timer hits zero 🍔 | 1 Hour Study Timer", 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🍔 Deep Work Focus Timer | Rain Sounds, Cozy Music | Earn Your Burger', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner', 'Search title: the words people type.'),
-            ('C', 'Finish your work before the burger gets cold 🍔 (1 hour study with me)', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🍔 | Rainy Diner', 'Second keyword title, to test against A.')],
     spares=["POV: the chef won't serve you until your homework is done", '1 hour of work = 1 burger. Deal? 🍔'],
     hook="Sit down, friend. You've got work to do.\nFinish it, and this burger is yours.",
     covers=("One hour, one scene: rain running down the diner window, a cheeseburger and fries under the lamp, and soft original music that stays out of your way. "
@@ -55,9 +55,9 @@ V['burger'] = dict(
 V['cart'] = dict(
     kind='hour', key='cart', n='2', tab='Chef at his cart', name='The chef at his cart',
     file='earnd-2-the-chef-at-his-cart-v7.mp4', thumb_pick='timer',
-    titles=[('A', "He's grilling your burger. You have 1 hour to earn it 🍔 | 1 Hour Study Timer", 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🍔 Deep Work Focus Timer | Rain and Crackling Grill | Earn Your Burger', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart', 'Search title: the words people type.'),
-            ('C', 'The chef starts cooking the second you start working', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🍔 | Rainy Street Cart', 'Second keyword title, to test against A.')],
     spares=['POV: a street chef cooks your dinner while you study in the rain', '1 hour study timer, but a chef is grilling your burger'],
     hook="Evening, friend. Got work to do?\nGet it done. I'll fire up the grill.",
     covers=("One hour at the chef's cart on a rainy street corner: rain on the awning, the grill crackling under the lantern, and soft original music. "
@@ -72,9 +72,9 @@ V['cart'] = dict(
 V['cocoa'] = dict(
     kind='hour', key='cocoa', n='3', tab='Hot chocolate', name='Hot chocolate in the cabin',
     file='earnd-3-hot-chocolate-in-the-cabin-v7.mp4', thumb_pick='chef',
-    titles=[('A', 'No hot chocolate until your work is done ☕ | 1 Hour Study Timer by the Fire', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me ☕ Deep Work Focus Timer | Fireplace, Snow, Cozy Music | Earn Your Cocoa', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin', 'Search title: the words people type.'),
-            ('C', "It's snowing. You're not leaving until your work is done.", 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work ☕ | Snowy Cabin Fireplace', 'Second keyword title, to test against A.')],
     spares=['POV: snowed in at a cabin with one hour of work left', '1 hour of work = 1 hot chocolate ☕'],
     hook="Cold out there. Stay a while.\nDo your work. This cocoa will be waiting.",
     covers=("One hour in a log cabin: snow falling past the window, a fire in the stone hearth, a candle, and a mug of hot chocolate with marshmallows. No rain in this one, just the fire and soft original music. "
@@ -89,9 +89,9 @@ V['cocoa'] = dict(
 V['ramen'] = dict(
     kind='hour', key='ramen', n='4', tab='Ramen', name='Ramen in the alley',
     file='earnd-4-ramen-in-the-alley-v7.mp4', thumb_pick='chef',
-    titles=[('A', 'Finish your work before the ramen gets cold 🍜 | 1 Hour Study Timer', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🍜 Deep Work Focus Timer | Rain Sounds, Calm Music | Earn Your Ramen', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall', 'Search title: the words people type.'),
-            ('C', 'This ramen is yours the second the timer hits 0:00', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🍜 | Rainy Ramen Stall', 'Second keyword title, to test against A.')],
     spares=['POV: a rainy ramen stall and one hour of homework left', '1 hour of focus = 1 bowl of ramen 🍜'],
     hook="Long day? Sit. Do your work.\nFinish it, and this bowl is yours.",
     covers=("One hour at a tiny ramen stall: rain in the alley, red lanterns overhead, and a steaming bowl on the counter. Soft original music, nothing else. "
@@ -106,9 +106,9 @@ V['ramen'] = dict(
 V['pizza'] = dict(
     kind='hour', key='pizza', n='5', tab='Pizza', name='Pizza from the oven',
     file='earnd-5-pizza-from-the-oven-v7.mp4', thumb_pick='chef',
-    titles=[('A', "The pizza's in the oven. Finish before it's done 🍕 | 1 Hour Study Timer", 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🍕 Deep Work Focus Timer | Crackling Fire, Cozy Music | Earn Your Pizza', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven', 'Search title: the words people type.'),
-            ('C', 'Finish your work in 1 hour and the whole pizza is yours', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🍕 | Wood Fired Oven', 'Second keyword title, to test against A.')],
     spares=["POV: you can't eat until your work is done", '1 hour of work = 1 whole pizza 🍕'],
     hook="It's nearly done, friend. Are you?\nFinish your work, and it's all yours.",
     covers=("One hour in front of a wood-fired oven: the fire roaring low, embers drifting, and a margherita on the peel. No rain in this one, just the fire and soft original music. "
@@ -123,9 +123,9 @@ V['pizza'] = dict(
 V['dinner'] = dict(
     kind='dinner', key='dinner', n='6', tab='Three-course dinner', name='Three-course dinner',
     file='earnd-three-course-dinner-v5.mp4', thumb_pick='courses',
-    titles=[('A', 'Earn a 3 course dinner. Study 3 hours 🍽️ | 3 Hour Study Timer (50/10 Pomodoro)', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '3 Hour Study With Me 🍽️ Pomodoro 50/10 Deep Work | Rain Sounds | Earn a 3 Course Dinner', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '3 Hour Study Timer with Breaks (50/10 Pomodoro) | Rainy Restaurant, Cosy Music', 'Search title: the words people type.'),
-            ('C', 'Finish an hour, the chef serves the next course', 'Curiosity title.')],
+            ('C', '3 Hour Focus Timer for Studying and Deep Work 🍽️ | Rainy Restaurant | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=['Work 50 minutes, eat a course. Three times.', 'POV: a 3 course dinner you have to study for'],
     hook="Three hours, friend. Three courses.\nFinish each hour, and the next plate is yours.",
     covers=("Three hours at one table by a rainy window. Each hour is 50 minutes of work and a 10 minute break, and each break brings a course: tomato soup, then steak and fries, then blueberry cheesecake and coffee. "
@@ -141,9 +141,9 @@ V['dinner'] = dict(
 V['pie'] = dict(
     kind='hour', key='pie', n='7', tab='Apple pie', name='Apple pie on the windowsill',
     file='earnd-7-apple-pie-on-the-windowsill-v3.mp4', thumb_pick='chef',
-    titles=[('A', 'The apple pie is cooling. You have 1 hour 🥧 | 1 Hour Study Timer', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🥧 Deep Work Focus Timer | Calm Guitar Music | Earn Your Apple Pie', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Cosy Guitar Music | Summer Evening Farmhouse Pixel Art', 'Search title: the words people type.'),
-            ('C', 'Finish your work before the pie cools down', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🥧 | Summer Farmhouse', 'Second keyword title, to test against A.')],
     spares=['POV: summer evening, fireflies, and one hour of work left', '1 hour of work = 1 apple pie 🥧'],
     hook="Evening, friend. The pie's still hot.\nDo your work while it cools.",
     covers=("One hour in a farmhouse kitchen on a summer evening: the window open to the fields, fireflies blinking in the dusk, and a lattice apple pie cooling under the oil lamp. No rain in this one, just soft original guitar. "
@@ -158,9 +158,9 @@ V['pie'] = dict(
 V['harbour'] = dict(
     kind='hour', key='harbour', n='8', tab='Fish and chips', name='Fish and chips on the pier',
     file='earnd-8-fish-and-chips-on-the-pier-v3.mp4', thumb_pick='chef',
-    titles=[('A', 'No fish and chips until your work is done 🐟 | 1 Hour Study Timer on a Rainy Pier', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🐟 Deep Work Focus Timer | Soft Rain, Calm Music | Earn Your Fish and Chips', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Soft Rain and Late Night Keys | Pixel Art Harbour', 'Search title: the words people type.'),
-            ('C', 'One hour on a rainy pier to earn your supper', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🐟 | Rainy Pier at Night', 'Second keyword title, to test against A.')],
     spares=['POV: the last chip shop open on the pier, and you still have work to do', '1 hour of work = fish and chips 🐟'],
     hook="Bit of drizzle, friend. Pull up a stool.\nFinish your work. The fish and chips wait.",
     covers=("One hour at a little fish-and-chip shack on the pier: moonlight on the harbour, a soft drizzle, a lantern over the counter. The music is late-night keys and vibraphone, original and calm. "
@@ -175,9 +175,9 @@ V['harbour'] = dict(
 V['train'] = dict(
     kind='session', key='train', n='9', tab='Night train (3h)', name='The night train (3 hours)',
     file='earnd-9-the-night-train-3-hours-v3.mp4', thumb_pick='chef',
-    titles=[('A', 'Study until the next stop, then cinnamon rolls 🚂 | 3 Hour Study Timer (50/10)', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '3 Hour Study With Me 🚂 Pomodoro 50/10 Deep Work | Night Train, Calm Music | Earn Your Cinnamon Rolls', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '3 Hour Study Timer with Breaks (50/10) | Night Train in the Snow, Cosy Music', 'Search title: the words people type.'),
-            ('C', 'A night train through the snow and 3 hours to finish your work', 'Curiosity title.')],
+            ('C', '3 Hour Focus Timer for Studying and Deep Work 🚂 | Snowy Night Train | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=['POV: the night train, the snow and 3 hours of work', '3 hour study with me on a night train (tea breaks, original music)'],
     hook="All aboard, friend. Three hours tonight.\nWork till each stop. Tea at every one.",
     covers=("Three hours in the dining car of a night train, snow streaming past the window. Each hour is 50 minutes of work and a 10 minute tea break at a stop, and the cinnamon rolls are yours when we arrive. "
@@ -192,9 +192,9 @@ V['train'] = dict(
 V['campfire'] = dict(
     kind='session', key='campfire', n='10', tab='Campfire (5h)', name='Campfire under the stars (5 hours)',
     file='earnd-10-campfire-under-the-stars-5-hours-v4.mp4', thumb_pick='chef',
-    titles=[('A', "Can you study 5 hours by the campfire? S'mores if you do 🔥 | 5 Hour Study Timer (50/10)", 'Hook title. Goes in the Title box.'),
+    titles=[('A', "5 Hour Study With Me 🔥 Pomodoro 50/10 Deep Work | Campfire Sounds, Calm Music | Earn Your S'mores", 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '5 Hour Study Timer with Breaks (50/10) | Campfire Under the Stars, Crackling Fire', 'Search title: the words people type.'),
-            ('C', "5 hours under the stars. The s'mores are waiting.", 'Curiosity title.')],
+            ('C', '5 Hour Focus Timer for Studying and Deep Work 🔥 | Campfire Under the Stars | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=['POV: camping out with 5 hours of work to finish', '5 hour study with me by a campfire (50/10 pomodoro, original music)'],
     hook="Five hours under the stars, friend.\nWork by the fire. Rest every hour.",
     covers=("Five hours at a campsite in the pines: a crackling fire, stars over the lake, s'mores and a mug of hot chocolate on the rock. Each hour is 50 minutes of work and a 10 minute break, and the chef adds a log as you go. "
@@ -209,9 +209,9 @@ V['campfire'] = dict(
 V['library'] = dict(
     kind='session', key='library', n='11', tab='Library (7h)', name='The library at night (7 hours)',
     file='earnd-11-the-library-at-night-7-hours-v3.mp4', thumb_pick='chef',
-    titles=[('A', 'Can you study 7 hours in this library? 📚 | 7 Hour Study Timer (50/10 Pomodoro)', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '7 Hour Study With Me 📚 Pomodoro 50/10 Deep Work | Rain Sounds, Calm Music | Earn Your Tea', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '7 Hour Study Timer with Breaks (50/10) | Rainy Library at Night, Calm Music', 'Search title: the words people type.'),
-            ('C', 'Stuck in an old library for 7 hours while it rains. Tea on the breaks.', 'Curiosity title.')],
+            ('C', '7 Hour Focus Timer for Studying and Deep Work 📚 | Rainy Library at Night | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=["POV: the library's closed, it's raining, and you have 7 hours of work", 'The longest earnd session: 7 hours, tea and cookies at the end'],
     hook="Seven hours, friend. A long one.\nWork an hour, rest ten. Tea's on me.",
     covers=("Seven hours at a reading desk in an old library: rain on the tall arched window, a green banker's lamp, a pot of tea and a plate of cookies. Each hour is 50 minutes of work and a 10 minute break, with the chef at every break. "
@@ -226,9 +226,9 @@ V['library'] = dict(
 V['cider'] = dict(
     kind='hour', key='cider', n='12', tab='Cider farm', name='Cinnamon donuts at the cider farm',
     file='earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4', thumb_pick='chef',
-    titles=[('A', 'No donuts until your work is done 🍩 | 1 Hour Autumn Study Timer', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Study With Me 🍩 Deep Work Focus Timer | Autumn, Cozy Folk Music | Earn Your Donuts', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Cosy Autumn Folk Music | Harvest Moon Orchard Pixel Art', 'Search title: the words people type.'),
-            ('C', "Six cinnamon donuts. They're yours in 1 hour.", 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🍩 | Autumn Orchard', 'Second keyword title, to test against A.')],
     spares=['POV: an autumn farm stand and one hour of work left', '1 hour of work = cinnamon donuts and hot cider 🍩'],
     hook="Evening, friend. The cider's hot.\nFinish your work, and the donuts are yours.",
     covers=("One hour at an orchard farm stand on an autumn evening: leaves drifting down, a big harvest moon over the apple trees, and a tray of cinnamon donuts with a mug of hot cider under the lantern. "
@@ -243,9 +243,9 @@ V['cider'] = dict(
 V['xmas'] = dict(
     kind='hour', key='xmas', n='13', tab='Christmas Eve', name='Christmas Eve by the tree',
     file='earnd-13-christmas-eve-by-the-tree-v3.mp4', thumb_pick='chef',
-    titles=[('A', 'Finish your work, then the Christmas cookies are yours 🎄 | 1 Hour Study Timer', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '1 Hour Christmas Study With Me 🎄 Deep Work Focus Timer | Snow, Music Box | Earn Your Cookies', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Christmas Study Timer with Music Box Music | Snowy Christmas Eve Pixel Art', 'Search title: the words people type.'),
-            ('C', 'Christmas Eve, snow outside, and one hour of work left', 'Curiosity title.')],
+            ('C', '1 Hour Focus Timer for Studying and Deep Work 🎄 | Snowy Christmas Eve', 'Second keyword title, to test against A.')],
     spares=['POV: studying on Christmas Eve while the tree lights twinkle', '1 hour of work = gingerbread and hot milk 🎄'],
     hook="Christmas Eve, friend. Snow's falling.\nFinish your work. The cookies will wait.",
     covers=("One hour in a cosy living room on Christmas Eve: snow falling over the village outside, the tree lights twinkling, and a plate of gingerbread with a mug of hot milk under the lamp. "
@@ -260,9 +260,9 @@ V['xmas'] = dict(
 V['rooftop'] = dict(
     kind='session', key='rooftop', n='14', tab='Rooftop (2h)', name='Dumplings on the rooftop (2 hours)',
     file='earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4', thumb_pick='chef',
-    titles=[('A', 'Study 2 hours above the city, then dumplings 🥟 | 2 Hour Study Timer (50/10)', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '2 Hour Study With Me 🥟 Pomodoro 50/10 Deep Work | City at Night, Lofi Music | Earn Your Dumplings', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '2 Hour Study Timer with Breaks (50/10) | City Rooftop at Night, Lofi Music', 'Search title: the words people type.'),
-            ('C', "A rooftop at night, the city below, and dumplings when you're done", 'Curiosity title.')],
+            ('C', '2 Hour Focus Timer for Studying and Deep Work 🥟 | City Rooftop at Night | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=['POV: a city rooftop at night with 2 hours of work left', '2 hour study with me above the city (lofi, original music)'],
     hook="Evening, friend. Two hours up here.\nWork an hour, rest ten. Dumplings after.",
     covers=("Two hours on a rooftop terrace above a city at night: windows going dark and lighting up across the skyline, the river glinting under the bridge, and a steamer of dumplings with a pot of tea under a paper lantern. "
@@ -277,9 +277,9 @@ V['rooftop'] = dict(
 V['pancakes'] = dict(
     kind='session', key='pancakes', n='15', tab='Pancakes (3h)', name='Pancakes at sunrise (3 hours)',
     file='earnd-15-pancakes-at-sunrise-3-hours-v2.mp4', thumb_pick='chef',
-    titles=[('A', 'Study 3 hours before breakfast. Pancakes on the breaks 🥞 | 3 Hour Morning Study Timer', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '3 Hour Morning Study With Me 🥞 Pomodoro 50/10 Deep Work | Sunrise, Calm Music | Earn Your Pancakes', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '3 Hour Morning Study Timer with Breaks (50/10) | Sunrise Lake Cabin, Calm Music', 'Search title: the words people type.'),
-            ('C', 'Sunrise, a quiet lake and 3 hours of work before breakfast', 'Curiosity title.')],
+            ('C', '3 Hour Focus Timer for Studying and Deep Work 🥞 | Lake Cabin at Sunrise | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=["POV: you're up before the sun with 3 hours of work to do", '3 hour morning study with me at a lake cabin'],
     hook="Morning, friend. Sun's just up.\nThree hours of work, then pancakes.",
     covers=("Three hours in a lakeside cabin at sunrise: mist on the water, the sun glinting off the lake, and a stack of pancakes with blueberries and maple syrup next to a hot coffee. "
@@ -294,9 +294,9 @@ V['pancakes'] = dict(
 V['teahouse'] = dict(
     kind='session', key='teahouse', n='16', tab='Tea house (4h)', name='The tea house in spring (4 hours)',
     file='earnd-16-the-tea-house-in-spring-4-hours-v2.mp4', thumb_pick='chef',
-    titles=[('A', 'Study 4 hours in a cherry blossom tea house 🌸 | 4 Hour Study Timer (50/10)', 'Hook title. Goes in the Title box.'),
+    titles=[('A', '4 Hour Study With Me 🌸 Pomodoro 50/10 Deep Work | Cherry Blossoms, Calm Music | Earn Your Tea', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '4 Hour Study Timer with Breaks (50/10) | Cherry Blossom Tea House, Calm Music', 'Search title: the words people type.'),
-            ('C', 'Petals falling, tea on the breaks, 4 hours of deep focus', 'Curiosity title.')],
+            ('C', '4 Hour Focus Timer for Studying and Deep Work 🌸 | Cherry Blossom Tea House | Pomodoro 50/10', 'Second keyword title, to test against A.')],
     spares=['POV: spring in a tea house with 4 hours of work to finish', '4 hour study with me under the cherry blossoms 🌸'],
     hook="Evening, friend. The blossoms are out.\nFour hours. Tea at every break.",
     covers=("Four hours in a little wooden tea house in spring: cherry petals drifting past the window, lanterns glowing by the pond, and a bowl of matcha with three skewers of rice dumplings on the table. "
