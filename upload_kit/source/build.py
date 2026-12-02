@@ -6,13 +6,14 @@ import content as C
 
 d = json.load(open('upload_kit/data.json'))
 d['credits'] = C.CREDITS
-d['channel_desc'] = ("Finish your work. Then it's yours.\n\n"
- "earnd is a study and deep work channel with one rule: the reward comes after the work. Every video is a timer, from one hour to seven. The chef sets it, a burger, a bowl of ramen or a hot chocolate waits under the lamp, and when the time is up, it's yours.\n\n"
- "Each video is one pixel art scene with rain, snow or a fire, animated by hand, with original music made for the channel. No talking, no jump cuts, nothing that pulls you out of your work.\n\n"
- "1. Start the timer.\n2. Finish your work or study.\n3. Grab yourself the reward.\n4. Like and subscribe to earnd :)\n\n"
- "Subscribe and the chef will save you a seat.")
-d['channel_desc_short'] = ("Finish your work. Then it's yours.\n\nStudy and deep work timers with a reward at the end, set by the chef. Pixel art, rain, original music, no talking.")
-d['keywords'] = "earnd, study timer, study with me, focus timer, pomodoro timer, 1 hour timer, deep work, study music, rain sounds for studying, pixel art, cosy ambience, work with me"
+d['channel_desc'] = ("Sit down, friend. You can rest now.\n\n"
+ "earnd is a quiet place to slow down. Every video is one cosy pixel art scene: rain on the window, a fire in the hearth, snow outside, and something warm waiting under the lamp. The chef sets a gentle timer, checks in now and then, and when it runs out, the food is yours.\n\n"
+ "No talking, no jump cuts, nothing that pulls you out of it. Just soft original music, quiet sounds and a place to sit for an hour, or seven.\n\n"
+ "Good for resting, reading, unwinding after a long day, falling asleep, or just having something calm on.\n\n"
+ "All the music is original, composed and made for earnd.\n\n"
+ "Pull up a seat. Subscribe, and the chef will save you one.")
+d['channel_desc_short'] = ("Sit down, friend. You can rest now. Cosy pixel art scenes, soft original music and something warm waiting at the end.")
+d['keywords'] = "earnd, cozy ambience, relaxing ambience, rain sounds, sleep music, calm music, relaxing music, fireplace sounds, pixel art, cozy, rest, unwind, rain sounds for sleeping"
 import branding as BR
 d["banners"] = [[f"{n}.jpg", f"{n.split('_', 1)[1].title()}: {tag.replace(chr(10), ' ')}"] for n, scene, tag in BR.BANNERS]
 d['profiles'] = [[n, (scene or 'lamp glow').title()] for n, scene, box, glow in BR.PROFILES]

@@ -26,6 +26,8 @@ PROFILES = [   # name, scene or None, 200x200 native crop, glow colour
 
 CENTRE = {'05_pizza': 450}   # no chef, text dead centre, painting shifted left this many px so the oven fire is inside the strip every device shows (Gio, 24 Nov 2026)
 BANNERS = [   # name, scene, tagline (keep under ~30 characters so it fits the safe strip)
+    ('r1_diner', 'burger', 'Sit down. Rest a while.'), ('r2_cabin', 'cocoa', "Rest now. Dinner's on me."),   # rest vibe, 3 Dec 2026 (cabin is the pick)
+    ('r3_library', 'library', 'Slow down. Stay a while.'), ('r4_campfire', 'campfire', "Rest. The food's on me."),
     ('01_diner', 'burger', 'Finish your work. Then eat.'),
     ('02_dinner', 'c2', 'Three hours. Three courses.'),   # not the cart: that painting already has the chef in it
     ('03_cabin', 'cocoa', 'Finish your work. Then rest.'),
