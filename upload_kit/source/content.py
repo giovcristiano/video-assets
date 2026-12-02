@@ -37,7 +37,7 @@ V = {}
 
 V['burger'] = dict(
     kind='hour', key='burger', n='1', tab='Burger', name='Burger by the window',
-    file='earnd-1-burger-by-the-window-v7.mp4', thumb_pick='chef',
+    file='earnd-1-burger-by-the-window-v8.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me 🍔 Deep Work Focus Timer | Rain Sounds, Cozy Music | Earn Your Burger', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Rain and Cosy Music | Pixel Art Diner', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🍔 | Rainy Diner', 'Second keyword title, to test against A.')],
@@ -54,7 +54,7 @@ V['burger'] = dict(
 
 V['cart'] = dict(
     kind='hour', key='cart', n='2', tab='Chef at his cart', name='The chef at his cart',
-    file='earnd-2-the-chef-at-his-cart-v7.mp4', thumb_pick='timer',
+    file='earnd-2-the-chef-at-his-cart-v8.mp4', thumb_pick='timer',
     titles=[('A', '1 Hour Study With Me 🍔 Deep Work Focus Timer | Rain and Crackling Grill | Earn Your Burger', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Rain and a Crackling Grill | Pixel Art Street Cart', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🍔 | Rainy Street Cart', 'Second keyword title, to test against A.')],
@@ -71,7 +71,7 @@ V['cart'] = dict(
 
 V['cocoa'] = dict(
     kind='hour', key='cocoa', n='3', tab='Hot chocolate', name='Hot chocolate in the cabin',
-    file='earnd-3-hot-chocolate-in-the-cabin-v7.mp4', thumb_pick='chef',
+    file='earnd-3-hot-chocolate-in-the-cabin-v8.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me ☕ Deep Work Focus Timer | Fireplace, Snow, Cozy Music | Earn Your Cocoa', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Fireplace and Snow | Cosy Pixel Art Cabin', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work ☕ | Snowy Cabin Fireplace', 'Second keyword title, to test against A.')],
@@ -88,7 +88,7 @@ V['cocoa'] = dict(
 
 V['ramen'] = dict(
     kind='hour', key='ramen', n='4', tab='Ramen', name='Ramen in the alley',
-    file='earnd-4-ramen-in-the-alley-v7.mp4', thumb_pick='chef',
+    file='earnd-4-ramen-in-the-alley-v8.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me 🍜 Deep Work Focus Timer | Rain Sounds, Calm Music | Earn Your Ramen', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Rain and Chill Music | Pixel Art Ramen Stall', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🍜 | Rainy Ramen Stall', 'Second keyword title, to test against A.')],
@@ -105,7 +105,7 @@ V['ramen'] = dict(
 
 V['pizza'] = dict(
     kind='hour', key='pizza', n='5', tab='Pizza', name='Pizza from the oven',
-    file='earnd-5-pizza-from-the-oven-v7.mp4', thumb_pick='chef',
+    file='earnd-5-pizza-from-the-oven-v8.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me 🍕 Deep Work Focus Timer | Crackling Fire, Cozy Music | Earn Your Pizza', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Crackling Fire | Pixel Art Pizza Oven', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🍕 | Wood Fired Oven', 'Second keyword title, to test against A.')],
@@ -122,7 +122,7 @@ V['pizza'] = dict(
 
 V['dinner'] = dict(
     kind='dinner', key='dinner', n='6', tab='Three-course dinner', name='Three-course dinner',
-    file='earnd-three-course-dinner-v5.mp4', thumb_pick='courses',
+    file='earnd-three-course-dinner-v6.mp4', thumb_pick='courses',
     titles=[('A', '3 Hour Study With Me 🍽️ Pomodoro 50/10 Deep Work | Rain Sounds | Earn a 3 Course Dinner', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '3 Hour Study Timer with Breaks (50/10 Pomodoro) | Rainy Restaurant, Cosy Music', 'Search title: the words people type.'),
             ('C', '3 Hour Focus Timer for Studying and Deep Work 🍽️ | Rainy Restaurant | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -140,7 +140,7 @@ V['dinner'] = dict(
 
 V['pie'] = dict(
     kind='hour', key='pie', n='7', tab='Apple pie', name='Apple pie on the windowsill',
-    file='earnd-7-apple-pie-on-the-windowsill-v3.mp4', thumb_pick='chef',
+    file='earnd-7-apple-pie-on-the-windowsill-v4.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me 🥧 Deep Work Focus Timer | Calm Guitar Music | Earn Your Apple Pie', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Cosy Guitar Music | Summer Evening Farmhouse Pixel Art', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🥧 | Summer Farmhouse', 'Second keyword title, to test against A.')],
@@ -157,7 +157,7 @@ V['pie'] = dict(
 
 V['harbour'] = dict(
     kind='hour', key='harbour', n='8', tab='Fish and chips', name='Fish and chips on the pier',
-    file='earnd-8-fish-and-chips-on-the-pier-v3.mp4', thumb_pick='chef',
+    file='earnd-8-fish-and-chips-on-the-pier-v4.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me 🐟 Deep Work Focus Timer | Soft Rain, Calm Music | Earn Your Fish and Chips', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Soft Rain and Late Night Keys | Pixel Art Harbour', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🐟 | Rainy Pier at Night', 'Second keyword title, to test against A.')],
@@ -174,7 +174,7 @@ V['harbour'] = dict(
 
 V['train'] = dict(
     kind='session', key='train', n='9', tab='Night train (3h)', name='The night train (3 hours)',
-    file='earnd-9-the-night-train-3-hours-v3.mp4', thumb_pick='chef',
+    file='earnd-9-the-night-train-3-hours-v4.mp4', thumb_pick='chef',
     titles=[('A', '3 Hour Study With Me 🚂 Pomodoro 50/10 Deep Work | Night Train, Calm Music | Earn Your Cinnamon Rolls', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '3 Hour Study Timer with Breaks (50/10) | Night Train in the Snow, Cosy Music', 'Search title: the words people type.'),
             ('C', '3 Hour Focus Timer for Studying and Deep Work 🚂 | Snowy Night Train | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -191,7 +191,7 @@ V['train'] = dict(
 
 V['campfire'] = dict(
     kind='session', key='campfire', n='10', tab='Campfire (5h)', name='Campfire under the stars (5 hours)',
-    file='earnd-10-campfire-under-the-stars-5-hours-v4.mp4', thumb_pick='chef',
+    file='earnd-10-campfire-under-the-stars-5-hours-v5.mp4', thumb_pick='chef',
     titles=[('A', "5 Hour Study With Me 🔥 Pomodoro 50/10 Deep Work | Campfire Sounds, Calm Music | Earn Your S'mores", 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '5 Hour Study Timer with Breaks (50/10) | Campfire Under the Stars, Crackling Fire', 'Search title: the words people type.'),
             ('C', '5 Hour Focus Timer for Studying and Deep Work 🔥 | Campfire Under the Stars | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -208,7 +208,7 @@ V['campfire'] = dict(
 
 V['library'] = dict(
     kind='session', key='library', n='11', tab='Library (7h)', name='The library at night (7 hours)',
-    file='earnd-11-the-library-at-night-7-hours-v3.mp4', thumb_pick='chef',
+    file='earnd-11-the-library-at-night-7-hours-v4.mp4', thumb_pick='chef',
     titles=[('A', '7 Hour Study With Me 📚 Pomodoro 50/10 Deep Work | Rain Sounds, Calm Music | Earn Your Tea', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '7 Hour Study Timer with Breaks (50/10) | Rainy Library at Night, Calm Music', 'Search title: the words people type.'),
             ('C', '7 Hour Focus Timer for Studying and Deep Work 📚 | Rainy Library at Night | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -225,7 +225,7 @@ V['library'] = dict(
 
 V['cider'] = dict(
     kind='hour', key='cider', n='12', tab='Cider farm', name='Cinnamon donuts at the cider farm',
-    file='earnd-12-cinnamon-donuts-at-the-cider-farm-v3.mp4', thumb_pick='chef',
+    file='earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Study With Me 🍩 Deep Work Focus Timer | Autumn, Cozy Folk Music | Earn Your Donuts', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Study Timer with Cosy Autumn Folk Music | Harvest Moon Orchard Pixel Art', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🍩 | Autumn Orchard', 'Second keyword title, to test against A.')],
@@ -242,7 +242,7 @@ V['cider'] = dict(
 
 V['xmas'] = dict(
     kind='hour', key='xmas', n='13', tab='Christmas Eve', name='Christmas Eve by the tree',
-    file='earnd-13-christmas-eve-by-the-tree-v3.mp4', thumb_pick='chef',
+    file='earnd-13-christmas-eve-by-the-tree-v4.mp4', thumb_pick='chef',
     titles=[('A', '1 Hour Christmas Study With Me 🎄 Deep Work Focus Timer | Snow, Music Box | Earn Your Cookies', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '1 Hour Christmas Study Timer with Music Box Music | Snowy Christmas Eve Pixel Art', 'Search title: the words people type.'),
             ('C', '1 Hour Focus Timer for Studying and Deep Work 🎄 | Snowy Christmas Eve', 'Second keyword title, to test against A.')],
@@ -259,7 +259,7 @@ V['xmas'] = dict(
 
 V['rooftop'] = dict(
     kind='session', key='rooftop', n='14', tab='Rooftop (2h)', name='Dumplings on the rooftop (2 hours)',
-    file='earnd-14-dumplings-on-the-rooftop-2-hours-v2.mp4', thumb_pick='chef',
+    file='earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4', thumb_pick='chef',
     titles=[('A', '2 Hour Study With Me 🥟 Pomodoro 50/10 Deep Work | City at Night, Lofi Music | Earn Your Dumplings', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '2 Hour Study Timer with Breaks (50/10) | City Rooftop at Night, Lofi Music', 'Search title: the words people type.'),
             ('C', '2 Hour Focus Timer for Studying and Deep Work 🥟 | City Rooftop at Night | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -276,7 +276,7 @@ V['rooftop'] = dict(
 
 V['pancakes'] = dict(
     kind='session', key='pancakes', n='15', tab='Pancakes (3h)', name='Pancakes at sunrise (3 hours)',
-    file='earnd-15-pancakes-at-sunrise-3-hours-v2.mp4', thumb_pick='chef',
+    file='earnd-15-pancakes-at-sunrise-3-hours-v3.mp4', thumb_pick='chef',
     titles=[('A', '3 Hour Morning Study With Me 🥞 Pomodoro 50/10 Deep Work | Sunrise, Calm Music | Earn Your Pancakes', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '3 Hour Morning Study Timer with Breaks (50/10) | Sunrise Lake Cabin, Calm Music', 'Search title: the words people type.'),
             ('C', '3 Hour Focus Timer for Studying and Deep Work 🥞 | Lake Cabin at Sunrise | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -293,7 +293,7 @@ V['pancakes'] = dict(
 
 V['teahouse'] = dict(
     kind='session', key='teahouse', n='16', tab='Tea house (4h)', name='The tea house in spring (4 hours)',
-    file='earnd-16-the-tea-house-in-spring-4-hours-v2.mp4', thumb_pick='chef',
+    file='earnd-16-the-tea-house-in-spring-4-hours-v3.mp4', thumb_pick='chef',
     titles=[('A', '4 Hour Study With Me 🌸 Pomodoro 50/10 Deep Work | Cherry Blossoms, Calm Music | Earn Your Tea', 'Main title (keywords up front, reward at the end). Goes in the Title box.'),
             ('B', '4 Hour Study Timer with Breaks (50/10) | Cherry Blossom Tea House, Calm Music', 'Search title: the words people type.'),
             ('C', '4 Hour Focus Timer for Studying and Deep Work 🌸 | Cherry Blossom Tea House | Pomodoro 50/10', 'Second keyword title, to test against A.')],
@@ -312,6 +312,87 @@ ORDER = ['burger', 'cart', 'cocoa', 'ramen', 'pizza', 'dinner', 'pie', 'harbour'
 
 
 # ---------------------------------------------------------------- timelines from the engine
+# ---------------------------------------------------------------- REST VIBE (Gio, 2-3 Dec 2026): "it's relax, rest, quiet, chill"
+# Applied on top of the entries above: the chef's new lines (restvibe.py), rest titles, no study words.
+import restvibe as RV
+HOW = lambda reward: ("HOW IT WORKS\n"
+                      "1. Press play.\n"
+                      "2. Sit back and rest. Nothing to do.\n"
+                      f"3. When the timer runs out, grab yourself {reward}.\n"
+                      "4. Like and subscribe to earnd :)")
+ABOUT = ("ABOUT EARND:\n"
+         "Sit down, friend. You can rest now. Every earnd video is one cosy scene, soft original music and a gentle timer set by the chef. "
+         "When it runs out, the food is yours. No talking, no jump cuts, nothing that pulls you out of it. Subscribe and he'll save you a seat.")
+BASE_TAGS = ["relaxing ambience", "cozy ambience", "sleep music", "relaxing music", "calm music", "rain sounds", "pixel art", "cozy", "rest", "earnd"]
+QR = {   # Quest & Rest style: B title, then two spares
+    'burger': ["Sit by the window... the burger is yours now", "Rain on the glass... and dinner's waiting", "Sit by the window... the rain will keep you company"],
+    'cart': ['The grill is warm... sit down, friend', "It's raining in the city... the chef is cooking for you", "Pull up a stool... your burger's on the grill"],
+    'cocoa': ["It's cold outside... the cocoa is waiting", 'You came in from the cold... stay a while', 'One more hour... the fire will keep you warm'],
+    'ramen': ['Long day?... sit down, the ramen is almost ready', "The rain won't stop... but the bowl is warm", 'You made it through the day... eat something warm'],
+    'pizza': ['The oven is roaring... and the pizza is almost done', 'Stay by the fire... one more hour', "You made it through the week... the pizza's out of the oven"],
+    'dinner': ['Three hours... and a table set just for you', 'One course at a time... no rush', "Rain on the window... and dessert at the end"],
+    'pie': ['The pie is cooling... take your time', 'A summer evening... and something sweet waiting', 'Slow down... the evening is warm'],
+    'harbour': ['The pier is quiet... supper is waiting', 'A little drizzle... and a warm meal at the end', 'Rest by the harbour... the boats are home'],
+    'train': ['Three stops through the snow... tea at every one', 'Sit back... the night train will get you there', 'The snow falls past the window... rest a while'],
+    'campfire': ['You walked a long way... rest by the fire', "Five hours under the stars... the s'mores are waiting", 'Stay a while... the night is long and quiet'],
+    'library': ['Seven hours... the library is quiet tonight', 'Nobody else is here... just you and the rain', "You've come this far... the tea is still warm"],
+    'cider': ['The leaves are falling... the cider is warm', 'An autumn evening... and donuts at the end', "Slow down... autumn won't last forever"],
+    'xmas': ["It's Christmas Eve... rest by the tree", 'The snow is falling... the cookies are waiting', 'A quiet Christmas Eve... just you and the snow'],
+    'rooftop': ['The city is asleep... the dumplings are still warm', 'The city keeps moving... you can slow down', 'Stay up here a while... the night is quiet'],
+    'pancakes': ['The sun is coming up... breakfast is waiting', 'A quiet morning by the lake... start slow', 'The mist is lifting... and so will you'],
+    'teahouse': ['The blossoms are falling... the tea is warm', 'Slow down... the petals take their time too', 'A quiet tea house... and nowhere else to be'],
+}
+SCENE = {'burger': 'Rainy Diner', 'cart': 'Rainy Street Cart', 'cocoa': 'Snowy Cabin by the Fire', 'ramen': 'Rainy Ramen Stall', 'pizza': 'Wood Fired Oven', 'dinner': 'Rainy Restaurant',
+         'pie': 'Summer Farmhouse', 'harbour': 'Rainy Pier at Night', 'train': 'Snowy Night Train', 'campfire': 'Campfire Under the Stars', 'library': 'Rainy Library at Night',
+         'cider': 'Autumn Orchard', 'xmas': 'Christmas Eve by the Tree', 'rooftop': 'City Rooftop at Night', 'pancakes': 'Lake Cabin at Sunrise', 'teahouse': 'Cherry Blossom Tea House'}
+ASK = {'burger': "How was your day, friend? Tell me below. I'll save you a seat by the window.", 'cart': "Rough day, friend? Tell me below. The grill's still hot.",
+       'cocoa': 'What are you doing to unwind tonight, friend? Tell me below. The cocoa stays warm.', 'ramen': 'Long day, friend? Tell me about it below.',
+       'pizza': "What's the best thing that happened to you this week, friend? Tell me below.", 'dinner': 'Three courses tonight, friend. Which one are you looking forward to? Tell me below.',
+       'pie': 'Where are you listening from tonight, friend? Tell me below.', 'harbour': 'Long week, friend? Tell me about it below.',
+       'train': "Where would you take the night train, friend? Tell me below.", 'campfire': "Who would you want by the fire tonight, friend? Tell me below.",
+       'library': 'What are you reading tonight, friend? Tell me below.', 'cider': "What's your favourite thing about autumn, friend? Tell me below.",
+       'xmas': "What are you doing this Christmas, friend? Tell me below.", 'rooftop': 'Which city are you watching from, friend? Tell me below.',
+       'pancakes': 'Early morning, friend? How did you sleep? Tell me below.', 'teahouse': 'What helps you slow down, friend? Tell me below.'}
+TAGFIX = {'study timer': 'relaxing ambience', 'for studying': 'for sleeping', 'study music': 'music', 'winter study': 'winter ambience', 'night study': 'night ambience',
+          'christmas study with me': 'christmas ambience', 'morning study with me': 'morning ambience'}
+DROP = {'pomodoro timer', '50 10 pomodoro', 'study with breaks', 'long study session'}
+
+
+def _rest(k, v):
+    L = RV.new_lines(k); v['hook'] = '\n'.join(L[0][:2])
+    c = v['covers']
+    for a, b in [('Each hour is 50 minutes of work and a 10 minute tea break at a stop', 'Every 50 minutes the train pulls into a stop for a 10 minute tea break'),
+                 ('Each hour is 50 minutes of work and a 10 minute break', 'Every 50 minutes there is a 10 minute pause'),
+                 ('The chef sets a 60 minute timer, checks in at halfway, and tells you when it\'s yours.', 'The chef sets a gentle 60 minute timer, checks in at halfway, and tells you when it\'s yours.'),
+                 ('He sets a 60 minute timer', 'He sets a gentle 60 minute timer'), ('The chef sets a 60 minute timer', 'The chef sets a gentle 60 minute timer')]:
+        c = c.replace(a, b)
+    assert 'work' not in c.lower().replace('fireworks', ''), (k, c)
+    v['covers'] = c
+    if 'chapters' in v: v['chapters'] = ['The chef says hello', '60 quiet minutes', 'Halfway there', "Time's up. It's yours."]
+    if 'ch_work' in v:
+        v['ch_work'] = v['ch_work'].replace('50 minutes of focus', '50 quiet minutes')
+        if v['ch_start'] == 'The chef sets the timer': v['ch_start'] = 'The chef says hello'
+    old = v['titles'][0][1]; n = old.split(' Hour')[0]; emo = old.split('Me ')[1].split()[0] if 'Me ' in old else ''
+    mid = old.split(' | ')[1]; food = {'library': 'Tea and Cookies', 'teahouse': 'Matcha and Sweets'}.get(k) or old.split(' | ')[2].replace('Earn Your ', '').replace('Earn a ', 'A ')
+    a = f"{old.split(' | ')[0].replace('Study With Me', 'Cozy Ambience').replace(' Deep Work Focus Timer', '').replace(' Pomodoro 50/10 Deep Work', '')} Relax, Rest and Sleep | {mid} | {food} at the End"
+    if len(a) > 100: a = a.replace(' Relax, Rest and Sleep', ' Relax and Sleep')
+    if len(a) > 100: a = a.replace(', Calm Music', '').replace(', Cozy Music', '')
+    v['titles'] = [('A', a, 'Main title (keywords up front). Goes in the Title box.'),
+                   ('B', QR[k][0], 'Quest and Rest style title, to test against A.'),
+                   ('C', f"{SCENE[k]} {emo} {n} Hour{'s' if n != '1' else ''} of Calm Music for Sleep, Rest and Reading", 'Second keyword title.')]
+    v['spares'] = QR[k][1:]
+    tags = []
+    for t in v['tags']:
+        if t in DROP: continue
+        for x, y in TAGFIX.items(): t = t.replace(x, y)
+        if t not in tags: tags.append(t)
+    v['tags'] = tags; v['hashtags'] = '#relaxing #cozy #pixelart'; v['question'] = ASK[k]
+    v['card'] = (v['card'][0].replace('Still working?', 'Hungry?'), v['card'][1])
+
+
+for _k in V: _rest(_k, V[_k])
+
+
 def ts(s):
     s = int(s); h, m, sec = s // 3600, (s % 3600) // 60, s % 60
     return f"{h}:{m:02d}:{sec:02d}" if h else f"{m}:{sec:02d}"
@@ -320,17 +401,17 @@ def ts(s):
 def timeline(v):
     """-> duration in seconds, chapters [(second, label)], dialogues [(lines, per-line typing times, t_in, t_out)], time's-up second."""
     if v['kind'] == 'hour':
-        h = HH.Hour(v['key']); c = v['chapters']
+        h = RV.patch(HH.Hour(v['key']), v['key']); c = v['chapters']
         return h.DUR, [(0, c[0]), (h.TS, c[1]), (h.TH, c[2]), (h.TE, c[3])], h.dlg, h.TE
     if v['kind'] == 'session':
         import session as SE
-        x = SE.Session(v['key']); ch = [(0, v['ch_start'])]
+        x = RV.patch(SE.Session(v['key']), v['key']); ch = [(0, v['ch_start'])]
         for k in range(x.n):
             ts, e = x.tim[2 * k][0], x.tim[2 * k + 1][0]; ch += [(ts, v['ch_work'].format(k=k + 1, n=x.n)), (e, v['ch_last'] if k == x.n - 1 else v['ch_break'])]
         return x.DUR, ch, x.dlg, x.tim[-1][0]
-    d = C3.Dinner(); t = d.tim   # (start, end, label, fadein) x 6
-    ch = [(0, 'Three hours, three courses'), (t[0][0], 'Starter: 50 minutes of focus'), (t[1][0], 'Break: the soup is yours (10 minutes)'), (t[2][0], 'Main: 50 minutes of focus'),
-          (t[3][0], 'Break: steak and fries (10 minutes)'), (t[4][0], 'Dessert: 50 minutes of focus'), (t[5][0], 'Enjoy: blueberry cheesecake and coffee (10 minutes)')]
+    d = RV.patch(C3.Dinner(), 'dinner'); t = d.tim   # (start, end, label, fadein) x 6
+    ch = [(0, 'The chef says hello'), (t[0][0], 'Starter: 50 quiet minutes'), (t[1][0], 'Break: the soup is yours (10 minutes)'), (t[2][0], 'Main: 50 quiet minutes'),
+          (t[3][0], 'Break: steak and fries (10 minutes)'), (t[4][0], 'Dessert: 50 quiet minutes'), (t[5][0], 'Enjoy: blueberry cheesecake and coffee (10 minutes)')]
     return d.DUR, ch, d.dlg, t[5][0]
 
 

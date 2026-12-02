@@ -27,7 +27,8 @@ def bump(name):
 
 
 def cut(src, a, b, dst):
-    cmd = ['ffmpeg', '-y', '-loglevel', 'error'] + (['-ss', f'{a:.3f}'] if a > 0 else []) + ['-i', src] + (['-t', f'{b - a:.3f}'] if b else []) + \
+    # +10 ms on the seek: a keyframe at 6664.1333 written as 6664.133 would seek to the one 20 s before
+    cmd = ['ffmpeg', '-y', '-loglevel', 'error'] + (['-ss', f'{a + .01:.3f}'] if a > 0 else []) + ['-i', src] + (['-frames:v', str(int(round((b - a) * 30)))] if b else []) + \
           ['-map', '0:v', '-c', 'copy', '-bsf:v', 'h264_mp4toannexb', '-f', 'mpegts', dst]
     subprocess.run(cmd, check=True)
 
