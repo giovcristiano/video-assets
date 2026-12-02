@@ -16,6 +16,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill-v4.mp4` | 1:00:41 | 167 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill-v4.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier-v4.mp4` | 1:00:43 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier-v4.mp4) |
 | 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4) |
+| 13 | Christmas Eve by the tree | `earnd-13-christmas-eve-by-the-tree-v4.mp4` | 1:00:42 | 251 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-13-christmas-eve-by-the-tree-v4.mp4) |
 
 ## sha256
 
@@ -27,6 +28,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-7-apple-pie-on-the-windowsill-v4.mp4`: `9e9fedd7b094791c8531681ffb96a081d602a18882088693b42de9274466c462` (166,677,142 bytes)
 - `earnd-8-fish-and-chips-on-the-pier-v4.mp4`: `c6ef752700bf04ca850bf71da8a1c76a870d16c0b6e13964de225468d834d2ec` (280,936,131 bytes)
 - `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4`: `a4ee63e2ddfb7631577bfe0b11570e658a557c697851b64aa12974724f159135` (190,115,929 bytes)
+- `earnd-13-christmas-eve-by-the-tree-v4.mp4`: `f167bb00908ed4858eb163f91d33585527c257d17572d852bb4e89dbc6ebb531` (250,520,224 bytes)
 
 ## Thumbnails
 
