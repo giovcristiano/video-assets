@@ -9,10 +9,12 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | # | Video | File | Length | Size | Download |
 | --- | --- | --- | --- | --- | --- |
 | 1 | Burger by the window | `earnd-1-burger-by-the-window-v8.mp4` | 1:00:41 | 393 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-1-burger-by-the-window-v8.mp4) |
+| 2 | The chef at his cart | `earnd-2-the-chef-at-his-cart-v8.mp4` | 1:00:42 | 387 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-2-the-chef-at-his-cart-v8.mp4) |
 
 ## sha256
 
 - `earnd-1-burger-by-the-window-v8.mp4`: `d757780287d85d492b5b12c89b189cd93de88e58353a9ca2e3cef0915747a920` (392,735,478 bytes)
+- `earnd-2-the-chef-at-his-cart-v8.mp4`: `95627dc0cc7844a9d4154437687326543d2ec7e63204b56ed95bac45cd61c156` (386,964,813 bytes)
 
 ## Thumbnails
 
