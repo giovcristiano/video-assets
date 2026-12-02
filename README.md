@@ -10,11 +10,13 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | --- | --- | --- | --- | --- | --- |
 | 1 | Burger by the window | `earnd-1-burger-by-the-window-v8.mp4` | 1:00:41 | 393 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-1-burger-by-the-window-v8.mp4) |
 | 2 | The chef at his cart | `earnd-2-the-chef-at-his-cart-v8.mp4` | 1:00:42 | 387 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-2-the-chef-at-his-cart-v8.mp4) |
+| 3 | Hot chocolate in the cabin | `earnd-3-hot-chocolate-in-the-cabin-v8.mp4` | 1:00:42 | 294 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v8.mp4) |
 
 ## sha256
 
 - `earnd-1-burger-by-the-window-v8.mp4`: `d757780287d85d492b5b12c89b189cd93de88e58353a9ca2e3cef0915747a920` (392,735,478 bytes)
 - `earnd-2-the-chef-at-his-cart-v8.mp4`: `95627dc0cc7844a9d4154437687326543d2ec7e63204b56ed95bac45cd61c156` (386,964,813 bytes)
+- `earnd-3-hot-chocolate-in-the-cabin-v8.mp4`: `30e2352700cf3ce3ac788ff541fcf6f0fca8a052a3383de6beab3c68ef15a403` (294,456,841 bytes)
 
 ## Thumbnails
 
