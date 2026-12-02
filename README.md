@@ -17,6 +17,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill-v4.mp4` | 1:00:41 | 167 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill-v4.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier-v4.mp4` | 1:00:43 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier-v4.mp4) |
 | 9 | The night train (3 hours, 50/10 breaks) | `earnd-9-the-night-train-3-hours-v4.mp4` | 3:00:36 | 809 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-9-the-night-train-3-hours-v4.mp4) |
+| 10 | Campfire under the stars (5 hours, 50/10 breaks) | `earnd-10-campfire-under-the-stars-5-hours-v5.mp4` | 5:00:57 | 833 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-10-campfire-under-the-stars-5-hours-v5.mp4) |
 | 11 | The library at night (7 hours, 50/10 breaks) | `earnd-11-the-library-at-night-7-hours-v4.mp4` | 7:01:17 | 1692 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-11-the-library-at-night-7-hours-v4.mp4) |
 | 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4) |
 | 13 | Christmas Eve by the tree | `earnd-13-christmas-eve-by-the-tree-v4.mp4` | 1:00:42 | 251 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-13-christmas-eve-by-the-tree-v4.mp4) |
@@ -33,6 +34,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-7-apple-pie-on-the-windowsill-v4.mp4`: `9e9fedd7b094791c8531681ffb96a081d602a18882088693b42de9274466c462` (166,677,142 bytes)
 - `earnd-8-fish-and-chips-on-the-pier-v4.mp4`: `c6ef752700bf04ca850bf71da8a1c76a870d16c0b6e13964de225468d834d2ec` (280,936,131 bytes)
 - `earnd-9-the-night-train-3-hours-v4.mp4`: `1919926fc5f1e678800f8747cb2f942679abf4ff1a8472b2c7100a30d8153274` (809,337,139 bytes)
+- `earnd-10-campfire-under-the-stars-5-hours-v5.mp4`: `aa7c58f07e33137e17c8948b4a09320c61656a6301b5880cc6b0a8680efacff6` (833,034,683 bytes)
 - `earnd-11-the-library-at-night-7-hours-v4.mp4`: `667244cab706049e606b0d11750a1232a5b5f437906e7dededde18bdd72a9f02` (1,692,359,841 bytes)
 - `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4`: `a4ee63e2ddfb7631577bfe0b11570e658a557c697851b64aa12974724f159135` (190,115,929 bytes)
 - `earnd-13-christmas-eve-by-the-tree-v4.mp4`: `f167bb00908ed4858eb163f91d33585527c257d17572d852bb4e89dbc6ebb531` (250,520,224 bytes)
