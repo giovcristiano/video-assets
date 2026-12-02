@@ -21,7 +21,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 11 | The library at night (7 hours, 50/10 breaks) | `earnd-11-the-library-at-night-7-hours-v4.mp4` | 7:01:17 | 1687 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-11-the-library-at-night-7-hours-v4.mp4) |
 | 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4) |
 | 13 | Christmas Eve by the tree | `earnd-13-christmas-eve-by-the-tree-v4.mp4` | 1:00:42 | 251 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-13-christmas-eve-by-the-tree-v4.mp4) |
-| 14 | Dumplings on the rooftop (2 hours, 50/10 breaks) | `earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4` | 2:00:27 | 306 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4) |
+| 14 | Dumplings on the rooftop (2 hours, 50/10 breaks) | `earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4` | 2:00:27 | 304 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4) |
 | 15 | Pancakes at sunrise (3 hours, 50/10 breaks) | `earnd-15-pancakes-at-sunrise-3-hours-v3.mp4` | 3:00:36 | 401 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-15-pancakes-at-sunrise-3-hours-v3.mp4) |
 | 16 | The tea house in spring (4 hours, 50/10 breaks) | `earnd-16-the-tea-house-in-spring-4-hours-v3.mp4` | 4:00:47 | 632 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-16-the-tea-house-in-spring-4-hours-v3.mp4) |
 
@@ -40,7 +40,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-11-the-library-at-night-7-hours-v4.mp4`: `58bd940f8ecda3e64a810d4da4955c6010222a85ce528e548929cffc01e97b1a` (1,686,698,740 bytes)
 - `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4`: `a4ee63e2ddfb7631577bfe0b11570e658a557c697851b64aa12974724f159135` (190,115,929 bytes)
 - `earnd-13-christmas-eve-by-the-tree-v4.mp4`: `f167bb00908ed4858eb163f91d33585527c257d17572d852bb4e89dbc6ebb531` (250,520,224 bytes)
-- `earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4`: `6d0ed10f6d0dbb550e85f0848e39dc644f9e53c860daef1fa926b03d3ac63388` (306,073,980 bytes)
+- `earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4`: `a1e7ffc4148cf95b5f76b5480517809cdee924168271d90c58ca966f5f9fdaad` (303,954,123 bytes)
 - `earnd-15-pancakes-at-sunrise-3-hours-v3.mp4`: `f5000e2a5bd4c3ad27a9f597f49e3c0c56c87d5ab16ebd40925eef5debe1959a` (401,071,280 bytes)
 - `earnd-16-the-tea-house-in-spring-4-hours-v3.mp4`: `2820cd23b168bcc19ae502cdd680348cd9b4c4de62581c1ed5bfb8cc1200a9f1` (631,790,200 bytes)
 
