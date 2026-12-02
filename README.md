@@ -13,6 +13,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 | 3 | Hot chocolate in the cabin | `earnd-3-hot-chocolate-in-the-cabin-v8.mp4` | 1:00:42 | 294 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-3-hot-chocolate-in-the-cabin-v8.mp4) |
 | 4 | Ramen in the alley | `earnd-4-ramen-in-the-alley-v8.mp4` | 1:00:40 | 398 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-4-ramen-in-the-alley-v8.mp4) |
 | 5 | Pizza from the oven | `earnd-5-pizza-from-the-oven-v8.mp4` | 1:00:42 | 298 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-5-pizza-from-the-oven-v8.mp4) |
+| 6 | Three-course dinner (3 x 50 min work + 10 min break) | `earnd-three-course-dinner-v6.mp4` | 3:00:39 | 1165 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-three-course-dinner-v6.mp4) |
 | 7 | Apple pie on the windowsill | `earnd-7-apple-pie-on-the-windowsill-v4.mp4` | 1:00:41 | 167 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-7-apple-pie-on-the-windowsill-v4.mp4) |
 | 8 | Fish and chips on the pier | `earnd-8-fish-and-chips-on-the-pier-v4.mp4` | 1:00:43 | 281 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-8-fish-and-chips-on-the-pier-v4.mp4) |
 | 12 | Cinnamon donuts at the cider farm | `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4` | 1:00:42 | 190 MB | [raw](https://github.com/giovcristiano/video-assets/raw/refs/heads/earnd-masters/earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4) |
@@ -26,6 +27,7 @@ All have the headphone mix: clean music, rain and fire soft and in the backgroun
 - `earnd-3-hot-chocolate-in-the-cabin-v8.mp4`: `30e2352700cf3ce3ac788ff541fcf6f0fca8a052a3383de6beab3c68ef15a403` (294,456,841 bytes)
 - `earnd-4-ramen-in-the-alley-v8.mp4`: `c1e4ecd3bbf302dfe5ec8c2b3f9462cc7af67baef2db21ea5d8787293567a611` (398,164,570 bytes)
 - `earnd-5-pizza-from-the-oven-v8.mp4`: `5209eee5d9db66e7359c64fe25ff61251eb6c0b744cfc1a462dedee62ea0d860` (297,807,640 bytes)
+- `earnd-three-course-dinner-v6.mp4`: `8e9a9f87279edbaf474745839ca26fe7b462c333119b946a2002c453c9910633` (1,164,930,225 bytes)
 - `earnd-7-apple-pie-on-the-windowsill-v4.mp4`: `9e9fedd7b094791c8531681ffb96a081d602a18882088693b42de9274466c462` (166,677,142 bytes)
 - `earnd-8-fish-and-chips-on-the-pier-v4.mp4`: `c6ef752700bf04ca850bf71da8a1c76a870d16c0b6e13964de225468d834d2ec` (280,936,131 bytes)
 - `earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4`: `a4ee63e2ddfb7631577bfe0b11570e658a557c697851b64aa12974724f159135` (190,115,929 bytes)
