@@ -71,6 +71,7 @@ def crop(im, cx, cy, zoom, size=(RW, RH), guard=True):
     w, h = size; iw, ih = im.size; s = max(w / iw, h / ih) * zoom; bw, bh = w / s, h / s
     x0, y0 = cx * iw - bw / 2, cy * ih - bh / 2
     if guard: x0 = min(max(0, x0), iw - bw); y0 = min(max(0, y0), ih - bh)
+    if guard or x0 < 0 or y0 < 0: bw, bh = min(bw, iw), min(bh, ih); x0 = min(max(0, x0), iw - bw); y0 = min(max(0, y0), ih - bh)
     return im.resize((int(w), int(h)), Image.Resampling.BILINEAR, box=(x0, y0, x0 + bw, y0 + bh))
 _bg = {}
 def blur_bg(im, k=.45, key=None):

@@ -8,7 +8,7 @@ import engine as E
 TW, TH = 1280, 720
 Y, WH = (255, 214, 10), (255, 255, 255)
 def ph(k): return E.photo(k)
-def crop(k, c, size): return E.crop(ph(k), c[0], c[1], c[2], size, guard=False)
+def crop(k, c, size): return E.crop(ph(k), c[0], c[1], c[2], size, guard=True)
 def din(s): return ImageFont.truetype(E.DIN, int(s * 4 / 3)) if os.path.exists(E.DIN) else E.font(E.DIN, s * 4 / 3)
 def text(d, xy, s, size, fill, anchor="ls", stroke=6):
     f = din(size); d.text((xy[0] + 6, xy[1] + 8), s, font=f, fill=(0, 0, 0, 170), anchor=anchor)
@@ -41,6 +41,6 @@ names = ["1 mohawk + HOW GOOD WAS HE", "2 116 passed Maradona", "3 520 games one
 ims = []
 for f, n in zip((t1, t2, t3, t4, t5), names):
     im = f().convert("RGB"); im.save(f"thumbs/{n}.jpg", quality=92); ims.append(im)
-s = Image.new("RGB", (TW, TH * 5 // 2 + TH // 2), (20, 20, 20))
+s = Image.new("RGB", (TW, TH * 3 // 2), (20, 20, 20))
 for i, im in enumerate(ims): s.paste(im.resize((TW // 2, TH // 2)), ((i % 2) * TW // 2, (i // 2) * TH // 2))
 s.save("thumbs/_sheet.jpg", quality=85); print("thumbs", len(ims))
