@@ -7,7 +7,7 @@ import content as C
 d = json.load(open('upload_kit/data.json'))
 d['credits'] = C.CREDITS
 d['channel_desc'] = ("Sit down, friend. You can rest now.\n\n"
- "earnd is a quiet place to slow down. Every video is one cosy pixel art scene: rain on the window, a fire in the hearth, snow outside, and something warm waiting under the lamp. The chef sets a gentle timer, checks in now and then, and when it runs out, the food is yours.\n\n"
+ "earnd is a quiet place to slow down. Every video is one cosy pixel art scene: rain on the window, a fire in the hearth, snow outside, and something warm waiting under the lamp. The chef checks in now and then, and when it's ready, the food is yours.\n\n"
  "No talking, no jump cuts, nothing that pulls you out of it. Just soft original music, quiet sounds and a place to sit for an hour, or seven.\n\n"
  "Good for resting, reading, unwinding after a long day, falling asleep, or just having something calm on.\n\n"
  "All the music is original, composed and made for earnd.\n\n"

@@ -11,22 +11,22 @@ Videos made so far (all 1920×1080, 30 fps):
 
 | # | File | Length | Scene | Sound bed | Music |
 |---|------|--------|-------|-----------|-------|
-| 1 | earnd-1-burger-by-the-window-v8.mp4 | 1:00:41 | diner counter, rainy window, burger and fries | rain on glass | chip pool (soft chords) |
-| 2 | earnd-2-the-chef-at-his-cart-v8.mp4 | 1:00:42 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool (soft chords) |
-| 3 | earnd-3-hot-chocolate-in-the-cabin-v8.mp4 | 1:00:42 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool (soft chords) |
-| 4 | earnd-4-ramen-in-the-alley-v8.mp4 | 1:00:40 | ramen stall counter, lanterns, wet alley | street rain | chip pool (soft chords) |
-| 5 | earnd-5-pizza-from-the-oven-v8.mp4 | 1:00:42 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool (soft chords) |
-| 6 | earnd-three-course-dinner-v6.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
-| 7 | earnd-7-apple-pie-on-the-windowsill-v4.mp4 | 1:00:41 | farmhouse kitchen, summer dusk, open window, fireflies, lattice apple pie | none (music only) | guitar 0 |
-| 8 | earnd-8-fish-and-chips-on-the-pier-v4.mp4 | 1:00:43 | fish-and-chip shack on a pier, moon on the harbour, drizzle | rain (soft, distant) | night 0 |
-| 9 | earnd-9-the-night-train-3-hours-v4.mp4 | 3:00:36 | dining car of a night train, snow streaming past, cinnamon rolls and tea | none | kalimba, harp, lo-fi (one per hour) |
-| 10 | earnd-10-campfire-under-the-stars-5-hours-v5.mp4 | 5:00:57 | campsite in the pines, campfire, stars, s'mores and hot chocolate | fire (background) | guitar, kalimba, harp, felt, music box |
-| 11 | earnd-11-the-library-at-night-7-hours-v4.mp4 | 7:01:17 | old library, rain on an arched window, green lamp, tea and cookies | rain (soft, distant) | felt, night, harp, lo-fi, music box, trio, felt |
-| 12 | earnd-12-cinnamon-donuts-at-the-cider-farm-v4.mp4 | 1:00:42 | orchard farm stand, autumn dusk, harvest moon, falling leaves, cinnamon donuts and hot cider | none | folk 0 (new palette) |
-| 13 | earnd-13-christmas-eve-by-the-tree-v4.mp4 | 1:00:42 | living room on Christmas Eve, snow in the window, twinkling tree, gingerbread and hot milk | none | music box 300 |
-| 14 | earnd-14-dumplings-on-the-rooftop-2-hours-v3.mp4 | 2:00:27 | rooftop terrace over a city at night, windows going on and off, steamer of dumplings and tea | none | lo-fi, night |
-| 15 | earnd-15-pancakes-at-sunrise-3-hours-v3.mp4 | 3:00:36 | lakeside cabin at sunrise (the first morning scene), misty lake, pancakes and coffee | none | felt, harp, guitar |
-| 16 | earnd-16-the-tea-house-in-spring-4-hours-v3.mp4 | 4:00:47 | wooden tea house in spring, cherry petals drifting, garden lanterns, matcha and rice dumplings | none | kalimba, folk, trio, music box |
+| 1 | earnd-1-burger-by-the-window-v9.mp4 | 1:00:41 | diner counter, rainy window, burger and fries | rain on glass | chip pool (soft chords) |
+| 2 | earnd-2-the-chef-at-his-cart-v9.mp4 | 1:00:42 | street cart, the chef grilling in the rain | rain on awning + low grill fire | chip pool (soft chords) |
+| 3 | earnd-3-hot-chocolate-in-the-cabin-v9.mp4 | 1:00:42 | log cabin, snow, mug of cocoa, fireplace | fire only, no rain | chip pool (soft chords) |
+| 4 | earnd-4-ramen-in-the-alley-v9.mp4 | 1:00:40 | ramen stall counter, lanterns, wet alley | street rain | chip pool (soft chords) |
+| 5 | earnd-5-pizza-from-the-oven-v9.mp4 | 1:00:42 | wood-fired oven, pizza on the peel | fire only, no rain | chip pool (soft chords) |
+| 6 | earnd-three-course-dinner-v7.mp4 | 3:00:39 | one restaurant table, the plate changes each hour: tomato soup, steak and fries, blueberry cheesecake and coffee | rain on glass | felt piano, then trio, then music box |
+| 7 | earnd-7-apple-pie-on-the-windowsill-v5.mp4 | 1:00:41 | farmhouse kitchen, summer dusk, open window, fireflies, lattice apple pie | none (music only) | guitar 0 |
+| 8 | earnd-8-fish-and-chips-on-the-pier-v5.mp4 | 1:00:43 | fish-and-chip shack on a pier, moon on the harbour, drizzle | rain (soft, distant) | night 0 |
+| 9 | earnd-9-the-night-train-3-hours-v5.mp4 | 3:00:36 | dining car of a night train, snow streaming past, cinnamon rolls and tea | none | kalimba, harp, lo-fi (one per hour) |
+| 10 | earnd-10-campfire-under-the-stars-5-hours-v6.mp4 | 5:00:57 | campsite in the pines, campfire, stars, s'mores and hot chocolate | fire (background) | guitar, kalimba, harp, felt, music box |
+| 11 | earnd-11-the-library-at-night-7-hours-v5.mp4 | 7:01:17 | old library, rain on an arched window, green lamp, tea and cookies | rain (soft, distant) | felt, night, harp, lo-fi, music box, trio, felt |
+| 12 | earnd-12-cinnamon-donuts-at-the-cider-farm-v5.mp4 | 1:00:42 | orchard farm stand, autumn dusk, harvest moon, falling leaves, cinnamon donuts and hot cider | none | folk 0 (new palette) |
+| 13 | earnd-13-christmas-eve-by-the-tree-v5.mp4 | 1:00:42 | living room on Christmas Eve, snow in the window, twinkling tree, gingerbread and hot milk | none | music box 300 |
+| 14 | earnd-14-dumplings-on-the-rooftop-2-hours-v4.mp4 | 2:00:27 | rooftop terrace over a city at night, windows going on and off, steamer of dumplings and tea | none | lo-fi, night |
+| 15 | earnd-15-pancakes-at-sunrise-3-hours-v4.mp4 | 3:00:36 | lakeside cabin at sunrise (the first morning scene), misty lake, pancakes and coffee | none | felt, harp, guitar |
+| 16 | earnd-16-the-tea-house-in-spring-4-hours-v4.mp4 | 4:00:47 | wooden tea house in spring, cherry petals drifting, garden lanterns, matcha and rice dumplings | none | kalimba, folk, trio, music box |
 
 Videos 7-11 were made on 24 Nov 2026 while Gio was away ("create 5 more, you choose the theme, the style, the music... go for a combination of 1 hour, 3 hours, 5 hours & 7 hours, start with the least ones first... NEW music every time"). They keep the approved format exactly; what changed is the place, the reward, the effects and the music. Videos 12-16 were made on 24-25 Nov 2026 the same way ("Make another 5 of your choice, you genuinely choose everything... as long as you're on brand"): one per season plus Christmas, lengths 1, 1, 2, 3 and 4 hours, all music only, settings in `scenes3.py`.
 
@@ -38,6 +38,15 @@ Follow every rule here unless Gio says otherwise in the chat. He got to this for
 
 
 
+
+## No timer on screen, warmer colours (since 3 Dec 2026, every video)
+
+Gio: "the timer pressures the viewer" (Quest & Rest has none) and "bump the saturation up". So there is no countdown and no corner label at all, and every frame has `eq=saturation=1.35`.
+- **How it's built (`notimer.py <key>`):** outside the chef and the eating, a video is one seamless 24 s loop. Draw it once (15 fps, each frame twice, saturation on), then repeat it by stream copy. Draw only the stretches around the chef boxes, the eating and the dinner's course changes, widened to whole 24 s loops so every copy lines up in phase. About 3 minutes for an hour video; long videos are mostly the sound rebuild. Each output is checked frame for frame and against the old sound, and decoded end to end.
+- **The chef never counts minutes now:** "Your burger's on its way. No rush.", "More tea soon.", "Stretch out a little." (restvibe.py). Chapters keep their times; the kit's hour chapters are "The chef says hello", "60 quiet minutes", "The chef checks in", "Dinner's up. It's yours."
+- **New videos:** build them this way from the start (no `timer_vf`, saturation in the encode). The old `hourly.py` / `session.py` body renders with a timer are history.
+- **GitHub:** the old `video-assets` repo ran out of Git LFS budget on 3 Dec 2026 (every pushed version counts, even after git rm). Gio is setting up a new repo; upload only final versions there.
+
 ## The rest vibe (since 3 Dec 2026, every video)
 
 Gio: "The vibe is no longer study/work then eat, it's relax, rest, quiet, chill." And for retention: no "earnd" title card, the chef starts straight away.
@@ -45,7 +54,7 @@ Gio: "The vibe is no longer study/work then eat, it's relax, rest, quiet, chill.
 - **No title card:** `restvibe.patch(obj, key)` removes the blur-in and the "earnd" card and brings the chef in at 0.5 s (not 0: the music duck starts half a second before him). Every other box keeps its exact in and out times, and new lines are typed inside the old window, so the timer, chapters, breaks and eating never move.
 - **Into the masters:** `python3 restfin.py <key|dinner>` redraws only the chef stretches and the eating after them (keyframe to keyframe), stream-copies the rest, and rebuilds the sound with the engine (same music; checked: correlation 1.0 outside the chef stretches). Sources: `rest_sources.json`.
 - **Two traps found on the long videos (fixed in restfin.py, keep it that way):** (1) cut only on keyframes the file's index marks (`kfc`, packet flag K). Files stitched before have extra decoder keyframes that the index doesn't mark; cutting on one makes the copy jump back to the previous marked keyframe and repeat up to a minute. Every output is checked frame for frame against the old file (`nframes`). (2) Some palettes (kalimba, harp, night, music box) no longer render bit-identical to the old masters, so long videos keep their OLD soundtrack and only the chef stretches take the new sound (`splice.py`, 0.4 s crossfades). Checked: correlation 1.0 with the old sound outside the chef.
-- **Corner labels unchanged** (READY IN, BREAK, ALL YOURS): they are on every frame, so changing them means re-rendering the whole picture. Do it together with Gio's saturation idea if he goes ahead (re-render from the engine with the new labels and `eq=saturation=1.35`; about 13 hours on the cloud box, much less on his Mac). He said: do NOT re-encode every frame without asking.
+- **Corner labels and timer:** gone since the no-timer pass (see above). Gio said: do NOT re-encode every frame without asking; the loop-copy method avoids that.
 - **Upload kit:** the REST VIBE block in `content.py` rewrites hooks (the chef's first two lines), HOW IT WORKS (press play, sit back and rest), ABOUT, chapters ("The chef says hello", "60 quiet minutes"), tags (relaxing, sleep, cozy; no study or pomodoro), hashtags `#relaxing #cozy #pixelart`, pinned questions (how was your day), and titles: A = "N Hour Cozy Ambience <emoji> Relax, Rest and Sleep | <sounds> | <food> at the End", B = a Quest & Rest style line ("The pie is cooling... take your time"), C = "<scene> <emoji> N Hours of Calm Music for Sleep, Rest and Reading".
 - **Channel:** banners `banner_r1_diner` .. `banner_r4_campfire` (taglines "Sit down. Rest a while.", "Rest now. Dinner's on me.", "Slow down. Stay a while.", "Rest. The food's on me."). Description opens "Sit down, friend. You can rest now."
 - Reference channel: Quest & Rest (@questnrest): second-person, ellipsis titles, homepage traffic. earnd is the same idea with food.

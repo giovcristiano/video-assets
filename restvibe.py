@@ -1,4 +1,5 @@
-"""earnd, rest vibe (Gio, 2 Dec 2026): "The vibe is no longer study/work then eat, it's relax, rest, quiet, chill."
+"""earnd, rest vibe (3 Dec 2026: no timer on screen, so the chef never counts minutes: "on its way", "soon", "no rush")
+ (Gio, 2 Dec 2026): "The vibe is no longer study/work then eat, it's relax, rest, quiet, chill."
 New words for every line the chef types, no 'earnd' title card, and the chef starts at 0:00.
 Every timing is frozen to the original video: each box comes in and leaves exactly when it did, the timer, chapters, breaks
 and eating scenes don't move. New lines are typed inside the old window (faster if they are longer).
@@ -9,80 +10,80 @@ import hourly as HH, session as SE, courses3h as C3
 from simple import W, H, v3, v7
 
 LIKE = "Like and subscribe. I'll save you a seat."
-HALF = ['Halfway, friend. No rush at all.', 'Just 30 more minutes. Stay cosy.']
+HALF = ['Still here, friend? Good.', 'Nearly ready. Stay cosy.']
 END1 = 'There we go, friend. You earnd a rest.'
 
 HOUR = {   # intro (3 lines), end line 2 (the reward)
-    'burger': (['Sit down, friend. Get out of the rain.', 'Nothing to do now. Just rest.', "Burger's ready in 60 minutes."], 'Go on. This burger is yours.'),
-    'cart': (['Evening, friend. Pull up a stool.', "Relax. I'll fire up the grill.", "Your burger's ready in 60 minutes."], 'Go on. This burger is yours.'),
-    'cocoa': (['Cold out there. Come in, warm up.', 'Sit by the fire. Take it slow.', "Cocoa's ready in 60 minutes."], 'Go on. This hot chocolate is yours.'),
-    'ramen': (['Long day? Sit down, friend.', 'Let the rain do the talking.', "Your bowl's ready in 60 minutes."], 'Go on. This bowl is yours.'),
-    'pizza': (['Evening, friend. Feel that fire?', 'Sit back. Nothing to rush.', 'Out of the oven in 60 minutes.'], 'Go on. This pizza is yours.'),
-    'pie': (["Evening, friend. The pie's still hot.", 'Sit by the window. Watch the fireflies.', "It's yours in 60 minutes."], 'Go on. This pie is yours.'),
-    'harbour': (['Bit of drizzle, friend. Pull up a stool.', 'Listen to the water. Take it easy.', "Supper's ready in 60 minutes."], 'Go on. Fish and chips, all yours.'),
-    'cider': (["Evening, friend. The cider's hot.", 'Watch the leaves fall for a while.', 'Donuts are ready in 60 minutes.'], 'Go on. Donuts and cider, all yours.'),
-    'xmas': (["Christmas Eve, friend. Snow's falling.", 'Put your feet up. You made it.', 'Cookies are ready in 60 minutes.'], 'Go on. The gingerbread is yours.'),
+    'burger': (['Sit down, friend. Get out of the rain.', 'Nothing to do now. Just rest.', "Your burger's on its way. No rush."], 'Go on. This burger is yours.'),
+    'cart': (['Evening, friend. Pull up a stool.', "Relax. I'll fire up the grill.", "Burger's on the grill. No rush."], 'Go on. This burger is yours.'),
+    'cocoa': (['Cold out there. Come in, warm up.', 'Sit by the fire. Take it slow.', "Cocoa's on its way. No rush."], 'Go on. This hot chocolate is yours.'),
+    'ramen': (['Long day? Sit down, friend.', 'Let the rain do the talking.', "Your bowl's on its way. No rush."], 'Go on. This bowl is yours.'),
+    'pizza': (['Evening, friend. Feel that fire?', 'Sit back. Nothing to do.', "Pizza's in the oven. No rush."], 'Go on. This pizza is yours.'),
+    'pie': (["Evening, friend. The pie's still hot.", 'Sit by the window. Watch the fireflies.', "It's yours when it cools. No rush."], 'Go on. This pie is yours.'),
+    'harbour': (['Bit of drizzle, friend. Pull up a stool.', 'Listen to the water. Take it easy.', "Supper's on its way. No rush."], 'Go on. Fish and chips, all yours.'),
+    'cider': (["Evening, friend. The cider's hot.", 'Watch the leaves fall for a while.', 'Donuts are on their way. No rush.'], 'Go on. Donuts and cider, all yours.'),
+    'xmas': (["Christmas Eve, friend. Snow's falling.", 'Put your feet up. You made it.', 'Cookies are in the oven. No rush.'], 'Go on. The gingerbread is yours.'),
 }
 
 SESS = {   # start[k], done[k] for every hour
     'train': (
-        [['All aboard, friend. Three hours tonight.', 'Sit back. Tea at every stop.', 'First stop in 50 minutes.'],
-         ['Doors are closing. Settle back in.', 'Next stop in 50 minutes.'],
-         ['Last stretch, friend. Nearly there.', 'We arrive in 50 minutes.']],
-        [['First stop, friend. Tea time.', 'Pour a cup. We leave in ten.'],
-         ['Second stop. Stretch your legs.', 'We leave in ten minutes.'],
+        [['All aboard, friend. Three hours tonight.', 'Sit back. Tea at every stop.', 'First stop soon.'],
+         ['Doors are closing. Settle back in.', 'Next stop soon.'],
+         ['Last stretch, friend. Nearly there.', 'We arrive soon.']],
+        [['First stop, friend. Tea time.', 'Pour a cup. No rush.'],
+         ['Second stop. Stretch your legs.', 'We leave soon.'],
          ["We've arrived, friend. You earnd a rest.", 'The cinnamon rolls are yours.', LIKE]]),
     'campfire': (
-        [['Five hours under the stars, friend.', 'Nothing to do. Just sit by the fire.', 'More wood in 50 minutes.'],
-         ['Back by the fire, friend.', 'More wood in 50 minutes.'],
-         ['New log on. Get comfy.', 'More wood in 50 minutes.'],
-         ['Stars are out. Just watch them.', 'More wood in 50 minutes.'],
-         ['Last hour, friend. Stay cosy.', "The s'mores are ready in 50 minutes."]],
+        [['Five hours under the stars, friend.', 'Nothing to do. Just sit by the fire.', 'More wood soon.'],
+         ['Back by the fire, friend.', 'More wood soon.'],
+         ['New log on. Get comfy.', 'More wood soon.'],
+         ['Stars are out. Just watch them.', 'More wood soon.'],
+         ['Last hour, friend. Stay cosy.', "The s'mores are coming soon."]],
         [['One hour by the fire, friend.', "Have a treat. I'll add a log."],
-         ["Two hours. The fire's still going.", 'Stretch out. Ten minutes.'],
+         ["Two hours. The fire's still going.", 'Stretch out a little.'],
          ['Three hours, friend. Look at those stars.', 'Have some water. No rush.'],
-         ['Four hours. One more to go.', 'Close your eyes. Ten minutes.'],
+         ['Four hours. One more to go.', 'Close your eyes a while.'],
          ["That's the night, friend. You earnd a rest.", "Five hours. The s'mores are yours.", LIKE]]),
     'library': (
-        [['Seven hours, friend. A long, quiet night.', "Nothing to do but rest. Tea's on me.", 'First tea in 50 minutes.'],
-         ['Back by the window, friend.', 'Next tea in 50 minutes.'],
-         ['Quiet in here. Just listen.', 'Next tea in 50 minutes.'],
-         ['Halfway through the night, friend.', 'Next tea in 50 minutes.'],
-         ['Fresh pot of tea. Settle in.', 'Next tea in 50 minutes.'],
-         ['Nearly morning, friend.', 'Next tea in 50 minutes.'],
-         ['Last hour, friend. Stay cosy.', 'Tea and cookies in 50 minutes.']],
+        [['Seven hours, friend. A long, quiet night.', "Nothing to do but rest. Tea's on me.", 'First tea soon.'],
+         ['Back by the window, friend.', 'More tea soon.'],
+         ['Quiet in here. Just listen.', 'More tea soon.'],
+         ['Halfway through the night, friend.', 'More tea soon.'],
+         ['Fresh pot of tea. Settle in.', 'More tea soon.'],
+         ['Nearly morning, friend.', 'More tea soon.'],
+         ['Last hour, friend. Stay cosy.', 'Tea and cookies soon.']],
         [['One hour in. Comfy, friend?', 'Have a cookie. Take your time.'],
-         ["Two hours. The rain's still going.", 'Stretch out. Ten minutes.'],
+         ["Two hours. The rain's still going.", 'Stretch out a little.'],
          ['Three hours, friend. Nice and slow.', 'Refill your tea. No rush.'],
-         ['Four hours. Listen to that rain.', 'Rest your eyes. Ten minutes.'],
+         ['Four hours. Listen to that rain.', 'Rest your eyes a while.'],
          ['Five hours, friend. Still with me?', 'Have a cookie. Take a breath.'],
          ['Six hours. One more, friend.', 'Another cookie. You earnd it.'],
          ["That's the night, friend. You earnd a rest.", 'Seven hours. The tea and cookies are yours.', LIKE]]),
     'rooftop': (
-        [['Evening, friend. Two quiet hours up here.', 'Watch the city. Dumplings after.', 'First tea in 50 minutes.'],
-         ["Still here, friend. City's still awake.", 'Dumplings in 50 minutes.']],
+        [['Evening, friend. Two quiet hours up here.', 'Watch the city. Dumplings after.', 'First tea soon.'],
+         ["Still here, friend. City's still awake.", 'Dumplings soon.']],
         [['One hour up here, friend.', 'Pour some tea. Take your time.'],
          ["That's it, friend. You earnd a rest.", 'Two hours. The dumplings are yours.', LIKE]]),
     'pancakes': (
-        [["Morning, friend. Sun's just up.", 'No rush today. Pancakes later.', 'First coffee in 50 minutes.'],
-         ["Mist's lifting, friend. Stay cosy.", 'Next coffee in 50 minutes.'],
-         ['Last hour, friend. Slow morning.', 'Pancakes in 50 minutes.']],
+        [["Morning, friend. Sun's just up.", 'No rush today. Pancakes later.', 'First coffee soon.'],
+         ["Mist's lifting, friend. Stay cosy.", 'More coffee soon.'],
+         ['Last hour, friend. Slow morning.', 'Pancakes soon.']],
         [['One hour in. Good morning, friend.', 'Have some coffee. Take it slow.'],
-         ['Two hours, friend. Look at that lake.', 'Stretch out. Ten minutes.'],
+         ['Two hours, friend. Look at that lake.', 'Stretch out a little.'],
          ["That's the morning, friend. You earnd it.", 'Three hours. The pancakes are yours.', LIKE]]),
     'teahouse': (
-        [['Evening, friend. The blossoms are out.', 'Four quiet hours. Tea at every break.', 'First pot in 50 minutes.'],
-         ['Back in the garden, friend.', 'Next pot in 50 minutes.'],
-         ['Petals on the pond. Just watch.', 'Next pot in 50 minutes.'],
-         ['Last hour, friend. Stay a while.', 'Matcha and sweets in 50 minutes.']],
+        [['Evening, friend. The blossoms are out.', 'Four quiet hours. Tea at every break.', 'First pot soon.'],
+         ['Back in the garden, friend.', 'Another pot soon.'],
+         ['Petals on the pond. Just watch.', 'Another pot soon.'],
+         ['Last hour, friend. Stay a while.', 'Matcha and sweets soon.']],
         [['One hour in. Peaceful, friend?', 'Pour some tea. No rush.'],
-         ['Two hours, friend. Halfway there.', 'Watch the petals. Ten minutes.'],
-         ['Three hours. One more to go.', 'Rest your eyes. Ten minutes.'],
+         ['Two hours, friend. Still peaceful?', 'Watch the petals fall.'],
+         ['Three hours. One more to go.', 'Rest your eyes a while.'],
          ["That's the evening, friend. You earnd it.", 'Four hours. Matcha and sweets, all yours.', LIKE]]),
     'dinner': (
-        [['Three courses tonight, friend.', 'Sit back. Soup comes first.', "Starter's ready in 50 minutes."],
-         ['That was lovely, friend. Settle in.', "The main's ready in 50 minutes."],
-         ['Last course, friend. No rush.', "Dessert's ready in 50 minutes."]],
+        [['Three courses tonight, friend.', 'Sit back. Soup comes first.', "Starter's on its way."],
+         ['That was lovely, friend. Settle in.', "The main's on its way."],
+         ['Last course, friend. No rush.', "Dessert's on its way."]],
         [["Starter's up, friend. Enjoy.", 'Take your time. The main is next.'],
          ["Main's up. Eat slow.", 'Dessert is last. No rush.'],
          ["That's dinner, friend. You earnd it.", 'Enjoy it. Stay as long as you like.', LIKE]]),
