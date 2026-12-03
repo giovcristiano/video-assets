@@ -1,0 +1,174 @@
+<!doctype html><html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}canvas{display:block}</style></head><body><canvas id="out"></canvas><script type="module">
+// The Transurfer, doodle-explainer test (Video 2 cold open, 0:00 to 1:01).
+// One recurring character ("Trav": cream head, teal hoodie) acts out every line. Hand-drawn ink lines that "boil" 12 times a second,
+// flat colour, a locked camera, a new picture every 3 to 6 seconds, real photo for the real person. No on-screen words.
+import { cl, lerp, TAU, E, uu, pop, win, setup, expose } from '/f5.js';
+const S = setup([]); await S.ready; const c = S.c, sc = S.sc;
+const ev = new Image(); ev.src = '/doodle/everett.jpg'; await ev.decode();
+const INK = '#26222e', PAPER = '#f3ead8', NAVY = '#1c2142', CREAM = '#f6eedd', TEAL = '#2bb3a3', CORAL = '#ff6b5b', GOLD = '#f6c453', VIOL = '#8d6fe0', SKIN = '#fbf4e6', CHALK = '#e9efe6', BOARD = '#2f4a3f';
+let B = 0, T = 0; // boil step, time
+const h = (a, b, c2) => { const x = Math.sin(a * 127.1 + b * 311.7 + c2 * 74.7) * 43758.5453; return x - Math.floor(x); };
+// ---------- line primitives
+function spl(P, n = 8, closed = false) { const out = [], N = P.length; const g = i => closed ? P[(i + N) % N] : P[Math.max(0, Math.min(N - 1, i))]; const M = closed ? N : N - 1; for (let i = 0; i < M; i++) { const p0 = g(i - 1), p1 = g(i), p2 = g(i + 1), p3 = g(i + 2); for (let k = 0; k < n; k++) { const t = k / n, t2 = t * t, t3 = t2 * t; out.push([.5 * (2 * p1[0] + (-p0[0] + p2[0]) * t + (2 * p0[0] - 5 * p1[0] + 4 * p2[0] - p3[0]) * t2 + (-p0[0] + 3 * p1[0] - 3 * p2[0] + p3[0]) * t3), .5 * (2 * p1[1] + (-p0[1] + p2[1]) * t + (2 * p0[1] - 5 * p1[1] + 4 * p2[1] - p3[1]) * t2 + (-p0[1] + 3 * p1[1] - 3 * p2[1] + p3[1]) * t3)]); } } if (!closed) out.push(P[N - 1]); return out; }
+const circ = (x, y, r, ry = r, n = 30, a0 = 0) => Array.from({ length: n }, (_, i) => [x + r * Math.cos(a0 + i / n * TAU), y + ry * Math.sin(a0 + i / n * TAU)]);
+const rrect = (x, y, w, hh, r) => { const P = [], q = 5; for (const [cx, cy, a] of [[x + w - r, y + r, -Math.PI / 2], [x + w - r, y + hh - r, 0], [x + r, y + hh - r, Math.PI / 2], [x + r, y + r, Math.PI]]) for (let k = 0; k <= q; k++) P.push([cx + r * Math.cos(a + k / q * Math.PI / 2), cy + r * Math.sin(a + k / q * Math.PI / 2)]); return P; };
+function jit(P, amp, seed) { return P.map(([x, y], i) => [x + (h(i, B, seed) - .5) * 2 * amp, y + (h(i + 99, B, seed) - .5) * 2 * amp]); }
+// stroke a polyline with draw-on progress u (0..1)
+function ln(P, o = {}) { const u = o.u ?? 1; if (u <= 0 || P.length < 2) return; const Q = jit(P, o.amp ?? 1.5, o.seed ?? P.length); let L = 0; const d = [0]; for (let i = 1; i < Q.length; i++) { L += Math.hypot(Q[i][0] - Q[i - 1][0], Q[i][1] - Q[i - 1][1]); d.push(L); } const lim = L * cl(u); c.save(); c.globalAlpha *= o.a ?? 1; c.strokeStyle = o.col ?? INK; c.lineWidth = o.w ?? 6; c.lineCap = 'round'; c.lineJoin = 'round'; c.beginPath(); c.moveTo(Q[0][0], Q[0][1]); for (let i = 1; i < Q.length; i++) { if (d[i] <= lim) c.lineTo(Q[i][0], Q[i][1]); else { const k = (lim - d[i - 1]) / (d[i] - d[i - 1]); c.lineTo(lerp(Q[i - 1][0], Q[i][0], k), lerp(Q[i - 1][1], Q[i][1], k)); break; } } if (o.closed && u >= 1) c.closePath(); c.stroke(); c.restore(); }
+function sh(P, o = {}) { const Q = jit(P, o.amp ?? 1.5, o.seed ?? P.length + 7); c.save(); c.globalAlpha *= o.a ?? 1; if (o.fill) { c.fillStyle = o.fill; c.beginPath(); c.moveTo(Q[0][0], Q[0][1]); for (const q of Q) c.lineTo(q[0], q[1]); c.closePath(); c.fill(); } c.restore(); if (o.stroke !== false) ln([...P, P[0]], { ...o, seed: o.seed ?? P.length + 7 }); }
+const dot = (x, y, r, col = INK, a = 1) => { c.save(); c.globalAlpha *= a; c.fillStyle = col; c.beginPath(); c.arc(x + (h(x, B, 3) - .5) * 1.2, y + (h(y, B, 4) - .5) * 1.2, r, 0, TAU); c.fill(); c.restore(); };
+const glow = (x, y, r, col, a) => { if (a <= 0) return; c.save(); c.globalAlpha *= a; const g = c.createRadialGradient(x, y, 0, x, y, r); g.addColorStop(0, col); g.addColorStop(1, 'rgba(0,0,0,0)'); c.fillStyle = g; c.fillRect(x - r, y - r, 2 * r, 2 * r); c.restore(); };
+// ---------- backgrounds
+const GR = document.createElement('canvas'); GR.width = GR.height = 512; { const g = GR.getContext('2d'), d = g.createImageData(512, 512); for (let i = 0; i < d.data.length; i += 4) { const v = Math.random() * 255; d.data[i] = d.data[i + 1] = d.data[i + 2] = v; d.data[i + 3] = 255; } g.putImageData(d, 0, 0); }
+function grain(a) { c.save(); c.globalAlpha = a; c.globalCompositeOperation = 'overlay'; for (let x = 0; x < 1920; x += 512) for (let y = 0; y < 1080; y += 512) c.drawImage(GR, x, y); c.restore(); }
+function paper(col = PAPER) { c.fillStyle = col; c.fillRect(0, 0, 1920, 1080); grain(.05); }
+const STARS = Array.from({ length: 140 }, (_, i) => [h(i, 1, 1) * 1920, h(i, 2, 1) * 1080, 1 + h(i, 3, 1) * 2.6, h(i, 4, 1) * TAU]);
+function space() { c.fillStyle = NAVY; c.fillRect(0, 0, 1920, 1080); for (const [x, y, r, p] of STARS) { const tw = .55 + .45 * Math.sin(T * 1.7 + p * 3); if (r > 3) { ln([[x - 9, y], [x + 9, y]], { col: CREAM, w: 2.5, a: tw, amp: .6 }); ln([[x, y - 9], [x, y + 9]], { col: CREAM, w: 2.5, a: tw, amp: .6 }); } else dot(x, y, r, CREAM, .35 + .5 * tw); } grain(.06); }
+// ---------- the character
+// pose: {x, y (feet), s, f (facing -1/0/1 tilt), armL:[a,e], armR:[a,e], legs:'stand'|'walk'|'sit'|'cross', ph (walk phase), mood, look:[dx,dy], head (tilt), body col, hair, glasses, lift (body raise)}
+function face(x, y, r, o) { const m = o.mood || 'neutral', [lx, ly] = o.look || [0, 0], blink = (T + (o.bseed || 0)) % 3.7 < .12; const ex = r * .36, ey = -r * .05;
+  for (const sd of [-1, 1]) { const cx = x + sd * ex + lx * r * .1, cy = y + ey + ly * r * .08;
+    if (m === 'happy') { ln(spl([[cx - r * .16, cy + r * .04], [cx, cy - r * .12], [cx + r * .16, cy + r * .04]], 4), { w: 5 }); continue; }
+    const big = m === 'shock' ? 1.25 : 1, eh = blink ? .04 : (m === 'bored' ? .5 : 1);
+    sh(circ(cx, cy, r * .19 * big, r * .25 * big * eh, 20), { fill: '#fff', w: 4.5 });
+    if (!blink) dot(cx + lx * r * .07, cy + r * .03 * (m === 'bored' ? 1.2 : 0) + ly * r * .07, r * (m === 'shock' ? .06 : .1), INK);
+    if (m === 'bored') ln([[cx - r * .21, cy - r * .02], [cx + r * .21, cy - r * .02]], { w: 5 });
+    if (m === 'angry') ln([[cx + sd * r * .28, cy - r * .42], [cx - sd * r * .02, cy - r * .2]], { w: 8 });
+    if (m === 'curious' && sd > 0) ln(spl([[cx - r * .2, cy - r * .34], [cx, cy - r * .44], [cx + r * .2, cy - r * .36]], 4), { w: 5 });
+    if (m === 'sweat' ) ln([[cx - r * .2, cy - r * .32 + sd * r * .04], [cx + r * .2, cy - r * .32 - sd * r * .04]], { w: 5 }); }
+  const my = y + r * .48 + ly * r * .05, mx = x + lx * r * .1;
+  if (m === 'shock') sh(circ(mx, my, r * .1, r * .14, 14), { fill: INK, w: 4 });
+  else if (m === 'happy') sh(spl([[mx - r * .28, my - r * .06], [mx, my + r * .2], [mx + r * .28, my - r * .06]], 5).concat([[mx, my - r * .02]]), { fill: '#8f2d3a', w: 5 });
+  else if (m === 'angry') ln([[mx - r * .2, my + r * .06], [mx - r * .07, my - r * .03], [mx + r * .07, my + r * .06], [mx + r * .2, my - r * .03]], { w: 5 });
+  else if (m === 'bored' || m === 'sweat') ln([[mx - r * .15, my], [mx + r * .15, my + r * .02]], { w: 5 });
+  else if (m === 'o') sh(circ(mx, my, r * .07, r * .09, 12), { fill: INK, w: 3 });
+  else ln(spl([[mx - r * .16, my - r * .02], [mx, my + r * .07], [mx + r * .16, my - r * .02]], 4), { w: 5 });
+  if (m === 'sweat') { const k = (T * .8) % 1; sh(spl([[x + r * .78, y - r * .3 + k * 30], [x + r * .7, y - r * .08 + k * 30], [x + r * .86, y - r * .08 + k * 30]], 4, true), { fill: '#bfe6ff', w: 3.5, a: 1 - k }); } }
+function trav(o) { const s = o.s ?? 1, x = o.x, y = o.y - (o.lift || 0), col = o.col || TEAL; c.save(); c.translate(x, y); c.scale(s, s);
+  const hipY = -112, shY = -214, legs = o.legs || 'stand', ph = o.ph || 0;
+  // legs
+  const leg = (sd, a, kneeBend) => { const hx = sd * 20, k = [hx + Math.sin(a) * 56, hipY + Math.cos(a) * 56], fa = a - kneeBend * sd * 0, f2 = [k[0] + Math.sin(a + kneeBend) * 56, k[1] + Math.cos(a + kneeBend) * 56]; ln([[hx, hipY], k, f2], { w: 7, seed: 10 + sd }); ln([[f2[0] - 2, f2[1]], [f2[0] + 16 * (o.f || sd * .6), f2[1]]], { w: 8, seed: 12 + sd }); };
+  if (legs === 'stand') { leg(-1, .12, -.06); leg(1, -.12, .06); }
+  else if (legs === 'walk') { const a = Math.sin(ph) * .5; leg(-1, a, Math.max(0, -Math.sin(ph)) * .5); leg(1, -a, Math.max(0, Math.sin(ph)) * .5); }
+  else if (legs === 'sit') { for (const sd of [-1, 1]) { ln([[sd * 20, hipY], [sd * 34, hipY + 6], [sd * 38, hipY + 70]], { w: 7, seed: 14 + sd }); ln([[sd * 38 - 2, hipY + 70], [sd * 38 + sd * 16, hipY + 70]], { w: 8, seed: 16 + sd }); } }
+  else if (legs === 'cross') { ln(spl([[-70, hipY + 18], [-30, hipY + 34], [20, hipY + 24], [64, hipY + 10]], 5), { w: 7, seed: 18 }); ln(spl([[70, hipY + 18], [30, hipY + 36], [-20, hipY + 26], [-64, hipY + 10]], 5), { w: 7, seed: 19 }); }
+  // body (hoodie)
+  const bw = 46; sh([[-bw, hipY + 4], [-bw + 6, shY + 18], [-28, shY], [28, shY], [bw - 6, shY + 18], [bw, hipY + 4]], { fill: col, w: 6, seed: 20 });
+  if (o.coat) ln([[0, shY + 8], [0, hipY]], { w: 4, seed: 21 });
+  // arms
+  const arm = (sd, [a, e]) => { const sx = sd * 34, sy = shY + 14, el = [sx + sd * Math.sin(a) * 56, sy + Math.cos(a) * 56], hd = [el[0] + sd * Math.sin(a + e) * 54, el[1] + Math.cos(a + e) * 54]; ln([[sx, sy], el, hd], { w: 7, seed: 30 + sd }); dot(hd[0], hd[1], 7.5, INK); return hd; };
+  const hL = arm(-1, o.armL || [.2, .1]), hR = arm(1, o.armR || [.2, .1]);
+  // head
+  const hx = (o.head || 0) * 20, hy = shY - 60 + (o.headY || 0); c.save(); c.translate(hx, hy); c.rotate((o.head || 0) * .25);
+  sh(circ(0, 0, 60, 58, 32), { fill: o.skin || SKIN, w: 6, seed: 40 });
+  if (o.hair === 'messy') ln(spl([[-52, -20], [-40, -52], [-14, -46], [4, -66], [22, -48], [48, -54], [54, -18]], 4), { w: 7, seed: 41 });
+  if (o.hair === 'flat') sh([[-58, -12], [-50, -48], [0, -64], [50, -48], [58, -12], [20, -36], [-20, -36]], { fill: INK, w: 4, seed: 42 });
+  if (o.hair === 'bun') { sh(circ(0, -70, 20, 18, 16), { fill: '#6b3f2a', w: 5 }); sh([[-58, -8], [-46, -46], [0, -60], [46, -46], [58, -8], [0, -40]], { fill: '#6b3f2a', w: 4 }); }
+  if (o.hair === 'bald') ln(spl([[-58, 4], [-62, -14], [-54, -24]], 4), { w: 5 });
+  face(0, 0, 60, o); if (o.glasses) { for (const sd of [-1, 1]) sh(circ(sd * 22, -3, 17, 15, 16), { w: 4 }); ln([[-6, -4], [6, -4]], { w: 4 }); }
+  c.restore(); c.restore(); return { hL: [x + hL[0] * s, y + hL[1] * s], hR: [x + hR[0] * s, y + hR[1] * s], head: [x + hx * s, y + hy * s] }; }
+// ---------- props
+function phone(x, y, w, hh, rot, scrollFn) { c.save(); c.translate(x, y); c.rotate(rot); sh(rrect(-w / 2, -hh / 2, w, hh, 14), { fill: '#2a2838', w: 5 }); c.save(); c.beginPath(); c.rect(-w / 2 + 9, -hh / 2 + 14, w - 18, hh - 28); c.clip(); c.fillStyle = '#eef6ff'; c.fillRect(-w / 2, -hh / 2, w, hh); scrollFn && scrollFn(-w / 2 + 9, -hh / 2 + 14, w - 18, hh - 28); c.restore(); c.restore(); }
+function laptopBack(x, y, w, open = 1, lit = 0) { sh([[x - w / 2, y], [x + w / 2, y], [x + w / 2 - 8, y - w * .62 * open], [x - w / 2 + 8, y - w * .62 * open]], { fill: '#b9bfcc', w: 6 }); dot(x, y - w * .3 * open, 10, '#fff', .8); glow(x, y - w * .62, w * .9, 'rgba(140,220,255,.55)', lit); }
+function desk(y, x0 = 380, x1 = 1540) { sh([[x0, y], [x1, y], [x1, y + 26], [x0, y + 26]], { fill: '#c98b5c', w: 6 }); ln([[x0 + 40, y + 26], [x0 + 40, 1080]], { w: 7 }); ln([[x1 - 40, y + 26], [x1 - 40, 1080]], { w: 7 }); }
+function cross(x, y, sz, u) { ln([[x - sz, y - sz * .9], [x + sz * .95, y + sz]], { col: '#e0342f', w: 22, u: cl(u * 2), amp: 3, seed: 501 }); ln([[x + sz, y - sz], [x - sz * .9, y + sz * .9]], { col: '#e0342f', w: 22, u: cl(u * 2 - 1), amp: 3, seed: 502 }); }
+function bubbleWorld(x, y, r, a, inner) { if (a <= 0) return; c.save(); c.globalAlpha *= a; c.save(); c.beginPath(); c.arc(x, y, r, 0, TAU); c.clip(); inner(); c.restore(); sh(circ(x, y, r, r, 48), { w: 7, col: CREAM, fill: null }); ln(spl([[x - r * .62, y - r * .3], [x - r * .5, y - r * .55], [x - r * .28, y - r * .68]], 5), { col: '#fff', w: 8, a: .8 }); c.restore(); }
+function star4(x, y, r, col, a) { if (a <= 0) return; c.save(); c.globalAlpha *= a; c.fillStyle = col; c.beginPath(); for (let i = 0; i < 8; i++) { const rr = i % 2 ? r * .3 : r, ang = i / 8 * TAU - Math.PI / 2; c.lineTo(x + rr * Math.cos(ang), y + rr * Math.sin(ang)); } c.closePath(); c.fill(); c.restore(); }
+function galaxy(x, y, r, a, rot = T * .25) { for (let arm = 0; arm < 2; arm++) { const P = []; for (let k = 0; k < 30; k++) { const u = k / 29, ang = rot + arm * Math.PI + u * 4.2; P.push([x + Math.cos(ang) * r * u, y + Math.sin(ang) * r * u * .55]); } ln(P, { col: arm ? VIOL : TEAL, w: 9, a, amp: 1.2, seed: 60 + arm }); } glow(x, y, r * .6, 'rgba(255,240,200,.8)', a * .8); dot(x, y, 7, '#fff', a); }
+// ---------- scenes. Each: [start, fn(t, lt)]
+const SC = [
+ // 1. somewhere out there, a version of you who never clicked
+ [0, (t, lt) => { space(); galaxy(1560, 220, 170, .8); galaxy(300, 860, 110, .55, -T * .2);
+   const a = pop(t, 2.0, .5); bubbleWorld(960, 560, 480 * Math.min(1, a), cl(a * 2), () => { paper('#f0dcc3'); sh([[560, 800], [1360, 800], [1360, 920], [560, 920]], { fill: CORAL, w: 6 }); sh(rrect(580, 660, 760, 160, 46), { fill: '#ff8a7a', w: 6 });
+     const r = trav({ x: 880, y: 880, s: 1.25, legs: 'sit', mood: 'bored', head: .35, armL: [.3, .2], armR: [1.2, 1.6], look: [.8, .5], bseed: 1 });
+     phone(1080, 560, 150, 250, .15, (x, y, w, hh) => { const off = (t * 140) % 90; for (let i = -1; i < 4; i++) { const yy = y + i * 90 - off + 10, vid = (Math.floor((t * 140) / 90) + i) % 4 === 0 && t > 3.2 && t < 5.5; c.fillStyle = vid ? NAVY : ['#ffd2a8', '#c9e7ff', '#d9f2d0'][((i % 3) + 3) % 3]; c.fillRect(x + 6, yy, w - 12, 70); if (vid) { dot(x + w / 2 - 14, yy + 35, 14, '#e8c9ff', .9); c.fillStyle = CORAL; c.beginPath(); c.moveTo(x + w / 2 + 6, yy + 24); c.lineTo(x + w / 2 + 24, yy + 35); c.lineTo(x + w / 2 + 6, yy + 46); c.fill(); } } });
+     const th = win(t, 3.3, 5.6, .2); dot(1030 + 6 * Math.sin(t * 9), 640 - 30 * ((t * 1.6) % 1), 0, INK); if (th > 0) ln([[1040, 600 + 20 * Math.sin(t * 8)], [1040, 560 + 20 * Math.sin(t * 8)]], { w: 8, a: 0 }); }); }],
+ // 2. another one clicked, got bored, and left about four seconds ago
+ [5.4, (t, lt) => { paper(); sh([[0, 860], [1920, 860], [1920, 1080], [0, 1080]], { fill: '#e2d3b8', stroke: false });
+   sh(rrect(1340, 150, 320, 240, 18), { fill: '#bfe1ff', w: 6 }); ln([[1500, 150], [1500, 390]], { w: 5 }); ln([[1340, 270], [1660, 270]], { w: 5 });
+   const click = t > 6.4, bored = uu(t, 7.3, .6), up = uu(t, 8.1, .5, E.io), walk = cl((t - 8.5) / 1.6), spin = Math.max(0, t - 8.5);
+   // chair
+   const chx = 760; c.save(); c.translate(chx, 760); c.scale(Math.cos(spin * 2.2) * .9 + .1 * Math.sign(Math.cos(spin * 2.2) || 1), 1); sh(rrect(-80, -200, 160, 190, 30), { fill: VIOL, w: 6 }); c.restore(); ln([[chx, 760], [chx, 860]], { w: 7 }); ln([[chx - 60, 870], [chx + 60, 870]], { w: 7 });
+   if (walk < 1) { const x = lerp(chx, -260, E.i(walk)); trav({ x, y: lerp(790, 860, up), lift: up * 40 * (1 - walk), legs: walk > 0 ? 'walk' : (up > .5 ? 'stand' : 'sit'), ph: t * 9, s: 1.35, f: up > .5 ? -1 : 0, look: up > .5 ? [-1, 0] : [.9, .3], mood: bored > .5 ? 'bored' : (click ? 'neutral' : 'curious'), head: -bored * .25 * (1 - up), headY: bored * 14 * (1 - up), armL: up > .5 ? [Math.sin(t * 9) * .4, .2] : [.9, 1.4], armR: up > .5 ? [-Math.sin(t * 9) * .4, .2] : (bored > .5 ? [2.6, 2.3] : [1.0 + (t > 6.2 && t < 6.6 ? .25 : 0), 1.2]), bseed: 2 }); }
+   desk(770, 870, 1360); c.save(); c.translate(1160, 770); c.scale(-1, 1); sh([[0, 0], [190, 0], [210, -6], [0, -6]], { fill: '#9aa1b2', w: 5 }); sh([[190, -4], [120, -190], [140, -196], [212, -8]], { fill: '#b9bfcc', w: 6 }); c.restore(); glow(1040, 660, 260, 'rgba(140,220,255,.6)', click ? .9 : 0);
+   if (t > 8.8) { const k = (t - 8.8); for (let i = 0; i < 3; i++) { const u = ((k * .7 + i / 3) % 1); dot(1060 + Math.sin(i * 2 + k) * 40, 590 - u * 160, 5 + 6 * u, '#cfefff', .5 * (1 - u)); } } }],
+ // 3. one who's already in the comments, telling everyone this is nonsense
+ [10.3, (t, lt) => { paper('#f6d8c9'); const rage = uu(t, 11.0, .6), slam = pop(t, 14.25, .3);
+   for (let i = 0; i < 9; i++) { const st = 12.1 + i * .32, u = cl((t - st) / 2.4); if (u <= 0) continue; const x = 380 + (i % 3) * 580 + 30 * Math.sin(i * 7), y = lerp(1000, -160, E.o(u)); c.save(); c.translate(x, y); c.rotate((h(i, 0, 9) - .5) * .25); sh(rrect(-130, -44, 260, 88, 16), { fill: '#fff', w: 5 }); dot(-90, 0, 22, [TEAL, CORAL, GOLD, VIOL][i % 4]); ln([[-56, -14], [90, -14]], { w: 6, col: '#9a94a6' }); ln([[-56, 12], [50, 12]], { w: 6, col: '#c3bdcc' }); c.restore(); }
+   const shake = (slam > 0 ? 8 * Math.sin(t * 60) * (1 - cl((t - 14.3) / .5)) : 0) + rage * 2 * Math.sin(t * 40);
+   trav({ x: 960 + shake, y: 1280, s: 2.3, legs: 'stand', mood: 'angry', armL: [1.4 + .3 * Math.sin(t * 28), .9], armR: [1.4 + .3 * Math.sin(t * 31 + 1), .9], look: [0, .8], bseed: 3 });
+   if (rage > 0) for (let i = 0; i < 4; i++) { const u = ((t * .9 + i / 4) % 1), sd = i % 2 ? 1 : -1; sh(circ(960 + sd * (150 + 40 * u), 380 - 160 * u, 26 + 30 * u, 22 + 24 * u, 14), { fill: '#fff', col: '#bbb', w: 4, a: rage * (1 - u) }); }
+   sh([[460, 940], [1460, 940], [1500, 1080], [420, 1080]], { fill: '#3a3646', w: 6 }); for (let i = 0; i < 14; i++) { const jump = slam > 0 ? -18 * Math.max(0, Math.sin((t - 14.25) * 20 + i)) : (Math.sin(t * 30 + i * 2.1) > .6 ? -6 : 0); sh(rrect(500 + i * 66, 962 + jump, 52, 36, 6), { fill: '#d9d4e0', w: 4 }); } }],
+ // 4. this isn't a manifestation thing. it isn't a meditation app.
+ [15.3, (t, lt) => { paper('#efe3f6'); const fl = 12 * Math.sin(t * 2); glow(960, 520 + fl, 460, 'rgba(200,170,255,.7)', .6 + .2 * Math.sin(t * 3));
+   for (let i = 0; i < 5; i++) { const ang = i / 5 * TAU + t * .4, x = 960 + Math.cos(ang) * 360, y = 640 + Math.sin(ang) * 90; sh([[x, y - 50], [x + 22, y - 10], [x, y + 30], [x - 22, y - 10]], { fill: ['#b9f0ff', '#ffc4ef', '#d6c6ff'][i % 3], w: 5, seed: 70 + i }); }
+   trav({ x: 960, y: 760 + fl, s: 1.15, legs: 'cross', mood: t < 17.2 ? 'happy' : 'o', armL: [1.25, -1.3], armR: [1.25, -1.3], bseed: 4 });
+   for (const sx of [600, 1320]) { sh(rrect(sx - 22, 800, 44, 110, 8), { fill: '#fff6e0', w: 5 }); const f = 1 + .15 * Math.sin(t * 13 + sx); sh(spl([[sx, 800], [sx - 12 * f, 770], [sx, 735 - 8 * f], [sx + 12 * f, 770]], 4, true), { fill: GOLD, w: 4 }); glow(sx, 765, 70, 'rgba(255,210,120,.9)', .5); }
+   cross(960, 520, 300, cl((t - 17.15) / .45));
+   const p = pop(t, 18.55, .4); if (p > 0) { c.save(); c.translate(1500, 470); c.scale(p, p); phone(0, 0, 230, 400, .12, (x, y, w, hh) => { c.fillStyle = '#d8f3ea'; c.fillRect(x, y, w, hh); for (let k = 0; k < 5; k++) { const a2 = k / 5 * Math.PI - Math.PI; sh(spl([[0, 40], [Math.cos(a2) * 34 + 0, 40 + Math.sin(a2) * 70], [0, -30]], 4), { fill: '#7fd3b8', w: 3.5, seed: 80 + k }); } }); c.restore(); cross(1500, 470, 150, cl((t - 19.4) / .4)); } }],
+ // 5. the most successful theory in the history of physics
+ [20.3, (t, lt) => { paper('#1f2547'); grain(.04); const sp = uu(t, 20.5, .6); c.save(); c.globalAlpha = .9 * sp; const g = c.createLinearGradient(960, 0, 960, 900); g.addColorStop(0, 'rgba(255,240,200,.0)'); g.addColorStop(1, 'rgba(255,240,200,.35)'); c.fillStyle = g; c.beginPath(); c.moveTo(860, 0); c.lineTo(1060, 0); c.lineTo(1360, 900); c.lineTo(560, 900); c.fill(); c.restore();
+   sh([[700, 820], [1220, 820], [1260, 1080], [660, 1080]], { fill: '#3b3f66', col: CREAM, w: 6 }); sh([[760, 760], [1160, 760], [1160, 820], [760, 820]], { fill: '#4c5180', col: CREAM, w: 6 });
+   const tp = pop(t, 21.2, .6), shine = win(t, 22.8, 24.5, .3); c.save(); c.translate(960, 760); c.scale(tp, tp);
+   sh(spl([[-170, -440], [-160, -300], [-60, -200], [60, -200], [160, -300], [170, -440]], 5).concat([[-170, -440]]), { fill: GOLD, col: INK, w: 7 }); sh([[-30, -200], [30, -200], [44, -70], [-44, -70]], { fill: '#e6aa2e', w: 6 }); sh([[-110, -70], [110, -70], [110, 0], [-110, 0]], { fill: '#e6aa2e', w: 6 });
+   for (const sd of [-1, 1]) ln(spl([[sd * 165, -410], [sd * 250, -400], [sd * 240, -310], [sd * 140, -270]], 5), { w: 8 });
+   for (let k = 0; k < 3; k++) { c.save(); c.translate(0, -320); c.rotate(k * Math.PI / 3 + t * .5); sh(circ(0, 0, 90, 30, 26), { fill: null, w: 5 }); c.restore(); } dot(0, -320, 12, CORAL);
+   c.restore(); for (let i = 0; i < 6; i++) star4(960 + Math.cos(i + t) * 260, 360 + Math.sin(i * 2 + t) * 200, 30 * shine * (.6 + .4 * Math.sin(t * 6 + i)), '#fff', shine);
+   for (let i = 0; i < 40; i++) { const u = ((t - 21.2) * .35 + h(i, 0, 5)) % 1; if (t < 21.3) break; const x = 200 + h(i, 1, 5) * 1520 + 30 * Math.sin(t * 2 + i), y = -40 + u * 1120; c.save(); c.translate(x, y); c.rotate(t * 3 + i); c.fillStyle = [CORAL, TEAL, GOLD, VIOL][i % 4]; c.fillRect(-9, -5, 18, 10); c.restore(); } }],
+ // 5b. a serious number of physicists think it's literally true
+ [24.6, (t, lt) => { paper(); sh([[0, 880], [1920, 880], [1920, 1080], [0, 1080]], { fill: '#e7dcc4', stroke: false });
+   const P = [{ hair: 'messy', glasses: true }, { hair: 'bun' }, { hair: 'bald', glasses: true }, { hair: 'flat' }, { hair: 'bun', glasses: true }];
+   P.forEach((o, i) => { const a = pop(t, 25.0 + i * .2, .45), x = 300 + i * 330, agree = uu(t, 26.6 + i * .08, .4); if (a <= 0) return; c.save(); c.translate(x, 900); c.scale(a, a); c.translate(-x, -900);
+     trav({ x, y: 960, s: 1.45, col: '#fbfbf7', coat: true, ...o, mood: agree > .5 ? 'happy' : 'neutral', armR: agree > 0 ? [lerp(.2, 2.9, agree), lerp(.1, -.2, agree)] : [.2, .1], armL: [.25, .1], head: Math.sin(t * 7 + i) * .15 * agree, bseed: i + 5 }); c.restore(); }); }],
+ // 6. it started in the 1950s, with a grad student at Princeton named Hugh Everett
+ [28.6, (t, lt) => { paper('#f1e6cf'); sh([[0, 820], [1920, 820], [1920, 1080], [0, 1080]], { fill: '#d6e3b8', stroke: false });
+   const bu = cl((t - 31.6) / 1.4); const X = 260, Y = 820;
+   ln([[X, Y], [X + 1000, Y]], { u: bu, w: 7 }); ln([[X + 40, Y], [X + 40, Y - 300], [X + 960, Y - 300], [X + 960, Y]], { u: cl(bu * 1.3 - .1), w: 7 }); ln([[X + 10, Y - 300], [X + 500, Y - 400], [X + 990, Y - 300]], { u: cl(bu * 1.3 - .3), w: 7 });
+   ln([[X + 440, Y - 380], [X + 440, Y - 520], [X + 560, Y - 520], [X + 560, Y - 380]], { u: cl(bu * 1.5 - .5), w: 7 }); ln(spl([[X + 430, Y - 520], [X + 500, Y - 600], [X + 570, Y - 520]], 5), { u: cl(bu * 1.6 - .7), w: 7 }); ln([[X + 500, Y - 600], [X + 500, Y - 650]], { u: cl(bu * 1.7 - .8), w: 6 });
+   for (let r = 0; r < 2; r++) for (let k = 0; k < 7; k++) if (bu > .6 + k * .04) sh(rrect(X + 110 + k * 120, Y - 250 + r * 120, 56, 80, 26), { fill: '#fff1c9', w: 5, seed: 90 + k + r * 7 });
+   sh(rrect(X + 460, Y - 130, 80, 130, 36), { fill: '#7a4b33', w: 5, a: cl(bu * 2 - 1) });
+   const car = cl((t - 29.6) / 3.2); if (car > 0 && car < 1) { const cx2 = lerp(-300, 2200, car), cy = 900; sh(rrect(cx2 - 160, cy - 90, 320, 70, 30), { fill: '#7fc6d4', w: 6 }); sh(spl([[cx2 - 90, cy - 88], [cx2 - 60, cy - 150], [cx2 + 70, cy - 150], [cx2 + 100, cy - 88]], 5), { fill: '#bfe6ee', w: 6 }); for (const wx of [-90, 90]) { sh(circ(cx2 + wx, cy - 20, 30, 30, 18), { fill: INK, w: 4 }); dot(cx2 + wx, cy - 20, 10, '#ddd'); } }
+   const ph = pop(t, 33.0, .55); if (ph > 0) { c.save(); c.translate(1520, 470); c.rotate(.06); c.scale(ph, ph); sh(rrect(-200, -250, 400, 500, 8), { fill: '#fffdf6', w: 5 }); c.drawImage(ev, -170, -220, 340, 340 * ev.height / ev.width > 400 ? 400 : 340 * ev.height / ev.width); c.fillStyle = 'rgba(0,0,0,0)'; sh([[-60, -280], [60, -280], [60, -230], [-60, -230]], { fill: 'rgba(246,231,180,.85)', w: 0, stroke: false }); c.restore(); } }],
+ // 7. he looked at the strangest equation in science, and asked the question nobody wanted to ask
+ [34.4, (t, lt) => { paper('#d9cdb4'); sh([[230, 110], [1690, 110], [1690, 720], [230, 720]], { fill: BOARD, w: 8 }); ln([[230, 720], [1690, 720]], { col: '#8a6a4a', w: 16 });
+   const eq = cl((t - 35.6) / 1.4), gl = .5 + .5 * Math.sin(t * 4); glow(960, 400, 520, 'rgba(200,255,220,.5)', eq * gl * .7);
+   // i hbar d psi / dt = H psi, drawn as chalk strokes
+   const s0 = 0.0, C = { col: CHALK, w: 9, amp: 2 }; const ox = 560, oy = 410;
+   ln([[ox, oy - 50], [ox, oy + 50]], { ...C, u: cl(eq * 8) }); dot(ox, oy - 80, 7, CHALK, cl(eq * 8));
+   ln([[ox + 60, oy - 90], [ox + 60, oy + 50]], { ...C, u: cl(eq * 8 - 1) }); ln(spl([[ox + 60, oy - 10], [ox + 100, oy - 40], [ox + 120, oy + 50]], 4), { ...C, u: cl(eq * 8 - 1.5) }); ln([[ox + 45, oy - 60], [ox + 95, oy - 72]], { ...C, u: cl(eq * 8 - 2) });
+   ln(spl([[ox + 196, oy - 128], [ox + 226, oy - 124], [ox + 240, oy - 96], [ox + 232, oy - 62], [ox + 206, oy - 52], [ox + 186, oy - 66], [ox + 194, oy - 88], [ox + 232, oy - 86]], 4), { ...C, w: 7, u: cl(eq * 8 - 2.5) }); ln(spl([[ox + 262, oy - 110], [ox + 270, oy - 60], [ox + 300, oy - 60], [ox + 310, oy - 110]], 4), { ...C, w: 7, u: cl(eq * 8 - 3) }); ln([[ox + 286, oy - 130], [ox + 286, oy - 30]], { ...C, w: 7, u: cl(eq * 8 - 3.2) });
+   ln([[ox + 160, oy], [ox + 340, oy]], { ...C, u: cl(eq * 8 - 3.5) }); ln(spl([[ox + 196, oy + 24], [ox + 226, oy + 28], [ox + 240, oy + 56], [ox + 232, oy + 90], [ox + 206, oy + 100], [ox + 186, oy + 86], [ox + 194, oy + 64], [ox + 232, oy + 66]], 4), { ...C, w: 7, u: cl(eq * 8 - 4) }); ln([[ox + 270, oy + 30], [ox + 270, oy + 95]], { ...C, w: 7, u: cl(eq * 8 - 4.3) }); ln([[ox + 255, oy + 50], [ox + 290, oy + 50]], { ...C, w: 6, u: cl(eq * 8 - 4.4) });
+   ln([[ox + 400, oy - 20], [ox + 470, oy - 20]], { ...C, u: cl(eq * 8 - 4.8) }); ln([[ox + 400, oy + 20], [ox + 470, oy + 20]], { ...C, u: cl(eq * 8 - 5) });
+   ln([[ox + 540, oy - 60], [ox + 540, oy + 60]], { ...C, u: cl(eq * 8 - 5.3) }); ln([[ox + 620, oy - 60], [ox + 620, oy + 60]], { ...C, u: cl(eq * 8 - 5.5) }); ln([[ox + 540, oy], [ox + 620, oy]], { ...C, u: cl(eq * 8 - 5.7) }); ln(spl([[ox + 555, oy - 90], [ox + 580, oy - 105], [ox + 605, oy - 90]], 3), { ...C, w: 6, u: cl(eq * 8 - 5.8) });
+   ln(spl([[ox + 670, oy - 60], [ox + 680, oy + 10], [ox + 720, oy + 10], [ox + 730, oy - 60]], 4), { ...C, u: cl(eq * 8 - 6.2) }); ln([[ox + 700, oy - 90], [ox + 700, oy + 60]], { ...C, u: cl(eq * 8 - 6.6) });
+   const back = uu(t, 37.6, 1.2), q = pop(t, 38.6, .5);
+   for (let i = 0; i < 4; i++) { const x = 480 + i * 320 + back * (i < 2 ? -120 : 120) * (1 + i % 2); trav({ x, y: 1120, s: 1.05, col: '#fbfbf7', coat: true, hair: ['messy', 'flat', 'bun', 'bald'][i], glasses: i % 2 === 0, mood: back > .3 ? 'sweat' : 'neutral', look: [0, -.8], armL: back > .3 ? [2.5, .6] : [.2, .1], armR: back > .3 ? [2.5, .6] : [.2, .1], bseed: 10 + i }); }
+   if (q > 0) { const qx = 1700, qy = 900; trav({ x: qx, y: 1120, s: .95, col: TEAL, mood: 'curious', armR: [2.9, -.1], look: [-.6, -.6], bseed: 20 }); c.save(); c.translate(qx + 40, 600); c.scale(q, q); sh(circ(0, 0, 70, 60, 24), { fill: '#fff', w: 5 }); ln(spl([[-22, -22], [-10, -40], [16, -38], [22, -16], [0, 4], [0, 18]], 5), { w: 9 }); dot(0, 38, 7); c.restore(); } }],
+ // 8. what if it's just... right? what if everything it says can happen, actually happens?
+ [40.4, (t, lt) => { paper(BOARD); grain(.05); ln([[0, 1040], [1920, 1040]], { col: '#8a6a4a', w: 26 });
+   const ok = cl((t - 41.9) / .6); ln([[740, 470], [900, 640], [1220, 250]], { col: '#9ff0b8', w: 34, u: ok, amp: 3, a: 1 - uu(t, 43.2, .4) }); glow(960, 450, 500, 'rgba(160,255,190,.4)', ok * (1 - uu(t, 43.2, .5)));
+   const sp = cl((t - 43.4) / 2.8); if (sp > 0) { c.save(); c.globalAlpha = sp < .1 ? sp * 10 : 1; const N = 9, y0 = 560; ln(Array.from({ length: 40 }, (_, i) => [140 + i * 10, y0 + Math.sin(i * .7 - t * 6) * 40 * Math.exp(-((i - 20) ** 2) / 120)]), { col: CHALK, w: 8 });
+     for (let k = 0; k < N; k++) { const ang = (k / (N - 1) - .5) * 1.5, len = 1250 * E.o(cl(sp * 1.4 - k * .03)); const P = Array.from({ length: 30 }, (_, i) => { const u = i / 29, d = u * len; return [540 + Math.cos(ang) * d, y0 + Math.sin(ang) * d + Math.sin(u * 20 - t * 6) * 14 * (1 - u)]; }); ln(P, { col: [CHALK, '#ffd6a0', '#bfe0ff'][k % 3], w: 7, seed: 300 + k });
+       if (sp > .55) { const e = P[P.length - 1], ic = pop(t, 45.2 + k * .07, .4); c.save(); c.translate(e[0], e[1]); c.scale(ic, ic); sh(circ(0, 0, 34, 34, 18), { fill: ['#ffd6a0', '#bfe0ff', '#ffc4d6', '#c9f2c0'][k % 4], col: CHALK, w: 5 }); dot(-9, -4, 4, INK); dot(9, -4, 4, INK); ln(spl([[-10, 10], [0, 16], [10, 10]], 3), { w: 4 }); c.restore(); } } c.restore(); } }],
+ // 9. his answer was that reality never picks. it branches.
+ [47.4, (t, lt) => { space(); const split = cl((t - 50.75) / .7);
+   const world = (dx, side) => { sh(circ(960 + dx, 1180, 520, 360, 40), { fill: '#3b4478', col: CREAM, w: 6 });
+     const flip = t < 50.9 ? (t - 47.6) : 3.3, cy = 560 - 160 * Math.min(1, flip) + (t > 50.9 ? lerp(0, 160, E.i(cl((t - 50.9) / .5))) : 0);
+     const me = trav({ x: 960 + dx, y: 900, s: 1.55, mood: t < 50.9 ? (t > 49.6 ? 'o' : 'curious') : (side < 0 ? 'happy' : 'shock'), look: [0, -1], armR: t < 50.9 ? [2.4, -.6] : (side < 0 ? [3.0, -.1] : [2.2, .8]), armL: t > 50.9 && side < 0 ? [3.0, .1] : [.3, .1], bseed: 30 + side });
+     const w = t < 50.9 ? Math.abs(Math.cos(t * 9)) : 1; c.save(); c.translate(960 + dx + 110, t < 50.9 ? cy - 40 : 520 + 300 * E.o(cl((t - 50.9) / .5))); c.scale(Math.max(.08, w) * 1.6, 1.6); sh(circ(0, 0, 46, 46, 22), { fill: side < 0 ? GOLD : '#c9cfe6', w: 6 }); if (t > 50.9 || Math.cos(t * 9) > 0) { if (side < 0) star4(0, 0, 26, '#fff7d6', 1); else sh(spl([[-6, -24], [14, -10], [14, 14], [-6, 24], [6, 0]], 4, true), { fill: '#eef', w: 3 }); } c.restore(); };
+   if (split <= 0) world(0, -1); else { const g = 160 * E.o(split); c.save(); c.beginPath(); c.rect(0, 0, 960 - g * .2, 1080); c.clip(); c.translate(-g, 0); world(-200 * split, -1); c.restore(); c.save(); c.beginPath(); c.rect(960 + g * .2, 0, 960, 1080); c.clip(); c.translate(g, 0); world(200 * split, 1); c.restore(); ln([[960, 0], [940, 200], [975, 420], [948, 640], [970, 860], [960, 1080]], { col: '#fff', w: 10, u: cl(split * 1.5), amp: 4 }); glow(960, 540, 300, 'rgba(255,255,255,.8)', split * (1 - split) * 2); } }],
+ // 10. every possible outcome plays out, each in its own world. including the worlds with you in them.
+ [52.2, (t, lt) => { space(); const g = cl((t - 52.2) / 4.6); const segs = [];
+   (function br(x, y, ang, len, d, k) { if (d > 4) { segs.push({ x, y, d, end: true, k }); return; } const x2 = x + Math.sin(ang) * len, y2 = y - Math.cos(ang) * len; segs.push({ x, y, x2, y2, d, k }); br(x2, y2, ang - .42 - .05 * d, len * .72, d + 1, k * 2); br(x2, y2, ang + .42 + .05 * d, len * .72, d + 1, k * 2 + 1); })(960, 1080, 0, 260, 0, 1);
+   for (const s of segs) { if (s.end) continue; const u = cl(g * 5.2 - s.d); ln([[s.x, s.y], [s.x2, s.y2]], { col: [TEAL, '#7fe0d2', VIOL, '#c7b3ff', GOLD][s.d], w: 16 - s.d * 2.4, u, seed: 400 + s.k }); glow(s.x2, s.y2, 40, 'rgba(255,255,255,.6)', u * .5); }
+   const leaves = segs.filter(s => s.end); const big = uu(t, 58.3, .9, E.io);
+   const ord = leaves.map((s, i) => i).filter(i => i !== 9).concat([9]); ord.forEach(i => { const s = leaves[i]; const a = pop(t, 55.2 + (i % 16) * .09, .5); if (a <= 0) return; const isMe = i === 9, R = 48 + (isMe ? big * 290 : 0), x = lerp(s.x, 960, isMe ? big : 0), y = lerp(s.y, 520, isMe ? big : 0);
+     bubbleWorld(x, y, R * Math.min(1, a), 1, () => { paper(['#f0dcc3', '#d6ecff', '#f6d8e8', '#dff3d2'][i % 4]); const m = ['happy', 'curious', 'o', 'bored', 'neutral'][i % 5];
+       if (isMe && big > .4) { sh([[x - 260, y + 120], [x + 260, y + 120], [x + 260, y + 160], [x - 260, y + 160]], { fill: CORAL, w: 6 }); trav({ x, y: y + 260, s: R / 300, legs: 'sit', mood: t > 60.1 ? 'happy' : 'neutral', armR: t > 59.6 ? [2.7 + .35 * Math.sin(t * 12), -.3] : [.4, 2.2], armL: [.4, 2.2], look: [0, -.2], bseed: 50 }); }
+       else trav({ x, y: y + R * .95, s: R / 300 * 1.1, mood: m, armR: [i % 3 ? .3 : 2.8, .1], bseed: i }); }); }); }],
+];
+const OFF = document.createElement('canvas'); OFF.width = c.canvas.width; OFF.height = c.canvas.height; const oc = OFF.getContext('2d');
+expose(S, t => { T = t; B = Math.floor(t * 12); let i = 0; for (let k = 0; k < SC.length; k++) if (SC[k][0] <= t) i = k; const lt = t - SC[i][0], X = .14;
+  if (i > 0 && lt < X) { SC[i - 1][1](t, t - SC[i - 1][0]); const main = c; } SC[i][1](t, lt);
+  const f = Math.max(1 - cl(t / .35), cl((t - 60.9) / .6)); if (f > 0) { c.fillStyle = `rgba(0,0,0,${f})`; c.fillRect(0, 0, 1920, 1080); } });
+</script></body></html>
