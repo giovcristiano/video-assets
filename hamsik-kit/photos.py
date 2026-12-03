@@ -24,7 +24,7 @@ def get(url, tries=6):
         except Exception as e:
             code = getattr(e, "code", None)
             if code == 404: raise
-            time.sleep(3 + 8 * k)
+            time.sleep(float(os.environ.get("BACKOFF", "3")) * (1 + 3 * k))
     raise RuntimeError("failed " + url)
 
 def api(**p):
@@ -91,7 +91,7 @@ def main():
                 im.save(dst, quality=93); os.remove(dst + ".part")
             except Exception as e:
                 rep.append(f"{k}: DOWNLOAD FAILED {e}"); continue
-            time.sleep(1.0)
+            time.sleep(float(os.environ.get("GAP", "1.0")))
         P[k] = dict(file=os.path.abspath(dst), title=m["title"], artist=m["artist"], lic=m["lic"], page=m["page"], url=m["url"], w=m["w"], h=m["h"])
         print(k, "ok", m["w"], "x", m["h"], flush=True)
     json.dump(P, open("photos.json", "w"), indent=1)
