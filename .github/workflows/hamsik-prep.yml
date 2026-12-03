@@ -1,0 +1,39 @@
+name: hamsik-prep
+on:
+  push:
+    branches: [hamsik-kit]
+    paths: [".github/workflows/hamsik-prep.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  prep:
+    runs-on: ubuntu-latest
+    timeout-minutes: 240
+    defaults: { run: { working-directory: hamsik-kit } }
+    env: { THREADS: "4" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: tools
+        run: sudo apt-get update -q && sudo apt-get install -y -q ffmpeg && pip install -q numpy pillow scipy faster-whisper
+      - name: narration
+        run: |
+          grep "^dl part" fetch.sh | while read _ p u; do u=${u//\'/}; curl -fsL --retry 4 -o vo/$p.mp3 "$u"; done; ls -la vo
+      - name: photos
+        run: python photos.py | tail -25
+      - name: voice timing
+        run: python txg.py part1 part2 part3 part4 part5 && python txclean.py 1 2 3 4 5 && python join.py
+      - name: align
+        run: |
+          python align.py script.py vo/words.json 2>&1 | tee align1.log | grep -E "WARN|total|matched"
+          python t0calc.py | tee t0.log
+          python align.py script.py vo/words.json 2>&1 | tee align2.log | grep -E "WARN|total|matched"
+      - name: commit results
+        if: always()
+        run: |
+          rm -f vo/p1.wav
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A photos photos.json photos_report.txt vo timeline.json script.py *.log 2>/dev/null || true
+          git commit -q -m "Hamšík prep outputs: photos, narration, word timings, timeline" && git push origin HEAD:hamsik-kit || echo nothing to commit
