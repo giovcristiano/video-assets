@@ -85,7 +85,11 @@ def main():
         dst = f"photos/{k.replace(':', '_')}.jpg"
         if not (os.path.exists(dst) and os.path.getsize(dst) > 20000 and k in P and P[k]["title"] == m["title"]):
             try:
-                b = get(m["thumb"] if m["w"] > WIDTH else m["url"]); open(dst + ".part", "wb").write(b)
+                try: b = get(m["thumb"] if m["w"] > WIDTH else m["url"])
+                except RuntimeError:   # original refused: ask for a slightly smaller rendered copy instead
+                    u = m["url"].split("?")[0]; a, f = u.split("/commons/", 1); n = f.rsplit("/", 1)[1]
+                    b = get(f"{a}/commons/thumb/{f}/{min(m['w'] - 1, 1800)}px-{n}")
+                open(dst + ".part", "wb").write(b)
                 im = Image.open(dst + ".part"); im = im.convert("RGB")
                 if im.width > WIDTH: im = im.resize((WIDTH, round(im.height * WIDTH / im.width)), Image.Resampling.LANCZOS)
                 im.save(dst, quality=93); os.remove(dst + ".part")
