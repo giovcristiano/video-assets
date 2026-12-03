@@ -1,0 +1,23 @@
+name: hamsik-more
+on:
+  push:
+    branches: [hamsik-kit]
+    paths: [".github/workflows/hamsik-more.yml", "hamsik-kit/more/find.py"]
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  more:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    defaults: { run: { working-directory: hamsik-kit } }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install -q pillow
+      - run: python more/find.py
+      - name: commit
+        run: |
+          git config user.name "github-actions[bot]"; git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A more && git commit -q -m "Hamšík: all free photos of him" && git pull -q --rebase origin hamsik-kit && git push origin HEAD:hamsik-kit || echo nothing
