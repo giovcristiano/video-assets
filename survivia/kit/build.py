@@ -34,11 +34,19 @@ for i, s in enumerate(shots):
         run(['ffmpeg', '-v', 'error', '-y', '-loop', '1', '-i', f, '-vf', vf, '-frames:v', str(nfr)] + enc() + [o])
     else:
         dur = float(subprocess.check_output(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f]))
-        tin = s.get('in', 0.0); avail = max(dur - tin, 0.5)
-        slow = min(max(d / avail, 1.0), 1.6)          # stretch short clips up to 1.6x, then hold the last frame
-        vf = (f"setpts={slow:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},"
-              f"tpad=stop_mode=clone:stop_duration={d:.2f},{GRADE}")
-        run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{tin:.3f}', '-i', f, '-vf', vf, '-frames:v', str(nfr)] + enc() + [o])
+        sh = int(subprocess.check_output(['ffprobe', '-v', 'error', '-select_streams', 'v:0', '-show_entries', 'stream=height', '-of', 'csv=p=0', f]).split()[0] or 0)
+        tin = s.get('in', 0.0)
+        if dur - tin < 1.0: tin = 0.0
+        avail = max(dur - tin, 0.5)
+        slow = min(max(d / avail, 1.0), 1.25)          # gentle slow-down only; never freeze on the last frame
+        clean = 'hqdn3d=3:3:6:6,' if sh and sh < 1000 else ''   # low-res sources: denoise before upscaling (no 'static')
+        g = GRADE if not clean else GRADE.replace(',noise=alls=3:allf=t', '')
+        vf = (f"{clean}setpts={slow:.4f}*PTS,fps={FPS},scale={W}:{H}:force_original_aspect_ratio=increase:flags=lanczos,crop={W}:{H},{g}")
+        loop = ['-stream_loop', '-1'] if d > avail * slow else []   # too short: loop from its in-point instead of freezing
+        if loop and tin > 0:
+            run(['ffmpeg', '-v', 'error', '-y', '-ss', f'{tin:.3f}', '-i', f, '-an', '-c:v', 'libx264', '-crf', '12', '-preset', 'veryfast', os.path.join(work, f'trim{i:04d}.mp4')])
+            f = os.path.join(work, f'trim{i:04d}.mp4'); tin = 0.0
+        run(['ffmpeg', '-v', 'error', '-y'] + loop + ['-ss', f'{tin:.3f}', '-i', f, '-vf', vf, '-frames:v', str(nfr)] + enc() + [o])
     print('seg', i, s['kind'], round(d, 2), flush=True)
 
 # dissolve-chain in groups so the filtergraph stays small
