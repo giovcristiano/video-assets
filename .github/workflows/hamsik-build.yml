@@ -1,0 +1,73 @@
+name: hamsik-720
+on:
+  push:
+    branches: [hamsik-kit]
+    paths: [".github/workflows/hamsik-build.yml", "hamsik-kit/run_id.txt"]
+  workflow_dispatch:
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 330
+    defaults: { run: { working-directory: hamsik-kit } }
+    env: { D: "${{ github.workspace }}/hamsik-kit", YTDLP: yt-dlp, PY: python, RES: 1280x720, X264T: "1", PROCS: "4", THREADS: "4" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - name: tools
+        run: |
+          sudo apt-get update -q && sudo apt-get install -y -q ffmpeg unzip
+          pip install -q "yt-dlp[default]" deno numpy pillow scipy faster-whisper
+          mkdir -p fonts && (curl -fsL -o /tmp/ddin.zip https://www.fontsquirrel.com/fonts/download/d-din && unzip -o -q /tmp/ddin.zip -d /tmp/ddin) || true
+          F=$(find /tmp/ddin -iname '*Condensed*Bold*' | head -1)
+          if [ -z "$F" ]; then curl -fsL -o fonts/din.ttf https://github.com/google/fonts/raw/main/ofl/barlowcondensed/BarlowCondensed-SemiBold.ttf; F=fonts/din.ttf; fi
+          cp "$F" fonts/ && echo "DIN=$PWD/fonts/$(basename "$F")" >> $GITHUB_ENV
+          for w in Medium; do curl -fsL -o fonts/Inter-$w.otf https://github.com/rsms/inter/raw/v3.19/docs/font-files/Inter-$w.otf || true; done
+          echo "INTER=$PWD/fonts/Inter-%s.otf" >> $GITHUB_ENV
+      - name: clips and narration
+        run: bash fetch.sh 2>&1 | tee fetch.log; python mkfoot.py
+      - name: trab22 fallback
+        run: |
+          if [ ! -s clips/trab22.mp4 ]; then echo "trab22 missing: photos instead"; python - <<'PY'
+          s = open("script.py").read()
+          a = 'C("trab22", 700.0, at="first"), C("trab22", 712.0, at="architects", au=.15, hg=2.0)'
+          s = s.replace(a, 'P("trabst:2", at="first"), P("trab_a:1", at="architects")').replace("94: 3.0,", "94: 0,"); open("script.py", "w").write(s)
+          PY
+          fi
+      - name: photos
+        run: python photos.py | tail -25
+      - name: voice timing
+        run: python txg.py part1 part2 part3 part4 part5 && python txclean.py 1 2 3 4 5 && python join.py
+      - name: align
+        run: |
+          python align.py script.py vo/words.json 2>&1 | tee align1.log | grep -E "WARN|total|matched"
+          python t0calc.py | tee t0.log
+          python align.py script.py vo/words.json 2>&1 | tee align2.log | grep -E "WARN|total|matched"
+      - name: sheets
+        run: mkdir -p sheets && python -P engine.py sheet sheets/chk 6
+      - name: render
+        run: bash run.sh how-good-was-marek-hamsik-720 16 4 2>&1 | tee render.log
+      - name: checks, thumbs, upload pack
+        run: |
+          python holdlv.py how-good-was-marek-hamsik-720.mp4 | tee holdlv.txt
+          ffmpeg -nostats -i how-good-was-marek-hamsik-720.mp4 -map 0:a -af ebur128=peak=true -f null - 2>&1 | grep -A12 Summary | tee lufs.txt
+          python thumbs.py; python make_upload_packs.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: hamsik-720
+          retention-days: 30
+          path: |
+            hamsik-kit/how-good-was-marek-hamsik-720.mp4
+            hamsik-kit/how-good-was-marek-hamsik-720 (phone).mp4
+            hamsik-kit/sheets/
+            hamsik-kit/thumbs/
+            hamsik-kit/Upload packs/
+            hamsik-kit/*.log
+            hamsik-kit/*.txt
+            hamsik-kit/timeline.json
+            hamsik-kit/photos.json
+            hamsik-kit/footage.json
+            hamsik-kit/script.py
+            hamsik-kit/vo/*.words.json
+            hamsik-kit/log/
