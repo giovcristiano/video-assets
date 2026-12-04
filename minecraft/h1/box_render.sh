@@ -5,6 +5,7 @@
 NAME=${1:-The_Entire_Story_of_Minecraft}; cd "$(dirname "$0")/.." || exit 1; R=$(pwd); N=$(nproc)
 JOBS=${JOBS:-3}; CONC=${CONC:-$(( N / JOBS / 2 > 1 ? N / JOBS / 2 : 1 ))}; NGPU=${NGPU:-2}; SCALE=1.3333333333333333
 echo "minecraft 1440p: $N cores, $JOBS parts at once, $CONC tabs per part, $NGPU cards"; mkdir -p rm/out/rsf out /dev/shm/mc_bundles
+for n in $(seq 1 9); do [ -f h1/out/rs_p$n.wav ] || ffmpeg -v error -y -i h1/out/rs_p$n.flac -c:a pcm_s16le h1/out/rs_p$n.wav; done      # the mixes travel as FLAC
 one() { n=$1; cd "$R"
   F=$(python3 -c "import json;print(round(json.load(open('rm/src/rs_p$n.json'))['total']*30))")
   [ -f rm/out/rsf/Part$n.mp4 ] && { echo "part $n: already done"; return 0; }
