@@ -15,14 +15,14 @@ def passes(bed, a, end, off0, level=-25.5, k0=0):
     off = off0; k = k0
     while a < end - 3:
         b = min(end, a + LENS[bed] - off - 3)
-        bed_auto(bed, a, b, off - a, level=level, auto=[(a, -8), (a + 2.0, 0), (b - 2.5, 0), (b, -24)], fin=1.2 if k == k0 else 2.5, fout=2.5)
+        bed_auto(bed, a, b, off - a, level=level, auto=[(a, -8), (a + 2.0, 0), (b - 2.5, 0), (b, -24)] if b < end else [(a, -8), (a + 2.0, 0), (b - .9, 0), (b, -10)], fin=1.2 if k == k0 else 2.5, fout=2.5)
         a = b - 2.5; off = 3 + (7 * (k + 1)) % 16; k += 1
 if ci > 0:                                                                          # the cold open: the soft bed from the first frame to the chapter card
-    passes('mc_bed', .4, ch['start'] - .2, 1.0, level=-25)
+    passes('mc_bed', .4, ch['start'] + 1.2, 1.0, level=-25)
 # the chapter card: a held chord taken from the bed, a breath of silence before the narration
 p = ch['start']; KIND['ui'](p + .5); KIND['shimmer'](p + 1.2); KIND['ui'](p + 3.2)
-chord(BED, 30.0, p + .6, g=-9, dec=5.0, d=6.2, bright=4200, shimmer=.4, fade=5.0)
-sil = [(ch['start'] + ch['dur'] - .25, ch['start'] + ch['dur'] + .1)]
-passes(BED, first['start'] + .2, TOTAL - .2, {1: 2, 2: 4, 3: 2, 4: 8, 5: 3, 6: 5, 7: 6, 8: 10, 9: 2}[PN])
+chord(BED, 30.0, p + .6, g=-13, dec=5.0, d=6.2, bright=4200, shimmer=.4, fade=5.0)
+sil = []     # 4 Dec, Rachel: no dead air. The bed now runs under the chapter card too (it used to drop to a fading chord and a breath of silence)
+passes(BED, p + .4, TOTAL - .2, {1: 2, 2: 4, 3: 2, 4: 8, 5: 3, 6: 5, 7: 6, 8: 10, 9: 2}[PN])
 auto()
 master(silences=sil, fade_out=.8)

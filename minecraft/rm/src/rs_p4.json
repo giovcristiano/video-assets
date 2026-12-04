@@ -1,5 +1,5 @@
 {
- "total": 184.412,
+ "total": 226.833,
  "scenes": [
   {
    "name": "part4",
@@ -74,7 +74,7 @@
       "out": 15.72
      }
     ],
-    "seed": 67,
+    "seed": 68,
     "flat": true,
     "bg": {
      "src": "g_early_01",
@@ -145,7 +145,7 @@
       "out": 5.91
      }
     ],
-    "seed": 68,
+    "seed": 69,
     "flat": true,
     "bg": {
      "src": "g_live_01",
@@ -182,6 +182,469 @@
     [
      "land",
      27.93
+    ]
+   ]
+  },
+  {
+   "name": "valpha",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "keep": true,
+      "items": [
+       {
+        "icon": "disc",
+        "title": "C418, March 2011",
+        "t": "Minecraft: Volume Alpha",
+        "at": [
+         "v",
+         -0.3
+        ]
+       }
+      ],
+      "at": [
+       "v",
+       -1.0
+      ],
+      "out": 10.13
+     }
+    ],
+    "seed": 70,
+    "flat": true,
+    "bg": {
+     "src": "p_c418",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 31.433,
+   "dur": 11.326,
+   "cues": {
+    "d": 1.37,
+    "v": 8.25,
+    "L_p4_00d": 0.25,
+    "E_p4_00d": 9.576
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_00d"
+   ],
+   "snd": [
+    [
+     "ui",
+     38.683
+    ],
+    [
+     "pop",
+     39.383
+    ],
+    [
+     "whoosh1",
+     39.283
+    ]
+   ]
+  },
+  {
+   "name": "bydesign",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_sign",
+      "lines": [
+       {
+        "t": "\"A lot of the music",
+        "at": [
+         "s",
+         0.6
+        ]
+       },
+       {
+        "t": "I make is",
+        "at": [
+         "r",
+         -0.9
+        ]
+       },
+       {
+        "t": "repetitive",
+        "at": [
+         "r",
+         -0.2
+        ],
+        "c": "#7a0000"
+       },
+       {
+        "t": "by design.\"",
+        "at": [
+         "r",
+         0.4
+        ]
+       }
+      ],
+      "at": [
+       "s",
+       -0.09999999999999998
+      ],
+      "out": 8.84
+     }
+    ],
+    "seed": 71,
+    "flat": true,
+    "bg": {
+     "src": "g_live_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 42.759,
+   "dur": 10.039,
+   "cues": {
+    "s": 2.764,
+    "r": 6.444,
+    "L_p4_00e": 0.25,
+    "E_p4_00e": 8.289
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_00e"
+   ],
+   "snd": [
+    [
+     "ui",
+     45.423
+    ],
+    [
+     "type",
+     46.123,
+     0.665,
+     6
+    ],
+    [
+     "type",
+     48.303,
+     0.31500000000000006,
+     4
+    ],
+    [
+     "type",
+     49.003,
+     0.35000000000000003,
+     4
+    ],
+    [
+     "type",
+     49.603,
+     0.385,
+     4
+    ]
+   ]
+  },
+  {
+   "name": "engine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_debug",
+      "title": "The sound",
+      "lines": [
+       {
+        "k": "Sound effects",
+        "v": "his too",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "k": "Method",
+        "v": "trial and error",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "k": "Two songs at once",
+        "v": "crash",
+        "vc": "#ff5555",
+        "at": [
+         "c",
+         -0.3
+        ]
+       }
+      ],
+      "at": [
+       "s",
+       -0.8999999999999999
+      ],
+      "out": 8.54
+     }
+    ],
+    "seed": 72,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 52.798,
+   "dur": 9.737,
+   "cues": {
+    "s": 0.726,
+    "t": 2.166,
+    "c": 5.606,
+    "L_p4_00f": 0.25,
+    "E_p4_00f": 7.987
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_00f"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.624
+    ]
+   ]
+  },
+  {
+   "name": "vbeta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "items": [
+       {
+        "icon": "disc",
+        "title": "November 2013",
+        "t": "Minecraft: Volume Beta",
+        "at": [
+         "v",
+         -0.3
+        ]
+       },
+       {
+        "icon": "key",
+        "title": "The rights",
+        "t": "He kept both albums",
+        "at": [
+         "k",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "v",
+       -1.0
+      ],
+      "out": 6.98
+     }
+    ],
+    "seed": 73,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 62.535,
+   "dur": 8.181,
+   "cues": {
+    "v": 1.388,
+    "k": 4.908,
+    "L_p4_00g": 0.25,
+    "E_p4_00g": 6.431
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_00g"
+   ],
+   "snd": [
+    [
+     "ui",
+     62.923
+    ],
+    [
+     "pop",
+     63.623
+    ],
+    [
+     "pop",
+     67.243
+    ],
+    [
+     "whoosh1",
+     63.523
+    ],
+    [
+     "whoosh1",
+     67.143
+    ]
+   ]
+  },
+  {
+   "name": "third",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_caves_04",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6836666666666664,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_caves_06",
+      "at": 3.28,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6836666666666664,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_caves_07",
+      "at": 6.57,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6836666666666664,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 70.716,
+   "dur": 9.851,
+   "cues": {
+    "L_p4_00h": 0.2,
+    "E_p4_00h": 9.401
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_00h"
+   ],
+   "snd": [
+    [
+     "paper",
+     70.716
+    ],
+    [
+     "paper",
+     73.796
+    ],
+    [
+     "paper",
+     77.086
+    ]
+   ]
+  },
+  {
+   "name": "raine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_caves_08",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.0435,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_02",
+      "at": 3.64,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.0435,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 75,
+    "flat": true
+   },
+   "start": 80.567,
+   "dur": 7.287,
+   "cues": {
+    "L_p4_00i": 0.2,
+    "E_p4_00i": 6.837
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_00i"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.567
+    ],
+    [
+     "paper",
+     84.007
     ]
    ]
   },
@@ -238,10 +701,10 @@
       "out": 14.43
      }
     ],
-    "seed": 69,
+    "seed": 76,
     "flat": true,
     "bg": {
-     "src": "g_live_03",
+     "src": "g_trails_03",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -251,7 +714,7 @@
      ]
     }
    },
-   "start": 31.433,
+   "start": 87.854,
    "dur": 15.63,
    "cues": {
     "s": 4.97,
@@ -271,29 +734,29 @@
    "snd": [
     [
      "ui",
-     35.503
+     91.924
     ],
     [
      "type",
-     36.203,
+     92.624,
      1.0,
      9
     ],
     [
      "type",
-     38.223,
+     94.644,
      0.9,
      8
     ],
     [
      "type",
-     42.343,
+     98.764,
      0.6,
      5
     ],
     [
      "type",
-     43.643,
+     100.064,
      1.2,
      11
     ]
@@ -332,10 +795,10 @@
       "out": 8.19
      }
     ],
-    "seed": 70,
+    "seed": 77,
     "flat": true,
     "bg": {
-     "src": "g_caves_02",
+     "src": "g_trails_04",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -345,7 +808,7 @@
      ]
     }
    },
-   "start": 47.063,
+   "start": 103.484,
    "dur": 9.388,
    "cues": {
     "s": 2.438,
@@ -361,15 +824,15 @@
    "snd": [
     [
      "ui",
-     49.401
+     105.822
     ],
     [
      "pop",
-     50.101
+     106.522
     ],
     [
      "land",
-     52.601
+     109.022
     ]
    ]
   },
@@ -419,10 +882,10 @@
       "out": 12.51
      }
     ],
-    "seed": 71,
+    "seed": 78,
     "flat": true,
     "bg": {
-     "src": "g_caves_03",
+     "src": "g_trails_05",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -432,7 +895,7 @@
      ]
     }
    },
-   "start": 56.451,
+   "start": 112.872,
    "dur": 13.714,
    "cues": {
     "a": 0.52,
@@ -449,19 +912,19 @@
    "snd": [
     [
      "ui",
-     60.471
+     116.892
     ],
     [
      "pop",
-     61.171
+     117.592
     ],
     [
      "pop",
-     64.851
+     121.272
     ],
     [
      "pop",
-     66.771
+     123.192
     ]
    ]
   },
@@ -546,10 +1009,10 @@
       "out": 13.35
      }
     ],
-    "seed": 72,
+    "seed": 79,
     "flat": true,
     "bg": {
-     "src": "g_caves_04",
+     "src": "g_trails_06",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -559,7 +1022,7 @@
      ]
     }
    },
-   "start": 70.165,
+   "start": 126.586,
    "dur": 14.548,
    "cues": {
     "h": 4.407,
@@ -582,35 +1045,35 @@
    "snd": [
     [
      "ui",
-     73.772
+     130.193
     ],
     [
      "pop",
-     74.472
+     130.893
     ],
     [
      "pop",
-     75.152
+     131.573
     ],
     [
      "pop",
-     76.152
+     132.573
     ],
     [
      "pop",
-     79.492
+     135.913
     ],
     [
      "pop",
-     80.532
+     136.953
     ],
     [
      "pop",
-     81.412
+     137.833
     ],
     [
      "pop",
-     81.972
+     138.393
     ]
    ]
   },
@@ -658,10 +1121,10 @@
       "out": 8.65
      }
     ],
-    "seed": 73,
+    "seed": 80,
     "flat": true,
     "bg": {
-     "src": "g_caves_06",
+     "src": "g_trails_07",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -671,7 +1134,7 @@
      ]
     }
    },
-   "start": 84.713,
+   "start": 141.134,
    "dur": 9.852,
    "cues": {
     "l": 2.079,
@@ -688,23 +1151,23 @@
    "snd": [
     [
      "ui",
-     85.792
+     142.213
     ],
     [
      "pop",
-     86.492
+     142.913
     ],
     [
      "pop",
-     87.092
+     143.513
     ],
     [
      "whoosh1",
-     91.352
+     147.773
     ],
     [
      "land",
-     91.952
+     148.373
     ]
    ]
   },
@@ -726,10 +1189,10 @@
       "out": 6.42
      }
     ],
-    "seed": 74,
+    "seed": 81,
     "flat": true,
     "bg": {
-     "src": "g_caves_07",
+     "src": "g_d25_02",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -739,7 +1202,7 @@
      ]
     }
    },
-   "start": 94.565,
+   "start": 150.986,
    "dur": 7.615,
    "cues": {
     "s": 0.707,
@@ -754,16 +1217,16 @@
    "snd": [
     [
      "ui",
-     98.192
+     154.613
     ],
     [
      "roll",
-     98.192,
-     99.792
+     154.613,
+     156.213
     ],
     [
      "land",
-     99.792
+     156.213
     ]
    ]
   },
@@ -797,10 +1260,10 @@
       "out": 10.18
      }
     ],
-    "seed": 75,
+    "seed": 82,
     "flat": true,
     "bg": {
-     "src": "g_caves_08",
+     "src": "g_d25_04",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -810,7 +1273,7 @@
      ]
     }
    },
-   "start": 102.18,
+   "start": 158.601,
    "dur": 11.385,
    "cues": {
     "c": 1.572,
@@ -826,20 +1289,20 @@
    "snd": [
     [
      "ui",
-     107.532
+     163.953
     ],
     [
      "tick",
-     108.232
+     164.653
     ],
     [
      "roll",
-     108.432,
-     109.832
+     164.853,
+     166.253
     ],
     [
      "land",
-     109.832
+     166.253
     ]
    ]
   },
@@ -871,10 +1334,10 @@
       "out": 8.89
      }
     ],
-    "seed": 76,
+    "seed": 83,
     "flat": true,
     "bg": {
-     "src": "g_trails_02",
+     "src": "g_d26_01",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -884,7 +1347,7 @@
      ]
     }
    },
-   "start": 113.565,
+   "start": 169.986,
    "dur": 10.086,
    "cues": {
     "e": 0.668,
@@ -900,11 +1363,11 @@
    "snd": [
     [
      "ui",
-     113.565
+     169.986
     ],
     [
      "pop",
-     118.433
+     174.854
     ]
    ]
   },
@@ -957,10 +1420,10 @@
       "out": 11.09
      }
     ],
-    "seed": 77,
+    "seed": 84,
     "flat": true,
     "bg": {
-     "src": "g_trails_03",
+     "src": "g_d26_03",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -970,7 +1433,7 @@
      ]
     }
    },
-   "start": 123.651,
+   "start": 180.072,
    "dur": 12.289,
    "cues": {
     "e": 3.142,
@@ -986,29 +1449,29 @@
    "snd": [
     [
      "ui",
-     125.993
+     182.414
     ],
     [
      "type",
-     126.693,
+     183.114,
      0.8,
      6
     ],
     [
      "type",
-     127.533,
+     183.954,
      0.7,
      6
     ],
     [
      "type",
-     129.053,
+     185.474,
      1.0,
      9
     ],
     [
      "type",
-     131.353,
+     187.774,
      0.6,
      5
     ]
@@ -1048,7 +1511,7 @@
       "out": 6.14
      }
     ],
-    "seed": 78,
+    "seed": 85,
     "flat": true,
     "bg": {
      "src": "p_jeb_mc12",
@@ -1061,7 +1524,7 @@
      ]
     }
    },
-   "start": 135.94,
+   "start": 192.361,
    "dur": 7.344,
    "cues": {
     "t": 0.372,
@@ -1077,15 +1540,15 @@
    "snd": [
     [
      "ui",
-     138.012
+     194.433
     ],
     [
      "pop",
-     138.712
+     195.133
     ],
     [
      "land",
-     139.712
+     196.133
     ]
    ]
   },
@@ -1123,10 +1586,10 @@
       ]
      }
     ],
-    "seed": 79,
+    "seed": 86,
     "flat": true
    },
-   "start": 143.284,
+   "start": 199.705,
    "dur": 5.442,
    "cues": {
     "s": 1.348,
@@ -1141,21 +1604,21 @@
    "snd": [
     [
      "ui",
-     145.252
+     201.673
     ],
     [
      "ticks",
-     144.632,
+     201.053,
      8,
      0.25
     ],
     [
      "land",
-     146.632
+     203.053
     ],
     [
      "tick",
-     145.952
+     202.373
     ]
    ]
   },
@@ -1184,10 +1647,10 @@
       "out": 6.15
      }
     ],
-    "seed": 80,
+    "seed": 87,
     "flat": true,
     "bg": {
-     "src": "g_trails_04",
+     "src": "g_d26_05",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1197,7 +1660,7 @@
      ]
     }
    },
-   "start": 148.726,
+   "start": 205.147,
    "dur": 7.35,
    "cues": {
     "a": 1.29,
@@ -1212,11 +1675,11 @@
    "snd": [
     [
      "ui",
-     148.726
+     205.147
     ],
     [
      "pop",
-     149.916
+     206.337
     ]
    ]
   },
@@ -1227,7 +1690,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "g_trails_05",
+      "src": "g_edu_01",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
@@ -1242,7 +1705,7 @@
      },
      {
       "k": "zphoto",
-      "src": "g_trails_06",
+      "src": "g_edu_02",
       "at": 2.25,
       "credit": "",
       "b": 1.0,
@@ -1256,10 +1719,10 @@
       ]
      }
     ],
-    "seed": 81,
+    "seed": 88,
     "flat": true
    },
-   "start": 156.076,
+   "start": 212.497,
    "dur": 4.506,
    "cues": {
     "L_p4_10": 0.2,
@@ -1272,11 +1735,11 @@
    "snd": [
     [
      "paper",
-     156.076
+     212.497
     ],
     [
      "paper",
-     158.126
+     214.547
     ]
    ]
   },
@@ -1308,10 +1771,10 @@
       "out": 5.94
      }
     ],
-    "seed": 82,
+    "seed": 89,
     "flat": true,
     "bg": {
-     "src": "g_trails_07",
+     "src": "g_edu_03",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1321,7 +1784,7 @@
      ]
     }
    },
-   "start": 160.582,
+   "start": 217.003,
    "dur": 9.53,
    "cues": {
     "h": 2.42,
@@ -1336,123 +1799,11 @@
    "snd": [
     [
      "ui",
-     163.222
+     219.643
     ],
     [
      "tick",
-     163.922
-    ]
-   ]
-  },
-  {
-   "name": "breathe4",
-   "comp": "t",
-   "props": {
-    "els": [
-     {
-      "k": "zphoto",
-      "src": "g_d25_02",
-      "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_d25_04",
-      "at": 2.74,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.09,
-       1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_d26_01",
-      "at": 5.48,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_d26_03",
-      "at": 8.22,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.09,
-       1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_d26_05",
-      "at": 10.96,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     }
-    ],
-    "seed": 83,
-    "flat": true
-   },
-   "start": 170.112,
-   "dur": 14.0,
-   "cues": {},
-   "enter": "cut",
-   "lines": [],
-   "snd": [
-    [
-     "paper",
-     170.112
-    ],
-    [
-     "paper",
-     172.652
-    ],
-    [
-     "paper",
-     175.392
-    ],
-    [
-     "paper",
-     178.132
-    ],
-    [
-     "paper",
-     180.872
+     220.343
     ]
    ]
   }
@@ -1480,113 +1831,155 @@
    "text": "By July, according to Mojang, ten million people had registered to play."
   },
   {
-   "id": "p4_01",
+   "id": "p4_00d",
    "start": 31.683,
+   "dur": 9.326,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_00d.wav",
+   "text": "That March, Daniel Rosenfeld, C four eighteen, also released the music he had made for the game, as an album called Minecraft Volume Alpha."
+  },
+  {
+   "id": "p4_00e",
+   "start": 43.009,
+   "dur": 8.039,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_00e.wav",
+   "text": "He made it with music software and a few hardware synthesizers. A lot of the music I make, he said, is repetitive by design."
+  },
+  {
+   "id": "p4_00f",
+   "start": 53.048,
+   "dur": 7.737,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_00f.wav",
+   "text": "He made the sound effects as well, by trial and error. The early sound engine, he remembered, would crash if two songs played at once."
+  },
+  {
+   "id": "p4_00g",
+   "start": 62.785,
+   "dur": 6.181,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_00g.wav",
+   "text": "A second album, Volume Beta, followed in November 2013. He kept the rights to both."
+  },
+  {
+   "id": "p4_00h",
+   "start": 70.916,
+   "dur": 9.201,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_00h.wav",
+   "text": "In 2017, he said a third soundtrack already ran longer than the first two together. Licensing complications with Microsoft kept it from being released."
+  },
+  {
+   "id": "p4_00i",
+   "start": 80.767,
+   "dur": 6.637,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_00i.wav",
+   "text": "His music stayed the game's only score until 2020, when Lena Raine added new tracks for the Nether Update."
+  },
+  {
+   "id": "p4_01",
+   "start": 88.104,
    "dur": 5.658,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_01.wav",
    "text": "In March 2011, Mojang announced its second game, a card game called Scrolls."
   },
   {
    "id": "p4_02",
-   "start": 37.641,
+   "start": 94.062,
    "dur": 7.672,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_02.wav",
    "text": "When it tried to trademark the name, ZeniMax, the owner of The Elder Scrolls, sent a cease and desist letter, and threatened to sue."
   },
   {
    "id": "p4_02b",
-   "start": 47.313,
+   "start": 103.734,
    "dur": 7.388,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_02b.wav",
    "text": "In March 2012, the two sides settled. ZeniMax took the trademark, and let Mojang keep the name for that one game."
   },
   {
    "id": "p4_03",
-   "start": 56.701,
+   "start": 113.122,
    "dur": 11.714,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_03.wav",
    "text": "In August, Minecraft reached phones. Pocket Edition came out first on the Xperia Play, a phone with a slide out game pad, then on other Android phones, and on the iPhone in November."
   },
   {
    "id": "p4_04",
-   "start": 70.415,
+   "start": 126.836,
    "dur": 6.833,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_04.wav",
    "text": "In September, Beta one point eight, the Adventure Update, added hunger, sprinting, and a creative mode."
   },
   {
    "id": "p4_04b",
-   "start": 77.548,
+   "start": 133.969,
    "dur": 5.415,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_04b.wav",
    "text": "Through the year, Beta also gained beds, tame wolves, maps, and pistons."
   },
   {
    "id": "p4_04c",
-   "start": 84.963,
+   "start": 141.384,
    "dur": 7.852,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_04c.wav",
    "text": "Around then, Mojang worked with Lego on a brick-built version of the game, called Brickcraft. Lego later pulled out, and it was cancelled."
   },
   {
    "id": "p4_05",
-   "start": 94.815,
+   "start": 151.236,
    "dur": 5.615,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_05.wav",
    "text": "By the seventh of November, 2011, Minecraft had sold more than four million copies."
   },
   {
    "id": "p4_06",
-   "start": 102.43,
+   "start": 158.851,
    "dur": 9.385,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_06.wav",
    "text": "Then Mojang held a convention of its own, called MineCon, at the Mandalay Bay hotel in Las Vegas. All four thousand five hundred tickets sold out."
   },
   {
    "id": "p4_07",
-   "start": 113.815,
+   "start": 170.236,
    "dur": 8.086,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_07.wav",
    "text": "On the eighteenth of November, 2011, during a presentation on the first day, the full version was released. Minecraft one point oh."
   },
   {
    "id": "p4_07b",
-   "start": 123.901,
+   "start": 180.322,
    "dur": 10.289,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_07b.wav",
    "text": "One point oh had an ending. A dimension called the End, a dragon to defeat, and a poem of about fifteen hundred words, written by the Irish novelist Julian Gough."
   },
   {
    "id": "p4_08",
-   "start": 136.19,
+   "start": 192.611,
    "dur": 5.344,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_08.wav",
    "text": "Two weeks later, on the first of December, Persson handed creative control of the game to Jeb."
   },
   {
    "id": "p4_09",
-   "start": 143.534,
+   "start": 199.955,
    "dur": 4.592,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_09.wav",
    "text": "He went off to start a space game of his own. He abandoned it around 2013."
   },
   {
    "id": "p4_09b",
-   "start": 148.976,
+   "start": 205.397,
    "dur": 5.35,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_09b.wav",
    "text": "He had revealed it in April 2012. A space sandbox called ten to the C."
   },
   {
    "id": "p4_10",
-   "start": 156.276,
+   "start": 212.697,
    "dur": 3.306,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_10.wav",
    "text": "Minecraft no longer depended on the man who started it."
   },
   {
    "id": "p4_11",
-   "start": 160.832,
+   "start": 217.253,
    "dur": 7.53,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p4_11.wav",
    "text": "Soon after the full release, Mojang hired the team behind Bukkit, a popular tool that people used to run their own Minecraft servers."

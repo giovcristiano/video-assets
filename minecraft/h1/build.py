@@ -163,7 +163,6 @@ P1 = era(1) + [
  D('infini', ['p1_13', 'p1_14'], 'mc_dig', cues={'i': 'Infiniminer', 'b': 'made of blocks', 'd': 'dug through', 'w': 'built with'}, title='Infiniminer, 2009', layers=[{'tex': 'grass', 'label': 'A game made of blocks', 'at': ['b', -.2]}, {'tex': 'dirt', 'label': 'Players dug through them', 'at': ['d', -.2]}, {'tex': 'stone', 'label': 'And built with them', 'at': ['w', -.2]}]),
  D('pieces', ['p1_15'], 'mc_craft', cues={'f': 'first person view', 'b': 'blocky look', 'o': 'one block'}, title='What he took from it', items=[{'icon': 'compass', 'label': 'First person view', 'slot': 3, 'at': ['f', -.2]}, {'icon': 'stone', 'label': 'The blocky look', 'slot': 4, 'at': ['b', -.2]}, {'icon': 'hammer', 'label': 'Building, block by block', 'slot': 5, 'at': ['o', -.4]}], res={'icon': 'grass', 'label': 'A new game', 'at': ['o', .8]}),
  D('jalbum', ['p1_16'], 'mc_load', cues={'j': 'jAlbum', 's': 'something new'}, title='A day job at jAlbum', bar={'at': ['s', -.6], 'dur': 1.8, 'txt': 'At home:', 'to': .15}, lines=[{'t': 'March 2009', 'at': ['j', -.4]}, {'t': 'Something new', 'c': YEL, 'at': ['s', -.1]}]),
- P('breathe1', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P2 = era(2) + [
  CP(2, 'What did the first version even look like?', NOTCH[0]),
@@ -185,7 +184,6 @@ P2 = era(2) + [
  D('firstmonth', ['p2_16'], 'mc_debug', cues={'p': 'thousand people had paid', 't': 'twenty thousand'}, title='Less than a month later', lines=[{'k': 'Paid', 'to': 1000, 'unit': '+', 'at': ['p', -.6]}, {'k': 'Signed up to play', 'to': 20000, 'vc': YEL, 'at': ['t', -.3]}]),
  D('hundredk', ['p2_17'], 'mc_xp', cues={'h': 'hundred thousand'}, at=['h', -.6], dur=1.6, to=100000, unit='+', label='Playing, January 2010 (Mojang)'),
  P('filming', ['p2_18'], post=.6),
- P('breathe2', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P3 = era(3) + [
  CP(3, 'Would anyone pay for an unfinished game?', NOTCH[1]),
@@ -209,12 +207,21 @@ P3 = era(3) + [
  D('guinness', ['p3_17'], 'mc_debug', cues={'g': 'Guinness', 's': 'seven seasons', 'e': 'eighty-nine'}, title='Guinness World Records: first Minecraft series on YouTube', lines=[{'k': 'Seasons', 'to': 7, 'at': ['s', -.3]}, {'k': 'Episodes', 'to': 89, 'vc': YEL, 'at': ['e', -.4]}]),
  D('yogs', ['p3_18'], 'mc_chat', cues={'o': 'Others followed', 'y': 'Yogscast', 's': 'Shadow of'}, msgs=[{'t': 'Others followed within days', 'at': ['o', -.1]}, {'t': 'The Yogscast (Britain): Shadow of Israphel, 2010', 'c': YEL, 'at': ['y', -.1]}], bar='/subscribe'),
  P('ads', ['p3_19'], post=.8),
- P('breathe3', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
+ D('herobrine', ['p3_20'], 'mc_chat', cues={'s': 'spread online', 'w': 'blank white eyes'}, msgs=[{'t': 'A story spreads online, 2010', 'at': ['s', -.2]}, {'t': 'A figure with blank white eyes', 'c': YEL, 'at': ['w', -.3]}]),
+ P('neverin', ['p3_21']),
+ D('removed', ['p3_22'], 'mc_book', cues={'p': 'played along', 'r': 'Removed Herobrine'}, head='Update notes', lines=[{'t': '...', 'at': .4, 'type': .3}, {'t': 'Removed Herobrine.', 'at': ['r', -.4], 'type': .8, 'c': '#7a0000'}], page='A running joke'),
+ D('villains', ['p3_23'], 'mc_rows', cues={'g': 'Guinness', 'n': 'number forty-six'}, title='Guinness World Records, 2013', rows=[{'icon': 'book', 'label': 'Poll: top 50 video game villains', 'at': ['g', -.2]}, {'icon': 'sword', 'label': 'No. 46: Herobrine', 'c': YEL, 'at': ['n', -.3]}]),
 ]
 P4 = era(4) + [
  CP(4, 'When is a game ever finished?', 'g_live_03'),
  D('igf', ['p4_00a', 'p4_00b'], 'mc_toast', cues={'m': 'March 2011', 's': 'Seumas McNally', 'a': 'audience award', 'b': 'still in Beta'}, big=True, items=[{'icon': 'star', 'title': 'IGF 2011, San Francisco', 't': 'Seumas McNally Grand Prize', 'at': ['s', -.3]}, {'icon': 'star', 'title': 'IGF 2011', 't': 'Audience Award', 'at': ['a', -.2]}]),
  D('tenm', ['p4_00c'], 'mc_xp', cues={'t': 'ten million'}, at=['t', -.5], dur=1.6, to=10, unit='M', label='Registered to play, July 2011 (Mojang)'),
+ D('valpha', ['p4_00d'], 'mc_toast', cues={'d': 'Daniel Rosenfeld', 'v': 'Volume Alpha'}, bg='p_c418', keep=True, b=.95, items=[{'icon': 'disc', 'title': 'C418, March 2011', 't': 'Minecraft: Volume Alpha', 'at': ['v', -.3]}]),
+ D('bydesign', ['p4_00e'], 'mc_sign', cues={'s': 'synthesizers', 'r': 'repetitive by design'}, lines=[{'t': '"A lot of the music', 'at': ['s', .6]}, {'t': 'I make is', 'at': ['r', -.9]}, {'t': 'repetitive', 'at': ['r', -.2], 'c': '#7a0000'}, {'t': 'by design."', 'at': ['r', .4]}]),
+ D('engine', ['p4_00f'], 'mc_debug', cues={'s': 'sound effects', 't': 'trial and error', 'c': 'crash'}, title='The sound', lines=[{'k': 'Sound effects', 'v': 'his too', 'at': ['s', -.2]}, {'k': 'Method', 'v': 'trial and error', 'at': ['t', -.2]}, {'k': 'Two songs at once', 'v': 'crash', 'vc': RED, 'at': ['c', -.3]}]),
+ D('vbeta', ['p4_00g'], 'mc_toast', cues={'v': 'Volume Beta', 'k': 'kept the rights'}, items=[{'icon': 'disc', 'title': 'November 2013', 't': 'Minecraft: Volume Beta', 'at': ['v', -.3]}, {'icon': 'key', 'title': 'The rights', 't': 'He kept both albums', 'at': ['k', -.2]}]),
+ P('third', ['p4_00h']),
+ P('raine', ['p4_00i']),
  D('scrolls', ['p4_01', 'p4_02'], 'mc_book', cues={'s': 'Scrolls', 't': 'trademark', 'z': 'ZeniMax', 'c': 'cease and desist'}, head='August 2011', lines=[{'t': 'Mojang\'s second game: Scrolls', 'at': ['s', -.2], 'type': 1.0}, {'t': 'A trademark application...', 'at': ['t', -.2], 'type': .9}, {'t': 'CEASE AND DESIST', 'c': '#8a0000', 's': 60, 'at': ['c', -.2], 'type': .6}, {'t': 'from the owner of The Elder Scrolls', 'at': ['c', 1.1], 'type': 1.2}], sign='The dispute ran for months', signAt=99),
  D('settle', ['p4_02b'], 'mc_trade', cues={'s': 'settled', 'z': 'ZeniMax took', 'l': 'keep the name'}, title='March 2012: settled', give=[{'icon': 'book', 'label': 'The trademark, to ZeniMax', 'at': ['z', -.2]}], get={'icon': 'key', 'label': 'Mojang keeps the name for Scrolls'}, dealAt=['l', -.1]),
  D('pocket', ['p4_03'], 'mc_hotbar', cues={'a': 'August', 'x': 'Xperia', 'o': 'other Android', 'i': 'iPhone'}, items=[{'icon': 'phone', 'label': 'Xperia Play, August 2011', 'at': ['x', -.2]}, {'icon': 'phone', 'label': 'Other Android phones', 'at': ['o', -.2]}, {'icon': 'phone', 'label': 'iPhone, November 2011', 'c': YEL, 'at': ['i', -.2]}], label='Pocket Edition', labelAt=['a', -.2]),
@@ -229,7 +236,6 @@ P4 = era(4) + [
  D('tenc', ['p4_09b'], 'mc_title', cues={'a': 'April 2012', 't': 'ten to the C'}, title='0x10c', sub='A space sandbox', buttons=[], splash='Revealed April 2012', splashAt=['a', -.1], version='Pronounced ten to the C', versionAt=['t', -.2], s=170),
  P('depend', ['p4_10'], post=1.0),
  D('bukkit', ['p4_11'], 'mc_servers', cues={'h': 'hired the team', 'b': 'Bukkit'}, title='Hired by Mojang', rows=[{'icon': 'hammer', 'name': 'The Bukkit team', 'motd': 'Software to run your own Minecraft servers', 'mc': YEL, 'players': 'Joined', 'at': ['b', -.2]}]),
- P('breathe4', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P5 = era(5) + [
  CP(5, 'How big can a company of twenty-five people get?', 'c_ps3'),
@@ -248,7 +254,6 @@ P5 = era(5) + [
  P('ostermalm', ['p5_11'], ['c_ostermalm'], label='Östermalm, Stockholm', sub='"Where the rich people live"', still=True),
  P('fame', ['p5_12'], [NOTCH[0]], still=True, pos='50% 22%'),
  D('eula', ['p5_13', 'p5_14'], 'mc_chat', cues={'e': 'enforcing', 'r': 'Rules that', 'f': 'furious', 'a': 'anger'}, msgs=[{'t': '[Mojang] We will enforce the licence agreement', 'c': YEL, 'at': ['e', -.2]}, {'t': 'In place for three years', 'c': '#aaaaaa', 'at': ['r', 0]}, {'who': 'player', 't': 'This is ridiculous', 'at': ['f', -.3]}, {'who': 'player', 't': 'Thanks for nothing', 'at': ['f', .5]}, {'who': 'player', 't': 'This is on you, Notch', 'c': RED, 'at': ['a', -.2]}]),
- P('breathe5', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P6 = era(6) + [
  CP(6, 'What would you do with two and a half billion dollars?', NOTCH[0]),
@@ -267,7 +272,6 @@ P6 = era(6) + [
  D('belongs', ['p6_15'], 'mc_book', cues={'m': 'Microsoft now', 'b': 'much bigger sense', 'a': 'all of you'}, head='notch.net, September 2014', page='Page 3 of 3', lines=[{'t': '"In one sense, it belongs to Microsoft now.', 'at': ['m', -1.4], 'type': 1.6}, {'t': 'In a much bigger sense,', 'at': ['b', -.4], 'type': .9}, {'t': 'it\'s belonged to all of you for a long time."', 'at': ['a', -1.0], 'type': 1.6}], sign='Notch', signAt=['a', 1.4]),
  D('done', ['p6_16', 'p6_17'], 'mc_rows', cues={'d': 'deal was done', 'p': 'one point eight', 'o': 'three hundred', 'm': 'a hundred million'}, title='November 2014: the deal is done', rows=[{'icon': 'gold', 'label': 'The founder (71%)', 'v': '$1.8 billion', 'c': '#1a6a00', 'at': ['p', -.4]}, {'icon': 'gold', 'label': 'His co-founder', 'v': '$300 million', 'at': ['o', -.3]}, {'icon': 'gold', 'label': 'The chief executive', 'v': '$100 million', 'at': ['m', -.3]}]),
  D('beverly', ['p6_18'], 'mc_trade', cues={'d': 'December', 's': 'seventy million', 'r': 'record', 'b': 'Beyoncé'}, title='December 2014', bg='c_beverly', keep=True, b=.95, give=[{'icon': 'money', 'n': '70M', 'label': '$70 million', 'at': ['s', -.3]}], get={'icon': 'door', 'label': 'A house in Beverly Hills'}, dealAt=['s', .9], foot='A Beverly Hills record at the time. Reportedly outbid Beyoncé and Jay-Z', footAt=['b', -.6]),
- P('breathe6', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P7 = era(7) + [
  CP(7, 'What happens to an indie game inside Microsoft?', 'g_edu_02'),
@@ -292,13 +296,16 @@ P7 = era(7) + [
  D('ten', ['p7_11'], 'mc_xp', cues={'t': 'turned ten', 's': 'one hundred and seventy-six', 'b': 'best-selling'}, at=['s', -.6], dur=1.6, from_=100, to=176, unit='M', label='Copies sold, May 2019 (ten years)', sub='The best-selling video game of all time', subAt=['b', -.2]),
  D('notinvited', ['p7_12'], 'mc_chat', cues={'n': 'not invited'}, msgs=[{'t': 'Minecraft: 10th anniversary', 'c': YEL, 'at': .3}, {'t': 'Persson was not invited', 'c': RED, 'at': ['n', -.4]}]),
  D('earth', ['p7_13'], 'mc_map', cues={'e': 'Minecraft Earth', 'r': 'real world'}, title='Minecraft Earth, announced May 2019', pins=[{'x': .3, 'y': .35, 't': 'Blocks', 'at': ['e', .2]}, {'x': .62, 'y': .55, 't': 'in the real world', 'at': ['r', -.3]}, {'x': .45, 'y': .75, 't': 'through your phone', 'at': ['r', .4]}]),
- P('breathe7', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P8 = era(8) + [
  CP(8, 'How do you grow the biggest game ever made?', 'c_mclive26'),
  D('two', ['p8_01'], 'mc_debug', cues={'e': 'eleventh', 't': 'two hundred million', 'p': 'a month'}, title='May 2020, the 11th birthday', lines=[{'k': 'Copies sold', 'to': 200, 'unit': ' million', 'at': ['t', -.6]}, {'k': 'Players a month', 'to': 126, 'unit': ' million', 'vc': YEL, 'at': ['p', -1.2]}]),
  D('studios', ['p8_01b'], 'mc_title', cues={'s': 'Mojang Studios'}, title='MOJANG STUDIOS', sub='The new name, 17 May 2020', buttons=[], splash='Several studios!', splashAt=['s', .4], s=150),
  D('rtx', ['p8_01c'], 'mc_hotbar', cues={'n': 'Nvidia', 'r': 'ray tracing', 'l': 'real light', 'f': 'reflections'}, items=[{'icon': 'torch', 'label': 'Real light', 'at': ['l', -.1]}, {'icon': 'water', 'label': 'Reflections', 'at': ['f', -.1]}], label='Ray tracing, April 2020', sub='A test version, with Nvidia', labelAt=['r', -.3]),
+ D('library', ['p8_01d'], 'mc_title', cues={'m': 'March 2020', 'r': 'Reporters', 'u': 'Uncensored Library'}, title='THE UNCENSORED LIBRARY', buttons=['Join Server'], splash='March 2020', splashAt=['m', 0], version='Reporters Without Borders', versionAt=['r', -.2], s=120),
+ D('banned', ['p8_01e'], 'mc_rows', cues={'b': 'blocked', 'e': 'Egypt', 'v': 'Vietnam'}, title='Banned journalism', rows=[{'icon': 'cross', 'label': 'Where news sites are blocked', 'c': '#a00000', 'at': ['b', -.3]}, {'icon': 'book', 'label': 'Egypt, Mexico, Russia', 'at': ['e', -.2]}, {'icon': 'book', 'label': 'Saudi Arabia, Vietnam', 'at': ['v', -1.0]}]),
+ P('writers', ['p8_01f']),
+ D('built', ['p8_01g'], 'mc_xp', cues={'t': 'two hundred and fifty', 'f': 'twenty-four'}, at=['t', -.5], dur=1.6, to=250, unit='h', label='Hours to build it', sub='An international team of 24'),
  D('dungeons', ['p8_02'], 'mc_toast', cues={'s': 'same month', 'd': 'Minecraft Dungeons'}, big=True, items=[{'icon': 'sword', 'title': 'May 2020', 't': 'Minecraft Dungeons', 'at': ['d', -.2]}]),
  D('nether2', ['p8_02b'], 'mc_dig', cues={'j': 'June 2020', 'b': 'new biomes', 't': 'ten years'}, title='The Nether', layers=[{'tex': 'netherrack', 'label': 'The Nether, 2010', 'at': .3}, {'tex': 'netherrack', 'label': 'Nether Update, 2020', 'sub': 'New biomes, new creatures', 'c': YEL, 'at': ['b', -.4]}]),
  D('mau', ['p8_03'], 'mc_xp', cues={'a': 'April 2021', 'o': 'one hundred and forty'}, at=['o', -.6], dur=1.6, from_=126, to=140, unit='M', label='Monthly players, April 2021'),
@@ -322,7 +329,6 @@ P8 = era(8) + [
  P('stars', ['p8_11b'], ['p_momoa'], label='Jason Momoa', sub='A Minecraft Movie, 2025', li=0, still=True, pos='50% 22%'),
  D('critics', ['p8_12', 'p8_13'], 'mc_hearts', cues={'f': 'forty-seven', 'n': 'nine hundred'}, from_=10, to=4.7, at=['f', -.4], dur=1.6, label='Critics who liked it: 47%', lines=[{'t': 'Worldwide box office: $961 million', 'c': YEL, 'at': ['n', -.4]}]),
  D('sequel', ['p8_14'], 'mc_days', cues={'s': 'sequel', 't': 'twenty-third'}, at=['s', -.2], dur=2.2, from_=1, to=23, label='The sequel: 23 July 2027'),
- P('breathe8', [], None, pre=0, post=14.0),   # a pause with no narration at the chapter's end: the game on its own, under the music
 ]
 P9 = era(9) + [
  CP(9, 'Is Minecraft ever going to be finished?', 'c_mclive26'),

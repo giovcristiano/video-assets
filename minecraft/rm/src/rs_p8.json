@@ -1,5 +1,5 @@
 {
- "total": 281.873,
+ "total": 308.043,
  "scenes": [
   {
    "name": "part8",
@@ -75,7 +75,7 @@
       "out": 11.14
      }
     ],
-    "seed": 138,
+    "seed": 141,
     "flat": true,
     "bg": {
      "src": "g_caves_02",
@@ -146,7 +146,7 @@
       "out": 5.97
      }
     ],
-    "seed": 139,
+    "seed": 142,
     "flat": true,
     "bg": {
      "src": "g_caves_03",
@@ -219,7 +219,7 @@
       "out": 9.83
      }
     ],
-    "seed": 140,
+    "seed": 143,
     "flat": true,
     "bg": {
      "src": "g_caves_04",
@@ -262,6 +262,295 @@
    ]
   },
   {
+   "name": "library",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_title",
+      "title": "THE UNCENSORED LIBRARY",
+      "buttons": [
+       "Join Server"
+      ],
+      "splash": "March 2020",
+      "splashAt": [
+       "m",
+       0
+      ],
+      "version": "Reporters Without Borders",
+      "versionAt": [
+       "r",
+       -0.2
+      ],
+      "s": 120,
+      "at": 0,
+      "out": 5.29
+     }
+    ],
+    "seed": 144,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_06",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 39.791,
+   "dur": 10.012,
+   "cues": {
+    "m": 0.57,
+    "r": 2.89,
+    "u": 6.49,
+    "L_p8_01d": 0.25,
+    "E_p8_01d": 8.262
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01d"
+   ],
+   "snd": [
+    [
+     "ui",
+     39.791
+    ],
+    [
+     "pop",
+     40.361
+    ]
+   ]
+  },
+  {
+   "name": "banned",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_rows",
+      "title": "Banned journalism",
+      "rows": [
+       {
+        "icon": "cross",
+        "label": "Where news sites are blocked",
+        "c": "#a00000",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "icon": "book",
+        "label": "Egypt, Mexico, Russia",
+        "at": [
+         "e",
+         -0.2
+        ]
+       },
+       {
+        "icon": "book",
+        "label": "Saudi Arabia, Vietnam",
+        "at": [
+         "v",
+         -1.0
+        ]
+       }
+      ],
+      "at": [
+       "b",
+       -1.0
+      ],
+      "out": 12.4
+     }
+    ],
+    "seed": 145,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 49.803,
+   "dur": 13.605,
+   "cues": {
+    "b": 3.798,
+    "e": 7.678,
+    "v": 10.998,
+    "L_p8_01e": 0.25,
+    "E_p8_01e": 11.855
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01e"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.601
+    ],
+    [
+     "tick",
+     53.301
+    ],
+    [
+     "tick",
+     57.281
+    ],
+    [
+     "tick",
+     59.801
+    ]
+   ]
+  },
+  {
+   "name": "writers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_caves_08",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.953666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_02",
+      "at": 2.55,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.953666666666667,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_03",
+      "at": 5.11,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.953666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 146,
+    "flat": true
+   },
+   "start": 63.408,
+   "dur": 7.661,
+   "cues": {
+    "L_p8_01f": 0.2,
+    "E_p8_01f": 7.211
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01f"
+   ],
+   "snd": [
+    [
+     "paper",
+     63.408
+    ],
+    [
+     "paper",
+     65.758
+    ],
+    [
+     "paper",
+     68.318
+    ]
+   ]
+  },
+  {
+   "name": "built",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "t",
+       -0.5
+      ],
+      "dur": 1.6,
+      "to": 250,
+      "unit": "h",
+      "label": "Hours to build it",
+      "sub": "An international team of 24",
+      "out": 7.69
+     }
+    ],
+    "seed": 147,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 71.069,
+   "dur": 8.892,
+   "cues": {
+    "t": 4.942,
+    "f": 3.502,
+    "L_p8_01g": 0.25,
+    "E_p8_01g": 7.142
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01g"
+   ],
+   "snd": [
+    [
+     "ui",
+     75.511
+    ],
+    [
+     "roll",
+     75.511,
+     77.111
+    ],
+    [
+     "land",
+     77.111
+    ]
+   ]
+  },
+  {
    "name": "dungeons",
    "comp": "t",
    "props": {
@@ -287,10 +576,10 @@
       "out": 4.23
      }
     ],
-    "seed": 141,
+    "seed": 148,
     "flat": true,
     "bg": {
-     "src": "g_caves_06",
+     "src": "g_trails_05",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -300,7 +589,7 @@
      ]
     }
    },
-   "start": 39.791,
+   "start": 79.961,
    "dur": 7.59,
    "cues": {
     "s": 0.672,
@@ -315,15 +604,15 @@
    "snd": [
     [
      "ui",
-     40.723
+     80.893
     ],
     [
      "pop",
-     41.423
+     81.593
     ],
     [
      "whoosh1",
-     41.323
+     81.493
     ]
    ]
   },
@@ -356,10 +645,10 @@
       "out": 6.48
      }
     ],
-    "seed": 142,
+    "seed": 149,
     "flat": true,
     "bg": {
-     "src": "g_caves_07",
+     "src": "g_trails_06",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -369,7 +658,7 @@
      ]
     }
    },
-   "start": 47.381,
+   "start": 87.551,
    "dur": 10.53,
    "cues": {
     "j": 0.517,
@@ -385,15 +674,15 @@
    "snd": [
     [
      "ui",
-     47.381
+     87.551
     ],
     [
      "thud",
-     47.681
+     87.851
     ],
     [
      "thud",
-     51.258
+     91.428
     ]
    ]
   },
@@ -416,10 +705,10 @@
       "out": 6.18
      }
     ],
-    "seed": 143,
+    "seed": 150,
     "flat": true,
     "bg": {
-     "src": "g_caves_08",
+     "src": "g_trails_07",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -429,7 +718,7 @@
      ]
     }
    },
-   "start": 57.911,
+   "start": 98.081,
    "dur": 7.381,
    "cues": {
     "a": 0.602,
@@ -444,16 +733,16 @@
    "snd": [
     [
      "ui",
-     59.633
+     99.803
     ],
     [
      "roll",
-     59.633,
-     61.233
+     99.803,
+     101.403
     ],
     [
      "land",
-     61.233
+     101.403
     ]
    ]
   },
@@ -492,10 +781,10 @@
       "out": 9.89
      }
     ],
-    "seed": 144,
+    "seed": 151,
     "flat": true,
     "bg": {
-     "src": "g_trails_02",
+     "src": "g_dungeons_01",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -505,7 +794,7 @@
      ]
     }
    },
-   "start": 65.292,
+   "start": 105.462,
    "dur": 11.088,
    "cues": {
     "s": 2.708,
@@ -521,15 +810,15 @@
    "snd": [
     [
      "ui",
-     71.9
+     112.07
     ],
     [
      "tick",
-     72.6
+     112.77
     ],
     [
      "tick",
-     73.56
+     113.73
     ]
    ]
   },
@@ -566,10 +855,10 @@
       "out": 6.24
      }
     ],
-    "seed": 145,
+    "seed": 152,
     "flat": true,
     "bg": {
-     "src": "g_trails_03",
+     "src": "g_dungeons_02",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -579,7 +868,7 @@
      ]
     }
    },
-   "start": 76.38,
+   "start": 116.55,
    "dur": 7.439,
    "cues": {
     "c": 1.54,
@@ -594,17 +883,17 @@
    "snd": [
     [
      "ui",
-     76.82
+     116.99
     ],
     [
      "type",
-     77.52,
+     117.69,
      0.7,
      5
     ],
     [
      "type",
-     79.22,
+     119.39,
      1.4,
      14
     ]
@@ -633,10 +922,10 @@
       "out": 7.02
      }
     ],
-    "seed": 146,
+    "seed": 153,
     "flat": true,
     "bg": {
-     "src": "g_trails_04",
+     "src": "g_d25_02",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -646,7 +935,7 @@
      ]
     }
    },
-   "start": 83.819,
+   "start": 123.989,
    "dur": 11.54,
    "cues": {
     "d": 1.421,
@@ -662,15 +951,15 @@
    "snd": [
     [
      "ui",
-     86.54
+     126.71
     ],
     [
      "sub",
-     86.54
+     126.71
     ],
     [
      "stamp",
-     86.69
+     126.86
     ]
    ]
   },
@@ -681,7 +970,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "g_trails_05",
+      "src": "g_d25_04",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
@@ -696,7 +985,7 @@
      },
      {
       "k": "zphoto",
-      "src": "g_trails_06",
+      "src": "g_caves_02",
       "at": 3.7,
       "credit": "",
       "b": 1.0,
@@ -710,10 +999,10 @@
       ]
      }
     ],
-    "seed": 147,
+    "seed": 154,
     "flat": true
    },
-   "start": 95.359,
+   "start": 135.529,
    "dur": 7.397,
    "cues": {
     "L_p8_04b": 0.2,
@@ -726,11 +1015,11 @@
    "snd": [
     [
      "paper",
-     95.359
+     135.529
     ],
     [
      "paper",
-     98.859
+     139.029
     ]
    ]
   },
@@ -762,10 +1051,10 @@
       "out": 6.49
      }
     ],
-    "seed": 148,
+    "seed": 155,
     "flat": true,
     "bg": {
-     "src": "g_trails_07",
+     "src": "g_caves_03",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -775,7 +1064,7 @@
      ]
     }
    },
-   "start": 102.756,
+   "start": 142.926,
    "dur": 7.689,
    "cues": {
     "l": 0.522,
@@ -790,11 +1079,11 @@
    "snd": [
     [
      "ui",
-     105.618
+     145.788
     ],
     [
      "tick",
-     106.318
+     146.488
     ]
    ]
   },
@@ -818,10 +1107,10 @@
       "out": 6.75
      }
     ],
-    "seed": 149,
+    "seed": 156,
     "flat": true,
     "bg": {
-     "src": "g_dungeons_01",
+     "src": "g_caves_04",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -831,7 +1120,7 @@
      ]
     }
    },
-   "start": 110.445,
+   "start": 150.615,
    "dur": 7.954,
    "cues": {
     "o": 3.985,
@@ -845,16 +1134,16 @@
    "snd": [
     [
      "ui",
-     113.93
+     154.1
     ],
     [
      "roll",
-     113.93,
-     115.53
+     154.1,
+     155.7
     ],
     [
      "land",
-     115.53
+     155.7
     ]
    ]
   },
@@ -896,10 +1185,10 @@
       "out": 10.69
      }
     ],
-    "seed": 150,
+    "seed": 157,
     "flat": true,
     "bg": {
-     "src": "g_dungeons_02",
+     "src": "g_caves_06",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -909,7 +1198,7 @@
      ]
     }
    },
-   "start": 118.399,
+   "start": 158.569,
    "dur": 14.16,
    "cues": {
     "h": 3.511,
@@ -925,15 +1214,15 @@
    "snd": [
     [
      "ui",
-     122.25
+     162.42
     ],
     [
      "tick",
-     122.95
+     163.12
     ],
     [
      "tick",
-     126.49
+     166.66
     ]
    ]
   },
@@ -983,10 +1272,10 @@
       "out": 16.78
      }
     ],
-    "seed": 151,
+    "seed": 158,
     "flat": true,
     "bg": {
-     "src": "g_d25_02",
+     "src": "g_caves_07",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -996,7 +1285,7 @@
      ]
     }
    },
-   "start": 132.559,
+   "start": 172.729,
    "dur": 17.984,
    "cues": {
     "h": 3.551,
@@ -1017,19 +1306,19 @@
    "snd": [
     [
      "ui",
-     138.77
+     178.94
     ],
     [
      "tick",
-     139.47
+     179.64
     ],
     [
      "tick",
-     143.43
+     183.6
     ],
     [
      "tick",
-     145.57
+     185.74
     ]
    ]
   },
@@ -1068,10 +1357,10 @@
       "out": 8.16
      }
     ],
-    "seed": 152,
+    "seed": 159,
     "flat": true,
     "bg": {
-     "src": "g_d25_04",
+     "src": "g_caves_08",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1081,7 +1370,7 @@
      ]
     }
    },
-   "start": 150.543,
+   "start": 190.713,
    "dur": 9.36,
    "cues": {
     "a": 0.513,
@@ -1097,21 +1386,21 @@
    "snd": [
     [
      "ui",
-     155.336
+     195.506
     ],
     [
      "ticks",
-     155.336,
+     195.506,
      6,
      0.3333333333333333
     ],
     [
      "tick",
-     151.056
+     191.226
     ],
     [
      "tick",
-     155.936
+     196.106
     ]
    ]
   },
@@ -1134,10 +1423,10 @@
       "out": 5.25
      }
     ],
-    "seed": 153,
+    "seed": 160,
     "flat": true,
     "bg": {
-     "src": "g_caves_02",
+     "src": "g_trails_02",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1147,7 +1436,7 @@
      ]
     }
    },
-   "start": 159.903,
+   "start": 200.073,
    "dur": 6.447,
    "cues": {
     "o": 0.633,
@@ -1162,16 +1451,16 @@
    "snd": [
     [
      "ui",
-     162.296
+     202.466
     ],
     [
      "roll",
-     162.296,
-     163.896
+     202.466,
+     204.066
     ],
     [
      "land",
-     163.896
+     204.066
     ]
    ]
   },
@@ -1216,10 +1505,10 @@
       "out": 17.63
      }
     ],
-    "seed": 154,
+    "seed": 161,
     "flat": true,
     "bg": {
-     "src": "g_caves_03",
+     "src": "g_trails_03",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1229,7 +1518,7 @@
      ]
     }
    },
-   "start": 166.35,
+   "start": 206.52,
    "dur": 20.828,
    "cues": {
     "s": 0.467,
@@ -1250,19 +1539,19 @@
    "snd": [
     [
      "ui",
-     178.757
+     218.927
     ],
     [
      "tick",
-     179.457
+     219.627
     ],
     [
      "tick",
-     180.217
+     220.387
     ],
     [
      "tick",
-     181.377
+     221.547
     ]
    ]
   },
@@ -1289,10 +1578,10 @@
       "out": 10.54
      }
     ],
-    "seed": 155,
+    "seed": 162,
     "flat": true,
     "bg": {
-     "src": "g_caves_04",
+     "src": "g_trails_04",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1302,7 +1591,7 @@
      ]
     }
    },
-   "start": 187.178,
+   "start": 227.348,
    "dur": 11.738,
    "cues": {
     "s": 2.379,
@@ -1318,16 +1607,16 @@
    "snd": [
     [
      "ui",
-     190.797
+     230.967
     ],
     [
      "roll",
-     190.797,
-     194.197
+     230.967,
+     234.367
     ],
     [
      "land",
-     194.197
+     234.367
     ]
    ]
   },
@@ -1348,10 +1637,10 @@
       "out": 4.72
      }
     ],
-    "seed": 156,
+    "seed": 163,
     "flat": true,
     "bg": {
-     "src": "g_caves_06",
+     "src": "g_trails_05",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1361,7 +1650,7 @@
      ]
     }
    },
-   "start": 198.916,
+   "start": 239.086,
    "dur": 5.92,
    "cues": {
     "r": 2.801,
@@ -1375,15 +1664,15 @@
    "snd": [
     [
      "ui",
-     201.417
+     241.587
     ],
     [
      "sub",
-     201.417
+     241.587
     ],
     [
      "stamp",
-     201.567
+     241.737
     ]
    ]
   },
@@ -1410,10 +1699,10 @@
       "out": 8.43
      }
     ],
-    "seed": 157,
+    "seed": 164,
     "flat": true,
     "bg": {
-     "src": "g_caves_07",
+     "src": "g_trails_06",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1423,7 +1712,7 @@
      ]
     }
    },
-   "start": 204.836,
+   "start": 245.006,
    "dur": 9.634,
    "cues": {
     "o": 3.586,
@@ -1439,17 +1728,17 @@
    "snd": [
     [
      "ui",
-     209.722
+     249.892
     ],
     [
      "ticks",
-     209.722,
+     249.892,
      3,
      1.1333333333333333
     ],
     [
      "land",
-     213.122
+     253.292
     ]
    ]
   },
@@ -1499,10 +1788,10 @@
       "out": 9.67
      }
     ],
-    "seed": 158,
+    "seed": 165,
     "flat": true,
     "bg": {
-     "src": "g_caves_08",
+     "src": "g_trails_07",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1512,7 +1801,7 @@
      ]
     }
    },
-   "start": 214.47,
+   "start": 254.64,
    "dur": 10.871,
    "cues": {
     "v": 2.272,
@@ -1530,19 +1819,19 @@
    "snd": [
     [
      "ui",
-     217.382
+     257.552
     ],
     [
      "pop",
-     218.082
+     258.252
     ],
     [
      "pop",
-     219.362
+     259.532
     ],
     [
      "pop",
-     220.402
+     260.572
     ]
    ]
   },
@@ -1572,10 +1861,10 @@
       "out": 5.75
      }
     ],
-    "seed": 159,
+    "seed": 166,
     "flat": true,
     "bg": {
-     "src": "g_trails_02",
+     "src": "g_dungeons_01",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1585,7 +1874,7 @@
      ]
     }
    },
-   "start": 225.341,
+   "start": 265.511,
    "dur": 6.951,
    "cues": {
     "c": 3.921,
@@ -1599,15 +1888,15 @@
    "snd": [
     [
      "ui",
-     228.262
+     268.432
     ],
     [
      "pop",
-     228.962
+     269.132
     ],
     [
      "whoosh1",
-     228.862
+     269.032
     ]
    ]
   },
@@ -1635,10 +1924,10 @@
       "out": 14.53
      }
     ],
-    "seed": 160,
+    "seed": 167,
     "flat": true,
     "bg": {
-     "src": "g_trails_03",
+     "src": "g_dungeons_02",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1648,7 +1937,7 @@
      ]
     }
    },
-   "start": 232.292,
+   "start": 272.462,
    "dur": 15.727,
    "cues": {
     "f": 2.521,
@@ -1667,16 +1956,16 @@
    "snd": [
     [
      "ui",
-     238.833
+     279.003
     ],
     [
      "roll",
-     238.833,
-     240.433
+     279.003,
+     280.603
     ],
     [
      "land",
-     240.433
+     280.603
     ]
    ]
   },
@@ -1705,7 +1994,7 @@
      },
      {
       "k": "zphoto",
-      "src": "g_trails_04",
+      "src": "g_d25_02",
       "at": 2.91,
       "credit": "",
       "b": 1.0,
@@ -1720,10 +2009,10 @@
       "pos": "50% 22%"
      }
     ],
-    "seed": 161,
+    "seed": 168,
     "flat": true
    },
-   "start": 248.019,
+   "start": 288.189,
    "dur": 5.827,
    "cues": {
     "L_p8_11b": 0.2,
@@ -1736,11 +2025,11 @@
    "snd": [
     [
      "paper",
-     248.019
+     288.189
     ],
     [
      "paper",
-     250.729
+     290.899
     ]
    ]
   },
@@ -1772,10 +2061,10 @@
       "out": 6.82
      }
     ],
-    "seed": 162,
+    "seed": 169,
     "flat": true,
     "bg": {
-     "src": "g_trails_05",
+     "src": "g_d25_04",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1785,7 +2074,7 @@
      ]
     }
    },
-   "start": 253.846,
+   "start": 294.016,
    "dur": 8.021,
    "cues": {
     "f": 0.717,
@@ -1803,17 +2092,17 @@
    "snd": [
     [
      "ui",
-     254.163
+     294.333
     ],
     [
      "ticks",
-     254.163,
+     294.333,
      6,
      0.26666666666666666
     ],
     [
      "tick",
-     257.103
+     297.273
     ]
    ]
   },
@@ -1835,10 +2124,10 @@
       "out": 4.51
      }
     ],
-    "seed": 163,
+    "seed": 170,
     "flat": true,
     "bg": {
-     "src": "g_trails_06",
+     "src": "g_caves_02",
      "cap": "",
      "b": 1.0,
      "sat": 1.0,
@@ -1848,7 +2137,7 @@
      ]
     }
    },
-   "start": 261.867,
+   "start": 302.037,
    "dur": 5.706,
    "cues": {
     "s": 0.516,
@@ -1863,129 +2152,17 @@
    "snd": [
     [
      "ui",
-     262.183
+     302.353
     ],
     [
      "ticks",
-     262.183,
+     302.353,
      10,
      0.22000000000000003
     ],
     [
      "land",
-     264.383
-    ]
-   ]
-  },
-  {
-   "name": "breathe8",
-   "comp": "t",
-   "props": {
-    "els": [
-     {
-      "k": "zphoto",
-      "src": "g_trails_07",
-      "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_dungeons_01",
-      "at": 2.74,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.09,
-       1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_dungeons_02",
-      "at": 5.48,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_d25_02",
-      "at": 8.22,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.09,
-       1.02
-      ]
-     },
-     {
-      "k": "zphoto",
-      "src": "g_d25_04",
-      "at": 10.96,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 3.1399999999999997,
-      "zoom": [
-       1.02,
-       1.09
-      ]
-     }
-    ],
-    "seed": 164,
-    "flat": true
-   },
-   "start": 267.573,
-   "dur": 14.0,
-   "cues": {},
-   "enter": "cut",
-   "lines": [],
-   "snd": [
-    [
-     "paper",
-     267.573
-    ],
-    [
-     "paper",
-     270.113
-    ],
-    [
-     "paper",
-     272.853
-    ],
-    [
-     "paper",
-     275.593
-    ],
-    [
-     "paper",
-     278.333
+     304.553
     ]
    ]
   }
@@ -2013,190 +2190,218 @@
    "text": "A month earlier, Nvidia had released a test version of Minecraft with ray tracing, real light and reflections, for players with its newest graphics cards."
   },
   {
-   "id": "p8_02",
+   "id": "p8_01d",
    "start": 40.041,
+   "dur": 8.012,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01d.wav",
+   "text": "In March 2020, the press freedom group Reporters Without Borders opened a Minecraft server called the Uncensored Library."
+  },
+  {
+   "id": "p8_01e",
+   "start": 50.053,
+   "dur": 11.605,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01e.wav",
+   "text": "Minecraft could still be reached in countries where news sites were blocked. So the library was filled with banned journalism, from Egypt, Mexico, Russia, Saudi Arabia and Vietnam."
+  },
+  {
+   "id": "p8_01f",
+   "start": 63.608,
+   "dur": 7.011,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01f.wav",
+   "text": "Its writers included journalists who had been censored or arrested, and Jamal Khashoggi, who was killed in 2018."
+  },
+  {
+   "id": "p8_01g",
+   "start": 71.319,
+   "dur": 6.892,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01g.wav",
+   "text": "Its neoclassical building took an international team of twenty-four people about two hundred and fifty hours to build."
+  },
+  {
+   "id": "p8_02",
+   "start": 80.211,
    "dur": 5.59,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_02.wav",
    "text": "That same month, it released Minecraft Dungeons, a dungeon crawler built with another studio."
   },
   {
    "id": "p8_02b",
-   "start": 47.631,
+   "start": 87.801,
    "dur": 8.53,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_02b.wav",
    "text": "In June 2020, the Nether Update gave the fiery underworld new biomes and new creatures, ten years after it first appeared."
   },
   {
    "id": "p8_03",
-   "start": 58.161,
+   "start": 98.331,
    "dur": 5.381,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_03.wav",
    "text": "By April 2021, there were one hundred and forty million monthly players."
   },
   {
    "id": "p8_03b",
-   "start": 65.542,
+   "start": 105.712,
    "dur": 9.088,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_03b.wav",
    "text": "The next update was so big that Mojang split it in two. Caves and Cliffs arrived in two parts in 2021, in June and in November."
   },
   {
    "id": "p8_03c",
-   "start": 76.63,
+   "start": 116.8,
    "dur": 5.439,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_03c.wav",
    "text": "Mojang said it wanted to avoid crunch, and that the pandemic had made working together harder."
   },
   {
    "id": "p8_04",
-   "start": 84.069,
+   "start": 124.239,
    "dur": 9.54,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_04.wav",
    "text": "Minecraft Earth did not last. It was shut down on the thirtieth of June, 2021. Players who had spent money in it were given a free copy of Minecraft."
   },
   {
    "id": "p8_04b",
-   "start": 95.559,
+   "start": 135.729,
    "dur": 6.597,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_04b.wav",
    "text": "Mojang blamed the pandemic. A game built around walking around outside no longer fitted the world."
   },
   {
    "id": "p8_05",
-   "start": 103.006,
+   "start": 143.176,
    "dur": 5.689,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05.wav",
    "text": "In late 2021, Minecraft videos on YouTube passed one trillion views."
   },
   {
    "id": "p8_05b",
-   "start": 110.695,
+   "start": 150.865,
    "dur": 5.954,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05b.wav",
    "text": "By 2024, YouTube said Minecraft videos had passed one and a half trillion views."
   },
   {
    "id": "p8_05c",
-   "start": 118.649,
+   "start": 158.819,
    "dur": 12.16,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05c.wav",
    "text": "Players ran their own worlds, too. The biggest server, Hypixel, says nearly thirty-nine million different players have joined it. About half, it estimates, of everyone who ever bought the Java version."
   },
   {
    "id": "p8_05d",
-   "start": 132.809,
+   "start": 172.979,
    "dur": 9.058,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05d.wav",
    "text": "Hypixel's founders set out to make a game of their own, called Hytale. Riot Games, which had bought their studio, cancelled it in June 2025."
   },
   {
    "id": "p8_05e",
-   "start": 142.167,
+   "start": 182.337,
    "dur": 6.626,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05e.wav",
    "text": "That November, the founder bought it back. Hytale went into early access in January 2026."
   },
   {
    "id": "p8_06",
-   "start": 150.793,
+   "start": 190.963,
    "dur": 7.36,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_06.wav",
    "text": "In April 2023 came Minecraft Legends, a strategy game. It stopped receiving updates the following January."
   },
   {
    "id": "p8_07",
-   "start": 160.153,
+   "start": 200.323,
    "dur": 4.447,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07.wav",
    "text": "In October 2023, sales passed three hundred million."
   },
   {
    "id": "p8_07b",
-   "start": 166.6,
+   "start": 206.77,
    "dur": 10.115,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07b.wav",
    "text": "Since 2017, players had been voting, usually once a year at Minecraft Live, on which of three new creatures would join the game. The other two were left out."
   },
   {
    "id": "p8_07c",
-   "start": 177.015,
+   "start": 217.185,
    "dur": 8.413,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07c.wav",
    "text": "In October 2023, the choice was a crab, an armadillo, or a penguin. Players had had enough of losing creatures they liked."
   },
   {
    "id": "p8_07d",
-   "start": 187.428,
+   "start": 227.598,
    "dur": 9.738,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07d.wav",
    "text": "A petition to end the vote went up on the sixth of October. It passed three hundred thousand signatures in a few days, and more than five hundred and thirty thousand in the end."
   },
   {
    "id": "p8_07e",
-   "start": 199.166,
+   "start": 239.336,
    "dur": 3.92,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07e.wav",
    "text": "In September 2024, Mojang retired the mob vote."
   },
   {
    "id": "p8_08",
-   "start": 205.086,
+   "start": 245.256,
    "dur": 7.634,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_08.wav",
    "text": "Mojang also changed how the game grows. Instead of one big update a year, smaller game drops, several times a year."
   },
   {
    "id": "p8_09",
-   "start": 214.72,
+   "start": 254.89,
    "dur": 8.871,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_09.wav",
    "text": "In 2025, it announced Vibrant Visuals. Dynamic shadows, reflections and fog, without the need for an expensive graphics card."
   },
   {
    "id": "p8_09b",
-   "start": 225.591,
+   "start": 265.761,
    "dur": 4.951,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_09b.wav",
    "text": "It arrived in June 2025, as part of an update called Chase the Skies."
   },
   {
    "id": "p8_10",
-   "start": 232.542,
+   "start": 272.712,
    "dur": 3.011,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_10.wav",
    "text": "And in April 2025, there was a film."
   },
   {
    "id": "p8_11",
-   "start": 235.853,
+   "start": 276.023,
    "dur": 10.416,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_11.wav",
    "text": "A Minecraft Movie, directed by Jared Hess, made three hundred and thirteen million dollars around the world in its first week. A record for a video game adaptation."
   },
   {
    "id": "p8_11b",
-   "start": 248.219,
+   "start": 288.389,
    "dur": 5.177,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_11b.wav",
    "text": "It starred Jack Black, as Steve, the game's default character, and Jason Momoa."
   },
   {
    "id": "p8_12",
-   "start": 254.096,
+   "start": 294.266,
    "dur": 2.636,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_12.wav",
    "text": "Only forty-seven percent of critics liked it."
   },
   {
    "id": "p8_13",
-   "start": 257.032,
+   "start": 297.202,
    "dur": 3.085,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_13.wav",
    "text": "It made nine hundred and sixty-one million dollars anyway."
   },
   {
    "id": "p8_14",
-   "start": 262.117,
+   "start": 302.287,
    "dur": 3.706,
    "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_14.wav",
    "text": "A sequel was set for the twenty-third of July, 2027."
