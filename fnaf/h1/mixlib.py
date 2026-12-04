@@ -197,11 +197,21 @@ def part_end(t, track, off, g=-11):
     """section end: boom + a chord from the bed dying over black"""
     fx(2299, t, -14); chord(track, off, t, g=g - 3, dec=1.1, d=1.5)   # v7: a short soft close, not a boom over black
 
+def ride(m, ceil=float(os.environ.get('MUSIC_CEIL', -34)), win=.4):
+    """Rachel 4 Dec: no music swell may stand out from the rest. Ride the music down wherever its short-term level passes `ceil` dBFS (RMS)."""
+    x = m.mean(1) ** 2; h = int(win * SR); k = np.ones(h) / h
+    lev = 10 * np.log10(np.convolve(x, k, 'same') + 1e-12)
+    g = np.minimum(1.0, 10 ** ((ceil - lev) / 20))
+    a = int(.25 * SR); g = -np.convolve(-np.pad(g, (a, a), mode='edge'), np.ones(1), 'same')[a:-a]
+    from scipy.ndimage import minimum_filter1d, uniform_filter1d
+    g = uniform_filter1d(minimum_filter1d(g, int(.5 * SR)), int(.3 * SR))     # hold the lowest gain around each swell, then smooth
+    return m * g[:, None]
+
 def master(silences=(), fade_out=None):
     vo_st = np.stack([vo, vo], 1); t = np.arange(int(1.6 * SR)) / SR
     irr = np.stack([lp(rng.normal(0, 1, len(t)), 3500) * np.exp(-t * 6.9 / 1.3) for _ in range(2)], 1) / 60   # 22 Nov: 5000 -> 3500 Hz, wet .5 -> .4: no hissy tails
     wet = np.stack([fftconvolve(sfx[:, c_], irr[:, c_])[:N] for c_ in range(2)], 1); sfx_m = sfx + wet * .4
-    mus = music
+    mus = ride(music)
     mix = hp(vo_st + mus + sfx_m, 28)
     for a, b in silences:
         a_, b_ = int(a * SR), int(b * SR)
