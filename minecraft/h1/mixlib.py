@@ -195,12 +195,12 @@ def part_end(t, track, off, g=-11):
     """section end: boom + a chord from the bed dying over black"""
     fx(2299, t, -14); chord(track, off, t, g=g - 3, dec=1.1, d=1.5)   # v7: a short soft close, not a boom over black
 
-MUS_T0 = float(os.environ.get('MUS_T0', '-30.0'))     # 4 Dec, Rachel (Minecraft): violin swells "WAY too loud ... adjust it to the rest of the music": the music bus is held at one level
+MUS_T0 = float(os.environ.get('MUS_T0', '-33.0'))     # 4 Dec, Rachel (Minecraft): violin swells "WAY too loud ... adjust it to the rest of the music": the music bus is held at one level
 def level_music(m, win=.8, cut=-24., boost=14., floor=-72.):
     """slow leveller on the whole music bus: short-term loudness is pulled to MUS_T0 (minus the voice duck), so a swell in a track can't jump out
     and a quiet stretch can't leave a hole; at most `cut` dB down / `boost` dB up, and near-silence (fades, black) is left alone"""
     e = uniform_filter1d(m.mean(1) ** 2, int(win * SR)); r = 10 * np.log10(e + 1e-12)
-    tgt = MUS_T0 - 11. * duck[:len(r)]
+    tgt = MUS_T0 - 8. * duck[:len(r)]     # under the voice about where it always sat (-41); between lines no higher than -33
     g = np.clip(tgt - r, cut, boost); g[r < floor] = np.minimum(g[r < floor], 0)
     g = minimum_filter1d(g, int(.4 * SR)); g = uniform_filter1d(g, int(.4 * SR))
     print('music leveller: bus level p50 %.1f p95 %.1f dB, gain p5 %.1f p50 %.1f p95 %.1f dB' % (np.percentile(r[r > floor], 50), np.percentile(r[r > floor], 95), *np.percentile(g, [5, 50, 95])), file=sys.stderr)
