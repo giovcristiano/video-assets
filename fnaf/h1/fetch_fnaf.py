@@ -86,7 +86,7 @@ elif PART == 'web':
                     if r.status_code != 429: break
                     time.sleep(30 + 15 * tr)
                 if r.ok: open(f'out/web/{a[1]}', 'wb').write(r.content)
-                time.sleep(6)
+                time.sleep(12)
             elif a[0] == 'scrape':
                 r = requests.get(a[2], headers=H, timeout=60); L('page', a[2], r.status_code, len(r.text))
                 open(f'out/web/{a[1]}_page.html', 'w').write(r.text)
