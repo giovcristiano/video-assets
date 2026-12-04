@@ -110,7 +110,7 @@ MUSIC_TRIM = float(os.environ.get('MUSIC_TRIM', '-0.4'))    # 20 Nov, Gio: "turn
                                                             # ElevenLabs beds sat about 19 dB under the voice, Nvidia's (approved) 15.5: +3 dB puts the film at that balance.
 def bed(name, t0, t1, off, g, auto, duck_db=-11., fin=.4, fout=.4, lowp=None):
     """track `name`: absolute [t0,t1] plays track time [t0+off, t1+off]; `auto` = [(abs_t, dB)] breakpoints on top of gain g"""
-    y = load(MUS + name + '.mp3', offset=t0 + off, duration=t1 - t0).copy()
+    y = load(MUS + name + '.wav', offset=t0 + off, duration=t1 - t0).copy()
     n = len(y); t = t0 + np.arange(n) / SR
     a = np.interp(t, [p[0] for p in auto], [p[1] for p in auto]) if auto else 0.
     i0 = int(t0 * SR); d = duck[i0:i0 + n]; n = min(n, len(d)); y, t, d = y[:n], t[:n], d[:n]
@@ -132,13 +132,13 @@ def tone(t0, t1, g, fi=.6, fo=.8):
 
 def bed_auto(name, t0, t1, off, level=-25., auto=None, **kw):
     """bed() with the gain worked out from the segment's own loudness, so every track sits at the same level"""
-    y = load(MUS + name + '.mp3', offset=max(0, t0 + off), duration=t1 - t0); m = y.mean(1); w = SR
+    y = load(MUS + name + '.wav', offset=max(0, t0 + off), duration=t1 - t0); m = y.mean(1); w = SR
     r = np.array([np.sqrt(np.mean(m[i:i + w] ** 2)) for i in range(0, max(1, len(m) - w), w)] or [1e-4])
     g = level - 20 * np.log10(np.median(r) + 1e-7)
     return bed(name, t0, t1, off, float(np.clip(g, -14, 16)), auto or [(t0, 0), (t1, 0)], **kw)
 
 def chord(name, off, t, g=-11, dec=5.5, d=7.5, bright=2600, shimmer=0., fade=None):
-    ch = freeze(load(MUS + name + '.mp3', offset=off, duration=.55), dec=dec, d=d, bright=bright, shimmer=shimmer)
+    ch = freeze(load(MUS + name + '.wav', offset=off, duration=.55), dec=dec, d=d, bright=bright, shimmer=shimmer)
     if fade: e = np.clip((np.arange(len(ch)) / SR) / fade, 0, 1); ch = ch * (1 - e ** 2.2)[:, None]
     put(music, ch * db(g + MUSIC_TRIM), t - .05)
 
@@ -187,7 +187,7 @@ def card(name, q, title, track, off, g=-9):
     fx(498, tt0, -13); fx(2782, tt0, -14, align=0, lowp=600); fx(677, tt0, -18)
     for k in range(1, len(title) + 1): fx(2541, tt0 + k / len(title) * .75, -23)
     chord(track, off, tt0, g=g, dec=5.0, d=6.2, bright=4200, shimmer=.45, fade=4.6)
-    rv = freeze(load(MUS + track + '.mp3', offset=off, duration=.6), dec=2.6, d=3.4, bright=1800)[::-1]; rv = rv[-int(3.3 * SR):]; rv[-int(.02 * SR):] *= np.linspace(1, 0, int(.02 * SR))[:, None]
+    rv = freeze(load(MUS + track + '.wav', offset=off, duration=.6), dec=2.6, d=3.4, bright=1800)[::-1]; rv = rv[-int(3.3 * SR):]; rv[-int(.02 * SR):] *= np.linspace(1, 0, int(.02 * SR))[:, None]
     put(music, rv * db(-17), tt0 - 3.3)
     return (p + 9.35, p + SC[name]['dur'] + .1)       # the dead-silent beat before the narration starts
 

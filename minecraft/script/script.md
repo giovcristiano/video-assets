@@ -43,11 +43,16 @@
 - `p2_12b` It also brought paintings to hang on the walls, by a Swedish artist, Kristoffer Zetterstrand.  _(S2)_
 - `p2_13` In February 2010, he started another branch, called Infdev, to try out worlds that never end.  _(S2)_
 - `p2_14` The side project had stopped being small.  _(S2)_
+- `p2_15` From June 2009, people could already pay for it. Buying early meant getting every future version for free.  _(S10b)_
+- `p2_16` Less than a month later, more than a thousand people had paid, and twenty thousand had signed up to play.  _(S10b)_
+- `p2_17` By January 2010, according to Mojang, more than a hundred thousand people were playing.  _(S10a)_
+- `p2_18` And they had started filming what they built.  _(S10c)_
 - `p3_01` On the thirtieth of June, 2010, Minecraft entered Alpha.  _(S2)_
 - `p3_02` It cost about ten euros. Persson sold it from his own website, so there was no store taking a cut.  _(S2 S4)_
 - `p3_02b` Updates came often, sometimes with no warning at all.  _(S2)_
 - `p3_02c` One of them added redstone. A material that carries a signal from block to block, to open doors, and turn on lamps.  _(S2)_
 - `p3_02d` Players would go on to wire it into working computers, built inside the game.  _(S2)_
+- `p3_02e` For a while, the updates arrived on Fridays, bringing minecarts, dungeons, and new places to explore.  _(S10b)_
 - `p3_03` That year, the money from sales overtook his salary, and he left his day job.  _(S2 S1)_
 - `p3_04` So many payments came in that PayPal froze his account, because it suspected fraud.  _(S4)_
 - `p3_05` In September 2010, he flew to Valve, the company behind Half-Life and Steam, in Bellevue, Washington. He met Gabe Newell, and was offered a job.  _(S4 S1)_
@@ -60,8 +65,17 @@
 - `p3_12` On the twentieth of December, 2010, Minecraft moved into Beta, and the price went up, to fourteen euros seventy-five.  _(S2)_
 - `p3_13` In January 2011, it passed one million sales.  _(S2)_
 - `p3_14` And it still was not finished.  _(S2)_
+- `p3_15` The players were doing something else, too. They were making videos.  _(S10c)_
+- `p3_16` On the twenty-ninth of July, 2010, a month after Alpha began, an American YouTuber called Paul Soares Junior uploaded a video called How to Survive Your First Night.  _(S10d)_
+- `p3_17` Guinness World Records lists it as the first Minecraft series on YouTube. It ran for seven seasons and eighty-nine episodes.  _(S10d)_
+- `p3_18` Others followed within days. Later that year, in Britain, the Yogscast began a story series called Shadow of Israphel.  _(S10e S10c)_
+- `p3_19` Every new video brought in new players. Mojang hardly needed to advertise. The players were doing it for them.  _(S10c)_
+- `p4_00a` In March 2011, at the Game Developers Conference in San Francisco, Minecraft won the top prize of the Independent Games Festival, the Seumas McNally Grand Prize.  _(S10f)_
+- `p4_00b` It won the audience award as well. And the game was still in Beta.  _(S10f)_
+- `p4_00c` By July, according to Mojang, ten million people had registered to play.  _(S10a S10b)_
 - `p4_01` In March 2011, Mojang announced its second game, a card game called Scrolls.  _(S4)_
 - `p4_02` When it tried to trademark the name, ZeniMax, the owner of The Elder Scrolls, sent a cease and desist letter, and threatened to sue.  _(S4)_
+- `p4_02b` In March 2012, the two sides settled. ZeniMax took the trademark, and let Mojang keep the name for that one game.  _(S4)_
 - `p4_03` In August, Minecraft reached phones. Pocket Edition came out first on the Xperia Play, a phone with a slide out game pad, then on other Android phones, and on the iPhone in November.  _(S3)_
 - `p4_04` In September, Beta one point eight, the Adventure Update, added hunger, sprinting, and a creative mode.  _(S2)_
 - `p4_04b` Through the year, Beta also gained beds, tame wolves, maps, and pistons.  _(S2)_
@@ -72,7 +86,9 @@
 - `p4_07b` One point oh had an ending. A dimension called the End, a dragon to defeat, and a poem of about fifteen hundred words, written by the Irish novelist Julian Gough.  _(S3)_
 - `p4_08` Two weeks later, on the first of December, Persson handed creative control of the game to Jeb.  _(S1)_
 - `p4_09` He went off to start a space game of his own. He abandoned it around 2013.  _(S1)_
+- `p4_09b` He had revealed it in April 2012. A space sandbox called ten to the C.  _(S1 S4)_
 - `p4_10` Minecraft no longer depended on the man who started it.  _(S1)_
+- `p4_11` Soon after the full release, Mojang hired the team behind Bukkit, a popular tool that people used to run their own Minecraft servers.  _(S10b)_
 - `p5_01` On the ninth of May, 2012, Minecraft came to the Xbox three sixty, rebuilt by a studio in Scotland, Four J Studios.  _(S3 S4)_
 - `p5_02` It made its money back on its first day, and set an Xbox Live record, with four hundred thousand people playing at once.  _(S3)_
 - `p5_03` Within a week, it had sold a million copies.  _(S3)_
@@ -82,6 +98,11 @@
 - `p5_07` In 2013, revenue reached three hundred and thirty million, with a hundred and twenty-nine million dollars of profit.  _(S1)_
 - `p5_08` That year, Time magazine named Persson and Berg-en-sten among the hundred most influential people in the world.  _(S13)_
 - `p5_09` The PlayStation three version came out that December. The PlayStation four version followed in September 2014.  _(S3)_
+- `p5_09b` Minecraft was also starting to reach beyond games.  _()_
+- `p5_09c` In September 2012, Mojang started a project with the United Nations called Block by Block.  _(S10g)_
+- `p5_09d` With UN-Habitat, the agency for cities, people in poor neighbourhoods would design their own public spaces in Minecraft, and then see them built for real.  _(S10g)_
+- `p5_09e` Mojang paid for it. The plan was to upgrade three hundred public spaces by 2016, starting with a pilot in Kibera, in Nairobi.  _(S10g)_
+- `p5_09f` And that same year, Lego released its first official Minecraft set, the one Mojang had once tried to make as a game.  _(S10a)_
 - `p5_10` Persson was now one of the biggest taxpayers in Sweden.  _(S1)_
 - `p5_11` He lived in a penthouse in Östermalm, in Stockholm, an area he described as where the rich people live.  _(S1)_
 - `p5_12` And he was finding out what fame costs.  _(S1)_
@@ -110,25 +131,48 @@
 - `p7_02` He said the change of owner went against the studio's indie culture. Many employees were wary of what would come next.  _(S4)_
 - `p7_03` What came next was more Minecraft. In October 2015, Telltale Games released Minecraft Story Mode, a story told in episodes.  _(S3)_
 - `p7_04` In June 2016, total sales reached one hundred million.  _(S3)_
+- `p7_04b` In June 2015, on stage at E3, Microsoft showed Minecraft running on HoloLens, a headset that puts digital images into the real world.  _(S10a)_
+- `p7_04c` That July, MineCon came to London. Ten thousand tickets were sold, and Guinness World Records called it the largest convention ever held for a single video game.  _(S10a S10b)_
+- `p7_04d` In January 2016, Microsoft bought MinecraftEdu, a classroom version made by a small company called TeacherGaming. It was already in more than seven thousand classrooms, in over forty countries.  _(S10h)_
 - `p7_05` In November 2016, Microsoft launched Minecraft Education Edition, made for classrooms.  _(S3)_
 - `p7_05b` Minecraft also came to China, in a free-to-play edition run by NetEase. By September 2023, it had more than seven hundred million registered accounts.  _(S3)_
 - `p7_06` MineCon was held in person for the last time that year. After that, it became a livestream, later called Minecraft Live.  _(S3)_
 - `p7_07` On the twentieth of September, 2017, the Better Together update joined the phone, Windows ten and Xbox One versions into one, called Bedrock Edition. Players on different devices could finally play together.  _(S3 S2)_
 - `p7_08` The original PC game was renamed Java Edition. From then on, there were two Minecrafts, updated side by side.  _(S2 S3)_
+- `p7_08b` That same year came the Marketplace, a store inside the game for worlds, skins and add-ons made by creators. By 2022, it had passed one point seven billion downloads, and five hundred million dollars in sales.  _(S3)_
+- `p7_08c` Even Nintendo players got something extra: a Super Mario pack, first released in 2016 for the Wii U Edition only.  _(S3)_
 - `p7_09` Meanwhile, since 2016, a series of posts by Persson, about feminism, race and transgender people, had caused public controversy.  _(S1)_
+- `p7_09b` The game itself kept growing. In 2018, Update Aquatic filled the oceans with coral, turtles, dolphins and shipwrecks.  _(S10a)_
+- `p7_09c` In January 2018, Mojang said a hundred and forty-four million copies had been sold, and seventy-four million people were playing every month.  _(S10b)_
+- `p7_09d` In 2019, Village and Pillage rebuilt the villages, and sent raiders to attack them.  _(S10a)_
 - `p7_10` In 2019, to distance itself from him, Microsoft removed mentions of his name from Minecraft. All except one, in the end credits.  _(S1)_
 - `p7_11` That May, Minecraft turned ten. Sales had passed one hundred and seventy-six million, making it the best-selling video game of all time.  _(S3)_
 - `p7_12` Persson was not invited to the celebration.  _(S1)_
 - `p7_13` The same month, Mojang announced Minecraft Earth, a phone game that put blocks into the real world around you.  _(S3)_
 - `p8_01` In May 2020, on its eleventh birthday, Mojang said Minecraft had sold two hundred million copies, and had one hundred and twenty-six million players a month.  _(S3)_
+- `p8_01b` On the same day, the company changed its name to Mojang Studios, to show that it had grown into several studios.  _(S4)_
+- `p8_01c` A month earlier, Nvidia had released a test version of Minecraft with ray tracing, real light and reflections, for players with its newest graphics cards.  _(S3)_
 - `p8_02` That same month, it released Minecraft Dungeons, a dungeon crawler built with another studio.  _(S3)_
+- `p8_02b` In June 2020, the Nether Update gave the fiery underworld new biomes and new creatures, ten years after it first appeared.  _(S10a)_
 - `p8_03` By April 2021, there were one hundred and forty million monthly players.  _(S3)_
+- `p8_03b` The next update was so big that Mojang split it in two. Caves and Cliffs arrived in two parts in 2021, in June and in November.  _(S10a S10i)_
+- `p8_03c` Mojang said it wanted to avoid crunch, and that the pandemic had made working together harder.  _(S10i)_
 - `p8_04` Minecraft Earth did not last. It was shut down on the thirtieth of June, 2021. Players who had spent money in it were given a free copy of Minecraft.  _(S3)_
+- `p8_04b` Mojang blamed the pandemic. A game built around walking around outside no longer fitted the world.  _(S3)_
 - `p8_05` In late 2021, Minecraft videos on YouTube passed one trillion views.  _(S12)_
+- `p8_05b` By 2024, YouTube said Minecraft videos had passed one and a half trillion views.  _(S10e)_
+- `p8_05c` Players ran their own worlds, too. The biggest server, Hypixel, says nearly thirty-nine million different players have joined it. About half, it estimates, of everyone who ever bought the Java version.  _(S10j)_
+- `p8_05d` Hypixel's founders set out to make a game of their own, called Hytale. Riot Games, which had bought their studio, cancelled it in June 2025.  _(S10k)_
+- `p8_05e` That November, the founder bought it back. Hytale went into early access in January 2026.  _(S10k)_
 - `p8_06` In April 2023 came Minecraft Legends, a strategy game. It stopped receiving updates the following January.  _(S3)_
 - `p8_07` In October 2023, sales passed three hundred million.  _(S8 S3)_
+- `p8_07b` Since 2017, players had been voting, usually once a year at Minecraft Live, on which of three new creatures would join the game. The other two were left out.  _(S10l)_
+- `p8_07c` In October 2023, the choice was a crab, an armadillo, or a penguin. Players had had enough of losing creatures they liked.  _(S10l)_
+- `p8_07d` A petition to end the vote went up on the sixth of October. It passed three hundred thousand signatures in a few days, and more than five hundred and thirty thousand in the end.  _(S10l)_
+- `p8_07e` In September 2024, Mojang retired the mob vote.  _(S10l)_
 - `p8_08` Mojang also changed how the game grows. Instead of one big update a year, smaller game drops, several times a year.  _(S3)_
 - `p8_09` In 2025, it announced Vibrant Visuals. Dynamic shadows, reflections and fog, without the need for an expensive graphics card.  _(S3)_
+- `p8_09b` It arrived in June 2025, as part of an update called Chase the Skies.  _(S3)_
 - `p8_10` And in April 2025, there was a film.  _(S10)_
 - `p8_11` A Minecraft Movie, directed by Jared Hess, made three hundred and thirteen million dollars around the world in its first week. A record for a video game adaptation.  _(S3 S10)_
 - `p8_11b` It starred Jack Black, as Steve, the game's default character, and Jason Momoa.  _(S3)_
@@ -144,8 +188,12 @@
 - `p9_06` That same month, Xbox's chief executive said Minecraft had sold more than four hundred and twenty-five million copies.  _(S8 S3)_
 - `p9_07` More than three hundred thousand people were playing it for the first time, every single day.  _(S8)_
 - `p9_08` Jeb is still at Mojang, as its chief creative officer.  _(S13)_
+- `p9_08b` In July 2026, in a shake-up of Microsoft's gaming business, Mojang was moved to report directly to the Xbox division.  _(S4)_
+- `p9_08c` And that October, it got a new chief executive, Maria Angelidou-Smith, the former head of product at Reddit.  _(S4)_
 - `p9_09` Markus Persson is a billionaire, with a small studio of his own.  _(S1)_
 - `p9_10` In 2025, he said he would make a spiritual successor to Minecraft. After talking to his team, he changed his mind.  _(S1)_
+- `p9_10b` In January 2025, he asked his followers on X whether he should make a spiritual successor to Minecraft. Most of them said yes.  _(S10m)_
+- `p9_10c` Days later, he changed his mind. Successors, he wrote, are always kinda sad nostalgia dumps. He would make a dungeon game, called Levers and Chests, instead.  _(S10m)_
 - `p9_11` Back in 2014, he had written that if he ever accidentally made something that seemed to gain traction, he would probably abandon it immediately.  _(S6)_
 - `p9_12` Minecraft began as grass and cobblestone in a browser window, posted on a forum to see what people thought.  _(S2 S7)_
 - `p9_13` Seventeen years later, it is the best-selling video game ever made.  _(S3)_

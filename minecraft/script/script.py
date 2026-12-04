@@ -51,12 +51,17 @@ L = [
  ('p2_12b', 'It also brought paintings to hang on the walls, by a Swedish artist, Kristoffer Zetterstrand.', 'S2'),
  ('p2_13', 'In February 2010, he started another branch, called Infdev, to try out worlds that never end.', 'S2'),
  ('p2_14', 'The side project had stopped being small.', 'S2'),
+ ('p2_15', 'From June 2009, people could already pay for it. Buying early meant getting every future version for free.', 'S10b'),
+ ('p2_16', 'Less than a month later, more than a thousand people had paid, and twenty thousand had signed up to play.', 'S10b'),
+ ('p2_17', 'By January 2010, according to Mojang, more than a hundred thousand people were playing.', 'S10a'),
+ ('p2_18', 'And they had started filming what they built.', 'S10c'),
  # ---- chapter 3: Alpha (2010)
  ('p3_01', 'On the thirtieth of June, 2010, Minecraft entered Alpha.', 'S2'),
  ('p3_02', 'It cost about ten euros. Persson sold it from his own website, so there was no store taking a cut.', 'S2 S4'),
  ('p3_02b', 'Updates came often, sometimes with no warning at all.', 'S2'),
  ('p3_02c', 'One of them added redstone. A material that carries a signal from block to block, to open doors, and turn on lamps.', 'S2'),
  ('p3_02d', 'Players would go on to wire it into working computers, built inside the game.', 'S2'),
+ ('p3_02e', 'For a while, the updates arrived on Fridays, bringing minecarts, dungeons, and new places to explore.', 'S10b'),
  ('p3_03', 'That year, the money from sales overtook his salary, and he left his day job.', 'S2 S1'),
  ('p3_04', 'So many payments came in that PayPal froze his account, because it suspected fraud.', 'S4'),
  ('p3_05', 'In September 2010, he flew to Valve, the company behind Half-Life and Steam, in Bellevue, Washington. He met Gabe Newell, and was offered a job.', 'S4 S1'),
@@ -69,9 +74,18 @@ L = [
  ('p3_12', 'On the twentieth of December, 2010, Minecraft moved into Beta, and the price went up, to fourteen euros seventy-five.', 'S2'),
  ('p3_13', 'In January 2011, it passed one million sales.', 'S2'),
  ('p3_14', 'And it still was not finished.', 'S2'),
+ ('p3_15', 'The players were doing something else, too. They were making videos.', 'S10c'),
+ ('p3_16', 'On the twenty-ninth of July, 2010, a month after Alpha began, an American YouTuber called Paul Soares Junior uploaded a video called How to Survive Your First Night.', 'S10d'),
+ ('p3_17', 'Guinness World Records lists it as the first Minecraft series on YouTube. It ran for seven seasons and eighty-nine episodes.', 'S10d'),
+ ('p3_18', 'Others followed within days. Later that year, in Britain, the Yogscast began a story series called Shadow of Israphel.', 'S10e S10c'),
+ ('p3_19', 'Every new video brought in new players. Mojang hardly needed to advertise. The players were doing it for them.', 'S10c'),
  # ---- chapter 4: MineCon (2011)
+ ('p4_00a', 'In March 2011, at the Game Developers Conference in San Francisco, Minecraft won the top prize of the Independent Games Festival, the Seumas McNally Grand Prize.', 'S10f'),
+ ('p4_00b', 'It won the audience award as well. And the game was still in Beta.', 'S10f'),
+ ('p4_00c', 'By July, according to Mojang, ten million people had registered to play.', 'S10a S10b'),
  ('p4_01', 'In March 2011, Mojang announced its second game, a card game called Scrolls.', 'S4'),
  ('p4_02', 'When it tried to trademark the name, ZeniMax, the owner of The Elder Scrolls, sent a cease and desist letter, and threatened to sue.', 'S4'),
+ ('p4_02b', 'In March 2012, the two sides settled. ZeniMax took the trademark, and let Mojang keep the name for that one game.', 'S4'),
  ('p4_03', 'In August, Minecraft reached phones. Pocket Edition came out first on the Xperia Play, a phone with a slide out game pad, then on other Android phones, and on the iPhone in November.', 'S3'),
  ('p4_04', 'In September, Beta one point eight, the Adventure Update, added hunger, sprinting, and a creative mode.', 'S2'),
  ('p4_04b', 'Through the year, Beta also gained beds, tame wolves, maps, and pistons.', 'S2'),
@@ -82,7 +96,9 @@ L = [
  ('p4_07b', 'One point oh had an ending. A dimension called the End, a dragon to defeat, and a poem of about fifteen hundred words, written by the Irish novelist Julian Gough.', 'S3'),
  ('p4_08', 'Two weeks later, on the first of December, Persson handed creative control of the game to Jeb.', 'S1'),
  ('p4_09', 'He went off to start a space game of his own. He abandoned it around 2013.', 'S1'),
+ ('p4_09b', 'He had revealed it in April 2012. A space sandbox called ten to the C.', 'S1 S4'),
  ('p4_10', 'Minecraft no longer depended on the man who started it.', 'S1'),
+ ('p4_11', 'Soon after the full release, Mojang hired the team behind Bukkit, a popular tool that people used to run their own Minecraft servers.', 'S10b'),
  # ---- chapter 5: Everywhere (2012 to 2014)
  ('p5_01', 'On the ninth of May, 2012, Minecraft came to the Xbox three sixty, rebuilt by a studio in Scotland, Four J Studios.', 'S3 S4'),
  ('p5_02', 'It made its money back on its first day, and set an Xbox Live record, with four hundred thousand people playing at once.', 'S3'),
@@ -93,6 +109,11 @@ L = [
  ('p5_07', 'In 2013, revenue reached three hundred and thirty million, with a hundred and twenty-nine million dollars of profit.', 'S1'),
  ('p5_08', 'That year, Time magazine named Persson and Berg-en-sten among the hundred most influential people in the world.', 'S13'),
  ('p5_09', 'The PlayStation three version came out that December. The PlayStation four version followed in September 2014.', 'S3'),
+ ('p5_09b', 'Minecraft was also starting to reach beyond games.', ''),
+ ('p5_09c', 'In September 2012, Mojang started a project with the United Nations called Block by Block.', 'S10g'),
+ ('p5_09d', 'With UN-Habitat, the agency for cities, people in poor neighbourhoods would design their own public spaces in Minecraft, and then see them built for real.', 'S10g'),
+ ('p5_09e', 'Mojang paid for it. The plan was to upgrade three hundred public spaces by 2016, starting with a pilot in Kibera, in Nairobi.', 'S10g'),
+ ('p5_09f', 'And that same year, Lego released its first official Minecraft set, the one Mojang had once tried to make as a game.', 'S10a'),
  ('p5_10', 'Persson was now one of the biggest taxpayers in Sweden.', 'S1'),
  ('p5_11', 'He lived in a penthouse in Östermalm, in Stockholm, an area he described as where the rich people live.', 'S1'),
  ('p5_12', 'And he was finding out what fame costs.', 'S1'),
@@ -123,26 +144,49 @@ L = [
  ('p7_02', "He said the change of owner went against the studio's indie culture. Many employees were wary of what would come next.", 'S4'),
  ('p7_03', 'What came next was more Minecraft. In October 2015, Telltale Games released Minecraft Story Mode, a story told in episodes.', 'S3'),
  ('p7_04', 'In June 2016, total sales reached one hundred million.', 'S3'),
+ ('p7_04b', 'In June 2015, on stage at E3, Microsoft showed Minecraft running on HoloLens, a headset that puts digital images into the real world.', 'S10a'),
+ ('p7_04c', 'That July, MineCon came to London. Ten thousand tickets were sold, and Guinness World Records called it the largest convention ever held for a single video game.', 'S10a S10b'),
+ ('p7_04d', 'In January 2016, Microsoft bought MinecraftEdu, a classroom version made by a small company called TeacherGaming. It was already in more than seven thousand classrooms, in over forty countries.', 'S10h'),
  ('p7_05', 'In November 2016, Microsoft launched Minecraft Education Edition, made for classrooms.', 'S3'),
  ('p7_05b', 'Minecraft also came to China, in a free-to-play edition run by NetEase. By September 2023, it had more than seven hundred million registered accounts.', 'S3'),
  ('p7_06', 'MineCon was held in person for the last time that year. After that, it became a livestream, later called Minecraft Live.', 'S3'),
  ('p7_07', 'On the twentieth of September, 2017, the Better Together update joined the phone, Windows ten and Xbox One versions into one, called Bedrock Edition. Players on different devices could finally play together.', 'S3 S2'),
  ('p7_08', 'The original PC game was renamed Java Edition. From then on, there were two Minecrafts, updated side by side.', 'S2 S3'),
+ ('p7_08b', 'That same year came the Marketplace, a store inside the game for worlds, skins and add-ons made by creators. By 2022, it had passed one point seven billion downloads, and five hundred million dollars in sales.', 'S3'),
+ ('p7_08c', 'Even Nintendo players got something extra: a Super Mario pack, first released in 2016 for the Wii U Edition only.', 'S3'),
  ('p7_09', 'Meanwhile, since 2016, a series of posts by Persson, about feminism, race and transgender people, had caused public controversy.', 'S1'),
+ ('p7_09b', 'The game itself kept growing. In 2018, Update Aquatic filled the oceans with coral, turtles, dolphins and shipwrecks.', 'S10a'),
+ ('p7_09c', 'In January 2018, Mojang said a hundred and forty-four million copies had been sold, and seventy-four million people were playing every month.', 'S10b'),
+ ('p7_09d', 'In 2019, Village and Pillage rebuilt the villages, and sent raiders to attack them.', 'S10a'),
  ('p7_10', 'In 2019, to distance itself from him, Microsoft removed mentions of his name from Minecraft. All except one, in the end credits.', 'S1'),
  ('p7_11', 'That May, Minecraft turned ten. Sales had passed one hundred and seventy-six million, making it the best-selling video game of all time.', 'S3'),
  ('p7_12', 'Persson was not invited to the celebration.', 'S1'),
  ('p7_13', 'The same month, Mojang announced Minecraft Earth, a phone game that put blocks into the real world around you.', 'S3'),
  # ---- chapter 8: The Biggest Game Ever (2020 to 2025)
  ('p8_01', 'In May 2020, on its eleventh birthday, Mojang said Minecraft had sold two hundred million copies, and had one hundred and twenty-six million players a month.', 'S3'),
+ ('p8_01b', 'On the same day, the company changed its name to Mojang Studios, to show that it had grown into several studios.', 'S4'),
+ ('p8_01c', 'A month earlier, Nvidia had released a test version of Minecraft with ray tracing, real light and reflections, for players with its newest graphics cards.', 'S3'),
  ('p8_02', 'That same month, it released Minecraft Dungeons, a dungeon crawler built with another studio.', 'S3'),
+ ('p8_02b', 'In June 2020, the Nether Update gave the fiery underworld new biomes and new creatures, ten years after it first appeared.', 'S10a'),
  ('p8_03', 'By April 2021, there were one hundred and forty million monthly players.', 'S3'),
+ ('p8_03b', 'The next update was so big that Mojang split it in two. Caves and Cliffs arrived in two parts in 2021, in June and in November.', 'S10a S10i'),
+ ('p8_03c', 'Mojang said it wanted to avoid crunch, and that the pandemic had made working together harder.', 'S10i'),
  ('p8_04', 'Minecraft Earth did not last. It was shut down on the thirtieth of June, 2021. Players who had spent money in it were given a free copy of Minecraft.', 'S3'),
+ ('p8_04b', 'Mojang blamed the pandemic. A game built around walking around outside no longer fitted the world.', 'S3'),
  ('p8_05', 'In late 2021, Minecraft videos on YouTube passed one trillion views.', 'S12'),
+ ('p8_05b', 'By 2024, YouTube said Minecraft videos had passed one and a half trillion views.', 'S10e'),
+ ('p8_05c', 'Players ran their own worlds, too. The biggest server, Hypixel, says nearly thirty-nine million different players have joined it. About half, it estimates, of everyone who ever bought the Java version.', 'S10j'),
+ ('p8_05d', "Hypixel's founders set out to make a game of their own, called Hytale. Riot Games, which had bought their studio, cancelled it in June 2025.", 'S10k'),
+ ('p8_05e', 'That November, the founder bought it back. Hytale went into early access in January 2026.', 'S10k'),
  ('p8_06', 'In April 2023 came Minecraft Legends, a strategy game. It stopped receiving updates the following January.', 'S3'),
  ('p8_07', 'In October 2023, sales passed three hundred million.', 'S8 S3'),
+ ('p8_07b', 'Since 2017, players had been voting, usually once a year at Minecraft Live, on which of three new creatures would join the game. The other two were left out.', 'S10l'),
+ ('p8_07c', 'In October 2023, the choice was a crab, an armadillo, or a penguin. Players had had enough of losing creatures they liked.', 'S10l'),
+ ('p8_07d', 'A petition to end the vote went up on the sixth of October. It passed three hundred thousand signatures in a few days, and more than five hundred and thirty thousand in the end.', 'S10l'),
+ ('p8_07e', 'In September 2024, Mojang retired the mob vote.', 'S10l'),
  ('p8_08', 'Mojang also changed how the game grows. Instead of one big update a year, smaller game drops, several times a year.', 'S3'),
  ('p8_09', 'In 2025, it announced Vibrant Visuals. Dynamic shadows, reflections and fog, without the need for an expensive graphics card.', 'S3'),
+ ('p8_09b', 'It arrived in June 2025, as part of an update called Chase the Skies.', 'S3'),
  ('p8_10', 'And in April 2025, there was a film.', 'S10'),
  ('p8_11', 'A Minecraft Movie, directed by Jared Hess, made three hundred and thirteen million dollars around the world in its first week. A record for a video game adaptation.', 'S3 S10'),
  ('p8_11b', 'It starred Jack Black, as Steve, the game\'s default character, and Jason Momoa.', 'S3'),
@@ -159,8 +203,12 @@ L = [
  ('p9_06', "That same month, Xbox's chief executive said Minecraft had sold more than four hundred and twenty-five million copies.", 'S8 S3'),
  ('p9_07', 'More than three hundred thousand people were playing it for the first time, every single day.', 'S8'),
  ('p9_08', 'Jeb is still at Mojang, as its chief creative officer.', 'S13'),
+ ('p9_08b', "In July 2026, in a shake-up of Microsoft's gaming business, Mojang was moved to report directly to the Xbox division.", 'S4'),
+ ('p9_08c', 'And that October, it got a new chief executive, Maria Angelidou-Smith, the former head of product at Reddit.', 'S4'),
  ('p9_09', 'Markus Persson is a billionaire, with a small studio of his own.', 'S1'),
  ('p9_10', 'In 2025, he said he would make a spiritual successor to Minecraft. After talking to his team, he changed his mind.', 'S1'),
+ ('p9_10b', 'In January 2025, he asked his followers on X whether he should make a spiritual successor to Minecraft. Most of them said yes.', 'S10m'),
+ ('p9_10c', 'Days later, he changed his mind. Successors, he wrote, are always kinda sad nostalgia dumps. He would make a dungeon game, called Levers and Chests, instead.', 'S10m'),
  ('p9_11', "Back in 2014, he had written that if he ever accidentally made something that seemed to gain traction, he would probably abandon it immediately.", 'S6'),
  ('p9_12', 'Minecraft began as grass and cobblestone in a browser window, posted on a forum to see what people thought.', 'S2 S7'),
  ('p9_13', 'Seventeen years later, it is the best-selling video game ever made.', 'S3'),
@@ -174,12 +222,16 @@ if __name__ == '__main__':
     import math
     parts = {}
     for i, t, _ in L: parts.setdefault(i.split('_')[0] if '_' in i else 'co', []).append(i)
-    chunks = []
-    for p, ids in parts.items():                       # a part too long for one take is cut into even pieces at line ends
-        tot = sum(len(el[x]) + 2 for x in ids); n = math.ceil(tot / 1950); acc = 0; cur = []
+    CF = f'{ROOT}/tts/ev/vincent/chunks.json'; SRC = f'{ROOT}/tts/ev/vincent/src'
+    chunks = [c for c in json.load(open(CF)) if os.path.exists(f"{SRC}/{c['id']}.mp3")] if os.path.exists(CF) else []   # recorded takes never change
+    done = {x for c in chunks for x in c['lines']}
+    for p, ids in parts.items():                       # lines not yet recorded: new takes, one or more per part, cut evenly at line ends
+        ids = [x for x in ids if x not in done]
+        if not ids: continue
+        tot = sum(len(el[x]) + 2 for x in ids); n = math.ceil(tot / 1950); acc = 0; cur = []; made = 0
         for x in ids:
             cur.append(x); acc += len(el[x]) + 2
-            if acc >= tot / n * (len([c for c in chunks if c['part'] == p]) + 1) - 1 and len([c for c in chunks if c['part'] == p]) < n - 1: chunks.append(dict(id=f'k{len(chunks) + 1:02d}', lines=cur, part=p)); cur = []
+            if acc >= tot / n * (made + 1) - 1 and made < n - 1: chunks.append(dict(id=f'k{len(chunks) + 1:02d}', lines=cur, part=p)); cur = []; made += 1
         if cur: chunks.append(dict(id=f'k{len(chunks) + 1:02d}', lines=cur, part=p))
     json.dump(chunks, open(f'{ROOT}/tts/ev/vincent/chunks.json', 'w'), indent=0)
     tot = 0
