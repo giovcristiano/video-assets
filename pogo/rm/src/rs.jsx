@@ -3,6 +3,7 @@ import React from 'react';
 import {AbsoluteFill, Sequence, Img, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {seg} from './lib.jsx';
 import {RST} from './rst.jsx';
+import {Probe} from './probe.jsx';
 const ALL = {...RST};
 const OV = .4;
 const ease = x => 1 - Math.pow(1 - Math.min(1, Math.max(0, x)), 3);
@@ -21,7 +22,8 @@ const Host = ({sc, hasExit, T0}) => {
 };
 export const mkPart = (TL, {fadeIn = true} = {}) => () => {
   const f = useCurrentFrame(); const {fps} = useVideoConfig(); const T = f / fps;
-  return <AbsoluteFill style={{background: '#000', overflow: 'hidden'}}>
+  return <AbsoluteFill id="remotion-probe-root" style={{background: '#000', overflow: 'hidden'}}>
+    <Probe/>
     {TL.scenes.map((s, i) => {
       const a = Math.round(s.start * fps), b = Math.round((s.start + s.dur) * fps); const nx = TL.scenes[i + 1];
       const mv = nx && ['rise', 'drop', 'side', 'zoom'].includes(nx.enter) ? nx.enter : null; const ov = mv ? Math.round(OV * fps) : 0;

@@ -84,7 +84,7 @@ export const PgMap = ({t, c, at = 0, seed = 3, night, tilt = 56, zoom = [1.0, 1.
             <div style={{position: 'absolute', left: -w / 2, top: -h, width: w, height: h, background: `linear-gradient(180deg, #7ff0dc, ${col})`}}/>
             <div style={{position: 'absolute', left: w / 2, top: -h, width: d, height: h, background: G.tealD, transformOrigin: '0 100%', transform: 'skewY(-45deg)'}}/>
             <div style={{position: 'absolute', left: -w / 2, top: -h - d, width: w, height: d, background: '#c8fff3', transformOrigin: '0 100%', transform: 'skewX(-45deg)'}}/>
-            {tw.txt && <div style={{position: 'absolute', left: -200, width: 400, top: -h - d - (tw.hot ? 150 : 130), textAlign: 'center', ...rise(t, ta + .6)}}><Lab s={tw.hot ? 72 : 58} w={900}>{tw.txt}</Lab><Lab s={34} w={700}>{tw.label}</Lab></div>}</div></div>; })}
+            {tw.txt && <div style={{position: 'absolute', left: -200, width: 400, top: -h - d - (tw.hot ? 162 : 142), textAlign: 'center', ...rise(t, ta + .6)}}><Lab s={tw.hot ? 72 : 58} w={900}>{tw.txt}</Lab><Lab s={34} w={700} style={{marginTop: 8}}>{tw.label}</Lab></div>}</div></div>; })}
         {gyms.map((g, i) => <Gym key={'g' + i} t={t} at={A(c, g.at, a + .3)} x={g.x} y={g.y} c={g.c}/>)}
         {pins.map((p, i) => <Stop key={i} t={t} at={A(c, p.at, a + .3)} x={p.x} y={p.y} c={p.c} s={p.s || 1} done={p.done != null ? A(c, p.done) : null}/>)}
         {mp && t >= ma && <div style={{position: 'absolute', left: mp.x, top: mp.y}}>
@@ -200,8 +200,9 @@ const PgPhone = ({t, c, at = 0, mode = 'scan', src, items = [], label, sub, labe
           return <div style={{position: 'absolute', left: 0, right: 0, top: 330, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 34}}>
             <div style={{display: 'flex', alignItems: 'flex-end', gap: 14}}>{[0, 1, 2, 3].map(i => <div key={i} style={{width: 40, height: 50 + i * 40, borderRadius: 8, background: i < nb ? '#fff' : 'rgba(255,255,255,.22)'}}/>)}</div>
             <div style={{width: 90, height: 90, borderRadius: 45, border: '10px solid rgba(255,255,255,.25)', borderTopColor: '#fff', transform: `rotate(${t * 400}deg)`}}/></div>; })()}
-        {mode === 'notif' && items.map((it, i) => { const ia = A(c, it.at, a + .8 + i * .8); if (t < ia) return null; return <div key={i} style={{position: 'absolute', left: 18, right: 18, top: 70 + i * 170, borderRadius: 30, background: 'rgba(250,252,255,.94)', padding: '22px 26px', ...rise(t, ia, .4, -40)}}>
-          <Tx s={22} c={G.sub} w={700}>{it.app || ''}</Tx><Tx s={30} w={900} style={{marginTop: 6}}>{it.t}</Tx>{it.s && <Tx s={24} c={G.sub} w={400} style={{marginTop: 4}}>{it.s}</Tx>}</div>; })}
+        {/* 4 Dec, Rachel (11:40): notifications were placed every 170 px, so a two-line one was covered by the next. They now stack by their real height. */}
+        {mode === 'notif' && <div style={{position: 'absolute', left: 18, right: 18, top: 70, display: 'flex', flexDirection: 'column', gap: 16}}>{items.map((it, i) => { const ia = A(c, it.at, a + .8 + i * .8); if (t < ia) return null; return <div key={i} style={{position: 'relative', borderRadius: 30, background: '#fbfcfe', boxShadow: '0 10px 30px rgba(0,0,0,.35)', padding: '22px 26px', ...rise(t, ia, .4, -40)}}>
+          <Tx s={22} c={G.sub} w={700}>{it.app || ''}</Tx><Tx s={30} w={900} style={{marginTop: 6}}>{it.t}</Tx>{it.s && <Tx s={24} c={G.sub} w={400} style={{marginTop: 4}}>{it.s}</Tx>}</div>; })}</div>}
       </div></div>
     {label && <div style={{position: 'absolute', left: 120, top: 300, width: x - W / 2 - 180, ...rise(t, A(c, labelAt, a + .8))}}><Lab s={62}>{label}</Lab>{sub && <Lab s={36} w={700} style={{marginTop: 14}}>{sub}</Lab>}</div>}
   </AbsoluteFill>; };
@@ -250,9 +251,12 @@ export const PgChapter = ({t, dur, n, title, q, photo, all = [], years = []}) =>
     <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(10,25,40,.85) 0%, rgba(10,25,40,.2) 70%)'}}/>
     <div style={{position: 'absolute', left: 140, top: 230, ...rise(t, .2)}}><Lab s={40} w={700} c={G.teal}>{`Chapter ${n}`}{years[n - 1] ? <span style={{color: '#fff', opacity: .7, fontWeight: 400}}>{'   ' + years[n - 1]}</span> : null}</Lab></div>
     <div style={{position: 'absolute', left: 140, top: 300, ...rise(t, .45)}}><Lab s={130} w={900}>{title}</Lab></div>
-    <div style={{position: 'absolute', left: 140, top: 520, width: 1300, height: 120, borderRadius: 60, background: 'rgba(255,255,255,.96)', boxShadow: '0 16px 50px rgba(0,0,0,.4)', display: 'flex', alignItems: 'center', padding: '0 50px', boxSizing: 'border-box', ...rise(t, 1.1)}}>
+    {/* 4 Dec, Rachel: the question ran out of the bar at 8:32. The bar now sizes itself to the whole question (laid out invisibly
+        underneath, so it doesn't grow while typing), and a long question gets a smaller type size so it always fits on the frame. */}
+    <div style={{position: 'absolute', left: 140, top: 520, minWidth: 1000, maxWidth: 1680, height: 120, borderRadius: 60, background: 'rgba(255,255,255,.96)', boxShadow: '0 16px 50px rgba(0,0,0,.4)', display: 'flex', alignItems: 'center', padding: '0 60px 0 50px', boxSizing: 'border-box', ...rise(t, 1.1)}}>
       <svg width={48} height={48} viewBox="0 0 24 24" style={{marginRight: 26, flexShrink: 0}}><circle cx={10} cy={10} r={7} fill="none" stroke={G.tealD} strokeWidth={3}/><line x1={15} y1={15} x2={21} y2={21} stroke={G.tealD} strokeWidth={3} strokeLinecap="round"/></svg>
-      <Tx s={46} w={700} style={{whiteSpace: 'pre'}}>{q.slice(0, qn)}<span style={{display: 'inline-block', width: 4, height: 50, background: G.teal, marginLeft: 4, verticalAlign: 'middle', opacity: Math.floor(t * 2.5) % 2 ? 1 : 0}}/></Tx></div>
+      <div style={{position: 'relative'}}><Tx s={Math.min(46, 46 * 60 / q.length)} w={700} style={{whiteSpace: 'pre', visibility: 'hidden'}}>{q}<span style={{display: 'inline-block', width: 8}}/></Tx>
+        <Tx s={Math.min(46, 46 * 60 / q.length)} w={700} style={{whiteSpace: 'pre', position: 'absolute', left: 0, top: 0}}>{q.slice(0, qn)}<span style={{display: 'inline-block', width: 4, height: 50, background: G.teal, marginLeft: 4, verticalAlign: 'middle', opacity: Math.floor(t * 2.5) % 2 ? 1 : 0}}/></Tx></div></div>
     <div style={{position: 'absolute', left: 140, bottom: 90, display: 'flex', gap: 18}}>{all.map((nm, i) => <div key={i} style={{width: 70, height: 10, borderRadius: 5, background: i + 1 < n ? G.teal : i + 1 === n ? '#fff' : 'rgba(255,255,255,.25)', ...rise(t, .3 + i * .05)}}/>)}</div>
   </AbsoluteFill>; };
 
