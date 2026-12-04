@@ -93,13 +93,13 @@ export const PgMap = ({t, c, at = 0, seed = 3, night, tilt = 56, zoom = [1.0, 1.
       </div>
     </AbsoluteFill>
     <AbsoluteFill style={{background: nt ? 'linear-gradient(180deg, rgba(10,20,40,.9) 0%, rgba(10,20,40,0) 34%)' : 'linear-gradient(180deg, rgba(130,215,245,.95) 0%, rgba(160,225,245,.5) 18%, rgba(160,225,245,0) 34%)'}}/>
+    {!night && (title || towers.length || (crowd && crowd.count)) && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 300, background: 'linear-gradient(rgba(6,28,42,.42), rgba(6,28,42,0))'}}/>}
     {title && <div style={{position: 'absolute', left: 90, top: 70, ...rise(t, a + .2)}}><Lab s={46} w={700}>{title}</Lab></div>}
     {rlab && R != null && <div style={{position: 'absolute', right: 110, top: 80, textAlign: 'right', ...rise(t, ma + .2)}}><Lab s={130} w={900}>{Math.round(R)}<span style={{fontSize: 70}}> m</span></Lab><Lab s={34} w={700}>{radius.label || (Array.isArray(radius) ? radius[0].label : null) || 'reach'}</Lab></div>}
     {walk && walk.km && (() => { const wa = A(c, walk.at, a + .3); return <div style={{position: 'absolute', right: 110, top: 80, textAlign: 'right', ...rise(t, wa)}}><Lab s={120} w={900}>{(walk.km.pre || '') + roll(t, wa, walk.dur ?? 4, walk.km.to, 0, walk.km.dec || 0)}<span style={{fontSize: 60}}>{walk.km.suf ?? ' km'}</span></Lab>{walk.km.label && <Lab s={34} w={700}>{walk.km.label}</Lab>}</div>; })()}
     {crowd && crowd.count && (() => { const ca = A(c, crowd.count.at ?? crowd.at, a + .3); const la = crowd.leave ? A(c, crowd.leave.at, 999) : 999; const cnt = crowd.count;
       const v = t < la ? lerp(0, cnt.to, eo(seg(t, ca, ca + (cnt.dur ?? 1.6)))) : lerp(cnt.to, cnt.to2 ?? cnt.to, eo(seg(t, la, la + 1.8)));
       return <div style={{position: 'absolute', right: 110, top: 80, textAlign: 'right', ...rise(t, ca)}}><Lab s={120} w={900}>{(cnt.pre || '') + fmt(v, cnt.dec || 0) + (cnt.suf || '')}</Lab>{cnt.label && <Lab s={34} w={700}>{cnt.label}</Lab>}</div>; })()}
-    {!night && (title || towers.length || (crowd && crowd.count)) && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 300, background: 'linear-gradient(rgba(6,28,42,.42), rgba(6,28,42,0))'}}/>}
     {!night && label && <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 460, background: 'linear-gradient(rgba(6,28,42,0), rgba(6,28,42,.62))', opacity: clamp((t - A(c, labelAt, a + .5)) / .4)}}/>}
     {label && <div style={{position: 'absolute', left: lx, bottom: 1080 - ly - 120, maxWidth: 1640, ...rise(t, A(c, labelAt, a + .5))}}><Lab s={64}>{label}</Lab>{sub && <Lab s={36} w={700} style={{marginTop: 10}}>{sub}</Lab>}</div>}
     {note && <div style={{position: 'absolute', right: 40, bottom: 26, opacity: .8}}><Lab s={20} w={400}>{note}</Lab></div>}
@@ -116,7 +116,7 @@ const PxMap = ({t, c, at = 0, marks = [], count, swap, title, foot, footAt}) => 
           <rect x={1} y={0} width={6} height={1} fill="#222"/><rect x={0} y={1} width={8} height={5} fill="#222"/><rect x={1} y={1} width={6} height={4} fill={m.c || '#ffd23a'}/><rect x={2} y={6} width={4} height={1} fill="#222"/><rect x={3} y={7} width={2} height={2} fill="#222"/>
           <rect x={3} y={2} width={2} height={1} fill="#222"/><rect x={4} y={3} width={1} height={1} fill="#222"/><rect x={3} y={4} width={1} height={1} fill="#222"/></svg>{m.l && <div style={{fontFamily: 'Pixelify Sans', fontSize: 30, color: '#fff', textShadow: '3px 3px 0 #222', whiteSpace: 'nowrap', marginTop: 4}}>{m.l}</div>}</div>; })}
     </div>
-    {title && <div style={{position: 'absolute', left: 90, top: 70, ...rise(t, a + .2)}}><div style={{fontFamily: 'Pixelify Sans', fontWeight: 700, fontSize: 64, color: '#fff', textShadow: '5px 5px 0 #222'}}>{title}</div></div>}
+    {title && <div style={{position: 'absolute', left: 90, top: 70, ...rise(t, a + .2)}}><div style={{fontFamily: 'Pixelify Sans', fontWeight: 700, fontSize: 64, color: '#fff', textShadow: '5px 5px 0 #222', background: 'rgba(34,34,34,.82)', padding: '10px 26px 16px', boxShadow: '8px 8px 0 rgba(0,0,0,.35)'}}>{title}</div></div>}
     {count && (() => { const ca = A(c, count.at, a + .5); return <div style={{position: 'absolute', right: 90, top: 70, textAlign: 'right', ...rise(t, ca)}}><div style={{fontFamily: F, fontWeight: 900, fontSize: 110, color: '#fff', textShadow: '6px 6px 0 #222'}}>{roll(t, ca + .2, count.dur ?? 1.2, count.v ?? 0, count.from ?? 0)} / {count.of}</div><div style={{fontFamily: 'Pixelify Sans', fontSize: 38, color: '#fff', textShadow: '3px 3px 0 #222'}}>{count.label}</div></div>; })()}
     {foot && <div style={{position: 'absolute', left: 0, right: 0, bottom: 80, textAlign: 'center', ...rise(t, A(c, footAt, a + 1))}}><div style={{display: 'inline-block', fontFamily: 'Pixelify Sans', fontWeight: 700, fontSize: 56, color: '#fff', textShadow: '5px 5px 0 #222'}}>{foot}</div></div>}
   </AbsoluteFill>; };
@@ -142,11 +142,12 @@ const PgShip = ({t, c, at = 0, buryAt, label, sub, labelAt, year, yearAt}) => { 
   </AbsoluteFill>; };
 
 // ---- an odometer of distance (or time): rolling drum digits over footprints walking across the frame; it sits over a real picture
-const Drum = ({v, n, s, dec = 0}) => { const str = (dec ? v.toFixed(dec) : String(Math.floor(v))).padStart(n, '0'); const grp = !dec && str.length > 4; const fr = dec ? (v * Math.pow(10, dec)) % 1 : v % 1;
-  const chars = grp ? Number(str).toLocaleString('en-US').padStart(n + Math.floor((n - 1) / 3), '0').split('') : str.split(''); let lastD = -1; chars.forEach((ch, i) => { if (/\d/.test(ch)) lastD = i; });
+const Drum = ({v, n, s, dec = 0}) => {      // whole digits only (no half-turned drums), and no leading zeros: the number grows tile by tile
+  const vv = dec ? Math.round(v * Math.pow(10, dec)) / Math.pow(10, dec) : Math.floor(v + 1e-9);
+  const chars = (dec ? vv.toFixed(dec) : vv >= 10000 ? vv.toLocaleString('en-US') : String(vv)).split('');
   return <div style={{display: 'flex', gap: 8, alignItems: 'flex-end'}}>{chars.map((d, i) => { if (!/\d/.test(d)) return <div key={i} style={{fontFamily: F, fontWeight: 900, fontSize: s * .82, color: '#fff', textShadow: '0 3px 14px rgba(0,30,40,.55)', lineHeight: 1}}>{d}</div>;
-    const y = i === lastD ? fr : 0; return <div key={i} style={{width: s * .66, height: s * 1.05, overflow: 'hidden', background: 'linear-gradient(180deg,#e9f1f4,#fff 40%,#fff 60%,#e3ecef)', borderRadius: 12, boxShadow: 'inset 0 0 0 3px rgba(0,0,0,.08), 0 8px 24px rgba(0,0,0,.25)', position: 'relative'}}>
-    <div style={{position: 'absolute', left: 0, right: 0, top: -y * s * 1.05, textAlign: 'center'}}>{[d, (+d + 1) % 10].map((q, j) => <div key={j} style={{height: s * 1.05, lineHeight: `${s * 1.05}px`, fontFamily: F, fontWeight: 900, fontSize: s * .82, color: G.ink}}>{q}</div>)}</div></div>; })}</div>; };
+    return <div key={i} style={{width: s * .66, height: s * 1.05, background: 'linear-gradient(180deg,#e9f1f4,#fff 40%,#fff 60%,#e3ecef)', borderRadius: 12, boxShadow: 'inset 0 0 0 3px rgba(0,0,0,.08), 0 8px 24px rgba(0,0,0,.25)', textAlign: 'center',
+      lineHeight: `${s * 1.05}px`, fontFamily: F, fontWeight: 900, fontSize: s * .82, color: G.ink}}>{d}</div>; })}</div>; };
 const PgOdo = ({t, c, at = 0, to, from = 0, dur = 2, digits, dec = 0, pfx: pre, suf, label, sub, runAt, y = 380, steps = true}) => { const a = A(c, at, 0), ra = A(c, runAt, a + .4); const v = lerp(from, to, eo(seg(t, ra, ra + dur)));
   const n = digits || (dec ? to.toFixed(dec).length : String(Math.floor(to)).length); const s = n > 6 ? 110 : n > 4 ? 130 : 150;
   return <AbsoluteFill>
@@ -167,7 +168,7 @@ const PgRaid = ({t, c, at = 0, n = 20, fill = 20, fillAt, dur = 3, remote, timer
       const ka = fa + (i / Math.max(1, fill)) * dur; const kk = eo(seg(t, ka - .3, ka + .2)); const ang = rnd(i * 4.1) * Math.PI * 2;
       return <div key={i} style={{width: 92, height: 92, borderRadius: 46, background: on ? (remote ? G.purple : G.teal) : 'rgba(255,255,255,.22)', border: '6px solid #fff', boxSizing: 'border-box', boxShadow: '0 6px 16px rgba(0,0,0,.25)',
         transform: fly ? `translate(${(1 - kk) * Math.cos(ang) * 900}px, ${(1 - kk) * Math.sin(ang) * 600}px) scale(${lerp(.4, 1, kk)})` : on ? `scale(${lerp(.6, 1, kk)})` : 'none'}}/>; })}</div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: y + 360, textAlign: 'center', ...rise(t, fa + .2)}}><Lab s={64} w={900}>{got} / {n}</Lab></div>
+    <div style={{position: 'absolute', ...(n > 20 ? {left: x + 600, top: y + 90 + Math.ceil(n / 10) * 55 - 50, textAlign: 'left'} : {left: 0, right: 0, top: y + 360, textAlign: 'center'}), ...rise(t, fa + .2)}}><Lab s={64} w={900}>{got} / {n}</Lab></div>
     {label && <div style={{position: 'absolute', left: 120, top: 90, ...rise(t, A(c, labelAt, a + .4))}}><Lab s={56}>{label}</Lab>{sub && <Lab s={34} w={700} style={{marginTop: 8}}>{sub}</Lab>}</div>}
   </AbsoluteFill>; };
 
@@ -217,18 +218,36 @@ const PgQuote = ({t, c, at = 0, lines = [], name, role, photo, px = 50, py = 30,
   </div></AbsoluteFill>; };
 
 // ---- the world: countries lighting up, routes drawn between cities, a count
-const PgWorld = ({t, c, at = 0, lit = [], arcs = [], pins = [], count, title, label, sub, labelAt, zoom = [1, 1.06]}) => { const a = A(c, at, 0); const z = lerp(zoom[0], zoom[1], clamp((t - a) / 12)); const P = WORLD.P;
+const PgWorld = ({t, c, at = 0, lit = [], arcs = [], pins = [], count, title, label, sub, labelAt, zoom = [1, 1.06], focus}) => { const a = A(c, at, 0); const k = clamp((t - a) / 12); const z = lerp(zoom[0], zoom[1], k); const P = WORLD.P;
+  // 4 Dec, Rachel: zooming about the middle of the frame pushed the places being talked about (the Americas, Japan) against the edge and cut them,
+  // and labels ran into each other, the title and the edge. Now the zoom pans toward the places in the scene, and labels are placed on the
+  // screen (constant size, kept inside the frame, moved clear of each other and of the title, count and caption), each on a dark backing.
+  const fp = [...pins.map(p => P[p.p]), ...arcs.flatMap(r => [P[r.from], P[r.to]])].filter(Boolean);
+  const f = focus || (fp.length ? [fp.reduce((s, q) => s + q[0], 0) / fp.length, fp.reduce((s, q) => s + q[1], 0) / fp.length] : [960, 540]);
+  const zk = zoom[1] > zoom[0] ? eio(k) : 0; const sx = lerp(f[0], lerp(f[0], 960, .7), zk), sy = lerp(f[1], lerp(f[1], 560, .7), zk);
+  const S = q => [(q[0] - f[0]) * z + sx, (q[1] - f[1]) * z + sy];
   const col = {}; lit.forEach(l => { const la = A(c, l.at, a + .3); if (t >= la) (l.n || []).forEach(n => { col[n] = {c: l.c || G.teal, k: eo(seg(t, la, la + .5))}; }); });
+  const busy = []; if (title) busy.push([60, 50, 90 + title.length * 26 + 40, 140]); if (count) busy.push([1920 - 110 - 620, 50, 1860, 260]); if (label) busy.push([80, 880, 110 + Math.max(label.length * 34, (sub || '').length * 19) + 40, 1040]);
+  const hit = (r, q) => r[0] < q[2] && q[0] < r[2] && r[1] < q[3] && q[1] < r[3];
+  const pinsS = pins.map(p => ({...p, q: S(P[p.p])})); pinsS.forEach(p => busy.push([p.q[0] - 16, p.q[1] - 16, p.q[0] + 16, p.q[1] + 16]));
+  const labs = pinsS.map(p => { if (!p.l) return null; const w = p.l.length * 34 * .56 + 28, h = 50; const [x, y] = p.q;
+    const cands = []; for (const dy of [-25, 18, -68, 61, -111, 104]) { cands.push([x + 26, y + dy]); cands.push([x - 26 - w, y + dy]); }
+    if (p.dx != null) cands.unshift([x + p.dx, y + (p.dy ?? -24)]);
+    let best = null; for (const [lx, ly] of cands) { const L = Math.min(Math.max(lx, 50), 1870 - w), T = Math.min(Math.max(ly, 60), 1030 - h); const r = [L, T, L + w, T + h];
+      if (!busy.some(q => hit(r, q))) { best = r; break; } if (!best) best = r; }
+    busy.push(best); return best; });
   return <AbsoluteFill style={{background: 'radial-gradient(ellipse at 50% 45%, #1d4a6a 0%, #0d2236 75%)'}}>
-    <div style={{position: 'absolute', inset: 0, transform: `scale(${z})`, transformOrigin: '50% 50%'}}><svg width={1920} height={1080}>
-      {WORLD.countries.map((k, i) => <path key={i} d={k.d} fill={col[k.n] ? col[k.n].c : '#3c6688'} fillOpacity={col[k.n] ? lerp(.6, 1, col[k.n].k) : .8} stroke="#0d2236" strokeWidth={1.2}/>)}
-      {arcs.map((r, i) => { const ra = A(c, r.at, a + .5); if (t < ra) return null; const p = P[r.from], q = P[r.to]; const mx = (p[0] + q[0]) / 2, my = Math.min(p[1], q[1]) - Math.abs(p[0] - q[0]) * .25; const k = eo(seg(t, ra, ra + (r.dur ?? 1.2)));
-        return <path key={i} d={`M ${p[0]} ${p[1]} Q ${mx} ${my} ${q[0]} ${q[1]}`} fill="none" stroke={r.c || '#fff'} strokeWidth={6} strokeLinecap="round" strokeDasharray={3000} strokeDashoffset={3000 - 3000 * k * .55}/>; })}
-      {pins.map((p, i) => { const pa = A(c, p.at, a + .3); if (t < pa) return null; const q = P[p.p]; return <g key={i}><circle cx={q[0]} cy={q[1]} r={22 + 10 * Math.sin(t * 4)} fill={p.c || G.gold} opacity={.3}/><circle cx={q[0]} cy={q[1]} r={12} fill={p.c || G.gold} stroke="#fff" strokeWidth={4}/></g>; })}
-    </svg>
-    {pins.map((p, i) => { const pa = A(c, p.at, a + .3); if (t < pa || !p.l) return null; const q = P[p.p]; return <div key={i} style={{position: 'absolute', left: q[0] + (p.dx ?? 26), top: q[1] + (p.dy ?? -24), ...rise(t, pa + .1)}}><Lab s={34} w={900} style={{whiteSpace: 'nowrap'}}>{p.l}</Lab></div>; })}</div>
+    <div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, transform: `translate(${sx - f[0] * z}px, ${sy - f[1] * z}px) scale(${z})`, transformOrigin: '0 0'}}><svg width={1920} height={1080} style={{overflow: 'visible'}}>
+      {WORLD.countries.map((k, i) => <path key={i} d={k.d} fill={col[k.n] ? col[k.n].c : '#3c6688'} fillOpacity={col[k.n] ? lerp(.6, 1, col[k.n].k) : .8} stroke="#0d2236" strokeWidth={1.2 / z}/>)}
+      {arcs.map((r, i) => { const ra = A(c, r.at, a + .5); if (t < ra) return null; const p = P[r.from], q = P[r.to]; const mx = (p[0] + q[0]) / 2, my = Math.min(p[1], q[1]) - Math.abs(p[0] - q[0]) * .25; const kk = eo(seg(t, ra, ra + (r.dur ?? 1.2)));
+        return <path key={i} d={`M ${p[0]} ${p[1]} Q ${mx} ${my} ${q[0]} ${q[1]}`} fill="none" stroke={r.c || '#fff'} strokeWidth={6 / z} strokeLinecap="round" strokeDasharray={3000} strokeDashoffset={3000 - 3000 * kk * .55}/>; })}
+      {pins.map((p, i) => { const pa = A(c, p.at, a + .3); if (t < pa) return null; const q = P[p.p]; return <g key={i}><circle cx={q[0]} cy={q[1]} r={(22 + 10 * Math.sin(t * 4)) / z} fill={p.c || G.gold} opacity={.3}/><circle cx={q[0]} cy={q[1]} r={12 / z} fill={p.c || G.gold} stroke="#fff" strokeWidth={4 / z}/></g>; })}
+    </svg></div>
+    {(title || count) && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 280, background: 'linear-gradient(rgba(8,20,34,.75), rgba(8,20,34,0))'}}/>}
+    {pinsS.map((p, i) => { const pa = A(c, p.at, a + .3); const r = labs[i]; if (t < pa || !r) return null; return <div key={i} style={{position: 'absolute', left: r[0], top: r[1], height: 50, padding: '0 14px', borderRadius: 12, background: 'rgba(8,22,36,.72)', display: 'flex', alignItems: 'center', boxSizing: 'border-box', ...rise(t, pa + .1)}}><Lab s={34} w={900} style={{whiteSpace: 'nowrap'}}>{p.l}</Lab></div>; })}
     {title && <div style={{position: 'absolute', left: 90, top: 70, ...rise(t, a + .2)}}><Lab s={46} w={700}>{title}</Lab></div>}
     {count && (() => { const ca = A(c, count.at, a + .5); return <div style={{position: 'absolute', right: 110, top: 70, textAlign: 'right', ...rise(t, ca)}}><Lab s={120} w={900}>{(count.pre || '') + roll(t, ca, count.dur ?? 1.4, count.to, count.from ?? 0, count.dec || 0) + (count.suf || '')}</Lab><Lab s={34} w={700}>{count.label}</Lab></div>; })()}
+    {label && <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 380, background: 'linear-gradient(rgba(8,20,34,0), rgba(8,20,34,.8))', opacity: clamp((t - A(c, labelAt, a + .5)) / .4)}}/>}
     {label && <div style={{position: 'absolute', left: 110, bottom: 100, ...rise(t, A(c, labelAt, a + .5))}}><Lab s={60}>{label}</Lab>{sub && <Lab s={34} w={700} style={{marginTop: 8}}>{sub}</Lab>}</div>}
   </AbsoluteFill>; };
 

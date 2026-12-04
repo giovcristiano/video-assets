@@ -19,7 +19,8 @@ POOL = {1: ['gplex1', 'earthteam', 'gplexhq', 'gcar', 'sfbay', 'gplex2', 'sftel'
 ERA = {'n': 1, 'i': {k: 0 for k in POOL}}
 # ---- real moving footage (h1/clips.py, the publisher's own trailers): which sources each chapter draws on; a clip is not shown twice until its source has run out
 CJ = json.load(open(f'{ROOT}/h1/clips.json')) if os.path.exists(f'{ROOT}/h1/clips.json') else {'clips': {}, 'pools': {}}
-CL, VP = CJ['clips'], {k: [c for c in v if os.path.exists(f'{ROOT}/rm/public/a/vid/{c}.mp4')] for k, v in CJ['pools'].items()}
+BADV = {'rv00', 'rv01', 'rv02', 'rv03', 'rv04', 'rv06', 'rv07', 'rv08', 'rv09', 'rv10', 'rv11', 'rv13', 'rv14', 'rv15', 'rv16', 'rv17', 'rv18', 'g2b00', 'gm05', 'gm08', 'gm09', 'ft02', 'go02'}     # trailer shots with their own lettering (cut at the frame edge, slogans, on-screen names)
+CL, VP = CJ['clips'], {k: [c for c in v if c not in BADV and os.path.exists(f'{ROOT}/rm/public/a/vid/{c}.mp4')] for k, v in CJ['pools'].items()}
 VERA = {1: ['field'], 2: ['ingress'], 3: ['maps'], 4: ['reveal', 'launch'], 5: ['launch', 'reveal'], 6: ['gen2', 'launch'], 7: ['raids', 'cday', 'trade', 'later'], 8: ['beyond', 'remote', 'later'], 9: ['later', 'ten']}
 VI = {}; VUSE = []
 def nclip(srcs=None):
@@ -106,7 +107,7 @@ COLD = era(5) + [
 P1 = era(1) + [
  CP(1, 'What else could a map be for?', 'sfbay'),
  P('hanke', ['p1_01'], ['hanke1'], label='John Hanke', sub='Keyhole, 2001', pos='50% 30%'),
- D('texas', ['p1_01b', 'p1_01c', 'p1_01d'], 'pg_world', cues={'w': 'West Texas', 'm': 'magazines', 'a': 'Austin', 'f': 'foreign service', 'b': 'Berkeley'}, title='John Hanke', zoom=[1.0, 1.25],
+ D('texas', ['p1_01b', 'p1_01c', 'p1_01d'], 'pg_world', cues={'w': 'West Texas', 'm': 'magazines', 'a': 'Austin', 'f': 'foreign service', 'b': 'Berkeley'}, title='From West Texas to Berkeley', zoom=[1.0, 1.25],
    lit=[{'n': ['United States of America'], 'at': ['w', -.2]}, {'n': ['Myanmar'], 'at': ['f', 0], 'c': GOLD}],
    pins=[{'p': 'wtexas', 'l': 'West Texas', 'at': ['w', 0], 'dy': -10}, {'p': 'austin', 'l': 'University, Austin', 'at': ['a', 0], 'dy': 34}, {'p': 'yangon', 'l': 'Foreign service, Myanmar', 'at': ['f', .3], 'dx': -420}, {'p': 'berkeley', 'l': 'Berkeley, MBA', 'at': ['b', 0], 'dy': -70}],
    arcs=[{'from': 'wtexas', 'to': 'austin', 'at': ['a', -.4]}, {'from': 'austin', 'to': 'yangon', 'at': ['f', -.2], 'c': GOLD}, {'from': 'yangon', 'to': 'berkeley', 'at': ['b', -.4]}]),
@@ -173,7 +174,7 @@ P3 = era(3) + [
    pins=[{'x': 1180, 'y': 760, 'at': ['w', 0], 'c': GOLD}]),
  P('pitch', ['p3_10'], ['shibuya1', 'times1'], label='The Pokémon Company, Tokyo', li=0),
  P('ishihara', ['p3_11'], ['shibuya2'], label='Tsunekazu Ishihara was already an Ingress player'),
- D('kyoto', ['p3_12'], 'pg_world', cues={'k': 'Kyoto', 'i': 'Iwata'}, zoom=[1, 1.4], arcs=[{'from': 'mtv', 'to': 'kyoto', 'at': ['k', -.6]}], pins=[{'p': 'mtv', 'l': 'Niantic'}, {'p': 'kyoto', 'l': 'Nintendo, Kyoto', 'at': ['k', .2], 'dx': -300, 'dy': 24}]),
+ D('kyoto', ['p3_12'], 'pg_world', cues={'k': 'Kyoto', 'i': 'Iwata'}, zoom=[1, 1.4], arcs=[{'from': 'mtv', 'to': 'kyoto', 'at': ['k', -.6]}], pins=[{'p': 'mtv', 'l': 'Niantic'}, {'p': 'kyoto', 'l': 'Nintendo, Kyoto', 'at': ['k', .2]}]),
  P('iwata', ['p3_13'], ['iwata1'], label='Satoru Iwata', sub='President of Nintendo', pos='50% 30%'),
  P('died', ['p3_14'], ['iwata2', 'nhq1'], label='Satoru Iwata, 1959 to 2015', li=0, pos='50% 25%', post=1.1),
 ]
@@ -185,7 +186,7 @@ P4 = era(4) + [
  P('announce', ['p4_07', 'p4_08'], None, label='Tokyo, 10 September 2015', foot=True, vsrc=['reveal']),
  Q('masuda', ['p4_09'], [{'t': '"The day has finally come when\nPokémon appear in the real world."', 'at': .2, 'type': 2.2}], 'Junichi Masuda', 'masuda1', role='Game Freak'),
  P('plus', ['p4_10'], ['goplus'], label='Pokémon GO Plus', sub='Shown in the reveal trailer'),
- P('racing', ['p4_11'], None, foot=True, vsrc=['reveal']),
+ P('racing', ['p4_11'], None, foot=True, vsrc=['launch']),
  D('stops', ['p4_12', 'p4_13'], 'pg_map', cues={'e': 'Every', 'g': 'gym', 'i': 'from Ingress', 'p': 'The places', 'b': 'became'}, seed=7,
    nodes=[{'x': 880, 'y': 700, 'f': 'g', 'at': ['i', -.3]}, {'x': 1420, 'y': 860, 'f': 'b', 'at': ['i', -.1]}, {'x': 1100, 'y': 1080, 'f': 'g', 'at': ['i', .1]}],
    pins=stops([['b', 0], ['b', .2], ['b', .4]]), gyms=[{'x': 1620, 'y': 640, 'at': ['g', 0], 'c': RED}], label='Ingress portals became PokéStops and gyms', labelAt=['b', .4]),

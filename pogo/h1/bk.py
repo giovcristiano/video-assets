@@ -111,9 +111,11 @@ def shots_json():
         if f.endswith('.png'): im = Image.open(f'{d}/{f}'); o[f[:-4]] = list(im.size) + [int(np.array(im.convert('L')).mean() < 110)]
     json.dump(o, open(f'{ROOT}/rm/src/shots.json', 'w'))
 # ---- the editorial kinds
+PHPOS = {'fest30': '50% 0%'}     # photos whose own lettering sits at the top edge: keep the top in frame
 def ph(src, at=0, label=None, sub=None, what=None, **kw):
     """a real photograph filling the frame; what it shows and whose it is sit very small inside the picture"""
     cr = ''                      # no credit or source line on screen (credits go in the description, from h1/photos.json)
+    if src in PHPOS and 'pos' not in kw: kw.update(pos=PHPOS[src], org=PHPOS[src])
     return dict(k='zphoto', src=src, at=at, credit=cr, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **kw)
 def zc(name, at=0, marks=(), w=1440, cap=None, **kw):
     """a real capture on a paper card; marks = [(highlight key, time), ...] sweep the marker over the measured words"""
