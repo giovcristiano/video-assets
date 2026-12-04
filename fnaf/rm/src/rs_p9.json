@@ -1,5 +1,5 @@
 {
- "total": 269.91,
+ "total": 270.21,
  "scenes": [
   {
    "name": "part9",
@@ -76,7 +76,8 @@
      "zoom": [
       1.0,
       1.05
-     ]
+     ],
+     "blur": 12
     }
    },
    "start": 7.9,
@@ -192,6 +193,7 @@
       1.0,
       1.05
      ],
+     "blur": 12,
      "w": 500,
      "h": 800
     }
@@ -270,29 +272,41 @@
    "props": {
     "els": [
      {
-      "k": "zphoto",
-      "src": "s732690_ss_01",
-      "at": 0.0,
-      "credit": "",
-      "b": 1.0,
-      "sat": 1.0,
-      "vig": 0.22,
-      "fade": 0.3,
-      "len": 10.500000000000002,
-      "zoom": [
-       1.02,
-       1.08
-      ]
+      "k": "fn_hud",
+      "big": {
+       "top": "The monsters on screen",
+       "text": "REAL",
+       "at": [
+        "r",
+        -0.15
+       ],
+       "s": 170,
+       "sub": "puppets, with weight"
+      }
      }
     ],
     "seed": 122,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "p_cec_anim",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12,
+     "w": 1920,
+     "h": 3413
+    }
    },
    "start": 66.06,
-   "dur": 10.1,
+   "dur": 10.4,
    "cues": {
-    "L_p9_07b": 0.3,
-    "E_p9_07b": 9.1
+    "r": 3.42,
+    "L_p9_07b": 0.4,
+    "E_p9_07b": 9.2
    },
    "enter": "cut",
    "lines": [
@@ -300,8 +314,12 @@
    ],
    "snd": [
     [
-     "paper",
+     "boot",
      66.06
+    ],
+    [
+     "ui",
+     69.33
     ]
    ]
   },
@@ -328,7 +346,7 @@
     "seed": 123,
     "flat": true
    },
-   "start": 76.16,
+   "start": 76.46,
    "dur": 6.867,
    "cues": {
     "j": 0.46,
@@ -342,7 +360,7 @@
    "snd": [
     [
      "paper",
-     76.16
+     76.46
     ]
    ]
   },
@@ -369,7 +387,7 @@
     "seed": 124,
     "flat": true
    },
-   "start": 83.027,
+   "start": 83.327,
    "dur": 11.373,
    "cues": {
     "m": 0.46,
@@ -383,7 +401,7 @@
    "snd": [
     [
      "paper",
-     83.027
+     83.327
     ]
    ]
   },
@@ -433,10 +451,11 @@
      "zoom": [
       1.0,
       1.05
-     ]
+     ],
+     "blur": 12
     }
    },
-   "start": 94.4,
+   "start": 94.7,
    "dur": 15.46,
    "cues": {
     "o": 1.42,
@@ -455,19 +474,19 @@
    "snd": [
     [
      "power",
-     94.4
+     94.7
     ],
     [
      "switch",
-     95.67
+     95.97
     ],
     [
      "switch",
-     96.52
+     96.82
     ],
     [
      "switch",
-     100.23
+     100.53
     ]
    ]
   },
@@ -518,10 +537,11 @@
      "zoom": [
       1.0,
       1.05
-     ]
+     ],
+     "blur": 12
     }
    },
-   "start": 109.86,
+   "start": 110.16,
    "dur": 22.46,
    "cues": {
     "c": 0.43,
@@ -544,19 +564,19 @@
    "snd": [
     [
      "boot",
-     109.86
+     110.16
     ],
     [
      "tick",
-     114.53
+     114.83
     ],
     [
      "tick",
-     118.69
+     118.99
     ],
     [
      "ui",
-     122.16
+     122.46
     ]
    ]
   },
@@ -589,10 +609,11 @@
      "zoom": [
       1.0,
       1.05
-     ]
+     ],
+     "blur": 12
     }
    },
-   "start": 132.32,
+   "start": 132.62,
    "dur": 14.66,
    "cues": {
     "e": 0.94,
@@ -611,12 +632,12 @@
    "snd": [
     [
      "roll",
-     133.16,
-     134.96
+     133.46,
+     135.26
     ],
     [
      "land",
-     134.96
+     135.26
     ]
    ]
   },
@@ -636,8 +657,8 @@
       "fade": 0.3,
       "len": 5.010000000000001,
       "zoom": [
-       1.02,
-       1.08
+       1.0,
+       1.04
       ]
      },
      {
@@ -652,7 +673,7 @@
     "seed": 128,
     "flat": true
    },
-   "start": 146.98,
+   "start": 147.28,
    "dur": 9.22,
    "cues": {
     "L_p9_11c": 0.3,
@@ -665,11 +686,11 @@
    "snd": [
     [
      "paper",
-     146.98
+     147.28
     ],
     [
      "paper",
-     151.39
+     151.69
     ]
    ]
   },
@@ -711,10 +732,11 @@
      "zoom": [
       1.0,
       1.05
-     ]
+     ],
+     "blur": 12
     }
    },
-   "start": 156.2,
+   "start": 156.5,
    "dur": 12.74,
    "cues": {
     "w": 0.46,
@@ -734,15 +756,15 @@
    "snd": [
     [
      "power",
-     156.2
+     156.5
     ],
     [
      "switch",
-     157.79
+     158.09
     ],
     [
      "switch",
-     160.91
+     161.21
     ]
    ]
   },
@@ -794,11 +816,12 @@
       1.0,
       1.05
      ],
+     "blur": 12,
      "w": 1920,
      "h": 2560
     }
    },
-   "start": 168.94,
+   "start": 169.24,
    "dur": 16.52,
    "cues": {
     "s": 0.46,
@@ -820,15 +843,15 @@
    "snd": [
     [
      "clock",
-     169.25
+     169.55
     ],
     [
      "clock",
-     176.82
+     177.12
     ],
     [
      "clock",
-     182.97
+     183.27
     ]
    ]
   },
@@ -862,11 +885,12 @@
       1.0,
       1.05
      ],
+     "blur": 12,
      "w": 1920,
      "h": 2560
     }
    },
-   "start": 185.46,
+   "start": 185.76,
    "dur": 12.5,
    "cues": {
     "s": 0.94,
@@ -884,12 +908,12 @@
    "snd": [
     [
      "roll",
-     186.3,
-     187.9
+     186.6,
+     188.2
     ],
     [
      "land",
-     187.9
+     188.2
     ]
    ]
   },
@@ -927,11 +951,12 @@
       1.0,
       1.05
      ],
+     "blur": 12,
      "w": 1920,
      "h": 2560
     }
    },
-   "start": 197.96,
+   "start": 198.26,
    "dur": 13.26,
    "cues": {
     "c": 0.46,
@@ -951,11 +976,11 @@
    "snd": [
     [
      "boot",
-     197.96
+     198.26
     ],
     [
      "ui",
-     204.78
+     205.08
     ]
    ]
   },
@@ -982,7 +1007,7 @@
     "seed": 133,
     "flat": true
    },
-   "start": 211.22,
+   "start": 211.52,
    "dur": 7.16,
    "cues": {
     "s": 0.46,
@@ -996,7 +1021,7 @@
    "snd": [
     [
      "paper",
-     211.22
+     211.52
     ]
    ]
   },
@@ -1016,8 +1041,8 @@
       "fade": 0.3,
       "len": 3.246666666666666,
       "zoom": [
-       1.02,
-       1.08
+       1.0,
+       1.04
       ]
      },
      {
@@ -1031,8 +1056,8 @@
       "fade": 0.3,
       "len": 3.246666666666666,
       "zoom": [
-       1.08,
-       1.02
+       1.04,
+       1.0
       ]
      },
      {
@@ -1046,15 +1071,15 @@
       "fade": 0.3,
       "len": 3.246666666666666,
       "zoom": [
-       1.02,
-       1.08
+       1.0,
+       1.04
       ]
      }
     ],
     "seed": 134,
     "flat": true
    },
-   "start": 218.38,
+   "start": 218.68,
    "dur": 8.54,
    "cues": {
     "L_p9_15e": 0.3,
@@ -1067,15 +1092,15 @@
    "snd": [
     [
      "paper",
-     218.38
+     218.68
     ],
     [
      "paper",
-     221.03
+     221.33
     ],
     [
      "paper",
-     223.87
+     224.17
     ]
    ]
   },
@@ -1099,7 +1124,7 @@
     "seed": 135,
     "flat": true
    },
-   "start": 226.92,
+   "start": 227.22,
    "dur": 9.76,
    "cues": {
     "e": 0.58,
@@ -1114,11 +1139,11 @@
    "snd": [
     [
      "ui",
-     226.92
+     227.22
     ],
     [
      "hum",
-     231.67
+     231.97
     ]
    ]
   },
@@ -1166,11 +1191,12 @@
       1.0,
       1.05
      ],
+     "blur": 12,
      "w": 1280,
      "h": 720
     }
    },
-   "start": 236.68,
+   "start": 236.98,
    "dur": 14.3,
    "cues": {
     "e": 0.46,
@@ -1189,19 +1215,19 @@
    "snd": [
     [
      "ui",
-     236.68
+     236.98
     ],
     [
      "tick",
-     243.77
+     244.07
     ],
     [
      "tick",
-     247.05
+     247.35
     ],
     [
      "shimmer",
-     248.2
+     248.5
     ]
    ]
   },
@@ -1230,7 +1256,7 @@
     "seed": 137,
     "flat": true
    },
-   "start": 250.98,
+   "start": 251.28,
    "dur": 7.42,
    "cues": {
     "L_p9_17b": 0.3,
@@ -1243,11 +1269,11 @@
    "snd": [
     [
      "paper",
-     250.98
+     251.28
     ],
     [
      "paper",
-     254.49
+     254.79
     ]
    ]
   },
@@ -1281,11 +1307,12 @@
       1.0,
       1.05
      ],
+     "blur": 12,
      "w": 1280,
      "h": 720
     }
    },
-   "start": 258.4,
+   "start": 258.7,
    "dur": 7.76,
    "cues": {
     "t": 0.46,
@@ -1301,11 +1328,11 @@
    "snd": [
     [
      "boot",
-     258.4
+     258.7
     ],
     [
      "clock",
-     258.71
+     259.01
     ]
    ]
   },
@@ -1313,7 +1340,7 @@
    "name": "end_black",
    "comp": "rs_black",
    "props": {},
-   "start": 266.16,
+   "start": 266.46,
    "dur": 3.45,
    "cues": {},
    "enter": "cut",
@@ -1380,189 +1407,189 @@
   },
   {
    "id": "p9_07b",
-   "start": 66.36,
+   "start": 66.46,
    "dur": 8.8,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_07b.wav",
    "text": "That mattered to the fans. The monsters on screen were real, and had weight. They looked like they had been sitting in a dusty restaurant for twenty years."
   },
   {
    "id": "p9_08",
-   "start": 76.56,
+   "start": 76.86,
    "dur": 5.467,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_08.wav",
    "text": "Josh Hutcherson played the night guard. They filmed in New Orleans, early in 2023."
   },
   {
    "id": "p9_08b",
-   "start": 83.427,
+   "start": 83.727,
    "dur": 9.973,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_08b.wav",
    "text": "Matthew Lillard, the actor from Scream, played the villain. And the end credits played a song by The Living Tombstone, a musician who first became famous for a fan song about the game."
   },
   {
    "id": "p9_09",
-   "start": 94.8,
+   "start": 95.1,
    "dur": 7.12,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_09.wav",
    "text": "Five Nights at Freddy's opened on the twenty-seventh of October, 2023. On the same day, it was streaming on Peacock."
   },
   {
    "id": "p9_09b",
-   "start": 102.42,
+   "start": 102.72,
    "dur": 6.24,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_09b.wav",
    "text": "The release had been aimed at 2020 at one point. It arrived eight years after Hollywood first bought the rights."
   },
   {
    "id": "p9_10",
-   "start": 110.26,
+   "start": 110.56,
    "dur": 3.86,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_10.wav",
    "text": "Critics hated it. Audiences did not care."
   },
   {
    "id": "p9_10b",
-   "start": 114.62,
+   "start": 114.92,
    "dur": 6.08,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_10b.wav",
    "text": "Most reviews said it was dull, and not scary. Audiences gave it an A minus on CinemaScore."
   },
   {
    "id": "p9_10c",
-   "start": 121.2,
+   "start": 121.5,
    "dur": 9.92,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_10c.wav",
    "text": "And it was full of things only the fans would understand. Cameos by YouTubers who had made the games famous. Lines, songs and details pulled from the lore."
   },
   {
    "id": "p9_11",
-   "start": 132.72,
+   "start": 133.02,
    "dur": 6.64,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_11.wav",
    "text": "It made eighty million dollars in its first weekend in America. The biggest opening Blumhouse had ever had."
   },
   {
    "id": "p9_11b",
-   "start": 139.86,
+   "start": 140.16,
    "dur": 5.92,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_11b.wav",
    "text": "Its first day was also the biggest ever for a film released in cinemas and on streaming on the same day."
   },
   {
    "id": "p9_11c",
-   "start": 147.28,
+   "start": 147.58,
    "dur": 7.92,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_11c.wav",
    "text": "Universal built a maze for its Halloween Horror Nights. Fast food chains sold Freddy's meals. The animatronics were everywhere."
   },
   {
    "id": "p9_12",
-   "start": 156.6,
+   "start": 156.9,
    "dur": 6.4,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_12.wav",
    "text": "Worldwide, it made two hundred and ninety-seven million dollars. On a budget of about twenty million."
   },
   {
    "id": "p9_12b",
-   "start": 163.5,
+   "start": 163.8,
    "dur": 4.24,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_12b.wav",
    "text": "For a while, it was the highest grossing film Blumhouse had ever made."
   },
   {
    "id": "p9_13",
-   "start": 169.34,
+   "start": 169.64,
    "dur": 5.04,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_13.wav",
    "text": "The sequel came out on the fifth of December, 2025, written by Scott alone."
   },
   {
    "id": "p9_13b",
-   "start": 174.88,
+   "start": 175.18,
    "dur": 6.56,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_13b.wav",
    "text": "This one brought back the toy animatronics from the second game, with MatPat, the Game Theorist himself, voicing one of them."
   },
   {
    "id": "p9_13c",
-   "start": 181.94,
+   "start": 182.24,
    "dur": 2.32,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_13c.wav",
    "text": "This time, it was in cinemas only."
   },
   {
    "id": "p9_14",
-   "start": 185.86,
+   "start": 186.16,
    "dur": 6.8,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_14.wav",
    "text": "It made sixty-four million dollars in its first weekend. The biggest opening ever for the weekend after Thanksgiving."
   },
   {
    "id": "p9_15",
-   "start": 193.16,
+   "start": 193.46,
    "dur": 3.6,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_15.wav",
    "text": "It finished at around two hundred and forty million dollars."
   },
   {
    "id": "p9_15c",
-   "start": 198.36,
+   "start": 198.66,
    "dur": 4.56,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_15c.wav",
    "text": "Critics disliked it even more than the first one. It did not matter."
   },
   {
    "id": "p9_15b",
-   "start": 203.42,
+   "start": 203.72,
    "dur": 6.6,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_15b.wav",
    "text": "Two films. More than half a billion dollars between them. From a story that began with a beaver."
   },
   {
    "id": "p9_15d",
-   "start": 211.62,
+   "start": 211.92,
    "dur": 5.76,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_15d.wav",
    "text": "Scott Cawthon is still in Texas, and still the only person who decides what Freddy's is."
   },
   {
    "id": "p9_15e",
-   "start": 218.68,
+   "start": 218.98,
    "dur": 7.24,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_15e.wav",
    "text": "Games keep coming, from studios he chooses. Books keep coming. A kart racing game was announced in 2024."
   },
   {
    "id": "p9_15f",
-   "start": 227.32,
+   "start": 227.62,
    "dur": 8.16,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_15f.wav",
    "text": "And every few months, a new teaser image still appears, and fans still zoom in, brighten it, and argue about every pixel."
   },
   {
    "id": "p9_16",
-   "start": 237.08,
+   "start": 237.38,
    "dur": 5.24,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_16.wav",
    "text": "Eleven years earlier, a beaver had been laughed off Steam for looking like a creepy robot."
   },
   {
    "id": "p9_17",
-   "start": 242.82,
+   "start": 243.12,
    "dur": 6.96,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_17.wav",
    "text": "Scott Cawthon had made more than sixty games before anyone cared. He made one more, out of the thing they laughed at."
   },
   {
    "id": "p9_17b",
-   "start": 251.28,
+   "start": 251.58,
    "dur": 6.12,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_17b.wav",
    "text": "It is a strange kind of success story. The thing that nearly ended his career was the thing that made it."
   },
   {
    "id": "p9_18",
-   "start": 258.8,
+   "start": 259.1,
    "dur": 6.16,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p9_18.wav",
    "text": "Twelve years on, people are still sitting in that office, watching the cameras, and waiting for six A M."

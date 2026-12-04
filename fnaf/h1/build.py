@@ -29,7 +29,7 @@ def foot(pool, t0, total, b=None, **lab):
 def pic(k, at, ln, label=None, sub=None, i=0, **kw):
     if k.startswith('v:'): return foot(k[2:], at, ln, **({'label': label} if label else {}), **({'sub': sub} if sub else {}))
     lab = ({'label': label} if label else {}) | ({'sub': sub} if sub else {})
-    if wide(k): return [ph(k, round(at, 2), b=1.0, sat=1.0, vig=.22, fade=.3, len=ln + .4, zoom=([1.02, 1.08] if i % 2 == 0 else [1.08, 1.02]), **lab, **kw)]
+    if wide(k): return [ph(k, round(at, 2), b=1.0, sat=1.0, vig=.22, fade=.3, len=ln + .4, zoom=([1.0, 1.04] if i % 2 == 0 else [1.04, 1.0]), **lab, **kw)]
     return [Z('fn_card', src=k, at=round(at, 2), w=PM[k][0], h=PM[k][1], len=ln + 2, **lab)]
 FALL = ['s319510_ss_07']
 def P(sn, vo, pics, label=None, sub=None, li=0, cues=None, pre=.3, post=1.0, gaps=None):
@@ -44,8 +44,8 @@ def Dv(sn, vo, k, bg=None, cues=None, pre=.4, post=1.2, gaps=None, b=.42, more=(
     T = tot(vo, pre, post, gaps); els = []; bgd = None
     if 'frm_' in dev: dev['from'] = dev.pop('frm_')
     if 'cur' in dev: dev['pre'] = dev.pop('cur')
-    if bg and bg.startswith('v:'): els = foot(bg[2:], 0, T, b=b * .9)
-    elif bg and ok(bg): bgd = BG(bg, b=b, sat=.9, zoom=[1.0, 1.05], **({} if wide(bg) else {'w': PM[bg][0], 'h': PM[bg][1]}))
+    if bg and bg.startswith('v:'): els = [dict(e, blur=12) for e in foot(bg[2:], 0, T, b=b * .9)]
+    elif bg and ok(bg): bgd = BG(bg, b=b, sat=.9, zoom=[1.0, 1.05], blur=12, **({} if wide(bg) else {'w': PM[bg][0], 'h': PM[bg][1]}))
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=bgd, els=els + [Z(k, **dev)] + list(more))
 def card(k, label=None, sub=None, at=0): return Z('fn_card', src=k, at=at, w=PM[k][0], h=PM[k][1], **({'label': label} if label else {}), **({'sub': sub} if sub else {}))
 def C(sn, vo, k, label=None, sub=None, cues=None, pre=.4, post=1.0, gaps=None, labAt=None):
@@ -123,7 +123,7 @@ P2 = [
  P('p2_worst', ['p2_08', 'p2_09'], ['t_20131228_p07', 't_20131228_p08']),
  Dv('p2_wasted', ['p2_10', 'p2_10b'], 'fn_phone', cues={'w': 'He wrote', 'g': 'either God', 'm': 'mid thirties', 'a': 'accidentally scary'}, bg='t_20131228_p14', b=.3, title='What he wrote', frm_='Scott Cawthon',
     lines=[{'t': 'He had begun to feel he had wasted his life.', 'at': A_('w', .3), 'type': 2.0}, {'t': 'Almost twenty years of games.', 'at': A_('m', .3), 'type': 1.6}, {'t': 'Remembered for being accidentally scary.', 'at': A_('a', -.6), 'type': 1.8}]),
- Dv('p2_quit', ['p2_11', 'p2_11b'], 'fn_power', cues={'r': 'ready to quit', 'f': 'family'}, frm_=9, to=0, dur=4.5, at=A_('r', -.4), label='Power left:', out='', line='Ready to quit', lineAt=A_('f', 2.6)),
+ Dv('p2_quit', ['p2_11', 'p2_11b'], 'fn_power', cues={'r': 'ready to quit', 'f': 'family'}, frm_=9, to=0, dur=4.5, at=A_('r', -.4), label='Power left:', otxt='', line='Ready to quit', lineAt=A_('f', 2.6)),
  Dv('p2_snap', ['p2_12'], 'fn_cut', cues={'s': 'something just snapped', 'b': 'I bet'}, text='SOMETHING SNAPPED', sub='"I bet I can make something\na lot scarier than that."', at=A_('s', -.2)),
  Dv('p2_monster', ['p2_13', 'p2_13b'], 'fn_doors', cues={'m': 'not going to be the mistake', 'o': 'the monster', 's': 'stiff faces', 'd': 'dead eyes', 'j': 'jerky', 'p': 'the point'}, bg='s319510_ss_00', b=.3,
     left={'top': 'MISTAKE', 'bottom': 'LAUGHED AT', 'at': A_('m'), 'label': 'The stiff faces\nThe dead eyes', 'ok': False}, right={'top': 'MONSTER', 'bottom': 'THE POINT', 'at': A_('o'), 'label': 'The jerky movement\nmade the point'},
@@ -153,7 +153,7 @@ P3 = [
     flips=[{'at': A_('a'), 'cam': '1B'}, {'at': A_('b', .1), 'cam': '1A'}], note='One is gone.', noteAt=A_('g')),
  Dv('p3_power', ['p3_11'], 'fn_hud', cues={'p': 'uses power', 'w': 'whole night'}, bg='s319510_ss_07', b=.5, night='Night 2', clock='3 AM',
     rows=[{'label': 'Power left:', 'from': 99, 'to': 46, 'dur': 3, 'unit': '%', 'at': A_('p')}], usage={'at': A_('p', .2), 'from': 1, 'to': 4, 'dur': 2.4}),
- Dv('p3_out', ['p3_12', 'p3_12b'], 'fn_power', cues={'r': 'runs out', 'd': 'in the dark', 'f': 'the face'}, frm_=6, to=0, dur=2.2, at=A_('r', -.3), outAt=A_('d', -.2), out='the doors open, the lights go off', line='A music box starts to play', lineAt=A_('d', .9)),
+ Dv('p3_out', ['p3_12', 'p3_12b'], 'fn_power', cues={'r': 'runs out', 'd': 'in the dark', 'f': 'the face'}, frm_=6, to=0, dur=2.2, at=A_('r', -.3), outAt=A_('d', -.2), otxt='the doors open, the lights go off', line='A music box starts to play', lineAt=A_('d', .9)),
  Dv('p3_hours', ['p3_13', 'p3_13b'], 'fn_clock', cues={'h': 'Each hour', 'n': 'roughly ten minutes', 'f': 'first night', 'a': 'Each night after'}, bg='s319510_ss_07', b=.25,
     steps=[{'h': '12 AM', 'label': 'One hour', 'sub': 'about a minute and a half', 'at': A_('h')}, {'h': '6 AM', 'label': 'One night', 'sub': 'roughly ten minutes', 'at': A_('n')},
            {'h': '1 AM', 'label': 'Night 1: easy', 'at': A_('f')}, {'h': '4 AM', 'label': 'Every night after', 'sub': 'faster, more aggressive, less power', 'at': A_('a')}], sixAt=A_('n', .3)),
@@ -214,7 +214,7 @@ P5 = [
     rows=[{'t': 'FNAF', 'sub': 'Aug 2014', 'at': A_('f')}, {'t': 'FNAF 2', 'sub': 'Nov 2014', 'at': A_('f', .4)}, {'t': 'FNAF 3', 'sub': 'Mar 2015', 'at': A_('f', .8)}, {'t': 'FNAF 4', 'sub': 'Jul 2015', 'at': A_('f', 1.2)},
           {'t': 'Guinness World Records', 'sub': 'most sequels in one year', 'at': A_('g'), 'c': '#ffcf3d', 'star': A_('g', 1.2)}]),
  P('p5_world', ['p5_11', 'p5_11b'], ['t_20150919_fnafworld', 't_20150921_fnafworld', 't_20151017_fnaftitle'], label='FNaF World', sub='January 2016', li=0),
- Dv('p5_refund', ['p5_12', 'p5_13', 'p5_14'], 'fn_store', cues={'d': 'Within days', 'r': 'refund', 'e': 'too eager', 'f': 'for free'}, bg='t_20150921_fnafworld', b=.25, store='Store', title='FNaF World',
+ Dv('p5_refund', ['p5_12', 'p5_13', 'p5_14'], 'fn_store', cues={'d': 'Within days', 'r': 'refund', 'e': 'too eager', 'f': 'for free'}, bg='t_20150921_fnafworld', b=.25, store='Store', title='FNaF World', img='t_20150921_fnafworld',
     date={'t': 'Taken off Steam within days', 'at': A_('d')}, price={'t': 'Refund for everyone', 'btn': 'Free', 'at': A_('r')}),
  P('p5_stumble', ['p5_14b'], ['t_20150916_fnafworld', 't_20160401_project']),
 ]
@@ -299,7 +299,7 @@ P9 = [
     head='A DIRECTOR SIGNS ON', headAt=A_('c'), sub='A script was finished. The studio liked it.\nScott threw it away, and took the blame.', subAt=A_('t')),
  Dv('p9_drafts', ['p9_05b', 'p9_06'], 'fn_tickets', cues={'w': 'The fans waited', 'f': 'fourteen drafts'}, bg='t_20151212_FNaF_TheNovel', b=.25, label='Drafts of the script', to=14, frm_=1, at=A_('f', -.6), dur=2.0, sub='around fourteen, to get it right'),
  C('p9_tammi', ['p9_07'], 'p_tammi', label='Emma Tammi', sub='director', cues={'e': 'Emma Tammi'}, labAt=A_('e')),
- P('p9_puppets', ['p9_07b'], ['s732690_ss_01']),
+ Dv('p9_puppets', ['p9_07b'], 'fn_hud', cues={'r': 'were real'}, bg='p_cec_anim', b=.3, big={'top': 'The monsters on screen', 'text': 'REAL', 'at': A_('r'), 's': 170, 'sub': 'puppets, with weight'}),
  C('p9_josh', ['p9_08'], 'p_josh', label='Josh Hutcherson', sub='the night guard', cues={'j': 'Josh Hutcherson'}, labAt=A_('j')),
  C('p9_lillard', ['p9_08b'], 'p_lillard', label='Matthew Lillard', sub='the villain', cues={'m': 'Matthew Lillard'}, labAt=A_('m')),
  Dv('p9_open', ['p9_09', 'p9_09b'], 'fn_marquee', cues={'o': 'opened on', 's': 'streaming on Peacock', 'a': 'aimed at 2020'}, bg='p_van', b=.3, top='27 October 2023',
