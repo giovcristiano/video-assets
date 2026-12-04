@@ -1,0 +1,1415 @@
+{
+ "total": 175.214,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 5,
+    "title": "July",
+    "q": "What happens when everyone goes outside at once?",
+    "photo": "gplex1",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "launch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "6 July 2016",
+      "lit": [
+       {
+        "n": [
+         "United States of America"
+        ],
+        "at": [
+         "u",
+         0
+        ]
+       },
+       {
+        "n": [
+         "Australia"
+        ],
+        "at": [
+         "a",
+         0
+        ]
+       },
+       {
+        "n": [
+         "New Zealand"
+        ],
+        "at": [
+         "n",
+         0
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 64,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 9.368,
+   "cues": {
+    "s": 0.57,
+    "u": 5.57,
+    "a": 6.52,
+    "n": 7.49,
+    "L_p5_01": 0.35,
+    "E_p5_01": 8.218
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "number1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "gplex1",
+      "label": "Two days after launch",
+      "labelAt": [
+       "w",
+       -0.2
+      ],
+      "items": [
+       {
+        "app": "APP STORE, US",
+        "t": "No. 1 free app",
+        "s": "iPhone, 8 July 2016",
+        "at": [
+         "n",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 65,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 16.768,
+   "dur": 5.87,
+   "cues": {
+    "w": 0.38,
+    "n": 1.85,
+    "L_p5_02": 0.35,
+    "E_p5_02": 4.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     16.768
+    ],
+    [
+     "msg",
+     18.418
+    ]
+   ]
+  },
+  {
+   "name": "nerve",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"We thought the game would be popular,\nbut it obviously struck a nerve.\"",
+        "at": 0.2,
+        "type": 2.4
+       }
+      ],
+      "name": "John Hanke",
+      "role": "July 2016",
+      "photo": "hanke1",
+      "px": 50,
+      "py": 28,
+      "at": 0
+     }
+    ],
+    "seed": 66,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 22.638,
+   "dur": 10.7,
+   "cues": {
+    "L_p5_02b": 0.35,
+    "E_p5_02b": 5.5,
+    "L_p5_02c": 5.8,
+    "E_p5_02c": 9.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02b",
+    "p5_02c"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.638
+    ],
+    [
+     "type",
+     22.838,
+     2.4,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "servers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "The rollout",
+      "count": null,
+      "lit": [
+       {
+        "n": [
+         "United States of America",
+         "Australia",
+         "New Zealand"
+        ],
+        "at": 0
+       },
+       {
+        "n": [
+         "Germany"
+        ],
+        "at": [
+         "c",
+         0
+        ]
+       },
+       {
+        "n": [
+         "United Kingdom"
+        ],
+        "at": [
+         "c",
+         0.4
+        ]
+       },
+       {
+        "n": [
+         "Canada"
+        ],
+        "at": [
+         "c",
+         0.8
+        ]
+       },
+       {
+        "n": [
+         "Japan"
+        ],
+        "at": [
+         "c",
+         1.2
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 67,
+    "flat": true
+   },
+   "start": 33.338,
+   "dur": 6.68,
+   "cues": {
+    "s": 0.47,
+    "c": 4.34,
+    "L_p5_03": 0.35,
+    "E_p5_03": 5.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.338
+    ]
+   ]
+  },
+  {
+   "name": "paused",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "gplex1",
+      "label": "July 2016",
+      "labelAt": [
+       "p",
+       -0.3
+      ],
+      "items": [
+       {
+        "app": "NIANTIC",
+        "t": "International rollout paused",
+        "s": "\"Until we're comfortable\"",
+        "at": [
+         "p",
+         0.2
+        ]
+       },
+       {
+        "app": "REUTERS, 15 JULY 2016",
+        "t": "Goal: about 200 countries and regions",
+        "s": "\"Why limit it?\"",
+        "at": [
+         "m",
+         0.3
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 68,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 40.018,
+   "dur": 12.7,
+   "cues": {
+    "p": 1.86,
+    "m": 5.54,
+    "w": 10.07,
+    "L_p5_03b": 0.35,
+    "E_p5_03b": 4.68,
+    "L_p5_03c": 4.98,
+    "E_p5_03c": 11.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03b",
+    "p5_03c"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.018
+    ],
+    [
+     "msg",
+     42.078
+    ],
+    [
+     "msg",
+     45.858
+    ]
+   ]
+  },
+  {
+   "name": "fortythree",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 43,
+      "suf": "min",
+      "runAt": [
+       "f",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "a day, on average",
+      "sub": "US players, mid-July 2016. On Android, as busy as Twitter",
+      "at": 0
+     }
+    ],
+    "seed": 69,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 52.718,
+   "dur": 12.395,
+   "cues": {
+    "f": 4.95,
+    "t": 10.44,
+    "L_p5_04": 0.35,
+    "E_p5_04": 6.96,
+    "L_p5_05": 7.26,
+    "E_p5_05": 11.245
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04",
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.718
+    ],
+    [
+     "roll",
+     56.968,
+     58.368
+    ],
+    [
+     "land",
+     58.368
+    ]
+   ]
+  },
+  {
+   "name": "crowds",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "Crowds, late into the night",
+      "pins": [
+       {
+        "p": "sydney",
+        "l": "Sydney Opera House",
+        "at": [
+         "s",
+         -0.1
+        ],
+        "dx": -330
+       },
+       {
+        "p": "ny",
+        "l": "Central Park",
+        "at": [
+         "c",
+         -0.1
+        ]
+       }
+      ],
+      "arcs": [
+       {
+        "from": "sydney",
+        "to": "ny",
+        "at": [
+         "c",
+         -0.3
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 70,
+    "flat": true
+   },
+   "start": 65.113,
+   "dur": 6.79,
+   "cues": {
+    "s": 3.39,
+    "c": 4.6,
+    "L_p5_06": 0.35,
+    "E_p5_06": 5.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     65.113
+    ],
+    [
+     "pop",
+     68.403
+    ],
+    [
+     "pop",
+     69.613
+    ],
+    [
+     "whoosh1",
+     69.313
+    ]
+   ]
+  },
+  {
+   "name": "ushmm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "United States Holocaust Memorial Museum",
+      "sub": "Asked players not to play there",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 10.83,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 71,
+    "flat": true
+   },
+   "start": 71.903,
+   "dur": 10.43,
+   "cues": {
+    "L_p5_07": 0.3,
+    "E_p5_07": 9.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     71.903
+    ]
+   ]
+  },
+  {
+   "name": "riverton",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "gplex1",
+      "label": "Riverton, Wyoming",
+      "sub": "July 2016",
+      "labelAt": [
+       "r",
+       -0.2
+      ],
+      "items": [
+       {
+        "app": "RIVERTON, WYOMING",
+        "t": "A body found in the Wind River",
+        "s": "By a player looking for a water Pok\u00e9mon",
+        "at": [
+         "w",
+         -0.2
+        ]
+       },
+       {
+        "app": "POLICE",
+        "t": "The death appeared to be accidental",
+        "at": [
+         "p",
+         0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 72,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 82.333,
+   "dur": 14.01,
+   "cues": {
+    "r": 3.56,
+    "w": 9.28,
+    "p": 10.44,
+    "L_p5_07b": 0.35,
+    "E_p5_07b": 10.11,
+    "L_p5_07c": 10.41,
+    "E_p5_07c": 12.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07b",
+    "p5_07c"
+   ],
+   "snd": [
+    [
+     "ui",
+     82.333
+    ],
+    [
+     "msg",
+     91.413
+    ],
+    [
+     "msg",
+     92.973
+    ]
+   ]
+  },
+  {
+   "name": "ofallon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 31,
+      "night": true,
+      "title": "O'Fallon, Missouri, July 2016",
+      "pins": [
+       {
+        "x": 1200,
+        "y": 800,
+        "at": [
+         "o",
+         0
+        ],
+        "c": "#ff5a5f",
+        "s": 1.3
+       }
+      ],
+      "crowd": {
+       "at": [
+        "l",
+        -0.2
+       ],
+       "n": 12,
+       "dur": 2.2,
+       "x": 1200,
+       "y": 800,
+       "spread": 300
+      },
+      "label": "Police: four suspects used the game to lure players",
+      "labelAt": [
+       "l",
+       0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 73,
+    "flat": true
+   },
+   "start": 96.343,
+   "dur": 8.85,
+   "cues": {
+    "o": 1.04,
+    "l": 4.78,
+    "r": 6.37,
+    "L_p5_07d": 0.35,
+    "E_p5_07d": 7.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07d"
+   ],
+   "snd": [
+    [
+     "ui",
+     96.343
+    ],
+    [
+     "pop",
+     97.383
+    ],
+    [
+     "swell",
+     100.923
+    ]
+   ]
+  },
+  {
+   "name": "mines",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "Bosnia, July 2016",
+      "zoom": [
+       1.0,
+       1.3
+      ],
+      "lit": [
+       {
+        "n": [
+         "Bosnia and Herz."
+        ],
+        "at": [
+         "b",
+         0
+        ],
+        "c": "#ff5a5f"
+       }
+      ],
+      "label": "Players warned to stay out of minefields",
+      "labelAt": [
+       "m",
+       -0.2
+      ],
+      "count": {
+       "to": 2.3,
+       "dec": 1,
+       "suf": "%",
+       "label": "of the country still thought to be mined",
+       "at": [
+        "t",
+        -0.6
+       ]
+      },
+      "at": 0
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 105.193,
+   "dur": 14.897,
+   "cues": {
+    "b": 0.7,
+    "m": 5.29,
+    "t": 8.97,
+    "L_p5_07e": 0.35,
+    "E_p5_07e": 8.33,
+    "L_p5_07f": 8.63,
+    "E_p5_07f": 13.747
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07e",
+    "p5_07f"
+   ],
+   "snd": [
+    [
+     "ui",
+     105.193
+    ],
+    [
+     "roll",
+     113.563,
+     114.963
+    ],
+    [
+     "land",
+     114.963
+    ]
+   ]
+  },
+  {
+   "name": "stock",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_line",
+      "title": "Nintendo, value of the company",
+      "min": 0,
+      "max": 48,
+      "pts": [
+       {
+        "v": 20,
+        "txt": "Launch",
+        "d": "6 July",
+        "at": [
+         "s",
+         0
+        ],
+        "below": true
+       },
+       {
+        "v": 22,
+        "txt": "+10%",
+        "d": "8 July",
+        "at": [
+         "t",
+         -0.2
+        ],
+        "below": true
+       },
+       {
+        "v": 30,
+        "txt": "+25%",
+        "d": "11 July",
+        "at": [
+         "q",
+         -0.2
+        ]
+       },
+       {
+        "v": 42.5,
+        "txt": "$42.5 billion",
+        "d": "19 July",
+        "at": [
+         "d",
+         0
+        ],
+        "big": true
+       }
+      ],
+      "note": "Shares rose about 10% on 8 July and about 25% on 11 July; about $7.5 billion added in two days",
+      "at": 0
+     }
+    ],
+    "seed": 75,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.32,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 120.09,
+   "dur": 22.985,
+   "cues": {
+    "s": 1.4,
+    "t": 5.42,
+    "q": 8.17,
+    "d": 18.14,
+    "L_p5_08": 0.35,
+    "E_p5_08": 2.29,
+    "L_p5_09": 2.59,
+    "E_p5_09": 6.46,
+    "L_p5_10": 6.76,
+    "E_p5_10": 9.95,
+    "L_p5_10b": 10.25,
+    "E_p5_10b": 15.34,
+    "L_p5_11": 15.64,
+    "E_p5_11": 21.835
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08",
+    "p5_09",
+    "p5_10",
+    "p5_10b",
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     120.09
+    ],
+    [
+     "pop",
+     121.49
+    ],
+    [
+     "pop",
+     125.31
+    ],
+    [
+     "pop",
+     128.06
+    ],
+    [
+     "pop",
+     138.23
+    ]
+   ]
+  },
+  {
+   "name": "japan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Japan, 22 July 2016",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.91,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 76,
+    "flat": true
+   },
+   "start": 143.075,
+   "dur": 4.51,
+   "cues": {
+    "L_p5_12": 0.3,
+    "E_p5_12": 3.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     143.075
+    ]
+   ]
+  },
+  {
+   "name": "hundredm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 100,
+      "suf": "million",
+      "runAt": [
+       "h",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "in its first 20 days",
+      "sub": "Faster than any mobile game before",
+      "at": 0
+     }
+    ],
+    "seed": 77,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 147.585,
+   "dur": 7.17,
+   "cues": {
+    "t": 0.59,
+    "h": 2.3,
+    "L_p5_13": 0.35,
+    "E_p5_13": 6.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     147.585
+    ],
+    [
+     "roll",
+     149.185,
+     150.585
+    ],
+    [
+     "land",
+     150.585
+    ]
+   ]
+  },
+  {
+   "name": "month",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 13,
+      "tilt": 50,
+      "title": "The first month",
+      "towers": [
+       {
+        "x": 1000,
+        "y": 900,
+        "v": 130,
+        "scale": 2.6,
+        "txt": "130M",
+        "label": "downloads",
+        "at": [
+         "d",
+         0
+        ]
+       },
+       {
+        "x": 1400,
+        "y": 900,
+        "v": 206.5,
+        "scale": 2.6,
+        "txt": "$206.5M",
+        "label": "revenue",
+        "at": [
+         "m",
+         -0.2
+        ],
+        "hot": true
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 78,
+    "flat": true
+   },
+   "start": 154.755,
+   "dur": 8.67,
+   "cues": {
+    "d": 1.91,
+    "m": 5.25,
+    "L_p5_14": 0.35,
+    "E_p5_14": 7.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     154.755
+    ],
+    [
+     "pop",
+     156.665
+    ],
+    [
+     "pop",
+     159.805
+    ]
+   ]
+  },
+  {
+   "name": "charts",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "lit": [
+       {
+        "n": [
+         "United States of America",
+         "Canada",
+         "Australia",
+         "New Zealand",
+         "United Kingdom",
+         "Germany",
+         "France",
+         "Italy",
+         "Spain",
+         "Brazil",
+         "Mexico",
+         "Japan",
+         "Russia",
+         "India",
+         "Argentina",
+         "Sweden",
+         "Norway",
+         "Poland",
+         "South Africa",
+         "Indonesia"
+        ],
+        "at": [
+         "s",
+         -0.4
+        ]
+       }
+      ],
+      "count": {
+       "to": 70,
+       "label": "countries, top of the download charts",
+       "at": [
+        "s",
+        -0.6
+       ]
+      },
+      "label": "Top of the money charts in 55",
+      "labelAt": [
+       "f",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 79,
+    "flat": true
+   },
+   "start": 163.425,
+   "dur": 7.88,
+   "cues": {
+    "s": 1.85,
+    "f": 5.59,
+    "L_p5_15": 0.35,
+    "E_p5_15": 3.8,
+    "L_p5_15b": 4.1,
+    "E_p5_15b": 6.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_15",
+    "p5_15b"
+   ],
+   "snd": [
+    [
+     "ui",
+     163.425
+    ],
+    [
+     "roll",
+     164.675,
+     166.075
+    ],
+    [
+     "land",
+     166.075
+    ]
+   ]
+  },
+  {
+   "name": "guinness",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Five Guinness World Records",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.0089999999999995,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 80,
+    "flat": true
+   },
+   "start": 171.305,
+   "dur": 3.609,
+   "cues": {
+    "L_p5_16": 0.3,
+    "E_p5_16": 2.709
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     171.305
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 7.75,
+   "dur": 7.868,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_01.wav",
+   "text": "On the sixth of July, 2016, Pok\u00e9mon GO came out, for free, in the United States, Australia and New Zealand."
+  },
+  {
+   "id": "p5_02",
+   "start": 17.118,
+   "dur": 4.37,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_02.wav",
+   "text": "Within two days, it was the number one free app on the iPhone in America."
+  },
+  {
+   "id": "p5_02b",
+   "start": 22.988,
+   "dur": 5.15,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_02b.wav",
+   "text": "We thought the game would be popular, Hanke said, but it obviously struck a nerve."
+  },
+  {
+   "id": "p5_02c",
+   "start": 28.438,
+   "dur": 3.9,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_02c.wav",
+   "text": "He said he was delighted, and just overwhelmed with the response."
+  },
+  {
+   "id": "p5_03",
+   "start": 33.688,
+   "dur": 5.18,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_03.wav",
+   "text": "The servers struggled to keep up, and the rest of the world was made to wait, country by country."
+  },
+  {
+   "id": "p5_03b",
+   "start": 40.368,
+   "dur": 4.33,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_03b.wav",
+   "text": "The rollout to other countries was paused, Hanke said, until we're comfortable."
+  },
+  {
+   "id": "p5_03c",
+   "start": 44.998,
+   "dur": 6.57,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_03c.wav",
+   "text": "But by the middle of July, he wanted the game in about two hundred countries and regions. Why limit it, he asked."
+  },
+  {
+   "id": "p5_04",
+   "start": 53.068,
+   "dur": 6.61,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_04.wav",
+   "text": "By the time it reached Europe a week later, people in the United States were spending an average of forty-three minutes a day in it."
+  },
+  {
+   "id": "p5_05",
+   "start": 59.978,
+   "dur": 3.985,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_05.wav",
+   "text": "On Android, it was already about as busy every day as Twitter."
+  },
+  {
+   "id": "p5_06",
+   "start": 65.463,
+   "dur": 5.29,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_06.wav",
+   "text": "Crowds gathered at landmarks late into the night, from the Sydney Opera House to Central Park."
+  },
+  {
+   "id": "p5_07",
+   "start": 72.203,
+   "dur": 9.18,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_07.wav",
+   "text": "Some places asked not to be part of it. The Holocaust Memorial Museum in Washington said the game was not appropriate in a memorial to the victims of Nazism."
+  },
+  {
+   "id": "p5_07b",
+   "start": 82.683,
+   "dur": 9.76,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_07b.wav",
+   "text": "The game led players to stranger places too. In Riverton, Wyoming, a nineteen-year-old woman out looking for a water Pok\u00e9mon found a man's body in the Wind River."
+  },
+  {
+   "id": "p5_07c",
+   "start": 92.743,
+   "dur": 2.45,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_07c.wav",
+   "text": "Police said the death appeared to be accidental."
+  },
+  {
+   "id": "p5_07d",
+   "start": 96.693,
+   "dur": 7.35,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_07d.wav",
+   "text": "In O'Fallon, Missouri, police said four suspects appeared to have used the game to lure players to them, and then robbed them at gunpoint."
+  },
+  {
+   "id": "p5_07e",
+   "start": 105.543,
+   "dur": 7.98,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_07e.wav",
+   "text": "And in Bosnia, a group that clears landmines warned players not to follow the game into minefields left from the war of the 1990s."
+  },
+  {
+   "id": "p5_07f",
+   "start": 113.823,
+   "dur": 5.117,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_07f.wav",
+   "text": "About two point three percent of the country is still thought to be covered with unexploded mines."
+  },
+  {
+   "id": "p5_08",
+   "start": 120.44,
+   "dur": 1.94,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_08.wav",
+   "text": "And then there was the stock market."
+  },
+  {
+   "id": "p5_09",
+   "start": 122.68,
+   "dur": 3.87,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_09.wav",
+   "text": "Two days after launch, shares in Nintendo jumped ten percent."
+  },
+  {
+   "id": "p5_10",
+   "start": 126.85,
+   "dur": 3.19,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_10.wav",
+   "text": "The next Monday they rose by a quarter in a single day."
+  },
+  {
+   "id": "p5_10b",
+   "start": 130.34,
+   "dur": 5.09,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_10b.wav",
+   "text": "In two days of trading, about seven and a half billion dollars had been added to its value."
+  },
+  {
+   "id": "p5_11",
+   "start": 135.73,
+   "dur": 6.195,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_11.wav",
+   "text": "In seven trading days, the company's value more than doubled, to over forty-two billion dollars."
+  },
+  {
+   "id": "p5_12",
+   "start": 143.375,
+   "dur": 3.26,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_12.wav",
+   "text": "Pok\u00e9mon GO came to Japan on the twenty-second of July."
+  },
+  {
+   "id": "p5_13",
+   "start": 147.935,
+   "dur": 5.67,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_13.wav",
+   "text": "In twenty days, it made its first hundred million dollars, faster than any mobile game before it."
+  },
+  {
+   "id": "p5_14",
+   "start": 155.105,
+   "dur": 7.17,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_14.wav",
+   "text": "In its first month, it was downloaded one hundred and thirty million times, and made two hundred and six million dollars."
+  },
+  {
+   "id": "p5_15",
+   "start": 163.775,
+   "dur": 3.45,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_15.wav",
+   "text": "It topped the download charts in seventy countries at once."
+  },
+  {
+   "id": "p5_15b",
+   "start": 167.525,
+   "dur": 2.63,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_15b.wav",
+   "text": "And it topped the money charts in fifty-five."
+  },
+  {
+   "id": "p5_16",
+   "start": 171.605,
+   "dur": 2.409,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p5_16.wav",
+   "text": "Guinness gave it five world records."
+  }
+ ]
+}

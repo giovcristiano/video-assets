@@ -1,0 +1,849 @@
+{
+ "total": 107.564,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 3,
+    "title": "April Fools",
+    "q": "Could a joke become a game?",
+    "photo": "gplex2",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "fools",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_px",
+      "title": "31 March 2014",
+      "foot": "Wanted: a Pok\u00e9mon Master",
+      "footAt": [
+       "h",
+       -0.1
+      ],
+      "marks": [
+       {
+        "x": 30,
+        "y": 25,
+        "at": [
+         "v",
+         0
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 42,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 11.814,
+   "cues": {
+    "t": 0.58,
+    "v": 6.474,
+    "h": 8.794,
+    "L_p3_01": 0.35,
+    "E_p3_01": 5.744,
+    "L_p3_02": 6.044,
+    "E_p3_02": 10.664
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "pop",
+     13.874
+    ]
+   ]
+  },
+  {
+   "name": "desert",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex2",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.01,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "gplex2",
+      "at": 3.61,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.01,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 19.214,
+   "dur": 7.22,
+   "cues": {
+    "L_p3_02b": 0.3,
+    "E_p3_02b": 6.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02b"
+   ],
+   "snd": [
+    [
+     "paper",
+     19.214
+    ],
+    [
+     "paper",
+     22.624
+    ]
+   ]
+  },
+  {
+   "name": "rigorous",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"The most rigorous test known to man.\"",
+        "at": 0.3,
+        "type": 1.8
+       }
+      ],
+      "name": "Google Maps executive",
+      "role": "in the April Fools video",
+      "at": 0
+     }
+    ],
+    "seed": 44,
+    "flat": true,
+    "bg": {
+     "src": "gplex2",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 26.434,
+   "dur": 8.26,
+   "cues": {
+    "L_p3_03": 0.35,
+    "E_p3_03": 7.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     26.434
+    ],
+    [
+     "type",
+     26.734,
+     1.8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "hidden",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_px",
+      "title": "1 April 2014",
+      "count": {
+       "at": [
+        "t",
+        0
+       ],
+       "v": 3,
+       "of": "150",
+       "label": "room in the Pok\u00e9dex",
+       "dur": 1.4
+      },
+      "marks": [
+       {
+        "x": 22,
+        "y": 18,
+        "at": [
+         "h",
+         0
+        ]
+       },
+       {
+        "x": 48,
+        "y": 30,
+        "at": [
+         "h",
+         0.4
+        ]
+       },
+       {
+        "x": 70,
+        "y": 22,
+        "at": [
+         "t",
+         0.3
+        ]
+       },
+       {
+        "x": 36,
+        "y": 44,
+        "at": [
+         "c",
+         -0.3
+        ],
+        "c": "#ff6a6a",
+        "l": "Google HQ"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 34.694,
+   "dur": 18.14,
+   "cues": {
+    "o": 4.37,
+    "s": 6.48,
+    "h": 8.67,
+    "t": 10.45,
+    "c": 15.78,
+    "L_p3_04": 0.35,
+    "E_p3_04": 10.0,
+    "L_p3_05": 10.3,
+    "E_p3_05": 16.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04",
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.694
+    ],
+    [
+     "pop",
+     43.364
+    ],
+    [
+     "pop",
+     43.764
+    ],
+    [
+     "pop",
+     45.444
+    ],
+    [
+     "pop",
+     50.174
+    ],
+    [
+     "roll",
+     45.144,
+     46.544
+    ],
+    [
+     "land",
+     46.544
+    ]
+   ]
+  },
+  {
+   "name": "nomura",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplexhq",
+      "at": 0.0,
+      "credit": "",
+      "label": "Tatsuo Nomura",
+      "sub": "Google Maps engineer",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 6.0600000000000005,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 52.834,
+   "dur": 5.66,
+   "cues": {
+    "L_p3_06": 0.3,
+    "E_p3_06": 4.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     52.834
+    ]
+   ]
+  },
+  {
+   "name": "oneday",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex2",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.79,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 47,
+    "flat": true
+   },
+   "start": 58.494,
+   "dur": 5.39,
+   "cues": {
+    "L_p3_07": 0.3,
+    "E_p3_07": 4.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     58.494
+    ]
+   ]
+  },
+  {
+   "name": "hardpart",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 12,
+      "nodes": [
+       {
+        "x": 900,
+        "y": 720,
+        "f": "n",
+        "at": [
+         "m",
+         0
+        ]
+       },
+       {
+        "x": 1450,
+        "y": 800,
+        "f": "n",
+        "at": [
+         "m",
+         0.3
+        ]
+       }
+      ],
+      "crowd": {
+       "at": [
+        "p",
+        -0.2
+       ],
+       "n": 50,
+       "dur": 2.4,
+       "x": 1180,
+       "y": 760,
+       "spread": 260
+      },
+      "pins": [
+       {
+        "x": 1180,
+        "y": 760,
+        "at": [
+         "w",
+         0
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 63.884,
+   "dur": 9.83,
+   "cues": {
+    "m": 2.78,
+    "p": 4.33,
+    "w": 6.16,
+    "L_p3_08": 0.35,
+    "E_p3_08": 5.83,
+    "L_p3_09": 6.13,
+    "E_p3_09": 8.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08",
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.884
+    ],
+    [
+     "pop",
+     70.044
+    ],
+    [
+     "pop",
+     66.664
+    ],
+    [
+     "pop",
+     66.964
+    ],
+    [
+     "swell",
+     68.014
+    ]
+   ]
+  },
+  {
+   "name": "pitch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex2",
+      "at": 0.0,
+      "credit": "",
+      "label": "The Pok\u00e9mon Company, Tokyo",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 10.72,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 49,
+    "flat": true
+   },
+   "start": 73.714,
+   "dur": 10.32,
+   "cues": {
+    "L_p3_10": 0.3,
+    "E_p3_10": 9.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     73.714
+    ]
+   ]
+  },
+  {
+   "name": "ishihara",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex2",
+      "at": 0.0,
+      "credit": "",
+      "label": "Tsunekazu Ishihara was already an Ingress player",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.7700000000000005,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 84.034,
+   "dur": 5.37,
+   "cues": {
+    "L_p3_11": 0.3,
+    "E_p3_11": 4.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     84.034
+    ]
+   ]
+  },
+  {
+   "name": "kyoto",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "zoom": [
+       1,
+       1.4
+      ],
+      "arcs": [
+       {
+        "from": "mtv",
+        "to": "kyoto",
+        "at": [
+         "k",
+         -0.6
+        ]
+       }
+      ],
+      "pins": [
+       {
+        "p": "mtv",
+        "l": "Niantic"
+       },
+       {
+        "p": "kyoto",
+        "l": "Nintendo, Kyoto",
+        "at": [
+         "k",
+         0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 89.404,
+   "dur": 6.23,
+   "cues": {
+    "k": 1.5,
+    "i": 4.47,
+    "L_p3_12": 0.35,
+    "E_p3_12": 5.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     89.404
+    ],
+    [
+     "pop",
+     91.104
+    ],
+    [
+     "whoosh1",
+     90.204
+    ]
+   ]
+  },
+  {
+   "name": "iwata",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "iwata1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Satoru Iwata",
+      "sub": "President of Nintendo",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.9099999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 30%"
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 95.634,
+   "dur": 3.51,
+   "cues": {
+    "L_p3_13": 0.3,
+    "E_p3_13": 2.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     95.634
+    ]
+   ]
+  },
+  {
+   "name": "died",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "iwata2",
+      "at": 0.0,
+      "credit": "",
+      "label": "Satoru Iwata, 1959 to 2015",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 8.52,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 25%"
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 99.144,
+   "dur": 8.12,
+   "cues": {
+    "L_p3_14": 0.3,
+    "E_p3_14": 7.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     99.144
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 7.75,
+   "dur": 5.394,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_01.wav",
+   "text": "On the thirty-first of March, 2014, the Google Maps team put out its April Fools joke."
+  },
+  {
+   "id": "p3_02",
+   "start": 13.444,
+   "dur": 4.62,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_02.wav",
+   "text": "It was a video. Google, it said, was hiring a Pok\u00e9mon Master."
+  },
+  {
+   "id": "p3_02b",
+   "start": 19.514,
+   "dur": 5.97,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_02b.wav",
+   "text": "In the video, people went looking for Pok\u00e9mon in the desert, under the ocean, and across open fields."
+  },
+  {
+   "id": "p3_03",
+   "start": 26.784,
+   "dur": 6.91,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_03.wav",
+   "text": "The most rigorous test known to man, a Google Maps executive announced, to find the world's best Pok\u00e9mon Master."
+  },
+  {
+   "id": "p3_04",
+   "start": 35.044,
+   "dur": 9.65,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_04.wav",
+   "text": "There was no such job. But the joke was real in one way. Open Google Maps on your phone that day, scroll around the world, and Pok\u00e9mon were hiding on the map."
+  },
+  {
+   "id": "p3_05",
+   "start": 44.994,
+   "dur": 6.69,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_05.wav",
+   "text": "You tapped them to catch them. And if you went looking for Google's own headquarters, it had been replaced by a Pok\u00e9mon Center."
+  },
+  {
+   "id": "p3_06",
+   "start": 53.134,
+   "dur": 4.41,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_06.wav",
+   "text": "The engineer who led it was a young man on the Google Maps team, Tatsuo Nomura."
+  },
+  {
+   "id": "p3_07",
+   "start": 58.794,
+   "dur": 4.14,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_07.wav",
+   "text": "It was only meant to last a day. But the idea did not go away."
+  },
+  {
+   "id": "p3_08",
+   "start": 64.234,
+   "dur": 5.48,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_08.wav",
+   "text": "Ingress already did the hard part. It had a map of real places, and people willing to walk to them."
+  },
+  {
+   "id": "p3_09",
+   "start": 70.014,
+   "dur": 2.55,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_09.wav",
+   "text": "What if the thing you walked to was a Pok\u00e9mon?"
+  },
+  {
+   "id": "p3_10",
+   "start": 74.014,
+   "dur": 9.07,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_10.wav",
+   "text": "Nomura joined Niantic. With Masa Kawashima, who ran Niantic in Asia, he took the idea to Tsunekazu Ishihara, the president of The Pok\u00e9mon Company."
+  },
+  {
+   "id": "p3_11",
+   "start": 84.334,
+   "dur": 4.12,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_11.wav",
+   "text": "Ishihara did not need much convincing. He was already an Ingress player."
+  },
+  {
+   "id": "p3_12",
+   "start": 89.754,
+   "dur": 4.73,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_12.wav",
+   "text": "Then the team flew to Kyoto, to meet the president of Nintendo, Satoru Iwata."
+  },
+  {
+   "id": "p3_13",
+   "start": 95.934,
+   "dur": 2.26,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_13.wav",
+   "text": "Iwata quickly committed to investing."
+  },
+  {
+   "id": "p3_14",
+   "start": 99.444,
+   "dur": 6.72,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p3_14.wav",
+   "text": "He did not live to see the game. Satoru Iwata died in July 2015, at the age of fifty-five."
+  }
+ ]
+}

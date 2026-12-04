@@ -1,0 +1,2043 @@
+{
+ "total": 216.392,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 9,
+    "title": "Ten Years",
+    "q": "What were the players really building?",
+    "photo": "sfbay",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "scans",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "scan",
+      "src": "sfbay",
+      "label": "Scanning real places",
+      "sub": "Statues, murals, churches",
+      "labelAt": [
+       "s",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 153,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 14.55,
+   "cues": {
+    "n": 0.49,
+    "s": 7.66,
+    "L_p9_01": 0.35,
+    "E_p9_01": 5.21,
+    "L_p9_02": 5.51,
+    "E_p9_02": 13.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "lgm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 21,
+      "night": true,
+      "zoom": [
+       1.2,
+       0.9
+      ],
+      "nodes": [
+       {
+        "x": 820,
+        "y": 650,
+        "f": "b",
+        "at": [
+         "l",
+         -0.6
+        ]
+       },
+       {
+        "x": 1350,
+        "y": 600,
+        "f": "b",
+        "at": [
+         "l",
+         -0.48
+        ]
+       },
+       {
+        "x": 1650,
+        "y": 900,
+        "f": "b",
+        "at": [
+         "l",
+         -0.36
+        ]
+       },
+       {
+        "x": 1000,
+        "y": 1050,
+        "f": "b",
+        "at": [
+         "l",
+         -0.24
+        ]
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "f": "b",
+        "at": [
+         "l",
+         -0.12
+        ]
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "f": "b",
+        "at": [
+         "l",
+         0.0
+        ]
+       },
+       {
+        "x": 1550,
+        "y": 1150,
+        "f": "b",
+        "at": [
+         "l",
+         0.12
+        ]
+       },
+       {
+        "x": 1150,
+        "y": 700,
+        "f": "b",
+        "at": [
+         "l",
+         0.24
+        ]
+       },
+       {
+        "x": 1900,
+        "y": 700,
+        "f": "b",
+        "at": [
+         "l",
+         0.36
+        ]
+       },
+       {
+        "x": 500,
+        "y": 700,
+        "f": "b",
+        "at": [
+         "l",
+         0.4800000000000001
+        ]
+       }
+      ],
+      "links": [
+       {
+        "n": [
+         0,
+         1
+        ],
+        "at": [
+         "l",
+         0.5
+        ]
+       },
+       {
+        "n": [
+         1,
+         2
+        ],
+        "at": [
+         "l",
+         0.6
+        ]
+       },
+       {
+        "n": [
+         2,
+         3
+        ],
+        "at": [
+         "l",
+         0.7
+        ]
+       },
+       {
+        "n": [
+         3,
+         4
+        ],
+        "at": [
+         "l",
+         0.8
+        ]
+       },
+       {
+        "n": [
+         4,
+         5
+        ],
+        "at": [
+         "l",
+         0.9
+        ]
+       },
+       {
+        "n": [
+         5,
+         6
+        ],
+        "at": [
+         "l",
+         1.0
+        ]
+       },
+       {
+        "n": [
+         6,
+         7
+        ],
+        "at": [
+         "l",
+         1.1
+        ]
+       },
+       {
+        "n": [
+         7,
+         8
+        ],
+        "at": [
+         "l",
+         1.2000000000000002
+        ]
+       },
+       {
+        "n": [
+         8,
+         9
+        ],
+        "at": [
+         "l",
+         1.3
+        ]
+       }
+      ],
+      "label": "A Large Geospatial Model",
+      "sub": "An AI that understands physical spaces",
+      "labelAt": [
+       "l",
+       0
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 154,
+    "flat": true
+   },
+   "start": 21.95,
+   "dur": 14.12,
+   "cues": {
+    "l": 4.0,
+    "m": 9.36,
+    "L_p9_03": 0.35,
+    "E_p9_03": 9.03,
+    "L_p9_04": 9.33,
+    "E_p9_04": 12.97
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03",
+    "p9_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.95
+    ],
+    [
+     "pop",
+     25.35
+    ],
+    [
+     "pop",
+     25.47
+    ],
+    [
+     "pop",
+     25.59
+    ],
+    [
+     "pop",
+     25.71
+    ],
+    [
+     "pop",
+     25.83
+    ],
+    [
+     "pop",
+     25.95
+    ],
+    [
+     "pop",
+     26.07
+    ],
+    [
+     "pop",
+     26.19
+    ],
+    [
+     "pop",
+     26.31
+    ],
+    [
+     "pop",
+     26.43
+    ],
+    [
+     "whoosh1",
+     26.35
+    ],
+    [
+     "whoosh1",
+     26.45
+    ],
+    [
+     "whoosh1",
+     26.55
+    ],
+    [
+     "whoosh1",
+     26.65
+    ],
+    [
+     "whoosh1",
+     26.75
+    ],
+    [
+     "whoosh1",
+     26.85
+    ],
+    [
+     "whoosh1",
+     26.95
+    ],
+    [
+     "whoosh1",
+     27.05
+    ],
+    [
+     "whoosh1",
+     27.15
+    ]
+   ]
+  },
+  {
+   "name": "sale",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "12 March 2025",
+      "arcs": [
+       {
+        "from": "sf",
+        "to": "la",
+        "at": [
+         "s",
+         0
+        ]
+       },
+       {
+        "from": "riyadh",
+        "to": "la",
+        "at": [
+         "s",
+         0.6
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "pins": [
+       {
+        "p": "sf",
+        "l": "Niantic",
+        "at": 0.4,
+        "dy": -60
+       },
+       {
+        "p": "la",
+        "l": "Scopely",
+        "at": [
+         "s",
+         0.2
+        ],
+        "dy": 20
+       },
+       {
+        "p": "riyadh",
+        "l": "Savvy Games Group",
+        "at": [
+         "s",
+         0.8
+        ]
+       }
+      ],
+      "count": {
+       "pre": "$",
+       "to": 3.5,
+       "suf": "bn",
+       "label": "the price",
+       "at": [
+        "p",
+        -0.6
+       ]
+      },
+      "at": 0
+     }
+    ],
+    "seed": 155,
+    "flat": true
+   },
+   "start": 36.07,
+   "dur": 17.86,
+   "cues": {
+    "t": 0.58,
+    "s": 8.62,
+    "p": 14.5,
+    "L_p9_05": 0.35,
+    "E_p9_05": 4.25,
+    "L_p9_06": 4.55,
+    "E_p9_06": 16.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05",
+    "p9_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     36.07
+    ],
+    [
+     "pop",
+     36.47
+    ],
+    [
+     "pop",
+     44.89
+    ],
+    [
+     "pop",
+     45.49
+    ],
+    [
+     "whoosh1",
+     44.59
+    ],
+    [
+     "whoosh1",
+     45.19
+    ],
+    [
+     "roll",
+     49.97,
+     51.37
+    ],
+    [
+     "land",
+     51.37
+    ]
+   ]
+  },
+  {
+   "name": "weekly",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 20,
+      "suf": "million+",
+      "runAt": [
+       "t",
+       -0.7
+      ],
+      "dur": 1.3,
+      "label": "players every week",
+      "at": 0
+     }
+    ],
+    "seed": 156,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 53.93,
+   "dur": 5.17,
+   "cues": {
+    "t": 0.75,
+    "L_p9_07": 0.35,
+    "E_p9_07": 4.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.93
+    ],
+    [
+     "roll",
+     53.98,
+     55.28
+    ],
+    [
+     "land",
+     55.28
+    ]
+   ]
+  },
+  {
+   "name": "spatial",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hanke2",
+      "at": 0.0,
+      "credit": "",
+      "label": "John Hanke",
+      "sub": "Niantic Spatial",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 8.36,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 30%"
+     }
+    ],
+    "seed": 157,
+    "flat": true
+   },
+   "start": 59.1,
+   "dur": 7.96,
+   "cues": {
+    "L_p9_08": 0.3,
+    "E_p9_08": 7.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.1
+    ]
+   ]
+  },
+  {
+   "name": "spatialm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 250,
+      "suf": "million",
+      "runAt": [
+       "t",
+       -0.7
+      ],
+      "dur": 1.3,
+      "label": "to start Niantic Spatial",
+      "sub": "$50 million of it from Scopely",
+      "steps": false,
+      "at": 0
+     }
+    ],
+    "seed": 158,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 67.06,
+   "dur": 10.92,
+   "cues": {
+    "t": 2.05,
+    "L_p9_08b": 0.35,
+    "E_p9_08b": 9.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08b"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.06
+    ],
+    [
+     "roll",
+     68.41,
+     69.71
+    ],
+    [
+     "land",
+     69.71
+    ]
+   ]
+  },
+  {
+   "name": "closed",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "label": "Scopely, 29 May 2025",
+      "sub": "About 400 people moved across",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 9.780000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 159,
+    "flat": true
+   },
+   "start": 77.98,
+   "dur": 9.38,
+   "cues": {
+    "L_p9_09": 0.3,
+    "E_p9_09": 3.75,
+    "L_p9_09b": 4.05,
+    "E_p9_09b": 8.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09",
+    "p9_09b"
+   ],
+   "snd": [
+    [
+     "paper",
+     77.98
+    ]
+   ]
+  },
+  {
+   "name": "drones",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "sfbay",
+      "label": "2026",
+      "labelAt": [
+       "r",
+       -0.2
+      ],
+      "items": [
+       {
+        "app": "REPORT",
+        "t": "Player data and military drones?",
+        "at": [
+         "r",
+         0.3
+        ]
+       },
+       {
+        "app": "NIANTIC SPATIAL",
+        "t": "Denied",
+        "s": "Player data not part of that deal",
+        "at": [
+         "d",
+         -0.1
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 160,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 87.36,
+   "dur": 11.863,
+   "cues": {
+    "r": 1.67,
+    "d": 6.93,
+    "L_p9_10": 0.35,
+    "E_p9_10": 10.713
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.36
+    ],
+    [
+     "msg",
+     89.33
+    ],
+    [
+     "msg",
+     94.19
+    ]
+   ]
+  },
+  {
+   "name": "ten",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "label": "6 July 2026: ten years",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.245,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 2.85,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.245,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 161,
+    "flat": true
+   },
+   "start": 99.223,
+   "dur": 5.69,
+   "cues": {
+    "L_p9_11": 0.3,
+    "E_p9_11": 4.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     99.223
+    ],
+    [
+     "paper",
+     101.873
+    ]
+   ]
+  },
+  {
+   "name": "ninebn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 9.1,
+      "suf": "billion",
+      "runAt": [
+       "n",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "from phone app stores, ten years",
+      "sub": "One estimate (AppMagic)",
+      "at": 0
+     }
+    ],
+    "seed": 162,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 104.913,
+   "dur": 7.18,
+   "cues": {
+    "n": 2.29,
+    "L_p9_12": 0.35,
+    "E_p9_12": 6.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     104.913
+    ],
+    [
+     "roll",
+     106.503,
+     107.903
+    ],
+    [
+     "land",
+     107.903
+    ]
+   ]
+  },
+  {
+   "name": "players",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 22,
+      "zoom": [
+       1.1,
+       0.8
+      ],
+      "rot": [
+       -12,
+       10
+      ],
+      "title": "According to Scopely",
+      "walk": {
+       "pts": [
+        [
+         500,
+         1200
+        ],
+        [
+         800,
+         900
+        ],
+        [
+         1100,
+         1000
+        ],
+        [
+         1400,
+         700
+        ],
+        [
+         1700,
+         800
+        ],
+        [
+         2000,
+         500
+        ]
+       ],
+       "at": [
+        "o",
+        -0.8
+       ],
+       "dur": 3,
+       "km": {
+        "to": 100,
+        "suf": " bn km",
+        "label": "walked by 800 million players"
+       }
+      },
+      "at": 0
+     }
+    ],
+    "seed": 163,
+    "flat": true
+   },
+   "start": 112.093,
+   "dur": 8.65,
+   "cues": {
+    "e": 1.081,
+    "o": 5.24,
+    "L_p9_13": 0.35,
+    "E_p9_13": 3.5,
+    "L_p9_14": 3.8,
+    "E_p9_14": 7.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.093
+    ],
+    [
+     "roll",
+     116.533,
+     119.533
+    ],
+    [
+     "land",
+     119.533
+    ]
+   ]
+  },
+  {
+   "name": "july26",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 141,
+      "suf": "million",
+      "runAt": [
+       "o",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "spent in July 2026",
+      "sub": "The most in four years",
+      "at": 0
+     }
+    ],
+    "seed": 164,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 120.743,
+   "dur": 8.145,
+   "cues": {
+    "o": 2.36,
+    "L_p9_15": 0.35,
+    "E_p9_15": 6.995
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     120.743
+    ],
+    [
+     "roll",
+     122.403,
+     123.803
+    ],
+    [
+     "land",
+     123.803
+    ]
+   ]
+  },
+  {
+   "name": "fest26w",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "GO Fest 2026",
+      "pins": [
+       {
+        "p": "tokyo",
+        "l": "Tokyo",
+        "at": [
+         "t",
+         0
+        ]
+       },
+       {
+        "p": "chicago",
+        "l": "Chicago",
+        "at": [
+         "c",
+         0
+        ]
+       },
+       {
+        "p": "copenhagen",
+        "l": "Copenhagen",
+        "at": [
+         "k",
+         0
+        ],
+        "dy": -70
+       }
+      ],
+      "count": {
+       "to": 3,
+       "suf": "M+",
+       "label": "players took part",
+       "at": [
+        "m",
+        -0.6
+       ]
+      },
+      "label": "All three cities sold out",
+      "labelAt": [
+       "s",
+       -0.3
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 165,
+    "flat": true
+   },
+   "start": 128.888,
+   "dur": 11.91,
+   "cues": {
+    "t": 2.23,
+    "c": 2.96,
+    "k": 3.88,
+    "m": 5.39,
+    "s": 9.98,
+    "L_p9_15b": 0.35,
+    "E_p9_15b": 10.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15b"
+   ],
+   "snd": [
+    [
+     "ui",
+     128.888
+    ],
+    [
+     "pop",
+     131.118
+    ],
+    [
+     "pop",
+     131.848
+    ],
+    [
+     "pop",
+     132.768
+    ],
+    [
+     "roll",
+     133.678,
+     135.078
+    ],
+    [
+     "land",
+     135.078
+    ]
+   ]
+  },
+  {
+   "name": "copen",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 78,
+      "suf": "million+",
+      "runAt": [
+       "s",
+       -0.7
+      ],
+      "dur": 1.3,
+      "label": "Pok\u00e9mon caught across Copenhagen",
+      "sub": "GO Fest 2026",
+      "at": 0
+     }
+    ],
+    "seed": 166,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 140.798,
+   "dur": 6.7,
+   "cues": {
+    "s": 2.68,
+    "L_p9_15c": 0.35,
+    "E_p9_15c": 5.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15c"
+   ],
+   "snd": [
+    [
+     "ui",
+     140.798
+    ],
+    [
+     "roll",
+     142.778,
+     144.078
+    ],
+    [
+     "land",
+     144.078
+    ]
+   ]
+  },
+  {
+   "name": "citysafari",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "September 2026: City Safaris",
+      "label": "The first Pok\u00e9mon GO shop, Chicago",
+      "labelAt": [
+       "c",
+       0.4
+      ],
+      "pins": [
+       {
+        "p": "chicago",
+        "at": [
+         "c",
+         0
+        ],
+        "c": "#22c9ad"
+       },
+       {
+        "p": "boston",
+        "l": "Boston",
+        "at": [
+         "b",
+         0.0
+        ]
+       },
+       {
+        "p": "brisbane",
+        "l": "Brisbane",
+        "at": [
+         "b",
+         0.35
+        ],
+        "dx": -220
+       },
+       {
+        "p": "lisbon",
+        "l": "Lisbon",
+        "at": [
+         "b",
+         0.7
+        ],
+        "dx": -150,
+        "dy": 20
+       },
+       {
+        "p": "marseille",
+        "l": "Marseille",
+        "at": [
+         "b",
+         1.0499999999999998
+        ],
+        "dy": 20
+       },
+       {
+        "p": "munich",
+        "l": "Munich",
+        "at": [
+         "b",
+         1.4
+        ],
+        "dy": -60
+       },
+       {
+        "p": "rio",
+        "l": "Rio de Janeiro",
+        "at": [
+         "b",
+         1.75
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 167,
+    "flat": true
+   },
+   "start": 147.498,
+   "dur": 12.82,
+   "cues": {
+    "c": 0.38,
+    "s": 5.39,
+    "b": 6.51,
+    "L_p9_15d": 0.35,
+    "E_p9_15d": 11.67
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15d"
+   ],
+   "snd": [
+    [
+     "ui",
+     147.498
+    ],
+    [
+     "pop",
+     147.878
+    ],
+    [
+     "pop",
+     154.008
+    ],
+    [
+     "pop",
+     154.358
+    ],
+    [
+     "pop",
+     154.708
+    ],
+    [
+     "pop",
+     155.058
+    ],
+    [
+     "pop",
+     155.408
+    ],
+    [
+     "pop",
+     155.758
+    ]
+   ]
+  },
+  {
+   "name": "fest26",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 15.1,
+      "dec": 1,
+      "suf": "million",
+      "runAt": [
+       "f",
+       -0.7
+      ],
+      "dur": 1.3,
+      "label": "spent on day one of GO Fest 2026",
+      "sub": "The second-biggest day the game has had",
+      "at": 0
+     }
+    ],
+    "seed": 168,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 160.318,
+   "dur": 11.02,
+   "cues": {
+    "f": 4.85,
+    "L_p9_16": 0.35,
+    "E_p9_16": 9.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     160.318
+    ],
+    [
+     "roll",
+     164.468,
+     165.768
+    ],
+    [
+     "land",
+     165.768
+    ]
+   ]
+  },
+  {
+   "name": "scopely1bn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "label": "More than $1 billion in 2025",
+      "sub": "According to Scopely",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.19,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 169,
+    "flat": true
+   },
+   "start": 171.338,
+   "dur": 6.79,
+   "cues": {
+    "L_p9_16b": 0.3,
+    "E_p9_16b": 5.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16b"
+   ],
+   "snd": [
+    [
+     "paper",
+     171.338
+    ]
+   ]
+  },
+  {
+   "name": "fools2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_px",
+      "title": "31 March 2014",
+      "marks": [
+       {
+        "x": 40,
+        "y": 30,
+        "at": [
+         "a",
+         0
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 170,
+    "flat": true
+   },
+   "start": 178.128,
+   "dur": 3.36,
+   "cues": {
+    "a": 1.63,
+    "L_p9_17": 0.35,
+    "E_p9_17": 2.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     178.128
+    ],
+    [
+     "pop",
+     179.758
+    ]
+   ]
+  },
+  {
+   "name": "drew2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 10,
+      "night": true,
+      "zoom": [
+       1.0,
+       0.85
+      ],
+      "nodes": [
+       {
+        "x": 820,
+        "y": 650,
+        "f": "n",
+        "at": 0.0
+       },
+       {
+        "x": 1350,
+        "y": 600,
+        "f": "n",
+        "at": 0.1
+       },
+       {
+        "x": 1650,
+        "y": 900,
+        "f": "n",
+        "at": 0.2
+       },
+       {
+        "x": 1000,
+        "y": 1050,
+        "f": "n",
+        "at": 0.30000000000000004
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "f": "n",
+        "at": 0.4
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "f": "n",
+        "at": 0.5
+       },
+       {
+        "x": 1550,
+        "y": 1150,
+        "f": "n",
+        "at": 0.6000000000000001
+       },
+       {
+        "x": 1150,
+        "y": 700,
+        "f": "n",
+        "at": 0.7000000000000001
+       }
+      ],
+      "walk": {
+       "pts": [
+        [
+         700,
+         1200
+        ],
+        [
+         820,
+         650
+        ],
+        [
+         1350,
+         600
+        ],
+        [
+         1650,
+         900
+        ]
+       ],
+       "at": [
+        "w",
+        -0.6
+       ],
+       "dur": 1.6
+      },
+      "at": 0
+     }
+    ],
+    "seed": 171,
+    "flat": true
+   },
+   "start": 181.488,
+   "dur": 5.2,
+   "cues": {
+    "w": 3.28,
+    "L_p9_18": 0.35,
+    "E_p9_18": 4.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     181.488
+    ],
+    [
+     "pop",
+     181.488
+    ],
+    [
+     "pop",
+     181.588
+    ],
+    [
+     "pop",
+     181.688
+    ],
+    [
+     "pop",
+     181.788
+    ],
+    [
+     "pop",
+     181.888
+    ],
+    [
+     "pop",
+     181.988
+    ],
+    [
+     "pop",
+     182.088
+    ],
+    [
+     "pop",
+     182.188
+    ]
+   ]
+  },
+  {
+   "name": "arc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 9.17,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 172,
+    "flat": true
+   },
+   "start": 186.688,
+   "dur": 8.77,
+   "cues": {
+    "L_p9_19": 0.3,
+    "E_p9_19": 7.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     186.688
+    ]
+   ]
+  },
+  {
+   "name": "eyes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"Pok\u00e9mon Go opened people's eyes\nto what AR can do.\"",
+        "at": 0.2,
+        "type": 2.0
+       }
+      ],
+      "name": "John Hanke",
+      "role": "2017",
+      "photo": "hanke1",
+      "px": 50,
+      "py": 28,
+      "at": 0
+     }
+    ],
+    "seed": 173,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 195.458,
+   "dur": 6.645,
+   "cues": {
+    "L_p9_19b": 0.35,
+    "E_p9_19b": 5.645
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_19b"
+   ],
+   "snd": [
+    [
+     "ui",
+     195.458
+    ],
+    [
+     "type",
+     195.658,
+     2.0,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "notthere",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.465,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 174,
+    "flat": true
+   },
+   "start": 202.103,
+   "dur": 7.065,
+   "cues": {
+    "L_p9_20": 0.3,
+    "E_p9_20": 6.065
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20"
+   ],
+   "snd": [
+    [
+     "paper",
+     202.103
+    ]
+   ]
+  },
+  {
+   "name": "subscribe",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "label": "Subscribe to Tropic Games",
+      "sub": "Which game should we tell next?",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.324,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 175,
+    "flat": true
+   },
+   "start": 209.168,
+   "dur": 6.924,
+   "cues": {
+    "L_p9_21": 0.3,
+    "E_p9_21": 5.324
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_21"
+   ],
+   "snd": [
+    [
+     "paper",
+     209.168
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 7.75,
+   "dur": 4.86,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_01.wav",
+   "text": "In November 2024, Niantic revealed what else the game had been building."
+  },
+  {
+   "id": "p9_02",
+   "start": 12.91,
+   "dur": 7.89,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_02.wav",
+   "text": "For years, players had been invited to scan real places with their phone cameras, the same statues and murals and churches."
+  },
+  {
+   "id": "p9_03",
+   "start": 22.3,
+   "dur": 8.68,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_03.wav",
+   "text": "Niantic said it was using scans like these to train what it called a Large Geospatial Model, an A I that understands physical spaces."
+  },
+  {
+   "id": "p9_04",
+   "start": 31.28,
+   "dur": 3.64,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_04.wav",
+   "text": "Many players were surprised to learn what their walks had helped to build."
+  },
+  {
+   "id": "p9_05",
+   "start": 36.42,
+   "dur": 3.9,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_05.wav",
+   "text": "On the twelfth of March, 2025, the other shoe dropped."
+  },
+  {
+   "id": "p9_06",
+   "start": 40.62,
+   "dur": 12.16,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_06.wav",
+   "text": "Niantic sold Pok\u00e9mon GO, along with all of its games, to Scopely, a mobile game company owned by Savvy Games Group of Saudi Arabia. The price was three and a half billion dollars."
+  },
+  {
+   "id": "p9_07",
+   "start": 54.28,
+   "dur": 3.67,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_07.wav",
+   "text": "More than twenty million people were still playing every week."
+  },
+  {
+   "id": "p9_08",
+   "start": 59.4,
+   "dur": 6.71,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_08.wav",
+   "text": "John Hanke did not go with it. He kept the map, and the technology, in a new company called Niantic Spatial."
+  },
+  {
+   "id": "p9_08b",
+   "start": 67.41,
+   "dur": 9.42,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_08b.wav",
+   "text": "Niantic Spatial started out with two hundred and fifty million dollars, fifty million of it from Scopely. Pikmin Bloom and Monster Hunter Now went to Scopely too."
+  },
+  {
+   "id": "p9_09",
+   "start": 78.28,
+   "dur": 3.45,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_09.wav",
+   "text": "The deal closed on the twenty-ninth of May, 2025."
+  },
+  {
+   "id": "p9_09b",
+   "start": 82.03,
+   "dur": 4.38,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_09b.wav",
+   "text": "About four hundred Niantic employees moved across to Scopely with the games."
+  },
+  {
+   "id": "p9_10",
+   "start": 87.71,
+   "dur": 10.363,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_10.wav",
+   "text": "In 2026, a report claimed that player data was helping to train military drones. Niantic Spatial denied it. Player data, it said, was not part of that deal."
+  },
+  {
+   "id": "p9_11",
+   "start": 99.523,
+   "dur": 4.44,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_11.wav",
+   "text": "On the sixth of July, 2026, Pok\u00e9mon GO turned ten."
+  },
+  {
+   "id": "p9_12",
+   "start": 105.263,
+   "dur": 5.68,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_12.wav",
+   "text": "By one estimate, it had made almost nine point one billion dollars from phone app stores alone."
+  },
+  {
+   "id": "p9_13",
+   "start": 112.443,
+   "dur": 3.15,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_13.wav",
+   "text": "Scopely said eight hundred million people had played it."
+  },
+  {
+   "id": "p9_14",
+   "start": 115.893,
+   "dur": 3.7,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_14.wav",
+   "text": "Together, they had walked one hundred billion kilometres."
+  },
+  {
+   "id": "p9_15",
+   "start": 121.093,
+   "dur": 6.645,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_15.wav",
+   "text": "That anniversary month, players spent one hundred and forty-one million dollars, the most in four years."
+  },
+  {
+   "id": "p9_15b",
+   "start": 129.238,
+   "dur": 10.41,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_15b.wav",
+   "text": "GO Fest 2026 went to Tokyo, Chicago and Copenhagen. More than three million players took part, and for the first time, all three cities sold out."
+  },
+  {
+   "id": "p9_15c",
+   "start": 141.148,
+   "dur": 5.2,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_15c.wav",
+   "text": "In Copenhagen alone, players caught more than seventy-eight million Pok\u00e9mon across the city."
+  },
+  {
+   "id": "p9_15d",
+   "start": 147.848,
+   "dur": 11.32,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_15d.wav",
+   "text": "In Chicago, the game opened its first ever bricks and mortar shop. And in September, City Safaris went to Boston, Brisbane, Lisbon, Marseille, Munich and Rio de Janeiro."
+  },
+  {
+   "id": "p9_16",
+   "start": 160.668,
+   "dur": 9.52,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_16.wav",
+   "text": "GO Fest 2026 was free to join. On its first day, players spent fifteen point one million dollars, the second biggest day the game has ever had."
+  },
+  {
+   "id": "p9_16b",
+   "start": 171.638,
+   "dur": 5.54,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_16b.wav",
+   "text": "Scopely said the game had made more than a billion dollars in 2025, its first year in charge."
+  },
+  {
+   "id": "p9_17",
+   "start": 178.478,
+   "dur": 2.51,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_17.wav",
+   "text": "It started as an April Fools joke."
+  },
+  {
+   "id": "p9_18",
+   "start": 181.838,
+   "dur": 3.7,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_18.wav",
+   "text": "It was built on a map that players drew themselves, by walking."
+  },
+  {
+   "id": "p9_19",
+   "start": 186.988,
+   "dur": 7.52,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_19.wav",
+   "text": "It doubled the value of a company that did not make it, lost millions of players in a month, and then came back bigger than before."
+  },
+  {
+   "id": "p9_19b",
+   "start": 195.808,
+   "dur": 5.295,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_19b.wav",
+   "text": "Pok\u00e9mon GO, Hanke said, opened people's eyes to what augmented reality can do."
+  },
+  {
+   "id": "p9_20",
+   "start": 202.403,
+   "dur": 5.765,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_20.wav",
+   "text": "Ten years on, people are still going outside, to catch something that is not really there."
+  },
+  {
+   "id": "p9_21",
+   "start": 209.468,
+   "dur": 5.024,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p9_21.wav",
+   "text": "If you want the entire story of another game, subscribe to Tropic Games, and tell us which one."
+  }
+ ]
+}

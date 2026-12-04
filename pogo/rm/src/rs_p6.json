@@ -1,0 +1,1814 @@
+{
+ "total": 264.611,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 6,
+    "title": "Gone",
+    "q": "Was it just a craze?",
+    "photo": "grant1",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "statement",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "grant1",
+      "label": "Friday 22 July 2016",
+      "sub": "After the markets closed",
+      "labelAt": [
+       "f",
+       -0.2
+      ],
+      "items": [
+       {
+        "app": "NINTENDO",
+        "t": "Statement on Pok\u00e9mon GO",
+        "at": [
+         "f",
+         0.8
+        ]
+       },
+       {
+        "app": "NINTENDO",
+        "t": "It did not make the game",
+        "at": [
+         "n",
+         0
+        ]
+       },
+       {
+        "app": "NINTENDO",
+        "t": "It owns a share",
+        "s": "About 1/3 of the votes at The Pok\u00e9mon Company, 13% of Niantic",
+        "at": [
+         "v",
+         -0.2
+        ]
+       },
+       {
+        "app": "NINTENDO",
+        "t": "Impact on results: limited",
+        "at": [
+         "l",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 81,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 24.9,
+   "cues": {
+    "f": 0.51,
+    "n": 6.24,
+    "v": 15.78,
+    "l": 23.12,
+    "L_p6_01": 0.35,
+    "E_p6_01": 5.91,
+    "L_p6_02": 6.21,
+    "E_p6_02": 14.87,
+    "L_p6_02b": 15.17,
+    "E_p6_02b": 20.16,
+    "L_p6_03": 20.46,
+    "E_p6_03": 23.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02",
+    "p6_02b",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "msg",
+     8.71
+    ],
+    [
+     "msg",
+     13.64
+    ],
+    [
+     "msg",
+     22.98
+    ],
+    [
+     "msg",
+     30.32
+    ]
+   ]
+  },
+  {
+   "name": "fell",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_line",
+      "title": "Nintendo shares, July 2016",
+      "min": 0,
+      "max": 48,
+      "pts": [
+       {
+        "v": 40,
+        "txt": "Friday close",
+        "d": "22 July",
+        "at": [
+         "m",
+         -0.3
+        ]
+       },
+       {
+        "v": 32.8,
+        "txt": "-18%",
+        "d": "Monday 25 July",
+        "at": [
+         "e",
+         -0.3
+        ],
+        "c": "#ff5a5f",
+        "big": true,
+        "below": true
+       }
+      ],
+      "note": "The daily limit on the Tokyo exchange",
+      "at": 0
+     }
+    ],
+    "seed": 82,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.32,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 32.3,
+   "dur": 7.71,
+   "cues": {
+    "m": 0.54,
+    "e": 2.56,
+    "L_p6_04": 0.35,
+    "E_p6_04": 6.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.3
+    ],
+    [
+     "pop",
+     32.54
+    ],
+    [
+     "pop",
+     34.56
+    ]
+   ]
+  },
+  {
+   "name": "peaked",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 14,
+      "title": "Players a day",
+      "crowd": {
+       "at": 0.3,
+       "n": 150,
+       "dur": 2.4,
+       "spread": 220,
+       "count": {
+        "to": 45,
+        "to2": 30,
+        "suf": "M",
+        "label": "players a day",
+        "at": [
+         "f",
+         -0.6
+        ]
+       },
+       "leave": {
+        "at": [
+         "t",
+         -0.6
+        ],
+        "frac": 0.33
+       }
+      },
+      "at": 0
+     }
+    ],
+    "seed": 83,
+    "flat": true
+   },
+   "start": 40.01,
+   "dur": 15.5,
+   "cues": {
+    "f": 4.56,
+    "w": 8.07,
+    "t": 9.76,
+    "L_p6_05": 0.35,
+    "E_p6_05": 2.3,
+    "L_p6_06": 2.6,
+    "E_p6_06": 7.74,
+    "L_p6_07": 8.04,
+    "E_p6_07": 14.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05",
+    "p6_06",
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.01
+    ],
+    [
+     "swell",
+     40.31
+    ],
+    [
+     "roll",
+     43.97,
+     45.57
+    ],
+    [
+     "land",
+     45.57
+    ]
+   ]
+  },
+  {
+   "name": "footprints",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "grant1",
+      "label": "Nearby",
+      "sub": "One, two or three footprints for how far away",
+      "labelAt": [
+       "f",
+       -0.4
+      ],
+      "items": [
+       {
+        "app": "NEARBY",
+        "t": "Three footprints",
+        "s": "Almost everything",
+        "at": [
+         "b",
+         0.2
+        ]
+       },
+       {
+        "app": "UPDATE, END OF JULY 2016",
+        "t": "Footprints removed",
+        "at": [
+         "u",
+         0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 84,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 55.51,
+   "dur": 19.978,
+   "cues": {
+    "f": 6.04,
+    "b": 9.06,
+    "e": 13.438,
+    "u": 16.218,
+    "L_p6_07b": 0.35,
+    "E_p6_07b": 12.828,
+    "L_p6_07c": 13.128,
+    "E_p6_07c": 18.828
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07b",
+    "p6_07c"
+   ],
+   "snd": [
+    [
+     "ui",
+     55.51
+    ],
+    [
+     "msg",
+     64.77
+    ],
+    [
+     "msg",
+     71.928
+    ]
+   ]
+  },
+  {
+   "name": "trackers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 25,
+      "title": "Outside trackers, July 2016",
+      "pins": [
+       {
+        "x": 820,
+        "y": 650,
+        "at": [
+         "m",
+         -0.4
+        ]
+       },
+       {
+        "x": 1350,
+        "y": 600,
+        "at": [
+         "m",
+         -0.28
+        ]
+       },
+       {
+        "x": 1650,
+        "y": 900,
+        "at": [
+         "m",
+         -0.16000000000000003
+        ]
+       },
+       {
+        "x": 1000,
+        "y": 1050,
+        "at": [
+         "m",
+         -0.040000000000000036
+        ]
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "at": [
+         "m",
+         0.07999999999999996
+        ]
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "at": [
+         "m",
+         0.19999999999999996
+        ]
+       },
+       {
+        "x": 1550,
+        "y": 1150,
+        "at": [
+         "m",
+         0.31999999999999995
+        ]
+       },
+       {
+        "x": 1150,
+        "y": 700,
+        "at": [
+         "m",
+         0.43999999999999995
+        ]
+       },
+       {
+        "x": 1900,
+        "y": 700,
+        "at": [
+         "m",
+         0.5599999999999999
+        ]
+       }
+      ],
+      "label": "\"We tried our best.\"",
+      "sub": "PokeHound, after it shut down",
+      "labelAt": [
+       "p",
+       0.4
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 85,
+    "flat": true
+   },
+   "start": 75.488,
+   "dur": 15.88,
+   "cues": {
+    "t": 1.92,
+    "m": 5.94,
+    "w": 6.99,
+    "p": 10.4,
+    "L_p6_07d": 0.35,
+    "E_p6_07d": 9.52,
+    "L_p6_07g": 9.82,
+    "E_p6_07g": 14.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07d",
+    "p6_07g"
+   ],
+   "snd": [
+    [
+     "ui",
+     75.488
+    ],
+    [
+     "pop",
+     81.028
+    ],
+    [
+     "pop",
+     81.148
+    ],
+    [
+     "pop",
+     81.268
+    ],
+    [
+     "pop",
+     81.388
+    ],
+    [
+     "pop",
+     81.508
+    ],
+    [
+     "pop",
+     81.628
+    ],
+    [
+     "pop",
+     81.748
+    ],
+    [
+     "pop",
+     81.868
+    ],
+    [
+     "pop",
+     81.988
+    ]
+   ]
+  },
+  {
+   "name": "brazil",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "Niantic, August 2016",
+      "lit": [
+       {
+        "n": [
+         "Brazil"
+        ],
+        "at": [
+         "b",
+         0
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "label": "\"Yes, Brazil, we want to bring the game to you.\"",
+      "labelAt": [
+       "b",
+       0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 86,
+    "flat": true
+   },
+   "start": 91.368,
+   "dur": 11.74,
+   "cues": {
+    "n": 1.45,
+    "b": 6.83,
+    "L_p6_07e": 0.35,
+    "E_p6_07e": 6.5,
+    "L_p6_07f": 6.8,
+    "E_p6_07f": 10.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07e",
+    "p6_07f"
+   ],
+   "snd": [
+    [
+     "ui",
+     91.368
+    ]
+   ]
+  },
+  {
+   "name": "nothing",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "grant1",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.45,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 87,
+    "flat": true
+   },
+   "start": 103.108,
+   "dur": 4.05,
+   "cues": {
+    "L_p6_08": 0.3,
+    "E_p6_08": 3.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     103.108
+    ]
+   ]
+  },
+  {
+   "name": "purdue",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "grant1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Purdue University",
+      "sub": "Tippecanoe County, Indiana",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 9.4,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 107.158,
+   "dur": 9.0,
+   "cues": {
+    "L_p6_09": 0.3,
+    "E_p6_09": 8.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     107.158
+    ]
+   ]
+  },
+  {
+   "name": "crashes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 15,
+      "title": "Near Pok\u00e9Stops, after 6 July",
+      "pins": [
+       {
+        "x": 880,
+        "y": 700,
+        "at": [
+         "n",
+         0
+        ],
+        "c": "#ff5a5f"
+       },
+       {
+        "x": 1420,
+        "y": 860,
+        "at": [
+         "n",
+         0.3
+        ],
+        "c": "#ff5a5f"
+       },
+       {
+        "x": 1100,
+        "y": 1080,
+        "at": [
+         "n",
+         0.6
+        ],
+        "c": "#ff5a5f"
+       }
+      ],
+      "walk": {
+       "pts": [
+        [
+         600,
+         1000
+        ],
+        [
+         880,
+         700
+        ],
+        [
+         1420,
+         860
+        ],
+        [
+         1800,
+         900
+        ]
+       ],
+       "at": [
+        "n",
+        -0.4
+       ],
+       "dur": 3
+      },
+      "label": "2 deaths in one county, in 148 days",
+      "labelAt": [
+       "t",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 89,
+    "flat": true
+   },
+   "start": 116.158,
+   "dur": 9.85,
+   "cues": {
+    "n": 0.41,
+    "t": 5.78,
+    "L_p6_10": 0.35,
+    "E_p6_10": 8.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     116.158
+    ],
+    [
+     "pop",
+     116.568
+    ],
+    [
+     "pop",
+     116.868
+    ],
+    [
+     "pop",
+     117.168
+    ]
+   ]
+  },
+  {
+   "name": "county",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$5.2M to $",
+      "to": 25.5,
+      "dec": 1,
+      "suf": "M",
+      "runAt": [
+       "t",
+       -0.7
+      ],
+      "dur": 1.2,
+      "label": "cost of the extra crashes, in one county",
+      "sub": "Tippecanoe County, Indiana, 148 days",
+      "at": 0
+     }
+    ],
+    "seed": 90,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 126.008,
+   "dur": 10.188,
+   "cues": {
+    "t": 4.64,
+    "L_p6_10b": 0.35,
+    "E_p6_10b": 9.038
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     126.008
+    ],
+    [
+     "roll",
+     129.948,
+     131.148
+    ],
+    [
+     "land",
+     131.148
+    ]
+   ]
+  },
+  {
+   "name": "cost",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$2 bn to $",
+      "to": 7.3,
+      "dec": 1,
+      "suf": "bn",
+      "runAt": [
+       "s",
+       -0.7
+      ],
+      "dur": 1.2,
+      "label": "estimated cost of the extra crashes, US-wide",
+      "sub": "Purdue University study",
+      "at": 0
+     }
+    ],
+    "seed": 91,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 136.196,
+   "dur": 8.18,
+   "cues": {
+    "s": 4.58,
+    "L_p6_11": 0.35,
+    "E_p6_11": 7.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     136.196
+    ],
+    [
+     "roll",
+     140.076,
+     141.276
+    ],
+    [
+     "land",
+     141.276
+    ]
+   ]
+  },
+  {
+   "name": "plus16",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "grant1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Pok\u00e9mon GO Plus",
+      "sub": "On sale September 2016",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 6.65,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 92,
+    "flat": true
+   },
+   "start": 144.376,
+   "dur": 6.25,
+   "cues": {
+    "L_p6_11b": 0.3,
+    "E_p6_11b": 5.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11b"
+   ],
+   "snd": [
+    [
+     "paper",
+     144.376
+    ]
+   ]
+  },
+  {
+   "name": "gen2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "grant1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Second generation: February 2017",
+      "sub": "Seven months after launch",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.355,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "grant1",
+      "at": 3.96,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.355,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 150.626,
+   "dur": 7.91,
+   "cues": {
+    "L_p6_12": 0.3,
+    "E_p6_12": 6.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     150.626
+    ],
+    [
+     "paper",
+     154.386
+    ]
+   ]
+  },
+  {
+   "name": "gofest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 16,
+      "label": "Pok\u00e9mon GO Fest, Grant Park, Chicago",
+      "sub": "22 July 2017",
+      "labelAt": [
+       "g",
+       -0.2
+      ],
+      "crowd": {
+       "at": [
+        "g",
+        0
+       ],
+       "n": 200,
+       "dur": 3,
+       "spread": 240,
+       "count": {
+        "to": 20000,
+        "label": "players, $20 tickets",
+        "at": [
+         "t",
+         -0.6
+        ]
+       }
+      },
+      "at": 0
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 158.536,
+   "dur": 15.61,
+   "cues": {
+    "g": 6.72,
+    "t": 10.99,
+    "d": 13.14,
+    "L_p6_13": 0.35,
+    "E_p6_13": 10.35,
+    "L_p6_14": 10.65,
+    "E_p6_14": 14.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_13",
+    "p6_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     158.536
+    ],
+    [
+     "swell",
+     165.256
+    ],
+    [
+     "roll",
+     168.926,
+     170.526
+    ],
+    [
+     "land",
+     170.526
+    ]
+   ]
+  },
+  {
+   "name": "collapse",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "signal",
+      "src": "grant1",
+      "bars": {
+       "at": [
+        "c",
+        -0.3
+       ],
+       "from": 4,
+       "to": 0,
+       "dur": 1.6
+      },
+      "label": "No signal",
+      "sub": "\"We can't play!\"",
+      "labelAt": [
+       "w",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 95,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 174.146,
+   "dur": 10.74,
+   "cues": {
+    "c": 1.35,
+    "w": 8.28,
+    "L_p6_15": 0.35,
+    "E_p6_15": 6.18,
+    "L_p6_16": 6.48,
+    "E_p6_16": 9.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_15",
+    "p6_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     174.146
+    ],
+    [
+     "sub",
+     175.196
+    ]
+   ]
+  },
+  {
+   "name": "refund",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 1575000,
+      "runAt": [
+       "o",
+       -0.7
+      ],
+      "dur": 1.6,
+      "label": "settlement for players' travel costs",
+      "sub": "After refunds, and $100 in the game for everyone",
+      "at": 0
+     }
+    ],
+    "seed": 96,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 184.886,
+   "dur": 13.33,
+   "cues": {
+    "r": 0.92,
+    "o": 7.89,
+    "L_p6_17": 0.35,
+    "E_p6_17": 5.36,
+    "L_p6_18": 5.66,
+    "E_p6_18": 12.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_17",
+    "p6_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     184.886
+    ],
+    [
+     "roll",
+     192.076,
+     193.676
+    ],
+    [
+     "land",
+     193.676
+    ]
+   ]
+  },
+  {
+   "name": "court",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 26,
+      "title": "Property owners v. Niantic",
+      "pins": [
+       {
+        "x": 880,
+        "y": 700,
+        "at": [
+         "p",
+         0.4
+        ],
+        "c": "#ff5a5f"
+       },
+       {
+        "x": 1420,
+        "y": 860,
+        "at": [
+         "p",
+         0.7
+        ],
+        "c": "#ff5a5f"
+       }
+      ],
+      "gyms": [
+       {
+        "x": 1100,
+        "y": 1080,
+        "at": [
+         "p",
+         1.0
+        ],
+        "c": "#ff5a5f"
+       }
+      ],
+      "label": "Stops near homes, removed within 5 days",
+      "sub": "2019 settlement: within 40 metres of a single-family home, if the owner asked.\nLawyers sought up to $8 million in fees",
+      "labelAt": [
+       "f",
+       -0.4
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 97,
+    "flat": true
+   },
+   "start": 198.216,
+   "dur": 27.51,
+   "cues": {
+    "p": 3.52,
+    "s": 11.19,
+    "f": 17.81,
+    "l": 21.94,
+    "L_p6_18b": 0.35,
+    "E_p6_18b": 10.54,
+    "L_p6_18c": 10.84,
+    "E_p6_18c": 21.54,
+    "L_p6_18f": 21.84,
+    "E_p6_18f": 26.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_18b",
+    "p6_18c",
+    "p6_18f"
+   ],
+   "snd": [
+    [
+     "ui",
+     198.216
+    ],
+    [
+     "pop",
+     202.136
+    ],
+    [
+     "pop",
+     202.436
+    ],
+    [
+     "pop",
+     202.736
+    ]
+   ]
+  },
+  {
+   "name": "milwaukee",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 30,
+      "title": "Milwaukee County, Wisconsin",
+      "gyms": [
+       {
+        "x": 1000,
+        "y": 800,
+        "at": [
+         "p",
+         0
+        ],
+        "c": "#ff5a5f"
+       },
+       {
+        "x": 1450,
+        "y": 900,
+        "at": [
+         "p",
+         0.3
+        ],
+        "c": "#ff5a5f"
+       }
+      ],
+      "pins": [
+       {
+        "x": 880,
+        "y": 700,
+        "at": [
+         "k",
+         -0.2
+        ],
+        "c": "#ff5a5f"
+       },
+       {
+        "x": 1420,
+        "y": 860,
+        "at": [
+         "k",
+         0
+        ],
+        "c": "#ff5a5f"
+       },
+       {
+        "x": 1100,
+        "y": 1080,
+        "at": [
+         "k",
+         0.2
+        ],
+        "c": "#ff5a5f"
+       }
+      ],
+      "label": "A permit to play in its parks",
+      "labelAt": [
+       "p",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 225.726,
+   "dur": 9.27,
+   "cues": {
+    "w": 0.58,
+    "p": 6.04,
+    "k": 7.27,
+    "L_p6_18d": 0.35,
+    "E_p6_18d": 8.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_18d"
+   ],
+   "snd": [
+    [
+     "ui",
+     225.726
+    ],
+    [
+     "pop",
+     232.796
+    ],
+    [
+     "pop",
+     232.996
+    ],
+    [
+     "pop",
+     233.196
+    ],
+    [
+     "pop",
+     231.766
+    ],
+    [
+     "pop",
+     232.066
+    ]
+   ]
+  },
+  {
+   "name": "legalfees",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 83000,
+      "runAt": [
+       "e",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "of the developer's legal fees, paid by the county",
+      "sub": "The rule was blocked on free speech grounds",
+      "at": 0
+     }
+    ],
+    "seed": 99,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 234.996,
+   "dur": 12.3,
+   "cues": {
+    "j": 3.47,
+    "e": 7.79,
+    "L_p6_18e": 0.35,
+    "E_p6_18e": 11.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_18e"
+   ],
+   "snd": [
+    [
+     "ui",
+     234.996
+    ],
+    [
+     "roll",
+     242.086,
+     243.486
+    ],
+    [
+     "land",
+     243.486
+    ]
+   ]
+  },
+  {
+   "name": "hijack",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"Profit-making businesses cannot\nsimply hijack our parks.\"",
+        "at": 1.4,
+        "type": 2.0
+       }
+      ],
+      "name": "Lawyer for Milwaukee County",
+      "role": "2017",
+      "at": 0
+     }
+    ],
+    "seed": 100,
+    "flat": true,
+    "bg": {
+     "src": "grant1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 247.296,
+   "dur": 7.792,
+   "cues": {
+    "L_p6_18g": 0.35,
+    "E_p6_18g": 6.792
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_18g"
+   ],
+   "snd": [
+    [
+     "ui",
+     247.296
+    ],
+    [
+     "type",
+     248.696,
+     2.0,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "faithful",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "grant1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Twenty thousand, a year after the craze",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 9.623000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 255.088,
+   "dur": 9.223,
+   "cues": {
+    "L_p6_19": 0.3,
+    "E_p6_19": 8.323
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     255.088
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 7.75,
+   "dur": 5.56,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_01.wav",
+   "text": "On Friday the twenty-second of July, after the markets had closed, Nintendo put out a statement."
+  },
+  {
+   "id": "p6_02",
+   "start": 13.61,
+   "dur": 8.66,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_02.wav",
+   "text": "Nintendo did not make Pok\u00e9mon GO, and it did not own Pok\u00e9mon. It owned a share of The Pok\u00e9mon Company, and a small stake in Niantic."
+  },
+  {
+   "id": "p6_02b",
+   "start": 22.57,
+   "dur": 4.99,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_02b.wav",
+   "text": "It held about a third of the votes at The Pok\u00e9mon Company, and thirteen percent of Niantic."
+  },
+  {
+   "id": "p6_03",
+   "start": 27.86,
+   "dur": 3.29,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_03.wav",
+   "text": "The impact on its own results, it said, would be limited."
+  },
+  {
+   "id": "p6_04",
+   "start": 32.65,
+   "dur": 6.21,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_04.wav",
+   "text": "On Monday, Nintendo shares fell eighteen percent, the most they were allowed to fall in a single day."
+  },
+  {
+   "id": "p6_05",
+   "start": 40.36,
+   "dur": 1.95,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_05.wav",
+   "text": "The game itself had peaked too."
+  },
+  {
+   "id": "p6_06",
+   "start": 42.61,
+   "dur": 5.14,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_06.wav",
+   "text": "Around the eighteenth of July, nearly forty-five million people were playing it every day."
+  },
+  {
+   "id": "p6_07",
+   "start": 48.05,
+   "dur": 6.31,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07.wav",
+   "text": "Five weeks later, it was about thirty million. Fifteen million people had stopped, in a month."
+  },
+  {
+   "id": "p6_07b",
+   "start": 55.86,
+   "dur": 12.478,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07b.wav",
+   "text": "In those first weeks, the game showed which Pok\u00e9mon were nearby, with one, two or three footprints for how far away they were. But it was broken. Almost everything showed three footprints."
+  },
+  {
+   "id": "p6_07c",
+   "start": 68.638,
+   "dur": 5.7,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07c.wav",
+   "text": "At the end of July, Niantic did not fix it. An update removed the footprints altogether."
+  },
+  {
+   "id": "p6_07d",
+   "start": 75.838,
+   "dur": 9.17,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07d.wav",
+   "text": "Players had turned to outside trackers instead, like Pok\u00e9vision, which put every nearby Pok\u00e9mon on a map. Within days, those went dark too."
+  },
+  {
+   "id": "p6_07g",
+   "start": 85.308,
+   "dur": 4.91,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07g.wav",
+   "text": "One of them, PokeHound, left a short note on its website. We tried our best."
+  },
+  {
+   "id": "p6_07e",
+   "start": 91.718,
+   "dur": 6.15,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07e.wav",
+   "text": "Niantic said they were interfering with its ability to keep the game running, and to bring it to the rest of the world."
+  },
+  {
+   "id": "p6_07f",
+   "start": 98.168,
+   "dur": 3.79,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_07f.wav",
+   "text": "Yes, Brazil, it added, we want to bring the game to you."
+  },
+  {
+   "id": "p6_08",
+   "start": 103.408,
+   "dur": 2.8,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_08.wav",
+   "text": "For a lot of players, there was not much left to do."
+  },
+  {
+   "id": "p6_09",
+   "start": 107.458,
+   "dur": 7.75,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_09.wav",
+   "text": "And there were costs no one had planned for. Two economists at Purdue University studied car crashes in one county in Indiana."
+  },
+  {
+   "id": "p6_10",
+   "start": 116.508,
+   "dur": 8.35,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Near Pok\u00e9Stops, crashes went up after the sixth of July. In that county, they counted two deaths in the first hundred and forty-eight days."
+  },
+  {
+   "id": "p6_10b",
+   "start": 126.358,
+   "dur": 8.688,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_10b.wav",
+   "text": "Just in that one county, they put the cost at between five point two and twenty-five point five million dollars, in less than five months."
+  },
+  {
+   "id": "p6_11",
+   "start": 136.546,
+   "dur": 6.68,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_11.wav",
+   "text": "Scaled up to the whole country, they estimated the cost at between two and seven point three billion dollars."
+  },
+  {
+   "id": "p6_11b",
+   "start": 144.676,
+   "dur": 5.0,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_11b.wav",
+   "text": "In September 2016, the Pok\u00e9mon GO Plus wristband finally went on sale."
+  },
+  {
+   "id": "p6_12",
+   "start": 150.926,
+   "dur": 6.66,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_12.wav",
+   "text": "The second generation of Pok\u00e9mon did not arrive until February 2017, seven months after launch."
+  },
+  {
+   "id": "p6_13",
+   "start": 158.886,
+   "dur": 10.0,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_13.wav",
+   "text": "Niantic planned a party to win the faithful back. On the twenty-second of July, 2017, it fenced off Grant Park in Chicago for the first Pok\u00e9mon GO Fest."
+  },
+  {
+   "id": "p6_14",
+   "start": 169.186,
+   "dur": 3.81,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_14.wav",
+   "text": "About twenty thousand players came, with twenty-dollar tickets."
+  },
+  {
+   "id": "p6_15",
+   "start": 174.496,
+   "dur": 5.83,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_15.wav",
+   "text": "The mobile network collapsed. No one at Pok\u00e9mon GO Fest could actually play Pok\u00e9mon GO."
+  },
+  {
+   "id": "p6_16",
+   "start": 180.626,
+   "dur": 3.11,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_16.wav",
+   "text": "The crowd started to chant. We can't play."
+  },
+  {
+   "id": "p6_17",
+   "start": 185.236,
+   "dur": 5.01,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_17.wav",
+   "text": "Niantic refunded every ticket, and gave everyone a hundred dollars to spend in the game."
+  },
+  {
+   "id": "p6_18",
+   "start": 190.546,
+   "dur": 6.52,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18.wav",
+   "text": "The next year it settled a class action for one point five seven million dollars, to pay players' travel costs."
+  },
+  {
+   "id": "p6_18b",
+   "start": 198.566,
+   "dur": 10.19,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18b.wav",
+   "text": "It was not the only time Niantic ended up in court. Property owners in several states sued, over Pok\u00e9Stops and gyms placed on or near their land without asking."
+  },
+  {
+   "id": "p6_18c",
+   "start": 209.056,
+   "dur": 10.7,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18c.wav",
+   "text": "Under a settlement made public in 2019, Niantic agreed to remove a stop within five days, if it was within forty metres of a single-family home and the owner asked."
+  },
+  {
+   "id": "p6_18f",
+   "start": 220.056,
+   "dur": 4.52,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18f.wav",
+   "text": "The lawyers for the owners said they would ask for up to eight million dollars in fees."
+  },
+  {
+   "id": "p6_18d",
+   "start": 226.076,
+   "dur": 7.77,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18d.wav",
+   "text": "In Wisconsin, Milwaukee County went further. It passed a rule that games like Pok\u00e9mon GO needed a permit to be played in its parks."
+  },
+  {
+   "id": "p6_18e",
+   "start": 235.346,
+   "dur": 10.8,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18e.wav",
+   "text": "A small developer making a poker game challenged it. A federal judge blocked the rule on free speech grounds, and the county agreed to pay eighty-three thousand dollars of the developer's legal fees."
+  },
+  {
+   "id": "p6_18g",
+   "start": 247.646,
+   "dur": 6.442,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_18g.wav",
+   "text": "It is essential, the county's lawyer said, that profit-making businesses cannot simply hijack our parks."
+  },
+  {
+   "id": "p6_19",
+   "start": 255.388,
+   "dur": 8.023,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p6_19.wav",
+   "text": "But the faithful had still turned up. Twenty thousand of them, in one park, for one game, a year after the craze."
+  }
+ ]
+}

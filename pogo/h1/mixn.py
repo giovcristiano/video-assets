@@ -1,5 +1,5 @@
 """Mix one part of the Pokémon GO film:  H1_VOICE=vincent python3 h1/mixn.py <part>     (part 1 = cold open + chapter 1)
-Music: four original beds generated for this film on Gio's ElevenLabs account (eleven_music_v2_5, instrumental, 165 s each, pg_soft 145 s): music/pg_bed, pg_tense, pg_soft, pg_rise
+Music: four original beds generated for this film on Gio's ElevenLabs account (eleven_music_v2_5, instrumental, 165 s each, via the ElevenLabs API, music_v1): music/pg_bed, pg_tense, pg_soft, pg_rise
 (filtered copies of music/raw/*: high-pass 70 Hz, bass shelf -5 dB, treble shelf +2.5 dB). One bed per chapter, in passes that start at different points of the track,
 about 20 dB under the voice (MUSIC_TRIM -4.84). Sounds: the tags h1/build.py writes."""
 import os, sys
@@ -8,7 +8,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import mixlib
 from mixlib import *
 mixlib.MUS = mixlib.ROOT + '/music/'
-BEDS = {1: 'pg_soft', 2: 'pg_bed', 3: 'pg_tense', 4: 'pg_rise', 5: 'pg_bed', 6: 'pg_tense', 7: 'pg_soft', 8: 'pg_rise', 9: 'pg_bed'}; LENS = {'pg_bed': 165, 'pg_soft': 145, 'pg_tense': 165, 'pg_rise': 165}
+BEDS = {1: 'pg_bed', 2: 'pg_tense', 3: 'pg_soft', 4: 'pg_bed', 5: 'pg_rise', 6: 'pg_tense', 7: 'pg_rise', 8: 'pg_tense', 9: 'pg_soft'}; LENS = {'pg_bed': 165, 'pg_soft': 165, 'pg_tense': 165, 'pg_rise': 165}
 BED = BEDS[PN]; LEN = LENS[BED]; scs = TL['scenes']; ci = next(i for i, s in enumerate(scs) if s['comp'] == 'sd_chapter'); ch = scs[ci]; first = scs[ci + 1]
 for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .5, .5)       # room tone, so nothing is ever digital silence
 def passes(bed, a, end, off0, level=-25.5, k0=0):

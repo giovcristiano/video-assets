@@ -1,0 +1,2356 @@
+{
+ "total": 292.227,
+ "scenes": [
+  {
+   "name": "stampede",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 5,
+      "night": true,
+      "label": "Central Park, New York",
+      "sub": "Near Fifth Avenue and 60th Street, 14 July 2016",
+      "labelAt": [
+       "c",
+       -0.2
+      ],
+      "crowd": {
+       "at": [
+        "r",
+        -0.4
+       ],
+       "n": 170,
+       "dur": 3.2,
+       "x": 1250,
+       "y": 760,
+       "spread": 170
+      },
+      "pins": [
+       {
+        "x": 1250,
+        "y": 760,
+        "at": [
+         "c",
+         0
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 1,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 20.89,
+   "cues": {
+    "c": 6.15,
+    "r": 8.27,
+    "L_co01": 0.35,
+    "E_co01": 7.65,
+    "L_co02": 7.95,
+    "E_co02": 12.65,
+    "L_co02b": 12.95,
+    "E_co02b": 19.74
+   },
+   "enter": "cut",
+   "lines": [
+    "co01",
+    "co02",
+    "co02b"
+   ],
+   "snd": [
+    [
+     "ui",
+     0.0
+    ],
+    [
+     "pop",
+     6.15
+    ],
+    [
+     "swell",
+     7.87
+    ]
+   ]
+  },
+  {
+   "name": "nothing",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 6.890000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 2,
+    "flat": true
+   },
+   "start": 20.89,
+   "dur": 6.49,
+   "cues": {
+    "L_co03": 0.3,
+    "E_co03": 5.54
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "paper",
+     20.89
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "6 July 2016",
+      "lit": [
+       {
+        "n": [
+         "United States of America",
+         "Australia",
+         "New Zealand"
+        ],
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ],
+      "label": "A free game, on phones",
+      "labelAt": [
+       "f",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 27.38,
+   "dur": 5.78,
+   "cues": {
+    "e": 0.44,
+    "f": 1.6,
+    "t": 3.49,
+    "L_co04": 0.35,
+    "E_co04": 4.63
+   },
+   "enter": "cut",
+   "lines": [
+    "co04"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.38
+    ]
+   ]
+  },
+  {
+   "name": "hundred30",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 130,
+      "suf": "million",
+      "runAt": [
+       "m",
+       -0.6
+      ],
+      "dur": 1.6,
+      "label": "downloads in its first month",
+      "sub": "No mobile game had done it before",
+      "at": 0
+     }
+    ],
+    "seed": 4,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 33.16,
+   "dur": 8.26,
+   "cues": {
+    "m": 2.24,
+    "L_co05": 0.35,
+    "E_co05": 7.11
+   },
+   "enter": "cut",
+   "lines": [
+    "co05"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.16
+    ],
+    [
+     "roll",
+     34.8,
+     36.4
+    ],
+    [
+     "land",
+     36.4
+    ]
+   ]
+  },
+  {
+   "name": "doubled",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_line",
+      "title": "Nintendo, value of the company",
+      "min": 0,
+      "max": 48,
+      "pts": [
+       {
+        "v": 20,
+        "txt": "Before launch",
+        "d": "6 July 2016",
+        "at": [
+         "n",
+         -0.1
+        ]
+       },
+       {
+        "v": 42.5,
+        "txt": "More than doubled",
+        "d": "19 July 2016",
+        "at": [
+         "t",
+         -0.3
+        ],
+        "big": true
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 5,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 41.42,
+   "dur": 7.69,
+   "cues": {
+    "n": 0.75,
+    "t": 3.93,
+    "s": 5.02,
+    "L_co06": 0.35,
+    "E_co06": 6.54
+   },
+   "enter": "cut",
+   "lines": [
+    "co06"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.42
+    ],
+    [
+     "pop",
+     42.07
+    ],
+    [
+     "pop",
+     45.05
+    ]
+   ]
+  },
+  {
+   "name": "stopped",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.74,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 6,
+    "flat": true
+   },
+   "start": 49.11,
+   "dur": 5.34,
+   "cues": {
+    "L_co07": 0.3,
+    "E_co07": 4.39
+   },
+   "enter": "cut",
+   "lines": [
+    "co07"
+   ],
+   "snd": [
+    [
+     "paper",
+     49.11
+    ]
+   ]
+  },
+  {
+   "name": "ninebn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 9,
+      "suf": "billion",
+      "runAt": [
+       "n",
+       -0.6
+      ],
+      "dur": 1.4,
+      "label": "Ten years later",
+      "at": 0
+     }
+    ],
+    "seed": 7,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 54.45,
+   "dur": 5.3,
+   "cues": {
+    "n": 2.33,
+    "L_co08": 0.35,
+    "E_co08": 4.15
+   },
+   "enter": "cut",
+   "lines": [
+    "co08"
+   ],
+   "snd": [
+    [
+     "ui",
+     54.45
+    ],
+    [
+     "roll",
+     56.18,
+     57.58
+    ],
+    [
+     "land",
+     57.58
+    ]
+   ]
+  },
+  {
+   "name": "title",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "The Entire Story of Pok\u00e9mon GO",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.9750000000000005,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 8,
+    "flat": true
+   },
+   "start": 59.75,
+   "dur": 4.575,
+   "cues": {
+    "L_co09": 0.4,
+    "E_co09": 3.675
+   },
+   "enter": "cut",
+   "lines": [
+    "co09"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.75
+    ]
+   ]
+  },
+  {
+   "name": "mapman",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 11,
+      "zoom": [
+       1.25,
+       0.85
+      ],
+      "rot": [
+       -14,
+       8
+      ],
+      "pins": [
+       {
+        "x": 880,
+        "y": 700,
+        "at": [
+         "w",
+         0
+        ]
+       },
+       {
+        "x": 1420,
+        "y": 860,
+        "at": [
+         "w",
+         0.2
+        ]
+       },
+       {
+        "x": 1100,
+        "y": 1080,
+        "at": [
+         "w",
+         0.35
+        ]
+       },
+       {
+        "x": 1620,
+        "y": 640,
+        "at": [
+         "w",
+         0.5
+        ]
+       },
+       {
+        "x": 760,
+        "y": 1000,
+        "at": [
+         "w",
+         0.6
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 9,
+    "flat": true
+   },
+   "start": 64.325,
+   "dur": 5.35,
+   "cues": {
+    "w": 2.63,
+    "L_co10": 0.35,
+    "E_co10": 4.35
+   },
+   "enter": "cut",
+   "lines": [
+    "co10"
+   ],
+   "snd": [
+    [
+     "ui",
+     64.325
+    ],
+    [
+     "pop",
+     66.955
+    ],
+    [
+     "pop",
+     67.155
+    ],
+    [
+     "pop",
+     67.305
+    ],
+    [
+     "pop",
+     67.455
+    ],
+    [
+     "pop",
+     67.555
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 1,
+    "title": "Beneath the Surface",
+    "q": "What else could a map be for?",
+    "photo": "sfbay",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 69.675,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "hanke",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hanke1",
+      "at": 0.0,
+      "credit": "",
+      "label": "John Hanke",
+      "sub": "Keyhole, 2001",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.590000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 30%"
+     }
+    ],
+    "seed": 10,
+    "flat": true
+   },
+   "start": 77.075,
+   "dur": 7.19,
+   "cues": {
+    "L_p1_01": 0.3,
+    "E_p1_01": 6.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     77.075
+    ]
+   ]
+  },
+  {
+   "name": "texas",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "John Hanke",
+      "zoom": [
+       1.0,
+       1.25
+      ],
+      "lit": [
+       {
+        "n": [
+         "United States of America"
+        ],
+        "at": [
+         "w",
+         -0.2
+        ]
+       },
+       {
+        "n": [
+         "Myanmar"
+        ],
+        "at": [
+         "f",
+         0
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "pins": [
+       {
+        "p": "wtexas",
+        "l": "West Texas",
+        "at": [
+         "w",
+         0
+        ],
+        "dy": -10
+       },
+       {
+        "p": "austin",
+        "l": "University, Austin",
+        "at": [
+         "a",
+         0
+        ],
+        "dy": 34
+       },
+       {
+        "p": "yangon",
+        "l": "Foreign service, Myanmar",
+        "at": [
+         "f",
+         0.3
+        ],
+        "dx": -420
+       },
+       {
+        "p": "berkeley",
+        "l": "Berkeley, MBA",
+        "at": [
+         "b",
+         0
+        ],
+        "dy": -70
+       }
+      ],
+      "arcs": [
+       {
+        "from": "wtexas",
+        "to": "austin",
+        "at": [
+         "a",
+         -0.4
+        ]
+       },
+       {
+        "from": "austin",
+        "to": "yangon",
+        "at": [
+         "f",
+         -0.2
+        ],
+        "c": "#ffc83d"
+       },
+       {
+        "from": "yangon",
+        "to": "berkeley",
+        "at": [
+         "b",
+         -0.4
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 11,
+    "flat": true
+   },
+   "start": 84.265,
+   "dur": 26.69,
+   "cues": {
+    "w": 4.35,
+    "m": 12.72,
+    "a": 18.77,
+    "f": 19.98,
+    "b": 23.47,
+    "L_p1_01b": 0.35,
+    "E_p1_01b": 10.03,
+    "L_p1_01c": 10.33,
+    "E_p1_01c": 17.38,
+    "L_p1_01d": 17.68,
+    "E_p1_01d": 25.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01b",
+    "p1_01c",
+    "p1_01d"
+   ],
+   "snd": [
+    [
+     "ui",
+     84.265
+    ],
+    [
+     "pop",
+     88.615
+    ],
+    [
+     "pop",
+     103.035
+    ],
+    [
+     "pop",
+     104.545
+    ],
+    [
+     "pop",
+     107.735
+    ],
+    [
+     "whoosh1",
+     102.535
+    ],
+    [
+     "whoosh1",
+     103.945
+    ],
+    [
+     "whoosh1",
+     107.235
+    ]
+   ]
+  },
+  {
+   "name": "meridian",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 24,
+      "night": true,
+      "zoom": [
+       1.15,
+       0.9
+      ],
+      "crowd": {
+       "at": [
+        "m",
+        0
+       ],
+       "n": 90,
+       "dur": 2.6,
+       "spread": 300
+      },
+      "label": "Meridian 59",
+      "sub": "Archetype Interactive",
+      "labelAt": [
+       "m",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 12,
+    "flat": true
+   },
+   "start": 110.955,
+   "dur": 18.21,
+   "cues": {
+    "a": 2.03,
+    "m": 6.16,
+    "s": 13.27,
+    "L_p1_01e": 0.35,
+    "E_p1_01e": 12.94,
+    "L_p1_01f": 13.24,
+    "E_p1_01f": 17.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_01e",
+    "p1_01f"
+   ],
+   "snd": [
+    [
+     "ui",
+     110.955
+    ],
+    [
+     "swell",
+     117.115
+    ]
+   ]
+  },
+  {
+   "name": "keyhole",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "Keyhole",
+      "zoom": [
+       1,
+       1.35
+      ],
+      "lit": [
+       {
+        "n": [
+         "United States of America"
+        ],
+        "at": [
+         "f",
+         -0.2
+        ]
+       }
+      ],
+      "pins": [
+       {
+        "p": "mtv",
+        "at": [
+         "f",
+         0
+        ],
+        "l": "Any street"
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 13,
+    "flat": true
+   },
+   "start": 129.165,
+   "dur": 8.52,
+   "cues": {
+    "s": 1.3,
+    "f": 5.39,
+    "L_p1_02": 0.35,
+    "E_p1_02": 7.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     129.165
+    ],
+    [
+     "pop",
+     134.555
+    ]
+   ]
+  },
+  {
+   "name": "browser",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "earthteam",
+      "label": "\"An earth browser\"",
+      "labelAt": [
+       "e",
+       -0.2
+      ],
+      "items": [
+       {
+        "app": "KEYHOLE, INVESTORS",
+        "t": "Sony",
+        "at": [
+         "i",
+         0.5
+        ]
+       },
+       {
+        "app": "KEYHOLE, INVESTORS",
+        "t": "Nvidia",
+        "at": [
+         "i",
+         0.9
+        ]
+       },
+       {
+        "app": "KEYHOLE, INVESTORS",
+        "t": "In-Q-Tel",
+        "at": [
+         "i",
+         1.3
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 14,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 137.685,
+   "dur": 7.54,
+   "cues": {
+    "e": 1.56,
+    "i": 3.02,
+    "L_p1_02d": 0.35,
+    "E_p1_02d": 2.5,
+    "L_p1_02b": 2.8,
+    "E_p1_02b": 6.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02d",
+    "p1_02b"
+   ],
+   "snd": [
+    [
+     "ui",
+     137.685
+    ],
+    [
+     "msg",
+     141.205
+    ],
+    [
+     "msg",
+     141.605
+    ],
+    [
+     "msg",
+     142.005
+    ]
+   ]
+  },
+  {
+   "name": "baghdad",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "2003",
+      "zoom": [
+       1.0,
+       1.45
+      ],
+      "lit": [
+       {
+        "n": [
+         "Iraq"
+        ],
+        "at": [
+         "i",
+         0
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "pins": [
+       {
+        "p": "baghdad",
+        "l": "Baghdad, from above",
+        "at": [
+         "b",
+         -0.2
+        ]
+       }
+      ],
+      "label": "Keyhole's 3-D images, on the news",
+      "labelAt": [
+       "b",
+       0.3
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 15,
+    "flat": true
+   },
+   "start": 145.225,
+   "dur": 11.55,
+   "cues": {
+    "i": 2.08,
+    "b": 6.72,
+    "L_p1_02c": 0.35,
+    "E_p1_02c": 10.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02c"
+   ],
+   "snd": [
+    [
+     "ui",
+     145.225
+    ],
+    [
+     "pop",
+     151.745
+    ]
+   ]
+  },
+  {
+   "name": "bought",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "2004: Google buys Keyhole",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.8699999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 16,
+    "flat": true
+   },
+   "start": 156.775,
+   "dur": 3.47,
+   "cues": {
+    "L_p1_03": 0.3,
+    "E_p1_03": 2.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     156.775
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 35,
+      "suf": "million",
+      "runAt": [
+       "t",
+       -0.6
+      ],
+      "dur": 1.2,
+      "label": "the price for Keyhole",
+      "at": 0
+     }
+    ],
+    "seed": 17,
+    "flat": true,
+    "bg": {
+     "src": "gplex2",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 160.245,
+   "dur": 4.36,
+   "cues": {
+    "t": 1.17,
+    "L_p1_03b": 0.35,
+    "E_p1_03b": 3.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03b"
+   ],
+   "snd": [
+    [
+     "ui",
+     160.245
+    ],
+    [
+     "roll",
+     160.815,
+     162.015
+    ],
+    [
+     "land",
+     162.015
+    ]
+   ]
+  },
+  {
+   "name": "earth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "earthteam",
+      "at": 0.0,
+      "credit": "",
+      "label": "Google Earth",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.12,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 18,
+    "flat": true
+   },
+   "start": 164.605,
+   "dur": 4.72,
+   "cues": {
+    "L_p1_04": 0.3,
+    "E_p1_04": 3.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     164.605
+    ]
+   ]
+  },
+  {
+   "name": "division",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 4,
+      "title": "The map division, run by John Hanke",
+      "pins": [
+       {
+        "x": 880,
+        "y": 760,
+        "at": [
+         "g",
+         0
+        ]
+       },
+       {
+        "x": 1250,
+        "y": 680,
+        "at": [
+         "e",
+         0
+        ]
+       },
+       {
+        "x": 1550,
+        "y": 900,
+        "at": [
+         "s",
+         0
+        ]
+       }
+      ],
+      "walk": {
+       "pts": [
+        [
+         600,
+         1150
+        ],
+        [
+         880,
+         1150
+        ],
+        [
+         880,
+         760
+        ],
+        [
+         1250,
+         760
+        ],
+        [
+         1250,
+         680
+        ],
+        [
+         1550,
+         680
+        ],
+        [
+         1550,
+         900
+        ]
+       ],
+       "at": [
+        "g",
+        -0.3
+       ],
+       "dur": 3.4
+      },
+      "at": 0
+     }
+    ],
+    "seed": 19,
+    "flat": true
+   },
+   "start": 169.325,
+   "dur": 8.31,
+   "cues": {
+    "g": 4.21,
+    "e": 5.28,
+    "s": 6.27,
+    "L_p1_05": 0.35,
+    "E_p1_05": 7.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     169.325
+    ],
+    [
+     "pop",
+     173.535
+    ],
+    [
+     "pop",
+     174.605
+    ],
+    [
+     "pop",
+     175.595
+    ]
+   ]
+  },
+  {
+   "name": "twothousand",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 2000,
+      "runAt": [
+       "t",
+       -0.6
+      ],
+      "dur": 1.3,
+      "label": "people in his division",
+      "sub": "By 2010",
+      "steps": false,
+      "at": 0
+     }
+    ],
+    "seed": 20,
+    "flat": true,
+    "bg": {
+     "src": "gplexhq",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 177.635,
+   "dur": 5.62,
+   "cues": {
+    "t": 3.09,
+    "L_p1_05b": 0.35,
+    "E_p1_05b": 4.47
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05b"
+   ],
+   "snd": [
+    [
+     "ui",
+     177.635
+    ],
+    [
+     "roll",
+     180.125,
+     181.425
+    ],
+    [
+     "land",
+     181.425
+    ]
+   ]
+  },
+  {
+   "name": "roads",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gcar",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.415,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "gplexhq",
+      "at": 4.01,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.415,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 21,
+    "flat": true
+   },
+   "start": 183.255,
+   "dur": 8.03,
+   "cues": {
+    "L_p1_06": 0.3,
+    "E_p1_06": 7.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     183.255
+    ],
+    [
+     "paper",
+     187.065
+    ]
+   ]
+  },
+  {
+   "name": "sofa",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 6,
+      "me": {
+       "x": 900,
+       "y": 1050,
+       "at": [
+        "w",
+        0
+       ]
+      },
+      "walk": {
+       "pts": [
+        [
+         900,
+         1050
+        ],
+        [
+         900,
+         760
+        ],
+        [
+         1300,
+         760
+        ],
+        [
+         1300,
+         560
+        ]
+       ],
+       "at": [
+        "o",
+        -0.4
+       ],
+       "dur": 2.4
+      },
+      "pins": [
+       {
+        "x": 1300,
+        "y": 560,
+        "at": [
+         "o",
+         0.6
+        ]
+       }
+      ],
+      "label": "2010",
+      "labelAt": [
+       "w",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 22,
+    "flat": true
+   },
+   "start": 191.285,
+   "dur": 7.93,
+   "cues": {
+    "w": 2.73,
+    "o": 5.5,
+    "L_p1_07": 0.35,
+    "E_p1_07": 6.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     191.285
+    ],
+    [
+     "pop",
+     197.385
+    ]
+   ]
+  },
+  {
+   "name": "hungry",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"I saw an opportunity to use technology\nto help people get out into the real world.\"",
+        "at": 0.2,
+        "type": 2.6
+       }
+      ],
+      "name": "John Hanke",
+      "role": "Berkeley Haas, 2017",
+      "photo": "hanke1",
+      "px": 50,
+      "py": 28,
+      "at": 0
+     }
+    ],
+    "seed": 23,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 199.215,
+   "dur": 8.18,
+   "cues": {
+    "L_p1_07b": 0.35,
+    "E_p1_07b": 7.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07b"
+   ],
+   "snd": [
+    [
+     "ui",
+     199.215
+    ],
+    [
+     "type",
+     199.415,
+     2.6,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "son",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "label": "His son was in eighth grade",
+      "sub": "And getting deep into games",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.46,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "gplex2",
+      "at": 4.06,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.46,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 24,
+    "flat": true
+   },
+   "start": 207.395,
+   "dur": 8.12,
+   "cues": {
+    "L_p1_07c": 0.3,
+    "E_p1_07c": 7.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07c"
+   ],
+   "snd": [
+    [
+     "paper",
+     207.395
+    ],
+    [
+     "paper",
+     211.255
+    ]
+   ]
+  },
+  {
+   "name": "community",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"To encourage people to actually\nmeet up in the real world.\"",
+        "at": 2.4,
+        "type": 2.2
+       }
+      ],
+      "name": "John Hanke",
+      "role": "2014",
+      "photo": "hanke2",
+      "px": 50,
+      "py": 30,
+      "at": 0
+     }
+    ],
+    "seed": 25,
+    "flat": true,
+    "bg": {
+     "src": "earthteam",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 215.515,
+   "dur": 9.834,
+   "cues": {
+    "L_p1_07d": 0.35,
+    "E_p1_07d": 8.834
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07d"
+   ],
+   "snd": [
+    [
+     "ui",
+     215.515
+    ],
+    [
+     "type",
+     217.915,
+     2.2,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "page",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "page1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Larry Page",
+      "sub": "Co-founder of Google",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 9.67,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 25%"
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 225.349,
+   "dur": 9.27,
+   "cues": {
+    "L_p1_08": 0.3,
+    "E_p1_08": 8.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     225.349
+    ]
+   ]
+  },
+  {
+   "name": "labs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 19,
+      "pins": [
+       {
+        "x": 1200,
+        "y": 800,
+        "at": [
+         "n",
+         -0.2
+        ],
+        "c": "#22c9ad",
+        "s": 1.3
+       }
+      ],
+      "label": "Niantic Labs",
+      "sub": "A start-up inside Google, October 2010",
+      "labelAt": [
+       "n",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 27,
+    "flat": true
+   },
+   "start": 234.619,
+   "dur": 9.13,
+   "cues": {
+    "o": 0.51,
+    "n": 6.66,
+    "L_p1_09": 0.35,
+    "E_p1_09": 7.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     234.619
+    ],
+    [
+     "pop",
+     241.079
+    ]
+   ]
+  },
+  {
+   "name": "ship",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_ship",
+      "buryAt": [
+       "b",
+       -0.4
+      ],
+      "year": "1849",
+      "yearAt": [
+       "w",
+       -0.2
+      ],
+      "label": "The Niantic",
+      "sub": "A whaling ship, dragged ashore in San Francisco",
+      "labelAt": [
+       "w",
+       0.4
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 243.749,
+   "dur": 14.75,
+   "cues": {
+    "w": 3.04,
+    "b": 11.76,
+    "L_p1_10": 0.35,
+    "E_p1_10": 9.47,
+    "L_p1_11": 9.77,
+    "E_p1_11": 13.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_10",
+    "p1_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     243.749
+    ],
+    [
+     "whoosh1",
+     255.109
+    ]
+   ]
+  },
+  {
+   "name": "beneath",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"There is a lot of cool stuff beneath\nthe surface of things.\"",
+        "at": 0.2,
+        "type": 2.0
+       }
+      ],
+      "name": "John Hanke",
+      "role": "Niantic",
+      "photo": "hanke1",
+      "px": 50,
+      "py": 28,
+      "at": 0
+     }
+    ],
+    "seed": 29,
+    "flat": true,
+    "bg": {
+     "src": "gplexhq",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 258.499,
+   "dur": 5.27,
+   "cues": {
+    "L_p1_12": 0.35,
+    "E_p1_12": 4.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     258.499
+    ],
+    [
+     "type",
+     258.699,
+     2.0,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "field",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "sftel",
+      "label": "Field Trip, 2012",
+      "sub": "Walk past something interesting, and the phone tells you",
+      "labelAt": [
+       "w",
+       -0.2
+      ],
+      "items": [
+       {
+        "app": "FIELD TRIP",
+        "t": "A historic building",
+        "s": "Just around the corner",
+        "at": [
+         "w",
+         0.6
+        ]
+       },
+       {
+        "app": "FIELD TRIP",
+        "t": "A good restaurant",
+        "s": "200 metres ahead",
+        "at": [
+         "y",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 30,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 263.769,
+   "dur": 15.08,
+   "cues": {
+    "w": 4.45,
+    "y": 10.48,
+    "L_p1_13": 0.35,
+    "E_p1_13": 10.15,
+    "L_p1_13b": 10.45,
+    "E_p1_13b": 13.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_13",
+    "p1_13b"
+   ],
+   "snd": [
+    [
+     "ui",
+     263.769
+    ],
+    [
+     "msg",
+     268.819
+    ],
+    [
+     "msg",
+     274.049
+    ]
+   ]
+  },
+  {
+   "name": "nothit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sftel",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 6.939,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 6.54,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 6.939,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 31,
+    "flat": true
+   },
+   "start": 278.849,
+   "dur": 13.078,
+   "cues": {
+    "L_p1_14": 0.3,
+    "E_p1_14": 5.32,
+    "L_p1_14b": 5.62,
+    "E_p1_14b": 8.63,
+    "L_p1_15": 8.93,
+    "E_p1_15": 12.128
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_14",
+    "p1_14b",
+    "p1_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     278.849
+    ],
+    [
+     "paper",
+     285.189
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.35,
+   "dur": 7.3,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co01.wav",
+   "text": "On the fourteenth of July, 2016, just before eleven at night, a crowd came running into Central Park in New York."
+  },
+  {
+   "id": "co02",
+   "start": 7.95,
+   "dur": 4.7,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co02.wav",
+   "text": "People sprinting across the road and through the traffic, phones held out in front of them."
+  },
+  {
+   "id": "co02b",
+   "start": 12.95,
+   "dur": 6.79,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co02b.wav",
+   "text": "Near Fifth Avenue and Sixtieth Street, someone had spotted a rare Pok\u00e9mon. Word spread fast."
+  },
+  {
+   "id": "co03",
+   "start": 21.19,
+   "dur": 5.24,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co03.wav",
+   "text": "They were not running from anything. They were running towards something that was not really there."
+  },
+  {
+   "id": "co04",
+   "start": 27.73,
+   "dur": 4.28,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co04.wav",
+   "text": "Eight days earlier, a free game had come out on phones in three countries."
+  },
+  {
+   "id": "co05",
+   "start": 33.51,
+   "dur": 6.76,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co05.wav",
+   "text": "Within a month, it had been downloaded one hundred and thirty million times. No mobile game had ever done that."
+  },
+  {
+   "id": "co06",
+   "start": 41.77,
+   "dur": 6.19,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co06.wav",
+   "text": "It made Nintendo, a company that did not even make it, worth twice as much in seven trading days."
+  },
+  {
+   "id": "co07",
+   "start": 49.41,
+   "dur": 4.09,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co07.wav",
+   "text": "And by the end of the summer, millions of people had already stopped playing."
+  },
+  {
+   "id": "co08",
+   "start": 54.8,
+   "dur": 3.8,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co08.wav",
+   "text": "Ten years later, it had made more than nine billion dollars."
+  },
+  {
+   "id": "co09",
+   "start": 60.15,
+   "dur": 3.275,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co09.wav",
+   "text": "This is the entire story of Pok\u00e9mon GO."
+  },
+  {
+   "id": "co10",
+   "start": 64.675,
+   "dur": 4.0,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/co10.wav",
+   "text": "And it starts with a man who wanted to put the whole world on a map."
+  },
+  {
+   "id": "p1_01",
+   "start": 77.375,
+   "dur": 5.94,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_01.wav",
+   "text": "His name is John Hanke. In 2001 he was working at a little company called Keyhole."
+  },
+  {
+   "id": "p1_01b",
+   "start": 84.615,
+   "dur": 9.68,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_01b.wav",
+   "text": "He had taken a long road to get there. He grew up in a small town in West Texas, a bored kid, he said later, who always wanted to see the wider world."
+  },
+  {
+   "id": "p1_01c",
+   "start": 94.595,
+   "dur": 7.05,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_01c.wav",
+   "text": "A neighbour gave him and his sister a pile of old magazines. They spent hours pulling out the maps and looking at the photos."
+  },
+  {
+   "id": "p1_01d",
+   "start": 101.945,
+   "dur": 7.86,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_01d.wav",
+   "text": "After university in Austin, he worked in the foreign service in Myanmar for a few years. Then he went to Berkeley, to study for an MBA."
+  },
+  {
+   "id": "p1_01e",
+   "start": 111.305,
+   "dur": 12.59,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_01e.wav",
+   "text": "There, he joined a start-up called Archetype Interactive. With its founder, Steve Sellers, he made Meridian 59, which Berkeley calls the first 3-D massively multiplayer online role-playing game."
+  },
+  {
+   "id": "p1_01f",
+   "start": 124.195,
+   "dur": 3.82,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_01f.wav",
+   "text": "They sold the company in 1996, on the day he graduated."
+  },
+  {
+   "id": "p1_02",
+   "start": 129.515,
+   "dur": 7.02,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_02.wav",
+   "text": "Keyhole stitched satellite photos together, so that you could spin the Earth on a computer screen and fly down to any street."
+  },
+  {
+   "id": "p1_02d",
+   "start": 138.035,
+   "dur": 2.15,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_02d.wav",
+   "text": "The company called it an earth browser."
+  },
+  {
+   "id": "p1_02b",
+   "start": 140.485,
+   "dur": 3.59,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_02b.wav",
+   "text": "Its investors included Sony, Nvidia and In-Q-Tel."
+  },
+  {
+   "id": "p1_02c",
+   "start": 145.575,
+   "dur": 10.05,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_02c.wav",
+   "text": "In 2003, during the invasion of Iraq, news channels used Keyhole's 3-D images to show viewers Baghdad from above. Suddenly, everyone knew the name."
+  },
+  {
+   "id": "p1_03",
+   "start": 157.075,
+   "dur": 2.22,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_03.wav",
+   "text": "In 2004, Google bought it."
+  },
+  {
+   "id": "p1_03b",
+   "start": 160.595,
+   "dur": 2.86,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_03b.wav",
+   "text": "The price was thirty-five million dollars."
+  },
+  {
+   "id": "p1_04",
+   "start": 164.905,
+   "dur": 3.47,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_04.wav",
+   "text": "Keyhole's 3-D picture of the planet became Google Earth."
+  },
+  {
+   "id": "p1_05",
+   "start": 169.675,
+   "dur": 6.81,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_05.wav",
+   "text": "Hanke stayed, and rose to run Google's whole map division. Google Maps. Google Earth. Street View."
+  },
+  {
+   "id": "p1_05b",
+   "start": 177.985,
+   "dur": 4.12,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_05b.wav",
+   "text": "By 2010, he was in charge of a division of about two thousand people."
+  },
+  {
+   "id": "p1_06",
+   "start": 183.555,
+   "dur": 6.78,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_06.wav",
+   "text": "He had helped photograph almost every road on the planet. And he started to wonder what else a map could be for."
+  },
+  {
+   "id": "p1_07",
+   "start": 191.635,
+   "dur": 6.43,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_07.wav",
+   "text": "In 2010 he had an idea. What if a map could get people off the sofa, and out into the world?"
+  },
+  {
+   "id": "p1_07b",
+   "start": 199.565,
+   "dur": 6.83,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_07b.wav",
+   "text": "I saw an opportunity to use technology to help people get out into the real world, he said. People were hungry for that."
+  },
+  {
+   "id": "p1_07c",
+   "start": 207.695,
+   "dur": 6.87,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_07c.wav",
+   "text": "There was a personal reason, too. His son was in eighth grade and getting deep into games, and Hanke said he was torn."
+  },
+  {
+   "id": "p1_07d",
+   "start": 215.865,
+   "dur": 8.484,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_07d.wav",
+   "text": "I wanted to build applications that would deepen people's involvement in their town or community, he said, to encourage people to actually meet up in the real world."
+  },
+  {
+   "id": "p1_08",
+   "start": 225.649,
+   "dur": 8.02,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_08.wav",
+   "text": "He was ready to leave and start a company of his own. Larry Page, Google's co-founder, talked him into building it inside Google instead."
+  },
+  {
+   "id": "p1_09",
+   "start": 234.969,
+   "dur": 7.63,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_09.wav",
+   "text": "In October 2010, Hanke left the map division and started a small internal start-up. He called it Niantic Labs."
+  },
+  {
+   "id": "p1_10",
+   "start": 244.099,
+   "dur": 9.12,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_10.wav",
+   "text": "The name came from a ship. The Niantic was a whaling ship that sailed into San Francisco during the Gold Rush, and was dragged ashore and turned into a building."
+  },
+  {
+   "id": "p1_11",
+   "start": 253.519,
+   "dur": 3.83,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_11.wav",
+   "text": "Long after, its remains were found buried under the streets of the city."
+  },
+  {
+   "id": "p1_12",
+   "start": 258.849,
+   "dur": 3.92,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_12.wav",
+   "text": "There is a lot of cool stuff beneath the surface of things, Hanke said."
+  },
+  {
+   "id": "p1_13",
+   "start": 264.119,
+   "dur": 9.8,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_13.wav",
+   "text": "In 2012, the team released its first app, Field Trip. Walk near something interesting, a historic building or a good restaurant, and your phone would tell you about it."
+  },
+  {
+   "id": "p1_13b",
+   "start": 274.219,
+   "dur": 3.48,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_13b.wav",
+   "text": "You did not have to search for anything. You just had to walk."
+  },
+  {
+   "id": "p1_14",
+   "start": 279.149,
+   "dur": 5.02,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_14.wav",
+   "text": "It was not a hit. But it proved to the team that real places could hold people's attention."
+  },
+  {
+   "id": "p1_14b",
+   "start": 284.469,
+   "dur": 3.01,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_14b.wav",
+   "text": "Field Trip itself kept going until 2019."
+  },
+  {
+   "id": "p1_15",
+   "start": 287.779,
+   "dur": 3.198,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p1_15.wav",
+   "text": "The next step was to turn those places into a game."
+  }
+ ]
+}

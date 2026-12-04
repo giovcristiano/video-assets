@@ -1,0 +1,1705 @@
+{
+ "total": 234.606,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 7,
+    "title": "The Long Way Back",
+    "q": "Can a game that the world gave up on come back?",
+    "photo": "gplex1",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "rebuild",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.205,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 2.81,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.205,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 102,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 5.61,
+   "cues": {
+    "L_p7_01": 0.3,
+    "E_p7_01": 4.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ],
+    [
+     "paper",
+     10.01
+    ]
+   ]
+  },
+  {
+   "name": "monthly",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 65,
+      "suf": "million",
+      "runAt": [
+       "s",
+       -0.7
+      ],
+      "dur": 1.3,
+      "label": "players a month, April 2017",
+      "at": 0
+     }
+    ],
+    "seed": 103,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 13.01,
+   "dur": 8.99,
+   "cues": {
+    "s": 4.41,
+    "L_p7_01b": 0.35,
+    "E_p7_01b": 7.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01b"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.01
+    ],
+    [
+     "roll",
+     16.72,
+     18.02
+    ],
+    [
+     "land",
+     18.02
+    ]
+   ]
+  },
+  {
+   "name": "raids",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_raid",
+      "fill": 20,
+      "fillAt": [
+       "t",
+       -0.3
+      ],
+      "dur": 2.4,
+      "timer": "3:00",
+      "label": "Raids, June 2017",
+      "sub": "A set place, at a set time",
+      "labelAt": [
+       "j",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 104,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 22.0,
+   "dur": 17.54,
+   "cues": {
+    "j": 0.59,
+    "t": 8.12,
+    "f": 10.69,
+    "L_p7_02": 0.35,
+    "E_p7_02": 10.32,
+    "L_p7_03": 10.62,
+    "E_p7_03": 16.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02",
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.0
+    ],
+    [
+     "ticks",
+     29.82,
+     10,
+     0.24
+    ]
+   ]
+  },
+  {
+   "name": "cday",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "Community Day, January 2018",
+      "lit": [
+       {
+        "n": [
+         "United States of America",
+         "Canada",
+         "Mexico",
+         "Brazil",
+         "United Kingdom",
+         "Germany",
+         "France",
+         "Spain",
+         "Italy",
+         "Japan",
+         "Australia",
+         "India",
+         "Indonesia",
+         "South Africa",
+         "Russia",
+         "Argentina",
+         "Chile",
+         "Sweden",
+         "Norway",
+         "Poland",
+         "Turkey",
+         "Egypt",
+         "Philippines",
+         "New Zealand"
+        ],
+        "at": [
+         "e",
+         -0.3
+        ]
+       }
+      ],
+      "label": "One afternoon, everywhere at once",
+      "labelAt": [
+       "e",
+       0.3
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 39.54,
+   "dur": 9.4,
+   "cues": {
+    "j": 0.54,
+    "e": 6.26,
+    "L_p7_04": 0.35,
+    "E_p7_04": 8.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     39.54
+    ]
+   ]
+  },
+  {
+   "name": "lincoln",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 27,
+      "label": "GO Fest, Lincoln Park, Chicago",
+      "sub": "July 2018",
+      "labelAt": [
+       "j",
+       0
+      ],
+      "walk": {
+       "pts": [
+        [
+         500,
+         1000
+        ],
+        [
+         800,
+         820
+        ],
+        [
+         1100,
+         900
+        ],
+        [
+         1400,
+         760
+        ],
+        [
+         1700,
+         820
+        ],
+        [
+         1950,
+         640
+        ]
+       ],
+       "at": [
+        "w",
+        -0.3
+       ],
+       "dur": 3
+      },
+      "crowd": {
+       "at": [
+        "h",
+        -0.2
+       ],
+       "n": 180,
+       "dur": 2.6,
+       "spread": 300,
+       "count": {
+        "to": 21000,
+        "label": "players in the park",
+        "at": [
+         "t",
+         -0.6
+        ]
+       }
+      },
+      "at": 0
+     }
+    ],
+    "seed": 106,
+    "flat": true
+   },
+   "start": 48.94,
+   "dur": 19.004,
+   "cues": {
+    "j": 0.5,
+    "w": 5.55,
+    "h": 7.57,
+    "t": 9.994,
+    "c": 14.874,
+    "L_p7_04b": 0.35,
+    "E_p7_04b": 9.614,
+    "L_p7_04c": 9.914,
+    "E_p7_04c": 17.854
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04b",
+    "p7_04c"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.94
+    ],
+    [
+     "swell",
+     56.31
+    ],
+    [
+     "roll",
+     58.334,
+     59.934
+    ],
+    [
+     "land",
+     59.934
+    ]
+   ]
+  },
+  {
+   "name": "sixkm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 6,
+      "suf": " km+",
+      "runAt": [
+       "s",
+       -0.7
+      ],
+      "dur": 1.2,
+      "label": "walked by each player in the park, on average",
+      "sub": "And 350 Pok\u00e9mon caught each. About 180,000 played across the city",
+      "at": 0
+     }
+    ],
+    "seed": 107,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 67.944,
+   "dur": 7.67,
+   "cues": {
+    "s": 2.98,
+    "t": 4.61,
+    "L_p7_04d": 0.35,
+    "E_p7_04d": 6.52
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04d"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.944
+    ],
+    [
+     "roll",
+     70.224,
+     71.424
+    ],
+    [
+     "land",
+     71.424
+    ]
+   ]
+  },
+  {
+   "name": "research",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 17,
+      "pins": [
+       {
+        "x": 880,
+        "y": 700,
+        "at": [
+         "t",
+         0
+        ]
+       },
+       {
+        "x": 1420,
+        "y": 860,
+        "at": [
+         "t",
+         0.4
+        ]
+       }
+      ],
+      "walk": {
+       "pts": [
+        [
+         700,
+         1100
+        ],
+        [
+         880,
+         700
+        ],
+        [
+         1420,
+         860
+        ],
+        [
+         1620,
+         640
+        ]
+       ],
+       "at": [
+        "s",
+        -0.4
+       ],
+       "dur": 2.6
+      },
+      "gyms": [
+       {
+        "x": 1620,
+        "y": 640,
+        "at": [
+         "r",
+         -0.2
+        ],
+        "c": "#ffc83d"
+       }
+      ],
+      "label": "Research",
+      "sub": "Tasks and a story, leading to something rare",
+      "labelAt": [
+       "t",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 108,
+    "flat": true
+   },
+   "start": 75.614,
+   "dur": 7.345,
+   "cues": {
+    "t": 1.92,
+    "s": 3.25,
+    "r": 5.0,
+    "L_p7_05": 0.35,
+    "E_p7_05": 6.195
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     75.614
+    ],
+    [
+     "pop",
+     77.534
+    ],
+    [
+     "pop",
+     77.934
+    ],
+    [
+     "pop",
+     80.414
+    ]
+   ]
+  },
+  {
+   "name": "trade",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 23,
+      "nodes": [
+       {
+        "x": 950,
+        "y": 820,
+        "f": "b",
+        "at": [
+         "f",
+         -0.2
+        ]
+       },
+       {
+        "x": 1450,
+        "y": 820,
+        "f": "g",
+        "at": [
+         "f",
+         0.1
+        ]
+       }
+      ],
+      "links": [
+       {
+        "n": [
+         0,
+         1
+        ],
+        "at": [
+         "t",
+         -0.1
+        ],
+        "f": "b"
+       }
+      ],
+      "label": "Friends and trading",
+      "sub": "Summer 2018",
+      "labelAt": [
+       "f",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 82.959,
+   "dur": 8.37,
+   "cues": {
+    "f": 5.52,
+    "t": 6.59,
+    "L_p7_06": 0.35,
+    "E_p7_06": 7.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     82.959
+    ],
+    [
+     "pop",
+     88.279
+    ],
+    [
+     "pop",
+     88.579
+    ],
+    [
+     "whoosh1",
+     89.349
+    ]
+   ]
+  },
+  {
+   "name": "meltan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Meltan, September 2018",
+      "sub": "Linked to the new games on Nintendo Switch",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.9716666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 3.57,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.9716666666666667,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 7.14,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.9716666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 110,
+    "flat": true
+   },
+   "start": 91.329,
+   "dur": 10.715,
+   "cues": {
+    "L_p7_06b": 0.3,
+    "E_p7_06b": 9.765
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06b"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.329
+    ],
+    [
+     "paper",
+     94.699
+    ],
+    [
+     "paper",
+     98.269
+    ]
+   ]
+  },
+  {
+   "name": "active",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "label": "May 2018",
+      "sub": "Most active players since summer 2016",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.815,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 102.044,
+   "dur": 5.415,
+   "cues": {
+    "L_p7_07": 0.3,
+    "E_p7_07": 4.465
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     102.044
+    ]
+   ]
+  },
+  {
+   "name": "money",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 9,
+      "tilt": 50,
+      "title": "Player spending, Sensor Tower",
+      "towers": [
+       {
+        "x": 800,
+        "y": 900,
+        "v": 83.2,
+        "txt": "$832M",
+        "label": "2016",
+        "at": [
+         "e",
+         -0.2
+        ]
+       },
+       {
+        "x": 1050,
+        "y": 900,
+        "v": 58.9,
+        "txt": "$589M",
+        "label": "2017",
+        "at": [
+         "f",
+         -0.2
+        ]
+       },
+       {
+        "x": 1300,
+        "y": 900,
+        "v": 81.6,
+        "txt": "$816M",
+        "label": "2018",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "x": 1550,
+        "y": 900,
+        "v": 89.4,
+        "txt": "$894M",
+        "label": "2019",
+        "at": [
+         "n",
+         -0.2
+        ],
+        "hot": true
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 112,
+    "flat": true
+   },
+   "start": 107.459,
+   "dur": 24.07,
+   "cues": {
+    "e": 2.59,
+    "f": 7.62,
+    "s": 12.535,
+    "n": 15.67,
+    "L_p7_08": 0.35,
+    "E_p7_08": 7.29,
+    "L_p7_09": 7.59,
+    "E_p7_09": 11.725,
+    "L_p7_10": 12.025,
+    "E_p7_10": 15.11,
+    "L_p7_11": 15.41,
+    "E_p7_11": 22.92
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08",
+    "p7_09",
+    "p7_10",
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     107.459
+    ],
+    [
+     "pop",
+     109.849
+    ],
+    [
+     "pop",
+     114.879
+    ],
+    [
+     "pop",
+     119.794
+    ],
+    [
+     "pop",
+     122.929
+    ]
+   ]
+  },
+  {
+   "name": "series_c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 245,
+      "suf": "million",
+      "runAt": [
+       "t",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "raised by Niantic, January 2019",
+      "sub": "On top of $200 million in 2017. Worth almost $4 billion",
+      "at": 0
+     }
+    ],
+    "seed": 113,
+    "flat": true,
+    "bg": {
+     "src": "sfbay",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 131.529,
+   "dur": 13.94,
+   "cues": {
+    "t": 4.81,
+    "f": 11.56,
+    "L_p7_11b": 0.35,
+    "E_p7_11b": 12.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11b"
+   ],
+   "snd": [
+    [
+     "ui",
+     131.529
+    ],
+    [
+     "roll",
+     135.639,
+     137.039
+    ],
+    [
+     "land",
+     137.039
+    ]
+   ]
+  },
+  {
+   "name": "ipo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "\"Something that's out there as a\npossible future spot for us.\"",
+        "at": [
+         "g",
+         -0.2
+        ],
+        "type": 2.2
+       }
+      ],
+      "name": "John Hanke",
+      "role": "January 2019, on going public",
+      "photo": "hanke2",
+      "px": 50,
+      "py": 30,
+      "at": 0
+     }
+    ],
+    "seed": 114,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 145.469,
+   "dur": 14.94,
+   "cues": {
+    "g": 4.59,
+    "L_p7_11f": 0.35,
+    "E_p7_11f": 9.59,
+    "L_p7_11j": 9.89,
+    "E_p7_11j": 13.94
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11f",
+    "p7_11j"
+   ],
+   "snd": [
+    [
+     "ui",
+     145.469
+    ],
+    [
+     "type",
+     149.859,
+     2.2,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "fest19",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "GO Fest and summer events, 2019",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "pins": [
+       {
+        "p": "chicago",
+        "l": "Chicago",
+        "at": [
+         "t",
+         0.2
+        ]
+       },
+       {
+        "p": "dortmund",
+        "l": "Dortmund 85,000+",
+        "at": [
+         "d",
+         0
+        ],
+        "dy": 20
+       },
+       {
+        "p": "yokohama",
+        "l": "Yokohama 150,000+",
+        "at": [
+         "y",
+         0
+        ],
+        "dx": -150,
+        "dy": -80
+       },
+       {
+        "p": "taipei",
+        "l": "New Taipei City",
+        "at": [
+         "n",
+         0
+        ],
+        "dx": -310,
+        "dy": 44,
+        "c": "#ff5a5f"
+       }
+      ],
+      "count": {
+       "to": 327000,
+       "label": "players in New Taipei City, one weekend",
+       "at": [
+        "n",
+        0.6
+       ]
+      },
+      "label": "4.5 million km walked",
+      "labelAt": [
+       "k",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 160.409,
+   "dur": 21.68,
+   "cues": {
+    "t": 2.07,
+    "d": 5.62,
+    "y": 8.94,
+    "n": 12.39,
+    "k": 18.19,
+    "L_p7_11c": 0.35,
+    "E_p7_11c": 10.46,
+    "L_p7_11d": 10.76,
+    "E_p7_11d": 20.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11c",
+    "p7_11d"
+   ],
+   "snd": [
+    [
+     "ui",
+     160.409
+    ],
+    [
+     "pop",
+     162.679
+    ],
+    [
+     "pop",
+     166.029
+    ],
+    [
+     "pop",
+     169.349
+    ],
+    [
+     "pop",
+     172.799
+    ],
+    [
+     "roll",
+     173.399,
+     174.799
+    ],
+    [
+     "land",
+     174.799
+    ]
+   ]
+  },
+  {
+   "name": "safari",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_world",
+      "title": "Safari Zones, 2019",
+      "lit": [
+       {
+        "n": [
+         "Brazil"
+        ],
+        "at": [
+         "p",
+         0
+        ]
+       },
+       {
+        "n": [
+         "Canada"
+        ],
+        "at": [
+         "m",
+         0
+        ]
+       }
+      ],
+      "pins": [
+       {
+        "p": "portoalegre",
+        "l": "Porto Alegre",
+        "at": [
+         "p",
+         0.2
+        ]
+       },
+       {
+        "p": "sentosa",
+        "l": "Sentosa, Singapore",
+        "at": [
+         "s",
+         0
+        ],
+        "dx": -380
+       },
+       {
+        "p": "montreal",
+        "l": "Montreal",
+        "at": [
+         "m",
+         0
+        ],
+        "dy": -70
+       }
+      ],
+      "count": {
+       "to": 39000,
+       "suf": "+",
+       "label": "players in Montreal",
+       "at": [
+        "t",
+        -0.6
+       ]
+      },
+      "label": "166,000 km walked in Montreal",
+      "labelAt": [
+       "h",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 116,
+    "flat": true
+   },
+   "start": 182.089,
+   "dur": 15.14,
+   "cues": {
+    "p": 1.91,
+    "s": 5.74,
+    "m": 7.68,
+    "t": 9.05,
+    "h": 11.18,
+    "L_p7_11i": 0.35,
+    "E_p7_11i": 13.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11i"
+   ],
+   "snd": [
+    [
+     "ui",
+     182.089
+    ],
+    [
+     "pop",
+     184.199
+    ],
+    [
+     "pop",
+     187.829
+    ],
+    [
+     "pop",
+     189.769
+    ],
+    [
+     "roll",
+     190.539,
+     191.939
+    ],
+    [
+     "land",
+     191.939
+    ]
+   ]
+  },
+  {
+   "name": "rocket",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_phone",
+      "mode": "notif",
+      "src": "gplex1",
+      "label": "Team GO Rocket",
+      "sub": "2019",
+      "labelAt": [
+       "v",
+       0
+      ],
+      "items": [
+       {
+        "app": "NEW YORK SUBWAY",
+        "t": "Team GO Rocket ads",
+        "at": [
+         "s",
+         -0.1
+        ]
+       },
+       {
+        "app": "POK\u00c9MON GO",
+        "t": "Team GO Rocket arrives",
+        "s": "In the game itself",
+        "at": [
+         "s",
+         1.6
+        ]
+       }
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 117,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 197.229,
+   "dur": 8.51,
+   "cues": {
+    "v": 1.15,
+    "s": 3.93,
+    "L_p7_11e": 0.35,
+    "E_p7_11e": 7.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11e"
+   ],
+   "snd": [
+    [
+     "ui",
+     197.229
+    ],
+    [
+     "msg",
+     201.059
+    ],
+    [
+     "msg",
+     202.759
+    ]
+   ]
+  },
+  {
+   "name": "league",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 28,
+      "me": {
+       "x": 900,
+       "y": 1000,
+       "at": [
+        "b",
+        0
+       ]
+      },
+      "label": "GO Battle League",
+      "sub": "Announced October 2019",
+      "labelAt": [
+       "b",
+       -0.1
+      ],
+      "walk": {
+       "pts": [
+        [
+         900,
+         1000
+        ],
+        [
+         900,
+         760
+        ],
+        [
+         1300,
+         760
+        ],
+        [
+         1300,
+         560
+        ],
+        [
+         1700,
+         560
+        ]
+       ],
+       "at": [
+        "w",
+        -0.4
+       ],
+       "dur": 3
+      },
+      "at": 0
+     }
+    ],
+    "seed": 118,
+    "flat": true
+   },
+   "start": 205.739,
+   "dur": 16.628,
+   "cues": {
+    "o": 0.52,
+    "b": 3.31,
+    "w": 8.19,
+    "e": 11.86,
+    "L_p7_11g": 0.35,
+    "E_p7_11g": 9.07,
+    "L_p7_11h": 9.37,
+    "E_p7_11h": 15.478
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11g",
+    "p7_11h"
+   ],
+   "snd": [
+    [
+     "ui",
+     205.739
+    ]
+   ]
+  },
+  {
+   "name": "threebn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "pfx": "$",
+      "to": 3,
+      "suf": "billion",
+      "runAt": [
+       "t",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "made by the end of 2019",
+      "sub": "Sensor Tower",
+      "at": 0
+     }
+    ],
+    "seed": 119,
+    "flat": true,
+    "bg": {
+     "src": "gplex1",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 222.367,
+   "dur": 6.585,
+   "cues": {
+    "t": 3.29,
+    "L_p7_12": 0.35,
+    "E_p7_12": 5.435
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     222.367
+    ],
+    [
+     "roll",
+     224.957,
+     226.357
+    ],
+    [
+     "land",
+     226.357
+    ]
+   ]
+  },
+  {
+   "name": "home",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gplex1",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.7540000000000004,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 120,
+    "flat": true
+   },
+   "start": 228.952,
+   "dur": 5.354,
+   "cues": {
+    "L_p7_13": 0.3,
+    "E_p7_13": 4.454
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     228.952
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.7,
+   "dur": 4.36,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_01.wav",
+   "text": "But underneath the headlines, Niantic was quietly rebuilding the game."
+  },
+  {
+   "id": "p7_01b",
+   "start": 13.36,
+   "dur": 7.49,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_01b.wav",
+   "text": "And the game had not really died. In April 2017, about sixty-five million people a month were still playing it."
+  },
+  {
+   "id": "p7_02",
+   "start": 22.35,
+   "dur": 9.97,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_02.wav",
+   "text": "In June 2017, gyms were rebuilt, and raids arrived. A powerful boss would appear at a gym, on a timer. Up to twenty players could fight it together."
+  },
+  {
+   "id": "p7_03",
+   "start": 32.62,
+   "dur": 5.77,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_03.wav",
+   "text": "For the first time, you had a reason to meet other players, at a set place, at a set time."
+  },
+  {
+   "id": "p7_04",
+   "start": 39.89,
+   "dur": 7.9,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_04.wav",
+   "text": "In January 2018 came the first Community Day. One Pok\u00e9mon, one afternoon, everywhere in the world at once."
+  },
+  {
+   "id": "p7_04b",
+   "start": 49.29,
+   "dur": 9.264,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_04b.wav",
+   "text": "In July 2018, GO Fest went back to Chicago. This time it was spread along a walking path through Lincoln Park, with half of the players starting at each end."
+  },
+  {
+   "id": "p7_04c",
+   "start": 58.854,
+   "dur": 7.94,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_04c.wav",
+   "text": "Twenty-one thousand players came to the park, and about a hundred and eighty thousand played across the city. This time, it worked."
+  },
+  {
+   "id": "p7_04d",
+   "start": 68.294,
+   "dur": 6.17,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_04d.wav",
+   "text": "On average, each player at the park walked more than six kilometres, and caught three hundred and fifty Pok\u00e9mon."
+  },
+  {
+   "id": "p7_05",
+   "start": 75.964,
+   "dur": 5.845,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_05.wav",
+   "text": "Then came research. Tasks to complete, and a story to follow, that led to a rare Pok\u00e9mon."
+  },
+  {
+   "id": "p7_06",
+   "start": 83.309,
+   "dur": 6.87,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_06.wav",
+   "text": "And in the summer of 2018, the two things players had asked for since day one. Friends, and trading."
+  },
+  {
+   "id": "p7_06b",
+   "start": 91.629,
+   "dur": 9.465,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_06b.wav",
+   "text": "In September, a new Pok\u00e9mon called Meltan appeared in the game, a mystery that linked Pok\u00e9mon GO to the new Pok\u00e9mon games on the Nintendo Switch."
+  },
+  {
+   "id": "p7_07",
+   "start": 102.344,
+   "dur": 4.165,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_07.wav",
+   "text": "That May, the game had its most active players since the summer of 2016."
+  },
+  {
+   "id": "p7_08",
+   "start": 107.809,
+   "dur": 6.94,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_08.wav",
+   "text": "The money followed. Players spent eight hundred and thirty-two million dollars in 2016, according to Sensor Tower."
+  },
+  {
+   "id": "p7_09",
+   "start": 115.049,
+   "dur": 4.135,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Five hundred and eighty-nine million in 2017, the year of the crash."
+  },
+  {
+   "id": "p7_10",
+   "start": 119.484,
+   "dur": 3.085,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_10.wav",
+   "text": "About eight hundred and sixteen million in 2018."
+  },
+  {
+   "id": "p7_11",
+   "start": 122.869,
+   "dur": 7.51,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11.wav",
+   "text": "And eight hundred and ninety-four million in 2019. Three years after launch, it was having its best year ever."
+  },
+  {
+   "id": "p7_11b",
+   "start": 131.879,
+   "dur": 12.44,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11b.wav",
+   "text": "Investors noticed. In January 2019, Niantic raised two hundred and forty-five million dollars, on top of two hundred million in 2017. It was now worth almost four billion."
+  },
+  {
+   "id": "p7_11f",
+   "start": 145.819,
+   "dur": 9.24,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11f.wav",
+   "text": "By then, Pok\u00e9mon GO had brought in more than two billion dollars. Going public, Hanke said, was something that's out there as a possible future spot for us."
+  },
+  {
+   "id": "p7_11j",
+   "start": 155.359,
+   "dur": 4.05,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11j.wav",
+   "text": "And 2018, he said, had been a bigger year than 2017."
+  },
+  {
+   "id": "p7_11c",
+   "start": 160.759,
+   "dur": 10.11,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11c.wav",
+   "text": "That summer, GO Fest went to three cities. More than eighty-five thousand players came to Dortmund, in Germany, and more than a hundred and fifty thousand to Yokohama, in Japan."
+  },
+  {
+   "id": "p7_11d",
+   "start": 171.169,
+   "dur": 9.77,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11d.wav",
+   "text": "In Taiwan, a weekend in New Taipei City drew more than three hundred and twenty-seven thousand players. Together, they walked four and a half million kilometres."
+  },
+  {
+   "id": "p7_11i",
+   "start": 182.439,
+   "dur": 13.64,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11i.wav",
+   "text": "Safari Zones took the game to Porto Alegre in Brazil, its first event in Latin America, to Sentosa in Singapore, and to Montreal, where more than thirty-nine thousand players walked a hundred and sixty-six thousand kilometres."
+  },
+  {
+   "id": "p7_11e",
+   "start": 197.579,
+   "dur": 7.01,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11e.wav",
+   "text": "And the game got villains of its own. Team GO Rocket took over subway adverts in New York, and then the game itself."
+  },
+  {
+   "id": "p7_11g",
+   "start": 206.089,
+   "dur": 8.72,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11g.wav",
+   "text": "In October 2019, Niantic announced the GO Battle League, where players could battle opponents from around the globe. To earn entry, you had to walk."
+  },
+  {
+   "id": "p7_11h",
+   "start": 215.109,
+   "dur": 6.108,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_11h.wav",
+   "text": "By the end of 2019, it was having its best year ever. And then, everything changed."
+  },
+  {
+   "id": "p7_12",
+   "start": 222.717,
+   "dur": 5.085,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_12.wav",
+   "text": "The game that the world had given up on had made more than three billion dollars."
+  },
+  {
+   "id": "p7_13",
+   "start": 229.252,
+   "dur": 4.154,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p7_13.wav",
+   "text": "Then, at the start of 2020, the world was told to stay at home."
+  }
+ ]
+}

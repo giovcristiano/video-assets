@@ -1,0 +1,1017 @@
+{
+ "total": 105.761,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 2,
+    "title": "Portals",
+    "q": "What if the whole world were a game board?",
+    "photo": "sfbay",
+    "all": [
+     "Beneath the Surface",
+     "Portals",
+     "April Fools",
+     "Leaving Google",
+     "July",
+     "Gone",
+     "The Long Way Back",
+     "Stay Home",
+     "Ten Years"
+    ],
+    "years": [
+     "2001 to 2012",
+     "2012 to 2014",
+     "2014 to 2015",
+     "2015 to 2016",
+     "2016",
+     "2016 to 2017",
+     "2017 to 2019",
+     "2020 to 2024",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "ingress",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 7,
+      "nodes": [
+       {
+        "x": 900,
+        "y": 700,
+        "f": "n",
+        "at": [
+         "n",
+         0
+        ]
+       },
+       {
+        "x": 1450,
+        "y": 760,
+        "f": "n",
+        "at": [
+         "n",
+         0.4
+        ]
+       },
+       {
+        "x": 1150,
+        "y": 1100,
+        "f": "n",
+        "at": [
+         "n",
+         0.8
+        ]
+       }
+      ],
+      "label": "Ingress",
+      "sub": "November 2012, Android, invitation only",
+      "labelAt": [
+       "i",
+       -0.1
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 32,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 11.52,
+   "cues": {
+    "n": 0.49,
+    "i": 9.44,
+    "L_p2_01": 0.35,
+    "E_p2_01": 8.17,
+    "L_p2_02": 8.47,
+    "E_p2_02": 10.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "pop",
+     7.89
+    ],
+    [
+     "pop",
+     8.29
+    ],
+    [
+     "pop",
+     8.69
+    ]
+   ]
+  },
+  {
+   "name": "sides",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 8,
+      "title": "Two sides",
+      "nodes": [
+       {
+        "x": 800,
+        "y": 650,
+        "f": "g",
+        "at": [
+         "e",
+         0
+        ]
+       },
+       {
+        "x": 1000,
+        "y": 1000,
+        "f": "g",
+        "at": [
+         "e",
+         0.3
+        ]
+       },
+       {
+        "x": 1500,
+        "y": 650,
+        "f": "b",
+        "at": [
+         "r",
+         0
+        ]
+       },
+       {
+        "x": 1650,
+        "y": 1000,
+        "f": "b",
+        "at": [
+         "r",
+         0.3
+        ]
+       }
+      ],
+      "links": [
+       {
+        "n": [
+         0,
+         1
+        ],
+        "at": [
+         "e",
+         0.6
+        ]
+       },
+       {
+        "n": [
+         2,
+         3
+        ],
+        "at": [
+         "r",
+         0.6
+        ]
+       }
+      ],
+      "label": "Enlightened and Resistance",
+      "labelAt": [
+       "r",
+       0.4
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 18.92,
+   "dur": 8.1,
+   "cues": {
+    "e": 2.51,
+    "r": 3.4,
+    "L_p2_03": 0.35,
+    "E_p2_03": 6.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     18.92
+    ],
+    [
+     "pop",
+     21.43
+    ],
+    [
+     "pop",
+     21.73
+    ],
+    [
+     "pop",
+     22.32
+    ],
+    [
+     "pop",
+     22.62
+    ],
+    [
+     "whoosh1",
+     21.93
+    ],
+    [
+     "whoosh1",
+     22.82
+    ]
+   ]
+  },
+  {
+   "name": "portals",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "plaque",
+      "at": 0.0,
+      "credit": "",
+      "label": "Real landmarks became portals",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.42,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 27.02,
+   "dur": 7.02,
+   "cues": {
+    "L_p2_04": 0.3,
+    "E_p2_04": 6.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     27.02
+    ]
+   ]
+  },
+  {
+   "name": "walkto",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 9,
+      "nodes": [
+       {
+        "x": 880,
+        "y": 700,
+        "f": "g",
+        "at": [
+         "p",
+         0.4
+        ]
+       },
+       {
+        "x": 1500,
+        "y": 760,
+        "f": "g",
+        "at": [
+         "l",
+         -0.1
+        ]
+       },
+       {
+        "x": 1150,
+        "y": 1120,
+        "f": "g",
+        "at": [
+         "l",
+         0.3
+        ]
+       }
+      ],
+      "links": [
+       {
+        "n": [
+         0,
+         1
+        ],
+        "at": [
+         "l",
+         0.5
+        ]
+       },
+       {
+        "n": [
+         1,
+         2
+        ],
+        "at": [
+         "l",
+         0.9
+        ]
+       },
+       {
+        "n": [
+         2,
+         0
+        ],
+        "at": [
+         "l",
+         1.3
+        ]
+       }
+      ],
+      "fields": [
+       {
+        "n": [
+         0,
+         1,
+         2
+        ],
+        "at": [
+         "y",
+         -0.2
+        ]
+       }
+      ],
+      "walk": {
+       "pts": [
+        [
+         600,
+         1200
+        ],
+        [
+         600,
+         700
+        ],
+        [
+         880,
+         700
+        ]
+       ],
+       "at": [
+        "p",
+        -0.6
+       ],
+       "dur": 1.4
+      },
+      "at": 0
+     }
+    ],
+    "seed": 35,
+    "flat": true
+   },
+   "start": 34.04,
+   "dur": 8.44,
+   "cues": {
+    "p": 1.87,
+    "l": 3.52,
+    "y": 6.23,
+    "L_p2_05": 0.35,
+    "E_p2_05": 3.19,
+    "L_p2_06": 3.49,
+    "E_p2_06": 7.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05",
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.04
+    ],
+    [
+     "pop",
+     36.31
+    ],
+    [
+     "pop",
+     37.46
+    ],
+    [
+     "pop",
+     37.86
+    ],
+    [
+     "whoosh1",
+     37.96
+    ],
+    [
+     "whoosh1",
+     38.36
+    ],
+    [
+     "whoosh1",
+     38.76
+    ],
+    [
+     "shimmer",
+     40.07
+    ]
+   ]
+  },
+  {
+   "name": "warcraft",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_quote",
+      "lines": [
+       {
+        "t": "Something like World of Warcraft,\nplayed out in the real world.",
+        "at": 0.4,
+        "type": 2.2
+       },
+       {
+        "t": "\"I was thinking exactly about Meridian 59.\"",
+        "at": [
+         "m",
+         -1.6
+        ],
+        "type": 1.6
+       },
+       {
+        "t": "\"It gives people an excuse to meet other real people.\"",
+        "at": [
+         "e",
+         0
+        ],
+        "type": 2.0
+       }
+      ],
+      "name": "John Hanke",
+      "role": "describing Ingress",
+      "photo": "hanke1",
+      "px": 50,
+      "py": 28,
+      "at": 0
+     }
+    ],
+    "seed": 36,
+    "flat": true,
+    "bg": {
+     "src": "plaque",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 42.48,
+   "dur": 18.333,
+   "cues": {
+    "m": 11.46,
+    "e": 14.0,
+    "L_p2_07": 0.35,
+    "E_p2_07": 4.79,
+    "L_p2_07b": 5.09,
+    "E_p2_07b": 12.96,
+    "L_p2_07c": 13.26,
+    "E_p2_07c": 17.333
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07",
+    "p2_07b",
+    "p2_07c"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.48
+    ],
+    [
+     "type",
+     42.88,
+     2.2,
+     14
+    ],
+    [
+     "type",
+     52.34,
+     1.6,
+     14
+    ],
+    [
+     "type",
+     56.48,
+     2.0,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "team35",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 35,
+      "runAt": [
+       "t",
+       -0.6
+      ],
+      "dur": 1.2,
+      "label": "people at Niantic",
+      "steps": false,
+      "at": 0
+     }
+    ],
+    "seed": 37,
+    "flat": true,
+    "bg": {
+     "src": "gplex2",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 60.813,
+   "dur": 4.17,
+   "cues": {
+    "t": 1.31,
+    "L_p2_08": 0.35,
+    "E_p2_08": 3.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     60.813
+    ],
+    [
+     "roll",
+     61.523,
+     62.723
+    ],
+    [
+     "land",
+     62.723
+    ]
+   ]
+  },
+  {
+   "name": "drew",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_map",
+      "seed": 10,
+      "night": true,
+      "zoom": [
+       1.1,
+       0.9
+      ],
+      "nodes": [
+       {
+        "x": 820,
+        "y": 650,
+        "f": "n",
+        "at": [
+         "s",
+         0.0
+        ]
+       },
+       {
+        "x": 1350,
+        "y": 600,
+        "f": "n",
+        "at": [
+         "s",
+         0.15
+        ]
+       },
+       {
+        "x": 1650,
+        "y": 900,
+        "f": "n",
+        "at": [
+         "s",
+         0.3
+        ]
+       },
+       {
+        "x": 1000,
+        "y": 1050,
+        "f": "n",
+        "at": [
+         "s",
+         0.44999999999999996
+        ]
+       },
+       {
+        "x": 1250,
+        "y": 900,
+        "f": "n",
+        "at": [
+         "s",
+         0.6
+        ]
+       },
+       {
+        "x": 700,
+        "y": 900,
+        "f": "n",
+        "at": [
+         "s",
+         0.75
+        ]
+       },
+       {
+        "x": 1550,
+        "y": 1150,
+        "f": "n",
+        "at": [
+         "s",
+         0.8999999999999999
+        ]
+       },
+       {
+        "x": 1150,
+        "y": 700,
+        "f": "n",
+        "at": [
+         "s",
+         1.05
+        ]
+       }
+      ],
+      "label": "The players drew the map",
+      "labelAt": [
+       "s",
+       -0.2
+      ],
+      "at": 0
+     }
+    ],
+    "seed": 38,
+    "flat": true
+   },
+   "start": 64.983,
+   "dur": 15.56,
+   "cues": {
+    "s": 2.79,
+    "f": 10.32,
+    "p": 11.11,
+    "a": 12.39,
+    "L_p2_09": 0.35,
+    "E_p2_09": 7.47,
+    "L_p2_09b": 7.77,
+    "E_p2_09b": 14.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09",
+    "p2_09b"
+   ],
+   "snd": [
+    [
+     "ui",
+     64.983
+    ],
+    [
+     "pop",
+     67.773
+    ],
+    [
+     "pop",
+     67.923
+    ],
+    [
+     "pop",
+     68.073
+    ],
+    [
+     "pop",
+     68.223
+    ],
+    [
+     "pop",
+     68.373
+    ],
+    [
+     "pop",
+     68.523
+    ],
+    [
+     "pop",
+     68.673
+    ],
+    [
+     "pop",
+     68.823
+    ]
+   ]
+  },
+  {
+   "name": "valuable",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "label": "That map would become Niantic's most valuable thing",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.03,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 80.543,
+   "dur": 6.63,
+   "cues": {
+    "L_p2_10": 0.3,
+    "E_p2_10": 5.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.543
+    ]
+   ]
+  },
+  {
+   "name": "twelvem",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pg_odo",
+      "to": 12,
+      "suf": "million",
+      "runAt": [
+       "t",
+       -0.7
+      ],
+      "dur": 1.4,
+      "label": "Ingress downloads",
+      "sub": "By summer 2016",
+      "at": 0
+     }
+    ],
+    "seed": 40,
+    "flat": true,
+    "bg": {
+     "src": "plaque",
+     "cap": "",
+     "b": 0.42,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.07
+     ]
+    }
+   },
+   "start": 87.173,
+   "dur": 13.89,
+   "cues": {
+    "i": 3.78,
+    "t": 10.99,
+    "L_p2_11": 0.35,
+    "E_p2_11": 5.4,
+    "L_p2_12": 5.7,
+    "E_p2_12": 12.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11",
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.173
+    ],
+    [
+     "roll",
+     97.463,
+     98.863
+    ],
+    [
+     "land",
+     98.863
+    ]
+   ]
+  },
+  {
+   "name": "ran",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sfbay",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.798,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 41,
+    "flat": true
+   },
+   "start": 101.063,
+   "dur": 4.398,
+   "cues": {
+    "L_p2_13": 0.3,
+    "E_p2_13": 3.498
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     101.063
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.75,
+   "dur": 7.82,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_01.wav",
+   "text": "In November 2012, Google quietly released a strange new app for Android. You could only get in with an invitation."
+  },
+  {
+   "id": "p2_02",
+   "start": 15.87,
+   "dur": 1.9,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_02.wav",
+   "text": "It was called Ingress."
+  },
+  {
+   "id": "p2_03",
+   "start": 19.27,
+   "dur": 6.6,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_03.wav",
+   "text": "Players picked one of two sides, the Enlightened or the Resistance, and went out into their own towns to fight over them."
+  },
+  {
+   "id": "p2_04",
+   "start": 27.32,
+   "dur": 5.77,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_04.wav",
+   "text": "Real landmarks became portals. A statue, a mural, a church, a post office."
+  },
+  {
+   "id": "p2_05",
+   "start": 34.39,
+   "dur": 2.84,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_05.wav",
+   "text": "To capture a portal, you had to physically walk to it."
+  },
+  {
+   "id": "p2_06",
+   "start": 37.53,
+   "dur": 3.8,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_06.wav",
+   "text": "Link three portals together, and the land in between became yours."
+  },
+  {
+   "id": "p2_07",
+   "start": 42.83,
+   "dur": 4.44,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Hanke described it as something like World of Warcraft, played out in the real world."
+  },
+  {
+   "id": "p2_07b",
+   "start": 47.57,
+   "dur": 7.87,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_07b.wav",
+   "text": "He had his old game in mind. When Ingress was being conceived, he said, I was thinking exactly about Meridian 59."
+  },
+  {
+   "id": "p2_07c",
+   "start": 55.74,
+   "dur": 4.073,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_07c.wav",
+   "text": "It gives people an excuse, he said, to meet other real people."
+  },
+  {
+   "id": "p2_08",
+   "start": 61.163,
+   "dur": 2.67,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_08.wav",
+   "text": "Niantic had about thirty-five people at the time."
+  },
+  {
+   "id": "p2_09",
+   "start": 65.333,
+   "dur": 7.12,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_09.wav",
+   "text": "So the players drew the map for them. They submitted the landmarks in their own neighbourhoods, one by one, all over the world."
+  },
+  {
+   "id": "p2_09b",
+   "start": 72.753,
+   "dur": 6.64,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_09b.wav",
+   "text": "A portal could be anything worth walking to. A fountain, a plaque, a piece of street art that only locals knew about."
+  },
+  {
+   "id": "p2_10",
+   "start": 80.843,
+   "dur": 5.38,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_10.wav",
+   "text": "Nobody knew it yet, but that map would one day become the most valuable thing Niantic owned."
+  },
+  {
+   "id": "p2_11",
+   "start": 87.523,
+   "dur": 5.05,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_11.wav",
+   "text": "Ingress opened to everyone in late 2013, and came to the iPhone in 2014."
+  },
+  {
+   "id": "p2_12",
+   "start": 92.873,
+   "dur": 7.04,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_12.wav",
+   "text": "It was a cult hit, not a mass one. By the summer of 2016, it had been downloaded more than twelve million times."
+  },
+  {
+   "id": "p2_13",
+   "start": 101.363,
+   "dur": 3.198,
+   "file": "/home/user/video-assets/pogo/tts/ev/vincent/lines/p2_13.wav",
+   "text": "And one of its players happened to run The Pok\u00e9mon Company."
+  }
+ ]
+}

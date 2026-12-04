@@ -99,7 +99,9 @@ export const PgMap = ({t, c, at = 0, seed = 3, night, tilt = 56, zoom = [1.0, 1.
     {crowd && crowd.count && (() => { const ca = A(c, crowd.count.at ?? crowd.at, a + .3); const la = crowd.leave ? A(c, crowd.leave.at, 999) : 999; const cnt = crowd.count;
       const v = t < la ? lerp(0, cnt.to, eo(seg(t, ca, ca + (cnt.dur ?? 1.6)))) : lerp(cnt.to, cnt.to2 ?? cnt.to, eo(seg(t, la, la + 1.8)));
       return <div style={{position: 'absolute', right: 110, top: 80, textAlign: 'right', ...rise(t, ca)}}><Lab s={120} w={900}>{(cnt.pre || '') + fmt(v, cnt.dec || 0) + (cnt.suf || '')}</Lab>{cnt.label && <Lab s={34} w={700}>{cnt.label}</Lab>}</div>; })()}
-    {label && <div style={{position: 'absolute', left: lx, top: ly, ...rise(t, A(c, labelAt, a + .5))}}><Lab s={64}>{label}</Lab>{sub && <Lab s={36} w={700} style={{marginTop: 10}}>{sub}</Lab>}</div>}
+    {!night && (title || towers.length || (crowd && crowd.count)) && <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 300, background: 'linear-gradient(rgba(6,28,42,.42), rgba(6,28,42,0))'}}/>}
+    {!night && label && <div style={{position: 'absolute', left: 0, right: 0, bottom: 0, height: 460, background: 'linear-gradient(rgba(6,28,42,0), rgba(6,28,42,.62))', opacity: clamp((t - A(c, labelAt, a + .5)) / .4)}}/>}
+    {label && <div style={{position: 'absolute', left: lx, bottom: 1080 - ly - 120, maxWidth: 1640, ...rise(t, A(c, labelAt, a + .5))}}><Lab s={64}>{label}</Lab>{sub && <Lab s={36} w={700} style={{marginTop: 10}}>{sub}</Lab>}</div>}
     {note && <div style={{position: 'absolute', right: 40, bottom: 26, opacity: .8}}><Lab s={20} w={400}>{note}</Lab></div>}
   </AbsoluteFill>; };
 
@@ -225,7 +227,7 @@ const PgWorld = ({t, c, at = 0, lit = [], arcs = [], pins = [], count, title, la
     </svg>
     {pins.map((p, i) => { const pa = A(c, p.at, a + .3); if (t < pa || !p.l) return null; const q = P[p.p]; return <div key={i} style={{position: 'absolute', left: q[0] + (p.dx ?? 26), top: q[1] + (p.dy ?? -24), ...rise(t, pa + .1)}}><Lab s={34} w={900} style={{whiteSpace: 'nowrap'}}>{p.l}</Lab></div>; })}</div>
     {title && <div style={{position: 'absolute', left: 90, top: 70, ...rise(t, a + .2)}}><Lab s={46} w={700}>{title}</Lab></div>}
-    {count && (() => { const ca = A(c, count.at, a + .5); return <div style={{position: 'absolute', right: 110, top: 70, textAlign: 'right', ...rise(t, ca)}}><Lab s={120} w={900}>{(count.pre || '') + roll(t, ca, count.dur ?? 1.4, count.to, count.from ?? 0) + (count.suf || '')}</Lab><Lab s={34} w={700}>{count.label}</Lab></div>; })()}
+    {count && (() => { const ca = A(c, count.at, a + .5); return <div style={{position: 'absolute', right: 110, top: 70, textAlign: 'right', ...rise(t, ca)}}><Lab s={120} w={900}>{(count.pre || '') + roll(t, ca, count.dur ?? 1.4, count.to, count.from ?? 0, count.dec || 0) + (count.suf || '')}</Lab><Lab s={34} w={700}>{count.label}</Lab></div>; })()}
     {label && <div style={{position: 'absolute', left: 110, bottom: 100, ...rise(t, A(c, labelAt, a + .5))}}><Lab s={60}>{label}</Lab>{sub && <Lab s={34} w={700} style={{marginTop: 8}}>{sub}</Lab>}</div>}
   </AbsoluteFill>; };
 
