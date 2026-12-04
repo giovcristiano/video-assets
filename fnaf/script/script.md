@@ -1,0 +1,155 @@
+# The Entire Story of Five Nights at Freddy's: script (as spoken)
+
+- `co01` In 2013, a man in Texas put a family game on Steam about a beaver who runs a lumber company.  _(W1)_
+- `co02` The internet laughed at it. People said the beaver looked like a creepy animatronic, the kind of robot that sings at a kids' pizza restaurant.  _(W1 K1 W2)_
+- `co03` He had been making games for almost twenty years. None of them had paid the bills.  _(W1 K1 LO)_
+- `co04` He later said he was ready to give up on making games altogether.  _(LO)_
+- `co05` Instead, he took the insult, and built a game around it.  _(K1 LO)_
+- `co06` He made it alone, in about six months.  _(W2)_
+- `co07` Within a year there were four of them. Then came the books, the toys, the virtual reality games.  _(W3)_
+- `co08` And in 2023, a film that made nearly three hundred million dollars at the box office.  _(F1)_
+- `co09` The man was Scott Cawthon. The game was called Five Nights at Freddy's.  _(W1)_
+- `co10` This is the entire story of Five Nights at Freddy's.  _()_
+- `co11` And it starts with a man who kept failing.  _(W1 K1)_
+- `p1_01` Scott Cawthon was born in Houston, Texas, on the fourth of June, 1978.  _(W1)_
+- `p1_02` In 1996 he went to the Art Institute of Houston, where he learned computer graphics.  _(W1)_
+- `p1_03` And on his own, he taught himself to make games, with a program called Clickteam Fusion.  _(W1)_
+- `p1_04` Clickteam is drag and drop software. You can build a whole game in it without writing much code.  _(W2)_
+- `p1_05` He made games about pirates, knights, aliens and wizards. Most of them, almost nobody played.  _(W1)_
+- `p1_05b` Online, he went by the name Animdude. He kept making games anyway, year after year.  _(W1)_
+- `p1_06` For years his real work was animation. He joined Hope Animation, a group of Christian artists making films for churches and families.  _(W1)_
+- `p1_07` He animated Bible stories, a Christmas special, and fifteen educational videos for children.  _(W1)_
+- `p1_08` Then he went back to games, and made them for the same audience.  _(W1)_
+- `p1_09` In 2012 he released The Desolate Hope, about a lonely coffee pot robot who has to save a tiny life.  _(W1 K1)_
+- `p1_10` The reviews were kind. The sales were not.  _(W1 K1)_
+- `p1_11` In his own words: despite good reviews, my Christian projects were all financial failures.  _(K1)_
+- `p1_12` He had a wife and two children by then, and the games were not enough to support them.  _(W1)_
+- `p1_13` So he made whatever might sell. Slot machine apps. A tip calculator. Small mobile games, each one bringing in maybe forty or fifty dollars a month.  _(W1)_
+- `p1_14` He tried other careers too. Web design. Programming. Even truck driving.  _(K1)_
+- `p1_15` And in 2013, he tried one more family game.  _(W1)_
+- `p2_01` It was called Chipper and Sons Lumber Company.  _(W1)_
+- `p2_02` You played a young beaver, cutting down trees and running the family business.  _(W1)_
+- `p2_03` Back then, a small developer could not simply put a game on Steam. It had to pass Greenlight, where players voted for the games they wanted to see.  _(W1 W3)_
+- `p2_04` Chipper and Sons went up for the vote. And the comments were brutal.  _(W1)_
+- `p2_04b` It was a gentle game. A management game. Chop wood, sell it, grow the business. No fighting, no danger.  _(W1)_
+- `p2_05` Players did not see a cute family of beavers. They saw stiff, glassy-eyed robots.  _(W1 W2)_
+- `p2_06` One player said they looked like creepy animatronic animals.  _(PV)_
+- `p2_07` The critic Jim Sterling played it on video, and called the game terrifying.  _(W2 LO)_
+- `p2_07b` The video was not cruel about Scott. It was just honest about what everyone could see. The faces did not move. The eyes did not blink.  _(W2)_
+- `p2_08` For a man who had spent years making gentle games for children, it was the worst thing anyone could say.  _(K1)_
+- `p2_09` He later said it sent him into a deep depression.  _(K1)_
+- `p2_10` He wrote that he had begun to feel he had wasted his life. That either God did not exist, or God hated him.  _(W1 K1)_
+- `p2_11` He was ready to quit.  _(LO)_
+- `p2_12` And then, in his words, something just snapped. He thought, I bet I can make something a lot scarier than that.  _(LO K1)_
+- `p2_13` The animatronic was not going to be the mistake any more. It was going to be the monster.  _(W2)_
+- `p3_01` He started work early in 2014, alone, in Clickteam Fusion.  _(W2)_
+- `p3_02` He built the characters as three D models, and turned them into still pictures, frame by frame.  _(W2)_
+- `p3_03` He made the sounds himself, mixed with a few he bought. His sons and their friends tested it.  _(W2)_
+- `p3_04` The idea came from somewhere every American kid knew. A pizza restaurant, with a band of robot animals that sang on a stage.  _(W2)_
+- `p3_05` He called it Freddy Fazbear's Pizza.  _(W2)_
+- `p3_05b` The animatronics were meant to be friendly. But at night, the story goes, they are left in free roaming mode. And they do not recognise a grown man in an office.  _(W2)_
+- `p3_06` In the game, you are the new night security guard. The shift runs from midnight until six in the morning.  _(W2)_
+- `p3_07` There are four animatronics. Freddy the bear, Bonnie the bunny, Chica the chicken, and Foxy the pirate fox.  _(W2)_
+- `p3_08` At night, they wander. And if one of them reaches you, it is game over.  _(W2)_
+- `p3_09` You cannot run. You cannot fight. You sit in one small office.  _(W2)_
+- `p3_10` You have a tablet that flips between the security cameras. Two doors you can slam shut. Two lights for the hallways.  _(W2)_
+- `p3_10b` Most of the time, you cannot see them move. On one camera the stage has three characters. You flip away. You flip back. One is gone.  _(W2)_
+- `p3_11` And every one of them uses power. There is only so much of it, and it has to last the whole night.  _(W2)_
+- `p3_12` If the power runs out, the doors open, the lights go off, and in the dark, a music box starts to play.  _(W2)_
+- `p3_13` Each hour in the game lasts about a minute and a half. A whole night is roughly ten minutes long.  _(W2)_
+- `p3_14` And on the first night, the phone rings. A voice on a recorded message welcomes you to the job, and very casually explains how not to die.  _(W2)_
+- `p3_15` He mentions something called the bite of eighty-seven. He does not explain it.  _(W2)_
+- `p3_15b` Every night the calls get shorter. On the fourth night, the message ends with banging on a door, and a sound like a scream.  _(W2)_
+- `p3_16` Scott built the whole thing in about six months.  _(W2 LO)_
+- `p4_01` On the eighth of August, 2014, Five Nights at Freddy's went on sale on a small store called Desura.  _(W2)_
+- `p4_02` It had also gone up for the vote on Steam Greenlight. This time, players voted yes. It was on Steam ten days later.  _(W3 S1)_
+- `p4_04` And it was made for one thing that had not existed when Scott started out. People filming themselves playing games.  _(W2 LO)_
+- `p4_05` The game is quiet, and then it is very loud. The scares are short and sudden. And the player's face is the best part of the video.  _(W2)_
+- `p4_06` Markiplier played it. So did PewDiePie, and Jack Septic Eye.  _(W2 LO)_
+- `p4_07` Markiplier's first video called it the scariest game in years. It went on to pass a hundred and twenty million views.  _(LO)_
+- `p4_07b` Every new video sent more people to buy it, to see if they would jump too. And every new player made another video.  _(W3)_
+- `p4_08` Within weeks it was on phones. Android at the end of August, iPhone in September.  _(W2)_
+- `p4_09` Critics liked it too. On Metacritic the PC game scored seventy-eight.  _(W2)_
+- `p4_10` By May 2015, YouTube said Five Nights at Freddy's was one of the ten most watched games on the whole site.  _(W3)_
+- `p4_10b` For a man who had been earning forty dollars a month from his apps, it changed everything, very quickly.  _(W1)_
+- `p4_11` The man nobody played had made the game everybody was watching.  _()_
+- `p4_12` And he was not going to make them wait.  _(LO)_
+- `p5_01` About a month after the release, a dark new picture appeared on Scott's website.  _(LO)_
+- `p5_02` There was no announcement. Just an image, and a few words hidden in it. Fans zoomed in, brightened it, and argued about every pixel.  _(W3)_
+- `p5_03` It became his way of talking to them. A teaser, then another, then a release date nobody expected.  _(W3)_
+- `p5_04` Five Nights at Freddy's Two came out in November 2014. Three months after the first, and weeks ahead of the date he had planned.  _(W3 LO)_
+- `p5_05` It had more animatronics, no doors at all, and a story set years before the first game.  _(W3)_
+- `p5_06` Five Nights at Freddy's Three came out on the second of March, 2015.  _(W3)_
+- `p5_07` Thirty years after the restaurant closed, it is a horror attraction. And something in it is still moving.  _(W3)_
+- `p5_07b` In the game, the attraction is called Fazbear's Fright. And only one animatronic is left, a rotting yellow rabbit that fans named Springtrap.  _(W3)_
+- `p5_08` Then came Five Nights at Freddy's Four, called The Final Chapter. It was meant to come out on Halloween. It came out on the twenty-third of July, 2015.  _(W3)_
+- `p5_09` Four games, in under a year.  _(W3)_
+- `p5_09b` Most studios take three or four years to make one sequel. Scott made three, each with new characters, new rules and new pieces of the story.  _(W3)_
+- `p5_10` Guinness World Records later named it the most sequels released for a video game in one year.  _(W3 V1)_
+- `p5_11` Not everything worked. In January 2016 he released a cheerful role-playing spin-off, F N A F World. Players said it felt unfinished.  _(W1 K1)_
+- `p5_12` Within days, he took it off Steam, and offered everyone who had bought it a refund.  _(W1 K1)_
+- `p5_13` He wrote that he had been too eager to show the things that were finished.  _(K1)_
+- `p5_14` He fixed it, and released it again for free.  _(W1)_
+- `p6_01` By now the fans were not just playing the games. They were studying them.  _(W3)_
+- `p6_02` Because underneath the jump scares, Scott had hidden a story. And he never told it straight.  _(W3)_
+- `p6_03` Newspaper clippings on the walls. Missing children. A man in purple. Bits of an eight bit mini game that only appear by chance.  _(W2 W3)_
+- `p6_03b` The pieces pointed to something terrible. Children who had gone missing at the restaurant. A killer who had hidden them inside the costumes. And that is why the animatronics move at night.  _(W2 W3)_
+- `p6_04` Every game added a few pieces, and moved a few others.  _(W3)_
+- `p6_05` And an entire corner of YouTube grew up around putting them together.  _(W3)_
+- `p6_06` The Game Theorists made more than sixty videos about it. Together they have more than eight hundred million views.  _(W3)_
+- `p6_06b` Scott read the theories. Some he confirmed. Most he left hanging. And sometimes, he answered with another teaser image.  _(W3)_
+- `p6_07` In December 2015, the story moved into books. The Silver Eyes was the first novel, written with Kira Breed-Wrisley.  _(W1 W3 V1)_
+- `p6_08` More followed. Then short story collections. Then guides to the games themselves.  _(W1 W3)_
+- `p6_09` In October 2016 came Sister Location, set under a different restaurant, with a new voice in your ear.  _(W3)_
+- `p6_10` In December 2017 came Freddy Fazbear's Pizzeria Simulator. It starts as a cheerful little business game, and then it doesn't. It was free.  _(W3 V1)_
+- `p6_11` And in 2018, Ultimate Custom Night put fifty of his characters into one office, and let the player choose who comes for them.  _(W3 V1)_
+- `p6_12` Fans made thousands of games of their own, in the same style.  _(W3)_
+- `p6_13` Scott did not fight them. He started paying to help some of them get finished.  _(W3)_
+- `p7_01` For five years, Scott had done almost everything himself. Now he started working with others.  _(W3)_
+- `p7_02` In 2019 he teamed up with Steel Wool Studios, a small company that made virtual reality games.  _(W3 V1)_
+- `p7_03` Their game, Help Wanted, came out in May. Instead of looking at the office on a screen, you sat in it.  _(W3 V1)_
+- `p7_03b` It rebuilt the old offices, the doors and the cameras, all around the player. And it was the first game in the series not built by Scott alone.  _(W3)_
+- `p7_04` It scored eighty on Metacritic. The best rated game in the series up to then.  _(W3)_
+- `p7_05` That November, the first four games came out on PlayStation, Xbox and Nintendo Switch.  _(W2)_
+- `p7_06` And that December, he made a free game, Freddy in Space Two, for a charity stream for St. Jude Children's Research Hospital. Players hunted for donations hidden inside it.  _(W1 V1)_
+- `p7_07` He put up to half a million dollars into it.  _(W1)_
+- `p7_08` Then came the biggest one yet. Security Breach.  _(W3)_
+- `p7_09` Not one office, but a whole shopping mall, built around the pizzeria. And this time you could run.  _(W3)_
+- `p7_09b` The animatronics were brand new, bright and loud, made for a modern family entertainment centre. And one of them, Glamrock Freddy, was on your side.  _(W3)_
+- `p7_10` It was delayed again and again. It came out on the sixteenth of December, 2021.  _(W3 V1)_
+- `p7_11` It had bugs. A lot of them. But it sold, and it got a free expansion called Ruin, two years later.  _(W3)_
+- `p7_12` By then, though, Scott was no longer making the decisions in public.  _(W1)_
+- `p8_01` In June 2021, fans looked up Scott's political donations. They were records that anyone in America can search.  _(W1 GI)_
+- `p8_02` He had given money to Republican politicians, including Donald Trump and Mitch McConnell.  _(W1)_
+- `p8_03` Many fans were angry. Some were cruel.  _(W1 GI)_
+- `p8_04` He answered on Reddit. He said he was a Republican, a Christian and pro life, and that his family had been doxxed and threatened.  _(W1 GI)_
+- `p8_05` A few days later, he posted a letter on his website.  _(W1 GI)_
+- `p8_06` I have had a blessed, fulfilling, and rich career, he wrote.  _(GI)_
+- `p8_07` All of this to say that I am retiring.  _(GI)_
+- `p8_08` He said he wanted to spend more time with his children. He asked his fans to respect his decision.  _(W1 GI)_
+- `p8_09` But he did not let go of Freddy's. He kept the rights, and creative control, and said someone else would run the show.  _(W1 W3)_
+- `p8_10` In practice, that meant Steel Wool, and other studios working to his plan.  _(W3)_
+- `p8_11` Help Wanted Two. A role-playing game called Into the Pit. A new game set in a toy factory, Secret of the Mimic.  _(W3)_
+- `p8_11b` Into the Pit came out in September 2024, and scored eighty-seven on Metacritic, the best in the series. Secret of the Mimic followed in June 2025.  _(W3)_
+- `p8_12` The games kept coming. And the biggest project of all was still to come.  _(W3)_
+- `p9_01` Hollywood had wanted Freddy's since 2015. Warner Brothers bought the film rights that April.  _(F1)_
+- `p9_02` A director was hired. Then the project stalled, and in 2017 it moved to Blumhouse, the horror studio behind Get Out.  _(F1)_
+- `p9_03` Chris Columbus, the director of the first Harry Potter films, signed on in 2018.  _(F1)_
+- `p9_04` A script was finished. Columbus liked it. The studio liked it.  _(F1)_
+- `p9_05` Scott threw it away. He said he had a different idea, and that the delay was entirely his fault.  _(F1)_
+- `p9_06` It took around fourteen drafts to get it right.  _(F2)_
+- `p9_07` In 2022, Emma Tammi was hired to direct, with Scott co-writing and producing. The animatronics were real puppets, built by Jim Henson's Creature Shop.  _(F1)_
+- `p9_08` Josh Hutcherson played the night guard. They filmed in New Orleans, early in 2023.  _(F1)_
+- `p9_08b` Matthew Lillard, the actor from Scream, played the villain. And the end credits played a song by The Living Tombstone, a musician who first became famous for a fan song about the game.  _(F1 W3)_
+- `p9_09` Five Nights at Freddy's opened on the twenty-seventh of October, 2023. On the same day, it was streaming on Peacock.  _(F1)_
+- `p9_10` Critics hated it. Audiences did not care.  _(F1)_
+- `p9_11` It made eighty million dollars in its first weekend in America. The biggest opening Blumhouse had ever had.  _(F1)_
+- `p9_12` Worldwide, it made two hundred and ninety-seven million dollars. On a budget of about twenty million.  _(F1)_
+- `p9_12b` For years, it was the highest grossing film Blumhouse had ever made.  _(F1)_
+- `p9_13` The sequel came out on the fifth of December, 2025, written by Scott alone.  _(F2)_
+- `p9_14` It made sixty-four million dollars in its first weekend. The biggest opening ever for the weekend after Thanksgiving.  _(F2 F3)_
+- `p9_15` It finished at around two hundred and forty million dollars.  _(F2)_
+- `p9_15b` Two films. More than half a billion dollars between them. From a story that began with a beaver.  _(F1 F2)_
+- `p9_16` Eleven years earlier, a beaver had been laughed off Steam for looking like a creepy robot.  _(W1)_
+- `p9_17` Scott Cawthon had made more than sixty games before anyone cared. He made one more, out of the thing they laughed at.  _(LO W2)_
+- `p9_18` Twelve years on, people are still sitting in that office, watching the cameras, and waiting for six A M.  _()_
