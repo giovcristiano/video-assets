@@ -1,0 +1,177 @@
+# The Entire Story of Pokémon GO: script (as spoken)
+
+- `co01` On the fourteenth of July, 2016, just before eleven at night, a crowd came running into Central Park in New York.  _(S12)_
+- `co02` People sprinting across the road and through the traffic, phones held out in front of them.  _(S12)_
+- `co02b` Near Fifth Avenue and Sixtieth Street, someone had spotted a rare Pokémon. Word spread fast.  _(S12)_
+- `co03` They were not running from anything. They were running towards something that was not really there.  _(S12)_
+- `co04` Eight days earlier, a free game had come out on phones in three countries.  _(S5)_
+- `co05` Within a month, it had been downloaded one hundred and thirty million times. No mobile game had ever done that.  _(S5)_
+- `co06` It made Nintendo, a company that did not even make it, worth twice as much in seven trading days.  _(S8 S11)_
+- `co07` And by the end of the summer, millions of people had already stopped playing.  _(S13)_
+- `co08` Ten years later, it had made more than nine billion dollars.  _(S33)_
+- `co09` This is the entire story of Pokémon GO.  _()_
+- `co10` And it starts with a man who wanted to put the whole world on a map.  _(S2 S3)_
+- `p1_01` His name is John Hanke. In 2001 he was working at a little company called Keyhole.  _(S3)_
+- `p1_02` Keyhole stitched satellite photos together, so that you could spin the Earth on a computer screen and fly down to any street.  _(S2)_
+- `p1_03` In 2004, Google bought it.  _(S2 S3)_
+- `p1_04` Keyhole's 3-D picture of the planet became Google Earth.  _(S2)_
+- `p1_05` Hanke stayed, and rose to run Google's whole map division. Google Maps. Google Earth. Street View.  _(S3)_
+- `p1_06` He had helped photograph almost every road on the planet. And he started to wonder what else a map could be for.  _(S2)_
+- `p1_07` In 2010 he had an idea. What if a map could get people off the sofa, and out into the world?  _(S2)_
+- `p1_08` He was ready to leave and start a company of his own. Larry Page, Google's co-founder, talked him into building it inside Google instead.  _(S2)_
+- `p1_09` In October 2010, Hanke left the map division and started a small internal start-up. He called it Niantic Labs.  _(S3)_
+- `p1_10` The name came from a ship. The Niantic was a whaling ship that sailed into San Francisco during the Gold Rush, and was dragged ashore and turned into a building.  _(S2 S3)_
+- `p1_11` Long after, its remains were found buried under the streets of the city.  _(S2)_
+- `p1_12` There is a lot of cool stuff beneath the surface of things, Hanke said.  _(S2)_
+- `p1_13` In 2012, the team released its first app, Field Trip. Walk near something interesting, a historic building or a good restaurant, and your phone would tell you about it.  _(S1 S3)_
+- `p1_13b` You did not have to search for anything. You just had to walk.  _(S1)_
+- `p1_14` It was not a hit. But it proved to the team that real places could hold people's attention.  _(S1)_
+- `p1_14b` Field Trip itself kept going until 2019.  _(S3)_
+- `p1_15` The next step was to turn those places into a game.  _(S1)_
+- `p2_01` In November 2012, Google quietly released a strange new app for Android. You could only get in with an invitation.  _(S40 S3)_
+- `p2_02` It was called Ingress.  _(S40)_
+- `p2_03` Players picked one of two sides, the Enlightened or the Resistance, and went out into their own towns to fight over them.  _(S40)_
+- `p2_04` Real landmarks became portals. A statue, a mural, a church, a post office.  _(S4 S43)_
+- `p2_05` To capture a portal, you had to physically walk to it.  _(S4)_
+- `p2_06` Link three portals together, and the land in between became yours.  _(S40)_
+- `p2_07` Hanke described it as something like World of Warcraft, played out in the real world.  _(S40)_
+- `p2_08` Niantic had about thirty-five people at the time.  _(S3)_
+- `p2_09` So the players drew the map for them. They submitted the landmarks in their own neighbourhoods, one by one, all over the world.  _(S4 S43)_
+- `p2_09b` A portal could be anything worth walking to. A fountain, a plaque, a piece of street art that only locals knew about.  _(S43)_
+- `p2_10` Nobody knew it yet, but that map would one day become the most valuable thing Niantic owned.  _(S4)_
+- `p2_11` Ingress opened to everyone in late 2013, and came to the iPhone in 2014.  _(S3 S43)_
+- `p2_12` It was a cult hit, not a mass one. By the summer of 2016, it had been downloaded more than twelve million times.  _(S2)_
+- `p2_13` And one of its players happened to run The Pokémon Company.  _(S1 S2)_
+- `p3_01` On the thirty-first of March, 2014, the Google Maps team put out its April Fools joke.  _(S1 S38)_
+- `p3_02` It was a video. Google, it said, was hiring a Pokémon Master.  _(S2 S39)_
+- `p3_02b` In the video, people went looking for Pokémon in the desert, under the ocean, and across open fields.  _(S1)_
+- `p3_03` The most rigorous test known to man, a Google Maps executive announced, to find the world's best Pokémon Master.  _(S39)_
+- `p3_04` There was no such job. But the joke was real in one way. Open Google Maps on your phone that day, scroll around the world, and Pokémon were hiding on the map.  _(S38 S39)_
+- `p3_05` You tapped them to catch them. And if you went looking for Google's own headquarters, it had been replaced by a Pokémon Center.  _(S38)_
+- `p3_06` The engineer who led it was a young man on the Google Maps team, Tatsuo Nomura.  _(S1 S3)_
+- `p3_07` It was only meant to last a day. But the idea did not go away.  _(S1)_
+- `p3_08` Ingress already did the hard part. It had a map of real places, and people willing to walk to them.  _(S1 S4)_
+- `p3_09` What if the thing you walked to was a Pokémon?  _(S1)_
+- `p3_10` Nomura joined Niantic. With Masa Kawashima, who ran Niantic in Asia, he took the idea to Tsunekazu Ishihara, the president of The Pokémon Company.  _(S1)_
+- `p3_11` Ishihara did not need much convincing. He was already an Ingress player.  _(S1 S2)_
+- `p3_12` Then the team flew to Kyoto, to meet the president of Nintendo, Satoru Iwata.  _(S1)_
+- `p3_13` Iwata quickly committed to investing.  _(S1)_
+- `p3_14` He did not live to see the game. Satoru Iwata died in July 2015, at the age of fifty-five.  _(S1)_
+- `p4_01` In August 2015, Google reorganised itself into a new parent company, called Alphabet.  _(S2 S3)_
+- `p4_02` Niantic used the moment to leave. It would become an independent company.  _(S2 S3)_
+- `p4_03` Not everyone came along. The team shrank from about eighty people to fewer than forty.  _(S1)_
+- `p4_04` By Hanke's count, maybe fifteen of them were engineers.  _(S1)_
+- `p4_05` In October, Niantic Incorporated raised its first money. Twenty million dollars, from The Pokémon Company, Google and Nintendo.  _(S1 S2 S3)_
+- `p4_06` Ten million more would follow, if the game hit its targets.  _(S1 S2)_
+- `p4_07` On the tenth of September, 2015, at a press conference in Tokyo, the game was announced to the world.  _(S3 S42)_
+- `p4_08` Pokémon GO.  _(S42)_
+- `p4_09` The day has finally come, said Junichi Masuda, one of the series' designers, when Pokémon appear in the real world.  _(S42)_
+- `p4_10` The trailer also showed a little wristband, for catching on the move. It was called Pokémon GO Plus.  _(S42)_
+- `p4_11` Behind the scenes, the game was a small team racing to build something the size of the world.  _(S1)_
+- `p4_12` Every PokéStop and every gym would sit on a real place. And Niantic already had millions of them, from Ingress.  _(S4)_
+- `p4_13` The places that Ingress players had picked out, years earlier, became the stops and gyms of Pokémon GO.  _(S4)_
+- `p4_13b` In early 2016, Niantic raised another five million dollars, and started testing the game with players in a few countries.  _(S3)_
+- `p4_14` In July 2016, it was ready to launch.  _(S5)_
+- `p5_01` On the sixth of July, 2016, Pokémon GO came out, for free, in the United States, Australia and New Zealand.  _(S5)_
+- `p5_02` Within two days, it was the number one free app on the iPhone in America.  _(S6)_
+- `p5_03` The servers struggled to keep up, and the rest of the world was made to wait, country by country.  _(S1)_
+- `p5_04` By the time it reached Europe a week later, people in the United States were spending an average of forty-three minutes a day in it.  _(S5 S7)_
+- `p5_05` On Android, it was already about as busy every day as Twitter.  _(S7)_
+- `p5_06` Crowds gathered at landmarks late into the night, from the Sydney Opera House to Central Park.  _(S9 S12)_
+- `p5_07` Some places asked not to be part of it. The Holocaust Memorial Museum in Washington said the game was not appropriate in a memorial to the victims of Nazism.  _(S41)_
+- `p5_08` And then there was the stock market.  _(S6)_
+- `p5_09` Two days after launch, shares in Nintendo jumped ten percent.  _(S6)_
+- `p5_10` The next Monday they rose by a quarter in a single day.  _(S7)_
+- `p5_10b` In two days of trading, about seven and a half billion dollars had been added to its value.  _(S7)_
+- `p5_11` In seven trading days, the company's value more than doubled, to over forty-two billion dollars.  _(S8)_
+- `p5_12` Pokémon GO came to Japan on the twenty-second of July.  _(S5)_
+- `p5_13` In twenty days, it made its first hundred million dollars, faster than any mobile game before it.  _(S5)_
+- `p5_14` In its first month, it was downloaded one hundred and thirty million times, and made two hundred and six million dollars.  _(S5)_
+- `p5_15` It topped the download charts in seventy countries at once.  _(S5)_
+- `p5_15b` And it topped the money charts in fifty-five.  _(S5)_
+- `p5_16` Guinness gave it five world records.  _(S5)_
+- `p6_01` On Friday the twenty-second of July, after the markets had closed, Nintendo put out a statement.  _(S11)_
+- `p6_02` Nintendo did not make Pokémon GO, and it did not own Pokémon. It owned a share of The Pokémon Company, and a small stake in Niantic.  _(S11)_
+- `p6_02b` It held about a third of the votes at The Pokémon Company, and thirteen percent of Niantic.  _(S10 S11)_
+- `p6_03` The impact on its own results, it said, would be limited.  _(S10 S11)_
+- `p6_04` On Monday, Nintendo shares fell eighteen percent, the most they were allowed to fall in a single day.  _(S10 S11)_
+- `p6_05` The game itself had peaked too.  _(S13)_
+- `p6_06` Around the eighteenth of July, nearly forty-five million people were playing it every day.  _(S13)_
+- `p6_07` Five weeks later, it was about thirty million. Fifteen million people had stopped, in a month.  _(S13)_
+- `p6_08` For a lot of players, there was not much left to do.  _(S18 S1)_
+- `p6_09` And there were costs no one had planned for. Two economists at Purdue University studied car crashes in one county in Indiana.  _(S14)_
+- `p6_10` Near PokéStops, crashes went up after the sixth of July. In that county, they counted two deaths in the first hundred and forty-eight days.  _(S14 S15)_
+- `p6_10b` Just in that one county, they put the cost at between five point two and twenty-five point five million dollars, in less than five months.  _(S14)_
+- `p6_11` Scaled up to the whole country, they estimated the cost at between two and seven point three billion dollars.  _(S14)_
+- `p6_11b` In September 2016, the Pokémon GO Plus wristband finally went on sale.  _(S36)_
+- `p6_12` The second generation of Pokémon did not arrive until February 2017, seven months after launch.  _(S18)_
+- `p6_13` Niantic planned a party to win the faithful back. On the twenty-second of July, 2017, it fenced off Grant Park in Chicago for the first Pokémon GO Fest.  _(S1 S16)_
+- `p6_14` About twenty thousand players came, with twenty-dollar tickets.  _(S1 S16)_
+- `p6_15` The mobile network collapsed. No one at Pokémon GO Fest could actually play Pokémon GO.  _(S1)_
+- `p6_16` The crowd started to chant. We can't play.  _(S1)_
+- `p6_17` Niantic refunded every ticket, and gave everyone a hundred dollars to spend in the game.  _(S16)_
+- `p6_18` The next year it settled a class action for one point five seven million dollars, to pay players' travel costs.  _(S16 S37)_
+- `p6_19` But the faithful had still turned up. Twenty thousand of them, in one park, for one game, a year after the craze.  _(S16)_
+- `p7_01` But underneath the headlines, Niantic was quietly rebuilding the game.  _(S1 S18)_
+- `p7_01b` And the game had not really died. In April 2017, about sixty-five million people a month were still playing it.  _(S17)_
+- `p7_02` In June 2017, gyms were rebuilt, and raids arrived. A powerful boss would appear at a gym, on a timer. Up to twenty players could fight it together.  _(S17)_
+- `p7_03` For the first time, you had a reason to meet other players, at a set place, at a set time.  _(S17)_
+- `p7_04` In January 2018 came the first Community Day. One Pokémon, one afternoon, everywhere in the world at once.  _(S18)_
+- `p7_05` Then came research. Tasks to complete, and a story to follow, that led to a rare Pokémon.  _(S18)_
+- `p7_06` And in the summer of 2018, the two things players had asked for since day one. Friends, and trading.  _(S18)_
+- `p7_06b` In September, a new Pokémon called Meltan appeared in the game, a mystery that linked Pokémon GO to the new Pokémon games on the Nintendo Switch.  _(S18)_
+- `p7_07` That May, the game had its most active players since the summer of 2016.  _(S18)_
+- `p7_08` The money followed. Players spent eight hundred and thirty-two million dollars in 2016, according to Sensor Tower.  _(S19)_
+- `p7_09` Five hundred and eighty-nine million in 2017, the year of the crash.  _(S19)_
+- `p7_10` About eight hundred and sixteen million in 2018.  _(S19)_
+- `p7_11` And eight hundred and ninety-four million in 2019. Three years after launch, it was having its best year ever.  _(S19)_
+- `p7_12` The game that the world had given up on had made more than three billion dollars.  _(S19)_
+- `p7_13` Then, at the start of 2020, the world was told to stay at home.  _(S20)_
+- `p8_01` A game built on going outside suddenly had a problem.  _(S20)_
+- `p8_02` Niantic changed it, fast. The distance at which you could reach a PokéStop or a gym was doubled, from forty metres to eighty.  _(S21)_
+- `p8_03` You could now spin a stop from your window.  _(S21)_
+- `p8_04` In April 2020 came remote raids. You could join a raid from your sofa, anywhere in the world.  _(S20)_
+- `p8_05` GO Fest went online, for fifteen dollars.  _(S20)_
+- `p8_06` And 2020 became the biggest year in the game's history. Players spent more than a billion dollars.  _(S20 S22)_
+- `p8_06b` In December, an update called GO Beyond raised the level cap to fifty, for the first time since launch.  _(S20)_
+- `p8_07` In August 2021, Niantic began to turn the clock back. In the United States and New Zealand, the eighty metres went back to forty.  _(S21)_
+- `p8_08` Players were furious. For many people, especially disabled players, the extra distance had made the game playable.  _(S21 S22)_
+- `p8_09` A petition passed one hundred and thirty thousand signatures. Some of the biggest creators in the game signed an open letter. Hear us, Niantic, began to trend.  _(S21 S22)_
+- `p8_09b` On the fifth of August, some players boycotted the game for a day. They called it Pokémon No Day.  _(S21)_
+- `p8_10` Three weeks later, Niantic gave in. From now on, it announced, eighty metres would be the base distance, everywhere.  _(S22)_
+- `p8_10b` The boycott had made headlines. But according to Sensor Tower, spending in the game had not dropped.  _(S22)_
+- `p8_11` Then, in April 2023, it raised the price of a remote raid pass from one hundred coins to one hundred and ninety-five, and limited players to five remote raids a day.  _(S23 S24)_
+- `p8_12` Niantic said the change was necessary for the long-term health of the game.  _(S23)_
+- `p8_13` Players protested again. This time, Niantic did not back down.  _(S23 S24)_
+- `p8_14` Niantic was in trouble for a different reason. It had spent years trying to find a second Pokémon GO.  _(S25 S26)_
+- `p8_15` Harry Potter. Marvel. Basketball. None of them came close.  _(S25 S26)_
+- `p8_15b` In 2022, Niantic had already cut about ninety jobs, cancelled four projects, and shut down Harry Potter: Wizards Unite.  _(S25 S26)_
+- `p8_16` In June 2023, it laid off two hundred and thirty people, a quarter of the company, and cancelled its Marvel game.  _(S25 S26)_
+- `p8_17` We have allowed our expenses to grow faster than revenue, Hanke wrote.  _(S26)_
+- `p8_18` Pokémon GO, meanwhile, was still making more than a billion dollars a year.  _(S25)_
+- `p8_18b` By 2024, though, that had slipped. Sensor Tower put the year at just over five hundred and twenty million dollars on the app stores.  _(S31)_
+- `p8_19` In April 2024, Niantic redesigned every player's avatar. Players in Japan and around the world asked for the old ones back. They did not get them.  _(S27 S28)_
+- `p9_01` In November 2024, Niantic revealed what else the game had been building.  _(S29)_
+- `p9_02` For years, players had been invited to scan real places with their phone cameras, the same statues and murals and churches.  _(S29 S30)_
+- `p9_03` Niantic said it was using scans like these to train what it called a Large Geospatial Model, an A I that understands physical spaces.  _(S29)_
+- `p9_04` Many players were surprised to learn what their walks had helped to build.  _(S29)_
+- `p9_05` On the twelfth of March, 2025, the other shoe dropped.  _(S31)_
+- `p9_06` Niantic sold Pokémon GO, along with all of its games, to Scopely, a mobile game company owned by Savvy Games Group of Saudi Arabia. The price was three and a half billion dollars.  _(S31 S32)_
+- `p9_07` More than twenty million people were still playing every week.  _(S31)_
+- `p9_08` John Hanke did not go with it. He kept the map, and the technology, in a new company called Niantic Spatial.  _(S31)_
+- `p9_08b` Niantic Spatial started out with two hundred and fifty million dollars, fifty million of it from Scopely. Pikmin Bloom and Monster Hunter Now went to Scopely too.  _(S31)_
+- `p9_09` The deal closed on the twenty-ninth of May, 2025.  _(S32)_
+- `p9_09b` About four hundred Niantic employees moved across to Scopely with the games.  _(S32)_
+- `p9_10` In 2026, a report claimed that player data was helping to train military drones. Niantic Spatial denied it. Player data, it said, was not part of that deal.  _(S30)_
+- `p9_11` On the sixth of July, 2026, Pokémon GO turned ten.  _(S33)_
+- `p9_12` By one estimate, it had made almost nine point one billion dollars from phone app stores alone.  _(S33)_
+- `p9_13` Scopely said eight hundred million people had played it.  _(S34)_
+- `p9_14` Together, they had walked one hundred billion kilometres.  _(S34)_
+- `p9_15` That anniversary month, players spent one hundred and forty-one million dollars, the most in four years.  _(S34)_
+- `p9_16` GO Fest 2026 was free to join. On its first day, players spent fifteen point one million dollars, the second biggest day the game has ever had.  _(S35)_
+- `p9_16b` Scopely said the game had made more than a billion dollars in 2025, its first year in charge.  _(S35)_
+- `p9_17` It started as an April Fools joke.  _(S1)_
+- `p9_18` It was built on a map that players drew themselves, by walking.  _(S4)_
+- `p9_19` It doubled the value of a company that did not make it, lost millions of players in a month, and then came back bigger than before.  _(S8 S13 S19)_
+- `p9_20` Ten years on, people are still going outside, to catch something that is not really there.  _(S34)_
+- `p9_21` If you want the entire story of another game, subscribe to Tropic Games, and tell us which one.  _()_
