@@ -80,8 +80,13 @@ elif PART == 'web':
         if not a or a[0].startswith('#'): continue
         try:
             if a[0] == 'get':
-                r = requests.get(a[2], headers=H, timeout=60); L(a[1], r.status_code, len(r.content))
+                hh = {'User-Agent': 'VideoAssetsFetcher/1.0 (GitHub Actions; documentary research)'} if 'wikimedia.org' in a[2] else H
+                for tr in range(8):
+                    r = requests.get(a[2], headers=hh, timeout=120); L(a[1], r.status_code, len(r.content))
+                    if r.status_code != 429: break
+                    time.sleep(30 + 15 * tr)
                 if r.ok: open(f'out/web/{a[1]}', 'wb').write(r.content)
+                time.sleep(6)
             elif a[0] == 'scrape':
                 r = requests.get(a[2], headers=H, timeout=60); L('page', a[2], r.status_code, len(r.text))
                 open(f'out/web/{a[1]}_page.html', 'w').write(r.text)
