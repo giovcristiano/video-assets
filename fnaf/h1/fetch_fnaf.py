@@ -1,0 +1,74 @@
+"""Runs on a GitHub Actions runner (open network). Fetches official FNAF material: Steam store data, screenshots and trailers
+for every FNAF game on Steam, official YouTube trailers (yt-dlp), archived scottgames.com teaser images, and Commons search results.
+Output: out/ (uploaded as a workflow artifact)."""
+import json, os, subprocess, sys, time, urllib.parse, requests
+O = 'out'; os.makedirs(O, exist_ok=True)
+S = requests.Session(); S.headers['User-Agent'] = 'Mozilla/5.0 (asset fetch for a documentary; contact via repo)'
+log = open(f'{O}/log.txt', 'a')
+def L(*a): print(*a); print(*a, file=log); log.flush()
+PART = os.environ.get('PART', 'steam')
+APPS = [319510, 332800, 354140, 388090, 427920, 506610, 738060, 871720, 732690, 747660, 2287520, 2638370, 2215390, 1714990, 2380190, 2894730, 3058630]
+def get(url, out, **kw):
+    try:
+        r = S.get(url, timeout=120, **kw)
+        if r.status_code == 200 and len(r.content) > 1000:
+            open(out, 'wb').write(r.content); return True
+        L('fail', r.status_code, url)
+    except Exception as e: L('err', url, e)
+    return False
+if PART == 'steam':
+    meta = {}
+    for a in APPS:
+        try: d = S.get(f'https://store.steampowered.com/api/appdetails?appids={a}&l=english', timeout=60).json()[str(a)]
+        except Exception as e: L('appdetails err', a, e); continue
+        if not d.get('success'): L('no app', a); continue
+        d = d['data']; meta[a] = d; L('APP', a, d.get('name'), d.get('release_date'), d.get('developers'), d.get('publishers'))
+        dd = f'{O}/steam/{a}'; os.makedirs(dd, exist_ok=True)
+        for k in ('header_image', 'background_raw', 'capsule_imagev5'):
+            if d.get(k): get(d[k], f'{dd}/{k}.jpg')
+        for i, s in enumerate(d.get('screenshots', [])): get(s['path_full'].split('?')[0], f'{dd}/ss_{i:02d}.jpg')
+        for i, m in enumerate(d.get('movies', [])):
+            out = f'{dd}/mv_{i:02d}_{m["id"]}.mp4'; src = (m.get('mp4') or {}).get('max') or m.get('hls_h264') or m.get('dash_h264')
+            L('MOVIE', a, m.get('name'), src)
+            if not src: continue
+            if src.endswith('.mp4') or '.mp4?' in src: ok = get(src, out)
+            else: ok = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', src, '-map', '0:v:0', '-c', 'copy', out]).returncode == 0
+            if ok: L('got', out, os.path.getsize(out))
+    json.dump(meta, open(f'{O}/steam/meta.json', 'w'), indent=1)
+elif PART == 'yt':
+    for q in open('fnaf/h1/yt_list.txt'):
+        q = q.strip()
+        if not q or q.startswith('#'): continue
+        key, url = [x.strip() for x in q.split('|', 1)]
+        r = subprocess.run(['yt-dlp', '-f', 'bv*[height<=1440][ext=mp4]/bv*[height<=1440]', '--no-playlist', '--write-info-json', '-o', f'{O}/yt/{key}.%(ext)s', url], capture_output=True, text=True)
+        L('YT', key, url, r.returncode, r.stderr[-300:])
+elif PART == 'teasers':
+    os.makedirs(f'{O}/teasers', exist_ok=True); seen = set()
+    for pat in ['scottgames.com/*']:
+        cdx = S.get('http://web.archive.org/cdx/search/cdx', params={'url': pat, 'output': 'json', 'filter': ['statuscode:200', 'mimetype:image/.*'], 'collapse': 'digest', 'limit': 3000}, timeout=180).json()
+        L('cdx rows', len(cdx))
+        for row in cdx[1:]:
+            ts, orig, mime, size = row[1], row[2], row[3], int(row[6]) if row[6].isdigit() else 0
+            if size < 20000: continue
+            name = orig.split('/')[-1].split('?')[0]
+            key = f'{ts[:8]}_{name}'
+            if key in seen: continue
+            seen.add(key)
+            if get(f'http://web.archive.org/web/{ts}im_/{orig}', f'{O}/teasers/{key}'): L('TEASER', ts, orig, size)
+            time.sleep(0.5)
+    for ts in ['20140901000000', '20141001000000', '20150101000000', '20150401000000', '20150701000000', '20160101000000', '20170101000000', '20180101000000', '20190101000000', '20200101000000', '20210617000000']:
+        get(f'http://web.archive.org/web/{ts}/http://scottgames.com/', f'{O}/teasers/page_{ts[:8]}.html')
+elif PART == 'commons':
+    os.makedirs(f'{O}/commons', exist_ok=True); res = {}
+    for q in ['Scott Cawthon', 'Josh Hutcherson', 'Emma Tammi', 'Jason Blum', 'Markiplier', 'Matthew Lillard', 'Elizabeth Lail', 'Five Nights at Freddy\'s', 'Freddy Fazbear', 'Chuck E. Cheese animatronic', 'Showbiz Pizza animatronic', 'Blumhouse', 'Clickteam Fusion', 'Salt Lake City Utah', 'New Orleans', 'Texas Hill Country', 'pizzeria arcade 1980s', 'animatronic band', 'security guard monitor', 'Steam Deck', 'PlayStation 4', 'Nintendo Switch', 'Universal Studios Halloween Horror Nights', 'movie theater audience', 'St. Jude Children\'s Research Hospital']:
+        r = S.get('https://commons.wikimedia.org/w/api.php', params={'action': 'query', 'generator': 'search', 'gsrsearch': q, 'gsrnamespace': 6, 'gsrlimit': 15, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 1920, 'format': 'json'}, timeout=60)
+        try: pages = r.json().get('query', {}).get('pages', {})
+        except Exception: L('commons bad', q, r.status_code); continue
+        res[q] = []
+        for p in pages.values():
+            ii = (p.get('imageinfo') or [{}])[0]; em = ii.get('extmetadata', {})
+            res[q].append({'title': p['title'], 'w': ii.get('width'), 'h': ii.get('height'), 'thumb': ii.get('thumburl'), 'url': ii.get('url'), 'page': ii.get('descriptionurl'),
+                           'license': em.get('LicenseShortName', {}).get('value'), 'artist': em.get('Artist', {}).get('value'), 'desc': (em.get('ImageDescription', {}).get('value') or '')[:300]})
+        time.sleep(1)
+    json.dump(res, open(f'{O}/commons/search.json', 'w'), indent=1)
+L('DONE', PART)

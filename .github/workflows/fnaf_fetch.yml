@@ -1,0 +1,24 @@
+name: fnaf-fetch
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/project-thread-xnonhu"]
+    paths: ["fnaf/h1/fetch_fnaf.py", "fnaf/h1/yt_list.txt", ".github/workflows/fnaf_fetch.yml"]
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["steam", "yt", "teasers", "commons"]
+    steps:
+      - uses: actions/checkout@v4
+        with: {lfs: false}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg && pip install -q requests yt-dlp
+      - env: {PART: "${{ matrix.part }}"}
+        run: timeout 55m python fnaf/h1/fetch_fnaf.py || true
+      - uses: actions/upload-artifact@v4
+        with: {name: "fnaf-${{ matrix.part }}", path: out, retention-days: 14, compression-level: 0}
