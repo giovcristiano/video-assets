@@ -1,7 +1,25 @@
-# Chipper & Sons Lumber Co. (2013): IndieDB and Desura media
-scrape chip_indiedb https://www.indiedb.com/games/chipper-sons-lumber-co/images (?:https?:)?//media\.indiedb\.com/images/games/[^"'\s>]+?\.(?:jpg|png)
-scrape chip_desura https://web.archive.org/web/2014/http://www.desura.com/games/chipper-sons-lumber-co/images (?:https?:)?//(?:web\.archive\.org/web/[0-9]+(?:im_)?/)?(?:https?://)?media\.desura\.com/images/[^"'\s>]+?\.(?:jpg|png)
-scrape chip_gl https://web.archive.org/web/2014/http://steamcommunity.com/sharedfiles/filedetails/?id=170203617 https://(?:web\.archive\.org/web/[0-9]+(?:im_)?/)?https?://(?:images\.akamai\.steamusercontent\.com|cloud-3\.steamusercontent\.com)/ugc/[^"'\s>]+
-scrape chip_search https://www.indiedb.com/search?q=chipper https://www\.indiedb\.com/games/[a-z0-9-]+
-scrape tdh_indiedb https://www.indiedb.com/games/the-desolate-hope/images (?:https?:)?//media\.indiedb\.com/images/games/[^"'\s>]+?\.(?:jpg|png)
-scrape fnaf_indiedb https://www.indiedb.com/games/five-nights-at-freddys/images (?:https?:)?//media\.indiedb\.com/images/games/[^"'\s>]+?\.(?:jpg|png)
+# Commons originals (the container is throttled)
+get p_scott.png https://upload.wikimedia.org/wikipedia/commons/e/ef/Scott_Cawthon_2025_%28cropped%29.png
+get p_scott2.png https://upload.wikimedia.org/wikipedia/commons/2/2d/Scott_Cawthon_20251.png
+get p_mark.jpg https://upload.wikimedia.org/wikipedia/commons/8/8b/Markiplier_by_Gage_Skidmore.jpg
+get p_mark15.jpg https://upload.wikimedia.org/wikipedia/commons/1/17/Markiplier_2015.jpg
+get p_mark17.jpg https://upload.wikimedia.org/wikipedia/commons/b/b9/Markiplier_2017.jpg
+get p_josh.jpg https://upload.wikimedia.org/wikipedia/commons/d/d5/Josh_Hutcherson_by_Gage_Skidmore.jpg
+get p_josh15.jpg https://upload.wikimedia.org/wikipedia/commons/0/0b/Josh_Hutcherson_SDCC_2015.jpg
+get p_tammi.jpg https://upload.wikimedia.org/wikipedia/commons/2/27/Emma_Tammi_by_Gage_Skidmore.jpg
+get p_tammiset.jpg https://upload.wikimedia.org/wikipedia/commons/f/f4/Emmatammionsetonthefnafmovie.jpg
+get p_blum.jpg https://upload.wikimedia.org/wikipedia/commons/9/96/Jason_Blum_by_Gage_Skidmore.jpg
+get p_blum25.jpg https://upload.wikimedia.org/wikipedia/commons/b/b7/2025_Jason_Blum_%28cropped%29.jpg
+get p_lillard.jpg https://upload.wikimedia.org/wikipedia/commons/1/17/Matthew_Lillard_by_Gage_Skidmore.jpg
+get p_lillard24.jpg https://upload.wikimedia.org/wikipedia/commons/c/ce/Matthew_Lillard_at_the_2024_Toronto_International_Film_Festival.jpg
+get p_lail.png https://upload.wikimedia.org/wikipedia/commons/4/47/Elizabeth_Lail_for_Sidewalks_Entertainment_2018_01.png
+get p_van.jpg https://upload.wikimedia.org/wikipedia/commons/4/48/Five_Nights_at_Freddy%27s_pizza_van_at_EGX_-_October_2023.jpg
+get p_drone.jpg https://upload.wikimedia.org/wikipedia/commons/0/09/FNAF_2_film_starship_delivery_drone_2025-12-09.jpg
+get p_cec_stage.jpg https://upload.wikimedia.org/wikipedia/commons/3/3b/Chuck_E._Cheeses_-_stage.jpg
+get p_cec_anim.jpg https://upload.wikimedia.org/wikipedia/commons/d/d5/Chuck_E._Cheese_Animatronic_%28Chandler%2C_Arizona%29.jpg
+get p_cec_band.jpg https://upload.wikimedia.org/wikipedia/commons/8/88/Munch%27s_Make_Believe_Band_%289719627140%29.jpg
+get p_cec_laguna.jpg https://upload.wikimedia.org/wikipedia/commons/a/ad/Chuck_E._Cheese_animatronic%2C_Laguna_Hills%2C_CA.jpg
+get p_cos_freddy.jpg https://upload.wikimedia.org/wikipedia/commons/d/d6/Cosplay_of_Freddy_Fazbear_from_Five_Nights_at_Freddy%27s_at_Made_in_Asia_2024.jpg
+get p_cos_nycc.png https://upload.wikimedia.org/wikipedia/commons/0/09/New_York_Comic-Con_2023_-_Cosplay_of_Freddy_Fazbear.png
+get p_logo1.png https://upload.wikimedia.org/wikipedia/commons/b/b1/Five_Nights_at_Freddy%27s_Logo.png
+get p_movielogo.png https://upload.wikimedia.org/wikipedia/commons/9/9a/Five_Nights_at_Freddy%27s_Movie_Logo.png
