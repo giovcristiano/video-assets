@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/project-thread-xnonhu"]
-    paths: ["fnaf/h1/fetch_fnaf.py", "fnaf/h1/yt_list.txt", ".github/workflows/fnaf_fetch.yml"]
+    paths: ["fnaf/h1/fetch_fnaf.py", "fnaf/h1/yt_list.txt", "fnaf/h1/web_list.txt", "fnaf/h1/parts_now.txt", ".github/workflows/fnaf_fetch.yml"]
 permissions:
   contents: write
 jobs:
@@ -13,16 +13,22 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ["steam", "yt", "teasers", "commons"]
+        part: ["steam", "yt", "teasers", "commons", "web"]
     steps:
       - uses: actions/checkout@v4
         with: {lfs: false}
-      - uses: actions/setup-python@v5
+      - id: chk
+        run: if grep -qx "${{ matrix.part }}" fnaf/h1/parts_now.txt; then echo "go=true" >> $GITHUB_OUTPUT; fi
+      - if: steps.chk.outputs.go == 'true'
+        uses: actions/setup-python@v5
         with: {python-version: "3.11"}
-      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg && pip install -q requests yt-dlp
-      - env: {PART: "${{ matrix.part }}"}
+      - if: steps.chk.outputs.go == 'true'
+        run: (timeout 300 sudo apt-get -qq -o Acquire::Retries=3 update; timeout 400 sudo apt-get -qq install -y ffmpeg) ; pip install -q requests yt-dlp
+      - if: steps.chk.outputs.go == 'true'
+        env: {PART: "${{ matrix.part }}"}
         run: timeout 55m python fnaf/h1/fetch_fnaf.py || true
       - name: commit to the working branch
+        if: steps.chk.outputs.go == 'true'
         run: |
           find out -name '*.mp4' -size +90M | while read f; do ffmpeg -v error -i "$f" -c copy -map 0 -f segment -segment_time 45 -reset_timestamps 1 "${f%.mp4}_seg%02d.mp4" && rm "$f"; done
           find out -type f -size +95M -delete

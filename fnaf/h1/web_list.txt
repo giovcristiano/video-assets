@@ -1,0 +1,7 @@
+# Chipper & Sons Lumber Co. (2013): IndieDB and Desura media
+scrape chip_indiedb https://www.indiedb.com/games/chipper-sons-lumber-co/images (?:https?:)?//media\.indiedb\.com/images/games/[^"'\s>]+?\.(?:jpg|png)
+scrape chip_desura https://web.archive.org/web/2014/http://www.desura.com/games/chipper-sons-lumber-co/images (?:https?:)?//(?:web\.archive\.org/web/[0-9]+(?:im_)?/)?(?:https?://)?media\.desura\.com/images/[^"'\s>]+?\.(?:jpg|png)
+scrape chip_gl https://web.archive.org/web/2014/http://steamcommunity.com/sharedfiles/filedetails/?id=170203617 https://(?:web\.archive\.org/web/[0-9]+(?:im_)?/)?https?://(?:images\.akamai\.steamusercontent\.com|cloud-3\.steamusercontent\.com)/ugc/[^"'\s>]+
+scrape chip_search https://www.indiedb.com/search?q=chipper https://www\.indiedb\.com/games/[a-z0-9-]+
+scrape tdh_indiedb https://www.indiedb.com/games/the-desolate-hope/images (?:https?:)?//media\.indiedb\.com/images/games/[^"'\s>]+?\.(?:jpg|png)
+scrape fnaf_indiedb https://www.indiedb.com/games/five-nights-at-freddys/images (?:https?:)?//media\.indiedb\.com/images/games/[^"'\s>]+?\.(?:jpg|png)

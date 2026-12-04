@@ -71,4 +71,30 @@ elif PART == 'commons':
                            'license': em.get('LicenseShortName', {}).get('value'), 'artist': em.get('Artist', {}).get('value'), 'desc': (em.get('ImageDescription', {}).get('value') or '')[:300]})
         time.sleep(1)
     json.dump(res, open(f'{O}/commons/search.json', 'w'), indent=1)
+elif PART == 'web':
+    # fnaf/h1/web_list.txt: "get <name> <url>" saves one file; "scrape <prefix> <page url> <regex>" saves every link on the page that matches
+    import re, time
+    os.makedirs('out/web', exist_ok=True); H = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36'}
+    for ln in open('fnaf/h1/web_list.txt'):
+        a = ln.split()
+        if not a or a[0].startswith('#'): continue
+        try:
+            if a[0] == 'get':
+                r = requests.get(a[2], headers=H, timeout=60); L(a[1], r.status_code, len(r.content))
+                if r.ok: open(f'out/web/{a[1]}', 'wb').write(r.content)
+            elif a[0] == 'scrape':
+                r = requests.get(a[2], headers=H, timeout=60); L('page', a[2], r.status_code, len(r.text))
+                open(f'out/web/{a[1]}_page.html', 'w').write(r.text)
+                seen = []
+                for u in re.findall(a[3], r.text):
+                    u = u.replace('&amp;', '&')
+                    if u.startswith('//'): u = 'https:' + u
+                    if u in seen: continue
+                    seen.append(u)
+                for i, u in enumerate(seen[:80]):
+                    q = requests.get(u, headers=H, timeout=60); ext = os.path.splitext(u.split('?')[0])[1][:5] or '.jpg'
+                    L(' ', u, q.status_code, len(q.content))
+                    if q.ok and len(q.content) > 5000: open(f'out/web/{a[1]}_{i:02d}{ext}', 'wb').write(q.content)
+                    time.sleep(.5)
+        except Exception as e: L('ERR', ln.strip(), e)
 L('DONE', PART)
