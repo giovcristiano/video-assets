@@ -21,7 +21,7 @@ ERA = {'n': 1, 'i': {k: 0 for k in POOL}}
 # ---- real moving footage (h1/clips.py): which sources each chapter draws on, in order; a clip is not shown twice until its source has run out
 CJ = json.load(open(f'{ROOT}/h1/clips.json')) if os.path.exists(f'{ROOT}/h1/clips.json') else {'clips': {}, 'pools': {}}
 CL, VP = CJ['clips'], {k: [c for c in v if os.path.exists(f'{ROOT}/rm/public/a/vid/{c}.mp4')] for k, v in CJ['pools'].items()}
-VERA = {1: ['alpha', 'anniv10'], 2: ['alpha', 'anniv10'], 3: ['alpha', 'xbox360'], 4: ['alpha', 'pe', 'xbox360'], 5: ['xbox360', 'pe', 'aquatic'], 6: ['aquatic', 'village', 'bedrock'], 7: ['bedrock', 'village', 'aquatic', 'earth'], 8: ['caves1', 'caves2', 'wild', 'trails', 'tricky', 'dungeons', 'legends', 'vibrant'], 9: ['tiny', 'chaos', 'mounts', 'copper', 'garden', 'anniv15']}
+VERA = {1: ['alpha', 'xbox360'], 2: ['alpha', 'xbox360'], 3: ['alpha', 'xbox360'], 4: ['alpha', 'pe', 'xbox360'], 5: ['xbox360', 'pe', 'aquatic'], 6: ['aquatic', 'village', 'bedrock'], 7: ['bedrock', 'village', 'aquatic', 'earth'], 8: ['caves1', 'caves2', 'wild', 'trails', 'tricky', 'dungeons', 'legends', 'vibrant'], 9: ['tiny', 'chaos', 'mounts', 'copper', 'garden', 'vibrant']}
 VI = {}; VUSE = []
 def nclip(srcs=None):
     srcs = [s for s in (srcs or VERA[ERA['n']]) if VP.get(s)]
