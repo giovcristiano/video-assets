@@ -1,0 +1,2205 @@
+{
+ "total": 281.873,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "mc_chapter",
+   "props": {
+    "n": 8,
+    "title": "The Biggest Game Ever",
+    "q": "How do you grow the biggest game ever made?",
+    "photo": "c_mclive26",
+    "all": [
+     "The Commodore",
+     "Cave Game",
+     "Alpha",
+     "MineCon",
+     "Everywhere",
+     "My Sanity",
+     "Microsoft's Minecraft",
+     "The Biggest Game Ever",
+     "Still Building"
+    ],
+    "years": [
+     "1979 to 2009",
+     "2009",
+     "2010",
+     "2011",
+     "2012 to 2014",
+     "2014",
+     "2014 to 2019",
+     "2020 to 2025",
+     "2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "two",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_debug",
+      "title": "May 2020, the 11th birthday",
+      "lines": [
+       {
+        "k": "Copies sold",
+        "to": 200,
+        "unit": " million",
+        "at": [
+         "t",
+         -0.6
+        ]
+       },
+       {
+        "k": "Players a month",
+        "to": 126,
+        "unit": " million",
+        "vc": "#ffff55",
+        "at": [
+         "p",
+         -1.2
+        ]
+       }
+      ],
+      "at": [
+       "t",
+       -1.2999999999999998
+      ],
+      "out": 11.14
+     }
+    ],
+    "seed": 138,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 12.338,
+   "cues": {
+    "e": 2.01,
+    "t": 5.21,
+    "p": 9.77,
+    "L_p8_01": 0.25,
+    "E_p8_01": 10.588
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     11.31
+    ],
+    [
+     "roll",
+     12.01,
+     13.31
+    ],
+    [
+     "land",
+     13.31
+    ],
+    [
+     "roll",
+     15.97,
+     17.27
+    ],
+    [
+     "land",
+     17.27
+    ]
+   ]
+  },
+  {
+   "name": "studios",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_title",
+      "title": "MOJANG STUDIOS",
+      "sub": "The new name, 17 May 2020",
+      "buttons": [],
+      "splash": "Several studios!",
+      "splashAt": [
+       "s",
+       0.4
+      ],
+      "s": 150,
+      "at": 0,
+      "out": 5.97
+     }
+    ],
+    "seed": 139,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 19.738,
+   "dur": 9.022,
+   "cues": {
+    "s": 2.97,
+    "L_p8_01b": 0.25,
+    "E_p8_01b": 7.272
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01b"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.738
+    ],
+    [
+     "pop",
+     23.108
+    ]
+   ]
+  },
+  {
+   "name": "rtx",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "items": [
+       {
+        "icon": "torch",
+        "label": "Real light",
+        "at": [
+         "l",
+         -0.1
+        ]
+       },
+       {
+        "icon": "water",
+        "label": "Reflections",
+        "at": [
+         "f",
+         -0.1
+        ]
+       }
+      ],
+      "label": "Ray tracing, April 2020",
+      "sub": "A test version, with Nvidia",
+      "labelAt": [
+       "r",
+       -0.3
+      ],
+      "at": [
+       "l",
+       -0.7999999999999999
+      ],
+      "out": 9.83
+     }
+    ],
+    "seed": 140,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 28.76,
+   "dur": 11.031,
+   "cues": {
+    "n": 1.388,
+    "r": 4.108,
+    "l": 5.228,
+    "f": 5.948,
+    "L_p8_01c": 0.25,
+    "E_p8_01c": 9.281
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01c"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.188
+    ],
+    [
+     "pop",
+     33.888
+    ],
+    [
+     "pop",
+     34.608
+    ]
+   ]
+  },
+  {
+   "name": "dungeons",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "big": true,
+      "items": [
+       {
+        "icon": "sword",
+        "title": "May 2020",
+        "t": "Minecraft Dungeons",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "d",
+       -0.8999999999999999
+      ],
+      "out": 4.23
+     }
+    ],
+    "seed": 141,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_06",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 39.791,
+   "dur": 7.59,
+   "cues": {
+    "s": 0.672,
+    "d": 1.832,
+    "L_p8_02": 0.25,
+    "E_p8_02": 5.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.723
+    ],
+    [
+     "pop",
+     41.423
+    ],
+    [
+     "whoosh1",
+     41.323
+    ]
+   ]
+  },
+  {
+   "name": "nether2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_dig",
+      "title": "The Nether",
+      "layers": [
+       {
+        "tex": "netherrack",
+        "label": "The Nether, 2010",
+        "at": 0.3
+       },
+       {
+        "tex": "netherrack",
+        "label": "Nether Update, 2020",
+        "sub": "New biomes, new creatures",
+        "c": "#ffff55",
+        "at": [
+         "b",
+         -0.4
+        ]
+       }
+      ],
+      "at": 0,
+      "out": 6.48
+     }
+    ],
+    "seed": 142,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 47.381,
+   "dur": 10.53,
+   "cues": {
+    "j": 0.517,
+    "b": 4.277,
+    "t": 6.437,
+    "L_p8_02b": 0.25,
+    "E_p8_02b": 8.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02b"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.381
+    ],
+    [
+     "thud",
+     47.681
+    ],
+    [
+     "thud",
+     51.258
+    ]
+   ]
+  },
+  {
+   "name": "mau",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "o",
+       -0.6
+      ],
+      "dur": 1.6,
+      "from": 126,
+      "to": 140,
+      "unit": "M",
+      "label": "Monthly players, April 2021",
+      "out": 6.18
+     }
+    ],
+    "seed": 143,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_08",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 57.911,
+   "dur": 7.381,
+   "cues": {
+    "a": 0.602,
+    "o": 2.322,
+    "L_p8_03": 0.25,
+    "E_p8_03": 5.631
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.633
+    ],
+    [
+     "roll",
+     59.633,
+     61.233
+    ],
+    [
+     "land",
+     61.233
+    ]
+   ]
+  },
+  {
+   "name": "split",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_rows",
+      "title": "Caves and Cliffs, 2021: one update, two parts",
+      "rows": [
+       {
+        "icon": "pick",
+        "label": "Part one",
+        "v": "June 2021",
+        "at": [
+         "j",
+         -0.2
+        ]
+       },
+       {
+        "icon": "pick",
+        "label": "Part two",
+        "v": "November 2021",
+        "at": [
+         "n",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "j",
+       -0.8999999999999999
+      ],
+      "out": 9.89
+     }
+    ],
+    "seed": 144,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 65.292,
+   "dur": 11.088,
+   "cues": {
+    "s": 2.708,
+    "j": 7.508,
+    "n": 8.468,
+    "L_p8_03b": 0.25,
+    "E_p8_03b": 9.338
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03b"
+   ],
+   "snd": [
+    [
+     "ui",
+     71.9
+    ],
+    [
+     "tick",
+     72.6
+    ],
+    [
+     "tick",
+     73.56
+    ]
+   ]
+  },
+  {
+   "name": "crunch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_book",
+      "head": "Mojang, 2021: why",
+      "lines": [
+       {
+        "t": "To avoid crunch.",
+        "at": [
+         "c",
+         -0.4
+        ],
+        "type": 0.7
+       },
+       {
+        "t": "The pandemic made working together harder.",
+        "at": [
+         "p",
+         -0.3
+        ],
+        "type": 1.4
+       }
+      ],
+      "at": [
+       "c",
+       -1.1
+      ],
+      "out": 6.24
+     }
+    ],
+    "seed": 145,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 76.38,
+   "dur": 7.439,
+   "cues": {
+    "c": 1.54,
+    "p": 3.14,
+    "L_p8_03c": 0.25,
+    "E_p8_03c": 5.689
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03c"
+   ],
+   "snd": [
+    [
+     "ui",
+     76.82
+    ],
+    [
+     "type",
+     77.52,
+     0.7,
+     5
+    ],
+    [
+     "type",
+     79.22,
+     1.4,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "earthend",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_dead",
+      "at": [
+       "s",
+       -0.3
+      ],
+      "title": "Minecraft Earth",
+      "sub": "Shut down, 30 June 2021",
+      "subAt": [
+       "s",
+       1.4
+      ],
+      "buttons": [
+       "Free copy of Minecraft for buyers"
+      ],
+      "out": 7.02
+     }
+    ],
+    "seed": 146,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 83.819,
+   "dur": 11.54,
+   "cues": {
+    "d": 1.421,
+    "s": 3.021,
+    "f": 8.101,
+    "L_p8_04": 0.25,
+    "E_p8_04": 9.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     86.54
+    ],
+    [
+     "sub",
+     86.54
+    ],
+    [
+     "stamp",
+     86.69
+    ]
+   ]
+  },
+  {
+   "name": "pandemic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_trails_05",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.0985000000000005,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_06",
+      "at": 3.7,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.0985000000000005,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 147,
+    "flat": true
+   },
+   "start": 95.359,
+   "dur": 7.397,
+   "cues": {
+    "L_p8_04b": 0.2,
+    "E_p8_04b": 6.797
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04b"
+   ],
+   "snd": [
+    [
+     "paper",
+     95.359
+    ],
+    [
+     "paper",
+     98.859
+    ]
+   ]
+  },
+  {
+   "name": "trillion",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_servers",
+      "title": "YouTube",
+      "rows": [
+       {
+        "icon": "film",
+        "name": "Minecraft videos",
+        "motd": "Views, late 2021",
+        "mc": "#ffff55",
+        "players": "1,000,000,000,000",
+        "at": [
+         "t",
+         -0.4
+        ]
+       }
+      ],
+      "at": [
+       "t",
+       -1.1
+      ],
+      "out": 6.49
+     }
+    ],
+    "seed": 148,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 102.756,
+   "dur": 7.689,
+   "cues": {
+    "l": 0.522,
+    "t": 3.962,
+    "L_p8_05": 0.25,
+    "E_p8_05": 5.939
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     105.618
+    ],
+    [
+     "tick",
+     106.318
+    ]
+   ]
+  },
+  {
+   "name": "trillion2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "o",
+       -0.5
+      ],
+      "dur": 1.6,
+      "from": 1,
+      "to": 1.5,
+      "dec": 1,
+      "unit": " trillion",
+      "label": "Minecraft views on YouTube, 2024",
+      "out": 6.75
+     }
+    ],
+    "seed": 149,
+    "flat": true,
+    "bg": {
+     "src": "g_dungeons_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 110.445,
+   "dur": 7.954,
+   "cues": {
+    "o": 3.985,
+    "L_p8_05b": 0.25,
+    "E_p8_05b": 6.204
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05b"
+   ],
+   "snd": [
+    [
+     "ui",
+     113.93
+    ],
+    [
+     "roll",
+     113.93,
+     115.53
+    ],
+    [
+     "land",
+     115.53
+    ]
+   ]
+  },
+  {
+   "name": "hypixel",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_servers",
+      "title": "Server list",
+      "rows": [
+       {
+        "icon": "grass",
+        "name": "Hypixel",
+        "motd": "Different players, all time (2025)",
+        "mc": "#ffff55",
+        "players": "38.7 million",
+        "at": [
+         "t",
+         -0.6
+        ]
+       },
+       {
+        "icon": "globe",
+        "name": "About half",
+        "motd": "of everyone who bought Java Edition (its estimate)",
+        "players": "",
+        "at": [
+         "a",
+         -0.1
+        ]
+       }
+      ],
+      "at": [
+       "t",
+       -1.2999999999999998
+      ],
+      "out": 10.69
+     }
+    ],
+    "seed": 150,
+    "flat": true,
+    "bg": {
+     "src": "g_dungeons_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 118.399,
+   "dur": 14.16,
+   "cues": {
+    "h": 3.511,
+    "t": 5.151,
+    "a": 8.191,
+    "L_p8_05c": 0.25,
+    "E_p8_05c": 12.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05c"
+   ],
+   "snd": [
+    [
+     "ui",
+     122.25
+    ],
+    [
+     "tick",
+     122.95
+    ],
+    [
+     "tick",
+     126.49
+    ]
+   ]
+  },
+  {
+   "name": "hytale",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_rows",
+      "title": "Hytale",
+      "rows": [
+       {
+        "icon": "cross",
+        "label": "Cancelled by Riot Games",
+        "v": "June 2025",
+        "c": "#a00000",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "icon": "key",
+        "label": "Bought back by its founder",
+        "v": "November 2025",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "icon": "check",
+        "label": "Early access",
+        "v": "January 2026",
+        "c": "#1a6a00",
+        "at": [
+         "e",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "c",
+       -0.8999999999999999
+      ],
+      "out": 16.78
+     }
+    ],
+    "seed": 151,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 132.559,
+   "dur": 17.984,
+   "cues": {
+    "h": 3.551,
+    "r": 4.591,
+    "c": 7.111,
+    "b": 11.171,
+    "e": 13.211,
+    "L_p8_05d": 0.25,
+    "E_p8_05d": 9.308,
+    "L_p8_05e": 9.608,
+    "E_p8_05e": 16.234
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05d",
+    "p8_05e"
+   ],
+   "snd": [
+    [
+     "ui",
+     138.77
+    ],
+    [
+     "tick",
+     139.47
+    ],
+    [
+     "tick",
+     143.43
+    ],
+    [
+     "tick",
+     145.57
+    ]
+   ]
+  },
+  {
+   "name": "legends",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hearts",
+      "from": 10,
+      "to": 0,
+      "at": [
+       "s",
+       -0.2
+      ],
+      "dur": 2.0,
+      "label": "Minecraft Legends",
+      "lines": [
+       {
+        "t": "Out in April 2023",
+        "at": [
+         "a",
+         0
+        ]
+       },
+       {
+        "t": "Last update: January 2024",
+        "c": "#ff5555",
+        "at": [
+         "s",
+         0.4
+        ]
+       }
+      ],
+      "out": 8.16
+     }
+    ],
+    "seed": 152,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 150.543,
+   "dur": 9.36,
+   "cues": {
+    "a": 0.513,
+    "l": 2.833,
+    "s": 4.993,
+    "L_p8_06": 0.25,
+    "E_p8_06": 7.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     155.336
+    ],
+    [
+     "ticks",
+     155.336,
+     6,
+     0.3333333333333333
+    ],
+    [
+     "tick",
+     151.056
+    ],
+    [
+     "tick",
+     155.936
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "t",
+       -0.6
+      ],
+      "dur": 1.6,
+      "from": 200,
+      "to": 300,
+      "unit": "M",
+      "label": "Copies sold, October 2023",
+      "out": 5.25
+     }
+    ],
+    "seed": 153,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 159.903,
+   "dur": 6.447,
+   "cues": {
+    "o": 0.633,
+    "t": 2.993,
+    "L_p8_07": 0.25,
+    "E_p8_07": 4.697
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     162.296
+    ],
+    [
+     "roll",
+     162.296,
+     163.896
+    ],
+    [
+     "land",
+     163.896
+    ]
+   ]
+  },
+  {
+   "name": "mobvote",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_rows",
+      "title": "Mob vote, October 2023",
+      "rows": [
+       {
+        "icon": "heart",
+        "label": "Crab",
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "icon": "heart",
+        "label": "Armadillo",
+        "at": [
+         "a",
+         -0.1
+        ]
+       },
+       {
+        "icon": "heart",
+        "label": "Penguin",
+        "at": [
+         "p",
+         -0.1
+        ]
+       }
+      ],
+      "at": [
+       "c",
+       -0.7999999999999999
+      ],
+      "out": 17.63
+     }
+    ],
+    "seed": 154,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 166.35,
+   "dur": 20.828,
+   "cues": {
+    "s": 0.467,
+    "l": 9.547,
+    "c": 13.207,
+    "a": 13.967,
+    "p": 15.127,
+    "L_p8_07b": 0.25,
+    "E_p8_07b": 10.365,
+    "L_p8_07c": 10.665,
+    "E_p8_07c": 19.078
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07b",
+    "p8_07c"
+   ],
+   "snd": [
+    [
+     "ui",
+     178.757
+    ],
+    [
+     "tick",
+     179.457
+    ],
+    [
+     "tick",
+     180.217
+    ],
+    [
+     "tick",
+     181.377
+    ]
+   ]
+  },
+  {
+   "name": "petition",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "t",
+       -0.6
+      ],
+      "dur": 3.4,
+      "to": 530000,
+      "unit": "+",
+      "label": "Signatures to end the mob vote",
+      "sub": "Petition opened 6 October 2023",
+      "subAt": [
+       "s",
+       -0.1
+      ],
+      "out": 10.54
+     }
+    ],
+    "seed": 155,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 187.178,
+   "dur": 11.738,
+   "cues": {
+    "s": 2.379,
+    "t": 4.219,
+    "f": 7.659,
+    "L_p8_07d": 0.25,
+    "E_p8_07d": 9.988
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07d"
+   ],
+   "snd": [
+    [
+     "ui",
+     190.797
+    ],
+    [
+     "roll",
+     190.797,
+     194.197
+    ],
+    [
+     "land",
+     194.197
+    ]
+   ]
+  },
+  {
+   "name": "retired",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_dead",
+      "at": [
+       "r",
+       -0.3
+      ],
+      "title": "Mob vote",
+      "sub": "Retired, September 2024",
+      "buttons": [],
+      "out": 4.72
+     }
+    ],
+    "seed": 156,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_06",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 198.916,
+   "dur": 5.92,
+   "cues": {
+    "r": 2.801,
+    "L_p8_07e": 0.25,
+    "E_p8_07e": 4.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07e"
+   ],
+   "snd": [
+    [
+     "ui",
+     201.417
+    ],
+    [
+     "sub",
+     201.417
+    ],
+    [
+     "stamp",
+     201.567
+    ]
+   ]
+  },
+  {
+   "name": "drops",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_days",
+      "at": [
+       "s",
+       -0.3
+      ],
+      "dur": 3.4,
+      "from": 1,
+      "to": 4,
+      "label": "One big update a year...",
+      "sub": "...or game drops, several times a year",
+      "subAt": [
+       "s",
+       0.2
+      ],
+      "out": 8.43
+     }
+    ],
+    "seed": 157,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 204.836,
+   "dur": 9.634,
+   "cues": {
+    "o": 3.586,
+    "s": 5.186,
+    "y": 6.546,
+    "L_p8_08": 0.25,
+    "E_p8_08": 7.884
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     209.722
+    ],
+    [
+     "ticks",
+     209.722,
+     3,
+     1.1333333333333333
+    ],
+    [
+     "land",
+     213.122
+    ]
+   ]
+  },
+  {
+   "name": "vibrant",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "items": [
+       {
+        "icon": "torch",
+        "label": "Dynamic shadows",
+        "at": [
+         "d",
+         -0.1
+        ]
+       },
+       {
+        "icon": "water",
+        "label": "Reflections",
+        "at": [
+         "r",
+         -0.1
+        ]
+       },
+       {
+        "icon": "potion",
+        "label": "Fog",
+        "at": [
+         "f",
+         -0.1
+        ]
+       }
+      ],
+      "label": "Vibrant Visuals, 2025",
+      "sub": "No expensive graphics card needed",
+      "labelAt": [
+       "v",
+       -0.2
+      ],
+      "at": [
+       "d",
+       -0.7999999999999999
+      ],
+      "out": 9.67
+     }
+    ],
+    "seed": 158,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_08",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 214.47,
+   "dur": 10.871,
+   "cues": {
+    "v": 2.272,
+    "d": 3.712,
+    "r": 4.992,
+    "f": 6.032,
+    "e": 7.592,
+    "L_p8_09": 0.25,
+    "E_p8_09": 9.121
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     217.382
+    ],
+    [
+     "pop",
+     218.082
+    ],
+    [
+     "pop",
+     219.362
+    ],
+    [
+     "pop",
+     220.402
+    ]
+   ]
+  },
+  {
+   "name": "chase",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "big": true,
+      "items": [
+       {
+        "icon": "star",
+        "title": "June 2025",
+        "t": "Vibrant Visuals arrive with Chase the Skies",
+        "at": [
+         "c",
+         -0.3
+        ]
+       }
+      ],
+      "at": [
+       "c",
+       -1.0
+      ],
+      "out": 5.75
+     }
+    ],
+    "seed": 159,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 225.341,
+   "dur": 6.951,
+   "cues": {
+    "c": 3.921,
+    "L_p8_09b": 0.25,
+    "E_p8_09b": 5.201
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09b"
+   ],
+   "snd": [
+    [
+     "ui",
+     228.262
+    ],
+    [
+     "pop",
+     228.962
+    ],
+    [
+     "whoosh1",
+     228.862
+    ]
+   ]
+  },
+  {
+   "name": "film",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "t",
+       -0.6
+      ],
+      "dur": 1.6,
+      "to": 313,
+      "cur": "$",
+      "unit": "M",
+      "label": "A Minecraft Movie: first week, worldwide",
+      "sub": "A record for a video game adaptation",
+      "subAt": [
+       "r",
+       -0.2
+      ],
+      "out": 14.53
+     }
+    ],
+    "seed": 160,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 232.292,
+   "dur": 15.727,
+   "cues": {
+    "f": 2.521,
+    "t": 7.141,
+    "r": 11.901,
+    "L_p8_10": 0.25,
+    "E_p8_10": 3.261,
+    "L_p8_11": 3.561,
+    "E_p8_11": 13.977
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_10",
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     238.833
+    ],
+    [
+     "roll",
+     238.833,
+     240.433
+    ],
+    [
+     "land",
+     240.433
+    ]
+   ]
+  },
+  {
+   "name": "stars",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_jackblack",
+      "at": 0.0,
+      "credit": "",
+      "label": "Jack Black and Jason Momoa",
+      "sub": "A Minecraft Movie, 2025",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3135,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 22%"
+     },
+     {
+      "k": "zphoto",
+      "src": "p_momoa",
+      "at": 2.91,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3135,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 22%"
+     }
+    ],
+    "seed": 161,
+    "flat": true
+   },
+   "start": 248.019,
+   "dur": 5.827,
+   "cues": {
+    "L_p8_11b": 0.2,
+    "E_p8_11b": 5.377
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11b"
+   ],
+   "snd": [
+    [
+     "paper",
+     248.019
+    ],
+    [
+     "paper",
+     250.729
+    ]
+   ]
+  },
+  {
+   "name": "critics",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hearts",
+      "from": 10,
+      "to": 4.7,
+      "at": [
+       "f",
+       -0.4
+      ],
+      "dur": 1.6,
+      "label": "Critics who liked it: 47%",
+      "lines": [
+       {
+        "t": "Worldwide box office: $961 million",
+        "c": "#ffff55",
+        "at": [
+         "n",
+         -0.4
+        ]
+       }
+      ],
+      "out": 6.82
+     }
+    ],
+    "seed": 162,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 253.846,
+   "dur": 8.021,
+   "cues": {
+    "f": 0.717,
+    "n": 3.657,
+    "L_p8_12": 0.25,
+    "E_p8_12": 2.886,
+    "L_p8_13": 3.186,
+    "E_p8_13": 6.271
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12",
+    "p8_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     254.163
+    ],
+    [
+     "ticks",
+     254.163,
+     6,
+     0.26666666666666666
+    ],
+    [
+     "tick",
+     257.103
+    ]
+   ]
+  },
+  {
+   "name": "sequel",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_days",
+      "at": [
+       "s",
+       -0.2
+      ],
+      "dur": 2.2,
+      "from": 1,
+      "to": 23,
+      "label": "The sequel: 23 July 2027",
+      "out": 4.51
+     }
+    ],
+    "seed": 163,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 261.867,
+   "dur": 5.706,
+   "cues": {
+    "s": 0.516,
+    "t": 1.716,
+    "L_p8_14": 0.25,
+    "E_p8_14": 3.956
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     262.183
+    ],
+    [
+     "ticks",
+     262.183,
+     10,
+     0.22000000000000003
+    ],
+    [
+     "land",
+     264.383
+    ]
+   ]
+  },
+  {
+   "name": "breathe8",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_trails_06",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_07",
+      "at": 2.74,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_01",
+      "at": 5.48,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_02",
+      "at": 8.22,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_d25_02",
+      "at": 10.96,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 164,
+    "flat": true
+   },
+   "start": 267.573,
+   "dur": 14.0,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     267.573
+    ],
+    [
+     "paper",
+     270.113
+    ],
+    [
+     "paper",
+     272.853
+    ],
+    [
+     "paper",
+     275.593
+    ],
+    [
+     "paper",
+     278.333
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 7.65,
+   "dur": 10.338,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01.wav",
+   "text": "In May 2020, on its eleventh birthday, Mojang said Minecraft had sold two hundred million copies, and had one hundred and twenty-six million players a month."
+  },
+  {
+   "id": "p8_01b",
+   "start": 19.988,
+   "dur": 7.022,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01b.wav",
+   "text": "On the same day, the company changed its name to Mojang Studios, to show that it had grown into several studios."
+  },
+  {
+   "id": "p8_01c",
+   "start": 29.01,
+   "dur": 9.031,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_01c.wav",
+   "text": "A month earlier, Nvidia had released a test version of Minecraft with ray tracing, real light and reflections, for players with its newest graphics cards."
+  },
+  {
+   "id": "p8_02",
+   "start": 40.041,
+   "dur": 5.59,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_02.wav",
+   "text": "That same month, it released Minecraft Dungeons, a dungeon crawler built with another studio."
+  },
+  {
+   "id": "p8_02b",
+   "start": 47.631,
+   "dur": 8.53,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_02b.wav",
+   "text": "In June 2020, the Nether Update gave the fiery underworld new biomes and new creatures, ten years after it first appeared."
+  },
+  {
+   "id": "p8_03",
+   "start": 58.161,
+   "dur": 5.381,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_03.wav",
+   "text": "By April 2021, there were one hundred and forty million monthly players."
+  },
+  {
+   "id": "p8_03b",
+   "start": 65.542,
+   "dur": 9.088,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_03b.wav",
+   "text": "The next update was so big that Mojang split it in two. Caves and Cliffs arrived in two parts in 2021, in June and in November."
+  },
+  {
+   "id": "p8_03c",
+   "start": 76.63,
+   "dur": 5.439,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_03c.wav",
+   "text": "Mojang said it wanted to avoid crunch, and that the pandemic had made working together harder."
+  },
+  {
+   "id": "p8_04",
+   "start": 84.069,
+   "dur": 9.54,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_04.wav",
+   "text": "Minecraft Earth did not last. It was shut down on the thirtieth of June, 2021. Players who had spent money in it were given a free copy of Minecraft."
+  },
+  {
+   "id": "p8_04b",
+   "start": 95.559,
+   "dur": 6.597,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_04b.wav",
+   "text": "Mojang blamed the pandemic. A game built around walking around outside no longer fitted the world."
+  },
+  {
+   "id": "p8_05",
+   "start": 103.006,
+   "dur": 5.689,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05.wav",
+   "text": "In late 2021, Minecraft videos on YouTube passed one trillion views."
+  },
+  {
+   "id": "p8_05b",
+   "start": 110.695,
+   "dur": 5.954,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05b.wav",
+   "text": "By 2024, YouTube said Minecraft videos had passed one and a half trillion views."
+  },
+  {
+   "id": "p8_05c",
+   "start": 118.649,
+   "dur": 12.16,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05c.wav",
+   "text": "Players ran their own worlds, too. The biggest server, Hypixel, says nearly thirty-nine million different players have joined it. About half, it estimates, of everyone who ever bought the Java version."
+  },
+  {
+   "id": "p8_05d",
+   "start": 132.809,
+   "dur": 9.058,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05d.wav",
+   "text": "Hypixel's founders set out to make a game of their own, called Hytale. Riot Games, which had bought their studio, cancelled it in June 2025."
+  },
+  {
+   "id": "p8_05e",
+   "start": 142.167,
+   "dur": 6.626,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_05e.wav",
+   "text": "That November, the founder bought it back. Hytale went into early access in January 2026."
+  },
+  {
+   "id": "p8_06",
+   "start": 150.793,
+   "dur": 7.36,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_06.wav",
+   "text": "In April 2023 came Minecraft Legends, a strategy game. It stopped receiving updates the following January."
+  },
+  {
+   "id": "p8_07",
+   "start": 160.153,
+   "dur": 4.447,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07.wav",
+   "text": "In October 2023, sales passed three hundred million."
+  },
+  {
+   "id": "p8_07b",
+   "start": 166.6,
+   "dur": 10.115,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07b.wav",
+   "text": "Since 2017, players had been voting, usually once a year at Minecraft Live, on which of three new creatures would join the game. The other two were left out."
+  },
+  {
+   "id": "p8_07c",
+   "start": 177.015,
+   "dur": 8.413,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07c.wav",
+   "text": "In October 2023, the choice was a crab, an armadillo, or a penguin. Players had had enough of losing creatures they liked."
+  },
+  {
+   "id": "p8_07d",
+   "start": 187.428,
+   "dur": 9.738,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07d.wav",
+   "text": "A petition to end the vote went up on the sixth of October. It passed three hundred thousand signatures in a few days, and more than five hundred and thirty thousand in the end."
+  },
+  {
+   "id": "p8_07e",
+   "start": 199.166,
+   "dur": 3.92,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_07e.wav",
+   "text": "In September 2024, Mojang retired the mob vote."
+  },
+  {
+   "id": "p8_08",
+   "start": 205.086,
+   "dur": 7.634,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_08.wav",
+   "text": "Mojang also changed how the game grows. Instead of one big update a year, smaller game drops, several times a year."
+  },
+  {
+   "id": "p8_09",
+   "start": 214.72,
+   "dur": 8.871,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_09.wav",
+   "text": "In 2025, it announced Vibrant Visuals. Dynamic shadows, reflections and fog, without the need for an expensive graphics card."
+  },
+  {
+   "id": "p8_09b",
+   "start": 225.591,
+   "dur": 4.951,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_09b.wav",
+   "text": "It arrived in June 2025, as part of an update called Chase the Skies."
+  },
+  {
+   "id": "p8_10",
+   "start": 232.542,
+   "dur": 3.011,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_10.wav",
+   "text": "And in April 2025, there was a film."
+  },
+  {
+   "id": "p8_11",
+   "start": 235.853,
+   "dur": 10.416,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_11.wav",
+   "text": "A Minecraft Movie, directed by Jared Hess, made three hundred and thirteen million dollars around the world in its first week. A record for a video game adaptation."
+  },
+  {
+   "id": "p8_11b",
+   "start": 248.219,
+   "dur": 5.177,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_11b.wav",
+   "text": "It starred Jack Black, as Steve, the game's default character, and Jason Momoa."
+  },
+  {
+   "id": "p8_12",
+   "start": 254.096,
+   "dur": 2.636,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_12.wav",
+   "text": "Only forty-seven percent of critics liked it."
+  },
+  {
+   "id": "p8_13",
+   "start": 257.032,
+   "dur": 3.085,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_13.wav",
+   "text": "It made nine hundred and sixty-one million dollars anyway."
+  },
+  {
+   "id": "p8_14",
+   "start": 262.117,
+   "dur": 3.706,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p8_14.wav",
+   "text": "A sequel was set for the twenty-third of July, 2027."
+  }
+ ]
+}

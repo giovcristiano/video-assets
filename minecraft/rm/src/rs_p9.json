@@ -1,0 +1,1395 @@
+{
+ "total": 171.0,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "mc_chapter",
+   "props": {
+    "n": 9,
+    "title": "Still Building",
+    "q": "Is Minecraft ever going to be finished?",
+    "photo": "c_mclive26",
+    "all": [
+     "The Commodore",
+     "Cave Game",
+     "Alpha",
+     "MineCon",
+     "Everywhere",
+     "My Sanity",
+     "Microsoft's Minecraft",
+     "The Biggest Game Ever",
+     "Still Building"
+    ],
+    "years": [
+     "1979 to 2009",
+     "2009",
+     "2010",
+     "2011",
+     "2012 to 2014",
+     "2014",
+     "2014 to 2019",
+     "2020 to 2025",
+     "2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "drops26",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "items": [
+       {
+        "icon": "cake",
+        "title": "Game drop, March 2026",
+        "t": "Tiny Takeover",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "icon": "potion",
+        "title": "Game drop, June 2026",
+        "t": "Chaos Cubed",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "t",
+       -0.8999999999999999
+      ],
+      "out": 7.9
+     }
+    ],
+    "seed": 165,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 9.096,
+   "cues": {
+    "t": 3.45,
+    "c": 5.37,
+    "L_p9_01": 0.25,
+    "E_p9_01": 7.346
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.95
+    ],
+    [
+     "pop",
+     10.65
+    ],
+    [
+     "pop",
+     12.57
+    ],
+    [
+     "whoosh1",
+     10.55
+    ],
+    [
+     "whoosh1",
+     12.47
+    ]
+   ]
+  },
+  {
+   "name": "park",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_map",
+      "keep": true,
+      "title": "Minecraft World",
+      "pins": [
+       {
+        "x": 0.55,
+        "y": 0.45,
+        "t": "Chessington World of Adventures",
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "x": 0.4,
+        "y": 0.65,
+        "t": "Opening 2027",
+        "c": "#2bd42b",
+        "at": [
+         "o",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "c",
+       -0.8999999999999999
+      ],
+      "out": 11.08
+     }
+    ],
+    "seed": 166,
+    "flat": true,
+    "bg": {
+     "src": "c_chessington",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 16.496,
+   "dur": 12.281,
+   "cues": {
+    "m": 1.714,
+    "w": 3.394,
+    "c": 5.954,
+    "o": 8.754,
+    "L_p9_02": 0.25,
+    "E_p9_02": 10.531
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.55
+    ],
+    [
+     "pop",
+     22.25
+    ],
+    [
+     "pop",
+     25.05
+    ]
+   ]
+  },
+  {
+   "name": "squared",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_title",
+      "title": "MOVIE SQUARED",
+      "sub": "A Minecraft Movie Squared: the sequel",
+      "buttons": [],
+      "splash": "TwitchCon, May 2026",
+      "splashAt": [
+       "r",
+       -0.2
+      ],
+      "s": 150,
+      "at": 0,
+      "out": 7.25
+     }
+    ],
+    "seed": 167,
+    "flat": true,
+    "bg": {
+     "src": "c_mclive26",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 28.777,
+   "dur": 8.446,
+   "cues": {
+    "r": 1.833,
+    "s": 5.833,
+    "L_p9_03": 0.25,
+    "E_p9_03": 6.696
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     28.777
+    ],
+    [
+     "pop",
+     30.41
+    ]
+   ]
+  },
+  {
+   "name": "sift",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_dig",
+      "title": "Minecraft Live, 26 September 2026",
+      "layers": [
+       {
+        "tex": "grass",
+        "label": "The Overworld",
+        "at": 0.3
+       },
+       {
+        "tex": "netherrack",
+        "label": "The Nether, 2010",
+        "at": [
+         "s",
+         -0.6
+        ]
+       },
+       {
+        "tex": "obsidian",
+        "label": "The End, 2011",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "tex": "sand",
+        "label": "The Sift, 2027",
+        "sub": "The first new dimension in 14+ years",
+        "c": "#ffff55",
+        "at": [
+         "f",
+         -0.4
+        ]
+       },
+       {
+        "tex": "water",
+        "label": "Next drop: Deep Freeze",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "at": 0,
+      "out": 15.41
+     }
+    ],
+    "seed": 168,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 37.223,
+   "dur": 16.608,
+   "cues": {
+    "s": 3.547,
+    "f": 6.747,
+    "c": 8.187,
+    "d": 11.447,
+    "L_p9_04": 0.25,
+    "E_p9_04": 9.802,
+    "L_p9_04b": 10.102,
+    "E_p9_04b": 14.858
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_04",
+    "p9_04b"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.223
+    ],
+    [
+     "thud",
+     37.523
+    ],
+    [
+     "thud",
+     40.17
+    ],
+    [
+     "thud",
+     40.57
+    ],
+    [
+     "thud",
+     43.57
+    ],
+    [
+     "thud",
+     48.47
+    ]
+   ]
+  },
+  {
+   "name": "dungeons2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "big": true,
+      "items": [
+       {
+        "icon": "sword",
+        "title": "29 September 2026",
+        "t": "Minecraft Dungeons II",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "d",
+       -0.8999999999999999
+      ],
+      "out": 6.01
+     }
+    ],
+    "seed": 169,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 53.831,
+   "dur": 7.213,
+   "cues": {
+    "d": 2.36,
+    "t": 4.28,
+    "L_p9_05": 0.25,
+    "E_p9_05": 5.463
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     55.291
+    ],
+    [
+     "pop",
+     55.991
+    ],
+    [
+     "whoosh1",
+     55.891
+    ]
+   ]
+  },
+  {
+   "name": "fourtwofive",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_debug",
+      "title": "September 2026",
+      "lines": [
+       {
+        "k": "Copies sold",
+        "to": 425,
+        "unit": " million+",
+        "at": [
+         "f",
+         -0.6
+        ]
+       },
+       {
+        "k": "New players, every day",
+        "to": 300000,
+        "unit": "+",
+        "vc": "#ffff55",
+        "at": [
+         "t",
+         -0.6
+        ]
+       }
+      ],
+      "at": [
+       "f",
+       -1.2999999999999998
+      ],
+      "out": 10.41
+     }
+    ],
+    "seed": 170,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 61.044,
+   "dur": 15.021,
+   "cues": {
+    "f": 4.746,
+    "t": 8.406,
+    "e": 11.846,
+    "L_p9_06": 0.25,
+    "E_p9_06": 7.589,
+    "L_p9_07": 7.889,
+    "E_p9_07": 13.271
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06",
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     64.49
+    ],
+    [
+     "roll",
+     65.19,
+     66.49
+    ],
+    [
+     "land",
+     66.49
+    ],
+    [
+     "roll",
+     68.85,
+     70.15
+    ],
+    [
+     "land",
+     70.15
+    ]
+   ]
+  },
+  {
+   "name": "jebnow",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_jeb_minecon",
+      "at": 0.0,
+      "credit": "",
+      "label": "Jens Bergensten",
+      "sub": "Chief creative officer, Mojang Studios",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.336,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 25%"
+     }
+    ],
+    "seed": 171,
+    "flat": true
+   },
+   "start": 76.065,
+   "dur": 3.936,
+   "cues": {
+    "L_p9_08": 0.2,
+    "E_p9_08": 3.486
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     76.065
+    ]
+   ]
+  },
+  {
+   "name": "xbox",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_rows",
+      "title": "Mojang Studios, 2026",
+      "rows": [
+       {
+        "icon": "pad",
+        "label": "Reports directly to the Xbox division",
+        "v": "July",
+        "at": [
+         "x",
+         -0.4
+        ]
+       },
+       {
+        "icon": "crown",
+        "label": "A new chief executive, from Reddit",
+        "v": "October",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "x",
+       -1.1
+      ],
+      "out": 12.95
+     }
+    ],
+    "seed": 172,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 80.001,
+   "dur": 17.273,
+   "cues": {
+    "j": 0.61,
+    "x": 7.29,
+    "o": 9.03,
+    "c": 10.55,
+    "L_p9_08b": 0.25,
+    "E_p9_08b": 8.51,
+    "L_p9_08c": 8.81,
+    "E_p9_08c": 15.523
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08b",
+    "p9_08c"
+   ],
+   "snd": [
+    [
+     "ui",
+     86.191
+    ],
+    [
+     "tick",
+     86.891
+    ],
+    [
+     "tick",
+     90.351
+    ]
+   ]
+  },
+  {
+   "name": "notchnow",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_notch_gdc16b",
+      "at": 0.0,
+      "credit": "",
+      "label": "Markus Persson",
+      "sub": "A billionaire, with a studio of his own",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.401,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 22%"
+     },
+     {
+      "k": "zphoto",
+      "src": "p_notch_gdc16",
+      "at": 3.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.401,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 22%"
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_01",
+      "at": 6.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.401,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 22%"
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_02",
+      "at": 9.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.401,
+      "zoom": [
+       1.09,
+       1.02
+      ],
+      "pos": "50% 22%"
+     }
+    ],
+    "seed": 173,
+    "flat": true
+   },
+   "start": 97.274,
+   "dur": 12.004,
+   "cues": {
+    "L_p9_09": 0.2,
+    "E_p9_09": 3.866,
+    "L_p9_10": 4.166,
+    "E_p9_10": 11.554
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09",
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     97.274
+    ],
+    [
+     "paper",
+     100.074
+    ],
+    [
+     "paper",
+     103.074
+    ],
+    [
+     "paper",
+     106.074
+    ]
+   ]
+  },
+  {
+   "name": "poll",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_chat",
+      "msgs": [
+       {
+        "who": "notch",
+        "t": "Should I make a spiritual successor to Minecraft?",
+        "at": [
+         "w",
+         -0.1
+        ]
+       },
+       {
+        "t": "Poll on X, January 2025: most said yes",
+        "c": "#ffff55",
+        "at": [
+         "m",
+         -0.1
+        ]
+       }
+      ],
+      "bar": "",
+      "at": [
+       "w",
+       -0.7999999999999999
+      ],
+      "out": 9.55
+     }
+    ],
+    "seed": 174,
+    "flat": true,
+    "bg": {
+     "src": "g_live_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 109.278,
+   "dur": 10.75,
+   "cues": {
+    "j": 0.717,
+    "w": 3.997,
+    "m": 7.397,
+    "L_p9_10b": 0.25,
+    "E_p9_10b": 9.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.475
+    ],
+    [
+     "msg",
+     113.175
+    ],
+    [
+     "msg",
+     116.575
+    ]
+   ]
+  },
+  {
+   "name": "levers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_book",
+      "head": "Days later",
+      "lines": [
+       {
+        "t": "Successors are \"always kinda sad nostalgia dumps.\"",
+        "at": [
+         "s",
+         -1.6
+        ],
+        "type": 1.6
+       },
+       {
+        "t": "Instead: Levers and Chests, a dungeon game",
+        "c": "#7a0000",
+        "at": [
+         "l",
+         -0.5
+        ],
+        "type": 1.2
+       }
+      ],
+      "at": [
+       "s",
+       -2.3
+      ],
+      "out": 10.92
+     }
+    ],
+    "seed": 175,
+    "flat": true,
+    "bg": {
+     "src": "g_live_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 120.028,
+   "dur": 12.117,
+   "cues": {
+    "d": 0.407,
+    "s": 5.047,
+    "l": 8.527,
+    "L_p9_10c": 0.25,
+    "E_p9_10c": 10.367
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_10c"
+   ],
+   "snd": [
+    [
+     "ui",
+     122.775
+    ],
+    [
+     "type",
+     123.475,
+     1.6,
+     16
+    ],
+    [
+     "type",
+     128.055,
+     1.2,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "abandon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_book",
+      "head": "notch.net, 2014",
+      "lines": [
+       {
+        "t": "\"If I ever accidentally make something that seems to gain traction,",
+        "at": [
+         "b",
+         1.2
+        ],
+        "type": 2.6
+       },
+       {
+        "t": "I'll probably abandon it immediately.\"",
+        "at": [
+         "a",
+         -1.4
+        ],
+        "type": 1.4
+       }
+      ],
+      "at": [
+       "b",
+       0.5
+      ],
+      "out": 9.15
+     }
+    ],
+    "seed": 176,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 132.145,
+   "dur": 10.353,
+   "cues": {
+    "b": 0.325,
+    "a": 7.005,
+    "L_p9_11": 0.25,
+    "E_p9_11": 8.603
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     132.97
+    ],
+    [
+     "type",
+     133.67,
+     2.6,
+     18
+    ],
+    [
+     "type",
+     137.75,
+     1.4,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "began",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "items": [
+       {
+        "icon": "grass",
+        "label": "Grass",
+        "at": [
+         "g",
+         -0.1
+        ]
+       },
+       {
+        "icon": "cobble",
+        "label": "Cobblestone",
+        "at": [
+         "c",
+         -0.1
+        ]
+       }
+      ],
+      "label": "17 May 2009",
+      "sub": "In a browser window",
+      "labelAt": [
+       "b",
+       -0.3
+      ],
+      "at": [
+       "g",
+       -0.7999999999999999
+      ],
+      "out": 7.18
+     }
+    ],
+    "seed": 177,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 142.498,
+   "dur": 8.384,
+   "cues": {
+    "g": 1.652,
+    "c": 2.372,
+    "b": 3.332,
+    "L_p9_12": 0.25,
+    "E_p9_12": 6.634
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     143.35
+    ],
+    [
+     "pop",
+     144.05
+    ],
+    [
+     "pop",
+     144.77
+    ]
+   ]
+  },
+  {
+   "name": "seventeen",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "s",
+       -0.2
+      ],
+      "dur": 2.2,
+      "to": 425,
+      "unit": "M",
+      "label": "Seventeen years later",
+      "sub": "The best-selling video game ever made",
+      "subAt": [
+       "b",
+       -0.2
+      ],
+      "out": 5.52
+     }
+    ],
+    "seed": 178,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 150.882,
+   "dur": 6.719,
+   "cues": {
+    "s": 0.468,
+    "b": 2.588,
+    "L_p9_13": 0.25,
+    "E_p9_13": 4.969
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     151.15
+    ],
+    [
+     "roll",
+     151.15,
+     153.35
+    ],
+    [
+     "land",
+     153.35
+    ]
+   ]
+  },
+  {
+   "name": "building",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_world",
+      "at": [
+       "s",
+       -0.3
+      ],
+      "dur": 4.4,
+      "n": 6,
+      "s": 64,
+      "label": "Still being built",
+      "sub": "One block at a time",
+      "subAt": [
+       "o",
+       -0.1
+      ],
+      "out": 5.11
+     }
+    ],
+    "seed": 179,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 157.601,
+   "dur": 6.309,
+   "cues": {
+    "s": 0.87,
+    "o": 2.23,
+    "L_p9_14": 0.25,
+    "E_p9_14": 3.959
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     158.171
+    ],
+    [
+     "ticks",
+     158.171,
+     10,
+     0.44000000000000006
+    ]
+   ]
+  },
+  {
+   "name": "subscribe",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_d25_04",
+      "at": 0.0,
+      "credit": "",
+      "label": "Subscribe to Tropic Games",
+      "sub": "Which game should we tell next?",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.7950000000000004,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_01",
+      "at": 3.4,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.7950000000000004,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 180,
+    "flat": true
+   },
+   "start": 163.91,
+   "dur": 6.79,
+   "cues": {
+    "L_p9_15": 0.2,
+    "E_p9_15": 5.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     163.91
+    ],
+    [
+     "paper",
+     167.11
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 7.65,
+   "dur": 7.096,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_01.wav",
+   "text": "In 2026, the drops kept coming. Tiny Takeover in March. Chaos Cubed in June."
+  },
+  {
+   "id": "p9_02",
+   "start": 16.746,
+   "dur": 10.281,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_02.wav",
+   "text": "In March, Mojang and Merlin Entertainments announced Minecraft World, a Minecraft land at the Chessington World of Adventures theme park near London, opening in 2027."
+  },
+  {
+   "id": "p9_03",
+   "start": 29.027,
+   "dur": 6.446,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_03.wav",
+   "text": "In May, at TwitchCon in Rotterdam, the film sequel got its title. A Minecraft Movie Squared."
+  },
+  {
+   "id": "p9_04",
+   "start": 37.473,
+   "dur": 9.552,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_04.wav",
+   "text": "On the twenty-sixth of September, Minecraft Live announced The Sift. The first new dimension in the game in more than fourteen years, coming in 2027."
+  },
+  {
+   "id": "p9_04b",
+   "start": 47.325,
+   "dur": 4.756,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_04b.wav",
+   "text": "The next drop was called Deep Freeze. Ice caves, and frozen zombies."
+  },
+  {
+   "id": "p9_05",
+   "start": 54.081,
+   "dur": 5.213,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_05.wav",
+   "text": "And a sequel to Dungeons, Minecraft Dungeons Two, was set to launch three days later."
+  },
+  {
+   "id": "p9_06",
+   "start": 61.294,
+   "dur": 7.339,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_06.wav",
+   "text": "That same month, Xbox's chief executive said Minecraft had sold more than four hundred and twenty-five million copies."
+  },
+  {
+   "id": "p9_07",
+   "start": 68.933,
+   "dur": 5.382,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_07.wav",
+   "text": "More than three hundred thousand people were playing it for the first time, every single day."
+  },
+  {
+   "id": "p9_08",
+   "start": 76.265,
+   "dur": 3.286,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_08.wav",
+   "text": "Jeb is still at Mojang, as its chief creative officer."
+  },
+  {
+   "id": "p9_08b",
+   "start": 80.251,
+   "dur": 8.26,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_08b.wav",
+   "text": "In July 2026, in a shake-up of Microsoft's gaming business, Mojang was moved to report directly to the Xbox division."
+  },
+  {
+   "id": "p9_08c",
+   "start": 88.811,
+   "dur": 6.713,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_08c.wav",
+   "text": "And that October, it got a new chief executive, Maria Angelidou-Smith, the former head of product at Reddit."
+  },
+  {
+   "id": "p9_09",
+   "start": 97.474,
+   "dur": 3.666,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_09.wav",
+   "text": "Markus Persson is a billionaire, with a small studio of his own."
+  },
+  {
+   "id": "p9_10",
+   "start": 101.44,
+   "dur": 7.388,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_10.wav",
+   "text": "In 2025, he said he would make a spiritual successor to Minecraft. After talking to his team, he changed his mind."
+  },
+  {
+   "id": "p9_10b",
+   "start": 109.528,
+   "dur": 8.75,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_10b.wav",
+   "text": "In January 2025, he asked his followers on X whether he should make a spiritual successor to Minecraft. Most of them said yes."
+  },
+  {
+   "id": "p9_10c",
+   "start": 120.278,
+   "dur": 10.117,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_10c.wav",
+   "text": "Days later, he changed his mind. Successors, he wrote, are always kinda sad nostalgia dumps. He would make a dungeon game, called Levers and Chests, instead."
+  },
+  {
+   "id": "p9_11",
+   "start": 132.395,
+   "dur": 8.353,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_11.wav",
+   "text": "Back in 2014, he had written that if he ever accidentally made something that seemed to gain traction, he would probably abandon it immediately."
+  },
+  {
+   "id": "p9_12",
+   "start": 142.748,
+   "dur": 6.384,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_12.wav",
+   "text": "Minecraft began as grass and cobblestone in a browser window, posted on a forum to see what people thought."
+  },
+  {
+   "id": "p9_13",
+   "start": 151.132,
+   "dur": 4.719,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_13.wav",
+   "text": "Seventeen years later, it is the best-selling video game ever made."
+  },
+  {
+   "id": "p9_14",
+   "start": 157.851,
+   "dur": 3.709,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_14.wav",
+   "text": "And it is still being built. One block at a time."
+  },
+  {
+   "id": "p9_15",
+   "start": 164.11,
+   "dur": 4.99,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p9_15.wav",
+   "text": "If you want the entire story of another game, subscribe to Tropic Games, and tell us which one."
+  }
+ ]
+}

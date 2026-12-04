@@ -1,0 +1,1622 @@
+{
+ "total": 171.138,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "mc_chapter",
+   "props": {
+    "n": 2,
+    "title": "Cave Game",
+    "q": "What did the first version even look like?",
+    "photo": "p_notch_gdc11",
+    "all": [
+     "The Commodore",
+     "Cave Game",
+     "Alpha",
+     "MineCon",
+     "Everywhere",
+     "My Sanity",
+     "Microsoft's Minecraft",
+     "The Biggest Game Ever",
+     "Still Building"
+    ],
+    "years": [
+     "1979 to 2009",
+     "2009",
+     "2010",
+     "2011",
+     "2012 to 2014",
+     "2014",
+     "2014 to 2019",
+     "2020 to 2025",
+     "2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "cave",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_title",
+      "title": "CAVE GAME",
+      "buttons": [
+       "Play"
+      ],
+      "splash": "May 2009",
+      "splashAt": [
+       "c",
+       0
+      ],
+      "version": "The first version",
+      "versionAt": 0.4,
+      "s": 170,
+      "at": 0,
+      "out": 6.46
+     }
+    ],
+    "seed": 27,
+    "flat": true,
+    "bg": {
+     "src": "g_early_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 7.657,
+   "cues": {
+    "c": 4.81,
+    "L_p2_01": 0.25,
+    "E_p2_01": 5.907
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "pop",
+     12.21
+    ]
+   ]
+  },
+  {
+   "name": "grass",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "items": [
+       {
+        "icon": "grass",
+        "label": "Grass",
+        "at": [
+         "g",
+         -0.1
+        ]
+       },
+       {
+        "icon": "cobble",
+        "label": "Cobblestone",
+        "at": [
+         "c",
+         -0.1
+        ]
+       }
+      ],
+      "label": "Place. Remove.",
+      "sub": "That was all",
+      "labelAt": [
+       "p",
+       -0.2
+      ],
+      "at": [
+       "g",
+       -0.7999999999999999
+      ],
+      "out": 6.43
+     }
+    ],
+    "seed": 28,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 15.057,
+   "dur": 7.628,
+   "cues": {
+    "g": 1.153,
+    "c": 1.793,
+    "p": 3.553,
+    "r": 4.033,
+    "a": 4.913,
+    "L_p2_02": 0.25,
+    "E_p2_02": 5.878
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     15.41
+    ],
+    [
+     "pop",
+     16.11
+    ],
+    [
+     "pop",
+     16.75
+    ]
+   ]
+  },
+  {
+   "name": "yt",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_cmd",
+      "cmd": "Upload: \"Cave game tech test\"",
+      "at": [
+       "t",
+       -0.2
+      ],
+      "lines": [
+       {
+        "t": "13 May 2009: posted to YouTube",
+        "c": "#ffff55",
+        "at": [
+         "c",
+         0.4
+        ]
+       }
+      ],
+      "out": 6.66
+     }
+    ],
+    "seed": 29,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 22.685,
+   "dur": 7.861,
+   "cues": {
+    "t": 0.604,
+    "c": 4.324,
+    "L_p2_03": 0.25,
+    "E_p2_03": 6.111
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.089
+    ],
+    [
+     "type",
+     23.089,
+     1.16,
+     14
+    ],
+    [
+     "msg",
+     27.409
+    ]
+   ]
+  },
+  {
+   "name": "post",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_servers",
+      "title": "TIGSource forums",
+      "rows": [
+       {
+        "icon": "grass",
+        "name": "Minecraft (0.0.11a)",
+        "motd": "Playable in your web browser",
+        "players": "New thread",
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "icon": "globe",
+        "name": "17 May 2009",
+        "motd": "Posted by Notch",
+        "mc": "#ffff55",
+        "players": "Java applet",
+        "at": [
+         "b",
+         -0.6
+        ]
+       }
+      ],
+      "at": [
+       "s",
+       -0.8999999999999999
+      ],
+      "out": 7.01
+     }
+    ],
+    "seed": 30,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 30.546,
+   "dur": 8.211,
+   "cues": {
+    "s": 0.623,
+    "b": 5.503,
+    "L_p2_04": 0.25,
+    "E_p2_04": 6.461
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.269
+    ],
+    [
+     "tick",
+     30.969
+    ],
+    [
+     "tick",
+     35.449
+    ]
+   ]
+  },
+  {
+   "name": "inspo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_book",
+      "head": "His first post",
+      "lines": [
+       {
+        "t": "\"The main inspiration for this game is Infiniminer,",
+        "at": [
+         "i",
+         -1.4
+        ],
+        "type": 2.0
+       },
+       {
+        "t": "but it's going to move in a more Dwarf Fortress way.\"",
+        "at": [
+         "d",
+         -1.6
+        ],
+        "type": 2.0
+       }
+      ],
+      "sign": "Notch, 17 May 2009",
+      "signAt": [
+       "d",
+       1.0
+      ],
+      "at": [
+       "i",
+       -2.0999999999999996
+      ],
+      "out": 7.36
+     }
+    ],
+    "seed": 31,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_06",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 38.757,
+   "dur": 8.56,
+   "cues": {
+    "i": 2.333,
+    "d": 5.053,
+    "L_p2_05": 0.25,
+    "E_p2_05": 6.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     38.99
+    ],
+    [
+     "type",
+     39.69,
+     2.0,
+     17
+    ],
+    [
+     "type",
+     42.21,
+     2.0,
+     17
+    ]
+   ]
+  },
+  {
+   "name": "replies",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_debug",
+      "title": "The thread",
+      "lines": [
+       {
+        "k": "First reply",
+        "v": "7 min 57 s",
+        "at": [
+         "f",
+         -0.1
+        ]
+       },
+       {
+        "k": "Comments, first 24 hours",
+        "to": 4,
+        "unit": " pages",
+        "at": [
+         "p",
+         -0.6
+        ],
+        "dur": 1.0
+       }
+      ],
+      "right": [
+       {
+        "k": "Status",
+        "v": "Busy",
+        "vc": "#55ff55",
+        "at": [
+         "t",
+         0.2
+        ]
+       }
+      ],
+      "at": [
+       "f",
+       -0.7999999999999999
+      ],
+      "out": 7.73
+     }
+    ],
+    "seed": 32,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 47.317,
+   "dur": 8.935,
+   "cues": {
+    "f": 0.493,
+    "t": 3.613,
+    "p": 5.453,
+    "L_p2_06": 0.25,
+    "E_p2_06": 7.185
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.01
+    ],
+    [
+     "roll",
+     52.17,
+     53.17
+    ],
+    [
+     "land",
+     53.17
+    ]
+   ]
+  },
+  {
+   "name": "health",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "items": [
+       {
+        "icon": "apple",
+        "label": "Food",
+        "at": [
+         "e",
+         -0.2
+        ]
+       },
+       {
+        "icon": "bread",
+        "label": "Food",
+        "at": [
+         "e",
+         0.3
+        ]
+       }
+      ],
+      "hearts": {
+       "from": 2,
+       "to": 10,
+       "at": [
+        "h",
+        -0.3
+       ],
+       "dur": 1.4
+      },
+      "label": "\"You have a health bar\"",
+      "sub": "\"and need to eat in order to keep healthy\"",
+      "labelAt": [
+       "h",
+       -0.4
+      ],
+      "at": [
+       "e",
+       -0.8999999999999999
+      ],
+      "out": 7.95
+     }
+    ],
+    "seed": 33,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_08",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 56.252,
+   "dur": 9.146,
+   "cues": {
+    "h": 4.438,
+    "e": 5.318,
+    "L_p2_07": 0.25,
+    "E_p2_07": 7.396
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     60.67
+    ],
+    [
+     "pop",
+     61.37
+    ],
+    [
+     "pop",
+     61.87
+    ]
+   ]
+  },
+  {
+   "name": "rename",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_craft",
+      "title": "Renamed by the forum",
+      "items": [
+       {
+        "icon": "cobble",
+        "label": "Cave Game",
+        "slot": 3,
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "icon": "book",
+        "label": "Order of the Stone",
+        "slot": 5,
+        "at": [
+         "o",
+         -0.3
+        ]
+       }
+      ],
+      "res": {
+       "icon": "grass",
+       "label": "Minecraft",
+       "at": [
+        "s",
+        0.3
+       ]
+      },
+      "at": [
+       "c",
+       -0.8999999999999999
+      ],
+      "out": 9.59
+     }
+    ],
+    "seed": 34,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 65.398,
+   "dur": 10.794,
+   "cues": {
+    "c": 2.812,
+    "o": 5.212,
+    "s": 7.292,
+    "L_p2_08": 0.25,
+    "E_p2_08": 9.044
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.31
+    ],
+    [
+     "pop",
+     68.01
+    ],
+    [
+     "pop",
+     70.31
+    ],
+    [
+     "whoosh1",
+     72.39
+    ],
+    [
+     "land",
+     72.99
+    ]
+   ]
+  },
+  {
+   "name": "classic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_trails_03",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6835,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_04",
+      "at": 3.28,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6835,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 35,
+    "flat": true
+   },
+   "start": 76.192,
+   "dur": 6.567,
+   "cues": {
+    "L_p2_09": 0.2,
+    "E_p2_09": 6.117
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     76.192
+    ],
+    [
+     "paper",
+     79.272
+    ]
+   ]
+  },
+  {
+   "name": "c418",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "keep": true,
+      "items": [
+       {
+        "icon": "globe",
+        "label": "Multiplayer",
+        "at": [
+         "m",
+         -0.1
+        ]
+       },
+       {
+        "icon": "sword",
+        "label": "Survival, with monsters",
+        "at": [
+         "s",
+         -0.1
+        ]
+       },
+       {
+        "icon": "disc",
+        "label": "Music by C418 (Daniel Rosenfeld)",
+        "c": "#ffff55",
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "m",
+       -0.7999999999999999
+      ],
+      "out": 12.25
+     }
+    ],
+    "seed": 36,
+    "flat": true,
+    "bg": {
+     "src": "p_c418",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 82.759,
+   "dur": 13.446,
+   "cues": {
+    "m": 1.14,
+    "s": 2.18,
+    "q": 4.26,
+    "d": 8.26,
+    "L_p2_10": 0.25,
+    "E_p2_10": 11.696
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     83.099
+    ],
+    [
+     "pop",
+     83.799
+    ],
+    [
+     "pop",
+     84.839
+    ],
+    [
+     "pop",
+     90.819
+    ]
+   ]
+  },
+  {
+   "name": "indev",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_craft",
+      "title": "Indev, December 2009",
+      "items": [
+       {
+        "icon": "table_top",
+        "label": "Crafting",
+        "slot": 0,
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pick",
+        "label": "Tools",
+        "slot": 1,
+        "at": [
+         "t",
+         -0.1
+        ]
+       },
+       {
+        "icon": "bread",
+        "label": "Farming",
+        "slot": 3,
+        "at": [
+         "f",
+         -0.1
+        ]
+       },
+       {
+        "icon": "clock",
+        "label": "Day and night",
+        "slot": 4,
+        "at": [
+         "d",
+         -0.2
+        ]
+       }
+      ],
+      "res": {
+       "icon": "chest",
+       "label": "Paying players first",
+       "at": [
+        "i",
+        0.4
+       ]
+      },
+      "at": [
+       "c",
+       -0.7999999999999999
+      ],
+      "out": 13.05
+     }
+    ],
+    "seed": 37,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 96.205,
+   "dur": 14.249,
+   "cues": {
+    "p": 0.894,
+    "i": 5.214,
+    "c": 8.473,
+    "t": 9.353,
+    "f": 10.113,
+    "d": 11.593,
+    "L_p2_11": 0.25,
+    "E_p2_11": 7.297,
+    "L_p2_12": 7.597,
+    "E_p2_12": 12.499
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11",
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     103.878
+    ],
+    [
+     "pop",
+     104.578
+    ],
+    [
+     "pop",
+     105.458
+    ],
+    [
+     "pop",
+     106.218
+    ],
+    [
+     "pop",
+     107.598
+    ],
+    [
+     "whoosh1",
+     101.219
+    ],
+    [
+     "land",
+     101.819
+    ]
+   ]
+  },
+  {
+   "name": "paintings",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_trails_06",
+      "at": 0.0,
+      "credit": "",
+      "label": "Paintings by Kristoffer Zetterstrand",
+      "sub": "Added in Indev",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3425000000000002,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "ls": 52
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_07",
+      "at": 2.94,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.3425000000000002,
+      "zoom": [
+       1.09,
+       1.02
+      ],
+      "ls": 52
+     }
+    ],
+    "seed": 38,
+    "flat": true
+   },
+   "start": 110.454,
+   "dur": 5.885,
+   "cues": {
+    "L_p2_12b": 0.2,
+    "E_p2_12b": 5.435
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12b"
+   ],
+   "snd": [
+    [
+     "paper",
+     110.454
+    ],
+    [
+     "paper",
+     113.194
+    ]
+   ]
+  },
+  {
+   "name": "infdev",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_days",
+      "at": [
+       "f",
+       -0.2
+      ],
+      "dur": 3.6,
+      "from": 1,
+      "to": 9,
+      "label": "Infdev, February 2010",
+      "sub": "Worlds that never end",
+      "subAt": [
+       "n",
+       -0.3
+      ],
+      "out": 7.29
+     }
+    ],
+    "seed": 39,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 116.339,
+   "dur": 8.493,
+   "cues": {
+    "f": 0.509,
+    "n": 5.789,
+    "L_p2_13": 0.25,
+    "E_p2_13": 6.743
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     116.648
+    ],
+    [
+     "ticks",
+     116.648,
+     8,
+     0.45
+    ],
+    [
+     "land",
+     120.248
+    ]
+   ]
+  },
+  {
+   "name": "small",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_d25_04",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.246,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 40,
+    "flat": true
+   },
+   "start": 124.832,
+   "dur": 3.846,
+   "cues": {
+    "L_p2_14": 0.2,
+    "E_p2_14": 2.846
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     124.832
+    ]
+   ]
+  },
+  {
+   "name": "earlybuy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_trade",
+      "title": "Minecraft, June 2009",
+      "give": [
+       {
+        "icon": "gold",
+        "label": "Pay once",
+        "at": [
+         "p",
+         -0.2
+        ]
+       }
+      ],
+      "get": {
+       "icon": "chest",
+       "label": "Every future version, free"
+      },
+      "dealAt": [
+       "f",
+       0.2
+      ],
+      "at": [
+       "p",
+       -0.8999999999999999
+      ],
+      "out": 8.01
+     }
+    ],
+    "seed": 41,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 128.678,
+   "dur": 9.206,
+   "cues": {
+    "p": 2.89,
+    "f": 5.37,
+    "L_p2_15": 0.25,
+    "E_p2_15": 7.456
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     130.668
+    ],
+    [
+     "pop",
+     131.368
+    ],
+    [
+     "land",
+     134.248
+    ]
+   ]
+  },
+  {
+   "name": "firstmonth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_debug",
+      "title": "Less than a month later",
+      "lines": [
+       {
+        "k": "Paid",
+        "to": 1000,
+        "unit": "+",
+        "at": [
+         "p",
+         -0.6
+        ]
+       },
+       {
+        "k": "Signed up to play",
+        "to": 20000,
+        "vc": "#ffff55",
+        "at": [
+         "t",
+         -0.3
+        ]
+       }
+      ],
+      "at": [
+       "p",
+       -1.2999999999999998
+      ],
+      "out": 6.74
+     }
+    ],
+    "seed": 42,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 137.884,
+   "dur": 7.936,
+   "cues": {
+    "p": 2.164,
+    "t": 4.004,
+    "L_p2_16": 0.25,
+    "E_p2_16": 6.186
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     138.748
+    ],
+    [
+     "roll",
+     139.448,
+     140.748
+    ],
+    [
+     "land",
+     140.748
+    ],
+    [
+     "roll",
+     141.588,
+     142.888
+    ],
+    [
+     "land",
+     142.888
+    ]
+   ]
+  },
+  {
+   "name": "hundredk",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "h",
+       -0.6
+      ],
+      "dur": 1.6,
+      "to": 100000,
+      "unit": "+",
+      "label": "Playing, January 2010 (Mojang)",
+      "out": 6.61
+     }
+    ],
+    "seed": 43,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 145.82,
+   "dur": 7.806,
+   "cues": {
+    "h": 3.787,
+    "L_p2_17": 0.25,
+    "E_p2_17": 6.056
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     149.007
+    ],
+    [
+     "roll",
+     149.007,
+     150.607
+    ],
+    [
+     "land",
+     150.607
+    ]
+   ]
+  },
+  {
+   "name": "filming",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_edu_01",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.612,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 44,
+    "flat": true
+   },
+   "start": 153.626,
+   "dur": 3.212,
+   "cues": {
+    "L_p2_18": 0.2,
+    "E_p2_18": 2.612
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     153.626
+    ]
+   ]
+  },
+  {
+   "name": "breathe2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_edu_02",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_edu_03",
+      "at": 2.74,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_01",
+      "at": 5.48,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_02",
+      "at": 8.22,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_live_01",
+      "at": 10.96,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 156.838,
+   "dur": 14.0,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     156.838
+    ],
+    [
+     "paper",
+     159.378
+    ],
+    [
+     "paper",
+     162.118
+    ],
+    [
+     "paper",
+     164.858
+    ],
+    [
+     "paper",
+     167.598
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.65,
+   "dur": 5.657,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_01.wav",
+   "text": "In May 2009, Persson built the first version. He called it Cave Game."
+  },
+  {
+   "id": "p2_02",
+   "start": 15.307,
+   "dur": 5.628,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_02.wav",
+   "text": "It was a world of grass and cobblestone blocks that you could place, and remove. That was all."
+  },
+  {
+   "id": "p2_03",
+   "start": 22.935,
+   "dur": 5.861,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_03.wav",
+   "text": "On the thirteenth of May, he uploaded a video of it to YouTube, called Cave game tech test."
+  },
+  {
+   "id": "p2_04",
+   "start": 30.796,
+   "dur": 6.211,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_04.wav",
+   "text": "On the seventeenth of May, he posted a playable version on the TIGSource forums. It ran in a web browser."
+  },
+  {
+   "id": "p2_05",
+   "start": 39.007,
+   "dur": 6.56,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_05.wav",
+   "text": "The main inspiration, he wrote, was Infiniminer. But it was going to move in a more Dwarf Fortress way."
+  },
+  {
+   "id": "p2_06",
+   "start": 47.567,
+   "dur": 6.935,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_06.wav",
+   "text": "The first reply came in under eight minutes. Within twenty-four hours, the thread had four pages of comments."
+  },
+  {
+   "id": "p2_07",
+   "start": 56.502,
+   "dur": 7.146,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Twenty minutes in, he was already describing what would come next. You have a health bar, and need to eat in order to keep healthy."
+  },
+  {
+   "id": "p2_08",
+   "start": 65.648,
+   "dur": 8.794,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_08.wav",
+   "text": "The forum had ideas about the name, too. Cave Game became Minecraft, Order of the Stone. And then, simply, Minecraft."
+  },
+  {
+   "id": "p2_09",
+   "start": 76.392,
+   "dur": 5.917,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_09.wav",
+   "text": "He kept updating it, based on what the forum said. Those early versions are now known as Classic."
+  },
+  {
+   "id": "p2_10",
+   "start": 83.009,
+   "dur": 11.446,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_10.wav",
+   "text": "Classic gained multiplayer, a survival mode with monsters, and quiet, ambient music, by a composer he had met on TIGSource. Daniel Rosenfeld, known as C four eighteen."
+  },
+  {
+   "id": "p2_11",
+   "start": 96.455,
+   "dur": 7.047,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_11.wav",
+   "text": "There were soon paying players, too. In December 2009, a new version called Indev went to them first."
+  },
+  {
+   "id": "p2_12",
+   "start": 103.802,
+   "dur": 4.902,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_12.wav",
+   "text": "Indev added crafting, tools, farming, and a cycle of day and night."
+  },
+  {
+   "id": "p2_12b",
+   "start": 110.654,
+   "dur": 5.235,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_12b.wav",
+   "text": "It also brought paintings to hang on the walls, by a Swedish artist, Kristoffer Zetterstrand."
+  },
+  {
+   "id": "p2_13",
+   "start": 116.589,
+   "dur": 6.493,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_13.wav",
+   "text": "In February 2010, he started another branch, called Infdev, to try out worlds that never end."
+  },
+  {
+   "id": "p2_14",
+   "start": 125.032,
+   "dur": 2.646,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_14.wav",
+   "text": "The side project had stopped being small."
+  },
+  {
+   "id": "p2_15",
+   "start": 128.928,
+   "dur": 7.206,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_15.wav",
+   "text": "From June 2009, people could already pay for it. Buying early meant getting every future version for free."
+  },
+  {
+   "id": "p2_16",
+   "start": 138.134,
+   "dur": 5.936,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_16.wav",
+   "text": "Less than a month later, more than a thousand people had paid, and twenty thousand had signed up to play."
+  },
+  {
+   "id": "p2_17",
+   "start": 146.07,
+   "dur": 5.806,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_17.wav",
+   "text": "By January 2010, according to Mojang, more than a hundred thousand people were playing."
+  },
+  {
+   "id": "p2_18",
+   "start": 153.826,
+   "dur": 2.412,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p2_18.wav",
+   "text": "And they had started filming what they built."
+  }
+ ]
+}

@@ -1,0 +1,1824 @@
+{
+ "total": 194.344,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "mc_chapter",
+   "props": {
+    "n": 3,
+    "title": "Alpha",
+    "q": "Would anyone pay for an unfinished game?",
+    "photo": "p_notch_gdc16",
+    "all": [
+     "The Commodore",
+     "Cave Game",
+     "Alpha",
+     "MineCon",
+     "Everywhere",
+     "My Sanity",
+     "Microsoft's Minecraft",
+     "The Biggest Game Ever",
+     "Still Building"
+    ],
+    "years": [
+     "1979 to 2009",
+     "2009",
+     "2010",
+     "2011",
+     "2012 to 2014",
+     "2014",
+     "2014 to 2019",
+     "2020 to 2025",
+     "2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "alpha",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_title",
+      "buttons": [
+       "Singleplayer",
+       "Multiplayer"
+      ],
+      "splash": "30 June 2010",
+      "splashAt": [
+       "t",
+       -0.1
+      ],
+      "version": "Minecraft Alpha",
+      "versionAt": [
+       "a",
+       -0.2
+      ],
+      "s": 180,
+      "at": 0,
+      "out": 5.16
+     }
+    ],
+    "seed": 46,
+    "flat": true,
+    "bg": {
+     "src": "g_early_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 7.4,
+   "dur": 6.358,
+   "cues": {
+    "t": 0.61,
+    "a": 3.77,
+    "L_p3_01": 0.25,
+    "E_p3_01": 4.608
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "pop",
+     7.91
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_trade",
+      "title": "Buy Minecraft",
+      "give": [
+       {
+        "icon": "gold",
+        "n": "10",
+        "label": "About \u20ac10",
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ],
+      "get": {
+       "icon": "grass",
+       "label": "The game"
+      },
+      "dealAt": [
+       "w",
+       -0.2
+      ],
+      "foot": "Sold from his own website: no store took a cut",
+      "footAt": [
+       "n",
+       -0.3
+      ],
+      "at": [
+       "t",
+       -0.8999999999999999
+      ],
+      "out": 6.99
+     }
+    ],
+    "seed": 47,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 13.758,
+   "dur": 8.191,
+   "cues": {
+    "t": 1.092,
+    "w": 3.412,
+    "n": 4.852,
+    "L_p3_02": 0.25,
+    "E_p3_02": 6.441
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.95
+    ],
+    [
+     "pop",
+     14.65
+    ],
+    [
+     "land",
+     16.97
+    ]
+   ]
+  },
+  {
+   "name": "updates",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_redstone",
+      "title": "Redstone",
+      "lamps": [
+       {
+        "t": "A signal",
+        "sub": "block to block",
+        "at": [
+         "r",
+         0.2
+        ]
+       },
+       {
+        "t": "Open doors",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "t": "Turn on lamps",
+        "at": [
+         "l",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "r",
+       -0.49999999999999994
+      ],
+      "out": 11.67
+     }
+    ],
+    "seed": 48,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_03",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 21.949,
+   "dur": 12.875,
+   "cues": {
+    "o": 0.341,
+    "r": 4.882,
+    "d": 8.962,
+    "l": 10.402,
+    "L_p3_02b": 0.25,
+    "E_p3_02b": 3.663,
+    "L_p3_02c": 3.963,
+    "E_p3_02c": 11.125
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02b",
+    "p3_02c"
+   ],
+   "snd": [
+    [
+     "ui",
+     26.331
+    ],
+    [
+     "ping",
+     27.031
+    ],
+    [
+     "ping",
+     30.711
+    ],
+    [
+     "ping",
+     32.151
+    ]
+   ]
+  },
+  {
+   "name": "computers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_redstone",
+      "lamps": [
+       {
+        "t": "Players wired it",
+        "at": [
+         "w",
+         -0.1
+        ]
+       },
+       {
+        "t": "into logic",
+        "at": [
+         "w",
+         0.7
+        ]
+       },
+       {
+        "t": "into working computers",
+        "c": "#ffff55",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "w",
+       -0.7999999999999999
+      ],
+      "out": 5.79
+     }
+    ],
+    "seed": 49,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 34.824,
+   "dur": 6.992,
+   "cues": {
+    "w": 1.367,
+    "c": 2.487,
+    "L_p3_02d": 0.25,
+    "E_p3_02d": 5.242
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02d"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.391
+    ],
+    [
+     "ping",
+     36.091
+    ],
+    [
+     "ping",
+     36.891
+    ],
+    [
+     "ping",
+     37.111
+    ]
+   ]
+  },
+  {
+   "name": "fridays",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "items": [
+       {
+        "icon": "chest",
+        "title": "Friday update",
+        "t": "Minecarts",
+        "at": [
+         "m",
+         -0.2
+        ]
+       },
+       {
+        "icon": "sword",
+        "title": "Friday update",
+        "t": "Dungeons",
+        "at": [
+         "d",
+         -0.2
+        ]
+       },
+       {
+        "icon": "map",
+        "title": "Friday update",
+        "t": "New places to explore",
+        "at": [
+         "n",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "m",
+       -0.8999999999999999
+      ],
+      "out": 7.38
+     }
+    ],
+    "seed": 50,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_06",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 41.816,
+   "dur": 8.582,
+   "cues": {
+    "f": 2.33,
+    "m": 3.61,
+    "d": 4.37,
+    "n": 5.21,
+    "L_p3_02e": 0.25,
+    "E_p3_02e": 6.832
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02e"
+   ],
+   "snd": [
+    [
+     "ui",
+     44.526
+    ],
+    [
+     "pop",
+     45.226
+    ],
+    [
+     "pop",
+     45.986
+    ],
+    [
+     "pop",
+     46.826
+    ],
+    [
+     "whoosh1",
+     45.126
+    ],
+    [
+     "whoosh1",
+     45.886
+    ],
+    [
+     "whoosh1",
+     46.726
+    ]
+   ]
+  },
+  {
+   "name": "salary",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "from": 0,
+      "to": 100,
+      "at": [
+       "m",
+       -0.3
+      ],
+      "dur": 2.0,
+      "unit": "%",
+      "label": "Sales against his salary",
+      "sub": "He left his day job",
+      "subAt": [
+       "l",
+       -0.4
+      ],
+      "out": 5.45
+     }
+    ],
+    "seed": 51,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 50.398,
+   "dur": 6.65,
+   "cues": {
+    "m": 1.175,
+    "o": 2.135,
+    "l": 3.735,
+    "L_p3_03": 0.25,
+    "E_p3_03": 4.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     51.273
+    ],
+    [
+     "roll",
+     51.273,
+     53.273
+    ],
+    [
+     "land",
+     53.273
+    ]
+   ]
+  },
+  {
+   "name": "paypal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_dead",
+      "at": [
+       "f",
+       -0.3
+      ],
+      "title": "Account frozen",
+      "sub": "PayPal suspected fraud",
+      "buttons": [
+       "Appeal",
+       "Wait"
+      ],
+      "out": 5.79
+     }
+    ],
+    "seed": 52,
+    "flat": true,
+    "bg": {
+     "src": "g_caves_08",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 57.048,
+   "dur": 6.987,
+   "cues": {
+    "s": 0.445,
+    "f": 2.605,
+    "L_p3_04": 0.25,
+    "E_p3_04": 5.237
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.353
+    ],
+    [
+     "sub",
+     59.353
+    ],
+    [
+     "stamp",
+     59.503
+    ]
+   ]
+  },
+  {
+   "name": "valve",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_newell",
+      "at": 0.0,
+      "credit": "",
+      "label": "Gabe Newell",
+      "sub": "Valve, Bellevue, Washington: offered him a job",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6569999999999996,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 25%"
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_02",
+      "at": 3.26,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6569999999999996,
+      "zoom": [
+       1.09,
+       1.02
+      ],
+      "pos": "50% 25%"
+     },
+     {
+      "k": "zphoto",
+      "src": "g_trails_03",
+      "at": 6.51,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.6569999999999996,
+      "zoom": [
+       1.02,
+       1.09
+      ],
+      "pos": "50% 25%"
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 64.035,
+   "dur": 9.771,
+   "cues": {
+    "L_p3_05": 0.2,
+    "E_p3_05": 9.321
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.035
+    ],
+    [
+     "paper",
+     67.095
+    ],
+    [
+     "paper",
+     70.345
+    ]
+   ]
+  },
+  {
+   "name": "no",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_toast",
+      "big": true,
+      "items": [
+       {
+        "icon": "cross",
+        "title": "Job offer",
+        "tc": "#ff5555",
+        "t": "Declined",
+        "at": [
+         "t",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "t",
+       -0.8999999999999999
+      ],
+      "out": 2.02
+     }
+    ],
+    "seed": 54,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 73.806,
+   "dur": 3.223,
+   "cues": {
+    "t": 0.537,
+    "L_p3_06": 0.25,
+    "E_p3_06": 1.473
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     73.443
+    ],
+    [
+     "pop",
+     74.143
+    ],
+    [
+     "whoosh1",
+     74.043
+    ]
+   ]
+  },
+  {
+   "name": "porser",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_chat",
+      "msgs": [
+       {
+        "t": "A call to a former colleague from King",
+        "at": [
+         "c",
+         -0.1
+        ]
+       },
+       {
+        "t": "He quit his job to join",
+        "at": [
+         "q",
+         -0.2
+        ]
+       },
+       {
+        "t": "17 September 2010: Mojang is incorporated",
+        "c": "#ffff55",
+        "at": [
+         "s",
+         -0.2
+        ]
+       }
+      ],
+      "at": [
+       "c",
+       -0.7999999999999999
+      ],
+      "out": 14.09
+     }
+    ],
+    "seed": 55,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 77.029,
+   "dur": 15.291,
+   "cues": {
+    "c": 1.314,
+    "q": 9.175,
+    "s": 10.495,
+    "L_p3_07": 0.25,
+    "E_p3_07": 8.262,
+    "L_p3_08": 8.562,
+    "E_p3_08": 13.541
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07",
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     77.543
+    ],
+    [
+     "msg",
+     78.243
+    ],
+    [
+     "msg",
+     86.004
+    ],
+    [
+     "msg",
+     87.324
+    ]
+   ]
+  },
+  {
+   "name": "manneh",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_hotbar",
+      "items": [
+       {
+        "icon": "person",
+        "label": "Founder",
+        "at": 0.3
+       },
+       {
+        "icon": "person",
+        "label": "Co-founder, from King",
+        "at": 0.6
+       },
+       {
+        "icon": "crown",
+        "label": "Chief executive, from jAlbum",
+        "c": "#ffff55",
+        "at": [
+         "c",
+         -0.4
+        ]
+       }
+      ],
+      "at": 0,
+      "out": 5.09
+     }
+    ],
+    "seed": 56,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_06",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 92.32,
+   "dur": 6.291,
+   "cues": {
+    "m": 0.844,
+    "c": 3.404,
+    "L_p3_09": 0.25,
+    "E_p3_09": 4.541
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     92.32
+    ],
+    [
+     "pop",
+     92.62
+    ],
+    [
+     "pop",
+     92.92
+    ],
+    [
+     "pop",
+     95.324
+    ]
+   ]
+  },
+  {
+   "name": "nether",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_map",
+      "title": "Halloween Update, 30 Oct 2010",
+      "pins": [
+       {
+        "x": 0.25,
+        "y": 0.3,
+        "t": "Deserts",
+        "at": [
+         "d",
+         -0.1
+        ]
+       },
+       {
+        "x": 0.6,
+        "y": 0.25,
+        "t": "Snowy tundra",
+        "at": [
+         "s",
+         -0.1
+        ]
+       },
+       {
+        "x": 0.45,
+        "y": 0.7,
+        "t": "The Nether",
+        "c": "#ff3010",
+        "at": [
+         "n",
+         -0.1
+        ]
+       }
+      ],
+      "at": [
+       "d",
+       -0.7999999999999999
+      ],
+      "out": 11.41
+     }
+    ],
+    "seed": 57,
+    "flat": true,
+    "bg": {
+     "src": "g_trails_07",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 98.611,
+   "dur": 12.613,
+   "cues": {
+    "h": 1.833,
+    "d": 4.513,
+    "s": 5.193,
+    "n": 10.233,
+    "L_p3_10": 0.25,
+    "E_p3_10": 10.863
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     102.324
+    ],
+    [
+     "pop",
+     103.024
+    ],
+    [
+     "pop",
+     103.704
+    ],
+    [
+     "pop",
+     108.744
+    ]
+   ]
+  },
+  {
+   "name": "jeb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_jeb_minecon",
+      "at": 0.0,
+      "credit": "",
+      "label": "Jens Bergensten",
+      "sub": "\"Jeb\". Hired by Mojang, November 2010",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.4,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "pos": "50% 25%"
+     },
+     {
+      "k": "zphoto",
+      "src": "g_d25_02",
+      "at": 3.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.4,
+      "zoom": [
+       1.09,
+       1.02
+      ],
+      "pos": "50% 25%"
+     }
+    ],
+    "seed": 58,
+    "flat": true
+   },
+   "start": 111.224,
+   "dur": 6.0,
+   "cues": {
+    "L_p3_11": 0.2,
+    "E_p3_11": 5.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     111.224
+    ],
+    [
+     "paper",
+     114.024
+    ]
+   ]
+  },
+  {
+   "name": "beta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_trade",
+      "title": "Beta, 20 December 2010",
+      "give": [
+       {
+        "icon": "gold",
+        "n": "10",
+        "label": "Before: \u20ac10",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "icon": "gold",
+        "n": "15",
+        "label": "Now: \u20ac14.75",
+        "at": [
+         "f",
+         -0.3
+        ]
+       }
+      ],
+      "get": {
+       "icon": "grass",
+       "label": "Minecraft Beta"
+      },
+      "dealAt": [
+       "f",
+       0.8
+      ],
+      "at": [
+       "b",
+       -0.8999999999999999
+      ],
+      "out": 8.29
+     }
+    ],
+    "seed": 59,
+    "flat": true,
+    "bg": {
+     "src": "g_d25_04",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 117.224,
+   "dur": 9.491,
+   "cues": {
+    "t": 0.591,
+    "b": 3.791,
+    "p": 4.711,
+    "f": 5.831,
+    "L_p3_12": 0.25,
+    "E_p3_12": 7.741
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     120.115
+    ],
+    [
+     "pop",
+     120.815
+    ],
+    [
+     "pop",
+     122.755
+    ],
+    [
+     "land",
+     123.855
+    ]
+   ]
+  },
+  {
+   "name": "million",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_xp",
+      "at": [
+       "o",
+       -0.5
+      ],
+      "dur": 1.4,
+      "to": 1,
+      "unit": "M",
+      "label": "Sold, January 2011",
+      "out": 4.7
+     }
+    ],
+    "seed": 60,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 126.715,
+   "dur": 5.897,
+   "cues": {
+    "j": 0.54,
+    "o": 2.54,
+    "L_p3_13": 0.25,
+    "E_p3_13": 4.147
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     128.755
+    ],
+    [
+     "roll",
+     128.755,
+     130.155
+    ],
+    [
+     "land",
+     130.155
+    ]
+   ]
+  },
+  {
+   "name": "unfinished",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_d26_03",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.673,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 61,
+    "flat": true
+   },
+   "start": 132.612,
+   "dur": 3.273,
+   "cues": {
+    "L_p3_14": 0.2,
+    "E_p3_14": 2.273
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     132.612
+    ]
+   ]
+  },
+  {
+   "name": "firstnight",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_servers",
+      "title": "YouTube, 2010",
+      "rows": [
+       {
+        "icon": "film",
+        "name": "How to Survive Your First Night",
+        "motd": "Uploaded 29 July 2010",
+        "mc": "#ffff55",
+        "players": "Episode 1",
+        "at": [
+         "h",
+         -0.3
+        ]
+       }
+      ],
+      "at": [
+       "h",
+       -1.0
+      ],
+      "out": 15.89
+     }
+    ],
+    "seed": 62,
+    "flat": true,
+    "bg": {
+     "src": "g_d26_05",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 135.885,
+   "dur": 17.093,
+   "cues": {
+    "v": 2.868,
+    "t": 4.968,
+    "h": 13.328,
+    "L_p3_15": 0.25,
+    "E_p3_15": 4.256,
+    "L_p3_16": 4.556,
+    "E_p3_16": 15.343
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15",
+    "p3_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     148.213
+    ],
+    [
+     "tick",
+     148.913
+    ]
+   ]
+  },
+  {
+   "name": "guinness",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_debug",
+      "title": "Guinness World Records: first Minecraft series on YouTube",
+      "lines": [
+       {
+        "k": "Seasons",
+        "to": 7,
+        "at": [
+         "s",
+         -0.3
+        ]
+       },
+       {
+        "k": "Episodes",
+        "to": 89,
+        "vc": "#ffff55",
+        "at": [
+         "e",
+         -0.4
+        ]
+       }
+      ],
+      "at": [
+       "s",
+       -1.0
+      ],
+      "out": 8.46
+     }
+    ],
+    "seed": 63,
+    "flat": true,
+    "bg": {
+     "src": "g_edu_01",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 152.978,
+   "dur": 9.657,
+   "cues": {
+    "g": 0.315,
+    "s": 5.275,
+    "e": 6.315,
+    "L_p3_17": 0.25,
+    "E_p3_17": 7.907
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     157.253
+    ],
+    [
+     "roll",
+     157.953,
+     159.253
+    ],
+    [
+     "land",
+     159.253
+    ],
+    [
+     "roll",
+     158.893,
+     160.193
+    ],
+    [
+     "land",
+     160.193
+    ]
+   ]
+  },
+  {
+   "name": "yogs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mc_chat",
+      "msgs": [
+       {
+        "t": "Others followed within days",
+        "at": [
+         "o",
+         -0.1
+        ]
+       },
+       {
+        "t": "The Yogscast (Britain): Shadow of Israphel, 2010",
+        "c": "#ffff55",
+        "at": [
+         "y",
+         -0.1
+        ]
+       }
+      ],
+      "bar": "/subscribe",
+      "at": [
+       "o",
+       -0.7999999999999999
+      ],
+      "out": 6.68
+     }
+    ],
+    "seed": 64,
+    "flat": true,
+    "bg": {
+     "src": "g_edu_02",
+     "cap": "",
+     "b": 1.0,
+     "sat": 1.0,
+     "zoom": [
+      1.0,
+      1.06
+     ]
+    }
+   },
+   "start": 162.635,
+   "dur": 9.742,
+   "cues": {
+    "o": 0.338,
+    "y": 4.178,
+    "s": 6.498,
+    "L_p3_18": 0.25,
+    "E_p3_18": 7.992
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     162.173
+    ],
+    [
+     "msg",
+     162.873
+    ],
+    [
+     "msg",
+     166.713
+    ],
+    [
+     "type",
+     162.835,
+     0.44999999999999996,
+     5
+    ]
+   ]
+  },
+  {
+   "name": "ads",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_edu_03",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.9556666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_01",
+      "at": 2.56,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.9556666666666667,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_dungeons_02",
+      "at": 5.11,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.9556666666666667,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 65,
+    "flat": true
+   },
+   "start": 172.377,
+   "dur": 7.667,
+   "cues": {
+    "L_p3_19": 0.2,
+    "E_p3_19": 6.867
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     172.377
+    ],
+    [
+     "paper",
+     174.737
+    ],
+    [
+     "paper",
+     177.287
+    ]
+   ]
+  },
+  {
+   "name": "breathe3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "g_live_01",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_live_03",
+      "at": 2.74,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_early_01",
+      "at": 5.48,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_caves_02",
+      "at": 8.22,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "g_caves_03",
+      "at": 10.96,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.1399999999999997,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 180.044,
+   "dur": 14.0,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     180.044
+    ],
+    [
+     "paper",
+     182.584
+    ],
+    [
+     "paper",
+     185.324
+    ],
+    [
+     "paper",
+     188.064
+    ],
+    [
+     "paper",
+     190.804
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 7.65,
+   "dur": 4.358,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_01.wav",
+   "text": "On the thirtieth of June, 2010, Minecraft entered Alpha."
+  },
+  {
+   "id": "p3_02",
+   "start": 14.008,
+   "dur": 6.191,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_02.wav",
+   "text": "It cost about ten euros. Persson sold it from his own website, so there was no store taking a cut."
+  },
+  {
+   "id": "p3_02b",
+   "start": 22.199,
+   "dur": 3.413,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_02b.wav",
+   "text": "Updates came often, sometimes with no warning at all."
+  },
+  {
+   "id": "p3_02c",
+   "start": 25.912,
+   "dur": 7.162,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_02c.wav",
+   "text": "One of them added redstone. A material that carries a signal from block to block, to open doors, and turn on lamps."
+  },
+  {
+   "id": "p3_02d",
+   "start": 35.074,
+   "dur": 4.992,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_02d.wav",
+   "text": "Players would go on to wire it into working computers, built inside the game."
+  },
+  {
+   "id": "p3_02e",
+   "start": 42.066,
+   "dur": 6.582,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_02e.wav",
+   "text": "For a while, the updates arrived on Fridays, bringing minecarts, dungeons, and new places to explore."
+  },
+  {
+   "id": "p3_03",
+   "start": 50.648,
+   "dur": 4.65,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_03.wav",
+   "text": "That year, the money from sales overtook his salary, and he left his day job."
+  },
+  {
+   "id": "p3_04",
+   "start": 57.298,
+   "dur": 4.987,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_04.wav",
+   "text": "So many payments came in that PayPal froze his account, because it suspected fraud."
+  },
+  {
+   "id": "p3_05",
+   "start": 64.235,
+   "dur": 9.121,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_05.wav",
+   "text": "In September 2010, he flew to Valve, the company behind Half-Life and Steam, in Bellevue, Washington. He met Gabe Newell, and was offered a job."
+  },
+  {
+   "id": "p3_06",
+   "start": 74.056,
+   "dur": 1.223,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_06.wav",
+   "text": "He turned it down."
+  },
+  {
+   "id": "p3_07",
+   "start": 77.279,
+   "dur": 8.012,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_07.wav",
+   "text": "Instead, he called Jakob Por-sair, a former colleague from King, to help him turn Mojang Specifications into a real business."
+  },
+  {
+   "id": "p3_08",
+   "start": 85.591,
+   "dur": 4.979,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_08.wav",
+   "text": "Por-sair quit his job, and on the seventeenth of September, they incorporated Mojang."
+  },
+  {
+   "id": "p3_09",
+   "start": 92.57,
+   "dur": 4.291,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_09.wav",
+   "text": "They hired a manager from jAlbum, Carl Manneh, as chief executive."
+  },
+  {
+   "id": "p3_10",
+   "start": 98.861,
+   "dur": 10.613,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_10.wav",
+   "text": "At the end of October came the Halloween Update. New biomes, like deserts and snowy tundra. And a second dimension, made of fire and lava, called the Nether."
+  },
+  {
+   "id": "p3_11",
+   "start": 111.424,
+   "dur": 5.35,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_11.wav",
+   "text": "In November, Mojang hired a programmer named Jens Berg-en-sten, known as Jeb."
+  },
+  {
+   "id": "p3_12",
+   "start": 117.474,
+   "dur": 7.491,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_12.wav",
+   "text": "On the twentieth of December, 2010, Minecraft moved into Beta, and the price went up, to fourteen euros seventy-five."
+  },
+  {
+   "id": "p3_13",
+   "start": 126.965,
+   "dur": 3.897,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_13.wav",
+   "text": "In January 2011, it passed one million sales."
+  },
+  {
+   "id": "p3_14",
+   "start": 132.812,
+   "dur": 2.073,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_14.wav",
+   "text": "And it still was not finished."
+  },
+  {
+   "id": "p3_15",
+   "start": 136.135,
+   "dur": 4.006,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_15.wav",
+   "text": "The players were doing something else, too. They were making videos."
+  },
+  {
+   "id": "p3_16",
+   "start": 140.441,
+   "dur": 10.787,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_16.wav",
+   "text": "On the twenty-ninth of July, 2010, a month after Alpha began, an American YouTuber called Paul Soares Junior uploaded a video called How to Survive Your First Night."
+  },
+  {
+   "id": "p3_17",
+   "start": 153.228,
+   "dur": 7.657,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_17.wav",
+   "text": "Guinness World Records lists it as the first Minecraft series on YouTube. It ran for seven seasons and eighty-nine episodes."
+  },
+  {
+   "id": "p3_18",
+   "start": 162.885,
+   "dur": 7.742,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_18.wav",
+   "text": "Others followed within days. Later that year, in Britain, the Yogscast began a story series called Shadow of Israphel."
+  },
+  {
+   "id": "p3_19",
+   "start": 172.577,
+   "dur": 6.667,
+   "file": "/home/user/video-assets/minecraft/tts/ev/vincent/lines/p3_19.wav",
+   "text": "Every new video brought in new players. Mojang hardly needed to advertise. The players were doing it for them."
+  }
+ ]
+}
