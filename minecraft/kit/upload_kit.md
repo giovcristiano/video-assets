@@ -1,4 +1,4 @@
-## 12. Minecraft  (30:18)
+## 12. Minecraft  (30:39)
 
 **Title (use this):** The Entire Story of Minecraft
 
@@ -6,7 +6,7 @@
 
 **Spare titles:** How Minecraft Became the Best-Selling Game Ever  |  Why Notch Sold Minecraft for $2.5 Billion
 
-**Captions:** `12_Minecraft/The_Entire_Story_of_Minecraft.en.srt` (English, timed to the 30:18 video)
+**Captions:** `12_Minecraft/The_Entire_Story_of_Minecraft.en.srt` (English, timed to the 30:39 video)
 
 **Description** (2051 of 5,000 characters):
 
@@ -16,17 +16,17 @@ In September 2014, Microsoft paid two and a half billion dollars for a small com
 CHAPTERS
 0:00 A $2.5 billion game about blocks
 1:12 The Commodore
-4:00 Cave Game
-6:51 Alpha
-10:05 MineCon
-13:10 Everywhere
-15:53 My Sanity
-18:41 Microsoft's Minecraft
-22:45 The Biggest Game Ever
-27:27 Still Building
+3:45 Cave Game
+6:22 Alpha
+10:00 MineCon
+13:47 Everywhere
+16:16 My Sanity
+18:50 Microsoft's Minecraft
+22:40 The Biggest Game Ever
+27:48 Still Building
 
 SOURCES
-Mojang Studios and minecraft.net; Xbox Wire; Microsoft News; notch.net (via OSNews); Wikipedia; PC Gamer; Game Developer; Fortune; NPR; Rolling Stone; TechRadar; TechCrunch; GameSpot; GamesRadar; Kotaku; Windows Central; Nintendo Life; Bleeding Cool; TheWrap; Box Office Mojo; YouTube Official Blog; Guinness World Records; UN-Habitat (Block by Block).
+Mojang Studios and minecraft.net; Xbox Wire; Microsoft News; notch.net (via OSNews); Wikipedia; PC Gamer; Game Developer; Fortune; NPR; Rolling Stone; TechRadar; TechCrunch; GameSpot; GamesRadar; Kotaku; Windows Central; Nintendo Life; Bleeding Cool; TheWrap; Box Office Mojo; YouTube Official Blog; Guinness World Records; Reporters Without Borders; UN-Habitat (Block by Block).
 
 FOOTAGE, PHOTOS AND MUSIC
 Screenshots and key art: Mojang Studios (minecraft.net).
