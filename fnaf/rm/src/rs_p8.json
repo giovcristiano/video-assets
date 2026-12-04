@@ -1,0 +1,842 @@
+{
+ "total": 139.22,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "fn_chapter",
+   "props": {
+    "n": 8,
+    "title": "The Retirement",
+    "q": "Why did he step away?",
+    "all": [
+     "The Animator",
+     "The Beaver",
+     "Night Shift",
+     "Let's Play",
+     "Four in a Year",
+     "The Lore",
+     "Steel Wool",
+     "The Retirement",
+     "The Movie"
+    ],
+    "years": [
+     "1978 to 2012",
+     "2013",
+     "2014",
+     "2014",
+     "2014 to 2016",
+     "2015 to 2018",
+     "2019 to 2023",
+     "2021",
+     "2015 to 2025"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p8_dons",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_news",
+      "paper": "Public Records",
+      "date": "June 2021",
+      "head": "POLITICAL DONATIONS",
+      "headAt": [
+       "j",
+       0.5
+      ],
+      "sub": "Public records showed donations\nto Republican politicians.",
+      "subAt": [
+       "g",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 7.9,
+   "dur": 18.78,
+   "cues": {
+    "j": 0.64,
+    "r": 5.48,
+    "g": 9.66,
+    "a": 14.12,
+    "L_p8_01": 0.4,
+    "E_p8_01": 7.94,
+    "L_p8_02": 8.44,
+    "E_p8_02": 13.56,
+    "L_p8_03": 14.06,
+    "E_p8_03": 17.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01",
+    "p8_02",
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.9
+    ],
+    [
+     "type",
+     9.04,
+     0.665,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "p8_reddit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_phone",
+      "title": "His reply, on Reddit",
+      "lines": [
+       {
+        "t": "A Republican, a Christian, and pro life.",
+        "at": [
+         "c",
+         -0.6
+        ],
+        "type": 1.8
+       },
+       {
+        "t": "His family doxxed and threatened.",
+        "at": [
+         "d",
+         -0.4
+        ],
+        "type": 1.4
+       },
+       {
+        "t": "Gave to both parties. Supports his LGBTQ fans.",
+        "at": [
+         "b",
+         -0.15
+        ],
+        "type": 2.2
+       }
+      ],
+      "from": "Scott Cawthon, June 2021"
+     }
+    ],
+    "seed": 110,
+    "flat": true
+   },
+   "start": 26.68,
+   "dur": 20.46,
+   "cues": {
+    "r": 1.02,
+    "c": 3.38,
+    "d": 6.62,
+    "b": 11.3,
+    "s": 13.06,
+    "L_p8_04": 0.4,
+    "E_p8_04": 8.32,
+    "L_p8_04b": 8.82,
+    "E_p8_04b": 16.52,
+    "L_p8_04c": 17.02,
+    "E_p8_04c": 19.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04",
+    "p8_04b",
+    "p8_04c"
+   ],
+   "snd": [
+    [
+     "ring",
+     26.68
+    ],
+    [
+     "type",
+     29.46,
+     1.8,
+     14
+    ],
+    [
+     "type",
+     32.9,
+     1.4,
+     14
+    ],
+    [
+     "type",
+     37.83,
+     2.2,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p8_letter",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_site",
+      "url": "scottgames.com",
+      "date": "June 2021",
+      "img": "t_20210617_theflipside",
+      "imgW": 760,
+      "lines": [
+       {
+        "t": "\"I've had a blessed, fulfilling, and rich career.\"",
+        "at": [
+         "b",
+         -0.15
+        ],
+        "type": 2.4,
+        "center": true
+       },
+       {
+        "t": "\"All of this to say that I'm retiring.\"",
+        "at": [
+         "a",
+         -0.15
+        ],
+        "type": 1.8,
+        "center": true
+       }
+      ]
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 47.14,
+   "dur": 12.76,
+   "cues": {
+    "l": 1.98,
+    "b": 4.16,
+    "a": 8.82,
+    "L_p8_05": 0.4,
+    "E_p8_05": 3.6,
+    "L_p8_06": 4.1,
+    "E_p8_06": 8.26,
+    "L_p8_07": 8.76,
+    "E_p8_07": 11.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05",
+    "p8_06",
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.14
+    ],
+    [
+     "type",
+     51.15,
+     2.4,
+     14
+    ],
+    [
+     "type",
+     55.81,
+     1.8,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p8_kids",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "t_20210617_theflipside",
+      "at": 0.0,
+      "w": 1150,
+      "h": 924,
+      "len": 8.9665
+     },
+     {
+      "k": "zphoto",
+      "src": "s871720_ss_06",
+      "at": 6.97,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 7.3665,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     }
+    ],
+    "seed": 112,
+    "flat": true
+   },
+   "start": 59.9,
+   "dur": 13.933,
+   "cues": {
+    "L_p8_08": 0.3,
+    "E_p8_08": 5.793,
+    "L_p8_08b": 6.293,
+    "E_p8_08b": 12.933
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08",
+    "p8_08b"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.9
+    ],
+    [
+     "paper",
+     66.67
+    ]
+   ]
+  },
+  {
+   "name": "p8_keep",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_doors",
+      "left": {
+       "top": "RIGHTS",
+       "bottom": "KEPT",
+       "at": [
+        "r",
+        -0.15
+       ],
+       "label": "The rights"
+      },
+      "right": {
+       "top": "CONTROL",
+       "bottom": "KEPT",
+       "at": [
+        "c",
+        -0.15
+       ],
+       "label": "Creative control"
+      },
+      "mid": {
+       "t": "The story",
+       "sub": "is not over",
+       "at": [
+        "p",
+        0.4
+       ]
+      }
+     }
+    ],
+    "seed": 113,
+    "flat": true,
+    "bg": {
+     "src": "s747660_ss_00",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   },
+   "start": 73.833,
+   "dur": 14.167,
+   "cues": {
+    "d": 0.767,
+    "r": 3.087,
+    "c": 4.127,
+    "s": 5.687,
+    "p": 10.107,
+    "L_p8_09": 0.4,
+    "E_p8_09": 7.307,
+    "L_p8_09b": 7.807,
+    "E_p8_09b": 12.967
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09",
+    "p8_09b"
+   ],
+   "snd": [
+    [
+     "switch",
+     76.77
+    ],
+    [
+     "switch",
+     77.81
+    ]
+   ]
+  },
+  {
+   "name": "p8_studios",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_map",
+      "title": "Under his plan",
+      "items": [
+       {
+        "cam": "1A",
+        "label": "Steel Wool",
+        "sub": "the big games",
+        "at": [
+         "b",
+         -0.15
+        ]
+       },
+       {
+        "cam": "6",
+        "label": "Other studios",
+        "sub": "the smaller ones, under his supervision",
+        "at": [
+         "o",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 114,
+    "flat": true
+   },
+   "start": 88.0,
+   "dur": 12.82,
+   "cues": {
+    "s": 1.82,
+    "b": 7.12,
+    "o": 2.86,
+    "L_p8_10": 0.4,
+    "E_p8_10": 5.12,
+    "L_p8_10b": 5.62,
+    "E_p8_10b": 11.62
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_10",
+    "p8_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     88.0
+    ],
+    [
+     "switch",
+     94.97
+    ],
+    [
+     "switch",
+     90.71
+    ]
+   ]
+  },
+  {
+   "name": "p8_games",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_grid",
+      "cells": [
+       {
+        "src": "s2287520_ss_00",
+        "cam": "CAM 01",
+        "label": "Help Wanted 2",
+        "at": [
+         "h",
+         -0.15
+        ]
+       },
+       {
+        "src": "s2638370_ss_03",
+        "cam": "CAM 02",
+        "label": "Into the Pit",
+        "at": [
+         "p",
+         -0.15
+        ]
+       },
+       {
+        "src": "s2215390_ss_04",
+        "cam": "CAM 03",
+        "label": "Secret of the Mimic",
+        "at": [
+         "m",
+         -0.15
+        ]
+       },
+       {
+        "src": "s2215390_ss_02",
+        "cam": "CAM 04",
+        "label": "a toy factory",
+        "at": [
+         "m",
+         1.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 100.82,
+   "dur": 9.28,
+   "cues": {
+    "h": 0.46,
+    "p": 3.46,
+    "m": 6.86,
+    "L_p8_11": 0.4,
+    "E_p8_11": 8.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "static",
+     100.82
+    ],
+    [
+     "static",
+     101.13
+    ],
+    [
+     "static",
+     104.13
+    ],
+    [
+     "static",
+     107.53
+    ],
+    [
+     "static",
+     109.08
+    ]
+   ]
+  },
+  {
+   "name": "p8_pit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "pit_0",
+      "frm": 1.3,
+      "at": 0.0,
+      "len": 4.55,
+      "b": 0.405
+     },
+     {
+      "k": "zvid",
+      "src": "pit_0",
+      "frm": 5.8,
+      "at": 4.5,
+      "len": 4.55,
+      "b": 0.405
+     },
+     {
+      "k": "zvid",
+      "src": "pit_0",
+      "frm": 10.3,
+      "at": 9.0,
+      "len": 2.75,
+      "b": 0.405
+     },
+     {
+      "k": "fn_hud",
+      "night": "Into the Pit",
+      "clock": "AUG 2024",
+      "big": {
+       "top": "Metacritic",
+       "to": 87,
+       "at": [
+        "e",
+        -0.3
+       ],
+       "dur": 1.2,
+       "sub": "Secret of the Mimic: June 2025",
+       "subAt": [
+        "m",
+        -0.15
+       ]
+      }
+     }
+    ],
+    "seed": 116,
+    "flat": true
+   },
+   "start": 110.1,
+   "dur": 11.7,
+   "cues": {
+    "p": 0.43,
+    "e": 3.92,
+    "m": 7.52,
+    "L_p8_11e": 0.4,
+    "E_p8_11e": 10.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11e"
+   ],
+   "snd": [
+    [
+     "boot",
+     110.1
+    ],
+    [
+     "roll",
+     113.72,
+     114.92
+    ],
+    [
+     "land",
+     114.92
+    ]
+   ]
+  },
+  {
+   "name": "p8_mimic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "mimic_0",
+      "frm": 0.3,
+      "at": 0.0,
+      "len": 2.45
+     },
+     {
+      "k": "zvid",
+      "src": "mimic_0",
+      "frm": 4.3,
+      "at": 2.4,
+      "len": 1.93
+     },
+     {
+      "k": "zphoto",
+      "src": "s2215390_ss_01",
+      "at": 4.28,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.680000000000001,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     },
+     {
+      "k": "zvid",
+      "src": "pit_0",
+      "frm": 18.8,
+      "at": 8.56,
+      "len": 4.33
+     },
+     {
+      "k": "zphoto",
+      "src": "s2638370_ss_06",
+      "at": 12.84,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.680000000000001,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 121.8,
+   "dur": 17.12,
+   "cues": {
+    "L_p8_11c": 0.3,
+    "E_p8_11c": 11.06,
+    "L_p8_12": 11.56,
+    "E_p8_12": 16.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11c",
+    "p8_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     125.88
+    ],
+    [
+     "paper",
+     134.44
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 8.3,
+   "dur": 7.54,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_01.wav",
+   "text": "In June 2021, fans looked up Scott's political donations. They were records that anyone in America can search."
+  },
+  {
+   "id": "p8_02",
+   "start": 16.34,
+   "dur": 5.12,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_02.wav",
+   "text": "He had given money to Republican politicians, including Donald Trump and Mitch McConnell."
+  },
+  {
+   "id": "p8_03",
+   "start": 21.96,
+   "dur": 3.52,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_03.wav",
+   "text": "Many fans were angry. Some were cruel."
+  },
+  {
+   "id": "p8_04",
+   "start": 27.08,
+   "dur": 7.92,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_04.wav",
+   "text": "He answered on Reddit. He said he was a Republican, a Christian and pro life, and that his family had been doxxed and threatened."
+  },
+  {
+   "id": "p8_04b",
+   "start": 35.5,
+   "dur": 7.7,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_04b.wav",
+   "text": "He also said he had given to politicians from both parties, and that he supported his gay, lesbian and transgender fans."
+  },
+  {
+   "id": "p8_04c",
+   "start": 43.7,
+   "dur": 2.24,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_04c.wav",
+   "text": "It did not calm things down."
+  },
+  {
+   "id": "p8_05",
+   "start": 47.54,
+   "dur": 3.2,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_05.wav",
+   "text": "A few days later, he posted a letter on his website."
+  },
+  {
+   "id": "p8_06",
+   "start": 51.24,
+   "dur": 4.16,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_06.wav",
+   "text": "I have had a blessed, fulfilling, and rich career, he wrote."
+  },
+  {
+   "id": "p8_07",
+   "start": 55.9,
+   "dur": 2.8,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_07.wav",
+   "text": "All of this to say that I am retiring."
+  },
+  {
+   "id": "p8_08",
+   "start": 60.2,
+   "dur": 5.493,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_08.wav",
+   "text": "He said he wanted to spend more time with his children. He asked his fans to respect his decision."
+  },
+  {
+   "id": "p8_08b",
+   "start": 66.193,
+   "dur": 6.64,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_08b.wav",
+   "text": "He said he had been at it for almost seven years. For the first time in years, he would make games as a hobby."
+  },
+  {
+   "id": "p8_09",
+   "start": 74.233,
+   "dur": 6.907,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_09.wav",
+   "text": "But he did not let go of Freddy's. He kept the rights, and creative control, and said someone else would run the show."
+  },
+  {
+   "id": "p8_09b",
+   "start": 81.64,
+   "dur": 5.16,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_09b.wav",
+   "text": "And he left one more thing behind. A promise that the story was not over."
+  },
+  {
+   "id": "p8_10",
+   "start": 88.4,
+   "dur": 4.72,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_10.wav",
+   "text": "In practice, that meant Steel Wool, and other studios working to his plan."
+  },
+  {
+   "id": "p8_10b",
+   "start": 93.62,
+   "dur": 6.0,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_10b.wav",
+   "text": "Steel Wool kept making the big games. Other studios made the smaller ones, under his supervision."
+  },
+  {
+   "id": "p8_11",
+   "start": 101.22,
+   "dur": 7.68,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_11.wav",
+   "text": "Help Wanted Two. A role-playing game called Into the Pit. A new game set in a toy factory, Secret of the Mimic."
+  },
+  {
+   "id": "p8_11e",
+   "start": 110.5,
+   "dur": 10.1,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_11e.wav",
+   "text": "Into the Pit came out in August 2024, and scored eighty-seven on Metacritic, the best in the series. Secret of the Mimic followed in June 2025."
+  },
+  {
+   "id": "p8_11c",
+   "start": 122.1,
+   "dur": 10.76,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_11c.wav",
+   "text": "And in 2023, two years after he retired, he released a small game of his own. Freddy in Space Three, starring Chica, for free, timed with the release of the movie."
+  },
+  {
+   "id": "p8_12",
+   "start": 133.36,
+   "dur": 4.56,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p8_12.wav",
+   "text": "The games kept coming. And the biggest project of all was still to come."
+  }
+ ]
+}

@@ -1,0 +1,1057 @@
+{
+ "total": 174.84,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "fn_chapter",
+   "props": {
+    "n": 7,
+    "title": "Steel Wool",
+    "q": "Could Freddy go on without him?",
+    "all": [
+     "The Animator",
+     "The Beaver",
+     "Night Shift",
+     "Let's Play",
+     "Four in a Year",
+     "The Lore",
+     "Steel Wool",
+     "The Retirement",
+     "The Movie"
+    ],
+    "years": [
+     "1978 to 2012",
+     "2013",
+     "2014",
+     "2014",
+     "2014 to 2016",
+     "2015 to 2018",
+     "2019 to 2023",
+     "2021",
+     "2015 to 2025"
+    ],
+    "photo": "s732690_ss_01"
+   },
+   "start": 0.0,
+   "dur": 7.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7_others",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_marquee",
+      "top": "2019",
+      "lines": [
+       {
+        "t": "SCOTT CAWTHON",
+        "at": [
+         "w",
+         -0.15
+        ],
+        "s": 70
+       },
+       {
+        "t": "+ STEEL WOOL",
+        "at": [
+         "s",
+         -0.15
+        ],
+        "s": 70
+       }
+      ]
+     }
+    ],
+    "seed": 97,
+    "flat": true,
+    "bg": {
+     "src": "s732690_ss_00",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   },
+   "start": 7.9,
+   "dur": 15.04,
+   "cues": {
+    "f": 0.43,
+    "w": 5.52,
+    "s": 9.3,
+    "L_p7_01": 0.4,
+    "E_p7_01": 6.82,
+    "L_p7_02": 7.32,
+    "E_p7_02": 13.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "power",
+     7.9
+    ],
+    [
+     "switch",
+     13.27
+    ],
+    [
+     "switch",
+     17.05
+    ]
+   ]
+  },
+  {
+   "name": "p7_hw",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "hw_0",
+      "frm": 0.8,
+      "at": 0.0,
+      "len": 4.34,
+      "label": "Help Wanted",
+      "sub": "May 2019, virtual reality"
+     },
+     {
+      "k": "zphoto",
+      "src": "s732690_ss_00",
+      "at": 4.29,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.69,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     },
+     {
+      "k": "zvid",
+      "src": "hw_1",
+      "frm": 0.3,
+      "at": 8.58,
+      "len": 4.34
+     },
+     {
+      "k": "zphoto",
+      "src": "s732690_ss_01",
+      "at": 12.87,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.69,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 22.94,
+   "dur": 17.16,
+   "cues": {
+    "L_p7_03": 0.3,
+    "E_p7_03": 6.82,
+    "L_p7_03b": 7.32,
+    "E_p7_03b": 16.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_03b"
+   ],
+   "snd": [
+    [
+     "paper",
+     27.03
+    ],
+    [
+     "paper",
+     35.61
+    ]
+   ]
+  },
+  {
+   "name": "p7_collect",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_grid",
+      "cells": [
+       {
+        "src": "s732690_ss_00",
+        "cam": "CAM 01",
+        "label": "Every classic night",
+        "at": [
+         "e",
+         -0.15
+        ]
+       },
+       {
+        "src": "s732690_ss_03",
+        "cam": "CAM 02",
+        "label": "rebuilt in 3D",
+        "at": [
+         "e",
+         1.2
+        ]
+       },
+       {
+        "src": "s732690_ss_01",
+        "cam": "CAM 03",
+        "label": "Fixing faces in the dark",
+        "at": [
+         "f",
+         -0.15
+        ]
+       },
+       {
+        "src": "s732690_ss_04",
+        "cam": "CAM 04",
+        "label": "Crawling through vents",
+        "at": [
+         "v",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 40.1,
+   "dur": 13.7,
+   "cues": {
+    "c": 1.12,
+    "e": 2.4,
+    "d": 6.64,
+    "f": 8.64,
+    "v": 10.96,
+    "L_p7_03c": 0.4,
+    "E_p7_03c": 12.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03c"
+   ],
+   "snd": [
+    [
+     "static",
+     40.1
+    ],
+    [
+     "static",
+     42.35
+    ],
+    [
+     "static",
+     43.7
+    ],
+    [
+     "static",
+     48.59
+    ],
+    [
+     "static",
+     50.91
+    ]
+   ]
+  },
+  {
+   "name": "p7_meta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_hud",
+      "big": {
+       "top": "Metacritic",
+       "to": 80,
+       "at": [
+        "s",
+        -0.3
+       ],
+       "dur": 1.2,
+       "sub": "the best rated in the series, up to then"
+      },
+      "rows": [
+       {
+        "label": "November 2019:",
+        "text": "PlayStation, Xbox, Switch",
+        "at": [
+         "p",
+         -0.15
+        ],
+        "s": 52
+       }
+      ]
+     }
+    ],
+    "seed": 100,
+    "flat": true,
+    "bg": {
+     "src": "s732690_ss_02",
+     "cap": "",
+     "b": 0.4,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   },
+   "start": 53.8,
+   "dur": 12.3,
+   "cues": {
+    "s": 1.06,
+    "n": 5.68,
+    "p": 8.12,
+    "L_p7_04": 0.4,
+    "E_p7_04": 5.12,
+    "L_p7_05": 5.62,
+    "E_p7_05": 11.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04",
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "boot",
+     53.8
+    ],
+    [
+     "tick",
+     61.77
+    ],
+    [
+     "roll",
+     54.56,
+     55.76
+    ],
+    [
+     "land",
+     55.76
+    ]
+   ]
+  },
+  {
+   "name": "p7_console",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "hw_1",
+      "frm": 4.8,
+      "at": 0.0,
+      "len": 4.19
+     },
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_07",
+      "at": 4.14,
+      "w": 1280,
+      "h": 720,
+      "len": 6.1434999999999995
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 66.1,
+   "dur": 8.287,
+   "cues": {
+    "L_p7_05b": 0.3,
+    "E_p7_05b": 7.287
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05b"
+   ],
+   "snd": [
+    [
+     "paper",
+     70.04
+    ]
+   ]
+  },
+  {
+   "name": "p7_space",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_tickets",
+      "label": "Freddy in Space 2 (2019)\nfor St. Jude Children's Research Hospital",
+      "to": 500000,
+      "at": [
+       "p",
+       -0.4
+      ],
+      "dur": 2.0,
+      "sub": "put in by Scott Cawthon",
+      "pre": "up to $"
+     }
+    ],
+    "seed": 102,
+    "flat": true,
+    "bg": {
+     "src": "t_20160401_project",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1200,
+     "h": 600
+    }
+   },
+   "start": 74.387,
+   "dur": 21.453,
+   "cues": {
+    "f": 2.753,
+    "s": 5.473,
+    "h": 8.153,
+    "m": 11.04,
+    "p": 17.913,
+    "L_p7_06": 0.4,
+    "E_p7_06": 10.48,
+    "L_p7_06b": 10.98,
+    "E_p7_06b": 16.82,
+    "L_p7_07": 17.32,
+    "E_p7_07": 20.253
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06",
+    "p7_06b",
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     92.2,
+     94.2
+    ],
+    [
+     "land",
+     94.2
+    ]
+   ]
+  },
+  {
+   "name": "p7_sb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "t_20200505_SB",
+      "at": 0.0,
+      "w": 900,
+      "h": 1125,
+      "len": 5.960000000000001
+     },
+     {
+      "k": "zvid",
+      "src": "sb_0",
+      "frm": 24.3,
+      "at": 3.96,
+      "len": 4.01,
+      "label": "Security Breach",
+      "sub": "a whole shopping mall"
+     },
+     {
+      "k": "zphoto",
+      "src": "s747660_ss_00",
+      "at": 7.92,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.36,
+      "zoom": [
+       1.02,
+       1.08
+      ]
+     }
+    ],
+    "seed": 103,
+    "flat": true
+   },
+   "start": 95.84,
+   "dur": 11.88,
+   "cues": {
+    "L_p7_08": 0.3,
+    "E_p7_08": 3.9,
+    "L_p7_09": 4.4,
+    "E_p7_09": 10.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08",
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     95.84
+    ],
+    [
+     "paper",
+     103.56
+    ]
+   ]
+  },
+  {
+   "name": "p7_glam",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "sb_0",
+      "frm": 33.8,
+      "at": 0.0,
+      "len": 3.45,
+      "b": 0.675
+     },
+     {
+      "k": "zvid",
+      "src": "sb_0",
+      "frm": 53.3,
+      "at": 3.4,
+      "len": 4.55,
+      "b": 0.675
+     },
+     {
+      "k": "zvid",
+      "src": "sb_0",
+      "frm": 57.8,
+      "at": 7.9,
+      "len": 3.11,
+      "b": 0.675
+     },
+     {
+      "k": "fn_cam",
+      "cam": "MALL",
+      "room": "Mega Pizzaplex",
+      "stamp": "2021",
+      "map": false,
+      "note": "Glamrock Freddy: on your side",
+      "noteAt": [
+       "o",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 104,
+    "flat": true
+   },
+   "start": 107.72,
+   "dur": 10.96,
+   "cues": {
+    "b": 1.7,
+    "g": 7.393,
+    "o": 8.7,
+    "L_p7_09b": 0.4,
+    "E_p7_09b": 9.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09b"
+   ],
+   "snd": [
+    [
+     "static",
+     107.72
+    ]
+   ]
+  },
+  {
+   "name": "p7_huge",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "sb_0",
+      "frm": 64.3,
+      "at": 0.0,
+      "len": 3.22
+     },
+     {
+      "k": "zphoto",
+      "src": "s747660_ss_03",
+      "at": 3.17,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.5666666666666664,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "s747660_ss_02",
+      "at": 6.33,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.5666666666666664,
+      "zoom": [
+       1.02,
+       1.08
+      ]
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 118.68,
+   "dur": 9.5,
+   "cues": {
+    "L_p7_09c": 0.3,
+    "E_p7_09c": 8.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09c"
+   ],
+   "snd": [
+    [
+     "paper",
+     121.65
+    ],
+    [
+     "paper",
+     124.81
+    ]
+   ]
+  },
+  {
+   "name": "p7_ar",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_clock",
+      "steps": [
+       {
+        "h": "2019",
+        "label": "Special Delivery",
+        "sub": "augmented reality, in your own living room",
+        "at": [
+         "s",
+         -0.15
+        ]
+       },
+       {
+        "h": "2024",
+        "label": "Servers off",
+        "sub": "after four and a half years",
+        "at": [
+         "d",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 106,
+    "flat": true,
+    "bg": {
+     "src": "t_20191121_AR",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   },
+   "start": 128.18,
+   "dur": 13.64,
+   "cues": {
+    "s": 3.3,
+    "f": 8.06,
+    "d": 10.14,
+    "L_p7_09d": 0.4,
+    "E_p7_09d": 12.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09d"
+   ],
+   "snd": [
+    [
+     "clock",
+     131.33
+    ],
+    [
+     "clock",
+     137.92
+    ]
+   ]
+  },
+  {
+   "name": "p7_delay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_hud",
+      "clock": "16 DEC 2021",
+      "night": "Security Breach",
+      "rows": [
+       {
+        "label": "Bugs:",
+        "text": "a lot",
+        "at": [
+         "b",
+         -0.15
+        ],
+        "c": "#ff3b30"
+       },
+       {
+        "label": "Free expansion:",
+        "text": "Ruin",
+        "at": [
+         "r",
+         -0.15
+        ],
+        "c": "#7dff9a"
+       }
+      ]
+     }
+    ],
+    "seed": 107,
+    "flat": true,
+    "bg": {
+     "src": "s747660_ss_04",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ]
+    }
+   },
+   "start": 141.82,
+   "dur": 14.473,
+   "cues": {
+    "d": 0.86,
+    "c": 3.66,
+    "b": 6.64,
+    "r": 11.68,
+    "L_p7_10": 0.4,
+    "E_p7_10": 6.08,
+    "L_p7_11": 6.58,
+    "E_p7_11": 13.273
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10",
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "boot",
+     141.82
+    ],
+    [
+     "tick",
+     148.31
+    ],
+    [
+     "tick",
+     153.35
+    ]
+   ]
+  },
+  {
+   "name": "p7_hw2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "hw2_0",
+      "frm": 0.3,
+      "at": 0.0,
+      "len": 2.45
+     },
+     {
+      "k": "zvid",
+      "src": "hw2_0",
+      "frm": 11.8,
+      "at": 2.4,
+      "len": 2.21
+     },
+     {
+      "k": "zphoto",
+      "src": "s2287520_ss_01",
+      "at": 4.56,
+      "credit": "",
+      "label": "Help Wanted 2",
+      "sub": "December 2023",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.96175,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "s2287520_ss_03",
+      "at": 9.12,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.96175,
+      "zoom": [
+       1.02,
+       1.08
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "s2287520_ss_05",
+      "at": 13.69,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.96175,
+      "zoom": [
+       1.08,
+       1.02
+      ]
+     }
+    ],
+    "seed": 108,
+    "flat": true
+   },
+   "start": 156.293,
+   "dur": 18.247,
+   "cues": {
+    "L_p7_11b": 0.3,
+    "E_p7_11b": 5.687,
+    "L_p7_11c": 6.187,
+    "E_p7_11c": 12.987,
+    "L_p7_12": 13.487,
+    "E_p7_12": 17.247
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11b",
+    "p7_11c",
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     160.653
+    ],
+    [
+     "paper",
+     165.213
+    ],
+    [
+     "paper",
+     169.783
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 8.3,
+   "dur": 6.42,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_01.wav",
+   "text": "For five years, Scott had done almost everything himself. Now he started working with others."
+  },
+  {
+   "id": "p7_02",
+   "start": 15.22,
+   "dur": 6.52,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_02.wav",
+   "text": "In 2019 he teamed up with Steel Wool Studios, a small company that made virtual reality games."
+  },
+  {
+   "id": "p7_03",
+   "start": 23.24,
+   "dur": 6.52,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_03.wav",
+   "text": "Their game, Help Wanted, came out in May. Instead of looking at the office on a screen, you sat in it."
+  },
+  {
+   "id": "p7_03b",
+   "start": 30.26,
+   "dur": 8.84,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_03b.wav",
+   "text": "It rebuilt the old offices, the doors and the cameras, all around the player. And it was the first game in the series not built by Scott alone."
+  },
+  {
+   "id": "p7_03c",
+   "start": 40.5,
+   "dur": 12.1,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_03c.wav",
+   "text": "It was really a collection. Every classic night from the first games, rebuilt in three D, plus dozens of new mini games, from fixing animatronic faces in the dark to crawling through vents."
+  },
+  {
+   "id": "p7_04",
+   "start": 54.2,
+   "dur": 4.72,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_04.wav",
+   "text": "It scored eighty on Metacritic. The best rated game in the series up to then."
+  },
+  {
+   "id": "p7_05",
+   "start": 59.42,
+   "dur": 5.48,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_05.wav",
+   "text": "That November, the first four games came out on PlayStation, Xbox and Nintendo Switch."
+  },
+  {
+   "id": "p7_05b",
+   "start": 66.4,
+   "dur": 6.987,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_05b.wav",
+   "text": "A game that had been built in Clickteam, by one man in Texas, was now on every major console in the world."
+  },
+  {
+   "id": "p7_06",
+   "start": 74.787,
+   "dur": 10.08,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_06.wav",
+   "text": "And that December, he made a free game, Freddy in Space Two, for a charity stream for St. Jude Children's Research Hospital. Players hunted for donations hidden inside it."
+  },
+  {
+   "id": "p7_06b",
+   "start": 85.367,
+   "dur": 5.84,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_06b.wav",
+   "text": "Markiplier and other YouTubers played it live, hunting through the levels for every last donation."
+  },
+  {
+   "id": "p7_07",
+   "start": 91.707,
+   "dur": 2.933,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_07.wav",
+   "text": "He put up to half a million dollars into it."
+  },
+  {
+   "id": "p7_08",
+   "start": 96.14,
+   "dur": 3.6,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_08.wav",
+   "text": "Then came the biggest one yet. Security Breach."
+  },
+  {
+   "id": "p7_09",
+   "start": 100.24,
+   "dur": 6.48,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Not one office, but a whole shopping mall, built around the pizzeria. And this time you could run."
+  },
+  {
+   "id": "p7_09b",
+   "start": 108.12,
+   "dur": 9.36,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_09b.wav",
+   "text": "The animatronics were brand new, bright and loud, made for a modern family entertainment centre. And one of them, Glamrock Freddy, was on your side."
+  },
+  {
+   "id": "p7_09c",
+   "start": 118.98,
+   "dur": 8.2,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_09c.wav",
+   "text": "It was huge, and it was ambitious, and for a series that had started as a few still pictures, it was a different kind of game altogether."
+  },
+  {
+   "id": "p7_09d",
+   "start": 128.58,
+   "dur": 12.04,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_09d.wav",
+   "text": "There was also a mobile game in augmented reality, Special Delivery, which put the animatronics in your own living room. It ran for four and a half years, until its servers went dark in 2024."
+  },
+  {
+   "id": "p7_10",
+   "start": 142.22,
+   "dur": 5.68,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_10.wav",
+   "text": "It was delayed again and again. It came out on the sixteenth of December, 2021."
+  },
+  {
+   "id": "p7_11",
+   "start": 148.4,
+   "dur": 6.693,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_11.wav",
+   "text": "It had bugs. A lot of them. But it sold, and it got a free expansion called Ruin, two years later."
+  },
+  {
+   "id": "p7_11b",
+   "start": 156.593,
+   "dur": 5.387,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_11b.wav",
+   "text": "And it showed something new. Freddy's no longer needed Scott at the keyboard to keep going."
+  },
+  {
+   "id": "p7_11c",
+   "start": 162.48,
+   "dur": 6.8,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_11c.wav",
+   "text": "Steel Wool followed it with Help Wanted Two in December 2023, made for the newest virtual reality headsets."
+  },
+  {
+   "id": "p7_12",
+   "start": 169.78,
+   "dur": 3.76,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p7_12.wav",
+   "text": "By then, though, Scott was no longer making the decisions in public."
+  }
+ ]
+}

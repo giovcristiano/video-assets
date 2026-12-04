@@ -1,0 +1,1666 @@
+{
+ "total": 227.54,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "fn_chapter",
+   "props": {
+    "n": 3,
+    "title": "Night Shift",
+    "q": "What made it so frightening?",
+    "all": [
+     "The Animator",
+     "The Beaver",
+     "Night Shift",
+     "Let's Play",
+     "Four in a Year",
+     "The Lore",
+     "Steel Wool",
+     "The Retirement",
+     "The Movie"
+    ],
+    "years": [
+     "1978 to 2012",
+     "2013",
+     "2014",
+     "2014",
+     "2014 to 2016",
+     "2015 to 2018",
+     "2019 to 2023",
+     "2021",
+     "2015 to 2025"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p3_start",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_editor",
+      "title": "Five Nights at Freddy's.mfa",
+      "img": "s319510_ss_04",
+      "rows": [
+       {
+        "t": "Early 2014: start",
+        "at": [
+         "e",
+         -0.15
+        ]
+       },
+       {
+        "t": "Model the characters in 3D",
+        "at": [
+         "m",
+         -0.15
+        ]
+       },
+       {
+        "t": "Render: still pictures",
+        "at": [
+         "s",
+         -0.15
+        ]
+       },
+       {
+        "t": "Frame by frame",
+        "at": [
+         "s",
+         1.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 7.9,
+   "dur": 12.68,
+   "cues": {
+    "e": 1.4,
+    "m": 7.14,
+    "s": 9.06,
+    "L_p3_01": 0.4,
+    "E_p3_01": 5.38,
+    "L_p3_02": 5.88,
+    "E_p3_02": 11.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.9
+    ],
+    [
+     "type",
+     9.15,
+     0.9,
+     8
+    ],
+    [
+     "type",
+     14.89,
+     0.9,
+     8
+    ],
+    [
+     "type",
+     16.81,
+     0.9,
+     8
+    ],
+    [
+     "type",
+     18.36,
+     0.9,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "p3_sound",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_hud",
+      "rows": [
+       {
+        "label": "Sound:",
+        "text": "made himself",
+        "at": [
+         "s",
+         -0.15
+        ]
+       },
+       {
+        "label": "Testers:",
+        "text": "his sons and their friends",
+        "at": [
+         "t",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 35,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.4,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 20.58,
+   "dur": 6.92,
+   "cues": {
+    "s": 1.02,
+    "t": 4.86,
+    "L_p3_03": 0.4,
+    "E_p3_03": 5.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "boot",
+     20.58
+    ],
+    [
+     "tick",
+     21.45
+    ],
+    [
+     "tick",
+     25.29
+    ]
+   ]
+  },
+  {
+   "name": "p3_pizza",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_07",
+      "at": 0.0,
+      "w": 1280,
+      "h": 720,
+      "len": 11.26
+     }
+    ],
+    "seed": 36,
+    "flat": true
+   },
+   "start": 27.5,
+   "dur": 9.26,
+   "cues": {
+    "L_p3_04": 0.3,
+    "E_p3_04": 8.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     27.5
+    ]
+   ]
+  },
+  {
+   "name": "p3_name",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_marquee",
+      "top": "Family pizza and fun",
+      "lines": [
+       {
+        "t": "FREDDY FAZBEAR'S",
+        "at": [
+         "c",
+         -0.15
+        ],
+        "s": 74
+       },
+       {
+        "t": "PIZZA",
+        "at": [
+         "c",
+         1.0
+        ],
+        "s": 96
+       }
+      ]
+     }
+    ],
+    "seed": 37,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_04",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 720,
+     "h": 480
+    }
+   },
+   "start": 36.76,
+   "dur": 14.58,
+   "cues": {
+    "c": 0.46,
+    "f": 5.44,
+    "r": 8.88,
+    "L_p3_05": 0.4,
+    "E_p3_05": 3.16,
+    "L_p3_05b": 3.66,
+    "E_p3_05b": 13.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05",
+    "p3_05b"
+   ],
+   "snd": [
+    [
+     "power",
+     36.76
+    ],
+    [
+     "switch",
+     37.07
+    ],
+    [
+     "switch",
+     38.22
+    ]
+   ]
+  },
+  {
+   "name": "p3_guard",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_hud",
+      "night": "Night 1",
+      "clock": {
+       "at": [
+        "m",
+        -0.15
+       ],
+       "dur": 2.6
+      },
+      "rows": [
+       {
+        "label": "Job:",
+        "text": "night security guard",
+        "at": [
+         "n",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 38,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.55,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 51.34,
+   "dur": 7.56,
+   "cues": {
+    "n": 1.98,
+    "m": 4.46,
+    "s": 5.26,
+    "L_p3_06": 0.4,
+    "E_p3_06": 6.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "boot",
+     51.34
+    ],
+    [
+     "tick",
+     53.17
+    ],
+    [
+     "clock",
+     55.65
+    ]
+   ]
+  },
+  {
+   "name": "p3_four",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_04",
+      "at": 0.0,
+      "w": 720,
+      "h": 480,
+      "len": 4.953333333333333,
+      "label": "Freddy, Bonnie, Chica and Foxy"
+     },
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_05",
+      "at": 2.95,
+      "w": 1288,
+      "h": 728,
+      "len": 4.953333333333333
+     },
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_00",
+      "at": 5.91,
+      "w": 1280,
+      "h": 720,
+      "len": 4.953333333333333
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 58.9,
+   "dur": 8.86,
+   "cues": {
+    "L_p3_07": 0.3,
+    "E_p3_07": 7.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     58.9
+    ],
+    [
+     "paper",
+     61.65
+    ],
+    [
+     "paper",
+     64.61
+    ]
+   ]
+  },
+  {
+   "name": "p3_map",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_map",
+      "title": "The building at night",
+      "items": [
+       {
+        "cam": "2A",
+        "label": "Bonnie",
+        "sub": "comes from the left",
+        "at": [
+         "b",
+         -0.15
+        ]
+       },
+       {
+        "cam": "4A",
+        "label": "Chica",
+        "sub": "comes from the right",
+        "at": [
+         "c",
+         -0.15
+        ]
+       },
+       {
+        "cam": "1C",
+        "label": "Foxy",
+        "sub": "behind the curtain in Pirate Cove",
+        "at": [
+         "f",
+         -0.15
+        ]
+       },
+       {
+        "cam": "2B",
+        "label": "Foxy runs",
+        "sub": "down the West Hall",
+        "at": [
+         "h",
+         -0.15
+        ]
+       },
+       {
+        "cam": "1A",
+        "label": "Freddy waits",
+        "sub": "and laughs when he comes",
+        "at": [
+         "w",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 40,
+    "flat": true
+   },
+   "start": 67.76,
+   "dur": 19.68,
+   "cues": {
+    "b": 0.43,
+    "c": 2.24,
+    "f": 4.16,
+    "h": 8.76,
+    "w": 10.82,
+    "L_p3_07b": 0.4,
+    "E_p3_07b": 10.02,
+    "L_p3_07c": 10.52,
+    "E_p3_07c": 18.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07b",
+    "p3_07c"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.76
+    ],
+    [
+     "switch",
+     68.04
+    ],
+    [
+     "switch",
+     69.85
+    ],
+    [
+     "switch",
+     71.77
+    ],
+    [
+     "switch",
+     76.37
+    ],
+    [
+     "switch",
+     78.43
+    ]
+   ]
+  },
+  {
+   "name": "p3_wander",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_03",
+      "at": 0.0,
+      "w": 1288,
+      "h": 728,
+      "len": 5.01
+     },
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_09",
+      "at": 3.01,
+      "w": 1288,
+      "h": 725,
+      "len": 5.01
+     }
+    ],
+    "seed": 41,
+    "flat": true
+   },
+   "start": 87.44,
+   "dur": 6.02,
+   "cues": {
+    "L_p3_08": 0.3,
+    "E_p3_08": 5.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     87.44
+    ],
+    [
+     "paper",
+     90.25
+    ]
+   ]
+  },
+  {
+   "name": "p3_cannot",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_doors",
+      "left": {
+       "top": "RUN",
+       "bottom": "FIGHT",
+       "at": [
+        "r",
+        -0.15
+       ],
+       "label": "You cannot run.\nYou cannot fight.",
+       "ok": false
+      },
+      "right": {
+       "top": "DOOR",
+       "bottom": "LIGHT",
+       "at": [
+        "o",
+        -0.15
+       ],
+       "label": "One small office"
+      },
+      "mid": {
+       "t": "The fear",
+       "sub": "is what you cannot do",
+       "at": [
+        "t",
+        0.6
+       ]
+      }
+     }
+    ],
+    "seed": 42,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 93.46,
+   "dur": 13.113,
+   "cues": {
+    "r": 0.7,
+    "f": 1.82,
+    "o": 3.66,
+    "t": 6.293,
+    "L_p3_09": 0.4,
+    "E_p3_09": 5.253,
+    "L_p3_09b": 5.753,
+    "E_p3_09b": 11.913
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09",
+    "p3_09b"
+   ],
+   "snd": [
+    [
+     "switch",
+     94.01
+    ],
+    [
+     "switch",
+     96.97
+    ]
+   ]
+  },
+  {
+   "name": "p3_tablet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_doors",
+      "left": {
+       "at": [
+        "d",
+        -0.15
+       ],
+       "label": "Left door"
+      },
+      "right": {
+       "at": [
+        "l",
+        -0.15
+       ],
+       "label": "Right door"
+      },
+      "mid": {
+       "t": "Cameras",
+       "sub": "Two doors\nTwo lights",
+       "at": [
+        "t",
+        -0.15
+       ]
+      }
+     }
+    ],
+    "seed": 43,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_02",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1288,
+     "h": 729
+    }
+   },
+   "start": 106.573,
+   "dur": 8.107,
+   "cues": {
+    "t": 0.994,
+    "d": 3.607,
+    "l": 5.447,
+    "L_p3_10": 0.4,
+    "E_p3_10": 6.907
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "switch",
+     110.03
+    ],
+    [
+     "switch",
+     111.87
+    ]
+   ]
+  },
+  {
+   "name": "p3_gone",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_cam",
+      "cam": "1A",
+      "stamp": "2 AM",
+      "flips": [
+       {
+        "at": [
+         "a",
+         -0.15
+        ],
+        "cam": "1B"
+       },
+       {
+        "at": [
+         "b",
+         0.1
+        ],
+        "cam": "1A"
+       }
+      ],
+      "note": "One is gone.",
+      "noteAt": [
+       "g",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 44,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_04",
+     "cap": "",
+     "b": 0.75,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 720,
+     "h": 480
+    }
+   },
+   "start": 114.68,
+   "dur": 11.38,
+   "cues": {
+    "m": 0.43,
+    "s": 4.32,
+    "a": 6.48,
+    "b": 7.6,
+    "g": 8.88,
+    "L_p3_10b": 0.4,
+    "E_p3_10b": 10.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10b"
+   ],
+   "snd": [
+    [
+     "static",
+     114.68
+    ],
+    [
+     "static",
+     120.89
+    ],
+    [
+     "static",
+     122.26
+    ]
+   ]
+  },
+  {
+   "name": "p3_power",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_hud",
+      "night": "Night 2",
+      "clock": "3 AM",
+      "rows": [
+       {
+        "label": "Power left:",
+        "from": 99,
+        "to": 46,
+        "dur": 3,
+        "unit": "%",
+        "at": [
+         "p",
+         -0.15
+        ]
+       }
+      ],
+      "usage": {
+       "at": [
+        "p",
+        0.2
+       ],
+       "from": 1,
+       "to": 4,
+       "dur": 2.4
+      }
+     }
+    ],
+    "seed": 45,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.5,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 126.06,
+   "dur": 7.76,
+   "cues": {
+    "p": 1.66,
+    "w": 5.66,
+    "L_p3_11": 0.4,
+    "E_p3_11": 6.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "boot",
+     126.06
+    ],
+    [
+     "roll",
+     127.57,
+     130.57
+    ],
+    [
+     "land",
+     130.57
+    ],
+    [
+     "hum",
+     127.92
+    ]
+   ]
+  },
+  {
+   "name": "p3_out",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_power",
+      "to": 0,
+      "dur": 2.2,
+      "at": [
+       "r",
+       -0.3
+      ],
+      "outAt": [
+       "d",
+       -0.2
+      ],
+      "out": "the doors open, the lights go off",
+      "line": "A music box starts to play",
+      "lineAt": [
+       "d",
+       0.9
+      ],
+      "from": 6
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 133.82,
+   "dur": 14.5,
+   "cues": {
+    "r": 1.02,
+    "d": 4.3,
+    "f": 8.32,
+    "L_p3_12": 0.4,
+    "E_p3_12": 7.2,
+    "L_p3_12b": 7.7,
+    "E_p3_12b": 13.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12",
+    "p3_12b"
+   ],
+   "snd": [
+    [
+     "roll",
+     134.74,
+     136.94
+    ],
+    [
+     "sub",
+     137.92
+    ]
+   ]
+  },
+  {
+   "name": "p3_hours",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_clock",
+      "steps": [
+       {
+        "h": "12 AM",
+        "label": "One hour",
+        "sub": "about a minute and a half",
+        "at": [
+         "h",
+         -0.15
+        ]
+       },
+       {
+        "h": "6 AM",
+        "label": "One night",
+        "sub": "roughly ten minutes",
+        "at": [
+         "n",
+         -0.15
+        ]
+       },
+       {
+        "h": "1 AM",
+        "label": "Night 1: easy",
+        "at": [
+         "f",
+         -0.15
+        ]
+       },
+       {
+        "h": "4 AM",
+        "label": "Every night after",
+        "sub": "faster, more aggressive, less power",
+        "at": [
+         "a",
+         -0.15
+        ]
+       }
+      ],
+      "sixAt": [
+       "n",
+       0.3
+      ]
+     }
+    ],
+    "seed": 47,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.25,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 148.32,
+   "dur": 15.46,
+   "cues": {
+    "h": 0.46,
+    "n": 4.58,
+    "f": 6.92,
+    "a": 8.44,
+    "L_p3_13": 0.4,
+    "E_p3_13": 6.16,
+    "L_p3_13b": 6.66,
+    "E_p3_13b": 14.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13",
+    "p3_13b"
+   ],
+   "snd": [
+    [
+     "clock",
+     148.63
+    ],
+    [
+     "clock",
+     152.75
+    ],
+    [
+     "clock",
+     155.09
+    ],
+    [
+     "clock",
+     156.61
+    ],
+    [
+     "chime",
+     153.2
+    ]
+   ]
+  },
+  {
+   "name": "p3_five",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_08",
+      "at": 0.0,
+      "w": 1280,
+      "h": 720,
+      "len": 4.529999999999999
+     },
+     {
+      "k": "fn_card",
+      "src": "s319510_ss_01",
+      "at": 2.53,
+      "w": 1288,
+      "h": 723,
+      "len": 4.529999999999999
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 163.78,
+   "dur": 5.06,
+   "cues": {
+    "L_p3_13c": 0.3,
+    "E_p3_13c": 4.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13c"
+   ],
+   "snd": [
+    [
+     "paper",
+     163.78
+    ],
+    [
+     "paper",
+     166.11
+    ]
+   ]
+  },
+  {
+   "name": "p3_phone",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_phone",
+      "title": "Night 1: Message 1",
+      "lines": [
+       {
+        "t": "Welcome to your new summer job.",
+        "at": [
+         "w",
+         -0.15
+        ],
+        "type": 1.6,
+        "c": "#a9b0a8"
+       },
+       {
+        "t": "They may see you as an endoskeleton without its costume on.",
+        "at": [
+         "e",
+         -0.15
+        ],
+        "type": 2.6
+       },
+       {
+        "t": "They will try to stuff you inside a suit.",
+        "at": [
+         "s",
+         -0.15
+        ],
+        "type": 2.0
+       },
+       {
+        "t": "A little discomfort. And death.",
+        "at": [
+         "d",
+         -1.6
+        ],
+        "type": 1.6,
+        "c": "#ff3b30"
+       }
+      ],
+      "from": "The recorded message, in short"
+     }
+    ],
+    "seed": 49,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 168.84,
+   "dur": 23.4,
+   "cues": {
+    "r": 1.74,
+    "w": 4.7,
+    "e": 12.76,
+    "s": 16.08,
+    "d": 21.3,
+    "L_p3_14": 0.4,
+    "E_p3_14": 9.44,
+    "L_p3_14b": 9.94,
+    "E_p3_14b": 17.7,
+    "L_p3_14c": 18.2,
+    "E_p3_14c": 22.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14",
+    "p3_14b",
+    "p3_14c"
+   ],
+   "snd": [
+    [
+     "ring",
+     168.84
+    ],
+    [
+     "type",
+     173.39,
+     1.6,
+     14
+    ],
+    [
+     "type",
+     181.45,
+     2.6,
+     14
+    ],
+    [
+     "type",
+     184.77,
+     2.0,
+     14
+    ],
+    [
+     "type",
+     188.54,
+     1.6,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p3_bite",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_phone",
+      "title": "Night 4: Message 4",
+      "lines": [
+       {
+        "t": "\"The bite of '87\"",
+        "at": [
+         "b",
+         -0.15
+        ],
+        "type": 1.0
+       },
+       {
+        "t": "Never explained.",
+        "at": [
+         "b",
+         2.4
+        ],
+        "type": 0.8,
+        "c": "#a9b0a8"
+       },
+       {
+        "t": "Night 4: banging on a door.",
+        "at": [
+         "d",
+         -1.0
+        ],
+        "type": 1.4,
+        "c": "#ff3b30"
+       }
+      ]
+     }
+    ],
+    "seed": 50,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_09",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1288,
+     "h": 725
+    }
+   },
+   "start": 192.24,
+   "dur": 14.06,
+   "cues": {
+    "b": 1.82,
+    "e": 5.6,
+    "f": 8.08,
+    "d": 9.8,
+    "L_p3_15": 0.4,
+    "E_p3_15": 5.04,
+    "L_p3_15b": 5.54,
+    "E_p3_15b": 12.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15",
+    "p3_15b"
+   ],
+   "snd": [
+    [
+     "ring",
+     192.24
+    ],
+    [
+     "type",
+     193.91,
+     1.0,
+     14
+    ],
+    [
+     "type",
+     196.46,
+     0.8,
+     14
+    ],
+    [
+     "type",
+     201.04,
+     1.4,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "p3_secret",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_cam",
+      "cam": "1B",
+      "stamp": "4 AM",
+      "flips": [
+       {
+        "at": [
+         "p",
+         -0.15
+        ],
+        "cam": "1B",
+        "room": "Dining Area"
+       },
+       {
+        "at": [
+         "g",
+         -0.15
+        ],
+        "cam": "2B"
+       }
+      ],
+      "note": "Crash to desktop",
+      "noteAt": [
+       "c",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 51,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_06",
+     "cap": "",
+     "b": 0.7,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1288,
+     "h": 725
+    }
+   },
+   "start": 206.3,
+   "dur": 10.0,
+   "cues": {
+    "r": 2.14,
+    "p": 3.06,
+    "g": 4.62,
+    "c": 7.26,
+    "L_p3_15c": 0.4,
+    "E_p3_15c": 8.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15c"
+   ],
+   "snd": [
+    [
+     "static",
+     206.3
+    ],
+    [
+     "static",
+     209.09
+    ],
+    [
+     "static",
+     210.65
+    ]
+   ]
+  },
+  {
+   "name": "p3_pay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_check",
+      "payee": "Night Guard",
+      "to": 120.5,
+      "amtAt": [
+       "o",
+       -0.1
+      ],
+      "dur": 2.2,
+      "words": "One hundred twenty dollars and 50/100",
+      "memo": "one week, five nights",
+      "memoAt": [
+       "w",
+       -0.15
+      ],
+      "date": "Pay period: 1 week"
+     }
+    ],
+    "seed": 52,
+    "flat": true,
+    "bg": {
+     "src": "s319510_ss_07",
+     "cap": "",
+     "b": 0.25,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "w": 1280,
+     "h": 720
+    }
+   },
+   "start": 216.3,
+   "dur": 10.94,
+   "cues": {
+    "b": 0.46,
+    "o": 2.86,
+    "w": 5.9,
+    "s": 8.92,
+    "L_p3_15d": 0.4,
+    "E_p3_15d": 6.64,
+    "L_p3_16": 7.14,
+    "E_p3_16": 9.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15d",
+    "p3_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     216.3
+    ],
+    [
+     "roll",
+     219.06,
+     221.26
+    ],
+    [
+     "land",
+     221.26
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 8.3,
+   "dur": 4.98,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_01.wav",
+   "text": "He started work early in 2014, alone, in Clickteam Fusion."
+  },
+  {
+   "id": "p3_02",
+   "start": 13.78,
+   "dur": 5.6,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_02.wav",
+   "text": "He built the characters as three D models, and turned them into still pictures, frame by frame."
+  },
+  {
+   "id": "p3_03",
+   "start": 20.98,
+   "dur": 5.32,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_03.wav",
+   "text": "He made the sounds himself, mixed with a few he bought. His sons and their friends tested it."
+  },
+  {
+   "id": "p3_04",
+   "start": 27.8,
+   "dur": 7.96,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_04.wav",
+   "text": "The idea came from somewhere every American kid knew. A pizza restaurant, with a band of robot animals that sang on a stage."
+  },
+  {
+   "id": "p3_05",
+   "start": 37.16,
+   "dur": 2.76,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_05.wav",
+   "text": "He called it Freddy Fazbear's Pizza."
+  },
+  {
+   "id": "p3_05b",
+   "start": 40.42,
+   "dur": 9.72,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_05b.wav",
+   "text": "The animatronics were meant to be friendly. But at night, the story goes, they are left in free roaming mode. And they do not recognise a grown man in an office."
+  },
+  {
+   "id": "p3_06",
+   "start": 51.74,
+   "dur": 5.96,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_06.wav",
+   "text": "In the game, you are the new night security guard. The shift runs from midnight until six in the morning."
+  },
+  {
+   "id": "p3_07",
+   "start": 59.2,
+   "dur": 7.56,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_07.wav",
+   "text": "There are four animatronics. Freddy the bear, Bonnie the bunny, Chica the chicken, and Foxy the pirate fox."
+  },
+  {
+   "id": "p3_07b",
+   "start": 68.16,
+   "dur": 9.62,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_07b.wav",
+   "text": "Bonnie comes from the left. Chica comes from the right. Foxy hides behind a curtain in Pirate Cove, and if you do not check on him, he runs down the hallway."
+  },
+  {
+   "id": "p3_07c",
+   "start": 78.28,
+   "dur": 7.96,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_07c.wav",
+   "text": "And Freddy waits. He only moves when the lights are low, and late in the week. When he comes, you hear him laugh."
+  },
+  {
+   "id": "p3_08",
+   "start": 87.74,
+   "dur": 4.72,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_08.wav",
+   "text": "At night, they wander. And if one of them reaches you, it is game over."
+  },
+  {
+   "id": "p3_09",
+   "start": 93.86,
+   "dur": 4.853,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_09.wav",
+   "text": "You cannot run. You cannot fight. You sit in one small office."
+  },
+  {
+   "id": "p3_09b",
+   "start": 99.213,
+   "dur": 6.16,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_09b.wav",
+   "text": "That was the trick. The fear does not come from what you do. It comes from what you cannot do."
+  },
+  {
+   "id": "p3_10",
+   "start": 106.973,
+   "dur": 6.507,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_10.wav",
+   "text": "You have a tablet that flips between the security cameras. Two doors you can slam shut. Two lights for the hallways."
+  },
+  {
+   "id": "p3_10b",
+   "start": 115.08,
+   "dur": 9.78,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_10b.wav",
+   "text": "Most of the time, you cannot see them move. On one camera the stage has three characters. You flip away. You flip back. One is gone."
+  },
+  {
+   "id": "p3_11",
+   "start": 126.46,
+   "dur": 6.16,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_11.wav",
+   "text": "And every one of them uses power. There is only so much of it, and it has to last the whole night."
+  },
+  {
+   "id": "p3_12",
+   "start": 134.22,
+   "dur": 6.8,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_12.wav",
+   "text": "If the power runs out, the doors open, the lights go off, and in the dark, a music box starts to play."
+  },
+  {
+   "id": "p3_12b",
+   "start": 141.52,
+   "dur": 5.6,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_12b.wav",
+   "text": "Then the face of Freddy, lit in the doorway. Then the screen goes black."
+  },
+  {
+   "id": "p3_13",
+   "start": 148.72,
+   "dur": 5.76,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_13.wav",
+   "text": "Each hour in the game lasts about a minute and a half. A whole night is roughly ten minutes long."
+  },
+  {
+   "id": "p3_13b",
+   "start": 154.98,
+   "dur": 7.6,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_13b.wav",
+   "text": "The first night is easy. Each night after that, the animatronics move faster, and get more aggressive, and the power drains quicker."
+  },
+  {
+   "id": "p3_13c",
+   "start": 164.08,
+   "dur": 3.76,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_13c.wav",
+   "text": "By the fifth night, you are rationing every flick of the camera."
+  },
+  {
+   "id": "p3_14",
+   "start": 169.24,
+   "dur": 9.04,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_14.wav",
+   "text": "And on the first night, the phone rings. A voice on a recorded message welcomes you to the job, and very casually explains how not to die."
+  },
+  {
+   "id": "p3_14b",
+   "start": 178.78,
+   "dur": 7.76,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_14b.wav",
+   "text": "He tells you that the animatronics might mistake you for an endoskeleton without its costume on. And that they would try to stuff you inside a suit."
+  },
+  {
+   "id": "p3_14c",
+   "start": 187.04,
+   "dur": 4.0,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_14c.wav",
+   "text": "Which, he adds, could cause a little discomfort. And death."
+  },
+  {
+   "id": "p3_15",
+   "start": 192.64,
+   "dur": 4.64,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_15.wav",
+   "text": "He mentions something called the bite of eighty-seven. He does not explain it."
+  },
+  {
+   "id": "p3_15b",
+   "start": 197.78,
+   "dur": 7.32,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_15b.wav",
+   "text": "Every night the calls get shorter. On the fourth night, the message ends with banging on a door, and a sound like a scream."
+  },
+  {
+   "id": "p3_15c",
+   "start": 206.7,
+   "dur": 8.4,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_15c.wav",
+   "text": "And there were secrets. Very rarely, a poster changes. A golden bear slumps in your office, and the game crashes to the desktop."
+  },
+  {
+   "id": "p3_15d",
+   "start": 216.7,
+   "dur": 6.24,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_15d.wav",
+   "text": "Beat the fifth night and you get a paycheck. One hundred and twenty dollars and fifty cents, for a week of work."
+  },
+  {
+   "id": "p3_16",
+   "start": 223.44,
+   "dur": 2.6,
+   "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p3_16.wav",
+   "text": "Scott built the whole thing in about six months."
+  }
+ ]
+}
