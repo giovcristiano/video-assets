@@ -74,7 +74,7 @@ def P(sn, vo, pics=None, label=None, sub=None, cues=None, pre=.3, post=.95, gaps
     sc = B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, els=els)
     if foot: sc['_v'] = dict(vsrc=vsrc, era=ERA['n'], kind='labelled' if label else 'alone', lab=(dict(label=label, **({'sub': sub} if sub else {})) if label else {}))
     return sc
-QP = {'hanke1': (50, 28), 'hanke2': (50, 30), 'iwata1': (50, 30), 'masuda1': (50, 30), 'page1': (50, 25)}
+QP = {'hanke1': (50, 28), 'hanke2': (57, 21), 'iwata1': (50, 30), 'masuda1': (50, 30), 'page1': (50, 25)}
 def Q(sn, vo, lines, who, photo, role=None, cues=None, post=1.0, **kw):
     """a quote typed into the speech panel, the speaker's photograph in its round frame"""
     px, py = QP.get(photo, (50, 30))
@@ -356,7 +356,7 @@ P9 = era(9) + [
  D('sale', ['p9_05', 'p9_06'], 'pg_world', cues={'t': 'twelfth', 's': 'Scopely', 'p': 'three and a half'}, title='12 March 2025', arcs=[{'from': 'sf', 'to': 'la', 'at': ['s', 0]}, {'from': 'riyadh', 'to': 'la', 'at': ['s', .6], 'c': GOLD}],
    pins=[{'p': 'sf', 'l': 'Niantic', 'at': .4, 'dy': -60}, {'p': 'la', 'l': 'Scopely', 'at': ['s', .2], 'dy': 20}, {'p': 'riyadh', 'l': 'Savvy Games Group', 'at': ['s', .8]}], count={'pre': '$', 'to': 3.5, 'suf': 'bn', 'label': 'the price', 'at': ['p', -.6]}),
  D('weekly', ['p9_07'], 'pg_odo', cues={'t': 'twenty million'}, to=20, suf='million+', runAt=['t', -.7], dur=1.3, label='players every week', bg='goi2'),
- P('spatial', ['p9_08'], ['hanke2'], label='John Hanke', sub='Niantic Spatial', pos='50% 30%'),
+ P('spatial', ['p9_08'], ['hanke2'], label='John Hanke', sub='Niantic Spatial', pos='50% 18%'),
  D('spatialm', ['p9_08b'], 'pg_odo', cues={'t': 'two hundred and fifty'}, pfx='$', to=250, suf='million', runAt=['t', -.7], dur=1.3, label='to start Niantic Spatial', sub='$50 million of it from Scopely', bg='sfbay', steps=False),
  P('closed', ['p9_09', 'p9_09b'], ['culver1', 'culver2'], label='Scopely, 29 May 2025', sub='About 400 people moved across', li=0),
  D('drones', ['p9_10'], 'pg_phone', cues={'r': 'a report', 'd': 'denied'}, mode='notif', src='phone', label='2026', labelAt=['r', -.2],
