@@ -10,7 +10,7 @@ from bk import *
 PM = json.load(open(f'{ROOT}/h1/pmeta.json'))
 VC = json.load(open(f'{ROOT}/h1/vclips.json'))
 VI = {}
-def wide(k): return PM.get(k, [0])[0] >= 1400
+def wide(k): v = PM.get(k, [0, 1]); return v[0] >= 1400 and v[0] / v[1] >= 1.2
 def ok(k): return k.startswith('v:') or (k in PM and have(k))
 GAP = .5                 # the pause between two lines inside a scene
 def gp(vo, gaps): return gaps or [GAP] * (len(vo) - 1)
@@ -299,7 +299,7 @@ P9 = [
     head='A DIRECTOR SIGNS ON', headAt=A_('c'), sub='A script was finished. The studio liked it.\nScott threw it away, and took the blame.', subAt=A_('t')),
  Dv('p9_drafts', ['p9_05b', 'p9_06'], 'fn_tickets', cues={'w': 'The fans waited', 'f': 'fourteen drafts'}, bg='t_20151212_FNaF_TheNovel', b=.25, label='Drafts of the script', to=14, frm_=1, at=A_('f', -.6), dur=2.0, sub='around fourteen, to get it right'),
  C('p9_tammi', ['p9_07'], 'p_tammi', label='Emma Tammi', sub='director', cues={'e': 'Emma Tammi'}, labAt=A_('e')),
- P('p9_puppets', ['p9_07b'], ['p_tammiset', 's732690_ss_01']),
+ P('p9_puppets', ['p9_07b'], ['s732690_ss_01']),
  C('p9_josh', ['p9_08'], 'p_josh', label='Josh Hutcherson', sub='the night guard', cues={'j': 'Josh Hutcherson'}, labAt=A_('j')),
  C('p9_lillard', ['p9_08b'], 'p_lillard', label='Matthew Lillard', sub='the villain', cues={'m': 'Matthew Lillard'}, labAt=A_('m')),
  Dv('p9_open', ['p9_09', 'p9_09b'], 'fn_marquee', cues={'o': 'opened on', 's': 'streaming on Peacock', 'a': 'aimed at 2020'}, bg='p_van', b=.3, top='27 October 2023',
