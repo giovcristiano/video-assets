@@ -195,16 +195,26 @@ def part_end(t, track, off, g=-11):
     """section end: boom + a chord from the bed dying over black"""
     fx(2299, t, -14); chord(track, off, t, g=g - 3, dec=1.1, d=1.5)   # v7: a short soft close, not a boom over black
 
+def level_music(m, ceil=float(os.environ.get('MUSIC_CEIL', '-31')), win=.4):
+    """4 Dec, Rachel: music must sit level with the rest, never swell into loud spikes. A slow leveller holds the bed's
+    short-term loudness at or under `ceil` dB (about 11 dB under the voice), so the gaps between lines can't jump out."""
+    e = np.sqrt(uniform_filter1d((m ** 2).mean(1), int(win * SR)) + 1e-12)
+    g = np.minimum(1., db(ceil) / e); ctl = 200; step = SR // ctl; gs = g[::step].copy(); v = 1.
+    for k, x in enumerate(gs):
+        tau = .05 if x < v else .5; v += (x - v) * (1 - np.exp(-1 / (ctl * tau))); gs[k] = v
+    gs = np.minimum.reduce([np.roll(gs, -k) for k in range(0, int(.1 * ctl))])     # look-ahead so the gain is down before the swell
+    return m * np.interp(np.arange(len(m)), np.arange(len(gs)) * step, gs)[:, None]
+
 def master(silences=(), fade_out=None):
     vo_st = np.stack([vo, vo], 1); t = np.arange(int(1.6 * SR)) / SR
     irr = np.stack([lp(rng.normal(0, 1, len(t)), 3500) * np.exp(-t * 6.9 / 1.3) for _ in range(2)], 1) / 60   # 22 Nov: 5000 -> 3500 Hz, wet .5 -> .4: no hissy tails
     wet = np.stack([fftconvolve(sfx[:, c_], irr[:, c_])[:N] for c_ in range(2)], 1); sfx_m = sfx + wet * .4
-    mus = music
+    mus = level_music(music)
     mix = hp(vo_st + mus + sfx_m, 28)
     for a, b in silences:
         a_, b_ = int(a * SR), int(b * SR)
-        if b_ > a_: mix[a_:b_] *= np.linspace(1, 0, b_ - a_)[:, None] ** 4
-    fo = int((fade_out or .35) * SR); mix[-fo:] *= np.linspace(1, 0, fo)[:, None] ** 1.5
+        if b_ > a_: mix[a_:b_] *= np.maximum(np.linspace(1, 0, b_ - a_) ** 4, .12)[:, None]   # 4 Dec: a breath, never a dead-silent hole
+    fo = int((fade_out or .35) * SR); mix[-fo:] *= np.maximum(np.linspace(1, 0, fo) ** 1.5, float(os.environ.get('FADE_FLOOR', '.12')))[:, None]   # 4 Dec: the end of a part fades down, not to dead silence
     pk = np.abs(mix).max(); mix = np.tanh(mix * 1.15) / np.tanh(1.15) * .97 if pk > .97 else mix
     sf.write(OUT, mix, SR, subtype='PCM_16')
     if not os.environ.get('H1_NOSTEMS'):     # the full film skips the stems (disk)

@@ -10,7 +10,7 @@ from mixlib import *
 mixlib.MUS = mixlib.ROOT + '/music/'
 BEDS = {1: 'pg_bed', 2: 'pg_tense', 3: 'pg_soft', 4: 'pg_bed', 5: 'pg_rise', 6: 'pg_tense', 7: 'pg_rise', 8: 'pg_tense', 9: 'pg_soft'}; LENS = {'pg_bed': 165, 'pg_soft': 165, 'pg_tense': 165, 'pg_rise': 165}
 BED = BEDS[PN]; LEN = LENS[BED]; scs = TL['scenes']; ci = next(i for i, s in enumerate(scs) if s['comp'] == 'sd_chapter'); ch = scs[ci]; first = scs[ci + 1]
-for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .5, .5)       # room tone, so nothing is ever digital silence
+for a in range(0, int(TOTAL), 60): tone(a, min(TOTAL, a + 62), -27, .05 if a == 0 else .5, .5)   # 4 Dec: no fade-in at a part's first frame, so the join is never dead silent       # room tone, so nothing is ever digital silence
 def passes(bed, a, end, off0, level=-25.5, k0=0):
     off = off0; k = k0
     while a < end - 3:
@@ -19,10 +19,10 @@ def passes(bed, a, end, off0, level=-25.5, k0=0):
         a = b - 2.5; off = 3 + (7 * (k + 1)) % 16; k += 1
 if ci > 0:                                                                          # the cold open: the soft bed from the first frame to the chapter card
     passes('pg_bed', .4, ch['start'] - .2, 1.0, level=-25)
-# the chapter card: a held chord taken from the bed, a breath of silence before the narration
+# the chapter card: a held chord taken from the bed, a breath before the narration (4 Dec: chord +8 dB and held through the whole card so it is never near-silent; the leveller caps it)
 p = ch['start']; KIND['ui'](p + .5); KIND['shimmer'](p + 1.2); KIND['ui'](p + 3.2)
-chord(BED, 30.0, p + .6, g=-9, dec=5.0, d=6.2, bright=4200, shimmer=.4, fade=5.0)
-sil = [(ch['start'] + ch['dur'] - .25, ch['start'] + ch['dur'] + .1)]
-passes(BED, first['start'] + .2, TOTAL - .2, {1: 2, 2: 4, 3: 2, 4: 8, 5: 3, 6: 5, 7: 6, 8: 10, 9: 2}[PN])
+chord(BED, 30.0, p + .6, g=-1, dec=8.0, d=7.6, bright=4200, shimmer=.4, fade=8.5)
+sil = []   # 4 Dec, Rachel: no dead-silent beats; the bed now comes in under the chapter card and carries into the narration
+passes(BED, ch['start'] + 2.6, TOTAL - .2, {1: 2, 2: 4, 3: 2, 4: 8, 5: 3, 6: 5, 7: 6, 8: 10, 9: 2}[PN])
 auto()
 master(silences=sil, fade_out=.8)
