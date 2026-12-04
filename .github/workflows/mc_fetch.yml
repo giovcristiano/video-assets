@@ -15,8 +15,10 @@ jobs:
         with: {sparse-checkout: minecraft/h1}
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
-      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg && pip install -q -U "yt-dlp[default]"
+      - run: pip install -q -U "yt-dlp[default]" imageio-ffmpeg && mkdir -p ffbin && ln -sf "$(python -c "import imageio_ffmpeg;print(imageio_ffmpeg.get_ffmpeg_exe())")" ffbin/ffmpeg && echo "$PWD/ffbin" >> $GITHUB_PATH
+        timeout-minutes: 5
       - run: python minecraft/h1/gh_fetch.py
+        timeout-minutes: 40
       - env: {GH_TOKEN: "${{ github.token }}"}
         run: |
           gh release view mc-src-draft >/dev/null 2>&1 || gh release create mc-src-draft --draft --title "Minecraft film sources (working files, not for viewers)" --notes "Commons photos and official trailers fetched for the Minecraft film." --target "${{ github.sha }}"

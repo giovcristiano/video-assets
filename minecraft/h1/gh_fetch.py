@@ -53,7 +53,7 @@ for key, q in T:
     except Exception: print('SEARCH FAIL', key, j.stderr[-300:]); continue
     e = next((e for e in ents if (e.get('channel') or e.get('uploader') or '') in ('Minecraft',) and (e.get('duration') or 0) < 600), None)
     if not e: print('NO OFFICIAL', key, [(x.get('channel'), x.get('title')) for x in ents[:4]]); continue
-    r = subprocess.run(['yt-dlp', '-q', '-f', 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]', '--merge-output-format', 'mp4', '-o', f'{OUT}/yt/{key}.mp4', 'https://www.youtube.com/watch?v=' + e['id']], capture_output=True, text=True)
+    r = subprocess.run(['yt-dlp', '-q', '-f', 'bv*[height<=1080][ext=mp4]+ba[ext=m4a]/b[height<=1080]', '--merge-output-format', 'mp4', '--ffmpeg-location', os.path.abspath('ffbin'), '-o', f'{OUT}/yt/{key}.mp4', 'https://www.youtube.com/watch?v=' + e['id']], capture_output=True, text=True)
     if r.returncode: print('DL FAIL', key, r.stderr[-300:]); continue
     i = json.loads(subprocess.run(['yt-dlp', '-J', '--skip-download', 'https://www.youtube.com/watch?v=' + e['id']], capture_output=True, text=True).stdout or '{}')
     meta.append('\t'.join(map(str, [key, e['id'], e.get('title'), e.get('channel'), i.get('upload_date', ''), i.get('height', ''), e.get('duration'), 'https://www.youtube.com/watch?v=' + e['id']]))); print('ok', key, e['title'], flush=True)
