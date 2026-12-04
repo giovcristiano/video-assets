@@ -1,0 +1,24 @@
+name: mc-fetch
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-9zekxw]
+    paths: ["minecraft/h1/gh_fetch.py", ".github/workflows/mc_fetch.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: minecraft/h1}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg && pip install -q -U "yt-dlp[default]"
+      - run: python minecraft/h1/gh_fetch.py
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          gh release view mc-src-draft >/dev/null 2>&1 || gh release create mc-src-draft --draft --title "Minecraft film sources (working files, not for viewers)" --notes "Commons photos and official trailers fetched for the Minecraft film." --target "${{ github.sha }}"
+          ls -la out/photos out/yt
+          for f in out/photos/* out/yt/*; do gh release upload mc-src-draft "$f" --clobber; done
