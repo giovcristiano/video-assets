@@ -144,14 +144,15 @@ const SsPower = ({t, c, at, title, rows = []}) => { const a = A(c, at); if (t < 
   </AbsoluteFill>; };
 
 // ss_split: a vertical video with the game playing in its bottom half
-const SsSplit = ({t, c, at, vid, frm = 0, img, top = 'someone telling a story', likes, likesAt, len = 12}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .5)); const W = 540, H = 960, x = 690, y = 60; const la = A(c, likesAt, a + 1.2);
+const SsSplit = ({t, c, at, vid, frm = 0, clips, img, top = 'someone telling a story', likes, likesAt, len = 12}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .5)); const W = 540, H = 960, x = 690, y = 60; const la = A(c, likesAt, a + 1.2);
   return <AbsoluteFill>
     <Phone x={x} y={y} w={W} h={H} k={k}>
       <div style={{position: 'absolute', left: 0, top: 0, width: W - 20, height: (H - 20) / 2, background: 'linear-gradient(180deg, #2b2f45, #1b1d2c)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column'}}>
         <div style={{display: 'flex', gap: 10, alignItems: 'center', height: 150}}>{Array.from({length: 17}, (_, i) => <div key={i} style={{width: 14, borderRadius: 7, background: SC.white, opacity: .85, height: 20 + Math.abs(Math.sin(t * 7 + i * 1.3) * Math.sin(t * 2.3 + i)) * 120}}/>)}</div>
         <Tx s={30} w={800} c={SC.dim} style={{marginTop: 20}}>{top}</Tx></div>
       <div style={{position: 'absolute', left: 0, top: (H - 20) / 2, width: W - 20, height: (H - 20) / 2, overflow: 'hidden', background: '#000'}}>
-        {vid ? <Sequence from={Math.round(a * 30)} durationInFrames={Math.round(len * 30)} layout="none"><OffthreadVideo src={staticFile(`a/vid/${vid}.mp4`)} muted startFrom={Math.round(frm * 30)} style={{width: '100%', height: '100%', objectFit: 'cover'}}/></Sequence>
+        {clips ? (() => { let acc = a; return clips.map(([src, f0, L], i) => { const st = acc; acc += L; return <Sequence key={i} from={Math.round(st * 30)} durationInFrames={Math.max(1, Math.round(L * 30))} layout="none"><OffthreadVideo src={staticFile(`a/vid/${src}.mp4`)} muted startFrom={Math.round(f0 * 30)} style={{position: 'absolute', inset: 0, width: '100%', height: '100%', objectFit: 'cover'}}/></Sequence>; }); })()
+          : vid ? <Sequence from={Math.round(a * 30)} durationInFrames={Math.round(len * 30)} layout="none"><OffthreadVideo src={staticFile(`a/vid/${vid}.mp4`)} muted startFrom={Math.round(frm * 30)} style={{width: '100%', height: '100%', objectFit: 'cover'}}/></Sequence>
           : img ? <Img src={staticFile(`a/photos/${img}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'cover'}}/> : null}</div>
     </Phone>
     {likes != null && <div style={{position: 'absolute', left: x + W + 60, top: 520, ...pop(t, la)}}><Tx s={100} f={LIL} w={400} c={SC.pink} style={outl(5, SC.ink, 7)}>{'♥'}</Tx><Tx s={60} f={LIL} w={400} style={outl(4, SC.ink, 6)}>{likes}</Tx></div>}

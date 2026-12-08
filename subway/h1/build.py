@@ -47,6 +47,11 @@ def Dv(sn, vo, k, bg=None, cues=None, pre=.4, post=1.2, gaps=None, b=.42, more=(
     if bg and bg.startswith('v:'): els = [dict(e, blur=12) for e in foot(bg[2:], 0, T, b=b * .9)]
     elif bg and ok(bg): bgd = BG(bg, b=b, sat=.9, zoom=[1.0, 1.05], blur=12, **({} if wide(bg) else {'w': PM[bg][0], 'h': PM[bg][1]}))
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=bgd, els=els + [Z(k, **dev)] + list(more))
+def clipset(total):
+    segs = VC.get('run', []); o = []; t = 0.
+    while t < total and segs:
+        i = VI.get('split', 5) % len(segs); VI['split'] = i + 1; src, f0, L = segs[i]; o.append([src, f0, L]); t += L
+    return o
 def card(k, label=None, sub=None, at=0): return Z('fn_card', src=k, at=at, w=PM[k][0], h=PM[k][1], **({'label': label} if label else {}), **({'sub': sub} if sub else {}))
 def C(sn, vo, k, label=None, sub=None, cues=None, pre=.4, post=1.0, gaps=None, labAt=None):
     gaps = gp(vo, gaps)
@@ -81,7 +86,7 @@ P1 = [
  Dv('co_million', ['co05'], 'ss_score', cues={'o': 'One million', 'f': 'first three days'}, bg=RUN, b=.35, label='Downloads', to=1000000, at=A_('o', -.5), dur=1.6, sub='in its first three days', subAt=A_('f')),
  Dv('co_billion', ['co06', 'co07'], 'ss_chart', cues={'g': 'Google Play', 'e': 'By the end of the decade', 'm': 'most downloaded'}, bg=RUN, b=.3, title='Most downloaded mobile game, 2010s',
     rows=[{'rank': '1', 'name': 'Subway Surfers', 'val': 'App Annie', 'at': A_('m'), 'hl': True}], note='Google Play: first game past one billion downloads'),
- Dv('co_tiktok', ['co07b'], 'ss_split', cues={'s': 'second life', 'c': 'corner of millions'}, bg=c('smartphone_game_playing_1'), b=.3, vid='run', frm=20, top='a video about something else', len=8),
+ Dv('co_tiktok', ['co07b'], 'ss_split', cues={'s': 'second life', 'c': 'corner of millions'}, bg=c('smartphone_game_playing_1'), b=.3, clips=clipset(8 + 12), top='a video about something else'),
  Dv('co_today', ['co08'], 'ss_score', cues={'f': 'four and a half billion'}, bg=RUN, b=.35, label='Installed', text='4.5 billion+', at=A_('f', -.6), unit='times'),
  P('co_title', ['co09', 'co10'], ['w_gplay_13', c('the_animation_workshop_viborg_0')]),
  CP(1, 'Who drew the kid with the spray can?', c('viborg_denmark_cathedral_0')),
@@ -227,7 +232,7 @@ P6 = [
 # ===================================================================================================== chapter 7: the split screen
 P7 = [
  CP(7, 'Why was it playing under everything?', c('smartphone_game_playing_0')),
- Dv('p7_split', ['p7_02', 'p7_03', 'p7_04'], 'ss_split', cues={'t': 'top half', 'b': 'The bottom half', 'j': 'Jake, running'}, bg=c('smartphone_game_playing_1'), b=.25, vid='run', frm=60, top='a TV clip, a podcast, a story', len=25),
+ Dv('p7_split', ['p7_02', 'p7_03', 'p7_04'], 'ss_split', cues={'t': 'top half', 'b': 'The bottom half', 'j': 'Jake, running'}, bg=c('smartphone_game_playing_1'), b=.25, clips=clipset(25 + 12), top='a TV clip, a podcast, a story'),
  Dv('p7_sludge', ['p7_05', 'p7_06'], 'ss_tag', cues={'s': 'sludge content', 'b': 'Bloomberg'}, bg=RUN, b=.45, text='sludge content', at=A_('s', -.2), sub='"the end of our attention spans"  Bloomberg', subAt=A_('b', .6)),
  P('p7_joke', ['p7_07'], [RUN]),
  Dv('p7_experts', ['p7_08', 'p7_08b', 'p7_08c'], 'ss_ticket', cues={'t': 'Tufts University', 'g': 'Goldsmiths', 'v': 'visual tactility', 'r': 'retention bait'}, bg=RUN, b=.3, top='Asked to explain it', title='Why it works',
@@ -285,7 +290,7 @@ P9 = [
     rows=[{'time': '2000-23', 'dest': 'Kiloo', 'note': 'gone', 'at': A_('k')}, {'time': '2009', 'dest': 'Trainbombing', 'note': 'seventeen years old', 'at': A_('s')}, {'time': 'ALL TIME', 'dest': 'Most downloaded mobile game', 'at': A_('m'), 'c': '#ffd21e'}]),
  Dv('p9_rules', ['p9_20c'], 'ss_lanes', bg=RUN, b=.55, plain=True, cues={'r': 'Run, jump, roll', 'j': 'jump', 'o': 'roll.', 'd': 'do not get caught'}, title='The whole story', at=A_('r', -1.6),
     swipes=[{'dir': 'up', 'label': 'Run', 'at': A_('r')}, {'dir': 'up', 'label': 'Jump', 'at': A_('j')}, {'dir': 'down', 'label': 'Roll', 'at': A_('o')}, {'dir': 'right', 'label': 'Do not get caught', 'at': A_('d')}]),
- Dv('p9_end', ['p9_21', 'p9_22'], 'ss_split', cues={'b': 'bottom half', 's': 'still one step'}, bg=RUN, b=.3, vid='run', frm=120, top='right now, somewhere', len=16),
+ Dv('p9_end', ['p9_21', 'p9_22'], 'ss_split', cues={'b': 'bottom half', 's': 'still one step'}, bg=RUN, b=.3, clips=clipset(16 + 12), top='right now, somewhere'),
 ]
 P9.append(S('end_black', hold=3.0, comp='rs_black'))
 PARTS = {1: P1, 2: P2, 3: P3, 4: P4, 5: P5, 6: P6, 7: P7, 8: P8, 9: P9}
