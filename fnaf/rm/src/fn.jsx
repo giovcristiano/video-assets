@@ -89,7 +89,7 @@ const FnHud = ({t, c, at, night, clock, rows = [], usage, big}) => { const a = A
       {big.sub && <div style={fin(t, A(c, big.subAt, A(c, big.at, a) + .8), .4)}><Tx s={56} c={F.dim} style={{textAlign: 'center'}}>{big.sub}</Tx></div>}</div>}
   </AbsoluteFill>; };
 // fn_clock: the night screen: an hour in huge type that ticks over, years or events under each hour; the 6 AM chime turns it gold
-const FnClock = ({t, c, at, steps = [], night, sixAt, dark = .8}) => { const a = A(c, at); if (t < a) return null; let i = -1; steps.forEach((s, k) => { if (t >= A(c, s.at, a)) i = k; });
+const FnClock = ({t, c, at, steps = [], night, sixAt, dark = .5}) => { const a = A(c, at); if (t < a) return null; let i = -1; steps.forEach((s, k) => { if (t >= A(c, s.at, a)) i = k; });
   const cur = steps[Math.max(0, i)] || {}; const ca = A(c, cur.at, a); const six = sixAt != null && t >= A(c, sixAt); const k = eo5(seg(t, ca, ca + .35));
   return <AbsoluteFill style={{background: `rgba(0,0,0,${dark})`}}>
     {night && <div style={{position: 'absolute', left: 0, right: 0, top: 250, textAlign: 'center', ...fin(t, a, .4)}}><Tx s={60} c={F.dim} style={{textAlign: 'center'}}>{night}</Tx></div>}
@@ -134,7 +134,7 @@ const FnNews = ({t, c, at, paper = 'The Daily Courier', date, head, headAt, sub,
     <div style={{display: 'flex', justifyContent: 'space-between', borderBottom: `4px double ${F.ink}`, paddingBottom: 10}}><Tx s={66} f={SER} w={800} c={F.ink}>{paper}</Tx><Tx s={30} f={SER} c={F.ink} style={{alignSelf: 'flex-end'}}>{date || ''}</Tx></div>
     <Tx s={head && head.length > 40 ? 66 : 84} f={SER} w={800} c={F.ink} lh={1.05} style={{whiteSpace: 'pre-wrap', marginTop: 26}}>{typed(head || '', t, ha, Math.min(1.6, (head || '').length * .035))}</Tx>
     {sub && <Tx s={38} f={SER} c={'#3a3127'} lh={1.3} style={{whiteSpace: 'pre-wrap', marginTop: 18, ...fin(t, A(c, subAt, ha + 1.2), .4)}}>{sub}</Tx>}
-    {photo && <div style={{marginTop: 26, height: 400, overflow: 'hidden', ...fin(t, a + .3, .4)}}><Img src={staticFile(`a/photos/${photo}.jpg`)} style={{width: '100%', height: 400, objectFit: 'contain', background: '#2a241c', objectPosition: '50% 50%', filter: 'grayscale(1) contrast(1.15) sepia(.25)'}}/></div>}
+    {photo && <div style={{marginTop: 26, height: 400, overflow: 'hidden', position: 'relative', ...fin(t, a + .3, .4)}}><Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', left: -30, top: -30, width: 'calc(100% + 60px)', height: 460, objectFit: 'cover', filter: 'blur(18px) grayscale(.7) sepia(.3) brightness(.85)'}}/><Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'relative', width: '100%', height: 400, objectFit: 'contain', objectPosition: '50% 50%', filter: 'grayscale(.5) contrast(1.1) sepia(.25)', transform: `scale(${lerp(1, 1.06, clamp((t - a) / 10))})`}}/></div>}
   </div></AbsoluteFill>; };
 // fn_map: the camera map, large, with each room given a label (a game, a year, a step) that lights on its cue
 const FnMap = ({t, c, at, items = [], title}) => { const a = A(c, at); if (t < a) return null; const lit = {}, labels = {}; items.forEach(q => { lit[q.cam] = A(c, q.at, a); labels[q.cam] = t >= A(c, q.at, a) ? q.label : null; });
@@ -146,7 +146,7 @@ const FnMap = ({t, c, at, items = [], title}) => { const a = A(c, at); if (t < a
   </AbsoluteFill>; };
 // fn_nights: the night-select list: one row per game (or night), a star when it is beaten
 const FnNights = ({t, c, at, title, rows = []}) => { const a = A(c, at); if (t < a) return null;
-  return <AbsoluteFill style={{background: 'rgba(0,0,0,.78)'}}><Noise t={t} o={.1}/>
+  return <AbsoluteFill style={{background: 'linear-gradient(90deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.7) 50%, rgba(0,0,0,.3) 100%)'}}><Noise t={t} o={.1}/>
     {title && <div style={{position: 'absolute', left: 200, top: 120, ...fin(t, a, .3)}}><Tx s={80}>{title}</Tx></div>}
     <div style={{position: 'absolute', left: 200, top: title ? 260 : 200}}>{rows.map((r, i) => { const ra = A(c, r.at, a + .3 + i * .5); const sa = r.star != null ? A(c, r.star) : null;
       return <div key={i} style={{display: 'flex', alignItems: 'baseline', gap: 40, marginBottom: 34, ...rise(t, ra, .3, 12)}}><Tx s={44} c={F.dim} style={{width: 60}}>{t >= ra && Math.floor(t * 2) % 2 === 0 && i === rows.filter(q => t >= A(c, q.at, a + .3)).length - 1 ? '>>' : ''}</Tx>
@@ -176,7 +176,7 @@ const FnSite = ({t, c, at, url = 'scottgames.com', img, imgW = 900, lines = [], 
   return <AbsoluteFill style={{background: '#000', opacity: clamp(k * 1.5)}}>
     <div style={{position: 'absolute', left: 0, right: 0, top: 0, height: 64, background: '#1e1f22', display: 'flex', alignItems: 'center', gap: 16, padding: '0 30px', boxSizing: 'border-box'}}>{['#ff5f57', '#febc2e', '#28c840'].map(cc => <div key={cc} style={{width: 18, height: 18, borderRadius: 9, background: cc}}/>)}
       <div style={{marginLeft: 30, flex: 1, height: 38, borderRadius: 19, background: '#2d2e32', display: 'flex', alignItems: 'center', padding: '0 24px'}}><Tx s={26} f={MS} c={'#c8c8cc'}>{url}</Tx></div>{date && <Tx s={24} f={MS} c={'#8a8a90'}>{date}</Tx>}</div>
-    {img && <div style={{position: 'absolute', left: (1920 - imgW) / 2, top: lines.length ? 120 : 150, width: imgW, height: imgW * (lines.length ? .5 : .85), display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Img src={staticFile(`a/photos/${img}.jpg`)} style={{maxWidth: imgW, maxHeight: '100%', objectFit: 'contain', filter: `brightness(${br}) contrast(${ba != null ? lerp(1, 1.3, seg(t, ba, ba + 1.6)) : 1})`}}/></div>}
+    {img && <div style={{position: 'absolute', left: (1920 - imgW) / 2, top: lines.length ? 120 : 150, width: imgW, height: imgW * (lines.length ? .5 : .85), display: 'flex', alignItems: 'center', justifyContent: 'center'}}><Img src={staticFile(`a/photos/${img}.jpg`)} style={{width: '100%', height: '100%', objectFit: 'contain', filter: `brightness(${br}) contrast(${ba != null ? lerp(1, 1.3, seg(t, ba, ba + 1.6)) : 1})`, transform: `scale(${lerp(.96, 1.05, clamp((t - a) / 14))})`, boxShadow: '0 20px 70px rgba(255,255,255,.06)'}}/></div>}
     <div style={{position: 'absolute', left: 360, right: 360, top: img ? 120 + imgW * .5 + 40 : 220}}>{lines.map((l, i) => { const la = A(c, l.at, a + .3 + i * 1.5); if (t < la) return null;
       return <Tx key={i} s={l.s ?? 40} f={l.f || 'Times New Roman'} c={l.c || '#e8e8e8'} lh={1.35} style={{whiteSpace: 'pre-wrap', marginBottom: 20, textAlign: l.center ? 'center' : 'left'}}>{l.type === 0 ? l.t : typed(l.t, t, la, l.type ?? 2.2)}</Tx>; })}</div>
   </AbsoluteFill>; };
@@ -245,13 +245,11 @@ const FnPower = ({t, c, at, from = 12, to = 0, dur = 2.5, label = 'Power left:',
     {line && <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', justifyContent: 'center', ...fin(t, A(c, lineAt, oa + 1), .6)}}><Tx s={70} f={MS} w={700} c={F.white} style={{textAlign: 'center', whiteSpace: 'pre-wrap'}}>{line}</Tx></div>}
     {dk > .9 && <Noise t={t} o={.06}/>}</AbsoluteFill>; };
 // fn_doors: the office's two door panels, each with a DOOR and a LIGHT button; a button lights on its cue and its label is the fact
-const FnDoors = ({t, c, at, left, right, mid}) => { const a = A(c, at); if (t < a) return null;
-  const Panel = ({x, q, side}) => { if (!q) return null; const qa = A(c, q.at, a + .3); const on = t >= qa; const ok = q.ok !== false;
-    return <div style={{position: 'absolute', left: x - 120, top: 280, width: 600, ...rise(t, a + .1, .4)}}><div style={{width: 200, height: 420, margin: '0 auto', borderRadius: 14, background: 'linear-gradient(180deg, #4b4b4f, #2c2c30)', boxShadow: '0 20px 60px rgba(0,0,0,.8)', display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'space-evenly'}}>
-      {[{l: q.top || 'DOOR', col: ok ? '#e23b2e' : '#555'}, {l: q.bottom || 'LIGHT', col: ok ? '#f4f1e6' : '#555'}].map((b, i) => <div key={i} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 6}}><div style={{width: 110, height: 110, borderRadius: 55, background: on ? b.col : '#3a3a3a', boxShadow: on ? `0 0 30px ${b.col}, inset 0 -8px 0 rgba(0,0,0,.25)` : 'inset 0 -8px 0 rgba(0,0,0,.4)', transform: on && i === 0 ? `scale(${lerp(.9, 1, eo5(seg(t, qa, qa + .2)))})` : 'none'}}/><Tx s={30} c={'#ddd'}>{b.l}</Tx></div>)}</div>
-      {q.label && <Tx s={q.label.length > 30 ? 44 : 54} f={MS} w={700} c={F.white} style={{textAlign: 'center', whiteSpace: 'pre-wrap', marginTop: 30, textShadow: '0 2px 14px #000', ...fin(t, qa, .3)}}>{q.label}</Tx>}</div>; };
-  return <AbsoluteFill style={{background: 'rgba(0,0,0,.78)'}}><Panel x={180} q={left} side="l"/><Panel x={1920 - 180 - 360} q={right} side="r"/>
-    {mid && <div style={{position: 'absolute', left: 600, right: 600, top: 400, display: 'flex', flexDirection: 'column', alignItems: 'center', ...rise(t, A(c, mid.at, a + .4))}}><Tx s={mid.s ?? 90} f={MS} w={800} style={{textAlign: 'center', whiteSpace: 'pre-wrap'}}>{mid.t}</Tx>{mid.sub && <Tx s={46} f={MS} c={F.dim} style={{textAlign: 'center', whiteSpace: 'pre-wrap', marginTop: 16}}>{mid.sub}</Tx>}</div>}</AbsoluteFill>; };
+const FnDoors = ({t, c, at, left, right, mid}) => { const a = A(c, at); if (t < a) return null; const L = [];
+  if (left && left.label) L.push({t: left.label, at: A(c, left.at, a + .3), s: 80});
+  if (right && right.label) L.push({t: right.label, at: A(c, right.at, a + .3), s: 80});
+  if (mid) { L.push({t: mid.t, at: A(c, mid.at, a + .4), s: mid.s ?? 96, c: F.amber}); if (mid.sub) L.push({t: mid.sub, at: A(c, mid.at, a + .4) + .3, s: 48, w: 500, c: F.dim}); }
+  L.sort((x, y) => x.at - y.at); return <FnSay t={t} c={c} at={a} y="mid" lines={L}/>; };
 // fn_teaser: a dark teaser picture (a real one), brightened as fans did until the hidden line shows
 const fitIn = (w, h, mw = 1700, mh = 940) => { const k = Math.min(1, mw / w, mh / h); return [Math.round(w * k), Math.round(h * k)]; };   // never larger than the picture itself
 const FnTeaser = ({t, c, at, src, w = 1920, h = 1080, hidden, hidAt, dur = 1.8, cap}) => { const a = A(c, at); if (t < a) return null; const ha = A(c, hidAt, a + 1); const k = eo(seg(t, ha, ha + dur)); const [W, H] = fitIn(w, h, 1800, 1000);
@@ -260,27 +258,47 @@ const FnTeaser = ({t, c, at, src, w = 1920, h = 1080, hidden, hidAt, dur = 1.8, 
     {hidden && <div style={{position: 'absolute', left: 0, right: 0, bottom: 120, display: 'flex', justifyContent: 'center', opacity: k}}><Tx s={64} f={MS} w={700} style={{textShadow: '0 0 20px #000', textAlign: 'center'}}>{hidden}</Tx></div>}
     {cap && <Tx s={26} f={MS} c={'rgba(255,255,255,.65)'} style={{position: 'absolute', right: 30, bottom: 20}}>{cap}</Tx>}<Noise t={t} o={.08}/></AbsoluteFill>; };
 // fn_card: a real picture smaller than the frame, shown at its own size (never enlarged) on a blurred, darkened copy of itself; an optional label under it
-const FnCard = ({t, c, at, src, w = 1280, h = 720, label, sub, labAt, rot = 0, bgsrc, len = 8}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .5)); const [W, H] = fitIn(w, h, 1600, label ? 800 : 900); const la = A(c, labAt, a + .4);
+const FnCard = ({t, c, at, src, w = 1280, h = 720, label, sub, labAt, labOut, rot = 0, bgsrc, len = 8, up = 1, i = 0}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .5)); const [W, H] = fitIn(w * up, h * up, 1600, label ? 800 : 920); const dir = i % 2 ? -1 : 1; const mk = clamp((t - a) / len); const la = A(c, labAt, a + .4);
   return <AbsoluteFill style={{opacity: clamp(k * 1.6)}}><AbsoluteFill style={{background: '#050505'}}/>
     <Img src={staticFile(`a/photos/${bgsrc || src}.jpg`)} style={{position: 'absolute', left: -60, top: -60, width: 2040, height: 1200, objectFit: 'cover', filter: 'blur(34px) brightness(.3) saturate(.9)'}}/>
-    <div style={{position: 'absolute', left: (1920 - W) / 2, top: (1080 - H) / 2 - (label ? 60 : 0), width: W, height: H, boxShadow: '0 40px 120px rgba(0,0,0,.8)', transform: `rotate(${rot}deg) translateY(${(1 - k) * 30}px) scale(${lerp(1, 1.025, clamp((t - a) / len))})`}}>
+    <div style={{position: 'absolute', left: (1920 - W) / 2, top: (1080 - H) / 2 - (label ? 60 : 0), width: W, height: H, boxShadow: '0 40px 120px rgba(0,0,0,.8)', transform: `rotate(${rot + dir * lerp(-.6, .6, mk)}deg) translate(${(1 - k) * 90 * dir + lerp(-20, 20, mk) * dir}px, ${(1 - k) * 30}px) scale(${lerp(.94, 1, k) * lerp(1, 1.07, mk)})`}}>
       <Img src={staticFile(`a/photos/${src}.jpg`)} style={{width: W, height: H, display: 'block'}}/></div>
-    {label && <div style={{position: 'absolute', left: 0, right: 0, top: (1080 + H) / 2 - 30, display: 'flex', flexDirection: 'column', alignItems: 'center', ...rise(t, la, .4)}}><Tx s={58} f={MS} w={700} style={{textAlign: 'center', textShadow: '0 3px 20px #000'}}>{label}</Tx>
+    {label && (labOut == null || t < A(c, labOut) + .4) && <div style={{position: 'absolute', left: 0, right: 0, top: (1080 + H) / 2 - 30, display: 'flex', flexDirection: 'column', alignItems: 'center', ...rise(t, la, .4), ...(labOut != null && t > A(c, labOut) ? {opacity: 1 - seg(t, A(c, labOut), A(c, labOut) + .35)} : {})}}><Tx s={58} f={MS} w={700} style={{textAlign: 'center', textShadow: '0 3px 20px #000'}}>{label}</Tx>
       {sub && <Tx s={38} f={MS} c={F.dim} style={{marginTop: 8, textAlign: 'center'}}>{sub}</Tx>}</div>}
   </AbsoluteFill>; };
 // fn_cut: CAMERA DISABLED / AUDIO ONLY over static: for something that cannot be shown
 const FnCut = ({t, c, at, text = 'CAMERA DISABLED', sub = '', d = 99}) => { const a = A(c, at); if (t < a) return null;
-  return <AbsoluteFill style={{background: '#111'}}><Img src={staticFile(`grain/g${Math.floor(t * 30) % 6}.png`)} style={{width: '100%', height: '100%', filter: 'contrast(2.4) grayscale(1) brightness(.5)', transform: 'scale(2)'}}/>
+  return <AbsoluteFill style={{background: 'rgba(10,10,10,.45)'}}><Img src={staticFile(`grain/g${Math.floor(t * 30) % 6}.png`)} style={{width: '100%', height: '100%', filter: 'contrast(2.4) grayscale(1) brightness(.5)', transform: 'scale(2)', opacity: .35}}/>
     <div style={{position: 'absolute', left: 0, right: 0, top: 400, padding: '30px 0', background: 'rgba(0,0,0,.6)', display: 'flex', flexDirection: 'column', alignItems: 'center'}}><Tx s={110} style={{textShadow: '0 0 12px #000'}}>{text}</Tx>{sub && <Tx s={64} c={F.white} style={{marginTop: 10, whiteSpace: 'pre-wrap', textAlign: 'center', textShadow: '0 0 12px #000'}}>{sub}</Tx>}</div></AbsoluteFill>; };
+// fn_wall: real pictures flying onto a wall one after another, big, while the whole wall drifts; an optional caption plate at the bottom
+const FnWall = ({t, c, at, pics = [], label, sub, labAt, sd = 10, cols, bot: bot0}) => { const a = A(c, at); if (t < a) return null; const n = pics.length; const C = cols || (n <= 2 ? n : n <= 4 ? 2 : 3); const R = Math.ceil(n / C);
+  const g = 28, top = label ? 60 : 50, bot = bot0 ?? (label ? 260 : 50), TW = (1820 - (C - 1) * g) / C, TH_ = (1080 - top - bot - (R - 1) * g) / R; const wk = clamp((t - a) / Math.max(3, sd - a));
+  return <AbsoluteFill style={{background: '#050505'}}>
+    <Img src={staticFile(`a/photos/${pics[0].src}.jpg`)} style={{position: 'absolute', left: -60, top: -60, width: 2040, height: 1200, objectFit: 'cover', filter: 'blur(34px) brightness(.28)'}}/>
+    <AbsoluteFill style={{transform: `scale(${lerp(1, 1.05, wk)}) translate(${lerp(-14, 14, wk)}px, 0px)`}}>{pics.map((p, i) => { const pa = A(c, p.at, a + i * .55); if (t < pa) return null; const k = eo5(seg(t, pa, pa + .55));
+      const col = i % C, row = Math.floor(i / C), inRow = Math.min(C, n - row * C); const x0 = 50 + (C - inRow) * (TW + g) / 2 + col * (TW + g), y0 = top + row * (TH_ + g);
+      const s = Math.min(TW / p.w, TH_ / p.h), W = p.w * s, H = p.h * s; const r0 = (rnd(i * 7.3) - .5) * 8, r1 = (rnd(i * 3.1) - .5) * 2.4; const dr = Math.sin((t - pa) * .6 + i) * .4;
+      return <div key={i} style={{position: 'absolute', left: x0 + (TW - W) / 2, top: y0 + (TH_ - H) / 2, width: W, height: H, boxShadow: '0 30px 80px rgba(0,0,0,.85)', border: '6px solid #f2efe6', boxSizing: 'content-box', background: '#000',
+        opacity: clamp(k * 1.6), transform: `translateY(${(1 - k) * 140}px) scale(${lerp(1.25, 1, k)}) rotate(${lerp(r0, r1, k) + dr}deg)`}}>
+        <Img src={staticFile(`a/photos/${p.src}.jpg`)} style={{width: W, height: H, display: 'block', transform: `scale(${lerp(1, 1.06, clamp((t - pa) / 8))})`}}/></div>; })}</AbsoluteFill>
+    {label && <><AbsoluteFill style={{background: 'linear-gradient(0deg, rgba(0,0,0,.85) 0%, rgba(0,0,0,0) 26%)'}}/><div style={{position: 'absolute', left: 0, right: 0, bottom: 70, display: 'flex', flexDirection: 'column', alignItems: 'center', ...rise(t, A(c, labAt, a + .6), .45)}}>
+      <Tx s={66} f={MS} w={700} style={{textAlign: 'center', textShadow: '0 3px 20px #000'}}>{label}</Tx>{sub && <Tx s={40} f={MS} c={F.dim} style={{marginTop: 8}}>{sub}</Tx>}</div></>}</AbsoluteFill>; };
+// fn_say: a few big lines that land one by one on a dark band over the picture behind (no boxes, no panels)
+const FnSay = ({t, c, at, lines = [], y = 'low'}) => { const a = A(c, at); if (t < a) return null; const shown = lines.filter((l, i) => t >= A(c, l.at, a + i));
+  if (!shown.length) return null; const fa = A(c, lines[0].at, a);
+  return <AbsoluteFill><AbsoluteFill style={{background: y === 'mid' ? 'radial-gradient(ellipse 70% 45% at 50% 50%, rgba(0,0,0,.72), rgba(0,0,0,.25))' : 'linear-gradient(0deg, rgba(0,0,0,.88) 0%, rgba(0,0,0,.55) 30%, rgba(0,0,0,0) 58%)', opacity: seg(t, fa - .1, fa + .4)}}/>
+    <div style={{position: 'absolute', left: 120, right: 120, ...(y === 'mid' ? {top: 0, bottom: 0, justifyContent: 'center'} : {bottom: 110}), display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14}}>
+      {lines.map((l, i) => { const la = A(c, l.at, a + i); if (t < la) return null; const k = eo5(seg(t, la, la + .45));
+        return <div key={i} style={{opacity: clamp(k * 1.5), transform: `translateY(${(1 - k) * 30}px) scale(${lerp(1.06, 1, k)})`}}><Tx s={l.s ?? 84} f={MS} w={l.w ?? 800} c={l.c || F.white} style={{textAlign: 'center', whiteSpace: 'pre-wrap', textShadow: '0 4px 30px rgba(0,0,0,.9)'}}>{l.t}</Tx></div>; })}</div></AbsoluteFill>; };
 export const FNK = {fn_cam: FnCam, fn_grid: FnGrid, fn_hud: FnHud, fn_clock: FnClock, fn_phone: FnPhone, fn_check: FnCheck, fn_news: FnNews, fn_map: FnMap, fn_nights: FnNights, fn_tickets: FnTickets,
-  fn_marquee: FnMarquee, fn_site: FnSite, fn_store: FnStore, fn_video: FnVideo, fn_editor: FnEditor, fn_room: FnRoom, fn_power: FnPower, fn_doors: FnDoors, fn_teaser: FnTeaser, fn_cut: FnCut, fn_card: FnCard};
+  fn_marquee: FnMarquee, fn_site: FnSite, fn_store: FnStore, fn_video: FnVideo, fn_editor: FnEditor, fn_room: FnRoom, fn_power: FnPower, fn_doors: FnDoors, fn_teaser: FnTeaser, fn_cut: FnCut, fn_card: FnCard, fn_wall: FnWall, fn_say: FnSay};
 // the chapter card: the night screen. "12:00 AM" and the night in the game's own manner (typed for the film), then the chapter's name and its question, over static
-export const FnChapter = ({t, n, title, q, all = [], years = [], photo}) => { const k1 = seg(t, .25, .9), k2 = seg(t, 2.6, 3.2), out = 1 - seg(t, 6.3, 6.9); const f = Math.floor(t * 30);
+export const FnChapter = ({t, n, title, q, all = [], years = [], photo}) => { const k1 = seg(t, .25, .9) * (1 - seg(t, 2.4, 2.58)), k2 = seg(t, 2.75, 3.2), out = 1 - seg(t, 6.3, 6.9); const f = Math.floor(t * 30);
   const qa = 3.3; const qs = typed(q || '', t, qa, Math.min(1.3, (q || '').length * .025));
   return <AbsoluteFill style={{background: '#000'}}>
-    {photo && <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', opacity: .16 * k2 * out, filter: 'grayscale(1) contrast(1.2)'}}/>}
+    {photo && <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', opacity: .32 * k2 * out, filter: 'grayscale(.6) contrast(1.1)', transform: `scale(${lerp(1, 1.1, clamp(t / 7))})`}}/>}
     <AbsoluteFill style={{opacity: .09}}><Img src={staticFile(`grain/g${f % 6}.png`)} style={{width: '100%', height: '100%', transform: 'scale(1.6)'}}/></AbsoluteFill>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 360, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: k1 * (1 - k2)}}><Tx s={150}>12:00 AM</Tx><Tx s={96} c={F.white} style={{marginTop: 10}}>{`Night ${n}`}</Tx></div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 360, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: k1}}><Tx s={150}>12:00 AM</Tx><Tx s={96} c={F.white} style={{marginTop: 10}}>{`Night ${n}`}</Tx></div>
     <div style={{position: 'absolute', left: 0, right: 0, top: 300, display: 'flex', flexDirection: 'column', alignItems: 'center', opacity: k2 * out}}>
       <Tx s={54} c={F.dim}>{`NIGHT ${n}${years[n - 1] ? '  ·  ' + years[n - 1] : ''}`}</Tx>
       <Tx s={128} f={MS} w={800} style={{marginTop: 20, textAlign: 'center'}}>{title}</Tx>

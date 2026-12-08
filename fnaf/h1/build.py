@@ -12,7 +12,7 @@ VC = json.load(open(f'{ROOT}/h1/vclips.json'))
 VI = {}
 def wide(k): v = PM.get(k, [0, 1]); return v[0] >= 1400 and v[0] / v[1] >= 1.2
 def ok(k): return k.startswith('v:') or (k in PM and have(k))
-GAP = .5                 # the pause between two lines inside a scene
+GAP = .55                # the pause between two lines inside a scene
 def gp(vo, gaps): return gaps or [GAP] * (len(vo) - 1)
 def tot(vo, pre, post, gaps): return pre + sum(DUR.get(l, 3.) for l in vo) + sum(gp(vo, gaps)) + post
 def foot(pool, t0, total, b=None, **lab):
@@ -29,26 +29,36 @@ def foot(pool, t0, total, b=None, **lab):
 def pic(k, at, ln, label=None, sub=None, i=0, **kw):
     if k.startswith('v:'): return foot(k[2:], at, ln, **({'label': label} if label else {}), **({'sub': sub} if sub else {}))
     lab = ({'label': label} if label else {}) | ({'sub': sub} if sub else {})
-    if wide(k): return [ph(k, round(at, 2), b=1.0, sat=1.0, vig=.22, fade=.3, len=ln + .4, zoom=([1.0, 1.04] if i % 2 == 0 else [1.04, 1.0]), **lab, **kw)]
-    return [Z('fn_card', src=k, at=round(at, 2), w=PM[k][0], h=PM[k][1], len=ln + 2, **lab)]
+    if wide(k): return [ph(k, round(at, 2), b=1.0, sat=1.0, vig=.22, fade=.3, len=ln + .4, zoom=(([1.0, 1.04] if i % 2 == 0 else [1.04, 1.0]) if k.startswith('s') else ([1.0, 1.12] if i % 2 == 0 else [1.12, 1.0])), pan=([0, 0, 0, 0] if k.startswith('s') else ([-30, 30, 0, 0] if i % 2 == 0 else [30, -30, 0, 0])), **lab, **kw)]
+    return [Z('fn_card', src=k, at=round(at, 2), w=PM[k][0], h=PM[k][1], len=ln + 2, i=i, up=(1 if k.startswith('p_') else 2), **lab)]
 FALL = ['s319510_ss_07']
-def P(sn, vo, pics, label=None, sub=None, li=0, cues=None, pre=.3, post=1.0, gaps=None):
+def P(sn, vo, pics, label=None, sub=None, li=0, cues=None, pre=.3, post=1.25, gaps=None):
     gaps = gp(vo, gaps)
     """real pictures (or trailer footage, 'v:<trailer>') filling the frame, one after another"""
     pics = [p for p in pics if ok(p)] or FALL; T = tot(vo, pre, post, gaps); sg = T / len(pics); els = []
     for i, p in enumerate(pics): els += pic(p, i * sg, sg, label if i == li else None, sub if i == li else None, i=i)
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, els=els)
-def Dv(sn, vo, k, bg=None, cues=None, pre=.4, post=1.2, gaps=None, b=.42, more=(), **dev):
+F_AMBER, F_DIM = '#ffcf3d', '#c9cfc7'
+def Wall(sn, vo, pics, cues=None, ats=None, label=None, sub=None, labAt=None, pre=.3, post=1.25, gaps=None, cols=None):
+    """real pictures flying onto a wall, big, one after another"""
+    gaps = gp(vo, gaps); pics = [p for p in pics if ok(p)]; T = tot(vo, pre, post, gaps); st = min(1.3, T * .55 / max(1, len(pics)))
+    ps = [dict(src=p, w=PM[p][0], h=PM[p][1], at=(ats[i] if ats and i < len(ats) else round(.2 + i * st, 2))) for i, p in enumerate(pics)]
+    return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, els=[Z('fn_wall', pics=ps, **({'label': label} if label else {}), **({'sub': sub} if sub else {}), **({'labAt': labAt} if labAt else {}), **({'cols': cols} if cols else {}))])
+def Say(sn, vo, src, lines, cues=None, zoom=(1.0, 1.04), pan=(0, 0, 0, 0), b=.85, pre=.4, post=1.4, gaps=None, y='low'):
+    """a real picture, moving, with a few big lines landing on it"""
+    gaps = gp(vo, gaps)
+    return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, els=[ph(src, b=b, sat=1.0, vig=.3, zoom=list(zoom), pan=list(pan), len=tot(vo, pre, post, gaps)), Z('fn_say', lines=lines, y=y)])
+def Dv(sn, vo, k, bg=None, cues=None, pre=.4, post=1.4, gaps=None, b=.42, more=(), **dev):
     gaps = gp(vo, gaps)
     """one of the film's devices, over a real picture or trailer footage dimmed behind it"""
     T = tot(vo, pre, post, gaps); els = []; bgd = None
     if 'frm_' in dev: dev['from'] = dev.pop('frm_')
     if 'cur' in dev: dev['pre'] = dev.pop('cur')
     if bg and bg.startswith('v:'): els = [dict(e, blur=12) for e in foot(bg[2:], 0, T, b=b * .9)]
-    elif bg and ok(bg): bgd = BG(bg, b=b, sat=.9, zoom=[1.0, 1.05], blur=12, **({} if wide(bg) else {'w': PM[bg][0], 'h': PM[bg][1]}))
+    elif bg and ok(bg): bgd = BG(bg, b=max(b, .5), sat=.95, zoom=[1.0, 1.12], blur=10, **({} if wide(bg) else {'w': PM[bg][0], 'h': PM[bg][1]}))
     return B(sn, vo, pre=pre, post=post, gaps=gaps, flat=True, cues=cues, bg=bgd, els=els + [Z(k, **dev)] + list(more))
 def card(k, label=None, sub=None, at=0): return Z('fn_card', src=k, at=at, w=PM[k][0], h=PM[k][1], **({'label': label} if label else {}), **({'sub': sub} if sub else {}))
-def C(sn, vo, k, label=None, sub=None, cues=None, pre=.4, post=1.0, gaps=None, labAt=None):
+def C(sn, vo, k, label=None, sub=None, cues=None, pre=.4, post=1.25, gaps=None, labAt=None):
     gaps = gp(vo, gaps)
     """a real picture smaller than the frame, at its own size, with a label (used for every named person: never a name without their photograph)"""
     if not ok(k): return P(sn, vo, FALL, cues=cues, pre=pre, post=post, gaps=gaps)
@@ -70,9 +80,10 @@ TINY = ['t_20050110_ms3', 't_20050205_f2pic3', 't_20040102_lof3pic6', 't_2005011
 
 # ===================================================================================================== cold open + chapter 1
 P1 = [
- Dv('co_store', ['co01', 'co02'], 'fn_store', cues={'d': 'In 2013', 'g': 'family game', 'l': 'The internet laughed', 'c': 'creepy animatronic'}, pre=.6, bg='t_20131228_p09', b=.3,
-    store='Steam Greenlight', title='Chipper & Sons Lumber Co.', date={'t': '2013', 'at': A_('d')}, price={'t': 'A family game', 'btn': 'Vote', 'at': A_('g')},
-    vote={'q': 'Would you buy this game\nif it were available in Steam?', 'at': A_('l'), 'pick': 'No', 'pickAt': A_('c')}),
+ B('co_store', ['co01', 'co02'], pre=.6, post=1.8, flat=True, cues={'d': 'In 2013', 'g': 'family game', 'l': 'The internet laughed', 'c': 'creepy animatronic'}, els=[
+    Z('fn_card', src='p_scott2', at=0, w=PM['p_scott2'][0], h=PM['p_scott2'][1], len=8, label='2013', sub='a man in Texas', labAt=A_('d'), labOut=A_('g', -.4)),
+    Z('fn_say', lines=[{'t': 'A family game about a beaver', 'at': A_('g', -.2), 's': 64}, {'t': 'Chipper & Sons Lumber Co., on Steam Greenlight', 'at': A_('g', 1.2), 's': 40, 'w': 600, 'c': F_AMBER}]),
+    Z('fn_wall', at=A_('l', -.2), pics=[dict(src=p, w=PM[p][0], h=PM[p][1], at=a) for p, a in [('p_cec_anim', A_('l', -.2)), ('p_cec_band', A_('l', 1.2)), ('p_cec_stage', A_('c', -.2))]], label='"A creepy animatronic"', sub='like the robots at a kids pizza restaurant', labAt=A_('c'), cols=3)]),
  P('co_years', ['co03', 'co04'], ['t_20050110_ms3', 't_20081113_iff01', 't_20120808_TDH01', 't_20131228_p00']),
  Dv('co_snap', ['co05', 'co05b', 'co06'], 'fn_hud', cues={'i': 'Instead', 'w': 'strangest', 'a': 'alone'}, bg='s319510_ss_07', b=.45, night='Night 1', clock={'at': A_('i'), 'dur': 9, 'from': '12 AM', 'to': '6 AM'},
     big={'at': A_('a', .3), 'text': 'One man', 'sub': 'about six months', 'subAt': A_('a', 1.2)}),
@@ -87,12 +98,12 @@ P1 = [
     steps=[{'h': '1978', 'label': 'Born in Houston, Texas', 'sub': '4 June 1978', 'at': A_('b')}, {'h': '1996', 'label': 'The Art Institute of Houston', 'sub': 'computer graphics', 'at': A_('a')}]),
  Dv('p1_doofas', ['p1_02b', 'p1_02c'], 'fn_clock', cues={'f': 'Doofas', 'y': '1994', 'r': 'never released', 'p': '2017'}, bg='t_20030412_gamestitle', b=.3,
     steps=[{'h': '1994', 'label': 'Doofas', 'sub': 'his first finished game', 'at': A_('f')}, {'h': '2017', 'label': 'Doofas comes out', 'sub': 'more than twenty years later', 'at': A_('p')}]),
- Dv('p1_click', ['p1_03', 'p1_03b', 'p1_04'], 'fn_editor', cues={'c': 'Clickteam Fusion', 's': 'same program', 'd': 'drag and drop'}, title='game.mfa', img='t_20050110_ms3',
+ Dv('p1_click', ['p1_03', 'p1_03b', 'p1_04'], 'fn_editor', cues={'c': 'Clickteam Fusion', 's': 'same program', 'd': 'drag and drop'}, title='game.mfa', img='t_20050205_f2pic3',
     rows=[{'t': 'Start of frame', 'at': A_('c')}, {'t': 'Upon pressing "Enter"', 'at': A_('s')}, {'t': '  Jump to next frame', 'at': A_('s', 1.2)}, {'t': 'No code written', 'at': A_('d', .8)}, {'t': 'Drag. Drop. Run.', 'at': A_('d', 2.6)}]),
- P('p1_games', ['p1_05'], ['t_20040101_lof3pic4', 't_20040102_lof3pic6', 't_20040102_lof3pic8']),
- Dv('p1_anim', ['p1_05b', 'p1_05c'], 'fn_site', cues={'n': 'Animdude', 'r': 'role-playing', 'f': 'Flan', 'p': 'Powermon'}, url='scottgames.com', date='2005', img='t_20050205_f2pic3', imgW=640,
+ Wall('p1_games', ['p1_05'], ['t_20040102_lof3pic6', 't_20050110_ms6', 't_20040101_lof3pic4', 't_20050205_f2pic7', 't_20050110_ms11', 't_20040102_lof3pic8']),
+ Dv('p1_anim', ['p1_05b', 'p1_05c'], 'fn_site', cues={'n': 'Animdude', 'r': 'role-playing', 'f': 'Flan', 'p': 'Powermon'}, url='scottgames.com', date='2005', img='t_20050205_f2pic3', imgW=1300,
     lines=[{'t': 'Games by Animdude', 'at': A_('n'), 'type': 1.0}, {'t': 'Legend of Flan  ·  The Powermon Adventure', 'at': A_('f'), 'type': 1.8}]),
- P('p1_dozens', ['p1_05d'], TINY[:3] + ['t_20050110_ms6']),
+ Wall('p1_dozens', ['p1_05d'], ['t_20050110_ms1', 't_20050205_f2pic1', 't_20050110_ms10', 't_20050205_f2pic8', 't_20050110_ms2', 't_20050110_ms7'], label='2003 to 2014', sub='dozens of games, most free or close to it'),
  P('p1_hope', ['p1_06', 'p1_07'], ['t_20070328_cj3', 't_20070328_cjcover', 't_20070328_cj1', 't_20060104_pil5']),
  P('p1_steady', ['p1_07b', 'p1_08'], ['t_20070328_cj6', 't_20081113_iff01']),
  P('p1_tdh', ['p1_09', 'p1_09b'], ['t_20131228_dh01', 't_20120809_TDH02', 't_20120808_TDH21', 't_20120808_TDH13'], label='The Desolate Hope', sub='2012', li=0),
@@ -104,30 +115,34 @@ P1 = [
     big={'at': A_('w', .6), 'text': '"financial failures"', 's': 120, 'sub': 'Scott Cawthon, on his Christian projects'}),
  P('p1_family', ['p1_12'], ['t_20131228_p06', 't_20131228_p10']),
  Dv('p1_apps', ['p1_13'], 'fn_check', cues={'s': 'Slot machine', 'f': 'forty or fifty'}, bg='t_20131228_p14', b=.3, payee='Scott Cawthon', to=40, amtAt=A_('f'), dur=1.2, date='a month, per app', memo='slot machines, a tip calculator, small mobile games', memoAt=A_('s', .4)),
- Dv('p1_jobs', ['p1_14', 'p1_15'], 'fn_nights', cues={'w': 'Web design', 'p': 'Programming', 't': 'truck driving', 'o': 'one more family game'}, bg='t_20131228_p07', b=.3, title='Other jobs he tried',
+ Dv('p1_jobs', ['p1_14', 'p1_15'], 'fn_nights', cues={'w': 'Web design', 'p': 'Programming', 't': 'truck driving', 'o': 'one more family game'}, bg='t_20131228_p06', b=.8, title='Other jobs he tried',
     rows=[{'t': 'Web design', 'at': A_('w')}, {'t': 'Programming', 'at': A_('p')}, {'t': 'Truck driving', 'at': A_('t')}, {'t': 'One more family game', 'sub': '2013', 'at': A_('o'), 'c': '#ffcf3d'}]),
 ]
 # ===================================================================================================== chapter 2: the beaver
 P2 = [
  CP(2, 'What did the internet see?', 't_20131228_p06'),
  Dv('p2_chip', ['p2_01', 'p2_02'], 'fn_room', cues={'c': 'Chipper', 'b': 'young beaver'}, text='CHIPPER & SONS', textAt=A_('c'), sub='LUMBER CO.  2013', tint='#25401f'),
- Dv('p2_models', ['p2_02c', 'p2_02d'], 'fn_editor', cues={'m': 'three D models', 'r': 'rendered', 'p': 'the problem', 'f': 'faces were stiff', 'e': 'eyes stared'}, title='chipper.mfa',
-    rows=[{'t': 'Model in 3D', 'at': A_('m')}, {'t': 'Render to flat pictures', 'at': A_('r')}, {'t': 'Faces: stiff', 'at': A_('f')}, {'t': 'Mouths: do not move', 'at': A_('f', 1.6)}, {'t': 'Eyes: stare ahead', 'at': A_('e')}]),
- Dv('p2_greenlight', ['p2_03', 'p2_04'], 'fn_store', cues={'s': 'simply put', 'g': 'Greenlight', 'v': 'voted', 'b': 'brutal'}, bg='t_20131228_p02', b=.25, store='Steam Greenlight', title='Chipper & Sons Lumber Co.',
-    date={'t': 'Up for the vote, 2013', 'at': A_('g')}, vote={'q': 'Would you buy this game\nif it were available in Steam?', 'at': A_('v'), 'pick': 'No', 'pickAt': A_('b')}),
+ B('p2_models', ['p2_02c', 'p2_02d'], pre=.4, post=1.8, flat=True, cues={'m': 'three D models', 'r': 'rendered', 'p': 'the problem', 'f': 'faces were stiff', 'e': 'eyes stared'}, els=[
+    Z('fn_wall', at=0, pics=[dict(src=p, w=PM[p][0], h=PM[p][1], at=a) for p, a in [('t_20110515_iff08', .2), ('t_20110515_iff05', A_('r')), ('t_20081113_iff01', A_('r', 1.4))]], cols=3, bot=320),
+    Z('fn_say', lines=[{'t': 'Modelled in 3D, rendered flat', 'at': A_('m'), 's': 64}, {'t': 'his earlier 3D characters, from Iffermoon', 'at': A_('m', .8), 's': 36, 'w': 500, 'c': F_DIM},
+                       {'t': 'Stiff faces. Still mouths. Staring eyes.', 'at': A_('f'), 's': 56, 'c': F_AMBER}])]),
+ Say('p2_greenlight', ['p2_03', 'p2_04'], 'p_cec_band', cues={'s': 'simply put', 'g': 'Greenlight', 'v': 'voted', 'b': 'brutal'}, zoom=(1.0, 1.1), pan=(-20, 20, 0, 0), b=.75,
+    lines=[{'t': 'Steam Greenlight', 'at': A_('g'), 's': 84}, {'t': 'players voted on which games got in', 'at': A_('v'), 's': 48, 'w': 500, 'c': F_DIM}, {'t': 'The comments were brutal.', 'at': A_('b'), 's': 64, 'c': F_AMBER}]),
  Dv('p2_gentle', ['p2_04b'], 'fn_nights', cues={'c': 'Chop wood', 's': 'sell it', 'g': 'grow', 'n': 'No fighting'}, bg='t_20131228_p10', b=.3, title='A gentle game',
     rows=[{'t': 'Chop wood', 'at': A_('c')}, {'t': 'Sell it', 'at': A_('s')}, {'t': 'Grow the business', 'at': A_('g')}, {'t': 'No fighting. No danger.', 'at': A_('n'), 'c': '#7dff9a'}]),
  Dv('p2_robots', ['p2_05', 'p2_06'], 'fn_cam', cues={'d': 'did not see', 's': 'They saw', 'o': 'One player'}, bg='p_cec_stage', b=.6, cam='1A', room='Show Stage', stamp='2013',
     note='"creepy animatronic animals"', noteAt=A_('o', .6)),
- Dv('p2_sterling', ['p2_07', 'p2_07b'], 'fn_cut', cues={'j': 'Jim Sterling', 't': 'terrifying', 'f': 'The faces'}, text='"TERRIFYING"', sub='a critic, on video, 2013', at=A_('t', -.1)),
+ Dv('p2_sterling', ['p2_07', 'p2_07b'], 'fn_cut', bg='p_cec_stage', b=.6, cues={'j': 'Jim Sterling', 't': 'terrifying', 'f': 'The faces'}, text='"TERRIFYING"', sub='a critic, on video, 2013', at=A_('t', -.1)),
  P('p2_worst', ['p2_08', 'p2_09'], ['t_20131228_p07', 't_20131228_p08']),
  Dv('p2_wasted', ['p2_10', 'p2_10b'], 'fn_phone', cues={'w': 'He wrote', 'g': 'either God', 'm': 'mid thirties', 'a': 'accidentally scary'}, bg='t_20131228_p14', b=.3, title='What he wrote', frm_='Scott Cawthon',
     lines=[{'t': 'He had begun to feel he had wasted his life.', 'at': A_('w', .3), 'type': 2.0}, {'t': 'Almost twenty years of games.', 'at': A_('m', .3), 'type': 1.6}, {'t': 'Remembered for being accidentally scary.', 'at': A_('a', -.6), 'type': 1.8}]),
- Dv('p2_quit', ['p2_11', 'p2_11b'], 'fn_power', cues={'r': 'ready to quit', 'f': 'family'}, frm_=9, to=0, dur=4.5, at=A_('r', -.4), label='Power left:', otxt='', line='Ready to quit', lineAt=A_('f', 2.6)),
- Dv('p2_snap', ['p2_12'], 'fn_cut', cues={'s': 'something just snapped', 'b': 'I bet'}, text='SOMETHING SNAPPED', sub='"I bet I can make something\na lot scarier than that."', at=A_('s', -.2)),
- Dv('p2_monster', ['p2_13', 'p2_13b'], 'fn_doors', cues={'m': 'not going to be the mistake', 'o': 'the monster', 's': 'stiff faces', 'd': 'dead eyes', 'j': 'jerky', 'p': 'the point'}, bg='s319510_ss_00', b=.3,
-    left={'top': 'MISTAKE', 'bottom': 'LAUGHED AT', 'at': A_('m'), 'label': 'The stiff faces\nThe dead eyes', 'ok': False}, right={'top': 'MONSTER', 'bottom': 'THE POINT', 'at': A_('o'), 'label': 'The jerky movement\nmade the point'},
-    mid={'t': 'The animatronic', 'sub': 'became the monster', 'at': A_('p', -.4)}),
+ B('p2_quit', ['p2_11', 'p2_11b'], pre=.4, post=1.4, flat=True, cues={'r': 'ready to quit', 'f': 'family'}, els=[
+    Z('fn_wall', at=0, pics=[dict(src=p, w=PM[p][0], h=PM[p][1], at=a) for p, a in [('t_20070328_cjcover', .2), ('t_20120808_TDH01', 1.0), ('t_20131127_progressbanner', 1.8), ('t_20081113_iff01', 2.6)]], cols=4, bot=330),
+    Z('fn_say', lines=[{'t': 'Ready to quit.', 'at': A_('r'), 's': 96}, {'t': 'nearly two decades of games that had gone nowhere', 'at': A_('f', 1.2), 's': 48, 'w': 500, 'c': F_DIM}])]),
+ Say('p2_snap', ['p2_12'], 's319510_ss_05', cues={'s': 'something just snapped', 'b': 'I bet'}, zoom=(1.0, 1.04), b=.7,
+    lines=[{'t': 'Something snapped.', 'at': A_('s', -.1), 's': 96}, {'t': '"I bet I can make something\na lot scarier than that."', 'at': A_('b', -.1), 's': 60, 'w': 600, 'c': F_AMBER}]),
+ Say('p2_monster', ['p2_13', 'p2_13b'], 's319510_ss_00', cues={'m': 'not going to be the mistake', 'o': 'the monster', 's': 'stiff faces', 'd': 'dead eyes', 'j': 'jerky', 'p': 'the point'}, zoom=(1.0, 1.1), b=.8,
+    lines=[{'t': 'Not the mistake anymore.', 'at': A_('m'), 's': 64, 'w': 600, 'c': F_DIM}, {'t': 'The monster.', 'at': A_('o'), 's': 110}, {'t': 'Stiff faces. Dead eyes. Jerky movement.', 'at': A_('s'), 's': 52, 'w': 600, 'c': F_AMBER}]),
 ]
 # ===================================================================================================== chapter 3: night shift
 P3 = [
@@ -144,11 +159,10 @@ P3 = [
     items=[{'cam': '2A', 'label': 'Bonnie', 'sub': 'comes from the left', 'at': A_('b')}, {'cam': '4A', 'label': 'Chica', 'sub': 'comes from the right', 'at': A_('c')}, {'cam': '1C', 'label': 'Foxy', 'sub': 'behind the curtain in Pirate Cove', 'at': A_('f')},
            {'cam': '2B', 'label': 'Foxy runs', 'sub': 'down the West Hall', 'at': A_('h')}, {'cam': '1A', 'label': 'Freddy waits', 'sub': 'and laughs when he comes', 'at': A_('w')}]),
  P('p3_wander', ['p3_08'], ['s319510_ss_03', 's319510_ss_09']),
- Dv('p3_cannot', ['p3_09', 'p3_09b'], 'fn_doors', cues={'r': 'cannot run', 'f': 'cannot fight', 'o': 'one small office', 't': 'the trick'}, bg='s319510_ss_07', b=.35,
-    left={'top': 'RUN', 'bottom': 'FIGHT', 'at': A_('r'), 'label': 'You cannot run.\nYou cannot fight.', 'ok': False}, right={'top': 'DOOR', 'bottom': 'LIGHT', 'at': A_('o'), 'label': 'One small office'},
-    mid={'t': 'The fear', 'sub': 'is what you cannot do', 'at': A_('t', .6)}),
- Dv('p3_tablet', ['p3_10'], 'fn_doors', cues={'t': 'tablet', 'd': 'Two doors', 'l': 'Two lights'}, bg='s319510_ss_02', b=.35, left={'at': A_('d'), 'label': 'Left door'}, right={'at': A_('l'), 'label': 'Right door'},
-    mid={'t': 'Cameras', 'sub': 'Two doors\nTwo lights', 'at': A_('t')}),
+ Say('p3_cannot', ['p3_09', 'p3_09b'], 's319510_ss_07', cues={'r': 'cannot run', 'f': 'cannot fight', 'o': 'one small office', 't': 'the trick'}, zoom=(1.0, 1.04), b=.85,
+    lines=[{'t': 'You cannot run.', 'at': A_('r'), 's': 88}, {'t': 'You cannot fight.', 'at': A_('f'), 's': 88}, {'t': 'You sit in one small office.', 'at': A_('o'), 's': 56, 'w': 600, 'c': F_DIM}, {'t': 'The fear is what you cannot do.', 'at': A_('t', .6), 's': 56, 'w': 700, 'c': F_AMBER}]),
+ Say('p3_tablet', ['p3_10'], 's319510_ss_02', cues={'t': 'tablet', 'd': 'Two doors', 'l': 'Two lights'}, zoom=(1.0, 1.04), b=.9,
+    lines=[{'t': 'A tablet of cameras.', 'at': A_('t'), 's': 80}, {'t': 'Two doors.', 'at': A_('d'), 's': 80}, {'t': 'Two lights.', 'at': A_('l'), 's': 80}]),
  Dv('p3_gone', ['p3_10b'], 'fn_cam', cues={'m': 'Most of the time', 's': 'the stage', 'a': 'You flip away', 'b': 'You flip back', 'g': 'One is gone'}, bg='s319510_ss_04', b=.75, cam='1A', stamp='2 AM',
     flips=[{'at': A_('a'), 'cam': '1B'}, {'at': A_('b', .1), 'cam': '1A'}], note='One is gone.', noteAt=A_('g')),
  Dv('p3_power', ['p3_11'], 'fn_hud', cues={'p': 'uses power', 'w': 'whole night'}, bg='s319510_ss_07', b=.5, night='Night 2', clock='3 AM',

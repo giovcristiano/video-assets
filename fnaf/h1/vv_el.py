@@ -30,11 +30,29 @@ def cut():
         for l in c['lines']:
             i = txt.index(EL[l], pos); j = i + len(EL[l]); pos = j
             nb = [k for k in range(i, j) if not cs[k].isspace()]; spans.append((l, i, j, st[nb[0]], en[nb[-1]]))
+        # cut points: the real pauses in the audio, found from its loudness. The character timestamps drift by up to a few tenths of a second,
+        # so cutting on them chopped the start or end of words (Rachel heard it as the voice freezing). Each line boundary goes to the pause nearest it.
+        h = int(.01 * SR); nf = len(y) // h; E = 10 * np.log10((y[:nf * h].reshape(nf, h) ** 2).mean(1) + 1e-12); pk = np.percentile(E, 95); q = E < pk - 30
+        P = []; f = 0
+        while f < nf:
+            if q[f]:
+                g = f
+                while g < nf and q[g]: g += 1
+                if g - f >= 5 or f == 0 or g == nf: P.append((f / 100, g / 100))
+                f = g
+            else: f += 1
+        T = len(y) / SR; cuts = []
+        for n in range(len(spans) - 1):
+            t = (spans[n][4] + spans[n + 1][3]) / 2; lo = cuts[-1][1] if cuts else 0
+            cc = [p for p in P if p[0] >= lo and abs((p[0] + p[1]) / 2 - t) < .7]
+            if not cc: print('NO PAUSE', cid, spans[n][0], round(t, 2)); cc = [(t - .01, t + .01)]
+            cuts.append(min(cc, key=lambda p: abs((p[0] + p[1]) / 2 - t) - .4 * min(p[1] - p[0], .5)))
+        first = [p for p in P if p[1] <= spans[0][3] + .3]; a_first = max(0., (first[-1][1] if first else 0.) - .04)
+        last = [p for p in P if p[0] >= spans[-1][4] - .3 and p[1] - p[0] >= .1]; b_last = min(T, (last[0][0] + .06) if last else T)
         for n, (l, i, j, a, b) in enumerate(spans):
-            nxt = spans[n + 1][3] if n + 1 < len(spans) else len(y) / SR
-            a0 = max(0., a - .06); b0 = min(b + .18, nxt - .06, len(y) / SR)
-            # end of the line: the last sample above -45 dB before b0 (the timestamps can end early on a trailing consonant)
-            z = y[int(a0 * SR):int(b0 * SR)].copy(); fi, fo = int(.006 * SR), int(.05 * SR); z[:fi] *= np.linspace(0, 1, fi); z[-fo:] *= np.linspace(1, 0, fo)
+            a0 = a_first if n == 0 else max(cuts[n - 1][0], cuts[n - 1][1] - .05)
+            b0 = b_last if n == len(spans) - 1 else min(cuts[n][1], cuts[n][0] + .08)
+            z = y[int(a0 * SR):int(b0 * SR)].copy(); fi, fo = int(.02 * SR), int(.04 * SR); z[:fi] *= np.linspace(0, 1, fi); z[-fo:] *= np.linspace(1, 0, fo)
             sf.write(f'{VD}/lines/{l}.wav', z, SR, subtype='PCM_16'); durs[l] = round(len(z) / SR, 3)
             ws = []
             for m in re.finditer(r"[A-Za-z0-9'’$%.,-]+", EL[l]):

@@ -1,5 +1,5 @@
 {
- "total": 258.386,
+ "total": 256.05,
  "scenes": [
   {
    "name": "co_store",
@@ -7,65 +7,104 @@
    "props": {
     "els": [
      {
-      "k": "fn_store",
-      "store": "Steam Greenlight",
-      "title": "Chipper & Sons Lumber Co.",
-      "date": {
-       "t": "2013",
-       "at": [
-        "d",
-        -0.15
-       ]
-      },
-      "price": {
-       "t": "A family game",
-       "btn": "Vote",
-       "at": [
-        "g",
-        -0.15
-       ]
-      },
-      "vote": {
-       "q": "Would you buy this game\nif it were available in Steam?",
-       "at": [
-        "l",
-        -0.15
-       ],
-       "pick": "No",
-       "pickAt": [
-        "c",
-        -0.15
-       ]
-      }
+      "k": "fn_card",
+      "src": "p_scott2",
+      "at": 0,
+      "w": 375,
+      "h": 459,
+      "len": 8,
+      "label": "2013",
+      "sub": "a man in Texas",
+      "labAt": [
+       "d",
+       -0.15
+      ],
+      "labOut": [
+       "g",
+       -0.4
+      ]
+     },
+     {
+      "k": "fn_say",
+      "lines": [
+       {
+        "t": "A family game about a beaver",
+        "at": [
+         "g",
+         -0.2
+        ],
+        "s": 64
+       },
+       {
+        "t": "Chipper & Sons Lumber Co., on Steam Greenlight",
+        "at": [
+         "g",
+         1.2
+        ],
+        "s": 40,
+        "w": 600,
+        "c": "#ffcf3d"
+       }
+      ]
+     },
+     {
+      "k": "fn_wall",
+      "at": [
+       "l",
+       -0.2
+      ],
+      "pics": [
+       {
+        "src": "p_cec_anim",
+        "w": 1920,
+        "h": 3413,
+        "at": [
+         "l",
+         -0.2
+        ]
+       },
+       {
+        "src": "p_cec_band",
+        "w": 1920,
+        "h": 1440,
+        "at": [
+         "l",
+         1.2
+        ]
+       },
+       {
+        "src": "p_cec_stage",
+        "w": 1280,
+        "h": 1707,
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ],
+      "label": "\"A creepy animatronic\"",
+      "sub": "like the robots at a kids pizza restaurant",
+      "labAt": [
+       "c",
+       -0.15
+      ],
+      "cols": 3
      }
     ],
     "seed": 1,
-    "flat": true,
-    "bg": {
-     "src": "t_20131228_p09",
-     "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
-     "zoom": [
-      1.0,
-      1.05
-     ],
-     "blur": 12,
-     "w": 1300,
-     "h": 800
-    }
+    "flat": true
    },
    "start": 0.0,
-   "dur": 16.8,
+   "dur": 16.46,
    "cues": {
     "d": 0.63,
-    "g": 3.24,
-    "l": 7.74,
-    "c": 10.94,
+    "g": 3.23,
+    "l": 7.17,
+    "c": 10.37,
     "L_co01": 0.6,
-    "E_co01": 7.18,
-    "L_co02": 7.68,
-    "E_co02": 15.6
+    "E_co01": 6.8,
+    "L_co02": 7.1,
+    "E_co02": 14.66
    },
    "enter": "cut",
    "lines": [
@@ -74,16 +113,40 @@
    ],
    "snd": [
     [
-     "ui",
+     "paper",
      0.0
     ],
     [
-     "pop",
-     3.09
+     "land",
+     3.03
     ],
     [
-     "switch",
-     10.79
+     "land",
+     4.43
+    ],
+    [
+     "whoosh1",
+     6.82
+    ],
+    [
+     "whoosh1",
+     8.22
+    ],
+    [
+     "whoosh1",
+     10.02
+    ],
+    [
+     "land",
+     7.32
+    ],
+    [
+     "land",
+     8.72
+    ],
+    [
+     "land",
+     10.52
     ]
    ]
   },
@@ -98,43 +161,51 @@
       "at": 0.0,
       "w": 320,
       "h": 240,
-      "len": 4.66325
+      "len": 4.74,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20081113_iff01",
-      "at": 2.66,
+      "at": 2.74,
       "w": 800,
       "h": 600,
-      "len": 4.66325
+      "len": 4.74,
+      "i": 1,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20120808_TDH01",
-      "at": 5.33,
+      "at": 5.48,
       "w": 1288,
       "h": 754,
-      "len": 4.66325
+      "len": 4.74,
+      "i": 2,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20131228_p00",
-      "at": 7.99,
+      "at": 8.22,
       "w": 1300,
       "h": 800,
-      "len": 4.66325
+      "len": 4.74,
+      "i": 3,
+      "up": 2
      }
     ],
     "seed": 2,
     "flat": true
    },
-   "start": 16.8,
-   "dur": 10.653,
+   "start": 16.46,
+   "dur": 10.96,
    "cues": {
     "L_co03": 0.3,
-    "E_co03": 5.1,
-    "L_co04": 5.6,
-    "E_co04": 9.653
+    "E_co03": 4.92,
+    "L_co04": 5.47,
+    "E_co04": 9.71
    },
    "enter": "cut",
    "lines": [
@@ -144,19 +215,19 @@
    "snd": [
     [
      "paper",
-     16.8
+     16.46
     ],
     [
      "paper",
-     19.26
+     19.0
     ],
     [
      "paper",
-     21.93
+     21.74
     ],
     [
      "paper",
-     24.59
+     24.48
     ]
    ]
   },
@@ -196,29 +267,29 @@
     "bg": {
      "src": "s319510_ss_07",
      "cap": "",
-     "b": 0.45,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1280,
      "h": 720
     }
    },
-   "start": 27.453,
-   "dur": 12.433,
+   "start": 27.42,
+   "dur": 11.81,
    "cues": {
-    "i": 0.46,
-    "w": 5.94,
-    "a": 9.373,
+    "i": 0.43,
+    "w": 5.32,
+    "a": 8.85,
     "L_co05": 0.4,
-    "E_co05": 3.68,
-    "L_co05b": 4.18,
-    "E_co05b": 8.2,
-    "L_co06": 8.7,
-    "E_co06": 11.233
+    "E_co05": 3.01,
+    "L_co05b": 3.56,
+    "E_co05b": 7.57,
+    "L_co06": 8.12,
+    "E_co06": 10.41
    },
    "enter": "cut",
    "lines": [
@@ -229,15 +300,15 @@
    "snd": [
     [
      "boot",
-     27.453
+     27.42
     ],
     [
      "ui",
-     37.126
+     36.57
     ],
     [
      "clock",
-     27.763
+     27.7
     ]
    ]
   },
@@ -299,26 +370,26 @@
     "bg": {
      "src": "t_20150803_thankyou",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1100,
      "h": 596
     }
    },
-   "start": 39.886,
-   "dur": 7.733,
+   "start": 39.23,
+   "dur": 7.87,
    "cues": {
-    "w": 0.46,
-    "b": 3.1,
-    "t": 3.927,
-    "v": 4.86,
+    "w": 0.57,
+    "b": 3.21,
+    "t": 4.037,
+    "v": 4.97,
     "L_co07": 0.4,
-    "E_co07": 6.533
+    "E_co07": 6.47
    },
    "enter": "cut",
    "lines": [
@@ -327,27 +398,27 @@
    "snd": [
     [
      "ui",
-     39.886
+     39.23
     ],
     [
      "tick",
-     40.446
+     39.9
     ],
     [
      "tick",
-     40.746
+     40.2
     ],
     [
      "tick",
-     41.046
+     40.5
     ],
     [
      "tick",
-     41.346
+     40.8
     ],
     [
      "tick",
-     42.836
+     42.29
     ]
    ]
   },
@@ -375,22 +446,22 @@
     "bg": {
      "src": "s747660_ss_01",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12
+     "blur": 10
     }
    },
-   "start": 47.619,
-   "dur": 7.52,
+   "start": 47.1,
+   "dur": 7.44,
    "cues": {
-    "f": 1.954,
-    "m": 2.767,
+    "f": 1.967,
+    "m": 2.78,
     "L_co08": 0.4,
-    "E_co08": 6.32
+    "E_co08": 6.04
    },
    "enter": "cut",
    "lines": [
@@ -399,12 +470,12 @@
    "snd": [
     [
      "roll",
-     49.723,
-     52.323
+     49.217,
+     51.817
     ],
     [
      "land",
-     52.323
+     51.817
     ]
    ]
   },
@@ -421,7 +492,7 @@
       "h": 459,
       "label": "Scott Cawthon",
       "sub": "creator of Five Nights at Freddy's",
-      "len": 8.147,
+      "len": 8.08,
       "labAt": [
        "s",
        -0.15
@@ -431,12 +502,12 @@
     "seed": 6,
     "flat": true
    },
-   "start": 55.139,
-   "dur": 6.147,
+   "start": 54.54,
+   "dur": 6.08,
    "cues": {
-    "s": 1.207,
+    "s": 1.24,
     "L_co09": 0.4,
-    "E_co09": 5.147
+    "E_co09": 4.83
    },
    "enter": "cut",
    "lines": [
@@ -445,7 +516,7 @@
    "snd": [
     [
      "paper",
-     55.139
+     54.54
     ]
    ]
   },
@@ -460,27 +531,31 @@
       "at": 0.0,
       "w": 1280,
       "h": 720,
-      "len": 5.859999999999999
+      "len": 6.01,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20140826_768",
-      "at": 3.86,
+      "at": 4.01,
       "w": 800,
       "h": 526,
-      "len": 5.859999999999999
+      "len": 6.01,
+      "i": 1,
+      "up": 2
      }
     ],
     "seed": 7,
     "flat": true
    },
-   "start": 61.286,
-   "dur": 7.72,
+   "start": 60.62,
+   "dur": 8.02,
    "cues": {
     "L_co10": 0.3,
-    "E_co10": 3.553,
-    "L_co11": 4.053,
-    "E_co11": 6.72
+    "E_co10": 3.61,
+    "L_co11": 4.16,
+    "E_co11": 6.77
    },
    "enter": "cut",
    "lines": [
@@ -490,11 +565,11 @@
    "snd": [
     [
      "paper",
-     61.286
+     60.62
     ],
     [
      "paper",
-     64.946
+     64.43
     ]
    ]
   },
@@ -528,7 +603,7 @@
      "2015 to 2025"
     ]
    },
-   "start": 69.006,
+   "start": 68.64,
    "dur": 7.9,
    "cues": {},
    "enter": "fade",
@@ -569,27 +644,27 @@
     "bg": {
      "src": "t_20110129_Fardown2",
      "cap": "",
-     "b": 0.35,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1200,
      "h": 675
     }
    },
-   "start": 76.906,
-   "dur": 12.8,
+   "start": 76.54,
+   "dur": 12.49,
    "cues": {
     "b": 1.56,
     "y": 4.24,
-    "a": 6.42,
+    "a": 6.16,
     "L_p1_01": 0.4,
-    "E_p1_01": 5.74,
-    "L_p1_02": 6.24,
-    "E_p1_02": 11.6
+    "E_p1_01": 5.41,
+    "L_p1_02": 5.96,
+    "E_p1_02": 11.09
    },
    "enter": "cut",
    "lines": [
@@ -599,11 +674,11 @@
    "snd": [
     [
      "clock",
-     78.316
+     77.95
     ],
     [
      "clock",
-     83.176
+     82.55
     ]
    ]
   },
@@ -641,28 +716,28 @@
     "bg": {
      "src": "t_20030412_gamestitle",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 640,
      "h": 300
     }
    },
-   "start": 89.706,
-   "dur": 16.44,
+   "start": 89.03,
+   "dur": 15.94,
    "cues": {
-    "f": 4.4,
-    "y": 7.04,
-    "r": 9.3,
-    "p": 11.94,
+    "f": 4.39,
+    "y": 7.03,
+    "r": 9.05,
+    "p": 11.69,
     "L_p1_02b": 0.4,
-    "E_p1_02b": 8.46,
-    "L_p1_02c": 8.96,
-    "E_p1_02c": 15.24
+    "E_p1_02b": 8.14,
+    "L_p1_02c": 8.69,
+    "E_p1_02c": 14.54
    },
    "enter": "cut",
    "lines": [
@@ -672,11 +747,11 @@
    "snd": [
     [
      "clock",
-     93.956
+     93.27
     ],
     [
      "clock",
-     101.496
+     100.57
     ]
    ]
   },
@@ -688,7 +763,7 @@
      {
       "k": "fn_editor",
       "title": "game.mfa",
-      "img": "t_20050110_ms3",
+      "img": "t_20050205_f2pic3",
       "rows": [
        {
         "t": "Start of frame",
@@ -731,18 +806,18 @@
     "seed": 10,
     "flat": true
    },
-   "start": 106.146,
-   "dur": 19.84,
+   "start": 104.97,
+   "dur": 19.28,
    "cues": {
-    "c": 4.34,
-    "s": 6.92,
-    "d": 14.1,
+    "c": 4.46,
+    "s": 6.82,
+    "d": 13.68,
     "L_p1_03": 0.4,
-    "E_p1_03": 5.92,
-    "L_p1_03b": 6.42,
-    "E_p1_03b": 12.78,
-    "L_p1_04": 13.28,
-    "E_p1_04": 18.64
+    "E_p1_03": 5.76,
+    "L_p1_03b": 6.31,
+    "E_p1_03b": 12.17,
+    "L_p1_04": 12.72,
+    "E_p1_04": 17.88
    },
    "enter": "cut",
    "lines": [
@@ -753,35 +828,35 @@
    "snd": [
     [
      "ui",
-     106.146
+     104.97
     ],
     [
      "type",
-     110.336,
+     109.28,
      0.9,
      8
     ],
     [
      "type",
-     112.916,
+     111.64,
      0.9,
      8
     ],
     [
      "type",
-     114.266,
+     112.99,
      0.9,
      8
     ],
     [
      "type",
-     121.046,
+     119.45,
      0.9,
      8
     ],
     [
      "type",
-     122.846,
+     121.25,
      0.9,
      8
     ]
@@ -793,38 +868,55 @@
    "props": {
     "els": [
      {
-      "k": "fn_card",
-      "src": "t_20040101_lof3pic4",
-      "at": 0.0,
-      "w": 637,
-      "h": 475,
-      "len": 4.779999999999999
-     },
-     {
-      "k": "fn_card",
-      "src": "t_20040102_lof3pic6",
-      "at": 2.78,
-      "w": 640,
-      "h": 480,
-      "len": 4.779999999999999
-     },
-     {
-      "k": "fn_card",
-      "src": "t_20040102_lof3pic8",
-      "at": 5.56,
-      "w": 637,
-      "h": 477,
-      "len": 4.779999999999999
+      "k": "fn_wall",
+      "pics": [
+       {
+        "src": "t_20040102_lof3pic6",
+        "w": 640,
+        "h": 480,
+        "at": 0.2
+       },
+       {
+        "src": "t_20050110_ms6",
+        "w": 320,
+        "h": 240,
+        "at": 0.97
+       },
+       {
+        "src": "t_20040101_lof3pic4",
+        "w": 637,
+        "h": 475,
+        "at": 1.75
+       },
+       {
+        "src": "t_20050205_f2pic7",
+        "w": 635,
+        "h": 470,
+        "at": 2.52
+       },
+       {
+        "src": "t_20050110_ms11",
+        "w": 320,
+        "h": 236,
+        "at": 3.3
+       },
+       {
+        "src": "t_20040102_lof3pic8",
+        "w": 637,
+        "h": 477,
+        "at": 4.07
+       }
+      ]
      }
     ],
     "seed": 11,
     "flat": true
    },
-   "start": 125.986,
-   "dur": 8.34,
+   "start": 124.25,
+   "dur": 8.45,
    "cues": {
     "L_p1_05": 0.3,
-    "E_p1_05": 7.34
+    "E_p1_05": 7.2
    },
    "enter": "cut",
    "lines": [
@@ -832,16 +924,52 @@
    ],
    "snd": [
     [
-     "paper",
-     125.986
+     "whoosh1",
+     124.3
     ],
     [
-     "paper",
-     128.566
+     "whoosh1",
+     125.07
     ],
     [
-     "paper",
-     131.346
+     "whoosh1",
+     125.85
+    ],
+    [
+     "whoosh1",
+     126.62
+    ],
+    [
+     "whoosh1",
+     127.4
+    ],
+    [
+     "whoosh1",
+     128.17
+    ],
+    [
+     "land",
+     124.8
+    ],
+    [
+     "land",
+     125.57
+    ],
+    [
+     "land",
+     126.35
+    ],
+    [
+     "land",
+     127.12
+    ],
+    [
+     "land",
+     127.9
+    ],
+    [
+     "land",
+     128.67
     ]
    ]
   },
@@ -855,7 +983,7 @@
       "url": "scottgames.com",
       "date": "2005",
       "img": "t_20050205_f2pic3",
-      "imgW": 640,
+      "imgW": 1300,
       "lines": [
        {
         "t": "Games by Animdude",
@@ -879,17 +1007,17 @@
     "seed": 12,
     "flat": true
    },
-   "start": 134.326,
-   "dur": 16.46,
+   "start": 132.7,
+   "dur": 16.13,
    "cues": {
-    "n": 1.9,
-    "r": 7.281,
-    "f": 11.473,
-    "p": 13.975,
+    "n": 2.22,
+    "r": 7.154,
+    "f": 11.134,
+    "p": 13.51,
     "L_p1_05b": 0.4,
-    "E_p1_05b": 6.24,
-    "L_p1_05c": 6.74,
-    "E_p1_05c": 15.26
+    "E_p1_05b": 6.09,
+    "L_p1_05c": 6.64,
+    "E_p1_05c": 14.73
    },
    "enter": "cut",
    "lines": [
@@ -899,17 +1027,17 @@
    "snd": [
     [
      "ui",
-     134.326
+     132.7
     ],
     [
      "type",
-     136.076,
+     134.77,
      1.0,
      14
     ],
     [
      "type",
-     145.649,
+     143.684,
      1.8,
      14
     ]
@@ -921,46 +1049,57 @@
    "props": {
     "els": [
      {
-      "k": "fn_card",
-      "src": "t_20050110_ms3",
-      "at": 0.0,
-      "w": 320,
-      "h": 240,
-      "len": 3.965
-     },
-     {
-      "k": "fn_card",
-      "src": "t_20050205_f2pic3",
-      "at": 1.96,
-      "w": 642,
-      "h": 476,
-      "len": 3.965
-     },
-     {
-      "k": "fn_card",
-      "src": "t_20040102_lof3pic6",
-      "at": 3.93,
-      "w": 640,
-      "h": 480,
-      "len": 3.965
-     },
-     {
-      "k": "fn_card",
-      "src": "t_20050110_ms6",
-      "at": 5.89,
-      "w": 320,
-      "h": 240,
-      "len": 3.965
+      "k": "fn_wall",
+      "pics": [
+       {
+        "src": "t_20050110_ms1",
+        "w": 320,
+        "h": 238,
+        "at": 0.2
+       },
+       {
+        "src": "t_20050205_f2pic1",
+        "w": 635,
+        "h": 475,
+        "at": 0.93
+       },
+       {
+        "src": "t_20050110_ms10",
+        "w": 320,
+        "h": 240,
+        "at": 1.65
+       },
+       {
+        "src": "t_20050205_f2pic8",
+        "w": 636,
+        "h": 480,
+        "at": 2.38
+       },
+       {
+        "src": "t_20050110_ms2",
+        "w": 320,
+        "h": 241,
+        "at": 3.11
+       },
+       {
+        "src": "t_20050110_ms7",
+        "w": 320,
+        "h": 236,
+        "at": 3.83
+       }
+      ],
+      "label": "2003 to 2014",
+      "sub": "dozens of games, most free or close to it"
      }
     ],
     "seed": 13,
     "flat": true
    },
-   "start": 150.786,
-   "dur": 7.86,
+   "start": 148.83,
+   "dur": 7.93,
    "cues": {
     "L_p1_05d": 0.3,
-    "E_p1_05d": 6.86
+    "E_p1_05d": 6.68
    },
    "enter": "cut",
    "lines": [
@@ -968,20 +1107,52 @@
    ],
    "snd": [
     [
-     "paper",
-     150.786
+     "whoosh1",
+     148.88
     ],
     [
-     "paper",
-     152.546
+     "whoosh1",
+     149.61
     ],
     [
-     "paper",
-     154.516
+     "whoosh1",
+     150.33
     ],
     [
-     "paper",
-     156.476
+     "whoosh1",
+     151.06
+    ],
+    [
+     "whoosh1",
+     151.79
+    ],
+    [
+     "whoosh1",
+     152.51
+    ],
+    [
+     "land",
+     149.38
+    ],
+    [
+     "land",
+     150.11
+    ],
+    [
+     "land",
+     150.83
+    ],
+    [
+     "land",
+     151.56
+    ],
+    [
+     "land",
+     152.29
+    ],
+    [
+     "land",
+     153.01
     ]
    ]
   },
@@ -996,43 +1167,51 @@
       "at": 0.0,
       "w": 400,
       "h": 300,
-      "len": 5.9
+      "len": 5.890000000000001,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20070328_cjcover",
-      "at": 3.9,
+      "at": 3.89,
       "w": 500,
       "h": 500,
-      "len": 5.9
+      "len": 5.890000000000001,
+      "i": 1,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20070328_cj1",
-      "at": 7.8,
+      "at": 7.78,
       "w": 400,
       "h": 300,
-      "len": 5.9
+      "len": 5.890000000000001,
+      "i": 2,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20060104_pil5",
-      "at": 11.7,
+      "at": 11.67,
       "w": 642,
       "h": 482,
-      "len": 5.9
+      "len": 5.890000000000001,
+      "i": 3,
+      "up": 2
      }
     ],
     "seed": 14,
     "flat": true
    },
-   "start": 158.646,
-   "dur": 15.6,
+   "start": 156.76,
+   "dur": 15.56,
    "cues": {
     "L_p1_06": 0.3,
-    "E_p1_06": 8.353,
-    "L_p1_07": 8.853,
-    "E_p1_07": 14.6
+    "E_p1_06": 8.29,
+    "L_p1_07": 8.84,
+    "E_p1_07": 14.31
    },
    "enter": "cut",
    "lines": [
@@ -1042,19 +1221,19 @@
    "snd": [
     [
      "paper",
-     158.646
+     156.76
     ],
     [
      "paper",
-     162.346
+     160.45
     ],
     [
      "paper",
-     166.246
+     164.34
     ],
     [
      "paper",
-     170.146
+     168.23
     ]
    ]
   },
@@ -1069,27 +1248,31 @@
       "at": 0.0,
       "w": 400,
       "h": 300,
-      "len": 7.173500000000001
+      "len": 7.07,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20081113_iff01",
-      "at": 5.17,
+      "at": 5.07,
       "w": 800,
       "h": 600,
-      "len": 7.173500000000001
+      "len": 7.07,
+      "i": 1,
+      "up": 2
      }
     ],
     "seed": 15,
     "flat": true
    },
-   "start": 174.246,
-   "dur": 10.347,
+   "start": 172.32,
+   "dur": 10.14,
    "cues": {
     "L_p1_07b": 0.3,
-    "E_p1_07b": 5.06,
-    "L_p1_08": 5.56,
-    "E_p1_08": 9.347
+    "E_p1_07b": 4.73,
+    "L_p1_08": 5.28,
+    "E_p1_08": 8.89
    },
    "enter": "cut",
    "lines": [
@@ -1099,11 +1282,11 @@
    "snd": [
     [
      "paper",
-     174.246
+     172.32
     ],
     [
      "paper",
-     179.216
+     177.19
     ]
    ]
   },
@@ -1118,45 +1301,53 @@
       "at": 0.0,
       "w": 1300,
       "h": 800,
-      "len": 5.8765,
+      "len": 5.8100000000000005,
+      "i": 0,
+      "up": 2,
       "label": "The Desolate Hope",
       "sub": "2012"
      },
      {
       "k": "fn_card",
       "src": "t_20120809_TDH02",
-      "at": 3.88,
+      "at": 3.81,
       "w": 1288,
       "h": 754,
-      "len": 5.8765
+      "len": 5.8100000000000005,
+      "i": 1,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20120808_TDH21",
-      "at": 7.75,
+      "at": 7.62,
       "w": 1288,
       "h": 754,
-      "len": 5.8765
+      "len": 5.8100000000000005,
+      "i": 2,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20120808_TDH13",
-      "at": 11.63,
+      "at": 11.43,
       "w": 1288,
       "h": 754,
-      "len": 5.8765
+      "len": 5.8100000000000005,
+      "i": 3,
+      "up": 2
      }
     ],
     "seed": 16,
     "flat": true
    },
-   "start": 184.593,
-   "dur": 15.506,
+   "start": 182.46,
+   "dur": 15.24,
    "cues": {
     "L_p1_09": 0.3,
-    "E_p1_09": 7.046,
-    "L_p1_09b": 7.546,
-    "E_p1_09b": 14.506
+    "E_p1_09": 6.87,
+    "L_p1_09b": 7.42,
+    "E_p1_09b": 13.99
    },
    "enter": "cut",
    "lines": [
@@ -1166,19 +1357,19 @@
    "snd": [
     [
      "paper",
-     184.593
+     182.46
     ],
     [
      "paper",
-     188.273
+     186.07
     ],
     [
      "paper",
-     192.143
+     189.88
     ],
     [
      "paper",
-     196.023
+     193.69
     ]
    ]
   },
@@ -1208,24 +1399,24 @@
     "bg": {
      "src": "t_20131228_dh04",
      "cap": "",
-     "b": 0.35,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1300,
      "h": 800
     }
    },
-   "start": 200.099,
-   "dur": 12.6,
+   "start": 197.7,
+   "dur": 12.54,
    "cues": {
-    "s": 3.3,
-    "h": 7.54,
+    "s": 3.43,
+    "h": 7.67,
     "L_p1_09c": 0.4,
-    "E_p1_09c": 11.4
+    "E_p1_09c": 11.14
    },
    "enter": "cut",
    "lines": [
@@ -1234,11 +1425,11 @@
    "snd": [
     [
      "ring",
-     200.099
+     197.7
     ],
     [
      "type",
-     207.439,
+     205.17,
      3.4,
      14
     ]
@@ -1255,35 +1446,41 @@
       "at": 0.0,
       "w": 508,
       "h": 713,
-      "len": 4.3533333333333335
+      "len": 4.46,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20131228_p09",
-      "at": 2.35,
+      "at": 2.46,
       "w": 1300,
       "h": 800,
-      "len": 4.3533333333333335,
+      "len": 4.46,
+      "i": 1,
+      "up": 2,
       "label": "The Pilgrim's Progress",
       "sub": "the video game"
      },
      {
       "k": "fn_card",
       "src": "t_20131228_p13",
-      "at": 4.71,
+      "at": 4.92,
       "w": 1300,
       "h": 800,
-      "len": 4.3533333333333335
+      "len": 4.46,
+      "i": 2,
+      "up": 2
      }
     ],
     "seed": 18,
     "flat": true
    },
-   "start": 212.699,
-   "dur": 7.06,
+   "start": 210.24,
+   "dur": 7.38,
    "cues": {
     "L_p1_09d": 0.3,
-    "E_p1_09d": 6.06
+    "E_p1_09d": 6.13
    },
    "enter": "cut",
    "lines": [
@@ -1292,15 +1489,15 @@
    "snd": [
     [
      "paper",
-     212.699
+     210.24
     ],
     [
      "paper",
-     214.849
+     212.5
     ],
     [
      "paper",
-     217.209
+     214.96
     ]
    ]
   },
@@ -1347,27 +1544,27 @@
     "bg": {
      "src": "t_20131228_p02",
      "cap": "",
-     "b": 0.35,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1300,
      "h": 800
     }
    },
-   "start": 219.759,
-   "dur": 11.06,
+   "start": 217.62,
+   "dur": 10.81,
    "cues": {
-    "r": 0.567,
-    "s": 2.447,
-    "w": 4.187,
+    "r": 0.62,
+    "s": 2.5,
+    "w": 4.04,
     "L_p1_10": 0.4,
-    "E_p1_10": 3.627,
-    "L_p1_11": 4.127,
-    "E_p1_11": 9.86
+    "E_p1_10": 3.35,
+    "L_p1_11": 3.9,
+    "E_p1_11": 9.41
    },
    "enter": "cut",
    "lines": [
@@ -1377,19 +1574,19 @@
    "snd": [
     [
      "boot",
-     219.759
+     217.62
     ],
     [
      "tick",
-     220.176
+     218.09
     ],
     [
      "tick",
-     222.056
+     219.97
     ],
     [
      "ui",
-     224.546
+     222.26
     ]
    ]
   },
@@ -1404,25 +1601,29 @@
       "at": 0.0,
       "w": 1300,
       "h": 800,
-      "len": 4.8635
+      "len": 4.87,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20131228_p10",
-      "at": 2.86,
+      "at": 2.87,
       "w": 1300,
       "h": 800,
-      "len": 4.8635
+      "len": 4.87,
+      "i": 1,
+      "up": 2
      }
     ],
     "seed": 20,
     "flat": true
    },
-   "start": 230.819,
-   "dur": 5.727,
+   "start": 228.43,
+   "dur": 5.74,
    "cues": {
     "L_p1_12": 0.3,
-    "E_p1_12": 4.727
+    "E_p1_12": 4.49
    },
    "enter": "cut",
    "lines": [
@@ -1431,11 +1632,11 @@
    "snd": [
     [
      "paper",
-     230.819
+     228.43
     ],
     [
      "paper",
-     233.479
+     231.1
     ]
    ]
   },
@@ -1466,24 +1667,24 @@
     "bg": {
      "src": "t_20131228_p14",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1300,
      "h": 800
     }
    },
-   "start": 236.546,
-   "dur": 11.173,
+   "start": 234.17,
+   "dur": 11.17,
    "cues": {
-    "s": 2.54,
-    "f": 8.06,
+    "s": 2.66,
+    "f": 8.18,
     "L_p1_13": 0.4,
-    "E_p1_13": 9.973
+    "E_p1_13": 9.77
    },
    "enter": "cut",
    "lines": [
@@ -1492,16 +1693,16 @@
    "snd": [
     [
      "paper",
-     236.546
+     234.17
     ],
     [
      "roll",
-     244.456,
-     245.656
+     242.2,
+     243.4
     ],
     [
      "land",
-     245.656
+     243.4
     ]
    ]
   },
@@ -1550,30 +1751,30 @@
     "seed": 22,
     "flat": true,
     "bg": {
-     "src": "t_20131228_p07",
+     "src": "t_20131228_p06",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.8,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1300,
      "h": 800
     }
    },
-   "start": 247.719,
-   "dur": 10.367,
+   "start": 245.34,
+   "dur": 10.41,
    "cues": {
-    "w": 2.247,
-    "p": 3.794,
-    "t": 4.407,
-    "o": 7.787,
+    "w": 2.32,
+    "p": 3.867,
+    "t": 4.48,
+    "o": 7.73,
     "L_p1_14": 0.4,
-    "E_p1_14": 5.36,
-    "L_p1_15": 5.86,
-    "E_p1_15": 9.167
+    "E_p1_14": 5.17,
+    "L_p1_15": 5.72,
+    "E_p1_15": 9.01
    },
    "enter": "cut",
    "lines": [
@@ -1583,23 +1784,23 @@
    "snd": [
     [
      "ui",
-     247.719
+     245.34
     ],
     [
      "tick",
-     249.816
+     247.51
     ],
     [
      "tick",
-     251.363
+     249.057
     ],
     [
      "tick",
-     251.976
+     249.67
     ],
     [
      "tick",
-     255.356
+     252.92
     ]
    ]
   }
@@ -1608,259 +1809,259 @@
   {
    "id": "co01",
    "start": 0.6,
-   "dur": 6.58,
+   "dur": 6.2,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co01.wav",
    "text": "In 2013, a man in Texas put a family game on Steam about a beaver who runs a lumber company."
   },
   {
    "id": "co02",
-   "start": 7.68,
-   "dur": 7.92,
+   "start": 7.1,
+   "dur": 7.56,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co02.wav",
    "text": "The internet laughed at it. People said the beaver looked like a creepy animatronic, the kind of robot that sings at a kids' pizza restaurant."
   },
   {
    "id": "co03",
-   "start": 17.1,
-   "dur": 4.8,
+   "start": 16.76,
+   "dur": 4.62,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co03.wav",
    "text": "He had been making games for almost twenty years. None of them had paid the bills."
   },
   {
    "id": "co04",
-   "start": 22.4,
-   "dur": 4.053,
+   "start": 21.93,
+   "dur": 4.24,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co04.wav",
    "text": "He later said he was ready to give up on making games altogether."
   },
   {
    "id": "co05",
-   "start": 27.853,
-   "dur": 3.28,
+   "start": 27.82,
+   "dur": 2.61,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co05.wav",
    "text": "Instead, he took the insult, and built a game around it."
   },
   {
    "id": "co05b",
-   "start": 31.633,
-   "dur": 4.02,
+   "start": 30.98,
+   "dur": 4.01,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co05b.wav",
    "text": "What happened next is one of the strangest success stories in gaming."
   },
   {
    "id": "co06",
-   "start": 36.153,
-   "dur": 2.533,
+   "start": 35.54,
+   "dur": 2.29,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co06.wav",
    "text": "He made it alone, in about six months."
   },
   {
    "id": "co07",
-   "start": 40.286,
-   "dur": 6.133,
+   "start": 39.63,
+   "dur": 6.07,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co07.wav",
    "text": "Within a year there were four of them. Then came the books, the toys, the virtual reality games."
   },
   {
    "id": "co08",
-   "start": 48.019,
-   "dur": 5.92,
+   "start": 47.5,
+   "dur": 5.64,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co08.wav",
    "text": "And in 2023, a film that made nearly three hundred million dollars at the box office."
   },
   {
    "id": "co09",
-   "start": 55.539,
-   "dur": 4.747,
+   "start": 54.94,
+   "dur": 4.43,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co09.wav",
    "text": "The man was Scott Cawthon. The game was called Five Nights at Freddy's."
   },
   {
    "id": "co10",
-   "start": 61.586,
-   "dur": 3.253,
+   "start": 60.92,
+   "dur": 3.31,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co10.wav",
    "text": "This is the entire story of Five Nights at Freddy's."
   },
   {
    "id": "co11",
-   "start": 65.339,
-   "dur": 2.667,
+   "start": 64.78,
+   "dur": 2.61,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/co11.wav",
    "text": "And it starts with a man who kept failing."
   },
   {
    "id": "p1_01",
-   "start": 77.306,
-   "dur": 5.34,
+   "start": 76.94,
+   "dur": 5.01,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_01.wav",
    "text": "Scott Cawthon was born in Houston, Texas, on the fourth of June, 1978."
   },
   {
    "id": "p1_02",
-   "start": 83.146,
-   "dur": 5.36,
+   "start": 82.5,
+   "dur": 5.13,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_02.wav",
    "text": "In 1996 he went to the Art Institute of Houston, where he learned computer graphics."
   },
   {
    "id": "p1_02b",
-   "start": 90.106,
-   "dur": 8.06,
+   "start": 89.43,
+   "dur": 7.74,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_02b.wav",
    "text": "He had already been making games for a while. His first finished one, Doofas, he made when he was a teenager, in 1994."
   },
   {
    "id": "p1_02c",
-   "start": 98.666,
-   "dur": 6.28,
+   "start": 97.72,
+   "dur": 5.85,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_02c.wav",
    "text": "It was never released. Fans only got to play it in 2017, more than twenty years later."
   },
   {
    "id": "p1_03",
-   "start": 106.546,
-   "dur": 5.52,
+   "start": 105.37,
+   "dur": 5.36,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_03.wav",
    "text": "And on his own, he taught himself to make games, with a program called Clickteam Fusion."
   },
   {
    "id": "p1_03b",
-   "start": 112.566,
-   "dur": 6.36,
+   "start": 111.28,
+   "dur": 5.86,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_03b.wav",
    "text": "It was the same program he would use, nearly twenty years later, to make the game that changed his life."
   },
   {
    "id": "p1_04",
-   "start": 119.426,
-   "dur": 5.36,
+   "start": 117.69,
+   "dur": 5.16,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_04.wav",
    "text": "Clickteam is drag and drop software. You can build a whole game in it without writing much code."
   },
   {
    "id": "p1_05",
-   "start": 126.286,
-   "dur": 7.04,
+   "start": 124.55,
+   "dur": 6.9,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_05.wav",
    "text": "He made games about pirates, knights, aliens and wizards. Most of them, almost nobody played."
   },
   {
    "id": "p1_05b",
-   "start": 134.726,
-   "dur": 5.84,
+   "start": 133.1,
+   "dur": 5.69,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_05b.wav",
    "text": "Online, he went by the name Animdude. He kept making games anyway, year after year."
   },
   {
    "id": "p1_05c",
-   "start": 141.066,
-   "dur": 8.52,
+   "start": 139.34,
+   "dur": 8.09,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_05c.wav",
    "text": "He made role-playing games and shooters. A series about a hero called Flan. A parody of Pok\u00e9mon called The Powermon Adventure."
   },
   {
    "id": "p1_05d",
-   "start": 151.086,
-   "dur": 6.56,
+   "start": 149.13,
+   "dur": 6.38,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_05d.wav",
    "text": "Between 2003 and 2014, he put out dozens of them. Most were free, or close to it."
   },
   {
    "id": "p1_06",
-   "start": 158.946,
-   "dur": 8.053,
+   "start": 157.06,
+   "dur": 7.99,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_06.wav",
    "text": "For years his real work was animation. He joined Hope Animation, a group of Christian artists making films for churches and families."
   },
   {
    "id": "p1_07",
-   "start": 167.499,
-   "dur": 5.747,
+   "start": 165.6,
+   "dur": 5.47,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_07.wav",
    "text": "He animated Bible stories, a Christmas special, and fifteen educational videos for children."
   },
   {
    "id": "p1_07b",
-   "start": 174.546,
-   "dur": 4.76,
+   "start": 172.62,
+   "dur": 4.43,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_07b.wav",
    "text": "It was steady work, and he believed in it. But it was never going to make him rich."
   },
   {
    "id": "p1_08",
-   "start": 179.806,
-   "dur": 3.787,
+   "start": 177.6,
+   "dur": 3.61,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_08.wav",
    "text": "Then he went back to games, and made them for the same audience."
   },
   {
    "id": "p1_09",
-   "start": 184.893,
-   "dur": 6.746,
+   "start": 182.76,
+   "dur": 6.57,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_09.wav",
    "text": "In 2012 he released The Desolate Hope, about a lonely coffee pot robot who has to save a tiny life."
   },
   {
    "id": "p1_09b",
-   "start": 192.139,
-   "dur": 6.96,
+   "start": 189.88,
+   "dur": 6.57,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_09b.wav",
    "text": "It was an odd, sad little game, part platformer and part turn based battles, starring that coffee pot."
   },
   {
    "id": "p1_09c",
-   "start": 200.499,
-   "dur": 11.0,
+   "start": 198.1,
+   "dur": 10.74,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_09c.wav",
    "text": "Some players read it as a story about abortion. Scott said that was not what he meant. But, he said, the game places a very high value on human life, even at its smallest."
   },
   {
    "id": "p1_09d",
-   "start": 212.999,
-   "dur": 5.76,
+   "start": 210.54,
+   "dur": 5.83,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_09d.wav",
    "text": "Before that, he had turned The Pilgrim's Progress, the seventeenth century Christian book, into a video game."
   },
   {
    "id": "p1_10",
-   "start": 220.159,
-   "dur": 3.227,
+   "start": 218.02,
+   "dur": 2.95,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_10.wav",
    "text": "The reviews were kind. The sales were not."
   },
   {
    "id": "p1_11",
-   "start": 223.886,
-   "dur": 5.733,
+   "start": 221.52,
+   "dur": 5.51,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_11.wav",
    "text": "In his own words: despite good reviews, my Christian projects were all financial failures."
   },
   {
    "id": "p1_12",
-   "start": 231.119,
-   "dur": 4.427,
+   "start": 228.73,
+   "dur": 4.19,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_12.wav",
    "text": "He had a wife and two children by then, and the games were not enough to support them."
   },
   {
    "id": "p1_13",
-   "start": 236.946,
-   "dur": 9.573,
+   "start": 234.57,
+   "dur": 9.37,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_13.wav",
    "text": "So he made whatever might sell. Slot machine apps. A tip calculator. Small mobile games, each one bringing in maybe forty or fifty dollars a month."
   },
   {
    "id": "p1_14",
-   "start": 248.119,
-   "dur": 4.96,
+   "start": 245.74,
+   "dur": 4.77,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_14.wav",
    "text": "He tried other careers too. Web design. Programming. Even truck driving."
   },
   {
    "id": "p1_15",
-   "start": 253.579,
-   "dur": 3.307,
+   "start": 251.06,
+   "dur": 3.29,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p1_15.wav",
    "text": "And in 2013, he tried one more family game."
   }

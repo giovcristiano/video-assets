@@ -1,5 +1,5 @@
 {
- "total": 148.4,
+ "total": 145.06,
  "scenes": [
   {
    "name": "part2",
@@ -58,14 +58,14 @@
     "flat": true
    },
    "start": 7.9,
-   "dur": 9.44,
+   "dur": 8.94,
    "cues": {
     "c": 1.12,
-    "b": 4.34,
+    "b": 4.04,
     "L_p2_01": 0.4,
-    "E_p2_01": 3.3,
-    "L_p2_02": 3.8,
-    "E_p2_02": 8.24
+    "E_p2_01": 2.92,
+    "L_p2_02": 3.47,
+    "E_p2_02": 7.54
    },
    "enter": "cut",
    "lines": [
@@ -87,43 +87,66 @@
    "props": {
     "els": [
      {
-      "k": "fn_editor",
-      "title": "chipper.mfa",
-      "rows": [
+      "k": "fn_wall",
+      "at": 0,
+      "pics": [
        {
-        "t": "Model in 3D",
-        "at": [
-         "m",
-         -0.15
-        ]
+        "src": "t_20110515_iff08",
+        "w": 800,
+        "h": 600,
+        "at": 0.2
        },
        {
-        "t": "Render to flat pictures",
+        "src": "t_20110515_iff05",
+        "w": 800,
+        "h": 600,
         "at": [
          "r",
          -0.15
         ]
        },
        {
-        "t": "Faces: stiff",
+        "src": "t_20081113_iff01",
+        "w": 800,
+        "h": 600,
+        "at": [
+         "r",
+         1.4
+        ]
+       }
+      ],
+      "cols": 3,
+      "bot": 320
+     },
+     {
+      "k": "fn_say",
+      "lines": [
+       {
+        "t": "Modelled in 3D, rendered flat",
+        "at": [
+         "m",
+         -0.15
+        ],
+        "s": 64
+       },
+       {
+        "t": "his earlier 3D characters, from Iffermoon",
+        "at": [
+         "m",
+         0.8
+        ],
+        "s": 36,
+        "w": 500,
+        "c": "#c9cfc7"
+       },
+       {
+        "t": "Stiff faces. Still mouths. Staring eyes.",
         "at": [
          "f",
          -0.15
-        ]
-       },
-       {
-        "t": "Mouths: do not move",
-        "at": [
-         "f",
-         1.6
-        ]
-       },
-       {
-        "t": "Eyes: stare ahead",
-        "at": [
-         "e",
-         -0.15
-        ]
+        ],
+        "s": 56,
+        "c": "#ffcf3d"
        }
       ]
      }
@@ -131,18 +154,18 @@
     "seed": 24,
     "flat": true
    },
-   "start": 17.34,
-   "dur": 18.24,
+   "start": 16.84,
+   "dur": 17.91,
    "cues": {
-    "m": 1.48,
-    "r": 2.72,
-    "p": 9.66,
-    "f": 10.98,
-    "e": 15.06,
+    "m": 1.47,
+    "r": 2.71,
+    "p": 9.15,
+    "f": 10.47,
+    "e": 14.55,
     "L_p2_02c": 0.4,
-    "E_p2_02c": 8.26,
-    "L_p2_02d": 8.76,
-    "E_p2_02d": 17.04
+    "E_p2_02c": 7.95,
+    "L_p2_02d": 8.25,
+    "E_p2_02d": 16.11
    },
    "enter": "cut",
    "lines": [
@@ -151,38 +174,40 @@
    ],
    "snd": [
     [
-     "ui",
-     17.34
+     "whoosh1",
+     16.89
     ],
     [
-     "type",
-     18.67,
-     0.9,
-     8
+     "whoosh1",
+     19.25
     ],
     [
-     "type",
-     19.91,
-     0.9,
-     8
+     "whoosh1",
+     20.8
     ],
     [
-     "type",
-     28.17,
-     0.9,
-     8
+     "land",
+     17.39
     ],
     [
-     "type",
-     29.92,
-     0.9,
-     8
+     "land",
+     19.75
     ],
     [
-     "type",
-     32.25,
-     0.9,
-     8
+     "land",
+     21.3
+    ],
+    [
+     "land",
+     18.16
+    ],
+    [
+     "land",
+     19.11
+    ],
+    [
+     "land",
+     27.16
     ]
    ]
   },
@@ -192,57 +217,73 @@
    "props": {
     "els": [
      {
-      "k": "fn_store",
-      "store": "Steam Greenlight",
-      "title": "Chipper & Sons Lumber Co.",
-      "date": {
-       "t": "Up for the vote, 2013",
-       "at": [
-        "g",
-        -0.15
-       ]
-      },
-      "vote": {
-       "q": "Would you buy this game\nif it were available in Steam?",
-       "at": [
-        "v",
-        -0.15
-       ],
-       "pick": "No",
-       "pickAt": [
-        "b",
-        -0.15
-       ]
-      }
+      "k": "zphoto",
+      "src": "p_cec_band",
+      "at": 0,
+      "credit": "",
+      "b": 0.75,
+      "sat": 1.0,
+      "vig": 0.3,
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "pan": [
+       -20,
+       20,
+       0,
+       0
+      ],
+      "len": 14.310000000000002
+     },
+     {
+      "k": "fn_say",
+      "lines": [
+       {
+        "t": "Steam Greenlight",
+        "at": [
+         "g",
+         -0.15
+        ],
+        "s": 84
+       },
+       {
+        "t": "players voted on which games got in",
+        "at": [
+         "v",
+         -0.15
+        ],
+        "s": 48,
+        "w": 500,
+        "c": "#c9cfc7"
+       },
+       {
+        "t": "The comments were brutal.",
+        "at": [
+         "b",
+         -0.15
+        ],
+        "s": 64,
+        "c": "#ffcf3d"
+       }
+      ],
+      "y": "low"
      }
     ],
     "seed": 25,
-    "flat": true,
-    "bg": {
-     "src": "t_20131228_p02",
-     "cap": "",
-     "b": 0.25,
-     "sat": 0.9,
-     "zoom": [
-      1.0,
-      1.05
-     ],
-     "blur": 12,
-     "w": 1300,
-     "h": 800
-    }
+    "flat": true
    },
-   "start": 35.58,
-   "dur": 14.7,
+   "start": 34.75,
+   "dur": 14.31,
    "cues": {
-    "s": 2.5,
-    "g": 5.14,
-    "v": 6.46,
-    "b": 12.6,
+    "s": 2.57,
+    "g": 5.21,
+    "v": 6.53,
+    "b": 12.39,
     "L_p2_03": 0.4,
-    "E_p2_03": 8.64,
-    "L_p2_04": 9.14,
-    "E_p2_04": 13.5
+    "E_p2_03": 8.32,
+    "L_p2_04": 8.87,
+    "E_p2_04": 12.91
    },
    "enter": "cut",
    "lines": [
@@ -251,12 +292,20 @@
    ],
    "snd": [
     [
-     "ui",
-     35.58
+     "paper",
+     34.75
     ],
     [
-     "switch",
-     48.03
+     "land",
+     39.81
+    ],
+    [
+     "land",
+     41.13
+    ],
+    [
+     "land",
+     46.99
     ]
    ]
   },
@@ -306,26 +355,26 @@
     "bg": {
      "src": "t_20131228_p10",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1300,
      "h": 800
     }
    },
-   "start": 50.28,
-   "dur": 9.4,
+   "start": 49.06,
+   "dur": 9.18,
    "cues": {
     "c": 3.42,
     "s": 4.34,
     "g": 4.98,
     "n": 6.14,
     "L_p2_04b": 0.4,
-    "E_p2_04b": 8.2
+    "E_p2_04b": 7.78
    },
    "enter": "cut",
    "lines": [
@@ -334,23 +383,23 @@
    "snd": [
     [
      "ui",
-     50.28
+     49.06
     ],
     [
      "tick",
-     53.55
+     52.33
     ],
     [
      "tick",
-     54.47
+     53.25
     ],
     [
      "tick",
-     55.11
+     53.89
     ],
     [
      "tick",
-     56.27
+     55.05
     ]
    ]
   },
@@ -377,26 +426,26 @@
      "src": "p_cec_stage",
      "cap": "",
      "b": 0.6,
-     "sat": 0.9,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1280,
      "h": 1707
     }
    },
-   "start": 59.68,
-   "dur": 11.527,
+   "start": 58.24,
+   "dur": 11.36,
    "cues": {
-    "d": 0.74,
-    "s": 3.327,
-    "o": 6.76,
+    "d": 0.88,
+    "s": 3.467,
+    "o": 6.69,
     "L_p2_05": 0.4,
-    "E_p2_05": 6.2,
-    "L_p2_06": 6.7,
-    "E_p2_06": 10.327
+    "E_p2_05": 6.06,
+    "L_p2_06": 6.61,
+    "E_p2_06": 9.96
    },
    "enter": "cut",
    "lines": [
@@ -406,7 +455,7 @@
    "snd": [
     [
      "static",
-     59.68
+     58.24
     ]
    ]
   },
@@ -426,18 +475,31 @@
      }
     ],
     "seed": 28,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "p_cec_stage",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95,
+     "zoom": [
+      1.0,
+      1.12
+     ],
+     "blur": 10,
+     "w": 1280,
+     "h": 1707
+    }
    },
-   "start": 71.207,
-   "dur": 15.38,
+   "start": 69.6,
+   "dur": 15.02,
    "cues": {
-    "j": 0.913,
-    "t": 3.953,
-    "f": 10.533,
+    "j": 0.95,
+    "t": 3.99,
+    "f": 10.3,
     "L_p2_07": 0.4,
-    "E_p2_07": 5.04,
-    "L_p2_07b": 5.54,
-    "E_p2_07b": 14.18
+    "E_p2_07": 4.71,
+    "L_p2_07b": 5.26,
+    "E_p2_07b": 13.62
    },
    "enter": "cut",
    "lines": [
@@ -447,7 +509,7 @@
    "snd": [
     [
      "static",
-     74.76
+     73.19
     ]
    ]
   },
@@ -462,27 +524,31 @@
       "at": 0.0,
       "w": 1300,
       "h": 800,
-      "len": 7.3665
+      "len": 7.170000000000001,
+      "i": 0,
+      "up": 2
      },
      {
       "k": "fn_card",
       "src": "t_20131228_p08",
-      "at": 5.37,
+      "at": 5.17,
       "w": 1300,
       "h": 800,
-      "len": 7.3665
+      "len": 7.170000000000001,
+      "i": 1,
+      "up": 2
      }
     ],
     "seed": 29,
     "flat": true
    },
-   "start": 86.587,
-   "dur": 10.733,
+   "start": 84.62,
+   "dur": 10.34,
    "cues": {
     "L_p2_08": 0.3,
-    "E_p2_08": 6.46,
-    "L_p2_09": 6.96,
-    "E_p2_09": 9.733
+    "E_p2_08": 6.04,
+    "L_p2_09": 6.59,
+    "E_p2_09": 9.09
    },
    "enter": "cut",
    "lines": [
@@ -492,11 +558,11 @@
    "snd": [
     [
      "paper",
-     86.587
+     84.62
     ],
     [
      "paper",
-     91.757
+     89.59
     ]
    ]
   },
@@ -542,28 +608,28 @@
     "bg": {
      "src": "t_20131228_p14",
      "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
+     "b": 0.5,
+     "sat": 0.95,
      "zoom": [
       1.0,
-      1.05
+      1.12
      ],
-     "blur": 12,
+     "blur": 10,
      "w": 1300,
      "h": 800
     }
    },
-   "start": 97.32,
-   "dur": 18.3,
+   "start": 94.96,
+   "dur": 17.91,
    "cues": {
-    "w": 0.46,
-    "g": 3.98,
-    "m": 8.16,
-    "a": 15.4,
+    "w": 0.48,
+    "g": 4.0,
+    "m": 7.98,
+    "a": 15.22,
     "L_p2_10": 0.4,
-    "E_p2_10": 7.04,
-    "L_p2_10b": 7.54,
-    "E_p2_10b": 17.1
+    "E_p2_10": 6.79,
+    "L_p2_10b": 7.34,
+    "E_p2_10b": 16.51
    },
    "enter": "cut",
    "lines": [
@@ -573,23 +639,23 @@
    "snd": [
     [
      "ring",
-     97.32
+     94.96
     ],
     [
      "type",
-     98.08,
+     95.74,
      2.0,
      14
     ],
     [
      "type",
-     105.78,
+     103.24,
      1.6,
      14
     ],
     [
      "type",
-     112.12,
+     109.58,
      1.8,
      14
     ]
@@ -601,35 +667,73 @@
    "props": {
     "els": [
      {
-      "k": "fn_power",
-      "to": 0,
-      "dur": 4.5,
-      "at": [
-       "r",
-       -0.4
+      "k": "fn_wall",
+      "at": 0,
+      "pics": [
+       {
+        "src": "t_20070328_cjcover",
+        "w": 500,
+        "h": 500,
+        "at": 0.2
+       },
+       {
+        "src": "t_20120808_TDH01",
+        "w": 1288,
+        "h": 754,
+        "at": 1.0
+       },
+       {
+        "src": "t_20131127_progressbanner",
+        "w": 508,
+        "h": 713,
+        "at": 1.8
+       },
+       {
+        "src": "t_20081113_iff01",
+        "w": 800,
+        "h": 600,
+        "at": 2.6
+       }
       ],
-      "label": "Power left:",
-      "otxt": "",
-      "line": "Ready to quit",
-      "lineAt": [
-       "f",
-       2.6
-      ],
-      "from": 9
+      "cols": 4,
+      "bot": 330
+     },
+     {
+      "k": "fn_say",
+      "lines": [
+       {
+        "t": "Ready to quit.",
+        "at": [
+         "r",
+         -0.15
+        ],
+        "s": 96
+       },
+       {
+        "t": "nearly two decades of games that had gone nowhere",
+        "at": [
+         "f",
+         1.2
+        ],
+        "s": 48,
+        "w": 500,
+        "c": "#c9cfc7"
+       }
+      ]
      }
     ],
     "seed": 31,
     "flat": true
    },
-   "start": 115.62,
-   "dur": 8.127,
+   "start": 112.87,
+   "dur": 7.47,
    "cues": {
-    "r": 0.82,
-    "f": 2.907,
+    "r": 0.84,
+    "f": 2.427,
     "L_p2_11": 0.4,
-    "E_p2_11": 1.76,
-    "L_p2_11b": 2.26,
-    "E_p2_11b": 6.927
+    "E_p2_11": 1.47,
+    "L_p2_11b": 1.77,
+    "E_p2_11b": 6.07
    },
    "enter": "cut",
    "lines": [
@@ -638,13 +742,44 @@
    ],
    "snd": [
     [
-     "roll",
-     116.24,
-     120.74
+     "whoosh1",
+     112.92
     ],
     [
-     "sub",
-     120.84
+     "whoosh1",
+     113.72
+    ],
+    [
+     "whoosh1",
+     114.52
+    ],
+    [
+     "whoosh1",
+     115.32
+    ],
+    [
+     "land",
+     113.42
+    ],
+    [
+     "land",
+     114.22
+    ],
+    [
+     "land",
+     115.02
+    ],
+    [
+     "land",
+     115.82
+    ],
+    [
+     "land",
+     113.56
+    ],
+    [
+     "land",
+     116.497
     ]
    ]
   },
@@ -654,25 +789,60 @@
    "props": {
     "els": [
      {
-      "k": "fn_cut",
-      "text": "SOMETHING SNAPPED",
-      "sub": "\"I bet I can make something\na lot scarier than that.\"",
-      "at": [
-       "s",
-       -0.2
-      ]
+      "k": "zphoto",
+      "src": "s319510_ss_05",
+      "at": 0,
+      "credit": "",
+      "b": 0.7,
+      "sat": 1.0,
+      "vig": 0.3,
+      "zoom": [
+       1.0,
+       1.04
+      ],
+      "pan": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "len": 9.02
+     },
+     {
+      "k": "fn_say",
+      "lines": [
+       {
+        "t": "Something snapped.",
+        "at": [
+         "s",
+         -0.1
+        ],
+        "s": 96
+       },
+       {
+        "t": "\"I bet I can make something\na lot scarier than that.\"",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "s": 60,
+        "w": 600,
+        "c": "#ffcf3d"
+       }
+      ],
+      "y": "low"
      }
     ],
     "seed": 32,
     "flat": true
    },
-   "start": 123.747,
-   "dur": 9.093,
+   "start": 120.34,
+   "dur": 9.02,
    "cues": {
-    "s": 2.273,
-    "b": 4.993,
+    "s": 2.32,
+    "b": 5.04,
     "L_p2_12": 0.4,
-    "E_p2_12": 7.893
+    "E_p2_12": 7.62
    },
    "enter": "cut",
    "lines": [
@@ -680,8 +850,16 @@
    ],
    "snd": [
     [
-     "static",
-     125.52
+     "paper",
+     120.34
+    ],
+    [
+     "land",
+     122.56
+    ],
+    [
+     "land",
+     125.28
     ]
    ]
   },
@@ -691,65 +869,76 @@
    "props": {
     "els": [
      {
-      "k": "fn_doors",
-      "left": {
-       "top": "MISTAKE",
-       "bottom": "LAUGHED AT",
-       "at": [
-        "m",
-        -0.15
-       ],
-       "label": "The stiff faces\nThe dead eyes",
-       "ok": false
-      },
-      "right": {
-       "top": "MONSTER",
-       "bottom": "THE POINT",
-       "at": [
-        "o",
-        -0.15
-       ],
-       "label": "The jerky movement\nmade the point"
-      },
-      "mid": {
-       "t": "The animatronic",
-       "sub": "became the monster",
-       "at": [
-        "p",
-        -0.4
-       ]
-      }
+      "k": "zphoto",
+      "src": "s319510_ss_00",
+      "at": 0,
+      "credit": "",
+      "b": 0.8,
+      "sat": 1.0,
+      "vig": 0.3,
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "pan": [
+       0,
+       0,
+       0,
+       0
+      ],
+      "len": 15.400000000000002
+     },
+     {
+      "k": "fn_say",
+      "lines": [
+       {
+        "t": "Not the mistake anymore.",
+        "at": [
+         "m",
+         -0.15
+        ],
+        "s": 64,
+        "w": 600,
+        "c": "#c9cfc7"
+       },
+       {
+        "t": "The monster.",
+        "at": [
+         "o",
+         -0.15
+        ],
+        "s": 110
+       },
+       {
+        "t": "Stiff faces. Dead eyes. Jerky movement.",
+        "at": [
+         "s",
+         -0.15
+        ],
+        "s": 52,
+        "w": 600,
+        "c": "#ffcf3d"
+       }
+      ],
+      "y": "low"
      }
     ],
     "seed": 33,
-    "flat": true,
-    "bg": {
-     "src": "s319510_ss_00",
-     "cap": "",
-     "b": 0.3,
-     "sat": 0.9,
-     "zoom": [
-      1.0,
-      1.05
-     ],
-     "blur": 12,
-     "w": 1280,
-     "h": 720
-    }
+    "flat": true
    },
-   "start": 132.84,
-   "dur": 15.26,
+   "start": 129.36,
+   "dur": 15.4,
    "cues": {
-    "m": 1.7,
-    "o": 4.86,
-    "s": 8.6,
-    "d": 9.8,
-    "j": 10.84,
-    "p": 13.32,
+    "m": 1.69,
+    "o": 4.85,
+    "s": 8.61,
+    "d": 9.81,
+    "j": 10.85,
+    "p": 13.33,
     "L_p2_13": 0.4,
-    "E_p2_13": 5.68,
-    "L_p2_13b": 6.18,
-    "E_p2_13b": 14.06
+    "E_p2_13": 5.6,
+    "L_p2_13b": 6.15,
+    "E_p2_13b": 14.0
    },
    "enter": "cut",
    "lines": [
@@ -758,12 +947,20 @@
    ],
    "snd": [
     [
-     "switch",
-     134.39
+     "paper",
+     129.36
     ],
     [
-     "switch",
-     137.55
+     "land",
+     130.9
+    ],
+    [
+     "land",
+     134.06
+    ],
+    [
+     "land",
+     137.82
     ]
    ]
   }
@@ -772,140 +969,140 @@
   {
    "id": "p2_01",
    "start": 8.3,
-   "dur": 2.9,
+   "dur": 2.52,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_01.wav",
    "text": "It was called Chipper and Sons Lumber Company."
   },
   {
    "id": "p2_02",
-   "start": 11.7,
-   "dur": 4.44,
+   "start": 11.37,
+   "dur": 4.07,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_02.wav",
    "text": "You played a young beaver, cutting down trees and running the family business."
   },
   {
    "id": "p2_02c",
-   "start": 17.74,
-   "dur": 7.86,
+   "start": 17.24,
+   "dur": 7.55,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_02c.wav",
    "text": "The characters were three D models, rendered and turned into flat pictures. The same way he had made his animations for years."
   },
   {
    "id": "p2_02d",
-   "start": 26.1,
-   "dur": 8.28,
+   "start": 25.09,
+   "dur": 7.86,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_02d.wav",
    "text": "And that was the problem. Their faces were stiff. Their mouths did not quite move. Their eyes stared straight ahead."
   },
   {
    "id": "p2_03",
-   "start": 35.98,
-   "dur": 8.24,
+   "start": 35.15,
+   "dur": 7.92,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_03.wav",
    "text": "Back then, a small developer could not simply put a game on Steam. It had to pass Greenlight, where players voted for the games they wanted to see."
   },
   {
    "id": "p2_04",
-   "start": 44.72,
-   "dur": 4.36,
+   "start": 43.62,
+   "dur": 4.04,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_04.wav",
    "text": "Chipper and Sons went up for the vote. And the comments were brutal."
   },
   {
    "id": "p2_04b",
-   "start": 50.68,
-   "dur": 7.8,
+   "start": 49.46,
+   "dur": 7.38,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_04b.wav",
    "text": "It was a gentle game. A management game. Chop wood, sell it, grow the business. No fighting, no danger."
   },
   {
    "id": "p2_05",
-   "start": 60.08,
-   "dur": 5.8,
+   "start": 58.64,
+   "dur": 5.66,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_05.wav",
    "text": "Players did not see a cute family of beavers. They saw stiff, glassy-eyed robots."
   },
   {
    "id": "p2_06",
-   "start": 66.38,
-   "dur": 3.627,
+   "start": 64.85,
+   "dur": 3.35,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_06.wav",
    "text": "One player said they looked like creepy animatronic animals."
   },
   {
    "id": "p2_07",
-   "start": 71.607,
-   "dur": 4.64,
+   "start": 70.0,
+   "dur": 4.31,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_07.wav",
    "text": "The critic Jim Sterling played it on video, and called the game terrifying."
   },
   {
    "id": "p2_07b",
-   "start": 76.747,
-   "dur": 8.64,
+   "start": 74.86,
+   "dur": 8.36,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_07b.wav",
    "text": "The video was not cruel about Scott. It was just honest about what everyone could see. The faces did not move. The eyes did not blink."
   },
   {
    "id": "p2_08",
-   "start": 86.887,
-   "dur": 6.16,
+   "start": 84.92,
+   "dur": 5.74,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_08.wav",
    "text": "For a man who had spent years making gentle games for children, it was the worst thing anyone could say."
   },
   {
    "id": "p2_09",
-   "start": 93.547,
-   "dur": 2.773,
+   "start": 91.21,
+   "dur": 2.5,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_09.wav",
    "text": "He later said it sent him into a deep depression."
   },
   {
    "id": "p2_10",
-   "start": 97.72,
-   "dur": 6.64,
+   "start": 95.36,
+   "dur": 6.39,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_10.wav",
    "text": "He wrote that he had begun to feel he had wasted his life. That either God did not exist, or God hated him."
   },
   {
    "id": "p2_10b",
-   "start": 104.86,
-   "dur": 9.56,
+   "start": 102.3,
+   "dur": 9.17,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_10b.wav",
    "text": "He was in his mid thirties. He had made games for almost twenty years. And the one thing people remembered about his latest was that it was accidentally scary."
   },
   {
    "id": "p2_11",
-   "start": 116.02,
-   "dur": 1.36,
+   "start": 113.27,
+   "dur": 1.07,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_11.wav",
    "text": "He was ready to quit."
   },
   {
    "id": "p2_11b",
-   "start": 117.88,
-   "dur": 4.667,
+   "start": 114.64,
+   "dur": 4.3,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_11b.wav",
    "text": "He had a family to feed, and nearly two decades of games that had gone nowhere."
   },
   {
    "id": "p2_12",
-   "start": 124.147,
-   "dur": 7.493,
+   "start": 120.74,
+   "dur": 7.22,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_12.wav",
    "text": "And then, in his words, something just snapped. He thought, I bet I can make something a lot scarier than that."
   },
   {
    "id": "p2_13",
-   "start": 133.24,
-   "dur": 5.28,
+   "start": 129.76,
+   "dur": 5.2,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_13.wav",
    "text": "The animatronic was not going to be the mistake any more. It was going to be the monster."
   },
   {
    "id": "p2_13b",
-   "start": 139.02,
-   "dur": 7.88,
+   "start": 135.51,
+   "dur": 7.85,
    "file": "/home/user/video-assets/fnaf/tts/ev/vincent/lines/p2_13b.wav",
    "text": "He would take everything they had laughed at. The stiff faces. The dead eyes. The jerky movement. And he would make all of it the point."
   }

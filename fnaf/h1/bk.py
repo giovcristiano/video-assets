@@ -95,6 +95,8 @@ def auto_snd(els, mp=None):
             if k == 'fn_room' and e.get('text'): o.append(('type', _ref(e.get('textAt', _shift(at, .3))), len(e['text']) * .05, max(4, len(e['text']) // 2)))
             if k == 'fn_power': o += [('roll', _shift(at, .2), _end(at, .2 + e.get('dur', 2.5))), ('sub', _ref(e.get('outAt', _shift(at, e.get('dur', 2.5) + .3))))]
             if k == 'fn_doors': o += [('switch', _ref(q['at'])) for q in (e.get('left'), e.get('right')) if q and q.get('at') is not None]
+            if k == 'fn_wall': o += [('whoosh1', _shift(p['at'], -.15)) for p in e.get('pics', []) if p.get('at') is not None] + [('land', _shift(p['at'], .35)) for p in e.get('pics', []) if p.get('at') is not None]
+            if k == 'fn_say': o += [('land', _ref(l['at'])) for l in e.get('lines', []) if l.get('at') is not None]
             if k == 'fn_teaser': o.append(('ui', _ref(at))); o.append(('hum', _ref(e.get('hidAt', _shift(at, 1)))))
         elif k.startswith('sd_'):
             # the Stardew devices: a soft click when one appears, a roll and a landing for a count, a tick or a pop for each thing that arrives on a cue
