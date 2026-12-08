@@ -4,7 +4,7 @@ import path from 'path'; import fs from 'fs';
 const HS_DEFAULT = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell';
 const HS = process.env.CHROME_HS || (fs.existsSync(HS_DEFAULT) ? HS_DEFAULT : undefined);
 const spec = JSON.parse(fs.readFileSync(process.argv[2]));
-const serveUrl = await bundle({entryPoint: path.resolve('src/index.jsx'), enableCaching: false, outDir: '/dev/shm/ss/bundle-stills'});
+const serveUrl = await bundle({entryPoint: path.resolve('src/index.jsx'), enableCaching: false, outDir: '/home/user/sscache/bundle-stills'});
 const GL = {gl: process.env.GL || 'swangle'};
 const browser = await openBrowser('chrome', {browserExecutable: HS, chromiumOptions: GL});
 const comps = {};

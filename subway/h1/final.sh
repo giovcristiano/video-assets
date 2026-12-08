@@ -2,9 +2,9 @@
 # The whole Subway Surfers film: mix every part, render every part in chunks, join, master, check.   PAR=4 CONC=6 bash h1/final.sh
 # Chunks that already exist are kept: delete rm/out/full/p<n> to re-render a part.
 R=$(cd "$(dirname "$0")/.." && pwd); cd "$R" || exit 1; date
-. /opt/nvm/nvm.sh 2>/dev/null; . /workspace/tg/venv/bin/activate 2>/dev/null; export VIDEO_ASSETS=${VIDEO_ASSETS:-/dev/shm/ss}
+. /opt/nvm/nvm.sh 2>/dev/null; . /workspace/tg/venv/bin/activate 2>/dev/null; export VIDEO_ASSETS=${VIDEO_ASSETS:-/home/user/sscache}
 OUTF=$R/rm/out/${OUT:-The_Entire_Story_of_Subway_Surfers_1440p.mp4}; PARTS=${PARTS:-1 2 3 4 5 6 7 8 9}; mkdir -p rm/out/full
-export H1_VOICE=vincent TMPDIR=/dev/shm/ss/tmp BUNDLE=/dev/shm/ss/bundle
+export H1_VOICE=vincent TMPDIR=/home/user/sscache/tmp BUNDLE=/home/user/sscache/bundle
 [ -n "$SKIPMIX" ] || for n in $PARTS; do python3 h1/mixn.py $n > rm/out/full/mix$n.log 2>&1; tail -1 rm/out/full/mix$n.log; done
 cd rm; node render_par.mjs bundle > out/full/bundle.log 2>&1 || { echo "BUNDLE FAILED"; tail -5 out/full/bundle.log; exit 1; }
 for pass in 1 2 3; do for n in $PARTS; do
