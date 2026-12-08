@@ -3,7 +3,7 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/project-thread-eduoxq"]
-    paths: ["subway/h1/fetch_ss.py", "subway/h1/yt_list.txt", "subway/h1/web_list.txt", "subway/h1/parts_now.txt", ".github/workflows/subway_fetch.yml", "subway/h1/commons_queries.txt"]
+    paths: ["subway/h1/fetch_ss.py", "subway/h1/yt_list.txt", "subway/h1/web_list.txt", "subway/h1/parts_now.txt", ".github/workflows/subway_fetch.yml", "subway/h1/commons_queries.txt", "subway/h1/vid_list.txt"]
 permissions:
   contents: write
 jobs:
@@ -13,7 +13,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: ["yt", "commons", "web"]
+        part: ["yt", "commons", "web", "vid"]
     steps:
       - uses: actions/checkout@v4
         with: {lfs: false}

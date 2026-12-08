@@ -104,3 +104,32 @@ elif PART == 'web':
                     time.sleep(.5)
         except Exception as e: L('ERR', ln.strip(), e)
 L('DONE', PART)
+if PART == 'vid':
+    # official App Store preview videos (HLS); YouTube is not used from the runner
+    import re
+    os.makedirs(f'{O}/vid', exist_ok=True); H = {'User-Agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/17.0 Safari/605.1.15'}
+    pages = []
+    for term in ['subway surfers', 'subway surfers city', 'subway surfers blast', 'blades of brim', 'subway surfers match']:
+        try:
+            j = requests.get('https://itunes.apple.com/search', params={'term': term, 'entity': 'software', 'country': 'us', 'limit': 10}, timeout=60).json()
+            json.dump(j, open(f"{O}/vid/itunes_{term.replace(' ', '_')}.json", 'w'), indent=1)
+            for x in j.get('results', []):
+                L('ITUNES', x.get('trackId'), x.get('trackName'), x.get('sellerName'), x.get('releaseDate'))
+                if 'sybo' in (x.get('sellerName') or '').lower() or 'kiloo' in (x.get('sellerName') or '').lower():
+                    pages.append(f"as_{x['trackId']} | {x['trackViewUrl'].split('?')[0]}")
+                    for i, u in enumerate(x.get('screenshotUrls', []) + x.get('ipadScreenshotUrls', [])):
+                        get(u.replace('392x696bb', '1290x2796bb').replace('/392x', '/2048x'), f"{O}/vid/shot_{x['trackId']}_{i:02d}.jpg")
+        except Exception as e: L('ERR itunes', term, e)
+    for ln in list(open('subway/h1/vid_list.txt')) + pages:
+        if '|' not in ln or ln.startswith('#'): continue
+        name, url = [x.strip() for x in ln.split('|', 1)]
+        try:
+            t = requests.get(url, headers=H, timeout=60).text; open(f'{O}/vid/{name}.html', 'w').write(t)
+            hls = sorted(set(u.replace('\\u002F', '/') for u in re.findall(r'https://[^"\s]+?\.m3u8', t)))
+            L('APPSTORE', name, len(t), len(hls))
+            for i, u in enumerate(hls[:10]):
+                out = f'{O}/vid/{name}_{i}.mp4'
+                r = subprocess.run(['ffmpeg', '-v', 'error', '-y', '-i', u, '-map', '0:v:0', '-c', 'copy', out], capture_output=True, text=True)
+                L(' hls', i, u, r.returncode, r.stderr[-200:], os.path.getsize(out) if os.path.exists(out) else 0)
+        except Exception as e: L('ERR', name, e)
+    L('DONE vid')

@@ -1,0 +1,238 @@
+# The Entire Story of Subway Surfers: script (as spoken)
+
+- `co01` In 2009, two animation students in Denmark made a five minute cartoon about a kid with a spray can.  _(S2 S3)_
+- `co02` He paints a train. A grumpy guard spots him. And the guard's dog chases him down the tracks.  _(S2)_
+- `co03` It won a prize. Then it became a game, built in about five months.  _(S2 S4)_
+- `co04` That game never had a launch party, a big marketing budget, or a famous name behind it.  _(S5)_
+- `co04b` It was made by two small Danish companies that most people have never heard of.  _(S2 S8)_
+- `co05` It just kept getting downloaded. One million times in its first three days.  _(S9)_
+- `co06` One billion times on Google Play alone, before any other game had done it.  _(S11)_
+- `co07` By the end of the decade, it was the most downloaded mobile game in the world.  _(S12)_
+- `co07b` Then it found a second life, playing silently in the corner of millions of TikTok videos.  _(S14)_
+- `co08` Today it has been installed more than four and a half billion times.  _(S20)_
+- `co09` This is the entire story of Subway Surfers.  _()_
+- `co10` And it starts with two friends at an animation school, in a small Danish town.  _(S2)_
+- `p1_01` Veeborg is a quiet old town in the middle of Jutland, in western Denmark. It has a cathedral, a lake, and one of Europe's best known animation schools.  _(S3)_
+- `p1_02` It is called The Animation Workshop. Students come from all over the world to learn to draw, model and animate characters.  _(S3)_
+- `p1_02b` Most of its graduates go on to work in films and television. A few go on to make games.  _(S3)_
+- `p1_03` Two of them were Sylvester Rishoy Jensen and Bodie Yahn-Mulliner.  _(S2)_
+- `p1_04` Sylvester was an artist. Bodie was the one who would end up running the business. They became friends, and then partners.  _(S5 S6)_
+- `p1_05` For a student film, they picked a subject they both loved. Graffiti, and the kids who paint trains at night.  _(S2 S7)_
+- `p1_06` They called it Trainbombing. Trainbombing is the slang for painting a whole train.  _(S3)_
+- `p1_06b` In the film, the kid is not a criminal mastermind. He is a cartoon kid with a can of paint, doing something he is not supposed to do, and enjoying it.  _(S5)_
+- `p1_07` It runs five minutes. A young tagger sneaks into a train yard, starts to paint, and gets caught.  _(S3 S5)_
+- `p1_08` A security guard comes after him, with his dog, and the chase goes down the tracks, between the trains.  _(S2 S5)_
+- `p1_09` Four animators worked on it, the two of them included. A sound designer gave it music. It premiered at the Buster children's film festival in Copenhagen in 2009.  _(S3)_
+- `p1_09b` In the film, the kid is never really in danger. The guard is too slow, and the dog is a little too eager. It is a chase played for laughs.  _(S5)_
+- `p1_10` That same year, it won first prize for best animated film at the Hamburg Animation Award.  _(S2)_
+- `p1_11` It was a small prize, in a small corner of the film world. But it gave them an idea.  _(S2)_
+- `p1_12` The chase was the fun part. What if you could be the kid, and run?  _(S2 S5)_
+- `p1_12b` In a film, you watch the chase once. In a game, you could run it again and again, and every time it could go a little differently.  _(S2 S5)_
+- `p1_13` New Danish Screen, a programme of the Danish Film Institute, put money behind the idea of turning the film into a game.  _(S2)_
+- `p1_13b` The same programme had helped fund other Danish games for children. Making games, in Denmark, was still a small and slightly odd thing to do.  _(S8)_
+- `p1_14` In 2010, they started a company in Holbeck, a town west of Copenhagen. They named it after themselves. S Y for Sylvester. B O for Bodie.  _(S2 S6 S19)_
+- `p1_15` SYBO.  _(S6)_
+- `p1_16` The first SYBO games were small. A taxi game called Cosmic Cab. A puzzle game called Powerflow. Both came out at the end of 2011.  _(S2 S5)_
+- `p1_17` Hardly anyone played them.  _(S5)_
+- `p1_17b` They did win something, though. In 2011, SYBO won the prize for best pitch at Growing Games, a contest for new Danish game studios.  _(S2)_
+- `p1_17c` They could pitch. They could draw. What they needed was a hit.  _(S2)_
+- `p1_18` SYBO was a handful of animators who knew how to make things look good, and did not yet know how to make a hit.  _(S5 S6)_
+- `p1_19` For that, they would need someone who had been selling games to phones for more than a decade.  _(S8)_
+- `p2_01` Three hours' drive away, in Aarhus, Denmark's second city, there was a company called Kiloo.  _(S8)_
+- `p2_02` Jacob Muller had started it in the year 2000, in a small apartment, with one partner.  _(S8 S10)_
+- `p2_02b` He was not an animator or an artist. He was a businessman who believed that phones would become the biggest game machines in the world, years before most people did.  _(S8 S10)_
+- `p2_03` This was long before the iPhone. Phones had small screens, a few buttons, and games you bought one at a time from your network.  _(S8)_
+- `p2_04` Kiloo made those games. In 2002, a game of theirs called Popstar won the games category of the Nokia Mobile Challenge, ahead of about five hundred other companies.  _(S8)_
+- `p2_05` They made Hugo games for phones, based on a Danish television troll. They made phone versions of Worms.  _(S8)_
+- `p2_06` From 2006, they even held the worldwide rights to make Lego games for mobile phones.  _(S8)_
+- `p2_06b` They made Whac-A-Mole for phones. They held the mobile rights to Wham-O, the company behind the Frisbee.  _(S8)_
+- `p2_06c` In 2007, a Danish business paper put Kiloo on its list of the hundred fastest growing companies in the country.  _(S8)_
+- `p2_07` In 2008, Jacob's brother Simon joined. Then the smartphone arrived, and Kiloo moved with it.  _(S8)_
+- `p2_08` In 2011 they put out a game called Frisbee Forever. And a slow motion action game called Bullet Time.  _(S8)_
+- `p2_08b` Frisbee Forever was free, bright and simple. You steered a flying disc through the air with a tilt of the phone. It did well.  _(S8)_
+- `p2_08c` Kiloo had learned something. A free game, with a lot of polish, could reach far more people than a paid one.  _(S8 S10)_
+- `p2_09` For Bullet Time, Kiloo had hired some freelancers. A small studio called SYBO.  _(S10)_
+- `p2_10` Kiloo had seen the SYBO short film, and liked it. They liked its style, and its sense of humour.  _(S5)_
+- `p2_11` And they had an idea for a game, the kind of game the iPhone was suddenly full of.  _(S5)_
+- `p2_11b` In 2011, the App Store was full of games you could learn in seconds and play for hours. Angry Birds. Cut the Rope. And one new kind of game in particular.  _(S4 S5)_
+- `p2_12` Temple Run had come out that August. You ran forward forever, and swiped to turn, jump and slide.  _(S5)_
+- `p2_13` It was called an endless runner. There is no finish line. You run until you make a mistake, and then you try again.  _(S1)_
+- `p2_14` Kiloo pitched it to SYBO. Take the kid from the film. Put him on the tracks. And let the guard and the dog chase him forever.  _(S5)_
+- `p2_14b` It was a simple pitch. But it gave SYBO's cartoon a reason to keep running.  _(S5)_
+- `p2_15` On the twentieth of December, 2011, they started designing it.  _(S4)_
+- `p3_01` They split the work. SYBO made the gameplay, the characters and the whole look of it. Kiloo did the menus, the social features, and the business of selling it.  _(S5 S10)_
+- `p3_02` They built it in Unity, a game engine that let a small team make three D games for phones quickly.  _(S9)_
+- `p3_02b` Unity was not the obvious choice in 2012. SYBO picked it that year, and would still be using it more than ten years later.  _(S9)_
+- `p3_03` By January 2012, they had a working prototype.  _(S4)_
+- `p3_04` Kiloo's last game, Bullet Time, had been dark. This time they wanted something light. Bright colours, and the feel of Saturday morning cartoons.  _(S5)_
+- `p3_05` Their producer later said they wanted it to feel like Tom and Jerry. A cat that never catches the mouse.  _(S5)_
+- `p3_05b` The other games they admired were runners too. Canabalt, where a man runs across rooftops. Jetpack Joyride. And Temple Run.  _(S5)_
+- `p3_05c` Temple Run was set in a jungle, with an explorer running from monsters. Subway Surfers would be a city, with a kid running from a grown up. Lighter, sillier, and much more colourful.  _(S5)_
+- `p3_06` The tagger from the film became Jake. A boy in a hoodie and a cap, with a spray can and enormous eyebrows.  _(S5 S16)_
+- `p3_07` The guard became the Inspector. Grumpy, out of breath, and only doing his job. And of course, his dog.  _(S11 S16)_
+- `p3_08` They gave Jake friends, so every player could have a favourite. Tricky, in her red beanie. Fresh, with his boombox.  _(S5 S16)_
+- `p3_08b` There was no story to read, and no words to translate. A kid, a guard, a dog. Anyone, anywhere, could understand it in a second.  _(S5)_
+- `p3_08c` Later, SYBO listed what had gone into it. Passion, street culture, fashion, animation, music, graffiti, skateboarding.  _(S7)_
+- `p3_09` The whole game came down to three lanes of track.  _(S1)_
+- `p3_10` Swipe left or right to change lanes. Swipe up to jump. Swipe down to roll.  _(S1)_
+- `p3_11` Trains come at you. Some stand still. Some do not. There are barriers to jump, and barriers to roll under.  _(S1)_
+- `p3_12` And the longer you run, the faster it gets.  _(S1)_
+- `p3_13` Hit something head on, and the run is over. Stumble, and the Inspector is right behind you.  _(S1 S16)_
+- `p3_13b` The game's designers found that good players were not really reacting. They were reading the track ahead, and switching lanes before their eyes had caught up.  _(S9)_
+- `p3_14` Along the way you collect coins. A jetpack lifts you over the trains. Super sneakers make you jump higher. A magnet pulls the coins to you.  _(S1)_
+- `p3_15` And there is the hoverboard. Double tap the screen, and for about thirty seconds, a crash does not end your run.  _(S1)_
+- `p3_16` Coins buy new characters and new boards. Keys let you keep going after you crash.  _(S1)_
+- `p3_17` The game would be free. The money would come from people who wanted more, and from ads.  _(S1 S10)_
+- `p3_17b` It also had to run on almost anything. Not just the newest iPhone, but cheap phones with slow chips. Every coin spinning on the track had to cost as little as possible.  _(S9)_
+- `p3_18` At its peak, the team that made it was just over ten people.  _(S5)_
+- `p3_19` In about five months, they had finished it.  _(S4 S5)_
+- `p4_01` Subway Surfers came out on the App Store on the twenty-fourth of May, 2012. Free, for iPhone and iPad.  _(S1 S4)_
+- `p4_02` There was no big campaign. Kiloo said it spent nothing on marketing at all.  _(S10)_
+- `p4_03` It did not need to. In three days, it had been downloaded one million times.  _(S9)_
+- `p4_04` In its first week, three million. It was the number one game in twenty countries.  _(S2)_
+- `p4_04b` For a free game from two Danish studios, with no publisher and no advertising, this was very unusual.  _(S2 S10)_
+- `p4_05` The website AppAdvice made it Game of the Week, on the thirty-first of May.  _(S2 S8)_
+- `p4_06` Critics were less sure. It looked a lot like Temple Run. Pocket Gamer gave it five out of ten.  _(S1)_
+- `p4_07` On Metacritic it ended up at seventy-one. Fun, bright, and very familiar, was the verdict.  _(S1)_
+- `p4_08` Players did not care. A run takes a minute. You can play it on a bus, in a queue, under a desk.  _(S1 S5)_
+- `p4_09` And it looked better than almost anything else on a phone. It looked like a cartoon you could play.  _(S5)_
+- `p4_09b` Temple Run felt like an adventure film. Subway Surfers felt like a cartoon. And kids, especially, liked cartoons.  _(S5)_
+- `p4_10` By September, it had more than twenty million downloads, and it was only on Apple's devices.  _(S10b)_
+- `p4_11` Then, that September, it came to Android.  _(S8)_
+- `p4_12` Android phones were cheaper, and they were spreading fast, in India, in Brazil, in Indonesia, across the world.  _(S10 S13)_
+- `p4_12b` Within six months of the Android launch, around ten million people a day were playing on Android alone. On iPhone it was fifteen million.  _(S10)_
+- `p4_13` Kiloo made a trailer for the Google Play store. Thirty seconds of Jake running from the Inspector.  _(S15)_
+- `p4_14` That trailer kept getting watched, year after year. By 2019, it had more than three hundred and fifty-nine million views.  _(S15)_
+- `p4_15` Guinness World Records listed it as the most watched gaming video on YouTube.  _(S15)_
+- `p4_15b` Not a famous console game. Not a celebrity playing one. A thirty second trailer for a free phone game, made in Aarhus.  _(S15)_
+- `p4_16` Eight months after launch, Subway Surfers had passed one hundred million downloads.  _(S2 S9)_
+- `p4_16b` Kiloo was asked whether there would be a sequel. They would not say.  _(S10b)_
+- `p4_17` But the game had a problem. A run never ends, and yet players eventually get bored of running in the same place.  _(S10)_
+- `p5_01` At first, the updates came every month or so. New characters, new boards, a Halloween look, a Christmas look.  _(S10)_
+- `p5_02` Then, one September, an update did not come.  _(S10)_
+- `p5_03` Kiloo watched what happened. The number of players who came back every day dropped right away. So did the game's ranking among the top earning games on the American iPhone.  _(S10)_
+- `p5_04` The lesson was simple. Players came back for something new. Take it away, and they drift off.  _(S10)_
+- `p5_04b` For a game you never finish, an update is the only ending there is. Something new to see, and a reason to come back.  _(S10)_
+- `p5_05` So on the third of January, 2013, they started something that would never stop.  _(S17)_
+- `p5_06` They called it the World Tour. The first stop was New York City.  _(S17)_
+- `p5_07` Same tracks, same Jake. But now the trains, the buildings and the sky were New York. There was a new character, Tony, for a limited time. And four new boards.  _(S17)_
+- `p5_07b` Each new city meant new trains, new walls, new graffiti, new music. A whole level, rebuilt, in a few weeks.  _(S10 S21)_
+- `p5_08` A few weeks later, the tour moved on. To another city, with its own skyline, its own colours, its own characters.  _(S1 S18)_
+- `p5_09` Tokyo. Rio. Paris. London. Mumbai. Each one a new coat of paint on the same three lanes.  _(S1 S18)_
+- `p5_10` It became the rhythm of the game. A new city every three weeks, sometimes four.  _(S1 S21)_
+- `p5_10b` Making a whole new city every three weeks is a lot of work. SYBO later rebuilt the way new content reached phones, so that a new city could be downloaded without a whole new version of the game.  _(S9)_
+- `p5_11` And every update went live on iPhone, Android and Amazon almost at once, usually within the hour.  _(S10)_
+- `p5_12` By March 2013, ten months in, Subway Surfers had more than one hundred and thirty million installs.  _(S10)_
+- `p5_13` Twenty-five million people played it every single day. Seventy-five million every month.  _(S10)_
+- `p5_14` Between seven hundred and fifty thousand and one million new people downloaded it, every day.  _(S10)_
+- `p5_14b` Kiloo used a network of other games to point players at Subway Surfers, and Subway Surfers to point players at other games. Ads paid for a large part of it.  _(S10 S9)_
+- `p5_15` Once the costs were paid back, Kiloo and SYBO split the money down the middle. Fifty fifty.  _(S10)_
+- `p5_16` Kiloo said it still spent nothing on marketing. The players were the marketing.  _(S10)_
+- `p5_17` In July 2014, Subway Surfers passed five hundred million downloads.  _(S8)_
+- `p5_18` In September 2015, it passed one billion.  _(S8)_
+- `p5_19` Kiloo was named Denmark's growth company of the year. SYBO grew from a handful of animators into a real studio.  _(S13)_
+- `p5_19b` There were missions, daily challenges, word hunts where you collected letters on the tracks, and mystery boxes that might hold anything.  _(S1)_
+- `p5_19c` All of it added to the same simple run, and all of it gave people a reason to open the game one more time.  _(S1)_
+- `p5_20` And the two companies started to want different things.  _(S13)_
+- `p6_01` In March 2015, at the Game Developers Conference in San Francisco, Sylvester and Bodie said it out loud.  _(S13)_
+- `p6_02` As a successful studio, they said, we want to be able to publish our own productions.  _(S13)_
+- `p6_03` SYBO was hiring engineers for servers and data. The jobs Kiloo had always done.  _(S13)_
+- `p6_04` Its next game was Blades of Brim. Another endless runner, with swords and a fantasy world. It came out that year.  _(S2 S13)_
+- `p6_05` Apple later made it an Editor's Choice. But it was nowhere near the size of Subway Surfers.  _(S2)_
+- `p6_06` Kiloo tried its own new games too. Smash Champs, a kung fu brawler. Stormblades, a sword fighting game.  _(S8 S13)_
+- `p6_07` After its first month, Smash Champs had fallen out of most of the App Store charts.  _(S13)_
+- `p6_08` Neither studio could make a second Subway Surfers. So both of them kept working on the first one.  _(S13)_
+- `p6_09` And it kept growing, faster than ever.  _(S11)_
+- `p6_09b` Around this time, a story went around online. It said the game's creator had lost a son, who died skating on train tracks, and made the game in his memory.  _(S7)_
+- `p6_09c` It was not true. SYBO said so publicly. The game was made as a tribute to street culture, not to a tragedy.  _(S7)_
+- `p6_10` In 2017, Subway Surfers was downloaded more than four hundred million times. In a single year. The most of any game in the world.  _(S11)_
+- `p6_11` Most of those players found it on their own. They saw a friend playing it, or they saw it on the store.  _(S11)_
+- `p6_12` On the fifteenth of March, 2018, SYBO and Kiloo announced that it had passed one billion downloads on Google Play.  _(S11)_
+- `p6_12b` Kiloo's chief executive, Jacob Muller, said they were thrilled to be the biggest game in the world on the Google Play platform.  _(S11)_
+- `p6_13` No game had done that before.  _(S11)_
+- `p6_14` By then, the World Tour had made seventy-nine stops, on six continents. Next on the list was Iceland.  _(S11)_
+- `p6_15` SYBO had more than seventy-five people, from nearly twenty countries. Its chief executive by then was Mathias Gredal Nurvig, who had been the game's lead designer.  _(S11 S19)_
+- `p6_16` On the first of June, 2018, Jake finally got his own show.  _(S2)_
+- `p6_17` Subway Surfers, The Animated Series. Ten episodes of about four minutes each, on SYBO's YouTube channel.  _(S1 S2)_
+- `p6_18` The animators who had made a short film about a tagger, nine years earlier, were making cartoons again. By early 2020, the series had passed one hundred and seventy million views.  _(S2)_
+- `p6_18b` In 2019, SYBO also made Subway Surfers Airtime, one of the first seven games playable inside Snapchat. And the game was nominated twice at the Webby Awards.  _(S2 S1)_
+- `p6_18c` That September, SYBO joined Playing for the Planet, a United Nations climate pledge, alongside nineteen other games companies.  _(S2)_
+- `p6_19` In December 2019, the analytics firm App Annie looked back at the decade.  _(S12)_
+- `p6_20` The most downloaded mobile game of the 2010s was not Candy Crush. It was not Temple Run. It was Subway Surfers.  _(S12)_
+- `p6_21` More than one in seven of those downloads came from a single country. India.  _(S12)_
+- `p6_21b` For millions of people in India, it was one of the first games they ever played on a phone. Their first phone was often a cheap Android, and Subway Surfers ran on it.  _(S12 S9)_
+- `p6_22` Then, in early 2020, the partnership ended. Kiloo stopped working on Subway Surfers. SYBO took over the whole thing.  _(S8 S1)_
+- `p6_23` The kid from the student film now belonged to the two students who drew him.  _(S2)_
+- `p7_02` By 2022, a strange kind of video was all over TikTok.  _(S14)_
+- `p7_03` The top half was a clip from a TV show, a podcast, or someone telling a story. The bottom half was somebody playing Subway Surfers.  _(S14)_
+- `p7_04` Nobody in the video talked about the game. It was just there. Jake, running, forever.  _(S14)_
+- `p7_05` The idea was that the bright, endless motion kept your eyes on the screen. If the story got slow, you could watch the run.  _(S14)_
+- `p7_06` People started calling it sludge content. Bloomberg wrote that it signalled the end of our attention spans.  _(S14)_
+- `p7_07` And it became a joke of its own. The only way to get someone's attention, the joke went, is to play Subway Surfers next to whatever you are saying.  _(S14)_
+- `p7_08` A professor of media at Tufts University and a researcher at Goldsmiths in London were asked to explain it.  _(S14)_
+- `p7_08b` A psychologist told Kotaku it might be about visual tactility, the pleasure of watching something smooth and repetitive. She said it was still an emerging field of study.  _(S14b)_
+- `p7_08c` A video editor for a big streamer called the format, quite honestly, retention bait.  _(S14b)_
+- `p7_09` For most companies, someone else's video using your game without asking would be a problem.  _(S22)_
+- `p7_10` SYBO did the opposite. Its chief executive said, not only do we allow them to do it, we also share it afterwards if they do something cool.  _(S22)_
+- `p7_10b` He called it a new wave of eyes, from the era of user generated content.  _(S14b)_
+- `p7_11` The game was being shown, for free, to hundreds of millions of people who had never thought about it.  _(S14)_
+- `p7_12` And Subway Surfers went back to the top of the charts.  _(S4)_
+- `p7_12b` Nobody had planned it. A ten year old game, about a kid running from a guard, was suddenly one of the most recognisable images on the internet.  _(S14)_
+- `p7_13` In 2022, ten years after it came out, it was the most downloaded game in the world again.  _(S19 S23)_
+- `p7_14` SYBO opened its own TikTok account. By March 2023, it had almost seven million followers, and more than thirty million views a month.  _(S23)_
+- `p7_14b` By 2025, the official account had ten million followers. The game was not just being shared. It had become part of the furniture of the internet.  _(S32)_
+- `p7_15` In February 2022, SYBO won Best Live Ops at the Mobile Games Awards. The award for running a game, week after week.  _(S24)_
+- `p7_16` A new city every three weeks. For ten years.  _(S24)_
+- `p7_17` A studio that could do that, with a game that could do this, was worth a great deal to someone.  _(S24)_
+- `p8_01` That someone was Miniclip.  _(S25)_
+- `p8_02` Miniclip had started in 2001 as a website of free browser games, with a budget of forty thousand pounds.  _(S26)_
+- `p8_03` Since 2015, it had been majority owned by Tencent, the Chinese technology giant.  _(S26)_
+- `p8_04` In June 2022, Miniclip agreed to buy SYBO. The deal closed in July.  _(S25 S26)_
+- `p8_05` The price was never made public. It was reported as one of the biggest mobile games deals of the year.  _(S24)_
+- `p8_06` SYBO said Subway Surfers had more than one hundred and fifty million players a month, and more than three billion downloads.  _(S24)_
+- `p8_07` The team would stay in Copenhagen, the managers would stay, and the World Tour would keep going.  _(S24)_
+- `p8_07b` Miniclip had been buying studios across Europe and beyond. Israel, Turkey, Romania, Britain. SYBO was the biggest name of them all.  _(S24 S26)_
+- `p8_07c` In China, where the game ran under another name, Subway Parkour, it was operated by a local publisher, iDreamsky.  _(S24)_
+- `p8_08` SYBO started making new games with the name on them.  _(S24)_
+- `p8_09` Subway Surfers Tag, a game for Apple Arcade, won Game of the Year at the Pocket Gamer Mobile Games Awards.  _(S24 S27)_
+- `p8_10` In March 2023, the original passed four billion downloads.  _(S23)_
+- `p8_11` In April, came Subway Surfers Blast, a puzzle game, made with the British studio Outplay.  _(S28)_
+- `p8_12` In August 2022, Subway Surfers had picked up nineteen million new downloads on Google Play in a single month. Almost a quarter of them came from India.  _(S28)_
+- `p8_12b` In May 2023, for its eleventh birthday, the game took the World Tour into the real world. QR codes appeared at landmarks around Copenhagen, the Tivoli Gardens, the airport, the Royal Library.  _(S35)_
+- `p8_12c` Scan one, and you got a hoverboard in the game.  _(S35)_
+- `p8_13` And then, in June 2023, news came from Aarhus.  _(S29)_
+- `p8_14` Kiloo, the company that had pitched the idea, made the menus, and sold the game to the world, was closing.  _(S29)_
+- `p8_15` After twenty-three years, all of its roughly one hundred staff were let go.  _(S29)_
+- `p8_16` It had not worked on Subway Surfers for three years.  _(S29 S8)_
+- `p8_17` Kiloo had made the most downloaded game of the decade. And never found another hit.  _(S8 S13)_
+- `p8_17b` SYBO, the studio that had once needed Kiloo to sell its games, now had more than a hundred people, its own publishing, and an owner with deep pockets.  _(S9 S24)_
+- `p9_01` In May 2024, for its twelfth birthday, Subway Surfers did something unusual. It went back in time.  _(S30)_
+- `p9_02` For three weeks, the game turned back into its 2012 self. The old menus. The old tracks. The old look.  _(S30)_
+- `p9_03` They called it Subway Surfers Classic. Millions of players who had grown up with it came back to see it again.  _(S30)_
+- `p9_04` There was even a new character designed by a fan. A bee called Hammy-Bee, drawn by an animation student in England, picked from more than seven hundred entries.  _(S30)_
+- `p9_04b` For the anniversary, SYBO also brought out a pixel art Jake, a Guard King, and a ballerina version of Tricky.  _(S30)_
+- `p9_05` Twelve years earlier, two animation students had drawn Jake.  _(S30 S2)_
+- `p9_06` Two months later, in July 2024, a new game quietly appeared on phones in a few countries.  _(S31)_
+- `p9_07` It was called Subway Surfers City. The first real sequel, after twelve years.  _(S31)_
+- `p9_08` In May 2025, the World Tour reached its two hundredth city. It was Copenhagen. The game had come home.  _(S21)_
+- `p9_08b` Two new characters arrived with it, Loc and Stevie. And SYBO's head of brand said the game still spent very little on paid advertising. It barely had to.  _(S21)_
+- `p9_09` By then, the original had more than four and a half billion downloads, and somewhere between one hundred and one hundred and fifty million players a month.  _(S20 S32)_
+- `p9_10` SYBO's chief executive said they were looking at telling longer stories. Series, maybe even a film.  _(S32)_
+- `p9_11` On the fifteenth of January, 2026, SYBO announced the global launch of Subway Surfers City.  _(S20)_
+- `p9_12` The surfers come home from the World Tour to Subway City, a big modern city of their own, with districts to unlock. The Docks. Southline. Sunrise Boulevard.  _(S20)_
+- `p9_13` There is a stomp move. A bubblegum shield. Levels with goals and an ending, as well as the endless run.  _(S20)_
+- `p9_13b` The original Subway Surfers did not go anywhere. It would keep its World Tour, a new city every three weeks, side by side with the new game.  _(S20b)_
+- `p9_13c` The studio director said the team was confident City would become a key pillar of the brand's long term growth.  _(S20b)_
+- `p9_14` It came out worldwide on the twenty-sixth of February, 2026.  _(S20)_
+- `p9_15` In its first ten days, it was downloaded about five million times. That was more than Free Fire, PUBG Mobile, Brawl Stars and Call of Duty Mobile.  _(S33)_
+- `p9_16` Only one action game was downloaded more over those ten days. The original Subway Surfers.  _(S33)_
+- `p9_17` Fourteen years after it came out, it was still being installed more than half a million times a day.  _(S33)_
+- `p9_17b` And City earned money differently. In those ten days, players spent about half a million dollars in it. The original game made most of its money from ads, so its own store takings were small.  _(S33)_
+- `p9_18` In May 2026, for its fourteenth birthday, the World Tour went to a futuristic Copenhagen. And two guests arrived from another series. Red and Chuck, from Angry Birds.  _(S34)_
+- `p9_19` Two of the biggest mobile games ever made, from two small Nordic countries, on the same tracks.  _(S34)_
+- `p9_19b` In thirteen years of the World Tour, the surfers had run through more than two hundred cities. New York, Tokyo, Rio, Paris, London, Iceland. And, more than once, Copenhagen.  _(S21 S35)_
+- `p9_20` Kiloo is gone. The short film is seventeen years old.  _(S29 S3)_
+- `p9_20b` Two animation students wanted to make a funny little film about a chase. They ended up making the most downloaded mobile game of all time.  _(S2 S20)_
+- `p9_20c` It never had a story mode. It never needed one. The whole story was always the same. Run, jump, roll. And do not get caught.  _(S1)_
+- `p9_21` And somewhere, right now, on a bus, in a queue, or in the bottom half of a video, Jake is still running.  _()_
+- `p9_22` With a spray can, and a hoverboard, and the Inspector and his dog, still one step behind.  _()_
