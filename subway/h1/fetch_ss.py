@@ -71,6 +71,37 @@ elif PART == 'commons':
                            'license': em.get('LicenseShortName', {}).get('value'), 'artist': em.get('Artist', {}).get('value'), 'desc': (em.get('ImageDescription', {}).get('value') or '')[:300]})
         time.sleep(1)
     json.dump(res, open(f'{O}/commons/search.json', 'w'), indent=1)
+elif PART == 'cdl':
+    # subway/h1/cdl_queries.txt: "query|n": the first n free-licence bitmaps (1400 px wide or more) for each search, saved at 1920 px with their credits
+    import re
+    os.makedirs(f'{O}/cdl', exist_ok=True); meta = {}
+    def api(params):
+        for i in range(6):
+            r = S.get('https://commons.wikimedia.org/w/api.php', params=params, timeout=60)
+            if r.status_code == 200:
+                try: return r.json()
+                except Exception: pass
+            L('api', r.status_code); time.sleep(15 * (i + 1))
+        return {}
+    for ln in open('subway/h1/cdl_queries.txt'):
+        if '|' not in ln: continue
+        q, n = ln.strip().rsplit('|', 1); n = int(n); got = 0
+        d = api({'action': 'query', 'generator': 'search', 'gsrsearch': q + ' filetype:bitmap', 'gsrnamespace': 6, 'gsrlimit': 25, 'prop': 'imageinfo', 'iiprop': 'url|size|extmetadata', 'iiurlwidth': 1920, 'format': 'json'})
+        pages = sorted(d.get('query', {}).get('pages', {}).values(), key=lambda p: p.get('index', 99))
+        for p in pages:
+            if got >= n: break
+            ii = (p.get('imageinfo') or [{}])[0]; em = ii.get('extmetadata', {}); lic = (em.get('LicenseShortName', {}) or {}).get('value', '')
+            if (ii.get('width') or 0) < 1400 or not re.search(r'CC0|CC BY|Public domain|PD', lic, re.I) or re.search(r'NC|ND', lic): continue
+            key = re.sub(r'[^a-z0-9]+', '_', q.lower()).strip('_') + f'_{got}'
+            for i in range(5):
+                r = S.get(ii.get('thumburl') or ii['url'], timeout=120)
+                if r.status_code == 200: open(f'{O}/cdl/{key}.jpg', 'wb').write(r.content); break
+                L('img', r.status_code); time.sleep(20 * (i + 1))
+            else: continue
+            meta[key] = {'title': p['title'], 'page': ii.get('descriptionurl'), 'license': lic, 'artist': re.sub(r'<[^>]+>', '', (em.get('Artist', {}) or {}).get('value', '')).strip()[:120], 'w': ii.get('width'), 'h': ii.get('height')}
+            L('GOT', key, p['title'], lic); got += 1; time.sleep(3)
+        time.sleep(2)
+    json.dump(meta, open(f'{O}/cdl/meta.json', 'w'), indent=1)
 elif PART == 'web':
     # subway/h1/web_list.txt: "get <name> <url>" saves one file; "scrape <prefix> <page url> <regex>" saves every link on the page that matches
     import re, time
