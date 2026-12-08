@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>Kiloo Jobs</title>
+	<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jquery/1.7.1/jquery.min.js"></script>
+	<link href="http://kiloo.com/assets/css/fonts.css" rel="stylesheet" type="text/css" />
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+
+	<meta http-equiv="X-UA-Compatible" content="IE=edge; IE=9; IE=8; IE=7;">
+	
+	<!--[if IE]>
+	<script src="http://html5shim.googlecode.com/svn/trunk/html5.js"></script>
+	<script src="http://css3-mediaqueries-js.googlecode.com/files/css3-mediaqueries.js"></script>
+	<![endif]-->
+	<!--[if lt IE 9]>
+	<![endif]-->	
+	
+	<style>
+		a *{border:0;}
+		a{text-decoration:none;}
+		
+		html{width:100%;height:100%;}
+		body{
+			font-size:16px;
+			width:100%;
+			height:100%;
+			min-width:1060px;
+			margin:0;
+			background:#1d1814;
+		}
+		div.page-container{
+			display:block;
+			background:none;
+			float:right;
+			width:50%;
+			min-width:610px;
+			margin-top:30px;
+		}
+		div.page-inner-container{float:left;}
+		.parts{display:none;}
+		.logo{margin:20px auto;width:155px;height:81px;display:block;}
+		.header{width:600px;height:60px;margin:0 auto;}
+		.header ul{margin:0;padding:0 8px;width:584px;list-style:none;overflow:auto;height:60px;background:url('/assets/img/jobs/ticket_600.jpg') top left no-repeat;}
+		.header ul li{float:left;height:60px;}
+		.header ul li a{display:block;height:49px;line-height:49px;color:#1d1813;width:100%;font-size:15px;text-shadow: 0 2px 1px rgba(255,255,255,0.25);text-transform:uppercase;text-align:center;}
+		.header ul li:last-child a{padding-right:0;}
+		.header ul li.selected{background:url('/assets/img/jobs/ticket_selected.jpg') no-repeat bottom center;}
+		.header ul li.selected a{font-weight:bold;}
+		.header ul li a{font-family: 'FuturaStdMedium', Arial, sans-serif;}
+		.header ul li.selected a{font-family: 'FuturaStdBold', Arial, sans-serif;}
+		div.parts {padding:10px;margin:0 auto;width:590px;}
+		div.parts p, h1, li, a{font-family:Helvetica, Arial, sans-serif; color:#e0d6c4;font-weight:normal}
+		div.parts p{font-weight:normal;font-size:0.82em;}
+		div.parts ul{margin:10px 0 10px 15px;padding:0;}
+		div.parts h1{text-transform:uppercase;}
+		div.parts ul li{line-height:1.5em;padding:0;font-size:0.82em;}
+		div.parts a{text-decoration:underline;}
+		div.parts a:hover{text-decoration:none;}
+		div.parts h1{font-family:'FuturaStdMedium', Arial, sans-serif;color:#e0d6c4;font-weight:normal;font-size:1.3em;}
+		div.parts img{margin-top:35px;width:520px;}
+		.family{display:none;}
+
+		.c1,.c2,.c3,.c4,.c5{width:20%;}
+
+		
+		div.parts ul.jobs{margin:45px 0 0 0;padding:0;list-style:none;border-top:1px solid #8a6f40;}
+		div.parts ul.jobs li{border-bottom:1px solid #8a6f40;}
+		div.parts ul.jobs li a{font-size:25px;text-decoration:none;line-height:55px;display:block;text-transform:uppercase;font-family:'FuturaStdMedium', Arial, sans-serif;}
+		
+		a.continue{text-align:center;text-transform:uppercase;font-family:'FuturaStdMedium', Arial, sans-serif;font-size:22px;display:block;margin-top:40px;padding-bottom:40px;}
+	</style>
+	
+	<script>
+		jQuery(document).ready(function(){
+			jQuery('.header  ul li a').click(function(){
+				jQuery('.header ul li').each(function(){jQuery(this).removeClass('selected');});
+				var target = jQuery(this).attr('href');
+				jQuery(this).parent().addClass('selected');
+				jQuery('.parts').hide();
+				jQuery(target+"-div").show();
+			});
+			
+			jQuery(window).resize(function(){
+				var width = jQuery('body').width();
+				var height = jQuery('body').height();
+				
+				if (width>1480)jQuery('body').addClass('min-width-1480px');
+				else jQuery('body').removeClass('min-width-1480px');
+				
+				
+				var available_w = width/2;
+				var mafia_width = 980;
+				var logo_width = 632;
+				var logo_height = 214;
+				var mafia_skew_x = 0;
+				/* background mafia */
+				if (width<=1270){
+					var img_width = 1270/2;
+					var mafia_skew_x = Math.round((available_w-img_width),0);
+					jQuery('.the_family').css('left',mafia_skew_x);
+					jQuery('.the_family').css('top',70);
+					jQuery('.the_family').css('width',img_width);
+				}
+				else{
+					jQuery('.the_family').css('left',0);
+					jQuery('.the_family').css('top',15);
+					jQuery('.the_family').css('width',available_w);
+				}
+				
+				
+				
+				/* background logo */
+				if (width<=1270){
+					
+					new_logo_width = Math.round(logo_width * ((1270/2)/mafia_width),0);
+					new_logo_height = Math.round(logo_height * ((1270/2)/mafia_width),0);
+					
+					new_logo_y = 529;//462;
+					
+					var mafia_skew_x = Math.round((available_w-img_width),0);
+					var new_logo_x = Math.round((available_w-new_logo_width)/2,0)+mafia_skew_x/2;
+					if (new_logo_x<10)new_logo_x = 10;
+
+					jQuery('.the_logo').css('left',new_logo_x);
+					jQuery('.the_logo').css('top',new_logo_y);
+					jQuery('.the_logo').css('width',new_logo_width);
+					
+				}
+				else{
+					var new_mafia_width = available_w;
+					
+					var new_logo_width = Math.round(logo_width*(available_w/mafia_width),0);
+					if (new_logo_width>logo_width)new_logo_width = logo_width;
+					var new_logo_height = Math.round(logo_height*(new_logo_width/logo_width),0);
+					var new_logo_x = Math.round((available_w-new_logo_width)/2,0)
+					var new_logo_y = Math.round(800*available_w/mafia_width,0)-10;
+					if (new_logo_y<529)new_logo_y=529;
+					
+					new_logo_y -= 70-15;
+					
+
+					jQuery('.the_logo').css('left',new_logo_x);
+					jQuery('.the_logo').css('top',new_logo_y);
+					jQuery('.the_logo').css('width',new_logo_width);
+					
+				}
+
+			});
+			jQuery(window).resize();
+
+			var hash = window.location.hash;
+			if (hash=="")hash="#careers";
+			jQuery(hash+"-div").show();
+			jQuery('li a[href='+hash+']').parent().addClass('selected');
+		});
+	</script>
+
+	
+	<style>
+		.the_family, .the_logo{
+			position:absolute;left:0;top:0;z-index:-100;
+		}
+	</style>
+	
+</head>
+<body class="home"><div class='body_wrap'>
+	<img src='/assets/img/jobs/mafia_people.jpg' class='the_family'>
+	<img src='/assets/img/jobs/mafia_webtxt.png' class='the_logo'>
+	
+	<div class='page-container'>
+		<div class='page-inner-container'>
+			<img src='/assets/img/jobs/kiloo.jpg' class='logo'>
+			<div class='header'>
+				<ul>
+					<li class='c1'><a href='#careers'>Careers</a></li>
+					<li class='c2'><a href='#benefits'>Benefits</a></li>
+					<li class='c3'><a href='#social-life'>Social life</a></li>
+					<li class='c4'><a href='#offices'>Offices</a></li>
+					<li class='c5'><a href='#contact'>Contact</a></li>
+				</ul>
+			</div>
+			
+			<div class='parts' id='careers-div'>
+				<h1>THIS IS THE JOB YOU WANT IF GAMING IS IN YOUR BLOOD</h1>
+				<p>If youâre as passionate about games as we are, youâll fit right in!</p>
+				<p>Kiloo has always hired the most talented and creative individuals in the business, putting us ahead of the competition. </p>
+				<p>Your talent, expertise and flair for what makes a great game will be put to good use, when developing the most cutting edge games for the mobile platform. </p>
+				<p>You will work with professionals who commit to excellence every day and now weâd like you to join our team!</p>
+				
+				<ul class='jobs'>
+					<li><a href='http://www.kiloo.com/campaign-hiring/KILOO_seniorsoftwareengineer.pdf'>COPENHAGEN: Senior Software Engineer</a></li>
+					<li><a href='http://www.kiloo.com/campaign-hiring/KILOO_softwareengineer.pdf'>COPENHAGEN: Software Engineer</a></li>
+				</ul>
+			</div>
+			<div class='parts' id='benefits-div'>
+				<h1>We've got your back</h1>
+	<p>At Kiloo we take care of our own, which means youâll have loads of benefits.</p>
+	
+	<p>Benefits include</p>
+	<ul>
+	<li>Insurance</li>
+	<li>Pension</li>
+	<li>Private healthcare insurance, improved even by Danish standards â if you need to go to a hospital, weâll pay for a quick process. We also pay for things not normally covered by Danish healthcare, like physiotherapists.</li>
+	<li>25 days annual paid holiday</li>
+	<li>Overtime is either paid out or taken as time off</li>
+	<li>Lunch and fruit every day</li>
+	<li>State of the art coffee machine (itâs glorious!)</li>
+	<li>Free beer on Fridays</li> 
+	<li>Help with Green Card</li> 
+	<li>Help with relocation</li>
+	</ul>
+				<img src='/assets/img/jobs/img_benefits.jpg'>
+	
+				
+				
+			</div>
+			<div class='parts' id='social-life-div'>
+				<h1>THEREâS A LIFE OUTSIDE WORK</h1>
+				<p>At Kiloo we value our social life immensely, which is why youâll often see employees gathering after work to watch a movie, drink a beer or two on Fridays, go to the local gym together or even practice their guitars. </p>
+				<p>Kiloo is also known to sponsor employee events, like local GameJams and Demoscene parties. <br/> Furthermore we have our annual Christmas- and summer party, where lots of food is consumed and silliness ensues. </p>
+				<img src='/assets/img/jobs/img_social.jpg'>
+			</div>
+			<div class='parts' id='offices-div'>
+				<h1>YOUâLL FEEL RIGHT AT HOME</h1>
+                <p>Kiloo was founded in the year 2000 and has never stopped making quality games for mobile devices.</p>
+                <p>We consist of 60 dedicated people from many different backgrounds, nationalities and cultures, making Kiloo a fantastic workplace.</p>
+                <p>Our headquarters is placed in central Aarhus, the second largest city in Denmark with a very rich cultural life, forested areas and placed almost exactly at the center of Denmark, making domestic and international travel easy.</p>
+                <p>Aarhus offers equal parts shopping, trend-setting old quarters and a student population of over 40.000, making it a city bustling with activity. Go to the beach in the summer, stroll through the historic parts of the city in the winter or enjoy the generous selection of restaurants and bars all year round.</p>
+                <img src='/assets/img/jobs/img_city.jpg'>
+                <p><br/>Weâve recently set up a new office in Copenhagen, Denmark. </p>
+                <p>Located at Dronningens TvÃ¦rgade youâll literally be in the middle of everything the Danish capital has to offer: From the view of the Marble Church, walking distance to Amalienborg - the residency of the Danish Royal Family - to the canals and the Little Mermaid, this area is the very essence of historical Copenhagen. </p>
+                
+                <p><br/>If you happen to live outside of the local area or outside Denmark, we will of course help you relocate!</p>
+			</div>
+			<div class='parts' id='contact-div'>
+				<h1>GET IN TOUCH!</h1>
+				<p>Send your email with your application and list of references to <a href='mailto:jobs@kiloo.com'>jobs@kiloo.com</a> and weâll get back to you asap!</p>
+				<img src='/assets/img/jobs/img_contact.jpg'>
+				
+			</div>
+			<a class='continue' href='http://kiloo.com/games/'>Continue to kiloo.com</a>
+		</div>
+		<img src='/assets/img/jobs/./the_family.jpg' class='family'>
+	</div>
+</div></body>
+</html>
