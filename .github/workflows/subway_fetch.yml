@@ -1,0 +1,38 @@
+name: subway-fetch
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/project-thread-eduoxq"]
+    paths: ["subway/h1/fetch_ss.py", "subway/h1/yt_list.txt", "subway/h1/web_list.txt", "subway/h1/parts_now.txt", ".github/workflows/subway_fetch.yml", "subway/h1/commons_queries.txt"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["yt", "commons", "web"]
+    steps:
+      - uses: actions/checkout@v4
+        with: {lfs: false}
+      - id: chk
+        run: if grep -qx "${{ matrix.part }}" subway/h1/parts_now.txt; then echo "go=true" >> $GITHUB_OUTPUT; fi
+      - if: steps.chk.outputs.go == 'true'
+        uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - if: steps.chk.outputs.go == 'true'
+        run: (timeout 300 sudo apt-get -qq -o Acquire::Retries=3 update; timeout 400 sudo apt-get -qq install -y ffmpeg) ; pip install -q requests yt-dlp
+      - if: steps.chk.outputs.go == 'true'
+        env: {PART: "${{ matrix.part }}"}
+        run: timeout 55m python subway/h1/fetch_ss.py || true
+      - name: commit to the working branch
+        if: steps.chk.outputs.go == 'true'
+        run: |
+          find out -name '*.mp4' -size +90M | while read f; do ffmpeg -v error -i "$f" -c copy -map 0 -f segment -segment_time 45 -reset_timestamps 1 "${f%.mp4}_seg%02d.mp4" && rm "$f"; done
+          find out -type f -size +95M -delete
+          mkdir -p subway/dl && rm -rf "subway/dl/${{ matrix.part }}" && mv out "subway/dl/${{ matrix.part }}"
+          git config user.name "asset-bot"; git config user.email "asset-bot@users.noreply.github.com"
+          git add -A subway/dl && git commit -qm "Subway assets: ${{ matrix.part }}" || exit 0
+          for i in 1 2 3 4 5 6 7 8; do git pull --rebase -q origin ${{ github.ref_name }} && git push -q origin HEAD:${{ github.ref_name }} && break; sleep $((RANDOM % 20 + 5)); done
