@@ -1,0 +1,108 @@
+<!doctype html><meta charset=utf-8>
+<!-- Long-film template. Copy to <project>/page.html; it reads <project>/edl.js (window.EDL) and <project>/assets/. -->
+<style>
+@font-face{font-family:Elite;src:url(../kit/fonts/SpecialElite-Regular.ttf)}
+html,body{margin:0;background:#000;overflow:hidden}
+#stage{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;background:#000}
+.shot{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:hidden;display:none;background:#000}
+.shot img{position:absolute;left:0;top:0;transform-origin:0 0;max-width:none}
+.ov{position:absolute;left:0;top:0;width:1920px;height:1080px;pointer-events:none}
+#vig{background:radial-gradient(ellipse 75% 78% at 50% 50%,rgba(0,0,0,0) 38%,rgba(0,0,0,.55) 78%,rgba(0,0,0,.93) 100%)}
+#dim{background:#000;opacity:0}
+#bokeh{opacity:0}
+.bk{position:absolute;border-radius:50%;filter:blur(11px)}
+.lab{position:absolute;left:84px;bottom:96px;padding:26px 60px 22px 30px;font:41px/1.62 Elite;letter-spacing:.035em;text-transform:uppercase;color:#d2cab4;opacity:0;white-space:pre;display:none;
+ background:radial-gradient(ellipse 62% 74% at 42% 52%,rgba(0,0,0,.86),rgba(0,0,0,.62) 62%,rgba(0,0,0,0) 100%)}
+.lab.sm{font-size:30px}
+.title{position:absolute;left:0;width:1920px;top:486px;text-align:center;font:50px Elite;letter-spacing:.07em;color:#d9d1bb;opacity:0;display:none;text-shadow:0 0 18px rgba(0,0,0,.8);white-space:pre}
+.card{position:absolute;width:880px;padding:62px 64px 56px 66px;box-sizing:border-box;background:linear-gradient(135deg,#ebe4d1,#e2dac5 70%,#d9d0ba);color:#1d1a16;font:53px/1.34 Elite;opacity:0;display:none;
+ box-shadow:0 26px 70px rgba(0,0,0,.75),0 3px 10px rgba(0,0,0,.5),inset 0 0 60px rgba(120,100,60,.12);transform-origin:50% 50%}
+.card.sm{font-size:44px}
+.card .rule{width:96px;height:2px;background:#1d1a16;opacity:.55;margin:44px 0 16px}
+.card .src{font:25px/1.3 Elite;color:#3a352d;letter-spacing:.02em}
+.card u{text-decoration:none;white-space:normal}
+.card svg{position:absolute;left:0;top:0;overflow:visible;pointer-events:none}
+.card.L{left:118px}.card.R{left:928px}
+.ins{position:absolute;background:#e6dfcb;padding:16px 16px 0;opacity:0;display:none;box-shadow:0 24px 64px rgba(0,0,0,.8),0 3px 10px rgba(0,0,0,.55)}
+.ins .win{position:relative;overflow:hidden;background:#111}
+.ins .win img{position:absolute;max-width:none;filter:grayscale(1) sepia(.35) contrast(1.08) brightness(.8)}
+.ins .cap{font:21px/1 Elite;letter-spacing:.04em;color:#2a2620;padding:15px 2px 13px;text-transform:uppercase;white-space:normal}
+</style>
+<div id=stage>
+ <div id=shots></div>
+ <div id=bokeh class=ov></div>
+ <div id=vig class=ov></div>
+ <div id=dim class=ov></div>
+ <div id=titles></div>
+ <div id=labs></div>
+ <div id=ins></div>
+ <div id=cards></div>
+</div>
+<div style="display:none" id=pre></div>
+<script src=edl.js></script>
+<script>
+const E=window.EDL; window.DUR=E.DUR;
+const clamp=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)), lerp=(a,b,p)=>a+(b-a)*p, seg=(t,a,b)=>clamp((t-a)/(b-a)),
+ io=p=>p<.5?4*p*p*p:1-Math.pow(-2*p+2,3)/2, fade=(t,a,b,fi=.5,fo=.5)=>Math.min(seg(t,a,a+fi),1-seg(t,b-fo,b)),
+ rnd=i=>{const x=Math.sin(i*127.1+311.7)*43758.5453;return x-Math.floor(x)},
+ noise=x=>{const i=Math.floor(x),f=x-i,u=f*f*(3-2*f);return lerp(rnd(i),rnd(i+1),u)*2-1};
+const W=1920,H=1080,X=E.X||1.9,TRAVEL=E.TRAVEL||.32;
+const GR={p:'grayscale(1) sepia(.42) contrast(1.22) brightness(.54)',pd:'grayscale(1) sepia(.42) contrast(1.3) brightness(.4)',px:'grayscale(1) sepia(.42) contrast(1.35) brightness(.3)'};
+const IMG={};
+function img(n){return IMG[n].cloneNode()}
+let shots=[],labs=[],titles=[],cards=[],ins=[],bks=[];
+function setup(){
+ const sc=document.getElementById('shots');
+ E.SH.forEach(s=>{const d=document.createElement('div');d.className='shot';let im=null;if(s.img){im=img(s.img);d.appendChild(im)}sc.appendChild(d);shots.push([d,im])});
+ E.LAB.forEach(l=>{const d=document.createElement('div');d.className='lab'+(l.sm?' sm':'');d.textContent=l.text;document.getElementById('labs').appendChild(d);labs.push(d)});
+ E.TITLES.forEach(l=>{const d=document.createElement('div');d.className='title';d.textContent=l.text;document.getElementById('titles').appendChild(d);titles.push(d)});
+ E.CARDS.forEach(c=>{const d=document.createElement('div');d.className='card '+c.side+(c.sm?' sm':'');d.style.top=c.top+'px';d.style.transform=`rotate(${c.rot}deg)`;
+  d.innerHTML=c.html+'<div class=rule></div><div class=src>'+c.src+'</div>';document.getElementById('cards').appendChild(d);d.style.display='block';
+  let p=null,L=0;const u=d.querySelector('u');
+  if(u){const sv=document.createElementNS('http://www.w3.org/2000/svg','svg');sv.setAttribute('width',10);sv.setAttribute('height',10);d.appendChild(sv);
+   const rs=[...u.getClientRects()],dr=d.getBoundingClientRect();let path='';
+   // card is rotated: measure in unrotated space using offset geometry of a temporary clone-free approach
+   d.style.transform='none';const rs2=[...u.getClientRects()],dr2=d.getBoundingClientRect();d.style.transform=`rotate(${c.rot}deg)`;
+   rs2.forEach(r=>{const x=r.left-dr2.left,w=r.width,y=r.bottom-dr2.top-6;path+=`M${x-6},${y+3} Q${x+w*.22},${y-3} ${x+w*.5},${y+2} T${x+w+8},${y} `});
+   p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',path);p.setAttribute('fill','none');p.setAttribute('stroke','#b3271f');p.setAttribute('stroke-width',5.5);p.setAttribute('stroke-linecap','round');
+   sv.appendChild(p);L=p.getTotalLength();p.style.strokeDasharray=L;p.style.strokeDashoffset=L}
+  d.style.display='none';cards.push([d,p,L])});
+ E.INS.forEach(n=>{const d=document.createElement('div');d.className='ins';d.style.left=n.x+'px';d.style.top=n.y+'px';d.style.transform=`rotate(${n.rot}deg)`;
+  const w=document.createElement('div');w.className='win';w.style.width=n.w+'px';w.style.height=n.h+'px';
+  const im=img(n.img);const iw=im.naturalWidth,ih=im.naturalHeight,s=Math.max(n.w/iw,n.h/ih)*(n.z||1);
+  im.style.width=iw*s+'px';im.style.left=clamp(n.w/2-(n.fx??.5)*iw*s,n.w-iw*s,0)+'px';im.style.top=clamp(n.h/2-(n.fy??.5)*ih*s,n.h-ih*s,0)+'px';
+  if(n.flt)im.style.filter=n.flt;
+  w.appendChild(im);d.appendChild(w);const c=document.createElement('div');c.className='cap';c.style.width=n.w+'px';c.style.boxSizing='border-box';c.textContent=n.cap;d.appendChild(c);document.getElementById('ins').appendChild(d);d.style.display='block';if(c.offsetHeight>60)c.style.lineHeight='1.3';d.style.display='';ins.push(d)});
+ const bk=document.getElementById('bokeh');
+ for(let i=0;i<7;i++){const d=document.createElement('div');d.className='bk';const r=150+rnd(i+3)*170;d.style.width=d.style.height=r+'px';
+  d.style.background=i%3==1?'radial-gradient(circle,#b5452a 0 55%,#7a2a18 72%,rgba(0,0,0,0) 76%)':'radial-gradient(circle,#e9dcba 0 55%,#cdbb90 72%,rgba(0,0,0,0) 76%)';bk.appendChild(d);bks.push(d)}
+}
+function cam(im,f,to,p){const w=im.naturalWidth,h=im.naturalHeight,z=lerp(f[2],to[2],p),s=Math.max(W/w,H/h)*z,fx=lerp(f[0],to[0],p),fy=lerp(f[1],to[1],p);
+ let x=W/2-fx*w*s,y=H/2-fy*h*s;x=clamp(x,W-w*s,0);y=clamp(y,H-h*s,0);im.style.transform=`translate(${x.toFixed(2)}px,${y.toFixed(2)}px) scale(${s.toFixed(5)})`}
+function show(el,o){if(o<=0){el.style.display='none'}else{el.style.display='block';el.style.opacity=o}}
+window.render=t=>{
+ E.SH.forEach((s,i)=>{const [d,im]=shots[i];const on=t>=s.a-X/2&&t<s.b+X/2;d.style.display=on?'block':'none';if(!on)return;
+  d.style.opacity=i==0?1:seg(t,s.a-X/2,s.a+X/2);
+  if(im){cam(im,s.f,s.t,seg(t,s.a-X/2,s.b+X/2)*TRAVEL);
+   let fl=GR[s.k];
+   if(!fl){const fk=1+.025*noise(t*1.7+i*9);fl=`saturate(.92) contrast(1.04) brightness(${(.9*fk).toFixed(3)})`;
+    if(s.g!=null){const g=io(seg(t,s.g-.3,s.g+2.2));if(g>0)fl=`grayscale(${g.toFixed(3)}) sepia(${g.toFixed(3)}) hue-rotate(${(62*g).toFixed(1)}deg) saturate(${(1+1.3*g).toFixed(2)}) brightness(${(.9+.25*g).toFixed(2)})`}}
+   im.style.filter=fl}});
+ E.TITLES.forEach((l,i)=>show(titles[i],.9*fade(t,l.a,l.b,1.4,1.4)));
+ E.LAB.forEach((l,i)=>show(labs[i],.86*fade(t,l.a,l.b,1.2,1.2)));
+ E.INS.forEach((n,i)=>show(ins[i],fade(t,n.a,n.b,1.1,1.1)));
+ let dm=0;
+ E.CARDS.forEach((c,i)=>{const [d,p,L]=cards[i],o=fade(t,c.a,c.b,.9,.9);dm=Math.max(dm,o);show(d,o);
+  if(p&&o>0)p.style.strokeDashoffset=L*(1-io(seg(t,c.u,c.u+.7)))});
+ document.getElementById('dim').style.opacity=.42*dm;
+ let bo=0;E.BOK.forEach(b=>{bo=Math.max(bo,fade(t,b[0],b[1],1.3,1.3))});const be=document.getElementById('bokeh');be.style.opacity=bo;be.style.display=bo>0?'block':'none';
+ if(bo>0)bks.forEach((d,i)=>{const x=260+rnd(i*7+1)*1300+60*noise(t*.07+i*5),y=300+rnd(i*5+2)*420+40*noise(t*.06+i*11);
+  d.style.left=x+'px';d.style.top=y+'px';d.style.opacity=clamp(.5+.5*noise(t*.16+i*3.1))});
+};
+window.ready=(async()=>{
+ const names=[...new Set(E.SH.map(s=>s.img).concat(E.INS.map(n=>n.img)).filter(Boolean))];
+ await Promise.all(names.map(n=>new Promise(r=>{const i=new Image();i.onload=i.onerror=()=>r();i.src='assets/'+n;IMG[n]=i;document.getElementById('pre').appendChild(i)})));
+ await Promise.all(Object.values(IMG).map(i=>i.decode?i.decode().catch(()=>{}):0));
+ await document.fonts.load('41px Elite');await document.fonts.ready;
+ setup();window.render(0);return true})();
+</script>

@@ -1,0 +1,26 @@
+<!doctype html><meta charset=utf-8>
+<style>
+@font-face{font-family:Elite;src:url(../../kit/fonts/SpecialElite-Regular.ttf)}
+@font-face{font-family:Anton;src:url(../../kit/fonts/Anton-Regular.ttf)}
+html,body{margin:0;width:1280px;height:720px;overflow:hidden;background:#000}
+#bg{position:absolute;inset:0;background-size:cover;filter:saturate(.95) contrast(1.12) brightness(1.08)}
+#vig{position:absolute;inset:0;background:radial-gradient(ellipse 80% 85% at var(--vx,60%) 50%,rgba(0,0,0,0) 35%,rgba(0,0,0,.6) 75%,rgba(0,0,0,.92) 100%)}
+#t{position:absolute;font:118px/0.98 Anton;color:#efe6d0;letter-spacing:.01em;text-transform:uppercase;text-shadow:0 6px 28px rgba(0,0,0,.95)}
+#t u{text-decoration:none;position:relative}
+#t u:after{content:"";position:absolute;left:-6px;right:-10px;bottom:-4px;height:9px;background:#b3271f;border-radius:6px;transform:rotate(-1.2deg)}
+#k{position:absolute;font:34px Elite;color:#d9d1bb;letter-spacing:.06em;text-shadow:0 2px 12px #000}
+#ins{position:absolute;background:#e6dfcb;padding:10px 10px 0;box-shadow:0 18px 50px rgba(0,0,0,.85);transform:rotate(3deg)}
+#ins img{display:block;filter:grayscale(1) sepia(.3) contrast(1.05) brightness(.9);object-fit:cover}
+#ins div{font:15px Elite;color:#2a2620;padding:8px 2px 9px;text-transform:uppercase}
+</style>
+<div id=bg></div><div id=vig></div><div id=t></div><div id=k></div>
+<script>
+const q=new URLSearchParams(location.search);
+document.getElementById('bg').style.backgroundImage=`url(../assets/${q.get('img')})`;
+document.getElementById('bg').style.backgroundPosition=q.get('pos')||'center';
+document.getElementById('bg').style.backgroundSize=q.get('size')||'cover';
+document.documentElement.style.setProperty('--vx',q.get('vx')||'60%');
+const t=document.getElementById('t');t.innerHTML=q.get('text');t.style.cssText+=q.get('tcss')||'left:60px;top:70px';
+const k=document.getElementById('k');k.textContent=q.get('kick')||'';k.style.cssText+=q.get('kcss')||'left:64px;bottom:50px';
+if(q.get('ins')){const d=document.createElement('div');d.id='ins';d.innerHTML=`<img src="../assets/${q.get('ins')}" style="width:${q.get('iw')}px;height:${q.get('ih')}px"><div>${q.get('icap')}</div>`;d.style.cssText+=q.get('icss');document.body.appendChild(d)}
+</script>
