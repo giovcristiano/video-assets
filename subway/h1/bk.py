@@ -108,6 +108,23 @@ def auto_snd(els, mp=None):
                 o += [(snd_, _ref(i['at'])) for i in e.get(key, []) if isinstance(i, dict) and i.get('at') is not None and not (isinstance(i['at'], (int, float)) and i['at'] > 900)]
             if k == 'sd_talk' and e.get('text'): o.append(('type', _shift(at, .25), e.get('type', 2.4), 14))
             if e.get('done') is not None: o.append(('shimmer', _ref(e['done'])))
+        elif k.startswith('ss_'):
+            # the Subway Surfers devices: a click when one appears, a roll and a landing for every count, typing for flaps and stamps, ticks for rows
+            o.append(('ui', _ref(at)))
+            if k == 'ss_score' and e.get('to') is not None: ra = _shift(at, .35); d = e.get('dur', 1.6); o += [('roll', _ref(ra), _end(ra, d)), ('land', _shift(ra, d))]
+            if k == 'ss_score' and e.get('to') is None: o.append(('land', _shift(at, .3)))
+            if k == 'ss_board': o += [('type', _ref(r['at']), .6, 8) for r in e.get('rows', []) if r.get('at') is not None]
+            if k == 'ss_line': o += [('whoosh1', _ref(q['at'])) for q in e.get('stops', [])[1:] if q.get('at') is not None] + [('tick', _ref(e['stops'][0]['at']))] if e.get('stops') and e['stops'][0].get('at') is not None else []
+            if k == 'ss_tag': o.append(('type', _shift(at, .15), e.get('dur', 1.3), 6))
+            if k in ('ss_store', 'ss_chart', 'ss_power', 'ss_ticket'): o += [('tick', _ref(r['at'])) for r in e.get('rows', []) if r.get('at') is not None]
+            if k == 'ss_store' and e.get('badge'): o.append(('land', _ref(e.get('badgeAt', _shift(at, .9)))))
+            if k == 'ss_store' and e.get('big'): o.append(('land', _ref(e.get('bigAt', _shift(at, 1.5)))))
+            if k == 'ss_lanes': o += [('whoosh1', _ref(q['at'])) for q in e.get('swipes', []) if q.get('at') is not None] + [('whoosh1', _ref(q['at'])) for q in e.get('trains', []) if q.get('at') is not None]
+            if k == 'ss_coins': o += [('roll', _shift(at, .1), _end(at, 1.0)), ('land', _ref(e.get('splitAt', _shift(at, 1.2))))]
+            if k == 'ss_ticket' and e.get('stamp'): o.append(('stamp', _ref(e.get('stampAt', _shift(at, 1.4)))))
+            if k == 'ss_toast': o += [('shimmer', _shift(at, .1)), ('land', _shift(at, .45))]
+            if k == 'ss_post': o += [('paper', _shift(at, -.2))] + ([('stamp', _shift(at, .9))] if e.get('stamp') else [])
+            if k == 'ss_split' and e.get('likes') is not None: o.append(('pop', _ref(e.get('likesAt', _shift(at, 1.2)))))
     if mp:
         o += [('ui', _ref(p['at'])) for p in mp.get('pins', []) if not p.get('quiet')] + [('whoosh1', _ref(r['at'])) for r in mp.get('routes', []) if not r.get('quiet')]   # quiet: already on screen from the scene before
     return o
@@ -117,7 +134,7 @@ def B(name, vo, els=(), cues=None, map=None, cam=None, flat=None, snd=(), bg=Non
         if v is not None: props[k] = v
     return S(name, vo, cues=cues, comp='t', props=props, snd=auto_snd(els, map) + list(snd), **kw)
 def CH(n, title, q, hold=7.0, **kw):
-    return S(f'part{n}', hold=hold, enter='fade', post=.4, comp='fn_chapter', props={'n': n, 'title': title, 'q': q, **kw})
+    return S(f'part{n}', hold=hold, enter='fade', post=.4, comp='ss_chapter', props={'n': n, 'title': title, 'q': q, **kw})
 def shots_json():
     from PIL import Image
     import numpy as np

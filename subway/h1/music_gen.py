@@ -2,11 +2,11 @@
 import requests, os, json
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__))); OUT = f'{ROOT}/music/raw'; os.makedirs(OUT, exist_ok=True)
 BEDS = {
- 'fn_tense': 'Instrumental documentary underscore, slow dark tension: low synth drone, distant metallic clanks, sparse muted piano notes, ticking clock texture, 70 bpm, no melody hook, no vocals, leaves room for narration',
- 'fn_box':   'Instrumental eerie lullaby underscore: a slightly detuned toy music box playing an original simple waltz, soft tape hiss, warm low pad underneath, unsettling but gentle, no vocals, documentary bed',
- 'fn_soft':  'Instrumental melancholic documentary underscore: solo felt piano with soft strings, reflective and hopeful, slow, intimate, no percussion, no vocals, leaves room for narration',
- 'fn_rise':  'Instrumental documentary underscore, building momentum: pulsing analog synth arpeggio, steady kick, rising strings, optimistic and driving, 100 bpm, no vocals, leaves room for narration',
- 'fn_drone': 'Instrumental horror documentary bed: deep sub drone, fluorescent light hum, faint electrical buzz, slow heartbeat-like low pulse, very sparse, no melody, no vocals',
+ 'ss_run':   'Instrumental upbeat documentary underscore with an urban street feel: laid-back hip-hop drum groove, warm bass, playful plucked synth and light vinyl texture, 95 bpm, optimistic and energetic, no vocals, no lead melody hook, leaves room for narration',
+ 'ss_soft':  'Instrumental warm reflective documentary underscore: soft electric piano, gentle lo-fi beat brushed lightly, mellow bass, hopeful and nostalgic, slow, no vocals, leaves room for narration',
+ 'ss_tense': 'Instrumental documentary underscore with quiet tension: muted pulsing synth bass, ticking hi-hats, low strings, minor key, restrained, building curiosity, no vocals, leaves room for narration',
+ 'ss_rise':  'Instrumental documentary underscore building momentum: bright funky guitar chops, punchy drums, rising synth pads, celebratory and driving, 105 bpm, no vocals, leaves room for narration',
+ 'ss_city':  'Instrumental modern city documentary bed: airy synth chords, deep soft kick, shimmering arpeggio, smooth and confident, night-time city mood, 90 bpm, no vocals, leaves room for narration',
 }
 for k, prompt in BEDS.items():
     f = f'{OUT}/{k}.mp3'

@@ -1,4 +1,4 @@
-// Stardew Valley film: Pixelify Sans (SIL OFL) for everything drawn as the game (sd.jsx; the game's own face is not used); Montserrat for the plain
-// editorial layouts (photo labels, captures), white type, one warm gold accent.
-export const TH = {font: 'Montserrat', numFont: 'Montserrat', mono: 'IBM Plex Mono', pix: 'Pixelify Sans', headW: 800, labW: 700, numW: 800, track: 0, numTrack: -.02, text: '#f5f6f7', sub: '#b6bac2', dim: '#7c818b', accent: '#ffd23a', red: '#ff4d4d', green: '#6fe06a',
-  hl: 'rgba(255,214,64,.62)', hlDark: 'rgba(255,216,77,.4)', card: '#191b20', chapUp: false, chapS: 150, chapW: 800};
+// Subway Surfers film: Nunito (rounded, SIL OFL) for labels and captions, Lilita One for the chunky game-style numbers and titles (ss.jsx); SYBO's own fonts are not used.
+// White type, the game's sunny yellow as the one accent.
+export const TH = {font: 'Nunito', numFont: 'Lilita One', mono: 'IBM Plex Mono', pix: 'Lilita One', headW: 900, labW: 800, numW: 400, track: 0, numTrack: 0, text: '#f7f8fb', sub: '#c3c8d4', dim: '#8a90a0', accent: '#ffd21e', red: '#ff4d5e', green: '#5ee05a',
+  hl: 'rgba(255,210,30,.6)', hlDark: 'rgba(255,214,64,.4)', card: '#18142a', chapUp: false, chapS: 150, chapW: 900};
