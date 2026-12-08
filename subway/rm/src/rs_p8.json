@@ -18,7 +18,8 @@
      "2022 to 2025",
      "2022 to 2023",
      "2024 to 2026"
-    ]
+    ],
+    "photo": "c_copenhagen_skyline_1"
    },
    "start": 0.0,
    "dur": 7.9,
@@ -57,7 +58,18 @@
      }
     ],
     "seed": 100,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_skyline_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 7.9,
    "dur": 16.94,
@@ -140,7 +152,18 @@
      }
     ],
     "seed": 101,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_skyline_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 24.84,
    "dur": 14.02,
@@ -187,15 +210,41 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "src": "run",
+      "frm": 18.4,
+      "at": 0.0,
+      "len": 4.25,
+      "b": 0.315,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 36.3,
+      "at": 4.2,
+      "len": 3.65,
+      "b": 0.315,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 54.3,
+      "at": 7.8,
+      "len": 1.29,
+      "b": 0.315,
+      "blur": 12
+     },
+     {
       "k": "ss_score",
-      "label": "Players a month",
+      "label": "More than this many players a month",
       "to": 150000000,
       "at": [
        "o",
        -0.8
       ],
       "dur": 1.6,
-      "unit": "+",
       "sub": "and more than three billion downloads",
       "subAt": [
        "t",
@@ -241,17 +290,32 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_copenhagen_nyhavn_1",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 7.0600000000000005,
+      "len": 3.73,
       "zoom": [
        1.0,
        1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_slotsholmen_copenhagen_0",
+      "at": 3.33,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.73,
+      "zoom": [
+       1.04,
+       1.0
       ]
      }
     ],
@@ -272,6 +336,10 @@
     [
      "paper",
      47.9
+    ],
+    [
+     "paper",
+     51.03
     ]
    ]
   },
@@ -325,7 +393,18 @@
      }
     ],
     "seed": 104,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_skyline_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 54.56,
    "dur": 18.7,
@@ -382,8 +461,8 @@
       "k": "fn_card",
       "src": "a_1526309639_06",
       "at": 0.0,
-      "w": 552,
-      "h": 414,
+      "w": 1100,
+      "h": 825,
       "len": 3.8933333333333335,
       "label": "Subway Surfers Tag",
       "sub": "Apple Arcade"
@@ -392,40 +471,40 @@
       "k": "fn_card",
       "src": "a_1526309639_07",
       "at": 1.89,
-      "w": 552,
-      "h": 414,
+      "w": 1100,
+      "h": 825,
       "len": 3.8933333333333335
      },
      {
       "k": "fn_card",
       "src": "a_1526309639_08",
       "at": 3.79,
-      "w": 552,
-      "h": 414,
+      "w": 1100,
+      "h": 825,
       "len": 3.8933333333333335
      },
      {
       "k": "fn_card",
       "src": "a_1526309639_09",
       "at": 5.68,
-      "w": 552,
-      "h": 414,
+      "w": 1100,
+      "h": 825,
       "len": 3.8933333333333335
      },
      {
       "k": "fn_card",
       "src": "a_1526309639_10",
       "at": 7.57,
-      "w": 552,
-      "h": 414,
+      "w": 1100,
+      "h": 825,
       "len": 3.8933333333333335
      },
      {
       "k": "fn_card",
       "src": "a_1526309639_11",
       "at": 9.47,
-      "w": 552,
-      "h": 414,
+      "w": 1100,
+      "h": 825,
       "len": 3.8933333333333335
      }
     ],
@@ -477,6 +556,42 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 59.6,
+      "at": 0.0,
+      "len": 3.65,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 85.3,
+      "at": 3.6,
+      "len": 2.65,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 102.1,
+      "at": 6.2,
+      "len": 3.85,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 122.4,
+      "at": 10.0,
+      "len": 2.81,
+      "b": 0.27,
+      "blur": 12
+     },
      {
       "k": "ss_board",
       "title": "2023",
@@ -561,7 +676,18 @@
      }
     ],
     "seed": 107,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_smartphone_game_playing_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 97.38,
    "dur": 11.68,
@@ -634,7 +760,18 @@
      }
     ],
     "seed": 108,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_nyhavn_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 109.06,
    "dur": 17.62,
@@ -719,7 +856,18 @@
      }
     ],
     "seed": 109,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_aarhus_harbour_skyline_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 126.68,
    "dur": 22.02,
@@ -772,6 +920,51 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 129.3,
+      "at": 0.0,
+      "len": 3.55,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 135.0,
+      "at": 3.5,
+      "len": 2.55,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 5.9,
+      "at": 6.0,
+      "len": 3.95,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 18.4,
+      "at": 9.9,
+      "len": 4.25,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 36.3,
+      "at": 14.1,
+      "len": 2.09,
+      "b": 0.27,
+      "blur": 12
+     },
      {
       "k": "ss_coins",
       "label": "Ten years after the hit",

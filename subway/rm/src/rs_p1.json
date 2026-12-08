@@ -21,7 +21,18 @@
      }
     ],
     "seed": 1,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_graffiti_train_0",
+     "cap": "",
+     "b": 0.45,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 0.0,
    "dur": 14.52,
@@ -83,7 +94,18 @@
      }
     ],
     "seed": 2,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_hamburg_hauptbahnhof_0",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 14.52,
    "dur": 6.68,
@@ -121,7 +143,37 @@
    "name": "co_nobody",
    "comp": "t",
    "props": {
-    "els": [],
+    "els": [
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 5.9,
+      "at": 0.0,
+      "len": 3.95
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 18.4,
+      "at": 3.9,
+      "len": 1.83
+     },
+     {
+      "k": "zphoto",
+      "src": "c_aarhus_harbour_skyline_0",
+      "at": 5.68,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 6.08,
+      "zoom": [
+       1.04,
+       1.0
+      ]
+     }
+    ],
     "seed": 3,
     "flat": true
    },
@@ -138,13 +190,36 @@
     "co04",
     "co04b"
    ],
-   "snd": []
+   "snd": [
+    [
+     "paper",
+     26.68
+    ]
+   ]
   },
   {
    "name": "co_million",
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 36.3,
+      "at": 0.0,
+      "len": 3.65,
+      "b": 0.315,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 54.3,
+      "at": 3.6,
+      "len": 3.09,
+      "b": 0.315,
+      "blur": 12
+     },
      {
       "k": "ss_score",
       "label": "Downloads",
@@ -197,6 +272,42 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 59.6,
+      "at": 0.0,
+      "len": 3.65,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 85.3,
+      "at": 3.6,
+      "len": 2.65,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 102.1,
+      "at": 6.2,
+      "len": 3.85,
+      "b": 0.27,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 122.4,
+      "at": 10.0,
+      "len": 1.3,
+      "b": 0.27,
+      "blur": 12
+     },
      {
       "k": "ss_chart",
       "title": "Most downloaded mobile game, 2010s",
@@ -259,7 +370,18 @@
      }
     ],
     "seed": 6,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_smartphone_game_playing_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 50.447,
    "dur": 7.386,
@@ -285,6 +407,24 @@
    "comp": "t",
    "props": {
     "els": [
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 129.3,
+      "at": 0.0,
+      "len": 3.55,
+      "b": 0.315,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 135.0,
+      "at": 3.5,
+      "len": 2.5,
+      "b": 0.315,
+      "blur": 12
+     },
      {
       "k": "ss_score",
       "label": "Installed",
@@ -335,10 +475,25 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 9.96,
+      "len": 5.180000000000001,
       "zoom": [
        1.0,
        1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_the_animation_workshop_viborg_0",
+      "at": 4.78,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.180000000000001,
+      "zoom": [
+       1.04,
+       1.0
       ]
      }
     ],
@@ -362,6 +517,10 @@
     [
      "paper",
      63.78
+    ],
+    [
+     "paper",
+     68.36
     ]
    ]
   },
@@ -382,7 +541,8 @@
      "2022 to 2025",
      "2022 to 2023",
      "2024 to 2026"
-    ]
+    ],
+    "photo": "c_viborg_denmark_cathedral_0"
    },
    "start": 73.34,
    "dur": 7.9,
@@ -398,7 +558,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_viborg_denmark_cathedral_0",
       "at": 0.0,
       "credit": "",
       "label": "Viborg",
@@ -407,11 +567,19 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 11.56,
+      "len": 5.98,
       "zoom": [
        1.0,
        1.04
       ]
+     },
+     {
+      "k": "fn_card",
+      "src": "c_viborg_denmark_cathedral_1",
+      "at": 5.58,
+      "w": 1920,
+      "h": 2223,
+      "len": 7.58
      }
     ],
     "seed": 9,
@@ -431,6 +599,10 @@
     [
      "paper",
      81.24
+    ],
+    [
+     "paper",
+     86.62
     ]
    ]
   },
@@ -441,7 +613,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_the_animation_workshop_viborg_0",
       "at": 0.0,
       "credit": "",
       "label": "The Animation Workshop",
@@ -450,11 +622,19 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 15.320000000000002,
+      "len": 7.860000000000001,
       "zoom": [
        1.0,
        1.04
       ]
+     },
+     {
+      "k": "fn_card",
+      "src": "c_viborg_denmark_cathedral_1",
+      "at": 7.46,
+      "w": 1920,
+      "h": 2223,
+      "len": 9.46
      }
     ],
     "seed": 10,
@@ -477,6 +657,10 @@
     [
      "paper",
      92.4
+    ],
+    [
+     "paper",
+     99.66
     ]
    ]
   },
@@ -515,7 +699,18 @@
      }
     ],
     "seed": 11,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_the_animation_workshop_viborg_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 107.32,
    "dur": 13.22,
@@ -573,7 +768,18 @@
      }
     ],
     "seed": 12,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_new_york_city_subway_graffiti_1970s_0",
+     "cap": "",
+     "b": 0.4,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 120.54,
    "dur": 13.9,
@@ -610,17 +816,32 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_graffiti_subway_car_0",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 10.3,
+      "len": 5.3500000000000005,
       "zoom": [
        1.0,
        1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_spray_paint_cans_1",
+      "at": 4.95,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.3500000000000005,
+      "zoom": [
+       1.04,
+       1.0
       ]
      }
     ],
@@ -641,6 +862,10 @@
     [
      "paper",
      134.44
+    ],
+    [
+     "paper",
+     139.19
     ]
    ]
   },
@@ -687,7 +912,18 @@
      }
     ],
     "seed": 14,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_metro_train_0",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 144.34,
    "dur": 14.26,
@@ -774,7 +1010,18 @@
      }
     ],
     "seed": 15,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_nyhavn_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 158.6,
    "dur": 11.4,
@@ -819,17 +1066,32 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_graffiti_train_1",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 10.06,
+      "len": 5.23,
       "zoom": [
        1.0,
        1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_graffiti_train_2",
+      "at": 4.83,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 5.23,
+      "zoom": [
+       1.04,
+       1.0
       ]
      }
     ],
@@ -850,6 +1112,10 @@
     [
      "paper",
      170.0
+    ],
+    [
+     "paper",
+     174.63
     ]
    ]
   },
@@ -874,7 +1140,18 @@
      }
     ],
     "seed": 17,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_hamburg_hauptbahnhof_1",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 179.66,
    "dur": 13.36,
@@ -912,7 +1189,44 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "src": "run",
+      "frm": 5.9,
+      "at": 0.0,
+      "len": 3.95,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 18.4,
+      "at": 3.9,
+      "len": 4.25,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 36.3,
+      "at": 8.1,
+      "len": 3.65,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 54.3,
+      "at": 11.7,
+      "len": 3.21,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
       "k": "ss_lanes",
+      "plain": true,
       "title": "What if you could be the kid?",
       "at": [
        "w",
@@ -941,22 +1255,6 @@
         "at": [
          "a",
          1.2
-        ]
-       }
-      ],
-      "trains": [
-       {
-        "lane": 0,
-        "at": [
-         "a",
-         0.3
-        ]
-       },
-       {
-        "lane": 2,
-        "at": [
-         "a",
-         2.2
         ]
        }
       ]
@@ -997,14 +1295,6 @@
     [
      "whoosh1",
      203.62
-    ],
-    [
-     "whoosh1",
-     202.72
-    ],
-    [
-     "whoosh1",
-     204.62
     ]
    ]
   },
@@ -1038,7 +1328,18 @@
      }
     ],
     "seed": 19,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_skyline_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 207.88,
    "dur": 17.967,
@@ -1093,7 +1394,18 @@
      }
     ],
     "seed": 20,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_holb_k_harbour_0",
+     "cap": "",
+     "b": 0.4,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 225.847,
    "dur": 13.433,
@@ -1155,7 +1467,18 @@
      }
     ],
     "seed": 21,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_holb_k_town_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 239.28,
    "dur": 13.3,
@@ -1210,7 +1533,18 @@
      }
     ],
     "seed": 22,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_holb_k_harbour_1",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 252.58,
    "dur": 14.66,
@@ -1258,7 +1592,18 @@
      }
     ],
     "seed": 23,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_holb_k_harbour_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 267.24,
    "dur": 12.82,

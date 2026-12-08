@@ -18,7 +18,8 @@
      "2022 to 2025",
      "2022 to 2023",
      "2024 to 2026"
-    ]
+    ],
+    "photo": "c_aarhus_harbour_skyline_0"
    },
    "start": 0.0,
    "dur": 7.9,
@@ -34,7 +35,7 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_aarhus_harbour_skyline_0",
       "at": 0.0,
       "credit": "",
       "label": "Aarhus",
@@ -43,10 +44,25 @@
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 8.0,
+      "len": 4.2,
       "zoom": [
        1.0,
        1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_aarhus_latin_quarter_0",
+      "at": 3.8,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.2,
+      "zoom": [
+       1.04,
+       1.0
       ]
      }
     ],
@@ -67,6 +83,10 @@
     [
      "paper",
      7.9
+    ],
+    [
+     "paper",
+     11.5
     ]
    ]
   },
@@ -108,7 +128,18 @@
      }
     ],
     "seed": 25,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_aarhus_latin_quarter_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 15.5,
    "dur": 17.3,
@@ -152,17 +183,32 @@
     "els": [
      {
       "k": "zphoto",
-      "src": "w_gplay_13",
+      "src": "c_smartphone_game_playing_0",
       "at": 0.0,
       "credit": "",
       "b": 1.0,
       "sat": 1.0,
       "vig": 0.22,
       "fade": 0.3,
-      "len": 9.14,
+      "len": 4.7700000000000005,
       "zoom": [
        1.0,
        1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_smartphone_game_playing_0",
+      "at": 4.37,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 4.7700000000000005,
+      "zoom": [
+       1.04,
+       1.0
       ]
      }
     ],
@@ -183,6 +229,10 @@
     [
      "paper",
      32.8
+    ],
+    [
+     "paper",
+     36.97
     ]
    ]
   },
@@ -216,7 +266,18 @@
      }
     ],
     "seed": 27,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_aarhus_harbour_skyline_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 41.54,
    "dur": 12.4,
@@ -302,7 +363,18 @@
      }
     ],
     "seed": 28,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_aarhus_latin_quarter_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 53.94,
    "dur": 20.44,
@@ -379,7 +451,18 @@
      }
     ],
     "seed": 29,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_aarhus_harbour_skyline_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 74.38,
    "dur": 8.64,
@@ -425,7 +508,18 @@
      }
     ],
     "seed": 30,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_iphone_4s_0",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 83.02,
    "dur": 8.4,
@@ -456,22 +550,55 @@
    "props": {
     "els": [
      {
-      "k": "ss_store",
-      "icon": null,
+      "k": "ss_ticket",
+      "top": "Kiloo, 2011",
       "title": "Frisbee Forever",
-      "dev": "Kiloo, 2011",
-      "price": "FREE",
-      "shot": null,
-      "big": "Free + polish",
-      "bigAt": [
-       "k",
-       1.2
+      "rows": [
+       {
+        "k": "Price",
+        "v": "free",
+        "at": [
+         "f",
+         1.0
+        ]
+       },
+       {
+        "k": "Play",
+        "v": "tilt the phone, steer the disc",
+        "at": [
+         "w",
+         -2.4
+        ]
+       },
+       {
+        "k": "Lesson",
+        "v": "free + polish reaches more people",
+        "at": [
+         "k",
+         -0.15
+        ]
+       }
       ],
-      "bigSub": "reached far more people\nthan a paid game"
+      "stamp": "IT DID WELL",
+      "stampAt": [
+       "w",
+       -0.15
+      ]
      }
     ],
     "seed": 31,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_smartphone_game_playing_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 91.42,
    "dur": 24.1,
@@ -499,8 +626,20 @@
      91.42
     ],
     [
-     "land",
-     108.82
+     "tick",
+     94.96
+    ],
+    [
+     "tick",
+     103.6
+    ],
+    [
+     "tick",
+     107.47
+    ],
+    [
+     "stamp",
+     105.85
     ]
    ]
   },
@@ -539,7 +678,18 @@
      }
     ],
     "seed": 32,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_graffiti_train_0",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 115.52,
    "dur": 12.82,
@@ -611,7 +761,18 @@
      }
     ],
     "seed": 33,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_iphone_4s_1",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 128.34,
    "dur": 17.38,
@@ -655,7 +816,53 @@
    "props": {
     "els": [
      {
+      "k": "zvid",
+      "src": "run",
+      "frm": 59.6,
+      "at": 0.0,
+      "len": 3.65,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 85.3,
+      "at": 3.6,
+      "len": 2.65,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 102.1,
+      "at": 6.2,
+      "len": 3.85,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 122.4,
+      "at": 10.0,
+      "len": 4.65,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
+      "k": "zvid",
+      "src": "run",
+      "frm": 129.3,
+      "at": 14.6,
+      "len": 1.31,
+      "b": 0.49500000000000005,
+      "blur": 12
+     },
+     {
       "k": "ss_lanes",
+      "plain": true,
       "title": "The endless runner",
       "at": [
        "t",
@@ -692,22 +899,6 @@
         "at": [
          "n",
          -0.15
-        ]
-       }
-      ],
-      "trains": [
-       {
-        "lane": 1,
-        "at": [
-         "e",
-         -0.15
-        ]
-       },
-       {
-        "lane": 0,
-        "at": [
-         "n",
-         1
         ]
        }
       ]
@@ -753,14 +944,6 @@
     [
      "whoosh1",
      155.73
-    ],
-    [
-     "whoosh1",
-     154.25
-    ],
-    [
-     "whoosh1",
-     156.88
     ]
    ]
   },
@@ -801,7 +984,18 @@
      }
     ],
     "seed": 35,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_metro_train_1",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 161.58,
    "dur": 14.22,
@@ -859,7 +1053,18 @@
      }
     ],
     "seed": 36,
-    "flat": true
+    "flat": true,
+    "bg": {
+     "src": "c_copenhagen_central_station_0",
+     "cap": "",
+     "b": 0.35,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12
+    }
    },
    "start": 175.8,
    "dur": 5.16,

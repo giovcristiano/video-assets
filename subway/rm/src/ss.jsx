@@ -44,7 +44,7 @@ const SsBoard = ({t, c, at, title = 'Departures', rows = []}) => { const a = A(c
   return <AbsoluteFill style={{opacity: clamp(k * 1.5)}}><Panel x={(1920 - W) / 2} y={(1080 - H) / 2 + (1 - k) * 40} w={W} h={H} c={'#0b0f1d'} r={26}>
     <div style={{height: 120, borderRadius: '20px 20px 0 0', background: SC.yellow, display: 'flex', alignItems: 'center', padding: '0 44px', borderBottom: `6px solid ${SC.ink}`}}>
       <Tx s={64} f={LIL} w={400} c={SC.ink}>{title}</Tx></div>
-    {rows.map((r, i) => { const ra = A(c, r.at, a + .3 + i * .3); return <div key={i} style={{position: 'absolute', left: 30, right: 30, top: 140 + i * rh, height: rh - 14, borderRadius: 14, background: t >= ra ? '#151b31' : '#10152a', display: 'flex', alignItems: 'center'}}>
+    {rows.map((r, i) => { const ra = A(c, r.at, a + .3 + i * .3); return <div key={i} style={{position: 'absolute', left: 30, right: 30, top: 140 + i * rh, height: rh - 14, borderRadius: 14, background: '#151b31', display: 'flex', alignItems: 'center', opacity: t < ra - .05 ? .25 : 1}}>
       <div style={{width: tw, paddingLeft: 26}}><Tx s={52} f={MONO} w={600} c={SC.yellow}>{flap(r.time || '', t, ra, .35)}</Tx></div>
       <div style={{flex: 1, overflow: 'hidden'}}><Tx s={fit(r.dest, W - tw - 140, 54, .6)} f={MONO} w={600} c={r.c || SC.white}>{flap((r.dest || '').toUpperCase(), t, ra + .1, .55)}</Tx>
         {r.note && <Tx s={30} f={NU} w={700} c={SC.dim} style={{marginTop: 2, ...fin(t, ra + .6, .3)}}>{r.note}</Tx>}</div></div>; })}
@@ -114,17 +114,17 @@ const SsChart = ({t, c, at, title, rows = [], note}) => { const a = A(c, at); if
 const Arrow = ({dir, s = 150}) => { const r = {left: 180, right: 0, up: -90, down: 90}[dir] ?? 0;
   return <div style={{width: s, height: s, borderRadius: s * .28, background: SC.yellow, border: `7px solid ${SC.ink}`, boxShadow: `0 9px 0 ${SC.ink}`, display: 'flex', alignItems: 'center', justifyContent: 'center'}}>
     <svg width={s * .62} height={s * .62} viewBox="0 0 100 100" style={{transform: `rotate(${r}deg)`}}><path d="M15 40 H55 V18 L90 50 L55 82 V60 H15 Z" fill={SC.ink}/></svg></div>; };
-const SsLanes = ({t, c, at, swipes = [], trains = [], speed = 1, title}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .6)); const off = ((t - a) * 900 * speed) % 200;
+const SsLanes = ({t, c, at, swipes = [], trains = [], speed = 1, title, plain}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .6)); const off = ((t - a) * 900 * speed) % 200;
   return <AbsoluteFill style={{opacity: clamp(k * 1.4)}}>
-    <AbsoluteFill style={{background: 'linear-gradient(180deg, #5fc8ff 0%, #9be3ff 38%, #3b3550 38.2%, #2a2540 100%)'}}/>
-    <div style={{position: 'absolute', left: 960 - 900, top: 400, width: 1800, height: 1400, transformOrigin: '50% 0%', transform: 'perspective(900px) rotateX(64deg)'}}>
+    {!plain && <AbsoluteFill style={{background: 'linear-gradient(180deg, #5fc8ff 0%, #9be3ff 38%, #3b3550 38.2%, #2a2540 100%)'}}/>}
+    {!plain && <div style={{position: 'absolute', left: 960 - 900, top: 400, width: 1800, height: 1400, transformOrigin: '50% 0%', transform: 'perspective(900px) rotateX(64deg)'}}>
       <div style={{position: 'absolute', inset: 0, background: '#4a4458'}}/>
       {[0, 1, 2].map(l => <React.Fragment key={l}>
         <div style={{position: 'absolute', left: 150 + l * 520, top: 0, width: 460, height: 1400, background: `repeating-linear-gradient(180deg, #6b5a48 0 40px, transparent 40px 200px)`, backgroundPositionY: off}}/>
         {[0, 1].map(r => <div key={r} style={{position: 'absolute', left: 150 + l * 520 + (r ? 400 : 40), top: 0, width: 20, height: 1400, background: SC.rail, boxShadow: '0 0 0 3px #2b2838'}}/>)}</React.Fragment>)}
       {trains.map((tr, i) => { const ta = A(c, tr.at, a); if (t < ta) return null; const z = lerp(-1300, 1600, seg(t, ta, ta + (tr.d ?? 2.2)));
         return <div key={i} style={{position: 'absolute', left: 150 + tr.lane * 520 + 20, top: 0, width: 420, height: 600, transform: `translateY(${-z + 300}px)`, borderRadius: 30, background: tr.col || '#e8eef8', border: `10px solid ${SC.ink}`, boxShadow: `inset 0 -80px 0 ${tr.col2 || '#ff5a5a'}`}}/>; })}
-    </div>
+    </div>}
     {title && <div style={{position: 'absolute', left: 0, right: 0, top: 70, display: 'flex', justifyContent: 'center', ...rise(t, a + .2, .4)}}><Tx s={62} f={LIL} w={400} style={outl(5, SC.ink, 7)}>{title}</Tx></div>}
     {swipes.map((s, i) => { const sa = A(c, s.at, a + .5 + i); const nx = swipes[i + 1] ? A(c, swipes[i + 1].at, sa + 1.5) : 1e9; if (t < sa || t > nx) return null;
       return <Center key={i} dy={-120}><div style={pop(t, sa)}><Arrow dir={s.dir}/></div>
@@ -202,7 +202,7 @@ const SsPost = ({t, c, at, src, city, top = 'World Tour', stamp, sub, pos}) => {
 export const SSK = {ss_score: SsScore, ss_board: SsBoard, ss_line: SsLine, ss_tag: SsTag, ss_store: SsStore, ss_chart: SsChart, ss_lanes: SsLanes, ss_power: SsPower, ss_split: SsSplit, ss_coins: SsCoins, ss_ticket: SsTicket, ss_toast: SsToast, ss_post: SsPost};
 
 // the chapter card: a platform sign. The line bullet with the chapter number, the station name (the chapter), its years, then the question, over the run blurred behind
-export const SsChapter = ({t, n, title, q, years = [], photo, vid, frm = 0}) => { const k1 = eo5(seg(t, .2, .8)), out = 1 - seg(t, 6.6, 7.2); const qa = 2.6; const qs = typed(q || '', t, qa, Math.min(1.6, (q || '').length * .03));
+export const SsChapter = ({t, n, title, q, years = [], photo, vid, frm = 0}) => { const k1 = eo5(seg(t, .2, .8)), out = 1 - seg(t, 7.3, 7.85); const qa = 2.6; const qs = typed(q || '', t, qa, Math.min(1.6, (q || '').length * .03));
   const cols = [SC.pink, SC.blue, SC.green, SC.orange, SC.yellow, SC.pink, SC.blue, SC.green, SC.orange];
   return <AbsoluteFill style={{background: '#070812'}}>
     {photo && <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', left: -60, top: -60, width: 2040, height: 1200, objectFit: 'cover', filter: 'blur(18px) brightness(.38) saturate(1.1)', opacity: out}}/>}

@@ -3,7 +3,7 @@
 //   node render_par.mjs chunk <comp> <dir> <i> [chunkFrames=600]   -> <dir>/cNN.mp4
 import {bundle} from '@remotion/bundler'; import {renderMedia, selectComposition, openBrowser} from '@remotion/renderer';
 import path from 'path'; import fs from 'fs';
-const B = process.env.BUNDLE || '/dev/shm/tg/fnaf/bundle'; const [cmd, ID, DIR, I, CHS] = process.argv.slice(2); const GL = {gl: process.env.GL || 'swangle'};
+const B = process.env.BUNDLE || '/dev/shm/ss/bundle'; const [cmd, ID, DIR, I, CHS] = process.argv.slice(2); const GL = {gl: process.env.GL || 'swangle'};
 if (cmd === 'bundle') { fs.rmSync(B, {recursive: true, force: true}); await bundle({entryPoint: path.resolve('src/index.jsx'), enableCaching: false, outDir: B}); console.log('bundled'); process.exit(0); }
 const HS_D = '/opt/pw-browsers/chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell'; const HS = process.env.CHROME_HS || (fs.existsSync(HS_D) ? HS_D : undefined);
 const CH = +(CHS || 600), i = +I; fs.mkdirSync(DIR, {recursive: true});
