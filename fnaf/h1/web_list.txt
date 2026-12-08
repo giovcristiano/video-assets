@@ -1,13 +1,5 @@
-# Commons thumbnails (originals get 429)
-get p_tammi.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/Emma_Tammi_by_Gage_Skidmore.jpg/1920px-Emma_Tammi_by_Gage_Skidmore.jpg
-get p_tammiset.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/Emmatammionsetonthefnafmovie.jpg/1920px-Emmatammionsetonthefnafmovie.jpg
-get p_josh.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Josh_Hutcherson_by_Gage_Skidmore.jpg/1920px-Josh_Hutcherson_by_Gage_Skidmore.jpg
-get p_lillard.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/Matthew_Lillard_by_Gage_Skidmore.jpg/1920px-Matthew_Lillard_by_Gage_Skidmore.jpg
-get p_van.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/Five_Nights_at_Freddy%27s_pizza_van_at_EGX_-_October_2023.jpg/1920px-Five_Nights_at_Freddy%27s_pizza_van_at_EGX_-_October_2023.jpg
-get p_drone.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/09/FNAF_2_film_starship_delivery_drone_2025-12-09.jpg/1920px-FNAF_2_film_starship_delivery_drone_2025-12-09.jpg
-get p_cec_stage.jpg https://upload.wikimedia.org/wikipedia/commons/3/3b/Chuck_E._Cheeses_-_stage.jpg
-get p_cec_anim.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Chuck_E._Cheese_Animatronic_%28Chandler%2C_Arizona%29.jpg/1920px-Chuck_E._Cheese_Animatronic_%28Chandler%2C_Arizona%29.jpg
-get p_cec_band.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Munch%27s_Make_Believe_Band_%289719627140%29.jpg/1920px-Munch%27s_Make_Believe_Band_%289719627140%29.jpg
-get p_josh15.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Josh_Hutcherson_SDCC_2015.jpg/1920px-Josh_Hutcherson_SDCC_2015.jpg
-get p_lillard24.jpg https://upload.wikimedia.org/wikipedia/commons/thumb/c/ce/Matthew_Lillard_at_the_2024_Toronto_International_Film_Festival.jpg/1920px-Matthew_Lillard_at_the_2024_Toronto_International_Film_Festival.jpg
-get p_tammi18.jpg https://upload.wikimedia.org/wikipedia/commons/4/4c/Emma_Tammi_2018.jpg
+# Chipper & Sons Lumber Co. (2013) pictures for the opening and chapter 2
+scrape cs_fandom https://freddy-fazbears-pizza.fandom.com/wiki/Chipper_%26_Sons_Lumber_Co. https://static\.wikia\.nocookie\.net/[^"'\s]+?\.(?:png|jpg|jpeg)
+scrape cs_fandom_gal https://freddy-fazbears-pizza.fandom.com/wiki/Chipper_%26_Sons_Lumber_Co./Gallery https://static\.wikia\.nocookie\.net/[^"'\s]+?\.(?:png|jpg|jpeg)
+scrape cs_indiedb https://www.indiedb.com/games/chipper-sons-lumber-co/images https://media\.indiedb\.com/(?:cache/)?images/games/[^"'\s]+?\.(?:jpg|png)
+scrape cs_moby https://www.mobygames.com/game/220781/chipper-sons-lumber-co/screenshots/ https://cdn\.mobygames\.com/screenshots/[^"'\s]+?\.(?:jpg|png|webp)
