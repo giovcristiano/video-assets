@@ -169,13 +169,13 @@ const SsCoins = ({t, c, at, left = 'Kiloo', right = 'SYBO', splitAt, label, pct 
   </AbsoluteFill>; };
 
 // ss_ticket: a metro ticket printed for one moment of the story
-const SsTicket = ({t, c, at, top, title, rows = [], stamp, stampAt, col = SC.blue}) => { const a = A(c, at); if (t < a) return null; const k = eo5(seg(t, a, a + .5)); const W = 1340, H = 300 + rows.length * 84; const sa = A(c, stampAt, a + 1.4);
+const SsTicket = ({t, c, at, top, title, rows = [], stamp, stampAt, col = SC.blue}) => { const a = A(c, at); if (t < a) return null; const kw = rows.some(r => r.k) ? Math.min(560, Math.max(200, Math.max(...rows.map(r => (r.k || '').length)) * 21 + 30)) : 0; const k = eo5(seg(t, a, a + .5)); const W = 1340, H = 300 + rows.length * 84; const sa = A(c, stampAt, a + 1.4);
   return <AbsoluteFill style={{opacity: clamp(k * 1.5)}}><div style={{position: 'absolute', left: (1920 - W) / 2, top: (1080 - H) / 2 + (1 - k) * 50, width: W, height: H, borderRadius: 30, background: '#fbf7ec', boxShadow: '0 40px 100px rgba(0,0,0,.6)', overflow: 'hidden'}}>
     <div style={{height: 120, background: col, display: 'flex', alignItems: 'center', justifyContent: 'space-between', padding: '0 50px'}}><Tx s={fit(top, W - 300, 52, .55)} f={LIL} w={400} style={outl(3, SC.ink, 4)}>{top}</Tx><Tx s={40} f={LIL} w={400} c={SC.ink}>{'● ● ●'}</Tx></div>
     <div style={{position: 'absolute', left: 0, right: 0, top: 120, height: 0, borderTop: '6px dashed rgba(0,0,0,.18)'}}/>
     <div style={{padding: '34px 50px 0'}}><Tx s={fit(title, W - 120, 70, .56)} c={SC.ink} w={900}>{title}</Tx>
       {rows.map((r, i) => { const ra = A(c, r.at, a + .6 + i * .35); return <div key={i} style={{display: 'flex', gap: 30, marginTop: 20, ...rise(t, ra, .35, 14)}}>
-        <Tx s={36} c={'#7a7466'} w={800} style={{width: 300}}>{r.k}</Tx><Tx s={fit(r.v, W - 460, 42, .55)} c={SC.ink} w={900}>{r.v}</Tx></div>; })}</div>
+        <Tx s={36} c={'#7a7466'} w={800} style={{width: kw, flexShrink: 0}}>{r.k}</Tx><Tx s={fit(r.v, W - 160 - kw, 42, .55)} c={SC.ink} w={900}>{r.v}</Tx></div>; })}</div>
     {stamp && <div style={{position: 'absolute', right: 60, bottom: 40, transform: `rotate(-9deg) scale(${lerp(1.6, 1, eo5(seg(t, sa, sa + .25)))})`, opacity: t < sa ? 0 : .9, border: `8px solid ${SC.pink}`, borderRadius: 18, padding: '6px 26px'}}><Tx s={54} f={LIL} w={400} c={SC.pink}>{stamp}</Tx></div>}
   </div></AbsoluteFill>; };
 

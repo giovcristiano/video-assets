@@ -1,0 +1,698 @@
+{
+ "total": 169.34,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "ss_chapter",
+   "props": {
+    "n": 7,
+    "title": "The Split Screen",
+    "q": "Why was it playing under everything?",
+    "years": [
+     "2009 to 2011",
+     "2000 to 2011",
+     "2012",
+     "2012 to 2013",
+     "2013 to 2015",
+     "2015 to 2020",
+     "2022 to 2025",
+     "2022 to 2023",
+     "2024 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7_split",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_split",
+      "vid": "run",
+      "frm": 60,
+      "top": "a TV clip, a podcast, a story",
+      "len": 25
+     }
+    ],
+    "seed": 90,
+    "flat": true
+   },
+   "start": 7.9,
+   "dur": 22.18,
+   "cues": {
+    "t": 5.9,
+    "b": 10.9,
+    "j": 18.36,
+    "L_p7_02": 0.4,
+    "E_p7_02": 5.14,
+    "L_p7_03": 5.64,
+    "E_p7_03": 14.12,
+    "L_p7_04": 14.62,
+    "E_p7_04": 20.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02",
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.9
+    ]
+   ]
+  },
+  {
+   "name": "p7_sludge",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_tag",
+      "text": "sludge content",
+      "at": [
+       "s",
+       -0.2
+      ],
+      "sub": "\"the end of our attention spans\"  Bloomberg",
+      "subAt": [
+       "b",
+       0.6
+      ]
+     }
+    ],
+    "seed": 91,
+    "flat": true
+   },
+   "start": 30.08,
+   "dur": 15.38,
+   "cues": {
+    "s": 9.2,
+    "b": 10.64,
+    "L_p7_05": 0.4,
+    "E_p7_05": 7.44,
+    "L_p7_06": 7.94,
+    "E_p7_06": 14.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     39.08
+    ],
+    [
+     "type",
+     39.23,
+     1.3,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "p7_joke",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 92,
+    "flat": true
+   },
+   "start": 45.46,
+   "dur": 9.34,
+   "cues": {
+    "L_p7_07": 0.3,
+    "E_p7_07": 8.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7_experts",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_ticket",
+      "top": "Asked to explain it",
+      "title": "Why it works",
+      "rows": [
+       {
+        "k": "Researchers",
+        "v": "Tufts, Goldsmiths",
+        "at": [
+         "t",
+         -0.15
+        ]
+       },
+       {
+        "k": "A psychologist",
+        "v": "\"visual tactility\"",
+        "at": [
+         "v",
+         -0.15
+        ]
+       },
+       {
+        "k": "An editor",
+        "v": "\"retention bait\"",
+        "at": [
+         "r",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 54.8,
+   "dur": 23.84,
+   "cues": {
+    "t": 1.7,
+    "g": 3.9,
+    "v": 9.56,
+    "r": 21.38,
+    "L_p7_08": 0.4,
+    "E_p7_08": 6.4,
+    "L_p7_08b": 6.9,
+    "E_p7_08b": 16.78,
+    "L_p7_08c": 17.28,
+    "E_p7_08c": 22.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08",
+    "p7_08b",
+    "p7_08c"
+   ],
+   "snd": [
+    [
+     "ui",
+     54.8
+    ],
+    [
+     "tick",
+     56.35
+    ],
+    [
+     "tick",
+     64.21
+    ],
+    [
+     "tick",
+     76.03
+    ]
+   ]
+  },
+  {
+   "name": "p7_allow",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_ticket",
+      "top": "Mathias Gredal N\u00f8rvig, SYBO",
+      "title": "SYBO's answer",
+      "rows": [
+       {
+        "k": "",
+        "v": "\"not only do we allow them to do it,",
+        "at": [
+         "n",
+         -0.15
+        ]
+       },
+       {
+        "k": "",
+        "v": "we also share it afterwards\"",
+        "at": [
+         "n",
+         2.2
+        ]
+       }
+      ],
+      "stamp": "SHARE IT",
+      "stampAt": [
+       "w",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 78.64,
+   "dur": 21.02,
+   "cues": {
+    "o": 6.32,
+    "n": 9.6,
+    "w": 15.32,
+    "L_p7_09": 0.4,
+    "E_p7_09": 5.76,
+    "L_p7_10": 6.26,
+    "E_p7_10": 14.1,
+    "L_p7_10b": 14.6,
+    "E_p7_10b": 19.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09",
+    "p7_10",
+    "p7_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     78.64
+    ],
+    [
+     "tick",
+     88.09
+    ],
+    [
+     "tick",
+     90.44
+    ],
+    [
+     "stamp",
+     93.81
+    ]
+   ]
+  },
+  {
+   "name": "p7_top",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_chart",
+      "title": "Top charts",
+      "rows": [
+       {
+        "rank": "1",
+        "name": "Subway Surfers",
+        "val": "again",
+        "at": [
+         "b",
+         -0.15
+        ],
+        "hl": true
+       }
+      ],
+      "note": "a ten year old game, shown free to hundreds of millions"
+     }
+    ],
+    "seed": 95,
+    "flat": true
+   },
+   "start": 99.66,
+   "dur": 20.36,
+   "cues": {
+    "f": 1.98,
+    "b": 8.32,
+    "n": 10.86,
+    "L_p7_11": 0.4,
+    "E_p7_11": 6.36,
+    "L_p7_12": 6.86,
+    "E_p7_12": 10.3,
+    "L_p7_12b": 10.8,
+    "E_p7_12b": 19.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11",
+    "p7_12",
+    "p7_12b"
+   ],
+   "snd": [
+    [
+     "ui",
+     99.66
+    ],
+    [
+     "tick",
+     107.83
+    ]
+   ]
+  },
+  {
+   "name": "p7_2022",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_toast",
+      "title": "2022",
+      "text": "Most downloaded game in the world",
+      "at": [
+       "m",
+       -0.6
+      ],
+      "sub": "ten years after it came out"
+     }
+    ],
+    "seed": 96,
+    "flat": true
+   },
+   "start": 120.02,
+   "dur": 8.0,
+   "cues": {
+    "m": 4.26,
+    "L_p7_13": 0.4,
+    "E_p7_13": 6.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     123.68
+    ],
+    [
+     "shimmer",
+     123.78
+    ],
+    [
+     "land",
+     124.13
+    ]
+   ]
+  },
+  {
+   "name": "p7_tt",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_split",
+      "img": "w_citygp_62",
+      "top": "SYBO's own account",
+      "likes": "7m followers",
+      "likesAt": [
+       "s",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 97,
+    "flat": true
+   },
+   "start": 128.02,
+   "dur": 19.94,
+   "cues": {
+    "s": 5.22,
+    "t": 12.36,
+    "L_p7_14": 0.4,
+    "E_p7_14": 9.2,
+    "L_p7_14b": 9.7,
+    "E_p7_14b": 18.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14",
+    "p7_14b"
+   ],
+   "snd": [
+    [
+     "ui",
+     128.02
+    ],
+    [
+     "pop",
+     132.84
+    ]
+   ]
+  },
+  {
+   "name": "p7_liveops",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_toast",
+      "title": "Mobile Games Awards 2022",
+      "text": "Best Live Ops",
+      "at": [
+       "b",
+       -0.4
+      ],
+      "sub": "a new city every three weeks, for ten years",
+      "subAt": [
+       "n",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 147.96,
+   "dur": 14.42,
+   "cues": {
+    "b": 3.18,
+    "n": 9.4,
+    "L_p7_15": 0.4,
+    "E_p7_15": 8.84,
+    "L_p7_16": 9.34,
+    "E_p7_16": 13.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15",
+    "p7_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     150.74
+    ],
+    [
+     "shimmer",
+     150.84
+    ],
+    [
+     "land",
+     151.19
+    ]
+   ]
+  },
+  {
+   "name": "p7_worth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "w_gplay_62",
+      "at": 0.0,
+      "w": 1024,
+      "h": 500,
+      "len": 5.33
+     },
+     {
+      "k": "zphoto",
+      "src": "w_citygp_62",
+      "at": 3.33,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 3.73,
+      "zoom": [
+       1.04,
+       1.0
+      ]
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 162.38,
+   "dur": 6.66,
+   "cues": {
+    "L_p7_17": 0.3,
+    "E_p7_17": 5.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     162.38
+    ],
+    [
+     "paper",
+     165.51
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_02",
+   "start": 8.3,
+   "dur": 4.74,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_02.wav",
+   "text": "By 2022, a strange kind of video was all over TikTok."
+  },
+  {
+   "id": "p7_03",
+   "start": 13.54,
+   "dur": 8.48,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_03.wav",
+   "text": "The top half was a clip from a TV show, a podcast, or someone telling a story. The bottom half was somebody playing Subway Surfers."
+  },
+  {
+   "id": "p7_04",
+   "start": 22.52,
+   "dur": 6.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_04.wav",
+   "text": "Nobody in the video talked about the game. It was just there. Jake, running, forever."
+  },
+  {
+   "id": "p7_05",
+   "start": 30.48,
+   "dur": 7.04,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_05.wav",
+   "text": "The idea was that the bright, endless motion kept your eyes on the screen. If the story got slow, you could watch the run."
+  },
+  {
+   "id": "p7_06",
+   "start": 38.02,
+   "dur": 6.24,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_06.wav",
+   "text": "People started calling it sludge content. Bloomberg wrote that it signalled the end of our attention spans."
+  },
+  {
+   "id": "p7_07",
+   "start": 45.76,
+   "dur": 8.04,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_07.wav",
+   "text": "And it became a joke of its own. The only way to get someone's attention, the joke went, is to play Subway Surfers next to whatever you are saying."
+  },
+  {
+   "id": "p7_08",
+   "start": 55.2,
+   "dur": 6.0,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_08.wav",
+   "text": "A professor of media at Tufts University and a researcher at Goldsmiths in London were asked to explain it."
+  },
+  {
+   "id": "p7_08b",
+   "start": 61.7,
+   "dur": 9.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_08b.wav",
+   "text": "A psychologist told Kotaku it might be about visual tactility, the pleasure of watching something smooth and repetitive. She said it was still an emerging field of study."
+  },
+  {
+   "id": "p7_08c",
+   "start": 72.08,
+   "dur": 5.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_08c.wav",
+   "text": "A video editor for a big streamer called the format, quite honestly, retention bait."
+  },
+  {
+   "id": "p7_09",
+   "start": 79.04,
+   "dur": 5.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_09.wav",
+   "text": "For most companies, someone else's video using your game without asking would be a problem."
+  },
+  {
+   "id": "p7_10",
+   "start": 84.9,
+   "dur": 7.84,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_10.wav",
+   "text": "SYBO did the opposite. Its chief executive said, not only do we allow them to do it, we also share it afterwards if they do something cool."
+  },
+  {
+   "id": "p7_10b",
+   "start": 93.24,
+   "dur": 5.22,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_10b.wav",
+   "text": "He called it a new wave of eyes, from the era of user generated content."
+  },
+  {
+   "id": "p7_11",
+   "start": 100.06,
+   "dur": 5.96,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_11.wav",
+   "text": "The game was being shown, for free, to hundreds of millions of people who had never thought about it."
+  },
+  {
+   "id": "p7_12",
+   "start": 106.52,
+   "dur": 3.44,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_12.wav",
+   "text": "And Subway Surfers went back to the top of the charts."
+  },
+  {
+   "id": "p7_12b",
+   "start": 110.46,
+   "dur": 8.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_12b.wav",
+   "text": "Nobody had planned it. A ten year old game, about a kid running from a guard, was suddenly one of the most recognisable images on the internet."
+  },
+  {
+   "id": "p7_13",
+   "start": 120.42,
+   "dur": 6.4,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_13.wav",
+   "text": "In 2022, ten years after it came out, it was the most downloaded game in the world again."
+  },
+  {
+   "id": "p7_14",
+   "start": 128.42,
+   "dur": 8.8,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_14.wav",
+   "text": "SYBO opened its own TikTok account. By March 2023, it had almost seven million followers, and more than thirty million views a month."
+  },
+  {
+   "id": "p7_14b",
+   "start": 137.72,
+   "dur": 9.04,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_14b.wav",
+   "text": "By 2025, the official account had ten million followers. The game was not just being shared. It had become part of the furniture of the internet."
+  },
+  {
+   "id": "p7_15",
+   "start": 148.36,
+   "dur": 8.44,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_15.wav",
+   "text": "In February 2022, SYBO won Best Live Ops at the Mobile Games Awards. The award for running a game, week after week."
+  },
+  {
+   "id": "p7_16",
+   "start": 157.3,
+   "dur": 3.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_16.wav",
+   "text": "A new city every three weeks. For ten years."
+  },
+  {
+   "id": "p7_17",
+   "start": 162.68,
+   "dur": 5.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p7_17.wav",
+   "text": "A studio that could do that, with a game that could do this, was worth a great deal to someone."
+  }
+ ]
+}

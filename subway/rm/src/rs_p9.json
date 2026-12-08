@@ -1,0 +1,1354 @@
+{
+ "total": 270.27,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "ss_chapter",
+   "props": {
+    "n": 9,
+    "title": "Subway City",
+    "q": "Where does a game that never ends go next?",
+    "years": [
+     "2009 to 2011",
+     "2000 to 2011",
+     "2012",
+     "2012 to 2013",
+     "2013 to 2015",
+     "2015 to 2020",
+     "2022 to 2025",
+     "2022 to 2023",
+     "2024 to 2026"
+    ],
+    "vid": "run"
+   },
+   "start": 0.0,
+   "dur": 7.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9_classic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_board",
+      "title": "Twelfth birthday",
+      "rows": [
+       {
+        "time": "2024",
+        "dest": "Back in time",
+        "at": [
+         "b",
+         -0.15
+        ]
+       },
+       {
+        "time": "2012",
+        "dest": "Old menus, old tracks",
+        "at": [
+         "t",
+         -0.15
+        ]
+       },
+       {
+        "time": "3 WK",
+        "dest": "Subway Surfers Classic",
+        "at": [
+         "c",
+         -0.15
+        ],
+        "c": "#ffd21e"
+       }
+      ]
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 7.9,
+   "dur": 24.74,
+   "cues": {
+    "m": 0.64,
+    "b": 7.08,
+    "t": 9.18,
+    "c": 17.72,
+    "L_p9_01": 0.4,
+    "E_p9_01": 8.38,
+    "L_p9_02": 8.88,
+    "E_p9_02": 16.44,
+    "L_p9_03": 16.94,
+    "E_p9_03": 23.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02",
+    "p9_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.9
+    ],
+    [
+     "type",
+     14.83,
+     0.6,
+     8
+    ],
+    [
+     "type",
+     16.93,
+     0.6,
+     8
+    ],
+    [
+     "type",
+     25.47,
+     0.6,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "p9_hammy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_score",
+      "label": "Fan designs entered",
+      "to": 700,
+      "at": [
+       "s",
+       -0.6
+      ],
+      "dur": 1.2,
+      "unit": "+",
+      "sub": "the winner: Hammy-Bee, by an animation student",
+      "subAt": [
+       "s",
+       1.6
+      ]
+     }
+    ],
+    "seed": 112,
+    "flat": true
+   },
+   "start": 32.64,
+   "dur": 23.04,
+   "cues": {
+    "h": 4.02,
+    "s": 8.34,
+    "L_p9_04": 0.4,
+    "E_p9_04": 9.96,
+    "L_p9_04b": 10.46,
+    "E_p9_04b": 17.42,
+    "L_p9_05": 17.92,
+    "E_p9_05": 21.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_04",
+    "p9_04b",
+    "p9_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.38
+    ],
+    [
+     "roll",
+     40.73,
+     41.93
+    ],
+    [
+     "land",
+     41.93
+    ]
+   ]
+  },
+  {
+   "name": "p9_city",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_00",
+      "at": 0.0,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.57,
+      "label": "Subway Surfers City",
+      "sub": "soft launch, July 2024"
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_01",
+      "at": 3.57,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.57
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_02",
+      "at": 7.14,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.57
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_03",
+      "at": 10.71,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.57
+     }
+    ],
+    "seed": 113,
+    "flat": true
+   },
+   "start": 55.68,
+   "dur": 14.28,
+   "cues": {
+    "L_p9_06": 0.3,
+    "E_p9_06": 6.66,
+    "L_p9_07": 7.16,
+    "E_p9_07": 13.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06",
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     55.68
+    ],
+    [
+     "paper",
+     59.05
+    ],
+    [
+     "paper",
+     62.62
+    ],
+    [
+     "paper",
+     66.19
+    ]
+   ]
+  },
+  {
+   "name": "p9_200",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_post",
+      "src": "c_copenhagen_nyhavn_0",
+      "city": "Copenhagen",
+      "at": [
+       "c",
+       -0.5
+      ],
+      "stamp": "No. 200",
+      "sub": "May 2025"
+     }
+    ],
+    "seed": 114,
+    "flat": true
+   },
+   "start": 69.96,
+   "dur": 19.46,
+   "cues": {
+    "c": 4.98,
+    "l": 10.72,
+    "L_p9_08": 0.4,
+    "E_p9_08": 8.24,
+    "L_p9_08b": 8.74,
+    "E_p9_08b": 18.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08",
+    "p9_08b"
+   ],
+   "snd": [
+    [
+     "ui",
+     74.44
+    ],
+    [
+     "paper",
+     74.24
+    ],
+    [
+     "stamp",
+     75.34
+    ]
+   ]
+  },
+  {
+   "name": "p9_45",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_score",
+      "label": "The original",
+      "text": "4.5 billion+",
+      "at": [
+       "f",
+       -0.6
+      ],
+      "unit": "downloads",
+      "sub": "100 to 150 million players a month",
+      "subAt": [
+       "f",
+       2.4
+      ]
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 89.42,
+   "dur": 17.22,
+   "cues": {
+    "f": 2.3,
+    "s": 12.4,
+    "L_p9_09": 0.4,
+    "E_p9_09": 9.28,
+    "L_p9_10": 9.78,
+    "E_p9_10": 16.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09",
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     91.12
+    ],
+    [
+     "land",
+     91.42
+    ]
+   ]
+  },
+  {
+   "name": "p9_global",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_line",
+      "title": "Subway City",
+      "col": "#ff3d8b",
+      "stops": [
+       {
+        "name": "The Docks",
+        "at": [
+         "d",
+         -0.15
+        ]
+       },
+       {
+        "name": "Southline",
+        "at": [
+         "s",
+         -0.15
+        ]
+       },
+       {
+        "name": "Sunrise Boulevard",
+        "at": [
+         "b",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 116,
+    "flat": true,
+    "bg": {
+     "src": "a_6504188939_04",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12,
+     "w": 1242,
+     "h": 2208
+    }
+   },
+   "start": 106.64,
+   "dur": 19.033,
+   "cues": {
+    "a": 3.66,
+    "d": 14.56,
+    "s": 15.52,
+    "b": 16.48,
+    "L_p9_11": 0.4,
+    "E_p9_11": 6.88,
+    "L_p9_12": 7.38,
+    "E_p9_12": 17.833
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11",
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     106.64
+    ],
+    [
+     "whoosh1",
+     122.01
+    ],
+    [
+     "whoosh1",
+     122.97
+    ],
+    [
+     "tick",
+     121.05
+    ]
+   ]
+  },
+  {
+   "name": "p9_moves",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_04",
+      "at": 0.0,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.951166666666667
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_05",
+      "at": 3.95,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.951166666666667
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_06",
+      "at": 7.9,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.951166666666667
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_07",
+      "at": 11.85,
+      "w": 1242,
+      "h": 2208,
+      "len": 5.951166666666667
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_10",
+      "at": 15.8,
+      "w": 576,
+      "h": 768,
+      "len": 5.951166666666667
+     },
+     {
+      "k": "fn_card",
+      "src": "a_6504188939_11",
+      "at": 19.76,
+      "w": 576,
+      "h": 768,
+      "len": 5.951166666666667
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 125.673,
+   "dur": 23.707,
+   "cues": {
+    "L_p9_13": 0.3,
+    "E_p9_13": 6.887,
+    "L_p9_13b": 7.387,
+    "E_p9_13b": 16.027,
+    "L_p9_13c": 16.527,
+    "E_p9_13c": 22.707
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_13b",
+    "p9_13c"
+   ],
+   "snd": [
+    [
+     "paper",
+     125.673
+    ],
+    [
+     "paper",
+     129.423
+    ],
+    [
+     "paper",
+     133.373
+    ],
+    [
+     "paper",
+     137.323
+    ],
+    [
+     "paper",
+     141.273
+    ],
+    [
+     "paper",
+     145.233
+    ]
+   ]
+  },
+  {
+   "name": "p9_launch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_chart",
+      "title": "First ten days, action games",
+      "rows": [
+       {
+        "rank": "2",
+        "name": "Subway Surfers City",
+        "val": "~5 million",
+        "at": [
+         "f",
+         -0.15
+        ],
+        "hl": true
+       },
+       {
+        "name": "Free Fire, PUBG Mobile,",
+        "at": [
+         "r",
+         -0.15
+        ]
+       },
+       {
+        "name": "Brawl Stars, Call of Duty Mobile",
+        "at": [
+         "r",
+         1.2
+        ]
+       }
+      ],
+      "note": "Appfigures, 2026"
+     }
+    ],
+    "seed": 118,
+    "flat": true,
+    "bg": {
+     "src": "a_6504188939_12",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12,
+     "w": 576,
+     "h": 768
+    }
+   },
+   "start": 149.38,
+   "dur": 16.34,
+   "cues": {
+    "w": 1.98,
+    "f": 7.92,
+    "r": 10.56,
+    "L_p9_14": 0.4,
+    "E_p9_14": 4.76,
+    "L_p9_15": 5.26,
+    "E_p9_15": 15.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_14",
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     149.38
+    ],
+    [
+     "tick",
+     157.15
+    ],
+    [
+     "tick",
+     159.79
+    ],
+    [
+     "tick",
+     161.14
+    ]
+   ]
+  },
+  {
+   "name": "p9_orig",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_score",
+      "label": "Number one over those ten days: the original",
+      "text": "500,000+",
+      "at": [
+       "h",
+       -0.6
+      ],
+      "unit": "installs a day, fourteen years on"
+     }
+    ],
+    "seed": 119,
+    "flat": true
+   },
+   "start": 165.72,
+   "dur": 14.18,
+   "cues": {
+    "o": 4.42,
+    "h": 10.88,
+    "L_p9_16": 0.4,
+    "E_p9_16": 6.4,
+    "L_p9_17": 6.9,
+    "E_p9_17": 12.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16",
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     176.0
+    ],
+    [
+     "land",
+     176.3
+    ]
+   ]
+  },
+  {
+   "name": "p9_money",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_coins",
+      "label": "Ten days of store spending",
+      "left": "City: ~$500K",
+      "right": "Original: ads",
+      "pct": "",
+      "splitAt": [
+       "a",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 120,
+    "flat": true,
+    "bg": {
+     "src": "a_6504188939_13",
+     "cap": "",
+     "b": 0.3,
+     "sat": 0.9,
+     "zoom": [
+      1.0,
+      1.05
+     ],
+     "blur": 12,
+     "w": 576,
+     "h": 768
+    }
+   },
+   "start": 179.9,
+   "dur": 12.48,
+   "cues": {
+    "h": 4.58,
+    "a": 8.14,
+    "L_p9_17b": 0.4,
+    "E_p9_17b": 11.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_17b"
+   ],
+   "snd": [
+    [
+     "ui",
+     179.9
+    ],
+    [
+     "roll",
+     180.0,
+     180.9
+    ],
+    [
+     "land",
+     187.89
+    ]
+   ]
+  },
+  {
+   "name": "p9_14th",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_post",
+      "src": "c_copenhagen_skyline_0",
+      "city": "Copenhagen, again",
+      "at": [
+       "f",
+       -0.5
+      ],
+      "stamp": "14",
+      "sub": "May 2026, with guests from Angry Birds"
+     }
+    ],
+    "seed": 121,
+    "flat": true
+   },
+   "start": 192.38,
+   "dur": 20.02,
+   "cues": {
+    "f": 4.94,
+    "r": 9.42,
+    "L_p9_18": 0.4,
+    "E_p9_18": 11.84,
+    "L_p9_19": 12.34,
+    "E_p9_19": 18.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_18",
+    "p9_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     196.82
+    ],
+    [
+     "paper",
+     196.62
+    ],
+    [
+     "stamp",
+     197.72
+    ]
+   ]
+  },
+  {
+   "name": "p9_tour",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_line",
+      "title": "200+ cities",
+      "col": "#ffd21e",
+      "stops": [
+       {
+        "name": "New York",
+        "at": [
+         "n",
+         -0.15
+        ]
+       },
+       {
+        "name": "Tokyo",
+        "at": [
+         "t",
+         -0.15
+        ]
+       },
+       {
+        "name": "Rio",
+        "at": [
+         "r",
+         -0.15
+        ]
+       },
+       {
+        "name": "Paris",
+        "at": [
+         "p",
+         -0.15
+        ]
+       },
+       {
+        "name": "London",
+        "at": [
+         "l",
+         -0.15
+        ]
+       },
+       {
+        "name": "Iceland",
+        "at": [
+         "i",
+         -0.15
+        ]
+       },
+       {
+        "name": "Copenhagen",
+        "at": [
+         "c",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 122,
+    "flat": true
+   },
+   "start": 212.4,
+   "dur": 14.293,
+   "cues": {
+    "n": 5.66,
+    "t": 6.673,
+    "r": 7.34,
+    "p": 7.98,
+    "l": 8.78,
+    "i": 9.5,
+    "c": 11.98,
+    "L_p9_19b": 0.4,
+    "E_p9_19b": 13.093
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_19b"
+   ],
+   "snd": [
+    [
+     "ui",
+     212.4
+    ],
+    [
+     "whoosh1",
+     218.923
+    ],
+    [
+     "whoosh1",
+     219.59
+    ],
+    [
+     "whoosh1",
+     220.23
+    ],
+    [
+     "whoosh1",
+     221.03
+    ],
+    [
+     "whoosh1",
+     221.75
+    ],
+    [
+     "whoosh1",
+     224.23
+    ],
+    [
+     "tick",
+     217.91
+    ]
+   ]
+  },
+  {
+   "name": "p9_gone",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_board",
+      "title": "2026",
+      "rows": [
+       {
+        "time": "2000-23",
+        "dest": "Kiloo",
+        "note": "gone",
+        "at": [
+         "k",
+         -0.15
+        ]
+       },
+       {
+        "time": "2009",
+        "dest": "Trainbombing",
+        "note": "seventeen years old",
+        "at": [
+         "s",
+         -0.15
+        ]
+       },
+       {
+        "time": "ALL TIME",
+        "dest": "Most downloaded mobile game",
+        "at": [
+         "m",
+         -0.15
+        ],
+        "c": "#ffd21e"
+       }
+      ]
+     }
+    ],
+    "seed": 123,
+    "flat": true
+   },
+   "start": 226.693,
+   "dur": 14.154,
+   "cues": {
+    "k": 0.46,
+    "s": 2.967,
+    "m": 10.027,
+    "L_p9_20": 0.4,
+    "E_p9_20": 4.507,
+    "L_p9_20b": 5.007,
+    "E_p9_20b": 12.954
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20",
+    "p9_20b"
+   ],
+   "snd": [
+    [
+     "ui",
+     226.693
+    ],
+    [
+     "type",
+     227.003,
+     0.6,
+     8
+    ],
+    [
+     "type",
+     229.51,
+     0.6,
+     8
+    ],
+    [
+     "type",
+     236.57,
+     0.6,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "p9_rules",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_lanes",
+      "title": "The whole story",
+      "at": [
+       "r",
+       -1.6
+      ],
+      "swipes": [
+       {
+        "dir": "up",
+        "label": "Run",
+        "at": [
+         "r",
+         -0.15
+        ]
+       },
+       {
+        "dir": "up",
+        "label": "Jump",
+        "at": [
+         "j",
+         -0.15
+        ]
+       },
+       {
+        "dir": "down",
+        "label": "Roll",
+        "at": [
+         "o",
+         -0.15
+        ]
+       },
+       {
+        "dir": "right",
+        "label": "Do not get caught",
+        "at": [
+         "d",
+         -0.15
+        ]
+       }
+      ],
+      "trains": [
+       {
+        "lane": 0,
+        "at": [
+         "r",
+         -0.15
+        ]
+       },
+       {
+        "lane": 2,
+        "at": [
+         "d",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 124,
+    "flat": true
+   },
+   "start": 240.847,
+   "dur": 10.693,
+   "cues": {
+    "r": 5.713,
+    "j": 6.433,
+    "o": 7.153,
+    "d": 8.153,
+    "L_p9_20c": 0.4,
+    "E_p9_20c": 9.493
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_20c"
+   ],
+   "snd": [
+    [
+     "ui",
+     244.96
+    ],
+    [
+     "whoosh1",
+     246.41
+    ],
+    [
+     "whoosh1",
+     247.13
+    ],
+    [
+     "whoosh1",
+     247.85
+    ],
+    [
+     "whoosh1",
+     248.85
+    ],
+    [
+     "whoosh1",
+     246.41
+    ],
+    [
+     "whoosh1",
+     248.85
+    ]
+   ]
+  },
+  {
+   "name": "p9_end",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_split",
+      "vid": "run",
+      "frm": 120,
+      "top": "right now, somewhere",
+      "len": 16
+     }
+    ],
+    "seed": 125,
+    "flat": true
+   },
+   "start": 251.54,
+   "dur": 14.98,
+   "cues": {
+    "b": 4.38,
+    "s": 12.16,
+    "L_p9_21": 0.4,
+    "E_p9_21": 7.627,
+    "L_p9_22": 8.127,
+    "E_p9_22": 13.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_21",
+    "p9_22"
+   ],
+   "snd": [
+    [
+     "ui",
+     251.54
+    ]
+   ]
+  },
+  {
+   "name": "end_black",
+   "comp": "rs_black",
+   "props": {},
+   "start": 266.52,
+   "dur": 3.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 8.3,
+   "dur": 7.98,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_01.wav",
+   "text": "In May 2024, for its twelfth birthday, Subway Surfers did something unusual. It went back in time."
+  },
+  {
+   "id": "p9_02",
+   "start": 16.78,
+   "dur": 7.56,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_02.wav",
+   "text": "For three weeks, the game turned back into its 2012 self. The old menus. The old tracks. The old look."
+  },
+  {
+   "id": "p9_03",
+   "start": 24.84,
+   "dur": 6.6,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_03.wav",
+   "text": "They called it Subway Surfers Classic. Millions of players who had grown up with it came back to see it again."
+  },
+  {
+   "id": "p9_04",
+   "start": 33.04,
+   "dur": 9.56,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_04.wav",
+   "text": "There was even a new character designed by a fan. A bee called Hammy-Bee, drawn by an animation student in England, picked from more than seven hundred entries."
+  },
+  {
+   "id": "p9_04b",
+   "start": 43.1,
+   "dur": 6.96,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_04b.wav",
+   "text": "For the anniversary, SYBO also brought out a pixel art Jake, a Guard King, and a ballerina version of Tricky."
+  },
+  {
+   "id": "p9_05",
+   "start": 50.56,
+   "dur": 3.92,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_05.wav",
+   "text": "Twelve years earlier, two animation students had drawn Jake."
+  },
+  {
+   "id": "p9_06",
+   "start": 55.98,
+   "dur": 6.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_06.wav",
+   "text": "Two months later, in July 2024, a new game quietly appeared on phones in a few countries."
+  },
+  {
+   "id": "p9_07",
+   "start": 62.84,
+   "dur": 6.12,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_07.wav",
+   "text": "It was called Subway Surfers City. The first real sequel, after twelve years."
+  },
+  {
+   "id": "p9_08",
+   "start": 70.36,
+   "dur": 7.84,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_08.wav",
+   "text": "In May 2025, the World Tour reached its two hundredth city. It was Copenhagen. The game had come home."
+  },
+  {
+   "id": "p9_08b",
+   "start": 78.7,
+   "dur": 9.52,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_08b.wav",
+   "text": "Two new characters arrived with it, Loc and Stevie. And SYBO's head of brand said the game still spent very little on paid advertising. It barely had to."
+  },
+  {
+   "id": "p9_09",
+   "start": 89.82,
+   "dur": 8.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_09.wav",
+   "text": "By then, the original had more than four and a half billion downloads, and somewhere between one hundred and one hundred and fifty million players a month."
+  },
+  {
+   "id": "p9_10",
+   "start": 99.2,
+   "dur": 6.24,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_10.wav",
+   "text": "SYBO's chief executive said they were looking at telling longer stories. Series, maybe even a film."
+  },
+  {
+   "id": "p9_11",
+   "start": 107.04,
+   "dur": 6.48,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_11.wav",
+   "text": "On the fifteenth of January, 2026, SYBO announced the global launch of Subway Surfers City."
+  },
+  {
+   "id": "p9_12",
+   "start": 114.02,
+   "dur": 10.453,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_12.wav",
+   "text": "The surfers come home from the World Tour to Subway City, a big modern city of their own, with districts to unlock. The Docks. Southline. Sunrise Boulevard."
+  },
+  {
+   "id": "p9_13",
+   "start": 125.973,
+   "dur": 6.587,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_13.wav",
+   "text": "There is a stomp move. A bubblegum shield. Levels with goals and an ending, as well as the endless run."
+  },
+  {
+   "id": "p9_13b",
+   "start": 133.06,
+   "dur": 8.64,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_13b.wav",
+   "text": "The original Subway Surfers did not go anywhere. It would keep its World Tour, a new city every three weeks, side by side with the new game."
+  },
+  {
+   "id": "p9_13c",
+   "start": 142.2,
+   "dur": 6.18,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_13c.wav",
+   "text": "The studio director said the team was confident City would become a key pillar of the brand's long term growth."
+  },
+  {
+   "id": "p9_14",
+   "start": 149.78,
+   "dur": 4.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_14.wav",
+   "text": "It came out worldwide on the twenty-sixth of February, 2026."
+  },
+  {
+   "id": "p9_15",
+   "start": 154.64,
+   "dur": 9.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_15.wav",
+   "text": "In its first ten days, it was downloaded about five million times. That was more than Free Fire, PUBG Mobile, Brawl Stars and Call of Duty Mobile."
+  },
+  {
+   "id": "p9_16",
+   "start": 166.12,
+   "dur": 6.0,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_16.wav",
+   "text": "Only one action game was downloaded more over those ten days. The original Subway Surfers."
+  },
+  {
+   "id": "p9_17",
+   "start": 172.62,
+   "dur": 6.08,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_17.wav",
+   "text": "Fourteen years after it came out, it was still being installed more than half a million times a day."
+  },
+  {
+   "id": "p9_17b",
+   "start": 180.3,
+   "dur": 10.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_17b.wav",
+   "text": "And City earned money differently. In those ten days, players spent about half a million dollars in it. The original game made most of its money from ads, so its own store takings were small."
+  },
+  {
+   "id": "p9_18",
+   "start": 192.78,
+   "dur": 11.44,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_18.wav",
+   "text": "In May 2026, for its fourteenth birthday, the World Tour went to a futuristic Copenhagen. And two guests arrived from another series. Red and Chuck, from Angry Birds."
+  },
+  {
+   "id": "p9_19",
+   "start": 204.72,
+   "dur": 6.48,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_19.wav",
+   "text": "Two of the biggest mobile games ever made, from two small Nordic countries, on the same tracks."
+  },
+  {
+   "id": "p9_19b",
+   "start": 212.8,
+   "dur": 12.693,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_19b.wav",
+   "text": "In thirteen years of the World Tour, the surfers had run through more than two hundred cities. New York, Tokyo, Rio, Paris, London, Iceland. And, more than once, Copenhagen."
+  },
+  {
+   "id": "p9_20",
+   "start": 227.093,
+   "dur": 4.107,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_20.wav",
+   "text": "Kiloo is gone. The short film is seventeen years old."
+  },
+  {
+   "id": "p9_20b",
+   "start": 231.7,
+   "dur": 7.947,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_20b.wav",
+   "text": "Two animation students wanted to make a funny little film about a chase. They ended up making the most downloaded mobile game of all time."
+  },
+  {
+   "id": "p9_20c",
+   "start": 241.247,
+   "dur": 9.093,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_20c.wav",
+   "text": "It never had a story mode. It never needed one. The whole story was always the same. Run, jump, roll. And do not get caught."
+  },
+  {
+   "id": "p9_21",
+   "start": 251.94,
+   "dur": 7.227,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_21.wav",
+   "text": "And somewhere, right now, on a bus, in a queue, or in the bottom half of a video, Jake is still running."
+  },
+  {
+   "id": "p9_22",
+   "start": 259.667,
+   "dur": 5.653,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p9_22.wav",
+   "text": "With a spray can, and a hoverboard, and the Inspector and his dog, still one step behind."
+  }
+ ]
+}

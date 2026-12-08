@@ -1,0 +1,1027 @@
+{
+ "total": 207.46,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "ss_chapter",
+   "props": {
+    "n": 3,
+    "title": "Five Months",
+    "q": "How do you build a hit in five months?",
+    "years": [
+     "2009 to 2011",
+     "2000 to 2011",
+     "2012",
+     "2012 to 2013",
+     "2013 to 2015",
+     "2015 to 2020",
+     "2022 to 2025",
+     "2022 to 2023",
+     "2024 to 2026"
+    ],
+    "vid": "run"
+   },
+   "start": 0.0,
+   "dur": 7.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p3_split",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_coins",
+      "label": "Who did what",
+      "left": "SYBO: the game",
+      "right": "Kiloo: the business",
+      "pct": "",
+      "splitAt": [
+       "g",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 37,
+    "flat": true
+   },
+   "start": 7.9,
+   "dur": 11.06,
+   "cues": {
+    "s": 0.43,
+    "g": 1.84,
+    "k": 5.68,
+    "L_p3_01": 0.4,
+    "E_p3_01": 9.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.9
+    ],
+    [
+     "roll",
+     8.0,
+     8.9
+    ],
+    [
+     "land",
+     9.59
+    ]
+   ]
+  },
+  {
+   "name": "p3_unity",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_board",
+      "title": "The build",
+      "rows": [
+       {
+        "time": "2012",
+        "dest": "Unity",
+        "note": "small team, 3D, phones",
+        "at": [
+         "u",
+         -0.15
+        ]
+       },
+       {
+        "time": "2020s",
+        "dest": "Still Unity",
+        "note": "more than ten years later",
+        "at": [
+         "p",
+         1.2
+        ]
+       },
+       {
+        "time": "JAN 2012",
+        "dest": "Prototype",
+        "at": [
+         "j",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 38,
+    "flat": true
+   },
+   "start": 18.96,
+   "dur": 19.44,
+   "cues": {
+    "u": 0.62,
+    "p": 10.36,
+    "j": 14.9,
+    "L_p3_02": 0.4,
+    "E_p3_02": 6.16,
+    "L_p3_02b": 6.66,
+    "E_p3_02b": 14.34,
+    "L_p3_03": 14.84,
+    "E_p3_03": 18.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02",
+    "p3_02b",
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     18.96
+    ],
+    [
+     "type",
+     19.43,
+     0.6,
+     8
+    ],
+    [
+     "type",
+     30.52,
+     0.6,
+     8
+    ],
+    [
+     "type",
+     33.71,
+     0.6,
+     8
+    ]
+   ]
+  },
+  {
+   "name": "p3_light",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "w_gplay_13",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 8.620000000000001,
+      "zoom": [
+       1.0,
+       1.04
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "w_gplay_15",
+      "at": 8.22,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 8.620000000000001,
+      "zoom": [
+       1.04,
+       1.0
+      ]
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 38.4,
+   "dur": 16.44,
+   "cues": {
+    "L_p3_04": 0.3,
+    "E_p3_04": 9.14,
+    "L_p3_05": 9.64,
+    "E_p3_05": 15.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04",
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     38.4
+    ],
+    [
+     "paper",
+     46.42
+    ]
+   ]
+  },
+  {
+   "name": "p3_runners",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_chart",
+      "title": "The runners they admired",
+      "rows": [
+       {
+        "name": "Canabalt",
+        "val": "rooftops",
+        "at": [
+         "c",
+         -0.15
+        ]
+       },
+       {
+        "name": "Jetpack Joyride",
+        "at": [
+         "j",
+         -0.15
+        ]
+       },
+       {
+        "name": "Temple Run",
+        "val": "a jungle",
+        "at": [
+         "t",
+         -0.15
+        ]
+       },
+       {
+        "name": "Subway Surfers",
+        "val": "a city",
+        "at": [
+         "s",
+         -0.15
+        ],
+        "hl": true
+       }
+      ]
+     }
+    ],
+    "seed": 40,
+    "flat": true
+   },
+   "start": 54.84,
+   "dur": 21.58,
+   "cues": {
+    "c": 2.94,
+    "j": 5.98,
+    "t": 7.46,
+    "s": 13.68,
+    "L_p3_05b": 0.4,
+    "E_p3_05b": 8.84,
+    "L_p3_05c": 9.34,
+    "E_p3_05c": 20.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05b",
+    "p3_05c"
+   ],
+   "snd": [
+    [
+     "ui",
+     54.84
+    ],
+    [
+     "tick",
+     57.63
+    ],
+    [
+     "tick",
+     60.67
+    ],
+    [
+     "tick",
+     62.15
+    ],
+    [
+     "tick",
+     68.37
+    ]
+   ]
+  },
+  {
+   "name": "p3_cast",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "w_gplay_15",
+      "at": 0.0,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 8.02,
+      "zoom": [
+       1.0,
+       1.04
+      ]
+     },
+     {
+      "k": "fn_card",
+      "src": "w_gplay_62",
+      "at": 7.62,
+      "w": 1024,
+      "h": 500,
+      "len": 9.620000000000001
+     },
+     {
+      "k": "zphoto",
+      "src": "w_citygp_62",
+      "at": 15.24,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 8.02,
+      "zoom": [
+       1.0,
+       1.04
+      ]
+     }
+    ],
+    "seed": 41,
+    "flat": true
+   },
+   "start": 76.42,
+   "dur": 22.86,
+   "cues": {
+    "L_p3_06": 0.3,
+    "E_p3_06": 6.94,
+    "L_p3_07": 7.44,
+    "E_p3_07": 14.4,
+    "L_p3_08": 14.9,
+    "E_p3_08": 21.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06",
+    "p3_07",
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     76.42
+    ],
+    [
+     "paper",
+     83.84
+    ],
+    [
+     "paper",
+     91.46
+    ]
+   ]
+  },
+  {
+   "name": "p3_any",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_tag",
+      "text": "street culture",
+      "at": [
+       "p",
+       0.4
+      ],
+      "dur": 1.6,
+      "sub": "passion, fashion, animation, music,\ngraffiti, skateboarding",
+      "subAt": [
+       "p",
+       2.4
+      ],
+      "col": "#5ee05a"
+     }
+    ],
+    "seed": 42,
+    "flat": true
+   },
+   "start": 99.28,
+   "dur": 20.68,
+   "cues": {
+    "a": 6.22,
+    "p": 12.82,
+    "L_p3_08b": 0.4,
+    "E_p3_08b": 9.36,
+    "L_p3_08c": 9.86,
+    "E_p3_08c": 19.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08b",
+    "p3_08c"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.5
+    ],
+    [
+     "type",
+     112.65,
+     1.6,
+     6
+    ]
+   ]
+  },
+  {
+   "name": "p3_lanes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_lanes",
+      "title": "Three lanes of track",
+      "at": [
+       "t",
+       -0.5
+      ],
+      "speed": 1.2,
+      "swipes": [
+       {
+        "dir": "left",
+        "label": "Change lanes",
+        "at": [
+         "l",
+         -0.15
+        ]
+       },
+       {
+        "dir": "up",
+        "label": "Jump",
+        "at": [
+         "u",
+         -0.15
+        ]
+       },
+       {
+        "dir": "down",
+        "label": "Roll",
+        "at": [
+         "d",
+         -0.15
+        ]
+       },
+       {
+        "dir": "up",
+        "label": "Faster and faster",
+        "at": [
+         "f",
+         -0.15
+        ]
+       }
+      ],
+      "trains": [
+       {
+        "lane": 0,
+        "at": [
+         "c",
+         -0.15
+        ]
+       },
+       {
+        "lane": 2,
+        "at": [
+         "c",
+         1.2
+        ]
+       },
+       {
+        "lane": 1,
+        "at": [
+         "f",
+         -0.4
+        ],
+        "d": 1.4
+       }
+      ]
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 119.96,
+   "dur": 21.74,
+   "cues": {
+    "t": 1.94,
+    "l": 3.92,
+    "u": 6.56,
+    "d": 8.16,
+    "c": 10.42,
+    "f": 19.2,
+    "L_p3_09": 0.4,
+    "E_p3_09": 3.36,
+    "L_p3_10": 3.86,
+    "E_p3_10": 9.86,
+    "L_p3_11": 10.36,
+    "E_p3_11": 17.2,
+    "L_p3_12": 17.7,
+    "E_p3_12": 20.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09",
+    "p3_10",
+    "p3_11",
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     121.4
+    ],
+    [
+     "whoosh1",
+     123.73
+    ],
+    [
+     "whoosh1",
+     126.37
+    ],
+    [
+     "whoosh1",
+     127.97
+    ],
+    [
+     "whoosh1",
+     139.01
+    ],
+    [
+     "whoosh1",
+     130.23
+    ],
+    [
+     "whoosh1",
+     131.58
+    ],
+    [
+     "whoosh1",
+     138.76
+    ]
+   ]
+  },
+  {
+   "name": "p3_crash",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 44,
+    "flat": true
+   },
+   "start": 141.7,
+   "dur": 15.48,
+   "cues": {
+    "L_p3_13": 0.3,
+    "E_p3_13": 5.62,
+    "L_p3_13b": 6.12,
+    "E_p3_13b": 14.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13",
+    "p3_13b"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p3_power",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_power",
+      "title": "Along the way",
+      "rows": [
+       {
+        "name": "Jetpack",
+        "sub": "over the trains",
+        "at": [
+         "j",
+         -0.15
+        ]
+       },
+       {
+        "name": "Super sneakers",
+        "sub": "jump higher",
+        "at": [
+         "s",
+         -0.15
+        ]
+       },
+       {
+        "name": "Coin magnet",
+        "at": [
+         "m",
+         -0.15
+        ]
+       },
+       {
+        "name": "Hoverboard",
+        "sub": "about 30 s",
+        "at": [
+         "h",
+         -0.15
+        ],
+        "drain": true,
+        "dur": 4
+       }
+      ]
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 157.18,
+   "dur": 18.06,
+   "cues": {
+    "c": 1.34,
+    "j": 2.46,
+    "s": 5.02,
+    "m": 7.02,
+    "h": 10.8,
+    "t": 13.6,
+    "L_p3_14": 0.4,
+    "E_p3_14": 9.28,
+    "L_p3_15": 9.78,
+    "E_p3_15": 16.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14",
+    "p3_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     157.18
+    ],
+    [
+     "tick",
+     159.49
+    ],
+    [
+     "tick",
+     162.05
+    ],
+    [
+     "tick",
+     164.05
+    ],
+    [
+     "tick",
+     167.83
+    ]
+   ]
+  },
+  {
+   "name": "p3_free",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_coins",
+      "label": "Free to play",
+      "left": "people who want more",
+      "right": "ads",
+      "pct": "",
+      "splitAt": [
+       "a",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 175.24,
+   "dur": 12.14,
+   "cues": {
+    "c": 0.46,
+    "f": 6.52,
+    "a": 10.04,
+    "L_p3_16": 0.4,
+    "E_p3_16": 5.56,
+    "L_p3_17": 6.06,
+    "E_p3_17": 10.94
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_16",
+    "p3_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     175.24
+    ],
+    [
+     "roll",
+     175.34,
+     176.24
+    ],
+    [
+     "land",
+     184.68
+    ]
+   ]
+  },
+  {
+   "name": "p3_cheap",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_score",
+      "label": "It had to run on",
+      "text": "almost anything",
+      "at": [
+       "c",
+       -0.4
+      ],
+      "sub": "not just the newest iPhone",
+      "subAt": [
+       "e",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 47,
+    "flat": true
+   },
+   "start": 187.38,
+   "dur": 11.92,
+   "cues": {
+    "c": 4.66,
+    "e": 6.62,
+    "L_p3_17b": 0.4,
+    "E_p3_17b": 10.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_17b"
+   ],
+   "snd": [
+    [
+     "ui",
+     191.64
+    ],
+    [
+     "land",
+     191.94
+    ]
+   ]
+  },
+  {
+   "name": "p3_team",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ss_score",
+      "label": "The team at its peak",
+      "text": "10+",
+      "at": [
+       "t",
+       -0.5
+      ],
+      "unit": "people",
+      "sub": "finished in about five months",
+      "subAt": [
+       "f",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 199.3,
+   "dur": 7.86,
+   "cues": {
+    "t": 2.46,
+    "f": 4.88,
+    "L_p3_18": 0.4,
+    "E_p3_18": 3.92,
+    "L_p3_19": 4.42,
+    "E_p3_19": 6.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_18",
+    "p3_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     201.26
+    ],
+    [
+     "land",
+     201.56
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 8.3,
+   "dur": 9.46,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_01.wav",
+   "text": "They split the work. SYBO made the gameplay, the characters and the whole look of it. Kiloo did the menus, the social features, and the business of selling it."
+  },
+  {
+   "id": "p3_02",
+   "start": 19.36,
+   "dur": 5.76,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_02.wav",
+   "text": "They built it in Unity, a game engine that let a small team make three D games for phones quickly."
+  },
+  {
+   "id": "p3_02b",
+   "start": 25.62,
+   "dur": 7.68,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_02b.wav",
+   "text": "Unity was not the obvious choice in 2012. SYBO picked it that year, and would still be using it more than ten years later."
+  },
+  {
+   "id": "p3_03",
+   "start": 33.8,
+   "dur": 3.4,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_03.wav",
+   "text": "By January 2012, they had a working prototype."
+  },
+  {
+   "id": "p3_04",
+   "start": 38.7,
+   "dur": 8.84,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_04.wav",
+   "text": "Kiloo's last game, Bullet Time, had been dark. This time they wanted something light. Bright colours, and the feel of Saturday morning cartoons."
+  },
+  {
+   "id": "p3_05",
+   "start": 48.04,
+   "dur": 5.8,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_05.wav",
+   "text": "Their producer later said they wanted it to feel like Tom and Jerry. A cat that never catches the mouse."
+  },
+  {
+   "id": "p3_05b",
+   "start": 55.24,
+   "dur": 8.44,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_05b.wav",
+   "text": "The other games they admired were runners too. Canabalt, where a man runs across rooftops. Jetpack Joyride. And Temple Run."
+  },
+  {
+   "id": "p3_05c",
+   "start": 64.18,
+   "dur": 11.04,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_05c.wav",
+   "text": "Temple Run was set in a jungle, with an explorer running from monsters. Subway Surfers would be a city, with a kid running from a grown up. Lighter, sillier, and much more colourful."
+  },
+  {
+   "id": "p3_06",
+   "start": 76.72,
+   "dur": 6.64,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_06.wav",
+   "text": "The tagger from the film became Jake. A boy in a hoodie and a cap, with a spray can and enormous eyebrows."
+  },
+  {
+   "id": "p3_07",
+   "start": 83.86,
+   "dur": 6.96,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_07.wav",
+   "text": "The guard became the Inspector. Grumpy, out of breath, and only doing his job. And of course, his dog."
+  },
+  {
+   "id": "p3_08",
+   "start": 91.32,
+   "dur": 6.96,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_08.wav",
+   "text": "They gave Jake friends, so every player could have a favourite. Tricky, in her red beanie. Fresh, with his boombox."
+  },
+  {
+   "id": "p3_08b",
+   "start": 99.68,
+   "dur": 8.96,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_08b.wav",
+   "text": "There was no story to read, and no words to translate. A kid, a guard, a dog. Anyone, anywhere, could understand it in a second."
+  },
+  {
+   "id": "p3_08c",
+   "start": 109.14,
+   "dur": 9.62,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_08c.wav",
+   "text": "Later, SYBO listed what had gone into it. Passion, street culture, fashion, animation, music, graffiti, skateboarding."
+  },
+  {
+   "id": "p3_09",
+   "start": 120.36,
+   "dur": 2.96,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_09.wav",
+   "text": "The whole game came down to three lanes of track."
+  },
+  {
+   "id": "p3_10",
+   "start": 123.82,
+   "dur": 6.0,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_10.wav",
+   "text": "Swipe left or right to change lanes. Swipe up to jump. Swipe down to roll."
+  },
+  {
+   "id": "p3_11",
+   "start": 130.32,
+   "dur": 6.84,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_11.wav",
+   "text": "Trains come at you. Some stand still. Some do not. There are barriers to jump, and barriers to roll under."
+  },
+  {
+   "id": "p3_12",
+   "start": 137.66,
+   "dur": 2.84,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_12.wav",
+   "text": "And the longer you run, the faster it gets."
+  },
+  {
+   "id": "p3_13",
+   "start": 142.0,
+   "dur": 5.32,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_13.wav",
+   "text": "Hit something head on, and the run is over. Stumble, and the Inspector is right behind you."
+  },
+  {
+   "id": "p3_13b",
+   "start": 147.82,
+   "dur": 8.36,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_13b.wav",
+   "text": "The game's designers found that good players were not really reacting. They were reading the track ahead, and switching lanes before their eyes had caught up."
+  },
+  {
+   "id": "p3_14",
+   "start": 157.58,
+   "dur": 8.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_14.wav",
+   "text": "Along the way you collect coins. A jetpack lifts you over the trains. Super sneakers make you jump higher. A magnet pulls the coins to you."
+  },
+  {
+   "id": "p3_15",
+   "start": 166.96,
+   "dur": 7.08,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_15.wav",
+   "text": "And there is the hoverboard. Double tap the screen, and for about thirty seconds, a crash does not end your run."
+  },
+  {
+   "id": "p3_16",
+   "start": 175.64,
+   "dur": 5.16,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_16.wav",
+   "text": "Coins buy new characters and new boards. Keys let you keep going after you crash."
+  },
+  {
+   "id": "p3_17",
+   "start": 181.3,
+   "dur": 4.88,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_17.wav",
+   "text": "The game would be free. The money would come from people who wanted more, and from ads."
+  },
+  {
+   "id": "p3_17b",
+   "start": 187.78,
+   "dur": 10.32,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_17b.wav",
+   "text": "It also had to run on almost anything. Not just the newest iPhone, but cheap phones with slow chips. Every coin spinning on the track had to cost as little as possible."
+  },
+  {
+   "id": "p3_18",
+   "start": 199.7,
+   "dur": 3.52,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_18.wav",
+   "text": "At its peak, the team that made it was just over ten people."
+  },
+  {
+   "id": "p3_19",
+   "start": 203.72,
+   "dur": 2.24,
+   "file": "/home/user/video-assets/subway/tts/ev/vincent/lines/p3_19.wav",
+   "text": "In about five months, they had finished it."
+  }
+ ]
+}

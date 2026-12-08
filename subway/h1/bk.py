@@ -109,6 +109,7 @@ def auto_snd(els, mp=None):
             if k == 'sd_talk' and e.get('text'): o.append(('type', _shift(at, .25), e.get('type', 2.4), 14))
             if e.get('done') is not None: o.append(('shimmer', _ref(e['done'])))
         elif k.startswith('ss_'):
+            if at is None: at = 0.
             # the Subway Surfers devices: a click when one appears, a roll and a landing for every count, typing for flaps and stamps, ticks for rows
             o.append(('ui', _ref(at)))
             if k == 'ss_score' and e.get('to') is not None: ra = _shift(at, .35); d = e.get('dur', 1.6); o += [('roll', _ref(ra), _end(ra, d)), ('land', _shift(ra, d))]
