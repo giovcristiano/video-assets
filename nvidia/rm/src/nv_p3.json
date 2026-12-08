@@ -1,0 +1,1343 @@
+{
+ "total": 144.465,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "Why build a supercomputer nobody asked for?",
+    "n": 3,
+    "title": "The Bet Nobody Wanted",
+    "qFirst": true
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "frame",
+   "comp": "t",
+   "props": {
+    "seed": 51,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nv1_die",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The NV1 chip itself \u00b7 Photo: FritzchensFritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "A graphics chip",
+      "sub": "pictured: the NV1, 1995, under the microscope",
+      "fit": "contain",
+      "zoom": [
+       1.0,
+       1.09
+      ],
+      "b": 1.2,
+      "sat": 1.15,
+      "vig": 0.3,
+      "labAt": [
+       "chip",
+       -0.3
+      ],
+      "out": [
+       "frame",
+       0.7
+      ]
+     },
+     {
+      "k": "grid",
+      "y": 130,
+      "cols": 34,
+      "rows": 19,
+      "cell": 30,
+      "mode": "all",
+      "at": [
+       "millions",
+       -0.6
+      ],
+      "x": 450
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": [
+       "millions",
+       -0.3
+      ],
+      "text": "one frame of this video: [[2,073,600]] pixels",
+      "s": 52,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 846,
+      "at": [
+       "same",
+       -0.3
+      ],
+      "text": "a graphics chip works them out at the same time",
+      "s": 38,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "flat": true
+   },
+   "start": 10.0,
+   "dur": 8.415,
+   "cues": {
+    "chip": 1.19,
+    "frame": 2.8,
+    "millions": 5.48,
+    "same": 6.72,
+    "L_p3_01": 0.15,
+    "E_p3_01": 7.915
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     14.88
+    ]
+   ]
+  },
+  {
+   "name": "chef",
+   "comp": "t",
+   "props": {
+    "seed": 52,
+    "els": [
+     {
+      "k": "znum",
+      "text": "CPU",
+      "s": 280,
+      "cap": "one brilliant chef",
+      "capAt": [
+       "chef",
+       -0.2
+      ],
+      "at": [
+       "cpu",
+       -0.3
+      ],
+      "sub": "[[one dish]] at a time",
+      "subAt": [
+       "dish",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 18.415,
+   "dur": 7.75,
+   "cues": {
+    "cpu": 1.36,
+    "chef": 2.72,
+    "any": 4.75,
+    "dish": 5.84,
+    "L_p3_02": 0.0,
+    "E_p3_02": 7.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.475
+    ]
+   ]
+  },
+  {
+   "name": "cooks",
+   "comp": "t",
+   "props": {
+    "seed": 53,
+    "els": [
+     {
+      "k": "t",
+      "y": 110,
+      "at": 0.1,
+      "text": "GPU",
+      "s": 160,
+      "wt": 800,
+      "c": "green",
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 306,
+      "at": [
+       "cooks",
+       -0.3
+      ],
+      "text": "a kitchen with thousands of line cooks",
+      "s": 40,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "grid",
+      "y": 430,
+      "cols": 42,
+      "rows": 9,
+      "cell": 36,
+      "round": true,
+      "mode": "one",
+      "speed": 40,
+      "at": "cooks",
+      "out": [
+       "once",
+       -0.1
+      ],
+      "x": 204
+     },
+     {
+      "k": "grid",
+      "y": 430,
+      "cols": 42,
+      "rows": 9,
+      "cell": 36,
+      "round": true,
+      "mode": "all",
+      "at": [
+       "once",
+       -0.1
+      ],
+      "x": 204
+     },
+     {
+      "k": "t",
+      "y": 810,
+      "at": [
+       "flip",
+       -0.3
+      ],
+      "text": "each one flips a burger",
+      "s": 46,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 880,
+      "at": [
+       "once",
+       -0.2
+      ],
+      "text": "all at once",
+      "s": 46,
+      "c": "green",
+      "cx": true
+     }
+    ]
+   },
+   "start": 26.165,
+   "dur": 8.44,
+   "cues": {
+    "gpu": 0.06,
+    "cooks": 1.81,
+    "flip": 4.4,
+    "once": 5.74,
+    "L_p3_03": 0.0,
+    "E_p3_03": 7.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "ticks",
+     27.975,
+     8,
+     0.14
+    ],
+    [
+     "ui",
+     31.805
+    ]
+   ]
+  },
+  {
+   "name": "science",
+   "comp": "t",
+   "props": {
+    "seed": 54,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "summit",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Summit, Oak Ridge National Laboratory \u00b7 Photo: Carlos Jones / ORNL \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "label": "Many small sums, all at once",
+      "sub": "pictured: Summit, a later supercomputer built on Nvidia chips \u00b7 Oak Ridge National Laboratory",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "hard",
+       -0.3
+      ],
+      "subAt": [
+       "burgers",
+       -0.4
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 34.605,
+   "dur": 7.65,
+   "cues": {
+    "sci": 0.42,
+    "hard": 2.96,
+    "burgers": 5.7,
+    "L_p3_04": -0.0,
+    "E_p3_04": 7.05
+   },
+   "enter": "fade",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": []
+  },
+  {
+   "name": "impossible",
+   "comp": "t",
+   "props": {
+    "seed": 55,
+    "els": [
+     {
+      "k": "zwords",
+      "top": "the trouble",
+      "text": "Getting a graphics card to do anything except graphics is close to [[impossible]]",
+      "s": 70,
+      "w": 1300,
+      "at": 0.25,
+      "textAt": [
+       "any",
+       -0.9
+      ]
+     }
+    ]
+   },
+   "start": 42.255,
+   "dur": 6.18,
+   "cues": {
+    "trouble": 0.03,
+    "any": 2.33,
+    "imp": 4.28,
+    "L_p3_05": -0.0,
+    "E_p3_05": 5.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "cuda",
+   "comp": "t",
+   "props": {
+    "seed": 56,
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2006",
+      "s": 220,
+      "at": [
+       "y06",
+       -0.2
+      ],
+      "out": [
+       "soft",
+       -0.2
+      ]
+     },
+     {
+      "k": "zdots",
+      "y": 290,
+      "at": [
+       "cuda",
+       -0.35
+      ],
+      "word": "CUDA",
+      "size": 44,
+      "gap": 12,
+      "sfx": [],
+      "x": 288
+     },
+     {
+      "k": "t",
+      "y": 760,
+      "at": [
+       "cuda",
+       0.5
+      ],
+      "text": "a piece of software, released by Nvidia in 2006",
+      "s": 40,
+      "c": "sub",
+      "cx": true
+     }
+    ]
+   },
+   "start": 48.435,
+   "dur": 5.065,
+   "cues": {
+    "y06": 0.32,
+    "soft": 2.42,
+    "cuda": 3.73,
+    "L_p3_06": -0.0,
+    "E_p3_06": 4.465
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.555
+    ]
+   ]
+  },
+  {
+   "name": "lets",
+   "comp": "t",
+   "props": {
+    "seed": 57,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "nv_cuda_page",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         42,
+         41,
+         555,
+         106
+        ],
+        "at": [
+         "lets",
+         0.2
+        ]
+       },
+       {
+        "b": [
+         1101,
+         171,
+         335,
+         48
+        ],
+        "at": [
+         "gp",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         42,
+         239,
+         287,
+         48
+        ],
+        "at": [
+         "gp",
+         0.08
+        ]
+       }
+      ],
+      "cap": "developer.nvidia.com: Nvidia's own CUDA page, as it reads today",
+      "out": [
+       "bn",
+       -0.75
+      ],
+      "at": 0.2
+     },
+     {
+      "k": "znum",
+      "cap": "Nvidia will spend, developing it, more than",
+      "pre": "$",
+      "to": 1,
+      "unit": "B",
+      "capAt": [
+       "bn",
+       -0.6
+      ],
+      "at": [
+       "bn",
+       -0.35
+      ],
+      "dur": 0.6
+     }
+    ]
+   },
+   "start": 53.5,
+   "dur": 8.73,
+   "cues": {
+    "lets": 0.35,
+    "gp": 2.46,
+    "bn": 6.22,
+    "L_p3_07": -0.0,
+    "E_p3_07": 4.0,
+    "L_p3_08": 4.5,
+    "E_p3_08": 8.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07",
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     53.5
+    ],
+    [
+     "mark",
+     54.05
+    ],
+    [
+     "mark",
+     55.76
+    ],
+    [
+     "mark",
+     56.04
+    ],
+    [
+     "roll",
+     59.37,
+     59.97
+    ],
+    [
+     "land",
+     59.97
+    ]
+   ]
+  },
+  {
+   "name": "cards",
+   "comp": "t",
+   "props": {
+    "seed": 58,
+    "els": [
+     {
+      "k": "card3d",
+      "y": 0,
+      "n": 2,
+      "layout": "row",
+      "ats": [
+       [
+        "builds",
+        -0.3
+       ],
+       [
+        "builds",
+        -0.1
+       ]
+      ],
+      "pos": [
+       0,
+       0.9,
+       0
+      ],
+      "scale": 0.66,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 770,
+      "at": [
+       "gaming",
+       -0.3
+      ],
+      "text": "CUDA, built into every gaming card",
+      "s": 54,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 852,
+      "at": [
+       "exp",
+       -0.3
+      ],
+      "text": "each one now costs more to produce",
+      "s": 38,
+      "c": "sub",
+      "cx": true
+     }
+    ]
+   },
+   "start": 62.23,
+   "dur": 7.26,
+   "cues": {
+    "builds": 0.6,
+    "gaming": 2.36,
+    "exp": 5.1,
+    "L_p3_09": -0.0,
+    "E_p3_09": 6.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     62.53
+    ],
+    [
+     "whoosh1",
+     62.73
+    ]
+   ]
+  },
+  {
+   "name": "nobody",
+   "comp": "t",
+   "props": {
+    "seed": 59,
+    "els": [
+     {
+      "k": "zwords",
+      "top": "outside a few computer science departments",
+      "text": "almost [[nobody]] cares",
+      "s": 120,
+      "at": [
+       "few",
+       -0.2
+      ],
+      "textAt": [
+       "nobody",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 69.49,
+   "dur": 4.497,
+   "cues": {
+    "few": 0.48,
+    "nobody": 2.46,
+    "L_p3_10": -0.0,
+    "E_p3_10": 3.897
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "street",
+   "comp": "t",
+   "props": {
+    "seed": 60,
+    "els": [
+     {
+      "k": "zlist",
+      "title": "Wall Street",
+      "w": 1000,
+      "s": 62,
+      "at": 0.15,
+      "items": [
+       {
+        "text": "Shareholders",
+        "note": "complain",
+        "at": [
+         "share",
+         -0.2
+        ]
+       },
+       {
+        "text": "Analysts",
+        "note": "scoff",
+        "at": [
+         "ana",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 73.987,
+   "dur": 5.575,
+   "cues": {
+    "ws": 0.03,
+    "share": 1.93,
+    "ana": 3.48,
+    "L_p3_11": -0.0,
+    "E_p3_11": 4.975
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     75.717
+    ],
+    [
+     "tick",
+     77.267
+    ]
+   ]
+  },
+  {
+   "name": "charge",
+   "comp": "t",
+   "props": {
+    "seed": 61,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "k8_jul08",
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         765,
+         159,
+         421,
+         26
+        ],
+        "at": [
+         "fail",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         683,
+         3,
+         334,
+         26
+        ],
+        "at": [
+         "fail",
+         1.5
+        ]
+       }
+      ],
+      "cap": "Nvidia filing with the SEC, 2 July 2008",
+      "out": [
+       "two",
+       -0.8
+      ],
+      "at": [
+       "jul",
+       -0.3
+      ]
+     },
+     {
+      "k": "zchips",
+      "y": 440,
+      "at": [
+       "two",
+       -0.6
+      ],
+      "fail": [
+       "two",
+       -0.1
+      ],
+      "n": 30,
+      "cols": 10,
+      "bad": [
+       2,
+       7,
+       9,
+       13,
+       16,
+       18,
+       24,
+       27
+      ],
+      "sfx": [],
+      "x": 170
+     },
+     {
+      "k": "znum",
+      "cap": "a charge of about",
+      "pre": "$",
+      "to": 200,
+      "unit": "M",
+      "s": 240,
+      "capAt": [
+       "two",
+       -0.6
+      ],
+      "at": [
+       "two",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "from a range of $150 million to $200 million",
+      "dx": 385
+     }
+    ],
+    "src": "The tray of chips is an illustration, not a count."
+   },
+   "start": 79.562,
+   "dur": 11.13,
+   "cues": {
+    "jul": 2.14,
+    "fail": 5.48,
+    "two": 8.67,
+    "L_p3_12": -0.0,
+    "E_p3_12": 10.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     81.102
+    ],
+    [
+     "mark",
+     84.942
+    ],
+    [
+     "mark",
+     86.542
+    ],
+    [
+     "roll",
+     87.882,
+     88.882
+    ],
+    [
+     "land",
+     88.882
+    ]
+   ]
+  },
+  {
+   "name": "cuts",
+   "comp": "t",
+   "props": {
+    "seed": 62,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "k8_sep08",
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         573,
+         5,
+         188,
+         26
+        ],
+        "at": [
+         "lays",
+         0
+        ]
+       },
+       {
+        "b": [
+         206,
+         32,
+         368,
+         26
+        ],
+        "at": [
+         "lays",
+         0.6
+        ]
+       },
+       {
+        "b": [
+         668,
+         32,
+         103,
+         26
+        ],
+        "at": [
+         "lays",
+         1.0
+        ]
+       }
+      ],
+      "cap": "Nvidia filing with the SEC, 18 September 2008",
+      "at": [
+       "lays",
+       -0.6
+      ]
+     }
+    ]
+   },
+   "start": 90.692,
+   "dur": 6.06,
+   "cues": {
+    "lays": 1.21,
+    "few": 2.87,
+    "L_p3_13": -0.0,
+    "E_p3_13": 5.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.002
+    ],
+    [
+     "mark",
+     91.902
+    ],
+    [
+     "mark",
+     92.502
+    ],
+    [
+     "mark",
+     92.902
+    ]
+   ]
+  },
+  {
+   "name": "flat",
+   "comp": "t",
+   "props": {
+    "seed": 63,
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2009 [[\u2013]] 2015",
+      "sub": "Nvidia's market value barely moves",
+      "at": [
+       "from",
+       -0.1
+      ],
+      "subAt": [
+       "barely",
+       -0.4
+      ],
+      "out": [
+       "eight",
+       -0.65
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "it sits between about",
+      "text": "$8.5[[B]] {{and}} $10[[B]]",
+      "s": 170,
+      "at": [
+       "eight",
+       -0.4
+      ],
+      "capAt": [
+       "eight",
+       -0.5
+      ]
+     }
+    ]
+   },
+   "start": 96.752,
+   "dur": 8.97,
+   "cues": {
+    "from": 0.25,
+    "barely": 3.65,
+    "eight": 6.06,
+    "ten": 6.97,
+    "L_p3_14": -0.0,
+    "E_p3_14": 8.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     96.902
+    ],
+    [
+     "ui",
+     102.412
+    ]
+   ]
+  },
+  {
+   "name": "rnd",
+   "comp": "t",
+   "props": {
+    "seed": 64,
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Huang keeps [[spending]]",
+      "s": 110,
+      "at": [
+       "keeps",
+       -0.3
+      ],
+      "out": [
+       "twelve",
+       -3.0
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "research and development, 2006 to 2017: nearly",
+      "pre": "$",
+      "to": 12,
+      "unit": "B",
+      "capAt": [
+       "twelve",
+       -2.6
+      ],
+      "at": [
+       "twelve",
+       -0.4
+      ],
+      "dur": 1.4,
+      "sub": "annual revenue in most of those years: [[under $10B]]",
+      "subAt": [
+       "single",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 105.722,
+   "dur": 15.175,
+   "cues": {
+    "keeps": 1.74,
+    "twelve": 6.7,
+    "rev": 11.58,
+    "single": 12.78,
+    "L_p3_15": -0.0,
+    "E_p3_15": 9.64,
+    "L_p3_16": 10.14,
+    "E_p3_16": 14.475
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15",
+    "p3_16"
+   ],
+   "snd": [
+    [
+     "roll",
+     112.022,
+     113.422
+    ],
+    [
+     "land",
+     113.422
+    ]
+   ]
+  },
+  {
+   "name": "tenyears",
+   "comp": "t",
+   "props": {
+    "seed": 65,
+    "els": [
+     {
+      "k": "zwords",
+      "text": "It took Wall Street about [[ten years]] to believe any of it was worth anything.",
+      "s": 72,
+      "w": 1300,
+      "at": [
+       "exec",
+       -0.2
+      ],
+      "by": "Bryan Catanzaro, Nvidia vice president, to Yahoo Finance in 2023 \u00b7 paraphrased",
+      "byAt": [
+       "exec",
+       0.6
+      ]
+     }
+    ]
+   },
+   "start": 120.897,
+   "dur": 7.33,
+   "cues": {
+    "exec": 0.39,
+    "ten": 3.24,
+    "L_p3_17": -0.0,
+    "E_p3_17": 6.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "allin",
+   "comp": "t",
+   "props": {
+    "seed": 66,
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "jensen1",
+      "pos": "40% 20%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Jensen Huang",
+      "role": "to students at Oregon State University, 2013",
+      "note": "photographed in 2026",
+      "at": [
+       "expl",
+       -0.25
+      ],
+      "quote": "\u201cWhen somebody goes [[all-in]], they can do things that you can\u2019t.\u201d",
+      "quoteAt": [
+       "q",
+       -0.2
+      ],
+      "qs": 52,
+      "tw": 860
+     }
+    ]
+   },
+   "start": 128.227,
+   "dur": 8.23,
+   "cues": {
+    "expl": 0.41,
+    "q": 3.6,
+    "L_p3_18": -0.0,
+    "E_p3_18": 7.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_18"
+   ],
+   "snd": [
+    [
+     "pop",
+     128.387
+    ]
+   ]
+  },
+  {
+   "name": "toronto",
+   "comp": "t",
+   "props": {
+    "seed": 67,
+    "map": {
+     "states": true,
+     "keys": [
+      [
+       0,
+       1400,
+       420,
+       2.4
+      ],
+      [
+       [
+        "toronto",
+        0.6
+       ],
+       1496,
+       381,
+       7.5
+      ],
+      [
+       60,
+       1497,
+       381,
+       8.4
+      ]
+     ],
+     "hl": {
+      "Canada": "bedroom"
+     },
+     "pins": [
+      {
+       "p": "toronto",
+       "at": "toronto",
+       "label": "Toronto",
+       "sub": "a bedroom \u00b7 2012"
+      }
+     ],
+     "routes": []
+    },
+    "els": [],
+    "flat": true
+   },
+   "start": 136.457,
+   "dur": 7.708,
+   "cues": {
+    "payoff": 1.66,
+    "bedroom": 4.08,
+    "toronto": 5.25,
+    "L_p3_19": -0.0,
+    "E_p3_19": 6.108
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     141.707
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 10.15,
+   "dur": 7.765,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_01.wav",
+   "text": "Here's the thing about a graphics chip. To draw one frame of a video game, it has to work out millions of pixels at the same time."
+  },
+  {
+   "id": "p3_02",
+   "start": 18.415,
+   "dur": 7.25,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_02.wav",
+   "text": "A normal processor, a C-P-U, is like one brilliant chef. It can cook anything, but one dish at a time."
+  },
+  {
+   "id": "p3_03",
+   "start": 26.165,
+   "dur": 7.84,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p3_03.wav",
+   "text": "A G-P-U is a kitchen with thousands of line cooks. Each one can only flip a burger... but they all flip at once."
+  },
+  {
+   "id": "p3_04",
+   "start": 34.605,
+   "dur": 7.05,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_04.wav",
+   "text": "And a few scientists start to notice something. A lot of the hardest problems in computing look like flipping a million burgers."
+  },
+  {
+   "id": "p3_05",
+   "start": 42.255,
+   "dur": 5.58,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_05.wav",
+   "text": "The trouble is, getting a graphics card to do anything except graphics is close to impossible."
+  },
+  {
+   "id": "p3_06",
+   "start": 48.435,
+   "dur": 4.465,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_06.wav",
+   "text": "So in 2006, Nvidia releases a piece of software called Kooda."
+  },
+  {
+   "id": "p3_07",
+   "start": 53.5,
+   "dur": 4.0,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_07.wav",
+   "text": "Kooda lets a programmer use a graphics card for general-purpose computing."
+  },
+  {
+   "id": "p3_08",
+   "start": 58.0,
+   "dur": 3.63,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_08.wav",
+   "text": "Nvidia will end up spending more than a billion dollars developing it."
+  },
+  {
+   "id": "p3_09",
+   "start": 62.23,
+   "dur": 6.66,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_09.wav",
+   "text": "And Huang builds support for it into Nvidia's gaming cards too, which makes every one of them more expensive to produce."
+  },
+  {
+   "id": "p3_10",
+   "start": 69.49,
+   "dur": 3.897,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_10.wav",
+   "text": "Outside a few computer science departments, almost nobody cares."
+  },
+  {
+   "id": "p3_11",
+   "start": 73.987,
+   "dur": 4.975,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_11.wav",
+   "text": "Wall Street certainly doesn't. Shareholders complain. Analysts scoff."
+  },
+  {
+   "id": "p3_12",
+   "start": 79.562,
+   "dur": 10.53,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_12.wav",
+   "text": "Then things get worse. In July 2008, Nvidia admits that some of its chips are failing at abnormal rates, and takes a charge of about two hundred million dollars."
+  },
+  {
+   "id": "p3_13",
+   "start": 90.692,
+   "dur": 5.46,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_13.wav",
+   "text": "That same year, it lays off staff. One of the very few times in its history that it does."
+  },
+  {
+   "id": "p3_14",
+   "start": 96.752,
+   "dur": 8.37,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_14.wav",
+   "text": "From 2009 to 2015, the company's market value barely moves. It sits between about eight and a half and ten billion dollars."
+  },
+  {
+   "id": "p3_15",
+   "start": 105.722,
+   "dur": 9.64,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_15.wav",
+   "text": "And the whole time, Huang keeps spending. Between 2006 and 2017, Nvidia puts nearly twelve billion dollars into research and development."
+  },
+  {
+   "id": "p3_16",
+   "start": 115.862,
+   "dur": 4.335,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_16.wav",
+   "text": "For most of those years, its annual revenue is in the single-digit billions."
+  },
+  {
+   "id": "p3_17",
+   "start": 120.897,
+   "dur": 6.73,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_17.wav",
+   "text": "One of his own executives would later say it took Wall Street about ten years to believe any of it was worth anything."
+  },
+  {
+   "id": "p3_18",
+   "start": 128.227,
+   "dur": 7.43,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_18.wav",
+   "text": "Huang's explanation, to a room of students in 2013: when somebody goes all in, they can do things that you can't."
+  },
+  {
+   "id": "p3_19",
+   "start": 136.457,
+   "dur": 6.108,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p3_19.wav",
+   "text": "What he doesn't know yet is that the payoff has already started. In a bedroom. In Toronto."
+  }
+ ]
+}

@@ -1,0 +1,1324 @@
+{
+ "total": 110.261,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "cc_chapter",
+   "props": {
+    "n": 3,
+    "title": "2.4 Million a Day",
+    "q": "How does a free game make money?",
+    "photo": "ls10",
+    "pos": "50% 50%"
+   },
+   "start": 0.0,
+   "dur": 7.8,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "forbes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "p_paananen11",
+      "at": 0,
+      "credit": "Ilkka Paananen at GDC Europe, 2011 \u00b7 Official GDC \u00b7 CC BY 2.0",
+      "label": "April 2013",
+      "sub": "Ilkka Paananen gives Forbes a number",
+      "subAt": [
+       "f",
+       -0.8
+      ],
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     }
+    ],
+    "seed": 42,
+    "flat": true
+   },
+   "start": 7.8,
+   "dur": 6.1,
+   "cues": {
+    "apr": 0.54,
+    "f": 3.36,
+    "L_p3_01": 0.4,
+    "E_p3_01": 5.2
+   },
+   "enter": "fade",
+   "lines": [
+    "p3_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.8
+    ]
+   ]
+  },
+  {
+   "name": "perday",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "inf_b",
+      "at": 0,
+      "hud": {
+       "name": "Supercell",
+       "lvl": 2,
+       "battle": false,
+       "shop": false,
+       "bars": [
+        {
+         "k": "gold",
+         "label": "Hay Day",
+         "text": "Game 1",
+         "show": [
+          "two",
+          -0.2
+         ]
+        },
+        {
+         "k": "elixir",
+         "label": "Clash of Clans",
+         "text": "Game 2",
+         "show": [
+          "two",
+          0.1
+         ]
+        }
+       ]
+      },
+      "big": {
+       "at": [
+        "n",
+        -0.5
+       ],
+       "runAt": [
+        "n",
+        -0.3
+       ],
+       "to": 2.4,
+       "dec": 1,
+       "pre": "$",
+       "unit": "M",
+       "s": 230,
+       "y": 330,
+       "top": "Two games, together",
+       "sub": "Every day",
+       "ss": 70,
+       "subAt": [
+        "ev",
+        -0.1
+       ]
+      },
+      "veil": 0.2
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 13.9,
+   "dur": 7.68,
+   "cues": {
+    "two": 1.01,
+    "n": 3.36,
+    "ev": 5.82,
+    "L_p3_02": 0.0,
+    "E_p3_02": 6.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.9
+    ],
+    [
+     "roll",
+     16.76,
+     17.96
+    ],
+    [
+     "land",
+     17.96
+    ]
+   ]
+  },
+  {
+   "name": "players",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "hay_b",
+      "at": 0,
+      "hud": {
+       "name": "Supercell",
+       "lvl": 2,
+       "battle": false,
+       "shop": false
+      },
+      "big": {
+       "at": [
+        "n",
+        -0.4
+       ],
+       "to": 8.5,
+       "dec": 1,
+       "unit": "M",
+       "s": 230,
+       "y": 330,
+       "top": "People playing every day",
+       "sub": "April 2013, about"
+      },
+      "veil": 0.2
+     }
+    ],
+    "seed": 44,
+    "flat": true
+   },
+   "start": 21.58,
+   "dur": 3.97,
+   "cues": {
+    "n": 0.37,
+    "L_p3_03": 0.0,
+    "E_p3_03": 3.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.58
+    ],
+    [
+     "roll",
+     21.55,
+     22.75
+    ],
+    [
+     "land",
+     22.75
+    ]
+   ]
+  },
+  {
+   "name": "nopay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_shop",
+      "at": 0,
+      "title": "Shop",
+      "h": 720,
+      "w": 1100,
+      "items": [
+       {
+        "name": "Most players",
+        "big": "Free",
+        "qty": "Never pay anything",
+        "qs": 34,
+        "price": "$0",
+        "c": "blue",
+        "at": [
+         "most",
+         -0.2
+        ]
+       },
+       {
+        "name": "A small share",
+        "sp": "s_gems5",
+        "qty": "Buy gems, skip timers",
+        "qs": 34,
+        "price": "Real money",
+        "ps": 36,
+        "hot": true,
+        "at": [
+         "small",
+         -0.3
+        ],
+        "pressAt": [
+         "gems",
+         0
+        ],
+        "sold": "Bought"
+       }
+      ],
+      "foot": "And that was enough",
+      "footAt": [
+       "en",
+       -0.4
+      ],
+      "veil": 0.16
+     }
+    ],
+    "seed": 45,
+    "flat": true,
+    "bg": [
+     {
+      "src": "giftcards",
+      "cap": "Eh\u00e9catl Cabrera \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.1166666666666667
+     },
+     {
+      "src": "phones5",
+      "cap": "Kskhh \u00b7 CC BY-SA 4.0",
+      "at": 2.966666666666667,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.333333333333334
+     },
+     {
+      "src": "gplaybooth",
+      "cap": "Solomon203 \u00b7 CC BY-SA 4.0",
+      "at": 6.183333333333334,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
+   },
+   "start": 25.55,
+   "dur": 9.655,
+   "cues": {
+    "most": 0.03,
+    "small": 4.35,
+    "gems": 5.42,
+    "en": 7.72,
+    "L_p3_04": 0.0,
+    "E_p3_04": 3.58,
+    "L_p3_05": 4.23,
+    "E_p3_05": 8.655
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04",
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     25.55
+    ],
+    [
+     "pop",
+     25.38
+    ],
+    [
+     "pop",
+     29.6
+    ],
+    [
+     "coin",
+     30.97
+    ]
+   ]
+  },
+  {
+   "name": "sixth",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_shop",
+      "at": 0,
+      "title": "Spring 2013",
+      "w": 680,
+      "h": 760,
+      "items": [
+       {
+        "name": "Supercell shares",
+        "big": "1/6",
+        "qty": "About a sixth",
+        "price": "\u20ac100M",
+        "at": [
+         "six",
+         -0.4
+        ],
+        "pressAt": [
+         "n",
+         0.4
+        ],
+        "sold": "Sold"
+       }
+      ],
+      "veil": 0.16
+     }
+    ],
+    "seed": 46,
+    "flat": true,
+    "bg": [
+     {
+      "src": "helsinki",
+      "cap": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.935
+     },
+     {
+      "src": "hq3",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 2.785,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
+   },
+   "start": 35.205,
+   "dur": 6.07,
+   "cues": {
+    "sp": 0.03,
+    "six": 1.88,
+    "n": 3.22,
+    "L_p3_06": 0.0,
+    "E_p3_06": 5.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.205
+    ],
+    [
+     "pop",
+     36.685
+    ],
+    [
+     "coin",
+     38.825
+    ]
+   ]
+  },
+  {
+   "name": "rev",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_bars",
+      "at": 0,
+      "veil": 0.3,
+      "title": "Supercell, by the year",
+      "h": 70,
+      "gap": 34,
+      "ts": 54,
+      "rows": [
+       {
+        "k": "gold",
+        "sp": "s_gold_mine",
+        "label": "Revenue, 2012",
+        "to": 101,
+        "pre": "$",
+        "unit": "M",
+        "frac": 0.113,
+        "at": [
+         "a",
+         -0.3
+        ],
+        "show": 0.3
+       },
+       {
+        "k": "gold",
+        "sp": "s_gold_storage",
+        "label": "Revenue, 2013",
+        "to": 892,
+        "pre": "$",
+        "unit": "M",
+        "at": [
+         "b",
+         -0.3
+        ],
+        "dur": 1.5
+       },
+       {
+        "k": "elixir",
+        "sp": "s_elixir_storage",
+        "label": "Profit before tax, 2013",
+        "to": 464,
+        "pre": "$",
+        "unit": "M",
+        "frac": 0.52,
+        "at": [
+         "c",
+         -0.3
+        ]
+       },
+       {
+        "k": "dark",
+        "sp": "s_th8",
+        "label": "Tax paid, 2013",
+        "to": 345,
+        "pre": "$",
+        "unit": "M",
+        "frac": 0.387,
+        "at": [
+         "d",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 47,
+    "flat": true,
+    "bg": [
+     {
+      "src": "ls15",
+      "cap": "Clash of Clans \u00b7 Supercell",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.802
+     },
+     {
+      "src": "helsinki2",
+      "cap": "William John Gauthier from Denmark \u00b7 CC BY-SA 2.0",
+      "at": 3.652,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 7.704000000000001
+     },
+     {
+      "src": "hq4",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 7.554,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 11.606
+     },
+     {
+      "src": "bridge",
+      "cap": "JIP \u00b7 CC BY-SA 4.0",
+      "at": 11.456,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 15.508000000000001
+     },
+     {
+      "src": "helsinki",
+      "cap": "Suomen Ilmakuva OY \u00b7 CC BY 4.0",
+      "at": 15.358,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
+   },
+   "start": 41.275,
+   "dur": 19.51,
+   "cues": {
+    "a": 1.75,
+    "b": 5.97,
+    "c": 9.78,
+    "d": 15.07,
+    "L_p3_07": 0.0,
+    "E_p3_07": 3.78,
+    "L_p3_08": 4.43,
+    "E_p3_08": 7.98,
+    "L_p3_09": 8.63,
+    "E_p3_09": 14.0,
+    "L_p3_09b": 14.65,
+    "E_p3_09b": 18.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07",
+    "p3_08",
+    "p3_09",
+    "p3_09b"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.275
+    ],
+    [
+     "roll",
+     42.725,
+     43.925
+    ],
+    [
+     "land",
+     43.925
+    ],
+    [
+     "roll",
+     46.945,
+     48.445
+    ],
+    [
+     "land",
+     48.445
+    ],
+    [
+     "roll",
+     50.755,
+     51.955
+    ],
+    [
+     "land",
+     51.955
+    ],
+    [
+     "roll",
+     56.045,
+     57.245
+    ],
+    [
+     "land",
+     57.245
+    ]
+   ]
+  },
+  {
+   "name": "japan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_chat",
+      "at": [
+       "two",
+       -0.4
+      ],
+      "clan": "Supercell",
+      "info": "Helsinki \u00b7 founded 2010",
+      "msgs": [
+       {
+        "kind": "join",
+        "text": "SoftBank joined the clan",
+        "at": [
+         "sb",
+         -0.1
+        ]
+       },
+       {
+        "kind": "join",
+        "text": "GungHo joined the clan",
+        "at": [
+         "gh",
+         -0.3
+        ]
+       }
+      ],
+      "big": {
+       "text": "October 2013",
+       "s": 96,
+       "top": "Two Japanese companies arrive",
+       "at": [
+        "two",
+        -0.2
+       ]
+      }
+     },
+     {
+      "k": "cc_clouds",
+      "at": 0,
+      "text": "October 2013",
+      "close": 0.05,
+      "open": [
+       "two",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 48,
+    "flat": true,
+    "bg": [
+     {
+      "src": "tokyo",
+      "cap": "Nalilord \u00b7 CC BY-SA 3.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.695
+     },
+     {
+      "src": "shiodome",
+      "cap": "Another Believer \u00b7 CC BY-SA 4.0",
+      "at": 3.545,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
+   },
+   "start": 60.785,
+   "dur": 7.59,
+   "cues": {
+    "oct": 0.66,
+    "two": 2.2,
+    "sb": 4.21,
+    "gh": 5.88,
+    "L_p3_10": -0.0,
+    "E_p3_10": 6.69
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     62.585
+    ],
+    [
+     "tick",
+     64.895
+    ],
+    [
+     "tick",
+     66.365
+    ],
+    [
+     "tick",
+     62.785
+    ],
+    [
+     "ui",
+     60.785
+    ]
+   ]
+  },
+  {
+   "name": "deal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_shop",
+      "at": 0,
+      "title": "October 2013",
+      "w": 700,
+      "h": 800,
+      "items": [
+       {
+        "name": "Share of Supercell",
+        "big": "51%",
+        "bs": 120,
+        "qty": "SoftBank and GungHo",
+        "qs": 34,
+        "price": "$1.53B",
+        "at": [
+         "p",
+         -0.3
+        ],
+        "pressAt": [
+         "n",
+         0.9
+        ],
+        "sold": "Sold"
+       }
+      ],
+      "foot": "Whole company: $3B",
+      "footAt": [
+       "v",
+       -0.5
+      ],
+      "veil": 0.16
+     }
+    ],
+    "seed": 49,
+    "flat": true,
+    "bg": [
+     {
+      "src": "softbank",
+      "cap": "\u3063 \u00b7 CC BY-SA 3.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.05
+     },
+     {
+      "src": "tokyo2",
+      "cap": "David Kernan \u00b7 CC BY 4.0",
+      "at": 2.9,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.2
+     },
+     {
+      "src": "shiodome",
+      "cap": "Another Believer \u00b7 CC BY-SA 4.0",
+      "at": 6.05,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 9.35
+     },
+     {
+      "src": "tokyo",
+      "cap": "Nalilord \u00b7 CC BY-SA 3.0",
+      "at": 9.2,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     }
+    ]
+   },
+   "start": 68.375,
+   "dur": 12.595,
+   "cues": {
+    "p": 0.92,
+    "n": 3.05,
+    "v": 4.0,
+    "old": 7.365,
+    "L_p3_11": -0.0,
+    "E_p3_11": 5.585,
+    "L_p3_12": 6.285,
+    "E_p3_12": 11.595
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11",
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     68.375
+    ],
+    [
+     "pop",
+     68.995
+    ],
+    [
+     "coin",
+     72.325
+    ]
+   ]
+  },
+  {
+   "name": "android",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_popup",
+      "at": 0,
+      "close": [
+       "L_p3_13b",
+       -0.25
+      ],
+      "title": "Google Play",
+      "sp": "s_th9",
+      "sw": 250,
+      "w": 1150,
+      "h": 540,
+      "lines": [
+       {
+        "text": "7 October 2013",
+        "s": 46
+       },
+       {
+        "g": true,
+        "text": "Android",
+        "s": 120,
+        "at": [
+         "and",
+         -0.2
+        ],
+        "hold": true
+       },
+       {
+        "text": "Clash of Clans finally arrives",
+        "s": 40,
+        "at": [
+         "and",
+         0.1
+        ],
+        "hold": true
+       }
+      ],
+      "veil": 0.16
+     },
+     {
+      "k": "cc_timer",
+      "at": [
+       "L_p3_13b",
+       -0.2
+      ],
+      "sp": "s_th9",
+      "w": 320,
+      "title": "Apple devices only",
+      "name": "Before Android",
+      "steps": [
+       {
+        "at": [
+         "L_p3_13b",
+         -0.1
+        ],
+        "text": "14 months",
+        "frac": 0.92
+       }
+      ]
+     }
+    ],
+    "seed": 50,
+    "flat": true,
+    "bg": [
+     {
+      "src": "nexus5",
+      "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 2.0999999999999996
+     },
+     {
+      "src": "s4",
+      "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "at": 1.9499999999999997,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 4.3
+     },
+     {
+      "src": "nexus5b",
+      "cap": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "at": 4.1499999999999995,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
+   },
+   "start": 80.97,
+   "dur": 11.36,
+   "cues": {
+    "d": 1.09,
+    "and": 5.34,
+    "f": 6.88,
+    "ap": 9.07,
+    "L_p3_13": -0.0,
+    "E_p3_13": 6.04,
+    "L_p3_13b": 6.69,
+    "E_p3_13b": 10.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13",
+    "p3_13b"
+   ],
+   "snd": [
+    [
+     "ui",
+     80.97
+    ],
+    [
+     "tick",
+     86.11
+    ],
+    [
+     "tick",
+     86.41
+    ],
+    [
+     "ui",
+     87.46
+    ],
+    [
+     "tick",
+     87.56
+    ]
+   ]
+  },
+  {
+   "name": "annie",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "ride_c",
+      "at": 0
+     },
+     {
+      "k": "cc_league",
+      "at": 0,
+      "veil": 0.35,
+      "title": "The most profitable mobile game in the world",
+      "sub": "According to App Annie",
+      "stops": [
+       {
+        "x": 0.955,
+        "y": 0.12,
+        "label": "2013",
+        "sub": "Number one",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "x": 0.955,
+        "y": 0.12,
+        "label": "2014",
+        "sub": "Number one again",
+        "at": [
+         "b",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 92.33,
+   "dur": 8.6,
+   "cues": {
+    "aa": 1.32,
+    "a": 4.67,
+    "b": 6.21,
+    "L_p3_14": -0.0,
+    "E_p3_14": 7.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     92.33
+    ],
+    [
+     "ui",
+     92.33
+    ],
+    [
+     "tick",
+     96.8
+    ],
+    [
+     "tick",
+     98.44
+    ]
+   ]
+  },
+  {
+   "name": "name",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "ride_d",
+      "at": 0,
+      "label": "A problem with its own name",
+      "labAt": [
+       "prob",
+       -0.3
+      ],
+      "out": [
+       "L_p3_16",
+       0.9
+      ]
+     },
+     {
+      "k": "cc_war",
+      "at": [
+       "L_p3_16",
+       0.9
+      ],
+      "a": {
+       "name": "Clan"
+      },
+      "b": {
+       "name": "Clan"
+      },
+      "n": 5,
+      "phases": [
+       {
+        "at": [
+         "not",
+         -0.3
+        ],
+        "text": "Clan against clan: not in the game",
+        "c": "#ff9a88"
+       }
+      ]
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 100.93,
+   "dur": 9.031,
+   "cues": {
+    "prob": 1.13,
+    "called": 3.44,
+    "not": 6.51,
+    "L_p3_15": 0.0,
+    "E_p3_15": 2.66,
+    "L_p3_16": 3.41,
+    "E_p3_16": 7.731
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15",
+    "p3_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     100.93
+    ],
+    [
+     "ui",
+     105.24
+    ],
+    [
+     "tick",
+     107.14
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 8.2,
+   "dur": 4.8,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_01.wav",
+   "text": "In April 2013, Paananen gave an interview to Forbes, and shared a number."
+  },
+  {
+   "id": "p3_02",
+   "start": 13.9,
+   "dur": 6.68,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_02.wav",
+   "text": "Supercell had two games. Together they were making 2.4 million dollars. Every day."
+  },
+  {
+   "id": "p3_03",
+   "start": 21.58,
+   "dur": 3.07,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_03.wav",
+   "text": "About eight and a half million people were playing them daily."
+  },
+  {
+   "id": "p3_04",
+   "start": 25.55,
+   "dur": 3.58,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_04.wav",
+   "text": "Most of them never paid anything. The game did not need them to."
+  },
+  {
+   "id": "p3_05",
+   "start": 29.78,
+   "dur": 4.425,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_05.wav",
+   "text": "A small share of players bought gems, to skip the timers, and that was enough."
+  },
+  {
+   "id": "p3_06",
+   "start": 35.205,
+   "dur": 5.17,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_06.wav",
+   "text": "That spring, Supercell sold about a sixth of its shares for 100 million euros."
+  },
+  {
+   "id": "p3_07",
+   "start": 41.275,
+   "dur": 3.78,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_07.wav",
+   "text": "The year before, its revenue had been 101 million dollars."
+  },
+  {
+   "id": "p3_08",
+   "start": 45.705,
+   "dur": 3.55,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_08.wav",
+   "text": "In 2013, it was 892 million."
+  },
+  {
+   "id": "p3_09",
+   "start": 49.905,
+   "dur": 5.37,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_09.wav",
+   "text": "More than half of that, 464 million dollars, was profit before tax."
+  },
+  {
+   "id": "p3_09b",
+   "start": 55.925,
+   "dur": 3.86,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_09b.wav",
+   "text": "It paid 345 million dollars in tax that year."
+  },
+  {
+   "id": "p3_10",
+   "start": 60.785,
+   "dur": 6.69,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_10.wav",
+   "text": "Then, in October 2013, two Japanese companies arrived. SoftBank, and the game maker GungHo."
+  },
+  {
+   "id": "p3_11",
+   "start": 68.375,
+   "dur": 5.585,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_11.wav",
+   "text": "Together they bought 51 percent of Supercell, for 1.53 billion dollars."
+  },
+  {
+   "id": "p3_12",
+   "start": 74.66,
+   "dur": 5.31,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_12.wav",
+   "text": "That valued a company three years old, with two games, at 3 billion dollars."
+  },
+  {
+   "id": "p3_13",
+   "start": 80.97,
+   "dur": 6.04,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_13.wav",
+   "text": "The same month, on the 7th of October 2013, Clash of Clans finally arrived on Android."
+  },
+  {
+   "id": "p3_13b",
+   "start": 87.66,
+   "dur": 3.77,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_13b.wav",
+   "text": "For fourteen months, it had made its fortune on Apple devices alone."
+  },
+  {
+   "id": "p3_14",
+   "start": 92.33,
+   "dur": 7.6,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_14.wav",
+   "text": "According to the analysts at App Annie, it was the most profitable mobile game in the world in 2013. And again in 2014."
+  },
+  {
+   "id": "p3_15",
+   "start": 100.93,
+   "dur": 2.66,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_15.wav",
+   "text": "But the game still had a problem with its own name."
+  },
+  {
+   "id": "p3_16",
+   "start": 104.34,
+   "dur": 4.321,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p3_16.wav",
+   "text": "It was called Clash of Clans. And the clans could not clash."
+  }
+ ],
+ "t0": 327.33
+}

@@ -1,0 +1,1875 @@
+{
+ "total": 171.076,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "What if you didn't throw the rocket away?",
+    "n": 6,
+    "title": "The Landing",
+    "photo": "ng20_landing",
+    "cap": "A Falcon 9 booster lands at Cape Canaveral, 30 January 2024 \u00b7 Photo: NASA/Kim Shiflett",
+    "pos": "50% 38%",
+    "b": 0.62
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "once",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "soyuz",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Soyuz launch pad, Baikonur, 2018 \u00b7 Photo: NASA/Joel Kowsky",
+      "label": "For nearly sixty years",
+      "sub": "almost every rocket that reached orbit was used exactly once",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "sixty",
+       -0.4
+      ],
+      "subAt": [
+       "orbit",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 92,
+    "flat": true
+   },
+   "start": 9.6,
+   "dur": 6.499,
+   "cues": {
+    "sixty": 0.5,
+    "orbit": 3.14,
+    "once": 4.48,
+    "L_p6_01": 0.0,
+    "E_p6_01": 6.099
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "sea",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "profile",
+      "y": 200,
+      "w": 1420,
+      "h": 660,
+      "pts": [
+       [
+        0.06,
+        0.0
+       ],
+       [
+        0.1,
+        0.34
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.42,
+        0.86
+       ],
+       [
+        0.7,
+        0.95
+       ],
+       [
+        0.96,
+        0.98
+       ]
+      ],
+      "go": [
+       [
+        "first",
+        -0.4
+       ],
+       [
+        "burn",
+        1.2
+       ]
+      ],
+      "veh": "falcon9",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0.36,
+        "at": [
+         "burn",
+         0.2
+        ],
+        "label": "First stage: done",
+        "sub": "after about two and a half minutes",
+        "side": "left"
+       },
+       {
+        "u": 1,
+        "at": [
+         "burn",
+         1.2
+        ],
+        "label": "payload carries on",
+        "side": "left",
+        "dy": -60
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.26,
+         0.72
+        ],
+        [
+         0.5,
+         0.6
+        ],
+        [
+         0.6,
+         0.0
+        ]
+       ],
+       "at": [
+        "sea",
+        -0.9
+       ],
+       "d": 1.6,
+       "c": "#ff5b4d"
+      },
+      "x": 250
+     }
+    ],
+    "seed": 93,
+    "fit": [
+     1.121,
+     -2.0,
+     33.0,
+     962.0,
+     488.0
+    ]
+   },
+   "start": 16.099,
+   "dur": 5.96,
+   "cues": {
+    "exp": 0.11,
+    "first": 1.6,
+    "burn": 3.09,
+    "sea": 4.82,
+    "L_p6_02": 0.0,
+    "E_p6_02": 5.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_02"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     17.299
+    ],
+    [
+     "ui",
+     19.389
+    ],
+    [
+     "ui",
+     20.389
+    ]
+   ]
+  },
+  {
+   "name": "airliner",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 94,
+    "map": {
+     "keys": [
+      [
+       0,
+       1740,
+       350,
+       3.2
+      ],
+      [
+       5.5,
+       1700,
+       360,
+       3.6
+      ]
+     ],
+     "pins": [
+      {
+       "p": "london",
+       "at": [
+        "lon",
+        -0.3
+       ],
+       "label": "London",
+       "side": "left",
+       "dy": -40
+      },
+      {
+       "p": "newyork",
+       "at": [
+        "ny",
+        -0.2
+       ],
+       "label": "New York",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": "london",
+       "b": "newyork",
+       "at": [
+        "lon",
+        0
+       ],
+       "d": 2.2,
+       "lift": 0.16,
+       "head": true
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 22.059,
+   "dur": 5.4,
+   "cues": {
+    "imag": 0.03,
+    "lon": 2.15,
+    "ny": 2.71,
+    "scrap": 3.53,
+    "L_p6_03": 0.0,
+    "E_p6_03": 5.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.909
+    ],
+    [
+     "ui",
+     24.569
+    ],
+    [
+     "whoosh1",
+     24.209
+    ]
+   ]
+  },
+  {
+   "name": "plan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "profile",
+      "y": 200,
+      "w": 1420,
+      "h": 660,
+      "pts": [
+       [
+        0.06,
+        0.0
+       ],
+       [
+        0.1,
+        0.34
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.42,
+        0.86
+       ],
+       [
+        0.7,
+        0.95
+       ],
+       [
+        0.96,
+        0.98
+       ]
+      ],
+      "go": [
+       0.2,
+       [
+        "back",
+        0.3
+       ]
+      ],
+      "veh": "falcon9",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0.36,
+        "at": [
+         "back",
+         -0.3
+        ],
+        "label": "First stage lets go",
+        "side": "left"
+       },
+       {
+        "u": 0.0,
+        "at": [
+         "land",
+         0.7
+        ],
+        "label": "Lands standing up",
+        "c": "#35d68f",
+        "side": "below"
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.26,
+         0.72
+        ],
+        [
+         0.42,
+         0.9
+        ],
+        [
+         0.07,
+         0.0
+        ]
+       ],
+       "at": [
+        "back",
+        0.2
+       ],
+       "d": 2.6
+      },
+      "x": 250
+     }
+    ],
+    "seed": 95,
+    "fit": [
+     1.135,
+     16.0,
+     -3.0,
+     944.0,
+     524.0
+    ]
+   },
+   "start": 27.459,
+   "dur": 5.08,
+   "cues": {
+    "plan": 0.73,
+    "back": 1.39,
+    "land": 3.28,
+    "L_p6_04": 0.0,
+    "E_p6_04": 4.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     27.659
+    ],
+    [
+     "ui",
+     28.549
+    ],
+    [
+     "ui",
+     31.439
+    ]
+   ]
+  },
+  {
+   "name": "crs7",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "June [[28]] 2015",
+      "at": [
+       "date",
+       -0.3
+      ],
+      "out": [
+       "cargo",
+       -1.05
+      ]
+     },
+     {
+      "k": "profile",
+      "y": 170,
+      "w": 1000,
+      "h": 700,
+      "pts": [
+       [
+        0.1,
+        0.0
+       ],
+       [
+        0.12,
+        0.3
+       ],
+       [
+        0.2,
+        0.58
+       ],
+       [
+        0.36,
+        0.82
+       ],
+       [
+        0.7,
+        0.96
+       ]
+      ],
+      "go": [
+       [
+        "cargo",
+        -0.8
+       ],
+       [
+        "breaks",
+        0.2
+       ]
+      ],
+      "fail": {
+       "u": 0.62,
+       "at": [
+        "breaks",
+        0.2
+       ]
+      },
+      "veh": "falcon9",
+      "vh": 130,
+      "ev": [
+       {
+        "u": 0.62,
+        "at": [
+         "breaks",
+         0.2
+        ],
+        "label": "Breaks apart",
+        "sub": "less than three minutes in",
+        "c": "#ff5b4d",
+        "side": "left",
+        "dy": -74
+       }
+      ],
+      "x": 420
+     }
+    ],
+    "seed": 96,
+    "fit": [
+     1.2,
+     0,
+     0,
+     960,
+     540
+    ]
+   },
+   "start": 32.539,
+   "dur": 9.7,
+   "cues": {
+    "bad": 0.17,
+    "date": 1.58,
+    "cargo": 5.19,
+    "breaks": 6.25,
+    "three": 7.49,
+    "L_p6_05": 0.0,
+    "E_p6_05": 9.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.819
+    ],
+    [
+     "whoosh1",
+     36.929
+    ],
+    [
+     "ui",
+     38.989
+    ],
+    [
+     "thud",
+     38.989
+    ]
+   ]
+  },
+  {
+   "name": "strut",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 152,
+      "at": 0.3,
+      "text": "the likely cause: a single faulty steel strut",
+      "s": 38,
+      "c": "sub",
+      "out": [
+       "six",
+       -0.95
+      ],
+      "cx": true
+     },
+     {
+      "k": "strut",
+      "y": 200,
+      "size": 720,
+      "at": 0.1,
+      "snapAt": [
+       "strut",
+       -0.1
+      ],
+      "outer": "SECOND-STAGE OXYGEN TANK",
+      "inner": "HELIUM BOTTLE",
+      "x": 410,
+      "out": [
+       "six",
+       -0.95
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the next Falcon 9 does not fly for",
+      "text": "6 [[months]]",
+      "s": 240,
+      "capAt": [
+       "six",
+       -0.75
+      ],
+      "at": [
+       "six",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 97,
+    "fit": [
+     1.2,
+     0,
+     30,
+     960,
+     540
+    ]
+   },
+   "start": 42.239,
+   "dur": 6.88,
+   "cues": {
+    "cause": 0.16,
+    "strut": 2.14,
+    "next": 3.53,
+    "six": 5.35,
+    "L_p6_06": 0.0,
+    "E_p6_06": 3.11,
+    "L_p6_07": 3.41,
+    "E_p6_07": 6.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06",
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.339
+    ],
+    [
+     "snip",
+     44.279
+    ],
+    [
+     "ui",
+     47.189
+    ]
+   ]
+  },
+  {
+   "name": "dec21",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "December [[21]] 2015",
+      "sub": "eleven satellites delivered",
+      "at": 0.15,
+      "subAt": [
+       "sat",
+       -0.2
+      ],
+      "out": [
+       "turn",
+       -0.35
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "lz1",
+      "ext": "jpg",
+      "at": [
+       "turn",
+       -0.25
+      ],
+      "credit": "A Falcon 9 booster coming down at Landing Zone 1 (a later flight, 2024) \u00b7 Photo: NASA/Kim Shiflett",
+      "label": "Landed",
+      "sub": "upright, at Cape Canaveral",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "lands",
+       -0.2
+      ],
+      "subAt": [
+       "cape",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 49.119,
+   "dur": 10.47,
+   "cues": {
+    "date": 0.03,
+    "sat": 3.51,
+    "turn": 6.52,
+    "lands": 7.99,
+    "cape": 8.94,
+    "L_p6_08": 0.0,
+    "E_p6_08": 7.52,
+    "L_p6_09": 7.82,
+    "E_p6_09": 9.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08",
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     49.269
+    ]
+   ]
+  },
+  {
+   "name": "rev",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "space_land",
+      "w": 1400,
+      "hl": [],
+      "cap": "Space.com, 21 December 2015",
+      "out": [
+       "noone",
+       -0.55
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cNo one has ever brought an orbital class booster back [[intact]].\u201d",
+      "s": 80,
+      "at": [
+       "noone",
+       -0.4
+      ],
+      "by": "Elon Musk, 21 December 2015",
+      "byAt": [
+       "intact",
+       0.4
+      ]
+     }
+    ],
+    "seed": 99
+   },
+   "start": 59.589,
+   "dur": 7.96,
+   "cues": {
+    "rev": 0.96,
+    "noone": 2.75,
+    "intact": 6.21,
+    "L_p6_10": 0.0,
+    "E_p6_10": 7.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.589
+    ]
+   ]
+  },
+  {
+   "name": "bezos",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 150,
+      "at": [
+       "blue",
+       -0.2
+      ],
+      "text": "New Shepard",
+      "s": 60,
+      "w": 700,
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 232,
+      "at": [
+       "month",
+       -0.2
+      ],
+      "text": "Blue Origin, November 2015 \u00b7 straight up and down",
+      "s": 28,
+      "c": "sub",
+      "x": 252
+     },
+     {
+      "k": "profile",
+      "y": 330,
+      "w": 560,
+      "h": 560,
+      "pts": [
+       [
+        0.5,
+        0.0
+       ],
+       [
+        0.5,
+        0.5
+       ],
+       [
+        0.5,
+        0.9
+       ]
+      ],
+      "go": [
+       [
+        "up",
+        -1.2
+       ],
+       [
+        "up",
+        0.1
+       ]
+      ],
+      "veh": "booster",
+      "vh": 90,
+      "ev": [
+       {
+        "u": 1,
+        "at": [
+         "up",
+         0.1
+        ],
+        "label": "space, briefly",
+        "side": "left"
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.56,
+         0.9
+        ],
+        [
+         0.56,
+         0.45
+        ],
+        [
+         0.56,
+         0.0
+        ]
+       ],
+       "at": [
+        "up",
+        0.2
+       ],
+       "d": 1.4
+      },
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 150,
+      "at": [
+       "this",
+       -0.2
+      ],
+      "text": "Falcon 9",
+      "s": 60,
+      "w": 700,
+      "x": 1010
+     },
+     {
+      "k": "t",
+      "y": 232,
+      "at": [
+       "this",
+       0.2
+      ],
+      "text": "SpaceX, December 2015 \u00b7 on its way to orbit",
+      "s": 28,
+      "c": "sub",
+      "x": 1012
+     },
+     {
+      "k": "profile",
+      "y": 330,
+      "w": 760,
+      "h": 560,
+      "pts": [
+       [
+        0.06,
+        0.0
+       ],
+       [
+        0.1,
+        0.34
+       ],
+       [
+        0.22,
+        0.66
+       ],
+       [
+        0.42,
+        0.86
+       ],
+       [
+        0.7,
+        0.95
+       ],
+       [
+        0.96,
+        0.98
+       ]
+      ],
+      "go": [
+       [
+        "this",
+        0
+       ],
+       [
+        "orbit",
+        0.6
+       ]
+      ],
+      "veh": "falcon9",
+      "vh": 90,
+      "ev": [
+       {
+        "u": 1,
+        "at": [
+         "orbit",
+         0.6
+        ],
+        "label": "on to orbit",
+        "side": "left",
+        "dy": -50
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.26,
+         0.72
+        ],
+        [
+         0.42,
+         0.9
+        ],
+        [
+         0.07,
+         0.0
+        ]
+       ],
+       "at": [
+        "orbit",
+        -0.2
+       ],
+       "d": 2
+      },
+      "x": 1010
+     }
+    ],
+    "seed": 100
+   },
+   "start": 67.549,
+   "dur": 9.73,
+   "cues": {
+    "jeff": 0.1,
+    "blue": 1.38,
+    "month": 3.28,
+    "up": 5.55,
+    "this": 7.0,
+    "orbit": 8.26,
+    "L_p6_11": 0.0,
+    "E_p6_11": 9.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     71.899
+    ],
+    [
+     "ui",
+     73.199
+    ],
+    [
+     "whoosh1",
+     74.549
+    ],
+    [
+     "ui",
+     76.409
+    ]
+   ]
+  },
+  {
+   "name": "ocisly",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "April [[2016]]",
+      "at": 0.15,
+      "out": [
+       "ship",
+       -0.45
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_sea",
+      "w": 1400,
+      "hl": [],
+      "cap": "Space.com, April 2016",
+      "out": [
+       "name",
+       -0.8
+      ],
+      "at": [
+       "ship",
+       -0.3
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "the ship: a robotic barge called",
+      "text": "Of Course I Still Love You",
+      "s": 100,
+      "at": [
+       "name",
+       -0.65
+      ]
+     }
+    ],
+    "seed": 101
+   },
+   "start": 77.279,
+   "dur": 8.325,
+   "cues": {
+    "apr": 0.03,
+    "ship": 2.79,
+    "barge": 4.955,
+    "name": 6.455,
+    "L_p6_12": 0.0,
+    "E_p6_12": 4.005,
+    "L_p6_13": 4.305,
+    "E_p6_13": 7.825
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_12",
+    "p6_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     77.429
+    ],
+    [
+     "paper",
+     79.469
+    ]
+   ]
+  },
+  {
+   "name": "amos",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "f9_2012",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 on the same pad, Launch Complex 40, May 2012 \u00b7 Photo: NASA",
+      "label": "September 2016",
+      "sub": "a Falcon 9 explodes on the pad during a routine fuelling test",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "sep",
+       -0.3
+      ],
+      "subAt": [
+       "exp",
+       -0.3
+      ],
+      "out": [
+       "sat",
+       -0.3
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_amos",
+      "w": 1400,
+      "hl": [],
+      "veil": 0.6,
+      "cap": "Space.com, September 2016",
+      "out": [
+       "sat",
+       -0.3
+      ],
+      "at": [
+       "fuel",
+       0.3
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "it takes with it a satellite worth",
+      "pre": "$",
+      "to": 300,
+      "unit": "M",
+      "at": [
+       "sat",
+       0.2
+      ],
+      "dur": 1.0,
+      "sub": "one that Facebook had planned to use to bring internet to Africa",
+      "subAt": [
+       "fb",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 102,
+    "flat": true
+   },
+   "start": 85.604,
+   "dur": 14.45,
+   "cues": {
+    "sep": 0.69,
+    "exp": 3.12,
+    "fuel": 5.49,
+    "sat": 7.873,
+    "fb": 10.993,
+    "africa": 13.353,
+    "L_p6_14": 0.0,
+    "E_p6_14": 6.663,
+    "L_p6_15": 6.963,
+    "E_p6_15": 14.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_14",
+    "p6_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.094
+    ],
+    [
+     "roll",
+     93.677,
+     94.677
+    ],
+    [
+     "land",
+     94.677
+    ]
+   ]
+  },
+  {
+   "name": "helium",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "strut",
+      "y": 160,
+      "size": 760,
+      "at": 0.1,
+      "hotAt": [
+       "he",
+       0.3
+      ],
+      "outer": "OXYGEN TANK",
+      "inner": "HELIUM TANK",
+      "x": 390
+     }
+    ],
+    "seed": 103,
+    "fit": [
+     1.185,
+     -141.0,
+     3.0,
+     1116.0,
+     518.0
+    ]
+   },
+   "start": 100.054,
+   "dur": 4.62,
+   "cues": {
+    "cause": 0.11,
+    "he": 1.15,
+    "ox": 3.09,
+    "L_p6_16": 0.0,
+    "E_p6_16": 4.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     100.154
+    ],
+    [
+     "thud",
+     101.504
+    ]
+   ]
+  },
+  {
+   "name": "reflight",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "March [[30]] 2017",
+      "at": 0.15,
+      "out": [
+       "boost",
+       -0.3
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_reuse",
+      "w": 1400,
+      "hl": [],
+      "cap": "Space.com, March 2017",
+      "at": [
+       "boost",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 104
+   },
+   "start": 104.674,
+   "dur": 10.72,
+   "cues": {
+    "date": 0.03,
+    "boost": 3.04,
+    "again": 4.2,
+    "lands": 5.94,
+    "used": 7.23,
+    "new": 9.44,
+    "L_p6_17": 0.0,
+    "E_p6_17": 6.79,
+    "L_p6_18": 7.09,
+    "E_p6_18": 10.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_17",
+    "p6_18"
+   ],
+   "snd": [
+    [
+     "ui",
+     104.824
+    ],
+    [
+     "paper",
+     107.264
+    ]
+   ]
+  },
+  {
+   "name": "heavy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sx_fh",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "vig": 0.4,
+      "out": [
+       "road",
+       -0.4
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "fh_landing",
+      "ext": "jpg",
+      "at": [
+       "road",
+       -0.5
+      ],
+      "credit": "Two Falcon Heavy boosters coming home together, 6 February 2018 \u00b7 Photo: NASA/Kim Shiflett",
+      "label": "Falcon Heavy, 6 February 2018",
+      "sub": "test payload: a Tesla Roadster, with a dummy called Starman at the wheel",
+      "pos": "50% 45%",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "road",
+       -0.1
+      ],
+      "subAt": [
+       "road",
+       0.3
+      ]
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 115.394,
+   "dur": 9.95,
+   "cues": {
+    "year": 0.03,
+    "three": 1.99,
+    "fh": 3.69,
+    "road": 6.1,
+    "star": 8.22,
+    "L_p6_19": 0.0,
+    "E_p6_19": 9.55
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_19"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n530",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "what reuse did",
+      "text": "March [[2026]]",
+      "at": [
+       "mar",
+       -0.5
+      ],
+      "out": [
+       "n",
+       -0.8
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "booster landings",
+      "to": 530,
+      "unit": "+",
+      "at": [
+       "n",
+       -0.6
+      ],
+      "dur": 1.4,
+      "sub": "one of them has flown [[34]] missions",
+      "subAt": [
+       "m",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 106
+   },
+   "start": 125.344,
+   "dur": 11.03,
+   "cues": {
+    "look": 0.03,
+    "mar": 2.27,
+    "n": 5.76,
+    "one": 8.12,
+    "m": 9.08,
+    "L_p6_20": -0.0,
+    "E_p6_20": 1.82,
+    "L_p6_21": 2.12,
+    "E_p6_21": 10.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_20",
+    "p6_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     127.114
+    ],
+    [
+     "roll",
+     130.504,
+     131.904
+    ],
+    [
+     "land",
+     131.904
+    ]
+   ]
+  },
+  {
+   "name": "fleet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "pad39a_air",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "SpaceX's pad 39A at Kennedy Space Center, January 2021 \u00b7 Photo: NASA/Ben Smegelsky",
+      "label": "24 boosters",
+      "sub": "each cleared to fly 40 times",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "fleet",
+       -0.3
+      ],
+      "subAt": [
+       "forty",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 107,
+    "flat": true
+   },
+   "start": 136.374,
+   "dur": 5.21,
+   "cues": {
+    "fleet": 0.81,
+    "forty": 3.58,
+    "L_p6_22": -0.0,
+    "E_p6_22": 4.81
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_22"
+   ],
+   "snd": []
+  },
+  {
+   "name": "log",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "of roughly 650 launches, more than",
+      "to": 540,
+      "unit": "+",
+      "capAt": 0.2,
+      "at": [
+       "re",
+       -0.5
+      ],
+      "dur": 1.2,
+      "sub": "were on a rocket that had flown before",
+      "subAt": [
+       "flown",
+       -0.6
+      ],
+      "bar": {
+       "frac": 0.83,
+       "at": [
+        "re",
+        -0.2
+       ],
+       "d": 1.2
+      }
+     }
+    ],
+    "seed": 108
+   },
+   "start": 141.584,
+   "dur": 6.61,
+   "cues": {
+    "n": 0.54,
+    "re": 2.83,
+    "flown": 5.19,
+    "L_p6_23": -0.0,
+    "E_p6_23": 6.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_23"
+   ],
+   "snd": [
+    [
+     "roll",
+     143.914,
+     145.114
+    ],
+    [
+     "land",
+     145.114
+    ]
+   ]
+  },
+  {
+   "name": "rate",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "f9_tess",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 lifts off, April 2018 \u00b7 Photo: NASA/Tony Gray",
+      "b": 0.36,
+      "vig": 0.8,
+      "pos": "50% 34%",
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the whole world's commercial launches in a year, before Falcon 9",
+      "text": "25\u201335",
+      "s": 250,
+      "capAt": [
+       "world",
+       -0.4
+      ],
+      "at": [
+       "old",
+       -0.4
+      ],
+      "out": [
+       "y",
+       -0.5
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "SpaceX alone, 2025",
+      "to": 165,
+      "s": 300,
+      "capAt": [
+       "y",
+       -0.3
+      ],
+      "at": [
+       "new",
+       -0.5
+      ],
+      "dur": 1.0
+     }
+    ],
+    "seed": 109,
+    "flat": true
+   },
+   "start": 148.194,
+   "dur": 11.685,
+   "cues": {
+    "before": 0.03,
+    "world": 1.45,
+    "old": 3.93,
+    "y": 6.68,
+    "new": 9.62,
+    "L_p6_24": -0.0,
+    "E_p6_24": 11.285
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_24"
+   ],
+   "snd": [
+    [
+     "ui",
+     151.724
+    ],
+    [
+     "roll",
+     157.314,
+     158.314
+    ],
+    [
+     "land",
+     158.314
+    ]
+   ]
+  },
+  {
+   "name": "c85",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_85",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         30,
+         62,
+         1016,
+         34
+        ],
+        "at": [
+         "pct",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.2
+     }
+    ],
+    "seed": 110
+   },
+   "start": 159.879,
+   "dur": 5.495,
+   "cues": {
+    "says": 0.25,
+    "cut": 1.62,
+    "pct": 3.67,
+    "L_p6_25": -0.0,
+    "E_p6_25": 5.095
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_25"
+   ],
+   "snd": [
+    [
+     "paper",
+     159.879
+    ],
+    [
+     "mark",
+     163.249
+    ]
+   ]
+  },
+  {
+   "name": "people",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sx_dr_c",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026: the seats inside Dragon",
+      "zoom": [
+       2.2,
+       2.3
+      ],
+      "org": "50% 86%",
+      "vig": 0.5
+     }
+    ],
+    "seed": 111,
+    "flat": true
+   },
+   "start": 165.374,
+   "dur": 5.402,
+   "cues": {
+    "trust": 0.78,
+    "val": 1.77,
+    "L_p6_26": -0.0,
+    "E_p6_26": 4.002
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_26"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 9.6,
+   "dur": 6.099,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_01.wav",
+   "text": "For nearly sixty years, almost every rocket that reached orbit was used exactly once."
+  },
+  {
+   "id": "p6_02",
+   "start": 16.099,
+   "dur": 5.56,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_02.wav",
+   "text": "The most expensive part, the first stage, burns for a few minutes... and then falls into the sea."
+  },
+  {
+   "id": "p6_03",
+   "start": 22.059,
+   "dur": 5.0,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_03.wav",
+   "text": "Imagine flying a brand-new airliner from London to New York, and scrapping it on arrival."
+  },
+  {
+   "id": "p6_04",
+   "start": 27.459,
+   "dur": 4.68,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_04.wav",
+   "text": "SpaceX's plan is to fly the first stage back, and land it standing up."
+  },
+  {
+   "id": "p6_05",
+   "start": 32.539,
+   "dur": 9.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_05.wav",
+   "text": "It starts badly. June 28th, 2015. A Falcon Nine carrying cargo for NASA breaks apart less than three minutes after liftoff."
+  },
+  {
+   "id": "p6_06",
+   "start": 42.239,
+   "dur": 3.11,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_06.wav",
+   "text": "The likely cause is a single faulty steel strut."
+  },
+  {
+   "id": "p6_07",
+   "start": 45.649,
+   "dur": 2.97,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_07.wav",
+   "text": "The next Falcon Nine doesn't fly for six months."
+  },
+  {
+   "id": "p6_08",
+   "start": 49.119,
+   "dur": 7.52,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_08.wav",
+   "text": "December 21st, 2015. The rocket delivers eleven satellites. And then the first stage turns around."
+  },
+  {
+   "id": "p6_09",
+   "start": 56.939,
+   "dur": 2.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_09.wav",
+   "text": "It lands upright at Cape Canaveral."
+  },
+  {
+   "id": "p6_10",
+   "start": 59.589,
+   "dur": 7.46,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_10.wav",
+   "text": "Musk calls it a revolutionary moment. No one, he says, has ever brought an orbital-class booster back intact."
+  },
+  {
+   "id": "p6_11",
+   "start": 67.549,
+   "dur": 9.23,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_11.wav",
+   "text": "Jeff Bezos's company, Blue Origin, had landed a rocket a month earlier. But that one had only gone straight up and down. This one had been on its way to orbit."
+  },
+  {
+   "id": "p6_12",
+   "start": 77.279,
+   "dur": 4.005,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_12.wav",
+   "text": "April 2016. A booster lands on a ship at sea."
+  },
+  {
+   "id": "p6_13",
+   "start": 81.584,
+   "dur": 3.52,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_13.wav",
+   "text": "The ship is a robotic barge called Of Course I Still Love You."
+  },
+  {
+   "id": "p6_14",
+   "start": 85.604,
+   "dur": 6.663,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_14.wav",
+   "text": "Then, in September 2016, a Falcon Nine explodes on the launch pad during a routine fuelling test."
+  },
+  {
+   "id": "p6_15",
+   "start": 92.567,
+   "dur": 7.087,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_15.wav",
+   "text": "It takes with it a 300 million dollar satellite... one that Facebook had planned to use to bring internet to Africa."
+  },
+  {
+   "id": "p6_16",
+   "start": 100.054,
+   "dur": 4.12,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_16.wav",
+   "text": "The cause is traced to a helium tank inside the rocket's oxygen tank."
+  },
+  {
+   "id": "p6_17",
+   "start": 104.674,
+   "dur": 6.79,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_17.wav",
+   "text": "March 30th, 2017. The booster that landed on the ship is launched again. And lands again."
+  },
+  {
+   "id": "p6_18",
+   "start": 111.764,
+   "dur": 3.03,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_18.wav",
+   "text": "A used rocket has just done the job of a new one."
+  },
+  {
+   "id": "p6_19",
+   "start": 115.394,
+   "dur": 9.55,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_19.wav",
+   "text": "A year later, SpaceX straps three boosters together to make the Falcon Heavy. Its test payload is a Tesla Roadster, with a dummy called Starman at the wheel."
+  },
+  {
+   "id": "p6_20",
+   "start": 125.344,
+   "dur": 1.82,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_20.wav",
+   "text": "Now look at what reuse did."
+  },
+  {
+   "id": "p6_21",
+   "start": 127.464,
+   "dur": 8.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_21.wav",
+   "text": "By March 2026, SpaceX has landed a booster more than five hundred and thirty times. One of them has flown thirty-four missions."
+  },
+  {
+   "id": "p6_22",
+   "start": 136.374,
+   "dur": 4.81,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_22.wav",
+   "text": "The company keeps a fleet of twenty-four of them, each cleared to fly forty times."
+  },
+  {
+   "id": "p6_23",
+   "start": 141.584,
+   "dur": 6.21,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_23.wav",
+   "text": "Of roughly six hundred and fifty launches, more than five hundred and forty were on a rocket that had flown before."
+  },
+  {
+   "id": "p6_24",
+   "start": 148.194,
+   "dur": 11.285,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_24.wav",
+   "text": "Before Falcon Nine, the whole world's commercial launch industry managed twenty-five to thirty-five launches a year. In 2025, SpaceX alone flew a hundred and sixty-five."
+  },
+  {
+   "id": "p6_25",
+   "start": 159.879,
+   "dur": 5.095,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_25.wav",
+   "text": "The company says reuse has cut the cost of reaching orbit by about eighty-five percent."
+  },
+  {
+   "id": "p6_26",
+   "start": 165.374,
+   "dur": 4.002,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p6_26.wav",
+   "text": "And it's about to be trusted with something far more valuable than satellites."
+  }
+ ],
+ "t0": 759.72
+}

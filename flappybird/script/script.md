@@ -1,0 +1,133 @@
+# The Entire Story of Flappy Bird: script
+
+- `co01` On the 8th of February 2014, the people playing the most downloaded free game on the iPhone got a message from the man who made it.  _(S1 S5)_
+- `co02` "I am sorry, Flappy Bird users. 22 hours from now, I will take Flappy Bird down. I cannot take this anymore."  _(S1)_
+- `co03` The game was free. It had been downloaded more than 50 million times.  _(S4)_
+- `co04` By his own account, its advertisements were earning about 50,000 dollars a day.  _(S1)_
+- `co05` He had built it alone, in Hanoi, in two or three days.  _(S1)_
+- `co06` And 22 hours later, right on time, it was gone.  _(S1)_
+- `co07` He said it had nothing to do with legal issues. And he did not sell it.  _(S1 S9)_
+- `co08` Today, a game with the same name is back. He has nothing to do with it.  _(S2 S8)_
+- `co09` This is the entire story of Flappy Bird.  _()_
+- `p1_01` The man who made it is Dong Nguyen.  _(S1)_
+- `p1_02` He grew up in Van Phuc, a village near Hanoi, the capital of Vietnam.  _(S1)_
+- `p1_03` As a child, he discovered video games by playing Super Mario Bros.  _(S1)_
+- `p1_04` At 16, he began writing games of his own.  _(S1)_
+- `p1_05` At 19, while he was studying programming at a university in Hanoi, he won an internship at Punch Entertainment, one of the few video game companies in Vietnam.  _(S1)_
+- `p1_06` Later, he made small games of his own, under a studio name: .GEARS.  _(S3)_
+- `p1_07` The studio describes them as heavily influenced by retro pixelated games. "Pure, extremely hard and incredibly fun to play."  _(S1)_
+- `p1_07b` .GEARS is still based in Hanoi. In 2022 it listed 5 employees.  _(S3)_
+- `p1_08` Then came the iPhone. And he found its most popular games, like Angry Birds, too complicated.  _(S1)_
+- `p1_09` He wanted something simpler. A game for people who are, in his words, "always on the move".  _(S1)_
+- `p1_10` He also thought Western games had become overly complex.  _(S1)_
+- `p1_11` In 2012, he drew a small pixel bird for a platform game. That game was cancelled.  _(S1)_
+- `p1_12` He kept the bird.  _(S1)_
+- `p2_01` In 2013, he built a new game around that bird. By his account, it took two to three days.  _(S1)_
+- `p2_02` Its first name was Flap Flap.  _(S1)_
+- `p2_03` The idea came from a ping-pong paddle: bouncing a ball on it for as long as you can.  _(S1)_
+- `p2_04` The rules fit in one breath. Tap to flap, and do not touch anything.  _(S1)_
+- `p2_05` The bird moves to the right on its own. It falls on its own, too. It only rises when you tap the screen.  _(S1)_
+- `p2_06` Green pipes come in pairs, with a gap between them. The gap is always the same size. Only its height changes.  _(S1)_
+- `p2_07` Every pair you pass is one point. Touch a pipe, or the ground, and the game is over.  _(S1)_
+- `p2_08` There are four medals. Bronze at 10 points. Silver at 20. Gold at 30. Platinum at 40.  _(S1)_
+- `p2_09` The first version was much easier. He found it boring, and made it harder.  _(S1)_
+- `p2_10` It was free to download, with advertisements inside it. He called that model "very common in the Japanese market".  _(S1)_
+- `p2_11` On the 24th of May 2013, Flappy Bird came out on the iPhone.  _(S1)_
+- `p2_12` And at first, it went nowhere.  _(S1)_
+- `p2_13` In September it got an update for iOS 7, the new version of the iPhone software. Then it sat in the store, like thousands of other free games.  _(S1)_
+- `p3_01` Then, late in 2013, it started to move.  _(S5)_
+- `p3_02` The analytics firm Distimo traced the climb. On the 16th of November, it showed up on a small American chart, the one for family games.  _(S5)_
+- `p3_03` On the 13th of December, it entered the main chart of free iPhone apps in the United States.  _(S5)_
+- `p3_04` And on the 17th of January 2014, it was number one.  _(S5)_
+- `p3_05` It topped the free chart in China too, and later that month in Britain, where it was touted as the new Angry Birds.  _(S1)_
+- `p3_06` The surge is often linked to a video by the YouTuber PewDiePie.  _(S1)_
+- `p3_07` Nguyen said he had used no promotion at all. Asked to explain the rise, he said it was possibly luck.  _(S1)_
+- `p3_08` The game was brutal. One player said it took him half an hour to reach a score of 5.  _(S1)_
+- `p3_09` Critics were not kind. IGN gave it 5.4 out of 10, and said it was as addictive as it was shallow.  _(S1)_
+- `p3_10` The Huffington Post called it "insanely irritating, difficult and frustrating".  _(S1)_
+- `p3_10b` On Metacritic, the reviews averaged 52 out of 100.  _(S1)_
+- `p3_10c` None of it slowed the game down.  _()_
+- `p3_11` On the 30th of January, it arrived on Android phones, through Google Play.  _(S1)_
+- `p3_11b` According to its creator, the Android version was slightly easier.  _(S1)_
+- `p3_12` It ended January as the most downloaded app on the App Store.  _(S1)_
+- `p3_13` In early February, Nguyen told The Verge what the advertisements were bringing in. Around 50,000 dollars a day.  _(S1)_
+- `p3_14` By then it had been downloaded more than 50 million times.  _(S4)_
+- `p3_15` His other games rose with it. Super Ball Juggling reached 6th on the App Store, and Shuriken Block 18th.  _(S1)_
+- `p4_01` And then the attention turned on him.  _()_
+- `p4_02` An online marketer suspected he had used bots to push the game up the chart.  _(S1)_
+- `p4_03` Nguyen would not argue. He told The Daily Telegraph: "I'd like to make my games in peace."  _(S1)_
+- `p4_04` To Newsweek, he wrote: "If I did fake it, should Apple let it live for months?"  _(S1)_
+- `p4_05` The website Kotaku ran a story about "ripped-off art", pointing at the green pipes, which looked like the ones in Mario.  _(S1)_
+- `p4_06` It later published a correction. The pipe, it said, was "a new albeit unoriginal drawing".  _(S1)_
+- `p4_07` Newspapers in France and Vietnam pointed at a 2011 game called Piou Piou vs. Cactus. A small yellow bird with a red beak, tapped past green obstacles.  _(S1)_
+- `p4_08` Its French developer, known as Kek, said the two were very similar. He contacted Nguyen, who said he did not think he had known the game.  _(S1)_
+- `p4_09` And then there were the players. According to Rolling Stone, people wrote to say the game had made them break their phones. Adults complained that it was distracting children.  _(S4)_
+- `p4_10` "At first I thought they were just joking," he said later. "But I realize they really hurt themselves."  _(S6)_
+- `p4_11` His own parents learned what he had made when they saw his photograph in the Vietnamese news.  _(S4)_
+- `p4_12` He felt the scrutiny was ruining his simple life.  _(S4)_
+- `p4_13` On the 8th of February, he posted the message. 22 hours.  _(S1)_
+- `p4_14` In those 22 hours, the game was downloaded another 10 million times.  _(S4 S5)_
+- `p4_15` Then it was removed from the App Store, and from Google Play.  _(S1)_
+- `p5_01` The game still ran on every phone that already had it. So the phones went up for sale.  _(S1)_
+- `p5_02` On eBay, sellers offered phones with Flappy Bird installed for 1,499 dollars or more. Some listings drew bids of over 90,000 dollars.  _(S1)_
+- `p5_03` eBay took the listings down. Its rules say a smartphone must be restored to factory settings before it is sold.  _(S1)_
+- `p5_04` A Vietnamese newspaper reported a theory from a local expert: that Nintendo had made a legal challenge. A Nintendo spokesman denied it to The Wall Street Journal.  _(S1)_
+- `p5_05` Then Nguyen explained it himself, to Forbes.  _(S1)_
+- `p5_06` "Flappy Bird was designed to play in a few minutes when you are relaxed. But it happened to become an addictive product. I think it has become a problem."  _(S1)_
+- `p5_07` "To solve that problem, it's best to take down Flappy Bird. It's gone forever."  _(S1)_
+- `p5_08` He said the guilt had been affecting his sleep. And that once the game was down, his conscience was relieved.  _(S1)_
+- `p5_09` The copies already on phones kept earning. But from that day, nobody new could download Flappy Bird.  _(S4)_
+- `p5_10` A free game, at number one, switched off by the only person who could switch it off.  _()_
+- `p6_01` The gap in the store did not stay empty.  _(S1)_
+- `p6_02` Two days after the removal, CNET reviewed seven Flappy copycats for the iPhone. It called the options "pretty bleak".  _(S1)_
+- `p6_03` The closest to the real thing, it said, was an underwater one. Splashy Fish.  _(S1)_
+- `p6_04` The website Pocket Gamer counted the new arrivals. On average, 60 Flappy Bird clones were reaching the App Store every day.  _(S7)_
+- `p6_05` A reporter at The Guardian went through the new iPhone games. Out of 293, 95 were Flappy Bird clones. About one in three.  _(S7)_
+- `p6_06` Apple and Google began rejecting games with the word Flappy in the name.  _(S1)_
+- `p6_07` Sesame Street made Flappy Bert. The band Fall Out Boy made Fall Out Bird.  _(S1)_
+- `p6_07b` The hit game My Talking Tom added a mini-game called Flappy Tom.  _(S1)_
+- `p6_08` Security researchers warned that some copies on alternative Android stores contained malware, which could put unauthorised charges on a phone bill.  _(S1)_
+- `p6_09` In February 2014, the education charity Code.org published a set of lessons. They let students make their own Flappy Bird clone.  _(S1)_
+- `p6_10` Google hid one inside Android itself. In Android Lollipop, a secret game has a small robot flying between giant lollipops.  _(S1)_
+- `p6_11` The next version let up to 6 people play it at once.  _(S1)_
+- `p6_12` And on New Year's Eve 2014, a Google Doodle listed Flappy Bird among the most searched things of the year, beside the World Cup and the Ice Bucket Challenge.  _(S1)_
+- `p6_13` In 2016, a streamer called SethBling even rebuilt it inside Super Mario World, by injecting code into the old game.  _(S1)_
+- `p6_14` And in 2023, the mining game Deep Rock Galactic put an arcade cabinet in its bar. The game on it is a Flappy Bird parody, called Jetty Boot.  _(S1)_
+- `p6_15` One small game, made in a few days, had turned into a genre of its own.  _()_
+- `p7_01` In March 2014, Nguyen spoke to Rolling Stone.  _(S4 S6)_
+- `p7_02` He was 28. He had quit his job.  _(S4)_
+- `p7_03` "I can't go back to my life before," he said. "But I'm good now."  _(S6)_
+- `p7_04` His only explanation for the removal: "I'm master of my own fate."  _(S4)_
+- `p7_05` He was working on three new games. And he would not rule out bringing Flappy Bird back.  _(S4 S1)_
+- `p7_06` If he did, it would carry a warning: "Please take a break."  _(S4)_
+- `p7_07` In May, he told CNBC it would return in August, with multiplayer, and less addictive.  _(S1)_
+- `p7_08` In August 2014, it did. In a way. Flappy Birds Family came out for one device only: the Amazon Fire TV.  _(S1)_
+- `p7_09` It had new obstacles, and a multiplayer option. The original never came back to phones.  _(S1 S8)_
+- `p7_10` The same month, on the 21st of August, his studio released Swing Copters. A character with a propeller on its head, and a game even harder to control.  _(S3)_
+- `p7_11` A sequel followed in December 2015.  _(S3)_
+- `p7_12` The arcade company Bay Tek Games built a licensed Flappy Bird machine, operated by coins.  _(S1)_
+- `p7_13` In January 2017 came Ninja Spinki Challenges, made with a Japanese partner. Nothing like Flappy Bird, except that critics found it just as difficult.  _(S3)_
+- `p7_13b` In 2022, the studio released a basketball game called BOOP.  _(S3)_
+- `p7_13c` Its website still lists a game it no longer offers anywhere: Flappy Bird, the original.  _(S3)_
+- `p7_14` After 2017, Nguyen's account went silent. It stayed silent for seven years.  _(S8)_
+- `p8_01` What he did not hold on to was the name.  _(S2)_
+- `p8_02` A company called Gametech Holdings filed with the United States trademark office to have the Flappy Bird trademark declared abandoned.  _(S2)_
+- `p8_03` Its lawyers argued that Nguyen had not used the name in a decade.  _(S9)_
+- `p8_04` He did not contest it. On the 12th of January 2024, his trademark was terminated.  _(S2 S8)_
+- `p8_05` On the 12th of September 2024, a group calling itself the Flappy Bird Foundation announced that Flappy Bird was coming back.  _(S2)_
+- `p8_06` It said it had the rights from Gametech. It had also acquired Piou Piou vs. Cactus, and brought in its developer, Kek.  _(S2 S8)_
+- `p8_07` It promised new characters and new modes, including one where 100 players compete.  _(S2)_
+- `p8_08` Then a researcher found unlisted pages on the foundation's site. They mentioned Web 3.0, and the Solana blockchain.  _(S8)_
+- `p8_09` On the 15th of September, Nguyen posted for the first time since 2017.  _(S8 S9)_
+- `p8_10` "No, I have no related with their game. I did not sell anything. I also don't support crypto."  _(S9)_
+- `p8_11` The developers answered that the game would never have NFTs, and that every Web3 feature would be optional.  _(S2)_
+- `p8_12` That same month, the new game opened inside the messaging app Telegram, tied to a blockchain called TON, with a token called FLAP to be mined.  _(S8 S10)_
+- `p8_13` The token never launched. In April 2025, the mining ended.  _(S8)_
+- `p8_14` On the 29th of April 2025, the new Flappy Bird arrived on Android, through the Epic Games Store, with no Web3 features. The foundation warned that there was no official Flappy Bird token.  _(S10 S8)_
+- `p8_14b` By June 2025, its Telegram channel was sharing talk of a Web3 reboot again, with on-chain rewards.  _(S10)_
+- `p8_15` And the copying never stopped. On the 3rd of September 2026, the White House put an arcade on its website. One of its games is Flappy Bill: a bald eagle carrying a bill past the landmarks of the National Mall.  _(S11)_
+- `p8_15b` Another game in that arcade, a block-stacking one, was removed days later, after The Tetris Company said it takes copyright infringement seriously.  _(S11)_
+- `p8_16` The original is still gone. It has not been in a store since February 2014.  _(S8)_
+- `p8_17` It took two or three days to make. It reached number one on the 17th of January. 24 days later, its maker took it away.  _(S1 S5)_
+- `p8_18` He has never put it back. Everyone else keeps trying.  _()_
+- `p8_19` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_

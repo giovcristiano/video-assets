@@ -1,0 +1,446 @@
+{
+ "total": 54.9,
+ "scenes": [
+  {
+   "name": "t1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "mesh3d",
+      "y": 0,
+      "items": [
+       {
+        "kind": "sphere",
+        "wire": 0.2,
+        "quads": true,
+        "pos": [
+         -7.5,
+         0,
+         0
+        ],
+        "scale": 0.9
+       },
+       {
+        "kind": "sphere",
+        "wire": 1.2,
+        "pos": [
+         7.5,
+         0,
+         0
+        ],
+        "scale": 0.9,
+        "c": "text"
+       }
+      ],
+      "cx": true
+     }
+    ],
+    "seed": 1
+   },
+   "start": 0.0,
+   "dur": 6.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "chip3d",
+      "y": 0,
+      "n": 8,
+      "cols": 4,
+      "ats": [
+       0.2,
+       0.3,
+       0.4,
+       0.5,
+       0.6,
+       0.7,
+       0.8,
+       0.9
+      ],
+      "box": true,
+      "boxAt": 1.5,
+      "cam": [
+       0,
+       26,
+       30
+      ],
+      "fov": 34,
+      "cx": true
+     }
+    ],
+    "seed": 2
+   },
+   "start": 6.45,
+   "dur": 6.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "racks3d",
+      "y": 0,
+      "at": 0.2,
+      "full": 4,
+      "cx": true
+     }
+    ],
+    "seed": 5
+   },
+   "start": 12.9,
+   "dur": 8.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "smi",
+      "y": 200,
+      "at": 0.2,
+      "tag": "DAY 3 OF 6",
+      "rows": [
+       {
+        "name": "GTX 580",
+        "job": "training \u00b7 1.2M images",
+        "at": 0.5,
+        "run": 1.2
+       },
+       {
+        "name": "GTX 580",
+        "job": "training \u00b7 1.2M images",
+        "at": 0.7,
+        "run": 1.4,
+        "off": 4.5
+       }
+      ],
+      "x": 310
+     },
+     {
+      "k": "ring",
+      "y": 560,
+      "at": 1,
+      "pct": 75,
+      "d": 300,
+      "th": 34,
+      "label": "gross margin",
+      "x": 200
+     },
+     {
+      "k": "hudnum",
+      "y": 640,
+      "at": 1,
+      "label": "FRAMES PER SECOND",
+      "to": 60,
+      "unit": "FPS",
+      "x": 700
+     },
+     {
+      "k": "phone",
+      "y": 560,
+      "at": 1,
+      "pick": 3.5,
+      "from": "Morris Chang",
+      "to": "Nvidia",
+      "x": 1250
+     }
+    ],
+    "seed": 3
+   },
+   "start": 21.35,
+   "dur": 6.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "net",
+      "y": 200,
+      "at": 0.2,
+      "learn": 2,
+      "outs": [
+       "cat",
+       "ship",
+       "leopard"
+      ],
+      "hit": 2,
+      "hitAt": 4,
+      "ins": {
+       "w": 220
+      },
+      "x": 420
+     },
+     {
+      "k": "tiles",
+      "y": 260,
+      "at": 0.5,
+      "markAt": 2,
+      "bad": 15,
+      "d": 30,
+      "g": 6,
+      "label": "15% wrong",
+      "x": 1500
+     }
+    ],
+    "seed": 4
+   },
+   "start": 27.8,
+   "dur": 6.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "limit",
+      "y": 260,
+      "at": 0.2,
+      "keys": [
+       [
+        0.6,
+        0.62
+       ],
+       [
+        4.5,
+        0.4
+       ]
+      ],
+      "chips": [
+       {
+        "name": "A100",
+        "v": 0.8,
+        "at": 1,
+        "sub": "2022"
+       },
+       {
+        "name": "A800",
+        "v": 0.56,
+        "at": 2.4,
+        "sub": "built for China"
+       },
+       {
+        "name": "H20",
+        "v": 0.34,
+        "at": 5.4,
+        "sub": "built for China"
+       }
+      ],
+      "x": 310
+     }
+    ],
+    "seed": 6
+   },
+   "start": 34.25,
+   "dur": 7.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t7",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "letter",
+      "y": 120,
+      "at": 0.2,
+      "open": 1.6,
+      "lines": [
+       {
+        "text": "To: Morris Chang",
+        "b": true
+       },
+       {
+        "text": "Founder, TSMC"
+       },
+       {
+        "text": "From: Jensen Huang, Nvidia",
+        "gap": 26
+       }
+      ],
+      "stamp": "1997",
+      "x": 200
+     },
+     {
+      "k": "booth",
+      "y": 300,
+      "w": 820,
+      "at": 0.3,
+      "seats": [
+       {
+        "ini": "JH",
+        "name": "Jensen Huang",
+        "at": 1,
+        "seat": 2
+       },
+       {
+        "ini": "CM",
+        "name": "Chris Malachowsky",
+        "at": 2,
+        "seat": 0
+       },
+       {
+        "ini": "CP",
+        "name": "Curtis Priem",
+        "at": 3,
+        "seat": 1
+       }
+      ],
+      "cups": [
+       {
+        "p": [
+         0.3,
+         0.42
+        ]
+       },
+       {
+        "p": [
+         0.7,
+         0.42
+        ]
+       },
+       {
+        "p": [
+         0.5,
+         0.6
+        ]
+       }
+      ],
+      "note": "A chip for\n3D graphics",
+      "noteAt": 4,
+      "x": 1000
+     }
+    ],
+    "seed": 7
+   },
+   "start": 41.7,
+   "dur": 6.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "t8",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "flow",
+      "y": 0,
+      "at": 0,
+      "nodes": [
+       {
+        "id": "a",
+        "x": 250,
+        "y": 450,
+        "label": "Nvidia",
+        "at": 0.2
+       },
+       {
+        "id": "b",
+        "x": 1300,
+        "y": 450,
+        "label": "Customer",
+        "at": 0.5
+       }
+      ],
+      "arrows": [
+       {
+        "a": "a",
+        "b": "b",
+        "at": 1,
+        "bend": -190,
+        "label": "investment",
+        "pulse": true
+       },
+       {
+        "a": "b",
+        "b": "a",
+        "at": 2,
+        "bend": -190,
+        "label": "chip orders",
+        "pulse": true
+       }
+      ],
+      "cx": true
+     },
+     {
+      "k": "chart",
+      "y": 60,
+      "w": 1200,
+      "h": 300,
+      "at": 0.5,
+      "dur": 3,
+      "pts": [
+       [
+        0,
+        10
+       ],
+       [
+        1,
+        30
+       ],
+       [
+        2,
+        25
+       ],
+       [
+        3,
+        80
+       ],
+       [
+        4,
+        60
+       ]
+      ],
+      "head": {
+       "unit": "B"
+      },
+      "area": true,
+      "x": 360
+     }
+    ],
+    "seed": 8
+   },
+   "start": 48.15,
+   "dur": 6.45,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": []
+}

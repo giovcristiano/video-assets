@@ -1,0 +1,565 @@
+{
+ "total": 86.056,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 8,
+    "title": "Ten Billion",
+    "q": "How big can a [[software contract]] get?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "The Pentagon"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p8a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "army_ea",
+      "at": 0.0,
+      "w": 1300,
+      "hl": [],
+      "cap": "army.mil, 31 July 2025",
+      "crop": 600,
+      "out": 6.28
+     },
+     {
+      "k": "znum",
+      "to": 10,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.73,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "up to, over as long as ten years",
+      "subAt": [
+       "v",
+       0.5
+      ]
+     }
+    ],
+    "seed": 74
+   },
+   "start": 9.0,
+   "dur": 11.27,
+   "cues": {
+    "d": 0.25,
+    "v": 7.13,
+    "L_p8_01": 0.0,
+    "E_p8_01": 6.14,
+    "L_p8_02": 6.54,
+    "E_p8_02": 10.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01",
+    "p8_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ],
+    [
+     "roll",
+     15.73,
+     16.73
+    ],
+    [
+     "land",
+     16.73
+    ]
+   ]
+  },
+  {
+   "name": "p8b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "text": "75 \u2192 1",
+      "at": 0.16,
+      "s": 240,
+      "sub": "separate contracts, folded into one agreement",
+      "subAt": [
+       "n",
+       0.5
+      ]
+     }
+    ],
+    "seed": 75
+   },
+   "start": 20.27,
+   "dur": 3.94,
+   "cues": {
+    "n": 0.56,
+    "L_p8_03": 0.0,
+    "E_p8_03": 3.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.43
+    ]
+   ]
+  },
+  {
+   "name": "p8c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"This amount represents the maximum potential value of the contract, not any specific obligations or commitments.\"",
+      "by": "U.S. Army, 31 July 2025",
+      "at": 0.25,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 76
+   },
+   "start": 24.21,
+   "dur": 5.89,
+   "cues": {
+    "q": 2.49,
+    "L_p8_04": 0.0,
+    "E_p8_04": 5.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p8d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...a pivotal step in the Army's commitment to modernizing our capabilities\"",
+      "by": "Leo Garciga, the Army's chief information officer",
+      "at": 0.25,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 77
+   },
+   "start": 30.1,
+   "dur": 8.08,
+   "cues": {
+    "g": 1.64,
+    "q": 3.58,
+    "L_p8_05": 0.0,
+    "E_p8_05": 7.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p8e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "2016: sued the Army\n2025: [[up to $10 billion]] from it",
+      "at": 0.0,
+      "s": 74,
+      "out": 4.88
+     },
+     {
+      "k": "spark",
+      "at": 5.33,
+      "title": "market value",
+      "w": 1400,
+      "pts": [
+       {
+        "x": "Sep 2020",
+        "v": 18,
+        "s": "$18B",
+        "at": [
+         "v",
+         -1.1
+        ]
+       },
+       {
+        "x": "Dec 2022",
+        "v": 13.35,
+        "s": "$13B",
+        "at": [
+         "v",
+         -0.8
+        ]
+       },
+       {
+        "x": "Dec 2024",
+        "v": 172.29,
+        "s": "$172B",
+        "at": [
+         "v",
+         -0.5
+        ]
+       },
+       {
+        "x": "Dec 2025",
+        "v": 423.66,
+        "s": "$424B",
+        "at": [
+         "v",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 78
+   },
+   "start": 38.18,
+   "dur": 9.86,
+   "cues": {
+    "ny": 0.05,
+    "v": 6.53,
+    "L_p8_06": 0.0,
+    "E_p8_06": 3.03,
+    "L_p8_07": 3.43,
+    "E_p8_07": 9.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06",
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "tick",
+     43.61
+    ],
+    [
+     "tick",
+     43.91
+    ],
+    [
+     "tick",
+     44.21
+    ],
+    [
+     "tick",
+     44.81
+    ]
+   ]
+  },
+  {
+   "name": "p8f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Filing",
+      "title": "Scion Asset Management",
+      "icon": "trending-down",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Run by",
+        "v": "Michael Burry, of The Big Short",
+        "at": [
+         "mb",
+         0.1
+        ]
+       },
+       {
+        "k": "Bets against",
+        "v": "Nvidia",
+        "at": [
+         "nv",
+         -0.1
+        ]
+       },
+       {
+        "k": "and",
+        "v": "Palantir",
+        "at": [
+         "pl",
+         -0.1
+        ],
+        "tone": "red"
+       },
+       {
+        "k": "Put options",
+        "v": "more than $1 billion",
+        "at": [
+         "po",
+         0.2
+        ],
+        "tone": "gold"
+       }
+      ]
+     }
+    ],
+    "seed": 79
+   },
+   "start": 48.04,
+   "dur": 19.37,
+   "cues": {
+    "mb": 5.0,
+    "nv": 10.75,
+    "pl": 11.99,
+    "po": 15.51,
+    "L_p8_08": -0.0,
+    "E_p8_08": 1.9,
+    "L_p8_09": 2.25,
+    "E_p8_09": 10.42,
+    "L_p8_10": 10.72,
+    "E_p8_10": 12.84,
+    "L_p8_11": 13.19,
+    "E_p8_11": 18.92
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08",
+    "p8_09",
+    "p8_10",
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.29
+    ],
+    [
+     "tick",
+     53.14
+    ],
+    [
+     "tick",
+     58.69
+    ],
+    [
+     "tick",
+     59.93
+    ],
+    [
+     "tick",
+     63.75
+    ]
+   ]
+  },
+  {
+   "name": "p8g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"The two companies he's shorting are the ones making all the money, which is super weird.\"",
+      "by": "Alex Karp, CNBC, 4 November 2025",
+      "at": 0.25,
+      "s": 60,
+      "wt": 400,
+      "out": 8.9
+     },
+     {
+      "k": "zwords",
+      "text": "\"bats**t crazy\"",
+      "at": 9.35,
+      "s": 110,
+      "by": "Karp, on the bet (Fortune)"
+     }
+    ],
+    "seed": 80
+   },
+   "start": 67.41,
+   "dur": 11.76,
+   "cues": {
+    "c": 0.82,
+    "q": 3.61,
+    "cr": 10.55,
+    "L_p8_12": -0.0,
+    "E_p8_12": 2.36,
+    "L_p8_13": 2.71,
+    "E_p8_13": 7.26,
+    "L_p8_14": 7.66,
+    "E_p8_14": 11.31
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12",
+    "p8_13",
+    "p8_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p8h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "same numbers,\n[[a different price]]",
+      "at": 0.36,
+      "s": 90
+     }
+    ],
+    "seed": 81
+   },
+   "start": 79.17,
+   "dur": 4.936,
+   "cues": {
+    "s": 0.76,
+    "w": 3.46,
+    "L_p8_15": -0.0,
+    "E_p8_15": 4.036
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_15"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 84.106,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 9.0,
+   "dur": 6.14,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_01.wav",
+   "text": "On the 31st of July 2025, the US Army announced a new agreement with Palantir."
+  },
+  {
+   "id": "p8_02",
+   "start": 15.54,
+   "dur": 4.28,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_02.wav",
+   "text": "Worth up to $10 billion, over as long as ten years."
+  },
+  {
+   "id": "p8_03",
+   "start": 20.27,
+   "dur": 3.49,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_03.wav",
+   "text": "It folded 75 separate contracts into one."
+  },
+  {
+   "id": "p8_04",
+   "start": 24.21,
+   "dur": 5.44,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_04.wav",
+   "text": "The Army stressed that $10 billion was the most it could spend, not money it had committed."
+  },
+  {
+   "id": "p8_05",
+   "start": 30.1,
+   "dur": 7.63,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_05.wav",
+   "text": "Its chief information officer, Leo Garciga, called it \"a pivotal step in the Army's commitment to modernizing our capabilities\"."
+  },
+  {
+   "id": "p8_06",
+   "start": 38.18,
+   "dur": 3.03,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_06.wav",
+   "text": "Nine years after Palantir took it to court."
+  },
+  {
+   "id": "p8_07",
+   "start": 41.61,
+   "dur": 5.98,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_07.wav",
+   "text": "By the end of 2025, Palantir was worth about $424 billion."
+  },
+  {
+   "id": "p8_08",
+   "start": 48.04,
+   "dur": 1.9,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_08.wav",
+   "text": "Not everyone thought it was worth that."
+  },
+  {
+   "id": "p8_09",
+   "start": 50.29,
+   "dur": 8.17,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_09.wav",
+   "text": "In November 2025, filings showed that Michael Burry, the investor made famous by The Big Short, had bet against two companies."
+  },
+  {
+   "id": "p8_10",
+   "start": 58.76,
+   "dur": 2.12,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_10.wav",
+   "text": "Nvidia. And Palantir."
+  },
+  {
+   "id": "p8_11",
+   "start": 61.23,
+   "dur": 5.73,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_11.wav",
+   "text": "His fund had bought more than $1 billion of put options on the two: bets that their shares would fall."
+  },
+  {
+   "id": "p8_12",
+   "start": 67.41,
+   "dur": 2.36,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_12.wav",
+   "text": "Karp answered on CNBC the next day."
+  },
+  {
+   "id": "p8_13",
+   "start": 70.12,
+   "dur": 4.55,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_13.wav",
+   "text": "\"The two companies he's shorting are the ones making all the money, which is super weird.\""
+  },
+  {
+   "id": "p8_14",
+   "start": 75.07,
+   "dur": 3.65,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_14.wav",
+   "text": "He called the bet, in words we can't repeat here, crazy."
+  },
+  {
+   "id": "p8_15",
+   "start": 79.17,
+   "dur": 4.036,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p8_15.wav",
+   "text": "They were looking at the same numbers. They disagreed about what they were worth."
+  }
+ ],
+ "t0": 767.748
+}

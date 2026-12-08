@@ -1,0 +1,751 @@
+{
+ "total": 94.967,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 7,
+    "title": "A Billion Dollars",
+    "q": "How fast can a game make [[a billion dollars]]?",
+    "photo": "v_city1",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Los Santos, Grand Theft Auto V \u00b7 Image: Rockstar Games (rockstargames.com/gta-v)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "reveal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "gi_gtav",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "Game Informer, 12 November 2012"
+     }
+    ],
+    "seed": 119
+   },
+   "start": 9.0,
+   "dur": 4.705,
+   "cues": {
+    "nov": 0.14,
+    "L_p7_01": 0.0,
+    "E_p7_01": 4.355
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wheel",
+      "at": 0.25,
+      "items": [
+       {
+        "name": "Franklin",
+        "photo": "v_franklin",
+        "pos": "50% 40%"
+       },
+       {
+        "name": "Michael",
+        "photo": "v_michael",
+        "pos": "50% 40%"
+       },
+       {
+        "name": "Trevor",
+        "photo": "v_trevor",
+        "pos": "50% 40%"
+       }
+      ],
+      "sel": [
+       [
+        [
+         "mi",
+         -0.05
+        ],
+        1
+       ],
+       [
+        [
+         "fr",
+         -0.05
+        ],
+        0
+       ],
+       [
+        [
+         "tr",
+         -0.05
+        ],
+        2
+       ],
+       [
+        [
+         "sw",
+         0.1
+        ],
+        1
+       ],
+       [
+        [
+         "sw",
+         0.7
+        ],
+        0
+       ]
+      ],
+      "size": 260,
+      "cap": "Grand Theft Auto V's three leads \u00b7 Image: Rockstar Games",
+      "capAt": 0.5
+     }
+    ],
+    "seed": 120,
+    "flat": true
+   },
+   "start": 13.705,
+   "dur": 9.76,
+   "cues": {
+    "three": 1.54,
+    "mi": 4.06,
+    "fr": 4.75,
+    "tr": 5.63,
+    "sw": 7.05,
+    "L_p7_02": 0.0,
+    "E_p7_02": 6.37,
+    "L_p7_03": 6.67,
+    "E_p7_03": 9.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02",
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.955
+    ],
+    [
+     "tick",
+     17.715
+    ],
+    [
+     "tick",
+     18.405
+    ],
+    [
+     "tick",
+     19.285
+    ],
+    [
+     "tick",
+     20.855
+    ],
+    [
+     "tick",
+     21.455
+    ]
+   ]
+  },
+  {
+   "name": "ls",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "v_city2",
+      "at": 0.0,
+      "credit": "Los Santos, Grand Theft Auto V \u00b7 Image: Rockstar Games (rockstargames.com/gta-v)",
+      "label": "Los Santos",
+      "b": 0.95,
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "labAt": [
+       "ls",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 121,
+    "flat": true
+   },
+   "start": 23.465,
+   "dur": 2.48,
+   "cues": {
+    "ls": 1.01,
+    "L_p7_04": 0.0,
+    "E_p7_04": 2.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     23.465
+    ]
+   ]
+  },
+  {
+   "name": "v13",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "v_cover",
+      "pw": 430,
+      "ph": 430,
+      "pos": "50% 50%",
+      "name": "Grand Theft Auto V",
+      "role": "September 2013",
+      "at": 0.37,
+      "note": "Rockstar Games (rockstargames.com/gta-v)",
+      "s": 66
+     }
+    ],
+    "seed": 122
+   },
+   "start": 25.945,
+   "dur": 2.81,
+   "cues": {
+    "sep": 0.77,
+    "L_p7_05": 0.0,
+    "E_p7_05": 2.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     26.315
+    ]
+   ]
+  },
+  {
+   "name": "day1v",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 800000000,
+      "at": 0.24,
+      "dur": 1.8,
+      "s": 180,
+      "cap": "day one, worldwide",
+      "capAt": 0.1,
+      "sub": "the biggest first day in Take-Two's history",
+      "subAt": [
+       "big",
+       -0.1
+      ],
+      "deltas": 4
+     }
+    ],
+    "seed": 123
+   },
+   "start": 28.755,
+   "dur": 11.3,
+   "cues": {
+    "first": 0.34,
+    "n": 2.04,
+    "big": 6.91,
+    "L_p7_06": -0.0,
+    "E_p7_06": 5.38,
+    "L_p7_07": 5.68,
+    "E_p7_07": 10.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06",
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     28.995,
+     30.795
+    ],
+    [
+     "land",
+     30.795
+    ]
+   ]
+  },
+  {
+   "name": "billion",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "v_city1",
+      "at": 0.0,
+      "credit": "Los Santos, Grand Theft Auto V \u00b7 Image: Rockstar Games (rockstargames.com/gta-v)",
+      "b": 0.7,
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     },
+     {
+      "k": "mission",
+      "at": 1.5,
+      "sub": "$1,000,000,000 in three days",
+      "out": 2.66
+     },
+     {
+      "k": "zshot",
+      "src": "engadget_1b",
+      "at": 3.11,
+      "w": 1500,
+      "hl": [],
+      "cap": "Engadget, 20 September 2013"
+     }
+    ],
+    "seed": 124,
+    "flat": true
+   },
+   "start": 40.055,
+   "dur": 10.53,
+   "cues": {
+    "three": 0.03,
+    "bn": 1.65,
+    "tt": 3.31,
+    "fast": 9.17,
+    "L_p7_08": 0.0,
+    "E_p7_08": 2.93,
+    "L_p7_09": 3.28,
+    "E_p7_09": 9.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08",
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     40.055
+    ],
+    [
+     "shimmer",
+     41.455
+    ],
+    [
+     "land",
+     41.805
+    ],
+    [
+     "paper",
+     42.865
+    ]
+   ]
+  },
+  {
+   "name": "pheno",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Strauss Zelnick",
+      "role": "Take-Two",
+      "photo": "p_zelnick",
+      "at": 0.0,
+      "quote": "\"Grand Theft Auto is a cultural phenomenon\"",
+      "quoteAt": [
+       "cul",
+       -0.5
+      ],
+      "pw": 380,
+      "ph": 430
+     }
+    ],
+    "seed": 125
+   },
+   "start": 50.585,
+   "dur": 4.33,
+   "cues": {
+    "sz": 0.03,
+    "cul": 2.31,
+    "L_p7_10": 0.0,
+    "E_p7_10": 3.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     50.585
+    ]
+   ]
+  },
+  {
+   "name": "online",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "v_online",
+      "pw": 430,
+      "ph": 430,
+      "pos": "50% 50%",
+      "name": "Grand Theft Auto Online",
+      "role": "with GTA V, among the largest contributors\nto Take-Two's net bookings, fiscal 2025",
+      "at": 0.25,
+      "note": "Rockstar Games (rockstargames.com/gta-v)",
+      "s": 66,
+      "roleAt": [
+       "online",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 126
+   },
+   "start": 54.915,
+   "dur": 10.65,
+   "cues": {
+    "kept": 0.25,
+    "n": 1.55,
+    "online": 5.94,
+    "L_p7_11": 0.0,
+    "E_p7_11": 1.07,
+    "L_p7_12": 1.37,
+    "E_p7_12": 10.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11",
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     55.165
+    ]
+   ]
+  },
+  {
+   "name": "v235",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 235,
+      "unit": "M",
+      "at": 0.25,
+      "dur": 4.0,
+      "s": 300,
+      "sub": "nearly 235 million copies of Grand Theft Auto V, by November 2026",
+      "subAt": [
+       "n",
+       0.5
+      ]
+     }
+    ],
+    "seed": 127
+   },
+   "start": 65.565,
+   "dur": 7.03,
+   "cues": {
+    "n": 3.74,
+    "L_p7_13": 0.0,
+    "E_p7_13": 6.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "roll",
+     65.815,
+     69.815
+    ],
+    [
+     "land",
+     69.815
+    ]
+   ]
+  },
+  {
+   "name": "rdr2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "rdr2_logo",
+      "at": 0.0,
+      "credit": "Red Dead Redemption 2, 2018 \u00b7 Image: Rockstar Games (rockstargames.com/reddeadredemption2)",
+      "fit": "contain",
+      "back": "#000",
+      "b": 1,
+      "zoom": [
+       1.0,
+       1.04
+      ],
+      "out": 4.45
+     },
+     {
+      "k": "cash",
+      "to": 725000000,
+      "at": 4.9,
+      "dur": 1.6,
+      "s": 180,
+      "cap": "first three days",
+      "capAt": [
+       "three",
+       -0.2
+      ],
+      "sub": "\"the single-biggest opening weekend in the history of entertainment\"",
+      "subAt": [
+       "tt",
+       0.2
+      ],
+      "deltas": 3
+     }
+    ],
+    "seed": 128
+   },
+   "start": 72.595,
+   "dur": 14.75,
+   "cues": {
+    "west": 2.19,
+    "three": 5.0,
+    "tt": 9.7,
+    "L_p7_14": 0.0,
+    "E_p7_14": 4.48,
+    "L_p7_15": 4.78,
+    "E_p7_15": 9.37,
+    "L_p7_16": 9.67,
+    "E_p7_16": 14.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14",
+    "p7_15",
+    "p7_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     72.595
+    ],
+    [
+     "roll",
+     77.495,
+     79.095
+    ],
+    [
+     "land",
+     79.095
+    ]
+   ]
+  },
+  {
+   "name": "interview",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Dan Houser",
+      "photo": "p_dan",
+      "role": "co-founder, Rockstar Games",
+      "at": 0.25,
+      "pw": 380,
+      "ph": 430
+     }
+    ],
+    "seed": 129,
+    "flat": true
+   },
+   "start": 87.345,
+   "dur": 5.872,
+   "cues": {
+    "int": 2.03,
+    "L_p7_17": 0.0,
+    "E_p7_17": 4.872
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.595
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 93.217,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.0,
+   "dur": 4.355,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In November 2012, Rockstar revealed how its next game would work."
+  },
+  {
+   "id": "p7_02",
+   "start": 13.705,
+   "dur": 6.37,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Grand Theft Auto V would have three main characters instead of one: Michael, Franklin and Trevor."
+  },
+  {
+   "id": "p7_03",
+   "start": 20.375,
+   "dur": 2.59,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_03.wav",
+   "text": "And you could switch between them at almost any time."
+  },
+  {
+   "id": "p7_04",
+   "start": 23.465,
+   "dur": 2.08,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_04.wav",
+   "text": "Their city: Los Santos."
+  },
+  {
+   "id": "p7_05",
+   "start": 25.945,
+   "dur": 2.46,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_05.wav",
+   "text": "It came out in September 2013."
+  },
+  {
+   "id": "p7_06",
+   "start": 28.755,
+   "dur": 5.38,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_06.wav",
+   "text": "On its first day, it sold more than $800 million worth, worldwide."
+  },
+  {
+   "id": "p7_07",
+   "start": 34.435,
+   "dur": 5.22,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Take-Two said it was the biggest first day in the history of the company, and of the series."
+  },
+  {
+   "id": "p7_08",
+   "start": 40.055,
+   "dur": 2.93,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_08.wav",
+   "text": "Three days in, it passed a billion dollars."
+  },
+  {
+   "id": "p7_09",
+   "start": 43.335,
+   "dur": 6.55,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Take-Two said it believed no entertainment property, no game and no film, had ever got there faster."
+  },
+  {
+   "id": "p7_10",
+   "start": 50.585,
+   "dur": 3.93,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_10.wav",
+   "text": "Strauss Zelnick called Grand Theft Auto \"a cultural phenomenon\"."
+  },
+  {
+   "id": "p7_11",
+   "start": 54.915,
+   "dur": 1.07,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_11.wav",
+   "text": "And it kept going."
+  },
+  {
+   "id": "p7_12",
+   "start": 56.285,
+   "dur": 8.88,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_12.wav",
+   "text": "In 2025, more than eleven years later, Grand Theft Auto V and its online world were still among the biggest contributors to Take-Two's bookings."
+  },
+  {
+   "id": "p7_13",
+   "start": 65.565,
+   "dur": 6.58,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_13.wav",
+   "text": "By November 2026, Grand Theft Auto V had sold nearly 235 million copies."
+  },
+  {
+   "id": "p7_14",
+   "start": 72.595,
+   "dur": 4.48,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_14.wav",
+   "text": "In 2018, Rockstar released a western, Red Dead Redemption 2."
+  },
+  {
+   "id": "p7_15",
+   "start": 77.375,
+   "dur": 4.59,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_15.wav",
+   "text": "Its first three days: more than $725 million."
+  },
+  {
+   "id": "p7_16",
+   "start": 82.265,
+   "dur": 4.58,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_16.wav",
+   "text": "Take-Two called it \"the single-biggest opening weekend in the history of entertainment\"."
+  },
+  {
+   "id": "p7_17",
+   "start": 87.345,
+   "dur": 4.872,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p7_17.wav",
+   "text": "But just before it came out, one interview changed how people saw Rockstar."
+  }
+ ],
+ "t0": 929.366
+}

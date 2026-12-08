@@ -1,0 +1,822 @@
+{
+ "total": 88.722,
+ "scenes": [
+  {
+   "name": "part11",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 11,
+    "title": "Day One",
+    "q": "How big is the [[biggest launch]] in history?",
+    "photo": "vi_launch",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Grand Theft Auto VI \u00b7 Image: Rockstar Games (rockstargames.com/VI)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "sale",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Thursday",
+      "text": "19 November [[2026]]",
+      "at": 0.0,
+      "s": 128,
+      "sub": "on sale from midnight in New Zealand",
+      "subAt": [
+       "nz",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 170
+   },
+   "start": 9.0,
+   "dur": 8.528,
+   "cues": {
+    "thu": 0.19,
+    "nz": 7.318,
+    "L_p11_01": 0.0,
+    "E_p11_01": 5.688,
+    "L_p11_02": 5.988,
+    "E_p11_02": 8.078
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_01",
+    "p11_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ]
+   ]
+  },
+  {
+   "name": "pre",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "t2_units",
+      "at": 0.05,
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         517,
+         74,
+         563,
+         38
+        ],
+        "at": [
+         "n",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Take-Two Interactive, 20 November 2026"
+     }
+    ],
+    "seed": 171
+   },
+   "start": 17.528,
+   "dur": 4.93,
+   "cues": {
+    "n": 1.22,
+    "L_p11_03": 0.0,
+    "E_p11_03": 4.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     17.528
+    ],
+    [
+     "mark",
+     18.648
+    ]
+   ]
+  },
+  {
+   "name": "d1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 3790000000,
+      "at": 0.33,
+      "dur": 2.2,
+      "s": 170,
+      "cap": "day one, worldwide retail sales (company estimate)",
+      "capAt": 0.1,
+      "deltas": 4,
+      "out": 5.71
+     },
+     {
+      "k": "zshot",
+      "src": "t2_record",
+      "at": 6.16,
+      "w": 1600,
+      "hl": [
+       {
+        "b": [
+         1720,
+         444,
+         525,
+         38
+        ],
+        "at": [
+         "rec",
+         0
+        ]
+       },
+       {
+        "b": [
+         80,
+         492,
+         324,
+         38
+        ],
+        "at": [
+         "rec",
+         0.28
+        ]
+       }
+      ],
+      "cap": "Take-Two Interactive, 20 November 2026"
+     }
+    ],
+    "seed": 172
+   },
+   "start": 22.458,
+   "dur": 10.49,
+   "cues": {
+    "day": 0.23,
+    "n": 3.38,
+    "rec": 6.46,
+    "L_p11_04": 0.0,
+    "E_p11_04": 6.02,
+    "L_p11_05": 6.32,
+    "E_p11_05": 9.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_04",
+    "p11_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     22.788,
+     24.988
+    ],
+    [
+     "land",
+     24.988
+    ],
+    [
+     "paper",
+     28.318
+    ],
+    [
+     "mark",
+     28.918
+    ],
+    [
+     "mark",
+     29.198
+    ]
+   ]
+  },
+  {
+   "name": "meta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 99,
+      "at": 0.49,
+      "dur": 0.9,
+      "s": 300,
+      "sub": "on Metacritic",
+      "subAt": [
+       "n",
+       0.4
+      ]
+     }
+    ],
+    "seed": 173
+   },
+   "start": 32.948,
+   "dur": 3.06,
+   "cues": {
+    "n": 0.79,
+    "L_p11_06": 0.0,
+    "E_p11_06": 2.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_06"
+   ],
+   "snd": [
+    [
+     "roll",
+     33.438,
+     34.338
+    ],
+    [
+     "land",
+     34.338
+    ]
+   ]
+  },
+  {
+   "name": "samq",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Sam Houser",
+      "role": "founder, Rockstar Games",
+      "photo": "p_sam_mic",
+      "at": 0.0,
+      "quote": "\"It is with immense gratitude that we enter a new chapter of Rockstar Games...\"",
+      "quoteAt": [
+       "grat",
+       -0.6
+      ],
+      "qs": 46,
+      "pw": 380,
+      "ph": 480
+     }
+    ],
+    "seed": 174
+   },
+   "start": 36.008,
+   "dur": 5.94,
+   "cues": {
+    "sh": 0.03,
+    "grat": 2.11,
+    "L_p11_07": 0.0,
+    "E_p11_07": 5.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     36.008
+    ]
+   ]
+  },
+  {
+   "name": "stats11",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stats",
+      "at": 0.64,
+      "title": "Rockstar Games, November 2026 \u00b7 copies sold",
+      "rows": [
+       {
+        "label": "Grand Theft Auto, all games",
+        "value": "nearly 480 million",
+        "at": [
+         "n480",
+         -0.2
+        ]
+       },
+       {
+        "label": "Grand Theft Auto V",
+        "value": "nearly 235 million",
+        "at": [
+         "n480",
+         0.9
+        ]
+       },
+       {
+        "label": "Red Dead Redemption, all games",
+        "value": "nearly 118 million",
+        "at": [
+         "rdr",
+         0
+        ]
+       },
+       {
+        "label": "Grand Theft Auto VI, before launch",
+        "value": "32.5 million",
+        "at": [
+         "rdr",
+         1.0
+        ]
+       }
+      ],
+      "src": "Take-Two Interactive, 20 November 2026"
+     }
+    ],
+    "seed": 175,
+    "flat": true
+   },
+   "start": 41.948,
+   "dur": 9.62,
+   "cues": {
+    "series": 1.04,
+    "n480": 3.01,
+    "rdr": 5.97,
+    "L_p11_08": 0.0,
+    "E_p11_08": 5.55,
+    "L_p11_09": 5.9,
+    "E_p11_09": 9.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_08",
+    "p11_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.588
+    ],
+    [
+     "tick",
+     44.758
+    ],
+    [
+     "tick",
+     45.858
+    ],
+    [
+     "tick",
+     47.918
+    ],
+    [
+     "tick",
+     48.918
+    ]
+   ]
+  },
+  {
+   "name": "reprise",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "chase",
+      "at": 0.05,
+      "flipAt": [
+       "turn",
+       0.1
+      ],
+      "full": true
+     }
+    ],
+    "seed": 176,
+    "flat": true
+   },
+   "start": 51.568,
+   "dur": 6.46,
+   "cues": {
+    "dun": 0.74,
+    "pol": 3.4,
+    "turn": 4.99,
+    "L_p11_10": 0.0,
+    "E_p11_10": 4.1,
+    "L_p11_11": 4.45,
+    "E_p11_11": 6.01
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_10",
+    "p11_11"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     51.618
+    ],
+    [
+     "whoosh1",
+     56.658
+    ]
+   ]
+  },
+  {
+   "name": "notor",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Max Clifford",
+      "role": "the publicist",
+      "photo": "p_clifford",
+      "at": 0.0,
+      "pw": 340,
+      "ph": 430,
+      "out": 1.77
+     },
+     {
+      "k": "zphoto",
+      "src": "rstar_art",
+      "at": 2.22,
+      "credit": "Rockstar Games \u00b7 Image: Rockstar Games (rockstargames.com/games/grandtheftauto3)",
+      "label": "Rockstar Games",
+      "sub": "New York",
+      "b": 0.85,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "labAt": [
+       "lab",
+       0
+      ]
+     }
+    ],
+    "seed": 177
+   },
+   "start": 58.028,
+   "dur": 5.24,
+   "cues": {
+    "pub": 0.12,
+    "lab": 2.52,
+    "huge": 3.99,
+    "L_p11_12": -0.0,
+    "E_p11_12": 2.08,
+    "L_p11_13": 2.38,
+    "E_p11_13": 4.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_12",
+    "p11_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     58.028
+    ],
+    [
+     "paper",
+     60.048
+    ]
+   ]
+  },
+  {
+   "name": "along",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "along the way",
+      "at": 0.79,
+      "items": [
+       {
+        "text": "hidden scenes on a disc",
+        "at": [
+         "hid",
+         -0.1
+        ]
+       },
+       {
+        "text": "a hostile takeover",
+        "at": [
+         "host",
+         -0.1
+        ]
+       },
+       {
+        "text": "100-hour weeks",
+        "at": [
+         "hund",
+         -0.1
+        ]
+       },
+       {
+        "text": "a lawsuit",
+        "at": [
+         "law",
+         -0.1
+        ]
+       },
+       {
+        "text": "a stolen game",
+        "at": [
+         "stol",
+         -0.1
+        ]
+       },
+       {
+        "text": "two delays",
+        "at": [
+         "two",
+         -0.1
+        ]
+       },
+       {
+        "text": "a fight with a union",
+        "at": [
+         "union",
+         -0.2
+        ]
+       }
+      ],
+      "w": 900,
+      "s": 40
+     }
+    ],
+    "seed": 178
+   },
+   "start": 63.268,
+   "dur": 10.41,
+   "cues": {
+    "hid": 1.19,
+    "host": 2.73,
+    "hund": 4.13,
+    "law": 5.61,
+    "stol": 6.49,
+    "two": 7.64,
+    "union": 9.27,
+    "L_p11_14": -0.0,
+    "E_p11_14": 9.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_14"
+   ],
+   "snd": [
+    [
+     "tick",
+     64.358
+    ],
+    [
+     "tick",
+     65.898
+    ],
+    [
+     "tick",
+     67.298
+    ],
+    [
+     "tick",
+     68.778
+    ],
+    [
+     "tick",
+     69.658
+    ],
+    [
+     "tick",
+     70.808
+    ],
+    [
+     "tick",
+     72.338
+    ]
+   ]
+  },
+  {
+   "name": "biggest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "vi_poster",
+      "at": 0.0,
+      "credit": "Grand Theft Auto VI cover art \u00b7 Image: Rockstar Games (rockstargames.com/VI)",
+      "b": 0.6,
+      "zoom": [
+       1.0,
+       1.08
+      ]
+     },
+     {
+      "k": "mission",
+      "at": 2.19,
+      "sub": "the biggest launch in entertainment history, by Take-Two's count"
+     }
+    ],
+    "seed": 179,
+    "flat": true
+   },
+   "start": 73.678,
+   "dur": 5.87,
+   "cues": {
+    "count": 1.74,
+    "big": 2.39,
+    "L_p11_15": -0.0,
+    "E_p11_15": 5.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     73.678
+    ],
+    [
+     "shimmer",
+     75.768
+    ],
+    [
+     "land",
+     76.118
+    ]
+   ]
+  },
+  {
+   "name": "criminal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "chase",
+      "at": 0.05,
+      "flipAt": [
+       "play",
+       -0.3
+      ],
+      "full": true
+     }
+    ],
+    "seed": 180,
+    "flat": true
+   },
+   "start": 79.548,
+   "dur": 7.424,
+   "cues": {
+    "thirty": 0.75,
+    "play": 3.84,
+    "L_p11_16": 0.3,
+    "E_p11_16": 5.224
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_16"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     79.598
+    ],
+    [
+     "whoosh1",
+     83.088
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 86.972,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p11_01",
+   "start": 9.0,
+   "dur": 5.688,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_01.wav",
+   "text": "On Thursday the 19th of November 2026, Grand Theft Auto VI went on sale."
+  },
+  {
+   "id": "p11_02",
+   "start": 14.988,
+   "dur": 2.09,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_02.wav",
+   "text": "It started at midnight in New Zealand."
+  },
+  {
+   "id": "p11_03",
+   "start": 17.528,
+   "dur": 4.53,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_03.wav",
+   "text": "Before it was even out, 32.5 million copies had been sold."
+  },
+  {
+   "id": "p11_04",
+   "start": 22.458,
+   "dur": 6.02,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_04.wav",
+   "text": "On day one, Take-Two estimates, retail sales reached $3.79 billion."
+  },
+  {
+   "id": "p11_05",
+   "start": 28.778,
+   "dur": 3.67,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_05.wav",
+   "text": "A new record, it says, for entertainment across any medium."
+  },
+  {
+   "id": "p11_06",
+   "start": 32.948,
+   "dur": 2.66,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_06.wav",
+   "text": "Critics gave it 99 on Metacritic."
+  },
+  {
+   "id": "p11_07",
+   "start": 36.008,
+   "dur": 5.44,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_07.wav",
+   "text": "Sam Houser: \"It is with immense gratitude that we enter a new chapter of Rockstar Games.\""
+  },
+  {
+   "id": "p11_08",
+   "start": 41.948,
+   "dur": 5.55,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_08.wav",
+   "text": "Grand Theft Auto, as a series, has now sold nearly 480 million copies."
+  },
+  {
+   "id": "p11_09",
+   "start": 47.848,
+   "dur": 3.12,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_09.wav",
+   "text": "Red Dead Redemption, nearly 118 million."
+  },
+  {
+   "id": "p11_10",
+   "start": 51.568,
+   "dur": 4.1,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_10.wav",
+   "text": "It started in Dundee, as a cops and robbers game where you played the policeman."
+  },
+  {
+   "id": "p11_11",
+   "start": 56.018,
+   "dur": 1.56,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_11.wav",
+   "text": "The team turned it around."
+  },
+  {
+   "id": "p11_12",
+   "start": 58.028,
+   "dur": 2.08,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_12.wav",
+   "text": "A publicist made it notorious."
+  },
+  {
+   "id": "p11_13",
+   "start": 60.408,
+   "dur": 2.41,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_13.wav",
+   "text": "A label in New York made it huge."
+  },
+  {
+   "id": "p11_14",
+   "start": 63.268,
+   "dur": 9.91,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_14.wav",
+   "text": "And along the way: hidden scenes on a disc, a hostile takeover, 100-hour weeks, a lawsuit, a stolen game, two delays, and a fight with a union."
+  },
+  {
+   "id": "p11_15",
+   "start": 73.678,
+   "dur": 5.07,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_15.wav",
+   "text": "And at the end of it, by its publisher's count, the biggest launch in the history of entertainment."
+  },
+  {
+   "id": "p11_16",
+   "start": 79.848,
+   "dur": 4.924,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p11_16.wav",
+   "text": "Almost thirty years on, one thing hasn't changed. You play the criminal."
+  }
+ ],
+ "t0": 1479.749
+}

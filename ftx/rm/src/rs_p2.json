@@ -1,0 +1,588 @@
+{
+ "total": 88.233,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Exchange",
+    "q": "How does an exchange get to [[$32 billion]] in three years?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Exchange",
+      "title": "FTX",
+      "icon": "coin",
+      "at": 0.2,
+      "rows": [
+       {
+        "k": "What people did there",
+        "v": "buy, sell and bet on cryptocurrencies",
+        "at": [
+         "b",
+         -0.2
+        ]
+       },
+       {
+        "k": "Its own token",
+        "v": "FTT",
+        "at": [
+         "t",
+         0.3
+        ],
+        "tone": "blue",
+        "mono": true
+       }
+      ],
+      "chip": {
+       "text": "remember this one",
+       "tone": "gold",
+       "at": [
+        "r",
+        -0.1
+       ]
+      }
+     }
+    ],
+    "seed": 11
+   },
+   "start": 9.0,
+   "dur": 10.073,
+   "cues": {
+    "b": 1.12,
+    "t": 5.523,
+    "r": 8.533,
+    "L_p2_01": 0.0,
+    "E_p2_01": 4.363,
+    "L_p2_02": 4.713,
+    "E_p2_02": 8.003,
+    "L_p2_03": 8.503,
+    "E_p2_03": 9.623
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02",
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.2
+    ],
+    [
+     "tick",
+     9.92
+    ],
+    [
+     "tick",
+     14.823
+    ],
+    [
+     "pop",
+     17.433
+    ]
+   ]
+  },
+  {
+   "name": "p2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "h",
+        "label": "Hong Kong",
+        "sub": "where Alameda was based",
+        "x": 520,
+        "y": 540,
+        "at": [
+         "h",
+         -0.3
+        ],
+        "w": 420
+       },
+       {
+        "id": "b",
+        "label": "The Bahamas",
+        "sub": "FTX's new home",
+        "x": 1400,
+        "y": 540,
+        "at": [
+         "b",
+         -0.4
+        ],
+        "tone": "blue",
+        "w": 420
+       }
+      ],
+      "links": [
+       {
+        "a": "h",
+        "b": "b",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "tone": "blue",
+        "bend": -120
+       }
+      ],
+      "at": 0.0
+     }
+    ],
+    "seed": 12
+   },
+   "start": 19.073,
+   "dur": 7.58,
+   "cues": {
+    "h": 1.04,
+    "b": 4.06,
+    "m": 5.55,
+    "L_p2_04": 0.0,
+    "E_p2_04": 4.91,
+    "L_p2_05": 5.31,
+    "E_p2_05": 7.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04",
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.813
+    ],
+    [
+     "ui",
+     22.733
+    ],
+    [
+     "whoosh1",
+     23.033
+    ]
+   ]
+  },
+  {
+   "name": "p2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "spark",
+      "at": 0.25,
+      "title": "what investors said FTX was worth",
+      "w": 1300,
+      "pts": [
+       {
+        "x": "Jul 2021",
+        "v": 18,
+        "s": "$18B",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "x": "Oct 2021",
+        "v": 25,
+        "s": "$25B",
+        "at": [
+         "b",
+         -0.1
+        ]
+       },
+       {
+        "x": "Jan 2022",
+        "v": 32,
+        "s": "$32B",
+        "at": [
+         "c",
+         -0.1
+        ]
+       }
+      ],
+      "note": "funding rounds, as reported by Reuters"
+     },
+     {
+      "k": "zwords",
+      "text": "and FTX US, separately: [[$8 billion]]",
+      "at": 20.65,
+      "s": 50,
+      "dy": 440
+     }
+    ],
+    "seed": 13
+   },
+   "start": 26.653,
+   "dur": 23.27,
+   "cues": {
+    "a": 5.06,
+    "b": 8.43,
+    "c": 15.95,
+    "u": 21.55,
+    "L_p2_06": -0.0,
+    "E_p2_06": 6.82,
+    "L_p2_07": 7.17,
+    "E_p2_07": 9.68,
+    "L_p2_08": 10.03,
+    "E_p2_08": 17.26,
+    "L_p2_08b": 17.66,
+    "E_p2_08b": 22.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06",
+    "p2_07",
+    "p2_08",
+    "p2_08b"
+   ],
+   "snd": [
+    [
+     "tick",
+     31.513
+    ],
+    [
+     "tick",
+     34.983
+    ],
+    [
+     "tick",
+     42.503
+    ]
+   ]
+  },
+  {
+   "name": "p2d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 14,
+      "pre": "$",
+      "unit": "B",
+      "at": 0.27,
+      "dur": 1.0,
+      "s": 300,
+      "sub": "traded on FTX on an average day (CNBC, January 2022)",
+      "subAt": [
+       "f",
+       0.4
+      ]
+     }
+    ],
+    "seed": 14
+   },
+   "start": 49.923,
+   "dur": 6.06,
+   "cues": {
+    "f": 0.97,
+    "L_p2_09": 0.0,
+    "E_p2_09": 5.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "roll",
+     50.193,
+     51.193
+    ],
+    [
+     "land",
+     51.193
+    ]
+   ]
+  },
+  {
+   "name": "p2e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "crypto prices: [[already falling]]",
+      "at": 0.55,
+      "s": 80,
+      "out": 4.88
+     },
+     {
+      "k": "zwords",
+      "text": "\"I think we're not entering a long term crypto winter.\"",
+      "by": "Sam Bankman-Fried, to CNBC, January 2022",
+      "at": 5.33,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 15
+   },
+   "start": 55.983,
+   "dur": 7.95,
+   "cues": {
+    "f": 1.45,
+    "w": 6.93,
+    "L_p2_10": -0.0,
+    "E_p2_10": 4.16,
+    "L_p2_11": 4.56,
+    "E_p2_11": 7.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10",
+    "p2_11"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "raised from investors (SEC)",
+      "at": 0.2,
+      "max": 2.0,
+      "items": [
+       {
+        "label": "in all",
+        "v": 1.8,
+        "s": "more than $1.8B",
+        "at": [
+         "a",
+         -0.5
+        ]
+       },
+       {
+        "label": "from about 90 U.S. investors",
+        "v": 1.1,
+        "s": "about $1.1B",
+        "tone": "gold",
+        "at": [
+         "b",
+         -0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 16
+   },
+   "start": 63.933,
+   "dur": 10.98,
+   "cues": {
+    "a": 1.93,
+    "b": 5.57,
+    "L_p2_12": -0.0,
+    "E_p2_12": 4.79,
+    "L_p2_12b": 5.19,
+    "E_p2_12b": 10.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12",
+    "p2_12b"
+   ],
+   "snd": [
+    [
+     "ui",
+     65.363
+    ],
+    [
+     "ui",
+     69.003
+    ]
+   ]
+  },
+  {
+   "name": "p2g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "what investors were shown:\n[[fast-growing, well-run]]",
+      "at": 0.16,
+      "s": 72,
+      "out": 4.99
+     },
+     {
+      "k": "zwords",
+      "text": "\"...that veneer wasn't just thin, it was fraudulent\"",
+      "by": "Gurbir Grewal, SEC enforcement director, 13 December 2022",
+      "at": 5.44,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 17
+   },
+   "start": 74.913,
+   "dur": 11.37,
+   "cues": {
+    "s": 0.46,
+    "v": 7.64,
+    "L_p2_13": -0.0,
+    "E_p2_13": 3.65,
+    "L_p2_14": 4.1,
+    "E_p2_14": 10.57
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13",
+    "p2_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 86.283,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.0,
+   "dur": 4.363,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_01.wav",
+   "text": "FTX let people buy, sell and bet on cryptocurrencies."
+  },
+  {
+   "id": "p2_02",
+   "start": 13.713,
+   "dur": 3.29,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_02.wav",
+   "text": "It also issued a token of its own, called FTT."
+  },
+  {
+   "id": "p2_03",
+   "start": 17.503,
+   "dur": 1.12,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_03.wav",
+   "text": "Remember that token."
+  },
+  {
+   "id": "p2_04",
+   "start": 19.073,
+   "dur": 4.91,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_04.wav",
+   "text": "The exchange started in Hong Kong, where Alameda was based, and then moved to the Bahamas."
+  },
+  {
+   "id": "p2_05",
+   "start": 24.383,
+   "dur": 1.82,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_05.wav",
+   "text": "And the money came fast."
+  },
+  {
+   "id": "p2_06",
+   "start": 26.653,
+   "dur": 6.82,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_06.wav",
+   "text": "In July 2021, it raised $900 million, at a valuation of $18 billion."
+  },
+  {
+   "id": "p2_07",
+   "start": 33.823,
+   "dur": 2.51,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Three months later: $25 billion."
+  },
+  {
+   "id": "p2_08",
+   "start": 36.683,
+   "dur": 7.23,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_08.wav",
+   "text": "And on the 31st of January 2022, it raised another $400 million, at $32 billion."
+  },
+  {
+   "id": "p2_08b",
+   "start": 44.313,
+   "dur": 5.16,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_08b.wav",
+   "text": "Its American arm, FTX US, was valued separately, at $8 billion."
+  },
+  {
+   "id": "p2_09",
+   "start": 49.923,
+   "dur": 5.61,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_09.wav",
+   "text": "By then, about $14 billion was changing hands on FTX on an average day."
+  },
+  {
+   "id": "p2_10",
+   "start": 55.983,
+   "dur": 4.16,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_10.wav",
+   "text": "Crypto prices were already falling. Bankman-Fried was not worried."
+  },
+  {
+   "id": "p2_11",
+   "start": 60.543,
+   "dur": 2.94,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_11.wav",
+   "text": "\"I think we're not entering a long term crypto winter.\""
+  },
+  {
+   "id": "p2_12",
+   "start": 63.933,
+   "dur": 4.79,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_12.wav",
+   "text": "In all, FTX raised more than $1.8 billion from investors."
+  },
+  {
+   "id": "p2_12b",
+   "start": 69.123,
+   "dur": 5.34,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_12b.wav",
+   "text": "About $1.1 billion of that came from roughly 90 investors in the United States."
+  },
+  {
+   "id": "p2_13",
+   "start": 74.913,
+   "dur": 3.65,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_13.wav",
+   "text": "What they were shown was a fast-growing, well-run exchange."
+  },
+  {
+   "id": "p2_14",
+   "start": 79.013,
+   "dur": 6.47,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/p2_14.wav",
+   "text": "The Securities and Exchange Commission would later say of that image: \"that veneer wasn't just thin, it was fraudulent\"."
+  }
+ ],
+ "t0": 109.206
+}

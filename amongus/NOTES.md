@@ -1,0 +1,18 @@
+# Among Us film: working notes (26 Nov 2026)
+- Gio approved the 3-minute sample (AmongUs_first_3min_v2.mp4) at 11:37. Notes: remove the dash bar before attribution lines (done in ed.jsx), real people photos (he sent: p_willard, p_tran_willard1/2, p_tran, p_aoc, p_soda24, p_soda18, p_twitchcon18 in rm/public/a/photos), music 15% quieter (MUSIC_TRIM default now -0.4 dB), full film 20 to 30+ min, deliver on Git (LFS, orphan branch, repo giovcristiano/video-assets, private).
+- Assumed: the two unnamed screenshots are Sodapoppin (he said he left out the bad xQc one). Group shot = TwitchCon 2018; do not point at individuals.
+- No em dashes on screen, even inside captures: crop or use typed quote.
+- Narration: Vincent uju3wxzG5OhpWcoi3SMy, eleven_v4, generations_count 1, never retry. Done: k01 k02 k03 (lines co01..co10, p1_01..p1_24).
+- Kit: h1/build.py (parts), bk.py helpers (B, Z, zc, ph, clip, CH, BG), rm/src/amd.jsx (zclip, ztask, zeject, AuChapter), tl.py, vv_build.py (needs new words in vv_words MANUAL), mix1.py, sample.sh.
+- Music: music/au_bed.mp3 (filtered from au_bed_raw.mp3, ElevenLabs Music original).
+- Narration chunks k04..k15 generated 26 Nov (one take each, do NOT regenerate). flow/generation: k04 pPMTbv3PCVMPYjtuWtv8/aBF5wnfXCUUoiVVgoToW; k05 OTbAX2FUEScYseIhLyWo/rLxioaPTxIqHuNH2S3aG; k06 4cLTUzLTS9bpkv2ZUih2/FhzeRELbNiQeIeV8O5ql; k07 XWd1yT8geHSCy07LnUnh/QFVjOwgekDmxlkH6TQH9; k08 VfrsA7ohpyhpU9xAX18K/eotu7d1sHAgmrHQGfRe1; k09 f7eHq58H5X0YAWdCW4ED/pxu3823DwImzMCEbCcBo; k10 SsfDAj5MRVOFJ95MINHc/tqJGd4iUuC0OEkKWnCRK; k11 xFRF9Nvd2qyY6el6vYN7/HSB9k67rW77PP9bwqg1f; k12 lSulslkvLcXnciSVF687/MVM4stCpb88mKGT5rBwS; k13 4xj872QdJxoH9VY91hsc/SF0kmSx4wk9qF35u8L8l; k14 oLOck5ygAq2yUidLR5lh/vlY6rR9SQ5L8ChqSqPLR; k15 IkZ3DpaGcx8RdQXPogsr/m3p4AymVIOeE7AvykJym. Credits 13,627.
+- Script: script/script.py (181 lines, 2,870 words; chapters p2 The Stream, p3 The Sequel, p4 Everyone, p5 The Cost, p6 The Drop, p7 The Impostor, p8 More, p9 Independent + outro inside p9).
+- 12:18 Gio: wants MORE game-specific animations, not the usual layouts. Added in rm/src/amd.jsx: zwires, zdata, zvote, zten, zswipe, zkeypad, zfuel, zalert, zchat, task bar drain/vals; swapped in at the end of h1/build_rest.py (swap()). Skill tropicgames-channel must be updated (propose_skills) + preference saved.
+- Parts: rs_p1..rs_p9 (comps RSP1..RSP9). Full render: rm/out/full/p<n>/c*.mp4 via /tmp/render_all.sh (log /tmp/render_all.log). Music: 4 more ElevenLabs beds (flows pQw36qdkfsm8YLQcyPbT/pBje2bdjMmCcVxwwmiWT rise, T5y7h9w9kQsjOUHqOgn7/1MOiicogJkZLr9aF5mzX tense, CT3eV2K1LOMvfnGIWOMh/zRwv1eTmTbBnFbJpMPlW sad, LZ89dunRHPN37o6NUd4D/HaRzhyl4hTmOVqR7evKS warm).
+
+## 26 Nov 2026, after delivery (rules for the NEXT film)
+- Anthropic reference film (youtu.be/o-7WyeYgdfA) measured: 28 company-only devices in 34 min, a new one every 12 to 15 s, about 65% of runtime. Among Us had 12. Next film: 20 to 30 devices, every chapter including cold open and chapter 1.
+- The short accent dash above labels/names is deleted from ed.jsx (Dash returns null) and amd.jsx. Never bring it back. The delivered Among Us file still has it in chapters 2,3,4,6,7,8 (his call: "keep the dashes in for that one video").
+- Nobody named without a photo. Send the full people-photo list before building. High-res only (check pixel size; TIFF on Commons: use iiurlwidth=1920).
+- v2 of the film: chapters 1, 5, 9 re-rendered (Bromander and Liu photos, full-size Paramount photo); other chapters cut from v1 with ffmpeg segment_frames.
+- render_full.mjs skips chunks that already exist: move old chunks aside before a re-render.

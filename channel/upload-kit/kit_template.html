@@ -1,0 +1,434 @@
+<title>Tycoon Media Upload Kit</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap">
+<style>
+/* Layout: a studio clipboard. Sticky brand bar + tabs, one column of numbered Studio steps per film, a contact-sheet grid for thumbnails. */
+:root {
+  color-scheme: dark;
+  --bg: #0c0b09;
+  --panel: #15130f;
+  --panel-2: #1c1914;
+  --line: #2d281f;
+  --ink: #ece5d4;
+  --muted: #a69d89;
+  --dim: #746c5b;
+  --gold: #c8a35a;
+  --gold-hi: #e8ca88;
+  --gold-ink: #17130b;
+  --ok: #8cbf8f;
+  --warn: #e3ad55;
+  --bad: #e57a62;
+  --display: 'Cinzel', 'Trajan Pro', Georgia, serif;
+  --body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--body); margin: 0; }
+body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-area-inset-top, 0px); z-index: 30; background: var(--bg); }
+a { color: var(--gold-hi); text-underline-offset: 3px; }
+a:hover { color: var(--ink); }
+button, input, select { font: inherit; color: inherit; }
+:focus-visible { outline: 2px solid var(--gold-hi); outline-offset: 2px; border-radius: 4px; }
+.wrap { max-width: 1120px; margin: 0 auto; padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+
+/* brand bar */
+.top { position: sticky; top: env(safe-area-inset-top, 0px); z-index: 20; background: color-mix(in srgb, var(--bg) 94%, transparent); backdrop-filter: blur(8px); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap; padding-block: 14px 6px; }
+.mark { font-family: var(--display); font-weight: 700; letter-spacing: .22em; font-size: 20px; color: var(--gold-hi); }
+.mark small { font-weight: 500; letter-spacing: .3em; color: var(--muted); font-size: 11px; margin-left: 10px; }
+.meta { color: var(--dim); font-size: 12.5px; letter-spacing: .02em; }
+.tabs { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; padding-block: 4px 0; }
+.tabs::-webkit-scrollbar { display: none; }
+.tab { background: none; border: 0; border-bottom: 2px solid transparent; padding: 9px 12px 10px; color: var(--muted); cursor: pointer; white-space: nowrap; font-weight: 500; font-size: 14px; text-decoration: none; }
+.tab:hover { color: var(--ink); }
+.tab[aria-selected="true"] { color: var(--gold-hi); border-bottom-color: var(--gold); }
+.tab .n { font-family: var(--mono); font-size: 11px; color: var(--dim); margin-left: 6px; }
+
+main { padding-block: 26px 80px; }
+h1 { font-family: var(--display); font-weight: 700; font-size: clamp(26px, 4.2vw, 38px); letter-spacing: .06em; margin: 0 0 6px; text-wrap: balance; }
+h2 { font-family: var(--display); font-weight: 500; font-size: 19px; letter-spacing: .08em; margin: 34px 0 12px; color: var(--gold-hi); text-transform: uppercase; }
+h3 { font-size: 15px; margin: 0; font-weight: 600; letter-spacing: .01em; }
+p { margin: 0 0 10px; max-width: 72ch; }
+.lede { color: var(--muted); max-width: 70ch; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; margin: 12px 0 4px; }
+.chip { font-size: 12px; border: 1px solid var(--line); border-radius: 999px; padding: 3px 10px; color: var(--muted); background: var(--panel); }
+.chip b { color: var(--ink); font-weight: 600; }
+.chip.ok { border-color: color-mix(in srgb, var(--ok) 45%, var(--line)); color: var(--ok); }
+.chip.warn { border-color: color-mix(in srgb, var(--warn) 45%, var(--line)); color: var(--warn); }
+.chip.bad { border-color: color-mix(in srgb, var(--bad) 45%, var(--line)); color: var(--bad); }
+
+/* notes */
+.note { border: 1px solid var(--line); border-left: 3px solid var(--gold); background: var(--panel); padding: 12px 14px; border-radius: 6px; margin: 14px 0; }
+.note.warn { border-left-color: var(--warn); }
+.note.bad { border-left-color: var(--bad); }
+.note p:last-child { margin-bottom: 0; }
+
+/* steps */
+.steps { display: grid; gap: 12px; counter-reset: step; }
+.step { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px 16px; min-width: 0; }
+.step.done { opacity: .62; }
+.step-head { display: grid; grid-template-columns: 34px 1fr auto; gap: 10px; align-items: start; }
+.num { font-family: var(--mono); font-size: 12px; color: var(--gold); border: 1px solid color-mix(in srgb, var(--gold) 40%, var(--line)); border-radius: 50%; width: 28px; height: 28px; display: grid; place-items: center; margin-top: -2px; }
+.where { color: var(--dim); font-size: 12.5px; margin-top: 2px; }
+.tick { display: flex; align-items: center; gap: 6px; font-size: 12.5px; color: var(--muted); cursor: pointer; user-select: none; white-space: nowrap; }
+.tick input { width: 16px; height: 16px; accent-color: var(--gold); }
+.step-body { margin: 12px 0 0 44px; min-width: 0; }
+@media (max-width: 560px) { .step-body { margin-left: 0; } }
+
+/* copy blocks */
+.field { border: 1px solid var(--line); border-radius: 6px; background: var(--panel-2); margin: 8px 0; min-width: 0; }
+.field-top { display: flex; align-items: center; gap: 10px; padding: 7px 8px 7px 12px; border-bottom: 1px solid var(--line); flex-wrap: wrap; }
+.field-top .lab { font-size: 12px; color: var(--muted); letter-spacing: .04em; text-transform: uppercase; }
+.field-top .sp { flex: 1; }
+.count { font-family: var(--mono); font-size: 11.5px; color: var(--dim); font-variant-numeric: tabular-nums; }
+.count.over { color: var(--bad); }
+.text { margin: 0; padding: 10px 12px; white-space: pre-wrap; word-wrap: break-word; overflow-wrap: anywhere; font: 13.5px/1.55 var(--body); max-height: 320px; overflow: auto; }
+.text.short { max-height: none; }
+.btn { background: var(--panel); border: 1px solid var(--line); color: var(--ink); border-radius: 6px; padding: 5px 11px; font-size: 13px; cursor: pointer; white-space: nowrap; }
+.btn:hover { border-color: var(--gold); color: var(--gold-hi); }
+.btn.gold { background: var(--gold); border-color: var(--gold); color: var(--gold-ink); font-weight: 600; }
+.btn.gold:hover { background: var(--gold-hi); color: var(--gold-ink); }
+.btn[disabled] { opacity: .45; cursor: default; }
+
+/* titles */
+.titles { display: grid; gap: 8px; }
+.title-row { display: grid; grid-template-columns: 30px 1fr auto; gap: 10px; align-items: start; border: 1px solid var(--line); border-radius: 6px; background: var(--panel-2); padding: 10px 10px 10px 12px; }
+.title-row .ab { font-family: var(--display); color: var(--gold); font-weight: 700; font-size: 17px; line-height: 1.2; }
+.title-row .t { font-weight: 600; font-size: 15.5px; line-height: 1.35; }
+.title-row .why { color: var(--muted); font-size: 12.5px; margin-top: 4px; }
+.title-row .side { display: flex; flex-direction: column; align-items: flex-end; gap: 6px; }
+.spares { color: var(--muted); font-size: 13px; margin-top: 8px; }
+
+/* settings table */
+.kv { display: grid; grid-template-columns: minmax(150px, 230px) 1fr; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.kv > div { padding: 9px 12px; border-top: 1px solid var(--line); min-width: 0; }
+.kv > div:nth-child(-n+2) { border-top: 0; }
+.kv .k { color: var(--muted); font-size: 13px; background: var(--panel-2); }
+@media (max-width: 560px) { .kv { grid-template-columns: 1fr; } .kv .k { border-top: 1px solid var(--line); } .kv > div:first-child { border-top: 0; } .kv .v { border-top: 0; } }
+.tbl { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.tbl th, .tbl td { text-align: left; padding: 8px 10px; border-top: 1px solid var(--line); vertical-align: top; }
+.tbl th { color: var(--muted); font-weight: 500; font-size: 12px; letter-spacing: .04em; text-transform: uppercase; border-top: 0; }
+.tbl td.t { font-family: var(--mono); font-variant-numeric: tabular-nums; white-space: nowrap; color: var(--gold-hi); }
+.scroll { overflow-x: auto; border: 1px solid var(--line); border-radius: 6px; background: var(--panel-2); }
+
+/* thumbnails */
+.toolbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin: 6px 0 14px; padding-block: 8px; }
+.seg { display: inline-flex; border: 1px solid var(--line); border-radius: 6px; overflow: hidden; }
+.seg button { background: var(--panel); border: 0; border-right: 1px solid var(--line); padding: 5px 11px; font-size: 13px; color: var(--muted); cursor: pointer; }
+.seg button:last-child { border-right: 0; }
+.seg button[aria-pressed="true"] { background: var(--panel-2); color: var(--gold-hi); }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 14px; }
+.thumb { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; min-width: 0; display: flex; flex-direction: column; }
+.thumb.sel { border-color: var(--gold); box-shadow: 0 0 0 1px var(--gold); }
+.thumb .img { position: relative; aspect-ratio: 16 / 9; background: #000; max-width: 100%; }
+.thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.thumb .pick { display: inline-flex; gap: 6px; align-items: center; font-size: 12.5px; color: var(--muted); cursor: pointer; margin-left: auto; }
+.thumb .pick input { accent-color: var(--gold); }
+.thumb .cap { padding: 9px 11px 11px; display: grid; gap: 4px; }
+.thumb .code { font-family: var(--mono); font-size: 12px; color: var(--gold-hi); display: flex; justify-content: space-between; gap: 8px; }
+.thumb .code span { color: var(--dim); }
+.thumb .words { font-size: 12.5px; color: var(--muted); min-height: 1.5em; }
+.thumb .acts { display: flex; gap: 6px; margin-top: 4px; }
+.mini-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 8px; }
+.mini-grid figure { margin: 0; min-width: 0; }
+.mini-grid img { width: 100%; aspect-ratio: 16/9; object-fit: cover; border-radius: 5px; display: block; border: 1px solid var(--line); }
+.mini-grid figcaption { font-family: var(--mono); font-size: 11px; color: var(--dim); margin-top: 3px; }
+
+/* channel */
+.art { display: grid; grid-template-columns: 1fr 220px; gap: 16px; align-items: start; }
+@media (max-width: 760px) { .art { grid-template-columns: 1fr; } }
+.art figure { margin: 0; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px; min-width: 0; }
+.art img { width: 100%; display: block; border-radius: 4px; max-width: 100%; }
+.art .round img { border-radius: 50%; max-width: 200px; margin: 0 auto; }
+.art figcaption { font-size: 12.5px; color: var(--muted); margin-top: 8px; display: flex; justify-content: space-between; gap: 8px; align-items: center; flex-wrap: wrap; }
+
+/* plan */
+.order { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+@media (max-width: 760px) { .order { grid-template-columns: 1fr; } }
+.order .card { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px; min-width: 0; }
+.order .no { font-family: var(--display); color: var(--gold); font-size: 13px; letter-spacing: .2em; }
+.order .film { font-family: var(--display); font-size: 22px; font-weight: 700; margin: 2px 0 6px; letter-spacing: .04em; }
+.order .when { font-family: var(--mono); font-size: 12.5px; color: var(--gold-hi); }
+.order .when span { color: var(--dim); display: block; }
+.checklist { display: grid; gap: 10px; }
+.item { display: grid; grid-template-columns: 22px 1fr; gap: 10px; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 12px 14px; min-width: 0; }
+.item input { width: 17px; height: 17px; margin-top: 3px; accent-color: var(--gold); }
+.item.done { opacity: .6; }
+.item .sev { display: inline-block; font-size: 11px; letter-spacing: .06em; text-transform: uppercase; border-radius: 4px; padding: 1px 6px; margin-right: 6px; border: 1px solid currentColor; }
+.sev.bad { color: var(--bad); } .sev.warn { color: var(--warn); } .sev.ok { color: var(--ok); }
+.item p { margin: 4px 0 0; color: var(--muted); font-size: 13.5px; }
+.item h3 { display: inline; }
+ul.plain { margin: 6px 0 0; padding-left: 18px; color: var(--muted); font-size: 13.5px; }
+ul.plain li { margin: 3px 0; }
+
+#toast { position: fixed; left: 50%; bottom: calc(18px + env(safe-area-inset-bottom, 0px)); transform: translate(-50%, 20px); background: var(--gold); color: var(--gold-ink); padding: 8px 14px; border-radius: 6px; font-weight: 600; font-size: 13.5px; opacity: 0; pointer-events: none; transition: opacity .2s, transform .2s; z-index: 50; max-width: calc(100vw - 32px); }
+#toast.on { opacity: 1; transform: translate(-50%, 0); }
+.foot { color: var(--dim); font-size: 12.5px; margin-top: 40px; border-top: 1px solid var(--line); padding-top: 14px; }
+.hide-nosave .needs-save { display: none; }
+.hide-save .no-save { display: none; }
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+</style>
+
+<div class="top">
+  <div class="wrap">
+    <div class="brand"><div class="mark">TYCOON MEDIA<small>UPLOAD KIT</small></div><div class="meta" id="meta"></div></div>
+    <nav class="tabs" role="tablist" aria-label="Kit sections" id="tabs"></nav>
+  </div>
+</div>
+<main class="wrap" id="view"></main>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+<script>
+const KIT = /*KIT_JSON*/null;
+const ORDER = ['nvidia', 'anthropic', 'spacex', 'rockstar', 'palantir', 'openai', 'ftx', 'wework', 'redbull', 'twitter'];
+const SCHED = {
+  nvidia: { no: 1, ny: 'Sun 22 Nov, 10:00 New York', mel: 'Mon 23 Nov, 2:00 am Melbourne', why: 'Huang resigned on 12 Nov and people are still searching it. The film ends on that week, and its dated lines (as of 17 Nov) are freshest now.' },
+  anthropic: { no: 2, ny: 'Wed 25 Nov, 10:00 New York', mel: 'Thu 26 Nov, 2:00 am Melbourne', why: 'The IPO priced on 18 Nov and listed on 19 Nov. Still news, and the film is the approved reference.' },
+  spacex: { no: 3, ny: 'Sat 28 Nov, 10:00 New York', mel: 'Sun 29 Nov, 2:00 am Melbourne', why: 'The least time-sensitive of the three. By then it can link to both other films with cards.' },
+  rockstar: { no: 4, ny: 'Tue 24 Nov, 10:00 New York', mel: 'Wed 25 Nov, 2:00 am Melbourne', why: 'GTA VI came out on 19 Nov and people are searching for it this week, so this one loses the most by waiting. My pick: slot it in here, between Nvidia and Anthropic, or even first.' },
+  palantir: { no: 5, ny: 'Tue 1 Dec, 10:00 New York', mel: 'Wed 2 Dec, 2:00 am Melbourne', why: 'Not tied to one news week, so it can wait its turn. Its dated lines (the share price and valuation of 20 Nov) get re-checked on the day.' },
+  openai: { no: 6, ny: 'Fri 4 Dec, 10:00 New York', mel: 'Sat 5 Dec, 2:00 am Melbourne', why: 'Its last chapter is the newest of all six (California sued on 16 Nov, the reported $1.25T round), so re-check those lines on the day. It links to the Anthropic and SpaceX films with cards.' },
+  ftx: { no: 7, ny: 'Tue 8 Dec, 10:00 New York', mel: 'Wed 9 Dec, 2:00 am Melbourne', why: 'A finished story with a court record behind every line, and the first finance film on the channel. One dated line to re-check on the day: no pardon or commutation (the film ends on the Senate resolution of July 2026 and release "around 2044").' },
+  wework: { no: 8, ny: 'Fri 11 Dec, 10:00 New York', mel: 'Sat 12 Dec, 2:00 am Melbourne', why: 'A finished story built on the company\'s own filing. Two dated lines to re-check on the day: WeWork is still private and majority-owned by Yardi, and Adam Neumann still runs Flow.' },
+  redbull: { no: 9, ny: 'Tue 15 Dec, 10:00 New York', mel: 'Wed 16 Dec, 2:00 am Melbourne', why: 'Made for reach: a brand everyone knows and a Formula One audience. Lines to re-check on the day: the hit-and-run case (the film says he has not stood trial and the last charge expires on 3 September 2027) and the count of 6 constructors\' titles.' },
+  twitter: { no: 10, ny: 'Fri 18 Dec, 10:00 New York', mel: 'Sat 19 Dec, 2:00 am Melbourne', why: 'Also made for reach: the most searched name on the channel so far. Lines to re-check on the day: X is still part of SpaceX after the February 2026 deal, and nothing new has happened in the SEC case since the judge approved the settlement in July 2026.' },
+};
+const TABS = [['plan', 'Launch plan'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['openai', 'OpenAI'], ['ftx', 'FTX'], ['wework', 'WeWork'], ['redbull', 'Red Bull'], ['twitter', 'Twitter / X'], ['thumbnails', 'Thumbnails'], ['channel', 'Channel page']];
+
+/* ---------- small helpers ---------- */
+const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+const TEXTS = [];
+const reg = t => (TEXTS.push(t), TEXTS.length - 1);
+function load(k, d) { try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } }
+function store(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+let TICKS = load('tm-kit-ticks-v1', {});
+let toastT;
+function toast(msg) { const el = document.getElementById('toast'); el.textContent = msg; el.classList.add('on'); clearTimeout(toastT); toastT = setTimeout(() => el.classList.remove('on'), 1900); }
+function fmtBytes(b) { return (b / 1e9).toFixed(2) + ' GB'; }
+function ytLen(s) { return s.length; }
+function tagCount(t) { return t.split(',').map(x => x.trim()).filter(Boolean).reduce((n, x) => n + x.length + (x.includes(' ') ? 2 : 0), 0) + Math.max(0, t.split(',').length - 1); }
+
+function field(label, text, max, opts = {}) {
+  const id = reg(text); const n = opts.count ? opts.count(text) : ytLen(text);
+  const cnt = max ? `<span class="count${n > max ? ' over' : ''}">${n.toLocaleString()} / ${max.toLocaleString()}</span>` : `<span class="count">${n.toLocaleString()} chars</span>`;
+  return `<div class="field"><div class="field-top"><span class="lab">${esc(label)}</span><span class="sp"></span>${cnt}<button class="btn" data-copy="${id}">Copy</button></div><pre class="text${opts.short ? ' short' : ''}">${esc(text)}</pre></div>`;
+}
+function tick(key, label = 'Done') { return `<label class="tick"><input type="checkbox" data-tick="${esc(key)}" ${TICKS[key] ? 'checked' : ''}>${label}</label>`; }
+function step(film, id, n, title, where, body) {
+  const key = film + ':' + id;
+  return `<section class="step${TICKS[key] ? ' done' : ''}" data-step="${esc(key)}"><div class="step-head"><div class="num">${n}</div><div><h3>${title}</h3>${where ? `<div class="where">${where}</div>` : ''}</div>${tick(key)}</div><div class="step-body">${body}</div></section>`;
+}
+
+/* ---------- downloads (claude runtime) ---------- */
+let DL = null;
+document.documentElement.classList.add('hide-nosave');
+try {
+  if (window.claude && typeof window.claude.use === 'function') {
+    window.claude.use('downloads').then(d => { DL = d; document.documentElement.classList.toggle('hide-nosave', !d); document.documentElement.classList.toggle('hide-save', !!d); }).catch(() => {});
+  }
+} catch (e) {}
+async function saveBlob(filename, data) {
+  if (!DL) { toast('Saving files is not available here. Use Open instead.'); return; }
+  try { await DL.save({ filename, data }); toast('Saved ' + filename); }
+  catch (e) {
+    const c = e && e.code;
+    if (c === 'declined') toast('Save cancelled');
+    else if (c === 'rate_limited') toast('Another save is still open. Try again in a moment.');
+    else { toast('Saving is not available here. Use Open instead.'); document.documentElement.classList.add('hide-nosave'); document.documentElement.classList.remove('hide-save'); DL = null; }
+  }
+}
+async function saveUrl(url, filename) {
+  try { const r = await fetch(url); if (!r.ok) throw new Error(r.status); await saveBlob(filename, await r.blob()); }
+  catch (e) { toast('Could not read ' + filename); }
+}
+async function saveZip(items, zipName) {
+  if (!window.JSZip) { toast('The zip tool did not load. Save images one by one.'); return; }
+  if (!items.length) { toast('Select at least one thumbnail'); return; }
+  toast('Packing ' + items.length + ' files…');
+  try {
+    const zip = new JSZip();
+    for (const it of items) { const r = await fetch(it.url); zip.file(it.name, await r.blob()); }
+    const blob = await zip.generateAsync({ type: 'blob' });
+    await saveBlob(zipName, blob);
+  } catch (e) { toast('Could not build the zip'); }
+}
+
+/* ---------- views ---------- */
+function filmView(k) {
+  const f = KIT.films[k]; const s = SCHED[k]; let n = 0; const S = (id, t, w, b) => step(k, id, ++n, t, w, b);
+  const thumbs = KIT.thumbs.filter(t => t.film === k);
+  const titles = f.titles.map(([ab, t, why]) => { const id = reg(t); return `<div class="title-row"><div class="ab">${ab}</div><div><div class="t">${esc(t)}</div><div class="why">${esc(why)}</div></div><div class="side"><span class="count">${t.length} / 100</span><button class="btn" data-copy="${id}">Copy</button></div></div>`; }).join('');
+  const spares = f.spares.map(t => `<a href="#" data-copy="${reg(t)}" title="Copy">${esc(t)}</a> <span class="count">(${t.length})</span>`).join(' · ');
+  const settings = KIT.settings.map(([a, b]) => `<div class="k">${esc(a)}</div><div class="v">${esc(b)}</div>`).join('');
+  const chapters = f.chapters.map(([t, nm]) => `<tr><td class="t">${t}</td><td>${esc(nm)}</td></tr>`).join('');
+  const cards = f.cards.map(([t, to, why]) => `<tr><td class="t">${t}</td><td>${esc(to)}</td><td>${esc(why)}</td></tr>`).join('');
+  const mac = f.music.macleod.length;
+  const dispute = 'Licensed under Creative Commons Attribution 4.0 by Scott Buckley (scottbuckley.com.au). The video description credits the artist and the tracks, as the licence requires. Release requested through the artist\'s claims form.';
+  const disputeKm = 'Licensed under Creative Commons Attribution 4.0 by Kevin MacLeod (incompetech.com). The video description credits the artist and the track, as the licence requires.';
+  let h = `<h1>${esc(f.name)}</h1>
+  <div class="chips"><span class="chip"><b>${f.length}</b> runtime</span><span class="chip"><b>${fmtBytes(f.bytes)}</b> 1080p master</span><span class="chip ok">Narrator: Michael C. Vincent</span><span class="chip">Upload #${s.no}: ${esc(s.ny)}</span></div>
+  <p class="lede">Every field in the order YouTube Studio shows it. Tick each step as you go; the ticks stay in this browser.</p>
+  <div class="steps">`;
+  h += S('file', 'Video file', 'Studio → Create → Upload videos, or Content → Drafts → Edit draft if it is already up',
+    `<p>Already uploaded as a draft? Open the draft and go straight to the title. Not uploaded yet: download the master and upload that exact file. Don't use a re-encoded copy.</p>
+     <p><a class="btn gold" href="${esc(f.url)}" target="_blank" rel="noopener">Master: ${esc(f.file)}</a> <span class="count">sign in to GitHub first (private repo)</span></p>`);
+  h += S('title', 'Title', 'Details → Title (max 100). Start with A; B and C go into the title test after publishing.',
+    `<div class="titles">${titles}</div><div class="spares">Spares: ${spares}</div>`);
+  h += S('desc', 'Description', f.music.original ? 'Details → Description.' : 'Details → Description. Paste this BEFORE the copyright check finishes: it carries the music credit Scott Buckley\'s system looks for.',
+    field('Description', f.description, 5000));
+  h += S('thumb', 'Thumbnail', 'Details → Thumbnail → Test & compare (up to 3)',
+    `<div class="note warn"><p><b>Not picked yet.</b> We pick these together. Below are all ${thumbs.length} made for this film; everything is on the Thumbnails tab.</p></div>
+     <div class="mini-grid">${thumbs.map(t => `<figure><img src="${esc(t.src)}" alt="${esc(t.code)} set ${t.set}: ${esc(t.words)}" loading="lazy"><figcaption>${esc(t.code)} · set ${t.set}</figcaption></figure>`).join('')}</div>`);
+  h += S('playlist', 'Playlist', 'Details → Playlists',
+    field('Playlist name', 'Company Documentaries', 150, { short: true }) +
+    field('Playlist description', 'Full documentaries on the companies that changed business: one company per film, start to finish. From Tycoon Media.', 5000, { short: true }));
+  h += S('audience', 'Audience and age', 'Details → Audience', `<div class="kv">${KIT.settings.slice(0, 2).map(([a, b]) => `<div class="k">${esc(a)}</div><div class="v">${esc(b)}</div>`).join('')}</div>`);
+  h += S('more', 'Show more', 'Details → Show more. Tags have their own copy box.',
+    `<div class="kv">${KIT.settings.slice(2).map(([a, b]) => `<div class="k">${esc(a)}</div><div class="v">${esc(b)}</div>`).join('')}</div>` +
+    field('Tags', f.tags, 500, { count: tagCount, short: true }));
+  h += S('subs', 'Subtitles', 'Video elements → Add subtitles → Upload file → With timing → English',
+    `<p>${f.srt_cues} captions timed to the narration, with every name spelled properly (YouTube's automatic captions get names like Amodei and Huang wrong).</p>
+     <p><button class="btn gold needs-save" data-save="${esc(f.srt)}" data-name="${esc(f.srt.split('/').pop())}">Save .srt</button> <a class="btn" href="${esc(f.srt)}" target="_blank" rel="noopener">Open .srt</a></p>`);
+  h += S('end', 'End screen', 'Video elements → End screen',
+    `<p>The outro starts at <b class="count" style="color:var(--gold-hi)">${f.endscreen.start}</b> and runs ${f.endscreen.seconds} seconds to the end. Set the end screen to start there.</p>
+     <ul class="plain"><li>Elements: <b>Subscribe</b> + <b>one video</b> ("Best for viewer" until the other films are public, then the next film in the playlist).</li>
+     <li>Place them in the lower third. The outro text sits in the upper middle of the frame, and the lower third is empty.</li></ul>`);
+  h += S('cards', 'Cards', 'Video elements → Cards. Add them once the film they point to is public.',
+    `<div class="scroll"><table class="tbl"><thead><tr><th>At</th><th>Card to</th><th>Why there</th></tr></thead><tbody>${cards}</tbody></table></div>`);
+  h += f.music.original ? S('checks', 'Checks: music claims', 'Checks step, and later Content → the video → Copyright',
+    `<p>All the music in this film was made for it with ElevenLabs Music on your account: no library tracks, so there is nothing for Content ID to match and no claim is expected. There are no film or TV clips either.</p>` +
+    field('Only if a claim appears anyway: dispute text', 'The music in this video is original, made for this video with ElevenLabs Music on our own account. It contains no third-party recordings.', 0, { short: true })) : '';
+  if (!f.music.original) {
+  h += S('checks', 'Checks: music claims', 'Checks step, and later Content → the video → Copyright',
+    `<p>The music is free to use <b>with credit</b> (CC BY 4.0), not copyright-free. Scott Buckley's "Smart Content ID" claims any video whose description doesn't credit him. With the description above pasted, new uploads shouldn't be claimed.</p>
+     <p><b>If a claim is already there:</b> 1) make sure the description is saved; 2) send his release form (one per video): <a href="https://claims-form.glide.page/dl/scottbuckley" target="_blank" rel="noopener">claims-form.glide.page/dl/scottbuckley</a>, and he says it comes off within 1 business day; 3) if the claimant is <b>Sentric Music Publishing</b>, pick Sentric in the form and also dispute it in Studio (reason: licence). Still there after 2 business days: <a href="https://www.scottbuckley.com.au/about/contact/" target="_blank" rel="noopener">contact him</a>.</p>` +
+    field('Dispute text (Scott Buckley tracks)', dispute, 0, { short: true }) +
+    (mac ? `<p style="margin-top:12px"><b>Kevin MacLeod tracks (${mac} in this film):</b> pre-registered in Content ID. Credit first (it's in the description), then dispute. He says claims are usually released within 72 hours. Many videos at once: his bulk form on <a href="https://incompetech.com/music/royalty-free/youtube-contentid.html" target="_blank" rel="noopener">incompetech's Content ID page</a>.</p>` + field('Dispute text (Kevin MacLeod tracks)', disputeKm, 0, { short: true }) : '') +
+    `<p style="margin-top:10px" class="where">Only dispute with the credit in place: YouTube warns that a dispute without a valid reason can lead to a removal request and a strike.</p>`);
+  }
+  h += S('vis', 'Visibility', 'Visibility → Schedule',
+    `<p><b>${esc(s.ny)}</b> <span class="count">(${esc(s.mel)})</span></p><p class="where">${esc(s.why)}</p>`);
+  h += S('after', 'After it goes live', 'Watch page and Studio, the same day',
+    field('Pinned comment (post it from the channel, then Pin)', f.pinned, 10000, { short: true }) +
+    (f.reply ? field('Reply under the pinned comment', f.reply, 10000) : '') +
+    `<ul class="plain"><li><b>Title test:</b> if Studio's Test & compare offers titles on your account, test A, B and C. If it doesn't, swap to B after 7 days if the click-through rate is weak.</li>
+     <li><b>Chapters:</b> check the progress bar shows them. The description's list starts at 0:00 and has more than three, so it should.</li>
+     <li><b>Listen for names:</b> ${esc(f.voice_names)}. Nobody has listened through yet. Send me timestamps of anything wrong.</li></ul>`);
+  h += `</div><h2>Chapters</h2><div class="scroll"><table class="tbl"><thead><tr><th>Time</th><th>Chapter</th></tr></thead><tbody>${chapters}</tbody></table></div>`;
+  return h;
+}
+
+function thumbsView() {
+  const st = window.__th || (window.__th = { film: 'all', set: 'all', sel: new Set() });
+  const list = KIT.thumbs.filter(t => (st.film === 'all' || t.film === st.film) && (st.set === 'all' || String(t.set) === st.set));
+  const segF = [['all', 'All films'], ['nvidia', 'Nvidia'], ['anthropic', 'Anthropic'], ['spacex', 'SpaceX'], ['rockstar', 'Rockstar'], ['palantir', 'Palantir'], ['openai', 'OpenAI'], ['ftx', 'FTX'], ['wework', 'WeWork'], ['redbull', 'Red Bull'], ['twitter', 'Twitter / X']].map(([v, l]) => `<button data-film="${v}" aria-pressed="${st.film === v}">${l}</button>`).join('');
+  const segS = [['all', 'Both sets'], ['1', 'Set 1 · dark'], ['2', 'Set 2 · bright']].map(([v, l]) => `<button data-set="${v}" aria-pressed="${st.set === v}">${l}</button>`).join('');
+  let h = `<h1>Thumbnails</h1><p class="lede">Every thumbnail made so far: ${KIT.thumbs.length} in all, 20 each for Nvidia, Anthropic and SpaceX, 10 for Rockstar and 6 each for Palantir, OpenAI, FTX, WeWork, Red Bull and Twitter. Set 1 is the dark, cinematic round. Set 2 is the bright one with bold words and cut-outs (Rockstar's, Palantir's and OpenAI's are all in that style). Nothing is picked yet. We pick together, then the three picks per film go into Test & compare.</p>
+  <div class="note warn"><p>Before any of these goes live, I re-check the numbers printed on it against the film's sources (for example $1.75T, 530 landings, 12×, $965B) and fix any that drifted. Rockstar's are already checked: £1 (1999, plus the debt Take-Two took on), $3.79B (Take-Two's day-one estimate), $1B in 3 days (GTA V), 90M views in 24 hours (Guinness), room M15 (from the trial). Palantir's are checked too: up to $10B (the Army's ceiling, army.mil), $2M (In-Q-Tel, BuzzFeed News), +340% (2024, Axios), "We have chosen sides" (Karp, S-1, 2020). OpenAI's too: back within 5 days (17-21 Nov 2023), 770 (AP), 100M users in 2 months (UBS estimate), $500B Stargate (OpenAI), $1.25T (reported by Bloomberg, so the thumbnail says "reported"). These are 1280×720. YouTube now recommends 3840×2160, so I'll export the final picks at that size.</p></div>
+  <div class="toolbar"><div class="seg" role="group" aria-label="Film">${segF}</div><div class="seg" role="group" aria-label="Set">${segS}</div>
+  <span class="count" id="selcount">${st.sel.size} selected</span>
+  <button class="btn" id="selall">Select shown</button><button class="btn" id="selnone">Clear</button>
+  <button class="btn gold needs-save" id="savezip">Save selected (.zip)</button></div>
+  <div class="grid">`;
+  for (const t of list) {
+    const on = st.sel.has(t.id);
+    h += `<div class="thumb${on ? ' sel' : ''}" data-id="${esc(t.id)}"><div class="img"><img src="${esc(t.src)}" alt="${esc(t.code)}, set ${t.set}: ${esc(t.words || 'no words')}" loading="lazy"></div>
+    <div class="cap"><div class="code">${esc(t.code)} <span>${KIT.films[t.film].name} · set ${t.set}</span></div><div class="words">${esc(t.words || '(no words)')}</div>
+    <div class="acts"><button class="btn needs-save" data-save="${esc(t.src)}" data-name="TycoonMedia_${esc(t.code)}_set${t.set}.jpg">Save</button><a class="btn" href="${esc(t.src)}" target="_blank" rel="noopener">Open full size</a><label class="pick"><input type="checkbox" data-pick="${esc(t.id)}" ${on ? 'checked' : ''}>Pick</label></div></div></div>`;
+  }
+  return h + `</div>`;
+}
+
+function channelView() {
+  const C = KIT.channelpage;
+  return `<h1>Channel page</h1><p class="lede">Studio → Customisation. Name, banner and profile picture are done; the rest is copy-paste.</p>
+  <h2>Branding</h2>
+  <div class="art"><figure><img src="art/TycoonMedia_Banner_33_Laurel.jpg" alt="Banner B33, Laurel: dark background, gold laurel and the Tycoon Media wordmark"><figcaption><span>Banner · B33 Laurel · 2560×1440 (your pick)</span><span><button class="btn needs-save" data-save="art/TycoonMedia_Banner_33_Laurel.jpg" data-name="TycoonMedia_Banner_33_Laurel.jpg">Save</button></span></figcaption></figure>
+  <div style="display:grid;gap:16px"><figure class="round"><img src="art/TycoonMedia_PFP_33_Laurel.png" alt="Profile picture P33: gold T inside a laurel wreath"><figcaption><span>Picture · P33 · 800×800 (in use)</span><button class="btn needs-save" data-save="art/TycoonMedia_PFP_33_Laurel.png" data-name="TycoonMedia_PFP_33_Laurel.png">Save</button></figcaption></figure>
+  <figure class="round"><img src="art/TycoonMedia_Watermark_300.png" alt="Video watermark: the P33 laurel T at 300 by 300"><figcaption><span>Video watermark · 300×300</span><button class="btn needs-save" data-save="art/TycoonMedia_Watermark_300.png" data-name="TycoonMedia_Watermark_300.png">Save</button></figcaption></figure></div></div>
+  <p class="where" style="margin-top:10px">Watermark: Customisation → Branding → Video watermark → upload → display time "Entire video". Optional, but it puts a subscribe button on every film.</p>
+  <h2>Basic info</h2>
+  ${field('Channel description · A (first person, recommended)', C.descA, 1000)}
+  ${field('Channel description · B (short)', C.descB, 1000)}
+  ${field('Keywords (Settings → Channel → Basic info → Keywords)', C.keywords, 0, { short: true })}
+  <div class="kv" style="margin-top:12px"><div class="k">Name</div><div class="v">Tycoon Media</div><div class="k">Handle</div><div class="v">The one you set. Keep it the same as the name if it was free.</div><div class="k">Links</div><div class="v">None needed yet</div><div class="k">Contact email</div><div class="v">Your business email (Basic info → Contact info). Not in this kit on purpose.</div><div class="k">Country</div><div class="v">Australia</div></div>
+  <h2>Upload defaults</h2>
+  <p>Settings → Upload defaults. Every new upload then starts with the music credit and the right settings already filled in, so the music system never claims a fresh upload.</p>
+  ${field('Default description', C.defaultDesc, 5000)}
+  <div class="kv"><div class="k">Category</div><div class="v">Education</div><div class="k">Video language</div><div class="v">English</div><div class="k">Caption certification</div><div class="v">This content has never aired on television in the U.S.</div><div class="k">Comments</div><div class="v">Hold potentially inappropriate comments for review</div><div class="k">Licence</div><div class="v">Standard YouTube Licence</div></div>
+  <h2>Layout</h2>
+  <ul class="plain"><li><b>Channel trailer</b> (for people who haven't subscribed): the Nvidia film once it's live. Swap in whichever film performs best after a week.</li><li><b>Featured video</b> (for subscribers): the newest film.</li><li><b>Sections:</b> Videos, then the "Company Documentaries" playlist.</li></ul>`;
+}
+
+function planView() {
+  const items = [
+    ['bad', 'music', 'Clear the music claims on the drafts', 'The drafts went up with no description, so Scott Buckley\'s system claimed every track. Paste each film\'s description, then send his release form. Each film tab has the steps under "Checks".'],
+    ['bad', 'bell', 'Anthropic, chapter 9: the Nasdaq opening-bell photo', 'You supplied it. It looks like an Associated Press photo (Seth Wenig). Without a licence, it is the likeliest thing in all three films to get a copyright claim. Options: keep it and accept the risk, or I swap it for the CC BY Nasdaq MarketSite photo and re-render only the chunks of chapter 9 it sits in (about 30 to 40 minutes), before Anthropic goes up on the 25th.'],
+    ['warn', 'faces', 'Photos you supplied: add their real credits if you know them', 'Nvidia: Lori Huang (2), Curtis Priem, Chris Malachowsky, Shoichiro Irimajiri, Lisa Su, Morris Chang. SpaceX: Elon Musk 2014 (2 crops), Gwynne Shotwell (2; one file name looks like a stock-agency file), Hans Koenigsmann. Anthropic: Daniela Amodei. The descriptions say "supplied by the channel". Swap in the photographer or agency if you know it. Agency and stock photos can be claimed.'],
+    ['warn', 'facts', 'Re-check the dated lines on each upload day', 'Nvidia, chapter 11, as of 17 Nov: the board won\'t reinstate Huang, a search firm is retained, the SEC is looking. Anthropic, chapter 9: the IPO numbers before the underwriters\' option. SpaceX, chapter 10: the SpaceX-Tesla talks line (Oct 2026), and the cold open (the 14 Nov catch). Rockstar, chapter 11: the launch numbers are Take-Two\'s of 20 Nov. Palantir, chapter 9: the share price, its fall from the record and the earnings multiple are as of 20 Nov. OpenAI, chapter 9: the reported $1.25T round (Bloomberg, 6 Nov), the third-quarter numbers (reported 10-12 Nov) and California\'s lawsuit (filed 16 Nov, nothing decided). Tell me what changed and I\'ll check it and fix only that line.'],
+    ['warn', 'ears', 'Listen for names', 'I can\'t hear, and nobody has listened through the films for pronunciation yet. The names to listen for are listed in each film\'s last step. Send timestamps and I\'ll re-voice only those lines (Vincent, one take each).'],
+    ['warn', 'rs-cut', 'Rockstar, chapter 2: listen at 2:57', 'Re-checking every quote against the sources showed two narration lines were wrong as recorded: the "designed all the outcry" quote is Mike Dailly\'s, not Keith Hamilton\'s, and Lord Avebury\'s line had his joke backwards. Fixed in the edit: the wrong name is cut out of the take (the card names Dailly) and the Avebury line is dropped (his real words are on screen). Listen at 2:57 that the cut sounds natural.'],
+    ['warn', 'rs-ap', 'Rockstar, chapter 5 (12:07): the Jack Thompson photo', 'You supplied it and it carries an Associated Press credit (Jason Getz). Content ID does not match still photos, but AP can file a manual claim. Keep it, or I swap in his name alone and re-render that one chunk.'],
+    ['ok', 'voice', 'One narrator on every film', 'Michael C. Vincent (ElevenLabs, eleven_v4) on every line of every film, Rockstar, Palantir and OpenAI included. The old placeholder-voice Anthropic file (Anthropic_full_1080p.mp4) must never be uploaded. The kit links only the Vincent master.'],
+    ['ok', 'verify', 'Account verification', 'Already done: YouTube only lets verified accounts upload videos over 15 minutes, and your drafts went up. Verified accounts can also upload custom thumbnails.']
+  ];
+  const cards = ORDER.map(k => { const s = SCHED[k], f = KIT.films[k]; return `<div class="card"><div class="no">UPLOAD ${s.no}</div><div class="film">${f.name}</div><div class="when">${esc(s.ny)}<span>${esc(s.mel)}</span></div><p class="where" style="margin-top:8px">${esc(s.why)}</p><p style="margin:8px 0 0"><a href="#${k}">Open the ${f.name} steps →</a></p></div>`; }).join('');
+  return `<h1>Launch plan</h1><p class="lede">${ORDER.length} films, one narrator, one look per company. Everything below is ready apart from the thumbnails, which we pick together. Schedule them in Studio so they go out at the same hour for the US audience.</p>
+  <div class="chips"><span class="chip ok"><b>${ORDER.length}</b> films finished</span><span class="chip ok">Vincent on all ${ORDER.length}</span><span class="chip ok">Titles, descriptions, tags, captions ready</span><span class="chip warn">Music claims on the drafts: fixable</span><span class="chip warn"><b>${KIT.thumbs.length}</b> thumbnails, none picked</span></div>
+  <h2>Order and schedule</h2><div class="order">${cards}</div>
+  <p class="where" style="margin-top:10px">One every three days gives each film its own first 48 hours, and new visitors find a backlog to binge by the end of the week. My recommendation; change the dates if you like. 10:00 New York is 2:00 am Melbourne, so use Schedule.</p>
+  <h2>Before the first one goes out</h2>
+  <div class="checklist">${items.map(([sev, id, t, p]) => { const key = 'plan:' + id; return `<label class="item${TICKS[key] ? ' done' : ''}" data-step="${key}"><input type="checkbox" data-tick="${key}" ${TICKS[key] ? 'checked' : ''}><div><span class="sev ${sev}">${sev === 'bad' ? 'fix first' : sev === 'warn' ? 'check' : 'done'}</span><h3>${esc(t)}</h3><p>${esc(p)}</p></div></label>`; }).join('')}</div>
+  <h2>Once, for the channel</h2>
+  <ul class="plain"><li>Channel page: descriptions, keywords, watermark, upload defaults. See the <a href="#channel">Channel page</a> tab.</li><li>Create the playlist "Company Documentaries" with the first upload, and add each film as it goes live.</li></ul>
+  <h2>After each upload</h2>
+  <ul class="plain"><li>Pin the comment. For Nvidia, SpaceX and Rockstar, reply under it with the sources.</li><li>End screen on the outro. Cards once the films they point to are public.</li><li>Test & compare with three thumbnails once we've picked them. Title test with B and C.</li><li>Upload the captions file.</li></ul>
+  <div class="foot">Built ${esc(KIT.built)}. Films: GitHub, private repo, branch hd-master. Source of this kit: channel/upload-kit in the same repo.</div>`;
+}
+
+/* ---------- routing and events ---------- */
+function render() {
+  const h = (location.hash || '#plan').slice(1); const key = TABS.some(t => t[0] === h) ? h : 'plan';
+  TEXTS.length = 0;
+  document.getElementById('tabs').innerHTML = TABS.map(([k, l]) => `<a class="tab" role="tab" href="#${k}" aria-selected="${k === key}">${l}${k in SCHED ? `<span class="n">${SCHED[k].no}</span>` : ''}</a>`).join('');
+  const v = document.getElementById('view');
+  v.innerHTML = key === 'plan' ? planView() : key === 'thumbnails' ? thumbsView() : key === 'channel' ? channelView() : filmView(key);
+  document.title = 'Tycoon Media Upload Kit';
+}
+document.getElementById('meta').textContent = ORDER.length + ' films · ' + KIT.thumbs.length + ' thumbnails · built ' + KIT.built;
+window.addEventListener('hashchange', () => { render(); window.scrollTo(0, 0); });
+document.addEventListener('click', async e => {
+  const c = e.target.closest('[data-copy]');
+  if (c) {
+    e.preventDefault(); const text = TEXTS[+c.dataset.copy];
+    try { await navigator.clipboard.writeText(text); toast('Copied'); }
+    catch (err) {
+      const pre = c.closest('.field') && c.closest('.field').querySelector('pre');
+      if (pre) { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('Selected: press Ctrl+C or ⌘C'); }
+      else toast('Copy blocked here: select the text by hand');
+    }
+    return;
+  }
+  const sv = e.target.closest('[data-save]');
+  if (sv) { e.preventDefault(); saveUrl(sv.dataset.save, sv.dataset.name); return; }
+  const st = window.__th;
+  const fb = e.target.closest('[data-film]'); if (fb && st) { st.film = fb.dataset.film; render(); return; }
+  const sb = e.target.closest('[data-set]'); if (sb && st) { st.set = sb.dataset.set; render(); return; }
+  if (e.target.id === 'selall' && st) { document.querySelectorAll('[data-pick]').forEach(i => st.sel.add(i.dataset.pick)); render(); return; }
+  if (e.target.id === 'selnone' && st) { st.sel.clear(); render(); return; }
+  if (e.target.id === 'savezip' && st) {
+    const items = KIT.thumbs.filter(t => st.sel.has(t.id)).map(t => ({ url: t.src, name: `TycoonMedia_${t.code}_set${t.set}.jpg` }));
+    saveZip(items, 'TycoonMedia_thumbnails.zip'); return;
+  }
+});
+document.addEventListener('change', e => {
+  const t = e.target;
+  if (t.dataset.tick) { TICKS[t.dataset.tick] = t.checked; store('tm-kit-ticks-v1', TICKS); const box = t.closest('[data-step]'); if (box) box.classList.toggle('done', t.checked); }
+  if (t.dataset.pick && window.__th) { const s = window.__th.sel; t.checked ? s.add(t.dataset.pick) : s.delete(t.dataset.pick); t.closest('.thumb').classList.toggle('sel', t.checked); const n = document.getElementById('selcount'); if (n) n.textContent = s.size + ' selected'; }
+});
+render();
+</script>

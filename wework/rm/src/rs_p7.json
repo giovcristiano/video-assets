@@ -1,0 +1,574 @@
+{
+ "total": 78.331,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 7,
+    "title": "The Rescue",
+    "q": "Who rescues a company [[nobody wants to buy]]?",
+    "photo": null,
+    "pos": "50% 50%",
+    "b": 0.55,
+    "cap": ""
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the rescuer: [[SoftBank]]",
+      "at": 0.27,
+      "s": 96,
+      "top": "the investor who had set the price",
+      "out": 3.599
+     },
+     {
+      "k": "zdate",
+      "text": "23 October 2019",
+      "at": 4.049,
+      "s": 130,
+      "out": 6.329
+     },
+     {
+      "k": "znum",
+      "to": 9.5,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.829,
+      "dur": 1.0,
+      "s": 310,
+      "sub": "the rescue package from SoftBank (Bloomberg)",
+      "subAt": [
+       "n",
+       0.4
+      ]
+     }
+    ],
+    "seed": 46
+   },
+   "start": 9.0,
+   "dur": 10.599,
+   "cues": {
+    "i": 1.17,
+    "d": 4.549,
+    "n": 7.629,
+    "L_p7_01": 0.0,
+    "E_p7_01": 3.839,
+    "L_p7_02": 4.289,
+    "E_p7_02": 10.099
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.049
+    ],
+    [
+     "roll",
+     15.829,
+     16.829
+    ],
+    [
+     "land",
+     16.829
+    ]
+   ]
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 80,
+      "unit": "%",
+      "at": 0.16,
+      "dur": 0.9,
+      "s": 280,
+      "sub": "of the company would belong to SoftBank",
+      "subAt": [
+       "e",
+       0.3
+      ],
+      "bar": {
+       "frac": 0.8,
+       "label": "SoftBank",
+       "rest": "everyone else"
+      },
+      "out": 3.43
+     },
+     {
+      "k": "znum",
+      "to": 8,
+      "pre": "under $",
+      "unit": "B",
+      "at": 4.03,
+      "dur": 0.8,
+      "s": 230,
+      "cap": "the deal valued WeWork at",
+      "capAt": [
+       "v",
+       -0.9
+      ]
+     }
+    ],
+    "seed": 47
+   },
+   "start": 19.599,
+   "dur": 7.21,
+   "cues": {
+    "e": 0.86,
+    "v": 4.63,
+    "L_p7_03": 0.0,
+    "E_p7_03": 2.5,
+    "L_p7_04": 2.95,
+    "E_p7_04": 6.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "roll",
+     19.759,
+     20.659
+    ],
+    [
+     "land",
+     20.659
+    ],
+    [
+     "roll",
+     23.629,
+     24.429
+    ],
+    [
+     "land",
+     24.429
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "WeWork on paper, 2019",
+      "at": 0.2,
+      "lw": 400,
+      "items": [
+       {
+        "label": "January",
+        "v": 47,
+        "s": "$47B",
+        "at": 0.4
+       },
+       {
+        "label": "October",
+        "v": 8,
+        "s": "under $8B",
+        "tone": "red",
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "label": "gone",
+        "v": 47,
+        "v0": 8,
+        "s": "about $39B",
+        "tone": "dim",
+        "at": [
+         "g",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 48
+   },
+   "start": 26.809,
+   "dur": 6.05,
+   "cues": {
+    "n": 0.3,
+    "g": 1.54,
+    "L_p7_05": 0.0,
+    "E_p7_05": 5.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.209
+    ],
+    [
+     "ui",
+     26.909
+    ],
+    [
+     "ui",
+     27.749
+    ]
+   ]
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Since the vision remains unchanged, SoftBank has decided to double down on the company\"",
+      "by": "Masayoshi Son, 23 October 2019",
+      "at": 1.07,
+      "s": 62,
+      "wt": 400,
+      "out": 7.01
+     },
+     {
+      "k": "zwords",
+      "text": "\"It is not unusual for the world's leading technology disruptors to experience growth challenges\"",
+      "by": "Masayoshi Son, 23 October 2019",
+      "at": 7.46,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 49,
+    "flat": true,
+    "bg": {
+     "src": "ww_son08",
+     "cap": "Masayoshi Son on stage, 2008 \u00b7 nobihaya \u00b7 CC BY 2.0",
+     "b": 0.3,
+     "zoom": [
+      1.04,
+      1.12
+     ]
+    }
+   },
+   "start": 32.859,
+   "dur": 14.08,
+   "cues": {
+    "s": 1.57,
+    "u": 8.16,
+    "L_p7_06": 0.0,
+    "E_p7_06": 6.51,
+    "L_p7_06b": 7.06,
+    "E_p7_06b": 13.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06",
+    "p7_06b"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p7e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Neumann [[left the board]]",
+      "at": 0.0,
+      "s": 92,
+      "out": 2.4
+     },
+     {
+      "k": "bars",
+      "title": "Adam Neumann's exit (Bloomberg)",
+      "at": 2.85,
+      "lw": 520,
+      "items": [
+       {
+        "label": "shares he could sell to SoftBank",
+        "v": 1000,
+        "s": "nearly $1B",
+        "tone": "green",
+        "at": [
+         "s",
+         -0.8
+        ]
+       },
+       {
+        "label": "a consulting fee",
+        "v": 185,
+        "s": "about $185M",
+        "tone": "green",
+        "at": [
+         "c",
+         -0.8
+        ]
+       },
+       {
+        "label": "a line of credit",
+        "v": 500,
+        "s": "$500M",
+        "tone": "gold",
+        "at": [
+         "r",
+         -0.7
+        ]
+       }
+      ],
+      "out": 17.335
+     },
+     {
+      "k": "znum",
+      "to": 1.7,
+      "dec": 1,
+      "pre": "$",
+      "unit": "B",
+      "at": 18.235,
+      "dur": 0.9,
+      "s": 300,
+      "cap": "the package was reported to be worth up to",
+      "capAt": [
+       "t",
+       -1.1
+      ]
+     }
+    ],
+    "seed": 50
+   },
+   "start": 46.939,
+   "dur": 22.145,
+   "cues": {
+    "l": 0.63,
+    "e": 2.75,
+    "s": 5.07,
+    "c": 10.09,
+    "r": 13.615,
+    "t": 19.035,
+    "L_p7_07": -0.0,
+    "E_p7_07": 3.66,
+    "L_p7_08": 4.11,
+    "E_p7_08": 7.92,
+    "L_p7_09": 8.32,
+    "E_p7_09": 12.695,
+    "L_p7_10": 13.095,
+    "E_p7_10": 15.935,
+    "L_p7_10b": 16.435,
+    "E_p7_10b": 21.445
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08",
+    "p7_09",
+    "p7_10",
+    "p7_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     51.209
+    ],
+    [
+     "ui",
+     56.229
+    ],
+    [
+     "ui",
+     59.854
+    ],
+    [
+     "roll",
+     65.174,
+     66.074
+    ],
+    [
+     "land",
+     66.074
+    ]
+   ]
+  },
+  {
+   "name": "p7f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "floor",
+      "at": 0.1,
+      "fit": 0.15,
+      "fill": 0.25,
+      "to": 0.9,
+      "empty": [
+       "f",
+       -0.3
+      ],
+      "toEmpty": 0.5,
+      "label": "the same month",
+      "sub": "WeWork was expected to fire thousands of employees (Bloomberg)"
+     }
+    ],
+    "seed": 51
+   },
+   "start": 69.084,
+   "dur": 7.297,
+   "cues": {
+    "f": 3.68,
+    "L_p7_11": 0.3,
+    "E_p7_11": 5.797
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     69.184
+    ],
+    [
+     "type",
+     69.234,
+     1.0,
+     18
+    ],
+    [
+     "roll",
+     69.334,
+     71.734
+    ],
+    [
+     "land",
+     71.734
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 76.381,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.0,
+   "dur": 3.839,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_01.wav",
+   "text": "The rescue came from the investor who had set the price in the first place."
+  },
+  {
+   "id": "p7_02",
+   "start": 13.289,
+   "dur": 5.81,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_02.wav",
+   "text": "On the 23rd of October, SoftBank announced a package of $9.5 billion."
+  },
+  {
+   "id": "p7_03",
+   "start": 19.599,
+   "dur": 2.5,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_03.wav",
+   "text": "It would end up with 80% of the company."
+  },
+  {
+   "id": "p7_04",
+   "start": 22.549,
+   "dur": 3.76,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_04.wav",
+   "text": "And the deal valued WeWork at less than $8 billion."
+  },
+  {
+   "id": "p7_05",
+   "start": 26.809,
+   "dur": 5.35,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_05.wav",
+   "text": "In nine months, about $39 billion of value on paper had gone."
+  },
+  {
+   "id": "p7_06",
+   "start": 32.859,
+   "dur": 6.51,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_06.wav",
+   "text": "Masayoshi Son said: \"Since the vision remains unchanged, SoftBank has decided to double down on the company.\""
+  },
+  {
+   "id": "p7_06b",
+   "start": 39.919,
+   "dur": 6.42,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_06b.wav",
+   "text": "He added that it was \"not unusual for the world's leading technology disruptors to experience growth challenges\"."
+  },
+  {
+   "id": "p7_07",
+   "start": 46.939,
+   "dur": 3.66,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Neumann left the board. And he did not leave empty-handed."
+  },
+  {
+   "id": "p7_08",
+   "start": 51.049,
+   "dur": 3.81,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_08.wav",
+   "text": "He could sell nearly $1 billion of his shares to SoftBank."
+  },
+  {
+   "id": "p7_09",
+   "start": 55.259,
+   "dur": 4.375,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_09.wav",
+   "text": "He got a consulting fee of roughly $185 million."
+  },
+  {
+   "id": "p7_10",
+   "start": 60.034,
+   "dur": 2.84,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_10.wav",
+   "text": "And a $500 million line of credit."
+  },
+  {
+   "id": "p7_10b",
+   "start": 63.374,
+   "dur": 5.01,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_10b.wav",
+   "text": "In all, the package was reported to be worth up to $1.7 billion."
+  },
+  {
+   "id": "p7_11",
+   "start": 69.384,
+   "dur": 5.497,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p7_11.wav",
+   "text": "The same month, Bloomberg reported, WeWork was expected to fire thousands of employees."
+  }
+ ],
+ "t0": 512.568
+}

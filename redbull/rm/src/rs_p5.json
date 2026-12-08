@@ -1,0 +1,952 @@
+{
+ "total": 128.551,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 5,
+    "title": "The Rumour",
+    "q": "What if the bad press was [[the plan]]?",
+    "photo": "rb_ibiza",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "the port of Ibiza \u00b7 Josi \u00b7 CC BY 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "it needed people to\n[[talk about it]]",
+      "at": 2.071,
+      "s": 88,
+      "out": 4.415
+     },
+     {
+      "k": "zdate",
+      "text": "early 1990s",
+      "at": 4.865,
+      "s": 150,
+      "sub": "a rumour goes around Ibiza",
+      "subAt": [
+       "i",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 21,
+    "bg": [
+     {
+      "src": "rb_ibiza",
+      "cap": "the port of Ibiza \u00b7 Josi \u00b7 CC BY 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.77,
+      "out": 5.06
+     },
+     {
+      "src": "rb_ibtown",
+      "cap": "Dalt Vila, Ibiza, at night \u00b7 Chixoy \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.76,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 9.0,
+   "dur": 9.525,
+   "cues": {
+    "s": 0.123,
+    "t": 3.271,
+    "y": 5.365,
+    "i": 8.585,
+    "L_p4_01": 0.0,
+    "E_p4_01": 4.135,
+    "L_p4_02": 4.585,
+    "E_p4_02": 9.225
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01",
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.865
+    ]
+   ]
+  },
+  {
+   "name": "p4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "taurine comes from\n[[bull testicles]]",
+      "at": 1.12,
+      "s": 92,
+      "top": "the rumour, Ibiza, early 1990s",
+      "by": "a rumour: not a fact",
+      "byAt": [
+       "b",
+       0.9
+      ],
+      "out": 6.5
+     },
+     {
+      "k": "zwords",
+      "text": "the company\n[[let it run]]",
+      "at": 7.0,
+      "s": 100,
+      "by": "as reported by Bloomberg Businessweek, 2011"
+     }
+    ],
+    "seed": 22,
+    "bg": {
+     "src": "rb_ibclub",
+     "cap": "Ibiza from the International Space Station \u00b7 NASA \u00b7 public domain",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.82
+    }
+   },
+   "start": 18.525,
+   "dur": 9.64,
+   "cues": {
+    "t": 1.72,
+    "b": 4.32,
+    "l": 7.8,
+    "L_p4_03": 1.1,
+    "E_p4_03": 5.58,
+    "L_p4_04": 6.08,
+    "E_p4_04": 9.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03",
+    "p4_04"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p4c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"The most dangerous thing for a branded product is [[low interest]]\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 1.5,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 23,
+    "bg": {
+     "src": "rb_cliff",
+     "cap": "Red Bull Cliff Diving, Wolfgangsee, 2008 \u00b7 Tigerente \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 28.165,
+   "dur": 6.71,
+   "cues": {
+    "d": 2.7,
+    "l": 5.04,
+    "L_p4_05": 0.28,
+    "E_p4_05": 1.9,
+    "L_p4_06": 2.35,
+    "E_p4_06": 6.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05",
+    "p4_06"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p4d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "was the controversy\n[[deliberate]]?",
+      "at": 0.83,
+      "s": 84,
+      "top": "the question",
+      "out": 3.23
+     },
+     {
+      "k": "zwords",
+      "text": "\"Yes. We expected it. It was a part of [[the strategy from the beginning]]\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 3.68,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 24,
+    "flat": true,
+    "bg": {
+     "src": "rb_shelf",
+     "cap": "energy drinks on a shelf \u00b7 AlienFood \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 34.875,
+   "dur": 8.7,
+   "cues": {
+    "a": 1.43,
+    "y": 4.08,
+    "s": 6.52,
+    "L_p4_07": 1.1,
+    "E_p4_07": 3.55,
+    "L_p4_08": 4.05,
+    "E_p4_08": 7.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07",
+    "p4_08"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p4e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[regulators]]\nwere less amused",
+      "at": 0.75,
+      "s": 88,
+      "out": 4.87
+     },
+     {
+      "k": "count",
+      "n": 12,
+      "at": 5.32,
+      "dur": 1.6,
+      "label": "years",
+      "to": "July 2008",
+      "out": 7.34,
+      "from": "France: original recipe not allowed"
+     },
+     {
+      "k": "zwords",
+      "text": "\"the [[safety of use]] was not guaranteed\"",
+      "by": "France's food safety agency, as quoted by Reuters, July 2008",
+      "at": 7.79,
+      "s": 70,
+      "wt": 400
+     }
+    ],
+    "seed": 25,
+    "bg": {
+     "src": "rb_paris",
+     "cap": "a supermarket in France \u00b7 Nicolas18 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 43.575,
+   "dur": 13.56,
+   "cues": {
+    "r": 1.15,
+    "f": 3.83,
+    "y": 6.62,
+    "s": 8.89,
+    "L_p4_09": 1.1,
+    "E_p4_09": 3.35,
+    "L_p4_10": 3.8,
+    "E_p4_10": 7.99,
+    "L_p4_11": 8.44,
+    "E_p4_11": 13.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09",
+    "p4_10",
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "roll",
+     49.195,
+     50.795
+    ],
+    [
+     "land",
+     50.795
+    ]
+   ]
+  },
+  {
+   "name": "p4f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "canlab",
+      "at": 1.5,
+      "title": "the version sold in France",
+      "rows": [
+       {
+        "text": "caffeine",
+        "at": [
+         "c",
+         -0.4
+        ],
+        "onText": "kept"
+       },
+       {
+        "text": "taurine",
+        "at": [
+         "t",
+         -0.5
+        ],
+        "off": true,
+        "offText": "left out"
+       }
+      ],
+      "out": 4.2
+     },
+     {
+      "k": "plines",
+      "src": "rb_ecj",
+      "at": 4.65,
+      "lines": [
+       {
+        "text": "a product sold in other EU states cannot be blocked",
+        "at": [
+         "e",
+         -0.4
+        ],
+        "s": 50
+       },
+       {
+        "text": "unless a health risk is proven",
+        "at": [
+         "p",
+         -0.6
+        ],
+        "s": 50
+       },
+       {
+        "text": "Red Bull agrees to print warnings on the can",
+        "at": [
+         "w",
+         -0.9
+        ],
+        "s": 50
+       },
+       {
+        "text": "and the original goes on sale",
+        "at": [
+         "o",
+         -0.6
+        ],
+        "s": 50,
+        "tone": "text"
+       }
+      ],
+      "credit": "the main courtroom of the Court of Justice of the European Union \u00b7 Isderion \u00b7 CC BY-SA 4.0",
+      "over": "July 2008: the ban ends \u00b7 Reuters"
+     }
+    ],
+    "seed": 214,
+    "flat": true,
+    "bg": {
+     "src": "rb_ecj",
+     "cap": "the main courtroom of the Court of Justice of the European Union \u00b7 Isderion \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 57.135,
+   "dur": 19.866,
+   "cues": {
+    "c": 2.6,
+    "t": 4.03,
+    "j": 5.25,
+    "e": 8.1,
+    "p": 12.69,
+    "w": 15.79,
+    "o": 17.41,
+    "L_p4_12": 0.34,
+    "E_p4_12": 4.64,
+    "L_p4_13": 5.09,
+    "E_p4_13": 14.06,
+    "L_p4_14": 14.56,
+    "E_p4_14": 18.966
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12",
+    "p4_13",
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     58.635
+    ],
+    [
+     "tick",
+     59.335
+    ],
+    [
+     "tick",
+     60.665
+    ],
+    [
+     "ui",
+     61.785
+    ],
+    [
+     "tick",
+     64.835
+    ],
+    [
+     "tick",
+     69.225
+    ],
+    [
+     "tick",
+     72.025
+    ],
+    [
+     "tick",
+     73.945
+    ]
+   ]
+  },
+  {
+   "name": "n5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wmap",
+      "at": 0.1,
+      "views": [
+       {
+        "focus": [
+         985,
+         285
+        ],
+        "k": 5.5
+       }
+      ],
+      "title": "kept off the shelves",
+      "lit": [
+       {
+        "n": "France",
+        "tone": "red",
+        "sub": "12 years",
+        "at": [
+         "f",
+         -0.2
+        ],
+        "dx": -18,
+        "dy": 30
+       },
+       {
+        "n": "Denmark",
+        "tone": "red",
+        "sub": "for a time",
+        "at": [
+         "d",
+         -0.4
+        ],
+        "dy": -30
+       }
+      ],
+      "note": "Bloomberg Businessweek, 2011",
+      "rows": [],
+      "sfx": [
+       [
+        "stamp",
+        [
+         "f",
+         -0.2
+        ]
+       ],
+       [
+        "stamp",
+        [
+         "d",
+         -0.4
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 172,
+    "flat": true,
+    "bg": {
+     "src": "rb_paris",
+     "cap": "a supermarket in France \u00b7 Nicolas18 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 77.001,
+   "dur": 4.25,
+   "cues": {
+    "f": 0.03,
+    "d": 1.61,
+    "L_x5_01": -0.0,
+    "E_x5_01": 3.85
+   },
+   "enter": "cut",
+   "lines": [
+    "x5_01"
+   ],
+   "snd": [
+    [
+     "stamp",
+     76.831
+    ],
+    [
+     "stamp",
+     78.211
+    ]
+   ]
+  },
+  {
+   "name": "n5b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_stock",
+      "at": 0.56,
+      "lines": [
+       {
+        "text": "Sweden's food agency opens an investigation",
+        "at": [
+         "s",
+         -0.2
+        ],
+        "s": 58
+       },
+       {
+        "text": "after reports that at least three people had died after drinking it",
+        "at": [
+         "t",
+         -0.8
+        ],
+        "s": 44
+       },
+       {
+        "text": "its warning: do not mix it with alcohol",
+        "at": [
+         "m",
+         -0.9
+        ],
+        "s": 52
+       },
+       {
+        "text": "and do not drink it after exercise",
+        "at": [
+         "e",
+         -0.9
+        ],
+        "s": 52
+       }
+      ],
+      "credit": "Stockholm \u00b7 ArildV \u00b7 CC BY-SA 4.0",
+      "over": "2001 \u00b7 FoodNavigator, citing The Times"
+     }
+    ],
+    "seed": 215,
+    "bg": {
+     "src": "rb_stock",
+     "cap": "Stockholm \u00b7 ArildV \u00b7 CC BY-SA 4.0",
+     "b": 0.18,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 81.251,
+   "dur": 14.71,
+   "cues": {
+    "y": 1.26,
+    "s": 2.27,
+    "t": 6.38,
+    "m": 11.4,
+    "e": 13.4,
+    "L_x5_02": 1.1,
+    "E_x5_02": 8.55,
+    "L_x5_03": 9.05,
+    "E_x5_03": 14.31
+   },
+   "enter": "cut",
+   "lines": [
+    "x5_02",
+    "x5_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.811
+    ],
+    [
+     "tick",
+     83.321
+    ],
+    [
+     "tick",
+     86.831
+    ],
+    [
+     "tick",
+     91.751
+    ],
+    [
+     "tick",
+     93.751
+    ]
+   ]
+  },
+  {
+   "name": "n5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the same reports,\nread in [[Britain]]",
+      "at": 0.83,
+      "s": 84,
+      "out": 3.97
+     },
+     {
+      "k": "zwords",
+      "text": "\"[[as safe as any other drinks]] for adults to consume in moderation\"",
+      "by": "the UK Food Standards Agency, July 2001",
+      "at": 4.42,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 85,
+    "bg": {
+     "src": "rb_london",
+     "cap": "London \u00b7 Diliff \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 95.961,
+   "dur": 9.92,
+   "cues": {
+    "b": 1.13,
+    "s": 5.62,
+    "L_x5_04": 1.1,
+    "E_x5_04": 9.42
+   },
+   "enter": "cut",
+   "lines": [
+    "x5_04"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "ten years on,\n[[Bloomberg]] looked again",
+      "at": 0.84,
+      "s": 80,
+      "out": 5.41
+     },
+     {
+      "k": "zwords",
+      "text": "investigators found\n[[no connection]] to Red Bull",
+      "at": 5.86,
+      "s": 80,
+      "top": "Bloomberg Businessweek, 2011",
+      "out": 10.25
+     },
+     {
+      "k": "zwords",
+      "text": "\"We have [[meters and meters]] of scientific evidence and support.\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 10.7,
+      "s": 64,
+      "wt": 400,
+      "out": 15.94
+     },
+     {
+      "k": "zwords",
+      "text": "every headline\n[[carried the name]]",
+      "at": 16.39,
+      "s": 92
+     }
+    ],
+    "seed": 86,
+    "bg": {
+     "src": "rb_mags",
+     "cap": "a magazine shop, New York \u00b7 Kathy Drasky \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 105.881,
+   "dur": 20.72,
+   "cues": {
+    "b": 2.04,
+    "n": 7.56,
+    "m": 12.2,
+    "h": 16.89,
+    "L_x5_05": 1.1,
+    "E_x5_05": 9.01,
+    "L_x5_06": 9.51,
+    "E_x5_06": 15.64,
+    "L_x5_07": 16.24,
+    "E_x5_07": 19.82
+   },
+   "enter": "cut",
+   "lines": [
+    "x5_05",
+    "x5_06",
+    "x5_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 126.601,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 9.0,
+   "dur": 4.135,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_01.wav",
+   "text": "A strange new drink at a high price needed people to talk about it."
+  },
+  {
+   "id": "p4_02",
+   "start": 13.585,
+   "dur": 4.64,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_02.wav",
+   "text": "In the early 1990s, they did. A rumour went around Ibiza."
+  },
+  {
+   "id": "p4_03",
+   "start": 19.625,
+   "dur": 4.48,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_03.wav",
+   "text": "It said that taurine, one of the ingredients, came from bull testicles."
+  },
+  {
+   "id": "p4_04",
+   "start": 24.605,
+   "dur": 3.06,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_04.wav",
+   "text": "Bloomberg reported that the company let the rumour run."
+  },
+  {
+   "id": "p4_05",
+   "start": 28.445,
+   "dur": 1.62,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_05.wav",
+   "text": "Mateschitz explained why."
+  },
+  {
+   "id": "p4_06",
+   "start": 30.515,
+   "dur": 3.76,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_06.wav",
+   "text": "\"The most dangerous thing for a branded product is low interest.\""
+  },
+  {
+   "id": "p4_07",
+   "start": 35.975,
+   "dur": 2.45,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_07.wav",
+   "text": "He was asked if the controversy had been deliberate."
+  },
+  {
+   "id": "p4_08",
+   "start": 38.925,
+   "dur": 3.85,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_08.wav",
+   "text": "\"Yes. We expected it. It was a part of the strategy from the beginning.\""
+  },
+  {
+   "id": "p4_09",
+   "start": 44.675,
+   "dur": 2.25,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_09.wav",
+   "text": "Regulators were less amused."
+  },
+  {
+   "id": "p4_10",
+   "start": 47.375,
+   "dur": 4.19,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_10.wav",
+   "text": "France kept the original recipe off its shelves for 12 years."
+  },
+  {
+   "id": "p4_11",
+   "start": 52.015,
+   "dur": 4.72,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_11.wav",
+   "text": "Its food safety agency said that \"the safety of use was not guaranteed\"."
+  },
+  {
+   "id": "p4_12",
+   "start": 57.475,
+   "dur": 4.3,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_12.wav",
+   "text": "So Red Bull sold the French a version with caffeine, but without taurine."
+  },
+  {
+   "id": "p4_13",
+   "start": 62.225,
+   "dur": 8.97,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_13.wav",
+   "text": "In July 2008, the ban ended. Under European rules, France could not block a product sold in other member states without proof of a health risk."
+  },
+  {
+   "id": "p4_14",
+   "start": 71.695,
+   "dur": 4.406,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p4_14.wav",
+   "text": "Red Bull agreed to print warnings on the can. And the original went on sale."
+  },
+  {
+   "id": "x5_01",
+   "start": 77.001,
+   "dur": 3.85,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_01.wav",
+   "text": "France was not alone. Denmark banned the drink for a time as well."
+  },
+  {
+   "id": "x5_02",
+   "start": 82.351,
+   "dur": 7.45,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_02.wav",
+   "text": "In 2001, Sweden's food agency opened an investigation, after reports that at least three people had died after drinking it."
+  },
+  {
+   "id": "x5_03",
+   "start": 90.301,
+   "dur": 5.26,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_03.wav",
+   "text": "It warned the public not to mix Red Bull with alcohol, and not to drink it after exercise."
+  },
+  {
+   "id": "x5_04",
+   "start": 97.061,
+   "dur": 8.32,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_04.wav",
+   "text": "Britain's food regulator looked at the same reports. It said such drinks were \"as safe as any other drinks for adults to consume in moderation\"."
+  },
+  {
+   "id": "x5_05",
+   "start": 106.981,
+   "dur": 7.91,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_05.wav",
+   "text": "Ten years on, Bloomberg went back over the deaths that had been linked to the drink. Investigators, it wrote, had found no connection to Red Bull."
+  },
+  {
+   "id": "x5_06",
+   "start": 115.391,
+   "dur": 6.13,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_06.wav",
+   "text": "Mateschitz's own answer was shorter. \"We have meters and meters of scientific evidence and support.\""
+  },
+  {
+   "id": "x5_07",
+   "start": 122.121,
+   "dur": 3.58,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x5_07.wav",
+   "text": "And every headline, good or bad, carried the name."
+  }
+ ],
+ "t0": 534.643
+}

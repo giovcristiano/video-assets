@@ -1,0 +1,39 @@
+"""Part 8 mix: The Explosion."""
+import os, sys
+os.environ.setdefault('H1_TL', 'h1_p8'); sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mixlib import *
+st = lambda n, cue=None, off=0.: SC[n]['start'] + (SC[n]['cues'][cue] if cue else 0) + off
+EV, BV, DI, ED, DN, EM, TB = 'sb_escape_velocity', 'km_black_vortex', 'sb_discovery', 'sb_electric_dreams', 'km_deep_noise', 'sb_emergent', 'km_thunderbird'
+sil = card('card8', 'What is Part 8 called?', 'The Explosion', EV, 60)
+tone(0, 9.3, -22, .4, .25)
+# bed 1: fast and bright: Cowork and the add-ons
+a, b = st('letin') + .4, st('panic') + .2
+bed_auto(EV, a, b, 90 - a, level=-25.5, auto=[(a, -7), (a + 3, 0), (st('cowork', 'cw'), 2), (st('addons'), 0), (b - .5, 0), (b, -26)], fin=.9, fout=.2)
+# bed 2: the selloff; cut dead before the black "who needs the software?"
+a2, b2 = st('panic') + .1, st('fear8') + .15
+bed_auto(BV, a2, b2, 50 - a2, level=-26, auto=[(a2, -3), (a2 + 1.5, 1), (st('panic', 'bn', 1.3), 3), (st('saas'), 0), (st('saas', 'saas'), 3), (b2 - .3, 1), (b2, -30)], fin=.5, fout=.1)
+tone(st('fear8'), st('superbowl') + 1, -19, .2, .8)
+# bed 3: light, for the Super Bowl jab
+a3, b3 = st('superbowl') + .1, st('rev26') + .4
+bed_auto(DI, a3, b3, 60 - a3, level=-26, auto=[(a3, -4), (a3 + 2, 0), (st('superbowl', 'noads'), 2), (b3 - .6, 0), (b3, -24)], fin=.8, fout=.4)
+# bed 4: the climb: builds bar by bar, peaks on $81B and on $965B
+a4, b4 = st('rev26', 'e25') - .2, st('mythos') + .25
+bed_auto(ED, a4, b4, 40 - a4, level=-26, auto=[(a4, -8), (st('rev26', 'nine'), -3), (st('rev26', 'feb'), -2), (st('rev26', 'apr'), -1), (st('rev26', 'may'), 0), (st('rev26', 'oct', .9), 4), (st('nine'), 1), (st('val26'), 0), (st('val26', 'feb', 1.0), 2), (st('val26', 'may', 1.2), 4), (b4 - .5, 1), (b4, -30)], fin=1.0, fout=.2)
+tone(st('mythos'), st('mythos', 'myth'), -19, .2, .3)
+# bed 5: dark, for Mythos and the security holes; lifts a little for the defenders
+a5, b5 = st('mythos', 'myth'), st('fable') + .3
+bed_auto(DN, a5, b5, 30 - a5, level=-25.5, auto=[(a5, -3), (a5 + 2, 1), (st('holes', 'thou'), 3), (st('y27'), 0), (st('y27', 'y', 1.1), 2), (st('defenders', 'instead'), -2), (b5 - .6, -2), (b5, -24)], fin=.4, fout=.4)
+# bed 6: the launch; cut dead when the models go dark
+a6, b6 = st('fable') + .2, st('switchoff', 'off')
+bed_auto(EM, a6, b6, 60 - a6, level=-25.5, auto=[(a6, -4), (a6 + 2, 0), (st('fable', 'myth'), 3), (st('order8'), -2), (st('order8', 'time'), 0), (st('switchoff'), 0), (b6, 1)], fin=.8, fout=.03)
+tone(b6 - .1, st('lifted') + 1, -18, .1, .8)
+# bed 7: low, for the 18 days and what it means
+a7, b7 = st('lifted') + .1, st('torun') + .4
+bed_auto(TB, a7, b7, 150 - a7, level=-26, auto=[(a7, -5), (a7 + 2, 0), (st('lifted', 'lifts'), 2), (st('likechips'), 0), (st('likechips', 'chips'), 2), (b7 - .6, 0), (b7, -24)], fin=.9, fout=.4)
+# bed 8: the bill; out for the last line
+a8, b8 = st('torun') + .2, st('oneplace') + .3
+bed_auto(ECH, a8, b8, 100 - a8, level=-25, auto=[(a8, -5), (a8 + 2, 0), (st('compute', 'bn', 1.3), 3), (st('contrast'), 0), (st('contrast', 'm41'), -3), (b8 - .5, -3), (b8, -26)], fin=.9, fout=.3)
+tone(st('oneplace'), TOTAL - .1, -20, .3, 1.0)
+auto()
+part_end(st('oneplace', 'E_p8_28', .35), ECH, 245.3)
+master(silences=[sil])

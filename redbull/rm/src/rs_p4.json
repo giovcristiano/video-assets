@@ -1,0 +1,1499 @@
+{
+ "total": 157.995,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 4,
+    "title": "The Spread",
+    "q": "How do you sell a drink [[nobody asked for]]?",
+    "photo": "rb_budapest",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "Budapest \u00b7 Godot13 \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "n4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wmap",
+      "at": 0.15,
+      "views": [
+       {
+        "focus": "Austria",
+        "k": 9
+       }
+      ],
+      "title": "1987 to 1992",
+      "big": {
+       "to": 5,
+       "at": [
+        "f",
+        -0.9
+       ],
+       "dur": 1.2,
+       "label": "years in one country"
+      },
+      "lit": [
+       {
+        "n": "Austria",
+        "at": 0.5,
+        "sub": "since 1987",
+        "dx": -18,
+        "dy": -34
+       },
+       {
+        "n": "Hungary",
+        "at": [
+         "h",
+         -0.3
+        ]
+       },
+       {
+        "n": "Slovenia",
+        "at": [
+         "s",
+         -0.3
+        ],
+        "dx": -18,
+        "dy": 44
+       }
+      ],
+      "rows": [
+       {
+        "k": "1992",
+        "text": "the first borders",
+        "at": [
+         "y",
+         -0.4
+        ]
+       }
+      ],
+      "sfx": [
+       [
+        "pop",
+        [
+         "h",
+         -0.3
+        ]
+       ],
+       [
+        "pop",
+        [
+         "s",
+         -0.3
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 166,
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_budapest",
+      "cap": "Budapest \u00b7 Godot13 \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 4.91
+     },
+     {
+      "src": "rb_ljub",
+      "cap": "Ljubljana \u00b7 Andrew Milligan Sumo \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.61,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 9.0,
+   "dur": 9.21,
+   "cues": {
+    "f": 0.2,
+    "y": 4.18,
+    "h": 7.37,
+    "s": 8.06,
+    "L_x4_01": 0.0,
+    "E_x4_01": 3.51,
+    "L_x4_02": 4.01,
+    "E_x4_02": 8.81
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_01",
+    "x4_02"
+   ],
+   "snd": [
+    [
+     "pop",
+     16.07
+    ],
+    [
+     "pop",
+     16.76
+    ]
+   ]
+  },
+  {
+   "name": "n4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wmap",
+      "at": 0.05,
+      "views": [
+       {
+        "focus": "Austria",
+        "k": 9
+       },
+       {
+        "focus": [
+         1000,
+         290
+        ],
+        "k": 6,
+        "at": [
+         "m",
+         -0.6
+        ],
+        "dur": 1.4
+       },
+       {
+        "focus": [
+         975,
+         285
+        ],
+        "k": 5,
+        "at": [
+         "b",
+         -0.9
+        ],
+        "dur": 1.2
+       },
+       {
+        "focus": [
+         640,
+         330
+        ],
+        "k": 1.6,
+        "at": [
+         "u",
+         -1.2
+        ],
+        "dur": 1.8
+       }
+      ],
+      "title": "the spread",
+      "lit": [
+       {
+        "n": "Austria",
+        "at": 0,
+        "label": false
+       },
+       {
+        "n": "Hungary",
+        "at": 0,
+        "label": false
+       },
+       {
+        "n": "Slovenia",
+        "at": 0,
+        "label": false
+       },
+       {
+        "n": "Germany",
+        "at": [
+         "g",
+         -0.4
+        ],
+        "sub": "March 1994",
+        "dy": -30
+       },
+       {
+        "n": "United Kingdom",
+        "label": "Britain",
+        "sub": "1994",
+        "at": [
+         "b",
+         -0.3
+        ],
+        "dx": -18
+       },
+       {
+        "n": "United States of America",
+        "label": "United States",
+        "sub": "1997",
+        "at": [
+         "u",
+         -0.2
+        ],
+        "dx": -18,
+        "dy": -10,
+        "s": 64
+       }
+      ],
+      "rows": [
+       {
+        "k": "Germany, by June 1994",
+        "text": "a quarter of the sports drink market",
+        "at": [
+         "q",
+         -0.9
+        ]
+       },
+       {
+        "k": "1994",
+        "text": "Britain",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "k": "1997: the United States",
+        "text": "California, Oregon, Texas, Colorado",
+        "at": [
+         "c",
+         -0.4
+        ]
+       }
+      ],
+      "note": "Associated Press, 1994",
+      "sfx": [
+       [
+        "pop",
+        [
+         "g",
+         -0.4
+        ]
+       ],
+       [
+        "pop",
+        [
+         "b",
+         -0.3
+        ]
+       ],
+       [
+        "whoosh1",
+        [
+         "u",
+         -1.2
+        ]
+       ],
+       [
+        "pop",
+        [
+         "u",
+         -0.2
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 167,
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_berlin",
+      "cap": "the Brandenburg Gate, Berlin \u00b7 Thomas Wolf, www.foto-tw.de \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.24
+     },
+     {
+      "src": "rb_london",
+      "cap": "London \u00b7 Diliff \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.94,
+      "fade": 0.8,
+      "out": 12.19
+     },
+     {
+      "src": "rb_calif",
+      "cap": "Venice Beach, California \u00b7 Domenico Convertini \u00b7 CC BY-SA 2.0",
+      "b": 0.15,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 11.89,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 18.21,
+   "dur": 17.83,
+   "cues": {
+    "m": 0.18,
+    "g": 2.38,
+    "q": 6.2,
+    "b": 9.1,
+    "u": 11.13,
+    "c": 14.13,
+    "L_x4_03": 0.0,
+    "E_x4_03": 8.57,
+    "L_x4_04": 9.07,
+    "E_x4_04": 17.43
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_03",
+    "x4_04"
+   ],
+   "snd": [
+    [
+     "pop",
+     20.19
+    ],
+    [
+     "pop",
+     27.01
+    ],
+    [
+     "whoosh1",
+     28.14
+    ],
+    [
+     "pop",
+     29.14
+    ]
+   ]
+  },
+  {
+   "name": "n4c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "drink",
+      "at": 0.85,
+      "can": {
+       "label": "the can",
+       "at": [
+        "o",
+        -0.8
+       ],
+       "h": 520
+      },
+      "rows": [
+       {
+        "k": "the size",
+        "text": "8.3 ounces",
+        "big": true,
+        "s": 84,
+        "at": [
+         "o",
+         -0.5
+        ]
+       },
+       {
+        "k": "the price",
+        "text": "$2",
+        "big": true,
+        "s": 130,
+        "tone": "blue",
+        "at": [
+         "p",
+         -0.5
+        ]
+       }
+      ],
+      "sfx": [
+       [
+        "ui",
+        [
+         "o",
+         -0.8
+        ]
+       ],
+       [
+        "land",
+        [
+         "p",
+         -0.4
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 195,
+    "bg": {
+     "src": "rb_shelf",
+     "cap": "energy drinks on a shelf \u00b7 AlienFood \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 36.04,
+   "dur": 5.82,
+   "cues": {
+    "o": 1.85,
+    "p": 4.47,
+    "L_x4_05": 1.1,
+    "E_x4_05": 5.42
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.09
+    ],
+    [
+     "land",
+     40.11
+    ]
+   ]
+  },
+  {
+   "name": "m4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"anti-Pepsi statement\"",
+      "by": "a design critic on the small can, Fast Company, 2001",
+      "at": 1.5,
+      "s": 96,
+      "wt": 400
+     }
+    ],
+    "seed": 134,
+    "bg": {
+     "src": "rb_cans",
+     "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 41.86,
+   "dur": 5.11,
+   "cues": {
+    "a": 3.1,
+    "L_y4_1": 0.16,
+    "E_y4_1": 4.71
+   },
+   "enter": "cut",
+   "lines": [
+    "y4_1"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n4c2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "it did not look like\n[[advertising]]",
+      "at": 0.66,
+      "s": 88
+     }
+    ],
+    "seed": 135,
+    "bg": {
+     "src": "rb_calif",
+     "cap": "Venice Beach, California \u00b7 Domenico Convertini \u00b7 CC BY-SA 2.0",
+     "b": 0.15,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 46.97,
+   "dur": 5.56,
+   "cues": {
+    "m": 1.26,
+    "a": 4.32,
+    "L_x4_06": 1.1,
+    "E_x4_06": 5.16
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_06"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n4d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_campus",
+      "at": 1.43,
+      "lines": [
+       {
+        "text": "free cases for students",
+        "at": [
+         "s",
+         0.5
+        ],
+        "s": 62
+       },
+       {
+        "text": "who were encouraged to throw parties",
+        "at": [
+         "p",
+         -0.7
+        ],
+        "s": 62
+       }
+      ],
+      "credit": "a college campus in the United States \u00b7 Murray State College \u00b7 CC BY-SA 4.0",
+      "over": "the method \u00b7 Fast Company, 2001",
+      "b": 0.8,
+      "out": 4.56
+     },
+     {
+      "k": "van",
+      "at": 5.01,
+      "stop": [
+       "c",
+       1.0
+      ],
+      "give": [
+       "f",
+       -1.8
+      ],
+      "label": "the cars",
+      "rows": [
+       {
+        "text": "silver, with a giant can on the back",
+        "at": [
+         "c",
+         -0.3
+        ]
+       },
+       {
+        "text": "a free can for anyone who needed energy",
+        "at": [
+         "f",
+         -1.4
+        ]
+       }
+      ],
+      "note": "Fast Company, 2001",
+      "out": 13.77,
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "c",
+         -1.4
+        ]
+       ],
+       [
+        "pop",
+        [
+         "f",
+         -1.8
+        ]
+       ],
+       [
+        "pop",
+        [
+         "f",
+         -1.25
+        ]
+       ],
+       [
+        "pop",
+        [
+         "f",
+         -0.7
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "[[consumer educators]]",
+      "at": 14.22,
+      "s": 96,
+      "top": "what Red Bull called them"
+     }
+    ],
+    "seed": 211,
+    "bg": [
+     {
+      "src": "rb_campus",
+      "cap": "a college campus in the United States \u00b7 Murray State College \u00b7 CC BY-SA 4.0",
+      "b": 0.18,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.13,
+      "out": 8.89
+     },
+     {
+      "src": "rb_truck",
+      "cap": "a Red Bull truck \u00b7 Oleg Yunakov \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.59,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 52.53,
+   "dur": 17.18,
+   "cues": {
+    "s": 1.13,
+    "p": 4.0,
+    "c": 6.41,
+    "f": 12.81,
+    "e": 15.02,
+    "L_x4_07": 1.1,
+    "E_x4_07": 4.75,
+    "L_x4_08": 5.2,
+    "E_x4_08": 13.44,
+    "L_x4_09": 13.94,
+    "E_x4_09": 16.68
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_07",
+    "x4_08",
+    "x4_09"
+   ],
+   "snd": [
+    [
+     "tick",
+     54.16
+    ],
+    [
+     "tick",
+     55.83
+    ],
+    [
+     "whoosh1",
+     57.54
+    ],
+    [
+     "pop",
+     63.54
+    ],
+    [
+     "pop",
+     64.09
+    ],
+    [
+     "pop",
+     64.64
+    ]
+   ]
+  },
+  {
+   "name": "n4e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_cliff",
+      "at": 1.6,
+      "lines": [
+       {
+        "text": "cliff diving in Hawaii",
+        "at": [
+         "c",
+         -0.3
+        ],
+        "s": 64
+       },
+       {
+        "text": "skateboarding in San Francisco",
+        "at": [
+         "s",
+         -0.3
+        ],
+        "s": 64
+       }
+      ],
+      "credit": "Red Bull Cliff Diving, Wolfgangsee, 2008 \u00b7 Tigerente \u00b7 CC0",
+      "over": "the events it paid for",
+      "out": 7.05
+     },
+     {
+      "k": "zwords",
+      "text": "\"to support a [[community of athletes]] and to bring [[credibility]] to the sports they compete in\"",
+      "by": "a Red Bull spokesman, Fast Company, 2001",
+      "at": 7.5,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 212,
+    "bg": [
+     {
+      "src": "rb_cliff",
+      "cap": "Red Bull Cliff Diving, Wolfgangsee, 2008 \u00b7 Tigerente \u00b7 CC0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.3,
+      "out": 7.36
+     },
+     {
+      "src": "rb_xf",
+      "cap": "Red Bull X-Fighters \u00b7 Crusier \u00b7 CC BY 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.06,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 69.71,
+   "dur": 14.12,
+   "cues": {
+    "c": 2.6,
+    "s": 4.26,
+    "q": 9.5,
+    "L_x4_19": 0.0,
+    "E_x4_19": 6.02,
+    "L_x4_20": 6.52,
+    "E_x4_20": 13.62
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_19",
+    "x4_20"
+   ],
+   "snd": [
+    [
+     "tick",
+     72.01
+    ],
+    [
+     "tick",
+     73.67
+    ]
+   ]
+  },
+  {
+   "name": "n4f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swap",
+      "at": 0.42,
+      "no": [
+       {
+        "text": "billboards",
+        "at": [
+         "b",
+         -0.3
+        ]
+       },
+       {
+        "text": "Super Bowl adverts",
+        "at": [
+         "s",
+         -0.4
+        ]
+       }
+      ],
+      "yes": {
+       "text": "simple cartoons on television",
+       "at": [
+        "c",
+        -0.8
+       ],
+       "s": 92
+      },
+      "out": 9.27
+     },
+     {
+      "k": "zwords",
+      "text": "\"Cool college students have become Red Bull's [[best ambassadors]] because they carry the most [[credibility]].\"",
+      "by": "a brand consultant, quoted by Fast Company, 2001",
+      "at": 9.72,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 213,
+    "bg": {
+     "src": "rb_calif",
+     "cap": "Venice Beach, California \u00b7 Domenico Convertini \u00b7 CC BY-SA 2.0",
+     "b": 0.15,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 83.83,
+   "dur": 16.3,
+   "cues": {
+    "b": 1.62,
+    "s": 2.79,
+    "c": 5.75,
+    "k": 10.32,
+    "L_x4_10": 1.1,
+    "E_x4_10": 6.65,
+    "L_x4_11": 7.15,
+    "E_x4_11": 15.7
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_10",
+    "x4_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     85.15
+    ],
+    [
+     "tick",
+     86.22
+    ],
+    [
+     "tick",
+     88.78
+    ]
+   ]
+  },
+  {
+   "name": "n4g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Red Bull [[and vodka]]",
+      "at": 1.5,
+      "s": 96,
+      "top": "in bars",
+      "out": 5.81
+     },
+     {
+      "k": "zwords",
+      "text": "even its [[critics]] helped",
+      "at": 6.26,
+      "s": 90,
+      "out": 9.16
+     },
+     {
+      "k": "zwords",
+      "text": "\"In the beginning, the high-school [[teachers who were against]] the product were at least as important as the [[students who were for]] it.\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 9.61,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 80,
+    "bg": [
+     {
+      "src": "rb_bar",
+      "cap": "a bar \u00b7 Sdkb \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 8.71
+     },
+     {
+      "src": "rb_vodka",
+      "cap": "vodka on a shelf \u00b7 Oleslawlama \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.41,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 100.13,
+   "dur": 16.825,
+   "cues": {
+    "v": 2.5,
+    "c": 6.76,
+    "t": 10.31,
+    "L_x4_12": 0.75,
+    "E_x4_12": 5.82,
+    "L_x4_13": 6.32,
+    "E_x4_13": 9.62,
+    "L_x4_14": 10.07,
+    "E_x4_14": 16.225
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_12",
+    "x4_13",
+    "x4_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n4h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cans",
+      "at": 1.5,
+      "n": 10,
+      "each": 30,
+      "unit": "million cans",
+      "a": {
+       "v": 300,
+       "s": "300",
+       "label": "sold in 1998",
+       "at": [
+        "a",
+        -0.8
+       ]
+      },
+      "note": "in more than 50 countries by the end of 1999",
+      "out": 8.78
+     },
+     {
+      "k": "shelf",
+      "at": 9.23,
+      "title": "imitators, by the dozen",
+      "items": [
+       {
+        "name": "Red Bull",
+        "hero": true,
+        "at": [
+         "i",
+         -0.3
+        ]
+       },
+       {
+        "name": "Whoop Ass",
+        "at": [
+         "w",
+         -0.3
+        ]
+       },
+       {
+        "name": "Red Devil",
+        "at": [
+         "d",
+         -0.3
+        ]
+       },
+       {
+        "name": "",
+        "at": [
+         "d",
+         0.5
+        ]
+       },
+       {
+        "name": "",
+        "at": [
+         "d",
+         0.7
+        ]
+       },
+       {
+        "name": "",
+        "at": [
+         "d",
+         0.9
+        ]
+       }
+      ],
+      "verdict": {
+       "text": "none of them got close",
+       "at": [
+        "n",
+        -0.2
+       ]
+      },
+      "sfx": [
+       [
+        "pop",
+        [
+         "w",
+         -0.3
+        ]
+       ],
+       [
+        "pop",
+        [
+         "d",
+         -0.3
+        ]
+       ],
+       [
+        "tick",
+        [
+         "d",
+         0.5
+        ]
+       ],
+       [
+        "tick",
+        [
+         "d",
+         0.7
+        ]
+       ],
+       [
+        "tick",
+        [
+         "d",
+         0.9
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 169,
+    "bg": {
+     "src": "rb_shelf",
+     "cap": "energy drinks on a shelf \u00b7 AlienFood \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 116.955,
+   "dur": 21.28,
+   "cues": {
+    "a": 2.5,
+    "b": 7.59,
+    "i": 9.53,
+    "w": 12.83,
+    "d": 14.68,
+    "n": 15.93,
+    "L_x4_15": 0.3,
+    "E_x4_15": 9.0,
+    "L_x4_16": 9.5,
+    "E_x4_16": 15.4,
+    "L_x4_21": 15.9,
+    "E_x4_21": 20.78
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_15",
+    "x4_16",
+    "x4_21"
+   ],
+   "snd": [
+    [
+     "roll",
+     118.655,
+     119.855
+    ],
+    [
+     "land",
+     119.855
+    ],
+    [
+     "pop",
+     129.485
+    ],
+    [
+     "pop",
+     131.335
+    ],
+    [
+     "tick",
+     132.135
+    ],
+    [
+     "tick",
+     132.335
+    ],
+    [
+     "tick",
+     132.535
+    ]
+   ]
+  },
+  {
+   "name": "m4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "canfill",
+      "at": 2.0,
+      "pct": 70,
+      "dur": 1.3,
+      "label": "of the world market for energy drinks",
+      "sub": "early 2000s: International Directory of Company Histories",
+      "sfx": [
+       [
+        "swell",
+        [
+         "s",
+         -1.0
+        ]
+       ],
+       [
+        "land",
+        [
+         "s",
+         0.5
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 170,
+    "bg": {
+     "src": "rb_shelf",
+     "cap": "energy drinks on a shelf \u00b7 AlienFood \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.7
+    }
+   },
+   "start": 138.235,
+   "dur": 6.75,
+   "cues": {
+    "s": 3.1,
+    "L_y4_2": 0.0,
+    "E_y4_2": 6.25
+   },
+   "enter": "cut",
+   "lines": [
+    "y4_2"
+   ],
+   "snd": [
+    [
+     "swell",
+     140.335
+    ],
+    [
+     "land",
+     141.835
+    ]
+   ]
+  },
+  {
+   "name": "n4i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cans",
+      "at": 1.62,
+      "n": 15,
+      "each": 0.1,
+      "unit": "billion cans",
+      "a": {
+       "v": 1.5,
+       "s": "1.5",
+       "label": "a year, expected for 2004",
+       "at": [
+        "n",
+        -0.8
+       ]
+      },
+      "note": "Knowledge at Wharton, 2004",
+      "out": 4.81
+     },
+     {
+      "k": "zwords",
+      "text": "more than [[a billion]] a year\nin the United States alone",
+      "at": 5.26,
+      "s": 76,
+      "top": "by 2011"
+     }
+    ],
+    "seed": 171,
+    "bg": {
+     "src": "rb_cans",
+     "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.32
+    }
+   },
+   "start": 144.985,
+   "dur": 11.06,
+   "cues": {
+    "n": 2.62,
+    "u": 5.66,
+    "b": 7.07,
+    "L_x4_17": 0.0,
+    "E_x4_17": 5.02,
+    "L_x4_18": 5.52,
+    "E_x4_18": 10.16
+   },
+   "enter": "cut",
+   "lines": [
+    "x4_17",
+    "x4_18"
+   ],
+   "snd": [
+    [
+     "roll",
+     146.805,
+     148.005
+    ],
+    [
+     "land",
+     148.005
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 156.045,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "x4_01",
+   "start": 9.0,
+   "dur": 3.51,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_01.wav",
+   "text": "For five years, Red Bull was an Austrian curiosity."
+  },
+  {
+   "id": "x4_02",
+   "start": 13.01,
+   "dur": 4.8,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_02.wav",
+   "text": "In 1992, it crossed its first borders, into Hungary and Slovenia."
+  },
+  {
+   "id": "x4_03",
+   "start": 18.21,
+   "dur": 8.57,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_03.wav",
+   "text": "In March 1994, it arrived in Germany. By June, the Associated Press reported, it had a quarter of the country's sports drink market."
+  },
+  {
+   "id": "x4_04",
+   "start": 27.28,
+   "dur": 8.36,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_04.wav",
+   "text": "Britain came the same year. And in 1997, the United States, starting in California, Oregon, Texas and Colorado."
+  },
+  {
+   "id": "x4_05",
+   "start": 37.14,
+   "dur": 4.32,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_05.wav",
+   "text": "The can was 8.3 ounces. The price was $2."
+  },
+  {
+   "id": "y4_1",
+   "start": 42.02,
+   "dur": 4.55,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y4_1.wav",
+   "text": "A design critic called that small can Red Bull's \"anti-Pepsi statement\"."
+  },
+  {
+   "id": "x4_06",
+   "start": 48.07,
+   "dur": 4.06,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_06.wav",
+   "text": "The method was the same everywhere, and it did not look like advertising."
+  },
+  {
+   "id": "x4_07",
+   "start": 53.63,
+   "dur": 3.65,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_07.wav",
+   "text": "Students were given free cases, and encouraged to throw parties."
+  },
+  {
+   "id": "x4_08",
+   "start": 57.73,
+   "dur": 8.24,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_08.wav",
+   "text": "Staff drove around in silver cars with a giant can strapped to the back. Their job was to find people who needed energy, and hand them a free one."
+  },
+  {
+   "id": "x4_09",
+   "start": 66.47,
+   "dur": 2.74,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_09.wav",
+   "text": "Red Bull called them consumer educators."
+  },
+  {
+   "id": "x4_19",
+   "start": 69.71,
+   "dur": 6.02,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_19.wav",
+   "text": "The events it paid for were built the same way. Cliff diving in Hawaii. Skateboarding in San Francisco."
+  },
+  {
+   "id": "x4_20",
+   "start": 76.23,
+   "dur": 7.1,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_20.wav",
+   "text": "A company spokesman said the aim was \"to support a community of athletes and to bring credibility to the sports they compete in\"."
+  },
+  {
+   "id": "x4_10",
+   "start": 84.93,
+   "dur": 5.55,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_10.wav",
+   "text": "There were no billboards, and no Super Bowl adverts. The television spots were simple cartoons."
+  },
+  {
+   "id": "x4_11",
+   "start": 90.98,
+   "dur": 8.55,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_11.wav",
+   "text": "A brand consultant told Fast Company why it worked. \"Cool college students have become Red Bull's best ambassadors because they carry the most credibility.\""
+  },
+  {
+   "id": "x4_12",
+   "start": 100.88,
+   "dur": 5.07,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_12.wav",
+   "text": "In bars, it was mixed with vodka. That became a standard order around the world."
+  },
+  {
+   "id": "x4_13",
+   "start": 106.45,
+   "dur": 3.3,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_13.wav",
+   "text": "Even its critics helped. Mateschitz said so himself."
+  },
+  {
+   "id": "x4_14",
+   "start": 110.2,
+   "dur": 6.155,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_14.wav",
+   "text": "\"In the beginning, the high-school teachers who were against the product were at least as important as the students who were for it.\""
+  },
+  {
+   "id": "x4_15",
+   "start": 117.255,
+   "dur": 8.7,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_15.wav",
+   "text": "In 1998, the company sold 300 million cans. By the end of 1999, it was in more than 50 countries."
+  },
+  {
+   "id": "x4_16",
+   "start": 126.455,
+   "dur": 5.9,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_16.wav",
+   "text": "Imitators followed, by the dozen. One was called Whoop Ass. Another, Red Devil."
+  },
+  {
+   "id": "x4_21",
+   "start": 132.855,
+   "dur": 4.88,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_21.wav",
+   "text": "None of them got close. Red Bull had started the category, and it kept most of it."
+  },
+  {
+   "id": "y4_2",
+   "start": 138.235,
+   "dur": 6.25,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y4_2.wav",
+   "text": "In the early 2000s, one industry history gave it 70 percent of the world market for energy drinks."
+  },
+  {
+   "id": "x4_17",
+   "start": 144.985,
+   "dur": 5.02,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_17.wav",
+   "text": "By 2004, Red Bull expected to sell one and a half billion cans a year."
+  },
+  {
+   "id": "x4_18",
+   "start": 150.505,
+   "dur": 4.64,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x4_18.wav",
+   "text": "By 2011, more than a billion a year were sold in the United States alone."
+  }
+ ],
+ "t0": 376.648
+}

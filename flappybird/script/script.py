@@ -1,0 +1,162 @@
+"""The Entire Story of Flappy Bird: script lines (display text, what ElevenLabs is given, sources in script/facts.md).
+python3 script/script.py  ->  tts/vo.json, tts/ev/el_text.json, tts/ev/vincent/chunks.json, tts/ev/vincent/k*.txt, script/script.md"""
+import json, os
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+# (part, id, display text, text for the narrator or None, sources)
+L = [
+ (0, 'co01', 'On the 8th of February 2014, the people playing the most downloaded free game on the iPhone got a message from the man who made it.', 'On the eighth of February, 2014, the people playing the most downloaded free game on the iPhone got a message from the man who made it.', 'S1 S5'),
+ (0, 'co02', '"I am sorry, Flappy Bird users. 22 hours from now, I will take Flappy Bird down. I cannot take this anymore."', 'I am sorry, Flappy Bird users. Twenty-two hours from now, I will take Flappy Bird down. I cannot take this anymore.', 'S1'),
+ (0, 'co03', 'The game was free. It had been downloaded more than 50 million times.', 'The game was free. It had been downloaded more than fifty million times.', 'S4'),
+ (0, 'co04', 'By his own account, its advertisements were earning about 50,000 dollars a day.', 'By his own account, its advertisements were earning about fifty thousand dollars a day.', 'S1'),
+ (0, 'co05', 'He had built it alone, in Hanoi, in two or three days.', None, 'S1'),
+ (0, 'co06', 'And 22 hours later, right on time, it was gone.', 'And twenty-two hours later, right on time, it was gone.', 'S1'),
+ (0, 'co07', 'He said it had nothing to do with legal issues. And he did not sell it.', None, 'S1 S9'),
+ (0, 'co08', 'Today, a game with the same name is back. He has nothing to do with it.', None, 'S2 S8'),
+ (0, 'co09', 'This is the entire story of Flappy Bird.', None, ''),
+ # ---- 1: Hanoi
+ (1, 'p1_01', 'The man who made it is Dong Nguyen.', 'The man who made it is Dong Win.', 'S1'),
+ (1, 'p1_02', 'He grew up in Van Phuc, a village near Hanoi, the capital of Vietnam.', 'He grew up in Vahn Fook, a village near Hanoi, the capital of Vietnam.', 'S1'),
+ (1, 'p1_03', 'As a child, he discovered video games by playing Super Mario Bros.', 'As a child, he discovered video games by playing Super Mario Brothers.', 'S1'),
+ (1, 'p1_04', 'At 16, he began writing games of his own.', 'At sixteen, he began writing games of his own.', 'S1'),
+ (1, 'p1_05', 'At 19, while he was studying programming at a university in Hanoi, he won an internship at Punch Entertainment, one of the few video game companies in Vietnam.', 'At nineteen, while he was studying programming at a university in Hanoi, he won an internship at Punch Entertainment, one of the few video game companies in Vietnam.', 'S1'),
+ (1, 'p1_06', 'Later, he made small games of his own, under a studio name: .GEARS.', 'Later, he made small games of his own, under a studio name: dot Gears.', 'S3'),
+ (1, 'p1_07', 'The studio describes them as heavily influenced by retro pixelated games. "Pure, extremely hard and incredibly fun to play."', 'The studio describes them as heavily influenced by retro pixelated games. Pure, extremely hard, and incredibly fun to play.', 'S1'),
+ (1, 'p1_07b', '.GEARS is still based in Hanoi. In 2022 it listed 5 employees.', 'Dot Gears is still based in Hanoi. In 2022 it listed five employees.', 'S3'),
+ (1, 'p1_08', 'Then came the iPhone. And he found its most popular games, like Angry Birds, too complicated.', None, 'S1'),
+ (1, 'p1_09', 'He wanted something simpler. A game for people who are, in his words, "always on the move".', 'He wanted something simpler. A game for people who are, in his words, always on the move.', 'S1'),
+ (1, 'p1_10', 'He also thought Western games had become overly complex.', None, 'S1'),
+ (1, 'p1_11', 'In 2012, he drew a small pixel bird for a platform game. That game was cancelled.', None, 'S1'),
+ (1, 'p1_12', 'He kept the bird.', None, 'S1'),
+ # ---- 2: Three Days
+ (2, 'p2_01', 'In 2013, he built a new game around that bird. By his account, it took two to three days.', None, 'S1'),
+ (2, 'p2_02', 'Its first name was Flap Flap.', None, 'S1'),
+ (2, 'p2_03', 'The idea came from a ping-pong paddle: bouncing a ball on it for as long as you can.', 'The idea came from a ping pong paddle. Bouncing a ball on it for as long as you can.', 'S1'),
+ (2, 'p2_04', 'The rules fit in one breath. Tap to flap, and do not touch anything.', None, 'S1'),
+ (2, 'p2_05', 'The bird moves to the right on its own. It falls on its own, too. It only rises when you tap the screen.', None, 'S1'),
+ (2, 'p2_06', 'Green pipes come in pairs, with a gap between them. The gap is always the same size. Only its height changes.', None, 'S1'),
+ (2, 'p2_07', 'Every pair you pass is one point. Touch a pipe, or the ground, and the game is over.', None, 'S1'),
+ (2, 'p2_08', 'There are four medals. Bronze at 10 points. Silver at 20. Gold at 30. Platinum at 40.', 'There are four medals. Bronze at ten points. Silver at twenty. Gold at thirty. Platinum at forty.', 'S1'),
+ (2, 'p2_09', 'The first version was much easier. He found it boring, and made it harder.', None, 'S1'),
+ (2, 'p2_10', 'It was free to download, with advertisements inside it. He called that model "very common in the Japanese market".', 'It was free to download, with advertisements inside it. He called that model very common in the Japanese market.', 'S1'),
+ (2, 'p2_11', 'On the 24th of May 2013, Flappy Bird came out on the iPhone.', 'On the twenty-fourth of May, 2013, Flappy Bird came out on the iPhone.', 'S1'),
+ (2, 'p2_12', 'And at first, it went nowhere.', None, 'S1'),
+ (2, 'p2_13', 'In September it got an update for iOS 7, the new version of the iPhone software. Then it sat in the store, like thousands of other free games.', 'In September it got an update for eye oh ess seven, the new version of the iPhone software. Then it sat in the store, like thousands of other free games.', 'S1'),
+ # ---- 3: Number One
+ (3, 'p3_01', 'Then, late in 2013, it started to move.', None, 'S5'),
+ (3, 'p3_02', 'The analytics firm Distimo traced the climb. On the 16th of November, it showed up on a small American chart, the one for family games.', 'The analytics firm Distimo traced the climb. On the sixteenth of November, it showed up on a small American chart, the one for family games.', 'S5'),
+ (3, 'p3_03', 'On the 13th of December, it entered the main chart of free iPhone apps in the United States.', 'On the thirteenth of December, it entered the main chart of free iPhone apps in the United States.', 'S5'),
+ (3, 'p3_04', 'And on the 17th of January 2014, it was number one.', 'And on the seventeenth of January, 2014, it was number one.', 'S5'),
+ (3, 'p3_05', 'It topped the free chart in China too, and later that month in Britain, where it was touted as the new Angry Birds.', None, 'S1'),
+ (3, 'p3_06', 'The surge is often linked to a video by the YouTuber PewDiePie.', 'The surge is often linked to a video by the YouTuber Pew Dee Pie.', 'S1'),
+ (3, 'p3_07', 'Nguyen said he had used no promotion at all. Asked to explain the rise, he said it was possibly luck.', 'Win said he had used no promotion at all. Asked to explain the rise, he said it was possibly luck.', 'S1'),
+ (3, 'p3_08', 'The game was brutal. One player said it took him half an hour to reach a score of 5.', 'The game was brutal. One player said it took him half an hour to reach a score of five.', 'S1'),
+ (3, 'p3_09', 'Critics were not kind. IGN gave it 5.4 out of 10, and said it was as addictive as it was shallow.', 'Critics were not kind. I G N gave it five point four out of ten, and said it was as addictive as it was shallow.', 'S1'),
+ (3, 'p3_10', 'The Huffington Post called it "insanely irritating, difficult and frustrating".', 'The Huffington Post called it insanely irritating, difficult and frustrating.', 'S1'),
+ (3, 'p3_10b', 'On Metacritic, the reviews averaged 52 out of 100.', 'On Metacritic, the reviews averaged fifty-two out of a hundred.', 'S1'),
+ (3, 'p3_10c', 'None of it slowed the game down.', None, ''),
+ (3, 'p3_11', 'On the 30th of January, it arrived on Android phones, through Google Play.', 'On the thirtieth of January, it arrived on Android phones, through Google Play.', 'S1'),
+ (3, 'p3_11b', 'According to its creator, the Android version was slightly easier.', None, 'S1'),
+ (3, 'p3_12', 'It ended January as the most downloaded app on the App Store.', None, 'S1'),
+ (3, 'p3_13', 'In early February, Nguyen told The Verge what the advertisements were bringing in. Around 50,000 dollars a day.', 'In early February, Win told The Verge what the advertisements were bringing in. Around fifty thousand dollars a day.', 'S1'),
+ (3, 'p3_14', 'By then it had been downloaded more than 50 million times.', 'By then it had been downloaded more than fifty million times.', 'S4'),
+ (3, 'p3_15', 'His other games rose with it. Super Ball Juggling reached 6th on the App Store, and Shuriken Block 18th.', 'His other games rose with it. Super Ball Juggling reached sixth on the App Store, and Shuriken Block eighteenth.', 'S1'),
+ # ---- 4: The Backlash
+ (4, 'p4_01', 'And then the attention turned on him.', None, ''),
+ (4, 'p4_02', 'An online marketer suspected he had used bots to push the game up the chart.', None, 'S1'),
+ (4, 'p4_03', 'Nguyen would not argue. He told The Daily Telegraph: "I\'d like to make my games in peace."', 'Win would not argue. He told The Daily Telegraph: I\'d like to make my games in peace.', 'S1'),
+ (4, 'p4_04', 'To Newsweek, he wrote: "If I did fake it, should Apple let it live for months?"', 'To Newsweek, he wrote: If I did fake it, should Apple let it live for months?', 'S1'),
+ (4, 'p4_05', 'The website Kotaku ran a story about "ripped-off art", pointing at the green pipes, which looked like the ones in Mario.', 'The website Kotaku ran a story about ripped off art, pointing at the green pipes, which looked like the ones in Mario.', 'S1'),
+ (4, 'p4_06', 'It later published a correction. The pipe, it said, was "a new albeit unoriginal drawing".', 'It later published a correction. The pipe, it said, was a new, albeit unoriginal, drawing.', 'S1'),
+ (4, 'p4_07', 'Newspapers in France and Vietnam pointed at a 2011 game called Piou Piou vs. Cactus. A small yellow bird with a red beak, tapped past green obstacles.', 'Newspapers in France and Vietnam pointed at a 2011 game called Pyoo Pyoo versus Cactus. A small yellow bird with a red beak, tapped past green obstacles.', 'S1'),
+ (4, 'p4_08', 'Its French developer, known as Kek, said the two were very similar. He contacted Nguyen, who said he did not think he had known the game.', 'Its French developer, known as Keck, said the two were very similar. He contacted Win, who said he did not think he had known the game.', 'S1'),
+ (4, 'p4_09', 'And then there were the players. According to Rolling Stone, people wrote to say the game had made them break their phones. Adults complained that it was distracting children.', None, 'S4'),
+ (4, 'p4_10', '"At first I thought they were just joking," he said later. "But I realize they really hurt themselves."', 'At first I thought they were just joking, he said later. But I realize they really hurt themselves.', 'S6'),
+ (4, 'p4_11', 'His own parents learned what he had made when they saw his photograph in the Vietnamese news.', None, 'S4'),
+ (4, 'p4_12', 'He felt the scrutiny was ruining his simple life.', None, 'S4'),
+ (4, 'p4_13', 'On the 8th of February, he posted the message. 22 hours.', 'On the eighth of February, he posted the message. Twenty-two hours.', 'S1'),
+ (4, 'p4_14', 'In those 22 hours, the game was downloaded another 10 million times.', 'In those twenty-two hours, the game was downloaded another ten million times.', 'S4 S5'),
+ (4, 'p4_15', 'Then it was removed from the App Store, and from Google Play.', None, 'S1'),
+ # ---- 5: Gone Forever
+ (5, 'p5_01', 'The game still ran on every phone that already had it. So the phones went up for sale.', None, 'S1'),
+ (5, 'p5_02', 'On eBay, sellers offered phones with Flappy Bird installed for 1,499 dollars or more. Some listings drew bids of over 90,000 dollars.', 'On eBay, sellers offered phones with Flappy Bird installed for one thousand four hundred and ninety-nine dollars or more. Some listings drew bids of over ninety thousand dollars.', 'S1'),
+ (5, 'p5_03', 'eBay took the listings down. Its rules say a smartphone must be restored to factory settings before it is sold.', None, 'S1'),
+ (5, 'p5_04', 'A Vietnamese newspaper reported a theory from a local expert: that Nintendo had made a legal challenge. A Nintendo spokesman denied it to The Wall Street Journal.', None, 'S1'),
+ (5, 'p5_05', 'Then Nguyen explained it himself, to Forbes.', 'Then Win explained it himself, to Forbes.', 'S1'),
+ (5, 'p5_06', '"Flappy Bird was designed to play in a few minutes when you are relaxed. But it happened to become an addictive product. I think it has become a problem."', 'Flappy Bird was designed to play in a few minutes when you are relaxed. But it happened to become an addictive product. I think it has become a problem.', 'S1'),
+ (5, 'p5_07', '"To solve that problem, it\'s best to take down Flappy Bird. It\'s gone forever."', 'To solve that problem, it\'s best to take down Flappy Bird. It\'s gone forever.', 'S1'),
+ (5, 'p5_08', 'He said the guilt had been affecting his sleep. And that once the game was down, his conscience was relieved.', None, 'S1'),
+ (5, 'p5_09', 'The copies already on phones kept earning. But from that day, nobody new could download Flappy Bird.', None, 'S4'),
+ (5, 'p5_10', 'A free game, at number one, switched off by the only person who could switch it off.', None, ''),
+ # ---- 6: Sixty a Day
+ (6, 'p6_01', 'The gap in the store did not stay empty.', None, 'S1'),
+ (6, 'p6_02', 'Two days after the removal, CNET reviewed seven Flappy copycats for the iPhone. It called the options "pretty bleak".', 'Two days after the removal, See Net reviewed seven Flappy copycats for the iPhone. It called the options pretty bleak.', 'S1'),
+ (6, 'p6_03', 'The closest to the real thing, it said, was an underwater one. Splashy Fish.', None, 'S1'),
+ (6, 'p6_04', 'The website Pocket Gamer counted the new arrivals. On average, 60 Flappy Bird clones were reaching the App Store every day.', 'The website Pocket Gamer counted the new arrivals. On average, sixty Flappy Bird clones were reaching the App Store every day.', 'S7'),
+ (6, 'p6_05', 'A reporter at The Guardian went through the new iPhone games. Out of 293, 95 were Flappy Bird clones. About one in three.', 'A reporter at The Guardian went through the new iPhone games. Out of two hundred and ninety-three, ninety-five were Flappy Bird clones. About one in three.', 'S7'),
+ (6, 'p6_06', 'Apple and Google began rejecting games with the word Flappy in the name.', None, 'S1'),
+ (6, 'p6_07', 'Sesame Street made Flappy Bert. The band Fall Out Boy made Fall Out Bird.', None, 'S1'),
+ (6, 'p6_07b', 'The hit game My Talking Tom added a mini-game called Flappy Tom.', None, 'S1'),
+ (6, 'p6_08', 'Security researchers warned that some copies on alternative Android stores contained malware, which could put unauthorised charges on a phone bill.', None, 'S1'),
+ (6, 'p6_09', 'In February 2014, the education charity Code.org published a set of lessons. They let students make their own Flappy Bird clone.', 'In February 2014, the education charity Code dot org published a set of lessons. They let students make their own Flappy Bird clone.', 'S1'),
+ (6, 'p6_10', 'Google hid one inside Android itself. In Android Lollipop, a secret game has a small robot flying between giant lollipops.', None, 'S1'),
+ (6, 'p6_11', 'The next version let up to 6 people play it at once.', 'The next version let up to six people play it at once.', 'S1'),
+ (6, 'p6_12', 'And on New Year\'s Eve 2014, a Google Doodle listed Flappy Bird among the most searched things of the year, beside the World Cup and the Ice Bucket Challenge.', None, 'S1'),
+ (6, 'p6_13', 'In 2016, a streamer called SethBling even rebuilt it inside Super Mario World, by injecting code into the old game.', 'In 2016, a streamer called Seth Bling even rebuilt it inside Super Mario World, by injecting code into the old game.', 'S1'),
+ (6, 'p6_14', 'And in 2023, the mining game Deep Rock Galactic put an arcade cabinet in its bar. The game on it is a Flappy Bird parody, called Jetty Boot.', None, 'S1'),
+ (6, 'p6_15', 'One small game, made in a few days, had turned into a genre of its own.', None, ''),
+ # ---- 7: Take a Break
+ (7, 'p7_01', 'In March 2014, Nguyen spoke to Rolling Stone.', 'In March 2014, Win spoke to Rolling Stone.', 'S4 S6'),
+ (7, 'p7_02', 'He was 28. He had quit his job.', 'He was twenty-eight. He had quit his job.', 'S4'),
+ (7, 'p7_03', '"I can\'t go back to my life before," he said. "But I\'m good now."', 'I can\'t go back to my life before, he said. But I\'m good now.', 'S6'),
+ (7, 'p7_04', 'His only explanation for the removal: "I\'m master of my own fate."', 'His only explanation for the removal: I\'m master of my own fate.', 'S4'),
+ (7, 'p7_05', 'He was working on three new games. And he would not rule out bringing Flappy Bird back.', None, 'S4 S1'),
+ (7, 'p7_06', 'If he did, it would carry a warning: "Please take a break."', 'If he did, it would carry a warning: Please take a break.', 'S4'),
+ (7, 'p7_07', 'In May, he told CNBC it would return in August, with multiplayer, and less addictive.', 'In May, he told C N B C it would return in August, with multiplayer, and less addictive.', 'S1'),
+ (7, 'p7_08', 'In August 2014, it did. In a way. Flappy Birds Family came out for one device only: the Amazon Fire TV.', 'In August 2014, it did. In a way. Flappy Birds Family came out for one device only: the Amazon Fire T V.', 'S1'),
+ (7, 'p7_09', 'It had new obstacles, and a multiplayer option. The original never came back to phones.', None, 'S1 S8'),
+ (7, 'p7_10', 'The same month, on the 21st of August, his studio released Swing Copters. A character with a propeller on its head, and a game even harder to control.', 'The same month, on the twenty-first of August, his studio released Swing Copters. A character with a propeller on its head, and a game even harder to control.', 'S3'),
+ (7, 'p7_11', 'A sequel followed in December 2015.', None, 'S3'),
+ (7, 'p7_12', 'The arcade company Bay Tek Games built a licensed Flappy Bird machine, operated by coins.', 'The arcade company Bay Tech Games built a licensed Flappy Bird machine, operated by coins.', 'S1'),
+ (7, 'p7_13', 'In January 2017 came Ninja Spinki Challenges, made with a Japanese partner. Nothing like Flappy Bird, except that critics found it just as difficult.', None, 'S3'),
+ (7, 'p7_13b', 'In 2022, the studio released a basketball game called BOOP.', 'In 2022, the studio released a basketball game called Boop.', 'S3'),
+ (7, 'p7_13c', 'Its website still lists a game it no longer offers anywhere: Flappy Bird, the original.', None, 'S3'),
+ (7, 'p7_14', 'After 2017, Nguyen\'s account went silent. It stayed silent for seven years.', 'After 2017, Win\'s account went silent. It stayed silent for seven years.', 'S8'),
+ # ---- 8: The Name
+ (8, 'p8_01', 'What he did not hold on to was the name.', None, 'S2'),
+ (8, 'p8_02', 'A company called Gametech Holdings filed with the United States trademark office to have the Flappy Bird trademark declared abandoned.', 'A company called Game Tech Holdings filed with the United States trademark office to have the Flappy Bird trademark declared abandoned.', 'S2'),
+ (8, 'p8_03', 'Its lawyers argued that Nguyen had not used the name in a decade.', 'Its lawyers argued that Win had not used the name in a decade.', 'S9'),
+ (8, 'p8_04', 'He did not contest it. On the 12th of January 2024, his trademark was terminated.', 'He did not contest it. On the twelfth of January, 2024, his trademark was terminated.', 'S2 S8'),
+ (8, 'p8_05', 'On the 12th of September 2024, a group calling itself the Flappy Bird Foundation announced that Flappy Bird was coming back.', 'On the twelfth of September, 2024, a group calling itself the Flappy Bird Foundation announced that Flappy Bird was coming back.', 'S2'),
+ (8, 'p8_06', 'It said it had the rights from Gametech. It had also acquired Piou Piou vs. Cactus, and brought in its developer, Kek.', 'It said it had the rights from Game Tech. It had also acquired Pyoo Pyoo versus Cactus, and brought in its developer, Keck.', 'S2 S8'),
+ (8, 'p8_07', 'It promised new characters and new modes, including one where 100 players compete.', 'It promised new characters and new modes, including one where a hundred players compete.', 'S2'),
+ (8, 'p8_08', 'Then a researcher found unlisted pages on the foundation\'s site. They mentioned Web 3.0, and the Solana blockchain.', 'Then a researcher found unlisted pages on the foundation\'s site. They mentioned Web three, and the Solana blockchain.', 'S8'),
+ (8, 'p8_09', 'On the 15th of September, Nguyen posted for the first time since 2017.', 'On the fifteenth of September, Win posted for the first time since 2017.', 'S8 S9'),
+ (8, 'p8_10', '"No, I have no related with their game. I did not sell anything. I also don\'t support crypto."', 'No, I have no related with their game. I did not sell anything. I also don\'t support crypto.', 'S9'),
+ (8, 'p8_11', 'The developers answered that the game would never have NFTs, and that every Web3 feature would be optional.', 'The developers answered that the game would never have N F Tees, and that every Web three feature would be optional.', 'S2'),
+ (8, 'p8_12', 'That same month, the new game opened inside the messaging app Telegram, tied to a blockchain called TON, with a token called FLAP to be mined.', 'That same month, the new game opened inside the messaging app Telegram, tied to a blockchain called Ton, with a token called Flap to be mined.', 'S8 S10'),
+ (8, 'p8_13', 'The token never launched. In April 2025, the mining ended.', None, 'S8'),
+ (8, 'p8_14', 'On the 29th of April 2025, the new Flappy Bird arrived on Android, through the Epic Games Store, with no Web3 features. The foundation warned that there was no official Flappy Bird token.', 'On the twenty-ninth of April, 2025, the new Flappy Bird arrived on Android, through the Epic Games Store, with no Web three features. The foundation warned that there was no official Flappy Bird token.', 'S10 S8'),
+ (8, 'p8_14b', 'By June 2025, its Telegram channel was sharing talk of a Web3 reboot again, with on-chain rewards.', 'By June 2025, its Telegram channel was sharing talk of a Web three reboot again, with on-chain rewards.', 'S10'),
+ (8, 'p8_15', 'And the copying never stopped. On the 3rd of September 2026, the White House put an arcade on its website. One of its games is Flappy Bill: a bald eagle carrying a bill past the landmarks of the National Mall.', 'And the copying never stopped. On the third of September, 2026, the White House put an arcade on its website. One of its games is Flappy Bill: a bald eagle carrying a bill past the landmarks of the National Mall.', 'S11'),
+ (8, 'p8_15b', 'Another game in that arcade, a block-stacking one, was removed days later, after The Tetris Company said it takes copyright infringement seriously.', None, 'S11'),
+ (8, 'p8_16', 'The original is still gone. It has not been in a store since February 2014.', None, 'S8'),
+ (8, 'p8_17', 'It took two or three days to make. It reached number one on the 17th of January. 24 days later, its maker took it away.', 'It took two or three days to make. It reached number one on the seventeenth of January. Twenty-four days later, its maker took it away.', 'S1 S5'),
+ (8, 'p8_18', 'He has never put it back. Everyone else keeps trying.', None, ''),
+ (8, 'p8_19', 'If you want the entire story of another game, subscribe to TropicGames, and tell us which one.', 'If you want the entire story of another game, subscribe to Tropic Games, and tell us which one.', ''),
+]
+if __name__ == '__main__':
+    os.makedirs(f'{ROOT}/tts/ev/vincent', exist_ok=True)
+    json.dump([[c, i, t] for c, i, t, _, _ in L], open(f'{ROOT}/tts/vo.json', 'w'), indent=0, ensure_ascii=False)
+    el = {i: (e or t) for _, i, t, e, _ in L}; json.dump(el, open(f'{ROOT}/tts/ev/el_text.json', 'w'), indent=0, ensure_ascii=False)
+    chunks = []; cur = None; part = None
+    for c, i, t, e, _ in L:
+        if cur is None or c != part or sum(len(el[x]) + 2 for x in cur['lines']) + len(el[i]) > 1760: cur = dict(id=f'k{len(chunks) + 1:02d}', lines=[]); chunks.append(cur); part = c
+        cur['lines'].append(i)
+    for k in range(len(chunks) - 2, -1, -1):
+        if len(chunks[k]['lines']) == 1: chunks[k + 1]['lines'] = chunks[k]['lines'] + chunks[k + 1]['lines']; del chunks[k]
+    for k, c in enumerate(chunks): c['id'] = f'k{k + 1:02d}'
+    json.dump(chunks, open(f'{ROOT}/tts/ev/vincent/chunks.json', 'w'), indent=0); tot = 0
+    for c in chunks:
+        txt = '\n\n'.join(el[i] for i in c['lines']); open(f"{ROOT}/tts/ev/vincent/{c['id']}.txt", 'w').write(txt + '\n'); print(c['id'], len(c['lines']), 'lines', len(txt), 'characters'); tot += len(txt)
+    open(f'{ROOT}/script/script.md', 'w').write('# The Entire Story of Flappy Bird: script\n\n' + '\n'.join(f'- `{i}` {t}  _({s})_' for _, i, t, _, s in L) + '\n')
+    w = sum(len(t.split()) for _, _, t, _, _ in L); print('lines', len(L), 'words', w, 'about', round(w / 160, 1), 'min', 'chars', tot)

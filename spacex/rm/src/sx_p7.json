@@ -1,0 +1,1411 @@
+{
+ "total": 150.151,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "Who do you trust with astronauts?",
+    "n": 7,
+    "title": "Crew",
+    "photo": "crew9_fire",
+    "cap": "A Falcon 9 and Crew Dragon on the pad, September 2024 \u00b7 Photo: NASA/Keegan Barber",
+    "pos": "50% 50%",
+    "b": 0.8
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "pick",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "September [[2014]]",
+      "sub": "NASA picks two companies to fly its astronauts",
+      "at": 0.2,
+      "subAt": [
+       "two",
+       -0.3
+      ],
+      "out": [
+       "boe",
+       -0.75
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "nasa_crew",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         568,
+         1868,
+         166,
+         38
+        ],
+        "at": [
+         "boe",
+         0.5
+        ]
+       },
+       {
+        "b": [
+         1017,
+         1920,
+         166,
+         38
+        ],
+        "at": [
+         "sx",
+         0.5
+        ]
+       }
+      ],
+      "top": 1800,
+      "crop": 210,
+      "cap": "NASA news release, 16 September 2014",
+      "at": [
+       "boe",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 112
+   },
+   "start": 9.6,
+   "dur": 12.947,
+   "cues": {
+    "sep": 0.14,
+    "two": 2.64,
+    "boe": 5.217,
+    "sx": 8.387,
+    "same": 11.307,
+    "L_p7_01": 0.0,
+    "E_p7_01": 4.887,
+    "L_p7_02": 5.187,
+    "E_p7_02": 12.547
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.8
+    ],
+    [
+     "paper",
+     13.917
+    ],
+    [
+     "mark",
+     15.317
+    ],
+    [
+     "mark",
+     18.487
+    ]
+   ]
+  },
+  {
+   "name": "seat",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "soyuz_boosters",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Russian Soyuz rocket, Baikonur, 2011 \u00b7 Photo: NASA/Carla Cioffi",
+      "b": 0.42,
+      "vig": 0.8,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "what NASA is paying Russia for one seat on a Soyuz: more than",
+      "pre": "$",
+      "to": 80,
+      "unit": "M",
+      "capAt": 0.3,
+      "at": [
+       "amt",
+       -0.35
+      ],
+      "dur": 0.8
+     }
+    ],
+    "seed": 113,
+    "flat": true
+   },
+   "start": 22.547,
+   "dur": 4.87,
+   "cues": {
+    "pay": 1.43,
+    "amt": 2.5,
+    "L_p7_03": 0.0,
+    "E_p7_03": 4.47
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "roll",
+     24.697,
+     25.497
+    ],
+    [
+     "land",
+     25.497
+    ]
+   ]
+  },
+  {
+   "name": "y2017",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zline",
+      "w": 760,
+      "ls": 66,
+      "ss": 30,
+      "cap": "both due to be flying by 2017",
+      "at": 0.2,
+      "items": [
+       {
+        "label": "Boeing",
+        "sub": "",
+        "at": 0.4,
+        "badAt": [
+         "no",
+         -0.1
+        ],
+        "bad": "not flying"
+       },
+       {
+        "label": "SpaceX",
+        "sub": "",
+        "at": 0.6,
+        "badAt": [
+         "no",
+         0.15
+        ],
+        "bad": "not flying"
+       }
+      ]
+     }
+    ],
+    "seed": 114
+   },
+   "start": 27.417,
+   "dur": 4.96,
+   "cues": {
+    "both": 0.03,
+    "y": 2.0,
+    "no": 3.55,
+    "L_p7_04": 0.0,
+    "E_p7_04": 4.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     27.817
+    ],
+    [
+     "tick",
+     28.017
+    ],
+    [
+     "thud",
+     30.867
+    ]
+   ]
+  },
+  {
+   "name": "demo2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "May [[30]] 2020",
+      "sub": "3:22 in the afternoon \u00b7 Kennedy Space Center, Florida",
+      "at": 0.15,
+      "subAt": [
+       "time",
+       -0.2
+      ],
+      "out": [
+       "bob",
+       -0.55
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "demo2",
+      "ext": "jpg",
+      "at": [
+       "bob",
+       -0.45
+      ],
+      "credit": "Liftoff from Kennedy Space Center, 30 May 2020 \u00b7 Photo: NASA/Tony Gray and Tim Powers",
+      "label": "Bob Behnken and Doug Hurley",
+      "sub": "lift off from Florida in a SpaceX Dragon",
+      "pos": "50% 42%",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "bob",
+       -0.1
+      ],
+      "subAt": [
+       "lift",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 32.377,
+   "dur": 9.24,
+   "cues": {
+    "date": 0.03,
+    "time": 2.03,
+    "bob": 4.26,
+    "doug": 5.28,
+    "lift": 5.92,
+    "L_p7_05": 0.0,
+    "E_p7_05": 3.93,
+    "L_p7_06": 4.23,
+    "E_p7_06": 8.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05",
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.527
+    ]
+   ]
+  },
+  {
+   "name": "firsts",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "nasa_demo2",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         921,
+         56,
+         346,
+         118
+        ],
+        "at": [
+         "soil",
+         -0.5
+        ]
+       },
+       {
+        "b": [
+         80,
+         157,
+         637,
+         118
+        ],
+        "at": [
+         "soil",
+         -0.22
+        ]
+       }
+      ],
+      "crop": 392,
+      "cap": "NASA news release, 30 May 2020",
+      "out": [
+       "priv",
+       -2.4
+      ],
+      "at": 0.2
+     },
+     {
+      "k": "zphoto",
+      "src": "demo2_launch",
+      "ext": "jpg",
+      "at": [
+       "priv",
+       -2.3
+      ],
+      "credit": "Liftoff from pad 39A, 30 May 2020 \u00b7 Photo: NASA/Joel Kowsky",
+      "label": "Crew Dragon, 30 May 2020",
+      "sub": "the first crewed spacecraft built and operated by a private company",
+      "pos": "50% 40%",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "priv",
+       -1.8
+      ],
+      "subAt": [
+       "priv",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 116,
+    "flat": true
+   },
+   "start": 41.617,
+   "dur": 12.39,
+   "cues": {
+    "first": 0.31,
+    "soil": 2.7,
+    "nine": 5.02,
+    "priv": 10.88,
+    "L_p7_07": 0.0,
+    "E_p7_07": 6.22,
+    "L_p7_08": 6.52,
+    "E_p7_08": 11.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07",
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     41.617
+    ],
+    [
+     "mark",
+     43.817
+    ],
+    [
+     "mark",
+     44.097
+    ]
+   ]
+  },
+  {
+   "name": "era",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "demo2_liftoff",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Demo-2 lifts off, 30 May 2020 \u00b7 Photo: NASA/Tony Gray and Tim Powers",
+      "b": 0.45,
+      "vig": 0.8,
+      "pos": "50% 40%",
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201ca dream come true\u201d",
+      "s": 110,
+      "at": [
+       "dream",
+       -0.4
+      ],
+      "by": "Elon Musk",
+      "byAt": [
+       "dream",
+       0.5
+      ],
+      "out": [
+       "admin",
+       -0.3
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "nasa_demo2",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         166,
+         2094,
+         568,
+         38
+        ],
+        "at": [
+         "era",
+         -0.3
+        ]
+       }
+      ],
+      "top": 2040,
+      "crop": 150,
+      "cap": "NASA's administrator, in NASA's news release, 30 May 2020",
+      "at": [
+       "admin",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 54.007,
+   "dur": 8.57,
+   "cues": {
+    "dream": 1.08,
+    "admin": 3.25,
+    "era": 5.35,
+    "L_p7_09": 0.0,
+    "E_p7_09": 2.47,
+    "L_p7_10": 2.77,
+    "E_p7_10": 8.07
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_09",
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     56.807
+    ],
+    [
+     "mark",
+     59.057
+    ]
+   ]
+  },
+  {
+   "name": "starliner",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "starliner",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Starliner at the station, June 2024 \u00b7 Photo: NASA",
+      "label": "Starliner",
+      "sub": "Boeing's capsule carries no astronauts until 2024",
+      "pos": "50% 40%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "cap",
+       -0.3
+      ],
+      "subAt": [
+       "y",
+       -0.5
+      ]
+     },
+     {
+      "k": "zlist",
+      "veil": 0.74,
+      "title": "Starliner's first crewed flight, 2024",
+      "w": 1180,
+      "s": 44,
+      "at": [
+       "thr",
+       -0.45
+      ],
+      "items": [
+       {
+        "text": "its thrusters fail on the way to the station",
+        "at": [
+         "thr",
+         -0.2
+        ]
+       },
+       {
+        "text": "NASA: not safe enough to bring the crew home",
+        "at": [
+         "safe",
+         -0.2
+        ]
+       },
+       {
+        "text": "Starliner lands empty",
+        "at": [
+         "empty",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 118,
+    "flat": true
+   },
+   "start": 62.577,
+   "dur": 14.008,
+   "cues": {
+    "cap": 1.11,
+    "y": 3.24,
+    "thr": 6.06,
+    "safe": 9.39,
+    "empty": 12.63,
+    "L_p7_11": 0.0,
+    "E_p7_11": 8.15,
+    "L_p7_12": 8.45,
+    "E_p7_12": 13.508
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_11",
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "tick",
+     68.437
+    ],
+    [
+     "tick",
+     71.767
+    ],
+    [
+     "tick",
+     75.007
+    ]
+   ]
+  },
+  {
+   "name": "stay",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "starliner_leaves",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Starliner leaves without them, 6 September 2024 \u00b7 Photo: NASA",
+      "b": 0.42,
+      "vig": 0.8,
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "Butch Wilmore and Suni Williams wait",
+      "to": 286,
+      "unit": " days",
+      "s": 250,
+      "capAt": [
+       "butch",
+       -0.3
+      ],
+      "at": [
+       "wait",
+       -0.7
+      ],
+      "dur": 1.6,
+      "sub": "for a ride home, on a SpaceX Dragon \u00b7 5 June 2024 to 18 March 2025",
+      "subAt": [
+       "dragon",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 119,
+    "flat": true
+   },
+   "start": 76.585,
+   "dur": 8.561,
+   "cues": {
+    "two": 0.22,
+    "butch": 1.32,
+    "suni": 2.36,
+    "wait": 4.12,
+    "dragon": 6.75,
+    "L_p7_13": -0.0,
+    "E_p7_13": 8.061
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "roll",
+     80.005,
+     81.605
+    ],
+    [
+     "land",
+     81.605
+    ]
+   ]
+  },
+  {
+   "name": "overrun",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "starliner_iss",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Boeing's Starliner docked to the Space Station, July 2024 \u00b7 Photo: NASA",
+      "b": 0.42,
+      "vig": 0.8,
+      "pos": "50% 40%",
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "Boeing's overruns on a fixed-price contract, by early 2025",
+      "pre": "$",
+      "to": 2,
+      "unit": "B",
+      "capAt": 0.3,
+      "at": [
+       "two",
+       -0.4
+      ],
+      "dur": 0.8
+     }
+    ],
+    "seed": 120,
+    "flat": true
+   },
+   "start": 85.146,
+   "dur": 6.2,
+   "cues": {
+    "early": 0.22,
+    "over": 2.26,
+    "two": 4.08,
+    "L_p7_14": -0.0,
+    "E_p7_14": 5.8
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "roll",
+     88.826,
+     89.626
+    ],
+    [
+     "land",
+     89.626
+    ]
+   ]
+  },
+  {
+   "name": "y2028",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "spol_starliner",
+      "w": 1500,
+      "hl": [],
+      "cap": "SpacePolicyOnline, 28 September 2026",
+      "at": 0.15
+     }
+    ],
+    "seed": 121
+   },
+   "start": 91.346,
+   "dur": 3.98,
+   "cues": {
+    "next": 0.22,
+    "y": 2.33,
+    "L_p7_15": -0.0,
+    "E_p7_15": 3.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     91.346
+    ]
+   ]
+  },
+  {
+   "name": "n19",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "two_dragons",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Two Dragons docked to the station at once, June 2023 \u00b7 Photo: NASA",
+      "label": "19 crewed missions",
+      "sub": "by the end of 2025, without losing one",
+      "pos": "50% 50%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "n",
+       -0.4
+      ],
+      "subAt": [
+       "none",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 122,
+    "flat": true
+   },
+   "start": 95.326,
+   "dur": 7.53,
+   "cues": {
+    "end": 1.24,
+    "n": 3.16,
+    "none": 5.57,
+    "L_p7_16": -0.0,
+    "E_p7_16": 7.03
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_16"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n50",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "iss_fly",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Space Station, photographed from a Crew Dragon, November 2021 \u00b7 Photo: NASA/Thomas Pesquet",
+      "label": "More than 50 visits to the station",
+      "sub": "and more crew flights ordered by NASA, through 2028",
+      "zoom": [
+       1.1,
+       1.02
+      ],
+      "labAt": [
+       "n",
+       -0.4
+      ],
+      "subAt": [
+       "more",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 123,
+    "flat": true
+   },
+   "start": 102.856,
+   "dur": 7.83,
+   "cues": {
+    "n": 2.15,
+    "more": 4.72,
+    "to": 6.19,
+    "L_p7_17": -0.0,
+    "E_p7_17": 7.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "oneway",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "chutes",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Crew Dragon under its parachutes, 8 March 2019 \u00b7 Photo: NASA/Cory Huston",
+      "pos": "50% 30%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 0.8
+     },
+     {
+      "k": "zlist",
+      "veil": 0.6,
+      "title": "US crew vehicles",
+      "w": 900,
+      "s": 52,
+      "at": [
+       "one",
+       -0.6
+      ],
+      "items": [
+       {
+        "text": "Dragon",
+        "note": "flying",
+        "at": [
+         "one",
+         -0.4
+        ]
+       },
+       {
+        "text": "Starliner",
+        "note": "grounded",
+        "at": [
+         "one",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 124,
+    "flat": true
+   },
+   "start": 110.686,
+   "dur": 7.01,
+   "cues": {
+    "one": 1.6,
+    "man": 4.87,
+    "L_p7_18": -0.0,
+    "E_p7_18": 6.51
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_18"
+   ],
+   "snd": [
+    [
+     "tick",
+     111.886
+    ],
+    [
+     "tick",
+     112.386
+    ]
+   ]
+  },
+  {
+   "name": "jun5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "dragon_milky",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Crew Dragon docked to the Space Station, June 2024 \u00b7 Photo: NASA",
+      "b": 0.4,
+      "vig": 0.8,
+      "zoom": [
+       1.02,
+       1.08
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "June [[5]] 2025",
+      "at": [
+       "d",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 125,
+    "flat": true
+   },
+   "start": 117.696,
+   "dur": 4.32,
+   "cues": {
+    "d": 0.42,
+    "prob": 3.16,
+    "L_p7_19": 0.2,
+    "E_p7_19": 3.82
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_19"
+   ],
+   "snd": [
+    [
+     "ui",
+     117.816
+    ]
+   ]
+  },
+  {
+   "name": "feud",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_trump",
+      "pos": "50% 20%",
+      "name": "Donald Trump",
+      "role": "President of the United States",
+      "quote": "threatens to cut the government's contracts with Musk's companies",
+      "qs": 42,
+      "tw": 820,
+      "at": [
+       "trump",
+       -0.5
+      ],
+      "quoteAt": [
+       "cut",
+       -0.2
+      ],
+      "out": [
+       "ans",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwho",
+      "photo": "p_musk_18",
+      "pos": "50% 20%",
+      "name": "Elon Musk",
+      "role": "the same day",
+      "note": "photographed in 2018",
+      "quote": "\u201c\u2026 SpaceX will begin [[decommissioning]] its Dragon spacecraft immediately\u201d",
+      "qs": 44,
+      "tw": 840,
+      "at": [
+       "ans",
+       -0.35
+      ],
+      "quoteAt": [
+       "decom",
+       -0.9
+      ],
+      "out": [
+       "hours",
+       -0.35
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "pbs_dragon",
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         334,
+         58,
+         731,
+         106
+        ],
+        "at": [
+         "back",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "AP via PBS NewsHour, 6 June 2025",
+      "at": [
+       "hours",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 126,
+    "src": "Trump's position is paraphrased; Musk's words are as posted."
+   },
+   "start": 122.016,
+   "dur": 15.13,
+   "cues": {
+    "fall": 1.57,
+    "trump": 2.46,
+    "cut": 3.2,
+    "ans": 6.94,
+    "decom": 8.79,
+    "hours": 12.42,
+    "back": 13.66,
+    "L_p7_20": -0.0,
+    "E_p7_20": 6.53,
+    "L_p7_21": 6.83,
+    "E_p7_21": 12.0,
+    "L_p7_22": 12.3,
+    "E_p7_22": 14.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_20",
+    "p7_21",
+    "p7_22"
+   ],
+   "snd": [
+    [
+     "pop",
+     123.976
+    ],
+    [
+     "pop",
+     128.606
+    ],
+    [
+     "paper",
+     133.936
+    ],
+    [
+     "mark",
+     135.476
+    ]
+   ]
+  },
+  {
+   "name": "afternoon",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "demo2_pad",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon 9 and Crew Dragon on pad 39A, May 2020 \u00b7 Photo: NASA/Bill Ingalls",
+      "pos": "50% 40%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 0.8
+     },
+     {
+      "k": "zlist",
+      "veil": 0.66,
+      "title": "America's only crew vehicle, 5 June 2025",
+      "w": 1000,
+      "s": 50,
+      "at": 0.3,
+      "items": [
+       {
+        "text": "Morning",
+        "note": "flying",
+        "at": 0.5
+       },
+       {
+        "text": "Afternoon",
+        "note": "to be decommissioned",
+        "at": [
+         "one",
+         0.3
+        ]
+       },
+       {
+        "text": "That evening",
+        "note": "flying",
+        "at": [
+         "line",
+         0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 127,
+    "flat": true
+   },
+   "start": 137.146,
+   "dur": 7.67,
+   "cues": {
+    "one": 0.28,
+    "ride": 2.06,
+    "line": 4.76,
+    "L_p7_23": -0.0,
+    "E_p7_23": 7.17
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_23"
+   ],
+   "snd": [
+    [
+     "tick",
+     137.646
+    ],
+    [
+     "tick",
+     137.726
+    ],
+    [
+     "tick",
+     142.506
+    ]
+   ]
+  },
+  {
+   "name": "money",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "SpaceX's revenue, 2025",
+      "text": "$18.7[[B]]",
+      "s": 250,
+      "at": 0.25,
+      "bar": {
+       "frac": 0.22,
+       "at": [
+        "astro",
+        -0.2
+       ],
+       "d": 1.0,
+       "label": "rockets and spacecraft: $4.1B",
+       "rest": "everything else: $14.6B"
+      }
+     }
+    ],
+    "seed": 128
+   },
+   "start": 144.816,
+   "dur": 5.035,
+   "cues": {
+    "astro": 0.5,
+    "money": 2.49,
+    "L_p7_24": -0.0,
+    "E_p7_24": 3.635
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_24"
+   ],
+   "snd": [
+    [
+     "ui",
+     145.066
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.6,
+   "dur": 4.887,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In September 2014, NASA picks two companies to fly its astronauts."
+  },
+  {
+   "id": "p7_02",
+   "start": 14.787,
+   "dur": 7.36,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Boeing gets 4.2 billion dollars. SpaceX gets 2.6 billion. For the same job."
+  },
+  {
+   "id": "p7_03",
+   "start": 22.547,
+   "dur": 4.47,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_03.wav",
+   "text": "At that point, NASA is paying Russia more than eighty million dollars a seat."
+  },
+  {
+   "id": "p7_04",
+   "start": 27.417,
+   "dur": 4.46,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_04.wav",
+   "text": "Both companies are supposed to be flying by 2017. Neither is."
+  },
+  {
+   "id": "p7_05",
+   "start": 32.377,
+   "dur": 3.93,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_05.wav",
+   "text": "May 30th, 2020. Three twenty-two in the afternoon."
+  },
+  {
+   "id": "p7_06",
+   "start": 36.607,
+   "dur": 4.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_06.wav",
+   "text": "Bob Behnken and Doug Hurley lift off from Florida in a SpaceX Dragon."
+  },
+  {
+   "id": "p7_07",
+   "start": 41.617,
+   "dur": 6.22,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_07.wav",
+   "text": "It's the first time astronauts have launched to orbit from American soil since the Shuttle retired, nine years earlier."
+  },
+  {
+   "id": "p7_08",
+   "start": 48.137,
+   "dur": 5.37,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_08.wav",
+   "text": "And the first time anyone has done it in a spacecraft built and operated by a private company."
+  },
+  {
+   "id": "p7_09",
+   "start": 54.007,
+   "dur": 2.47,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Musk calls it a dream come true."
+  },
+  {
+   "id": "p7_10",
+   "start": 56.777,
+   "dur": 5.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_10.wav",
+   "text": "NASA's administrator says: today, a new era in human spaceflight begins."
+  },
+  {
+   "id": "p7_11",
+   "start": 62.577,
+   "dur": 8.15,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_11.wav",
+   "text": "Boeing's capsule, Starliner, doesn't carry astronauts until 2024. And on that flight, its thrusters fail on the way to the station."
+  },
+  {
+   "id": "p7_12",
+   "start": 71.027,
+   "dur": 5.058,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_12.wav",
+   "text": "NASA decides it isn't safe enough to bring the crew home in it. Starliner lands empty."
+  },
+  {
+   "id": "p7_13",
+   "start": 76.585,
+   "dur": 8.061,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_13.wav",
+   "text": "Its two astronauts, Butch Wilmore and Suni Williams, wait more than nine months for a ride back. On a SpaceX Dragon."
+  },
+  {
+   "id": "p7_14",
+   "start": 85.146,
+   "dur": 5.8,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_14.wav",
+   "text": "By early 2025, Boeing's overruns on the programme have reached two billion dollars."
+  },
+  {
+   "id": "p7_15",
+   "start": 91.346,
+   "dur": 3.48,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_15.wav",
+   "text": "Its next crewed flight isn't expected before 2028."
+  },
+  {
+   "id": "p7_16",
+   "start": 95.326,
+   "dur": 7.03,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_16.wav",
+   "text": "SpaceX, by the end of 2025, has flown nineteen missions with people on board... without losing one."
+  },
+  {
+   "id": "p7_17",
+   "start": 102.856,
+   "dur": 7.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_17.wav",
+   "text": "Its Dragon capsules have visited the station more than fifty times. And NASA has ordered more crew flights, through 2028."
+  },
+  {
+   "id": "p7_18",
+   "start": 110.686,
+   "dur": 6.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_18.wav",
+   "text": "Which leaves the United States with one working way to launch its own astronauts. And one man in charge of it."
+  },
+  {
+   "id": "p7_19",
+   "start": 117.896,
+   "dur": 3.62,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_19.wav",
+   "text": "On June 5th, 2025, that becomes a problem."
+  },
+  {
+   "id": "p7_20",
+   "start": 122.016,
+   "dur": 6.53,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_20.wav",
+   "text": "In the middle of a very public falling-out, President Trump threatens to cut the government's contracts with Musk's companies."
+  },
+  {
+   "id": "p7_21",
+   "start": 128.846,
+   "dur": 5.17,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_21.wav",
+   "text": "Musk's answer: SpaceX will begin decommissioning its Dragon spacecraft immediately."
+  },
+  {
+   "id": "p7_22",
+   "start": 134.316,
+   "dur": 2.23,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_22.wav",
+   "text": "A few hours later, he takes it back."
+  },
+  {
+   "id": "p7_23",
+   "start": 137.146,
+   "dur": 7.17,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_23.wav",
+   "text": "But for one afternoon, America's only ride to its own space station... was a line in an argument on social media."
+  },
+  {
+   "id": "p7_24",
+   "start": 144.816,
+   "dur": 3.635,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p7_24.wav",
+   "text": "And yet flying astronauts was never where the real money was."
+  }
+ ],
+ "t0": 930.796
+}

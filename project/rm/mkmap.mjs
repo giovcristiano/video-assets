@@ -1,0 +1,11 @@
+import fs from 'fs'; import {geoMercator, geoPath} from 'd3-geo'; import {feature} from 'topojson-client';
+const w = JSON.parse(fs.readFileSync('../node_modules/world-atlas/countries-50m.json'));
+const us = JSON.parse(fs.readFileSync('../node_modules/us-atlas/states-10m.json'));
+const proj = geoMercator().scale(1920/(2*Math.PI)).translate([960, 640]);
+const path = geoPath(proj);
+const countries = feature(w, w.objects.countries).features.map(f => ({id: f.id, n: f.properties.name, d: path(f)})).filter(c => c.d);
+const states = feature(us, us.objects.states).features.map(f => ({id: f.id, d: path(f)})).filter(c => c.d);
+const pts = {sf: [-122.42, 37.77], dc: [-77.04, 38.90], beijing: [116.4, 39.9], moscow: [37.6, 55.75], tehran: [51.4, 35.7], pyongyang: [125.75, 39.03]};
+const P = Object.fromEntries(Object.entries(pts).map(([k, v]) => [k, proj(v)]));
+fs.writeFileSync('src/map.json', JSON.stringify({countries, states, P}));
+console.log(countries.length, states.length, JSON.stringify(P));

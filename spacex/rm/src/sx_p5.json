@@ -1,0 +1,1266 @@
+{
+ "total": 123.442,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "How do you break into a market with one seller?",
+    "n": 5,
+    "title": "The Monopoly",
+    "photo": "slc37_air",
+    "cap": "Launch Complex 37, the Delta IV pad at Cape Canaveral, 2009 \u00b7 Photo: NASA",
+    "pos": "60% 50%",
+    "b": 0.6
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "one",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "atlas5",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "An Atlas V, United Launch Alliance's workhorse, Cape Canaveral, 2014 \u00b7 Photo: NASA",
+      "label": "Military launches",
+      "sub": "a business with exactly one supplier",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "mil",
+       -0.6
+      ],
+      "subAt": [
+       "one",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 78,
+    "flat": true
+   },
+   "start": 9.6,
+   "dur": 5.248,
+   "cues": {
+    "mil": 1.6,
+    "one": 3.13,
+    "L_p5_01": 0.0,
+    "E_p5_01": 4.848
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ula",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "d4h_pad",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Delta IV Heavy, the Alliance's biggest rocket, 2014 \u00b7 Photo: NASA/Radislav Sinyak",
+      "label": "United Launch Alliance",
+      "sub": "a joint venture of Boeing and Lockheed Martin",
+      "zoom": [
+       1.1,
+       1.02
+      ],
+      "labAt": [
+       "ula",
+       -0.3
+      ],
+      "subAt": [
+       "jv",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 79,
+    "flat": true
+   },
+   "start": 14.848,
+   "dur": 5.62,
+   "cues": {
+    "ula": 0.62,
+    "jv": 2.51,
+    "boe": 3.58,
+    "lock": 4.22,
+    "L_p5_02": 0.0,
+    "E_p5_02": 5.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "cores",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "delta_core",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Delta IV rocket core, Cape Canaveral, 2017 \u00b7 Photo: NASA/Leif Heimbold",
+      "year": "2013",
+      "yearAt": 0.3,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": [
+       "n",
+       -0.8
+      ]
+     },
+     {
+      "k": "cores",
+      "y": 300,
+      "n": 36,
+      "lit": 36,
+      "cols": 18,
+      "size": 52,
+      "gap": 36,
+      "at": [
+       "n",
+       -0.6
+      ],
+      "d": 1.8,
+      "hgt": 3.6,
+      "x": 170
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "n",
+       -0.2
+      ],
+      "text": "36 rocket cores, one deal",
+      "s": 60,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 890,
+      "at": [
+       "bid",
+       -0.4
+      ],
+      "text": "nobody else is invited to bid",
+      "s": 38,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 80,
+    "flat": true
+   },
+   "start": 20.468,
+   "dur": 7.7,
+   "cues": {
+    "y": 0.03,
+    "n": 2.31,
+    "deal": 4.28,
+    "bid": 5.52,
+    "L_p5_03": 0.0,
+    "E_p5_03": 7.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "ticks",
+     22.278,
+     12,
+     0.15
+    ]
+   ]
+  },
+  {
+   "name": "four",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "what those launches cost, by Musk's count",
+      "text": "4[[\u00d7]]",
+      "s": 300,
+      "capAt": 0.3,
+      "at": [
+       "four",
+       -0.35
+      ],
+      "sub": "what SpaceX says it would charge"
+     }
+    ],
+    "seed": 81,
+    "src": "The comparison is Musk's."
+   },
+   "start": 28.168,
+   "dur": 4.51,
+   "cues": {
+    "says": 0.09,
+    "four": 1.71,
+    "L_p5_04": 0.0,
+    "E_p5_04": 4.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     29.528
+    ]
+   ]
+  },
+  {
+   "name": "inhouse",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "exploded",
+      "y": 80,
+      "h": 900,
+      "at": [
+       "how",
+       -0.1
+      ],
+      "items": [
+       {
+        "label": "Fairing",
+        "at": [
+         "makes",
+         -0.5
+        ]
+       },
+       {
+        "label": "Second stage",
+        "at": [
+         "makes",
+         -0.25
+        ]
+       },
+       {
+        "label": "Interstage",
+        "at": [
+         "makes",
+         0
+        ]
+       },
+       {
+        "label": "Tanks",
+        "at": [
+         "makes",
+         0.25
+        ]
+       },
+       {
+        "label": "Engines",
+        "at": [
+         "makes",
+         0.5
+        ]
+       }
+      ],
+      "x": 700,
+      "out": [
+       "again",
+       -0.45
+      ]
+     },
+     {
+      "k": "t",
+      "y": 480,
+      "at": [
+       "makes",
+       0.9
+      ],
+      "text": "made in its own factory",
+      "s": 46,
+      "c": "sub",
+      "out": [
+       "again",
+       -0.45
+      ],
+      "x": 1130
+     },
+     {
+      "k": "zshot",
+      "src": "koe_parts",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         248,
+         105,
+         673,
+         37
+        ],
+        "at": [
+         "build",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
+      "at": [
+       "again",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 82
+   },
+   "start": 32.678,
+   "dur": 11.72,
+   "cues": {
+    "how": 0.03,
+    "part": 4.11,
+    "makes": 5.34,
+    "again": 7.65,
+    "build": 8.95,
+    "L_p5_05": 0.0,
+    "E_p5_05": 3.78,
+    "L_p5_06": 4.08,
+    "E_p5_06": 11.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05",
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.518
+    ],
+    [
+     "ui",
+     37.768
+    ],
+    [
+     "ui",
+     38.018
+    ],
+    [
+     "ui",
+     38.268
+    ],
+    [
+     "ui",
+     38.518
+    ],
+    [
+     "paper",
+     39.828
+    ],
+    [
+     "mark",
+     41.428
+    ]
+   ]
+  },
+  {
+   "name": "cars",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "crs1_liftoff",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 rolls out at Cape Canaveral, October 2012 \u00b7 Photo: NASA",
+      "label": "Borrowed methods",
+      "sub": "from industries that already build things cheaply",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "borrow",
+       -0.3
+      ],
+      "subAt": [
+       "cheap",
+       -0.6
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "koe_cars",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         614,
+         189,
+         331,
+         37
+        ],
+        "at": [
+         "cars",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         957,
+         189,
+         414,
+         37
+        ],
+        "at": [
+         "cell",
+         -0.2
+        ]
+       }
+      ],
+      "veil": 0.66,
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
+      "at": [
+       "cars",
+       -0.9
+      ]
+     }
+    ],
+    "seed": 83,
+    "flat": true
+   },
+   "start": 44.398,
+   "dur": 8.59,
+   "cues": {
+    "borrow": 0.62,
+    "cheap": 3.55,
+    "cars": 5.66,
+    "cell": 7.26,
+    "L_p5_07": 0.0,
+    "E_p5_07": 8.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.858
+    ],
+    [
+     "mark",
+     49.858
+    ],
+    [
+     "mark",
+     51.458
+    ]
+   ]
+  },
+  {
+   "name": "sues",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "April [[2014]]",
+      "at": [
+       "apr",
+       -0.3
+      ],
+      "out": [
+       "sues",
+       -0.6
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_suit",
+      "w": 1400,
+      "hl": [],
+      "cap": "Space.com, April 2014",
+      "at": [
+       "sues",
+       -0.45
+      ]
+     }
+    ],
+    "seed": 84
+   },
+   "start": 52.988,
+   "dur": 8.79,
+   "cues": {
+    "apr": 0.61,
+    "sup": 4.43,
+    "sues": 5.89,
+    "af": 7.42,
+    "L_p5_08": 0.0,
+    "E_p5_08": 8.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     53.298
+    ],
+    [
+     "paper",
+     58.128
+    ]
+   ]
+  },
+  {
+   "name": "settle",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "spol_drop",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         54,
+         62,
+         111,
+         32
+        ],
+        "at": [
+         "drops",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         54,
+         102,
+         155,
+         32
+        ],
+        "at": [
+         "drops",
+         0.08
+        ]
+       }
+      ],
+      "cap": "SpacePolicyOnline, 23 January 2015",
+      "out": [
+       "open",
+       -0.75
+      ],
+      "at": 0.3
+     },
+     {
+      "k": "zlist",
+      "title": "the settlement, January 2015",
+      "w": 1180,
+      "s": 44,
+      "at": [
+       "open",
+       -0.6
+      ],
+      "items": [
+       {
+        "text": "SpaceX drops its claims",
+        "at": [
+         "open",
+         -0.5
+        ]
+       },
+       {
+        "text": "more launches are opened to competition",
+        "at": [
+         "open",
+         0
+        ]
+       },
+       {
+        "text": "the Air Force works with SpaceX on certifying its rocket",
+        "at": [
+         "cert",
+         -1.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 85
+   },
+   "start": 61.778,
+   "dur": 14.42,
+   "cues": {
+    "verdict": 0.47,
+    "jan": 2.19,
+    "settle": 4.49,
+    "drops": 6.02,
+    "open": 8.5,
+    "cert": 12.61,
+    "L_p5_09": 0.0,
+    "E_p5_09": 5.03,
+    "L_p5_10": 5.33,
+    "E_p5_10": 13.92
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09",
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.778
+    ],
+    [
+     "mark",
+     67.598
+    ],
+    [
+     "mark",
+     67.878
+    ],
+    [
+     "tick",
+     69.778
+    ],
+    [
+     "tick",
+     70.278
+    ],
+    [
+     "tick",
+     72.788
+    ]
+   ]
+  },
+  {
+   "name": "google",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "dscovr",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 climbs out of Cape Canaveral, 11 February 2015 \u00b7 Photo: NASA",
+      "b": 0.4,
+      "vig": 0.8,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "that same week, a new investment",
+      "pre": "$",
+      "to": 1,
+      "unit": "B",
+      "capAt": 0.3,
+      "at": [
+       "bn",
+       -0.3
+      ],
+      "dur": 0.8,
+      "sub": "from Google and Fidelity, for just under 10% of the company",
+      "subAt": [
+       "goo",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 86,
+    "flat": true
+   },
+   "start": 76.198,
+   "dur": 9.13,
+   "cues": {
+    "week": 0.21,
+    "bn": 3.51,
+    "goo": 5.06,
+    "fid": 5.71,
+    "ten": 7.21,
+    "L_p5_11": 0.0,
+    "E_p5_11": 8.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "roll",
+     79.408,
+     80.208
+    ],
+    [
+     "land",
+     80.208
+    ]
+   ]
+  },
+  {
+   "name": "ten",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "six years after fighting for survival, worth more than",
+      "pre": "$",
+      "to": 10,
+      "unit": "B",
+      "capAt": 0.3,
+      "at": [
+       "worth",
+       0.5
+      ],
+      "dur": 0.9
+     }
+    ],
+    "seed": 87
+   },
+   "start": 85.328,
+   "dur": 6.75,
+   "cues": {
+    "six": 2.36,
+    "worth": 3.87,
+    "L_p5_12": 0.0,
+    "E_p5_12": 6.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "roll",
+     89.698,
+     90.598
+    ],
+    [
+     "land",
+     90.598
+    ]
+   ]
+  },
+  {
+   "name": "eleven",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fh_stp2",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon Heavy climbs out on a Defense Department mission, 25 June 2019 \u00b7 Photo: NASA/Joel Kowsky",
+      "year": "2025",
+      "yearAt": [
+       "y",
+       -0.3
+      ],
+      "pos": "96% 50%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "out": [
+       "n",
+       -1.0
+      ]
+     },
+     {
+      "k": "cores",
+      "y": 300,
+      "n": 12,
+      "lit": 11,
+      "cols": 12,
+      "size": 84,
+      "gap": 44,
+      "at": [
+       "n",
+       -0.8
+      ],
+      "litAt": [
+       "n",
+       -0.1
+      ],
+      "d": 1.0,
+      "hgt": 4.6,
+      "x": 192
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "n",
+       -0.1
+      ],
+      "text": "11 of 12 missions",
+      "s": 60,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 890,
+      "at": [
+       "pent",
+       -0.4
+      ],
+      "text": "in the Pentagon's main launch programme",
+      "s": 38,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 92.078,
+   "dur": 9.24,
+   "cues": {
+    "on": 0.03,
+    "flip": 2.01,
+    "y": 2.83,
+    "n": 5.07,
+    "pent": 6.86,
+    "L_p5_13": 0.0,
+    "E_p5_13": 8.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "ticks",
+     96.448,
+     12,
+     0.083
+    ]
+   ]
+  },
+  {
+   "name": "nssl",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "f9_vandy",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 at Vandenberg, California, November 2021 \u00b7 Photo: NASA/Bill Ingalls",
+      "label": "National-security launches",
+      "pos": "50% 35%",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": 0.3
+     },
+     {
+      "k": "zshot",
+      "src": "s1_nssl",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         233,
+         59,
+         303,
+         37
+        ],
+        "at": [
+         "amt",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         301,
+         91,
+         149,
+         37
+        ],
+        "at": [
+         "to",
+         -0.2
+        ]
+       }
+      ],
+      "veil": 0.66,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "amt",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 89,
+    "flat": true
+   },
+   "start": 101.318,
+   "dur": 7.5,
+   "cues": {
+    "holds": 0.03,
+    "amt": 2.88,
+    "to": 5.79,
+    "L_p5_14": -0.0,
+    "E_p5_14": 7.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     103.098
+    ],
+    [
+     "mark",
+     103.998
+    ],
+    [
+     "mark",
+     106.908
+    ]
+   ]
+  },
+  {
+   "name": "incumbent",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fh_psyche",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon Heavy, October 2023 \u00b7 Photo: NASA/Kevin O'Connell",
+      "label": "2014 \u2192 2025",
+      "sub": "the newcomer that sued its way in is now the incumbent",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": 0.3,
+      "subAt": [
+       "inc",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 90,
+    "flat": true
+   },
+   "start": 108.818,
+   "dur": 3.95,
+   "cues": {
+    "new": 0.12,
+    "sued": 0.8,
+    "inc": 2.64,
+    "L_p5_15": -0.0,
+    "E_p5_15": 3.45
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_15"
+   ],
+   "snd": []
+  },
+  {
+   "name": "after",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "back in",
+      "text": "2015",
+      "s": 240,
+      "at": 0.2,
+      "out": [
+       "bold",
+       -0.95
+      ]
+     },
+     {
+      "k": "profile",
+      "y": 190,
+      "w": 1150,
+      "h": 680,
+      "pts": [
+       [
+        0.05,
+        0.0
+       ],
+       [
+        0.1,
+        0.35
+       ],
+       [
+        0.25,
+        0.68
+       ],
+       [
+        0.5,
+        0.88
+       ],
+       [
+        0.95,
+        0.97
+       ]
+      ],
+      "go": [
+       [
+        "bold",
+        -0.6
+       ],
+       [
+        "happens",
+        0.2
+       ]
+      ],
+      "veh": "falcon9",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0.36,
+        "at": [
+         "happens",
+         -0.4
+        ],
+        "label": "The first stage lets go",
+        "side": "left"
+       },
+       {
+        "u": 1,
+        "at": [
+         "happens",
+         0.3
+        ],
+        "label": "the payload carries on",
+        "side": "left",
+        "dy": -60
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.3,
+         0.74
+        ],
+        [
+         0.55,
+         0.62
+        ],
+        [
+         0.62,
+         0.06
+        ]
+       ],
+       "at": [
+        "happens",
+        0.6
+       ],
+       "d": 2.4,
+       "c": "#ffb648"
+      },
+      "x": 385
+     }
+    ],
+    "seed": 91
+   },
+   "start": 112.768,
+   "dur": 10.374,
+   "cues": {
+    "back": 0.16,
+    "bold": 2.34,
+    "happens": 6.19,
+    "done": 8.2,
+    "L_p5_16": -0.0,
+    "E_p5_16": 5.42,
+    "L_p5_17": 5.72,
+    "E_p5_17": 9.074
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16",
+    "p5_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     112.968
+    ],
+    [
+     "whoosh1",
+     114.508
+    ],
+    [
+     "ui",
+     118.558
+    ],
+    [
+     "ui",
+     119.258
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.6,
+   "dur": 4.848,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_01.wav",
+   "text": "Launching satellites for the U.S. military is a business with exactly one supplier."
+  },
+  {
+   "id": "p5_02",
+   "start": 14.848,
+   "dur": 5.22,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_02.wav",
+   "text": "It's called United Launch Alliance. A joint venture between Boeing and Lockheed Martin."
+  },
+  {
+   "id": "p5_03",
+   "start": 20.468,
+   "dur": 7.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_03.wav",
+   "text": "In 2013, the Air Force orders thirty-six rocket cores from it in a single deal. Nobody else is invited to bid."
+  },
+  {
+   "id": "p5_04",
+   "start": 28.168,
+   "dur": 4.11,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_04.wav",
+   "text": "Musk says those launches cost four times what SpaceX would charge."
+  },
+  {
+   "id": "p5_05",
+   "start": 32.678,
+   "dur": 3.78,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_05.wav",
+   "text": "How does a newcomer undercut Boeing and Lockheed by that much?"
+  },
+  {
+   "id": "p5_06",
+   "start": 36.758,
+   "dur": 7.24,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_06.wav",
+   "text": "Part of the answer is that it makes almost everything itself. Koenigsmann again: we build a lot of components now ourselves."
+  },
+  {
+   "id": "p5_07",
+   "start": 44.398,
+   "dur": 8.19,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_07.wav",
+   "text": "And it borrows from industries that already know how to build things cheaply. In his words: what are cars doing? What's done in cell phones?"
+  },
+  {
+   "id": "p5_08",
+   "start": 52.988,
+   "dur": 8.29,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_08.wav",
+   "text": "So in April 2014, SpaceX does something a young contractor isn't supposed to do. It sues the United States Air Force."
+  },
+  {
+   "id": "p5_09",
+   "start": 61.778,
+   "dur": 5.03,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_09.wav",
+   "text": "The case never reaches a verdict. In January 2015, the two sides settle."
+  },
+  {
+   "id": "p5_10",
+   "start": 67.108,
+   "dur": 8.59,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_10.wav",
+   "text": "SpaceX drops its claims. The Air Force agrees to open more launches to competition... and to work with SpaceX on certifying its rocket."
+  },
+  {
+   "id": "p5_11",
+   "start": 76.198,
+   "dur": 8.73,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_11.wav",
+   "text": "That same week, SpaceX announces a new investment. A billion dollars, from Google and Fidelity, for just under ten percent of the company."
+  },
+  {
+   "id": "p5_12",
+   "start": 85.328,
+   "dur": 6.25,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_12.wav",
+   "text": "Which makes a company that was fighting for survival six years earlier... worth more than ten billion dollars."
+  },
+  {
+   "id": "p5_13",
+   "start": 92.078,
+   "dur": 8.84,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_13.wav",
+   "text": "Eleven years on, the picture has flipped. In 2025, SpaceX flew eleven of the twelve missions in the Pentagon's main launch programme."
+  },
+  {
+   "id": "p5_14",
+   "start": 101.318,
+   "dur": 7.1,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_14.wav",
+   "text": "It holds national-security launch contracts worth about 13.7 billion dollars, running through 2032."
+  },
+  {
+   "id": "p5_15",
+   "start": 108.818,
+   "dur": 3.45,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_15.wav",
+   "text": "The newcomer that sued its way in... is now the incumbent."
+  },
+  {
+   "id": "p5_16",
+   "start": 112.768,
+   "dur": 5.42,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_16.wav",
+   "text": "But back in 2015, SpaceX's boldest idea has nothing to do with contracts."
+  },
+  {
+   "id": "p5_17",
+   "start": 118.488,
+   "dur": 3.354,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p5_17.wav",
+   "text": "It's about what happens to a rocket after it has done its job."
+  }
+ ],
+ "t0": 636.278
+}

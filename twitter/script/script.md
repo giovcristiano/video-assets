@@ -1,0 +1,265 @@
+# How Twitter Became X: script
+
+- `co01` The 26th of October, 2022.  _[T2]_
+- `co02` A man walked into Twitter's headquarters in San Francisco, carrying a sink.  _[T2 T5]_
+- `co03` He posted a video of it. "Entering Twitter HQ. Let that sink in."  _[T2]_
+- `co04` One day later, he owned the company. The price was $44 billion.  _[T1 T2]_
+- `co05` It was a price he had offered himself. And then spent a summer in court trying not to pay.  _[T2 T3]_
+- `co06` Within a year, the name Twitter was gone.  _[T10]_
+- `co07` This is the story of how Twitter became X.
+- `p1_01` On the 4th of April, 2022, Elon Musk revealed something he had been building quietly.  _[T2]_
+- `p1_02` He owned about 9% of Twitter. That made him its largest shareholder.  _[T1 T2]_
+- `p1_03` The same day, Twitter agreed to give him a seat on its board.  _[T2]_
+- `p1_04` Its chief executive, Parag Agrawal, welcomed him with a careful sentence.  _[T2]_
+- `p1_05` He called Musk "both a passionate believer and intense critic of the service".  _[T2]_
+- `p1_06` Five days later, Musk turned the seat down.  _[T2]_
+- `p1_07` A board member has duties to the company. A buyer does not.
+- `p2_01` On the 13th of April, he wrote to the chair of Twitter's board, Bret Taylor.  _[T2]_
+- `p2_02` He offered $54.20 for every share.  _[T2]_
+- `p2_03` And he added one line. "This is my best and final offer."  _[T2]_
+- `p2_03b` He wrote that Twitter had "extraordinary potential". "I will unlock it."  _[T9]_
+- `p2_04` Twelve days later, Twitter said yes.  _[T1]_
+- `p2_05` The total came to about $44 billion, in cash.  _[T1]_
+- `p2_06` That was 38% more than the shares had been worth before anyone knew he was buying.  _[T1]_
+- `p2_07` To pay for it, he lined up $25.5 billion of debt and margin loans, and about $21 billion of equity.  _[T1]_
+- `p2_08` In the announcement, he explained why he wanted it.  _[T1]_
+- `p2_09` "Free speech is the bedrock of a functioning democracy."  _[T1]_
+- `p2_10` He called Twitter "the digital town square".  _[T1]_
+- `p2_11` The contract was signed. All that was left was to pay.  _[T1]_
+- `p3_01` Eighteen days after signing, Musk posted again.  _[T2]_
+- `p3_02` The deal, he wrote, was "temporarily on hold".  _[T2]_
+- `p3_03` He wanted more detail on how many accounts were spam, or fake.  _[T2]_
+- `p3_04` He added that he was "still committed to acquisition".  _[T2]_
+- `p3_05` Three days later, Agrawal published a long explanation of how Twitter counted spam.  _[T2]_
+- `p3_06` Musk replied with a single emoji. It was not a compliment.  _[T2]_
+- `p3_06b` Twitter would later tell a court what it thought had really changed. The market had fallen.  _[T3]_
+- `p3_06c` And Musk's stake in Tesla, its complaint said, had lost more than $100 billion in value since its peak.  _[T3]_
+- `p3_07` On the 8th of July, his lawyers sent Twitter a letter.  _[T2 T3]_
+- `p3_08` It accused the company of "false and misleading representations".  _[T2]_
+- `p3_09` And it said he was ending the agreement.  _[T2 T3]_
+- `p4_01` Four days later, Twitter sued him.  _[T3 T4]_
+- `p4_02` It filed in Delaware's Court of Chancery, where disputes over contracts like this one are decided.  _[T3]_
+- `p4_03` The complaint opened bluntly. "Musk refuses to honor his obligations to Twitter and its stockholders."  _[T3]_
+- `p4_04` It called his exit strategy "a model of hypocrisy".  _[T3]_
+- `p4_05` And "a model of bad faith".  _[T3]_
+- `p4_06` What Twitter asked the court for was simple. An order making him buy the company.  _[T3]_
+- `p4_07` Musk sued back, saying Twitter had misled him about fake accounts.  _[T2]_
+- `p4_08` In September, Twitter's shareholders voted to accept his money.  _[T2]_
+- `p4_09` The trial was set for the 17th of October.  _[T9]_
+- `p4_10` It never happened. Two weeks before it, Musk said he would buy Twitter after all, at the original price.  _[T2 T5]_
+- `p4_11` The judge gave him until the 28th of October to close.  _[T2 T5]_
+- `p5_01` He closed with a day to spare.  _[T2]_
+- `p5_02` On the 27th of October, 2022, Twitter belonged to Elon Musk.  _[T2 T5]_
+- `p5_03` The chief executive, the chief financial officer, the general counsel and the head of legal and policy were fired that day.  _[T6]_
+- `p5_04` His first post as owner was four words long.  _[T5]_
+- `p5_05` "The bird is freed."  _[T5]_
+- `p5_06` He changed his profile to read "Chief Twit".  _[T2 T5]_
+- `p5_07` And he told advertisers that Twitter could not become what he called a "free-for-all hellscape".  _[T5]_
+- `p5_08` The next day, General Motors paused its advertising on Twitter.  _[T7]_
+- `p6_01` Twitter had roughly 7,500 employees.  _[T8]_
+- `p6_02` A week after the deal closed, about 3,700 of them were cut.  _[T7]_
+- `p6_03` Musk gave his reason in a post.  _[T8]_
+- `p6_04` "Unfortunately there is no choice when the company is losing over $4 million a day."  _[T8]_
+- `p6_05` Then came the blue check mark. It had been a sign that an account was who it claimed to be.  _[T7]_
+- `p6_04b` When the author Stephen King objected to paying for his check mark, Musk answered him in public. "How about $8?"  _[T7]_
+- `p6_06` On the 9th of November, it went on sale, for $8 a month.  _[T7]_
+- `p6_07` It was quickly bought by impersonators.  _[T7]_
+- `p6_08` The next day, Bloomberg reported, Musk told his staff that bankruptcy was possible.  _[T7]_
+- `p6_07b` Advertisers kept pausing. Bloomberg listed General Motors, Macy's and Chipotle among them.  _[T7]_
+- `p6_09` Days later, the remaining employees got a form. Stay, for "long hours at high intensity". Or leave, with three months of pay.  _[T7 T9]_
+- `p6_10` Hundreds left.  _[T7]_
+- `p6_11` Musk made a joke of it. "How do you make a small fortune in social media? Start out with a large one."  _[T7]_
+- `p7_01` In July 2023, the bird went too.  _[T10]_
+- `p7_02` Musk announced that Twitter would now be called X.  _[T10]_
+- `p7_03` The idea, in his own phrase, was an "everything app".  _[T10]_
+- `p7_04` His new chief executive, Linda Yaccarino, described X as "the future state of unlimited interactivity".  _[T10]_
+- `p7_05` The advertisers were less sure.  _[T11]_
+- `p7_06` In November 2023, companies including Disney and Apple suspended their campaigns, over posts Musk himself had promoted.  _[T11]_
+- `p7_07` On stage in New York, he was asked about it. He said they were trying to blackmail him.  _[T11]_
+- `p7_08` Then he told them where to go, in two words. The second was "yourself".  _[T11]_
+- `p7_09` And he added. "Don't advertise."  _[T11]_
+- `p7_10` In the same interview, he called one of his own posts among the most foolish things he had done on the platform, and apologised for it.  _[T11]_
+- `p8_01` On the 28th of March, 2025, Musk announced one more deal. This time, he was on both sides of it.  _[T12]_
+- `p8_02` His artificial intelligence company, xAI, had acquired X.  _[T12]_
+- `p8_03` No cash changed hands. It was paid for in shares.  _[T12]_
+- `p8_04` By his own figures, the deal valued X at $33 billion.  _[T12]_
+- `p8_05` He had paid $44 billion for it.  _[T1 T12]_
+- `p8_06` Three months later, Linda Yaccarino stepped down.  _[T13]_
+- `p8_06b` In her farewell post, she called the job "the opportunity of a lifetime".  _[T13]_
+- `p8_06c` That year, one forecaster expected X's advertising revenue to reach about half of what it had been in 2021.  _[T13]_
+- `p8_07` And in February 2026, the company moved again. SpaceX acquired xAI, and X came with it.  _[T14]_
+- `p8_08` The combined company was reported to be worth $1.25 trillion.  _[T14]_
+- `p8_09` The town square was now a division of a rocket company.  _[T14]_
+- `p9_01` One piece of the story was still open. The very first one.  _[T15]_
+- `p9_02` In January 2025, the SEC sued Musk over how he had built his stake.  _[T15]_
+- `p9_03` It said he had told the market too late that he was buying.  _[T15]_
+- `p9_03b` It said he bought about $500 million of shares after the deadline had passed.  _[T15]_
+- `p9_04` And that the delay had saved him about $150 million.  _[T15]_
+- `p9_05` In May 2026, the case was settled. A trust of his would pay a penalty of $1.5 million.  _[T15]_
+- `p9_06` The SEC had dropped its demand for the $150 million.  _[T15]_
+- `p9_07` In July, a federal judge approved it. She wrote that she had "serious misgivings".  _[T15]_
+- `p9_08` And that she saw "red flags".  _[T15]_
+- `p9_09` But she signed.  _[T15]_
+- `r1` A stake built quietly.  _[T2]_
+- `r2` An offer he called his best and final.  _[T2]_
+- `r3` A summer in court, trying to take it back.  _[T3]_
+- `r4` About half the staff, cut in a single week.  _[T7 T8]_
+- `r5` A famous name, deleted.  _[T10]_
+- `r6` And a company sold twice more, each time to another of his own.  _[T12 T14]_
+- `r7` He paid $44 billion for a bird. Then he let it go.
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.
+- `a1_01` Twitter began in March 2006, as a side project.  _[T16]_
+- `a1_02` Four people built it, inside a podcasting company called Odeo: Jack Dorsey, Noah Glass, Biz Stone and Evan Williams.  _[T16]_
+- `a1_03` Its first office was at 164 South Park, in San Francisco.  _[T31]_
+- `a1_04` That month, Dorsey sent the first message. "just setting up my twttr."  _[T16]_
+- `a1_05` In 2007, the crowd at the South by Southwest conference took it up, and it spread from there.  _[T16]_
+- `a1_06` Inside, the company was never calm. In October 2008, Dorsey was out as chief executive. By one account, the board fired him.  _[T16]_
+- `a1_07` Evan Williams took over. Two years later he stepped aside too, for Dick Costolo.  _[T16]_
+- `a1_08` The service kept growing anyway. In 2009, Williams was a guest on Oprah Winfrey's show. In 2010, an astronaut posted from orbit.  _[T16]_
+- `a1_09` In 2011, protesters used it across the Arab Spring.  _[T16]_
+- `a1_10` When the singer Whitney Houston died, the news was on Twitter 55 minutes before the Associated Press confirmed it.  _[T16]_
+- `a1_11` By 2012, it had 200 million active users.  _[T16]_
+- `a1_12` On the 7th of November, 2013, Twitter went public on the New York Stock Exchange.  _[T17]_
+- `a1_13` The bankers had first talked about $17 to $20 a share. They settled on $26.  _[T17]_
+- `a1_14` The first trade was at $45.10.  _[T17]_
+- `a1_15` That valued the company at almost $32 billion.  _[T17]_
+- `a1_16` It had more than 230 million monthly users. And in the first nine months of that year, it had lost $134 million.  _[T17]_
+- `a2_01` The price did not hold. Within a year, user growth was slowing, the shares were falling, and analysts were cutting their ratings.  _[T16]_
+- `a2_02` In 2015, the board brought Jack Dorsey back. He kept his other job, running the payments company Square.  _[T16]_
+- `a2_03` In 2016, there were rumours of a sale, with Salesforce named as a suitor. Nothing came of it.  _[T16]_
+- `a2_04` What Twitter had, instead of profit, was influence. And one user above all the others.  _[T16]_
+- `a2_05` In 2017, the company said Donald Trump was the most tweeted-about leader in the world.  _[T16]_
+- `a2_06` In 2018, Dorsey sat before a Senate committee, answering for Russian interference in the 2016 election.  _[T16]_
+- `a2_07` In 2020, hackers took over more than a dozen famous accounts at once. Joe Biden's. Jeff Bezos's. And Elon Musk's.  _[T16]_
+- `a2_08` After that, Twitter hired a new head of security, Peiter Zatko. He comes back into this story later.  _[T20]_
+- `a2_09` Then came January 2021. After the attack on the Capitol, Twitter banned the President of the United States, permanently.  _[T16]_
+- `a2_10` Later that year, Dorsey stepped down for the second time. His successor was the chief technology officer, Parag Agrawal.  _[T16]_
+- `a2_11` Agrawal had been in the job only a few months when a new name appeared at the top of the shareholder list.  _[T2 T16]_
+- `a3_01` Elon Musk was already one of the loudest voices on Twitter. And his posts had already cost him.  _[T29]_
+- `a3_02` In August 2018, he wrote that he could take Tesla private at $420 a share, and that the funding was secured.  _[T29]_
+- `a3_03` The SEC said he had no adequate basis for saying so. Tesla's shares had jumped more than 6% that day.  _[T29]_
+- `a3_04` He and Tesla each paid $20 million, without admitting or denying the claims. And he gave up the chairman's seat.  _[T29]_
+- `a3_05` Months later, his private messages from that spring were filed in court.  _[T18]_
+- `a3_06` They showed Jack Dorsey cheering him on. In late March, Dorsey told him he had tried before to get Musk onto the board, and the board had refused.  _[T19]_
+- `a3_07` When the seat was offered, Dorsey wrote that he "couldn't be happier". "Got very emotional when I learned it was finally possible."  _[T19]_
+- `a3_08` Agrawal tried to find common ground. "Treat me like an engineer instead of a CEO."  _[T18]_
+- `a3_09` Then Musk asked in public whether Twitter was dying. Agrawal answered in private. "It's my responsibility to tell you that it's not helping me make Twitter better in the current context."  _[T18]_
+- `a3_10` On the 9th of April, Musk wrote to Agrawal and to the chairman that the changes he wanted meant taking Twitter private. He added: "This is Jack's opinion too."  _[T19]_
+- `a3_11` A German media executive, Mathias Döpfner, had texted him a simpler idea. "Why don't you buy Twitter." He offered to "run it for you".  _[T19]_
+- `a4_01` The same messages show how the money was found.  _[T19]_
+- `a4_02` On the 20th of April, Musk asked Larry Ellison, the co-founder of Oracle, whether he wanted to take part.  _[T19]_
+- `a4_03` About an hour later, Ellison replied. "Of course." He would put in "whatever you recommend".  _[T19]_
+- `a4_04` Musk suggested $2 billion, or more. "I'd rather have you than anyone else." Bloomberg reported that Ellison settled on 1 billion.  _[T19]_
+- `a4_05` The investor Reid Hoffman said $2 billion was "probably doable".  _[T19]_
+- `a4_06` A banker passed on word that the crypto executive Sam Bankman-Fried was ready to provide up to $5 billion. Musk marked the message with a dislike. He would meet, he wrote, only if he did not "have to have a laborious blockchain debate".  _[T19]_
+- `a4_07` The founder of a games company called him "the hero Gotham needs".  _[T19]_
+- `a4_08` The podcaster Joe Rogan asked: "Are you going to liberate Twitter from the censorship happy mob?"  _[T18 T19]_
+- `a4_09` And to one investor, Musk made a prediction. "I will be universally beloved, since it is so easy to please everyone on Twitter."  _[T18]_
+- `a4_10` Dorsey told him he would "do whatever it takes". The deal, he wrote, was "too critical to humanity".  _[T19]_
+- `a4_11` But after a video call between Musk and Agrawal in late April, even Dorsey gave up on the two of them. "At least it became clear that you can't work together. That was clarifying."  _[T18]_
+- `a5_01` A text read out in court months later showed what else was on his mind. On the 8th of May, he had asked his banker to slow things down, because of the war in Ukraine.  _[T2]_
+- `a5_02` "It won't make sense to buy Twitter if we're heading into World War 3."  _[T2]_
+- `a5_03` His post about the hold, five days later, did not mention the war.  _[T2]_
+- `a5_04` And in another message, he had already seen the trouble coming. "Purging fake users will make the numbers look terrible."  _[T18]_
+- `a6_01` In August, a new name entered the case. Peiter Zatko, the security chief Twitter had hired after the hack, and fired that January.  _[T20 T2]_
+- `a6_02` He had filed an 84-page whistleblower complaint. It said Twitter's security was lax, and that the company had broken a settlement with regulators.  _[T20]_
+- `a6_03` Among its claims: that about half of Twitter's employees could reach users' personal data. And that the FBI had warned the company it had an agent of Chinese intelligence on its payroll.  _[T20]_
+- `a6_04` In September, he told the Senate: "Twitter leadership is misleading the public, lawmakers, regulators and even its own board of directors."  _[T20]_
+- `a6_05` Twitter called him a "disgruntled former employee", and said his claims were "riddled with inconsistencies and inaccuracies".  _[T2 T20]_
+- `a6_06` Musk added the whistleblower's claims to his case.  _[T2]_
+- `a8_01` One account bought a check mark and took the name of the drug maker Eli Lilly. It posted one sentence. "We are excited to announce insulin is free now."  _[T21]_
+- `a8_02` The real company apologised to anyone "served a misleading message from a fake Lilly account".  _[T21]_
+- `a8_03` Its shares fell sharply that day. Fortune noted that it was not clear how much of that was down to the post.  _[T21]_
+- `a8_04` Another fake, posing as Lockheed Martin, said it was halting some weapons sales. Others posed as Nintendo, and as the basketball player LeBron James.  _[T21]_
+- `a8_05` Two days after it went on sale, the $8 check mark was switched off.  _[T21 T7]_
+- `a9_01` Musk had said nobody banned from Twitter would return until there was a "clear process for doing so", and a council with "widely diverse viewpoints".  _[T23]_
+- `a9_02` On the 19th of November, he ran a poll instead. Should Donald Trump be let back? More than 15 million accounts voted. 51.8% said yes.  _[T23]_
+- `a9_03` "The people have spoken. Trump will be reinstated."  _[T23]_
+- `a9_04` Trump, who by then had a platform of his own, was not in a hurry. "I don't see any reason for it."  _[T23]_
+- `a9_05` In December, Musk gave a group of writers access to the company's internal files. He said he wanted to show "what really happened" before he owned it.  _[T30]_
+- `a9_06` The Twitter Files came out in instalments. How the company had limited a newspaper story about Hunter Biden's laptop in 2020. How it reduced the reach of some accounts. How it decided to ban Trump.  _[T30]_
+- `a9_07` One of the writers, Matt Taibbi, noted what he had not found. "There's no evidence, that I've seen, of any government involvement in the laptop story."  _[T30]_
+- `a9_08` Jack Dorsey wrote that the files showed "no ill intent or hidden agendas". The Atlantic called them "sloppy, anecdotal, devoid of context, and, well, old news".  _[T30]_
+- `a9_09` That same month, Musk permanently banned an account that tracked his private jet. He called it a security risk.  _[T22]_
+- `a9_10` Then Twitter suspended journalists who had covered it, among them reporters from The New York Times, The Washington Post and CNN.  _[T22]_
+- `a9_11` Musk said they had been sharing "basically assassination coordinates". Many were restored after another poll.  _[T22]_
+- `a9_12` That weekend, Twitter banned links to rival platforms, including Facebook, Instagram and Mastodon. Within hours, the rule was withdrawn.  _[T22]_
+- `a9_13` Musk promised no more major changes without a vote. Then he put his own job to one.  _[T22]_
+- `a9_14` Should he step down as head of Twitter? He said he would abide by the result.  _[T22]_
+- `a9_15` About 17.5 million accounts voted. 57.5% said he should go.  _[T22]_
+- `a9_16` He had already described the vacancy. Whoever took the job, he wrote, "must like pain a lot". The company "has been in the fast lane to bankruptcy".  _[T22]_
+- `a9_17` "No one wants the job who can actually keep Twitter alive. There is no successor."  _[T22]_
+- `a9_18` In January, the furniture went. An auction house sold more than 600 lots from the headquarters.  _[T32]_
+- `a9_19` A statue of the blue bird went for $100,000. A neon bird, for $40,000. An espresso machine, for $13,500.  _[T32]_
+- `a10_01` It took six months to find a successor. In June 2023, Linda Yaccarino, an advertising executive from NBC, became chief executive.  _[T24]_
+- `a10_02` Her stated priority was to win the advertisers back. The New York Times had reported that American advertising revenue that April was down almost 60% on the year before.  _[T24]_
+- `a10_03` Then, on the 1st of July, users hit a wall. Accounts without a paid check mark could read 600 posts a day. After that, the feed stopped.  _[T24]_
+- `a10_04` Musk called it a "temporary emergency measure" against "data pillaging", by companies collecting posts to train artificial intelligence.  _[T24]_
+- `a10_05` Four days later, Meta launched a rival called Threads. Mark Zuckerberg said it had 2 million sign-ups in under two hours.  _[T24]_
+- `a10_06` A giant flashing X went up on the roof of the headquarters. The city received 24 complaints. Inspectors were turned away at the door, twice.  _[T33]_
+- `a10_07` Within days, the sign came down.  _[T33]_
+- `a11_01` The bills for doing it this way kept arriving for years.
+- `a11_02` In Brazil, a Supreme Court judge ordered X to block dozens of accounts, and to name a legal representative in the country. X did neither.  _[T25]_
+- `a11_03` At the end of August 2024, the judge blocked X across Brazil. It had 22 million users there.  _[T25]_
+- `a11_04` Musk called him an "evil dictator". Brazil's president said the state would not "be intimidated by individuals, companies or digital platforms that believe themselves to be above the law".  _[T25]_
+- `a11_05` A little over a month later, X had met every demand, and paid about $5 million in fines. It was switched back on.  _[T25]_
+- `a11_06` At home, Musk announced that summer that the company was leaving California for Texas. He blamed a new state law on schools. "This is the final straw."  _[T31]_
+- `a11_07` On Friday the 13th of September, 2024, the San Francisco headquarters closed.  _[T31]_
+- `a11_08` The four executives fired on the first night had sued for $128 million in severance. Musk and X denied wrongdoing, and said they were fired over their performance.  _[T26]_
+- `a11_09` In October 2025, the case was settled. The terms were not made public.  _[T26]_
+- `a11_10` Two months earlier, X had agreed to settle with former staff, who said they were owed $500 million after the layoffs.  _[T26]_
+- `a11_11` Then there were the banks. Morgan Stanley and six other lenders had put up $13 billion for the purchase.  _[T27]_
+- `a11_12` Reuters reported that they carried it on their own books for nearly two years. The last of it was sold in April 2025, at 98 cents on the dollar.  _[T27]_
+- `a11_13` And in December 2025, the European Commission fined X 120 million euros. It was the first decision of its kind under Europe's new law for digital platforms.  _[T28]_
+- `a11_14` Its first finding was about the check mark. "X's use of the 'blue checkmark' for 'verified accounts' deceives users."  _[T28]_
+- `a11_15` It was the $8 idea, three years on.  _[T28]_
+- `b1_01` It raised about $1.8 billion that day.  _[T17]_
+- `b1_03` That November, Barack Obama's victory post was viewed about 25 million times.  _[T16]_
+- `b2_02` In 2019, Dorsey met him in person.  _[T16]_
+- `b3_01` He began buying Twitter shares on the 31st of January, 2022, a little almost every day. By the middle of March, he had about 5%.  _[T34]_
+- `b3_02` On the 26th of March, he said he was thinking about building a rival platform. He questioned whether Twitter was true to free speech.  _[T34]_
+- `b3_03` By the time the filing came out, he held 73.5 million shares, worth about $3 billion.  _[T34]_
+- `b3_04` The seat came with a condition. He could own no more than 14.9% of the company.  _[T34]_
+- `b4_01` Twitter's board did not say yes at first. On the 15th of April, it voted unanimously for a defence known as a poison pill, built to block a hostile takeover.  _[T34]_
+- `b4_02` Six days later, Musk showed that he had $46.5 billion of financing lined up. The board began to negotiate.  _[T34]_
+- `b4_03` Four days after the deal was signed, filings showed that he had sold about $8.5 billion of Tesla shares to help pay for it.  _[T34]_
+- `b4_04` By early May, he had more than $7 billion in commitments from other investors.  _[T34]_
+- `b4_05` Musk told him: "You're a friend, so just letting you know you'd get priority."  _[T19]_
+- `b4_06` Rogan had a suggestion for afterwards. If the deal went through, they should "throw a hell of a party".  _[T19]_
+- `b4_07` On the 10th of May, Musk said he would reverse the ban on Donald Trump. He called it a "morally bad decision".  _[T34]_
+- `b5_01` That day, Twitter's shares fell. Tesla's went up.  _[T34]_
+- `b5_02` Twitter had long estimated that fewer than 5% of its accounts were fake.  _[T9]_
+- `b5_03` In June, he threatened to end the agreement, accusing Twitter of withholding data.  _[T34]_
+- `b6_01` Regulators had already fined Twitter $150 million that May, for breaking that same settlement.  _[T20]_
+- `b6_02` By October, NBC reported, the markets increasingly expected Twitter to win.  _[T9]_
+- `b6_03` Zatko said executives "lacked the competency to understand the scope of the problem".  _[T20]_
+- `b7_01` A week before the takeover, The Washington Post reported that Musk had told investors he planned to cut 75% of the staff. Twitter's top lawyer called such reports "rumors".  _[T34 T9]_
+- `b8_01` People who had worked against misinformation were among those laid off, NBC News reported.  _[T9]_
+- `b8_02` Days later, Musk fired an engineer, and then up to 20 others, some of whom had criticised him on the company's internal channels.  _[T9]_
+- `b8_03` The offer had been simple. A blue check mark, "just like the celebrities, companies, and politicians you already follow".  _[T21]_
+- `b9_01` One of the first people he let back that week was the comedian Kathy Griffin. She had been banned days earlier, for changing her profile name to "Elon Musk".  _[T23]_
+- `b9_02` Other accounts came back too, AP reported, including some that had been banned for racist posts, or for spreading misinformation.  _[T22]_
+- `b9_03` He cut the contractors who moderated content, and dissolved the council that advised the company on trust and safety.  _[T22]_
+- `b9_04` The investor Paul Graham, with a million and a half followers, called the ban on links the "last straw", and told people to find him elsewhere. His account was suspended.  _[T22]_
+- `b9_05` A Washington Post reporter was suspended after asking Musk for an interview. Her editor called it an "arbitrary suspension", with "no warning, process or explanation".  _[T22]_
+- `b9_06` Trump said Twitter's problems were "incredible", and that his own platform was doing "phenomenally well".  _[T23]_
+- `b9_07` Taibbi wrote that requests to take posts down had come from both parties. Musk asked: "If this isn't a violation of the Constitution's First Amendment, what is?" CBS News pointed out that the files showed requests, not orders.  _[T30]_
+- `b9_08` Twitter also stopped enforcing its rules on misinformation about Covid-19.  _[T22]_
+- `b9_09` That November, in a Delaware courtroom, in a case about his pay at Tesla, he had testified that he never meant to be chief executive there either. He preferred to see himself as an engineer.  _[T22]_
+- `b9_10` He had said the restructuring of Twitter would take about a week. It was now well into its second month.  _[T22]_
+- `b10_01` The limits were later raised, to 800 posts, and 8,000 for paying accounts. Twitter said they were needed to "detect and eliminate bots and other bad actors", and that the effect on advertising was "minimal".  _[T24]_
+- `b10_02` A week before the new sign went up, the company had started taking the old one down, without a permit, and without closing the pavement below.  _[T33]_
+- `b10_03` When someone posted that the city was trying to make him remove the X, Musk replied with a laughing emoji.  _[T33]_
+- `b10_04` In September, Yaccarino said the company would turn a profit in 2024.  _[T35]_
+- `b10_05` One of its own investors was less sure. By the end of 2023, the fund manager Fidelity had marked down the value of its shares in X by 71.5%.  _[T35]_
+- `b10_06` The companies that paused their adverts also included IBM and Comcast. The New York Times estimated the cost to X at $75 million. X told the Financial Times it would be nearer 10 to 12 million.  _[T35]_
+- `b11_01` In the middle of September, X briefly came back online in Brazil. The company called that "inadvertent". The judge threatened more fines, and it went dark again.  _[T25]_
+- `b11_02` In a second post, he said his staff had to dodge "gangs of violent drug addicts" to get in and out of the building.  _[T31]_
+- `b11_03` In August 2024, X sued a group of advertisers, and the trade body behind them. It said they had conspired to "collectively withhold billions of dollars" from it.  _[T36]_
+- `b11_04` Musk posted: "We tried being nice for 2 years and got nothing but empty words. Now, it is war."  _[T36]_
+- `b11_05` Two days later, the advertising initiative at the centre of the case said it was closing. It had two full-time staff, and could not afford the fight.  _[T36]_
+- `b11_06` Each of the four said they were owed a year's salary, plus stock.  _[T26]_
+- `b11_07` The Commission's other two findings were that X's library of adverts was not transparent, and that it kept researchers away from public data.  _[T28]_
+- `b11_08` Reuters reported what had changed the buyers' minds: Musk's closeness to President Trump, and hopes that X's revenue would recover.  _[T27]_
+- `b11_09` X's chief executive put its case in one line. "No small group should be able to monopolize what gets monetized."  _[T36]_

@@ -1,0 +1,450 @@
+{
+ "total": 60.708,
+ "scenes": [
+  {
+   "name": "part10",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 10,
+    "title": "The Wings",
+    "q": "Can you sue over a [[slogan]]?",
+    "photo": "rb_courtny",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "the federal courthouse, Manhattan \u00b7 Kidfly182 \u00b7 CC BY 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p7a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_courtny",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "a class action in New York",
+        "at": [
+         "n",
+         -0.5
+        ],
+        "s": 64
+       },
+       {
+        "text": "accusing Red Bull of misleading its customers",
+        "at": [
+         "m",
+         -0.5
+        ],
+        "s": 52
+       }
+      ],
+      "credit": "the federal courthouse, Manhattan \u00b7 Kidfly182 \u00b7 CC BY 4.0",
+      "over": "federal court, Southern District of New York \u00b7 NBC News, October 2014"
+     }
+    ],
+    "seed": 240,
+    "bg": {
+     "src": "rb_courtny",
+     "cap": "the federal courthouse, Manhattan \u00b7 Kidfly182 \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 9.0,
+   "dur": 8.535,
+   "cues": {
+    "c": 2.4,
+    "n": 4.66,
+    "m": 6.31,
+    "L_p7_01": 0.16,
+    "E_p7_01": 3.2,
+    "L_p7_02": 3.7,
+    "E_p7_02": 8.135
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     10.5
+    ],
+    [
+     "tick",
+     13.16
+    ],
+    [
+     "tick",
+     14.81
+    ]
+   ]
+  },
+  {
+   "name": "p7b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "sued because the drink\n[[did not give him wings]]",
+      "at": 2.49,
+      "s": 84,
+      "top": "the version that went around the world",
+      "out": 6.28
+     },
+     {
+      "k": "plines",
+      "src": "rb_coffee",
+      "at": 6.73,
+      "lines": [
+       {
+        "text": "the core of the complaint: caffeine",
+        "at": [
+         "c",
+         -0.4
+        ],
+        "s": 60,
+        "tone": "text"
+       },
+       {
+        "text": "no more effective than a cup of coffee",
+        "at": [
+         "k",
+         -1.2
+        ],
+        "s": 60
+       },
+       {
+        "text": "despite adverts promising more performance and concentration",
+        "at": [
+         "p",
+         -1.4
+        ],
+        "s": 46
+       }
+      ],
+      "credit": "a cup of coffee \u00b7 Balise42 \u00b7 CC BY-SA 4.0",
+      "b": 0.8
+     }
+    ],
+    "seed": 241,
+    "flat": true,
+    "bg": {
+     "src": "rb_coffee",
+     "cap": "a cup of coffee \u00b7 Balise42 \u00b7 CC BY-SA 4.0",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 2.19
+    }
+   },
+   "start": 17.535,
+   "dur": 16.11,
+   "cues": {
+    "w": 4.89,
+    "c": 7.43,
+    "k": 11.2,
+    "p": 13.81,
+    "L_p7_03": 0.0,
+    "E_p7_03": 5.57,
+    "L_p7_04": 6.07,
+    "E_p7_04": 8.28,
+    "L_p7_05": 8.73,
+    "E_p7_05": 15.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03",
+    "p7_04",
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     24.565
+    ],
+    [
+     "tick",
+     27.535
+    ],
+    [
+     "tick",
+     29.945
+    ]
+   ]
+  },
+  {
+   "name": "p7c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 13,
+      "pre": "$",
+      "unit": "M",
+      "at": 1.54,
+      "dur": 1.0,
+      "s": 320,
+      "cap": "the settlement, 2014",
+      "capAt": [
+       "m",
+       -1.1
+      ],
+      "out": 4.345
+     },
+     {
+      "k": "znum",
+      "to": 10,
+      "pre": "$",
+      "at": 4.795,
+      "dur": 2.2,
+      "s": 340,
+      "cap": "in cash, for anyone in America who had bought a can since 2002",
+      "out": 9.515
+     },
+     {
+      "k": "znum",
+      "to": 15,
+      "pre": "$",
+      "at": 9.965,
+      "dur": 0.6,
+      "s": 340,
+      "cap": "or that much in Red Bull",
+      "sub": "no receipt needed",
+      "subAt": [
+       "r",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 242,
+    "bg": {
+     "src": "rb_nyrb",
+     "cap": "Red Bull Arena, Harrison, New Jersey \u00b7 Sam Szapucki \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.24
+    }
+   },
+   "start": 33.645,
+   "dur": 14.6,
+   "cues": {
+    "m": 2.34,
+    "a": 5.395,
+    "t": 8.695,
+    "f": 10.565,
+    "r": 13.03,
+    "L_p7_06": 0.0,
+    "E_p7_06": 4.385,
+    "L_p7_07": 4.885,
+    "E_p7_07": 12.32,
+    "L_p7_08": 12.82,
+    "E_p7_08": 14.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06",
+    "p7_07",
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     35.185,
+     36.185
+    ],
+    [
+     "land",
+     36.185
+    ],
+    [
+     "ui",
+     38.44
+    ],
+    [
+     "tick",
+     38.74
+    ],
+    [
+     "tick",
+     41.94
+    ],
+    [
+     "tick",
+     43.81
+    ],
+    [
+     "tick",
+     46.175
+    ]
+   ]
+  },
+  {
+   "name": "p7d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"avoid the [[cost and distraction]] of litigation\"",
+      "by": "why Red Bull said it settled (NBC News)",
+      "at": 1.5,
+      "s": 66,
+      "wt": 400,
+      "out": 6.49
+     },
+     {
+      "k": "zwords",
+      "text": "\"always been [[truthful and accurate]]\"",
+      "by": "what Red Bull said of its marketing (NBC News)",
+      "at": 6.94,
+      "s": 74,
+      "wt": 400
+     }
+    ],
+    "seed": 41,
+    "flat": true,
+    "bg": {
+     "src": "rb_cans",
+     "cap": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 48.245,
+   "dur": 10.513,
+   "cues": {
+    "s": 1.34,
+    "c": 2.8,
+    "t": 8.14,
+    "L_p7_09": 0.59,
+    "E_p7_09": 5.16,
+    "L_p7_10": 5.66,
+    "E_p7_10": 9.613
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09",
+    "p7_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 58.758,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 9.16,
+   "dur": 3.04,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_01.wav",
+   "text": "Two years later, the slogan ended up in court."
+  },
+  {
+   "id": "p7_02",
+   "start": 12.7,
+   "dur": 4.435,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_02.wav",
+   "text": "A class action in New York accused Red Bull of misleading its customers."
+  },
+  {
+   "id": "p7_03",
+   "start": 17.535,
+   "dur": 5.57,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_03.wav",
+   "text": "The version that went around the world was that a man had sued because the drink did not give him wings."
+  },
+  {
+   "id": "p7_04",
+   "start": 23.605,
+   "dur": 2.21,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_04.wav",
+   "text": "The core of the complaint was caffeine."
+  },
+  {
+   "id": "p7_05",
+   "start": 26.265,
+   "dur": 6.88,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_05.wav",
+   "text": "It said the drink was no more effective than a cup of coffee, despite adverts that promised more performance and concentration."
+  },
+  {
+   "id": "p7_06",
+   "start": 33.645,
+   "dur": 4.385,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_06.wav",
+   "text": "In 2014, Red Bull agreed to pay $13 million."
+  },
+  {
+   "id": "p7_07",
+   "start": 38.53,
+   "dur": 7.435,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Anyone in America who had bought a can since 2002 could claim $10 in cash, or $15 of Red Bull."
+  },
+  {
+   "id": "p7_08",
+   "start": 46.465,
+   "dur": 1.28,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_08.wav",
+   "text": "No receipt was needed."
+  },
+  {
+   "id": "p7_09",
+   "start": 48.835,
+   "dur": 4.57,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_09.wav",
+   "text": "Red Bull said it settled to \"avoid the cost and distraction of litigation\"."
+  },
+  {
+   "id": "p7_10",
+   "start": 53.905,
+   "dur": 3.953,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p7_10.wav",
+   "text": "And it said its marketing had \"always been truthful and accurate\"."
+  }
+ ],
+ "t0": 1473.841
+}

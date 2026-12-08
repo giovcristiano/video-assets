@@ -1,0 +1,79 @@
+{
+ "total": 13.706,
+ "scenes": [
+  {
+   "name": "outro",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stars",
+      "at": 1.42,
+      "n": 5,
+      "size": 84,
+      "gap": 26,
+      "dy": -250
+     },
+     {
+      "k": "zwords",
+      "text": "Tycoon Media",
+      "at": 1.02,
+      "s": 104,
+      "by": "subscribe, and tell me which company to break down next",
+      "byAt": [
+       "sub",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 181,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 11.456,
+   "cues": {
+    "tm": 1.32,
+    "sub": 4.876,
+    "next": 8.356,
+    "L_out01": 0.6,
+    "E_out01": 2.476,
+    "L_out02": 3.076,
+    "E_out02": 8.956
+   },
+   "enter": "fade",
+   "lines": [
+    "out01",
+    "out02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 11.456,
+   "dur": 1.95,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "out01",
+   "start": 0.6,
+   "dur": 1.876,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/out01.wav",
+   "text": "This has been Tycoon Media."
+  },
+  {
+   "id": "out02",
+   "start": 3.076,
+   "dur": 5.88,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/out02.wav",
+   "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
+  }
+ ],
+ "t0": 1568.471
+}

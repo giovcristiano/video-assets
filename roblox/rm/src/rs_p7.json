@@ -1,0 +1,370 @@
+{
+ "total": 50.432,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "rw_chapter",
+   "props": {
+    "n": 7,
+    "title": "Oof",
+    "q": "Who owns a sound?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "oof",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rb_oof",
+      "at": 0,
+      "hitAt": [
+       "L_p7_02",
+       0.05
+      ],
+      "goneAt": [
+       "gone",
+       -0.2
+      ],
+      "heads": [
+       {
+        "text": "26 July 2022",
+        "sub": "Removed, over a licensing issue",
+        "at": [
+         "gone",
+         -0.6
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zvid",
+      "v": "mq0CXVCxhl8",
+      "frm": 0.5,
+      "at": 0,
+      "out": [
+       "L_p7_02",
+       -0.4
+      ],
+      "clip": "p7_oof_1",
+      "len": 5.467,
+      "vw": 1920,
+      "vh": 1080
+     }
+    ],
+    "seed": 97,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 16.645,
+   "cues": {
+    "gone": 9.85,
+    "lic": 13.19,
+    "L_p7_01": 0.4,
+    "E_p7_01": 4.62,
+    "L_p7_02": 5.32,
+    "E_p7_02": 6.03,
+    "L_p7_03": 6.93,
+    "E_p7_03": 15.845
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_01",
+    "p7_02",
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "pop",
+     12.77
+    ],
+    [
+     "sub",
+     17.05
+    ]
+   ]
+  },
+  {
+   "name": "kotaku",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "v": "mq0CXVCxhl8",
+      "frm": 23.5,
+      "at": 0,
+      "b": 0.42,
+      "out": 5.0,
+      "clip": "p7_kotaku_0",
+      "len": 5.533,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "zshot",
+      "src": "kotaku",
+      "at": 0.05,
+      "w": 1560,
+      "hl": [],
+      "cap": "Kotaku, July 2022",
+      "crop": 455
+     }
+    ],
+    "seed": 98,
+    "flat": true,
+    "bg": {
+     "src": "k_thrilling_experiences_on_rob",
+     "cap": "Roblox \u00b7 Roblox press kit",
+     "b": 0.16
+    }
+   },
+   "start": 24.045,
+   "dur": 5.55,
+   "cues": {
+    "r": 1.55,
+    "L_p7_03b": 0.0,
+    "E_p7_03b": 4.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03b"
+   ],
+   "snd": [
+    [
+     "paper",
+     24.045
+    ]
+   ]
+  },
+  {
+   "name": "logo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rb_logo",
+      "at": 0.1,
+      "words": [
+       {
+        "s": "Building",
+        "at": [
+         "b",
+         -0.1
+        ]
+       },
+       {
+        "s": "Progression",
+        "at": [
+         "p",
+         -0.1
+        ]
+       },
+       {
+        "s": "Motion",
+        "at": [
+         "m",
+         -0.1
+        ]
+       }
+      ],
+      "sub": "The logo, refreshed in August 2022",
+      "subAt": [
+       "l",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 29.595,
+   "dur": 8.94,
+   "cues": {
+    "l": 2.54,
+    "b": 5.93,
+    "p": 6.55,
+    "m": 7.53,
+    "L_p7_04": 0.0,
+    "E_p7_04": 8.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "swell",
+     29.595
+    ],
+    [
+     "tick",
+     35.425
+    ],
+    [
+     "tick",
+     36.045
+    ],
+    [
+     "tick",
+     37.025
+    ]
+   ]
+  },
+  {
+   "name": "back",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rb_oof",
+      "at": 0,
+      "hitAt": -4,
+      "goneAt": -3,
+      "backAt": [
+       "b",
+       -0.2
+      ],
+      "heads": [
+       {
+        "text": "July 2025",
+        "sub": "Back, in a surprise update",
+        "at": [
+         "b",
+         -0.2
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zvid",
+      "v": "dYnwWWomNIM",
+      "frm": 11.2,
+      "at": 0,
+      "out": [
+       "b",
+       -0.3
+      ],
+      "clip": "p7_back_1",
+      "len": 3.867,
+      "vw": 1920,
+      "vh": 1080
+     }
+    ],
+    "seed": 100,
+    "flat": true
+   },
+   "start": 38.535,
+   "dur": 6.57,
+   "cues": {
+    "b": 3.63,
+    "L_p7_05": 0.0,
+    "E_p7_05": 5.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "pop",
+     38.535
+    ],
+    [
+     "sub",
+     38.535
+    ],
+    [
+     "shimmer",
+     41.965
+    ]
+   ]
+  },
+  {
+   "name": "bigger",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": "world",
+      "dim": 0.78,
+      "bar": false
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 45.105,
+   "dur": 5.027,
+   "cues": {
+    "L_p7_06": 0.3,
+    "E_p7_06": 3.427
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.8,
+   "dur": 4.22,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_01.wav",
+   "text": "For years, when a character on Roblox died, it made a sound."
+  },
+  {
+   "id": "p7_02",
+   "start": 12.72,
+   "dur": 0.71,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_02.wav",
+   "text": "Oof."
+  },
+  {
+   "id": "p7_03",
+   "start": 14.33,
+   "dur": 8.915,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_03.wav",
+   "text": "On the 26th of July 2022, it was gone. Roblox said it had removed the sound because of a licensing issue, and made a replacement."
+  },
+  {
+   "id": "p7_03b",
+   "start": 24.045,
+   "dur": 4.85,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_03b.wav",
+   "text": "Kotaku's headline began with three letters. R. I. P."
+  },
+  {
+   "id": "p7_04",
+   "start": 29.595,
+   "dur": 8.24,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_04.wav",
+   "text": "That summer the logo changed too. Lighter letters, and the tilted square that Baszucki said stood for building, progression and motion."
+  },
+  {
+   "id": "p7_05",
+   "start": 38.535,
+   "dur": 5.77,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_05.wav",
+   "text": "Three years later, in July 2025, the old sound came back, in a surprise update."
+  },
+  {
+   "id": "p7_06",
+   "start": 45.405,
+   "dur": 3.127,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p7_06.wav",
+   "text": "By then, Roblox had bigger problems than a sound."
+  }
+ ],
+ "t0": 784.706
+}

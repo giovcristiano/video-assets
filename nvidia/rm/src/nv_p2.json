@@ -1,0 +1,1370 @@
+{
+ "total": 170.892,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "What do you do with one month of money left?",
+    "n": 2,
+    "title": "Thirty Days",
+    "qFirst": true
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "nv1",
+   "comp": "t",
+   "props": {
+    "seed": 32,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nv1_card",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The NV1, on a Diamond Edge 3D card \u00b7 Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "NV1",
+      "sub": "Nvidia's first chip, 1995 \u00b7 it tries to do everything at once",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "nv1",
+       -0.4
+      ],
+      "subAt": [
+       "y95",
+       -0.3
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 10.0,
+   "dur": 8.369,
+   "cues": {
+    "nv1": 2.05,
+    "y95": 4.0,
+    "every": 6.45,
+    "L_p2_01": 0.15,
+    "E_p2_01": 7.869
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "quads",
+   "comp": "t",
+   "props": {
+    "seed": 33,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nv1_die",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The NV1 chip itself \u00b7 Photo: FritzchensFritz \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "The NV1",
+      "sub": "one fatal technical choice",
+      "fit": "contain",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "b": 1.2,
+      "sat": 1.15,
+      "vig": 0.3,
+      "labAt": 0.3,
+      "subAt": [
+       "fatal",
+       -0.4
+      ],
+      "out": [
+       "four",
+       -0.75
+      ]
+     },
+     {
+      "k": "mesh3d",
+      "y": 0,
+      "items": [
+       {
+        "kind": "sphere",
+        "wire": "four",
+        "quads": true,
+        "pos": [
+         -5.2,
+         0.5,
+         0
+        ],
+        "scale": 0.8
+       },
+       {
+        "kind": "sphere",
+        "wire": "tri",
+        "pos": [
+         5.2,
+         0.5,
+         0
+        ],
+        "scale": 0.8,
+        "c": "text"
+       }
+      ],
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 836,
+      "at": [
+       "four",
+       0.3
+      ],
+      "text": "four-sided surfaces",
+      "s": 48,
+      "w": 560,
+      "align": "center",
+      "x": 270
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "four",
+       0.5
+      ],
+      "text": "the NV1",
+      "s": 34,
+      "c": "sub",
+      "w": 560,
+      "align": "center",
+      "x": 270
+     },
+     {
+      "k": "t",
+      "y": 836,
+      "at": [
+       "tri",
+       0.2
+      ],
+      "text": "triangles",
+      "s": 48,
+      "w": 560,
+      "align": "center",
+      "x": 1090
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "tri",
+       0.4
+      ],
+      "text": "everyone else",
+      "s": 34,
+      "c": "sub",
+      "w": 560,
+      "align": "center",
+      "x": 1090
+     }
+    ],
+    "flat": true
+   },
+   "start": 18.369,
+   "dur": 9.27,
+   "cues": {
+    "fatal": 1.19,
+    "four": 4.9,
+    "tri": 7.84,
+    "L_p2_02": 0.0,
+    "E_p2_02": 8.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "d3d",
+   "comp": "t",
+   "props": {
+    "seed": 34,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_nv1",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         909,
+         150,
+         125,
+         30
+        ],
+        "at": [
+         "d3d",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         20,
+         90,
+         717,
+         30
+        ],
+        "at": [
+         "only",
+         -0.4
+        ]
+       }
+      ],
+      "cap": "Nvidia's IPO prospectus, 1999",
+      "at": 0.3
+     }
+    ]
+   },
+   "start": 27.639,
+   "dur": 8.5,
+   "cues": {
+    "ms": 0.34,
+    "d3d": 3.41,
+    "tri": 4.89,
+    "only": 6.67,
+    "L_p2_03": 0.0,
+    "E_p2_03": 7.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     27.639
+    ],
+    [
+     "mark",
+     30.849
+    ],
+    [
+     "mark",
+     33.909
+    ]
+   ]
+  },
+  {
+   "name": "world",
+   "comp": "t",
+   "props": {
+    "seed": 35,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_riva",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         585,
+         36,
+         360,
+         30
+        ],
+        "at": [
+         "chip",
+         0.2
+        ]
+       }
+      ],
+      "cap": "Nvidia's IPO prospectus, 1999",
+      "at": 0.2
+     }
+    ]
+   },
+   "start": 36.139,
+   "dur": 4.88,
+   "cues": {
+    "chip": 1.75,
+    "isnt": 3.38,
+    "L_p2_04": 0.0,
+    "E_p2_04": 4.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     36.139
+    ],
+    [
+     "mark",
+     38.089
+    ]
+   ]
+  },
+  {
+   "name": "sega",
+   "comp": "t",
+   "props": {
+    "seed": 36,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "dreamcast",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Sega Dreamcast \u00b7 Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "The Sega Dreamcast",
+      "sub": "Nvidia has the contract for its graphics chip \u00b7 after about a year, Sega picks another supplier",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 0.86,
+      "labAt": [
+       "contract",
+       0.6
+      ],
+      "subAt": [
+       "year",
+       -0.3
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 41.019,
+   "dur": 10.44,
+   "cues": {
+    "sega": 3.71,
+    "contract": 1.82,
+    "year": 6.82,
+    "another": 8.77,
+    "L_p2_05": -0.0,
+    "E_p2_05": 9.84
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "irimajiri",
+   "comp": "t",
+   "props": {
+    "seed": 37,
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_irimajiri",
+      "pos": "50% 25%",
+      "pw": 440,
+      "ph": 520,
+      "name": "Shoichiro Irimajiri",
+      "role": "president of Sega",
+      "at": [
+       "pres",
+       -1.0
+      ],
+      "out": [
+       "five",
+       -0.95
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "Sega invests in Nvidia anyway",
+      "pre": "$",
+      "to": 5,
+      "unit": "M",
+      "at": [
+       "five",
+       -0.5
+      ],
+      "dur": 0.8,
+      "sub": "and would later sell the stake for [[$15M]]",
+      "subAt": [
+       "later",
+       0.5
+      ]
+     }
+    ]
+   },
+   "start": 51.459,
+   "dur": 14.96,
+   "cues": {
+    "pres": 3.5,
+    "five": 8.11,
+    "later": 11.69,
+    "fifteen": 13.02,
+    "L_p2_06": -0.0,
+    "E_p2_06": 10.65,
+    "L_p2_07": 11.15,
+    "E_p2_07": 14.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06",
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "pop",
+     53.959
+    ],
+    [
+     "roll",
+     59.069,
+     59.869
+    ],
+    [
+     "land",
+     59.869
+    ]
+   ]
+  },
+  {
+   "name": "layoffs",
+   "comp": "t",
+   "props": {
+    "seed": 38,
+    "els": [
+     {
+      "k": "zdate",
+      "text": "1996",
+      "s": 220,
+      "sub": "Huang lays off more than half the company",
+      "at": [
+       "y96",
+       -0.4
+      ],
+      "subAt": [
+       "half",
+       -0.3
+      ],
+      "out": [
+       "hundred",
+       -0.55
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 760,
+      "ls": 150,
+      "ss": 32,
+      "at": [
+       "hundred",
+       -0.4
+      ],
+      "items": [
+       {
+        "label": "100",
+        "sub": "people",
+        "at": [
+         "hundred",
+         -0.25
+        ]
+       },
+       {
+        "label": "40",
+        "sub": "people",
+        "at": [
+         "forty",
+         -0.25
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 66.419,
+   "dur": 8.59,
+   "cues": {
+    "bleed": 1.2,
+    "y96": 2.15,
+    "half": 4.21,
+    "hundred": 5.88,
+    "forty": 7.28,
+    "L_p2_08": -0.0,
+    "E_p2_08": 7.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     68.169
+    ],
+    [
+     "tick",
+     72.049
+    ],
+    [
+     "tick",
+     73.449
+    ]
+   ]
+  },
+  {
+   "name": "nine",
+   "comp": "t",
+   "props": {
+    "seed": 39,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "Nvidia, 1997: cash left for about",
+      "text": "9 [[months]]",
+      "s": 240,
+      "capAt": 0.3,
+      "at": [
+       "nine",
+       -0.4
+      ],
+      "sub": "Huang puts roughly a third of it into one last chip",
+      "subAt": [
+       "third",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 75.009,
+   "dur": 8.718,
+   "cues": {
+    "nine": 2.39,
+    "third": 5.32,
+    "last": 6.77,
+    "L_p2_09": -0.0,
+    "E_p2_09": 8.118
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     76.999
+    ]
+   ]
+  },
+  {
+   "name": "riva",
+   "comp": "t",
+   "props": {
+    "seed": 40,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "riva_card",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A RIVA 128 card (Diamond Viper V330) \u00b7 Photo: Timothy Borkowski \u00b7 CC BY-SA 3.0 \u00b7 Wikimedia Commons",
+      "label": "RIVA 128",
+      "sub": "ships in August 1997 \u00b7 by then, one month of payroll is left",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 0.86,
+      "labAt": [
+       "riva",
+       -0.3
+      ],
+      "subAt": [
+       "aug",
+       -0.3
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 83.727,
+   "dur": 9.837,
+   "cues": {
+    "riva": 0.59,
+    "aug": 2.92,
+    "month": 7.49,
+    "L_p2_10": 0.0,
+    "E_p2_10": 9.237
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "million",
+   "comp": "t",
+   "props": {
+    "seed": 41,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "units sold: about",
+      "to": 1,
+      "unit": "M",
+      "capAt": 0.15,
+      "at": [
+       "mil",
+       -0.4
+      ],
+      "dur": 0.5,
+      "sub": "in four months",
+      "subAt": [
+       "four",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 93.564,
+   "dur": 3.53,
+   "cues": {
+    "mil": 0.67,
+    "four": 1.83,
+    "L_p2_11": 0.0,
+    "E_p2_11": 2.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "roll",
+     93.834,
+     94.334
+    ],
+    [
+     "land",
+     94.334
+    ]
+   ]
+  },
+  {
+   "name": "motto",
+   "comp": "t",
+   "props": {
+    "seed": 42,
+    "els": [
+     {
+      "k": "zyears",
+      "y": 540,
+      "at": [
+       "decades",
+       -0.3
+      ],
+      "d": 5.0,
+      "s": 380,
+      "sfx": [
+       [
+        "ticks",
+        [
+         "decades",
+         -0.3
+        ],
+        14,
+        0.3
+       ]
+      ],
+      "from": 1997,
+      "to": 2025,
+      "x": 415
+     },
+     {
+      "k": "zwords",
+      "top": "the company survives \u00b7 for the next three decades Huang repeats one line",
+      "text": "\u201cOur company is [[thirty days]] from going out of business.\u201d",
+      "s": 84,
+      "w": 1320,
+      "at": [
+       "survives",
+       -0.2
+      ],
+      "textAt": [
+       "line",
+       -0.3
+      ],
+      "by": "Jensen Huang",
+      "byAt": [
+       "line",
+       2.6
+      ],
+      "dy": -170
+     }
+    ]
+   },
+   "start": 97.094,
+   "dur": 13.74,
+   "cues": {
+    "survives": 0.65,
+    "decades": 5.76,
+    "line": 9.27,
+    "L_p2_12": 0.0,
+    "E_p2_12": 4.59,
+    "L_p2_13": 5.19,
+    "E_p2_13": 12.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12",
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "ticks",
+     102.554,
+     14,
+     0.3
+    ]
+   ]
+  },
+  {
+   "name": "ipo",
+   "comp": "t",
+   "props": {
+    "seed": 43,
+    "els": [
+     {
+      "k": "zdate",
+      "text": "January [[22]] 1999",
+      "sub": "Nvidia goes public",
+      "at": [
+       "jan",
+       -0.2
+      ],
+      "subAt": [
+       "public",
+       -0.4
+      ]
+     }
+    ]
+   },
+   "start": 110.834,
+   "dur": 5.11,
+   "cues": {
+    "jan": 0.34,
+    "public": 3.51,
+    "L_p2_14": 0.0,
+    "E_p2_14": 4.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     110.974
+    ]
+   ]
+  },
+  {
+   "name": "gpu",
+   "comp": "t",
+   "props": {
+    "seed": 44,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gf256",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A GeForce 256 card \u00b7 Photo: Hyins \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "GeForce 256",
+      "sub": "1999",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "b": 0.86,
+      "labAt": [
+       "gf",
+       -0.3
+      ],
+      "out": [
+       "term",
+       0.5
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "pr_gf256",
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         156,
+         245,
+         436,
+         25
+        ],
+        "at": [
+         "gpu",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         375,
+         13,
+         642,
+         45
+        ],
+        "at": [
+         "unit",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Nvidia press release, 31 August 1999",
+      "at": [
+       "term",
+       0.6
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 115.944,
+   "dur": 10.66,
+   "cues": {
+    "gf": 1.64,
+    "term": 4.21,
+    "gpu": 6.44,
+    "unit": 8.23,
+    "L_p2_15": 0.0,
+    "E_p2_15": 9.96
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     120.454
+    ],
+    [
+     "mark",
+     122.184
+    ],
+    [
+     "mark",
+     123.974
+    ]
+   ]
+  },
+  {
+   "name": "xbox",
+   "comp": "t",
+   "props": {
+    "seed": 45,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "xbox",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The first Xbox \u00b7 Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "The first Xbox",
+      "sub": "Microsoft picks Nvidia for its graphics hardware",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "xbox",
+       -0.5
+      ],
+      "subAt": [
+       "xbox",
+       -0.1
+      ],
+      "out": [
+       "two",
+       -0.85
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the deal comes with an advance of",
+      "pre": "$",
+      "to": 200,
+      "unit": "M",
+      "at": [
+       "two",
+       -0.45
+      ],
+      "dur": 0.9
+     }
+    ],
+    "flat": true
+   },
+   "start": 126.604,
+   "dur": 9.28,
+   "cues": {
+    "picks": 0.69,
+    "xbox": 4.33,
+    "two": 6.31,
+    "L_p2_16": 0.0,
+    "E_p2_16": 8.68
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_16"
+   ],
+   "snd": [
+    [
+     "roll",
+     132.464,
+     133.364
+    ],
+    [
+     "land",
+     133.364
+    ]
+   ]
+  },
+  {
+   "name": "dfx",
+   "comp": "t",
+   "props": {
+    "seed": 46,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "voodoo",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A 3dfx Voodoo 5 card \u00b7 Photo: Austriacus \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "3dfx",
+      "sub": "December 2000: Nvidia agrees to buy the assets of its old rival",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "dfx",
+       -0.7
+      ],
+      "subAt": [
+       "dfx",
+       -0.3
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 135.884,
+   "dur": 5.645,
+   "cues": {
+    "dec": 0.17,
+    "buy": 2.02,
+    "dfx": 3.92,
+    "L_p2_17": 0.0,
+    "E_p2_17": 5.145
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "enron",
+   "comp": "t",
+   "props": {
+    "seed": 47,
+    "els": [
+     {
+      "k": "zlist",
+      "title": "the S&P 500, 2001",
+      "w": 1100,
+      "s": 68,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "Nvidia",
+        "note": "joins",
+        "at": [
+         "joins",
+         -0.2
+        ]
+       },
+       {
+        "text": "Enron",
+        "note": "is replaced",
+        "at": [
+         "enron",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 141.529,
+   "dur": 7.84,
+   "cues": {
+    "y01": 0.3,
+    "joins": 1.85,
+    "rep": 4.62,
+    "enron": 5.75,
+    "L_p2_18": 0.0,
+    "E_p2_18": 7.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_18"
+   ],
+   "snd": [
+    [
+     "tick",
+     143.179
+    ],
+    [
+     "tick",
+     147.079
+    ]
+   ]
+  },
+  {
+   "name": "recap",
+   "comp": "t",
+   "props": {
+    "seed": 48,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ps3",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "PlayStation 3 \u00b7 Photo: Evan-Amos \u00b7 public domain \u00b7 Wikimedia Commons",
+      "label": "PlayStation 3",
+      "sub": "2004: Sony brings Nvidia in for the graphics chip",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "ps",
+       -0.7
+      ],
+      "subAt": [
+       "ps",
+       -0.3
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 149.369,
+   "dur": 6.3,
+   "cues": {
+    "sony": 1.3,
+    "ps": 4.41,
+    "L_p2_19": 0.0,
+    "E_p2_19": 5.6
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_19"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ati",
+   "comp": "t",
+   "props": {
+    "seed": 49,
+    "els": [
+     {
+      "k": "wafer",
+      "y": 190,
+      "size": 700,
+      "n": 70,
+      "at": -3,
+      "killAt": "two",
+      "keep": [
+       0,
+       1
+      ],
+      "x": 190
+     },
+     {
+      "k": "t",
+      "y": 300,
+      "at": 0.3,
+      "text": "of about seventy startups",
+      "s": 38,
+      "c": "sub",
+      "x": 1020
+     },
+     {
+      "k": "t",
+      "y": 356,
+      "at": [
+       "two",
+       -0.3
+      ],
+      "text": "two are left standing",
+      "s": 62,
+      "x": 1020
+     },
+     {
+      "k": "t",
+      "y": 510,
+      "at": [
+       "nv",
+       -0.25
+      ],
+      "text": "Nvidia",
+      "s": 104,
+      "wt": 750,
+      "c": "green",
+      "x": 1020
+     },
+     {
+      "k": "t",
+      "y": 640,
+      "at": [
+       "ati",
+       -0.25
+      ],
+      "text": "ATI",
+      "s": 104,
+      "wt": 750,
+      "x": 1020
+     }
+    ]
+   },
+   "start": 155.669,
+   "dur": 8.69,
+   "cues": {
+    "seventy": 0.26,
+    "two": 3.62,
+    "nv": 5.38,
+    "ati": 7.1,
+    "L_p2_20": 0.0,
+    "E_p2_20": 7.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_20"
+   ],
+   "snd": [
+    [
+     "power",
+     159.289
+    ]
+   ]
+  },
+  {
+   "name": "bigger",
+   "comp": "t",
+   "props": {
+    "seed": 50,
+    "els": [
+     {
+      "k": "zwords",
+      "top": "the graphics war: won",
+      "text": "What else can a GPU do?",
+      "s": 96,
+      "at": [
+       "won",
+       -0.3
+      ],
+      "textAt": [
+       "bigger",
+       -0.4
+      ]
+     }
+    ]
+   },
+   "start": 164.359,
+   "dur": 6.233,
+   "cues": {
+    "won": 0.91,
+    "bigger": 3.94,
+    "L_p2_21": 0.0,
+    "E_p2_21": 4.633
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_21"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 10.15,
+   "dur": 7.719,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_01.wav",
+   "text": "Nvidia's first chip is called the N-V-One. It comes out in 1995, and it tries to do everything at once."
+  },
+  {
+   "id": "p2_02",
+   "start": 18.369,
+   "dur": 8.77,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_02.wav",
+   "text": "It also makes one fatal technical choice. It builds 3D shapes out of four-sided surfaces. Everyone else is using triangles."
+  },
+  {
+   "id": "p2_03",
+   "start": 27.639,
+   "dur": 7.9,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_03.wav",
+   "text": "Then Microsoft releases its graphics standard for Windows, Direct3D. It supports triangles. Only triangles."
+  },
+  {
+   "id": "p2_04",
+   "start": 36.139,
+   "dur": 4.28,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_04.wav",
+   "text": "Overnight, the N-V-One is a chip built for a world that isn't coming."
+  },
+  {
+   "id": "p2_05",
+   "start": 41.019,
+   "dur": 9.84,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_05.wav",
+   "text": "It gets worse. Nvidia has a contract to build the graphics chip for Sega's next console, the Dreamcast. After about a year of work, Sega picks another supplier."
+  },
+  {
+   "id": "p2_06",
+   "start": 51.459,
+   "dur": 10.65,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_06.wav",
+   "text": "And then something happens that may well have saved the company. Sega's president, Shoichiro Irimajiri, persuades his own management to invest five million dollars in Nvidia anyway."
+  },
+  {
+   "id": "p2_07",
+   "start": 62.609,
+   "dur": 3.11,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Sega would later sell that stake for fifteen million."
+  },
+  {
+   "id": "p2_08",
+   "start": 66.419,
+   "dur": 7.89,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_08.wav",
+   "text": "It isn't enough to stop the bleeding. In 1996, Huang lays off more than half the company. A hundred people become forty."
+  },
+  {
+   "id": "p2_09",
+   "start": 75.009,
+   "dur": 8.118,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_09.wav",
+   "text": "By 1997, Nvidia has about nine months of cash left. Huang takes roughly a third of it and puts it into one last chip."
+  },
+  {
+   "id": "p2_10",
+   "start": 83.727,
+   "dur": 9.237,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_10.wav",
+   "text": "It's called the Riva one twenty-eight. It ships in August 1997. By then, Nvidia has enough money left for one more month of payroll."
+  },
+  {
+   "id": "p2_11",
+   "start": 93.564,
+   "dur": 2.83,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_11.wav",
+   "text": "It sells about a million units in four months."
+  },
+  {
+   "id": "p2_12",
+   "start": 97.094,
+   "dur": 4.59,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_12.wav",
+   "text": "The company survives. But Huang never lets it forget how close it came."
+  },
+  {
+   "id": "p2_13",
+   "start": 102.284,
+   "dur": 7.55,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p2_13.wav",
+   "text": "For the next three decades, he keeps repeating the same line. Our company is thirty days from going out of business."
+  },
+  {
+   "id": "p2_14",
+   "start": 110.834,
+   "dur": 4.51,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_14.wav",
+   "text": "On January 22nd, 1999, Nvidia goes public."
+  },
+  {
+   "id": "p2_15",
+   "start": 115.944,
+   "dur": 9.96,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_15.wav",
+   "text": "Later that year it releases the G-Force two fifty-six, and sells it with a term it wants the world to learn. The G-P-U. The graphics processing unit."
+  },
+  {
+   "id": "p2_16",
+   "start": 126.604,
+   "dur": 8.68,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_16.wav",
+   "text": "Microsoft picks Nvidia to build the graphics hardware for its first console, the Xbox. The deal comes with a two hundred million dollar advance."
+  },
+  {
+   "id": "p2_17",
+   "start": 135.884,
+   "dur": 5.145,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_17.wav",
+   "text": "In December 2000, it agrees to buy the assets of its old rival, three-D-F-X."
+  },
+  {
+   "id": "p2_18",
+   "start": 141.529,
+   "dur": 7.04,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p2_18.wav",
+   "text": "In 2001, Nvidia joins the S and P 500. The company it replaces... is Enron."
+  },
+  {
+   "id": "p2_19",
+   "start": 149.369,
+   "dur": 5.6,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_19.wav",
+   "text": "In 2004, Sony brings Nvidia in to help design the graphics chip for the PlayStation 3."
+  },
+  {
+   "id": "p2_20",
+   "start": 155.669,
+   "dur": 7.99,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_20.wav",
+   "text": "Of the seventy or so startups that set out to build graphics chips, two are left standing. Nvidia, and a company called A-T-I."
+  },
+  {
+   "id": "p2_21",
+   "start": 164.359,
+   "dur": 4.633,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p2_21.wav",
+   "text": "Nvidia has won the graphics war. So Huang goes looking for a bigger one."
+  }
+ ]
+}

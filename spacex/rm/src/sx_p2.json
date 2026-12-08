@@ -1,0 +1,1261 @@
+{
+ "total": 132.993,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "How many failures can one company afford?",
+    "n": 2,
+    "title": "The Island",
+    "photo": "taongi",
+    "cap": "A Marshall Islands atoll from the Space Station (Taongi, 2022) \u00b7 Photo: NASA/Samantha Cristoforetti",
+    "pos": "50% 50%",
+    "b": 0.7
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "omelek",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 29,
+    "map": {
+     "keys": [
+      [
+       0,
+       1285,
+       447,
+       4.2
+      ],
+      [
+       4.6,
+       1120,
+       510,
+       2.3
+      ],
+      [
+       8.4,
+       990,
+       560,
+       3.1
+      ],
+      [
+       13,
+       915,
+       585,
+       6
+      ]
+     ],
+     "hl": {
+      "Marshall Is.": "kw"
+     },
+     "pins": [
+      {
+       "p": "la",
+       "at": 0.3,
+       "label": "Los Angeles",
+       "sub": "where the rocket is built",
+       "side": "left"
+      },
+      {
+       "p": "hawaii",
+       "at": [
+        "haw",
+        -0.3
+       ],
+       "label": "Hawaii",
+       "dy": -70
+      },
+      {
+       "p": "omelek",
+       "at": [
+        "om",
+        -0.2
+       ],
+       "label": "Omelek",
+       "sub": "Kwajalein Atoll, Marshall Islands",
+       "side": "left",
+       "dy": 40
+      }
+     ],
+     "routes": [
+      {
+       "a": "la",
+       "b": "omelek",
+       "at": [
+        "cal",
+        0.6
+       ],
+       "d": 5.5,
+       "lift": 0.1,
+       "head": true
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 9.6,
+   "dur": 13.03,
+   "cues": {
+    "cal": 4.07,
+    "om": 5.8,
+    "kw": 7.96,
+    "haw": 11.84,
+    "L_p2_01": 0.0,
+    "E_p2_01": 4.99,
+    "L_p2_02": 5.29,
+    "E_p2_02": 12.53
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.9
+    ],
+    [
+     "ui",
+     21.14
+    ],
+    [
+     "ui",
+     15.2
+    ],
+    [
+     "whoosh1",
+     14.27
+    ]
+   ]
+  },
+  {
+   "name": "boat",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "koe_boat",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         110,
+         147,
+         351,
+         37
+        ],
+        "at": [
+         "boat",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "NASA oral history, 15 January 2013",
+      "at": 0.2
+     }
+    ],
+    "seed": 30
+   },
+   "start": 22.63,
+   "dur": 8.45,
+   "cues": {
+    "army": 0.74,
+    "live": 2.95,
+    "boat": 5.15,
+    "weeks": 6.68,
+    "L_p2_03": -0.0,
+    "E_p2_03": 5.91,
+    "L_p2_04": 6.21,
+    "E_p2_04": 8.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03",
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     22.63
+    ],
+    [
+     "mark",
+     27.58
+    ]
+   ]
+  },
+  {
+   "name": "late",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "more than",
+      "text": "2 [[years]]",
+      "s": 250,
+      "at": [
+       "two",
+       -0.35
+      ],
+      "sub": "behind Musk's own schedule",
+      "subAt": [
+       "sched",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 31
+   },
+   "start": 31.08,
+   "dur": 4.76,
+   "cues": {
+    "two": 1.83,
+    "sched": 3.72,
+    "L_p2_05": -0.0,
+    "E_p2_05": 4.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.56
+    ]
+   ]
+  },
+  {
+   "name": "flight1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Falcon 1, flight one",
+      "text": "March [[24]] 2006",
+      "at": 0.15,
+      "out": [
+       "f1",
+       0.5
+      ]
+     },
+     {
+      "k": "profile",
+      "y": 200,
+      "w": 900,
+      "h": 640,
+      "pts": [
+       [
+        0.34,
+        0.0
+       ],
+       [
+        0.36,
+        0.3
+       ],
+       [
+        0.44,
+        0.58
+       ],
+       [
+        0.6,
+        0.8
+       ],
+       [
+        0.9,
+        0.95
+       ]
+      ],
+      "go": [
+       [
+        "f1",
+        0.9
+       ],
+       [
+        "fire",
+        1.5
+       ]
+      ],
+      "fail": {
+       "u": 0.42,
+       "at": [
+        "fire",
+        0.3
+       ]
+      },
+      "veh": "falcon1",
+      "vh": 150,
+      "tfail": null,
+      "clockAt": null,
+      "ev": [
+       {
+        "u": 0.0,
+        "at": [
+         "f1",
+         0.9
+        ],
+        "label": "Omelek",
+        "side": "below"
+       },
+       {
+        "u": 0.42,
+        "at": [
+         "fire",
+         0.3
+        ],
+        "label": "Fire above the engine",
+        "sub": "about 25 seconds after liftoff",
+        "c": "red",
+        "side": "left",
+        "dy": -78
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.4,
+         0.46
+        ],
+        [
+         0.47,
+         0.3
+        ],
+        [
+         0.38,
+         0.0
+        ]
+       ],
+       "at": [
+        "falls",
+        -0.1
+       ],
+       "d": 1.6,
+       "c": "#ff5b4d"
+      },
+      "x": 420,
+      "out": [
+       "falls",
+       1.5
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_f1a",
+      "w": 1380,
+      "hl": [],
+      "cap": "Space.com, March 2006",
+      "at": [
+       "falls",
+       1.7
+      ]
+     }
+    ],
+    "seed": 32,
+    "fit": [
+     1.2,
+     170,
+     10,
+     960,
+     540
+    ]
+   },
+   "start": 35.84,
+   "dur": 13.03,
+   "cues": {
+    "date": 0.03,
+    "f1": 2.63,
+    "sec": 4.17,
+    "fire": 6.22,
+    "leak": 8.44,
+    "falls": 10.1,
+    "L_p2_06": 0.0,
+    "E_p2_06": 3.56,
+    "L_p2_07": 3.86,
+    "E_p2_07": 9.32,
+    "L_p2_08": 9.62,
+    "E_p2_08": 12.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06",
+    "p2_07",
+    "p2_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.99
+    ],
+    [
+     "whoosh1",
+     39.37
+    ],
+    [
+     "ui",
+     39.37
+    ],
+    [
+     "ui",
+     42.36
+    ],
+    [
+     "thud",
+     42.36
+    ],
+    [
+     "paper",
+     47.34
+    ]
+   ]
+  },
+  {
+   "name": "heart",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "koe_heart",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         817,
+         189,
+         210,
+         37
+        ],
+        "at": [
+         "heart",
+         -0.25
+        ]
+       }
+      ],
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
+      "at": 0.15
+     }
+    ],
+    "seed": 33
+   },
+   "start": 48.87,
+   "dur": 3.93,
+   "cues": {
+    "word": 0.71,
+    "heart": 2.56,
+    "L_p2_09": -0.0,
+    "E_p2_09": 3.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.87
+    ],
+    [
+     "mark",
+     51.18
+    ]
+   ]
+  },
+  {
+   "name": "flight2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "limb_sunrise",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "An orbital sunrise from the Space Station, 2020 \u00b7 Photo: NASA",
+      "label": "Falcon 1, flight two",
+      "sub": "March 2007 \u00b7 180 miles up, short of orbit",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "climbs",
+       -0.3
+      ],
+      "out": [
+       "shut",
+       0.7
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_f2",
+      "w": 1380,
+      "hl": [],
+      "cap": "Space.com, March 2007",
+      "at": [
+       "shut",
+       0.8
+      ]
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 52.8,
+   "dur": 9.615,
+   "cues": {
+    "year": 0.03,
+    "climbs": 2.78,
+    "shut": 6.08,
+    "miles": 7.39,
+    "L_p2_10": -0.0,
+    "E_p2_10": 9.115
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.38
+    ]
+   ]
+  },
+  {
+   "name": "sight",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "koe_sight",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         1040,
+         189,
+         402,
+         37
+        ],
+        "at": [
+         "sight",
+         -0.25
+        ]
+       }
+      ],
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
+      "at": 0.15
+     }
+    ],
+    "seed": 35
+   },
+   "start": 62.415,
+   "dur": 5.09,
+   "cues": {
+    "verdict": 0.21,
+    "orbit": 1.59,
+    "sight": 3.62,
+    "L_p2_11": -0.0,
+    "E_p2_11": 4.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     62.415
+    ],
+    [
+     "mark",
+     65.785
+    ]
+   ]
+  },
+  {
+   "name": "y2008",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2008",
+      "s": 260,
+      "at": [
+       "y",
+       -0.35
+      ]
+     }
+    ],
+    "seed": 36
+   },
+   "start": 67.505,
+   "dur": 2.52,
+   "cues": {
+    "y": 0.95,
+    "L_p2_12": 0.3,
+    "E_p2_12": 2.02
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     68.105
+    ]
+   ]
+  },
+  {
+   "name": "tesla",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "Tesla, his other company, is burning about",
+      "pre": "$",
+      "to": 4,
+      "unit": "M",
+      "dur": 0.8,
+      "at": [
+       "burn",
+       -0.2
+      ],
+      "sub": "a month \u00b7 with a global financial crisis on its way",
+      "subAt": [
+       "crisis",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 37
+   },
+   "start": 70.025,
+   "dur": 7.78,
+   "cues": {
+    "tesla": 1.2,
+    "burn": 2.67,
+    "crisis": 5.41,
+    "L_p2_13": 0.0,
+    "E_p2_13": 7.38
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "roll",
+     72.495,
+     73.295
+    ],
+    [
+     "land",
+     73.295
+    ]
+   ]
+  },
+  {
+   "name": "worst",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "cbs_head",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         1046,
+         56,
+         118,
+         82
+        ],
+        "at": [
+         "worst",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         56,
+         136,
+         600,
+         82
+        ],
+        "at": [
+         "worst",
+         0.08
+        ]
+       }
+      ],
+      "cap": "CBS News, 60 Minutes, 30 March 2014",
+      "at": 0.15
+     }
+    ],
+    "seed": 38
+   },
+   "start": 77.805,
+   "dur": 3.52,
+   "cues": {
+    "call": 0.29,
+    "worst": 1.22,
+    "L_p2_14": 0.0,
+    "E_p2_14": 2.92
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     77.805
+    ],
+    [
+     "mark",
+     78.825
+    ],
+    [
+     "mark",
+     79.105
+    ]
+   ]
+  },
+  {
+   "name": "flight3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Falcon 1, flight three",
+      "text": "August [[2]] 2008",
+      "at": 0.15,
+      "out": [
+       "job",
+       -0.45
+      ]
+     },
+     {
+      "k": "staging",
+      "y": 110,
+      "h": 820,
+      "at": [
+       "job",
+       -0.4
+      ],
+      "sepAt": [
+       "letgo",
+       0
+      ],
+      "hitAt": [
+       "hits",
+       0.25
+      ],
+      "x": 800
+     }
+    ],
+    "seed": 39,
+    "fit": [
+     1.12,
+     0,
+     0,
+     960,
+     540
+    ]
+   },
+   "start": 81.325,
+   "dur": 13.46,
+   "cues": {
+    "date": 0.03,
+    "f3": 2.17,
+    "job": 4.2,
+    "cut": 5.7,
+    "letgo": 7.49,
+    "drift": 10.38,
+    "hits": 11.76,
+    "L_p2_15": 0.0,
+    "E_p2_15": 3.1,
+    "L_p2_16": 3.4,
+    "E_p2_16": 8.56,
+    "L_p2_17": 8.86,
+    "E_p2_17": 12.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_15",
+    "p2_16",
+    "p2_17"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.475
+    ],
+    [
+     "ui",
+     85.125
+    ],
+    [
+     "lock",
+     88.815
+    ],
+    [
+     "thud",
+     93.335
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "sp_f3",
+      "w": 1380,
+      "hl": [],
+      "cap": "Space.com, August 2008",
+      "at": 0.1
+     }
+    ],
+    "seed": 40
+   },
+   "start": 94.785,
+   "dur": 3.21,
+   "cues": {
+    "r": 0.03,
+    "f": 1.29,
+    "L_p2_18": -0.0,
+    "E_p2_18": 2.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     94.785
+    ]
+   ]
+  },
+  {
+   "name": "memo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ut_never",
+      "w": 1400,
+      "hl": [],
+      "cap": "Universe Today, 3 August 2008",
+      "out": [
+       "never",
+       -0.9
+      ],
+      "at": 0.2
+     },
+     {
+      "k": "zshot",
+      "src": "ut_never_q",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         1446,
+         125,
+         75,
+         42
+        ],
+        "at": [
+         "never",
+         -0.15
+        ]
+       },
+       {
+        "b": [
+         56,
+         186,
+         536,
+         42
+        ],
+        "at": [
+         "never",
+         0.13
+        ]
+       }
+      ],
+      "crop": 250,
+      "cap": "Universe Today, 3 August 2008",
+      "at": [
+       "never",
+       -0.75
+      ]
+     }
+    ],
+    "seed": 41
+   },
+   "start": 97.995,
+   "dur": 12.52,
+   "cues": {
+    "hours": 0.03,
+    "four": 3.09,
+    "five": 5.91,
+    "never": 9.2,
+    "mean": 10.55,
+    "L_p2_19": -0.0,
+    "E_p2_19": 2.76,
+    "L_p2_20": 3.06,
+    "E_p2_20": 11.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_19",
+    "p2_20"
+   ],
+   "snd": [
+    [
+     "paper",
+     97.995
+    ],
+    [
+     "paper",
+     106.145
+    ],
+    [
+     "mark",
+     107.045
+    ],
+    [
+     "mark",
+     107.325
+    ]
+   ]
+  },
+  {
+   "name": "money",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "from the same message to the company",
+      "text": "\u201crecently accepted a [[significant investment]]\u201d",
+      "s": 80,
+      "at": 0.3,
+      "textAt": [
+       "inv",
+       -0.5
+      ],
+      "by": "Elon Musk, statement to SpaceX staff, 2 August 2008",
+      "byAt": [
+       "inv",
+       0.6
+      ],
+      "out": [
+       "luke",
+       -0.55
+      ]
+     },
+     {
+      "k": "zwho",
+      "name": "Luke Nosek",
+      "role": "co-founder of Founders Fund \u00b7 an old colleague from PayPal",
+      "quote": "joins the board, [[July 2008]]",
+      "qs": 44,
+      "at": [
+       "luke",
+       -0.4
+      ],
+      "quoteAt": [
+       "board",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 42
+   },
+   "start": 110.515,
+   "dur": 13.74,
+   "cues": {
+    "pub": 0.09,
+    "inv": 4.1,
+    "luke": 6.86,
+    "ff": 9.04,
+    "pp": 11.55,
+    "board": 12.26,
+    "L_p2_21": -0.0,
+    "E_p2_21": 2.74,
+    "L_p2_22": 3.04,
+    "E_p2_22": 13.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_21",
+    "p2_22"
+   ],
+   "snd": [
+    [
+     "pop",
+     116.975
+    ]
+   ]
+  },
+  {
+   "name": "kaput2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "cbs_kaput",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         612,
+         120,
+         653,
+         52
+        ],
+        "at": [
+         "three",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         56,
+         180,
+         602,
+         52
+        ],
+        "at": [
+         "kaput",
+         -0.5
+        ]
+       }
+      ],
+      "cap": "CBS News, 60 Minutes, 2014",
+      "at": 0.2
+     }
+    ],
+    "seed": 43
+   },
+   "start": 124.255,
+   "dur": 8.438,
+   "cues": {
+    "diff": 1.3,
+    "three": 2.09,
+    "fourth": 4.1,
+    "kaput": 6.49,
+    "L_p2_23": -0.0,
+    "E_p2_23": 7.138
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_23"
+   ],
+   "snd": [
+    [
+     "paper",
+     124.255
+    ],
+    [
+     "mark",
+     126.145
+    ],
+    [
+     "mark",
+     130.245
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.6,
+   "dur": 4.99,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_01.wav",
+   "text": "When Falcon One is finally ready, its launch pad is nowhere near California."
+  },
+  {
+   "id": "p2_02",
+   "start": 14.89,
+   "dur": 7.24,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_02.wav",
+   "text": "It's on Omelek, a speck of an island in the Kwajalin Atoll... two and a half thousand miles southwest of Hawaii."
+  },
+  {
+   "id": "p2_03",
+   "start": 22.63,
+   "dur": 5.91,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_03.wav",
+   "text": "It's a U.S. Army missile range. The engineers live on the main island, and commute to the rocket by boat."
+  },
+  {
+   "id": "p2_04",
+   "start": 28.84,
+   "dur": 1.79,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_04.wav",
+   "text": "They stay for weeks at a time."
+  },
+  {
+   "id": "p2_05",
+   "start": 31.08,
+   "dur": 4.36,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_05.wav",
+   "text": "By now, Falcon One is more than two years behind Musk's schedule."
+  },
+  {
+   "id": "p2_06",
+   "start": 35.84,
+   "dur": 3.56,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_06.wav",
+   "text": "March 24th, 2006. Flight one."
+  },
+  {
+   "id": "p2_07",
+   "start": 39.7,
+   "dur": 5.46,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_07.wav",
+   "text": "About twenty-five seconds after liftoff, a fire breaks out above the engine. A fuel leak."
+  },
+  {
+   "id": "p2_08",
+   "start": 45.46,
+   "dur": 2.81,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_08.wav",
+   "text": "The rocket falls back onto the island it launched from."
+  },
+  {
+   "id": "p2_09",
+   "start": 48.87,
+   "dur": 3.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_09.wav",
+   "text": "Koenigsmann's word for it, years later: heartbreaking."
+  },
+  {
+   "id": "p2_10",
+   "start": 52.8,
+   "dur": 9.115,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_10.wav",
+   "text": "A year on, flight two goes much better. It climbs out of the atmosphere. Then the second-stage engine shuts down early, a hundred and eighty miles up."
+  },
+  {
+   "id": "p2_11",
+   "start": 62.415,
+   "dur": 4.59,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_11.wav",
+   "text": "His verdict on that one: it didn't make orbit... but at least it flew out of sight."
+  },
+  {
+   "id": "p2_12",
+   "start": 67.805,
+   "dur": 1.72,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_12.wav",
+   "text": "Then comes 2008."
+  },
+  {
+   "id": "p2_13",
+   "start": 70.025,
+   "dur": 7.38,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_13.wav",
+   "text": "Musk's other company, Tesla, is burning about four million dollars a month. And a global financial crisis is on its way."
+  },
+  {
+   "id": "p2_14",
+   "start": 77.805,
+   "dur": 2.92,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_14.wav",
+   "text": "He will later call it the worst year of his life."
+  },
+  {
+   "id": "p2_15",
+   "start": 81.325,
+   "dur": 3.1,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_15.wav",
+   "text": "August 2nd, 2008. Flight three."
+  },
+  {
+   "id": "p2_16",
+   "start": 84.725,
+   "dur": 5.16,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_16.wav",
+   "text": "The first stage does its job. The engine shuts down. The two stages let go of each other."
+  },
+  {
+   "id": "p2_17",
+   "start": 90.185,
+   "dur": 3.9,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_17.wav",
+   "text": "And then the first stage drifts back up... and hits the second."
+  },
+  {
+   "id": "p2_18",
+   "start": 94.785,
+   "dur": 2.51,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_18.wav",
+   "text": "Three rockets. Three failures."
+  },
+  {
+   "id": "p2_19",
+   "start": 97.995,
+   "dur": 2.76,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_19.wav",
+   "text": "Within hours, Musk writes to the whole company."
+  },
+  {
+   "id": "p2_20",
+   "start": 101.055,
+   "dur": 8.76,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_20.wav",
+   "text": "Flight four, he says, is almost ready. Flight five is right behind it. And then: I will never give up... and I mean never."
+  },
+  {
+   "id": "p2_21",
+   "start": 110.515,
+   "dur": 2.74,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_21.wav",
+   "text": "In public, the message is that the money is there."
+  },
+  {
+   "id": "p2_22",
+   "start": 113.555,
+   "dur": 10.2,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_22.wav",
+   "text": "His statement mentions a significant new investment. That summer Luke Nosek, a co-founder of the firm Founders Fund and an old colleague of Musk's from PayPal, joins the board."
+  },
+  {
+   "id": "p2_23",
+   "start": 124.255,
+   "dur": 7.138,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p2_23.wav",
+   "text": "Years later, he puts it differently. Three strikes was bad enough. A fourth, he says, would have been... kaput."
+  }
+ ],
+ "t0": 216.415
+}

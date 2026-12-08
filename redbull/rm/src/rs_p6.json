@@ -1,0 +1,3378 @@
+{
+ "total": 263.132,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Teams",
+    "q": "Why does a drink own [[racing teams]]?",
+    "photo": "rb_rb19",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "a Red Bull Formula One car, 2023 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swap",
+      "at": 3.77,
+      "no": [
+       {
+        "text": "sponsor sport",
+        "at": [
+         "p",
+         -0.5
+        ]
+       }
+      ],
+      "yes": {
+       "text": "buy it",
+       "at": [
+        "b",
+        -0.4
+       ]
+      },
+      "s": 120
+     }
+    ],
+    "seed": 216,
+    "bg": [
+     {
+      "src": "rb_flugtag",
+      "cap": "Red Bull Flugtag, Moscow, 2011 \u00b7 A.Savin \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 3.47,
+      "out": 5.27
+     },
+     {
+      "src": "rb_airrace",
+      "cap": "Red Bull Air Race, Chiba, 2015 \u00b7 Morio \u00b7 CC BY-SA 4.0",
+      "b": 0.13,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.97,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 9.0,
+   "dur": 7.43,
+   "cues": {
+    "s": 1.37,
+    "p": 4.67,
+    "b": 6.23,
+    "L_p5_01": 0.0,
+    "E_p5_01": 3.47,
+    "L_p5_02": 3.97,
+    "E_p5_02": 7.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     13.17
+    ],
+    [
+     "tick",
+     14.83
+    ]
+   ]
+  },
+  {
+   "name": "n6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Gerhard Berger",
+      "at": 3.07,
+      "s": 110,
+      "top": "its first sporting ambassador",
+      "by": "an Austrian racing driver",
+      "out": 6.13
+     },
+     {
+      "k": "plines",
+      "src": "rb_sauber",
+      "at": 6.58,
+      "lines": [
+       {
+        "text": "most of the Sauber team, for a time",
+        "at": [
+         "s",
+         -0.9
+        ],
+        "s": 62
+       },
+       {
+        "text": "then sold",
+        "at": [
+         "o",
+         -0.3
+        ],
+        "s": 62,
+        "tone": "text"
+       }
+      ],
+      "credit": "a Sauber C14, 1995 \u00b7 Andrew-44-19 \u00b7 CC BY 4.0",
+      "over": "Formula One \u00b7 60%, according to Motor Sport Magazine, 2026"
+     }
+    ],
+    "seed": 217,
+    "bg": {
+     "src": "rb_sauber",
+     "cap": "a Sauber C14, 1995 \u00b7 Andrew-44-19 \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 2.77
+    }
+   },
+   "start": 16.43,
+   "dur": 10.68,
+   "cues": {
+    "a": 0.99,
+    "b": 4.07,
+    "s": 8.28,
+    "o": 9.7,
+    "L_x6_01": 0.0,
+    "E_x6_01": 4.72,
+    "L_x6_02": 5.22,
+    "E_x6_02": 10.28
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_01",
+    "x6_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.01
+    ],
+    [
+     "tick",
+     23.81
+    ],
+    [
+     "tick",
+     25.83
+    ]
+   ]
+  },
+  {
+   "name": "p5b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "graph",
+      "at": 0.67,
+      "nodes": [
+       {
+        "id": "f",
+        "label": "Ford",
+        "x": 520,
+        "y": 500,
+        "at": [
+         "f",
+         -0.6
+        ],
+        "logo": "ford",
+        "sub": "seller"
+       },
+       {
+        "id": "j",
+        "label": "Jaguar Racing",
+        "x": 960,
+        "y": 500,
+        "at": [
+         "j",
+         -0.4
+        ],
+        "sub": "Formula One team",
+        "big": true
+       },
+       {
+        "id": "r",
+        "label": "Red Bull",
+        "x": 1400,
+        "y": 500,
+        "at": [
+         "n",
+         -0.3
+        ],
+        "logo": "redbull",
+        "tone": "blue",
+        "sub": "buyer, November 2004"
+       }
+      ],
+      "edges": [
+       {
+        "a": "f",
+        "b": "j",
+        "at": [
+         "j",
+         -0.2
+        ]
+       },
+       {
+        "a": "j",
+        "b": "r",
+        "at": [
+         "f",
+         0.2
+        ],
+        "tone": "blue"
+       }
+      ],
+      "out": 9.92
+     },
+     {
+      "k": "znum",
+      "to": 1,
+      "pre": "$",
+      "at": 10.37,
+      "dur": 0.5,
+      "s": 360,
+      "cap": "the reported price",
+      "capAt": [
+       "d",
+       -1.2
+      ],
+      "sub": "never published: reported as nominal",
+      "subAt": [
+       "d",
+       0.2
+      ]
+     }
+    ],
+    "seed": 28,
+    "bg": [
+     {
+      "src": "rb_jaguar",
+      "cap": "a Jaguar R5 Formula One car \u00b7 Brian Snelson \u00b7 CC BY 2.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.71
+     },
+     {
+      "src": "rb_rb1",
+      "cap": "the Red Bull RB1, 2005 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.41,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 27.11,
+   "dur": 12.81,
+   "cues": {
+    "n": 1.27,
+    "j": 4.82,
+    "f": 6.69,
+    "p": 8.72,
+    "d": 11.27,
+    "L_p5_03": 1.1,
+    "E_p5_03": 7.32,
+    "L_p5_04": 7.82,
+    "E_p5_04": 12.31
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03",
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.2
+    ],
+    [
+     "ui",
+     31.53
+    ],
+    [
+     "ui",
+     28.08
+    ],
+    [
+     "tick",
+     31.73
+    ],
+    [
+     "tick",
+     34.0
+    ],
+    [
+     "roll",
+     37.48,
+     37.98
+    ],
+    [
+     "land",
+     37.98
+    ]
+   ]
+  },
+  {
+   "name": "n6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Ford wanted [[out]]",
+      "at": 1.41,
+      "s": 96,
+      "top": "after five seasons of Jaguar",
+      "out": 5.43
+     },
+     {
+      "k": "lap",
+      "at": 5.33,
+      "title": "Jaguar, 2004",
+      "cars": [
+       {
+        "tone": "green",
+        "nose": "green"
+       },
+       {
+        "tone": "green",
+        "nose": "green",
+        "lag": 0.31
+       }
+      ],
+      "stat": {
+       "to": 9,
+       "at": [
+        "p",
+        -0.6
+       ],
+       "dur": 0.7,
+       "label": "points in its last season"
+      },
+      "out": 7.94,
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "p",
+         -1.3
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "plines",
+      "src": "rb_jaguar",
+      "at": 8.39,
+      "lines": [
+       {
+        "text": "a 31-year-old, put in charge by Mateschitz",
+        "at": [
+         "a",
+         -0.3
+        ],
+        "s": 54
+       },
+       {
+        "text": "Christian Horner",
+        "at": [
+         "h",
+         -0.4
+        ],
+        "s": 72,
+        "tone": "text"
+       }
+      ],
+      "credit": "a Jaguar R5 Formula One car \u00b7 Brian Snelson \u00b7 CC BY 2.0",
+      "over": "Motor Sport Magazine, 2026"
+     }
+    ],
+    "seed": 218,
+    "bg": {
+     "src": "rb_jaguar",
+     "cap": "a Jaguar R5 Formula One car \u00b7 Brian Snelson \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.11
+    }
+   },
+   "start": 39.92,
+   "dur": 13.23,
+   "cues": {
+    "f": 2.61,
+    "p": 6.63,
+    "a": 9.09,
+    "h": 12.28,
+    "L_x6_03": 1.1,
+    "E_x6_03": 7.78,
+    "L_x6_04": 8.28,
+    "E_x6_04": 12.83
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_03",
+    "x6_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     45.25
+    ],
+    [
+     "ui",
+     48.31
+    ],
+    [
+     "tick",
+     48.81
+    ],
+    [
+     "tick",
+     51.0
+    ]
+   ]
+  },
+  {
+   "name": "n6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "lap",
+      "at": 1.14,
+      "title": "Australia, 2005: the first race",
+      "order": [
+       {
+        "pos": 1
+       },
+       {
+        "pos": 2
+       },
+       {
+        "pos": 3
+       },
+       {
+        "pos": 4,
+        "hi": true,
+        "label": "Red Bull",
+        "at": [
+         "f",
+         -0.3
+        ]
+       },
+       {
+        "pos": 5
+       },
+       {
+        "pos": 6
+       },
+       {
+        "pos": 7,
+        "hi": true,
+        "label": "Red Bull",
+        "at": [
+         "v",
+         -0.2
+        ]
+       },
+       {
+        "pos": 8
+       }
+      ],
+      "out": 5.36,
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "a",
+         -1.2
+        ]
+       ],
+       [
+        "pop",
+        [
+         "f",
+         -0.3
+        ]
+       ],
+       [
+        "pop",
+        [
+         "v",
+         -0.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "after [[two races]]:\nmore points than Jaguar\nin a whole season",
+      "at": 5.81,
+      "s": 72,
+      "top": "formula1.com"
+     }
+    ],
+    "seed": 174,
+    "bg": [
+     {
+      "src": "rb_albert",
+      "cap": "the Melbourne Grand Prix circuit from orbit \u00b7 Planet Labs, Inc. \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.84,
+      "out": 6.57
+     },
+     {
+      "src": "rb_rb1",
+      "cap": "the Red Bull RB1, 2005 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.27,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 53.15,
+   "dur": 12.544,
+   "cues": {
+    "a": 2.34,
+    "f": 4.13,
+    "v": 4.86,
+    "t": 6.41,
+    "j": 8.98,
+    "L_x6_05": 1.1,
+    "E_x6_05": 5.57,
+    "L_x6_06": 6.07,
+    "E_x6_06": 12.144
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_05",
+    "x6_06"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     54.29
+    ],
+    [
+     "pop",
+     56.98
+    ],
+    [
+     "pop",
+     57.81
+    ]
+   ]
+  },
+  {
+   "name": "m6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "lap",
+      "at": 0.1,
+      "title": "Red Bull Racing, 2005",
+      "stat": {
+       "from_": 9,
+       "to": 34,
+       "at": [
+        "p",
+        -0.7
+       ],
+       "dur": 0.9,
+       "label": "points in its first season",
+       "sub": "Motor Sport Magazine, 2026"
+      },
+      "speed": 0.14,
+      "sfx": [
+       [
+        "land",
+        [
+         "p",
+         0.2
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 175,
+    "bg": {
+     "src": "rb_rb1",
+     "cap": "the Red Bull RB1, 2005 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 65.694,
+   "dur": 3.655,
+   "cues": {
+    "p": 1.63,
+    "L_y6_1": 0.0,
+    "E_y6_1": 3.255
+   },
+   "enter": "cut",
+   "lines": [
+    "y6_1"
+   ],
+   "snd": [
+    [
+     "land",
+     67.524
+    ]
+   ]
+  },
+  {
+   "name": "p5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_minardi",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "2005: Minardi, a second Formula One team",
+        "at": [
+         "m",
+         -0.5
+        ],
+        "s": 58
+       }
+      ],
+      "credit": "a Minardi PS05, 2005 \u00b7 Lukas Raich \u00b7 CC BY-SA 4.0",
+      "over": "bought",
+      "out": 3.81
+     },
+     {
+      "k": "plines",
+      "src": "rb_salzburg",
+      "at": 4.26,
+      "lines": [
+       {
+        "text": "2005: a football club in Salzburg",
+        "at": [
+         "s",
+         -0.6
+        ],
+        "s": 58
+       }
+      ],
+      "credit": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+      "out": 6.08
+     },
+     {
+      "k": "plines",
+      "src": "rb_leipzig",
+      "at": 6.53,
+      "lines": [
+       {
+        "text": "2009: a small club in Germany, now RB Leipzig",
+        "at": [
+         "g",
+         -0.6
+        ],
+        "s": 54
+       },
+       {
+        "text": "2016: it reaches the Bundesliga",
+        "at": [
+         "b",
+         -0.8
+        ],
+        "s": 54,
+        "tone": "text"
+       }
+      ],
+      "credit": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0"
+     }
+    ],
+    "seed": 219,
+    "bg": [
+     {
+      "src": "rb_minardi",
+      "cap": "a Minardi PS05, 2005 \u00b7 Lukas Raich \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 4.47
+     },
+     {
+      "src": "rb_salzburg",
+      "cap": "Red Bull Arena, Salzburg \u00b7 Jacktd \u00b7 CC BY-SA 3.0 de",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.17,
+      "fade": 0.8,
+      "out": 8.63
+     },
+     {
+      "src": "rb_leipzig",
+      "cap": "Red Bull Arena, Leipzig \u00b7 Philipp \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 8.33,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 69.349,
+   "dur": 12.5,
+   "cues": {
+    "m": 2.7,
+    "s": 5.06,
+    "g": 7.33,
+    "l": 9.04,
+    "b": 10.14,
+    "L_p5_05": 0.57,
+    "E_p5_05": 3.35,
+    "L_p5_06": 3.85,
+    "E_p5_06": 12.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05",
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     70.849
+    ],
+    [
+     "tick",
+     71.549
+    ],
+    [
+     "tick",
+     73.809
+    ],
+    [
+     "tick",
+     76.079
+    ],
+    [
+     "tick",
+     78.689
+    ]
+   ]
+  },
+  {
+   "name": "n6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Adrian Newey",
+      "at": 1.98,
+      "s": 110,
+      "top": "signed for 2006",
+      "by": "widely considered one of the greatest designers in the sport",
+      "byAt": [
+       "g",
+       -0.9
+      ],
+      "out": 12.715
+     },
+     {
+      "k": "znum",
+      "to": 7,
+      "at": 13.165,
+      "dur": 0.8,
+      "s": 320,
+      "cap": "races in a row with a car that failed to finish",
+      "capAt": [
+       "y",
+       -0.4
+      ],
+      "sub": "the start of 2007: formula1.com",
+      "subAt": [
+       "s",
+       0.4
+      ]
+     }
+    ],
+    "seed": 90,
+    "bg": {
+     "src": "rb_mk",
+     "cap": "Red Bull Racing's factory, Milton Keynes \u00b7 Morio \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.68
+    }
+   },
+   "start": 81.849,
+   "dur": 16.005,
+   "cues": {
+    "n": 2.78,
+    "g": 4.8,
+    "y": 9.985,
+    "s": 14.365,
+    "L_x6_07": 0.0,
+    "E_x6_07": 7.105,
+    "L_x6_08": 7.605,
+    "E_x6_08": 15.605
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_07",
+    "x6_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     95.014,
+     95.814
+    ],
+    [
+     "land",
+     95.814
+    ]
+   ]
+  },
+  {
+   "name": "n6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "lap",
+      "at": 0.85,
+      "title": "China, 2009 \u00b7 Sebastian Vettel",
+      "cars": [
+       {
+        "tone": "car"
+       }
+      ],
+      "speed": 0.15,
+      "rows": [
+       {
+        "text": "the team's first pole position",
+        "at": [
+         "p",
+         -0.9
+        ]
+       },
+       {
+        "text": "the team's first victory",
+        "at": [
+         "w",
+         -0.9
+        ],
+        "tone": "blue",
+        "big": true
+       }
+      ],
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "c",
+         -1.0
+        ]
+       ],
+       [
+        "tick",
+        [
+         "p",
+         -0.9
+        ]
+       ],
+       [
+        "land",
+        [
+         "w",
+         -0.8
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 188,
+    "bg": [
+     {
+      "src": "rb_shanghai",
+      "cap": "the Shanghai circuit from orbit \u00b7 Planet Labs, Inc. \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 4.8
+     },
+     {
+      "src": "rb_vetcar10",
+      "cap": "the Red Bull RB6, Korean Grand Prix, 2010 \u00b7 LG Electronics \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.5,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 97.854,
+   "dur": 8.99,
+   "cues": {
+    "c": 1.85,
+    "v": 4.31,
+    "p": 5.83,
+    "w": 7.89,
+    "L_x6_09": 1.1,
+    "E_x6_09": 8.49
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_09"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     98.704
+    ],
+    [
+     "tick",
+     102.784
+    ],
+    [
+     "land",
+     104.944
+    ]
+   ]
+  },
+  {
+   "name": "n6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_istanbul",
+      "at": 0.77,
+      "lines": [
+       {
+        "text": "its two drivers collide",
+        "at": [
+         "t",
+         -1.0
+        ],
+        "s": 60
+       },
+       {
+        "text": "the team refuses to order either one to give way",
+        "at": [
+         "r",
+         -0.3
+        ],
+        "s": 50
+       },
+       {
+        "text": "it wins both world championships anyway",
+        "at": [
+         "b",
+         -0.6
+        ],
+        "s": 56,
+        "tone": "text"
+       }
+      ],
+      "credit": "Istanbul Park circuit \u00b7 Adbar \u00b7 CC BY-SA 3.0",
+      "over": "Turkey, 2010",
+      "out": 10.81
+     },
+     {
+      "k": "cups",
+      "at": 11.26,
+      "title": "both titles, drivers' and constructors', four years in a row",
+      "groups": [
+       {
+        "n": 2,
+        "label": "2010",
+        "at": [
+         "a",
+         -0.9
+        ]
+       },
+       {
+        "n": 2,
+        "label": "2011",
+        "at": [
+         "a",
+         -0.45
+        ]
+       },
+       {
+        "n": 2,
+        "label": "2012",
+        "at": [
+         "a",
+         0.0
+        ]
+       },
+       {
+        "n": 2,
+        "label": "2013",
+        "at": [
+         "a",
+         0.45000000000000007
+        ]
+       }
+      ],
+      "out": 15.41,
+      "sfx": [
+       [
+        "pop",
+        [
+         "a",
+         -0.9
+        ]
+       ],
+       [
+        "pop",
+        [
+         "a",
+         -0.45
+        ]
+       ],
+       [
+        "pop",
+        [
+         "a",
+         0.0
+        ]
+       ],
+       [
+        "pop",
+        [
+         "a",
+         0.45000000000000007
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "races",
+      "at": 15.86,
+      "title": "2011",
+      "wins": 11,
+      "cols": 11,
+      "winAt": [
+       "w",
+       -0.7
+      ],
+      "dur": 1.1,
+      "big": {
+       "count": true,
+       "label": "wins",
+       "at": [
+        "w",
+        -0.7
+       ]
+      },
+      "rows": [
+       {
+        "text": "15 pole positions",
+        "at": [
+         "p",
+         -0.3
+        ]
+       },
+       {
+        "text": "both titles with three races to spare",
+        "at": [
+         "s",
+         -0.8
+        ]
+       }
+      ],
+      "note": "formula1.com",
+      "sfx": [
+       [
+        "tick",
+        [
+         "w",
+         -0.7
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.6
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.49999999999999994
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.3999999999999999
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.29999999999999993
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.19999999999999996
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.09999999999999987
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         1.1102230246251565e-16
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.10000000000000009
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.20000000000000007
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.30000000000000004
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 220,
+    "bg": [
+     {
+      "src": "rb_istanbul",
+      "cap": "Istanbul Park circuit \u00b7 Adbar \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 8.08
+     },
+     {
+      "src": "rb_rb7",
+      "cap": "the Red Bull RB7, 2011 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.78,
+      "fade": 0.8,
+      "out": 15.87
+     },
+     {
+      "src": "rb_rb9",
+      "cap": "a Red Bull RB9, 2013 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.03,
+       1.09
+      ],
+      "at": 15.57,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 106.844,
+   "dur": 23.35,
+   "cues": {
+    "y": 1.27,
+    "t": 3.73,
+    "r": 4.91,
+    "b": 8.02,
+    "a": 12.36,
+    "w": 16.96,
+    "p": 18.09,
+    "s": 21.3,
+    "L_x6_10": 1.1,
+    "E_x6_10": 9.97,
+    "L_x6_11": 10.47,
+    "E_x6_11": 14.18,
+    "L_x6_26": 14.68,
+    "E_x6_26": 22.85
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_10",
+    "x6_11",
+    "x6_26"
+   ],
+   "snd": [
+    [
+     "ui",
+     107.614
+    ],
+    [
+     "tick",
+     109.574
+    ],
+    [
+     "tick",
+     111.454
+    ],
+    [
+     "tick",
+     114.264
+    ],
+    [
+     "pop",
+     118.304
+    ],
+    [
+     "pop",
+     118.754
+    ],
+    [
+     "pop",
+     119.204
+    ],
+    [
+     "pop",
+     119.654
+    ],
+    [
+     "tick",
+     123.104
+    ],
+    [
+     "tick",
+     123.204
+    ],
+    [
+     "tick",
+     123.304
+    ],
+    [
+     "tick",
+     123.404
+    ],
+    [
+     "tick",
+     123.504
+    ],
+    [
+     "tick",
+     123.604
+    ],
+    [
+     "tick",
+     123.704
+    ],
+    [
+     "tick",
+     123.804
+    ],
+    [
+     "tick",
+     123.904
+    ],
+    [
+     "tick",
+     124.004
+    ],
+    [
+     "tick",
+     124.104
+    ]
+   ]
+  },
+  {
+   "name": "m6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cups",
+      "at": 0.69,
+      "title": "a rule change takes away a technical advantage",
+      "groups": [
+       {
+        "n": 2,
+        "label": "2012",
+        "sub": "both titles again",
+        "at": [
+         "b",
+         -0.6
+        ]
+       },
+       {
+        "n": 2,
+        "label": "2013",
+        "sub": "the fourth pair",
+        "at": [
+         "t",
+         -0.3
+        ]
+       }
+      ],
+      "foot": {
+       "text": "sealed in India",
+       "at": [
+        "i",
+        -0.4
+       ]
+      },
+      "note": "formula1.com",
+      "sfx": [
+       [
+        "pop",
+        [
+         "b",
+         -0.6
+        ]
+       ],
+       [
+        "pop",
+        [
+         "t",
+         -0.3
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 192,
+    "bg": {
+     "src": "rb_rb9",
+     "cap": "a Red Bull RB9, 2013 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 130.194,
+   "dur": 11.27,
+   "cues": {
+    "y": 1.29,
+    "a": 4.38,
+    "b": 5.83,
+    "t": 7.7,
+    "i": 10.19,
+    "L_y6_2": 1.1,
+    "E_y6_2": 10.77
+   },
+   "enter": "cut",
+   "lines": [
+    "y6_2"
+   ],
+   "snd": [
+    [
+     "pop",
+     135.424
+    ],
+    [
+     "pop",
+     137.594
+    ]
+   ]
+  },
+  {
+   "name": "p5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "towers",
+      "title": "Red Bull, 2011",
+      "at": 1.6,
+      "items": [
+       {
+        "label": "athletes backed",
+        "v": 500,
+        "s": "500+",
+        "at": [
+         "a",
+         -0.5
+        ]
+       },
+       {
+        "label": "sports",
+        "v": 97,
+        "at": [
+         "s",
+         -0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 57,
+    "bg": {
+     "src": "rb_airrace",
+     "cap": "Red Bull Air Race, Chiba, 2015 \u00b7 Morio \u00b7 CC BY-SA 4.0",
+     "b": 0.13,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.3
+    }
+   },
+   "start": 141.464,
+   "dur": 6.09,
+   "cues": {
+    "a": 2.5,
+    "s": 4.18,
+    "L_p5_07": 0.0,
+    "E_p5_07": 5.69
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     143.464
+    ],
+    [
+     "whoosh1",
+     145.144
+    ]
+   ]
+  },
+  {
+   "name": "n6g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 100,
+      "at": 1.39,
+      "dur": 1.0,
+      "s": 340,
+      "cap": "of its athletes were in the United States: about",
+      "sub": "no written contracts: spoken agreements of support \u00b7 Bloomberg Businessweek, 2011",
+      "subAt": [
+       "c",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 221,
+    "bg": {
+     "src": "rb_xf",
+     "cap": "Red Bull X-Fighters \u00b7 Crusier \u00b7 CC BY 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.09
+    }
+   },
+   "start": 147.554,
+   "dur": 10.09,
+   "cues": {
+    "u": 2.79,
+    "c": 6.51,
+    "s": 7.82,
+    "L_x6_27": 1.1,
+    "E_x6_27": 9.69
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_27"
+   ],
+   "snd": [
+    [
+     "tick",
+     149.344
+    ],
+    [
+     "tick",
+     153.264
+    ],
+    [
+     "tick",
+     155.074
+    ]
+   ]
+  },
+  {
+   "name": "m6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zpair",
+      "at": 1.5,
+      "items": [
+       {
+        "name": "Thierry Henry",
+        "role": "footballer",
+        "at": [
+         "h",
+         -1.2
+        ]
+       },
+       {
+        "name": "Shaun White",
+        "role": "snowboarder",
+        "at": [
+         "w",
+         -1.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 222,
+    "bg": {
+     "src": "rb_cliff",
+     "cap": "Red Bull Cliff Diving, Wolfgangsee, 2008 \u00b7 Tigerente \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 157.644,
+   "dur": 6.06,
+   "cues": {
+    "h": 3.1,
+    "w": 5.24,
+    "L_y6_7": 0.97,
+    "E_y6_7": 5.66
+   },
+   "enter": "cut",
+   "lines": [
+    "y6_7"
+   ],
+   "snd": [
+    [
+     "tick",
+     159.544
+    ],
+    [
+     "tick",
+     161.684
+    ]
+   ]
+  },
+  {
+   "name": "n6g2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "owned",
+      "at": 1.5,
+      "title": "owned by 2011",
+      "groups": [
+       {
+        "kind": "shirt",
+        "n": 4,
+        "label": "four football teams",
+        "at": [
+         "f",
+         -0.3
+        ]
+       },
+       {
+        "kind": "stock",
+        "n": 1,
+        "label": "a NASCAR team",
+        "at": [
+         "n",
+         -0.3
+        ]
+       },
+       {
+        "kind": "f1",
+        "n": 2,
+        "label": "two Formula One teams",
+        "at": [
+         "o",
+         -0.9
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 223,
+    "bg": {
+     "src": "rb_nyrb",
+     "cap": "Red Bull Arena, Harrison, New Jersey \u00b7 Sam Szapucki \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 163.704,
+   "dur": 7.36,
+   "cues": {
+    "f": 2.4,
+    "n": 3.87,
+    "o": 6.05,
+    "L_x6_28": 1.08,
+    "E_x6_28": 6.96
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_28"
+   ],
+   "snd": [
+    [
+     "tick",
+     165.804
+    ],
+    [
+     "tick",
+     167.274
+    ],
+    [
+     "tick",
+     168.854
+    ]
+   ]
+  },
+  {
+   "name": "p5d2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 200,
+      "pre": "$",
+      "unit": "M",
+      "at": 1.5,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "a year, for the two racing teams",
+      "capAt": [
+       "c",
+       -1.2
+      ],
+      "sub": "Bloomberg Businessweek, 2011",
+      "subAt": [
+       "c",
+       0.4
+      ]
+     }
+    ],
+    "seed": 58,
+    "bg": {
+     "src": "rb_tororosso",
+     "cap": "a Toro Rosso, United States Grand Prix, 2006 \u00b7 Ryosuke Yagi \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 171.064,
+   "dur": 4.97,
+   "cues": {
+    "c": 2.4,
+    "L_p5_08": 0.23,
+    "E_p5_08": 4.57
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     172.564,
+     173.564
+    ],
+    [
+     "land",
+     173.564
+    ]
+   ]
+  },
+  {
+   "name": "p5e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"In literal financial terms, our sports teams are [[not yet profitable]], but [[in value terms, they are]]\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 2.8,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 31,
+    "bg": [
+     {
+      "src": "rb_rb9",
+      "cap": "a Red Bull RB9, 2013 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 2.5,
+      "out": 5.37
+     },
+     {
+      "src": "rb_mk",
+      "cap": "Red Bull Racing's factory, Milton Keynes \u00b7 Morio \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.07,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 176.034,
+   "dur": 10.14,
+   "cues": {
+    "a": 0.58,
+    "f": 4.0,
+    "v": 7.83,
+    "L_p5_09": 0.0,
+    "E_p5_09": 2.96,
+    "L_p5_10": 3.46,
+    "E_p5_10": 9.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09",
+    "p5_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n6h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "lap",
+      "at": 0.37,
+      "title": "2014",
+      "cars": [
+       {
+        "tone": "silver",
+        "nose": "silver"
+       },
+       {
+        "tone": "car",
+        "lag": 0.16
+       }
+      ],
+      "rows": [
+       {
+        "text": "a weaker engine",
+        "at": [
+         "e",
+         -0.6
+        ]
+       },
+       {
+        "text": "behind Mercedes",
+        "at": [
+         "m",
+         -0.5
+        ]
+       },
+       {
+        "text": "Vettel leaves for Ferrari",
+        "at": [
+         "f",
+         -0.7
+        ],
+        "tone": "red"
+       }
+      ],
+      "out": 7.98,
+      "sfx": [
+       [
+        "whoosh1",
+        [
+         "y",
+         -0.9
+        ]
+       ],
+       [
+        "tick",
+        [
+         "e",
+         -0.6
+        ]
+       ],
+       [
+        "tick",
+        [
+         "m",
+         -0.5
+        ]
+       ],
+       [
+        "tick",
+        [
+         "f",
+         -0.7
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "Max Verstappen",
+      "at": 8.98,
+      "s": 110,
+      "top": "promoted in 2016",
+      "by": "he won on his debut",
+      "byAt": [
+       "d",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 189,
+    "bg": [
+     {
+      "src": "rb_merc",
+      "cap": "a Mercedes W05 Hybrid, the 2014 car \u00b7 Morio \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.76
+     },
+     {
+      "src": "rb_tororosso",
+      "cap": "a Toro Rosso, United States Grand Prix, 2006 \u00b7 Ryosuke Yagi \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.46,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 186.174,
+   "dur": 12.93,
+   "cues": {
+    "y": 1.27,
+    "e": 2.93,
+    "m": 4.81,
+    "f": 6.65,
+    "v": 9.98,
+    "d": 11.84,
+    "L_x6_12": 1.1,
+    "E_x6_12": 7.34,
+    "L_x6_13": 7.84,
+    "E_x6_13": 12.53
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_12",
+    "x6_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     186.544
+    ],
+    [
+     "tick",
+     188.504
+    ],
+    [
+     "tick",
+     190.484
+    ],
+    [
+     "tick",
+     192.124
+    ]
+   ]
+  },
+  {
+   "name": "m6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "lap",
+      "at": 0.36,
+      "title": "2018 \u00b7 Daniel Ricciardo",
+      "cars": [
+       {
+        "tone": "car"
+       }
+      ],
+      "rows": [
+       {
+        "text": "a win in China",
+        "at": [
+         "c",
+         -0.6
+        ]
+       },
+       {
+        "text": "and in Monaco",
+        "at": [
+         "m",
+         -0.5
+        ]
+       },
+       {
+        "text": "the team: third, behind Mercedes and Ferrari",
+        "at": [
+         "t",
+         -0.5
+        ],
+        "tone": "dim"
+       }
+      ],
+      "note": "formula1.com",
+      "sfx": [
+       [
+        "pop",
+        [
+         "c",
+         -0.6
+        ]
+       ],
+       [
+        "pop",
+        [
+         "m",
+         -0.5
+        ]
+       ],
+       [
+        "tick",
+        [
+         "t",
+         -0.5
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 190,
+    "bg": {
+     "src": "rb_monaco",
+     "cap": "the Monaco Grand Prix, 2023 \u00b7 Gabriel Hutchinson Photography \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 199.104,
+   "dur": 9.53,
+   "cues": {
+    "y": 1.26,
+    "c": 4.2,
+    "m": 5.11,
+    "t": 6.78,
+    "L_y6_3": 1.1,
+    "E_y6_3": 9.13
+   },
+   "enter": "cut",
+   "lines": [
+    "y6_3"
+   ],
+   "snd": [
+    [
+     "pop",
+     202.704
+    ],
+    [
+     "pop",
+     203.714
+    ],
+    [
+     "tick",
+     205.384
+    ]
+   ]
+  },
+  {
+   "name": "n6h2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "races",
+      "at": 1.5,
+      "title": "2019: Honda engines",
+      "wins": 4,
+      "cols": 4,
+      "winAt": [
+       "w",
+       -0.6
+      ],
+      "dur": 0.8,
+      "big": {
+       "count": true,
+       "label": "wins for Verstappen",
+       "at": [
+        "w",
+        -0.6
+       ]
+      },
+      "sfx": [
+       [
+        "tick",
+        [
+         "w",
+         -0.6
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.39999999999999997
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.19999999999999996
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         1.1102230246251565e-16
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 191,
+    "bg": {
+     "src": "rb_rb18",
+     "cap": "the Red Bull RB18, 2022 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 208.634,
+   "dur": 7.07,
+   "cues": {
+    "h": 3.1,
+    "w": 5.17,
+    "L_x6_29": 1.05,
+    "E_x6_29": 6.67
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_29"
+   ],
+   "snd": [
+    [
+     "tick",
+     213.204
+    ],
+    [
+     "tick",
+     213.404
+    ],
+    [
+     "tick",
+     213.604
+    ],
+    [
+     "tick",
+     213.804
+    ]
+   ]
+  },
+  {
+   "name": "n6i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2021",
+      "at": 0.87,
+      "s": 200,
+      "sub": "the drivers' title: the team's first in 8 years",
+      "subAt": [
+       "t",
+       -0.4
+      ],
+      "out": 6.67
+     },
+     {
+      "k": "races",
+      "at": 7.17,
+      "title": "Max Verstappen, 2022",
+      "wins": 15,
+      "cols": 8,
+      "winAt": [
+       "a",
+       -0.7
+      ],
+      "dur": 1.3,
+      "big": {
+       "count": true,
+       "label": "wins: a record",
+       "at": [
+        "a",
+        -0.7
+       ]
+      },
+      "out": 11.09,
+      "sfx": [
+       [
+        "tick",
+        [
+         "a",
+         -0.7
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.613
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.526
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.43899999999999995
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.352
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.265
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.17799999999999994
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.09099999999999997
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -0.0040000000000000036
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         0.08299999999999996
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         0.16999999999999993
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         0.257
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         0.3440000000000001
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         0.43100000000000005
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         0.518
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "znum",
+      "to": 7,
+      "pre": "$",
+      "unit": "M",
+      "at": 11.59,
+      "dur": 0.9,
+      "s": 300,
+      "cap": "fine, for breaking the 2021 budget cap",
+      "capAt": [
+       "f",
+       -1.0
+      ],
+      "sub": "formula1.com",
+      "subAt": [
+       "c",
+       0.3
+      ]
+     }
+    ],
+    "seed": 177,
+    "bg": [
+     {
+      "src": "rb_rb18",
+      "cap": "the Red Bull RB18, 2022 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 9.22
+     },
+     {
+      "src": "rb_monaco",
+      "cap": "the Monaco Grand Prix, 2023 \u00b7 Gabriel Hutchinson Photography \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.92,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 215.704,
+   "dur": 17.84,
+   "cues": {
+    "y": 1.27,
+    "t": 3.29,
+    "a": 8.27,
+    "f": 12.29,
+    "c": 15.29,
+    "L_x6_14": 1.1,
+    "E_x6_14": 6.1,
+    "L_x6_15": 6.6,
+    "E_x6_15": 17.44
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_14",
+    "x6_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     216.574
+    ],
+    [
+     "tick",
+     223.274
+    ],
+    [
+     "tick",
+     223.361
+    ],
+    [
+     "tick",
+     223.448
+    ],
+    [
+     "tick",
+     223.535
+    ],
+    [
+     "tick",
+     223.622
+    ],
+    [
+     "tick",
+     223.709
+    ],
+    [
+     "tick",
+     223.796
+    ],
+    [
+     "tick",
+     223.883
+    ],
+    [
+     "tick",
+     223.97
+    ],
+    [
+     "tick",
+     224.057
+    ],
+    [
+     "tick",
+     224.144
+    ],
+    [
+     "tick",
+     224.231
+    ],
+    [
+     "tick",
+     224.318
+    ],
+    [
+     "tick",
+     224.405
+    ],
+    [
+     "tick",
+     224.492
+    ],
+    [
+     "roll",
+     227.294,
+     228.194
+    ],
+    [
+     "land",
+     228.194
+    ]
+   ]
+  },
+  {
+   "name": "n6j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "races",
+      "at": 0.76,
+      "title": "2023: every round of the season",
+      "n": 22,
+      "lose": [
+       15
+      ],
+      "winAt": [
+       "w",
+       -0.7
+      ],
+      "dur": 1.6,
+      "big": {
+       "count": true,
+       "label": "of 22 races won",
+       "at": [
+        "w",
+        -0.7
+       ]
+      },
+      "sfx": [
+       [
+        "tick",
+        [
+         "w",
+         -0.7
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.624
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.5479999999999999
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.472
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.39599999999999996
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.31999999999999995
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.244
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.16799999999999993
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.09199999999999997
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         -0.016000000000000014
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.06000000000000005
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.136
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.21199999999999997
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.28800000000000003
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.3640000000000001
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.43999999999999995
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.516
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.5920000000000001
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.6679999999999999
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.744
+        ]
+       ],
+       [
+        "tick",
+        [
+         "w",
+         0.8200000000000001
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 178,
+    "bg": {
+     "src": "rb_rb19",
+     "cap": "a Red Bull RB19 Formula One car, 2023 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 233.544,
+   "dur": 6.43,
+   "cues": {
+    "y": 1.36,
+    "w": 3.4,
+    "r": 4.43,
+    "L_x6_16": 1.1,
+    "E_x6_16": 5.83
+   },
+   "enter": "cut",
+   "lines": [
+    "x6_16"
+   ],
+   "snd": [
+    [
+     "tick",
+     236.244
+    ],
+    [
+     "tick",
+     236.32
+    ],
+    [
+     "tick",
+     236.396
+    ],
+    [
+     "tick",
+     236.472
+    ],
+    [
+     "tick",
+     236.548
+    ],
+    [
+     "tick",
+     236.624
+    ],
+    [
+     "tick",
+     236.7
+    ],
+    [
+     "tick",
+     236.776
+    ],
+    [
+     "tick",
+     236.852
+    ],
+    [
+     "tick",
+     236.928
+    ],
+    [
+     "tick",
+     237.004
+    ],
+    [
+     "tick",
+     237.08
+    ],
+    [
+     "tick",
+     237.156
+    ],
+    [
+     "tick",
+     237.232
+    ],
+    [
+     "tick",
+     237.308
+    ],
+    [
+     "tick",
+     237.384
+    ],
+    [
+     "tick",
+     237.46
+    ],
+    [
+     "tick",
+     237.536
+    ],
+    [
+     "tick",
+     237.612
+    ],
+    [
+     "tick",
+     237.688
+    ],
+    [
+     "tick",
+     237.764
+    ]
+   ]
+  },
+  {
+   "name": "m6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "races",
+      "at": 0.05,
+      "title": "2023",
+      "n": 22,
+      "lose": [
+       15
+      ],
+      "winAt": -9,
+      "big": {
+       "text": "10",
+       "label": "wins in a row for Max Verstappen",
+       "at": [
+        "t",
+        -0.6
+       ]
+      },
+      "streak": [
+       5,
+       14
+      ],
+      "streakAt": [
+       "t",
+       -0.5
+      ],
+      "streakLabel": "nobody had done that before (Al Jazeera, 2025)",
+      "sfx": [
+       [
+        "shimmer",
+        [
+         "t",
+         -0.5
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 179,
+    "bg": {
+     "src": "rb_rb19",
+     "cap": "a Red Bull RB19 Formula One car, 2023 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 239.974,
+   "dur": 4.7,
+   "cues": {
+    "t": 0.86,
+    "n": 2.46,
+    "L_y6_4": -0.0,
+    "E_y6_4": 4.1
+   },
+   "enter": "cut",
+   "lines": [
+    "y6_4"
+   ],
+   "snd": [
+    [
+     "shimmer",
+     240.334
+    ]
+   ]
+  },
+  {
+   "name": "p5f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cups",
+      "at": 2.29,
+      "big": {
+       "text": "6",
+       "label": "constructors' championships",
+       "at": [
+        "s",
+        -0.7
+       ]
+      },
+      "groups": [
+       {
+        "n": 6,
+        "label": "Red Bull Racing",
+        "sub": "as listed by Formula 1, November 2026",
+        "at": [
+         "s",
+         -0.7
+        ],
+        "gap": 0.16
+       }
+      ],
+      "sfx": [
+       [
+        "pop",
+        [
+         "s",
+         -0.7
+        ]
+       ],
+       [
+        "pop",
+        [
+         "s",
+         -0.5399999999999999
+        ]
+       ],
+       [
+        "pop",
+        [
+         "s",
+         -0.37999999999999995
+        ]
+       ],
+       [
+        "pop",
+        [
+         "s",
+         -0.21999999999999997
+        ]
+       ],
+       [
+        "pop",
+        [
+         "s",
+         -0.05999999999999994
+        ]
+       ],
+       [
+        "pop",
+        [
+         "s",
+         0.10000000000000009
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 180,
+    "bg": [
+     {
+      "src": "rb_vettelcar",
+      "cap": "Sebastian Vettel's Red Bull, Singapore Grand Prix, 2013 \u00b7 Benjamin Goetzinger \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.99,
+      "out": 3.79
+     },
+     {
+      "src": "rb_rb7",
+      "cap": "the Red Bull RB7, 2011 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 3.49,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 244.674,
+   "dur": 5.895,
+   "cues": {
+    "t": 1.36,
+    "s": 3.39,
+    "L_p5_11": 0.0,
+    "E_p5_11": 5.495
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "pop",
+     247.364
+    ],
+    [
+     "pop",
+     247.524
+    ],
+    [
+     "pop",
+     247.684
+    ],
+    [
+     "pop",
+     247.844
+    ],
+    [
+     "pop",
+     248.004
+    ],
+    [
+     "pop",
+     248.164
+    ]
+   ]
+  },
+  {
+   "name": "p5g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zpair",
+      "at": 0.0,
+      "size": 330,
+      "gap": 190,
+      "items": [
+       {
+        "name": "Sebastian Vettel",
+        "role": "4 world titles, 2010 to 2013",
+        "photo": "rb_vettel",
+        "pos": "50% 25%",
+        "at": [
+         "v",
+         -0.4
+        ]
+       },
+       {
+        "name": "Max Verstappen",
+        "role": "4 in a row, 2021 to 2024",
+        "photo": "rb_verstappen",
+        "pos": "50% 50%",
+        "at": [
+         "m",
+         -0.3
+        ]
+       }
+      ],
+      "out": 6.7
+     },
+     {
+      "k": "zwords",
+      "text": "every one, in a car\n[[painted like a can]]",
+      "at": 7.15,
+      "s": 90
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 250.569,
+   "dur": 10.613,
+   "cues": {
+    "v": 0.61,
+    "m": 3.55,
+    "c": 9.05,
+    "L_p5_12": -0.0,
+    "E_p5_12": 5.74,
+    "L_p5_13": 6.24,
+    "E_p5_13": 9.713
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12",
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "pop",
+     250.779
+    ],
+    [
+     "pop",
+     253.819
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 261.182,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.0,
+   "dur": 3.47,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_01.wav",
+   "text": "By then, Red Bull had stopped behaving like a drinks company."
+  },
+  {
+   "id": "p5_02",
+   "start": 12.97,
+   "dur": 3.06,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_02.wav",
+   "text": "It did not just sponsor sport. It bought it."
+  },
+  {
+   "id": "x6_01",
+   "start": 16.43,
+   "dur": 4.72,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_01.wav",
+   "text": "Its first sporting ambassador was an Austrian racing driver, Gerhard Berger."
+  },
+  {
+   "id": "x6_02",
+   "start": 21.65,
+   "dur": 5.06,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_02.wav",
+   "text": "For a time, it owned most of a Formula One team called Sauber. Then it sold."
+  },
+  {
+   "id": "p5_03",
+   "start": 28.21,
+   "dur": 6.22,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_03.wav",
+   "text": "In November 2004, Mateschitz confirmed that he had bought the Jaguar Formula One team from Ford."
+  },
+  {
+   "id": "p5_04",
+   "start": 34.93,
+   "dur": 4.49,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_04.wav",
+   "text": "The price was never published. It has been reported as a nominal $1."
+  },
+  {
+   "id": "x6_03",
+   "start": 41.02,
+   "dur": 6.68,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_03.wav",
+   "text": "Ford had run Jaguar for five seasons, and wanted out. In its last year, the team scored 9 points."
+  },
+  {
+   "id": "x6_04",
+   "start": 48.2,
+   "dur": 4.55,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_04.wav",
+   "text": "Mateschitz put a 31-year-old in charge. His name was Christian Horner."
+  },
+  {
+   "id": "x6_05",
+   "start": 54.25,
+   "dur": 4.47,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_05.wav",
+   "text": "In the first race, in Australia, the cars finished fourth and seventh."
+  },
+  {
+   "id": "x6_06",
+   "start": 59.22,
+   "dur": 6.074,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_06.wav",
+   "text": "After two races, Red Bull had more points than Jaguar had scored in the whole of the previous season."
+  },
+  {
+   "id": "y6_1",
+   "start": 65.694,
+   "dur": 3.255,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y6_1.wav",
+   "text": "It finished that first season with 34 points."
+  },
+  {
+   "id": "p5_05",
+   "start": 69.919,
+   "dur": 2.78,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_05.wav",
+   "text": "A year later he bought a second team, Minardi."
+  },
+  {
+   "id": "p5_06",
+   "start": 73.199,
+   "dur": 8.25,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_06.wav",
+   "text": "He bought a football club in Salzburg. Then a small club in Germany, which became RB Leipzig and reached the Bundesliga in 2016."
+  },
+  {
+   "id": "x6_07",
+   "start": 81.849,
+   "dur": 7.105,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_07.wav",
+   "text": "For 2006, the team signed Adrian Newey, widely considered one of the greatest designers the sport has had."
+  },
+  {
+   "id": "x6_08",
+   "start": 89.454,
+   "dur": 8.0,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_08.wav",
+   "text": "The wins did not come at once. In 2007, at least one of its cars failed to finish in each of the first seven races."
+  },
+  {
+   "id": "x6_09",
+   "start": 98.954,
+   "dur": 7.39,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_09.wav",
+   "text": "Then, in China in 2009, Sebastian Vettel gave the team its first pole position, and its first victory."
+  },
+  {
+   "id": "x6_10",
+   "start": 107.944,
+   "dur": 8.87,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_10.wav",
+   "text": "In 2010, its two drivers collided in Turkey. The team refused to order either one to give way. It won both world championships anyway."
+  },
+  {
+   "id": "x6_11",
+   "start": 117.314,
+   "dur": 3.71,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_11.wav",
+   "text": "Then it won both again, three more times in a row."
+  },
+  {
+   "id": "x6_26",
+   "start": 121.524,
+   "dur": 8.17,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_26.wav",
+   "text": "In 2011, Vettel and his car took 11 wins and 15 pole positions. Both titles were settled with three races to spare."
+  },
+  {
+   "id": "y6_2",
+   "start": 131.294,
+   "dur": 9.67,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y6_2.wav",
+   "text": "In 2012, a rule change took away one of its technical advantages. It won both titles again. In 2013, it sealed the fourth pair in India."
+  },
+  {
+   "id": "p5_07",
+   "start": 141.464,
+   "dur": 5.69,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_07.wav",
+   "text": "By 2011, the company was backing more than 500 athletes in 97 sports."
+  },
+  {
+   "id": "x6_27",
+   "start": 148.654,
+   "dur": 8.59,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_27.wav",
+   "text": "About 100 of them were in the United States. Bloomberg reported that their deals were not written contracts. They were spoken agreements of support."
+  },
+  {
+   "id": "y6_7",
+   "start": 158.614,
+   "dur": 4.69,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y6_7.wav",
+   "text": "The names included the footballer Thierry Henry, and the snowboarder Shaun White."
+  },
+  {
+   "id": "x6_28",
+   "start": 164.784,
+   "dur": 5.88,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_28.wav",
+   "text": "By then the company owned four football teams, a NASCAR team, and its two teams in Formula One."
+  },
+  {
+   "id": "p5_08",
+   "start": 171.294,
+   "dur": 4.34,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_08.wav",
+   "text": "The two racing teams alone cost about $200 million a year."
+  },
+  {
+   "id": "p5_09",
+   "start": 176.034,
+   "dur": 2.96,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_09.wav",
+   "text": "Mateschitz admitted that they did not pay for themselves."
+  },
+  {
+   "id": "p5_10",
+   "start": 179.494,
+   "dur": 6.08,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_10.wav",
+   "text": "\"In literal financial terms, our sports teams are not yet profitable, but in value terms, they are.\""
+  },
+  {
+   "id": "x6_12",
+   "start": 187.274,
+   "dur": 6.24,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_12.wav",
+   "text": "In 2014, with a weaker engine, Red Bull fell behind Mercedes. Vettel left for Ferrari."
+  },
+  {
+   "id": "x6_13",
+   "start": 194.014,
+   "dur": 4.69,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_13.wav",
+   "text": "Two years later, the team promoted Max Verstappen. He won on his debut."
+  },
+  {
+   "id": "y6_3",
+   "start": 200.204,
+   "dur": 8.03,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y6_3.wav",
+   "text": "In 2018, Daniel Ricciardo won for the team in China and in Monaco. It still finished third, behind Mercedes and Ferrari."
+  },
+  {
+   "id": "x6_29",
+   "start": 209.684,
+   "dur": 5.62,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_29.wav",
+   "text": "In 2019, the team switched to Honda engines. Verstappen won four races that year."
+  },
+  {
+   "id": "x6_14",
+   "start": 216.804,
+   "dur": 5.0,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_14.wav",
+   "text": "In 2021, he took the drivers' title, the team's first in 8 years."
+  },
+  {
+   "id": "x6_15",
+   "start": 222.304,
+   "dur": 10.84,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_15.wav",
+   "text": "In 2022, he won 15 races, a record. That year, the team was fined $7 million, for spending more than the sport's budget cap allowed in 2021."
+  },
+  {
+   "id": "x6_16",
+   "start": 234.644,
+   "dur": 4.73,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x6_16.wav",
+   "text": "And in 2023, Red Bull won 21 of the 22 races."
+  },
+  {
+   "id": "y6_4",
+   "start": 239.974,
+   "dur": 4.1,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y6_4.wav",
+   "text": "Verstappen won 10 of them in a row. Nobody had done that before."
+  },
+  {
+   "id": "p5_11",
+   "start": 244.674,
+   "dur": 5.495,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_11.wav",
+   "text": "The value showed up on the track. Red Bull Racing has won 6 constructors' championships."
+  },
+  {
+   "id": "p5_12",
+   "start": 250.569,
+   "dur": 5.74,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_12.wav",
+   "text": "Sebastian Vettel won 4 world titles in its cars. Max Verstappen won 4 in a row."
+  },
+  {
+   "id": "p5_13",
+   "start": 256.809,
+   "dur": 3.473,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p5_13.wav",
+   "text": "Every one of them was won in a car painted like a can."
+  }
+ ],
+ "t0": 663.194
+}

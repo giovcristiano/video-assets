@@ -1,0 +1,644 @@
+{
+ "total": 75.379,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "au_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Drop",
+    "q": "Where did [[everyone]] go?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "drain",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ztask",
+      "at": 0.15,
+      "n": 20,
+      "w": 1360,
+      "s": 150,
+      "title": "438,524",
+      "top2": "Peak players on Steam, September 2020",
+      "fills": [
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0,
+       0
+      ],
+      "drains": [
+       null,
+       [
+        "jun",
+        0.5
+       ],
+       [
+        "jan",
+        0.5
+       ],
+       [
+        "jan",
+        0.52
+       ],
+       [
+        "jan",
+        0.54
+       ],
+       [
+        "jan",
+        0.56
+       ],
+       [
+        "jan",
+        0.58
+       ],
+       [
+        "jan",
+        0.6
+       ],
+       [
+        "jan",
+        0.62
+       ],
+       [
+        "jan",
+        0.64
+       ],
+       [
+        "jan",
+        0.66
+       ],
+       [
+        "jan",
+        0.6799999999999999
+       ],
+       [
+        "jan",
+        0.7
+       ],
+       [
+        "jan",
+        0.72
+       ],
+       [
+        "jan",
+        0.74
+       ],
+       [
+        "jan",
+        0.76
+       ],
+       [
+        "jan",
+        0.78
+       ],
+       [
+        "jan",
+        0.8
+       ],
+       [
+        "jan",
+        0.8200000000000001
+       ],
+       [
+        "jan",
+        0.8400000000000001
+       ]
+      ],
+      "vals": [
+       {
+        "at": 0,
+        "text": "438,524",
+        "top": "Peak players on Steam, September 2020"
+       },
+       {
+        "at": [
+         "jan",
+         0.5
+        ],
+        "text": "42,007",
+        "top": "Average players on Steam, January 2021"
+       },
+       {
+        "at": [
+         "jun",
+         0.5
+        ],
+        "text": "[[9,608]]",
+        "top": "Average players on Steam, June 2021"
+       }
+      ],
+      "left": "SteamCharts",
+      "right": ""
+     }
+    ],
+    "seed": 180
+   },
+   "start": 7.4,
+   "dur": 17.98,
+   "cues": {
+    "pk": 4.1,
+    "jan": 9.2,
+    "jun": 13.83,
+    "L_p6_01": 0.4,
+    "E_p6_01": 8.72,
+    "L_p6_02": 9.17,
+    "E_p6_02": 13.35,
+    "L_p6_03": 13.8,
+    "E_p6_03": 17.08
+   },
+   "enter": "fade",
+   "lines": [
+    "p6_01",
+    "p6_02",
+    "p6_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.55
+    ],
+    [
+     "whoosh1",
+     7.4
+    ],
+    [
+     "whoosh1",
+     17.1
+    ],
+    [
+     "whoosh1",
+     21.73
+    ]
+   ]
+  },
+  {
+   "name": "nine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zten",
+      "at": 0,
+      "top": "Steam only. Innersloth has not published its mobile numbers.",
+      "goAt": [
+       "go",
+       -0.2
+      ],
+      "text": "On Steam, more than [[9 in 10]] were gone"
+     }
+    ],
+    "seed": 181,
+    "flat": true
+   },
+   "start": 25.38,
+   "dur": 11.6,
+   "cues": {
+    "go": 8.13,
+    "L_p6_04": 0.0,
+    "E_p6_04": 10.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     33.31
+    ]
+   ]
+  },
+  {
+   "name": "left",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_p_roll_squig",
+      "at": 0,
+      "frm": 62,
+      "len": 112.93,
+      "label": "Gone almost as fast as they came",
+      "labAt": [
+       "lab",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 114,
+    "flat": true
+   },
+   "start": 36.98,
+   "dur": 4.77,
+   "cues": {
+    "lab": 2.38,
+    "L_p6_05": 0.0,
+    "E_p6_05": 4.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "shape",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "cosplay1",
+      "at": 0,
+      "credit": "Tomasz Molina \u00b7 CC BY-SA 4.0",
+      "label": "It had become a [[shape]]",
+      "sub": "A fan costume at Pyrkon, 2022",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 41.75,
+   "dur": 4.48,
+   "cues": {
+    "lab": 3.11,
+    "L_p6_06": 0.0,
+    "E_p6_06": 3.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     41.75
+    ]
+   ]
+  },
+  {
+   "name": "fake",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "air_fake",
+      "at": 0,
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         496,
+         76,
+         801,
+         46
+        ],
+        "at": [
+         "m0",
+         -0.05
+        ]
+       }
+      ],
+      "cap": "innersloth.com, 18 March 2021",
+      "top": 58,
+      "crop": 348
+     }
+    ],
+    "seed": 116
+   },
+   "start": 46.23,
+   "dur": 6.41,
+   "cues": {
+    "m0": 3.43,
+    "L_p6_07": 0.0,
+    "E_p6_07": 5.71
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     46.23
+    ],
+    [
+     "mark",
+     49.61
+    ]
+   ]
+  },
+  {
+   "name": "nugget",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nuggets",
+      "at": 0,
+      "credit": "Evan-Amos \u00b7 Public domain",
+      "label": "A McDonald\u2019s chicken nugget",
+      "sub": "Not the one that was sold",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "fit": "contain",
+      "back": "#ffffff",
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "b": 0.9
+     }
+    ],
+    "seed": 117,
+    "flat": true
+   },
+   "start": 52.64,
+   "dur": 6.49,
+   "cues": {
+    "lab": 2.74,
+    "L_p6_08": 0.0,
+    "E_p6_08": 5.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     52.64
+    ]
+   ]
+  },
+  {
+   "name": "sold",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "pcg_nug",
+      "at": 0,
+      "w": 1500,
+      "hl": [],
+      "cap": "PC Gamer, 4 June 2021",
+      "top": 60,
+      "crop": 380,
+      "out": [
+       "sold",
+       -0.3
+      ]
+     },
+     {
+      "k": "znum",
+      "to": 99997,
+      "pre": "$",
+      "at": [
+       "sold",
+       -0.1
+      ],
+      "s": 250,
+      "cap": "After 184 bids on eBay",
+      "sub": "4 June 2021"
+     }
+    ],
+    "seed": 118
+   },
+   "start": 59.13,
+   "dur": 6.83,
+   "cues": {
+    "bids": 0.31,
+    "sold": 2.18,
+    "L_p6_09": 0.0,
+    "E_p6_09": 6.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.13
+    ],
+    [
+     "roll",
+     61.21,
+     62.41
+    ],
+    [
+     "land",
+     62.41
+    ]
+   ]
+  },
+  {
+   "name": "heads",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "cosplay2",
+      "at": 0,
+      "credit": "John Manard \u00b7 CC BY-SA 2.0",
+      "label": "Fewer players. Still everywhere.",
+      "sub": "GalaxyCon Richmond, 2023",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "pos": "50% 25%",
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 119,
+    "flat": true
+   },
+   "start": 65.96,
+   "dur": 4.98,
+   "cues": {
+    "lab": 2.43,
+    "L_p6_10": -0.0,
+    "E_p6_10": 4.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     65.96
+    ]
+   ]
+  },
+  {
+   "name": "epic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "epic_hq",
+      "at": 0,
+      "credit": "Sergey Galyonkin \u00b7 CC BY-SA 2.0",
+      "label": "A much bigger company noticed",
+      "sub": "Epic Games",
+      "labAt": [
+       "lab",
+       -0.15
+      ],
+      "zoom": [
+       1.03,
+       1.11
+      ]
+     }
+    ],
+    "seed": 120,
+    "flat": true
+   },
+   "start": 70.94,
+   "dur": 4.139,
+   "cues": {
+    "lab": 1.54,
+    "L_p6_11": -0.0,
+    "E_p6_11": 2.939
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     70.94
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 7.8,
+   "dur": 8.32,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_01.wav",
+   "text": "On Steam, Among Us peaked in September 2020, with 438,524 people playing at once."
+  },
+  {
+   "id": "p6_02",
+   "start": 16.57,
+   "dur": 4.18,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_02.wav",
+   "text": "In January 2021, the average was about 42,000."
+  },
+  {
+   "id": "p6_03",
+   "start": 21.2,
+   "dur": 3.28,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_03.wav",
+   "text": "By June 2021, it was under 10,000."
+  },
+  {
+   "id": "p6_04",
+   "start": 25.38,
+   "dur": 10.8,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_04.wav",
+   "text": "These are Steam's numbers only. Most people played on phones, and Innersloth has not published those. But on the one platform we can measure, more than nine players in ten were gone."
+  },
+  {
+   "id": "p6_05",
+   "start": 36.98,
+   "dur": 4.12,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_05.wav",
+   "text": "The crowd that arrived in a single month had left almost as fast."
+  },
+  {
+   "id": "p6_06",
+   "start": 41.75,
+   "dur": 3.88,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_06.wav",
+   "text": "The game had become something else, though. It had become a shape."
+  },
+  {
+   "id": "p6_07",
+   "start": 46.23,
+   "dur": 5.71,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_07.wav",
+   "text": "The crewmate was on shirts, on toys, and on a great deal of merchandise that Innersloth never made."
+  },
+  {
+   "id": "p6_08",
+   "start": 52.64,
+   "dur": 5.84,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_08.wav",
+   "text": "In June 2021, someone put a McDonald's chicken nugget on eBay, because it looked a bit like a crewmate."
+  },
+  {
+   "id": "p6_09",
+   "start": 59.13,
+   "dur": 6.13,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_09.wav",
+   "text": "After 184 bids, it sold for 99,997 dollars."
+  },
+  {
+   "id": "p6_10",
+   "start": 65.96,
+   "dur": 4.33,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_10.wav",
+   "text": "A game can lose its players, and keep its place in people's heads."
+  },
+  {
+   "id": "p6_11",
+   "start": 70.94,
+   "dur": 2.939,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p6_11.wav",
+   "text": "And that summer, a much bigger company noticed."
+  }
+ ],
+ "t0": 730.06
+}

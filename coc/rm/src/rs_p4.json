@@ -1,0 +1,1466 @@
+{
+ "total": 113.517,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "cc_chapter",
+   "props": {
+    "n": 4,
+    "title": "Clan Wars",
+    "q": "What happens when the clans can finally clash?",
+    "photo": "ls_war"
+   },
+   "start": 0.0,
+   "dur": 7.8,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "clan",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_th8",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": -2
+       }
+      ],
+      "walls": {
+       "r": 4.5,
+       "at": -2,
+       "per": 0.006
+      }
+     },
+     {
+      "k": "cc_chat",
+      "at": 0,
+      "clan": "Your clan",
+      "info": "Before April 2014",
+      "msgs": [
+       {
+        "kind": "join",
+        "text": "You joined the clan",
+        "at": [
+         "j",
+         -0.1
+        ]
+       },
+       {
+        "name": "Clan mate",
+        "role": "Elder",
+        "text": "Requesting troops",
+        "kind": "req",
+        "to": 10,
+        "of": 10,
+        "at": [
+         "chat",
+         -0.1
+        ],
+        "fillAt": [
+         "don",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 7.8,
+   "dur": 5.523,
+   "cues": {
+    "j": 0.98,
+    "chat": 2.38,
+    "don": 3.25,
+    "L_p4_01": 0.4,
+    "E_p4_01": 4.623
+   },
+   "enter": "fade",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "pop",
+     7.8
+    ],
+    [
+     "tick",
+     7.8
+    ],
+    [
+     "ui",
+     7.8
+    ],
+    [
+     "tick",
+     8.68
+    ],
+    [
+     "roll",
+     10.08,
+     11.28
+    ],
+    [
+     "land",
+     11.28
+    ]
+   ]
+  },
+  {
+   "name": "solo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "cw_f",
+      "at": 0,
+      "sub": "One player against one village",
+      "title": "Every attack",
+      "subAt": [
+       "one",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 54,
+    "flat": true
+   },
+   "start": 13.323,
+   "dur": 4.41,
+   "cues": {
+    "one": 1.26,
+    "v": 2.49,
+    "L_p4_02": -0.0,
+    "E_p4_02": 3.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.323
+    ]
+   ]
+  },
+  {
+   "name": "cw",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "cw_a",
+      "at": 0,
+      "label": "Clan Wars",
+      "sub": "9 April 2014",
+      "labAt": [
+       "cw",
+       -0.3
+      ],
+      "ls": 84
+     }
+    ],
+    "seed": 55,
+    "flat": true
+   },
+   "start": 17.733,
+   "dur": 6.52,
+   "cues": {
+    "d": 0.25,
+    "ch": 2.53,
+    "cw": 4.47,
+    "L_p4_03": 0.0,
+    "E_p4_03": 5.62
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     17.733
+    ]
+   ]
+  },
+  {
+   "name": "war",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "cw_c",
+      "at": 0,
+      "out": [
+       "L_p4_05",
+       -0.2
+      ],
+      "caps": [
+       {
+        "at": [
+         "m",
+         -0.3
+        ],
+        "text": "Two clans are matched"
+       },
+       {
+        "at": [
+         "prep",
+         -0.2
+        ],
+        "text": "Preparation Day"
+       },
+       {
+        "at": [
+         "bat",
+         -0.2
+        ],
+        "text": "Battle Day",
+        "c": "#ff9a88"
+       }
+      ]
+     },
+     {
+      "k": "cc_war",
+      "at": [
+       "L_p4_05",
+       -0.2
+      ],
+      "a": {
+       "name": "Your clan"
+      },
+      "b": {
+       "name": "Enemy clan"
+      },
+      "n": 5,
+      "phases": [
+       {
+        "at": [
+         "two",
+         -0.3
+        ],
+        "text": "Two attacks each",
+        "c": "#ffe45c"
+       },
+       {
+        "at": [
+         "most",
+         -0.3
+        ],
+        "text": "Most stars wins",
+        "c": "#ffe45c"
+       }
+      ],
+      "hits": [
+       {
+        "side": 0,
+        "row": 0,
+        "stars": 2,
+        "at": [
+         "two",
+         0.4
+        ]
+       },
+       {
+        "side": 1,
+        "row": 1,
+        "stars": 1,
+        "at": [
+         "two",
+         1.1
+        ]
+       },
+       {
+        "side": 0,
+        "row": 1,
+        "stars": 3,
+        "at": [
+         "three",
+         0
+        ]
+       },
+       {
+        "side": 1,
+        "row": 0,
+        "stars": 2,
+        "at": [
+         "three",
+         1.0
+        ]
+       },
+       {
+        "side": 0,
+        "row": 2,
+        "stars": 3,
+        "at": [
+         "dest",
+         -0.3
+        ]
+       },
+       {
+        "side": 1,
+        "row": 3,
+        "stars": 2,
+        "at": [
+         "dest",
+         0.8
+        ]
+       },
+       {
+        "side": 0,
+        "row": 3,
+        "stars": 3,
+        "at": [
+         "most",
+         -0.6
+        ]
+       },
+       {
+        "side": 0,
+        "row": 4,
+        "stars": 3,
+        "at": [
+         "most",
+         0.2
+        ]
+       },
+       {
+        "side": 1,
+        "row": 4,
+        "stars": 1,
+        "at": [
+         "loot",
+         0
+        ]
+       }
+      ],
+      "foot": null,
+      "footAt": [
+       "watch",
+       -0.8
+      ],
+      "out": [
+       "L_p4_06b",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_video",
+      "src": "cw_d",
+      "at": [
+       "L_p4_06b",
+       -0.2
+      ],
+      "label": "Every attack can be watched by the whole clan",
+      "ls": 48,
+      "labAt": [
+       "watch",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 56,
+    "flat": true
+   },
+   "start": 24.253,
+   "dur": 23.46,
+   "cues": {
+    "m": 0.72,
+    "prep": 1.86,
+    "bat": 3.06,
+    "two": 5.67,
+    "three": 8.03,
+    "dest": 12.24,
+    "most": 15.01,
+    "loot": 17.11,
+    "watch": 20.39,
+    "L_p4_04": 0.0,
+    "E_p4_04": 4.03,
+    "L_p4_05": 4.68,
+    "E_p4_05": 9.47,
+    "L_p4_05b": 10.12,
+    "E_p4_05b": 13.72,
+    "L_p4_06": 14.37,
+    "E_p4_06": 17.9,
+    "L_p4_06b": 18.55,
+    "E_p4_06b": 22.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04",
+    "p4_05",
+    "p4_05b",
+    "p4_06",
+    "p4_06b"
+   ],
+   "snd": [
+    [
+     "ui",
+     24.253
+    ],
+    [
+     "tick",
+     24.673
+    ],
+    [
+     "tick",
+     25.913
+    ],
+    [
+     "tick",
+     27.113
+    ],
+    [
+     "ui",
+     28.733
+    ],
+    [
+     "tick",
+     29.623
+    ],
+    [
+     "tick",
+     38.963
+    ],
+    [
+     "tick",
+     30.323
+    ],
+    [
+     "tick",
+     31.023
+    ],
+    [
+     "tick",
+     32.283
+    ],
+    [
+     "tick",
+     33.283
+    ],
+    [
+     "tick",
+     36.193
+    ],
+    [
+     "tick",
+     37.293
+    ],
+    [
+     "tick",
+     38.663
+    ],
+    [
+     "tick",
+     39.463
+    ],
+    [
+     "tick",
+     41.363
+    ],
+    [
+     "ui",
+     42.603
+    ]
+   ]
+  },
+  {
+   "name": "rough",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_clouds",
+      "at": 0,
+      "text": "Searching for opponents",
+      "dots": true,
+      "close": 0.05,
+      "top": "Launch day",
+      "sub": "Players complained of long waits and glitches",
+      "subAt": [
+       "w",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 57,
+    "flat": true
+   },
+   "start": 47.713,
+   "dur": 5.2,
+   "cues": {
+    "r": 0.76,
+    "w": 2.54,
+    "L_p4_07": 0.0,
+    "E_p4_07": 4.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.713
+    ]
+   ]
+  },
+  {
+   "name": "team",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "th12_c",
+      "at": 0
+     },
+     {
+      "k": "cc_chat",
+      "at": 0,
+      "clan": "Your clan",
+      "info": "War day",
+      "msgs": [
+       {
+        "kind": "join",
+        "text": "War day: every member has two attacks",
+        "at": [
+         "team",
+         -0.3
+        ]
+       }
+      ],
+      "big": {
+       "text": "49",
+       "s": 240,
+       "top": "Other people counting on your attack",
+       "at": [
+        "n",
+        -0.3
+       ]
+      }
+     }
+    ],
+    "seed": 58,
+    "flat": true
+   },
+   "start": 52.913,
+   "dur": 7.93,
+   "cues": {
+    "solo": 0.7,
+    "team": 1.93,
+    "n": 3.56,
+    "L_p4_08": 0.0,
+    "E_p4_08": 6.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     52.913
+    ],
+    [
+     "ui",
+     52.913
+    ],
+    [
+     "tick",
+     54.543
+    ],
+    [
+     "tick",
+     56.173
+    ]
+   ]
+  },
+  {
+   "name": "ad",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "stadium",
+      "at": 0,
+      "credit": "Gage Skidmore from Peoria, AZ, United States of America \u00b7 CC BY-SA 2.0",
+      "b": 0.5,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_video",
+      "src": "rev_a",
+      "at": [
+       "L_p4_10",
+       -0.3
+      ],
+      "label": "Super Bowl XLIX \u00b7 February 2015",
+      "sub": "60 seconds, about $9M",
+      "ls": 46,
+      "labAt": [
+       "six",
+       -0.6
+      ],
+      "subAt": [
+       "n",
+       -0.2
+      ]
+     },
+     {
+      "k": "cc_clouds",
+      "at": 0,
+      "text": "Then came the advert",
+      "close": 0.05,
+      "open": [
+       "L_p4_10",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 59,
+    "flat": true
+   },
+   "start": 60.843,
+   "dur": 10.21,
+   "cues": {
+    "ad": 0.7,
+    "sb": 2.33,
+    "six": 5.84,
+    "n": 7.52,
+    "L_p4_09": 0.0,
+    "E_p4_09": 1.45,
+    "L_p4_10": 2.3,
+    "E_p4_10": 9.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09",
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     60.843
+    ],
+    [
+     "ui",
+     62.843
+    ],
+    [
+     "ui",
+     60.843
+    ]
+   ]
+  },
+  {
+   "name": "neeson",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "rev_c",
+      "at": 0,
+      "out": [
+       "tak",
+       -0.8
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "p_neeson",
+      "at": [
+       "tak",
+       -0.8
+      ],
+      "credit": "Liam Neeson, 2008 \u00b7 Karen Seto / ???? from Toronto, Canada \u00b7 CC BY 2.0",
+      "label": "Liam Neeson",
+      "sub": "A parody of his film Taken:\nrevenge on the player who raided his village",
+      "subAt": [
+       "tak",
+       -0.2
+      ],
+      "pos": "50% 25%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4,
+      "labAt": [
+       "tak",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 60,
+    "flat": true
+   },
+   "start": 71.053,
+   "dur": 8.01,
+   "cues": {
+    "ln": 0.03,
+    "tak": 3.27,
+    "rev": 4.63,
+    "L_p4_11": 0.0,
+    "E_p4_11": 7.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     71.053
+    ],
+    [
+     "paper",
+     73.323
+    ]
+   ]
+  },
+  {
+   "name": "yt",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_video",
+      "src": "rev_d",
+      "at": 0
+     },
+     {
+      "k": "cc_result",
+      "at": 0,
+      "veil": 0.4,
+      "title": "Most viewed",
+      "sub": "Super Bowl adverts on YouTube, 2015",
+      "stars": [
+       [
+        "mv",
+        -0.1
+       ],
+       [
+        "mv",
+        0.15
+       ],
+       [
+        "mv",
+        0.4
+       ]
+      ],
+      "rows": [
+       {
+        "label": "Viewers' vote for favourite",
+        "k": "blue",
+        "text": "2nd place",
+        "at": [
+         "sec",
+         -0.4
+        ],
+        "lw": 640
+       }
+      ]
+     }
+    ],
+    "seed": 61,
+    "flat": true
+   },
+   "start": 79.063,
+   "dur": 8.8,
+   "cues": {
+    "mv": 0.57,
+    "vote": 5.62,
+    "sec": 6.99,
+    "L_p4_12": 0.0,
+    "E_p4_12": 3.72,
+    "L_p4_12b": 4.37,
+    "E_p4_12b": 7.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12",
+    "p4_12b"
+   ],
+   "snd": [
+    [
+     "ui",
+     79.063
+    ],
+    [
+     "ui",
+     79.063
+    ],
+    [
+     "tick",
+     85.653
+    ]
+   ]
+  },
+  {
+   "name": "top",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "s4b",
+      "at": 0,
+      "credit": "Maurizio Pesce from Milan, Italia \u00b7 CC BY 2.0",
+      "out": [
+       "tg",
+       -0.6
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "gplaybooth",
+      "at": [
+       "tg",
+       -0.6
+      ],
+      "credit": "Solomon203 \u00b7 CC BY-SA 4.0",
+      "label": "Top grossing",
+      "sub": "App Store and Google Play, 2015",
+      "labAt": [
+       "tg",
+       -0.3
+      ],
+      "out": [
+       "n",
+       -0.7
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.96,
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "phones5",
+      "at": [
+       "n",
+       -0.7
+      ],
+      "credit": "Kskhh \u00b7 CC BY-SA 4.0",
+      "b": 0.7,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "sat": 1.0,
+      "vig": 0.4
+     },
+     {
+      "k": "cc_hud",
+      "at": [
+       "n",
+       -0.5
+      ],
+      "hud": {
+       "battle": false,
+       "shop": false
+      },
+      "big": {
+       "at": [
+        "n",
+        -0.4
+       ],
+       "text": "$1.5M",
+       "s": 220,
+       "y": 330,
+       "sub": "a day, about",
+       "ss": 60
+      }
+     }
+    ],
+    "seed": 62,
+    "flat": true
+   },
+   "start": 87.863,
+   "dur": 10.03,
+   "cues": {
+    "y": 0.33,
+    "tg": 2.6,
+    "n": 6.41,
+    "L_p4_13": 0.0,
+    "E_p4_13": 9.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     87.863
+    ],
+    [
+     "paper",
+     89.663
+    ],
+    [
+     "paper",
+     93.373
+    ],
+    [
+     "ui",
+     93.773
+    ],
+    [
+     "tick",
+     93.873
+    ]
+   ]
+  },
+  {
+   "name": "rev15",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_bars",
+      "at": 0,
+      "veil": 0.25,
+      "title": "2015",
+      "rows": [
+       {
+        "k": "gold",
+        "sp": "s_gold_storage",
+        "label": "Supercell's revenue",
+        "to": 2.3,
+        "dec": 1,
+        "pre": "$",
+        "unit": "B",
+        "at": [
+         "n",
+         -0.3
+        ],
+        "show": 0.3,
+        "dur": 1.4
+       },
+       {
+        "k": "blue",
+        "sp": "s_th10",
+        "label": "SoftBank's stake, from June",
+        "to": 73,
+        "unit": "%",
+        "frac": 0.73,
+        "at": [
+         "p",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 63,
+    "flat": true,
+    "bg": [
+     {
+      "src": "hq2",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 0,
+      "fade": 0.01,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "out": 3.1566666666666663
+     },
+     {
+      "src": "hq3",
+      "cap": "Vadelmavene \u00b7 CC BY-SA 4.0",
+      "at": 3.0066666666666664,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.12,
+       1.03
+      ],
+      "out": 6.413333333333333
+     },
+     {
+      "src": "softbank",
+      "cap": "\u3063 \u00b7 CC BY-SA 3.0",
+      "at": 6.263333333333333,
+      "fade": 0.5,
+      "b": 0.84,
+      "sat": 1.0,
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     }
+    ]
+   },
+   "start": 97.893,
+   "dur": 9.77,
+   "cues": {
+    "n": 1.98,
+    "p": 7.3,
+    "L_p4_14": 0.0,
+    "E_p4_14": 4.22,
+    "L_p4_15": 4.87,
+    "E_p4_15": 8.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14",
+    "p4_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     97.893
+    ],
+    [
+     "roll",
+     99.573,
+     100.973
+    ],
+    [
+     "land",
+     100.973
+    ],
+    [
+     "roll",
+     104.893,
+     106.093
+    ],
+    [
+     "land",
+     106.093
+    ]
+   ]
+  },
+  {
+   "name": "rule",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cc_village",
+      "at": 0,
+      "items": [
+       {
+        "sp": "s_th10",
+        "i": 0,
+        "j": 0,
+        "w": 230,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_storage",
+        "i": -3,
+        "j": 1,
+        "w": 120,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_storage",
+        "i": 1,
+        "j": -3,
+        "w": 125,
+        "at": -2
+       },
+       {
+        "sp": "s_gold_mine",
+        "i": -4,
+        "j": -2,
+        "w": 105,
+        "at": -2
+       },
+       {
+        "sp": "s_elixir_col",
+        "i": -2,
+        "j": -4,
+        "w": 92,
+        "at": -2
+       },
+       {
+        "sp": "s_cannon",
+        "i": 3,
+        "j": 1,
+        "w": 100,
+        "at": -2
+       },
+       {
+        "sp": "s_archer",
+        "i": 1,
+        "j": 3,
+        "w": 78,
+        "at": -2
+       },
+       {
+        "sp": "s_builder_hut",
+        "i": 6,
+        "j": -5,
+        "w": 76,
+        "at": -2
+       },
+       {
+        "sp": "s_clan_castle",
+        "i": -3,
+        "j": 4,
+        "w": 120,
+        "at": -2
+       }
+      ],
+      "title": "Everything was going up",
+      "sub": "Then the game changed one rule",
+      "subAt": [
+       "then",
+       0
+      ],
+      "shield": {
+       "at": [
+        "rule",
+        -0.4
+       ],
+       "i": 0,
+       "j": 0,
+       "rx": 520,
+       "ry": 330
+      },
+      "walls": {
+       "r": 4.5,
+       "at": -2,
+       "per": 0.006
+      }
+     }
+    ],
+    "seed": 64,
+    "flat": true
+   },
+   "start": 107.663,
+   "dur": 5.554,
+   "cues": {
+    "up": 0.76,
+    "then": 1.73,
+    "rule": 3.25,
+    "L_p4_16": -0.0,
+    "E_p4_16": 4.154
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "pop",
+     107.663
+    ],
+    [
+     "tick",
+     110.513
+    ],
+    [
+     "tick",
+     107.663
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 8.2,
+   "dur": 4.223,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_01.wav",
+   "text": "Players could join a clan. They could chat, and donate troops to each other."
+  },
+  {
+   "id": "p4_02",
+   "start": 13.323,
+   "dur": 3.51,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_02.wav",
+   "text": "But every attack was one player against one village."
+  },
+  {
+   "id": "p4_03",
+   "start": 17.733,
+   "dur": 5.62,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_03.wav",
+   "text": "On the 9th of April 2014, that changed, with an update called Clan Wars."
+  },
+  {
+   "id": "p4_04",
+   "start": 24.253,
+   "dur": 4.03,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_04.wav",
+   "text": "Two clans are matched. There is a day to prepare, and a day of battle."
+  },
+  {
+   "id": "p4_05",
+   "start": 28.933,
+   "dur": 4.79,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_05.wav",
+   "text": "Every member gets two attacks. Every attack can earn up to three stars."
+  },
+  {
+   "id": "p4_05b",
+   "start": 34.373,
+   "dur": 3.6,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_05b.wav",
+   "text": "Three stars means the enemy village has been completely destroyed."
+  },
+  {
+   "id": "p4_06",
+   "start": 38.623,
+   "dur": 3.53,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_06.wav",
+   "text": "The clan with the most stars wins, and takes the bonus loot."
+  },
+  {
+   "id": "p4_06b",
+   "start": 42.803,
+   "dur": 3.91,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_06b.wav",
+   "text": "Win or lose, your clan mates can watch every attack you make."
+  },
+  {
+   "id": "p4_07",
+   "start": 47.713,
+   "dur": 4.3,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_07.wav",
+   "text": "The launch was rough. Players complained of long waits and glitches."
+  },
+  {
+   "id": "p4_08",
+   "start": 52.913,
+   "dur": 6.93,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_08.wav",
+   "text": "But it turned a solo habit into a team sport. Now, forty-nine other people were counting on your attack."
+  },
+  {
+   "id": "p4_09",
+   "start": 60.843,
+   "dur": 1.45,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_09.wav",
+   "text": "Then came the advert."
+  },
+  {
+   "id": "p4_10",
+   "start": 63.143,
+   "dur": 6.91,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_10.wav",
+   "text": "Super Bowl forty-nine, February 2015. Sixty seconds, for about 9 million dollars."
+  },
+  {
+   "id": "p4_11",
+   "start": 71.053,
+   "dur": 7.11,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_11.wav",
+   "text": "Liam Neeson sits in a coffee shop, in a parody of his film Taken, swearing revenge on the player who raided his village."
+  },
+  {
+   "id": "p4_12",
+   "start": 79.063,
+   "dur": 3.72,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_12.wav",
+   "text": "It became the most viewed Super Bowl advert of that year on YouTube."
+  },
+  {
+   "id": "p4_12b",
+   "start": 83.433,
+   "dur": 3.53,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_12b.wav",
+   "text": "When YouTube asked viewers to vote for their favourite, it came second."
+  },
+  {
+   "id": "p4_13",
+   "start": 87.863,
+   "dur": 9.13,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_13.wav",
+   "text": "In 2015, Clash of Clans was the top grossing app on both the App Store and Google Play, at about 1.5 million dollars a day."
+  },
+  {
+   "id": "p4_14",
+   "start": 97.893,
+   "dur": 4.22,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_14.wav",
+   "text": "Supercell's revenue for the year reached 2.3 billion dollars."
+  },
+  {
+   "id": "p4_15",
+   "start": 102.763,
+   "dur": 4.0,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_15.wav",
+   "text": "In June, SoftBank raised its stake to 73 percent."
+  },
+  {
+   "id": "p4_16",
+   "start": 107.663,
+   "dur": 4.154,
+   "file": "/private/tmp/claude-501/-Users-giovanni-Desktop-FINALLY-TROPICGAMES-HANDOFF-FINAL/5bb588d1-b7a9-40f5-9f19-ebb76a4ea8d7/scratchpad/coc2/va/coc/tts/ev/vincent/lines/p4_16.wav",
+   "text": "Everything was going up. And then the game changed one rule."
+  }
+ ],
+ "t0": 437.591
+}

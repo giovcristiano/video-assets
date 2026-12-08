@@ -1,0 +1,765 @@
+{
+ "total": 96.526,
+ "scenes": [
+  {
+   "name": "part12",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 12,
+    "title": "The Heir",
+    "q": "What is a [[famous name]] worth in court?",
+    "photo": "rb_bkknight",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "n11a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Chaleo Yoovidhya",
+      "text": "March 2012",
+      "at": 1.5,
+      "s": 150,
+      "sub": "he dies, aged 89",
+      "subAt": [
+       "a",
+       -0.3
+      ],
+      "out": 5.58
+     },
+     {
+      "k": "znum",
+      "to": 5,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.28,
+      "dur": 0.6,
+      "s": 320,
+      "cap": "his fortune, according to Forbes",
+      "sub": "NBC News \u00b7 Bloomberg"
+     }
+    ],
+    "seed": 248,
+    "bg": {
+     "src": "rb_bkkday",
+     "cap": "the Bangkok skyline \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 9.0,
+   "dur": 9.39,
+   "cues": {
+    "m": 2.9,
+    "a": 4.52,
+    "f": 7.08,
+    "L_x11_01": 1.09,
+    "E_x11_01": 8.89
+   },
+   "enter": "cut",
+   "lines": [
+    "x11_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     10.5
+    ],
+    [
+     "tick",
+     13.22
+    ],
+    [
+     "tick",
+     15.28
+    ]
+   ]
+  },
+  {
+   "name": "p8a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "split",
+      "at": 1.5,
+      "title": "Red Bull, as reported in 2023",
+      "parts": [
+       {
+        "pct": 49,
+        "label": "the Mateschitz side",
+        "tone": "dim",
+        "at": [
+         "f",
+         -1.2
+        ]
+       },
+       {
+        "pct": 51,
+        "label": "the Yoovidhya family",
+        "sub": "Thailand",
+        "at": [
+         "f",
+         -0.5
+        ]
+       }
+      ],
+      "note": "Fortune, November 2023",
+      "out": 3.93
+     },
+     {
+      "k": "zdate",
+      "text": "2012",
+      "at": 4.38,
+      "s": 200,
+      "sub": "the family name is in the news for another reason",
+      "subAt": [
+       "r",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 42,
+    "bg": {
+     "src": "rb_chao",
+     "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 18.39,
+   "dur": 8.646,
+   "cues": {
+    "f": 3.1,
+    "y": 4.88,
+    "r": 7.29,
+    "L_p8_01": 0.74,
+    "E_p8_01": 8.246
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.89
+    ],
+    [
+     "pop",
+     20.29
+    ],
+    [
+     "pop",
+     20.99
+    ],
+    [
+     "ui",
+     22.77
+    ]
+   ]
+  },
+  {
+   "name": "p8b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Bangkok",
+      "text": "3 September 2012",
+      "at": 0.78,
+      "s": 140,
+      "out": 2.55
+     },
+     {
+      "k": "plines",
+      "src": "rb_ferrari",
+      "at": 3.0,
+      "lines": [
+       {
+        "text": "a Ferrari hits a police officer on a motorcycle",
+        "at": [
+         "f",
+         -0.3
+        ],
+        "s": 56
+       },
+       {
+        "text": "the officer dies",
+        "at": [
+         "o",
+         -0.2
+        ],
+        "s": 56,
+        "tone": "text"
+       }
+      ],
+      "credit": "a Ferrari FF (not the car in the case) \u00b7 Alexander Migl \u00b7 CC BY-SA 4.0",
+      "over": "NPR, July 2020",
+      "out": 8.56
+     },
+     {
+      "k": "zwords",
+      "text": "Vorayuth Yoovidhya",
+      "at": 9.01,
+      "s": 104,
+      "top": "the driver, 27 years old",
+      "by": "a grandson of Chaleo Yoovidhya",
+      "byAt": [
+       "g",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 249,
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_bkknight",
+      "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 7.6
+     },
+     {
+      "src": "rb_ferrari",
+      "cap": "a Ferrari FF (not the car in the case) \u00b7 Alexander Migl \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.3,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 27.036,
+   "dur": 14.6,
+   "cues": {
+    "d": 1.38,
+    "b": 2.76,
+    "f": 3.7,
+    "o": 6.99,
+    "v": 9.51,
+    "a": 11.17,
+    "g": 12.73,
+    "L_p8_02": 1.1,
+    "E_p8_02": 8.03,
+    "L_p8_03": 8.53,
+    "E_p8_03": 14.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02",
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.816
+    ],
+    [
+     "tick",
+     30.436
+    ],
+    [
+     "tick",
+     33.826
+    ],
+    [
+     "tick",
+     36.246
+    ],
+    [
+     "tick",
+     39.266
+    ]
+   ]
+  },
+  {
+   "name": "p8c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_thpolice",
+      "at": 1.5,
+      "lines": [
+       {
+        "text": "first, he said his chauffeur had been driving",
+        "at": [
+         "c",
+         -1.2
+        ],
+        "s": 50
+       },
+       {
+        "text": "then admitted he was at the wheel",
+        "at": [
+         "w",
+         -1.2
+        ],
+        "s": 50
+       },
+       {
+        "text": "charged, and released on bail",
+        "at": [
+         "b",
+         -0.9
+        ],
+        "s": 50
+       },
+       {
+        "text": "missed his court dates",
+        "at": [
+         "m",
+         -0.5
+        ],
+        "s": 50
+       },
+       {
+        "text": "2017: left the country",
+        "at": [
+         "l",
+         -0.5
+        ],
+        "s": 50,
+        "tone": "text"
+       }
+      ],
+      "credit": "Royal Thai Police headquarters, Bangkok \u00b7 Chainwit. \u00b7 CC BY 4.0",
+      "over": "what followed, as reported by NPR"
+     }
+    ],
+    "seed": 250,
+    "bg": {
+     "src": "rb_thpolice",
+     "cap": "Royal Thai Police headquarters, Bangkok \u00b7 Chainwit. \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 41.636,
+   "dur": 14.55,
+   "cues": {
+    "c": 3.1,
+    "w": 6.25,
+    "b": 8.91,
+    "m": 10.26,
+    "l": 11.91,
+    "L_p8_04": 0.99,
+    "E_p8_04": 6.75,
+    "L_p8_05": 7.2,
+    "E_p8_05": 9.4,
+    "L_p8_06": 9.85,
+    "E_p8_06": 14.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04",
+    "p8_05",
+    "p8_06"
+   ],
+   "snd": [
+    [
+     "tick",
+     43.536
+    ],
+    [
+     "tick",
+     46.686
+    ],
+    [
+     "tick",
+     49.646
+    ],
+    [
+     "tick",
+     51.396
+    ],
+    [
+     "tick",
+     53.046
+    ]
+   ]
+  },
+  {
+   "name": "p8d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_sukhumvit",
+      "at": 0.67,
+      "lines": [
+       {
+        "text": "July 2020: the Thai authorities drop every charge",
+        "at": [
+         "d",
+         -0.8
+        ],
+        "s": 54
+       },
+       {
+        "text": "a public outcry",
+        "at": [
+         "o",
+         -0.5
+        ],
+        "s": 54
+       },
+       {
+        "text": "August: new charges are filed",
+        "at": [
+         "n",
+         -0.5
+        ],
+        "s": 54,
+        "tone": "text"
+       }
+      ],
+      "credit": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0"
+     }
+    ],
+    "seed": 251,
+    "bg": {
+     "src": "rb_sukhumvit",
+     "cap": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 56.186,
+   "dur": 10.05,
+   "cues": {
+    "j": 1.27,
+    "d": 3.62,
+    "o": 6.46,
+    "n": 7.31,
+    "L_p8_07": 1.1,
+    "E_p8_07": 5.14,
+    "L_p8_08": 5.64,
+    "E_p8_08": 9.65
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07",
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "tick",
+     59.006
+    ],
+    [
+     "tick",
+     62.146
+    ],
+    [
+     "tick",
+     62.996
+    ]
+   ]
+  },
+  {
+   "name": "p8e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Bangkok: Thailand's court for corruption cases",
+      "text": "April 2025",
+      "at": 0.0,
+      "s": 150,
+      "out": 1.25
+     },
+     {
+      "k": "zwords",
+      "text": "two former prosecutors,\n[[sentenced to prison]]",
+      "at": 1.7,
+      "s": 88,
+      "top": "three years and two years \u00b7 The Nation, via The Star",
+      "by": "for altering statements to lower the car's recorded speed \u00b7 the case went to appeal",
+      "byAt": [
+       "r",
+       -1.6
+      ]
+     }
+    ],
+    "seed": 252,
+    "flat": true
+   },
+   "start": 66.236,
+   "dur": 10.89,
+   "cues": {
+    "a": 0.18,
+    "s": 2.6,
+    "r": 7.65,
+    "p": 9.82,
+    "L_p8_09": 0.0,
+    "E_p8_09": 10.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     66.236
+    ],
+    [
+     "tick",
+     67.936
+    ],
+    [
+     "tick",
+     69.036
+    ],
+    [
+     "tick",
+     72.286
+    ],
+    [
+     "tick",
+     75.256
+    ]
+   ]
+  },
+  {
+   "name": "p8f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "he has [[not stood trial]]",
+      "at": 1.5,
+      "s": 100,
+      "textAt": [
+       "t",
+       -0.9
+      ],
+      "by": "April 2025: still a fugitive",
+      "byAt": [
+       "f",
+       -0.9
+      ],
+      "out": 7.83
+     },
+     {
+      "k": "zdate",
+      "top": "the last charge expires",
+      "text": "3 September 2027",
+      "at": 8.28,
+      "s": 140,
+      "out": 12.06
+     },
+     {
+      "k": "zwords",
+      "text": "the case is against him,\n[[not the company]]",
+      "at": 12.51,
+      "s": 84
+     }
+    ],
+    "seed": 253,
+    "flat": true,
+    "bg": {
+     "src": "rb_bkknight",
+     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 77.126,
+   "dur": 17.45,
+   "cues": {
+    "t": 2.7,
+    "f": 5.49,
+    "e": 8.08,
+    "d": 8.88,
+    "c": 13.71,
+    "n": 15.53,
+    "L_p8_10": 0.66,
+    "E_p8_10": 6.29,
+    "L_p8_11": 6.79,
+    "E_p8_11": 11.19,
+    "L_p8_12": 11.74,
+    "E_p8_12": 16.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_10",
+    "p8_11",
+    "p8_12"
+   ],
+   "snd": [
+    [
+     "tick",
+     78.926
+    ],
+    [
+     "tick",
+     81.716
+    ],
+    [
+     "ui",
+     85.406
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 94.576,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "x11_01",
+   "start": 10.09,
+   "dur": 7.8,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x11_01.wav",
+   "text": "Chaleo Yoovidhya died in March 2012, at 89. Forbes had put his fortune at $5 billion."
+  },
+  {
+   "id": "p8_01",
+   "start": 19.13,
+   "dur": 7.506,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_01.wav",
+   "text": "A large share of Red Bull still belonged to the family in Thailand. And in 2012, their name was in the news for another reason."
+  },
+  {
+   "id": "p8_02",
+   "start": 28.136,
+   "dur": 6.93,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_02.wav",
+   "text": "On the 3rd of September, in Bangkok, a Ferrari hit a police officer on a motorcycle. The officer died."
+  },
+  {
+   "id": "p8_03",
+   "start": 35.566,
+   "dur": 5.67,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_03.wav",
+   "text": "The driver was Vorayuth Yoovidhya, 27 years old, a grandson of Chaleo."
+  },
+  {
+   "id": "p8_04",
+   "start": 42.626,
+   "dur": 5.76,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_04.wav",
+   "text": "NPR reported that he first said his chauffeur had been driving, then admitted that he was at the wheel."
+  },
+  {
+   "id": "p8_05",
+   "start": 48.836,
+   "dur": 2.2,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_05.wav",
+   "text": "He was charged, and released on bail."
+  },
+  {
+   "id": "p8_06",
+   "start": 51.486,
+   "dur": 4.3,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_06.wav",
+   "text": "He then missed his court dates. In 2017, he left the country."
+  },
+  {
+   "id": "p8_07",
+   "start": 57.286,
+   "dur": 4.04,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_07.wav",
+   "text": "In July 2020, the Thai authorities dropped every charge."
+  },
+  {
+   "id": "p8_08",
+   "start": 61.826,
+   "dur": 4.01,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_08.wav",
+   "text": "After a public outcry, new charges were filed the following month."
+  },
+  {
+   "id": "p8_09",
+   "start": 66.236,
+   "dur": 10.39,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_09.wav",
+   "text": "In April 2025, a Thai court sentenced two former prosecutors to prison, for altering statements to lower the recorded speed of the car. The case went to appeal."
+  },
+  {
+   "id": "p8_10",
+   "start": 77.786,
+   "dur": 5.63,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_10.wav",
+   "text": "Vorayuth himself has not stood trial. At the time of that ruling, he was still a fugitive."
+  },
+  {
+   "id": "p8_11",
+   "start": 83.916,
+   "dur": 4.4,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_11.wav",
+   "text": "The last charge against him expires on the 3rd of September, 2027."
+  },
+  {
+   "id": "p8_12",
+   "start": 88.866,
+   "dur": 4.71,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p8_12.wav",
+   "text": "The case is against him, not the company. But it carries the family name."
+  }
+ ],
+ "t0": 1717.377
+}

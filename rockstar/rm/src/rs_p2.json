@@ -1,0 +1,1272 @@
+{
+ "total": 167.469,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "Outrage",
+    "q": "What happens when a [[publicist]] is hired to make people [[angry]]?",
+    "photo": "gta1_street",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "clifford",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Max Clifford",
+      "role": "publicist, hired by BMG for the launch",
+      "photo": "p_clifford",
+      "at": 0.48,
+      "nameAt": [
+       "mc",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 28
+   },
+   "start": 9.0,
+   "dur": 2.347,
+   "cues": {
+    "mc": 0.88,
+    "L_p2_01": 0.0,
+    "E_p2_01": 1.947
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.48
+    ]
+   ]
+  },
+  {
+   "name": "outcry",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "Mike Dailly, DMA programmer",
+      "text": "\"Max Clifford was the real genius here... He designed all the outcry, which pretty much guaranteed [[MPs]] would get involved.\"",
+      "at": 0.25,
+      "type": 4.2,
+      "typeAt": [
+       "des",
+       -0.5
+      ],
+      "s": 60,
+      "wt": 400,
+      "by": "in Grand Thieves & Tomb Raiders, Magnus Anderson and Rebecca Levene (2012)"
+     }
+    ],
+    "seed": 29
+   },
+   "start": 11.347,
+   "dur": 9.855,
+   "cues": {
+    "prog": 1.74,
+    "des": 3.58,
+    "mps": 7.775,
+    "L_p2_02": 0.0,
+    "E_p2_02": 5.465,
+    "L_p2_03": 5.715,
+    "E_p2_03": 9.355
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02",
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "type",
+     14.427,
+     4.2,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "leverage",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "David Jones",
+      "role": "founder, DMA Design",
+      "photo": "p_jones",
+      "at": 0.0,
+      "quote": "Clifford: \"I understand exactly what you're facing. Here's how we'll basically just [[leverage]] it.\"",
+      "quoteAt": [
+       "und",
+       -0.1
+      ],
+      "qs": 44,
+      "tw": 980,
+      "pw": 380,
+      "ph": 470
+     }
+    ],
+    "seed": 30
+   },
+   "start": 21.202,
+   "dur": 12.19,
+   "cues": {
+    "dj": 0.03,
+    "und": 2.96,
+    "every": 9.65,
+    "L_p2_04": 0.0,
+    "E_p2_04": 7.71,
+    "L_p2_05": 8.06,
+    "E_p2_05": 11.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04",
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     21.202
+    ]
+   ]
+  },
+  {
+   "name": "wanted",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stars",
+      "at": 0.39,
+      "ats": [
+       [
+        "small",
+        0.2
+       ],
+       [
+        "scrape",
+        0
+       ],
+       [
+        "thou",
+        0
+       ],
+       [
+        "mail",
+        0
+       ],
+       [
+        "now",
+        0
+       ]
+      ],
+      "size": 110,
+      "gap": 24,
+      "dy": -330
+     },
+     {
+      "k": "zwords",
+      "text": "a driving ban\n(it was a minor scrape)",
+      "at": 4.985,
+      "s": 58,
+      "out": 7.715,
+      "dy": 80
+     },
+     {
+      "k": "zwords",
+      "text": "thousands of copies stolen from a warehouse\n(a planted story)",
+      "at": 8.165,
+      "s": 54,
+      "out": 13.135,
+      "dy": 80
+     },
+     {
+      "k": "zwords",
+      "text": "\"Nice little plant story there.\"",
+      "by": "David Jones",
+      "at": 13.585,
+      "s": 60,
+      "out": 15.775,
+      "dy": 80
+     },
+     {
+      "k": "zwords",
+      "top": "Daily Mail, 1997",
+      "text": "CRIMINAL COMPUTER GAME THAT GLORIFIES HIT AND RUN THUGS",
+      "at": 17.505,
+      "s": 58,
+      "wt": 600,
+      "out": 22.445,
+      "dy": 90
+     },
+     {
+      "k": "zwords",
+      "top": "News of the World, 1997",
+      "text": "BAN CRIMINAL VIDEO GAME",
+      "at": 22.895,
+      "s": 84,
+      "wt": 600,
+      "dy": 90,
+      "by": "headlines as quoted in Grand Thieves & Tomb Raiders (2012)"
+     }
+    ],
+    "seed": 31,
+    "flat": true
+   },
+   "start": 33.392,
+   "dur": 26.715,
+   "cues": {
+    "small": 0.69,
+    "scrape": 5.185,
+    "thou": 8.365,
+    "plant": 13.785,
+    "big": 15.975,
+    "mail": 17.605,
+    "now": 22.995,
+    "L_p2_06": 0.0,
+    "E_p2_06": 3.295,
+    "L_p2_07": 3.595,
+    "E_p2_07": 7.235,
+    "L_p2_08": 7.585,
+    "E_p2_08": 11.275,
+    "L_p2_09": 11.675,
+    "E_p2_09": 14.705,
+    "L_p2_10": 15.155,
+    "E_p2_10": 17.185,
+    "L_p2_11": 17.485,
+    "E_p2_11": 22.475,
+    "L_p2_12": 22.875,
+    "E_p2_12": 26.115
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06",
+    "p2_07",
+    "p2_08",
+    "p2_09",
+    "p2_10",
+    "p2_11",
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "tick",
+     34.282
+    ],
+    [
+     "tick",
+     38.577
+    ],
+    [
+     "tick",
+     41.757
+    ],
+    [
+     "tick",
+     50.997
+    ],
+    [
+     "tick",
+     56.387
+    ]
+   ]
+  },
+  {
+   "name": "parl",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 32,
+    "map": {
+     "keys": [
+      [
+       0,
+       1040,
+       640,
+       0.75
+      ],
+      [
+       [
+        "parl",
+        -0.2
+       ],
+       1169,
+       885,
+       2.3
+      ]
+     ],
+     "pins": [
+      {
+       "p": "london",
+       "at": [
+        "parl",
+        -0.1
+       ],
+       "label": "Parliament",
+       "sub": "Westminster, London"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 60.107,
+   "dur": 4.24,
+   "cues": {
+    "months": 0.21,
+    "parl": 3.05,
+    "L_p2_13": -0.0,
+    "E_p2_13": 3.84
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     63.057
+    ]
+   ]
+  },
+  {
+   "name": "lords",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Tuesday",
+      "text": "20 May [[1997]]",
+      "at": 0.07,
+      "s": 128,
+      "out": 3.99
+     },
+     {
+      "k": "zshot",
+      "src": "hansard_q",
+      "at": 4.44,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         605,
+         192,
+         763,
+         34
+        ],
+        "at": [
+         "thefts",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         694,
+         237,
+         532,
+         34
+        ],
+        "at": [
+         "child",
+         -0.4
+        ]
+       }
+      ],
+      "cap": "Hansard, House of Lords, 20 May 1997"
+     }
+    ],
+    "seed": 33
+   },
+   "start": 64.347,
+   "dur": 15.2,
+   "cues": {
+    "may": 0.27,
+    "campbell": 4.74,
+    "thefts": 8.0,
+    "child": 13.39,
+    "L_p2_14": -0.0,
+    "E_p2_14": 4.36,
+    "L_p2_15": 4.71,
+    "E_p2_15": 11.48,
+    "L_p2_16": 11.78,
+    "E_p2_16": 14.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14",
+    "p2_15",
+    "p2_16"
+   ],
+   "snd": [
+    [
+     "ui",
+     64.417
+    ],
+    [
+     "paper",
+     68.487
+    ],
+    [
+     "mark",
+     72.147
+    ],
+    [
+     "mark",
+     77.337
+    ]
+   ]
+  },
+  {
+   "name": "bbfc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "hansard_a",
+      "at": 0.05,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         357,
+         237,
+         646,
+         34
+        ],
+        "at": [
+         "sent",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         1485,
+         237,
+         52,
+         34
+        ],
+        "at": [
+         "law",
+         -0.6
+        ]
+       },
+       {
+        "b": [
+         80,
+         282,
+         356,
+         34
+        ],
+        "at": [
+         "law",
+         -0.32
+        ]
+       }
+      ],
+      "cap": "Hansard, House of Lords, 20 May 1997"
+     }
+    ],
+    "seed": 34
+   },
+   "start": 79.547,
+   "dur": 10.79,
+   "cues": {
+    "ans": 0.56,
+    "sent": 2.46,
+    "law": 9.37,
+    "L_p2_17": 0.0,
+    "E_p2_17": 5.15,
+    "L_p2_18": 5.45,
+    "E_p2_18": 10.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_17",
+    "p2_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     79.547
+    ],
+    [
+     "mark",
+     81.807
+    ],
+    [
+     "mark",
+     88.317
+    ],
+    [
+     "mark",
+     88.597
+    ]
+   ]
+  },
+  {
+   "name": "cert",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"unprecedented\"",
+      "by": "the British Board of Film Classification, on the game's subject matter",
+      "at": 0.25,
+      "s": 72,
+      "wt": 400,
+      "out": 5.62
+     },
+     {
+      "k": "znum",
+      "text": "18",
+      "at": 6.07,
+      "s": 300,
+      "sub": "its certificate in Britain: adults only",
+      "subAt": [
+       "eight",
+       0.4
+      ]
+     }
+    ],
+    "seed": 35
+   },
+   "start": 90.337,
+   "dur": 7.54,
+   "cues": {
+    "unp": 2.15,
+    "eight": 6.32,
+    "L_p2_19": 0.0,
+    "E_p2_19": 3.28,
+    "L_p2_20": 3.58,
+    "E_p2_20": 7.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_19",
+    "p2_20"
+   ],
+   "snd": [
+    [
+     "ui",
+     96.407
+    ]
+   ]
+  },
+  {
+   "name": "brazil",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gta1_chase",
+      "at": 0.0,
+      "credit": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)",
+      "b": 0.85,
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     },
+     {
+      "k": "busted",
+      "word": "Banned",
+      "at": 2.25,
+      "sub": "Brazil",
+      "subAt": [
+       "ban",
+       0.3
+      ]
+     }
+    ],
+    "seed": 36,
+    "flat": true
+   },
+   "start": 97.877,
+   "dur": 3.73,
+   "cues": {
+    "br": 0.03,
+    "ban": 2.5,
+    "L_p2_21": -0.0,
+    "E_p2_21": 3.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_21"
+   ],
+   "snd": [
+    [
+     "paper",
+     97.877
+    ],
+    [
+     "stamp",
+     100.177
+    ]
+   ]
+  },
+  {
+   "name": "nov97",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gta1_street",
+      "at": 0.0,
+      "credit": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)",
+      "b": 0.75,
+      "zoom": [
+       1.0,
+       1.07
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "November 1997",
+      "at": 1.42,
+      "s": 120,
+      "sub": "on sale in Britain",
+      "subAt": [
+       "nov",
+       0.3
+      ]
+     }
+    ],
+    "seed": 37
+   },
+   "start": 101.607,
+   "dur": 5.1,
+   "cues": {
+    "nov": 1.72,
+    "head": 3.9,
+    "L_p2_23": -0.0,
+    "E_p2_23": 4.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_23"
+   ],
+   "snd": [
+    [
+     "paper",
+     101.607
+    ],
+    [
+     "ui",
+     103.027
+    ]
+   ]
+  },
+  {
+   "name": "xmas",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "cur": "",
+      "to": 500000,
+      "at": 0.89,
+      "dur": 1.3,
+      "s": 200,
+      "cap": "that Christmas, in Britain alone",
+      "capAt": [
+       "half",
+       -0.5
+      ],
+      "sub": "copies",
+      "deltas": 3,
+      "out": 3.58
+     },
+     {
+      "k": "cash",
+      "cur": "+",
+      "to": 1000000,
+      "at": 4.03,
+      "dur": 1.0,
+      "s": 200,
+      "cap": "around the world",
+      "capAt": [
+       "world",
+       -0.3
+      ],
+      "sub": "copies more",
+      "deltas": 3
+     }
+    ],
+    "seed": 38
+   },
+   "start": 106.707,
+   "dur": 6.72,
+   "cues": {
+    "half": 1.29,
+    "world": 4.23,
+    "L_p2_24": -0.0,
+    "E_p2_24": 3.86,
+    "L_p2_25": 4.16,
+    "E_p2_25": 6.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_24",
+    "p2_25"
+   ],
+   "snd": [
+    [
+     "roll",
+     107.597,
+     108.897
+    ],
+    [
+     "land",
+     108.897
+    ],
+    [
+     "roll",
+     110.737,
+     111.737
+    ],
+    [
+     "land",
+     111.737
+    ]
+   ]
+  },
+  {
+   "name": "usa",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "gta1_busted",
+      "at": 0.0,
+      "credit": "Grand Theft Auto, 1997 \u00b7 Image: Rockstar Games (rockstargames.com/games/gta)",
+      "label": "Grand Theft Auto",
+      "sub": "released in North America, 1998",
+      "b": 0.8,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "labAt": [
+       "anyway",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 39
+   },
+   "start": 113.427,
+   "dur": 7.6,
+   "cues": {
+    "am": 0.18,
+    "cancel": 3.22,
+    "anyway": 4.86,
+    "L_p2_22": 0.0,
+    "E_p2_22": 7.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_22"
+   ],
+   "snd": [
+    [
+     "paper",
+     113.427
+    ]
+   ]
+  },
+  {
+   "name": "avebury",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "January 1998",
+      "at": 0.0,
+      "s": 120,
+      "out": 5.342
+     },
+     {
+      "k": "zwords",
+      "text": "\"My Lords, is the Minister aware . . . that my twelve-year-old son, who has played the demonstration copy, assures me that he is not motivated to go out and [[steal cars]]?\"",
+      "by": "Lord Avebury, House of Lords, January 1998",
+      "at": 5.792,
+      "s": 54,
+      "wt": 400
+     }
+    ],
+    "seed": 40
+   },
+   "start": 121.027,
+   "dur": 11.792,
+   "cues": {
+    "jan": 0.17,
+    "av": 4.272,
+    "son": 6.092,
+    "L_p2_26": -0.0,
+    "E_p2_26": 3.892,
+    "L_p2_27": 4.242,
+    "E_p2_27": 7.592
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_26",
+    "p2_27"
+   ],
+   "snd": [
+    [
+     "ui",
+     121.027
+    ]
+   ]
+  },
+  {
+   "name": "dma",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "dundee_va3",
+      "at": 0.0,
+      "credit": "The V&A Dundee and the Tay Road Bridge, 2019 \u00b7 Richard Szwejkowski \u00b7 CC BY-SA 2.0",
+      "b": 0.5,
+      "zoom": [
+       1.02,
+       1.08
+      ],
+      "out": 2.79
+     },
+     {
+      "k": "zwords",
+      "text": "\"We never believed that it would actually cause that much trouble.\"",
+      "by": "Keith Hamilton, DMA programmer",
+      "at": 3.24,
+      "s": 62,
+      "wt": 400
+     }
+    ],
+    "seed": 41
+   },
+   "start": 132.819,
+   "dur": 8.22,
+   "cues": {
+    "dma": 0.03,
+    "nev": 3.54,
+    "L_p2_29": -0.0,
+    "E_p2_29": 3.16,
+    "L_p2_30": 3.51,
+    "E_p2_30": 7.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_29",
+    "p2_30"
+   ],
+   "snd": [
+    [
+     "paper",
+     132.819
+    ]
+   ]
+  },
+  {
+   "name": "dailly",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"We tended to think of the politicians as idiots.\"",
+      "by": "Mike Dailly, who built the game's engine",
+      "at": 0.0,
+      "s": 62,
+      "wt": 400,
+      "out": 6.7
+     },
+     {
+      "k": "zwords",
+      "text": "\"Calling it a murder simulator just showed how ignorant they were, and we knew it.\"",
+      "by": "Mike Dailly",
+      "at": 7.15,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 42
+   },
+   "start": 141.039,
+   "dur": 11.82,
+   "cues": {
+    "md": 0.03,
+    "idiots": 5.22,
+    "murder": 7.55,
+    "L_p2_31": 0.0,
+    "E_p2_31": 6.02,
+    "L_p2_31b": 6.37,
+    "E_p2_31b": 11.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_31",
+    "p2_31b"
+   ],
+   "snd": []
+  },
+  {
+   "name": "marketing",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "David Jones",
+      "role": "on BMG",
+      "photo": "p_jones",
+      "at": 0.0,
+      "quote": "\"...the way that they treat that in the music industry was that you embrace it. You make that part of the [[marketing]].\"",
+      "quoteAt": [
+       "bmg",
+       -0.2
+      ],
+      "qs": 44,
+      "tw": 980,
+      "pw": 380,
+      "ph": 470
+     }
+    ],
+    "seed": 43
+   },
+   "start": 152.859,
+   "dur": 6.95,
+   "cues": {
+    "dj": 0.2,
+    "bmg": 3.88,
+    "L_p2_32": 0.0,
+    "E_p2_32": 6.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_32"
+   ],
+   "snd": [
+    [
+     "ui",
+     152.859
+    ]
+   ]
+  },
+  {
+   "name": "sold",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "four months after the launch",
+      "text": "March [[1998]]",
+      "at": 0.25,
+      "s": 128,
+      "sub": "BMG sells its games business",
+      "subAt": [
+       "sold",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 44
+   },
+   "start": 159.809,
+   "dur": 5.91,
+   "cues": {
+    "worked": 0.03,
+    "four": 1.1,
+    "sold": 3.35,
+    "L_p2_33": 0.0,
+    "E_p2_33": 4.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_33"
+   ],
+   "snd": [
+    [
+     "ui",
+     160.059
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 165.719,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 9.0,
+   "dur": 1.947,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_01.wav",
+   "text": "His name was Max Clifford."
+  },
+  {
+   "id": "p2_02",
+   "start": 11.347,
+   "dur": 5.465,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_02.wav",
+   "text": "Years later, one of DMA's programmers said Clifford \"designed all the outcry\"."
+  },
+  {
+   "id": "p2_03",
+   "start": 17.062,
+   "dur": 3.64,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_03.wav",
+   "text": "And that it \"pretty much guaranteed MPs would get involved\"."
+  },
+  {
+   "id": "p2_04",
+   "start": 21.202,
+   "dur": 7.71,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_04.wav",
+   "text": "David Jones remembers Clifford at their first meeting: \"I understand exactly what you're facing. Here's how we'll basically just leverage it.\""
+  },
+  {
+   "id": "p2_05",
+   "start": 29.262,
+   "dur": 3.68,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_05.wav",
+   "text": "And, Jones says, every word he said came true."
+  },
+  {
+   "id": "p2_06",
+   "start": 33.392,
+   "dur": 3.295,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_06.wav",
+   "text": "It started with small stories, planted in the papers."
+  },
+  {
+   "id": "p2_07",
+   "start": 36.987,
+   "dur": 3.64,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_07.wav",
+   "text": "One turned a developer's minor car scrape into a driving ban."
+  },
+  {
+   "id": "p2_08",
+   "start": 40.977,
+   "dur": 3.69,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_08.wav",
+   "text": "Another claimed thousands of copies had been stolen from a warehouse."
+  },
+  {
+   "id": "p2_09",
+   "start": 45.067,
+   "dur": 3.03,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_09.wav",
+   "text": "Jones later called that one \"a nice little plant story\"."
+  },
+  {
+   "id": "p2_10",
+   "start": 48.547,
+   "dur": 2.03,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_10.wav",
+   "text": "Then came the big headlines."
+  },
+  {
+   "id": "p2_11",
+   "start": 50.877,
+   "dur": 4.99,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_11.wav",
+   "text": "The Daily Mail: \"Criminal computer game that glorifies hit and run thugs.\""
+  },
+  {
+   "id": "p2_12",
+   "start": 56.267,
+   "dur": 3.24,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_12.wav",
+   "text": "The News of the World: \"Ban criminal video game.\""
+  },
+  {
+   "id": "p2_13",
+   "start": 60.107,
+   "dur": 3.84,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_13.wav",
+   "text": "And months before anyone could buy it, the game reached Parliament."
+  },
+  {
+   "id": "p2_14",
+   "start": 64.347,
+   "dur": 4.36,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_14.wav",
+   "text": "On the 20th of May 1997, it came up in the House of Lords."
+  },
+  {
+   "id": "p2_15",
+   "start": 69.057,
+   "dur": 6.77,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_15.wav",
+   "text": "Lord Campbell of Croy asked whether it was true that it included thefts of cars, joyriding and hit-and-run accidents."
+  },
+  {
+   "id": "p2_16",
+   "start": 76.127,
+   "dur": 2.97,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_16.wav",
+   "text": "And whether there would be nothing to stop children from buying it."
+  },
+  {
+   "id": "p2_17",
+   "start": 79.547,
+   "dur": 5.15,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_17.wav",
+   "text": "The government's answer: the game hadn't even been sent to the British Board of Film Classification yet."
+  },
+  {
+   "id": "p2_18",
+   "start": 84.997,
+   "dur": 4.89,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_18.wav",
+   "text": "If the board refused it a certificate, the minister said, selling it would be against the law."
+  },
+  {
+   "id": "p2_19",
+   "start": 90.337,
+   "dur": 3.28,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_19.wav",
+   "text": "The board said its subject matter was unprecedented."
+  },
+  {
+   "id": "p2_20",
+   "start": 93.917,
+   "dur": 3.56,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_20.wav",
+   "text": "But the game was never really in danger. It got an 18."
+  },
+  {
+   "id": "p2_21",
+   "start": 97.877,
+   "dur": 3.23,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_21.wav",
+   "text": "Brazil went further. There, it was banned."
+  },
+  {
+   "id": "p2_23",
+   "start": 101.607,
+   "dur": 4.75,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_23.wav",
+   "text": "In Britain, it went on sale that November, days after the first big headlines."
+  },
+  {
+   "id": "p2_24",
+   "start": 106.707,
+   "dur": 3.86,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_24.wav",
+   "text": "That Christmas, it sold half a million copies in Britain alone."
+  },
+  {
+   "id": "p2_25",
+   "start": 110.867,
+   "dur": 2.11,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_25.wav",
+   "text": "Around the world, a million more."
+  },
+  {
+   "id": "p2_22",
+   "start": 113.427,
+   "dur": 7.15,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_22.wav",
+   "text": "In America, BMG's own US arm had pushed to cancel it. It came out there anyway, a few months after that push."
+  },
+  {
+   "id": "p2_26",
+   "start": 121.027,
+   "dur": 3.892,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_26.wav",
+   "text": "In January 1998, it was back in the House of Lords."
+  },
+  {
+   "id": "p2_27",
+   "start": 125.269,
+   "dur": 3.35,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_27.wav",
+   "text": "Lord Avebury said his twelve-year-old son had played the demo."
+  },
+  {
+   "id": "p2_29",
+   "start": 132.819,
+   "dur": 3.16,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_29.wav",
+   "text": "At DMA, nobody had expected any of this."
+  },
+  {
+   "id": "p2_30",
+   "start": 136.329,
+   "dur": 4.26,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_30.wav",
+   "text": "\"We never believed that it would actually cause that much trouble,\" Keith Hamilton said."
+  },
+  {
+   "id": "p2_31",
+   "start": 141.039,
+   "dur": 6.02,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_31.wav",
+   "text": "Mike Dailly, who built the game's engine, was blunter: \"We tended to think of the politicians as idiots.\""
+  },
+  {
+   "id": "p2_31b",
+   "start": 147.409,
+   "dur": 5.0,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_31b.wav",
+   "text": "And: \"Calling it a murder simulator just showed how ignorant they were, and we knew it.\""
+  },
+  {
+   "id": "p2_32",
+   "start": 152.859,
+   "dur": 6.25,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_32.wav",
+   "text": "And David Jones says the team never set out to cause controversy. It was BMG that made it part of the marketing."
+  },
+  {
+   "id": "p2_33",
+   "start": 159.809,
+   "dur": 4.91,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p2_33.wav",
+   "text": "It worked. And four months after the launch, BMG sold its games business."
+  }
+ ],
+ "t0": 163.415
+}

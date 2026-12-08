@@ -1,0 +1,1085 @@
+{
+ "total": 111.736,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "ab_chapter",
+   "props": {
+    "n": 2,
+    "title": "One Picture",
+    "q": "How do you build a game from one drawing?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "des",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Jaakko Iisalo",
+      "role": "Game designer at Rovio",
+      "at": 0.1,
+      "photo": "p_iisalo",
+      "pos": "50% 20%",
+      "pw": 420,
+      "ph": 520,
+      "tw": 820
+     }
+    ],
+    "seed": 21,
+    "flat": true,
+    "bg": {
+     "src": "hq1",
+     "cap": "Rovio headquarters, Espoo \u00b7 Htm \u00b7 CC BY-SA 3.0",
+     "b": 0.22
+    }
+   },
+   "start": 7.4,
+   "dur": 3.48,
+   "cues": {
+    "j": 1.4,
+    "L_p2_01": 0.4,
+    "E_p2_01": 2.58
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.5
+    ]
+   ]
+  },
+  {
+   "name": "pic",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_sketch",
+      "title": "Not a game. A picture.",
+      "notes": [
+       {
+        "text": "round",
+        "at": [
+         "round",
+         0
+        ],
+        "x": 110,
+        "y": 500,
+        "s": 56
+       },
+       {
+        "text": "angry eyebrows",
+        "at": [
+         "eye",
+         0
+        ],
+        "x": 250,
+        "y": 560,
+        "s": 56
+       },
+       {
+        "text": "a pile of coloured blocks",
+        "at": [
+         "pile",
+         0
+        ],
+        "x": 700,
+        "y": 150,
+        "s": 52
+       },
+       {
+        "text": "(the birds themselves are not redrawn in this film)",
+        "at": [
+         "pile",
+         1.2
+        ],
+        "x": 90,
+        "y": 820,
+        "s": 32,
+        "c": "#7a7f88",
+        "r": 0
+       }
+      ]
+     }
+    ],
+    "seed": 22,
+    "flat": true
+   },
+   "start": 10.88,
+   "dur": 9.89,
+   "cues": {
+    "pic": 2.52,
+    "round": 4.35,
+    "eye": 5.31,
+    "pile": 6.94,
+    "L_p2_02": 0.0,
+    "E_p2_02": 3.43,
+    "L_p2_03": 3.83,
+    "E_p2_03": 8.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_02",
+    "p2_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     10.88
+    ],
+    [
+     "type",
+     11.18,
+     0.8,
+     10
+    ],
+    [
+     "tick",
+     15.23
+    ],
+    [
+     "tick",
+     16.19
+    ],
+    [
+     "tick",
+     17.82
+    ],
+    [
+     "tick",
+     19.02
+    ]
+   ]
+  },
+  {
+   "name": "q1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Mikael Hed",
+      "role": "Chief executive of Rovio, 2009 to 2014",
+      "at": 0.1,
+      "photo": "p_mikael",
+      "pw": 330,
+      "ph": 330,
+      "tw": 1000,
+      "quote": "\u201cAngry Birds itself started from [[one image]]. We didn\u2019t have a proper game at that time.\u201d",
+      "quoteAt": 0.3,
+      "qs": 52
+     }
+    ],
+    "seed": 23,
+    "flat": true,
+    "bg": {
+     "src": "helsinki",
+     "cap": "JIP \u00b7 CC BY-SA 3.0",
+     "b": 0.2
+    }
+   },
+   "start": 20.77,
+   "dur": 7.53,
+   "cues": {
+    "L_p2_04": 0.0,
+    "E_p2_04": 6.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.87
+    ]
+   ]
+  },
+  {
+   "name": "around",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "head": "A game, built around the picture",
+      "headAt": [
+       "built",
+       -0.2
+      ],
+      "levels": [
+       {
+        "at": 0.2,
+        "mat": "s"
+       },
+       {
+        "at": [
+         "built",
+         -0.3
+        ],
+        "mat": "w"
+       },
+       {
+        "at": [
+         "built",
+         0.3
+        ],
+        "mat": "g"
+       }
+      ],
+      "lw": 420
+     },
+     {
+      "k": "zphoto",
+      "src": "iisalo2",
+      "at": 0,
+      "credit": "Vancouver Film School \u00b7 CC BY 2.0",
+      "label": "The designers",
+      "sub": "Rovio at Game Design Expo, 2011",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "built",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 24,
+    "flat": true
+   },
+   "start": 28.3,
+   "dur": 3.94,
+   "cues": {
+    "built": 1.08,
+    "L_p2_05": 0.0,
+    "E_p2_05": 3.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "pop",
+     28.8
+    ],
+    [
+     "pop",
+     29.38
+    ],
+    [
+     "pop",
+     29.98
+    ]
+   ]
+  },
+  {
+   "name": "enemy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "mood": "storm",
+      "head": "The enemy",
+      "headAt": [
+       "en",
+       -0.2
+      ],
+      "sub": "Widely believed. The designer tells it differently.",
+      "subAt": [
+       "green",
+       0.6
+      ],
+      "lw": 700,
+      "levels": [
+       {
+        "label": "2009: swine flu in the news",
+        "mat": "gr",
+        "pm": "s",
+        "at": [
+         "flu",
+         -0.2
+        ]
+       },
+       {
+        "label": "Or: pigs he drew at age ten",
+        "mat": "w",
+        "pm": "w",
+        "at": [
+         "ten",
+         -0.9
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 25,
+    "flat": true
+   },
+   "start": 32.24,
+   "dur": 13.54,
+   "cues": {
+    "en": 0.79,
+    "flu": 4.18,
+    "green": 7.8,
+    "ten": 11.68,
+    "L_p2_06": 0.0,
+    "E_p2_06": 5.6,
+    "L_p2_07": 6.0,
+    "E_p2_07": 12.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06",
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "pop",
+     36.52
+    ],
+    [
+     "pop",
+     43.32
+    ]
+   ]
+  },
+  {
+   "name": "rules",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "head": "No words needed",
+      "headAt": [
+       "word",
+       -0.6
+      ],
+      "levels": [
+       {
+        "label": "Stone",
+        "mat": "s",
+        "pm": "s",
+        "at": [
+         "st",
+         0.1
+        ]
+       },
+       {
+        "label": "Glass",
+        "mat": "g",
+        "pm": "g",
+        "at": [
+         "st",
+         0.4
+        ]
+       },
+       {
+        "label": "Wood",
+        "mat": "w",
+        "pm": "w",
+        "at": [
+         "st",
+         0.7
+        ]
+       }
+      ],
+      "shots": [
+       {
+        "at": [
+         "go",
+         0.15
+        ],
+        "lvl": 0,
+        "fly": 1.5,
+        "h": 400
+       }
+      ],
+      "pops": [
+       {
+        "at": [
+         "sl",
+         0
+        ],
+        "x": 330,
+        "y": 540,
+        "text": "Slingshot",
+        "s": 54,
+        "hold": 3
+       },
+       {
+        "at": [
+         "in",
+         0
+        ],
+        "x": 1290,
+        "y": 250,
+        "text": "Targets inside",
+        "s": 54,
+        "hold": 2.6
+       },
+       {
+        "at": [
+         "arc",
+         0
+        ],
+        "x": 800,
+        "y": 230,
+        "text": "An arc",
+        "s": 54
+       },
+       {
+        "at": [
+         "falls",
+         0.2
+        ],
+        "x": 1290,
+        "y": 420,
+        "text": "Real physics",
+        "s": 54
+       }
+      ]
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 45.78,
+   "dur": 20.41,
+   "cues": {
+    "word": 2.42,
+    "sl": 4.02,
+    "st": 5.6,
+    "wood": 7.12,
+    "in": 10.14,
+    "pull": 11.83,
+    "go": 13.68,
+    "arc": 15.57,
+    "falls": 17.32,
+    "L_p2_08": 0.0,
+    "E_p2_08": 3.47,
+    "L_p2_09": 3.87,
+    "E_p2_09": 11.35,
+    "L_p2_10": 11.8,
+    "E_p2_10": 19.21
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08",
+    "p2_09",
+    "p2_10"
+   ],
+   "snd": [
+    [
+     "pop",
+     51.78
+    ],
+    [
+     "pop",
+     52.08
+    ],
+    [
+     "pop",
+     52.38
+    ],
+    [
+     "whoosh1",
+     59.61
+    ],
+    [
+     "thud",
+     61.11
+    ]
+   ]
+  },
+  {
+   "name": "clear",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "title": "Level Cleared!",
+      "over": "Knock out every target",
+      "starAts": [
+       [
+        "three",
+        -0.2
+       ],
+       [
+        "three",
+        0.1
+       ],
+       [
+        "three",
+        0.4
+       ]
+      ],
+      "sub": "Do it well: three stars",
+      "subAt": [
+       "three",
+       0.7
+      ]
+     }
+    ],
+    "seed": 27,
+    "flat": true
+   },
+   "start": 66.19,
+   "dur": 6.4,
+   "cues": {
+    "c": 2.05,
+    "three": 4.15,
+    "L_p2_11": 0.0,
+    "E_p2_11": 5.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     66.19
+    ],
+    [
+     "tick",
+     70.14
+    ],
+    [
+     "tick",
+     70.44
+    ],
+    [
+     "tick",
+     70.74
+    ]
+   ]
+  },
+  {
+   "name": "beta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "mood": "dusk",
+      "fail": true,
+      "title": "The beta",
+      "over": "2009",
+      "sub": "\u201cA lot of mistakes became apparent.\u201d",
+      "subAt": [
+       "mis",
+       -0.3
+      ],
+      "rows": [
+       {
+        "k": "The touch screen",
+        "v": "needed different designs",
+        "at": [
+         "touch",
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "i3gw",
+      "at": 0,
+      "credit": "Feureau \u00b7 CC BY-SA 3.0",
+      "label": "The beta",
+      "sub": "On the iPhone, 2009",
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "mis",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 72.59,
+   "dur": 7.16,
+   "cues": {
+    "beta": 0.38,
+    "mis": 1.74,
+    "touch": 4.16,
+    "L_p2_12": 0.0,
+    "E_p2_12": 6.26
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.59
+    ],
+    [
+     "sub",
+     72.89
+    ],
+    [
+     "tick",
+     76.75
+    ]
+   ]
+  },
+  {
+   "name": "chill",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "head": "Chillingo",
+      "headAt": [
+       "ch",
+       0
+      ],
+      "sub": "The publisher on the App Store",
+      "subAt": [
+       "ch",
+       0.7
+      ],
+      "levels": [
+       {
+        "mat": "s"
+       },
+       {
+        "mat": "w",
+        "label": "Final polish",
+        "at": [
+         "pol",
+         -0.2
+        ]
+       }
+      ],
+      "lw": 460,
+      "shots": [
+       {
+        "at": [
+         "dots",
+         -1.3
+        ],
+        "miss": true,
+        "fly": 1.1,
+        "h": 360
+       },
+       {
+        "at": [
+         "pinch",
+         -0.2
+        ],
+        "miss": true,
+        "tx": 760,
+        "fly": 1.1,
+        "h": 250
+       }
+      ],
+      "pops": [
+       {
+        "at": [
+         "dots",
+         0
+        ],
+        "x": 800,
+        "y": 330,
+        "text": "The dotted trace of your last shot",
+        "s": 50,
+        "hold": 3
+       },
+       {
+        "at": [
+         "pinch",
+         0.4
+        ],
+        "x": 800,
+        "y": 560,
+        "text": "Pinch to zoom",
+        "s": 50,
+        "hold": 3
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "i3gs",
+      "at": 0,
+      "credit": "renatomitra \u00b7 CC BY-SA 2.0",
+      "label": "The App Store, 2009",
+      "sub": "An iPhone 3GS",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "pol",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 29,
+    "flat": true
+   },
+   "start": 79.75,
+   "dur": 12.75,
+   "cues": {
+    "ch": 1.09,
+    "pol": 5.92,
+    "dots": 7.63,
+    "pinch": 10.17,
+    "L_p2_13": -0.0,
+    "E_p2_13": 3.67,
+    "L_p2_14": 4.02,
+    "E_p2_14": 11.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13",
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "pop",
+     85.77
+    ],
+    [
+     "whoosh1",
+     86.08
+    ],
+    [
+     "thud",
+     87.18
+    ],
+    [
+     "whoosh1",
+     89.72
+    ],
+    [
+     "thud",
+     90.82
+    ]
+   ]
+  },
+  {
+   "name": "dec",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "helair",
+      "at": 0,
+      "credit": "Suomen Ilmakuva Oy, Valokuvaaja 2015 \u00b7 CC BY 4.0",
+      "label": "1 December 2009",
+      "sub": "On sale in Finland",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "i3gsmkt",
+      "at": [
+       "ten",
+       -0.1
+      ],
+      "credit": "takuma mori \u00b7 CC BY 2.0",
+      "label": "11 December 2009",
+      "sub": "The rest of the world \u00b7 iPhones on sale in Taipei that month",
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "labAt": [
+       "ten",
+       0.25
+      ]
+     }
+    ],
+    "seed": 30,
+    "flat": true
+   },
+   "start": 92.5,
+   "dur": 9.04,
+   "cues": {
+    "first": 0.24,
+    "fin": 3.97,
+    "ten": 5.2,
+    "world": 7.05,
+    "L_p2_15": -0.0,
+    "E_p2_15": 4.77,
+    "L_p2_16": 5.17,
+    "E_p2_16": 8.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_15",
+    "p2_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     92.5
+    ],
+    [
+     "paper",
+     97.4
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "prices": [
+       {
+        "text": "99\u00a2",
+        "at": [
+         "c",
+         -0.1
+        ],
+        "s": 210
+       }
+      ],
+      "head": "Rovio\u2019s 52nd game",
+      "headAt": [
+       "n",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "iph3",
+      "at": 0,
+      "credit": "Yutaka Tsutano \u00b7 CC BY 2.0",
+      "label": "December 2009",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "c",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 31,
+    "flat": true
+   },
+   "start": 101.54,
+   "dur": 6.096,
+   "cues": {
+    "n": 0.95,
+    "c": 3.54,
+    "L_p2_17": -0.0,
+    "E_p2_17": 4.796
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_17"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     101.54
+    ],
+    [
+     "coin",
+     104.98
+    ]
+   ]
+  },
+  {
+   "name": "end2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "helsinki",
+      "at": 0,
+      "credit": "JIP \u00b7 CC BY-SA 3.0",
+      "label": "Helsinki",
+      "sub": "December 2009",
+      "labAt": 0.5,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 137,
+    "flat": true
+   },
+   "start": 107.636,
+   "dur": 3.8,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     107.636
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.8,
+   "dur": 2.18,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_01.wav",
+   "text": "The designer was Jaakko Iisalo."
+  },
+  {
+   "id": "p2_02",
+   "start": 10.88,
+   "dur": 3.43,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_02.wav",
+   "text": "What he brought in was not a game. It was a picture."
+  },
+  {
+   "id": "p2_03",
+   "start": 14.71,
+   "dur": 5.06,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_03.wav",
+   "text": "It showed round birds with angry eyebrows, going at a pile of coloured blocks."
+  },
+  {
+   "id": "p2_04",
+   "start": 20.77,
+   "dur": 6.43,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_04.wav",
+   "text": "\"Angry Birds itself started from one image,\" Mikael Hed said later. \"We didn't have a proper game at that time.\""
+  },
+  {
+   "id": "p2_05",
+   "start": 28.3,
+   "dur": 3.14,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_05.wav",
+   "text": "So the team built a game around the picture."
+  },
+  {
+   "id": "p2_06",
+   "start": 32.24,
+   "dur": 5.6,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_06.wav",
+   "text": "The birds needed an enemy. And in 2009, the news was full of the swine flu pandemic."
+  },
+  {
+   "id": "p2_07",
+   "start": 38.24,
+   "dur": 6.54,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_07.wav",
+   "text": "That is widely believed to be where the green pigs came from. Though Iisalo has said he was drawing pigs when he was ten."
+  },
+  {
+   "id": "p2_08",
+   "start": 45.78,
+   "dur": 3.47,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_08.wav",
+   "text": "The game they ended up with can be explained without a single word."
+  },
+  {
+   "id": "p2_09",
+   "start": 49.65,
+   "dur": 7.48,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_09.wav",
+   "text": "A slingshot on the left. A structure on the right. Wood, glass and stone, stacked up, with the targets inside."
+  },
+  {
+   "id": "p2_10",
+   "start": 57.58,
+   "dur": 7.41,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_10.wav",
+   "text": "Pull back, aim, and let go. The shot flies on an arc, and whatever it hits falls the way real things fall."
+  },
+  {
+   "id": "p2_11",
+   "start": 66.19,
+   "dur": 5.4,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_11.wav",
+   "text": "Knock out every target, and the level is cleared. Do it well, and you get three stars."
+  },
+  {
+   "id": "p2_12",
+   "start": 72.59,
+   "dur": 6.26,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_12.wav",
+   "text": "There was a beta. \"A lot of mistakes became apparent,\" Hed said. The touch screen needed different designs."
+  },
+  {
+   "id": "p2_13",
+   "start": 79.75,
+   "dur": 3.67,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_13.wav",
+   "text": "A publisher called Chillingo came in to release it on the App Store."
+  },
+  {
+   "id": "p2_14",
+   "start": 83.77,
+   "dur": 7.73,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_14.wav",
+   "text": "Chillingo later said it had helped with the final polish, including the line of dots that traces your last shot, and pinching the screen to zoom."
+  },
+  {
+   "id": "p2_15",
+   "start": 92.5,
+   "dur": 4.77,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_15.wav",
+   "text": "On the 1st of December 2009, Angry Birds went on sale in Finland."
+  },
+  {
+   "id": "p2_16",
+   "start": 97.67,
+   "dur": 2.97,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_16.wav",
+   "text": "Ten days later, it was released to the rest of the world."
+  },
+  {
+   "id": "p2_17",
+   "start": 101.54,
+   "dur": 4.796,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p2_17.wav",
+   "text": "It was Rovio's 52nd game. And it cost 99 cents."
+  }
+ ],
+ "t0": 166.912
+}

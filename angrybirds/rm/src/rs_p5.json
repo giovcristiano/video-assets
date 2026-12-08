@@ -1,0 +1,1305 @@
+{
+ "total": 108.362,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "ab_chapter",
+   "props": {
+    "n": 5,
+    "title": "Entertainment",
+    "q": "Can a game become a brand?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "ent",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "lw": 760,
+      "levels": [
+       {
+        "label": "A games company",
+        "slot": 0
+       },
+       {
+        "label": "An entertainment company",
+        "mat": "gold",
+        "slot": 0,
+        "at": [
+         "ent",
+         -0.1
+        ]
+       }
+      ],
+      "shots": [
+       {
+        "at": [
+         "no",
+         -0.3
+        ],
+        "lvl": 0,
+        "fly": 0.9
+       }
+      ]
+     }
+    ],
+    "seed": 61,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 7.45,
+   "cues": {
+    "no": 1.7,
+    "ent": 5.02,
+    "L_p5_01": 0.4,
+    "E_p5_01": 6.55
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": [
+    [
+     "pop",
+     12.62
+    ],
+    [
+     "whoosh1",
+     8.8
+    ],
+    [
+     "thud",
+     9.7
+    ]
+   ]
+  },
+  {
+   "name": "buy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "title": "Building it",
+      "cols": 3,
+      "bw": 340,
+      "bh": 210,
+      "top": 300,
+      "items": [
+       {
+        "n": "Film",
+        "sub": "June 2011",
+        "ss": 30,
+        "label": "A Hollywood producer is hired",
+        "lbs": 30,
+        "at": [
+         "film",
+         0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "Animation",
+        "s": 56,
+        "sub": "October 2011",
+        "ss": 30,
+        "label": "A Helsinki studio is bought",
+        "lbs": 30,
+        "at": [
+         "anim",
+         0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "Games",
+        "sub": "March 2012",
+        "ss": 30,
+        "label": "A games studio is bought",
+        "lbs": 30,
+        "at": [
+         "games",
+         0.2
+        ],
+        "stars": 3
+       }
+      ]
+     }
+    ],
+    "seed": 62,
+    "flat": true
+   },
+   "start": 14.85,
+   "dur": 12.59,
+   "cues": {
+    "film": 0.03,
+    "anim": 5.04,
+    "games": 8.61,
+    "L_p5_02": -0.0,
+    "E_p5_02": 4.66,
+    "L_p5_03": 5.01,
+    "E_p5_03": 8.23,
+    "L_p5_03b": 8.58,
+    "E_p5_03b": 11.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02",
+    "p5_03",
+    "p5_03b"
+   ],
+   "snd": [
+    [
+     "ui",
+     14.85
+    ],
+    [
+     "tick",
+     15.08
+    ],
+    [
+     "tick",
+     20.09
+    ],
+    [
+     "tick",
+     23.66
+    ]
+   ]
+  },
+  {
+   "name": "shop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "helsinki",
+      "at": 0,
+      "credit": "JIP \u00b7 CC BY-SA 3.0",
+      "label": "Helsinki, November 2011",
+      "sub": "The first official Angry Birds shop opens",
+      "labAt": [
+       "nov",
+       0
+      ],
+      "subAt": [
+       "shop",
+       -0.5
+      ],
+      "zoom": [
+       1.12,
+       1.03
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "kamppi",
+      "at": [
+       "shop",
+       -0.4
+      ],
+      "credit": "Joneikifi \u00b7 CC BY-SA 4.0",
+      "label": "Helsinki",
+      "sub": "The first official Angry Birds shop opens",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": [
+       "shop",
+       -0.05
+      ]
+     }
+    ],
+    "seed": 63,
+    "flat": true
+   },
+   "start": 27.44,
+   "dur": 6.29,
+   "cues": {
+    "nov": 0.16,
+    "shop": 3.27,
+    "L_p5_04": 0.0,
+    "E_p5_04": 5.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     27.44
+    ],
+    [
+     "paper",
+     30.11
+    ]
+   ]
+  },
+  {
+   "name": "toys",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "playroom",
+      "at": 0,
+      "credit": "Tiia Monto \u00b7 CC BY-SA 3.0",
+      "label": "Toys",
+      "sub": "An Angry Birds play area in Kuopio, Finland, 2014",
+      "labAt": [
+       "pl",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "out": [
+       "n",
+       -0.5
+      ]
+     },
+     {
+      "k": "ab_pile",
+      "n": 10,
+      "cols": 5,
+      "bs": 120,
+      "mats": [
+       "r",
+       "gold",
+       "g",
+       "k",
+       "w"
+      ],
+      "at": [
+       "n",
+       -0.45
+      ],
+      "per": 0.07,
+      "head": "10 million+",
+      "headAt": [
+       "n",
+       -0.1
+      ],
+      "sub": "Angry Birds toys sold \u00b7 one block, one million",
+      "subAt": [
+       "n",
+       0.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "market2",
+      "at": 1.3,
+      "credit": "Oemroat \u00b7 CC BY-SA 3.0",
+      "label": "Merchandise",
+      "sub": "Hong Kong, 2012",
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "labAt": 1.65,
+      "out": [
+       "n",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 64,
+    "flat": true
+   },
+   "start": 33.73,
+   "dur": 5.58,
+   "cues": {
+    "pl": 0.27,
+    "n": 1.89,
+    "L_p5_05": 0.0,
+    "E_p5_05": 4.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     33.73
+    ],
+    [
+     "ticks",
+     35.47,
+     10,
+     0.07
+    ],
+    [
+     "paper",
+     34.83
+    ]
+   ]
+  },
+  {
+   "name": "board",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "head": "A board game, from Mattel",
+      "headAt": [
+       "b",
+       -0.3
+      ],
+      "levels": [
+       {
+        "at": 0.2,
+        "mat": "w"
+       },
+       {
+        "at": 0.5,
+        "mat": "w"
+       },
+       {
+        "at": 0.8,
+        "mat": "w",
+        "label": "2011"
+       }
+      ],
+      "lw": 380
+     }
+    ],
+    "seed": 65,
+    "flat": true
+   },
+   "start": 39.31,
+   "dur": 2.44,
+   "cues": {
+    "b": 0.34,
+    "L_p5_06": 0.0,
+    "E_p5_06": 1.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "pop",
+     39.81
+    ],
+    [
+     "pop",
+     40.11
+    ],
+    [
+     "pop",
+     40.41
+    ]
+   ]
+  },
+  {
+   "name": "land",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "abland",
+      "at": 0,
+      "credit": "Tiia Monto \u00b7 CC BY-SA 3.0",
+      "label": "Angry Birds Land",
+      "sub": "S\u00e4rk\u00e4nniemi amusement park, Finland \u00b7 opened April 2012",
+      "labAt": [
+       "land",
+       -0.4
+      ],
+      "zoom": [
+       1.03,
+       1.12
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "abl3",
+      "at": [
+       "land",
+       1.0
+      ],
+      "credit": "Tiia Monto \u00b7 CC BY-SA 3.0",
+      "label": "Angry Birds Land",
+      "sub": "S\u00e4rk\u00e4nniemi, Finland",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "labAt": [
+       "land",
+       1.35
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "abs11",
+      "at": [
+       "land",
+       2.6
+      ],
+      "credit": "Juho Paavisto \u00b7 Public domain",
+      "label": "Angry Birds Land",
+      "sub": "S\u00e4rk\u00e4nniemi, Finland",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": [
+       "land",
+       2.95
+      ]
+     }
+    ],
+    "seed": 66,
+    "flat": true
+   },
+   "start": 41.75,
+   "dur": 5.71,
+   "cues": {
+    "apr": 0.18,
+    "land": 3.41,
+    "L_p5_07": 0.0,
+    "E_p5_07": 4.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     41.75
+    ],
+    [
+     "paper",
+     45.96
+    ],
+    [
+     "paper",
+     47.56
+    ]
+   ]
+  },
+  {
+   "name": "ksc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nasa1",
+      "at": 0,
+      "credit": "NASA \u00b7 Public domain",
+      "label": "Angry Birds Space Encounter",
+      "sub": "Kennedy Space Center, Florida \u00b7 opened March 2013",
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "nasa4",
+      "at": [
+       "k",
+       0.2
+      ],
+      "credit": "NASA \u00b7 Public domain",
+      "label": "Opening day",
+      "sub": "NASA astronaut Don Pettit launches a plush toy",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "labAt": [
+       "k",
+       0.55
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "nasa3",
+      "at": [
+       "k",
+       2.0
+      ],
+      "credit": "NASA \u00b7 Public domain",
+      "label": "Opening day",
+      "sub": "Kennedy Space Center Visitor Complex",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": [
+       "k",
+       2.35
+      ]
+     }
+    ],
+    "seed": 67,
+    "flat": true
+   },
+   "start": 47.46,
+   "dur": 5.13,
+   "cues": {
+    "k": 2.49,
+    "L_p5_08": 0.0,
+    "E_p5_08": 4.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     47.46
+    ],
+    [
+     "paper",
+     49.95
+    ],
+    [
+     "paper",
+     51.75
+    ]
+   ]
+  },
+  {
+   "name": "lands",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "abl4",
+      "at": 0,
+      "credit": "Tiia Monto \u00b7 CC BY-SA 3.0",
+      "label": "Finland, 2012",
+      "sub": "Angry Birds Land, S\u00e4rk\u00e4nniemi",
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "ap1",
+      "at": [
+       "my",
+       -0.2
+      ],
+      "credit": "Banej \u00b7 CC BY-SA 3.0",
+      "label": "Malaysia, 2014",
+      "sub": "Johor Bahru \u00b7 pictured in 2018",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "labAt": [
+       "my",
+       0.15
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "thorpe1",
+      "at": [
+       "tp",
+       -0.2
+      ],
+      "credit": "HotMess \u00b7 CC0",
+      "label": "Thorpe Park, England",
+      "sub": "The park entrance, pictured in 2024",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": [
+       "tp",
+       0.15
+      ]
+     }
+    ],
+    "seed": 68,
+    "flat": true
+   },
+   "start": 52.59,
+   "dur": 7.24,
+   "cues": {
+    "two": 1.17,
+    "my": 3.85,
+    "tp": 5.02,
+    "L_p5_09": 0.0,
+    "E_p5_09": 6.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     52.59
+    ],
+    [
+     "paper",
+     56.04
+    ],
+    [
+     "paper",
+     57.21
+    ]
+   ]
+  },
+  {
+   "name": "tri",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tower",
+      "head": "Angry Birds Trilogy",
+      "headAt": [
+       "tri",
+       -0.2
+      ],
+      "sub": "On consoles, September 2012",
+      "subAt": [
+       "tri",
+       0.5
+      ],
+      "levels": [
+       {
+        "at": [
+         "three",
+         -0.2
+        ],
+        "mat": "w"
+       },
+       {
+        "at": [
+         "three",
+         0.1
+        ],
+        "mat": "g"
+       },
+       {
+        "at": [
+         "three",
+         0.4
+        ],
+        "mat": "s"
+       }
+      ],
+      "lw": 440
+     }
+    ],
+    "seed": 69,
+    "flat": true
+   },
+   "start": 59.83,
+   "dur": 7.07,
+   "cues": {
+    "three": 1.53,
+    "tri": 5.57,
+    "L_p5_09b": 0.0,
+    "E_p5_09b": 6.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09b"
+   ],
+   "snd": [
+    [
+     "pop",
+     61.46
+    ],
+    [
+     "pop",
+     61.76
+    ],
+    [
+     "pop",
+     62.06
+    ]
+   ]
+  },
+  {
+   "name": "games",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_map",
+      "title": "The games keep coming",
+      "cols": 4,
+      "bw": 300,
+      "bh": 210,
+      "top": 330,
+      "items": [
+       {
+        "n": "2012",
+        "label": "Bad Piggies",
+        "lbs": 36,
+        "at": [
+         "bp",
+         -0.2
+        ],
+        "stars": 3
+       },
+       {
+        "n": "2012",
+        "label": "Angry Birds Star Wars",
+        "lbs": 36,
+        "at": [
+         "sw",
+         -0.5
+        ],
+        "stars": 3
+       },
+       {
+        "n": "2013",
+        "label": "A racing game",
+        "lbs": 36,
+        "at": [
+         "race",
+         -0.3
+        ],
+        "stars": 3
+       },
+       {
+        "n": "2014",
+        "label": "A role-playing game",
+        "lbs": 36,
+        "at": [
+         "rpg",
+         -0.3
+        ],
+        "stars": 3
+       }
+      ]
+     }
+    ],
+    "seed": 70,
+    "flat": true
+   },
+   "start": 66.9,
+   "dur": 7.94,
+   "cues": {
+    "bp": 1.76,
+    "sw": 3.68,
+    "race": 4.91,
+    "rpg": 6.02,
+    "L_p5_10": 0.0,
+    "E_p5_10": 7.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     66.9
+    ],
+    [
+     "tick",
+     68.46
+    ],
+    [
+     "tick",
+     70.08
+    ],
+    [
+     "tick",
+     71.51
+    ],
+    [
+     "tick",
+     72.62
+    ]
+   ]
+  },
+  {
+   "name": "toons",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_stars",
+      "over": "March 2013 \u00b7 a cartoon series",
+      "title": "Angry Birds Toons",
+      "starAts": [
+       [
+        "t",
+        0
+       ],
+       [
+        "t",
+        0.3
+       ],
+       [
+        "t",
+        0.6
+       ]
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "k_gang",
+      "at": 0,
+      "credit": "Angry Birds classic characters, official art \u00b7 Rovio press material",
+      "label": "The characters",
+      "sub": "Official art \u00b7 Rovio",
+      "zoom": [
+       1.12,
+       1.04
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "t",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 71,
+    "flat": true
+   },
+   "start": 74.84,
+   "dur": 5.75,
+   "cues": {
+    "t": 3.37,
+    "L_p5_11": 0.0,
+    "E_p5_11": 4.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     74.84
+    ],
+    [
+     "tick",
+     78.21
+    ],
+    [
+     "tick",
+     78.51
+    ],
+    [
+     "tick",
+     78.81
+    ]
+   ]
+  },
+  {
+   "name": "merch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_bars",
+      "head": "Rovio\u2019s revenue, 2012",
+      "headAt": 0.2,
+      "bs": 11,
+      "bars": [
+       {
+        "label": "Merchandise",
+        "n": 45,
+        "val": "45%",
+        "mat": "gold",
+        "at": [
+         "n",
+         -0.4
+        ]
+       },
+       {
+        "label": "Everything else",
+        "n": 55,
+        "val": "",
+        "mat": "s",
+        "at": 0.5
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "market3",
+      "at": 0,
+      "credit": "Oemroat \u00b7 CC BY-SA 3.0",
+      "label": "2012",
+      "sub": "Merchandise in Hong Kong",
+      "zoom": [
+       1.05,
+       1.13
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "n",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 72,
+    "flat": true
+   },
+   "start": 80.59,
+   "dur": 5.76,
+   "cues": {
+    "n": 1.04,
+    "L_p5_12": 0.0,
+    "E_p5_12": 4.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "ticks",
+     81.23,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     81.83
+    ],
+    [
+     "ticks",
+     81.09,
+     5,
+     0.09
+    ],
+    [
+     "land",
+     81.69
+    ]
+   ]
+  },
+  {
+   "name": "rev",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_tag",
+      "prices": [
+       {
+        "text": "$216M",
+        "at": [
+         "n",
+         -0.1
+        ],
+        "s": 200,
+        "sub": "revenue, 2013"
+       }
+      ],
+      "head": "About half of it",
+      "headAt": [
+       "half",
+       0
+      ],
+      "sub": "Merchandising and licensing",
+      "subAt": [
+       "half",
+       0.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "cos1",
+      "at": 0,
+      "credit": "William Tung from USA \u00b7 CC BY-SA 2.0",
+      "label": "Everywhere",
+      "sub": "San Diego Comic-Con, 2011",
+      "zoom": [
+       1.03,
+       1.11
+      ],
+      "labAt": 0.35,
+      "fade": 0.12,
+      "out": [
+       "n",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 73,
+    "flat": true
+   },
+   "start": 86.35,
+   "dur": 9.175,
+   "cues": {
+    "n": 2.21,
+    "half": 5.24,
+    "L_p5_13": 0.0,
+    "E_p5_13": 8.275
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     86.35
+    ],
+    [
+     "coin",
+     88.46
+    ]
+   ]
+  },
+  {
+   "name": "peak",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "ab_arc",
+      "head": "Downloads",
+      "headAt": 0.2,
+      "sub": "The top of the arc",
+      "subAt": [
+       "top",
+       0
+      ],
+      "pts": [
+       {
+        "x": 0.22,
+        "y": 0.5,
+        "label": "1B",
+        "sub": "May 2012",
+        "at": 1.0
+       },
+       {
+        "x": 0.6,
+        "y": 0.95,
+        "label": "2B",
+        "sub": "January 2014",
+        "at": [
+         "two",
+         0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 95.525,
+   "dur": 8.737,
+   "cues": {
+    "two": 2.84,
+    "top": 6.17,
+    "L_p5_14": 0.0,
+    "E_p5_14": 4.73,
+    "L_p5_15": 5.33,
+    "E_p5_15": 7.237
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_14",
+    "p5_15"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     95.725
+    ],
+    [
+     "pop",
+     96.525
+    ],
+    [
+     "pop",
+     98.465
+    ]
+   ]
+  },
+  {
+   "name": "end5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "abland3",
+      "at": 0,
+      "credit": "Juho Paavisto \u00b7 Public domain",
+      "label": "Angry Birds Land",
+      "sub": "S\u00e4rk\u00e4nniemi, Finland",
+      "labAt": 0.5,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     }
+    ],
+    "seed": 140,
+    "flat": true
+   },
+   "start": 104.262,
+   "dur": 3.8,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     104.262
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 7.8,
+   "dur": 6.15,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_01.wav",
+   "text": "By then, Rovio no longer wanted to be a games company. It wanted to be an entertainment company."
+  },
+  {
+   "id": "p5_02",
+   "start": 14.85,
+   "dur": 4.66,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_02.wav",
+   "text": "In June 2011, it hired a Hollywood producer to make an Angry Birds film."
+  },
+  {
+   "id": "p5_03",
+   "start": 19.86,
+   "dur": 3.22,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_03.wav",
+   "text": "In October, it bought an animation studio in Helsinki."
+  },
+  {
+   "id": "p5_03b",
+   "start": 23.43,
+   "dur": 3.21,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_03b.wav",
+   "text": "In March 2012, it bought a games studio as well."
+  },
+  {
+   "id": "p5_04",
+   "start": 27.44,
+   "dur": 5.49,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_04.wav",
+   "text": "In November 2011, the first official Angry Birds shop opened, also in Helsinki."
+  },
+  {
+   "id": "p5_05",
+   "start": 33.73,
+   "dur": 4.78,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_05.wav",
+   "text": "There were plush toys. More than 10 million Angry Birds toys have been sold."
+  },
+  {
+   "id": "p5_06",
+   "start": 39.31,
+   "dur": 1.74,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_06.wav",
+   "text": "There was a board game from Mattel."
+  },
+  {
+   "id": "p5_07",
+   "start": 41.75,
+   "dur": 4.91,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_07.wav",
+   "text": "In April 2012, an amusement park in Finland opened Angry Birds Land."
+  },
+  {
+   "id": "p5_08",
+   "start": 47.46,
+   "dur": 4.33,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_08.wav",
+   "text": "The next year, there was an Angry Birds attraction at the Kennedy Space Center in Florida."
+  },
+  {
+   "id": "p5_09",
+   "start": 52.59,
+   "dur": 6.44,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_09.wav",
+   "text": "In 2014, two more Angry Birds Lands opened. One in Malaysia. One at Thorpe Park in England."
+  },
+  {
+   "id": "p5_09b",
+   "start": 59.83,
+   "dur": 6.27,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_09b.wav",
+   "text": "In September 2012, three of the games were sold together on consoles, as the Angry Birds Trilogy."
+  },
+  {
+   "id": "p5_10",
+   "start": 66.9,
+   "dur": 7.14,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_10.wav",
+   "text": "The games kept coming too. Bad Piggies. Angry Birds Star Wars. A racing game. A role-playing game."
+  },
+  {
+   "id": "p5_11",
+   "start": 74.84,
+   "dur": 4.95,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_11.wav",
+   "text": "In March 2013, a cartoon series began: Angry Birds Toons."
+  },
+  {
+   "id": "p5_12",
+   "start": 80.59,
+   "dur": 4.96,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_12.wav",
+   "text": "In 2012, 45 percent of Rovio's revenue came from merchandise."
+  },
+  {
+   "id": "p5_13",
+   "start": 86.35,
+   "dur": 8.275,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_13.wav",
+   "text": "In 2013, its revenue reached 216 million dollars. About half of that was merchandising and licensing."
+  },
+  {
+   "id": "p5_14",
+   "start": 95.525,
+   "dur": 4.73,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_14.wav",
+   "text": "In January 2014, Rovio announced 2 billion downloads."
+  },
+  {
+   "id": "p5_15",
+   "start": 100.855,
+   "dur": 1.907,
+   "file": "/workspace/tg/ab/tts/ev/vincent/lines/p5_15.wav",
+   "text": "That was the top of the arc."
+  }
+ ],
+ "t0": 505.159
+}

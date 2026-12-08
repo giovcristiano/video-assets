@@ -1,0 +1,1852 @@
+{
+ "total": 216.806,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "How do you pay for Mars?",
+    "n": 8,
+    "title": "Starlink",
+    "photo": "starlink_liftoff",
+    "cap": "A Falcon 9 lifts off with Starlink satellites, behind NASA's Moon rocket on its pad, April 2022 \u00b7 Photo: NASA/Kim Shiflett",
+    "pos": "50% 30%",
+    "b": 0.6
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "small",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fh_liftoff",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon Heavy's first launch, 6 February 2018 \u00b7 Photo: NASA/Kim Shiflett",
+      "label": "Launching for other people",
+      "sub": "a surprisingly small business",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": 0.4,
+      "subAt": [
+       "small",
+       -0.4
+      ],
+      "out": [
+       "four",
+       -1.3
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "SpaceX's rocket and spacecraft division, 2025: about",
+      "pre": "$",
+      "to": 4,
+      "unit": "B",
+      "capAt": [
+       "y",
+       -0.2
+      ],
+      "at": [
+       "four",
+       -0.5
+      ],
+      "dur": 0.8,
+      "sub": "and an operating loss of [[$657M]]",
+      "subAt": [
+       "lost",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 129,
+    "flat": true
+   },
+   "start": 9.6,
+   "dur": 13.041,
+   "cues": {
+    "small": 1.83,
+    "y": 4.431,
+    "four": 9.391,
+    "lost": 11.651,
+    "L_p8_01": 0.0,
+    "E_p8_01": 4.101,
+    "L_p8_02": 4.401,
+    "E_p8_02": 12.641
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_01",
+    "p8_02"
+   ],
+   "snd": [
+    [
+     "roll",
+     18.491,
+     19.291
+    ],
+    [
+     "land",
+     19.291
+    ]
+   ]
+  },
+  {
+   "name": "idea",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "olympus",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Olympus Mons, the biggest volcano on Mars \u00b7 Photo: NASA/JPL/USGS",
+      "label": "Mars",
+      "sub": "a destination that costs far more than that",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "dest",
+       -0.3
+      ],
+      "subAt": [
+       "far",
+       -0.2
+      ]
+     },
+     {
+      "k": "zwords",
+      "veil": 0.72,
+      "text": "\u201cThere had to be a much [[bigger idea]] for generating cash to basically realize the Mars plans.\u201d",
+      "s": 64,
+      "w": 1300,
+      "at": [
+       "emp",
+       -0.2
+      ],
+      "by": "a SpaceX employee, to Reuters, 2018",
+      "byAt": [
+       "idea",
+       1.6
+      ]
+     }
+    ],
+    "seed": 130,
+    "flat": true
+   },
+   "start": 22.641,
+   "dur": 9.36,
+   "cues": {
+    "dest": 0.66,
+    "far": 1.46,
+    "emp": 4.53,
+    "idea": 6.35,
+    "L_p8_03": 0.0,
+    "E_p8_03": 8.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "swarm0",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swarm",
+      "y": 120,
+      "size": 840,
+      "n": 420,
+      "n0": 6,
+      "share": 1,
+      "at": 0,
+      "growAt": [
+       "thou",
+       -0.3
+      ],
+      "d": 3,
+      "x": 150
+     },
+     {
+      "k": "t",
+      "y": 400,
+      "at": [
+       "thou",
+       -0.2
+      ],
+      "text": "thousands of small satellites",
+      "s": 50,
+      "x": 1070
+     },
+     {
+      "k": "t",
+      "y": 480,
+      "at": [
+       "low",
+       -0.2
+      ],
+      "text": "in low orbit",
+      "s": 42,
+      "c": "sub",
+      "x": 1070
+     },
+     {
+      "k": "t",
+      "y": 540,
+      "at": [
+       "net",
+       -0.2
+      ],
+      "text": "internet, anywhere on Earth",
+      "s": 42,
+      "c": "sub",
+      "x": 1070
+     }
+    ],
+    "seed": 131,
+    "fit": [
+     1.096,
+     64.0,
+     -46.0,
+     896.0,
+     576.0
+    ]
+   },
+   "start": 32.001,
+   "dur": 6.84,
+   "cues": {
+    "idea": 0.03,
+    "thou": 1.08,
+    "low": 3.05,
+    "net": 4.01,
+    "L_p8_04": 0.0,
+    "E_p8_04": 6.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.001
+    ]
+   ]
+  },
+  {
+   "name": "seed",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "the investment from Google and Fidelity",
+      "pre": "$",
+      "to": 1,
+      "unit": "B",
+      "at": 0.2,
+      "dur": 0.6,
+      "sub": "helps to get it started"
+     }
+    ],
+    "seed": 132
+   },
+   "start": 38.841,
+   "dur": 3.93,
+   "cues": {
+    "bn": 0.12,
+    "goo": 1.07,
+    "fid": 1.53,
+    "L_p8_05": 0.0,
+    "E_p8_05": 3.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "roll",
+     39.041,
+     39.641
+    ],
+    [
+     "land",
+     39.641
+    ]
+   ]
+  },
+  {
+   "name": "tintin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "February [[2018]]",
+      "sub": "two test satellites",
+      "at": 0.15,
+      "subAt": [
+       "two",
+       -0.2
+      ],
+      "out": [
+       "a",
+       -1.0
+      ]
+     },
+     {
+      "k": "sat",
+      "y": 400,
+      "w": 560,
+      "label": "Tintin A",
+      "at": [
+       "a",
+       -0.3
+      ],
+      "x": 250
+     },
+     {
+      "k": "sat",
+      "y": 400,
+      "w": 560,
+      "label": "Tintin B",
+      "at": [
+       "b",
+       -0.3
+      ],
+      "x": 1110
+     }
+    ],
+    "seed": 133
+   },
+   "start": 42.771,
+   "dur": 6.48,
+   "cues": {
+    "feb": 0.16,
+    "two": 1.62,
+    "a": 4.0,
+    "b": 5.17,
+    "L_p8_06": 0.0,
+    "E_p8_06": 6.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     42.921
+    ],
+    [
+     "pop",
+     46.471
+    ],
+    [
+     "pop",
+     47.641
+    ]
+   ]
+  },
+  {
+   "name": "fired",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zveil",
+      "at": [
+       "reut",
+       -0.5
+      ],
+      "o": 0.95
+     },
+     {
+      "k": "znum",
+      "cap": "according to Reuters, within hours of landing, he has fired at least",
+      "text": "7",
+      "s": 320,
+      "capAt": [
+       "reut",
+       -0.3
+      ],
+      "at": [
+       "fired",
+       -0.5
+      ],
+      "sub": "of its senior managers \u00b7 June 2018",
+      "subAt": [
+       "fired",
+       0.3
+      ]
+     }
+    ],
+    "seed": 134,
+    "map": {
+     "keys": [
+      [
+       0,
+       1300,
+       400,
+       4.5
+      ],
+      [
+       6,
+       1275,
+       355,
+       9
+      ],
+      [
+       16,
+       1270,
+       351,
+       11
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "United States of America": 0
+     },
+     "pins": [
+      {
+       "p": "redmond",
+       "at": [
+        "sea",
+        -0.4
+       ],
+       "label": "Redmond, Washington",
+       "sub": "the Starlink office",
+       "side": "left"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 49.251,
+   "dur": 13.52,
+   "cues": {
+    "work": 0.03,
+    "slow": 2.05,
+    "june": 4.08,
+    "sea": 6.47,
+    "reut": 7.55,
+    "hours": 8.63,
+    "fired": 10.4,
+    "L_p8_07": 0.0,
+    "E_p8_07": 3.75,
+    "L_p8_08": 4.05,
+    "E_p8_08": 13.02
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_07",
+    "p8_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.151
+    ],
+    [
+     "ui",
+     55.321
+    ]
+   ]
+  },
+  {
+   "name": "argue",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "the argument, as one source told Reuters",
+      "w": 1240,
+      "s": 44,
+      "at": 0.25,
+      "items": [
+       {
+        "text": "the team: more rounds of testing",
+        "at": [
+         "team",
+         -0.2
+        ]
+       },
+       {
+        "text": "Musk: cheaper, simpler satellites, sooner",
+        "at": [
+         "musk",
+         -0.2
+        ]
+       }
+      ],
+      "out": [
+       "sx",
+       -0.45
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "SpaceX's account",
+      "text": "a reorganisation, to apply what the test satellites had taught it",
+      "s": 62,
+      "w": 1300,
+      "at": [
+       "sx",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 135,
+    "src": "Both positions paraphrased."
+   },
+   "start": 62.771,
+   "dur": 12.8,
+   "cues": {
+    "src": 0.03,
+    "team": 2.11,
+    "musk": 4.49,
+    "soon": 7.34,
+    "sx": 8.27,
+    "re": 9.22,
+    "L_p8_09": 0.0,
+    "E_p8_09": 7.94,
+    "L_p8_10": 8.24,
+    "E_p8_10": 12.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09",
+    "p8_10"
+   ],
+   "snd": [
+    [
+     "tick",
+     64.681
+    ],
+    [
+     "tick",
+     67.061
+    ]
+   ]
+  },
+  {
+   "name": "deadline",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "f9_night14",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 climbs out of Cape Canaveral at night, September 2014 \u00b7 Photo: NASA",
+      "b": 0.5,
+      "vig": 0.8,
+      "zoom": [
+       1.02,
+       1.1
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "one instruction for the new managers: launch by the middle of",
+      "text": "2019",
+      "s": 270,
+      "capAt": 0.3,
+      "at": [
+       "mid",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 136,
+    "flat": true
+   },
+   "start": 75.571,
+   "dur": 5.03,
+   "cues": {
+    "new": 0.12,
+    "one": 1.02,
+    "mid": 3.04,
+    "L_p8_11": 0.0,
+    "E_p8_11": 4.63
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     78.411
+    ]
+   ]
+  },
+  {
+   "name": "sixty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "May [[2019]]",
+      "at": [
+       "may",
+       -0.3
+      ],
+      "out": [
+       "one",
+       -0.6
+      ]
+     },
+     {
+      "k": "stack",
+      "y": 100,
+      "h": 820,
+      "n": 60,
+      "at": [
+       "one",
+       -0.4
+      ],
+      "fillAt": [
+       "sixty",
+       -1.2
+      ],
+      "d": 1.8,
+      "label": "STARLINK SATELLITES\nON ONE FALCON 9",
+      "x": 760
+     }
+    ],
+    "seed": 137
+   },
+   "start": 80.601,
+   "dur": 5.85,
+   "cues": {
+    "make": 0.03,
+    "may": 1.07,
+    "one": 2.36,
+    "sixty": 4.21,
+    "L_p8_12": 0.0,
+    "E_p8_12": 5.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.371
+    ],
+    [
+     "ticks",
+     83.611,
+     14,
+     0.129
+    ]
+   ]
+  },
+  {
+   "name": "own",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "three_pads",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Falcon 9 carries Starlink satellites up, 21 April 2022 \u00b7 Photo: NASA/Kim Shiflett",
+      "label": "Its own biggest customer",
+      "sub": "the reusable rocket launches SpaceX's own satellites",
+      "pos": "50% 45%",
+      "zoom": [
+       1.02,
+       1.12
+      ],
+      "labAt": [
+       "own",
+       -0.6
+      ],
+      "subAt": [
+       "own",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 138,
+    "flat": true
+   },
+   "start": 86.451,
+   "dur": 6.05,
+   "cues": {
+    "pays": 1.92,
+    "own": 3.97,
+    "L_p8_13": 0.0,
+    "E_p8_13": 5.65
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_13"
+   ],
+   "snd": []
+  },
+  {
+   "name": "seventy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "seattle",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Seattle, from the Space Station, June 2026 \u00b7 Photo: NASA",
+      "label": "About 70 satellites a week",
+      "sub": "from its factory near Seattle, by 2026",
+      "zoom": [
+       1.1,
+       1.02
+      ],
+      "labAt": [
+       "n",
+       -0.5
+      ],
+      "subAt": [
+       "n",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 139,
+    "flat": true
+   },
+   "start": 92.501,
+   "dur": 5.73,
+   "cues": {
+    "fac": 1.45,
+    "n": 3.46,
+    "L_p8_14": 0.0,
+    "E_p8_14": 5.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n9600",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swarm",
+      "y": 90,
+      "size": 900,
+      "n": 960,
+      "share": 1,
+      "at": 0,
+      "x": 120
+     },
+     {
+      "k": "znum",
+      "dx": 450,
+      "cap": "Starlink satellites in orbit: roughly",
+      "to": 9600,
+      "s": 230,
+      "capAt": 0.2,
+      "at": [
+       "n",
+       -0.35
+      ],
+      "dur": 1.0
+     }
+    ],
+    "seed": 140
+   },
+   "start": 98.231,
+   "dur": 3.64,
+   "cues": {
+    "n": 0.66,
+    "L_p8_15": 0.0,
+    "E_p8_15": 3.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     98.231
+    ],
+    [
+     "roll",
+     98.541,
+     99.541
+    ],
+    [
+     "land",
+     99.541
+    ]
+   ]
+  },
+  {
+   "name": "subs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zline",
+      "w": 1200,
+      "ls": 104,
+      "ss": 30,
+      "cap": "Starlink subscribers",
+      "at": 0.25,
+      "items": [
+       {
+        "label": "5M",
+        "sub": "early 2025",
+        "at": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "label": "10M+",
+        "sub": "early 2026",
+        "at": [
+         "ten",
+         -0.3
+        ]
+       },
+       {
+        "label": "13.6M",
+        "sub": "September 2026",
+        "at": [
+         "thirteen",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 141
+   },
+   "start": 101.871,
+   "dur": 10.929,
+   "cues": {
+    "came": 0.3,
+    "five": 1.54,
+    "ten": 5.25,
+    "thirteen": 6.89,
+    "L_p8_16": 0.0,
+    "E_p8_16": 10.529
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_16"
+   ],
+   "snd": [
+    [
+     "tick",
+     103.111
+    ],
+    [
+     "tick",
+     106.821
+    ],
+    [
+     "tick",
+     108.461
+    ]
+   ]
+  },
+  {
+   "name": "c160",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 880,
+      "at": [
+       "n",
+       -0.3
+      ],
+      "text": "[[160+]] countries and territories",
+      "s": 72,
+      "cx": true
+     }
+    ],
+    "seed": 142,
+    "map": {
+     "keys": [
+      [
+       0,
+       960,
+       520,
+       1.02
+      ],
+      [
+       5,
+       960,
+       520,
+       1.1
+      ]
+     ],
+     "allAt": 0.2,
+     "allD": 2.2
+    },
+    "src": "The map lights every country as an illustration; it is not a coverage map.",
+    "flat": true
+   },
+   "start": 112.8,
+   "dur": 3.821,
+   "cues": {
+    "n": 0.56,
+    "L_p8_17": 0.0,
+    "E_p8_17": 3.321
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "shield",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sx_starshield",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com/starshield, November 2026",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "vig": 0.4
+     }
+    ],
+    "seed": 143,
+    "flat": true
+   },
+   "start": 116.621,
+   "dur": 6.43,
+   "cues": {
+    "sep": 0.13,
+    "name": 1.38,
+    "gov": 3.04,
+    "sec": 4.22,
+    "L_p8_18": 0.0,
+    "E_p8_18": 6.03
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_18"
+   ],
+   "snd": []
+  },
+  {
+   "name": "seg",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "Starlink revenue, 2025",
+      "pre": "$",
+      "to": 11.4,
+      "dec": 1,
+      "unit": "B",
+      "at": [
+       "rev",
+       -0.4
+      ],
+      "dur": 1.2,
+      "sub": "and [[$4.4B]] in operating profit",
+      "subAt": [
+       "prof",
+       -0.3
+      ],
+      "bar": {
+       "frac": 0.386,
+       "at": [
+        "prof",
+        -0.2
+       ],
+       "d": 1.0,
+       "label": "operating profit"
+      }
+     }
+    ],
+    "seed": 144
+   },
+   "start": 123.051,
+   "dur": 8.17,
+   "cues": {
+    "y": 0.03,
+    "rev": 2.38,
+    "prof": 5.23,
+    "L_p8_19": 0.0,
+    "E_p8_19": 7.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_19"
+   ],
+   "snd": [
+    [
+     "roll",
+     125.031,
+     126.231
+    ],
+    [
+     "land",
+     126.231
+    ]
+   ]
+  },
+  {
+   "name": "logos3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "signed up for Starlink",
+      "w": 900,
+      "s": 54,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "United",
+        "note": "airline",
+        "at": [
+         "u",
+         -0.15
+        ]
+       },
+       {
+        "text": "Carnival",
+        "note": "cruise line",
+        "at": [
+         "c",
+         -0.15
+        ]
+       },
+       {
+        "text": "Maersk",
+        "note": "shipping",
+        "at": [
+         "m",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 145
+   },
+   "start": 131.221,
+   "dur": 6.58,
+   "cues": {
+    "air": 0.06,
+    "cru": 0.8,
+    "ship": 1.82,
+    "u": 3.75,
+    "c": 4.63,
+    "m": 5.5,
+    "L_p8_20": 0.0,
+    "E_p8_20": 6.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_20"
+   ],
+   "snd": [
+    [
+     "tick",
+     134.821
+    ],
+    [
+     "tick",
+     135.701
+    ],
+    [
+     "tick",
+     136.571
+    ]
+   ]
+  },
+  {
+   "name": "phone",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sl_d2c",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "starlink.com, November 2026",
+      "zoom": [
+       1.0,
+       1.07
+      ],
+      "vig": 0.4,
+      "out": [
+       "n",
+       -0.9
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "people using it each month, by September 2026: more than",
+      "to": 22,
+      "unit": "M",
+      "capAt": [
+       "sep",
+       0.9
+      ],
+      "at": [
+       "n",
+       -0.4
+      ],
+      "dur": 0.9
+     }
+    ],
+    "seed": 146,
+    "flat": true
+   },
+   "start": 137.801,
+   "dur": 9.19,
+   "cues": {
+    "new": 0.15,
+    "phones": 2.31,
+    "sep": 3.9,
+    "n": 6.05,
+    "L_p8_21": -0.0,
+    "E_p8_21": 8.79
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_21"
+   ],
+   "snd": [
+    [
+     "roll",
+     143.451,
+     144.351
+    ],
+    [
+     "land",
+     144.351
+    ]
+   ]
+  },
+  {
+   "name": "carrier",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_shotwell_13",
+      "pos": "50% 20%",
+      "name": "Gwynne Shotwell",
+      "role": "what Starlink could become, she told investors",
+      "note": "photographed in 2013",
+      "quote": "\u201ca major [[mobile carrier]] in the U.S.\u201d",
+      "qs": 50,
+      "at": 0.15,
+      "quoteAt": [
+       "car",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 147
+   },
+   "start": 146.991,
+   "dur": 4.88,
+   "cues": {
+    "says": 0.03,
+    "car": 1.89,
+    "L_p8_22": 0.0,
+    "E_p8_22": 4.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_22"
+   ],
+   "snd": [
+    [
+     "pop",
+     147.141
+    ]
+   ]
+  },
+  {
+   "name": "business",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "europe_night",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Italy at night, from the Space Station, 2010 \u00b7 Photo: NASA",
+      "label": "Starlink",
+      "sub": "$11.4B of SpaceX's $18.7B revenue in 2025",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "sat",
+       -0.4
+      ],
+      "subAt": [
+       "bus",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 148,
+    "flat": true
+   },
+   "start": 151.871,
+   "dur": 4.98,
+   "cues": {
+    "rock": 0.03,
+    "sat": 2.6,
+    "bus": 3.55,
+    "L_p8_23": 0.0,
+    "E_p8_23": 4.38
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_23"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ukraine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zveil",
+      "at": [
+       "date",
+       -0.5
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "February [[26]] 2022",
+      "sub": "two days into Russia's invasion",
+      "at": [
+       "date",
+       -0.35
+      ],
+      "subAt": [
+       "inv",
+       -1.2
+      ],
+      "out": [
+       "mars",
+       -1.2
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "Mykhailo Fedorov, Ukraine's digital minister, in a public post to Musk",
+      "text": "\u201c@elonmusk, while you try to colonize Mars \u2014 Russia try to occupy [[Ukraine]]!\u201d",
+      "s": 68,
+      "w": 1320,
+      "at": [
+       "mars",
+       -1.0
+      ],
+      "out": [
+       "rep",
+       -0.4
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "Elon Musk, the same day",
+      "text": "\u201cStarlink service is now [[active]] in Ukraine. More terminals en route.\u201d",
+      "s": 72,
+      "w": 1320,
+      "at": [
+       "rep",
+       -0.2
+      ],
+      "textAt": [
+       "active",
+       -1.6
+      ],
+      "out": [
+       "truck",
+       -0.6
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "two days later",
+      "text": "\u201cStarlink \u2014 here. Thanks, @elonmusk\u201d",
+      "s": 80,
+      "at": [
+       "truck",
+       -0.45
+      ],
+      "by": "Mykhailo Fedorov"
+     }
+    ],
+    "seed": 149,
+    "map": {
+     "keys": [
+      [
+       0,
+       330,
+       380,
+       2.4
+      ],
+      [
+       9,
+       199,
+       345,
+       6.5
+      ],
+      [
+       40,
+       197,
+       342,
+       7.1
+      ]
+     ],
+     "hl": {
+      "Ukraine": "inv"
+     },
+     "pins": [
+      {
+       "p": "kyiv",
+       "at": [
+        "inv",
+        0.2
+       ],
+       "label": "Kyiv",
+       "side": "left"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 156.851,
+   "dur": 27.87,
+   "cues": {
+    "power": 1.62,
+    "date": 4.63,
+    "inv": 8.03,
+    "min": 9.3,
+    "mars": 12.78,
+    "send": 16.62,
+    "rep": 18.32,
+    "active": 21.38,
+    "truck": 25.73,
+    "L_p8_24": 0.0,
+    "E_p8_24": 4.3,
+    "L_p8_25": 4.6,
+    "E_p8_25": 17.99,
+    "L_p8_26": 18.29,
+    "E_p8_26": 24.34,
+    "L_p8_27": 24.64,
+    "E_p8_27": 27.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_24",
+    "p8_25",
+    "p8_26",
+    "p8_27"
+   ],
+   "snd": [
+    [
+     "ui",
+     161.131
+    ],
+    [
+     "ui",
+     165.081
+    ]
+   ]
+  },
+  {
+   "name": "crimea",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "ref",
+       -0.2
+      ],
+      "text": "September 2022: Musk [[refuses]]",
+      "s": 60,
+      "cx": true
+     }
+    ],
+    "seed": 150,
+    "map": {
+     "keys": [
+      [
+       0,
+       180,
+       350,
+       7
+      ],
+      [
+       8,
+       178,
+       362,
+       9
+      ]
+     ],
+     "hl": {
+      "Ukraine": 0
+     },
+     "pins": [
+      {
+       "p": "sevastopol",
+       "at": [
+        "cri",
+        0
+       ],
+       "label": "Sevastopol, Crimea",
+       "sub": "Russia's fleet"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 184.721,
+   "dur": 8.63,
+   "cues": {
+    "sep": 0.17,
+    "ext": 2.75,
+    "cri": 3.95,
+    "fleet": 5.57,
+    "ref": 6.68,
+    "L_p8_28": 0.0,
+    "E_p8_28": 8.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_28"
+   ],
+   "snd": [
+    [
+     "ui",
+     188.671
+    ]
+   ]
+  },
+  {
+   "name": "war",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "cbs_crimea",
+      "w": 1400,
+      "hl": [],
+      "cap": "CBS News, September 2023",
+      "at": 0.2
+     }
+    ],
+    "seed": 151
+   },
+   "start": 193.351,
+   "dur": 6.67,
+   "cues": {
+    "reason": 0.03,
+    "words": 1.11,
+    "comp": 3.04,
+    "war": 4.67,
+    "L_p8_29": 0.0,
+    "E_p8_29": 6.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_29"
+   ],
+   "snd": [
+    [
+     "paper",
+     193.351
+    ]
+   ]
+  },
+  {
+   "name": "bio",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "three versions",
+      "w": 1240,
+      "s": 48,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "The biography, at first",
+        "note": "switched off",
+        "at": [
+         "off",
+         -0.3
+        ]
+       },
+       {
+        "text": "Musk",
+        "note": "never switched on there",
+        "at": [
+         "on",
+         -0.4
+        ]
+       },
+       {
+        "text": "The biography, later",
+        "note": "account corrected",
+        "at": [
+         "am",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 152
+   },
+   "start": 200.021,
+   "dur": 8.9,
+   "cues": {
+    "bio": 0.03,
+    "off": 2.52,
+    "musk": 3.64,
+    "on": 4.65,
+    "am": 7.26,
+    "L_p8_30": 0.0,
+    "E_p8_30": 8.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_30"
+   ],
+   "snd": [
+    [
+     "tick",
+     202.241
+    ],
+    [
+     "tick",
+     204.271
+    ],
+    [
+     "tick",
+     206.981
+    ]
+   ]
+  },
+  {
+   "name": "who",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "who made the call",
+      "text": "Not a government. [[The chief executive of one company.]]",
+      "s": 76,
+      "w": 1300,
+      "at": [
+       "who",
+       -0.3
+      ],
+      "textAt": [
+       "gov",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 153
+   },
+   "start": 208.921,
+   "dur": 7.585,
+   "cues": {
+    "who": 1.52,
+    "gov": 2.88,
+    "ceo": 4.06,
+    "L_p8_31": 0.0,
+    "E_p8_31": 6.185
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_31"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 9.6,
+   "dur": 4.101,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_01.wav",
+   "text": "Launching things for other people is a surprisingly small business."
+  },
+  {
+   "id": "p8_02",
+   "start": 14.001,
+   "dur": 8.24,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_02.wav",
+   "text": "In 2025, SpaceX's entire rocket and spacecraft division brought in about four billion dollars. And it lost money."
+  },
+  {
+   "id": "p8_03",
+   "start": 22.641,
+   "dur": 8.96,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_03.wav",
+   "text": "Musk has a destination that costs far more than that. So, in the words of one employee, there had to be a much bigger idea for generating cash."
+  },
+  {
+   "id": "p8_04",
+   "start": 32.001,
+   "dur": 6.44,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_04.wav",
+   "text": "The idea: thousands of small satellites, flying low, selling internet to anyone on Earth."
+  },
+  {
+   "id": "p8_05",
+   "start": 38.841,
+   "dur": 3.58,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_05.wav",
+   "text": "The billion dollars from Google and Fidelity helps to get it started."
+  },
+  {
+   "id": "p8_06",
+   "start": 42.771,
+   "dur": 6.08,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_06.wav",
+   "text": "In February 2018, two test satellites go up. They're called Tintin A and Tintin B."
+  },
+  {
+   "id": "p8_07",
+   "start": 49.251,
+   "dur": 3.75,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_07.wav",
+   "text": "They work. But the project is moving too slowly for Musk."
+  },
+  {
+   "id": "p8_08",
+   "start": 53.301,
+   "dur": 8.97,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_08.wav",
+   "text": "That June, he flies to the Starlink office near Seattle. According to Reuters, within hours of landing, he has fired at least seven of its senior managers."
+  },
+  {
+   "id": "p8_09",
+   "start": 62.771,
+   "dur": 7.94,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_09.wav",
+   "text": "One source describes the argument. The team wanted more rounds of testing. Musk wanted cheaper, simpler satellites... sooner."
+  },
+  {
+   "id": "p8_10",
+   "start": 71.011,
+   "dur": 4.06,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_10.wav",
+   "text": "SpaceX says it reorganised to apply what the test satellites had taught it."
+  },
+  {
+   "id": "p8_11",
+   "start": 75.571,
+   "dur": 4.63,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_11.wav",
+   "text": "The new managers have one instruction: launch by the middle of 2019."
+  },
+  {
+   "id": "p8_12",
+   "start": 80.601,
+   "dur": 5.35,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_12.wav",
+   "text": "They make it. In May 2019, a single Falcon Nine carries the first sixty."
+  },
+  {
+   "id": "p8_13",
+   "start": 86.451,
+   "dur": 5.65,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_13.wav",
+   "text": "And this is where the reusable rocket pays off. SpaceX becomes its own biggest customer."
+  },
+  {
+   "id": "p8_14",
+   "start": 92.501,
+   "dur": 5.33,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_14.wav",
+   "text": "By 2026, its factory near Seattle is turning out about seventy satellites a week."
+  },
+  {
+   "id": "p8_15",
+   "start": 98.231,
+   "dur": 3.14,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_15.wav",
+   "text": "There are roughly nine thousand six hundred of them in orbit."
+  },
+  {
+   "id": "p8_16",
+   "start": 101.871,
+   "dur": 10.529,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_16.wav",
+   "text": "And the customers came. Five million subscribers in early 2025. More than ten million a year later. 13.6 million by September 2026."
+  },
+  {
+   "id": "p8_17",
+   "start": 112.8,
+   "dur": 3.321,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_17.wav",
+   "text": "In more than a hundred and sixty countries and territories."
+  },
+  {
+   "id": "p8_18",
+   "start": 116.621,
+   "dur": 6.03,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_18.wav",
+   "text": "A separate version, called Starshield, is built for the U.S. government and its national-security agencies."
+  },
+  {
+   "id": "p8_19",
+   "start": 123.051,
+   "dur": 7.77,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_19.wav",
+   "text": "In 2025, Starlink brought in 11.4 billion dollars... and 4.4 billion in operating profit."
+  },
+  {
+   "id": "p8_20",
+   "start": 131.221,
+   "dur": 6.18,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_20.wav",
+   "text": "Airlines, cruise lines and shipping companies have signed up. United. Carnival. Maersk."
+  },
+  {
+   "id": "p8_21",
+   "start": 137.801,
+   "dur": 8.79,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_21.wav",
+   "text": "A newer set of satellites talks directly to ordinary phones. By September 2026, more than twenty-two million people a month are using it."
+  },
+  {
+   "id": "p8_22",
+   "start": 146.991,
+   "dur": 4.48,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_22.wav",
+   "text": "Shotwell says Starlink could become a major mobile carrier in the United States."
+  },
+  {
+   "id": "p8_23",
+   "start": 151.871,
+   "dur": 4.38,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_23.wav",
+   "text": "The rockets are the famous part of SpaceX. The satellites are the business."
+  },
+  {
+   "id": "p8_24",
+   "start": 156.851,
+   "dur": 4.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_24.wav",
+   "text": "They also gave a private company a kind of power no company had held before."
+  },
+  {
+   "id": "p8_25",
+   "start": 161.451,
+   "dur": 13.39,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_25.wav",
+   "text": "February 26th, 2022. Two days into Russia's invasion, a Ukrainian minister posts a message to Musk. While you try to colonise Mars, Russia is trying to occupy Ukraine. Send us Starlink."
+  },
+  {
+   "id": "p8_26",
+   "start": 175.141,
+   "dur": 6.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_26.wav",
+   "text": "Musk replies the same day. Starlink service is now active in Ukraine. More terminals en route."
+  },
+  {
+   "id": "p8_27",
+   "start": 181.491,
+   "dur": 2.63,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_27.wav",
+   "text": "Two days later, the first truckload arrives."
+  },
+  {
+   "id": "p8_28",
+   "start": 184.721,
+   "dur": 8.13,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_28.wav",
+   "text": "But that September, Ukraine asks for coverage to be extended all the way to Crimea, for an attack on Russia's fleet. Musk refuses."
+  },
+  {
+   "id": "p8_29",
+   "start": 193.351,
+   "dur": 6.17,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_29.wav",
+   "text": "His reason, in his own words: SpaceX would have been explicitly complicit in a major act of war."
+  },
+  {
+   "id": "p8_30",
+   "start": 200.021,
+   "dur": 8.4,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_30.wav",
+   "text": "His biographer first wrote that Musk had the coverage switched off. Musk says it was never switched on there. The biographer later amended his account."
+  },
+  {
+   "id": "p8_31",
+   "start": 208.921,
+   "dur": 6.185,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p8_31.wav",
+   "text": "What nobody disputes is who made the call. Not a government. The chief executive of one company."
+  }
+ ],
+ "t0": 1080.947
+}

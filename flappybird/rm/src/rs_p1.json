@@ -1,0 +1,1523 @@
+{
+ "total": 140.561,
+ "scenes": [
+  {
+   "name": "c1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "chart": true,
+      "from": 1,
+      "to": 1,
+      "climbAt": 0,
+      "dur": 0.01,
+      "bar": "Top Charts",
+      "tabs": [
+       "Paid",
+       "Free",
+       "Top Grossing"
+      ],
+      "head": "8 February 2014",
+      "lines": [
+       {
+        "text": "The most downloaded\nfree game on the iPhone",
+        "at": [
+         "most",
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "com1",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "most",
+       -0.25
+      ]
+     }
+    ],
+    "seed": 1,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 9.538,
+   "cues": {
+    "most": 4.24,
+    "msg": 6.9,
+    "L_co01": 0.7,
+    "E_co01": 8.788
+   },
+   "enter": "fade",
+   "lines": [
+    "co01"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     0.0
+    ],
+    [
+     "ticks",
+     0.0,
+     8,
+     0.00125
+    ],
+    [
+     "land",
+     0.01
+    ],
+    [
+     "paper",
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "c2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "8 FEBRUARY 2014",
+      "lines": [
+       {
+        "text": "\"I am sorry 'Flappy Bird' users,",
+        "at": 0.25,
+        "dur": 1.6
+       },
+       {
+        "text": "22 hours from now, I will take 'Flappy Bird' down.",
+        "at": [
+         "h",
+         -0.1
+        ],
+        "dur": 2.6
+       },
+       {
+        "text": "I cannot take this anymore.\"",
+        "at": [
+         "cannot",
+         -0.1
+        ],
+        "dur": 1.6
+       }
+      ],
+      "mood": "night"
+     }
+    ],
+    "seed": 2,
+    "flat": true
+   },
+   "start": 9.538,
+   "dur": 8.67,
+   "cues": {
+    "h": 2.41,
+    "cannot": 5.97,
+    "L_co02": 0.0,
+    "E_co02": 7.62
+   },
+   "enter": "cut",
+   "lines": [
+    "co02"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     9.538
+    ],
+    [
+     "type",
+     9.788,
+     1.6,
+     14
+    ],
+    [
+     "type",
+     11.848,
+     2.6,
+     14
+    ],
+    [
+     "type",
+     15.408,
+     1.6,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "c3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "over": "More than",
+      "overAt": [
+       "n",
+       -0.2
+      ],
+      "score": {
+       "from": 0,
+       "to": 50,
+       "unit": " MILLION",
+       "at": [
+        "n",
+        -0.1
+       ],
+       "dur": 1.5
+      },
+      "at": [
+       "n",
+       -0.1
+      ],
+      "s": 170,
+      "label": "DOWNLOADS",
+      "labelAt": [
+       "n",
+       0.5
+      ]
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 18.208,
+   "dur": 5.46,
+   "cues": {
+    "free": 0.77,
+    "n": 2.5,
+    "L_co03": 0.0,
+    "E_co03": 4.71
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "roll",
+     20.608,
+     22.108
+    ],
+    [
+     "land",
+     22.108
+    ]
+   ]
+  },
+  {
+   "name": "c4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "ad": true,
+      "over": "By his own account",
+      "score": {
+       "from": 0,
+       "to": 50000,
+       "pre": "$",
+       "at": [
+        "n",
+        -0.3
+       ],
+       "dur": 1.3
+      },
+      "at": [
+       "n",
+       -0.3
+      ],
+      "s": 200,
+      "label": "A DAY",
+      "labelAt": [
+       "day",
+       -0.1
+      ],
+      "sub": "From the advertisements",
+      "subAt": [
+       "day",
+       0.5
+      ]
+     }
+    ],
+    "seed": 4,
+    "flat": true
+   },
+   "start": 23.668,
+   "dur": 5.58,
+   "cues": {
+    "n": 2.68,
+    "day": 4.08,
+    "L_co04": 0.0,
+    "E_co04": 4.73
+   },
+   "enter": "cut",
+   "lines": [
+    "co04"
+   ],
+   "snd": [
+    [
+     "roll",
+     26.048,
+     27.348
+    ],
+    [
+     "land",
+     27.348
+    ]
+   ]
+  },
+  {
+   "name": "c5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_sky1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Hanoi, Vietnam",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_old1",
+      "at": [
+       "two",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 5,
+    "flat": true
+   },
+   "start": 29.248,
+   "dur": 4.5,
+   "cues": {
+    "han": 1.44,
+    "two": 2.14,
+    "L_co05": 0.0,
+    "E_co05": 3.75
+   },
+   "enter": "cut",
+   "lines": [
+    "co05"
+   ],
+   "snd": [
+    [
+     "paper",
+     29.248
+    ],
+    [
+     "paper",
+     30.888
+    ]
+   ]
+  },
+  {
+   "name": "c6",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "pipes": [
+       {
+        "at": 1.0,
+        "g": 0.45
+       },
+       {
+        "at": [
+         "gone",
+         0.25
+        ],
+        "g": 0.05,
+        "hit": true
+       }
+      ],
+      "fill": false,
+      "count": "all",
+      "s0": 21,
+      "vals": [
+       "22"
+      ],
+      "vals0": "21",
+      "scoreLabel": "HOURS",
+      "over": {
+       "title": "GONE",
+       "titleC": "#ff6a55",
+       "medal": false,
+       "pw": 900,
+       "rows": [
+        {
+         "label": "REMOVED BY",
+         "v": "ITS MAKER",
+         "s": 52
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 6,
+    "flat": true
+   },
+   "start": 33.748,
+   "dur": 5.36,
+   "cues": {
+    "h": 0.19,
+    "gone": 2.75,
+    "L_co06": -0.0,
+    "E_co06": 3.51
+   },
+   "enter": "cut",
+   "lines": [
+    "co06"
+   ],
+   "snd": [
+    [
+     "pop",
+     34.748
+    ],
+    [
+     "thud",
+     36.418
+    ],
+    [
+     "sub",
+     36.998
+    ],
+    [
+     "whoosh1",
+     35.948
+    ]
+   ]
+  },
+  {
+   "name": "c7",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "cap_tw14b",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 7,
+    "flat": true
+   },
+   "start": 39.108,
+   "dur": 4.81,
+   "cues": {
+    "L_co07": -0.0,
+    "E_co07": 3.86
+   },
+   "enter": "cut",
+   "lines": [
+    "co07"
+   ],
+   "snd": [
+    [
+     "paper",
+     39.108
+    ]
+   ]
+  },
+  {
+   "name": "c8",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "live": false,
+      "mood": "night",
+      "over": "Today",
+      "title": "SAME NAME",
+      "sub": "Not his game",
+      "subAt": [
+       "he",
+       0
+      ],
+      "at": [
+       "back",
+       -0.5
+      ],
+      "tap": true
+     },
+     {
+      "k": "zphoto",
+      "src": "wom1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "back",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 8,
+    "flat": true
+   },
+   "start": 43.918,
+   "dur": 5.19,
+   "cues": {
+    "back": 1.89,
+    "he": 2.77,
+    "L_co08": -0.0,
+    "E_co08": 4.34
+   },
+   "enter": "cut",
+   "lines": [
+    "co08"
+   ],
+   "snd": [
+    [
+     "pop",
+     45.308
+    ],
+    [
+     "paper",
+     43.918
+    ]
+   ]
+  },
+  {
+   "name": "c9",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "live": true,
+      "title": "THE ENTIRE STORY OF\nFLAPPY BIRD",
+      "s": 104,
+      "top": 330,
+      "at": [
+       "story",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 9,
+    "flat": true
+   },
+   "start": 49.108,
+   "dur": 4.667,
+   "cues": {
+    "story": 1.09,
+    "L_co09": 0.3,
+    "E_co09": 3.117
+   },
+   "enter": "fade",
+   "lines": [
+    "co09"
+   ],
+   "snd": [
+    [
+     "pop",
+     49.998
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 1,
+    "title": "Hanoi",
+    "q": "Who makes a game like that?"
+   },
+   "start": 53.775,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "who",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_moto1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Hanoi",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "kimma",
+      "at": [
+       "m",
+       0.3
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 10,
+    "flat": true
+   },
+   "start": 61.175,
+   "dur": 3.275,
+   "cues": {
+    "m": 1.47,
+    "L_p1_01": 0.4,
+    "E_p1_01": 2.525
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.175
+    ],
+    [
+     "paper",
+     62.745
+    ]
+   ]
+  },
+  {
+   "name": "vp",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hadong1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "A village near Hanoi",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_lake1",
+      "at": [
+       "cap",
+       -0.4
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Hanoi",
+      "labAt": [
+       "cap",
+       -0.05
+      ],
+      "sub": "The capital of Vietnam"
+     }
+    ],
+    "seed": 11,
+    "flat": true
+   },
+   "start": 64.45,
+   "dur": 5.325,
+   "cues": {
+    "cap": 3.01,
+    "L_p1_02": 0.0,
+    "E_p1_02": 4.575
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.45
+    ],
+    [
+     "paper",
+     66.86
+    ]
+   ]
+  },
+  {
+   "name": "mario",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fami2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "nes1",
+      "at": [
+       "play",
+       -0.2
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Super Mario Bros.",
+      "labAt": [
+       "play",
+       0.15
+      ],
+      "sub": "Where he discovered video games"
+     }
+    ],
+    "seed": 12,
+    "flat": true
+   },
+   "start": 69.775,
+   "dur": 4.99,
+   "cues": {
+    "play": 2.26,
+    "L_p1_03": 0.0,
+    "E_p1_03": 4.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     69.775
+    ],
+    [
+     "paper",
+     71.635
+    ]
+   ]
+  },
+  {
+   "name": "age",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "pipes": [
+       {
+        "at": [
+         "a16",
+         2.2
+        ],
+        "g": 0.55,
+        "label": "His own games",
+        "sub": "He starts writing them"
+       },
+       {
+        "at": [
+         "won",
+         2.6
+        ],
+        "g": 0.35,
+        "label": "An internship",
+        "sub": "Punch Entertainment, Hanoi"
+       }
+      ],
+      "vals": [
+       "16",
+       "19"
+      ],
+      "vals0": "",
+      "scoreLabel": "AGE",
+      "fill": false
+     },
+     {
+      "k": "zphoto",
+      "src": "netshop",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "a16",
+       0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "hust1",
+      "at": [
+       "stud",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "A university in Hanoi",
+      "labAt": [
+       "stud",
+       0.15
+      ],
+      "sub": "Studying programming",
+      "out": [
+       "won",
+       0.3
+      ]
+     }
+    ],
+    "seed": 13,
+    "flat": true
+   },
+   "start": 74.765,
+   "dur": 14.34,
+   "cues": {
+    "a16": 0.03,
+    "stud": 4.36,
+    "won": 7.5,
+    "few": 10.13,
+    "L_p1_04": 0.0,
+    "E_p1_04": 2.89,
+    "L_p1_05": 3.29,
+    "E_p1_05": 12.79
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_04",
+    "p1_05"
+   ],
+   "snd": [
+    [
+     "pop",
+     76.995
+    ],
+    [
+     "pop",
+     84.865
+    ],
+    [
+     "paper",
+     74.765
+    ],
+    [
+     "paper",
+     78.725
+    ]
+   ]
+  },
+  {
+   "name": "gears",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "His studio name",
+      "title": ".GEARS",
+      "s": 170,
+      "at": [
+       "name",
+       0.5
+      ],
+      "tap": true
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_gears14",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "name",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 14,
+    "flat": true
+   },
+   "start": 89.105,
+   "dur": 5.58,
+   "cues": {
+    "name": 2.62,
+    "L_p1_06": 0.0,
+    "E_p1_06": 4.83
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "pop",
+     92.225
+    ],
+    [
+     "paper",
+     89.105
+    ]
+   ]
+  },
+  {
+   "name": "pure",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": ".GEARS, ON ITS GAMES",
+      "lines": [
+       {
+        "text": "\"heavily influenced by retro pixelated games\"",
+        "at": [
+         "h",
+         -0.2
+        ],
+        "dur": 2.2
+       },
+       {
+        "text": "\"pure, extremely hard and incredibly fun to play\"",
+        "at": [
+         "p",
+         -0.1
+        ],
+        "dur": 2.6
+       }
+      ],
+      "mood": "day"
+     }
+    ],
+    "seed": 15,
+    "flat": true
+   },
+   "start": 94.685,
+   "dur": 9.41,
+   "cues": {
+    "h": 1.53,
+    "p": 4.87,
+    "L_p1_07": 0.0,
+    "E_p1_07": 8.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     94.685
+    ],
+    [
+     "type",
+     96.015,
+     2.2,
+     14
+    ],
+    [
+     "type",
+     99.455,
+     2.6,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "based",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_sky3",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Hanoi",
+      "labAt": 0.35,
+      "sub": ".GEARS is still based here \u00b7 5 employees listed in 2022"
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_old2",
+      "at": [
+       "y",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 16,
+    "flat": true
+   },
+   "start": 104.095,
+   "dur": 6.08,
+   "cues": {
+    "y": 2.38,
+    "L_p1_07b": 0.0,
+    "E_p1_07b": 5.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07b"
+   ],
+   "snd": [
+    [
+     "paper",
+     104.095
+    ],
+    [
+     "paper",
+     106.075
+    ]
+   ]
+  },
+  {
+   "name": "iph",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ip_old",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Then came the iPhone",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "sub2",
+      "at": [
+       "pop",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 17,
+    "flat": true
+   },
+   "start": 110.175,
+   "dur": 6.78,
+   "cues": {
+    "pop": 2.54,
+    "comp": 4.92,
+    "L_p1_08": 0.0,
+    "E_p1_08": 6.03
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     110.175
+    ],
+    [
+     "paper",
+     112.215
+    ]
+   ]
+  },
+  {
+   "name": "move",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "WHAT HE WANTED",
+      "lines": [
+       {
+        "text": "Something simpler.",
+        "at": 0.3,
+        "dur": 0.9
+       },
+       {
+        "text": "A game for people who are",
+        "at": [
+         "game",
+         -0.1
+        ],
+        "dur": 1.2
+       },
+       {
+        "text": "\"always on the move\".",
+        "at": [
+         "game",
+         1.6
+        ],
+        "dur": 1.0
+       }
+      ],
+      "mood": "day"
+     },
+     {
+      "k": "fb_say",
+      "who": "WESTERN GAMES",
+      "lines": [
+       {
+        "text": "He found them overly complex.",
+        "at": [
+         "also",
+         0.2
+        ],
+        "dur": 1.5
+       }
+      ],
+      "mood": "day",
+      "on": [
+       "also",
+       -0.3
+      ],
+      "at": [
+       "also",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 18,
+    "flat": true
+   },
+   "start": 116.955,
+   "dur": 10.07,
+   "cues": {
+    "game": 1.72,
+    "also": 5.99,
+    "L_p1_09": 0.0,
+    "E_p1_09": 5.56,
+    "L_p1_10": 5.96,
+    "E_p1_10": 9.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_09",
+    "p1_10"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     116.955
+    ],
+    [
+     "type",
+     117.255,
+     0.9,
+     14
+    ],
+    [
+     "type",
+     118.575,
+     1.2,
+     14
+    ],
+    [
+     "type",
+     120.275,
+     1.0,
+     14
+    ],
+    [
+     "whoosh1",
+     122.645
+    ],
+    [
+     "type",
+     123.145,
+     1.5,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "bird",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "head": "2012",
+      "sub": "A small pixel bird, for a platform game",
+      "pipes": [
+       {
+        "at": 1.3,
+        "g": 0.5
+       },
+       {
+        "at": [
+         "can",
+         0.2
+        ],
+        "g": 1.0,
+        "hit": true
+       }
+      ],
+      "noScore": true,
+      "fill": false,
+      "hy": 110,
+      "over": {
+       "title": "CANCELLED",
+       "titleC": "#ff6a55",
+       "medal": false,
+       "pw": 900,
+       "rows": [
+        {
+         "label": "THE PLATFORM GAME",
+         "v": "NEVER RELEASED",
+         "s": 46
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 19,
+    "flat": true
+   },
+   "start": 127.025,
+   "dur": 7.28,
+   "cues": {
+    "y": 0.03,
+    "can": 4.83,
+    "L_p1_11": 0.0,
+    "E_p1_11": 5.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_11"
+   ],
+   "snd": [
+    [
+     "pop",
+     128.325
+    ],
+    [
+     "thud",
+     131.725
+    ],
+    [
+     "sub",
+     132.305
+    ],
+    [
+     "whoosh1",
+     129.225
+    ]
+   ]
+  },
+  {
+   "name": "kept",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "live": false,
+      "title": "HE KEPT\nTHE BIRD",
+      "s": 120,
+      "top": 170,
+      "at": 0.2,
+      "my": 700,
+      "tap": true,
+      "tx": 1220,
+      "ty": 760
+     }
+    ],
+    "seed": 20,
+    "flat": true
+   },
+   "start": 134.305,
+   "dur": 2.356,
+   "cues": {
+    "L_p1_12": 0.0,
+    "E_p1_12": 1.006
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_12"
+   ],
+   "snd": [
+    [
+     "pop",
+     134.505
+    ]
+   ]
+  },
+  {
+   "name": "end1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_lake2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 121,
+    "flat": true
+   },
+   "start": 136.661,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     136.661
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.7,
+   "dur": 8.088,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co01.wav",
+   "text": "On the 8th of February 2014, the people playing the most downloaded free game on the iPhone got a message from the man who made it."
+  },
+  {
+   "id": "co02",
+   "start": 9.538,
+   "dur": 7.62,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co02.wav",
+   "text": "\"I am sorry, Flappy Bird users. 22 hours from now, I will take Flappy Bird down. I cannot take this anymore.\""
+  },
+  {
+   "id": "co03",
+   "start": 18.208,
+   "dur": 4.71,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co03.wav",
+   "text": "The game was free. It had been downloaded more than 50 million times."
+  },
+  {
+   "id": "co04",
+   "start": 23.668,
+   "dur": 4.73,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co04.wav",
+   "text": "By his own account, its advertisements were earning about 50,000 dollars a day."
+  },
+  {
+   "id": "co05",
+   "start": 29.248,
+   "dur": 3.75,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co05.wav",
+   "text": "He had built it alone, in Hanoi, in two or three days."
+  },
+  {
+   "id": "co06",
+   "start": 33.748,
+   "dur": 3.51,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co06.wav",
+   "text": "And 22 hours later, right on time, it was gone."
+  },
+  {
+   "id": "co07",
+   "start": 39.108,
+   "dur": 3.86,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co07.wav",
+   "text": "He said it had nothing to do with legal issues. And he did not sell it."
+  },
+  {
+   "id": "co08",
+   "start": 43.918,
+   "dur": 4.34,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co08.wav",
+   "text": "Today, a game with the same name is back. He has nothing to do with it."
+  },
+  {
+   "id": "co09",
+   "start": 49.408,
+   "dur": 2.817,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/co09.wav",
+   "text": "This is the entire story of Flappy Bird."
+  },
+  {
+   "id": "p1_01",
+   "start": 61.575,
+   "dur": 2.125,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_01.wav",
+   "text": "The man who made it is Dong Nguyen."
+  },
+  {
+   "id": "p1_02",
+   "start": 64.45,
+   "dur": 4.575,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_02.wav",
+   "text": "He grew up in Van Phuc, a village near Hanoi, the capital of Vietnam."
+  },
+  {
+   "id": "p1_03",
+   "start": 69.775,
+   "dur": 4.24,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_03.wav",
+   "text": "As a child, he discovered video games by playing Super Mario Bros."
+  },
+  {
+   "id": "p1_04",
+   "start": 74.765,
+   "dur": 2.89,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_04.wav",
+   "text": "At 16, he began writing games of his own."
+  },
+  {
+   "id": "p1_05",
+   "start": 78.055,
+   "dur": 9.5,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_05.wav",
+   "text": "At 19, while he was studying programming at a university in Hanoi, he won an internship at Punch Entertainment, one of the few video game companies in Vietnam."
+  },
+  {
+   "id": "p1_06",
+   "start": 89.105,
+   "dur": 4.83,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_06.wav",
+   "text": "Later, he made small games of his own, under a studio name: .GEARS."
+  },
+  {
+   "id": "p1_07",
+   "start": 94.685,
+   "dur": 8.56,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_07.wav",
+   "text": "The studio describes them as heavily influenced by retro pixelated games. \"Pure, extremely hard and incredibly fun to play.\""
+  },
+  {
+   "id": "p1_07b",
+   "start": 104.095,
+   "dur": 5.33,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_07b.wav",
+   "text": ".GEARS is still based in Hanoi. In 2022 it listed 5 employees."
+  },
+  {
+   "id": "p1_08",
+   "start": 110.175,
+   "dur": 6.03,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_08.wav",
+   "text": "Then came the iPhone. And he found its most popular games, like Angry Birds, too complicated."
+  },
+  {
+   "id": "p1_09",
+   "start": 116.955,
+   "dur": 5.56,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_09.wav",
+   "text": "He wanted something simpler. A game for people who are, in his words, \"always on the move\"."
+  },
+  {
+   "id": "p1_10",
+   "start": 122.915,
+   "dur": 3.36,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_10.wav",
+   "text": "He also thought Western games had become overly complex."
+  },
+  {
+   "id": "p1_11",
+   "start": 127.025,
+   "dur": 5.53,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_11.wav",
+   "text": "In 2012, he drew a small pixel bird for a platform game. That game was cancelled."
+  },
+  {
+   "id": "p1_12",
+   "start": 134.305,
+   "dur": 1.006,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p1_12.wav",
+   "text": "He kept the bird."
+  }
+ ],
+ "t0": 0.0
+}

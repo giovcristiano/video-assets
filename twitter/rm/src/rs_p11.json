@@ -1,0 +1,1521 @@
+{
+ "total": 213.177,
+ "scenes": [
+  {
+   "name": "part11",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 11,
+    "title": "The Fallout",
+    "q": "What does it cost to do it [[this way]]?",
+    "photo": "tw_stf",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "Brazil's Supreme Federal Court, Bras\u00edlia \u00b7 Falc\u00e3o Alado \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "s11a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the [[bills]] kept arriving",
+      "at": 0.62,
+      "s": 92,
+      "out": 4.24
+     },
+     {
+      "k": "plines",
+      "src": "tw_stf",
+      "at": 4.69,
+      "lines": [
+       {
+        "text": "block dozens of accounts",
+        "at": [
+         "k",
+         -0.4
+        ],
+        "s": 62
+       },
+       {
+        "text": "name a legal representative in the country",
+        "at": [
+         "l",
+         -1.4
+        ],
+        "s": 62
+       },
+       {
+        "text": "X did neither",
+        "at": [
+         "n",
+         -0.6
+        ],
+        "s": 62,
+        "tone": "text"
+       }
+      ],
+      "credit": "Brazil's Supreme Federal Court, Bras\u00edlia \u00b7 Falc\u00e3o Alado \u00b7 CC BY-SA 4.0",
+      "over": "Brazil: a Supreme Court judge orders X to \u00b7 Fortune / AFP, October 2024"
+     }
+    ],
+    "seed": 207,
+    "bg": {
+     "src": "tw_stf",
+     "cap": "Brazil's Supreme Federal Court, Bras\u00edlia \u00b7 Falc\u00e3o Alado \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 9.0,
+   "dur": 13.51,
+   "cues": {
+    "b": 1.22,
+    "z": 5.19,
+    "k": 7.73,
+    "l": 9.83,
+    "n": 12.56,
+    "L_a11_01": 1.1,
+    "E_a11_01": 4.41,
+    "L_a11_02": 5.01,
+    "E_a11_02": 13.11
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_01",
+    "a11_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     13.69
+    ],
+    [
+     "tick",
+     16.33
+    ],
+    [
+     "tick",
+     17.43
+    ],
+    [
+     "tick",
+     20.96
+    ]
+   ]
+  },
+  {
+   "name": "s11b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "blackout",
+      "at": 0.03,
+      "title": "the end of August 2024",
+      "off": [
+       "k",
+       -0.2
+      ],
+      "state": [
+       "X: online",
+       "X: blocked"
+      ],
+      "big": {
+       "to": 22,
+       "unit": "M",
+       "at": [
+        "u",
+        -0.8
+       ],
+       "label": "users in Brazil"
+      },
+      "out": 8.345,
+      "sfx": [
+       [
+        "thud",
+        [
+         "k",
+         -0.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\"evil dictator\"",
+      "by": "Elon Musk, on the judge",
+      "at": 9.345,
+      "s": 100,
+      "wt": 400,
+      "out": 11.555
+     },
+     {
+      "k": "zwords",
+      "text": "\"be intimidated by individuals, companies or digital platforms that believe themselves to be [[above the law]]\"",
+      "by": "Brazil's president, on what the state would not do (Fortune / AFP)",
+      "at": 12.005,
+      "s": 52,
+      "wt": 400
+     }
+    ],
+    "seed": 152,
+    "flat": true,
+    "bg": {
+     "src": "tw_brasilia",
+     "cap": "the National Congress, Bras\u00edlia \u00b7 Eurico Zimbres \u00b7 CC BY-SA 2.5",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 22.51,
+   "dur": 20.655,
+   "cues": {
+    "a": 1.63,
+    "k": 3.58,
+    "u": 6.03,
+    "e": 9.945,
+    "i": 13.805,
+    "L_a11_03": 1.1,
+    "E_a11_03": 8.255,
+    "L_a11_04": 8.755,
+    "E_a11_04": 20.155
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_03",
+    "a11_04"
+   ],
+   "snd": [
+    [
+     "thud",
+     25.89
+    ]
+   ]
+  },
+  {
+   "name": "s11c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "blackseq",
+      "at": 0.05,
+      "lit0": 0,
+      "seq": [
+       {
+        "at": [
+         "s",
+         -0.8
+        ],
+        "lit": 1
+       },
+       {
+        "at": [
+         "d",
+         -1.4
+        ],
+        "lit": 0
+       }
+      ],
+      "state": [
+       "X: back online",
+       "X: blocked"
+      ],
+      "title": "mid-September 2024",
+      "rows": [
+       {
+        "text": "briefly back online",
+        "at": [
+         "s",
+         -0.8
+        ]
+       },
+       {
+        "text": "the company: \"inadvertent\"",
+        "at": [
+         "i",
+         -0.6
+        ]
+       },
+       {
+        "text": "more fines threatened: dark again",
+        "at": [
+         "d",
+         -1.4
+        ],
+        "tone": "red"
+       }
+      ],
+      "out": 10.811,
+      "sfx": [
+       [
+        "tick",
+        [
+         "s",
+         -0.8
+        ]
+       ],
+       [
+        "tick",
+        [
+         "i",
+         -0.6
+        ]
+       ],
+       [
+        "tick",
+        [
+         "d",
+         -1.4
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "blackout",
+      "at": 11.261,
+      "startOff": true,
+      "on": [
+       "o",
+       -0.3
+      ],
+      "state": [
+       "X: back on",
+       "X: blocked"
+      ],
+      "title": "a little over a month after the block",
+      "rows": [
+       {
+        "text": "every demand met",
+        "at": [
+         "e",
+         -0.6
+        ]
+       },
+       {
+        "text": "about $5 million in fines paid",
+        "at": [
+         "f",
+         -1.0
+        ]
+       },
+       {
+        "text": "switched back on",
+        "at": [
+         "o",
+         -0.5
+        ],
+        "tone": "blue"
+       }
+      ],
+      "note": "Fortune / AFP",
+      "sfx": [
+       [
+        "shimmer",
+        [
+         "o",
+         -0.3
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 163,
+    "flat": true,
+    "bg": {
+     "src": "tw_stf",
+     "cap": "Brazil's Supreme Federal Court, Bras\u00edlia \u00b7 Falc\u00e3o Alado \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 43.165,
+   "dur": 19.061,
+   "cues": {
+    "s": 1.65,
+    "i": 6.41,
+    "d": 9.98,
+    "e": 13.461,
+    "f": 15.031,
+    "o": 17.611,
+    "L_b11_01": 1.1,
+    "E_b11_01": 10.661,
+    "L_a11_05": 11.161,
+    "E_a11_05": 18.661
+   },
+   "enter": "cut",
+   "lines": [
+    "b11_01",
+    "a11_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     44.015
+    ],
+    [
+     "tick",
+     48.975
+    ],
+    [
+     "tick",
+     51.745
+    ],
+    [
+     "shimmer",
+     60.476
+    ]
+   ]
+  },
+  {
+   "name": "s11d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "leaving California\nfor [[Texas]]",
+      "at": 1.5,
+      "s": 88,
+      "top": "July 2024",
+      "out": 7.33
+     },
+     {
+      "k": "zwords",
+      "text": "\"This is the [[final straw]].\"",
+      "by": "Elon Musk, on a new California law on schools (CBS News)",
+      "at": 7.93,
+      "s": 84,
+      "wt": 400,
+      "out": 12.28
+     },
+     {
+      "k": "zwords",
+      "text": "\"gangs of violent drug addicts\"",
+      "by": "Elon Musk, on the streets around the headquarters",
+      "at": 12.73,
+      "s": 72,
+      "wt": 400
+     }
+    ],
+    "seed": 131,
+    "bg": [
+     {
+      "src": "tw_txcap",
+      "cap": "the Texas State Capitol, Austin \u00b7 LoneStarMike \u00b7 CC BY 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 9.29
+     },
+     {
+      "src": "tw_austin",
+      "cap": "Austin, Texas \u00b7 Steve \u00b7 CC BY-SA 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.99,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 62.226,
+   "dur": 17.974,
+   "cues": {
+    "t": 4.9,
+    "f": 9.13,
+    "g": 13.63,
+    "L_a11_06": 0.87,
+    "E_a11_06": 10.3,
+    "L_b11_02": 10.8,
+    "E_b11_02": 17.574
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_06",
+    "b11_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "s11e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Friday",
+      "text": "13 September 2024",
+      "at": 0.8,
+      "s": 140,
+      "sub": "the San Francisco headquarters closes",
+      "subAt": [
+       "c",
+       -1.6
+      ]
+     }
+    ],
+    "seed": 132,
+    "bg": {
+     "src": "tw_hq_bare",
+     "cap": "the same building with the sign blank \u00b7 9yz \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 80.2,
+   "dur": 7.09,
+   "cues": {
+    "d": 1.8,
+    "c": 5.75,
+    "L_a11_07": 1.1,
+    "E_a11_07": 6.49
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.0
+    ]
+   ]
+  },
+  {
+   "name": "s11f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_unilever",
+      "at": 0.68,
+      "lines": [
+       {
+        "text": "X sues a group of advertisers, and their trade body",
+        "at": [
+         "s",
+         0.6
+        ],
+        "s": 58
+       },
+       {
+        "text": "it said they conspired to \"collectively withhold billions of dollars\"",
+        "at": [
+         "w",
+         -1.8
+        ],
+        "s": 46
+       }
+      ],
+      "credit": "Unilever House, London \u00b7 Arild V\u00e5gen \u00b7 CC BY-SA 3.0",
+      "over": "August 2024 \u00b7 Fortune",
+      "out": 11.51
+     },
+     {
+      "k": "post",
+      "at": 11.96,
+      "who": "Elon Musk",
+      "role": "post",
+      "date": "Aug 2024",
+      "photo": "tw_musk",
+      "pos": "50% 22%",
+      "lines": [
+       {
+        "text": "We tried being nice for 2 years and got nothing but empty words.",
+        "at": [
+         "n",
+         -1.2
+        ],
+        "s": 42
+       },
+       {
+        "text": "Now, it is war.",
+        "at": [
+         "r",
+         -0.9
+        ]
+       }
+      ],
+      "src": "words as quoted in the sources: not a capture of the post",
+      "out": 19.75
+     },
+     {
+      "k": "zwords",
+      "text": "\"No small group should be able to [[monopolize what gets monetized]].\"",
+      "by": "Linda Yaccarino, chief executive of X",
+      "at": 20.95,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 208,
+    "flat": true,
+    "bg": [
+     {
+      "src": "tw_unilever",
+      "cap": "Unilever House, London \u00b7 Arild V\u00e5gen \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 13.75
+     },
+     {
+      "src": "tw_cvs",
+      "cap": "a CVS store \u00b7 Harrison Keely \u00b7 CC BY 4.0",
+      "b": 0.18,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 13.45,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 87.29,
+   "dur": 26.909,
+   "cues": {
+    "a": 1.28,
+    "s": 3.13,
+    "w": 8.87,
+    "n": 13.76,
+    "r": 18.29,
+    "m": 24.15,
+    "L_b11_03": 1.1,
+    "E_b11_03": 11.09,
+    "L_b11_04": 11.59,
+    "E_b11_04": 18.92,
+    "L_b11_09": 19.42,
+    "E_b11_09": 26.409
+   },
+   "enter": "cut",
+   "lines": [
+    "b11_03",
+    "b11_04",
+    "b11_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.97
+    ],
+    [
+     "tick",
+     91.02
+    ],
+    [
+     "tick",
+     94.36
+    ],
+    [
+     "msg",
+     99.25
+    ],
+    [
+     "type",
+     99.85,
+     1.5,
+     14
+    ],
+    [
+     "type",
+     104.68,
+     0.44999999999999996,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "s11g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_tsq2",
+      "at": 1.0,
+      "lines": [
+       {
+        "text": "two days later, the advertising initiative\nat the centre of the case says it is closing",
+        "at": [
+         "t",
+         -0.1
+        ],
+        "s": 50
+       }
+      ],
+      "credit": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+      "out": 5.23
+     },
+     {
+      "k": "znum",
+      "to": 2,
+      "at": 5.68,
+      "dur": 0.4,
+      "s": 360,
+      "cap": "its full-time staff",
+      "sub": "it could not afford the fight \u00b7 Fortune, August 2024",
+      "subAt": [
+       "a",
+       -1.2
+      ],
+      "sfx": [
+       [
+        "tick",
+        [
+         "s",
+         -0.8
+        ]
+       ],
+       [
+        "tick",
+        [
+         "a",
+         -1.2
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 189,
+    "bg": {
+     "src": "tw_tsq2",
+     "cap": "Times Square at night \u00b7 Suicasmo \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.7
+    }
+   },
+   "start": 114.199,
+   "dur": 9.85,
+   "cues": {
+    "t": 1.3,
+    "s": 6.48,
+    "a": 8.51,
+    "L_b11_05": 1.1,
+    "E_b11_05": 9.45
+   },
+   "enter": "cut",
+   "lines": [
+    "b11_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     119.879
+    ],
+    [
+     "tick",
+     121.509
+    ]
+   ]
+  },
+  {
+   "name": "s11h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 128,
+      "pre": "$",
+      "unit": "M",
+      "at": 1.88,
+      "dur": 1.0,
+      "s": 280,
+      "cap": "severance claimed by the four executives fired on the first night",
+      "capAt": [
+       "m",
+       -3.0
+      ],
+      "out": 5.55
+     },
+     {
+      "k": "thread",
+      "at": 6.0,
+      "s": 58,
+      "w": 1500,
+      "rows": [
+       {
+        "who": "Musk and X",
+        "text": "denied wrongdoing, and said they were fired over their performance",
+        "at": [
+         "d",
+         -0.5
+        ]
+       },
+       {
+        "who": "the four executives",
+        "text": "each owed a year's salary, plus stock",
+        "at": [
+         "y",
+         -1.6
+        ],
+        "tone": "blue"
+       }
+      ],
+      "note": "Fox Business, October 2025 \u00b7 paraphrased"
+     }
+    ],
+    "seed": 197,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.58
+    }
+   },
+   "start": 124.049,
+   "dur": 15.03,
+   "cues": {
+    "m": 2.88,
+    "d": 7.2,
+    "p": 9.72,
+    "y": 13.03,
+    "L_a11_08": 0.0,
+    "E_a11_08": 10.63,
+    "L_b11_06": 11.13,
+    "E_b11_06": 14.63
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_08",
+    "b11_06"
+   ],
+   "snd": [
+    [
+     "roll",
+     125.929,
+     126.929
+    ],
+    [
+     "land",
+     126.929
+    ],
+    [
+     "tick",
+     130.749
+    ],
+    [
+     "tick",
+     131.969
+    ],
+    [
+     "tick",
+     135.479
+    ]
+   ]
+  },
+  {
+   "name": "s11i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_civic",
+      "at": 0.46,
+      "lines": [
+       {
+        "text": "October 2025: the executives' case is settled",
+        "at": [
+         "o",
+         -0.4
+        ],
+        "s": 60
+       },
+       {
+        "text": "the terms were not made public",
+        "at": [
+         "t",
+         -0.5
+        ],
+        "s": 44
+       }
+      ],
+      "credit": "San Francisco City Hall and Civic Center \u00b7 Dllu \u00b7 CC BY-SA 4.0",
+      "out": 9.14,
+      "sfx": [
+       [
+        "tick",
+        [
+         "o",
+         -0.4
+        ]
+       ],
+       [
+        "tick",
+        [
+         "t",
+         -0.5
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "znum",
+      "to": 500,
+      "pre": "$",
+      "unit": "M",
+      "at": 9.59,
+      "dur": 1.0,
+      "s": 280,
+      "cap": "claimed by laid-off staff: a settlement agreed two months earlier",
+      "capAt": [
+       "e",
+       -0.9
+      ],
+      "sub": "Fox Business, October 2025",
+      "subAt": [
+       "s",
+       0.7
+      ]
+     }
+    ],
+    "seed": 191,
+    "bg": {
+     "src": "tw_civic",
+     "cap": "San Francisco City Hall and Civic Center \u00b7 Dllu \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 139.079,
+   "dur": 13.848,
+   "cues": {
+    "o": 1.26,
+    "t": 4.38,
+    "e": 6.95,
+    "s": 10.59,
+    "L_a11_09": 1.1,
+    "E_a11_09": 5.99,
+    "L_a11_10": 6.49,
+    "E_a11_10": 13.448
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_09",
+    "a11_10"
+   ],
+   "snd": [
+    [
+     "tick",
+     139.939
+    ],
+    [
+     "tick",
+     142.959
+    ],
+    [
+     "roll",
+     148.669,
+     149.669
+    ],
+    [
+     "land",
+     149.669
+    ]
+   ]
+  },
+  {
+   "name": "s11j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 13,
+      "pre": "$",
+      "unit": "B",
+      "at": 3.57,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "lent by Morgan Stanley and six other banks for the purchase",
+      "capAt": [
+       "t",
+       -2.6
+      ],
+      "out": 7.26
+     },
+     {
+      "k": "plines",
+      "src": "tw_msny",
+      "at": 7.71,
+      "lines": [
+       {
+        "text": "on the banks' own books for nearly two years",
+        "at": [
+         "y",
+         -2.0
+        ],
+        "s": 60
+       }
+      ],
+      "credit": "the Morgan Stanley building, New York \u00b7 official-ly cool, Wikis Take Manhattan \u00b7 CC BY-SA 3.0",
+      "over": "what happened to the loans \u00b7 Reuters",
+      "out": 12.61,
+      "sfx": [
+       [
+        "tick",
+        [
+         "y",
+         -2.0
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "znum",
+      "text": "98[[\u00a2]]",
+      "at": 13.06,
+      "s": 340,
+      "cap": "on the dollar: what the last of it sold for, April 2025",
+      "out": 17.25,
+      "sfx": [
+       [
+        "tick",
+        [
+         "n",
+         -2.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "plines",
+      "src": "tw_wallst",
+      "at": 17.7,
+      "lines": [
+       {
+        "text": "Musk's closeness to President Trump",
+        "at": [
+         "c",
+         -0.9
+        ],
+        "s": 60
+       },
+       {
+        "text": "hopes that X's revenue would recover",
+        "at": [
+         "r",
+         -1.6
+        ],
+        "s": 60
+       }
+      ],
+      "credit": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+      "over": "what changed the buyers' minds, according to Reuters",
+      "sfx": [
+       [
+        "tick",
+        [
+         "c",
+         -0.9
+        ]
+       ],
+       [
+        "tick",
+        [
+         "r",
+         -1.6
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 192,
+    "bg": [
+     {
+      "src": "tw_msny",
+      "cap": "the Morgan Stanley building, New York \u00b7 official-ly cool, Wikis Take Manhattan \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 3.27,
+      "out": 12.95
+     },
+     {
+      "src": "tw_wallst",
+      "cap": "the New York Stock Exchange \u00b7 Carlos Delgado \u00b7 CC BY-SA 3.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 12.65,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 152.927,
+   "dur": 25.3,
+   "cues": {
+    "t": 4.57,
+    "y": 10.71,
+    "n": 15.26,
+    "c": 20.9,
+    "r": 23.64,
+    "L_a11_11": 0.0,
+    "E_a11_11": 7.17,
+    "L_a11_12": 7.67,
+    "E_a11_12": 17.06,
+    "L_b11_08": 17.56,
+    "E_b11_08": 24.9
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_11",
+    "a11_12",
+    "b11_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     156.497,
+     157.497
+    ],
+    [
+     "land",
+     157.497
+    ],
+    [
+     "tick",
+     161.637
+    ],
+    [
+     "tick",
+     165.987
+    ],
+    [
+     "tick",
+     172.927
+    ],
+    [
+     "tick",
+     174.967
+    ]
+   ]
+  },
+  {
+   "name": "s11k",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 120,
+      "pre": "\u20ac",
+      "unit": "M",
+      "at": 2.82,
+      "dur": 1.0,
+      "s": 280,
+      "cap": "fine from the European Commission, December 2025",
+      "capAt": [
+       "e",
+       -2.4
+      ],
+      "sub": "the first decision of its kind under the Digital Services Act",
+      "subAt": [
+       "f",
+       -0.8
+      ],
+      "out": 12.27
+     },
+     {
+      "k": "zwords",
+      "text": "\"X's use of the 'blue checkmark' for 'verified accounts' [[deceives users]].\"",
+      "by": "the European Commission, December 2025",
+      "at": 12.72,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 138,
+    "bg": {
+     "src": "tw_berlay",
+     "cap": "the European Commission, Brussels \u00b7 Trougnouf (Benoit Brummer) \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 2.52
+    }
+   },
+   "start": 178.227,
+   "dur": 19.74,
+   "cues": {
+    "e": 3.82,
+    "f": 6.92,
+    "k": 15.12,
+    "L_a11_13": 0.0,
+    "E_a11_13": 11.04,
+    "L_a11_14": 11.54,
+    "E_a11_14": 19.24
+   },
+   "enter": "cut",
+   "lines": [
+    "a11_13",
+    "a11_14"
+   ],
+   "snd": [
+    [
+     "roll",
+     181.047,
+     182.047
+    ],
+    [
+     "land",
+     182.047
+    ]
+   ]
+  },
+  {
+   "name": "s11l",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "tw_berlay",
+      "at": 0.67,
+      "lines": [
+       {
+        "text": "the library of adverts: not transparent",
+        "at": [
+         "l",
+         -0.8
+        ],
+        "s": 60
+       },
+       {
+        "text": "researchers: kept away from public data",
+        "at": [
+         "r",
+         -1.2
+        ],
+        "s": 60
+       }
+      ],
+      "credit": "the European Commission, Brussels \u00b7 Trougnouf (Benoit Brummer) \u00b7 CC BY 4.0",
+      "over": "the European Commission's other two findings",
+      "out": 8.56,
+      "sfx": [
+       [
+        "tick",
+        [
+         "l",
+         -0.8
+        ]
+       ],
+       [
+        "tick",
+        [
+         "r",
+         -1.2
+        ]
+       ]
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "the [[$8]] idea,\nthree years on",
+      "at": 9.16,
+      "s": 100
+     }
+    ],
+    "seed": 193,
+    "bg": [
+     {
+      "src": "tw_berlay",
+      "cap": "the European Commission, Brussels \u00b7 Trougnouf (Benoit Brummer) \u00b7 CC BY 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.93
+     },
+     {
+      "src": "tw_phone",
+      "cap": "Twitter on a phone \u00b7 Stock Catalog \u00b7 CC BY 2.0",
+      "b": 0.13,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.63,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 197.967,
+   "dur": 13.26,
+   "cues": {
+    "l": 3.47,
+    "r": 6.74,
+    "i": 10.36,
+    "L_b11_07": 1.1,
+    "E_b11_07": 8.65,
+    "L_a11_15": 9.25,
+    "E_a11_15": 12.26
+   },
+   "enter": "cut",
+   "lines": [
+    "b11_07",
+    "a11_15"
+   ],
+   "snd": [
+    [
+     "tick",
+     200.637
+    ],
+    [
+     "tick",
+     203.507
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 211.227,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "a11_01",
+   "start": 10.1,
+   "dur": 3.31,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_01.wav",
+   "text": "The bills for doing it this way kept arriving for years."
+  },
+  {
+   "id": "a11_02",
+   "start": 14.01,
+   "dur": 8.1,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_02.wav",
+   "text": "In Brazil, a Supreme Court judge ordered X to block dozens of accounts, and to name a legal representative in the country. X did neither."
+  },
+  {
+   "id": "a11_03",
+   "start": 23.61,
+   "dur": 7.155,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_03.wav",
+   "text": "At the end of August 2024, the judge blocked X across Brazil. It had 22 million users there."
+  },
+  {
+   "id": "a11_04",
+   "start": 31.265,
+   "dur": 11.4,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_04.wav",
+   "text": "Musk called him an \"evil dictator\". Brazil's president said the state would not \"be intimidated by individuals, companies or digital platforms that believe themselves to be above the law\"."
+  },
+  {
+   "id": "b11_01",
+   "start": 44.265,
+   "dur": 9.561,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_01.wav",
+   "text": "In the middle of September, X briefly came back online in Brazil. The company called that \"inadvertent\". The judge threatened more fines, and it went dark again."
+  },
+  {
+   "id": "a11_05",
+   "start": 54.326,
+   "dur": 7.5,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_05.wav",
+   "text": "A little over a month later, X had met every demand, and paid about $5 million in fines. It was switched back on."
+  },
+  {
+   "id": "a11_06",
+   "start": 63.096,
+   "dur": 9.43,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_06.wav",
+   "text": "At home, Musk announced that summer that the company was leaving California for Texas. He blamed a new state law on schools. \"This is the final straw.\""
+  },
+  {
+   "id": "b11_02",
+   "start": 73.026,
+   "dur": 6.774,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_02.wav",
+   "text": "In a second post, he said his staff had to dodge \"gangs of violent drug addicts\" to get in and out of the building."
+  },
+  {
+   "id": "a11_07",
+   "start": 81.3,
+   "dur": 5.39,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_07.wav",
+   "text": "On Friday the 13th of September, 2024, the San Francisco headquarters closed."
+  },
+  {
+   "id": "b11_03",
+   "start": 88.39,
+   "dur": 9.99,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_03.wav",
+   "text": "In August 2024, X sued a group of advertisers, and the trade body behind them. It said they had conspired to \"collectively withhold billions of dollars\" from it."
+  },
+  {
+   "id": "b11_04",
+   "start": 98.88,
+   "dur": 7.33,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_04.wav",
+   "text": "Musk posted: \"We tried being nice for 2 years and got nothing but empty words. Now, it is war.\""
+  },
+  {
+   "id": "b11_09",
+   "start": 106.71,
+   "dur": 6.989,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_09.wav",
+   "text": "X's chief executive put its case in one line. \"No small group should be able to monopolize what gets monetized.\""
+  },
+  {
+   "id": "b11_05",
+   "start": 115.299,
+   "dur": 8.35,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_05.wav",
+   "text": "Two days later, the advertising initiative at the centre of the case said it was closing. It had two full-time staff, and could not afford the fight."
+  },
+  {
+   "id": "a11_08",
+   "start": 124.049,
+   "dur": 10.63,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_08.wav",
+   "text": "The four executives fired on the first night had sued for $128 million in severance. Musk and X denied wrongdoing, and said they were fired over their performance."
+  },
+  {
+   "id": "b11_06",
+   "start": 135.179,
+   "dur": 3.5,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_06.wav",
+   "text": "Each of the four said they were owed a year's salary, plus stock."
+  },
+  {
+   "id": "a11_09",
+   "start": 140.179,
+   "dur": 4.89,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_09.wav",
+   "text": "In October 2025, the case was settled. The terms were not made public."
+  },
+  {
+   "id": "a11_10",
+   "start": 145.569,
+   "dur": 6.958,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_10.wav",
+   "text": "Two months earlier, X had agreed to settle with former staff, who said they were owed $500 million after the layoffs."
+  },
+  {
+   "id": "a11_11",
+   "start": 152.927,
+   "dur": 7.17,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_11.wav",
+   "text": "Then there were the banks. Morgan Stanley and six other lenders had put up $13 billion for the purchase."
+  },
+  {
+   "id": "a11_12",
+   "start": 160.597,
+   "dur": 9.39,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_12.wav",
+   "text": "Reuters reported that they carried it on their own books for nearly two years. The last of it was sold in April 2025, at 98 cents on the dollar."
+  },
+  {
+   "id": "b11_08",
+   "start": 170.487,
+   "dur": 7.34,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_08.wav",
+   "text": "Reuters reported what had changed the buyers' minds: Musk's closeness to President Trump, and hopes that X's revenue would recover."
+  },
+  {
+   "id": "a11_13",
+   "start": 178.227,
+   "dur": 11.04,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_13.wav",
+   "text": "And in December 2025, the European Commission fined X 120 million euros. It was the first decision of its kind under Europe's new law for digital platforms."
+  },
+  {
+   "id": "a11_14",
+   "start": 189.767,
+   "dur": 7.7,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_14.wav",
+   "text": "Its first finding was about the check mark. \"X's use of the 'blue checkmark' for 'verified accounts' deceives users.\""
+  },
+  {
+   "id": "b11_07",
+   "start": 199.067,
+   "dur": 7.55,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b11_07.wav",
+   "text": "The Commission's other two findings were that X's library of adverts was not transparent, and that it kept researchers away from public data."
+  },
+  {
+   "id": "a11_15",
+   "start": 207.217,
+   "dur": 3.01,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a11_15.wav",
+   "text": "It was the $8 idea, three years on."
+  }
+ ],
+ "t0": 1551.268
+}

@@ -1,0 +1,2026 @@
+{
+"1:dennys": [
+{
+"k": "tickets",
+"y": 300,
+"w": 900,
+"at": "dennys",
+"th": 300,
+"s": 34,
+"tw": 260,
+"items": [
+{
+"no": "JOB 01",
+"t": "DISH-\nWASHER",
+"at": "dish"
+},
+{
+"no": "JOB 02",
+"t": "BUSBOY",
+"at": "bus"
+},
+{
+"no": "JOB 03",
+"t": "WAITER",
+"at": "wait"
+}
+],
+"x": 900
+}
+],
+"1:school": [
+{
+"k": "path",
+"y": 430,
+"w": 1200,
+"s": 36,
+"d": 104,
+"items": [
+{
+"icon": "chevrons-up",
+"text": "skips [[two grades]]",
+"at": "skips"
+},
+{
+"icon": "graduation-cap",
+"text": "finishes high school at [[16]]",
+"at": "hs"
+},
+{
+"icon": "cpu",
+"who": "OREGON STATE UNIVERSITY",
+"text": "electrical engineering",
+"at": "osu"
+}
+],
+"x": 620
+}
+],
+"1:booth": [
+{
+"k": "booth",
+"y": 330,
+"w": 1120,
+"at": "late",
+"seats": [
+{
+"name": "Jensen Huang",
+"at": "booth",
+"seat": 2,
+"photo": "jensen1_av"
+},
+{
+"name": "Chris Malachowsky",
+"at": "cm",
+"seat": 0,
+"photo": "p_malachowsky"
+},
+{
+"name": "Curtis Priem",
+"at": "cp",
+"seat": 1,
+"photo": "p_priem"
+}
+],
+"cups": [
+{
+"p": [
+0.3,
+0.42
+]
+},
+{
+"p": [
+0.7,
+0.42
+]
+},
+{
+"p": [
+0.5,
+0.6
+]
+}
+],
+"x": 700
+}
+],
+"1:bet": [
+{
+"k": "grid",
+"y": 450,
+"cols": 36,
+"rows": 11,
+"cell": 35,
+"mode": "one",
+"speed": 9,
+"at": "bad",
+"x": 330
+}
+],
+"1:seventy": [
+{
+"k": "wafer",
+"y": 190,
+"size": 700,
+"n": 70,
+"at": "only",
+"dur": 2.2,
+"x": 200
+}
+],
+"1:forty": [
+{
+"k": "zbricks",
+"y": 440,
+"at": [
+"forty",
+-0.5
+],
+"n": 1,
+"size": 150,
+"sfx": [
+[
+"pop",
+[
+"forty",
+-0.5
+]
+]
+],
+"x": 470
+}
+],
+"1:primal": [
+{
+"k": "zprimal",
+"y": 0,
+"sfx": [
+[
+"whoosh1",
+"primal"
+],
+[
+"tick",
+"pr"
+],
+[
+"tick",
+"mal"
+],
+[
+"thud",
+"no"
+]
+],
+"x": 0
+}
+],
+"1:invidia": [
+{
+"k": "zinvidia",
+"y": 0,
+"sfx": [
+[
+"whoosh1",
+"inv"
+],
+[
+"land",
+"envy"
+]
+],
+"x": 1000
+}
+],
+"1:twenty": [
+{
+"k": "zbricks",
+"y": 220,
+"at": [
+"twenty",
+-0.7
+],
+"n": 500,
+"cols": 25,
+"size": 24,
+"gap": 6,
+"d": 1.5,
+"tag": "one square = the $40,000 they started with",
+"sfx": [
+[
+"ticks",
+[
+"twenty",
+-0.3
+],
+10,
+0.14
+]
+],
+"x": 140
+}
+],
+"1:two": [
+{
+"k": "wafer",
+"y": 190,
+"size": 700,
+"n": 70,
+"at": -3,
+"killAt": "two",
+"keep": [
+0,
+1
+],
+"x": 200
+}
+],
+"2:quads": [
+{
+"k": "mesh3d",
+"y": 0,
+"items": [
+{
+"kind": "sphere",
+"wire": "four",
+"quads": true,
+"pos": [
+-6.4,
+0.8,
+0
+],
+"scale": 0.7
+},
+{
+"kind": "sphere",
+"wire": "tri",
+"pos": [
+6.4,
+0.8,
+0
+],
+"scale": 0.7,
+"c": "text"
+}
+],
+"cx": true
+}
+],
+"2:d3d": [
+{
+"k": "shapes",
+"y": 450,
+"d": 250,
+"gap": 260,
+"s": 38,
+"items": [
+{
+"pts": [
+[
+0.5,
+0.04
+],
+[
+0.98,
+0.96
+],
+[
+0.02,
+0.96
+]
+],
+"ok": true,
+"label": "Triangles",
+"note": "SUPPORTED",
+"at": "tri"
+},
+{
+"pts": [
+[
+0.1,
+0.12
+],
+[
+0.94,
+0.04
+],
+[
+0.9,
+0.94
+],
+[
+0.04,
+0.84
+]
+],
+"ok": false,
+"label": "Four-sided surfaces",
+"note": "NOT SUPPORTED",
+"at": "only"
+}
+],
+"x": 820
+}
+],
+"2:irimajiri": [
+{
+"k": "zlifeline",
+"y": 440,
+"go": [
+"five",
+-0.5
+],
+"back": "later",
+"land": [
+"fifteen",
+-0.3
+],
+"x0": 870,
+"x1": 1330,
+"sfx": [
+[
+"whoosh1",
+[
+"five",
+-0.5
+]
+],
+[
+"whoosh1",
+"later"
+],
+[
+"land",
+[
+"fifteen",
+0.6
+]
+]
+],
+"x": 0
+}
+],
+"2:million": [
+{
+"k": "zcrates",
+"y": 200,
+"at": [
+"mil",
+-0.7
+],
+"months": "four",
+"sfx": [
+[
+"ticks",
+[
+"mil",
+-0.7
+],
+10,
+0.1
+],
+[
+"paper",
+"four"
+]
+],
+"x": 380
+}
+],
+"2:motto": [
+{
+"k": "zyears",
+"y": 600,
+"at": [
+"decades",
+-0.3
+],
+"d": 5.0,
+"s": 320,
+"sfx": [
+[
+"ticks",
+[
+"decades",
+-0.3
+],
+14,
+0.3
+]
+],
+"from": 1997,
+"to": 2025,
+"x": 520
+}
+],
+"2:gpu": [
+{
+"k": "zacronym",
+"y": 450,
+"at": "gpu",
+"open": "unit",
+"words": [
+"Graphics",
+"Processing",
+"Unit"
+],
+"s": 150,
+"sfx": [
+[
+"pop",
+"gpu"
+],
+[
+"whoosh1",
+"unit"
+]
+],
+"x": 1130
+}
+],
+"2:dfx": [
+{
+"k": "zframe",
+"y": 245,
+"w": 1320,
+"h": 710,
+"at": "buy",
+"d": 1.2,
+"tab": "Nvidia \u00b7 December 2000",
+"sfx": [
+[
+"whoosh1",
+"buy"
+],
+[
+"land",
+[
+"buy",
+1.2
+]
+]
+],
+"x": 300
+}
+],
+"2:ati": [
+{
+"k": "wafer",
+"y": 190,
+"size": 700,
+"n": 70,
+"at": -3,
+"killAt": "two",
+"keep": [
+0,
+1
+],
+"x": 200
+}
+],
+"3:frame": [
+{
+"k": "grid",
+"y": 230,
+"cols": 34,
+"rows": 19,
+"cell": 30,
+"mode": "all",
+"at": "millions",
+"x": 440
+}
+],
+"3:chef": [
+{
+"k": "tickets",
+"y": 560,
+"w": 1520,
+"at": "chef",
+"th": 150,
+"s": 30,
+"tw": 250,
+"items": [
+{
+"no": "ORDER 01",
+"t": "done",
+"at": "any"
+},
+{
+"no": "ORDER 02",
+"t": "cooking\u2026",
+"at": [
+"any",
+0.5
+]
+},
+{
+"no": "ORDER 03",
+"t": "waiting",
+"at": [
+"dish",
+0
+]
+},
+{
+"no": "ORDER 04",
+"t": "waiting",
+"at": [
+"dish",
+0.25
+]
+},
+{
+"no": "ORDER 05",
+"t": "waiting",
+"at": [
+"dish",
+0.5
+]
+}
+],
+"x": 200
+}
+],
+"3:cooks": [
+{
+"k": "grid",
+"y": 470,
+"cols": 42,
+"rows": 9,
+"cell": 36,
+"round": true,
+"mode": "one",
+"speed": 40,
+"at": "cooks",
+"out": [
+"once",
+-0.1
+],
+"x": 200
+},
+{
+"k": "grid",
+"y": 470,
+"cols": 42,
+"rows": 9,
+"cell": 36,
+"round": true,
+"mode": "all",
+"at": [
+"once",
+-0.1
+],
+"x": 200
+}
+],
+"3:science": [
+{
+"k": "grid",
+"y": 250,
+"cols": 20,
+"rows": 11,
+"cell": 34,
+"mode": "all",
+"at": 0.2,
+"x": 160
+}
+],
+"3:impossible": [
+{
+"k": "zlanes",
+"y": 170,
+"w": 740,
+"at": "trouble",
+"block": "any",
+"ok": "graphics",
+"no": "anything else",
+"sfx": [
+[
+"whoosh1",
+"trouble"
+],
+[
+"thud",
+"any"
+],
+[
+"thud",
+[
+"any",
+0.18
+]
+],
+[
+"thud",
+[
+"any",
+0.36
+]
+]
+],
+"x": 590
+}
+],
+"3:cuda": [
+{
+"k": "zdots",
+"y": 420,
+"at": [
+"cuda",
+-0.3
+],
+"word": "CUDA",
+"size": 34,
+"gap": 10,
+"sfx": [
+[
+"ticks",
+[
+"cuda",
+-0.3
+],
+10,
+0.08
+]
+],
+"x": 150
+}
+],
+"3:cards": [
+{
+"k": "card3d",
+"y": 0,
+"n": 2,
+"layout": "row",
+"ats": [
+[
+"builds",
+-0.3
+],
+[
+"builds",
+-0.1
+]
+],
+"pos": [
+-4.7,
+0.6,
+0
+],
+"scale": 0.55,
+"cx": true
+}
+],
+"3:charge": [
+{
+"k": "zchips",
+"y": 560,
+"at": [
+"jul",
+0.3
+],
+"fail": "fail",
+"n": 30,
+"cols": 10,
+"bad": [
+2,
+7,
+9,
+13,
+16,
+18,
+24,
+27
+],
+"sfx": [
+[
+"ticks",
+"fail",
+8,
+0.1
+]
+],
+"x": 1090
+}
+],
+"3:rnd": [
+{
+"k": "zspan",
+"y": 670,
+"w": 1520,
+"at": [
+"twelve",
+-0.5
+],
+"d": 2.0,
+"sfx": [
+[
+"ticks",
+[
+"twelve",
+-0.5
+],
+12,
+0.16
+]
+],
+"from": 2006,
+"to": 2017,
+"x": 200
+}
+],
+"3:tenyears": [
+{
+"k": "zticks",
+"y": 690,
+"n": 10,
+"size": 96,
+"gap": 22,
+"at": [
+"ten",
+-0.2
+],
+"d": 2.2,
+"sfx": [
+[
+"ticks",
+[
+"ten",
+-0.2
+],
+10,
+0.22
+]
+],
+"x": 294
+}
+],
+"4:see": [
+{
+"k": "tiles",
+"y": 560,
+"at": "say",
+"n": 60,
+"per": 20,
+"d": 36,
+"g": 8,
+"bad": 0,
+"seed": 4,
+"x": 900
+}
+],
+"4:network": [
+{
+"k": "net",
+"y": 250,
+"w": 760,
+"h": 520,
+"at": "nn",
+"learn": "examples",
+"layers": [
+4,
+6,
+6,
+3
+],
+"ins": {
+"w": 200
+},
+"x": 420
+}
+],
+"4:gtx": [
+{
+"k": "zpair",
+"y": 110,
+"w": 740,
+"h": 470,
+"src": "gtx580_die",
+"at": "two",
+"price": [
+"five",
+-0.2
+],
+"tag": "$500",
+"sfx": [
+[
+"paper",
+"two"
+],
+[
+"paper",
+[
+"two",
+0.35
+]
+],
+[
+"tick",
+[
+"five",
+-0.2
+]
+],
+[
+"tick",
+[
+"five",
+0.05
+]
+]
+],
+"x": 170
+}
+],
+"4:needs": [
+{
+"k": "zhub",
+"y": 0,
+"at": [
+"lab",
+-0.3
+],
+"one": "cards",
+"two": "cuda",
+"l1": "Nvidia cards",
+"l2": "CUDA",
+"lab": "every lab that wants to copy them",
+"tx": 1080,
+"y1": 330,
+"y2": 620,
+"sfx": [
+[
+"ticks",
+[
+"lab",
+-0.3
+],
+9,
+0.1
+],
+[
+"whoosh1",
+"cards"
+],
+[
+"whoosh1",
+"cuda"
+]
+],
+"x": 0
+}
+],
+"4:dgx": [
+{
+"k": "chip3d",
+"y": 0,
+"n": 8,
+"cols": 4,
+"ats": [
+[
+"eight",
+0.0
+],
+[
+"eight",
+0.09
+],
+[
+"eight",
+0.18
+],
+[
+"eight",
+0.27
+],
+[
+"eight",
+0.36
+],
+[
+"eight",
+0.44999999999999996
+],
+[
+"eight",
+0.54
+],
+[
+"eight",
+0.63
+]
+],
+"box": true,
+"boxAt": [
+"eight",
+1.3
+],
+"cam": [
+0,
+26,
+30
+],
+"fov": 34,
+"pos": [
+8.5,
+0,
+4.5
+],
+"scale": 0.5,
+"cx": true
+}
+],
+"4:openai": [
+{
+"k": "parcel",
+"y": 130,
+"w": 1020,
+"s": 40,
+"at": 0.1,
+"head": "DELIVERED BY HAND",
+"no": "DGX-1 \u00b7 THE FIRST ONE",
+"rows": [
+{
+"k": "FROM",
+"v": "Jensen Huang",
+"sub": "Nvidia",
+"at": 0.3
+},
+{
+"k": "TO",
+"logo": "openai",
+"v": "San Francisco",
+"sub": "a young research lab",
+"at": "openai"
+},
+{
+"k": "IN THE PHOTO",
+"v": "Elon Musk",
+"sub": "one of its co-founders",
+"at": "musk"
+},
+{
+"k": "ONE OF ITS USERS",
+"v": "Ilya Sutskever",
+"at": "ilya"
+}
+],
+"x": 450
+}
+],
+"4:mellanox": [
+{
+"k": "zwire",
+"y": 590,
+"at": [
+"mel",
+0.2
+],
+"wire": [
+"wires",
+-0.3
+],
+"cols": 12,
+"rows": 4,
+"tab": "thousands of chips, wired into one machine",
+"sfx": [
+[
+"ticks",
+[
+"mel",
+0.2
+],
+8,
+0.06
+],
+[
+"whoosh1",
+[
+"wires",
+-0.3
+]
+],
+[
+"land",
+[
+"wires",
+1.2
+]
+]
+],
+"x": 180
+}
+],
+"5:mining": [
+{
+"k": "zshelf",
+"y": 330,
+"at": [
+"climb",
+-0.3
+],
+"buy": "buy",
+"sfx": [
+[
+"ticks",
+[
+"buy",
+0.3
+],
+12,
+0.18
+]
+],
+"x": 1124
+}
+],
+"5:hangover": [
+{
+"k": "zlast",
+"y": 430,
+"at": [
+"worst",
+-0.6
+],
+"drop": "worst",
+"sfx": [
+[
+"whoosh1",
+"worst"
+],
+[
+"thud",
+[
+"worst",
+1.4
+]
+]
+],
+"x": 1280
+}
+],
+"5:sec": [
+{
+"k": "zhidden",
+"y": 800,
+"w": 1000,
+"at": [
+"failed",
+0.6
+],
+"reveal": [
+"failed",
+1.8
+],
+"l0": "gaming revenue",
+"l1": "from crypto miners: how much, investors were not told",
+"sfx": [
+[
+"whoosh1",
+[
+"failed",
+0.6
+]
+],
+[
+"ui",
+[
+"failed",
+1.8
+]
+]
+],
+"x": 130
+}
+],
+"5:arm": [
+{
+"k": "ztower",
+"y": 0,
+"base": 930,
+"h": 520,
+"bw": 210,
+"max": 40,
+"items": [
+{
+"v": 6.9,
+"val": "$6.9B",
+"label": "Mellanox, 2019",
+"at": [
+"arm",
+-0.3
+],
+"dim": true,
+"d": 0.6
+},
+{
+"v": 40,
+"val": "$40B",
+"label": "Arm, 2020",
+"at": [
+"forty",
+-0.3
+],
+"d": 1.2
+}
+],
+"sfx": [
+[
+"tick",
+[
+"arm",
+-0.3
+]
+],
+[
+"whoosh1",
+[
+"forty",
+-0.3
+]
+],
+[
+"land",
+[
+"forty",
+0.9
+]
+]
+],
+"x": 260
+}
+],
+"5:china0": [
+{
+"k": "zblock",
+"y": 436,
+"at": [
+"blocks",
+0.7
+],
+"label": "the most advanced AI chips: blocked",
+"sfx": [
+[
+"thud",
+[
+"blocks",
+0.7
+]
+]
+],
+"x": 960
+}
+],
+"5:end22": [
+{
+"k": "zdrop",
+"y": 0,
+"base": 930,
+"h": 640,
+"w": 260,
+"at": "end",
+"drop": [
+"half",
+-0.4
+],
+"to": 0.45,
+"sfx": [
+[
+"power",
+[
+"half",
+-0.4
+]
+]
+],
+"x": 300
+}
+],
+"6:runs": [
+{
+"k": "racks3d",
+"y": 0,
+"at": [
+"runs",
+-0.5
+],
+"full": [
+"ten",
+1.0
+],
+"cx": true
+}
+],
+"6:eleven": [
+{
+"k": "zstep",
+"y": 0,
+"base": 910,
+"h": 380,
+"at": [
+"fore",
+-0.2
+],
+"next": [
+"eleven",
+-0.1
+],
+"days": "ninety",
+"v1": 7.19,
+"v2": 11,
+"l1": "$7.19B",
+"c1": "this quarter",
+"c2": "the forecast",
+"sfx": [
+[
+"tick",
+[
+"fore",
+-0.2
+]
+],
+[
+"whoosh1",
+[
+"eleven",
+-0.1
+]
+],
+[
+"ticks",
+"ninety",
+9,
+0.12
+]
+],
+"x": 200
+}
+],
+"6:jump": [
+{
+"k": "zodo",
+"y": 720,
+"w": 1600,
+"at": [
+"pct",
+-0.6
+],
+"jump": [
+"adds",
+-0.3
+],
+"fin": [
+"tril",
+-0.3
+],
+"t0": 767,
+"j": 184,
+"jl": "+$184B in a single session",
+"sfx": [
+[
+"whoosh1",
+[
+"adds",
+-0.3
+]
+],
+[
+"land",
+[
+"tril",
+0.5
+]
+]
+],
+"x": 160
+}
+],
+"6:y2023": [
+{
+"k": "zmult",
+"y": 0,
+"x2": 1090,
+"at": [
+"stop",
+0.1
+],
+"up": [
+"up",
+-0.3
+],
+"six": [
+"six",
+-0.2
+],
+"pct": 237,
+"y0": "start of 2023",
+"y1": "end of 2023",
+"p0": "2022",
+"p1": "2023",
+"sfx": [
+[
+"whoosh1",
+[
+"up",
+-0.3
+]
+],
+[
+"ticks",
+[
+"six",
+-0.3
+],
+6,
+0.13
+]
+],
+"x": 190
+}
+],
+"6:fy": [
+{
+"k": "zfybars",
+"y": 560,
+"w": 1250,
+"max": 215.9,
+"a1": [
+"r25",
+-0.3
+],
+"a2": [
+"r26",
+-0.3
+],
+"ap": "profit",
+"v1": 130.5,
+"v2": 215.9,
+"vp": 120,
+"l1": "revenue, year to January 2025",
+"l2": "revenue, year to January 2026",
+"s1": "$130.5B",
+"s2": "$215.9B",
+"lp": "profit: $120B",
+"sfx": [
+[
+"whoosh1",
+[
+"r25",
+-0.3
+]
+],
+[
+"whoosh1",
+[
+"r26",
+-0.3
+]
+],
+[
+"land",
+"profit"
+]
+],
+"x": 180
+}
+],
+"6:split": [
+{
+"k": "zdiscs",
+"y": 770,
+"r": 215,
+"max": 193.7,
+"items": [
+{
+"x": 560,
+"v": 16,
+"val": "$16.0B",
+"label": "gaming, the business that built it",
+"at": "gaming",
+"dim": true,
+"ly": 84,
+"s": 56
+},
+{
+"x": 1240,
+"v": 193.7,
+"val": "$193.7B",
+"label": "data centre",
+"at": "dc",
+"ink": true,
+"ly": -66,
+"s": 76,
+"d": 1.2
+}
+],
+"sfx": [
+[
+"pop",
+"gaming"
+],
+[
+"whoosh1",
+"dc"
+],
+[
+"land",
+[
+"dc",
+1.2
+]
+]
+],
+"x": 0
+}
+],
+"7:deepseek": [
+{
+"k": "dies",
+"y": 480,
+"n": 6,
+"per": 3,
+"d": 84,
+"g": 16,
+"at": "lower",
+"label": "on Nvidia's lower-grade chips",
+"s": 30,
+"x": 1330
+}
+],
+"7:memo": [
+{
+"k": "pages",
+"y": 160,
+"w": 400,
+"n": 7,
+"at": "memo",
+"kicker": "NVIDIA \u00b7 TO WALL STREET ANALYSTS",
+"title": "A memo of seven pages",
+"x": 720
+}
+],
+"7:groq": [
+{
+"k": "zinto",
+"y": 720,
+"at": [
+"grok",
+-0.3
+],
+"items": [
+{
+"label": "a licence to its technology",
+"at": [
+"grok",
+0.2
+]
+},
+{
+"label": "and its chief executive",
+"at": "hire"
+}
+],
+"sfx": [
+[
+"whoosh1",
+[
+"grok",
+0.2
+]
+],
+[
+"whoosh1",
+"hire"
+]
+],
+"x": 0
+}
+],
+"7:trillion": [
+{
+"k": "zslips",
+"y": 890,
+"n": 13,
+"at": [
+"tril",
+-0.6
+],
+"sfx": [
+[
+"ticks",
+[
+"tril",
+-0.6
+],
+13,
+0.14
+]
+],
+"x": 640
+}
+],
+"8:oneonone": [
+{
+"k": "zroom",
+"y": 0,
+"cx": 1450,
+"cy": 560,
+"r": 310,
+"n": 60,
+"at": [
+"front",
+-0.5
+],
+"hit": "q2",
+"mid": "a problem",
+"sfx": [
+[
+"ticks",
+[
+"front",
+-0.5
+],
+12,
+0.1
+],
+[
+"whoosh1",
+"q2"
+]
+],
+"x": 0
+}
+],
+"8:office": [
+{
+"k": "zrooms",
+"y": 150,
+"at": 0.2,
+"sfx": [
+[
+"ticks",
+0.4,
+6,
+1.1
+]
+],
+"x": 130
+}
+],
+"8:haas": [
+{
+"k": "zlayers",
+"y": 250,
+"w": 580,
+"at": [
+"arm",
+-0.2
+],
+"reach": [
+"layers",
+-0.2
+],
+"sfx": [
+[
+"whoosh1",
+[
+"layers",
+-0.2
+]
+]
+],
+"x": 140
+}
+],
+"8:family": [
+{
+"k": "ztree",
+"y": 0,
+"lori": "p_lori2",
+"su": "p_su",
+"sfx": [
+[
+"pop",
+"wife"
+],
+[
+"tick",
+"kids"
+],
+[
+"pop",
+"amd"
+],
+[
+"pop",
+"su"
+],
+[
+"whoosh1",
+[
+"cousin",
+-0.3
+]
+]
+],
+"x": 0
+}
+],
+"8:island": [
+{
+"k": "zisland",
+"y": 130,
+"s": 640,
+"at": "island",
+"sfx": [
+[
+"land",
+"island"
+]
+],
+"x": 960
+}
+],
+"9:letter": [
+{
+"k": "letter",
+"y": 60,
+"w": 760,
+"at": "letter",
+"open": "mail",
+"stamp": "1997",
+"lines": [
+{
+"text": "To: Morris Chang",
+"b": true
+},
+{
+"text": "Founder, TSMC"
+},
+{
+"text": "From: Jensen Huang, Nvidia",
+"gap": 26
+}
+],
+"x": 150
+}
+],
+"9:call": [
+{
+"k": "phone",
+"y": 280,
+"at": "dials",
+"pick": "ans",
+"s": 1.25,
+"from": "Morris Chang",
+"to": "the number on the letterhead",
+"x": 160
+}
+],
+"9:top": [
+{
+"k": "rank",
+"y": 70,
+"w": 760,
+"rh": 72,
+"n": 5,
+"at": 0.1,
+"title": "TSMC'S CUSTOMERS, RANKED",
+"logo": "nvidia",
+"keys": [
+[
+"five",
+5
+],
+[
+"largest",
+1
+]
+],
+"x": 150
+}
+],
+"9:pledges": [
+{
+"k": "zfabs",
+"y": 0,
+"base": 640,
+"n": 6,
+"at": [
+"six",
+-0.3
+],
+"sfx": [
+[
+"ticks",
+[
+"six",
+-0.3
+],
+6,
+0.2
+]
+],
+"x": 140
+}
+],
+"10:limit": [
+{
+"k": "limit",
+"y": 330,
+"w": 1300,
+"h": 500,
+"at": 0.1,
+"keys": [
+[
+0.3,
+0.62
+],
+[
+"tight",
+0.44
+]
+],
+"chips": [
+{
+"name": "Top chips",
+"v": 0.82,
+"at": 0.5,
+"sub": "2022"
+},
+{
+"name": "A800",
+"v": 0.56,
+"at": "a800",
+"sub": "built for China"
+},
+{
+"name": "H20",
+"v": 0.27,
+"at": "h20",
+"sub": "built for China"
+}
+],
+"x": 310
+}
+],
+"10:h20lic": [
+{
+"k": "zcrated",
+"y": 560,
+"at": [
+"apr",
+0.8
+],
+"lic": "lic",
+"label": "H20",
+"stamp": "licence required",
+"sfx": [
+[
+"ticks",
+[
+"apr",
+0.8
+],
+8,
+0.05
+],
+[
+"thud",
+"lic"
+]
+],
+"x": 190
+}
+],
+"10:sixty": [
+{
+"k": "zsliver",
+"y": 640,
+"w": 760,
+"at": [
+"help",
+0.4
+],
+"b": [
+"sixty",
+0.5
+],
+"v1": 17000,
+"v2": 60,
+"l1": "China, before: about $17 billion a year",
+"l2": "the H20 deal: about $60 million",
+"sfx": [
+[
+"whoosh1",
+[
+"help",
+0.4
+]
+],
+[
+"tick",
+[
+"sixty",
+0.5
+]
+]
+],
+"x": 160
+}
+],
+"10:h200": [
+{
+"k": "zhundred",
+"y": 720,
+"size": 30,
+"at": [
+"share",
+-1.6
+],
+"b": [
+"share",
+-0.2
+],
+"n1": 15,
+"n2": 25,
+"sfx": [
+[
+"ticks",
+[
+"share",
+-0.2
+],
+10,
+0.07
+]
+],
+"x": 110
+}
+],
+"11:resigns": [
+{
+"k": "ztitles",
+"y": 850,
+"at": [
+"pres",
+-0.6
+],
+"items": [
+{
+"label": "President",
+"at": "pres"
+},
+{
+"label": "Chief Executive Officer",
+"at": "ceo"
+},
+{
+"label": "Director",
+"at": "dir"
+}
+],
+"sfx": [
+[
+"thud",
+"pres"
+],
+[
+"thud",
+"ceo"
+],
+[
+"thud",
+"dir"
+]
+],
+"x": 0
+}
+],
+"11:kress": [
+{
+"k": "zseats",
+"y": 450,
+"ceo": "kress",
+"chair": "chair",
+"name2": "jones",
+"n0": "Jensen Huang",
+"n1": "Colette Kress",
+"s1": "interim \u00b7 finance chief since 2013",
+"none": "never filled, in thirty-three years",
+"n2": "Harvey Jones",
+"s2": "a director since 1993",
+"sfx": [
+[
+"whoosh1",
+[
+"kress",
+-0.5
+]
+],
+[
+"pop",
+"kress"
+],
+[
+"ui",
+"chair"
+],
+[
+"pop",
+"jones"
+]
+],
+"x": 210
+}
+],
+"11:stock": [
+{
+"k": "zgap",
+"y": 0,
+"base": 650,
+"h": 380,
+"a": "closed",
+"b": "opens",
+"v1": 173,
+"v2": 151,
+"lo": 120,
+"s1": "$173",
+"s2": "$151",
+"l1": "the close, Wednesday 11 November",
+"l2": "the open, Thursday 12 November",
+"sfx": [
+[
+"tick",
+"closed"
+],
+[
+"whoosh1",
+[
+"opens",
+-0.3
+]
+],
+[
+"thud",
+[
+"opens",
+0.5
+]
+]
+],
+"x": 780
+}
+],
+"11:earnings": [
+{
+"k": "zdouble",
+"y": 760,
+"at": [
+"rev",
+0.3
+],
+"dbl": "double",
+"l0": "a year earlier",
+"l1": "revenue: double the same quarter a year earlier",
+"sfx": [
+[
+"pop",
+[
+"rev",
+0.3
+]
+],
+[
+"whoosh1",
+"double"
+]
+],
+"x": 170
+}
+],
+"11:value": [
+{
+"k": "zcrumble",
+"y": 260,
+"n": 41,
+"at": [
+"gone",
+0.3
+],
+"sfx": [
+[
+"ticks",
+[
+"gone",
+0.3
+],
+10,
+0.12
+]
+],
+"x": 130
+}
+]
+}

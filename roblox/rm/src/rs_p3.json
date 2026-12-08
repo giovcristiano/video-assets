@@ -1,0 +1,1166 @@
+{
+ "total": 111.095,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "rw_chapter",
+   "props": {
+    "n": 3,
+    "title": "The Handover",
+    "q": "What happens when the players build the game?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "stop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "v": "LHdA7Yc-8Rg",
+      "frm": 13.5,
+      "at": 0,
+      "out": [
+       "large",
+       -0.8
+      ],
+      "b": 0.55,
+      "clip": "p3_stop_0",
+      "len": 7.533,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "zvid",
+      "v": "mq0CXVCxhl8",
+      "frm": 16.5,
+      "at": [
+       "large",
+       -0.85
+      ],
+      "b": 0.55,
+      "clip": "p3_stop_1",
+      "len": 4.4,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "rw_hud",
+      "at": 0,
+      "bg": null,
+      "board": {
+       "title": "Who makes the games",
+       "col": "2008",
+       "w": 1040,
+       "s": 50,
+       "vs": 40,
+       "pad": 26,
+       "rows": [
+        {
+         "name": "Roblox",
+         "v": "Stops",
+         "at": 0.4,
+         "outAt": [
+          "st",
+          0.1
+         ]
+        },
+        {
+         "name": "The community",
+         "v": "Most of them",
+         "at": [
+          "large",
+          -0.6
+         ],
+         "hot": true
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 47,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 11.21,
+   "cues": {
+    "st": 2.26,
+    "large": 7.8,
+    "L_p3_01": 0.4,
+    "E_p3_01": 4.67,
+    "L_p3_02": 5.12,
+    "E_p3_02": 10.61
+   },
+   "enter": "fade",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     7.8
+    ],
+    [
+     "tick",
+     14.6
+    ],
+    [
+     "sub",
+     9.76
+    ]
+   ]
+  },
+  {
+   "name": "script",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "v": "85PNb99CT68",
+      "frm": 29.5,
+      "at": 0,
+      "b": 0.42,
+      "clip": "p3_script_0",
+      "len": 7.567,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "zshot",
+      "src": "tribute_api",
+      "at": 0.05,
+      "w": 1620,
+      "hl": [
+       {
+        "b": [
+         1724,
+         66,
+         180,
+         45
+        ],
+        "at": [
+         "cas",
+         0.3
+        ]
+       },
+       {
+        "b": [
+         66,
+         130,
+         1086,
+         45
+        ],
+        "at": [
+         "cas",
+         0.58
+        ]
+       }
+      ],
+      "cap": "David Baszucki, Roblox blog, 12 February 2013",
+      "top": 30,
+      "crop": 230
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 18.61,
+   "dur": 7.42,
+   "cues": {
+    "cas": 0.03,
+    "hard": 4.34,
+    "L_p3_03": 0.0,
+    "E_p3_03": 6.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "paper",
+     18.61
+    ],
+    [
+     "mark",
+     18.94
+    ],
+    [
+     "mark",
+     19.22
+    ]
+   ]
+  },
+  {
+   "name": "web",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "rbx2005",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "roblox.com in 2005 \u00b7 much of the original site was Erik Cassel\u2019s work",
+      "top": 0,
+      "crop": 1500,
+      "push": 1.04
+     }
+    ],
+    "seed": 49,
+    "flat": true
+   },
+   "start": 26.03,
+   "dur": 4.38,
+   "cues": {
+    "L_p3_04": 0.0,
+    "E_p3_04": 3.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     26.03
+    ]
+   ]
+  },
+  {
+   "name": "quiet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\u201cThe [[Little-Known]], User-Generated LEGO Competitor\u201d",
+      "at": [
+       "lk",
+       -1.6
+      ],
+      "s": 70,
+      "w": 1400,
+      "by": "Headline of an interview with David Baszucki, 2010",
+      "byAt": [
+       "lk",
+       0.5
+      ]
+     },
+     {
+      "k": "zvid",
+      "v": "97dyt7MXWpo",
+      "frm": 3,
+      "at": 0,
+      "frame": "lcd",
+      "out": [
+       "lk",
+       -1.8
+      ],
+      "label": "Steady, and mostly unnoticed",
+      "sub": "Roblox in 2011",
+      "clip": "p3_quiet_1",
+      "len": 6.033,
+      "vw": 1280,
+      "vh": 720
+     }
+    ],
+    "seed": 50,
+    "flat": true,
+    "bg": {
+     "src": "k_fashion_on_roblox",
+     "cap": "Roblox \u00b7 Roblox press kit",
+     "b": 0.16
+    }
+   },
+   "start": 30.41,
+   "dur": 9.05,
+   "cues": {
+    "steady": 1.48,
+    "lk": 7.31,
+    "L_p3_05": 0.0,
+    "E_p3_05": 8.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ipad",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "v": "fklDq4AUClA_46_80",
+      "frm": 3,
+      "at": 0,
+      "frame": "card",
+      "label": "2012",
+      "sub": "Roblox arrives on the iPad",
+      "labAt": [
+       "ip",
+       -0.6
+      ],
+      "clip": "p3_ipad_0",
+      "len": 3.7,
+      "vw": 1280,
+      "vh": 720
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 39.46,
+   "dur": 3.55,
+   "cues": {
+    "ip": 2.34,
+    "L_p3_06": 0.0,
+    "E_p3_06": 3.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     39.46
+    ]
+   ]
+  },
+  {
+   "name": "mobile",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "v": "fklDq4AUClA_46_80",
+      "frm": 17.5,
+      "at": 0,
+      "frame": "card",
+      "label": "One world",
+      "sub": "Mobile players on the same servers as desktops",
+      "labAt": [
+       "same",
+       -0.6
+      ],
+      "clip": "p3_mobile_0",
+      "len": 6.1,
+      "vw": 1280,
+      "vh": 720
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 43.01,
+   "dur": 5.93,
+   "cues": {
+    "same": 2.34,
+    "L_p3_06b": 0.0,
+    "E_p3_06b": 5.33
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06b"
+   ],
+   "snd": [
+    [
+     "paper",
+     43.01
+    ]
+   ]
+  },
+  {
+   "name": "tahoe",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_stack",
+      "at": 0,
+      "top": "February 2013",
+      "to": 100000,
+      "per": 2000,
+      "n": 50,
+      "cols": 10,
+      "runAt": [
+       "n",
+       -0.6
+      ],
+      "dur": 1.6,
+      "sub": "players online at the same time",
+      "subAt": [
+       "n",
+       1.2
+      ],
+      "note": "One brick, two thousand players",
+      "out": [
+       "tahoe",
+       -0.8
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tahoe",
+      "at": [
+       "tahoe",
+       -0.75
+      ],
+      "credit": "Eric Philbin \u00b7 CC0",
+      "label": "Lake Tahoe",
+      "sub": "The entire company goes to celebrate",
+      "labAt": [
+       "tahoe",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "out": [
+       "L_p3_08",
+       -0.1
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "tahoe_tweet",
+      "at": [
+       "L_p3_08",
+       -0.05
+      ],
+      "w": 1180,
+      "hl": [
+       {
+        "b": [
+         60,
+         146,
+         436,
+         42
+        ],
+        "at": [
+         "L_p3_08",
+         0.3
+        ]
+       },
+       {
+        "b": [
+         195,
+         190,
+         130,
+         42
+        ],
+        "at": [
+         "n2",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Roblox blog sidebar, February 2013",
+      "veil": 0.75
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 48.94,
+   "dur": 13.985,
+   "cues": {
+    "n": 2.4,
+    "tahoe": 7.44,
+    "n2": 11.525,
+    "L_p3_07": 0.0,
+    "E_p3_07": 8.895,
+    "L_p3_08": 9.345,
+    "E_p3_08": 13.185
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07",
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     50.74,
+     52.34
+    ],
+    [
+     "land",
+     52.34
+    ],
+    [
+     "pop",
+     50.98
+    ],
+    [
+     "pop",
+     51.22
+    ],
+    [
+     "pop",
+     51.46
+    ],
+    [
+     "pop",
+     51.7
+    ],
+    [
+     "pop",
+     51.94
+    ],
+    [
+     "pop",
+     52.18
+    ],
+    [
+     "paper",
+     55.43
+    ],
+    [
+     "paper",
+     57.935
+    ],
+    [
+     "mark",
+     58.585
+    ],
+    [
+     "mark",
+     60.365
+    ]
+   ]
+  },
+  {
+   "name": "died",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "tribute_top",
+      "at": 0.1,
+      "w": 1020,
+      "hl": [
+       {
+        "b": [
+         66,
+         394,
+         681,
+         45
+        ],
+        "at": [
+         "d",
+         -0.4
+        ]
+       },
+       {
+        "b": [
+         66,
+         459,
+         595,
+         45
+        ],
+        "at": [
+         "d",
+         -0.12
+        ]
+       },
+       {
+        "b": [
+         239,
+         523,
+         460,
+         45
+        ],
+        "at": [
+         "c",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         66,
+         587,
+         195,
+         45
+        ],
+        "at": [
+         "c",
+         0.08
+        ]
+       }
+      ],
+      "cap": "Roblox blog, 12 February 2013",
+      "push": 1.02
+     }
+    ],
+    "seed": 54,
+    "flat": true
+   },
+   "start": 62.925,
+   "dur": 8.97,
+   "cues": {
+    "d": 3.69,
+    "c": 5.7,
+    "L_p3_09": 0.0,
+    "E_p3_09": 7.97
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     62.925
+    ],
+    [
+     "mark",
+     66.215
+    ],
+    [
+     "mark",
+     66.495
+    ],
+    [
+     "mark",
+     68.425
+    ],
+    [
+     "mark",
+     68.705
+    ]
+   ]
+  },
+  {
+   "name": "know",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "tribute_know",
+      "at": 0.05,
+      "w": 1250,
+      "hl": [
+       {
+        "b": [
+         281,
+         452,
+         865,
+         45
+        ],
+        "at": [
+         "k",
+         -0.4
+        ]
+       },
+       {
+        "b": [
+         66,
+         517,
+         427,
+         45
+        ],
+        "at": [
+         "k",
+         -0.12
+        ]
+       }
+      ],
+      "cap": "David Baszucki, Roblox blog, 12 February 2013"
+     }
+    ],
+    "seed": 55,
+    "flat": true
+   },
+   "start": 71.895,
+   "dur": 7.09,
+   "cues": {
+    "k": 3.34,
+    "L_p3_10": 0.0,
+    "E_p3_10": 6.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     71.895
+    ],
+    [
+     "mark",
+     74.835
+    ],
+    [
+     "mark",
+     75.115
+    ]
+   ]
+  },
+  {
+   "name": "beach",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "David Baszucki",
+      "role": "To Stanford Magazine, 2022 \u00b7 photo: TechCrunch, 2018",
+      "at": 0.1,
+      "photo": "p_baszucki18",
+      "pos": "40% 30%",
+      "pw": 620,
+      "ph": 520,
+      "tw": 900,
+      "quote": "\u201cHe didn\u2019t go to the beach. He didn\u2019t go to climb Mount Everest. [[He just kept working on Roblox.]]\u201d",
+      "quoteAt": [
+       "b",
+       -0.5
+      ],
+      "qs": 46
+     }
+    ],
+    "seed": 56,
+    "flat": true,
+    "bg": {
+     "src": "stanford3",
+     "cap": "Frank Schulenburg \u00b7 CC BY-SA 4.0",
+     "b": 0.16
+    }
+   },
+   "start": 78.985,
+   "dur": 7.99,
+   "cues": {
+    "b": 0.55,
+    "e": 3.72,
+    "k": 4.77,
+    "L_p3_11": 0.0,
+    "E_p3_11": 6.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     79.085
+    ]
+   ]
+  },
+  {
+   "name": "twenty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rw_stack",
+      "at": 0,
+      "top": "1990 to 2013",
+      "to": 23,
+      "per": 1,
+      "n": 23,
+      "cols": 12,
+      "runAt": [
+       "t",
+       -1.0
+      ],
+      "dur": 1.4,
+      "text": "20+ years",
+      "s": 170,
+      "sub": "working together",
+      "subAt": [
+       "t",
+       0.4
+      ],
+      "note": "One brick, one year"
+     }
+    ],
+    "seed": 57,
+    "flat": true
+   },
+   "start": 86.975,
+   "dur": 3.79,
+   "cues": {
+    "t": 2.01,
+    "L_p3_12": 0.0,
+    "E_p3_12": 3.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "roll",
+     87.985,
+     89.385
+    ],
+    [
+     "land",
+     89.385
+    ],
+    [
+     "pop",
+     88.195
+    ],
+    [
+     "pop",
+     88.405
+    ],
+    [
+     "pop",
+     88.615
+    ],
+    [
+     "pop",
+     88.825
+    ],
+    [
+     "pop",
+     89.035
+    ],
+    [
+     "pop",
+     89.245
+    ]
+   ]
+  },
+  {
+   "name": "nice",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "tribute_nice",
+      "at": 0.05,
+      "w": 1320,
+      "hl": [
+       {
+        "b": [
+         1024,
+         259,
+         102,
+         45
+        ],
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         66,
+         323,
+         297,
+         45
+        ],
+        "at": [
+         "n",
+         0.08
+        ]
+       }
+      ],
+      "cap": "David Baszucki, Roblox blog, 12 February 2013"
+     }
+    ],
+    "seed": 58,
+    "flat": true
+   },
+   "start": 90.765,
+   "dur": 3.96,
+   "cues": {
+    "n": 1.19,
+    "L_p3_13": 0.0,
+    "E_p3_13": 3.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     90.765
+    ],
+    [
+     "mark",
+     91.755
+    ],
+    [
+     "mark",
+     92.035
+    ]
+   ]
+  },
+  {
+   "name": "line",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zpair",
+      "at": 0.1,
+      "size": 360,
+      "top": 170,
+      "s": 56,
+      "gap": 170,
+      "items": [
+       {
+        "name": "David Baszucki",
+        "role": "\u201cAudacity of Vision\u201d",
+        "at": [
+         "d",
+         -0.6
+        ],
+        "photo": "p_baszucki21",
+        "pos": "50% 22%"
+       },
+       {
+        "name": "Erik Cassel",
+        "role": "\u201cCapacity to Deliver\u201d",
+        "at": [
+         "e",
+         -0.6
+        ],
+        "photo": "p_cassel",
+        "pos": "50% 20%"
+       }
+      ]
+     }
+    ],
+    "seed": 59,
+    "flat": true,
+    "bg": {
+     "src": "k_inside_roblox_hq_offices_in_",
+     "cap": "Roblox press kit",
+     "b": 0.14
+    }
+   },
+   "start": 94.725,
+   "dur": 8.35,
+   "cues": {
+    "d": 3.53,
+    "e": 5.99,
+    "L_p3_14": 0.0,
+    "E_p3_14": 7.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "pop",
+     97.655
+    ],
+    [
+     "pop",
+     100.115
+    ]
+   ]
+  },
+  {
+   "name": "apparel",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "v": "mvQmmTMXoFw",
+      "frm": 16.9,
+      "at": 0,
+      "b": 0.42,
+      "clip": "p3_apparel_0",
+      "len": 7.867,
+      "vw": 1920,
+      "vh": 1080
+     },
+     {
+      "k": "rb_prompt",
+      "at": 0.1,
+      "title": "Catalog",
+      "q1": "",
+      "item": "Erik Cassel Apparel",
+      "q2": "",
+      "pre": "",
+      "price": "",
+      "note": "Proceeds go to Cancer Research \u00b7 Roblox blog, February 2013",
+      "noteAt": [
+       "p",
+       -0.4
+      ],
+      "pressAt": [
+       "p",
+       1.2
+      ],
+      "done": "Bought",
+      "doneTitle": "Catalog"
+     }
+    ],
+    "seed": 60,
+    "flat": true
+   },
+   "start": 103.075,
+   "dur": 7.72,
+   "cues": {
+    "a": 2.38,
+    "p": 4.15,
+    "L_p3_15": 0.0,
+    "E_p3_15": 6.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15"
+   ],
+   "snd": [
+    [
+     "pop",
+     103.175
+    ],
+    [
+     "ui",
+     108.425
+    ],
+    [
+     "coin",
+     108.675
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 7.8,
+   "dur": 4.27,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_01.wav",
+   "text": "In 2008, Roblox stopped routinely making its own games."
+  },
+  {
+   "id": "p3_02",
+   "start": 12.52,
+   "dur": 5.49,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_02.wav",
+   "text": "It no longer needed to. The community was now large enough to make most of what there was to play."
+  },
+  {
+   "id": "p3_03",
+   "start": 18.61,
+   "dur": 6.82,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_03.wav",
+   "text": "It was Cassel who first thought Roblox needed a scripting engine, rather than the more hard-wired approach Baszucki had suggested."
+  },
+  {
+   "id": "p3_04",
+   "start": 26.03,
+   "dur": 3.88,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_04.wav",
+   "text": "Cassel also built much of Roblox's original web infrastructure."
+  },
+  {
+   "id": "p3_05",
+   "start": 30.41,
+   "dur": 8.35,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_05.wav",
+   "text": "For years the growth was steady, and mostly unnoticed. In 2010, an interview with Baszucki still called Roblox little-known."
+  },
+  {
+   "id": "p3_06",
+   "start": 39.46,
+   "dur": 3.05,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_06.wav",
+   "text": "By the end of 2012, it was running on the iPad."
+  },
+  {
+   "id": "p3_06b",
+   "start": 43.01,
+   "dur": 5.33,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_06b.wav",
+   "text": "Mobile players, Baszucki said, joined the same game servers as everyone on a desktop."
+  },
+  {
+   "id": "p3_07",
+   "start": 48.94,
+   "dur": 8.895,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_07.wav",
+   "text": "And in February 2013, it reached one hundred thousand players online at the same time. The entire company went to Lake Tahoe to celebrate."
+  },
+  {
+   "id": "p3_08",
+   "start": 58.285,
+   "dur": 3.84,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_08.wav",
+   "text": "By the time they left, the number was a hundred and forty thousand."
+  },
+  {
+   "id": "p3_09",
+   "start": 62.925,
+   "dur": 7.97,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_09.wav",
+   "text": "That same month, on the morning of the 11th of February, Erik Cassel died. He had been battling cancer for three years."
+  },
+  {
+   "id": "p3_10",
+   "start": 71.895,
+   "dur": 6.39,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_10.wav",
+   "text": "After his diagnosis, Baszucki wrote, Cassel worked to make sure his knowledge was passed on to the engineering team."
+  },
+  {
+   "id": "p3_11",
+   "start": 78.985,
+   "dur": 6.99,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_11.wav",
+   "text": "\"He didn't go to the beach,\" Baszucki said years later. \"He didn't go to climb Mount Everest. He just kept working on Roblox.\""
+  },
+  {
+   "id": "p3_12",
+   "start": 86.975,
+   "dur": 3.19,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_12.wav",
+   "text": "The two of them had worked together for more than twenty years."
+  },
+  {
+   "id": "p3_13",
+   "start": 90.765,
+   "dur": 3.06,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_13.wav",
+   "text": "Baszucki called him the nicest guy he had ever met."
+  },
+  {
+   "id": "p3_14",
+   "start": 94.725,
+   "dur": 7.45,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_14.wav",
+   "text": "One of the early engineers put the partnership in a line. Dave's audacity of vision, coupled with Erik's capacity to deliver."
+  },
+  {
+   "id": "p3_15",
+   "start": 103.075,
+   "dur": 6.12,
+   "file": "/workspace/tg/roblox/tts/ev/vincent/lines/p3_15.wav",
+   "text": "That week, Roblox sold Erik Cassel apparel in its catalog. The proceeds went to cancer research."
+  }
+ ],
+ "t0": 363.828
+}

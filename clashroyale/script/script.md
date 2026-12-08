@@ -1,0 +1,157 @@
+# The Entire Story of Clash Royale: script
+
+- `co01` In July 2025, a mobile game that was nine years old made about 77 million dollars in a single month.  _(S9)_
+- `co02` That was more than Supercell's two other giants, Brawl Stars and Clash of Clans, put together.  _(S9)_
+- `co03` A little over two years earlier, the same game had hit the lowest point of its life: about 8.3 million dollars in a month.  _(S10)_
+- `co04` Its players had revolted against update after update.  _(S14 S15)_
+- `co05` And one year after the comeback, its own design lead would stand on a stage and say: we killed Clash Royale.  _(S20)_
+- `co06` A match lasts three minutes. There are three towers on each side, and a bar of pink elixir.  _(S1)_
+- `co07` This is the entire story of Clash Royale.  _()_
+- `co08` And it starts with an idea that the boss said would never work.  _(S2)_
+- `p1_01` Helsinki, Finland. Before Clash of Clans even existed, a team at Supercell built a prototype called The Summoners.  _(S2)_
+- `p1_02` It was a duel in real time. Two players, live, against each other.  _(S2)_
+- `p1_03` It did not survive. Years later, in a lecture at BAFTA, the chief executive, Ilkka Paananen, explained why.  _(S2)_
+- `p1_04` In his words: somebody, probably me, said this real-time PvP will never work, so let's just leave it.  _(S2)_
+- `p1_05` So they left it. And built Clash of Clans instead, a game where you attack a village while its owner is away.  _(S2 S1)_
+- `p1_06` That game made the company rich. In 2015, with just three games, Supercell took in 2.3 billion dollars.  _(S3)_
+- `p1_07` It also had a habit. Small teams decide for themselves. And a game that is not good enough gets killed.  _(S3)_
+- `p1_08` In 2015, one of those games was Smash Land. It was tested, and cancelled. Some of its team moved on to the next idea.  _(S3)_
+- `p1_09` The next idea was the old one. A duel in real time, this time with the characters from Clash.  _(S1 S2)_
+- `p1_10` Clash of Clans had been made for the iPad. This one was made for a phone, held upright, in one hand.  _(S1)_
+- `p1_11` The team was small. A year after launch, one of its designers told a conference that it had just 16 people.  _(S4)_
+- `p1_12` They had a duel, a deck of cards, and a king. What they did not know was whether anyone would play it.  _(S1)_
+- `p2_01` Here is the whole game.  _(S1)_
+- `p2_02` Two players. Each one has three towers: two for the princesses, and one for the king.  _(S1)_
+- `p2_03` You bring a deck of eight cards. Four are in your hand at any time.  _(S1)_
+- `p2_04` Every card costs elixir. Elixir fills by itself, up to a maximum of ten.  _(S1)_
+- `p2_05` Drop a card on the arena, and it becomes a troop, a building, or a spell. After that, you cannot steer it.  _(S1)_
+- `p2_06` Knock down a tower, and you win a crown. Take the king's tower, and you win all three.  _(S1)_
+- `p2_07` A match lasts three minutes. In the final minute, elixir comes twice as fast.  _(S1)_
+- `p2_08` If it is level at the end, there is overtime. The next tower to fall decides it.  _(S1)_
+- `p2_09` Win, and you earn trophies, which move you up through the arenas.  _(S1)_
+- `p2_10` You also win a chest. And this is where the business is.  _(S5)_
+- `p2_11` A silver chest took three hours to unlock. A golden one took eight. And you had only four slots.  _(S5)_
+- `p2_12` Chests held cards and gold, which made your cards stronger. Gems, bought with real money, skipped the wait.  _(S5)_
+- `p2_13` On the 4th of January 2016, the game was released as a test in nine countries, among them Canada, Australia, and Finland itself.  _(S1)_
+- `p2_13b` The Android test followed on the 16th of February.  _(S1)_
+- `p2_14` It had 42 cards.  _(S1)_
+- `p2_15` The test was short. About eight weeks later, on the 2nd of March 2016, Clash Royale was released worldwide.  _(S1)_
+- `p2_16` The launch added six more cards, and a new kind: the legendary.  _(S1)_
+- `p2_17` At release, it became the most downloaded app, and the top earning app, on the American App Store.  _(S1)_
+- `p2_18` That same month, a Supercell game lead told an audience what it had taken. Of the company's last ten games, seven had been killed as prototypes, and two more after testing. Only one was released.  _(S3)_
+- `p3_01` Supercell does not publish what each game earns. The numbers that follow are estimates from two analyst firms, AppMagic and Sensor Tower.  _(S6 S7)_
+- `p3_02` In March 2016, its first month, players spent about 151 million dollars in Clash Royale.  _(S6)_
+- `p3_03` In April, about 99 million more.  _(S6)_
+- `p3_04` Sensor Tower counted 1 billion dollars in less than a year.  _(S7)_
+- `p3_05` By its estimate, in eleven months the game grossed about five times what Clash of Clans had in the same stretch of its own life.  _(S7)_
+- `p3_06` On the 21st of June 2016, three months after the launch, the Chinese company Tencent agreed to buy up to 84.3 percent of Supercell.  _(S8)_
+- `p3_07` The price was 8.6 billion dollars. It valued a company with four games at about 10.2 billion.  _(S8)_
+- `p3_08` That year, Clash Royale was named best game at the Google Play Awards, and game of the year on the App Store.  _(S1)_
+- `p3_09` In 2017 it won a BAFTA, voted for by the audience.  _(S1)_
+- `p3_10` By the end of 2016, the total was about 862 million dollars.  _(S6)_
+- `p3_10b` Supercell's own revenue for 2016 was 2.3 billion dollars, the same as the year before. But by outside estimates, about half of it now came from a game that had not existed a year earlier.  _(S7)_
+- `p3_11` 2017 was even better. About 940 million dollars. It is still the best year the game has ever had.  _(S6)_
+- `p3_12` In December 2017 alone, it made about 80 million.  _(S9)_
+- `p3_13` It would not see a month like that again for more than seven years.  _(S9)_
+- `p3_14` And while the money came in, Supercell was building something else around the game. A sport.  _(S11)_
+- `p4_01` It began small. On the 16th of April 2016, six weeks after the launch, Supercell held a tournament in Helsinki.  _(S11)_
+- `p4_02` About 200 top players. A prize pool of 15,000 euros. A Finnish player won 10,000 of it.  _(S11)_
+- `p4_03` In 2017, the company tried something bigger. A world championship that anybody could enter, from inside the game.  _(S12)_
+- `p4_04` 27.4 million people did.  _(S12)_
+- `p4_05` Sixteen of them reached the final, on the 3rd of December 2017, at the Copper Box Arena in London's Olympic Park.  _(S12 S1)_
+- `p4_06` The winner was sixteen years old, from Mexico. He took home 150,000 dollars.  _(S12 S1)_
+- `p4_07` In 2018 came the Clash Royale League. Not single players this time. Teams.  _(S13)_
+- `p4_08` More than 25 million players tried to qualify inside the game. Fewer than 7,000 got through.  _(S13)_
+- `p4_09` Famous esports clubs signed up. Fnatic. Team Liquid. Cloud9. 100 Thieves.  _(S13)_
+- `p4_10` Forty professional teams, in five regions of the world.  _(S13)_
+- `p4_11` The first world final was held in Tokyo, on the 1st of December 2018, for a prize pool of 1 million dollars. Nova Esports, from China, won it.  _(S13)_
+- `p4_12` A year later, the final moved to Los Angeles. Team Liquid won.  _(S13)_
+- `p4_13` It looked like the future of mobile esports. But the game underneath it was already shrinking.  _(S7 S16)_
+- `p4_14` In 2021, the league dropped its teams, and went back to single players.  _(S1)_
+- `p4_15` In 2022, the final was held in Helsinki. The winner was a teenager from Egypt, playing under the name Mohamed Light. Remember that name.  _(S25)_
+- `p5_01` After 2017, the money started to fall. And it kept falling.  _(S7 S16)_
+- `p5_02` Players had a name for the reason. The grind.  _(S16)_
+- `p5_03` Every card has a level. Each level makes it about 10 percent stronger.  _(S4)_
+- `p5_04` To raise a level, you need copies of the card, and gold. Each level costs more than the last.  _(S1 S16)_
+- `p5_05` So a player who has spent years, or money, simply hits harder than one who has not.  _(S1 S16)_
+- `p5_06` And trying a new card meant playing a weak one, with your trophies at risk. So people stopped trying.  _(S16)_
+- `p5_06b` The designers rebalanced the cards about once a month, watching how often each one was used, and how often it won. It did not stop the slide.  _(S4)_
+- `p5_07` Supercell kept adding things. In April 2018, Clan Wars.  _(S1)_
+- `p5_08` In July 2019, monthly seasons, and a paid pass called Pass Royale, with 35 tiers of rewards.  _(S1 S17)_
+- `p5_09` The pass lifted revenue at the start of each season. The trend stayed down.  _(S16)_
+- `p5_10` In 2020 came Clan Wars 2. One analysis called the response in revenue muted.  _(S16 S1)_
+- `p5_11` By July 2020, Sensor Tower put lifetime spending at more than 3 billion dollars, from about 469 million downloads.  _(S7)_
+- `p5_12` But the game that had once been number one was, that June, number 63 on the list of top earners.  _(S7)_
+- `p5_13` It entered 2021 at the lowest revenue it had ever had. Around then, its game director left, and so did its main community manager.  _(S16)_
+- `p5_14` That year there was a small recovery. New arenas. Magic items. And in October, the biggest change yet.  _(S16)_
+- `p6_01` For five years, the highest level in Clash Royale was 13. Plenty of players had reached it.  _(S14)_
+- `p6_02` On the 21st of October 2021, Supercell announced level 14.  _(S14)_
+- `p6_03` Just before it, an event called Slash Royale had offered upgrades at half price. Players who had spent their gold felt tricked.  _(S14)_
+- `p6_04` There were calls for a boycott, and one-star reviews on both app stores.  _(S14)_
+- `p6_05` The next day, the game's community manager apologised. Supercell called it an unintentional mistake, and offered compensation.  _(S14)_
+- `p6_06` Level 14 arrived anyway, with a new kind of card, the champion. Revenue peaked at Christmas. Then it slid again.  _(S16 S1)_
+- `p6_07` The game's own leads later admitted that in all of 2022, it received only three pieces of truly new content.  _(S18)_
+- `p6_08` By February 2023, monthly spending was down to about 8.3 million dollars.  _(S10)_
+- `p6_09` The next month, Supercell shipped an update with an unusual name. An Update for Losers.  _(S15)_
+- `p6_10` What players noticed was what it took away.  _(S15)_
+- `p6_11` The popular two-versus-two mode no longer gave crowns or chests.  _(S15)_
+- `p6_12` And Pass Royale was split into three tiers: free, gold, and diamond. Rewards were removed, and the price went up. The top tier cost 11.99 dollars.  _(S15 S17)_
+- `p6_13` Players said they were paying more for less. Within days, Supercell said changes were under discussion.  _(S15)_
+- `p6_14` The game was seven years old, at its lowest point, and its players were angry. What it did next was add something even more powerful.  _(S10 S19)_
+- `p7_01` On the 19th of June 2023 came Card Evolution.  _(S19)_
+- `p7_02` An evolved card is an old card with a new power. Play it enough times in a match, and it comes back stronger.  _(S19 S1)_
+- `p7_03` The same update raised the level cap again, to 15. The elite level.  _(S19)_
+- `p7_04` Reaching it needed a new currency, elite wild cards. Players called the whole thing pay to win.  _(S19)_
+- `p7_05` Within two weeks, after the backlash, Supercell changed the exchange rates.  _(S19)_
+- `p7_06` But there was a second story in the numbers. By one analyst's estimate, daily revenue doubled, from about 250,000 dollars to about 500,000.  _(S10)_
+- `p7_07` Evolutions made old cards exciting again. The game's leads later said they produced viral spikes in play.  _(S18)_
+- `p7_08` So the team sped up. From three new things in a year, to one a month, and then several a month.  _(S18)_
+- `p7_09` In October 2023, the game came to PC, through Google Play Games.  _(S1)_
+- `p7_09b` In March 2024 came lucky drops: small random rewards for daily play.  _(S10)_
+- `p7_10` Not everything worked. In June 2024, a new mode, Goblin Queen's Journey, was followed by a dip in monthly players.  _(S18 S1)_
+- `p7_11` But a pattern was forming. In September 2024, the evolution of one of the most famous cards, the Mega Knight, could be earned for free, in a week.  _(S18)_
+- `p7_12` The team saw a big improvement in how many returning players stayed.  _(S18)_
+- `p7_13` In 2024, the world final was held at home, in Helsinki. Its peak audience was about 140,000 people.  _(S1)_
+- `p7_14` One year later, it would be almost five times that.  _(S1)_
+- `p8_01` It started with a love song.  _(S21)_
+- `p8_02` In February 2025, for Valentine's Day, Supercell hired the singer Michael Bolton to sing to the players who had left, and ask them to come back.  _(S21)_
+- `p8_03` With it came a gift: a free evolution for the Barbarians.  _(S21 S22)_
+- `p8_04` Supercell's chief executive later called this the start of the explosion.  _(S22)_
+- `p8_05` Then the team took things away. In the spring of 2025, the chest timers were removed. After nine years, nobody waited hours to open what they had won. In their place came four lucky drops a day.  _(S1 S10)_
+- `p8_06` The season shop went too. The stated aim was to eliminate every barrier between a player and a reward.  _(S9 S20)_
+- `p8_07` And in late April, a streamer on Twitch called Jynxzi, famous for a shooting game, began playing Clash Royale. By one account, as a joke.  _(S23)_
+- `p8_08` His streams drew about 40,000 viewers at a time. Other big streamers followed.  _(S23)_
+- `p8_09` In May, spending jumped 66 percent in a month, to about 40 million dollars.  _(S9)_
+- `p8_10` At the end of June, a whole new mode arrived inside the game. Merge Tactics, built from a cancelled Supercell project called Clash Mini.  _(S22 S10)_
+- `p8_11` July: about 77 million dollars. Up 251 percent on a year earlier. 45 percent of everything players spent on all of Supercell's games.  _(S9)_
+- `p8_12` In six months, monthly downloads went from about 500,000 to about 3 million.  _(S24)_
+- `p8_13` By the latest estimate, September 2025 reached about 98 million dollars. The third best month in the game's history, behind only its first two.  _(S6)_
+- `p8_14` For the whole of 2025: about 647 million dollars. Up 149 percent. Its best year since 2017.  _(S6 S1)_
+- `p8_14b` By that autumn, it was more than half of Supercell's monthly revenue. The company's top earner again, after eight years.  _(S10)_
+- `p8_15` Supercell said the number of new players had grown by almost 500 percent.  _(S22)_
+- `p8_16` And that autumn, at the world final in Atlanta, the peak audience was about 698,000.  _(S1 S25)_
+- `p8_17` The champion, for the third time, was an Egyptian player called Mohamed Light.  _(S1 S25)_
+- `p8_18` A game approaching its tenth year, the chief executive wrote, did not just hold on. It exploded.  _(S22)_
+- `p9_01` And then, at the top, the team did the thing that had hurt the game before.  _(S20)_
+- `p9_02` In November 2025, it added card level 16. In December, it added Heroes: powerful new versions of old cards.  _(S20 S1)_
+- `p9_03` The designers later said the new level went about as expected. The Heroes, in their words, quickly turned into villains.  _(S20)_
+- `p9_04` Players could not tell when they would get one. And it looked, once again, like paying to win.  _(S20)_
+- `p9_05` In January 2026, spending fell by 49 percent in a single month, to about 37 million dollars.  _(S23)_
+- `p9_06` On the 10th of February, Ilkka Paananen published his yearly letter. He praised a historic year for Clash Royale, and admitted it was now declining from its peak.  _(S22)_
+- `p9_07` The letter credited the team. It did not credit the streamers.  _(S23)_
+- `p9_08` Jynxzi called it the biggest spit in the face he had ever seen. MrBeast replied that he had only started playing again because of him.  _(S23)_
+- `p9_09` Two days later, Paananen added an apology. That was my mistake, he wrote. No one else's.  _(S22 S23)_
+- `p9_10` On the 2nd of March 2026, Clash Royale turned ten. Lifetime spending, by AppMagic's estimate, had passed 4.9 billion dollars.  _(S6)_
+- `p9_11` The United States alone accounted for 38 percent of it.  _(S6)_
+- `p9_12` In mid-March, an update answered the biggest complaints. A new mode called Chaos became one of the most played temporary modes the game has had.  _(S20)_
+- `p9_13` In June, the team made a promise. No more card levels. Sixteen is the last.  _(S20)_
+- `p9_14` And in August, at a developers' conference in Cologne, the game's design lead said it plainly. At the end of last year, we killed Clash Royale.  _(S20)_
+- `p9_15` His question to the room: how did we misjudge this so badly?  _(S20)_
+- `p9_16` The answer the talk gave was about trust. It takes a while to build, and it is really easy to break.  _(S20)_
+- `p9_17` The game did not die. In November 2026, the world final was held in Shanghai. Mohamed Light won again, his fourth title, and took home 200,000 dollars.  _(S25)_
+- `p9_18` The same month, a new season began. The eighty-ninth.  _(S26)_
+- `p9_19` Ten years on, a match is still three minutes. The towers are still three. The elixir still stops at ten.  _(S1)_
+- `p9_20` What kept changing was everything around the match. What you wait for. What you pay for. How far there is to climb.  _()_
+- `p9_21` When Supercell made that climb longer, players left. When it gave something away, they came back.  _(S14 S15 S18 S20)_
+- `p9_22` And the prototype that would never work has now taken in close to 5 billion dollars.  _(S2 S6)_
+- `p9_23` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_

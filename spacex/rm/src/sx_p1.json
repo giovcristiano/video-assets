@@ -1,0 +1,2240 @@
+{
+ "total": 216.415,
+ "scenes": [
+  {
+   "name": "fall",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Saturday",
+      "text": "November [[14]] 2026",
+      "at": 0.45,
+      "out": [
+       "ship",
+       -0.55
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "sx_f15",
+      "dir": "shots",
+      "ext": "png",
+      "at": [
+       "ship",
+       -0.5
+      ],
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "pos": "50% 0%",
+      "org": "52% 36%",
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "pacific_sunset",
+      "ext": "jpg",
+      "at": [
+       "falls",
+       -0.15
+      ],
+      "credit": "An orbital sunset over the Pacific, from the Space Station \u00b7 Photo: NASA",
+      "label": "The Pacific Ocean",
+      "sub": "seen from orbit",
+      "pos": "50% 38%",
+      "zoom": [
+       1.12,
+       1.02
+      ],
+      "labAt": [
+       "pac",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 1,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 8.82,
+   "cues": {
+    "nov": 1.02,
+    "ship": 3.86,
+    "fifty": 4.61,
+    "falls": 6.0,
+    "pac": 7.46,
+    "L_co1": 0.8,
+    "E_co1": 8.52
+   },
+   "enter": "fade",
+   "lines": [
+    "co1"
+   ],
+   "snd": [
+    [
+     "ui",
+     0.45
+    ],
+    [
+     "swell",
+     0.0
+    ]
+   ]
+  },
+  {
+   "name": "mexico",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 2,
+    "map": {
+     "keys": [
+      [
+       0,
+       1290,
+       505,
+       3.6
+      ],
+      [
+       5.4,
+       1385,
+       512,
+       7
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "Mexico": "mex"
+     },
+     "pins": [
+      {
+       "p": "starbase",
+       "at": [
+        "tower",
+        -0.4
+       ],
+       "label": "Starbase, Texas",
+       "sub": "the tower it launched from",
+       "dy": -4
+      }
+     ],
+     "routes": [
+      {
+       "a": [
+        1185,
+        548
+       ],
+       "b": "starbase",
+       "at": 0.1,
+       "d": 5.2,
+       "lift": 0.07,
+       "head": true
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 8.82,
+   "dur": 5.28,
+   "cues": {
+    "mex": 0.61,
+    "sound": 1.86,
+    "tower": 3.51,
+    "L_co2": 0.0,
+    "E_co2": 4.98
+   },
+   "enter": "cut",
+   "lines": [
+    "co2"
+   ],
+   "snd": [
+    [
+     "ui",
+     11.93
+    ],
+    [
+     "whoosh1",
+     8.92
+    ]
+   ]
+  },
+  {
+   "name": "catch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sxs_arms",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A Starship held in the launch tower's arms at Starbase \u00b7 Image: SpaceX (spacex.com, 7 Nov 2026)",
+      "pos": "50% 50%",
+      "org": "52% 44%",
+      "zoom": [
+       1.0,
+       1.22
+      ],
+      "vig": 0.45,
+      "fade": 0.5
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 14.1,
+   "dur": 5.71,
+   "cues": {
+    "arms": 0.88,
+    "close": 2.11,
+    "catch": 3.56,
+    "L_co3": -0.0,
+    "E_co3": 5.46
+   },
+   "enter": "fade",
+   "lines": [
+    "co3"
+   ],
+   "snd": []
+  },
+  {
+   "name": "first",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "space_f15",
+      "w": 1380,
+      "hl": [
+       {
+        "b": [
+         737,
+         126,
+         302,
+         62
+        ],
+        "at": [
+         "ever",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "Space.com, 14 November 2026",
+      "at": 0.1
+     }
+    ],
+    "seed": 4
+   },
+   "start": 19.81,
+   "dur": 3.89,
+   "cues": {
+    "ever": 1.82,
+    "L_co4": -0.0,
+    "E_co4": 3.29
+   },
+   "enter": "cut",
+   "lines": [
+    "co4"
+   ],
+   "snd": [
+    [
+     "paper",
+     19.81
+    ],
+    [
+     "mark",
+     21.33
+    ]
+   ]
+  },
+  {
+   "name": "mass",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "more than",
+      "to": 80,
+      "unit": "%",
+      "at": [
+       "eighty",
+       -0.75
+      ],
+      "dur": 0.9,
+      "sub": "of everything the world launched to orbit in 2025, by mass",
+      "subAt": [
+       "world",
+       -0.3
+      ],
+      "bar": {
+       "frac": 0.8,
+       "at": [
+        "eighty",
+        -0.6
+       ],
+       "d": 1.2,
+       "label": "SpaceX",
+       "rest": "everyone else"
+      }
+     }
+    ],
+    "seed": 5
+   },
+   "start": 23.7,
+   "dur": 6.51,
+   "cues": {
+    "built": 0.66,
+    "eighty": 1.87,
+    "world": 3.51,
+    "L_co5": -0.0,
+    "E_co5": 6.11
+   },
+   "enter": "cut",
+   "lines": [
+    "co5"
+   ],
+   "snd": [
+    [
+     "roll",
+     24.82,
+     25.72
+    ],
+    [
+     "land",
+     25.72
+    ]
+   ]
+  },
+  {
+   "name": "sats",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "swarm",
+      "y": 130,
+      "size": 820,
+      "n": 520,
+      "share": 0.75,
+      "at": 0,
+      "x": 150
+     },
+     {
+      "k": "znum",
+      "dx": 440,
+      "cap": "about",
+      "text": "3 {{in}} 4",
+      "s": 230,
+      "at": [
+       "three",
+       -0.25
+      ],
+      "sub": "of the active, steerable satellites\nin orbit are its own",
+      "subAt": [
+       "own",
+       -1.4
+      ]
+     }
+    ],
+    "seed": 6
+   },
+   "start": 30.21,
+   "dur": 5.71,
+   "cues": {
+    "three": 1.27,
+    "own": 4.58,
+    "L_co6": 0.0,
+    "E_co6": 5.31
+   },
+   "enter": "cut",
+   "lines": [
+    "co6"
+   ],
+   "snd": [
+    [
+     "ui",
+     30.21
+    ],
+    [
+     "ui",
+     31.23
+    ]
+   ]
+  },
+  {
+   "name": "ipo",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Nasdaq",
+      "text": "June [[12]] 2026",
+      "sub": "its first day of trading",
+      "at": [
+       "june",
+       -0.2
+      ],
+      "subAt": [
+       "public",
+       -0.5
+      ],
+      "out": [
+       "big",
+       -0.75
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "bl_ipo",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         668,
+         56,
+         327,
+         94
+        ],
+        "at": [
+         "big",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         1088,
+         56,
+         821,
+         94
+        ],
+        "at": [
+         "big",
+         0.3
+        ]
+       }
+      ],
+      "cap": "Bloomberg, 11 June 2026",
+      "at": [
+       "big",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 7
+   },
+   "start": 35.92,
+   "dur": 9.1,
+   "cues": {
+    "june": 0.31,
+    "public": 2.67,
+    "big": 4.86,
+    "L_co7": 0.0,
+    "E_co7": 8.6
+   },
+   "enter": "cut",
+   "lines": [
+    "co7"
+   ],
+   "snd": [
+    [
+     "ui",
+     36.03
+    ],
+    [
+     "paper",
+     39.88
+    ],
+    [
+     "mark",
+     40.68
+    ],
+    [
+     "mark",
+     41.08
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Eighteen years earlier",
+      "text": "2008",
+      "s": 230,
+      "at": 0.2,
+      "out": [
+       "three",
+       -0.8
+      ]
+     },
+     {
+      "k": "t",
+      "y": 140,
+      "at": [
+       "three",
+       -0.6
+      ],
+      "text": "Falcon 1: three rockets launched",
+      "s": 44,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "tries",
+      "y": 250,
+      "w": 1240,
+      "h": 540,
+      "items": [
+       {
+        "label": "Flight 1",
+        "sub": "March 2006",
+        "at": [
+         "three",
+         -0.5
+        ],
+        "d": 1.0,
+        "hgt": 0.42
+       },
+       {
+        "label": "Flight 2",
+        "sub": "March 2007",
+        "at": [
+         "three",
+         0.1
+        ],
+        "d": 1.1,
+        "hgt": 0.8
+       },
+       {
+        "label": "Flight 3",
+        "sub": "August 2008",
+        "at": [
+         "three",
+         0.8
+        ],
+        "d": 1.1,
+        "hgt": 0.66
+       }
+      ],
+      "x": 340
+     },
+     {
+      "k": "t",
+      "y": 900,
+      "at": [
+       "lost",
+       0.1
+      ],
+      "text": "all three lost",
+      "s": 56,
+      "cx": true
+     }
+    ],
+    "seed": 8
+   },
+   "start": 45.02,
+   "dur": 7.0,
+   "cues": {
+    "eighteen": 0.17,
+    "three": 3.16,
+    "lost": 4.61,
+    "L_co8": 0.0,
+    "E_co8": 6.55
+   },
+   "enter": "cut",
+   "lines": [
+    "co8"
+   ],
+   "snd": [
+    [
+     "ui",
+     45.22
+    ],
+    [
+     "whoosh1",
+     47.68
+    ],
+    [
+     "thud",
+     48.68
+    ],
+    [
+     "whoosh1",
+     48.28
+    ],
+    [
+     "thud",
+     49.38
+    ],
+    [
+     "whoosh1",
+     48.98
+    ],
+    [
+     "thud",
+     50.08
+    ]
+   ]
+  },
+  {
+   "name": "kaput",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "cbs_kaput",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         56,
+         180,
+         602,
+         52
+        ],
+        "at": [
+         "fourth",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "CBS News, 60 Minutes, 2014",
+      "at": 0.1
+     }
+    ],
+    "seed": 9
+   },
+   "start": 52.02,
+   "dur": 3.75,
+   "cues": {
+    "fourth": 1.02,
+    "L_co9": 0.0,
+    "E_co9": 3.05
+   },
+   "enter": "cut",
+   "lines": [
+    "co9"
+   ],
+   "snd": [
+    [
+     "paper",
+     52.02
+    ],
+    [
+     "mark",
+     52.84
+    ]
+   ]
+  },
+  {
+   "name": "title",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 372,
+      "at": 0.2,
+      "text": "The story of",
+      "s": 40,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "title",
+      "y": 456,
+      "w": 1180,
+      "at": [
+       "sx",
+       -0.35
+      ],
+      "cx": true
+     }
+    ],
+    "seed": 10,
+    "flat": true
+   },
+   "start": 55.77,
+   "dur": 4.85,
+   "cues": {
+    "sx": 1.86,
+    "L_co10": 0.5,
+    "E_co10": 2.95
+   },
+   "enter": "fade",
+   "lines": [
+    "co10"
+   ],
+   "snd": [
+    [
+     "swell",
+     56.98
+    ]
+   ]
+  },
+  {
+   "name": "how",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "f1_launch",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon 1 lifts off from Omelek Island, Kwajalein Atoll \u00b7 Photo: SpaceX \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "Falcon 1",
+      "sub": "the fourth attempt, September 2008",
+      "pos": "50% 30%",
+      "org": "72% 30%",
+      "zoom": [
+       1.02,
+       1.14
+      ],
+      "out": [
+       "pay",
+       -0.75
+      ],
+      "labAt": [
+       "last",
+       -0.2
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "s1_mars",
+      "w": 1620,
+      "hl": [
+       {
+        "b": [
+         600,
+         18,
+         480,
+         30
+        ],
+        "at": [
+         "pay",
+         0.2
+        ]
+       },
+       {
+        "b": [
+         659,
+         82,
+         566,
+         30
+        ],
+        "at": [
+         "million",
+         -0.3
+        ]
+       },
+       {
+        "b": [
+         20,
+         114,
+         381,
+         30
+        ],
+        "at": [
+         "million",
+         -0.02
+        ]
+       }
+      ],
+      "crop": 182,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "pay",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 11,
+    "flat": true
+   },
+   "start": 60.62,
+   "dur": 10.76,
+   "cues": {
+    "last": 0.85,
+    "road": 2.59,
+    "pay": 5.25,
+    "million": 7.17,
+    "mars": 8.54,
+    "L_co11": 0.0,
+    "E_co11": 9.56
+   },
+   "enter": "cut",
+   "lines": [
+    "co11"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.97
+    ],
+    [
+     "mark",
+     66.07
+    ],
+    [
+     "mark",
+     67.49
+    ],
+    [
+     "mark",
+     67.77
+    ]
+   ]
+  },
+  {
+   "name": "black",
+   "comp": "sx_black",
+   "props": {},
+   "start": 71.38,
+   "dur": 0.9,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "part1",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "How much should a rocket cost?",
+    "n": 1,
+    "title": "The Spreadsheet",
+    "photo": "mars_hubble",
+    "cap": "Mars, seen by the Hubble Space Telescope \u00b7 Photo: NASA/JPL",
+    "pos": "100% 50%",
+    "b": 0.8,
+    "pfit": "contain"
+   },
+   "start": 72.28,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "musk01",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_musk_14",
+      "pos": "50% 18%",
+      "top": "2001",
+      "name": "Elon Musk",
+      "role": "30 years old",
+      "note": "photographed in 2014",
+      "at": 0.2,
+      "out": [
+       "two",
+       -0.4
+      ]
+     },
+     {
+      "k": "zlist",
+      "title": "two internet companies",
+      "w": 860,
+      "s": 66,
+      "at": [
+       "two",
+       -0.3
+      ],
+      "out": [
+       "obs",
+       0.5
+      ],
+      "items": [
+       {
+        "text": "Zip2",
+        "at": [
+         "zip",
+         -0.15
+        ]
+       },
+       {
+        "text": "PayPal",
+        "at": [
+         "pay",
+         -0.15
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 12
+   },
+   "start": 81.88,
+   "dur": 8.991,
+   "cues": {
+    "two": 3.06,
+    "zip": 4.75,
+    "pay": 5.74,
+    "obs": 7.61,
+    "L_p1_01": 0.0,
+    "E_p1_01": 8.691
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "pop",
+     82.08
+    ],
+    [
+     "tick",
+     86.48
+    ],
+    [
+     "tick",
+     87.47
+    ]
+   ]
+  },
+  {
+   "name": "mars",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "mars",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Mars: a mosaic of Viking orbiter images \u00b7 Photo: NASA/JPL/USGS",
+      "zoom": [
+       1.62,
+       1.78
+      ],
+      "pos": "50% 46%",
+      "org": "42% 50%",
+      "vig": 0.5
+     }
+    ],
+    "seed": 13,
+    "flat": true
+   },
+   "start": 90.871,
+   "dur": 2.69,
+   "cues": {
+    "L_p1_02": 0.25,
+    "E_p1_02": 1.19
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "oasis",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "mars_clouds",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Mars, photographed by NASA's Curiosity rover, 2021 \u00b7 Photo: NASA/JPL-Caltech/MSSS",
+      "label": "The first plan",
+      "sub": "one small robotic greenhouse, one plant",
+      "pos": "50% 62%",
+      "zoom": [
+       1.04,
+       1.12
+      ],
+      "labAt": [
+       "green",
+       -0.5
+      ],
+      "b": 0.55
+     },
+     {
+      "k": "oasis",
+      "y": 110,
+      "w": 800,
+      "at": [
+       "green",
+       -0.5
+      ],
+      "growAt": [
+       "grow",
+       -0.2
+      ],
+      "x": 560
+     }
+    ],
+    "seed": 14,
+    "flat": true
+   },
+   "start": 93.561,
+   "dur": 6.47,
+   "cues": {
+    "small": 0.87,
+    "green": 2.25,
+    "grow": 4.28,
+    "L_p1_03": 0.0,
+    "E_p1_03": 6.07
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     95.311
+    ],
+    [
+     "shimmer",
+     97.641
+    ]
+   ]
+  },
+  {
+   "name": "budget",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "the budget he has in mind",
+      "text": "$20\u201330[[M]]",
+      "s": 270,
+      "at": [
+       "bud",
+       -0.25
+      ],
+      "sub": "one rocket launch would take all of it",
+      "subAt": [
+       "swallow",
+       -0.9
+      ],
+      "bar": {
+       "frac": 1,
+       "at": [
+        "swallow",
+        -0.2
+       ],
+       "d": 1.3,
+       "show": [
+        "ride",
+        -0.2
+       ],
+       "label": "one rocket launch",
+       "c": "#f0604f"
+      }
+     }
+    ],
+    "seed": 15
+   },
+   "start": 100.031,
+   "dur": 8.85,
+   "cues": {
+    "bud": 1.48,
+    "ride": 4.78,
+    "swallow": 7.18,
+    "L_p1_04": 0.0,
+    "E_p1_04": 8.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     101.261
+    ]
+   ]
+  },
+  {
+   "name": "call",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "top": "Summer 2001",
+      "name": "Jim Cantrell",
+      "role": "aerospace consultant",
+      "at": [
+       "jim",
+       -0.5
+      ],
+      "out": [
+       "pp",
+       -0.8
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "hustle",
+      "w": 1500,
+      "hl": [],
+      "cap": "The Hustle",
+      "out": [
+       "ian",
+       -0.9
+      ],
+      "at": [
+       "pp",
+       -0.7
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cIan Musk\u201d",
+      "s": 150,
+      "wt": 700,
+      "at": [
+       "ian",
+       -0.5
+      ],
+      "by": "what Cantrell thinks he heard"
+     }
+    ],
+    "seed": 16
+   },
+   "start": 108.881,
+   "dur": 13.9,
+   "cues": {
+    "sum": 0.21,
+    "jim": 2.56,
+    "call": 3.61,
+    "pp": 7.13,
+    "rus": 9.13,
+    "ian": 12.36,
+    "L_p1_05": 0.0,
+    "E_p1_05": 10.38,
+    "L_p1_06": 10.68,
+    "E_p1_06": 13.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05",
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "pop",
+     110.941
+    ],
+    [
+     "paper",
+     115.011
+    ]
+   ]
+  },
+  {
+   "name": "moscow",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "moscow_night",
+      "ext": "jpg",
+      "at": [
+       "icbm",
+       -0.7
+      ],
+      "credit": "Moscow at night, from the Space Station, 2021 \u00b7 Photo: NASA",
+      "label": "Moscow, October 2001",
+      "sub": "on the shopping list: one refurbished intercontinental missile",
+      "pos": "50% 50%",
+      "zoom": [
+       1.04,
+       1.14
+      ],
+      "labAt": [
+       "icbm",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 17,
+    "map": {
+     "keys": [
+      [
+       0,
+       330,
+       300,
+       2.3
+      ],
+      [
+       5.5,
+       250,
+       290,
+       3.4
+      ],
+      [
+       16,
+       215,
+       284,
+       5.2
+      ]
+     ],
+     "hl": {
+      "Russia": "rus"
+     },
+     "pins": [
+      {
+       "p": "moscow",
+       "at": [
+        "oct",
+        -0.2
+       ],
+       "label": "Moscow",
+       "sub": "late October 2001"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 122.781,
+   "dur": 14.08,
+   "cues": {
+    "rus": 2.32,
+    "oct": 6.51,
+    "icbm": 9.89,
+    "leave": 12.35,
+    "L_p1_07": 0.0,
+    "E_p1_07": 6.05,
+    "L_p1_08": 6.35,
+    "E_p1_08": 11.89,
+    "L_p1_09": 12.19,
+    "E_p1_09": 13.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07",
+    "p1_08",
+    "p1_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     129.091
+    ]
+   ]
+  },
+  {
+   "name": "griffin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Moscow, the second trip",
+      "text": "February [[2002]]",
+      "at": [
+       "feb",
+       -0.1
+      ],
+      "out": [
+       "mike",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwho",
+      "name": "Mike Griffin",
+      "role": "travelling with them",
+      "quote": "three years later: [[Administrator of NASA]]",
+      "qs": 44,
+      "at": [
+       "mike",
+       -0.4
+      ],
+      "quoteAt": [
+       "three",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 18
+   },
+   "start": 136.861,
+   "dur": 8.399,
+   "cues": {
+    "feb": 0.17,
+    "mike": 4.16,
+    "three": 5.7,
+    "nasa": 7.09,
+    "L_p1_10": 0.0,
+    "E_p1_10": 7.999
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     136.931
+    ],
+    [
+     "pop",
+     140.621
+    ]
+   ]
+  },
+  {
+   "name": "tags",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zline",
+      "w": 820,
+      "ls": 110,
+      "ss": 30,
+      "cap": "according to Musk's biographer",
+      "at": [
+       "bio",
+       -0.3
+      ],
+      "items": [
+       {
+        "label": "$8M",
+        "sub": "the asking price, for one missile",
+        "at": [
+         "quote",
+         -0.3
+        ]
+       },
+       {
+        "label": "$8M",
+        "sub": "Musk's offer, for two",
+        "at": [
+         "offer",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 19,
+    "src": "Another account of the trip gives different figures."
+   },
+   "start": 145.26,
+   "dur": 7.44,
+   "cues": {
+    "bio": 0.88,
+    "quote": 3.13,
+    "offer": 5.45,
+    "L_p1_11": 0.0,
+    "E_p1_11": 7.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     148.09
+    ],
+    [
+     "tick",
+     150.51
+    ]
+   ]
+  },
+  {
+   "name": "reply",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\u201cYoung boy... [[no.]]\u201d",
+      "s": 128,
+      "wt": 700,
+      "at": [
+       "young",
+       -0.2
+      ],
+      "by": "the reply, as Musk's biographer tells it",
+      "byAt": [
+       "young",
+       1.4
+      ]
+     }
+    ],
+    "seed": 20
+   },
+   "start": 152.7,
+   "dur": 5.5,
+   "cues": {
+    "short": 0.59,
+    "young": 1.68,
+    "walks": 4.01,
+    "L_p1_12": 0.0,
+    "E_p1_12": 3.32,
+    "L_p1_13": 3.62,
+    "E_p1_13": 4.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_12",
+    "p1_13"
+   ],
+   "snd": []
+  },
+  {
+   "name": "sheet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "limb_sunset",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Sunset from the Space Station, 2010 \u00b7 Photo: NASA",
+      "b": 0.5,
+      "vig": 0.75,
+      "pos": "50% 42%",
+      "zoom": [
+       1.1,
+       1.02
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "on the flight home from Moscow, over a spreadsheet",
+      "text": "\u201cI think we can build this rocket [[ourselves]].\u201d",
+      "s": 84,
+      "at": [
+       "flight",
+       0
+      ],
+      "textAt": [
+       "says",
+       0.5
+      ],
+      "by": "Elon Musk",
+      "byAt": [
+       "build",
+       0.8
+      ]
+     }
+    ],
+    "seed": 21,
+    "src": "The spreadsheet itself has never been published.",
+    "flat": true
+   },
+   "start": 158.2,
+   "dur": 6.8,
+   "cues": {
+    "flight": 0.24,
+    "sheet": 1.94,
+    "says": 3.06,
+    "build": 4.59,
+    "L_p1_14": 0.0,
+    "E_p1_14": 6.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "inc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "March [[14]] 2002",
+      "at": [
+       "date",
+       -0.1
+      ],
+      "out": [
+       "name",
+       -0.9
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "s1_inc",
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         171,
+         58,
+         176,
+         37
+        ],
+        "at": [
+         "name",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, filed 2026",
+      "at": [
+       "name",
+       -0.75
+      ]
+     }
+    ],
+    "seed": 22
+   },
+   "start": 165.0,
+   "dur": 6.57,
+   "cues": {
+    "date": 0.2,
+    "inc": 2.39,
+    "name": 3.82,
+    "L_p1_15": 0.0,
+    "E_p1_15": 6.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     165.1
+    ],
+    [
+     "paper",
+     167.77
+    ],
+    [
+     "mark",
+     168.62
+    ]
+   ]
+  },
+  {
+   "name": "home",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "pre": "$",
+      "to": 100,
+      "unit": "M",
+      "cap": "of his own money",
+      "at": [
+       "hund",
+       -0.25
+      ],
+      "dur": 1.0,
+      "out": [
+       "ware",
+       -0.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "la_night",
+      "ext": "jpg",
+      "at": [
+       "ware",
+       -0.5
+      ],
+      "credit": "Los Angeles at night, from the Space Station, 2014 \u00b7 Photo: NASA/Reid Wiseman",
+      "label": "El Segundo, California",
+      "sub": "the first home: an old warehouse",
+      "zoom": [
+       1.04,
+       1.13
+      ],
+      "labAt": [
+       "seg",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 23,
+    "flat": true
+   },
+   "start": 171.57,
+   "dur": 7.65,
+   "cues": {
+    "hund": 0.55,
+    "own": 1.92,
+    "ware": 4.62,
+    "seg": 5.57,
+    "L_p1_16": 0.0,
+    "E_p1_16": 3.2,
+    "L_p1_17": 3.5,
+    "E_p1_17": 7.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_16",
+    "p1_17"
+   ],
+   "snd": [
+    [
+     "roll",
+     171.87,
+     172.87
+    ],
+    [
+     "land",
+     172.87
+    ]
+   ]
+  },
+  {
+   "name": "mueller",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "engines",
+      "y": 250,
+      "n": 1,
+      "size": 580,
+      "at": [
+       "eng",
+       -0.3
+      ],
+      "lit": [
+       "tom",
+       0.6
+      ],
+      "label": null,
+      "x": 250
+     },
+     {
+      "k": "zwho",
+      "dx": 330,
+      "top": "the engine: Merlin, designed in-house",
+      "name": "Tom Mueller",
+      "role": "propulsion \u00b7 formerly an engineer at TRW",
+      "at": [
+       "tom",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 24
+   },
+   "start": 179.22,
+   "dur": 6.205,
+   "cues": {
+    "eng": 0.22,
+    "tom": 1.4,
+    "trw": 4.64,
+    "L_p1_18": 0.0,
+    "E_p1_18": 5.855
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_18"
+   ],
+   "snd": [
+    [
+     "ticks",
+     181.22,
+     1,
+     0.06
+    ],
+    [
+     "pop",
+     180.22
+    ]
+   ]
+  },
+  {
+   "name": "seven",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_koenigsmann_a",
+      "pos": "50% 20%",
+      "name": "Hans Koenigsmann",
+      "role": "avionics and launch",
+      "at": [
+       "hans",
+       -0.5
+      ],
+      "out": [
+       "count",
+       -0.35
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "koe_seven",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         186,
+         189,
+         214,
+         37
+        ],
+        "at": [
+         "seven",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "NASA oral history, 15 January 2013",
+      "at": [
+       "count",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 25
+   },
+   "start": 185.425,
+   "dur": 5.77,
+   "cues": {
+    "hans": 2.07,
+    "count": 3.7,
+    "seven": 4.59,
+    "L_p1_19": 0.0,
+    "E_p1_19": 5.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_19"
+   ],
+   "snd": [
+    [
+     "pop",
+     186.995
+    ],
+    [
+     "paper",
+     188.525
+    ],
+    [
+     "mark",
+     189.815
+    ]
+   ]
+  },
+  {
+   "name": "shotwell",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_shotwell_13",
+      "pos": "50% 20%",
+      "name": "Gwynne Shotwell",
+      "role": "vice president, business development",
+      "note": "photographed in 2013",
+      "at": 0.2,
+      "nameAt": [
+       "gw",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 26
+   },
+   "start": 191.195,
+   "dur": 4.65,
+   "cues": {
+    "sell": 0.63,
+    "exist": 1.64,
+    "gw": 3.22,
+    "L_p1_20": 0.0,
+    "E_p1_20": 4.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_20"
+   ],
+   "snd": [
+    [
+     "pop",
+     191.395
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "veh",
+      "y": 130,
+      "kind": "falcon1",
+      "h": 820,
+      "at": [
+       "f1",
+       -0.3
+      ],
+      "x": 330
+     },
+     {
+      "k": "t",
+      "y": 330,
+      "at": [
+       "f1",
+       -0.1
+      ],
+      "text": "Falcon 1",
+      "s": 150,
+      "w": 700,
+      "out": [
+       "six",
+       -0.75
+      ],
+      "x": 560
+     },
+     {
+      "k": "t",
+      "y": 530,
+      "at": [
+       "prom",
+       -0.2
+      ],
+      "text": "21 metres, two stages, one small satellite",
+      "s": 38,
+      "c": "sub",
+      "out": [
+       "six",
+       -0.75
+      ],
+      "x": 566
+     },
+     {
+      "k": "znum",
+      "dx": 250,
+      "cap": "the promised price of a launch",
+      "text": "$6.9[[M]]",
+      "s": 250,
+      "at": [
+       "six",
+       -0.4
+      ],
+      "sub": "the competition: about $30M",
+      "subAt": [
+       "thirty",
+       -0.4
+      ],
+      "bar": {
+       "frac": 0.23,
+       "at": [
+        "six",
+        0
+       ],
+       "d": 1.0,
+       "label": "Falcon 1",
+       "rest": "the competition",
+       "w": 760
+      }
+     }
+    ],
+    "seed": 27
+   },
+   "start": 195.845,
+   "dur": 10.09,
+   "cues": {
+    "f1": 1.06,
+    "prom": 2.45,
+    "six": 5.04,
+    "comp": 7.61,
+    "thirty": 8.73,
+    "L_p1_21": 0.0,
+    "E_p1_21": 9.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     200.485
+    ]
+   ]
+  },
+  {
+   "name": "slip",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Musk's target for the first flight",
+      "text": "November [[2003]]",
+      "at": [
+       "nov",
+       -0.5
+      ],
+      "out": [
+       "no3",
+       -0.55
+      ]
+     },
+     {
+      "k": "zline",
+      "at": [
+       "no3",
+       -0.4
+      ],
+      "w": 1000,
+      "items": [
+       {
+        "label": "2003",
+        "sub": "",
+        "at": [
+         "no3",
+         -0.3
+        ],
+        "badAt": [
+         "no3",
+         0.3
+        ],
+        "bad": "no flight"
+       },
+       {
+        "label": "2004",
+        "sub": "",
+        "at": [
+         "no4",
+         -0.2
+        ],
+        "badAt": [
+         "no4",
+         0.3
+        ],
+        "bad": "no flight"
+       },
+       {
+        "label": "2005",
+        "sub": "",
+        "at": [
+         "no5",
+         -0.2
+        ],
+        "badAt": [
+         "no5",
+         0.3
+        ],
+        "bad": "no flight"
+       }
+      ]
+     }
+    ],
+    "seed": 28
+   },
+   "start": 205.935,
+   "dur": 10.18,
+   "cues": {
+    "nov": 1.27,
+    "no3": 3.44,
+    "no4": 5.51,
+    "no5": 7.16,
+    "L_p1_22": 0.0,
+    "E_p1_22": 2.97,
+    "L_p1_23": 3.27,
+    "E_p1_23": 8.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_22",
+    "p1_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     206.705
+    ],
+    [
+     "tick",
+     209.075
+    ],
+    [
+     "tick",
+     211.245
+    ],
+    [
+     "tick",
+     212.895
+    ],
+    [
+     "thud",
+     209.675
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "co1",
+   "start": 0.8,
+   "dur": 7.72,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co1.wav",
+   "text": "On the fourteenth of November, 2026, a steel ship fifty metres tall falls out of orbit over the Pacific Ocean."
+  },
+  {
+   "id": "co2",
+   "start": 8.82,
+   "dur": 4.98,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co2.wav",
+   "text": "It crosses Mexico faster than the speed of sound, heading for the tower it launched from."
+  },
+  {
+   "id": "co3",
+   "start": 14.1,
+   "dur": 5.46,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co3.wav",
+   "text": "And then two steel arms close around it... and catch it in mid-air."
+  },
+  {
+   "id": "co4",
+   "start": 19.81,
+   "dur": 3.29,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co4.wav",
+   "text": "Nothing that has been to orbit has ever come home like that."
+  },
+  {
+   "id": "co5",
+   "start": 23.7,
+   "dur": 6.11,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co5.wav",
+   "text": "The company that built it carried more than eighty percent of everything the world put into orbit in 2025."
+  },
+  {
+   "id": "co6",
+   "start": 30.21,
+   "dur": 5.31,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co6.wav",
+   "text": "By its own count, about three quarters of the active, steerable satellites up there are its own."
+  },
+  {
+   "id": "co7",
+   "start": 35.92,
+   "dur": 8.6,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co7.wav",
+   "text": "And in June 2026, it sold shares to the public for the first time... in the biggest stock-market debut the world had ever seen."
+  },
+  {
+   "id": "co8",
+   "start": 45.02,
+   "dur": 6.55,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co8.wav",
+   "text": "But eighteen years earlier, this same company had launched three rockets. And lost all three."
+  },
+  {
+   "id": "co9",
+   "start": 52.02,
+   "dur": 3.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co9.wav",
+   "text": "Its founder says a fourth failure would have been the end."
+  },
+  {
+   "id": "co10",
+   "start": 56.27,
+   "dur": 2.45,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/co10.wav",
+   "text": "This is the story of SpaceX."
+  },
+  {
+   "id": "co11",
+   "start": 60.62,
+   "dur": 9.56,
+   "file": "/home/claude/spacex/h1/vo_vincent/vo_co11.wav",
+   "text": "How it went from one last rocket to owning the road to orbit... and why its founder's biggest payday now depends on a million people living on Mars."
+  },
+  {
+   "id": "p1_01",
+   "start": 81.88,
+   "dur": 8.691,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_01.wav",
+   "text": "In 2001, Elon Musk has made his money from two internet companies, Zip Two and PayPal. And he has a new obsession."
+  },
+  {
+   "id": "p1_02",
+   "start": 91.121,
+   "dur": 0.94,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_02.wav",
+   "text": "Mars."
+  },
+  {
+   "id": "p1_03",
+   "start": 93.561,
+   "dur": 6.07,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_03.wav",
+   "text": "His first plan is small. Land a robotic greenhouse on Mars, and grow a plant in Martian soil."
+  },
+  {
+   "id": "p1_04",
+   "start": 100.031,
+   "dur": 8.4,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_04.wav",
+   "text": "The budget he has in mind is twenty to thirty million dollars. The trouble is the ride. A single rocket launch would swallow all of it."
+  },
+  {
+   "id": "p1_05",
+   "start": 108.881,
+   "dur": 10.38,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_05.wav",
+   "text": "So that summer, an aerospace consultant named Jim Cantrell gets a call in his car from a stranger. The man says he founded PayPal... and he needs Russian rockets."
+  },
+  {
+   "id": "p1_06",
+   "start": 119.561,
+   "dur": 2.72,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_06.wav",
+   "text": "Cantrell thinks he's said his name is Ian Musk."
+  },
+  {
+   "id": "p1_07",
+   "start": 122.781,
+   "dur": 6.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_07.wav",
+   "text": "Cantrell is the right person to call. He worked in Russia through the 1990s, and he knows who sells what."
+  },
+  {
+   "id": "p1_08",
+   "start": 129.131,
+   "dur": 5.54,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_08.wav",
+   "text": "By late October, they're in Moscow, trying to buy a refurbished intercontinental ballistic missile."
+  },
+  {
+   "id": "p1_09",
+   "start": 134.971,
+   "dur": 1.39,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_09.wav",
+   "text": "They leave without one."
+  },
+  {
+   "id": "p1_10",
+   "start": 136.861,
+   "dur": 7.999,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_10.wav",
+   "text": "In February 2002, they try again. With them this time is Mike Griffin... who, three years later, will be running NASA."
+  },
+  {
+   "id": "p1_11",
+   "start": 145.26,
+   "dur": 7.14,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_11.wav",
+   "text": "According to Musk's biographer, the Russians quote eight million dollars a missile. Musk offers eight million for two."
+  },
+  {
+   "id": "p1_12",
+   "start": 152.7,
+   "dur": 3.32,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_12.wav",
+   "text": "The reply is short. Young boy... no."
+  },
+  {
+   "id": "p1_13",
+   "start": 156.32,
+   "dur": 1.18,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_13.wav",
+   "text": "Musk walks out."
+  },
+  {
+   "id": "p1_14",
+   "start": 158.2,
+   "dur": 6.2,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_14.wav",
+   "text": "On the flight home, he shows the others a spreadsheet. And he says: I think we can build this rocket ourselves."
+  },
+  {
+   "id": "p1_15",
+   "start": 165.0,
+   "dur": 6.07,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_15.wav",
+   "text": "On March 14th, 2002, he incorporates a company. Space Exploration Technologies."
+  },
+  {
+   "id": "p1_16",
+   "start": 171.57,
+   "dur": 3.2,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_16.wav",
+   "text": "He commits a hundred million dollars of his own money to it."
+  },
+  {
+   "id": "p1_17",
+   "start": 175.07,
+   "dur": 3.65,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_17.wav",
+   "text": "Its first home is an old warehouse in El Segundo, California."
+  },
+  {
+   "id": "p1_18",
+   "start": 179.22,
+   "dur": 5.855,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_18.wav",
+   "text": "The engines will be designed by Tom Mueller, a former engineer at the aerospace giant T-R-W."
+  },
+  {
+   "id": "p1_19",
+   "start": 185.425,
+   "dur": 5.42,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_19.wav",
+   "text": "One of the first engineers through the door is Hans Koenigsmann. By his own count, he's number seven."
+  },
+  {
+   "id": "p1_20",
+   "start": 191.195,
+   "dur": 4.3,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_20.wav",
+   "text": "And the job of selling a rocket that doesn't exist yet goes to Gwynne Shotwell."
+  },
+  {
+   "id": "p1_21",
+   "start": 195.845,
+   "dur": 9.64,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_21.wav",
+   "text": "The rocket is called Falcon One. The promise is to put a small satellite in orbit for 6.9 million dollars... when the competition charges around thirty."
+  },
+  {
+   "id": "p1_22",
+   "start": 205.935,
+   "dur": 2.97,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_22.wav",
+   "text": "Musk wants it flying by November 2003."
+  },
+  {
+   "id": "p1_23",
+   "start": 209.205,
+   "dur": 5.61,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p1_23.wav",
+   "text": "It doesn't fly in 2003. Or 2004. Or 2005."
+  }
+ ],
+ "t0": 0.0
+}

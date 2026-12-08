@@ -1,0 +1,772 @@
+{
+ "total": 94.117,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "au_chapter",
+   "props": {
+    "n": 3,
+    "title": "The Sequel",
+    "q": "Fix the ship, or build a [[new one]]?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "inside",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_impostor_kills",
+      "at": 0,
+      "frm": 4,
+      "len": 58.23
+     }
+    ],
+    "seed": 56,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 4.17,
+   "cues": {
+    "L_p3_01": 0.4,
+    "E_p3_01": 3.52
+   },
+   "enter": "fade",
+   "lines": [
+    "p3_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "code",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_orange_on_airship",
+      "at": 0,
+      "frm": 0,
+      "len": 60.6,
+      "label": "Made for a few friends in one room",
+      "labAt": 0.4,
+      "out": [
+       "code",
+       -0.1
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "future_cancel",
+      "at": [
+       "code",
+       -0.1
+      ],
+      "w": 1780,
+      "hl": [
+       {
+        "b": [
+         582,
+         184,
+         663,
+         46
+        ],
+        "at": [
+         "out",
+         -0.25
+        ]
+       }
+      ],
+      "cap": "innersloth.com, 23 September 2020",
+      "top": 164,
+      "crop": 128
+     }
+    ],
+    "seed": 57,
+    "flat": true
+   },
+   "start": 11.57,
+   "dur": 10.38,
+   "cues": {
+    "code": 3.41,
+    "out": 6.13,
+    "L_p3_02": -0.0,
+    "E_p3_02": 9.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     14.58
+    ],
+    [
+     "mark",
+     17.45
+    ]
+   ]
+  },
+  {
+   "name": "aug20",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zkeypad",
+      "at": 0.15,
+      "top": "Announced, August 2020",
+      "text": "AMONG US 2",
+      "typeAt": [
+       "ann",
+       0.2
+      ],
+      "type": 1.1,
+      "sub": "A sequel, on new code"
+     }
+    ],
+    "seed": 174
+   },
+   "start": 21.95,
+   "dur": 5.94,
+   "cues": {
+    "ann": 2.58,
+    "L_p3_03": -0.0,
+    "E_p3_03": 5.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "type",
+     24.73,
+     1.1,
+     9
+    ]
+   ]
+  },
+  {
+   "name": "again",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_p_roll_squig",
+      "at": 0,
+      "frm": 12,
+      "len": 112.93,
+      "label": "Start again, with new code",
+      "labAt": [
+       "lab",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 59,
+    "flat": true
+   },
+   "start": 27.89,
+   "dur": 5.39,
+   "cues": {
+    "lab": 1.59,
+    "L_p3_04": -0.0,
+    "E_p3_04": 4.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": []
+  },
+  {
+   "name": "crowd",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "b_wheatley_on_airship",
+      "at": 0,
+      "frm": 5,
+      "len": 16.33,
+      "label": "Tens of millions were already playing",
+      "labAt": [
+       "lab",
+       -0.15
+      ]
+     }
+    ],
+    "seed": 60,
+    "flat": true
+   },
+   "start": 33.28,
+   "dur": 7.4,
+   "cues": {
+    "lab": 5.28,
+    "L_p3_05": 0.0,
+    "E_p3_05": 6.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "question",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "future_cancel",
+      "at": 0,
+      "w": 1780,
+      "hl": [
+       {
+        "b": [
+         1385,
+         76,
+         136,
+         46
+        ],
+        "at": [
+         "m0",
+         -0.05
+        ]
+       },
+       {
+        "b": [
+         80,
+         130,
+         512,
+         46
+        ],
+        "at": [
+         "m0",
+         0.23
+        ]
+       }
+      ],
+      "cap": "innersloth.com, 23 September 2020",
+      "top": 56,
+      "crop": 128
+     }
+    ],
+    "seed": 61
+   },
+   "start": 40.68,
+   "dur": 6.47,
+   "cues": {
+    "m0": 3.49,
+    "L_p3_06": 0.0,
+    "E_p3_06": 5.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     40.68
+    ],
+    [
+     "mark",
+     44.12
+    ],
+    [
+     "mark",
+     44.4
+    ]
+   ]
+  },
+  {
+   "name": "sep23",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "23 September [[2020]]",
+      "at": [
+       "d",
+       -0.2
+      ],
+      "top": "One month later",
+      "s": 140
+     }
+    ],
+    "seed": 62
+   },
+   "start": 47.15,
+   "dur": 5.97,
+   "cues": {
+    "d": 0.23,
+    "L_p3_07": 0.0,
+    "E_p3_07": 5.32
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     47.18
+    ]
+   ]
+  },
+  {
+   "name": "cancel",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "future_cancel",
+      "at": 0,
+      "w": 1780,
+      "hl": [
+       {
+        "b": [
+         1414,
+         292,
+         129,
+         46
+        ],
+        "at": [
+         "m0",
+         -0.05
+        ]
+       },
+       {
+        "b": [
+         80,
+         346,
+         1346,
+         46
+        ],
+        "at": [
+         "m0",
+         0.23
+        ]
+       }
+      ],
+      "cap": "innersloth.com, 23 September 2020",
+      "top": 272,
+      "crop": 128,
+      "push": 1.06
+     }
+    ],
+    "seed": 63
+   },
+   "start": 53.12,
+   "dur": 6.79,
+   "cues": {
+    "m0": 0.03,
+    "L_p3_08": 0.0,
+    "E_p3_08": 6.09
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     53.12
+    ],
+    [
+     "mark",
+     53.1
+    ],
+    [
+     "mark",
+     53.38
+    ]
+   ]
+  },
+  {
+   "name": "cancelled",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zkeypad",
+      "at": 0.1,
+      "top": "23 September 2020",
+      "text": "AMONG US 2",
+      "typed": true,
+      "cancelAt": 0.7,
+      "dead": "Cancelled. Everything goes into the first game."
+     }
+    ],
+    "seed": 175
+   },
+   "start": 59.91,
+   "dur": 4.76,
+   "cues": {
+    "L_p3_09": 0.0,
+    "E_p3_09": 3.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "sub",
+     60.61
+    ]
+   ]
+  },
+  {
+   "name": "hard",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "future_cancel",
+      "at": 0,
+      "w": 1780,
+      "hl": [
+       {
+        "b": [
+         1272,
+         400,
+         242,
+         46
+        ],
+        "at": [
+         "m0",
+         -0.05
+        ]
+       },
+       {
+        "b": [
+         80,
+         454,
+         375,
+         46
+        ],
+        "at": [
+         "m0",
+         0.23
+        ]
+       }
+      ],
+      "cap": "innersloth.com, 23 September 2020",
+      "top": 380,
+      "crop": 128
+     }
+    ],
+    "seed": 65
+   },
+   "start": 64.67,
+   "dur": 7.85,
+   "cues": {
+    "m0": 1.21,
+    "L_p3_10": 0.0,
+    "E_p3_10": 7.15
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     64.67
+    ],
+    [
+     "mark",
+     65.83
+    ],
+    [
+     "mark",
+     66.11
+    ]
+   ]
+  },
+  {
+   "name": "promises",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.15,
+      "title": "Promised on 23 September 2020",
+      "w": 900,
+      "items": [
+       {
+        "text": "Better servers",
+        "at": [
+         "a",
+         -0.05
+        ]
+       },
+       {
+        "text": "Colorblind support",
+        "at": [
+         "b",
+         -0.05
+        ]
+       },
+       {
+        "text": "Friends and accounts",
+        "at": [
+         "c",
+         -0.05
+        ]
+       },
+       {
+        "text": "A new map",
+        "at": [
+         "d",
+         -0.05
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 66
+   },
+   "start": 72.52,
+   "dur": 7.8,
+   "cues": {
+    "a": 1.92,
+    "b": 3.07,
+    "c": 4.5,
+    "d": 6.31,
+    "L_p3_11": -0.0,
+    "E_p3_11": 7.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     74.39
+    ],
+    [
+     "tick",
+     75.54
+    ],
+    [
+     "tick",
+     76.97
+    ],
+    [
+     "tick",
+     78.78
+    ]
+   ]
+  },
+  {
+   "name": "servers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "future_servers",
+      "at": 0,
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         952,
+         130,
+         591,
+         46
+        ],
+        "at": [
+         "m0",
+         -0.05
+        ]
+       },
+       {
+        "b": [
+         80,
+         184,
+         168,
+         46
+        ],
+        "at": [
+         "m0",
+         0.23
+        ]
+       }
+      ],
+      "cap": "innersloth.com, 23 September 2020",
+      "top": 44,
+      "crop": 205,
+      "push": 1.06
+     }
+    ],
+    "seed": 67
+   },
+   "start": 80.32,
+   "dur": 8.65,
+   "cues": {
+    "m0": 5.22,
+    "L_p3_12": -0.0,
+    "E_p3_12": 7.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.32
+    ],
+    [
+     "mark",
+     85.49
+    ],
+    [
+     "mark",
+     85.77
+    ]
+   ]
+  },
+  {
+   "name": "oneprog",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "One programmer.\n[[60 million]] players a day.",
+      "at": 0.15,
+      "s": 96
+     }
+    ],
+    "seed": 68
+   },
+   "start": 88.97,
+   "dur": 4.847,
+   "cues": {
+    "L_p3_13": -0.0,
+    "E_p3_13": 3.547
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 7.8,
+   "dur": 3.12,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_01.wav",
+   "text": "There was a problem, and it was inside the game."
+  },
+  {
+   "id": "p3_02",
+   "start": 11.57,
+   "dur": 9.88,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_02.wav",
+   "text": "Among Us had been made for a few friends in one room. Its code, in the studio's own words, was outdated, and not built to support adding so much new content."
+  },
+  {
+   "id": "p3_03",
+   "start": 21.95,
+   "dur": 5.24,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_03.wav",
+   "text": "So in August 2020, Innersloth announced a sequel. Among Us 2."
+  },
+  {
+   "id": "p3_04",
+   "start": 27.89,
+   "dur": 4.74,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_04.wav",
+   "text": "The idea was simple. Start again, with code that could carry the crowd."
+  },
+  {
+   "id": "p3_05",
+   "start": 33.28,
+   "dur": 6.75,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_05.wav",
+   "text": "But the crowd was not waiting for a sequel. It was playing the first game, right now, in the tens of millions."
+  },
+  {
+   "id": "p3_06",
+   "start": 40.68,
+   "dur": 5.87,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_06.wav",
+   "text": "The developers asked themselves a question, and later printed it. When do we stop working on Among Us 1?"
+  },
+  {
+   "id": "p3_07",
+   "start": 47.15,
+   "dur": 5.32,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_07.wav",
+   "text": "On the 23rd of September 2020, one month after announcing the sequel, they answered it."
+  },
+  {
+   "id": "p3_08",
+   "start": 53.12,
+   "dur": 6.09,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_08.wav",
+   "text": "We have decided to cancel Among Us 2, and instead put all our focus into improving Among Us 1."
+  },
+  {
+   "id": "p3_09",
+   "start": 59.91,
+   "dur": 3.96,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_09.wav",
+   "text": "Everything planned for the sequel would go into the game people already owned."
+  },
+  {
+   "id": "p3_10",
+   "start": 64.67,
+   "dur": 7.15,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_10.wav",
+   "text": "The post admitted this was probably the more difficult choice. It meant going deep into the core code of the game, and reworking it."
+  },
+  {
+   "id": "p3_11",
+   "start": 72.52,
+   "dur": 7.2,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_11.wav",
+   "text": "The promises were specific. Better servers. Colorblind support. A friends and accounts system. A new map."
+  },
+  {
+   "id": "p3_12",
+   "start": 80.32,
+   "dur": 7.95,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_12.wav",
+   "text": "And one line in that post explained the whole situation. The server problems, it said, were taking up all of the programmer's development time."
+  },
+  {
+   "id": "p3_13",
+   "start": 88.97,
+   "dur": 3.547,
+   "file": "/home/claude/amongus/tts/ev/vincent/lines/p3_13.wav",
+   "text": "One programmer. Sixty million players a day."
+  }
+ ],
+ "t0": 355.507
+}

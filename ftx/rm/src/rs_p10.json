@@ -1,0 +1,352 @@
+{
+ "total": 55.068,
+ "scenes": [
+  {
+   "name": "r1",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.29,
+      "w": 1200,
+      "items": [
+       {
+        "text": "a trading firm, then an exchange",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "text": "valued at $32 billion",
+        "at": [
+         "v",
+         -0.4
+        ]
+       },
+       {
+        "text": "an arena, a racing car, the Super Bowl",
+        "at": [
+         "n",
+         -0.6
+        ]
+       },
+       {
+        "text": "the customers' money, out through a back door",
+        "at": [
+         "b",
+         -1.6
+        ]
+       },
+       {
+        "text": "one report, then nine days",
+        "at": [
+         "d",
+         -0.4
+        ]
+       },
+       {
+        "text": "25 years for its founder",
+        "at": [
+         "y",
+         -0.5
+        ]
+       },
+       {
+        "text": "dollars back, with interest, for most customers",
+        "at": [
+         "m",
+         -0.9
+        ]
+       },
+       {
+        "text": "but not what those dollars would have bought",
+        "at": [
+         "w",
+         -1.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 77
+   },
+   "start": 0.0,
+   "dur": 33.065,
+   "cues": {
+    "t": 0.69,
+    "v": 6.495,
+    "n": 9.815,
+    "b": 15.575,
+    "d": 19.185,
+    "y": 22.535,
+    "m": 25.825,
+    "w": 30.835,
+    "L_r1": 0.6,
+    "E_r1": 4.095,
+    "L_r2": 4.445,
+    "E_r2": 8.585,
+    "L_r3": 8.935,
+    "E_r3": 12.725,
+    "L_r4": 13.075,
+    "E_r4": 16.405,
+    "L_r5": 16.805,
+    "E_r5": 21.285,
+    "L_r6": 21.635,
+    "E_r6": 23.945,
+    "L_r7": 24.295,
+    "E_r7": 27.695,
+    "L_r8": 28.095,
+    "E_r8": 32.615
+   },
+   "enter": "fade",
+   "lines": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8"
+   ],
+   "snd": [
+    [
+     "tick",
+     0.49
+    ],
+    [
+     "tick",
+     6.095
+    ],
+    [
+     "tick",
+     9.215
+    ],
+    [
+     "tick",
+     13.975
+    ],
+    [
+     "tick",
+     18.785
+    ],
+    [
+     "tick",
+     22.035
+    ],
+    [
+     "tick",
+     24.925
+    ],
+    [
+     "tick",
+     29.235
+    ]
+   ]
+  },
+  {
+   "name": "r2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "post",
+      "who": "Sam Bankman-Fried",
+      "role": "chief executive, FTX",
+      "init": "SB",
+      "photo": "fx_sbf",
+      "pos": "45% 30%",
+      "date": "7 November 2022",
+      "at": 0.15,
+      "lines": [
+       {
+        "text": "FTX is fine. Assets are fine.",
+        "at": [
+         "f",
+         -0.1
+        ],
+        "s": 76
+       }
+      ],
+      "src": "four days before the bankruptcy",
+      "del": [
+       "n",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 78,
+    "flat": true
+   },
+   "start": 33.065,
+   "dur": 8.69,
+   "cues": {
+    "f": 0.05,
+    "s": 3.47,
+    "n": 5.96,
+    "L_r9": 0.0,
+    "E_r9": 2.74,
+    "L_r10": 3.44,
+    "E_r10": 7.39
+   },
+   "enter": "cut",
+   "lines": [
+    "r9",
+    "r10"
+   ],
+   "snd": [
+    [
+     "msg",
+     33.215
+    ],
+    [
+     "type",
+     33.015,
+     0.87,
+     14
+    ],
+    [
+     "tick",
+     38.725
+    ]
+   ]
+  },
+  {
+   "name": "outro",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Tycoon Media",
+      "at": 0.91,
+      "s": 104,
+      "by": "subscribe, and tell me which company to break down next",
+      "byAt": [
+       "sub",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 79,
+    "flat": true
+   },
+   "start": 41.755,
+   "dur": 11.063,
+   "cues": {
+    "tm": 1.21,
+    "sub": 4.59,
+    "L_out01": 0.6,
+    "E_out01": 2.28,
+    "L_out02": 2.88,
+    "E_out02": 8.563
+   },
+   "enter": "fade",
+   "lines": [
+    "out01",
+    "out02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 52.818,
+   "dur": 1.95,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "r1",
+   "start": 0.6,
+   "dur": 3.495,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r1.wav",
+   "text": "A trader started a trading firm, and then an exchange."
+  },
+  {
+   "id": "r2",
+   "start": 4.445,
+   "dur": 4.14,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r2.wav",
+   "text": "Investors valued the exchange at $32 billion."
+  },
+  {
+   "id": "r3",
+   "start": 8.935,
+   "dur": 3.79,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r3.wav",
+   "text": "Its name went on an arena, a racing car and the Super Bowl."
+  },
+  {
+   "id": "r4",
+   "start": 13.075,
+   "dur": 3.33,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r4.wav",
+   "text": "And behind it, the customers' money went out through a back door."
+  },
+  {
+   "id": "r5",
+   "start": 16.805,
+   "dur": 4.48,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r5.wav",
+   "text": "One report about one balance sheet, and nine days later it was bankrupt."
+  },
+  {
+   "id": "r6",
+   "start": 21.635,
+   "dur": 2.31,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r6.wav",
+   "text": "Its founder got 25 years."
+  },
+  {
+   "id": "r7",
+   "start": 24.295,
+   "dur": 3.4,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r7.wav",
+   "text": "Most customers were set to get their dollars back, with interest."
+  },
+  {
+   "id": "r8",
+   "start": 28.095,
+   "dur": 4.52,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r8.wav",
+   "text": "What they could not get back was what those dollars would have bought if nobody had touched them."
+  },
+  {
+   "id": "r9",
+   "start": 33.065,
+   "dur": 2.74,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r9.wav",
+   "text": "\"FTX is fine. Assets are fine.\""
+  },
+  {
+   "id": "r10",
+   "start": 36.505,
+   "dur": 3.95,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/r10.wav",
+   "text": "Six words. Four days later, there was nothing left to defend."
+  },
+  {
+   "id": "out01",
+   "start": 42.355,
+   "dur": 1.68,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/out01.wav",
+   "text": "This has been Tycoon Media."
+  },
+  {
+   "id": "out02",
+   "start": 44.635,
+   "dur": 5.683,
+   "file": "/home/claude/ftx/tts/ev/vincent/lines/out02.wav",
+   "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
+  }
+ ],
+ "t0": 952.634
+}

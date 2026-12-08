@@ -1,0 +1,1001 @@
+{
+ "total": 98.465,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 2,
+    "title": "The Jet Lag",
+    "q": "What does a toothpaste salesman do at [[38]]?",
+    "photo": "rb_vienna",
+    "pos": "50% 50%",
+    "b": 0.4,
+    "cap": "Vienna University of Economics and Business \u00b7 P e z i \u00b7 CC BY-SA 3.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "[[Dietrich Mateschitz]]",
+      "at": 1.5,
+      "s": 120,
+      "out": 3.303
+     },
+     {
+      "k": "plines",
+      "src": "rb_mur",
+      "at": 3.753,
+      "lines": [
+       {
+        "text": "born in 1944",
+        "at": [
+         "b",
+         -0.3
+        ],
+        "s": 66
+       },
+       {
+        "text": "in a small town in Styria, Austria",
+        "at": [
+         "s",
+         -1.2
+        ],
+        "s": 52
+       }
+      ],
+      "credit": "the M\u00fcrz valley, Styria \u00b7 Karlo Pavlovic \u00b7 CC BY 4.0",
+      "over": "Dietrich Mateschitz"
+     }
+    ],
+    "seed": 202,
+    "bg": {
+     "src": "rb_mur",
+     "cap": "the M\u00fcrz valley, Styria \u00b7 Karlo Pavlovic \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 9.0,
+   "dur": 9.153,
+   "cues": {
+    "n": 1.9,
+    "b": 4.453,
+    "s": 7.913,
+    "L_p2_01": 1.0,
+    "E_p2_01": 3.323,
+    "L_p2_02": 3.773,
+    "E_p2_02": 8.703
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     12.753
+    ],
+    [
+     "tick",
+     13.153
+    ],
+    [
+     "tick",
+     15.713
+    ]
+   ]
+  },
+  {
+   "name": "n2a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_alps",
+      "at": 1.13,
+      "lines": [
+       {
+        "text": "both parents: teachers",
+        "at": [
+         "t",
+         -0.7
+        ],
+        "s": 62
+       }
+      ],
+      "credit": "the Austrian Alps \u00b7 Robert J Heath \u00b7 CC BY 2.0",
+      "out": 3.64
+     },
+     {
+      "k": "plines",
+      "src": "rb_ski",
+      "at": 4.09,
+      "lines": [
+       {
+        "text": "he paid his way as a ski instructor",
+        "at": [
+         "s",
+         -0.5
+        ],
+        "s": 62
+       },
+       {
+        "text": "and graduated at 28",
+        "at": [
+         "g",
+         -0.4
+        ],
+        "s": 62
+       }
+      ],
+      "credit": "a ski slope in Austria \u00b7 Petr Nov\u00e1k, Wikipedia \u00b7 CC BY-SA 2.5",
+      "over": "Bloomberg Businessweek, 2011"
+     }
+    ],
+    "seed": 203,
+    "bg": [
+     {
+      "src": "rb_alps",
+      "cap": "the Austrian Alps \u00b7 Robert J Heath \u00b7 CC BY 2.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.83,
+      "out": 4.33
+     },
+     {
+      "src": "rb_ski",
+      "cap": "a ski slope in Austria \u00b7 Petr Nov\u00e1k, Wikipedia \u00b7 CC BY-SA 2.5",
+      "b": 0.15,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.03,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 18.153,
+   "dur": 8.06,
+   "cues": {
+    "t": 2.13,
+    "s": 4.89,
+    "g": 6.92,
+    "L_x2_01": 1.1,
+    "E_x2_01": 2.95,
+    "L_x2_02": 3.4,
+    "E_x2_02": 7.66
+   },
+   "enter": "cut",
+   "lines": [
+    "x2_01",
+    "x2_02"
+   ],
+   "snd": [
+    [
+     "tick",
+     19.583
+    ],
+    [
+     "tick",
+     22.543
+    ],
+    [
+     "tick",
+     24.673
+    ]
+   ]
+  },
+  {
+   "name": "p2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "the first twenty years",
+      "at": 0.59,
+      "lw": 560,
+      "items": [
+       {
+        "label": "a business degree, Vienna",
+        "v": 10,
+        "s": "10 years",
+        "at": [
+         "d",
+         -0.5
+        ]
+       },
+       {
+        "label": "marketing at Blendax",
+        "sub": "a German toothpaste company",
+        "v": 10,
+        "s": "10 years",
+        "at": [
+         "m",
+         -0.5
+        ]
+       }
+      ],
+      "out": 9.43
+     },
+     {
+      "k": "znum",
+      "to": 38,
+      "at": 9.88,
+      "dur": 0.8,
+      "s": 340,
+      "sub": "years old, and tired of it",
+      "subAt": [
+       "a",
+       0.3
+      ]
+     }
+    ],
+    "seed": 11,
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_vienna",
+      "cap": "Vienna University of Economics and Business \u00b7 P e z i \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 6.76
+     },
+     {
+      "src": "rb_blendax",
+      "cap": "Blendax toothpaste \u00b7 126Edward \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.46,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 26.213,
+   "dur": 12.93,
+   "cues": {
+    "d": 1.49,
+    "v": 3.56,
+    "m": 5.43,
+    "b": 8.74,
+    "a": 10.38,
+    "L_p2_03": 1.1,
+    "E_p2_03": 4.18,
+    "L_p2_04": 4.58,
+    "E_p2_04": 9.72,
+    "L_p2_05": 10.22,
+    "E_p2_05": 12.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03",
+    "p2_04",
+    "p2_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     27.203
+    ],
+    [
+     "ui",
+     31.143
+    ],
+    [
+     "roll",
+     36.093,
+     36.893
+    ],
+    [
+     "land",
+     36.893
+    ]
+   ]
+  },
+  {
+   "name": "p2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"All I could see was the same [[gray airplanes]], the same [[gray suits]], the same [[gray faces]]\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 1.11,
+      "s": 66,
+      "wt": 400
+     }
+    ],
+    "seed": 12,
+    "bg": {
+     "src": "rb_fuschl",
+     "cap": "Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.81
+    }
+   },
+   "start": 39.143,
+   "dur": 7.94,
+   "cues": {
+    "g": 2.71,
+    "s": 4.41,
+    "f": 6.04,
+    "L_p2_06": 1.1,
+    "E_p2_06": 7.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_06"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p2d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "plines",
+      "src": "rb_sukhumvit",
+      "at": 1.06,
+      "lines": [
+       {
+        "text": "he tries Krating Daeng",
+        "at": [
+         "k",
+         -0.3
+        ],
+        "s": 64
+       },
+       {
+        "text": "it cured his jet lag, as Bloomberg told it",
+        "at": [
+         "j",
+         -0.6
+        ],
+        "s": 52
+       }
+      ],
+      "credit": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0",
+      "over": "a business trip to Thailand, 1982",
+      "out": 9.67
+     },
+     {
+      "k": "drink",
+      "at": 10.67,
+      "bottle": {
+       "label": "take the drink",
+       "at": [
+        "i",
+        0.5
+       ]
+      },
+      "can": {
+       "label": "add bubbles",
+       "sub": "and sell it to the West",
+       "at": [
+        "b",
+        -0.5
+       ]
+      },
+      "bubbles": [
+       "b",
+       0.1
+      ],
+      "arrow": [
+       "b",
+       -0.7
+      ],
+      "sfx": [
+       [
+        "ui",
+        [
+         "i",
+         0.5
+        ]
+       ],
+       [
+        "pop",
+        [
+         "b",
+         -0.5
+        ]
+       ],
+       [
+        "shimmer",
+        [
+         "b",
+         0.1
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 204,
+    "bg": [
+     {
+      "src": "rb_sukhumvit",
+      "cap": "Sukhumvit Road, Bangkok \u00b7 OPK-Photography \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.76,
+      "out": 7.81
+     },
+     {
+      "src": "rb_chao",
+      "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+      "b": 0.2,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 7.51,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 47.083,
+   "dur": 15.03,
+   "cues": {
+    "t": 1.66,
+    "k": 4.08,
+    "j": 8.04,
+    "i": 10.37,
+    "b": 12.44,
+    "w": 13.81,
+    "L_p2_07": 1.1,
+    "E_p2_07": 5.19,
+    "L_p2_08": 5.64,
+    "E_p2_08": 8.72,
+    "L_p2_09": 9.22,
+    "E_p2_09": 14.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07",
+    "p2_08",
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.143
+    ],
+    [
+     "tick",
+     50.863
+    ],
+    [
+     "tick",
+     54.523
+    ],
+    [
+     "ui",
+     57.953
+    ],
+    [
+     "pop",
+     59.023
+    ],
+    [
+     "shimmer",
+     59.623
+    ]
+   ]
+  },
+  {
+   "name": "n2b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Hong Kong",
+      "at": 1.38,
+      "s": 130,
+      "top": "something he read in",
+      "out": 4.49
+     },
+     {
+      "k": "plines",
+      "src": "rb_tokyo",
+      "at": 4.94,
+      "lines": [
+       {
+        "text": "Japan's biggest corporate taxpayer that year:",
+        "at": [
+         "j",
+         -1.1
+        ],
+        "s": 48
+       },
+       {
+        "text": "a company that made tonics just like it",
+        "at": [
+         "t",
+         -0.9
+        ],
+        "s": 64
+       }
+      ],
+      "credit": "Tokyo \u00b7 Luke Ma \u00b7 CC BY 2.0",
+      "over": "as told by Bloomberg Businessweek, 2011"
+     }
+    ],
+    "seed": 205,
+    "bg": [
+     {
+      "src": "rb_hk",
+      "cap": "Hong Kong \u00b7 Benh LIEU SONG \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.08,
+      "out": 5.51
+     },
+     {
+      "src": "rb_tokyo",
+      "cap": "Tokyo \u00b7 Luke Ma \u00b7 CC BY 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.21,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 62.113,
+   "dur": 10.43,
+   "cues": {
+    "h": 1.78,
+    "j": 6.44,
+    "t": 8.48,
+    "L_x2_03": 1.1,
+    "E_x2_03": 9.93
+   },
+   "enter": "cut",
+   "lines": [
+    "x2_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.053
+    ],
+    [
+     "tick",
+     69.693
+    ]
+   ]
+  },
+  {
+   "name": "p2e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "1984",
+      "at": 0.0,
+      "s": 190,
+      "sub": "an offer to Chaleo Yoovidhya",
+      "subAt": [
+       "o",
+       -0.5
+      ],
+      "out": 3.28
+     },
+     {
+      "k": "znum",
+      "to": 500,
+      "pre": "$",
+      "unit": "K",
+      "at": 3.73,
+      "dur": 0.9,
+      "s": 300,
+      "cap": "from each of the two men",
+      "capAt": [
+       "m",
+       -1.1
+      ]
+     }
+    ],
+    "seed": 14
+   },
+   "start": 72.543,
+   "dur": 6.75,
+   "cues": {
+    "y": 0.17,
+    "o": 2.47,
+    "m": 4.53,
+    "L_p2_10": 0.0,
+    "E_p2_10": 3.04,
+    "L_p2_11": 3.49,
+    "E_p2_11": 6.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10",
+    "p2_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.543
+    ],
+    [
+     "roll",
+     76.273,
+     77.173
+    ],
+    [
+     "land",
+     77.173
+    ]
+   ]
+  },
+  {
+   "name": "p2f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "split",
+      "at": 1.03,
+      "title": "the new company, 1984",
+      "parts": [
+       {
+        "pct": 49,
+        "label": "Dietrich Mateschitz",
+        "at": [
+         "a",
+         -0.5
+        ]
+       },
+       {
+        "pct": 49,
+        "label": "Chaleo Yoovidhya",
+        "tone": "can",
+        "at": [
+         "a",
+         0.3
+        ]
+       },
+       {
+        "pct": 2,
+        "label": "Chaleo's son",
+        "tone": "silver",
+        "at": [
+         "l",
+         -0.3
+        ]
+       }
+      ],
+      "note": "as reported by Bloomberg Businessweek and The Nation",
+      "out": 7.76
+     },
+     {
+      "k": "graph",
+      "at": 8.21,
+      "nodes": [
+       {
+        "id": "rb",
+        "label": "Red Bull",
+        "x": 960,
+        "y": 500,
+        "at": [
+         "r",
+         -0.7
+        ],
+        "logo": "redbull",
+        "tone": "blue",
+        "big": true,
+        "sub": "founded 1984"
+       }
+      ],
+      "edges": []
+     }
+    ],
+    "seed": 15,
+    "flat": true,
+    "bg": {
+     "src": "rb_hq",
+     "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.73
+    }
+   },
+   "start": 79.293,
+   "dur": 10.412,
+   "cues": {
+    "a": 1.93,
+    "l": 4.37,
+    "r": 8.91,
+    "L_p2_12": 1.1,
+    "E_p2_12": 6.8,
+    "L_p2_13": 7.3,
+    "E_p2_13": 9.512
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_12",
+    "p2_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     80.323
+    ],
+    [
+     "pop",
+     80.723
+    ],
+    [
+     "pop",
+     81.523
+    ],
+    [
+     "pop",
+     83.363
+    ],
+    [
+     "ui",
+     87.503
+    ]
+   ]
+  },
+  {
+   "name": "n2c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zpair",
+      "at": 1.5,
+      "items": [
+       {
+        "name": "Chaleo Yoovidhya",
+        "role": "the silent partner, in Thailand",
+        "at": [
+         "s",
+         -1.0
+        ]
+       },
+       {
+        "name": "Dietrich Mateschitz",
+        "role": "[[the selling]]",
+        "at": [
+         "a",
+         -1.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 206,
+    "bg": {
+     "src": "rb_bkknight",
+     "cap": "Bangkok at night \u00b7 Mathias Krumbholz \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 89.705,
+   "dur": 6.81,
+   "cues": {
+    "s": 2.9,
+    "a": 5.47,
+    "L_x2_05": 0.91,
+    "E_x2_05": 6.21
+   },
+   "enter": "cut",
+   "lines": [
+    "x2_05"
+   ],
+   "snd": [
+    [
+     "tick",
+     91.605
+    ],
+    [
+     "tick",
+     93.975
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 96.515,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 10.0,
+   "dur": 2.323,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_01.wav",
+   "text": "His name was Dietrich Mateschitz."
+  },
+  {
+   "id": "p2_02",
+   "start": 12.773,
+   "dur": 4.93,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_02.wav",
+   "text": "He was born in 1944, in a small town in the Austrian state of Styria."
+  },
+  {
+   "id": "x2_01",
+   "start": 19.253,
+   "dur": 1.85,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x2_01.wav",
+   "text": "Both of his parents were teachers."
+  },
+  {
+   "id": "x2_02",
+   "start": 21.553,
+   "dur": 4.26,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x2_02.wav",
+   "text": "He paid the bills by working as a ski instructor, and he graduated at 28."
+  },
+  {
+   "id": "p2_03",
+   "start": 27.313,
+   "dur": 3.08,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_03.wav",
+   "text": "He took 10 years to finish a business degree in Vienna."
+  },
+  {
+   "id": "p2_04",
+   "start": 30.793,
+   "dur": 5.14,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_04.wav",
+   "text": "Then he spent another 10 in marketing, at a German toothpaste company called Blendax."
+  },
+  {
+   "id": "p2_05",
+   "start": 36.433,
+   "dur": 2.31,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_05.wav",
+   "text": "By 38, he was tired of it."
+  },
+  {
+   "id": "p2_06",
+   "start": 40.243,
+   "dur": 6.14,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_06.wav",
+   "text": "\"All I could see was the same gray airplanes, the same gray suits, the same gray faces.\""
+  },
+  {
+   "id": "p2_07",
+   "start": 48.183,
+   "dur": 4.09,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_07.wav",
+   "text": "On a trip to Thailand in 1982, he tried Krating Daeng."
+  },
+  {
+   "id": "p2_08",
+   "start": 52.723,
+   "dur": 3.08,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_08.wav",
+   "text": "As Bloomberg told it, the drink cured his jet lag."
+  },
+  {
+   "id": "p2_09",
+   "start": 56.303,
+   "dur": 5.31,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_09.wav",
+   "text": "And he had an idea. Take the drink, add bubbles, and sell it to the West."
+  },
+  {
+   "id": "x2_03",
+   "start": 63.213,
+   "dur": 8.83,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x2_03.wav",
+   "text": "Then, in Hong Kong, he read something that stayed with him. The biggest corporate taxpayer in Japan that year was a company that made tonics just like it."
+  },
+  {
+   "id": "p2_10",
+   "start": 72.543,
+   "dur": 3.04,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_10.wav",
+   "text": "In 1984, he went to Chaleo with an offer."
+  },
+  {
+   "id": "p2_11",
+   "start": 76.033,
+   "dur": 2.86,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_11.wav",
+   "text": "Each man would put in $500,000."
+  },
+  {
+   "id": "p2_12",
+   "start": 80.393,
+   "dur": 5.7,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_12.wav",
+   "text": "Each would own 49% of a new company. The last 2% went to Chaleo's son."
+  },
+  {
+   "id": "p2_13",
+   "start": 86.593,
+   "dur": 2.212,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p2_13.wav",
+   "text": "The company would be called Red Bull."
+  },
+  {
+   "id": "x2_05",
+   "start": 90.615,
+   "dur": 5.3,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x2_05.wav",
+   "text": "Chaleo stayed in Thailand, as a silent partner. The selling would be done by the Austrian."
+  }
+ ],
+ "t0": 156.07
+}

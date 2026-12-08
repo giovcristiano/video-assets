@@ -1,0 +1,1898 @@
+{
+ "total": 180.333,
+ "scenes": [
+  {
+   "name": "free",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "f2p",
+      "ss": 3,
+      "at": 0,
+      "out": [
+       "v_fy",
+       -0.2
+      ],
+      "src": "f2p_00030",
+      "credit": ""
+     },
+     {
+      "k": "rl_store",
+      "at": [
+       "v_fy",
+       -0.2
+      ],
+      "store": "Every platform",
+      "title": "Rocket League",
+      "by": "Psyonix \u00b7 23 September 2020",
+      "prices": [
+       {
+        "at": 0.5,
+        "text": "Paid game",
+        "c": "#2b3a66"
+       },
+       {
+        "at": [
+         "free",
+         -0.1
+        ],
+        "text": "Free to play",
+        "c": "#12a561"
+       }
+      ],
+      "rows": [
+       {
+        "k": "Age of the game",
+        "v": "Five years",
+        "at": 2.2
+       }
+      ]
+     }
+    ],
+    "seed": 1,
+    "flat": true
+   },
+   "start": 0.0,
+   "dur": 8.306,
+   "cues": {
+    "free": 6.05,
+    "v_fy": 3.49,
+    "L_co01": 0.8,
+    "E_co01": 7.386
+   },
+   "enter": "fade",
+   "lines": [
+    "co01"
+   ],
+   "snd": [
+    [
+     "ui",
+     3.29
+    ],
+    [
+     "tick",
+     0.5
+    ],
+    [
+     "tick",
+     5.95
+    ],
+    [
+     "tick",
+     2.2
+    ]
+   ]
+  },
+  {
+   "name": "million",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_goal",
+      "at": 0,
+      "hitAt": [
+       "m",
+       -0.15
+      ],
+      "pre0": "One day later",
+      "top": "Playing at the same moment",
+      "to": 1000000,
+      "plus": "+",
+      "dur": 1.2,
+      "sub": "24 September 2020"
+     }
+    ],
+    "seed": 2,
+    "flat": true
+   },
+   "start": 8.306,
+   "dur": 5.71,
+   "cues": {
+    "m": 1.09,
+    "L_co02": -0.0,
+    "E_co02": 4.69
+   },
+   "enter": "cut",
+   "lines": [
+    "co02"
+   ],
+   "snd": [
+    [
+     "ui",
+     8.306
+    ],
+    [
+     "roll",
+     8.706,
+     9.906
+    ],
+    [
+     "land",
+     9.906
+    ],
+    [
+     "whoosh1",
+     8.346
+    ],
+    [
+     "thud",
+     9.246
+    ],
+    [
+     "shimmer",
+     9.346
+    ]
+   ]
+  },
+  {
+   "name": "cost",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_hud",
+      "at": 0,
+      "b": 0.6,
+      "sb": {
+       "l": {
+        "name": "Built in",
+        "v": "2 years",
+        "at": [
+         "two",
+         -0.2
+        ]
+       },
+       "r": {
+        "name": "Budget",
+        "v": "Under $2M",
+        "at": [
+         "less",
+         -0.1
+        ]
+       },
+       "clock": {
+        "text": "2015"
+       },
+       "vs": 56
+      },
+      "big": {
+       "at": [
+        "less",
+        -0.2
+       ],
+       "text": "Under $2M",
+       "top": "What it cost to make",
+       "s": 200
+      },
+      "bgv": "e3_00270",
+      "bg": "video"
+     }
+    ],
+    "seed": 3,
+    "flat": true
+   },
+   "start": 14.016,
+   "dur": 4.88,
+   "cues": {
+    "two": 0.94,
+    "less": 2.14,
+    "L_co03": -0.0,
+    "E_co03": 3.96
+   },
+   "enter": "cut",
+   "lines": [
+    "co03"
+   ],
+   "snd": [
+    [
+     "ui",
+     14.016
+    ],
+    [
+     "tick",
+     14.756
+    ],
+    [
+     "tick",
+     16.056
+    ],
+    [
+     "tick",
+     15.956
+    ]
+   ]
+  },
+  {
+   "name": "pitch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_board",
+      "at": 0,
+      "top": "The pitch",
+      "l": {
+       "name": "To publishers",
+       "col": "Answer",
+       "rows": [
+        {
+         "name": "The first game, 2008",
+         "v": "No",
+         "at": [
+          "twice",
+          -1.0
+         ]
+        },
+        {
+         "name": "The sequel, 2011",
+         "v": "No",
+         "at": [
+          "twice",
+          -0.2
+         ]
+        }
+       ]
+      },
+      "foot": "Nobody wanted it",
+      "footAt": [
+       "no",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 4,
+    "flat": true
+   },
+   "start": 18.896,
+   "dur": 5.15,
+   "cues": {
+    "twice": 2.2,
+    "no": 3.13,
+    "L_co04": 0.0,
+    "E_co04": 4.13
+   },
+   "enter": "cut",
+   "lines": [
+    "co04"
+   ],
+   "snd": [
+    [
+     "ui",
+     18.896
+    ],
+    [
+     "tick",
+     20.096
+    ],
+    [
+     "tick",
+     20.896
+    ]
+   ]
+  },
+  {
+   "name": "first",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ps3",
+      "at": 0,
+      "credit": "",
+      "label": "The first version, 2008",
+      "sub": "It sold poorly",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": [
+       "other",
+       -0.3
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "rl_board",
+      "at": [
+       "other",
+       -0.25
+      ],
+      "top": "Back to contract work",
+      "l": {
+       "name": "The studio",
+       "col": "Working on",
+       "rows": [
+        {
+         "name": "Its own game",
+         "v": "Shelved",
+         "at": [
+          "other",
+          -0.1
+         ]
+        },
+        {
+         "name": "Other people\u2019s games",
+         "v": "Full time",
+         "at": [
+          "other",
+          0.4
+         ],
+         "hot": true
+        }
+       ]
+      }
+     }
+    ],
+    "seed": 5,
+    "flat": true
+   },
+   "start": 24.046,
+   "dur": 5.88,
+   "cues": {
+    "other": 3.66,
+    "L_co05": 0.0,
+    "E_co05": 4.96
+   },
+   "enter": "cut",
+   "lines": [
+    "co05"
+   ],
+   "snd": [
+    [
+     "paper",
+     24.046
+    ],
+    [
+     "ui",
+     27.456
+    ],
+    [
+     "tick",
+     27.606
+    ],
+    [
+     "tick",
+     28.106
+    ]
+   ]
+  },
+  {
+   "name": "fifty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_crowd",
+      "at": 0,
+      "top": "The sequel",
+      "to": 50000000,
+      "div": 1000000.0,
+      "unit": "M",
+      "plus": "+",
+      "per": 250000,
+      "n": 200,
+      "cols": 40,
+      "runAt": [
+       "m",
+       -0.3
+      ],
+      "dur": 1.6,
+      "sub": "players",
+      "subAt": [
+       "m",
+       1.3
+      ],
+      "note": "One seat, 250,000 players",
+      "out": [
+       "es",
+       -0.25
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "rlcs2",
+      "at": [
+       "es",
+       -0.3
+      ],
+      "credit": "",
+      "label": "An esport",
+      "sub": "with millions of dollars in prizes",
+      "labAt": [
+       "es",
+       0
+      ],
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "zvid",
+      "vsrc": "lyon2",
+      "ss": 27.5,
+      "at": [
+       "es",
+       -0.3
+      ],
+      "out": [
+       "v_pz",
+       -0.3
+      ],
+      "src": "lyon2_00275",
+      "credit": ""
+     }
+    ],
+    "seed": 6,
+    "flat": true
+   },
+   "start": 29.926,
+   "dur": 7.11,
+   "cues": {
+    "m": 0.93,
+    "es": 3.39,
+    "v_pz": 4.21,
+    "L_co05b": -0.0,
+    "E_co05b": 6.19
+   },
+   "enter": "cut",
+   "lines": [
+    "co05b"
+   ],
+   "snd": [
+    [
+     "ui",
+     29.926
+    ],
+    [
+     "roll",
+     30.556,
+     32.156
+    ],
+    [
+     "land",
+     32.156
+    ],
+    [
+     "paper",
+     32.816
+    ]
+   ]
+  },
+  {
+   "name": "name",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_jumbo",
+      "at": 0,
+      "lines": [
+       {
+        "text": "Its original title",
+        "s": 54,
+        "at": 0.3,
+        "it": false,
+        "c": "#cfdcff"
+       },
+       {
+        "text": "\u201cThe worst game name\nof all time\u201d",
+        "s": 104,
+        "type": 2.0,
+        "at": [
+         "w",
+         -0.2
+        ]
+       }
+      ],
+      "sub": "One of its own designers, 2016",
+      "subAt": [
+       "w",
+       2.3
+      ]
+     }
+    ],
+    "seed": 7,
+    "flat": true
+   },
+   "start": 37.036,
+   "dur": 6.47,
+   "cues": {
+    "w": 2.78,
+    "L_co06": 0.0,
+    "E_co06": 5.15
+   },
+   "enter": "cut",
+   "lines": [
+    "co06"
+   ],
+   "snd": [
+    [
+     "ui",
+     37.036
+    ],
+    [
+     "tick",
+     37.336
+    ],
+    [
+     "type",
+     39.616,
+     2.0,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "title",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "f2p",
+      "ss": 68.2,
+      "at": 0,
+      "label": "The entire story",
+      "labAt": [
+       "story",
+       -0.1
+      ],
+      "src": "f2p_00682",
+      "credit": ""
+     }
+    ],
+    "seed": 8,
+    "flat": true
+   },
+   "start": 43.506,
+   "dur": 4.55,
+   "cues": {
+    "story": 1.15,
+    "L_co07": 0.4,
+    "E_co07": 3.23
+   },
+   "enter": "fade",
+   "lines": [
+    "co07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "dream",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c64",
+      "at": 0,
+      "credit": "",
+      "zoom": [
+       1.0,
+       1.08
+      ],
+      "b": 0.9,
+      "vig": 0.4
+     }
+    ],
+    "seed": 9,
+    "flat": true
+   },
+   "start": 48.056,
+   "dur": 5.922,
+   "cues": {
+    "man": 0.75,
+    "imp": 3.3,
+    "L_co08": 0.0,
+    "E_co08": 4.602
+   },
+   "enter": "cut",
+   "lines": [
+    "co08"
+   ],
+   "snd": [
+    [
+     "paper",
+     48.056
+    ]
+   ]
+  },
+  {
+   "name": "part1",
+   "comp": "rl_chapter",
+   "props": {
+    "n": 1,
+    "title": "The Mod",
+    "q": "Who adds cars to a shooter?"
+   },
+   "start": 53.978,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "char",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "charlotte",
+      "at": 0,
+      "credit": "",
+      "label": "Charlotte, North Carolina",
+      "sub": "Where the founder of Psyonix grew up",
+      "out": [
+       "y",
+       -0.5
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "rl_term",
+      "at": [
+       "y",
+       -0.45
+      ],
+      "badge": "HOME COMPUTER \u00b7 1983",
+      "lines": [
+       {
+        "text": "YOU ARE STANDING IN A FOREST.",
+        "at": [
+         "y",
+         -0.1
+        ]
+       },
+       {
+        "text": "> EDIT THE DIALOGUE",
+        "at": [
+         "ch",
+         -0.3
+        ],
+        "type": 1.1
+       },
+       {
+        "text": "YOU ARE STANDING IN MY FOREST NOW.",
+        "at": [
+         "ta",
+         0.3
+        ],
+        "c": "#ffe680"
+       }
+      ],
+      "cap": "1983 \u00b7 age eight \u00b7 illustration",
+      "capAt": [
+       "y",
+       0.4
+      ]
+     }
+    ],
+    "seed": 10,
+    "flat": true
+   },
+   "start": 61.378,
+   "dur": 10.97,
+   "cues": {
+    "y": 4.66,
+    "ch": 7.5,
+    "ta": 8.78,
+    "L_p1_01": 0.4,
+    "E_p1_01": 9.95
+   },
+   "enter": "fade",
+   "lines": [
+    "p1_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.378
+    ],
+    [
+     "ui",
+     65.588
+    ],
+    [
+     "tick",
+     65.938
+    ],
+    [
+     "type",
+     68.578,
+     1.1,
+     12
+    ],
+    [
+     "tick",
+     70.458
+    ]
+   ]
+  },
+  {
+   "name": "nine5",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_pass",
+      "at": 0,
+      "top": "Before the games",
+      "items": [
+       {
+        "top": "1983",
+        "label": "First code",
+        "icon": "pc",
+        "at": 0
+       },
+       {
+        "top": "1995",
+        "label": "Leaves college",
+        "icon": "flag",
+        "at": [
+         "y",
+         -0.1
+        ]
+       },
+       {
+        "top": "1995",
+        "label": "A web hosting\ncompany",
+        "icon": "pc",
+        "at": [
+         "web",
+         -0.2
+        ]
+       },
+       {
+        "top": "Later",
+        "label": "Internet\nsoftware",
+        "icon": "pc",
+        "at": [
+         "sec",
+         -0.1
+        ]
+       },
+       {
+        "top": "2000",
+        "label": "",
+        "icon": "ball",
+        "at": 99
+       }
+      ]
+     }
+    ],
+    "seed": 11,
+    "flat": true
+   },
+   "start": 72.348,
+   "dur": 8.245,
+   "cues": {
+    "y": 0.18,
+    "web": 3.02,
+    "sec": 4.86,
+    "L_p1_02": 0.0,
+    "E_p1_02": 7.325
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.348
+    ],
+    [
+     "tick",
+     72.348
+    ],
+    [
+     "tick",
+     72.428
+    ],
+    [
+     "tick",
+     75.168
+    ],
+    [
+     "tick",
+     77.108
+    ],
+    [
+     "tick",
+     171.348
+    ]
+   ]
+  },
+  {
+   "name": "sat",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "satbeach",
+      "at": 0,
+      "credit": "",
+      "label": "Satellite Beach, Florida",
+      "sub": "Where he ran both companies",
+      "out": [
+       "spare",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "rl_menu",
+      "at": [
+       "spare",
+       -0.25
+      ],
+      "top": "In his spare time",
+      "items": [
+       {
+        "label": "Modify a video game",
+        "at": [
+         "spare",
+         0.5
+        ]
+       },
+       {
+        "label": "Add vehicles",
+        "at": [
+         "veh",
+         -0.2
+        ],
+        "selAt": [
+         "veh",
+         0.2
+        ]
+       },
+       {
+        "label": "Day job: the internet",
+        "v": "Fierce competition",
+        "vc": "#ff4055",
+        "at": [
+         "bet",
+         -0.1
+        ],
+        "s": 46
+       }
+      ]
+     }
+    ],
+    "seed": 12,
+    "flat": true
+   },
+   "start": 80.593,
+   "dur": 13.03,
+   "cues": {
+    "spare": 2.73,
+    "veh": 6.04,
+    "bet": 8.03,
+    "f": 11.32,
+    "L_p1_03": 0.0,
+    "E_p1_03": 7.3,
+    "L_p1_03b": 7.7,
+    "E_p1_03b": 12.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_03",
+    "p1_03b"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.593
+    ],
+    [
+     "ui",
+     83.073
+    ],
+    [
+     "tick",
+     83.823
+    ],
+    [
+     "tick",
+     86.433
+    ],
+    [
+     "pop",
+     86.833
+    ],
+    [
+     "tick",
+     88.523
+    ]
+   ]
+  },
+  {
+   "name": "psy",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_jumbo",
+      "at": 0,
+      "lines": [
+       {
+        "text": "2000",
+        "s": 100,
+        "at": [
+         "y",
+         -0.2
+        ]
+       },
+       {
+        "text": "Psyonix",
+        "s": 200,
+        "type": 0.9,
+        "at": [
+         "n",
+         -0.2
+        ],
+        "c": "#ffd23c"
+       },
+       {
+        "text": "from \u201cpsionics\u201d: the powers of the human mind",
+        "s": 46,
+        "at": [
+         "psi",
+         -0.2
+        ],
+        "it": false,
+        "c": "#cfdcff"
+       }
+      ],
+      "sub": "A game studio, started by a web team",
+      "subAt": [
+       "n",
+       1.2
+      ]
+     }
+    ],
+    "seed": 13,
+    "flat": true
+   },
+   "start": 93.623,
+   "dur": 12.18,
+   "cues": {
+    "y": 0.46,
+    "n": 4.65,
+    "psi": 7.13,
+    "L_p1_04": 0.0,
+    "E_p1_04": 5.78,
+    "L_p1_04b": 6.18,
+    "E_p1_04b": 11.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_04",
+    "p1_04b"
+   ],
+   "snd": [
+    [
+     "ui",
+     93.623
+    ],
+    [
+     "tick",
+     93.883
+    ],
+    [
+     "type",
+     98.073,
+     0.9,
+     12
+    ],
+    [
+     "tick",
+     100.553
+    ]
+   ]
+  },
+  {
+   "name": "early",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_menu",
+      "at": 0,
+      "top": "The first projects",
+      "car": "orange",
+      "items": [
+       {
+        "label": "Proteus",
+        "v": "Car combat",
+        "at": [
+         "p",
+         -0.3
+        ],
+        "strikeAt": [
+         "ab",
+         -0.1
+        ]
+       },
+       {
+        "label": "Vampire Hunter",
+        "v": "Action",
+        "at": [
+         "v",
+         -0.6
+        ],
+        "strikeAt": [
+         "sh",
+         -0.1
+        ]
+       }
+      ],
+      "foot": "Both cancelled",
+      "footAt": [
+       "sh",
+       0.5
+      ]
+     }
+    ],
+    "seed": 14,
+    "flat": true
+   },
+   "start": 105.803,
+   "dur": 12.16,
+   "cues": {
+    "p": 2.42,
+    "ab": 3.8,
+    "v": 6.74,
+    "sh": 10.31,
+    "L_p1_05": -0.0,
+    "E_p1_05": 4.49,
+    "L_p1_06": 4.89,
+    "E_p1_06": 11.14
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_05",
+    "p1_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     105.803
+    ],
+    [
+     "tick",
+     107.923
+    ],
+    [
+     "sub",
+     109.503
+    ],
+    [
+     "tick",
+     111.943
+    ],
+    [
+     "sub",
+     116.013
+    ]
+   ]
+  },
+  {
+   "name": "mod",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_shoot",
+      "at": 0,
+      "feed": [
+       {
+        "text": "Unreal Tournament 2003",
+        "at": [
+         "ut",
+         -0.1
+        ]
+       },
+       {
+        "text": "> add vehicles",
+        "at": [
+         "veh",
+         -0.2
+        ],
+        "c": "#7dff7d",
+        "type": 0.7
+       },
+       {
+        "text": "A few weeks of work",
+        "at": [
+         "weeks",
+         -0.2
+        ]
+       }
+      ],
+      "carAt": [
+       "veh",
+       0.3
+      ],
+      "label": "VehicleMOD",
+      "sub": "The experiment that replaced the vampire game",
+      "labelAt": [
+       "weeks",
+       0.8
+      ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "ut2004",
+      "ss": 219.5,
+      "at": [
+       "v_w",
+       -0.3
+      ],
+      "label": "The experiment",
+      "sub": "Vehicles in Unreal Tournament",
+      "frame": "pc",
+      "w": 1040,
+      "h": 780,
+      "src": "ut2004_02195",
+      "credit": ""
+     }
+    ],
+    "seed": 15,
+    "flat": true
+   },
+   "start": 117.963,
+   "dur": 14.57,
+   "cues": {
+    "veh": 3.07,
+    "ut": 4.93,
+    "weeks": 10.05,
+    "v_w": 9.72,
+    "L_p1_07": -0.0,
+    "E_p1_07": 7.0,
+    "L_p1_07b": 7.4,
+    "E_p1_07b": 13.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_07",
+    "p1_07b"
+   ],
+   "snd": [
+    [
+     "ui",
+     117.963
+    ],
+    [
+     "tick",
+     122.793
+    ],
+    [
+     "type",
+     120.833,
+     0.7,
+     12
+    ],
+    [
+     "tick",
+     127.813
+    ],
+    [
+     "whoosh1",
+     121.333
+    ]
+   ]
+  },
+  {
+   "name": "call",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "epic_03",
+      "at": 0,
+      "credit": "",
+      "label": "Epic Games",
+      "sub": "North Carolina \u00b7 photographed January 2003",
+      "out": [
+       "ph",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "rein",
+      "at": [
+       "ph",
+       -0.3
+      ],
+      "credit": "",
+      "label": "Mark Rein",
+      "sub": "Epic Games, who made the call \u00b7 photo from 2010",
+      "labAt": [
+       "ph",
+       -0.1
+      ],
+      "pos": "50% 30%",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 16,
+    "flat": true
+   },
+   "start": 132.533,
+   "dur": 8.33,
+   "cues": {
+    "dec": 0.16,
+    "ph": 5.04,
+    "L_p1_08": -0.0,
+    "E_p1_08": 7.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     132.533
+    ],
+    [
+     "paper",
+     137.073
+    ]
+   ]
+  },
+  {
+   "name": "told",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_shoot",
+      "at": 0,
+      "carAt": 0,
+      "stop": 200,
+      "feed": [
+       {
+        "text": "[Epic] How is the vampire game going?",
+        "at": 0.15,
+        "c": "#ffb060"
+       },
+       {
+        "text": "[Psyonix] Let us show you the vehicles instead.",
+        "at": [
+         "veh",
+         -0.6
+        ],
+        "c": "#7dff7d",
+        "type": 1.2
+       }
+      ],
+      "ly": 9999
+     }
+    ],
+    "seed": 17,
+    "flat": true
+   },
+   "start": 140.863,
+   "dur": 3.43,
+   "cues": {
+    "veh": 1.04,
+    "L_p1_09": 0.0,
+    "E_p1_09": 2.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     140.863
+    ],
+    [
+     "tick",
+     141.013
+    ],
+    [
+     "type",
+     141.303,
+     1.2,
+     12
+    ],
+    [
+     "whoosh1",
+     140.863
+    ]
+   ]
+  },
+  {
+   "name": "gdc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_pass",
+      "at": 0,
+      "top": "Epic wants to see more",
+      "items": [
+       {
+        "top": "December 2002",
+        "label": "The phone call",
+        "icon": "phone",
+        "at": 0
+       },
+       {
+        "top": "March 2003",
+        "label": "A demo at the Game\nDevelopers Conference",
+        "icon": "pc",
+        "at": [
+         "demo",
+         -0.1
+        ],
+        "ls": 28
+       },
+       {
+        "top": "Next",
+        "label": "How fast can\nit move?",
+        "icon": "boost",
+        "at": [
+         "then",
+         0.2
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "sjcc",
+      "at": [
+       "demo",
+       -0.3
+      ],
+      "credit": "",
+      "label": "San Jose Convention Center",
+      "sub": "Where the conference was held in 2003",
+      "out": [
+       "then",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 18,
+    "flat": true
+   },
+   "start": 144.293,
+   "dur": 8.425,
+   "cues": {
+    "demo": 0.85,
+    "then": 4.65,
+    "L_p1_10": 0.0,
+    "E_p1_10": 7.505
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     144.293
+    ],
+    [
+     "tick",
+     144.293
+    ],
+    [
+     "tick",
+     145.043
+    ],
+    [
+     "tick",
+     149.143
+    ],
+    [
+     "paper",
+     144.643
+    ]
+   ]
+  },
+  {
+   "name": "crunch",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_kick",
+      "at": 0,
+      "top": "Three weeks of crunch",
+      "n": 2,
+      "solo": true,
+      "items": [
+       {
+        "label": "Week 1",
+        "s": 200,
+        "at": [
+         "three",
+         -0.2
+        ]
+       },
+       {
+        "label": "Week 2",
+        "s": 200,
+        "at": [
+         "three",
+         0.5
+        ]
+       },
+       {
+        "label": "Week 3",
+        "s": 200,
+        "at": [
+         "cr",
+         0.3
+        ]
+       },
+       {
+        "label": "Signed",
+        "s": 240,
+        "at": [
+         "sig",
+         -0.1
+        ],
+        "glow": "#ff8a1c",
+        "sub": "by Epic, on the spot"
+       }
+      ],
+      "goAt": [
+       "sig",
+       -0.1
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "epic_03",
+      "at": [
+       "sh",
+       -0.3
+      ],
+      "credit": "",
+      "label": "Epic Games",
+      "sub": "North Carolina, January 2003",
+      "out": [
+       "sig",
+       -0.35
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 19,
+    "flat": true
+   },
+   "start": 152.718,
+   "dur": 9.01,
+   "cues": {
+    "three": 1.27,
+    "cr": 2.17,
+    "sh": 3.43,
+    "sig": 6.01,
+    "L_p1_11": 0.0,
+    "E_p1_11": 7.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     152.718
+    ],
+    [
+     "tick",
+     153.788
+    ],
+    [
+     "tick",
+     154.488
+    ],
+    [
+     "tick",
+     155.188
+    ],
+    [
+     "tick",
+     158.628
+    ],
+    [
+     "whoosh1",
+     158.628
+    ],
+    [
+     "thud",
+     159.428
+    ],
+    [
+     "paper",
+     155.648
+    ]
+   ]
+  },
+  {
+   "name": "ons",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "ut2004",
+      "ss": 240,
+      "at": 0,
+      "label": "Onslaught",
+      "sub": "Unreal Tournament 2004",
+      "frame": "pc",
+      "w": 1040,
+      "h": 780,
+      "labAt": [
+       "v_o",
+       -0.2
+      ],
+      "src": "ut2004_02400",
+      "credit": ""
+     }
+    ],
+    "seed": 20,
+    "flat": true
+   },
+   "start": 161.728,
+   "dur": 5.968,
+   "cues": {
+    "o": 0.92,
+    "off": 2.04,
+    "v_o": 0.92,
+    "L_p1_12": 0.0,
+    "E_p1_12": 4.948
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_12"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ral",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "raleigh",
+      "at": 0,
+      "credit": "",
+      "label": "Raleigh, North Carolina",
+      "sub": "2003 \u00b7 Epic paid for the move",
+      "labAt": [
+       "r",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 21,
+    "flat": true
+   },
+   "start": 167.696,
+   "dur": 5.87,
+   "cues": {
+    "r": 1.4,
+    "paid": 3.49,
+    "L_p1_13": -0.0,
+    "E_p1_13": 4.95
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     167.696
+    ]
+   ]
+  },
+  {
+   "name": "drive",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "ut2004hd",
+      "ss": 2,
+      "at": 0,
+      "label": "Psyonix",
+      "sub": "Now a company that made things drive",
+      "labAt": [
+       "v_d",
+       -0.2
+      ],
+      "src": "ut2004hd_00020",
+      "credit": ""
+     }
+    ],
+    "seed": 22,
+    "flat": true
+   },
+   "start": 173.566,
+   "dur": 6.467,
+   "cues": {
+    "gave": 0.15,
+    "now": 2.6,
+    "v_d": 1.72,
+    "L_p1_14": 0.0,
+    "E_p1_14": 5.147
+   },
+   "enter": "cut",
+   "lines": [
+    "p1_14"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "co01",
+   "start": 0.8,
+   "dur": 6.586,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co01.wav",
+   "text": "On the 23rd of September 2020, a five-year-old game about cars hitting a ball became free to play."
+  },
+  {
+   "id": "co02",
+   "start": 8.306,
+   "dur": 4.69,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co02.wav",
+   "text": "One day later, more than one million people were playing it at the same moment."
+  },
+  {
+   "id": "co03",
+   "start": 14.016,
+   "dur": 3.96,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co03.wav",
+   "text": "It had been built in two years, for less than two million dollars."
+  },
+  {
+   "id": "co04",
+   "start": 18.896,
+   "dur": 4.13,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co04.wav",
+   "text": "Its makers had pitched the idea to publishers twice. Nobody wanted it."
+  },
+  {
+   "id": "co05",
+   "start": 24.046,
+   "dur": 4.96,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co05.wav",
+   "text": "The first version sold so poorly that the studio went back to working on other people's games."
+  },
+  {
+   "id": "co05b",
+   "start": 29.926,
+   "dur": 6.19,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co05b.wav",
+   "text": "It went on to reach more than fifty million players, and became an esport with millions of dollars in prizes."
+  },
+  {
+   "id": "co06",
+   "start": 37.036,
+   "dur": 5.15,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co06.wav",
+   "text": "And one of its own designers called its original title \"the worst game name of all time\"."
+  },
+  {
+   "id": "co07",
+   "start": 43.906,
+   "dur": 2.83,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co07.wav",
+   "text": "This is the entire story of Rocket League."
+  },
+  {
+   "id": "co08",
+   "start": 48.056,
+   "dur": 4.602,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/co08.wav",
+   "text": "And it starts with a man who thought that making games for a living was an impossible dream."
+  },
+  {
+   "id": "p1_01",
+   "start": 61.778,
+   "dur": 9.55,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_01.wav",
+   "text": "Dave Hagewood grew up in Charlotte, North Carolina. He started programming in 1983, at the age of eight, by changing the dialogue in a text adventure."
+  },
+  {
+   "id": "p1_02",
+   "start": 72.348,
+   "dur": 7.325,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_02.wav",
+   "text": "In 1995 he dropped out of college to start a web hosting company, and then a second firm that built internet software."
+  },
+  {
+   "id": "p1_03",
+   "start": 80.593,
+   "dur": 7.3,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_03.wav",
+   "text": "He ran them from Satellite Beach, Florida. In his spare time he modified video games, and he usually added vehicles."
+  },
+  {
+   "id": "p1_03b",
+   "start": 88.293,
+   "dur": 4.41,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_03b.wav",
+   "text": "He had bet heavily on the internet business, and the competition was fierce."
+  },
+  {
+   "id": "p1_04",
+   "start": 93.623,
+   "dur": 5.78,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_04.wav",
+   "text": "In 2000 he and his web team set up a game studio. He named it Psyonix."
+  },
+  {
+   "id": "p1_04b",
+   "start": 99.803,
+   "dur": 4.98,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_04b.wav",
+   "text": "The name came from psionics, and his fascination with the powers of the human mind."
+  },
+  {
+   "id": "p1_05",
+   "start": 105.803,
+   "dur": 4.49,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_05.wav",
+   "text": "The first game was a car combat game called Proteus. It was abandoned."
+  },
+  {
+   "id": "p1_06",
+   "start": 110.693,
+   "dur": 6.25,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_06.wav",
+   "text": "The second was an action game about a vampire hunter. It grew too big for its budget, and it was shelved too."
+  },
+  {
+   "id": "p1_07",
+   "start": 117.963,
+   "dur": 7.0,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_07.wav",
+   "text": "Between pitches, the team tried something small. They added vehicles to a shooter called Unreal Tournament 2003."
+  },
+  {
+   "id": "p1_07b",
+   "start": 125.363,
+   "dur": 6.15,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_07b.wav",
+   "text": "Hagewood felt the game was missing them. After a few weeks, the experiment looked better than the vampire game did."
+  },
+  {
+   "id": "p1_08",
+   "start": 132.533,
+   "dur": 7.41,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_08.wav",
+   "text": "In December 2002, an executive at Epic Games, the company behind Unreal, phoned to ask how the vampire game was going."
+  },
+  {
+   "id": "p1_09",
+   "start": 140.863,
+   "dur": 2.41,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_09.wav",
+   "text": "Hagewood told him about the vehicles instead."
+  },
+  {
+   "id": "p1_10",
+   "start": 144.293,
+   "dur": 7.505,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_10.wav",
+   "text": "Epic asked for a demo at the Game Developers Conference in March 2003. Then it asked how fast the project could move."
+  },
+  {
+   "id": "p1_11",
+   "start": 152.718,
+   "dur": 7.99,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_11.wav",
+   "text": "Psyonix worked through three weeks of crunch. Hagewood showed the result at Epic's offices, and Epic signed the studio on the spot."
+  },
+  {
+   "id": "p1_12",
+   "start": 161.728,
+   "dur": 4.948,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_12.wav",
+   "text": "The mod became Onslaught, an official mode in Unreal Tournament 2004."
+  },
+  {
+   "id": "p1_13",
+   "start": 167.696,
+   "dur": 4.95,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_13.wav",
+   "text": "Hagewood moved the studio to Raleigh to be near Epic. Epic paid for the move."
+  },
+  {
+   "id": "p1_14",
+   "start": 173.566,
+   "dur": 5.147,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p1_14.wav",
+   "text": "He gave up web hosting. Psyonix was now a company that made things drive."
+  }
+ ],
+ "t0": 0.0
+}

@@ -1,0 +1,189 @@
+# The Entire Story of Clash of Clans: script
+
+- `co01` On the 1st of February 2015, during the Super Bowl, a mobile game bought sixty seconds of the most expensive television on Earth.  _(S2 S1)_
+- `co02` The slot cost about 9 million dollars. The actor in it was Liam Neeson.  _(S2 S1)_
+- `co03` The game was free. It had no console, no box, and no sequel.  _(S1)_
+- `co04` That year, the company behind it took in 2.3 billion dollars, with just three games.  _(S14)_
+- `co05` Three years earlier, it had been a small company in Finland that had just thrown its only game away.  _(S2)_
+- `co06` What they built next took about six months.  _(S1)_
+- `co07` Fourteen years later, people still open it every day, to check on a village.  _(S9 S10)_
+- `co08` This is the entire story of Clash of Clans.  _()_
+- `co09` And it starts in a room with six second-hand desks.  _(S3)_
+- `p1_01` Helsinki, the year 2000. Ilkka Paananen becomes chief executive of a small mobile games studio called Sumea.  _(S2)_
+- `p1_02` One of its founders is a designer named Mikko Kodisoja.  _(S2)_
+- `p1_03` In 2004, an American company, Digital Chocolate, buys the studio. The two of them stay on.  _(S2)_
+- `p1_04` In 2010, Kodisoja leaves. Paananen follows soon after.  _(S2)_
+- `p1_05` On the 14th of May 2010, with four other founders, they register a new company. They call it Supercell.  _(S2)_
+- `p1_06` The first office is in Niittykumpu, a district of Espoo, just outside Helsinki.  _(S2 S3)_
+- `p1_07` By the company's own account, it was one room of 30 square metres, with six desks from a recycling centre, and a coffee maker.  _(S3)_
+- `p1_08` As more people arrived, the chief executive moved his desk into the hallway. His desk was a cardboard box.  _(S3)_
+- `p1_09` The money was small. The two of them put in 250,000 euros. A Finnish state agency lent 400,000 more.  _(S2)_
+- `p1_09b` That October, outside investors added a seed round of 750,000 euros.  _(S2)_
+- `p1_10` The idea was big. Small teams, which they called cells, would each make a game, and decide for themselves what to do with it.  _(S2)_
+- `p1_10b` Paananen has said his goal is to be the least powerful chief executive in the world.  _(S4)_
+- `p1_11` Their first game was called Gunshine. It ran in a web browser, and on Facebook.  _(S2)_
+- `p1_11b` It was an online role-playing game with guns, and the plan was for it to work on every device.  _(S2 S4)_
+- `p1_12` In May 2011, the investor Accel Partners put 8 million euros into the company.  _(S2)_
+- `p1_13` Six months later, in November 2011, Supercell gave up on Gunshine.  _(S2)_
+- `p1_14` The players were not staying. And the world was moving to a new kind of screen.  _(S2 S4)_
+- `p1_15` So the company made a decision. From now on, it would build for the iPad first.  _(S2)_
+- `p1_16` It had one more habit. When a game was killed, the team that made it was given champagne.  _(S2 S4)_
+- `p1_17` In the next year, they would open quite a few bottles.  _(S2)_
+- `p2_01` One of the things Supercell threw away was a Facebook game with the code name Magic.  _(S5)_
+- `p2_02` The team behind it stayed together. And they kept the name for what came next.  _(S5)_
+- `p2_03` The new Magic was a strategy game, made to be played with a finger.  _(S5 S1)_
+- `p2_04` You get a village. You dig for gold, and you pump a purple liquid called elixir.  _(S1)_
+- `p2_05` You spend them on walls, cannons, and an army.  _(S1)_
+- `p2_06` Then you send that army to raid somebody else's village, and take what they have.  _(S1)_
+- `p2_07` While you are away, somebody else is doing the same to you.  _(S1)_
+- `p2_07b` Win a raid, and you take trophies as well as loot. Lose a defence, and you give some back.  _(S1)_
+- `p2_08` Everything takes time. A building can take minutes, then hours, then days.  _(S1)_
+- `p2_09` And there is a third currency, green gems, that makes the waiting disappear. Gems cost real money.  _(S1)_
+- `p2_09b` Nothing in the game has to be bought. But almost everything can be hurried.  _(S1)_
+- `p2_09c` And players could band together, in groups called clans, to chat and to send each other troops.  _(S1 S11)_
+- `p2_10` According to one of its developers, the game took about six months to make.  _(S1)_
+- `p2_11` Other teams at Supercell were not so lucky. In 2012, a game called Pets versus Orcs was pulled after a little over a month.  _(S2)_
+- `p2_12` Another, Battle Buddies, was cancelled that same year. It was not making money.  _(S2)_
+- `p2_13` In June 2012, a farming game called Hay Day reached the App Store. It worked.  _(S2)_
+- `p2_14` And on the 2nd of August 2012, Magic was released for iPhone and iPad, under its real name.  _(S1)_
+- `p2_15` Clash of Clans.  _(S1)_
+- `p2_15b` Within a week, sites like 148Apps and Gamezebo had reviewed it.  _(S1)_
+- `p2_16` At launch, a village could grow as far as Town Hall level 8.  _(S13)_
+- `p2_17` From December 2012 until May 2013, it stayed among the five most downloaded apps on the App Store.  _(S1)_
+- `p2_18` On the 30th of November 2012, the Gunshine servers were switched off. Nobody at Supercell needed them any more.  _(S2)_
+- `p3_01` In April 2013, Paananen gave an interview to Forbes, and shared a number.  _(S6)_
+- `p3_02` Supercell had two games. Together they were making 2.4 million dollars. Every day.  _(S6)_
+- `p3_03` About eight and a half million people were playing them daily.  _(S6)_
+- `p3_04` Most of them never paid anything. The game did not need them to.  _(S1)_
+- `p3_05` A small share of players bought gems, to skip the timers, and that was enough.  _(S1)_
+- `p3_06` That spring, Supercell sold about a sixth of its shares for 100 million euros.  _(S2)_
+- `p3_07` The year before, its revenue had been 101 million dollars.  _(S7)_
+- `p3_08` In 2013, it was 892 million.  _(S7)_
+- `p3_09` More than half of that, 464 million dollars, was profit before tax.  _(S7)_
+- `p3_09b` It paid 345 million dollars in tax that year.  _(S7)_
+- `p3_10` Then, in October 2013, two Japanese companies arrived. SoftBank, and the game maker GungHo.  _(S8)_
+- `p3_11` Together they bought 51 percent of Supercell, for 1.53 billion dollars.  _(S8)_
+- `p3_12` That valued a company three years old, with two games, at 3 billion dollars.  _(S8)_
+- `p3_13` The same month, on the 7th of October 2013, Clash of Clans finally arrived on Android.  _(S1)_
+- `p3_13b` For fourteen months, it had made its fortune on Apple devices alone.  _(S1)_
+- `p3_14` According to the analysts at App Annie, it was the most profitable mobile game in the world in 2013. And again in 2014.  _(S2)_
+- `p3_15` But the game still had a problem with its own name.  _(S11)_
+- `p3_16` It was called Clash of Clans. And the clans could not clash.  _(S11)_
+- `p4_01` Players could join a clan. They could chat, and donate troops to each other.  _(S1 S11)_
+- `p4_02` But every attack was one player against one village.  _(S11)_
+- `p4_03` On the 9th of April 2014, that changed, with an update called Clan Wars.  _(S11)_
+- `p4_04` Two clans are matched. There is a day to prepare, and a day of battle.  _(S11)_
+- `p4_05` Every member gets two attacks. Every attack can earn up to three stars.  _(S11)_
+- `p4_05b` Three stars means the enemy village has been completely destroyed.  _(S11)_
+- `p4_06` The clan with the most stars wins, and takes the bonus loot.  _(S11)_
+- `p4_06b` Win or lose, your clan mates can watch every attack you make.  _(S11)_
+- `p4_07` The launch was rough. Players complained of long waits and glitches.  _(S11)_
+- `p4_08` But it turned a solo habit into a team sport. Now, forty-nine other people were counting on your attack.  _(S11)_
+- `p4_09` Then came the advert.  _(S1)_
+- `p4_10` Super Bowl forty-nine, February 2015. Sixty seconds, for about 9 million dollars.  _(S2)_
+- `p4_11` Liam Neeson sits in a coffee shop, in a parody of his film Taken, swearing revenge on the player who raided his village.  _(S1)_
+- `p4_12` It became the most viewed Super Bowl advert of that year on YouTube.  _(S1)_
+- `p4_12b` When YouTube asked viewers to vote for their favourite, it came second.  _(S1)_
+- `p4_13` In 2015, Clash of Clans was the top grossing app on both the App Store and Google Play, at about 1.5 million dollars a day.  _(S1)_
+- `p4_14` Supercell's revenue for the year reached 2.3 billion dollars.  _(S14)_
+- `p4_15` In June, SoftBank raised its stake to 73 percent.  _(S2)_
+- `p4_16` Everything was going up. And then the game changed one rule.  _(S12)_
+- `p5_01` To understand it, you need to know about the shield.  _(S12)_
+- `p5_02` When your village is attacked and badly beaten, you get a shield. For hours, nobody else can attack you.  _(S12)_
+- `p5_03` And for years, players had used a trick.  _(S12)_
+- `p5_04` They moved their Town Hall outside the walls, and left it there on purpose.  _(S12)_
+- `p5_05` An attacker would destroy it for easy trophies, and leave. The owner got a free shield, and kept all the gold and elixir.  _(S12)_
+- `p5_06` On the 10th of December 2015, the Town Hall 11 update arrived. It was described as the biggest the game had ever had.  _(S12)_
+- `p5_07` It added a new level, a new hero, and a larger map.  _(S12)_
+- `p5_08` And it ended the trick. Destroying a Town Hall no longer gave its owner a shield.  _(S12)_
+- `p5_09` Players who had farmed in peace for years were suddenly being raided.  _(S12)_
+- `p5_10` The reaction was furious. Finnish media called it the most controversial update in the history of the game.  _(S12)_
+- `p5_11` One week later, on the 17th of December, Supercell patched it, and gave players more protection.  _(S12)_
+- `p5_12` But the rule itself stayed. The Town Hall has been inside the walls ever since.  _(S12)_
+- `p5_13` In March 2016, Supercell released a second game set in the same world. Clash Royale.  _(S2)_
+- `p5_13b` It took the same characters, and put them into three-minute card battles. It launched worldwide on the 2nd of March.  _(S2)_
+- `p5_14` And that June, the company was sold again.  _(S15)_
+- `p5_15` The Chinese giant Tencent led a group that agreed to buy up to 84.3 percent of Supercell, for 8.6 billion dollars.  _(S15)_
+- `p5_16` The whole company was valued at 10.2 billion.  _(S15)_
+- `p5_16b` SoftBank, which had led the 1.53 billion dollar deal three years before, sold everything it held.  _(S15 S8)_
+- `p5_17` Six years earlier, it had been one room and a coffee maker.  _(S3)_
+- `p6_01` By 2017, Clash of Clans was five years old. For a mobile game, that is old.  _(S1)_
+- `p6_02` On the 22nd of May 2017, players found a broken boat on the shore of their village.  _(S1)_
+- `p6_03` Repair it, and it sails to a second village, across the sea. The Builder Base.  _(S1)_
+- `p6_04` It was a game inside the game, with its own buildings, its own troops, and live battles between two players.  _(S1)_
+- `p6_05` In December 2017 came Clan Games, where a whole clan works through tasks together.  _(S9)_
+- `p6_05b` With it came Magic Items, books and potions that can finish a timer at once.  _(S1)_
+- `p6_06` One of its developers said later that he was pretty much the only programmer on it.  _(S9)_
+- `p6_07` In October 2018 came Clan War Leagues, a monthly season of wars.  _(S1)_
+- `p6_08` By then, the game had passed 500 million downloads on Google Play alone.  _(S1)_
+- `p6_09` Then, in April 2019, Supercell changed how the game made money.  _(S16)_
+- `p6_10` It added the Gold Pass. A monthly ticket, at 4 dollars 99, with a long track of rewards.  _(S16)_
+- `p6_11` For years, the business had rested on a small number of people buying gems.  _(S1 S16)_
+- `p6_12` Now it could rest on a large number of people paying a little, every month.  _(S16)_
+- `p6_12b` In its first week, by one estimate, the Gold Pass helped bring in 27 million dollars.  _(S16)_
+- `p6_12c` Sensor Tower estimated more than 71 million dollars for April 2019 as a whole.  _(S16)_
+- `p6_13` That same year, the game held its first World Championship.  _(S17)_
+- `p6_14` The finals were played in Hamburg, in October 2019, for a prize pool of 1 million dollars.  _(S17)_
+- `p6_14b` A team called Nova Esports won, and took home 250,000 dollars.  _(S17)_
+- `p6_15` A village game on a phone had become an esport.  _(S17)_
+- `p7_01` In April 2021, Supercell announced three new games at once, all set in the Clash world.  _(S1 S2)_
+- `p7_02` Clash Quest. Clash Mini. And Clash Heroes.  _(S1)_
+- `p7_03` Remember the champagne.  _(S2)_
+- `p7_04` Clash Quest was cancelled in August 2022.  _(S2)_
+- `p7_05` Clash Mini was cancelled in March 2024.  _(S2)_
+- `p7_06` Clash Heroes was cancelled in June 2024.  _(S2)_
+- `p7_07` None of the three ever reached a full worldwide launch.  _(S2)_
+- `p7_08` Supercell kills games that are good, because they are not great. It has done it more than a dozen times.  _(S2)_
+- `p7_08b` Rush Wars, in 2019, lasted about three months. Everdale, a peaceful building game, was ended in October 2022.  _(S2)_
+- `p7_09` The original was treated differently. It kept getting bigger.  _(S1)_
+- `p7_10` In May 2022, it added the Clan Capital, a huge shared base that a whole clan builds together.  _(S1 S18)_
+- `p7_10b` Supercell called it the biggest feature the game had ever received.  _(S18)_
+- `p7_11` That July, training troops became free. Elixir was now only for building.  _(S1)_
+- `p7_12` In August 2022, the game turned ten.  _(S9)_
+- `p7_12b` Supercell marked it with a tongue-in-cheek retrospective, inventing a far longer history for the game.  _(S9)_
+- `p7_13` In ten years, the smartphone had gone from a novelty to something almost everybody carries. And Clash of Clans had been on it nearly the whole time.  _(S9)_
+- `p7_14` Town Hall 15 arrived that October. Town Hall 16 followed in December 2023.  _(S13)_
+- `p7_15` With it came Hero Equipment, a new system of gear to collect and upgrade.  _(S1)_
+- `p7_15b` That May, the Builder Base had been rebuilt too, with a new way of attacking.  _(S1)_
+- `p7_16` And in October 2023, the game finally left the phone, and came to Windows computers.  _(S1)_
+- `p8_01` In May 2024, a footballer walked into the village.  _(S1)_
+- `p8_02` Erling Haaland, the Manchester City striker, and a Clash player himself, became a character in the game for a month.  _(S1)_
+- `p8_03` It was the first time a real person had been put inside Clash of Clans.  _(S1)_
+- `p8_03b` His character took the place of the Barbarian King, the first hero the game ever had.  _(S1)_
+- `p8_04` In November 2024 came Town Hall 17.  _(S13)_
+- `p8_05` And then, in March 2025, Supercell removed the thing the game had been built on.  _(S1)_
+- `p8_06` Since 2012, training an army had taken time. You attacked, and then you waited.  _(S1)_
+- `p8_07` It had been that way for thirteen years.  _(S1 S21)_
+- `p8_08` With the March 2025 update, training times were gone. So was the wait for heroes to heal.  _(S1)_
+- `p8_08b` Supercell named the update Clash Anytime, and wrote that the wait was over.  _(S21)_
+- `p8_09` A player could now attack, and attack again, for as long as they liked.  _(S1)_
+- `p8_10` The timers on buildings stayed. But the oldest wait in the game was over.  _(S1)_
+- `p8_10b` The Clash characters already had a cartoon. Clash-A-Rama, a web series on YouTube, began in 2016.  _(S1)_
+- `p8_11` On the 20th of May 2025, Netflix announced an animated Clash series.  _(S1)_
+- `p8_12` And in November 2025, Town Hall 18 arrived.  _(S13 S19)_
+- `p8_13` But around the old game, the newer ones kept falling.  _(S2)_
+- `p8_14` Squad Busters, a game that mixed characters from every Supercell world, launched worldwide in May 2024.  _(S2)_
+- `p8_15` On the 30th of October 2025, Supercell announced it would shut down.  _(S2)_
+- `p8_16` It had lasted seventeen months. Clash of Clans was in its fourteenth year.  _(S2)_
+- `p9_01` In February 2026, Supercell published its results for 2025.  _(S10)_
+- `p9_02` Revenue was 2.65 billion euros, down 4 percent. Profit was up.  _(S10)_
+- `p9_03` About 290 million people a month were playing its games. The company had 890 staff.  _(S10)_
+- `p9_04` Paananen wrote that Clash of Clans now moves gradually, without the dizzying ups and downs of the newer games.  _(S10)_
+- `p9_04b` He also said Supercell had doubled its spending on new games in 2025, and planned to double it again in 2026.  _(S10)_
+- `p9_05` It is not the fastest growing game Supercell has. It is the one that does not go away.  _(S10)_
+- `p9_05b` Through 2026 the updates kept coming. February, May, June.  _(S19 S22)_
+- `p9_05c` In April, Supercell handed the development of another of its old games, Boom Beach, to an outside studio.  _(S2)_
+- `p9_06` In 2026, its World Championship returned, with a prize pool of 1 million dollars.  _(S20)_
+- `p9_07` That summer, a Clash pop-up event ran in San Diego, from July to September.  _(S1)_
+- `p9_08` And on the 16th of November 2026, the game received an update called The Clash of Titans.  _(S19)_
+- `p9_09` It brought Town Hall 19.  _(S19)_
+- `p9_09b` It added new defences, and troops that fight to protect the Town Hall itself.  _(S19)_
+- `p9_10` At launch, in 2012, there were eight levels. There are now nineteen.  _(S13 S19)_
+- `p9_11` The village is still there. So are the gold mines, the elixir, and the green gems.  _(S1)_
+- `p9_12` So is the idea, that a small team should decide what happens to its own game.  _(S2)_
+- `p9_13` It began in a room with six second-hand desks.  _(S3)_
+- `p9_14` Then a game with the code name Magic, made in about six months.  _(S5 S1)_
+- `p9_15` It has outlived the game that came before it, and most of the games that came after it.  _(S2)_
+- `p9_16` Somewhere, right now, a builder is finishing an upgrade.  _()_
+- `p9_17` And somebody is opening the game, just to check on their village.  _()_
+- `p9_18` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_

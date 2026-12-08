@@ -1,0 +1,987 @@
+{
+ "total": 136.384,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 6,
+    "title": "The Lawsuit",
+    "q": "What happens when the company [[sues the buyer]]?",
+    "photo": "tw_court",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "the courthouse in Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p4a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "12 July 2022",
+      "at": 0.73,
+      "s": 160,
+      "sub": "Twitter sues Elon Musk",
+      "subAt": [
+       "s",
+       -0.4
+      ],
+      "out": 3.82
+     },
+     {
+      "k": "plines",
+      "src": "tw_court",
+      "at": 4.27,
+      "lines": [
+       {
+        "text": "Delaware's Court of Chancery",
+        "at": [
+         "d",
+         -0.2
+        ],
+        "s": 66
+       },
+       {
+        "text": "where disputes over contracts like this one are decided",
+        "at": [
+         "c",
+         -0.9
+        ],
+        "s": 46
+       }
+      ],
+      "credit": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+      "over": "Wilmington, Delaware"
+     }
+    ],
+    "seed": 202,
+    "bg": [
+     {
+      "src": "tw_wilmington",
+      "cap": "Wilmington, Delaware \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 5.27
+     },
+     {
+      "src": "tw_court",
+      "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.97,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 9.0,
+   "dur": 9.95,
+   "cues": {
+    "f": 1.13,
+    "s": 2.69,
+    "d": 4.77,
+    "c": 7.33,
+    "L_p4_01": 1.1,
+    "E_p4_01": 3.63,
+    "L_p4_02": 4.08,
+    "E_p4_02": 9.55
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_01",
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.73
+    ],
+    [
+     "ui",
+     13.27
+    ],
+    [
+     "tick",
+     13.57
+    ],
+    [
+     "tick",
+     15.43
+    ]
+   ]
+  },
+  {
+   "name": "p4b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "doc",
+      "at": 0.15,
+      "head": "COMPLAINT",
+      "meta": "Twitter, Inc. v. Elon R. Musk \u00b7 12 July 2022",
+      "foot": "words of the complaint, set in type: not a capture of the page",
+      "lines": [
+       {
+        "text": "\u201cMusk refuses to honor his obligations to Twitter and its stockholders\u201d",
+        "at": [
+         "r",
+         -0.6
+        ],
+        "hl": "refuses to honor his obligations",
+        "hlAt": [
+         "r",
+         0.6
+        ],
+        "s": 46
+       },
+       {
+        "text": "\u201cMusk\u2019s exit strategy is a model of hypocrisy.\u201d",
+        "at": [
+         "h",
+         -1.6
+        ],
+        "hl": "a model of hypocrisy",
+        "hlAt": [
+         "h",
+         -0.2
+        ],
+        "s": 46
+       },
+       {
+        "text": "\u201cMusk\u2019s strategy is also a model of bad faith.\u201d",
+        "at": [
+         "b",
+         -0.8
+        ],
+        "hl": "a model of bad faith",
+        "hlAt": [
+         "b",
+         0.1
+        ],
+        "s": 46
+       }
+      ]
+     }
+    ],
+    "seed": 20,
+    "flat": true,
+    "bg": {
+     "src": "tw_rodney",
+     "cap": "Rodney Square, Wilmington, Delaware \u00b7 Tim Kiser \u00b7 CC BY-SA 2.5",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 18.95,
+   "dur": 13.715,
+   "cues": {
+    "r": 2.4,
+    "h": 9.16,
+    "b": 12.015,
+    "L_p4_03": 0.0,
+    "E_p4_03": 6.31,
+    "L_p4_04": 6.76,
+    "E_p4_04": 10.105,
+    "L_p4_05": 10.555,
+    "E_p4_05": 13.115
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03",
+    "p4_04",
+    "p4_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     18.95
+    ],
+    [
+     "type",
+     20.75,
+     1.5619999999999998,
+     14
+    ],
+    [
+     "type",
+     26.51,
+     1.034,
+     14
+    ],
+    [
+     "type",
+     30.165,
+     1.034,
+     14
+    ],
+    [
+     "mark",
+     21.95
+    ],
+    [
+     "mark",
+     27.91
+    ],
+    [
+     "mark",
+     31.065
+    ]
+   ]
+  },
+  {
+   "name": "p4c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "an order making him\n[[buy the company]]",
+      "at": 2.02,
+      "s": 92,
+      "top": "what Twitter asked the court for",
+      "out": 4.24
+     },
+     {
+      "k": "zwords",
+      "text": "[[Musk sues back]]",
+      "at": 4.69,
+      "s": 120,
+      "top": "29 July 2022",
+      "by": "his claim: Twitter misled him about fake accounts",
+      "byAt": [
+       "f",
+       -1.4
+      ]
+     }
+    ],
+    "seed": 180,
+    "bg": {
+     "src": "tw_gavel",
+     "cap": "a gavel \u00b7 Joe Gratz \u00b7 CC0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.72
+    }
+   },
+   "start": 32.665,
+   "dur": 9.66,
+   "cues": {
+    "o": 2.62,
+    "m": 4.99,
+    "f": 8.1,
+    "L_p4_06": -0.0,
+    "E_p4_06": 4.46,
+    "L_p4_07": 4.96,
+    "E_p4_07": 9.16
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_06",
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "tick",
+     37.555
+    ],
+    [
+     "tick",
+     39.365
+    ]
+   ]
+  },
+  {
+   "name": "s6a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "Peiter Zatko",
+      "at": 2.32,
+      "s": 110,
+      "top": "August 2022: a new name in the case",
+      "by": "the security chief hired after the hack, and fired that January",
+      "byAt": [
+       "f",
+       -2.6
+      ]
+     }
+    ],
+    "seed": 91,
+    "bg": {
+     "src": "tw_server",
+     "cap": "server racks (not X's) \u00b7 NOIRLab, NSF, AURA, T. Slovinsk\u00fd \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 2.02
+    }
+   },
+   "start": 42.325,
+   "dur": 8.59,
+   "cues": {
+    "z": 3.12,
+    "f": 6.78,
+    "L_a6_01": -0.0,
+    "E_a6_01": 8.19
+   },
+   "enter": "cut",
+   "lines": [
+    "a6_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "s6b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 84,
+      "at": 0.74,
+      "dur": 0.8,
+      "s": 340,
+      "cap": "pages: the whistleblower's complaint",
+      "out": 4.58
+     },
+     {
+      "k": "plines",
+      "src": "tw_ftc",
+      "at": 5.03,
+      "lines": [
+       {
+        "text": "Twitter's security was lax",
+        "at": [
+         "l",
+         -0.8
+        ],
+        "s": 62
+       },
+       {
+        "text": "and it had broken a settlement with regulators",
+        "at": [
+         "s",
+         -1.6
+        ],
+        "s": 62
+       }
+      ],
+      "credit": "the Federal Trade Commission, Washington, D.C. \u00b7 Kurt Kaiser \u00b7 public domain",
+      "over": "what the complaint said \u00b7 NPR, September 2022",
+      "out": 10.71
+     },
+     {
+      "k": "znum",
+      "to": 150,
+      "pre": "$",
+      "unit": "M",
+      "at": 11.21,
+      "dur": 0.9,
+      "s": 320,
+      "cap": "already fined that May, over that same settlement"
+     }
+    ],
+    "seed": 203,
+    "bg": {
+     "src": "tw_ftc",
+     "cap": "the Federal Trade Commission, Washington, D.C. \u00b7 Kurt Kaiser \u00b7 public domain",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 50.915,
+   "dur": 17.68,
+   "cues": {
+    "p": 1.94,
+    "l": 6.03,
+    "s": 8.0,
+    "f": 12.21,
+    "L_a6_02": 1.1,
+    "E_a6_02": 9.66,
+    "L_b6_01": 10.16,
+    "E_b6_01": 17.28
+   },
+   "enter": "cut",
+   "lines": [
+    "a6_02",
+    "b6_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     51.655
+    ],
+    [
+     "tick",
+     56.145
+    ],
+    [
+     "tick",
+     57.315
+    ],
+    [
+     "tick",
+     62.125
+    ]
+   ]
+  },
+  {
+   "name": "s6c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "access",
+      "at": 1.16,
+      "half": [
+       "h",
+       -0.8
+      ],
+      "agent": [
+       "f",
+       -0.8
+      ],
+      "note": "claims in the whistleblower's complaint, as reported by NPR \u00b7 the dots are an illustration",
+      "sfx": [
+       [
+        "tick",
+        [
+         "h",
+         -0.8
+        ]
+       ],
+       [
+        "tick",
+        [
+         "f",
+         -0.8
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 156,
+    "bg": {
+     "src": "tw_fbi",
+     "cap": "FBI headquarters, Washington, D.C. \u00b7 ajay_suresh \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.86
+    }
+   },
+   "start": 68.595,
+   "dur": 12.815,
+   "cues": {
+    "h": 2.76,
+    "f": 7.25,
+    "L_a6_03": 1.1,
+    "E_a6_03": 12.415
+   },
+   "enter": "cut",
+   "lines": [
+    "a6_03"
+   ],
+   "snd": [
+    [
+     "tick",
+     70.555
+    ],
+    [
+     "tick",
+     75.045
+    ]
+   ]
+  },
+  {
+   "name": "s6d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Twitter leadership is [[misleading]] the public, lawmakers, regulators and even its own board of directors.\"",
+      "by": "Peiter Zatko, to the Senate Judiciary Committee, September 2022",
+      "at": 1.5,
+      "s": 56,
+      "wt": 400,
+      "out": 8.67
+     },
+     {
+      "k": "zwords",
+      "text": "\"lacked the competency to understand the [[scope of the problem]]\"",
+      "by": "Peiter Zatko, on Twitter's executives (NPR)",
+      "at": 9.67,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 94,
+    "bg": {
+     "src": "tw_senate",
+     "cap": "a Senate hearing room \u00b7 Architect of the Capitol \u00b7 public domain",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 81.41,
+   "dur": 15.37,
+   "cues": {
+    "q": 3.5,
+    "c": 11.67,
+    "L_a6_04": 0.42,
+    "E_a6_04": 8.92,
+    "L_b6_03": 9.42,
+    "E_b6_03": 14.87
+   },
+   "enter": "cut",
+   "lines": [
+    "a6_04",
+    "b6_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "s6e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"disgruntled former employee\"",
+      "by": "Twitter, on Peiter Zatko",
+      "at": 0.93,
+      "s": 84,
+      "wt": 400,
+      "out": 3.86
+     },
+     {
+      "k": "zwords",
+      "text": "\"riddled with [[inconsistencies and inaccuracies]]\"",
+      "by": "Twitter, on his claims",
+      "at": 4.46,
+      "s": 68,
+      "wt": 400,
+      "out": 8.09
+     },
+     {
+      "k": "zwords",
+      "text": "Musk adds the claims\nto [[his case]]",
+      "at": 8.54,
+      "s": 84
+     }
+    ],
+    "seed": 95,
+    "bg": {
+     "src": "tw_hq",
+     "cap": "Twitter's headquarters, Market Street, San Francisco \u00b7 Tobias Kleinlercher \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.63
+    }
+   },
+   "start": 96.78,
+   "dur": 12.375,
+   "cues": {
+    "d": 2.13,
+    "r": 5.46,
+    "m": 9.54,
+    "L_a6_05": 1.1,
+    "E_a6_05": 8.63,
+    "L_a6_06": 9.13,
+    "E_a6_06": 11.975
+   },
+   "enter": "cut",
+   "lines": [
+    "a6_05",
+    "a6_06"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p4d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "shareholders vote\n[[to accept his money]]",
+      "at": 1.5,
+      "s": 88,
+      "top": "13 September 2022",
+      "out": 3.89
+     },
+     {
+      "k": "zwho",
+      "name": "Chancellor Kathaleen McCormick",
+      "top": "the judge",
+      "role": "trial set for 17 October 2022",
+      "photo": "tw_mccormick",
+      "pw": 380,
+      "ph": 480,
+      "pos": "50% 22%",
+      "note": "Eric Crossan \u00b7 CC BY-SA 4.0",
+      "at": 4.34,
+      "s": 62,
+      "tw": 980
+     }
+    ],
+    "seed": 22,
+    "bg": {
+     "src": "tw_court",
+     "cap": "Leonard L. Williams Justice Center, Wilmington, Delaware \u00b7 Farragutful \u00b7 CC BY-SA 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 109.155,
+   "dur": 7.7,
+   "cues": {
+    "s": 0.65,
+    "v": 2.5,
+    "t": 5.64,
+    "L_p4_08": 0.48,
+    "E_p4_08": 4.01,
+    "L_p4_09": 4.51,
+    "E_p4_09": 7.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08",
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     113.495
+    ]
+   ]
+  },
+  {
+   "name": "s6f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "the markets expected\n[[Twitter to win]]",
+      "at": 0.92,
+      "s": 84,
+      "top": "by October (NBC News)"
+     }
+    ],
+    "seed": 96,
+    "bg": {
+     "src": "tw_wilmington",
+     "cap": "Wilmington, Delaware \u00b7 Quintin Soloviev \u00b7 CC BY 4.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 0.62
+    }
+   },
+   "start": 116.855,
+   "dur": 6.715,
+   "cues": {
+    "o": 1.32,
+    "w": 5.76,
+    "L_b6_02": 1.1,
+    "E_b6_02": 6.315
+   },
+   "enter": "cut",
+   "lines": [
+    "b6_02"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p4e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cal",
+      "at": 0.15,
+      "month": "October 2022",
+      "items": [
+       {
+        "d": "Mon",
+        "n": "3",
+        "ev": "Musk: will buy after all",
+        "at": [
+         "a",
+         -1.4
+        ]
+       },
+       {
+        "d": "Mon",
+        "n": "17",
+        "ev": "trial: never held",
+        "at": [
+         "n",
+         -0.2
+        ]
+       },
+       {
+        "d": "Fri",
+        "n": "28",
+        "ev": "the judge's deadline",
+        "at": [
+         "d",
+         -0.5
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 23,
+    "flat": true
+   },
+   "start": 123.57,
+   "dur": 10.864,
+   "cues": {
+    "n": 0.16,
+    "a": 3.95,
+    "j": 6.94,
+    "d": 7.93,
+    "L_p4_10": -0.0,
+    "E_p4_10": 6.32,
+    "L_p4_11": 6.82,
+    "E_p4_11": 9.964
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10",
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     126.12
+    ],
+    [
+     "tick",
+     123.53
+    ],
+    [
+     "tick",
+     131.0
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 134.434,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 10.1,
+   "dur": 2.53,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_01.wav",
+   "text": "Four days later, Twitter sued him."
+  },
+  {
+   "id": "p4_02",
+   "start": 13.08,
+   "dur": 5.47,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_02.wav",
+   "text": "It filed in Delaware's Court of Chancery, where disputes over contracts like this one are decided."
+  },
+  {
+   "id": "p4_03",
+   "start": 18.95,
+   "dur": 6.31,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_03.wav",
+   "text": "The complaint opened bluntly. \"Musk refuses to honor his obligations to Twitter and its stockholders.\""
+  },
+  {
+   "id": "p4_04",
+   "start": 25.71,
+   "dur": 3.345,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_04.wav",
+   "text": "It called his exit strategy \"a model of hypocrisy\"."
+  },
+  {
+   "id": "p4_05",
+   "start": 29.505,
+   "dur": 2.56,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_05.wav",
+   "text": "And \"a model of bad faith\"."
+  },
+  {
+   "id": "p4_06",
+   "start": 32.665,
+   "dur": 4.46,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_06.wav",
+   "text": "What Twitter asked the court for was simple. An order making him buy the company."
+  },
+  {
+   "id": "p4_07",
+   "start": 37.625,
+   "dur": 4.2,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_07.wav",
+   "text": "Musk sued back, saying Twitter had misled him about fake accounts."
+  },
+  {
+   "id": "a6_01",
+   "start": 42.325,
+   "dur": 8.19,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a6_01.wav",
+   "text": "In August, a new name entered the case. Peiter Zatko, the security chief Twitter had hired after the hack, and fired that January."
+  },
+  {
+   "id": "a6_02",
+   "start": 52.015,
+   "dur": 8.56,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a6_02.wav",
+   "text": "He had filed an 84-page whistleblower complaint. It said Twitter's security was lax, and that the company had broken a settlement with regulators."
+  },
+  {
+   "id": "b6_01",
+   "start": 61.075,
+   "dur": 7.12,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b6_01.wav",
+   "text": "Regulators had already fined Twitter $150 million that May, for breaking that same settlement."
+  },
+  {
+   "id": "a6_03",
+   "start": 69.695,
+   "dur": 11.315,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a6_03.wav",
+   "text": "Among its claims: that about half of Twitter's employees could reach users' personal data. And that the FBI had warned the company it had an agent of Chinese intelligence on its payroll."
+  },
+  {
+   "id": "a6_04",
+   "start": 81.83,
+   "dur": 8.5,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a6_04.wav",
+   "text": "In September, he told the Senate: \"Twitter leadership is misleading the public, lawmakers, regulators and even its own board of directors.\""
+  },
+  {
+   "id": "b6_03",
+   "start": 90.83,
+   "dur": 5.45,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b6_03.wav",
+   "text": "Zatko said executives \"lacked the competency to understand the scope of the problem\"."
+  },
+  {
+   "id": "a6_05",
+   "start": 97.88,
+   "dur": 7.53,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a6_05.wav",
+   "text": "Twitter called him a \"disgruntled former employee\", and said his claims were \"riddled with inconsistencies and inaccuracies\"."
+  },
+  {
+   "id": "a6_06",
+   "start": 105.91,
+   "dur": 2.845,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/a6_06.wav",
+   "text": "Musk added the whistleblower's claims to his case."
+  },
+  {
+   "id": "p4_08",
+   "start": 109.635,
+   "dur": 3.53,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_08.wav",
+   "text": "In September, Twitter's shareholders voted to accept his money."
+  },
+  {
+   "id": "p4_09",
+   "start": 113.665,
+   "dur": 2.79,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_09.wav",
+   "text": "The trial was set for the 17th of October."
+  },
+  {
+   "id": "b6_02",
+   "start": 117.955,
+   "dur": 5.215,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/b6_02.wav",
+   "text": "By October, NBC reported, the markets increasingly expected Twitter to win."
+  },
+  {
+   "id": "p4_10",
+   "start": 123.57,
+   "dur": 6.32,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_10.wav",
+   "text": "It never happened. Two weeks before it, Musk said he would buy Twitter after all, at the original price."
+  },
+  {
+   "id": "p4_11",
+   "start": 130.39,
+   "dur": 3.144,
+   "file": "/home/claude/twitter/tts/ev/vincent/lines/p4_11.wav",
+   "text": "The judge gave him until the 28th of October to close."
+  }
+ ],
+ "t0": 753.383
+}

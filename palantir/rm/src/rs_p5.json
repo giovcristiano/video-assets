@@ -1,0 +1,585 @@
+{
+ "total": 90.626,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 5,
+    "title": "The Digital Frontline",
+    "q": "What does [[software]] do in a [[war]]?",
+    "photo": "kyiv2",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Kyiv \u00b7 Haidamac \u00b7 CC BY-SA 4.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p5a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "24 February 2022",
+      "at": 0.0,
+      "s": 124,
+      "sub": "Russia invades Ukraine"
+     }
+    ],
+    "seed": 52
+   },
+   "start": 9.0,
+   "dur": 5.19,
+   "cues": {
+    "d": 0.23,
+    "L_p5_01": 0.0,
+    "E_p5_01": 4.74
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.0
+    ]
+   ]
+  },
+  {
+   "name": "p5b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "dn_2022",
+      "at": 1.61,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         747,
+         74,
+         664,
+         90
+        ],
+        "at": [
+         "f",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Defense News, 2 June 2022",
+      "out": 7.91
+     },
+     {
+      "k": "zlist",
+      "title": "he met",
+      "at": 8.36,
+      "w": 900,
+      "items": [
+       {
+        "text": "President Volodymyr Zelensky",
+        "at": [
+         "z",
+         -0.2
+        ]
+       },
+       {
+        "text": "Minister Mykhailo Fedorov",
+        "at": [
+         "mf",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 53,
+    "bg": {
+     "src": "kyiv2",
+     "cap": "Haidamac \u00b7 CC BY-SA 4.0",
+     "b": 0.34
+    }
+   },
+   "start": 14.19,
+   "dur": 12.04,
+   "cues": {
+    "k": 1.91,
+    "f": 3.31,
+    "z": 8.76,
+    "mf": 10.79,
+    "L_p5_02": 0.0,
+    "E_p5_02": 2.59,
+    "L_p5_03": 2.94,
+    "E_p5_03": 7.58,
+    "L_p5_04": 7.93,
+    "E_p5_04": 11.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02",
+    "p5_03",
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     15.5
+    ],
+    [
+     "mark",
+     17.4
+    ],
+    [
+     "tick",
+     22.75
+    ],
+    [
+     "tick",
+     24.78
+    ]
+   ]
+  },
+  {
+   "name": "p5c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...delighted that Palantir is ready to invest in Ukraine and help us in the fight against Russia on the digital frontline.\"",
+      "by": "President Zelensky, June 2022 (Defense News)",
+      "at": 0.58,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 54
+   },
+   "start": 26.23,
+   "dur": 8.99,
+   "cues": {
+    "q": 1.48,
+    "L_p5_05": 0.0,
+    "E_p5_05": 8.54
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p5d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "an office in [[Ukraine]]",
+      "at": 0.74,
+      "s": 88,
+      "out": 10.88
+     },
+     {
+      "k": "zwords",
+      "text": "\"...responsible for most of the targeting in Ukraine\"",
+      "by": "Alex Karp, at a Palantir event in Palo Alto, February 2023 (Reuters)",
+      "at": 11.33,
+      "s": 66,
+      "wt": 400,
+      "out": 17.59
+     },
+     {
+      "k": "zlist",
+      "title": "what the software helps Ukraine target, said a spokesperson",
+      "at": 18.04,
+      "w": 900,
+      "items": [
+       {
+        "text": "tanks",
+        "at": [
+         "t",
+         -0.1
+        ]
+       },
+       {
+        "text": "artillery",
+        "at": [
+         "ar",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 55
+   },
+   "start": 35.22,
+   "dur": 20.26,
+   "cues": {
+    "o": 1.14,
+    "pa": 6.3,
+    "q": 11.83,
+    "t": 18.44,
+    "ar": 19.09,
+    "L_p5_06": 0.0,
+    "E_p5_06": 2.37,
+    "L_p5_07": 2.72,
+    "E_p5_07": 9.49,
+    "L_p5_08": 9.89,
+    "E_p5_08": 14.76,
+    "L_p5_09": 15.16,
+    "E_p5_09": 19.81
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06",
+    "p5_07",
+    "p5_08",
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "tick",
+     53.56
+    ],
+    [
+     "tick",
+     54.21
+    ]
+   ]
+  },
+  {
+   "name": "p5e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Acquisition",
+      "title": "Maven Smart System NATO",
+      "icon": "satellite",
+      "at": 2.52,
+      "rows": [
+       {
+        "k": "Buyer",
+        "v": "NATO, Allied Command Operations",
+        "at": [
+         "m",
+         0.6
+        ]
+       },
+       {
+        "k": "Finalised",
+        "v": "25 March 2025",
+        "at": [
+         "m",
+         1.4
+        ]
+       },
+       {
+        "k": "Requirement to purchase",
+        "v": "six months",
+        "at": [
+         "six",
+         -0.1
+        ],
+        "tone": "blue"
+       }
+      ],
+      "chip": {
+       "text": "among NATO's fastest",
+       "tone": "blue",
+       "at": [
+        "fast",
+        -0.1
+       ]
+      }
+     }
+    ],
+    "seed": 56,
+    "bg": {
+     "src": "nato",
+     "cap": "Swadim \u00b7 CC BY-SA 4.0",
+     "b": 0.33
+    }
+   },
+   "start": 55.48,
+   "dur": 14.09,
+   "cues": {
+    "m": 3.12,
+    "six": 8.99,
+    "fast": 11.51,
+    "L_p5_10": -0.0,
+    "E_p5_10": 5.79,
+    "L_p5_11": 6.14,
+    "E_p5_11": 10.03,
+    "L_p5_12": 10.38,
+    "E_p5_12": 13.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10",
+    "p5_11",
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     58.0
+    ],
+    [
+     "tick",
+     59.2
+    ],
+    [
+     "tick",
+     60.0
+    ],
+    [
+     "tick",
+     64.37
+    ],
+    [
+     "pop",
+     66.89
+    ]
+   ]
+  },
+  {
+   "name": "p5f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "meduza_2026",
+      "at": 0.25,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         1308,
+         156,
+         362,
+         72
+        ],
+        "at": [
+         "ds",
+         -0.3
+        ]
+       },
+       {
+        "b": [
+         723,
+         236,
+         394,
+         72
+        ],
+        "at": [
+         "ds",
+         -0.02
+        ]
+       }
+      ],
+      "cap": "Meduza, 12 May 2026",
+      "out": 15.02
+     },
+     {
+      "k": "zlist",
+      "title": "also on the list",
+      "at": 15.47,
+      "w": 1000,
+      "items": [
+       {
+        "text": "real battlefield data, to train AI models",
+        "at": [
+         "bd",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 57
+   },
+   "start": 69.57,
+   "dur": 19.106,
+   "cues": {
+    "k": 2.21,
+    "fd": 3.65,
+    "ds": 11.33,
+    "bd": 15.87,
+    "L_p5_13": -0.0,
+    "E_p5_13": 3.27,
+    "L_p5_14": 3.62,
+    "E_p5_14": 8.11,
+    "L_p5_15": 8.46,
+    "E_p5_15": 13.22,
+    "L_p5_16": 13.57,
+    "E_p5_16": 18.656
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13",
+    "p5_14",
+    "p5_15",
+    "p5_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     69.57
+    ],
+    [
+     "mark",
+     80.6
+    ],
+    [
+     "mark",
+     80.88
+    ],
+    [
+     "tick",
+     85.34
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 88.676,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.0,
+   "dur": 4.74,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_01.wav",
+   "text": "On the 24th of February 2022, Russia invaded Ukraine."
+  },
+  {
+   "id": "p5_02",
+   "start": 14.19,
+   "dur": 2.59,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_02.wav",
+   "text": "In June, Alex Karp went to Kyiv."
+  },
+  {
+   "id": "p5_03",
+   "start": 17.13,
+   "dur": 4.64,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_03.wav",
+   "text": "It was the first visit by the head of a major Western company since the invasion began."
+  },
+  {
+   "id": "p5_04",
+   "start": 22.12,
+   "dur": 3.66,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_04.wav",
+   "text": "He met President Zelensky, and the minister Mykhailo Fedorov."
+  },
+  {
+   "id": "p5_05",
+   "start": 26.23,
+   "dur": 8.54,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_05.wav",
+   "text": "Zelensky said he was \"delighted that Palantir is ready to invest in Ukraine and help us in the fight against Russia on the digital frontline\"."
+  },
+  {
+   "id": "p5_06",
+   "start": 35.22,
+   "dur": 2.37,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_06.wav",
+   "text": "Palantir opened an office in Ukraine."
+  },
+  {
+   "id": "p5_07",
+   "start": 37.94,
+   "dur": 6.77,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_07.wav",
+   "text": "In February 2023, at an event Palantir hosted in Palo Alto, Karp said what its software was doing there."
+  },
+  {
+   "id": "p5_08",
+   "start": 45.11,
+   "dur": 4.87,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_08.wav",
+   "text": "Palantir, he said, was \"responsible for most of the targeting in Ukraine\"."
+  },
+  {
+   "id": "p5_09",
+   "start": 50.38,
+   "dur": 4.65,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_09.wav",
+   "text": "A company spokesperson said its software helps Ukraine target tanks and artillery."
+  },
+  {
+   "id": "p5_10",
+   "start": 55.48,
+   "dur": 5.79,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_10.wav",
+   "text": "In March 2025, NATO bought Palantir's Maven Smart System for its military command."
+  },
+  {
+   "id": "p5_11",
+   "start": 61.62,
+   "dur": 3.89,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_11.wav",
+   "text": "From setting out what it needed to buying the system took six months."
+  },
+  {
+   "id": "p5_12",
+   "start": 65.86,
+   "dur": 3.26,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_12.wav",
+   "text": "NATO called it one of the fastest purchases in its history."
+  },
+  {
+   "id": "p5_13",
+   "start": 69.57,
+   "dur": 3.27,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_13.wav",
+   "text": "In May 2026, Karp was back in Kyiv."
+  },
+  {
+   "id": "p5_14",
+   "start": 73.19,
+   "dur": 4.49,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_14.wav",
+   "text": "Fedorov, by then Ukraine's defence minister, listed what they had built together."
+  },
+  {
+   "id": "p5_15",
+   "start": 78.03,
+   "dur": 4.76,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_15.wav",
+   "text": "Among it: Palantir's technology in the planning of deep strikes inside Russia."
+  },
+  {
+   "id": "p5_16",
+   "start": 83.14,
+   "dur": 5.086,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p5_16.wav",
+   "text": "And a platform that gives developers real battlefield data, to train AI models."
+  }
+ ],
+ "t0": 483.873
+}

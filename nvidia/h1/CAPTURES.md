@@ -1,0 +1,30 @@
+# Captures for the Nvidia film (rm/public/a/shots). Boxes are x,y,w,h in the image's own pixels.
+
+- pr_ceo 1568x330 — sec.gov, Nvidia press release (exhibit 99.1), 12 Nov 2026: "NVIDIA Announces CEO Transition" + three bullets + first paragraph. "Jensen Huang Resigns" 109,96,255,24 · "Jensen Huang" 26,279,157,24 · "has resigned" 193,279,138,24 · "effective immediately." 1069,279,232,24. Show headline + bullets with crop=212.
+- k8_cover 1568x475 — sec.gov, Form 8-K cover, date of report 11 Nov 2026.
+- k8_item 1568x201 (crop=160) — Form 8-K, Item 5.02, first paragraph. "effective immediately." 635,129,211,21.
+- q3_head 1568x330 (crop=222 for headline + bullets) — sec.gov, Q3 FY2027 results release, 17 Nov 2026. Headline 291,16,985,25 · "Revenue of $115.8 billion, up 103% from a year ago" 107,86,565,25.
+- q3_table 1568x351 (crop=325) — same release, GAAP summary table. Revenue row 29,138,634,20 ($115.8 at 598-663, $96.2 at 826-881, $57.0 at 1044-1098) · Net income row y 265-286 ($65.3 at 608-663).
+- chm_bedroom 1204x624 — Computer History Museum blog, 20 Mar 2025 (the museum's own post): "The training was done on a computer with two" 244,92,874,41 · "NVIDIA cards in Krizhevsky's bedroom at his parents' house." 37,152,1138,41 · Hinton's line 468,510,637,43 + 37,572,762,41.
+- k10_succession 1568x223 — sec.gov, Nvidia 10-K for fiscal 2026 (filed 25 Feb 2026), risk factor "If we are unable to attract, retain and motivate our executives and key employees…". "highly dependent on the services of our longstanding executive team." 205,168,637,19 · "Failure to ensure effective succession planning," 853,168,433,19.
+- k10_fabless 1568x239 — same 10-K, "Manufacturing": "a fabless and contracting manufacturing strategy," 116,43,448,19.
+- k10_foundries 1568x166 — same 10-K: "We utilize foundries, such as" 1273,40,267,19 · "Taiwan Semiconductor Manufacturing Company Limited, or TSMC," 18,64,640,20.
+- k10_taiwan 1568x118 — sec.gov, Nvidia 10-K for fiscal 2023: "geopolitical tensions, such as those involving Taiwan and China," 19,65,662,22.
+- q1fy24 1568x273 — sec.gov, Q1 FY2024 results, 24 May 2023. Headline 290,14,979,25 · "$7.19 billion," 332,64,137,24 · "Second quarter fiscal 2024 revenue outlook of $11.00 billion" 100,164,655,24 ("$11.00 billion" 612-755).
+- sec_crypto 1390x706 — sec.gov press release 2022-79, 6 May 2022: "SEC Charges NVIDIA Corporation with Inadequate Disclosures about Impact of Cryptomining" + first paragraph. "Inadequate Disclosures" about 222,182,895,65 · "Cryptomining" about 676,262,522,68.
+- fy26_table 1568x295 — sec.gov, Q4 and fiscal 2026 results, 25 Feb 2026: "Fiscal 2026 Summary" GAAP table (Revenue $215,938 vs $130,497; Net income $120,067).
+- k8_h20 1568x316 — sec.gov, Form 8-K filed 15 Apr 2025, Item 8.01: licence for H20 exports to China, "indefinite future", "up to approximately $5.5 billion of charges".
+- nv_backdoors 1568x142 (crop=120) — blogs.nvidia.com, 5 Aug 2025: "No Backdoors. No Kill Switches. No Spyware."
+- fortune_megaspeed 1336x646 — Fortune, 11 Nov 2026: "How Megaspeed built a network in Singapore and Malaysia to move $7.5 billion of Nvidia chips to Chinese companies".
+- fortune_house 1336x496 — Fortune, 17 Nov 2026: "Jensen Huang will face three House committees behind closed doors as Nvidia's board reportedly rules out his return".
+- fortune_crypto 1336x486 — Fortune, 15 Nov 2018: "Nvidia's Stock Plunges as Much as 19% as 'Crypto Hangover' Weighs on Revenue Growth".
+- fortune_priem 1336x682 — Fortune, 5 Apr 2024: "…Meet his cofounder who donated shares now worth $70 billion and moved off the grid".
+- anth_ms_nv 1568x620 — anthropic.com, 18 Nov 2025: "Microsoft, NVIDIA, and Anthropic announce strategic partnerships" + three bullets.
+- yahoo_circular 1208x346 (dark) — Yahoo Finance, 29 Nov 2025: "Nvidia says it isn't using 'circular financing' schemes. 2 famous short sellers disagree."
+- reuters_deepseek 1324x266 (dark) — Reuters via Yahoo Finance, 27 Jan 2025: "DeepSeek sparks AI stock selloff; Nvidia posts record market-cap loss".
+- ent_oneonone 1490x632 (top=70 to drop the site's promo bar) — Entrepreneur, 30 Mar 2026: "Nvidia CEO Jensen Huang Never Has One-on-One Meetings With His 60 Direct Reports — Here's Why".
+- reg_tpu 1568x263 — The Register, 25 Nov 2025: "Nvidia scoffs at threat from Google TPUs after rumored Meta tie-up".
+- eweek_tsmc 1568x113 — eWeek, 23 Jan 2026: "Huang: Nvidia Has Dethroned Apple as TSMC's Top Customer".
+- yahoo_live 1328x396 (dark) — Yahoo Finance live blog, 17 Nov 2026: "…board says it will not reinstate Jensen Huang as CEO".
+- top500_dgx 1568x205 (crop=170) — TOP500 news, 15 Aug 2016: "NVIDIA Delivers DGX-1 Supercomputer in a Box to OpenAI" (words: DGX-1 454-606, Supercomputer 636-1049, in a Box 1070-1274; y 103-160).
+- nips_alexnet 1568x383 (crop=250) — papers.nips.cc: "ImageNet Classification with Deep Convolutional Neural Networks", authors line y 140-163 (Alex Krizhevsky 74-252, Ilya Sutskever 262-418, Geoffrey E. Hinton 428-631).

@@ -1,0 +1,1709 @@
+{
+ "total": 195.855,
+ "scenes": [
+  {
+   "name": "part6",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "What happens when the whole world needs one product?",
+    "n": 6,
+    "title": "The Gold Rush",
+    "qFirst": true
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "runs",
+   "comp": "t",
+   "props": {
+    "seed": 96,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "openai_chatgpt",
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         695,
+         123,
+         515,
+         154
+        ],
+        "at": 0.7
+       }
+      ],
+      "cap": "OpenAI's own announcement, 30 November 2022",
+      "out": [
+       "runs",
+       -1.2
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "zphoto",
+      "src": "dc_racks",
+      "ext": "jpg",
+      "at": [
+       "runs",
+       -1.0
+      ],
+      "credit": "A data centre aisle \u00b7 Photo: PiDatacenters \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "What it runs on",
+      "sub": "pictured: an aisle of server racks in a data centre",
+      "zoom": [
+       1.03,
+       1.12
+      ],
+      "labAt": [
+       "runs",
+       -0.3
+      ],
+      "out": [
+       "ten",
+       -1.55
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "reportedly built on about",
+      "to": 10000,
+      "capAt": [
+       "ten",
+       -1.35
+      ],
+      "at": [
+       "ten",
+       -0.35
+      ],
+      "dur": 1.2,
+      "sub": "Nvidia chips"
+     }
+    ],
+    "flat": true
+   },
+   "start": 10.0,
+   "dur": 11.934,
+   "cues": {
+    "chat": 0.18,
+    "runs": 5.84,
+    "ten": 9.189,
+    "L_p6_01": 0.15,
+    "E_p6_01": 7.069,
+    "L_p6_02": 7.569,
+    "E_p6_02": 11.334
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_01",
+    "p6_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     10.0
+    ],
+    [
+     "mark",
+     10.7
+    ],
+    [
+     "roll",
+     18.839,
+     20.039
+    ],
+    [
+     "land",
+     20.039
+    ]
+   ]
+  },
+  {
+   "name": "want",
+   "comp": "t",
+   "props": {
+    "seed": 97,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "google_campus",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Google's campus, Mountain View \u00b7 Photo: Austin McKinley \u00b7 CC BY 3.0 \u00b7 Wikimedia Commons",
+      "label": "Every big technology company wants one",
+      "sub": "a ChatGPT of its own \u00b7 pictured: Google's campus in Mountain View",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "every",
+       -0.1
+      ],
+      "out": [
+       "alpha",
+       -0.85
+      ]
+     },
+     {
+      "k": "zlist",
+      "title": "everyone wants a ChatGPT of their own",
+      "w": 1100,
+      "s": 60,
+      "at": [
+       "alpha",
+       -0.65
+      ],
+      "items": [
+       {
+        "text": "Alphabet",
+        "note": "Google's parent",
+        "at": [
+         "alpha",
+         -0.2
+        ]
+       },
+       {
+        "text": "Meta",
+        "at": [
+         "meta",
+         -0.2
+        ]
+       },
+       {
+        "text": "A wave of startups",
+        "note": "heavily funded",
+        "at": [
+         "wave",
+         -0.2
+        ]
+       }
+      ],
+      "out": [
+       "same",
+       -0.5
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "they all need the same thing \u00b7 one company has about",
+      "to": 80,
+      "unit": "%",
+      "capAt": [
+       "same",
+       -0.3
+      ],
+      "at": [
+       "eighty",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "of that market",
+      "bar": {
+       "frac": 0.8,
+       "label": "Nvidia",
+       "rest": "everyone else"
+      }
+     }
+    ],
+    "flat": true
+   },
+   "start": 21.934,
+   "dur": 16.01,
+   "cues": {
+    "every": 0.55,
+    "alpha": 5.6,
+    "meta": 6.55,
+    "wave": 7.39,
+    "same": 11.07,
+    "eighty": 13.78,
+    "L_p6_03": -0.0,
+    "E_p6_03": 9.84,
+    "L_p6_04": 10.29,
+    "E_p6_04": 15.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_03",
+    "p6_04"
+   ],
+   "snd": [
+    [
+     "tick",
+     27.334
+    ],
+    [
+     "tick",
+     28.284
+    ],
+    [
+     "tick",
+     29.124
+    ],
+    [
+     "roll",
+     35.364,
+     36.364
+    ],
+    [
+     "land",
+     36.364
+    ]
+   ]
+  },
+  {
+   "name": "h100",
+   "comp": "t",
+   "props": {
+    "seed": 98,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "nv_h100_page",
+      "at": 0.25,
+      "w": 1300,
+      "hl": [],
+      "cap": "nvidia.com: Nvidia's own page for the H100",
+      "out": [
+       "cost",
+       -1.3
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 900,
+      "ls": 56,
+      "ss": 28,
+      "cap": "the H100",
+      "at": [
+       "cost",
+       -1.1
+      ],
+      "items": [
+       {
+        "label": "$3,320",
+        "sub": "to make \u00b7 Raymond James estimate",
+        "at": [
+         "cost",
+         -0.3
+        ]
+       },
+       {
+        "label": "$25,000\u201330,000",
+        "sub": "sells for",
+        "at": [
+         "sells",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 37.944,
+   "dur": 16.17,
+   "cues": {
+    "buying": 0.57,
+    "h100": 5.37,
+    "cost": 9.89,
+    "sells": 13.37,
+    "L_p6_05": -0.0,
+    "E_p6_05": 6.44,
+    "L_p6_06": 6.89,
+    "E_p6_06": 15.47
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_05",
+    "p6_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     37.944
+    ],
+    [
+     "tick",
+     47.534
+    ],
+    [
+     "tick",
+     51.014
+    ]
+   ]
+  },
+  {
+   "name": "may24",
+   "comp": "t",
+   "props": {
+    "seed": 99,
+    "els": [
+     {
+      "k": "zdate",
+      "top": "the moment the rest of the world finds out",
+      "text": "May [[24]] 2023",
+      "at": [
+       "may",
+       -0.4
+      ],
+      "out": [
+       "rev",
+       -1.3
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "q1fy24",
+      "at": [
+       "rev",
+       -1.1
+      ],
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         290,
+         13,
+         979,
+         26
+        ],
+        "at": [
+         "rev",
+         -0.6
+        ]
+       },
+       {
+        "b": [
+         332,
+         63,
+         137,
+         25
+        ],
+        "at": [
+         "rev",
+         0
+        ]
+       }
+      ],
+      "crop": 100,
+      "cap": "Nvidia results, 24 May 2023 \u00b7 filed with the SEC"
+     }
+    ]
+   },
+   "start": 54.114,
+   "dur": 11.735,
+   "cues": {
+    "may": 2.16,
+    "rev": 6.45,
+    "fine": 9.73,
+    "L_p6_07": -0.0,
+    "E_p6_07": 4.43,
+    "L_p6_08": 4.93,
+    "E_p6_08": 11.135
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_07",
+    "p6_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     55.874
+    ],
+    [
+     "paper",
+     59.164
+    ],
+    [
+     "mark",
+     59.964
+    ],
+    [
+     "mark",
+     60.564
+    ]
+   ]
+  },
+  {
+   "name": "eleven",
+   "comp": "t",
+   "props": {
+    "seed": 100,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "q1fy24",
+      "at": 0.15,
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         100,
+         163,
+         655,
+         25
+        ],
+        "at": [
+         "eleven",
+         -0.3
+        ]
+       }
+      ],
+      "crop": 200,
+      "cap": "The same release: the outlook for the next quarter",
+      "out": [
+       "half",
+       -1.2
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 820,
+      "ls": 100,
+      "ss": 30,
+      "at": [
+       "half",
+       -1.0
+      ],
+      "items": [
+       {
+        "label": "$7.19B",
+        "sub": "this quarter",
+        "at": [
+         "half",
+         -0.9
+        ]
+       },
+       {
+        "label": "$11B",
+        "sub": "the forecast",
+        "at": [
+         "half",
+         -0.5
+        ]
+       }
+      ],
+      "foot": "up by more than [[half]] in ninety days",
+      "footAt": [
+       "half",
+       -0.1
+      ]
+     }
+    ]
+   },
+   "start": 65.849,
+   "dur": 11.67,
+   "cues": {
+    "fore": 1.23,
+    "eleven": 3.69,
+    "half": 8.32,
+    "ninety": 9.73,
+    "L_p6_09": -0.0,
+    "E_p6_09": 5.11,
+    "L_p6_10": 5.61,
+    "E_p6_10": 10.97
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_09",
+    "p6_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     65.849
+    ],
+    [
+     "mark",
+     69.239
+    ],
+    [
+     "tick",
+     73.269
+    ],
+    [
+     "tick",
+     73.669
+    ]
+   ]
+  },
+  {
+   "name": "jump",
+   "comp": "t",
+   "props": {
+    "seed": 101,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "the next day, the stock rises",
+      "pre": "+",
+      "to": 24,
+      "unit": "%",
+      "capAt": 0.15,
+      "at": [
+       "pct",
+       -0.35
+      ],
+      "dur": 0.9,
+      "sub": "[[+$184B]] of value in a single session",
+      "subAt": [
+       "adds",
+       -0.3
+      ],
+      "out": [
+       "adds",
+       2.5
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "star_1t",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         761,
+         20,
+         633,
+         80
+        ],
+        "at": [
+         "adds",
+         3.4
+        ]
+       }
+      ],
+      "cap": "Reuters, as published by The Star, 25 May 2023",
+      "out": [
+       "tril",
+       -0.6
+      ],
+      "at": [
+       "adds",
+       2.7
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "before the month is over",
+      "pre": "$",
+      "to": 1,
+      "unit": "T",
+      "capAt": [
+       "tril",
+       -0.45
+      ],
+      "at": [
+       "tril",
+       -0.35
+      ],
+      "dur": 0.6
+     }
+    ]
+   },
+   "start": 77.519,
+   "dur": 12.8,
+   "cues": {
+    "day": 0.03,
+    "pct": 1.77,
+    "adds": 4.11,
+    "tril": 10.6,
+    "L_p6_11": -0.0,
+    "E_p6_11": 8.26,
+    "L_p6_12": 8.76,
+    "E_p6_12": 12.1
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_11",
+    "p6_12"
+   ],
+   "snd": [
+    [
+     "roll",
+     78.939,
+     79.839
+    ],
+    [
+     "land",
+     79.839
+    ],
+    [
+     "paper",
+     84.029
+    ],
+    [
+     "mark",
+     85.029
+    ],
+    [
+     "roll",
+     87.769,
+     88.369
+    ],
+    [
+     "land",
+     88.369
+    ]
+   ]
+  },
+  {
+   "name": "y2023",
+   "comp": "t",
+   "props": {
+    "seed": 102,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "the stock, in 2023",
+      "pre": "+",
+      "to": 237,
+      "unit": "%",
+      "capAt": 0.3,
+      "at": [
+       "up",
+       -0.35
+      ],
+      "dur": 1.2,
+      "out": [
+       "nine",
+       -0.55
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "profit in the first nine months: more than",
+      "to": 6,
+      "unit": "\u00d7",
+      "capAt": [
+       "nine",
+       -0.3
+      ],
+      "at": [
+       "six",
+       -0.35
+      ],
+      "dur": 0.8,
+      "sub": "what it was the year before"
+     }
+    ]
+   },
+   "start": 90.319,
+   "dur": 12.482,
+   "cues": {
+    "stop": 0.27,
+    "up": 3.43,
+    "nine": 6.39,
+    "six": 9.57,
+    "L_p6_13": -0.0,
+    "E_p6_13": 5.7,
+    "L_p6_14": 6.15,
+    "E_p6_14": 11.882
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_13",
+    "p6_14"
+   ],
+   "snd": [
+    [
+     "roll",
+     93.399,
+     94.599
+    ],
+    [
+     "land",
+     94.599
+    ],
+    [
+     "roll",
+     99.539,
+     100.339
+    ],
+    [
+     "land",
+     100.339
+    ]
+   ]
+  },
+  {
+   "name": "ladder",
+   "comp": "t",
+   "props": {
+    "seed": 103,
+    "els": [
+     {
+      "k": "zline",
+      "w": 1000,
+      "ls": 110,
+      "ss": 30,
+      "cap": "Nvidia's market value",
+      "at": 0.1,
+      "items": [
+       {
+        "label": "$1T",
+        "sub": "May 2023",
+        "at": 0.2
+       },
+       {
+        "label": "$2T",
+        "sub": "March 2024",
+        "at": 1.1
+       },
+       {
+        "label": "$3.3T",
+        "sub": "June 2024",
+        "at": [
+         "jun",
+         1.1
+        ]
+       }
+      ],
+      "out": [
+       "most",
+       -0.95
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "cnbc_mostval",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         457,
+         89,
+         817,
+         128
+        ],
+        "at": [
+         "most",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         19,
+         179,
+         362,
+         128
+        ],
+        "at": [
+         "most",
+         0.18
+        ]
+       }
+      ],
+      "cap": "CNBC, 18 June 2024",
+      "at": [
+       "most",
+       -0.8
+      ]
+     }
+    ]
+   },
+   "start": 102.801,
+   "dur": 11.193,
+   "cues": {
+    "mar": 0.03,
+    "jun": 3.18,
+    "most": 8.13,
+    "L_p6_15": -0.0,
+    "E_p6_15": 10.493
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_15"
+   ],
+   "snd": [
+    [
+     "tick",
+     103.001
+    ],
+    [
+     "tick",
+     103.901
+    ],
+    [
+     "tick",
+     107.081
+    ],
+    [
+     "paper",
+     109.831
+    ],
+    [
+     "mark",
+     110.831
+    ],
+    [
+     "mark",
+     111.111
+    ]
+   ]
+  },
+  {
+   "name": "blackwell",
+   "comp": "t",
+   "props": {
+    "seed": 104,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "pr_blackwell_head",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         19,
+         227,
+         217,
+         37
+        ],
+        "at": 0.6
+       },
+       {
+        "b": [
+         241,
+         18,
+         269,
+         75
+        ],
+        "at": [
+         "bw",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Nvidia newsroom",
+      "out": [
+       "cost",
+       -0.6
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "znum",
+      "cap": "price per chip, Huang says",
+      "text": "$30,000[[\u2013]]40,000",
+      "s": 170,
+      "capAt": [
+       "cost",
+       -0.4
+      ],
+      "at": [
+       "cost",
+       -0.3
+      ],
+      "out": [
+       "ten",
+       -0.65
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "spent developing it: about",
+      "pre": "$",
+      "to": 10,
+      "unit": "B",
+      "capAt": [
+       "ten",
+       -0.5
+      ],
+      "at": [
+       "ten",
+       -0.35
+      ],
+      "dur": 0.8
+     }
+    ]
+   },
+   "start": 113.994,
+   "dur": 11.5,
+   "cues": {
+    "spring": 0.03,
+    "bw": 3.0,
+    "cost": 4.7,
+    "ten": 8.8,
+    "L_p6_16": -0.0,
+    "E_p6_16": 10.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_16"
+   ],
+   "snd": [
+    [
+     "paper",
+     113.994
+    ],
+    [
+     "mark",
+     114.594
+    ],
+    [
+     "mark",
+     116.794
+    ],
+    [
+     "ui",
+     118.394
+    ],
+    [
+     "roll",
+     122.444,
+     123.244
+    ],
+    [
+     "land",
+     123.244
+    ]
+   ]
+  },
+  {
+   "name": "dow",
+   "comp": "t",
+   "props": {
+    "seed": 105,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "spdji_head",
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         12,
+         12,
+         179,
+         67
+        ],
+        "at": 0.5
+       },
+       {
+        "b": [
+         1071,
+         12,
+         276,
+         67
+        ],
+        "at": [
+         "dow",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         12,
+         78,
+         469,
+         67
+        ],
+        "at": [
+         "dow",
+         0.18
+        ]
+       }
+      ],
+      "cap": "S&P Dow Jones Indices, press release, 1 November 2024",
+      "out": [
+       "rep",
+       -0.55
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "zlist",
+      "title": "the Dow Jones Industrial Average, November 2024",
+      "w": 1100,
+      "s": 68,
+      "at": [
+       "rep",
+       -0.4
+      ],
+      "items": [
+       {
+        "text": "Nvidia",
+        "note": "joins",
+        "at": [
+         "rep",
+         -0.2
+        ]
+       },
+       {
+        "text": "Intel",
+        "note": "is replaced",
+        "at": [
+         "intel",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 125.494,
+   "dur": 7.65,
+   "cues": {
+    "nov": 0.03,
+    "dow": 1.54,
+    "rep": 4.2,
+    "intel": 5.84,
+    "L_p6_17": -0.0,
+    "E_p6_17": 6.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_17"
+   ],
+   "snd": [
+    [
+     "paper",
+     125.494
+    ],
+    [
+     "mark",
+     125.994
+    ],
+    [
+     "mark",
+     126.934
+    ],
+    [
+     "mark",
+     127.214
+    ],
+    [
+     "tick",
+     129.494
+    ],
+    [
+     "tick",
+     131.234
+    ]
+   ]
+  },
+  {
+   "name": "cuda5",
+   "comp": "t",
+   "props": {
+    "seed": 106,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "nv_tl_2006",
+      "w": 560,
+      "hl": [
+       {
+        "b": [
+         60,
+         636,
+         112,
+         50
+        ],
+        "at": 0.7
+       }
+      ],
+      "cap": "Nvidia's own history page",
+      "out": [
+       "five",
+       -1.0
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "znum",
+      "cap": "developers writing software for CUDA: an estimated",
+      "to": 5,
+      "unit": "M",
+      "capAt": [
+       "five",
+       -0.8
+      ],
+      "at": [
+       "five",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "a rival can build a chip \u00b7 moving them is a different problem",
+      "subAt": [
+       "moving",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 133.144,
+   "dur": 13.3,
+   "cues": {
+    "rem": 0.03,
+    "five": 4.91,
+    "rival": 7.93,
+    "moving": 9.63,
+    "L_p6_18": -0.0,
+    "E_p6_18": 2.98,
+    "L_p6_19": 3.48,
+    "E_p6_19": 12.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_18",
+    "p6_19"
+   ],
+   "snd": [
+    [
+     "paper",
+     133.144
+    ],
+    [
+     "mark",
+     133.844
+    ],
+    [
+     "roll",
+     137.704,
+     138.704
+    ],
+    [
+     "land",
+     138.704
+    ]
+   ]
+  },
+  {
+   "name": "fy",
+   "comp": "t",
+   "props": {
+    "seed": 107,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "fy26_table",
+      "at": 0.15,
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         1209,
+         116,
+         101,
+         26
+        ],
+        "at": [
+         "r25",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Nvidia results for fiscal 2026 \u00b7 filed with the SEC, 25 February 2026",
+      "out": [
+       "later",
+       -0.6
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 900,
+      "ls": 96,
+      "ss": 28,
+      "at": [
+       "later",
+       -0.4
+      ],
+      "items": [
+       {
+        "label": "$130.5B",
+        "sub": "revenue, year to January 2025",
+        "at": [
+         "later",
+         -0.3
+        ]
+       },
+       {
+        "label": "$215.9B",
+        "sub": "revenue, year to January 2026",
+        "at": [
+         "r26",
+         -0.2
+        ]
+       }
+      ],
+      "foot": "with a profit of [[$120B]]",
+      "footAt": [
+       "profit",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 146.444,
+   "dur": 16.09,
+   "cues": {
+    "fy25": 1.59,
+    "r25": 4.64,
+    "later": 8.28,
+    "r26": 9.2,
+    "profit": 13.26,
+    "L_p6_20": -0.0,
+    "E_p6_20": 7.66,
+    "L_p6_21": 8.16,
+    "E_p6_21": 15.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_20",
+    "p6_21"
+   ],
+   "snd": [
+    [
+     "paper",
+     146.444
+    ],
+    [
+     "mark",
+     150.884
+    ],
+    [
+     "tick",
+     154.424
+    ],
+    [
+     "tick",
+     155.444
+    ]
+   ]
+  },
+  {
+   "name": "split",
+   "comp": "t",
+   "props": {
+    "seed": 108,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "fy26_gaming",
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         15,
+         21,
+         93,
+         30
+        ],
+        "at": [
+         "gaming",
+         -1.2
+        ]
+       },
+       {
+        "b": [
+         1298,
+         101,
+         250,
+         30
+        ],
+        "at": [
+         "gaming",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         96,
+         131,
+         317,
+         30
+        ],
+        "at": [
+         "gaming",
+         0.08
+        ]
+       }
+      ],
+      "cap": "Nvidia results for fiscal 2026 \u00b7 filed with the SEC, 25 February 2026",
+      "out": [
+       "dc",
+       -1.5
+      ],
+      "at": [
+       "where",
+       -0.2
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the data centre business",
+      "pre": "$",
+      "to": 193.7,
+      "dec": 1,
+      "unit": "B",
+      "s": 250,
+      "capAt": [
+       "dc",
+       -1.3
+      ],
+      "at": [
+       "dc",
+       -0.4
+      ],
+      "dur": 1.1,
+      "bar": {
+       "frac": 0.897,
+       "label": "data centre",
+       "rest": "everything else",
+       "at": [
+        "dc",
+        0.3
+       ]
+      }
+     }
+    ]
+   },
+   "start": 162.534,
+   "dur": 11.75,
+   "cues": {
+    "where": 0.41,
+    "gaming": 3.91,
+    "dc": 7.95,
+    "L_p6_22": -0.0,
+    "E_p6_22": 11.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_22"
+   ],
+   "snd": [
+    [
+     "paper",
+     162.444
+    ],
+    [
+     "mark",
+     165.244
+    ],
+    [
+     "mark",
+     166.244
+    ],
+    [
+     "mark",
+     166.524
+    ],
+    [
+     "roll",
+     170.084,
+     171.184
+    ],
+    [
+     "land",
+     171.184
+    ]
+   ]
+  },
+  {
+   "name": "margin",
+   "comp": "t",
+   "props": {
+    "seed": 109,
+    "els": [
+     {
+      "k": "znum",
+      "text": "75[[\u00a2]]",
+      "cap": "of every dollar Nvidia takes in, about",
+      "capAt": 0.3,
+      "at": [
+       "cents",
+       -0.35
+      ],
+      "sub": "is gross profit \u00b7 2026",
+      "subAt": [
+       "gross",
+       -0.3
+      ],
+      "segs": {
+       "n": 4,
+       "fill": 3
+      }
+     }
+    ]
+   },
+   "start": 174.284,
+   "dur": 6.54,
+   "cues": {
+    "cents": 1.6,
+    "gross": 4.96,
+    "L_p6_23": -0.0,
+    "E_p6_23": 5.94
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_23"
+   ],
+   "snd": [
+    [
+     "ui",
+     175.534
+    ],
+    [
+     "ticks",
+     175.534,
+     3,
+     0.22
+    ]
+   ]
+  },
+  {
+   "name": "money",
+   "comp": "t",
+   "props": {
+    "seed": 110,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "not long before, worth less than",
+      "text": "$10[[B]]",
+      "s": 260,
+      "capAt": 0.4,
+      "at": [
+       "ten",
+       -0.35
+      ],
+      "sub": "in total",
+      "out": [
+       "q",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "the start of 2025 \u00b7 one question follows it everywhere",
+      "text": "Where is all this money actually [[coming from?]]",
+      "s": 88,
+      "w": 1300,
+      "at": [
+       "q",
+       -0.2
+      ],
+      "type": 1.7,
+      "typeAt": [
+       "where",
+       -0.25
+      ]
+     }
+    ]
+   },
+   "start": 180.824,
+   "dur": 14.731,
+   "cues": {
+    "ten": 2.91,
+    "q": 7.95,
+    "where": 10.8,
+    "L_p6_24": -0.0,
+    "E_p6_24": 5.37,
+    "L_p6_25": 5.97,
+    "E_p6_25": 13.131
+   },
+   "enter": "cut",
+   "lines": [
+    "p6_24",
+    "p6_25"
+   ],
+   "snd": [
+    [
+     "ui",
+     183.384
+    ],
+    [
+     "type",
+     188.574,
+     1.7,
+     14
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p6_01",
+   "start": 10.15,
+   "dur": 6.919,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p6_01.wav",
+   "text": "ChatGPT changes everything for Nvidia. Not because of what it is... because of what it runs on."
+  },
+  {
+   "id": "p6_02",
+   "start": 17.569,
+   "dur": 3.765,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_02.wav",
+   "text": "It was reportedly built on about ten thousand Nvidia chips."
+  },
+  {
+   "id": "p6_03",
+   "start": 21.934,
+   "dur": 9.84,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_03.wav",
+   "text": "And now every big technology company wants a ChatGPT of its own. Google's parent, Alphabet. Meta. A wave of heavily funded startups."
+  },
+  {
+   "id": "p6_04",
+   "start": 32.224,
+   "dur": 5.12,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_04.wav",
+   "text": "They all need the same thing. And one company has about eighty percent of that market."
+  },
+  {
+   "id": "p6_05",
+   "start": 37.944,
+   "dur": 6.44,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_05.wav",
+   "text": "So what are they actually buying? In 2023, the chip everyone wants is called the H one hundred."
+  },
+  {
+   "id": "p6_06",
+   "start": 44.834,
+   "dur": 8.58,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_06.wav",
+   "text": "One investment bank estimates that it costs Nvidia about $3,300 to make... and sells for twenty-five to thirty thousand."
+  },
+  {
+   "id": "p6_07",
+   "start": 54.114,
+   "dur": 4.43,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_07.wav",
+   "text": "The moment the rest of the world finds out is May 24th, 2023."
+  },
+  {
+   "id": "p6_08",
+   "start": 59.044,
+   "dur": 6.205,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_08.wav",
+   "text": "Nvidia reports revenue of $7.19 billion for the quarter. Fine. Nothing special."
+  },
+  {
+   "id": "p6_09",
+   "start": 65.849,
+   "dur": 5.11,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p6_09.wav",
+   "text": "Then it gives its forecast for the next three months. Eleven billion."
+  },
+  {
+   "id": "p6_10",
+   "start": 71.459,
+   "dur": 5.36,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_10.wav",
+   "text": "That's a company telling you its sales are about to jump by more than half... in ninety days."
+  },
+  {
+   "id": "p6_11",
+   "start": 77.519,
+   "dur": 8.26,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_11.wav",
+   "text": "The next day, the stock rises twenty-four percent. Nvidia adds $184 billion of value in a single session."
+  },
+  {
+   "id": "p6_12",
+   "start": 86.279,
+   "dur": 3.34,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_12.wav",
+   "text": "Before the month is over, it's worth a trillion dollars."
+  },
+  {
+   "id": "p6_13",
+   "start": 90.319,
+   "dur": 5.7,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_13.wav",
+   "text": "And it doesn't stop. The stock finishes 2023 up 237 percent."
+  },
+  {
+   "id": "p6_14",
+   "start": 96.469,
+   "dur": 5.732,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_14.wav",
+   "text": "In the first nine months of that year, Nvidia's profit is more than six times what it was the year before."
+  },
+  {
+   "id": "p6_15",
+   "start": 102.801,
+   "dur": 10.493,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_15.wav",
+   "text": "March 2024: two trillion. June 2024: 3.3 trillion... and for the first time, the most valuable company in the world."
+  },
+  {
+   "id": "p6_16",
+   "start": 113.994,
+   "dur": 10.9,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_16.wav",
+   "text": "That spring, Huang says the next generation, called Blackwell, will cost between thirty and forty thousand dollars a chip. And that Nvidia spent about ten billion dollars developing it."
+  },
+  {
+   "id": "p6_17",
+   "start": 125.494,
+   "dur": 6.85,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p6_17.wav",
+   "text": "That November, it joins the Dow Jones Industrial Average. The company it replaces this time... is Intel."
+  },
+  {
+   "id": "p6_18",
+   "start": 133.144,
+   "dur": 2.98,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_18.wav",
+   "text": "Remember the decade Wall Street spent complaining about Kooda?"
+  },
+  {
+   "id": "p6_19",
+   "start": 136.624,
+   "dur": 9.12,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_19.wav",
+   "text": "By now, an estimated five million developers write software for it. A rival can build a chip. Moving five million programmers is a different problem."
+  },
+  {
+   "id": "p6_20",
+   "start": 146.444,
+   "dur": 7.66,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_20.wav",
+   "text": "For the financial year that ends in January 2025, Nvidia's revenue is $130.5 billion."
+  },
+  {
+   "id": "p6_21",
+   "start": 154.604,
+   "dur": 7.23,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_21.wav",
+   "text": "A year later: $215.9 billion. With a profit of $120 billion."
+  },
+  {
+   "id": "p6_22",
+   "start": 162.534,
+   "dur": 11.05,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_22.wav",
+   "text": "And look at where it comes from. The gaming business that built Nvidia brings in $16 billion that year. The data centre business brings in $193.7 billion."
+  },
+  {
+   "id": "p6_23",
+   "start": 174.284,
+   "dur": 5.94,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_23.wav",
+   "text": "By 2026, about seventy-five cents of every dollar Nvidia takes in is gross profit."
+  },
+  {
+   "id": "p6_24",
+   "start": 180.824,
+   "dur": 5.37,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_24.wav",
+   "text": "This is a company that, not long before, was worth less than ten billion dollars in total."
+  },
+  {
+   "id": "p6_25",
+   "start": 186.794,
+   "dur": 7.161,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p6_25.wav",
+   "text": "But at the start of 2025, one question starts following it everywhere. Where is all this money actually coming from?"
+  }
+ ]
+}

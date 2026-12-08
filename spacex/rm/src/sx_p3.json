@@ -1,0 +1,1383 @@
+{
+ "total": 138.868,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "What do you change after three failures?",
+    "n": 3,
+    "title": "One Number",
+    "photo": "crescent_earth",
+    "cap": "A crescent Earth, photographed by the Artemis II crew, April 2026 \u00b7 Photo: NASA",
+    "pos": "30% 50%",
+    "b": 0.8
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "engine",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "space_timing",
+      "w": 1380,
+      "hl": [
+       {
+        "b": [
+         1066,
+         56,
+         178,
+         70
+        ],
+        "at": [
+         "re",
+         -1.2
+        ]
+       },
+       {
+        "b": [
+         56,
+         124,
+         131,
+         70
+        ],
+        "at": [
+         "re",
+         -0.92
+        ]
+       }
+      ],
+      "cap": "Space.com, August 2008",
+      "out": [
+       "re",
+       -0.6
+      ],
+      "at": 0.3
+     },
+     {
+      "k": "engines",
+      "y": 170,
+      "n": 1,
+      "size": 580,
+      "at": [
+       "re",
+       -0.4
+      ],
+      "lit": [
+       "push",
+       -0.2
+      ],
+      "x": 670
+     },
+     {
+      "k": "t",
+      "y": 850,
+      "at": [
+       "push",
+       -0.2
+      ],
+      "text": "a new engine: still pushing after shutdown",
+      "s": 46,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 44
+   },
+   "start": 9.6,
+   "dur": 9.479,
+   "cues": {
+    "wrong": 1.22,
+    "re": 3.859,
+    "push": 6.219,
+    "shut": 7.769,
+    "L_p3_01": 0.0,
+    "E_p3_01": 2.719,
+    "L_p3_02": 3.019,
+    "E_p3_02": 9.079
+   },
+   "enter": "fade",
+   "lines": [
+    "p3_01",
+    "p3_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.6
+    ],
+    [
+     "mark",
+     12.259
+    ],
+    [
+     "mark",
+     12.539
+    ],
+    [
+     "ticks",
+     15.619,
+     1,
+     0.06
+    ]
+   ]
+  },
+  {
+   "name": "gap",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "gap",
+      "y": 210,
+      "w": 1420,
+      "h": 400,
+      "at": [
+       "gap",
+       -0.2
+      ],
+      "moveAt": [
+       "fix",
+       0.2
+      ],
+      "x": 250,
+      "out": [
+       "words",
+       -0.55
+      ]
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "two",
+       -0.5
+      ],
+      "text": "\u201ca second or two more\u201d",
+      "s": 64,
+      "out": [
+       "words",
+       -0.55
+      ],
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 892,
+      "at": [
+       "two",
+       0.6
+      ],
+      "text": "what would have saved the rocket, Musk tells reporters",
+      "s": 32,
+      "c": "sub",
+      "out": [
+       "words",
+       -0.55
+      ],
+      "cx": true
+     },
+     {
+      "k": "zshot",
+      "src": "koe_number",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         202,
+         222,
+         577,
+         37
+        ],
+        "at": [
+         "num",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "Hans Koenigsmann, NASA oral history, 15 January 2013",
+      "at": [
+       "words",
+       -0.35
+      ]
+     }
+    ],
+    "seed": 45,
+    "fit": [
+     1.14,
+     0,
+     30,
+     960,
+     540
+    ]
+   },
+   "start": 19.079,
+   "dur": 21.16,
+   "cues": {
+    "gap": 0.03,
+    "half": 3.17,
+    "long": 4.96,
+    "two": 7.73,
+    "fix": 10.88,
+    "part": 13.33,
+    "words": 14.59,
+    "num": 18.3,
+    "else": 19.45,
+    "L_p3_03": 0.0,
+    "E_p3_03": 6.06,
+    "L_p3_04": 6.36,
+    "E_p3_04": 10.37,
+    "L_p3_05": 10.67,
+    "E_p3_05": 14.1,
+    "L_p3_06": 14.4,
+    "E_p3_06": 20.36
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_03",
+    "p3_04",
+    "p3_05",
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     18.909
+    ],
+    [
+     "whoosh1",
+     30.159
+    ],
+    [
+     "paper",
+     33.019
+    ],
+    [
+     "mark",
+     37.079
+    ]
+   ]
+  },
+  {
+   "name": "c17",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 46,
+    "map": {
+     "keys": [
+      [
+       0,
+       1230,
+       470,
+       3.2
+      ],
+      [
+       4.5,
+       1010,
+       545,
+       2.6
+      ]
+     ],
+     "pins": [
+      {
+       "p": "la",
+       "at": 0.2,
+       "label": "Los Angeles"
+      },
+      {
+       "p": "omelek",
+       "at": [
+        "plane",
+        0.3
+       ],
+       "label": "Omelek",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": "la",
+       "b": "omelek",
+       "at": [
+        "flown",
+        -0.3
+       ],
+       "d": 3.6,
+       "lift": 0.12,
+       "head": true
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 40.239,
+   "dur": 4.18,
+   "cues": {
+    "flown": 1.01,
+    "plane": 2.4,
+    "L_p3_07": 0.0,
+    "E_p3_07": 3.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.439
+    ],
+    [
+     "ui",
+     42.939
+    ],
+    [
+     "whoosh1",
+     40.949
+    ]
+   ]
+  },
+  {
+   "name": "crumple",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "crumple",
+      "y": 330,
+      "w": 1260,
+      "at": 0.1,
+      "hitAt": [
+       "dam",
+       -0.1
+      ],
+      "x": 330,
+      "out": [
+       "weeks",
+       -0.95
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "repaired on the island in about",
+      "text": "2 [[weeks]]",
+      "s": 240,
+      "capAt": [
+       "weeks",
+       -0.75
+      ],
+      "at": [
+       "weeks",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 47,
+    "fit": [
+     1.3,
+     0,
+     0,
+     960,
+     540
+    ]
+   },
+   "start": 44.419,
+   "dur": 6.89,
+   "cues": {
+    "way": 0.03,
+    "press": 1.39,
+    "dam": 1.97,
+    "rep": 4.05,
+    "weeks": 5.52,
+    "L_p3_08": 0.0,
+    "E_p3_08": 3.56,
+    "L_p3_09": 3.86,
+    "E_p3_09": 6.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08",
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     44.519
+    ],
+    [
+     "thud",
+     46.289
+    ],
+    [
+     "ui",
+     49.439
+    ]
+   ]
+  },
+  {
+   "name": "ratsat",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "veh",
+      "y": 110,
+      "kind": "falcon1",
+      "h": 840,
+      "at": 0,
+      "x": 520
+     },
+     {
+      "k": "znum",
+      "dx": 320,
+      "cap": "no customer on board this time, just",
+      "to": 165,
+      "unit": " kg",
+      "s": 240,
+      "capAt": 0.3,
+      "at": [
+       "kg",
+       -0.5
+      ],
+      "dur": 0.9,
+      "sub": "of dead weight \u00b7 the team calls it [[Ratsat]]",
+      "subAt": [
+       "dead",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 48
+   },
+   "start": 51.309,
+   "dur": 7.04,
+   "cues": {
+    "cust": 0.29,
+    "kg": 2.39,
+    "dead": 4.1,
+    "rat": 5.79,
+    "L_p3_10": 0.0,
+    "E_p3_10": 6.64
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "roll",
+     53.199,
+     54.099
+    ],
+    [
+     "land",
+     54.099
+    ]
+   ]
+  },
+  {
+   "name": "count",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Falcon 1, flight four",
+      "text": "September [[28]] 2008",
+      "at": 0.15,
+      "sub": "the smoothest countdown of them all, Musk will say",
+      "subAt": [
+       "smooth",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 49
+   },
+   "start": 58.349,
+   "dur": 6.26,
+   "cues": {
+    "date": 0.03,
+    "smooth": 4.0,
+    "L_p3_11": 0.0,
+    "E_p3_11": 2.31,
+    "L_p3_12": 2.61,
+    "E_p3_12": 5.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11",
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     58.499
+    ]
+   ]
+  },
+  {
+   "name": "sep4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "f1_launch",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Falcon 1 lifts off from Omelek Island \u00b7 Photo: SpaceX \u00b7 CC0 \u00b7 Wikimedia Commons",
+      "label": "Falcon 1, flight four",
+      "sub": "Omelek Island, 28 September 2008",
+      "pos": "50% 30%",
+      "org": "72% 30%",
+      "zoom": [
+       1.04,
+       1.2
+      ],
+      "labAt": 0.3,
+      "out": [
+       "burn",
+       -0.6
+      ]
+     },
+     {
+      "k": "staging",
+      "y": 110,
+      "h": 840,
+      "at": [
+       "burn",
+       -0.45
+      ],
+      "sepAt": [
+       "sep",
+       0.2
+      ],
+      "okAt": [
+       "alone",
+       -0.2
+      ],
+      "x": 800
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 64.609,
+   "dur": 7.999,
+   "cues": {
+    "lift": 0.03,
+    "burn": 1.94,
+    "sep": 3.05,
+    "alone": 6.39,
+    "L_p3_13": 0.0,
+    "E_p3_13": 4.22,
+    "L_p3_14": 4.52,
+    "E_p3_14": 7.499
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13",
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     66.099
+    ],
+    [
+     "lock",
+     67.859
+    ],
+    [
+     "whoosh1",
+     70.799
+    ]
+   ]
+  },
+  {
+   "name": "orbit",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "orbit",
+      "y": 70,
+      "size": 800,
+      "at": 0,
+      "goAt": [
+       "first",
+       -0.6
+      ],
+      "label": "FALCON 1 \u00b7 IN ORBIT",
+      "x": 560
+     },
+     {
+      "k": "t",
+      "y": 950,
+      "at": [
+       "first",
+       -0.3
+      ],
+      "text": "the first privately built liquid-fuelled rocket to reach orbit",
+      "s": 40,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 51,
+    "fit": [
+     1.067,
+     -34.0,
+     -94.0,
+     994.0,
+     622.0
+    ]
+   },
+   "start": 72.608,
+   "dur": 5.518,
+   "cues": {
+    "first": 1.18,
+    "liquid": 2.56,
+    "orbit": 3.91,
+    "L_p3_15": 0.0,
+    "E_p3_15": 4.818
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.608
+    ],
+    [
+     "whoosh1",
+     73.188
+    ]
+   ]
+  },
+  {
+   "name": "charm",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\u201cAs the saying goes, the fourth time\u2019s the [[charm]].\u201d",
+      "s": 80,
+      "at": [
+       "tells",
+       0.5
+      ],
+      "by": "Elon Musk, to his employees",
+      "byAt": [
+       "charm",
+       0.5
+      ],
+      "out": [
+       "best",
+       -0.9
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cThis is one of the [[best days]] of my life.\u201d",
+      "s": 88,
+      "at": [
+       "best",
+       -0.7
+      ],
+      "by": "Elon Musk, to his employees"
+     }
+    ],
+    "seed": 52
+   },
+   "start": 78.126,
+   "dur": 8.54,
+   "cues": {
+    "tells": 0.35,
+    "charm": 3.15,
+    "best": 6.42,
+    "L_p3_16": 0.0,
+    "E_p3_16": 4.56,
+    "L_p3_17": 4.86,
+    "E_p3_17": 8.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_16",
+    "p3_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "kimbal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "top": "mission control, 28 September 2008",
+      "name": "Kimbal Musk",
+      "role": "Elon's brother",
+      "quote": "\u201cEveryone burst into [[tears]].\u201d",
+      "at": 0.15,
+      "quoteAt": [
+       "tears",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 53
+   },
+   "start": 86.666,
+   "dur": 4.9,
+   "cues": {
+    "bro": 0.03,
+    "room": 1.39,
+    "tears": 2.94,
+    "L_p3_18": 0.0,
+    "E_p3_18": 4.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_18"
+   ],
+   "snd": [
+    [
+     "pop",
+     86.816
+    ]
+   ]
+  },
+  {
+   "name": "alive",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "SpaceX, autumn 2008",
+      "w": 900,
+      "s": 50,
+      "at": 0.25,
+      "items": [
+       {
+        "text": "Orbit",
+        "note": "reached",
+        "at": 0.4
+       },
+       {
+        "text": "A customer big enough",
+        "note": "none yet",
+        "at": [
+         "cust",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 54
+   },
+   "start": 91.566,
+   "dur": 6.69,
+   "cues": {
+    "orbit": 0.15,
+    "pay": 0.95,
+    "cust": 3.91,
+    "alive": 5.28,
+    "L_p3_19": 0.0,
+    "E_p3_19": 6.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_19"
+   ],
+   "snd": [
+    [
+     "tick",
+     91.966
+    ],
+    [
+     "tick",
+     95.276
+    ]
+   ]
+  },
+  {
+   "name": "crs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "December [[23]] 2008",
+      "at": [
+       "date",
+       -0.1
+      ],
+      "out": [
+       "nasa",
+       -0.5
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "iss",
+      "ext": "jpg",
+      "at": [
+       "nasa",
+       -0.4
+      ],
+      "credit": "The International Space Station, 2021 \u00b7 Photo: NASA",
+      "label": "The International Space Station",
+      "sub": "twelve cargo flights, awarded by NASA",
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "twelve",
+       -0.3
+      ],
+      "out": [
+       "worth",
+       -0.6
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "a contract worth up to",
+      "pre": "$",
+      "to": 1.6,
+      "dec": 1,
+      "unit": "B",
+      "at": [
+       "worth",
+       -0.3
+      ],
+      "dur": 1.1,
+      "sub": "Commercial Resupply Services"
+     }
+    ],
+    "seed": 55,
+    "flat": true
+   },
+   "start": 98.256,
+   "dur": 12.56,
+   "cues": {
+    "date": 0.19,
+    "nasa": 3.67,
+    "twelve": 5.14,
+    "iss": 6.65,
+    "worth": 9.14,
+    "L_p3_20": -0.0,
+    "E_p3_20": 3.34,
+    "L_p3_21": 3.64,
+    "E_p3_21": 12.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_20",
+    "p3_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     98.346
+    ],
+    [
+     "roll",
+     107.096,
+     108.196
+    ],
+    [
+     "land",
+     108.196
+    ]
+   ]
+  },
+  {
+   "name": "rival",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "the rival bid: the PlanetSpace team",
+      "w": 900,
+      "s": 54,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "Boeing",
+        "at": [
+         "boe",
+         -0.15
+        ]
+       },
+       {
+        "text": "Lockheed Martin",
+        "at": [
+         "lock",
+         -0.1
+        ]
+       }
+      ],
+      "out": [
+       "lost",
+       -0.45
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "sp_crs",
+      "w": 1400,
+      "hl": [],
+      "cap": "Space.com, December 2008",
+      "at": [
+       "lost",
+       -0.35
+      ]
+     }
+    ],
+    "seed": 56
+   },
+   "start": 110.816,
+   "dur": 5.81,
+   "cues": {
+    "rival": 0.12,
+    "boe": 1.46,
+    "lock": 2.01,
+    "lost": 4.64,
+    "L_p3_22": -0.0,
+    "E_p3_22": 5.41
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_22"
+   ],
+   "snd": [
+    [
+     "tick",
+     112.126
+    ],
+    [
+     "tick",
+     112.726
+    ],
+    [
+     "paper",
+     114.806
+    ]
+   ]
+  },
+  {
+   "name": "loveyou",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "when NASA called",
+      "text": "\u201cI [[love]] you guys.\u201d",
+      "s": 128,
+      "wt": 700,
+      "at": 0.3,
+      "textAt": [
+       "love",
+       -0.5
+      ],
+      "by": "Elon Musk, as he told CBS in 2014",
+      "byAt": [
+       "love",
+       0.6
+      ]
+     }
+    ],
+    "seed": 57
+   },
+   "start": 116.626,
+   "dur": 5.08,
+   "cues": {
+    "called": 0.97,
+    "blurt": 2.19,
+    "love": 3.36,
+    "L_p3_23": -0.0,
+    "E_p3_23": 4.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_23"
+   ],
+   "snd": []
+  },
+  {
+   "name": "xmas",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "the next day",
+      "text": "December [[24]] 2008",
+      "at": 0.15,
+      "sub": "Tesla's funding round closes, with hours to spare",
+      "subAt": [
+       "round",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 58
+   },
+   "start": 121.706,
+   "dur": 6.4,
+   "cues": {
+    "next": 0.12,
+    "eve": 0.87,
+    "round": 1.95,
+    "tesla": 3.14,
+    "hours": 4.95,
+    "L_p3_24": -0.0,
+    "E_p3_24": 6.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_24"
+   ],
+   "snd": [
+    [
+     "ui",
+     121.856
+    ]
+   ]
+  },
+  {
+   "name": "pres",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_shotwell_a",
+      "pos": "50% 20%",
+      "name": "Gwynne Shotwell",
+      "role": "president of SpaceX",
+      "at": 0.1,
+      "nameAt": [
+       "pres",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 59
+   },
+   "start": 128.106,
+   "dur": 2.67,
+   "cues": {
+    "pres": 0.98,
+    "L_p3_25": -0.0,
+    "E_p3_25": 2.27
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_25"
+   ],
+   "snd": [
+    [
+     "pop",
+     128.206
+    ]
+   ]
+  },
+  {
+   "name": "never",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "lineup",
+      "y": 90,
+      "px": 11,
+      "base": 830,
+      "gap": 240,
+      "items": [
+       {
+        "kind": "falcon1",
+        "name": "Falcon 1",
+        "at": 0.3,
+        "note": "reached orbit once"
+       },
+       {
+        "kind": "falcon9",
+        "name": "Falcon 9",
+        "at": [
+         "f9",
+         -0.4
+        ],
+        "note": "what NASA hired",
+        "hi": true,
+        "m": 55
+       }
+      ],
+      "x": 440
+     },
+     {
+      "k": "t",
+      "y": 420,
+      "at": [
+       "hired",
+       -0.3
+      ],
+      "text": "the rocket NASA has just hired",
+      "s": 46,
+      "c": "sub",
+      "x": 1060
+     },
+     {
+      "k": "t",
+      "y": 490,
+      "at": [
+       "flown",
+       -0.5
+      ],
+      "text": "has never flown",
+      "s": 84,
+      "w": 700,
+      "x": 1060
+     }
+    ],
+    "seed": 60,
+    "fit": [
+     1.0,
+     -94.0,
+     -24.0,
+     1054.0,
+     566.0
+    ]
+   },
+   "start": 130.776,
+   "dur": 7.792,
+   "cues": {
+    "detail": 0.58,
+    "hired": 2.94,
+    "f9": 3.92,
+    "flown": 5.31,
+    "L_p3_26": -0.0,
+    "E_p3_26": 6.292
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_26"
+   ],
+   "snd": [
+    [
+     "tick",
+     131.076
+    ],
+    [
+     "tick",
+     134.296
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 9.6,
+   "dur": 2.719,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_01.wav",
+   "text": "So what actually went wrong on flight three?"
+  },
+  {
+   "id": "p3_02",
+   "start": 12.619,
+   "dur": 6.06,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_02.wav",
+   "text": "SpaceX had redesigned its engine. And the new one kept pushing for a moment after it shut down."
+  },
+  {
+   "id": "p3_03",
+   "start": 19.079,
+   "dur": 6.06,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_03.wav",
+   "text": "The gap between engine shutdown and stage separation was one and a half seconds. It wasn't long enough."
+  },
+  {
+   "id": "p3_04",
+   "start": 25.439,
+   "dur": 4.01,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_04.wav",
+   "text": "Musk tells reporters that a second or two more would have saved the rocket."
+  },
+  {
+   "id": "p3_05",
+   "start": 29.749,
+   "dur": 3.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_05.wav",
+   "text": "So the fix isn't a new engine. It isn't even a new part."
+  },
+  {
+   "id": "p3_06",
+   "start": 33.479,
+   "dur": 5.96,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_06.wav",
+   "text": "In Koenigsmann's words: between the third and the fourth flight, we changed one number. Nothing else."
+  },
+  {
+   "id": "p3_07",
+   "start": 40.239,
+   "dur": 3.88,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_07.wav",
+   "text": "The fourth rocket is flown out to the Pacific in a military cargo plane."
+  },
+  {
+   "id": "p3_08",
+   "start": 44.419,
+   "dur": 3.56,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_08.wav",
+   "text": "On the way, the change in air pressure damages the rocket's body."
+  },
+  {
+   "id": "p3_09",
+   "start": 48.279,
+   "dur": 2.53,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_09.wav",
+   "text": "It's repaired on the island in about two weeks."
+  },
+  {
+   "id": "p3_10",
+   "start": 51.309,
+   "dur": 6.64,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_10.wav",
+   "text": "There's no customer on board this time. Just a hundred and sixty-five kilos of dead weight that the team calls Ratsat."
+  },
+  {
+   "id": "p3_11",
+   "start": 58.349,
+   "dur": 2.31,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_11.wav",
+   "text": "September 28th, 2008."
+  },
+  {
+   "id": "p3_12",
+   "start": 60.959,
+   "dur": 3.25,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_12.wav",
+   "text": "Musk will later call it the smoothest countdown of them all."
+  },
+  {
+   "id": "p3_13",
+   "start": 64.609,
+   "dur": 4.22,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_13.wav",
+   "text": "Liftoff. The first stage burns out. The stages separate."
+  },
+  {
+   "id": "p3_14",
+   "start": 69.129,
+   "dur": 2.979,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_14.wav",
+   "text": "And this time, the second stage flies on alone."
+  },
+  {
+   "id": "p3_15",
+   "start": 72.608,
+   "dur": 4.818,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_15.wav",
+   "text": "Falcon One becomes the first privately built liquid-fuelled rocket to reach orbit."
+  },
+  {
+   "id": "p3_16",
+   "start": 78.126,
+   "dur": 4.56,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_16.wav",
+   "text": "Musk tells his employees: as the saying goes, the fourth time's the charm."
+  },
+  {
+   "id": "p3_17",
+   "start": 82.986,
+   "dur": 3.18,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_17.wav",
+   "text": "And then: this is one of the best days of my life."
+  },
+  {
+   "id": "p3_18",
+   "start": 86.666,
+   "dur": 4.4,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_18.wav",
+   "text": "His brother Kimbal remembers the room. Everyone burst into tears."
+  },
+  {
+   "id": "p3_19",
+   "start": 91.566,
+   "dur": 6.29,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_19.wav",
+   "text": "But reaching orbit doesn't pay anyone's salary. SpaceX still needs a customer big enough to keep it alive."
+  },
+  {
+   "id": "p3_20",
+   "start": 98.256,
+   "dur": 3.34,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_20.wav",
+   "text": "On December 23rd, 2008, it gets one."
+  },
+  {
+   "id": "p3_21",
+   "start": 101.896,
+   "dur": 8.42,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_21.wav",
+   "text": "NASA awards SpaceX twelve cargo flights to the International Space Station. A contract worth up to 1.6 billion dollars."
+  },
+  {
+   "id": "p3_22",
+   "start": 110.816,
+   "dur": 5.41,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_22.wav",
+   "text": "A rival team that included Boeing and Lockheed Martin had bid for the same work. It lost."
+  },
+  {
+   "id": "p3_23",
+   "start": 116.626,
+   "dur": 4.58,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_23.wav",
+   "text": "Musk says that when NASA called, he just blurted it out: I love you guys."
+  },
+  {
+   "id": "p3_24",
+   "start": 121.706,
+   "dur": 6.0,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_24.wav",
+   "text": "The next day, Christmas Eve, the funding round that keeps Tesla alive closes with hours to spare."
+  },
+  {
+   "id": "p3_25",
+   "start": 128.106,
+   "dur": 2.27,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_25.wav",
+   "text": "Shotwell is made president of the company."
+  },
+  {
+   "id": "p3_26",
+   "start": 130.776,
+   "dur": 6.292,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p3_26.wav",
+   "text": "There's just one detail. The rocket NASA has just hired, the Falcon Nine... has never flown."
+  }
+ ],
+ "t0": 349.408
+}

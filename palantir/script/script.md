@@ -1,0 +1,188 @@
+# The Story of Palantir: script
+
+- `co01` In 2016, a software company from Silicon Valley sued the United States Army.  _[S5 S2]_
+- `co02` It said the Army had broken a law from 1994.  _[S3]_
+- `co03` The Army, it argued, had never properly checked whether software already on the market could do the job.  _[S3]_
+- `co04` Instead, it had spent more than a decade, and $3 billion, building its own.  _[S3]_
+- `co05` A federal judge agreed with the company. She found that the Army had acted "in an arbitrary and capricious manner".  _[S4]_
+- `co06` Nine years later, the same Army signed a deal with the same company, worth up to $10 billion.  _[S6]_
+- `co07` And in November 2026, that company reported something that had never happened in its history.  _[S1]_
+- `co08` For the first time, more of its American revenue came from businesses than from the government.  _[S1]_
+- `co09` Its name comes from The Lord of the Rings.  _[S10]_
+- `co10` A palantír is a seeing stone: a way to watch events from far away.  _[S10]_
+- `co11` This is the story of Palantir.
+- `co12` Built for spies, it sued the Army, and it is now valued at hundreds of billions of dollars.  _[S2 S8 S4 S28]_
+- `p1_01` Silicon Valley, 2003.  _[S2]_
+- `p1_02` Peter Thiel had co-founded PayPal.  _[S29]_
+- `p1_03` And PayPal had built software to catch fraud.  _[S9]_
+- `p1_04` Out of that software, Thiel and his partners developed a new company.  _[S9]_
+- `p1_05` It would build software for America's intelligence community.  _[S2]_
+- `p1_06` The co-founders included two Stanford computer science graduates, Joe Lonsdale and Stephen Cohen, and a PayPal engineer, Nathan Gettings.  _[S29]_
+- `p1_07` And one of Thiel's classmates from Stanford: Alex Karp.  _[S29]_
+- `p1_08` Karp had studied at Haverford College, and at Stanford Law School.  _[S11]_
+- `p1_09` Then he went to Germany, and earned a doctorate in social theory at Goethe University in Frankfurt.  _[S11 S29]_
+- `p1_10` In London, he had set up a firm that invested money for wealthy clients.  _[S29]_
+- `p1_11` By 2004, he was Palantir's chief executive.  _[S29]_
+- `p1_12` The name came from J. R. R. Tolkien.  _[S10]_
+- `p1_13` In The Lord of the Rings, the palantírs are seeing stones. They let their users talk to each other, and see events far away, or long ago.  _[S10]_
+- `p1_14` And in the story, a palantír used carelessly puts the whole world in danger.  _[S10]_
+- `p1_15` The company needed money. An early cheque came from an unusual investor.  _[S8]_
+- `p1_16` In-Q-Tel: the venture capital arm of the CIA.  _[S8]_
+- `p1_17` It put in $2 million.  _[S8]_
+- `p1_18` And the CIA became one of Palantir's signature clients.  _[S8]_
+- `p1_19` Years later, it would write: "Our early days with the U.S. intelligence community informed our development approach."  _[S2]_
+- `p1_20` Its platform for governments was called Gotham.  _[S3]_
+- `p1_21` And Karp would sum up what it was for in eight words: "to target terrorists and to keep soldiers safe".  _[S2]_
+- `p1_22` For a company that worked in secret, its first big headline was not one it wanted.
+- `p2_01` February 2011.  _[S30]_
+- `p2_02` The head of a security company called HBGary Federal claimed his firm had penetrated the hacker group Anonymous.  _[S30]_
+- `p2_03` He told the Financial Times he had collected information on its core leaders, "including many of their real names".  _[S30]_
+- `p2_04` Anonymous struck back.  _[S30]_
+- `p2_05` It broke into HBGary Federal's server, and took tens of thousands of internal emails and documents.  _[S30]_
+- `p2_06` Then it published them.  _[S31]_
+- `p2_07` Among the files was a presentation called "The WikiLeaks Threat".  _[S30]_
+- `p2_08` It had been prepared for Bank of America, by three companies.  _[S30]_
+- `p2_09` HBGary Federal. Berico Technologies. And Palantir.  _[S30]_
+- `p2_10` It described ways to undermine WikiLeaks.  _[S30]_
+- `p2_11` And part of the plan was to pressure a journalist, Glenn Greenwald, to stop supporting it.  _[S12]_
+- `p2_12` Palantir cut its ties with HBGary Federal.  _[S30]_
+- `p2_13` And Alex Karp put out a statement.  _[S12]_
+- `p2_14` "The right to free speech and the right to privacy are critical to a flourishing democracy."  _[S12]_
+- `p2_15` "I want to publicly apologize to progressive organizations in general, and Mr. Greenwald in particular, for any involvement that we may have had in these matters."  _[S12]_
+- `p2_16` It was not the last time Palantir would have to answer for how its tools might be used.
+- `p3_01` The US Army had its own intelligence software.  _[S3]_
+- `p3_02` It was called the Distributed Common Ground System.  _[S5]_
+- `p3_03` It had taken more than a decade and $3 billion to develop.  _[S3]_
+- `p3_04` And, as the trade paper Defense News put it, it had been "marred by controversy".  _[S3]_
+- `p3_05` Palantir said its own platform, Gotham, did what the Army was trying to build, at a much lower cost.  _[S3]_
+- `p3_06` At the end of 2015, the Army asked for bids on the next version.  _[S4]_
+- `p3_07` The way it was written, Palantir said, a product like its own was shut out.  _[S5]_
+- `p3_08` So, in 2016, Palantir sued the United States Army.  _[S5]_
+- `p3_09` Its case rested on a law from 1994.  _[S3]_
+- `p3_10` The Army, Palantir argued, had never properly checked whether products already on the market could meet its needs.  _[S3]_
+- `p3_11` Its lawyers called the Army's plans "illegal and irrational".  _[S3]_
+- `p3_12` On the 31st of October 2016, the judge ruled for Palantir.  _[S3]_
+- `p3_13` Her written opinion came three days later.  _[S4]_
+- `p3_14` Judge Marian Blank Horn found that "the Army acted in an arbitrary and capricious manner".  _[S4]_
+- `p3_15` So far, she wrote, the Army had failed to do what the law required.  _[S4]_
+- `p3_16` And she barred it from awarding the contract.  _[S4]_
+- `p3_17` Palantir's lead lawyer said the Army "didn't listen when Palantir repeatedly told them that they could do this on a fixed-price, commercial-item basis".  _[S3]_
+- `p3_18` The Army rethought its plan.  _[S5]_
+- `p3_19` In March 2018, it picked two companies for the work: Raytheon, and Palantir.  _[S5]_
+- `p3_20` A year later, the two went head to head.  _[S5]_
+- `p3_21` And in March 2019, Palantir won.  _[S5]_
+- `p3_22` A contract worth $876 million, over ten years.  _[S5]_
+- `p3_23` The company that had taken the Army to court was now building the Army's software.  _[S5]_
+- `p4_01` In August 2020, Palantir filed to go public.  _[S2]_
+- `p4_02` Its filing gave a new address: 1555 Blake Street, Denver, Colorado.  _[S2]_
+- `p4_03` And it opened with a letter from Alex Karp.  _[S2]_
+- `p4_04` "Our company was founded in Silicon Valley," he wrote.  _[S2]_
+- `p4_05` But, he went on, "we seem to share fewer and fewer of the technology sector's values and commitments".  _[S2]_
+- `p4_06` "We have chosen sides, and we know that our partners value our commitment."  _[S2]_
+- `p4_07` The filing also showed its numbers.  _[S2]_
+- `p4_08` In 2019, Palantir took in $742.6 million.  _[S2]_
+- `p4_09` And lost $579.6 million.  _[S2]_
+- `p4_10` In the first half of 2020, its platforms were used by just 125 customers.  _[S2]_
+- `p4_11` And the founders would keep control.  _[S2]_
+- `p4_12` A special class of shares could give them up to 49.999999% of the votes.  _[S2]_
+- `p4_13` On the 30th of September 2020, Palantir's shares started trading on the New York Stock Exchange.  _[S7]_
+- `p4_14` It didn't raise money in an IPO. It listed its shares directly.  _[S7]_
+- `p4_15` The exchange had set a reference price of $7.25.  _[S7]_
+- `p4_16` The first trade was at $10.  _[S7]_
+- `p4_17` That valued Palantir at about $18 billion.  _[S7]_
+- `p4_18` Two years later, at the end of 2022, it was worth about $13 billion.  _[S27]_
+- `p4_19` Less than on its first day.  _[S7 S27]_
+- `p4_20` But by then, its software had gone to war.  _[S13]_
+- `p5_01` On the 24th of February 2022, Russia invaded Ukraine.  _[S14]_
+- `p5_02` In June, Alex Karp went to Kyiv.  _[S14]_
+- `p5_03` It was the first visit by the head of a major Western company since the invasion began.  _[S14]_
+- `p5_04` He met President Zelensky, and the minister Mykhailo Fedorov.  _[S14]_
+- `p5_05` Zelensky said he was "delighted that Palantir is ready to invest in Ukraine and help us in the fight against Russia on the digital frontline".  _[S14]_
+- `p5_06` Palantir opened an office in Ukraine.  _[S13]_
+- `p5_07` In February 2023, at an event Palantir hosted in Palo Alto, Karp said what its software was doing there.  _[S13]_
+- `p5_08` Palantir, he said, was "responsible for most of the targeting in Ukraine".  _[S13]_
+- `p5_09` A company spokesperson said its software helps Ukraine target tanks and artillery.  _[S13]_
+- `p5_10` In March 2025, NATO bought Palantir's Maven Smart System for its military command.  _[S23]_
+- `p5_11` From setting out what it needed to buying the system took six months.  _[S23]_
+- `p5_12` NATO called it one of the fastest purchases in its history.  _[S23]_
+- `p5_13` In May 2026, Karp was back in Kyiv.  _[S15]_
+- `p5_14` Fedorov, by then Ukraine's defence minister, listed what they had built together.  _[S15]_
+- `p5_15` Among it: Palantir's technology in the planning of deep strikes inside Russia.  _[S15]_
+- `p5_16` And a platform that gives developers real battlefield data, to train AI models.  _[S15]_
+- `p6_01` In 2023, Palantir started selling something new.  _[S21]_
+- `p6_02` AIP: its Artificial Intelligence Platform.  _[S21]_
+- `p6_03` In its own words, AIP provides "secure connectivity to large language models".  _[S32]_
+- `p6_04` The first version went out to some customers in May 2023.  _[S21]_
+- `p6_05` Karp said the demand was "nothing I've ever seen in 20 years of being involved in Palantir".  _[S21]_
+- `p6_06` That day, the shares jumped as much as 21%.  _[S21]_
+- `p6_07` To sell it, Palantir did something unusual. It ran boot camps.  _[S33]_
+- `p6_08` Companies sent their people, and they tried Palantir's software for themselves.  _[S33]_
+- `p6_09` At one, in Pontiac, Michigan, a professional driver gave rides around a racetrack.  _[S33]_
+- `p6_10` Palantir held more than 500 of them in a year.  _[S33]_
+- `p6_11` Karp: "It's like a rock concert."  _[S33]_
+- `p6_12` "We're limiting the number of people who can come."  _[S33]_
+- `p6_13` In 2023, Palantir made its first profit for a full year: $210 million, on $2.23 billion of revenue.  _[S22]_
+- `p6_14` Its sales to American businesses grew fastest: up 70% in the last quarter of the year.  _[S22]_
+- `p6_15` In September 2024, Palantir joined the S&P 500.  _[S20]_
+- `p6_16` It took the place of American Airlines.  _[S20]_
+- `p6_17` That year, its shares rose more than 340%.  _[S34]_
+- `p6_18` It was one of the three best performers in the whole index.  _[S34]_
+- `p6_19` By the end of 2024, Palantir was worth about $172 billion.  _[S27]_
+- `p7_01` In April 2025, a new order from Immigration and Customs Enforcement appeared in federal records.  _[S16]_
+- `p7_02` $29.9 million, for a system called ImmigrationOS.  _[S16]_
+- `p7_03` ICE's documents set out what it was for.  _[S16]_
+- `p7_04` "Targeting and enforcement prioritization."  _[S16]_
+- `p7_05` "Real-time visibility into instances of self-deportation."  _[S16]_
+- `p7_06` The whole "immigration lifecycle", "from identification to removal".  _[S16]_
+- `p7_07` There was no competition. ICE said Palantir was "the only source that can provide the required capabilities".  _[S16]_
+- `p7_08` One headline called it an "all-seeing" eye, built to speed up deportations.  _[S16]_
+- `p7_09` Palantir's head of commercial, Ted Mabrey, defended the work.  _[S17]_
+- `p7_10` Palantir, he said, had started working with Homeland Security after the murder of a federal agent, Jaime Zapata.  _[S17]_
+- `p7_11` "When people are alive because of what you built, and others are dead because what you built was not yet good enough..."  _[S17]_
+- `p7_12` Then, on the 30th of May 2025, The New York Times reported on Palantir's growing role in the Trump administration's push to merge data across federal agencies.  _[S18]_
+- `p7_13` Palantir called the article "blatantly untrue".  _[S18]_
+- `p7_14` "Palantir never collects data to unlawfully surveil Americans."  _[S18]_
+- `p7_15` Its critics weren't convinced. Its customers kept buying.  _[S35 S1]_
+- `p8_01` On the 31st of July 2025, the US Army announced a new agreement with Palantir.  _[S6]_
+- `p8_02` Worth up to $10 billion, over as long as ten years.  _[S6]_
+- `p8_03` It folded 75 separate contracts into one.  _[S6]_
+- `p8_04` The Army stressed that $10 billion was the most it could spend, not money it had committed.  _[S6]_
+- `p8_05` Its chief information officer, Leo Garciga, called it "a pivotal step in the Army's commitment to modernizing our capabilities".  _[S6]_
+- `p8_06` Nine years after Palantir took it to court.  _[S6 S5]_
+- `p8_07` By the end of 2025, Palantir was worth about $424 billion.  _[S27]_
+- `p8_08` Not everyone thought it was worth that.  _[S24]_
+- `p8_09` In November 2025, filings showed that Michael Burry, the investor made famous by The Big Short, had bet against two companies.  _[S24]_
+- `p8_10` Nvidia. And Palantir.  _[S24]_
+- `p8_11` His fund had bought more than $1 billion of put options on the two: bets that their shares would fall.  _[S24]_
+- `p8_12` Karp answered on CNBC the next day.  _[S24]_
+- `p8_13` "The two companies he's shorting are the ones making all the money, which is super weird."  _[S24]_
+- `p8_14` He called the bet, in words we can't repeat here, crazy.  _[S24]_
+- `p8_15` They were looking at the same numbers. They disagreed about what they were worth.
+- `p9_01` On the 2nd of November 2026, Palantir reported its third quarter.  _[S1]_
+- `p9_02` Revenue: $2.31 billion. Up 96% in a year.  _[S1]_
+- `p9_03` Sales to American businesses: $984 million, up 148%.  _[S1]_
+- `p9_04` Sales to the American government: $953 million.  _[S1]_
+- `p9_05` Karp: "Our U.S. commercial revenue has surpassed our U.S. government revenue for the first time in our company's history."  _[S1]_
+- `p9_06` A company built for spies now made more of its American money from businesses.  _[S1 S2]_
+- `p9_07` And it made a profit of $1.13 billion, in three months.  _[S1]_
+- `p9_08` Its growth plus its operating margin, a score investors call the Rule of 40, came to 158.  _[S1]_
+- `p9_09` Karp gave the boom a name: "the Sovereign AI movement".  _[S1]_
+- `p9_10` It was, he said, "imposing the most dramatic dichotomy between haves and have nots".  _[S1]_
+- `p9_11` For 2026, Palantir now expects $8.53 billion of revenue.  _[S1]_
+- `p9_12` And it has $10.4 billion in cash and Treasuries.  _[S1]_
+- `p9_13` And yet the shares fell.  _[S26]_
+- `p9_14` On the 20th of November, on a day the whole market dropped, they closed 31% below their record.  _[S25]_
+- `p9_15` Even after the fall, investors were paying around a hundred times its profits over the past year.  _[S26]_
+- `p9_16` Analysts' median price target was still far above the share price.  _[S26]_
+- `p9_17` But at that price, as one analysis put it, there is "no margin for a slower quarter".  _[S26]_
+- `p10_01` It started with fraud software at PayPal, and $2 million from the CIA's venture fund.  _[S9 S8]_
+- `p10_02` It apologised to a journalist.  _[S12]_
+- `p10_03` It sued the United States Army, and won.  _[S4 S5]_
+- `p10_04` It left Silicon Valley for Denver.  _[S2]_
+- `p10_05` Its software went to war in Ukraine, to NATO, and to ICE.  _[S13 S23 S16]_
+- `p10_06` And now it makes more of its American money from companies than from the government.  _[S1]_
+- `p10_07` Its chief executive says it has chosen sides.  _[S2]_
+- `p10_08` To its customers, that is the point. To its critics, that is the danger.
+- `p10_09` Like the seeing stone it is named after, it all depends on whose hands it is in.  _[S10]_
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

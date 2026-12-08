@@ -1,0 +1,731 @@
+{
+ "total": 104.442,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 9,
+    "title": "Sovereign AI",
+    "q": "Is Palantir worth [[what it costs]]?",
+    "photo": "wallst",
+    "pos": "50% 50%",
+    "b": 0.45,
+    "cap": "Alex Proimos from Sydney, Australia \u00b7 CC BY 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "fv_q3",
+      "at": 0.0,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         403,
+         142,
+         185,
+         86
+        ],
+        "at": [
+         "d",
+         1.2
+        ]
+       }
+      ],
+      "cap": "Palantir Q3 2026 results (Business Wire via Finviz), 2 November 2026",
+      "out": 5.2
+     },
+     {
+      "k": "znum",
+      "to": 2.31,
+      "dec": 2,
+      "pre": "$",
+      "unit": "B",
+      "at": 5.65,
+      "dur": 1.0,
+      "s": 280,
+      "sub": "revenue, July to September 2026: up 96% in a year",
+      "subAt": [
+       "g",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 82
+   },
+   "start": 9.0,
+   "dur": 11.45,
+   "cues": {
+    "d": 0.23,
+    "r": 6.05,
+    "g": 8.89,
+    "L_p9_01": 0.0,
+    "E_p9_01": 4.71,
+    "L_p9_02": 5.11,
+    "E_p9_02": 11.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ],
+    [
+     "mark",
+     10.43
+    ],
+    [
+     "roll",
+     14.65,
+     15.65
+    ],
+    [
+     "land",
+     15.65
+    ]
+   ]
+  },
+  {
+   "name": "p9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Quarter",
+      "title": "United States, July to September 2026",
+      "icon": "timeline-line-chart",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Businesses",
+        "v": "$984M \u00b7 up 148%",
+        "at": [
+         "b",
+         -0.2
+        ],
+        "tone": "green"
+       },
+       {
+        "k": "Government",
+        "v": "$953M \u00b7 up 96%",
+        "at": [
+         "g",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 83
+   },
+   "start": 20.45,
+   "dur": 11.51,
+   "cues": {
+    "b": 2.0,
+    "g": 9.05,
+    "L_p9_03": 0.0,
+    "E_p9_03": 6.83,
+    "L_p9_04": 7.18,
+    "E_p9_04": 11.06
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03",
+    "p9_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.7
+    ],
+    [
+     "tick",
+     22.25
+    ],
+    [
+     "tick",
+     29.3
+    ]
+   ]
+  },
+  {
+   "name": "p9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Our U.S. commercial revenue has surpassed our U.S. government revenue for the first time in our company's history.\"",
+      "by": "Alex Karp, 2 November 2026",
+      "at": 1.19,
+      "s": 58,
+      "wt": 400
+     }
+    ],
+    "seed": 84,
+    "bg": {
+     "src": "pl_davos",
+     "cap": "Alex Karp (second from left) meeting the President of Ecuador, Davos, 21 January 2026 \u00b7 Presidencia de la Rep\u00fablica del Ecuador \u00b7 public domain",
+     "b": 0.3,
+     "zoom": [
+      1.02,
+      1.08
+     ],
+     "pos": "30% 40%"
+    }
+   },
+   "start": 31.96,
+   "dur": 7.64,
+   "cues": {
+    "q": 2.59,
+    "L_p9_05": 0.0,
+    "E_p9_05": 7.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "built for spies;\nnow more of its US money from [[businesses]]",
+      "at": 0.64,
+      "s": 70,
+      "out": 5.58
+     },
+     {
+      "k": "znum",
+      "to": 1.13,
+      "dec": 2,
+      "pre": "$",
+      "unit": "B",
+      "at": 6.03,
+      "dur": 1.0,
+      "s": 280,
+      "sub": "profit in three months",
+      "subAt": [
+       "p",
+       0.5
+      ]
+     }
+    ],
+    "seed": 85
+   },
+   "start": 39.6,
+   "dur": 10.58,
+   "cues": {
+    "sp": 1.04,
+    "p": 6.43,
+    "L_p9_06": 0.0,
+    "E_p9_06": 4.69,
+    "L_p9_07": 5.09,
+    "E_p9_07": 10.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06",
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "roll",
+     45.63,
+     46.63
+    ],
+    [
+     "land",
+     46.63
+    ]
+   ]
+  },
+  {
+   "name": "p9e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 158,
+      "at": 0.25,
+      "dur": 4.0,
+      "s": 300,
+      "sub": "\"Rule of 40\" score: revenue growth 96% + adjusted operating margin 62%",
+      "subAt": [
+       "r",
+       -0.2
+      ],
+      "from": 0
+     }
+    ],
+    "seed": 86
+   },
+   "start": 50.18,
+   "dur": 7.01,
+   "cues": {
+    "r": 3.51,
+    "n": 5.1,
+    "L_p9_08": -0.0,
+    "E_p9_08": 6.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     50.43,
+     54.43
+    ],
+    [
+     "land",
+     54.43
+    ]
+   ]
+  },
+  {
+   "name": "p9f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"the Sovereign AI movement\"",
+      "at": 1.56,
+      "s": 96,
+      "by": "Alex Karp, 2 November 2026",
+      "out": 4.7
+     },
+     {
+      "k": "zwords",
+      "text": "\"...imposing the most dramatic dichotomy between haves and have nots\"",
+      "by": "Alex Karp",
+      "at": 5.15,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 87,
+    "bg": {
+     "src": "pl_davos",
+     "cap": "Alex Karp (second from left) meeting the President of Ecuador, Davos, 21 January 2026 \u00b7 Presidencia de la Rep\u00fablica del Ecuador \u00b7 public domain",
+     "b": 0.26,
+     "zoom": [
+      1.08,
+      1.02
+     ],
+     "pos": "30% 40%"
+    }
+   },
+   "start": 57.19,
+   "dur": 10.25,
+   "cues": {
+    "s": 1.96,
+    "q": 5.55,
+    "L_p9_09": -0.0,
+    "E_p9_09": 3.75,
+    "L_p9_10": 4.15,
+    "E_p9_10": 9.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_09",
+    "p9_10"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9g",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Outlook",
+      "title": "Palantir, 2026",
+      "icon": "predictive-analysis",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Expected revenue",
+        "v": "$8.53B",
+        "at": [
+         "g",
+         -0.2
+        ],
+        "tone": "blue"
+       },
+       {
+        "k": "Cash and Treasuries",
+        "v": "$10.4B",
+        "at": [
+         "c",
+         -0.2
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 88
+   },
+   "start": 67.44,
+   "dur": 10.5,
+   "cues": {
+    "g": 2.68,
+    "c": 6.71,
+    "L_p9_11": -0.0,
+    "E_p9_11": 5.49,
+    "L_p9_12": 5.84,
+    "E_p9_12": 10.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11",
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.69
+    ],
+    [
+     "tick",
+     69.92
+    ],
+    [
+     "tick",
+     73.95
+    ]
+   ]
+  },
+  {
+   "name": "p9h",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "yh_record",
+      "at": 0.87,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         80,
+         144,
+         681,
+         76
+        ],
+        "at": [
+         "f",
+         0.1
+        ]
+       }
+      ],
+      "cap": "Investing.com via Yahoo Finance, 19 November 2026",
+      "out": 5.31
+     },
+     {
+      "k": "znum",
+      "to": 31,
+      "pre": "\u2212",
+      "unit": "%",
+      "at": 5.76,
+      "dur": 0.9,
+      "s": 280,
+      "sub": "below the record close, 20 November 2026 ($209.05 \u2192 $143.49)",
+      "subAt": [
+       "p",
+       0.4
+      ],
+      "from": 0
+     }
+    ],
+    "seed": 89
+   },
+   "start": 77.94,
+   "dur": 8.95,
+   "cues": {
+    "f": 1.27,
+    "d": 2.49,
+    "p": 6.26,
+    "L_p9_13": -0.0,
+    "E_p9_13": 1.84,
+    "L_p9_14": 2.24,
+    "E_p9_14": 8.5
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     78.51
+    ],
+    [
+     "mark",
+     79.31
+    ],
+    [
+     "roll",
+     83.7,
+     84.6
+    ],
+    [
+     "land",
+     84.6
+    ]
+   ]
+  },
+  {
+   "name": "p9i",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "text": "~100\u00d7",
+      "at": 0.25,
+      "s": 280,
+      "sub": "share price \u00f7 profit per share over the past year, mid-November 2026",
+      "subAt": [
+       "h",
+       0.4
+      ]
+     }
+    ],
+    "seed": 90
+   },
+   "start": 86.89,
+   "dur": 5.69,
+   "cues": {
+    "h": 2.65,
+    "L_p9_15": -0.0,
+    "E_p9_15": 5.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_15"
+   ],
+   "snd": [
+    [
+     "ui",
+     87.14
+    ]
+   ]
+  },
+  {
+   "name": "p9j",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "at": 0.2,
+      "w": 1100,
+      "items": [
+       {
+        "text": "analysts' median target: well above the share price",
+        "at": [
+         "t",
+         -0.2
+        ]
+       },
+       {
+        "text": "\"...a multiple that leaves no margin for a slower quarter\"",
+        "at": [
+         "n",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 91
+   },
+   "start": 92.58,
+   "dur": 9.912,
+   "cues": {
+    "t": 0.6,
+    "n": 7.42,
+    "L_p9_16": -0.0,
+    "E_p9_16": 3.95,
+    "L_p9_17": 4.35,
+    "E_p9_17": 9.462
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_16",
+    "p9_17"
+   ],
+   "snd": [
+    [
+     "tick",
+     92.98
+    ],
+    [
+     "tick",
+     99.4
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 102.492,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.0,
+   "dur": 4.71,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_01.wav",
+   "text": "On the 2nd of November 2026, Palantir reported its third quarter."
+  },
+  {
+   "id": "p9_02",
+   "start": 14.11,
+   "dur": 5.89,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_02.wav",
+   "text": "Revenue: $2.31 billion. Up 96% in a year."
+  },
+  {
+   "id": "p9_03",
+   "start": 20.45,
+   "dur": 6.83,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_03.wav",
+   "text": "Sales to American businesses: $984 million, up 148%."
+  },
+  {
+   "id": "p9_04",
+   "start": 27.63,
+   "dur": 3.88,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_04.wav",
+   "text": "Sales to the American government: $953 million."
+  },
+  {
+   "id": "p9_05",
+   "start": 31.96,
+   "dur": 7.19,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_05.wav",
+   "text": "Karp: \"Our U.S. commercial revenue has surpassed our U.S. government revenue for the first time in our company's history.\""
+  },
+  {
+   "id": "p9_06",
+   "start": 39.6,
+   "dur": 4.69,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_06.wav",
+   "text": "A company built for spies now made more of its American money from businesses."
+  },
+  {
+   "id": "p9_07",
+   "start": 44.69,
+   "dur": 5.04,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_07.wav",
+   "text": "And it made a profit of $1.13 billion, in three months."
+  },
+  {
+   "id": "p9_08",
+   "start": 50.18,
+   "dur": 6.56,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_08.wav",
+   "text": "Its growth plus its operating margin, a score investors call the Rule of 40, came to 158."
+  },
+  {
+   "id": "p9_09",
+   "start": 57.19,
+   "dur": 3.75,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_09.wav",
+   "text": "Karp gave the boom a name: \"the Sovereign AI movement\"."
+  },
+  {
+   "id": "p9_10",
+   "start": 61.34,
+   "dur": 5.65,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_10.wav",
+   "text": "It was, he said, \"imposing the most dramatic dichotomy between haves and have nots\"."
+  },
+  {
+   "id": "p9_11",
+   "start": 67.44,
+   "dur": 5.49,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_11.wav",
+   "text": "For 2026, Palantir now expects $8.53 billion of revenue."
+  },
+  {
+   "id": "p9_12",
+   "start": 73.28,
+   "dur": 4.21,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_12.wav",
+   "text": "And it has $10.4 billion in cash and Treasuries."
+  },
+  {
+   "id": "p9_13",
+   "start": 77.94,
+   "dur": 1.84,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_13.wav",
+   "text": "And yet the shares fell."
+  },
+  {
+   "id": "p9_14",
+   "start": 80.18,
+   "dur": 6.26,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_14.wav",
+   "text": "On the 20th of November, on a day the whole market dropped, they closed 31% below their record."
+  },
+  {
+   "id": "p9_15",
+   "start": 86.89,
+   "dur": 5.24,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_15.wav",
+   "text": "Even after the fall, investors were paying around a hundred times its profits over the past year."
+  },
+  {
+   "id": "p9_16",
+   "start": 92.58,
+   "dur": 3.95,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_16.wav",
+   "text": "Analysts' median price target was still far above the share price."
+  },
+  {
+   "id": "p9_17",
+   "start": 96.93,
+   "dur": 5.112,
+   "file": "/home/claude/palantir/tts/ev/vincent/lines/p9_17.wav",
+   "text": "But at that price, as one analysis put it, there is \"no margin for a slower quarter\"."
+  }
+ ],
+ "t0": 853.804
+}

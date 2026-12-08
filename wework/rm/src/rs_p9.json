@@ -1,0 +1,645 @@
+{
+ "total": 86.606,
+ "scenes": [
+  {
+   "name": "part9",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 9,
+    "title": "After",
+    "q": "What is [[left]] of WeWork?",
+    "photo": "ww_kitchen",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "a WeWork kitchen, New York \u00b7 Nicki Dugan Pogue \u00b7 CC BY-SA 2.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "June 2024",
+      "at": 0.25,
+      "s": 160,
+      "sub": "WeWork comes out of bankruptcy",
+      "out": 3.056
+     },
+     {
+      "k": "zlist",
+      "title": "what the bankruptcy did",
+      "at": 3.506,
+      "w": 1150,
+      "items": [
+       {
+        "text": "more than $4 billion of debt, gone",
+        "at": [
+         "s",
+         -0.6
+        ]
+       },
+       {
+        "text": "$400 million of new money, raised",
+        "at": [
+         "r",
+         -0.6
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 59
+   },
+   "start": 9.0,
+   "dur": 10.916,
+   "cues": {
+    "d": 1.88,
+    "s": 4.806,
+    "r": 7.826,
+    "L_p9_01": 0.0,
+    "E_p9_01": 3.426,
+    "L_p9_02": 3.876,
+    "E_p9_02": 6.906,
+    "L_p9_02b": 7.306,
+    "E_p9_02b": 10.416
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02",
+    "p9_02b"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.25
+    ],
+    [
+     "tick",
+     13.206
+    ],
+    [
+     "tick",
+     16.226
+    ]
+   ]
+  },
+  {
+   "name": "p9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "future lease obligations",
+      "at": 0.2,
+      "lw": 420,
+      "items": [
+       {
+        "label": "before bankruptcy",
+        "v": 2,
+        "s": "",
+        "tone": "red",
+        "at": 0.5
+       },
+       {
+        "label": "after",
+        "v": 1,
+        "s": "cut in half",
+        "at": [
+         "h",
+         -0.5
+        ]
+       }
+      ],
+      "out": 2.23
+     },
+     {
+      "k": "towers",
+      "title": "WeWork locations",
+      "at": 2.68,
+      "max": 777,
+      "items": [
+       {
+        "label": "June 2023",
+        "v": 777,
+        "at": [
+         "w",
+         -1.1
+        ],
+        "tone": "dim"
+       },
+       {
+        "label": "June 2024",
+        "v": 600,
+        "s": "about 600",
+        "at": [
+         "s",
+         -0.6
+        ]
+       }
+      ],
+      "note": "170 locations given up in bankruptcy"
+     }
+    ],
+    "seed": 60
+   },
+   "start": 19.916,
+   "dur": 9.21,
+   "cues": {
+    "h": 2.14,
+    "w": 3.98,
+    "s": 7.0,
+    "L_p9_03": 0.0,
+    "E_p9_03": 6.19,
+    "L_p9_04": 6.69,
+    "E_p9_04": 8.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03",
+    "p9_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     20.416
+    ],
+    [
+     "ui",
+     21.556
+    ],
+    [
+     "whoosh1",
+     22.796
+    ],
+    [
+     "whoosh1",
+     26.316
+    ]
+   ]
+  },
+  {
+   "name": "p9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "Company",
+      "title": "WeWork, June 2024",
+      "icon": "building",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Status",
+        "v": "a private company again",
+        "at": [
+         "p",
+         -0.3
+        ]
+       },
+       {
+        "k": "Majority owner",
+        "v": "Yardi, a property software firm",
+        "at": [
+         "y",
+         -0.5
+        ]
+       },
+       {
+        "k": "Chief executive",
+        "v": "John Santora: the fourth permanent one in five years",
+        "at": [
+         "f",
+         -0.8
+        ]
+       }
+      ],
+      "w": 1400
+     }
+    ],
+    "seed": 61
+   },
+   "start": 29.126,
+   "dur": 10.06,
+   "cues": {
+    "p": 0.34,
+    "y": 2.87,
+    "f": 6.36,
+    "L_p9_05": 0.0,
+    "E_p9_05": 5.1,
+    "L_p9_05b": 5.55,
+    "E_p9_05b": 9.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_05",
+    "p9_05b"
+   ],
+   "snd": [
+    [
+     "ui",
+     29.376
+    ],
+    [
+     "tick",
+     29.166
+    ],
+    [
+     "tick",
+     31.496
+    ],
+    [
+     "tick",
+     34.686
+    ]
+   ]
+  },
+  {
+   "name": "p9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "bars",
+      "title": "two prices for the same company",
+      "at": 0.3,
+      "lw": 540,
+      "items": [
+       {
+        "label": "Neumann's bid, 2024",
+        "sub": "to buy WeWork back: he dropped it (Quartz)",
+        "v": 0.65,
+        "s": "$650M",
+        "at": [
+         "b",
+         -0.8
+        ]
+       },
+       {
+        "label": "the valuation of January 2019",
+        "v": 47,
+        "s": "$47B",
+        "tone": "dim",
+        "at": [
+         "v",
+         -0.8
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 62
+   },
+   "start": 39.186,
+   "dur": 11.4,
+   "cues": {
+    "b": 2.8,
+    "d": 5.47,
+    "v": 8.5,
+    "L_p9_06": 0.0,
+    "E_p9_06": 6.32,
+    "L_p9_07": 6.82,
+    "E_p9_07": 10.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06",
+    "p9_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     41.186
+    ],
+    [
+     "ui",
+     46.886
+    ]
+   ]
+  },
+  {
+   "name": "p9e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "obj",
+      "type": "New company",
+      "title": "Flow",
+      "icon": "building",
+      "at": 0.25,
+      "rows": [
+       {
+        "k": "Founder",
+        "v": "Adam Neumann",
+        "at": [
+         "f",
+         0.3
+        ]
+       },
+       {
+        "k": "What it does",
+        "v": "owns and runs apartment buildings",
+        "at": [
+         "a",
+         -0.6
+        ]
+       },
+       {
+        "k": "Investor",
+        "v": "Andreessen Horowitz: $350 million, 2022",
+        "at": [
+         "m",
+         -0.9
+        ],
+        "tone": "green"
+       }
+      ],
+      "out": 12.73
+     },
+     {
+      "k": "zwho",
+      "name": "Marc Andreessen",
+      "role": "Andreessen Horowitz: August 2022",
+      "photo": "ww_andreessen",
+      "pw": 380,
+      "ph": 460,
+      "pos": "50% 22%",
+      "note": "JD Lasica \u00b7 CC BY 2.0",
+      "at": 13.18,
+      "s": 64,
+      "tw": 940,
+      "quote": "\"We understand how difficult it is to build something like this\"",
+      "quoteAt": [
+       "q",
+       -0.7
+      ],
+      "qs": 46
+     }
+    ],
+    "seed": 63,
+    "flat": true
+   },
+   "start": 50.586,
+   "dur": 18.11,
+   "cues": {
+    "n": 1.04,
+    "f": 2.77,
+    "a": 4.61,
+    "m": 9.73,
+    "q": 14.38,
+    "L_p9_08": -0.0,
+    "E_p9_08": 1.83,
+    "L_p9_09": 2.23,
+    "E_p9_09": 5.76,
+    "L_p9_10": 6.21,
+    "E_p9_10": 12.38,
+    "L_p9_10b": 12.88,
+    "E_p9_10b": 17.51
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08",
+    "p9_09",
+    "p9_10",
+    "p9_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     50.836
+    ],
+    [
+     "tick",
+     53.656
+    ],
+    [
+     "tick",
+     54.596
+    ],
+    [
+     "tick",
+     59.416
+    ],
+    [
+     "ui",
+     63.766
+    ]
+   ]
+  },
+  {
+   "name": "p9f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2026",
+      "at": 0.0,
+      "s": 170,
+      "sub": "Adam Neumann, on what went wrong",
+      "out": 4.98
+     },
+     {
+      "k": "zwords",
+      "text": "\"We were taking [[long-term commitments]] against [[short-term commitments]]\"",
+      "by": "Adam Neumann, The Diary of a CEO, 2026 (via Fortune)",
+      "at": 5.43,
+      "s": 66,
+      "wt": 400,
+      "out": 9.76
+     },
+     {
+      "k": "lease",
+      "at": 10.21,
+      "a": [
+       "s",
+       -0.5
+      ],
+      "b": [
+       "s",
+       0.9
+      ],
+      "src": "the company's own filing, August 2019: seven years earlier"
+     }
+    ],
+    "seed": 64,
+    "flat": true
+   },
+   "start": 68.696,
+   "dur": 15.96,
+   "cues": {
+    "y": 0.29,
+    "q": 5.93,
+    "s": 11.11,
+    "e": 13.23,
+    "L_p9_11": 0.0,
+    "E_p9_11": 5.03,
+    "L_p9_12": 5.63,
+    "E_p9_12": 9.4,
+    "L_p9_13": 10.1,
+    "E_p9_13": 14.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11",
+    "p9_12",
+    "p9_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     68.696
+    ],
+    [
+     "ui",
+     78.906
+    ],
+    [
+     "whoosh1",
+     79.306
+    ],
+    [
+     "pop",
+     80.706
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 84.656,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.0,
+   "dur": 3.426,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_01.wav",
+   "text": "WeWork came out of bankruptcy in June 2024."
+  },
+  {
+   "id": "p9_02",
+   "start": 12.876,
+   "dur": 3.03,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_02.wav",
+   "text": "It had shed more than $4 billion of debt."
+  },
+  {
+   "id": "p9_02b",
+   "start": 16.306,
+   "dur": 3.11,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_02b.wav",
+   "text": "And raised $400 million in new money."
+  },
+  {
+   "id": "p9_03",
+   "start": 19.916,
+   "dur": 6.19,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_03.wav",
+   "text": "It had cut its future lease obligations in half, and walked away from 170 locations."
+  },
+  {
+   "id": "p9_04",
+   "start": 26.606,
+   "dur": 1.82,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_04.wav",
+   "text": "About 600 were left."
+  },
+  {
+   "id": "p9_05",
+   "start": 29.126,
+   "dur": 5.1,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_05.wav",
+   "text": "It was a private company again, majority-owned by Yardi, a property software firm."
+  },
+  {
+   "id": "p9_05b",
+   "start": 34.676,
+   "dur": 4.01,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_05b.wav",
+   "text": "It also had its fourth permanent chief executive in five years."
+  },
+  {
+   "id": "p9_06",
+   "start": 39.186,
+   "dur": 6.32,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_06.wav",
+   "text": "Adam Neumann had tried to buy it back, with a bid of $650 million. He dropped the bid."
+  },
+  {
+   "id": "p9_07",
+   "start": 46.006,
+   "dur": 3.88,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_07.wav",
+   "text": "For a company once valued at $47 billion."
+  },
+  {
+   "id": "p9_08",
+   "start": 50.586,
+   "dur": 1.83,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_08.wav",
+   "text": "By then, he had a new company."
+  },
+  {
+   "id": "p9_09",
+   "start": 52.816,
+   "dur": 3.53,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_09.wav",
+   "text": "It is called Flow. It owns and runs apartment buildings."
+  },
+  {
+   "id": "p9_10",
+   "start": 56.796,
+   "dur": 6.17,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_10.wav",
+   "text": "In 2022, the venture firm Andreessen Horowitz put $350 million into it."
+  },
+  {
+   "id": "p9_10b",
+   "start": 63.466,
+   "dur": 4.63,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_10b.wav",
+   "text": "Marc Andreessen wrote: \"We understand how difficult it is to build something like this.\""
+  },
+  {
+   "id": "p9_11",
+   "start": 68.696,
+   "dur": 5.03,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_11.wav",
+   "text": "And in 2026, Neumann summed up what had gone wrong at WeWork in one sentence."
+  },
+  {
+   "id": "p9_12",
+   "start": 74.326,
+   "dur": 3.77,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_12.wav",
+   "text": "\"We were taking long-term commitments against short-term commitments.\""
+  },
+  {
+   "id": "p9_13",
+   "start": 78.796,
+   "dur": 4.46,
+   "file": "/home/claude/wework/tts/ev/vincent/lines/p9_13.wav",
+   "text": "The company had written the same thing, in its own filing, seven years earlier."
+  }
+ ],
+ "t0": 684.279
+}

@@ -1,0 +1,177 @@
+# The Entire Story of Roblox: script
+
+- `co01` On the 23rd of August 2025, more than 45 million people were inside Roblox at the same moment.  _(S34)_
+- `co02` That autumn, a single game on it, built in four months by a group of young developers, reached 25 million players at once.  _(S11 S34)_
+- `co03` Across the whole of 2025, people spent 123.9 billion hours there.  _(S32)_
+- `co04` And the people who make its games earned more than one and a half billion dollars.  _(S32)_
+- `co05` Roblox did not make those games. Its users did.  _(S8 S1)_
+- `co06` Nineteen years earlier, in August 2006, its founder was on server duty, and sent his team an email.  _(S79)_
+- `co07` "Five people in game. A new record."  _(S79)_
+- `co08` This is the entire story of Roblox.  _()_
+- `co09` And it starts in a physics class, with two cars about to crash.  _(S1)_
+- `p1_01` Stanford University, 1985. David Baszucki graduates with a degree in electrical engineering.  _(S66 S1)_
+- `p1_02` As a teenager in Minnesota, he had spent hours programming on an Apple II.  _(S8)_
+- `p1_03` In 1989, he founded a software company called Knowledge Revolution.  _(S65 S68)_
+- `p1_04` For schools, it made a physics lab that ran on a computer screen, called Interactive Physics.  _(S1 S7)_
+- `p1_05` Students could draw circles and blocks, join them with ropes and springs, change the gravity, and watch what happened.  _(S101)_
+- `p1_06` The next year, a physics graduate from Cornell read about it in a magazine, and flew out for an interview.  _(S64 S66)_
+- `p1_07` His name was Erik Cassel. He joined as employee number three, and went on to run its engineering.  _(S66 S64)_
+- `p1_08` By Baszucki's account, millions of students around the world used Interactive Physics.  _(S64)_
+- `p1_09` But when the company went into schools and labs, the students were not sticking to the lesson.  _(S6 S64)_
+- `p1_10` They were making car crashes. They were making buildings fall down.  _(S6)_
+- `p1_11` "The fun," Baszucki said later, "seemed to be in building your own experiment."  _(S6)_
+- `p1_12` In December 1998, a company called MacNeal-Schwendler agreed to buy Knowledge Revolution, for about 19.2 million dollars in cash.  _(S68 S22)_
+- `p1_13` Baszucki and Cassel both took senior roles there. After a few years, both of them left.  _(S64)_
+- `p1_14` And they talked about what Baszucki called their ultimate idea for an online toy.  _(S64)_
+- `p1_15` "A 3D world that was completely physically simulated, where users could build, share and play."  _(S64)_
+- `p1_16` In 2004, they incorporated a company, and worked from a small office in Menlo Park, California.  _(S1)_
+- `p1_17` That summer, three web addresses led to the same empty page.  _(S12 S17 S18)_
+- `p1_18` Go Blocks dot com. Dyna Blocks dot com. And Roblox dot com.  _(S12 S17 S18)_
+- `p1_19` They kept the third name.  _(S1 S13)_
+- `p1_20` For two years it was just the two of them. Designing, talking, and coding, every day.  _(S64 S6)_
+- `p2_01` The first testers came in through display ads. A few dozen of them.  _(S6)_
+- `p2_02` Their characters could not walk yet. They floated around the world, stiff, like ghosts.  _(S6)_
+- `p2_03` "We had a big debate," Baszucki said, "about whether it was ok to ship the avatar before it animated."  _(S6)_
+- `p2_04` By June 2005, the website called it the Online Building Toy.  _(S13)_
+- `p2_05` It had puzzle levels with names like Bridge It, Push Off, and Dangerous Driver, and a table of the top points holders.  _(S13)_
+- `p2_05b` A news post that month thanked three users, William, philip and Matt, for taking part in its first focus group.  _(S13)_
+- `p2_06` In the middle of 2006, Roblox hired its first two employees. One of them joined the game as user number 261.  _(S6 S79)_
+- `p2_07` The other found a message board, and not much else. "There was no social graph," he said, "so early on I built the friend system."  _(S6)_
+- `p2_07b` He built private messaging too. Before that, there was only the message board.  _(S6)_
+- `p2_08` That August, Roblox had about 1,850 accounts, and one multiplayer map, called Crossroads.  _(S79)_
+- `p2_09` And on a good day, five people in the game.  _(S79)_
+- `p2_10` On the 28th of September 2006, a major release went out. Players could now open their own places to other people.  _(S15)_
+- `p2_11` That same month came Roblox Studio, the tool for building them. Baszucki took the username builderman, and for years his account befriended every new player and sent them a welcome.  _(S8)_
+- `p2_12` What the players did with it surprised the people who made it.  _(S1)_
+- `p2_13` "It was way better than anything we could think of," Baszucki said. "We were getting paintball wars, model trains we could ride, Halloween mansions."  _(S6)_
+- `p2_14` By December, there were a thousand places to visit.  _(S19)_
+- `p2_14b` The company blog began that month too. Its first post was a creation myth. In the beginning there was an empty darkness, and in it, one black brick, two studs by two.  _(S19)_
+- `p2_15` In the spring of 2007, Roblox added money. A currency called Robux.  _(S90)_
+- `p2_16` Eighty days later, players had earned 1.47 million of them, and the top twenty accounts held a quarter of the supply.  _(S90)_
+- `p2_16b` In July, a user called StickArena became its forty thousandth account.  _(S90)_
+- `p2_16c` In August came a second currency, Tickets. Ten a day, just for logging in.  _(S90)_
+- `p2_17` And then Builders Club: five dollars ninety-five a month, fifteen Robux a day, and a construction hard hat.  _(S90)_
+- `p2_18` The company called it the biggest update in the history of Roblox.  _(S90)_
+- `p2_19` That same week, it passed fifty thousand users.  _(S79 S90)_
+- `p2_20` It described itself as the only kid safe, free-to-play, physically-simulated virtual world on the Internet.  _(S90)_
+- `p3_01` In 2008, Roblox stopped routinely making its own games.  _(S6)_
+- `p3_02` It no longer needed to. The community was now large enough to make most of what there was to play.  _(S6)_
+- `p3_03` It was Cassel who first thought Roblox needed a scripting engine, rather than the more hard-wired approach Baszucki had suggested.  _(S64)_
+- `p3_04` Cassel also built much of Roblox's original web infrastructure.  _(S64)_
+- `p3_05` For years the growth was steady, and mostly unnoticed. In 2010, an interview with Baszucki still called Roblox little-known.  _(S7)_
+- `p3_06` By the end of 2012, it was running on the iPad.  _(S81)_
+- `p3_06b` Mobile players, Baszucki said, joined the same game servers as everyone on a desktop.  _(S10)_
+- `p3_07` And in February 2013, it reached one hundred thousand players online at the same time. The entire company went to Lake Tahoe to celebrate.  _(S20)_
+- `p3_08` By the time they left, the number was a hundred and forty thousand.  _(S20)_
+- `p3_09` That same month, on the morning of the 11th of February, Erik Cassel died. He had been battling cancer for three years.  _(S64)_
+- `p3_10` After his diagnosis, Baszucki wrote, Cassel worked to make sure his knowledge was passed on to the engineering team.  _(S64)_
+- `p3_11` "He didn't go to the beach," Baszucki said years later. "He didn't go to climb Mount Everest. He just kept working on Roblox."  _(S8)_
+- `p3_12` The two of them had worked together for more than twenty years.  _(S64)_
+- `p3_13` Baszucki called him the nicest guy he had ever met.  _(S64)_
+- `p3_14` One of the early engineers put the partnership in a line. Dave's audacity of vision, coupled with Erik's capacity to deliver.  _(S64)_
+- `p3_15` That week, Roblox sold Erik Cassel apparel in its catalog. The proceeds went to cancer research.  _(S20)_
+- `p4_01` Later that year, Roblox changed what its currency was for.  _(S80)_
+- `p4_02` On the 1st of October 2013, it launched the Developer Exchange. Robux earned inside a game could now be cashed out for real money.  _(S80 S53)_
+- `p4_03` The announcement put it simply. "Keep making great games. We'll pay you for it."  _(S80)_
+- `p4_04` In the first year, it paid out more than 500,000 dollars, to what its press release called young indie game developers.  _(S44)_
+- `p4_05` Today a developer has to be at least thirteen, and needs thirty thousand earned Robux to cash out. That is worth 114 dollars.  _(S53)_
+- `p4_06` Then Roblox went where the players were. Early in 2016, it arrived on the Xbox One.  _(S56)_
+- `p4_07` That February, it had around nine million players a month.  _(S43)_
+- `p4_08` Investors followed. About 25 million dollars in 2017. About 150 million in 2018.  _(S1)_
+- `p4_09` By April 2019, there were ninety million monthly users.  _(S6)_
+- `p4_10` And that August, Roblox announced it had passed one hundred million. Bigger, TechCrunch wrote, than Minecraft.  _(S43)_
+- `p4_10b` Daily users went from 12 million in 2018 to 17.6 million in 2019. Hours played, from 9.4 billion to 13.7 billion.  _(S1)_
+- `p4_10c` That September, Builders Club, hard hat and all, was replaced by Roblox Premium.  _(S40)_
+- `p4_11` In the first nine months of 2019, its developers earned 72.2 million dollars.  _(S1)_
+- `p4_12` But the company itself was not making money. It lost 97.2 million dollars in 2018, and 86 million in 2019.  _(S1)_
+- `p4_13` Then the schools closed.  _()_
+- `p5_01` In March 2020, Roblox saw a forty percent increase in users.  _(S37)_
+- `p5_02` Birthday parties moved into it. Roblox opened a private venue it called Party Place, where players could host their own events.  _(S37)_
+- `p5_02b` That spring, Roblox told Bloomberg that two-thirds of American kids between nine and twelve were using it.  _(S37)_
+- `p5_03` That July, the company told The Verge that more than half of American kids and teenagers under sixteen were playing.  _(S37)_
+- `p5_04` Across the first nine months of the year, daily users went from 17.1 million to 31.1 million.  _(S1)_
+- `p5_05` Bookings, the money coming in from players, grew 171 percent, to 1.24 billion dollars.  _(S1)_
+- `p5_06` Developers earned 209.2 million dollars in those nine months. The year before, it had been 72.2 million.  _(S1)_
+- `p5_06b` Across the whole of 2020, hours spent on Roblox more than doubled, to 30.6 billion.  _(S41)_
+- `p5_06c` The company's own loss grew too, to 253.3 million dollars.  _(S41)_
+- `p5_07` On the 19th of November 2020, Roblox filed to go public. The filing said 36.2 million people came to Roblox every day.  _(S1)_
+- `p5_08` It also said who they were. More than half of its users, 54 percent, were under thirteen.  _(S1)_
+- `p5_08b` And it counted what they had made. More than 18 million experiences, built by nearly seven million active developers.  _(S1)_
+- `p5_09` In January 2021, a private funding round valued the company at 29.5 billion dollars. A year earlier, the figure had been around four billion.  _(S38 S28)_
+- `p6_01` The 10th of March, 2021. The New York Stock Exchange.  _(S28)_
+- `p6_02` Roblox did not sell new shares. It let its existing shareholders sell theirs, in a direct listing.  _(S28)_
+- `p6_02b` There was no lockup. Shareholders could sell straight away.  _(S28)_
+- `p6_03` The reference price was 45 dollars.  _(S28)_
+- `p6_04` The first trade was at 64 dollars 50.  _(S28)_
+- `p6_05` It closed the day at 69 dollars 50, which valued the company at 38.26 billion dollars.  _(S28)_
+- `p6_05b` Counting shares still to be issued, CNBC put the figure at 45.3 billion.  _(S28)_
+- `p6_06` Seven months later, it all went dark.  _(S23)_
+- `p6_07` On the 28th of October 2021, Roblox went down.  _(S23)_
+- `p6_08` Fifty million people used it every day. It ran on more than 18,000 servers and 170,000 containers.  _(S23)_
+- `p6_09` It stayed down for 73 hours.  _(S23)_
+- `p6_10` The cause, Roblox said later, was two problems at once, in the system its services use to find one another.  _(S23)_
+- `p6_11` It was fully back on the 31st of October. Halloween.  _(S23)_
+- `p6_12` Three months later, Roblox published a full account of what went wrong, written with the company whose software was involved.  _(S23)_
+- `p7_01` For years, when a character on Roblox died, it made a sound.  _(S45)_
+- `p7_02` Oof.  _(S45)_
+- `p7_03` On the 26th of July 2022, it was gone. Roblox said it had removed the sound because of a licensing issue, and made a replacement.  _(S45)_
+- `p7_03b` Kotaku's headline began with three letters. R. I. P.  _(S45)_
+- `p7_04` That summer the logo changed too. Lighter letters, and the tilted square that Baszucki said stood for building, progression and motion.  _(S62)_
+- `p7_05` Three years later, in July 2025, the old sound came back, in a surprise update.  _(S46)_
+- `p7_06` By then, Roblox had bigger problems than a sound.  _()_
+- `p8_01` On the 7th of August 2024, a court in Turkey blocked Roblox, over content it said could lead to child abuse.  _(S99)_
+- `p8_02` Two months later, a firm called Hindenburg Research published a report.  _(S24)_
+- `p8_03` Its title made two accusations. That Roblox had inflated its key numbers for Wall Street. And that the platform was a dangerous place for kids.  _(S24)_
+- `p8_04` Hindenburg was a short seller. It had bet against the stock.  _(S24)_
+- `p8_04b` It claimed the daily user count was inflated by 25 to 42 percent or more.  _(S24)_
+- `p8_05` Roblox answered the next day. "We totally reject the claims made in the report."  _(S51)_
+- `p8_06` "We firmly believe that Roblox is a safe and secure platform," it said, "and in the financial metrics we report."  _(S51)_
+- `p8_07` But the questions did not end with one report. In August 2025, the state of Louisiana sued.  _(S52)_
+- `p8_08` Its attorney general, Liz Murrill, said Roblox was overrun with harmful content and child predators, because it put growth and profits over child safety.  _(S52)_
+- `p8_09` Roblox said the idea that it would intentionally put its users at risk was categorically untrue.  _(S52)_
+- `p8_10` The same month, Qatar blocked it.  _(S58)_
+- `p8_11` In November, Texas sued. "Roblox must do more to protect kids," said its attorney general, Ken Paxton. Then more states. By October 2026, Roblox's own filing listed ten of them, and two California counties.  _(S2 S92)_
+- `p8_11b` Iowa sued in December.  _(S50)_
+- `p8_12` In December 2025, Russia blocked it too. It was reinstated the following June.  _(S57 S36 S35)_
+- `p8_13` Roblox's answer was to check ages. In November 2025, it announced that anyone who wanted to chat would have to pass a facial age check.  _(S54)_
+- `p8_14` It said it was the first online gaming platform to require one.  _(S54)_
+- `p8_15` Players were sorted into six age groups, and could only chat with people in similar ones.  _(S54)_
+- `p8_15b` The images, Roblox said, were processed by an outside vendor, and deleted immediately afterwards.  _(S54)_
+- `p8_16` By January 2026, the checks were rolling out around the world.  _(S55)_
+- `p8_16b` By the end of that month, 45 percent of daily users had done one.  _(S11)_
+- `p8_17` Roblox told investors they were a drag on growth.  _(S11)_
+- `p8_18` And the checks showed something else. Its users were younger than they had said they were.  _(S11)_
+- `p8_19` By the autumn of 2026, 64 percent of daily users had been checked.  _(S3)_
+- `p8_20` In court, judges threw out parts of the cases, and let other parts go ahead. Roblox reached settlements with several states, and was negotiating with others.  _(S2)_
+- `p8_21` In the first nine months of 2026, it set aside 140 million dollars for settlements.  _(S2)_
+- `p8_22` And in October 2026, the Federal Trade Commission told the company it was considering claims of its own.  _(S2)_
+- `p8_23` None of that had been decided when this video was made.  _()_
+- `p9_01` While the lawsuits piled up, Roblox had the biggest year in its history.  _(S11 S34)_
+- `p9_02` On the 25th of March 2025, a game called Grow a Garden launched.  _(S33)_
+- `p9_03` Within a month it was the top experience on Roblox by spending, faster than any game before it.  _(S33)_
+- `p9_04` In June it set what Roblox called a world record for the most concurrent players in a video game. In July it beat that, with nearly 22 million.  _(S33)_
+- `p9_05` Then came Steal a Brainrot. 25 million.  _(S11)_
+- `p9_06` Each of those games, on its own, drew more players at once than the whole of Roblox had the year before.  _(S34)_
+- `p9_07` On the 23rd of August, the platform itself passed 45 million.  _(S34)_
+- `p9_08` That quarter, 151.5 million people used Roblox every day. Up seventy percent in a year.  _(S34)_
+- `p9_08a` The next quarter, 144 million, and 35 billion hours.  _(S11)_
+- `p9_08b` By the end of the year, Roblox content had passed one trillion views on YouTube.  _(S35)_
+- `p9_09` For the full year, 4.9 billion dollars in revenue.  _(S11)_
+- `p9_10` One and a half billion earned by creators. The top thousand of them averaged 1.3 million dollars each.  _(S32 S11)_
+- `p9_10b` More than 35,500 creators were registered to cash out.  _(S32)_
+- `p9_10c` That September, Roblox raised the rate it pays them by 8.5 percent.  _(S11)_
+- `p9_11` But of 127 million daily users, only about 1.8 million a day paid for anything.  _(S32)_
+- `p9_12` And the company still lost more than a billion dollars.  _(S32)_
+- `p9_12b` By its own estimate, it ended 2025 with 3.4 percent of the global games market, and 3,065 employees.  _(S11 S32)_
+- `p9_13` Then, in 2026, the line bent.  _(S3)_
+- `p9_14` In the third quarter, daily users were 138 million. Down nine percent from the year before. Hours were down fifteen percent.  _(S3)_
+- `p9_14b` Bookings fell twelve percent. The loss for the quarter was 230 million dollars.  _(S3)_
+- `p9_15` Roblox pointed to the comparison. Against two years earlier, both were still up by more than half.  _(S3)_
+- `p9_16` And the way its games get made was changing again. Roblox said more than eighty percent of its top hundred games had used AI tools to speed up creation.  _(S3)_
+- `p9_16b` It also launched a new subscription, Roblox Plus, at 4 dollars 99 a month.  _(S36)_
+- `p9_17` It is twenty years since Roblox launched.  _(S3 S37)_
+- `p9_18` It began as a physics lesson that students kept breaking.  _(S6)_
+- `p9_19` Then an empty world, and an email about five players.  _(S79)_
+- `p9_20` Today it is 138 million people a day, in worlds they built for each other.  _(S3)_
+- `p9_21` Whether it can keep them safe in there is the question the next twenty years depend on.  _()_
+- `p9_22` If you want the entire story of another game, subscribe to TropicGames, and tell us which one.  _()_

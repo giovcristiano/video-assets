@@ -1,0 +1,2453 @@
+{
+ "total": 253.216,
+ "scenes": [
+  {
+   "name": "part11",
+   "comp": "sx_chapter",
+   "props": {
+    "q": "Who controls the road to space?",
+    "n": 11,
+    "title": "The Price",
+    "photo": "nyc_night",
+    "cap": "New York City at night, from the Space Station, December 2020 \u00b7 Photo: NASA",
+    "pos": "50% 50%",
+    "b": 0.8
+   },
+   "start": 0.0,
+   "dur": 9.6,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "cover",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "May [[20]] 2026",
+      "at": [
+       "date",
+       -0.1
+      ],
+      "out": [
+       "pub",
+       -0.45
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "s1_cover",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         681,
+         267,
+         206,
+         54
+        ],
+        "at": [
+         "pub",
+         0.5
+        ]
+       },
+       {
+        "b": [
+         432,
+         436,
+         701,
+         54
+        ],
+        "at": [
+         "first",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SEC EDGAR, 20 May 2026",
+      "at": [
+       "pub",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 205
+   },
+   "start": 9.6,
+   "dur": 9.936,
+   "cues": {
+    "date": 0.21,
+    "pub": 3.08,
+    "first": 5.26,
+    "yrs": 6.13,
+    "books": 8.42,
+    "L_p11_01": 0.0,
+    "E_p11_01": 9.436
+   },
+   "enter": "fade",
+   "lines": [
+    "p11_01"
+   ],
+   "snd": [
+    [
+     "ui",
+     9.71
+    ],
+    [
+     "paper",
+     12.08
+    ],
+    [
+     "mark",
+     13.18
+    ],
+    [
+     "mark",
+     14.66
+    ]
+   ]
+  },
+  {
+   "name": "price",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "June [[11]] 2026",
+      "at": [
+       "date",
+       -0.1
+      ],
+      "out": [
+       "n",
+       -0.65
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "shares sold: more than",
+      "to": 555.6,
+      "dec": 1,
+      "unit": "M",
+      "at": [
+       "n",
+       -0.5
+      ],
+      "dur": 1.2,
+      "sub": "at [[$135]] each",
+      "subAt": [
+       "p",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 206
+   },
+   "start": 19.536,
+   "dur": 7.28,
+   "cues": {
+    "date": 0.23,
+    "n": 1.89,
+    "p": 4.76,
+    "L_p11_02": 0.0,
+    "E_p11_02": 6.88
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     19.666
+    ],
+    [
+     "roll",
+     20.926,
+     22.126
+    ],
+    [
+     "land",
+     22.126
+    ]
+   ]
+  },
+  {
+   "name": "ticker",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nasdaq_tower",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "The Nasdaq tower, Times Square (photographed 7 June 2019) \u00b7 Photo: NASA/Bill Ingalls",
+      "label": "SPCX",
+      "sub": "the ticker \u00b7 the exchange is Nasdaq",
+      "pos": "50% 97%",
+      "zoom": [
+       1.02,
+       1.08
+      ],
+      "ls": 110,
+      "lw": 700,
+      "labAt": [
+       "s",
+       -0.3
+      ],
+      "subAt": [
+       "ex",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 207,
+    "flat": true
+   },
+   "start": 26.816,
+   "dur": 5.6,
+   "cues": {
+    "tick": 0.03,
+    "s": 0.92,
+    "ex": 3.36,
+    "nas": 4.44,
+    "L_p11_03": 0.0,
+    "E_p11_03": 5.2
+   },
+   "enter": "fade",
+   "lines": [
+    "p11_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "raise",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "star_ipo",
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         750,
+         56,
+         358,
+         88
+        ],
+        "at": [
+         "amt",
+         0.3
+        ]
+       }
+      ],
+      "cap": "Reuters, 12 June 2026",
+      "out": [
+       "more",
+       -0.95
+      ],
+      "at": 0.2
+     },
+     {
+      "k": "znum",
+      "cap": "raised on the night: $75B \u00b7 the over-allotment, days later",
+      "text": "+$10.7[[B]]",
+      "s": 250,
+      "at": [
+       "more",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 208
+   },
+   "start": 32.416,
+   "dur": 6.58,
+   "cues": {
+    "raise": 0.03,
+    "amt": 0.56,
+    "more": 4.65,
+    "L_p11_04": 0.0,
+    "E_p11_04": 6.18
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     32.416
+    ],
+    [
+     "mark",
+     33.276
+    ],
+    [
+     "ui",
+     36.566
+    ]
+   ]
+  },
+  {
+   "name": "largest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "bl_ipo",
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         1088,
+         56,
+         821,
+         94
+        ],
+        "at": [
+         "big",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Bloomberg, 11 June 2026",
+      "out": [
+       "val",
+       -0.95
+      ],
+      "at": 0.2
+     },
+     {
+      "k": "znum",
+      "cap": "the company is valued at about",
+      "pre": "$",
+      "to": 1.75,
+      "dec": 2,
+      "unit": "T",
+      "at": [
+       "val",
+       -0.5
+      ],
+      "dur": 1.1
+     }
+    ],
+    "seed": 209
+   },
+   "start": 38.996,
+   "dur": 8.33,
+   "cues": {
+    "time": 0.03,
+    "big": 1.12,
+    "val": 5.35,
+    "L_p11_05": 0.0,
+    "E_p11_05": 7.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     38.996
+    ],
+    [
+     "mark",
+     40.016
+    ],
+    [
+     "roll",
+     43.846,
+     44.946
+    ],
+    [
+     "land",
+     44.946
+    ]
+   ]
+  },
+  {
+   "name": "four",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "all that money buys about",
+      "text": "4[[%]]",
+      "s": 300,
+      "capAt": 0.2,
+      "at": [
+       "four",
+       -0.35
+      ],
+      "sub": "of the company"
+     }
+    ],
+    "seed": 210,
+    "src": "Arithmetic: $75B of about $1.75T."
+   },
+   "start": 47.326,
+   "dur": 2.93,
+   "cues": {
+    "buys": 0.88,
+    "four": 1.38,
+    "L_p11_06": 0.0,
+    "E_p11_06": 2.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.356
+    ]
+   ]
+  },
+  {
+   "name": "trillion",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "first day of trading, 12 June 2026",
+      "pre": "+",
+      "to": 19,
+      "unit": "%",
+      "capAt": 0.2,
+      "at": [
+       "up",
+       -0.45
+      ],
+      "dur": 0.8,
+      "out": [
+       "musk",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwho",
+      "photo": "p_musk_18",
+      "pos": "50% 20%",
+      "name": "Elon Musk",
+      "role": "on paper, the first person ever worth [[$1 trillion]]",
+      "note": "photographed in 2018",
+      "quote": "within two weeks, he isn\u2019t",
+      "qs": 44,
+      "at": [
+       "musk",
+       -0.35
+      ],
+      "roleAt": [
+       "tn",
+       -0.6
+      ],
+      "quoteAt": [
+       "isnt",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 211
+   },
+   "start": 50.256,
+   "dur": 11.27,
+   "cues": {
+    "first": 0.23,
+    "up": 2.48,
+    "musk": 4.25,
+    "tn": 7.07,
+    "weeks": 9.04,
+    "isnt": 10.02,
+    "L_p11_07": 0.0,
+    "E_p11_07": 8.41,
+    "L_p11_08": 8.71,
+    "E_p11_08": 10.67
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_07",
+    "p11_08"
+   ],
+   "snd": [
+    [
+     "roll",
+     52.286,
+     53.086
+    ],
+    [
+     "land",
+     53.086
+    ],
+    [
+     "pop",
+     54.156
+    ]
+   ]
+  },
+  {
+   "name": "tape",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zline",
+      "w": 1260,
+      "ls": 76,
+      "ss": 29,
+      "cap": "SPCX share price",
+      "at": 0.2,
+      "items": [
+       {
+        "label": "$135",
+        "sub": "the offer price",
+        "at": 0.35
+       },
+       {
+        "label": "$160.60",
+        "sub": "day one: +19%",
+        "at": 0.8
+       },
+       {
+        "label": "above $200",
+        "sub": "over the summer",
+        "at": [
+         "two",
+         -0.3
+        ]
+       },
+       {
+        "label": "below $135",
+        "sub": "",
+        "at": [
+         "below",
+         -0.3
+        ],
+        "badAt": [
+         "below",
+         -0.3
+        ],
+        "bad": "by the autumn"
+       }
+      ]
+     }
+    ],
+    "seed": 212,
+    "src": "Levels as reported, summer to autumn 2026."
+   },
+   "start": 61.526,
+   "dur": 7.185,
+   "cues": {
+    "summer": 0.3,
+    "two": 2.08,
+    "fall": 4.04,
+    "below": 4.58,
+    "L_p11_09": 0.0,
+    "E_p11_09": 6.685
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_09"
+   ],
+   "snd": [
+    [
+     "tick",
+     61.876
+    ],
+    [
+     "tick",
+     62.326
+    ],
+    [
+     "tick",
+     63.306
+    ],
+    [
+     "tick",
+     65.806
+    ],
+    [
+     "thud",
+     65.806
+    ]
+   ]
+  },
+  {
+   "name": "classes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "What did the buyers actually buy?",
+      "s": 84,
+      "at": [
+       "int",
+       -0.3
+      ],
+      "out": [
+       "a",
+       -0.75
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "s1_votes",
+      "w": 1700,
+      "hl": [
+       {
+        "b": [
+         249,
+         27,
+         253,
+         31
+        ],
+        "at": [
+         "one",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         925,
+         27,
+         257,
+         31
+        ],
+        "at": [
+         "ten",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "a",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 213
+   },
+   "start": 68.711,
+   "dur": 12.84,
+   "cues": {
+    "int": 1.28,
+    "bought": 4.24,
+    "a": 6.52,
+    "one": 8.06,
+    "b": 10.12,
+    "ten": 11.25,
+    "L_p11_10": 0.0,
+    "E_p11_10": 5.27,
+    "L_p11_11": 5.57,
+    "E_p11_11": 12.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_10",
+    "p11_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     74.331
+    ],
+    [
+     "mark",
+     76.571
+    ],
+    [
+     "mark",
+     79.761
+    ]
+   ]
+  },
+  {
+   "name": "votes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "before the offering, Musk controlled",
+      "to": 85.1,
+      "dec": 1,
+      "unit": "%",
+      "capAt": 0.2,
+      "at": [
+       "pct",
+       -0.5
+      ],
+      "dur": 0.9,
+      "sub": "of the votes"
+     }
+    ],
+    "seed": 214
+   },
+   "start": 81.551,
+   "dur": 4.13,
+   "cues": {
+    "before": 0.03,
+    "pct": 1.82,
+    "L_p11_12": 0.0,
+    "E_p11_12": 3.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_12"
+   ],
+   "snd": [
+    [
+     "roll",
+     82.871,
+     83.771
+    ],
+    [
+     "land",
+     83.771
+    ]
+   ]
+  },
+  {
+   "name": "controlled",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_control",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         29,
+         82,
+         358,
+         37
+        ],
+        "at": [
+         "cc",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.2
+     }
+    ],
+    "seed": 215
+   },
+   "start": 85.681,
+   "dur": 4.55,
+   "cues": {
+    "lang": 0.23,
+    "cc": 2.77,
+    "L_p11_13": 0.0,
+    "E_p11_13": 4.05
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_13"
+   ],
+   "snd": [
+    [
+     "paper",
+     85.681
+    ],
+    [
+     "mark",
+     88.251
+    ]
+   ]
+  },
+  {
+   "name": "texas",
+   "comp": "t",
+   "props": {
+    "els": [],
+    "seed": 216,
+    "map": {
+     "keys": [
+      [
+       0,
+       1460,
+       440,
+       4.6
+      ],
+      [
+       6,
+       1450,
+       445,
+       5.2
+      ]
+     ],
+     "states": true,
+     "hl": {
+      "United States of America": 0
+     },
+     "pins": [
+      {
+       "p": [
+        1517.2,
+        412.7
+       ],
+       "at": [
+        "del",
+        -0.3
+       ],
+       "label": "Delaware",
+       "sub": "incorporated 2002"
+      },
+      {
+       "p": [
+        1398.6,
+        471.3
+       ],
+       "at": [
+        "tex",
+        -0.2
+       ],
+       "label": "Texas",
+       "sub": "since February 2024",
+       "side": "left"
+      }
+     ],
+     "routes": [
+      {
+       "a": [
+        1517.2,
+        412.7
+       ],
+       "b": [
+        1398.6,
+        471.3
+       ],
+       "at": [
+        "moved",
+        0
+       ],
+       "d": 1.8,
+       "lift": 0.2,
+       "head": true
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 90.231,
+   "dur": 5.43,
+   "cues": {
+    "two": 0.22,
+    "moved": 1.98,
+    "del": 3.33,
+    "tex": 4.03,
+    "L_p11_14": 0.0,
+    "E_p11_14": 4.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     93.261
+    ],
+    [
+     "ui",
+     94.061
+    ],
+    [
+     "whoosh1",
+     92.211
+    ]
+   ]
+  },
+  {
+   "name": "remove",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_remove",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         419,
+         58,
+         824,
+         37
+        ],
+        "at": [
+         "rem",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         29,
+         90,
+         1069,
+         37
+        ],
+        "at": [
+         "b",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.3
+     }
+    ],
+    "seed": 217
+   },
+   "start": 95.661,
+   "dur": 6.915,
+   "cues": {
+    "rules": 0.34,
+    "only": 1.61,
+    "rem": 2.87,
+    "b": 4.91,
+    "L_p11_15": 0.0,
+    "E_p11_15": 6.415
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_15"
+   ],
+   "snd": [
+    [
+     "paper",
+     95.661
+    ],
+    [
+     "mark",
+     98.331
+    ],
+    [
+     "mark",
+     100.371
+    ]
+   ]
+  },
+  {
+   "name": "unfire",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "pension funds managing more than $1 trillion, in a letter to SpaceX, 13 May 2026",
+      "text": "\u201cessentially making him [[unfireable]] without his own consent.\u201d",
+      "s": 78,
+      "w": 1300,
+      "at": [
+       "pen",
+       -0.2
+      ],
+      "textAt": [
+       "unf",
+       -1.3
+      ]
+     }
+    ],
+    "seed": 218
+   },
+   "start": 102.576,
+   "dur": 10.9,
+   "cues": {
+    "pen": 0.65,
+    "tn": 1.91,
+    "wrote": 3.47,
+    "arr": 5.47,
+    "unf": 8.17,
+    "con": 9.58,
+    "L_p11_16": 0.0,
+    "E_p11_16": 10.4
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_16"
+   ],
+   "snd": []
+  },
+  {
+   "name": "osov",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "top": "what they asked for",
+      "text": "One share, one vote",
+      "s": 110,
+      "wt": 700,
+      "at": 0.2,
+      "by": "they did not get it",
+      "byAt": [
+       "no",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 219
+   },
+   "start": 113.476,
+   "dur": 4.115,
+   "cues": {
+    "ask": 0.0,
+    "no": 2.695,
+    "L_p11_17": 0.0,
+    "E_p11_17": 3.615
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_17"
+   ],
+   "snd": []
+  },
+  {
+   "name": "cii",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "cii_single",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         712,
+         111,
+         713,
+         34
+        ],
+        "at": [
+         "single",
+         -0.3
+        ]
+       }
+      ],
+      "cap": "Council of Institutional Investors, letter to SpaceX, 9 June 2026",
+      "at": 0.3
+     }
+    ],
+    "seed": 220
+   },
+   "start": 117.591,
+   "dur": 7.883,
+   "cues": {
+    "council": 0.37,
+    "urg": 3.59,
+    "single": 5.52,
+    "L_p11_18": 0.0,
+    "E_p11_18": 7.383
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     117.591
+    ],
+    [
+     "mark",
+     122.811
+    ]
+   ]
+  },
+  {
+   "name": "salary",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "his salary, a year",
+      "pre": "$",
+      "to": 54080,
+      "s": 270,
+      "capAt": [
+       "pay",
+       -0.2
+      ],
+      "at": [
+       "sal",
+       -0.4
+      ],
+      "dur": 1.1
+     }
+    ],
+    "seed": 221
+   },
+   "start": 125.474,
+   "dur": 5.819,
+   "cues": {
+    "pay": 0.75,
+    "sal": 2.6,
+    "L_p11_19": 0.0,
+    "E_p11_19": 5.319
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_19"
+   ],
+   "snd": [
+    [
+     "roll",
+     127.674,
+     128.774
+    ],
+    [
+     "land",
+     128.774
+    ]
+   ]
+  },
+  {
+   "name": "ladder",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "January [[2026]]",
+      "sub": "the board grants him one billion shares, to be earned in stages",
+      "at": [
+       "jan",
+       -0.1
+      ],
+      "subAt": [
+       "bn",
+       -0.4
+      ],
+      "out": [
+       "first",
+       -0.5
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 900,
+      "ls": 120,
+      "ss": 30,
+      "cap": "what SpaceX has to be worth",
+      "at": [
+       "first",
+       -0.35
+      ],
+      "items": [
+       {
+        "label": "$500B",
+        "sub": "for the first stage",
+        "at": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "label": "$7.5T",
+        "sub": "for the last of fifteen",
+        "at": [
+         "seven",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 222
+   },
+   "start": 131.293,
+   "dur": 14.3,
+   "cues": {
+    "jan": 0.27,
+    "bn": 3.05,
+    "stages": 5.3,
+    "first": 6.63,
+    "five": 8.51,
+    "last": 10.92,
+    "seven": 11.91,
+    "L_p11_20": 0.0,
+    "E_p11_20": 6.21,
+    "L_p11_21": 6.51,
+    "E_p11_21": 13.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_20",
+    "p11_21"
+   ],
+   "snd": [
+    [
+     "ui",
+     131.463
+    ],
+    [
+     "tick",
+     139.503
+    ],
+    [
+     "tick",
+     142.903
+    ]
+   ]
+  },
+  {
+   "name": "marsclause",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_mars",
+      "w": 1620,
+      "hl": [
+       {
+        "b": [
+         659,
+         82,
+         566,
+         30
+        ],
+        "at": [
+         "col",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         20,
+         114,
+         381,
+         30
+        ],
+        "at": [
+         "col",
+         0.08
+        ]
+       }
+      ],
+      "crop": 182,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.4
+     }
+    ],
+    "seed": 223
+   },
+   "start": 145.593,
+   "dur": 11.36,
+   "cues": {
+    "second": 0.67,
+    "sec": 3.62,
+    "col": 5.79,
+    "mil": 8.83,
+    "L_p11_22": 0.0,
+    "E_p11_22": 5.36,
+    "L_p11_23": 5.66,
+    "E_p11_23": 10.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_22",
+    "p11_23"
+   ],
+   "snd": [
+    [
+     "paper",
+     145.693
+    ],
+    [
+     "mark",
+     151.183
+    ],
+    [
+     "mark",
+     151.463
+    ]
+   ]
+  },
+  {
+   "name": "tw",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "rosa",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Solar arrays in orbit: the Space Station's, March 2026 \u00b7 Photo: NASA",
+      "b": 0.62,
+      "vig": 0.7,
+      "zoom": [
+       1.03,
+       1.1
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "s1_tw",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         889,
+         90,
+         389,
+         37
+        ],
+        "at": [
+         "dc",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         29,
+         122,
+         683,
+         37
+        ],
+        "at": [
+         "tw",
+         -0.2
+        ]
+       }
+      ],
+      "veil": 0.5,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": 0.5
+     }
+    ],
+    "seed": 224,
+    "flat": true
+   },
+   "start": 156.953,
+   "dur": 7.94,
+   "cues": {
+    "second": 0.12,
+    "dc": 2.43,
+    "off": 3.38,
+    "tw": 4.93,
+    "L_p11_24": 0.0,
+    "E_p11_24": 7.44
+   },
+   "enter": "fade",
+   "lines": [
+    "p11_24"
+   ],
+   "snd": [
+    [
+     "paper",
+     157.153
+    ],
+    [
+     "mark",
+     159.183
+    ],
+    [
+     "mark",
+     161.683
+    ]
+   ]
+  },
+  {
+   "name": "use",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "cap": "what is it for?",
+      "pre": "$",
+      "to": 75,
+      "unit": "B",
+      "at": 0.3,
+      "dur": 0.8,
+      "out": [
+       "says",
+       -0.45
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "s1_use",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         589,
+         26,
+         297,
+         37
+        ],
+        "at": [
+         "grow",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         892,
+         26,
+         365,
+         37
+        ],
+        "at": [
+         "ai",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         29,
+         58,
+         248,
+         37
+        ],
+        "at": [
+         "ai",
+         0.2
+        ]
+       }
+      ],
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "says",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 225
+   },
+   "start": 164.893,
+   "dur": 9.06,
+   "cues": {
+    "what": 0.33,
+    "says": 3.12,
+    "grow": 4.39,
+    "ai": 6.84,
+    "L_p11_25": 0.0,
+    "E_p11_25": 8.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_25"
+   ],
+   "snd": [
+    [
+     "roll",
+     165.193,
+     165.993
+    ],
+    [
+     "land",
+     165.993
+    ],
+    [
+     "paper",
+     167.413
+    ],
+    [
+     "mark",
+     169.083
+    ],
+    [
+     "mark",
+     171.533
+    ],
+    [
+     "mark",
+     171.933
+    ]
+   ]
+  },
+  {
+   "name": "cash",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zline",
+      "w": 860,
+      "ls": 130,
+      "ss": 32,
+      "cap": "SpaceX, September 2026",
+      "at": 0.2,
+      "items": [
+       {
+        "label": "$51B",
+        "sub": "in cash",
+        "at": [
+         "cash",
+         -0.3
+        ]
+       },
+       {
+        "label": "$39B",
+        "sub": "in debt",
+        "at": [
+         "debt",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 226
+   },
+   "start": 173.953,
+   "dur": 7.25,
+   "cues": {
+    "sep": 0.03,
+    "cash": 2.01,
+    "debt": 4.85,
+    "L_p11_26": 0.0,
+    "E_p11_26": 6.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_26"
+   ],
+   "snd": [
+    [
+     "tick",
+     175.663
+    ],
+    [
+     "tick",
+     178.503
+    ]
+   ]
+  },
+  {
+   "name": "sentence",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sx_ss_a",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "vig": 0.4
+     },
+     {
+      "k": "zshot",
+      "src": "s1_reuse",
+      "w": 1640,
+      "hl": [
+       {
+        "b": [
+         1020,
+         26,
+         258,
+         37
+        ],
+        "at": [
+         "ai",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         28,
+         58,
+         716,
+         37
+        ],
+        "at": [
+         "need",
+         -0.2
+        ]
+       }
+      ],
+      "veil": 0.62,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "ai",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 227,
+    "flat": true
+   },
+   "start": 181.203,
+   "dur": 10.14,
+   "cues": {
+    "leans": 0.7,
+    "ai": 3.73,
+    "need": 5.97,
+    "econ": 8.29,
+    "L_p11_27": 0.0,
+    "E_p11_27": 9.54
+   },
+   "enter": "fade",
+   "lines": [
+    "p11_27"
+   ],
+   "snd": [
+    [
+     "paper",
+     183.833
+    ],
+    [
+     "mark",
+     184.833
+    ],
+    [
+     "mark",
+     186.973
+    ]
+   ]
+  },
+  {
+   "name": "f15",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sx_f15",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "pos": "50% 0%",
+      "org": "52% 36%",
+      "vig": 0.4
+     },
+     {
+      "k": "zwords",
+      "veil": 0.88,
+      "top": "Elon Musk, public post",
+      "text": "\u201cThe epic day has arrived, thanks to the incredibly talented team at SpaceX.\u201d",
+      "s": 66,
+      "w": 1300,
+      "at": [
+       "post",
+       -0.3
+      ],
+      "textAt": [
+       "epic",
+       -0.6
+      ]
+     }
+    ],
+    "seed": 228,
+    "flat": true
+   },
+   "start": 191.343,
+   "dur": 8.51,
+   "cues": {
+    "back": 0.22,
+    "nov": 0.94,
+    "f": 3.76,
+    "post": 5.22,
+    "epic": 6.32,
+    "L_p11_28": 0.0,
+    "E_p11_28": 2.74,
+    "L_p11_29": 3.04,
+    "E_p11_29": 8.01
+   },
+   "enter": "fade",
+   "lines": [
+    "p11_28",
+    "p11_29"
+   ],
+   "snd": []
+  },
+  {
+   "name": "home",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "limb_rays",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Sunrise on the Earth's limb, from the Space Station, April 2019 \u00b7 Photo: NASA",
+      "label": "Flight 15",
+      "sub": "orbit \u00b7 26 satellites released \u00b7 about 14 laps of the Earth",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": 0.3,
+      "subAt": [
+       "orbit",
+       0.2
+      ],
+      "out": [
+       "home",
+       -0.3
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "sxs_arms",
+      "ext": "jpg",
+      "at": [
+       "home",
+       -0.5
+      ],
+      "credit": "A Starship held in the launch tower's arms at Starbase \u00b7 Image: SpaceX (spacex.com, 7 Nov 2026)",
+      "label": "Home to the tower",
+      "org": "52% 44%",
+      "zoom": [
+       1.0,
+       1.1
+      ],
+      "labAt": [
+       "home",
+       0
+      ]
+     }
+    ],
+    "seed": 229,
+    "flat": true
+   },
+   "start": 199.853,
+   "dur": 7.92,
+   "cues": {
+    "orbit": 0.4,
+    "sats": 1.82,
+    "laps": 4.35,
+    "home": 5.92,
+    "L_p11_30": 0.0,
+    "E_p11_30": 7.42
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_30"
+   ],
+   "snd": []
+  },
+  {
+   "name": "booster",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "profile",
+      "y": 220,
+      "w": 1420,
+      "h": 640,
+      "pts": [
+       [
+        0.08,
+        0.0
+       ],
+       [
+        0.1,
+        0.3
+       ],
+       [
+        0.18,
+        0.6
+       ],
+       [
+        0.3,
+        0.82
+       ],
+       [
+        0.42,
+        0.9
+       ]
+      ],
+      "go": [
+       0.2,
+       1.6
+      ],
+      "veh": "booster",
+      "vh": 120,
+      "ev": [
+       {
+        "u": 0,
+        "at": 0.3,
+        "label": "The tower",
+        "side": "below"
+       },
+       {
+        "u": 1,
+        "at": 1.6,
+        "label": "Turns back",
+        "side": "left",
+        "dy": -50
+       }
+      ],
+      "back": {
+       "pts": [
+        [
+         0.42,
+         0.9
+        ],
+        [
+         0.7,
+         0.7
+        ],
+        [
+         0.74,
+         0.12
+        ]
+       ],
+       "at": [
+        "abort",
+        -0.2
+       ],
+       "d": 2.4,
+       "c": "#ff5b4d"
+      },
+      "x": 250
+     },
+     {
+      "k": "t",
+      "y": 540,
+      "at": [
+       "abort",
+       -0.3
+      ],
+      "text": "its computers abort the catch",
+      "s": 46,
+      "wd": 780,
+      "align": "center",
+      "x": 470
+     },
+     {
+      "k": "t",
+      "y": 614,
+      "at": [
+       "sea",
+       -0.2
+      ],
+      "text": "the booster goes out to sea, and explodes",
+      "s": 32,
+      "wd": 780,
+      "align": "center",
+      "c": "sub",
+      "x": 470
+     }
+    ],
+    "seed": 230,
+    "fit": [
+     1.127,
+     18.0,
+     15.0,
+     942.0,
+     506.0
+    ]
+   },
+   "start": 207.773,
+   "dur": 7.54,
+   "cues": {
+    "not": 0.12,
+    "abort": 3.35,
+    "sea": 4.86,
+    "exp": 6.02,
+    "L_p11_31": 0.0,
+    "E_p11_31": 7.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_31"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     207.973
+    ],
+    [
+     "ui",
+     208.073
+    ],
+    [
+     "ui",
+     209.373
+    ]
+   ]
+  },
+  {
+   "name": "both11",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "Starship: caught by the tower",
+      "w": 1000,
+      "s": 50,
+      "at": 0.2,
+      "items": [
+       {
+        "text": "The booster",
+        "note": "flight 5, 2024",
+        "at": 0.4
+       },
+       {
+        "text": "The ship",
+        "note": "flight 15, 2026",
+        "at": 0.8
+       },
+       {
+        "text": "Both on the same flight",
+        "note": "not yet",
+        "at": [
+         "never",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 231
+   },
+   "start": 215.313,
+   "dur": 5.23,
+   "cues": {
+    "both": 0.24,
+    "never": 3.3,
+    "L_p11_32": 0.0,
+    "E_p11_32": 4.63
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_32"
+   ],
+   "snd": [
+    [
+     "tick",
+     215.713
+    ],
+    [
+     "tick",
+     216.113
+    ],
+    [
+     "tick",
+     218.313
+    ]
+   ]
+  },
+  {
+   "name": "question",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "2008",
+      "s": 220,
+      "sub": "the question: can SpaceX survive one more launch?",
+      "at": 0.15,
+      "subAt": [
+       "one",
+       -1.6
+      ],
+      "out": [
+       "y26",
+       -0.45
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "2026",
+      "s": 220,
+      "sub": "should one company, and one man, control this much of the way off the planet?",
+      "at": [
+       "y26",
+       -0.3
+      ],
+      "subAt": [
+       "co",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 232
+   },
+   "start": 220.543,
+   "dur": 13.13,
+   "cues": {
+    "y8": 0.03,
+    "one": 3.76,
+    "y26": 5.38,
+    "co": 7.62,
+    "man": 8.92,
+    "ctrl": 10.11,
+    "L_p11_33": 0.0,
+    "E_p11_33": 5.05,
+    "L_p11_34": 5.35,
+    "E_p11_34": 12.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p11_33",
+    "p11_34"
+   ],
+   "snd": [
+    [
+     "ui",
+     220.693
+    ],
+    [
+     "ui",
+     225.623
+    ]
+   ]
+  },
+  {
+   "name": "bet",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sx_mars_b",
+      "dir": "shots",
+      "ext": "png",
+      "at": 0,
+      "credit": "spacex.com, November 2026",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "vig": 0.4
+     },
+     {
+      "k": "zshot",
+      "src": "s1_mars",
+      "w": 1620,
+      "hl": [
+       {
+        "b": [
+         659,
+         82,
+         566,
+         30
+        ],
+        "at": [
+         "mil",
+         -0.2
+        ]
+       },
+       {
+        "b": [
+         20,
+         114,
+         381,
+         30
+        ],
+        "at": [
+         "mil",
+         0.08
+        ]
+       }
+      ],
+      "crop": 182,
+      "veil": 0.6,
+      "cap": "SpaceX's own prospectus, May 2026",
+      "at": [
+       "fil",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 233,
+    "flat": true
+   },
+   "start": 233.673,
+   "dur": 9.8,
+   "cues": {
+    "inv": 0.15,
+    "his": 1.94,
+    "fil": 3.81,
+    "mil": 4.92,
+    "mars": 6.62,
+    "L_p11_35": 0.0,
+    "E_p11_35": 4.59,
+    "L_p11_36": 4.89,
+    "E_p11_36": 7.6
+   },
+   "enter": "fade",
+   "lines": [
+    "p11_35",
+    "p11_36"
+   ],
+   "snd": [
+    [
+     "paper",
+     236.783
+    ],
+    [
+     "mark",
+     238.393
+    ],
+    [
+     "mark",
+     238.673
+    ]
+   ]
+  },
+  {
+   "name": "black2",
+   "comp": "sx_black",
+   "props": {},
+   "start": 243.473,
+   "dur": 1.1,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "outro",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "t",
+      "y": 360,
+      "at": 0.4,
+      "text": "Tycoon Media",
+      "s": 120,
+      "w": 700,
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 540,
+      "at": [
+       "sub",
+       -0.2
+      ],
+      "text": "subscribe for the next one",
+      "s": 50,
+      "c": "sub",
+      "cx": true
+     },
+     {
+      "k": "t",
+      "y": 620,
+      "at": [
+       "next",
+       -1.0
+      ],
+      "text": "which company should it be?",
+      "s": 50,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "seed": 234,
+    "flat": true
+   },
+   "start": 244.573,
+   "dur": 8.343,
+   "cues": {
+    "sub": 2.0,
+    "next": 4.86,
+    "L_out1": 0.3,
+    "E_out1": 5.943
+   },
+   "enter": "fade",
+   "lines": [
+    "out1"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p11_01",
+   "start": 9.6,
+   "dur": 9.436,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_01.wav",
+   "text": "On May 20th, 2026, SpaceX publishes its prospectus. For the first time in twenty-four years, anyone can read its books."
+  },
+  {
+   "id": "p11_02",
+   "start": 19.536,
+   "dur": 6.88,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_02.wav",
+   "text": "On June 11th, it sells more than five hundred and fifty million shares, at 135 dollars each."
+  },
+  {
+   "id": "p11_03",
+   "start": 26.816,
+   "dur": 5.2,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_03.wav",
+   "text": "The ticker is S, P, C, X. The exchange is Nasdaq."
+  },
+  {
+   "id": "p11_04",
+   "start": 32.416,
+   "dur": 6.18,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_04.wav",
+   "text": "It raises 75 billion dollars... and within days, almost eleven billion more."
+  },
+  {
+   "id": "p11_05",
+   "start": 38.996,
+   "dur": 7.93,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_05.wav",
+   "text": "At the time, it's the largest stock-market debut in history. The company is valued at about one and three-quarter trillion dollars."
+  },
+  {
+   "id": "p11_06",
+   "start": 47.326,
+   "dur": 2.43,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_06.wav",
+   "text": "All that money buys about four percent of it."
+  },
+  {
+   "id": "p11_07",
+   "start": 50.256,
+   "dur": 8.41,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_07.wav",
+   "text": "On the first day of trading, the stock closes up nineteen percent. And Elon Musk becomes the first person ever worth a trillion dollars."
+  },
+  {
+   "id": "p11_08",
+   "start": 58.966,
+   "dur": 1.96,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_08.wav",
+   "text": "Within two weeks, he isn't."
+  },
+  {
+   "id": "p11_09",
+   "start": 61.526,
+   "dur": 6.685,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_09.wav",
+   "text": "Over that summer, the shares climb above two hundred dollars... and then fall back below the price the first buyers paid."
+  },
+  {
+   "id": "p11_10",
+   "start": 68.711,
+   "dur": 5.27,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_10.wav",
+   "text": "But the price isn't the interesting part. The interesting part is what the buyers actually bought."
+  },
+  {
+   "id": "p11_11",
+   "start": 74.281,
+   "dur": 6.77,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_11.wav",
+   "text": "The public gets Class A shares. One vote each. Musk holds Class B. Ten votes each."
+  },
+  {
+   "id": "p11_12",
+   "start": 81.551,
+   "dur": 3.63,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_12.wav",
+   "text": "Before the offering, he controlled eighty-five percent of the votes."
+  },
+  {
+   "id": "p11_13",
+   "start": 85.681,
+   "dur": 4.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_13.wav",
+   "text": "In the language of the stock exchange, SpaceX is a controlled company."
+  },
+  {
+   "id": "p11_14",
+   "start": 90.231,
+   "dur": 4.93,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_14.wav",
+   "text": "And two years before the sale, it had moved its legal home from Delaware to Texas."
+  },
+  {
+   "id": "p11_15",
+   "start": 95.661,
+   "dur": 6.415,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_15.wav",
+   "text": "Under the company's rules, the only shareholders who can remove him as chief executive... are the holders of Class B."
+  },
+  {
+   "id": "p11_16",
+   "start": 102.576,
+   "dur": 10.4,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_16.wav",
+   "text": "A group of pension funds managing more than a trillion dollars wrote to the company before the sale. That arrangement, they said, makes him essentially unfireable without his own consent."
+  },
+  {
+   "id": "p11_17",
+   "start": 113.476,
+   "dur": 3.615,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_17.wav",
+   "text": "They asked for one share, one vote. They didn't get it."
+  },
+  {
+   "id": "p11_18",
+   "start": 117.591,
+   "dur": 7.383,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_18.wav",
+   "text": "A council of institutional investors sent a letter of its own, urging SpaceX to go to market with a single class of voting stock."
+  },
+  {
+   "id": "p11_19",
+   "start": 125.474,
+   "dur": 5.319,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_19.wav",
+   "text": "Then there's his pay. His salary is fifty-four thousand and eighty dollars a year."
+  },
+  {
+   "id": "p11_20",
+   "start": 131.293,
+   "dur": 6.21,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_20.wav",
+   "text": "But in January 2026, the board granted him one billion shares, to be earned in stages."
+  },
+  {
+   "id": "p11_21",
+   "start": 137.803,
+   "dur": 7.29,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_21.wav",
+   "text": "The first stage needs SpaceX to be worth 500 billion dollars. The last... seven and a half trillion."
+  },
+  {
+   "id": "p11_22",
+   "start": 145.593,
+   "dur": 5.36,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_22.wav",
+   "text": "And there's a second condition. It's written into a filing with the U.S. Securities and Exchange Commission."
+  },
+  {
+   "id": "p11_23",
+   "start": 151.253,
+   "dur": 5.0,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_23.wav",
+   "text": "A permanent human colony on Mars... with at least one million inhabitants."
+  },
+  {
+   "id": "p11_24",
+   "start": 156.953,
+   "dur": 7.44,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_24.wav",
+   "text": "A second award has a condition of its own. Data centres, off the Earth, delivering a hundred terawatts of computing a year."
+  },
+  {
+   "id": "p11_25",
+   "start": 164.893,
+   "dur": 8.56,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_25.wav",
+   "text": "So what is the 75 billion dollars for? The prospectus says: to fund growth, including the expansion of its AI compute infrastructure."
+  },
+  {
+   "id": "p11_26",
+   "start": 173.953,
+   "dur": 6.75,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_26.wav",
+   "text": "By September, SpaceX is sitting on fifty-one billion dollars in cash... and thirty-nine billion in debt."
+  },
+  {
+   "id": "p11_27",
+   "start": 181.203,
+   "dur": 9.54,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_27.wav",
+   "text": "And all of it leans on one sentence in that same document. AI satellites, at scale, need full Starship reusability to make economic sense."
+  },
+  {
+   "id": "p11_28",
+   "start": 191.343,
+   "dur": 2.74,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_28.wav",
+   "text": "Which brings us back to November 2026."
+  },
+  {
+   "id": "p11_29",
+   "start": 194.383,
+   "dur": 4.97,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_29.wav",
+   "text": "Starship's fifteenth flight. Musk posts that the epic day has arrived."
+  },
+  {
+   "id": "p11_30",
+   "start": 199.853,
+   "dur": 7.42,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_30.wav",
+   "text": "The ship reaches orbit, releases twenty-six satellites, circles the Earth about fourteen times... and comes home to the tower."
+  },
+  {
+   "id": "p11_31",
+   "start": 207.773,
+   "dur": 7.04,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_31.wav",
+   "text": "The booster doesn't. On the way back, its computers abort the landing and send it out to sea, where it explodes."
+  },
+  {
+   "id": "p11_32",
+   "start": 215.313,
+   "dur": 4.63,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_32.wav",
+   "text": "So both halves of Starship have now been caught. Just never on the same flight."
+  },
+  {
+   "id": "p11_33",
+   "start": 220.543,
+   "dur": 5.05,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_33.wav",
+   "text": "In 2008, the question about SpaceX was whether it could survive one more launch."
+  },
+  {
+   "id": "p11_34",
+   "start": 225.893,
+   "dur": 7.18,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_34.wav",
+   "text": "In 2026, the question is whether one company... and one man... should control this much of the way off the planet."
+  },
+  {
+   "id": "p11_35",
+   "start": 233.673,
+   "dur": 4.59,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_35.wav",
+   "text": "The investors have made their bet. He has made his. It's in the filing."
+  },
+  {
+   "id": "p11_36",
+   "start": 238.563,
+   "dur": 2.71,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/p11_36.wav",
+   "text": "One million people. On Mars."
+  },
+  {
+   "id": "out1",
+   "start": 244.873,
+   "dur": 5.643,
+   "file": "/home/claude/spacex/tts/ev/vincent/lines/out1.wav",
+   "text": "If you want more stories like this, subscribe, and tell me in the comments which company I should break down next."
+  }
+ ],
+ "t0": 1755.175
+}

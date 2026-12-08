@@ -1,0 +1,25 @@
+// The board: one data-driven scene (h1/bk.py writes it). The editorial kinds (ed.jsx), the film's own devices (tr.jsx), a real photograph behind when asked.
+import React from 'react';
+import {AbsoluteFill, Img, OffthreadVideo, Sequence, staticFile} from 'remotion';
+import {clamp, seg, lerp} from './lib.jsx';
+import {T, fadeIn, Stage, Cam3} from './rskit.jsx';
+import {ED} from './ed.jsx';
+import {TRK, TrChapter} from './tr.jsx';
+const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
+const KIND = {...Object.fromEntries(Object.entries(ED).map(([k, C]) => [k, p => <C t={p.t} c={p.cues} sd={p.sd} e={p}/>])), ...Object.fromEntries(Object.entries({...TRK}).map(([k, C]) => [k, p => <C {...p} c={p.cues}/>]))};
+const CAMS = [{z: [-40, 50], rx: [1.4, .3], ry: [-1.8, 1.1]}, {z: [20, 90], rx: [.7, 0], ry: [1.4, -1.1]}, {z: [40, -20], rx: [.3, 1.6], ry: [1.4, -1.4]}, {z: [-20, 60], rx: [1.6, .6], ry: [1.1, -1.8]}];
+const Backdrop = ({t, dur, c, bg}) => { const at = A(c, bg.at ?? 0); if (t < at) return null; const fo = bg.out != null ? 1 - seg(t, A(c, bg.out), A(c, bg.out) + .5) : 1; const o = (at > 0 ? seg(t, at, at + (bg.fade ?? .9)) : 1) * fo;   // the first picture of a scene is there from its first frame; a later one dissolves in if (o <= 0) return null;
+  const zm = bg.zoom || [1.1, 1.0]; const z = lerp(zm[0], zm[1], clamp((t - at) / Math.max(1, dur - at)));
+  return <><div style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, overflow: 'hidden', opacity: o}}>
+      {bg.vid ? <Sequence from={Math.round(at * 30)} layout="none"><OffthreadVideo muted src={staticFile(`a/vid/${bg.vid.src}.mp4`)} startFrom={Math.max(0, Math.round(bg.vid.from * 30))} style={{width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${1 + (z - 1) * .4})`, filter: `brightness(${bg.b ?? .4}) saturate(${bg.sat ?? .9})`, display: 'block'}}/></Sequence>
+        : <Img src={staticFile(`a/photos/${bg.src}.jpg`)} style={{width: 1920, height: 1080, objectFit: 'cover', objectPosition: bg.pos || '50% 50%', transform: `scale(${z})`, filter: `brightness(${bg.b ?? .4}) saturate(${bg.sat ?? .9})`, display: 'block'}}/>}
+      <div style={{position: 'absolute', inset: 0, background: 'radial-gradient(ellipse 85% 80% at 50% 48%, rgba(6,6,7,0) 40%, rgba(6,6,7,.62) 100%)'}}/></div>
+    {bg.cap && <div style={{position: 'absolute', right: 30, bottom: 20, opacity: o, ...fadeIn(t, at + .5, .5)}}><T s={15} c={'rgba(255,255,255,.66)'} style={{textShadow: '0 1px 8px rgba(0,0,0,.95)', whiteSpace: 'pre'}}>{bg.cap}</T></div>}</>; };
+export const Board = ({t, dur, c, els = [], cam, seed = 0, flat, bg}) => { const cm = cam || CAMS[seed % CAMS.length];
+  return <Stage t={t} k={.05}>
+    {bg && (Array.isArray(bg) ? bg : [bg]).map((g, i) => <Backdrop key={i} t={t} dur={dur} c={c} bg={g}/>)}
+    <Cam3 t={t} dur={dur} {...(flat ? {} : cm)}>{els.map((e, i) => { const K = KIND[e.k]; if (!K) return null; const out = e.out != null ? 1 - seg(t, A(c, e.out), A(c, e.out) + .35) : 1; if (out <= 0) return null;
+      return <div key={i} style={{position: 'absolute', left: 0, top: 0, width: 1920, height: 1080, opacity: out}}><K {...e} t={t} cues={c} sd={dur}/></div>; })}</Cam3>
+  </Stage>; };
+const Black = () => <AbsoluteFill style={{background: '#000'}}/>;
+export const RST = {t: Board, tr_chapter: TrChapter, rs_black: Black};

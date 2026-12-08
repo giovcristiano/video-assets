@@ -1,0 +1,1260 @@
+{
+ "total": 117.759,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rl_chapter",
+   "props": {
+    "n": 5,
+    "title": "Cross-Play",
+    "q": "Why can\u2019t everyone play together?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "wall",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "revenge",
+      "ss": 72,
+      "at": 0,
+      "label": "A wall",
+      "sub": "that had nothing to do with cars",
+      "labAt": [
+       "wall",
+       -0.1
+      ],
+      "src": "revenge_00720",
+      "credit": ""
+     }
+    ],
+    "seed": 70,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 5.17,
+   "cues": {
+    "wall": 1.79,
+    "L_p5_01": 0.4,
+    "E_p5_01": 4.25
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "xbox",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "xone",
+      "at": 0,
+      "credit": "",
+      "label": "Xbox One",
+      "sub": "17 February 2016",
+      "labAt": [
+       "x",
+       -0.2
+      ],
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": [
+       "but",
+       -0.3
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "rl_queue",
+      "at": [
+       "but",
+       -0.25
+      ],
+      "top": "Who can share a match",
+      "hubTop": "Windows",
+      "hub0": "PC",
+      "items": [
+       {
+        "label": "PlayStation 4",
+        "icon": "pad",
+        "c": "#1c8cff",
+        "linkAt": [
+         "but",
+         0.1
+        ],
+        "onSub": "Plays with PC"
+       },
+       {
+        "label": "Xbox One",
+        "icon": "pad",
+        "c": "#39e58c",
+        "blockAt": [
+         "but",
+         0.5
+        ],
+        "sub": "Xbox players only"
+       }
+      ],
+      "status": [
+       {
+        "text": "Xbox players could only play each other",
+        "at": [
+         "but",
+         0.6
+        ],
+        "c": "#b01226"
+       }
+      ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "xb_ann",
+      "ss": 12,
+      "at": [
+       "x",
+       2.0
+      ],
+      "out": [
+       "but",
+       -0.3
+      ],
+      "src": "xb_ann_00120",
+      "credit": ""
+     }
+    ],
+    "seed": 71,
+    "flat": true
+   },
+   "start": 12.57,
+   "dur": 8.17,
+   "cues": {
+    "x": 0.52,
+    "but": 4.46,
+    "L_p5_02": 0.0,
+    "E_p5_02": 7.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     12.57
+    ],
+    [
+     "ui",
+     16.78
+    ],
+    [
+     "pop",
+     17.13
+    ],
+    [
+     "sub",
+     17.53
+    ],
+    [
+     "tick",
+     17.63
+    ]
+   ]
+  },
+  {
+   "name": "one",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "xb_launch",
+      "ss": 31.0,
+      "at": 0,
+      "label": "One player base",
+      "out": [
+       "every",
+       -0.3
+      ],
+      "labAt": [
+       "one",
+       -0.2
+      ],
+      "src": "xb_launch_00310",
+      "credit": ""
+     },
+     {
+      "k": "zvid",
+      "vsrc": "fury",
+      "ss": 42,
+      "at": [
+       "every",
+       -0.3
+      ],
+      "label": "One player base",
+      "sub": "Every platform, in the same match",
+      "labAt": 0,
+      "subAt": [
+       "every",
+       -0.1
+      ],
+      "src": "fury_00420",
+      "credit": ""
+     }
+    ],
+    "seed": 72,
+    "flat": true
+   },
+   "start": 20.74,
+   "dur": 5.78,
+   "cues": {
+    "one": 1.0,
+    "every": 2.54,
+    "L_p5_03": -0.0,
+    "E_p5_03": 4.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "msft",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_queue",
+      "at": 0,
+      "top": "March to May 2016",
+      "hubTop": "Windows",
+      "hub0": "PC",
+      "items": [
+       {
+        "label": "PlayStation 4",
+        "icon": "pad",
+        "c": "#1c8cff",
+        "linkAt": 0,
+        "onSub": "Plays with PC"
+       },
+       {
+        "label": "Xbox One",
+        "icon": "pad",
+        "c": "#39e58c",
+        "linkAt": [
+         "may",
+         0.3
+        ],
+        "sub": "Xbox Live opens up",
+        "onSub": "Plays with PC"
+       }
+      ],
+      "status": [
+       {
+        "text": "The first game in Microsoft\u2019s cross-network programme",
+        "at": [
+         "first",
+         -0.2
+        ],
+        "s": 40
+       },
+       {
+        "text": "Xbox and Windows share a pitch",
+        "at": [
+         "may",
+         0.3
+        ],
+        "c": "#0d7d49"
+       }
+      ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "fury",
+      "ss": 60,
+      "at": [
+       "v_may",
+       -0.3
+      ],
+      "label": "May 2016",
+      "sub": "Xbox and Windows players share a pitch",
+      "src": "fury_00600",
+      "credit": ""
+     }
+    ],
+    "seed": 73,
+    "flat": true
+   },
+   "start": 26.52,
+   "dur": 12.15,
+   "cues": {
+    "mar": 0.17,
+    "first": 3.07,
+    "may": 7.68,
+    "v_may": 7.68,
+    "L_p5_04": -0.0,
+    "E_p5_04": 11.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     26.52
+    ],
+    [
+     "pop",
+     26.52
+    ],
+    [
+     "pop",
+     34.5
+    ],
+    [
+     "tick",
+     29.39
+    ],
+    [
+     "tick",
+     34.5
+    ]
+   ]
+  },
+  {
+   "name": "sony",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sie",
+      "at": 0,
+      "credit": "",
+      "label": "That left Sony",
+      "sub": "Sony Interactive Entertainment, California",
+      "labAt": [
+       "s",
+       -0.4
+      ],
+      "b": 1.0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "vig": 0.4
+     }
+    ],
+    "seed": 74,
+    "flat": true
+   },
+   "start": 38.67,
+   "dur": 2.09,
+   "cues": {
+    "s": 0.52,
+    "L_p5_05": 0.0,
+    "E_p5_05": 1.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     38.67
+    ]
+   ]
+  },
+  {
+   "name": "hours",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_patch",
+      "at": 0,
+      "head": "Cross-play: PlayStation and Xbox",
+      "hs": 44,
+      "date": "2016",
+      "lines": [
+       {
+        "text": "Technical work",
+        "v": "Finished",
+        "vc": "#39e58c",
+        "at": [
+         "tech",
+         -0.2
+        ]
+       },
+       {
+        "text": "Time to switch it on",
+        "v": "A few hours",
+        "at": [
+         "few",
+         -0.3
+        ]
+       },
+       {
+        "text": "Sony\u2019s approval",
+        "v": "Waiting",
+        "vc": "#ff4055",
+        "at": [
+         "yes",
+         -0.3
+        ]
+       }
+      ],
+      "foot": "A Psyonix vice president, to IGN, July 2016",
+      "footAt": 1.2
+     },
+     {
+      "k": "zphoto",
+      "src": "ps4c",
+      "at": [
+       "few",
+       -0.6
+      ],
+      "credit": "",
+      "label": "PlayStation 4",
+      "sub": "Cross-play: a few hours of work away",
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 75,
+    "flat": true
+   },
+   "start": 40.76,
+   "dur": 9.38,
+   "cues": {
+    "tech": 1.78,
+    "few": 6.11,
+    "yes": 7.05,
+    "L_p5_06": -0.0,
+    "E_p5_06": 8.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     40.76
+    ],
+    [
+     "tick",
+     42.34
+    ],
+    [
+     "tick",
+     46.57
+    ],
+    [
+     "tick",
+     47.51
+    ],
+    [
+     "paper",
+     46.07
+    ]
+   ]
+  },
+  {
+   "name": "noyes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sie2",
+      "at": 0,
+      "credit": "",
+      "label": "Sony Interactive Entertainment",
+      "sub": "San Mateo, California",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4,
+      "out": [
+       "L_p5_07b",
+       -0.3
+      ]
+     },
+     {
+      "k": "rl_jumbo",
+      "at": [
+       "L_p5_07b",
+       -0.3
+      ],
+      "lines": [
+       {
+        "text": "Sony did not say yes",
+        "s": 120,
+        "at": [
+         "no",
+         -0.6
+        ]
+       },
+       {
+        "text": "\u201ca commercial discussion between ourselves\nand other stakeholders\u201d",
+        "s": 50,
+        "at": [
+         "com",
+         -0.3
+        ],
+        "it": false,
+        "c": "#cfdcff",
+        "type": 2.4
+       }
+      ],
+      "sub": "A PlayStation executive, 2017",
+      "subAt": [
+       "com",
+       2.4
+      ]
+     }
+    ],
+    "seed": 76,
+    "flat": true
+   },
+   "start": 50.14,
+   "dur": 8.93,
+   "cues": {
+    "no": 0.55,
+    "com": 4.41,
+    "L_p5_07": -0.0,
+    "E_p5_07": 1.97,
+    "L_p5_07b": 2.57,
+    "E_p5_07b": 7.91
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_07",
+    "p5_07b"
+   ],
+   "snd": [
+    [
+     "paper",
+     50.14
+    ],
+    [
+     "ui",
+     52.41
+    ],
+    [
+     "tick",
+     50.09
+    ],
+    [
+     "type",
+     54.25,
+     2.4,
+     12
+    ]
+   ]
+  },
+  {
+   "name": "nin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "switch",
+      "at": 0,
+      "credit": "",
+      "label": "Nintendo Switch",
+      "sub": "14 November 2017",
+      "labAt": [
+       "sw",
+       -0.2
+      ],
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "out": [
+       "day",
+       -0.5
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "rl_board",
+      "at": [
+       "day",
+       -0.45
+      ],
+      "top": "Asked to allow cross-play",
+      "l": {
+       "name": "Platform holder",
+       "col": "Answer",
+       "rows": [
+        {
+         "name": "Nintendo",
+         "v": "The same day",
+         "at": [
+          "day",
+          -0.2
+         ],
+         "hot": true
+        },
+        {
+         "name": "Microsoft",
+         "v": "About a month",
+         "at": [
+          "ms",
+          -0.3
+         ]
+        },
+        {
+         "name": "Sony",
+         "v": "Asked almost daily",
+         "vs": 40,
+         "at": [
+          "daily",
+          -0.4
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "k": "zphoto",
+      "src": "ninhq",
+      "at": [
+       "day",
+       -0.4
+      ],
+      "credit": "",
+      "label": "Nintendo",
+      "sub": "Agreed on the day it was asked",
+      "out": [
+       "ms",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 77,
+    "flat": true
+   },
+   "start": 59.07,
+   "dur": 14.31,
+   "cues": {
+    "sw": 0.9,
+    "day": 6.58,
+    "ms": 9.58,
+    "daily": 12.25,
+    "L_p5_08": -0.0,
+    "E_p5_08": 8.11,
+    "L_p5_09": 8.51,
+    "E_p5_09": 13.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08",
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     59.07
+    ],
+    [
+     "ui",
+     65.2
+    ],
+    [
+     "tick",
+     65.45
+    ],
+    [
+     "tick",
+     68.35
+    ],
+    [
+     "tick",
+     70.92
+    ],
+    [
+     "paper",
+     65.05
+    ]
+   ]
+  },
+  {
+   "name": "most",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_store",
+      "at": 0,
+      "store": "PlayStation Store",
+      "title": "Rocket League",
+      "by": "According to Sony",
+      "byAt": [
+       "own",
+       -0.2
+      ],
+      "rows": [
+       {
+        "k": "Most downloaded game of 2016",
+        "v": "No. 1",
+        "at": [
+         "most",
+         -0.2
+        ],
+        "kw": 560,
+        "s": 90,
+        "c": "#ffd23c"
+       }
+      ]
+     }
+    ],
+    "seed": 78,
+    "flat": true
+   },
+   "start": 73.38,
+   "dur": 7.72,
+   "cues": {
+    "own": 0.91,
+    "most": 3.23,
+    "L_p5_09b": -0.0,
+    "E_p5_09b": 6.8
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09b"
+   ],
+   "snd": [
+    [
+     "ui",
+     73.38
+    ],
+    [
+     "tick",
+     76.41
+    ]
+   ]
+  },
+  {
+   "name": "grow",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_ranks",
+      "at": 0,
+      "top": "Players",
+      "sx": 520,
+      "rise": 90,
+      "vs": 110,
+      "ls": 36,
+      "sc": 1.12,
+      "cy": 930,
+      "items": [
+       {
+        "label": "January 2017",
+        "v": "25M",
+        "at": [
+         "a",
+         -0.2
+        ]
+       },
+       {
+        "label": "Start of 2018",
+        "v": "40M",
+        "at": [
+         "b",
+         -0.2
+        ],
+        "c": "#3d8bff"
+       },
+       {
+        "label": "September 2018",
+        "v": "50M",
+        "at": [
+         "c",
+         -0.2
+        ],
+        "c": "#ffd23c"
+       }
+      ]
+     }
+    ],
+    "seed": 79,
+    "flat": true
+   },
+   "start": 81.1,
+   "dur": 11.51,
+   "cues": {
+    "a": 2.46,
+    "b": 6.16,
+    "c": 8.72,
+    "L_p5_10": -0.0,
+    "E_p5_10": 10.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     81.1
+    ],
+    [
+     "tick",
+     83.36
+    ],
+    [
+     "tick",
+     87.06
+    ],
+    [
+     "tick",
+     89.62
+    ]
+   ]
+  },
+  {
+   "name": "daily",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_crowd",
+      "at": 0,
+      "top": "An average day, early 2017",
+      "to": 1100000,
+      "div": 1000000.0,
+      "dec": 1,
+      "unit": "M",
+      "per": 10000,
+      "n": 110,
+      "cols": 22,
+      "runAt": 0.5,
+      "dur": 1.8,
+      "sub": "people played",
+      "subAt": [
+       "n",
+       0.8
+      ],
+      "note": "One seat, 10,000 players"
+     }
+    ],
+    "seed": 80,
+    "flat": true
+   },
+   "start": 92.61,
+   "dur": 5.81,
+   "cues": {
+    "n": 2.48,
+    "L_p5_10b": -0.0,
+    "E_p5_10b": 4.89
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     92.61
+    ],
+    [
+     "roll",
+     93.11,
+     94.91
+    ],
+    [
+     "land",
+     94.91
+    ]
+   ]
+  },
+  {
+   "name": "fort",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fortnite",
+      "at": 0,
+      "credit": "",
+      "label": "September 2018",
+      "sub": "Under pressure over Fortnite, Sony changes its position",
+      "labAt": [
+       "f",
+       -0.4
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "zvid",
+      "vsrc": "fortnite",
+      "ss": 6,
+      "at": [
+       "ch",
+       -0.4
+      ],
+      "src": "fortnite_00060",
+      "credit": ""
+     }
+    ],
+    "seed": 81,
+    "flat": true
+   },
+   "start": 98.42,
+   "dur": 7.21,
+   "cues": {
+    "f": 3.71,
+    "ch": 5.06,
+    "L_p5_11": -0.0,
+    "E_p5_11": 6.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     98.42
+    ]
+   ]
+  },
+  {
+   "name": "all",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_queue",
+      "at": 0,
+      "top": "February 2019",
+      "hubTop": "One match",
+      "hub0": "3 v 3",
+      "items": [
+       {
+        "label": "PlayStation 4",
+        "icon": "pad",
+        "c": "#1c8cff",
+        "linkAt": [
+         "ps",
+         -0.1
+        ]
+       },
+       {
+        "label": "Xbox One",
+        "icon": "pad",
+        "c": "#39e58c",
+        "linkAt": [
+         "xb",
+         -0.1
+        ]
+       },
+       {
+        "label": "Nintendo\nSwitch",
+        "icon": "pad",
+        "c": "#ff4055",
+        "linkAt": [
+         "sw",
+         -0.1
+        ]
+       },
+       {
+        "label": "Windows",
+        "icon": "pc",
+        "linkAt": [
+         "pc",
+         -0.1
+        ]
+       }
+      ],
+      "status": [
+       {
+        "text": "Searching for players",
+        "at": 0.3
+       },
+       {
+        "text": "Match found: every platform",
+        "at": [
+         "pc",
+         0.5
+        ],
+        "c": "#0d7d49"
+       }
+      ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "rp4",
+      "ss": 48,
+      "at": [
+       "v_meet",
+       -0.3
+      ],
+      "label": "February 2019",
+      "sub": "Every platform, in one match",
+      "src": "rp4_00480",
+      "credit": ""
+     }
+    ],
+    "seed": 82,
+    "flat": true
+   },
+   "start": 105.63,
+   "dur": 8.45,
+   "cues": {
+    "feb": 0.17,
+    "ps": 1.89,
+    "xb": 2.78,
+    "sw": 3.52,
+    "pc": 4.32,
+    "v_meet": 5.27,
+    "L_p5_12": -0.0,
+    "E_p5_12": 7.53
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     105.63
+    ],
+    [
+     "pop",
+     107.42
+    ],
+    [
+     "pop",
+     108.31
+    ],
+    [
+     "pop",
+     109.05
+    ],
+    [
+     "pop",
+     109.85
+    ],
+    [
+     "tick",
+     105.93
+    ],
+    [
+     "tick",
+     110.45
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_goal",
+      "at": 0,
+      "side": "blue",
+      "hitAt": [
+       "t",
+       -0.2
+      ],
+      "top": "From the Xbox launch to full cross-play",
+      "ts": 46,
+      "text": "3 years",
+      "s": 260
+     }
+    ],
+    "seed": 83,
+    "flat": true
+   },
+   "start": 114.08,
+   "dur": 3.379,
+   "cues": {
+    "t": 0.66,
+    "L_p5_13": -0.0,
+    "E_p5_13": 1.959
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     114.08
+    ],
+    [
+     "whoosh1",
+     113.64
+    ],
+    [
+     "thud",
+     114.54
+    ],
+    [
+     "shimmer",
+     114.64
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 7.8,
+   "dur": 3.85,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_01.wav",
+   "text": "Then Rocket League ran into a wall that had nothing to do with cars."
+  },
+  {
+   "id": "p5_02",
+   "start": 12.57,
+   "dur": 7.25,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_02.wav",
+   "text": "It reached Xbox One on the 17th of February 2016. But Xbox players could only play each other."
+  },
+  {
+   "id": "p5_03",
+   "start": 20.74,
+   "dur": 4.86,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_03.wav",
+   "text": "Psyonix wanted one player base. Every platform, in the same match."
+  },
+  {
+   "id": "p5_04",
+   "start": 26.52,
+   "dur": 11.23,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_04.wav",
+   "text": "In March 2016, Microsoft named Rocket League the first game in a new programme to open Xbox Live to other networks. By May, Xbox and Windows players were sharing a pitch."
+  },
+  {
+   "id": "p5_05",
+   "start": 38.67,
+   "dur": 1.07,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_05.wav",
+   "text": "That left Sony."
+  },
+  {
+   "id": "p5_06",
+   "start": 40.76,
+   "dur": 8.46,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_06.wav",
+   "text": "A Psyonix vice president said the technical work was finished. Cross-play with PlayStation could be switched on within a few hours of Sony saying yes."
+  },
+  {
+   "id": "p5_07",
+   "start": 50.14,
+   "dur": 1.97,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_07.wav",
+   "text": "Sony did not say yes."
+  },
+  {
+   "id": "p5_07b",
+   "start": 52.71,
+   "dur": 5.34,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_07b.wav",
+   "text": "A PlayStation executive called it a commercial discussion between Sony and other stakeholders."
+  },
+  {
+   "id": "p5_08",
+   "start": 59.07,
+   "dur": 8.11,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_08.wav",
+   "text": "The game arrived on Nintendo Switch on the 14th of November 2017. Nintendo had agreed to cross-play on the day it was asked."
+  },
+  {
+   "id": "p5_09",
+   "start": 67.58,
+   "dur": 4.78,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_09.wav",
+   "text": "Microsoft took about a month. Psyonix said it asked Sony almost daily."
+  },
+  {
+   "id": "p5_09b",
+   "start": 73.38,
+   "dur": 6.8,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_09b.wav",
+   "text": "And Sony had its own numbers. It said Rocket League was the most downloaded game on the PlayStation Store in 2016."
+  },
+  {
+   "id": "p5_10",
+   "start": 81.1,
+   "dur": 10.59,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_10.wav",
+   "text": "Meanwhile the game kept growing. 25 million players by January 2017. 40 million at the start of 2018. 50 million that September."
+  },
+  {
+   "id": "p5_10b",
+   "start": 92.61,
+   "dur": 4.89,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_10b.wav",
+   "text": "On an average day in early 2017, 1.1 million people played."
+  },
+  {
+   "id": "p5_11",
+   "start": 98.42,
+   "dur": 6.29,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_11.wav",
+   "text": "Also in September 2018, under pressure over another game, Fortnite, Sony changed its position."
+  },
+  {
+   "id": "p5_12",
+   "start": 105.63,
+   "dur": 7.53,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_12.wav",
+   "text": "In February 2019, PlayStation, Xbox, Switch and PC players could finally meet in one match."
+  },
+  {
+   "id": "p5_13",
+   "start": 114.08,
+   "dur": 1.959,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p5_13.wav",
+   "text": "It had taken three years."
+  }
+ ],
+ "t0": 559.54
+}

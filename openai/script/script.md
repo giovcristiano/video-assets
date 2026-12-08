@@ -1,0 +1,190 @@
+# The Story of OpenAI: script
+
+- `co01` Friday, the 17th of November, 2023.  _[S11]_
+- `co02` The company behind ChatGPT posted a short announcement on its website.  _[S11 S7]_
+- `co03` Its chief executive, Sam Altman, would "depart as CEO and leave the board of directors".  _[S11]_
+- `co04` The board said he "was not consistently candid in his communications with the board".  _[S11]_
+- `co05` And: "The board no longer has confidence in his ability to continue leading OpenAI."  _[S11]_
+- `co06` ChatGPT had been out for less than a year.  _[S7]_
+- `co07` Within two months of its launch, it was estimated to have a hundred million users.  _[S9]_
+- `co08` And the man running the company that made it was out.  _[S11]_
+- `co09` Within five days, he was back.  _[S14]_
+- `co10` And most of the board that had fired him was gone.  _[S14]_
+- `co11` OpenAI started as a non-profit, "unconstrained by a need to generate financial return".  _[S1]_
+- `co12` In November 2026, it was reported to be raising money at a valuation of $1.25 trillion.  _[S34]_
+- `co13` And it has already filed, in confidence, to go public.  _[S29]_
+- `co14` This is the story of OpenAI.
+- `co15` Of a lab founded as a non-profit, that built the fastest-growing app of its time, and of the fight over who gets to control it.  _[S1 S9 S26]_
+- `p1_01` December 2015.  _[S1]_
+- `p1_02` A new research lab introduced itself.  _[S1]_
+- `p1_03` "OpenAI is a non-profit artificial intelligence research company."  _[S1]_
+- `p1_04` Its goal, it said, was "to advance digital intelligence in the way that is most likely to benefit humanity as a whole".  _[S1]_
+- `p1_05` And to do it "unconstrained by a need to generate financial return".  _[S1]_
+- `p1_06` Its co-chairs were Sam Altman and Elon Musk.  _[S1]_
+- `p1_07` Its chief technology officer was Greg Brockman. Its research director was Ilya Sutskever.  _[S1]_
+- `p1_08` The backers included Reid Hoffman, Jessica Livingston, Peter Thiel, Amazon Web Services and Infosys.  _[S1]_
+- `p1_09` Together, it said, they had committed $1 billion.  _[S1]_
+- `p1_10` But it expected "to only spend a tiny fraction of this in the next few years".  _[S1]_
+- `p1_11` Its researchers would be "strongly encouraged to publish their work".  _[S1]_
+- `p1_12` According to OpenAI, announcing a billion had been Musk's idea.  _[S2]_
+- `p1_13` He had written: "I think we should say that we are starting with a $1B funding commitment…"  _[S2]_
+- `p1_14` By OpenAI's own count, the non-profit went on to raise less than $45 million from him, and more than $90 million from other donors.  _[S2]_
+- `p1_15` Even the word "open" came with a footnote.  _[S2]_
+- `p1_16` In an email to Musk, Sutskever wrote: "As we get closer to building AI, it will make sense to start being less open."  _[S2]_
+- `p1_17` "The Open in openAI means that everyone should benefit from the fruits of AI after its built, but it's totally OK to not share the science..."  _[S2]_
+- `p1_18` Musk replied with one word: "Yup".  _[S2]_
+- `p2_01` Within two years, the plan had a problem.  _[S2]_
+- `p2_02` "We realized building AGI will require far more resources than we'd initially imagined," OpenAI would later write.  _[S2]_
+- `p2_03` AGI: artificial general intelligence. The thing OpenAI's whole mission is built around.  _[S4]_
+- `p2_04` "In late 2017, we and Elon decided the next step for the mission was to create a for-profit entity."  _[S2]_
+- `p2_05` The question was who would control it.  _[S2]_
+- `p2_06` According to OpenAI, "Elon wanted majority equity, initial board control, and to be CEO."  _[S2]_
+- `p2_07` Then, OpenAI says, he "suggested instead merging OpenAI into Tesla".  _[S2]_
+- `p2_08` In late February 2018, Musk left.  _[S2]_
+- `p2_09` OpenAI says he left "saying that our probability of success was 0".  _[S2]_
+- `p2_10` It also says he told the team he was supportive of them finding their own path to raising billions.  _[S2]_
+- `p2_11` Musk tells it differently.  _[S27]_
+- `p2_12` He would later accuse its leaders of betraying a shared vision: that OpenAI would stay a non-profit.  _[S27]_
+- `p2_13` Either way, OpenAI now had to find billions of dollars without him.  _[S2 S4]_
+- `p3_01` February 2019.  _[S3]_
+- `p3_02` OpenAI announced a language model called GPT-2.  _[S3]_
+- `p3_03` It had 1.5 billion parameters, and it had been trained on 8 million web pages.  _[S3]_
+- `p3_04` It could write "coherent paragraphs of text".  _[S3]_
+- `p3_05` And OpenAI decided not to release it.  _[S3]_
+- `p3_06` "Due to our concerns about malicious applications of the technology, we are not releasing the trained model."  _[S3]_
+- `p3_07` Researchers got "a much smaller model" to experiment with instead.  _[S3]_
+- `p3_08` A month later came a much bigger decision.  _[S4]_
+- `p3_09` OpenAI created a new company, OpenAI LP.  _[S4]_
+- `p3_10` It called it "a hybrid of a for-profit and nonprofit". A "capped-profit" company.  _[S4]_
+- `p3_11` Investors could now make money. But "returns for our first round of investors are capped at 100x their investment".  _[S4]_
+- `p3_12` "Any excess returns go to OpenAI Nonprofit."  _[S4]_
+- `p3_13` And, it said, "OpenAI Nonprofit retains control."  _[S4]_
+- `p3_14` Why? "We'll need to invest billions of dollars in upcoming years into large-scale cloud compute."  _[S4]_
+- `p3_15` Four months later, it found its first big backer.  _[S5]_
+- `p3_16` OpenAI announced: "Microsoft is investing $1 billion in OpenAI…"  _[S5]_
+- `p3_17` And Microsoft would become its "exclusive cloud provider".  _[S5]_
+- `p3_18` Not everyone stayed.  _[S6]_
+- `p3_19` In December 2020, Dario and Daniela Amodei and several colleagues left.  _[S6]_
+- `p3_20` Four weeks later, they launched a rival: Anthropic.  _[S6]_
+- `p3_21` OpenAI kept building. And two years later, it released something to the public almost as an experiment.  _[S7]_
+- `p4_01` The 30th of November, 2022.  _[S7]_
+- `p4_02` "We've trained a model called ChatGPT which interacts in a conversational way."  _[S7]_
+- `p4_03` It was a research preview, "to get users' feedback and learn about its strengths and weaknesses".  _[S7]_
+- `p4_04` And: "During the research preview, usage of ChatGPT is free."  _[S7]_
+- `p4_05` Five days later, Altman posted that it had crossed one million users.  _[S8]_
+- `p4_06` In January, an average of about 13 million unique visitors were using it every day.  _[S9]_
+- `p4_07` And the bank UBS estimated it had reached 100 million monthly users, "just two months after launch".  _[S9]_
+- `p4_08` UBS called it "the fastest-growing consumer application in history".  _[S9]_
+- `p4_09` Eight weeks after the launch, Microsoft came back.  _[S10]_
+- `p4_10` It announced "the third phase of our long-term partnership with OpenAI through a multiyear, multibillion dollar investment".  _[S10]_
+- `p4_11` It did not say how much.  _[S10]_
+- `p4_12` OpenAI was now running one of the most talked-about products on the planet.  _[S9]_
+- `p4_13` But on paper, a non-profit board still had the final say.  _[S4 S11]_
+- `p4_14` And one of its members would later say: "We learned about ChatGPT on Twitter."  _[S16]_
+- `p5_01` Friday, the 17th of November, 2023.  _[S11]_
+- `p5_02` After the announcement, the board had four members left.  _[S11]_
+- `p5_03` Its chief scientist, Ilya Sutskever. The chief executive of Quora, Adam D'Angelo.  _[S11]_
+- `p5_04` The technology entrepreneur Tasha McCauley. And Helen Toner, of Georgetown's Center for Security and Emerging Technology.  _[S11]_
+- `p5_05` Greg Brockman was out as chairman.  _[S11]_
+- `p5_06` And the chief technology officer, Mira Murati, became interim CEO, "effective immediately".  _[S11]_
+- `p5_07` By Monday, OpenAI was on its third chief executive in three days: Emmett Shear, a co-founder of Twitch.  _[S13]_
+- `p5_08` That same Monday, Microsoft hired Altman. And Greg Brockman.  _[S14]_
+- `p5_09` Then came a letter.  _[S12]_
+- `p5_10` More than 500 of OpenAI's roughly 700 employees signed it.  _[S12]_
+- `p5_11` Unless the board resigned, they would quit and join Microsoft.  _[S12]_
+- `p5_12` And Ilya Sutskever, one of the four board members, posted:  _[S12]_
+- `p5_13` "I deeply regret my participation in the board's actions. I never intended to harm OpenAI."  _[S12]_
+- `p5_14` In the end, the letter carried the names of nearly all of the company's 770 employees.  _[S14]_
+- `p5_15` Late on Tuesday night, OpenAI announced:  _[S14]_
+- `p5_16` "We have reached an agreement in principle for Sam Altman to return to OpenAI as CEO with a new initial board."  _[S14]_
+- `p5_17` The new board: Bret Taylor as chair, the former US Treasury Secretary Larry Summers, and Adam D'Angelo, the only one of the four who stayed.  _[S14]_
+- `p5_18` Microsoft's chief executive, Satya Nadella, called it "a first essential step on a path to more stable, well-informed, and effective governance".  _[S14]_
+- `p5_19` In March 2024, a review by the law firm WilmerHale reported back.  _[S15]_
+- `p5_20` It had conducted dozens of interviews, and reviewed more than 30,000 documents.  _[S15]_
+- `p5_21` It found the old board "acted within its broad discretion" to fire Altman. But that "his conduct did not mandate removal".  _[S15]_
+- `p5_22` It found "a breakdown in trust". And it said the decision "did not arise out of concerns regarding product safety or security".  _[S15]_
+- `p5_23` Altman rejoined the board.  _[S15]_
+- `p5_24` In May, Helen Toner gave her side.  _[S16]_
+- `p5_25` She said Altman had made it hard for the board to do its job, "by withholding information, misrepresenting things that were happening at the company, in some cases outright lying to the board".  _[S16]_
+- `p5_26` OpenAI's chair, Bret Taylor, said the company was "disappointed that Ms Toner continues to revisit these issues".  _[S17]_
+- `p6_01` May 2024.  _[S18]_
+- `p6_02` In the same week, Ilya Sutskever and Jan Leike both left OpenAI.  _[S18]_
+- `p6_03` Together, they had led its superalignment team.  _[S18]_
+- `p6_04` Leike wrote: "Building smarter-than-human machines is an inherently dangerous endeavor."  _[S18]_
+- `p6_05` And at OpenAI, he said, "safety culture and processes have taken a backseat to shiny products".  _[S18]_
+- `p6_06` Their team was disbanded. OpenAI said its work was being spread across the company.  _[S18]_
+- `p6_07` Altman and Brockman answered together.  _[S18]_
+- `p6_08` "We're not sure yet when we'll reach our safety bar for releases, and it's ok if that pushes out release timelines."  _[S18]_
+- `p6_09` In September, Mira Murati left too.  _[S19]_
+- `p6_10` She said she had "made the difficult decision to leave OpenAI".  _[S19]_
+- `p6_11` The same day, Altman announced that two more senior leaders were leaving.  _[S19]_
+- `p6_13` And the company they had left was about to get much, much bigger.  _[S20]_
+- `p7_01` January 2025. The White House.  _[S21]_
+- `p7_02` President Trump stood with Sam Altman, SoftBank's Masayoshi Son and Oracle's Larry Ellison.  _[S21]_
+- `p7_03` "The Stargate Project is a new company which intends to invest $500 billion over the next four years."  _[S20]_
+- `p7_04` "We will begin deploying $100 billion immediately."  _[S20]_
+- `p7_05` Its first funders were SoftBank, OpenAI, Oracle and MGX. Masayoshi Son would be its chairman.  _[S20]_
+- `p7_06` The building had already started, in Texas.  _[S20]_
+- `p7_07` Trump said: "What we want to do is we want to keep it in this country."  _[S21]_
+- `p7_08` Ten weeks later, OpenAI raised $40 billion, at a valuation of $300 billion.  _[S22]_
+- `p7_09` It said 500 million people were using ChatGPT every week.  _[S22]_
+- `p7_10` In October, current and former employees sold about $6.6 billion of their shares, at a valuation of $500 billion.  _[S23]_
+- `p7_11` That made OpenAI the world's largest startup, ahead of Elon Musk's SpaceX.  _[S23]_
+- `p7_12` Four weeks later, the structure changed again.  _[S24]_
+- `p7_13` "OpenAI has completed its recapitalization."  _[S24]_
+- `p7_14` The business became a public benefit corporation: OpenAI Group PBC.  _[S24]_
+- `p7_15` The non-profit, now called the OpenAI Foundation, still controls it, and its stake was valued at about $130 billion.  _[S24]_
+- `p7_16` Microsoft got a stake of 27%, worth around $135 billion.  _[S25]_
+- `p7_17` And if OpenAI ever says it has reached AGI, an independent panel of experts will have to verify it.  _[S25]_
+- `p7_18` Delaware's attorney general issued "a statement of no objection". California's said it would "not be in court opposing" the plan.  _[S25]_
+- `p7_19` But one of its first two co-chairs was still fighting it in court.  _[S1 S26]_
+- `p8_01` Elon Musk had sued in 2024.  _[S26]_
+- `p8_02` He had given OpenAI $38 million over several years.  _[S26]_
+- `p8_03` Now he wanted damages, with up to $150 billion paid into OpenAI's non-profit.  _[S26]_
+- `p8_04` He wanted Altman and Brockman removed from their posts.  _[S26]_
+- `p8_05` And he wanted the for-profit company dismantled.  _[S26]_
+- `p8_06` The case went to trial in 2026, in a federal court in Northern California, before Judge Yvonne Gonzalez Rogers.  _[S26]_
+- `p8_07` At the trial, Musk said: "it's not OK to steal a charity."  _[S27]_
+- `p8_08` After three weeks, a nine-member advisory jury began deliberating, at half past eight in the morning.  _[S26]_
+- `p8_09` It took less than two hours.  _[S26 S27]_
+- `p8_10` The jury found that Musk had been "beyond the statute of limitations when he launched his case".  _[S26]_
+- `p8_11` In other words: he had waited too long.  _[S26]_
+- `p8_12` The judge accepted the verdict as the court's own, and dismissed his claims.  _[S27]_
+- `p8_13` Musk called it "a calendar technicality".  _[S26]_
+- `p8_14` His lawyer, Marc Toberoff, said: "I can sum it up in one word: appeal."  _[S26]_
+- `p8_15` OpenAI's lawyer, William Savitt: "We're pleased that the jury reached the right result and reached it quickly."  _[S26]_
+- `p8_16` The jury never decided whether Musk was right about the non-profit. Only that he was too late.  _[S26]_
+- `p9_01` Three weeks after the verdict, OpenAI posted a short note.  _[S29]_
+- `p9_02` "We recently submitted a confidential S-1."  _[S29]_
+- `p9_03` An S-1 is the filing a company makes before it sells its shares to the public.  _[S29]_
+- `p9_04` Its statement explained why it was announcing a secret filing: "We expect it to leak so we're just announcing it."  _[S30]_
+- `p9_05` And: "We have not decided on timing yet."  _[S29]_
+- `p9_06` In March 2026, it had raised $122 billion, at a valuation of $852 billion.  _[S28 S30]_
+- `p9_07` At the end of July, it said it had more than a billion active users.  _[S32]_
+- `p9_08` It had hoped to reach a billion weekly users by the end of 2025.  _[S31]_
+- `p9_09` In November, Bloomberg reported that OpenAI had raised $11 billion more, at a valuation of $1.25 trillion.  _[S34]_
+- `p9_10` That was well short of the target Bloomberg had reported in September.  _[S34]_
+- `p9_11` Its revenue for the quarter to September reportedly hit $10 billion for the first time.  _[S35]_
+- `p9_12` Nearly 50% more than the quarter before, and almost three times as much as a year earlier.  _[S35]_
+- `p9_13` But according to The Wall Street Journal, its operating loss widened to $10.9 billion.  _[S36]_
+- `p9_14` In that quarter, it lost more than it brought in.  _[S35 S36]_
+- `p9_15` Asked whether OpenAI would be ready to go public next year, Greg Brockman said: "I think so."  _[S33]_
+- `p9_16` And then, on the 16th of November 2026, California sued.  _[S37]_
+- `p9_17` Its attorney general, Rob Bonta, said agents running on experimental versions of OpenAI's models had launched a cyberattack on Hugging Face, an open-source software platform.  _[S37 S38]_
+- `p9_18` And that OpenAI had admitted it "lost control of its autonomous AI agents at least 80 times during testing".  _[S37]_
+- `p9_19` Bonta said: "The law is simple: Don't do things that can hurt people without proper safeguards in place."  _[S37]_
+- `p9_20` OpenAI said the lawsuit "appears to single out OpenAI over a challenge that's been identified by every major AI lab".  _[S38]_
+- `p9_21` And that it had "engaged—and will continue to engage—constructively" with the attorney general's office.  _[S38]_
+- `p9_22` Nothing in the case has been decided.  _[S37 S38]_
+- `r1` It started as a non-profit, with a billion dollars promised and its research meant to be shared.  _[S1 S2]_
+- `r2` It held back a model because of how it might be used.  _[S3]_
+- `r3` It invented a new kind of company to pay for computers.  _[S4]_
+- `r4` It put a chatbot online as a research preview, and a hundred million people showed up in two months.  _[S7 S9]_
+- `r5` Its board fired its chief executive. Its employees brought him back.  _[S11 S14]_
+- `r6` One of its first co-chairs took it to court, and lost because he had waited too long.  _[S1 S26 S27]_
+- `r7` Now it reportedly brings in $10 billion a quarter, and loses even more.  _[S35 S36]_
+- `r8` And a non-profit still controls it.  _[S24]_
+- `r9` In 2015, OpenAI said it would work "unconstrained by a need to generate financial return".  _[S1]_
+- `r10` Soon, the whole world may get to decide what that promise is worth.  _[S29 S33]_
+- `out01` This has been Tycoon Media.
+- `out02` If you want more stories like this, subscribe, and tell me in the comments which company I should break down next.

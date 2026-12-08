@@ -1,0 +1,980 @@
+{
+ "total": 112.495,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "sd_chapter",
+   "props": {
+    "n": 7,
+    "title": "On His Own",
+    "q": "Who should publish Stardew Valley?",
+    "photo": "ss_06",
+    "all": [
+     "The Usher",
+     "A Better Harvest Moon",
+     "Greenlight",
+     "February",
+     "Everywhere",
+     "Together",
+     "On His Own",
+     "Free Updates",
+     "Ten Years"
+    ],
+    "years": [
+     "1987 to 2011",
+     "2011 to 2012",
+     "2012 to 2015",
+     "2016",
+     "2016 to 2019",
+     "2017 to 2018",
+     "2018 to 2022",
+     "2019 to 2024",
+     "2025 to 2026"
+    ]
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "selfpub",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "c_selfpub",
+      "at": 0.08,
+      "w": 1400,
+      "hl": [],
+      "crop": 1002
+     }
+    ],
+    "seed": 103,
+    "flat": true,
+    "bg": {
+     "src": "ss_00",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95
+    }
+   },
+   "start": 7.4,
+   "dur": 6.53,
+   "cues": {
+    "L_p7_01": 0.25,
+    "E_p7_01": 5.93
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "self",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "y1102",
+      "at": 0.0,
+      "len": 3.51
+     },
+     {
+      "k": "zvid",
+      "src": "y1103",
+      "at": 3.51,
+      "len": 6.2
+     },
+     {
+      "k": "sd_bundle",
+      "title": "Self-published, 14 December 2018",
+      "zk": 1.25,
+      "items": [
+       {
+        "icon": "pc",
+        "label": "PC",
+        "at": [
+         "p",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pad",
+        "label": "Xbox",
+        "at": [
+         "x",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pad",
+        "label": "PlayStation 4",
+        "at": [
+         "s",
+         -0.1
+        ]
+       },
+       {
+        "icon": "pad",
+        "label": "Vita",
+        "at": [
+         "v",
+         -0.1
+        ]
+       }
+      ],
+      "at": [
+       "p",
+       -0.7999999999999999
+      ],
+      "out": 8.51
+     }
+    ],
+    "seed": 104,
+    "flat": true
+   },
+   "start": 13.93,
+   "dur": 9.71,
+   "cues": {
+    "p": 4.41,
+    "x": 5.43,
+    "s": 6.14,
+    "v": 7.41,
+    "L_p7_02": 0.25,
+    "E_p7_02": 7.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     17.54
+    ],
+    [
+     "pop",
+     18.24
+    ],
+    [
+     "pop",
+     19.26
+    ],
+    [
+     "pop",
+     19.97
+    ],
+    [
+     "pop",
+     21.24
+    ]
+   ]
+  },
+  {
+   "name": "novice",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "y1100",
+      "at": 0.0,
+      "len": 3.3
+     },
+     {
+      "k": "zvid",
+      "src": "y1101",
+      "at": 3.3,
+      "len": 4.3
+     },
+     {
+      "k": "sd_talk",
+      "lines": [
+       {
+        "t": "\"When I first released Stardew Valley, I was a\ncomplete novice to the video game industry.\"",
+        "at": 0.2,
+        "type": 3.6,
+        "s": 50
+       }
+      ],
+      "photo": "p_baronec1",
+      "px": 60,
+      "py": 33,
+      "pz": 2.6,
+      "name": "Eric Barone",
+      "role": "ConcernedApe",
+      "at": 0,
+      "out": 6.4
+     }
+    ],
+    "seed": 105,
+    "flat": true
+   },
+   "start": 23.64,
+   "dur": 7.6,
+   "cues": {
+    "L_p7_03": 0.25,
+    "E_p7_03": 5.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.64
+    ],
+    [
+     "msg",
+     23.84
+    ]
+   ]
+  },
+  {
+   "name": "ready",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "y1102",
+      "at": 0.0,
+      "len": 4.04
+     },
+     {
+      "k": "zvid",
+      "src": "y1103",
+      "at": 4.04,
+      "len": 6.88
+     },
+     {
+      "k": "sd_talk",
+      "lines": [
+       {
+        "t": "\"But I'm at a point now where I'm ready\nto move forward on my own.\"",
+        "at": [
+         "b",
+         -0.2
+        ],
+        "type": 3.0
+       }
+      ],
+      "photo": "p_barone4",
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
+      "name": "Eric Barone",
+      "role": "ConcernedApe",
+      "at": [
+       "b",
+       -0.8999999999999999
+      ],
+      "out": 9.72
+     }
+    ],
+    "seed": 106,
+    "flat": true
+   },
+   "start": 31.24,
+   "dur": 10.92,
+   "cues": {
+    "b": 5.04,
+    "L_p7_04": 0.25,
+    "E_p7_04": 9.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     35.38
+    ],
+    [
+     "msg",
+     36.08
+    ]
+   ]
+  },
+  {
+   "name": "dream",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "ycon00",
+      "at": 0.0,
+      "len": 4.84
+     }
+    ],
+    "seed": 107,
+    "flat": true
+   },
+   "start": 42.16,
+   "dur": 4.84,
+   "cues": {
+    "L_p7_05": 0.2,
+    "E_p7_05": 4.39
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     42.16
+    ],
+    [
+     "paper",
+     44.38
+    ]
+   ]
+  },
+  {
+   "name": "kept",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_switch1",
+      "at": 0.0,
+      "credit": "",
+      "label": "Still with Chucklefish",
+      "sub": "Nintendo Switch and mobile",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.51,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_iphone",
+      "at": 2.11,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 2.51,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     }
+    ],
+    "seed": 108,
+    "flat": true
+   },
+   "start": 47.0,
+   "dur": 4.22,
+   "cues": {
+    "L_p7_06": 0.2,
+    "E_p7_06": 3.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     47.0
+    ],
+    [
+     "paper",
+     48.91
+    ]
+   ]
+  },
+  {
+   "name": "whats",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "c_whats",
+      "at": 0.08,
+      "w": 1300,
+      "hl": [],
+      "crop": 1080
+     }
+    ],
+    "seed": 109,
+    "flat": true,
+    "bg": {
+     "src": "ss_13",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95
+    }
+   },
+   "start": 51.22,
+   "dur": 8.58,
+   "cues": {
+    "L_p7_07": 0.25,
+    "E_p7_07": 7.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     51.22
+    ]
+   ]
+  },
+  {
+   "name": "potential",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "ycon01",
+      "at": 0.0,
+      "len": 3.81
+     },
+     {
+      "k": "zvid",
+      "src": "ycon02",
+      "at": 3.81,
+      "len": 3.81
+     },
+     {
+      "k": "sd_talk",
+      "lines": [
+       {
+        "t": "\"This world is so full of potential, I could probably\nwork on it for the rest of my life.\"",
+        "at": 0.2,
+        "type": 4.0,
+        "s": 50
+       }
+      ],
+      "photo": "p_baronec1",
+      "px": 60,
+      "py": 33,
+      "pz": 2.6,
+      "name": "Eric Barone",
+      "role": "ConcernedApe",
+      "at": 0,
+      "out": 6.42
+     }
+    ],
+    "seed": 110,
+    "flat": true
+   },
+   "start": 59.8,
+   "dur": 7.62,
+   "cues": {
+    "L_p7_08": 0.25,
+    "E_p7_08": 5.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.8
+    ],
+    [
+     "msg",
+     60.0
+    ]
+   ]
+  },
+  {
+   "name": "jobs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "c_jobs",
+      "at": 0.08,
+      "w": 1500,
+      "hl": [],
+      "crop": 936
+     }
+    ],
+    "seed": 111,
+    "flat": true,
+    "bg": {
+     "src": "pk_multiplayer_horses",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95
+    }
+   },
+   "start": 67.42,
+   "dur": 7.59,
+   "cues": {
+    "L_p7_09": 0.25,
+    "E_p7_09": 6.99
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     67.42
+    ]
+   ]
+  },
+  {
+   "name": "clar",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "c_clar",
+      "at": 0.08,
+      "w": 1300,
+      "hl": [],
+      "crop": 1080
+     }
+    ],
+    "seed": 112,
+    "flat": true,
+    "bg": {
+     "src": "pk_multiplayer_screenshot2",
+     "cap": "",
+     "b": 0.6,
+     "sat": 0.95
+    }
+   },
+   "start": 75.01,
+   "dur": 7.42,
+   "cues": {
+    "L_p7_10": 0.25,
+    "E_p7_10": 6.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "paper",
+     75.01
+    ]
+   ]
+  },
+  {
+   "name": "only",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "ycon03",
+      "at": 0.0,
+      "len": 3.96
+     },
+     {
+      "k": "zvid",
+      "src": "ycon04",
+      "at": 3.96,
+      "len": 3.96
+     },
+     {
+      "k": "sd_talk",
+      "lines": [
+       {
+        "t": "\"Throughout the 4.5 years of development, I was\nthe only person to work on Stardew Valley.\"",
+        "at": 0.2,
+        "type": 4.2,
+        "s": 50
+       }
+      ],
+      "photo": "p_barone4",
+      "px": 70,
+      "py": 44,
+      "pz": 2.3,
+      "name": "Eric Barone",
+      "role": "ConcernedApe",
+      "at": 0,
+      "out": 6.72
+     }
+    ],
+    "seed": 113,
+    "flat": true
+   },
+   "start": 82.43,
+   "dur": 7.92,
+   "cues": {
+    "L_p7_11": 0.25,
+    "E_p7_11": 6.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "ui",
+     82.43
+    ],
+    [
+     "msg",
+     82.63
+    ]
+   ]
+  },
+  {
+   "name": "oct",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "c_switch2",
+      "at": 0.0,
+      "credit": "",
+      "label": "Nintendo Switch",
+      "sub": "Self-published from 1 October 2019",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 1.9100000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_switchsdv",
+      "at": 1.51,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 1.9100000000000001,
+      "zoom": [
+       1.09,
+       1.02
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "c_joycon",
+      "at": 3.02,
+      "credit": "",
+      "b": 1.0,
+      "sat": 1.0,
+      "vig": 0.22,
+      "fade": 0.3,
+      "len": 1.9100000000000001,
+      "zoom": [
+       1.02,
+       1.09
+      ]
+     }
+    ],
+    "seed": 114,
+    "flat": true
+   },
+   "start": 90.35,
+   "dur": 4.53,
+   "cues": {
+    "L_p7_12": 0.2,
+    "E_p7_12": 4.08
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     90.35
+    ],
+    [
+     "paper",
+     91.66
+    ],
+    [
+     "paper",
+     93.17
+    ]
+   ]
+  },
+  {
+   "name": "rest",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "ycon05",
+      "at": 0.0,
+      "len": 6.07
+     },
+     {
+      "k": "zvid",
+      "src": "ycon06",
+      "at": 6.07,
+      "len": 4.44
+     },
+     {
+      "k": "sd_bundle",
+      "title": "Taken back",
+      "items": [
+       {
+        "icon": "book",
+        "label": "Official wiki",
+        "sub": "February 2021",
+        "at": [
+         "w",
+         -0.2
+        ]
+       },
+       {
+        "icon": "phone",
+        "label": "iPhone",
+        "sub": "October 2021",
+        "at": [
+         "i",
+         -0.2
+        ]
+       },
+       {
+        "icon": "phone",
+        "label": "Android",
+        "sub": "March 2022",
+        "at": [
+         "a",
+         -0.2
+        ]
+       }
+      ],
+      "done": [
+       "a",
+       1.2
+      ],
+      "ss": 180,
+      "at": [
+       "w",
+       -0.8999999999999999
+      ],
+      "out": 9.31
+     }
+    ],
+    "seed": 115,
+    "flat": true
+   },
+   "start": 94.88,
+   "dur": 10.51,
+   "cues": {
+    "w": 0.86,
+    "i": 3.71,
+    "a": 6.5,
+    "L_p7_13": 0.25,
+    "E_p7_13": 8.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "ui",
+     94.84
+    ],
+    [
+     "pop",
+     95.54
+    ],
+    [
+     "pop",
+     98.39
+    ],
+    [
+     "pop",
+     101.18
+    ],
+    [
+     "shimmer",
+     102.58
+    ]
+   ]
+  },
+  {
+   "name": "six",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "src": "ycon07",
+      "at": 0.0,
+      "len": 3.4
+     },
+     {
+      "k": "zvid",
+      "src": "ycon08",
+      "at": 3.4,
+      "len": 3.4
+     }
+    ],
+    "seed": 116,
+    "flat": true
+   },
+   "start": 105.39,
+   "dur": 6.805,
+   "cues": {
+    "L_p7_14": 0.2,
+    "E_p7_14": 5.805
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     105.39
+    ],
+    [
+     "paper",
+     107.46
+    ],
+    [
+     "paper",
+     109.73
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.65,
+   "dur": 5.68,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_01.wav",
+   "text": "On the thirtieth of November, 2018, Baroni made what he called a pretty big announcement."
+  },
+  {
+   "id": "p7_02",
+   "start": 14.18,
+   "dur": 7.71,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_02.wav",
+   "text": "From the fourteenth of December, he would publish Stardew Valley himself, on PC, Xbox, PlayStation 4 and Vita."
+  },
+  {
+   "id": "p7_03",
+   "start": 23.89,
+   "dur": 5.5,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_03.wav",
+   "text": "When I first released Stardew Valley, he wrote, I was a complete novice to the video game industry."
+  },
+  {
+   "id": "p7_04",
+   "start": 31.49,
+   "dur": 8.82,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_04.wav",
+   "text": "He thanked Chucklefish for the ports, the translations, the website and the wiki. But I'm at a point now, he wrote, where I'm ready to move forward on my own."
+  },
+  {
+   "id": "p7_05",
+   "start": 42.36,
+   "dur": 4.19,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_05.wav",
+   "text": "Self-publishing, he said, is the dream of most indie developers."
+  },
+  {
+   "id": "p7_06",
+   "start": 47.2,
+   "dur": 3.57,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_06.wav",
+   "text": "Chucklefish kept the Switch and mobile versions, for the time being."
+  },
+  {
+   "id": "p7_07",
+   "start": 51.47,
+   "dur": 7.73,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_07.wav",
+   "text": "Two weeks later, he explained what he would do next. He had put his other game on the back burner, and gone back to making free content for Stardew Valley."
+  },
+  {
+   "id": "p7_08",
+   "start": 60.05,
+   "dur": 5.52,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_08.wav",
+   "text": "This world is so full of potential, he wrote, I could probably work on it for the rest of my life."
+  },
+  {
+   "id": "p7_09",
+   "start": 67.67,
+   "dur": 6.74,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_09.wav",
+   "text": "And for the first time, he would have help. In January 2019, he posted job openings for a small team."
+  },
+  {
+   "id": "p7_10",
+   "start": 75.26,
+   "dur": 6.57,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_10.wav",
+   "text": "That September, after reports about working conditions at Chucklefish on its own game, Baroni published a clarification."
+  },
+  {
+   "id": "p7_11",
+   "start": 82.68,
+   "dur": 5.82,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_11.wav",
+   "text": "Throughout the four and a half years of development, he wrote, I was the only person to work on Stardew Valley."
+  },
+  {
+   "id": "p7_12",
+   "start": 90.55,
+   "dur": 3.88,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_12.wav",
+   "text": "On the first of October, 2019, he took over the Switch version."
+  },
+  {
+   "id": "p7_13",
+   "start": 95.13,
+   "dur": 8.51,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_13.wav",
+   "text": "The official wiki followed in February 2021. The iPhone version in October 2021. And Android in March 2022."
+  },
+  {
+   "id": "p7_14",
+   "start": 105.59,
+   "dur": 5.605,
+   "file": "/workspace/tg/stardew/tts/ev/vincent/lines/p7_14.wav",
+   "text": "Six years after launch, every version of Stardew Valley was published by the person who made it."
+  }
+ ]
+}

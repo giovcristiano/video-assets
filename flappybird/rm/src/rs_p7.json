@@ -1,0 +1,1300 @@
+{
+ "total": 109.995,
+ "scenes": [
+  {
+   "name": "part7",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 7,
+    "title": "Take a Break",
+    "q": "Would he ever bring it back?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "rs",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "MARCH 2014",
+      "medal": false,
+      "pw": 1000,
+      "at": [
+       "age",
+       -0.4
+      ],
+      "rows": [
+       {
+        "label": "AGE",
+        "v": "28",
+        "at": [
+         "age",
+         0.2
+        ]
+       },
+       {
+        "label": "HIS JOB",
+        "v": "QUIT",
+        "at": [
+         "quit",
+         0.1
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "tol",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Hanoi",
+      "labAt": 0.35,
+      "out": [
+       "age",
+       -0.5
+      ]
+     }
+    ],
+    "seed": 87,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 7.51,
+   "cues": {
+    "age": 4.11,
+    "quit": 5.59,
+    "L_p7_01": 0.4,
+    "E_p7_01": 3.68,
+    "L_p7_02": 4.08,
+    "E_p7_02": 6.66
+   },
+   "enter": "fade",
+   "lines": [
+    "p7_01",
+    "p7_02"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     11.31
+    ],
+    [
+     "tick",
+     11.71
+    ],
+    [
+     "tick",
+     13.09
+    ],
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "good",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "TO ROLLING STONE",
+      "lines": [
+       {
+        "text": "\"I can't go back to my life before,",
+        "at": [
+         "a",
+         0
+        ],
+        "dur": 1.7
+       },
+       {
+        "text": "but I'm good now.\"",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "dur": 1.0
+       }
+      ],
+      "mood": "day",
+      "s": 64
+     }
+    ],
+    "seed": 88,
+    "flat": true
+   },
+   "start": 14.91,
+   "dur": 4.81,
+   "cues": {
+    "a": 0.03,
+    "b": 2.8,
+    "L_p7_03": 0.0,
+    "E_p7_03": 3.96
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_03"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     14.91
+    ],
+    [
+     "type",
+     14.94,
+     1.7,
+     14
+    ],
+    [
+     "type",
+     17.61,
+     1.0,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "fate",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "WHY HE REMOVED IT",
+      "lines": [
+       {
+        "text": "\"I'm master of my own fate.\"",
+        "at": [
+         "q",
+         -0.1
+        ],
+        "dur": 1.6
+       }
+      ],
+      "mood": "day",
+      "s": 68,
+      "at": [
+       "q",
+       -0.7
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "lb1",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "q",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 89,
+    "flat": true
+   },
+   "start": 19.72,
+   "dur": 5.09,
+   "cues": {
+    "q": 2.3,
+    "L_p7_04": -0.0,
+    "E_p7_04": 4.24
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     21.32
+    ],
+    [
+     "type",
+     21.92,
+     1.6,
+     14
+    ],
+    [
+     "paper",
+     19.72
+    ]
+   ]
+  },
+  {
+   "name": "three",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "head": "What next?",
+      "bars": [
+       {
+        "label": "New game",
+        "v": 0.45,
+        "at": [
+         "n",
+         -0.1
+        ]
+       },
+       {
+        "label": "New game",
+        "v": 0.45,
+        "at": [
+         "n",
+         0.2
+        ]
+       },
+       {
+        "label": "New game",
+        "v": 0.45,
+        "at": [
+         "n",
+         0.5
+        ]
+       },
+       {
+        "label": "Flappy Bird?",
+        "v": 0.85,
+        "val": "?",
+        "at": [
+         "rule",
+         -0.1
+        ],
+        "c": "#f8d21e"
+       }
+      ],
+      "span": 1150
+     },
+     {
+      "k": "zphoto",
+      "src": "morning",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "n",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 90,
+    "flat": true
+   },
+   "start": 24.81,
+   "dur": 5.97,
+   "cues": {
+    "n": 0.91,
+    "rule": 3.11,
+    "L_p7_05": -0.0,
+    "E_p7_05": 5.12
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_05"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     25.62
+    ],
+    [
+     "pop",
+     26.22
+    ],
+    [
+     "whoosh1",
+     25.92
+    ],
+    [
+     "pop",
+     26.52
+    ],
+    [
+     "whoosh1",
+     26.22
+    ],
+    [
+     "pop",
+     26.82
+    ],
+    [
+     "whoosh1",
+     27.82
+    ],
+    [
+     "pop",
+     28.42
+    ],
+    [
+     "paper",
+     24.81
+    ]
+   ]
+  },
+  {
+   "name": "break",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "IF IT EVER CAME BACK",
+      "lines": [
+       {
+        "text": "\"Please take a break.\"",
+        "at": [
+         "q",
+         -0.1
+        ],
+        "dur": 1.3
+       }
+      ],
+      "mood": "day",
+      "title": "WARNING",
+      "titleAt": [
+       "w",
+       0
+      ],
+      "titleC": "#f8a62a",
+      "s": 84,
+      "pw": 1200,
+      "btns": [
+       "OK"
+      ],
+      "btnAt": [
+       "q",
+       1.4
+      ]
+     }
+    ],
+    "seed": 91,
+    "flat": true
+   },
+   "start": 30.78,
+   "dur": 4.77,
+   "cues": {
+    "w": 1.43,
+    "q": 2.34,
+    "L_p7_06": -0.0,
+    "E_p7_06": 3.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_06"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     30.78
+    ],
+    [
+     "type",
+     33.02,
+     1.3,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "cnbc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "noScore": true,
+      "fill": false,
+      "head": "2014",
+      "hy": 90,
+      "pipes": [
+       {
+        "at": [
+         "may",
+         2.4
+        ],
+        "g": 0.6,
+        "label": "May",
+        "sub": "He tells CNBC it will return"
+       },
+       {
+        "at": [
+         "aug",
+         2.6
+        ],
+        "g": 0.35,
+        "label": "August",
+        "sub": "With multiplayer, and less addictive"
+       }
+      ]
+     }
+    ],
+    "seed": 92,
+    "flat": true
+   },
+   "start": 35.55,
+   "dur": 7.89,
+   "cues": {
+    "may": 0.03,
+    "aug": 2.55,
+    "multi": 3.57,
+    "L_p7_07": -0.0,
+    "E_p7_07": 6.04
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_07"
+   ],
+   "snd": [
+    [
+     "pop",
+     37.98
+    ],
+    [
+     "pop",
+     40.7
+    ]
+   ]
+  },
+  {
+   "name": "family",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "August 2014",
+      "title": "FLAPPY BIRDS\nFAMILY",
+      "s": 120,
+      "top": 190,
+      "at": [
+       "fam",
+       -0.2
+      ],
+      "my": 760
+     },
+     {
+      "k": "zphoto",
+      "src": "ftv1",
+      "at": [
+       "dev",
+       -0.2
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "One device only",
+      "labAt": [
+       "dev",
+       0.15
+      ],
+      "sub": "The Amazon Fire TV"
+     }
+    ],
+    "seed": 93,
+    "flat": true
+   },
+   "start": 43.44,
+   "dur": 9.19,
+   "cues": {
+    "did": 1.76,
+    "fam": 3.56,
+    "dev": 5.23,
+    "L_p7_08": -0.0,
+    "E_p7_08": 8.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_08"
+   ],
+   "snd": [
+    [
+     "pop",
+     46.8
+    ],
+    [
+     "paper",
+     48.27
+    ]
+   ]
+  },
+  {
+   "name": "fam2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "FLAPPY BIRDS FAMILY",
+      "titleS": 64,
+      "medal": false,
+      "pw": 1150,
+      "rows": [
+       {
+        "label": "NEW OBSTACLES",
+        "v": "YES",
+        "at": [
+         "obs",
+         0
+        ],
+        "c": "#b6f27a"
+       },
+       {
+        "label": "MULTIPLAYER",
+        "v": "YES",
+        "at": [
+         "mp",
+         0
+        ],
+        "c": "#b6f27a"
+       },
+       {
+        "label": "THE ORIGINAL, BACK ON PHONES",
+        "v": "NEVER",
+        "at": [
+         "never",
+         0
+        ],
+        "c": "#ff6a55"
+       }
+      ]
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 52.63,
+   "dur": 6.16,
+   "cues": {
+    "obs": 0.33,
+    "mp": 1.63,
+    "never": 3.67,
+    "L_p7_09": 0.0,
+    "E_p7_09": 5.31
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_09"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     52.83
+    ],
+    [
+     "tick",
+     52.96
+    ],
+    [
+     "tick",
+     54.26
+    ],
+    [
+     "tick",
+     56.3
+    ]
+   ]
+  },
+  {
+   "name": "swing",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "mood": "night",
+      "over": "21 August 2014",
+      "title": "SWING COPTERS",
+      "s": 130,
+      "sub": "Even harder to control",
+      "subAt": [
+       "hard",
+       -0.1
+      ],
+      "at": [
+       "sc",
+       -0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_sky2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "sc",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 95,
+    "flat": true
+   },
+   "start": 58.79,
+   "dur": 9.73,
+   "cues": {
+    "d": 0.87,
+    "sc": 3.45,
+    "hard": 7.42,
+    "L_p7_10": -0.0,
+    "E_p7_10": 8.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_10"
+   ],
+   "snd": [
+    [
+     "pop",
+     62.04
+    ],
+    [
+     "paper",
+     58.79
+    ]
+   ]
+  },
+  {
+   "name": "swing2",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "mood": "night",
+      "over": "December 2015",
+      "title": "SWING COPTERS 2",
+      "s": 120,
+      "at": 0.3
+     }
+    ],
+    "seed": 96,
+    "flat": true
+   },
+   "start": 68.52,
+   "dur": 3.33,
+   "cues": {
+    "L_p7_11": -0.0,
+    "E_p7_11": 2.58
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_11"
+   ],
+   "snd": [
+    [
+     "pop",
+     68.82
+    ]
+   ]
+  },
+  {
+   "name": "arcade",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fb_arcade",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "The arcade machine",
+      "labAt": 0.35,
+      "sub": "Licensed, and built by Bay Tek Games"
+     },
+     {
+      "k": "zphoto",
+      "src": "arc2",
+      "at": [
+       "coin",
+       -0.4
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 97,
+    "flat": true
+   },
+   "start": 71.85,
+   "dur": 6.23,
+   "cues": {
+    "coin": 4.09,
+    "L_p7_12": -0.0,
+    "E_p7_12": 5.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     71.85
+    ],
+    [
+     "paper",
+     75.34
+    ]
+   ]
+  },
+  {
+   "name": "spinki",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "January 2017",
+      "title": "NINJA SPINKI\nCHALLENGES",
+      "s": 110,
+      "top": 190,
+      "at": [
+       "n",
+       -0.2
+      ],
+      "sub": "Nothing like Flappy Bird. Just as difficult.",
+      "subAt": [
+       "not",
+       0
+      ],
+      "my": 780
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_train2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "n",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 98,
+    "flat": true
+   },
+   "start": 78.08,
+   "dur": 10.13,
+   "cues": {
+    "n": 2.0,
+    "not": 5.44,
+    "L_p7_13": -0.0,
+    "E_p7_13": 9.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13"
+   ],
+   "snd": [
+    [
+     "pop",
+     79.88
+    ],
+    [
+     "paper",
+     78.08
+    ]
+   ]
+  },
+  {
+   "name": "boop",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_title",
+      "over": "2022",
+      "title": "BOOP",
+      "s": 190,
+      "sub": "A basketball game",
+      "at": [
+       "b",
+       -0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_air",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "b",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 99,
+    "flat": true
+   },
+   "start": 88.21,
+   "dur": 4.855,
+   "cues": {
+    "b": 3.5,
+    "L_p7_13b": -0.0,
+    "E_p7_13b": 4.105
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13b"
+   ],
+   "snd": [
+    [
+     "pop",
+     91.51
+    ],
+    [
+     "paper",
+     88.21
+    ]
+   ]
+  },
+  {
+   "name": "site",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "cap_dotgears",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_dotgears2",
+      "at": [
+       "orig",
+       -1.0
+      ],
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 100,
+    "flat": true
+   },
+   "start": 93.065,
+   "dur": 6.2,
+   "cues": {
+    "orig": 3.68,
+    "L_p7_13c": -0.0,
+    "E_p7_13c": 5.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_13c"
+   ],
+   "snd": [
+    [
+     "paper",
+     93.065
+    ],
+    [
+     "paper",
+     95.545
+    ]
+   ]
+  },
+  {
+   "name": "silent",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "mood": "night",
+      "head": "His account",
+      "sub": "Silent for seven years",
+      "subAt": [
+       "seven",
+       -0.2
+      ],
+      "bars": [
+       {
+        "label": "2017",
+        "v": 0.03,
+        "at": [
+         "sil",
+         -0.2
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2018",
+        "v": 0.03,
+        "at": [
+         "sil",
+         -0.04000000000000001
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2019",
+        "v": 0.03,
+        "at": [
+         "sil",
+         0.12
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2020",
+        "v": 0.03,
+        "at": [
+         "sil",
+         0.27999999999999997
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2021",
+        "v": 0.03,
+        "at": [
+         "sil",
+         0.44
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2022",
+        "v": 0.03,
+        "at": [
+         "sil",
+         0.6000000000000001
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2023",
+        "v": 0.03,
+        "at": [
+         "sil",
+         0.76
+        ],
+        "ls": 34
+       },
+       {
+        "label": "2024",
+        "v": 0.03,
+        "at": [
+         "sil",
+         0.9200000000000002
+        ],
+        "ls": 34
+       }
+      ],
+      "span": 1480,
+      "cx": 1000
+     },
+     {
+      "k": "zphoto",
+      "src": "flagt",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "sil",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 101,
+    "flat": true
+   },
+   "start": 99.265,
+   "dur": 6.83,
+   "cues": {
+    "sil": 2.23,
+    "seven": 4.61,
+    "L_p7_14": -0.0,
+    "E_p7_14": 5.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p7_14"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     101.295
+    ],
+    [
+     "pop",
+     101.895
+    ],
+    [
+     "whoosh1",
+     101.455
+    ],
+    [
+     "pop",
+     102.055
+    ],
+    [
+     "whoosh1",
+     101.615
+    ],
+    [
+     "pop",
+     102.215
+    ],
+    [
+     "whoosh1",
+     101.775
+    ],
+    [
+     "pop",
+     102.375
+    ],
+    [
+     "whoosh1",
+     101.935
+    ],
+    [
+     "pop",
+     102.535
+    ],
+    [
+     "whoosh1",
+     102.095
+    ],
+    [
+     "pop",
+     102.695
+    ],
+    [
+     "whoosh1",
+     102.255
+    ],
+    [
+     "pop",
+     102.855
+    ],
+    [
+     "whoosh1",
+     102.415
+    ],
+    [
+     "pop",
+     103.015
+    ],
+    [
+     "paper",
+     99.265
+    ]
+   ]
+  },
+  {
+   "name": "end7",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "lb2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 127,
+    "flat": true
+   },
+   "start": 106.095,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     106.095
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p7_01",
+   "start": 7.8,
+   "dur": 3.28,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_01.wav",
+   "text": "In March 2014, Nguyen spoke to Rolling Stone."
+  },
+  {
+   "id": "p7_02",
+   "start": 11.48,
+   "dur": 2.58,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_02.wav",
+   "text": "He was 28. He had quit his job."
+  },
+  {
+   "id": "p7_03",
+   "start": 14.91,
+   "dur": 3.96,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_03.wav",
+   "text": "\"I can't go back to my life before,\" he said. \"But I'm good now.\""
+  },
+  {
+   "id": "p7_04",
+   "start": 19.72,
+   "dur": 4.24,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_04.wav",
+   "text": "His only explanation for the removal: \"I'm master of my own fate.\""
+  },
+  {
+   "id": "p7_05",
+   "start": 24.81,
+   "dur": 5.12,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_05.wav",
+   "text": "He was working on three new games. And he would not rule out bringing Flappy Bird back."
+  },
+  {
+   "id": "p7_06",
+   "start": 30.78,
+   "dur": 3.72,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_06.wav",
+   "text": "If he did, it would carry a warning: \"Please take a break.\""
+  },
+  {
+   "id": "p7_07",
+   "start": 35.55,
+   "dur": 6.04,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_07.wav",
+   "text": "In May, he told CNBC it would return in August, with multiplayer, and less addictive."
+  },
+  {
+   "id": "p7_08",
+   "start": 43.44,
+   "dur": 8.44,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_08.wav",
+   "text": "In August 2014, it did. In a way. Flappy Birds Family came out for one device only: the Amazon Fire TV."
+  },
+  {
+   "id": "p7_09",
+   "start": 52.63,
+   "dur": 5.31,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_09.wav",
+   "text": "It had new obstacles, and a multiplayer option. The original never came back to phones."
+  },
+  {
+   "id": "p7_10",
+   "start": 58.79,
+   "dur": 8.98,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_10.wav",
+   "text": "The same month, on the 21st of August, his studio released Swing Copters. A character with a propeller on its head, and a game even harder to control."
+  },
+  {
+   "id": "p7_11",
+   "start": 68.52,
+   "dur": 2.58,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_11.wav",
+   "text": "A sequel followed in December 2015."
+  },
+  {
+   "id": "p7_12",
+   "start": 71.85,
+   "dur": 5.48,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_12.wav",
+   "text": "The arcade company Bay Tek Games built a licensed Flappy Bird machine, operated by coins."
+  },
+  {
+   "id": "p7_13",
+   "start": 78.08,
+   "dur": 9.28,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_13.wav",
+   "text": "In January 2017 came Ninja Spinki Challenges, made with a Japanese partner. Nothing like Flappy Bird, except that critics found it just as difficult."
+  },
+  {
+   "id": "p7_13b",
+   "start": 88.21,
+   "dur": 4.105,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_13b.wav",
+   "text": "In 2022, the studio released a basketball game called BOOP."
+  },
+  {
+   "id": "p7_13c",
+   "start": 93.065,
+   "dur": 5.45,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_13c.wav",
+   "text": "Its website still lists a game it no longer offers anywhere: Flappy Bird, the original."
+  },
+  {
+   "id": "p7_14",
+   "start": 99.265,
+   "dur": 5.78,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p7_14.wav",
+   "text": "After 2017, Nguyen's account went silent. It stayed silent for seven years."
+  }
+ ],
+ "t0": 678.85
+}

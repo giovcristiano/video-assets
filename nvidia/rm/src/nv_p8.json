@@ -1,0 +1,1233 @@
+{
+ "total": 166.359,
+ "scenes": [
+  {
+   "name": "part8",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "How do you run a five-trillion-dollar company like a startup?",
+    "n": 8,
+    "title": "The Jensen Way",
+    "qFirst": true
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "man",
+   "comp": "t",
+   "props": {
+    "seed": 127,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "jensen2",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Jensen Huang at Stanford, 30 April 2026 \u00b7 Photo: Anders Eidesvik \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "label": "Jensen Huang",
+      "sub": "chief executive since 1993 \u00b7 photographed in 2026",
+      "pos": "50% 16%",
+      "zoom": [
+       1.02,
+       1.07
+      ],
+      "labAt": [
+       "man",
+       -0.5
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 10.0,
+   "dur": 2.892,
+   "cues": {
+    "man": 1.21,
+    "L_p8_01": 0.15,
+    "E_p8_01": 2.392
+   },
+   "enter": "fade",
+   "lines": [
+    "p8_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "reports",
+   "comp": "t",
+   "props": {
+    "seed": 128,
+    "els": [
+     {
+      "k": "zline",
+      "w": 900,
+      "ls": 130,
+      "ss": 32,
+      "cap": "people reporting directly to the chief executive",
+      "at": 0.15,
+      "items": [
+       {
+        "label": "5 to 7",
+        "sub": "most chief executives",
+        "at": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "label": "60",
+        "sub": "Jensen Huang, roughly",
+        "at": [
+         "sixty",
+         -0.4
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 12.892,
+   "dur": 7.99,
+   "cues": {
+    "most": 0.03,
+    "five": 2.12,
+    "jh": 5.04,
+    "sixty": 6.53,
+    "L_p8_02": 0.0,
+    "E_p8_02": 4.51,
+    "L_p8_03": 5.01,
+    "E_p8_03": 7.29
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_02",
+    "p8_03"
+   ],
+   "snd": [
+    [
+     "tick",
+     14.712
+    ],
+    [
+     "tick",
+     19.022
+    ]
+   ]
+  },
+  {
+   "name": "oneonone",
+   "comp": "t",
+   "props": {
+    "seed": 129,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "ent_oneonone",
+      "at": 0.15,
+      "w": 1300,
+      "hl": [],
+      "top": 70,
+      "crop": 330,
+      "cap": "Entrepreneur, 30 March 2026",
+      "out": [
+       "q1",
+       -0.7
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201cI don\u2019t have one-on-ones with them because it\u2019s [[impossible]].\u201d",
+      "s": 74,
+      "w": 1280,
+      "at": [
+       "q1",
+       -0.4
+      ],
+      "by": "Jensen Huang \u00b7 Lex Fridman Podcast, 2026",
+      "byAt": [
+       "q1",
+       0.5
+      ],
+      "out": [
+       "front",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "problems get solved in front of everyone",
+      "text": "\u201cWe present a problem, and all of us [[attack it]].\u201d",
+      "s": 78,
+      "w": 1280,
+      "at": [
+       "front",
+       -0.3
+      ],
+      "textAt": [
+       "q2",
+       -0.2
+      ],
+      "by": "Jensen Huang",
+      "byAt": [
+       "q2",
+       0.8
+      ]
+     }
+    ]
+   },
+   "start": 20.882,
+   "dur": 14.42,
+   "cues": {
+    "none": 0.17,
+    "q1": 4.28,
+    "front": 9.63,
+    "q2": 11.12,
+    "L_p8_04": 0.0,
+    "E_p8_04": 7.31,
+    "L_p8_05": 7.81,
+    "E_p8_05": 13.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_04",
+    "p8_05"
+   ],
+   "snd": [
+    [
+     "paper",
+     20.882
+    ]
+   ]
+  },
+  {
+   "name": "office",
+   "comp": "t",
+   "props": {
+    "seed": 130,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nv_hq",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "Nvidia's headquarters, Santa Clara \u00b7 Photo: Coolcaesar \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "No fixed office",
+      "sub": "pictured: Nvidia's headquarters, Santa Clara",
+      "pos": "30% 60%",
+      "zoom": [
+       1.14,
+       1.05
+      ],
+      "labAt": [
+       "office",
+       -0.2
+      ],
+      "out": [
+       "seven",
+       -0.65
+      ]
+     },
+     {
+      "k": "znum",
+      "text": "7 [[days a week]]",
+      "s": 190,
+      "at": [
+       "seven",
+       -0.35
+      ],
+      "sub": "working, or thinking about work, every waking moment",
+      "subAt": [
+       "awake",
+       -0.3
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 35.302,
+   "dur": 8.88,
+   "cues": {
+    "office": 0.41,
+    "seven": 3.15,
+    "awake": 6.69,
+    "L_p8_06": -0.0,
+    "E_p8_06": 1.76,
+    "L_p8_07": 2.26,
+    "E_p8_07": 8.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_06",
+    "p8_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     38.102
+    ]
+   ]
+  },
+  {
+   "name": "haas",
+   "comp": "t",
+   "props": {
+    "seed": 131,
+    "els": [
+     {
+      "k": "zwords",
+      "text": "A boss known for reaching down into [[different layers]] of the organization.",
+      "s": 70,
+      "w": 1300,
+      "at": 0.3,
+      "textAt": [
+       "layers",
+       -1.2
+      ],
+      "by": "Rene Haas, chief executive of Arm, formerly at Nvidia \u00b7 paraphrased",
+      "byAt": 0.4
+     }
+    ]
+   },
+   "start": 44.182,
+   "dur": 7.36,
+   "cues": {
+    "arm": 0.14,
+    "layers": 3.66,
+    "L_p8_08": -0.0,
+    "E_p8_08": 6.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_08"
+   ],
+   "snd": []
+  },
+  {
+   "name": "still",
+   "comp": "t",
+   "props": {
+    "seed": 132,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "riva128",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A RIVA 128 chip \u00b7 Photo: Raimond Spekking \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "Three decades after the RIVA 128",
+      "zoom": [
+       1.1,
+       1.03
+      ],
+      "b": 0.8,
+      "labAt": [
+       "three",
+       0.2
+      ],
+      "out": [
+       "dec",
+       -0.55
+      ]
+     },
+     {
+      "k": "znum",
+      "text": "30 [[days]]",
+      "s": 250,
+      "cap": "December 2025 \u00b7 the feeling of being",
+      "capAt": [
+       "dec",
+       -0.3
+      ],
+      "at": [
+       "thirty",
+       -0.35
+      ],
+      "sub": "from going out of business: it [[doesn\u2019t leave]]",
+      "subAt": [
+       "leave",
+       -0.3
+      ],
+      "out": [
+       "vp",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "Working at Nvidia feels [[existential]] every day.",
+      "s": 80,
+      "w": 1300,
+      "at": [
+       "vp",
+       -0.2
+      ],
+      "textAt": [
+       "exist",
+       -0.8
+      ],
+      "by": "an Nvidia vice president \u00b7 paraphrased",
+      "byAt": [
+       "vp",
+       -0.1
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 51.542,
+   "dur": 18.925,
+   "cues": {
+    "three": 0.22,
+    "dec": 5.83,
+    "thirty": 8.7,
+    "leave": 10.98,
+    "vp": 12.81,
+    "exist": 16.12,
+    "L_p8_09": -0.0,
+    "E_p8_09": 11.88,
+    "L_p8_10": 12.38,
+    "E_p8_10": 18.225
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_09",
+    "p8_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     59.892
+    ]
+   ]
+  },
+  {
+   "name": "stay",
+   "comp": "t",
+   "props": {
+    "seed": 133,
+    "els": [
+     {
+      "k": "znum",
+      "to": 7,
+      "s": 300,
+      "cap": "and yet people stay \u00b7 by 2023, of his direct reports",
+      "capAt": [
+       "stay",
+       -0.2
+      ],
+      "at": [
+       "seven",
+       -0.35
+      ],
+      "dur": 0.6,
+      "sub": "had been at Nvidia for more than [[20 years]]",
+      "subAt": [
+       "twenty",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 70.467,
+   "dur": 7.47,
+   "cues": {
+    "stay": 0.62,
+    "seven": 3.11,
+    "twenty": 5.66,
+    "L_p8_11": -0.0,
+    "E_p8_11": 6.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_11"
+   ],
+   "snd": [
+    [
+     "roll",
+     73.227,
+     73.827
+    ],
+    [
+     "land",
+     73.827
+    ]
+   ]
+  },
+  {
+   "name": "family",
+   "comp": "t",
+   "props": {
+    "seed": 134,
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "p_lori2",
+      "pos": "50% 24%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Lori Huang",
+      "role": "his wife \u00b7 once his lab partner",
+      "at": [
+       "wife",
+       -0.4
+      ],
+      "quote": "Both of their children work at Nvidia.",
+      "quoteAt": [
+       "kids",
+       -0.2
+      ],
+      "qs": 40,
+      "tw": 760,
+      "out": [
+       "amd",
+       -0.6
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "the chief executive of AMD, Nvidia\u2019s main rival in graphics chips?",
+      "s": 62,
+      "w": 1200,
+      "at": [
+       "amd",
+       -0.3
+      ],
+      "out": [
+       "su",
+       -0.55
+      ]
+     },
+     {
+      "k": "zwho",
+      "photo": "p_su",
+      "pos": "50% 26%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Lisa Su",
+      "role": "chief executive of AMD",
+      "at": [
+       "su",
+       -0.4
+      ],
+      "quote": "His [[cousin]].",
+      "quoteAt": [
+       "cousin",
+       -0.15
+      ],
+      "qs": 64,
+      "tw": 700
+     }
+    ]
+   },
+   "start": 77.937,
+   "dur": 14.937,
+   "cues": {
+    "wife": 2.53,
+    "kids": 5.14,
+    "amd": 8.703,
+    "su": 12.133,
+    "cousin": 13.333,
+    "L_p8_12": -0.0,
+    "E_p8_12": 7.073,
+    "L_p8_13": 7.573,
+    "E_p8_13": 14.137
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_12",
+    "p8_13"
+   ],
+   "snd": [
+    [
+     "pop",
+     80.067
+    ],
+    [
+     "pop",
+     89.67
+    ]
+   ]
+  },
+  {
+   "name": "priem",
+   "comp": "t",
+   "props": {
+    "seed": 135,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "s1_officers",
+      "at": 0.2,
+      "w": 1500,
+      "hl": [
+       {
+        "b": [
+         13,
+         212,
+         882,
+         27
+        ],
+        "at": [
+         "priem",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Nvidia's IPO prospectus, 1999: the officers",
+      "out": [
+       "ret",
+       -1.0
+      ]
+     },
+     {
+      "k": "zwho",
+      "photo": "p_priem",
+      "pos": "50% 22%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Curtis Priem",
+      "role": "co-founder \u00b7 retired in 2003",
+      "at": [
+       "ret",
+       -0.65
+      ],
+      "roleAt": [
+       "ret",
+       -0.2
+      ],
+      "quote": "By 2006 he had sold [[every share]] he owned.",
+      "quoteAt": [
+       "sold",
+       -0.3
+      ],
+      "qs": 44,
+      "tw": 780
+     }
+    ]
+   },
+   "start": 92.874,
+   "dur": 12.7,
+   "cues": {
+    "other": 0.28,
+    "priem": 2.14,
+    "cto": 3.64,
+    "ret": 6.48,
+    "sold": 10.11,
+    "L_p8_14": -0.0,
+    "E_p8_14": 12.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     92.874
+    ],
+    [
+     "mark",
+     94.914
+    ],
+    [
+     "pop",
+     98.704
+    ]
+   ]
+  },
+  {
+   "name": "seventy",
+   "comp": "t",
+   "props": {
+    "seed": 136,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "Priem's share of Nvidia at the IPO",
+      "to": 12.8,
+      "dec": 1,
+      "unit": "%",
+      "capAt": 0.3,
+      "at": [
+       "ipo",
+       -0.35
+      ],
+      "dur": 0.9,
+      "out": [
+       "forbes",
+       -0.6
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "forbes_priem",
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         823,
+         152,
+         497,
+         122
+        ],
+        "at": [
+         "seventy",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Forbes, 26 November 2023",
+      "out": [
+       "gave",
+       -0.75
+      ],
+      "at": [
+       "forbes",
+       -0.4
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "given to his old university instead",
+      "pre": "$",
+      "to": 275,
+      "unit": "M",
+      "capAt": [
+       "gave",
+       -0.55
+      ],
+      "at": [
+       "gave",
+       -0.35
+      ],
+      "dur": 1.0
+     }
+    ]
+   },
+   "start": 105.574,
+   "dur": 16.19,
+   "cues": {
+    "ipo": 1.73,
+    "forbes": 5.35,
+    "seventy": 8.37,
+    "gave": 11.45,
+    "L_p8_15": -0.0,
+    "E_p8_15": 10.35,
+    "L_p8_16": 10.85,
+    "E_p8_16": 15.49
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_15",
+    "p8_16"
+   ],
+   "snd": [
+    [
+     "roll",
+     106.954,
+     107.854
+    ],
+    [
+     "land",
+     107.854
+    ],
+    [
+     "paper",
+     110.224
+    ],
+    [
+     "mark",
+     113.744
+    ],
+    [
+     "roll",
+     116.674,
+     117.674
+    ],
+    [
+     "land",
+     117.674
+    ]
+   ]
+  },
+  {
+   "name": "never",
+   "comp": "t",
+   "props": {
+    "seed": 137,
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "jensen1",
+      "pos": "40% 20%",
+      "pw": 420,
+      "ph": 520,
+      "name": "Jensen Huang",
+      "role": "never left",
+      "note": "photographed in 2026",
+      "at": 0.15,
+      "roleAt": [
+       "never",
+       -0.1
+      ],
+      "out": [
+       "forbes",
+       -0.3
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "his fortune \u00b7 Forbes, 2026 \u00b7 above",
+      "pre": "$",
+      "to": 200,
+      "unit": "B",
+      "capAt": [
+       "forbes",
+       -0.1
+      ],
+      "at": [
+       "two",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "he owns about [[3.6%]] of Nvidia \u00b7 more than any other individual",
+      "subAt": [
+       "own",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 121.764,
+   "dur": 12.45,
+   "cues": {
+    "never": 0.51,
+    "forbes": 3.38,
+    "two": 4.93,
+    "own": 7.84,
+    "L_p8_17": -0.0,
+    "E_p8_17": 1.43,
+    "L_p8_18": 2.03,
+    "E_p8_18": 11.75
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_17",
+    "p8_18"
+   ],
+   "snd": [
+    [
+     "pop",
+     121.914
+    ],
+    [
+     "roll",
+     126.344,
+     127.344
+    ],
+    [
+     "land",
+     127.344
+    ]
+   ]
+  },
+  {
+   "name": "fine",
+   "comp": "t",
+   "props": {
+    "seed": 138,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "k10_succession",
+      "at": 0.3,
+      "w": 1780,
+      "hl": [
+       {
+        "b": [
+         205,
+         168,
+         637,
+         19
+        ],
+        "at": [
+         "dep",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         853,
+         168,
+         433,
+         19
+        ],
+        "at": [
+         "succ",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Nvidia's annual report for fiscal 2026 \u00b7 risk factors \u00b7 filed with the SEC",
+      "out": [
+       "dep",
+       1.9
+      ]
+     },
+     {
+      "k": "zwords",
+      "text": "\u201chighly dependent on the services of our [[longstanding executive team]]\u201d",
+      "s": 72,
+      "w": 1300,
+      "at": [
+       "dep",
+       2.1
+      ],
+      "by": "Nvidia's annual report, fiscal 2026",
+      "out": [
+       "list",
+       -0.5
+      ]
+     },
+     {
+      "k": "zwords",
+      "top": "and in its list of things that could go wrong",
+      "text": "\u201cFailure to ensure effective [[succession planning]]\u201d",
+      "s": 78,
+      "w": 1300,
+      "at": [
+       "list",
+       -0.3
+      ],
+      "textAt": [
+       "succ",
+       -0.3
+      ],
+      "by": "Nvidia's annual report, fiscal 2026",
+      "byAt": [
+       "succ",
+       0.9
+      ]
+     }
+    ]
+   },
+   "start": 134.214,
+   "dur": 17.41,
+   "cues": {
+    "fine": 0.46,
+    "dep": 5.58,
+    "list": 11.26,
+    "succ": 13.72,
+    "L_p8_19": 0.0,
+    "E_p8_19": 9.49,
+    "L_p8_20": 9.99,
+    "E_p8_20": 16.61
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_19",
+    "p8_20"
+   ],
+   "snd": [
+    [
+     "paper",
+     134.214
+    ],
+    [
+     "mark",
+     139.694
+    ],
+    [
+     "mark",
+     147.834
+    ]
+   ]
+  },
+  {
+   "name": "nochair",
+   "comp": "t",
+   "props": {
+    "seed": 139,
+    "els": [
+     {
+      "k": "zline",
+      "w": 860,
+      "ls": 210,
+      "ss": 34,
+      "y": 600,
+      "cap": "Nvidia, 1993 to 2026",
+      "at": 0.2,
+      "items": [
+       {
+        "label": "1",
+        "sub": "chief executive",
+        "at": [
+         "never",
+         -0.3
+        ]
+       },
+       {
+        "label": "0",
+        "sub": "chairmen of the board",
+        "at": [
+         "chair",
+         -0.3
+        ]
+       }
+      ]
+     }
+    ]
+   },
+   "start": 151.624,
+   "dur": 7.2,
+   "cues": {
+    "never": 2.24,
+    "chair": 5.45,
+    "L_p8_21": -0.0,
+    "E_p8_21": 6.6
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_21"
+   ],
+   "snd": [
+    [
+     "tick",
+     153.564
+    ],
+    [
+     "tick",
+     156.774
+    ]
+   ]
+  },
+  {
+   "name": "island",
+   "comp": "t",
+   "props": {
+    "seed": 140,
+    "els": [
+     {
+      "k": "zwords",
+      "top": "the first thing",
+      "text": "One man.",
+      "s": 150,
+      "at": [
+       "one",
+       -0.35
+      ],
+      "out": [
+       "island",
+       -0.75
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "taipei",
+      "ext": "jpg",
+      "at": [
+       "island",
+       -0.6
+      ],
+      "credit": "Taipei, Taiwan \u00b7 Photo: Debjyoti Bardhan \u00b7 CC BY 2.0 \u00b7 Wikimedia Commons",
+      "label": "One island",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "island",
+       -0.15
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 158.824,
+   "dur": 7.235,
+   "cues": {
+    "one": 1.37,
+    "second": 2.94,
+    "island": 4.23,
+    "L_p8_22": 0.0,
+    "E_p8_22": 2.11,
+    "L_p8_23": 2.91,
+    "E_p8_23": 5.635
+   },
+   "enter": "cut",
+   "lines": [
+    "p8_22",
+    "p8_23"
+   ],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p8_01",
+   "start": 10.15,
+   "dur": 2.242,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_01.wav",
+   "text": "The first thing is the man himself."
+  },
+  {
+   "id": "p8_02",
+   "start": 12.892,
+   "dur": 4.51,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_02.wav",
+   "text": "Most chief executives have somewhere between five and seven people reporting to them."
+  },
+  {
+   "id": "p8_03",
+   "start": 17.902,
+   "dur": 2.28,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_03.wav",
+   "text": "Jensen Huang has about sixty."
+  },
+  {
+   "id": "p8_04",
+   "start": 20.882,
+   "dur": 7.31,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_04.wav",
+   "text": "He doesn't hold one-on-one meetings with any of them. In his words: I don't have one-on-ones with them because it's impossible."
+  },
+  {
+   "id": "p8_05",
+   "start": 28.692,
+   "dur": 5.91,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_05.wav",
+   "text": "Instead, problems get solved in front of everyone. We present a problem, and all of us attack it."
+  },
+  {
+   "id": "p8_06",
+   "start": 35.302,
+   "dur": 1.76,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_06.wav",
+   "text": "He has no fixed office."
+  },
+  {
+   "id": "p8_07",
+   "start": 37.562,
+   "dur": 6.02,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_07.wav",
+   "text": "He says he works seven days a week, and that he's either working or thinking about work every moment he's awake."
+  },
+  {
+   "id": "p8_08",
+   "start": 44.182,
+   "dur": 6.76,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_08.wav",
+   "text": "The head of Arm, who used to work for him, describes a boss known for reaching down into different layers of the organization."
+  },
+  {
+   "id": "p8_09",
+   "start": 51.542,
+   "dur": 11.88,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_09.wav",
+   "text": "And three decades after the Riva one twenty-eight, he still talks as if the money is about to run out. In December 2025, he says the feeling of being thirty days from going out of business... doesn't leave."
+  },
+  {
+   "id": "p8_10",
+   "start": 63.922,
+   "dur": 5.845,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_10.wav",
+   "text": "One of his vice presidents puts it this way. Working at Nvidia feels existential every day."
+  },
+  {
+   "id": "p8_11",
+   "start": 70.467,
+   "dur": 6.87,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_11.wav",
+   "text": "And yet people stay. By 2023, seven of his direct reports had been there for more than twenty years."
+  },
+  {
+   "id": "p8_12",
+   "start": 77.937,
+   "dur": 7.073,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_12.wav",
+   "text": "It's a family business in another sense too. His wife, Lori, was his lab partner. Both of their children work at Nvidia."
+  },
+  {
+   "id": "p8_13",
+   "start": 85.51,
+   "dur": 6.564,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_13.wav",
+   "text": "And the chief executive of A-M-D, Nvidia's main rival in graphics chips? Lisa Su. His cousin."
+  },
+  {
+   "id": "p8_14",
+   "start": 92.874,
+   "dur": 12.0,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_14.wav",
+   "text": "And the other two men from the Denny's booth? Curtis Preem was Nvidia's chief technical officer for about a decade. He retired in 2003. By 2006, he had sold every share he owned."
+  },
+  {
+   "id": "p8_15",
+   "start": 105.574,
+   "dur": 10.35,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_15.wav",
+   "text": "At the I-P-O, Preem held 12.8 percent of the company. In 2023, Forbes worked out that if he'd kept it, it would have been worth about seventy billion dollars."
+  },
+  {
+   "id": "p8_16",
+   "start": 116.424,
+   "dur": 4.64,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_16.wav",
+   "text": "He has given $275 million to his old university instead."
+  },
+  {
+   "id": "p8_17",
+   "start": 121.764,
+   "dur": 1.43,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_17.wav",
+   "text": "Huang never left."
+  },
+  {
+   "id": "p8_18",
+   "start": 123.794,
+   "dur": 9.72,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_18.wav",
+   "text": "By 2026, Forbes puts his fortune above two hundred billion dollars. He owns about 3.6 percent of the company, more than any other individual."
+  },
+  {
+   "id": "p8_19",
+   "start": 134.214,
+   "dur": 9.49,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_19.wav",
+   "text": "But read the fine print. In its own annual report, Nvidia tells investors it is, quote, highly dependent on the services of our long-standing executive team."
+  },
+  {
+   "id": "p8_20",
+   "start": 144.204,
+   "dur": 6.62,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_20.wav",
+   "text": "And in its list of things that could go wrong, it names one more. Failure to ensure effective succession planning."
+  },
+  {
+   "id": "p8_21",
+   "start": 151.624,
+   "dur": 6.6,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_21.wav",
+   "text": "In thirty-three years, Nvidia has never had another chief executive. It has never even had a chairman of the board."
+  },
+  {
+   "id": "p8_22",
+   "start": 158.824,
+   "dur": 2.11,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p8_22.wav",
+   "text": "That's the first thing. One man."
+  },
+  {
+   "id": "p8_23",
+   "start": 161.734,
+   "dur": 2.725,
+   "file": "/home/claude/nvidia/h1/vo_vincent/vo_p8_23.wav",
+   "text": "The second... is one island."
+  }
+ ]
+}

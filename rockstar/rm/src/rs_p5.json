@@ -1,0 +1,1703 @@
+{
+ "total": 232.66,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 5,
+    "title": "Hot Coffee",
+    "q": "Who put the [[hidden scenes]] on the [[disc]]?",
+    "photo": "sa_shot1",
+    "pos": "50% 50%",
+    "b": 0.5,
+    "cap": "Grand Theft Auto: San Andreas \u00b7 Image: Rockstar Games (rockstargames.com/games/sanandreas)"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "mod",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sa_shot3",
+      "at": 0.0,
+      "credit": "Grand Theft Auto: San Andreas, 2004 \u00b7 Image: Rockstar Games (rockstargames.com/games/sanandreas)",
+      "label": "\"Hot Coffee\"",
+      "sub": "a program for the PC version, posted online",
+      "b": 0.55,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "labAt": [
+       "hc",
+       -0.2
+      ],
+      "out": 7.768
+     },
+     {
+      "k": "zwords",
+      "text": "a sex mini-game,\nnormally unreachable",
+      "at": 8.218,
+      "s": 66
+     }
+    ],
+    "seed": 80,
+    "flat": true
+   },
+   "start": 9.0,
+   "dur": 11.588,
+   "cues": {
+    "pc": 1.46,
+    "hc": 6.43,
+    "sex": 8.418,
+    "L_p5_01": 0.0,
+    "E_p5_01": 7.468,
+    "L_p5_02": 7.768,
+    "E_p5_02": 11.188
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "paper",
+     9.0
+    ]
+   ]
+  },
+  {
+   "name": "consoles",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "on PlayStation 2 and Xbox, it took",
+      "at": 0.05,
+      "items": [
+       {
+        "text": "a modified console or an add-on",
+        "at": [
+         "mod",
+         -0.1
+        ]
+       },
+       {
+        "text": "special software",
+        "at": [
+         "mod",
+         1.0
+        ]
+       },
+       {
+        "text": "cheat codes",
+        "at": [
+         "cheat",
+         -0.1
+        ]
+       }
+      ],
+      "w": 1000,
+      "s": 42
+     }
+    ],
+    "seed": 81
+   },
+   "start": 20.588,
+   "dur": 9.275,
+   "cues": {
+    "ps2": 0.25,
+    "mod": 2.42,
+    "cheat": 5.96,
+    "L_p5_03": 0.0,
+    "E_p5_03": 8.875
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "tick",
+     22.908
+    ],
+    [
+     "tick",
+     24.008
+    ],
+    [
+     "tick",
+     26.448
+    ]
+   ]
+  },
+  {
+   "name": "who",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wheel",
+      "at": 0.05,
+      "items": [
+       {
+        "name": "hackers",
+        "role": "Rockstar's answer,\n13 July 2005"
+       },
+       {
+        "name": "on the disc",
+        "role": "the ESRB's finding,\n20 July 2005"
+       }
+      ],
+      "sel": [],
+      "size": 250
+     }
+    ],
+    "seed": 82,
+    "flat": true
+   },
+   "start": 29.863,
+   "dur": 3.04,
+   "cues": {
+    "who": 0.7,
+    "L_p5_04": 0.2,
+    "E_p5_04": 2.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04"
+   ],
+   "snd": [
+    [
+     "ui",
+     29.913
+    ]
+   ]
+  },
+  {
+   "name": "hackers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wheel",
+      "at": 0.0,
+      "items": [
+       {
+        "name": "hackers",
+        "role": "Rockstar's answer,\n13 July 2005"
+       },
+       {
+        "name": "on the disc",
+        "role": "the ESRB's finding,\n20 July 2005"
+       }
+      ],
+      "sel": [
+       [
+        [
+         "jul",
+         -0.2
+        ],
+        0
+       ]
+      ],
+      "size": 250,
+      "out": 6.21
+     },
+     {
+      "k": "zshot",
+      "src": "gd_hackers",
+      "at": 6.66,
+      "w": 1500,
+      "hl": [],
+      "cap": "Game Developer, 13 July 2005",
+      "out": 10.09
+     },
+     {
+      "k": "zwords",
+      "text": "\"...the work of a determined group of hackers who have gone to significant trouble to alter scenes in the official version of the game.\"",
+      "by": "Rockstar Games, 13 July 2005",
+      "at": 10.54,
+      "s": 50,
+      "wt": 400
+     }
+    ],
+    "seed": 83,
+    "flat": true
+   },
+   "start": 32.903,
+   "dur": 15.91,
+   "cues": {
+    "jul": 0.26,
+    "det": 7.16,
+    "apart": 10.84,
+    "L_p5_05": 0.0,
+    "E_p5_05": 4.24,
+    "L_p5_06": 4.59,
+    "E_p5_06": 9.07,
+    "L_p5_07": 9.37,
+    "E_p5_07": 15.46
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_05",
+    "p5_06",
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "ui",
+     32.903
+    ],
+    [
+     "tick",
+     32.963
+    ],
+    [
+     "paper",
+     39.263
+    ]
+   ]
+  },
+  {
+   "name": "esrb",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "wheel",
+      "at": 0.0,
+      "items": [
+       {
+        "name": "hackers",
+        "role": "Rockstar's answer,\n13 July 2005"
+       },
+       {
+        "name": "on the disc",
+        "role": "the ESRB's finding,\n20 July 2005"
+       }
+      ],
+      "sel": [
+       [
+        -1,
+        0
+       ],
+       [
+        [
+         "week",
+         0.2
+        ],
+        1
+       ]
+      ],
+      "size": 250,
+      "out": 4.945
+     },
+     {
+      "k": "zshot",
+      "src": "esrb_para",
+      "at": 5.395,
+      "w": 1280,
+      "hl": [
+       {
+        "b": [
+         80,
+         406,
+         829,
+         46
+        ],
+        "at": [
+         "found",
+         0.2
+        ]
+       }
+      ],
+      "cap": "ESRB, 20 July 2005"
+     }
+    ],
+    "seed": 84
+   },
+   "start": 48.813,
+   "dur": 16.165,
+   "cues": {
+    "week": 0.03,
+    "found": 5.895,
+    "unlock": 14.735,
+    "L_p5_08": 0.0,
+    "E_p5_08": 5.205,
+    "L_p5_09": 5.555,
+    "E_p5_09": 10.905,
+    "L_p5_10": 11.355,
+    "E_p5_10": 15.665
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08",
+    "p5_09",
+    "p5_10"
+   ],
+   "snd": [
+    [
+     "ui",
+     48.813
+    ],
+    [
+     "tick",
+     49.043
+    ],
+    [
+     "paper",
+     53.908
+    ],
+    [
+     "mark",
+     54.908
+    ]
+   ]
+  },
+  {
+   "name": "vance",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...the credibility and utility of the initial ESRB rating has been seriously undermined.\"",
+      "by": "Patricia Vance, president of the ESRB, 20 July 2005",
+      "at": 0.68,
+      "s": 56,
+      "wt": 400
+     }
+    ],
+    "seed": 85
+   },
+   "start": 64.978,
+   "dur": 6.3,
+   "cues": {
+    "pres": 0.88,
+    "und": 5.06,
+    "L_p5_11": 0.0,
+    "E_p5_11": 5.85
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_11"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ao",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sa_shot2",
+      "at": 0.0,
+      "credit": "Grand Theft Auto: San Andreas, 2004 \u00b7 Image: Rockstar Games (rockstargames.com/games/sanandreas)",
+      "b": 0.8,
+      "zoom": [
+       1.0,
+       1.06
+      ]
+     },
+     {
+      "k": "busted",
+      "word": "Adults Only",
+      "at": 5.64,
+      "sub": "the M for Mature rating revoked, 20 July 2005",
+      "subAt": [
+       "adults",
+       0.4
+      ]
+     }
+    ],
+    "seed": 86,
+    "flat": true
+   },
+   "start": 71.278,
+   "dur": 7.6,
+   "cues": {
+    "rev": 1.7,
+    "adults": 5.94,
+    "L_p5_12": 0.0,
+    "E_p5_12": 7.0
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     71.278
+    ],
+    [
+     "stamp",
+     76.968
+    ]
+   ]
+  },
+  {
+   "name": "shelves",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "after 20 July 2005",
+      "at": 0.25,
+      "items": [
+       {
+        "text": "pulled by many big US retailers",
+        "at": [
+         "ret",
+         0
+        ]
+       },
+       {
+        "text": "sales stopped",
+        "at": [
+         "stop",
+         -0.1
+        ]
+       },
+       {
+        "text": "a new version, without the hidden content",
+        "at": [
+         "new",
+         -0.1
+        ]
+       },
+       {
+        "text": "a patch for PC players",
+        "at": [
+         "patch",
+         -0.2
+        ]
+       }
+      ],
+      "w": 1120,
+      "s": 42
+     }
+    ],
+    "seed": 87
+   },
+   "start": 78.878,
+   "dur": 11.215,
+   "cues": {
+    "ret": 1.38,
+    "stop": 4.895,
+    "new": 6.305,
+    "patch": 10.125,
+    "L_p5_13": 0.0,
+    "E_p5_13": 3.535,
+    "L_p5_14": 3.885,
+    "E_p5_14": 10.815
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_13",
+    "p5_14"
+   ],
+   "snd": [
+    [
+     "tick",
+     80.258
+    ],
+    [
+     "tick",
+     83.673
+    ],
+    [
+     "tick",
+     85.083
+    ],
+    [
+     "tick",
+     88.803
+    ]
+   ]
+  },
+  {
+   "name": "returns",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cash",
+      "to": 24500000,
+      "at": 0.79,
+      "dur": 1.6,
+      "s": 190,
+      "neg": true,
+      "cap": "the cost of the returns",
+      "capAt": 0.1,
+      "sub": "Take-Two",
+      "deltas": 3
+     }
+    ],
+    "seed": 88
+   },
+   "start": 90.093,
+   "dur": 5.035,
+   "cues": {
+    "ret": 0.89,
+    "n": 1.95,
+    "L_p5_15": 0.0,
+    "E_p5_15": 4.585
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_15"
+   ],
+   "snd": [
+    [
+     "roll",
+     90.883,
+     92.483
+    ],
+    [
+     "land",
+     92.483
+    ]
+   ]
+  },
+  {
+   "name": "lawyers",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stars",
+      "at": 0.66,
+      "ats": [
+       [
+        "class",
+        0
+       ],
+       [
+        "la",
+        0
+       ],
+       [
+        "ftc",
+        0
+       ]
+      ],
+      "n": 3,
+      "size": 120,
+      "dy": -250
+     },
+     {
+      "k": "zlist",
+      "at": 2.675,
+      "items": [
+       {
+        "text": "class actions, from July 2005",
+        "at": [
+         "class",
+         0
+        ]
+       },
+       {
+        "text": "the Los Angeles City Attorney, January 2006",
+        "at": [
+         "la",
+         0
+        ]
+       },
+       {
+        "text": "a Federal Trade Commission inquiry",
+        "at": [
+         "ftc",
+         0
+        ]
+       }
+      ],
+      "w": 1120,
+      "s": 42,
+      "dy": 120
+     }
+    ],
+    "seed": 89
+   },
+   "start": 95.128,
+   "dur": 9.305,
+   "cues": {
+    "law": 0.86,
+    "class": 2.875,
+    "la": 4.195,
+    "ftc": 6.605,
+    "L_p5_16": 0.0,
+    "E_p5_16": 1.625,
+    "L_p5_17": 1.925,
+    "E_p5_17": 8.905
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16",
+    "p5_17"
+   ],
+   "snd": [
+    [
+     "tick",
+     98.003
+    ],
+    [
+     "tick",
+     99.323
+    ],
+    [
+     "tick",
+     101.733
+    ],
+    [
+     "tick",
+     98.003
+    ],
+    [
+     "tick",
+     99.323
+    ],
+    [
+     "tick",
+     101.733
+    ]
+   ]
+  },
+  {
+   "name": "ftc",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ftc_apex",
+      "at": 0.0,
+      "credit": "Carol M. Highsmith (born 1946) \u00b7 Public domain",
+      "label": "Federal Trade Commission",
+      "sub": "its headquarters, Washington",
+      "b": 0.7,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "labAt": [
+       "ftc",
+       0
+      ]
+     }
+    ],
+    "seed": 90,
+    "flat": true
+   },
+   "start": 104.433,
+   "dur": 6.26,
+   "cues": {
+    "ftc": 0.18,
+    "hid": 4.68,
+    "L_p5_18": 0.0,
+    "E_p5_18": 5.86
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     104.433
+    ]
+   ]
+  },
+  {
+   "name": "settle06",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "text": "June [[2006]]",
+      "at": 0.03,
+      "s": 120,
+      "sub": "settled with the FTC: no fine",
+      "subAt": [
+       "fine",
+       -0.2
+      ],
+      "out": 7.18
+     },
+     {
+      "k": "zwords",
+      "text": "every part of a game reviewed\nbefore it goes to the ratings board",
+      "at": 7.63,
+      "s": 56
+     }
+    ],
+    "seed": 91
+   },
+   "start": 110.693,
+   "dur": 10.751,
+   "cues": {
+    "jun": 0.23,
+    "fine": 4.28,
+    "rev": 8.03,
+    "L_p5_19": 0.0,
+    "E_p5_19": 5.04,
+    "L_p5_20": 5.34,
+    "E_p5_20": 10.351
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_19",
+    "p5_20"
+   ],
+   "snd": [
+    [
+     "ui",
+     110.723
+    ]
+   ]
+  },
+  {
+   "name": "parnes",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Parents have the right to rely on the accuracy of the entertainment rating system.\"",
+      "by": "Lydia Parnes, FTC",
+      "at": 0.2,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 92
+   },
+   "start": 121.444,
+   "dur": 7.029,
+   "cues": {
+    "lp": 0.95,
+    "par": 2.38,
+    "L_p5_21": 0.0,
+    "E_p5_21": 6.529
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_21"
+   ],
+   "snd": []
+  },
+  {
+   "name": "class",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "engadget_35",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "Engadget, 8 November 2007",
+      "out": 5.105
+     },
+     {
+      "k": "cash",
+      "to": 35,
+      "at": 5.555,
+      "dur": 0.8,
+      "s": 220,
+      "cap": "\"offended and upset\"?",
+      "capAt": [
+       "off",
+       -0.2
+      ],
+      "sub": "with proof of purchase",
+      "deltas": 1
+     }
+    ],
+    "seed": 93
+   },
+   "start": 128.473,
+   "dur": 9.52,
+   "cues": {
+    "next": 1.56,
+    "off": 4.405,
+    "n": 6.155,
+    "L_p5_22": 0.0,
+    "E_p5_22": 2.395,
+    "L_p5_23": 2.695,
+    "E_p5_23": 9.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_22",
+    "p5_23"
+   ],
+   "snd": [
+    [
+     "paper",
+     128.473
+    ],
+    [
+     "roll",
+     134.028,
+     134.828
+    ],
+    [
+     "land",
+     134.828
+    ]
+   ]
+  },
+  {
+   "name": "cost",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "stars",
+      "at": 0.1,
+      "ats": [
+       0.2,
+       0.35,
+       0.5,
+       0.65,
+       0.8
+      ],
+      "size": 150
+     }
+    ],
+    "seed": 94,
+    "flat": true
+   },
+   "start": 137.993,
+   "dur": 5.94,
+   "cues": {
+    "out": 0.5,
+    "money": 4.42,
+    "L_p5_24": 0.0,
+    "E_p5_24": 5.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24"
+   ],
+   "snd": [
+    [
+     "tick",
+     138.193
+    ],
+    [
+     "tick",
+     138.343
+    ],
+    [
+     "tick",
+     138.493
+    ],
+    [
+     "tick",
+     138.643
+    ],
+    [
+     "tick",
+     138.793
+    ]
+   ]
+  },
+  {
+   "name": "thompson",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "name": "Jack Thompson",
+      "role": "Florida lawyer, campaigner\nagainst violent video games",
+      "photo": "p_thompson",
+      "at": 0.25,
+      "pw": 320,
+      "ph": 470,
+      "note": "AP / Jason Getz"
+     }
+    ],
+    "seed": 95
+   },
+   "start": 143.933,
+   "dur": 8.68,
+   "cues": {
+    "jt": 4.37,
+    "L_p5_24k": 0.0,
+    "E_p5_24k": 8.28
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24k"
+   ],
+   "snd": [
+    [
+     "ui",
+     144.183
+    ]
+   ]
+  },
+  {
+   "name": "bully",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwho",
+      "photo": "bully_cover",
+      "pw": 430,
+      "ph": 531,
+      "pos": "50% 50%",
+      "name": "Bully",
+      "role": "Rockstar, 2006\nThompson's bid to block it in Florida: failed",
+      "at": 0.25,
+      "note": "Rockstar Games (rockstargames.com/games/bully)",
+      "s": 66,
+      "roleAt": [
+       "fail",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 96
+   },
+   "start": 152.613,
+   "dur": 5.32,
+   "cues": {
+    "bully": 2.16,
+    "fail": 4.29,
+    "L_p5_24l": 0.0,
+    "E_p5_24l": 4.92
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24l"
+   ],
+   "snd": [
+    [
+     "ui",
+     152.863
+    ]
+   ]
+  },
+  {
+   "name": "t2sues",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zshot",
+      "src": "jurist_thompson",
+      "at": 0.05,
+      "w": 1500,
+      "hl": [],
+      "cap": "JURIST, 20 April 2007",
+      "out": 5.44
+     },
+     {
+      "k": "zlist",
+      "title": "the settlement, April 2007",
+      "at": 5.89,
+      "items": [
+       {
+        "text": "no suing, or threatening to sue, over the games",
+        "at": [
+         "apr",
+         0.5
+        ]
+       },
+       {
+        "text": "he keeps the right to criticise them",
+        "at": [
+         "crit",
+         -0.4
+        ]
+       }
+      ],
+      "w": 1150,
+      "s": 42
+     }
+    ],
+    "seed": 97
+   },
+   "start": 157.933,
+   "dur": 14.62,
+   "cues": {
+    "mh": 1.16,
+    "sued": 4.7,
+    "apr": 6.09,
+    "crit": 13.2,
+    "L_p5_24m": 0.0,
+    "E_p5_24m": 5.46,
+    "L_p5_24n": 5.81,
+    "E_p5_24n": 14.17
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24m",
+    "p5_24n"
+   ],
+   "snd": [
+    [
+     "paper",
+     157.933
+    ],
+    [
+     "tick",
+     164.523
+    ],
+    [
+     "tick",
+     170.733
+    ]
+   ]
+  },
+  {
+   "name": "disbar",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "fl_supreme",
+      "at": 0.0,
+      "credit": "Bruin79 \u00b7 CC0",
+      "label": "Florida Supreme Court",
+      "sub": "disbarred permanently, September 2008",
+      "b": 0.55,
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "labAt": [
+       "sep",
+       0
+      ],
+      "out": 5.42
+     },
+     {
+      "k": "zwords",
+      "text": "\"utter disregard to the administration of justice\"",
+      "by": "the referee's report, 2008",
+      "at": 5.87,
+      "s": 64,
+      "wt": 400
+     }
+    ],
+    "seed": 98
+   },
+   "start": 172.553,
+   "dur": 9.75,
+   "cues": {
+    "sep": 0.24,
+    "utter": 6.27,
+    "L_p5_24o": 0.0,
+    "E_p5_24o": 9.25
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24o"
+   ],
+   "snd": [
+    [
+     "paper",
+     172.553
+    ]
+   ]
+  },
+  {
+   "name": "censors",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zveil",
+      "at": 3.11,
+      "o": 0.9
+     },
+     {
+      "k": "zwho",
+      "photo": "mh2_cover",
+      "pw": 430,
+      "ph": 531,
+      "pos": "50% 50%",
+      "name": "Manhunt 2",
+      "role": "refused classification in Britain,\nJune 2007",
+      "at": 3.31,
+      "note": "Rockstar Games (rockstargames.com/games/manhunt2)",
+      "s": 66,
+      "roleAt": [
+       "mh",
+       -0.1
+      ]
+     }
+    ],
+    "seed": 99,
+    "map": {
+     "keys": [
+      [
+       0,
+       1040,
+       640,
+       0.75
+      ],
+      [
+       [
+        "brit",
+        0.2
+       ],
+       1169,
+       885,
+       2.0
+      ]
+     ],
+     "pins": [
+      {
+       "p": "london",
+       "at": [
+        "brit",
+        0.1
+       ],
+       "label": "British Board of Film Classification",
+       "sub": "London"
+      }
+     ]
+    },
+    "flat": true
+   },
+   "start": 182.303,
+   "dur": 15.09,
+   "cues": {
+    "brit": 0.31,
+    "jun": 3.71,
+    "mh": 10.12,
+    "cert": 11.76,
+    "L_p5_24b": 0.0,
+    "E_p5_24b": 3.16,
+    "L_p5_24c": 3.51,
+    "E_p5_24c": 11.09,
+    "L_p5_24d": 11.39,
+    "E_p5_24d": 14.69
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24b",
+    "p5_24c",
+    "p5_24d"
+   ],
+   "snd": [
+    [
+     "ui",
+     185.613
+    ],
+    [
+     "ui",
+     182.713
+    ]
+   ]
+  },
+  {
+   "name": "bleak",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"...unremitting bleakness and callousness of tone\"",
+      "by": "BBFC, June 2007",
+      "at": 0.2,
+      "s": 60,
+      "wt": 400
+     }
+    ],
+    "seed": 100
+   },
+   "start": 197.393,
+   "dur": 8.35,
+   "cues": {
+    "rare": 2.56,
+    "bleak": 5.69,
+    "L_p5_24e": 0.0,
+    "E_p5_24e": 7.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24e"
+   ],
+   "snd": []
+  },
+  {
+   "name": "appeal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zlist",
+      "title": "Manhunt 2 against the BBFC",
+      "at": 0.1,
+      "items": [
+       {
+        "text": "October 2007: cut version rejected again",
+        "at": [
+         "again",
+         -0.4
+        ]
+       },
+       {
+        "text": "December 2007: appeal won, 4 votes to 3",
+        "at": [
+         "won",
+         -0.2
+        ]
+       },
+       {
+        "text": "the High Court: that decision quashed",
+        "at": [
+         "hc",
+         -0.1
+        ]
+       },
+       {
+        "text": "March 2008: appeal won again, 4 to 3",
+        "at": [
+         "heard",
+         0
+        ]
+       }
+      ],
+      "w": 1180,
+      "s": 42
+     }
+    ],
+    "seed": 101
+   },
+   "start": 205.743,
+   "dur": 16.82,
+   "cues": {
+    "again": 2.61,
+    "won": 5.83,
+    "hc": 8.96,
+    "heard": 12.37,
+    "L_p5_24f": 0.0,
+    "E_p5_24f": 3.87,
+    "L_p5_24g": 4.22,
+    "E_p5_24g": 7.85,
+    "L_p5_24h": 8.15,
+    "E_p5_24h": 11.4,
+    "L_p5_24i": 11.7,
+    "E_p5_24i": 16.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24f",
+    "p5_24g",
+    "p5_24h",
+    "p5_24i"
+   ],
+   "snd": [
+    [
+     "tick",
+     207.953
+    ],
+    [
+     "tick",
+     211.373
+    ],
+    [
+     "tick",
+     214.603
+    ],
+    [
+     "tick",
+     218.113
+    ]
+   ]
+  },
+  {
+   "name": "mh18",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "text": "18",
+      "at": 0.0,
+      "s": 300,
+      "sub": "Manhunt 2, March 2008: \"very strong bloody and sadistic violence\"",
+      "subAt": [
+       "mar",
+       0.5
+      ]
+     }
+    ],
+    "seed": 102
+   },
+   "start": 222.563,
+   "dur": 4.09,
+   "cues": {
+    "mar": 0.17,
+    "L_p5_24j": 0.0,
+    "E_p5_24j": 3.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_24j"
+   ],
+   "snd": [
+    [
+     "ui",
+     222.563
+    ]
+   ]
+  },
+  {
+   "name": "scandal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "nyc_skyline",
+      "at": 0.0,
+      "credit": "Billie Grace Ward from New York, USA \u00b7 CC BY 2.0",
+      "label": "New York",
+      "b": 0.45,
+      "zoom": [
+       1.02,
+       1.1
+      ],
+      "labAt": [
+       "own",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 103,
+    "flat": true
+   },
+   "start": 226.653,
+   "dur": 4.257,
+   "cues": {
+    "own": 2.06,
+    "L_p5_25": 0.0,
+    "E_p5_25": 3.257
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_25"
+   ],
+   "snd": [
+    [
+     "paper",
+     226.653
+    ]
+   ]
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 230.91,
+   "dur": 1.45,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 9.0,
+   "dur": 7.468,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_01.wav",
+   "text": "It was a small program for the PC version of San Andreas, posted online by players. They called it Hot Coffee."
+  },
+  {
+   "id": "p5_02",
+   "start": 16.768,
+   "dur": 3.42,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_02.wav",
+   "text": "It unlocked a sex mini-game that you couldn't normally reach."
+  },
+  {
+   "id": "p5_03",
+   "start": 20.588,
+   "dur": 8.875,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_03.wav",
+   "text": "On the PlayStation 2 and the Xbox, it took a modified console or an add-on, special software and cheat codes. But it could be done there too."
+  },
+  {
+   "id": "p5_04",
+   "start": 30.063,
+   "dur": 2.14,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_04.wav",
+   "text": "So who had made those scenes?"
+  },
+  {
+   "id": "p5_05",
+   "start": 32.903,
+   "dur": 4.24,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_05.wav",
+   "text": "On the 13th of July 2005, Rockstar gave its answer."
+  },
+  {
+   "id": "p5_06",
+   "start": 37.493,
+   "dur": 4.48,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_06.wav",
+   "text": "It said the modification was \"the work of a determined group of hackers\"."
+  },
+  {
+   "id": "p5_07",
+   "start": 42.273,
+   "dur": 6.09,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_07.wav",
+   "text": "Hackers who had taken the game apart, then recombined, recompiled and altered its source code."
+  },
+  {
+   "id": "p5_08",
+   "start": 48.813,
+   "dur": 5.205,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_08.wav",
+   "text": "One week later, America's ratings board, the ESRB, finished its own investigation."
+  },
+  {
+   "id": "p5_09",
+   "start": 54.368,
+   "dur": 5.35,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_09.wav",
+   "text": "It found the sexual material on the final discs, fully rendered and unmodified."
+  },
+  {
+   "id": "p5_10",
+   "start": 60.168,
+   "dur": 4.31,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_10.wav",
+   "text": "In other words, the patch hadn't created the scenes. It had unlocked them."
+  },
+  {
+   "id": "p5_11",
+   "start": 64.978,
+   "dur": 5.85,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_11.wav",
+   "text": "The ESRB's president said the credibility of the game's original rating had been seriously undermined."
+  },
+  {
+   "id": "p5_12",
+   "start": 71.278,
+   "dur": 7.0,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_12.wav",
+   "text": "Its M for Mature rating was revoked, with immediate effect. San Andreas was now rated Adults Only."
+  },
+  {
+   "id": "p5_13",
+   "start": 78.878,
+   "dur": 3.535,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_13.wav",
+   "text": "Many of America's biggest retailers pulled it from their shelves."
+  },
+  {
+   "id": "p5_14",
+   "start": 82.763,
+   "dur": 6.93,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_14.wav",
+   "text": "Shops were told to stop selling it. A new version went out without the hidden content, and PC players got a patch."
+  },
+  {
+   "id": "p5_15",
+   "start": 90.093,
+   "dur": 4.585,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_15.wav",
+   "text": "Take-Two said the returns cost it $24.5 million."
+  },
+  {
+   "id": "p5_16",
+   "start": 95.128,
+   "dur": 1.625,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_16.wav",
+   "text": "Then came the lawyers."
+  },
+  {
+   "id": "p5_17",
+   "start": 97.053,
+   "dur": 6.98,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_17.wav",
+   "text": "Buyers filed class actions. The Los Angeles City Attorney sued. And the Federal Trade Commission opened an inquiry."
+  },
+  {
+   "id": "p5_18",
+   "start": 104.433,
+   "dur": 5.86,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_18.wav",
+   "text": "The FTC said the companies had advertised the Mature rating without disclosing what was hidden on the disc."
+  },
+  {
+   "id": "p5_19",
+   "start": 110.693,
+   "dur": 5.04,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_19.wav",
+   "text": "In June 2006, Take-Two and Rockstar settled with it. There was no fine."
+  },
+  {
+   "id": "p5_20",
+   "start": 116.033,
+   "dur": 5.011,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_20.wav",
+   "text": "But from then on, everything in a game had to be reviewed before it went to the ratings board."
+  },
+  {
+   "id": "p5_21",
+   "start": 121.444,
+   "dur": 6.529,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_21.wav",
+   "text": "The FTC's Lydia Parnes: \"Parents have the right to rely on the accuracy of the entertainment rating system.\""
+  },
+  {
+   "id": "p5_22",
+   "start": 128.473,
+   "dur": 2.395,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_22.wav",
+   "text": "The class actions were settled the next year."
+  },
+  {
+   "id": "p5_23",
+   "start": 131.168,
+   "dur": 6.375,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_23.wav",
+   "text": "Buyers who swore they had been \"offended and upset\" could claim $35, with proof of purchase."
+  },
+  {
+   "id": "p5_24",
+   "start": 137.993,
+   "dur": 5.34,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24.wav",
+   "text": "The kind of outrage that once sold the first game had finally cost Rockstar real money."
+  },
+  {
+   "id": "p5_24k",
+   "start": 143.933,
+   "dur": 8.28,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24k.wav",
+   "text": "In America, Rockstar had a long-running opponent: a Florida lawyer called Jack Thompson, known for campaigning against violent video games."
+  },
+  {
+   "id": "p5_24l",
+   "start": 152.613,
+   "dur": 4.92,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24l.wav",
+   "text": "He tried to stop another Rockstar game, Bully, in a Florida court, and failed."
+  },
+  {
+   "id": "p5_24m",
+   "start": 157.933,
+   "dur": 5.46,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24m.wav",
+   "text": "When he threatened to go after Manhunt 2 and Grand Theft Auto IV as well, Take-Two sued him."
+  },
+  {
+   "id": "p5_24n",
+   "start": 163.743,
+   "dur": 8.36,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24n.wav",
+   "text": "In April 2007, they settled. He agreed not to sue, or threaten to sue, over the games. He kept the right to criticise them."
+  },
+  {
+   "id": "p5_24o",
+   "start": 172.553,
+   "dur": 9.25,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24o.wav",
+   "text": "In September 2008, the Florida Supreme Court permanently disbarred him. A referee had found \"utter disregard to the administration of justice\"."
+  },
+  {
+   "id": "p5_24b",
+   "start": 182.303,
+   "dur": 3.16,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24b.wav",
+   "text": "And in Britain, the censors weren't finished with Rockstar."
+  },
+  {
+   "id": "p5_24c",
+   "start": 185.813,
+   "dur": 7.58,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24c.wav",
+   "text": "In June 2007, the British Board of Film Classification refused to classify another Rockstar game, Manhunt 2."
+  },
+  {
+   "id": "p5_24d",
+   "start": 193.693,
+   "dur": 3.3,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24d.wav",
+   "text": "Without a certificate, it couldn't legally be sold in Britain."
+  },
+  {
+   "id": "p5_24e",
+   "start": 197.393,
+   "dur": 7.9,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24e.wav",
+   "text": "The board called that \"a very serious and rare action\", and pointed to the game's \"unremitting bleakness and callousness of tone\"."
+  },
+  {
+   "id": "p5_24f",
+   "start": 205.743,
+   "dur": 3.87,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24f.wav",
+   "text": "Rockstar cut the game and sent it back. Rejected again."
+  },
+  {
+   "id": "p5_24g",
+   "start": 209.963,
+   "dur": 3.63,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24g.wav",
+   "text": "So it appealed, and won, by four votes to three."
+  },
+  {
+   "id": "p5_24h",
+   "start": 213.893,
+   "dur": 3.25,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24h.wav",
+   "text": "The board went to the High Court, which threw that decision out."
+  },
+  {
+   "id": "p5_24i",
+   "start": 217.443,
+   "dur": 4.67,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24i.wav",
+   "text": "The appeal was heard again. Rockstar won again, four votes to three."
+  },
+  {
+   "id": "p5_24j",
+   "start": 222.563,
+   "dur": 3.59,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_24j.wav",
+   "text": "In March 2008, Manhunt 2 got its 18."
+  },
+  {
+   "id": "p5_25",
+   "start": 226.653,
+   "dur": 3.257,
+   "file": "/home/claude/rockstar/tts/ev/vincent/lines/p5_25.wav",
+   "text": "And the company that owned Rockstar had a scandal of its own."
+  }
+ ],
+ "t0": 582.672
+}

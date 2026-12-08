@@ -1,0 +1,1343 @@
+{
+ "total": 148.954,
+ "scenes": [
+  {
+   "name": "part5",
+   "comp": "nv_chapter",
+   "props": {
+    "q": "What happens when your best customers vanish?",
+    "n": 5,
+    "title": "Boom and Bust",
+    "qFirst": true
+   },
+   "start": 0.0,
+   "dur": 10.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "mining",
+   "comp": "t",
+   "props": {
+    "seed": 84,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "mining",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A home crypto-mining rig \u00b7 Photo: Jasper Reichardt \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "Mining cryptocurrency",
+      "sub": "a home mining rig, built from gaming cards",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "mine",
+       -0.2
+      ],
+      "subAt": [
+       "mine",
+       0.5
+      ],
+      "out": [
+       "climb",
+       -0.7
+      ]
+     },
+     {
+      "k": "zshelf",
+      "y": 180,
+      "at": [
+       "climb",
+       -0.4
+      ],
+      "buy": "buy",
+      "sfx": [
+       [
+        "ticks",
+        [
+         "buy",
+         0.3
+        ],
+        8,
+        0.25
+       ]
+      ],
+      "x": 605,
+      "sold": false
+     },
+     {
+      "k": "t",
+      "y": 800,
+      "at": [
+       "buy",
+       -0.2
+      ],
+      "text": "miners buy up Nvidia's gaming cards",
+      "s": 44,
+      "c": "sub",
+      "cx": true
+     }
+    ],
+    "flat": true
+   },
+   "start": 10.0,
+   "dur": 11.828,
+   "cues": {
+    "job": 1.3,
+    "mine": 4.49,
+    "climb": 7.548,
+    "buy": 9.008,
+    "L_p5_01": 0.15,
+    "E_p5_01": 6.128,
+    "L_p5_02": 6.528,
+    "E_p5_02": 11.228
+   },
+   "enter": "fade",
+   "lines": [
+    "p5_01",
+    "p5_02"
+   ],
+   "snd": [
+    [
+     "ticks",
+     19.308,
+     8,
+     0.25
+    ]
+   ]
+  },
+  {
+   "name": "high",
+   "comp": "t",
+   "props": {
+    "seed": 85,
+    "els": [
+     {
+      "k": "zdate",
+      "text": "October 2018",
+      "sub": "the stock is at an all-time high",
+      "at": 0.2,
+      "subAt": [
+       "high",
+       -0.3
+      ],
+      "out": [
+       "thousand",
+       -0.65
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the shares, in three years",
+      "pre": "+",
+      "to": 1067,
+      "unit": "%",
+      "capAt": [
+       "thousand",
+       -0.5
+      ],
+      "at": [
+       "thousand",
+       -0.35
+      ],
+      "dur": 1.2
+     }
+    ]
+   },
+   "start": 21.828,
+   "dur": 8.28,
+   "cues": {
+    "oct": 0.21,
+    "high": 2.69,
+    "thousand": 4.96,
+    "L_p5_03": 0.0,
+    "E_p5_03": 7.68
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_03"
+   ],
+   "snd": [
+    [
+     "ui",
+     22.028
+    ],
+    [
+     "roll",
+     26.438,
+     27.638
+    ],
+    [
+     "land",
+     27.638
+    ]
+   ]
+  },
+  {
+   "name": "fall",
+   "comp": "t",
+   "props": {
+    "seed": 86,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "mining",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "A home crypto-mining rig \u00b7 Photo: Jasper Reichardt \u00b7 CC BY-SA 4.0 \u00b7 Wikimedia Commons",
+      "label": "The miners stop buying",
+      "b": 0.5,
+      "sat": 0.5,
+      "zoom": [
+       1.13,
+       1.05
+      ],
+      "labAt": [
+       "stop",
+       -0.3
+      ],
+      "out": [
+       "nov",
+       -0.55
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "November [[15]] 2018",
+      "sub": "Nvidia tells investors what it expects for the next quarter",
+      "at": [
+       "nov",
+       -0.3
+      ],
+      "subAt": [
+       "nov",
+       1.2
+      ],
+      "out": [
+       "twenty",
+       -2.3
+      ]
+     },
+     {
+      "k": "zline",
+      "w": 820,
+      "ls": 100,
+      "ss": 30,
+      "cap": "revenue forecast for the next quarter",
+      "at": [
+       "twenty",
+       -2.1
+      ],
+      "items": [
+       {
+        "label": "$3.40B",
+        "sub": "Wall Street expected",
+        "at": [
+         "twenty",
+         -1.7
+        ]
+       },
+       {
+        "label": "$2.70B",
+        "sub": "Nvidia said",
+        "at": [
+         "twenty",
+         -1.0
+        ]
+       }
+      ],
+      "foot": "[[20%]] below",
+      "footAt": [
+       "twenty",
+       -0.2
+      ]
+     }
+    ],
+    "flat": true
+   },
+   "start": 30.108,
+   "dur": 13.975,
+   "cues": {
+    "fall": 0.96,
+    "stop": 2.99,
+    "nov": 4.59,
+    "twenty": 10.31,
+    "L_p5_04": 0.0,
+    "E_p5_04": 3.92,
+    "L_p5_05": 4.37,
+    "E_p5_05": 13.375
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_04",
+    "p5_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     34.398
+    ],
+    [
+     "tick",
+     38.718
+    ],
+    [
+     "tick",
+     39.418
+    ]
+   ]
+  },
+  {
+   "name": "hangover",
+   "comp": "t",
+   "props": {
+    "seed": 87,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "fortune_crypto",
+      "at": 0.15,
+      "w": 1400,
+      "hl": [
+       {
+        "b": [
+         266,
+         133,
+         665,
+         82
+        ],
+        "at": [
+         "crypto",
+         0
+        ]
+       },
+       {
+        "b": [
+         12,
+         133,
+         136,
+         82
+        ],
+        "at": [
+         "nineteen",
+         -2.2
+        ]
+       }
+      ],
+      "crop": 320,
+      "cap": "Fortune, 15 November 2018",
+      "out": [
+       "nineteen",
+       -0.85
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "the stock, in one day: as much as",
+      "pre": "\u2212",
+      "to": 19,
+      "unit": "%",
+      "capAt": [
+       "nineteen",
+       -0.6
+      ],
+      "at": [
+       "nineteen",
+       -0.35
+      ],
+      "dur": 0.8,
+      "out": [
+       "worst",
+       -0.7
+      ]
+     },
+     {
+      "k": "znum",
+      "text": "the [[worst]] performer",
+      "s": 130,
+      "cap": "over that quarter, in the entire S&P 500",
+      "capAt": [
+       "worst",
+       -0.5
+      ],
+      "at": [
+       "worst",
+       -0.35
+      ]
+     }
+    ]
+   },
+   "start": 44.083,
+   "dur": 14.14,
+   "cues": {
+    "expl": 0.56,
+    "crypto": 1.62,
+    "nineteen": 6.53,
+    "worst": 10.16,
+    "L_p5_06": -0.0,
+    "E_p5_06": 4.71,
+    "L_p5_07": 5.16,
+    "E_p5_07": 13.44
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_06",
+    "p5_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     44.083
+    ],
+    [
+     "mark",
+     45.703
+    ],
+    [
+     "mark",
+     48.413
+    ],
+    [
+     "roll",
+     50.263,
+     51.063
+    ],
+    [
+     "land",
+     51.063
+    ],
+    [
+     "ui",
+     53.893
+    ]
+   ]
+  },
+  {
+   "name": "sec",
+   "comp": "t",
+   "props": {
+    "seed": 88,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "sec_crypto",
+      "at": 0.2,
+      "w": 1180,
+      "hl": [
+       {
+        "b": [
+         222,
+         182,
+         895,
+         65
+        ],
+        "at": [
+         "failed",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         676,
+         262,
+         522,
+         68
+        ],
+        "at": [
+         "failed",
+         0.5
+        ]
+       }
+      ],
+      "cap": "U.S. Securities and Exchange Commission, 6 May 2022",
+      "out": [
+       "pays",
+       -0.75
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "Nvidia pays",
+      "pre": "$",
+      "to": 5.5,
+      "dec": 1,
+      "unit": "M",
+      "capAt": [
+       "pays",
+       -0.6
+      ],
+      "at": [
+       "pays",
+       -0.35
+      ],
+      "dur": 1.0,
+      "sub": "without admitting or denying it",
+      "subAt": [
+       "deny",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 58.223,
+   "dur": 13.955,
+   "cues": {
+    "sec": 1.02,
+    "failed": 3.33,
+    "pays": 9.09,
+    "deny": 11.66,
+    "L_p5_08": -0.0,
+    "E_p5_08": 13.255
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_08"
+   ],
+   "snd": [
+    [
+     "paper",
+     58.223
+    ],
+    [
+     "mark",
+     61.453
+    ],
+    [
+     "mark",
+     62.053
+    ],
+    [
+     "roll",
+     66.963,
+     67.963
+    ],
+    [
+     "land",
+     67.963
+    ]
+   ]
+  },
+  {
+   "name": "arm",
+   "comp": "t",
+   "props": {
+    "seed": 89,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "the biggest deal so far: Mellanox, 2019",
+      "text": "$6.9[[B]]",
+      "s": 200,
+      "at": 0.3,
+      "out": [
+       "sep",
+       -0.55
+      ]
+     },
+     {
+      "k": "zdate",
+      "text": "September 2020",
+      "at": [
+       "sep",
+       -0.3
+      ],
+      "out": [
+       "arm",
+       -1.0
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "pr_arm_head",
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         666,
+         12,
+         254,
+         65
+        ],
+        "at": [
+         "forty",
+         -0.2
+        ]
+       }
+      ],
+      "cap": "Nvidia newsroom, 13 September 2020",
+      "at": [
+       "arm",
+       -0.8
+      ]
+     }
+    ]
+   },
+   "start": 72.178,
+   "dur": 10.804,
+   "cues": {
+    "sep": 3.41,
+    "arm": 7.39,
+    "forty": 8.22,
+    "L_p5_09": -0.0,
+    "E_p5_09": 10.204
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     72.478
+    ],
+    [
+     "ui",
+     75.288
+    ],
+    [
+     "paper",
+     78.468
+    ],
+    [
+     "mark",
+     80.198
+    ]
+   ]
+  },
+  {
+   "name": "regs",
+   "comp": "t",
+   "props": {
+    "seed": 90,
+    "els": [
+     {
+      "k": "zlist",
+      "title": "investigations opened",
+      "w": 900,
+      "s": 62,
+      "at": 0.15,
+      "items": [
+       {
+        "text": "Britain",
+        "at": 0.3
+       },
+       {
+        "text": "The European Union",
+        "at": 1.3
+       }
+      ],
+      "out": [
+       "feb",
+       -0.55
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "pr_armterm_head",
+      "w": 1680,
+      "hl": [
+       {
+        "b": [
+         966,
+         12,
+         293,
+         65
+        ],
+        "at": [
+         "walks",
+         -0.1
+        ]
+       }
+      ],
+      "cap": "Nvidia newsroom, 7 February 2022",
+      "out": [
+       "off",
+       -0.75
+      ],
+      "at": [
+       "feb",
+       -0.35
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "written off",
+      "pre": "$",
+      "to": 1.35,
+      "dec": 2,
+      "unit": "B",
+      "capAt": [
+       "off",
+       -0.5
+      ],
+      "at": [
+       "off",
+       -0.35
+      ],
+      "dur": 1.0
+     }
+    ]
+   },
+   "start": 82.982,
+   "dur": 11.0,
+   "cues": {
+    "regs": 0.06,
+    "feb": 3.82,
+    "walks": 6.09,
+    "off": 7.74,
+    "L_p5_10": 0.0,
+    "E_p5_10": 3.21,
+    "L_p5_11": 3.66,
+    "E_p5_11": 10.3
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_10",
+    "p5_11"
+   ],
+   "snd": [
+    [
+     "tick",
+     83.282
+    ],
+    [
+     "tick",
+     84.282
+    ],
+    [
+     "paper",
+     86.152
+    ],
+    [
+     "mark",
+     88.972
+    ],
+    [
+     "roll",
+     90.372,
+     91.372
+    ],
+    [
+     "land",
+     91.372
+    ]
+   ]
+  },
+  {
+   "name": "floor",
+   "comp": "t",
+   "props": {
+    "seed": 91,
+    "els": [
+     {
+      "k": "zline",
+      "w": 860,
+      "ls": 110,
+      "ss": 30,
+      "cap": "crypto",
+      "at": 0.2,
+      "items": [
+       {
+        "label": "2018",
+        "sub": "prices fall \u00b7 miners stop buying",
+        "at": 0.5
+       },
+       {
+        "label": "2022",
+        "sub": "a second crash \u00b7 gamers stop buying",
+        "at": [
+         "second",
+         -0.3
+        ]
+       }
+      ],
+      "out": [
+       "aug",
+       -0.6
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "August 2022 \u00b7 gaming revenue for the quarter",
+      "pre": "$",
+      "to": 2.04,
+      "dec": 2,
+      "unit": "B",
+      "capAt": [
+       "aug",
+       -0.4
+      ],
+      "at": [
+       "aug",
+       -0.2
+      ],
+      "dur": 0.9,
+      "sub": "down [[a third]] in a year",
+      "subAt": [
+       "third",
+       -0.3
+      ],
+      "out": [
+       "charges",
+       -0.7
+      ]
+     },
+     {
+      "k": "znum",
+      "cap": "charges, mostly for chips it cannot sell",
+      "pre": "$",
+      "to": 1.32,
+      "dec": 2,
+      "unit": "B",
+      "capAt": [
+       "charges",
+       -0.5
+      ],
+      "at": [
+       "charges",
+       -0.35
+      ],
+      "dur": 1.0
+     }
+    ]
+   },
+   "start": 93.982,
+   "dur": 18.32,
+   "cues": {
+    "floor": 0.87,
+    "second": 3.72,
+    "aug": 7.0,
+    "third": 11.06,
+    "charges": 12.96,
+    "L_p5_12": 0.0,
+    "E_p5_12": 6.38,
+    "L_p5_13": 6.83,
+    "E_p5_13": 17.62
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_12",
+    "p5_13"
+   ],
+   "snd": [
+    [
+     "tick",
+     94.482
+    ],
+    [
+     "tick",
+     97.402
+    ],
+    [
+     "roll",
+     100.782,
+     101.682
+    ],
+    [
+     "land",
+     101.682
+    ],
+    [
+     "roll",
+     106.592,
+     107.592
+    ],
+    [
+     "land",
+     107.592
+    ]
+   ]
+  },
+  {
+   "name": "china0",
+   "comp": "t",
+   "props": {
+    "seed": 92,
+    "els": [
+     {
+      "k": "zshot",
+      "src": "bis_head",
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         357,
+         17,
+         190,
+         31
+        ],
+        "at": 0.6
+       },
+       {
+        "b": [
+         566,
+         77,
+         482,
+         62
+        ],
+        "at": [
+         "blocks",
+         -0.1
+        ]
+       },
+       {
+        "b": [
+         13,
+         200,
+         603,
+         62
+        ],
+        "at": [
+         "blocks",
+         0.8
+        ]
+       }
+      ],
+      "cap": "U.S. Department of Commerce \u00b7 Bureau of Industry and Security",
+      "out": [
+       "remember",
+       -0.55
+      ],
+      "at": 0.15
+     },
+     {
+      "k": "zwords",
+      "text": "Remember that. [[It comes back.]]",
+      "s": 86,
+      "at": [
+       "remember",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 112.302,
+   "dur": 7.89,
+   "cues": {
+    "oct": 0.03,
+    "blocks": 1.69,
+    "remember": 5.38,
+    "L_p5_14": 0.0,
+    "E_p5_14": 7.19
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_14"
+   ],
+   "snd": [
+    [
+     "paper",
+     112.302
+    ],
+    [
+     "mark",
+     112.902
+    ],
+    [
+     "mark",
+     113.892
+    ],
+    [
+     "mark",
+     114.792
+    ]
+   ]
+  },
+  {
+   "name": "end22",
+   "comp": "t",
+   "props": {
+    "seed": 93,
+    "els": [
+     {
+      "k": "znum",
+      "cap": "the end of 2022 \u00b7 Nvidia is worth",
+      "pre": "$",
+      "to": 359,
+      "unit": "B",
+      "capAt": 0.25,
+      "at": [
+       "worth",
+       -0.35
+      ],
+      "dur": 1.2,
+      "sub": "more than [[half]] of its value gone since the peak",
+      "subAt": [
+       "half",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 120.192,
+   "dur": 8.895,
+   "cues": {
+    "end": 0.29,
+    "worth": 2.59,
+    "half": 6.04,
+    "L_p5_15": -0.0,
+    "E_p5_15": 8.295
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_15"
+   ],
+   "snd": [
+    [
+     "roll",
+     122.432,
+     123.632
+    ],
+    [
+     "land",
+     123.632
+    ]
+   ]
+  },
+  {
+   "name": "waves",
+   "comp": "t",
+   "props": {
+    "seed": 94,
+    "els": [
+     {
+      "k": "zline",
+      "w": 1100,
+      "ls": 60,
+      "ss": 28,
+      "cap": "thirty years in: a company that keeps catching waves",
+      "at": 0.15,
+      "items": [
+       {
+        "label": "graphics",
+        "sub": "",
+        "at": 1.0
+       },
+       {
+        "label": "crypto",
+        "sub": "",
+        "at": [
+         "catch",
+         -0.3
+        ]
+       },
+       {
+        "label": "crypto, again",
+        "sub": "",
+        "at": [
+         "catch",
+         0.6
+        ]
+       }
+      ],
+      "foot": "and keeps getting [[dumped]] by them",
+      "footAt": [
+       "dump",
+       -0.3
+      ]
+     }
+    ]
+   },
+   "start": 129.087,
+   "dur": 6.68,
+   "cues": {
+    "thirty": 0.03,
+    "catch": 2.81,
+    "dump": 4.94,
+    "L_p5_16": 0.0,
+    "E_p5_16": 5.98
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_16"
+   ],
+   "snd": [
+    [
+     "tick",
+     130.087
+    ],
+    [
+     "tick",
+     131.597
+    ],
+    [
+     "tick",
+     132.497
+    ]
+   ]
+  },
+  {
+   "name": "chatgpt",
+   "comp": "t",
+   "props": {
+    "seed": 95,
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "openai_hq",
+      "ext": "jpg",
+      "at": 0,
+      "credit": "OpenAI's headquarters, San Francisco \u00b7 Photo: Coolcaesar \u00b7 CC BY 4.0 \u00b7 Wikimedia Commons",
+      "label": "San Francisco, November 2022",
+      "sub": "a research lab puts a chatbot on the internet \u00b7 pictured: OpenAI's headquarters today",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "labAt": [
+       "lab",
+       -0.7
+      ],
+      "subAt": [
+       "lab",
+       0.3
+      ],
+      "out": [
+       "chat",
+       -0.35
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "openai_chatgpt",
+      "w": 1300,
+      "hl": [
+       {
+        "b": [
+         427,
+         34,
+         253,
+         34
+        ],
+        "at": [
+         "chat",
+         0.1
+        ]
+       },
+       {
+        "b": [
+         695,
+         123,
+         515,
+         154
+        ],
+        "at": [
+         "chat",
+         0.4
+        ]
+       }
+      ],
+      "cap": "OpenAI's own announcement",
+      "out": [
+       "same",
+       -0.5
+      ],
+      "at": [
+       "chat",
+       -0.2
+      ]
+     },
+     {
+      "k": "zshot",
+      "src": "top500_dgx",
+      "at": [
+       "same",
+       -0.3
+      ],
+      "w": 1560,
+      "hl": [
+       {
+        "b": [
+         1358,
+         104,
+         190,
+         58
+        ],
+        "at": [
+         "same",
+         0.4
+        ]
+       }
+      ],
+      "crop": 170,
+      "cap": "Six years earlier \u00b7 TOP500 news, 15 August 2016"
+     }
+    ],
+    "flat": true
+   },
+   "start": 135.767,
+   "dur": 12.887,
+   "cues": {
+    "weeks": 0.14,
+    "lab": 2.42,
+    "chat": 4.51,
+    "same": 6.7,
+    "six": 9.84,
+    "L_p5_17": 0.0,
+    "E_p5_17": 5.99,
+    "L_p5_18": 6.59,
+    "E_p5_18": 11.287
+   },
+   "enter": "cut",
+   "lines": [
+    "p5_17",
+    "p5_18"
+   ],
+   "snd": [
+    [
+     "paper",
+     139.777
+    ],
+    [
+     "mark",
+     140.377
+    ],
+    [
+     "mark",
+     140.677
+    ],
+    [
+     "paper",
+     141.867
+    ],
+    [
+     "mark",
+     142.867
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p5_01",
+   "start": 10.15,
+   "dur": 5.978,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_01.wav",
+   "text": "It turns out there's another job that looks like flipping a million burgers. Mining cryptocurrency."
+  },
+  {
+   "id": "p5_02",
+   "start": 16.528,
+   "dur": 4.7,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_02.wav",
+   "text": "As crypto prices climb, miners start buying up Nvidia's gaming cards."
+  },
+  {
+   "id": "p5_03",
+   "start": 21.828,
+   "dur": 7.68,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_03.wav",
+   "text": "By October 2018, the stock is at an all-time high. It's up more than a thousand percent in three years."
+  },
+  {
+   "id": "p5_04",
+   "start": 30.108,
+   "dur": 3.92,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_04.wav",
+   "text": "Then crypto prices fall, and the miners stop buying."
+  },
+  {
+   "id": "p5_05",
+   "start": 34.478,
+   "dur": 9.005,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_05.wav",
+   "text": "On November 15th, 2018, Nvidia tells investors what it expects for the next quarter. It's twenty percent below what Wall Street had pencilled in."
+  },
+  {
+   "id": "p5_06",
+   "start": 44.083,
+   "dur": 4.71,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_06.wav",
+   "text": "Huang's explanation: the crypto hangover lasted longer than we expected."
+  },
+  {
+   "id": "p5_07",
+   "start": 49.243,
+   "dur": 8.28,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_07.wav",
+   "text": "The stock falls as much as nineteen percent in a day. Over that quarter, it's the worst performer in the entire S and P 500."
+  },
+  {
+   "id": "p5_08",
+   "start": 58.223,
+   "dur": 13.255,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_08.wav",
+   "text": "Years later, the Securities and Exchange Commission says Nvidia failed to tell investors how much of its gaming revenue was really coming from miners. Nvidia pays five and a half million dollars, without admitting or denying it."
+  },
+  {
+   "id": "p5_09",
+   "start": 72.178,
+   "dur": 10.204,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_09.wav",
+   "text": "Huang's next move is the biggest of his career. In September 2020, Nvidia agrees to buy the British chip designer Arm, for forty billion dollars."
+  },
+  {
+   "id": "p5_10",
+   "start": 82.982,
+   "dur": 3.21,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_10.wav",
+   "text": "Regulators in Britain and Europe open investigations."
+  },
+  {
+   "id": "p5_11",
+   "start": 86.642,
+   "dur": 6.64,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_11.wav",
+   "text": "In February 2022, Nvidia walks away, and writes off $1.35 billion."
+  },
+  {
+   "id": "p5_12",
+   "start": 93.982,
+   "dur": 6.38,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_12.wav",
+   "text": "And then the floor gives way again. Crypto crashes a second time, and gamers stop buying."
+  },
+  {
+   "id": "p5_13",
+   "start": 100.812,
+   "dur": 10.79,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_13.wav",
+   "text": "In August 2022, Nvidia reports that gaming revenue has dropped by a third in a year, and takes $1.32 billion of charges, mostly for chips it can't sell."
+  },
+  {
+   "id": "p5_14",
+   "start": 112.302,
+   "dur": 7.19,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_14.wav",
+   "text": "In October, the United States blocks it from selling its most advanced AI chips to China. Remember that. It comes back."
+  },
+  {
+   "id": "p5_15",
+   "start": 120.192,
+   "dur": 8.295,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_15.wav",
+   "text": "By the end of 2022, Nvidia is worth $359 billion. It has lost more than half its value from the peak."
+  },
+  {
+   "id": "p5_16",
+   "start": 129.087,
+   "dur": 5.98,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_16.wav",
+   "text": "Thirty years in, it looks like a company that keeps catching waves... and keeps getting dumped by them."
+  },
+  {
+   "id": "p5_17",
+   "start": 135.767,
+   "dur": 5.99,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_17.wav",
+   "text": "But a few weeks earlier, in November, a research lab in San Francisco had put a chatbot on the internet."
+  },
+  {
+   "id": "p5_18",
+   "start": 142.357,
+   "dur": 4.697,
+   "file": "/home/claude/nvidia/tts/ev/vincent/lines/p5_18.wav",
+   "text": "The same lab Huang had hand-delivered a supercomputer to, six years before."
+  }
+ ]
+}

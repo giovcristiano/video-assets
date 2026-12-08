@@ -1,0 +1,986 @@
+{
+ "total": 105.014,
+ "scenes": [
+  {
+   "name": "part13",
+   "comp": "rs_chapter",
+   "props": {
+    "n": 13,
+    "title": "After",
+    "q": "Who owns Red Bull [[now]]?",
+    "photo": "rb_hq",
+    "pos": "50% 50%",
+    "b": 0.42,
+    "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0"
+   },
+   "start": 0.0,
+   "dur": 9.0,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "p9a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zdate",
+      "top": "Dietrich Mateschitz, 1944 to 2022",
+      "text": "22 October 2022",
+      "at": 1.5,
+      "s": 140,
+      "sub": "aged 78",
+      "subAt": [
+       "a",
+       -0.3
+      ],
+      "out": 7.2
+     },
+     {
+      "k": "plines",
+      "src": "rb_cota",
+      "at": 7.65,
+      "lines": [
+       {
+        "text": "Saturday: announced at the United States Grand Prix",
+        "at": [
+         "g",
+         -0.9
+        ],
+        "s": 52
+       },
+       {
+        "text": "Sunday: his team wins the constructors' championship",
+        "at": [
+         "n",
+         -0.4
+        ],
+        "s": 52,
+        "tone": "text"
+       }
+      ],
+      "credit": "Circuit of the Americas, Texas \u00b7 Spheroidite \u00b7 CC0"
+     }
+    ],
+    "seed": 254,
+    "bg": [
+     {
+      "src": "rb_hangar2",
+      "cap": "Hangar-7, Salzburg \u00b7 Morio \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 1.2,
+      "out": 7.05
+     },
+     {
+      "src": "rb_cota",
+      "cap": "Circuit of the Americas, Texas \u00b7 Spheroidite \u00b7 CC0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 6.75,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 9.0,
+   "dur": 13.51,
+   "cues": {
+    "d": 2.0,
+    "a": 5.26,
+    "g": 8.75,
+    "n": 9.95,
+    "c": 12.16,
+    "L_p9_01": 0.32,
+    "E_p9_01": 6.15,
+    "L_p9_02": 6.65,
+    "E_p9_02": 13.11
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_01",
+    "p9_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     10.5
+    ],
+    [
+     "tick",
+     16.85
+    ],
+    [
+     "tick",
+     18.55
+    ]
+   ]
+  },
+  {
+   "name": "p9b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 49,
+      "unit": "%",
+      "at": 0.64,
+      "dur": 0.5,
+      "s": 340,
+      "cap": "of Red Bull passes to his son",
+      "sub": "Mark Mateschitz, aged 30: he gives up his job at the company",
+      "subAt": [
+       "m",
+       0.9
+      ],
+      "out": 6.21
+     },
+     {
+      "k": "zwords",
+      "text": "\"I will concentrate on my role as a [[shareholder]]\"",
+      "by": "Mark Mateschitz, November 2022 (Fortune)",
+      "at": 6.66,
+      "s": 70,
+      "wt": 400,
+      "out": 11.7
+     },
+     {
+      "k": "znum",
+      "to": 615,
+      "pre": "$",
+      "unit": "M",
+      "at": 12.2,
+      "dur": 1.1,
+      "s": 300,
+      "cap": "his dividend the year after",
+      "capAt": [
+       "d",
+       -1.2
+      ],
+      "sub": "\u20ac582 million: Fortune, November 2023",
+      "subAt": [
+       "d",
+       0.5
+      ]
+     }
+    ],
+    "seed": 255,
+    "flat": true,
+    "bg": [
+     {
+      "src": "rb_hq",
+      "cap": "Red Bull headquarters, Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 8.5
+     },
+     {
+      "src": "rb_ring",
+      "cap": "the Red Bull Ring, Austria, from orbit \u00b7 Planet Labs, Inc. \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 8.2,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 22.51,
+   "dur": 16.4,
+   "cues": {
+    "p": 1.34,
+    "m": 3.19,
+    "j": 6.11,
+    "q": 7.66,
+    "d": 13.1,
+    "L_p9_03": 1.1,
+    "E_p9_03": 4.69,
+    "L_p9_04": 5.19,
+    "E_p9_04": 10.07,
+    "L_p9_05": 10.57,
+    "E_p9_05": 15.9
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_03",
+    "p9_04",
+    "p9_05"
+   ],
+   "snd": [
+    [
+     "ui",
+     23.15
+    ],
+    [
+     "tick",
+     23.55
+    ],
+    [
+     "tick",
+     26.6
+    ],
+    [
+     "tick",
+     28.22
+    ],
+    [
+     "roll",
+     34.71,
+     35.81
+    ],
+    [
+     "land",
+     35.81
+    ]
+   ]
+  },
+  {
+   "name": "p9c",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "never sold shares\n[[to the public]]",
+      "at": 1.21,
+      "s": 84,
+      "out": 4.98
+     },
+     {
+      "k": "zwords",
+      "text": "\"It's not a question of money. It's a question of [[fun]].\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 5.43,
+      "s": 74,
+      "wt": 400
+     }
+    ],
+    "seed": 50,
+    "bg": [
+     {
+      "src": "rb_h7in",
+      "cap": "inside Hangar-7, Salzburg \u00b7 Keule1978 \u00b7 CC BY-SA 3.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "b0": 0.86,
+      "dim": 0.91,
+      "out": 4.89
+     },
+     {
+      "src": "rb_flybulls",
+      "cap": "the Flying Bulls in formation \u00b7 Peng Chen \u00b7 CC BY-SA 2.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 4.59,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 38.91,
+   "dur": 9.18,
+   "cues": {
+    "n": 1.81,
+    "m": 6.53,
+    "f": 7.92,
+    "L_p9_06": 1.1,
+    "E_p9_06": 5.17,
+    "L_p9_07": 5.67,
+    "E_p9_07": 8.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_06",
+    "p9_07"
+   ],
+   "snd": []
+  },
+  {
+   "name": "n12a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "\"Can you imagine me in a [[shareholders' meeting]]?\"",
+      "by": "Dietrich Mateschitz, Bloomberg Businessweek, 2011",
+      "at": 1.5,
+      "s": 72,
+      "wt": 400
+     }
+    ],
+    "seed": 131,
+    "bg": {
+     "src": "rb_fuschl",
+     "cap": "Fuschl am See, Austria \u00b7 Dein Freund der Baum \u00b7 CC BY-SA 3.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 48.09,
+   "dur": 4.88,
+   "cues": {
+    "c": 2.4,
+    "L_x12_01": 0.87,
+    "E_x12_01": 4.28
+   },
+   "enter": "cut",
+   "lines": [
+    "x12_01"
+   ],
+   "snd": []
+  },
+  {
+   "name": "p9d",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "cans",
+      "at": 0.53,
+      "n": 14,
+      "each": 1,
+      "a": {
+       "v": 4.2,
+       "s": "4.2",
+       "label": "2010",
+       "at": [
+        "a",
+        -0.9
+       ]
+      },
+      "b": {
+       "v": 13.97,
+       "s": "13.97",
+       "label": "2025: in 178 countries",
+       "at": [
+        "b",
+        -1.3
+       ]
+      },
+      "note": "one can = one billion cans \u00b7 2010: Bloomberg Businessweek \u00b7 2025: Red Bull",
+      "out": 10.81
+     },
+     {
+      "k": "znum",
+      "to": 12.2,
+      "dec": 1,
+      "pre": "\u20ac",
+      "unit": "B",
+      "at": 11.26,
+      "dur": 1.1,
+      "s": 300,
+      "cap": "turnover, 2025",
+      "capAt": [
+       "t",
+       -1.4
+      ],
+      "sub": "\u20ac12.196 billion: Red Bull",
+      "subAt": [
+       "t",
+       0.4
+      ]
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 52.97,
+   "dur": 14.67,
+   "cues": {
+    "a": 1.83,
+    "b": 6.76,
+    "c": 8.47,
+    "t": 12.36,
+    "L_p9_08": -0.0,
+    "E_p9_08": 4.17,
+    "L_p9_09": 4.67,
+    "E_p9_09": 10.72,
+    "L_p9_10": 11.22,
+    "E_p9_10": 14.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_08",
+    "p9_09",
+    "p9_10"
+   ],
+   "snd": [
+    [
+     "roll",
+     53.9,
+     55.1
+    ],
+    [
+     "land",
+     55.1
+    ],
+    [
+     "roll",
+     58.43,
+     60.23
+    ],
+    [
+     "land",
+     60.23
+    ],
+    [
+     "roll",
+     64.23,
+     65.33
+    ],
+    [
+     "land",
+     65.33
+    ]
+   ]
+  },
+  {
+   "name": "n12b",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "drink",
+      "at": 1.5,
+      "title": "Krating Daeng today",
+      "bottle": {
+       "label": "the original",
+       "sub": "Thailand",
+       "at": [
+        "g",
+        -2.0
+       ]
+      },
+      "rows": [
+       {
+        "text": "still sold in its glass bottle",
+        "at": [
+         "g",
+         -1.2
+        ]
+       },
+       {
+        "text": "still without bubbles",
+        "at": [
+         "b",
+         -0.8
+        ]
+       },
+       {
+        "text": "losing ground at home to local rivals",
+        "at": [
+         "l",
+         -0.8
+        ],
+        "tone": "red"
+       }
+      ],
+      "note": "South China Morning Post",
+      "sfx": [
+       [
+        "ui",
+        [
+         "g",
+         -2.0
+        ]
+       ],
+       [
+        "tick",
+        [
+         "b",
+         -0.8
+        ]
+       ],
+       [
+        "tick",
+        [
+         "l",
+         -0.8
+        ]
+       ]
+      ]
+     }
+    ],
+    "seed": 187,
+    "bg": {
+     "src": "rb_chao",
+     "cap": "the Chao Phraya river, Bangkok \u00b7 Diego Delso \u00b7 CC BY-SA 3.0",
+     "b": 0.2,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 1.2
+    }
+   },
+   "start": 67.64,
+   "dur": 9.588,
+   "cues": {
+    "g": 3.7,
+    "b": 5.1,
+    "l": 7.07,
+    "L_x12_02": 0.97,
+    "E_x12_02": 9.088
+   },
+   "enter": "cut",
+   "lines": [
+    "x12_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     69.34
+    ],
+    [
+     "tick",
+     71.94
+    ],
+    [
+     "tick",
+     73.91
+    ]
+   ]
+  },
+  {
+   "name": "m12a",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "znum",
+      "to": 43,
+      "unit": "%",
+      "at": 4.21,
+      "dur": 1.0,
+      "s": 300,
+      "cap": "of America's energy drink market, in one report",
+      "capAt": [
+       "p",
+       -1.2
+      ],
+      "sub": "South China Morning Post",
+      "subAt": [
+       "p",
+       0.6
+      ]
+     }
+    ],
+    "seed": 162,
+    "bg": {
+     "src": "rb_calif",
+     "cap": "Venice Beach, California \u00b7 Domenico Convertini \u00b7 CC BY-SA 2.0",
+     "b": 0.15,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5,
+     "b0": 0.86,
+     "dim": 3.91
+    }
+   },
+   "start": 77.228,
+   "dur": 8.244,
+   "cues": {
+    "a": 0.17,
+    "p": 5.01,
+    "L_y12_1": 0.0,
+    "E_y12_1": 7.744
+   },
+   "enter": "cut",
+   "lines": [
+    "y12_1"
+   ],
+   "snd": [
+    [
+     "roll",
+     81.438,
+     82.438
+    ],
+    [
+     "land",
+     82.438
+    ]
+   ]
+  },
+  {
+   "name": "p9e",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "pipe",
+      "nodes": [
+       {
+        "id": "t",
+        "label": "a tonic for labourers",
+        "sub": "Thailand, 1970s",
+        "x": 430,
+        "y": 540,
+        "at": [
+         "t",
+         -0.8
+        ],
+        "w": 460
+       },
+       {
+        "id": "r",
+        "label": "Red Bull",
+        "sub": "Austria, 1987",
+        "x": 1380,
+        "y": 540,
+        "at": [
+         "c",
+         -1.0
+        ],
+        "tone": "blue",
+        "w": 400
+       }
+      ],
+      "links": [
+       {
+        "a": "t",
+        "b": "r",
+        "at": [
+         "c",
+         -0.6
+        ],
+        "tone": "blue"
+       }
+      ],
+      "out": 3.16,
+      "at": 0.0
+     },
+     {
+      "k": "plines",
+      "src": "rb_cans",
+      "at": 3.61,
+      "lines": [
+       {
+        "text": "the can",
+        "at": [
+         "c",
+         -0.1
+        ],
+        "s": 66
+       },
+       {
+        "text": "the price",
+        "at": [
+         "p",
+         -0.3
+        ],
+        "s": 66
+       },
+       {
+        "text": "the teams",
+        "at": [
+         "m",
+         -0.3
+        ],
+        "s": 66
+       },
+       {
+        "text": "the jump",
+        "at": [
+         "j",
+         -0.3
+        ],
+        "s": 66
+       }
+      ],
+      "credit": "Red Bull cans \u00b7 Oto Zapletal \u00b7 CC BY-SA 4.0",
+      "over": "added later, by a man who used to sell toothpaste"
+     }
+    ],
+    "seed": 256,
+    "bg": [
+     {
+      "src": "rb_bkkst",
+      "cap": "traffic in Bangkok \u00b7 kallerna \u00b7 CC BY-SA 4.0",
+      "b": 0.26,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.5,
+      "out": 5.56
+     },
+     {
+      "src": "rb_rb18",
+      "cap": "the Red Bull RB18, 2022 \u00b7 Calreyn88 \u00b7 CC BY-SA 4.0",
+      "b": 0.25,
+      "zoom": [
+       1.08,
+       1.02
+      ],
+      "at": 5.26,
+      "fade": 0.8
+     }
+    ]
+   },
+   "start": 85.472,
+   "dur": 10.53,
+   "cues": {
+    "t": 0.95,
+    "c": 3.71,
+    "p": 4.46,
+    "m": 5.25,
+    "j": 6.15,
+    "s": 9.26,
+    "L_p9_11": 0.0,
+    "E_p9_11": 3.05,
+    "L_p9_12": 3.55,
+    "E_p9_12": 10.13
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_11",
+    "p9_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     85.622
+    ],
+    [
+     "ui",
+     88.182
+    ],
+    [
+     "whoosh1",
+     88.582
+    ],
+    [
+     "tick",
+     89.082
+    ],
+    [
+     "tick",
+     89.632
+    ],
+    [
+     "tick",
+     90.422
+    ],
+    [
+     "tick",
+     91.322
+    ]
+   ]
+  },
+  {
+   "name": "p9f",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zwords",
+      "text": "he never claimed that\n[[taste]] was the point",
+      "at": 0.75,
+      "s": 84,
+      "out": 3.5
+     },
+     {
+      "k": "zwords",
+      "text": "he made sure you had\n[[heard of it]]",
+      "at": 3.95,
+      "s": 100
+     }
+    ],
+    "seed": 53,
+    "flat": true,
+    "bg": {
+     "src": "rb_vetcar10",
+     "cap": "the Red Bull RB6, Korean Grand Prix, 2010 \u00b7 LG Electronics \u00b7 CC BY 2.0",
+     "b": 0.26,
+     "zoom": [
+      1.03,
+      1.1
+     ],
+     "fade": 0.5
+    }
+   },
+   "start": 96.002,
+   "dur": 7.062,
+   "cues": {
+    "t": 2.05,
+    "h": 4.95,
+    "L_p9_13": 1.1,
+    "E_p9_13": 3.3,
+    "L_p9_14": 4.0,
+    "E_p9_14": 5.662
+   },
+   "enter": "cut",
+   "lines": [
+    "p9_13",
+    "p9_14"
+   ],
+   "snd": []
+  },
+  {
+   "name": "end",
+   "comp": "rs_black",
+   "props": {},
+   "start": 103.064,
+   "dur": 1.65,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  }
+ ],
+ "lines": [
+  {
+   "id": "p9_01",
+   "start": 9.32,
+   "dur": 5.83,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_01.wav",
+   "text": "Dietrich Mateschitz died on the 22nd of October, 2022. He was 78."
+  },
+  {
+   "id": "p9_02",
+   "start": 15.65,
+   "dur": 6.46,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_02.wav",
+   "text": "The news was announced at the United States Grand Prix. The next day, his team won the constructors' championship."
+  },
+  {
+   "id": "p9_03",
+   "start": 23.61,
+   "dur": 3.59,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_03.wav",
+   "text": "His 49% passed to his son, Mark, who was 30."
+  },
+  {
+   "id": "p9_04",
+   "start": 27.7,
+   "dur": 4.88,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_04.wav",
+   "text": "Mark gave up his job at the company. \"I will concentrate on my role as a shareholder.\""
+  },
+  {
+   "id": "p9_05",
+   "start": 33.08,
+   "dur": 5.33,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_05.wav",
+   "text": "The year after, that role paid him a dividend of $615 million."
+  },
+  {
+   "id": "p9_06",
+   "start": 40.01,
+   "dur": 4.07,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_06.wav",
+   "text": "His father had never sold shares to the public, and he had explained why."
+  },
+  {
+   "id": "p9_07",
+   "start": 44.58,
+   "dur": 2.81,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_07.wav",
+   "text": "\"It's not a question of money. It's a question of fun.\""
+  },
+  {
+   "id": "x12_01",
+   "start": 48.96,
+   "dur": 3.41,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x12_01.wav",
+   "text": "And he had added: \"Can you imagine me in a shareholders' meeting?\""
+  },
+  {
+   "id": "p9_08",
+   "start": 52.97,
+   "dur": 4.17,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_08.wav",
+   "text": "In 2010, Red Bull sold 4.2 billion cans."
+  },
+  {
+   "id": "p9_09",
+   "start": 57.64,
+   "dur": 6.05,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_09.wav",
+   "text": "In 2025, it sold nearly 14 billion, in 178 countries."
+  },
+  {
+   "id": "p9_10",
+   "start": 64.19,
+   "dur": 2.85,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_10.wav",
+   "text": "Its turnover passed 12 billion euros."
+  },
+  {
+   "id": "x12_02",
+   "start": 68.61,
+   "dur": 8.118,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/x12_02.wav",
+   "text": "In Thailand, the original is still sold in its glass bottle, without bubbles. At home, it has been losing ground to local rivals."
+  },
+  {
+   "id": "y12_1",
+   "start": 77.228,
+   "dur": 7.744,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/y12_1.wav",
+   "text": "In America, it is a different story. A few years ago, one report gave Red Bull 43 percent of the energy drink market."
+  },
+  {
+   "id": "p9_11",
+   "start": 85.472,
+   "dur": 3.05,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_11.wav",
+   "text": "The drink began as a tonic for labourers in Thailand."
+  },
+  {
+   "id": "p9_12",
+   "start": 89.022,
+   "dur": 6.58,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_12.wav",
+   "text": "The can, the price, the teams and the jump were all added later, by a man who used to sell toothpaste."
+  },
+  {
+   "id": "p9_13",
+   "start": 97.102,
+   "dur": 2.2,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_13.wav",
+   "text": "He never claimed that taste was the point."
+  },
+  {
+   "id": "p9_14",
+   "start": 100.002,
+   "dur": 1.662,
+   "file": "/home/claude/redbull/tts/ev/vincent/lines/p9_14.wav",
+   "text": "He made sure you had heard of it."
+  }
+ ],
+ "t0": 1813.903
+}

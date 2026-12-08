@@ -1,0 +1,1256 @@
+{
+ "total": 117.635,
+ "scenes": [
+  {
+   "name": "part3",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 3,
+    "title": "Number One",
+    "q": "What happened in January 2014?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "move3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_night1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Late 2013",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "sub1",
+      "at": [
+       "mv",
+       -0.4
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 4.79,
+   "cues": {
+    "mv": 2.82,
+    "L_p3_01": 0.4,
+    "E_p3_01": 4.04
+   },
+   "enter": "fade",
+   "lines": [
+    "p3_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ],
+    [
+     "paper",
+     9.62
+    ]
+   ]
+  },
+  {
+   "name": "dist",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "noScore": true,
+      "fill": false,
+      "head": "The climb",
+      "sub": "Traced by the analytics firm Distimo",
+      "subAt": [
+       "d",
+       0
+      ],
+      "hy": 90,
+      "pipes": [
+       {
+        "at": [
+         "n16",
+         2.6
+        ],
+        "g": 0.7,
+        "label": "16 November 2013",
+        "sub": "A US chart for family games"
+       },
+       {
+        "at": [
+         "d13",
+         3.0
+        ],
+        "g": 0.4,
+        "label": "13 December 2013",
+        "sub": "US top free iPhone apps"
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_train",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "d",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 12.19,
+   "dur": 15.47,
+   "cues": {
+    "d": 0.98,
+    "n16": 2.87,
+    "fam": 7.17,
+    "d13": 8.68,
+    "main": 10.66,
+    "L_p3_02": -0.0,
+    "E_p3_02": 8.25,
+    "L_p3_03": 8.65,
+    "E_p3_03": 13.82
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_02",
+    "p3_03"
+   ],
+   "snd": [
+    [
+     "pop",
+     17.66
+    ],
+    [
+     "pop",
+     23.87
+    ],
+    [
+     "paper",
+     12.19
+    ]
+   ]
+  },
+  {
+   "name": "one",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "chart": true,
+      "from": 30,
+      "to": 1,
+      "climbAt": 0.2,
+      "dur": 2.5,
+      "bar": "Top Charts",
+      "tabs": [
+       "Paid",
+       "Free",
+       "Top Grossing"
+      ],
+      "head": "17 January 2014",
+      "lines": [
+       {
+        "text": "Top free iPhone app\nin the United States",
+        "at": [
+         "n",
+         0.4
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 35,
+    "flat": true
+   },
+   "start": 27.66,
+   "dur": 5.5,
+   "cues": {
+    "n": 3.39,
+    "L_p3_04": -0.0,
+    "E_p3_04": 4.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     27.66
+    ],
+    [
+     "ticks",
+     27.86,
+     8,
+     0.3125
+    ],
+    [
+     "land",
+     30.36
+    ]
+   ]
+  },
+  {
+   "name": "china",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_medals",
+      "list": true,
+      "title": "TOP OF THE FREE CHART",
+      "titleS": 60,
+      "items": [
+       {
+        "m": "gold",
+        "label": "United States",
+        "val": "#1",
+        "at": 0.3
+       },
+       {
+        "m": "gold",
+        "label": "China",
+        "val": "#1",
+        "at": [
+         "cn",
+         -0.1
+        ]
+       },
+       {
+        "m": "gold",
+        "label": "United Kingdom",
+        "sub": "Touted as \"the new Angry Birds\"",
+        "val": "#1",
+        "at": [
+         "uk",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 36,
+    "flat": true
+   },
+   "start": 33.16,
+   "dur": 7.08,
+   "cues": {
+    "cn": 1.17,
+    "uk": 3.16,
+    "new": 4.66,
+    "L_p3_05": -0.0,
+    "E_p3_05": 6.23
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_05"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     33.26
+    ],
+    [
+     "coin",
+     33.46
+    ],
+    [
+     "coin",
+     34.23
+    ],
+    [
+     "coin",
+     36.22
+    ]
+   ]
+  },
+  {
+   "name": "pew",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "pewd",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "pos": "80% 25%",
+      "label": "PewDiePie",
+      "labAt": 0.35,
+      "sub": "The surge is often linked to one of his videos \u00b7 pictured in 2015"
+     }
+    ],
+    "seed": 37,
+    "flat": true
+   },
+   "start": 40.24,
+   "dur": 4.51,
+   "cues": {
+    "p": 2.64,
+    "L_p3_06": 0.0,
+    "E_p3_06": 3.76
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_06"
+   ],
+   "snd": [
+    [
+     "paper",
+     40.24
+    ]
+   ]
+  },
+  {
+   "name": "luck",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "ASKED HOW IT HAPPENED",
+      "lines": [
+       {
+        "text": "No promotion at all.",
+        "at": [
+         "no",
+         -0.1
+        ],
+        "dur": 1.0
+       },
+       {
+        "text": "Possibly \"luck\".",
+        "at": [
+         "luck",
+         -0.2
+        ],
+        "dur": 0.9
+       }
+      ],
+      "mood": "day",
+      "pw": 1100,
+      "s": 70,
+      "at": [
+       "no",
+       -0.6
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "wom2",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "no",
+       -0.7
+      ]
+     }
+    ],
+    "seed": 38,
+    "flat": true
+   },
+   "start": 44.75,
+   "dur": 7.28,
+   "cues": {
+    "no": 1.2,
+    "luck": 5.05,
+    "L_p3_07": 0.0,
+    "E_p3_07": 6.43
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     45.35
+    ],
+    [
+     "type",
+     45.85,
+     1.0,
+     14
+    ],
+    [
+     "type",
+     49.6,
+     0.9,
+     14
+    ],
+    [
+     "paper",
+     44.75
+    ]
+   ]
+  },
+  {
+   "name": "brutal",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_run",
+      "s0": 3,
+      "count": "all",
+      "fill": false,
+      "pipes": [
+       {
+        "at": 0.9,
+        "g": 0.5
+       },
+       {
+        "at": 2.6,
+        "g": 0.3
+       },
+       {
+        "at": [
+         "five",
+         0.5
+        ],
+        "g": 1.0,
+        "hit": true
+       }
+      ],
+      "over": {
+       "title": "GAME OVER",
+       "medal": "none",
+       "rows": [
+        {
+         "label": "SCORE",
+         "v": "5"
+        },
+        {
+         "label": "TIME SPENT",
+         "v": "30 MIN",
+         "s": 50
+        }
+       ],
+       "note": "One player, by his own account"
+      }
+     }
+    ],
+    "seed": 39,
+    "flat": true
+   },
+   "start": 52.03,
+   "dur": 7.62,
+   "cues": {
+    "br": 0.89,
+    "half": 3.04,
+    "five": 4.21,
+    "L_p3_08": 0.0,
+    "E_p3_08": 5.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_08"
+   ],
+   "snd": [
+    [
+     "pop",
+     52.93
+    ],
+    [
+     "pop",
+     54.63
+    ],
+    [
+     "thud",
+     56.41
+    ],
+    [
+     "sub",
+     56.99
+    ],
+    [
+     "whoosh1",
+     54.23
+    ]
+   ]
+  },
+  {
+   "name": "ign",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "head": "The critics",
+      "bars": [
+       {
+        "label": "IGN",
+        "v": 0.54,
+        "val": "5.4",
+        "sub": "out of 10",
+        "at": [
+         "n",
+         -0.4
+        ]
+       },
+       {
+        "label": "A perfect score",
+        "v": 1.0,
+        "val": "10",
+        "at": 0.2,
+        "dead": true
+       }
+      ],
+      "span": 520,
+      "sub": "\"as addictive as it was shallow\"",
+      "subAt": [
+       "sh",
+       -0.2
+      ],
+      "maxH": 470
+     }
+    ],
+    "seed": 40,
+    "flat": true
+   },
+   "start": 59.65,
+   "dur": 8.34,
+   "cues": {
+    "n": 2.85,
+    "sh": 5.48,
+    "L_p3_09": 0.0,
+    "E_p3_09": 7.59
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_09"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     62.1
+    ],
+    [
+     "pop",
+     62.7
+    ],
+    [
+     "whoosh1",
+     59.85
+    ],
+    [
+     "pop",
+     60.45
+    ]
+   ]
+  },
+  {
+   "name": "huff",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "THE HUFFINGTON POST",
+      "lines": [
+       {
+        "text": "\"insanely irritating, difficult and frustrating\"",
+        "at": [
+         "i",
+         -0.2
+        ],
+        "dur": 2.4
+       }
+      ],
+      "mood": "day"
+     }
+    ],
+    "seed": 41,
+    "flat": true
+   },
+   "start": 67.99,
+   "dur": 5.48,
+   "cues": {
+    "i": 1.42,
+    "L_p3_10": 0.0,
+    "E_p3_10": 4.73
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     67.99
+    ],
+    [
+     "type",
+     69.21,
+     2.4,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "meta",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_bars",
+      "head": "Metacritic",
+      "bars": [
+       {
+        "label": "Average review",
+        "v": 0.52,
+        "val": "52",
+        "sub": "out of 100",
+        "at": [
+         "n",
+         -0.4
+        ]
+       },
+       {
+        "label": "The top mark",
+        "v": 1.0,
+        "val": "100",
+        "at": 0.2,
+        "dead": true
+       }
+      ],
+      "span": 520,
+      "maxH": 470
+     },
+     {
+      "k": "zphoto",
+      "src": "com2",
+      "at": [
+       "none",
+       -0.2
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 42,
+    "flat": true
+   },
+   "start": 73.47,
+   "dur": 6.945,
+   "cues": {
+    "n": 2.08,
+    "none": 4.49,
+    "L_p3_10b": 0.0,
+    "E_p3_10b": 3.77,
+    "L_p3_10c": 4.17,
+    "E_p3_10c": 6.195
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_10b",
+    "p3_10c"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     75.15
+    ],
+    [
+     "pop",
+     75.75
+    ],
+    [
+     "whoosh1",
+     73.67
+    ],
+    [
+     "pop",
+     74.27
+    ],
+    [
+     "paper",
+     77.56
+    ]
+   ]
+  },
+  {
+   "name": "android",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "cap_gplay",
+      "at": 0,
+      "zoom": [
+       1.0,
+       1.05
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "nx5",
+      "at": [
+       "gp",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "30 January 2014",
+      "labAt": [
+       "gp",
+       0.15
+      ],
+      "sub": "On Android, through Google Play"
+     },
+     {
+      "k": "zphoto",
+      "src": "s4",
+      "at": [
+       "acc",
+       -0.3
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "The Android version",
+      "labAt": [
+       "acc",
+       0.05
+      ],
+      "sub": "Slightly easier, according to its creator"
+     }
+    ],
+    "seed": 43,
+    "flat": true
+   },
+   "start": 80.415,
+   "dur": 9.2,
+   "cues": {
+    "acc": 5.155,
+    "gp": 3.5,
+    "L_p3_11": 0.0,
+    "E_p3_11": 4.685,
+    "L_p3_11b": 5.085,
+    "E_p3_11b": 8.45
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_11",
+    "p3_11b"
+   ],
+   "snd": [
+    [
+     "paper",
+     80.415
+    ],
+    [
+     "paper",
+     83.515
+    ],
+    [
+     "paper",
+     85.07
+    ]
+   ]
+  },
+  {
+   "name": "most",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "JANUARY 2014",
+      "medal": "gold",
+      "medalAt": [
+       "most",
+       0
+      ],
+      "rows": [
+       {
+        "label": "ON THE APP STORE",
+        "v": "MOST\nDOWNLOADED\nAPP",
+        "s": 44,
+        "at": [
+         "most",
+         -0.2
+        ]
+       }
+      ],
+      "ph": 420,
+      "at": [
+       "most",
+       -0.7
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "apl1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "most",
+       -0.8
+      ]
+     }
+    ],
+    "seed": 44,
+    "flat": true
+   },
+   "start": 89.615,
+   "dur": 4.51,
+   "cues": {
+    "most": 1.54,
+    "L_p3_12": 0.0,
+    "E_p3_12": 3.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_12"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     90.655
+    ],
+    [
+     "tick",
+     90.955
+    ],
+    [
+     "shimmer",
+     91.155
+    ],
+    [
+     "paper",
+     89.615
+    ]
+   ]
+  },
+  {
+   "name": "verge",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "ad": true,
+      "over": "What the advertisements brought in",
+      "score": {
+       "from": 0,
+       "to": 50000,
+       "pre": "$",
+       "at": [
+        "n",
+        0.1
+       ],
+       "dur": 1.2
+      },
+      "at": [
+       "n",
+       0.1
+      ],
+      "s": 200,
+      "label": "A DAY",
+      "labelAt": [
+       "day",
+       -0.1
+      ],
+      "sub": "As he told The Verge",
+      "subAt": [
+       "day",
+       0.5
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "play1",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Early February 2014",
+      "labAt": 0.35,
+      "out": [
+       "n",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 45,
+    "flat": true
+   },
+   "start": 94.125,
+   "dur": 7.57,
+   "cues": {
+    "told": 1.48,
+    "n": 4.31,
+    "day": 6.09,
+    "L_p3_13": 0.0,
+    "E_p3_13": 6.72
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_13"
+   ],
+   "snd": [
+    [
+     "roll",
+     98.535,
+     99.735
+    ],
+    [
+     "land",
+     99.735
+    ],
+    [
+     "paper",
+     94.125
+    ]
+   ]
+  },
+  {
+   "name": "fifty",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "over": "More than",
+      "score": {
+       "from": 0,
+       "to": 50,
+       "unit": " MILLION",
+       "at": [
+        "n",
+        -0.1
+       ],
+       "dur": 1.4
+      },
+      "at": [
+       "n",
+       -0.1
+      ],
+      "s": 170,
+      "label": "DOWNLOADS",
+      "labelAt": [
+       "n",
+       0.6
+      ]
+     }
+    ],
+    "seed": 46,
+    "flat": true
+   },
+   "start": 101.695,
+   "dur": 4.72,
+   "cues": {
+    "n": 1.7,
+    "L_p3_14": 0.0,
+    "E_p3_14": 3.87
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_14"
+   ],
+   "snd": [
+    [
+     "roll",
+     103.295,
+     104.695
+    ],
+    [
+     "land",
+     104.695
+    ]
+   ]
+  },
+  {
+   "name": "others",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_medals",
+      "list": true,
+      "title": "HIS OTHER GAMES",
+      "titleS": 60,
+      "items": [
+       {
+        "m": "silver",
+        "label": "Super Ball Juggling",
+        "sub": "On the App Store",
+        "val": "6TH",
+        "at": [
+         "a",
+         -0.1
+        ]
+       },
+       {
+        "m": "bronze",
+        "label": "Shuriken Block",
+        "sub": "On the App Store",
+        "val": "18TH",
+        "at": [
+         "b",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 47,
+    "flat": true
+   },
+   "start": 106.415,
+   "dur": 7.32,
+   "cues": {
+    "a": 1.67,
+    "b": 4.64,
+    "L_p3_15": 0.0,
+    "E_p3_15": 6.37
+   },
+   "enter": "cut",
+   "lines": [
+    "p3_15"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     106.515
+    ],
+    [
+     "coin",
+     107.985
+    ],
+    [
+     "coin",
+     110.955
+    ]
+   ]
+  },
+  {
+   "name": "end3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "ip5s3",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 123,
+    "flat": true
+   },
+   "start": 113.735,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     113.735
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p3_01",
+   "start": 7.8,
+   "dur": 3.64,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_01.wav",
+   "text": "Then, late in 2013, it started to move."
+  },
+  {
+   "id": "p3_02",
+   "start": 12.19,
+   "dur": 8.25,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_02.wav",
+   "text": "The analytics firm Distimo traced the climb. On the 16th of November, it showed up on a small American chart, the one for family games."
+  },
+  {
+   "id": "p3_03",
+   "start": 20.84,
+   "dur": 5.17,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_03.wav",
+   "text": "On the 13th of December, it entered the main chart of free iPhone apps in the United States."
+  },
+  {
+   "id": "p3_04",
+   "start": 27.66,
+   "dur": 4.35,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_04.wav",
+   "text": "And on the 17th of January 2014, it was number one."
+  },
+  {
+   "id": "p3_05",
+   "start": 33.16,
+   "dur": 6.23,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_05.wav",
+   "text": "It topped the free chart in China too, and later that month in Britain, where it was touted as the new Angry Birds."
+  },
+  {
+   "id": "p3_06",
+   "start": 40.24,
+   "dur": 3.76,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_06.wav",
+   "text": "The surge is often linked to a video by the YouTuber PewDiePie."
+  },
+  {
+   "id": "p3_07",
+   "start": 44.75,
+   "dur": 6.43,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_07.wav",
+   "text": "Nguyen said he had used no promotion at all. Asked to explain the rise, he said it was possibly luck."
+  },
+  {
+   "id": "p3_08",
+   "start": 52.03,
+   "dur": 5.37,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_08.wav",
+   "text": "The game was brutal. One player said it took him half an hour to reach a score of 5."
+  },
+  {
+   "id": "p3_09",
+   "start": 59.65,
+   "dur": 7.59,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_09.wav",
+   "text": "Critics were not kind. IGN gave it 5.4 out of 10, and said it was as addictive as it was shallow."
+  },
+  {
+   "id": "p3_10",
+   "start": 67.99,
+   "dur": 4.73,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_10.wav",
+   "text": "The Huffington Post called it \"insanely irritating, difficult and frustrating\"."
+  },
+  {
+   "id": "p3_10b",
+   "start": 73.47,
+   "dur": 3.77,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_10b.wav",
+   "text": "On Metacritic, the reviews averaged 52 out of 100."
+  },
+  {
+   "id": "p3_10c",
+   "start": 77.64,
+   "dur": 2.025,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_10c.wav",
+   "text": "None of it slowed the game down."
+  },
+  {
+   "id": "p3_11",
+   "start": 80.415,
+   "dur": 4.685,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_11.wav",
+   "text": "On the 30th of January, it arrived on Android phones, through Google Play."
+  },
+  {
+   "id": "p3_11b",
+   "start": 85.5,
+   "dur": 3.365,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_11b.wav",
+   "text": "According to its creator, the Android version was slightly easier."
+  },
+  {
+   "id": "p3_12",
+   "start": 89.615,
+   "dur": 3.66,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_12.wav",
+   "text": "It ended January as the most downloaded app on the App Store."
+  },
+  {
+   "id": "p3_13",
+   "start": 94.125,
+   "dur": 6.72,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_13.wav",
+   "text": "In early February, Nguyen told The Verge what the advertisements were bringing in. Around 50,000 dollars a day."
+  },
+  {
+   "id": "p3_14",
+   "start": 101.695,
+   "dur": 3.87,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_14.wav",
+   "text": "By then it had been downloaded more than 50 million times."
+  },
+  {
+   "id": "p3_15",
+   "start": 106.415,
+   "dur": 6.37,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p3_15.wav",
+   "text": "His other games rose with it. Super Ball Juggling reached 6th on the App Store, and Shuriken Block 18th."
+  }
+ ],
+ "t0": 234.335
+}

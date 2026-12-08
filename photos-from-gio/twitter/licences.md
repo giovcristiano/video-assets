@@ -1,0 +1,56 @@
+# Twitter to X film: photographs Gio sent (26 Nov 2026, 10:18), matched by the order of the list sent to him and by what is written in each picture.
+Licences read on Wikimedia Commons (API extmetadata) through Gio's Chrome. `tw_musk` and `tw_taylor` are the files already cleared for the OpenAI film.
+
+- `tw_sign` (1618, 906): the sign on Twitter's headquarters, San Francisco. Runner1928 · CC BY-SA 4.0. Commons file: "Twitter headquarters and sign from street.JPG"
+- `tw_hq` (1618, 906): Twitter's headquarters, Market Street, San Francisco. Tobias Kleinlercher · CC BY-SA 3.0. Commons file: "Twitter headquarters in San Francisco (TK2).JPG"
+- `tw_hq_bare` (1618, 906): the same building with the sign blank. 9yz · CC BY-SA 4.0. Commons file: "X (Twitter) Headquarters, San Francisco - Debadged.jpg"
+- `tw_musk2` (1488, 1774): Elon Musk in Brazil, May 2022. Ministério das Comunicações · CC BY 2.0. Commons file: "Elon Musk Brazil 2022.png"
+- `tw_agrawal` (976, 1332): Parag Agrawal in 2005. icpcnews, Clark Baker · CC BY 2.0. Commons file: "Parag Agrawal in 2005.jpg"
+- `tw_mccormick` (1356, 1778): Chancellor Kathaleen McCormick, 2019. Eric Crossan · CC BY-SA 4.0. Commons file: "Delaware Chancery Court Chancellor Kathaleen McCormick.jpg"
+- `tw_court` (1514, 1008): Leonard L. Williams Justice Center, Wilmington, Delaware. Farragutful · CC BY-SA 4.0. Commons file: "Leonard L. Williams Justice Center.jpg"
+- `tw_yaccarino` (1372, 1616): Linda Yaccarino, New York, February 2024. UK Home Office · CC BY 2.0. Commons file: "Linda Yaccarino, CEO of X in New York City on February 27, 2024 (cropped).jpg"
+
+- `tw_sf` (1920, 224): San Francisco. Tuxyso · CC BY-SA 3.0. Commons file: "San Francisco Panorama from Twin Peaks 2013.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_spacex` (1920, 1280): SpaceX's Starship site, Texas. Jared Krahn · CC BY-SA 4.0. Commons file: "Starship SN9 Launch Pad and Build Site.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_falcon` (1920, 1292): a SpaceX Falcon 9 booster. SpaceX · CC0. Commons file: "Falcon 9 first stage at LZ-1(two).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_gm` (1920, 1334): General Motors headquarters, Detroit. Crisco 1492 · public domain. Commons file: "Renaissance Center, Detroit, Michigan from S 2014-12-07.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_macys` (1920, 1080): Macy's, Herald Square, New York. Arild Vågen · CC BY-SA 4.0. Commons file: "Macy's Herald Square August 2017 03.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_apple` (1920, 1282): Apple Park, Cupertino. Daniel L. Lu · CC BY-SA 4.0. Commons file: "Aerial view of Apple Park dllu.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_disney` (1920, 1341): Walt Disney Studios, Burbank. Coolcaesar · CC BY-SA 4.0. Commons file: "Walt Disney Studios Alameda Entrance.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_wallst` (1920, 1440): the New York Stock Exchange. Carlos Delgado · CC BY-SA 3.0. Commons file: "Wall Street - New York Stock Exchange.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_wilmington` (1920, 1152): Wilmington, Delaware. Quintin Soloviev · CC BY 4.0. Commons file: "Wilmington, Delaware skyline.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_dc` (1920, 1273): the federal courthouse, Washington, D.C.. Toohool · CC BY-SA 4.0. Commons file: "E. Barrett Prettyman Courthouse from NGA East Building.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_nyc` (1920, 531): Manhattan. Dmitry Avdeev · CC BY-SA 3.0. Commons file: "Manhattan from Weehawken, NJ.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_dcenter` (1920, 1281): a data centre (not xAI's). PiDatacenters · CC BY-SA 4.0. Commons file: "Racks Amravati Data Center.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_chipotle` (1920, 1280): a Chipotle restaurant. Michael Rivera · CC BY-SA 4.0. Commons file: "Chipotle, Valdosta.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_tesla` (1920, 1552): new Teslas at the factory. Steve Jurvetson · CC BY 2.0. Commons file: "New Teslas at the factory.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_sec` (1920, 1584): the SEC's headquarters, Washington, D.C.. David (dbking) · CC BY 2.0. Commons file: "Facade of the U.S. Securities and Exchange Commission headquarters, Washington, D.C.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+
+- `tw_cafe` (1920, 1440): the café inside Twitter's headquarters. Runner1928 · CC0. Commons file: "Coffee and café in Twitter headquarters.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_giga` (1920, 1080): Tesla's Gigafactory Texas, 2022. Larry D. Moore · CC BY 4.0. Commons file: "Gigafactory Texas Building 1 June 2022.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_market` (1920, 1203): Market Street, San Francisco. Dllu · CC BY-SA 4.0. Commons file: "Crosswalk of Market at Third, San Francisco.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_sfsky` (1920, 800): San Francisco from Twin Peaks. King of Hearts · CC BY-SA 3.0. Commons file: "San Francisco from Twin Peaks September 2013 panorama 5 edit.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_sink` (1920, 1280): a sink (not the one he carried). Basile Morin · CC BY-SA 4.0. Commons file: "Washbasins of the restrooms in Crowne Plaza Vientiane.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_phone` (1920, 1280): Twitter on a phone. Stock Catalog · CC BY 2.0. Commons file: "Twitter (41494071470).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_cubicle` (1500, 900): empty office cubicles (not Twitter's). AlainV · public domain. Commons file: "CleancubicleSouth20050109.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_server` (1920, 1280): server racks (not X's). NOIRLab, NSF, AURA, T. Slovinský · CC BY 4.0. Commons file: "NOIRLab HQ Server Racks (6V6A0395-CC).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_frem` (1920, 1277): the Tesla factory, Fremont. Maurizio Pesce · CC BY 2.0. Commons file: "Tesla Factory, Fremont (CA, USA) (8763130149).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_30rock` (1920, 1536): 30 Rockefeller Plaza, New York. D. Benjamin Miller · CC0. Commons file: "30 Rockefeller Plaza viewed from 5th Avenue, August 29, 2024.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_lincoln` (1920, 1280): Jazz at Lincoln Center, New York. NevinThompson · CC BY-SA 4.0. Commons file: "Jazz at Lincoln Center at night.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_starship` (1920, 1280): SpaceX's Starbase launch site, Texas. Lars Plougmann · CC BY-SA 2.0. Commons file: "SpaceX Starbase launch facility (51438071556).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_fh` (1920, 1282): a Falcon Heavy on the pad. Daniel Oberhaus · CC BY-SA 4.0. Commons file: "Falcon Heavy on the Launch Pad.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_hawthorne` (1920, 1280): SpaceX's headquarters, Hawthorne. SpaceX · CC0. Commons file: "SpaceX Headquarters, Hawthorne, CA.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_gg` (1920, 1080): the Golden Gate Bridge. Frank Schulenburg · CC BY-SA 4.0. Commons file: "Golden Gate Bridge as seen from Marshall’s Beach, March 2018.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_civic` (1920, 542): San Francisco City Hall and Civic Center. Dllu · CC BY-SA 4.0. Commons file: "San Francisco City Hall as seen from 100 Van Ness at dusk (wide).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_tsq2` (1920, 1280): Times Square at night. Suicasmo · CC BY-SA 4.0. Commons file: "Times Square at night 20170313.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_appst` (1920, 1275): the Apple store on Fifth Avenue. Jorge Láscar · CC BY 2.0. Commons file: "Apple Store - Fifth Avenue (7181848534).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_rodney` (1920, 1396): Rodney Square, Wilmington, Delaware. Tim Kiser · CC BY-SA 2.5. Commons file: "Wilmington Rodney Square.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_gavel` (1920, 1280): a gavel. Joe Gratz · CC0. Commons file: "Courtroom One Gavel - Flickr - Joe Gratz.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_models` (1920, 1278): a Tesla Model S. Alexander-93 · CC BY-SA 4.0. Commons file: "Tesla Model S Plaid Autofrühling Ulm IMG 9321.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_memphis` (1920, 960): Memphis, Tennessee. Quintin Soloviev · CC BY 4.0. Commons file: "Skyline of Memphis, TN.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_austin` (1920, 848): Austin, Texas. Steve · CC BY-SA 2.0. Commons file: "Austin Texas skyline, December 2023 - Evening.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_colcirc` (1920, 1280): Columbus Circle, New York. Alex Proimos · CC BY 2.0. Commons file: "Time Warner Building, Columbus Circle, New York (5896250216).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_nytb` (1920, 1440): the New York Times building. Ermell · CC BY-SA 4.0. Commons file: "NewYork Times building 1140917.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_laptop` (1920, 784): a laptop keyboard. Carissa Rogers · CC BY 2.0. Commons file: "HP Pavilion Computer laptop keyboard closeup.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_cyber` (1920, 1022): a Tesla Cybertruck. Alexander-93 · CC BY-SA 4.0. Commons file: "2024 Tesla Cybertruck Foundation Series IMG 0634 (cropped).jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)
+- `tw_merlin` (1920, 1428): SpaceX rocket engines at Hawthorne. Brandon De Young · CC BY-SA 4.0. Commons file: "SpaceX Merlin and sea-level Raptor at Hawthorne.jpg" (downloaded by Claude, 1920 px wide: a place or thing, no person as subject)

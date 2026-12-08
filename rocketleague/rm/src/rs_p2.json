@@ -1,0 +1,1186 @@
+{
+ "total": 111.971,
+ "scenes": [
+  {
+   "name": "part2",
+   "comp": "rl_chapter",
+   "props": {
+    "n": 2,
+    "title": "Battle-Cars",
+    "q": "What happens when you add a ball?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "team",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_board",
+      "at": 0,
+      "top": "Raleigh, from 2003",
+      "l": {
+       "name": "Psyonix",
+       "col": "Staff",
+       "rows": [
+        {
+         "name": "The founder",
+         "v": "1",
+         "at": 0.4
+        },
+        {
+         "name": "Interns from nearby universities",
+         "v": "The rest",
+         "at": [
+          "int",
+          -0.2
+         ]
+        }
+       ]
+      },
+      "r": {
+       "name": "Contract work for Epic",
+       "col": "Role",
+       "rows": [
+        {
+         "name": "Gears of War",
+         "v": "Helping",
+         "at": [
+          "g",
+          -0.2
+         ]
+        },
+        {
+         "name": "Unreal Tournament 3",
+         "v": "Helping",
+         "at": [
+          "u",
+          -0.2
+         ]
+        }
+       ]
+      }
+     },
+     {
+      "k": "zphoto",
+      "src": "ncstate",
+      "at": [
+       "int",
+       -0.3
+      ],
+      "credit": "",
+      "label": "Raleigh",
+      "sub": "Interns from nearby universities",
+      "out": [
+       "v_ct",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     },
+     {
+      "k": "zphoto",
+      "src": "gears3",
+      "at": [
+       "g",
+       -0.4
+      ],
+      "credit": "",
+      "label": "Gears of War",
+      "sub": "Contract work for Epic",
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 23,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 13.51,
+   "cues": {
+    "int": 3.58,
+    "g": 9.8,
+    "u": 11.04,
+    "v_ct": 6.85,
+    "L_p2_01": 0.4,
+    "E_p2_01": 5.67,
+    "L_p2_02": 6.07,
+    "E_p2_02": 12.49
+   },
+   "enter": "fade",
+   "lines": [
+    "p2_01",
+    "p2_02"
+   ],
+   "snd": [
+    [
+     "ui",
+     7.4
+    ],
+    [
+     "tick",
+     7.8
+    ],
+    [
+     "tick",
+     10.78
+    ],
+    [
+     "tick",
+     17.0
+    ],
+    [
+     "tick",
+     18.24
+    ],
+    [
+     "paper",
+     10.48
+    ],
+    [
+     "paper",
+     16.6
+    ]
+   ]
+  },
+  {
+   "name": "track",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "pitch",
+      "ss": 27,
+      "at": 0,
+      "label": "The prototype, 2006",
+      "sub": "Cars on platform courses, racing the clock",
+      "frame": "pc",
+      "w": 1504,
+      "h": 846,
+      "labAt": [
+       "v_t",
+       -0.2
+      ],
+      "src": "pitch_00270",
+      "credit": ""
+     }
+    ],
+    "seed": 24,
+    "flat": true
+   },
+   "start": 20.91,
+   "dur": 9.14,
+   "cues": {
+    "y": 0.36,
+    "ta": 4.12,
+    "cl": 7.13,
+    "v_t": 4.12,
+    "L_p2_03": 0.0,
+    "E_p2_03": 8.22
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_03"
+   ],
+   "snd": []
+  },
+  {
+   "name": "ms",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "x360",
+      "at": 0,
+      "credit": "",
+      "label": "Xbox 360",
+      "sub": "Microsoft agreed to release it",
+      "zoom": [
+       1.0,
+       1.06
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 25,
+    "flat": true
+   },
+   "start": 30.05,
+   "dur": 3.48,
+   "cues": {
+    "ms": 0.03,
+    "L_p2_04": -0.0,
+    "E_p2_04": 2.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_04"
+   ],
+   "snd": [
+    [
+     "paper",
+     30.05
+    ]
+   ]
+  },
+  {
+   "name": "ball",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_kick",
+      "at": 0,
+      "top": "A test level",
+      "dropAt": [
+       "drop",
+       0.2
+      ],
+      "goAt": [
+       "enj",
+       0.2
+      ],
+      "items": [
+       {
+        "label": "A ball",
+        "s": 190,
+        "at": [
+         "drop",
+         0.9
+        ],
+        "sub": "dropped into a level full of cars"
+       },
+       {
+        "label": "The whole game",
+        "s": 150,
+        "at": [
+         "re",
+         -0.1
+        ],
+        "glow": "#ff8a1c",
+        "sub": "rebuilt around it"
+       }
+      ]
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp2",
+      "ss": 3,
+      "at": [
+       "v_r",
+       -0.3
+      ],
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "src": "sarp2_00030",
+      "credit": ""
+     }
+    ],
+    "seed": 26,
+    "flat": true
+   },
+   "start": 33.53,
+   "dur": 10.19,
+   "cues": {
+    "drop": 2.1,
+    "enj": 5.32,
+    "re": 6.8,
+    "v_r": 6.8,
+    "L_p2_05": -0.0,
+    "E_p2_05": 4.44,
+    "L_p2_06": 4.94,
+    "E_p2_06": 9.07
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_05",
+    "p2_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     33.53
+    ],
+    [
+     "tick",
+     36.53
+    ],
+    [
+     "tick",
+     40.23
+    ],
+    [
+     "whoosh1",
+     39.05
+    ],
+    [
+     "thud",
+     39.85
+    ]
+   ]
+  },
+  {
+   "name": "part",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "msft92",
+      "at": 0,
+      "credit": "",
+      "label": "Microsoft",
+      "sub": "The two companies parted ways",
+      "labAt": [
+       "p",
+       -0.3
+      ],
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "b": 0.92,
+      "vig": 0.4
+     }
+    ],
+    "seed": 27,
+    "flat": true
+   },
+   "start": 43.72,
+   "dur": 5.595,
+   "cues": {
+    "ch": 1.6,
+    "p": 3.73,
+    "L_p2_07": -0.0,
+    "E_p2_07": 4.675
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_07"
+   ],
+   "snd": [
+    [
+     "paper",
+     43.72
+    ]
+   ]
+  },
+  {
+   "name": "rocket",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "sarp1",
+      "ss": 12,
+      "at": 0,
+      "label": "Rocket boost",
+      "sub": "With the physics engine, the cars could fly",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "subAt": [
+       "v_f",
+       -0.6
+      ],
+      "src": "sarp1_00120",
+      "credit": ""
+     }
+    ],
+    "seed": 28,
+    "flat": true
+   },
+   "start": 49.315,
+   "dur": 8.62,
+   "cues": {
+    "sp": 1.96,
+    "fly": 5.08,
+    "v_f": 4.96,
+    "L_p2_08": -0.0,
+    "E_p2_08": 7.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08"
+   ],
+   "snd": []
+  },
+  {
+   "name": "rules",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_zero",
+      "at": 0,
+      "sb": {
+       "l": {
+        "name": "Blue",
+        "v": "0"
+       },
+       "r": {
+        "name": "Orange",
+        "v": "0"
+       },
+       "clock": {
+        "from": 300,
+        "to": 294,
+        "at": [
+         "five",
+         -0.2
+        ],
+        "dur": 6
+       }
+      },
+      "pts": [
+       {
+        "at": [
+         "jump",
+         -0.5
+        ],
+        "x": 620,
+        "h": 0,
+        "arc": 0
+       },
+       {
+        "at": [
+         "air",
+         0.1
+        ],
+        "x": 900,
+        "h": 300,
+        "arc": 120
+       },
+       {
+        "at": [
+         "climb",
+         0.8
+        ],
+        "x": 1350,
+        "h": 260,
+        "c": "o"
+       },
+       {
+        "at": [
+         "climb",
+         2.6
+        ],
+        "x": 1650,
+        "h": 150
+       }
+      ],
+      "lines": [
+       {
+        "text": "The ball is far bigger than the cars",
+        "at": [
+         "big",
+         -0.1
+        ],
+        "s": 56,
+        "up": false,
+        "out": [
+         "five",
+         -0.3
+        ]
+       },
+       {
+        "text": "A match lasts five minutes",
+        "at": [
+         "five",
+         -0.2
+        ],
+        "s": 56,
+        "up": false,
+        "out": [
+         "jump",
+         -0.4
+        ]
+       },
+       {
+        "text": "A second jump, in mid-air",
+        "at": [
+         "jump",
+         -0.2
+        ],
+        "s": 56,
+        "up": false
+       }
+      ]
+     }
+    ],
+    "seed": 29,
+    "flat": true
+   },
+   "start": 57.935,
+   "dur": 9.415,
+   "cues": {
+    "big": 0.895,
+    "five": 3.716,
+    "jump": 4.817,
+    "air": 5.918,
+    "climb": 7.225,
+    "L_p2_08b": -0.0,
+    "E_p2_08b": 8.395
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_08b"
+   ],
+   "snd": [
+    [
+     "ui",
+     57.935
+    ],
+    [
+     "roll",
+     61.451,
+     67.451
+    ],
+    [
+     "land",
+     67.451
+    ],
+    [
+     "tick",
+     62.252
+    ],
+    [
+     "tick",
+     63.953
+    ],
+    [
+     "tick",
+     65.96
+    ],
+    [
+     "tick",
+     67.76
+    ],
+    [
+     "tick",
+     58.73
+    ],
+    [
+     "tick",
+     61.451
+    ],
+    [
+     "tick",
+     62.552
+    ],
+    [
+     "thud",
+     63.953
+    ],
+    [
+     "thud",
+     65.96
+    ],
+    [
+     "thud",
+     67.76
+    ]
+   ]
+  },
+  {
+   "name": "soccer",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_jumbo",
+      "at": 0,
+      "lines": [
+       {
+        "text": "The pitch to publishers",
+        "s": 48,
+        "at": 0.2,
+        "it": false,
+        "c": "#cfdcff"
+       },
+       {
+        "text": "\u201cSoccer, but with\nrocket-powered cars\u201d",
+        "s": 100,
+        "type": 1.8,
+        "at": [
+         "s",
+         -0.2
+        ]
+       },
+       {
+        "text": "Publishers interested: 0",
+        "s": 66,
+        "at": [
+         "none",
+         -0.1
+        ],
+        "c": "#ff4055"
+       }
+      ]
+     }
+    ],
+    "seed": 30,
+    "flat": true
+   },
+   "start": 67.35,
+   "dur": 7.36,
+   "cues": {
+    "s": 2.24,
+    "none": 5.08,
+    "L_p2_09": -0.0,
+    "E_p2_09": 6.34
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_09"
+   ],
+   "snd": [
+    [
+     "ui",
+     67.35
+    ],
+    [
+     "tick",
+     67.55
+    ],
+    [
+     "type",
+     69.39,
+     1.8,
+     12
+    ],
+    [
+     "tick",
+     72.33
+    ]
+   ]
+  },
+  {
+   "name": "ps3",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zvid",
+      "vsrc": "sarp2",
+      "ss": 44,
+      "at": 0,
+      "label": "PlayStation 3",
+      "sub": "Published by the studio itself",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "out": [
+       "oct",
+       0.9
+      ],
+      "labAt": [
+       "alone",
+       0.2
+      ],
+      "src": "sarp2_00440",
+      "credit": ""
+     },
+     {
+      "k": "rl_patch",
+      "at": [
+       "oct",
+       0.95
+      ],
+      "head": "Release",
+      "ver": "PlayStation Network",
+      "lines": [
+       {
+        "tag": "NEW",
+        "text": "North America",
+        "v": "October 2008",
+        "at": [
+         "oct",
+         1.1
+        ]
+       },
+       {
+        "text": "Marketing",
+        "v": "Almost none",
+        "vc": "#ff4055",
+        "at": [
+         "mk",
+         -0.1
+        ]
+       },
+       {
+        "tag": "NEW",
+        "text": "Europe",
+        "v": "February 2009",
+        "at": [
+         "eu",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 31,
+    "flat": true
+   },
+   "start": 74.71,
+   "dur": 10.505,
+   "cues": {
+    "alone": 1.0,
+    "oct": 3.5,
+    "mk": 5.17,
+    "eu": 7.01,
+    "L_p2_10": -0.0,
+    "E_p2_10": 6.58,
+    "L_p2_10b": 6.98,
+    "E_p2_10b": 9.585
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_10",
+    "p2_10b"
+   ],
+   "snd": [
+    [
+     "ui",
+     79.16
+    ],
+    [
+     "tick",
+     79.31
+    ],
+    [
+     "tick",
+     79.78
+    ],
+    [
+     "tick",
+     81.62
+    ]
+   ]
+  },
+  {
+   "name": "long",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_store",
+      "at": 0,
+      "era": "ps3",
+      "store": "PlayStation Network",
+      "tabs": [
+       "New releases"
+      ],
+      "title": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+      "clip": 960,
+      "type": 2.6,
+      "titleAt": [
+       "ss",
+       -0.1
+      ],
+      "by": "A long name, to get attention",
+      "byAt": [
+       "long",
+       -0.2
+      ],
+      "banner": {
+       "at": [
+        "ss",
+        2.7
+       ],
+       "text": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+       "s": 42,
+       "c": "#1c3f8f"
+      }
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp_robo",
+      "ss": 30.3,
+      "at": [
+       "v_s",
+       -0.25
+      ],
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "src": "sarp_robo_00303",
+      "credit": ""
+     }
+    ],
+    "seed": 32,
+    "flat": true
+   },
+   "start": 85.215,
+   "dur": 10.455,
+   "cues": {
+    "long": 0.75,
+    "ss": 4.48,
+    "v_s": 4.48,
+    "L_p2_11": -0.0,
+    "E_p2_11": 3.95,
+    "L_p2_12": 4.45,
+    "E_p2_12": 9.235
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_11",
+    "p2_12"
+   ],
+   "snd": [
+    [
+     "ui",
+     85.215
+    ],
+    [
+     "tick",
+     92.395
+    ]
+   ]
+  },
+  {
+   "name": "two",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_store",
+      "at": 0,
+      "era": "ps3",
+      "store": "PlayStation Network",
+      "title": "Battle-Cars",
+      "by": "Psyonix \u00b7 2008",
+      "prices": [
+       {
+        "at": 0.3,
+        "text": "Full price"
+       },
+       {
+        "at": [
+         "cut",
+         -0.2
+        ],
+        "text": "Price cut",
+        "c": "#b01226"
+       }
+      ],
+      "rows": [
+       {
+        "k": "Downloads",
+        "to": 2,
+        "unit": "M+",
+        "at": [
+         "two",
+         -0.3
+        ],
+        "dur": 0.8
+       },
+       {
+        "k": "Reviews",
+        "v": "Mixed",
+        "at": [
+         "mix",
+         -0.2
+        ]
+       }
+      ],
+      "banner": {
+       "at": [
+        "not",
+        -0.1
+       ],
+       "text": "Not considered a success"
+      }
+     },
+     {
+      "k": "zvid",
+      "vsrc": "sarp2",
+      "ss": 45,
+      "at": [
+       "cut",
+       -0.4
+      ],
+      "label": "Not considered a success",
+      "frame": "tv",
+      "w": 1504,
+      "h": 846,
+      "labAt": [
+       "not",
+       -0.1
+      ],
+      "src": "sarp2_00450",
+      "credit": ""
+     }
+    ],
+    "seed": 33,
+    "flat": true
+   },
+   "start": 95.67,
+   "dur": 10.12,
+   "cues": {
+    "two": 1.47,
+    "mix": 4.11,
+    "cut": 6.3,
+    "not": 7.55,
+    "L_p2_13": -0.0,
+    "E_p2_13": 4.8,
+    "L_p2_13b": 5.2,
+    "E_p2_13b": 9.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_13",
+    "p2_13b"
+   ],
+   "snd": [
+    [
+     "ui",
+     95.67
+    ],
+    [
+     "tick",
+     95.97
+    ],
+    [
+     "tick",
+     101.77
+    ],
+    [
+     "roll",
+     96.84,
+     97.64
+    ],
+    [
+     "land",
+     97.64
+    ],
+    [
+     "tick",
+     99.58
+    ],
+    [
+     "tick",
+     103.12
+    ]
+   ]
+  },
+  {
+   "name": "even",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "rl_hud",
+      "at": 0,
+      "sb": {
+       "l": {
+        "name": "Money in",
+        "v": "="
+       },
+       "r": {
+        "name": "Money out",
+        "v": "="
+       },
+       "clock": {
+        "text": "2009"
+       }
+      },
+      "big": {
+       "at": [
+        "even",
+        -0.2
+       ],
+       "text": "Broke even",
+       "s": 200,
+       "top": "Battle-Cars"
+      },
+      "chat": [
+       {
+        "name": "Psyonix",
+        "text": "Back to contract work",
+        "at": [
+         "back",
+         -0.2
+        ],
+        "s": 50
+       }
+      ],
+      "bgv": "sarp2_00300",
+      "b": 0.5,
+      "bg": "video"
+     }
+    ],
+    "seed": 34,
+    "flat": true
+   },
+   "start": 105.79,
+   "dur": 5.881,
+   "cues": {
+    "even": 0.18,
+    "back": 3.02,
+    "L_p2_14": -0.0,
+    "E_p2_14": 4.561
+   },
+   "enter": "cut",
+   "lines": [
+    "p2_14"
+   ],
+   "snd": [
+    [
+     "ui",
+     105.79
+    ],
+    [
+     "tick",
+     105.77
+    ],
+    [
+     "tick",
+     108.61
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p2_01",
+   "start": 7.8,
+   "dur": 5.27,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_01.wav",
+   "text": "In Raleigh, Psyonix was mostly Hagewood and interns from nearby universities."
+  },
+  {
+   "id": "p2_02",
+   "start": 13.47,
+   "dur": 6.42,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_02.wav",
+   "text": "It survived on contract work for Epic, helping with games such as Gears of War and Unreal Tournament 3."
+  },
+  {
+   "id": "p2_03",
+   "start": 20.91,
+   "dur": 8.22,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_03.wav",
+   "text": "In 2006 the team designed a game of its own. It was called Track Addict: cars on platform courses, racing the clock."
+  },
+  {
+   "id": "p2_04",
+   "start": 30.05,
+   "dur": 2.56,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_04.wav",
+   "text": "Microsoft agreed to release it on Xbox."
+  },
+  {
+   "id": "p2_05",
+   "start": 33.53,
+   "dur": 4.44,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_05.wav",
+   "text": "Then, during development, somebody dropped a soccer ball into one of the levels."
+  },
+  {
+   "id": "p2_06",
+   "start": 38.47,
+   "dur": 4.13,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_06.wav",
+   "text": "The team enjoyed it so much that they rebuilt the whole game around the ball."
+  },
+  {
+   "id": "p2_07",
+   "start": 43.72,
+   "dur": 4.675,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_07.wav",
+   "text": "Hagewood told Microsoft about the change of direction. The two companies parted ways."
+  },
+  {
+   "id": "p2_08",
+   "start": 49.315,
+   "dur": 7.7,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_08.wav",
+   "text": "The rocket was meant to be a simple speed boost. But with the physics engine, the cars could fly off the ground and around the arena."
+  },
+  {
+   "id": "p2_08b",
+   "start": 57.935,
+   "dur": 8.395,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_08b.wav",
+   "text": "The ball was far bigger than the cars. A match lasted five minutes. A second jump, in mid-air, let a car climb to meet it."
+  },
+  {
+   "id": "p2_09",
+   "start": 67.35,
+   "dur": 6.34,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_09.wav",
+   "text": "Psyonix pitched it to publishers as soccer, but with rocket-powered cars. None of them were interested."
+  },
+  {
+   "id": "p2_10",
+   "start": 74.71,
+   "dur": 6.58,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_10.wav",
+   "text": "So the studio published it alone, on the PlayStation 3, in October 2008, with almost no marketing."
+  },
+  {
+   "id": "p2_10b",
+   "start": 81.69,
+   "dur": 2.605,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_10b.wav",
+   "text": "Europe got it in February 2009."
+  },
+  {
+   "id": "p2_11",
+   "start": 85.215,
+   "dur": 3.95,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_11.wav",
+   "text": "It chose an unusually long name, hoping that would get attention."
+  },
+  {
+   "id": "p2_12",
+   "start": 89.665,
+   "dur": 4.785,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_12.wav",
+   "text": "Supersonic Acrobatic Rocket-Powered Battle-Cars."
+  },
+  {
+   "id": "p2_13",
+   "start": 95.67,
+   "dur": 4.8,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_13.wav",
+   "text": "It was downloaded more than two million times. Reviews were mixed."
+  },
+  {
+   "id": "p2_13b",
+   "start": 100.87,
+   "dur": 4.0,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_13b.wav",
+   "text": "Even after the studio cut the price, it was not considered a success."
+  },
+  {
+   "id": "p2_14",
+   "start": 105.79,
+   "dur": 4.561,
+   "file": "/workspace/tg/rl/tts/ev/vincent/lines/p2_14.wav",
+   "text": "It broke even, and that was all. Psyonix went back to contract work."
+  }
+ ],
+ "t0": 180.333
+}

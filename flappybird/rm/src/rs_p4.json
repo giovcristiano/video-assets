@@ -1,0 +1,1105 @@
+{
+ "total": 108.468,
+ "scenes": [
+  {
+   "name": "part4",
+   "comp": "fb_chapter",
+   "props": {
+    "n": 4,
+    "title": "The Backlash",
+    "q": "What did everyone want from him?"
+   },
+   "start": 0.0,
+   "dur": 7.4,
+   "cues": {},
+   "enter": "fade",
+   "lines": [],
+   "snd": []
+  },
+  {
+   "name": "turn",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sub3",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 48,
+    "flat": true
+   },
+   "start": 7.4,
+   "dur": 3.576,
+   "cues": {
+    "L_p4_01": 0.4,
+    "E_p4_01": 2.826
+   },
+   "enter": "fade",
+   "lines": [
+    "p4_01"
+   ],
+   "snd": [
+    [
+     "paper",
+     7.4
+    ]
+   ]
+  },
+  {
+   "name": "bots",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "chart": true,
+      "from": 1,
+      "to": 1,
+      "climbAt": 0,
+      "dur": 0.01,
+      "bar": "Top Charts",
+      "tabs": [
+       "Paid",
+       "Free",
+       "Top Grossing"
+      ],
+      "head": "Bots?",
+      "headAt": [
+       "bots",
+       -0.2
+      ],
+      "lines": [
+       {
+        "text": "An online marketer\nsuspected the climb was faked",
+        "at": [
+         "bots",
+         0.3
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 49,
+    "flat": true
+   },
+   "start": 10.976,
+   "dur": 5.33,
+   "cues": {
+    "bots": 2.4,
+    "L_p4_02": 0.0,
+    "E_p4_02": 4.48
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_02"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     10.976
+    ],
+    [
+     "ticks",
+     10.976,
+     8,
+     0.00125
+    ],
+    [
+     "land",
+     10.986
+    ]
+   ]
+  },
+  {
+   "name": "peace",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "TO THE DAILY TELEGRAPH",
+      "lines": [
+       {
+        "text": "\"I'd like to make my games in peace.\"",
+        "at": [
+         "q",
+         -0.1
+        ],
+        "dur": 1.9
+       }
+      ],
+      "mood": "night",
+      "at": [
+       "told",
+       -0.3
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_lake3",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "out": [
+       "told",
+       -0.4
+      ]
+     }
+    ],
+    "seed": 50,
+    "flat": true
+   },
+   "start": 16.306,
+   "dur": 6.2,
+   "cues": {
+    "told": 1.69,
+    "q": 3.42,
+    "L_p4_03": 0.0,
+    "E_p4_03": 5.35
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_03"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     17.696
+    ],
+    [
+     "type",
+     19.626,
+     1.9,
+     14
+    ],
+    [
+     "paper",
+     16.306
+    ]
+   ]
+  },
+  {
+   "name": "news",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "TO NEWSWEEK",
+      "lines": [
+       {
+        "text": "\"If I did fake it, should Apple let it live for months?\"",
+        "at": [
+         "q",
+         -0.1
+        ],
+        "dur": 2.6
+       }
+      ],
+      "mood": "night"
+     }
+    ],
+    "seed": 51,
+    "flat": true
+   },
+   "start": 22.506,
+   "dur": 5.41,
+   "cues": {
+    "q": 1.52,
+    "L_p4_04": 0.0,
+    "E_p4_04": 4.56
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_04"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     22.506
+    ],
+    [
+     "type",
+     23.926,
+     2.6,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "kotaku",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_gap",
+      "head": "Kotaku",
+      "sub": "A story about the art",
+      "measureAt": 99,
+      "pops": [
+       {
+        "text": "\"ripped-off art\"",
+        "at": [
+         "rip",
+         -0.1
+        ],
+        "x": 110,
+        "y": 400,
+        "s": 64,
+        "c": "#ff6a55"
+       },
+       {
+        "text": "\"a new albeit\nunoriginal drawing\"",
+        "at": [
+         "new",
+         -0.1
+        ],
+        "x": 110,
+        "y": 560,
+        "s": 54,
+        "sub": "Its correction"
+       }
+      ],
+      "x": 1300
+     },
+     {
+      "k": "zphoto",
+      "src": "snes",
+      "at": [
+       "mario",
+       -0.2
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "The pipes looked like the ones in Mario",
+      "labAt": [
+       "mario",
+       0.15
+      ],
+      "out": [
+       "corr",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 52,
+    "flat": true
+   },
+   "start": 27.916,
+   "dur": 13.72,
+   "cues": {
+    "rip": 2.2,
+    "pipes": 3.85,
+    "mario": 4.79,
+    "corr": 7.1,
+    "new": 10.3,
+    "L_p4_05": 0.0,
+    "E_p4_05": 6.47,
+    "L_p4_06": 6.87,
+    "E_p4_06": 12.77
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_05",
+    "p4_06"
+   ],
+   "snd": [
+    [
+     "ui",
+     126.916
+    ],
+    [
+     "tick",
+     30.016
+    ],
+    [
+     "tick",
+     38.116
+    ],
+    [
+     "paper",
+     32.306
+    ]
+   ]
+  },
+  {
+   "name": "piou",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_over",
+      "title": "A 2011 GAME",
+      "medal": false,
+      "pw": 1200,
+      "at": [
+       "g",
+       -0.3
+      ],
+      "rows": [
+       {
+        "label": "FROM FRANCE",
+        "v": "PIOU PIOU\nVS. CACTUS",
+        "s": 50,
+        "at": [
+         "name",
+         -0.1
+        ]
+       },
+       {
+        "label": "YOU TAP",
+        "v": "A SMALL YELLOW BIRD",
+        "s": 36,
+        "at": [
+         "bird",
+         0
+        ]
+       }
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "kiosk",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "Newspapers in France and Vietnam",
+      "labAt": 0.35,
+      "out": [
+       "g",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 53,
+    "flat": true
+   },
+   "start": 41.636,
+   "dur": 11.51,
+   "cues": {
+    "g": 2.69,
+    "name": 4.13,
+    "bird": 6.36,
+    "L_p4_07": 0.0,
+    "E_p4_07": 10.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_07"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     44.226
+    ],
+    [
+     "tick",
+     45.666
+    ],
+    [
+     "tick",
+     47.996
+    ],
+    [
+     "paper",
+     41.636
+    ]
+   ]
+  },
+  {
+   "name": "kek",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "ITS FRENCH DEVELOPER",
+      "lines": [
+       {
+        "text": "The two games are \"very similar\".",
+        "at": [
+         "sim",
+         -0.6
+        ],
+        "dur": 1.5
+       }
+      ],
+      "mood": "day",
+      "out": [
+       "c",
+       -0.2
+      ]
+     },
+     {
+      "k": "fb_say",
+      "who": "THE ANSWER HE GOT",
+      "lines": [
+       {
+        "text": "He did not think he had known the game.",
+        "at": [
+         "nk",
+         -0.6
+        ],
+        "dur": 2.0
+       }
+      ],
+      "mood": "day",
+      "on": [
+       "c",
+       -0.2
+      ],
+      "at": [
+       "c",
+       -0.2
+      ]
+     }
+    ],
+    "seed": 54,
+    "flat": true
+   },
+   "start": 53.146,
+   "dur": 8.635,
+   "cues": {
+    "sim": 2.97,
+    "c": 4.32,
+    "nk": 6.13,
+    "L_p4_08": -0.0,
+    "E_p4_08": 7.785
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_08"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     53.146
+    ],
+    [
+     "type",
+     55.516,
+     1.5,
+     14
+    ],
+    [
+     "whoosh1",
+     57.266
+    ],
+    [
+     "type",
+     58.676,
+     2.0,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "players",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "sub1",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "label": "And then, the players",
+      "labAt": 0.35
+     },
+     {
+      "k": "zphoto",
+      "src": "brk1",
+      "at": [
+       "br",
+       -0.9
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Broken phones",
+      "labAt": [
+       "br",
+       -0.55
+      ],
+      "sub": "As reported by Rolling Stone"
+     },
+     {
+      "k": "zphoto",
+      "src": "wom3",
+      "at": [
+       "ad",
+       -0.2
+      ],
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.4,
+      "vig": 0.14
+     }
+    ],
+    "seed": 55,
+    "flat": true
+   },
+   "start": 61.781,
+   "dur": 10.445,
+   "cues": {
+    "wr": 3.7,
+    "br": 5.69,
+    "ad": 7.24,
+    "L_p4_09": -0.0,
+    "E_p4_09": 9.695
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_09"
+   ],
+   "snd": [
+    [
+     "paper",
+     61.781
+    ],
+    [
+     "paper",
+     66.371
+    ],
+    [
+     "paper",
+     68.621
+    ]
+   ]
+  },
+  {
+   "name": "hurt",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "HE SAID LATER",
+      "lines": [
+       {
+        "text": "\"At first I thought they were just joking.",
+        "at": [
+         "a",
+         0
+        ],
+        "dur": 1.9
+       },
+       {
+        "text": "But I realize they really hurt themselves.\"",
+        "at": [
+         "b",
+         -0.1
+        ],
+        "dur": 2.2
+       }
+      ],
+      "mood": "night"
+     }
+    ],
+    "seed": 56,
+    "flat": true
+   },
+   "start": 72.226,
+   "dur": 6.63,
+   "cues": {
+    "a": 0.21,
+    "b": 3.14,
+    "L_p4_10": -0.0,
+    "E_p4_10": 5.78
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_10"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     72.226
+    ],
+    [
+     "type",
+     72.436,
+     1.9,
+     14
+    ],
+    [
+     "type",
+     75.266,
+     2.2,
+     14
+    ]
+   ]
+  },
+  {
+   "name": "parents",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "alley",
+      "at": 0,
+      "zoom": [
+       1.03,
+       1.1
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     },
+     {
+      "k": "zphoto",
+      "src": "hn_moto2",
+      "at": [
+       "ph",
+       -0.3
+      ],
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.4,
+      "vig": 0.14,
+      "label": "Hanoi",
+      "labAt": [
+       "ph",
+       0.05
+      ],
+      "sub": "His parents learned it from the news"
+     }
+    ],
+    "seed": 57,
+    "flat": true
+   },
+   "start": 78.856,
+   "dur": 5.41,
+   "cues": {
+    "ph": 2.49,
+    "L_p4_11": -0.0,
+    "E_p4_11": 4.66
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_11"
+   ],
+   "snd": [
+    [
+     "paper",
+     78.856
+    ],
+    [
+     "paper",
+     80.846
+    ]
+   ]
+  },
+  {
+   "name": "ruin",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_tr1",
+      "at": 0,
+      "zoom": [
+       1.05,
+       1.12
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 58,
+    "flat": true
+   },
+   "start": 84.266,
+   "dur": 3.835,
+   "cues": {
+    "L_p4_12": 0.0,
+    "E_p4_12": 3.085
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_12"
+   ],
+   "snd": [
+    [
+     "paper",
+     84.266
+    ]
+   ]
+  },
+  {
+   "name": "post",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_say",
+      "who": "8 FEBRUARY 2014",
+      "lines": [
+       {
+        "text": "\"22 hours from now, I will take 'Flappy Bird' down.\"",
+        "at": [
+         "p",
+         -0.2
+        ],
+        "dur": 2.2
+       }
+      ],
+      "mood": "night",
+      "title": "22 HOURS",
+      "titleS": 110,
+      "titleC": "#f8d21e",
+      "at": [
+       "h",
+       -0.2
+      ]
+     },
+     {
+      "k": "zphoto",
+      "src": "cap_tw14b",
+      "at": 0,
+      "zoom": [
+       1.3,
+       1.42
+      ],
+      "fade": 0.25,
+      "vig": 0.14,
+      "org": "35% 90%",
+      "out": [
+       "h",
+       -0.3
+      ]
+     }
+    ],
+    "seed": 59,
+    "flat": true
+   },
+   "start": 88.101,
+   "dur": 5.55,
+   "cues": {
+    "p": 1.67,
+    "h": 3.23,
+    "L_p4_13": 0.0,
+    "E_p4_13": 4.7
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_13"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     91.131
+    ],
+    [
+     "type",
+     89.571,
+     2.2,
+     14
+    ],
+    [
+     "paper",
+     88.101
+    ]
+   ]
+  },
+  {
+   "name": "ten",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_score",
+      "over": "In those 22 hours",
+      "score": {
+       "from": 0,
+       "to": 10,
+       "unit": " MILLION",
+       "at": [
+        "n",
+        -0.1
+       ],
+       "dur": 1.3
+      },
+      "at": [
+       "n",
+       -0.1
+      ],
+      "s": 170,
+      "label": "MORE DOWNLOADS",
+      "labelAt": [
+       "n",
+       0.7
+      ]
+     }
+    ],
+    "seed": 60,
+    "flat": true
+   },
+   "start": 93.651,
+   "dur": 6.05,
+   "cues": {
+    "n": 3.05,
+    "L_p4_14": 0.0,
+    "E_p4_14": 5.2
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_14"
+   ],
+   "snd": [
+    [
+     "roll",
+     96.601,
+     97.901
+    ],
+    [
+     "land",
+     97.901
+    ]
+   ]
+  },
+  {
+   "name": "removed",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "fb_phone",
+      "bar": "Search",
+      "rows": [
+       {
+        "title": "Flappy Bird",
+        "sub": ".GEARS Studios",
+        "ours": true,
+        "at": 0.15,
+        "goneAt": [
+         "rm",
+         0.1
+        ]
+       }
+      ],
+      "head": "February 2014",
+      "lines": [
+       {
+        "text": "Gone from the App Store",
+        "at": [
+         "as",
+         -0.1
+        ]
+       },
+       {
+        "text": "Gone from Google Play",
+        "at": [
+         "gp",
+         -0.1
+        ]
+       }
+      ]
+     }
+    ],
+    "seed": 61,
+    "flat": true
+   },
+   "start": 99.701,
+   "dur": 4.867,
+   "cues": {
+    "rm": 0.85,
+    "as": 1.58,
+    "gp": 2.86,
+    "L_p4_15": 0.0,
+    "E_p4_15": 3.617
+   },
+   "enter": "cut",
+   "lines": [
+    "p4_15"
+   ],
+   "snd": [
+    [
+     "whoosh1",
+     99.701
+    ],
+    [
+     "tick",
+     99.851
+    ],
+    [
+     "sub",
+     100.651
+    ]
+   ]
+  },
+  {
+   "name": "end4",
+   "comp": "t",
+   "props": {
+    "els": [
+     {
+      "k": "zphoto",
+      "src": "hn_night3",
+      "at": 0,
+      "zoom": [
+       1.11,
+       1.04
+      ],
+      "fade": 0.25,
+      "vig": 0.14
+     }
+    ],
+    "seed": 124,
+    "flat": true
+   },
+   "start": 104.568,
+   "dur": 3.6,
+   "cues": {},
+   "enter": "cut",
+   "lines": [],
+   "snd": [
+    [
+     "paper",
+     104.568
+    ]
+   ]
+  }
+ ],
+ "lines": [
+  {
+   "id": "p4_01",
+   "start": 7.8,
+   "dur": 2.426,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_01.wav",
+   "text": "And then the attention turned on him."
+  },
+  {
+   "id": "p4_02",
+   "start": 10.976,
+   "dur": 4.48,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_02.wav",
+   "text": "An online marketer suspected he had used bots to push the game up the chart."
+  },
+  {
+   "id": "p4_03",
+   "start": 16.306,
+   "dur": 5.35,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_03.wav",
+   "text": "Nguyen would not argue. He told The Daily Telegraph: \"I'd like to make my games in peace.\""
+  },
+  {
+   "id": "p4_04",
+   "start": 22.506,
+   "dur": 4.56,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_04.wav",
+   "text": "To Newsweek, he wrote: \"If I did fake it, should Apple let it live for months?\""
+  },
+  {
+   "id": "p4_05",
+   "start": 27.916,
+   "dur": 6.47,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_05.wav",
+   "text": "The website Kotaku ran a story about \"ripped-off art\", pointing at the green pipes, which looked like the ones in Mario."
+  },
+  {
+   "id": "p4_06",
+   "start": 34.786,
+   "dur": 5.9,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_06.wav",
+   "text": "It later published a correction. The pipe, it said, was \"a new albeit unoriginal drawing\"."
+  },
+  {
+   "id": "p4_07",
+   "start": 41.636,
+   "dur": 10.66,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_07.wav",
+   "text": "Newspapers in France and Vietnam pointed at a 2011 game called Piou Piou vs. Cactus. A small yellow bird with a red beak, tapped past green obstacles."
+  },
+  {
+   "id": "p4_08",
+   "start": 53.146,
+   "dur": 7.785,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_08.wav",
+   "text": "Its French developer, known as Kek, said the two were very similar. He contacted Nguyen, who said he did not think he had known the game."
+  },
+  {
+   "id": "p4_09",
+   "start": 61.781,
+   "dur": 9.695,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_09.wav",
+   "text": "And then there were the players. According to Rolling Stone, people wrote to say the game had made them break their phones. Adults complained that it was distracting children."
+  },
+  {
+   "id": "p4_10",
+   "start": 72.226,
+   "dur": 5.78,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_10.wav",
+   "text": "\"At first I thought they were just joking,\" he said later. \"But I realize they really hurt themselves.\""
+  },
+  {
+   "id": "p4_11",
+   "start": 78.856,
+   "dur": 4.66,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_11.wav",
+   "text": "His own parents learned what he had made when they saw his photograph in the Vietnamese news."
+  },
+  {
+   "id": "p4_12",
+   "start": 84.266,
+   "dur": 3.085,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_12.wav",
+   "text": "He felt the scrutiny was ruining his simple life."
+  },
+  {
+   "id": "p4_13",
+   "start": 88.101,
+   "dur": 4.7,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_13.wav",
+   "text": "On the 8th of February, he posted the message. 22 hours."
+  },
+  {
+   "id": "p4_14",
+   "start": 93.651,
+   "dur": 5.2,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_14.wav",
+   "text": "In those 22 hours, the game was downloaded another 10 million times."
+  },
+  {
+   "id": "p4_15",
+   "start": 99.701,
+   "dur": 3.617,
+   "file": "/workspace/tg/flappy/tts/ev/vincent/lines/p4_15.wav",
+   "text": "Then it was removed from the App Store, and from Google Play."
+  }
+ ],
+ "t0": 351.97
+}
