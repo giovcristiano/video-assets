@@ -1,0 +1,26 @@
+name: publish-westall-1440p
+on:
+  push:
+    branches: [cm-westall-1966-publish]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cm-westall-1966-publish
+      - name: Join parts and check md5
+        run: |
+          cat parts/w1440.part* > westall1966_1440p.mp4
+          cat parts/w1080.part* > westall1966_full.mp4
+          grep -E 'westall1966_(1440p|full).mp4' md5.txt | md5sum -c
+          cp deliver/captions_en.srt deliver/chapters.txt deliver/photo_credits.txt .
+          cp "deliver/Westall 1966 - upload pack.txt" Westall_1966_upload_pack.txt
+          (cd deliver && zip -q ../thumbnails.zip thumb*.jpg)
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create cm-westall-1966 --repo "$GITHUB_REPOSITORY" --target cm-westall-1966-publish --title "Westall School UFO (1966)" --notes "Film 10. 1440p master (md5 c9a658270790ee95cf261088af3a021b), 1080p copy, captions, chapters, photo credits, upload pack and thumbnails." westall1966_1440p.mp4 westall1966_full.mp4 captions_en.srt chapters.txt photo_credits.txt Westall_1966_upload_pack.txt thumbnails.zip
