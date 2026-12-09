@@ -1,0 +1,24 @@
+name: publish-nimitz-1440p
+on:
+  push:
+    branches: [cm-nimitz-2004-publish]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cm-nimitz-2004-publish
+      - name: Join parts and check md5
+        run: |
+          cat nimitz2004/1440p/* > Nimitz_Tic_Tac_1440p.mp4
+          echo "3ab2ba6847c6605a2aadc0d1d64d6124  Nimitz_Tic_Tac_1440p.mp4" | md5sum -c
+          cp nimitz2004/work/deliver/captions_en.srt nimitz_captions_en.srt
+          cp "nimitz2004/work/deliver/Nimitz 2004 - upload pack.txt" Nimitz_2004_upload_pack.txt
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create cm-nimitz-2004 --repo "$GITHUB_REPOSITORY" --target cm-nimitz-2004-publish --title "Nimitz Tic Tac (2004)" --notes "Film 9. 1440p master (md5 3ab2ba6847c6605a2aadc0d1d64d6124), captions and upload pack." Nimitz_Tic_Tac_1440p.mp4 nimitz_captions_en.srt Nimitz_2004_upload_pack.txt
