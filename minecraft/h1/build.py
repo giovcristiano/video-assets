@@ -13,7 +13,15 @@ def pool(*gs, skip=()): return [k for g in gs for k in PO.get(g, []) if k not in
 # Mojang's pictures by era (h1/pick.py groups them by the article they came from); the Commons photographs are named in the scenes
 ERAS = {1: ['early', 'live', 'anniv'], 2: ['early', 'end', 'anniv'], 3: ['early', 'end', 'nether', 'anniv'], 4: ['end', 'early', 'bedrock', 'live'], 5: ['console', 'end', 'bedrock', 'aquatic'],
         6: ['aquatic', 'village', 'console', 'live'], 7: ['bedrock', 'edu', 'aquatic', 'village', 'earth', 'anniv'], 8: ['caves', 'wild', 'trails', 'tricky', 'dungeons', 'legends', 'd25', 'nether'], 9: ['d26', 'd25', 'tricky', 'park', 'dungeons', 'live']}
-POOL = {n: pool(*g) for n, g in ERAS.items()}
+def mix(*gs):
+    """the era's pictures and the wider set of Mojang's game pictures taken in turn, so a chapter cycles through many before any comes back"""
+    L = [pool(g) for g in gs]; out = []
+    for i in range(max(map(len, L))):
+        for l in L:
+            if i < len(l) and l[i] not in out: out.append(l[i])
+    return out
+POOL = {n: mix(*g, 'net') for n, g in ERAS.items()}
+for n in POOL: POOL[n] = POOL[n][(n * 7) % len(POOL[n]):] + POOL[n][:(n * 7) % len(POOL[n])]   # each chapter starts at a different place in the set
 ALLP = [k for g in PO for k in PO[g]]
 for n in POOL:
     if len(POOL[n]) < 6: POOL[n] += [k for k in pool(*[g for g in PO if g not in ('people', 'places')]) if k not in POOL[n]]   # few official pictures of the early years exist: then any game picture (never a person)
@@ -268,7 +276,7 @@ P6 = era(6) + [
  who('spencer', ['p6_10'], 'p_spencer', 'Phil Spencer', 'Head of Xbox: every platform, including PlayStation', pos='50% 20%'),
  D('post2', ['p6_11', 'p6_12'], 'mc_book', cues={'r': 'real game developer', 'f': 'because it\'s fun'}, head='notch.net, September 2014', lines=[{'t': '"I don\'t see myself as a', 'at': ['r', -1.0], 'type': 1.0}, {'t': 'real game developer.', 'at': ['r', -.1], 'type': .8}, {'t': 'I make games because it\'s fun."', 'at': ['f', -1.2], 'type': 1.2}]),
  D('nerd', ['p6_13'], 'mc_book', cues={'e': 'entrepreneur', 'c': 'C E O', 'n': 'nerdy'}, head='notch.net, September 2014', page='Page 2 of 3', lines=[{'t': '"I\'m not an entrepreneur.', 'at': ['e', -.6], 'type': .9}, {'t': 'I\'m not a CEO.', 'at': ['c', -.5], 'type': .6}, {'t': 'I\'m a nerdy computer programmer who likes to have opinions on Twitter."', 'at': ['n', -.4], 'type': 2.6}]),
- D('sanity2', ['p6_14'], 'mc_sign', cues={'m': 'money', 's': 'sanity'}, bg=NOTCH[1], keep=True, b=.75, lines=[{'t': '"It\'s not about', 'at': ['m', -.9]}, {'t': 'the money.', 'at': ['m', -.2]}, {'t': 'It\'s about', 'at': ['s', -.7]}, {'t': 'my sanity."', 'at': ['s', -.2], 'c': '#7a0000'}]),
+ D('sanity2', ['p6_14'], 'mc_sign', cues={'m': 'money', 's': 'sanity'}, bg=NOTCH[1], keep=True, b=.75, lines=[{'t': '"It\'s not about', 'at': ['m', -.9]}, {'t': 'the money.', 'at': ['m', -.2]}, {'t': 'It\'s about', 'at': ['s', -.7]}, {'t': 'my sanity."', 'at': ['s', -.2], 'c': '#7a0000'}], x=1250, y=150, w=620, s=50),
  D('belongs', ['p6_15'], 'mc_book', cues={'m': 'Microsoft now', 'b': 'much bigger sense', 'a': 'all of you'}, head='notch.net, September 2014', page='Page 3 of 3', lines=[{'t': '"In one sense, it belongs to Microsoft now.', 'at': ['m', -1.4], 'type': 1.6}, {'t': 'In a much bigger sense,', 'at': ['b', -.4], 'type': .9}, {'t': 'it\'s belonged to all of you for a long time."', 'at': ['a', -1.0], 'type': 1.6}], sign='Notch', signAt=['a', 1.4]),
  D('done', ['p6_16', 'p6_17'], 'mc_rows', cues={'d': 'deal was done', 'p': 'one point eight', 'o': 'three hundred', 'm': 'a hundred million'}, title='November 2014: the deal is done', rows=[{'icon': 'gold', 'label': 'The founder (71%)', 'v': '$1.8 billion', 'c': '#1a6a00', 'at': ['p', -.4]}, {'icon': 'gold', 'label': 'His co-founder', 'v': '$300 million', 'at': ['o', -.3]}, {'icon': 'gold', 'label': 'The chief executive', 'v': '$100 million', 'at': ['m', -.3]}]),
  D('beverly', ['p6_18'], 'mc_trade', cues={'d': 'December', 's': 'seventy million', 'r': 'record', 'b': 'Beyoncé'}, title='December 2014', bg='c_beverly', keep=True, b=.95, give=[{'icon': 'money', 'n': '70M', 'label': '$70 million', 'at': ['s', -.3]}], get={'icon': 'door', 'label': 'A house in Beverly Hills'}, dealAt=['s', .9], foot='A Beverly Hills record at the time. Reportedly outbid Beyoncé and Jay-Z', footAt=['b', -.6]),
@@ -288,7 +296,7 @@ P7 = era(7) + [
  D('java', ['p7_08'], 'mc_title', cues={'j': 'Java Edition', 't': 'two Minecrafts'}, title='MINECRAFT', sub='Java Edition', buttons=['Java Edition', 'Bedrock Edition'], hot=0, splash='Two Minecrafts!', splashAt=['t', -.2], s=170),
  D('market', ['p7_08b'], 'mc_debug', cues={'m': 'Marketplace', 'o': 'one point seven', 'f': 'five hundred million'}, title='Minecraft Marketplace (2017)', lines=[{'k': 'Downloads by 2022', 'to': 1.7, 'dec': 1, 'unit': ' billion', 'at': ['o', -.4]}, {'k': 'Sales by 2022', 'pre': '$', 'to': 500, 'unit': ' million', 'vc': YEL, 'at': ['f', -.4]}]),
  D('mario', ['p7_08c'], 'mc_toast', cues={'s': 'Super Mario'}, big=True, items=[{'icon': 'star', 'title': 'Wii U Edition, 2016', 't': 'Super Mario pack', 'at': ['s', -.2]}]),
- D('controversy', ['p7_09'], 'mc_hearts', cues={'s': 'since 2016', 'c': 'controversy'}, from_=10, to=3, at=['s', -.2], dur=3.4, label='From 2016: public controversy', lines=[{'t': 'Posts about feminism, race and transgender people', 'at': ['s', .6]}], bg=NOTCH[1], keep=True, b=.55),
+ D('controversy', ['p7_09'], 'mc_hearts', cues={'s': 'since 2016', 'c': 'controversy'}, from_=10, to=3, at=['s', -.2], dur=3.4, label='From 2016: public controversy', dy=380, lines=[{'t': 'Posts about feminism, race and transgender people', 'at': ['s', .6]}], bg=NOTCH[0], keep=True, b=.55),
  D('aquatic', ['p7_09b'], 'mc_hotbar', cues={'u': 'Update Aquatic', 'c': 'coral', 't': 'turtles', 'd': 'dolphins', 's': 'shipwrecks'}, items=[{'icon': 'water', 'label': 'Coral', 'at': ['c', -.1]}, {'icon': 'water', 'label': 'Turtles', 'at': ['t', -.1]}, {'icon': 'water', 'label': 'Dolphins', 'at': ['d', -.1]}, {'icon': 'planks', 'label': 'Shipwrecks', 'at': ['s', -.1]}], label='Update Aquatic, 2018', labelAt=['u', -.2]),
  D('copies18', ['p7_09c'], 'mc_debug', cues={'h': 'hundred and forty-four', 's': 'seventy-four'}, title='January 2018 (Mojang)', lines=[{'k': 'Copies sold', 'to': 144, 'unit': ' million', 'at': ['h', -.5]}, {'k': 'Players a month', 'to': 74, 'unit': ' million', 'vc': YEL, 'at': ['s', -.5]}]),
  D('pillage', ['p7_09d'], 'mc_map', cues={'v': 'Village and Pillage', 'r': 'raiders'}, title='Village and Pillage, 2019', pins=[{'x': .4, 'y': .45, 't': 'Rebuilt villages', 'at': ['v', .6]}, {'x': .6, 'y': .6, 't': 'Raiders', 'c': '#e02020', 'at': ['r', -.2]}]),

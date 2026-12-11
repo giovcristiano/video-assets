@@ -176,12 +176,12 @@ const McXp = ({t, c, from = 0, to, at, dur = 1.6, unit = '', cur: pre = '', labe
   </>; };
 
 // 8. health: ten hearts that empty or fill on cue, with what is happening written above
-const McHearts = ({t, c, from = 10, to = 0, at, dur = 2, label, lines = [], s = 96}) => { const a = A(c, at, .5); const hv = lerp(from, to, eo(seg(t, a, a + dur))); const hit = t > a && t < a + dur;
+const McHearts = ({t, c, from = 10, to = 0, at, dur = 2, label, lines = [], s = 96, dy = 0}) => { const a = A(c, at, .5); const hv = lerp(from, to, eo(seg(t, a, a + dur))); const hit = t > a && t < a + dur;
   return <>
-    {label && <div style={{position: 'absolute', left: 0, right: 0, top: 220, display: 'flex', justifyContent: 'center', ...slide(t, .1, 0, .3, -14)}}><Tx s={70} w={700}>{label}</Tx></div>}
-    <div style={{position: 'absolute', left: 0, right: 0, top: 420, display: 'flex', justifyContent: 'center', gap: 10, filter: hit && Math.floor(t * 8) % 2 ? 'brightness(1.6)' : undefined}}>{Array.from({length: 10}).map((_, k) => {
+    {label && <div style={{position: 'absolute', left: 0, right: 0, top: 220 + dy, display: 'flex', justifyContent: 'center', ...slide(t, .1, 0, .3, -14)}}><Tx s={70} w={700}>{label}</Tx></div>}
+    <div style={{position: 'absolute', left: 0, right: 0, top: 420 + dy, display: 'flex', justifyContent: 'center', gap: 10, filter: hit && Math.floor(t * 8) % 2 ? 'brightness(1.6)' : undefined}}>{Array.from({length: 10}).map((_, k) => {
       const f = clamp(hv - k); return <div key={k} style={{position: 'relative', width: s, height: s, transform: `translateY(${hv < 3 ? Math.sin(t * 28 + k * 2) * 6 : 0}px)`}}><Ic n="heartE" s={s} style={{position: 'absolute'}}/>{f > 0 && <div style={{position: 'absolute', inset: 0, width: s * (f > .5 ? 1 : .5), overflow: 'hidden'}}><Ic n="heart" s={s}/></div>}</div>; })}</div>
-    <div style={{position: 'absolute', left: 0, right: 0, top: 600, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14}}>{lines.map((l, k) => { const la = A(c, l.at); return t >= la ? <div key={k} style={{background: M.dark, padding: '6px 22px', ...slide(t, la, 0, .25, 12)}}><Tx s={46} c={l.c || '#fff'}>{l.t}</Tx></div> : null; })}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 600 + dy * .95, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 14}}>{lines.map((l, k) => { const la = A(c, l.at); return t >= la ? <div key={k} style={{background: M.dark, padding: '6px 22px', ...slide(t, la, 0, .25, 12)}}><Tx s={46} c={l.c || '#fff'}>{l.t}</Tx></div> : null; })}</div>
   </>; };
 
 // 9. the red screen that ends a life: a big line, a small line, two buttons
@@ -361,7 +361,7 @@ export const McChapter = ({t, n, title, q, photo, all = [], years = [], film = '
 
 // 24. a ledger in the game's grey: rows of plain facts arriving on cues, each with an icon (kept for lists the other devices cannot carry)
 const McRows = ({t, c, title, rows = [], w = 1300, x, y = 200}) => { const X = x ?? (1920 - w) / 2;
-  return <Panel x={X} y={y} w={w} h={150 + rows.length * 130} pad={34}>
+  const nv = rows.filter((r, k) => t >= A(c, r.at, .3 + k * .4)).length; if (rows.length && !nv) return null; return <Panel x={X} y={y} w={w} h={150 + nv * 130} pad={34}>
     {title && <Title s={48}>{title}</Title>}
     {rows.map((r, k) => { const ra = A(c, r.at, .3 + k * .4); return <div key={k} style={{display: 'flex', alignItems: 'center', gap: 26, height: 118, marginBottom: 10, opacity: t >= ra ? 1 : 0, ...slide(t, ra, -30, .25)}}>
       <Slot s={104}><Ic n={r.icon || 'star'} s={72}/></Slot><div style={{flex: 1}}><Ink s={44} w={600}>{r.label}</Ink>{r.sub && <Ink s={32} c="#5a5a5a">{r.sub}</Ink>}</div>{r.v && <Ink s={44} w={700} c={r.c || M.ink}>{r.v}</Ink>}</div>; })}
