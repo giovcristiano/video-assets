@@ -1,0 +1,25 @@
+name: mc-fetch-net
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/project-thread-9zekxw]
+    paths: ["minecraft/h1/mcnet_fetch.py", ".github/workflows/mc_fetch_net.yml"]
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+        with: {sparse-checkout: minecraft/h1}
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -q pillow
+      - run: python minecraft/h1/mcnet_fetch.py
+        timeout-minutes: 50
+      - env: {GH_TOKEN: "${{ github.token }}"}
+        run: |
+          cd out && tar cf mcnet.tar mcnet && ls -la mcnet.tar
+          gh release view mc-src-net >/dev/null 2>&1 || gh release create mc-src-net --draft --title "Minecraft film: minecraft.net pictures (working files, not for viewers)" --notes "Fetched for the Minecraft film." --target "${{ github.sha }}"
+          gh release upload mc-src-net mcnet.tar --clobber
