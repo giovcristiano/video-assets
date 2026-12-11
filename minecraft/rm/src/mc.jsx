@@ -6,7 +6,7 @@ import React from 'react';
 import {AbsoluteFill, Img, staticFile} from 'remotion';
 import {clamp, seg, eo, eo5, lerp, rnd} from './lib.jsx';
 const A = (c, v, d = 0) => v == null ? d : typeof v === 'number' ? v : Array.isArray(v) ? ((c || {})[v[0]] ?? 0) + v[1] : ((c || {})[v] ?? 0);
-const PX = 'Pixelify Sans', MONO = 'VT323';
+const PX = "PXD, 'Pixelify Sans'", MONO = 'VT323';
 export const M = {panel: '#c6c6c6', hi: '#ffffff', lo: '#555555', edge: '#000000', slot: '#8b8b8b', slotHi: '#ffffff', slotLo: '#373737', ink: '#3f3f3f',
   yellow: '#ffff55', gold: '#ffaa00', green: '#55ff55', xp: '#80ff20', red: '#ff5555', aqua: '#55ffff', grey: '#aaaaaa', purple: '#ff55ff', dark: 'rgba(0,0,0,.62)'};
 // white pixel type with the hard drop shadow of the game's interface (in Pixelify Sans, not the game's own face)
@@ -93,38 +93,39 @@ const Title = ({children, s = 46, c = M.ink}) => <Ink s={s} c={c} w={600} style=
 const at0 = (c, v) => A(c, v, 0);
 
 // 1. crafting grid: up to nine ingredients appear in the 3 x 3 grid on their cues, the arrow fills, the result lands in the output slot
-const McCraft = ({t, c, title = 'Crafting', items = [], res, x = 360, y = 200, s = 132, lab = true, foot, footAt}) => { const ra = res ? A(c, res.at) : 99; const gap = 12; const G = 3 * s + 2 * gap;
-  const W = G + 3 * s + 200, H = G + 200 + (foot ? 80 : 0);
+const McCraft = ({t, c, title = 'Crafting', items: it0 = [], res, x: x0, y = 300, s = 150, lab = true, foot, footAt}) => { const ra = res ? A(c, res.at) : 99; const gap = 16;
+  const items = [...it0].sort((p, q) => (p.slot ?? it0.indexOf(p)) - (q.slot ?? it0.indexOf(q))).map((q, j) => ({...q, slot: j})); const NI = Math.max(1, items.length); const G = NI * s + (NI - 1) * gap;
+  const W = G + 1.3 * s + 260, H = s * 1.3 + 190 + (foot ? 80 : 0); const x = x0 ?? Math.max(60, (1920 - W - (res && res.label ? 560 : 0)) / 2);
   return <><Panel x={x} y={y} w={W} h={H} pad={34}>
     <Title>{title}</Title>
     <div style={{display: 'flex', alignItems: 'center', gap: 40}}>
-      <div style={{display: 'grid', gridTemplateColumns: `repeat(3, ${s}px)`, gap}}>{Array.from({length: 9}).map((_, k) => { const it = items.find(q => (q.slot ?? items.indexOf(q)) === k); const ia = it ? A(c, it.at) : 99;
-        return <Slot key={k} s={s}>{it && t >= ia && <div style={pop(t, ia)}><Thing i={it.icon} s={s * .72}/></div>}{it && it.n && t >= ia && <Count n={it.n} s={s}/>}</Slot>; })}</div>
+      <div style={{display: 'flex', gap}}>{items.map((it, k) => { const ia = A(c, it.at);
+        return <Slot key={k} s={s}><div style={t >= ia ? pop(t, ia) : {opacity: .28}}><Thing i={it.icon} s={s * .72}/></div>{it.n && t >= ia && <Count n={it.n} s={s}/>}</Slot>; })}</div>
       <svg width={110} height={80} viewBox="0 0 22 16" shapeRendering="crispEdges">{[[0, 6, 14, 4], [14, 2, 2, 12], [16, 4, 2, 8], [18, 6, 2, 4]].map(([a, b, w, h], k) => <rect key={k} x={a} y={b} width={w} height={h} fill="#8b8b8b"/>)}
         <clipPath id="ar"><rect x={0} y={0} width={22 * eo(seg(t, ra - .7, ra - .05))} height={16}/></clipPath>
         <g clipPath="url(#ar)">{[[0, 6, 14, 4], [14, 2, 2, 12], [16, 4, 2, 8], [18, 6, 2, 4]].map(([a, b, w, h], k) => <rect key={k} x={a} y={b} width={w} height={h} fill="#fff"/>)}</g></svg>
-      <Slot s={s * 1.3}>{res && t >= ra && <div style={pop(t, ra, .3)}><Thing i={res.icon} s={s * .95}/></div>}{res && res.n && t >= ra && <Count n={res.n} s={s * 1.3}/>}</Slot>
+      <Slot s={s * 1.3}>{res && <div style={t >= ra ? pop(t, ra, .3) : {opacity: .28}}><Thing i={res.icon} s={s * .95}/></div>}{res && res.n && t >= ra && <Count n={res.n} s={s * 1.3}/>}</Slot>
     </div>
     {foot && <div style={{marginTop: 26, ...slide(t, A(c, footAt, ra + .3), 0, .3, 14)}}><Ink s={40}>{foot}</Ink></div>}
   </Panel>
-  {lab && items.map((it, k) => { const ia = A(c, it.at); const kk = it.slot ?? k; const cx = x + 34 + (kk % 3) * (s + gap) + s / 2, cy = y + 34 + 64 + Math.floor(kk / 3) * (s + gap);
+  {lab && items.map((it, k) => { const ia = A(c, it.at); const kk = k; const cx = x + 34 + kk * (s + gap) + s / 2, cy = y + 34 + 64;
     const last = items.reduce((b, q, j) => t >= A(c, q.at) && (b < 0 || A(c, q.at) >= A(c, items[b].at)) ? j : b, -1);   // one tooltip at a time, as in the game: the newest item's
-    return it.label && t >= ia && k === last && t < ra - .1 ? <div key={k} style={{position: 'absolute', left: cx + s * .3, top: cy - 30, display: 'flex', ...slide(t, ia + .05, 0, .25, 10)}}><div style={{background: 'rgba(16,0,16,.94)', boxShadow: 'inset 0 0 0 4px #2a0a5a', padding: '6px 16px'}}><Tx s={30} c={it.c || '#fff'}>{it.label}</Tx></div></div> : null; })}
+    return it.label && t >= ia && k === last && t < ra - .1 ? <div key={k} style={{position: 'absolute', left: cx - s * .3, top: y + H + 14, display: 'flex', ...slide(t, ia + .05, 0, .25, 10)}}><div style={{background: 'rgba(16,0,16,.94)', boxShadow: 'inset 0 0 0 4px #2a0a5a', padding: '6px 16px'}}><Tx s={30} c={it.c || '#fff'}>{it.label}</Tx></div></div> : null; })}
   {res && res.label && t >= ra && <div style={{position: 'absolute', left: x + W + 40, top: y + H / 2 - 80, ...slide(t, ra + .2, -40, .3)}}><Tx s={64} w={700} c={res.c || M.yellow}>{res.label}</Tx>{res.sub && <Tx s={36} c="#eee" style={{marginTop: 10}}>{res.sub}</Tx>}</div>}
   </>; };
 
 // 2. hotbar: nine slots at the foot of the frame; items arrive on cues, the selector moves to each and its name shows above, as in the game
-const McHotbar = ({t, c, items = [], hearts, xp, s = 120, label, sub, labelAt}) => { const W = 9 * s; const X = (1920 - W) / 2, Y = 1080 - s - 70;
+const McHotbar = ({t, c, items = [], hearts, xp, s = 132, label, sub, labelAt}) => { const NS = Math.max(items.length, 1); const W = NS * s; const X = (1920 - W) / 2, Y = 1080 - s - 70;
   const cur = items.reduce((a, it, k) => t >= A(c, it.at) ? k : a, -1); const it = items[cur];
   return <>
     {label && <div style={{position: 'absolute', left: 0, right: 0, top: 170, display: 'flex', flexDirection: 'column', alignItems: 'center', ...slide(t, A(c, labelAt, 0), 0, .35, -16)}}><Tx s={86} w={700}>{label}</Tx>{sub && <Tx s={40} c="#e8e8e8" style={{marginTop: 12}}>{sub}</Tx>}</div>}
     {it && <div key={cur} style={{position: 'absolute', left: 0, right: 0, top: Y - (hearts != null || xp != null ? 150 : 96), display: 'flex', justifyContent: 'center', opacity: clamp(1.6 - (t - A(c, it.at)) / 6) }}><Tx s={50} c={it.c || '#fff'}>{it.label}</Tx></div>}
-    {hearts != null && <div style={{position: 'absolute', left: X, top: Y - 74, display: 'flex', gap: 4}}>{Array.from({length: 10}).map((_, k) => { const hv = typeof hearts === 'number' ? hearts : lerp(hearts.from, hearts.to, eo(seg(t, A(c, hearts.at), A(c, hearts.at) + (hearts.dur || 1.5))));
+    {hearts != null && <div style={{position: 'absolute', left: (1920 - 520) / 2, top: Y - 74, display: 'flex', gap: 4}}>{Array.from({length: 10}).map((_, k) => { const hv = typeof hearts === 'number' ? hearts : lerp(hearts.from, hearts.to, eo(seg(t, A(c, hearts.at), A(c, hearts.at) + (hearts.dur || 1.5))));
       return <Ic key={k} n={k < Math.round(hv) ? 'heart' : 'heartE'} s={48} style={{transform: `translateY(${hv < 4 ? Math.sin(t * 30 + k) * 3 : 0}px)`}}/>; })}</div>}
     {xp != null && <div style={{position: 'absolute', left: X, top: Y - 26, width: W, height: 16, background: '#1a1a1a', boxShadow: '0 0 0 3px #000'}}><div style={{width: `${100 * (typeof xp === 'number' ? xp : lerp(xp.from || 0, xp.to, eo(seg(t, A(c, xp.at), A(c, xp.at) + (xp.dur || 1.5)))))}%`, height: '100%', background: M.xp}}/></div>}
-    <div style={{position: 'absolute', left: X, top: Y, display: 'flex', boxShadow: '0 0 0 5px #000, -10px 12px 0 rgba(0,0,0,.35)', background: 'rgba(40,40,40,.85)'}}>{Array.from({length: 9}).map((_, k) => { const q = items[k]; const qa = q ? A(c, q.at) : 99;
+    <div style={{position: 'absolute', left: X, top: Y, display: 'flex', boxShadow: '0 0 0 5px #000, -10px 12px 0 rgba(0,0,0,.35)', background: 'rgba(40,40,40,.85)'}}>{Array.from({length: NS}).map((_, k) => { const q = items[k]; const qa = q ? A(c, q.at) : 99;
       return <div key={k} style={{width: s, height: s, boxSizing: 'border-box', boxShadow: 'inset 0 0 0 4px #6a6a6a, inset 0 0 0 7px #2a2a2a', display: 'flex', alignItems: 'center', justifyContent: 'center', position: 'relative'}}>
-        {q && t >= qa && <div style={pop(t, qa)}><Thing i={q.icon} s={s * .66}/></div>}{q && q.n && t >= qa && <Count n={q.n} s={s}/>}</div>; })}
+        {q && <div style={t >= qa ? pop(t, qa) : {opacity: .28}}><Thing i={q.icon} s={s * .66}/></div>}{q && q.n && t >= qa && <Count n={q.n} s={s}/>}</div>; })}
       {cur >= 0 && <div style={{position: 'absolute', left: cur * s - 8, top: -8, width: s + 16, height: s + 16, boxSizing: 'border-box', boxShadow: 'inset 0 0 0 7px #fff, 0 0 0 4px #000'}}/>}
     </div></>; };
 
@@ -142,14 +143,14 @@ const McChat = ({t, c, msgs = [], bar, barAt, s = 46, y = 1080 - 140}) => { cons
   </>; };
 
 // 5. the title screen: a blocky title cut from stone, the yellow tilted line that pulses, the menu buttons, the version in the corner
-const McTitle = ({t, c, title = 'MINECRAFT', splash, splashAt, version, versionAt, buttons = ['Singleplayer', 'Multiplayer', 'Options...'], hot = -1, sub, s = 190}) => { const sa = A(c, splashAt, .8);
+const McTitle = ({t, c, title = 'MINECRAFT', splash, splashAt, version, versionAt, buttons = [], hot = -1, sub, s = 190}) => { const sa = A(c, splashAt, .8);
   return <>
     <div style={{position: 'absolute', left: 0, right: 0, top: 150, display: 'flex', justifyContent: 'center', ...pop(t, .1, .4)}}>
       <div style={{fontFamily: PX, fontVariantLigatures: 'none', fontFeatureSettings: '"liga" 0, "calt" 0', fontWeight: 700, fontSize: s, letterSpacing: s * .04, lineHeight: 1, backgroundImage: `url(${staticFile('a/tex/stone.png')})`, backgroundSize: `${s * .4}px ${s * .4}px`, imageRendering: 'pixelated',
         WebkitBackgroundClip: 'text', backgroundClip: 'text', color: 'transparent', WebkitTextStroke: `${s * .03}px #1a1a1a`, filter: `drop-shadow(${s * .035}px ${s * .045}px 0 #2a2a2a) drop-shadow(0 0 1px #000)`}}>{title}</div></div>
     {sub && <div style={{position: 'absolute', left: 0, right: 0, top: 150 + s * 1.08, display: 'flex', justifyContent: 'center', ...pop(t, .4)}}><Tx s={s * .26} c="#e8e8e8">{sub}</Tx></div>}
     {splash && t >= sa && <div style={{position: 'absolute', left: 1180, top: 160 + s * .9, transformOrigin: '50% 50%', transform: `rotate(-18deg) scale(${(1 + Math.abs(Math.sin(t * 4.2)) * .07) * eo5(seg(t, sa, sa + .3))})`}}><Tx s={58} c={M.yellow} w={600} style={{whiteSpace: 'pre', textAlign: 'center'}}>{splash}</Tx></div>}
-    <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>{buttons.map((b, k) => <div key={k} style={pop(t, .3 + k * .08)}><Btn w={760} h={88} hot={k === hot}>{b}</Btn></div>)}</div>
+    <div style={{position: 'absolute', left: 0, right: 0, top: 560, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>{buttons.map((b, k) => <div key={k} style={pop(t, .3 + k * .08)}><Tx s={k ? 54 : 64} w={700} c={k ? '#f0f0f0' : M.yellow} style={{textShadow: '5px 6px 0 rgba(0,0,0,.6)'}}>{b}</Tx></div>)}</div>
     {version && <div style={{position: 'absolute', left: 30, bottom: 26, ...slide(t, A(c, versionAt, .5), 0, .3, 10)}}><Tx s={38}>{version}</Tx></div>}
     <div style={{position: 'absolute', right: 30, bottom: 26}}><Tx s={30} c="#ddd">Not the game's own screen: drawn for this video</Tx></div>
   </>; };
@@ -169,7 +170,7 @@ const McXp = ({t, c, from = 0, to, at, dur = 1.6, unit = '', cur: pre = '', labe
     {label && <div style={{position: 'absolute', left: 0, right: 0, top: 230, display: 'flex', justifyContent: 'center', ...slide(t, .1, 0, .3, -14)}}><Tx s={60} c="#f2f2f2">{label}</Tx></div>}
     <div style={{position: 'absolute', left: 0, right: 0, top: 360, display: 'flex', justifyContent: 'center', ...pop(t, a - .1)}}>
       <div style={{fontFamily: MONO, fontSize: 300, color: M.xp, lineHeight: .9, WebkitTextStroke: '10px #000', paintOrder: 'stroke fill', textShadow: '10px 12px 0 rgba(0,0,0,.45)'}}>{pre}{fmt(v, dec)}{unit}</div></div>
-    <div style={{position: 'absolute', left: X, top: Y, width: W, height: 40, background: '#1a1a1a', boxShadow: '0 0 0 6px #000, -10px 12px 0 rgba(0,0,0,.35)', overflow: 'hidden'}}>
+    <div style={{position: 'absolute', left: X, top: Y, width: W, height: 40, background: '#1a1a1a', boxShadow: '0 0 0 6px #000, -10px 12px 0 rgba(0,0,0,.35)', overflow: 'hidden', ...pop(t, a - .1)}}>
       <div style={{width: `${100 * clamp(t < a + dur ? fl : 1)}%`, height: '100%', background: `repeating-linear-gradient(90deg, ${M.xp} 0 ${W / 18 - 6}px, #2c6a10 ${W / 18 - 6}px ${W / 18}px)`}}/></div>
     {sub && <div style={{position: 'absolute', left: 0, right: 0, top: Y + 90, display: 'flex', justifyContent: 'center', ...slide(t, A(c, subAt, a + dur), 0, .3, 14)}}><Tx s={46} c="#eee">{sub}</Tx></div>}
   </>; };
@@ -184,18 +185,19 @@ const McHearts = ({t, c, from = 10, to = 0, at, dur = 2, label, lines = [], s = 
   </>; };
 
 // 9. the red screen that ends a life: a big line, a small line, two buttons
-const McDead = ({t, c, title = 'Game over', sub, subAt, buttons = ['Respawn', 'Title Screen'], at}) => { const a = A(c, at, .1); if (t < a) return null;
+const McDead = ({t, c, title = 'Game over', sub, subAt, buttons = [], at}) => { const a = A(c, at, .1); if (t < a) return null;
   return <><AbsoluteFill style={{background: `rgba(140,0,0,${.48 * eo(seg(t, a, a + .6))})`}}/>
     <div style={{position: 'absolute', left: 0, right: 0, top: 260, display: 'flex', justifyContent: 'center', ...pop(t, a + .15, .4)}}><Tx s={130} w={700}>{title}</Tx></div>
     {sub && <div style={{position: 'absolute', left: 0, right: 0, top: 440, display: 'flex', justifyContent: 'center', ...slide(t, A(c, subAt, a + .6), 0, .3, 12)}}><Tx s={50}>{sub}</Tx></div>}
-    <div style={{position: 'absolute', left: 0, right: 0, top: 600, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>{buttons.map((b, k) => <div key={k} style={pop(t, a + .9 + k * .1)}><Btn w={760} h={88}>{b}</Btn></div>)}</div></>; };
+    <div style={{position: 'absolute', left: 0, right: 0, top: 600, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 26}}>{buttons.map((b, k) => <div key={k} style={pop(t, a + .9 + k * .1)}><Tx s={k ? 54 : 64} w={700} c={k ? '#f0f0f0' : M.yellow} style={{textShadow: '5px 6px 0 rgba(0,0,0,.6)'}}>{b}</Tx></div>)}</div></>; };
 
 // 10. the loading screen on a dirt wall: a status line, a progress bar to a figure, lines underneath
-const McLoad = ({t, c, title = 'Generating world', bar = {}, lines = [], dirt = true}) => { const ba = A(c, bar.at, .4); const k = eo(seg(t, ba, ba + (bar.dur || 3))) * (bar.to ?? 1);
+const McLoad = ({t, c, title = 'Generating world', bar = {}, lines = [], dirt = false}) => { const ba = A(c, bar.at, .4); const k = eo(seg(t, ba, ba + (bar.dur || 3))) * (bar.to ?? 1);
   return <>
     {dirt && <AbsoluteFill style={{backgroundImage: `url(${staticFile('a/tex/dirt.png')})`, backgroundSize: '128px 128px', imageRendering: 'pixelated', filter: 'brightness(.32)'}}/>}
+    {!dirt && <div style={{position: 'absolute', left: 0, right: 0, top: 250, height: 520 + lines.length * 60, background: 'linear-gradient(180deg, rgba(0,0,0,0), rgba(0,0,0,.62) 18%, rgba(0,0,0,.62) 82%, rgba(0,0,0,0))'}}/>}
     <div style={{position: 'absolute', left: 0, right: 0, top: 330, display: 'flex', justifyContent: 'center'}}><Tx s={64}>{title}</Tx></div>
-    <div style={{position: 'absolute', left: 560, top: 470, width: 800, height: 34, background: '#808080', boxShadow: '0 0 0 4px #000'}}><div style={{width: `${100 * k}%`, height: '100%', background: '#80ff80'}}/></div>
+    <div style={{position: 'absolute', left: 560, top: 470, width: 800, height: 34, background: '#808080', boxShadow: '0 0 0 4px #000', ...pop(t, ba - .1)}}><div style={{width: `${100 * k}%`, height: '100%', background: '#80ff80'}}/></div>
     {bar.txt && <div style={{position: 'absolute', left: 0, right: 0, top: 530, display: 'flex', justifyContent: 'center'}}><Tx s={46} c="#e0e0e0">{bar.txt}{bar.pct ? ` ${Math.round(k * 100)}%` : ''}</Tx></div>}
     <div style={{position: 'absolute', left: 0, right: 0, top: 640, display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 16}}>{lines.map((l, j) => { const la = A(c, l.at); return t >= la ? <div key={j} style={slide(t, la, 0, .25, 12)}><Tx s={46} c={l.c || M.grey}>{l.t}</Tx></div> : null; })}</div>
   </>; };
@@ -208,12 +210,13 @@ const McSign = ({t, c, lines = [], x = 560, y = 210, w = 800, s = 64}) => { cons
     <div style={{width: w * .07, height: h * .9, marginLeft: w * .465, backgroundImage: `url(${staticFile('a/tex/log.png')})`, backgroundSize: `${w * .07}px ${w * .07}px`, imageRendering: 'pixelated', boxShadow: '0 0 0 5px #3a2810'}}/></div>; };
 
 // 12. a written book: the page of a book being written, typed on cues, signed at the end
-const McBook = ({t, c, head, lines = [], sign, signAt, page = 'Page 1 of 1', x = 520, y = 60, w = 880}) => { const h = 960;
+const McBook = ({t, c, at, head, lines = [], sign, signAt, page = 'Page 1 of 1', x = 520, y: y0, w = 880}) => { const cw = w - 140; const nl = (l) => Math.max(1, Math.ceil(String(l.t).length * (l.s || 46) * .56 / cw));
+  const h = Math.min(960, Math.max(420, (head ? 170 : 110) + lines.reduce((a, l) => a + nl(l) * (l.s || 46) * 1.2 + 26, 0) + (sign ? 130 : 60))); const y = y0 ?? Math.round((1080 - h) / 2);
   return <div style={{position: 'absolute', left: x, top: y, width: w, height: h, ...pop(t, .1, .35)}}>
     <div style={{position: 'absolute', inset: 0, background: '#f3e9c9', boxShadow: '0 0 0 6px #3a2208, inset 0 0 0 14px #e2d2a2, inset 22px 0 0 #6e3d18, -14px 16px 0 rgba(0,0,0,.35)'}}/>
     <div style={{position: 'absolute', right: 50, top: 40}}><Ink s={30} c="#6a5a3a">{page}</Ink></div>
     {head && <div style={{position: 'absolute', left: 80, top: 90}}><Ink s={40} c="#6a5a3a">{head}</Ink></div>}
-    <div style={{position: 'absolute', left: 80, right: 60, top: head ? 170 : 110}}>{lines.map((l, k) => { const la = A(c, l.at, .4 + k * .8);
+    <div style={{position: 'absolute', left: 80, right: 60, top: head ? 170 : 110}}>{lines.map((l, k) => { const la0 = A(c, l.at, .4 + k * .8); const la = l.c === '#7a0000' ? la0 : Math.min(la0, .6 + k * 1.3);
       return <div key={k} style={{marginBottom: 26}}><Ink s={l.s || 46} c={l.c || '#1a1208'} w={500}><Typed s={l.t} t={t} at={la} d={l.type ?? String(l.t).length * .03}/></Ink></div>; })}</div>
     {sign && <div style={{position: 'absolute', left: 80, bottom: 70, ...slide(t, A(c, signAt, 3), 0, .3, 10)}}><Ink s={38} c="#6a5a3a">{sign}</Ink></div>}
   </div>; };
@@ -243,21 +246,21 @@ const McDig = ({t, c, layers = [], title, s = 120, x = 160}) => { const cols = 8
   </>; };
 
 // 15. a chest filling with full stacks: one stack per unit, the total rolling underneath
-const McStack = ({t, c, title = 'Chest', icon = 'gold', n = 27, per, unit = '', at, dur = 2.4, total, totalAt, s = 110}) => { const a = A(c, at, .4); const k = Math.floor(eo(seg(t, a, a + dur)) * n + 1e-6); const W = 9 * (s + 8) + 70;
-  return <Panel x={(1920 - W) / 2} y={190} w={W} h={3 * (s + 8) + 280} pad={34}>
+const McStack = ({t, c, title = 'Chest', icon = 'gold', n = 27, per, unit = '', at, dur = 2.4, total, totalAt, s = 110}) => { const a = A(c, at, .4); const k = Math.floor(eo(seg(t, a, a + dur)) * n + 1e-6); const R = Math.ceil(n / 9); const W = 9 * (s + 8) + 70;
+  return <Panel x={(1920 - W) / 2} y={(1080 - R * (s + 8) - 280) / 2} w={W} h={R * (s + 8) + 280} pad={34}>
     <Title>{title}</Title>
-    <div style={{display: 'grid', gridTemplateColumns: `repeat(9, ${s}px)`, gap: 8}}>{Array.from({length: 27}).map((_, j) => <Slot key={j} s={s}>{j < k && <><Ic n={icon} s={s * .7}/><Count n={per ?? 64} s={s}/></>}</Slot>)}</div>
+    <div style={{display: 'grid', gridTemplateColumns: `repeat(9, ${s}px)`, gap: 8}}>{Array.from({length: n}).map((_, j) => <Slot key={j} s={s}><div style={{opacity: j < k ? 1 : .25}}><Ic n={icon} s={s * .7}/></div>{j < k && per !== 1 && <Count n={per ?? 64} s={s}/>}</Slot>)}</div>
     {total && <div style={{marginTop: 26, display: 'flex', justifyContent: 'center'}}><Ink s={56} w={700}>{typeof total === 'string' ? (t >= A(c, totalAt, a + dur) ? total : ' ') : roll(t, a, dur, total.to) + (total.unit || unit)}</Ink></div>}
   </Panel>; };
 
 // 16. a trade: what is given on the left, what is got on the right, the deal struck on cue (no trader is drawn)
 const McTrade = ({t, c, title = 'Trade', give = [], get, dealAt, foot, footAt}) => { const da = A(c, dealAt, 2); const s = 150; const W = 1240;
-  return <Panel x={(1920 - W) / 2} y={250} w={W} h={560} pad={40}>
+  const PH = foot ? 500 : 410; return <Panel x={(1920 - W) / 2} y={(1080 - PH) / 2} w={W} h={PH} pad={40}>
     <Title s={50}>{title}</Title>
     <div style={{display: 'flex', alignItems: 'center', gap: 34, marginTop: 20}}>
-      {give.map((g, k) => { const ga = A(c, g.at, .3 + k * .3); return <div key={k} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12}}><Slot s={s}>{t >= ga && <div style={pop(t, ga)}><Ic n={g.icon} s={s * .7}/></div>}{t >= ga && g.n && <Count n={g.n} s={s}/>}</Slot><Ink s={36} style={{opacity: t >= ga ? 1 : 0}}>{g.label}</Ink></div>; })}
+      {give.map((g, k) => { const ga = A(c, g.at, .3 + k * .3); return <div key={k} style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12}}><Slot s={s}><div style={t >= ga ? pop(t, ga) : {opacity: .28}}><Ic n={g.icon} s={s * .7}/></div>{t >= ga && g.n && <Count n={g.n} s={s}/>}</Slot><Ink s={36} style={{opacity: t >= ga ? 1 : 0}}>{g.label}</Ink></div>; })}
       <svg width={150} height={100} viewBox="0 0 22 16" shapeRendering="crispEdges">{[[0, 6, 14, 4], [14, 2, 2, 12], [16, 4, 2, 8], [18, 6, 2, 4]].map(([a, b, w, h], k) => <rect key={k} x={a} y={b} width={w} height={h} fill={t >= da ? '#fff' : '#8b8b8b'}/>)}</svg>
-      {get && <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12}}><Slot s={s * 1.2} hl={t >= da}>{t >= da && <div style={pop(t, da, .3)}><Ic n={get.icon} s={s * .9}/></div>}</Slot><Ink s={38} w={700} style={{opacity: t >= da ? 1 : 0}}>{get.label}</Ink></div>}
+      {get && <div style={{display: 'flex', flexDirection: 'column', alignItems: 'center', gap: 12}}><Slot s={s * 1.2} hl={t >= da}><div style={t >= da ? pop(t, da, .3) : {opacity: .28}}><Ic n={get.icon} s={s * .9}/></div></Slot><Ink s={38} w={700} style={{opacity: t >= da ? 1 : .35}}>{get.label}</Ink></div>}
     </div>
     {foot && <div style={{marginTop: 34, ...slide(t, A(c, footAt, da + .4), 0, .3, 12)}}><Ink s={42}>{foot}</Ink></div>}
   </Panel>; };
@@ -345,9 +348,9 @@ const McCmd = ({t, c, cmd, at, lines: out = [], s = 48}) => { const a = A(c, at,
 // 23. the chapter card: the world list, one world per chapter (name, chapter number, years), the current one selected and its question typed in the name field
 export const McChapter = ({t, n, title, q, photo, all = [], years = [], film = 'The Entire Story of Minecraft'}) => { const rh = 74; const W = 1260; const X = (1920 - W) / 2; const qa = 2.4; const qn = Math.floor(clamp((t - qa) / (q.length * .03)) * q.length);
   return <AbsoluteFill style={{background: '#1a1a1a'}}>
-    {photo && <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${lerp(1.08, 1.0, clamp(t / 8))})`, filter: 'brightness(.62) saturate(1.0)'}}/>}
+    {photo && <Img src={staticFile(`a/photos/${photo}.jpg`)} style={{position: 'absolute', width: 1920, height: 1080, objectFit: 'cover', transform: `scale(${lerp(1.08, 1.0, clamp(t / 8))})`, filter: 'brightness(.5) saturate(1.0) blur(6px)'}}/>}
     <div style={{position: 'absolute', left: 0, right: 0, top: 34, display: 'flex', justifyContent: 'center'}}><Tx s={46}>{film}</Tx></div>
-    <div style={{position: 'absolute', left: X, top: 110, width: W, background: 'rgba(0,0,0,.58)', boxShadow: 'inset 0 4px 0 #000, inset 0 -4px 0 #000', padding: '10px 0'}}>
+    <div style={{position: 'absolute', left: X, top: 110, width: W, background: 'rgba(0,0,0,.72)', boxShadow: 'inset 0 4px 0 #000, inset 0 -4px 0 #000', padding: '10px 0'}}>
       {all.map((nm, i) => { const cur = i + 1 === n; const past = i + 1 < n; const ka = .3 + i * .06; const tp = cur ? Math.floor(clamp((t - .9) / (nm.length * .05)) * nm.length) : nm.length;
         return <div key={i} style={{height: rh, margin: '4px 12px', display: 'flex', alignItems: 'center', gap: 22, padding: '0 18px', boxShadow: cur ? 'inset 0 0 0 4px #fff' : 'none', background: cur ? 'rgba(255,255,255,.08)' : 'transparent', opacity: t < ka ? 0 : (cur || past ? 1 : .5)}}>
           <div style={{width: 58, height: 58, flex: 'none'}}><Cube tex={['grass', 'stone', 'planks', 'sand', 'cobble', 'gold_ore', 'log', 'diamond_ore', 'obsidian', 'netherrack'][i % 10]} s={58}/></div>
