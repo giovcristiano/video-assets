@@ -1,0 +1,22 @@
+name: publish-phoenix-1440p
+on:
+  push:
+    branches: [cm-phoenix-1997-publish]
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: cm-phoenix-1997-publish
+      - name: Join parts and check md5
+        run: |
+          cat phoenix1997_1440p.mp4.part* > Phoenix_Lights_1440p.mp4
+          echo "4498ddf31bec6381d2c231cfa1ee9b56  Phoenix_Lights_1440p.mp4" | md5sum -c
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create cm-phoenix-1997 --repo "$GITHUB_REPOSITORY" --target cm-phoenix-1997-publish --title "Phoenix Lights (1997)" --notes "Film 8. 1440p master (md5 4498ddf31bec6381d2c231cfa1ee9b56), captions and upload pack." Phoenix_Lights_1440p.mp4 extra/phoenix_captions_en.srt extra/Phoenix_Lights_1997_upload_pack.txt
